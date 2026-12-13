@@ -48,3 +48,38 @@ the source text kept as published.
  "addressee": "who must/may act", "action": "what", "conditions": ["when it applies"],
  "values": {"deadline_days": 8}, "refs": ["čl. 40"], "quote": "operative sentence, verbatim"}
 ```
+
+Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also run by CI):
+
+- One line per norm, in the act's article order; every article has at least one line, except
+  articles whose whole text is "(brisano)". A paragraph with several norms (a duty and an
+  exception, two deadlines) gets several lines.
+- `article`: `čl. N`, `čl. N st. P` (paragraph "(P)"), `čl. N st. P tač. T` (list item "T)") or
+  `čl. N tač. T` (list item of an article without numbered paragraphs). Use `čl. N` alone for an
+  article without numbered paragraphs, or for an unnumbered paragraph; items numbered "1." rather
+  than "1)" stay on the paragraph as further norms (`.2`, `.3`, …).
+- `id`: `<jurisdiction>/<act-slug>#cl-N[-P][-tT]`, built from `article` (`čl. 290 st. 1 tač. 3`
+  is `#cl-290-1-t3`); further norms on the same provision add `.2`, `.3`, …
+- `modality`: `obligation` (must / shall, including "rješenje se donosi" phrased passively),
+  `prohibition` (must not; also conduct a penal provision fines), `permission` (may, has the
+  right to), `definition` (terms, what the act or a provision covers, when it applies or enters
+  into force), `competence` (which body decides, a power conferred on a body).
+- `addressee`, `action`, `conditions`: plain English so that norms of acts in different
+  languages and scripts compare; Bosnian/Serbian/Croatian key terms may follow in
+  parentheses, e.g. "conclusion (zaključak)". Addressees use these words where they fit:
+  `authority` (the organ conducting the procedure: organ, organ uprave, institution with
+  public powers acting under the act), `first-instance authority`, `second-instance authority`,
+  `competent authority`, `requested authority`, `supervisory authority`, `official` (službena
+  osoba / službeno lice), `head of authority`, `party`, `legal representative`, `proxy`
+  (punomoćnik), `witness`, `expert witness`, `interpreter`, `enforcement debtor`
+  (izvršenik), `enforcement creditor`, `responsible person`, `any person`. `conditions`
+  lists every condition the provision states (and the exceptions it names), one per entry.
+- `values`: numbers that later stages compare: `deadline_days`, `deadline_months`,
+  `deadline_years`, `deadline_hours`, `deadline_days_min` / `deadline_days_max` (a limit the
+  authority sets within bounds), `fine_min_km`, `fine_max_km`, `fine_km` (a fixed fine),
+  `fine_max_dm` (fines still in Deutsche Mark in the FBiH text), `amount_km`, `count`, `count_min`, …
+  (snake_case, unit last); `deadline_from` (a string) names the event a deadline runs from and is
+  left out when the provision names none. Numbers or strings only.
+- `refs`: articles of the same act it cites (`čl. 33 st. 1`), or other acts by title.
+- `quote`: the operative words, copied verbatim from the provision named in `article`
+  (whitespace may differ); " … " joins pieces that appear in this order.

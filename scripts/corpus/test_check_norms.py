@@ -1,0 +1,80 @@
+"""Tests for check_norms.py, and the check itself over every norms.jsonl in corpus/."""
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+import check_norms
+
+ARTICLES = [
+    {"article": "čl. 1", "paragraphs": ["(1) Žalba se izjavljuje u roku od 15 dana od dana dostave rješenja.",
+                                        "(2) Rješenje se izvršava:\n1) istekom roka za žalbu;\n2) dostavom stranci."]},
+    {"article": "čl. 2", "paragraphs": ["(brisano)"]},
+    {"article": "čl. 2a", "paragraphs": ["Ovaj zakon stupa na snagu osmog dana."]},
+]
+
+
+def norm(article: str, nid: str, quote: str, **extra) -> dict:
+    line = {"id": f"state/probni-zakon#{nid}", "article": article, "modality": "obligation", "addressee": "party",
+            "action": "appeal", "conditions": [], "values": {}, "refs": [], "quote": quote}
+    line.update(extra)
+    return line
+
+
+class CheckNorms(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(dir=check_norms.CORPUS))
+        self.act = self.tmp / "probni-zakon"
+        self.act.mkdir()
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES))
+        self.addCleanup(shutil.rmtree, self.tmp)
+
+    def run_check(self, lines: list[dict]) -> list[str]:
+        path = self.act / "norms.jsonl"
+        path.write_text("".join(json.dumps(n, ensure_ascii=False) + "\n" for n in lines))
+        problems = check_norms.check(self.act, path)
+        return [p.replace(f"{self.tmp.name}/", "") for p in problems]
+
+    def good(self) -> list[dict]:
+        return [norm("čl. 1 st. 1", "cl-1-1", "Žalba se izjavljuje u roku od 15 dana", values={"deadline_days": 15}),
+                norm("čl. 1 st. 2 tač. 2", "cl-1-2-t2", "dostavom stranci"),
+                norm("čl. 1 st. 2", "cl-1-2", "Rješenje se … dostavom stranci"),
+                norm("čl. 2a", "cl-2a", "Ovaj zakon  stupa\nna snagu", modality="definition")]
+
+    def test_good_file_passes(self):
+        lines = self.good()
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", f"{self.tmp.name}/probni-zakon")
+        self.assertEqual(self.run_check(lines), [])
+
+    def test_problems_are_reported(self):
+        lines = self.good()
+        lines[0]["quote"] = "Žalba se izjavljuje u roku od 8 dana"
+        lines[1]["article"] = "čl. 1 st. 2 tač. 3"
+        lines[2]["article"] = "čl. 1 st. 2 tač. 1"   # the lead-in is not part of item 1
+        lines[2]["modality"] = "must"
+        lines[3]["values"] = {"Rok": True}
+        problems = "\n".join(self.run_check(lines))
+        for text in ("quote is not verbatim", "has no list item 3)", "modality must be", "snake_case",
+                     "must be a number or a string", "not verbatim in čl. 1 st. 2 tač. 1", "id 'state/probni-zakon#cl-1-1'"):
+            self.assertIn(text, problems)
+        self.assertNotIn("no norm for čl. 2\n", problems + "\n")   # repealed article needs no norm
+
+    def test_coverage_and_order(self):
+        lines = self.good()
+        problems = "\n".join(self.run_check([lines[3], lines[0]]))
+        self.assertIn("čl. 1 is out of article order", problems)
+        problems = "\n".join(self.run_check(lines[:1]))
+        self.assertIn("no norm for čl. 2a", problems)
+
+    def test_corpus(self):
+        """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
+        problems = []
+        for path in sorted(check_norms.CORPUS.glob("*/*/norms.jsonl")):
+            problems += check_norms.check(path.parent, path)
+        self.assertEqual(problems, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

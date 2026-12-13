@@ -316,7 +316,9 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
             body[-1] = body[-1][:-1].rstrip()
         paragraphs: list[str] = []
         for line in body:
-            if (starts_paragraph(line, numbered_paragraphs or bool(entry)) or not paragraphs
+            if paragraphs and number_carried_over(paragraphs[-1], line):
+                paragraphs[-1] += "\n" + line
+            elif (starts_paragraph(line, numbered_paragraphs or bool(entry)) or not paragraphs
                     or (line_paragraphs and not LIST_ITEM.match(line))):
                 paragraphs.append(line)
             else:
@@ -360,6 +362,14 @@ def opens_section_text(lines: list[str], i: int) -> bool:
     while j < len(lines) and is_section_title(lines[j]):
         j += 1
     return j < len(lines) and not heading_of(lines[j]) and not entry_of(lines[j])
+
+
+def number_carried_over(previous: str, line: str) -> bool:
+    """A line "(30) dana …" after a paragraph ending mid-sentence ("… u roku od trideset") continues it: the
+    figure in brackets repeats the number written out, it does not number a paragraph (Brčko ZUP čl. 203, 228, 250)."""
+    match = PARAGRAPH.match(line)
+    last = PARAGRAPH.match(previous)
+    return bool(match and last and int(match[1]) != int(last[1]) + 1 and not re.search(r"[.:;!?“”\"]$", previous))
 
 
 def starts_paragraph(line: str, numbered: bool) -> bool:
