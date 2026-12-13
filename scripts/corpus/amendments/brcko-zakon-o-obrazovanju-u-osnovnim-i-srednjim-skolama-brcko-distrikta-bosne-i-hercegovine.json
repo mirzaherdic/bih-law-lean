@@ -1,0 +1,75 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "27/26 čl. 1",
+  "article": "čl. 55",
+  "after": 2,
+  "expect": "(2) Škola može, odlukom direktora",
+  "text": "(3) Izuzetno od stava 2 ovog člana, na zahtjev učenika, roditelja ili staratelja, šef Odjeljenja može, odlukom, učeniku koji je navršio 17 godina, a nije stekao osnovno obrazovanje, omogućiti nastavak školovanja radi sticanja osnovnog obrazovanja do navršenih 19 godina, ukoliko ima primjerno vladanje."
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 1",
+  "article": "čl. 55",
+  "paragraph": 4,
+  "expect": "(3) Učenik s posebnim potrebama",
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/26 čl. 2",
+  "article": "čl. 56",
+  "after": 2,
+  "expect": "(2) Redovan učenik prvog razreda",
+  "text": "(3) Izuzetno od stava 2 ovog člana, učenik koji je osnovno obrazovanje stekao u skladu s članom 55 stavom 3 zakona ima pravo na prvi upis u prvi razred srednje škole kao redovan učenik, ukoliko ima primjerno vladanje."
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2",
+  "article": "čl. 56",
+  "paragraph": 4,
+  "expect": "(3) Upis u prvi razred",
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2",
+  "article": "čl. 56",
+  "paragraph": 5,
+  "expect": "(4) Konkurs se objavljuje",
+  "old": "(4) ",
+  "new": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2",
+  "article": "čl. 56",
+  "paragraph": 6,
+  "expect": "(5) Upis za vanredne",
+  "old": "(5) ",
+  "new": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "27/26 čl. 2",
+  "article": "čl. 56",
+  "paragraph": 7,
+  "expect": "(6) Uslovi i način upisa",
+  "old": "(6) ",
+  "new": "(7) "
+ },
+ {
+  "op": "insert_article",
+  "by": "27/26 čl. 3",
+  "after": "čl. 148a",
+  "article": {
+   "article": "čl. 148b",
+   "heading": "(Vremensko važenje)",
+   "paragraphs": [
+    "Nastavak školovanja radi sticanja osnovnog obrazovanja u osnovnim školama i prvi upis u prvi razred srednje škole kao redovan učenik, na način propisan članom 55 stavom 3 i članom 56 stavom 3 zakona, vršit će se do kraja školske 2030/2031. godine."
+   ]
+  }
+ }
+]

@@ -29,7 +29,7 @@ the entry "preambula"; annexes ("Aneks I") and amendments printed after the arti
 become entries of their own; Roman article numbers give ids "čl. IV"; --qualified-numbers gives
 "čl. IV.B.7" for articles numbered anew per chapter and section (FBiH); --numbered-paragraphs,
 --line-paragraphs and --title-below fit other paragraph layouts. Extraction artefacts are corrected
-with --from, --drop, --replace and --translate, and every correction is written to meta.json notes.
+with --from, --drop, --replace, --line-start, --join and --translate, and every correction is written to meta.json notes.
 
 Python 3 standard library, plus the vendored pypdf wheel for PDF (requirements.txt).
 `--file PATH` splits an already downloaded original instead.
@@ -529,9 +529,14 @@ def check_sequence(articles: list[dict]) -> list[str]:
 
 
 def prepare(lines: list[str], translate: tuple[str, str] | None = None, replace: list[tuple[str, str]] = (),
-            start: str = "", drop: list[tuple[str, str]] = ()) -> tuple[list[str], list[str]]:
+            start: str = "", drop: list[tuple[str, str]] = (),
+            line_start: list[tuple[str, str]] = (), join: list[str] = ()) -> tuple[list[str], list[str]]:
     """Corrections of the extracted text before splitting, each reported as a note for meta.json:
     translate  (FROM, TO) characters a PDF font maps to wrong code points ("ţ" for "ž"), all lines
+    line_start (OLD, NEW) OLD at the start of a line becomes NEW, every such line (a font that prints a
+               sentence-initial "Š" as "š")
+    join       the line starting with this is joined (with a space) to the line after it: a paragraph the
+               source breaks inside a sentence, which --line-paragraphs would split
     replace    (OLD, NEW) a whole line OLD becomes NEW: lines split at newlines in NEW, nothing if NEW is empty
     start      the text starts at the first line equal to this (skips a table of contents)
     drop       (START, END) lines from the first line starting with START up to the next line starting with END
@@ -546,6 +551,21 @@ def prepare(lines: list[str], translate: tuple[str, str] | None = None, replace:
         lines = [line.translate(table) for line in lines]
         pairs = ", ".join(f"'{a}' to '{b}' ({counts[a]}×)" for a, b in zip(source, target) if counts[a])
         notes.append(f"Characters the PDF's fonts map to wrong code points were corrected: {pairs}.")
+    for old, new in line_start:
+        hits = [i for i, line in enumerate(lines) if line.startswith(old)]
+        if not hits:
+            raise SystemExit(f"--line-start: no line starts with {old!r}")
+        for i in hits:
+            lines[i] = new + lines[i][len(old):]
+        notes.append(f"{old!r} at the start of a line replaced by {new!r} ({len(hits)}×): "
+                     + "; ".join(repr(lines[i][:40] + "…") for i in hits) + ".")
+    for first in join:
+        hits = [i for i, line in enumerate(lines[:-1]) if line.startswith(first)]
+        if len(hits) != 1:
+            raise SystemExit(f"--join: {len(hits)} lines start with {first!r}, expected 1")
+        i = hits[0]
+        notes.append(f"Line break inside a sentence removed: {lines[i][-30:]!r} / {lines[i + 1][:30]!r}.")
+        lines[i:i + 2] = [lines[i] + " " + lines[i + 1]]
     for old, new in replace:
         hits = [i for i, line in enumerate(lines) if line == old]
         if not hits:
@@ -621,6 +641,10 @@ def main() -> int:
     fixes.add_argument("--replace", nargs=2, action="append", default=[], metavar=("OLD", "NEW"),
                        help="replace the whole line OLD (an extraction artefact) by NEW; a newline in NEW splits it, "
                             "an empty NEW removes the line")
+    fixes.add_argument("--line-start", nargs=2, action="append", default=[], metavar=("OLD", "NEW"),
+                       help="replace OLD at the start of every line that starts with it by NEW, e.g. --line-start š Š")
+    fixes.add_argument("--join", action="append", default=[], metavar="START",
+                       help="join the one line starting with START to the next line (a sentence broken across lines)")
     fixes.add_argument("--translate", nargs=2, metavar=("FROM", "TO"),
                        help="map characters a PDF font encodes wrongly, e.g. --translate ţĉĈ žčČ")
     args = parser.parse_args()
@@ -636,7 +660,8 @@ def main() -> int:
         raw, content_type, name = Path(args.file).read_bytes(), "", Path(args.file).name
     else:
         raw, content_type, name = download(args.url)
-    lines, fix_notes = prepare(lines_of(raw, name, content_type), args.translate, args.replace, args.start, args.drop)
+    lines, fix_notes = prepare(lines_of(raw, name, content_type), args.translate, args.replace, args.start, args.drop,
+                                args.line_start, args.join)
     articles = split_articles(lines, args.allow_irregular, args.numbered_paragraphs, args.title_below,
                               args.qualified_numbers, args.preamble, args.line_paragraphs)
 

@@ -218,6 +218,23 @@ class ConstitutionTest(unittest.TestCase):
              "6. Budžet", "Godišnji budžet"),
         ])
 
+    def test_prepare_line_start(self):
+        lines = ["Član 6.", "škola ima odgovornost.", "Član 7.", "Svaka škola ima odbor.", "školski odbor bira."]
+        lines, notes = fetch_act.prepare(lines, line_start=[("š", "Š")])
+        self.assertEqual(lines, ["Član 6.", "Škola ima odgovornost.", "Član 7.", "Svaka škola ima odbor.",
+                                 "Školski odbor bira."])
+        self.assertIn("(2×)", notes[0])
+        with self.assertRaises(SystemExit):
+            fetch_act.prepare(["Član 1."], line_start=[("š", "Š")])
+
+    def test_prepare_join(self):
+        lines = ["Član 20.", "Statut predviđa strukturu koju", "čine jedinice.", "Drugi stav."]
+        lines, notes = fetch_act.prepare(lines, join=["Statut predviđa"])
+        self.assertEqual(lines, ["Član 20.", "Statut predviđa strukturu koju čine jedinice.", "Drugi stav."])
+        self.assertEqual(len(notes), 1)
+        with self.assertRaises(SystemExit):
+            fetch_act.prepare(["Član 1.", "Tekst."], join=["Nema"])
+
     def test_prepare_refuses_missing_lines(self):
         with self.assertRaises(SystemExit):
             fetch_act.prepare(["Član 1.", "Tekst."], replace=[("Nema", "")])
