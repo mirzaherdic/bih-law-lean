@@ -87,7 +87,7 @@ ACTS = [
         "slug": "ustav-federacije-bosne-i-hercegovine",
         "title": "Ustav Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, "
-                   "33/04, 71/05, 72/05, 88/08 (amendments I–CIX); amendments CX–CXXXI (79/22, 2023) not applied",
+                   "33/04, 71/05, 72/05, 88/08 (amendments I–CIX); amendments CX–CXXXI (79/22, correction 80/22; 31/23) not applied",
         "consolidated": True,
         # Six articles have no text (repealed; see the notes), so the sequence check needs --allow-irregular.
         "options": ["--qualified-numbers", "--preamble", "Uvjereni da", "--replace", "Član 1090)91)", "Član 10",
@@ -103,7 +103,9 @@ ACTS = [
             "NOT APPLIED: the High Representative's Decision No. 06/22 of 2 October 2022 enacting Amendments "
             "CX–CXXX (Službene novine FBiH 79/22; read only in the OHR's English version, ohr.int "
             "2022_HR_79-22.pdf) and the High Representative's decision of 27 April 2023 unblocking the appointment "
-            "of the FBiH Government (Amendment CXXXI; parlamentfbih.gov.ba holds only a scanned cover letter). "
+            "of the FBiH Government (Amendment CXXXI, Službene novine FBiH 31/23; parlamentfbih.gov.ba holds only a "
+            "scanned cover letter). The HR corrected the Bosnian, Croatian and Serbian texts of Decision 06/22 in "
+            "Službene novine FBiH 80/22 (act lists of sluzbenilist.ba, MH-141). "
             "Their official Bosnian texts have not been read; until they are applied (follow-up issue), any finding "
             "on the House of Peoples, the President and Vice-Presidents, the Government's appointment or "
             "vital-interest procedure must check them first.",
