@@ -45,6 +45,10 @@ MARK_OPEN, MARK_CLOSE = "\ue000", "\ue001"   # private-use characters put around
 PAGE_NUMBER = re.compile(r"^[-–—\s]*((Strana|Stranica|Str\.|Страна|Стр\.)\s*)?\d{1,4}[-–—\s]*$", re.IGNORECASE)
 # Lines that start a new unit and are never joined to the line before.
 ITEM = re.compile(r"^(\(\d+[a-zа-я]?\)|\d+[a-zа-я]?\.\s|[a-zа-шђјљњћџ]\)\s|[-–•▪]\s)")
+# A line that ends inside a cross-reference ("u vezi s članom", "člana 290. stav") goes on with
+# the number on the next line ("45. stav 4."), which would otherwise look like a list item.
+REFERENCE_END = re.compile(r"((?:^|\s)\(?(član|člana|članu|članom|čl\.|stav|stava|stavu|st\.|tačka|tačke|tački|t\.|"
+                           r"члан|члана|члану|чланом|чл\.|став|става|ст\.|тачка|тачке|т\.)|\d+\.\s*(i|и))$")
 
 
 @dataclass
@@ -333,7 +337,12 @@ def drop_footnotes(pages: list[list[Line]]) -> list[list[Line]]:
                        key=lambda line: -line.y)
         if notes and not start.match(notes[0].text):
             notes = []   # small print that does not start with a footnote mark
+        glued = None
+        if not notes:
+            notes, glued = body_size_footnote(lines, body)
         marks = {next(g for g in m.groups() if g).strip() for line in notes if (m := start.match(line.text))}
+        if glued:
+            marks.add(glued)
         for note in notes:
             print(f"pdf: page {number}: footnote dropped: {unmark(note.text)}", file=sys.stderr)
         kept = []
@@ -341,11 +350,38 @@ def drop_footnotes(pages: list[list[Line]]) -> list[list[Line]]:
             if any(line is note for note in notes):
                 continue
             line.text = marked.sub(lambda m: "" if m.group(1).strip() in marks else m.group(0), line.text)
+            if glued:
+                line.text = re.sub(rf"(?<=[^\W\d]){MARK_OPEN}?{glued}{MARK_CLOSE}?(?=[)\s.,;:]|$)", "", line.text, count=1)
             line.text = unmark(line.text).strip()
             if line.text:
                 kept.append(line)
         out.append(kept)
     return out
+
+
+def body_size_footnote(lines: list[Line], body: float) -> tuple[list[Line], str | None]:
+    """A footnote printed in the body size, with a mark that is a plain digit glued to a word.
+
+    Some parlament.ba texts print the note on the consolidation ("Neslužbeni prečišćeni tekst1")
+    in the body size. Taken as a footnote only when all of these hold: it is the last block on
+    the page, separated from the text above by a gap of at least five body sizes, its first line
+    starts with a number glued to a word ("1Neslužbeni"), and a line above ends a word with
+    the same number ("tekst1"). Returns the footnote lines and the mark.
+    """
+    ordered = sorted(lines, key=lambda line: -line.y)
+    for i in range(1, len(ordered)):
+        if ordered[i - 1].y - ordered[i].y < 5 * body:
+            continue
+        m = re.match(r"^(\d{1,2})[^\W\d]", unmark(ordered[i].text))
+        if not m:
+            continue
+        mark = m.group(1)
+        below = ordered[i:]
+        if any(below[k - 1].y - below[k].y >= 5 * body for k in range(1, len(below))):
+            continue   # not the last block on the page
+        if any(re.search(rf"[^\W\d]{mark}(?=[)\s.,;:]|$)", unmark(line.text)) for line in ordered[:i]):
+            return below, mark
+    return [], None
 
 
 def is_heading(text: str) -> bool:
@@ -357,7 +393,9 @@ def joins(a: Line, b: Line, same_page: bool, protect=None) -> bool:
     """Whether line b continues the paragraph of line a."""
     if protect is not None and (protect.match(a.text) or protect.match(b.text)):
         return False
-    if ITEM.match(b.text) or is_heading(a.text) or is_heading(b.text):
+    if ITEM.match(b.text) and not REFERENCE_END.search(a.text.replace(SOFT_HYPHEN, "")):
+        return False
+    if is_heading(a.text) or is_heading(b.text):
         return False
     if a.font_end != b.font_start or abs(a.size - b.size) > 0.1 * a.size:
         return False
