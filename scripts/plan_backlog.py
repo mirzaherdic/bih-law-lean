@@ -95,6 +95,20 @@ def plan() -> list[dict]:
         "procedure sweep, or reject them with a reason (`docs/method.md`). If candidates remain, file "
         "\"Certify: administrative procedure (batch 2)\" with `scripts/queue.py add`.",
         ["MH-61"])
+    # MH-61 covers the state, FBiH and Brčko laws only; MH-58 ingests the bylaws but nothing
+    # extracts or compares them. These two close the administrative procedure sweep.
+    add("admin-extract-bylaws", "Extract norms: administrative procedure bylaws",
+        "Phase 4, administrative procedure, stage 2b. Write `norms.jsonl` for every administrative procedure bylaw "
+        "ingested by MH-58, checked by `scripts/corpus/check_norms.py`, and update the Norms column in "
+        "`corpus/INDEX.md`. If MH-58 filed a follow-up for more bylaws, cover only those already in `corpus/`.",
+        ["MH-58"])
+    add("admin-candidates-rest", "Find candidates: administrative procedure (RS law and bylaws)",
+        "Phase 4, administrative procedure, stage 3, the parts MH-61 left out. Compare the norms of the RS Zakon o "
+        "opštem upravnom postupku within the act (norms from MH-60), and each administrative procedure bylaw against "
+        "the law it implements and within itself. Add every candidate to `findings/findings.json` with all fields; "
+        "record nothing for differences between legal orders. If candidates remain uncertified after the existing "
+        "certify batches, file the next \"Certify: administrative procedure (batch N)\".",
+        ["MH-60", "admin-extract-bylaws"])
 
     for n, (slug, name, acts) in enumerate(DOMAINS):
         k = f"d-{slug}"
