@@ -9,15 +9,17 @@ Writes, under corpus/<jurisdiction>/<slug>/:
   meta.json         title, jurisdiction, rank, gazette, source URL, fetched_at, consolidated
   articles.jsonl    one {"article": "čl. 12", "part": "DIO …", "heading": "(…)", "paragraphs": ["(1) …"]} per line
 
-Formats: HTML (e.g. sluzbenilist.ba /page/akt/…, fbihvlada.gov.ba law pages) and DOCX (e.g.
-narodnaskupstinars.net, also inside a .zip). PDF is not supported yet: the Python standard
-library cannot extract PDF text (see corpus/SOURCES.md).
+Formats: HTML (e.g. sluzbenilist.ba /page/akt/…, fbihvlada.gov.ba law pages), DOCX (e.g.
+narodnaskupstinars.net, also inside a .zip) and PDF with a text layer (e.g. parlament.ba,
+ustavnisud.ba, cantonal gazettes; see pdf_text.py: running headers, footers, page numbers and
+footnotes are dropped, hyphenation at line ends undone). Scanned PDFs are refused (no OCR).
 
 The text is kept as published; only whitespace is normalised. The splitter refuses acts whose
 article numbers are not 1, 2, 3, … in order (e.g. an amending law that quotes new articles),
 unless --allow-irregular is given; check such acts by hand.
 
-Python 3 standard library only. `--file PATH` splits an already downloaded original instead.
+Python 3 standard library, plus the vendored pypdf wheel for PDF (requirements.txt).
+`--file PATH` splits an already downloaded original instead.
 """
 import argparse
 import datetime as dt
@@ -118,8 +120,9 @@ def normalise(text: str) -> list[str]:
 
 def lines_of(raw: bytes, name: str, content_type: str) -> list[str]:
     lower = name.lower()
-    if raw[:4] == b"%PDF" or lower.endswith(".pdf"):
-        raise SystemExit("PDF is not supported yet: the standard library cannot extract PDF text (corpus/SOURCES.md).")
+    if raw[:5] == b"%PDF-" or lower.endswith(".pdf"):
+        from pdf_text import pdf_lines  # noqa: PLC0415 (loads the vendored pypdf only when needed)
+        return normalise("\n".join(pdf_lines(raw, ARTICLE)))
     if raw[:2] == b"PK":
         with zipfile.ZipFile(io.BytesIO(raw)) as z:
             names = z.namelist()

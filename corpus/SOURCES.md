@@ -4,7 +4,8 @@ Where each legal order's official texts can be read for free, and how to fetch t
 Probed from the runner on 2026-12-13 (MH-52) with plain HTTP requests (no login, no JavaScript).
 "Runner access" means: reachable from the runner, and the text downloads without an account.
 
-Fetcher: `scripts/corpus/fetch_act.py` (HTML and DOCX; PDF not yet, see "Gaps").
+Fetcher: `scripts/corpus/fetch_act.py` (HTML, DOCX, and PDF with a text layer through `scripts/corpus/pdf_text.py`;
+scanned PDFs need OCR, see "Gaps"). `python3 scripts/corpus/pdf_text.py FILE.pdf [--raw]` prints a PDF's text.
 
 ## Licence position (all legal orders)
 
@@ -23,7 +24,7 @@ not yet in `corpus/`; ingest it before relying on this point in any finding. Rul
 | Source | URL | Format | Script | Consolidated | Runner access | Notes |
 |---|---|---|---|---|---|---|
 | Službeni glasnik BiH, publisher JP NIO Službeni list BiH | https://www.sluzbenilist.ba/Docs/index/bih | HTML per act; PDF per issue | Latin (bs/hr), Cyrillic (sr) editions | No | **Yes, HTML per act from about 2009/2010** | Issue list: `GET /Docs/Izdanja?godina=YYYY&nivoIzdavanja_FK=1` returns buttons linking `/page/i/<id>` (one issue); each issue page links its acts as `/page/akt/<id>`, full text with no login. Issues before ~2009 list titles only (no act links). Whole-issue PDF `/page/PdfDownload?BrojIzdanja=N&NivoIzdavanja_FK=1&GodinaIzdanja=YYYY` is free for some issues and returns "Nemate prava na pdf fajl" (login) for others. Site search requires login. Language: the HTML is the Bosnian edition; `/Shared/ChangeUserLanguage/BA-HR` or `BA-SR` switches. |
-| Parliamentary Assembly of BiH | https://www.parlament.ba/law/Read?categoryId=3 | PDF (text layer) | Latin | **Yes**: "Neslužbeni prečišćeni tekst" (unofficial consolidated text), about 50 dated entries, several laws in more than one version (criminal code and procedure, VAT, public procurement, civil service, election law, …) | Yes | List paginated with `&page=N`; each `/law/LawDetails?lawId=N` links `/law/DownloadDocument?lawDocumentId=<guid>&langTag=bs` (also `hr`, `sr`). Adopted laws by status: `/law/Read?categoryId=2`, current-term bills `/olaw/GetCurrentLaws`. Needs PDF extraction. |
+| Parliamentary Assembly of BiH | https://www.parlament.ba/law/Read?categoryId=3 | PDF (text layer) | Latin | **Yes**: "Neslužbeni prečišćeni tekst" (unofficial consolidated text), about 50 dated entries, several laws in more than one version (criminal code and procedure, VAT, public procurement, civil service, election law, …) | Yes | List paginated with `&page=N`; each `/law/LawDetails?lawId=N` links `/law/DownloadDocument?lawDocumentId=<guid>&langTag=bs` (also `hr`, `sr`). Adopted laws by status: `/law/Read?categoryId=2`, current-term bills `/olaw/GetCurrentLaws`. PDF extraction works (MH-54). After the base law's last article the consolidated texts quote the final articles of each amending law ("Član 2.", "Član 4.", …), so the splitter reports an irregular sequence there: cut or check by hand (seen in Zakon o plaćama i naknadama u institucijama BiH, version juli 2025: 62 articles, then the amending laws' provisions). Footnotes give the amending act per article. |
 | Constitutional Court of BiH | https://www.ustavnisud.ba/bs/ustav-bosne-i-hercegovine | PDF | Latin (bs/hr/sr/en) | Yes (Constitution with Amendment I) | Yes | Constitution of BiH (Annex 4, Dayton): `/uploads/documents/ustav-bih-bs_1611076095.pdf`. Court decisions on the same site. |
 | Ministry of Justice of BiH, Council of Ministers | https://www.mpr.gov.ba, https://www.vijeceministara.gov.ba | — | — | — | **No**: connection times out from the runner | Not needed while sluzbenilist.ba works. |
 | Office of the High Representative | https://www.ohr.int | HTML | Latin, English | No | Yes | High Representative's decisions imposing or amending laws; cite the gazette where the decision was published. |
@@ -73,9 +74,14 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Gaps (filed as issues or for the owner)
 
-- **PDF text extraction.** The standard library cannot read PDF text and the runner has no
-  `pip` or `pdftotext`. Needed for: state consolidated texts (parlament.ba), the BiH and RS
-  constitutions, Brčko, and every canton. Scanned PDFs (Kanton 10, parts of SBK and BPK) also need OCR.
+- **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
+  `scripts/corpus/pdf_text.py` uses a vendored pypdf wheel (`scripts/corpus/requirements.txt`) and
+  its own layout step (it honours /ActualText, which the BiH Constitution needs for its word spaces).
+  It drops running headers, footers, page numbers and footnotes (listed on stderr; parlament.ba and
+  the RS Constitution put amendment history there) and undoes line-end hyphenation. Checked on the
+  BiH Constitution (ustavnisud.ba), the RS Constitution (narodnaskupstinars.net), a parlament.ba
+  consolidated law and a Kanton Sarajevo Assembly PDF. **Still open: scanned PDFs** (Kanton 10, parts
+  of SBK and BPK) need OCR, which is out of scope for now.
 - **Unreachable from the runner:** mpr.gov.ba, vijeceministara.gov.ba, vladars.rs/vladars.net,
   bdcentral.net (connection timeouts, possibly geo- or network-blocked).
 - **No automatable official source yet:** Unsko-sanski (site under construction), Posavski (Proton

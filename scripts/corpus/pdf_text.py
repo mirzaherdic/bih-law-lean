@@ -1,0 +1,431 @@
+#!/usr/bin/env python3
+"""Text of a PDF with a text layer, as lines for fetch_act.py.
+
+  pdf_text.py FILE.pdf [--raw]      print the lines (--raw: before headers are dropped and lines joined)
+
+pypdf (vendored wheel, pinned in requirements.txt) reads the file's objects, fonts and content
+streams. The glyphs are laid out here rather than with pypdf's extract_text, because that ignores
+/ActualText: InDesign PDFs such as the BiH Constitution draw word spaces and soft hyphens with
+the same glyph and tell them apart only by /ActualText.
+
+Steps:
+  1. glyphs with their positions, /ActualText replacing the glyphs it covers;
+  2. glyphs into lines by baseline, in content-stream order (keeps columns apart);
+  3. running headers, footers and page numbers dropped (same text, digits aside, in the top or
+     bottom margin of many pages, or a bare page number there);
+  4. footnotes and their marks dropped (listed on stderr; see drop_footnotes);
+  5. lines of one paragraph joined; hyphenation at line ends and soft hyphens undone
+     (corpus/README.md allows whitespace and hyphenation changes only).
+
+No OCR: pages without a text layer give no lines, and a PDF without any text is refused.
+"""
+import io
+import math
+import re
+import sys
+import unicodedata
+from dataclasses import dataclass, field
+from pathlib import Path
+
+PYPDF_VERSION = "7.3.1"
+PYPDF_WHEEL = Path(__file__).resolve().parent / "vendor" / f"pypdf-{PYPDF_VERSION}-py3-none-any.whl"
+# The vendored wheel first: this module uses pypdf's Font class, which is not public API.
+sys.path.insert(0, str(PYPDF_WHEEL))
+import pypdf  # noqa: E402
+from pypdf.generic import ContentStream, DictionaryObject, NameObject  # noqa: E402
+from pypdf.generic._font import Font  # noqa: E402
+
+if pypdf.__version__ != PYPDF_VERSION:
+    raise ImportError(f"pdf_text.py needs pypdf {PYPDF_VERSION} from {PYPDF_WHEEL}, got {pypdf.__version__}")
+
+IDENTITY = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
+MARGIN = 0.12            # top and bottom share of the page searched for running headers and footers
+SOFT_HYPHEN = "\u00ad"
+MARK_OPEN, MARK_CLOSE = "\ue000", "\ue001"   # private-use characters put around superscripts
+PAGE_NUMBER = re.compile(r"^[-–—\s]*((Strana|Stranica|Str\.|Страна|Стр\.)\s*)?\d{1,4}[-–—\s]*$", re.IGNORECASE)
+# Lines that start a new unit and are never joined to the line before.
+ITEM = re.compile(r"^(\(\d+[a-zа-я]?\)|\d+[a-zа-я]?\.\s|[a-zа-шђјљњћџ]\)\s|[-–•▪]\s)")
+
+
+@dataclass
+class Piece:
+    """Text drawn at one place: one glyph, or the /ActualText of a marked span."""
+    x0: float
+    x1: float
+    y: float
+    size: float
+    font: str
+    text: str
+
+
+@dataclass
+class Line:
+    x0: float
+    x1: float
+    y: float
+    size: float
+    font_start: str
+    font_end: str
+    text: str
+    chars: dict = field(default_factory=dict)   # characters per font size, for the line's size
+
+
+def mult(m, n):
+    """m × n for PDF matrices [a b c d e f] (row vectors: the point is multiplied from the left)."""
+    a, b, c, d, e, f = m
+    a2, b2, c2, d2, e2, f2 = n
+    return (a * a2 + b * c2, a * b2 + b * d2, c * a2 + d * c2, c * b2 + d * d2,
+            e * a2 + f * c2 + e2, e * b2 + f * d2 + f2)
+
+
+def translate(tx, ty, m):
+    return mult((1.0, 0.0, 0.0, 1.0, tx, ty), m)
+
+
+class PageReader:
+    """Interprets a page's content stream (and its form XObjects) into Pieces."""
+
+    def __init__(self, reader: pypdf.PdfReader):
+        self.reader = reader
+        self.fonts: dict = {}
+        self.pieces: list[Piece] = []
+
+    def font(self, resources, name):
+        """(identity, Font) of a font resource; None (its text is skipped) if it cannot be read."""
+        fonts = (resources.get("/Font") or DictionaryObject()).get_object()
+        ref = fonts.raw_get(name) if name in fonts else None
+        if ref is None:
+            print(f"pdf: font {name} not in the page resources; its text is skipped", file=sys.stderr)
+            return None
+        key = (ref.idnum, ref.generation) if hasattr(ref, "idnum") else id(ref)
+        if key not in self.fonts:
+            try:
+                font = Font.from_font_resource(ref.get_object())
+            except Exception as error:  # noqa: BLE001 (a broken font must not stop the whole act)
+                print(f"pdf: font {name} unreadable ({error}); its text is skipped", file=sys.stderr)
+                self.fonts[key] = None
+            else:
+                # Font identity for joining lines: the base font without the subset prefix ("ABCDEF+").
+                self.fonts[key] = (re.sub(r"^[A-Z]{6}\+", "", font.name), font)
+        return self.fonts[key]
+
+    def page(self, page) -> list[Piece]:
+        self.pieces = []
+        contents = page.get_contents()
+        if contents is not None:
+            self.run(contents.operations, page.get("/Resources") or DictionaryObject(), IDENTITY, 0)
+        return self.pieces
+
+    def run(self, operations, resources, ctm, depth):
+        resources = resources.get_object()
+        gs = {"ctm": ctm, "font": None, "size": 0.0, "Tc": 0.0, "Tw": 0.0, "Tz": 1.0, "TL": 0.0, "Ts": 0.0}
+        stack = []
+        tm = tlm = IDENTITY
+        spans: list = []   # marked-content stack: None, or [actual_text, pieces drawn inside]
+
+        def show(data):
+            nonlocal tm
+            data = data.original_bytes if hasattr(data, "original_bytes") else bytes(data)
+            if gs["font"] is None:
+                return
+            key, font = gs["font"]
+            size, tz = gs["size"], gs["Tz"]
+            codes = font.decode(data)
+            texts = font.get_unicode_characters(codes)
+            default = font.character_widths.get("default", 500.0)
+            single_byte = isinstance(font.encoding, dict)
+            for code, text in zip(codes, texts):
+                width = font.character_widths.get(code, default) / 1000.0
+                start = mult(tm, gs["ctm"])
+                advance = (width * size + gs["Tc"] + (gs["Tw"] if single_byte and code == " " else 0.0)) * tz
+                tm = translate(advance, 0.0, tm)
+                end = mult(tm, gs["ctm"])
+                scale = math.hypot(start[2], start[3]) or 1.0
+                rise = gs["Ts"] * scale
+                piece = Piece(start[4], end[4], start[5] + rise, size * scale, key, clean(text))
+                actual = next((s for s in reversed(spans) if s is not None), None)
+                if actual is not None:
+                    actual[1].append(piece)
+                elif piece.text:
+                    self.pieces.append(piece)
+
+        for operands, op in operations:
+            if op == b"q":
+                stack.append(dict(gs))
+            elif op == b"Q":
+                if stack:
+                    gs = stack.pop()
+            elif op == b"cm":
+                gs["ctm"] = mult(tuple(float(x) for x in operands), gs["ctm"])
+            elif op == b"BT":
+                tm = tlm = IDENTITY
+            elif op == b"Tf":
+                gs["font"] = self.font(resources, operands[0])
+                gs["size"] = float(operands[1])
+            elif op == b"Tc":
+                gs["Tc"] = float(operands[0])
+            elif op == b"Tw":
+                gs["Tw"] = float(operands[0])
+            elif op == b"Tz":
+                gs["Tz"] = float(operands[0]) / 100.0
+            elif op == b"TL":
+                gs["TL"] = float(operands[0])
+            elif op == b"Ts":
+                gs["Ts"] = float(operands[0])
+            elif op in (b"Td", b"TD"):
+                tx, ty = float(operands[0]), float(operands[1])
+                if op == b"TD":
+                    gs["TL"] = -ty
+                tm = tlm = translate(tx, ty, tlm)
+            elif op == b"Tm":
+                tm = tlm = tuple(float(x) for x in operands)
+            elif op == b"T*":
+                tm = tlm = translate(0.0, -gs["TL"], tlm)
+            elif op == b"Tj":
+                show(operands[0])
+            elif op in (b"'", b'"'):
+                if op == b'"':
+                    gs["Tw"], gs["Tc"] = float(operands[0]), float(operands[1])
+                tm = tlm = translate(0.0, -gs["TL"], tlm)
+                show(operands[-1])
+            elif op == b"TJ":
+                for item in operands[0]:
+                    if isinstance(item, (int, float)):
+                        tm = translate(-float(item) / 1000.0 * gs["size"] * gs["Tz"], 0.0, tm)
+                    else:
+                        show(item)
+            elif op in (b"BMC", b"BDC"):
+                spans.append(self.actual_text(operands, resources))
+            elif op == b"EMC":
+                if spans:
+                    span = spans.pop()
+                    if span is not None and span[1]:
+                        self.close_span(span, spans)
+            elif op == b"Do" and depth < 10:
+                xobject = (resources.get("/XObject") or DictionaryObject()).get_object().get(operands[0])
+                xobject = xobject.get_object() if xobject is not None else None
+                if xobject is not None and xobject.get("/Subtype") == "/Form":
+                    matrix = tuple(float(x) for x in xobject.get("/Matrix", IDENTITY))
+                    inner = ContentStream(xobject, self.reader).operations
+                    self.run(inner, xobject.get("/Resources") or resources, mult(matrix, gs["ctm"]), depth + 1)
+
+    def actual_text(self, operands, resources):
+        if len(operands) < 2:
+            return None
+        props = operands[1]
+        if isinstance(props, NameObject):
+            props = (resources.get("/Properties") or DictionaryObject()).get_object().get(props)
+        props = props.get_object() if props is not None else None
+        if isinstance(props, DictionaryObject) and "/ActualText" in props:
+            return [clean(str(props["/ActualText"])), []]
+        return None
+
+    def close_span(self, span, spans):
+        text, drawn = span
+        first = drawn[0]
+        piece = Piece(min(p.x0 for p in drawn), max(p.x1 for p in drawn), first.y, first.size, first.font, text)
+        outer = next((s for s in reversed(spans) if s is not None), None)
+        if outer is not None:
+            outer[1].append(Piece(piece.x0, piece.x1, piece.y, piece.size, piece.font, ""))
+        elif text:
+            self.pieces.append(piece)
+
+
+def clean(text: str) -> str:
+    """Drops control characters, byte order marks and zero-width spaces (not soft hyphens)."""
+    return "".join(c for c in text if unicodedata.category(c) != "Cc" and c not in "\ufeff\u200b")
+
+
+def to_lines(pieces: list[Piece]) -> list[Line]:
+    """Pieces in stream order into lines: same baseline and not moving left, else a new line.
+
+    Superscripts (smaller and raised) stay on their line, wrapped in MARK_OPEN and MARK_CLOSE so
+    that footnote marks can go with their footnotes (drop_footnotes)."""
+    lines: list[Line] = []
+    last_x0 = 0.0
+    for p in pieces:
+        cur = lines[-1] if lines else None
+        size = min(p.size, cur.size) if cur else p.size
+        baseline = cur and abs(p.y - cur.y) <= 0.4 * size
+        superscript = cur and p.size < 0.85 * cur.size and 0 < p.y - cur.y <= 0.6 * cur.size
+        # A line that so far holds only a superscript (a footnote's number) and goes on lower.
+        lowered = (cur and len(cur.text.strip()) <= 3 and p.size > 1.15 * cur.size
+                   and 0 < cur.y - p.y <= 0.6 * p.size and MARK_OPEN not in cur.text)
+        if (baseline or superscript or lowered) and p.x0 >= last_x0 - 0.5 * size:
+            if lowered:
+                cur.text = MARK_OPEN + cur.text.strip() + MARK_CLOSE
+                cur.y, cur.size, cur.font_start, cur.font_end = p.y, p.size, p.font, p.font
+            if p.x0 - cur.x1 > 0.2 * size and not cur.text.endswith(" ") and not p.text.startswith(" "):
+                cur.text += " "
+            cur.text += MARK_OPEN + p.text + MARK_CLOSE if superscript else p.text
+            cur.x1 = max(cur.x1, p.x1)
+            if not superscript:
+                cur.font_end = p.font
+                cur.chars[p.size] = cur.chars.get(p.size, 0) + len(p.text)
+        else:
+            lines.append(Line(p.x0, p.x1, p.y, p.size, p.font, p.font, p.text, {p.size: len(p.text)}))
+        last_x0 = p.x0
+    for line in lines:
+        line.size = max(line.chars, key=line.chars.get)
+        line.text = re.sub(r"\s+", " ", line.text.replace(MARK_CLOSE + MARK_OPEN, "")).strip()
+    return [line for line in lines if unmark(line.text).strip()]
+
+
+def unmark(text: str) -> str:
+    return text.replace(MARK_OPEN, "").replace(MARK_CLOSE, "")
+
+
+def drop_running(pages: list[tuple[float, float, list[Line]]], protect=None) -> list[list[Line]]:
+    """Drops running headers, footers and page numbers.
+
+    pages: (bottom, top, lines) per page. A line in the top or bottom margin goes if it is a bare
+    page number, or if its text with digits masked recurs in the same margin on at least
+    max(2, 30%) of the pages. Lines matching `protect` (article headings) always stay.
+    """
+    def key(line, bottom, top):
+        height = top - bottom
+        if line.y >= top - MARGIN * height:
+            zone = "top"
+        elif line.y <= bottom + MARGIN * height:
+            zone = "bottom"
+        else:
+            return None
+        if protect is not None and protect.match(line.text):
+            return None
+        return zone, re.sub(r"\d+", "#", line.text).casefold()
+
+    counts: dict = {}
+    for bottom, top, lines in pages:
+        for k in {key(line, bottom, top) for line in lines} - {None}:
+            counts[k] = counts.get(k, 0) + 1
+    needed = max(2, math.ceil(0.3 * len(pages)))
+    out = []
+    for bottom, top, lines in pages:
+        kept = []
+        for line in lines:
+            k = key(line, bottom, top)
+            if k is not None and (counts[k] >= needed or PAGE_NUMBER.match(line.text)):
+                continue
+            kept.append(line)
+        out.append(kept)
+    return out
+
+
+def drop_footnotes(pages: list[list[Line]]) -> list[list[Line]]:
+    """Drops footnotes and their marks; other superscripts become plain text.
+
+    Footnotes: the lines below a page's lowest body-size line, in a smaller size (body size: the
+    size with the most characters in the document), the first of them starting with a
+    superscript, a number or "*". A superscript in the text that matches the mark a footnote on
+    the same page starts with is dropped too. Dropped footnotes are listed on stderr: they are
+    editorial notes (amendment history, sources), not the act's text, but worth a look.
+    """
+    marked = re.compile(rf"\s*{MARK_OPEN}([^{MARK_CLOSE}]*){MARK_CLOSE}")
+    start = re.compile(rf"{MARK_OPEN}([^{MARK_CLOSE}]*){MARK_CLOSE}|(\d+)\s|(\*+)")
+    chars: dict = {}
+    for line in (line for lines in pages for line in lines):
+        chars[round(line.size, 1)] = chars.get(round(line.size, 1), 0) + len(line.text)
+    body = max(chars, key=chars.get) if chars else 0.0
+    out = []
+    for number, lines in enumerate(pages, 1):
+        lowest_body = min((line.y for line in lines if line.size >= 0.9 * body), default=0.0)
+        notes = sorted((line for line in lines if line.size < 0.9 * body and line.y < lowest_body),
+                       key=lambda line: -line.y)
+        if notes and not start.match(notes[0].text):
+            notes = []   # small print that does not start with a footnote mark
+        marks = {next(g for g in m.groups() if g).strip() for line in notes if (m := start.match(line.text))}
+        for note in notes:
+            print(f"pdf: page {number}: footnote dropped: {unmark(note.text)}", file=sys.stderr)
+        kept = []
+        for line in lines:
+            if any(line is note for note in notes):
+                continue
+            line.text = marked.sub(lambda m: "" if m.group(1).strip() in marks else m.group(0), line.text)
+            line.text = unmark(line.text).strip()
+            if line.text:
+                kept.append(line)
+        out.append(kept)
+    return out
+
+
+def is_heading(text: str) -> bool:
+    letters = [c for c in text if c.isalpha()]
+    return len(letters) >= 3 and all(c.isupper() for c in letters)
+
+
+def joins(a: Line, b: Line, same_page: bool, protect=None) -> bool:
+    """Whether line b continues the paragraph of line a."""
+    if protect is not None and (protect.match(a.text) or protect.match(b.text)):
+        return False
+    if ITEM.match(b.text) or is_heading(a.text) or is_heading(b.text):
+        return False
+    if a.font_end != b.font_start or abs(a.size - b.size) > 0.1 * a.size:
+        return False
+    if same_page and not 0 < a.y - b.y <= 1.7 * a.size:
+        return False
+    hyphenated = a.text.endswith(SOFT_HYPHEN) or re.search(r"\w-$", a.text)
+    return bool(hyphenated) or b.text[:1].islower() or not re.search(r"[.:;!?]$", a.text)
+
+
+def join(a: str, b: str) -> str:
+    if a.endswith(SOFT_HYPHEN):
+        return a[:-1] + b
+    if re.search(r"[^\W\d_]-$", a) and b[:1].islower():
+        return a[:-1] + b
+    return a + " " + b
+
+
+def paragraphs(pages: list[list[Line]], protect=None) -> list[str]:
+    out: list[str] = []
+    previous = None
+    for lines in pages:
+        for i, line in enumerate(lines):
+            if previous is not None and joins(previous, line, i > 0, protect):
+                out[-1] = join(out[-1], line.text)
+            else:
+                out.append(line.text)
+            previous = line
+    return [text.replace(SOFT_HYPHEN, "") for text in out]
+
+
+def page_lines(raw: bytes) -> list[tuple[float, float, list[Line]]]:
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    if reader.is_encrypted:
+        reader.decrypt("")
+    interpreter = PageReader(reader)
+    pages = []
+    for page in reader.pages:
+        box = page.mediabox
+        pages.append((float(box.bottom), float(box.top), to_lines(interpreter.page(page))))
+    if not any(lines for _, _, lines in pages):
+        raise SystemExit("the PDF has no text layer (scanned?); OCR is out of scope")
+    return pages
+
+
+def pdf_lines(raw: bytes, protect=None) -> list[str]:
+    """The text of a PDF as paragraph lines, running headers and footers dropped."""
+    return paragraphs(drop_footnotes(drop_running(page_lines(raw), protect)), protect)
+
+
+def main() -> int:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("file")
+    parser.add_argument("--raw", action="store_true", help="lines per page as laid out, nothing dropped or joined")
+    args = parser.parse_args()
+    raw = Path(args.file).read_bytes()
+    if args.raw:
+        for number, (_, _, lines) in enumerate(page_lines(raw), 1):
+            print(f"--- page {number}")
+            for line in lines:
+                print(f"{line.y:7.1f} {line.font_start:>12} {line.text}")
+        return 0
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from fetch_act import ARTICLE  # noqa: PLC0415
+    for line in pdf_lines(raw, ARTICLE):
+        print(line)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
