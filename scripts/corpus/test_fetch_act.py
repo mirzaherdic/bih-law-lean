@@ -6,6 +6,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
+import doc_text
 import fetch_act
 import pdf_text
 
@@ -68,6 +69,84 @@ class SplitTest(unittest.TestCase):
             fetch_act.split_articles(lines)
         self.assertEqual(len(fetch_act.split_articles(lines, allow_irregular=True)), 3)
 
+    def test_titles_of_a_procedure_law(self):
+        """Part and chapter titles, numbered and lettered section titles as in the ZUP texts."""
+        lines = ["ZAKON O UPRAVNOM POSTUPKU", "PRVI DIO", "OPĆE ODREDBE", "I - OSNOVNA NAČELA",
+                 "1. Važenje Zakona", "Član 1.", "Tekst jedan.", "Drugi red.", "Umetnuti naslov",
+                 "„Član 1a", "Umetnuti član.“",
+                 "XVI - POSEBNI SLUČAJEVI PONIŠTAVANJA, UKIDANJA I MIJENJANJA", "RJEŠENJA",
+                 "4. Posebni slučajevi dostavljanja pismena", "a) Dostavljanje punomoćniku", "Član 2.",
+                 "Tekst dva u vezi s članom", "b) Promjena stana", "Član 3.", "(brisano)",
+                 "Član 3a.", "5. Upravna stvar", "(1) Upravna stvar je stvar.",
+                 "DRUGI DIO - PRVOSTEPENI POSTUPAK", "XI - POSTUPAK", "A. OPĆA NAČELA", "Član 4.",
+                 "Ovaj zakon stupa na snagu.", "***", "“Službeni glasnik BiH“, broj 1/16", "Član 9.", "Kraj."]
+        articles = fetch_act.split_articles(lines)
+        self.assertEqual(articles, [
+            {"article": "čl. 1", "part": "PRVI DIO - OPĆE ODREDBE / I - OSNOVNA NAČELA",
+             "section": "1. Važenje Zakona", "paragraphs": ["Tekst jedan.\nDrugi red."]},
+            {"article": "čl. 1a", "part": "PRVI DIO - OPĆE ODREDBE / I - OSNOVNA NAČELA",
+             "section": "1. Važenje Zakona", "heading": "Umetnuti naslov", "paragraphs": ["Umetnuti član."]},
+            {"article": "čl. 2", "part": "PRVI DIO - OPĆE ODREDBE / XVI - POSEBNI SLUČAJEVI PONIŠTAVANJA, "
+             "UKIDANJA I MIJENJANJA RJEŠENJA", "section": "4. Posebni slučajevi dostavljanja pismena / "
+             "a) Dostavljanje punomoćniku", "paragraphs": ["Tekst dva u vezi s članom"]},
+            {"article": "čl. 3", "part": "PRVI DIO - OPĆE ODREDBE / XVI - POSEBNI SLUČAJEVI PONIŠTAVANJA, "
+             "UKIDANJA I MIJENJANJA RJEŠENJA", "section": "4. Posebni slučajevi dostavljanja pismena / "
+             "b) Promjena stana", "paragraphs": ["(brisano)"]},
+            {"article": "čl. 3a", "part": "PRVI DIO - OPĆE ODREDBE / XVI - POSEBNI SLUČAJEVI PONIŠTAVANJA, "
+             "UKIDANJA I MIJENJANJA RJEŠENJA", "section": "5. Upravna stvar",
+             "paragraphs": ["(1) Upravna stvar je stvar."]},
+            {"article": "čl. 4", "part": "DRUGI DIO - PRVOSTEPENI POSTUPAK / XI - POSTUPAK / A. OPĆA NAČELA",
+             "paragraphs": ["Ovaj zakon stupa na snagu."]},
+        ])
+
+    def test_legacy_doc(self):
+        raw = legacy_doc("ZAKON\rČlan 1.\rU članu 20. dodaje se tačka 4.\x13 PAGE \x147\x15\rČlan 2.\rKraj.\r")
+        self.assertEqual(doc_text.doc_text(raw).split("\n")[:5],
+                         ["ZAKON", "Član 1.", "U članu 20. dodaje se tačka 4.7", "Član 2.", "Kraj."])
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as z:
+            z.writestr("Zakon.doc", raw)
+        articles = fetch_act.split_articles(fetch_act.lines_of(buffer.getvalue(), "a.zip", ""))
+        self.assertEqual([a["article"] for a in articles], ["čl. 1", "čl. 2"])
+
+
+def legacy_doc(content: str) -> bytes:
+    """A minimal Word 97 file: an OLE container (512-byte sectors) with a WordDocument stream
+    holding the text as UTF-16 and a 0Table stream holding a one-piece table."""
+    import struct
+    text = content.encode("utf-16-le")
+    word = bytearray(4096)
+    struct.pack_into("<HH", word, 0, 0xA5EC, 0xC1)
+    struct.pack_into("<H", word, 0x0A, 0)          # flags: 0Table, not encrypted
+    word[1024:1024 + len(text)] = text
+    plc = struct.pack("<II", 0, len(content)) + struct.pack("<HIH", 0, 1024, 0)
+    clx = b"\x02" + struct.pack("<I", len(plc)) + plc
+    table = bytearray(4096)
+    table[:len(clx)] = clx
+    struct.pack_into("<II", word, 0x01A2, 0, len(clx))
+    # Sectors: 0 FAT, 1 directory, 2-9 WordDocument, 10-17 0Table.
+    fat = [0xFFFFFFFD, 0xFFFFFFFE] + list(range(3, 10)) + [0xFFFFFFFE] + list(range(11, 18)) + [0xFFFFFFFE]
+    fat += [0xFFFFFFFF] * (128 - len(fat))
+
+    def entry(name, kind, start, size, child=0xFFFFFFFF, right=0xFFFFFFFF):
+        n = (name + "\0").encode("utf-16-le")
+        e = bytearray(128)
+        e[:len(n)] = n
+        struct.pack_into("<HBB", e, 64, len(n), kind, 1)
+        struct.pack_into("<III", e, 68, 0xFFFFFFFF, right, child)
+        struct.pack_into("<II", e, 116, start, size)
+        return bytes(e)
+
+    directory = (entry("Root Entry", 5, 0xFFFFFFFE, 0, child=1) + entry("WordDocument", 2, 2, 4096, right=2)
+                 + entry("0Table", 2, 10, 4096) + bytes(128))
+    header = bytearray(512)
+    header[:8] = doc_text.OLE_MAGIC
+    struct.pack_into("<HHHH", header, 24, 0x3E, 3, 0xFFFE, 9)
+    struct.pack_into("<H", header, 32, 6)
+    struct.pack_into("<IIIIIIII", header, 44, 1, 1, 0, 4096, 0xFFFFFFFE, 0, 0xFFFFFFFE, 0)
+    struct.pack_into("<109I", header, 76, 0, *([0xFFFFFFFF] * 108))
+    return bytes(header) + struct.pack("<128I", *fat) + directory + bytes(word) + bytes(table)
+
 
 
 class PdfTest(unittest.TestCase):
@@ -91,6 +170,19 @@ class PdfTest(unittest.TestCase):
         self.assertNotIn("SLUŽBENE NOVINE KANTONA PROBA Broj 3 - Strana 2", lines)
         self.assertFalse(any("Izmjena" in line for line in lines), "footnote kept")
         self.assertEqual(lines[0], "ZAKON O PROBI")
+
+    def test_body_size_footnote_and_reference_join(self):
+        """parlament.ba style: a note in the body size, its mark a plain digit glued to a word;
+        a cross-reference broken before the article number."""
+        def line(y, text):
+            return pdf_text.Line(72, 500, y, 12.0, "F", "F", text, {12.0: len(text)})
+        page = [line(760, "(Neslužbeni prečišćeni tekst1)"), line(700, "Član 1."),
+                line(680, "Tekst se odnosi na član"), line(665, "45. stav 4. ovog zakona."),
+                line(200, "1Neslužbeni prečišćeni tekst sadrži Zakon o probi"), line(186, "(“Službeni glasnik BiH“, broj 1/02).")]
+        kept = pdf_text.drop_footnotes([page])[0]
+        self.assertEqual([l.text for l in kept][:2], ["(Neslužbeni prečišćeni tekst)", "Član 1."])
+        self.assertEqual(len(kept), 4)
+        self.assertEqual(pdf_text.paragraphs([kept])[2], "Tekst se odnosi na član 45. stav 4. ovog zakona.")
 
     def test_scanned_pdf_is_refused(self):
         with self.assertRaises(SystemExit):
