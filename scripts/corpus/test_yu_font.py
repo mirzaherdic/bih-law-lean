@@ -1,0 +1,85 @@
+"""Offline tests for yu_font.py: python3 -m unittest discover -s scripts/corpus"""
+import unittest
+
+import fetch_act
+import yu_font
+from pdf_text import Line
+
+
+def line(x0: float, x1: float, text: str, y: float = 0.0) -> Line:
+    return Line(x0, x1, y, 9.0, "F", "F", text)
+
+
+class Decode(unittest.TestCase):
+    def test_letters(self):
+        self.assertEqual(yu_font.decode("Slu`beni glasnik, ~lan, re{ewe, ku}a, |ak, qudi, buxet"),
+                         "Službeni glasnik, član, rešenje, kuća, đak, ljudi, budžet")
+
+    def test_capitals(self):
+        self.assertEqual(yu_font.decode("^lan 1. @alba [ef ]uprija \\or|e"), "Član 1. Žalba Šef Ćuprija Đorđe")
+
+    def test_digraph_capitals(self):
+        # Nj/Lj at the start of a word in small letters, NJ/LJ inside words in capitals.
+        self.assertEqual(yu_font.decode("Wegov Qubqana"), "Njegov Ljubljana")
+        self.assertEqual(yu_font.decode("O PROGLA[EWU ZAKONA"), "O PROGLAŠENJU ZAKONA")
+        self.assertEqual(yu_font.decode("BAWA LUKA, QUDI"), "BANJA LUKA, LJUDI")
+        self.assertEqual(yu_font.decode("STRANKA I WENO ZASTUPAWE"), "STRANKA I NJENO ZASTUPANJE")
+
+    def test_roman_numerals_stay(self):
+        self.assertEqual(yu_font.decode("Glava XIX"), "Glava XIX")
+
+    def test_decoded_heading_matches_article_pattern(self):
+        self.assertTrue(fetch_act.ARTICLE.match(yu_font.decode("^lan 22.")))
+
+    def test_counts(self):
+        self.assertEqual(yu_font.decode_counts("re{ewe {"), {"{": 2, "w": 1})
+
+
+class Paragraphs(unittest.TestCase):
+    """Two columns (left edge 58, right edge 284; left edge 298, right edge 524), first-line indent 14."""
+
+    def page(self):
+        return [
+            line(156.0, 186.0, "Član 1."),                                         # centred heading
+            line(72.0, 284.0, "Prvi stav počinje uvučeno i završava rečenicu."),     # paragraph start
+            line(58.0, 284.0, "Druga rečenica istog stava počinje na rubu i ide"),   # continues
+            line(58.0, 150.0, "dalje."),
+            line(72.0, 284.0, "Drugi stav."),
+            line(69.0, 273.0, "c) Dostavljanje državnim organima, preduzećima i"),  # centred two-line title
+            line(122.0, 210.0, "drugim pravnim licima"),
+            line(394.0, 428.0, "Član 2."),
+            line(312.0, 524.0, "Tekst u desnom stupcu koji se na-"),
+            line(298.0, 524.0, "stavlja u sledeći red."),
+            line(298.0, 524.0, "I još jedan red pune širine u desnom stupcu."),
+            line(298.0, 524.0, "I još jedan red pune širine u desnom stupcu, opet."),
+        ]
+
+    def test_indent_starts_paragraph_and_sentence_end_does_not(self):
+        out = yu_font.paragraphs([self.page()], fetch_act.ARTICLE)
+        texts = [t for t, _ in out]
+        self.assertEqual(texts[1], "Prvi stav počinje uvučeno i završava rečenicu. Druga rečenica istog stava "
+                                   "počinje na rubu i ide dalje.")
+        self.assertEqual(texts[2], "Drugi stav.")
+
+    def test_centred_title_lines_join(self):
+        out = yu_font.paragraphs([self.page()], fetch_act.ARTICLE)
+        self.assertIn(("c) Dostavljanje državnim organima, preduzećima i drugim pravnim licima", True), out)
+
+    def test_headings_and_hyphenation(self):
+        out = yu_font.paragraphs([self.page()], fetch_act.ARTICLE)
+        self.assertEqual(out[0], ("Član 1.", True))
+        self.assertIn(("Član 2.", True), out)
+        self.assertTrue(out[-1][0].startswith("Tekst u desnom stupcu koji se nastavlja u sledeći red. I još"))
+
+    def test_paragraph_continues_on_next_page(self):
+        first = [line(72.0, 284.0, "Stav koji prelazi"), line(58.0, 284.0, "na sledeću stranu i"),
+                 line(58.0, 284.0, "ovde se ne završava")]
+        second = [line(58.0, 284.0, "nego tek ovde."), line(72.0, 284.0, "Novi stav."),
+                  line(58.0, 284.0, "Nastavak novog stava.")]
+        texts = [t for t, _ in yu_font.paragraphs([first, second], fetch_act.ARTICLE)]
+        self.assertEqual(texts, ["Stav koji prelazi na sledeću stranu i ovde se ne završava nego tek ovde.",
+                                 "Novi stav. Nastavak novog stava."])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -40,6 +40,12 @@ the source does not number paragraphs (RS Constitution), each line that is not a
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 
+Where no official consolidated text exists, the act is the original gazette text with each amending act applied by
+`scripts/corpus/amend.py` from an edit list in `scripts/corpus/amendments/<jurisdiction>-<act-slug>.json` (one entry per
+change, naming the amending provision; checked on every run), and `meta.json` says `"consolidated": false` with notes on
+how each amendment was read (MH-57: `scripts/corpus/rs_zoup.py` rebuilds the RS Zakon o opštem upravnom postupku). Text
+inserted by an amendment keeps the amendment's wording, so an amended article can mix ekavian and ijekavian forms.
+
 `norms.jsonl` lines:
 
 ```json
