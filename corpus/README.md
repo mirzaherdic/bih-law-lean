@@ -28,7 +28,15 @@ division titles, outermost first, joined by " / ": `PRVI DIO - OPĆE ODREDBE / I
 `section` (a numbered title over one or more articles, as in the administrative procedure laws:
 `3. Rok za žalbu`, or `4. … / a) …` with a lettered sub-title) and `heading` (the article's own
 title) appear only when the act has them; `paragraphs` keep the act's text, one entry per numbered
-paragraph, list items joined by newlines. `meta.json` may carry `notes`: which amendments a
+paragraph, list items joined by newlines.
+
+Constitutions add a few entries and id forms (MH-55): the preamble is the entry `"article": "preambula"`;
+annexes and amendments printed after the articles are `"Aneks I"` (or `"Aneks"`) and `"Amandman I"`; the BiH
+Constitution numbers articles in Roman numerals (`čl. IV`, paragraphs `"1. Kontinuitet\n…"` as it cites
+"član IV, stav 4"); the FBiH Constitution numbers them anew in each chapter and lettered section and cites
+them so (`čl. IV.B.7`, `čl. IX.11f`), and text under a section title outside any article is `čl. VI.A`. Where
+the source does not number paragraphs (RS Constitution), each line that is not a list item is one paragraph.
+`meta.json` `articles` counts numbered articles only. `meta.json` may carry `notes`: which amendments a
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 

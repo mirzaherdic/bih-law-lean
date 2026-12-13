@@ -24,6 +24,13 @@ The text is kept as published; only whitespace is normalised. The splitter refus
 article numbers are not 1, 2, 3, … in order (e.g. an amending law that quotes new articles),
 unless --allow-irregular is given; check such acts by hand.
 
+Constitutions (scripts/corpus/constitutions.py has the commands used): a preamble (--preamble) becomes
+the entry "preambula"; annexes ("Aneks I") and amendments printed after the articles ("AMANDMAN I.")
+become entries of their own; Roman article numbers give ids "čl. IV"; --qualified-numbers gives
+"čl. IV.B.7" for articles numbered anew per chapter and section (FBiH); --numbered-paragraphs,
+--line-paragraphs and --title-below fit other paragraph layouts. Extraction artefacts are corrected
+with --from, --drop, --replace and --translate, and every correction is written to meta.json notes.
+
 Python 3 standard library, plus the vendored pypdf wheel for PDF (requirements.txt).
 `--file PATH` splits an already downloaded original instead.
 """
@@ -46,18 +53,36 @@ USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) bih-law-corpus (+https://github.co
 JURISDICTION = re.compile(r"^(state|fbih|rs|brcko|canton-[a-z-]+)$")
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
-# "Član 12.", "Članak 12.", "Члан 12.", "Član 12a.", "Član 12. (Naslov)" on a line of its own.
+# "Član 12.", "Članak 12.", "Члан 12.", "Član 12a.", "Član 12. (Naslov)" on a line of its own; the BiH
+# Constitution numbers its articles in Roman numerals ("Član IV").
 # Unofficial consolidations (e.g. Brčko District) put amended articles in quotation marks: „Član 1
-ARTICLE = re.compile(r"^([„“\"]?)(Član|Članak|Члан|ČLAN|ČLANAK|ЧЛАН)\s+(\d+)\s*([a-zа-я]?)\s*\.?\s*(\(.*\))?$")
+ARTICLE = re.compile(r"^([„“\"]?)(Član|Članak|Члан|ČLAN|ČLANAK|ЧЛАН)\s+(\d+|[IVXLC]+)\s*([a-zа-я]?)\s*\.?\s*(\(.*\))?$")
+# The title on the heading's own line, without a full stop after the number (Brčko Statute): "Član 1 Osnovni principi".
+ARTICLE_INLINE = re.compile(r"^()(Član|Članak|Члан)\s+(\d+)([a-zа-я]?)\s+([A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:]*)$")
+# Annexes and amendments printed after the last article: "Aneks I", "A N E K S U S T A V A …", "AMANDMAN I."
+ANNEX = re.compile(r"^(?:(?:Aneks|ANEKS|Анекс|АНЕКС)\s+([IVX]+)\.?|A N E K S\b.*)$")
+AMENDMENT = re.compile(r"^(?:AMANDMAN|Amandman|АМАНДМАН|Амандман)\s+([IVXLC]+)\.?$")
 PARAGRAPH = re.compile(r"^\((\d+)\)\s*")
-# Signature block after the last article: "Broj 01,02-02-1-1031/23", "PSBiH broj 123/23", "Број: …".
-SIGNATURE = re.compile(r"^(PSBiH\s+)?(Broj|Број|Br\.)\s*:?\s*\S*\d")
+# Paragraphs numbered "1.", "2." (BiH Constitution, "član IV, stav 4"), with --numbered-paragraphs and in annexes.
+NUMBERED_PARAGRAPH = re.compile(r"^\d{1,2}\.\s*[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ„“\"]")
+# List items that stay in their paragraph with --line-paragraphs: "1. odlučuje …", "1) …", "a) …", "- …", "(I) …".
+LIST_ITEM = re.compile(r"^(\d{1,2}\.\s*[a-zа-шčćžšđђјљњћџ]|\d{1,2}\)\s|[a-zа-шђјљњћџ]\)\s|[-–•▪]\s|\([IVX]+\)\s)")
+# Signature block after the last article: "Broj 01,02-02-1-1031/23", "PSBiH broj 123/23", "PSBiH, broj 327/09", "Број: …".
+SIGNATURE = re.compile(r"^(PSBiH,?\s+[Bb]roj|Broj|Број|Br\.)\s*:?\s*\S*\d")
+# --qualified-numbers (FBiH Constitution): articles are numbered anew in each chapter ("I.", "II .", "VII") and
+# lettered section ("A. OPĆE ODREDBE", "VI.A. GRADSKE VLASTI"), and cited as "član IV.B.7".
+QUALIFIER_CHAPTER = re.compile(r"^([IVXL]+)\s*\.?\s+\S")
+QUALIFIER_LETTER = re.compile(r"^(?:([IVXL]+)\s*\.\s*)?([A-D])\.\s+\S")
+# A lettered section with its own chapter number and no articles, only text ("VI.A. GRADSKE VLASTI").
+QUALIFIED_SECTION = re.compile(r"^([IVXL]+)\s*\.\s*([A-D])\.\s+\S")
 # Part, chapter and section titles between articles.
 DIVISION = re.compile(r"^(DIO|GLAVA|POGLAVLJE|ODJELJAK|ДИО|ГЛАВА|ПОГЛАВЉЕ|ОДЈЕЉАК|Dio|Glava|Poglavlje|Odjeljak)\b")
 # Levels of division titles, outermost first: parts ("PRVI DIO", "DIO PRVI", "ПРВИ ДЕО"),
-# chapters ("GLAVA II", "II - UPRAVNI POSTUPAK", "I. OSNOVNA NAČELA") and sections ("ODJELJAK A").
+# chapters ("GLAVA II", "II - UPRAVNI POSTUPAK", "I. OSNOVNA NAČELA", "II LjUDSKA PRAVA") and sections ("ODJELJAK A").
 PART = re.compile(r"\b(DIO|DEO|DIJEL|ДИО|ДЕО|Dio|Deo)\b")
-CHAPTER = re.compile(r"^(GLAVA|POGLAVLJE|ГЛАВА|ПОГЛАВЉЕ|Glava|Poglavlje|Г л а в а|G l a v a)\b|^[IVXLC]+\s*(\.|\s-|\s–|$)")
+CHAPTER = re.compile(r"^(GLAVA|POGLAVLJE|ГЛАВА|ПОГЛАВЉЕ|Glava|Poglavlje|Г л а в а|G l a v a)\b"
+                     r"|^(?![CL][.)]\s)[IVXLC]+\s*(\.(?!\s*\d)|\s-|\s–|$|\s+[A-ZČĆŽŠĐ][A-ZČĆŽŠĐj]|\s+[A-ZČĆŽŠĐ] [A-ZČĆŽŠĐ] [A-ZČĆŽŠĐ])")
+# (not "VII.4. (2).", a wrapped reference; "VII M E Đ U N A R O D N I O D N O S I" is spaced out)
 SECTION_DIVISION = re.compile(r"^(ODJELJAK|ОДЈЕЉАК|Odjeljak)\b")
 # Numbered titles over one or more articles, as in the administrative procedure laws: "4. Načelo zakonitosti".
 NUMBERED_TITLE = re.compile(r"^\d{1,2}[a-zа-я]?\.\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?]*$")
@@ -162,7 +187,65 @@ def lines_of(raw: bytes, name: str, content_type: str) -> list[str]:
     raise SystemExit(f"unknown format for {name} ({content_type})")
 
 
-def split_articles(lines: list[str], allow_irregular: bool = False) -> list[dict]:
+def heading_of(line: str):
+    """(quoted, number, suffix, heading) of an article heading line, or None."""
+    m = ARTICLE.match(line) or ARTICLE_INLINE.match(line)
+    if not m:
+        return None
+    return bool(m.group(1)), m.group(3), m.group(4), m.group(5) or ""
+
+
+def entry_of(line: str):
+    """The id of an annex or amendment heading ("Aneks I", "Aneks", "Amandman I"), or None."""
+    m = ANNEX.match(line)
+    if m:
+        return "Aneks" + (f" {m.group(1)}" if m.group(1) else "")
+    m = AMENDMENT.match(line)
+    if m:
+        return f"Amandman {m.group(1)}"
+    return None
+
+
+def roman(text: str) -> int:
+    values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    total = 0
+    for i, c in enumerate(text):
+        v = values[c]
+        total += -v if i + 1 < len(text) and values[text[i + 1]] > v else v
+    return total
+
+
+def split_preamble(lines: list[str], start: str) -> tuple[list[str], list[str]]:
+    """Takes the preamble out of the lines: from the first line starting with `start` to the next title or
+    article heading. A line that does not start with a capital letter continues the previous paragraph."""
+    for i, line in enumerate(lines):
+        if line.startswith(start):
+            break
+    else:
+        raise SystemExit(f"preamble start {start!r} not found")
+    end = i
+    while end < len(lines) and not (end > i and (heading_of(lines[end]) or is_title(lines[end]))):
+        end += 1
+    paragraphs: list[str] = []
+    for line in lines[i:end]:
+        if paragraphs and not re.match(r"[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ„“\"]", line):
+            paragraphs[-1] += "\n" + line
+        else:
+            paragraphs.append(line)
+    return lines[:i] + lines[end:], paragraphs
+
+
+def split_articles(lines: list[str], allow_irregular: bool = False, numbered_paragraphs: bool = False,
+                   title_below: bool = False, qualified: bool = False, preamble_start: str = "",
+                   line_paragraphs: bool = False) -> list[dict]:
+    """Splits an act's lines into articles (and preamble, annexes, amendments; corpus/README.md).
+
+    numbered_paragraphs: paragraphs are numbered "1.", "2." instead of "(1)"; such lines are not section titles.
+    title_below: the line under each article heading is the article's title (BiH Constitution).
+    qualified: articles are numbered anew per chapter and lettered section; ids become "čl. IV.B.7".
+    line_paragraphs: paragraphs are not numbered; each line that is not a list item starts one (RS Constitution).
+    preamble_start: the opening words of the preamble, which becomes the entry "preambula".
+    """
     for marker in END_MARKERS:
         for i, line in enumerate(lines):
             if line.startswith(marker):
@@ -172,28 +255,49 @@ def split_articles(lines: list[str], allow_irregular: bool = False) -> list[dict
         if line == "***" and AMENDMENT_TAIL.match(lines[i + 1]):
             lines = lines[:i]
             break
-    starts = [i for i, line in enumerate(lines) if ARTICLE.match(line)]
-    if not starts:
+    preamble: list[str] = []
+    if preamble_start:
+        lines, preamble = split_preamble(lines, preamble_start)
+    starts = [i for i, line in enumerate(lines) if heading_of(line) or entry_of(line)
+              or (qualified and opens_section_text(lines, i))]
+    if not any(heading_of(lines[i]) for i in starts):
         raise SystemExit("no article headings (Član/Članak/Члан N.) found")
-    articles = []
-    titles = Titles()
-    preamble = trailing_titles(lines[:starts[0]])[1]
-    while preamble and not is_marked_title(preamble[0]):
-        preamble = preamble[1:]   # the act's own title in capitals, not a division
-    titles.add(preamble)
+    articles = [{"article": "preambula", "paragraphs": preamble}] if preamble else []
+    titles = Titles(numbered_paragraphs, qualified)
+    before = trailing_titles(lines[:starts[0]], numbered_paragraphs)[1]
+    while before and not is_marked_title(before[0]):
+        before = before[1:]   # the act's own title in capitals, not a division
+    titles.add(before)
     carried = ""   # a title for the next article found at the end of this one
+    in_annexes = False
     for k, start in enumerate(starts):
         end = starts[k + 1] if k + 1 < len(starts) else len(lines)
-        m = ARTICLE.match(lines[start])
-        quoted = bool(m.group(1))
-        number = m.group(3) + m.group(4)
-        heading = m.group(5) or carried
-        carried = ""
+        found = heading_of(lines[start])
+        entry = None if found else entry_of(lines[start])
+        in_annexes = in_annexes or bool(entry)
         body = lines[start + 1:end]
-        if (not heading and len(body) > 1 and body[0].startswith("(") and body[0].endswith(")")
-                and not PARAGRAPH.match(body[0])):
+        if found:
+            quoted, number, suffix, heading = found
+            number += suffix
+            heading = heading or carried
+        else:
+            quoted, number, heading = False, "", ""
+        carried = ""
+        if not found and not entry:   # text under a chapter or section title, outside articles ("VI.A. GRADSKE VLASTI")
+            leading = [lines[start]]
+            while body and is_section_title(body[0]):
+                leading.append(body.pop(0))
+            titles.add(leading)
+        elif entry and not title_below:
+            while body and is_division(body[0]) and not NUMBERED_PARAGRAPH.match(body[0]):
+                heading = (heading + " " + body.pop(0)).strip()   # "INSTRUMENTI … / KOJI IMAJU …" in capitals
+        if title_below and not heading and len(body) > 1 and not starts_paragraph(body[0], True):
             heading, body = body[0], body[1:]
-        if len(body) > 1 and NUMBERED_TITLE.match(body[0]) and not is_division(body[0]):
+        if (not heading and len(trailing_titles(body, numbered_paragraphs)[0]) > 1 and body[0].startswith("(")
+                and body[0].endswith(")") and not PARAGRAPH.match(body[0])):   # not "(brisan Amandmanom C)" alone
+            heading, body = body[0], body[1:]
+        if (found and not numbered_paragraphs and len(body) > 1 and NUMBERED_TITLE.match(body[0])
+                and not is_division(body[0])):
             titles.section = body[0]   # an inserted article that carries its own title below the heading
             body = body[1:]
         if k + 1 == len(starts):
@@ -201,24 +305,30 @@ def split_articles(lines: list[str], allow_irregular: bool = False) -> list[dict
                 if SIGNATURE.match(line):
                     body = body[:i]
                     break
-        body, following = trailing_titles(body)
-        following_number = ARTICLE.match(lines[starts[k + 1]]) if k + 1 < len(starts) else None
-        if (not following and following_number and following_number.group(4) and len(body) > 1
+        following: list[str] = []
+        if not in_annexes:
+            body, following = trailing_titles(body, numbered_paragraphs)
+        following_number = heading_of(lines[starts[k + 1]]) if k + 1 < len(starts) else None
+        if (found and not following and following_number and following_number[2] and len(body) > 1
                 and INSERTED_TITLE.match(body[-1]) and re.search(r"[.;:]$", body[-2])):
             carried = body.pop()   # unnumbered title of an inserted article ("Pripremni postupak" over čl. 131a)
         if quoted and body and body[-1][-1:] in "“”\"":
             body[-1] = body[-1][:-1].rstrip()
         paragraphs: list[str] = []
         for line in body:
-            if PARAGRAPH.match(line) or not paragraphs:
+            if (starts_paragraph(line, numbered_paragraphs or bool(entry)) or not paragraphs
+                    or (line_paragraphs and not LIST_ITEM.match(line))):
                 paragraphs.append(line)
             else:
                 paragraphs[-1] += "\n" + line
-        article = {"article": f"čl. {number}"}
-        if titles.part():
-            article["part"] = titles.part()
-        if titles.section:
-            article["section"] = titles.section
+        if entry:
+            article = {"article": entry}
+        else:
+            article = {"article": "čl. " + ".".join(filter(None, [titles.qualifier() if qualified else "", number]))}
+            if titles.part():
+                article["part"] = titles.part()
+            if titles.section:
+                article["section"] = titles.section
         if heading:
             article["heading"] = heading
         article["paragraphs"] = paragraphs
@@ -232,6 +342,30 @@ def split_articles(lines: list[str], allow_irregular: bool = False) -> list[dict
     return articles
 
 
+def is_section_title(line: str) -> bool:
+    return is_title(line) or bool(QUALIFIED_SECTION.match(line))
+
+
+def opens_section_text(lines: list[str], i: int) -> bool:
+    """With --qualified-numbers: whether line i is the first of a run of titles naming a chapter or a lettered
+    section ("IV. S T R U K T U R A …", "A. ZAKONODAVSTVO", "VI.A. GRADSKE VLASTI") that is followed by text
+    before the next article heading; that text becomes the entry "čl. IV.A"."""
+    line = lines[i]
+    if not (QUALIFIED_SECTION.match(line) or (is_division(line) and (QUALIFIER_CHAPTER.match(line)
+                                                                     or QUALIFIER_LETTER.match(line)))):
+        return False
+    if i > 0 and is_section_title(lines[i - 1]):
+        return False
+    j = i + 1
+    while j < len(lines) and is_section_title(lines[j]):
+        j += 1
+    return j < len(lines) and not heading_of(lines[j]) and not entry_of(lines[j])
+
+
+def starts_paragraph(line: str, numbered: bool) -> bool:
+    return bool(PARAGRAPH.match(line) or (numbered and NUMBERED_PARAGRAPH.match(line)))
+
+
 MARKER_WORDS = {"DIO", "DEO", "DIJEL", "ДИО", "ДЕО", "Dio", "Deo", "GLAVA", "Glava", "ГЛАВА", "Глава", "POGLAVLJE",
                 "Poglavlje", "ПОГЛАВЉЕ", "ODJELJAK", "Odjeljak", "ОДЈЕЉАК", "PRVI", "DRUGI", "TREĆI", "ČETVRTI",
                 "PETI", "ŠESTI", "SEDMI", "OSMI", "DEVETI", "DESETI", "ПРВИ", "ДРУГИ", "ТРЕЋИ", "ЧЕТВРТИ", "ПЕТИ",
@@ -241,35 +375,69 @@ MARKER_WORDS = {"DIO", "DEO", "DIJEL", "ДИО", "ДЕО", "Dio", "Deo", "GLAVA"
 class Titles:
     """The division titles and the numbered section title in force at the current article."""
 
-    def __init__(self) -> None:
+    def __init__(self, numbered_paragraphs: bool = False, qualified: bool = False) -> None:
         self.levels = ["", "", ""]   # part, chapter, section division
         self.section = ""
+        self.numbered_paragraphs = numbered_paragraphs
+        self.qualified = qualified
+        self.chapter = ""   # for --qualified-numbers: "IV"
+        self.letter = ""    # "B"
 
     def part(self) -> str:
         return " / ".join(t for t in self.levels if t)
+
+    def qualifier(self) -> str:
+        return ".".join(filter(None, [self.chapter, self.letter]))
+
+    def qualify(self, title: str) -> None:
+        """Follows the chapter number and section letter of a title line (for --qualified-numbers)."""
+        if not self.qualified:
+            return
+        m = QUALIFIER_LETTER.match(title)
+        if m:
+            if m.group(1) and self.chapter and m.group(1) != self.chapter:
+                print(f"warning: section title {title!r} names chapter {m.group(1)} inside chapter {self.chapter}; "
+                      f"kept {self.chapter}", file=sys.stderr)
+            self.letter = m.group(2)
+            return
+        m = QUALIFIER_CHAPTER.match(title)
+        if m and (not self.chapter or roman(m.group(1)) > roman(self.chapter)):
+            self.chapter, self.letter = m.group(1), ""
 
     def add(self, titles: list[str]) -> None:
         pending = None   # level of a title line that holds only its marker ("PRVI DIO", "Glava I")
         previous = None  # level of the division title just before, for titles wrapped over two lines
         for t in titles:
             t = re.sub(r"\b([GГ]) ([lл]) ([aа]) ([vв]) ([aа])\b", r"\1\2\3\4\5", t)   # "G l a v a I"
+            self.qualify(t)
+            if QUALIFIED_SECTION.match(t):   # "VI.A. GRADSKE VLASTI": a section of chapter VI
+                self.levels[2], self.section = t, ""
+                pending = previous = None
+                continue
             if LETTER_TITLE.match(t):
                 self.section = self.section.split(" / ")[0] + " / " + t if self.section else t
                 pending = previous = None
                 continue
-            if NUMBERED_TITLE.match(t) and not is_division(t):
+            if NUMBERED_TITLE.match(t) and not is_division(t) and not self.numbered_paragraphs:
                 self.section = t
                 pending = previous = None
                 continue
-            if PART.search(t):
+            wrapped = previous is not None and re.match(r"^[IVXLC]+\s+[A-ZČĆŽŠĐ]", t)   # "… DRŽAVLJANSTVO" / "I GRAĐANSKA PRAVA"
+            if PART.search(t) and not wrapped:
                 level = 0
-            elif CHAPTER.match(t):
-                level = 1
-            elif SECTION_DIVISION.match(t) or LETTER_DIVISION.match(t):
+            elif CHAPTER.match(t) and not wrapped:
+                level = 2 if re.match(r"(POGLAVLJE|ПОГЛАВЉЕ|Poglavlje)\b", t) and re.match(r"(GLAVA|ГЛАВА|Glava)\b", self.levels[1]) else 1
+            elif (SECTION_DIVISION.match(t) or LETTER_DIVISION.match(t)) and not wrapped:
                 level = 2
             elif previous is not None:
                 self.levels[previous] += (" - " if pending is not None else " ") + t
                 pending = None
+                continue
+            elif self.qualified and self.levels[1]:
+                # an unnumbered title inside a chapter ("PARLAMENT FEDERACIJE" under "IV. … / A. ZAKONODAVSTVO")
+                deepest = 2 if self.levels[2] else 1
+                self.levels[deepest] += " / " + t
+                self.section = ""
                 continue
             else:
                 level = 1
@@ -291,42 +459,105 @@ def is_marked_title(line: str) -> bool:
                 or NUMBERED_TITLE.match(line) or LETTER_TITLE.match(line))
 
 
-def is_title(line: str) -> bool:
+def is_title(line: str, numbered_paragraphs: bool = False) -> bool:
+    if numbered_paragraphs and NUMBERED_PARAGRAPH.match(line):
+        return False
     return is_division(line) or bool(NUMBERED_TITLE.match(line) or LETTER_TITLE.match(line) or CHAPTER.match(line))
 
 
-def trailing_titles(body: list[str]) -> tuple[list[str], list[str]]:
+def trailing_titles(body: list[str], numbered_paragraphs: bool = False) -> tuple[list[str], list[str]]:
     """Splits the division and section titles off the end of an article's lines."""
     i = len(body)
-    while i > 0 and is_title(body[i - 1]):
+    while i > 0 and is_title(body[i - 1], numbered_paragraphs):
+        if (i > 1 and (LETTER_TITLE.match(body[i - 1]) or NUMBERED_TITLE.match(body[i - 1]))
+                and re.search(r"[,;:]$", body[i - 2])):
+            break   # the last item of a list ("a) Ustavni sud," / "b) Vrhovni sud"), not a title
         i -= 1
     return body[:i], body[i:]
 
 
 def is_division(line: str) -> bool:
-    """A part/chapter/section title: starts with DIO/GLAVA/…, or is written in capitals only."""
+    """A part/chapter/section title: starts with DIO/GLAVA/…, or is written in capitals only
+    (the digraphs Lj, Nj, Dž count as capitals: "II LjUDSKA PRAVA I SLOBODE")."""
     if DIVISION.match(line):
         return True
-    letters = [c for c in line if c.isalpha()]
+    if re.search(r"\d", line) and re.fullmatch(r"[IVXLC\d\s.,;()]+", line):
+        return False   # a wrapped cross-reference: "VII.4. (2)."
+    letters = [c for c in re.sub(r"(?<=[LNЛН])j|(?<=D)ž", "", line) if c.isalpha()]
     return len(letters) >= 3 and all(c.isupper() for c in letters)
 
 
+def count_articles(articles: list[dict]) -> int:
+    """Numbered articles only: not the preamble, annexes, amendments or text outside articles ("čl. VI.A")."""
+    return sum(bool(re.match(r"čl\. ((.+\.)?\d+[a-zа-я]?|[IVXLC]+)$", a["article"])) for a in articles)
+
+
 def check_sequence(articles: list[dict]) -> list[str]:
+    """Article numbers run 1, 2, 3, … (I, II, III, …), anew for each qualifier ("čl. IV.B.1"); letters (12a)
+    follow their number. The preamble, annexes, amendments and article-less sections are not numbered."""
     problems = []
-    previous = 0
+    previous, last = 0, "čl. 0"
+    qualifier = None
     for a in articles:
-        m = re.match(r"čl\. (\d+)([a-zа-я]?)$", a["article"])
-        n, suffix = int(m.group(1)), m.group(2)
-        if suffix:
-            if n != previous:
-                problems.append(f"{a['article']} does not follow čl. {previous}")
-        elif n != previous + 1:
-            problems.append(f"{a['article']} follows čl. {previous}")
-        else:
-            previous = n
         if not a["paragraphs"]:
             problems.append(f"{a['article']} has no text")
+        m = re.match(r"čl\. (?:(?:(.+)\.)?(\d+)|([IVXLC]+))([a-zа-я]?)$", a["article"])
+        if not m:
+            continue
+        if m.group(1) != qualifier:
+            qualifier, previous = m.group(1), 0
+        n = int(m.group(2)) if m.group(2) else roman(m.group(3))
+        if m.group(4):
+            if n != previous:
+                problems.append(f"{a['article']} does not follow {last}")
+        elif n != previous + 1:
+            problems.append(f"{a['article']} follows {last}")
+        else:
+            previous = n
+        last = a["article"]
     return problems
+
+
+def prepare(lines: list[str], translate: tuple[str, str] | None = None, replace: list[tuple[str, str]] = (),
+            start: str = "", drop: list[tuple[str, str]] = ()) -> tuple[list[str], list[str]]:
+    """Corrections of the extracted text before splitting, each reported as a note for meta.json:
+    translate  (FROM, TO) characters a PDF font maps to wrong code points ("ţ" for "ž"), all lines
+    replace    (OLD, NEW) a whole line OLD becomes NEW: lines split at newlines in NEW, nothing if NEW is empty
+    start      the text starts at the first line equal to this (skips a table of contents)
+    drop       (START, END) lines from the first line starting with START up to the next line starting with END
+    """
+    notes = []
+    if translate:
+        source, target = translate
+        if len(source) != len(target):
+            raise SystemExit("--translate needs two strings of the same length")
+        table = str.maketrans(source, target)
+        counts = {c: sum(line.count(c) for line in lines) for c in source}
+        lines = [line.translate(table) for line in lines]
+        pairs = ", ".join(f"'{a}' to '{b}' ({counts[a]}×)" for a, b in zip(source, target) if counts[a])
+        notes.append(f"Characters the PDF's fonts map to wrong code points were corrected: {pairs}.")
+    for old, new in replace:
+        hits = [i for i, line in enumerate(lines) if line == old]
+        if not hits:
+            raise SystemExit(f"--replace: no line {old!r}")
+        for i in reversed(hits):
+            lines[i:i + 1] = [part.strip() for part in new.split("\n") if part.strip()]
+        what = "removed" if not new.strip() else "replaced by " + " / ".join(repr(x.strip()) for x in new.split("\n"))
+        notes.append(f"Extracted line {old!r} {what} ({len(hits)}×).")
+    if start:
+        if start not in lines:
+            raise SystemExit(f"--from: no line {start!r}")
+        i = lines.index(start)
+        notes.append(f"The text is read from the line {start!r}; the {i} lines before it (title page, contents) are skipped.")
+        lines = lines[i:]
+    for first, last in drop:
+        i = next((n for n, line in enumerate(lines) if line.startswith(first)), None)
+        j = next((n for n, line in enumerate(lines) if i is not None and n > i and line.startswith(last)), None)
+        if i is None or j is None:
+            raise SystemExit(f"--drop: no line starting with {first!r} followed by one starting with {last!r}")
+        notes.append(f"Lines {first!r} … up to {last!r} ({j - i} lines) are left out.")
+        lines = lines[:i] + lines[j:]
+    return lines, notes
 
 
 def download(url: str) -> tuple[bytes, str, str]:
@@ -361,6 +592,27 @@ def main() -> int:
     parser.add_argument("--force", action="store_true", help="overwrite an existing articles.jsonl")
     parser.add_argument("--note", action="append", default=[],
                         help="a note for meta.json (repeatable): which amendments the text includes, checks made, quirks")
+    layout = parser.add_argument_group("layout (constitutions)")
+    layout.add_argument("--preamble", metavar="WORDS", default="",
+                        help='opening words of the preamble, kept as the entry "preambula"')
+    layout.add_argument("--numbered-paragraphs", action="store_true",
+                        help='paragraphs are numbered "1.", "2." (BiH Constitution), not "(1)"')
+    layout.add_argument("--line-paragraphs", action="store_true",
+                        help="paragraphs are not numbered: each line that is not a list item starts one (RS Constitution)")
+    layout.add_argument("--title-below", action="store_true",
+                        help="the line under each article heading is the article's title (BiH Constitution)")
+    layout.add_argument("--qualified-numbers", action="store_true",
+                        help='articles are numbered anew per chapter and lettered section: ids "čl. IV.B.7" (FBiH Constitution)')
+    fixes = parser.add_argument_group("corrections of the extracted text (each is recorded in meta.json notes)")
+    fixes.add_argument("--from", dest="start", metavar="LINE", default="",
+                       help="start at the first line equal to LINE (skips a table of contents)")
+    fixes.add_argument("--drop", nargs=2, action="append", default=[], metavar=("START", "END"),
+                       help="leave out the lines from one starting with START up to the next starting with END")
+    fixes.add_argument("--replace", nargs=2, action="append", default=[], metavar=("OLD", "NEW"),
+                       help="replace the whole line OLD (an extraction artefact) by NEW; a newline in NEW splits it, "
+                            "an empty NEW removes the line")
+    fixes.add_argument("--translate", nargs=2, metavar=("FROM", "TO"),
+                       help="map characters a PDF font encodes wrongly, e.g. --translate ţĉĈ žčČ")
     args = parser.parse_args()
     if not JURISDICTION.match(args.jurisdiction):
         parser.error("jurisdiction must be state, fbih, rs, brcko or canton-<name>")
@@ -374,7 +626,9 @@ def main() -> int:
         raw, content_type, name = Path(args.file).read_bytes(), "", Path(args.file).name
     else:
         raw, content_type, name = download(args.url)
-    articles = split_articles(lines_of(raw, name, content_type), args.allow_irregular)
+    lines, fix_notes = prepare(lines_of(raw, name, content_type), args.translate, args.replace, args.start, args.drop)
+    articles = split_articles(lines, args.allow_irregular, args.numbered_paragraphs, args.title_below,
+                              args.qualified_numbers, args.preamble, args.line_paragraphs)
 
     (folder / "raw").mkdir(parents=True, exist_ok=True)
     (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
@@ -386,15 +640,16 @@ def main() -> int:
         "source_urls": [args.url],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": args.consolidated,
-        "articles": len(articles),
+        "articles": count_articles(articles),
     }
-    if args.note:
-        meta["notes"] = args.note
+    if args.note or fix_notes:
+        meta["notes"] = args.note + fix_notes
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:
             out.write(json.dumps(article, ensure_ascii=False) + "\n")
-    print(f"{folder.relative_to(ROOT)}: {len(articles)} articles")
+    extra = len(articles) - meta["articles"]
+    print(f"{folder.relative_to(ROOT)}: {meta['articles']} articles" + (f" and {extra} other entries" if extra else ""))
     return 0
 
 

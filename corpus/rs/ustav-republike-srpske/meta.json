@@ -1,0 +1,22 @@
+{
+  "title": "Ustav Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "constitution",
+  "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf"
+  ],
+  "fetched_at": "2026-12-13T19:59:11Z",
+  "consolidated": true,
+  "articles": 142,
+  "notes": [
+    "Text: National Assembly of RS (narodnaskupstinars.net, /la/akti/ustav), consolidated Constitution in Latin script with amendments up to CXXI applied; its first footnote lists Službeni glasnik RS 21/92 – prečišćeni tekst … 117/05. Per-article footnotes naming the amendment that replaced, added or deleted each provision are dropped (pypdf extraction, listed on stderr).",
+    "Later amendments: the OHR's English consolidated translation (ohr.int, 2024-RS-Constitution.pdf) lists Službeni glasnik RS 27/08 and 48/11 (Amendment CXXII: in čl. 79 'dva' becomes 'dva do četiri' potpredsjednika). This text's čl. 79 already reads 'dva do četiri', so CXXII is in substance applied; what 27/08 changed was not found (the OHR list names no amendment for it). Not checked against the gazette (slglasnik.org needs a login).",
+    "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item ('1)', '1.', '-') is a paragraph. In čl. 68 the sentence 'Odredbe tačke 3. ovog člana se ne odnose …', inserted inside the list, starts a paragraph that also holds items 4) to 18).",
+    "The two transitional paragraphs printed after čl. 138a without an article heading ('Od datuma usvajanja amandmana …', 'Nakon sljedećih opštinskih izbora …') carry the footnote 'Amandman XCI'; they are the entry 'Amandman XCI', not paragraphs of čl. 138a.",
+    "Deleted articles keep the source's marker as their text, e.g. čl. 47 '(brisan na osnovu tačke 7. Amandmana LVII)'. The source's own footnote on čl. 15 st. 5 says 'privatno lice' is a technical error for 'pritvoreno lice'; the text is kept as published.",
+    "Extracted line '71 Član 94. Ustava dopunjen je tačkama 3, 4. i 5. Amandmana XLI' removed (1×).",
+    "Extracted line '(numeracija je izvršena po odgovarajućem redoslijedu – vidjeti Predgovor- prim. aut.)' removed (2×).",
+    "Extracted line 'Od datuma usvajanja amandmana na Ustave entiteta, Ustavna komisija Republike Srpske (koju je formirao Visoki predstavnik) će se pridržavati principa sadržanih u ovom dokumentu.' replaced by 'Amandman XCI' / 'Od datuma usvajanja amandmana na Ustave entiteta, Ustavna komisija Republike Srpske (koju je formirao Visoki predstavnik) će se pridržavati principa sadržanih u ovom dokumentu.' (1×)."
+  ]
+}
