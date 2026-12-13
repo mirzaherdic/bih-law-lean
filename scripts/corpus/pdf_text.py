@@ -44,7 +44,7 @@ SOFT_HYPHEN = "\u00ad"
 MARK_OPEN, MARK_CLOSE = "\ue000", "\ue001"   # private-use characters put around superscripts
 PAGE_NUMBER = re.compile(r"^[-–—\s]*((Strana|Stranica|Str\.|Страна|Стр\.)\s*)?\d{1,4}[-–—\s]*$", re.IGNORECASE)
 # Lines that start a new unit and are never joined to the line before.
-ITEM = re.compile(r"^(\(\d+[a-zа-я]?\)|\d+[a-zа-я]?\.\s|[a-zа-шђјљњћџ]\)\s|[-–•▪]\s)")
+ITEM = re.compile(r"^(\(\d+[a-zа-я]?\)|\d+[a-zа-я]?\.\s|\d{1,2}\)\s|[a-zа-шђјљњћџ][).]\s|[ivx]{1,4}\.\s|[-–•▪]\s)")
 # A line that ends inside a cross-reference ("u vezi s članom", "člana 290. stav") goes on with
 # the number on the next line ("45. stav 4."), which would otherwise look like a list item.
 REFERENCE_END = re.compile(r"((?:^|\s)\(?(član|člana|članu|članom|čl\.|stav|stava|stavu|st\.|tačka|tačke|tački|t\.|"

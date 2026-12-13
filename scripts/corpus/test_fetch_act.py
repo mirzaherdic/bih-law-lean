@@ -110,6 +110,113 @@ class SplitTest(unittest.TestCase):
         self.assertEqual([a["article"] for a in articles], ["čl. 1", "čl. 2"])
 
 
+class ConstitutionTest(unittest.TestCase):
+    """The layouts of the four constitutional acts (MH-55)."""
+
+    def test_bih_constitution(self):
+        """Roman article numbers, a title under each heading, paragraphs numbered "1.", a preamble,
+        annexes and an amendment printed after them, a table of contents and declarations left out."""
+        lines = ["Ustav", "Član I", "Bosna i Hercegovina", "Aneks I", "Sporazumi", "AMANDMAN I.",
+                 "USTAV", "PREAMBULA", "Oslanjajući se na dostojanstvo,", "Podsjećajući se na Ženevu 26. 9.",
+                 "1995. godine,", "Bošnjaci, Hrvati i Srbi utvrđuju Ustav:",
+                 "Član I", "Bosna i Hercegovina", "1. Kontinuitet", "Država nastavlja postojanje.",
+                 "2. Sastav", "Dva entiteta:", "a) Federacija,", "b) Republika Srpska.",
+                 "Član II", "Ljudska prava", "Uvodni stav.", "1. Prava", "Tekst.",
+                 "Aneks I", "Dodatni sporazumi", "1. Konvencija (1948)", "10.Konvencija (1984)",
+                 "Izjava u ime Republike", "Za Republiku", "AMANDMAN I.", "NA USTAV",
+                 "Iza člana VI.3. dodaje se novi član VI.4.", "PSBiH, broj 327/09", "26. marta 2009."]
+        lines, notes = fetch_act.prepare(lines, start="USTAV", drop=[("Izjava u ime Republike", "AMANDMAN I.")])
+        self.assertEqual(len(notes), 2)
+        articles = fetch_act.split_articles(lines, numbered_paragraphs=True, title_below=True,
+                                            preamble_start="Oslanjajući se")
+        self.assertEqual(articles, [
+            {"article": "preambula", "paragraphs": ["Oslanjajući se na dostojanstvo,",
+                                                    "Podsjećajući se na Ženevu 26. 9.\n1995. godine,",
+                                                    "Bošnjaci, Hrvati i Srbi utvrđuju Ustav:"]},
+            {"article": "čl. I", "heading": "Bosna i Hercegovina",
+             "paragraphs": ["1. Kontinuitet\nDržava nastavlja postojanje.",
+                            "2. Sastav\nDva entiteta:\na) Federacija,\nb) Republika Srpska."]},
+            {"article": "čl. II", "heading": "Ljudska prava", "paragraphs": ["Uvodni stav.", "1. Prava\nTekst."]},
+            {"article": "Aneks I", "heading": "Dodatni sporazumi",
+             "paragraphs": ["1. Konvencija (1948)", "10.Konvencija (1984)"]},
+            {"article": "Amandman I", "heading": "NA USTAV", "paragraphs": ["Iza člana VI.3. dodaje se novi član VI.4."]},
+        ])
+        self.assertEqual(fetch_act.count_articles(articles), 2)
+
+    def test_fbih_constitution(self):
+        """Articles numbered anew per chapter and lettered section ("čl. IV.B.1"), text under a section title
+        outside articles, spaced-out chapter titles, unnumbered titles inside a chapter."""
+        lines = ["I. U S P O S T A V LJ A NJ E", "Član 1", "Tekst.", "Član 2", "Tekst.",
+                 "IV. S T R U K T U R A V L A S T I", "A. ZAKONODAVSTVO", "a) Vlast vrše domovi.",
+                 "PARLAMENT FEDERACIJE", "1. Predstavnički dom", "Član 1", "(1) Tekst.",
+                 "B. IZVRŠNA VLAST", "Član 1", "(1) Sudovi su:", "a) Ustavni sud,", "b) Vrhovni sud",
+                 "VI. O P Ć I N E", "Član 1", "Prema članu", "VII.4. (2).", "VI.A. GRADSKE VLASTI", "(1) Grad.",
+                 "V. B. Organizacija Sarajevo", "1. Grad Sarajevo.",
+                 "VII M E Đ U N A R O D N I O D N O S I", "Član 1", "Tekst."]
+        articles = fetch_act.split_articles(lines, qualified=True)
+        self.assertEqual([(a["article"], a.get("part"), a.get("section")) for a in articles], [
+            ("čl. I.1", "I. U S P O S T A V LJ A NJ E", None),
+            ("čl. I.2", "I. U S P O S T A V LJ A NJ E", None),
+            ("čl. IV.A", "IV. S T R U K T U R A V L A S T I / A. ZAKONODAVSTVO", None),
+            ("čl. IV.A.1", "IV. S T R U K T U R A V L A S T I / A. ZAKONODAVSTVO / PARLAMENT FEDERACIJE",
+             "1. Predstavnički dom"),
+            ("čl. IV.B.1", "IV. S T R U K T U R A V L A S T I / B. IZVRŠNA VLAST", None),
+            ("čl. VI.1", "VI. O P Ć I N E", None),
+            ("čl. VI.A", "VI. O P Ć I N E / VI.A. GRADSKE VLASTI", None),
+            ("čl. VI.B", "VI. O P Ć I N E / V. B. Organizacija Sarajevo", None),
+            ("čl. VII.1", "VII M E Đ U N A R O D N I O D N O S I", None),
+        ])
+        self.assertEqual(articles[4]["paragraphs"], ["(1) Sudovi su:\na) Ustavni sud,\nb) Vrhovni sud"])
+        self.assertEqual(articles[5]["paragraphs"], ["Prema članu\nVII.4. (2)."])
+        self.assertEqual(fetch_act.count_articles(articles), 6)
+        self.assertEqual(fetch_act.check_sequence(articles), [])
+
+    def test_rs_constitution(self):
+        """Unnumbered paragraphs (one per line), chapter titles "I OSNOVNE ODREDBE" and "II LjUDSKA PRAVA",
+        a deleted article followed by a chapter title, an extraction artefact removed."""
+        lines = ["USTAV", "REPUBLIKE SRPSKE", "Poštujući volju naroda, donosi", "USTAV", "REPUBLIKE SRPSKE",
+                 "I OSNOVNE ODREDBE", "Član 1.", "Prvi stav.", "Drugi stav:", "1) tačka;", "- alineja.",
+                 "Član 2.", "(brisan Amandmanom C)", "71 Član 2. dopunjen je", "II LjUDSKA PRAVA I SLOBODE",
+                 "Član 3.", "Tekst."]
+        lines, notes = fetch_act.prepare(lines, replace=[("71 Član 2. dopunjen je", "")])
+        self.assertEqual(notes, ["Extracted line '71 Član 2. dopunjen je' removed (1×)."])
+        articles = fetch_act.split_articles(lines, line_paragraphs=True, preamble_start="Poštujući volju")
+        self.assertEqual(articles, [
+            {"article": "preambula", "paragraphs": ["Poštujući volju naroda, donosi"]},
+            {"article": "čl. 1", "part": "I OSNOVNE ODREDBE",
+             "paragraphs": ["Prvi stav.", "Drugi stav:\n1) tačka;\n- alineja."]},
+            {"article": "čl. 2", "part": "I OSNOVNE ODREDBE", "paragraphs": ["(brisan Amandmanom C)"]},
+            {"article": "čl. 3", "part": "II LjUDSKA PRAVA I SLOBODE", "paragraphs": ["Tekst."]},
+        ])
+
+    def test_brcko_statute(self):
+        """Headings with the title on the same line, characters a PDF font maps wrongly, a section title printed
+        on the heading's line, GLAVA titles wrapped over lines and POGLAVLJE under GLAVA."""
+        lines = ["U namjeri da doprinese miru, donosi se Statut:", "STATUT", "GLAVA I", "OPĆE ODREDBE",
+                 "Ĉlan 1 Osnovni principi", "(1) Distrikt je jedinica.", "GLAVA II", "PREBIVALIŠTE, DRŢAVLJANSTVO",
+                 "I GRAĐANSKA PRAVA", "POGLAVLJE A: OPĆE ODREDBE", "Ĉlan 2 Prebivalište", "Tekst.",
+                 "6. Budţet Ĉlan 3 Godišnji budţet", "Tekst o budţetu."]
+        lines, notes = fetch_act.prepare(lines, translate=("ţŢĈ", "žŽČ"),
+                                         replace=[("6. Budžet Član 3 Godišnji budžet", "6. Budžet\nČlan 3 Godišnji budžet")])
+        self.assertTrue(notes[0].startswith("Characters the PDF's fonts map to wrong code points were corrected: "
+                                            "'ţ' to 'ž' (3×), 'Ţ' to 'Ž' (1×), 'Ĉ' to 'Č' (3×)."))
+        articles = fetch_act.split_articles(lines, preamble_start="U namjeri da")
+        self.assertEqual([(a["article"], a.get("part"), a.get("section"), a.get("heading")) for a in articles], [
+            ("preambula", None, None, None),
+            ("čl. 1", "GLAVA I - OPĆE ODREDBE", None, "Osnovni principi"),
+            ("čl. 2", "GLAVA II - PREBIVALIŠTE, DRŽAVLJANSTVO I GRAĐANSKA PRAVA / POGLAVLJE A: OPĆE ODREDBE", None,
+             "Prebivalište"),
+            ("čl. 3", "GLAVA II - PREBIVALIŠTE, DRŽAVLJANSTVO I GRAĐANSKA PRAVA / POGLAVLJE A: OPĆE ODREDBE",
+             "6. Budžet", "Godišnji budžet"),
+        ])
+
+    def test_prepare_refuses_missing_lines(self):
+        with self.assertRaises(SystemExit):
+            fetch_act.prepare(["Član 1.", "Tekst."], replace=[("Nema", "")])
+        with self.assertRaises(SystemExit):
+            fetch_act.prepare(["Član 1.", "Tekst."], start="USTAV")
+
+
 def legacy_doc(content: str) -> bytes:
     """A minimal Word 97 file: an OLE container (512-byte sectors) with a WordDocument stream
     holding the text as UTF-16 and a 0Table stream holding a one-piece table."""
