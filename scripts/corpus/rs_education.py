@@ -6,27 +6,28 @@ each law, checked word by word against its gazette page, with its amending laws 
 
 No official consolidated text of these laws exists (the gazette's own e-RP database is paid), so for each act this
 recipe:
-  1. splits the Assembly's adopted text (DOCX in a ZIP, narodnaskupstinars.net) with fetch_act.py
-     (--word-numbering: the paragraph and item numbers are Word list numbering; --title-above: article titles stand
-     above "Član N.");
+  1. splits the Assembly's adopted text (DOCX or legacy .doc in a ZIP, narodnaskupstinars.net) with fetch_act.py's
+     splitter (word_numbering: the paragraph and item numbers of a DOCX are Word list numbering; title_above: article
+     titles stand above "Član N."); a legacy .doc loses Word's list numbers, which "labels_from_gazette" restores
+     from the gazette page (restore_labels);
   2. compares it word by word with the gazette page of the original act (Cyrillic, transliterated; whitespace,
      hyphens, case and punctuation ignored) and applies CORRECTIONS where the gazette's wording differs; any other
      difference stops the run;
-  3. checks every text an amending law inserts against both the Assembly's adopted text of the amending law and its
-     gazette page, then applies the edits in scripts/corpus/amendments/rs-<slug>.json with amend.py;
+  3. checks every text an amending law inserts against the Assembly's adopted text of the amending law and its
+     gazette page (where one was found), then applies the edits in scripts/corpus/amendments/rs-<slug>.json with amend.py;
   4. writes corpus/rs/<slug>/{meta.json,articles.jsonl} ("consolidated": false).
 
 --offline uses the originals already in the act's raw/ folder. --compare prints every word difference between the
 Assembly's text and the gazette page, including the extraction artefacts the check ignores.
 
-MH-240: Zakon o visokom obrazovanju (67/20, 107/24). MH-241 and MH-242 (primary and secondary education) can add
-entries to ACTS.
+MH-240: Zakon o visokom obrazovanju (67/20, 107/24). MH-241: Zakon o osnovnom vaspitanju i obrazovanju (81/22, 59/26).
+MH-242 (secondary education) can add an entry to ACTS.
 """
 import argparse
+import datetime as dt
 import difflib
 import json
 import re
-import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -36,10 +37,57 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
 import amend  # noqa: E402
-from fetch_act import USER_AGENT, check_sequence, count_articles, lines_of  # noqa: E402
+from fetch_act import ARTICLE, USER_AGENT, check_sequence, count_articles, lines_of, split_articles  # noqa: E402
 from rs_zoup import latin  # noqa: E402
 
 ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/"
+
+NOTES_OSNOVNO = [
+    "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid), so the "
+    "text is the original act (Službeni glasnik Republike Srpske 81/22, 25 August 2022, in force on the eighth day "
+    "after publication, čl. 207) with the Zakon o izmjenama i dopunama Zakona o osnovnom vaspitanju i obrazovanju "
+    "(59/26, 26 June 2026, in force on the eighth day after publication, 7 articles) applied by hand (MH-241), as "
+    "recorded edit by edit in scripts/corpus/amendments/rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json and rebuilt "
+    "by scripts/corpus/rs_education.py.",
+    "Which act: the issue that asked for this text named the earlier law (44/17, amended 31/18 and 84/19). 81/22 čl. "
+    "206 repealed that law ('Zakon o osnovnom obrazovanju i vaspitanju', 'br. 44/17, 31/18, 84/19, 35/20 i 63/20'), "
+    "and 59/26, the amending law the National Assembly's list shows last, amends 81/22 (its čl. 1 cites 'broj 81/22'). "
+    "So the law in force is 81/22 with 59/26, and 44/17 is not ingested.",
+    "No other amendment: 59/26 čl. 1 cites the act as 'broj 81/22' alone, and so does a Government decision of 18 June "
+    "2026 in the same gazette issue 59/26 (copy on pravosudje.ba). The National Assembly's list of adopted laws "
+    "(full-text filters 'osnovnom vaspitanju', 'vaspitanju' and 'osnovno'; the newest laws, up to gazette 78/26 of 21 "
+    "August 2026; checked 2026-12-13) shows no other law amending this act; '100/25', which a ministry document cites "
+    "next to 59/26, is the new Zakon o predškolskom vaspitanju i obrazovanju. Before promulgation, the Council for the "
+    "Protection of Vital Interest of the Constitutional Court of Republika Srpska found the Bosniak caucus's "
+    "vital-interest request 'nije prihvatljiv' (decision UV-3/22, Službeni glasnik 80/22, as the promulgation decree "
+    "in 81/22 says); no decision annulling a provision was found (the court's search form does not answer automated "
+    "requests, so this rests on the citations above, which name none).",
+    "Sources. The text is the Assembly's adopted Latin text of each law (narodnaskupstinars.net, law pages 'Zakon o "
+    "osnovnom obrazovanju i vaspitanju', gazette 81/22, dated 30.08.2022, whose title swaps the words, and 'Zakon o "
+    "izmjenama i dopunama Zakona o osnovnom vaspitanju i obrazovanju', gazette 59/26; the act's own title and the "
+    "gazette read 'o osnovnom vaspitanju i obrazovanju'). The 59/26 file sits in the site's 'javna_rasprava' folder "
+    "but is the adopted text (Broj: 02/1-021-797/26, 17 June 2026, signed by the Assembly's President). The 81/22 file "
+    "is a legacy Word .doc: paragraph numbers typed into the text are kept, but Word's automatic list numbers (items "
+    "'1)', sub-items '1.', and the paragraph numbers '(1)' of some articles, e.g. čl. 171, 183, 195) are not part of "
+    "its text; they were taken from the gazette page, line by line (rs_education.restore_labels), and every number "
+    "the .doc does carry agreed with the gazette.",
+    "Checked against the 81/22 gazette page: the issue's pages (Cyrillic edition, text layer) as posted by JU OŠ "
+    "'Branko Radičević' Banja Luka, read from the Wayback Machine's snapshot of 7 October 2025 (the school's link is "
+    "dead now; the gazette's own site needs a login). After transliteration, ignoring whitespace, hyphens, case and "
+    "punctuation, the texts are the same word for word, every paragraph and item number included; no correction "
+    "was needed. Punctuation was not compared. 'python3 scripts/corpus/rs_education.py --compare' prints every word "
+    "difference, including extraction artefacts.",
+    "59/26 was checked against its adopted text only: no copy of its gazette page was found (pravosudje.ba posts only "
+    "the issue's page 16, with another act; slglasnik.org needs a login). How 59/26 was read: čl. 3 replaces in čl. "
+    "123 st. 11 'broj: „10“ … brojem: „5“, a broj: „5“ … brojem: „3“', read as the fees of the commission's chair "
+    "(10% → 5%) and member (5% → 3%) and applied as two edits, the chair's first, so the new 5% is not changed again; "
+    "čl. 123 st. 7 now reads '30% do 60% najniže neto plate'. The new čl. 198a, 201a and 205a (no titles, in GLAVA "
+    "XIX) say 'ovog zakona' meaning the amending law 59/26 (its entry into force), kept as published.",
+    "Language as published: ijekavian throughout. Articles have no titles; the chapter titles 'GLAVA …' are recorded "
+    "as 'part' (GLAVA XI's title is printed over two lines, joined by a space). Articles whose paragraphs the source "
+    "does not number (čl. 1, 3, 4, 5, 7, 13, 16, 37, 69, 83, 94, 102, 106–108, 110, 112, 117, 120, 143–145, 148, 151, "
+    "159–161, 164, 168, 169, 172, 178, 184, 196, 198a, 199–201, 201a, 202–205, 205a, 206, 207) have one paragraph each.",
+]
 
 ACTS = [
     {
@@ -48,6 +96,7 @@ ACTS = [
         "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
         "base": {"act": "67/20", "url": ASSEMBLY + "Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
                  "file": "Zakon_o_visokom_obrazovanju_lat_la.zip"},
+        "title_above": True,
         # The gazette pages: the act's text runs from `start` to `end`; `drop` removes the issue's masthead, which
         # the PDF draws inside čl. 4.
         "gazette_pages": {
@@ -142,6 +191,33 @@ ACTS = [
             "88, 89, 93, 117, 133, 135–137, 141–143, 146–148, 151, 152) have one paragraph each.",
         ],
     },
+    {
+        "slug": "zakon-o-osnovnom-vaspitanju-i-obrazovanju",
+        "title": "Zakon o osnovnom vaspitanju i obrazovanju",
+        "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+        "base": {"act": "81/22", "url": ASSEMBLY + "lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+                 "file": "lat_Zakon_o_osnovnom_vaspitanju_i_obrazovanju_la.zip"},
+        # The adopted text is a legacy .doc: its Word list numbers ("1)", some "(2)") are not in the text and are
+        # taken from the gazette page (restore_labels).
+        "labels_from_gazette": True,
+        "gazette_pages": {
+            # Copy of the 81/22 issue's pages posted by JU OŠ "Branko Radičević" Banja Luka, read from the Wayback
+            # Machine (the school's file is gone).
+            "81/22": {"url": "https://web.archive.org/web/20251007150542id_/https://www.brankoradicevic.com/uploads/"
+                             "5/9/1/8/5918968/zakon-o-osnovnom-obrazovanju-2022.pdf",
+                      "file": "zakon-o-osnovnom-obrazovanju-2022.pdf",
+                      "start": "ЗАКОН\nО ОСНОВНОМ ВАСПИТАЊУ И ОБРАЗОВАЊУ", "end": "Број: 02/1-021-673/22",
+                      "drop": [("СЛУЖБЕНИ ГЛАСНИК\n", "\nЖиро рачуни:")]},
+        },
+        "amendments": [
+            # No gazette page of 59/26 was found; the inserted text is checked against the adopted text only.
+            {"act": "59/26", "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/"
+                                    "javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20osnovnom%20vaspit_0.zip",
+             "file": "Zak_o_izmj_i_dop_Zak_o_osnovnom_vaspit_0.zip", "end": "Broj: 02/1-021-797/26"},
+        ],
+        "corrections": [],
+        "notes": NOTES_OSNOVNO,
+    },
 ]
 
 
@@ -162,10 +238,11 @@ def fetch(act: dict, source: dict, offline: bool) -> bytes:
 
 
 def gazette_text(act: dict, key: str, offline: bool) -> str:
-    """The act's text on its gazette page, Cyrillic, without the issue's masthead."""
+    """The act's text on its gazette page, Cyrillic, without the issue's masthead. Lines "Члан N." are protected
+    from pdf_text.py's header detection, which drops some of them at the top of a column (81/22)."""
     from pdf_text import pdf_lines  # noqa: PLC0415
     page = act["gazette_pages"][key]
-    text = "\n".join(pdf_lines(fetch(act, page, offline)))
+    text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
     text = text[text.index(page["start"]):text.index(page["end"])]
     for start, end in page.get("drop", []):
         i = text.index(start)
@@ -222,6 +299,45 @@ def differences(articles: list[dict], title: str, gazette: str, everything: bool
     return out
 
 
+LABEL = re.compile(r"^(\(\d+\)|\d+\)|\d+\.|[a-zа-шђјљњћџ]\))\s+")
+HEADING = re.compile(r"^Član \d+[a-z]?\.$")
+
+
+def restore_labels(lines: list[str], gazette: str) -> tuple[list[str], int]:
+    """Puts the paragraph and item numbers ("(2)", "1)", "1.", "a)") that a legacy .doc keeps as Word list numbering,
+    outside its text, back in front of the lines: each line of the act is matched, in order, with a numbered line of
+    the gazette page that starts with the same words (Latin, whitespace and hyphens ignored; within the next 40
+    numbered lines), and an unnumbered line takes that line's number. A number the line already has must be the
+    gazette's. Returns the lines and the count of numbers put back; differences() then checks every word and number
+    against the gazette page."""
+    numbered = [(latin(m.group(1)), squeeze(line[m.end():]))
+                for line in gazette.split("\n") for m in [LABEL.match(line)] if m]
+    out, at, restored = [], 0, 0
+    for line in lines:
+        if not line.strip() or HEADING.match(line):
+            out.append(line)
+            continue
+        own = LABEL.match(line)
+        text = squeeze(line[own.end():] if own else line)
+        hit = None
+        for k in range(at, min(at + 40, len(numbered))):
+            theirs = numbered[k][1]
+            n = min(len(text), len(theirs), 80)
+            if (n >= 15 and text[:n] == theirs[:n]) or (len(text) >= 3 and text == theirs):
+                hit = k
+                break
+        if hit is None:
+            out.append(line)
+            continue
+        at = hit + 1
+        label = numbered[hit][0]
+        if own and own.group(1) != label:
+            raise SystemExit(f"number {own.group(1)!r} where the gazette has {label!r}: {line[:60]!r}")
+        out.append(line if own else f"{label} {line}")
+        restored += 0 if own else 1
+    return out, restored
+
+
 def added_text(edit: dict) -> list[str]:
     """The words an edit puts into the act, to be found in the amending law."""
     if edit["op"] in ("insert_paragraph", "replace_paragraph"):
@@ -262,16 +378,14 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]]) -> list[s
 
 def build(act: dict, offline: bool, compare: bool) -> None:
     base = folder(act)
-    fetch(act, act["base"], offline)
-    cmd = [sys.executable, str(HERE / "fetch_act.py"), act["base"]["url"], "--jurisdiction", "rs", "--slug",
-           act["slug"], "--title", act["title"], "--gazette", act["gazette"], "--force", "--file",
-           str(base / "raw" / act["base"]["file"]), "--word-numbering", "--title-above"]
-    for note in act["notes"]:
-        cmd += ["--note", note]
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL)
-    articles = [json.loads(line) for line in (base / "articles.jsonl").read_text(encoding="utf8").splitlines()]
-
+    raw = fetch(act, act["base"], offline)
     gazette = gazette_text(act, act["base"]["act"], offline)
+    lines = lines_of(raw, act["base"]["file"], "", word_numbering=True)
+    restored = 0
+    if act.get("labels_from_gazette"):
+        lines, restored = restore_labels(lines, gazette)
+    articles = split_articles(lines, title_above=act.get("title_above", False))
+
     if compare:
         print("\n".join(differences(articles, act["title"], gazette, everything=True)))
     corrections = [dict(e, by=f"{act['base']['act']} gazette") for e in act["corrections"]]
@@ -285,7 +399,9 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     for amendment in act["amendments"]:
         adopted = "\n".join(lines_of(fetch(act, amendment, offline), amendment["file"], "", word_numbering=True))
         adopted = adopted[:adopted.index(amendment["end"])]
-        sources[amendment["act"]] = [adopted, gazette_text(act, amendment["act"], offline)]
+        sources[amendment["act"]] = [adopted]
+        if amendment["act"] in act["gazette_pages"]:
+            sources[amendment["act"]].append(gazette_text(act, amendment["act"], offline))
     problems = check_insertions(edits, sources)
     if problems:
         raise SystemExit(f"{act['slug']}: inserted text not found:\n  " + "\n  ".join(problems))
@@ -297,20 +413,31 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if sequence:
         raise SystemExit(f"{act['slug']}: irregular article sequence after the amendments: {sequence}")
 
-    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
-    meta["source_urls"] = ([act["base"]["url"]] + [a["url"] for a in act["amendments"]]
-                           + [p["url"] for p in act["gazette_pages"].values()])
-    meta["articles"] = count_articles(articles)
-    meta["notes"] = meta.get("notes", []) + [
-        f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws applied by "
-        "scripts/corpus/rs_education.py (amend.py); every inserted text was found in the amending law's adopted text "
-        "and gazette page."]
+    checked = ("in the amending law's adopted text and gazette page"
+               if all(a["act"] in act["gazette_pages"] for a in act["amendments"])
+               else "in the amending law's adopted text, and in its gazette page where one was found")
+    meta = {
+        "title": act["title"],
+        "jurisdiction": "rs",
+        "rank": "law",
+        "gazette": act["gazette"],
+        "source_urls": ([act["base"]["url"]] + [a["url"] for a in act["amendments"]]
+                        + [p["url"] for p in act["gazette_pages"].values()]),
+        "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "consolidated": False,
+        "articles": count_articles(articles),
+        "notes": act["notes"] + [
+            (f"{restored} paragraph and item numbers taken from the gazette page, " if restored else "")
+            + f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
+            f"applied by scripts/corpus/rs_education.py (amend.py); every inserted text was found {checked}."],
+    }
+    base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(base / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:
             out.write(json.dumps(article, ensure_ascii=False) + "\n")
-    print(f"{base.relative_to(ROOT)}: {meta['articles']} articles after {len(corrections)} corrections and "
-          f"{len(log)} edits")
+    print(f"{base.relative_to(ROOT)}: {meta['articles']} articles after {restored} restored numbers, "
+          f"{len(corrections)} corrections and {len(log)} edits")
 
 
 def main() -> int:

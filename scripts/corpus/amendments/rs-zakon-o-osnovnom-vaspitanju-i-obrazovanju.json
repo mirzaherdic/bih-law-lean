@@ -1,0 +1,12 @@
+[
+  {"op": "replace", "by": "59/26 čl. 1", "article": "čl. 114", "paragraph": 5, "expect": "(5) Izuzetno od uslova", "old": "najmanje godinu dana u struci", "new": "najmanje šest mjeseci u struci"},
+  {"op": "replace", "by": "59/26 čl. 2", "article": "čl. 122", "paragraph": 2, "expect": "(2) Pripravnički staž", "old": "traje godinu dana.", "new": "traje šest mjeseci."},
+  {"op": "replace", "by": "59/26 čl. 2", "article": "čl. 122", "paragraph": 4, "expect": "(4) Lice koje ima manje", "old": "manje od godinu dana radnog", "new": "manje od šest mjeseci radnog"},
+  {"op": "replace", "by": "59/26 čl. 3", "article": "čl. 123", "paragraph": 7, "expect": "(7) Ministar donosi rješenje", "old": "u iznosu od 80% najniže neto plate", "new": "u iznosu od 30% do 60% najniže neto plate"},
+  {"op": "replace", "by": "59/26 čl. 3", "article": "čl. 123", "paragraph": 10, "expect": "(10) U slučaju iz stava 9.", "old": "u iznosu od 40% najniže", "new": "u iznosu od 20% najniže"},
+  {"op": "replace", "by": "59/26 čl. 3", "article": "čl. 123", "paragraph": 11, "expect": "(11) Ministar rješenjem imenuje", "old": "za predsjednika Komisije 10%", "new": "za predsjednika Komisije 5%"},
+  {"op": "replace", "by": "59/26 čl. 3", "article": "čl. 123", "paragraph": 11, "expect": "(11) Ministar rješenjem imenuje", "old": "za člana Komisije 5%", "new": "za člana Komisije 3%"},
+  {"op": "insert_article", "by": "59/26 čl. 4", "after": "čl. 198", "article": {"article": "čl. 198a", "paragraphs": ["Postupci u vezi sa ostvarivanjem prava na pripravnički staž i trajanje pripravničkog staža, koji su započeti prije stupanja na snagu ovog zakona, okončaće se prema odredbama koje su važile do dana stupanja na snagu ovog zakona."]}},
+  {"op": "insert_article", "by": "59/26 čl. 5", "after": "čl. 201", "article": {"article": "čl. 201a", "paragraphs": ["U roku do 30 dana od dana stupanja na snagu ovog zakona ministar će uskladiti podzakonske akte sa odredbama ovog zakona."]}},
+  {"op": "insert_article", "by": "59/26 čl. 6", "after": "čl. 205", "article": {"article": "čl. 205a", "paragraphs": ["U roku do 30 dana od dana stupanja na snagu ovog zakona škole su dužne uskladiti svoje opšte akte sa odredbama ovog zakona."]}}
+]
