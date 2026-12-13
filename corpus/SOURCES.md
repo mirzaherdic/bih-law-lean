@@ -1,3 +1,84 @@
 # Sources
 
-Where each legal order's official texts can be read for free (filled in by the Sources phase, docs/roadmap.md).
+Where each legal order's official texts can be read for free, and how to fetch them.
+Probed from the runner on 2026-12-13 (MH-52) with plain HTTP requests (no login, no JavaScript).
+"Runner access" means: reachable from the runner, and the text downloads without an account.
+
+Fetcher: `scripts/corpus/fetch_act.py` (HTML and DOCX; PDF not yet, see "Gaps").
+
+## Licence position (all legal orders)
+
+As `corpus/README.md` says, official texts of laws are not protected by copyright in BiH, but
+editorial additions (commercial consolidations, notes, indexes) can be. The copyright act itself is
+not yet in `corpus/`; ingest it before relying on this point in any finding. Rules:
+
+- Take text from gazettes, parliaments, governments and courts only.
+- Never use paid or account-only databases: paragraf.ba, the e-RP and online edition of
+  Službeni glasnik RS, the subscriber part of sluzbenilist.ba, or anything behind a login.
+- Unofficial consolidated texts published by a parliament ("neslužbeni prečišćeni tekst") may be
+  used to read; findings cite the gazette numbers it lists, and `meta.json` says `"consolidated": true`.
+
+## State (Bosnia and Herzegovina)
+
+| Source | URL | Format | Script | Consolidated | Runner access | Notes |
+|---|---|---|---|---|---|---|
+| Službeni glasnik BiH, publisher JP NIO Službeni list BiH | https://www.sluzbenilist.ba/Docs/index/bih | HTML per act; PDF per issue | Latin (bs/hr), Cyrillic (sr) editions | No | **Yes, HTML per act from about 2009/2010** | Issue list: `GET /Docs/Izdanja?godina=YYYY&nivoIzdavanja_FK=1` returns buttons linking `/page/i/<id>` (one issue); each issue page links its acts as `/page/akt/<id>`, full text with no login. Issues before ~2009 list titles only (no act links). Whole-issue PDF `/page/PdfDownload?BrojIzdanja=N&NivoIzdavanja_FK=1&GodinaIzdanja=YYYY` is free for some issues and returns "Nemate prava na pdf fajl" (login) for others. Site search requires login. Language: the HTML is the Bosnian edition; `/Shared/ChangeUserLanguage/BA-HR` or `BA-SR` switches. |
+| Parliamentary Assembly of BiH | https://www.parlament.ba/law/Read?categoryId=3 | PDF (text layer) | Latin | **Yes**: "Neslužbeni prečišćeni tekst" (unofficial consolidated text), about 50 dated entries, several laws in more than one version (criminal code and procedure, VAT, public procurement, civil service, election law, …) | Yes | List paginated with `&page=N`; each `/law/LawDetails?lawId=N` links `/law/DownloadDocument?lawDocumentId=<guid>&langTag=bs` (also `hr`, `sr`). Adopted laws by status: `/law/Read?categoryId=2`, current-term bills `/olaw/GetCurrentLaws`. Needs PDF extraction. |
+| Constitutional Court of BiH | https://www.ustavnisud.ba/bs/ustav-bosne-i-hercegovine | PDF | Latin (bs/hr/sr/en) | Yes (Constitution with Amendment I) | Yes | Constitution of BiH (Annex 4, Dayton): `/uploads/documents/ustav-bih-bs_1611076095.pdf`. Court decisions on the same site. |
+| Ministry of Justice of BiH, Council of Ministers | https://www.mpr.gov.ba, https://www.vijeceministara.gov.ba | — | — | — | **No**: connection times out from the runner | Not needed while sluzbenilist.ba works. |
+| Office of the High Representative | https://www.ohr.int | HTML | Latin, English | No | Yes | High Representative's decisions imposing or amending laws; cite the gazette where the decision was published. |
+
+## Federation of BiH
+
+| Source | URL | Format | Script | Consolidated | Runner access | Notes |
+|---|---|---|---|---|---|---|
+| Government of FBiH, laws register | https://fbihvlada.gov.ba/bs/zakoni | HTML per law | Latin (bs/hr), Cyrillic (sr) | No | **Yes** | Yearly pages "Hronološki registar zakona objavljenih u Službenim novinama FBiH u YYYY. godini" (2019–2026) list the laws with their gazette numbers and link to pages with the full text as published (e.g. `/bs/1-zakon-o-advokaturi-federacije-bosne-i-hercegovine`). Older laws: not on this register. Also `/bs/propisi` (uredbe, odluke). |
+| Službene novine FBiH, publisher JP NIO Službeni list BiH | https://www.sluzbenilist.ba/Docs/index/fbih | Issue pages list titles only; PDF per issue | Latin | No | **Partly**: issue lists free (`nivoIzdavanja_FK=2`), act texts and PDFs need a subscription | Use to find the gazette number of an act; take the text from fbihvlada.gov.ba or the Parliament. |
+| Parliament of FBiH, House of Representatives | https://predstavnickidom-pfbih.gov.ba | HTML/PDF | Latin | No | Yes (site reachable; acts menu not yet explored) | `parlamentfbih.gov.ba` answers with a stub page; `www.parlamentfbih.gov.ba` does not resolve. |
+| Constitutional Court of FBiH | https://www.ustavnisudfbih.ba | HTML | Latin | — | Reachable (small stub page) | Look here or on fbihvlada.gov.ba for the FBiH Constitution with amendments (phase 3). |
+
+## Republika Srpska
+
+| Source | URL | Format | Script | Consolidated | Runner access | Notes |
+|---|---|---|---|---|---|---|
+| National Assembly of RS | https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni | DOCX inside ZIP per adopted law | Latin (`/la/`) and Cyrillic (`/ci/`) site; the sampled DOCX is in Latin | No (adopted text, not the gazette print) | **Yes** | 67 pages of adopted laws (`?page=N`); each law page links `/sites/default/files/upload/dokumenti/akti/…/<name>.zip`. Constitution of RS: `/la/akti/ustav` → `/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf` (PDF, text layer). The adopted text can differ from the gazette by technical edits: cite the gazette number shown on the law page. |
+| Službeni glasnik Republike Srpske | https://www.slglasnik.org, https://online.slglasnik.org/sr/pregled | PDF per issue; e-RP database | Cyrillic and Latin | e-RP (paid) | **No**: issue PDFs redirect to `/login`; e-RP is a subscription | Free: the table of contents of the latest issue on `online.slglasnik.org/sr/pregled`. Use only to find gazette numbers. |
+| Government of RS | https://www.vladars.rs (also vladars.net) | — | — | — | **No**: connection times out from the runner | Ministries' sites are under the same domain; try again later or from another network. |
+| Constitutional Court of RS | https://www.ustavnisud.org | HTML/PDF | Cyrillic/Latin | — | Reachable | Decisions annulling provisions. |
+
+## Brčko District
+
+| Source | URL | Format | Script | Consolidated | Runner access | Notes |
+|---|---|---|---|---|---|---|
+| Assembly of Brčko District, laws register | https://skupstinabd.ba/index.php/ba/zakon.html | PDF per gazette publication (text layer, no ToUnicode maps in the sample) | Latin (`/ba/`, `/hr/`), Cyrillic (`/sr/`) | Not checked (folders sampled hold the original and amendments) | **Yes** | About 200 laws; each `zakon.html?lang=ba&id=/<Law title>` lists PDFs `https://skupstinabd.ba/3-zakon/ba/<Law title>/<NNN><gazette no.> <title>.pdf` — the original and every amendment, named by gazette number (e.g. `001B19-02` = Službeni glasnik BD 19/02). Resolutions and decisions: `ing-registar.html?id=/Odluke`. Statute: look in the same register (phase 3). |
+| Government of Brčko District | https://www.bdcentral.net | — | — | — | **No**: connection times out from the runner | Službeni glasnik Brčko distrikta is also published here; not needed while the Assembly register works. |
+
+## Cantons (FBiH)
+
+All ten publish their gazette as PDF per issue; none was found with HTML act texts or
+consolidated texts. Every gazette below needs PDF extraction; scanned issues need OCR.
+
+| Canton (`canton-<name>`) | Gazette | Where (official) | Format | Runner access | Notes |
+|---|---|---|---|---|---|
+| Unsko-sanski (`canton-unsko-sanski`) | Službeni glasnik USK | vladausk.ba, skupstinausk.ba | — | **No source**: both show "Web stranica je u izradi" (site under construction) | Individual laws are posted by cantonal bodies (e.g. mupusk.gov.ba) and universities; not a gazette source. Retry later. |
+| Posavski (`canton-posavski`) | Narodne novine Županije Posavske | https://www.zupanijaposavska.ba | Link "Narodne Novine" points to a Proton Drive share | **Unclear**: the share is a JavaScript app, not fetchable with plain HTTP | Linked from the official site, so official, but not automatable as is. |
+| Tuzlanski (`canton-tuzlanski`) | Službene novine TK | https://skupstinatk.gov.ba/sluzbene-novine-tk (also linked from vladatk.gov.ba/sluzbene-novine-tk) | PDF per issue, text layer with ToUnicode (sample 1/2026) | **Yes** | Direct URLs `/Dokumenti/sl_novine/YYYY/Sluzbene_novine_TK_BR_N-YYYY.pdf`. Laws also on vladatk.gov.ba/zakoni-tk. |
+| Zeničko-dobojski (`canton-zenicko-dobojski`) | Službene novine ZDK | https://zdk.ba/preuzimanja/sluzbene-novine | PDF per issue | **Yes** (listing; files via `/component/advlisting/?view=download&format=raw&fileId=N`) | Selected laws: `/preuzimanja/propisi/category/2-zakoni-i-drugi-propisi`. |
+| Bosansko-podrinjski Goražde (`canton-bosansko-podrinjski`) | Službene novine BPK Goražde | https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/ | PDF per issue (mixed text and images, sample 5/16) | **Yes** | Assembly laws: `https://bpkg.gov.ba/skupstina/3145/zakoni/`. |
+| Srednjobosanski (`canton-srednjobosanski`) | Službene novine SBK/KSB | https://www.sbk-ksb.gov.ba/index.php/dokumenti | PDF per issue (text without ToUnicode plus many images, sample 10/2026) | **Yes** | Extraction quality uncertain; check Croatian/Bosnian characters. |
+| Hercegovačko-neretvanski (`canton-hercegovacko-neretvanski`) | Službene novine HNK (earlier Narodne novine HNŽ) | https://vlada.hnzk.ba/hr/zakoni-i-strategije, `/hr/ustav` | JavaScript (Next.js) site | **Unclear**: content rendered client-side; skupstina.hnzk.ba returned HTTP 526; skupstina-hnk.ba reachable but no gazette found | No free official gazette archive found. |
+| Zapadnohercegovački (`canton-zapadnohercegovacki`) | Narodne novine ŽZH | https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx (vladazzh.com redirects to vladazzh.gov.ba) | ASP.NET application | **Unclear**: page loads, no document links without JavaScript | Explore the app's requests before ingesting. |
+| Kanton Sarajevo (`canton-sarajevo`) | Službene novine Kantona Sarajevo | https://skupstina.ks.gov.ba/propisi | PDF per law and amendment, named by gazette number | **Yes** | The Assembly lists laws with one PDF per gazette publication (e.g. Zakon o pečatu KS: 3/09, 36/15). `propisi.ks.gov.ba` is an empty Drupal install. Gazette issues on sluzbenilist.ba (KS) need a subscription. |
+| Kanton 10 / Hercegbosanska (`canton-10`) | Narodne novine HBŽ | https://www.vladahbz.com/narodne-novine/ | PDF per issue, **scanned** (no text layer, sample 1/2025) | **Yes** (download); text needs OCR | Direct URLs under `/sadrzaj/slike/objave/YYYY/MM/`. |
+
+## Gaps (filed as issues or for the owner)
+
+- **PDF text extraction.** The standard library cannot read PDF text and the runner has no
+  `pip` or `pdftotext`. Needed for: state consolidated texts (parlament.ba), the BiH and RS
+  constitutions, Brčko, and every canton. Scanned PDFs (Kanton 10, parts of SBK and BPK) also need OCR.
+- **Unreachable from the runner:** mpr.gov.ba, vijeceministara.gov.ba, vladars.rs/vladars.net,
+  bdcentral.net (connection timeouts, possibly geo- or network-blocked).
+- **No automatable official source yet:** Unsko-sanski (site under construction), Posavski (Proton
+  Drive share), Hercegovačko-neretvanski and Zapadnohercegovački (JavaScript apps).
+- **FBiH laws before 2019** are not on the Government register and the gazette needs a
+  subscription; check the FBiH Parliament's acts pages.

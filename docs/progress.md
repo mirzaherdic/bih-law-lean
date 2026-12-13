@@ -2,5 +2,6 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-13 · MH-52 · Sources: `corpus/SOURCES.md` covers state, FBiH, RS, Brčko and the ten cantons; `scripts/corpus/fetch_act.py` (HTML, DOCX) ingested Zakon o slobodi pristupa informacijama na nivou institucija BiH (Sl. glasnik BiH 61/23, 53 articles); PDF extraction filed as MH-54, Constitutions as MH-55 (blocked by MH-54).
 - 2026-12-13 · MH-51 · Bootstrap: `lake build` (Lean v4.15.0) passes on the runner and in CI with no source change; demo proves (`demo_conflict` uses no axioms); `lake-manifest.json` committed.
 - 2026-12-13 · setup · Repository created: Lean core, demo, runner contract, skills, roadmap.
