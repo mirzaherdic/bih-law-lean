@@ -1,0 +1,8 @@
+# Dependencies of scripts/corpus. The runner has no pip, so they are vendored, not installed:
+# fetch_act.py and pdf_text.py import pypdf straight from the wheel in vendor/ (a zip on sys.path).
+# pypdf 7.3.1, pure Python, BSD-3-Clause, https://pypi.org/project/pypdf/7.3.1/ (licence in the
+# wheel's pypdf-7.3.1.dist-info/). pdf_text.py uses pypdf.generic._font.Font, which is not public
+# API: when upgrading, replace the wheel, update this pin and PYPDF_VERSION in pdf_text.py, and run
+#   python3 -m unittest discover -s scripts/corpus
+# (test_vendored_wheel_matches_requirements checks the hash below against the wheel).
+pypdf==7.3.1 --hash=sha256:2068a8b29c28e498eb1c1fe531c53ef8f9be323252cb42fb9b3d1d3190ea91c3
