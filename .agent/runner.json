@@ -1,0 +1,50 @@
+{
+  "$comment": "How the agent runner (github.com/Mirza-Herdic/agent-runner) works on this project. There is no deployment, batch or release train: an issue is done when its PR merges to main. The checkpoint helper always reports nothing to ship, and Agent QA is off.",
+  "contract": 1,
+  "trunk": "main",
+  "linear": {
+    "teamKey": "MH",
+    "queueLabel": "BiH-Law",
+    "readyState": "Todo",
+    "runningState": "In Progress",
+    "handBackState": "Backlog",
+    "implementedState": "Done",
+    "reviewState": "Done",
+    "closeStates": ["Done", "Canceled", "Duplicate"],
+    "unblockingStates": ["Done", "Canceled", "Duplicate"]
+  },
+  "skills": {
+    "deliver": ".claude/skills/deliver-issue/SKILL.md",
+    "qa": ".claude/skills/agent-qa/SKILL.md",
+    "batch": ".claude/skills/ship-batch/SKILL.md",
+    "pullRequest": ".claude/skills/create-pr/SKILL.md"
+  },
+  "guidance": "documentation/agent-guidance/README.md",
+  "batchGuide": "docs/operations.md \"Checkpoints\"",
+  "workspace": { "worktrees": ".worktrees/", "plans": ".claude/plans" },
+  "install": { "command": ["bash", "scripts/install.sh"], "lockfile": "lean-toolchain" },
+  "commands": {
+    "batchState": ["node", "scripts/runner-state.mjs", "batch"],
+    "manifest": ["node", "scripts/runner-state.mjs", "manifest"],
+    "mergeForward": ["node", "scripts/runner-state.mjs", "merge-forward"],
+    "production": ["node", "scripts/runner-state.mjs", "production"],
+    "qaSignIn": ["node", "scripts/runner-state.mjs", "production"]
+  },
+  "deployment": { "workflow": "ci.yml", "artifact": "none", "file": "none.json" },
+  "slots": {
+    "$comment": "One issue at a time: no BIH_LAW_SLOT_SLOT2 is set on the host, so only slot 1 runs and this project leaves the shared AI subscriptions to Tact. Set BIH_LAW_SLOT_SLOT2=2 in the env file to allow two.",
+    "env": ["BIH_LAW_SLOT"],
+    "unique": []
+  },
+  "qa": {
+    "enabled": false,
+    "maxIssues": 1,
+    "sessionTimeoutMinutes": 30,
+    "maxTurns": 100,
+    "maxBugsPerIssue": 1,
+    "bugState": "Backlog",
+    "bugLabels": [],
+    "env": [],
+    "secretEnv": []
+  }
+}

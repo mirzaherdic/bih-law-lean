@@ -1,0 +1,21 @@
+# BiH law: automated contradiction search with Lean
+
+Finds contradictions in the legislation of Bosnia and Herzegovina (state, Federation of BiH,
+Republika Srpska, Brčko District, cantons) and proves each one with a Lean 4 theorem.
+
+It runs unattended: the [agent runner](https://github.com/Mirza-Herdic/agent-runner) works one
+Linear issue at a time (team MH, label `BiH-Law`), and every issue files the next one.
+
+- **Results:** [FINDINGS.md](FINDINGS.md)
+- **How it works:** [docs/method.md](docs/method.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)
+- **Progress log:** [docs/progress.md](docs/progress.md)
+
+A *certified* finding means Lean proves the conflict between the formal versions of the cited
+articles. Each finding quotes the original text so a lawyer can check the formalization. It is
+not legal advice.
+
+```bash
+lake build                          # checks every proof
+python3 scripts/check_findings.py   # checks findings.json against the Lean sources
+python3 scripts/render_report.py    # regenerates FINDINGS.md
+```
