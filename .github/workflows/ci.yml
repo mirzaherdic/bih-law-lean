@@ -23,6 +23,8 @@ jobs:
           restore-keys: lean-${{ hashFiles('lean-toolchain', 'lakefile.lean') }}-
       - name: Build (every theorem checked)
         run: lake build
+      - name: Corpus tooling tests
+        run: python3 -m unittest discover -s scripts/corpus
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current
