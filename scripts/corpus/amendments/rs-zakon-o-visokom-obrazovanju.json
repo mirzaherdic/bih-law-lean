@@ -1,0 +1,654 @@
+[
+ {
+  "op": "replace",
+  "by": "107/24 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "expect": "(2) Administrativno-tehničke",
+  "old": "Ministarstvo za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo",
+  "new": "Ministarstvo za naučnotehnološki razvoj i visoko obrazovanje"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 2",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "expect": "U okviru svojih nadležnosti",
+  "old": "7) predlaže ministru za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo",
+  "new": "7) predlaže ministru za naučnotehnološki razvoj i visoko obrazovanje"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 3",
+  "article": "čl. 27",
+  "paragraph": 3,
+  "expect": "(3) Studijski program",
+  "old": " i akreditacije",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 3",
+  "article": "čl. 27",
+  "paragraph": 5,
+  "expect": "(5) Uspostavljanje",
+  "old": "zajedničke diplome definišu",
+  "new": "zajedničke diplome (ukoliko je studij organizovan po modelu Joint Degree), odnosno diploma (ukoliko je studij organizovan po modelu Double Degree) definišu"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 4",
+  "article": "čl. 33",
+  "paragraph": 3,
+  "expect": "(3) Mreža visokoškolskih ustanova donosi se",
+  "text": "(3) Mreža visokoškolskih ustanova donosi se za period od četiri godine, uz mogućnost periodične izmjene i dopune."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 5",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "expect": "(1) Postupak vanjskog vrednovanja",
+  "old": "oblast obezbjeđenja kvaliteta",
+  "new": "status, nadležnost, organizacija, upravljanje i rukovođenje, finansiranje i rad Agencije"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 5",
+  "article": "čl. 37",
+  "paragraph": 2,
+  "expect": "(2) Standarde iz stava 1.",
+  "old": "oblast obezbjeđenja kvaliteta",
+  "new": "status, nadležnost, organizacija, upravljanje i rukovođenje, finansiranje i rad Agencije"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 6",
+  "article": "čl. 40",
+  "paragraph": 1,
+  "expect": "(1) Visokoškolska ustanova kojoj je izdata dozvola",
+  "text": "(1) Visokoškolska ustanova koja je dobila dozvolu za rad dužna je, bez odlaganja, da podnese Agenciji zahtjev za akreditaciju visokoškolske ustanove i studijskih programa za koje je dobila dozvolu za rad nakon isteka roka od dvije godine od dana upisa u Registar visokoškolskih ustanova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 6",
+  "article": "čl. 40",
+  "paragraph": 2,
+  "expect": "(2) Postupci akreditacije",
+  "text": "(2) Ukoliko visokoškolska ustanova ne podnese zahtjev za akreditaciju u roku iz stava 1. ovog člana, briše se iz Registra."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "107/24 čl. 6",
+  "article": "čl. 40",
+  "paragraph": 3,
+  "expect": "(3) Standarde iz stava 2."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 6",
+  "article": "čl. 40",
+  "paragraph": 3,
+  "expect": "(4) Javne isprave",
+  "old": "(4) ",
+  "new": "(3) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 7",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "expect": "Osnivanje organizacione",
+  "old": "Osnivanje organizacione jedinice",
+  "new": "(1) Osnivanje organizacione jedinice"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 7",
+  "article": "čl. 41",
+  "after": 1,
+  "text": "(2) Izuzetno od stava 1. ovog člana, za osnivanje naučnoistraživačkog instituta kao članice univerziteta primjenjuju se propisi kojima se uređuje naučnoistraživačka djelatnost."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 8",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "expect": "Visokoškolska ustanova prestaje da radi",
+  "old": "5) danom pravosnažnosti rješenja kojim se odbija zahtjev za akreditaciju, u skladu sa ovim zakonom i zakonom kojim se uređuje oblast obezbjeđenja kvaliteta,",
+  "new": "5) danom konačnosti rješenja kojim se odbija zahtjev za akreditaciju, u skladu sa ovim zakonom i zakonom kojim se uređuje status, nadležnost, organizacija, upravljanje i rukovođenje, finansiranje i rad Agencije,"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 8",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "expect": "Visokoškolska ustanova prestaje da radi",
+  "old": "oblast obezbjeđenja kvaliteta",
+  "new": "status, nadležnost, organizacija, upravljanje i rukovođenje, finansiranje i rad Agencije"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 9",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "expect": "(1) Senat odlučuje",
+  "old": "u prvu godinu sva tri ciklusa studija",
+  "new": "u prvu godinu prvog i drugog ciklusa studija"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 9",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "expect": "(2) Članovi senata",
+  "old": "6), 14)",
+  "new": "6), 7), 8), 14)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 10",
+  "article": "čl. 57",
+  "paragraph": 2,
+  "expect": "(2) Istekom mandata rektoru",
+  "text": "(2) U slučaju prestanka mandata rektoru prije isteka vremena na koji je biran, mandat prorektora prestaje izborom novog rektora ili imenovanjem vršioca dužnosti rektora."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 11",
+  "article": "čl. 61",
+  "paragraph": 2,
+  "expect": "(2) Članovi vijeća",
+  "old": "t. 1), 5)",
+  "new": "t. 1), 2), 5)"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 11",
+  "article": "čl. 61",
+  "paragraph": 2,
+  "expect": "(2) Članovi vijeća",
+  "old": "7), 11)",
+  "new": "7), 10), 11)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "after": 2,
+  "expect": "(2) Dekana imenuje",
+  "text": "(3) Rektor razmatra prijedlog vijeća članice univerziteta iz stava 2. ovog člana i, ukoliko se ne saglasi sa prijedlogom vijeća članice univerziteta, vijeće članice univerziteta utvrđuje novi prijedlog za imenovanje ili razrješenje dekana, po proceduri utvrđenoj statutom univerziteta."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "expect": "(3) Mandat dekana",
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "paragraph": 5,
+  "expect": "(4) Za dekana",
+  "old": "(4) ",
+  "new": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "paragraph": 6,
+  "expect": "(5) Izuzetno od stava 4.",
+  "old": "(5) ",
+  "new": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "paragraph": 7,
+  "expect": "(6) Odluka rektora",
+  "old": "(6) ",
+  "new": "(7) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 12",
+  "article": "čl. 62",
+  "paragraph": 6,
+  "expect": "(6) Izuzetno od stava 4.",
+  "old": "stava 4.",
+  "new": "stava 5."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 13",
+  "article": "čl. 63",
+  "paragraph": 7,
+  "expect": "(7) Istekom mandata dekanu",
+  "text": "(7) U slučaju prestanka mandata dekanu prije isteka vremena na koji je biran, mandat prodekana prestaje izborom novog dekana ili imenovanjem vršioca dužnosti dekana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 14",
+  "article": "čl. 64",
+  "after": 2,
+  "expect": "(2) Direktora imenuje",
+  "text": "(3) Rektor razmatra prijedlog naučnog vijeća članice univerziteta iz stava 2. ovog člana i, ukoliko se ne saglasi sa prijedlogom naučnog vijeća članice univerziteta, vijeće članice univerziteta utvrđuje novi prijedlog za imenovanje ili razrješenje direktora, po proceduri utvrđenoj statutom univerziteta."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 14",
+  "article": "čl. 64",
+  "paragraph": 4,
+  "expect": "(3) Mandat direktora",
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 14",
+  "article": "čl. 64",
+  "paragraph": 5,
+  "expect": "(4) Uslovi i postupak",
+  "old": "(4) ",
+  "new": "(5) "
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 15",
+  "article": "čl. 67",
+  "after": 3,
+  "expect": "(3) Pored opštih kriterijuma",
+  "text": "(4) Visokoškolska ustanova donosi Program afirmativnih mjera za upis kandidata sa malignim oboljenjima i invaliditetom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 15",
+  "article": "čl. 67",
+  "after": 4,
+  "text": "(5) Programom afirmativnih mjera za upis kandidata sa malignim oboljenjima i invaliditetom propisuju se uslovi za upis, rangiranje, broj mjesta za studiranje na teret budžeta i druga pitanja u vezi sa upisom kandidata iz stava 4. ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 16",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "expect": "(1) Visokoškolske ustanove dostavljaju",
+  "old": "prvog, drugog i trećeg",
+  "new": "prvog i drugog"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "107/24 čl. 16",
+  "article": "čl. 69",
+  "paragraph": 3,
+  "expect": "(3) Ministarstvo utvrđuje"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 16",
+  "article": "čl. 69",
+  "paragraph": 3,
+  "expect": "(4) Na prijedlog Ministarstva",
+  "old": "(4) ",
+  "new": "(3) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 16",
+  "article": "čl. 69",
+  "paragraph": 4,
+  "expect": "(5) Sastavni dio",
+  "old": "(5) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 16",
+  "article": "čl. 69",
+  "paragraph": 5,
+  "expect": "(6) Visokoškolske ustanove dostavljaju",
+  "old": "(6) ",
+  "new": "(5) "
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 17",
+  "article": "čl. 74",
+  "paragraph": 6,
+  "expect": "(6) Student sa invaliditetom",
+  "text": "(6) Studenti upisani u skladu sa Programom afirmativnih mjera iz člana 67. stav 4. ovog zakona imaju pravo da polažu ispite na način prilagođen njihovim mogućnostima, u skladu sa statutom i opštim aktima visokoškolske ustanove."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 17",
+  "article": "čl. 74",
+  "after": 8,
+  "expect": "(8) Visokoškolska ustanova može",
+  "text": "(9) Za studente koji obnavljaju završnu godinu studija, visokoškolska ustanova organizuje ispitne rokove svakog kalendarskog mjeseca izuzev jula i avgusta, sa po jednim ispitnim terminom u skladu sa ovim zakonom, statutom i opštim aktom visokoškolske ustanove."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 17",
+  "article": "čl. 74",
+  "paragraph": 10,
+  "expect": "(9) Nastavnik je dužan",
+  "old": "(9) ",
+  "new": "(10) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 17",
+  "article": "čl. 74",
+  "paragraph": 11,
+  "expect": "(10) U slučaju proglašenja",
+  "old": "(10) ",
+  "new": "(11) "
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "expect": "(1) Student stiče",
+  "text": "(1) Student stiče uslove za upis naredne godine studija ako je u studijskoj godini u koju je upisan ostvario najmanje 45 ECTS bodova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "expect": "(2) U slučaju da student",
+  "text": "(2) Student koji nije ostvario uslove za upis naredne godine studija iz stava 1. ovog člana, ima pravo upisa naredne godine sa pravom prenosa 15 ECTS bodova, bez obzira na to koliko je predmeta iskazano brojem bodova koji se prenose ili sa pravom prenosa najviše dva predmeta, bez obzira na to sa koliko bodova su iskazani ti predmeti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "paragraph": 3,
+  "expect": "(3) Vijeće članice",
+  "text": "(3) U slučaju da student ne ispuni uslove za upis naredne godine studija, obnavlja godinu i ima pravo da prati nastavu i polaže ispite iz naredne godine studija do broja ECTS bodova koje je ostvario u prethodnoj godini studija."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "paragraph": 4,
+  "expect": "(4) Status redovnog",
+  "text": "(4) Status redovnog studenta prvog ciklusa studija traje najduže u dvostrukom broju akademskih godina potrebnih za realizaciju studijskog programa."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "paragraph": 5,
+  "expect": "(5) Student završne",
+  "text": "(5) Student završne godine prvog ciklusa studija koji nije ispunio sve obaveze određene studijskim programom obnavlja završnu godinu studija i ima status redovnog studenta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 18",
+  "article": "čl. 75",
+  "after": 5,
+  "text": "(6) Student završne godine drugog ciklusa studija koji nije ispunio sve obaveze određene studijskim programom može obnoviti završnu godinu studija najviše dva puta u statusu redovnog studenta."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 19",
+  "article": "čl. 79",
+  "paragraph": 5,
+  "expect": "(5) Nastavnici u nastavnom zvanju",
+  "old": "prvom ciklusu strukovnih studija",
+  "new": "visokim školama"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 19",
+  "article": "čl. 79",
+  "paragraph": 6,
+  "expect": "(6) Naučno-nastavna",
+  "old": " samo",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 19",
+  "article": "čl. 79",
+  "paragraph": 7,
+  "expect": "(7) Na univerzitetu se mogu",
+  "text": "(7) Nastavna zvanja mogu se steći i na visokim školama, u skladu sa ovim zakonom i statutom visoke škole."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "expect": "Minimalni uslovi",
+  "old": "Minimalni uslovi za izbor akademskog osoblja",
+  "new": "(1) Minimalni uslovi za izbor akademskog osoblja"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "tri naučna rada iz naučne oblasti za koju se bira, objavljena u naučnim časopisima i zbornicima",
+  "new": "tri naučna rada iz naučne oblasti za koju se bira, objavljena u naučnim časopisima, zbornicima i drugim naučnim publikacijama"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "izborni period u nastavi u zvanju docenta",
+  "new": "izborni period u zvanju docenta"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "pet naučnih radova iz naučne oblasti za koju se bira, objavljenih u naučnim časopisima i zbornicima",
+  "new": "pet naučnih radova iz naučne oblasti za koju se bira, objavljenih u naučnim časopisima, zbornicima i drugim naučnim publikacijama"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "izborni period u nastavi u zvanju vanrednog profesora",
+  "new": "izborni period u zvanju vanrednog profesora"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "osam naučnih radova iz naučne oblasti za koju se bira, objavljenih u naučnim časopisima i zbornicima",
+  "new": "osam naučnih radova iz naučne oblasti za koju se bira, objavljenih u naučnim časopisima, zbornicima i drugim naučnim publikacijama"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 20",
+  "article": "čl. 81",
+  "after": 1,
+  "text": "(2) Pod naučnim radom u naučnim časopisima međunarodnog značaja podrazumijeva se i poglavlje objavljeno u naučnoj monografiji međunarodnog značaja."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 21",
+  "article": "čl. 84",
+  "paragraph": 1,
+  "expect": "(1) Minimalni uslovi",
+  "old": "2. ima najmanje tri naučna rada iz oblasti za koju se bira, objavljena u naučnim časopisima i zbornicima",
+  "new": "2. ima najmanje tri naučna rada iz oblasti za koju se bira, objavljena u naučnim časopisima, zbornicima i drugim naučnim publikacijama"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 22",
+  "article": "čl. 98",
+  "paragraph": 3,
+  "expect": "(3) Za nastavnika ili saradnika",
+  "old": "člana 91. stav 7.",
+  "new": "člana 91. st. 7. i 8."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 23",
+  "article": "čl. 100",
+  "paragraph": 1,
+  "expect": "Visokoškolska ustanova, u skladu",
+  "old": "Visokoškolska ustanova, u skladu sa opštim aktom",
+  "new": "(1) Visokoškolska ustanova, u skladu sa opštim aktom"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 23",
+  "article": "čl. 100",
+  "after": 1,
+  "text": "(2) Visokoškolska ustanova, po potrebi, u skladu sa opštim aktom, može angažovati i lektora sa drugog univerziteta iz BiH ili inostranstva, koji imaju odgovarajući izbor u zvanje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 23",
+  "article": "čl. 100",
+  "after": 2,
+  "text": "(3) Prava i obaveze između visokoškolske ustanove i lica iz st. 1. i 2. ovog člana reguliše se ugovorom o angažovanju koji se može zaključiti na period do godinu dana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "107/24 čl. 24",
+  "article": "čl. 103",
+  "after": 2,
+  "expect": "(2) Nastavniku ili saradniku",
+  "text": "(3) Nastavniku ili saradniku koji ima dijete sa psihofizičkim smetnjama u razvoju, koje nije smješteno u odgovarajuću zdravstvenu ili socijalnu ustanovu, a koji koristi pravo da radi sa polovinom punog radnog vremena, izborni period se na lični zahtjev produžava za polovinu vremena za koje se koristi ovo pravo."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 24",
+  "article": "čl. 103",
+  "paragraph": 4,
+  "expect": "(3) Nastavniku i saradniku, na lični zahtjev, senat univerziteta",
+  "old": "(3) ",
+  "new": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 24",
+  "article": "čl. 103",
+  "paragraph": 5,
+  "expect": "(4) Nastavniku i saradniku, na lični zahtjev, senat na",
+  "old": "(4) ",
+  "new": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 24",
+  "article": "čl. 103",
+  "paragraph": 6,
+  "expect": "(5) Senat je dužan",
+  "old": "(5) ",
+  "new": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 24",
+  "article": "čl. 103",
+  "paragraph": 6,
+  "expect": "(6) Senat je dužan",
+  "old": "st. 3. i 4.",
+  "new": "st. 4. i 5."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 25",
+  "article": "čl. 104",
+  "paragraph": 4,
+  "expect": "(4) Penzionisani nastavnici",
+  "old": " odnosno magistarskog",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 25",
+  "article": "čl. 104",
+  "paragraph": 4,
+  "expect": "(4) Penzionisani nastavnici",
+  "old": "doktorske disertacije do",
+  "new": "doktorske disertacije, te članovi komisija za izbor u zvanje do"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 26",
+  "article": "čl. 105",
+  "paragraph": 5,
+  "expect": "(5) Lice koje je izabrano",
+  "text": "(5) Sa licem koje je izabrano u zvanje iz stava 1. ovog člana visokoškolska ustanova, u skladu sa svojim potrebama, zaključuje ugovor o angažovanju kojim se regulišu prava i obaveze iz stava 2. ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 27",
+  "article": "čl. 110",
+  "paragraph": 1,
+  "expect": "(1) Profesionalno priznavanje",
+  "old": "oblast obezbjeđenja kvaliteta u visokom obrazovanju",
+  "new": "status, nadležnost, organizacija, upravljanje i rukovođenje, finansiranje i rad Agencije"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 28",
+  "article": "čl. 123",
+  "paragraph": 1,
+  "expect": "(1) Školarina na javnim",
+  "old": "stav 4.",
+  "new": "stav 3."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 28",
+  "article": "čl. 123",
+  "paragraph": 5,
+  "expect": "(5) Redovni studenti prvog i drugog",
+  "old": "stav 4.",
+  "new": "stav 3."
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 28",
+  "article": "čl. 123",
+  "paragraph": 6,
+  "expect": "(6) Redovni studenti prvog ciklusa",
+  "old": "Redovni studenti prvog ciklusa",
+  "new": "Redovni studenti prvog i drugog ciklusa"
+ },
+ {
+  "op": "replace",
+  "by": "107/24 čl. 28",
+  "article": "čl. 123",
+  "paragraph": 6,
+  "expect": "(6) Redovni studenti prvog i drugog",
+  "old": "stav 4.",
+  "new": "stav 3."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 28",
+  "article": "čl. 123",
+  "paragraph": 8,
+  "expect": "(8) Student koji prekine",
+  "text": "(8) Student koji se finansira iz budžeta Republike u slučaju ispisa u toku prve godine studija prije ispisa dužan je platiti iznos školarine za tu godinu, određene u skladu sa stavom 4. ovog člana."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "107/24 čl. 29",
+  "article": "čl. 130",
+  "paragraph": 3,
+  "expect": "(3) Kada u vršenju inspekcijskog nadzora",
+  "text": "(3) Ukoliko u vršenju inspekcijskog nadzora nadležna inspekcija utvrdi da je visokoškolska ustanova u radu počinila propuste i nezakonitosti takve prirode da se ne mogu otkloniti uopšte ili se ne mogu otkloniti bez ozbiljne štete po studente i javni interes, uključujući izvođenje studijskog programa bez dozvole i nezakonito izdavanje javnih isprava, rješenjem će zabraniti rad visokoškolske ustanove i o tome obavijestiti Ministarstvo."
+ }
+]

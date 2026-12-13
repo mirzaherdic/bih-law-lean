@@ -28,7 +28,9 @@ Constitutions (scripts/corpus/constitutions.py has the commands used): a preambl
 the entry "preambula"; annexes ("Aneks I") and amendments printed after the articles ("AMANDMAN I.")
 become entries of their own; Roman article numbers give ids "čl. IV"; --qualified-numbers gives
 "čl. IV.B.7" for articles numbered anew per chapter and section (FBiH); --numbered-paragraphs,
---line-paragraphs and --title-below fit other paragraph layouts. Extraction artefacts are corrected
+--line-paragraphs and --title-below fit other paragraph layouts. National Assembly of RS adopted texts (MH-240):
+--word-numbering writes Word's automatic paragraph and item numbers ("(1)", "1)") into a DOCX's text, and
+--title-above reads the line(s) above "Član N." as the article's title. Extraction artefacts are corrected
 with --from, --drop, --replace, --line-start, --join and --translate, and every correction is written to meta.json notes.
 
 Python 3 standard library, plus the vendored pypdf wheel for PDF (requirements.txt).
@@ -136,19 +138,111 @@ def html_lines(raw: bytes) -> list[str]:
     return normalise("".join(extractor.parts))
 
 
-def docx_lines(raw: bytes) -> list[str]:
-    w = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+
+
+def roman_numeral(n: int) -> str:
+    out = ""
+    for value, letters in ((1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"), (50, "l"),
+                           (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")):
+        while n >= value:
+            out, n = out + letters, n - value
+    return out
+
+
+def number_text(n: int, fmt: str) -> str:
+    if fmt == "lowerLetter":
+        return chr(ord("a") + (n - 1) % 26) * ((n - 1) // 26 + 1)
+    if fmt == "upperLetter":
+        return number_text(n, "lowerLetter").upper()
+    if fmt == "lowerRoman":
+        return roman_numeral(n)
+    if fmt == "upperRoman":
+        return roman_numeral(n).upper()
+    if fmt in ("none", "bullet"):
+        return ""
+    return str(n)
+
+
+class WordNumbering:
+    """Word's automatic list numbering (word/numbering.xml), which is not part of document.xml's text: the
+    Assembly of RS writes the paragraph numbers "(1)" and item numbers "1)" of some laws this way (MH-240).
+
+    Counters belong to the abstract numbering, so lists that share one continue each other's numbers, unless a
+    list (w:num) restarts a level with w:startOverride, which takes effect where that list is first used. Using
+    a level restarts the levels below it. Only numbering set on the paragraph itself (w:numPr) is rendered; this
+    is how the sources seen so far apply it."""
+
+    def __init__(self, xml: bytes | None) -> None:
+        self.levels: dict[str, dict[int, tuple[int, str, str]]] = {}   # abstract id -> level -> (start, fmt, text)
+        self.lists: dict[str, tuple[str, dict[int, int]]] = {}        # numId -> (abstract id, start overrides)
+        self.counters: dict[str, dict[int, int]] = {}
+        self.used: set[str] = set()
+        if not xml:
+            return
+        root = ElementTree.fromstring(xml)
+        for a in root.iter(f"{W}abstractNum"):
+            levels = {}
+            for lvl in a.iter(f"{W}lvl"):
+                start, fmt, text = lvl.find(f"{W}start"), lvl.find(f"{W}numFmt"), lvl.find(f"{W}lvlText")
+                levels[int(lvl.get(f"{W}ilvl"))] = (
+                    int(start.get(f"{W}val")) if start is not None else 0,
+                    fmt.get(f"{W}val") if fmt is not None else "decimal",
+                    text.get(f"{W}val") if text is not None else "")
+            self.levels[a.get(f"{W}abstractNumId")] = levels
+        for num in root.iter(f"{W}num"):
+            overrides = {}
+            for o in num.iter(f"{W}lvlOverride"):
+                start = o.find(f"{W}startOverride")
+                if start is not None:
+                    overrides[int(o.get(f"{W}ilvl"))] = int(start.get(f"{W}val"))
+            self.lists[num.get(f"{W}numId")] = (num.find(f"{W}abstractNumId").get(f"{W}val"), overrides)
+
+    def label(self, paragraph) -> str:
+        """The number Word shows before this paragraph, e.g. "(2)" or "3)"; "" for an unnumbered paragraph."""
+        props = paragraph.find(f"{W}pPr/{W}numPr")
+        if props is None or props.find(f"{W}numId") is None:
+            return ""
+        num_id = props.find(f"{W}numId").get(f"{W}val")
+        ilvl_node = props.find(f"{W}ilvl")
+        ilvl = int(ilvl_node.get(f"{W}val")) if ilvl_node is not None else 0
+        if num_id not in self.lists:   # numId 0: numbering removed
+            return ""
+        abstract, overrides = self.lists[num_id]
+        levels = self.levels.get(abstract, {})
+        counters = self.counters.setdefault(abstract, {})
+        if num_id not in self.used:
+            self.used.add(num_id)
+            for level, start in overrides.items():
+                counters[level] = start - 1
+        if ilvl not in levels:
+            return ""
+        counters[ilvl] = counters.get(ilvl, levels[ilvl][0] - 1) + 1
+        for deeper in [k for k in counters if k > ilvl]:
+            counters[deeper] = levels.get(deeper, (1, "", ""))[0] - 1
+        text = levels[ilvl][2]
+        for level, (start, fmt, _) in levels.items():
+            if f"%{level + 1}" in text:
+                text = text.replace(f"%{level + 1}", number_text(counters.get(level, start), fmt))
+        return text
+
+
+def docx_lines(raw: bytes, word_numbering: bool = False) -> list[str]:
+    """One line per Word paragraph. word_numbering puts Word's automatic numbers ("(1)", "1)") before the
+    paragraphs that have them (WordNumbering)."""
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         root = ElementTree.fromstring(z.read("word/document.xml"))
+        numbering = WordNumbering(z.read("word/numbering.xml") if "word/numbering.xml" in z.namelist() else None)
     lines = []
-    for p in root.iter(f"{w}p"):
-        chunks = []
+    for p in root.iter(f"{W}p"):
+        label = numbering.label(p) if word_numbering else ""
+        chunks = [label + " "] if label else []
         for node in p.iter():
-            if node.tag == f"{w}t":
+            if node.tag == f"{W}t":
                 chunks.append(node.text or "")
-            elif node.tag == f"{w}tab":
+            elif node.tag == f"{W}tab":
                 chunks.append(" ")
-            elif node.tag in (f"{w}br", f"{w}cr"):
+            elif node.tag in (f"{W}br", f"{W}cr"):
                 chunks.append("\n")
         lines.append("".join(chunks))
     return normalise("\n".join(lines))
@@ -165,7 +259,7 @@ def normalise(text: str) -> list[str]:
     return out
 
 
-def lines_of(raw: bytes, name: str, content_type: str) -> list[str]:
+def lines_of(raw: bytes, name: str, content_type: str, word_numbering: bool = False) -> list[str]:
     lower = name.lower()
     if raw[:5] == b"%PDF-" or lower.endswith(".pdf"):
         from pdf_text import pdf_lines  # noqa: PLC0415 (loads the vendored pypdf only when needed)
@@ -174,11 +268,11 @@ def lines_of(raw: bytes, name: str, content_type: str) -> list[str]:
         with zipfile.ZipFile(io.BytesIO(raw)) as z:
             names = z.namelist()
             if "word/document.xml" in names:
-                return docx_lines(raw)
+                return docx_lines(raw, word_numbering)
             docs = [n for n in names if n.lower().endswith((".docx", ".doc"))]
             if len(docs) != 1:
                 raise SystemExit(f"zip archive must hold exactly one .docx or .doc, found {names}")
-            return lines_of(z.read(docs[0]), docs[0], "")
+            return lines_of(z.read(docs[0]), docs[0], "", word_numbering)
     if raw[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
         from doc_text import doc_text  # noqa: PLC0415
         return normalise(doc_text(raw))
@@ -237,13 +331,14 @@ def split_preamble(lines: list[str], start: str) -> tuple[list[str], list[str]]:
 
 def split_articles(lines: list[str], allow_irregular: bool = False, numbered_paragraphs: bool = False,
                    title_below: bool = False, qualified: bool = False, preamble_start: str = "",
-                   line_paragraphs: bool = False) -> list[dict]:
+                   line_paragraphs: bool = False, title_above: bool = False) -> list[dict]:
     """Splits an act's lines into articles (and preamble, annexes, amendments; corpus/README.md).
 
     numbered_paragraphs: paragraphs are numbered "1.", "2." instead of "(1)"; such lines are not section titles.
     title_below: the line under each article heading is the article's title (BiH Constitution).
     qualified: articles are numbered anew per chapter and lettered section; ids become "čl. IV.B.7".
     line_paragraphs: paragraphs are not numbered; each line that is not a list item starts one (RS Constitution).
+    title_above: each article's title is printed on the line(s) right above its heading (titles_above).
     preamble_start: the opening words of the preamble, which becomes the entry "preambula".
     """
     for marker in END_MARKERS:
@@ -258,6 +353,9 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     preamble: list[str] = []
     if preamble_start:
         lines, preamble = split_preamble(lines, preamble_start)
+    above: dict[int, str] = {}
+    if title_above:
+        lines, above = titles_above(lines)
     starts = [i for i, line in enumerate(lines) if heading_of(line) or entry_of(line)
               or (qualified and opens_section_text(lines, i))]
     if not any(heading_of(lines[i]) for i in starts):
@@ -279,7 +377,7 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
         if found:
             quoted, number, suffix, heading = found
             number += suffix
-            heading = heading or carried
+            heading = heading or carried or above.get(start, "")
         else:
             quoted, number, heading = False, "", ""
         carried = ""
@@ -342,6 +440,28 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     for problem in problems:
         print(f"warning: {problem}", file=sys.stderr)
     return articles
+
+
+def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
+    """For acts that print each article's title above its heading ("Predmet zakona" / "Član 1."; National Assembly
+    of RS, MH-240): the lines right above an article heading, back to a line that ends a sentence or list item
+    (".", ":", ";", ","), a division title (GLAVA …, capitals) or another heading, are the article's title, joined
+    by spaces when it is wrapped over two lines. Returns the lines without them and, by the index of each article
+    heading in those lines, its title."""
+    out: list[str] = []
+    above: dict[int, str] = {}
+    for line in lines:
+        if heading_of(line):
+            j = len(out)
+            while (j > 0 and not re.search(r"[.:;,]$", out[j - 1]) and not is_title(out[j - 1])
+                   and not heading_of(out[j - 1]) and not PARAGRAPH.match(out[j - 1])):
+                j -= 1
+            if j < len(out):
+                title = " ".join(out[j:])
+                del out[j:]
+                above[len(out)] = title
+        out.append(line)
+    return out, above
 
 
 def is_section_title(line: str) -> bool:
@@ -629,6 +749,11 @@ def main() -> int:
                         help='paragraphs are numbered "1.", "2." (BiH Constitution), not "(1)"')
     layout.add_argument("--line-paragraphs", action="store_true",
                         help="paragraphs are not numbered: each line that is not a list item starts one (RS Constitution)")
+    layout.add_argument("--word-numbering", action="store_true",
+                        help='DOCX: write Word\'s automatic paragraph and item numbers ("(1)", "1)") into the text '
+                             '(National Assembly of RS, MH-240)')
+    layout.add_argument("--title-above", action="store_true",
+                        help="the line(s) right above each article heading are the article's title (National Assembly of RS)")
     layout.add_argument("--title-below", action="store_true",
                         help="the line under each article heading is the article's title (BiH Constitution)")
     layout.add_argument("--qualified-numbers", action="store_true",
@@ -660,10 +785,10 @@ def main() -> int:
         raw, content_type, name = Path(args.file).read_bytes(), "", Path(args.file).name
     else:
         raw, content_type, name = download(args.url)
-    lines, fix_notes = prepare(lines_of(raw, name, content_type), args.translate, args.replace, args.start, args.drop,
+    lines, fix_notes = prepare(lines_of(raw, name, content_type, args.word_numbering), args.translate, args.replace, args.start, args.drop,
                                 args.line_start, args.join)
     articles = split_articles(lines, args.allow_irregular, args.numbered_paragraphs, args.title_below,
-                              args.qualified_numbers, args.preamble, args.line_paragraphs)
+                              args.qualified_numbers, args.preamble, args.line_paragraphs, args.title_above)
 
     (folder / "raw").mkdir(parents=True, exist_ok=True)
     (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
