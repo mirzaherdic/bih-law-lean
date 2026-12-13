@@ -1,5 +1,5 @@
 """Offline tests for Word list numbering and titles above articles (fetch_act.py), the checks of rs_education.py
-and the RS Zakon o visokom obrazovanju it builds (MH-240)."""
+and the RS acts it builds: Zakon o visokom obrazovanju (MH-240), Zakon o osnovnom vaspitanju i obrazovanju (MH-241)."""
 import io
 import json
 import re
@@ -13,6 +13,8 @@ import rs_education
 ROOT = Path(__file__).resolve().parents[2]
 ACT = ROOT / "corpus" / "rs" / "zakon-o-visokom-obrazovanju"
 EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-visokom-obrazovanju.json"
+PRIMARY = ROOT / "corpus" / "rs" / "zakon-o-osnovnom-vaspitanju-i-obrazovanju"
+PRIMARY_EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json"
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 NUMBERING = f"""<w:numbering xmlns:w="{W}">
@@ -113,6 +115,63 @@ class ChecksTest(unittest.TestCase):
         articles = [{"article": "čl. 1", "heading": "Naslov", "paragraphs": ["(1) Naučno-nastavna zvanja."]}]
         self.assertEqual(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Научнонаставна зва ња."), [])
         self.assertEqual(len(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Наставна звања.")), 1)
+
+
+class RestoreLabelsTest(unittest.TestCase):
+    GAZETTE = "\n".join(["Члан 1.", "(1) Школа има:", "1) библиотеку,", "2) зборницу.",
+                         "(2) Школа води евиденцију на начин прописан овим законом.", "Члан 2.", "Текст без броја."])
+
+    def test_numbers_put_back(self):
+        lines = ["Član 1.", "(1) Škola ima:", "biblioteku,", "zbornicu.",
+                 "Škola vodi evidenciju na način propisan ovim zakonom.", "Član 2.", "Tekst bez broja."]
+        out, restored = rs_education.restore_labels(lines, self.GAZETTE)
+        self.assertEqual(out, ["Član 1.", "(1) Škola ima:", "1) biblioteku,", "2) zbornicu.",
+                               "(2) Škola vodi evidenciju na način propisan ovim zakonom.", "Član 2.", "Tekst bez broja."])
+        self.assertEqual(restored, 3)
+
+    def test_own_number_must_agree(self):
+        with self.assertRaises(SystemExit):
+            rs_education.restore_labels(["Član 1.", "(1) Škola ima:", "2) biblioteku,"], self.GAZETTE)
+
+
+class PrimaryActTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.articles = [json.loads(line) for line in (PRIMARY / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.by_id = {a["article"]: a for a in cls.articles}
+        cls.meta = json.loads((PRIMARY / "meta.json").read_text(encoding="utf8"))
+
+    def test_meta(self):
+        self.assertFalse(self.meta["consolidated"])
+        self.assertEqual(self.meta["gazette"], "Službeni glasnik Republike Srpske 81/22, 59/26")
+        self.assertEqual(self.meta["articles"], 210)
+        self.assertEqual(len(self.articles), 210)
+        self.assertTrue(all(a.get("part", "").startswith("GLAVA ") for a in self.articles))
+
+    def test_numbers_restored_without_gaps(self):
+        for a in self.articles:
+            numbers = [int(m[1]) for p in a["paragraphs"] for m in [re.match(r"^\((\d+)\) ", p)] if m]
+            if numbers:
+                self.assertEqual(numbers, list(range(1, len(a["paragraphs"]) + 1)), a["article"])
+            for p in a["paragraphs"]:
+                lines = p.split("\n")
+                items = [int(m[1]) for line in lines for m in [re.match(r"^(\d+)\) ", line)] if m]
+                self.assertEqual(items, list(range(1, len(items) + 1)), a["article"])
+                for line in lines[1:]:   # every further line of a paragraph is a numbered item
+                    self.assertRegex(line, r"^(\d+\)|\d+\.) ", a["article"])
+        self.assertTrue(self.by_id["čl. 3"]["paragraphs"][0].split("\n")[-1].startswith("32) "))
+
+    def test_amendments_applied(self):
+        self.assertEqual(self.by_id["čl. 122"]["paragraphs"][1], "(2) Pripravnički staž traje šest mjeseci.")
+        self.assertIn("najmanje šest mjeseci u struci", self.by_id["čl. 114"]["paragraphs"][4])
+        st7, st10, st11 = (self.by_id["čl. 123"]["paragraphs"][i] for i in (6, 9, 10))
+        self.assertIn("u iznosu od 30% do 60% najniže neto plate", st7)
+        self.assertIn("u iznosu od 20% najniže", st10)
+        self.assertIn("za predsjednika Komisije 5%, a za člana Komisije 3%", st11)
+        for new, after in (("čl. 198a", "čl. 198"), ("čl. 201a", "čl. 201"), ("čl. 205a", "čl. 205")):
+            ids = [a["article"] for a in self.articles]
+            self.assertEqual(ids.index(new), ids.index(after) + 1)
+        self.assertEqual(len(json.loads(PRIMARY_EDITS.read_text(encoding="utf8"))), 10)
 
 
 class ActTest(unittest.TestCase):
