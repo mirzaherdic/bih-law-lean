@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Applies an amending act's edits to an act's articles (corpus/README.md format).
+
+  amend.py ARTICLES.jsonl EDITS.json [--out OUT.jsonl]
+
+Some acts have no official consolidated text (e.g. RS Zakon o opštem upravnom postupku, MH-57): the base text
+is ingested from its gazette and each amending act is applied here, edit by edit, in the order of the file.
+EDITS.json is a list of objects; each names the provision of the amending act it carries out ("by") and one
+operation. Paragraph numbers are 1-based and refer to the text as it stands when the edit runs (after the
+edits before it), so write them in the order the amending article states its changes.
+
+  {"op": "replace", "by": "50/10 čl. 9", "article": "čl. 52", "paragraph": 2,
+   "old": "telegrafski, odnosno ", "new": "", "count": 1}
+      Replaces every occurrence of old by new and checks that there were exactly `count` (default 1).
+      Without "paragraph" all paragraphs of the article; "article": "*" means the whole act, and then the
+      article titles ("heading"), section titles ("section") and division titles ("part") too. "word": true
+      matches old only as whole words. "field": "section" (or "heading", "part") replaces in that title of
+      the article instead of its paragraphs.
+  {"op": "replace_paragraph", "by": …, "article": …, "paragraph": 1, "expect": "Punomoćnik može", "text": "…"}
+  {"op": "delete_paragraph", "by": …, "article": …, "paragraph": 4, "expect": "Ako se pozivu"}
+  {"op": "insert_paragraph", "by": …, "article": …, "after": 2, "text": "…"}        (after 0: first paragraph)
+  {"op": "insert_article", "by": …, "after": "čl. 31",
+   "article": {"article": "čl. 31a", "section": "5a. …", "heading": "…", "paragraphs": ["…"]}}
+      The new article takes the "part" (and, unless it gives its own, the "section") of the article before it.
+  {"op": "absent", "by": …, "pattern": "(?i)\\bdržavn\\w* organ", "allow": ["čl. 1"]}
+      A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
+
+"expect" (optional on any paragraph operation) must be the start of the paragraph addressed: it catches a
+wrong paragraph number. Every edit that does not apply exactly as written stops the run with an error.
+Python 3 standard library only.
+"""
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+FIELDS = ("part", "section", "heading")
+
+
+class EditError(Exception):
+    pass
+
+
+def find(articles: list[dict], ident: str) -> int:
+    for i, a in enumerate(articles):
+        if a["article"] == ident:
+            return i
+    raise EditError(f"no article {ident!r}")
+
+
+def paragraph_index(article: dict, edit: dict, key: str = "paragraph") -> int:
+    n = edit[key]
+    if not 1 <= n <= len(article["paragraphs"]):
+        raise EditError(f"{article['article']} has {len(article['paragraphs'])} paragraphs, not {n}")
+    expect = edit.get("expect")
+    text = article["paragraphs"][n - 1]
+    if expect is not None and not text.startswith(expect):
+        raise EditError(f"{article['article']} paragraph {n} starts {text[:40]!r}, expected {expect!r}")
+    return n - 1
+
+
+def substitute(text: str, edit: dict) -> tuple[str, int]:
+    pattern = re.escape(edit["old"])
+    if edit.get("word"):
+        pattern = rf"(?<!\w){pattern}(?!\w)"
+    return re.subn(pattern, lambda m: edit["new"], text)
+
+
+def replace(articles: list[dict], edit: dict) -> None:
+    total = 0
+    if edit["article"] == "*":
+        targets = articles
+    else:
+        targets = [articles[find(articles, edit["article"])]]
+    for a in targets:
+        if "field" in edit:   # one title field of one article ("section", "heading", "part")
+            if edit["field"] not in FIELDS or edit["field"] not in a:
+                raise EditError(f"{a['article']} has no {edit['field']!r}")
+            a[edit["field"]], n = substitute(a[edit["field"]], edit)
+            total += n
+            continue
+        indices = [paragraph_index(a, edit)] if "paragraph" in edit else range(len(a["paragraphs"]))
+        for i in indices:
+            a["paragraphs"][i], n = substitute(a["paragraphs"][i], edit)
+            total += n
+        if edit["article"] == "*":
+            for field in FIELDS:
+                if field in a:
+                    a[field], n = substitute(a[field], edit)
+                    total += n
+    if total != edit.get("count", 1):
+        raise EditError(f"{edit['old']!r} found {total} times, expected {edit.get('count', 1)}")
+
+
+def insert_article(articles: list[dict], edit: dict) -> None:
+    i = find(articles, edit["after"])
+    new = dict(edit["article"])
+    if any(a["article"] == new["article"] for a in articles):
+        raise EditError(f"{new['article']} exists already")
+    before = articles[i]
+    out = {"article": new["article"]}
+    if "part" in before:
+        out["part"] = before["part"]
+    section = new.get("section", before.get("section"))
+    if section:
+        out["section"] = section
+    if new.get("heading"):
+        out["heading"] = new["heading"]
+    out["paragraphs"] = list(new["paragraphs"])
+    articles.insert(i + 1, out)
+
+
+def absent(articles: list[dict], edit: dict) -> None:
+    allowed = set(edit.get("allow", []))
+    for a in articles:
+        if a["article"] in allowed:
+            continue
+        for text in [a.get(f, "") for f in FIELDS] + a["paragraphs"]:
+            m = re.search(edit["pattern"], text)
+            if m:
+                raise EditError(f"{a['article']} still has {m.group(0)!r}")
+
+
+def apply(articles: list[dict], edits: list[dict]) -> list[str]:
+    """Applies the edits in place; returns one log line per edit. Raises EditError naming the failed edit."""
+    log = []
+    for number, edit in enumerate(edits, 1):
+        op = edit.get("op")
+        try:
+            if op == "replace":
+                replace(articles, edit)
+            elif op == "replace_paragraph":
+                a = articles[find(articles, edit["article"])]
+                a["paragraphs"][paragraph_index(a, edit)] = edit["text"]
+            elif op == "delete_paragraph":
+                a = articles[find(articles, edit["article"])]
+                del a["paragraphs"][paragraph_index(a, edit)]
+            elif op == "insert_paragraph":
+                a = articles[find(articles, edit["article"])]
+                after = edit["after"]
+                if not 0 <= after <= len(a["paragraphs"]):
+                    raise EditError(f"{a['article']} has {len(a['paragraphs'])} paragraphs; cannot insert after {after}")
+                if after and edit.get("expect") is not None:
+                    paragraph_index(a, {"paragraph": after, "expect": edit["expect"]})
+                a["paragraphs"].insert(after, edit["text"])
+            elif op == "insert_article":
+                insert_article(articles, edit)
+            elif op == "absent":
+                absent(articles, edit)
+            else:
+                raise EditError(f"unknown op {op!r}")
+        except (EditError, KeyError) as e:
+            raise EditError(f"edit {number} ({edit.get('by', '?')}, {op}): {e}") from None
+        target = edit.get("article", edit.get("after", ""))
+        if isinstance(target, dict):
+            target = target.get("article", "")
+        log.append(f"{edit.get('by', '?')}: {op} {target}".rstrip())
+    return log
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("articles")
+    parser.add_argument("edits")
+    parser.add_argument("--out", help="write here instead of standard output")
+    args = parser.parse_args()
+    articles = [json.loads(line) for line in Path(args.articles).read_text(encoding="utf8").splitlines() if line.strip()]
+    edits = json.loads(Path(args.edits).read_text(encoding="utf8"))
+    try:
+        log = apply(articles, edits)
+    except EditError as e:
+        raise SystemExit(str(e))
+    text = "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles)
+    if args.out:
+        Path(args.out).write_text(text, encoding="utf8")
+    else:
+        sys.stdout.write(text)
+    print(f"{len(log)} edits applied", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

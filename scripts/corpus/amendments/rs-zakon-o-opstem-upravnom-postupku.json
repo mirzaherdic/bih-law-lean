@@ -1,0 +1,223 @@
+[
+  {"op": "replace", "by": "87/07 t. 1", "article": "čl. 248", "paragraph": 1,
+   "old": "1) ako je rešenje doneo stvarno nadležni organ", "new": "1) ako je rešenje doneo stvarno nenadležni organ"},
+
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 1", "paragraph": 1, "word": true, "old": "državni organi", "new": "republički organi uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 4", "word": true, "old": "drugi državni organ", "new": "drugi republički organ uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 20", "word": true, "old": "državnog organa", "new": "republičkog organa uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 39", "paragraph": 2, "word": true, "old": "Državni organ", "new": "Republički organ uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 40", "paragraph": 1, "word": true, "old": "državni organi", "new": "republički organi uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 41", "word": true, "old": "nadležnog državnog organa", "new": "nadležnog republičkog organa uprave", "count": 2},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 41", "paragraph": 4, "word": true, "old": "Državni organ", "new": "Republički organ uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 68", "paragraph": 5, "word": true, "old": "državni organi", "new": "republički organi uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 79", "field": "section", "word": true, "old": "državnim organima", "new": "republičkim organima uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 79", "paragraph": 1, "word": true, "old": "državnim organima", "new": "republičkim organima uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 79", "paragraph": 3, "word": true, "old": "državnom organu", "new": "republičkom organu uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 83", "paragraph": 1, "word": true, "old": "državnom organu", "new": "republičkom organu uprave"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 1", "article": "čl. 211", "paragraph": 2, "word": true, "old": "državni organi", "new": "republički organi uprave"},
+  {"op": "absent", "by": "50/10 čl. 1 st. 1 (check)", "pattern": "(?i)\\bdržavn\\w* organ"},
+
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 1", "paragraph": 2, "word": true, "old": "kao i preduzeća, ustanove", "new": "kao i privredna društva, ustanove"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 4", "word": true, "old": "kao i preduzeće, ustanova", "new": "kao i privredno društvo, ustanova"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 20", "paragraph": 1, "word": true, "old": "preduzeća ili drugog pravnog lica", "new": "privrednog društva ili drugog pravnog lica", "count": 2},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 79", "field": "section", "word": true, "old": "preduzećima", "new": "privrednim društvima"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 79", "paragraph": 1, "word": true, "old": "preduzećima", "new": "privrednim društvima"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 79", "paragraph": 3, "word": true, "old": "preduzeću", "new": "privrednom društvu"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 80", "paragraph": 3, "word": true, "old": "preko preduzeća ili drugog pravnog lica", "new": "preko privrednog društva ili drugog pravnog lica"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 83", "paragraph": 1, "word": true, "old": "preduzeću", "new": "privrednom društvu"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 152", "word": true, "old": "preduzeće", "new": "privredno društvo", "count": 2},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 154", "paragraph": 1, "word": true, "old": "preduzeće", "new": "privredno društvo"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 156", "paragraph": 1, "word": true, "old": "kod organa, preduzeća, ustanove ili organizacije koja", "new": "kod organa, privrednog društva, ustanove ili organizacije koja"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 174", "paragraph": 2, "word": true, "old": "direktor preduzeća ili rukovodilac drugog pravnog lica", "new": "direktor privrednog društva ili rukovodilac drugog pravnog lica"},
+  {"op": "replace", "by": "50/10 čl. 1 st. 2", "article": "čl. 213", "paragraph": 4, "word": true, "old": "rešenja preduzeća, ustanove", "new": "rešenja privrednog društva, ustanove"},
+  {"op": "absent", "by": "50/10 čl. 1 st. 2 (check)", "pattern": "(?i)\\bpreduzeć\\w*"},
+
+  {"op": "replace", "by": "50/10 čl. 2 st. 1", "article": "čl. 20", "paragraph": 1,
+   "old": "drugog pravnog lica;\n4) u upravnim stvarima koje se odnose na delatnost preduzetnika",
+   "new": "drugog pravnog lica;\n4) u upravnim stvarima koje se odnose na djelatnost privrednog društva koje ima poslovnu jedinicu van svog sjedišta, a koje proizlaze iz pravnog odnosa te jedinice, pored organa opšte nadležnosti, nadležan je i organ na čijem području se nalazi ova poslovna jedinica\n5) u upravnim stvarima koje se odnose na delatnost preduzetnika"},
+  {"op": "replace", "by": "50/10 čl. 2 st. 2", "article": "čl. 20", "paragraph": 1, "old": "\n5) u ostalim upravnim stvarima", "new": "\n6) u ostalim upravnim stvarima"},
+  {"op": "replace", "by": "50/10 čl. 2 st. 2", "article": "čl. 20", "paragraph": 1, "old": "\n6) ako se mesna nadležnost", "new": "\n7) ako se mesna nadležnost"},
+
+  {"op": "delete_paragraph", "by": "50/10 čl. 3", "article": "čl. 25", "paragraph": 3, "expect": "Službena radnja u zgradama"},
+
+  {"op": "insert_paragraph", "by": "50/10 čl. 4", "article": "čl. 26", "after": 1,
+   "text": "Sukob nadležnosti između organizacionih jedinica jedinice lokalne samouprave i sukob nadležnosti između administrativne službe opštine, odnosno grada i organizacija koje vrše poslove od interesa za opštinu odnosno grad rješava načelnik, odnosno gradonačelnik jedinice lokalne samouprave."},
+
+  {"op": "replace", "by": "50/10 čl. 5", "article": "čl. 28", "paragraph": 1, "old": "u istoj upravnoj stvari,", "new": "u istoj upravnoj stvari i o tome donesu upravni akt,"},
+
+  {"op": "insert_article", "by": "50/10 čl. 6", "after": "čl. 31",
+   "article": {"article": "čl. 31a", "section": "5a. Službeno lice ovlašćeno za rješavanje u upravnom postupku", "paragraphs": [
+     "Rješenje u upravnom postupku donosi rukovodilac, odnosno starješina organa, ako posebnim propisima nije drugačije određeno.",
+     "Rukovodilac, odnosno starješina organa može ovlastiti drugo službeno lice iz istog organa za donošenje rješenja, izuzev akta o odlaganju izvršenja rješenja.",
+     "O ovlašćenju službenog lica iz stava 2. ovog člana rukovodilac, odnosno starješina organa donosi posebno rješenje koje sadrži lične podatke službenog lica i obim ovlašćenja."]}},
+  {"op": "insert_article", "by": "50/10 čl. 6", "after": "čl. 31a",
+   "article": {"article": "čl. 31b", "paragraphs": [
+     "Rukovodilac, odnosno starješina organa može ovlastiti drugo službeno lice iz istog organa za vođenje upravnog postupka i donošenje rješenja ili za vođenje upravnog postupka.",
+     "Ovlašćeno službeno lice iz stava 1. ovog člana može biti lice koje ima VII stepen odgovarajuće školske spreme – odgovarajućeg smjera, najmanje tri godine radnog iskustva u traženom stepenu obrazovanja i položen stručni ispit za rad u republičkim organima uprave.",
+     "O ovlašćenju službenog lica rukovodilac, odnosno starješina organa donosi posebno rješenje koje sadrži lične podatke službenog lica i obim ovlašćenja."]}},
+
+  {"op": "replace", "by": "50/10 čl. 7 st. 1", "article": "čl. 40", "paragraph": 1, "old": "javni pravobranilac", "new": "pravobranilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 1", "article": "čl. 211", "paragraph": 2, "old": "javni pravobranilac", "new": "pravobranilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 40", "paragraph": 1, "old": "Javni tužilac", "new": "Tužilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 46", "paragraph": 2, "old": "nadležnog javnog tužioca", "new": "nadležnog tužioca"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 211", "paragraph": 2, "old": "Javni tužilac", "new": "Tužilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 235", "paragraph": 4, "old": "Javni tužilac", "new": "Tužilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 247", "paragraph": 1, "old": "javni tužilac", "new": "tužilac"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 247", "paragraph": 2, "old": "javnom tužiocu", "new": "tužiocu"},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 249", "paragraph": 2, "old": "javnog tužioca", "new": "tužioca", "count": 2},
+  {"op": "replace", "by": "50/10 čl. 7 st. 2", "article": "čl. 253", "old": "javnog tužioca", "new": "tužioca", "count": 2},
+  {"op": "absent", "by": "50/10 čl. 7 (check)", "pattern": "(?i)\\bjavn\\w* (tuži|pravobran)"},
+
+  {"op": "replace_paragraph", "by": "50/10 čl. 8", "article": "čl. 46", "paragraph": 1, "expect": "Punomoćnik može biti svako lice",
+   "text": "Punomoćnik može biti advokat, advokatsko društvo ili zaposleni kod službe za besplatnu pravnu pomoć, za pravna lica zaposleni kod tog pravnog lica, a za fizička lica bračni, odnosno vanbračni supružnik stranke ili srodnik stranke po krvi ili po tazbini."},
+
+  {"op": "replace", "by": "50/10 čl. 9", "article": "čl. 52", "paragraph": 2, "old": "izjavljivati i telegrafski, odnosno telefaksom", "new": "izjavljivati i telefaksom"},
+
+  {"op": "replace", "by": "50/10 čl. 10", "article": "čl. 56", "paragraph": 3, "old": "poslat telegrafski, odnosno telefaksom", "new": "poslat telefaksom"},
+  {"op": "replace", "by": "50/10 čl. 10", "article": "čl. 56", "paragraph": 3, "old": "označeno na telegrafskom podnesku, odnosno telefaksom,", "new": "navedeno u telefaksu,"},
+
+  {"op": "insert_article", "by": "50/10 čl. 11", "after": "čl. 57",
+   "article": {"article": "čl. 57a", "paragraphs": [
+     "Organi i stranke, te druga lica koja učestvuju u postupku mogu komunicirati i u elektronskom obliku.",
+     "U pogledu prijema, odnosno otpreme podnesaka elektronskim putem primjenjuju se odredbe propisa kojima se reguliše e-poslovanje."]}},
+
+  {"op": "replace", "by": "50/10 čl. 12 st. 1", "article": "čl. 61", "paragraph": 3, "old": "sa starešinom tog organa", "new": "sa rukovodiocem, odnosno starešinom tog organa"},
+  {"op": "delete_paragraph", "by": "50/10 čl. 12 st. 2", "article": "čl. 61", "paragraph": 4, "expect": "Ako se pozivu ne odazove pripadnik Vojske"},
+
+  {"op": "replace", "by": "50/10 čl. 13", "article": "čl. 74", "paragraph": 1, "word": true, "old": "pribiti", "new": "pričvrstiti"},
+  {"op": "replace", "by": "50/10 čl. 13", "article": "čl. 83", "paragraph": 1, "word": true, "old": "pribiti", "new": "pričvrstiti"},
+
+  {"op": "delete_paragraph", "by": "50/10 čl. 14", "article": "čl. 80", "paragraph": 3, "expect": "Pripadnicima Vojske Republike Srpske"},
+
+  {"op": "replace", "by": "50/10 čl. 15 st. 1", "article": "čl. 84", "paragraph": 2, "word": true, "old": "pribijanjem", "new": "isticanjem"},
+  {"op": "replace", "by": "50/10 čl. 15 st. 2", "article": "čl. 84", "paragraph": 3, "word": true, "old": "pribijanja", "new": "isticanja"},
+
+  {"op": "replace", "by": "50/10 čl. 16 st. 1", "article": "čl. 90", "paragraph": 2, "old": "poštom preporučeno ili telegrafski,", "new": "poštom preporučeno,"},
+  {"op": "delete_paragraph", "by": "50/10 čl. 16 st. 2", "article": "čl. 90", "paragraph": 4, "expect": "Za lica koja se nalaze u Vojsci"},
+
+  {"op": "insert_paragraph", "by": "50/10 čl. 17", "article": "čl. 114", "after": 1,
+   "text": "Ako u upravnim stvarima u kojima je propisan rok za podnošenje zahtjeva stranka podnese zahtjev po isteku roka, nadležan organ će takav zahtjev zaključkom odbaciti kao neblagovremen. Protiv tog zaključka dozvoljena je posebna žalba."},
+
+  {"op": "replace", "by": "50/10 čl. 18", "article": "čl. 169", "paragraph": 2, "old": "sa starešinom tog organa", "new": "sa rukovodiocem, odnosno starešinom tog organa"},
+  {"op": "replace", "by": "50/10 čl. 18", "article": "čl. 180", "paragraph": 2, "old": "sa starešinom tog organa", "new": "sa rukovodiocem, odnosno starešinom tog organa"},
+  {"op": "replace", "by": "50/10 čl. 18", "article": "čl. 174", "paragraph": 2, "old": "tražiti i starešina,", "new": "tražiti i rukovodilac, odnosno starešina,"},
+
+  {"op": "replace", "by": "50/10 čl. 19 st. 1", "article": "čl. 173", "paragraph": 2, "old": "odgovarajuće struke.", "new": "odgovarajuće struke, u skladu sa Zakonom o vještacima Republike Srpske."},
+  {"op": "replace_paragraph", "by": "50/10 čl. 19 st. 3", "article": "čl. 173", "paragraph": 4, "expect": "Stranka će se, po pravilu",
+   "text": "Stranka će se izjasniti o predloženom vještaku, kao i o predmetu i obimu vještačenja."},
+  {"op": "delete_paragraph", "by": "50/10 čl. 19 st. 2", "article": "čl. 173", "paragraph": 3, "expect": "Ovlašćenje iz stava 2. ovog člana daje"},
+
+  {"op": "insert_article", "by": "50/10 čl. 20", "after": "čl. 189",
+   "article": {"article": "čl. 189a", "section": "9. Obnavljanje spisa", "paragraphs": [
+     "Ako se spis ili pojedini dijelovi spisa izgube, oštete ili unište, po potrebi se pokreće postupak za obnovu spisa.",
+     "Postupak za obnovu spisa sprovodi organ koji je nadležan za rješavanje u toj upravnoj stvari.",
+     "Postupak za obnovu spisa pokreće se na zahtjev stranke ili po službenoj dužnosti. Rješenje o obnovi spisa donosi rukovodilac, odnosno starješina organa ili lice koje on za to ovlasti.",
+     "Pri obnovi spisa obnoviće se samo oni dijelovi spisa koji su važni s obzirom na razloge zbog kojih je odobren postupak za obnovu. Spisi se obnavljaju na osnovu prepisa nestalih, oštećenih ili uništenih podnesaka kojima raspolažu stranke ili organ i podataka iz glavnih i pomoćnih evidencija, a u skladu sa pravilima dokazivanja.",
+     "Troškove obnavljanja spisa snosi organ."]}},
+
+  {"op": "replace_paragraph", "by": "50/10 čl. 21", "article": "čl. 199", "paragraph": 1, "expect": "Rešenje potpisuje službeno lice",
+   "text": "Rješenje potpisuje rukovodilac, odnosno starješina organa, ako posebnim propisom nije drugačije određeno ili službeno lice po njihovom ovlašćenju."},
+
+  {"op": "replace", "by": "50/10 čl. 22", "article": "čl. 207", "paragraph": 1, "old": "njegovim overenim prepisima.", "new": "njegovim overenim prepisima po službenoj dužnosti ili na zahtjev stranke."},
+
+  {"op": "replace_paragraph", "by": "50/10 čl. 23 st. 1", "article": "čl. 213", "paragraph": 3, "expect": "Zakonom će se odrediti organ",
+   "text": "O žalbi na prvostepeno rješenje organizacije koja vrši javna ovlašćenja, a koje je doneseno u povjerenim, odnosno prenesenim poslovima, rješava nadležno ministarstvo, ako zakonom nije drugačije određeno."},
+  {"op": "replace_paragraph", "by": "50/10 čl. 23 st. 2", "article": "čl. 213", "paragraph": 4, "expect": "O žalbi protiv prvostepenog rešenja privrednog društva",
+   "text": "O žalbi na prvostepeno rješenje republičke uprave i republičke upravne organizacije rješava nadležno ministarstvo."},
+
+  {"op": "replace", "by": "50/10 čl. 24", "article": "čl. 223", "paragraph": 1, "old": "u roku od 15 dana", "new": "u roku od osam dana"},
+
+  {"op": "insert_paragraph", "by": "50/10 čl. 25", "article": "čl. 227", "after": 2,
+   "text": "Ako prvostepeni organ nakon poništenja rješenja od strane drugostepenog organa donese novo rješenje protivno pravnom shvatanju drugostepenog organa ili primjedbama drugostepenog organa u vezi sa postupkom, pa stranka izjavi novu žalbu, drugostepeni organ je dužan poništiti prvostepeno rješenje i sam riješiti upravnu stvar."},
+  {"op": "insert_paragraph", "by": "50/10 čl. 25", "article": "čl. 227", "after": 3,
+   "text": "Drugostepeni organ dužan je da o postupanju prvostepenog organa obavijesti Upravnu inspekciju radi pokretanja prekršajnog postupka."},
+
+  {"op": "replace", "by": "50/10 čl. 26", "article": "čl. 234", "paragraph": 1, "old": "u krivičnom postupku ili u postupku po privrednom prestupu, a ta presuda", "new": "u krivičnom postupku, a ta presuda"},
+  {"op": "replace", "by": "50/10 čl. 26", "article": "čl. 237", "paragraph": 1, "old": "u krivičnom postupku, ili u postupku po privrednom prestupu, a ako", "new": "u krivičnom postupku, a ako"},
+
+  {"op": "insert_paragraph", "by": "50/10 čl. 27", "article": "čl. 240", "after": 2,
+   "text": "O prijedlogu za ponavljanje postupka organ je dužan odlučiti najkasnije u roku od 30 dana od dana prijema prijedloga."},
+
+  {"op": "insert_paragraph", "by": "50/10 čl. 28", "article": "čl. 264", "after": 2,
+   "text": "Žalba na zaključak o dozvoli izvršenja može se izjaviti samo u pogledu vremena, mjesta i načina izvršenja."},
+
+  {"op": "replace", "by": "50/10 čl. 29 st. 1", "article": "čl. 265", "paragraph": 2, "old": " Odlaganje izvršenja odobrava organ koji je doneo zaključak o dozvoli izvršenja.", "new": ""},
+  {"op": "insert_paragraph", "by": "50/10 čl. 29 st. 2", "article": "čl. 265", "after": 2,
+   "text": "Zaključak o obustavi ili odlaganju administrativnog izvršenja donosi rukovodilac, odnosno starješina organa."},
+
+  {"op": "replace_paragraph", "by": "50/10 čl. 30 st. 1", "article": "čl. 269", "paragraph": 3, "expect": "Novčana kazna koja se na osnovu stava 1.",
+   "text": "Novčana kazna koja se na osnovu stava 1. ovog člana izriče prvi put ne može biti manja od 100 KM. Svaka kasnije izrečena novčana kazna mora se izreći u većem iznosu, ali ne većem od 300 KM."},
+  {"op": "insert_paragraph", "by": "50/10 čl. 30 st. 2", "article": "čl. 269", "after": 4, "expect": "Naplaćena novčana kazna",
+   "text": "Ukoliko izvršenik ne plati novčanu kaznu iz stava 3. ovog člana, ovlašćeni organ podnosi prijedlog Poreskoj upravi radi prinudne naplate."},
+
+  {"op": "replace_paragraph", "by": "50/10 čl. 31", "article": "čl. 271", "paragraph": 1, "expect": "Kad je na osnovu rešenja sprovedeno",
+   "text": "Kad je na osnovu rješenja sprovedeno izvršenje, a rješenje je kasnije poništeno ili izmijenjeno, izvršenik ima pravo na povrat oduzetog, uspostavljanje stanja koje je bilo prije donošenja rješenja, kao i na naknadu štete."},
+
+  {"op": "insert_article", "by": "50/10 čl. 32", "after": "čl. 276",
+   "article": {"article": "čl. 276a", "paragraphs": ["Nadzor nad sprovođenjem ovog zakona vrši ministarstvo nadležno za poslove uprave."]}},
+  {"op": "insert_article", "by": "50/10 čl. 32", "after": "čl. 276a",
+   "article": {"article": "čl. 276b", "paragraphs": ["Odgovornim licem u organu smatra se rukovodilac, odnosno starješina organa ili službeno lice ovlašćeno za rješavanje u upravnom postupku."]}},
+
+  {"op": "insert_paragraph", "by": "66/18 čl. 1", "article": "čl. 16", "after": 4,
+   "text": "Stranci i drugim učesnicima u postupku organ može omogućiti upotrebu znakovnog jezika i Brajevog pisma, u skladu sa propisima kojima je regulisana ova materija."},
+
+  {"op": "insert_article", "by": "66/18 čl. 2", "after": "čl. 16",
+   "article": {"article": "čl. 16a", "heading": "Načelo pristupa informacijama i zaštite podataka", "paragraphs": [
+     "Organ je dužan da strankama omogući pristup potrebnim podacima, propisanim obrascima, internet stranici organa i pruži im potrebna obavještenja.",
+     "U postupku se moraju zaštititi lični i tajni podaci u skladu sa propisima o zaštiti ličnih podataka, odnosno tajnosti podataka."]}},
+
+  {"op": "insert_paragraph", "by": "66/18 čl. 3", "article": "čl. 31b", "after": 3,
+   "text": "Rukovodilac, odnosno starješina organa i ovlašćeno službeno lice iz stava 2. ovog člana odgovorni su po propisima kojima se reguliše disciplinska, prekršajna i krivična odgovornost."},
+
+  {"op": "insert_article", "by": "66/18 čl. 4", "after": "čl. 37",
+   "article": {"article": "čl. 37a", "section": "7. Jedinstveno upravno mjesto", "paragraphs": [
+     "Ako je za ostvarivanje jednog ili više prava potrebno postupanje jednog ili više organa, stranka se obraća jedinstvenom upravnom mjestu.",
+     "Uspostavljanjem jedinstvenog upravnog mjesta ne utiče se na nadležnost organa niti na pravo stranke da se direktno obraća nadležnom organu.",
+     "Na jedinstvenom upravnom mjestu vrši se:\n1) poučavanje podnosioca zahtjeva, na način kako bi to činio nadležni organ, o tome šta je sve organima potrebno da bi postupili po zahtjevu i\n2) primanje zahtjeva za priznavanje prava ili drugo postupanje u upravnoj stvari i njihovo dostavljanje nadležnim organima.",
+     "Ove radnje mogu se vršiti elektronskim putem, putem pošte ili na drugi pogodan način.",
+     "Rokovi za odlučivanje o zahtjevu stranke pred nadležnim organima počinju da teku od dana kada je podnesen uredan zahtjev na jedinstvenom upravnom mjestu.",
+     "Bliže uslove, kriterijume i mjerila koja se primjenjuju u postupku određivanja jedinstvenog upravnog mjesta, kao i način saradnje nadležnih organa u vezi sa postupanjem i obavljanjem poslova na jedinstvenom upravnom mjestu propisuje Vlada Republike Srpske (u daljem tekstu: Vlada)."]}},
+
+  {"op": "replace_paragraph", "by": "66/18 čl. 5", "article": "čl. 56", "paragraph": 1, "expect": "Ako podnesak sadrži neki formalni nedostatak koji sprečava postupanje po podnesku",
+   "text": "Ako podnesak sadrži neki formalni nedostatak koji sprečava dalje postupanje organa nadležnog za rješavanje, ili ako je nerazumljiv ili nepotpun, organ je dužan da, najkasnije u roku od deset dana od dana prijema podneska, obavijesti podnosioca telefonom, usmeno ili pismeno da u roku ne dužem od sedam dana otkloni uočene nedostatke, o čemu sačinjava službenu zabilješku. Ukoliko organ očiglednom omaškom propusti da u navedenom roku utvrdi formalni nedostatak podneska koji sprečava dalje postupanje organa, dužan je da odmah po utvrđivanju postojanja nedostatka preduzme sve neophodne radnje u cilju otklanjanja nedostataka i predmet uzme kao prioritet u rješavanju."},
+
+  {"op": "insert_paragraph", "by": "66/18 čl. 6", "article": "čl. 57a", "after": 2,
+   "text": "Elektronskim putem dostavljen podnesak smatra se podnesenim u trenutku kada je organ stranci poslao potvrdu o prijemu podneska."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 6", "article": "čl. 57a", "after": 3,
+   "text": "Ako organ koji je primio podnesak iz tehničkih razloga ne može pročitati podnesak u elektronskoj formi, o tome će bez odgađanja, elektronskim putem ili na drugi odgovarajući način, obavijestiti podnosioca, koji je dužan da ponovo pošalje podnesak u ispravnoj elektronskoj formi koja je u upotrebi u tom organu ili ga dostavi na drugi način."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 6", "article": "čl. 57a", "after": 4,
+   "text": "Ako podnosilac ne dostavi ispravan podnesak u ostavljenom roku, smatraće se da podnesak nije ni podnesen."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 6", "article": "čl. 57a", "after": 5,
+   "text": "Podnesci se predaju elektronskim putem svakog dana u toku 24 časa. Smatra se da je podnesak predat elektronskim putem blagovremen ako je do isteka roka primljen u sistemu za prijem podnesaka."},
+
+  {"op": "insert_paragraph", "by": "66/18 čl. 7", "article": "čl. 68", "after": 6, "expect": "Protiv odbijanja zahteva",
+   "text": "Ako se spis predmeta vodi u elektronskoj formi, organ će osigurati tehničke uslove za njegovo pregledanje."},
+
+  {"op": "insert_article", "by": "66/18 čl. 8", "after": "čl. 71",
+   "article": {"article": "čl. 71a", "paragraphs": [
+     "Dostavljanje se može vršiti i elektronskim putem.",
+     "Dostava se smatra urednom kada lice kojem je pismeno upućeno potvrdi prijem pismena.",
+     "U slučaju da lice kojem je pismeno upućeno i nakon drugog pokušaja dostave od organa ne potvrdi prijem, pismeno upućeno stranci treći put smatraće se uredno dostavljenim od dana upućivanja."]}},
+
+  {"op": "insert_paragraph", "by": "66/18 čl. 9", "article": "čl. 194", "after": 5, "expect": "Rešenje se mora dostaviti stranci",
+   "text": "Rješenje se može donijeti i u elektronskom obliku, u skladu sa Zakonom o elektronskom dokumentu."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 9", "article": "čl. 194", "after": 6,
+   "text": "Na sadržaj rješenja u elektronskom obliku primjenjuju se odredbe ovog zakona koje se odnose na rješenje u pisanom obliku."},
+
+  {"op": "replace", "by": "66/18 čl. 10", "article": "čl. 206", "paragraph": 1, "old": "u roku od mesec dana", "new": "u roku od 30 dana"},
+  {"op": "replace", "by": "66/18 čl. 10", "article": "čl. 206", "paragraph": 1, "old": "u roku od dva meseca", "new": "u roku od 60 dana"},
+
+  {"op": "insert_article", "by": "66/18 čl. 11", "after": "čl. 212",
+   "article": {"article": "čl. 212a", "paragraphs": [
+     "Stranka se može odreći prava na žalbu u pisanom obliku ili usmeno na zapisnik od dana prijema prvostepenog rješenja do dana isteka roka za izjavljivanje žalbe.",
+     "Odricanje prava na žalbu u višestranačkim stvarima ima pravno dejstvo samo ako se sve stranke odreknu prava na žalbu.",
+     "Odricanje od prava na žalbu ne može se opozvati, o čemu organ neće donositi poseban akt."]}},
+
+  {"op": "replace", "by": "66/18 čl. 12", "article": "čl. 232", "paragraph": 1, "old": "u roku od dva meseca", "new": "u roku od 60 dana"},
+
+  {"op": "insert_article", "by": "66/18 čl. 13", "after": "čl. 276b",
+   "article": {"article": "čl. 276v", "paragraphs": [
+     "O rješavanju u upravnim stvarima vodi se službena evidencija.",
+     "Evidencija iz stava 1. ovog člana sadrži podatke o: broju podnesenih zahtjeva, broju pokrenutih postupaka po službenoj dužnosti, načinu i rokovima rješavanja upravnih stvari u prvostepenom i drugostepenim postupku, broju poništenih i ukinutih upravnih akata, broju odbačenih zahtjeva i broju obustavljenih postupaka.",
+     "Način iskazivanja podataka iz stava 2. ovog člana propisuje ministarstvo nadležno za poslove uprave."]}}
+]

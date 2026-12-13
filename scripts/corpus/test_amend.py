@@ -1,0 +1,138 @@
+"""Offline tests for amend.py and the RS Zakon o opštem upravnom postupku built with it (rs_zoup.py)."""
+import copy
+import json
+import unittest
+from pathlib import Path
+
+import amend
+import rs_zoup
+
+ROOT = Path(__file__).resolve().parents[2]
+ACT = ROOT / "corpus" / "rs" / "zakon-o-opstem-upravnom-postupku"
+
+BASE = [
+    {"article": "čl. 1", "part": "PRVI DEO", "heading": "Važenje zakona",
+     "paragraphs": ["Po ovom zakonu postupaju državni organi.", "Postupaju i preduzeća, kao i državni organi."]},
+    {"article": "čl. 2", "part": "PRVI DEO", "section": "1. Nadležnost / c) Dostavljanje državnim organima",
+     "paragraphs": ["Mesna nadležnost se određuje:\n1) prvo;\n2) drugo.", "Rok je 15 dana.", "Stav tri."]},
+]
+
+
+def run(edits, base=None):
+    articles = copy.deepcopy(base or BASE)
+    log = amend.apply(articles, edits)
+    return articles, log
+
+
+class Operations(unittest.TestCase):
+    def test_replace_counts_and_scope(self):
+        a, _ = run([{"op": "replace", "by": "x", "article": "čl. 1", "old": "državni organi",
+                     "new": "republički organi uprave", "count": 2}])
+        self.assertEqual(a[0]["paragraphs"][1], "Postupaju i preduzeća, kao i republički organi uprave.")
+        with self.assertRaisesRegex(amend.EditError, "found 2 times, expected 1"):
+            run([{"op": "replace", "by": "x", "article": "čl. 1", "old": "državni organi", "new": "y"}])
+        a, _ = run([{"op": "replace", "by": "x", "article": "čl. 1", "paragraph": 2, "old": "državni organi",
+                     "new": "y"}])
+        self.assertEqual(a[0]["paragraphs"][0], "Po ovom zakonu postupaju državni organi.")
+
+    def test_replace_whole_act_includes_titles(self):
+        a, _ = run([{"op": "replace", "by": "x", "article": "*", "word": True, "old": "državnim organima",
+                     "new": "republičkim organima uprave"}])
+        self.assertEqual(a[1]["section"], "1. Nadležnost / c) Dostavljanje republičkim organima uprave")
+
+    def test_replace_in_a_title_field(self):
+        a, _ = run([{"op": "replace", "by": "x", "article": "čl. 2", "field": "section", "old": "državnim",
+                     "new": "republičkim"}])
+        self.assertIn("republičkim", a[1]["section"])
+
+    def test_word_boundaries(self):
+        base = [{"article": "čl. 1", "paragraphs": ["preduzeće i preduzećem"]}]
+        a, _ = run([{"op": "replace", "by": "x", "article": "čl. 1", "word": True, "old": "preduzeće",
+                     "new": "privredno društvo"}], base)
+        self.assertEqual(a[0]["paragraphs"][0], "privredno društvo i preduzećem")
+
+    def test_paragraph_operations_and_expect(self):
+        a, _ = run([
+            {"op": "replace_paragraph", "by": "x", "article": "čl. 2", "paragraph": 2, "expect": "Rok je",
+             "text": "Rok je osam dana."},
+            {"op": "insert_paragraph", "by": "x", "article": "čl. 2", "after": 2, "text": "Novi stav."},
+            {"op": "delete_paragraph", "by": "x", "article": "čl. 2", "paragraph": 4, "expect": "Stav tri"},
+        ])
+        self.assertEqual(a[1]["paragraphs"][1:], ["Rok je osam dana.", "Novi stav."])
+        with self.assertRaisesRegex(amend.EditError, "expected 'Stav'"):
+            run([{"op": "delete_paragraph", "by": "x", "article": "čl. 2", "paragraph": 2, "expect": "Stav"}])
+        with self.assertRaisesRegex(amend.EditError, "has 3 paragraphs, not 5"):
+            run([{"op": "delete_paragraph", "by": "x", "article": "čl. 2", "paragraph": 5}])
+
+    def test_insert_article_inherits_part_and_section(self):
+        a, log = run([{"op": "insert_article", "by": "50/10 čl. 6", "after": "čl. 1",
+                       "article": {"article": "čl. 1a", "paragraphs": ["Novi član."]}},
+                      {"op": "insert_article", "by": "50/10 čl. 6", "after": "čl. 2",
+                       "article": {"article": "čl. 2a", "section": "5a. Novi odjeljak", "heading": "Naslov",
+                                   "paragraphs": ["Drugi novi član."]}}])
+        self.assertEqual([x["article"] for x in a], ["čl. 1", "čl. 1a", "čl. 2", "čl. 2a"])
+        self.assertEqual(a[1], {"article": "čl. 1a", "part": "PRVI DEO", "paragraphs": ["Novi član."]})
+        self.assertEqual(a[3]["section"], "5a. Novi odjeljak")
+        self.assertEqual(list(a[3]), ["article", "part", "section", "heading", "paragraphs"])
+        self.assertEqual(log[0], "50/10 čl. 6: insert_article čl. 1a")
+        with self.assertRaisesRegex(amend.EditError, "exists already"):
+            run([{"op": "insert_article", "by": "x", "after": "čl. 2", "article": {"article": "čl. 1",
+                                                                                  "paragraphs": ["x"]}}])
+
+    def test_absent_and_errors_name_the_edit(self):
+        with self.assertRaisesRegex(amend.EditError, r"edit 1 \(check, absent\): čl. 1 still has 'državni organi'"):
+            run([{"op": "absent", "by": "check", "pattern": r"državn\w* organ\w*"}])
+        run([{"op": "absent", "by": "check", "pattern": r"državn\w* organ\w*", "allow": ["čl. 1", "čl. 2"]}])
+        with self.assertRaisesRegex(amend.EditError, "no article 'čl. 9'"):
+            run([{"op": "replace", "by": "x", "article": "čl. 9", "old": "a", "new": "b"}])
+        with self.assertRaisesRegex(amend.EditError, "unknown op"):
+            run([{"op": "renumber", "by": "x"}])
+
+
+class RsZoup(unittest.TestCase):
+    """The committed RS act agrees with the edits file it was built from."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.edits = json.loads(rs_zoup.EDITS.read_text(encoding="utf8"))
+        cls.articles = [json.loads(x) for x in (ACT / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.meta = json.loads((ACT / "meta.json").read_text(encoding="utf8"))
+
+    def test_edits_are_well_formed(self):
+        ops = {"replace", "replace_paragraph", "delete_paragraph", "insert_paragraph", "insert_article", "absent"}
+        for edit in self.edits:
+            self.assertIn(edit["op"], ops)
+            self.assertRegex(edit["by"], r"^(87/07|50/10|66/18) ")
+
+    def test_inserted_text_is_in_the_act(self):
+        paragraphs = {p for a in self.articles for p in a["paragraphs"]}
+        ids = {a["article"] for a in self.articles}
+        for edit in self.edits:
+            if edit["op"] == "insert_article":
+                self.assertIn(edit["article"]["article"], ids)
+                for p in edit["article"]["paragraphs"]:
+                    self.assertTrue(any(p in q for q in paragraphs), p[:50])
+            elif edit["op"] in ("insert_paragraph", "replace_paragraph"):
+                self.assertTrue(any(edit["text"] in q for q in paragraphs), edit["text"][:50])
+
+    def test_replaced_terms_are_gone(self):
+        text = json.dumps(self.articles, ensure_ascii=False)
+        for pattern in (r"državni organ", r"državnog organa", r"preduzeće", r"preduzeća", r"javni tužilac",
+                        r"Javni tužilac", r"javnog tužioca", "telegrafski"):
+            self.assertNotIn(pattern, text)
+
+    def test_meta(self):
+        self.assertFalse(self.meta["consolidated"])
+        self.assertEqual(self.meta["articles"], len(self.articles))
+        self.assertEqual(self.meta["gazette"], "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18")
+        self.assertEqual(len(self.articles), 277 + 11)
+
+    def test_squeeze_ignores_layout(self):
+        self.assertEqual(rs_zoup.squeeze("Над зор над спро во ђе њем – „x“"), rs_zoup.squeeze("Nadzor nad sprovođenjem x"))
+        self.assertTrue(rs_zoup.verify_insertions(
+            [{"op": "insert_paragraph", "by": "50/10 čl. 32", "text": "Nadzor nad provođenjem"}],
+            {"50/10": "Над зор над спро во ђе њем"}))
+
+
+if __name__ == "__main__":
+    unittest.main()
