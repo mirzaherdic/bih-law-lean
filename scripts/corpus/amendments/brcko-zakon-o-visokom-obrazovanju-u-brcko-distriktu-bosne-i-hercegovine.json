@@ -1,0 +1,54 @@
+[
+ {
+  "op": "replace",
+  "by": "4/26 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "expect": "U oblasti visokog obrazovanja Skupština",
+  "old": "d) donosi akt o proglašenju privatne visokoškolske ustanove od posebnog interesa za Distrikt i daje saglasnost na ugovor između Distrikta i visokoškolske ustanove od posebnog interesa za Distrikt;",
+  "new": "d) donosi akt o proglašenju privatne visokoškolske ustanove i javne visokoškolske ustanove ili organizacione jedinice privatne ili javne visokoškolske ustanove od posebnog ili javnog interesa za Distrikt i daje saglasnost na ugovor između Distrikta i visokoškolske ustanove od posebnog ili javnog interesa za Distrikt;"
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 2",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "expect": "U oblasti visokog obrazovanja Vlada",
+  "old": "d) predlaže akt o proglašenju privatne visokoškolske ustanove od posebnog interesa za Distrikt i potpisuje ugovor između Distrikta i visokoškolske ustanove od posebnog interesa za Distrikt;",
+  "new": "d) predlaže akt o proglašenju privatne visokoškolske ustanove i javne visokoškolske ustanove ili organizacione jedinice privatne ili javne visokoškolske ustanove od posebnog ili javnog interesa za Distrikt i potpisuje ugovor između Distrikta i visokoškolske ustanove od posebnog ili javnog interesa za Distrikt;"
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 3",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "expect": "U oblasti visokog obrazovanja Odjeljenje",
+  "old": "e) donosi rješenje o akreditaciji visokoškolske ustanove;",
+  "new": "e) donosi rješenje o akreditaciji visokoškolske ustanove i rješenje kojim se rok važenja akreditacije može produžiti do okončanja započetog postupka akreditacije"
+ },
+ {
+  "op": "replace",
+  "by": "4/26 čl. 4",
+  "article": "čl. 35",
+  "paragraph": 5,
+  "expect": "(5) Akreditacija se izdaje najduže",
+  "old": "nakon čega se provodi ponovna akreditacija.",
+  "new": "nakon čega se provodi ponovna akreditacija, izuzev u slučaju donošenja rješenja iz člana 14 stava 1 tačke e) i člana 35a zakona"
+ },
+ {
+  "op": "insert_article",
+  "by": "4/26 čl. 5",
+  "after": "čl. 35",
+  "article": {
+   "article": "čl. 35a",
+   "heading": "(Rok u kojem se obavlja postupak akreditacije)",
+   "paragraphs": [
+    "(1) Postupak akreditacije se provodi u roku od najviše 12 mjeseci od dana sklapanja ugovora o akreditaciji između visokoškolske ustanove i Odjeljenja za obrazovanje, odnosno od dana imenovanja Komisije stručnjaka. Učesnici u postupku akreditacije dužni su uskladiti sve aktivnosti kako bi se poštovao navedeni rok.",
+    "(2) Ukoliko se postupak akreditacije ne obavi u navedenom roku, rok se iz opravdanih razloga može produžiti najduže za 12 mjeseci, o čemu odlučuje Odjeljenje za obrazovanje.",
+    "(3) Opravdanim razlozima, u kontekstu navedenog, mogu se smatrati:\na) nedostatak stručnjaka na Listi stručnjaka Agencije;\nb) nemogućnost realizovanja posjete Komisije stručnjaka (odstupanje iz Komisije stručnjaka, vremenske nepogode);\nc) pojava pandemije (mjere ograničenja kretanja);\nd) različite vrste restriktivnih mjera donesene od strane nadležnih institucija, a koje mogu biti uzrokovane institucionalnim (sudskim) postupcima ili višom silom.",
+    "(4) Ukoliko se postupak akreditacije iz objektivnih razloga ne okonča u propisanom roku za one visokoškolske ustanove koje su prethodno prošle postupak akreditacije, Odjeljenje za obrazovanje može donijeti dopunsko rješenje u kojem se utvrđuje novi rok važenja akreditacije, a koji ne može biti duži od 18 mjeseci od isteka prethodne akreditacije, osim u slučaju kada se ustanovi u postupku izda pismo očekivanja gdje se rok dopunskog rješenja produžava do donošenja rješenja kojim će se postupak okončati.",
+    "(5) Izuzetno, u slučaju da postupak akreditacije nije završen u navedenom roku a iz naročito opravdanih razloga Odjeljenje za obrazovanje može donijeti rješenje kojim se rok važenja akreditacije može produžiti do okončanja započetog postupka akreditacije."
+   ]
+  }
+ }
+]

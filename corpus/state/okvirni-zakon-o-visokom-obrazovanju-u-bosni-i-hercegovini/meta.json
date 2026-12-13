@@ -1,0 +1,24 @@
+{
+  "title": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 59/07, 59/09",
+  "source_urls": [
+    "https://www.hea.gov.ba/Content/Open/105",
+    "https://www.hea.gov.ba/Content/Open/51"
+  ],
+  "fetched_at": "2026-12-13T22:12:06Z",
+  "consolidated": false,
+  "articles": 66,
+  "notes": [
+    "Text: Agency for Development of Higher Education and Quality Assurance (Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta, hea.gov.ba, 'Zakoni'), the original act of 2007 (Službeni glasnik BiH 59/07; the file name says '59/07 i 59/09' but the text is the 2007 one), with the amending law Službeni glasnik BiH 59/09 (from the same page) applied by hand: čl. 6 gets a new paragraph 5, in čl. 61 st. 2 'dvije godine' becomes 'četiri godine'. Edits in scripts/corpus/amendments/state-okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini.json. No other amending law in the act lists of Službeni glasnik BiH 2003–2026 (gazette_toc.py --match OBRAZOVANJ, checked 2026-12-13: 59/07 of 7. 8. 2007 and 59/09 of 28. 7. 2009 only). Issues whose page lists no act and whose PDF is not free stay unchecked (2007: 17, 25; from 2013 a few a year, listed by gazette_toc.py); they are probably issues without an official part.",
+    "Not checked against the gazette: the whole-issue PDFs of Službeni glasnik BiH of 2007 and 2009 need a subscription on sluzbenilist.ba, and its issue pages before 2009 list act titles only. The text is the copy published by HEA, a state agency that applies this law; it is a retyped text, not a gazette page. The 2009 issue page lists the amending law's title (issue 59/09) without its text.",
+    "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item is one paragraph (the amending law counts them so: 'u članu 6. iza stava 4.'). Kept as published: the English terms in square brackets ('[the degree of Bachelor]', čl. 5) and the Council of Europe references ('[R(97)1]', čl. 2), and a Cyrillic 'е' at the start of 'еvropskog' in čl. 53.",
+    "Line break inside a sentence removed: 'strukturu unutar ustanove koju' / 'čine jedinice koje mogu biti f'.",
+    "Line break inside a sentence removed: 'a osigurava poštivanje važećeg' / 'еvropskog sistema prijenosa kr'.",
+    "Line break inside a sentence removed: 'vog stupanja na snagu, od kada' / 'će se obavezno uvesti i ECTS s'.",
+    "Line break inside a sentence removed: 'i visokog obrazovanja uskladit' / 'će se s odredbama ovog zakona '.",
+    "Section titles with a colon or a sub-number, which the splitter left as the last paragraph of the article before them, are section titles again: '2. Visoko obrazovanje: ciljevi i značaj' (after čl. 2), '3. Ciklusi u visokom obrazovanju i evropski sistem prijenosa bodova (u daljnjem tekstu međunarodna oznaka: ECTS)' (after čl. 4), '4.1. Akreditacija visokoškolskih ustanova' (after čl. 48), '4.2. Forma i sadržaj diplome i dodatka diplomi' (after čl. 49), '4. 3. Statut i tijela Agencije' (after čl. 50), '4. 4. Finansiranje Agencije' (after čl. 51); sub-sections are written '4. … / 4.1. …'.",
+    "2 edits applied by scripts/corpus/education.py (amend.py); every inserted text was found in the amending act."
+  ]
+}

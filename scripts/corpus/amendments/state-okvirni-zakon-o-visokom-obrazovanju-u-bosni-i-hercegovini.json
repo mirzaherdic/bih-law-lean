@@ -1,0 +1,19 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "59/09 čl. 1",
+  "article": "čl. 6",
+  "after": 4,
+  "expect": "Osim zvanja koja se dodjeljuju",
+  "text": "Pravilnik o korištenju akademskih titula, te sticanju naučnih i stručnih zvanja iz stava 4. ovog člana donosi Vijeće ministara BiH, na prijedlog Ministarstva civilnih poslova BiH."
+ },
+ {
+  "op": "replace",
+  "by": "59/09 čl. 2",
+  "article": "čl. 61",
+  "paragraph": 2,
+  "expect": "Akreditacija visokoškolskih ustanova bit će",
+  "old": "dvije godine",
+  "new": "četiri godine"
+ }
+]

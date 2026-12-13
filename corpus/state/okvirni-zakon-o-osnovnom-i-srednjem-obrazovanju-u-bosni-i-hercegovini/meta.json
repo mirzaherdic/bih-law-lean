@@ -1,0 +1,24 @@
+{
+  "title": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 18/03",
+  "source_urls": [
+    "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf"
+  ],
+  "fetched_at": "2026-12-13T22:11:37Z",
+  "consolidated": false,
+  "articles": 61,
+  "notes": [
+    "Text: Agency for Preschool, Primary and Secondary Education (Agencija za predškolsko, osnovno i srednje obrazovanje, aposo.gov.ba, 'Zakoni i propisi'), the original act as adopted on 27 and 30 June 2003 (Službeni glasnik BiH 18/03). No amending law: none in the act lists of Službeni glasnik BiH 2003–2026 (scripts/corpus/gazette_toc.py --match OBRAZOVANJ, checked 2026-12-13; the 2003 issue list names the act in 18/03 of 1. 7. 2003). Issues whose page lists no act and whose PDF is not free stay unchecked (2007: 17, 25; from 2013 a few a year, listed by gazette_toc.py); they are probably issues without an official part.",
+    "Not checked against the gazette: the whole-issue PDFs of Službeni glasnik BiH of 2003 need a subscription on sluzbenilist.ba, and its issue pages before 2009 list act titles only. The text is the copy published by APOSO, a state agency that applies this law; it is a retyped text, not a gazette page.",
+    "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item is one paragraph. čl. 1 lists the act's chapters and sections ('I - Općeodredbe', '1. svrha obrazovanja', …) inside its text; they are kept as paragraphs and list items of čl. 1, not read as titles.",
+    "The PDF's font prints a capital 'Š' as 'š' in some places and two letters in an old YU font (']' for 'Ć', '\\' for 'Đ'); the corrections below restore the capitals (no word is changed).",
+    "Characters the PDF's fonts map to wrong code points were corrected: ']' to 'Ć' (1×), '\\' to 'Đ' (1×).",
+    "'š' at the start of a line replaced by 'Š' (14×): 'Škola ima odgovornost da, u vlastitoj i …'; 'Škola će unapređivati i štititi vjerske …'; 'Škola ne može preduzimati bilo kakve mje…'; 'Škole su dužne osigurati svu moguću pomo…'; 'Škola svoju ulogu i obaveze ostvaruje u …'; 'Škola ne smije vršiti diskriminaciju u p…'; 'Škola promovira jednake šanse za sve svo…'; 'Škola promovira i razvija stalno i dinam…'; 'Škola, roditelji, djeca i lokalna sredin…'; 'Škola uživa odgovarajući stepen autonomi…'; 'Škola poštuje slobodu nastavnika da izvo…'; 'Škola pruža nastavnicima optimalnu podrš…'; 'Školski odbor odgovoran je za utvrđivanj…'; 'Škola ima stručne organe: nastavničko vi…'.",
+    "Extracted line 'VI - ULOGA I OBAVEZE šKOLE' replaced by 'VI - ULOGA I OBAVEZE ŠKOLE' (1×).",
+    "Extracted line 'X - UPRAVLJANJE OBRAZOVNIM SISTEMOM U šKOLAMA' replaced by 'X - UPRAVLJANJE OBRAZOVNIM SISTEMOM U ŠKOLAMA' (1×).",
+    "Extracted line 'XII - ZAšTITA PRAVA' replaced by 'XII - ZAŠTITA PRAVA' (1×).",
+    "Extracted line '1. školski organi i tijela' replaced by '1. Školski organi i tijela' (1×)."
+  ]
+}

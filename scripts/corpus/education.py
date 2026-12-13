@@ -1,0 +1,372 @@
+#!/usr/bin/env python3
+"""Ingests the education laws (roadmap phase 4, education sweep, stage 1; MH-142) with fetch_act.py and amend.py.
+
+  python3 scripts/corpus/education.py [--offline] [--only SLUG]
+
+Each act's source, layout options, corrections of the extracted text and notes are recorded here, so the ingest
+can be repeated when an act is amended (roadmap phase 6). Where an amendment came after the newest consolidated or
+original text, its edits are in scripts/corpus/amendments/<jurisdiction>-<slug>.json and are applied here with
+amend.py, after checking that every inserted text appears word for word in the amending act. --offline re-splits
+the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/ instead of downloading them again.
+
+Scope (MH-142): the main laws on primary, secondary and higher education at each level that has them. FBiH has
+none: education is a cantonal competence (FBiH Constitution čl. III.4 b), so cantonal laws come in phase 5. The RS
+laws have no official consolidated text and several amendments each; they are hand consolidations of their own
+(filed as separate issues).
+"""
+import argparse
+import json
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE))
+
+import amend  # noqa: E402
+from fetch_act import USER_AGENT, check_sequence, count_articles  # noqa: E402
+
+APOSO = "https://aposo.gov.ba/sadrzaj/uploads/"
+HEA = "https://www.hea.gov.ba/Content/Open/"
+BD = "https://skupstinabd.ba/3-zakon/ba/"
+
+UNCHECKED = (" Issues whose page lists no act and whose PDF is not free stay unchecked (2007: 17, 25; from 2013 a few "
+             "a year, listed by gazette_toc.py); they are probably issues without an official part.")
+AGENCY_NOTE = ("Not checked against the gazette: the whole-issue PDFs of Službeni glasnik BiH of {year} need a "
+               "subscription on sluzbenilist.ba, and its issue pages before 2009 list act titles only. The text is "
+               "the copy published by {agency}, a state agency that applies this law; it is a retyped text, not a "
+               "gazette page.")
+
+
+def bd(folder: str, name: str) -> str:
+    return BD + urllib.parse.quote(f"{folder}/{name}")
+
+
+ACTS = [
+    {
+        "url": APOSO + "Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "jurisdiction": "state",
+        "slug": "okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini",
+        "title": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "options": ["--line-paragraphs", "--translate", "]\\", "ĆĐ",
+                    "--line-start", "š", "Š",
+                    "--replace", "VI - ULOGA I OBAVEZE šKOLE", "VI - ULOGA I OBAVEZE ŠKOLE",
+                    "--replace", "X - UPRAVLJANJE OBRAZOVNIM SISTEMOM U šKOLAMA",
+                    "X - UPRAVLJANJE OBRAZOVNIM SISTEMOM U ŠKOLAMA",
+                    "--replace", "XII - ZAšTITA PRAVA", "XII - ZAŠTITA PRAVA",
+                    "--replace", "1. školski organi i tijela", "1. Školski organi i tijela"],
+        "notes": [
+            "Text: Agency for Preschool, Primary and Secondary Education (Agencija za predškolsko, osnovno i srednje "
+            "obrazovanje, aposo.gov.ba, 'Zakoni i propisi'), the original act as adopted on 27 and 30 June 2003 "
+            "(Službeni glasnik BiH 18/03). No amending law: none in the act lists of Službeni glasnik BiH "
+            "2003–2026 (scripts/corpus/gazette_toc.py --match OBRAZOVANJ, checked 2026-12-13; the 2003 issue list "
+            "names the act in 18/03 of 1. 7. 2003)." + UNCHECKED,
+            AGENCY_NOTE.format(year=2003, agency="APOSO"),
+            "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item is one "
+            "paragraph. čl. 1 lists the act's chapters and sections ('I - Općeodredbe', '1. svrha obrazovanja', …) "
+            "inside its text; they are kept as paragraphs and list items of čl. 1, not read as titles.",
+            "The PDF's font prints a capital 'Š' as 'š' in some places and two letters in an old YU font "
+            "(']' for 'Ć', '\\' for 'Đ'); the corrections below restore the capitals (no word is changed).",
+        ],
+    },
+    {
+        "url": APOSO + "Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "jurisdiction": "state",
+        "slug": "okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini",
+        "title": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "options": [],
+        "notes": [
+            "Text: Agency for Preschool, Primary and Secondary Education (aposo.gov.ba, 'Zakoni i propisi'), the "
+            "original act as adopted on 4 June and 23 July 2008 (Službeni glasnik BiH 63/08). No amending law: none in "
+            "the act lists of Službeni glasnik BiH 2003–2026 (scripts/corpus/gazette_toc.py --match OBRAZOVANJ, "
+            "checked 2026-12-13; 63/08 of 5. 8. 2008)." + UNCHECKED,
+            AGENCY_NOTE.format(year=2008, agency="APOSO"),
+            "Quirk kept as published: 'obljavljivanja' (čl. 25). Articles 1–3, 12, 14, 22, 24 and 25 have one "
+            "unnumbered paragraph; the others number their paragraphs '(1)'.",
+        ],
+    },
+    {
+        "url": HEA + "105",
+        "jurisdiction": "state",
+        "slug": "okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+        "title": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "options": ["--line-paragraphs",
+                    "--join", "Statut visokoškolske ustanove predviđa organizacionu strukturu",
+                    "--join", "U formuliranju pravila, javna visokoškolska ustanova osigurava poštivanje važećeg",
+                    "--join", "Visokoškolske ustanove počinju s prilagođavanjem studija ovom zakonu",
+                    "--join", "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit"],
+        # Section titles the splitter cannot tell from text (a colon in the title, sub-numbers "4.1."): they end up as
+        # the last paragraph of the article before them and are moved back to the "section" of the articles after.
+        "titles": {
+            "2. Visoko obrazovanje: ciljevi i značaj": "2. Visoko obrazovanje: ciljevi i značaj",
+            "3. Ciklusi u visokom obrazovanju i evropski sistem prijenosa bodova (u daljnjem tekstu međunarodna "
+            "oznaka: ECTS)": "3. Ciklusi u visokom obrazovanju i evropski sistem prijenosa bodova (u daljnjem "
+                             "tekstu međunarodna oznaka: ECTS)",
+            "4.1. Akreditacija visokoškolskih ustanova": "4. Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta / 4.1. Akreditacija visokoškolskih ustanova",
+            "4.2. Forma i sadržaj diplome i dodatka diplomi": "4. Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta / 4.2. Forma i sadržaj diplome i dodatka diplomi",
+            "4. 3. Statut i tijela Agencije": "4. Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta / 4. 3. Statut i tijela Agencije",
+            "4. 4. Finansiranje Agencije": "4. Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta / 4. 4. Finansiranje Agencije",
+        },
+        "amendments": [
+            {"act": "59/09", "url": HEA + "51", "file": "59-09-zakon-o-izmjeni-i-dopuni.pdf"},
+        ],
+        "notes": [
+            "Text: Agency for Development of Higher Education and Quality Assurance (Agencija za razvoj visokog "
+            "obrazovanja i osiguranje kvaliteta, hea.gov.ba, 'Zakoni'), the original act of 2007 (Službeni glasnik "
+            "BiH 59/07; the file name says '59/07 i 59/09' but the text is the 2007 one), with the amending law "
+            "Službeni glasnik BiH 59/09 (from the same page) applied by hand: čl. 6 gets a new paragraph 5, in čl. 61 "
+            "st. 2 'dvije godine' becomes 'četiri godine'. Edits in "
+            "scripts/corpus/amendments/state-okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini.json. "
+            "No other amending law in the act lists of Službeni glasnik BiH 2003–2026 (gazette_toc.py --match "
+            "OBRAZOVANJ, checked 2026-12-13: 59/07 of 7. 8. 2007 and 59/09 of 28. 7. 2009 only)." + UNCHECKED,
+            AGENCY_NOTE.format(year="2007 and 2009", agency="HEA") + " The 2009 issue page lists the amending "
+            "law's title (issue 59/09) without its text.",
+            "Paragraphs (stavovi) are not numbered in the source: each line that is not a list item is one paragraph "
+            "(the amending law counts them so: 'u članu 6. iza stava 4.'). Kept as published: the English terms in "
+            "square brackets ('[the degree of Bachelor]', čl. 5) and the Council of Europe references "
+            "('[R(97)1]', čl. 2), and a Cyrillic 'е' at the start of 'еvropskog' in čl. 53.",
+        ],
+    },
+    {
+        "url": bd("Zakon o obrazovanju u osnovnim i srednjim s--kolama",
+                  "10B21-24 Zakon o obrazovanju u osnovnim i srednjim s--kolama Brc--ko distrikta BiH - "
+                  "prec--is--c-eni tekst.pdf"),
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine",
+        "title": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+        "options": [],
+        "split": [("čl. 40", 1)],
+        "amendments": [
+            {"act": "27/26", "file": "27-26-zakon-o-izmjenama-i-dopunama.pdf",
+             "url": bd("Zakon o obrazovanju u osnovnim i srednjim s--kolama",
+                       "11B27-26  Zakon o izmjenama i dopunam Zakona o obrazovanju u osnovnim i srednjim "
+                       "s--kolama.pdf")},
+            {"act": "35/26", "file": "35-26-ispravka.pdf",
+             "url": bd("Zakon o obrazovanju u osnovnim i srednjim s--kolama", "12B35-26 Ispravka.pdf")},
+        ],
+        "notes": [
+            "Text: Assembly of Brčko District (skupstinabd.ba, laws register), the official consolidated text "
+            "(prečišćeni tekst) established by the Assembly's Legislative Commission on 11 June 2024 and published in "
+            "Službeni glasnik Brčko distrikta BiH 21/24; its čl. 150 lists the original law (in force 24 April 2008) "
+            "and amendments in force up to 6 October 2023. The Commission's enacting note before the title is left "
+            "out.",
+            "Applied by hand: the amending law of 9 September 2026 (Službeni glasnik Brčko distrikta BiH 27/26, in "
+            "force on adoption), from the same register folder: new čl. 55 st. 3 and čl. 56 st. 3 (the following "
+            "paragraphs renumbered; 27/26 prints the text of the new čl. 56 st. 3 without its number '(3)', which is added "
+            "as in st. 3 of čl. 55) and new čl. 148b. Edits in scripts/corpus/amendments/"
+            "brcko-zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine.json. "
+            "The correction 35/26 (30 October 2026) replaces 'primjerno vladanje' by 'uzorno vladanje' in čl. 1 and 2 "
+            "of 27/26 in the Croatian edition only; this is the Bosnian edition, which keeps 'primjerno vladanje'. "
+            "The register lists nothing later (checked 2026-12-13).",
+            "Kept as published: čl. 40 prints its first three paragraphs without numbers, followed by '(4)' to "
+            "'(6)'; čl. 118 st. 1 starts with an opening quotation mark '„' left from an amending law; čl. 117a–117c "
+            "and 141–143 have no title.",
+        ],
+    },
+    {
+        "url": bd("Zakon o visokom obrazovanju u Brc--ko distriktu",
+                  "05B21-24 Zakon o visokom obrazovanju u Brc--ko distriktu BiH - prec--is--c-eni tekst.pdf"),
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+        "title": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+        "options": [],
+        "amendments": [
+            {"act": "4/26", "file": "4-26-zakon-o-izmjeni-i-dopunama.pdf",
+             "url": bd("Zakon o visokom obrazovanju u Brc--ko distriktu",
+                       "06B04-26. Zakon o izmjeni i dopunama Zakona o visokom obrazovanju.pdf")},
+        ],
+        "notes": [
+            "Text: Assembly of Brčko District (skupstinabd.ba, laws register), the official consolidated text "
+            "(prečišćeni tekst) established by the Assembly's Legislative Commission on 11 June 2024 and published in "
+            "Službeni glasnik Brčko distrikta BiH 21/24; its čl. 164 lists the original law (in force 24 October "
+            "2009) and amendments in force on 17 July 2018, 8 May 2020 and 20 December 2022. The Commission's "
+            "enacting note before the title is left out.",
+            "Applied by hand: the amending law of 28 January 2026 (Službeni glasnik Brčko distrikta BiH 4/26, in "
+            "force on the eighth day after publication), from the same register folder: čl. 12 st. 1 t. d) and "
+            "čl. 13 st. 1 t. d) replaced, words added to čl. 14 st. 1 t. e) and čl. 35 st. 5, new čl. 35a. Edits in "
+            "scripts/corpus/amendments/brcko-zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine.json. "
+            "The register lists nothing later (checked 2026-12-13).",
+            "How 4/26 was read: čl. 3 deletes the semicolon at the end of čl. 14 st. 1 t. e) and adds words, and "
+            "čl. 4 replaces the full stop of čl. 35 st. 5 by a comma and adds words; neither gives a new final "
+            "punctuation mark, so both provisions now end without one, as the amendment literally reads. The new "
+            "t. d) of čl. 13 is printed as '… za Distrikt;.“'; the full stop after the semicolon is taken as the "
+            "end of the amending sentence and left out. In čl. 35a st. 3 t. d) the amending law has a footnote on "
+            "'višom silom': '1 Višom silom se smatraju svi slučajevi, odnosno neočekivani događaji, na koje "
+            "učesnici u postupku ne mogu svojim činjenjem ili nečinjenjem imati nikakvog uticaja' (the splitter "
+            "keeps no footnotes; it is recorded here verbatim).",
+            "Kept as published: čl. 14 prints its first paragraph without a number, followed by '(2)' and '(3)'.",
+        ],
+    },
+]
+
+
+def folder(act: dict) -> Path:
+    return ROOT / "corpus" / act["jurisdiction"] / act["slug"]
+
+
+def raw_file(act: dict, offline: bool) -> Path | None:
+    """The main original in raw/ for --offline (the one file not named after an amendment)."""
+    if not offline:
+        return None
+    names = {a["file"] for a in act.get("amendments", [])}
+    raws = [p for p in sorted((folder(act) / "raw").glob("*")) if p.name not in names]
+    if len(raws) != 1:
+        raise SystemExit(f"--offline: expected one original in raw/ for {act['slug']}, found {len(raws)}")
+    return raws[0]
+
+
+def command(act: dict, offline: bool) -> list[str]:
+    cmd = [sys.executable, str(HERE / "fetch_act.py"), act["url"], "--jurisdiction", act["jurisdiction"],
+           "--slug", act["slug"], "--title", act["title"], "--gazette", act["gazette"], "--force"]
+    if act.get("consolidated"):
+        cmd.append("--consolidated")
+    raw = raw_file(act, offline)
+    if raw:
+        cmd += ["--file", str(raw)]
+    cmd += act["options"]
+    for note in act["notes"]:
+        cmd += ["--note", note]
+    return cmd
+
+
+def fetch_amendment(act: dict, amendment: dict, offline: bool) -> str:
+    """The amending act's text (pdf_text.py), downloaded to the act's raw/ folder."""
+    from pdf_text import pdf_lines  # noqa: PLC0415
+    path = folder(act) / "raw" / amendment["file"]
+    if not offline:
+        request = urllib.request.Request(amendment["url"], headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(request, timeout=120) as response:
+            path.write_bytes(response.read())
+    return "\n".join(pdf_lines(path.read_bytes()))
+
+
+def squeeze(text: str) -> str:
+    """For comparing inserted text with the amending act: no whitespace, quotation marks or case."""
+    return "".join(c for c in text if not c.isspace() and c not in "„“”\"").casefold()
+
+
+def inserted(edit: dict) -> list[str]:
+    if edit["op"] in ("insert_paragraph", "replace_paragraph"):
+        return [edit["text"]]
+    if edit["op"] == "insert_article":
+        return [edit["article"].get("heading", "")] + edit["article"]["paragraphs"]
+    if edit["op"] == "replace":
+        # words added after the old text ("briše se tačka-zarez i dodaju se riječi: …"): check only the words added
+        kept = edit["old"].rstrip(".;,")
+        new = edit["new"]
+        return [new[len(kept):].lstrip(" .;,")] if new.startswith(kept) else [new]
+    return []
+
+
+def apply_amendments(act: dict, offline: bool) -> None:
+    base = folder(act)
+    edits_path = HERE / "amendments" / f"{act['jurisdiction']}-{act['slug']}.json"
+    edits = json.loads(edits_path.read_text(encoding="utf8"))
+    texts = {a["act"]: squeeze(fetch_amendment(act, a, offline)) for a in act["amendments"]}
+    problems = []
+    for edit in edits:
+        source = texts[edit["by"].split()[0]]
+        for text in inserted(edit):
+            # "(4) " for "(3) ": a renumbering the amending act states in words, not as text
+            # a new paragraph's number "(3) " may be stated only in words ("dodaje se novi stav 3 koji glasi:")
+            bare = re.sub(r"^\(\d+\)\s*", "", text)
+            if text and not (edit["op"] == "replace" and len(text) < 8) and squeeze(bare) not in source:
+                problems.append(f"{edit['by']}: not in the amending act: {text[:70]!r}")
+    if problems:
+        raise SystemExit("\n".join(problems))
+    articles = [json.loads(line) for line in (base / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    try:
+        log = amend.apply(articles, edits)
+    except amend.EditError as e:
+        raise SystemExit(f"{act['slug']}: {e}")
+    sequence = check_sequence(articles)
+    if sequence:
+        raise SystemExit(f"{act['slug']}: irregular article sequence after the amendments: {sequence}")
+    write(act, articles, [a["url"] for a in act["amendments"]],
+          [f"{len(log)} edits applied by scripts/corpus/education.py (amend.py); every inserted text was found in "
+           "the amending act."])
+    print(f"{base.relative_to(ROOT)}: {count_articles(articles)} articles after {len(log)} edits")
+
+
+def split_paragraphs(act: dict) -> None:
+    """Paragraphs the source prints without numbers inside a numbered article are run together by the splitter;
+    each of their lines becomes its own paragraph again."""
+    articles = [json.loads(line) for line in (folder(act) / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    notes = []
+    for ident, paragraph in act["split"]:
+        a = next(a for a in articles if a["article"] == ident)
+        parts = a["paragraphs"][paragraph - 1].split("\n")
+        a["paragraphs"][paragraph - 1:paragraph] = parts
+        notes.append(f"{ident}: its unnumbered paragraph {paragraph} holds {len(parts)} lines, one paragraph each "
+                     f"(split into {len(parts)} paragraphs, whitespace only).")
+    write(act, articles, [], notes)
+
+
+def move_titles(act: dict) -> None:
+    """Section titles left as the last paragraph of the article before them become the "section" of the articles
+    that follow, up to the next title the splitter found."""
+    articles = [json.loads(line) for line in (folder(act) / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    titles = dict(act["titles"])
+    previous, current, moved = None, None, []
+    for a in articles:
+        if a.get("section") != previous:   # a title the splitter found
+            previous = current = a.get("section")
+        if current:
+            a["section"] = current
+        if a["paragraphs"] and a["paragraphs"][-1] in titles:
+            title = a["paragraphs"].pop()
+            current = titles.pop(title)
+            moved.append(f"'{title}' (after {a['article']})")
+    if titles:
+        raise SystemExit(f"{act['slug']}: titles not found at the end of an article: {list(titles)}")
+    write(act, articles, [], ["Section titles with a colon or a sub-number, which the splitter left as the last "
+                              "paragraph of the article before them, are section titles again: " + ", ".join(moved)
+                              + "; sub-sections are written '4. … / 4.1. …'."])
+
+
+def write(act: dict, articles: list[dict], urls: list[str], notes: list[str]) -> None:
+    base = folder(act)
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["source_urls"] += [u for u in urls if u not in meta["source_urls"]]
+    meta["articles"] = count_articles(articles)
+    meta["notes"] = meta.get("notes", []) + notes
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    with open(base / "articles.jsonl", "w", encoding="utf8") as out:
+        for article in articles:
+            out.write(json.dumps(article, ensure_ascii=False) + "\n")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--offline", action="store_true", help="split the originals in raw/ instead of downloading")
+    parser.add_argument("--only", choices=[a["slug"] for a in ACTS], help="ingest one act")
+    args = parser.parse_args()
+    for act in ACTS:
+        if args.only and act["slug"] != args.only:
+            continue
+        result = subprocess.run(command(act, args.offline), stderr=subprocess.PIPE, text=True)
+        for line in result.stderr.splitlines():
+            if not line.startswith("pdf: "):   # dropped running headers and footnotes; see pdf_text.py
+                print(line, file=sys.stderr)
+        if result.returncode:
+            return result.returncode
+        if act.get("split"):
+            split_paragraphs(act)
+        if act.get("titles"):
+            move_titles(act)
+        if act.get("amendments"):
+            apply_amendments(act, args.offline)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
