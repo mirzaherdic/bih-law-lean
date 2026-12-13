@@ -6,6 +6,7 @@ Official texts of BiH legislation, split into articles.
 corpus/
   SOURCES.md                      where each legal order's texts come from
   INDEX.md                        one row per ingested act: code, title, gazette, version date, status
+  MAINTENANCE.md                  amendment checks of the ingested acts, one section per maintenance round
   <jurisdiction>/<act-slug>/
     meta.json                     title, jurisdiction, rank, gazette refs, source URL(s), fetched_at, consolidated: bool
     articles.jsonl                one {"article": "čl. 12", "part": "DIO …", "section": "1. …", "heading": "(…)", "paragraphs": ["(1) …", "(2) …"]} per line
