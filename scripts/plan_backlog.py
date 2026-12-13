@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Files the whole planned backlog of docs/roadmap.md as Linear issues, so the runner never
+runs out of work.
+
+  plan_backlog.py --dry-run     print the plan
+  plan_backlog.py               file every planned issue that does not exist yet
+
+Idempotent: an issue whose title already exists (any state, label BiH-Law) is not filed
+again, and its identifier is reused for the blocking relations. Issues are filed in plan
+order: the runner takes the oldest unblocked issue first, so the plan runs domain by domain,
+and a stuck issue only holds up its own domain.
+
+Reads LINEAR_API_KEY from the environment.
+"""
+import json
+import os
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTRACT = json.loads((ROOT / ".agent/runner.json").read_text(encoding="utf8"))
+TEAM = CONTRACT["linear"]["teamKey"]
+LABEL = CONTRACT["linear"]["queueLabel"]
+READY = CONTRACT["linear"]["readyState"]
+PROJECT = "BiH law contradictions (Lean)"
+
+# State and entity domains (docs/roadmap.md phase 4), after administrative procedure, which
+# its own chain covers. Each: (slug, title, the main laws to look for).
+DOMAINS = [
+    ("labour", "labour",
+     "the labour laws of FBiH, RS and Brčko District and the Law on Labour in the Institutions of BiH; "
+     "bylaws on working hours, leave and dismissal"),
+    ("taxes", "tax",
+     "state laws on indirect taxation and VAT; FBiH and RS laws on income tax, profit tax and tax administration; "
+     "Brčko tax laws; their implementing rulebooks"),
+    ("company", "company",
+     "laws on business companies of FBiH, RS and Brčko; state framework law on registration of business entities; "
+     "entity registration laws"),
+    ("civil-procedure", "civil procedure",
+     "laws on civil procedure of FBiH, RS, Brčko and BiH; laws on enforcement procedure"),
+    ("criminal-procedure", "criminal procedure",
+     "criminal procedure codes of BiH, FBiH, RS and Brčko; laws on execution of criminal sanctions"),
+    ("misdemeanours", "misdemeanour",
+     "laws on misdemeanours of BiH, FBiH, RS and Brčko"),
+    ("data-protection", "data protection",
+     "the state law on personal data protection and the entity and Brčko rules that apply it"),
+    ("procurement", "public procurement",
+     "the state law on public procurement and its bylaws; entity and Brčko rules on procurement bodies and concessions"),
+    ("banking", "banking and AML",
+     "FBiH and RS laws on banks and banking agencies; the state law on prevention of money laundering and financing "
+     "of terrorist activities; Central Bank law"),
+    ("health-insurance", "health insurance",
+     "laws on health insurance of FBiH, RS and Brčko; laws on health care where they set insurance rights"),
+    ("pensions", "pension and disability insurance",
+     "laws on pension and disability insurance of FBiH, RS and Brčko"),
+    ("property", "property and inheritance",
+     "laws on property relations (stvarna prava), inheritance and land registers of FBiH, RS and Brčko"),
+    ("education", "education",
+     "the state framework laws on primary, secondary and higher education and the entity and Brčko education laws"),
+]
+
+CANTONS = ["Unsko-sanski kanton", "Posavski kanton", "Tuzlanski kanton", "Zeničko-dobojski kanton",
+           "Bosansko-podrinjski kanton Goražde", "Srednjobosanski kanton", "Hercegovačko-neretvanski kanton",
+           "Zapadnohercegovački kanton", "Kanton Sarajevo", "Kanton 10"]
+CANTON_DOMAINS = [
+    ("education", "education", "the canton's laws on primary, secondary and higher education"),
+    ("health", "health care", "the canton's laws on health care and health institutions"),
+    ("internal-affairs", "internal affairs", "the canton's laws on internal affairs and police officials"),
+    ("spatial-planning", "spatial planning and construction", "the canton's law on spatial planning and construction"),
+]
+
+FOOTER = ("\n\nFollow `.claude/skills/deliver-issue/SKILL.md`, `docs/method.md` and `docs/roadmap.md`. "
+          "This issue was filed by `scripts/plan_backlog.py`; if its work turns out to be done already, close it "
+          "as Canceled with a one-line reason.")
+
+
+def plan() -> list[dict]:
+    """Planned issues in order: key, title, body, blocked_by (keys or Linear identifiers)."""
+    items: list[dict] = []
+
+    def add(key, title, body, blocked_by=()):
+        items.append({"key": key, "title": title, "body": body + FOOTER, "blocked_by": list(blocked_by)})
+
+    add("constitutions-candidates", "Find candidates: constitutions (entity vs state, competence)",
+        "Phase 3 of `docs/roadmap.md`. Compare the BiH Constitution with the FBiH and RS Constitutions and the Brčko "
+        "Statute already in `corpus/`. Look for entity or district provisions that contradict a state provision on a "
+        "matter both govern, and for competence conflicts. Extract the norms of the articles you compare into "
+        "`norms.jsonl` first. Record competence conflicts as `candidate` with kind `competence` (they cannot be "
+        "certified). Done when every candidate is in `findings/findings.json` and the PR is merged.",
+        ["MH-59"])
+    add("admin-certify-1", "Certify: administrative procedure (batch 1)",
+        "Phase 4, administrative procedure. Formalize and prove up to 5 `candidate` findings of the administrative "
+        "procedure sweep, or reject them with a reason (`docs/method.md`). If candidates remain, file "
+        "\"Certify: administrative procedure (batch 2)\" with `scripts/queue.py add`.",
+        ["MH-61"])
+
+    for n, (slug, name, acts) in enumerate(DOMAINS):
+        k = f"d-{slug}"
+        add(f"{k}-ingest-laws", f"Ingest {name} laws (state, FBiH, RS, Brčko)",
+            f"Phase 4 of `docs/roadmap.md`, {name} sweep, stage 1. Ingest the current versions of {acts}, at every "
+            "level that has them, with `scripts/corpus/fetch_act.py` and the sources in `corpus/SOURCES.md`. Apply "
+            "amendments where no consolidated text exists and record that in `meta.json`. If one act needs hand "
+            "consolidation, ingest the others and file it as its own issue. Done when `corpus/INDEX.md` lists them.")
+        add(f"{k}-ingest-bylaws", f"Ingest {name} bylaws (state, FBiH, RS, Brčko)",
+            f"Phase 4, {name} sweep, stage 1b. Ingest the main implementing bylaws (rulebooks, decrees, instructions) "
+            f"of the {name} laws in `corpus/` that are freely available from official sources. At most about 12 "
+            "acts; file the rest as a follow-up issue.", [f"{k}-ingest-laws"])
+        add(f"{k}-extract-laws", f"Extract norms: {name} laws",
+            f"Phase 4, {name} sweep, stage 2. Write `norms.jsonl` for every {name} law in `corpus/`, checked by "
+            "`scripts/corpus/check_norms.py`. If one session cannot cover all, finish whole acts and file the rest.",
+            [f"{k}-ingest-laws"])
+        add(f"{k}-extract-bylaws", f"Extract norms: {name} bylaws",
+            f"Phase 4, {name} sweep, stage 2b. Write `norms.jsonl` for every {name} bylaw in `corpus/`.",
+            [f"{k}-ingest-bylaws"])
+        add(f"{k}-candidates", f"Find candidates: {name}",
+            f"Phase 4, {name} sweep, stage 3. Compare the {name} norms: within each act, act vs its bylaws, act vs "
+            "its amendments, and entity or district vs state where the state law binds them. Add every candidate to "
+            "`findings/findings.json` with all fields; record nothing for FBiH/RS divergences.",
+            [f"{k}-extract-laws", f"{k}-extract-bylaws"])
+        add(f"{k}-certify-1", f"Certify: {name} (batch 1)",
+            f"Phase 4, {name} sweep, stage 4. Formalize and prove up to 5 `candidate` findings of the {name} sweep, "
+            f"or reject them with a reason. If candidates remain, file \"Certify: {name} (batch 2)\" (and so on) "
+            "with `scripts/queue.py add`.", [f"{k}-candidates"])
+        if n % 4 == 3:
+            add(f"maintenance-{n // 4 + 1}", f"Maintenance: amendments to ingested acts (round {n // 4 + 1})",
+                "Phase 6 of `docs/roadmap.md`. For every act in `corpus/INDEX.md`, check the official gazette's act "
+                "lists since the version read for amendments. Re-ingest amended acts, re-extract their norms, and "
+                "re-check the findings that cite them: an amendment that resolves a finding makes it `rejected` "
+                "(\"resolved by …\"); one that creates a new conflict becomes a candidate.")
+
+    for canton in CANTONS:
+        c = "c-" + canton.lower().replace(" ", "-").replace("č", "c").replace("ž", "z").replace("š", "s")
+        for slug, name, acts in CANTON_DOMAINS:
+            add(f"{c}-{slug}-ingest", f"{canton}: ingest and extract {name} laws",
+                f"Phase 5 of `docs/roadmap.md`. Ingest {acts} (current version, official source, `corpus/canton-"
+                f"<name>/`) and write their `norms.jsonl`. If the canton has no such law, close as Canceled with "
+                "that reason.")
+            add(f"{c}-{slug}-candidates", f"{canton}: find candidates in {name}",
+                f"Phase 5. Compare the canton's {name} norms within each act and against the FBiH and state laws in "
+                "`corpus/` that bind the canton (ingest a missing FBiH framework law first, or file it). Add the "
+                "candidates to `findings/findings.json`.", [f"{c}-{slug}-ingest"])
+        add(f"{c}-certify-1", f"{canton}: certify (batch 1)",
+            f"Phase 5. Formalize and prove up to 5 `candidate` findings of {canton}, or reject them. If "
+            f"candidates remain, file \"{canton}: certify (batch 2)\".",
+            [f"{c}-{slug}-candidates" for slug, _, _ in CANTON_DOMAINS])
+
+    add("maintenance-final", "Maintenance: amendments to ingested acts (after the cantons)",
+        "Phase 6 of `docs/roadmap.md`, as in the earlier maintenance rounds, for all acts in `corpus/INDEX.md`.")
+    add("plan-next", "Plan: review coverage and file the next backlog",
+        "The planned backlog is worked through. Review `corpus/INDEX.md`, `findings/findings.json` and "
+        "`docs/progress.md`: which domains and legal orders are thin, which candidate kinds were most often rejected, "
+        "which sources failed. Update `docs/roadmap.md` with a phase 7 (more domains, deeper bylaw coverage, a "
+        "maintenance round every month), add its issues to `scripts/plan_backlog.py`, run it, and file this same "
+        "planning issue again at the end of the new backlog so the work never runs dry.")
+    return items
+
+
+def gql(query: str, variables: dict) -> dict:
+    request = urllib.request.Request("https://api.linear.app/graphql",
+        data=json.dumps({"query": query, "variables": variables}).encode(),
+        headers={"Authorization": os.environ["LINEAR_API_KEY"], "Content-Type": "application/json"})
+    with urllib.request.urlopen(request, timeout=60) as response:
+        body = json.load(response)
+    if body.get("errors"):
+        raise SystemExit(f"Linear error: {body['errors']}")
+    return body["data"]
+
+
+def existing() -> dict[str, dict]:
+    """Every issue with the label, any state: lower-cased title -> {id, identifier}."""
+    found: dict[str, dict] = {}
+    after = None
+    while True:
+        data = gql("""query($team: String!, $label: String!, $after: String) {
+          issues(first: 100, after: $after, includeArchived: false,
+                 filter: { team: { key: { eq: $team } }, labels: { some: { name: { eq: $label } } } }) {
+            nodes { id identifier title } pageInfo { hasNextPage endCursor } } }""",
+                   {"team": TEAM, "label": LABEL, "after": after})["issues"]
+        for node in data["nodes"]:
+            found[node["title"].strip().lower()] = node
+        if not data["pageInfo"]["hasNextPage"]:
+            return found
+        after = data["pageInfo"]["endCursor"]
+
+
+def main() -> int:
+    items = plan()
+    if "--dry-run" in sys.argv:
+        for i, item in enumerate(items, 1):
+            print(f"{i:3}. {item['title']}" + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))
+        print(f"{len(items)} planned issues")
+        return 0
+    ids = gql("""query($team: String!, $label: String!, $project: String!) {
+      teams(filter: { key: { eq: $team } }) { nodes { id states { nodes { id name } } } }
+      issueLabels(filter: { name: { eq: $label } }) { nodes { id } }
+      projects(filter: { name: { eq: $project } }) { nodes { id } } }""", {"team": TEAM, "label": LABEL, "project": PROJECT})
+    team = ids["teams"]["nodes"][0]
+    state = next(s["id"] for s in team["states"]["nodes"] if s["name"] == READY)
+    label = ids["issueLabels"]["nodes"][0]["id"]
+    project = ids["projects"]["nodes"][0]["id"] if ids["projects"]["nodes"] else None
+    have = existing()
+    by_key: dict[str, dict] = {}
+    created = 0
+    for item in items:
+        known = have.get(item["title"].strip().lower())
+        if known:
+            by_key[item["key"]] = known
+            continue
+        payload = {"teamId": team["id"], "stateId": state, "labelIds": [label], "title": item["title"],
+                   "description": item["body"], "priority": 4}
+        if project:
+            payload["projectId"] = project
+        issue = gql("mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier } } }",
+                    {"input": payload})["issueCreate"]["issue"]
+        by_key[item["key"]] = issue
+        created += 1
+        for blocker in item["blocked_by"]:
+            ref = by_key.get(blocker)
+            if ref is None:
+                ref = gql("query($id: String!) { issue(id: $id) { id identifier } }", {"id": blocker})["issue"]
+            gql("mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }",
+                {"input": {"issueId": ref["id"], "relatedIssueId": issue["id"], "type": "blocks"}})
+        print(f"Filed {issue['identifier']} {item['title']}")
+        time.sleep(0.3)
+    print(f"Done: {created} filed, {len(items) - created} already existed, {len(items)} planned.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

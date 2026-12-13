@@ -39,16 +39,23 @@ is the plan those sessions follow.
 
 ## Keeping the queue alive
 
-Before finishing **any** issue, run `python3 scripts/queue.py list`. If fewer than 3 issues
-are open, add the next ones from the phases above with `python3 scripts/queue.py add`, so the
-runner always has work. Rules:
+The whole plan above is filed in Linear by `scripts/plan_backlog.py` (low priority, in plan
+order, each domain's stages blocking each other), so the runner always has work and runs
+domain by domain. The last planned issue, "Plan: review coverage and file the next backlog",
+extends the plan, so the queue never runs dry.
 
-- Add the issue that directly follows the one you finished, and at most two more.
-- Order them with `--blocked-by` when one needs the other's output.
-- Each issue is small enough for one session (about 2 hours): one domain stage, or at most
-  5 certifications. Split bigger work.
-- Each issue body says what to do, which files change, and when it is done, and links this
-  roadmap's phase. Write it for a session with no other context.
-- Never add an issue that is already done (check `corpus/INDEX.md`, `findings/findings.json`
-  and the git log) or open (the list shows open titles).
-- Record where the plan stands in `docs/progress.md` (one line per finished issue, newest first).
+Sessions still file follow-ups with `python3 scripts/queue.py add` (medium priority, so they run
+before the planned backlog):
+
+- the next certify batch when candidates remain;
+- the remainder of an issue that was too big for one session;
+- a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
+
+Rules:
+
+- Before adding, check that no planned or open issue already covers it (`python3 scripts/queue.py list`
+  and the planned titles in `python3 scripts/plan_backlog.py --dry-run`).
+- Order follow-ups with `--blocked-by` when one needs another's output.
+- Each issue is small enough for one session (about 2 hours). Write its body for a session
+  with no other context: what to do, which files change, when it is done.
+- Record each finished issue in `docs/progress.md` (one line, newest first).

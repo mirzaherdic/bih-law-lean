@@ -5,8 +5,7 @@
   queue.py add --title T --body-file F [--blocked-by MH-12]
                                       files one issue in Todo with the label, in the project
 
-Reads LINEAR_API_KEY from the environment. Refuses to add when MAX_OPEN issues are open,
-so the queue never grows faster than it is worked.
+Reads LINEAR_API_KEY from the environment. Follow-ups are filed at medium priority, so they run before the low-priority planned backlog.
 """
 import argparse
 import json
@@ -21,7 +20,8 @@ LABEL = CONTRACT["linear"]["queueLabel"]
 READY = CONTRACT["linear"]["readyState"]
 RUNNING = CONTRACT["linear"]["runningState"]
 PROJECT = "BiH law contradictions (Lean)"
-MAX_OPEN = 6
+# The planned backlog (scripts/plan_backlog.py) keeps a few hundred issues open; this only stops a runaway.
+MAX_OPEN = 400
 
 
 def gql(query: str, variables: dict) -> dict:
@@ -37,7 +37,7 @@ def gql(query: str, variables: dict) -> dict:
 
 def open_issues() -> list[dict]:
     data = gql("""query($team: String!, $label: String!, $states: [String!]) {
-      issues(first: 100, filter: { team: { key: { eq: $team } }, labels: { name: { eq: $label } },
+      issues(first: 250, filter: { team: { key: { eq: $team } }, labels: { name: { eq: $label } },
                                    state: { name: { in: $states } } }) {
         nodes { identifier title state { name } } } }""", {"team": TEAM, "label": LABEL, "states": [READY, RUNNING]})
     return data["issues"]["nodes"]
@@ -76,8 +76,10 @@ def main() -> int:
         print("Not added: an open issue has the same title.")
         return 0
     i = ids()
+    # Medium priority: a follow-up (a split, the next certify batch) runs before the planned
+    # backlog, which is filed at low priority.
     payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"]], "title": args.title,
-               "description": Path(args.body_file).read_text(encoding="utf8")}
+               "description": Path(args.body_file).read_text(encoding="utf8"), "priority": 3}
     if i["project"]:
         payload["projectId"] = i["project"]
     created = gql("""mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier url } } }""",
