@@ -99,6 +99,14 @@ class SplitTest(unittest.TestCase):
              "paragraphs": ["Ovaj zakon stupa na snagu."]},
         ])
 
+    def test_number_in_brackets_after_a_written_number(self):
+        """"trideset" at a line end and "(30) dana" on the next line: one paragraph, not a paragraph (30)."""
+        lines = ["Član 1.", "(1) Rješenje se donosi u roku od trideset", "(30) dana od dana predaje.",
+                 "(2) Drugi stav.", "Član 2.", "(1) Prvi.", "(1) Ponovljeni broj ostaje stav."]
+        self.assertEqual([a["paragraphs"] for a in fetch_act.split_articles(lines)], [
+            ["(1) Rješenje se donosi u roku od trideset\n(30) dana od dana predaje.", "(2) Drugi stav."],
+            ["(1) Prvi.", "(1) Ponovljeni broj ostaje stav."]])
+
     def test_legacy_doc(self):
         raw = legacy_doc("ZAKON\rČlan 1.\rU članu 20. dodaje se tačka 4.\x13 PAGE \x147\x15\rČlan 2.\rKraj.\r")
         self.assertEqual(doc_text.doc_text(raw).split("\n")[:5],
