@@ -77,8 +77,9 @@ class Items:
 
 
 # Item styles at the start of a line (on transliterated text). Order matters: "(1)" before "1)".
+# "let." also without a space before a word: FBiH Zakon o radu prints "k.otkaznom roku" (čl. 24, 25, 16; MH-270).
 ITEM_STYLES = [("(num)", r"\((\d+)\)\s"), ("(let)", r"\(([a-zčćžšđ])\)\s"), ("num)", r"(\d+)\)\s"),
-               ("let)", r"([a-zčćžšđ])\)\s"), ("num.", r"(\d+)\.\s"), ("let.", r"([a-zčćžšđ])\.\s"),
+               ("let)", r"([a-zčćžšđ])\)\s"), ("num.", r"(\d+)\.\s"), ("let.", r"([a-zčćžšđ])\.(?:\s|(?=[a-zčćžšđ]{2}))"),
                ("LET", r"\(?([A-ZČĆŽŠĐ])[).]\s"), ("dash", r"([-–—•])\s*\S")]
 STYLE_KIND = {"(num)": "number", "num)": "number", "num.": "number", "(let)": "letter", "let)": "letter",
               "let.": "letter", "dash": "indent", "LET": None}

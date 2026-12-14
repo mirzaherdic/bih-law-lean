@@ -62,6 +62,49 @@ class ParserTest(unittest.TestCase):
                          ("act", [{"art": ["46"], "par": ["3"]}, {"art": ["47"], "par": ["1"]}]))
 
 
+    # MH-270: references the parser used to cut short before their anchor
+    def test_t_for_tacka(self):
+        self.assertEqual(parse("člana 54. stav 1. t. 1) i 2) ovog zakona")[0][:2],
+                         ("act", [{"art": ["54"], "par": ["1"], "pt": ["1", "2"]}]))
+        self.assertEqual(parse("člana 170. stav 1. t. 1)-4) ovog zakona")[0][1], [{"art": ["170"], "par": ["1"], "pt": ["1", "4"]}])
+        # "t." only before a label closed by ")"
+        self.assertEqual(parse("stava 2. t.j. ovog člana")[0][:2], (None, [{"par": ["2"]}]))
+
+    def test_lettered_points_with_a_dot(self):
+        self.assertEqual(parse("stava 1. tačka a. ovog člana")[0][:2], ("article", [{"par": ["1"], "pt": ["a"]}]))
+        self.assertEqual(parse("st. 1. tač. g., h., i., j., k. i l. ovog člana")[0][1],
+                         [{"par": ["1"], "pt": ["g", "h", "i", "j", "k", "l"]}])
+        self.assertEqual(parse("člana 96. stav 1. tač.\na. i b. i člana 97. st. 1. i 2. ovog zakona")[0][:2],
+                         ("act", [{"art": ["96"], "par": ["1"], "pt": ["a", "b"]}, {"art": ["97"], "par": ["1", "2"]}]))
+
+    def test_stray_punctuation(self):
+        self.assertEqual(parse("član 81. stav (1). ovog zakona);")[0][:2], ("act", [{"art": ["81"], "par": ["1"]}]))
+        self.assertEqual(parse("u skladu sa članom 73.. ovog zakona,")[0][:2], ("act", [{"art": ["73"]}]))
+        self.assertEqual(parse("iz člana 52. stav. 4. ovog zakona")[0][:2], ("act", [{"art": ["52"], "par": ["4"]}]))
+        self.assertEqual(parse("stava (5) tačka g). ovog člana")[0][:2], ("article", [{"par": ["5"], "pt": ["g"]}]))
+        self.assertEqual(parse("stava (1) tač. c), d), e), f)i g) ovog člana")[0][1], [{"par": ["1"], "pt": ["c", "d", "e", "f", "g"]}])
+        self.assertEqual(parse("čl. 60. do. 62. i člana 64. ovog zakona")[0][:2], ("act", [{"art": ["60", "62", "64"]}]))
+
+    def test_line_break_after_do(self):
+        self.assertEqual(parse("čl. 80. do\n86. ovog zakona.")[0][:2], ("act", [{"art": ["80", "86"]}]))
+        # other separators still stop at the end of a line
+        self.assertEqual(parse("(član 74. stav 3.) i\n51. uskrati")[0][1], [{"art": ["74"], "par": ["3"]}])
+
+    def test_od_do_ranges(self):
+        self.assertEqual(parse("članu 234. tačke od 6. do 11. ovog zakona")[0][:2],
+                         ("act", [{"art": ["234"], "pt": ["6", "11"]}]))
+        self.assertEqual(parse("stava 2. tač. od g) do k) ovog člana")[0][1], [{"par": ["2"], "pt": ["g", "k"]}])
+        self.assertEqual(parse("člana 81. do člana 85. ovog zakona")[0][:2], ("act", [{"art": ["81", "85"]}]))
+        # "od" without a range is not read
+        self.assertEqual(parse("stava 2. od 10 dana")[0][1], [{"par": ["2"]}])
+
+    def test_odnosno_after_a_comma(self):
+        self.assertEqual(parse("stava 2., odnosno stava 4. ovog člana")[0][:2], ("article", [{"par": ["2", "4"]}]))
+
+    def test_point_number_in_quotation_marks(self):
+        self.assertEqual(parse("u članu 230, tačkama 1, 6, 7, 8 i “10” ovog zakona")[0][:2],
+                         ("act", [{"art": ["230"], "pt": ["1", "6", "7", "8", "10"]}]))
+
 def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None):
     """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection."""
     import run
@@ -107,6 +150,8 @@ class ItemsTest(unittest.TestCase):
         self.assertEqual(run.items_of("Rok iz člana\n86. ovog zakona").why, "irregular numbering")
         self.assertEqual(run.items_of("(4) Uvod:\nа) x;\nb) y;\nс) z").why, "item letters in another script than the text")
         self.assertEqual(run.items_of("a) Prva tačka\nb) druga").why, "the paragraph itself is an item")
+        # MH-270: FBiH Zakon o radu čl. 24 prints "k.otkaznom roku"
+        self.assertEqual(kl(run.items_of("(1) Uvod:\na. x;\nb.dužini;\nc.druge podatke.")), ("letter", ["a", "b", "c"]))
 
     def test_point_of_this_article(self):
         hits, _ = lint({"čl. 1": ["(1) Organ:\na) x;\nb) y.", "(2) Iz stava 1. tačka c) ovog člana i tačke b) stava 1. ovog člana."]})

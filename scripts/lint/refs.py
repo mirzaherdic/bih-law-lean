@@ -44,16 +44,21 @@ def read(text: str) -> str:
 # Keyword forms (on transliterated text, case-insensitive). Order matters: longer forms first.
 KW = {
     "art": r"član(?:ovima|ovi|ova|ove|om|a|u)?|čl\.",
-    "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
-    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.",
+    # "stav. 4." (FBiH Zakon o radu čl. 171) only before a number; "t." for tačka (RS laws: "stav 1. t. 1) i 2)") only
+    # before a label closed by ")", so that "t.j." and other abbreviations are not read as points (MH-270)
+    "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?\.(?=[ \t]\d)|stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
+    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|t\.(?=\s*(?:\d+|[a-z])\))",
     "al": r"alinej(?:ama|om|a|e|i|u)|al\.",
 }
 KW_RE = re.compile(r"(?<![\wčćžšđ])(?:(?P<art>%s)|(?P<par>%s)|(?P<pt>%s)|(?P<al>%s))" % (KW["art"], KW["par"], KW["pt"], KW["al"]), re.I)
 # Separators inside a group stay on one line: a list item of the citing text ("…(član 74. stav 3.),\n51. …") must
-# not be read as a further number.
-SEP_RE = re.compile(r"[ \t]*(?:,[ \t]*(?:i|ili)[ \t]+|,[ \t]*|[ \t]+i/ili[ \t]+|[ \t]+i[ \t]+|[ \t]+ili[ \t]+|[ \t]*(?:do|–|-)[ \t]*)", re.I)
+# not be read as a further number. Only "do" may end a line: a range cannot stop there, so the number on the next line
+# is its end ("čl. 80. do\n86.", FBiH ZUP čl. 87). "do." (RS Zakon o radu čl. 65: "čl. 60. do. 62.") is a range;
+# "f)i g)" (KS čl. 169) a list (MH-270).
+SEP_RE = re.compile(r"[ \t]*(?:,[ \t]*(?:i|ili)[ \t]+|,[ \t]*|[ \t]+i/ili[ \t]+|[ \t]+i[ \t]+|[ \t]+ili[ \t]+"
+                    r"|(?<=\))(?:i|ili)[ \t]+|do\.?[ \t]*\n[ \t]*|[ \t]*(?:do\.?|–|-)[ \t]*)", re.I)
 LEVEL = {"art": 0, "par": 1, "pt": 2, "al": 3}
-RANGE_RE = re.compile(r"\s*(?:do|–|-)\s*$", re.I)
+RANGE_RE = re.compile(r"\s*(?:do\.?|–|-)\s*$", re.I)
 GROUP_GAP = re.compile(r"\s*,?\s*")
 # Anchors after a chain. "zakona" etc. are matched against the act's own kind (see act_nouns).
 ANCHOR_RE = re.compile(r"\s*,?\s*(?:ovog|ovoga|ove)\s+([a-zčćžšđ]+)", re.I)
@@ -128,12 +133,15 @@ class Parser:
         self.roman = roman
 
     def num_re(self, kind: str) -> re.Pattern:
+        # Stray dots after a label are read over (MH-270): "članom 73.. ovog zakona", "stav (1). ovog zakona",
+        # "tačka g). ovog člana"; lettered points are also printed with a dot ("tačka a.", "tač. g., h. i l.").
         if kind == "art":
-            return re.compile(r"(%s)\.?" % self.art_num)
+            return re.compile(r"(%s)\.?\.?" % self.art_num)
         if kind == "par":
-            return re.compile(r"\((\d+)\)|(\d+)(?!\d)\.?")
+            return re.compile(r"\((\d+)\)\.?|(\d+)(?!\d)\.?")
         if kind == "pt":
-            return re.compile(r"(\d+|[a-zčćžšđ])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
+            # a number in quotation marks: "tačkama 1, 6, 7, 8 i “10” ovog zakona" (Brčko ZUP čl. 231)
+            return re.compile(r"(\d+|[a-zčćžšđ])\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]|([a-z])(?![\wčćžšđ])\.?")
         return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
 
     @staticmethod
@@ -144,7 +152,10 @@ class Parser:
 
     def parse_group(self, text: str, pos: int, kind: str) -> tuple[Group, int] | None:
         rx = self.num_re(kind)
-        m = rx.match(text, re.compile(r"\s*").match(text, pos).end())
+        start = re.compile(r"\s*").match(text, pos).end()
+        # "tačke od 6. do 11.", "tač. od g) do k)" (MH-270): "od" is read only when a range follows
+        od = re.compile(r"od[ \t]+", re.I).match(text, start)
+        m = rx.match(text, od.end() if od else start)
         if not m:
             return None
         items = [self.label(kind, next(g for g in m.groups() if g))]
@@ -152,16 +163,26 @@ class Parser:
         i = m.end()
         while True:
             s = SEP_RE.match(text, i)
-            if not s or KW_RE.match(text, s.end()):
+            if not s:
                 break
-            nm = rx.match(text, s.end())
+            rng = bool(RANGE_RE.search(text[i:s.end()]))
+            at = s.end()
+            k = KW_RE.match(text, at)
+            if k:
+                # "člana 81. do člana 85." (RS Zakon o visokom obrazovanju čl. 86): a range naming its kind twice
+                if not (rng and k.lastgroup == kind):
+                    break
+                at = re.compile(r"\s*").match(text, k.end()).end()
+            nm = rx.match(text, at)
             if not nm:
                 break
             label = self.label(kind, next(g for g in nm.groups() if g))
-            if RANGE_RE.search(text[i:s.end()]):
+            if rng:
                 ranges.append((items[-1], label))
             items.append(label)
             i = nm.end()
+        if od and not ranges:
+            return None
         return Group(kind, items, ranges), i
 
     def chains(self, text: str) -> list[Chain]:
@@ -192,7 +213,7 @@ class Parser:
                     break
                 grp, j = g
                 cur = subs[-1]
-                listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
+                listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+|odnosno\s+)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
                 if kind in cur:
                     if last == kind and listed:
                         cur[kind].items += grp.items
@@ -226,7 +247,8 @@ class Parser:
                             subs.append({"art": Group("art", [self.label("art", nm.group(1))]),
                                          "par": Group("par", [nm.group(2)])})
                             i = nm.end()
-                gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
+                # ", odnosno" (FBiH ZUP čl. 294: "stava 2., odnosno stava 4. ovog člana", MH-270)
+                gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+|odnosno[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
                 if KW_RE.match(lat, gm.end()):
                     gap = lat[i:gm.end()]
                     i = gm.end()

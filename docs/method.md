@@ -232,6 +232,11 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   before the article ("IV.5.17.a", "V.4.11", as Amendment CXXVI does with "IV.6.18.a" and "V.2.7b"): such an id is the
   only article of that chapter with that number in a subsection of that number (čl. IV.A.17a, čl. V.11), and its
   entries are `probable`; `--show sections` lists them.
+- Printing slips read over (MH-270): "t." for tačka before a label closed by ")" ("stav 1. t. 1) i 2)"); lettered
+  points with a dot ("tačka a.", "tač. g., h. i l."; list items "k.otkaznom roku" too); stray dots ("članom 73..",
+  "stav (1).", "tačka g).", "stav. 4.", "čl. 60. do. 62."); "f)i g)"; a line break right after "do" ("čl. 80. do\n86.");
+  ranges with "od … do" ("tačke od 6. do 11.", "člana 81. do člana 85."); ", odnosno" between groups; a point number
+  in quotation marks ("tačkama 1, 6 i “10”"). Other separators still stay on one line.
 - Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262, MH-269). A
   paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
   "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among
