@@ -232,27 +232,43 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   before the article ("IV.5.17.a", "V.4.11", as Amendment CXXVI does with "IV.6.18.a" and "V.2.7b"): such an id is the
   only article of that chapter with that number in a subsection of that number (čl. IV.A.17a, čl. V.11), and its
   entries are `probable`; `--show sections` lists them.
-- Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262). A
+- Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262, MH-269). A
   paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
   "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among
-  lettered ones, and an indent by its position among the dashes. A point is reported only when the cited paragraph's
-  items are all of that kind, in one style and regularly labelled (1, 2, 3, … or a, b, … from "a" without repeats),
-  and none has the label. Counted as unresolved, never reported: a paragraph with no items, mixed styles (points with
-  sub-points, points with indents), irregular labels, items of the other kind ("tačka b)" into a numbered list), a
-  point of an indent or of several articles or paragraphs at once, and letters in another script than the list (the
-  Izborni zakon BiH prints Cyrillic "с" and "а" among Latin items and citations, which transliteration would read as
-  "s" and "a"). Without a cited paragraph, the point is in the article's only paragraph, or its only paragraph with a
-  list. "stav 2" of an article whose paragraphs are not all numbered is its second entry, and only when the entries
-  match the count; such an entry is `probable`. `python3 scripts/lint/run.py --show points` lists every point
-  reference checked and the list it was read against.
+  lettered ones, and an indent by its position among the dashes. A nested list (points with sub-points "1) … a) …",
+  points with indents) is read by its top level: the lines in the style of its first item; lines in other styles are
+  sub-items of the item above them and are not checked. A point is reported when the cited paragraph's top-level
+  items are all of that kind and regularly labelled (1, 2, 3, …; letters a, b, c, … each the next of the one before
+  in the Latin alphabet, the BiH one without q, w, x, y, the one with diacritics, or the Cyrillic azbuka, so a gap
+  such as "k), 1), m)" for a misprinted "l)" leaves the list unread), and none has the label.
+- A point cited in a paragraph that prints **no item of its kind** at any level, as a line or inside its text outside
+  citations (MH-269), is reported too, as `probable`: no items at all ("stava (2) tačke d) i e)" where st. 2 is one
+  sentence and st. 3 has the points, Izborni zakon BiH čl. 3.8), or items of the other kind only ("tačka b)" into a
+  list numbered 1) to 8), RS Zakon o radu čl. 265). Such a reference is wrong as printed, but often a number left
+  over from an amendment, and what was meant is a reading. Only when the paragraph is cited or the article has a
+  single paragraph, and not for a number no greater than the article's paragraph count when no paragraph is cited:
+  "tačka" sometimes names a paragraph (Brčko ZUP čl. 274, "članu 59 tačkama 3 i 4", means čl. 59 st. 3 and 4). Indents
+  are left out of this reading (dashes also run inside sentences as punctuation).
+- Counted as unresolved, never reported: irregular labels, a letter cited where the letters are only sub-items of a
+  numbered list (or the reverse), a point of an indent or of several articles or paragraphs at once, "stav 1" of an
+  article whose entries and paragraph count differ (RS ZUP čl. 129 and 248 print one entry of points "1)" … that
+  another reading counts as paragraphs), and letters in another script than the list (the Izborni zakon BiH prints
+  Cyrillic "с" and "а" among Latin items and citations, which transliteration would read as "s" and "a"). Without a
+  cited paragraph, the point is in the article's only paragraph, or its only paragraph with a list. "stav 2" of an
+  article whose paragraphs are not all numbered is its second entry, and only when the entries match the count; such
+  an entry is `probable`. `python3 scripts/lint/run.py --show points` lists every point reference checked and the list
+  it was read against.
 - Paragraphs are counted as the act numbers them. Where an article's paragraphs are not all numbered, the count is
   the largest any reading of the printed text gives, and the entry is `probable`; so is an entry whose provision
   our own consolidation (`scripts/corpus/amend.py`) edited.
 - Each entry has a Lean certificate: `scripts/lint/gen_lean.py` copies each cited act's article list, paragraph
-  counts and list item labels (paragraphs whose items are of one style and regularly labelled) into
-  `BihLaw/Lint/Generated/Facts/`, and writes one theorem per entry (`BrokenRef` or `RefToDeleted`, defined in
-  `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. For a point or indent, `BrokenRef`
-  also states that the cited paragraph lists items of that kind (`Listed`), so the missing label is a missing item. `lake build` checks
+  counts, list item labels (paragraphs whose items are regularly labelled; the top level of a nested list) and the
+  kinds of item labels each paragraph prints (`ItemKinds`, MH-269) into `BihLaw/Lint/Generated/Facts/`, with a theorem
+  `consistent` that every list's kind is among its paragraph's kinds, and writes one theorem per entry (`BrokenRef` or
+  `RefToDeleted`, defined in `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. For a point
+  or indent, `BrokenRef` also states that the target can be looked up (`Listed`): the cited paragraph lists items of
+  that kind, so the missing label is a missing item, or it prints no item of that kind at all (`Unlisted`), so no
+  label of that kind is there (`not_resolves_of_unlisted`). `lake build` checks
   them all; `scripts/check_findings.py` checks that each entry's quote is verbatim and its theorem exists.
 - Dates (`scripts/lint/text.py`): digits with a year ("30.06.2016.") or followed by "tekuće/naredne/… godine", and
   month names in Bosnian, Croatian and Serbian, Latin or Cyrillic, in any case form ("decembra", "prosinca",

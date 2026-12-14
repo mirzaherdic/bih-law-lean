@@ -19,8 +19,9 @@ A reference is only resolved when its chain ends in an anchor: "ovog člana", "o
 act's own kind: zakona, statuta, pravilnika, uredbe, …) or the exact title of another corpus act. Everything else is
 counted as unresolved and not reported, unless an anchor rule reads it as this act (MH-263, Linter.unanchored: penal
 provisions, the FBiH Constitution's own ids, the act's own title, "Ustava" in a constitution). Points (tačka) and
-indents (alineja) are checked against the list items of the cited paragraph when those are of one style and regularly
-labelled (MH-262, see items_of and check_items).
+indents (alineja) are checked against the list items of the cited paragraph when those are regularly labelled (the top
+level of a nested list, MH-262, MH-269), and a point cited in a paragraph that prints no item of its kind is reported
+as probable (MH-269, see items_of, label_kinds, check_items and unlisted_items).
 
 Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
 regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
@@ -63,11 +64,16 @@ class Items:
 
     `kind` is "number" (points "1)", "1.", "(1)"), "letter" ("a)", "a.", "(a)") or "indent" (alineje "-", "–", "•",
     labelled by position "1", "2", …), with the labels in order; `kind` is None when the paragraph has no usable list,
-    and `why` says why (no items, mixed numbering styles, irregular numbering, the paragraph itself is an item)."""
+    and `why` says why (no items, irregular numbering, the paragraph itself is an item). In a nested list (MH-269) the
+    labels are those of the top level: the lines in the style of the first item line; lines in other styles are
+    sub-items of the item above them. `kinds` are the kinds of item labels the paragraph prints at any level, as lines
+    or in its text outside citations (MH-269): a point of a kind not among them cannot be in the paragraph."""
     kind: str | None
     labels: list[str]
     why: str | None = None
     raw: bool = False    # the paragraph has item lines at all (usable or not)
+    nested: bool = False  # the labels are the top level of a list with sub-items in other styles
+    kinds: frozenset = frozenset()
 
 
 # Item styles at the start of a line (on transliterated text). Order matters: "(1)" before "1)".
@@ -103,37 +109,76 @@ def main_script(text: str) -> str | None:
     return None if not cyr and not lat else "cyrillic" if cyr > lat else "latin"
 
 
-def items_of(paragraph: str) -> Items:
-    """The list items of a paragraph, when they are all of one style and labelled regularly (1, 2, 3, … or a, b, …
-    without repeats); otherwise none, with the reason."""
+# Letter labels follow one of these orders: the Latin alphabet, the one BiH lists use (without q, w, x, y), with the
+# letters with diacritics, or the Cyrillic azbuka transliterated (а, б, в, г, д, ђ, е, … as a, b, v, g, d, đ, e, …).
+ALPHABETS = ["abcdefghijklmnopqrstuvwxyz", "abcdefghijklmnoprstuvz", "abcčćdđefghijklmnoprsštuvzž",
+             "abvgdđežzijklľmnňoprstćufhcčǆš"]
+
+
+def consecutive(labels: list[str]) -> bool:
+    """Letters a, b, c, … from "a", each the next letter of the one before in one of ALPHABETS (MH-269: a gap, as
+    "a, b, d, e" or "k, m" where an "l)" is misprinted "1)", leaves the list unread)."""
+    return bool(labels) and labels[0] == "a" and all(
+        any(x in a and a.index(x) + 1 < len(a) and a[a.index(x) + 1] == y for a in ALPHABETS)
+        for x, y in zip(labels, labels[1:]))
+
+
+# Item labels inside a line ("… kako slijedi: a) x, b) y"), read outside citations (MH-269).
+INLINE_LABEL = re.compile(r"(?<![\wčćžšđ.,])\(?(?:(?P<let>[a-zčćžšđ])|(?P<num>\d+))\)")
+
+
+def label_kinds(paragraph: str, own_number: bool) -> frozenset:
+    """The kinds of item labels a paragraph prints (MH-269): those of its item lines at any level, and those of labels
+    like "a)", "(a)", "2)", "(2)" inside its text that are not part of a citation ("tačka d) i e) ovog člana"). The
+    first line's "(2)" / "2." is the paragraph's own number when `own_number`. Capital letters count as letters."""
+    lines = [ln for ln in paragraph.split("\n") if ln.strip()]
+    kinds = set()
+    for k, ln in enumerate(lines):
+        st = item_style(ln)
+        if st and not (k == 0 and own_number and st[0] in ("(num)", "num.")):
+            kinds.add(STYLE_KIND[st[0]] or "letter")
+    lat = read(paragraph)
+    start = 0
+    if own_number and (m := re.match(r"\s*(?:\(\d+\)|\d+\.)\s", lat)):
+        start = m.end()
+    spans = [(c.start, c.end) for c in Parser([], set()).chains(lat)]
+    for m in INLINE_LABEL.finditer(lat, start):
+        if not any(a <= m.start() < b for a, b in spans):
+            kinds.add("letter" if m.group("let") else "number")
+    return frozenset(kinds)
+
+
+def items_of(paragraph: str, own_number: bool = True) -> Items:
+    """The list items of a paragraph, when they are labelled regularly (1, 2, 3, … or a, b, c, … in alphabet order);
+    otherwise none, with the reason. A list with sub-items in other styles is read by its top level (MH-269)."""
+    kinds = label_kinds(paragraph, own_number)
     lines = [ln for ln in paragraph.split("\n") if ln.strip()]
     if not lines:
-        return Items(None, [], "no items")
+        return Items(None, [], "no items", kinds=kinds)
     found = [st for ln in lines[1:] if (st := item_style(ln))]
     if not found:
-        return Items(None, [], "no items")
+        return Items(None, [], "no items", kinds=kinds)
     first = item_style(lines[0])
     if first and first[0] not in ("(num)", "num."):  # "(2) …" / "2. …" is the paragraph's own number
-        return Items(None, [], "the paragraph itself is an item", True)
-    styles = {st for st, _, _ in found}
-    if len(styles) > 1:
-        return Items(None, [], "mixed numbering styles", True)
-    style = styles.pop()
-    kind = STYLE_KIND[style]
+        return Items(None, [], "the paragraph itself is an item", True, kinds=kinds)
+    top = found[0][0]
+    nested = any(st != top for st, _, _ in found)
+    found = [x for x in found if x[0] == top]
+    kind = STYLE_KIND[top]
     labels = [lab for _, lab, _ in found]
     if kind == "letter" and script("".join(o for _, _, o in found)) != main_script(paragraph):
         # "а)", "с)" printed in Cyrillic among Latin items (Izborni zakon BiH čl. 3.6): transliterated they would
         # read "a", "s", so letters in another script than the paragraph's leave the list unread
-        return Items(None, [], "item letters in another script than the text", True)
+        return Items(None, [], "item letters in another script than the text", True, kinds=kinds)
     if kind == "number" and labels != [str(k) for k in range(1, len(labels) + 1)]:
-        return Items(None, [], "irregular numbering", True)
-    if kind == "letter" and (labels[0] != "a" or len(set(labels)) != len(labels)):
-        return Items(None, [], "irregular numbering", True)
+        return Items(None, [], "irregular numbering", True, kinds=kinds)
+    if kind == "letter" and not consecutive(labels):
+        return Items(None, [], "irregular numbering", True, kinds=kinds)
     if kind == "indent":
         labels = [str(k) for k in range(1, len(labels) + 1)]
     if kind is None:
-        return Items(None, [], "capital-letter items", True)
-    return Items(kind, labels, None, True)
+        return Items(None, [], "capital-letter items", True, kinds=kinds)
+    return Items(kind, labels, None, True, nested, kinds)
 
 
 class Act:
@@ -181,7 +226,10 @@ class Act:
 
 def article_facts(e: dict) -> Article:
     art = numbering(e)
-    art.items = [items_of(p) for p in art.paragraphs]
+    # the first line's "(2)" / "2." is the paragraph's number unless the article's paragraphs are not numbered and
+    # its entries are list items themselves
+    own = art.numbered or art.count == len(art.paragraphs)
+    art.items = [items_of(p, own) for p in art.paragraphs]
     return art
 
 
@@ -221,6 +269,8 @@ def touched_articles(rel: str) -> set[str] | None:
         return None
     out: set[str] = set()
     for e in json.loads(path.read_text(encoding="utf8")):
+        if e.get("field") == "section":
+            continue  # a section title renamed ("2. Osnovna plata", RS Zakon o radu 119/21 čl. 3) edits no provision
         art = e.get("article")
         if isinstance(art, dict):
             out.add(art["article"])
@@ -511,8 +561,9 @@ class Linter:
                     ident: str, g: dict, anchor: str | None = None, note: str | None = None) -> list[dict]:
         """Points (tačka) and indents (alineja) of one sub-chain whose article (and paragraph) exist (MH-262).
 
-        The cited paragraph's list must be of one style and regularly labelled (items_of); a point cited by number
-        is looked up among numbered points, by letter among lettered ones, an indent by its position among dashes.
+        The cited paragraph's list must be regularly labelled (items_of; the top level of a nested list); a point cited
+        by number is looked up among numbered points, by letter among lettered ones, an indent by its position among
+        dashes. A point of a kind the paragraph prints nowhere goes to unlisted_items (MH-269).
         Without a cited paragraph the article's only paragraph, or its only paragraph with a list, is meant."""
         if "pt" not in g and "al" not in g:
             return []
@@ -528,7 +579,7 @@ class Linter:
             if not 1 <= n <= len(t.paragraphs):
                 return self.skip_items(act, citing, para, ch, "paragraph beyond the entries")
         elif len(t.paragraphs) == 1:
-            n, how = 1, f"{ident} has a single paragraph"
+            n, how = 1, f"{ident} " + ("has a single paragraph" if t.count == 1 else "is printed as a single paragraph")
         else:
             listed = [k for k, it in enumerate(t.items, 1) if it.raw]
             if len(listed) != 1:
@@ -536,18 +587,22 @@ class Linter:
                                        % ("no" if not listed else "several"))
             n, how = listed[0], f"no paragraph cited; st. {listed[0]} is the only paragraph of {ident} with a list"
         it = t.items[n - 1]
-        if it.kind is None:
-            return self.skip_items(act, citing, para, ch, it.why)
         grp = g["al"] if "al" in g else g["pt"]
         if "al" in g:
             kind = "indent" if all(x.isdigit() for x in grp.items) else None
         else:
             kinds = {"number" if x.isdigit() else "letter" if re.fullmatch(r"[a-zčćžšđ]", x) else None for x in grp.items}
             kind = kinds.pop() if len(kinds) == 1 else None
+        if kind in ("number", "letter") and kind not in it.kinds:
+            return self.unlisted_items(act, citing, para, ch, quote, category, target_act, ident, g, grp, kind, n,
+                                       how, anchor, note)
+        if it.kind is None:
+            return self.skip_items(act, citing, para, ch, it.why)
         if kind is None:
             return self.skip_items(act, citing, para, ch, "labels of mixed or unknown kind")
         if kind != it.kind:
-            return self.skip_items(act, citing, para, ch, f"{kind} cited, paragraph lists {it.kind} items")
+            return self.skip_items(act, citing, para, ch, f"{kind} cited, paragraph lists {it.kind} items"
+                                   + (" (the other kind only in sub-items)" if kind in it.kinds else ""))
         if kind == "letter":
             # a Cyrillic "с" in a Latin chain ("tačka с)", Izborni zakon BiH čl. 3.6) transliterates to "s": letters
             # are compared only when the chain and the cited list are in one script
@@ -562,6 +617,32 @@ class Linter:
         return [self.entry(act, citing, quote, category, target_act, ident, n, anchor, (kind, x, by_position), how,
                            note) for x in grp.items if x not in it.labels]
 
+    def unlisted_items(self, act: Act, citing: str, para: str, ch, quote: str, category: str, target_act: Act,
+                       ident: str, g: dict, grp, kind: str, n: int, how: str | None, anchor: str | None,
+                       note: str | None) -> list[dict]:
+        """A point cited in a paragraph that prints no item of its kind at any level (MH-269): no items at all
+        ("stava (2) tačke d) i e)" where st. 2 is one sentence), or items of the other kind only ("tačka b)" into a
+        list numbered 1) to 8)). Every label cited is missing, whatever it is, so each is reported; probable, since
+        such a reference is often a paragraph or article number left over from an amendment.
+
+        Only when the paragraph is cited or the article has a single paragraph: without a cited paragraph, "tačka"
+        may name a paragraph (Brčko ZUP čl. 274 cites "članu 59 tačkama 3 i 4" for čl. 59 st. 3 and 4), and so may a
+        number no greater than the article's paragraph count."""
+        t = target_act.articles[ident]
+        if "par" not in g and len(t.paragraphs) != 1:
+            return self.skip_items(act, citing, para, ch, f"{kind} cited, no paragraph cited, article has several "
+                                   "paragraphs (tačka may name a paragraph)")
+        if "par" not in g and kind == "number" and all(int(x) <= t.count for x in grp.items):
+            return self.skip_items(act, citing, para, ch, "number cited, no paragraph cited, within the paragraph count "
+                                   "(tačka may name a paragraph)")
+        self.stats["points checked"] += 1
+        self.stats["points checked: no item of the kind cited"] += 1
+        self.points_log.append(f"{act.rel} {citing}: {para[ch.start:ch.end]!r} -> {target_act.rel} {ident} st. {n} "
+                               f"{kind} {grp.items}: no {kind} items (kinds printed: {sorted(t.items[n - 1].kinds)})")
+        by_position = "par" in g and not t.numbered
+        return [self.entry(act, citing, quote, category, target_act, ident, n, anchor, (kind, x, by_position, True),
+                           how, note) for x in grp.items]
+
     def skip_items(self, act, citing, para, ch, why) -> list:
         self.stats["points unresolved"] += 1
         self.stats["unresolved: points: " + why] += 1
@@ -575,7 +656,7 @@ class Linter:
         return []
 
     def entry(self, act: Act, citing: str, quote: str, category: str, target_act: Act, art: str, par: int | None,
-              anchor: str | None = None, item: tuple[str, str, bool] | None = None, how: str | None = None,
+              anchor: str | None = None, item: tuple | None = None, how: str | None = None,
               note: str | None = None) -> dict:
         t = target_act.articles.get(art)
         tname = art + (f" st. {par}" if par is not None else "")
@@ -593,12 +674,27 @@ class Linter:
             by = deleting_edit(target_act, art)
             if by:
                 evidence += f" Deleted by {by}."
+        elif item and len(item) > 3 and item[3]:
+            its = t.items[par - 1]
+            word = {"number": "numbered points", "letter": "lettered points"}[item[0]]
+            evidence = (f"{target_act.rel} {art} st. {par}" + (f" ({how})" if how else "") +
+                        f" prints no {word} at any level, as lines or in its text, so it has no point {item[1]}")
+            if its.kind:
+                other = {"number": "numbered points", "letter": "lettered points", "indent": "indents"}[its.kind]
+                evidence += f"; its list has {len(its.labels)} {other} ({', '.join(its.labels)})"
+            elif its.kinds:
+                evidence += f"; it prints only {' and '.join(sorted(its.kinds))} items"
+            evidence += (". A point cited in a paragraph without points of that kind is often a paragraph or article "
+                         "number left over from an amendment; the reference is wrong as printed, but what was meant "
+                         "is a reading.")
+            certainty = "probable"
         elif item:
             its = t.items[par - 1]
             word = {"number": "numbered points", "letter": "lettered points", "indent": "indents"}[item[0]]
             one = {"number": "point", "letter": "point", "indent": "indent"}[item[0]]
+            level = " at the top level of a nested list" if its.nested else ""
             evidence = (f"{target_act.rel} {art} st. {par}" + (f" ({how})" if how else "") +
-                        f" lists {len(its.labels)} {word} ({', '.join(its.labels)}) and no {one} {item[1]}.")
+                        f" lists {len(its.labels)} {word}{level} ({', '.join(its.labels)}) and no {one} {item[1]}.")
             if item[2]:
                 certainty = "probable"
                 evidence += (f" The article's paragraphs are not all numbered; st. {par} is read as its {par}. "
