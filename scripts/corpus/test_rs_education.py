@@ -93,6 +93,14 @@ class TitlesAboveTest(unittest.TestCase):
         self.assertNotIn("heading", articles[1])
         self.assertEqual(articles[0]["paragraphs"], ["Tekst bez naslova iza."])
 
+    def test_last_list_item_without_full_stop_is_not_a_title(self):
+        # FBiH Zakon o radu čl. 98 (MH-277): item c ends without a full stop, then čl. 99's title.
+        lines = ["Član 1.", "Razlozi su:", "a. prvi;", "c. treći bez tačke", "Naslov drugog člana", "Član 2.",
+                 "(1) Tekst."]
+        articles = fetch_act.split_articles(lines, title_above=True)
+        self.assertEqual(articles[0]["paragraphs"], ["Razlozi su:\na. prvi;\nc. treći bez tačke"])
+        self.assertEqual(articles[1]["heading"], "Naslov drugog člana")
+
 
 class ChecksTest(unittest.TestCase):
     def test_look_alike_ects(self):

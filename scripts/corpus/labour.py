@@ -75,6 +75,8 @@ ACTS = {
         "start": "I - OSNOVNE ODREDBE",
         "numbered_paragraphs": True,
         "corrections": [("penzionoinvalidskog", "penziono-invalidskog")],
+        # Čl. 46 st. 3 printed on the line of st. 2's last words, with no space ('sposobnosti.3. Ako'; MH-277).
+        "line_breaks": [("reintegraciju njegove radne sposobnosti.", "3. Ako poslodavac nema mogućnosti")],
         "notes": [
             "Text: Parliamentary Assembly of BiH, 'Zakon o radu u institucijama Bosne i Hercegovine - Neslužbeni "
             "prečišćeni tekst (juni 2025.)' (parlament.ba lawId=1229). Its first footnote lists the acts it includes: "
@@ -167,6 +169,9 @@ ACTS = {
             "two unnumbered lines (base) / '(1)', '(2)'. The base text is kept as published.",
             "The 89/18 PDF prints 'Ekonomsko-' at a line end in čl. 7; the edit keeps the hyphen ('Ekonomsko-socijalnim', "
             "as in its next paragraph).",
+            "Čl. 98 item 'c. obraćanje radnika zbog opravdane sumnje na korupciju …' ends without a full stop in the "
+            "base text (kept as published); it is the last item of čl. 98, not part of the title of čl. 99 printed "
+            "below it (fetch_act.titles_above stops at a list item, MH-277).",
             "Amendments: the act lists of Službene novine Federacije BiH 2015-2026 (gazette_toc.py, 2026-12-14; "
             "issues 90/18, 59/19, 61/19, 4/22, 5/22 list no act and were not checked) show the proclamations of 62/15, "
             "26/16, 89/18 (9. 11. 2018), 44/22 (8. 6. 2022) and 39/24 (29. 5. 2024) and nothing later; the "
@@ -192,6 +197,11 @@ ACTS = {
             "The Assembly's register lists the original (34/19), the three amending acts and the consolidated text, "
             "nothing after 12/25 (checked 2026-12-14). Čl. 181 states the entry into force of the law (1. 1. 2020) "
             "and of its amendments (6. 3. 2021, 13. 5. 2021, 4. 6. 2022).",
+            "Čl. 165 st. 3 ends without its last words ('… način vođenja registra izdatih radnih knjižica, oblik i "
+            "način izrade', then 'Član 166'): so printed in the consolidated text and in the Assembly's text of the "
+            "law as adopted (register file '007B34-19 Zakon o radu.pdf'); none of 2/21, 6/21 and 15/22 amends čl. 165. "
+            "Kept as published, nothing supplied (MH-277). The gazette pages of 34/19 and 12/25 themselves were not "
+            "read (bdcentral.net, which publishes the gazette, did not answer; no archived copy).",
         ],
     },
 }
@@ -550,6 +560,14 @@ def build(key: str, offline: bool) -> None:
             raise SystemExit(f"{key}: correction {old!r} matches {len(hits)} lines")
         lines[hits[0]] = lines[hits[0]].replace(old, new)
         notes.append(f"Corrected: '{old}' → '{new}' (a hyphen at a line end that pdf_text.py took for a word break).")
+    for before, after in act.get("line_breaks", []):
+        hits = [i for i, line in enumerate(lines) if before + after in line]
+        if len(hits) != 1:
+            raise SystemExit(f"{key}: line break {before!r} + {after!r} matches {len(hits)} lines")
+        head, _, tail = lines[hits[0]].partition(before + after)
+        lines[hits[0]:hits[0] + 1] = [head + before, after + tail]
+        notes.append(f"A paragraph run into the line above with no space, put on its own line: '{before[-30:]}' / "
+                     f"'{after[:30]}'.")
     lines, joined = join_continuations(lines)
     if joined:
         notes.append("Lines joined (a paragraph broken in the PDF): " + "; ".join(joined) + ".")
