@@ -37,7 +37,11 @@ Constitution numbers articles in Roman numerals (`čl. IV`, paragraphs `"1. Kont
 "član IV, stav 4"); the FBiH Constitution numbers them anew in each chapter and lettered section and cites
 them so (`čl. IV.B.7`, `čl. IX.11f`), and text under a section title outside any article is `čl. VI.A`. Where
 the source does not number paragraphs (RS Constitution), each line that is not a list item is one paragraph.
-`meta.json` `articles` counts numbered articles only. `meta.json` may carry `notes`: which amendments a
+Decisions of the High Representative amending a constitution are acts of their own (MH-59): `"preambula"` holds the
+recitals, `"odluka"` a decision's operative text where it has no numbered articles (otherwise `"čl. 1"` …), `"Amandmani"`
+(with `heading`) the enacting sentence above the amendments, and `"Amandman CX"` each amendment, its instruction and
+quoted text one line per paragraph; they are not applied to the constitution's text, whose `meta.json` notes map each
+amendment to the article it changes. `meta.json` `articles` counts numbered articles only. `meta.json` may carry `notes`: which amendments a
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 
