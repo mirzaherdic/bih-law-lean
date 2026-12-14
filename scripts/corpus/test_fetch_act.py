@@ -50,6 +50,19 @@ class SplitTest(unittest.TestCase):
              "paragraphs": ['Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u "Službenom glasniku BiH".']},
         ])
 
+    def test_lettered_titles(self):
+        lines = ["I. OSNOVNE ODREDBE", "Član 1.", "Porez se plaća po stopi od 10%.", "II. UTVRĐIVANJE DOHOTKA",
+                 "A. Dohodak od nesamostalne djelatnosti", "Član 2.", "(1) Prvi stav.",
+                 "B. Dohodak od samostalne djelatnosti", "1. Porezna osnovica", "Član 3.", "Tekst."]
+        plain = fetch_act.split_articles(lines)
+        self.assertEqual(plain[1]["paragraphs"], ["(1) Prvi stav.\nB. Dohodak od samostalne djelatnosti"])
+        articles = fetch_act.split_articles(lines, lettered_titles=True)
+        self.assertEqual(articles[0]["paragraphs"], ["Porez se plaća po stopi od 10%."])
+        self.assertEqual(articles[1]["part"], "II. UTVRĐIVANJE DOHOTKA / A. Dohodak od nesamostalne djelatnosti")
+        self.assertEqual(articles[1]["paragraphs"], ["(1) Prvi stav."])
+        self.assertEqual((articles[2]["part"], articles[2]["section"]),
+                         ("II. UTVRĐIVANJE DOHOTKA / B. Dohodak od samostalne djelatnosti", "1. Porezna osnovica"))
+
     def test_docx_cyrillic(self):
         raw = docx(["ЗАКОН", "Члан 1.", "(1) Први став.", "(2) Други став.", "Члан 2.", "Овај закон ступа на снагу."])
         articles = fetch_act.split_articles(fetch_act.lines_of(raw, "a.docx", ""))
