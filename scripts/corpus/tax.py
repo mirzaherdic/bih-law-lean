@@ -1,0 +1,403 @@
+#!/usr/bin/env python3
+"""Ingests the tax laws (roadmap phase 4, tax sweep, MH-73) of the state and Brčko District.
+
+  python3 scripts/corpus/tax.py [--offline] [--only KEY]
+
+  state-vat       Zakon o porezu na dodatu vrijednost: the Parliamentary Assembly's unofficial consolidated text
+                  (april 2025.; 9/05 … 20/25), PDF from parlament.ba.
+  state-excise    Zakon o akcizama u Bosni i Hercegovini: the same, august 2022. (49/09 … 50/22).
+  state-enforced  Zakon o postupku prinudne naplate indirektnih poreza: the same, oktobar 2016. (89/05, 62/11).
+  state-procedure Zakon o postupku indirektnog oporezivanja: the 89/05 text posted by the Indirect Taxation Authority
+                  (uino.gov.ba) with 100/13 applied by amend.py.
+  brcko-admin     Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine 11/20, PDF from the Assembly's register.
+  brcko-profit    Zakon o porezu na dobit: the official consolidated text 17/22 with 38/22 applied by amend.py.
+  brcko-income    Zakon o porezu na dohodak: the Assembly's unofficial consolidated version (60/10, 14/17, 24/20)
+                  with 21/22, 45/22 and 5/25 applied by amend.py.
+
+The FBiH and RS tax laws and the state Zakon o sistemu indirektnog oporezivanja in BiH have no consolidated text on an
+official site and are filed as issues of their own (MH-73).
+
+fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json notes:
+  - "replace" and "join" (fetch_act.prepare): a line the PDF draws out of order, a title printed on one line with
+    the article's text, a sentence broken across lines, characters of an old font;
+  - an article title in parentheses printed on one line with the article's first sentence ("(Stupanje na snagu)
+    Ovaj zakon …") goes on its own line.
+Edits of amending acts are in scripts/corpus/amendments/<jurisdiction>-<slug>.json.
+
+--offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
+"""
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import amend  # noqa: E402
+from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of, prepare, raw_name,  # noqa: E402
+                       split_articles)
+
+# "(Stupanje na snagu) Ovaj zakon …": an article title in parentheses followed by text on the same line.
+TITLE_AND_TEXT = re.compile(r"^(\([^()]{2,120}\))\s+(\S.*)$")
+HEADING = re.compile(r"^„?“?Član \d+[a-z]?\.?$")
+
+PARLAMENT = "https://www.parlament.ba/law/"
+UIO = "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/"
+BRCKO = "https://skupstinabd.ba/3-zakon/ba/"
+
+
+def brcko_url(folder: str, name: str) -> str:
+    return BRCKO + urllib.parse.quote(f"{folder}/{name}")
+
+
+def brcko_page(folder: str) -> str:
+    return "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=" + urllib.parse.quote("/" + folder)
+
+
+VAT_67_NEW = ("3. Fizičko lice iz člana 54a. ovog zakona kojem bude naknadno naplaćen PDV čini prekršaj koji podliježe "
+              "novčanoj kazni u rasponu od 5.000 KM do 10.000 KM.")
+
+VAT_CHECKED = ("The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 20/25 "
+               "(checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Porezi') lists the same "
+               "amending acts.")
+
+# Brčko Zakon o porezu na dohodak čl. 25: paragraph (15) printed on the line of (14).
+CL25_14 = ("(14) Rezidentni porezni obveznik može lični odbitak uvećati i za iznos troškova školovanja djece. (15) Pod "
+           "troškovima školovanja iz stava 14 ovoga člana podrazumijeva se uplata školarine.")
+
+# The Assembly's letterhead, printed at the top of a page inside the text of a law.
+BRCKO_LETTERHEAD = ["BOSNA I HERCEGOVINA", "БОСНА И ХЕРЦЕГОВИНА", "Brčko distrikt BiH Брчко дистрикт БиХ", "SKUPŠTINA",
+                    "BRČKO DISTRIKTA BiH", "СКУПШТИНА", "БРЧКО ДИСТРИКТА БиХ",
+                    "Mladena Maglova 2, 76100 Brčko distrikt BiH, telefon i faks: 049/215-516 Младена Маглова 2, 76100 "
+                    "Брчко дистрикт БиХ, тел. и факс: 049/215-516"]
+
+ACTS = {
+    "state-vat": {
+        "url": PARLAMENT + "DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+        "page": PARLAMENT + "LawDetails?lawId=1228",
+        "jurisdiction": "state",
+        "slug": "zakon-o-porezu-na-dodatu-vrijednost",
+        "title": "Zakon o porezu na dodatu vrijednost",
+        "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+        "consolidated": True,
+        "layout": {"title_below": True, "line_paragraphs": True},
+        "join": [
+            "Osnovica iz stava 3. ovog člana umanjuje se i za unaprijed plaćene iznose",
+            "Porez na promet proizvoda i usluga u vezi s kojim se javlja obaveza obračunavanja do",
+            "Liste popisanih zaliha s naznačenim porezom na promet obveznici dostavljaju UIO do",
+            "Lica iz stava 1. ovog člana obavezna su zahtjev za registraciju podnijeti UIO",
+            "Član 37. ovog zakona ne primjenjuje se na dobra na zalihama",
+            "13. na fakturi ne iskaže PDV ili druge podatke iz kojih se iznos PDV može odbiti saglasno čl.",
+        ],
+        "edits": "state-zakon-o-porezu-na-dodatu-vrijednost.json",
+        "replace": [
+            # 20/25 čl. 2 adds a paragraph after čl. 67 st. 2; the consolidation prints it as point 3 of st. 1.
+            (VAT_67_NEW, ""),
+            ("Ovlašteno lice koje radi za pravno lice podliježe istoj novčanoj kazni kao i pravno lice kako je propisano "
+             "prethodnim stavom.",
+             "Ovlašteno lice koje radi za pravno lice podliježe istoj novčanoj kazni kao i pravno lice kako je propisano "
+             "prethodnim stavom.\n" + VAT_67_NEW[3:]),
+            ("Prestanak važenja propisa Od 1.1.2006. godine prestaje se primjenjivati Zakon o porezu na promet proizvoda "
+             "i usluga (\"Službeni glasnik BiH\", broj 62/04).",
+             "Prestanak važenja propisa\nOd 1.1.2006. godine prestaje se primjenjivati Zakon o porezu na promet "
+             "proizvoda i usluga (\"Službeni glasnik BiH\", broj 62/04)."),
+            ("Stupanje na snagu Ovaj Zakon stupa na snagu 15 dana od dana objavljivanja u \"Službenom glasniku BiH\", a "
+             "primjenjuje se od 1.1.2006. godine, izuzev odredbi sadržanih u čl. 72. do 79. ovog zakona, koje se "
+             "primjenjuju od 1.7.2005. godine.",
+             "Stupanje na snagu\nOvaj Zakon stupa na snagu 15 dana od dana objavljivanja u \"Službenom glasniku BiH\", "
+             "a primjenjuje se od 1.1.2006. godine, izuzev odredbi sadržanih u čl. 72. do 79. ovog zakona, koje se "
+             "primjenjuju od 1.7.2005. godine."),
+        ],
+        "notes": [
+            "Text: Parliamentary Assembly of BiH, 'Zakon o porezu na dodatu vrijednost - Neslužbeni prečišćeni tekst "
+            "(april 2025.)' (lawId=1228), PDF with a text layer. Its footnote lists the acts it contains: the law 9/05 "
+            "and the amending acts 35/05, 100/08, 33/17, 46/23, 80/23 and 20/25 (each marked in another type face, "
+            "not kept), and says the consolidated text is unofficial and cannot be relied on for official purposes.",
+            "Title as printed in the consolidated text and in the Bosnian edition of the amending acts 46/23, 80/23 "
+            "and 20/25 ('dodatu'); the Croatian edition has 'dodanu', as the Indirect Taxation Authority's list does.",
+            "Paragraphs are not numbered: each line that is not a list item is a paragraph (cited by position, "
+            "'stava 2. ovog člana'). Points are numbered '1.', '2.' and kept with the paragraph that introduces them. "
+            "The article titles are printed under the headings ('Član 1.' / 'Teritorijalna primjena').",
+            "After čl. 83 the consolidated text quotes the final articles of the amending acts, each introduced by "
+            "'*** \"Službeni glasnik BiH\", broj …'; they are not part of the law's text and are cut. Among them: 46/23 "
+            "čl. 2 (in force on the eighth day, applied from the start of application of the rules under čl. 208 of "
+            "the Zakon o carinskoj politici) is 33/17 čl. 2; 46/23 čl. 2 and 20/25 čl. 3 oblige the Upravni odbor UIO "
+            "to adopt bylaws.",
+            "The consolidation was compared with the Bosnian text of the last three amending acts, 46/23, 80/23 and "
+            "20/25 (their Službeni glasnik BiH pages, posted by the Indirect Taxation Authority, uino.gov.ba), and "
+            "with the original 9/05 for čl. 57 and čl. 67 "
+            "(UIO copy). Three provisions were corrected to what the amending acts say (edits in "
+            "scripts/corpus/amendments/state-zakon-o-porezu-na-dodatu-vrijednost.json, and two line moves above): "
+            "čl. 5: 46/23 čl. 1 adds point 3 to st. 2 'nakon tačke 2.'; the consolidation prints it after st. 3, so "
+            "it is moved into st. 2. čl. 57 st. 1: 80/23 čl. 1 replaces the words '50.000 KM' by '100.000 KM' in "
+            "st. 1, which holds them twice; the consolidation replaced only the second. čl. 67: 20/25 čl. 2 adds a "
+            "paragraph after st. 2 ('Dosadašnji stav 3. postaje stav 4.'); the consolidation prints it as point 3 "
+            "of st. 1 and renumbers the points 3 to 14 of 9/05 as 4 to 15. Here the points keep their numbers 1 to "
+            "14 and the new text is st. 3 ('Fizičko lice iz člana 54a. …'), after st. 2 ('Ovlašteno lice …') and "
+            "before the former st. 3, now st. 4 ('Kazne koje su propisane st. 1. i 2. …'). The amending acts "
+            "before 46/23 were not compared.",
+            VAT_CHECKED,
+        ],
+    },
+    "state-excise": {
+        "url": PARLAMENT + "DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+        "page": PARLAMENT + "LawDetails?lawId=1186",
+        "jurisdiction": "state",
+        "slug": "zakon-o-akcizama-u-bosni-i-hercegovini",
+        "title": "Zakon o akcizama u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+        "consolidated": True,
+        "layout": {},
+        "join": [
+            "(3) Odluka Upravnog odbora o specifičnoj akcizi iz stava (2) ovog člana",
+            "(1) Uz novčanu kaznu pravnom licu i poduzetniku izreći će se zaštitna mjera",
+        ],
+        "replace": [
+            ("(1) Osnovica akcize određena je:", ""),
+            ("(Osnovica akcize)", "(Osnovica akcize)\n(1) Osnovica akcize određena je:"),
+        ],
+        "notes": [
+            "Text: Parliamentary Assembly of BiH, 'Zakon o akcizama Bosne i Hercegovine - Neslužbeni prečišćeni tekst "
+            "(august 2022.)' (lawId=1186), PDF with a text layer; the title inside the PDF and in the act is 'Zakon o "
+            "akcizama u Bosni i Hercegovini'. Its footnote lists the acts it contains: the law 49/09 and the amending "
+            "acts 49/14, 60/14, 91/17 and 50/22 (marked in other type faces, not kept), and says the text is for "
+            "internal use and cannot be relied on officially.",
+            "The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 50/22 "
+            "(checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Porezi') lists the same "
+            "amending acts.",
+        ],
+    },
+    "state-enforced": {
+        "url": PARLAMENT + "DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+        "page": PARLAMENT + "LawDetails?lawId=1120",
+        "jurisdiction": "state",
+        "slug": "zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+        "title": "Zakon o postupku prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 89/05, 62/11",
+        "consolidated": True,
+        "layout": {},
+        "join": [],
+        "replace": [
+            ("DIO III. POSTUPAK PROTIV ODGOVORNIH LICA OSIM GLAVNOG DU@NIKA I",
+             "DIO III. POSTUPAK PROTIV ODGOVORNIH LICA OSIM GLAVNOG DUŽNIKA I"),
+            ("DIO IV. POSEBNE I ZAVR[NE ODREDBE", "DIO IV. POSEBNE I ZAVRŠNE ODREDBE"),
+        ],
+        "notes": [
+            "Text: Parliamentary Assembly of BiH, 'Zakon o postupku prinudne naplate indirektnih poreza - Neslužbeni "
+            "prečišćeni tekst (oktobar 2016.)' (lawId=1120), PDF with a text layer. Its footnote lists the law 89/05 "
+            "and the amending act 62/11 (marked in italics, not kept).",
+            "Two division titles are set in an old font that prints 'Ž' as '@' and 'Š' as '[' ('DU@NIKA', 'ZAVR[NE'); "
+            "corrected.",
+            "Kept as published: čl. 2 st. 3 cites the Zakon o postupku indirektnog oporezivanja as '(\"Službeni glasnik "
+            "BiH\", br. /05)', without the issue number.",
+            "The act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py) show no act amending the law after 62/11 "
+            "(checked 2026-12-14); the Indirect Taxation Authority (uino.gov.ba, 'Propisi / Prinudna naplata') lists "
+            "89/05 and 62/11 only.",
+        ],
+    },
+    "state-procedure": {
+        "url": UIO + "1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/"
+               "B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+        "page": "https://www.uino.gov.ba/portal/wp-json/wp/v2/media?search=postupku%20indirektnog",
+        "amendment_urls": [UIO + "1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/"
+                           "B-1-1-Zakon-o-izmjenama-Zakona-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-"
+                           "broj-10013.pdf"],
+        "jurisdiction": "state",
+        "slug": "zakon-o-postupku-indirektnog-oporezivanja",
+        "title": "Zakon o postupku indirektnog oporezivanja",
+        "gazette": "Službeni glasnik BiH 89/05, 100/13",
+        "consolidated": False,
+        "layout": {},
+        "join": ["(1) Ako ovim zakonom nije drugačije propisano, na postupak indirektnog oporezivanja supsidijarno",
+                 "b) zahtjevu stranke - od dana kada je zahtjev upućen preporučenom poštom, tj. uručen"],
+        "replace": [],
+        "edits": "state-zakon-o-postupku-indirektnog-oporezivanja.json",
+        "notes": [
+            "Text: the Indirect Taxation Authority of BiH (uino.gov.ba, its regulations folder '1_UIO', found through "
+            "the site's WordPress media search), Bosnian text of the law as adopted (8. and 28. 11. 2005) and "
+            "published in Službeni glasnik BiH 89/05: a typeset copy with a text layer, not the gazette page; not "
+            "compared with the gazette (the act pages of sluzbenilist.ba start about 2009). The enacting clause above "
+            "the title is left out.",
+            "The Zakon o izmjenama Zakona o postupku indirektnog oporezivanja (100/13; UIO copy of the Bosnian text) is "
+            "applied by amend.py: čl. 10 st. 1 (0,04%), čl. 11 st. 1 (5%), čl. 52 replaced. Its čl. 52 st. 4 and 5 each "
+            "carry a second sentence on a line of its own, kept so; the closing quotation mark of the replaced "
+            "article is dropped. The act lists of Službeni glasnik BiH 2011–2026 show no other act amending the law "
+            "(checked 2026-12-14); the UIO lists 89/05 and 100/13 only.",
+            "Kept as published: čl. 2 st. 1 cites the Zakon o upravnom postupku as '(\"Službeni glasnik BiH\", br. / "
+            "29/02)'.",
+        ],
+    },
+    "brcko-admin": {
+        "url": brcko_url("Zakon o Poreznoj upravi Brc--ko Distrikta BiH",
+                         "011B11-20 Zakon  o poreznoj upravi Brcko distrikta BiH.pdf"),
+        "page": brcko_page("Zakon o Poreznoj upravi Brc--ko Distrikta BiH"),
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+        "title": "Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/20",
+        "consolidated": False,
+        "layout": {},
+        "join": ["Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"],
+        "replace": [(line, "") for line in BRCKO_LETTERHEAD],
+        "notes": [
+            "Text: Assembly of Brčko District, laws register (skupstinabd.ba), the law as adopted on 11. 3. 2020 and "
+            "published in Službeni glasnik Brčko distrikta BiH 11/20 (file '011B11-20'), PDF with a text layer. The "
+            "enacting clause above the title and the signature are left out, and so is the Assembly's letterhead "
+            "printed inside čl. 2 at the top of the second page.",
+            "The register's folder holds this law only, no amending act (checked 2026-12-14). Čl. 86 repeals the "
+            "earlier Zakon o Poreznoj upravi (3/02 … ).",
+        ],
+    },
+    "brcko-profit": {
+        "url": brcko_url("Zakon o porezu na dobit", "05B17-22 Zakon o porezu na dobit - prec--is--eni tekst.pdf"),
+        "page": brcko_page("Zakon o porezu na dobit"),
+        "amendment_urls": [brcko_url("Zakon o porezu na dobit",
+                                     "06B38-22 Zakon o izmjeni i dopunama Zakona o porezu na dobit.pdf")],
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-porezu-na-dobit",
+        "title": "Zakon o porezu na dobit",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/22 (prečišćeni tekst: 60/10, 57/11, 33/12, 30/20), 38/22",
+        "consolidated": False,
+        "layout": {},
+        "join": [],
+        "replace": [],
+        "edits": "brcko-zakon-o-porezu-na-dobit.json",
+        "notes": [
+            "Text: official consolidated text ('prečišćeni tekst') established by the Legislative Commission of the "
+            "Assembly of Brčko District on 11. 5. 2022 (broj 01.3-02-2038/22), published as Službeni glasnik Brčko "
+            "distrikta BiH 17/22 (file '05B17-22' in the Assembly's register), from the law 60/10 and its amendments "
+            "57/11, 33/12 and 30/20 (the register's folder holds those files too); the Commission's enacting "
+            "statement above the title is left out. Čl. 45 states the entry into force of the law (28. 12. 2010) and "
+            "of its amendments.",
+            "The Zakon o izmjeni i dopunama Zakona o porezu na dobit (38/22, adopted 2. 11. 2022, applied from 1. 1. "
+            "2023; file '06B38-22') is applied by amend.py, so the text is not an official consolidation. Its čl. 3 "
+            "adds čl. 43 st. 2 (the Director to align the bylaws within 60 days). Nothing later in the register "
+            "(checked 2026-12-14).",
+            "Kept as published: čl. 38 has no title; čl. 43 st. 1 is not numbered, as in 17/22, while the paragraph "
+            "38/22 adds after it is printed '(2)'.",
+        ],
+    },
+    "brcko-income": {
+        "url": brcko_url("Zakon o porezu na dohodak",
+                         "Nesluz--bena prec--is--c-ena verzija Zakona o porezu na dohodak B.pdf"),
+        "page": brcko_page("Zakon o porezu na dohodak"),
+        "amendment_urls": [
+            brcko_url("Zakon o porezu na dohodak", "04B21-22 Zakon o izmjenama i dopuni Zakona o porezu na dohodak.pdf"),
+            brcko_url("Zakon o porezu na dohodak", "05B45-22 Zakon o izmjeni Zakona o porezu na dohodak.pdf"),
+            brcko_url("Zakon o porezu na dohodak", "06B05-25. Zakon o dopunama Zakona o porezu na dohodak.pdf"),
+        ],
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-porezu-na-dohodak",
+        "title": "Zakon o porezu na dohodak",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+        "consolidated": False,
+        "layout": {},
+        "join": ["(6) Podatke iz stava 5 ovog člana poslodavac je dužan dostavljati Poreznoj upravi, do",
+                 "(4) Akontacija poreza na dohodak od nesamostalne djelatnosti, koji se ostvaruje kod poslodavca kojem je",
+                 "(3) Pravilnik iz stava 1 ovog člana objavljuje se u Službenom glasniku Brčko distrikta"],
+        "replace": [
+            ("PRAVA Član 21", "PRAVA\nČlan 21"),
+            (".", ""),
+            (CL25_14, CL25_14.replace(" (15) Pod troškovima", "\n(15) Pod troškovima")),
+        ],
+        "edits": "brcko-zakon-o-porezu-na-dohodak.json",
+        "notes": [
+            "Text: Assembly of Brčko District, 'Neslužbena prečišćena verzija' of the Zakon o porezu na dohodak from its "
+            "laws register (skupstinabd.ba), which contains the law 60/10 and the amending acts 14/17 and 24/20, as "
+            "its first line says (that line is left out). The amending acts 21/22, 45/22 and 5/25, in the same "
+            "register folder, are applied by amend.py; no official consolidated text is in the register "
+            "(checked 2026-12-14).",
+            "The source puts amended text in quotation marks („…“). Where a whole article is quoted, the splitter "
+            "drops the marks around it; marks around amended points or words (čl. 2 tač. e, čl. 16 st. 3 tač. j, "
+            "čl. 16 st. 4 tač. i, …) are kept as published. Footnotes naming the amending act (24/20) are dropped.",
+            "Čl. 50 (as consolidated) states the entry into force of the law (28. 12. 2010) and of 14/17 and 24/20; the "
+            "later amending acts enter into force on the eighth day after publication (21/22 applied from 1. 8. 2022, "
+            "45/22 from 1. 1. 2023).",
+            "The heading 'Član 21' is printed on the line of the division title above it ('PRAVA Član 21'); split. "
+            "A line holding only '.' after čl. 50 is left out. Čl. 25 st. 15 is printed on the line of st. 14; put on its "
+            "own line.",
+        ],
+    },
+}
+
+
+def split_titles(lines: list[str]) -> tuple[list[str], list[str]]:
+    """'Član 25.' followed by '(Stupanje na snagu) Ovaj zakon …': the title goes on its own line."""
+    out: list[str] = []
+    split = []
+    for line in lines:
+        m = TITLE_AND_TEXT.match(line)
+        if m and out and HEADING.match(out[-1]):
+            out += [m.group(1), m.group(2)]
+            split.append(f"{out[-3]} {m.group(1)}")
+        else:
+            out.append(line)
+    return out, split
+
+
+def build(key: str, offline: bool) -> None:
+    act = ACTS[key]
+    folder = ROOT / "corpus" / act["jurisdiction"] / act["slug"]
+    if offline:
+        raws = sorted((folder / "raw").glob("*"))
+        if len(raws) != 1:
+            raise SystemExit(f"{key}: expected one file in {folder / 'raw'}, found {len(raws)}")
+        raw, content_type, name = raws[0].read_bytes(), "", raws[0].name
+    else:
+        raw, content_type, name = download(act["url"])
+        (folder / "raw").mkdir(parents=True, exist_ok=True)
+        for old in (folder / "raw").glob("*"):
+            old.unlink()
+        (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
+    lines, notes = prepare(lines_of(raw, name, content_type), replace=act["replace"], join=act["join"])
+    notes = act["notes"] + notes
+    lines, split = split_titles(lines)
+    if split:
+        notes.append("Article titles printed on one line with the first sentence, put on their own line: "
+                     + "; ".join(split) + ".")
+    articles = split_articles(lines, **act["layout"])
+    problems = check_sequence(articles)
+    if problems:
+        raise SystemExit(f"{key}: irregular article sequence: {problems}")
+    if act.get("edits"):
+        edits_path = ROOT / "scripts" / "corpus" / "amendments" / act["edits"]
+        log = amend.apply(articles, json.loads(edits_path.read_text(encoding="utf8")))
+        notes.append(f"Amendments applied (edits in scripts/corpus/amendments/{act['edits']}): " + "; ".join(log) + ".")
+    meta = {
+        "title": act["title"],
+        "jurisdiction": act["jurisdiction"],
+        "rank": "law",
+        "gazette": act["gazette"],
+        "source_urls": [act["url"], act["page"]] + act.get("amendment_urls", []),
+        "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "consolidated": act["consolidated"],
+        "articles": count_articles(articles),
+        "notes": notes,
+    }
+    if (folder / "meta.json").exists():   # keep what later stages added (MH-63, MH-259)
+        old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+        for k in ("norms_partial", "published"):
+            if old.get(k):
+                meta[k] = old[k]
+    with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
+        for a in articles:
+            f.write(json.dumps(a, ensure_ascii=False) + "\n")
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    print(f"{folder.relative_to(ROOT)}: {meta['articles']} articles")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--offline", action="store_true", help="read the originals from the acts' raw/ folders")
+    parser.add_argument("--only", choices=sorted(ACTS))
+    args = parser.parse_args()
+    for key in ACTS:
+        if args.only in (None, key):
+            build(key, args.offline)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

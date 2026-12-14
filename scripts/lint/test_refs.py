@@ -158,6 +158,8 @@ class ItemsTest(unittest.TestCase):
         import run
         self.assertEqual(kl(run.items_of("(1) Uvod:\n1) a,\n2) b,\n3) c.")), ("number", ["1", "2", "3"]))
         self.assertEqual(kl(run.items_of("(2) Uvod:\na) x;\nb) y.")), ("letter", ["a", "b"]))
+        # an item an unofficial consolidation quotes as amended (Brčko Zakon o porezu na dohodak čl. 3, MH-73)
+        self.assertEqual(kl(run.items_of("(1) Uvod:\na) x;\nb) y;\n„c) z.“")), ("letter", ["a", "b", "c"]))
         self.assertEqual(kl(run.items_of("Увод:\nа) x;\nб) y;\nв) z.")), ("letter", ["a", "b", "v"]))
         self.assertEqual(kl(run.items_of("Uvod:\n- x,\n- y.")), ("indent", ["1", "2"]))
         self.assertEqual(run.items_of("(1) Jedna rečenica.").why, "no items")

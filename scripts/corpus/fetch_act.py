@@ -355,8 +355,10 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
             if line.startswith(marker):
                 lines = lines[:i]
                 break
-    for i, line in enumerate(lines[:-1]):
-        if line and not line.strip("*") and AMENDMENT_TAIL.match(lines[i + 1]):
+    for i, line in enumerate(lines):
+        stars = line.startswith("*") and line.lstrip("*").strip()
+        if ((line and not line.strip("*") and i + 1 < len(lines) and AMENDMENT_TAIL.match(lines[i + 1]))
+                or (stars and AMENDMENT_TAIL.match(stars))):   # '*** "Službeni glasnik BiH", broj 35/05' (MH-73)
             lines = lines[:i]
             break
     preamble: list[str] = []

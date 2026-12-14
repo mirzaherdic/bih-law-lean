@@ -186,6 +186,8 @@ def repeats(text: str) -> tuple[list[Repeat], list[str]]:
             skipped.append(f"'da da' {m.group(0)!r}")
         elif len(w) == 1 and after in (")", "."):
             skipped.append(f"point label {m.group(0)!r}")
+        elif before in "-–" and before or after in "-–" and after:   # "PDV-u u roku": the end of a hyphenated word (MH-73)
+            skipped.append(f"hyphenated word {text[max(0, m.start() - 4):m.end() + 1]!r}")
         elif (before and before not in BREAKS) or (after and after not in BREAKS):
             skipped.append(f"unusual neighbour {text[max(0, m.start() - 1):m.end() + 1]!r}")
         else:
