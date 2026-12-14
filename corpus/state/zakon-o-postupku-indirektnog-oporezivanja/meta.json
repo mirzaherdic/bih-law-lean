@@ -1,0 +1,22 @@
+{
+  "title": "Zakon o postupku indirektnog oporezivanja",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 89/05, 100/13",
+  "source_urls": [
+    "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+    "https://www.uino.gov.ba/portal/wp-json/wp/v2/media?search=postupku%20indirektnog",
+    "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-1-Zakon-o-izmjenama-Zakona-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-10013.pdf"
+  ],
+  "fetched_at": "2026-12-14T22:07:15Z",
+  "consolidated": false,
+  "articles": 149,
+  "notes": [
+    "Text: the Indirect Taxation Authority of BiH (uino.gov.ba, its regulations folder '1_UIO', found through the site's WordPress media search), Bosnian text of the law as adopted (8. and 28. 11. 2005) and published in Službeni glasnik BiH 89/05: a typeset copy with a text layer, not the gazette page; not compared with the gazette (the act pages of sluzbenilist.ba start about 2009). The enacting clause above the title is left out.",
+    "The Zakon o izmjenama Zakona o postupku indirektnog oporezivanja (100/13; UIO copy of the Bosnian text) is applied by amend.py: čl. 10 st. 1 (0,04%), čl. 11 st. 1 (5%), čl. 52 replaced. Its čl. 52 st. 4 and 5 each carry a second sentence on a line of its own, kept so; the closing quotation mark of the replaced article is dropped. The act lists of Službeni glasnik BiH 2011–2026 show no other act amending the law (checked 2026-12-14); the UIO lists 89/05 and 100/13 only.",
+    "Kept as published: čl. 2 st. 1 cites the Zakon o upravnom postupku as '(\"Službeni glasnik BiH\", br. / 29/02)'.",
+    "Line break inside a sentence removed: 'u (\"Službeni glasnik BiH\", br.' / '29/02). Opšti principi bit će '.",
+    "Line break inside a sentence removed: 'reporučenom poštom, tj. uručen' / 'UIO.'.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-zakon-o-postupku-indirektnog-oporezivanja.json): 100/13 čl. 1: replace čl. 10; 100/13 čl. 2: replace čl. 11; 100/13 čl. 3: replace_article čl. 52."
+  ]
+}

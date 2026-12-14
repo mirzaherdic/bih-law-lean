@@ -249,7 +249,8 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   both paragraphs).
 - Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262, MH-269). A
   paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
-  "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among
+  "•"), as `corpus/README.md` keeps lists, also after an opening quotation mark ("„e) …", amended text an unofficial
+  consolidation quotes; MH-73); a point cited by number is looked up among numbered points, by letter among
   lettered ones, and an indent by its position among the dashes. A nested list (points with sub-points "1) … a) …",
   points with indents) is read by its top level: the lines in the style of its first item; lines in other styles are
   sub-items of the item above them and are not checked. A point is reported when the cited paragraph's top-level
@@ -299,7 +300,8 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   `published` (read from the gazette or its act list, never guessed) when a deadline needs it; `fetch_act.py` keeps
   it on a re-fetch, and a recipe that writes `meta.json` itself must write it too (`rs_education.py`).
 - Repeated words: the same word twice on one line, one space apart. Roman numerals ("I I"), point labels, "da da"
-  (often "da da" = "that (he) gives"), repetitions across a line break and two cells of one table row that print
+  (often "da da" = "that (he) gives"), the end of a hyphenated word ("PDV-u u roku", MH-73), repetitions across a
+  line break and two cells of one table row that print
   the same word (`TABLE_CELLS` in `text.py`, with the row: "TETANUS TETANUS", Bosnian and Latin names; MH-283) are
   left out. An entry is `probable`
   unless the repetition was read on the gazette page (`GAZETTE_CHECKED` in `text.py`, with where it was read).

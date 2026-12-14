@@ -1,0 +1,21 @@
+[
+  {"op": "replace", "by": "38/22 čl. 1 st. 3", "article": "čl. 8", "paragraph": 2,
+   "expect": "(2) Rashodi koji se priznaju",
+   "old": "\ni) izdaci na ime članarina", "new": "\nj) izdaci na ime članarina"},
+  {"op": "replace", "by": "38/22 čl. 1 st. 3", "article": "čl. 8", "paragraph": 2,
+   "old": "\nh) stipendije studentima", "new": "\ni) stipendije studentima"},
+  {"op": "replace", "by": "38/22 čl. 1 st. 3", "article": "čl. 8", "paragraph": 2,
+   "old": "\ng) rashodi po osnovu sponzorstva", "new": "\nh) rashodi po osnovu sponzorstva"},
+  {"op": "replace", "by": "38/22 čl. 1 st. 1", "article": "čl. 8", "paragraph": 2,
+   "old": "f) donacije javnim institucijama i donacije za humanitarne, kulturne, obrazovne, naučne i sportske svrhe u iznosu do 3% od ukupnog prihoda u toj poreznoj godini;",
+   "new": "f) donacije javnim institucijama i donacije za humanitarne, kulturne, obrazovne i naučne svrhe u iznosu do 3% od ukupnog prihoda u toj poreznoj godini;"},
+  {"op": "replace", "by": "38/22 čl. 1 st. 2", "article": "čl. 8", "paragraph": 2,
+   "old": "svrhe u iznosu do 3% od ukupnog prihoda u toj poreznoj godini;\nh) rashodi",
+   "new": "svrhe u iznosu do 3% od ukupnog prihoda u toj poreznoj godini;\ng) donacije za sportske svrhe u iznosu do 10% od ukupnog prihoda u toj poreznoj godini;\nh) rashodi"},
+  {"op": "replace", "by": "38/22 čl. 2 st. 2", "article": "čl. 39a", "paragraph": 2,
+   "expect": "(2) Oslobađanje plaćanja", "old": "(2) Oslobađanje plaćanja", "new": "(3) Oslobađanje plaćanja"},
+  {"op": "insert_paragraph", "by": "38/22 čl. 2 st. 1", "article": "čl. 39a", "after": 1,
+   "text": "(2) Pravo na porezno oslobađanje iz stava 1 ovog člana ima isključivo obveznik:\na) koji se na teritoriji Distrikta bavi proizvodnjom kao pretežnom djelatnosti\nb) i ima sjedište u Brčko distriktu BiH."},
+  {"op": "insert_paragraph", "by": "38/22 čl. 3", "article": "čl. 43", "after": 1,
+   "text": "(2) Direktor je dužan u roku od 60 dana od dana stupanja na snagu ovog zakona izvršiti usklađivanje podzakonskih akata s odredbama ovog zakona."}
+]

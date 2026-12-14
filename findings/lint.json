@@ -356,5 +356,111 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00022",
   "found_in": "MH-280"
+ },
+ {
+  "id": "LINT-00023",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 74",
+  "quote": "član 19 stav 2 tačka f) ovog zakona",
+  "target": "čl. 19 st. 2 tač. f",
+  "target_act": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+  "target_article": "čl. 19",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine čl. 19 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOPoreznojUpraviBrckoDistriktaBosneIHercegovine.lint_00023",
+  "found_in": "MH-73"
+ },
+ {
+  "id": "LINT-00024",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "article": "čl. 23",
+  "quote": "st. (2) do (6) ovog člana",
+  "target": "čl. 23 st. 6",
+  "target_act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "target_article": "čl. 23",
+  "target_paragraph": 6,
+  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 23 has 5 paragraph(s) (numbered 1 to 5).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00024",
+  "found_in": "MH-73"
+ },
+ {
+  "id": "LINT-00025",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "article": "čl. 35",
+  "quote": "člana 4. stav (1) tačka g) ovog zakona",
+  "target": "čl. 4 st. 1 tač. g",
+  "target_act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "target_article": "čl. 4",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "g"
+  },
+  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 4 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point g. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00025",
+  "found_in": "MH-73"
+ },
+ {
+  "id": "LINT-00026",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "article": "čl. 45",
+  "quote": "člana 1. stav (1) tač. b) i c) ovog zakona",
+  "target": "čl. 1 st. 1 tač. b",
+  "target_act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "target_article": "čl. 1",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "b"
+  },
+  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00026",
+  "found_in": "MH-73"
+ },
+ {
+  "id": "LINT-00027",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "article": "čl. 45",
+  "quote": "člana 1. stav (1) tač. b) i c) ovog zakona",
+  "target": "čl. 1 st. 1 tač. c",
+  "target_act": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+  "target_article": "čl. 1",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "c"
+  },
+  "evidence": "state/zakon-o-akcizama-u-bosni-i-hercegovini čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini.lint_00027",
+  "found_in": "MH-73"
+ },
+ {
+  "id": "LINT-00028",
+  "category": "broken_external_ref",
+  "act": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+  "article": "čl. 16",
+  "quote": "članom 66. stav (6) Zakona o postupku indirektnog oporezivanja",
+  "target": "state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 st. 6",
+  "target_act": "state/zakon-o-postupku-indirektnog-oporezivanja",
+  "target_article": "čl. 66",
+  "target_paragraph": 6,
+  "evidence": "state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOPostupkuPrinudneNaplateIndirektnihPoreza.lint_00028",
+  "found_in": "MH-73"
  }
 ]

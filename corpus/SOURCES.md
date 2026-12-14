@@ -157,6 +157,33 @@ Službeni glasnik BiH 2013/016, 2014/091, 2015/015, 2015/047, 2015/049, 2015/064
 
 The RS Ministry's list also posts occupational-safety rulebooks and shortened-hours orders; those rest on the Zakon o zaštiti na radu, not on the Zakon o radu, and are left to a workplace-safety sweep. Cantonal hiring decrees under FBiH čl. 20a st. 4 belong to the cantonal sweeps.
 
+## Tax laws (MH-73)
+
+Roadmap phase 4, tax sweep, stage 1. Recipe: `scripts/corpus/tax.py`. Searched on 2026-12-14.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o porezu na dodatu vrijednost (9/05 … 20/25) | parlament.ba unofficial consolidated text, april 2025 (`lawId=1228`; earlier versions 1213, 1162) | **Ingested**; compared with 46/23, 80/23, 20/25 and corrected in čl. 5, 57, 67 (`meta.json` notes) |
+| state | Zakon o akcizama u Bosni i Hercegovini (49/09 … 50/22) | parlament.ba, august 2022 (`lawId=1186`; earlier 1163) | **Ingested** |
+| state | Zakon o postupku prinudne naplate indirektnih poreza (89/05, 62/11) | parlament.ba, oktobar 2016 (`lawId=1120`) | **Ingested** |
+| state | Zakon o postupku indirektnog oporezivanja (89/05, 100/13) | Indirect Taxation Authority (UIO) | **Ingested**, 100/13 applied |
+| state | Zakon o sistemu indirektnog oporezivanja u BiH (44/03 and its amending acts) | UIO folder `1_UIO/1_Zakon_o_sistemu_indirektnog_oporezivanja_u_BiH` (the law and six amending acts, one of them 32/13; Serbian and Croatian copies seen); no parlament.ba consolidation | Not ingested: filed as its own issue (hand consolidation) |
+| FBiH | Zakon o porezu na dohodak, Zakon o porezu na dobit, Zakon o poreznoj upravi FBiH | Not searched in depth: the Tax Administration's site (pufbih.ba) is a JavaScript app with no links in its HTML; fbihvlada.gov.ba lists laws from 2019 only; the gazette needs a subscription | Not ingested: filed as its own issue |
+| RS | Zakon o porezu na dohodak, Zakon o porezu na dobit, Zakon o poreskom postupku (78/20, 37/22, 1/26 …) | Tax Administration of RS (poreskaupravars.org; its `/dokumenti/zakoni/` page answers 403, the WordPress media search `/wp-json/wp/v2/media?search=zakon` lists gazette copies of the laws and amending acts); National Assembly adopted texts | Not ingested: filed as its own issue (hand consolidation, many amending acts) |
+| Brčko | Zakon o Poreznoj upravi (11/20) | Assembly register | **Ingested** |
+| Brčko | Zakon o porezu na dobit (17/22 prečišćeni tekst, 38/22) | Assembly register | **Ingested**, 38/22 applied |
+| Brčko | Zakon o porezu na dohodak (60/10 … 5/25) | Assembly register: unofficial consolidated version to 24/20, amending acts 21/22, 45/22, 5/25 | **Ingested**, three acts applied |
+
+The **Indirect Taxation Authority of BiH** (UIO, https://www.uino.gov.ba/portal/bs/propisi/porezi/ and the other pages under
+`/portal/bs/propisi/`) posts its laws and bylaws as PDFs under `/portal/wp-content/uploads/PROPISI/`, one folder per law
+(`1_UIO/…` for the laws on the system and procedure of indirect taxation, `2_Porezi/1_PDV`, `2_Porezi/2_Akciza`,
+`5_Prinudna_naplata`, …) and edition (`B` Bosnian, `H` Croatian, `S` Serbian). Some are Službeni glasnik BiH pages (the
+VAT amending acts 46/23, 80/23, 20/25, with all three language editions), some typeset copies (89/05), some in the old
+YU font (49/09, `~` č, `` ` `` ž, `{` š, `}` ć, `|` đ) and some scans with no text layer (49/14, 60/14). The pages under
+`/portal/bs/propisi/` do not list the laws in `1_UIO`; the WordPress media search (`/portal/wp-json/wp/v2/media?search=…`)
+finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na jedinstveni račun i raspodjeli prihoda
+(55/04 … 91/17, on the UIO page 'Uplata indirektnih poreza'), Zakon o carinskoj politici.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

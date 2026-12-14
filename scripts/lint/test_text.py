@@ -79,6 +79,8 @@ class RepeatTest(unittest.TestCase):
         self.assertEqual(self.words("o radu i\ni) način obračuna"), [])
         self.assertEqual(self.words("4. Odluke\nOdluke Ustavnog suda"), [])
         self.assertEqual(self.words("Mjesto: 5 5 dana"), [])
+        self.assertEqual(self.words("ne primi razliku u PDV-u u roku"), [])   # the end of a hyphenated word (MH-73)
+        self.assertEqual(self.words("jedan - u u roku"), ["u"])
 
     def test_generated_theorem_cuts_the_paragraph(self):
         para = "Rok je je osam dana."

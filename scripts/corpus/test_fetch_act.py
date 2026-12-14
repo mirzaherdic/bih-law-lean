@@ -69,6 +69,15 @@ class SplitTest(unittest.TestCase):
             fetch_act.split_articles(lines)
         self.assertEqual(len(fetch_act.split_articles(lines, allow_irregular=True)), 3)
 
+    def test_amendment_tail_on_one_line(self):
+        """'*** "Službeni glasnik BiH", broj 35/05' on one line also starts the amending acts' quoted articles (MH-73)."""
+        lines = ["Član 1.", "Tekst.", "Član 2.", "Stupa na snagu.", '*** "Službeni glasnik BiH", broj 35/05',
+                 "Član 5.", "Ovaj Zakon stupa na snagu."]
+        self.assertEqual([a["article"] for a in fetch_act.split_articles(lines)], ["čl. 1", "čl. 2"])
+        lines[4] = "*** napomena"
+        with self.assertRaises(SystemExit):
+            fetch_act.split_articles(lines)
+
     def test_titles_of_a_procedure_law(self):
         """Part and chapter titles, numbered and lettered section titles as in the ZUP texts."""
         lines = ["ZAKON O UPRAVNOM POSTUPKU", "PRVI DIO", "OPĆE ODREDBE", "I - OSNOVNA NAČELA",

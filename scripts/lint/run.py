@@ -90,11 +90,12 @@ STYLE_KIND = {"(num)": "number", "num)": "number", "num.": "number", "(let)": "l
 def item_style(line: str) -> tuple[str, str, str] | None:
     """(style, label transliterated, label as printed) of a list item line, or None."""
     orig = line.strip()
-    s = latin(orig)
+    q = len(orig) - len(orig.lstrip("„“\""))   # an item an unofficial consolidation quotes as amended: „e) …“ (MH-73)
+    s = latin(orig)[q:]
     for style, rx in ITEM_STYLES:
         m = re.match(rx, s + " ")
         if m:
-            return style, m.group(1), orig[m.start(1):m.end(1)]
+            return style, m.group(1), orig[q + m.start(1):q + m.end(1)]
     return None
 
 
