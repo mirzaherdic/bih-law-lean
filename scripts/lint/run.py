@@ -404,6 +404,10 @@ class Linter:
                         self.stats["repetitions left out"] += 1
                         self.unresolved.append(f"{act.rel} {art}: repetition left out: table cells {cell[2]!r}")
                         continue
+                    if cell in textchecks.TWO_WORDS:
+                        self.stats["repetitions left out"] += 1
+                        self.unresolved.append(f"{act.rel} {art}: repetition left out: two words {cell[2]!r}")
+                        continue
                     out.append(self.repeat_entry(act, art, para, n, r))
                 if art.startswith("čl. "):
                     for off, when in textchecks.sunsets(para):

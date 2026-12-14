@@ -302,8 +302,9 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
 - Repeated words: the same word twice on one line, one space apart. Roman numerals ("I I"), point labels, "da da"
   (often "da da" = "that (he) gives"), the end of a hyphenated word ("PDV-u u roku", MH-73), repetitions across a
   line break and two cells of one table row that print
-  the same word (`TABLE_CELLS` in `text.py`, with the row: "TETANUS TETANUS", Bosnian and Latin names; MH-283) are
-  left out. An entry is `probable`
+  the same word (`TABLE_CELLS` in `text.py`, with the row: "TETANUS TETANUS", Bosnian and Latin names; MH-283) and
+  two different words spelled alike (`TWO_WORDS`, with the sentence: "u svojoj poreznoj prijavi prijavi poreznu obavezu",
+  noun and verb; MH-288) are left out. An entry is `probable`
   unless the repetition was read on the gazette page (`GAZETTE_CHECKED` in `text.py`, with where it was read).
 - `future_break` (a provision the text says stops applying on a stated date, still cited by another): candidates are
   listed by `run.py --show future` for a reader and never recorded, since whether the citing provision relies on

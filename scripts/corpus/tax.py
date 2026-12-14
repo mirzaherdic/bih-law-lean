@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the tax laws (roadmap phase 4, tax sweep, MH-73) of the state and Brčko District.
+"""Ingests the tax laws (roadmap phase 4, tax sweep) of the state and Brčko District (MH-73) and of FBiH (MH-288).
 
   python3 scripts/corpus/tax.py [--offline] [--only KEY]
 
@@ -14,14 +14,24 @@
   brcko-income    Zakon o porezu na dohodak: the Assembly's unofficial consolidated version (60/10, 14/17, 24/20)
                   with 21/22, 45/22 and 5/25 applied by amend.py.
 
-The FBiH and RS tax laws and the state Zakon o sistemu indirektnog oporezivanja in BiH have no consolidated text on an
+  fbih-income     Zakon o porezu na dohodak: the Tax Administration of FBiH's unofficial consolidated text (10/08, 9/10,
+                  44/11, 7/13, 65/13), PDF from pufbih.ba, with two slips corrected to 65/13 by amend.py.
+  fbih-profit     Zakon o porezu na dobit: the same (15/16, 15/20), one slip corrected to 15/20.
+  fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: the same (33/02 … 44/22).
+
+The FBiH texts are listed by the Tax Administration's site (a JavaScript app) through its API,
+https://pufbih.ba/api/regulations/public/all: one entry per law, with the consolidated text ("main"), the original
+("prociscena", despite the name) and the amending acts ("dopune"), each with a PDF link (MH-288).
+
+The RS tax laws and the state Zakon o sistemu indirektnog oporezivanja in BiH have no consolidated text on an
 official site and are filed as issues of their own (MH-73).
 
 fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json notes:
   - "replace" and "join" (fetch_act.prepare): a line the PDF draws out of order, a title printed on one line with
     the article's text, a sentence broken across lines, characters of an old font;
   - an article title in parentheses printed on one line with the article's first sentence ("(Stupanje na snagu)
-    Ovaj zakon …") goes on its own line.
+    Ovaj zakon …") goes on its own line;
+  - "translate": characters a PDF font maps to wrong code points (the Symbol bullet U+F0B7 read as "•").
 Edits of amending acts are in scripts/corpus/amendments/<jurisdiction>-<slug>.json.
 
 --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
@@ -46,6 +56,9 @@ HEADING = re.compile(r"^„?“?Član \d+[a-z]?\.?$")
 PARLAMENT = "https://www.parlament.ba/law/"
 UIO = "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/"
 BRCKO = "https://skupstinabd.ba/3-zakon/ba/"
+PUFBIH = "https://www.pufbih.ba/v1/public/upload/zakoni/"
+PUFBIH_CDN = "https://ik.imagekit.io/9qcwbg8wl/"   # the media store the Tax Administration's site links its PDFs from
+PUFBIH_API = "https://pufbih.ba/api/regulations/public/all"
 
 
 def brcko_url(folder: str, name: str) -> str:
@@ -323,6 +336,204 @@ ACTS = {
 }
 
 
+# FBiH Zakon o porezu na dohodak čl. 37: paragraph (6) printed on the line of (5).
+FBIH_INCOME_37_5 = "(5) Porez na dohodak od ulaganja kapitala plaća se prema mjestu gdje je takav prihod ostvaren."
+FBIH_INCOME_37_6 = ("(6) Porez na dohodak od nagradnih igara i igara na sreću plaća se prema prebivalištu fizičkog lica kojem je "
+                    "isplaćen dobitak ostvaren učešćem u nagradnoj igri i/ili igri na sreću, a kada se radi o fizičkom licu "
+                    "koje nema prebivalište na teritoriji Federacije obračunati i obustavljeni porez na ostvareni dobitak "
+                    "plaća se prema sjedištu isplatioca.")
+
+FBIH_CHECKED = ("The act lists of Službene novine FBiH 2002–2026 (gazette_toc.py, --match 'POREZU NA DOHODAK' --match 'POREZU "
+                "NA DOBIT' --match 'POREZNOJ UPRAVI') show the law and the amending acts named here and no other (checked "
+                "2026-12-14; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay "
+                "unchecked).")
+
+FBIH_ACTS = {
+    "fbih-income": {
+        "url": PUFBIH + "d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+        "page": PUFBIH_API,
+        "amendment_urls": [PUFBIH + "788f3-10_08-bs.pdf", PUFBIH + "6f63b-zakon_9_10-bos.pdf",
+                           PUFBIH + "6a87d-zakon_-44_11.pdf", PUFBIH + "528e6-zakon_7_13-hr_.pdf",
+                           PUFBIH + "c0145-zakon_bs-65_13.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-porezu-na-dohodak",
+        "title": "Zakon o porezu na dohodak",
+        "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+        "consolidated": True,
+        "layout": {"lettered_titles": True},
+        "translate": None,
+        "join": [
+            "(4) Poreznu osnovicu kod otuđenja nekret",
+            "(2) Osnovicu za obračun poreza na dobitk",
+            "(5) Izuzetno, zaposlenicima - rezidentni",
+            "(8) Strane organizacije koje ne uživaju ",
+            "(1) Akontacija poreza na dohodak od samo",
+            "(4) Akontacija poreza na dohodak plaća s",
+            "(3) Porez na dohodak od ustupanja imovin",
+            "(7) Ukoliko je porezni obveznik u toku j",
+            "(5) Godišnju poreznu prijavu nisu dužni ",
+            "(3) Porez na dohodak od samostalne djela",
+            "(5) Porez na dohodak od ulaganja kapital",
+            "(3) Fizička i pravna lica i organizacije",
+            "Po pitanju naplate, zatezne kamate, povr",
+            "Izuzetno od odredbe člana 36. stav (1) o",
+            "Ovaj Zakon stupa na snagu osmog dana od ",
+        ],
+        "replace": [
+            (FBIH_INCOME_37_5 + " " + FBIH_INCOME_37_6, FBIH_INCOME_37_5 + "\n" + FBIH_INCOME_37_6),
+            ("Predsjedavajući Doma naroda Parlamenta Federacije BiH Stjepan Krešić Predsjedavajući Predstavničkog doma "
+             "Parlamenta Federacije BiH Safet Softić", ""),
+        ],
+        "edits": "fbih-zakon-o-porezu-na-dohodak.json",
+        "notes": [
+            "Text: Tax Administration of FBiH (Porezna uprava Federacije BiH, pufbih.ba), 'Zakon o porezu na dohodak - "
+            "Prečišćena neslužbena verzija teksta' ('Službene novine Federacije BiH', broj: 10/08, 9/10, 44/11, 7/13 i "
+            "65/13), PDF with a text layer, listed by the site's API (" + PUFBIH_API + ", entry 'Z3 - Porez na "
+            "dohodak') with the original law and the four amending acts. Not gazette pages; the consolidation is "
+            "unofficial. Its title lines and the signatures after čl. 53 are left out.",
+            "Compared with the amending acts the Tax Administration posts: 65/13 (Bosnian) and 9/10 (Bosnian) word by "
+            "word for the provisions they insert or replace; 7/13 is posted in its Croatian edition only, so its "
+            "changes were checked for content, not wording; 44/11 is a scan with no text layer and was not compared. "
+            "Two slips corrected to 65/13 (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dohodak.json): "
+            "čl. 4 tač. 5 reads 'učešća' (the consolidation prints 'učešće'), and the section title over čl. 34 is "
+            "'8. Obračun poreza na dohodak ostvaren učešćem u nagradnim igrama i igrama na sreću' (the consolidation "
+            "prints '8. Obračun poreza na dohodak od nagradnih igara i igara na sreću').",
+            "Not printed in the consolidation: čl. 51b, which 9/10 čl. 8 inserted ('Izuzetno od odredbe člana 35. stav "
+            "(7) ovog zakona, povrat preplaćenog iznosa poreza na dohodak za 2009. godinu izvršit će se do 31. "
+            "decembra 2010. godine.'). Whether 44/11 (not readable) or 7/13 repealed it could not be checked (7/13 does "
+            "not name it), so it is left out as the consolidation prints the law, and čl. 51c follows čl. 51a.",
+            "The lettered sub-titles of chapter II ('A. Dohodak od nesamostalne djelatnosti' … 'E. Dohodak od "
+            "nagradnih igara i igara na sreću') are division titles (split_articles with lettered_titles, MH-288). Čl. 49 "
+            "prints a formula over four lines ('100' / 'neto plaća uposlenika x 95' / 'Bruto= ---…--- = 1.52555' / "
+            "'100 – zbirna stopa doprinosa iz plaće'), kept as lines of its paragraph. Čl. 37 st. 6 is printed on "
+            "the line of st. 5; put on its own line.",
+            "Kept as published: čl. 51a '31. decembra.2008. godine', 'rigistrovane'; čl. 23 st. 1 'proizvodu/ ima' "
+            "(as in 65/13).",
+            FBIH_CHECKED,
+        ],
+    },
+    "fbih-profit": {
+        "url": PUFBIH_CDN + "15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+        "page": PUFBIH_API,
+        "amendment_urls": [PUFBIH_CDN + "15-16-zakon-o-porezu-na-dobit_1_TIDKtIiPQ.pdf",
+                           PUFBIH_CDN + "15-20-izmjena-zakona-o-porezu-na-dobit_WppmLJCQR.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-porezu-na-dobit",
+        "title": "Zakon o porezu na dobit",
+        "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+        "consolidated": True,
+        "layout": {},
+        "translate": None,
+        "join": [
+            'f) pojam "nadzorni organ" obuhvaća Agenc',
+            "(1) Rashodi na osnovu reprezentacije, a koja",
+            "(4) Osiguravajućim društvima i društvima",
+            "e) hardver i softver i oprema za zaštitu",
+            "(1) Izuzetno od člana 19. stav (1), pore",
+            "(1) Ako je likvidacioni višak imovine ve",
+            "(3) Umanjenje poreza na dobit predviđeno st.",
+            "(2) Poreznom obvezniku koji izvrši inves",
+            "(1) Porezni obveznik ima pravo na porezn",
+            "(3) Zahtjev za odobrenje za porezno kons",
+            "(4) Ukoliko su ispunjeni uvjeti iz st. o",
+            "c) dva ili više pravnih lica ukoliko jed",
+            "(2) Ako je porez koji je utvrđen i iskaz",
+            "(2) Porezni obveznici iz člana 3. st. (2",
+        ],
+        "replace": [(line, "") for line in ["Predsjedavajuća Doma naroda Parlamenta Federacije BiH", "Lidija Bradara, s. r.",
+                                            "Predsjedavajući Predstavničkog doma Parlamenta Federacije BiH",
+                                            "Edin Mušić, s. r."]],
+        "edits": "fbih-zakon-o-porezu-na-dobit.json",
+        "notes": [
+            "Text: Tax Administration of FBiH (pufbih.ba), 'Zakon o porezu na dobit ('Službene novine Federacije BiH', "
+            "broj: 15/16 i 15/20) - prečišćena neslužbena verzija -', PDF with a text layer on the media store the "
+            "site links (ik.imagekit.io), listed by the site's API (" + PUFBIH_API + ", entry 'Z2 - Porez na dobit') "
+            "with the law 15/16 and the amending act 15/20. Not gazette pages; the consolidation is unofficial. Its "
+            "title lines and the signatures after čl. 62 are left out. The same API entry lists the earlier Zakon o "
+            "porezu na dobit (97/07, 14/08, 39/09) as 'NIJE U PRIMJENI'; čl. 61 of 15/16 repeals it.",
+            "Compared with 15/20 (Tax Administration copy of the Bosnian text) word by word, and with the original "
+            "15/16 where the consolidation looked odd: čl. 49 is as 15/16 and 15/20 make it. One slip corrected to "
+            "15/20 čl. 3 (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dobit.json): čl. 19 st. 7 reads "
+            "'imovine iz stava (1) ovog člana, koji', with the comma the amending act prints.",
+            "Kept as published (also in the 15/16 copy): čl. 37 st. 1 'bruto' at a line end and '- plaće' on the next "
+            "line, joined as 'bruto - plaće'; čl. 19 st. 2 tač. e prints its rate '- 33,3%,' on the next line, "
+            "joined; 'knjigo-vodstveno', 'računo-vodstvenim', 'propisi-ma' in čl. 16 st. 1 as 15/20 prints them.",
+            FBIH_CHECKED,
+        ],
+    },
+    "fbih-admin": {
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf",
+        "page": PUFBIH_API,
+        "amendment_urls": [PUFBIH + "6a36f-zakon_o_poreznoj_upravi_fbih__bs.pdf", PUFBIH + "73457-28_4-bs.pdf",
+                           PUFBIH + "26bfe-57_-09-bs.pdf", PUFBIH + "1d633-40_10-bs.pdf", PUFBIH + "5b779-27_12-bs.pdf",
+                           PUFBIH + "0656f-7_13-bs.pdf", PUFBIH + "21231-izmjena-71-14.pdf",
+                           PUFBIH + "6203c-izmjena-zakona-o-poreznoj-upravi-91-15.pdf",
+                           PUFBIH + "020ba-zakon-o-izmjenama-i-dopunama-44-22-bs.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine",
+        "title": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "consolidated": True,
+        "layout": {"line_paragraphs": True},
+        "translate": ("", "•"),
+        "join": [
+            "Direktor, uz saglasnost ministra a prema",
+            "- u postupku otkrivanja, istraživanja, s",
+            "Pravno lice ili organizacija iz Federaci",
+            "Ukoliko porezni obveznik koji je trenutno registriran prema gore navedenim stavovima promi",
+            "Organ uprave ili drugi nadležni organ koji vo",
+            "Porezna prijava će se smatrati primljenom od Porezne uprave na da",
+            "Lice koje kupi ili primi na poklon imovi",
+            "Iznosi koji su naplaćeni, prema ovom pog",
+            "Rješenje o naplati porezne obaveze iz novčanih sredstava je ",
+            "Prihod od prodaje imovine poreznog obvez",
+            "Obavijest se upisuje u sudske registre. ",
+            "Na iznos porezne obaveze ili kazne koja ",
+            "Povrat preplate koji porezni obveznik za",
+            "Kada je porezna obaveza dospjela za napl",
+            "Lice koje ne podnese obavijesnu prijavu ",
+            "Zakon o Poreznoj upravi Federacije BiH (",
+        ],
+        "replace": [
+            ("Član 77. Briše se", "Član 77.\n(brisano)"),
+            ("Članovi 90.-93. brisani", "Član 90.\n(brisano)\nČlan 91.\n(brisano)\nČlan 92.\n(brisano)\nČlan 93.\n(brisano)"),
+            ("Predsjedavajući Doma naroda Parlamenta Federacije BiH", ""),
+        ],
+        "edits": "fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json",
+        "notes": [
+            "Text: Tax Administration of FBiH (pufbih.ba), 'Zakon o Poreznoj upravi Federacije Bosne i Hercegovine "
+            "('Službene novine FBiH', broj: 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 i 44/22) - "
+            "neslužbena prečišćena verzija -', PDF with a text layer, listed by the site's API (" + PUFBIH_API + ", "
+            "entry 'Z1 - Zakon o Poreznoj upravi Federacije BiH') with the law 33/02 and the eight amending acts. Not "
+            "gazette pages; the consolidation is unofficial. Its title lines and the signature line after čl. 99 are "
+            "left out.",
+            "Paragraphs are not numbered (cited by position, 'stava 2. ovog člana'): each line that is not a list item "
+            "is a paragraph. Čl. 3 numbers its definitions '(1)' … '(14)' and prints the defining text as bullet "
+            "items; the bullets are the Symbol font's U+F0B7, read as '•'.",
+            "Compared with the amending acts the Tax Administration posts (Bosnian texts) word by word for the text "
+            "they insert or replace and that still stands: 7/13 (čl. 39, 63), 91/15 and 44/22 (čl. 2 st. 1, čl. 12a, "
+            "čl. 90 to 93) match; 57/09's text was replaced by 71/14. The consolidation rewords some text of 27/12 and "
+            "71/14, corrected to the amending acts (edits in "
+            "scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json): čl. 2 st. 2 "
+            "(the gazette citations, 'Sl. novine' for 'Službene novine', and 'obveznicama Federacije BiH po osnovu' for "
+            "'obveznicama Federacije Bosne i Hercegovine na osnovu'), čl. 50 ('zemljišnoknjižnog', 'prestaje' for "
+            "'zemljišno-knjižnog', 'a prestaje'), čl. 54 st. 15 (several words), and the second paragraph 27/12 added "
+            "to čl. 81, 84, 88, 94a and 94b ('odgovorna osoba u pravnom licu kaznit će se' for 'odgovorno lice u "
+            "pravnom licu bit će kažnjeno'). Text inserted so keeps the amending act's straight quotation marks. In "
+            "čl. 50 27/12 prints 'Zakonska hipoteka nastaje …' and 'Poreznom obvezniku čija je …' in one paragraph "
+            "(as the copy's text layer reads); the consolidation's two paragraphs are kept. The copy of 40/10 is the "
+            "Serbian edition ('Poreska uprava') and 28/04's provisions were replaced later, so these were checked for "
+            "content only; the text that 40/10 and 33/02 wrote is the consolidation's.",
+            "Deleted articles are printed 'Član 77. Briše se' (40/10 čl. 40) and on one line 'Članovi 90.-93. brisani' "
+            "(44/22 čl. 3: 'Čl. 90. do 93. brišu se.'); each is an entry of its own with the text '(brisano)', as the "
+            "other FBiH texts in corpus/ print a deleted article.",
+            FBIH_CHECKED,
+        ],
+    },
+}
+ACTS.update(FBIH_ACTS)
+
+
 def split_titles(lines: list[str]) -> tuple[list[str], list[str]]:
     """'Član 25.' followed by '(Stupanje na snagu) Ovaj zakon …': the title goes on its own line."""
     out: list[str] = []
@@ -351,7 +562,8 @@ def build(key: str, offline: bool) -> None:
         for old in (folder / "raw").glob("*"):
             old.unlink()
         (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
-    lines, notes = prepare(lines_of(raw, name, content_type), replace=act["replace"], join=act["join"])
+    lines, notes = prepare(lines_of(raw, name, content_type), translate=act.get("translate"), replace=act["replace"],
+                           join=act["join"])
     notes = act["notes"] + notes
     lines, split = split_titles(lines)
     if split:

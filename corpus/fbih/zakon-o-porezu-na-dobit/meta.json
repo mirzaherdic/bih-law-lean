@@ -1,0 +1,40 @@
+{
+  "title": "Zakon o porezu na dobit",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+  "source_urls": [
+    "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+    "https://pufbih.ba/api/regulations/public/all",
+    "https://ik.imagekit.io/9qcwbg8wl/15-16-zakon-o-porezu-na-dobit_1_TIDKtIiPQ.pdf",
+    "https://ik.imagekit.io/9qcwbg8wl/15-20-izmjena-zakona-o-porezu-na-dobit_WppmLJCQR.pdf"
+  ],
+  "fetched_at": "2026-12-14T22:56:17Z",
+  "consolidated": true,
+  "articles": 62,
+  "notes": [
+    "Text: Tax Administration of FBiH (pufbih.ba), 'Zakon o porezu na dobit ('Službene novine Federacije BiH', broj: 15/16 i 15/20) - prečišćena neslužbena verzija -', PDF with a text layer on the media store the site links (ik.imagekit.io), listed by the site's API (https://pufbih.ba/api/regulations/public/all, entry 'Z2 - Porez na dobit') with the law 15/16 and the amending act 15/20. Not gazette pages; the consolidation is unofficial. Its title lines and the signatures after čl. 62 are left out. The same API entry lists the earlier Zakon o porezu na dobit (97/07, 14/08, 39/09) as 'NIJE U PRIMJENI'; čl. 61 of 15/16 repeals it.",
+    "Compared with 15/20 (Tax Administration copy of the Bosnian text) word by word, and with the original 15/16 where the consolidation looked odd: čl. 49 is as 15/16 and 15/20 make it. One slip corrected to 15/20 čl. 3 (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dobit.json): čl. 19 st. 7 reads 'imovine iz stava (1) ovog člana, koji', with the comma the amending act prints.",
+    "Kept as published (also in the 15/16 copy): čl. 37 st. 1 'bruto' at a line end and '- plaće' on the next line, joined as 'bruto - plaće'; čl. 19 st. 2 tač. e prints its rate '- 33,3%,' on the next line, joined; 'knjigo-vodstveno', 'računo-vodstvenim', 'propisi-ma' in čl. 16 st. 1 as 15/20 prints them.",
+    "The act lists of Službene novine FBiH 2002–2026 (gazette_toc.py, --match 'POREZU NA DOHODAK' --match 'POREZU NA DOBIT' --match 'POREZNOJ UPRAVI') show the law and the amending acts named here and no other (checked 2026-12-14; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay unchecked).",
+    "Line break inside a sentence removed: 'ike Srpske, Agenciju za nadzor' / 'osiguravajućih društava Federa'.",
+    "Line break inside a sentence removed: 'vljanjem poslovne djelatnosti,' / 'priznaju se kao porezno prizna'.",
+    "Line break inside a sentence removed: 'o porezno dopustiv priznaje se' / 'rashod na ime formiranja tehni'.",
+    "Line break inside a sentence removed: 'er i oprema za zaštitu okoliša' / '- 33,3%,'.",
+    "Line break inside a sentence removed: 'vine koja služi za sprečavanje' / 'zagađivanja zraka, vode, zemlj'.",
+    "Line break inside a sentence removed: 'tala u sudski registar pravnog' / 'lica, a koji pripada vlasniku '.",
+    "Line break inside a sentence removed: 'poreza na dobit predviđeno st.' / '(1) i (2) ovog člana ne može p'.",
+    "Line break inside a sentence removed: ' poreznog perioda, umanjuje se' / 'obaveza obračunatog porez na d'.",
+    "Line break inside a sentence removed: 'visini dvostrukog iznosa bruto' / '- plaće isplaćene novoprimljen'.",
+    "Line break inside a sentence removed: ' ispunjeni uvjeti iz st. (1) i' / '(2) ovog člana od početka do k'.",
+    "Line break inside a sentence removed: 'unjeni uvjeti iz st. od (1) do' / '(3) ovog člana, nadležna organ'.",
+    "Line break inside a sentence removed: 'jeduje direktno ili indirektno' / '25 ili više procenata vrijedno'.",
+    "Line break inside a sentence removed: 'cija poreza na dobit, obveznik' / 'je tu razliku dužan uplatiti n'.",
+    "Line break inside a sentence removed: 'e dobiti, a u skladu sa stavom' / '(1) ovog člana.'.",
+    "Extracted line 'Predsjedavajuća Doma naroda Parlamenta Federacije BiH' removed (1×).",
+    "Extracted line 'Lidija Bradara, s. r.' removed (1×).",
+    "Extracted line 'Predsjedavajući Predstavničkog doma Parlamenta Federacije BiH' removed (1×).",
+    "Extracted line 'Edin Mušić, s. r.' removed (1×).",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dobit.json): 15/20 čl. 3: replace čl. 19."
+  ]
+}

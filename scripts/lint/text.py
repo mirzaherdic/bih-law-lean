@@ -13,7 +13,8 @@
   "do juna 2004" and "do kraja 2019. godine" are read as the last day of that month or year (the latest reading).
 - repeated_word: the same word twice in a row on one line ("u u", "je je", "dana dana"), separated by one space.
   Left out: roman numerals ("I I"), point labels, "da da" (often "da da" = "that (he) gives") and anything across a
-  line break, and the table cells listed in TABLE_CELLS (two columns that print the same word). `probable` unless
+  line break, the table cells listed in TABLE_CELLS (two columns that print the same word) and the pairs of
+  different words spelled alike listed in TWO_WORDS ("prijavi prijavi": a noun and a verb). `probable` unless
   the gazette page was checked (GAZETTE_CHECKED).
 - future_break: provisions the text says stop applying on a stated date, and other articles of the act that cite
   them. Listed for review only (`run.py --show future`); nothing is recorded, since whether a citing provision
@@ -71,6 +72,15 @@ TABLE_CELLS = {
     ("fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti", "čl. 8", "MENINGITIS MENINGITIS"):
         "the Bosnian name 'VIRUSNI MENINGITIS' ends and the Latin name 'MENINGITIS VIROSA' begins with the same word "
         "('73. A 87 VIRUSNI MENINGITIS MENINGITIS VIROSA'; MH-283)",
+}
+
+
+# Repetitions that are two different words spelled alike, read in their sentence (act, article, the repeated words):
+# not a typo, left out of repeated_word (MH-288).
+TWO_WORDS = {
+    ("fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine", "čl. 85", "prijavi prijavi"):
+        "'Lice koje u svojoj poreznoj prijavi prijavi poreznu obavezu …': the noun 'prijava' (locative, 'in its tax "
+        "return') followed by the verb 'prijaviti' ('reports'); MH-288",
 }
 
 
