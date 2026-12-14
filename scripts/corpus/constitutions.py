@@ -150,6 +150,14 @@ ACTS = [
             "by Amendment XCI), čl. IV.B.10 (fn. 42: deleted by Amendment LXV), čl. V.12 (fn. 72: subchapter V.5 "
             "with čl. 12 deleted by Amendment LXXXV), čl. IX.10 (fn. 91: repealed by Amendment CII). Their headings "
             "are kept so the numbering stays complete.",
+            "Footnotes on the provisions naming the judicial councils, read in the source PDF for MH-245 (the "
+            "extraction drops them): čl. IV.C.4 fn. 45 'Amandmanom LVIII ovaj članak je dopunjen stavovima 3) i "
+            "4). Amandmanom CIII stav (4) je promijenjen.'; čl. IV.C.6 fn. 46 'Prvobitne odredbe ovog člana "
+            "izmijenjene su Amandmanom XLVII i Amandmanom LIX.'; čl. V.11 fn. 71 'Prvobitne odredbe ovog člana "
+            "izmijenjene su Amandmanom LXII i dopunjene Amandmanom LXXXIV.'; čl. VI.7 fn. 76 'Prvobitne odredbe "
+            "ovog člana zamijenjene su Amandmanom LXIII. Amandmanom CV mijenjan je stav (2) ovog člana.' By the "
+            "first footnote's list, XLVII is in 16/02, LVIII–LXIII in 22/02, LXXXIV in 52/02, CIII in 20/04 and "
+            "CV in 33/04.",
             "Quirks kept as published: chapter titles written in spaced capitals ('I. U S P O S T A V LJ A NJ E "
             "…'); 'Fedracija' (čl. I.2); an empty paragraph '(1)' and no '(3)' in čl. VI.A; numbered items '1)' in "
             "čl. VI.C and IX.11f stay inside one paragraph. The annex ('Aneks', instruments with constitutional "
