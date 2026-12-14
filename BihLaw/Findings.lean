@@ -10,6 +10,8 @@ import BihLaw.Findings.Bih0011
 import BihLaw.Findings.Bih0012
 import BihLaw.Findings.Bih0022
 import BihLaw.Findings.Bih0029
+import BihLaw.Findings.Bih0035
+import BihLaw.Findings.Bih0036
 
 /-!
 # BihLaw.Findings
