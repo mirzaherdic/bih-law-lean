@@ -17,17 +17,19 @@ ROOT = Path(__file__).resolve().parent.parent
 MAX = 5
 
 
-def corpus_dirs() -> dict[str, str]:
+def corpus_dirs() -> dict[tuple[str, str], str]:
+    # keyed by legal order and title: the state and FBiH laws share titles ("Zakon o upravnom postupku")
     out = {}
     for meta in sorted((ROOT / "corpus").glob("*/*/meta.json")):
-        out[json.loads(meta.read_text(encoding="utf8"))["title"]] = str(meta.parent.relative_to(ROOT))
+        m = json.loads(meta.read_text(encoding="utf8"))
+        out[(m.get("jurisdiction", meta.parent.parent.name), m["title"])] = str(meta.parent.relative_to(ROOT))
     return out
 
 
-def folder(act: str, dirs: dict[str, str]) -> str:
+def folder(jurisdiction: str, act: str, dirs: dict[tuple[str, str], str]) -> str:
     # norms may add a note in parentheses after the title: "… (international treaty)"
     plain = re.sub(r"\s*\([^()]*\)\s*$", "", act)
-    found = dirs.get(act) or dirs.get(plain)
+    found = dirs.get((jurisdiction, act)) or dirs.get((jurisdiction, plain))
     return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
 
 
@@ -44,13 +46,13 @@ def body(ids: list[str]) -> str:
     for i in ids:
         f = findings[i]
         out += [f"### {i}", "", f"Claim: {f['title']}", f"Kind: {f['kind'].replace('_', ' ')}", "", "Articles:"]
-        acts: dict[tuple[str, str], list[str]] = {}
+        acts: dict[tuple[str, str, str], list[str]] = {}
         for n in f["norms"]:
-            articles = acts.setdefault((n["act"], n["gazette"]), [])
+            articles = acts.setdefault((n["jurisdiction"], n["act"], n["gazette"]), [])
             if n["article"] not in articles:
                 articles.append(n["article"])
-        for (act, gazette), articles in acts.items():
-            out.append(f"- {act} ({gazette}): {'; '.join(articles)}. Text: {folder(act, dirs)}")
+        for (jurisdiction, act, gazette), articles in acts.items():
+            out.append(f"- {act} ({gazette}): {'; '.join(articles)}. Text: {folder(jurisdiction, act, dirs)}")
         out.append("")
     out += ["### Steps", "",
             "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
