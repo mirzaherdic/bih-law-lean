@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Mechanical-error linter over corpus/*/*/articles.jsonl (MH-258, MH-259).
 
-  python3 scripts/lint/run.py [--issue MH-123] [--dry-run] [--show unresolved|hits|future|deadlines] [ACT_PATH ...]
+  python3 scripts/lint/run.py [--issue MH-123] [--dry-run] [--show unresolved|hits|future|deadlines|points|rules|sections]
+                              [ACT_PATH ...]
 
 Reports cross-references that cannot be right, read from the text alone:
 
@@ -16,8 +17,10 @@ and lists future_break candidates for review (--show future; not recorded).
 
 A reference is only resolved when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name the
 act's own kind: zakona, statuta, pravilnika, uredbe, …) or the exact title of another corpus act. Everything else is
-counted as unresolved and not reported. Points (tačka) and indents (alineja) are checked against the list items of
-the cited paragraph when those are of one style and regularly labelled (MH-262, see items_of and check_items).
+counted as unresolved and not reported, unless an anchor rule reads it as this act (MH-263, Linter.unanchored: penal
+provisions, the FBiH Constitution's own ids, the act's own title, "Ustava" in a constitution). Points (tačka) and
+indents (alineja) are checked against the list items of the cited paragraph when those are of one style and regularly
+labelled (MH-262, see items_of and check_items).
 
 Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
 regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
@@ -35,7 +38,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from refs import Parser, act_nouns, latin  # noqa: E402
+from refs import Parser, act_nouns, latin, read  # noqa: E402
 import text as textchecks  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -145,6 +148,31 @@ class Act:
                 continue
             self.articles[e["article"]] = article_facts(e)
         self.touched = touched_articles(self.rel)
+        self.sections = {e["article"]: e["section"] for e in self.entries if e.get("section")}
+
+    def resolve(self, label: str) -> tuple[str, str | None]:
+        """The article a printed label names, and how it was read when not as an id (MH-263).
+
+        The FBiH Constitution sometimes cites the numbered subsection between chapter (and section letter) and
+        article: "IV.5.17.a" is čl. IV.A.17a in subsection "5. Definicija vitalnog interesa", "V.4.11" is čl. V.11 in
+        "4. Kantonalno sudstvo" (meta.json notes; Amendment CXXVI cites "IV.6.18.a" and "V.2.7b" so too). Such a
+        label is resolved when exactly one article of that chapter (and letter) with that number is in a subsection
+        of that number."""
+        ident = "čl. " + label
+        if ident in self.articles:
+            return ident, None
+        m = re.fullmatch(r"([IVXL]+)(?:\.([A-Z]))?\.(\d+)\.(\d+[a-z]?)", label)
+        if not m or not self.sections:
+            return ident, None
+        chap, letter, sec, num = m.groups()
+        rx = re.compile(r"čl\. %s\.%s%s" % (chap, re.escape(letter) + r"\." if letter else r"(?:[A-Z]\.)?", num))
+        found = [a for a in self.articles if rx.fullmatch(a) and self.sections.get(a, "").startswith(sec + ".")]
+        if len(found) != 1:
+            return ident, (f"'{label}' is no article id; read as chapter {chap}{', section ' + letter if letter else ''}, "
+                           f"subsection {sec}, article {num}, it matches {len(found)} articles")
+        return found[0], (f"'{label}' is no article id; it is read as chapter {chap}{', section ' + letter if letter else ''}, "
+                          f"subsection {sec}, article {num}: {found[0]} is article {num} of subsection "
+                          f"'{self.sections[found[0]]}', the only such article")
 
     @property
     def amended_by_us(self) -> bool:
@@ -224,17 +252,24 @@ class Linter:
         self.future: list[str] = []
         self.deadline_log: list[str] = []
         self.points_log: list[str] = []
+        self.section_log: list[str] = []
+        self.rule_log: list[str] = []
 
     def external(self, act: Act, lat: str, end: int) -> tuple[Act, int] | None:
         """The corpus act whose title follows a chain, in the same legal order, matched exactly up to the end of
-        a title (a gazette parenthesis, punctuation or end of sentence)."""
+        a title (a gazette parenthesis, punctuation or end of sentence). This may be the citing act itself (MH-263),
+        also with "BiH" for "Bosne i Hercegovine" in its title ("Izbornog zakona BiH")."""
         rest = lat[end:]
         m = re.match(r"\s*,?\s*", rest)
         rest_l = rest[m.end():].lower()
+        own = norm_title(act.meta["title"])
+        titles = list(self.by_title.items())
+        if "bosne i hercegovine" in own:
+            titles.append(((act.meta["jurisdiction"], own.replace("bosne i hercegovine", "bih")), [act]))
         for gen, nom in GEN:
             if not rest_l.startswith(gen):
                 continue
-            for (jur, title), found in self.by_title.items():
+            for (jur, title), found in titles:
                 if jur != act.meta["jurisdiction"] or not title.startswith(nom):
                     continue
                 tail = title[len(nom):]
@@ -246,7 +281,7 @@ class Linter:
                         nxt = re.match(r"\s+([a-zčćžšđ]+)", rest_l[len(gen) + len(tail):])
                         if nxt and nxt.group(1) not in ("i", "ili", "kojim", "koji", "koja", "kojom", "a", "te"):
                             continue
-                    if len(found) == 1 and found[0] is not act:
+                    if len(found) == 1:
                         return found[0], end + m.end() + len(gen) + len(tail)
         return None
 
@@ -261,7 +296,7 @@ class Linter:
             if here is None or here.deleted:
                 continue
             for para in e["paragraphs"]:
-                lat = latin(para)
+                lat = read(para)
                 for ch in parser.chains(para):
                     self.stats["chains"] += 1
                     out += self.check(act, e["article"], para, lat, ch)
@@ -368,21 +403,35 @@ class Linter:
         category = "broken_internal_ref"
         if ch.ambiguous:
             return self.skip(act, citing, para, ch, "ambiguous chain")
-        if ch.anchor is None or ch.anchor == "other":
+        anchor = ch.anchor
+        if anchor is None or anchor == "other":
             ext = self.external(act, lat, ch.end) if all("art" in g for g in ch.subs) else None
-            if not ext:
-                return self.skip(act, citing, para, ch, "no anchor" if ch.anchor is None else "other anchor")
-            target_act, quote_end = ext
-            category = "broken_external_ref"
-            self.stats["external"] += 1
-            target_parser = Parser(list(target_act.articles), set())
-            if not all(re.fullmatch(target_parser.art_num, x) for g in ch.subs for x in g["art"].items):
-                return self.skip(act, citing, para, ch, "numbering style of the other act")
+            if ext and ext[0] is act:
+                if re.match(r"\s*\(|\s*[\"„“]?\s*služben", lat[ext[1]:], re.I):
+                    # "članom 12. Zakona o radu („Službene novine …“)" in the Zakon o radu: an earlier act of the
+                    # same title, cited with its gazette
+                    return self.skip(act, citing, para, ch, "own title followed by a gazette")
+                anchor, quote_end = "title", ext[1]
+            elif ext:
+                target_act, quote_end = ext
+                category = "broken_external_ref"
+                self.stats["external"] += 1
+                target_parser = Parser(list(target_act.articles), set())
+                if not all(re.fullmatch(target_parser.art_num, x) for g in ch.subs for x in g["art"].items):
+                    return self.skip(act, citing, para, ch, "numbering style of the other act")
+            else:
+                rule = self.unanchored(act, citing, para, lat, ch) if anchor is None else None
+                if not rule:
+                    return self.skip(act, citing, para, ch, "no anchor" if anchor is None else "other anchor")
+                anchor, quote_end = rule
+            if anchor in RULES:
+                self.stats["resolved by rule: " + anchor] += 1
+                self.rule_log.append(f"{act.rel} {citing}: {anchor}: {para[ch.start:quote_end]!r}")
         quote = para[ch.start:quote_end]
-        if ch.anchor == "paren":
+        if anchor == "paren":
             quote = para[ch.start - 1:para.index(")", ch.end) + 1]
         hits = []
-        if ch.anchor == "article":
+        if anchor == "article":
             if any("art" in g for g in ch.subs):
                 return self.skip(act, citing, para, ch, "article group with 'ovog člana'")
             self.stats["resolved"] += 1
@@ -392,7 +441,8 @@ class Linter:
                 for p in bad:
                     hits.append(self.entry(act, citing, quote, "broken_internal_ref", target_act, citing, int(p)))
                 if not bad:
-                    hits += self.check_items(act, citing, para, ch, quote, "broken_internal_ref", target_act, citing, g)
+                    hits += self.check_items(act, citing, para, ch, quote, "broken_internal_ref", target_act, citing, g,
+                                             anchor)
             return hits
         if not all("art" in g for g in ch.subs):
             return self.skip(act, citing, para, ch, "paragraphs with an act anchor")
@@ -400,25 +450,65 @@ class Linter:
         for g in ch.subs:
             arts = g["art"].items
             for a in arts:
-                ident = "čl. " + a
+                ident, read_as = target_act.resolve(a)
+                if read_as:
+                    self.stats["subsection-qualified ids"] += 1
+                    self.section_log.append(f"{act.rel} {citing}: {para[ch.start:quote_end]!r}: {read_as}")
                 t = target_act.articles.get(ident)
                 if t is None:
-                    hits.append(self.entry(act, citing, quote, category, target_act, ident, None, ch.anchor))
+                    hits.append(self.entry(act, citing, quote, category, target_act, ident, None, anchor, note=read_as))
                 elif t.deleted:
-                    hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, ch.anchor))
+                    hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, anchor,
+                                           note=read_as))
+                elif not t.paragraphs and ("par" in g or "pt" in g or "al" in g):
+                    # FBiH Constitution čl. IV.B.6, IV.B.8: the heading is kept, the repeal is only in a footnote of
+                    # the source; a paragraph of such an article cannot be checked
+                    self.skip(act, citing, para, ch, "paragraph of an article without text")
                 elif len(arts) > 1:
                     if "pt" in g or "al" in g:
                         self.skip_items(act, citing, para, ch, "points of several articles")
                 else:
                     bad = [p for p in (g["par"].items if "par" in g else []) if not 1 <= int(p) <= t.count]
                     for p in bad:
-                        hits.append(self.entry(act, citing, quote, category, target_act, ident, int(p), ch.anchor))
+                        hits.append(self.entry(act, citing, quote, category, target_act, ident, int(p), anchor,
+                                               note=read_as))
                     if not bad:
-                        hits += self.check_items(act, citing, para, ch, quote, category, target_act, ident, g)
+                        hits += self.check_items(act, citing, para, ch, quote, category, target_act, ident, g, anchor,
+                                                 read_as)
         return hits
 
+    def unanchored(self, act: Act, citing: str, para: str, lat: str, ch) -> tuple[str, int] | None:
+        """An anchor rule for a chain of articles with no anchor (MH-263), as (rule, end of the quote), or None.
+
+        - penal: the citing article sets a fine (a penal provision) and the chain ends its clause (";", ")", "]",
+          end of line, or ", u vezi s …"), with no act named before it on that line: "suprotno odredbi člana 58
+          stava 3;" is read as this act, as the parenthesis rule reads "(član 49. stav 2.)";
+        - roman_self: in the FBiH Constitution (ids "IV.C.10"), an id with more than one part ("članom IV. C. 10.
+          (1)") followed by no capitalised word (an act's name) is its own article: no other act in the corpus
+          numbers so;
+        - ustava: in a constitution's own text, "Ustava" with no qualifier after the chain ("čl. 85. do 89. Ustava
+          o predsjedniku Republike", RS Constitution) is that constitution."""
+        if not all("art" in g for g in ch.subs):
+            return None
+        rest = lat[ch.end:]
+        labels = [x for g in ch.subs for x in g["art"].items]
+        if act.meta.get("rank") == "constitution" and norm_title(act.meta["title"]).startswith("ustav"):
+            u = re.match(r"[ \t]*,?[ \t]*Ustava\b(?![ \t\n]+(?:Bosne|BiH|Federacije|FBiH|Republike|RS|Brčko|SFRJ|SRBiH|"
+                         r"Socijalističke|entiteta|kantona|Srbije|Hrvatske))", rest)
+            if u:
+                return "ustava", ch.end + u.end()
+        if any(re.fullmatch(r"čl\. [IVXL]+\.[A-Z]\.\d+[a-z]?", a) for a in act.articles) and \
+                all("." in x for x in labels) and not ACT_AFTER.match(rest):
+            return "roman_self", ch.end
+        text = " ".join(next(e["paragraphs"] for e in act.entries if e["article"] == citing))
+        if PENAL.search(read(text)):
+            line = lat[lat.rfind("\n", 0, ch.start) + 1:ch.start]
+            if re.match(r"[ \t]*(?:[;)\]]|,[ \t]*u vezi s|,?[ \t]*(?:\n|$))", rest) and not ACT_NAME.search(line):
+                return "penal", ch.end
+        return None
+
     def check_items(self, act: Act, citing: str, para: str, ch, quote: str, category: str, target_act: Act,
-                    ident: str, g: dict) -> list[dict]:
+                    ident: str, g: dict, anchor: str | None = None, note: str | None = None) -> list[dict]:
         """Points (tačka) and indents (alineja) of one sub-chain whose article (and paragraph) exist (MH-262).
 
         The cited paragraph's list must be of one style and regularly labelled (items_of); a point cited by number
@@ -469,8 +559,8 @@ class Linter:
         self.points_log.append(f"{act.rel} {citing}: {para[ch.start:ch.end]!r} -> {target_act.rel} {ident} st. {n} "
                                f"{kind} {grp.items} in {it.labels}")
         by_position = "par" in g and not t.numbered  # "stav 2" read as the 2nd entry of an unnumbered article
-        return [self.entry(act, citing, quote, category, target_act, ident, n, ch.anchor, (kind, x, by_position), how)
-                for x in grp.items if x not in it.labels]
+        return [self.entry(act, citing, quote, category, target_act, ident, n, anchor, (kind, x, by_position), how,
+                           note) for x in grp.items if x not in it.labels]
 
     def skip_items(self, act, citing, para, ch, why) -> list:
         self.stats["points unresolved"] += 1
@@ -485,7 +575,8 @@ class Linter:
         return []
 
     def entry(self, act: Act, citing: str, quote: str, category: str, target_act: Act, art: str, par: int | None,
-              anchor: str | None = None, item: tuple[str, str, bool] | None = None, how: str | None = None) -> dict:
+              anchor: str | None = None, item: tuple[str, str, bool] | None = None, how: str | None = None,
+              note: str | None = None) -> dict:
         t = target_act.articles.get(art)
         tname = art + (f" st. {par}" if par is not None else "")
         if item:
@@ -514,7 +605,7 @@ class Linter:
                              f"paragraph as printed.")
         else:
             if t.count == 1 and t.numbered:
-                how = "a single paragraph, unnumbered"
+                how = "a single paragraph, " + ("numbered (1)" if t.paragraphs[0].startswith("(1)") else "unnumbered")
             elif t.numbered:
                 how = f"numbered 1 to {t.count}"
             else:
@@ -522,9 +613,12 @@ class Linter:
             evidence = f"{target_act.rel} {art} has {t.count} paragraph(s) ({how})."
             if not t.numbered:
                 certainty = "probable"
-        if anchor == "paren":
+        if anchor in RULES:
             certainty = "probable"
-            evidence += " The reference names no act (a parenthesis in a penal provision); read as this act."
+            evidence += " " + RULES[anchor]
+        if note:
+            certainty = "probable"
+            evidence += f" The cited {note}."
         touched = target_act.touched or set()
         if target_act.amended_by_us and ("*" in touched or art in touched or citing in (act.touched or set())):
             certainty = "probable"
@@ -535,6 +629,26 @@ class Linter:
         if item:
             out["target_item"] = {"kind": item[0], "label": item[1]}
         return out
+
+
+# How a reference that names no act by "ovog zakona" (or its kind) is read; entries so read are probable (MH-258, MH-263).
+RULES = {
+    "paren": "The reference names no act (a parenthesis in a penal provision); read as this act.",
+    "penal": "The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, "
+             "so it is read as this act, as a parenthesis in a penal provision is.",
+    "roman_self": "The reference names no act; an id of chapter, section letter and article is this Constitution's "
+                  "own numbering (no other act in the corpus numbers so), so it is read as this act.",
+    "title": "The act cites itself by its own title; an earlier act of the same title would be cited with its gazette.",
+    "ustava": "The reference names 'Ustava' with no qualifier in the Constitution's own text; read as this "
+              "Constitution.",
+}
+# An act named after a chain ("članu II Ustava Bosne i Hercegovine", "Dejtonskog sporazuma"): not this act.
+ACT_AFTER = re.compile(r"\s*,?\s*(?:Ustava|Zakona|Aneksa|Amandmana|Sporazuma|Konvencije|Evropske|Deklaracije|Pakta|"
+                       r"Protokola|Statuta|Povelje|Okvirnog|Opšteg|Općeg|Međunarodn\w*|[A-ZČĆŽŠĐ]\w*skog)\b")
+# A penal provision: the article sets a fine ("Novčanom kaznom … kaznit će se …").
+PENAL = re.compile(r"novčan\w* kazn|kazn(?:it|i)[ \t]*će se|kazniće se|kaznom (?:od|u iznosu)", re.I)
+# An act named on the line before a chain ("suprotno Zakonu o …, članu 5;"): the penal rule does not apply.
+ACT_NAME = re.compile(r"\b(?:Zakon|Pravilnik|Uredb|Odluk|Statut|Ustav|Konvencij|Sporazum|Protokol|Uputstv)\w*")
 
 
 def deleting_edit(act: Act, art: str) -> str | None:
@@ -569,8 +683,9 @@ def main() -> int:
     ap.add_argument("acts", nargs="*", help="corpus paths (e.g. rs/zakon-o-radu) to re-lint; default all")
     ap.add_argument("--issue", default="", help="issue id recorded as found_in for new entries")
     ap.add_argument("--dry-run", action="store_true", help="print counts, write nothing")
-    ap.add_argument("--show", choices=["unresolved", "hits", "future", "deadlines", "points"],
-                    help="print unresolved chains, hits, future_break candidates, every dated deadline or "
+    ap.add_argument("--show", choices=["unresolved", "hits", "future", "deadlines", "points", "sections", "rules"],
+                    help="print unresolved chains, hits, future_break candidates, every dated deadline, the chains "
+                         "resolved by an anchor rule (rules), subsection-qualified ids (sections) or "
                          "every checked point/indent reference")
     args = ap.parse_args()
     acts = load_acts()
@@ -612,6 +727,10 @@ def main() -> int:
         print("\n".join(linter.deadline_log))
     if args.show == "points":
         print("\n".join(linter.points_log))
+    if args.show == "rules":
+        print("\n".join(linter.rule_log))
+    if args.show == "sections":
+        print("\n".join(linter.section_log))
     if args.show == "hits":
         for e in result:
             if e["act"] in relinted:
@@ -621,7 +740,7 @@ def main() -> int:
           f"unresolved {s['unresolved']}; dates {s['dates']}, deadlines {s['deadlines']} (dated {s['deadlines dated']}); "
           f"errors {len(uniq)} ({', '.join(f'{k} {v}' for k, v in sorted(Counter(h['category'] for h in uniq).items()))})")
     for k, v in sorted(s.items()):
-        if k.startswith(("unresolved: ", "future_break", "repetitions", "points ")):
+        if k.startswith(("unresolved: ", "future_break", "repetitions", "points ", "resolved by rule", "subsection")):
             print(f"  {k} {v}")
     if args.dry_run:
         return 0

@@ -62,21 +62,22 @@ class ParserTest(unittest.TestCase):
                          ("act", [{"art": ["46"], "par": ["3"]}, {"art": ["47"], "par": ["1"]}]))
 
 
-def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon"):
-    """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}."""
+def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None):
+    """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection."""
     import run
     act = object.__new__(run.Act)
     act.rel, act.dir, act.touched = rel, None, None
-    act.meta = {"title": title, "jurisdiction": "test", "gazette": ""}
+    act.meta = {"title": title, "jurisdiction": "test", "gazette": "", "rank": rank}
     act.entries = [{"article": a, "paragraphs": ps} for a, ps in articles.items()]
     act.articles = {e["article"]: run.article_facts(e) for e in act.entries}
+    act.sections = dict(sections or {})
     return act
 
 
-def lint(articles, **kw):
+def lint(articles, others=(), **kw):
     import run
     act = fake_act(articles, **kw)
-    linter = run.Linter([act])
+    linter = run.Linter([act, *others])
     hits = [h for h in linter.lint_act(act) if h["category"].endswith("_ref")]
     return [(h["article"], h["target"], h.get("target_item"), h["certainty"]) for h in hits], linter
 
@@ -135,6 +136,96 @@ class ItemsTest(unittest.TestCase):
     def test_paragraph_out_of_range_reports_the_paragraph_only(self):
         hits, _ = lint({"čl. 1": ["(1) U:\n1) x", "(2) Iz stava 3. tačka 9) ovog člana."]})
         self.assertEqual(hits, [("čl. 1", "čl. 1 st. 3", None, "certain")])
+
+
+# A miniature of the FBiH Constitution's numbering (chapter, section letter, article; numbered subsections).
+FBIH = {"čl. II.B.1": ["(1) Postoje tri ombudsmena."], "čl. IV.A.17a": ["Vitalni interesi su:\n- x;\n- y."],
+        "čl. IV.C.10": ["(1) a", "(2) b", "(3) c"], "čl. V.7": ["(1) a", "(2) b"], "čl. V.11": ["1. a\n2. b\n3. c"],
+        "čl. IX.11a": ["Zastupljenost."]}
+FBIH_SECTIONS = {"čl. IV.A.17a": "5. Definicija vitalnog interesa", "čl. V.7": "2. Zakonodavna tijela kantona",
+                 "čl. V.11": "4. Kantonalno sudstvo", "čl. IX.11a": "1. Proporcionalna zastupljenost"}
+
+
+def fbih(text):
+    return lint({**FBIH, "čl. IX.3": [text]}, title="Ustav Federacije Bosne i Hercegovine", rank="constitution",
+                sections=FBIH_SECTIONS)
+
+
+class UnanchoredTest(unittest.TestCase):
+    """Anchor rules for references that name no act by "ovog zakona" (MH-263)."""
+
+    def test_homoglyphs_read_by_shape_in_latin_text(self):
+        from refs import read
+        self.assertEqual(read("člana 1.8а, 1.8b ili 1.8с"), "člana 1.8a, 1.8b ili 1.8c")
+        self.assertEqual(read("члана 5. овог закона"), "člana 5. ovog zakona")  # Cyrillic text: by sound
+        ids = ["čl. 1.8a", "čl. 1.8b", "čl. 1.8c"]
+        self.assertEqual(parse("članova 1.8а, 1.8b ili 1.8с Izbornog", ids=ids, title="Izborni zakon Bosne i Hercegovine")[0][1],
+                         [{"art": ["1.8a", "1.8b", "1.8c"]}])
+
+    def test_letter_after_a_dot(self):
+        self.assertEqual(parse("člana 1.7.a ovog zakona", ids=["čl. 1.7a"], title="Izborni zakon Bosne i Hercegovine")[0][:2],
+                         ("act", [{"art": ["1.7a"]}]))
+        ids = list(FBIH)
+        self.assertEqual(parse("članom IX. 11.a. ovog ustava", ids=ids, title="Ustav Federacije")[0][1], [{"art": ["IX.11a"]}])
+        # a letter followed by ")" is a point, not the article's letter: the chain is not read
+        self.assertEqual(parse("članu IV.A.18.a) tač. 5. ovog Ustava", ids=ids, title="Ustav Federacije")[0][1], [{"pt": ["5"]}])
+
+    def test_roman_numeral_is_read_whole(self):
+        self.assertEqual(parse("članu IV.5.17.a. ovog ustava", ids=list(FBIH), title="Ustav Federacije")[0][:2],
+                         ("act", [{"art": ["IV.5.17a"]}]))
+
+    def test_fbih_constitution_cites_itself_without_anchor(self):
+        hits, linter = fbih("u skladu sa članom IV. C. 10. (3) i članom IV. C. 10. (4).")
+        self.assertEqual(hits, [("čl. IX.3", "čl. IV.C.10 st. 4", None, "probable")])
+        self.assertEqual(linter.stats["resolved by rule: roman_self"], 1)  # one chain of two sub-chains
+        # another act named after the chain, or a one-part id: not read
+        for text in ("u skladu sa članom IV. C. 10. (4) Ustava Bosne i Hercegovine.", "u skladu sa članom III (4)."):
+            hits, linter = fbih(text)
+            self.assertEqual((hits, linter.stats["resolved by rule: roman_self"]), ([], 0), text)
+
+    def test_subsection_qualified_ids(self):
+        hits, linter = fbih("lista iz člana IV.5.17.a. ovog ustava, članom V.2.7. stav 3. ovog ustava i stav 2. člana V.4.11. "
+                            "ovog Ustava, te člana IV.7.17.a. ovog ustava.")
+        self.assertEqual(hits, [("čl. IX.3", "čl. V.7 st. 3", None, "probable"), ("čl. IX.3", "čl. IV.7.17a", None, "probable")])
+        self.assertEqual(linter.stats["subsection-qualified ids"], 4)
+
+    def test_penal_provision(self):
+        arts = {"čl. 58": ["(1) a", "(2) b"],
+                "čl. 281": ["(1) Novčanom kaznom od 5.000 do 25.000 KM kazniće se za prekršaj institucija:\n"
+                            "1) ako izvrši pozivanje noću suprotno odredbi člana 58 stava 3;\n"
+                            "2) ako postupi suprotno članu 58 stavu 2, u vezi s članom 58 stavom 4)."]}
+        hits, linter = lint(arts)
+        self.assertEqual(hits, [("čl. 281", "čl. 58 st. 3", None, "probable"), ("čl. 281", "čl. 58 st. 4", None, "probable")])
+        self.assertEqual(linter.stats["resolved by rule: penal"], 3)
+        # no fine in the article, the clause goes on, or an act is named on the line: not read
+        for text in ("Rok iz člana 58 stava 3;", "Novčanom kaznom kaznit će se ko prema članu 58 stavu 3 postupi.",
+                     "Novčanom kaznom kaznit će se ko postupi suprotno Zakonu o radu, članu 58 stavu 3;"):
+            hits, linter = lint({"čl. 58": ["(1) a", "(2) b"], "čl. 281": [text]})
+            self.assertEqual((hits, linter.stats["resolved by rule: penal"]), ([], 0), text)
+
+    def test_own_title(self):
+        title = "Izborni zakon Bosne i Hercegovine"
+        arts = {"čl. 1.8": ["(1) a"], "čl. 1.10": ["u skladu s članom 1.8 stav (2) Izbornog zakona BiH i članom 1.8 stav (3) "
+                                                  "Izbornog zakona Bosne i Hercegovine."]}
+        hits, linter = lint(arts, title=title)
+        self.assertEqual(hits, [("čl. 1.10", "čl. 1.8 st. 2", None, "probable"), ("čl. 1.10", "čl. 1.8 st. 3", None, "probable")])
+        self.assertEqual(linter.stats["resolved by rule: title"], 2)
+        # the same title with a gazette is an earlier act of that title
+        hits, linter = lint({"čl. 1": ["(1) a"], "čl. 2": ["po članu 1. stav 4. Zakona o radu („Službene novine“, broj 43/99)"]},
+                            title="Zakon o radu")
+        self.assertEqual((hits, linter.stats["unresolved: own title followed by a gazette"]), ([], 1))
+
+    def test_bare_ustava_in_a_constitution(self):
+        arts = {"čl. 85": ["(1) a", "Odredbe čl. 85. do 89. Ustava o predsjedniku odnose se i na potpredsjednika."],
+                "čl. 86": ["a"], "čl. 87": ["a"], "čl. 88": ["a"]}
+        hits, linter = lint(arts, title="Ustav Republike Srpske", rank="constitution")
+        self.assertEqual(hits, [("čl. 85", "čl. 89", None, "probable")])
+        self.assertEqual(linter.stats["resolved by rule: ustava"], 1)
+        hits, linter = lint({**arts, "čl. 85": ["prema članu 89. Ustava Bosne i Hercegovine"]}, title="Ustav Republike Srpske",
+                            rank="constitution")
+        self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
+        hits, linter = lint(arts, title="Zakon o radu")  # in a law, "Ustava" is not this act
+        self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
 
 
 if __name__ == "__main__":
