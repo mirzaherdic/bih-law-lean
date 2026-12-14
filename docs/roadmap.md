@@ -32,7 +32,11 @@ is the plan those sessions follow.
    2. *Extract norms <domain>*: `norms.jsonl` per act.
    3. *Find candidates <domain>*: within each act, act vs its bylaws, act vs its
       amendments, entity vs state where the state law binds. Candidates into `findings.json`.
-   4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved, or rejected.
+   4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
+      `candidate` with `lean` set), or rejected.
+   5. *Cross-check: BIH-xxxx, …*: filed by each certify batch for the findings it proved (at most 5
+      per issue, medium priority). A fresh session formalizes them again without opening the first
+      modules, compares the two, and only then marks them `certified` (`docs/method.md`, "Cross-check").
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep.
 6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-run the
@@ -49,6 +53,8 @@ Sessions still file follow-ups with `python3 scripts/queue.py add` (medium prior
 before the planned backlog):
 
 - the next certify batch when candidates remain;
+- a "Cross-check: BIH-xxxx, …" issue for the findings a certify batch proved (body from
+  `python3 scripts/cross_check_issue.py BIH-xxxx …`), not blocked by anything;
 - the remainder of an issue that was too big for one session;
 - a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
 

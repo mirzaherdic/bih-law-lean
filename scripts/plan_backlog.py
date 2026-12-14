@@ -76,6 +76,11 @@ FOOTER = ("\n\nFollow `.claude/skills/deliver-issue/SKILL.md`, `docs/method.md` 
           "as Canceled with a one-line reason.")
 
 
+# MH-260: a certify batch proves; a separate blind session cross-checks before `certified`.
+CROSS_CHECK = (" Proven findings stay `candidate` with `lean` set; file one \"Cross-check: BIH-…\" issue for them "
+               "(`docs/method.md`, \"Cross-check\").")
+
+
 def plan() -> list[dict]:
     """Planned issues in order: key, title, body, blocked_by (keys or Linear identifiers)."""
     items: list[dict] = []
@@ -93,7 +98,7 @@ def plan() -> list[dict]:
     add("admin-certify-1", "Certify: administrative procedure (batch 1)",
         "Phase 4, administrative procedure. Formalize and prove up to 5 `candidate` findings of the administrative "
         "procedure sweep, or reject them with a reason (`docs/method.md`). If candidates remain, file "
-        "\"Certify: administrative procedure (batch 2)\" with `scripts/queue.py add`.",
+        "\"Certify: administrative procedure (batch 2)\" with `scripts/queue.py add`." + CROSS_CHECK,
         ["MH-61"])
     # MH-61 covers the state, FBiH and Brčko laws only; MH-58 ingests the bylaws but nothing
     # extracts or compares them. These two close the administrative procedure sweep.
@@ -136,7 +141,7 @@ def plan() -> list[dict]:
         add(f"{k}-certify-1", f"Certify: {name} (batch 1)",
             f"Phase 4, {name} sweep, stage 4. Formalize and prove up to 5 `candidate` findings of the {name} sweep, "
             f"or reject them with a reason. If candidates remain, file \"Certify: {name} (batch 2)\" (and so on) "
-            "with `scripts/queue.py add`.", [f"{k}-candidates"])
+            "with `scripts/queue.py add`." + CROSS_CHECK, [f"{k}-candidates"])
         if n % 4 == 3:
             add(f"maintenance-{n // 4 + 1}", f"Maintenance: amendments to ingested acts (round {n // 4 + 1})",
                 "Phase 6 of `docs/roadmap.md`. For every act in `corpus/INDEX.md`, check the official gazette's act "
@@ -157,7 +162,7 @@ def plan() -> list[dict]:
                 "candidates to `findings/findings.json`.", [f"{c}-{slug}-ingest"])
         add(f"{c}-certify-1", f"{canton}: certify (batch 1)",
             f"Phase 5. Formalize and prove up to 5 `candidate` findings of {canton}, or reject them. If "
-            f"candidates remain, file \"{canton}: certify (batch 2)\".",
+            f"candidates remain, file \"{canton}: certify (batch 2)\"." + CROSS_CHECK,
             [f"{c}-{slug}-candidates" for slug, _, _ in CANTON_DOMAINS])
 
     add("maintenance-final", "Maintenance: amendments to ingested acts (after the cantons)",

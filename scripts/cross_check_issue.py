@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Writes the body of a "Cross-check: BIH-…" issue (docs/method.md "Cross-check") to stdout.
+
+  cross_check_issue.py BIH-0007 BIH-0008 … > /tmp/body.md
+  queue.py add --title "Cross-check: BIH-0007, BIH-0008" --body-file /tmp/body.md
+
+The body gives each finding's one-sentence claim (its title) and the articles it cites, with their
+corpus folders. It leaves out the explanation and the first Lean module on purpose: the cross-check
+session writes its own formalization without seeing them.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MAX = 5
+
+
+def corpus_dirs() -> dict[str, str]:
+    out = {}
+    for meta in sorted((ROOT / "corpus").glob("*/*/meta.json")):
+        out[json.loads(meta.read_text(encoding="utf8"))["title"]] = str(meta.parent.relative_to(ROOT))
+    return out
+
+
+def folder(act: str, dirs: dict[str, str]) -> str:
+    # norms may add a note in parentheses after the title: "… (international treaty)"
+    plain = re.sub(r"\s*\([^()]*\)\s*$", "", act)
+    found = dirs.get(act) or dirs.get(plain)
+    return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
+
+
+def body(ids: list[str]) -> str:
+    findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
+    dirs = corpus_dirs()
+    out = ["Second, independent formalization of the findings below (`docs/method.md`, \"Cross-check\"). "
+           "A finding is `certified` only when two formalizations made independently both prove the conflict.", "",
+           "**Do not open the first formalization before your own builds**: not `BihLaw/Findings/<Id>.lean`, not "
+           "the finding's `explanation` or `explanation_bs` in `findings/findings.json`, not its entry in "
+           "`FINDINGS.md`, and not the PR or `docs/progress.md` line of the issue that proved it. Work from the "
+           "claim and the articles' text below (read the whole articles and the definitions and scope articles "
+           "they rely on, in `corpus/`).", ""]
+    for i in ids:
+        f = findings[i]
+        out += [f"### {i}", "", f"Claim: {f['title']}", f"Kind: {f['kind'].replace('_', ' ')}", "", "Articles:"]
+        acts: dict[tuple[str, str], list[str]] = {}
+        for n in f["norms"]:
+            articles = acts.setdefault((n["act"], n["gazette"]), [])
+            if n["article"] not in articles:
+                articles.append(n["article"])
+        for (act, gazette), articles in acts.items():
+            out.append(f"- {act} ({gazette}): {'; '.join(articles)}. Text: {folder(act, dirs)}")
+        out.append("")
+    out += ["### Steps", "",
+            "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
+            "`BihLaw.Findings.<Id>CrossCheck`, imported from `BihLaw/Findings.lean`) following \"Formalizing a "
+            "candidate\" in `docs/method.md`, and prove the conflict. Commit it before step 2.",
+            "2. Only then open the first module and the explanation, and compare: both must prove the conflict, "
+            "and their `applies` must cover the same legal conditions. Write every difference in the finding's "
+            "`explanation`.",
+            "3. If both prove it and no condition one of them leaves out removes the conflict: set "
+            "`lean.cross_check` (`module`, `theorem`, `issue`) and status `certified`. Otherwise set it back to "
+            "`candidate` (doubt written in `explanation`) or `rejected` with the reason.",
+            "4. Remove these ids from `UNCHECKED` in `scripts/check_findings.py` if they are there (the last "
+            "cross-check of that list removes the list), then run the deliver skill's \"Check\" step.", "",
+            "Done when every finding above is certified with `lean.cross_check`, back to candidate, or rejected, "
+            "and the PR is merged."]
+    return "\n".join(out) + "\n"
+
+
+def main() -> int:
+    ids = sys.argv[1:]
+    if not ids or len(ids) > MAX or any(not re.fullmatch(r"BIH-\d{4}", i) for i in ids):
+        print(f"usage: cross_check_issue.py BIH-0001 [… at most {MAX} ids]", file=sys.stderr)
+        return 2
+    sys.stdout.write(body(ids))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
