@@ -1,0 +1,45 @@
+[
+ {
+  "op": "replace",
+  "by": "1/18 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "uvode nove instalacije ili ugrađuje nova oprema u građevinu; mijenja namjena",
+  "new": "uvode nove instalacije ili ugrađuje nova oprema u građevinu, osim uvođenja novih instalacija i ugradnje nove opreme u organizaciji javnih komunalnih preduzeća; mijenja namjena"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 2",
+  "article": "čl. 152",
+  "paragraph": 1,
+  "old": "a zadržava se obaveza naplate učinjenih troškova u postupku uklanjanja od strane vlasnika građevine prema općinskom organu.",
+  "new": "a zadržava se obaveza, općinskog organa, da naplati učinjene troškove u postupku uklanjanja od vlasnika građevine."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/18 čl. 3",
+  "article": "čl. 177",
+  "paragraph": 1,
+  "expect": "Planski dokumenti doneseni do dana",
+  "text": "(2) Planski dokumenti doneseni do dana stupanja na snagu ovog zakona kojima nije istekla važnost, smatraju se planskim dokumentima u smislu ovog zakona do isteka njihove važnosti, ili do donošenja planskih dokumenata, u skladu sa ovim zakonom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 3",
+  "article": "čl. 177",
+  "after": 0,
+  "text": "(1) Skupština Kantona, gradsko ili općinsko vijeće koji su donijeli odluku o pristupanju izradi planskog dokumenta do dana 30.06.2017. godine donose i odluku o usvajanju i odluku o provođenju tog planskog dokumenta."
+ },
+ {
+  "op": "insert_article",
+  "by": "1/18 čl. 4",
+  "after": "čl. 178",
+  "article": {
+   "article": "čl. 178a",
+   "heading": "(Započeti postupci legalizacije)",
+   "paragraphs": [
+    "Izuzetno od odredbi člana 178. Zakona zahtjevi za legalizaciju građevina koji su podneseni u rokovima predviđenim Uputstvom o uvjetima i načinu legalizacije objekata individualne stambene izgradnje građenih bez odobrenja za građenje izdatog od strane nadležnog organa uprave broj: 05-36-80/98 od 15.07.1998. godine, Uredbom o postupku i uvjetima za legalizaciju građevina izgrađenih bez građevinske dozvole (\"Službene novine Kantona Sarajevo\", br. 10/01 i 14/02) i Odlukom o legalizaciji građevina izgrađenih bez odobrenja za građenje i građevina privremenog karaktera (\"Službene novine Kantona Sarajevo\", br. 6/06, 18/07, 18/08, 35/12 i 51/15) nastavit će se rješavati po postupku predviđenom navedenim propisima izuzev ako to nije u suprotnosti sa Zakonom o građevinskom zemljištu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 25/03 i 67/05)."
+   ]
+  }
+ }
+]
