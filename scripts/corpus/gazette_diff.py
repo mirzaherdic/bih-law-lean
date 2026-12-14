@@ -32,7 +32,7 @@ QUOTES = str.maketrans({c: '"' for c in "„“”«»‟″"} | {"’": "'", "�
 INSTRUCTION = re.compile(r"(mijenja se i glasi|mijenjaju se i glase|dodaj[eu] se|briš[eu] se|postaj[eu]|zamjenjuj|"
                          r"glasi:|glase:|glasi$|u cijelom tekstu|^Ispred |^Iza )")
 OWN_ARTICLE = re.compile(r"^Član \d+\.$")
-CITED = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.?\s?([a-z]?)\b")
+CITED = re.compile(r"\b(\d{1,2})\.(\d{1,2})\.?([a-z]?)\b")   # "9.2a", "1.3a."; not the "u" of "4.19 u stavu" (MH-247)
 INLINE = re.compile(r'(?:glasi|glase|riječima|riječi|tekst|rečenica)\s*:?\s*"(.{25,}?)"\s*(?=[.,;]?\s*(?:$|,?\s*a\s|,\s*mijenja))')
 TOKEN = re.compile(r"\w+|[^\w\s]")
 

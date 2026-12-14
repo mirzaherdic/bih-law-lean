@@ -34,6 +34,10 @@ class GazetteDiffTest(unittest.TestCase):
         amend.apply(articles, edits)
         self.assertEqual(articles[0]["paragraphs"][1], ACT[2].strip('"'))
 
+    def test_cited_articles(self):
+        self.assertEqual(gazette_diff.CITED.findall("U članu 4.19 u stavu (3) i u članu 9.2a. riječi"),
+                         [("4", "19", ""), ("9", "2", "a")])
+
     def test_html_lines(self):
         page = ("<html><p>Službeni glasnik BiH, broj 24/24</p><p>Član 1.</p>U članu 1.11 riječi<br />"
                 '"Svi u diplomatsko\x1f konzularnim predstavništvima"<br />Pretplatnici imaju</html>')
