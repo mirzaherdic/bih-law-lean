@@ -576,7 +576,9 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
     squeezed = {act: [squeeze(t) for t in texts] for act, texts in sources.items()}
     for edit in edits:
         act = edit["by"].split()[0]
-        if act in transcribed:
+        # "inflected": a case form of words the amending law names in one form ("riječi: 'strano pravno lice'
+        # zamjenjuju se riječju: 'nerezident' u odgovarajućem padežu", RS profit tax 1/17 čl. 12), not printed in it
+        if act in transcribed or edit.get("inflected"):
             continue
         for text in added_text(edit):
             bare = re.sub(r"^\(\d+\)\s*", "", text)
@@ -594,12 +596,14 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     gazette = gazette_text(act, act["base"]["act"], offline)
     lines = lines_of(raw, act["base"]["file"], "", word_numbering=True)
     # (line as extracted, line as the gazette prints it): misprinted article headings ("Člana 177.") that the
-    # splitter would not see; each must match exactly one line.
+    # splitter would not see; each must match exactly one line. New None: the line is dropped (its text was joined to
+    # the line above by another fix: an article title the DOCX wraps after a comma, RS Zakon o poreskom postupku).
     for old, new in act.get("line_fixes", []):
         hits = [i for i, line in enumerate(lines) if line == old]
         if len(hits) != 1:
             raise SystemExit(f"{act['slug']}: line fix {old!r} matches {len(hits)} lines")
         lines[hits[0]] = new
+    lines = [line for line in lines if line is not None]
     restored = 0
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette)
@@ -625,6 +629,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             fetch(act, amendment["outline_copy"], offline)
         adopted = "\n".join(lines_of(fetch(act, amendment, offline), amendment["file"], "", word_numbering=True))
         adopted = adopted[:adopted.index(amendment["end"])]
+        if amendment.get("start"):   # a file that holds the law twice, Cyrillic then Latin (RS profit tax 1/17)
+            adopted = adopted[adopted.index(amendment["start"]):]
         for old, new in amendment.get("gazette_wording", []):
             if adopted.count(old) != 1:
                 raise SystemExit(f"{act['slug']}: {amendment['act']}: {old!r} found {adopted.count(old)} times")

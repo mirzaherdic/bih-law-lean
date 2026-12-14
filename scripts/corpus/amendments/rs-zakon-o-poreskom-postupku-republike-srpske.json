@@ -1,0 +1,6 @@
+[
+  {"op": "delete_paragraph", "by": "37/22 čl. 1", "article": "čl. 14", "paragraph": 5, "expect": "(5) Prije dostavljanja obavještenja"},
+  {"op": "replace", "by": "37/22 čl. 2", "article": "čl. 38", "field": "heading", "old": "Odjava obveznika doprinosa", "new": "Odjava poreskog obveznika i obveznika doprinosa"},
+  {"op": "replace", "by": "37/22 čl. 3", "article": "čl. 81", "paragraph": 2, "old": "na utvrđivanje i naplatu doprinosa", "new": "na utvrđivanje i naplatu glavnog duga po osnovu doprinosa"},
+  {"op": "insert_article", "by": "37/22 čl. 4", "after": "čl. 120", "article": {"article": "čl. 120a", "paragraphs": ["Izuzetno od člana 120. ovog zakona, danom stupanja na snagu ovog zakona na poreske obaveze koje su utvrđene, odnosno naložene rješenjem Poreske uprave ili utvrđene na osnovu poreske prijave, a ti poreski akti su postali izvršni prema odredbama Zakona o Poreskoj upravi („Službeni glasnik Republike Srpske“, br. 51/01, 74/04, 2/05, 96/05, 75/06, 112/07 – prečišćeni tekst, 22/08 i 34/09), primjenjuju se rokovi o zastarjelosti propisani ovim zakonom."]}}
+]
