@@ -19,9 +19,14 @@ edits before it), so write them in the order the amending article states its cha
   {"op": "replace_paragraph", "by": …, "article": …, "paragraph": 1, "expect": "Punomoćnik može", "text": "…"}
   {"op": "delete_paragraph", "by": …, "article": …, "paragraph": 4, "expect": "Ako se pozivu"}
   {"op": "insert_paragraph", "by": …, "article": …, "after": 2, "text": "…"}        (after 0: first paragraph)
+  {"op": "replace_article", "by": …, "article": "čl. 45", "expect": "(1) Izvođenje", "paragraphs": ["(1) …", "(2) …"]}
+      Replaces all paragraphs of the article ("Član 45. mijenja se i glasi"); its titles stay.
   {"op": "insert_article", "by": …, "after": "čl. 31",
    "article": {"article": "čl. 31a", "section": "5a. …", "heading": "…", "paragraphs": ["…"]}}
       The new article takes the "part" (and, unless it gives its own, the "section") of the article before it.
+      An article id may appear only once, unless the edit says "duplicate": true: an amending act that numbers
+      a new article like an existing one (RS Zakon o srednjem obrazovanju i vaspitanju, two "Član 173a.", MH-249).
+      Later edits that name such an article reach its first entry.
   {"op": "absent", "by": …, "pattern": "(?i)\\bdržavn\\w* organ", "allow": ["čl. 1"]}
       A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
 
@@ -96,8 +101,9 @@ def replace(articles: list[dict], edit: dict) -> None:
 def insert_article(articles: list[dict], edit: dict) -> None:
     i = find(articles, edit["after"])
     new = dict(edit["article"])
-    if any(a["article"] == new["article"] for a in articles):
-        raise EditError(f"{new['article']} exists already")
+    exists = any(a["article"] == new["article"] for a in articles)
+    if exists != bool(edit.get("duplicate")):
+        raise EditError(f"{new['article']} exists already" if exists else f"{new['article']} is not a duplicate")
     before = articles[i]
     out = {"article": new["article"]}
     if "part" in before:
@@ -133,6 +139,13 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
             elif op == "replace_paragraph":
                 a = articles[find(articles, edit["article"])]
                 a["paragraphs"][paragraph_index(a, edit)] = edit["text"]
+            elif op == "replace_article":
+                a = articles[find(articles, edit["article"])]
+                if edit.get("expect") is not None:
+                    paragraph_index(a, {"paragraph": 1, "expect": edit["expect"]})
+                if not edit["paragraphs"]:
+                    raise EditError("no paragraphs")
+                a["paragraphs"] = list(edit["paragraphs"])
             elif op == "delete_paragraph":
                 a = articles[find(articles, edit["article"])]
                 del a["paragraphs"][paragraph_index(a, edit)]

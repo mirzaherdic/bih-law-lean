@@ -1,6 +1,6 @@
 """Offline tests for Word list numbering and titles above articles (fetch_act.py), the checks of rs_education.py
 and the RS acts it builds: Zakon o visokom obrazovanju (MH-240), Zakon o osnovnom vaspitanju i obrazovanju (MH-241),
-Zakon o srednjem obrazovanju i vaspitanju (MH-242, original text only)."""
+Zakon o srednjem obrazovanju i vaspitanju (MH-242, amendments applied in MH-249)."""
 import io
 import json
 import re
@@ -113,6 +113,19 @@ class ChecksTest(unittest.TestCase):
         bad = {"107/24": [ok["107/24"][0], "Мрежа се доноси за двије године."]}
         self.assertEqual(len(rs_education.check_insertions([edit], bad)), 1)
 
+    def test_transcribed_act_is_not_looked_up(self):
+        edits = [{"op": "insert_paragraph", "by": "35/20 čl. 3", "text": "(4) Izuzetno od stava 1. ovog člana, škola može."},
+                 {"op": "replace_article", "by": "92/20 čl. 5", "paragraphs": ["(1) Izvođenje dualnog sistema."]}]
+        self.assertEqual(rs_education.check_insertions(edits, {"92/20": ["„(1) Izvođenje dualnog sistema.“"]},
+                                                       frozenset({"35/20"})), [])
+        self.assertEqual(len(rs_education.check_insertions(edits[1:], {"92/20": ["(1) Drugi tekst."]})), 1)
+
+    def test_law_differences(self):
+        self.assertEqual(rs_education.law_differences("Javni poziv se objavljuje u decembru.",
+                                                      "Јавни позив се објављује у децембру."), [])
+        self.assertEqual(len(rs_education.law_differences("Javni poziv se objavljuje u decembru.",
+                                                          "Јавни позив објављује се у децембру.")), 2)
+
     def test_gazette_differences_ignore_line_end_splits(self):
         articles = [{"article": "čl. 1", "heading": "Naslov", "paragraphs": ["(1) Naučno-nastavna zvanja."]}]
         self.assertEqual(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Научнонаставна зва ња."), [])
@@ -220,22 +233,40 @@ class ActTest(unittest.TestCase):
 
 
 class SecondaryActTest(unittest.TestCase):
-    """41/18 as published: 35/20, 92/20, 55/23 and 59/26 are not applied (35/20 could not be read)."""
+    """41/18 with 35/20 (decree with force of law, transcribed from its gazette page), 92/20, 55/23 and 59/26 (MH-249)."""
     @classmethod
     def setUpClass(cls):
         cls.articles = [json.loads(line) for line in (SECONDARY / "articles.jsonl").read_text(encoding="utf8").splitlines()]
-        cls.by_id = {a["article"]: a for a in cls.articles}
+        cls.by_id = {}
+        for a in cls.articles:
+            cls.by_id.setdefault(a["article"], a)   # the first of the two "čl. 173a"
+        cls.ids = [a["article"] for a in cls.articles]
         cls.meta = json.loads((SECONDARY / "meta.json").read_text(encoding="utf8"))
+        cls.edits = json.loads((Path(__file__).resolve().parent / "amendments" / f"rs-{SECONDARY.name}.json")
+                               .read_text(encoding="utf8"))
 
-    def test_meta_says_no_amendment_is_applied(self):
+    def test_meta(self):
         self.assertFalse(self.meta["consolidated"])
-        self.assertIn("41/18 (original; 35/20, 92/20, 55/23 and 59/26 not applied)", self.meta["gazette"])
-        self.assertTrue(self.meta["notes"][0].startswith("Not the law in force"))
-        self.assertEqual(self.meta["articles"], 179)
-        self.assertEqual([a["article"] for a in self.articles], [f"čl. {n}" for n in range(1, 180)])
+        self.assertEqual(self.meta["gazette"], "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26")
+        self.assertEqual(self.meta["articles"], 193)
+        self.assertEqual(len(self.articles), 193)
         self.assertTrue(all(a.get("part", "").startswith("GLAVA ") for a in self.articles))
         act = next(a for a in rs_education.ACTS if a["slug"] == SECONDARY.name)
-        self.assertEqual(act["amendments"], [])
+        self.assertEqual([a["act"] for a in act["amendments"]], ["35/20", "92/20", "55/23", "59/26"])
+        self.assertEqual(len(self.edits), 276)
+        self.assertEqual([e["by"].split()[0] for e in self.edits],
+                         sorted((e["by"].split()[0] for e in self.edits), key=["35/20", "92/20", "55/23", "59/26"].index))
+
+    def test_inserted_articles_and_the_two_173a(self):
+        added = [i for i in self.ids if not i[-1].isdigit()]
+        self.assertEqual(added, ["čl. 46a", "čl. 61a", "čl. 94a", "čl. 102a", "čl. 102b", "čl. 119a", "čl. 171a",
+                                 "čl. 173a", "čl. 173a", "čl. 173b", "čl. 173v", "čl. 173g", "čl. 174a", "čl. 176a"])
+        first, second = (a for a in self.articles if a["article"] == "čl. 173a")
+        self.assertEqual(self.ids.index("čl. 173a"), self.ids.index("čl. 173") + 1)
+        self.assertTrue(first["paragraphs"][0].startswith("U roku do 30 dana"))          # 59/26 čl. 5
+        self.assertTrue(second["paragraphs"][0].startswith("Ministar će u roku od šest"))  # 92/20 čl. 26, 55/23 čl. 48
+        self.assertIn("(član 105. stav 6),", second["paragraphs"][0])
+        self.assertEqual(fetch_act.check_sequence(self.articles), [])
 
     def test_numbers_run_without_gaps(self):
         for a in self.articles:
@@ -246,12 +277,33 @@ class SecondaryActTest(unittest.TestCase):
                 items = [int(m[1]) for line in p.split("\n") for m in [re.match(r"^(\d+)\) ", line)] if m]
                 self.assertEqual(items, list(range(1, len(items) + 1)), a["article"])
 
-    def test_original_wording(self):
-        # the provisions the later amending laws change still read as in 41/18
-        self.assertTrue(self.by_id["čl. 4"]["paragraphs"][0].split("\n")[-1].startswith("24) standardi osiguranja"))
-        self.assertEqual(len(self.by_id["čl. 57"]["paragraphs"]), 5)
-        self.assertEqual(len(self.by_id["čl. 66"]["paragraphs"]), 1)
-        self.assertEqual(len(self.by_id["čl. 112"]["paragraphs"]), 12)
+    def test_decree_35_20(self):
+        items = self.by_id["čl. 4"]["paragraphs"][0].split("\n")
+        self.assertTrue(items[4].startswith("4) nastava na daljinu je oblik nastave"))
+        self.assertTrue(items[12].startswith("12) karijerno vođenje"))              # 55/23 čl. 1
+        self.assertTrue(items[-1].startswith("26) ferijalna praksa"))
+        self.assertTrue(self.by_id["čl. 48"]["paragraphs"][6].startswith("(7) U slučaju proglašenja vanredne situacije"))
+        self.assertEqual(len(self.by_id["čl. 57"]["paragraphs"]), 7)
+        self.assertEqual([p[:3] for p in self.by_id["čl. 66"]["paragraphs"]], ["(1)", "(2)", "(3)", "(4)"])
+        self.assertTrue(self.by_id["čl. 66"]["paragraphs"][1].startswith("(2) Upis učenika u Srednju školu"))
+        self.assertEqual(len(self.by_id["čl. 80"]["paragraphs"]), 12)
+        self.assertIn("razlog polaganja ispita uz saglasnost ministra,\n6)", self.by_id["čl. 80"]["paragraphs"][1])
+        self.assertIn("(član 74. stav 3).", self.by_id["čl. 174a"]["paragraphs"][0])
+
+    def test_later_laws(self):
+        st = self.by_id["čl. 112"]["paragraphs"]
+        self.assertEqual(len(st), 17)
+        self.assertIn("u iznosu od 30% do 60% najniže plate nakon oporezivanja", st[6])   # 59/26 čl. 3, see notes
+        self.assertIn("u iznosu od 20% najniže", st[8])
+        self.assertIn("za predsjednika Komisije 5%, a za člana Komisije 3% najniže neto plate", st[9])
+        self.assertEqual(self.by_id["čl. 111"]["paragraphs"][1], "(2) Pripravnički staž traje šest mjeseci.")
+        self.assertEqual(len(self.by_id["čl. 45"]["paragraphs"]), 14)
+        self.assertEqual(self.by_id["čl. 173"]["paragraphs"][0].split("\n")[-1],
+                         "27) normativima i standardima za finansiranje srednjih škola (član 158. stav 7).")
+        text = json.dumps(self.articles, ensure_ascii=False)
+        for gazette in ("javnog konkursa koji raspisuje MUP", "društveno koristan rad", "iz djelokruga svog rada",
+                        "partnerstvo i saradnju s ciljem sprovođenja", "(3) Javni poziv objavljuje se u novembru"):
+            self.assertIn(gazette, text)
 
 
 if __name__ == "__main__":
