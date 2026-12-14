@@ -119,6 +119,20 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   (`#cl-I-7-td`, `#cl-IV.B.7-ta`). FBiH items printed "1." inside one paragraph (čl. V.11, VI.7, IV.C.6) are
   further norms on the article, the item named in `action`; a paragraph printed "4)" inside paragraph (2)
   (čl. IV.C.4) is `tač. 4`. Read FBiH articles with the amendments `meta.json` maps to them.
+- Labour laws (MH-69): addressees `employer` (poslodavac), `worker` (the act's own term follows: radnik,
+  zaposlenik, uposlenik), `job applicant` (kandidat), `trade union` (sindikat), `representative trade union`,
+  `works council` (vijeće zaposlenika / savjet radnika), `employers' association`, `labour inspector` (inspektor
+  rada), `minister`, `ministry`, `government`, `court`, `head of institution` (rukovodilac institucije, state law);
+  a worker group the article singles out follows the word: `worker (under 18)`, `worker (pregnant)`. Value keys
+  besides deadlines and fines: `hours_per_week`, `hours_per_week_max`, `hours_per_day`, `hours_per_year_max`,
+  `leave_days`, `leave_days_min`, `leave_weeks`, `notice_days`, `notice_days_min`, `notice_days_max`,
+  `age_years`, `age_years_min`, `age_years_max`, `percent`, `percent_min`, `percent_max`, `months_min` /
+  `months_max` (a period of service or probation), `hours_per_day_max`, `hours_per_week_min`,
+  `hours_per_month_min`, `leave_days_max`, `fine_multiplier` (the text doubles the fine), `fine_min_km` /
+  `fine_max_km` per addressee (a second norm for the responsible person). FBiH čl. 122–136 and čl. 150–155 are
+  extracted from the text that stands, and every norm from them carries a condition that the article ceased to
+  apply (Zakon o reprezentativnosti sindikata i udruženja poslodavaca, 103/21, čl. 34, and Zakon o mirnom
+  rješavanju radnih sporova, 49/21, čl. 32).
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
