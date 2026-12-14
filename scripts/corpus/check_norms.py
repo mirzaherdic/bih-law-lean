@@ -89,6 +89,21 @@ def quote_in(quote: str, text: str) -> bool:
     return True
 
 
+def provision(paragraphs: list[str], match: re.Match) -> tuple[str | None, str | None]:
+    """The text a norm's article reference names (whole article, paragraph, list item), or a reason it has none."""
+    name = f"čl. {match['art']}"
+    text = "\n".join(paragraphs)
+    if match["st"]:
+        text = paragraph(paragraphs, match["st"])
+        if text is None:
+            return None, f"{name} has no paragraph ({match['st']})"
+    if match["t"]:
+        text = list_item(text, match["t"])
+        if text is None:
+            return None, f"{match.group(0)} has no list item {match['t']})"
+    return text, None
+
+
 def article_key(article: str) -> str:
     return "cl-" + article.removeprefix("čl. ")
 
@@ -97,7 +112,14 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
     problems: list[str] = []
     rel = act_dir.resolve().relative_to(CORPUS.resolve()).as_posix()
     articles = [json.loads(line) for line in (act_dir / "articles.jsonl").read_text(encoding="utf8").splitlines() if line.strip()]
-    order = {a["article"]: i for i, a in enumerate(articles)}
+    order = {}
+    for i, a in enumerate(articles):
+        order.setdefault(a["article"], i)
+    # An amending act may number a new article like an existing one (two "čl. 173a" in the RS Zakon o srednjem
+    # obrazovanju i vaspitanju, MH-249): a norm citing that number may come from either entry.
+    same_name: dict[str, list[int]] = {}
+    for i, a in enumerate(articles):
+        same_name.setdefault(a["article"], []).append(i)
     by_name = {a["article"]: a for a in articles}
     lo = order[first] if first else 0
     hi = order[last] if last else len(articles) - 1
@@ -105,7 +127,7 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         return [f"{rel}: range article not in the act"]
     meta_path = act_dir / "meta.json"
     partial = meta_path.exists() and bool(json.loads(meta_path.read_text(encoding="utf8")).get("norms_partial"))
-    covered: set[str] = set()
+    covered: set[int] = set()   # positions of the articles that have a norm
     seen: set[str] = set()
     last_index = -1
     label = norms_path.name if norms_path.name != "norms.jsonl" else f"{rel}/norms.jsonl"
@@ -156,24 +178,25 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         if name not in by_name:
             problems.append(f"{where}: {name} is not an article of {rel}")
             continue
-        index = order[name]
+        index, text, failure = None, None, None
+        for candidate in same_name[name]:
+            text, failure = provision(articles[candidate]["paragraphs"], match)
+            if failure is None and not (isinstance(norm.get("quote"), str) and norm["quote"].strip()
+                                        and not quote_in(norm["quote"], text)):
+                index = candidate
+                break
+        if index is None:
+            index = same_name[name][0]
+            text, failure = provision(articles[index]["paragraphs"], match)
         if not lo <= index <= hi:
             problems.append(f"{where}: {name} is outside the range checked")
         if index < last_index:
             problems.append(f"{where}: {name} is out of article order")
         last_index = max(last_index, index)
-        covered.add(name)
-        text = "\n".join(by_name[name]["paragraphs"])
-        if match["st"]:
-            text = paragraph(by_name[name]["paragraphs"], match["st"])
-            if text is None:
-                problems.append(f"{where}: {name} has no paragraph ({match['st']})")
-                continue
-        if match["t"]:
-            text = list_item(text, match["t"])
-            if text is None:
-                problems.append(f"{where}: {article} has no list item {match['t']})")
-                continue
+        covered.add(index)
+        if failure:
+            problems.append(f"{where}: {failure}")
+            continue
         base = article_key(name) + (f"-{match['st']}" if match["st"] else "") + (f"-t{match['t']}" if match["t"] else "")
         norm_id = norm.get("id")
         if isinstance(norm_id, str):
@@ -187,8 +210,8 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         if isinstance(quote, str) and quote.strip() and not quote_in(quote, text):
             problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
     # Only numbered articles need a norm: entries such as "preambula", "odluka" or "Aneks I" have no norm id form.
-    for a in articles[lo:hi + 1] if not partial else []:
-        if a["article"].startswith("čl. ") and a["article"] not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
+    for i, a in enumerate(articles[lo:hi + 1] if not partial else [], lo):
+        if a["article"].startswith("čl. ") and i not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
     return problems
 

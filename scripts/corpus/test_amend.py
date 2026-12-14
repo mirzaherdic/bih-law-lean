@@ -79,6 +79,24 @@ class Operations(unittest.TestCase):
             run([{"op": "insert_article", "by": "x", "after": "čl. 2", "article": {"article": "čl. 1",
                                                                                   "paragraphs": ["x"]}}])
 
+    def test_replace_article_keeps_titles(self):
+        a, log = run([{"op": "replace_article", "by": "x", "article": "čl. 2", "expect": "Mesna",
+                       "paragraphs": ["(1) Prvi.", "(2) Drugi."]}])
+        self.assertEqual(a[1]["paragraphs"], ["(1) Prvi.", "(2) Drugi."])
+        self.assertEqual(a[1]["section"], BASE[1]["section"])
+        self.assertEqual(log, ["x: replace_article čl. 2"])
+        with self.assertRaisesRegex(amend.EditError, "expected 'Rok'"):
+            run([{"op": "replace_article", "by": "x", "article": "čl. 2", "expect": "Rok", "paragraphs": ["y"]}])
+
+    def test_duplicate_article_only_when_flagged(self):
+        a, _ = run([{"op": "insert_article", "by": "x", "after": "čl. 1", "duplicate": True,
+                     "article": {"article": "čl. 2", "paragraphs": ["Drugi član 2."]}}])
+        self.assertEqual([x["article"] for x in a], ["čl. 1", "čl. 2", "čl. 2"])
+        self.assertEqual(a[1]["paragraphs"], ["Drugi član 2."])
+        with self.assertRaisesRegex(amend.EditError, "is not a duplicate"):
+            run([{"op": "insert_article", "by": "x", "after": "čl. 1", "duplicate": True,
+                  "article": {"article": "čl. 1a", "paragraphs": ["x"]}}])
+
     def test_absent_and_errors_name_the_edit(self):
         with self.assertRaisesRegex(amend.EditError, r"edit 1 \(check, absent\): čl. 1 still has 'državni organi'"):
             run([{"op": "absent", "by": "check", "pattern": r"državn\w* organ\w*"}])

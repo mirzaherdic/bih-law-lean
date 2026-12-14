@@ -78,6 +78,25 @@ class CheckNorms(unittest.TestCase):
             line["id"] = line["id"].replace("state/probni-zakon", f"{self.tmp.name}/probni-zakon")
         self.assertEqual(self.run_check(lines), [])
 
+    def test_article_number_printed_twice(self):
+        """An amending act may number a new article like an existing one (two "čl. 173a", MH-249): a norm citing the
+        number may quote either entry, ids go on with '.2', and each entry needs its own norm."""
+        articles = [{"article": "čl. 173", "paragraphs": ["Ministar donosi pravilnike."]},
+                    {"article": "čl. 173a", "paragraphs": ["U roku do 30 dana ministar će uskladiti akte."]},
+                    {"article": "čl. 173a", "paragraphs": ["Ministar će u roku od šest mjeseci donijeti pravilnik."]}]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = [norm("čl. 173", "cl-173", "Ministar donosi pravilnike."),
+                 norm("čl. 173a", "cl-173a", "ministar će uskladiti akte"),
+                 norm("čl. 173a", "cl-173a.2", "u roku od šest mjeseci donijeti pravilnik")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        problems = "\n".join(self.run_check(lines[:2]))
+        self.assertIn("no norm for čl. 173a", problems)
+        problems = "\n".join(self.run_check([lines[0], lines[2], lines[1]]))
+        self.assertIn("čl. 173a is out of article order", problems)
+
     def test_unnumbered_paragraphs_by_position(self):
         """RS acts number neither paragraphs nor some points: st. P is the P-th paragraph, tač. T may be "(T)"."""
         articles = [{"article": "čl. 5", "paragraphs": ["Organ rešava na osnovu zakona.",
