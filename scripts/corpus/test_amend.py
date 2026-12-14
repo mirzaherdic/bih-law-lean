@@ -45,6 +45,13 @@ class Operations(unittest.TestCase):
                      "new": "republičkim"}])
         self.assertIn("republičkim", a[1]["section"])
 
+    def test_title_field_in_every_article_that_has_it(self):
+        a, _ = run([{"op": "replace", "by": "x", "article": "*", "field": "section", "old": "1. Nadležnost",
+                     "new": "1. Mjesna nadležnost"}])   # čl. 1 has no section: skipped, not an error
+        self.assertTrue(a[1]["section"].startswith("1. Mjesna nadležnost / "))
+        with self.assertRaisesRegex(amend.EditError, "has no 'section'"):
+            run([{"op": "replace", "by": "x", "article": "čl. 1", "field": "section", "old": "a", "new": "b"}])
+
     def test_word_boundaries(self):
         base = [{"article": "čl. 1", "paragraphs": ["preduzeće i preduzećem"]}]
         a, _ = run([{"op": "replace", "by": "x", "article": "čl. 1", "word": True, "old": "preduzeće",

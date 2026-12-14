@@ -90,6 +90,10 @@ SECTION_DIVISION = re.compile(r"^(ODJELJAK|ОДЈЕЉАК|Odjeljak)\b")
 NUMBERED_TITLE = re.compile(r"^\d{1,2}[a-zа-я]?\.\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?]*$")
 # Lettered titles inside a numbered one: "a) Izvršenje preko drugih osoba".
 LETTER_TITLE = re.compile(r"^[a-zа-ш]\)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?]*$")
+# Numbered titles inside a numbered one, only with numbered_subtitles: "1) Prava radnika" under "4. Osnovna prava i
+# obaveze", "2.1 Razlozi za otkaz ugovora o radu" under "2. Otkaz ugovora o radu od strane poslodavca" (RS Zakon o
+# radu, MH-256); off by default, as list items look the same.
+NUMBER_TITLE = re.compile(r"^(?:\d{1,2}\)|\d{1,2}\.\d{1,2}\.?)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?,]*$")
 # Lettered chapter subdivisions written in capitals: "A. OPĆA NAČELA", "B) DOKAZIVANJE".
 LETTER_DIVISION = re.compile(r"^[A-ZА-Я][.)]\s")
 # An unnumbered title that amendments put over an inserted article: one short line, no full stop.
@@ -331,7 +335,8 @@ def split_preamble(lines: list[str], start: str) -> tuple[list[str], list[str]]:
 
 def split_articles(lines: list[str], allow_irregular: bool = False, numbered_paragraphs: bool = False,
                    title_below: bool = False, qualified: bool = False, preamble_start: str = "",
-                   line_paragraphs: bool = False, title_above: bool = False) -> list[dict]:
+                   line_paragraphs: bool = False, title_above: bool = False,
+                   numbered_subtitles: bool = False) -> list[dict]:
     """Splits an act's lines into articles (and preamble, annexes, amendments; corpus/README.md).
 
     numbered_paragraphs: paragraphs are numbered "1.", "2." instead of "(1)"; such lines are not section titles.
@@ -340,6 +345,8 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     line_paragraphs: paragraphs are not numbered; each line that is not a list item starts one (RS Constitution).
     title_above: each article's title is printed on the line(s) right above its heading (titles_above).
     preamble_start: the opening words of the preamble, which becomes the entry "preambula".
+    numbered_subtitles: a line "1) Prava radnika" or "2.1 Razlozi …" (capital, no punctuation) between articles is a
+    sub-title of the numbered section title, recorded like a lettered one ("4. … / 1) …").
     """
     for marker in END_MARKERS:
         for i, line in enumerate(lines):
@@ -361,8 +368,8 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     if not any(heading_of(lines[i]) for i in starts):
         raise SystemExit("no article headings (Član/Članak/Члан N.) found")
     articles = [{"article": "preambula", "paragraphs": preamble}] if preamble else []
-    titles = Titles(numbered_paragraphs, qualified)
-    before = trailing_titles(lines[:starts[0]], numbered_paragraphs)[1]
+    titles = Titles(numbered_paragraphs, qualified, numbered_subtitles)
+    before = trailing_titles(lines[:starts[0]], numbered_paragraphs, numbered_subtitles)[1]
     while before and not is_marked_title(before[0]):
         before = before[1:]   # the act's own title in capitals, not a division
     titles.add(before)
@@ -405,7 +412,7 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
                     break
         following: list[str] = []
         if not in_annexes:
-            body, following = trailing_titles(body, numbered_paragraphs)
+            body, following = trailing_titles(body, numbered_paragraphs, numbered_subtitles)
         following_number = heading_of(lines[starts[k + 1]]) if k + 1 < len(starts) else None
         if (found and not following and following_number and following_number[2] and len(body) > 1
                 and INSERTED_TITLE.match(body[-1]) and re.search(r"[.;:]$", body[-2])):
@@ -505,10 +512,12 @@ MARKER_WORDS = {"DIO", "DEO", "DIJEL", "ДИО", "ДЕО", "Dio", "Deo", "GLAVA"
 class Titles:
     """The division titles and the numbered section title in force at the current article."""
 
-    def __init__(self, numbered_paragraphs: bool = False, qualified: bool = False) -> None:
+    def __init__(self, numbered_paragraphs: bool = False, qualified: bool = False,
+                 numbered_subtitles: bool = False) -> None:
         self.levels = ["", "", ""]   # part, chapter, section division
         self.section = ""
         self.numbered_paragraphs = numbered_paragraphs
+        self.numbered_subtitles = numbered_subtitles
         self.qualified = qualified
         self.chapter = ""   # for --qualified-numbers: "IV"
         self.letter = ""    # "B"
@@ -544,7 +553,7 @@ class Titles:
                 self.levels[2], self.section = t, ""
                 pending = previous = None
                 continue
-            if LETTER_TITLE.match(t):
+            if LETTER_TITLE.match(t) or (self.numbered_subtitles and NUMBER_TITLE.match(t)):
                 self.section = self.section.split(" / ")[0] + " / " + t if self.section else t
                 pending = previous = None
                 continue
@@ -589,17 +598,20 @@ def is_marked_title(line: str) -> bool:
                 or NUMBERED_TITLE.match(line) or LETTER_TITLE.match(line))
 
 
-def is_title(line: str, numbered_paragraphs: bool = False) -> bool:
+def is_title(line: str, numbered_paragraphs: bool = False, numbered_subtitles: bool = False) -> bool:
     if numbered_paragraphs and NUMBERED_PARAGRAPH.match(line):
         return False
-    return is_division(line) or bool(NUMBERED_TITLE.match(line) or LETTER_TITLE.match(line) or CHAPTER.match(line))
+    return (is_division(line) or bool(NUMBERED_TITLE.match(line) or LETTER_TITLE.match(line) or CHAPTER.match(line))
+            or (numbered_subtitles and bool(NUMBER_TITLE.match(line))))
 
 
-def trailing_titles(body: list[str], numbered_paragraphs: bool = False) -> tuple[list[str], list[str]]:
+def trailing_titles(body: list[str], numbered_paragraphs: bool = False,
+                    numbered_subtitles: bool = False) -> tuple[list[str], list[str]]:
     """Splits the division and section titles off the end of an article's lines."""
     i = len(body)
-    while i > 0 and is_title(body[i - 1], numbered_paragraphs):
-        if (i > 1 and (LETTER_TITLE.match(body[i - 1]) or NUMBERED_TITLE.match(body[i - 1]))
+    while i > 0 and is_title(body[i - 1], numbered_paragraphs, numbered_subtitles):
+        if (i > 1 and (LETTER_TITLE.match(body[i - 1]) or NUMBERED_TITLE.match(body[i - 1])
+                       or NUMBER_TITLE.match(body[i - 1]))
                 and re.search(r"[,;:]$", body[i - 2])):
             break   # the last item of a list ("a) Ustavni sud," / "b) Vrhovni sud"), not a title
         i -= 1
@@ -619,7 +631,7 @@ def is_division(line: str) -> bool:
 
 def count_articles(articles: list[dict]) -> int:
     """Numbered articles only: not the preamble, annexes, amendments or text outside articles ("čl. VI.A")."""
-    return sum(bool(re.match(r"čl\. ((.+\.)?\d+[a-zа-я]?|[IVXLC]+)$", a["article"])) for a in articles)
+    return sum(bool(re.match(r"čl\. ((.+\.)?\d+[a-zа-яđ]?|[IVXLC]+)$", a["article"])) for a in articles)
 
 
 def check_sequence(articles: list[dict]) -> list[str]:
@@ -631,7 +643,7 @@ def check_sequence(articles: list[dict]) -> list[str]:
     for a in articles:
         if not a["paragraphs"]:
             problems.append(f"{a['article']} has no text")
-        m = re.match(r"čl\. (?:(?:(.+)\.)?(\d+)|([IVXLC]+))([a-zа-я]?)$", a["article"])
+        m = re.match(r"čl\. (?:(?:(.+)\.)?(\d+)|([IVXLC]+))([a-zа-яđ]?)$", a["article"])   # "čl. 271đ" (RS, MH-256)
         if not m:
             continue
         if m.group(1) != qualifier:
