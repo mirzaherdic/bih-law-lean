@@ -14,7 +14,9 @@ conclusion can be traced back to the official text.
 ## What counts as a conflict
 
 A conflict needs **one situation governed by both norms** in which **no conduct honours both**
-(`DutyConflict`), or in which one norm **allows** what the other **forbids** (`PermissionConflict`).
+(`DutyConflict`), or in which one norm **allows** what the other **forbids** (`PermissionConflict`),
+and which **no reconciling priority rule decides** (`GenuineConflict`, see "Exceptions, priority
+rules and open terms").
 
 Look for:
 
@@ -23,7 +25,7 @@ Look for:
 | `intra_act` | Art. 12 gives 8 days to appeal, Art. 40 of the same law gives 15 for the same decisions. |
 | `amendment` | An amendment changes a deadline in one article but leaves a cross-reference fixing the old one. |
 | `law_vs_bylaw` | A rulebook requires a document the law it implements says may not be required. |
-| `law_vs_law` | Two laws of the same legal order regulate the same situation differently, neither saying which prevails. |
+| `law_vs_law` | Two laws of the same legal order regulate the same situation differently, neither saying which prevails, and neither the later nor the more special one (or the later one is the more general: *lex posterior generalis* against *lex prior specialis*). |
 | `entity_vs_state` | An entity law regulates a matter the state law governs, in a way the state law forbids. |
 | `cross_jurisdiction` | Only where both norms really govern the same situation (e.g. a state law that binds entity bodies). |
 
@@ -32,8 +34,10 @@ These are **not** conflicts:
 - FBiH and RS (or two cantons) regulating the same matter differently. They are separate
   legal orders; a difference is a divergence, not a contradiction. Record nothing.
 - A special rule that expressly or by settled principle overrides a general one
-  (*lex specialis*), or a later rule that expressly repeals an earlier one. Note the
-  override rule in the candidate and reject it, unless the override itself is unclear.
+  (*lex specialis*), or a later rule that expressly repeals an earlier one. Where feasible,
+  **prove** it settled (`Settled`, or `¬ GenuineConflictAt`) in the finding's module and reject
+  it with that theorem named in `rejected_reason`; reject by prose only where the override cannot
+  be encoded (say why). Keep the candidate if the override itself is unclear.
 - Norms whose situations cannot overlap once both are read in full (definitions, scope
   articles, transitional provisions). Read the definitions and scope articles first.
 
@@ -47,15 +51,69 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
 
 1. Choose the smallest situation type `S` and conduct type `C` that captures both norms.
    Use `structure`s with `Bool`/`Nat` fields named after the articles' own terms.
-2. Write each norm as a `Duty` or `Permission` with its `Source` (exact act title, gazette
-   numbers of the consolidated version you read, article and paragraph).
-3. `applies` must encode **every** condition of the article, including scope and
-   definitions it relies on. Leaving a condition out is the most common way to invent a
-   conflict. Write a doc comment above each norm quoting the conditions you encoded.
-4. Prove the theorem: `fixes_conflict` for two different fixed values, otherwise a
-   witness situation and a short proof (`omega`, `decide`, `simp`). No `sorry`, no `axiom`.
+2. Write each norm as a `Norm` (`BihLaw/Defeasible.lean`), or as a `Duty` or `Permission` turned
+   into one with `.toNorm`, with its `Source` (exact act title, gazette numbers of the
+   consolidated version you read, article and paragraph) and its priority data (below).
+3. `scope` (`applies` of a `Duty`/`Permission`) must encode **every** condition of the article,
+   including scope and definitions it relies on. Leaving a condition out is the most common way
+   to invent a conflict. Write a doc comment above each norm quoting the conditions you encoded.
+4. Prove the theorem `conflict : GenuineConflict a b` (new formalizations from MH-261 on): a
+   witness situation, the collision in it, and that no reconciling rule decides it (usually one of
+   `unsettled_within_act`, `unsettled_of_rank_ne`, `unsettled_of_order_ne`,
+   `unsettled_specialis_posterior`). Prove the collision with `fixes_conflict`, or by hand
+   (`omega`, `decide`, `simp`); `dutyConflict_iff` and `permissionConflict_iff` turn a
+   `DutyConflict`/`PermissionConflict` into it. No `sorry`, no `axiom`.
 5. Above the theorem, a doc comment in English: the witness situation in words, and why it
    falls under both articles.
+
+## Exceptions, priority rules and open terms
+
+`BihLaw/Defeasible.lean` (MH-261) lets Lean, not prose, separate a collision the legal order
+settles from a genuine conflict. Cross-check modules prove `GenuineConflict` too. A first module
+written before MH-261 keeps its `DutyConflict`/`PermissionConflict` theorem; the cross-check session
+adds a `genuine` theorem to it after the comparison, as BIH-0007 and BIH-0022 show (the norms turned
+into `Norm`s with `.toNorm`, unchanged, and the original theorem reused).
+
+**Exceptions.** Write the article's own conditions in `scope` and each exception written
+elsewhere ('osim ako', 'izuzetno', 'ne primjenjuje se na', a later article carving cases out) as
+an `Exception` in `exceptions`, with its `Source`. A norm an exception defeats in `s` collides with
+nothing in `s` (`not_genuine_of_defeated`). Do not fold an exception into `scope`: kept apart,
+it shows which article removes the case.
+
+**Priority data.** Each `Norm` carries what the four rules need:
+
+| Rule | Prevails | Data |
+|---|---|---|
+| `specialis` | the norm whose `scope` is strictly narrower, same legal order and rank | `scope` |
+| `posterior` | the norm of the later act, same legal order and rank, different acts | `enacted` (`YYYYMMDD` the act entered into force) |
+| `superior` | the higher rank in one legal order; the BiH Constitution over entity and cantonal law (čl. III st. 3 tač. b, built in); a norm a constitution gives priority across orders | `source.rank`, `outranks` (e.g. the Convention and its protocols, čl. II st. 2) |
+| `express` | the norm the other `yields` to ('ako zakonom nije drugačije određeno'), or that `overrides` a norm of its own order and rank ('bez obzira na') | `yields`, `overrides` |
+
+- `Settled a b`: `a` prevails by `specialis`, `posterior` or `express` and no rule points to `b`.
+  That collision is **no defect**: reject the candidate with the theorem.
+- `superior` decides which norm to apply (`Prevails`) but does **not** settle: a bylaw against its
+  law, or an entity norm against the BiH Constitution, is a genuine conflict and a finding (the
+  lower norm is unlawful where it collides). Prove `Prevails` too when it helps the reader.
+- Rules that point opposite ways leave the conflict genuine: an earlier special law against a
+  later general one (`unsettled_specialis_posterior`); a special or later bylaw against a law
+  (`unsettled_of_rank_ne`: specialis and posterior do not reach across ranks).
+- Provisions of one act, amendments included once consolidated, are never ordered by
+  `posterior`; give two norms of one act the same `source.act`.
+- `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
+  keep the model small (a case left unmodelled) can make it look special. Put such restrictions in
+  the situation type, or in both norms alike.
+- Set `yields`/`overrides`/`outranks` only from a clause you read and quote in the norm's doc
+  comment; leave them at their defaults otherwise.
+
+**Open terms.** A condition only a body can decide ('opravdani razlozi', 'javni interes', 'u
+razumnom roku', 'teška povreda') is an `OpenTerm` (the words verbatim, `source`, `decidedBy`, `why`),
+used in `scope` as `t.Holds s`. `Holds` is opaque: nothing about it can be proved, so a theorem
+that needs it takes `Determined [t] witness` (or `t.Holds witness`) as a hypothesis. Such a finding
+is a conflict **if** the body determines the term so, and it says so: list each term in the
+finding's `open_terms` (`term`, `article`, `decided_by`, `why`); `scripts/check_findings.py`
+requires it when the module uses `OpenTerm`, and `FINDINGS.md` prints it. Never encode an open term
+as a plain `Bool` the witness sets to `true`: that hides the determination.
+`BihLaw/Demo.lean` shows each of these on a fictional law.
 
 ## Cross-check
 
@@ -117,6 +175,9 @@ each cross-check session removes its ids, and the last one removes the list.
   "lean": { "module": "BihLaw.Findings.Bih0007", "theorem": "BihLaw.Findings.Bih0007.conflict",
             "cross_check": { "module": "BihLaw.Findings.Bih0007CrossCheck",
                              "theorem": "BihLaw.Findings.Bih0007CrossCheck.conflict", "issue": "MH-130" } },
+  "open_terms": [ { "term": "iz opravdanih razloga", "article": "čl. 9 st. 1",
+                    "decided_by": "the authority deciding the appeal, under court review",
+                    "why": "the law gives no criteria" } ],
   "found_in": "MH-123",
   "found_at": "2026-12-14"
 }
@@ -130,6 +191,7 @@ each cross-check session removes its ids, and the last one removes the list.
 - `lean` is set by the session that proves the conflict; the finding stays `candidate` until
   `lean.cross_check` is set by the cross-check session (`issue`: that session's issue). `certified`
   needs both; `scripts/check_findings.py` enforces it.
+- `open_terms` only when the theorem rests on an `OpenTerm` (see above); otherwise leave it out.
 - `status: rejected` needs `rejected_reason`. Keep rejected candidates: they stop the next
   session from re-proposing them.
 

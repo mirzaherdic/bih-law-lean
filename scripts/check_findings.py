@@ -8,6 +8,8 @@
 - a certified finding has `lean.cross_check` (module, theorem, issue): a second module written
   blind (docs/method.md "Cross-check"), other than `lean.module`; only the ids in UNCHECKED may
   lack it while their cross-check issue is open;
+- a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
+  `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
 - no `sorry`, `admit` or new `axiom` anywhere under BihLaw/;
 - every findings/lint.json entry (MH-258, MH-259) has the required fields of its category, and its theorem exists in a generated module
   imported by BihLaw/Lint/Generated.lean; the generated Lean files are current (scripts/lint/gen_lean.py).
@@ -54,6 +56,31 @@ def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems:
     short = theorem.split(".")[-1]
     if not re.search(rf"^\s*theorem\s+{re.escape(short)}\b", path.read_text(encoding="utf8"), re.M):
         problems.append(f"{label}: no theorem {short} in {path.relative_to(ROOT)}")
+
+
+OPEN_TERM_FIELDS = ["term", "article", "decided_by", "why"]
+
+
+def check_open_terms(label: str, f: dict, problems: list[str]) -> None:
+    """A theorem that takes an `OpenTerm` determination as a hypothesis is not purely formal: the finding says so."""
+    terms = f.get("open_terms")
+    if terms is not None:
+        if not isinstance(terms, list) or not terms:
+            problems.append(f"{label}: open_terms must be a non-empty list (or absent)")
+            terms = []
+        for i, o in enumerate(terms):
+            for key in OPEN_TERM_FIELDS:
+                if not isinstance(o, dict) or not o.get(key):
+                    problems.append(f"{label}: open term {i + 1} is missing {key}")
+    lean = f.get("lean") or {}
+    modules = [lean.get("module", "")] + [(lean.get("cross_check") or {}).get("module", "")]
+    for module in filter(None, modules):
+        path = ROOT / (module.replace(".", "/") + ".lean")
+        if not path.exists():
+            continue
+        code = re.sub(r"--.*", "", re.sub(r"/-.*?-/", "", path.read_text(encoding="utf8"), flags=re.S))
+        if re.search(r"\bOpenTerm\b", code) and not terms:
+            problems.append(f"{label}: {module} uses OpenTerm, so the finding needs open_terms (docs/method.md)")
 
 
 LINT_REQUIRED = ["id", "category", "act", "article", "quote", "target", "evidence", "certainty", "lean", "found_in"]
@@ -157,6 +184,7 @@ def main() -> int:
             problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
         if lean:
             check_theorem(label, "lean", lean, imports, problems)
+        check_open_terms(label, f, problems)
         cross = lean.get("cross_check") or {}
         if cross:
             check_theorem(label, "lean.cross_check", cross, imports, problems)

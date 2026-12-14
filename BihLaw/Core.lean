@@ -17,6 +17,10 @@ A certified finding is a Lean theorem `DutyConflict a b` or `PermissionConflict 
 there is a situation both norms govern in which they cannot both be honoured. The proof
 carries a witness situation, so a reader can check the conflict by hand.
 
+`BihLaw.Defeasible` builds on these: norms with exceptions and priority data, the rules that
+say which of two colliding norms prevails, `GenuineConflict` (the statement new certifications
+prove), and open terms that need a human determination.
+
 Lean certifies the conflict **between the formal versions**. Whether each formal version
 says what the article says is checked by the finding's citations and original-language
 quotes (see `docs/method.md`).

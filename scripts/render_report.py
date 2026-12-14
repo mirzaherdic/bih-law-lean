@@ -51,6 +51,8 @@ def render(findings: list[dict]) -> str:
                     f"Severity: {f['severity']} · Kind: {f['kind'].replace('_', ' ')} · Scope: {f['scope'].replace('_', ' ')}"
                     + lean_line(f), "",
                     f["explanation"], ""]
+            for o in f.get("open_terms") or []:
+                out += [f"Rests on a human determination: '{o['term']}' ({o['article']}), decided by {o['decided_by']}: {o['why']}", ""]
             for n in f["norms"]:
                 out += [f"- **{where(n['jurisdiction'])}**, {n['act']}, {n['article']} ({n['gazette']}) [source]({n['url']})",
                         f"  > {n['quote']}"]
