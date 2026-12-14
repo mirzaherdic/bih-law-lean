@@ -87,7 +87,8 @@ ACTS = [
         "slug": "ustav-federacije-bosne-i-hercegovine",
         "title": "Ustav Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, "
-                   "33/04, 71/05, 72/05, 88/08 (amendments I–CIX); amendments CX–CXXXI (79/22, correction 80/22; 31/23) not applied",
+                   "33/04, 71/05, 72/05, 88/08 (amendments I–CIX); not applied: 32/07 (correction of čl. VI.C st. 7), "
+                   "amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
         "consolidated": True,
         # Six articles have no text (repealed; see the notes), so the sequence check needs --allow-irregular.
         "options": ["--qualified-numbers", "--preamble", "Uvjereni da", "--replace", "Član 1090)91)", "Član 10",
@@ -100,15 +101,43 @@ ACTS = [
             "of LXXXI in 60/02), LXXXIX–XCIV (63/03), XCV–CII (9/04), CIII–CIV (20/04), CV (33/04), CVI–CVIII "
             "(71/05, 72/05), CIX (88/08). Per-article footnotes naming the amending amendment are dropped (listed "
             "on stderr).",
-            "NOT APPLIED: the High Representative's Decision No. 06/22 of 2 October 2022 enacting Amendments "
-            "CX–CXXX (Službene novine FBiH 79/22; read only in the OHR's English version, ohr.int "
-            "2022_HR_79-22.pdf) and the High Representative's decision of 27 April 2023 unblocking the appointment "
-            "of the FBiH Government (Amendment CXXXI, Službene novine FBiH 31/23; parlamentfbih.gov.ba holds only a "
-            "scanned cover letter). The HR corrected the Bosnian, Croatian and Serbian texts of Decision 06/22 in "
-            "Službene novine FBiH 80/22 (act lists of sluzbenilist.ba, MH-141). "
-            "Their official Bosnian texts have not been read; until they are applied (follow-up issue), any finding "
-            "on the House of Peoples, the President and Vice-Presidents, the Government's appointment or "
-            "vital-interest procedure must check them first.",
+            "NOT APPLIED (MH-59): three decisions of the High Representative change this text and are ingested as "
+            "their own acts, not applied here: Decision No. 44/07 (Službene novine FBiH 32/07, "
+            "fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-"
+            "izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine), Decision No. 06/22 enacting Amendments CX–CXXX "
+            "(79/22, correction of the numeral CXXIX in 80/22; fbih/odluka-kojom-se-donose-amandmani-na-ustav-"
+            "federacije-bosne-i-hercegovine) and Decision No. 09/23 with Amendment CXXXI (31/23, in force 1 May 2024; "
+            "fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine). Read each article "
+            "below together with the amendment named (entry 'Amandman CX' etc. of that act); the amendment prevails. "
+            "Nothing later amends the Constitution (OHR decision list; Službene novine FBiH act lists to 2026, "
+            "MAINTENANCE.md).",
+            "Map, 32/07 (Decision 44/07 čl. 1, deemed in force since 15 March 2004): čl. VI.C item 7) — first "
+            "sentence 'Svaki građanin Bosne i Hercegovine koji ispunjava uslove za glasanje u Gradu Mostaru može "
+            "biti izabran za gradonačelnika Grada Mostara' replaced by 'Samo vijećnici izabrani u Gradsko vijeće "
+            "mogu biti birani za gradonačelnika Grada Mostara'.",
+            "Map, Amendments CX–CXXX (79/22, in force 5 October 2022): CX adds čl. III.5 (loyalty and cooperation "
+            "of the Federation and cantons); CXI replaces čl. IV.A.6 st. (2) (House of Peoples: 80 delegates, 23 "
+            "per constituent people, 11 Others); CXII replaces čl. IV.A.8 st. (1) and st. (3); CXIII replaces čl. "
+            "IV.A.10 (election of delegates within 30 days of certification); CXIV adds čl. IV.A.12a (citizens' "
+            "participation); CXV replaces čl. IV.A.15 (45-day deadline for the other House); CXVI deletes from čl. "
+            "IV.A.17a the words after 'sistem javnog informisanja' ('i druga pitanja … u Domu naroda'); CXVII "
+            "replaces čl. IV.A.17b st. (3) (Vital Interest Panel judges chosen by the Constitutional Court); CXVIII "
+            "replaces čl. IV.A.18 (new st. (1)–(10)); CXIX deletes čl. IV.A.18a; CXX replaces čl. IV.B.2 (election "
+            "of the President and Vice-Presidents, new st. (1)–(14)); CXXI replaces čl. IV.B.3 st. (2); CXXII adds "
+            "to čl. IV.B.5 st. (1) the words 'u roku od 30 dana od dana izbora predsjednika i dva potpredsjednika' "
+            "(superseded by CXXXI, which replaces st. (1)); CXXIII replaces čl. IV.C.6 st. (1) and (2) (here items "
+            "'1.' and '2.'), adds st. (3) and (4), renumbers former st. (3) as (5), and renumbers and replaces former "
+            "st. (4) as (6); CXXIV replaces čl. IV.D.1 (new st. (1)–(4)); CXXV deletes čl. IV.D.1a; CXXVI replaces in "
+            "čl. V.7b st. (3) (cited 'V.2.7b') the reference 'članu IV.6.18.a' by 'članu IV.A.18' (printed here as "
+            "'članu IV. 6.', line break, '18.a.'); CXXVII replaces in čl. VI.C item 6) (cited 'VI.C.6') 'u skladu sa postupkom "
+            "predviđenim u članu IV.A.18.a) tač. 5. do 8. ovog Ustava' by 'u skladu s postupkom predviđenim u članu "
+            "IV.A.18., stavovima (7) do (10) ovog Ustava'; CXXVIII makes čl. IX.7 st. (1) and adds st. (2) (latest "
+            "census for the House of Peoples); CXXIX adds čl. IX.11g (transitional: Constitutional Court vacancies "
+            "in 2022); CXXX adds čl. IX.11h (rules of procedure and youth participation within one year).",
+            "Map, Amendment CXXXI (31/23; Decision 09/23 čl. 3: in force 1 May 2024): replaces čl. IV.B.5 st. (1) "
+            "and (2) (appointment of the Government within 30 days of the election of the President and "
+            "Vice-Presidents), adds st. (3)–(7) (deadlock procedure, early elections), former st. (3) becomes st. "
+            "(8).",
             "Articles are numbered anew in each chapter and lettered section and are cited 'član IV.B.7' (chapter, "
             "section letter, article); the ids follow that ('čl. IV.B.7', 'čl. I.1', 'čl. IX.11f'). Numbered "
             "subsections ('3. Podjela izvršnih nadležnosti') are kept in 'section' and are not part of the id, "

@@ -12,6 +12,15 @@ Gazette tables of contents (state, FBiH, Kanton Sarajevo) are read with
 issue whose page lists no act is checked in its free PDF; where that PDF needs a subscription or
 is missing, the script prints the issue as UNCHECKED.
 
+## Note (MH-59, 2026-12-14): FBiH Constitution before 2008
+
+Round 3 read the FBiH act lists from 2008. The HR's Decision 06/22 lists the Constitution's gazettes, among them
+**32/07**, which the House of Representatives' consolidated text does not: the HR's Decision 44/07 correcting the
+first sentence of čl. VI.C st. 7 (Službene novine FBiH 32/07, 16. 5. 2007; `gazette_toc.py --gazette fbih --from 2007
+--to 2007 --match USTAV`). It is now ingested with 06/22 and 09/23 as acts of their own and mapped in the
+Constitution's `meta.json`. The rest of the HR's list matches the text's footnote (which also names 60/02). Older
+FBiH act lists (before 2007) were not read.
+
 ## Round 3 (MH-141, 2026-12-13)
 
 Run on the day the nine acts were ingested; it closes the gaps the ingest sessions left (FBiH
