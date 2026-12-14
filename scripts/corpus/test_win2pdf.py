@@ -1,0 +1,69 @@
+"""Offline tests for win2pdf.py and the outline hook of pdf_text.py: python3 -m unittest discover -s scripts/corpus"""
+import unittest
+
+import pdf_text
+import win2pdf
+from pdf_text import Piece
+
+
+def box(n: int, x0: float, y0: float, x1: float, y1: float) -> list[tuple[float, float]]:
+    """A closed subpath of n points inside the box (only the point count and the extent matter)."""
+    corners = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+    return [corners[i % 4] for i in range(n)]
+
+
+SIZE = 10.0
+C_BASE = box(21, 0, 0, 5, 5.4)            # lower-case c, x-height 0.54 em
+CARON = box(8, 1, 6.4, 4, 7.3)            # above it
+
+
+class Outline(unittest.TestCase):
+    def test_letters_by_point_counts(self):
+        self.assertEqual(win2pdf.outline([CARON, C_BASE], SIZE), "č")
+        self.assertEqual(win2pdf.outline([box(5, 2, 6.4, 4, 7.3), C_BASE], SIZE), "ć")
+        self.assertEqual(win2pdf.outline([CARON, box(35, 0, 0, 4.4, 5.4)], SIZE), "š")
+        self.assertEqual(win2pdf.outline([box(10, 1, 1, 3, 5), box(23, 0, 0, 5.5, 7.3)], SIZE), "đ")
+
+    def test_diacritic_must_be_above(self):
+        self.assertEqual(win2pdf.outline([box(8, 1, 0, 4, 1), C_BASE], SIZE), win2pdf.UNKNOWN)
+
+    def test_unknown_path(self):
+        self.assertEqual(win2pdf.outline([box(17, 0, 0, 7, 7)], SIZE), win2pdf.UNKNOWN)
+
+    def test_quotation_marks(self):
+        # Opening “: flat bottom, tail rising to the right; closing ”: square top, tail down to a point at the left.
+        opening = [(1, 0), (3, 0), (3, 1), (2.5, 2.4), (2, 2.2), (1.5, 1.5), (1, 1), (1, 0.5), (1, 0.2), (1, 0)]
+        closing = [(1.2, 2.4), (3, 2.4), (3, 1.5), (2.5, 0.6), (0.8, 0), (1.4, 0.7), (1.8, 1.2), (1.2, 1.4), (1.2, 2), (1.2, 2.4)]
+        shift = [(x + 3, y) for x, y in opening]
+        self.assertEqual(win2pdf.outline([opening, shift], SIZE), ("“", 0.45))
+        self.assertEqual(win2pdf.outline([closing, [(x + 3, y) for x, y in closing]], SIZE), ("”", 0.45))
+        self.assertEqual(win2pdf.outline([closing], SIZE), ("’", 0.45))
+
+
+class Hook(unittest.TestCase):
+    def reader(self):
+        reader = pdf_text.PageReader(None, win2pdf.outline)
+        reader.pieces = [Piece(0, 5, 100, SIZE, "Helvetica", "B"), Piece(5, 8, 100, SIZE, "Helvetica", "r")]
+        return reader
+
+    def test_letter_joins_the_line(self):
+        reader = self.reader()
+        reader.outline_piece([[(x + 8, y + 100) for x, y in CARON], [(x + 8, y + 100) for x, y in C_BASE]], [])
+        reader.pieces.append(Piece(13, 18, 100, SIZE, "Helvetica", "k"))
+        self.assertEqual(pdf_text.to_lines(reader.pieces)[0].text, "Brčk")
+
+    def test_line_start_letter_takes_its_own_baseline(self):
+        # A capital drawn at the start of the next line (88): placed there, not on the line of the last glyph.
+        reader = self.reader()
+        cap = [box(8, 2, 8.8, 5, 9.6), box(20, 0, 0, 7, 7.4)]
+        reader.outline_piece([[(x, y + 88) for x, y in sub] for sub in cap], [])
+        reader.pieces.append(Piece(7, 10, 88, SIZE, "Helvetica", "l"))
+        self.assertEqual([line.text for line in pdf_text.to_lines(reader.pieces)], ["Br", "Čl"])
+
+    def test_without_outline_paths_are_ignored(self):
+        reader = pdf_text.PageReader(None)
+        self.assertIsNone(reader.outline)
+
+
+if __name__ == "__main__":
+    unittest.main()

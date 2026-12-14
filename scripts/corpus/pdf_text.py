@@ -92,10 +92,15 @@ def translate(tx, ty, m):
 class PageReader:
     """Interprets a page's content stream (and its form XObjects) into Pieces."""
 
-    def __init__(self, reader: pypdf.PdfReader):
+    def __init__(self, reader: pypdf.PdfReader, outline=None):
         self.reader = reader
         self.fonts: dict = {}
         self.pieces: list[Piece] = []
+        # outline(subpaths, size) -> str | (str, rise) | None: reads a filled path drawn between glyphs as a
+        # letter (Win2PDF draws letters its fonts lack as outlines: win2pdf.py). subpaths are point lists in
+        # page space (y up), size the font size of the last glyph drawn. The letter's baseline is its lowest
+        # point, or `rise` em below it (quotation marks). None (the default): paths are ignored.
+        self.outline = outline
 
     def font(self, resources, name):
         """(identity, Font) of a font resource; None (its text is skipped) if it cannot be read."""
@@ -129,6 +134,11 @@ class PageReader:
         stack = []
         tm = tlm = IDENTITY
         spans: list = []   # marked-content stack: None, or [actual_text, pieces drawn inside]
+        subpaths: list = []   # the path under construction (only kept when self.outline is set)
+
+        def point(x, y):
+            m = gs["ctm"]
+            return (x * m[0] + y * m[2] + m[4], x * m[1] + y * m[3] + m[5])
 
         def show(data):
             nonlocal tm
@@ -157,6 +167,17 @@ class PageReader:
                     self.pieces.append(piece)
 
         for operands, op in operations:
+            if self.outline is not None and op in (b"m", b"l", b"c", b"v", b"y", b"h", b"n", b"f", b"F", b"f*"):
+                if op == b"m":
+                    subpaths.append([point(float(operands[0]), float(operands[1]))])
+                elif op in (b"l", b"c", b"v", b"y") and subpaths:
+                    subpaths[-1].append(point(float(operands[-2]), float(operands[-1])))
+                elif op == b"n":
+                    subpaths = []
+                elif op in (b"f", b"F", b"f*"):
+                    self.outline_piece(subpaths, spans)
+                    subpaths = []
+                continue
             if op == b"q":
                 stack.append(dict(gs))
             elif op == b"Q":
@@ -215,6 +236,18 @@ class PageReader:
                     matrix = tuple(float(x) for x in xobject.get("/Matrix", IDENTITY))
                     inner = ContentStream(xobject, self.reader).operations
                     self.run(inner, xobject.get("/Resources") or resources, mult(matrix, gs["ctm"]), depth + 1)
+
+    def outline_piece(self, subpaths, spans):
+        """A Piece for a filled path that self.outline reads as a letter, placed where the path is drawn."""
+        if not subpaths or not self.pieces or any(s is not None for s in spans):
+            return
+        last = next((p for p in reversed(self.pieces) if p.text.strip()), self.pieces[-1])
+        text = self.outline(subpaths, last.size)
+        if text:
+            text, rise = text if isinstance(text, tuple) else (text, 0.0)
+            xs = [x for sub in subpaths for x, _ in sub]
+            ys = [y for sub in subpaths for _, y in sub]
+            self.pieces.append(Piece(min(xs), max(xs), min(ys) - rise * last.size, last.size, last.font, text))
 
     def actual_text(self, operands, resources):
         if len(operands) < 2:
@@ -432,11 +465,11 @@ def paragraphs(pages: list[list[Line]], protect=None, item=ITEM) -> list[str]:
     return [text.replace(SOFT_HYPHEN, "") for text in out]
 
 
-def page_lines(raw: bytes, space_gap: float = SPACE_GAP) -> list[tuple[float, float, list[Line]]]:
+def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None) -> list[tuple[float, float, list[Line]]]:
     reader = pypdf.PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:
         reader.decrypt("")
-    interpreter = PageReader(reader)
+    interpreter = PageReader(reader, outline)
     pages = []
     for page in reader.pages:
         box = page.mediabox
