@@ -41,7 +41,35 @@ def render(findings: list[dict]) -> str:
     rejected = [f for f in findings if f["status"] == "rejected"]
     if rejected:
         out += ["## Rejected candidates", ""] + [f"- {f['id']} {f['title']}: {f['rejected_reason']}" for f in rejected] + [""]
+    out += render_lint()
     return "\n".join(out)
+
+
+CATEGORY = {"broken_internal_ref": "broken internal reference", "ref_to_deleted": "reference to a deleted provision",
+            "broken_external_ref": "broken reference to another act"}
+
+
+def render_lint() -> list[str]:
+    path = ROOT / "findings" / "lint.json"
+    entries = json.loads(path.read_text(encoding="utf8")) if path.exists() else []
+    out = ["## Mechanical errors", "",
+           "Cross-references whose target does not exist in the text, found by `scripts/lint/run.py` "
+           "(`findings/lint.json`). Each has a Lean theorem (`BihLaw/Lint/Generated/`) proving, from the article list "
+           "and paragraph counts copied from `articles.jsonl`, that the target is not there. *Probable* means the "
+           "count rests on unnumbered paragraphs, our own consolidation, or a reference that names no act.", ""]
+    if not entries:
+        return out + ["None yet.", ""]
+    total = Counter(e["category"] for e in entries)
+    out += ["Total: " + " · ".join(f"{CATEGORY[k]}: **{v}**" for k, v in sorted(total.items())), ""]
+    for act in sorted({e["act"] for e in entries}):
+        mine = [e for e in entries if e["act"] == act]
+        counts = Counter(e["category"] for e in mine)
+        out += [f"### corpus/{act}", "", " · ".join(f"{CATEGORY[k]}: {v}" for k, v in sorted(counts.items())), ""]
+        for e in mine:
+            out += [f"- {e['id']} ({e['certainty']}) {e['article']}: \u201c{e['quote']}\u201d \u2192 {e['target']}. "
+                    f"{e['evidence']} Lean: `{e['lean']}`"]
+        out += [""]
+    return out
 
 
 def main() -> int:

@@ -27,7 +27,8 @@ is the plan those sessions follow.
    banking and AML → health insurance → pensions → inheritance and property → education.
    A sweep covers the domain's main law at every level (state, FBiH, RS, Brčko) and its main
    implementing bylaws, and runs as these issues:
-   1. *Ingest <domain>*: acts into `corpus/`, `corpus/INDEX.md` updated.
+   1. *Ingest <domain>*: acts into `corpus/`, `corpus/INDEX.md` updated, and the cross-reference linter run on
+      them (`python3 scripts/lint/run.py`, `docs/method.md` "Mechanical errors"), its new entries committed.
    2. *Extract norms <domain>*: `norms.jsonl` per act.
    3. *Find candidates <domain>*: within each act, act vs its bylaws, act vs its
       amendments, entity vs state where the state law binds. Candidates into `findings.json`.

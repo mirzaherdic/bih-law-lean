@@ -277,3 +277,41 @@ The Brčko Statute grants District residents the right to choose and change thei
 - BIH-0041 Party who moved during the procedure without notice: service by posting, deemed after 8 days (čl. 84 st. 2–3) vs temporary representative where the residence cannot be found (čl. 73 st. 2): Resolved by settled principle: čl. 84 covers only a party or legal representative who changed residence during the procedure in breach of the duty to report it, a strict subset of the cases of čl. 73 st. 2, so it is the special rule and governs that case.
 - BIH-0042 Appeal against first-instance decisions of republic administrative bodies only where a law provides it (čl. 212 st. 1) vs the ministry decides appeals against first-instance decisions of republic administrations (čl. 213 st. 4, 50/10): No conflict: čl. 213 st. 4 is a competence rule (who decides an appeal), not a permission to appeal; it applies to the appeals that are admissible, under čl. 212 st. 1 or another law, and čl. 212 st. 1 is in turn the special rule on admissibility, in line with čl. 12 st. 2 ('Ako nema organa uprave drugog stepena, žalba protiv prvostepenog rešenja može se izjaviti samo kad je to zakonom predviđeno'). Whether a 'republička uprava' is a 'republički organ uprave' (Zakon o republičkoj upravi, not in the corpus) does not change this.
 - BIH-0043 Unpaid coercive fine: proposal to the Tax Administration for compulsory collection (čl. 269 st. 5, 50/10) vs judicial enforcement of monetary obligations (čl. 260 st. 2) and fines enforced by the bodies competent for fines (čl. 266 st. 1): Resolved by the special rule: čl. 269 st. 5 governs precisely the unpaid coercive fines of čl. 269 st. 3 and prevails over the general rules on monetary obligations (čl. 260 st. 2) and on fines under the act (čl. 266 st. 1); it may also name the very body čl. 266 st. 1 refers to (the RS law on enforcing fines is not in the corpus).
+
+## Mechanical errors
+
+Cross-references whose target does not exist in the text, found by `scripts/lint/run.py` (`findings/lint.json`). Each has a Lean theorem (`BihLaw/Lint/Generated/`) proving, from the article list and paragraph counts copied from `articles.jsonl`, that the target is not there. *Probable* means the count rests on unnumbered paragraphs, our own consolidation, or a reference that names no act.
+
+Total: broken internal reference: **7**
+
+### corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00001 (certain) čl. 85: “člana 31 stava 3 ovog zakona” → čl. 31 st. 3. brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine čl. 31 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine.lint_00001`
+
+### corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine
+
+broken internal reference: 3
+
+- LINT-00002 (probable) čl. 281: “(član 280, stav 4)” → čl. 280 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 280 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00002`
+- LINT-00003 (probable) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00003`
+- LINT-00004 (probable) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004`
+
+### corpus/state/izborni-zakon-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00005 (probable) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
+
+### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00006 (certain) čl. 73: “člana 95. stav 4. ovoga zakona” → čl. 95 st. 4. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006`
+
+### corpus/state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00007 (certain) čl. 26: “članu 2. st. (2) i (3) ovog zakona” → čl. 2 st. 3. state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007`

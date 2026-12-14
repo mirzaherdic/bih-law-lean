@@ -58,6 +58,10 @@ python3 scripts/check_findings.py
 python3 scripts/render_report.py && python3 scripts/render_report.py --check
 ```
 
+For ingest issues (and any issue that changes `articles.jsonl`), first run
+`python3 scripts/lint/run.py --issue <ISSUE-ID> <jurisdiction>/<act-slug> …` on the acts you ingested or changed,
+read each new entry against `articles.jsonl`, and commit the new entries with their generated Lean files.
+
 Then reread every finding you added or changed against the corpus text: act, article,
 gazette, quote, and that `applies` encodes all of the article's conditions.
 
