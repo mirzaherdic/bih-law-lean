@@ -237,6 +237,12 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   "stav (1).", "tačka g).", "stav. 4.", "čl. 60. do. 62."); "f)i g)"; a line break right after "do" ("čl. 80. do\n86.");
   ranges with "od … do" ("tačke od 6. do 11.", "člana 81. do člana 85."); ", odnosno" between groups; a point number
   in quotation marks ("tačkama 1, 6 i “10”"). Other separators still stay on one line.
+- A keyword repeated after a list separator ("," / "i" / "ili" / "odnosno") starts a new chain (MH-273): "člana 7.2a,
+  člana 7.3 stav (1) tačka 3) i 7)" is čl. 7.2a and čl. 7.3 st. 1 t. 3 and 7, not points of both articles (Izborni
+  zakon BiH čl. 6.4, 6.6). A repeated article keeps no lower levels; a repeated paragraph or point keeps the levels
+  above it ("članom 179. stav 1. tačka 2) i stav 2." is st. 2 of čl. 179). A chain that begins below the article keeps
+  one list when its first keyword repeats ("stava 1. i stava 2. člana 5.": the article that follows is the article of
+  both paragraphs).
 - Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262, MH-269). A
   paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
   "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among

@@ -215,12 +215,17 @@ class Parser:
                 cur = subs[-1]
                 listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+|odnosno\s+)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
                 if kind in cur:
-                    if last == kind and listed:
+                    # A keyword met again after a list separator starts a new sub-chain: parse_group reads a plain list
+                    # ("člana 5., 6. i 7.") itself and stops only before a keyword, so the repetition marks a new
+                    # chain. "člana 7.2a, člana 7.3 stav (1) tačka 3)" (Izborni zakon BiH čl. 6.4, MH-273): the
+                    # paragraph and points belong to čl. 7.3 alone. A chain that begins below the article keeps one
+                    # list ("stava 1. i stava 2. člana 5.": the article that follows is the article of both).
+                    if last == kind and listed and kind != "art" and next(iter(cur)) == kind:
                         cur[kind].items += grp.items
                         cur[kind].ranges += grp.ranges
                     elif listed:
                         # "članom 179. stav 1. tačka 2) i stav 2.": a lower level repeated after a chain that began
-                        # higher up keeps the higher groups (stav 2 of čl. 179)
+                        # higher up keeps the higher groups (stav 2 of čl. 179); a repeated article keeps nothing
                         first = next(iter(cur))
                         keep = {k: v for k, v in cur.items() if LEVEL[k] < LEVEL[kind]} if LEVEL[first] < LEVEL[kind] else {}
                         subs.append({**keep, kind: grp})
