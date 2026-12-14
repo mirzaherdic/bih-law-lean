@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o zaštiti stanovništva od zaraznih bolesti",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 29/05",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_zastiti_stanovnistva_od_zaraznih_bolesti__29-05.pdf",
+    "https://fmoh.gov.ba/zakoni/9/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti"
+  ],
+  "fetched_at": "2026-12-14T21:30:51Z",
+  "consolidated": false,
+  "articles": 74,
+  "published": {
+    "issue": "29/05",
+    "date": "2005-05-18",
+    "source": "act list of Službene novine FBiH 29/05 on sluzbenilist.ba (gazette_toc.py)"
+  },
+  "notes": [
+    "Text: the Federal Ministry of Health (Federalno ministarstvo zdravstva, fmoh.gov.ba), which administers the law, posts it on its page 'Zakon o zaštiti stanovništva od zaraznih bolesti' as a PDF with a text layer headed '(„Službene novine Federacije BiH, br. 29/05)', with the President's decree of 11 May 2005 (Broj 01-02-171/05). Not the gazette page: the act texts and issue PDFs of Službene novine FBiH need a subscription and were not read. No other official text was found (fbihvlada.gov.ba's law register starts in 2019). (MH-283)",
+    "Amendments: the act lists of Službene novine FBiH 2001–2026 (to 97/26; gazette_toc.py --match \"ZARAZNIH\"; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004–005 unchecked) list this law in 29/05 (18. 5. 2005) and no act amending it; the Ministry's page lists none either. Read as in force as published in 29/05.",
+    "Joined by scripts/corpus/fbih_infectious.py after splitting (the splitter reads list items that begin with a capital letter or carry no dot as paragraphs): čl. 8, the table of diseases (R.B, ŠIFRA, BOLEST and the Latin name, items 1–84), one entry per line as the PDF's text layer lays the table out, with the sentence introducing it in paragraph 1; čl. 9, items 'A. opće mjere,', 'B. posebne mjere,', 'C. ostale mjere.' in paragraph 1; čl. 13, item '1 epidemiološko izviđanje i osmatranje terena;' (printed without a dot after the number) in paragraph 1; čl. 72, the three repealed acts in paragraph 1.",
+    "Section titles printed after čl. 45, 46 and 47 ('9. Karantin, kućna izolacija i zdravstveni nadzor', 'a - Karantin', 'b - Kućna izolacija', 'c - Zdravstveni nadzor') were read by the splitter as paragraphs of those articles; they are the sections of čl. 46, 47 and 48.",
+    "Kept as published: 'STANOVNIŠVA' in the title of chapter IV, 'unutrašnih' (čl. 62), 'prizvodnju' and 'dizanterija' (čl. 36), 'betahemalitički' (čl. 34, 36), 'Ovim Zakonom' and other capitalised 'Zakon'.",
+    "Characters the PDF's fonts map to wrong code points were corrected: 'ţ' to 'ž' (163×), 'Ţ' to 'Ž' (9×), 'ĉ' to 'č' (381×), 'Ĉ' to 'Č' (88×), 'Ċ' to 'đ' (97×), '' to '•' (40×), '\\' to 'Đ' (1×).",
+    "Line break inside a sentence removed: 'io od zarazne bolesti iz člana' / '8. ovog Zakona, dužna je o tom'.",
+    "Extracted line '6. Dezinfekcija, dezinsekcija i deratizacija Član 23.' replaced by '6. Dezinfekcija, dezinsekcija i deratizacija' / 'Član 23.' (1×).",
+    "Extracted line 'Predsjedavajući Doma naroda Parlamenta Federacije BiH' removed (1×).",
+    "Extracted line 'Slavko Matić, s.r.' removed (1×).",
+    "Extracted line 'Predsjedavajući Predstavničkog doma Parlamenta Federacije BiH' removed (1×).",
+    "Extracted line 'Muhamed Ibrahimović, s.r.' removed (1×)."
+  ]
+}

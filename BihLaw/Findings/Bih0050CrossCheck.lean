@@ -76,6 +76,20 @@ reconciling rule settles it; *lex superior* decides for the law (`law_prevails`)
   read to make the decree yield to the Zakon o radu, the express rule would settle the collision
   in the law's favour, which leaves the decree's tač. b inapplicable and the same defect (a decree
   provision the law does not allow) described from the other side.
+
+**Tač. c and d (added in MH-283, after MH-280).** The laws tač. c and d point to were ingested and
+read in full: the Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba
+(41/01, 22/05, 9/08), the Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i
+drugih nesreća (39/03, 22/06, 43/10; its čl. 3 tač. 3 counts "rat, vanredno stanje" among the
+"druge nesreće") and the Zakon o zaštiti stanovništva od zaraznih bolesti (29/05). None says how a
+hiring is made or dispenses with an advertisement: the disaster law's engagement of citizens by the
+civil-protection staffs (čl. 175) and the infectious-diseases law's "uvođenje radne obaveze
+zdravstvenim radnicima i angažiranje drugih građana" (čl. 49 st. 1 tač. 1) and "obavezno
+učestvovanje … u suzbijanju bolesti" (čl. 54 st. 2 tač. 5) are public duties, not a "prijem u radni
+odnos". No FBiH law on a state of emergency was found (act lists of Službene novine FBiH 2001–2026;
+the FBiH Constitution has no such provision). So `otherLawProvides := false` holds in the cases of
+tač. c and d too, and the decree's scope now includes them: `collide_tac_c` and `collide_tac_d` (each
+kind of declared state). `conflict` keeps its witness (tač. b), which meets none of the new cases.
 -/
 
 namespace BihLaw.Findings.Bih0050CrossCheck
@@ -99,6 +113,16 @@ inductive Employer where
   | other
   deriving Repr, DecidableEq
 
+/-- A state declared by the competent institutions (decree čl. 5 tač. d): "proglašenog stanja prirodne
+ili druge nesreće ili epidemije zarazne bolesti u Federaciji, kao i … vanrednog stanja u Federaciji,
+proglašenog od strane nadležnih institucija" (added in MH-283). -/
+inductive Declared where
+  | none
+  | disaster
+  | epidemic
+  | stateOfEmergency
+  deriving Repr, DecidableEq
+
 /-- A hiring ("prijem u radni odnos").
 
 * `employer`: who hires.
@@ -112,7 +136,12 @@ inductive Employer where
 * `fixedTerm`, `months`, `firstThisYearForPost`: the hiring is for a fixed term of so many months,
   the first such hire without advertisement for that post in the calendar year (decree čl. 5 tač. b).
 * `surplusWithinConcern`: a worker employed for an indefinite term in a company of the same concern,
-  taken over under a programme for surplus workers (decree čl. 5 tač. e). -/
+  taken over under a programme for surplus workers (decree čl. 5 tač. e).
+* `employmentProgramme`: the hiring is under an employment programme of a public employment service,
+  carried out under the Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih
+  osoba (decree čl. 5 tač. c; added in MH-283).
+* `declared`: the hiring falls in a declared state of tač. d, `months` then counting the fixed terms
+  for the post in total ("najdalje do 12 mjeseci ukupno"; added in MH-283). -/
 structure Hiring where
   employer : Employer
   civilServiceRules : Bool
@@ -122,6 +151,8 @@ structure Hiring where
   months : Nat
   firstThisYearForPost : Bool
   surplusWithinConcern : Bool
+  employmentProgramme : Bool
+  declared : Declared
   deriving Repr, DecidableEq
 
 /-- How the hiring is done: after the mandatory public advertisement, or without it. -/
@@ -167,16 +198,20 @@ def lawAdvert : Norm Hiring Procedure :=
     yields := fun src => src.rank ≠ .bylaw ∧ src.act ≠ lawAct,
     deontic := .duty fun _ p => p.advertised = true }
 
-/-- The cases of čl. 5 tač. b and e modelled. -/
+/-- The cases of čl. 5 tač. b, c, d and e modelled. -/
 def exemptCase (h : Hiring) : Prop :=
   (h.fixedTerm = true ∧ h.months ≤ 6 ∧ h.firstThisYearForPost = true) ∨
+    (h.fixedTerm = true ∧ h.employmentProgramme = true) ∨
+    (h.fixedTerm = true ∧ h.months ≤ 12 ∧ h.declared ≠ .none) ∨
     h.surplusWithinConcern = true
 
-/-- Decree čl. 5 tač. b, e. Conditions: an employer of čl. 1 st. 1, not one where civil-service rules
+/-- Decree čl. 5 tač. b-e. Conditions: an employer of čl. 1 st. 1, not one where civil-service rules
 govern hiring (st. 2), no special regulation providing otherwise (st. 1, "osim ako posebnim
 propisom nije drugačije određeno", also as `yields` to regulations other than the Zakon o radu
 and the decree), and the case of tač. b ("na određeno vrijeme najdalje do šest mjeseci,
-jednokratno u toku jedne kalendarske godine za konkretno radno mjesto") or tač. e. Permission:
+jednokratno u toku jedne kalendarske godine za konkretno radno mjesto"), tač. c ("na određeno vrijeme
+po programima zapošljavanja javnih službi za zapošljavanje"), tač. d ("na određeno vrijeme najdalje do
+12 mjeseci ukupno, za vrijeme proglašenog …") or tač. e. Permission:
 "prijem u radni odnos vrši se bez provedene procedure obaveznog javnog oglašavanja". -/
 def decreeNoAdvert : Norm Hiring Procedure :=
   { source := decreeSource,
@@ -192,7 +227,8 @@ advertisement the law makes mandatory. -/
 def witness : Hiring :=
   { employer := .federalPublicInstitution, civilServiceRules := false, otherLawProvides := false,
     specialRegulationProvides := false, fixedTerm := true, months := 4,
-    firstThisYearForPost := true, surplusWithinConcern := false }
+    firstThisYearForPost := true, surplusWithinConcern := false, employmentProgramme := false,
+    declared := .none }
 
 /-- The law does not give way to the decree (a bylaw), and the decree does not give way to the
 Zakon o radu (not a "poseban propis"); different ranks, so no reconciling rule settles it. -/
@@ -223,10 +259,43 @@ in which the Federation holds a majority, without advertisement. -/
 def witnessE : Hiring :=
   { employer := .federalMajorityCompany, civilServiceRules := false, otherLawProvides := false,
     specialRegulationProvides := false, fixedTerm := false, months := 0,
-    firstThisYearForPost := false, surplusWithinConcern := true }
+    firstThisYearForPost := false, surplusWithinConcern := true, employmentProgramme := false,
+    declared := .none }
 
 theorem collide_tac_e : Collide decreeNoAdvert lawAdvert witnessE :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr rfl⟩,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr (Or.inr (Or.inr rfl))⟩,
+    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+    ⟨false⟩, rfl, fun h => by cases h⟩
+
+/-- Tač. c collides too: a public enterprise founded by the Federation hires an unemployed person for
+nine months (beyond tač. b) under a public employment service's programme, without advertisement.
+The Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba says nothing on
+how such a hire is made (MH-280), so no other law provides otherwise. -/
+def witnessC : Hiring :=
+  { employer := .federalPublicInstitution, civilServiceRules := false, otherLawProvides := false,
+    specialRegulationProvides := false, fixedTerm := true, months := 9,
+    firstThisYearForPost := false, surplusWithinConcern := false, employmentProgramme := true,
+    declared := .none }
+
+theorem collide_tac_c : Collide decreeNoAdvert lawAdvert witnessC :=
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr (Or.inl ⟨rfl, rfl⟩)⟩,
+    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+    ⟨false⟩, rfl, fun h => by cases h⟩
+
+/-- Tač. d collides too, in each declared state: a federal agency hires a person for ten months
+(beyond tač. b) during a declared disaster, epidemic of an infectious disease or state of emergency,
+without advertisement. Neither the disaster law (MH-280) nor the infectious-diseases law (MH-283)
+says how a hiring is made then, and no FBiH law on a state of emergency was found, so no other law
+provides otherwise. -/
+def witnessD (d : Declared) : Hiring :=
+  { employer := .federalAgency, civilServiceRules := false, otherLawProvides := false,
+    specialRegulationProvides := false, fixedTerm := true, months := 10,
+    firstThisYearForPost := false, surplusWithinConcern := false, employmentProgramme := false,
+    declared := d }
+
+theorem collide_tac_d (d : Declared) (hd : d ≠ .none) :
+    Collide decreeNoAdvert lawAdvert (witnessD d) :=
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr (Or.inr (Or.inl ⟨rfl, show 10 ≤ 12 by decide, hd⟩))⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
     ⟨false⟩, rfl, fun h => by cases h⟩
 
