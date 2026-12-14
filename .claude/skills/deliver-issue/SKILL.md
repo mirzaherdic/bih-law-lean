@@ -40,8 +40,9 @@ The issue is one stage from `docs/roadmap.md`. For each kind:
 - **Find candidates**: compare norms whose situations can overlap (same addressee and action,
   compatible conditions). Read definitions, scope and transitional articles first. Add
   `candidate` findings with all fields; drop pairs that are only FBiH/RS divergences.
-- **Certify**: for each candidate, formalize and prove it (`docs/method.md`), or set it to
-  `rejected` with the reason. At most 5 per issue; leave the rest as candidates. A proven
+- **Certify**: for each candidate, formalize and prove it as a `GenuineConflict`
+  (`BihLaw/Defeasible.lean`, `docs/method.md`), or set it to `rejected` with the reason (a
+  `Settled` theorem where *lex specialis*, *posterior* or an express clause decides it). At most 5 per issue; leave the rest as candidates. A proven
   finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …" issue for the
   findings you proved (`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `docs/method.md`
   "Cross-check"). Never set `certified` yourself.

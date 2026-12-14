@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0022: the death penalty in the RS Constitution vs Protocol 13 (BiH Constitution čl. II st. 2)
@@ -93,5 +94,48 @@ leaves no wartime exception, so every case RS čl. 11 st. 2 permits is a conflic
 theorem conflict_everywhere (s : Case) (_ : rsDeathPenalty.applies s) :
     ∃ c, rsDeathPenalty.allows s c ∧ ¬ protocol13.compliant s c :=
   ⟨⟨true⟩, rfl, by simp [protocol13]⟩
+
+/-! ## As a genuine conflict (MH-261)
+
+The same two norms in `BihLaw.Defeasible`, with one piece of priority data: BiH Constitution
+čl. II st. 2, "Ovi akti imaju prioritet nad svim ostalim zakonima", gives the Convention and its
+protocols priority over the law of the entities (with čl. III st. 3 tač. b, under which the BiH
+Constitution supersedes entity constitutional provisions not in accordance with it). -/
+
+def rsNorm : Norm Case Conduct := rsDeathPenalty.toNorm
+
+def protocol13Norm : Norm Case Conduct :=
+  { protocol13.toNorm with outranks := fun src => src.jurisdiction ≠ .state }
+
+/-- RS and the state are different legal orders, so neither *lex specialis* nor *lex posterior*
+reconciles the two, and neither norm gives way to the other: the collision `conflict` proves is
+genuine. -/
+theorem genuine : GenuineConflict rsNorm protocol13Norm := by
+  obtain ⟨s, hc⟩ := (permissionConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+
+/-- Lean also tells which norm an RS court must apply: Protocol 13, by the priority clause of
+čl. II st. 2 (*lex superior*); RS čl. 11 st. 2 is unconstitutional where it allows the penalty,
+which is the defect the finding reports. -/
+theorem protocol13_applies (s : Case) (hs : rsDeathPenalty.applies s) :
+    Prevails protocol13Norm rsNorm s := by
+  have hrs : Jurisdiction.rs ≠ Jurisdiction.state := fun h => Jurisdiction.noConfusion h
+  have hord : ¬ SameOrder rsNorm protocol13Norm := fun h => hrs h
+  refine ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl hs,
+    ⟨.superior, Or.inr (Or.inr hrs), fun h => h⟩, ?_⟩
+  intro β hp
+  cases β with
+  | specialis => exact hord hp.1
+  | posterior => exact hord hp.1
+  | express =>
+    cases hp with
+    | inl h => exact h
+    | inr h => exact hord h.2.1
+  | superior =>
+    obtain ⟨h, _⟩ := hp
+    rcases h with ⟨h, _⟩ | ⟨h, _⟩ | h
+    · exact hord h
+    · exact hrs h
+    · exact h
 
 end BihLaw.Findings.Bih0022

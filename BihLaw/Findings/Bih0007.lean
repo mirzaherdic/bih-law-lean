@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0007: coercive fines, 'strožija' measure (st. 2) vs fines 'u istom iznosu' (st. 3)
@@ -83,5 +84,20 @@ theorem conflict_everywhere (s : Round) (_ : sameAmount.applies s) (c : Conduct)
   simp only [sameAmount] at h
   subst h
   simp [stricterMeasure, stricterThan]
+
+/-! ## As a genuine conflict (MH-261)
+
+The same two norms in `BihLaw.Defeasible`, unchanged: no exceptions, no priority data. -/
+
+def sameAmountNorm : Norm Round Conduct := sameAmount.toNorm
+def stricterMeasureNorm : Norm Round Conduct := stricterMeasure.toNorm
+
+/-- No priority rule reconciles st. 3 with st. 2: they are paragraphs of one act (so *lex
+posterior* does not order them), with the same conditions (so neither is *lex specialis*), and
+neither says it prevails or gives way. The collision `conflict` proves is genuine. -/
+theorem genuine : GenuineConflict sameAmountNorm stricterMeasureNorm := by
+  obtain ⟨s, hc⟩ := (permissionConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled_within_act rfl rfl (fun _ => Iff.rfl)
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 end BihLaw.Findings.Bih0007
