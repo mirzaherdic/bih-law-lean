@@ -45,7 +45,12 @@ Decisions of the High Representative amending a constitution are acts of their o
 recitals, `"odluka"` a decision's operative text where it has no numbered articles (otherwise `"čl. 1"` …), `"Amandmani"`
 (with `heading`) the enacting sentence above the amendments, and `"Amandman CX"` each amendment, its instruction and
 quoted text one line per paragraph; they are not applied to the constitution's text, whose `meta.json` notes map each
-amendment to the article it changes. `meta.json` `articles` counts numbered articles only. `meta.json` may carry `notes`: which amendments a
+amendment to the article it changes. `meta.json` `articles` counts numbered articles only. Where a consolidated text
+prints an article's heading with no text and states its repeal only in a footnote (FBiH Constitution čl. IV.A.9, IV.B.6,
+IV.B.8, IV.B.10, V.12, IX.10), `articles.jsonl` keeps the heading with `"paragraphs": []` and `meta.json` carries
+`repealed`: `{"čl. IV.B.6": {"by": "Amendment XLVI", "footnote": "37) Odredbe ovog člana prestale su da važe na osnovu
+Amandmana XLVI."}, …}`, the footnote copied verbatim from the source (MH-271; `fetch_act.py --repealed`, which refuses an
+article that has text). `scripts/lint` reads such an article as deleted, so a reference to it is `ref_to_deleted`. `meta.json` may carry `notes`: which amendments a
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 

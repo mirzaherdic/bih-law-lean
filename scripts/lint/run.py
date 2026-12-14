@@ -8,7 +8,8 @@ Reports cross-references that cannot be right, read from the text alone:
 
 - broken_internal_ref: "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" where the article
   has three paragraphs; "stava 1. tačka g) ovog člana" where st. 1 lists points a) to f);
-- ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)";
+- ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)", or that is printed without
+  text and whose repeal a footnote of the source states, recorded in meta.json 'repealed' (MH-271: FBiH Constitution);
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
 
@@ -54,7 +55,8 @@ class Article:
     paragraphs: list[str]
     count: int           # paragraphs as the act numbers them
     numbered: bool       # every paragraph carries its number, 1..n in order
-    deleted: str | None  # the deletion note when the whole text is "(brisano)" / "(brisan …)"
+    deleted: str | None  # the deletion note when the whole text is "(brisano)" / "(brisan …)", or the footnote
+    repealed: dict | None = None  # meta.json 'repealed' entry (by, footnote) of an article printed without text (MH-271)
     items: list["Items"] = field(default_factory=list)  # the list items of each entry of `paragraphs`
 
 
@@ -193,6 +195,7 @@ class Act:
             if not e["article"].startswith("čl. ") or e["article"] in self.articles:
                 continue
             self.articles[e["article"]] = article_facts(e)
+        apply_repealed(self)
         self.touched = touched_articles(self.rel)
         self.sections = {e["article"]: e["section"] for e in self.entries if e.get("section")}
 
@@ -223,6 +226,18 @@ class Act:
     @property
     def amended_by_us(self) -> bool:
         return self.touched is not None
+
+
+def apply_repealed(act: "Act") -> None:
+    """Marks as deleted the articles meta.json 'repealed' records (MH-271): printed with a heading and no text, their
+    repeal stated only in a footnote of the source (FBiH Constitution čl. IV.B.6, IV.B.8, …). A recorded article that
+    is missing or has text is an error in meta.json."""
+    for ident, rep in act.meta.get("repealed", {}).items():
+        art = act.articles.get(ident)
+        if art is None or any(p.strip() for p in art.paragraphs):
+            raise ValueError(f"{act.rel}: meta.json 'repealed' names {ident}, which "
+                             + ("is not in articles.jsonl" if art is None else "has text"))
+        art.deleted, art.repealed = rep["footnote"], rep
 
 
 def article_facts(e: dict) -> Article:
@@ -512,8 +527,8 @@ class Linter:
                     hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, anchor,
                                            note=read_as))
                 elif not t.paragraphs and ("par" in g or "pt" in g or "al" in g):
-                    # FBiH Constitution čl. IV.B.6, IV.B.8: the heading is kept, the repeal is only in a footnote of
-                    # the source; a paragraph of such an article cannot be checked
+                    # an article printed without text and not recorded in meta.json 'repealed' (MH-271): a
+                    # paragraph of it cannot be checked
                     self.skip(act, citing, para, ch, "paragraph of an article without text")
                 elif len(arts) > 1:
                     if "pt" in g or "al" in g:
@@ -670,6 +685,10 @@ class Linter:
         if t is None:
             evidence = (f"{target_act.rel} has {len(ids)} numbered articles, {ids[0]} to {ids[-1]}, and no {art} "
                         f"(article list: {target_act.rel}/articles.jsonl).")
+        elif t.repealed:
+            evidence = (f"{target_act.rel} {art} is printed with its heading and no text; the source's footnote on it "
+                        f"reads {t.repealed['footnote']!r} (repealed by {t.repealed['by']}; meta.json 'repealed', read "
+                        f"in {target_act.meta['source_urls'][0]}).")
         elif t.deleted:
             evidence = f"{target_act.rel} {art} reads only {t.deleted!r}."
             by = deleting_edit(target_act, art)

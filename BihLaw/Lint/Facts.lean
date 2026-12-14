@@ -14,7 +14,9 @@ generator, and each entry in `findings/lint.json` quotes the citing words verbat
 namespace BihLaw.Lint
 
 /-- One article of an act: its id as in `articles.jsonl` (`"čl. 17a"`, `"čl. IV.B.7"`), the number of paragraphs it
-has as the act numbers them, and whether its whole text is a deletion note ("(brisano)", "(brisan Amandmanom C)"). -/
+has as the act numbers them, and whether it is deleted: its whole text is a deletion note ("(brisano)", "(brisan
+Amandmanom C)"), or it is printed without text and its repeal, stated only in a footnote of the source, is recorded in
+the act's `meta.json` `repealed` (MH-271: FBiH Constitution čl. IV.B.6, IV.B.8, …). -/
 structure ArticleFact where
   id : String
   paragraphs : Nat

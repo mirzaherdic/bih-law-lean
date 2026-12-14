@@ -740,6 +740,19 @@ def raw_name(name: str, content_type: str, raw: bytes) -> str:
     return name
 
 
+def repealed(articles: list[dict], given: list[list[str]]) -> dict:
+    """meta.json 'repealed' (MH-271): {article: {"by": …, "footnote": …}}; each article must be printed without text."""
+    texts = {a["article"]: a["paragraphs"] for a in articles}
+    out = {}
+    for art, by, footnote in given:
+        if art not in texts:
+            raise SystemExit(f"--repealed: no article {art!r} in the text")
+        if any(p.strip() for p in texts[art]):
+            raise SystemExit(f"--repealed: {art} has text; only an article printed without text can be recorded")
+        out[art] = {"by": by, "footnote": footnote}
+    return out
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("url", help="official source URL of the act")
@@ -754,6 +767,10 @@ def main() -> int:
     parser.add_argument("--force", action="store_true", help="overwrite an existing articles.jsonl")
     parser.add_argument("--note", action="append", default=[],
                         help="a note for meta.json (repeatable): which amendments the text includes, checks made, quirks")
+    parser.add_argument("--repealed", nargs=3, action="append", default=[], metavar=("ARTICLE", "BY", "FOOTNOTE"),
+                        help="an article printed without text whose repeal only a footnote of the source states "
+                             "(repeatable, MH-271): its id ('čl. IV.B.6'), the repealing act ('Amendment XLVI') and the "
+                             "footnote copied verbatim; written to meta.json 'repealed' and read by scripts/lint as deleted")
     layout = parser.add_argument_group("layout (constitutions)")
     layout.add_argument("--preamble", metavar="WORDS", default="",
                         help='opening words of the preamble, kept as the entry "preambula"')
@@ -816,6 +833,8 @@ def main() -> int:
     }
     if args.note or fix_notes:
         meta["notes"] = args.note + fix_notes
+    if args.repealed:
+        meta["repealed"] = repealed(articles, args.repealed)
     if (folder / "meta.json").exists():   # a re-fetch keeps the note that norms.jsonl is partial (MH-63)
         old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
         if old.get("norms_partial"):

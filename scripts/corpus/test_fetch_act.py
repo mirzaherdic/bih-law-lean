@@ -179,6 +179,15 @@ class ConstitutionTest(unittest.TestCase):
         self.assertEqual(fetch_act.count_articles(articles), 6)
         self.assertEqual(fetch_act.check_sequence(articles), [])
 
+    def test_repealed_only_for_articles_without_text(self):
+        """--repealed (MH-271): recorded for an article printed without text; refused for one with text or missing."""
+        articles = [{"article": "čl. IV.B.6", "paragraphs": []}, {"article": "čl. IV.B.7", "paragraphs": ["(1) Tekst."]}]
+        self.assertEqual(fetch_act.repealed(articles, [["čl. IV.B.6", "Amendment XLVI", "37) Prestao."]]),
+                         {"čl. IV.B.6": {"by": "Amendment XLVI", "footnote": "37) Prestao."}})
+        for art in ("čl. IV.B.7", "čl. IV.B.9"):
+            with self.assertRaises(SystemExit):
+                fetch_act.repealed(articles, [[art, "Amendment XLVI", "37) Prestao."]])
+
     def test_rs_constitution(self):
         """Unnumbered paragraphs (one per line), chapter titles "I OSNOVNE ODREDBE" and "II LjUDSKA PRAVA",
         a deleted article followed by a chapter title, an extraction artefact removed."""
