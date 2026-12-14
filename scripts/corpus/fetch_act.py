@@ -69,6 +69,8 @@ PARAGRAPH = re.compile(r"^\((\d+)\)\s*")
 NUMBERED_PARAGRAPH = re.compile(r"^\d{1,2}\.\s*[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ„“\"]")
 # List items that stay in their paragraph with --line-paragraphs: "1. odlučuje …", "1) …", "a) …", "- …", "(I) …".
 LIST_ITEM = re.compile(r"^(\d{1,2}\.\s*[a-zа-шčćžšđђјљњћџ]|\d{1,2}\)\s|[a-zа-шђјљњћџ]\)\s|[-–•▪]\s|\([IVX]+\)\s)")
+# A list item ("c. …", "c) …", "1) …"): never part of an article title printed above its heading (titles_above).
+TITLE_STOP_ITEM = re.compile(r"^([a-zа-шčćžšđђјљњћџ][.)]|\d{1,2}\))\s")
 # Signature block after the last article: "Broj 01,02-02-1-1031/23", "PSBiH broj 123/23", "PSBiH, broj 327/09", "Број: …".
 SIGNATURE = re.compile(r"^(PSBiH,?\s+[Bb]roj|Broj|Број|Br\.)\s*:?\s*\S*\d")
 # --qualified-numbers (FBiH Constitution): articles are numbered anew in each chapter ("I.", "II .", "VII") and
@@ -452,16 +454,18 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
 def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
     """For acts that print each article's title above its heading ("Predmet zakona" / "Član 1."; National Assembly
     of RS, MH-240): the lines right above an article heading, back to a line that ends a sentence or list item
-    (".", ":", ";", ","), a division title (GLAVA …, capitals) or another heading, are the article's title, joined
-    by spaces when it is wrapped over two lines. Returns the lines without them and, by the index of each article
-    heading in those lines, its title."""
+    (".", ":", ";", ","), a division title (GLAVA …, capitals), another heading or a list item ("c. obraćanje …",
+    the last item of the article above printed without a full stop, FBiH Zakon o radu čl. 98, MH-277), are the
+    article's title, joined by spaces when it is wrapped over two lines. Returns the lines without them and, by the
+    index of each article heading in those lines, its title."""
     out: list[str] = []
     above: dict[int, str] = {}
     for line in lines:
         if heading_of(line):
             j = len(out)
             while (j > 0 and not re.search(r"[.:;,]$", out[j - 1]) and not is_title(out[j - 1])
-                   and not heading_of(out[j - 1]) and not PARAGRAPH.match(out[j - 1])):
+                   and not heading_of(out[j - 1]) and not PARAGRAPH.match(out[j - 1])
+                   and not TITLE_STOP_ITEM.match(out[j - 1])):
                 j -= 1
             if j < len(out):
                 title = " ".join(out[j:])
