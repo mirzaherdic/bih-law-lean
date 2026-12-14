@@ -7,8 +7,8 @@ compute with. The data itself is generated per act by `scripts/lint/gen_lean.py`
 reported error is a reference (`Ref`) in `BihLaw/Lint/Generated/*.lean`.
 
 Lean checks that the reference cannot be resolved **in these facts**. Whether the facts are the act's text is checked
-by reading `articles.jsonl`: the article list and paragraph counts are copied from it by the generator, and each
-entry in `findings/lint.json` quotes the citing words verbatim.
+by reading `articles.jsonl`: the article list, paragraph counts and list item labels are copied from it by the
+generator, and each entry in `findings/lint.json` quotes the citing words verbatim.
 -/
 
 namespace BihLaw.Lint
@@ -21,27 +21,52 @@ structure ArticleFact where
   deleted : Bool
   deriving Repr, DecidableEq
 
-/-- An act of the corpus: its path under `corpus/` (`"rs/zakon-o-radu"`) and every numbered article, in order. -/
+/-- The kind of a list item (MH-262): a point (tačka) printed with a number ("1)", "1.", "(1)") or a letter ("a)",
+"a.", "(a)"), or an indent (alineja, printed "-", "–", "•"), which is cited by its position. -/
+inductive ItemKind where
+  | number
+  | letter
+  | indent
+  deriving Repr, DecidableEq
+
+/-- The list items of one paragraph (MH-262): the article, the paragraph (1-based: the `n`-th entry of `paragraphs` in
+`articles.jsonl`), the kind of its items and their labels in order ("1", "2", … for numbers; "a", "b", … for letters,
+transliterated from Cyrillic; "1", "2", … by position for indents). Only paragraphs whose items are all of one style
+and regularly labelled are listed; a paragraph with no items, with mixed styles or with irregular labels has none. -/
+structure ItemList where
+  article : String
+  paragraph : Nat
+  kind : ItemKind
+  labels : List String
+  deriving Repr
+
+/-- An act of the corpus: its path under `corpus/` (`"rs/zakon-o-radu"`), every numbered article, in order, and the
+list items of its paragraphs. -/
 structure ActFacts where
   path : String
   articles : List ArticleFact
+  items : List ItemList := []
   deriving Repr
 
-/-- What a reference points to: an article, or a paragraph (1-based) of an article, of the act at `act`. -/
+/-- What a reference points to: an article, a paragraph (1-based) of an article, or an item of a paragraph (a point
+or indent of kind `kind` labelled `label`) of the act at `act`. -/
 inductive Target where
   | article (act : String) (id : String)
   | paragraph (act : String) (id : String) (n : Nat)
+  | point (act : String) (id : String) (n : Nat) (kind : ItemKind) (label : String)
   deriving Repr, DecidableEq
 
 /-- The act a target lies in. -/
 def Target.act : Target → String
   | .article a _ => a
   | .paragraph a _ _ => a
+  | .point a _ _ _ _ => a
 
 /-- The article a target lies in. -/
 def Target.id : Target → String
   | .article _ i => i
   | .paragraph _ i _ => i
+  | .point _ i _ _ _ => i
 
 /-- A reference as printed: the citing act and article, the citing words verbatim, and what they point to. -/
 structure Ref where

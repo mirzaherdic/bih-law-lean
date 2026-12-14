@@ -206,7 +206,7 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
 
 | Category | Example |
 |---|---|
-| `broken_internal_ref` | "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" in an article with three paragraphs |
+| `broken_internal_ref` | "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" in an article with three paragraphs; "stava 1. tačka g) ovog člana" where st. 1 lists points a) to f) |
 | `ref_to_deleted` | a reference to an article whose whole text is "(brisano)" / "(brisan Amandmanom C)" |
 | `broken_external_ref` | "člana 12. Zakona o …" where that act is in `corpus/` (same legal order, title matched exactly) and has no čl. 12 |
 | `impossible_date` | "31. aprila", "30. veljače", "31. априла", "29.02.2019." |
@@ -217,13 +217,27 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   the act's own kind: zakona, statuta, ustava, pravilnika, uredbe, odluke, uputstva, protokola), the exact title of
   another corpus act, or a parenthesis holding nothing but the chain ("(član 49. stav 2.)", as penal provisions
   cite; read as this act and marked `probable`). Everything else is counted as unresolved and never reported.
-- Articles and paragraphs are checked; points (tačka) and indents (alineja) are parsed but not yet checked.
+- Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262). A
+  paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
+  "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among
+  lettered ones, and an indent by its position among the dashes. A point is reported only when the cited paragraph's
+  items are all of that kind, in one style and regularly labelled (1, 2, 3, … or a, b, … from "a" without repeats),
+  and none has the label. Counted as unresolved, never reported: a paragraph with no items, mixed styles (points with
+  sub-points, points with indents), irregular labels, items of the other kind ("tačka b)" into a numbered list), a
+  point of an indent or of several articles or paragraphs at once, and letters in another script than the list (the
+  Izborni zakon BiH prints Cyrillic "с" and "а" among Latin items and citations, which transliteration would read as
+  "s" and "a"). Without a cited paragraph, the point is in the article's only paragraph, or its only paragraph with a
+  list. "stav 2" of an article whose paragraphs are not all numbered is its second entry, and only when the entries
+  match the count; such an entry is `probable`. `python3 scripts/lint/run.py --show points` lists every point
+  reference checked and the list it was read against.
 - Paragraphs are counted as the act numbers them. Where an article's paragraphs are not all numbered, the count is
   the largest any reading of the printed text gives, and the entry is `probable`; so is an entry whose provision
   our own consolidation (`scripts/corpus/amend.py`) edited.
-- Each entry has a Lean certificate: `scripts/lint/gen_lean.py` copies each cited act's article list and paragraph
-  counts into `BihLaw/Lint/Generated/Facts/`, and writes one theorem per entry (`BrokenRef` or `RefToDeleted`,
-  defined in `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. `lake build` checks
+- Each entry has a Lean certificate: `scripts/lint/gen_lean.py` copies each cited act's article list, paragraph
+  counts and list item labels (paragraphs whose items are of one style and regularly labelled) into
+  `BihLaw/Lint/Generated/Facts/`, and writes one theorem per entry (`BrokenRef` or `RefToDeleted`, defined in
+  `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. For a point or indent, `BrokenRef`
+  also states that the cited paragraph lists items of that kind (`Listed`), so the missing label is a missing item. `lake build` checks
   them all; `scripts/check_findings.py` checks that each entry's quote is verbatim and its theorem exists.
 - Dates (`scripts/lint/text.py`): digits with a year ("30.06.2016.") or followed by "tekuće/naredne/… godine", and
   month names in Bosnian, Croatian and Serbian, Latin or Cyrillic, in any case form ("decembra", "prosinca",
