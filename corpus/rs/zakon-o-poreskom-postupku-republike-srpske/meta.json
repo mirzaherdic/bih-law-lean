@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o poreskom postupku Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 78/20, 37/22",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20poreskom%20postupku%20RS_la.zip",
+    "https://web.archive.org/web/20260106203721id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/Zakon%20o%20poreskom%20postupku%20broj%20078%2020%20.pdf",
+    "https://web.archive.org/web/20260106203706id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/Izmjene%20zakona%20o%20poreskom%20postupku%20037%2022%20.pdf",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=poreskom%20postupku",
+    "https://poreskaupravars.org/wp-content/uploads/2026/05/Zakon-o-poreskom-postupku-78-20.pdf",
+    "https://poreskaupravars.org/wp-content/uploads/2026/05/Zakon-i-izmjenama-i-dopunama-zakona-o-poreskom-postupku-37-22.pdf"
+  ],
+  "fetched_at": "2026-12-14T23:23:23Z",
+  "consolidated": false,
+  "articles": 126,
+  "notes": [
+    "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text is the Zakon o poreskom postupku Republike Srpske as published in Službeni glasnik Republike Srpske 78/20 (5 August 2020; in force on the eighth day after publication, čl. 125; it repealed the earlier law 102/11 … 44/16, čl. 124), with the Zakon o izmjenama i dopunama Zakona o poreskom postupku Republike Srpske (37/22, 28 April 2022; in force on the eighth day after publication, its čl. 5) applied by hand (MH-289), as recorded edit by edit in scripts/corpus/amendments/rs-zakon-o-poreskom-postupku-republike-srpske.json and rebuilt by scripts/corpus/rs_tax.py.",
+    "Sources. The words are the National Assembly's adopted Latin text of each law (narodnaskupstinars.net, law pages 'Zakon o poreskom postupku Republike Srpske', gazette 78/20, and 'Zakon o izmjenama i dopunama Zakona o poreskom postupku Republike Srpske', gazette 37/22; DOCX in a ZIP). The adopted text of 78/20 is numbered 02/1-021-577/20 and dated 22 July 2020; the gazette prints the law as 02/1-021-677/20 of the same date. The adopted text of 37/22 leaves its number blank ('Broj: 02/1-021- /22'); the gazette prints 02/1-021-405/22.",
+    "Checked against the gazette pages: the pages of issue 78/20 and 37/22 (Cyrillic, text layer) that the Ministry for European Integration and International Cooperation posted (vladars.net, mper/PAO/Documents, 'Zakon o poreskom postupku broj 078 20 .pdf' and 'Izmjene zakona o poreskom postupku 037 22 .pdf'), read from the Wayback Machine's snapshots of 6 January 2026 (vladars.net does not answer the runner). After transliteration, ignoring whitespace, hyphens, case and punctuation, the adopted text of 78/20 differs from the gazette page in 20 places, each corrected to the gazette's wording (rs_tax.py RS_GAZETTE_78_20): typing slips ('elektronsom', 'preduzimenje', 'utvđena', 'dokumeta', 'uspostalja', 'registaciju', 'indentifikacioni', 'ostujeti', 'izuzumu' twice, 'preduzime', 'zadršava', 'Drugostopeni', 'kaziniće' twice), 'dana dana' in čl. 61 st. 1, 'metoda' for the gazette's 'metod' in čl. 27 st. 1 t. 5) and 6), 'uplatioca' for 'uplatilaca' in čl. 28 st. 3, 'u cilju' for 's ciljem' in čl. 72 st. 1 and čl. 101 st. 3, and ', kao i drugi načini' for ' i drugi načini' in čl. 1. After them the texts are the same word for word, every paragraph and item number and every article title included. Punctuation was not compared except where a correction changes it (čl. 1). The adopted text of 37/22 and its gazette page are the same word for word. 'python3 scripts/corpus/rs_tax.py --compare' prints every word difference, including extraction artefacts.",
+    "The Tax Administration of RS (poreskaupravars.org) posts the same gazette pages of 78/20 and 37/22, as scans without a text layer ('Zakon-o-poreskom-postupku-78-20.pdf', 'Zakon-i-izmjenama-i-dopunama-zakona-o-poreskom-postupku-37-22.pdf', uploaded May 2026); they were not read. Its file 'broj 1-26 Zakon o izmjenama i dopunama' (May 2026), listed next to them, holds pages of Službeni glasnik 1/26 with the amending laws on the registration of business entities and on inspections, not an amendment of this law.",
+    "Other amendments: the National Assembly's list of adopted laws (filters 'poreskom postupku' and 'poresk', checked 2026-12-14) shows 78/20 and 37/22 and no later act amending this law; the Tax Administration's media library (WordPress API search 'postupk' and 'zakon') lists none either. In February 2026 the Ministry of Finance put a pre-draft of a new Zakon o poreskom postupku to public consultation (vladars.net, 'Prednacrt Zakona o poreskom postupku na uvidu javnosti'); it is not adopted as far as the Assembly's list shows. Laws of another title that amend this one, and decisions of the Constitutional Court of RS on it, were not searched for.",
+    "How 37/22 was read: čl. 1 deletes čl. 14 st. 5, the last paragraph; čl. 2 replaces the title of čl. 38 ('Odjava obveznika doprinosa' becomes 'Odjava poreskog obveznika i obveznika doprinosa'); čl. 3 inserts 'glavnog duga po osnovu' after 'utvrđivanje i naplatu' in čl. 81 st. 2; čl. 4 inserts čl. 120a, which has no title. In čl. 120a the gazette prints '112/07 - П речишћени текст' (a stray space and capital); the adopted text's '112/07 – prečišćeni tekst' is kept.",
+    "Kept as published: the article titles stand above 'Član N.' and are recorded as 'heading' (the title of čl. 34, wrapped after a comma in the DOCX, is joined: 'Poslovne jedinice, predstavništva, glavna mjesta poslovanja'); the chapter titles ('GLAVA I - OSNOVNE ODREDBE') as 'part' and the numbered sections of chapter VIII ('1. Redovna naplata poreskih obaveza') as 'section'. Five paragraphs that the DOCX breaks inside a sentence (čl. 21 st. 2, čl. 43 st. 1, čl. 68 st. 1, čl. 110 st. 1, čl. 120) are joined, as the gazette prints them. Articles whose paragraphs the source does not number have one paragraph each.",
+    "25 corrections to the gazette's wording and 4 edits of the amending laws applied by scripts/corpus/rs_tax.py (amend.py); every inserted text was found in the amending law's adopted text and gazette page."
+  ],
+  "published": {
+    "issue": "78/20",
+    "date": "2020-08-05",
+    "source": "the masthead of Službeni glasnik Republike Srpske 78/20 on its gazette page ('Сриједа, 5. август 2020. године')"
+  }
+}

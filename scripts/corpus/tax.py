@@ -23,8 +23,8 @@ The FBiH texts are listed by the Tax Administration's site (a JavaScript app) th
 https://pufbih.ba/api/regulations/public/all: one entry per law, with the consolidated text ("main"), the original
 ("prociscena", despite the name) and the amending acts ("dopune"), each with a PDF link (MH-288).
 
-The RS tax laws and the state Zakon o sistemu indirektnog oporezivanja in BiH have no consolidated text on an
-official site and are filed as issues of their own (MH-73).
+The RS tax laws have no consolidated text on an official site; scripts/corpus/rs_tax.py builds them (MH-289). The state
+Zakon o sistemu indirektnog oporezivanja in BiH is filed as an issue of its own (MH-73).
 
 fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json notes:
   - "replace" and "join" (fetch_act.prepare): a line the PDF draws out of order, a title printed on one line with

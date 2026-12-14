@@ -128,6 +128,13 @@ class ChecksTest(unittest.TestCase):
                                                        frozenset({"35/20"})), [])
         self.assertEqual(len(rs_education.check_insertions(edits[1:], {"92/20": ["(1) Drugi tekst."]})), 1)
 
+    def test_inflected_replacement_is_not_looked_up(self):
+        # RS Zakon o porezu na dobit, 1/17 čl. 12: 'nerezident' "u odgovarajućem padežu" (MH-289)
+        edit = {"op": "replace", "by": "1/17 čl. 12", "article": "*", "old": "stranim pravnim licem", "new": "nerezidentom"}
+        source = {"1/17": ["riječi: „strano pravno lice“ zamjenjuju se riječju: „nerezident“ u odgovarajućem padežu"]}
+        self.assertEqual(len(rs_education.check_insertions([edit], source)), 1)
+        self.assertEqual(rs_education.check_insertions([dict(edit, inflected=True)], source), [])
+
     def test_law_differences(self):
         self.assertEqual(rs_education.law_differences("Javni poziv se objavljuje u decembru.",
                                                       "Јавни позив се објављује у децембру."), [])
