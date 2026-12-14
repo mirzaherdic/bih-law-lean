@@ -128,7 +128,11 @@ class Parser:
         elif dotted:
             self.art_num = r"\d+\.\d+(?:[a-zčćžšđ]|\.[a-z](?![\w)]))?(?![\wčćžšđ])"
         else:
-            self.art_num = r"\d+[a-zčćžšđ]?(?![\wčćžšđ])"
+            # "čl. 6, 86.c, 86.d i 86.e ovog zakona" (Zakon o radu u institucijama BiH čl. 86f, MH-274): in an act
+            # numbered 1, 2, 3, … a letter after a dot is the article's letter only when a separator or an anchor
+            # follows it, so that "5.a)" stays a point and "5.i 6." (a missing space) is not read as an article
+            self.art_num = (r"\d+(?:[a-zčćžšđ]|\.[a-z](?=[ \t]*,|[ \t]+(?:i/ili|ili|i|do|odnosno)[ \t]|[ \t]*[–-]"
+                            r"|\s+(?:ovog|ovoga|ove)\s))?(?![\wčćžšđ])")
         self.nouns = nouns
         self.roman = roman
 
@@ -213,7 +217,7 @@ class Parser:
                     break
                 grp, j = g
                 cur = subs[-1]
-                listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+|odnosno\s+)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
+                listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+|odnosno\s+(?:iz\s+)?)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
                 if kind in cur:
                     # A keyword met again after a list separator starts a new sub-chain: parse_group reads a plain list
                     # ("člana 5., 6. i 7.") itself and stops only before a keyword, so the repetition marks a new
@@ -254,6 +258,12 @@ class Parser:
                             i = nm.end()
                 # ", odnosno" (FBiH ZUP čl. 294: "stava 2., odnosno stava 4. ovog člana", MH-270)
                 gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+|odnosno[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
+                # ", odnosno iz" right before an article keyword starts a second chain with the same anchor (state ZUP
+                # čl. 139a: "iz člana 208. stav (1), odnosno iz člana 235. stav (1) ovog zakona", MH-274); "i uvjerenja
+                # iz" and the like are not read: there the first chain belongs to another noun
+                om = re.compile(r"[ \t]*,[ \t]*odnosno[ \t]+iz[ \t]+", re.I).match(lat, i)
+                if om and (k := KW_RE.match(lat, om.end())) and k.lastgroup == "art":
+                    gm = om
                 if KW_RE.match(lat, gm.end()):
                     gap = lat[i:gm.end()]
                     i = gm.end()

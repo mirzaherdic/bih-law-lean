@@ -301,6 +301,24 @@ class UnanchoredTest(unittest.TestCase):
         # a letter followed by ")" is a point, not the article's letter: the chain is not read
         self.assertEqual(parse("članu IV.A.18.a) tač. 5. ovog Ustava", ids=ids, title="Ustav Federacije")[0][1], [{"pt": ["5"]}])
 
+    def test_letter_after_a_dot_in_a_plainly_numbered_act(self):
+        # Zakon o radu u institucijama BiH čl. 86f (MH-274): the act has čl. 86c, 86d, 86e
+        ids = IDS + ["čl. 86c", "čl. 86d", "čl. 86e"]
+        self.assertEqual(parse("čl. 6, 86.c, 86.d i 86.e ovog zakona", ids=ids, title="Zakon o radu")[0][:2],
+                         ("act", [{"art": ["6", "86c", "86d", "86e"]}]))
+        # a letter followed by ")" stays a point, and one followed by a number is not an article's letter
+        self.assertEqual(parse("člana 5.a) ovog zakona")[0][1], [{"art": ["5"]}])
+        self.assertEqual(parse("člana 5.i 6. ovog zakona")[0][1], [{"art": ["5"]}])
+
+    def test_odnosno_iz_between_chains(self):
+        # state ZUP čl. 139a (MH-274): both chains take the anchor
+        self.assertEqual(parse("rješenja iz člana 208. stav (1), odnosno iz člana 235. stav (1) ovog zakona")[0][:2],
+                         ("act", [{"art": ["208"], "par": ["1"]}, {"art": ["235"], "par": ["1"]}]))
+        # another noun between the chains: the first chain is not read with the anchor
+        self.assertEqual(parse("člana 194 stava 1 i člana 198 i uvjerenja iz člana 105 stava 1 ovog zakona")[0][0], None)
+        # ", odnosno iz" before a paragraph keyword is not read either
+        self.assertEqual(parse("člana 5. stav 1., odnosno iz stava 2. ovog člana")[0][0], None)
+
     def test_roman_numeral_is_read_whole(self):
         self.assertEqual(parse("članu IV.5.17.a. ovog ustava", ids=list(FBIH), title="Ustav Federacije")[0][:2],
                          ("act", [{"art": ["IV.5.17a"]}]))
