@@ -33,6 +33,23 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("članom 179. stav 1. tačka 2) i stav 2. ovog zakona")[0][1],
                          [{"art": ["179"], "par": ["1"], "pt": ["2"]}, {"art": ["179"], "par": ["2"]}])
 
+    def test_repeated_article_keyword_starts_a_new_chain(self):
+        # Izborni zakon BiH čl. 6.4 (MH-273): the paragraph and points belong to čl. 7.3 alone
+        ids = ["čl. 7.2a", "čl. 7.3", "čl. 7.4"]
+        title = "Izborni zakon Bosne i Hercegovine"
+        self.assertEqual(parse("člana 7.2a, člana 7.3 stav (1) tačka 3) i 7), člana 7.3 stav (2) i člana 7.4 stav (1) "
+                               "tačka 3) ovog zakona", ids=ids, title=title)[0][1],
+                         [{"art": ["7.2a"]}, {"art": ["7.3"], "par": ["1"], "pt": ["3", "7"]}, {"art": ["7.3"], "par": ["2"]},
+                          {"art": ["7.4"], "par": ["1"], "pt": ["3"]}])
+        self.assertEqual(parse("člana 5. i člana 6. stav 2. ovog zakona")[0][1], [{"art": ["5"]}, {"art": ["6"], "par": ["2"]}])
+
+    def test_repeated_paragraph_keyword(self):
+        # a repeated paragraph keeps its article and starts its own points
+        self.assertEqual(parse("člana 5. stav 1., stav 2. tačka 3) ovog zakona")[0][1],
+                         [{"art": ["5"], "par": ["1"]}, {"art": ["5"], "par": ["2"], "pt": ["3"]}])
+        # a chain that begins with paragraphs keeps one list: the article after it is the article of both
+        self.assertEqual(parse("stava 1. i stava 2. člana 5. ovog zakona")[0][1], [{"par": ["1", "2"], "art": ["5"]}])
+
     def test_cyrillic(self):
         self.assertEqual(parse("из става 1. овог члана", title="Правилник о радној књижици")[0][:2],
                          ("article", [{"par": ["1"]}]))
@@ -83,7 +100,8 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("iz člana 52. stav. 4. ovog zakona")[0][:2], ("act", [{"art": ["52"], "par": ["4"]}]))
         self.assertEqual(parse("stava (5) tačka g). ovog člana")[0][:2], ("article", [{"par": ["5"], "pt": ["g"]}]))
         self.assertEqual(parse("stava (1) tač. c), d), e), f)i g) ovog člana")[0][1], [{"par": ["1"], "pt": ["c", "d", "e", "f", "g"]}])
-        self.assertEqual(parse("čl. 60. do. 62. i člana 64. ovog zakona")[0][:2], ("act", [{"art": ["60", "62", "64"]}]))
+        self.assertEqual(parse("čl. 60. do. 62. i člana 64. ovog zakona")[0][:2],
+                         ("act", [{"art": ["60", "62"]}, {"art": ["64"]}]))  # repeated keyword: own chain (MH-273)
 
     def test_line_break_after_do(self):
         self.assertEqual(parse("čl. 80. do\n86. ovog zakona.")[0][:2], ("act", [{"art": ["80", "86"]}]))
