@@ -90,6 +90,36 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
 
 After any change run `python3 scripts/render_report.py` so `FINDINGS.md` stays current.
 
+## Mechanical errors
+
+Besides conflicts, the project records **mechanical errors**: cross-references whose target does not exist in the
+text (MH-258, modelled on the DVNS Law project). `python3 scripts/lint/run.py` reads every
+`corpus/*/*/articles.jsonl` and writes `findings/lint.json`, one entry per error:
+
+| Category | Example |
+|---|---|
+| `broken_internal_ref` | "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" in an article with three paragraphs |
+| `ref_to_deleted` | a reference to an article whose whole text is "(brisano)" / "(brisan Amandmanom C)" |
+| `broken_external_ref` | "člana 12. Zakona o …" where that act is in `corpus/` (same legal order, title matched exactly) and has no čl. 12 |
+
+- A reference is resolved only when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name
+  the act's own kind: zakona, statuta, ustava, pravilnika, uredbe, odluke, uputstva, protokola), the exact title of
+  another corpus act, or a parenthesis holding nothing but the chain ("(član 49. stav 2.)", as penal provisions
+  cite; read as this act and marked `probable`). Everything else is counted as unresolved and never reported.
+- Articles and paragraphs are checked; points (tačka) and indents (alineja) are parsed but not yet checked.
+- Paragraphs are counted as the act numbers them. Where an article's paragraphs are not all numbered, the count is
+  the largest any reading of the printed text gives, and the entry is `probable`; so is an entry whose provision
+  our own consolidation (`scripts/corpus/amend.py`) edited.
+- Each entry has a Lean certificate: `scripts/lint/gen_lean.py` copies each cited act's article list and paragraph
+  counts into `BihLaw/Lint/Generated/Facts/`, and writes one theorem per entry (`BrokenRef` or `RefToDeleted`,
+  defined in `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. `lake build` checks
+  them all; `scripts/check_findings.py` checks that each entry's quote is verbatim and its theorem exists.
+- A mechanical error is not a conflict and gets no `BIH-` id. If a wrong reference also makes two norms collide,
+  record that as a finding as usual.
+- After ingesting or re-consolidating acts, run `python3 scripts/lint/run.py --issue MH-<n> <jurisdiction>/<slug> …`
+  on them, read every new entry against `articles.jsonl`, and commit `findings/lint.json`, the generated Lean files
+  and `FINDINGS.md`. Ids of entries already recorded are kept.
+
 ## Honesty rules
 
 - Never cite an act, article or gazette you have not read in the corpus. If the text is

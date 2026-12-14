@@ -1,0 +1,227 @@
+"""Cross-reference parsing for the corpus linter (MH-258). Python 3 standard library only.
+
+A reference is a chain of groups (articles, paragraphs, points, indents) followed by an anchor that says which
+provision or act it is in: "ovog člana" (this article), "ovog zakona" / "ovog statuta" / "ovog pravilnika" … (this
+act, when the noun names the act's own kind) or the title of another act. A chain without such an anchor is not
+resolved: it is counted as unresolved and never reported.
+
+Cyrillic is transliterated one character for one character before matching, so offsets into the original text stay
+valid and quotes are copied from the original.
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+CYR = dict(zip(
+    "абвгдђежзијклљмнњопрстћуфхцчџшАБВГДЂЕЖЗИЈКЛЉМНЊОПРСТЋУФХЦЧЏШ",
+    "abvgdđežzijklľmnňoprstćufhcčǆšABVGDĐEŽZIJKLĽMNŇOPRSTĆUFHCČǅŠ",
+))
+
+
+def latin(text: str) -> str:
+    """Transliterates Cyrillic letter by letter (lj, nj, dž become one placeholder letter each)."""
+    return "".join(CYR.get(ch, ch) for ch in text)
+
+
+# Keyword forms (on transliterated text, case-insensitive). Order matters: longer forms first.
+KW = {
+    "art": r"član(?:ovima|ovi|ova|ove|om|a|u)?|čl\.",
+    "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
+    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.",
+    "al": r"alinej(?:ama|om|a|e|i|u)|al\.",
+}
+KW_RE = re.compile(r"(?<![\wčćžšđ])(?:(?P<art>%s)|(?P<par>%s)|(?P<pt>%s)|(?P<al>%s))" % (KW["art"], KW["par"], KW["pt"], KW["al"]), re.I)
+# Separators inside a group stay on one line: a list item of the citing text ("…(član 74. stav 3.),\n51. …") must
+# not be read as a further number.
+SEP_RE = re.compile(r"[ \t]*(?:,[ \t]*(?:i|ili)[ \t]+|,[ \t]*|[ \t]+i/ili[ \t]+|[ \t]+i[ \t]+|[ \t]+ili[ \t]+|[ \t]*(?:do|–|-)[ \t]*)", re.I)
+LEVEL = {"art": 0, "par": 1, "pt": 2, "al": 3}
+RANGE_RE = re.compile(r"\s*(?:do|–|-)\s*$", re.I)
+GROUP_GAP = re.compile(r"\s*,?\s*")
+# Anchors after a chain. "zakona" etc. are matched against the act's own kind (see act_nouns).
+ANCHOR_RE = re.compile(r"\s*,?\s*(?:ovog|ovoga|ove)\s+([a-zčćžšđ]+)", re.I)
+PREV_RE = re.compile(r"\s*,?\s*(?:prethodnog|prethodnih|narednog|sljedećeg|slijedećeg|istog|tog|navedenog)\b", re.I)
+QUOTES = [("„", "“"), ("„", "”"), ("“", "”"), ("\"", "\""), ("«", "»"), ("»", "«"), ("‘", "’")]
+
+
+def act_nouns(title: str) -> set[str]:
+    """Genitive nouns by which an act refers to itself ("ovog zakona"), from its title."""
+    t = title.lower()
+    nouns = set()
+    for start, noun in (("zakon", "zakona"), ("okvirni zakon", "zakona"), ("izborni zakon", "zakona"), ("statut", "statuta"),
+                        ("ustav", "ustava"), ("pravilnik", "pravilnika"), ("uredba", "uredbe"), ("odluka", "odluke"),
+                        ("uputstvo", "uputstva"), ("upustvo", "uputstva"), ("drugi fakultativni protokol", "protokola"),
+                        ("protokol", "protokola")):
+        if t.startswith(start) or latin(t).startswith(start):
+            nouns.add(noun)
+    if t.startswith("okvirni zakon"):
+        nouns.add("okvirnog")  # "ovog okvirnog zakona" is matched as noun "okvirnog" followed by "zakona"
+    return nouns
+
+
+@dataclass
+class Group:
+    kind: str                      # art | par | pt | al
+    items: list[str]               # labels as printed, normalised (e.g. "17a", "IV.B.7", "2", "a")
+    ranges: list[tuple[str, str]] = field(default_factory=list)
+
+
+@dataclass
+class Chain:
+    start: int
+    end: int                       # end of the citing words (after the anchor, if any)
+    subs: list[dict[str, Group]]   # one or more chains sharing the anchor ("člana 5 stav 2 i člana 7 stav 1 ovog zakona")
+    anchor: str | None             # "article" | "act" | "paren" | "other" | None
+    ambiguous: bool = False
+
+
+def quoted_spans(text: str) -> list[tuple[int, int]]:
+    """Spans inside quotation marks: amending instructions and definitions quote other texts."""
+    spans = []
+    i = 0
+    while i < len(text):
+        for o, c in QUOTES:
+            if text.startswith(o, i):
+                j = text.find(c, i + 1)
+                if j != -1 and j - i < 2000:
+                    spans.append((i, j + 1))
+                    i = j
+                break
+        i += 1
+    return spans
+
+
+class Parser:
+    def __init__(self, article_ids: list[str], nouns: set[str]):
+        dotted = any(re.fullmatch(r"čl\. \d+\.\d+[a-z]?", a) for a in article_ids)
+        roman = any(re.fullmatch(r"čl\. [IVXL]+(\..*)?", a) for a in article_ids)
+        if roman:
+            self.art_num = r"[IVXL]+(?:\.\s?[A-Z])?(?:\.\s?\d+[a-z]?)?(?![\w.]\w)"
+        elif dotted:
+            self.art_num = r"\d+\.\d+[a-zčćžšđ]?(?![\wčćžšđ])"
+        else:
+            self.art_num = r"\d+[a-zčćžšđ]?(?![\wčćžšđ])"
+        self.nouns = nouns
+
+    def num_re(self, kind: str) -> re.Pattern:
+        if kind == "art":
+            return re.compile(r"(%s)\.?" % self.art_num)
+        if kind == "par":
+            return re.compile(r"\((\d+)\)|(\d+)(?!\d)\.?")
+        if kind == "pt":
+            return re.compile(r"(\d+|[a-zčćžšđ])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
+        return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
+
+    def parse_group(self, text: str, pos: int, kind: str) -> tuple[Group, int] | None:
+        rx = self.num_re(kind)
+        m = rx.match(text, re.compile(r"\s*").match(text, pos).end())
+        if not m:
+            return None
+        items = [re.sub(r"\s+", "", next(g for g in m.groups() if g))]
+        ranges: list[tuple[str, str]] = []
+        i = m.end()
+        while True:
+            s = SEP_RE.match(text, i)
+            if not s or KW_RE.match(text, s.end()):
+                break
+            nm = rx.match(text, s.end())
+            if not nm:
+                break
+            label = re.sub(r"\s+", "", next(g for g in nm.groups() if g))
+            if RANGE_RE.search(text[i:s.end()]):
+                ranges.append((items[-1], label))
+            items.append(label)
+            i = nm.end()
+        return Group(kind, items, ranges), i
+
+    def chains(self, text: str) -> list[Chain]:
+        lat = latin(text)
+        quotes = quoted_spans(lat)
+        out: list[Chain] = []
+        pos = 0
+        while True:
+            m = KW_RE.search(lat, pos)
+            if not m:
+                break
+            if any(a <= m.start() < b for a, b in quotes):
+                pos = m.end()
+                continue
+            start = m.start()
+            subs: list[dict[str, Group]] = [{}]
+            i = start
+            ambiguous = False
+            last = None
+            gap = ""
+            while True:
+                k = KW_RE.match(lat, i)
+                if not k:
+                    break
+                kind = k.lastgroup
+                g = self.parse_group(lat, k.end(), kind)
+                if not g:
+                    break
+                grp, j = g
+                cur = subs[-1]
+                listed = bool(re.fullmatch(r"\s*,\s*(?:i/ili\s+|ili\s+|i\s+)?|\s+(?:i/ili|ili|i|odnosno)\s+", gap, re.I))
+                if kind in cur:
+                    if last == kind and listed:
+                        cur[kind].items += grp.items
+                        cur[kind].ranges += grp.ranges
+                    elif listed:
+                        # "članom 179. stav 1. tačka 2) i stav 2.": a lower level repeated after a chain that began
+                        # higher up keeps the higher groups (stav 2 of čl. 179)
+                        first = next(iter(cur))
+                        keep = {k: v for k, v in cur.items() if LEVEL[k] < LEVEL[kind]} if LEVEL[first] < LEVEL[kind] else {}
+                        subs.append({**keep, kind: grp})
+                    else:
+                        ambiguous = True
+                        break
+                else:
+                    cur[kind] = grp
+                last = kind
+                i = j
+                if kind == "art" and len(grp.items) == 1:
+                    pm = re.compile(r"\((\d+)\)").match(lat, i)  # Brčko Statute: "članu 45(1)"
+                    if pm and "par" not in subs[-1]:
+                        subs[-1]["par"] = Group("par", [pm.group(1)])
+                        i = pm.end()
+                        while (pm := re.compile(r"\s?\(([a-z])\)").match(lat, i)):
+                            i = pm.end()
+                        # "članova 46(3) i 47(1)": further articles with their paragraph in parentheses
+                        while (nm := re.compile(r"(?:\s*,\s*|\s+i\s+|\s+ili\s+)(?:član\w*\s+)?(%s)\((\d+)\)" % self.art_num, re.I).match(lat, i)):
+                            subs.append({"art": Group("art", [nm.group(1)]), "par": Group("par", [nm.group(2)])})
+                            i = nm.end()
+                gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
+                if KW_RE.match(lat, gm.end()):
+                    gap = lat[i:gm.end()]
+                    i = gm.end()
+                    continue
+                break
+            groups = subs[0]
+            if not groups:
+                pos = m.end()
+                continue
+            anchor = None
+            end = i
+            a = ANCHOR_RE.match(lat, i)
+            if a:
+                noun = a.group(1).lower()
+                if noun == "člana":
+                    anchor = "article"
+                elif noun in self.nouns:
+                    anchor = "act"
+                    if noun == "okvirnog":
+                        z = re.compile(r"\s+zakona\b", re.I).match(lat, a.end())
+                        anchor = "act" if z else "other"
+                else:
+                    anchor = "other"
+                end = a.end() if anchor != "other" else i
+            elif PREV_RE.match(lat, i):
+                anchor = "other"
+            elif re.search(r"\(\s*$", lat[max(0, start - 3):start]) and re.match(r"\.?\s*\)", lat[i:]):
+                # "(član 49. stav 2.)": a parenthesis holding nothing but the chain, as penal provisions cite the
+                # article a fine is for. No act is named, so it is read as this act; reported as probable.
+                anchor = "paren"
+            out.append(Chain(start, end, [x for x in subs if x], anchor, ambiguous))
+            pos = max(i, m.end())
+        return out
