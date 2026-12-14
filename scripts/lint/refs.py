@@ -3,10 +3,11 @@
 A reference is a chain of groups (articles, paragraphs, points, indents) followed by an anchor that says which
 provision or act it is in: "ovog člana" (this article), "ovog zakona" / "ovog statuta" / "ovog pravilnika" … (this
 act, when the noun names the act's own kind) or the title of another act. A chain without such an anchor is not
-resolved: it is counted as unresolved and never reported.
+resolved here; run.py applies its anchor rules to it (MH-263) or counts it as unresolved and never reports it.
 
-Cyrillic is transliterated one character for one character before matching, so offsets into the original text stay
-valid and quotes are copied from the original.
+Cyrillic is transliterated one character for one character before matching (`read`: Cyrillic letters slipped into
+Latin text by shape, the rest by sound), so offsets into the original text stay valid and quotes are copied from the
+original.
 """
 from __future__ import annotations
 
@@ -22,6 +23,22 @@ CYR = dict(zip(
 def latin(text: str) -> str:
     """Transliterates Cyrillic letter by letter (lj, nj, dž become one placeholder letter each)."""
     return "".join(CYR.get(ch, ch) for ch in text)
+
+
+# Cyrillic letters that look like Latin ones. Latin texts slip them in ("člana 1.8а, 1.8b ili 1.8с", Izborni zakon
+# BiH čl. 1.10, with Cyrillic а and с): by sound с would read "s", by shape it is "c".
+HOMOGLYPHS = dict(zip("аеорсухіјкмтАВЕКМНОРСТХІЈ", "aeopcyxijkmtABEKMHOPCTXIJ"))
+
+
+def read(text: str) -> str:
+    """The text the parser reads (MH-263): in a text written mostly in Latin letters, a Cyrillic letter that looks
+    like a Latin one is read as that Latin letter (by shape); the rest is transliterated by `latin`. One character
+    for one, so offsets stay valid."""
+    cyr = sum("\u0400" <= ch <= "\u04ff" for ch in text)
+    lat = sum(ch.isalpha() and not "\u0400" <= ch <= "\u04ff" for ch in text)
+    if lat > cyr:
+        text = "".join(HOMOGLYPHS.get(ch, ch) for ch in text)
+    return latin(text)
 
 
 # Keyword forms (on transliterated text, case-insensitive). Order matters: longer forms first.
@@ -95,13 +112,20 @@ class Parser:
     def __init__(self, article_ids: list[str], nouns: set[str]):
         dotted = any(re.fullmatch(r"čl\. \d+\.\d+[a-z]?", a) for a in article_ids)
         roman = any(re.fullmatch(r"čl\. [IVXL]+(\..*)?", a) for a in article_ids)
+        # A letter after a dot is the article's letter when a dot or a space follows it, not a ")" ("IX.11.a." and
+        # "1.7.a ovog zakona" are čl. IX.11a and čl. 1.7a; "IV.C.6. b)" is point b of čl. IV.C.6).
         if roman:
-            self.art_num = r"[IVXL]+(?:\.\s?[A-Z])?(?:\.\s?\d+[a-z]?)?(?![\w.]\w)"
+            # FBiH Constitution: chapter, section letter, article ("IV.C.10"); the source also cites the numbered
+            # subsection before the article ("IV.5.17.a", "V.4.11", "IV.B.3.7"), resolved by run.py. A numeral is read
+            # whole ("IV" is never "I").
+            self.art_num = (r"[IVXL]+(?![IVXL])(?:\.\s?[A-Z])?(?:\.\s?\d+(?!\d))?(?:\.\s?\d+(?!\d))?"
+                            r"(?:[a-z]|\.\s?[a-z](?=\.))?(?![\w.]\w)")
         elif dotted:
-            self.art_num = r"\d+\.\d+[a-zčćžšđ]?(?![\wčćžšđ])"
+            self.art_num = r"\d+\.\d+(?:[a-zčćžšđ]|\.[a-z](?![\w)]))?(?![\wčćžšđ])"
         else:
             self.art_num = r"\d+[a-zčćžšđ]?(?![\wčćžšđ])"
         self.nouns = nouns
+        self.roman = roman
 
     def num_re(self, kind: str) -> re.Pattern:
         if kind == "art":
@@ -112,12 +136,18 @@ class Parser:
             return re.compile(r"(\d+|[a-zčćžšđ])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
         return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
 
+    @staticmethod
+    def label(kind: str, printed: str) -> str:
+        """A label as printed, without spaces; an article's letter loses the dot before it ("IX.11.a" -> "IX.11a")."""
+        label = re.sub(r"\s+", "", printed)
+        return re.sub(r"\.(?=[a-zčćžšđ]$)", "", label) if kind == "art" else label
+
     def parse_group(self, text: str, pos: int, kind: str) -> tuple[Group, int] | None:
         rx = self.num_re(kind)
         m = rx.match(text, re.compile(r"\s*").match(text, pos).end())
         if not m:
             return None
-        items = [re.sub(r"\s+", "", next(g for g in m.groups() if g))]
+        items = [self.label(kind, next(g for g in m.groups() if g))]
         ranges: list[tuple[str, str]] = []
         i = m.end()
         while True:
@@ -127,7 +157,7 @@ class Parser:
             nm = rx.match(text, s.end())
             if not nm:
                 break
-            label = re.sub(r"\s+", "", next(g for g in nm.groups() if g))
+            label = self.label(kind, next(g for g in nm.groups() if g))
             if RANGE_RE.search(text[i:s.end()]):
                 ranges.append((items[-1], label))
             items.append(label)
@@ -135,7 +165,7 @@ class Parser:
         return Group(kind, items, ranges), i
 
     def chains(self, text: str) -> list[Chain]:
-        lat = latin(text)
+        lat = read(text)
         quotes = quoted_spans(lat)
         out: list[Chain] = []
         pos = 0
@@ -181,15 +211,20 @@ class Parser:
                 last = kind
                 i = j
                 if kind == "art" and len(grp.items) == 1:
-                    pm = re.compile(r"\((\d+)\)").match(lat, i)  # Brčko Statute: "članu 45(1)"
+                    # Brčko Statute: "članu 45(1)"; FBiH Constitution: "članom IV. C. 10. (1)"
+                    pm = re.compile(r"[ \t]?\((\d+)\)" if self.roman else r"\((\d+)\)").match(lat, i)
                     if pm and "par" not in subs[-1]:
                         subs[-1]["par"] = Group("par", [pm.group(1)])
                         i = pm.end()
                         while (pm := re.compile(r"\s?\(([a-z])\)").match(lat, i)):
                             i = pm.end()
                         # "članova 46(3) i 47(1)": further articles with their paragraph in parentheses
-                        while (nm := re.compile(r"(?:\s*,\s*|\s+i\s+|\s+ili\s+)(?:član\w*\s+)?(%s)\((\d+)\)" % self.art_num, re.I).match(lat, i)):
-                            subs.append({"art": Group("art", [nm.group(1)]), "par": Group("par", [nm.group(2)])})
+                        # (FBiH Constitution: "članom IV. C. 10. (3) i članom IV. C. 10. (4)")
+                        gap = r"\.?[ \t]?" if self.roman else ""
+                        while (nm := re.compile(r"(?:\s*,\s*|\s+i\s+|\s+ili\s+)(?:član\w*\s+)?(%s)%s\((\d+)\)"
+                                                % (self.art_num, gap), re.I).match(lat, i)):
+                            subs.append({"art": Group("art", [self.label("art", nm.group(1))]),
+                                         "par": Group("par", [nm.group(2)])})
                             i = nm.end()
                 gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
                 if KW_RE.match(lat, gm.end()):

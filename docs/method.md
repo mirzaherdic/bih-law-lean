@@ -217,6 +217,21 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   the act's own kind: zakona, statuta, ustava, pravilnika, uredbe, odluke, uputstva, protokola), the exact title of
   another corpus act, or a parenthesis holding nothing but the chain ("(član 49. stav 2.)", as penal provisions
   cite; read as this act and marked `probable`). Everything else is counted as unresolved and never reported.
+- Anchor rules for chains with none (MH-263), each read as this act and marked `probable`; `--show rules` lists every
+  chain so resolved:
+  - `penal`: in an article that sets a fine, a chain that ends its clause (";", ")", "]", end of line, ", u vezi s")
+    with no act named before it on that line ("suprotno odredbi člana 58 stava 3;");
+  - `roman_self`: in the FBiH Constitution, an id of more than one part ("članom IV. C. 10. (1)") not followed by an
+    act's name (no other corpus act numbers so; "(1)" after the id is its paragraph);
+  - `title`: the act's own title after the chain, also with "BiH" for "Bosne i Hercegovine" ("članova 1.8а, 1.8b ili
+    1.8с Izbornog zakona BiH"), unless a gazette follows (an earlier act of the same title);
+  - `ustava`: "Ustava" with no qualifier after the chain in a constitution's own text ("čl. 85. do 89. Ustava").
+- Labels are read as printed with two normalisations: in a text mostly in Latin letters, a Cyrillic letter that looks
+  like a Latin one is read by shape ("1.8с" is 1.8c); an article's letter after a dot is its suffix ("IX.11.a.",
+  "1.7.a" are IX.11a, 1.7a; "IV.A.18.a)" is left unread). The FBiH Constitution also cites the numbered subsection
+  before the article ("IV.5.17.a", "V.4.11", as Amendment CXXVI does with "IV.6.18.a" and "V.2.7b"): such an id is the
+  only article of that chapter with that number in a subsection of that number (čl. IV.A.17a, čl. V.11), and its
+  entries are `probable`; `--show sections` lists them.
 - Articles, paragraphs, points (tačka) and indents (alineja) are checked (points and indents from MH-262). A
   paragraph's items are the lines after its first that start "1)", "a)", "1.", "a.", "(1)", "(a)" or a dash ("-", "–",
   "•"), as `corpus/README.md` keeps lists; a point cited by number is looked up among numbered points, by letter among
