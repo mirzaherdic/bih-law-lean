@@ -1,5 +1,6 @@
 """Offline tests for Word list numbering and titles above articles (fetch_act.py), the checks of rs_education.py
-and the RS acts it builds: Zakon o visokom obrazovanju (MH-240), Zakon o osnovnom vaspitanju i obrazovanju (MH-241)."""
+and the RS acts it builds: Zakon o visokom obrazovanju (MH-240), Zakon o osnovnom vaspitanju i obrazovanju (MH-241),
+Zakon o srednjem obrazovanju i vaspitanju (MH-242, original text only)."""
 import io
 import json
 import re
@@ -15,6 +16,7 @@ ACT = ROOT / "corpus" / "rs" / "zakon-o-visokom-obrazovanju"
 EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-visokom-obrazovanju.json"
 PRIMARY = ROOT / "corpus" / "rs" / "zakon-o-osnovnom-vaspitanju-i-obrazovanju"
 PRIMARY_EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json"
+SECONDARY = ROOT / "corpus" / "rs" / "zakon-o-srednjem-obrazovanju-i-vaspitanju"
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 NUMBERING = f"""<w:numbering xmlns:w="{W}">
@@ -215,6 +217,41 @@ class ActTest(unittest.TestCase):
         text = json.dumps(self.articles, ensure_ascii=False)
         for gone in ("ESTS", "slobody", "korištenje", "iskorištavanja", "ovlašten,", "u cilju"):
             self.assertNotIn(gone, text)
+
+
+class SecondaryActTest(unittest.TestCase):
+    """41/18 as published: 35/20, 92/20, 55/23 and 59/26 are not applied (35/20 could not be read)."""
+    @classmethod
+    def setUpClass(cls):
+        cls.articles = [json.loads(line) for line in (SECONDARY / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.by_id = {a["article"]: a for a in cls.articles}
+        cls.meta = json.loads((SECONDARY / "meta.json").read_text(encoding="utf8"))
+
+    def test_meta_says_no_amendment_is_applied(self):
+        self.assertFalse(self.meta["consolidated"])
+        self.assertIn("41/18 (original; 35/20, 92/20, 55/23 and 59/26 not applied)", self.meta["gazette"])
+        self.assertTrue(self.meta["notes"][0].startswith("Not the law in force"))
+        self.assertEqual(self.meta["articles"], 179)
+        self.assertEqual([a["article"] for a in self.articles], [f"čl. {n}" for n in range(1, 180)])
+        self.assertTrue(all(a.get("part", "").startswith("GLAVA ") for a in self.articles))
+        act = next(a for a in rs_education.ACTS if a["slug"] == SECONDARY.name)
+        self.assertEqual(act["amendments"], [])
+
+    def test_numbers_run_without_gaps(self):
+        for a in self.articles:
+            numbers = [int(m[1]) for p in a["paragraphs"] for m in [re.match(r"^\((\d+)\) ", p)] if m]
+            if numbers:
+                self.assertEqual(numbers, list(range(1, len(a["paragraphs"]) + 1)), a["article"])
+            for p in a["paragraphs"]:
+                items = [int(m[1]) for line in p.split("\n") for m in [re.match(r"^(\d+)\) ", line)] if m]
+                self.assertEqual(items, list(range(1, len(items) + 1)), a["article"])
+
+    def test_original_wording(self):
+        # the provisions the later amending laws change still read as in 41/18
+        self.assertTrue(self.by_id["čl. 4"]["paragraphs"][0].split("\n")[-1].startswith("24) standardi osiguranja"))
+        self.assertEqual(len(self.by_id["čl. 57"]["paragraphs"]), 5)
+        self.assertEqual(len(self.by_id["čl. 66"]["paragraphs"]), 1)
+        self.assertEqual(len(self.by_id["čl. 112"]["paragraphs"]), 12)
 
 
 if __name__ == "__main__":
