@@ -284,7 +284,7 @@ A judge (or court president) of a cantonal or municipal court in the Federation 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken internal reference: **9** · repeated word: **1**
+Total: broken internal reference: **13** · repeated word: **1**
 
 ### corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine
 
@@ -313,11 +313,20 @@ repeated word: 1
 
 - LINT-00008 (certain, repeated word) čl. 202: “dana dana”. 'dana dana' in čl. 202, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' (Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, read in MH-259). Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00008`
 
+### corpus/rs/zakon-o-radu
+
+broken internal reference: 2
+
+- LINT-00011 (probable, broken internal reference) čl. 170: “člana 162. stav 1. tačka 5) ovog zakona” → čl. 162 st. 1 tač. 5. rs/zakon-o-radu čl. 162 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 5. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00011`
+- LINT-00012 (probable, broken internal reference) čl. 265: “člana 175. tačka b) ovog zakona” → čl. 175 st. 1 tač. b. rs/zakon-o-radu čl. 175 st. 1 (čl. 175 is printed as a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point b; its list has 8 numbered points (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00012`
+
 ### corpus/state/izborni-zakon-bosne-i-hercegovine
 
-broken internal reference: 1
+broken internal reference: 3
 
 - LINT-00005 (probable, broken internal reference) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
+- LINT-00013 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. d. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00013`
+- LINT-00014 (probable, broken internal reference) čl. 3.8: “stava (2) tačke d) i e) ovog člana” → čl. 3.8 st. 2 tač. e. state/izborni-zakon-bosne-i-hercegovine čl. 3.8 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point e. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00014`
 
 ### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
 

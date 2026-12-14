@@ -31,8 +31,10 @@ inductive ItemKind where
 
 /-- The list items of one paragraph (MH-262): the article, the paragraph (1-based: the `n`-th entry of `paragraphs` in
 `articles.jsonl`), the kind of its items and their labels in order ("1", "2", … for numbers; "a", "b", … for letters,
-transliterated from Cyrillic; "1", "2", … by position for indents). Only paragraphs whose items are all of one style
-and regularly labelled are listed; a paragraph with no items, with mixed styles or with irregular labels has none. -/
+transliterated from Cyrillic; "1", "2", … by position for indents). Only paragraphs whose items are regularly labelled
+are listed (numbers 1, 2, 3, …; letters a, b, c, … in alphabet order); in a nested list the items are those of its
+top level, the lines in the style of its first item, and the sub-items in other styles are left out (MH-269). A
+paragraph with no items or with irregular labels has none. -/
 structure ItemList where
   article : String
   paragraph : Nat
@@ -40,12 +42,23 @@ structure ItemList where
   labels : List String
   deriving Repr
 
-/-- An act of the corpus: its path under `corpus/` (`"rs/zakon-o-radu"`), every numbered article, in order, and the
-list items of its paragraphs. -/
+/-- The kinds of item labels one paragraph prints (MH-269): at any level of a list (sub-items included), as lines or
+inside its text outside citations ("a)", "(2)"); capital letters count as letters. A paragraph that prints none has
+no entry, so a point of a kind not listed for its paragraph is in no list of that paragraph. -/
+structure ItemKinds where
+  article : String
+  paragraph : Nat
+  kinds : List ItemKind
+  deriving Repr
+
+/-- An act of the corpus: its path under `corpus/` (`"rs/zakon-o-radu"`), every numbered article, in order, the
+list items of its paragraphs (in a nested list, its top level, MH-269), and the kinds of item labels each paragraph
+prints. -/
 structure ActFacts where
   path : String
   articles : List ArticleFact
   items : List ItemList := []
+  kinds : List ItemKinds := []
   deriving Repr
 
 /-- What a reference points to: an article, a paragraph (1-based) of an article, or an item of a paragraph (a point

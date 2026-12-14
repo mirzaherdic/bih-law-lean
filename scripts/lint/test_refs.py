@@ -96,7 +96,13 @@ class ItemsTest(unittest.TestCase):
         self.assertEqual(kl(run.items_of("Увод:\nа) x;\nб) y;\nв) z.")), ("letter", ["a", "b", "v"]))
         self.assertEqual(kl(run.items_of("Uvod:\n- x,\n- y.")), ("indent", ["1", "2"]))
         self.assertEqual(run.items_of("(1) Jedna rečenica.").why, "no items")
-        self.assertEqual(run.items_of("Uvod:\n1) x:\na) y\n2) z").why, "mixed numbering styles")
+        nested = run.items_of("Uvod:\n1) x:\na) y\nb) w\n2) z")  # MH-269: the top level of a nested list
+        self.assertEqual((kl(nested), nested.nested, sorted(nested.kinds)), (("number", ["1", "2"]), True, ["letter", "number"]))
+        self.assertEqual(kl(run.items_of("Uvod:\na) x:\n- y\n- w\nb) z")), ("letter", ["a", "b"]))
+        self.assertEqual(run.items_of("Uvod:\na) x\nb) y\nd) z").why, "irregular numbering")  # a gap
+        self.assertEqual(run.items_of("Uvod:\nk) x\n1) y\nm) z").why, "irregular numbering")  # "l)" printed "1)"
+        self.assertEqual(kl(run.items_of("Uvod:\na) x\nb) y\nr) z\ns) w".replace("b) y", "b) y\nc) c\nd) d\ne) e\nf) f\n"
+                         "g) g\nh) h\ni) i\nj) j\nk) k\nl) l\nm) m\nn) n\no) o\np) p")))[1][-4:], ["o", "p", "r", "s"])
         self.assertEqual(run.items_of("Uvod:\n1) x\n3) z").why, "irregular numbering")
         self.assertEqual(run.items_of("Rok iz člana\n86. ovog zakona").why, "irregular numbering")
         self.assertEqual(run.items_of("(4) Uvod:\nа) x;\nb) y;\nс) z").why, "item letters in another script than the text")
@@ -120,9 +126,14 @@ class ItemsTest(unittest.TestCase):
 
     def test_unresolved_cases_are_not_reported(self):
         cases = {
-            "no items": {"čl. 1": ["(1) Jedna rečenica.", "(2) Iz stava 1. tačka 2) ovog člana."]},
-            "mixed numbering styles": {"čl. 1": ["(1) Uvod:\n1) x:\na) y\n2) z", "(2) Iz stava 1. tačka 3) ovog člana."]},
-            "letter cited, paragraph lists number items": {"čl. 1": ["(1) Uvod:\n1) x\n2) z", "(2) Iz stava 1. tačka c) ovog člana."]},
+            "no items": {"čl. 1": ["(1) Organ odlučuje: a) o x, b) o y.", "(2) Iz stava 1. tačka c) ovog člana."]},
+            "letter cited, paragraph lists number items (the other kind only in sub-items)":
+                {"čl. 1": ["(1) Uvod:\n1) x:\na) y\n2) z", "(2) Iz stava 1. tačka c) ovog člana."]},
+            "number cited, no paragraph cited, article has several paragraphs (tačka may name a paragraph)":
+                {"čl. 1": ["(1) Jedna.", "(2) Uvod\n– nastavak.", "(3) Treća."], "čl. 2": ["Iz člana 1. tačka 3 ovog zakona."]},
+            "number cited, no paragraph cited, within the paragraph count (tačka may name a paragraph)":
+                {"čl. 1": ["Jedna rečenica."], "čl. 2": ["Iz člana 1. tačka 1 ovog zakona."]},
+            "irregular numbering": {"čl. 1": ["(1) Uvod:\na) x\nb) y\nd) z", "(2) Iz stava 1. tačka c) ovog člana."]},
             "indent of a point": {"čl. 1": ["(1) Uvod:\n- x\n- z", "(2) Iz stava 1. tačka 2. alineja 3. ovog člana."]},
             "points of several paragraphs": {"čl. 1": ["(1) U:\n1) x", "(2) U:\n1) x", "(3) Iz st. 1. i 2. tačka 4) ovog člana."]},
             "no paragraph cited, article has several lists": {"čl. 1": ["(1) U:\n1) x", "(2) U:\n1) x"], "čl. 2": ["Iz člana 1. tačka 4) ovog zakona."]},
@@ -132,6 +143,24 @@ class ItemsTest(unittest.TestCase):
             hits, linter = lint(arts)
             self.assertEqual(hits, [], why)
             self.assertEqual(linter.stats["unresolved: points: " + why], 1, why)
+
+    def test_nested_list_is_read_by_its_top_level(self):
+        hits, _ = lint({"čl. 1": ["(1) Uvod:\n1) x:\na) y\nb) w\n2) z", "(2) Iz stava 1. tačka 3) i tačka 2) ovog člana."]})
+        self.assertEqual(hits, [("čl. 1", "čl. 1 st. 1 tač. 3", {"kind": "number", "label": "3"}, "certain")])
+
+    def test_point_of_a_paragraph_without_items(self):
+        """MH-269: no items at all, or items of the other kind only; probable."""
+        hits, _ = lint({"čl. 1": ["(1) Jedna rečenica.", "(2) Iz stava 1. tačke d) i e) ovog člana."]})
+        self.assertEqual(hits, [("čl. 1", "čl. 1 st. 1 tač. d", {"kind": "letter", "label": "d"}, "probable"),
+                                ("čl. 1", "čl. 1 st. 1 tač. e", {"kind": "letter", "label": "e"}, "probable")])
+        hits, _ = lint({"čl. 2": ["Prestaje:\n1) x,\n2) y."], "čl. 3": ["Iz člana 2. tačka b) ovog zakona."]})
+        self.assertEqual(hits, [("čl. 3", "čl. 2 st. 1 tač. b", {"kind": "letter", "label": "b"}, "probable")])
+        hits, _ = lint({"čl. 2": ["Program donosi organ."], "čl. 3": ["Iz člana 2. stav 1. tačka 5) ovog zakona."]})
+        self.assertEqual(hits, [("čl. 3", "čl. 2 st. 1 tač. 5", {"kind": "number", "label": "5"}, "probable")])
+        # a citation inside the cited paragraph is not one of its items
+        hits, _ = lint({"čl. 1": ["(1) Iz tačke a) člana 9. ovog zakona.", "(2) Iz stava 1. tačka a) ovog člana."],
+                        "čl. 9": ["Uvod:\na) x"]})
+        self.assertEqual([h[1] for h in hits], ["čl. 1 st. 1 tač. a"])
 
     def test_paragraph_out_of_range_reports_the_paragraph_only(self):
         hits, _ = lint({"čl. 1": ["(1) U:\n1) x", "(2) Iz stava 3. tačka 9) ovog člana."]})
