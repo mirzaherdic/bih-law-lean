@@ -13,7 +13,8 @@
   "do juna 2004" and "do kraja 2019. godine" are read as the last day of that month or year (the latest reading).
 - repeated_word: the same word twice in a row on one line ("u u", "je je", "dana dana"), separated by one space.
   Left out: roman numerals ("I I"), point labels, "da da" (often "da da" = "that (he) gives") and anything across a
-  line break. `probable` unless the gazette page was checked (GAZETTE_CHECKED).
+  line break, and the table cells listed in TABLE_CELLS (two columns that print the same word). `probable` unless
+  the gazette page was checked (GAZETTE_CHECKED).
 - future_break: provisions the text says stop applying on a stated date, and other articles of the act that cite
   them. Listed for review only (`run.py --show future`); nothing is recorded, since whether a citing provision
   still relies on them after that date is a reading, not a mechanical fact.
@@ -60,6 +61,16 @@ GAZETTE_CHECKED = {
         "the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' "
         "(Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, "
         "read in MH-259)",
+}
+
+# Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):
+# not a typo, left out of repeated_word.
+TABLE_CELLS = {
+    ("fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti", "čl. 8", "TETANUS TETANUS"):
+        "the list of diseases prints the Bosnian name and the Latin name in two columns ('66. A 35 TETANUS TETANUS'; MH-283)",
+    ("fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti", "čl. 8", "MENINGITIS MENINGITIS"):
+        "the Bosnian name 'VIRUSNI MENINGITIS' ends and the Latin name 'MENINGITIS VIROSA' begins with the same word "
+        "('73. A 87 VIRUSNI MENINGITIS MENINGITIS VIROSA'; MH-283)",
 }
 
 
