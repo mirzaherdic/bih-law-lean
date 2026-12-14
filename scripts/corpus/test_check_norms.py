@@ -86,6 +86,26 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("not verbatim in čl. 5 st. 1", problems)
         self.assertIn("čl. 5 has no paragraph (3)", problems)
 
+    def test_constitution_ids_and_partial_coverage(self):
+        """Roman article ids, paragraphs printed "7. Title", lettered items; norms_partial skips coverage (MH-63)."""
+        articles = [{"article": "čl. I", "paragraphs": ["Uvod bez broja.", "7. Državljanstvo\nPostoji državljanstvo, pod uslovom da:\n"
+                                                        "a) Svi su državljani.\nb) Niko ne može biti lišen."]},
+                    {"article": "čl. IV.B.7", "paragraphs": ["(1) Predsjednik imenuje Vladu."]},
+                    {"article": "čl. 9", "paragraphs": ["Ostalo."]}]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = [norm("čl. I st. 7", "cl-I-7", "Postoji državljanstvo"),
+                 norm("čl. I st. 7 tač. b", "cl-I-7-tb", "Niko ne može biti lišen."),
+                 norm("čl. IV.B.7 st. 1", "cl-IV.B.7-1", "Predsjednik imenuje Vladu.")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        problems = self.run_check(lines)
+        self.assertEqual(problems, [f"probni-zakon/norms.jsonl: no norm for čl. 9"])
+        (self.act / "meta.json").write_text(json.dumps({"norms_partial": "only compared provisions"}))
+        self.assertEqual(self.run_check(lines), [])
+        lines[1]["quote"] = "Svi su državljani."
+        self.assertIn("not verbatim in čl. I st. 7 tač. b", "\n".join(self.run_check(lines)))
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

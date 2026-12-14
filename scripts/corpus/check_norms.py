@@ -17,7 +17,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
 - `quote` is verbatim from that provision (whitespace may differ; " … " joins
   pieces that appear in this order);
 - every article of the act (in the range) has at least one norm, except articles whose
-  whole text is "(brisan)" / "(brisano)";
+  whole text is "(brisan)" / "(brisano)", and except acts whose meta.json has a
+  `norms_partial` note (only some provisions extracted, MH-63);
 - norms follow the act's article order.
 """
 import argparse
@@ -30,7 +31,10 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS = ROOT / "corpus"
 MODALITIES = {"obligation", "prohibition", "permission", "definition", "competence"}
 FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "values", "refs", "quote"]
-ARTICLE = re.compile(r"čl\. (?P<art>\d+[a-z]?)(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+))?")
+# Arabic article numbers (laws, RS Constitution, Brčko Statute) or constitution ids: "čl. IV" (BiH),
+# "čl. IV.B.7", "čl. IX.11f" (FBiH); list items "1)" or lettered "d)" (MH-63).
+ARTICLE = re.compile(r"čl\. (?P<art>\d+[a-z]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
+                     r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 REPEALED = re.compile(r"^\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?$", re.I)
 ELLIPSIS = " … "
@@ -45,18 +49,26 @@ def strip_quotes(text: str) -> str:
 
 
 def paragraph(paragraphs: list[str], st: str) -> str | None:
-    """Paragraph "(P)"; in an article with no numbered paragraph, the P-th paragraph (RS, MH-60)."""
+    """Paragraph "(P)"; else one printed "P. Title" (BiH Constitution, MH-63); else, in an article
+    with no numbered paragraph, the P-th paragraph (RS, MH-60)."""
     for p in paragraphs:
         if re.match(rf"[„“\"]?\({st}\)", p):
             return p
-    if not any(re.match(r"[„“\"]?\(\d+\)", p) for p in paragraphs) and 1 <= int(st) <= len(paragraphs):
+    if any(re.match(r"[„“\"]?\(\d+\)", p) for p in paragraphs):
+        return None
+    for p in paragraphs:
+        if re.match(rf"{st}\.(\s|$)", p):
+            return p
+    if 1 <= int(st) <= len(paragraphs):
         return paragraphs[int(st) - 1]
     return None
 
 
 def list_item(text: str, t: str) -> str | None:
-    """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237)."""
-    match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n\d+\)|\Z)", text, re.S)
+    """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237); lettered
+    items "d)" run to the next lettered item (constitutions, MH-63)."""
+    nxt = r"[a-z]" if t.isalpha() else r"\d+"
+    match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
     if not match:
         match = re.search(rf"\n\({t}\)(.*?)(?=\n\(\d+\)|\Z)", text, re.S)
     return match.group(0) if match else None
@@ -90,6 +102,8 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
     hi = order[last] if last else len(articles) - 1
     if first and first not in order or last and last not in order:
         return [f"{rel}: range article not in the act"]
+    meta_path = act_dir / "meta.json"
+    partial = meta_path.exists() and bool(json.loads(meta_path.read_text(encoding="utf8")).get("norms_partial"))
     covered: set[str] = set()
     seen: set[str] = set()
     last_index = -1
@@ -171,7 +185,7 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         quote = norm.get("quote")
         if isinstance(quote, str) and quote.strip() and not quote_in(quote, text):
             problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
-    for a in articles[lo:hi + 1]:
+    for a in articles[lo:hi + 1] if not partial else []:
         if a["article"] not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
     return problems
