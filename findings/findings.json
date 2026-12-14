@@ -236,7 +236,7 @@
     "title": "Ban on asking parties for certificates on facts in official records (čl. 158 st. 4, added by 61/22) vs asking for 'posebni dokazi' of changed facts (čl. 164 st. 2)",
     "kind": "permission_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -260,7 +260,8 @@
     ],
     "explanation": "In a procedure on acquiring a right, a party relies on an older extract from a register (čl. 164 st. 2 names 'izvod iz matične knjige'), and the facts have probably changed since. čl. 164 st. 2 lets the official require the party to bring 'posebne dokaze' of those facts, which for a fact kept in a register is a fresh extract, a public document; čl. 158 st. 4, added by the 2022 amendment (61/22), forbids demanding from parties certificates and other public documents on facts that authorities keep in official records. One norm permits what the other forbids. The authority can satisfy both by obtaining the data itself (the second option of čl. 164 st. 2), so this is no duty conflict. Doubts: čl. 158 st. 4 is later and narrower, and a court will likely read it as limiting čl. 164 st. 2 to evidence other than certificates from official records (lex posterior / lex specialis), which would make this a drafting gap of the amendment rather than a conflict; 61/22 changed čl. 14 and 158 but left čl. 164 and 165 (asking a party to produce a document) as they were.",
     "found_in": "MH-61",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "rejected_reason": "Resolved by lex specialis and lex posterior (MH-64). čl. 158 st. 4, written by the 2022 amendment (61/22, which also changed čl. 14), is the later and narrower rule: it covers only certificates and other public documents on facts the authorities keep in official records, and its second sentence says how such facts are established: 'Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.' čl. 14, as changed by the same act, repeats it: 'Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.' čl. 164 st. 2 is the older, general rule on changed facts and gives the official two ways ('službena osoba će tražiti da stranka podnese posebne dokaze … ili će ih organ sam pribaviti'); for facts in official records the later special rule settles which one to use, the second, which čl. 164 st. 2 itself offers. Read together, čl. 164 st. 2 lets the official ask the party for evidence other than certificates from official records, and nothing in either article is left without content. The amendment did not adjust čl. 164 or 165, which is a drafting gap, not a conflict."
   },
   {
     "id": "BIH-0006",
@@ -298,7 +299,7 @@
     "title": "Coercive fines: next measure must be stricter (čl. 274 st. 2) vs later fines 'u istom iznosu' (čl. 274 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -329,16 +330,20 @@
         "quote": "Prisilna novčana kazna koja se na osnovu stava 2. ovog člana izriče prvi put ne može biti veća od 50 KM. Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu."
       }
     ],
-    "explanation": "Enforcement of an act only the obligor can perform is by coercive fines alone (čl. 274 st. 1). After each missed deadline, st. 2 requires the threatened measure to be carried out at once and a new, stricter measure to be threatened, which then has to be carried out in its turn; since the only means is a fine, 'stricter' means a higher fine. St. 3 caps the first fine at 50 KM and says every later fine 'može biti ponovo izrečena u istom iznosu'. Witness: first fine 50 KM, deadline missed again: st. 2 requires a stricter (higher) fine, st. 3 permits the same amount again; if 'u istom iznosu' is read as a cap, no stricter fine is lawful at all and st. 2 cannot be complied with. Doubts: st. 3 may only add a permission to repeat a fine without limiting higher ones, in which case the authority can honour both by choosing a higher amount; the sentence looks like a reworded ceiling clause. Same wording in the FBiH (BIH-0008) and Brčko (BIH-0009) laws.",
+    "explanation": "An obligation to allow or tolerate something, or to perform an act no one else can perform for the obligor, is enforced by coercive fines alone (čl. 274 st. 1; direct coercion under čl. 275 only where fines cannot achieve it at all or in time). St. 2: when the obligor lets the deadline pass (or acts against the obligation in it), the threatened measure is carried out at once, a new deadline is set and 'novom, strožijom prisilnom mjerom' is threatened, which is carried out in turn if that deadline is missed. St. 3: the first fine may not exceed 50 KM, and 'Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu'. Witness (Lean, BihLaw.Findings.Bih0007.conflict): the first fine of 50 KM has been carried out and the obligor misses the new deadline too. St. 3 allows the next fine in the same amount, 50 KM; st. 2 requires the next measure to be stricter than the fine just carried out, and a fine of the same amount is not (counting direct coercion as stricter as well, the generous reading for st. 2, does not change this). A same-amount later fine breaches st. 2 either way: if it was threatened, the threat was not of a stricter measure; if a higher fine was threatened, carrying out a lower one is not carrying out 'zaprijećeno prisilno sredstvo'. BihLaw.Findings.Bih0007.conflict_everywhere proves that every use of st. 3 breaches st. 2. This is a permission conflict, not a duty conflict: the authority can always honour both by choosing a higher fine (st. 3 only permits). Whether 'u istom iznosu' also caps later fines, which would make st. 2 impossible to follow for fines, was not needed and is not claimed. No override: both sentences are in one article of the same date and neither names the other as an exception. Severity low: a drafting slip in an old clause (probably a reworded ceiling rule), with little effect beyond the choice of amount. Same wording in BIH-0008 (FBiH čl. 283) and BIH-0009 (Brčko čl. 266); a parallel in separate legal orders, not a conflict between them.",
     "found_in": "MH-61",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0007",
+      "theorem": "BihLaw.Findings.Bih0007.conflict"
+    }
   },
   {
     "id": "BIH-0008",
     "title": "Coercive fines: next measure must be stricter (čl. 283 st. 2) vs later fines 'u istom iznosu' (čl. 283 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -369,16 +374,20 @@
         "quote": "Prisilna novčana kazna koja se na osnovu stava 2. ovog člana izriče prvi put ne može biti veća od 50 DM. Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu."
       }
     ],
-    "explanation": "Enforcement of an act only the obligor can perform is by coercive fines alone (čl. 283 st. 1). After each missed deadline, st. 2 requires the threatened measure to be carried out at once and a new, stricter measure to be threatened, which then has to be carried out in its turn; since the only means is a fine, 'stricter' means a higher fine. St. 3 caps the first fine at 50 DM and says every later fine 'može biti ponovo izrečena u istom iznosu'. Witness: first fine 50 DM, deadline missed again: st. 2 requires a stricter (higher) fine, st. 3 permits the same amount again; if 'u istom iznosu' is read as a cap, no stricter fine is lawful at all and st. 2 cannot be complied with. Doubts: st. 3 may only add a permission to repeat a fine without limiting higher ones, in which case the authority can honour both by choosing a higher amount; the sentence looks like a reworded ceiling clause. The cap is still in Deutsche Mark (not converted to KM). Same wording in the state (BIH-0007) and Brčko (BIH-0009) laws.",
+    "explanation": "An obligation to allow or tolerate something, or to perform an act no one else can perform for the obligor, is enforced by coercive fines alone (čl. 283 st. 1; direct coercion under čl. 284 only where fines cannot achieve it at all or in time). St. 2: when the obligor lets the deadline pass (or acts against the obligation in it), the threatened measure is carried out at once, a new deadline is set and 'novom, strožijom prisilnom mjerom' is threatened, which is carried out in turn if that deadline is missed. St. 3: the first fine may not exceed 50 DM, and 'Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu'. Witness (Lean, BihLaw.Findings.Bih0008.conflict): the first fine of 50 DM has been carried out and the obligor misses the new deadline too. St. 3 allows the next fine in the same amount, 50 DM; st. 2 requires the next measure to be stricter than the fine just carried out, and a fine of the same amount is not (counting direct coercion as stricter as well, the generous reading for st. 2, does not change this). A same-amount later fine breaches st. 2 either way: if it was threatened, the threat was not of a stricter measure; if a higher fine was threatened, carrying out a lower one is not carrying out 'zapriječeno prisilno sredstvo'. BihLaw.Findings.Bih0008.conflict_everywhere proves that every use of st. 3 breaches st. 2. This is a permission conflict, not a duty conflict: the authority can always honour both by choosing a higher fine (st. 3 only permits). Whether 'u istom iznosu' also caps later fines, which would make st. 2 impossible to follow for fines, was not needed and is not claimed. No override: both sentences are in one article of the same date and neither names the other as an exception. Severity low: a drafting slip in an old clause (probably a reworded ceiling rule), with little effect beyond the choice of amount. The cap is still in Deutsche Mark (not converted to KM); the conflict does not depend on the currency. Same wording in BIH-0007 (state čl. 274) and BIH-0009 (Brčko čl. 266); a parallel in separate legal orders, not a conflict between them.",
     "found_in": "MH-61",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0008",
+      "theorem": "BihLaw.Findings.Bih0008.conflict"
+    }
   },
   {
     "id": "BIH-0009",
     "title": "Coercive fines: next measure must be stricter (čl. 266 st. 2) vs later fines 'u istom iznosu' (čl. 266 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -409,9 +418,13 @@
         "quote": "Prisilna novčana kazna koja se na osnovu stava 2 ovog člana izriče prvi put ne može biti veća od 100 KM. Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu."
       }
     ],
-    "explanation": "Enforcement of an act only the obligor can perform is by coercive fines alone (čl. 266 st. 1). After each missed deadline, st. 2 requires the threatened measure to be carried out at once and a new, stricter measure to be threatened, which then has to be carried out in its turn; since the only means is a fine, 'stricter' means a higher fine. St. 3 caps the first fine at 100 KM and says every later fine 'može biti ponovo izrečena u istom iznosu'. Witness: first fine 100 KM, deadline missed again: st. 2 requires a stricter (higher) fine, st. 3 permits the same amount again; if 'u istom iznosu' is read as a cap, no stricter fine is lawful at all and st. 2 cannot be complied with. Doubts: st. 3 may only add a permission to repeat a fine without limiting higher ones, in which case the authority can honour both by choosing a higher amount; the sentence looks like a reworded ceiling clause. Same wording in the state (BIH-0007) and FBiH (BIH-0008) laws.",
+    "explanation": "An obligation to allow or tolerate something, or to perform an act no one else can perform for the obligor, is enforced by coercive fines alone (čl. 266 st. 1; direct coercion under čl. 267 only where fines cannot achieve it at all or in time). St. 2: when the obligor lets the deadline pass (or acts against the obligation in it), the threatened measure is carried out at once, a new deadline is set and 'novom, strožom prisilnom mjerom' is threatened, which is carried out in turn if that deadline is missed. St. 3: the first fine may not exceed 100 KM, and 'Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu'. Witness (Lean, BihLaw.Findings.Bih0009.conflict): the first fine of 100 KM has been carried out and the obligor misses the new deadline too. St. 3 allows the next fine in the same amount, 100 KM; st. 2 requires the next measure to be stricter than the fine just carried out, and a fine of the same amount is not (counting direct coercion as stricter as well, the generous reading for st. 2, does not change this). A same-amount later fine breaches st. 2 either way: if it was threatened, the threat was not of a stricter measure; if a higher fine was threatened, carrying out a lower one is not carrying out 'zaprijećeno prisilno sredstvo'. BihLaw.Findings.Bih0009.conflict_everywhere proves that every use of st. 3 breaches st. 2. This is a permission conflict, not a duty conflict: the authority can always honour both by choosing a higher fine (st. 3 only permits). Whether 'u istom iznosu' also caps later fines, which would make st. 2 impossible to follow for fines, was not needed and is not claimed. No override: both sentences are in one article of the same date and neither names the other as an exception. Severity low: a drafting slip in an old clause (probably a reworded ceiling rule), with little effect beyond the choice of amount. Checked against the official consolidated text, Službeni glasnik Brčko distrikta BiH 48/11 (Bosnian edition, PDF in the Assembly's register, https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/12B48-11%20Zakon%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH,%20prec--is--c-en%20tekst.pdf): čl. 266 st. 2 and 3 say the same (st. 2 there reads 'strožijom', the consolidated version 'strožom'); 21/18 and 23/19 did not change čl. 266. Same wording in BIH-0007 (state čl. 274) and BIH-0008 (FBiH čl. 283); a parallel in separate legal orders, not a conflict between them.",
     "found_in": "MH-61",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0009",
+      "theorem": "BihLaw.Findings.Bih0009.conflict"
+    }
   },
   {
     "id": "BIH-0010",
@@ -489,7 +502,7 @@
         "quote": "Apelaciona komisija će odbiti žalbu kad utvrdi da je postupak koji je rješenju prethodio pravilno sproveden i da je rješenje pravilno i na zakonu zasnovano, a žalba neosnovana."
       }
     ],
-    "explanation": "As published, čl. 247 tač. 4 makes nullity apply to any decision 'na koje stranka nije naknadno izričito ili prećutno pristala'. It lacks the condition the state (čl. 256 tač. 4) and FBiH (čl. 264 tač. 4) laws have: that the authority issued the decision without a prior request of the party. Witness: a department lawfully rejects a party's request; the party appeals, so it has not accepted the decision. čl. 221 st. 1 requires the Appeal Commission to dismiss the appeal (the decision stands); čl. 247 tač. 4 with čl. 248 st. 3 requires the decision to be declared null, by the Commission among others. Tač. 1–3 and 5 all name objective defects, and 'naknadno' presupposes there was no earlier request, so the missing clause is almost certainly an omission. Doubts: one can argue a decision under a nullity ground is not 'na zakonu zasnovano', which makes the pair circular rather than contradictory; the text is the Assembly's unofficial consolidated version, and whether the official text (48/11) has the omission was not checked against the gazette.",
+    "explanation": "As published, čl. 247 tač. 4 makes nullity apply to any decision 'na koje stranka nije naknadno izričito ili prećutno pristala'. It lacks the condition the state (čl. 256 tač. 4) and FBiH (čl. 264 tač. 4) laws have: that the authority issued the decision without a prior request of the party. Witness: a department lawfully rejects a party's request; the party appeals, so it has not accepted the decision. čl. 221 st. 1 requires the Appeal Commission to dismiss the appeal (the decision stands); čl. 247 tač. 4 with čl. 248 st. 3 requires the decision to be declared null, by the Commission among others. Tač. 1–3 and 5 all name objective defects, and 'naknadno' presupposes there was no earlier request, so the missing clause is almost certainly an omission. Doubts: one can argue a decision under a nullity ground is not 'na zakonu zasnovano', which makes the pair circular rather than contradictory; the text is the Assembly's unofficial consolidated version, and whether the official text (48/11) has the omission was not checked against the gazette. MH-64: the official consolidated text, Službeni glasnik Brčko distrikta BiH 48/11 (Bosnian edition, PDF in the Assembly's register, https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/12B48-11%20Zakon%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH,%20prec--is--c-en%20tekst.pdf), has the same tač. 4 ('na koje stranka nije naknadno izričito ili prešutno pristala'), so the omission is not the consolidator's; the circularity doubt remains, so the finding stays a candidate.",
     "found_in": "MH-61",
     "found_at": "2026-12-14"
   },
@@ -498,7 +511,7 @@
     "title": "Temporary conclusion 'prije donošenja rješenja' (čl. 272 st. 1 sentence 1) vs duty to attach the decision to it (sentence 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -520,9 +533,13 @@
         "quote": "Pri donošenju privremenog zaključka nadležni organ je dužan da vodi računa o odredbi člana 237 ovog zakona i priloži rješenje uz zaključak."
       }
     ],
-    "explanation": "Sentence 1 lets the authority competent for a decision on a party's obligation issue a temporary conclusion securing enforcement before it issues that decision, where the obligation is at least probable and the party may frustrate enforcement. Sentence 2 obliges it, when issuing the temporary conclusion, to attach the decision ('priloži rješenje uz zaključak'). Witness: the authority uses sentence 1 before any decision on the obligation exists; the decision it must attach does not exist, so every use of the permission breaches the duty. The state (čl. 280 st. 1) and FBiH (čl. 289 st. 1) laws instead require the authority to 'obrazložiti zaključak' (give reasons) and refer to their article on the least onerous means; Brčko's reference to čl. 237 (admissibility of a request to reopen proceedings) fits nothing here, so the sentence looks garbled. Doubts: 'rješenje' might be read as the reasoning or another act; the text is the Assembly's unofficial consolidated version and was not checked against the gazette page of 48/11.",
+    "explanation": "Sentence 1 of čl. 272 st. 1 lets the body competent for a decision on a party's obligation issue, before it issues that decision ('prije donošenja rješenja o toj obavezi'), a temporary conclusion securing enforcement, where the obligation exists or is at least probable and the party may frustrate or seriously hinder enforcement. Sentence 2 obliges it, when issuing the temporary conclusion, to 'priloži rješenje uz zaključak' (attach the decision to the conclusion), with no condition of its own. Witness (Lean, BihLaw.Findings.Bih0012.conflict): an obligation has been made probable, the party threatens to sell off property, and the competent body, which has not yet decided on the obligation, issues a temporary conclusion. Sentence 1 allows this; sentence 2 requires attaching a decision that does not exist. BihLaw.Findings.Bih0012.conflict_everywhere proves that every use of sentence 1 breaches sentence 2. No override and no other reading in the act: st. 2 (security) and st. 3 (appeal, čl. 269 st. 3 and čl. 270) presuppose the conclusion of sentence 1, and sentence 1 calls the decision 'rješenje o toj obavezi', the only decision sentence 2 can mean. The state (čl. 280 st. 1) and FBiH (čl. 289 st. 1) laws instead oblige the body to 'obrazložiti zaključak' (give reasons) and refer to their rule on the least onerous means (state čl. 261, FBiH čl. 270; Brčko's counterpart is čl. 253); Brčko's reference to čl. 237 (reopening of proceedings) fits nothing here and was not encoded, since it only adds a duty. The cross-references in this part of the Brčko law are shifted elsewhere too (čl. 272 st. 2 cites čl. 189 st. 2, which is on consent of another body, not on security). Checked against the official consolidated text, Službeni glasnik Brčko distrikta BiH 48/11 (Bosnian edition, PDF in the Assembly's register, https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/12B48-11%20Zakon%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH,%20prec--is--c-en%20tekst.pdf): čl. 272 st. 1 has both sentences in the same substance ('… dužan je voditi računa o odredbi člana 237 ovog zakona i priložiti rješenje uz zaključak'); 21/18 and 23/19 did not change čl. 272 (corpus meta.json). The quotes are from the corpus text, the Assembly's unofficial consolidated version, whose wording follows another language edition in places. Severity medium: read literally, the provision cannot be used at all, so a party can contest every temporary conclusion issued under it.",
     "found_in": "MH-61",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0012",
+      "theorem": "BihLaw.Findings.Bih0012.conflict"
+    }
   },
   {
     "id": "BIH-0013",
