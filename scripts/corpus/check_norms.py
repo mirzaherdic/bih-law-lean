@@ -10,7 +10,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
 
 - each line is a JSON object with the required fields and allowed values;
 - `article` reads "čl. N", "čl. N st. P" or "čl. N st. P tač. T" and names an article
-  (and paragraph "(P)", and list item "T)") of the act;
+  (and paragraph "(P)", or the P-th paragraph where the article numbers none, and list
+  item "T)" or "(T)") of the act;
 - `id` is "<jurisdiction>/<act>#cl-N[-P][-tT]" for that article, with ".2", ".3", ...
   for further norms on the same provision; ids are unique;
 - `quote` is verbatim from that provision (whitespace may differ; " … " joins
@@ -44,14 +45,20 @@ def strip_quotes(text: str) -> str:
 
 
 def paragraph(paragraphs: list[str], st: str) -> str | None:
+    """Paragraph "(P)"; in an article with no numbered paragraph, the P-th paragraph (RS, MH-60)."""
     for p in paragraphs:
         if re.match(rf"[„“\"]?\({st}\)", p):
             return p
+    if not any(re.match(r"[„“\"]?\(\d+\)", p) for p in paragraphs) and 1 <= int(st) <= len(paragraphs):
+        return paragraphs[int(st) - 1]
     return None
 
 
 def list_item(text: str, t: str) -> str | None:
+    """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237)."""
     match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n\d+\)|\Z)", text, re.S)
+    if not match:
+        match = re.search(rf"\n\({t}\)(.*?)(?=\n\(\d+\)|\Z)", text, re.S)
     return match.group(0) if match else None
 
 
