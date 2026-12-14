@@ -169,6 +169,14 @@ ACTS = [
             "Kept as published: čl. 40 prints its first three paragraphs without numbers, followed by '(4)' to "
             "'(6)'; čl. 118 st. 1 starts with an opening quotation mark '„' left from an amending law; čl. 117a–117c "
             "and 141–143 have no title.",
+            "Kept as published (checked MH-264): čl. 39 st. 2 reads 'najkasnije do' and, on the next line, 'a) "
+            "oktobra za tekuću školsku godinu.' The 21/24 PDF draws the 'a)' as text at the paragraph's indent (not "
+            "at the indent of the list items a)–c) of st. 3), so it is in the published text, not a splitting error. "
+            "It is a numbering slip: the previous official consolidated text in the same register folder (Službeni "
+            "glasnik Brčko distrikta BiH 20/20) prints 'najkasnije do 1. oktobra za tekuću školsku godinu', and none "
+            "of the amending laws between 20/20 and 21/24 (24/20, 1/23, 31/23; 1/23 čl. 12 replaces čl. 39 st. 6 and "
+            "adds st. 7 only) nor 27/26 and 35/26 change st. 2. Read the deadline as 1 October. No other article of "
+            "the act has a list label where a day number belongs.",
         ],
     },
     {
