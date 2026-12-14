@@ -6,7 +6,7 @@
 Reports cross-references that cannot be right, read from the text alone:
 
 - broken_internal_ref: "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" where the article
-  has three paragraphs;
+  has three paragraphs; "stava 1. tačka g) ovog člana" where st. 1 lists points a) to f);
 - ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)";
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
@@ -16,8 +16,8 @@ and lists future_break candidates for review (--show future; not recorded).
 
 A reference is only resolved when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name the
 act's own kind: zakona, statuta, pravilnika, uredbe, …) or the exact title of another corpus act. Everything else is
-counted as unresolved and not reported. Points (tačka) and indents (alineja) are parsed so that chains read
-correctly, but only articles and paragraphs are checked.
+counted as unresolved and not reported. Points (tačka) and indents (alineja) are checked against the list items of
+the cited paragraph when those are of one style and regularly labelled (MH-262, see items_of and check_items).
 
 Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
 regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
@@ -30,7 +30,7 @@ import json
 import re
 import sys
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
@@ -51,6 +51,86 @@ class Article:
     count: int           # paragraphs as the act numbers them
     numbered: bool       # every paragraph carries its number, 1..n in order
     deleted: str | None  # the deletion note when the whole text is "(brisano)" / "(brisan …)"
+    items: list["Items"] = field(default_factory=list)  # the list items of each entry of `paragraphs`
+
+
+@dataclass
+class Items:
+    """The list items of one paragraph (lines after its first, as corpus/README.md keeps them).
+
+    `kind` is "number" (points "1)", "1.", "(1)"), "letter" ("a)", "a.", "(a)") or "indent" (alineje "-", "–", "•",
+    labelled by position "1", "2", …), with the labels in order; `kind` is None when the paragraph has no usable list,
+    and `why` says why (no items, mixed numbering styles, irregular numbering, the paragraph itself is an item)."""
+    kind: str | None
+    labels: list[str]
+    why: str | None = None
+    raw: bool = False    # the paragraph has item lines at all (usable or not)
+
+
+# Item styles at the start of a line (on transliterated text). Order matters: "(1)" before "1)".
+ITEM_STYLES = [("(num)", r"\((\d+)\)\s"), ("(let)", r"\(([a-zčćžšđ])\)\s"), ("num)", r"(\d+)\)\s"),
+               ("let)", r"([a-zčćžšđ])\)\s"), ("num.", r"(\d+)\.\s"), ("let.", r"([a-zčćžšđ])\.\s"),
+               ("LET", r"\(?([A-ZČĆŽŠĐ])[).]\s"), ("dash", r"([-–—•])\s*\S")]
+STYLE_KIND = {"(num)": "number", "num)": "number", "num.": "number", "(let)": "letter", "let)": "letter",
+              "let.": "letter", "dash": "indent", "LET": None}
+
+
+def item_style(line: str) -> tuple[str, str, str] | None:
+    """(style, label transliterated, label as printed) of a list item line, or None."""
+    orig = line.strip()
+    s = latin(orig)
+    for style, rx in ITEM_STYLES:
+        m = re.match(rx, s + " ")
+        if m:
+            return style, m.group(1), orig[m.start(1):m.end(1)]
+    return None
+
+
+def script(text: str) -> str | None:
+    """"latin", "cyrillic", "mixed" (letters of both) or None (no letters)."""
+    cyr = any("\u0400" <= ch <= "\u04ff" for ch in text)
+    lat = any(ch.isalpha() and not "\u0400" <= ch <= "\u04ff" for ch in text)
+    return "mixed" if cyr and lat else "cyrillic" if cyr else "latin" if lat else None
+
+
+def main_script(text: str) -> str | None:
+    """The script most letters of a text are in."""
+    cyr = sum("\u0400" <= ch <= "\u04ff" for ch in text)
+    lat = sum(ch.isalpha() and not "\u0400" <= ch <= "\u04ff" for ch in text)
+    return None if not cyr and not lat else "cyrillic" if cyr > lat else "latin"
+
+
+def items_of(paragraph: str) -> Items:
+    """The list items of a paragraph, when they are all of one style and labelled regularly (1, 2, 3, … or a, b, …
+    without repeats); otherwise none, with the reason."""
+    lines = [ln for ln in paragraph.split("\n") if ln.strip()]
+    if not lines:
+        return Items(None, [], "no items")
+    found = [st for ln in lines[1:] if (st := item_style(ln))]
+    if not found:
+        return Items(None, [], "no items")
+    first = item_style(lines[0])
+    if first and first[0] not in ("(num)", "num."):  # "(2) …" / "2. …" is the paragraph's own number
+        return Items(None, [], "the paragraph itself is an item", True)
+    styles = {st for st, _, _ in found}
+    if len(styles) > 1:
+        return Items(None, [], "mixed numbering styles", True)
+    style = styles.pop()
+    kind = STYLE_KIND[style]
+    labels = [lab for _, lab, _ in found]
+    if kind == "letter" and script("".join(o for _, _, o in found)) != main_script(paragraph):
+        # "а)", "с)" printed in Cyrillic among Latin items (Izborni zakon BiH čl. 3.6): transliterated they would
+        # read "a", "s", so letters in another script than the paragraph's leave the list unread
+        return Items(None, [], "item letters in another script than the text", True)
+    if kind == "number" and labels != [str(k) for k in range(1, len(labels) + 1)]:
+        return Items(None, [], "irregular numbering", True)
+    if kind == "letter" and (labels[0] != "a" or len(set(labels)) != len(labels)):
+        return Items(None, [], "irregular numbering", True)
+    if kind == "indent":
+        labels = [str(k) for k in range(1, len(labels) + 1)]
+    if kind is None:
+        return Items(None, [], "capital-letter items", True)
+    return Items(kind, labels, None, True)
 
 
 class Act:
@@ -72,6 +152,12 @@ class Act:
 
 
 def article_facts(e: dict) -> Article:
+    art = numbering(e)
+    art.items = [items_of(p) for p in art.paragraphs]
+    return art
+
+
+def numbering(e: dict) -> Article:
     paras = e["paragraphs"]
     text = " ".join(paras).strip()
     deleted = text if len(paras) == 1 and DELETED.match(text) else None
@@ -137,6 +223,7 @@ class Linter:
         self.unresolved: list[str] = []
         self.future: list[str] = []
         self.deadline_log: list[str] = []
+        self.points_log: list[str] = []
 
     def external(self, act: Act, lat: str, end: int) -> tuple[Act, int] | None:
         """The corpus act whose title follows a chain, in the same legal order, matched exactly up to the end of
@@ -298,14 +385,14 @@ class Linter:
         if ch.anchor == "article":
             if any("art" in g for g in ch.subs):
                 return self.skip(act, citing, para, ch, "article group with 'ovog člana'")
-            if not all("par" in g for g in ch.subs):
-                return self.skip(act, citing, para, ch, "points of this article (not checked)")
             self.stats["resolved"] += 1
             art = act.articles[citing]
             for g in ch.subs:
-                for p in g["par"].items:
-                    if not 1 <= int(p) <= art.count:
-                        hits.append(self.entry(act, citing, quote, "broken_internal_ref", target_act, citing, int(p)))
+                bad = [p for p in (g["par"].items if "par" in g else []) if not 1 <= int(p) <= art.count]
+                for p in bad:
+                    hits.append(self.entry(act, citing, quote, "broken_internal_ref", target_act, citing, int(p)))
+                if not bad:
+                    hits += self.check_items(act, citing, para, ch, quote, "broken_internal_ref", target_act, citing, g)
             return hits
         if not all("art" in g for g in ch.subs):
             return self.skip(act, citing, para, ch, "paragraphs with an act anchor")
@@ -319,11 +406,77 @@ class Linter:
                     hits.append(self.entry(act, citing, quote, category, target_act, ident, None, ch.anchor))
                 elif t.deleted:
                     hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, ch.anchor))
-                elif "par" in g and len(arts) == 1:
-                    for p in g["par"].items:
-                        if not 1 <= int(p) <= t.count:
-                            hits.append(self.entry(act, citing, quote, category, target_act, ident, int(p), ch.anchor))
+                elif len(arts) > 1:
+                    if "pt" in g or "al" in g:
+                        self.skip_items(act, citing, para, ch, "points of several articles")
+                else:
+                    bad = [p for p in (g["par"].items if "par" in g else []) if not 1 <= int(p) <= t.count]
+                    for p in bad:
+                        hits.append(self.entry(act, citing, quote, category, target_act, ident, int(p), ch.anchor))
+                    if not bad:
+                        hits += self.check_items(act, citing, para, ch, quote, category, target_act, ident, g)
         return hits
+
+    def check_items(self, act: Act, citing: str, para: str, ch, quote: str, category: str, target_act: Act,
+                    ident: str, g: dict) -> list[dict]:
+        """Points (tačka) and indents (alineja) of one sub-chain whose article (and paragraph) exist (MH-262).
+
+        The cited paragraph's list must be of one style and regularly labelled (items_of); a point cited by number
+        is looked up among numbered points, by letter among lettered ones, an indent by its position among dashes.
+        Without a cited paragraph the article's only paragraph, or its only paragraph with a list, is meant."""
+        if "pt" not in g and "al" not in g:
+            return []
+        if "pt" in g and "al" in g:
+            return self.skip_items(act, citing, para, ch, "indent of a point")
+        t = target_act.articles[ident]
+        if "par" in g:
+            if len(g["par"].items) != 1:
+                return self.skip_items(act, citing, para, ch, "points of several paragraphs")
+            n, how = int(g["par"].items[0]), None
+            if not t.numbered and t.count != len(t.paragraphs):
+                return self.skip_items(act, citing, para, ch, "paragraphs not all numbered, entries and count differ")
+            if not 1 <= n <= len(t.paragraphs):
+                return self.skip_items(act, citing, para, ch, "paragraph beyond the entries")
+        elif len(t.paragraphs) == 1:
+            n, how = 1, f"{ident} has a single paragraph"
+        else:
+            listed = [k for k, it in enumerate(t.items, 1) if it.raw]
+            if len(listed) != 1:
+                return self.skip_items(act, citing, para, ch, "no paragraph cited, article has %s lists"
+                                       % ("no" if not listed else "several"))
+            n, how = listed[0], f"no paragraph cited; st. {listed[0]} is the only paragraph of {ident} with a list"
+        it = t.items[n - 1]
+        if it.kind is None:
+            return self.skip_items(act, citing, para, ch, it.why)
+        grp = g["al"] if "al" in g else g["pt"]
+        if "al" in g:
+            kind = "indent" if all(x.isdigit() for x in grp.items) else None
+        else:
+            kinds = {"number" if x.isdigit() else "letter" if re.fullmatch(r"[a-zčćžšđ]", x) else None for x in grp.items}
+            kind = kinds.pop() if len(kinds) == 1 else None
+        if kind is None:
+            return self.skip_items(act, citing, para, ch, "labels of mixed or unknown kind")
+        if kind != it.kind:
+            return self.skip_items(act, citing, para, ch, f"{kind} cited, paragraph lists {it.kind} items")
+        if kind == "letter":
+            # a Cyrillic "с" in a Latin chain ("tačka с)", Izborni zakon BiH čl. 3.6) transliterates to "s": letters
+            # are compared only when the chain and the cited list are in one script
+            cited = script(re.sub(r"\s", "", para[ch.start:ch.end]))
+            listed = main_script(t.paragraphs[n - 1])
+            if cited != listed:
+                return self.skip_items(act, citing, para, ch, "letter cited in another script than the list")
+        self.stats["points checked"] += 1
+        self.points_log.append(f"{act.rel} {citing}: {para[ch.start:ch.end]!r} -> {target_act.rel} {ident} st. {n} "
+                               f"{kind} {grp.items} in {it.labels}")
+        by_position = "par" in g and not t.numbered  # "stav 2" read as the 2nd entry of an unnumbered article
+        return [self.entry(act, citing, quote, category, target_act, ident, n, ch.anchor, (kind, x, by_position), how)
+                for x in grp.items if x not in it.labels]
+
+    def skip_items(self, act, citing, para, ch, why) -> list:
+        self.stats["points unresolved"] += 1
+        self.stats["unresolved: points: " + why] += 1
+        self.unresolved.append(f"{act.rel} {citing}: points: {why}: {para[ch.start:ch.end + 40]!r}")
+        return []
 
     def skip(self, act, citing, para, ch, why) -> list:
         self.stats["unresolved"] += 1
@@ -332,9 +485,11 @@ class Linter:
         return []
 
     def entry(self, act: Act, citing: str, quote: str, category: str, target_act: Act, art: str, par: int | None,
-              anchor: str | None = None) -> dict:
+              anchor: str | None = None, item: tuple[str, str, bool] | None = None, how: str | None = None) -> dict:
         t = target_act.articles.get(art)
         tname = art + (f" st. {par}" if par is not None else "")
+        if item:
+            tname += (" al. " if item[0] == "indent" else " tač. ") + item[1]
         if category == "broken_external_ref":
             tname = f"{target_act.rel} {tname}"
         ids = list(target_act.articles)
@@ -347,6 +502,16 @@ class Linter:
             by = deleting_edit(target_act, art)
             if by:
                 evidence += f" Deleted by {by}."
+        elif item:
+            its = t.items[par - 1]
+            word = {"number": "numbered points", "letter": "lettered points", "indent": "indents"}[item[0]]
+            one = {"number": "point", "letter": "point", "indent": "indent"}[item[0]]
+            evidence = (f"{target_act.rel} {art} st. {par}" + (f" ({how})" if how else "") +
+                        f" lists {len(its.labels)} {word} ({', '.join(its.labels)}) and no {one} {item[1]}.")
+            if item[2]:
+                certainty = "probable"
+                evidence += (f" The article's paragraphs are not all numbered; st. {par} is read as its {par}. "
+                             f"paragraph as printed.")
         else:
             if t.count == 1 and t.numbered:
                 how = "a single paragraph, unnumbered"
@@ -364,9 +529,12 @@ class Linter:
         if target_act.amended_by_us and ("*" in touched or art in touched or citing in (act.touched or set())):
             certainty = "probable"
             evidence += " Text consolidated by scripts/corpus/amend.py; the provision was edited there."
-        return {"category": category, "act": act.rel, "article": citing, "quote": quote, "target": tname,
-                "target_act": target_act.rel, "target_article": art, "target_paragraph": par,
-                "evidence": evidence, "certainty": certainty}
+        out = {"category": category, "act": act.rel, "article": citing, "quote": quote, "target": tname,
+               "target_act": target_act.rel, "target_article": art, "target_paragraph": par,
+               "evidence": evidence, "certainty": certainty}
+        if item:
+            out["target_item"] = {"kind": item[0], "label": item[1]}
+        return out
 
 
 def deleting_edit(act: Act, art: str) -> str | None:
@@ -385,7 +553,8 @@ def load_acts() -> list[Act]:
     return [Act(p) for p in sorted((ROOT / "corpus").glob("*/*/articles.jsonl"))]
 
 
-REF_FIELDS = ["target_act", "target_article", "target_paragraph"]
+REF_FIELDS = ["target_act", "target_article", "target_paragraph", "target_item"]
+OPTIONAL = {"target_item"}  # only on references to a point or indent (MH-262)
 FIELDS = {"broken_internal_ref": REF_FIELDS, "ref_to_deleted": REF_FIELDS, "broken_external_ref": REF_FIELDS,
           "impossible_date": ["date"], "expired_at_publication": ["deadline", "published"],
           "repeated_word": ["word", "paragraph", "offset"]}
@@ -400,8 +569,9 @@ def main() -> int:
     ap.add_argument("acts", nargs="*", help="corpus paths (e.g. rs/zakon-o-radu) to re-lint; default all")
     ap.add_argument("--issue", default="", help="issue id recorded as found_in for new entries")
     ap.add_argument("--dry-run", action="store_true", help="print counts, write nothing")
-    ap.add_argument("--show", choices=["unresolved", "hits", "future", "deadlines"],
-                    help="print unresolved chains, hits, future_break candidates or every dated deadline")
+    ap.add_argument("--show", choices=["unresolved", "hits", "future", "deadlines", "points"],
+                    help="print unresolved chains, hits, future_break candidates, every dated deadline or "
+                         "every checked point/indent reference")
     args = ap.parse_args()
     acts = load_acts()
     linter = Linter(acts)
@@ -433,13 +603,15 @@ def main() -> int:
     for e in result:
         e["lean"] = lean_name(e)
     result = [{k: e[k] for k in ["id", "category", "act", "article", "quote", "target"] + FIELDS[e["category"]]
-               + ["evidence", "certainty", "lean", "found_in"]} for e in result]
+               + ["evidence", "certainty", "lean", "found_in"] if k in e or k not in OPTIONAL} for e in result]
     if args.show == "unresolved":
         print("\n".join(linter.unresolved))
     if args.show == "future":
         print("\n".join(linter.future))
     if args.show == "deadlines":
         print("\n".join(linter.deadline_log))
+    if args.show == "points":
+        print("\n".join(linter.points_log))
     if args.show == "hits":
         for e in result:
             if e["act"] in relinted:
@@ -449,7 +621,7 @@ def main() -> int:
           f"unresolved {s['unresolved']}; dates {s['dates']}, deadlines {s['deadlines']} (dated {s['deadlines dated']}); "
           f"errors {len(uniq)} ({', '.join(f'{k} {v}' for k, v in sorted(Counter(h['category'] for h in uniq).items()))})")
     for k, v in sorted(s.items()):
-        if k.startswith(("unresolved: ", "future_break", "repetitions")):
+        if k.startswith(("unresolved: ", "future_break", "repetitions", "points ")):
             print(f"  {k} {v}")
     if args.dry_run:
         return 0
