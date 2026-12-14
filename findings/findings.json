@@ -2239,11 +2239,24 @@
         "article": "čl. 48 st. 3",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs",
         "quote": "Plaće zaposlenika, koji su budžetski korisnici, uređuju se Zakonom o plaćama i naknadama u institucijama Bosne i Hercegovine, a plaće ostalih zaposlenika određuju se aktom poslodavca, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o radu u institucijama Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+        "article": "čl. 48 st. 6",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs",
+        "quote": "Visinu dodatka na osnovnu plaću iz stava 4. ovoga člana za zaposlenike koji su budžetski korisnici uređuju se Zakonom o plaćama i naknadama u institucijama Bosne i Hercegovine, a za ostale zaposlenike određuje se aktom poslodavca, ako zakonom nije drugačije određeno."
       }
     ],
-    "explanation": "One article fixes the seniority uplift twice. St. 2: the salary is the base times the coefficient, and that total is increased by 0.5% for each started year of radni staž (service), at most 20%. St. 4 tač. a: employees are entitled to an allowance on the basic salary for 'uvećanje na osnovu radnog staža', 0.50% of the basic salary for each started year of efektivni staž, at most 20%. Witness: an employee of a legal person founded by BiH institutions who is not a budget user (so st. 3 and st. 6 do not send the matter to the salary law, and the law itself 'drugačije određuje'), with 10 started years of radni staž and 8 of efektivni staž. St. 2 gives a 5% uplift on the total; st. 4 tač. a gives 4% on the basic salary, for what both call the seniority uplift. If they are one uplift, no amount honours both. Doubt: the two could be read as cumulative entitlements (pay both), in which case both are honoured and the finding is rejected; 'efektivni staž' is not defined in the act. Same act, same scope: no priority rule decides. Text: the Parliamentary Assembly's unofficial consolidated text of the Zakon o radu u institucijama BiH (June 2025; 26/04 to 88/23), not an official consolidation.",
+    "explanation": "One article fixes the seniority uplift twice. St. 2: the salary is the base times the coefficient, and that total is increased by 0.5% for each started year of radni staž (service), at most 20%. St. 4 tač. a: employees are entitled to an allowance on the basic salary for 'uvećanje na osnovu radnog staža', 0.50% of the basic salary for each started year of efektivni staž, at most 20%. Witness: an employee of a legal person founded by BiH institutions who is not a budget user (so st. 3 and st. 6 do not send the matter to the salary law, and the law itself 'drugačije određuje'), with 10 started years of radni staž and 8 of efektivni staž. St. 2 gives a 5% uplift on the total; st. 4 tač. a gives 4% on the basic salary, for what both call the seniority uplift. If they are one uplift, no amount honours both. Doubt: the two could be read as cumulative entitlements (pay both), in which case both are honoured and the finding is rejected; 'efektivni staž' is not defined in the act. Same act, same scope: no priority rule decides. Text: the Parliamentary Assembly's unofficial consolidated text of the Zakon o radu u institucijama BiH (June 2025; 26/04 to 88/23), not an official consolidation. Formalized in MH-282 (BihLaw.Findings.Bih0049, `conflict`), read as one entitlement: both paragraphs name the seniority uplift ('uvećava za 0,5% za svaku godinu započetog radnog staža', 'uvećanje na osnovu radnog staža'), with the same rate, the same cap and, reading st. 2's 'ukupan iznos' (base times coefficient) as the basic salary of st. 4, the same base; read as cumulative, the law would pay 1% a year up to 40% for one title, which neither paragraph says. Budget users are exceptions to both (st. 3 for the salary, st. 6 for the amount of the allowance). Witness: 10 started years of radni staž and 8 of efektivni staž, so 5% against 4%; where the two kinds of service coincide the amounts agree (`agree_of_same_staz`). Doubts kept for the cross-check: the cumulative reading (then the finding is rejected) and the meaning of 'efektivni staž', which the act does not define; if it never differs from radni staž, nothing collides.",
     "found_in": "MH-71",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0049",
+      "theorem": "BihLaw.Findings.Bih0049.conflict"
+    }
   },
   {
     "id": "BIH-0050",
@@ -2366,9 +2379,13 @@
         "quote": "osim ako posebnim propisom nije drugačije određeno."
       }
     ],
-    "explanation": "An employer that, within a year of dismissing workers for economic, technical or organisational reasons (čl. 96 st. 1 tač. a) or in a collective redundancy (čl. 109), intends to hire for the same qualifications or post must first offer the job to the dismissed workers (čl. 96 st. 3, čl. 110 st. 3; an offence under čl. 171). An employer under the Uredba (federal institutes, agencies, public enterprises and institutions founded by the Federation, majority federal companies) may hire only after public advertisement (čl. 4 st. 1), with no exception for re-employment (čl. 5), and must decide to hire one or more candidates from the list of successful candidates (čl. 12 st. 4). Witness: a federal public institution dismissed X for organisational reasons five months ago and now fills the same post. Offering X the job and hiring X without advertisement breaks the Uredba; advertising, when X does not apply or is not on the list, obliges the employer to hire from the list, which breaks the law's duty to employ X before others. Doubts: (1) the Uredba applies 'osim ako posebnim propisom nije drugačije određeno' (čl. 1 st. 1); if čl. 96 st. 3 is such a special rule, the Uredba yields expressly and the finding is rejected; (2) an invitation to apply might be read as the offer. Within the law alone (čl. 20a st. 2 against čl. 96 st. 3) the employer can advertise and still offer the job to X first. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text. Text of the Uredba: the Federal Administration for Inspection Affairs' consolidation of 13/19, 9/21 and 53/21 (fuzip.gov.ba), not an official consolidated text.",
+    "explanation": "An employer that, within a year of dismissing workers for economic, technical or organisational reasons (čl. 96 st. 1 tač. a) or in a collective redundancy (čl. 109), intends to hire for the same qualifications or post must first offer the job to the dismissed workers (čl. 96 st. 3, čl. 110 st. 3; an offence under čl. 171). An employer under the Uredba (federal institutes, agencies, public enterprises and institutions founded by the Federation, majority federal companies) may hire only after public advertisement (čl. 4 st. 1), with no exception for re-employment (čl. 5), and must decide to hire one or more candidates from the list of successful candidates (čl. 12 st. 4). Witness: a federal public institution dismissed X for organisational reasons five months ago and now fills the same post. Offering X the job and hiring X without advertisement breaks the Uredba; advertising, when X does not apply or is not on the list, obliges the employer to hire from the list, which breaks the law's duty to employ X before others. Doubts: (1) the Uredba applies 'osim ako posebnim propisom nije drugačije određeno' (čl. 1 st. 1); if čl. 96 st. 3 is such a special rule, the Uredba yields expressly and the finding is rejected; (2) an invitation to apply might be read as the offer. Within the law alone (čl. 20a st. 2 against čl. 96 st. 3) the employer can advertise and still offer the job to X first. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text. Text of the Uredba: the Federal Administration for Inspection Affairs' consolidation of 13/19, 9/21 and 53/21 (fuzip.gov.ba), not an official consolidated text. Formalized in MH-282 (BihLaw.Findings.Bih0051, `conflict`, `law_prevails`): law čl. 96 st. 3 read as binding the employer to employ X when X accepts the offer ('ponuditi zaposlenje'); Uredba čl. 4 st. 1 and čl. 12 st. 4 as one duty (hire after the advertisement, a candidate from the list), with the čl. 5 cases as an exception. Witness as above, X accepting the offer but not on the list of successful candidates (X did not apply or did not pass the selection); when X is on the list the employer may choose X ('jednog ili više kandidata sa liste'), so the collision needs X off it. 'Poseban propis' (Uredba čl. 1 st. 1) is read as in BIH-0050, a provision other than the Zakon o radu, the general law the Uredba implements; then neither norm yields, the ranks differ and no rule reconciles them (`unsettled_of_rank_ne`), while lex superior decides for the law. `settled_if_law_is_special_regulation` proves that the opposite reading settles the collision for the law, which would reject the finding. Doubt (2) stays: if inviting X to apply counts as the offer, the law is met and nothing collides. Čl. 110 st. 3 collides the same way and is not modelled.",
     "found_in": "MH-71",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0051",
+      "theorem": "BihLaw.Findings.Bih0051.conflict"
+    }
   },
   {
     "id": "BIH-0052",
@@ -2504,11 +2521,32 @@
         "article": "čl. 97 st. 1",
         "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
         "quote": "Poslodavac može otkazati ugovor o radu radniku, bez obaveze poštivanja otkaznog roka, u slučaju da je radnik odgovoran za teži prijestup ili za težu povredu radnih obaveza iz ugovora o radu, a koji su takve prirode da ne bi bilo osnovano očekivati od poslodavca da nastavi radni odnos."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 100",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "U slučajevima iz čl. 97. i 99. ovog zakona, ugovor o radu može se otkazati u roku od 60 dana od dana saznanja za činjenicu zbog koje se daje otkaz, ali najduže u roku od jedne godine od dana učinjene povrede."
       }
     ],
-    "explanation": "Čl. 60 st. 1 forbids the employer to dismiss a woman during pregnancy, maternity leave or the use of the rights of čl. 63–65 (and a worker using those rights); its only carve-out is the expiry of a fixed-term contract (st. 2). Čl. 97 st. 1 allows dismissal without notice of any worker responsible for a serious offence or serious breach of duties that makes continued employment unreasonable. Witness: a pregnant worker is responsible for theft of the employer's property, a serious breach under the employer's pravilnik o radu (čl. 97 st. 4). Čl. 97 allows the dismissal; čl. 60 forbids it. The scopes cross (one is limited by the person, the other by the ground), so neither is strictly narrower and specialis does not decide; same act, no posterior; neither refers to the other. Doubt: the common reading treats the protection as absolute (a permission to dismiss for cause does not override a protected status the law sets without exception), which would be an interpretive priority the four rules do not encode; the certify session should decide whether to prove the collision genuine or reject it on that reading. The corpus text of st. 1 breaks the line after 'čl.' before '63., 64. i 65.', so the quote ends there. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text.",
+    "explanation": "Čl. 60 st. 1 forbids the employer to dismiss a woman during pregnancy, maternity leave or the use of the rights of čl. 63–65 (and a worker using those rights); its only carve-out is the expiry of a fixed-term contract (st. 2). Čl. 97 st. 1 allows dismissal without notice of any worker responsible for a serious offence or serious breach of duties that makes continued employment unreasonable. Witness: a pregnant worker is responsible for theft of the employer's property, a serious breach under the employer's pravilnik o radu (čl. 97 st. 4). Čl. 97 allows the dismissal; čl. 60 forbids it. The scopes cross (one is limited by the person, the other by the ground), so neither is strictly narrower and specialis does not decide; same act, no posterior; neither refers to the other. Doubt: the common reading treats the protection as absolute (a permission to dismiss for cause does not override a protected status the law sets without exception), which would be an interpretive priority the four rules do not encode; the certify session should decide whether to prove the collision genuine or reject it on that reading. The corpus text of st. 1 breaks the line after 'čl.' before '63., 64. i 65.', so the quote ends there. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text. Formalized in MH-282 (BihLaw.Findings.Bih0054, `conflict`): proved genuine, resting on the open term of čl. 97 st. 1, determined in the witness and for the same theft by a worker with no protected status (which shows čl. 97 is not narrower than čl. 60, so specialis does not decide). The permission also encodes čl. 100 (60 days from learning, a year from the breach) and čl. 101 (the worker heard). The doubt is kept and should decide certification: on the absolute reading of čl. 60 st. 1 the collision is settled (`settled_if_absolute`, encoded as an express override the act does not write) and the finding is rejected; on a reading limited by the article's heading ('Zabrana nejednakog postupanja') to dismissals because of pregnancy, the theft dismissal falls outside čl. 60. The second limb of st. 1 has no 'zbog', so the temporal reading was formalized. Elsewhere the act qualifies a dismissal protection expressly (čl. 103: a union representative may be dismissed with the ministry's prior consent); čl. 60 is unqualified, which argues for the absolute reading.",
     "found_in": "MH-71",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0054",
+      "theorem": "BihLaw.Findings.Bih0054.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "a koji su takve prirode da ne bi bilo osnovano očekivati od poslodavca da nastavi radni odnos",
+        "article": "čl. 97 st. 1",
+        "decided_by": "the employer, under review by the court in a dismissal dispute (čl. 102: the employer bears the burden of proof)",
+        "why": "a judgement of the weight of the breach in the circumstances; the act gives no criteria. The theorem takes it as determined in the witness and for the same theft by a worker with no protected status"
+      }
+    ]
   },
   {
     "id": "BIH-0055",
@@ -2827,11 +2865,24 @@
         "article": "čl. 3 st. 2",
         "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
         "quote": "Pravilnikom o radu, u skladu sa zakonom, uređuju se prava, obaveze i odgovornosti iz radnog odnosa, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+        "article": "čl. 3 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+        "quote": "Pravilnik o radu donosi nadležni organ poslodavca određen statutom, odnosno drugim internim aktom i lice koje samostalno obavlja preduzetničku djelatnost, ako zapošljava više od 15 radnika."
       }
     ],
-    "explanation": "The penal provision fines an employer 'ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4.'; čl. 3 st. 4 speaks only of an employer that refused the representative union's initiative to negotiate a collective agreement, and forbids that employer to regulate rights and duties by pravilnik o radu. Witness: an employer with more than 15 workers refuses the representative union's initiative. Adopting a pravilnik o radu breaks čl. 3 st. 4; not adopting one is the offence of čl. 264 st. 1 tač. 3 as printed. No conduct escapes both. The reference was probably meant for čl. 3 st. 2 (when rights are regulated by pravilnik o radu) or st. 6 (who adopts it); the linter does not see it because čl. 3 st. 4 exists. Doubt: a penal clause may be read as only punishing a duty the cited paragraph contains, and st. 4 contains none to adopt; on that reading the clause is empty and the finding should be rejected. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
+    "explanation": "The penal provision fines an employer 'ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4.'; čl. 3 st. 4 speaks only of an employer that refused the representative union's initiative to negotiate a collective agreement, and forbids that employer to regulate rights and duties by pravilnik o radu. Witness: an employer with more than 15 workers refuses the representative union's initiative. Adopting a pravilnik o radu breaks čl. 3 st. 4; not adopting one is the offence of čl. 264 st. 1 tač. 3 as printed. No conduct escapes both. The reference was probably meant for čl. 3 st. 2 (when rights are regulated by pravilnik o radu) or st. 6 (who adopts it); the linter does not see it because čl. 3 st. 4 exists. Doubt: a penal clause may be read as only punishing a duty the cited paragraph contains, and st. 4 contains none to adopt; on that reading the clause is empty and the finding should be rejected. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). Formalized in MH-282 (BihLaw.Findings.Bih0060, `conflict`) on the literal reading: the clause concerns the employers čl. 3 st. 4 describes and, fining an omission, requires them to adopt and publish a pravilnik o radu; st. 4 forbids the same employers to regulate rights by pravilnik. Same conditions, opposite contents, one act, no clause on priority. Entrepreneurs with 15 workers or fewer, who adopt no pravilnik (st. 6), are left out of both norms alike. The empty reading is proved too (`no_collision_if_empty`): if a penal clause only punishes a duty written elsewhere, and st. 4 has none, the offence has no case and nothing collides; the finding would then be rejected as a dead reference rather than a conflict. That doubt is kept for the cross-check.",
     "found_in": "MH-71",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0060",
+      "theorem": "BihLaw.Findings.Bih0060.conflict"
+    }
   },
   {
     "id": "BIH-0061",
@@ -3076,11 +3127,41 @@
         "article": "čl. 114 tač. b",
         "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
         "quote": "b) krađa, namjerno uništenje, oštećenje ili nezakonito raspolaganje sredstvima poslodavca, kao i nanošenje štete trećim licima koju je poslodavac dužan nadoknaditi;"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "article": "čl. 85 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "osim ako je počinio težu povredu radne obaveze, usljed koje je došlo do povrede."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "article": "čl. 118 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "U slučajevima iz članova 112, 113 i 116 ovog zakona, ugovor o radu može se otkazati u roku od trideset (30) dana od dana saznanja za činjenicu zbog koje se daje otkaz, ali najduže u roku od jedne godine od dana učinjene povrede."
       }
     ],
-    "explanation": "Čl. 76 st. 1 forbids the employer to dismiss a woman during pregnancy, pregnancy sick leave or maternity leave; its only carve-out is the expiry of a fixed-term contract (st. 2). Čl. 113 st. 1 allows dismissal without notice of any worker responsible for a serious breach of duties, and čl. 114 lists the serious breaches. Witness: a pregnant worker is responsible for theft of the employer's property (čl. 114 tač. b). Čl. 113 allows the dismissal; čl. 76 forbids it. The scopes cross (person against ground), so specialis does not decide; one act, no posterior; neither refers to the other. Where the act wants a serious-breach exception it writes one (čl. 85 st. 1 'osim ako je počinio težu povredu radne obaveze'), which argues that čl. 76 is absolute. Doubt: as for the FBiH pair (čl. 60 st. 1 vs čl. 97 st. 1, BIH-0054), the common reading treats the protection as absolute, an interpretive priority the four rules do not encode; the certify session should decide whether the collision is genuine or rejected on that reading. 'ne bi bilo osnovano očekivati … da nastavi radni odnos' is an open term (the employer, under court review). Text: the official consolidated text of the Brčko Zakon o radu, Službeni glasnik Brčko distrikta 12/25 (34/19, 2/21, 6/21, 15/22).",
+    "explanation": "Čl. 76 st. 1 forbids the employer to dismiss a woman during pregnancy, pregnancy sick leave or maternity leave; its only carve-out is the expiry of a fixed-term contract (st. 2). Čl. 113 st. 1 allows dismissal without notice of any worker responsible for a serious breach of duties, and čl. 114 lists the serious breaches. Witness: a pregnant worker is responsible for theft of the employer's property (čl. 114 tač. b). Čl. 113 allows the dismissal; čl. 76 forbids it. The scopes cross (person against ground), so specialis does not decide; one act, no posterior; neither refers to the other. Where the act wants a serious-breach exception it writes one (čl. 85 st. 1 'osim ako je počinio težu povredu radne obaveze'), which argues that čl. 76 is absolute. Doubt: as for the FBiH pair (čl. 60 st. 1 vs čl. 97 st. 1, BIH-0054), the common reading treats the protection as absolute, an interpretive priority the four rules do not encode; the certify session should decide whether the collision is genuine or rejected on that reading. 'ne bi bilo osnovano očekivati … da nastavi radni odnos' is an open term (the employer, under court review). Text: the official consolidated text of the Brčko Zakon o radu, Službeni glasnik Brčko distrikta 12/25 (34/19, 2/21, 6/21, 15/22). Formalized in MH-282 (BihLaw.Findings.Bih0066, `conflict`): proved genuine, resting on the open term of čl. 113 st. 1, determined in the witness and for the same theft by a worker with no protected status (which shows čl. 113 is not narrower than čl. 76). The permission also encodes čl. 114 tač. b, čl. 118 st. 1 (30 days from learning, a year from the breach) and čl. 119 (the worker heard). Čl. 116 tač. b (use of maternity leave as an unjustified reason) does not touch a dismissal for theft. The doubt is kept and should decide certification: the a contrario argument from čl. 85 st. 1 favours the absolute reading, on which the collision is settled (`settled_if_absolute`, encoded as an express override the act does not write) and the finding is rejected; it is an argument, not a clause, so the collision was proved.",
     "found_in": "MH-71",
-    "found_at": "2026-12-14"
+    "found_at": "2026-12-14",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0066",
+      "theorem": "BihLaw.Findings.Bih0066.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "a koji su takve prirode da ne bi bilo osnovano očekivati od poslodavca da nastavi radni odnos",
+        "article": "čl. 113 st. 1",
+        "decided_by": "the employer, under review by the court in a dismissal dispute",
+        "why": "a judgement of the weight of the breach in the circumstances; the act gives no criteria. The theorem takes it as determined in the witness and for the same theft by a worker with no protected status"
+      }
+    ]
   },
   {
     "id": "BIH-0067",
