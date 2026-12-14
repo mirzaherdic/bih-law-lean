@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Ingests the labour laws (roadmap phase 4, labour sweep, MH-67) of the state, FBiH and Brčko District.
+"""Ingests the labour laws (roadmap phase 4, labour sweep, MH-67, MH-256) of the state, FBiH, Brčko District and RS.
 
-  python3 scripts/corpus/labour.py [--offline] [--only state|fbih|brcko]
+  python3 scripts/corpus/labour.py [--offline] [--only state|fbih|brcko|rs] [--compare]
 
   state  Zakon o radu u institucijama Bosne i Hercegovine: the Parliamentary Assembly's unofficial consolidated
          text (juni 2025.; 26/04 … 88/23), PDF from parlament.ba.
@@ -12,7 +12,11 @@
   fbih   Zakon o radu (FBiH): no official consolidated text; the 26/16 text as adopted (Parliament of FBiH) with
          89/18, 44/22 and 39/24 applied by amend.py from scripts/corpus/amendments/fbih-zakon-o-radu.json.
 
-The RS Zakon o radu (1/16 and five amending laws) needs hand consolidation too: filed as its own issue by MH-67.
+  rs     Zakon o radu (RS, MH-256): no official consolidated text; the National Assembly's adopted text of 1/16,
+         checked word by word against the gazette page and corrected to its wording, with 66/18, 119/21, 112/23,
+         39/24, 59/26 and the Constitutional Court's decisions 91/21 (U-66/20) and 28/26 (U-53/25) applied by amend.py
+         from scripts/corpus/amendments/rs-zakon-o-radu.json. Built by rs_education.build (the RS recipe for laws in the
+         Assembly's DOCX), whose checks it shares; --compare prints every word difference from the gazette page.
 
 fetch_act.py's splitter is used in-process (split_articles), after these corrections of the extracted lines,
 each written to meta.json notes:
@@ -26,6 +30,8 @@ each written to meta.json notes:
     radu") and lettered sub-titles ("a) Sadržaj ugovora o radu") are taken out of the text and recorded as each
     article's "section", because the act numbers its paragraphs "1.", "2." too and the splitter cannot tell them
     apart.
+
+These corrections concern the PDFs (state, fbih, brcko); the RS act's are in RS (line_fixes, RS_GAZETTE_1_16).
 
 --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
@@ -41,6 +47,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amend  # noqa: E402
 import pdf_text  # noqa: E402
+import rs_education  # noqa: E402
 from fetch_act import ARTICLE, ROOT, check_sequence, count_articles, download, split_articles  # noqa: E402
 
 LOWER_CONTINUATION = re.compile(r"^[a-zčćžšđ]")
@@ -189,6 +196,246 @@ ACTS = {
     },
 }
 
+
+# RS: no official consolidated text; built by rs_education.build (the Assembly's adopted text checked word by word
+# against the gazette page, amending laws applied by amend.py from scripts/corpus/amendments/rs-zakon-o-radu.json,
+# every inserted text looked up in the amending law's adopted text and gazette page where one was found).
+RS_ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/"
+# The Ministry of Labour and Veterans' and Disabled Persons' Protection (mpb) posted the gazette pages of the law and
+# of its amending laws; vladars.net is unreachable, so they are read from the Wayback Machine.
+RS_MPB = "https://web.archive.org/web/{}id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/"
+MASTHEAD = ("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ Језик", "Hypo-Alpe-Adria Bank")
+# (article, paragraph, adopted text, gazette text): the Assembly's adopted text of 1/16 differs from the gazette page in
+# these words (typing slips, ekavian forms, "ovlašteno"/"ovlašćeno", numbers in figures); the text follows the gazette.
+RS_GAZETTE_1_16 = [
+    ("čl. 2", 1, "nije dukčije određeno", "nije drugačije određeno"),
+    ("čl. 3", 5, "o Pravilnku zatraži", "o pravilniku zatraži"),
+    ("čl. 3", 6, "nadležni organi poslodavca", "nadležni organ poslodavca"),
+    ("čl. 5", 2, "fizičko lica kod", "fizičko lice kod"),
+    ("čl. 6", 1, "1) Sindikatom, u", "1) Sindikat, u"),
+    ("čl. 7", 2, "o sitematizaciji je", "o sistematizaciji je"),
+    ("čl. 16", 1, "radniku obezbjedi obavljanje", "radniku obezbijedi obavljanje"),
+    ("čl. 22", 1, "usavršavanj,", "usavršavanje,"),
+    ("čl. 22", 2, "i ništavne.", "i ništave."),
+    ("čl. 27", 3, "člana koja se", "člana koje se"),
+    ("čl. 27", 3, "se nalaze evidenciji", "se nalazi na evidenciji"),
+    ("čl. 32", 1, "lice ovlašteno za", "lice ovlašćeno za"),
+    ("čl. 32", 1, "za zatupanje i", "za zastupanje i"),
+    ("čl. 32", 2, "lice koga ovlasti", "lice koje ovlasti"),
+    ("čl. 32", 2, "lice ovlašteno za", "lice ovlašćeno za"),
+    ("čl. 33", 1, "neodređeno vrijema, a", "neodređeno vrijeme, a"),
+    ("čl. 37", 5, "rada se vrši", "rada vrši"),
+    ("čl. 61", 3, "ugovorom se može utvrditi", "ugovorom može se utvrditi"),
+    ("čl. 67", 5, "U eviedenciji iz", "U evidenciji iz"),
+    ("čl. 80", 2, "drugim osnovama u", "drugim osnovima u"),
+    ("čl. 84", 3, "dio godišljeg odmora", "dio godišnjeg odmora"),
+    ("čl. 109", 1, "bolest, doškolovanje, specijalizacija", "bolest, doškolovavanje, specijalizacija"),
+    ("čl. 116", 1, "za kojega nakon", "za kojeg nakon"),
+    ("čl. 116", 1, "oporavka, ovlašteni doktor", "oporavka, ovlašćeni doktor"),
+    ("čl. 116", 3, "ponuđeni ugovora o", "ponuđeni ugovor o"),
+    ("čl. 116", 6, "otkazi ugovora o", "otkazi ugovor o"),
+    ("čl. 117", 2, "1. ovoga člana", "1. ovog člana"),
+    ("čl. 117", 4, "bolešću, poslodavc ne", "bolešću poslodavac ne"),
+    ("čl. 117", 4, "otkazi ugovora o", "otkazi ugovor o"),
+    ("čl. 118", 1, "može obezbjediti odgovarajuće", "može obezbijediti odgovarajuće"),
+    ("čl. 118", 1, "ovog Zakonom, bez", "ovog zakona, bez"),
+    ("čl. 123", 2, "nije drukčije uređeno", "nije drugačije uređeno"),
+    ("čl. 126", 2, "se isplaćuje samo", "se isplaćuju samo"),
+    ("čl. 131", 1, "propusta poslodaca da", "propusta poslodavca da"),
+    ("čl. 136", 2, "radnika provodi se", "radnika sprovodi se"),
+    ("čl. 138", 2, "1. tačka 1", "1. t. 1"),
+    ("čl. 139", 1, "po poslodvaca i", "po poslodavaca i"),
+    ("čl. 143", 2, "može zahtjevati naknadu", "može zahtijevati naknadu"),
+    ("čl. 151", 1, "isteku udaljenje iz", "isteku udaljenja iz"),
+    ("čl. 153", 1, "smislu člana 149", "smislu čl. 149"),
+    ("čl. 157", 1, "je donešen opšti", "je donesen opšti"),
+    ("čl. 158", 3, "neposredno obavješteni o", "neposredno obaviješteni o"),
+    ("čl. 161", 1, "za rešavanje socijalno", "za rješavanje socijalno"),
+    ("čl. 165", 1, "ih obavjesti o", "ih obavijesti o"),
+    ("čl. 170", 1, "višak obezbjedio ostvarivanje", "višak obezbijedio ostvarivanje"),
+    ("čl. 170", 2, "obavljanje zahtjeva ista", "obavljanje zahtijeva ista"),
+    ("čl. 171", 4, "od 6 mjeseci", "od šest mjeseci"),
+    ("čl. 172", 2, "drugo mesto rada", "drugo mjesto rada"),
+    ("čl. 172", 2, "od mesta u", "od mjesta u"),
+    ("čl. 172", 2, "i obezbjeđena naknada", "i obezbijeđena naknada"),
+    ("čl. 176", 1, "poslodvca:", "poslodavca:"),
+    ("čl. 176", 1, "mjeru bezbijednosti, vaspitnu", "mjeru bezbjednosti, vaspitnu"),
+    ("čl. 179", 1, "krivično delo na", "krivično djelo na"),
+    ("čl. 179", 1, "a poslodava ne", "a poslodavac ne"),
+    ("čl. 179", 1, "od 5 dana", "od pet dana"),
+    ("čl. 179", 3, "privremene sprečenosti za", "privremene spriječenosti za"),
+    ("čl. 179", 3, "krivičnog dela učinjenog", "krivičnog djela učinjenog"),
+    ("čl. 180", 3, "uredno obavještenog radnika", "uredno obaviještenog radnika"),
+    ("čl. 183", 1, "privremena sprečenost za", "privremena spriječenost za"),
+    ("čl. 188", 1, "2), stav", "2) i stav"),
+    ("čl. 190", 2, "zaključivanja uovora o", "zaključivanja ugovora o"),
+    ("čl. 191", 2, "od 8 dana", "od osam dana"),
+    ("čl. 191", 2, "je saglasn sa", "je saglasan sa"),
+    ("čl. 191", 4, "predsjednik reprezetnativnog sindikata", "predsjednik reprezentativnog sindikata"),
+    ("čl. 194", 4, "radniku obezbjedi neki", "radniku obezbijedi neki"),
+    ("čl. 195", 2, "odbiti zahtev radnika", "odbiti zahtjev radnika"),
+    ("čl. 195", 3, "iz stava 1", "iz st. 1"),
+    ("čl. 196", 1, "koji naveden", "koji je naveden"),
+    ("čl. 200", 1, "mu obezbjedi ostvarivanje", "mu obezbijedi ostvarivanje"),
+    ("čl. 201", 3, "od 3 mjeseca", "od tri mjeseca"),
+    ("čl. 206", 4, "da obezbjedi novčanu", "da obezbijedi novčanu"),
+    ("čl. 206", 6, "iz stava 1", "iz st. 1"),
+    ("čl. 214", 1, "sindikalnih aktivnsoti.", "sindikalnih aktivnosti."),
+    ("čl. 215", 4, "Predstavnicima sindikta dozvoljeno", "Predstavnicima sindikata dozvoljeno"),
+    ("čl. 218", 1, "217. stava 1", "217. stav 1"),
+    ("čl. 224", 2, "poslodavaca oragnizovanih na", "poslodavaca organizovanih na"),
+    ("čl. 228", 2, "na zahtev Odbora", "na zahtjev Odbora"),
+    ("čl. 228", 3, "nisu podneti dokazi", "nisu podnijeti dokazi"),
+    ("čl. 228", 5, "na sednici prisutno", "na sjednici prisutno"),
+    ("čl. 228", 5, "najmanje dve trećine", "najmanje dvije trećine"),
+    ("čl. 234", 5, "iz stav 1", "iz stava 1"),
+    ("čl. 241", 1, "udruženja poslodvaca mogu", "udruženja poslodavaca mogu"),
+    ("čl. 245", 2, "udruženja poslodvaca, učesnika", "udruženja poslodavaca, učesnika"),
+    ("čl. 245", 3, "udruženja poslodvaca učesnika", "udruženja poslodavaca učesnika"),
+    ("čl. 246", 3, "na zahtev jednog", "na zahtjev jednog"),
+    ("čl. 246", 4, "Ukoliko Ekonkomsko-socijalni", "Ukoliko Ekonomsko-socijalni"),
+    ("čl. 247", 1, "u djelu koji", "u dijelu koji"),
+    ("čl. 247", 1, "ne primenjuje na", "ne primjenjuje na"),
+    ("čl. 247", 2, "da primjene kolektivni", "da primijene kolektivni"),
+    ("čl. 247", 3, "od primene kolektivnog", "od primjene kolektivnog"),
+    ("čl. 248", 1, "od primene kolektivnog", "od primjene kolektivnog"),
+    ("čl. 251", 1, "kod poslodavavca bez", "kod poslodavca, bez"),
+    ("čl. 253", 1, "252. člana ovog", "252. ovog"),
+    ("čl. 256", 2, "poslodavca utrđuje se", "poslodavca utvrđuje se"),
+    ("čl. 264", 1, "smislu član 110", "smislu člana 110"),
+    ("čl. 264", 1, "i član 111", "i člana 111"),
+    ("čl. 264", 2, "iz st. 1", "iz stava 1"),
+    # punctuation, not words: 66/18 čl. 4 replaces the full stop that ends t. 30) ("tačka se zamjenjuje tačkom sa zapetom")
+    ("čl. 264", 1, "savjeta radnika (član 208. ovog zakona);", "savjeta radnika (član 208. ovog zakona)."),
+    ("čl. 265", 1, "ne obezbjedi pravo", "ne obezbijedi pravo"),
+    ("čl. 266", 2, "za za prekršaj", "za prekršaj"),
+    ("čl. 268", 1, "iz člana 35", "iz čl. 35"),
+    ("čl. 269", 2, "zaključivanja koleketivnih ugovora", "zaključivanja kolektivnih ugovora"),
+]
+NOTES_RS = [
+    "Not an official consolidated text: none exists on an official site (the National Assembly's 'Zakon o radu - "
+    "Prečišćen tekst', Službeni glasnik Republike Srpske 55/07, is the earlier law, which čl. 272 of this law repealed; "
+    "the gazette's e-RP database is paid). The text is the law as published in Službeni glasnik Republike Srpske 1/16 "
+    "(12 January 2016; in force on the eighth day after publication, čl. 273) with five amending laws and two decisions "
+    "of the Constitutional Court of Republika Srpska applied by hand (MH-256), edit by edit in "
+    "scripts/corpus/amendments/rs-zakon-o-radu.json, rebuilt by 'python3 scripts/corpus/labour.py --only rs'.",
+    "Base text: the Assembly's adopted Latin text of 1/16 (DOCX in a ZIP, law page 'Zakon o radu'), compared word by "
+    "word with the gazette page (Cyrillic, transliterated; copy of issue 1/16 posted by the Ministry of Labour and "
+    "Veterans' and Disabled Persons' Protection, vladars.net, read from the Wayback Machine; the Tax Administration "
+    "of RS posted the same issue). The adopted text differs from the gazette in 101 words (typing slips such as "
+    "'poslodvca', ekavian forms such as 'delo', 'ovlašteno' where the gazette prints 'ovlašćeno', numbers in figures "
+    "where the gazette spells them out); each is corrected to the gazette's wording (labour.py RS_GAZETTE_1_16). "
+    "Punctuation is the adopted text's except in čl. 264 st. 1 t. 30), which the gazette ends with a full stop and the "
+    "adopted text with a semicolon: 66/18 čl. 4 replaces that full stop, so the gazette's is put in first. Other "
+    "punctuation differences (commas) were not compared.",
+    "Kept as published (in the gazette too): čl. 172 numbers its third paragraph '(2)' again; the heading of čl. 267 "
+    "is printed 'Члана 267.' ('Člana 267.' in the adopted text, which also prints 'Člana 177.'), read as article "
+    "headings; the sections of Glava XIV are numbered '1.', '2.', '3. Otkaz ugovora o radu od strane radnika', then '2. "
+    "Otkaz ugovora o radu od strane poslodavca' with sub-titles '2.1 Razlozi za otkaz ugovora o radu' (čl. 179) and "
+    "'2.2. Postupak u slučaju otkaza ugovora o radu od strane poslodavca' (čl. 180-190), then '3. Otkaz ugovora o radu "
+    "izabranom predstavniku radnika'. The adopted text ends two section titles, '6. Utvrđivanje reprezentativnosti "
+    "sindikata i poslodavaca' (over čl. 222) and '4. Pregovaranje i zaključivanje kolektivnih ugovora' (over čl. 242), "
+    "with a full stop the gazette does not print; it is left out so they are read as section titles. Section '4. Osnovna prava i obaveze' has sub-titles '1) Prava radnika' to '4) Obaveze "
+    "poslodavca i radnika', recorded as '4. … / 1) …'. Chapter titles keep the DOCX's digraph spelling ('PRIMANjA').",
+    "Amending laws, all read in the Assembly's adopted Latin text (law pages under /la/akti/usvojeni-zakoni/): "
+    "Zakon o izmjenama i dopunama Zakona o radu 66/18 (17 July 2018, in force 1 August 2018), compared word by word "
+    "with its gazette page (Ministry copy): they differ only in 'Ovaj zakon se objavljuje' / 'objavljuje se'; "
+    "Zakon o izmjenama i dopunama Zakona o radu 119/21 (29 December 2021, in force 1 January 2022), compared word by "
+    "word with its gazette page (Ministry copy): they differ only in 'br. 01/16' / '1/16' and 'se objavljuje' / "
+    "'objavljuje se'; Zakon o izmjeni Zakona o radu 112/23 (22 December 2023, in force 1 January 2024), its new čl. 112 "
+    "found in the gazette page (Ministry copy, whose text layer runs some words together, so not compared word by "
+    "word); Zakon o dopunama Zakona o radu 39/24 (in force the day after publication) and Zakon o izmjeni i dopunama "
+    "Zakona o radu 59/26 (adopted 17 June 2026, in force the eighth day after publication; stored under "
+    "/akti/javna_rasprava/), for which no gazette page was found on an official site, so their text is the adopted "
+    "text's. 39/24 čl. 1 (čl. 126a st. 1) reads 'odluci nadležnog organ' in the adopted text; kept as written.",
+    "Constitutional Court of Republika Srpska (decisions read on ustavnisud.org). U-66/20 of 29 September 2021: "
+    "'Utvrđuje se da član 179. stav 3. tačka 5) Zakona o radu (… br. 1/16 i 66/18) nije u saglasnosti sa Ustavom "
+    "Republike Srpske.' U-53/25 of 25 March 2026: čl. 152 st. 2 'u dijelu koji glasi: “od organa koji je pokrenuo "
+    "krivični postupak, odnosno odredio pritvor“' and čl. 153 st. 1 t. 1) 'u dijelu koji glasi: “na teret organa koji je "
+    "pokrenuo krivični postupak, odnosno odredio pritvor“' are not in conformity with the Constitution. Under čl. 120 "
+    "st. 5 of the Constitution of Republika Srpska such a provision 'prestaje da važi danom objavljivanja odluke "
+    "Ustavnog suda'; neither decision sets another date. The annulled words are removed from the text (edits named "
+    "'91/21 (Ustavni sud RS U-66/20)' and '28/26 (Ustavni sud RS U-53/25)'): čl. 179 st. 3 keeps items 1)-4), 6) and 7) "
+    "with their numbers; čl. 152 st. 2 ends 'uz pravo na regresni zahtjev.'; čl. 153 t. 1) ends 'ali ne zbog "
+    "nenadležnosti;' (the comma before the annulled words goes with them). The gazette pages of 91/21 and 28/26 were "
+    "not read. That 91/21 publishes U-66/20 and 28/26 publishes U-53/25 is inferred: 119/21 is the first amending law "
+    "to cite '91/21 – Odluka Ustavnog suda' (U-66/20 cites the law as '1/16 i 66/18' and was decided on 29 September "
+    "2021); U-53/25 cites the law up to "
+    "39/24, and the Court's decision U-133/25 of 24 June 2026 and 59/26 čl. 1 cite it up to '28/26 – Odluka Ustavnog "
+    "suda'. A search of the Court's decisions (MH-256) found no other decision finding a provision of this law "
+    "unconstitutional in those periods.",
+    "How the amendments were read. They are applied in order, so 66/18 čl. 1 (čl. 121 st. 3 and 4) is replaced by "
+    "119/21 čl. 2 (the whole of čl. 121), and 66/18 čl. 3 (čl. 194 st. 2 'prosječne mjesečne plate nakon oporezivanja "
+    "isplaćene radniku') is undone by 119/21 čl. 15. 66/18 čl. 4 inserts čl. 264 st. 1 t. 30), renumbers t. 30) as t. "
+    "31), ends it with a semicolon and adds t. 32). 119/21 čl. 3 renames the section over čl. 122-126 '2. Osnovna "
+    "plata'; čl. 4 deletes čl. 122 (kept as '(brisano)'). Where 119/21 adds words 'poslije riječi X' and X is followed "
+    "by a comma, the words go after the comma, with their own punctuation as written: čl. 125 and čl. 129 'zakonom, "
+    "kolektivnim ugovorom, opštim aktom'; čl. 130 st. 1 'Zakonom, kolektivnim ugovorom opštim aktom' and čl. 131 st. 3 "
+    "'ovim zakonom, kolektivnim ugovorom opštim aktom' (the added words carry no comma); čl. 130 st. 2 'Zakonom, "
+    "kolektivnim ugovorom, ili opštim aktom' ('dodaju se zapeta i riječi'). In čl. 131 st. 3 'zakonom' occurs twice; "
+    "the words go after the first ('propisanih ovim zakonom'), the second being 'ako ovim ili drugim zakonom nije "
+    "drugačije određeno'. 119/21 čl. 18 numbers its new articles '271v', '271g', '271d' (Latin letters for the "
+    "Cyrillic в, г, д after 271a and 271b) and 59/26 čl. 2 adds '271đ' and '271e'; the ids keep them. 119/21 čl. 6 "
+    "renumbers čl. 124 st. 3 as st. 4 and replaces its first word 'Opštim' with 'Kolektivnim ugovorom, opštim'.",
+    "Other amendments: the National Assembly's list of adopted laws (full-text filter 'o radu', checked 2026-12-14) "
+    "shows 1/16, 66/18, 119/21, 112/23, 39/24 and 59/26 and the earlier law 55/07, nothing later; 59/26 čl. 1 cites the "
+    "act as '1/16, 66/18, 91/21 – Odluka Ustavnog suda Republike Srpske, 119/21, 112/23, 39/24 i 28/26 – Odluka "
+    "Ustavnog suda Republike Srpske'. The gazette's act lists need a subscription and were not checked for acts after "
+    "59/26.",
+]
+RS = {
+    "slug": "zakon-o-radu",
+    "title": "Zakon o radu",
+    "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, "
+               "28/26 (odluka Ustavnog suda RS), 59/26",
+    "base": {"act": "1/16", "url": RS_ASSEMBLY + "usvojeni_zakoni/zakon_o_radu_la.zip", "file": "zakon_o_radu_la.zip"},
+    # The adopted text misprints two article headings and ends two section titles with a full stop (the gazette
+    # prints "Члан 177." and no full stop; it too prints "Члана 267.").
+    "line_fixes": [("Člana 177.", "Član 177."), ("Člana 267.", "Član 267."),
+                   ("6. Utvrđivanje reprezentativnosti sindikata i poslodavaca.",
+                    "6. Utvrđivanje reprezentativnosti sindikata i poslodavaca"),
+                   ("4. Pregovaranje i zaključivanje kolektivnih ugovora.",
+                    "4. Pregovaranje i zaključivanje kolektivnih ugovora")],
+    "numbered_subtitles": True,
+    "gazette_pages": {
+        "1/16": {"url": RS_MPB.format("20220308195831") + "Zakon-o-radu.pdf", "file": "Zakon-o-radu.pdf",
+                 "start": "ЗАКОН\nО РАДУ\nГЛАВА I", "end": "Број: 02/1-021-1715/15", "drop": [MASTHEAD],
+                 "misprints": [("\nЧлана 267.\n", "\nЧлан 267.\n")]},
+        "66/18": {"url": RS_MPB.format("20220308195816") + "Zakon-o-radu-Izmjene1.pdf",
+                  "file": "Zakon-o-radu-Izmjene1.pdf",
+                  "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О РАДУ", "end": "Број: 02/1-021-727/18"},
+        "119/21": {"url": RS_MPB.format("20220308195906") + "Zakon-o-radu-%20Izmjene%202.pdf",
+                   "file": "Zakon-o-radu-Izmjene2.pdf",
+                   "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О РАДУ\nЧлан 1.", "end": "Број: 02/1-021-1067/21"},
+        "112/23": {"url": RS_MPB.format("20240413005100") + "Zakon%20o%20izmjeni%20Zakona%20o%20radu-112-23.pdf",
+                   "file": "Zakon-o-izmjeni-Zakona-o-radu-112-23.pdf",
+                   "start": "О ИЗМЈЕНИ ЗАКОНА О РАДУ\nЧлан 1.", "end": "Број: 02/1-021-1457/23"},
+    },
+    "amendments": [
+        {"act": "66/18", "url": RS_ASSEMBLY + "usvojeni_zakoni/Zak%20izmj%20dop%20Zak%20radu_la.zip",
+         "file": "Zak_izmj_dop_Zak_radu_la.zip", "end": "Broj: 02/1-021-727", "compare": True,
+         "gazette_wording": [("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se")]},
+        {"act": "119/21", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20radu_la.zip",
+         "file": "lat_Zakon_o_izmj_i_dop_Zakona_o_radu_la.zip", "end": "Broj: 02/1-021- 1067", "compare": True,
+         "gazette_wording": [("br. 01/16,", "br. 1/16,"), ("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se")]},
+        {"act": "112/23", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat_zakon_o_izmj_zakona_o_radu_hp_la.zip",
+         "file": "lat_zakon_o_izmj_zakona_o_radu_hp_la.zip", "end": "Broj: 02/1-021-1457/23"},
+        {"act": "39/24", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat_zakon_o_dopunama_zakona_o_radu_la.zip",
+         "file": "lat_zakon_o_dopunama_zakona_o_radu_la.zip", "end": "Broj: 02/1-021- 447/24"},
+        {"act": "59/26", "url": RS_ASSEMBLY + "javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20radu.zip",
+         "file": "Zak_o_izmj_i_dop_Zak_o_radu.zip", "end": "Broj: 02/1-021- 793/26"},
+    ],
+    "corrections": [{"op": "replace", "article": a, "paragraph": n, "old": old, "new": new}
+                    for a, n, old, new in RS_GAZETTE_1_16],
+    "notes": NOTES_RS,
+    "recipe": "labour.py",
+    "other_urls": [
+        "https://www.ustavnisud.org/Odluke.aspx?cat=13&subcat=39&lang=bos&odluka=1395&odldet=4164",
+        "https://www.ustavnisud.org/Odluke.aspx?cat=13&subcat=39&lang=bos&odluka=1823&odldet=5454",
+        "https://www.ustavnisud.org/Odluke.aspx?cat=13&subcat=39&lang=bos&odluka=1837&odldet=5496",
+        "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=o%20radu",
+    ],
+}
 
 def join_continuations(lines: list[str]) -> tuple[list[str], list[str]]:
     out: list[str] = []
@@ -366,11 +613,15 @@ def build(key: str, offline: bool) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="read the PDFs from the acts' raw/ folders")
-    parser.add_argument("--only", choices=sorted(ACTS))
+    parser.add_argument("--only", choices=sorted([*ACTS, "rs"]))
+    parser.add_argument("--compare", action="store_true",
+                        help="rs: print every word difference between the adopted text and the gazette page")
     args = parser.parse_args()
     for key in ACTS:
         if args.only in (None, key):
             build(key, args.offline)
+    if args.only in (None, "rs"):
+        rs_education.build(RS, args.offline, args.compare)
     return 0
 
 

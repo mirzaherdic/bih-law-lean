@@ -1,0 +1,76 @@
+[
+  {"op": "replace_paragraph", "by": "66/18 čl. 1", "article": "čl. 121", "paragraph": 3, "expect": "(3) Pod platom u smislu", "text": "(3) Plata iz stava 1. ovog člana je plata prije oporezivanja porezom na dohodak."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 1", "article": "čl. 121", "after": 3, "text": "(4) Bruto plata je plata iz stava 3. ovog člana uvećana za doprinose."},
+  {"op": "insert_paragraph", "by": "66/18 čl. 2", "article": "čl. 123", "after": 2, "text": "(3) U elementima za određivanje plate iz st. 1. i 2. ovog člana sadržan je porez na dohodak."},
+  {"op": "replace", "by": "66/18 čl. 2", "article": "čl. 123", "paragraph": 4, "old": "(3) Ukoliko cijena rada", "new": "(4) Ukoliko cijena rada"},
+  {"op": "replace", "by": "66/18 čl. 2", "article": "čl. 123", "paragraph": 5, "old": "(4) Ako Ekonomsko-socijalni", "new": "(5) Ako Ekonomsko-socijalni"},
+  {"op": "replace", "by": "66/18 čl. 2", "article": "čl. 123", "paragraph": 6, "old": "(5) Radni učinak", "new": "(6) Radni učinak"},
+  {"op": "replace", "by": "66/18 čl. 2", "article": "čl. 123", "paragraph": 7, "old": "(6) Ugovorom o radu", "new": "(7) Ugovorom o radu"},
+  {"op": "replace", "by": "66/18 čl. 3", "article": "čl. 194", "paragraph": 2, "old": "neto prosječne mjesečne plate radnika isplaćene", "new": "prosječne mjesečne plate nakon oporezivanja isplaćene radniku"},
+  {"op": "replace", "by": "66/18 čl. 4", "article": "čl. 264", "paragraph": 1, "old": "\n30) ako onemogućava ili ometa uspostavljanje", "new": "\n31) ako onemogućava ili ometa uspostavljanje"},
+  {"op": "replace", "by": "66/18 čl. 4", "article": "čl. 264", "paragraph": 1, "old": "(čl. 120. i 126. ovog zakona);", "new": "(čl. 120. i 126. ovog zakona);\n30) ako sa radnikom ugovori platu koja nije utvrđena u skladu sa čl. 121. i 123. ovog zakona;"},
+  {"op": "replace", "by": "66/18 čl. 4", "article": "čl. 264", "paragraph": 1, "old": "savjeta radnika (član 208. ovog zakona).", "new": "savjeta radnika (član 208. ovog zakona);"},
+  {"op": "replace", "by": "66/18 čl. 4", "article": "čl. 264", "paragraph": 1, "old": "savjeta radnika (član 208. ovog zakona);", "new": "savjeta radnika (član 208. ovog zakona);\n32) ukoliko ne postupi u skladu sa odredbom člana 271a. ovog zakona."},
+  {"op": "insert_article", "by": "66/18 čl. 5", "after": "čl. 271", "article": {"article": "čl. 271a", "paragraphs": ["U roku od 30 dana od dana stupanja na snagu ovog zakona poslodavci koji sa radnicima imaju zaključene ugovore o radu na iznos plate nakon oporezivanja (neto plate) dužni su uskladiti postojeće ugovore o radu sa odredbama čl. 121. i 123. ovog zakona tako da postojeće iznose plata uvećaju za iznos poreza na dohodak u skladu sa odredbama zakona kojim se oporezuje dohodak."]}},
+  {"op": "insert_article", "by": "66/18 čl. 5", "after": "čl. 271a", "article": {"article": "čl. 271b", "paragraphs": ["U roku od 30 dana od dana stupanja na snagu ovog zakona donosioci svih podzakonskih akata donesenih na osnovu ovog zakona dužni su uskladiti njihove odredbe sa odredbama čl. 121. i 123. ovog zakona."]}},
+
+  {"op": "replace", "by": "91/21 (Ustavni sud RS U-66/20)", "article": "čl. 179", "paragraph": 3, "expect": "(3) Poslodavac može da otkaže", "old": "\n5) ako njegovo ponašanje predstavlja radnju izvršenja krivičnog djela učinjenog na radu i u vezi sa radom, nezavisno od toga da li je protiv radnika pokrenut krivični postupak za krivično djelo;", "new": ""},
+
+  {"op": "replace_paragraph", "by": "119/21 čl. 1", "article": "čl. 120", "paragraph": 1, "expect": "(1) Radnik ostvaruje pravo na platu", "text": "(1) Radnik ostvaruje pravo na bruto platu, u skladu sa zakonom i kolektivnim ugovorom."},
+  {"op": "replace", "by": "119/21 čl. 1", "article": "čl. 120", "paragraph": 6, "old": "u skladu sa opštim aktom", "new": "u skladu sa kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace_article", "by": "119/21 čl. 2", "article": "čl. 121", "expect": "(1) Plata iz člana 120. stav 1.", "paragraphs": [
+    "(1) Plata iz člana 120. stav 1. ovog zakona sastoji se od osnovne plate i uvećanja plate propisanih ovim zakonom, kolektivnim ugovorom i ugovorom o radu, poreza na dohodak i doprinosa.",
+    "(2) Zakonom, kolektivnim ugovorom ili ugovorom o radu može se odrediti drugačiji način određivanja plate koji ne može biti nepovoljniji za radnika od načina obračuna plate iz stava 1. ovog člana.",
+    "(3) Plata iz stava 1. ovog člana umanjena za porez na dohodak i doprinose je neto plata radnika."]},
+  {"op": "replace", "by": "119/21 čl. 3", "article": "*", "field": "section", "old": "2. Plata za obavljeni rad i vrijeme provedeno na radu", "new": "2. Osnovna plata", "count": 5},
+  {"op": "replace_article", "by": "119/21 čl. 4", "article": "čl. 122", "expect": "Plata za obavljeni rad", "paragraphs": ["(brisano)"]},
+  {"op": "replace_article", "by": "119/21 čl. 5", "article": "čl. 123", "expect": "(1) Osnovna plata određuje se", "paragraphs": [
+    "(1) Osnovna plata određuje se na osnovu uslova potrebnih za rad na poslovima za koje je radnik zaključio ugovor o radu utvrđenih kolektivnim ugovorom, opštim aktom i vremena provedenog na radu.",
+    "(2) Elementi za određivanje plate iz stava 1. ovog člana su koeficijenti složenosti posla i cijena rada, ukoliko zakonom i kolektivnim ugovorom nije drugačije uređeno.",
+    "(3) Ukoliko cijena rada za područje, oblast ili granu nije utvrđena aktima iz stava 2. ovog člana, cijenu rada odlukom utvrđuje Vlada Republike Srpske na prijedlog Ekonomsko-socijalnog savjeta Republike Srpske, a na osnovu zahtjeva zainteresovane strane.",
+    "(4) Ako Ekonomsko-socijalni savjet ne dostavi prijedlog odluke iz stava 3. ovog člana u roku od 15 dana od dana prijema zahtjeva zainteresovane strane, odluku o cijeni rada donosi Vlada Republike Srpske u narednom roku od 15 dana.",
+    "(5) Ugovorom o radu može da se utvrdi osnovna plata u većem iznosu od osnovne plate utvrđene na osnovu elemenata iz kolektivnog ugovora ili opšteg akta."]},
+  {"op": "replace_paragraph", "by": "119/21 čl. 6", "article": "čl. 124", "paragraph": 1, "expect": "(1) Plata iz člana 123. ovog zakona uvećava se 0,3%", "text": "(1) Plata iz člana 123. ovog zakona uvećava se za 0,3% za svaku godinu radnog staža ukoliko drugim zakonom, kolektivnim ugovorom ili ugovorom o radu nije drugačije određeno."},
+  {"op": "replace", "by": "119/21 čl. 6", "article": "čl. 124", "paragraph": 2, "old": "u skladu sa opštim aktom", "new": "u skladu sa kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 6", "article": "čl. 124", "paragraph": 2, "old": "po osnovu otežanih", "new": "po osnovu radnog učinka, otežanih"},
+  {"op": "insert_paragraph", "by": "119/21 čl. 6", "article": "čl. 124", "after": 2, "text": "(3) Radni učinak iz stava 2. ovog člana određuje se na osnovu kvaliteta i obima obavljenog posla, kao i doprinosa radnika poslovnom rezultatu poslodavca koji se utvrđuje kolektivnim ugovorom, opštim aktima, ugovorom o radu ili drugim aktima poslodavca."},
+  {"op": "replace", "by": "119/21 čl. 6", "article": "čl. 124", "paragraph": 4, "old": "(3) Opštim aktom", "new": "(4) Opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 6", "article": "čl. 124", "paragraph": 4, "old": "(4) Opštim aktom", "new": "(4) Kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 7", "article": "čl. 125", "old": "80% osnovne plate", "new": "80% bruto plate"},
+  {"op": "replace", "by": "119/21 čl. 7", "article": "čl. 125", "old": "ovim zakonom, opštim aktom", "new": "ovim zakonom, kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 8", "article": "čl. 126", "paragraph": 1, "old": "u rokovima utvrđenim opštim aktom", "new": "u rokovima utvrđenim kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 8", "article": "čl. 126", "paragraph": 3, "old": "prilikom svake isplate", "new": "u roku propisanom stavom 1. ovog člana"},
+  {"op": "insert_paragraph", "by": "119/21 čl. 8", "article": "čl. 126", "after": 4, "text": "(5) Ministar donosi pravilnik kojim se propisuje sadržaj pismenog obračuna plate iz stava 3. ovog člana."},
+  {"op": "insert_paragraph", "by": "119/21 čl. 9", "article": "čl. 128", "after": 2, "text": "(3) Najniža plata koja se isplaćuje radniku iz stava 2. ovog člana uvećava se po osnovu radnog staža."},
+  {"op": "replace", "by": "119/21 čl. 10", "article": "čl. 129", "old": "ovim zakonom, opštim aktom", "new": "ovim zakonom, kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 11", "article": "čl. 130", "paragraph": 1, "old": "(1) Zakonom, opštim aktom", "new": "(1) Zakonom, kolektivnim ugovorom opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 11", "article": "čl. 130", "paragraph": 2, "old": "utvrđuje Zakonom ili opštim aktom", "new": "utvrđuje Zakonom, kolektivnim ugovorom, ili opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 12", "article": "čl. 131", "paragraph": 3, "old": "propisanih ovim zakonom, opštim aktom", "new": "propisanih ovim zakonom, kolektivnim ugovorom opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 13", "article": "čl. 132", "paragraph": 1, "old": "7) druga primanja utvrđena opštim aktom", "new": "7) druga primanja utvrđena kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 14", "article": "čl. 133", "old": "u skladu sa opštim aktom", "new": "u skladu sa kolektivnim ugovorom, opštim aktom"},
+  {"op": "replace", "by": "119/21 čl. 15", "article": "čl. 194", "paragraph": 2, "old": "prosječne mjesečne plate nakon oporezivanja isplaćene radniku", "new": "neto prosječne mjesečne plate radnika isplaćene"},
+  {"op": "replace", "by": "119/21 čl. 16", "article": "čl. 264", "paragraph": 1, "old": "u propisanim rokovima (čl. 120. i 126.", "new": "u propisanim rokovima i ne uruči pismeni obračun plate (čl. 120. i 126."},
+  {"op": "insert_article", "by": "119/21 čl. 17", "after": "čl. 268", "article": {"article": "čl. 268a", "paragraphs": ["Ministar će u roku od 60 dana od dana stupanja na snagu ovog zakona donijeti Pravilnik o sadržaju pismenog obračuna plate (član 126. stav 5)."]}},
+  {"op": "insert_article", "by": "119/21 čl. 18", "after": "čl. 271b", "article": {"article": "čl. 271v", "paragraphs": ["Donosioci svih podzakonskih akata donesenih na osnovu ovog zakona dužni su, u roku od 30 dana od dana stupanja na snagu ovog zakona, uskladiti njihove odredbe sa odredbama čl. 120. i 121. ovog zakona."]}},
+  {"op": "insert_article", "by": "119/21 čl. 18", "after": "čl. 271v", "article": {"article": "čl. 271g", "paragraphs": ["Poslodavci koji sa radnicima imaju zaključene ugovore o radu na iznos plate prije oporezivanja dužni su da, u roku od 30 dana od dana stupanja na snagu ovog zakona, postojeće ugovore o radu usklade sa odredbama ovog zakona na način da postojeći iznos plate prije oporezivanja uvećaju za iznos doprinosa u skladu sa propisima o doprinosima koji su važili do 31. decembra 2021. godine."]}},
+  {"op": "insert_article", "by": "119/21 čl. 18", "after": "čl. 271g", "article": {"article": "čl. 271d", "paragraphs": ["Do zaključivanja kolektivnih ugovora, radnicima će se isplaćivati plata prema važećim ugovorima o radu zaključenim između radnika i poslodavaca."]}},
+
+  {"op": "replace_article", "by": "112/23 čl. 1", "article": "čl. 112", "expect": "(1) Za vrijeme korišćenja porodiljskog odsustva", "paragraphs": [
+    "(1) Za vrijeme korišćenja porodiljskog odsustva žena ima pravo na naknadu plate u visini prosječne plate koju je ostvarila u toku posljednjih 18 mjeseci prije počinjanja porodiljskog odsustva.",
+    "(2) Ukoliko žena nije ostvarila platu za svih posljednjih 18 mjeseci, prilikom obračuna prosječne plate iz stava 1. ovog člana za svaki mjesec za koji nije ostvarila platu uzima se iznos najniže plate u Republici.",
+    "(3) Odredbe st. 1. i 2. ovog člana shodno se primjenjuju i na druga lica koja, u skladu sa ovim zakonom, imaju pravo na naknadu plate za vrijeme odsustvovanja sa posla zbog njege i staranja o djetetu.",
+    "(4) Naknada plate iz st. 1. i 2. ovog člana ostvaruje se na teret Javnog fonda za dječju zaštitu Republike Srpske."]},
+
+  {"op": "insert_article", "by": "39/24 čl. 1", "after": "čl. 126", "article": {"article": "čl. 126a", "paragraphs": [
+    "(1) Izuzetno od člana 126. ovog zakona, u slučaju kada je radniku onemogućena isplata plate putem tekućeg računa koja nije zasnovana na pravosnažnoj sudskoj, upravnoj ili drugoj odluci nadležnog organ, poslodavac platu i druga lična primanja radnika isplaćuje u gotovom novcu, putem pošte.",
+    "(2) Poslodavac je dužan da prije isplate plate iz stava 1. ovog člana dostavi pismeno obavještenje Poreskoj upravi o načinu i razlogu isplate i podacima o radniku kojem se vrši isplata plate u gotovom novcu, a način isplate plate urediće se instruktivnim aktom ministarstva nadležnog za oblast finansija."]}},
+  {"op": "insert_article", "by": "39/24 čl. 2", "after": "čl. 267", "article": {"article": "čl. 267a", "paragraphs": ["Novčanom kaznom od 200.000 KM kazniće se za prekršaj poslodavac koji isplati platu u gotovom novcu suprotno članu 126a. ovog zakona."]}},
+
+  {"op": "replace", "by": "28/26 (Ustavni sud RS U-53/25)", "article": "čl. 152", "paragraph": 2, "old": "regresni zahtjev od organa koji je pokrenuo krivični postupak, odnosno odredio pritvor.", "new": "regresni zahtjev."},
+  {"op": "replace", "by": "28/26 (Ustavni sud RS U-53/25)", "article": "čl. 153", "old": "ali ne zbog nenadležnosti, na teret organa koji je pokrenuo krivični postupak, odnosno odredio pritvor;", "new": "ali ne zbog nenadležnosti;"},
+
+  {"op": "replace_article", "by": "59/26 čl. 1", "article": "čl. 49", "expect": "Ako posebnim propisima nije drugačije utvrđeno", "paragraphs": [
+    "Ako posebnim zakonom nije drugačije propisano, pripravnički staž traje:\n1) tri mjeseca za lica sa završenim srednjim obrazovanjem,\n2) šest mjeseci za lica sa završenim visokim obrazovanjem, pod uslovom da se ova lica prvi put zapošljavaju u svojoj stručnoj spremi ili zvanju."]},
+  {"op": "insert_article", "by": "59/26 čl. 2", "after": "čl. 271d", "article": {"article": "čl. 271đ", "paragraphs": ["Postupci u vezi sa ostvarivanjem prava na pripravnički staž i trajanje pripravničkog staža, koji su započeti prije stupanja na snagu ovog zakona, okončaće se prema propisima koji su važili do dana stupanja na snagu ovog zakona."]}},
+  {"op": "insert_article", "by": "59/26 čl. 2", "after": "čl. 271đ", "article": {"article": "čl. 271e", "paragraphs": ["U roku do 30 dana od dana stupanja na snagu ovog zakona donosioci svih podzakonskih akata donesenih na osnovu ovog zakona dužni su uskladiti svoje podzakonske akte sa odredbom člana 49. ovog zakona."]}}
+]

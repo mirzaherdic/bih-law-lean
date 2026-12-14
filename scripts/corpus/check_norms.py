@@ -33,8 +33,8 @@ MODALITIES = {"obligation", "prohibition", "permission", "definition", "competen
 FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "values", "refs", "quote"]
 # Arabic article numbers (laws, RS Constitution, Brčko Statute), numbers per chapter ("čl. 1.5", "čl. 9.12a":
 # Izborni zakon BiH, MH-243) or constitution ids: "čl. IV" (BiH), "čl. IV.B.7", "čl. IX.11f" (FBiH); list items
-# "1)" or lettered "d)" (MH-63).
-ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?[a-z]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
+# "1)" or lettered "d)" (MH-63); suffix letters follow the RS alphabet order of inserted articles ("čl. 271đ", MH-256).
+ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?[a-zđ]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 REPEALED = re.compile(r"^\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?$", re.I)

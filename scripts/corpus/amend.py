@@ -15,7 +15,7 @@ edits before it), so write them in the order the amending article states its cha
       Without "paragraph" all paragraphs of the article; "article": "*" means the whole act, and then the
       article titles ("heading"), section titles ("section") and division titles ("part") too. "word": true
       matches old only as whole words. "field": "section" (or "heading", "part") replaces in that title of
-      the article instead of its paragraphs.
+      the article instead of its paragraphs (with "article": "*", in that title of every article that has one).
   {"op": "replace_paragraph", "by": …, "article": …, "paragraph": 1, "expect": "Punomoćnik može", "text": "…"}
   {"op": "delete_paragraph", "by": …, "article": …, "paragraph": 4, "expect": "Ako se pozivu"}
   {"op": "insert_paragraph", "by": …, "article": …, "after": 2, "text": "…"}        (after 0: first paragraph)
@@ -79,8 +79,12 @@ def replace(articles: list[dict], edit: dict) -> None:
     else:
         targets = [articles[find(articles, edit["article"])]]
     for a in targets:
-        if "field" in edit:   # one title field of one article ("section", "heading", "part")
-            if edit["field"] not in FIELDS or edit["field"] not in a:
+        if "field" in edit:   # one title field ("section", "heading", "part") of one article, or of all that have it
+            if edit["field"] not in FIELDS:
+                raise EditError(f"no field {edit['field']!r}")
+            if edit["field"] not in a:
+                if edit["article"] == "*":
+                    continue
                 raise EditError(f"{a['article']} has no {edit['field']!r}")
             a[edit["field"]], n = substitute(a[edit["field"]], edit)
             total += n

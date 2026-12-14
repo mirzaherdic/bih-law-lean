@@ -428,6 +428,11 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
         i = text.index(start)
         j = text.index("\n", text.index(end, i) + len(end))
         text = text[:i] + text[j:]
+    # (as printed, as read): misprinted article headings ("Члана 267.") read as headings; each found exactly once.
+    for printed, read in page.get("misprints", []):
+        if text.count(printed) != 1:
+            raise SystemExit(f"{act['slug']}: gazette misprint {printed!r} found {text.count(printed)} times")
+        text = text.replace(printed, read)
     return text
 
 
@@ -447,14 +452,23 @@ def squeeze(text: str) -> str:
 
 
 def act_words(articles: list[dict], title: str) -> tuple[list[str], list[str]]:
-    """The act's words in reading order (title, division titles, article titles, headings, text) and, for each
-    word, the article it belongs to."""
+    """The act's words in reading order (title, division titles, section titles, article titles, headings, text)
+    and, for each word, the article it belongs to. A section title ("4. … / 1) …") is read where it changes, each
+    level once."""
     out, where, parts = words(title), [""] * len(words(title)), set()
+    section: list[str] = []
     for a in articles:
         text = ""
         if a.get("part") and a["part"] not in parts:
             parts.add(a["part"])
             text = a["part"] + " "
+            section = []
+        levels = a.get("section", "").split(" / ") if a.get("section") else []
+        k = 0
+        while k < min(len(levels), len(section)) and levels[k] == section[k]:
+            k += 1
+        text += " ".join(levels[k:]) + " "
+        section = levels
         number = a["article"].removeprefix("čl. ")
         text += f"{a.get('heading', '')} Član {number}. " + " ".join(a["paragraphs"])
         w = words(text)
@@ -553,9 +567,9 @@ def added_text(edit: dict) -> list[str]:
 
 def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcribed: frozenset = frozenset()) -> list[str]:
     """Every inserted paragraph and every word added by a replacement must appear in each text of its amending law
-    (sources: act -> [adopted text, gazette text]). Paragraph numbers '(N) ' and additions shorter than four
-    letters (a renumbering, a deleted word) are not looked up. Edits of a transcribed act (no machine-readable
-    text) are not looked up."""
+    (sources: act -> [adopted text, gazette text]). Paragraph numbers '(N) ', additions shorter than four
+    letters (a renumbering, a deleted word) and the '(brisano)' of a deleted article are not looked up. Edits of a
+    transcribed act (no machine-readable text) are not looked up."""
     problems = []
     squeezed = {act: [squeeze(t) for t in texts] for act, texts in sources.items()}
     for edit in edits:
@@ -564,7 +578,7 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
             continue
         for text in added_text(edit):
             bare = re.sub(r"^\(\d+\)\s*", "", text)
-            if len(re.sub(r"\W", "", bare)) < 4:
+            if len(re.sub(r"\W", "", bare)) < 4 or bare == "(brisano)":   # a deleted article ("Član 122. briše se.")
                 continue
             for name, source in zip(("adopted text", "gazette page"), squeezed[act]):
                 if squeeze(bare) not in source:
@@ -577,10 +591,18 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     raw = fetch(act, act["base"], offline)
     gazette = gazette_text(act, act["base"]["act"], offline)
     lines = lines_of(raw, act["base"]["file"], "", word_numbering=True)
+    # (line as extracted, line as the gazette prints it): misprinted article headings ("Člana 177.") that the
+    # splitter would not see; each must match exactly one line.
+    for old, new in act.get("line_fixes", []):
+        hits = [i for i, line in enumerate(lines) if line == old]
+        if len(hits) != 1:
+            raise SystemExit(f"{act['slug']}: line fix {old!r} matches {len(hits)} lines")
+        lines[hits[0]] = new
     restored = 0
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette)
-    articles = split_articles(lines, title_above=act.get("title_above", False))
+    articles = split_articles(lines, title_above=act.get("title_above", False),
+                              numbered_subtitles=act.get("numbered_subtitles", False))
 
     if compare:
         print("\n".join(differences(articles, act["title"], gazette, everything=True)))
@@ -627,6 +649,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     checked = ("in the amending law's adopted text and gazette page"
                if all(a["act"] in act["gazette_pages"] for a in act["amendments"])
                else "in the amending law's adopted text, and in its gazette page where one was found")
+    recipe = act.get("recipe", "rs_education.py")   # the script that holds the act's entry (labour.py: RS Zakon o radu)
     if transcribed:
         checked += f" (the edits of {', '.join(sorted(transcribed))} were transcribed from the gazette page and not looked up)"
     meta = {
@@ -636,17 +659,18 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         "gazette": act["gazette"],
         "source_urls": ([act["base"]["url"]] + [a["url"] for a in act["amendments"]]
                         + [p["url"] for p in act["gazette_pages"].values()]
-                        + [a["outline_copy"]["url"] for a in act["amendments"] if a.get("outline_copy")]),
+                        + [a["outline_copy"]["url"] for a in act["amendments"] if a.get("outline_copy")]
+                        + act.get("other_urls", [])),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
         "articles": count_articles(articles),
         "notes": act["notes"] + [
             (f"{restored} paragraph and item numbers taken from the gazette page, " if restored else "")
             + (f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
-               f"applied by scripts/corpus/rs_education.py (amend.py); every inserted text was found {checked}."
+               f"applied by scripts/corpus/{recipe} (amend.py); every inserted text was found {checked}."
                if act["amendments"] else
                f"{len(corrections)} corrections to the wording of the copy it was checked against, and no amending law, "
-               "applied by scripts/corpus/rs_education.py.")],
+               f"applied by scripts/corpus/{recipe}.")],
     }
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
