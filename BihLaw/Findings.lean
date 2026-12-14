@@ -20,6 +20,8 @@ import BihLaw.Findings.Bih0012
 import BihLaw.Findings.Bih0012CrossCheck
 import BihLaw.Findings.Bih0014
 import BihLaw.Findings.Bih0015
+import BihLaw.Findings.Bih0019
+import BihLaw.Findings.Bih0021
 import BihLaw.Findings.Bih0022
 import BihLaw.Findings.Bih0022CrossCheck
 import BihLaw.Findings.Bih0029
@@ -29,6 +31,9 @@ import BihLaw.Findings.Bih0035CrossCheck
 import BihLaw.Findings.Bih0036
 import BihLaw.Findings.Bih0036CrossCheck
 import BihLaw.Findings.Bih0037
+import BihLaw.Findings.Bih0039
+import BihLaw.Findings.Bih0041
+import BihLaw.Findings.Bih0043
 
 /-!
 # BihLaw.Findings
