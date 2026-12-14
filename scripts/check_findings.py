@@ -33,7 +33,6 @@ REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "expl
 # "Cross-check: …" issue that checks it. They may stay certified without lean.cross_check only while
 # that issue is open: each cross-check session removes its ids, and the last one removes UNCHECKED.
 UNCHECKED = {
-    "BIH-0001": "MH-265", "BIH-0002": "MH-265", "BIH-0003": "MH-265", "BIH-0035": "MH-265",
     "BIH-0007": "MH-266", "BIH-0008": "MH-266", "BIH-0009": "MH-266", "BIH-0036": "MH-266",
     "BIH-0011": "MH-267", "BIH-0012": "MH-267", "BIH-0022": "MH-267", "BIH-0029": "MH-267",
 }

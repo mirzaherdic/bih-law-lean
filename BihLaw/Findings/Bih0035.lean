@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0035: the 15 days of čl. 255 st. 5, counted 'od dana dostavljanja' (sentence 2) and from enforceability (sentence 3)
@@ -64,10 +65,16 @@ def source (article : String) : Source :=
 postaje izvršno u roku od 15 dana od dana dostavljanja rešenja."
 
 Conditions encoded: the decision orders an act ('radnja koja je predmet izvršenja', sentence 1)
-and sets no time limit for it. Compliant: the 15 days are counted from the day of service. -/
+and sets no time limit for it. Compliant: the 15 days are counted from the day of service.
+
+Restricted, like `fromEnforceability`, to the cases the model covers (`enforceableDay s ≠ none`;
+MH-265). The restriction leaves cases out of the model. It is not a condition of either sentence,
+so it is put in both norms alike: in `fromEnforceability` alone it made sentence 3 look strictly
+narrower than sentence 2, so *lex specialis* (`BihLaw.Defeasible`) would have settled the pair
+(docs/method.md, "Priority data"). -/
 def fromService : Duty Case Nat :=
   { source := source "čl. 255 st. 5 rečenica 2"
-    applies := fun s => s.ordersAct = true ∧ s.timeLimitSet = false
+    applies := fun s => s.ordersAct = true ∧ s.timeLimitSet = false ∧ enforceableDay s ≠ none
     compliant := fun s d => d = s.serviceDay }
 
 /-- čl. 255 st. 5, sentence 3: "Rešenjem ostavljeni rok za izvršenje rešenja, odnosno propisani
@@ -95,7 +102,8 @@ it is served on 10 March and the party does not appeal. Sentence 2 counts the 15
 ends and the decision becomes enforceable under st. 3 tač. 1 (they end on 9 April). The
 authority cannot count from both. -/
 theorem conflict : DutyConflict fromService fromEnforceability :=
-  ⟨witness, ⟨rfl, rfl⟩, ⟨rfl, rfl, by simp [enforceableDay, witness]⟩, by
+  ⟨witness, ⟨rfl, rfl, by simp [enforceableDay, witness]⟩,
+    ⟨rfl, rfl, by simp [enforceableDay, witness]⟩, by
     intro d ⟨h1, h2⟩
     simp only [fromService, witness] at h1
     simp [fromEnforceability, enforceableDay, witness, h1] at h2⟩
@@ -112,7 +120,7 @@ theorem conflict_whenever_appealable (s : Case)
       ∀ d, ¬ (fromService.compliant s d ∧ fromEnforceability.compliant s d) := by
   have hDay : enforceableDay s = some (s.serviceDay + s.appealDays) := by
     simp [enforceableDay, hFirst, hNotLodged, hAppeal, hSusp]
-  refine ⟨⟨hAct, hNoLimit⟩, ⟨hAct, hNoLimit, by simp [hDay]⟩, ?_⟩
+  refine ⟨⟨hAct, hNoLimit, by simp [hDay]⟩, ⟨hAct, hNoLimit, by simp [hDay]⟩, ?_⟩
   intro d ⟨h1, h2⟩
   have e1 : d = s.serviceDay := h1
   have e2 : some (s.serviceDay + s.appealDays) = some d := by
@@ -132,5 +140,20 @@ theorem agree_when_enforceable_on_service (s : Case)
   refine ⟨rfl, ?_⟩
   show enforceableDay s = some s.serviceDay
   rcases hOnService with h | h <;> simp [enforceableDay, hFirst, hNotLodged, h]
+
+/-! ## As a genuine conflict (MH-261, added in the cross-check MH-265)
+
+The same two duties in `BihLaw.Defeasible`, unchanged: no exceptions, no priority data. -/
+
+def fromServiceNorm : Norm Case Nat := fromService.toNorm
+def fromEnforceabilityNorm : Norm Case Nat := fromEnforceability.toNorm
+
+/-- No priority rule reconciles the two sentences: they are in one paragraph of one act (so *lex
+posterior* does not order them), with the same conditions (so neither is *lex specialis*), and
+neither says it prevails or gives way. The collision `conflict` proves is genuine. -/
+theorem genuine : GenuineConflict fromServiceNorm fromEnforceabilityNorm := by
+  obtain ⟨s, hc⟩ := (dutyConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled_within_act rfl rfl (fun _ => Iff.rfl)
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 end BihLaw.Findings.Bih0035
