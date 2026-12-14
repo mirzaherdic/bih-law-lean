@@ -838,5 +838,477 @@
     "rejected_reason": "Resolved: čl. 210 st. 4 is expressly an exception ('Izuzetno od stava 1 ovog člana') and is both later and special; čl. 210 st. 2 also defers to substantive laws on the right of appeal. The articles left naming the Commission state the general rule that st. 4 carves out.",
     "found_in": "MH-61",
     "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0022",
+    "title": "Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 11 st. 2",
+        "quote": "Smrtna kazna može se izuzetno propisati i izreći samo za najteže oblike teških krivičnih djela."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. II st. 2",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 3 tač. b",
+        "quote": "Entiteti i sve njihove administrativne jedinice će se u potpunosti pridržavati ovog Ustava, kojim se stavljaju van snage zakonske odredbe Bosne i Hercegovine i ustavne i zkonske odredbe entiteta koje mu nisu saglasne"
+      }
+    ],
+    "explanation": "RS Constitution čl. 11 st. 2 allows the RS legislature to prescribe, and its courts to impose, the death penalty, exceptionally and only for the most serious forms of grave criminal offences. The BiH Constitution makes the rights and freedoms of the European Convention 'i u njenim protokolima' directly applicable throughout BiH with priority over all other law (čl. II st. 2), lists among the agreements to be applied the ICCPR with its 'Opcioni protokoli (1966 i 1989)' (Aneks I item 7), and binds the entities to comply fully with it, superseding inconsistent entity constitutional provisions (čl. III st. 3 tač. b). Witness: the National Assembly of RS enacts a criminal law that prescribes the death penalty for the gravest form of aggravated murder; RS čl. 11 st. 2 permits this, and it is forbidden if a protocol binding BiH abolishes the death penalty. Doubts, why this stays a candidate: the right to life in BiH čl. II st. 3 tač. a does not by itself exclude the death penalty; the abolition rule would be in the protocols to the Convention and in the 1989 Optional Protocol named in Aneks I, whose texts (and any exception they allow, e.g. for time of war) are not in corpus/, so the candidate waits until they are ingested. The RS text read is the National Assembly's consolidation to 117/05; what the amendment in Službeni glasnik RS 27/08 changed is not identified (meta.json). Whether any RS law now prescribes the death penalty was not checked (no RS criminal code in corpus/).",
+    "explanation_bs": "Ustav RS (čl. 11 st. 2) dopušta da se smrtna kazna izuzetno propiše i izrekne, dok Ustav BiH (čl. II st. 2) propisuje direktnu primjenu i prioritet Evropske konvencije i njenih protokola nad svim ostalim zakonima. Odlučujući tekstovi protokola nisu u korpusu, pa nalaz ostaje kandidat.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0023",
+    "title": "Voting by dual citizens who live abroad: every RS citizen aged 18 'ima pravo da bira' (RS čl. 29 st. 1) vs dual citizens may vote in the entities only if BiH is their state of residence (BiH čl. I st. 7 tač. d)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 29 st. 1",
+        "quote": "Građanin koji je navršio 18 godina života ima pravo da bira i da bude biran."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 29 st. 3",
+        "quote": "Biračko pravo na osnovu člana 29. stiče se nakon prethodnog prebivališta u određenom mjestu u trajanju koje se utvrđuje zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. I st. 7 tač. d",
+        "quote": "Lica sa dvojnim državljanstvom mogu glasati u Bosni i Hercegovini i u entitetima samo ako je Bosna i Hercegovina država njihovog prebivališta."
+      }
+    ],
+    "explanation": "Witness: a person aged 18 or more who is a citizen of RS (and so of BiH, BiH čl. I st. 7 tač. a) and of another state, who had residence in an RS municipality for the period the law requires and now lives in that other state. RS čl. 29 st. 1 gives every RS citizen of 18 the right to vote; st. 3 adds only that the right is acquired after prior residence ('prethodnog prebivališta') of a legal duration. BiH čl. I st. 7 tač. d lets persons with dual citizenship vote in BiH and in the entities only if BiH is their state of residence. Neither provision has an exception for the other; under BiH čl. III st. 3 tač. b the BiH rule would prevail. Doubts: st. 3 may be read as requiring current residence lasting for the legal period, in which case BiH is the state of residence and the situations do not overlap; voter registration and out-of-country voting are governed by the election law (Izborni zakon BiH, not in corpus/), which may already apply the residence condition; a constitutional right to vote is commonly read subject to the conditions of electoral law.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0024",
+    "title": "Voting by dual citizens who live abroad: 'Svi građani' have the right 'da biraju i da budu birani' (FBiH čl. II.A.2 st. 2 b) vs dual citizens may vote in the entities only if BiH is their state of residence (BiH čl. I st. 7 tač. d)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. II.A.2 st. 2 tač. b",
+        "quote": "politička prava: da učestvuju u javnim poslovima; da imaju jednak pristup javnim službama; da biraju i da budu birani."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. I st. 7 tač. d",
+        "quote": "Lica sa dvojnim državljanstvom mogu glasati u Bosni i Hercegovini i u entitetima samo ako je Bosna i Hercegovina država njihovog prebivališta."
+      }
+    ],
+    "explanation": "Witness: a citizen of the Federation (and so of BiH) who also holds the citizenship of another state and lives there. FBiH čl. II.A.2 st. 2 b gives all citizens the political right to vote and be elected, with no residence condition. BiH čl. I st. 7 tač. d lets persons with dual citizenship vote in the entities only if BiH is their state of residence. FBiH čl. II.A.5 c repeats the BiH conditions for holding a second citizenship but says nothing about voting. Doubts: FBiH čl. II.A.1 introduces the catalogue as applying the rights of BiH čl. II in the Federation, and the catalogue may be read as subject to the BiH Constitution and electoral law; the election law (not in corpus/) governs who may register; 'građani' may be read as the electorate defined by law. Unlike RS čl. 29 st. 3, the FBiH text has no residence clause at all.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0025",
+    "title": "Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.B.7 tač. a",
+        "quote": "Predsjednik Federacije nadležan je za: … imenovanje Vlade, šefova diplomatskih misija"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 1 tač. a",
+        "quote": "Sljedeća pitanja su u nadležnosti institucija Bosne i Hercegovine: … Vanjska politika."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. V st. 3 tač. b",
+        "quote": "Imenovanje ambasadora i drugih međunarodnih predstavnika Bosne i Hercegovine, od kojih najviše dvije trećine mogu biti odabrani sa teritorije Federacije."
+      }
+    ],
+    "explanation": "FBiH čl. IV.B.7 a) (I) makes the President of the Federation competent to appoint 'šefova diplomatskih misija'. The BiH Constitution puts foreign policy in the competence of the institutions of BiH (čl. III st. 1 a), gives the Presidency of BiH the appointment of ambassadors and other international representatives of BiH (čl. V st. 3 b), and allows the entities only special parallel relationships with neighbouring states and agreements with the consent of the Parliamentary Assembly (čl. III st. 2 a, d); a matter expressly assigned to BiH is not a residual entity power under čl. III st. 3 a. The Federation's own čl. VII.1 subordinates its international relations to BiH čl. III. A competence finding cannot be proved in this framework (docs/method.md). Doubts: the Constitution dates from 1994, before Dayton, and the corpus does not show which amendment last worded this item (the source's footnotes were dropped at ingestion), so it may be a leftover; the item does not say whose missions are meant, and whether the Federation has ever appointed a head of a diplomatic mission was not checked. Severity low: probably a dead letter.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0026",
+    "title": "Representations of RS abroad: the President appoints their heads (RS čl. 80 st. 3 t. 3) and the Government establishes them (RS čl. 90 st. 2) vs foreign policy reserved to BiH (BiH čl. III st. 1 a)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 80 st. 3 tač. 3",
+        "quote": "Predsjednik Republike ukazom, na prijedlog Vlade, postavlja i opoziva šefove predstavništava Republike Srpske u inostranstvu"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 90 st. 2",
+        "quote": "Vlada odlučuje o obrazovanju predstavništava Republike u inostranstvu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 1 tač. a",
+        "quote": "Sljedeća pitanja su u nadležnosti institucija Bosne i Hercegovine: … Vanjska politika."
+      }
+    ],
+    "explanation": "RS čl. 90 st. 2 lets the Government establish representations of RS abroad and RS čl. 80 st. 3 t. 3 lets the President appoint and recall their heads. The BiH Constitution assigns foreign policy to the institutions of BiH (čl. III st. 1 a) and the appointment of international representatives of BiH to the Presidency (čl. V st. 3 b); entities may establish special parallel relationships with neighbouring states only (čl. III st. 2 a), whereas the RS provisions are not limited to neighbouring states. Doubts, why this is weak: the RS text calls them 'predstavništva', not diplomatic missions, and the same t. 3 has the President only propose BiH ambassadors, so RS does not claim diplomatic representation; RS čl. 68 t. 15 keeps international cooperation 'osim one koja je prenesena institucijama Bosne i Hercegovine', and the BiH Constitution does not say whether a non-diplomatic representation office is 'foreign policy' or a residual entity power (čl. III st. 3 a). Competence findings stay candidates.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0027",
+    "title": "Cantons concluding international agreements (FBiH čl. V.2 st. 3, čl. IV.A.20 st. 1 f) vs the treaty power given to 'svaki entitet' (BiH čl. III st. 2 d) and foreign policy reserved to BiH (čl. III st. 1 a)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.2 st. 3",
+        "quote": "Svaki kanton može zaključivati međunarodne sporazume uz prethodnu saglasnost Parlamenta Federacije i Parlamentarne skupštine Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.A.20 st. 1 tač. f",
+        "quote": "davanja ovlašćenja kantonima da zaključuju sporazume sa državama i međunarodnim organizacijama, uz saglasnost Parlamentarne skupštine Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 2 tač. d",
+        "quote": "Svaki entitet može također sklapati sporazume sa državama i međunarodnim organizacijama uz saglasnost Parlamentarne skupštine."
+      }
+    ],
+    "explanation": "FBiH čl. V.2 st. 3 lets each canton conclude international agreements with the prior consent of the Parliament of the Federation and of the Parliamentary Assembly of BiH, and čl. IV.A.20 st. 1 f lets the Federation's Parliament authorise cantons to conclude agreements with states and international organisations. The BiH Constitution gives the power to conclude agreements with states and international organisations, below the state, to 'svaki entitet' with the consent of the Parliamentary Assembly (čl. III st. 2 d) and reserves foreign policy to BiH (čl. III st. 1 a); cantons are administrative units of an entity (čl. III st. 3 b). Doubts: both FBiH provisions keep the Parliamentary Assembly's consent, the control čl. III st. 2 d requires, and the canton may be seen as exercising the entity's power by delegation; the BiH text does not forbid an entity to authorise its units. Competence findings stay candidates.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0028",
+    "title": "Brčko residents' right to choose and change their entity citizenship (Statute čl. 12 st. 2) vs entity citizenship regulated by the entities themselves (BiH čl. I st. 7)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "constitution",
+        "act": "Statut Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+        "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+        "article": "čl. 12 st. 2",
+        "quote": "Stanovnici Distrikta imaju pravo da izaberu i promijene svoje entitetsko državljanstvo."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. I st. 7",
+        "quote": "Postoji državljanstvo Bosne i Hercegovine, koje reguliše Parlamentarna skupština, i državljanstvo svakog entiteta koje regulišu sami entiteti"
+      }
+    ],
+    "explanation": "The Brčko Statute grants District residents the right to choose and change their entity citizenship (čl. 12 st. 2), while the BiH Constitution leaves the citizenship of each entity to be regulated by the entities themselves (čl. I st. 7). A District act thus fixes a right in a matter the BiH Constitution assigns to the entities. Doubts: the BiH Constitution as amended in 2009 (Amandman I, new čl. VI.4) recognises the District 's ovlaštenjima i statusom konačno propisanim odlukama Arbitražnog tribunala'; the Statute's preamble cites the Final Award, and if the Award (not in corpus/) grants this right the Statute only restates a status the BiH Constitution itself accepts; the Statute's čl. 12 st. 3 leaves the regulation of these rights to the laws of BiH, the entities and the District, so the entities still regulate their citizenship. Competence findings stay candidates.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0029",
+    "title": "Appointment of cantonal and municipal judges: the High Judicial and Prosecutorial Council of BiH (FBiH čl. IV.C.4 st. 4; for Supreme Court judges Amendment CXXIII, 2022) vs 'Visoko sudsko i tužilačko vijeće Federacije' (čl. V.11 item 2, čl. VI.7 item 3)",
+    "kind": "duty_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. IV.C.4 st. 4",
+        "quote": "Visoko sudsko i tužilačko vijeće Bosne i Hercegovine, kao tijelo na državnom nivou, osigurava samostalnost, nezavisnost, nepristrasnost, stručnost i efikasnost sudova i tužilačke dužnosti u Federaciji. Nadležnosti Visokog sudskog i tužilačkog vijeća, između ostalog, uključuju imenovanje, vođenje disciplinskog postupka protiv i smjenjivanja sudija, osim sudija Ustavnog suda Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.11 tač. 2",
+        "quote": "Sudije kantonalnih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. VI.7 tač. 3",
+        "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Odluka kojom se donose amandmani na Ustav Federacije Bosne i Hercegovine (Amandman CXXIII)",
+        "gazette": "Službene novine Federacije BiH 79/22, ispravka 80/22",
+        "url": "https://www.ohr.int/decision-enacting-amendments-to-the-constitution-of-the-federation-of-bosnia-and-herzegovina-4/",
+        "article": "Amandman CXXIII (čl. IV.C.6 st. 1)",
+        "quote": "Sudije Vrhovnog suda, uključujući i predsjednika Suda, bira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Bosne i Hercegovine u skladu sa zakonom."
+      }
+    ],
+    "explanation": "A judge of a cantonal (or municipal) court in the Federation is to be appointed. FBiH čl. IV.C.4 st. 4 (printed '4)' inside paragraph (2)) gives the appointment, discipline and dismissal of judges in the Federation, except Constitutional Court judges, to the High Judicial and Prosecutorial Council of BiH, 'kao tijelo na državnom nivou', composed under a law at the level of BiH. čl. V.11 item 2 gives the same acts for cantonal judges, and čl. VI.7 item 3 for municipal judges, to the 'Visoko sudsko i tužilačko vijeće Federacije'; čl. IV.C.6 item 3 also refers to the law establishing an HJPC of the Federation. Amendment CXXIII (Službene novine FBiH 79/22) rewrote čl. IV.C.6 st. 1 to name the HJPC of BiH for Supreme Court judges but left čl. V.11 and VI.7 unchanged. If the two councils are different bodies, an appointment by either breaches the other provision. Doubts: the Federation's council was presumably replaced by the state council by state law (not in corpus/), so 'Vijeće Federacije' in čl. V.11 and VI.7 is most likely a stale name for the same body, a drafting slip; the source's footnotes naming the amendment behind each paragraph were dropped at ingestion (meta.json), so the order in which čl. IV.C.4 st. 4 and čl. V.11/VI.7 were written cannot be read from the corpus.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0030",
+    "title": "Citizenship: 'Građanin Republike Srpske ne može biti lišen državljanstva' (RS čl. 6 st. 2) vs entities regulate their citizenship, only arbitrary deprivation forbidden (BiH čl. I st. 7, 7 b)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 6 st. 2",
+        "quote": "Građanin Republike Srpske ne može biti lišen državljanstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. I st. 7 tač. b",
+        "quote": "Nijedno lice ne može biti arbitrarno lišeno državljanstva Bosne i Hercegovine, ili državljanstva entiteta, ili na drugi način ostavljeno bez državljanstva."
+      }
+    ],
+    "explanation": "RS forbids any deprivation of RS citizenship; the BiH Constitution forbids arbitrary or discriminatory deprivation of BiH or entity citizenship and lets each entity regulate its own citizenship.",
+    "rejected_reason": "No conflict: the BiH Constitution does not require or permit any deprivation of entity citizenship; it leaves entity citizenship to the entities (čl. I st. 7) and only forbids arbitrary deprivation. A total ban on depriving RS citizenship honours both. RS čl. 6 says nothing about BiH citizenship, which the Parliamentary Assembly regulates.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0031",
+    "title": "Banking system regulated by RS (RS čl. 68 t. 7) vs the Central Bank of BiH as sole authority for monetary policy (BiH čl. VII, čl. III st. 1 d)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 68 tač. 7",
+        "quote": "bankarski i poreski sistem;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. VII",
+        "quote": "Centralna banka Bosne i Hercegovine je jedina ovlaštena institucija za štampanje novca i monetarnu politiku na cijelom području Bosne i Hercegovine."
+      }
+    ],
+    "explanation": "RS čl. 68 t. 7 lists the banking and tax system among matters RS regulates; the BiH Constitution reserves issuing currency and monetary policy to the Central Bank of BiH.",
+    "rejected_reason": "No overlap in the constitutional texts: the BiH Constitution assigns monetary policy and currency issue (čl. VII, čl. III st. 1 d) and customs policy (čl. III st. 1 c) to BiH but says nothing on the banking system or other taxes, which under čl. III st. 3 a remain with the entities; RS čl. 68 does not claim monetary policy or currency issue. Indirect taxation was later transferred to BiH by state laws not in corpus/; re-check 'poreski sistem' when the indirect taxation sweep ingests them.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0032",
+    "title": "Combating terrorism and organised crime in the 'isključiva nadležnost Federacije' (FBiH čl. III.1 d) vs enforcement of international and inter-entity criminal law by BiH (BiH čl. III st. 1 g)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. III.1 tač. d",
+        "quote": "suzbijanje terorizma, međukantonalnog kriminala, neovlašćene trgovine drogom i organiziranog kriminala,"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 1 tač. g",
+        "quote": "Provođenje međunarodnih i međuentitetskih krivičnopravnih propisa, uključujući i odnose sa Interpolom."
+      }
+    ],
+    "explanation": "FBiH čl. III.1 d puts combating terrorism, inter-cantonal crime, drug trafficking and organised crime in the exclusive competence of the Federation; BiH čl. III st. 1 g gives BiH the enforcement of international and inter-entity criminal law.",
+    "rejected_reason": "'Isključiva' in FBiH čl. III.1 divides power between the Federation and the cantons (chapter III, 'Podjela nadležnosti između federalne i kantonalne vlasti'), and FBiH čl. I.1 st. 1 gives the Federation only the powers not in the exclusive competence of BiH institutions; read so, čl. III.1 d covers combating these crimes inside the Federation, and BiH keeps the enforcement of international and inter-entity criminal law. Both can be honoured.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0033",
+    "title": "More favourable provision on rights applies between the RS and BiH Constitutions (RS čl. 49 st. 3) vs entity constitutional provisions inconsistent with the BiH Constitution are superseded (BiH čl. III st. 3 b)",
+    "kind": "other",
+    "scope": "entity_vs_state",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 49 st. 3",
+        "quote": "U slučaju različitosti u odredbama o pravima i slobodama između Ustava Republike Srpske i Ustava Bosne i Hercegovine, primjenjuju se one odredbe koje su za pojedinca povoljnije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. III st. 3 tač. b",
+        "quote": "Entiteti i sve njihove administrativne jedinice će se u potpunosti pridržavati ovog Ustava, kojim se stavljaju van snage zakonske odredbe Bosne i Hercegovine i ustavne i zkonske odredbe entiteta koje mu nisu saglasne"
+      }
+    ],
+    "explanation": "RS čl. 49 st. 3 sets its own conflict rule between the two constitutions on rights; BiH čl. III st. 3 b makes the BiH Constitution prevail over inconsistent entity provisions.",
+    "rejected_reason": "No situation where both cannot be honoured: where the RS provision is less favourable, RS čl. 49 st. 3 itself directs the authority to the BiH provision; where it is more favourable, applying it does not breach the BiH Constitution, which obliges BiH and both entities to ensure 'najviši nivo' of human rights (čl. II st. 1). Cases where a right more favourable to one person restricts another's are conflicts of rights, not of these two provisions.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0034",
+    "title": "RS 'samostalno obavlja' its judicial functions (RS čl. 1 st. 2) vs appellate jurisdiction of the Constitutional Court of BiH over judgments of any court in BiH (BiH čl. VI st. 3 b)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Republika Srpska samostalno obavlja svoje ustavotvorne, zakonodavne, izvršne i sudske funkcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "article": "čl. VI st. 3 tač. b",
+        "quote": "Ustavni sud također ima apelacionu nadležnost u pitanjima koja su sadržana u ovom Ustavu, kada ona postanu predmet spora zbog presude bilo kojeg suda u Bosni i Hercegovini."
+      }
+    ],
+    "explanation": "RS čl. 1 st. 2 says RS performs its constituent, legislative, executive and judicial functions independently; BiH čl. VI st. 3 b subjects judgments of any court in BiH, including RS courts, to appellate review by the Constitutional Court of BiH on constitutional issues.",
+    "rejected_reason": "RS čl. 1 st. 2 concerns RS's own ('svoje') functions, and RS čl. 3 keeps for BiH the functions the BiH Constitution transfers to its institutions; appellate review by the Constitutional Court of BiH is such a function (čl. VI st. 3 b), which RS courts exercising their own jurisdiction do not exclude. Both can be honoured.",
+    "found_in": "MH-63",
+    "found_at": "2026-12-14"
   }
 ]

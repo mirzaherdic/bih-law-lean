@@ -804,6 +804,10 @@ def main() -> int:
     }
     if args.note or fix_notes:
         meta["notes"] = args.note + fix_notes
+    if (folder / "meta.json").exists():   # a re-fetch keeps the note that norms.jsonl is partial (MH-63)
+        old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+        if old.get("norms_partial"):
+            meta["norms_partial"] = old["norms_partial"]
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:

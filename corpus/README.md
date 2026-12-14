@@ -96,3 +96,12 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
 - `refs`: articles of the same act it cites (`čl. 33 st. 1`), or other acts by title.
 - `quote`: the operative words, copied verbatim from the provision named in `article`
   (whitespace may differ); " … " joins pieces that appear in this order.
+- Constitutions (MH-63): `article` uses the act's ids (`čl. I st. 7 tač. d` in the BiH Constitution, whose
+  paragraphs are printed "7. Državljanstvo" and items "d)"; `čl. IV.B.7 tač. a`, `čl. II.A.2 st. 2 tač. b` in the
+  FBiH Constitution; Arabic numbers in the RS Constitution and the Brčko Statute); ids keep them
+  (`#cl-I-7-td`, `#cl-IV.B.7-ta`). FBiH items printed "1." inside one paragraph (čl. V.11, VI.7, IV.C.6) are
+  further norms on the article, the item named in `action`; a paragraph printed "4)" inside paragraph (2)
+  (čl. IV.C.4) is `tač. 4`. Read FBiH articles with the amendments `meta.json` maps to them.
+- Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
+  compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
+  coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
