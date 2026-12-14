@@ -71,7 +71,7 @@ def src (article : String) : Source :=
 
 /-- The conditions both paragraphs share. St. 1: "Ako je izvršenik dužan da nešto dopusti ili da
 trpi, pa postupa protivno toj obavezi, ili ako je predmet izvršenja izvršenikova radnja koju ne
-može umesto njega da izvrši drugo lice". St. 2: "ako izvršenik u tom roku preduzme radnju protivno
+može umesto njega da izvrši drugo lice". St. 2: "Ako izvršenik u tom roku preduzme radnju protivno
 svojoj obavezi, ili ako ostavljeni rok bezuspešno protekne", a fine is executed and the next one
 threatened. St. 3: the next fine is imposed after the first ("Svaka kasnije izrečena"). -/
 def Scope (s : Stage) : Prop :=

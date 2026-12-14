@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0036: coercive fines, a 'strožija' fine at every round (st. 2, 2002) vs no later fine above 300 KM (st. 3, 50/10)
@@ -139,5 +140,21 @@ def sequenceOk : List Nat → Bool
 /-- The cap is reached by lawful steps: 100, 200 and 300 KM keep st. 3 (and each is stricter than
 the one before, as st. 2 requires). -/
 theorem sequence_reaches_cap : sequenceOk [100, 200, 300] = true := by decide
+
+/-! ## As a genuine conflict (MH-261, added in the MH-266 cross-check)
+
+The same two norms in `BihLaw.Defeasible`, unchanged: no exceptions, no priority data. -/
+
+def stricterFineNorm : Norm Round Conduct := stricterFine.toNorm
+def cappedLaterFineNorm : Norm Round Conduct := cappedLaterFine.toNorm
+
+/-- No priority rule reconciles st. 2 with st. 3: they are paragraphs of one act, st. 3 as
+consolidated with 50/10 (so *lex posterior* does not order them), with the same conditions (so
+neither is *lex specialis*), and neither says it prevails or gives way. The collision `conflict`
+proves is genuine. -/
+theorem genuine : GenuineConflict stricterFineNorm cappedLaterFineNorm := by
+  obtain ⟨s, hc⟩ := (dutyConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled_within_act rfl rfl (fun _ => Iff.rfl)
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 end BihLaw.Findings.Bih0036
