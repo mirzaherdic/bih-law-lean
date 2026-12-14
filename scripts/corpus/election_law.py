@@ -106,6 +106,16 @@ def correct(lines: list[str]) -> tuple[list[str], list[str]]:
         lines = [line.replace("diplomatskokonzular", "diplomatsko-konzular") for line in lines]
         notes.append(f"'diplomatskokonzular…' ({count}×: a compound broken at its hyphen at a line end, which the "
                      "extraction joined without it) written 'diplomatsko-konzular…', as elsewhere in the text.")
+    # "Člаn 16.14а": Cyrillic look-alike letters inside the word "Član" hide a heading from HEADING, and the
+    # article would run on as the last paragraph of the one before it (MH-246).
+    hidden = []
+    for i, line in enumerate(lines):
+        if re.match(r"^Č\S{2}n\s+\d", line) and not HEADING.match(line) and HEADING.match(line.translate(CYRILLIC_LOOKALIKE)):
+            hidden.append(f"'{line}'")
+            lines[i] = line.translate(CYRILLIC_LOOKALIKE)
+    if hidden:
+        notes.append("Headings written with Cyrillic look-alike letters in the word 'Član' read as headings: "
+                     + ", ".join(hidden) + " (čl. 16.14a, which 24/24 čl. 102 inserted).")
     odd = []
     for i, line in enumerate(lines):
         if HEADING.match(line):
@@ -263,14 +273,40 @@ NOTES = [
     "Commission publishes the same technical consolidated text (izbori.ba, 'Tehnicki_precisceni_tekst_IZ_BiH_05_2024-"
     "bos.pdf', with a scanned CEC conclusion establishing it); split the same way it differs from the parlament.ba "
     "copy in five lines only (punctuation, 'predsjednikâ', and two words in čl. 2.13 and 3.14).",
-    "WORDING NOT RELIABLE OUTSIDE THE PROVISIONS LISTED BELOW. The consolidated text does not always reproduce the "
-    "Bosnian edition of the gazette: compared line by line with the HR's 2024 decision as published on sluzbenilist.ba "
-    "(Službeni glasnik BiH 24/24), about 80 of its lines differ, from quotation marks and commas to other words "
-    "('ostvariti uvid' for 'izvršiti uvid', 'pisanoj formi' for 'pismenom obliku', 'javni poziv' for 'javni "
-    "konkurs', whole sentences in čl. 5.22, 15.1c, 15.1d, 15.6); čl. 1.4 and 1.5 read 'inostranstvu', 'u daljem "
-    "tekstu: državljanin BiH', '18' where the gazette texts have 'inozemstvu', no such clause and 'osamnaest (18)'. "
-    "Before quoting any other provision in a finding, check it against the gazette text of the act that last "
-    "amended it (follow-up MH-246).",
+    "WORDING NOT RELIABLE IN TEXT WRITTEN BY THE 2001-2014 ACTS. The consolidated text does not always reproduce "
+    "the Bosnian edition of the gazette (other words, commas, whole sentences missing or added). Checked and put in "
+    "gazette wording so far: the voter provisions (MH-243, below) and everything the acts of 2016-2024 insert or "
+    "replace and no later act changed again (MH-246, below). Text that the 2001-2014 acts wrote and no later act "
+    "replaced is not checked yet (follow-up MH-247): before quoting such a provision in a finding, check it against "
+    "the gazette text of the act that last amended it.",
+    "Checked against the gazette texts on sluzbenilist.ba (MH-246): the HR's decision of 2024 (Službeni glasnik BiH "
+    "24/24, act page sC6t1HFl2Bg=) and its correction (24/24, L3WRNB2fZDw=), the decisions of 2022 (38/22 "
+    "En7B5gztz5k76kjn45hpJiGE=, 51/22 QidjcTeQQMI=, 67/22 gKRLWorke1I=) and the laws 31/16 (b32vHuiDyTI=) and 41/20 "
+    "(hPc1sEXgOf0=): every line of text they insert or replace was matched to the closest line of the articles and "
+    "compared word by word (scripts/corpus/gazette_diff.py), and the words that instructions insert ('iza riječi … "
+    "dodaju se riječi …') were looked up in the text. Lines a later act changed again were left to the later act. "
+    "Differences put in gazette wording (edits in the amendments file, 'by' naming the act and its article): 24/24 "
+    "97 edits, among them whole sentences (čl. 2.19 st. 3, 5.22 st. 2), other words ('javni poziv'/'javni konkurs' "
+    "in čl. 2.5, 'ostvariti uvid'/'izvršiti uvid' and 'pisanoj formi'/'pisanom obliku' in 3.13, 'pravo glasa'/'pravo "
+    "da glasaju' in 3.14, 'spolova'/'polova', 'utjecati'/'uticati', 'promatranja'/'posmatranja', 'prometu'/"
+    "'transakcijama sa' in 15.1d, 'online'/'onlajn', 'provjera'/'potvrđivanje rezultata' in 5.32, 'kampanje za "
+    "prijevremene izbore'/'preuranjene izborne kampanje' in 7.3 st. 3), a phrase printed twice in čl. 4.20, and "
+    "words lost in the PDF's text layer in čl. 7.1c and 7.2a ('u tave izborne kampanje' for 'u periodu …', 'u tave "
+    "vremenu' for 'u radnom vremenu', 'koju tave e osobe' for 'koju provode osobe', 'tave (1)' for 'stava (1)'); "
+    "čl. 20.16b as the correction prints it; 31/16 23 edits (čl. 1.2, 2.2, 2.15, 4.4, 4.12, 4.16, 4.19, 4.21, 4.24 "
+    "'pola'/'spola', 6.6, 13.5); 41/20 7 (čl. 19.2, 19.4); 51/22 5 (čl. 7.2a st. 1 and 3, 7.3 st. 1); 38/22 1 (čl. "
+    "1.2a st. 8 'sprečava'); 67/22 1 (čl. 9.15 'kandidatâ'). Lines of the consolidated text that a sentence broke in "
+    "two where the gazette prints one paragraph are joined (čl. 5.22 st. 2, 7.1, 15.1c st. 2).",
+    "Kept as in the consolidated text although the gazette differs (MH-246): paragraph and list labels - 24/24 "
+    "prints the replaced opening words of čl. 2.3 st. 1 and 15.7 st. 1 without '(1)', numbers čl. 1.1a tač. 32 and "
+    "33 '(32)', '(33)' among items '31)', and čl. 15.1a st. 1 tač. 1 '1)' in a list numbered '2.', '3.'; it prints "
+    "'(l)' for '(1)' in čl. 3.1 (as the consolidated PDF does, corrected above); 67/22 prints the new čl. 10.16 "
+    "stav (3) as '(2)'. Quotation-mark style and Cyrillic look-alike letters were not changed; text put in from the "
+    "gazette keeps the gazette's characters, look-alike letters included. Where an instruction inserts words and "
+    "the comma placement is the consolidator's choice, the text was left as consolidated (čl. 15.1a st. 1 tač. 2), "
+    "except čl. 5.19 st. 3 ('štampanim slovima i navesti svoj jedinstveni matični broj (JMB) na izvod') and čl. 5.32 "
+    "st. 1 ('nivou vlasti, u pravilu u roku'), where the consolidated text had reworded the inserted words. čl. 19.9 "
+    "st. 1 tač. 9 reads 's članom 3 stavom (1) tačkom 2' as 24/24 prints it (evidently čl. 7.3).",
     "Provisions checked against the gazette texts and put in their gazette wording (MH-243): čl. 1.4 (23/01, as "
     "amended by 24/06 čl. 6), čl. 1.5 (st. 1: 24/06 čl. 7; st. 2-5: 33/08 čl. 5; st. 6: 23/01 st. 3 as amended by "
     "24/06 čl. 7), čl. 3.9 (24/06 čl. 31, which replaced chapter 3), čl. 3.2, 3.15 and 3.16 (24/24 čl. 24, 33 and 34, "
