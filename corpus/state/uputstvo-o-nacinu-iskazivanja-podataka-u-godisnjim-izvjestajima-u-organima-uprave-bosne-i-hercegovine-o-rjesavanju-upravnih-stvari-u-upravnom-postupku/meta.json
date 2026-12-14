@@ -1,0 +1,21 @@
+{
+  "title": "Uputstvo o načinu iskazivanja podataka u godišnjim izvještajima u organima uprave Bosne i Hercegovine o rješavanju upravnih stvari u upravnom postupku",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 96/13, 71/18",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/QHqSW1MKNDo=",
+    "https://www.sluzbenilist.ba/page/akt/QHnU9TwqpD8="
+  ],
+  "fetched_at": "2026-12-14T01:10:23Z",
+  "consolidated": false,
+  "articles": 6,
+  "notes": [
+    "Bylaw of the Minister of Justice of BiH under Zakon o upravnom postupku (state) čl. 285 st. 3 (and čl. 286, both cited in its preamble), with Zakon o upravi čl. 61 st. 2. It replaced the instruction of the same title in Službeni glasnik BiH 34/05 (čl. 5).",
+    "Text: Službeni glasnik BiH 96/13, act page on sluzbenilist.ba (free HTML), with the amending instruction Službeni glasnik BiH 71/18 (same site) applied by scripts/corpus/admin_bylaws.py: čl. 2 st. 1 gets the words 'o rješavanju upravnih stvari u upravnom postupku' after 'izvještaje' (71/18 čl. 1 st. 1); čl. 2 st. 6 is replaced (71/18 čl. 1 st. 2; the new text drops 'javne nabavke' from its examples). 71/18 čl. 2 replaces forms 3 and 4. No other amendment: the act lists of Službeni glasnik BiH 2002–2026 name, besides the earlier instruction 34/05, only 96/13 and 71/18 (scripts/corpus/gazette_toc.py --match 'UPRAVNIH STVARI', checked 2026-12-14; issues listing no act are unchecked, a few a year, as gazette_toc.py lists).",
+    "The forms (obrasci 1–5, 'sastavni dio ovog uputstva', čl. 2 st. 3) are not on the act pages and are not ingested; čl. 2 st. 7 says they are published on the Ministry of Justice's site (mpr.gov.ba, not reachable from the runner).",
+    "Language: sluzbenilist.ba says the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku'); its Bosnian and Croatian pages both show this Latin text, its Serbian page a Cyrillic text whose wording differs in places (e.g. 'са јавним овлаштењима' for 's javnim ovlaštenjima'). The Latin text is the one taken.",
+    "Kept as published: čl. 2 st. 1 'Organi upravei institucije' (missing space).",
+    "2 edits applied by scripts/corpus/admin_bylaws.py (amend.py); every inserted text was found in the amending act."
+  ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "op": "replace",
+  "by": "71/18 čl. 1 st. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "expect": "(1) Organi upravei institucije",
+  "old": "izvještaje",
+  "new": "izvještaje o rješavanju upravnih stvari u upravnom postupku",
+  "word": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "71/18 čl. 1 st. 2",
+  "article": "čl. 2",
+  "paragraph": 6,
+  "expect": "(6) Organi uprave i institucije s javnim ovlaštenjima će prilikom",
+  "text": "(6) Organi uprave i institucije s javnim ovlaštenjima će prilikom sačinjavanja izvještaja za svaku oblast upravnog rješavanja (npr. registracija udruženja i fondacija, inspekcijski nadzor, slobodan pristup informacijama, izdavanje dozvola i licenci, odobrenje boravka strancu i sl.) ispuniti posebne obrasce 3 i/ili 4."
+ }
+]
