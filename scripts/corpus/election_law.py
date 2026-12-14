@@ -38,9 +38,21 @@ TITLE = "Izborni zakon Bosne i Hercegovine"
 FOLDER = ROOT / "corpus" / "state" / "izborni-zakon-bosne-i-hercegovine"
 URL = "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs"
 EDITS = ROOT / "scripts" / "corpus" / "amendments" / "state-izborni-zakon-bosne-i-hercegovine.json"
-# Gazette texts the voter provisions were checked against and taken from (the amendments file names each edit's act).
+# Gazette texts the provisions were checked against and taken from (the amendments file names each edit's act).
 GAZETTE_SOURCES = [
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_23_01/IZ-Sl_gl_23-01-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_07_02/Visoki_predstavnik-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_09_02/09_02-Visoki_predstavnik-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_09_02/09_02-Visoki_predstavnik_a-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_20_02/IZ-Sl_gl_20-2-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_25_02/IZ-Sl_gl_25-2-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_04_04/04-04_VISOKI_PREDSTAVNIK_IZ-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_04_04/IZ-Sl_gl_04-04-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_20_04/IZ-Sl_gl_20-04-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_25_05/25-05_VISOKI_PREDSTAVNIK_IZ-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_52_05/IZ-Sl_gl_52-05-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_65_05/IZ-Sl_gl_65-05-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_77_05/IZ-Sl_gl_77-05-bos.pdf",
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_24_06/IZ-Sl_gl_24-06-bos.pdf",
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_33_08/IZ-Sl_gl_33-08-bos.pdf",
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_37_08/IZ-Sl_gl_37-08-bos.pdf",
@@ -101,8 +113,6 @@ def correct(lines: list[str]) -> tuple[list[str], list[str]]:
             lines[i - 1:i + 1] = [lines[i - 1] + " " + lines[i]]
     if joined:
         notes.append("Lines broken inside a cross-reference ending in 'stavom' rejoined: " + "; ".join(reversed(joined)) + ".")
-    notes.append("čl. 10.11 numbers its paragraphs (1), (2), (3), (2) as published; the second '(2)' (the division of "
-                 "each constituent people's population by 1, 3, 5, 7 …) is kept so.")
     # pdf_text.py undoes hyphenation at line ends, which also takes the hyphen out of a compound broken there.
     count = sum(line.count("diplomatskokonzular") for line in lines)
     if count:
@@ -119,6 +129,16 @@ def correct(lines: list[str]) -> tuple[list[str], list[str]]:
     if hidden:
         notes.append("Headings written with Cyrillic look-alike letters in the word 'Član' read as headings: "
                      + ", ".join(hidden) + " (čl. 16.14a, which 24/24 čl. 102 inserted).")
+    # "* Član 10.12": an asterisk printed before the heading hid it from HEADING, and čl. 10.12 ran on as the last
+    # paragraph of čl. 10.11 (MH-250).
+    starred = []
+    for i, line in enumerate(lines):
+        if re.match(r"^\*\s*Član\s+\d", line) and HEADING.match(line.lstrip("* ")):
+            starred.append(f"'{line}'")
+            lines[i] = line.lstrip("* ")
+    if starred:
+        notes.append("Headings printed with an asterisk before them read as headings: " + ", ".join(starred)
+                     + " (čl. 10.12 had run on as the last paragraph of čl. 10.11).")
     odd = []
     for i, line in enumerate(lines):
         if HEADING.match(line):
@@ -281,10 +301,57 @@ NOTES = [
     "such as 'sa', 'sprovodi', 'kvalifikovani', 'informisati', 'Zakona' for 'zakona'). Checked and put in gazette "
     "wording so far: the voter provisions (MH-243, below), everything the acts of 2016-2024 insert or replace and no "
     "later act changed again (MH-246, below), the same for the acts of 2008-2014: 33/08, 37/08, 32/10, 18/13 and 7/14 "
-    "(MH-247, below; 32/07 only adopts 4/04 and has no text of its own), and for 24/06 and 11/06 (MH-248, below). "
-    "Text that the acts of 2001-2005 wrote (23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, "
-    "77/05) and no later act replaced is not checked yet (follow-up MH-250): before quoting such a provision in a "
-    "finding, check it against the gazette text of the act that last amended it.",
+    "(MH-247, below; 32/07 only adopts 4/04 and has no text of its own), for 24/06 and 11/06 (MH-248, below), and "
+    "for the acts of 2002-2005 (MH-250, below), with the 23/01 text of čl. 1.6, 4.2 st. 1, 10.1, 10.2, 10.6 st. 1, "
+    "11.1 and 11.6 st. 1. The rest of the text that 23/01 wrote and no later act replaced is not checked yet "
+    "(follow-ups MH-251 for chapters 1-8, MH-252 for chapters 9-20): before quoting such a provision in a finding, "
+    "check it against the 23/01 gazette text.",
+    "Checked against the gazette texts of 2002-2005 (MH-250): the Central Election Commission's copies of the "
+    "gazette pages (izbori.ba, Sl_gl_BiH_07_02, _09_02 (two HR decisions), _20_02, _25_02, _04_04 (the HR's "
+    "decision and the law), _20_04, _25_05, _52_05, _65_05, _77_05; old YU font, decoded with yu_font.py; "
+    "byte-identical to the copies MH-247 used). Every article these acts insert or replace whole was compared word "
+    "by word with the consolidated article, every quoted passage of their instructions was located in the text and "
+    "compared, and every difference was checked against the later acts that cite the article. Left to the later "
+    "act where one changed the passage again or replaced the article: 4/04 (HR) čl. 19.2, 19.4-19.6 (41/20), 20/04 "
+    "čl. 13.14 (33/08), 16.4, 16.7, chapter 3, 6.2, 6.6 (24/06), 2.12 st. 9 (32/10), 1.10 st. 2 (33/08), 2.19, 4.4, "
+    "5.1, 5.22 st. 2 (24/24), 20/02 čl. 9.13-9.17 and 10.10 (67/22), 10.12 st. 2 (67/22), 4.19, 25/05 and 4/04 "
+    "čl. 2.5 (replaced by 24/24), 77/05 čl. 14.3 (24/06), 7/02 čl. 18.9A/B (now 20.9A/B, rewritten by 11/06). 7/02 "
+    "and 9/02 are the High Representative's interim decisions: 9/02 (the second decision) makes the same changes "
+    "as 20/02, which the Parliamentary Assembly adopted later in its own words, so the wording of 20/02 is used "
+    "(e.g. čl. 10.1 st. 3 'bit će zastupljeno u Predstavničkom domu Parlamenta Federacije', where 9/02 prints 'će "
+    "biti zastupljeno u Predstavničkom domu Federacije'); 9/02's first decision only added a transitional "
+    "paragraph to čl. 1.14 that 24/06 replaced. 25/05 deleted čl. 20.2 and the HR's paragraphs of čl. 20.1, no "
+    "longer in the text; 52/05 adopts 25/05 and 65/05 corrects 52/05's preamble, neither has text of its own. Put "
+    "in gazette wording (97 edits, and one in text 24/06 wrote: čl. 1.8 st. 4 'osim ako ovim zakonom nije drugačije regulirano', which the consolidated text gives as 'ovim Zakonom … regulisano'): 77/05 čl. 14.3a ('registriran za glasanje u odsustvu', where the consolidated "
+    "text has 'registrovan u izvod iz Centralnog biračkog spiska za glasanje u odsustvu'; no act wrote those words "
+    "into this article); 4/04 čl. 1.8 st. 2 and 3 ('u roku od 3 dana', 'Parlamentrne skupštine BiH' as printed); "
+    "4/04 (HR) čl. 19.1, 19.3 ('jednu Izbornu komisiju'), 19.7; 20/04 čl. 1.2 and 1.2a ('provođenje', 'tijela' "
+    "for 'organa', 'budžet BiH', 'Brčko Distrikta'), 1.9 st. 2, 2.15 st. 2 ('trideset (30) dana', 'sedam (7) dana "
+    "od dana prestanka mandata prethodnog člana', where the consolidated text has 'mandata iz stava (1) ovog "
+    "člana'), 2.16, 4.22 st. 2, 4.24 st. 1, 17.8, 18.1 st. 2; 20/02 (with 25/02 and 20/04 where they amend it) čl. "
+    "10.1, 10.2, 10.6, 10.8a, 10.11-10.13, 10.15-10.18, 11.1, 11.6, 11.8a, 11.10-11.16 and 12.1-12.4: numerals in "
+    "parentheses the consolidated text drops ('četiri (4) godine', 'devedeset osam (98)'), 'kvalificiran' for "
+    "'kvalifikovan', 'tijelo' for 'organ', 'registriran' for 'registrovan u Centralni birački spisak', and without "
+    "the words the consolidated text adds ('Republike Srpske' after 'Vijeće naroda' and 'Narodna skupština' in "
+    "chapter 11.A, 'Parlamenta Federacije BiH' after 'Dom naroda', 'ovog Zakona' in čl. 11.12 st. 1); '(ama)', "
+    "'(i)', '(ih)' forms as printed ('kvalificiranog(ne) kandidata(e) koji pripada(ju)'), and as printed "
+    "'kvalificiranh' and 'mjesto(a) na listu' (without 'se prenosi') in čl. 10.6 st. 3, 'minimuna' in čl. 10.8a; "
+    "čl. 11.14 st. 3 'u skladu s čl. 11.12 i 11.13' (20/04 čl. 31); čl. 11.13 st. 2 'u članu 9.5 Izbornog zakona "
+    "Bosne i Hercegovine'. Kept as consolidated: paragraph and list labels (the 2002 pages print articles as one "
+    "paragraph and number lists '1.', '2.'); cross-references whose numbers later renumbering changed ('članovima "
+    "9.9 i 9.10', 'članom 9.8 stav (2)' in čl. 10.8a and 11.8a where 20/02 prints 'čl. 9.10 i 9.11', 'članom 9.9, "
+    "stav 2.'; čl. 1.8 st. 3 'članom 9.10', 'članom 9.8 stav (2)' where 4/04 prints 'članom 9.11.' and 'stavom 2. "
+    "člana 9.99.'); 'Centralna izborna komisija BiH' for the commission; where 20/04 čl. 29 says 'delegata' becomes "
+    "'poslanika' 'in the second line' of čl. 11.11 st. 2, the consolidated choice of words; the final full stop of "
+    "čl. 11.10 st. 2, which 25/02's replacement words leave out. Open points settled: čl. 2.4 keeps 'sedam (7) "
+    "godina' - 33/08 čl. 9 replaced the word 'pet' ('u odgovarajućem padežu'), and the numeral that repeats the "
+    "word is read with it (literally 'sedam (5)'); čl. 1.6 is 23/01's text with 24/06 čl. 8: 'Nijedna osoba koja "
+    "… ne može biti upisana u Centralni birački spisak' (no act replaced 'osoba' by 'lice'), 'osobe oba spola', "
+    "'iz prethodnog stava', 'uvjete za sudjelovanje', and as printed 'u bivšu Jugoslaviji'; čl. 4.2: 23/01's "
+    "second paragraph ('Pod izbornom jedinicom … podrazumijeva se višečlana izborna jedinica') is the one 32/10 čl. "
+    "14 deleted as 'stav (2)' (the article had only two paragraphs, the list being part of the first), so it stays "
+    "out; 24/06 čl. 32, which adds words to it as 'stav 3.', is read as a miscount. Also corrected: čl. 10.12, "
+    "printed with an asterisk before its heading, had been read as part of čl. 10.11 (see the corrections below).",
     "Checked against the gazette texts of 2006 (MH-248): 24/06 and 11/06 from the Central Election Commission's copies "
     "of the gazette pages (izbori.ba, Sl_gl_BiH_24_06, _11_06; old YU font, decoded with yu_font.py). Every article "
     "24/06 inserts or replaces whole (čl. 1.1a, 1.2b (now 1.2c), 1.3a, 1.7a, 2.6a, 2.8, 2.19, the whole of chapter 3, "
@@ -314,7 +381,7 @@ NOTES = [
     "obliku'). čl. 6.4 st. 1 keeps the consolidated 'povrede iz člana 7.2a, člana 7.3 …': 33/08 čl. 46's replacement "
     "drops 'iz', but 24/24 čl. 72 inserts 'člana 7.2a,' after 'povrede iz', so it reads the text with 'iz'. Not "
     "checked: čl. 1.6 st. 1 'upisano' (24/06 čl. 8 prints 'upisana'; the article's subject 'lice'/'osoba' comes from "
-    "the 2002 acts, left to MH-250), čl. 2.4 'sedam (7) godina' (MH-250), and the place names 24/06 čl. 72 and 102 "
+    "the 2002 acts; settled by MH-250, above), čl. 2.4 'sedam (7) godina' (settled by MH-250), and the place names 24/06 čl. 72 and 102 "
     "replace in čl. 9.3 and 20.13 (čl. 9.3 is no longer in the text, the electoral units are now in čl. 9.2a as 7/14 "
     "wrote it; čl. 20.13 in the consolidated text has no such paragraphs).",
     "Checked against the gazette texts of 2008-2014 (MH-247): 33/08 and 37/08 from the Central Election Commission's "
@@ -343,7 +410,7 @@ NOTES = [
     "(čl. 17.5 st. 5), and čl. 2.2 st. 5 'obuci iz stava (4)': 32/10 čl. 4 wrote 'stava (5)', and 24/24 čl. 12 "
     "deleted st. (4) without renumbering, so the reference and the paragraph numbers are the consolidator's. Not "
     "resolved here: čl. 6.4 st. 1 and 'polu'/'spolu' in čl. 2.9 tač. 4.a (both settled by MH-248, below) and čl. 2.4 "
-    "'sedam (7) godina' (33/08 replaced 'pet' in 'pet (5) godina'; MH-250).",
+    "'sedam (7) godina' (33/08 replaced 'pet' in 'pet (5) godina'; settled by MH-250, above).",
     "Checked against the gazette texts on sluzbenilist.ba (MH-246): the HR's decision of 2024 (Službeni glasnik BiH "
     "24/24, act page sC6t1HFl2Bg=) and its correction (24/24, L3WRNB2fZDw=), the decisions of 2022 (38/22 "
     "En7B5gztz5k76kjn45hpJiGE=, 51/22 QidjcTeQQMI=, 67/22 gKRLWorke1I=) and the laws 31/16 (b32vHuiDyTI=) and 41/20 "
