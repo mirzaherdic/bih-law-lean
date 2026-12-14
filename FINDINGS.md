@@ -284,7 +284,7 @@ A judge (or court president) of a cantonal or municipal court in the Federation 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken internal reference: **13** · repeated word: **1**
+Total: broken internal reference: **16** · repeated word: **1**
 
 ### corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine
 
@@ -309,9 +309,10 @@ broken internal reference: 1
 
 ### corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju
 
-repeated word: 1
+broken internal reference: 1 · repeated word: 1
 
 - LINT-00008 (certain, repeated word) čl. 202: “dana dana”. 'dana dana' in čl. 202, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' (Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, read in MH-259). Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00008`
+- LINT-00015 (certain, broken internal reference) čl. 163: “člana 126. stav 1. t. 2) i 3) ovog zakona” → čl. 126 st. 1 tač. 3. rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju čl. 126 st. 1 lists 2 numbered points (1, 2) and no point 3. Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00015`
 
 ### corpus/rs/zakon-o-radu
 
@@ -330,9 +331,11 @@ broken internal reference: 3
 
 ### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
 
-broken internal reference: 1
+broken internal reference: 3
 
 - LINT-00006 (certain, broken internal reference) čl. 73: “člana 95. stav 4. ovoga zakona” → čl. 95 st. 4. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006`
+- LINT-00016 (probable, broken internal reference) čl. 12: “stava 2. tač. od g) do k) ovog člana” → čl. 12 st. 2 tač. g. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 12 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point g. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00016`
+- LINT-00017 (probable, broken internal reference) čl. 12: “stava 2. tač. od g) do k) ovog člana” → čl. 12 st. 2 tač. k. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 12 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point k. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00017`
 
 ### corpus/state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine
 

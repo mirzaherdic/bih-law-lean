@@ -165,7 +165,6 @@ def act : ActFacts where
     ⟨"čl. 9", 1, [.letter]⟩,
     ⟨"čl. 10", 1, [.letter]⟩,
     ⟨"čl. 12", 3, [.letter]⟩,
-    ⟨"čl. 12", 4, [.letter]⟩,
     ⟨"čl. 13", 1, [.letter]⟩,
     ⟨"čl. 17", 1, [.letter]⟩,
     ⟨"čl. 48", 1, [.number]⟩,
