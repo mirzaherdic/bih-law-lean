@@ -1,0 +1,375 @@
+[
+ {
+  "op": "replace",
+  "by": "89/18 čl. 1",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "expect": "(3)Ako je neko pravo",
+  "old": "primjenjuje se za radnika najpovoljnije pravo.",
+  "new": "primjenjuje se za radnika najpovoljnije pravo osim ako to ovim zakonom nije izričito zabranjeno."
+ },
+ {
+  "op": "insert_article",
+  "by": "89/18 čl. 2",
+  "after": "čl. 20",
+  "article": {
+   "article": "čl. 20a",
+   "paragraphs": [
+    "(1) Radni odnos zasniva se zaključivanjem ugovora o radu, a nakon provođenja procedure prijema propisane pravilnikom o radu poslodavca.",
+    "(2) U zavodima, agencijama, direkcijama i upravnim organizacijama pod drugim nazivom, pravnim licima sa javnim ovlaštenjima na teritoriji Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kao i u javnim ustanovama i javnim preduzećima čiji je osnivač Federacija, kanton, grad ili općina, te u privrednim društvima u kojima Federacija, kanton, grad ili općina učestvuje sa više od 50% ukupnog kapitala, prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos.",
+    "(3) Vlada Federacije Bosne i Hercegovine (u daljnjem tekstu: Vlada Federacije), će u roku od 90 dana od dana stupanja na snagu ovog zakona, donijeti propis kojim će propisati postupak prijema u radni odnos iz stava (2) ovog člana u zavodima, agencijama, direkcijama i upravnim organizacijama, pravnim licima s javnim ovlaštenjima na teritoriji Federacije, u javnim ustanovama i javnim preduzećima čiji je osnivač Federacija, te u privrednim društvima u kojima Federacija učestvuje sa više od 50% ukupnog kapitala.",
+    "(4) Vlade kantona će u roku od 90 dana od dana stupanja na snagu ovog zakona, donijeti propis kojim će propisati postupak prijema u radni odnos iz stava (2) ovog člana u zavodima, agencijama, direkcijama i upravnim organizacijama, pravnim licima s javnim ovlaštenjima na teritoriji kantona, grada ili općine, u javnim ustanovama i javnim preduzećima čiji su osnivači kantoni, grad ili općina, te u privrednim društvima u kojima kantoni, grad ili općina učestvuju sa više od 50% ukupnog kapitala."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 3",
+  "article": "čl. 28",
+  "old": "u roku od 15 dana od dana zaključivanja ugovora o radu, odnosno početka rada",
+  "new": "odmah na početku rada"
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 4",
+  "article": "čl. 42",
+  "paragraph": 4,
+  "expect": "(4)Izuzetno, maloljetni",
+  "old": " Bosne i Hercegovine (u daljem tekstu: Federacija)",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 5",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "expect": "(1)Radnik, za svaku",
+  "old": "najduže 30 radnih dana.",
+  "new": "najduže 30 radnih dana. Izuzetno godišnji odmor može da traje i duže od 30 radnih dana, ukoliko je to uređeno kolektivnim ugovorom, a prema prirodi posla i uvjetima rada."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "89/18 čl. 6",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "expect": "(2)Plaća za obavljeni rad",
+  "text": "(2) Plaća za obavljeni rad i vrijeme provedeno na radu sastoji se od:\na) osnovne plaće;\nb) dijela plaće za radni učinak ukoliko je isti ostvaren i\nc) uvećane plaće iz člana 76. ovog zakona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "89/18 čl. 6",
+  "article": "čl. 75",
+  "after": 3,
+  "expect": "(3) Kolektivnim ugovorom",
+  "text": "(4) Radni učinak definiše poslodavac u skladu sa općim propisima, kolektivnim ugovorom ili pravilnikom o radu."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "89/18 čl. 7",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "expect": "(1)Kolektivnim ugovorom i pravilnikom o radu utvrđuje se najniža",
+  "text": "(1) Vlada Federacije utvrđuje najnižu plaću nakon konsultacija sa Ekonomsko-socijalnim vijećem."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "89/18 čl. 7",
+  "article": "čl. 78",
+  "paragraph": 3,
+  "expect": "(3) Usklađivanje najniže plaće",
+  "text": "(3) Vlada Federacije će na prijedlog Federalnog ministarstva finansija u saradnji sa Federalnim zavodom za programiranje razvoja, a uz prethodne konsultacije sa Ekonomsko-socijalnim vijećem, donijeti propis kojim će propisati metodologiju izračuna i usklađivanja najniže plaće iz stava (1) ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 8",
+  "article": "čl. 94",
+  "paragraph": 1,
+  "expect": "Ugovor o radu prestaje:",
+  "old": "c. kad radnik navrši 65 godina života i 20 godina staža osiguranja, ako se poslodavac i radnik drugačije ne dogovore;\nd. kada se na osnovu evidencija utvrdi da radni odnos radnika traje 40 godina, ako se poslodavac i radnik drugačije ne dogovore;",
+  "new": "c. kad radnik navrši 65 godina života i 15 godina staža osiguranja (u skladu sa propisima o penzijskom i invalidskom osiguranju), ako se poslodavac i radnik drugačije ne dogovore;\nd. kad radnik navrši 40 godina staža osiguranja (u skladu sa propisima o penzijskom i invalidskom osiguranju), bez obzira na godine života, ako se poslodavac i radnik drugačije ne dogovore;"
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 9 (annulled: Ustavni sud FBiH U-16/18, 23/20)",
+  "article": "čl. 114",
+  "paragraph": 1,
+  "expect": "(1)Radnik koji smatra",
+  "old": "može",
+  "new": "dužan je",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 9 (annulled: Ustavni sud FBiH U-16/18, 23/20)",
+  "article": "čl. 114",
+  "paragraph": 3,
+  "expect": "(3) Zaštitu povrijeđenog",
+  "old": "osim u slučaju zahtjeva radnika za naknadu štete ili drugo novčano potraživanje iz radnog odnosa",
+  "new": "osim u slučaju otkaza ugovora o radu u skladu sa ovim zakonom"
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 10",
+  "article": "čl. 138",
+  "paragraph": 1,
+  "expect": "(1)Opći kolektivni ugovor",
+  "old": "zaključuju",
+  "new": "zaključuju Vlada Federacije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 10",
+  "article": "čl. 138",
+  "paragraph": 4,
+  "expect": "(4)Pojedinačni",
+  "old": "i poslodavac.",
+  "new": "i poslodavac, a gdje se kao vlasnik pojavljuje Federacija, kanton, grad ili općina, potrebno je prethodno pribaviti njihovu saglasnost."
+ },
+ {
+  "op": "insert_article",
+  "by": "89/18 čl. 11",
+  "after": "čl. 138",
+  "article": {
+   "article": "čl. 138a",
+   "paragraphs": [
+    "(1) Granski kolektivni ugovor za područja djelatnosti koja se finansiraju iz budžeta ili vanbudžetskih fondova, zaključuju Vlada Federacije, odnosno nadležna ministarstva i vlade kantona, odnosno nadležna ministarstva s jedne strane i reprezentativni sindikati tih područja djelatnosti s druge strane.",
+    "(2) Granske kolektivne ugovore za javna preduzeća i javne ustanove čiji je osnivač Federacija, kanton, grad ili općina, zaključuju reprezentativni sindikati i osnivači.",
+    "(3) Granske kolektivne ugovore za privredna društva u kojima Federacija, kanton, grad ili općina učestvuje sa više od 50% ukupnog kapitala, pored reprezentativnog sindikata, zaključuju predstavnici nosioca državnog kapitala uz učešće reprezentativnog udruženja poslodavaca, osim ako nije drugačije uređeno sporazumom Vlade Federacije, odnosno vlade kantona, gradonačelnika ili načelnika općine sa reprezentativnim udruženjem poslodavaca.",
+    "(4) U postupku pregovaranja radi zaključivanja kolektivnih ugovora iz st. (1), (2) i (3) ovog člana, reprezentativni sindikat dužan je da sarađuje sa drugim sindikatima sa manjim brojem članova, radi izražavanja interesa zaposlenih koji su učlanjeni u taj sindikat."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 12",
+  "article": "čl. 168",
+  "field": "heading",
+  "old": "Prava radnika izabranog na profesionalnu funkciju u sindikatu",
+  "new": "Prava radnika izabranih i imenovanih na javne dužnosti ili profesionalne funkcije"
+ },
+ {
+  "op": "replace_article",
+  "by": "89/18 čl. 12",
+  "article": "čl. 168",
+  "expect": "(1)Radniku izabranom na profesionalnu funkciju",
+  "paragraphs": [
+   "(1)Radniku izabranom, odnosno imenovanom na neku od javnih dužnosti, u organe Bosne i Hercegovine, Federacije, organe kantona, grada i općine i radniku izabranom na profesionalnu funkciju u sindikatu, prava i obaveze iz radnog odnosa, na njegov zahtjev, miruju, a najduže na period koliko traje obavljanje te funkcije, od dana izbora odnosno imenovanja.",
+   "(2) Radnik koji nakon završenog mandata iz stava (1) ovog člana, želi da se vrati kod istog poslodavca, dužan ga je o tome obavijestiti u roku od 30 dana od dana prestanka mandata, a poslodavac je dužan primiti radnika na rad u roku od 30 dana od dana obavijesti radnika.",
+   "(3)Radnika, koji je obavijestio poslodavca u smislu stava (2) ovog člana, poslodavac je dužan rasporediti na poslove na kojima je radio prije stupanja na dužnost ili na druge odgovarajuće poslove, osim ako je prestala potreba za obavljanjem tih poslova zbog ekonomskih, tehničkih ili organizacijskih razloga u smislu člana 96. ovog zakona.",
+   "(4)Ako poslodavac ne može vratiti radnika na rad, zbog prestanka potrebe za obavljanjem poslova u smislu stava (3) ovog člana, dužan mu je isplatiti otpremninu utvrđenu u članu 111. ovog zakona, s tim da se prosječna plaća dovede na nivo plaće koju bi radnik ostvario da je radio.",
+   "(5) Ako radniku prestane radni odnos u smislu stava (3) ovog člana, poslodavac ne može u roku od jedne godine dana, zaposliti drugo lice koje ima istu kvalifikaciju ili stepen stručne spreme."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n71.",
+  "new": "\n72."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n70.",
+  "new": "\n71."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n69.",
+  "new": "\n70."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n68.",
+  "new": "\n69."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n67.",
+  "new": "\n68."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n66.",
+  "new": "\n67."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n65.",
+  "new": "\n66."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n64.",
+  "new": "\n65."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n63.",
+  "new": "\n64."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n62.",
+  "new": "\n63."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n61.",
+  "new": "\n62."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n60.",
+  "new": "\n61."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n59.",
+  "new": "\n60."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n58.",
+  "new": "\n59."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n57.",
+  "new": "\n58."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n56.",
+  "new": "\n57."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n55.",
+  "new": "\n56."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n54.",
+  "new": "\n55."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n53.",
+  "new": "\n54."
+ },
+ {
+  "op": "replace",
+  "by": "89/18 čl. 13",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "(član 78. stav 4.),\n54.",
+  "new": "(član 78. stav 4.),\n53. iz neopravdanih razloga ne isplati plaću u roku utvrđenom u članu 79. stav (1) ovog zakona, sa svim pripadajućim doprinosima,\n54."
+ },
+ {
+  "op": "replace_article",
+  "by": "89/18 čl. 14",
+  "article": "čl. 172",
+  "expect": "Novčanom kaznom u iznosu od 10.000,00 KM",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "44/22 čl. 1",
+  "article": "čl. 114",
+  "paragraph": 1,
+  "expect": "(1)Radnik koji smatra",
+  "old": "dužan je",
+  "new": "može"
+ },
+ {
+  "op": "replace",
+  "by": "44/22 čl. 1",
+  "article": "čl. 114",
+  "paragraph": 3,
+  "expect": "(3) Zaštitu povrijeđenog",
+  "old": "osim u slučaju otkaza ugovora o radu u skladu sa ovim zakonom.",
+  "new": "osim u slučaju zahtjeva radnika za naknadu štete ili drugo novčano potraživanje iz radnog odnosa."
+ },
+ {
+  "op": "insert_article",
+  "by": "39/24 čl. 1",
+  "after": "čl. 166",
+  "article": {
+   "article": "čl. 166a",
+   "paragraphs": [
+    "(1) Izuzetno od člana 166. za obavljanje privremenih i povremenih poslova može se zaključiti ugovor o obavljanju privremenih i povremenih poslova i sa studentom, odnosno sa licem upisanim na akreditovanu visokoškolsku ustanovu koje studij pohađa redovno, vanredno, učenjem na daljinu ili kombinovanjem ova tri modela studiranja na način utvrđen statutom visokoškolske ustanove, u skladu sa propisima kojima se uređuje visoko obrazovanje u Bosni i Hercegovini, odnosno Federaciji.",
+    "(2) Ugovor iz stava (1) ovog člana, može se zaključiti isključivo za poslove koji nisu poslovi sa povećanim rizikom u skladu sa propisima iz oblasti zaštite na radu, te za poslove za koje se kod poslodavca zaključuje ugovor o radu na određeno vrijeme (sezonski i pomoćni poslovi), sa punim ili nepunim radnim vremenom.",
+    "(3) Ugovor iz stava (1) ovog člana lice može zaključiti najviše dva puta u toku jedne kalendarske godine, na period koji može ukupno trajati najduže 180 dana u toku kalendarske godine.",
+    "(4) Lice koje zaključuje ugovor iz stava (1) ovog člana, dužno je dostaviti poslodavcu odgovarajući dokaz (potvrdu ili uvjerenje) o svom statusu, izdat od strane akreditovane visokoškolske ustanove kod koje studij pohađa redovno, vanredno, učenjem na daljinu ili kombinovanjem ova tri modela studiranja.",
+    "(5) Lice iz stava (1) ovog člana ne može biti mlađe od 18 niti starije od 26 godina života.",
+    "(6) Licu iz stava (1) ovog člana koje obavlja privremene i povremene poslove osigurava se odmor u toku rada pod istim uvjetima kao i za radnike u radnom odnosu i druga prava, u skladu sa propisima o penzijskom i invalidskom osiguranju."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "39/24 čl. 2",
+  "article": "čl. 171",
+  "paragraph": 1,
+  "old": "\n72.",
+  "new": "\n72. postupi suprotno odredbi člana 166a. ovog zakona,\n73."
+ }
+]

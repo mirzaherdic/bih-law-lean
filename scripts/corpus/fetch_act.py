@@ -94,7 +94,7 @@ LETTER_TITLE = re.compile(r"^[a-zа-ш]\)\s+[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;
 LETTER_DIVISION = re.compile(r"^[A-ZА-Я][.)]\s")
 # An unnumbered title that amendments put over an inserted article: one short line, no full stop.
 INSERTED_TITLE = re.compile(r"^[A-ZČĆŽŠĐА-ЯЂЈЉЊЋЏ][^.;:!?()]{2,60}$")
-# parlament.ba consolidated texts quote the final articles of each amending law after "***".
+# parlament.ba consolidated texts quote the final articles of each amending law after "***" (or "*", MH-67).
 AMENDMENT_TAIL = re.compile(r"^[„“\"]*Službeni glasnik BiH[“\"]*\s*,?\s*(broj|br\.)\s*\d+/\d+")
 # Site furniture that follows the act text.
 END_MARKERS = ["Pretplatnici imaju dodatne pogodnosti"]
@@ -347,7 +347,7 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
                 lines = lines[:i]
                 break
     for i, line in enumerate(lines[:-1]):
-        if line == "***" and AMENDMENT_TAIL.match(lines[i + 1]):
+        if line and not line.strip("*") and AMENDMENT_TAIL.match(lines[i + 1]):
             lines = lines[:i]
             break
     preamble: list[str] = []
