@@ -6,7 +6,7 @@
 - a certified finding names a theorem that exists in its module, and that module is
   imported by BihLaw/Findings.lean;
 - no `sorry`, `admit` or new `axiom` anywhere under BihLaw/;
-- every findings/lint.json entry (MH-258) has the required fields, and its theorem exists in a generated module
+- every findings/lint.json entry (MH-258, MH-259) has the required fields of its category, and its theorem exists in a generated module
   imported by BihLaw/Lint/Generated.lean; the generated Lean files are current (scripts/lint/gen_lean.py).
 """
 import json
@@ -25,9 +25,14 @@ NORM_FIELDS = ["jurisdiction", "rank", "act", "gazette", "article", "url", "quot
 REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "explanation", "found_in", "found_at"]
 
 
-LINT_CATEGORIES = {"broken_internal_ref", "ref_to_deleted", "broken_external_ref"}
-LINT_REQUIRED = ["id", "category", "act", "article", "quote", "target", "target_act", "target_article", "evidence",
-                 "certainty", "lean", "found_in"]
+LINT_REQUIRED = ["id", "category", "act", "article", "quote", "target", "evidence", "certainty", "lean", "found_in"]
+# fields each category needs besides LINT_REQUIRED (MH-258 references, MH-259 text checks)
+LINT_CATEGORIES = {"broken_internal_ref": ["target_act", "target_article"],
+                   "ref_to_deleted": ["target_act", "target_article"],
+                   "broken_external_ref": ["target_act", "target_article"],
+                   "impossible_date": ["date"],
+                   "expired_at_publication": ["deadline", "published"],
+                   "repeated_word": ["word", "paragraph", "offset"]}
 
 
 def check_lint(problems: list[str]) -> int:
@@ -40,7 +45,7 @@ def check_lint(problems: list[str]) -> int:
     seen: set[str] = set()
     for n, e in enumerate(entries):
         label = e.get("id", f"lint #{n}")
-        for key in LINT_REQUIRED:
+        for key in LINT_REQUIRED + LINT_CATEGORIES.get(e.get("category"), []):
             if e.get(key) in ("", None):
                 problems.append(f"{label}: missing {key}")
         if not re.fullmatch(r"LINT-\d{5}", str(e.get("id", ""))):

@@ -46,17 +46,21 @@ def render(findings: list[dict]) -> str:
 
 
 CATEGORY = {"broken_internal_ref": "broken internal reference", "ref_to_deleted": "reference to a deleted provision",
-            "broken_external_ref": "broken reference to another act"}
+            "broken_external_ref": "broken reference to another act", "impossible_date": "impossible date",
+            "expired_at_publication": "deadline past at publication", "repeated_word": "repeated word"}
 
 
 def render_lint() -> list[str]:
     path = ROOT / "findings" / "lint.json"
     entries = json.loads(path.read_text(encoding="utf8")) if path.exists() else []
     out = ["## Mechanical errors", "",
-           "Cross-references whose target does not exist in the text, found by `scripts/lint/run.py` "
-           "(`findings/lint.json`). Each has a Lean theorem (`BihLaw/Lint/Generated/`) proving, from the article list "
-           "and paragraph counts copied from `articles.jsonl`, that the target is not there. *Probable* means the "
-           "count rests on unnumbered paragraphs, our own consolidation, or a reference that names no act.", ""]
+           "Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target "
+           "does not exist in the text, dates that do not exist, fixed deadlines already past when the act was "
+           "published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article "
+           "list and paragraph counts copied from `articles.jsonl`, that the target is not there; from the date read, "
+           "that the day does not exist or fell before publication; from the paragraph copied, that it prints the word "
+           "twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that "
+           "names no act, a date in digits, or a repetition not checked against the gazette page.", ""]
     if not entries:
         return out + ["None yet.", ""]
     total = Counter(e["category"] for e in entries)
@@ -66,8 +70,10 @@ def render_lint() -> list[str]:
         counts = Counter(e["category"] for e in mine)
         out += [f"### corpus/{act}", "", " · ".join(f"{CATEGORY[k]}: {v}" for k, v in sorted(counts.items())), ""]
         for e in mine:
-            out += [f"- {e['id']} ({e['certainty']}) {e['article']}: \u201c{e['quote']}\u201d \u2192 {e['target']}. "
-                    f"{e['evidence']} Lean: `{e['lean']}`"]
+            arrow = f" \u2192 {e['target']}" if e["category"] in ("broken_internal_ref", "ref_to_deleted",
+                                                                  "broken_external_ref") else ""
+            out += [f"- {e['id']} ({e['certainty']}, {CATEGORY[e['category']]}) {e['article']}: \u201c{e['quote']}\u201d"
+                    f"{arrow}. {e['evidence']} Lean: `{e['lean']}`"]
         out += [""]
     return out
 

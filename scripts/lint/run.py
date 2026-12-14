@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Mechanical-error linter over corpus/*/*/articles.jsonl (MH-258).
+"""Mechanical-error linter over corpus/*/*/articles.jsonl (MH-258, MH-259).
 
-  python3 scripts/lint/run.py [--issue MH-123] [--dry-run] [--show unresolved|hits] [ACT_PATH ...]
+  python3 scripts/lint/run.py [--issue MH-123] [--dry-run] [--show unresolved|hits|future|deadlines] [ACT_PATH ...]
 
 Reports cross-references that cannot be right, read from the text alone:
 
@@ -10,6 +10,9 @@ Reports cross-references that cannot be right, read from the text alone:
 - ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)";
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
+
+In the same pass, scripts/lint/text.py (MH-259) reports impossible_date, expired_at_publication and repeated_word,
+and lists future_break candidates for review (--show future; not recorded).
 
 A reference is only resolved when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name the
 act's own kind: zakona, statuta, pravilnika, uredbe, …) or the exact title of another corpus act. Everything else is
@@ -33,6 +36,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from refs import Parser, act_nouns, latin  # noqa: E402
+import text as textchecks  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 LINT = ROOT / "findings" / "lint.json"
@@ -131,6 +135,8 @@ class Linter:
             self.by_title.setdefault((a.meta["jurisdiction"], norm_title(a.meta["title"])), []).append(a)
         self.stats: Counter = Counter()
         self.unresolved: list[str] = []
+        self.future: list[str] = []
+        self.deadline_log: list[str] = []
 
     def external(self, act: Act, lat: str, end: int) -> tuple[Act, int] | None:
         """The corpus act whose title follows a chain, in the same legal order, matched exactly up to the end of
@@ -172,7 +178,102 @@ class Linter:
                 for ch in parser.chains(para):
                     self.stats["chains"] += 1
                     out += self.check(act, e["article"], para, lat, ch)
+        out += self.text_checks(act, parser)
         return out
+
+    def text_checks(self, act: Act, parser: Parser) -> list[dict]:
+        """impossible_date, expired_at_publication, repeated_word (MH-259); future_break listed for review."""
+        out = []
+        pub = textchecks.publication(act.meta)
+        edited = act.touched or set()
+        sunset: dict[str, tuple[str, date]] = {}
+        for e in act.entries:
+            art = e["article"]
+            for n, para in enumerate(e["paragraphs"], 1):
+                for d in textchecks.dates(para):
+                    self.stats["dates"] += 1
+                    if not textchecks.exists(d.day, d.month, d.year):
+                        out.append(self.date_entry(act, art, para, d))
+                for dl in textchecks.deadlines(para):
+                    self.stats["deadlines"] += 1
+                    quote = textchecks.strip_end(para, dl.start, dl.end)
+                    if pub is None:
+                        self.stats["unresolved: deadline in an act with no publication date"] += 1
+                        self.unresolved.append(f"{act.rel} {art}: deadline, no publication date: {quote!r}")
+                        continue
+                    self.stats["deadlines dated"] += 1
+                    self.deadline_log.append(f"{act.rel} {art}: {quote!r} -> {dl.due} (published {pub[0]} {pub[1]})")
+                    if dl.due < pub[1]:
+                        out.append(self.deadline_entry(act, art, quote, dl, pub, art in edited or "*" in edited))
+                found, skipped = textchecks.repeats(para)
+                for why in skipped:
+                    self.stats["repetitions left out"] += 1
+                    self.unresolved.append(f"{act.rel} {art}: repetition left out: {why}")
+                for r in found:
+                    out.append(self.repeat_entry(act, art, para, n, r))
+                if art.startswith("čl. "):
+                    for off, when in textchecks.sunsets(para):
+                        ends = [m.end() for m in re.finditer(r"[.;:]\s+(?=[A-ZČĆŽŠĐЀ-Я(])", para[:off])]
+                        sentence = para[(ends[-1] if ends else 0):off]
+                        for ch in parser.chains(sentence):
+                            if ch.anchor == "act":
+                                for g in ch.subs:
+                                    nums = [x for x in g.get("art").items] if "art" in g else []
+                                    if len(nums) == 2 and nums[0].isdigit() and nums[1].isdigit() and \
+                                            re.search(r"\d\.?\s*(-|–|do)\s*" + nums[1], sentence):
+                                        nums = [str(k) for k in range(int(nums[0]), int(nums[1]) + 1)]
+                                    for x in nums:
+                                        sunset["čl. " + x] = (art, when)
+        for e in act.entries:  # future_break: who cites a provision with a sunset date (review only)
+            if not e["article"].startswith("čl. ") or e["article"] in sunset:
+                continue
+            for para in e["paragraphs"]:
+                for ch in parser.chains(para):
+                    if ch.anchor != "act" and not (ch.anchor == "paren"):
+                        continue
+                    for g in ch.subs:
+                        for x in (g["art"].items if "art" in g else []):
+                            if "čl. " + x in sunset and sunset["čl. " + x][0] != e["article"]:
+                                by, when = sunset["čl. " + x]
+                                self.stats["future_break candidates (review only, not recorded)"] += 1
+                                self.future.append(f"{act.rel} {e['article']} cites čl. {x}, which {by} says stops "
+                                                   f"applying on {when}: {para[ch.start:ch.end]!r}")
+        return out
+
+    def date_entry(self, act: Act, art: str, para: str, d) -> dict:
+        quote = textchecks.strip_end(para, d.start, d.end)
+        year = f" {d.year}." if d.year is not None else ""
+        if not 1 <= d.month <= 12:
+            why = f"there is no month {d.month}"
+        elif d.year is None and d.month == 2:
+            why = "February never has more than 29 days"
+        else:
+            why = f"{textchecks.days_in(d.year, d.month)} days in month {d.month}" + (f" of {d.year}" if d.year else "")
+        return {"category": "impossible_date", "act": act.rel, "article": art, "quote": quote,
+                "target": f"{d.day}. {d.month}.{year}", "date": {"day": d.day, "month": d.month, "year": d.year},
+                "evidence": f"{quote!r} reads as day {d.day} of month {d.month}{' of ' + str(d.year) if d.year else ''}; "
+                            f"{why}.", "certainty": "certain" if d.form == "named" else "probable"}
+
+    def deadline_entry(self, act: Act, art: str, quote: str, dl, pub, edited: bool) -> dict:
+        issue, when, where = pub
+        evidence = (f"The deadline is {dl.due.isoformat()} ({dl.reading}); the act was first published in issue {issue} "
+                    f"of {when.isoformat()} ({where}), after the deadline.")
+        if edited or act.meta.get("consolidated"):
+            evidence += (" The provision may come from a later amendment; that issue is later still, so the deadline "
+                         "was past then too.")
+        return {"category": "expired_at_publication", "act": act.rel, "article": art, "quote": quote,
+                "target": f"deadline {dl.due.isoformat()} before publication {when.isoformat()}",
+                "deadline": dl.due.isoformat(), "published": {"issue": issue, "date": when.isoformat()},
+                "evidence": evidence, "certainty": "certain"}
+
+    def repeat_entry(self, act: Act, art: str, para: str, n: int, r) -> dict:
+        quote = f"{r.word} {r.word}"
+        where = textchecks.GAZETTE_CHECKED.get((act.rel, art, quote))
+        evidence = f"{quote!r} in {art}" + (f" st. {n}" if n > 1 else "") + ", the same word twice in a row."
+        evidence += f" Checked: {where}." if where else " Not checked against the gazette page."
+        return {"category": "repeated_word", "act": act.rel, "article": art, "quote": quote,
+                "target": f"{r.word!r} twice", "word": r.word, "paragraph": n, "offset": r.start,
+                "evidence": evidence, "certainty": "certain" if where else "probable"}
 
     def check(self, act: Act, citing: str, para: str, lat: str, ch) -> list[dict]:
         quote_end = ch.end
@@ -284,6 +385,12 @@ def load_acts() -> list[Act]:
     return [Act(p) for p in sorted((ROOT / "corpus").glob("*/*/articles.jsonl"))]
 
 
+REF_FIELDS = ["target_act", "target_article", "target_paragraph"]
+FIELDS = {"broken_internal_ref": REF_FIELDS, "ref_to_deleted": REF_FIELDS, "broken_external_ref": REF_FIELDS,
+          "impossible_date": ["date"], "expired_at_publication": ["deadline", "published"],
+          "repeated_word": ["word", "paragraph", "offset"]}
+
+
 def key(e: dict) -> tuple:
     return (e["category"], e["act"], e["article"], e["quote"], e["target"])
 
@@ -293,7 +400,8 @@ def main() -> int:
     ap.add_argument("acts", nargs="*", help="corpus paths (e.g. rs/zakon-o-radu) to re-lint; default all")
     ap.add_argument("--issue", default="", help="issue id recorded as found_in for new entries")
     ap.add_argument("--dry-run", action="store_true", help="print counts, write nothing")
-    ap.add_argument("--show", choices=["unresolved", "hits"], help="print unresolved chains or hits")
+    ap.add_argument("--show", choices=["unresolved", "hits", "future", "deadlines"],
+                    help="print unresolved chains, hits, future_break candidates or every dated deadline")
     args = ap.parse_args()
     acts = load_acts()
     linter = Linter(acts)
@@ -324,21 +432,24 @@ def main() -> int:
     result.sort(key=lambda e: e["id"])
     for e in result:
         e["lean"] = lean_name(e)
-    fields = ["id", "category", "act", "article", "quote", "target", "target_act", "target_article",
-              "target_paragraph", "evidence", "certainty", "lean", "found_in"]
-    result = [{k: e[k] for k in fields} for e in result]
+    result = [{k: e[k] for k in ["id", "category", "act", "article", "quote", "target"] + FIELDS[e["category"]]
+               + ["evidence", "certainty", "lean", "found_in"]} for e in result]
     if args.show == "unresolved":
         print("\n".join(linter.unresolved))
+    if args.show == "future":
+        print("\n".join(linter.future))
+    if args.show == "deadlines":
+        print("\n".join(linter.deadline_log))
     if args.show == "hits":
         for e in result:
             if e["act"] in relinted:
                 print(f"{e['id']} {e['category']} {e['certainty']} {e['act']} {e['article']}: {e['quote']!r} -> {e['target']}")
     s = linter.stats
     print(f"acts {len(chosen)}, chains {s['chains']}, resolved {s['resolved']} (to another act {s['external']}), "
-          f"unresolved {s['unresolved']}, "
+          f"unresolved {s['unresolved']}; dates {s['dates']}, deadlines {s['deadlines']} (dated {s['deadlines dated']}); "
           f"errors {len(uniq)} ({', '.join(f'{k} {v}' for k, v in sorted(Counter(h['category'] for h in uniq).items()))})")
     for k, v in sorted(s.items()):
-        if k.startswith("unresolved: "):
+        if k.startswith(("unresolved: ", "future_break", "repetitions")):
             print(f"  {k} {v}")
     if args.dry_run:
         return 0
