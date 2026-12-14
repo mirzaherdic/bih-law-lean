@@ -6,6 +6,7 @@ import BihLaw.Findings.Bih0003
 import BihLaw.Findings.Bih0007
 import BihLaw.Findings.Bih0008
 import BihLaw.Findings.Bih0009
+import BihLaw.Findings.Bih0011
 import BihLaw.Findings.Bih0012
 import BihLaw.Findings.Bih0022
 import BihLaw.Findings.Bih0029
