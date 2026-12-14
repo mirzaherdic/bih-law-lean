@@ -43,7 +43,10 @@ GAZETTE_SOURCES = [
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_23_01/IZ-Sl_gl_23-01-bos.pdf",
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_24_06/IZ-Sl_gl_24-06-bos.pdf",
     "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_33_08/IZ-Sl_gl_33-08-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_37_08/IZ-Sl_gl_37-08-bos.pdf",
     "https://www.sluzbenilist.ba/page/akt/kpKLdqR6Wm0=",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_18_13/IZ-Sl_gl_18-13-bos.pdf",
+    "https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BIH_07_14/IZ-Sl_gl_7-14-bos.pdf",
     "https://www.sluzbenilist.ba/page/akt/sC6t1HFl2Bg=",
 ]
 RAW_NAME = "izborni-zakon-bih-tehnicki-preciscen-tekst-maj-2024.pdf"
@@ -273,12 +276,42 @@ NOTES = [
     "Commission publishes the same technical consolidated text (izbori.ba, 'Tehnicki_precisceni_tekst_IZ_BiH_05_2024-"
     "bos.pdf', with a scanned CEC conclusion establishing it); split the same way it differs from the parlament.ba "
     "copy in five lines only (punctuation, 'predsjednikâ', and two words in čl. 2.13 and 3.14).",
-    "WORDING NOT RELIABLE IN TEXT WRITTEN BY THE 2001-2014 ACTS. The consolidated text does not always reproduce "
+    "WORDING NOT RELIABLE IN TEXT WRITTEN BY THE 2001-2006 ACTS. The consolidated text does not always reproduce "
     "the Bosnian edition of the gazette (other words, commas, whole sentences missing or added). Checked and put in "
-    "gazette wording so far: the voter provisions (MH-243, below) and everything the acts of 2016-2024 insert or "
-    "replace and no later act changed again (MH-246, below). Text that the 2001-2014 acts wrote and no later act "
-    "replaced is not checked yet (follow-up MH-247): before quoting such a provision in a finding, check it against "
-    "the gazette text of the act that last amended it.",
+    "gazette wording so far: the voter provisions (MH-243, below), everything the acts of 2016-2024 insert or "
+    "replace and no later act changed again (MH-246, below), and the same for the acts of 2008-2014: 33/08, 37/08, "
+    "32/10, 18/13 and 7/14 (MH-247, below; 32/07 only adopts 4/04 and has no text of its own). Text that the acts "
+    "of 2001-2006 wrote (23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06) "
+    "and no later act replaced is not checked yet (follow-up MH-248): before quoting such a provision in a finding, "
+    "check it against the gazette text of the act that last amended it.",
+    "Checked against the gazette texts of 2008-2014 (MH-247): 33/08 and 37/08 from the Central Election Commission's "
+    "copies of the gazette pages (izbori.ba, Sl_gl_BiH_33_08, _37_08; old YU font, decoded with yu_font.py), 32/10 "
+    "from sluzbenilist.ba (act page kpKLdqR6Wm0=), 18/13 and 7/14 from the CEC's copies (text layer). The 2008 pages "
+    "print quoted paragraphs run together; they were split at 'glasi:'/'glase:' and at paragraph and list markers "
+    "before gazette_diff.py compared every inserted line, and every inserted word ('iza riječi … dodaju se riječi "
+    "…', '… zamjenjuju se riječima …') was looked up in the cited article, case included. A difference was left to "
+    "the later act whenever a later act (to 24/24) cites the article and changed that passage again, or replaced "
+    "the article (e.g. čl. 1.2a st. 6, 2.5, 2.19, 3.15, 5.2, 5.13, 5.32, 7.1, 15.8, 16.16, 19.8, 19.9). Put in "
+    "gazette wording: 33/08 44 edits (čl. 1.3a, 2.9, 2.12, 3.5, 4.9, 4.10, 4.24, 5.28, 6.6, 6.9, 7.2, 9.7a, 9.12c, "
+    "13.7, 13.12, 13.14, 14.2, 15.1a, 16.9, 17.4, 20.12b: mostly commas, 'registrirano'/'registrovano', "
+    "'konstituisanja', 'kandidira', 'sponzorira', 'informiranja', 'subjekat', 'Prigovor ili žalbu koje', 'Pri "
+    "raspodjeli', 'žrebanjem' as printed), 32/10 9 (čl. 2.6a, 2.15, 6.2, 7.2 st. 2 without the consolidator's 'BiH', "
+    "and the sentence of 32/10 čl. 32 that the consolidated text leaves out of čl. 16.14 st. 3: 'Zabranjeno je "
+    "vođenje izborne kampanje putem elektronskih i printanih medija koja je stereotipnog i uvredljivog sadržaja …'), "
+    "7/14 4 (čl. 9.2a: 's teritorije', 'općina: Derventa', 'Brčko Distrikta'; tač. c and 'Stanari' as 31/16 wrote "
+    "them), 37/08 1 (čl. 20.9 '2008. godine'). Rebuilt from the gazette texts where the paragraph was older: čl. 4.19 "
+    "st. 3 (23/01 st. 4 with 18/13 čl. 3: 'spola', 'spolova', 'na kandidatskoj liste na sljedeći način: najmanje "
+    "jedan (1) kandidat …' as printed; the consolidated text has 'pola', 'polova', 'slijedeći' and drops the "
+    "numerals) and čl. 4.3 (23/01 with 20/04, 33/08 and 37/08: 'registrirana', 'registrirala'; 'koji nije stariji od "
+    "60 dana' twice, because 33/08 and 37/08 each insert it). 31/16 čl. 23 writes the new references in čl. 4.23 st. "
+    "2 and 3 'člana 4.21 stav (4) ovog zakona' (lower case; 2 edits). Kept as consolidated: paragraph and list labels "
+    "(the 2008 pages print čl. 1.5 st. 2 and 3.12a without numbers, čl. 17.4 st. 1 tač. 2 as '2.'), čl. 1.1a item "
+    "numbers, the conjunction 'i' at the end of čl. 3.10 st. 1 tač. j, the missing space in 33/08's 'imena,broj' "
+    "(čl. 17.5 st. 5), and čl. 2.2 st. 5 'obuci iz stava (4)': 32/10 čl. 4 wrote 'stava (5)', and 24/24 čl. 12 "
+    "deleted st. (4) without renumbering, so the reference and the paragraph numbers are the consolidator's. Not "
+    "resolved (MH-248, with the older text): čl. 6.4 st. 1 (33/08 čl. 46 replaces 'iz člana 7.3 stav 1. tačka 7.' by "
+    "words that begin '7.3 stav (1) …', so the literal result lacks 'iz'), čl. 2.4 'sedam (7) godina' (33/08 replaced "
+    "'pet' in 'pet (5) godina'), and 'polu'/'spolu' in čl. 2.9 tač. 4.a.",
     "Checked against the gazette texts on sluzbenilist.ba (MH-246): the HR's decision of 2024 (Službeni glasnik BiH "
     "24/24, act page sC6t1HFl2Bg=) and its correction (24/24, L3WRNB2fZDw=), the decisions of 2022 (38/22 "
     "En7B5gztz5k76kjn45hpJiGE=, 51/22 QidjcTeQQMI=, 67/22 gKRLWorke1I=) and the laws 31/16 (b32vHuiDyTI=) and 41/20 "
