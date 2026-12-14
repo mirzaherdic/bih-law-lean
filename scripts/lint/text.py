@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Text checks of the mechanical-error linter (MH-259), run by run.py in the same pass as the reference checks.
+
+- impossible_date: a date that does not exist ("30. februara", "31. aprila", "31. априла", "31.04.2019."), in the
+  forms the corpus uses: digits (with a year, or followed by "tekuće/naredne/… godine"), and month names in Bosnian,
+  Croatian and Serbian, Latin or Cyrillic (Cyrillic is transliterated first, letter by letter, so offsets stay).
+- expired_at_publication: a fixed calendar deadline ("najkasnije do 31. decembra 2019. godine") already past on the
+  day the act was first published. Only strong deadline words count (najkasnije, najdalje, najduže, zaključno sa,
+  u roku do); "do <date>" alone is as often a cut-off ("diplome izdate do 6. aprila 1992") and is left out. The
+  publication date is that of the act's first issue: meta.json "published" ({"issue", "date"}), else a date printed
+  right after the first issue in "gazette" ("31/23 (28. 4. 2023)") unless that issue is a consolidated text. A
+  provision added later was published later still, so a deadline past at the first issue was past then too.
+  "do juna 2004" and "do kraja 2019. godine" are read as the last day of that month or year (the latest reading).
+- repeated_word: the same word twice in a row on one line ("u u", "je je", "dana dana"), separated by one space.
+  Left out: roman numerals ("I I"), point labels, "da da" (often "da da" = "that (he) gives") and anything across a
+  line break. `probable` unless the gazette page was checked (GAZETTE_CHECKED).
+- future_break: provisions the text says stop applying on a stated date, and other articles of the act that cite
+  them. Listed for review only (`run.py --show future`); nothing is recorded, since whether a citing provision
+  still relies on them after that date is a reading, not a mechanical fact.
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from datetime import date
+
+from refs import latin
+
+L = r"a-zčćžšđ"  # letters after transliteration (lower case)
+
+MONTH_FORMS = {
+    1: r"januar(?:a|u|om)?|siječ(?:anj|nja|njem)",
+    2: r"februar(?:a|u|om)?|veljač(?:a|e|om)",
+    3: r"mart(?:a|u|om)?|ožuj(?:ak|ka|kom)",
+    4: r"april(?:a|u|om)?|trav(?:anj|nja|njem)",
+    5: r"maj(?:a|u|em|om)?|svib(?:anj|nja|njem)",
+    6: r"jun(?:i|a|u|om)?|lip(?:anj|nja|njem)",
+    7: r"jul(?:i|a|u|om)?|srp(?:anj|nja|njem)",
+    8: r"august(?:a|u|om)?|avgust(?:a|u|om)?|kolovoz(?:a|om)?",
+    9: r"septemb(?:ar|ra|ru|rom)|ruj(?:an|na|nom)",
+    10: r"oktob(?:ar|ra|ru|rom)|listopad(?:a|om)?",
+    11: r"novemb(?:ar|ra|ru|rom)|studen(?:i|oga|og|im)",
+    12: r"decemb(?:ar|ra|ru|rom)|prosin(?:ac|ca|cem)",
+}
+MONTH_RE = "|".join(f"(?P<m{n}>{f})" for n, f in MONTH_FORMS.items())
+MONTH_ONLY = re.compile(f"(?:{MONTH_RE})(?![{L}])")
+YEAR = r"(?:1[89]|20)\d\d"
+NAMED = re.compile(rf"(?<![\d,/])(?P<d>\d{{1,2}})\.?\s*(?:{MONTH_RE})(?![{L}])(?:\s*(?P<y>{YEAR})(?!\d))?")
+DIGITS = re.compile(rf"(?<![\d.,/])(?P<d>\d{{1,2}})\.\s?(?P<m>\d{{1,2}})\.\s?(?:(?P<y>{YEAR})(?!\d)|"
+                    rf"(?=\s*(?:tekuće|naredne|iduće|sljedeće|slijedeće|prethodne|svake|te)\s+godine))")
+MARKER = re.compile(rf"(?<![{L}])(?:najkasnije|najdalje|najduže|zaključno\s+sa?|u\s+roku)\s+(?:do\s+)?(?:dana\s+)?$")
+END_OF = re.compile(rf"(?:kraja\s+)?(?:{MONTH_RE})(?![{L}])\s*(?P<y>{YEAR})(?!\d)|kraja\s+(?P<yy>{YEAR})\.?\s*godine")
+SUNSET = re.compile(rf"presta\w*\s+(?:da\s+)?(?:se\s+)?(?:važ|primjenj|primenj)\w*\s+(?:sa\s+|s\s+|danom\s+|dana\s+)?")
+ROMAN = re.compile(r"[IVXLCDM]+")
+# characters that may stand next to a repeated word; the same list as `isBreak` in BihLaw/Lint/Text.lean
+BREAKS = set(" \n,.;:()!?\"„“”-–")
+# repetitions read on the gazette page itself (act, article, quote) -> where
+GAZETTE_CHECKED = {
+    ("rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju", "čl. 202", "dana dana"):
+        "the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' "
+        "(Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, "
+        "read in MH-259)",
+}
+
+
+def month_of(m: re.Match) -> int:
+    return next(n for n in MONTH_FORMS if m.group(f"m{n}"))
+
+
+def leap(y: int) -> bool:
+    return y % 4 == 0 and (y % 100 != 0 or y % 400 == 0)
+
+
+def days_in(year: int | None, month: int) -> int:
+    """Days in a month; February of an unknown year has 29. As `daysInMonth` in BihLaw/Lint/Text.lean."""
+    if month in (1, 3, 5, 7, 8, 10, 12):
+        return 31
+    if month in (4, 6, 9, 11):
+        return 30
+    if month == 2:
+        return 29 if year is None or leap(year) else 28
+    return 0
+
+
+def exists(d: int, m: int, y: int | None) -> bool:
+    return 1 <= d <= days_in(y, m)
+
+
+@dataclass
+class PrintedDate:
+    start: int
+    end: int
+    day: int
+    month: int
+    year: int | None
+    form: str  # "named" or "digits"
+
+
+def dates(text: str) -> list[PrintedDate]:
+    """Every date printed in `text` (offsets into `text`)."""
+    lat = latin(text).lower()
+    out = [PrintedDate(m.start(), m.end(), int(m.group("d")), month_of(m), int(m.group("y")) if m.group("y") else None,
+                       "named") for m in NAMED.finditer(lat)]
+    for m in DIGITS.finditer(lat):
+        if not any(p.start <= m.start() < p.end for p in out):
+            out.append(PrintedDate(m.start(), m.end(), int(m.group("d")), int(m.group("m")),
+                                   int(m.group("y")) if m.group("y") else None, "digits"))
+    return sorted(out, key=lambda p: p.start)
+
+
+@dataclass
+class Deadline:
+    start: int  # of the deadline words ("najkasnije do …")
+    end: int
+    due: date
+    reading: str  # "the day printed", "the last day of the month", "the last day of the year"
+
+
+def deadlines(text: str) -> list[Deadline]:
+    """Fixed calendar deadlines with a year, introduced by a strong deadline word."""
+    lat = latin(text).lower()
+    out = []
+    for p in dates(text):
+        mk = MARKER.search(lat[:p.start])
+        if mk and p.year is not None and exists(p.day, p.month, p.year):
+            out.append(Deadline(mk.start(), p.end, date(p.year, p.month, p.day), "the day printed"))
+    for m in END_OF.finditer(lat):
+        mk = MARKER.search(lat[:m.start()])
+        if not mk or any(d.start <= m.start() < d.end for d in out):
+            continue
+        if m.group("yy"):
+            out.append(Deadline(mk.start(), m.end(), date(int(m.group("yy")), 12, 31), "the last day of the year"))
+        else:
+            y, mo = int(m.group("y")), month_of(m)
+            out.append(Deadline(mk.start(), m.end(), date(y, mo, days_in(y, mo)), "the last day of the month"))
+    return sorted(out, key=lambda d: d.start)
+
+
+def strip_end(text: str, start: int, end: int) -> str:
+    """The quote text[start:end] without a trailing space or full stop (kept verbatim otherwise)."""
+    return text[start:end].rstrip(" .")
+
+
+def publication(meta: dict) -> tuple[str, date, str] | None:
+    """(issue, date, where read) of the act's first publication, or None when meta.json does not give it."""
+    pub = meta.get("published")
+    if pub:
+        return pub["issue"], date.fromisoformat(pub["date"]), "meta.json published"
+    first = meta.get("gazette", "").split(",")[0]
+    m = re.search(r"(\d+/\d\d)\s*\((\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})\.?\)", first)
+    if m and not re.search(r"prečišć|пречишћ|consolidated", first, re.I):
+        return m.group(1), date(int(m.group(4)), int(m.group(3)), int(m.group(2))), "meta.json gazette"
+    return None
+
+
+@dataclass
+class Repeat:
+    start: int
+    word: str
+
+
+REPEAT = re.compile(r"(?<!\w)([^\W\d_]+) \1(?!\w)")
+
+
+def repeats(text: str) -> tuple[list[Repeat], list[str]]:
+    """Words printed twice in a row, and the reasons for each repetition left out."""
+    out, skipped = [], []
+    for m in REPEAT.finditer(text):
+        w = m.group(1)
+        before = text[m.start() - 1] if m.start() else ""
+        after = text[m.end()] if m.end() < len(text) else ""
+        if ROMAN.fullmatch(w):
+            skipped.append(f"roman numeral {m.group(0)!r}")
+        elif w.lower() in ("da", "да"):
+            skipped.append(f"'da da' {m.group(0)!r}")
+        elif len(w) == 1 and after in (")", "."):
+            skipped.append(f"point label {m.group(0)!r}")
+        elif (before and before not in BREAKS) or (after and after not in BREAKS):
+            skipped.append(f"unusual neighbour {text[max(0, m.start() - 1):m.end() + 1]!r}")
+        else:
+            out.append(Repeat(m.start(), w))
+    return out, skipped
+
+
+def sunsets(text: str) -> list[tuple[int, date]]:
+    """(offset of the sunset words, date) for "prestaju da važe 30.06.2016. godine" and similar."""
+    lat = latin(text).lower()
+    out = []
+    for p in dates(text):
+        if p.year is None or not exists(p.day, p.month, p.year):
+            continue
+        before = lat[max(0, p.start - 60):p.start]
+        m = None
+        for m in SUNSET.finditer(before):
+            pass
+        if m and m.end() == len(before):
+            out.append((max(0, p.start - 60) + m.start(), date(p.year, p.month, p.day)))
+    return out

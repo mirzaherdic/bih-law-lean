@@ -93,7 +93,8 @@ After any change run `python3 scripts/render_report.py` so `FINDINGS.md` stays c
 ## Mechanical errors
 
 Besides conflicts, the project records **mechanical errors**: cross-references whose target does not exist in the
-text (MH-258, modelled on the DVNS Law project). `python3 scripts/lint/run.py` reads every
+text (MH-258), dates that do not exist, deadlines already past when the act was published and words repeated by
+typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` reads every
 `corpus/*/*/articles.jsonl` and writes `findings/lint.json`, one entry per error:
 
 | Category | Example |
@@ -101,6 +102,9 @@ text (MH-258, modelled on the DVNS Law project). `python3 scripts/lint/run.py` r
 | `broken_internal_ref` | "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" in an article with three paragraphs |
 | `ref_to_deleted` | a reference to an article whose whole text is "(brisano)" / "(brisan Amandmanom C)" |
 | `broken_external_ref` | "člana 12. Zakona o …" where that act is in `corpus/` (same legal order, title matched exactly) and has no čl. 12 |
+| `impossible_date` | "31. aprila", "30. veljače", "31. априла", "29.02.2019." |
+| `expired_at_publication` | "najkasnije do 31. decembra 2019. godine" in an act first published in 2020 |
+| `repeated_word` | "u roku od godinu dana dana stupanja na snagu" |
 
 - A reference is resolved only when its chain ends in an anchor: "ovog člana", "ovog zakona" (the noun must name
   the act's own kind: zakona, statuta, ustava, pravilnika, uredbe, odluke, uputstva, protokola), the exact title of
@@ -114,6 +118,28 @@ text (MH-258, modelled on the DVNS Law project). `python3 scripts/lint/run.py` r
   counts into `BihLaw/Lint/Generated/Facts/`, and writes one theorem per entry (`BrokenRef` or `RefToDeleted`,
   defined in `BihLaw/Lint/Core.lean`) proved by `decide +kernel` through a soundness lemma. `lake build` checks
   them all; `scripts/check_findings.py` checks that each entry's quote is verbatim and its theorem exists.
+- Dates (`scripts/lint/text.py`): digits with a year ("30.06.2016.") or followed by "tekuće/naredne/… godine", and
+  month names in Bosnian, Croatian and Serbian, Latin or Cyrillic, in any case form ("decembra", "prosinca",
+  "септембром"). February of an unknown year may have 29 days. A date in digits is `probable` (digits can be
+  something else); a date with a month name is `certain`.
+- Deadlines: only a date with a year after a strong deadline word (najkasnije, najdalje, najduže, zaključno sa,
+  u roku do) counts. "do <date>" alone is as often a cut-off ("diplome izdate do 6. aprila 1992. godine") and is
+  left out. "do juna 2004" and "do kraja 2019. godine" are read as the last day of the month or year. The
+  deadline is compared with the act's **first** publication: `meta.json` `"published": {"issue", "date", "source"}`,
+  else a date printed right after the first issue in `"gazette"` ("31/23 (28. 4. 2023)") unless that issue is a
+  consolidated text. A provision added by a later amendment was published later still, so a deadline past at the
+  first issue was past then too; a deadline in an act with no publication date is counted as unresolved. Add
+  `published` (read from the gazette or its act list, never guessed) when a deadline needs it; `fetch_act.py` keeps
+  it on a re-fetch, and a recipe that writes `meta.json` itself must write it too (`rs_education.py`).
+- Repeated words: the same word twice on one line, one space apart. Roman numerals ("I I"), point labels, "da da"
+  (often "da da" = "that (he) gives") and repetitions across a line break are left out. An entry is `probable`
+  unless the repetition was read on the gazette page (`GAZETTE_CHECKED` in `text.py`, with where it was read).
+- `future_break` (a provision the text says stops applying on a stated date, still cited by another): candidates are
+  listed by `run.py --show future` for a reader and never recorded, since whether the citing provision relies on
+  the sunset one after that date is a reading, not a mechanical fact.
+- The text checks' certificates (`BihLaw/Lint/Text.lean`): `ImpossibleDate` and `ExpiredAtPublication` on the day,
+  month, year and publication date read, and `RepeatedWord` on the whole paragraph copied from `articles.jsonl`
+  (cut as before ++ word ++ " " ++ word ++ after), each proved by `decide +kernel` through a soundness lemma.
 - A mechanical error is not a conflict and gets no `BIH-` id. If a wrong reference also makes two norms collide,
   record that as a finding as usual.
 - After ingesting or re-consolidating acts, run `python3 scripts/lint/run.py --issue MH-<n> <jurisdiction>/<slug> …`

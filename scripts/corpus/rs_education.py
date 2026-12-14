@@ -225,6 +225,8 @@ ACTS = [
         "slug": "zakon-o-visokom-obrazovanju",
         "title": "Zakon o visokom obrazovanju",
         "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+        "published": {"issue": "67/20", "date": "2020-07-10",
+                      "source": "issue date as recorded in MH-240 (notes: Službeni glasnik Republike Srpske 67/20, 10 July 2020)"},
         "base": {"act": "67/20", "url": ASSEMBLY + "Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
                  "file": "Zakon_o_visokom_obrazovanju_lat_la.zip"},
         "title_above": True,
@@ -672,6 +674,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                f"{len(corrections)} corrections to the wording of the copy it was checked against, and no amending law, "
                f"applied by scripts/corpus/{recipe}.")],
     }
+    if act.get("published"):   # first publication (issue and date), read by scripts/lint (MH-259)
+        meta["published"] = act["published"]
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(base / "articles.jsonl", "w", encoding="utf8") as out:

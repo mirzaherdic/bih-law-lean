@@ -820,6 +820,8 @@ def main() -> int:
         old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
         if old.get("norms_partial"):
             meta["norms_partial"] = old["norms_partial"]
+        if old.get("published"):   # first publication date, read by scripts/lint (MH-259)
+            meta["published"] = old["published"]
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:

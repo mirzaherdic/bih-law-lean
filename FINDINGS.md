@@ -280,38 +280,44 @@ The Brčko Statute grants District residents the right to choose and change thei
 
 ## Mechanical errors
 
-Cross-references whose target does not exist in the text, found by `scripts/lint/run.py` (`findings/lint.json`). Each has a Lean theorem (`BihLaw/Lint/Generated/`) proving, from the article list and paragraph counts copied from `articles.jsonl`, that the target is not there. *Probable* means the count rests on unnumbered paragraphs, our own consolidation, or a reference that names no act.
+Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list and paragraph counts copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken internal reference: **7**
+Total: broken internal reference: **7** · repeated word: **1**
 
 ### corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine
 
 broken internal reference: 1
 
-- LINT-00001 (certain) čl. 85: “člana 31 stava 3 ovog zakona” → čl. 31 st. 3. brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine čl. 31 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine.lint_00001`
+- LINT-00001 (certain, broken internal reference) čl. 85: “člana 31 stava 3 ovog zakona” → čl. 31 st. 3. brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine čl. 31 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine.lint_00001`
 
 ### corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
 broken internal reference: 3
 
-- LINT-00002 (probable) čl. 281: “(član 280, stav 4)” → čl. 280 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 280 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00002`
-- LINT-00003 (probable) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00003`
-- LINT-00004 (probable) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004`
+- LINT-00002 (probable, broken internal reference) čl. 281: “(član 280, stav 4)” → čl. 280 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 280 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00002`
+- LINT-00003 (probable, broken internal reference) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00003`
+- LINT-00004 (probable, broken internal reference) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004`
+
+### corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju
+
+repeated word: 1
+
+- LINT-00008 (certain, repeated word) čl. 202: “dana dana”. 'dana dana' in čl. 202, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' (Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, read in MH-259). Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00008`
 
 ### corpus/state/izborni-zakon-bosne-i-hercegovine
 
 broken internal reference: 1
 
-- LINT-00005 (probable) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
+- LINT-00005 (probable, broken internal reference) čl. 7.2a: “članu 1.8, stav (6) ovog zakona” → čl. 1.8 st. 6. state/izborni-zakon-bosne-i-hercegovine čl. 1.8 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine.lint_00005`
 
 ### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
 
 broken internal reference: 1
 
-- LINT-00006 (certain) čl. 73: “člana 95. stav 4. ovoga zakona” → čl. 95 st. 4. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006`
+- LINT-00006 (certain, broken internal reference) čl. 73: “člana 95. stav 4. ovoga zakona” → čl. 95 st. 4. state/zakon-o-radu-u-institucijama-bosne-i-hercegovine čl. 95 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00006`
 
 ### corpus/state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine
 
 broken internal reference: 1
 
-- LINT-00007 (certain) čl. 26: “članu 2. st. (2) i (3) ovog zakona” → čl. 2 st. 3. state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007`
+- LINT-00007 (certain, broken internal reference) čl. 26: “članu 2. st. (2) i (3) ovog zakona” → čl. 2 st. 3. state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007`
