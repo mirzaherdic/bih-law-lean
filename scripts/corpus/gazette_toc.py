@@ -40,6 +40,14 @@ def fold(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c)).upper()
 
 
+def pattern(text: str) -> re.Pattern:
+    """A --match regular expression for fold()ed titles: diacritics removed, case ignored. Not upper-cased, which
+    would turn escapes such as \\w, \\s, \\d into their negations (MH-68)."""
+    text = text.replace("đ", "dj").replace("Đ", "Dj")
+    bare = "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
+    return re.compile(bare, re.IGNORECASE)
+
+
 def fetch(url: str, cache: Path, suffix: str = ".html") -> Path:
     path = cache / (hashlib.sha1(url.encode()).hexdigest() + suffix)
     if path.exists():
@@ -102,7 +110,7 @@ def main() -> int:
     args = parser.parse_args()
     cache = args.cache or Path(tempfile.mkdtemp(prefix="gazette_toc_"))
     cache.mkdir(parents=True, exist_ok=True)
-    patterns = [re.compile(fold(m)) for m in args.match]
+    patterns = [pattern(m) for m in args.match]
     counts = []
     for year in range(args.start, args.end + 1):
         listed = issues(args.gazette, year, cache)
