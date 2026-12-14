@@ -231,6 +231,12 @@ def build(offline: bool, compare: bool) -> int:
             "and makes the former text, unnumbered in 2017, st. (2); the number '(2)' was written in. čl. 4 inserts "
             "čl. 178a ('Član 178 a.' in the gazette) with the title '(Započeti postupci legalizacije)'; it takes "
             "čl. 178's part. The amending law's čl. 5 is its own entry into force.",
+            "Amendment check (2026-12-14): the act lists of every issue of Službene novine Kantona Sarajevo 2017-2026 "
+            "(gazette_toc.py --gazette ks, 523 issues; issues 20, 28 and 40/17, 28 and 43/18, 8/19 and 3/21 list no act "
+            "and their PDFs were not conclusive) show only 24/17 and 1/18 for this law; those of Službene novine "
+            "Federacije BiH 2017-2026 (1 019 issues) list no act on it, so no Constitutional Court decision on it was "
+            "published there. The Government of the Canton adopted a draft amending law in February 2026 (the "
+            "Assembly's work programme lists it as a draft); it had not been adopted.",
         ] + notes + ["Edits applied: " + "; ".join(log) + "."],
     }
     if count_articles(articles) != base_count + 1:
