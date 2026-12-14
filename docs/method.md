@@ -228,7 +228,9 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   - `ustava`: "Ustava" with no qualifier after the chain in a constitution's own text ("čl. 85. do 89. Ustava").
 - Labels are read as printed with two normalisations: in a text mostly in Latin letters, a Cyrillic letter that looks
   like a Latin one is read by shape ("1.8с" is 1.8c); an article's letter after a dot is its suffix ("IX.11.a.",
-  "1.7.a" are IX.11a, 1.7a; "IV.A.18.a)" is left unread). The FBiH Constitution also cites the numbered subsection
+  "1.7.a" are IX.11a, 1.7a; "IV.A.18.a)" is left unread). In an act numbered 1, 2, 3, … the letter after a dot is
+  read so only when a separator or an anchor follows it ("čl. 6, 86.c, 86.d i 86.e ovog zakona" are čl. 86c, 86d,
+  86e; "5.a)" stays a point; MH-274). The FBiH Constitution also cites the numbered subsection
   before the article ("IV.5.17.a", "V.4.11", as Amendment CXXVI does with "IV.6.18.a" and "V.2.7b"): such an id is the
   only article of that chapter with that number in a subsection of that number (čl. IV.A.17a, čl. V.11), and its
   entries are `probable`; `--show sections` lists them.
@@ -236,7 +238,9 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   points with a dot ("tačka a.", "tač. g., h. i l."; list items "k.otkaznom roku" too); stray dots ("članom 73..",
   "stav (1).", "tačka g).", "stav. 4.", "čl. 60. do. 62."); "f)i g)"; a line break right after "do" ("čl. 80. do\n86.");
   ranges with "od … do" ("tačke od 6. do 11.", "člana 81. do člana 85."); ", odnosno" between groups; a point number
-  in quotation marks ("tačkama 1, 6 i “10”"). Other separators still stay on one line.
+  in quotation marks ("tačkama 1, 6 i “10”"). ", odnosno iz" right before an article keyword joins two chains under
+  one anchor ("iz člana 208. stav (1), odnosno iz člana 235. stav (1) ovog zakona", MH-274); "i uvjerenja iz" and
+  the like are not read, as there the first chain belongs to another noun. Other separators still stay on one line.
 - A keyword repeated after a list separator ("," / "i" / "ili" / "odnosno") starts a new chain (MH-273): "člana 7.2a,
   člana 7.3 stav (1) tačka 3) i 7)" is čl. 7.2a and čl. 7.3 st. 1 t. 3 and 7, not points of both articles (Izborni
   zakon BiH čl. 6.4, 6.6). A repeated article keeps no lower levels; a repeated paragraph or point keeps the levels
