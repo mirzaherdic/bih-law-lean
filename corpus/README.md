@@ -133,6 +133,15 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   extracted from the text that stands, and every norm from them carries a condition that the article ceased to
   apply (Zakon o reprezentativnosti sindikata i udruženja poslodavaca, 103/21, čl. 34, and Zakon o mirnom
   rješavanju radnih sporova, 49/21, čl. 32).
+- Labour bylaws (MH-70) use the labour addressees and add `selection committee (komisija)`, `selection committee
+  member`, `public employment service`, `competent authority (organ uprave)` for the local self-government body that
+  issues work booklets or keeps a register, and `ministry (…)` with the ministry's name. In acts printed in Cyrillic the
+  quote stays Cyrillic and the terms in parentheses are transliterated to Latin ("worker (under 18; mlađi radnik)"), so
+  they compare with the laws. Passive provisions with no named actor ("радна књижица штампа се …") name the body that
+  performs the act under the bylaw. Lists of the content of a form, register sheet or notice are one norm on the
+  paragraph, the items summarised in `action`; a list of alternative cases (exceptions, grounds, fines) gets one norm per
+  item. Further value keys: `period_months` (a reference period, e.g. the twelve months an allowance is averaged over),
+  `retention_years_min`, `applies_from` (an ISO date), `count_max`.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
