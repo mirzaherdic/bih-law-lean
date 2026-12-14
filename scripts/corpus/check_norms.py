@@ -186,8 +186,9 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         quote = norm.get("quote")
         if isinstance(quote, str) and quote.strip() and not quote_in(quote, text):
             problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
+    # Only numbered articles need a norm: entries such as "preambula", "odluka" or "Aneks I" have no norm id form.
     for a in articles[lo:hi + 1] if not partial else []:
-        if a["article"] not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
+        if a["article"].startswith("čl. ") and a["article"] not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
     return problems
 

@@ -1,0 +1,19 @@
+{
+  "title": "Protokol broj 6. uz Konvenciju o zaštiti ljudskih prava i osnovnih sloboda koji se odnosi na ukidanje smrtne kazne",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+  "source_urls": [
+    "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+  ],
+  "fetched_at": "2026-12-14T02:54:39Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "An international treaty, not a law: the corpus schema has no rank for treaties, so rank is 'law'. BiH Constitution čl. II st. 2 makes the rights and freedoms of the European Convention 'i u njenim protokolima' directly applicable with priority over all other law; Aneks I item 7 lists the ICCPR 'i Opcioni protokoli (1966 i 1989)' among the agreements to be applied (MH-244, for candidate BIH-0022).",
+    "Text: the Bosnian translation published by the European Court of Human Rights (Council of Europe), 'Evropska konvencija o ljudskim pravima kako je izmijenjena Protokolima 11, 14 i 15 s Protokolima 1, 4, 6, 7, 12, 13 i 16' (echr.coe.int, Convention_BOS.pdf), which says of itself 'Neslužbeni prijevod; samo engleska i francuska verzija Konvencije su vjerodostojne.' It is not a BiH gazette text. The Bosnian gazette text was not freely available: Službeni glasnik BiH 6/99 (14 May 1999) lists among its acts the European Convention and 'PROTOKOL BROJ 6. UZ KONVENCIJU O ZAŠTITI LJUDSKIH PRAVA I OSNOVNIH SLOBODA KOJI SE ODNOSI NA UKIDANJE SMRTNE KAZNE' (gazette_toc.py --gazette bih), but issues before about 2009 have no free act texts and its PDF needs a subscription ('Nemate prava na pdf fajl'). Compare a quote with 6/99 before relying on its exact wording in a certified finding.",
+    "Ratification: no ratification decision for Protocol 6 is listed in Službeni glasnik BiH 1997-2003 or in Službeni glasnik BiH – Međunarodni ugovori 2001-2026 (act lists searched for 'LJUDSKIH PRAVA', 'SMRTN', 'PROTOKOL', 2026-12-14); that BiH is bound by it was not read in an official BiH text. Protocol 13 (ratified, Međunarodni ugovori 8/03, ingested next to this act) mentions Protocol 6 in its preamble.",
+    "Entries: 'preambula' (from 'Države članice Savjeta Evrope …'; the heading 'Protokol broj 6.', the title line and 'Strasbourg, 28. IV. 1983' are left out) and 'čl. 1' to 'čl. 9' with their titles as heading. Left out: the closing formula ('U potvrdu čega …', 'Sačinjeno u Strasbourg-u dana 28. aprila 1983. godine …'). Read with pdf_text.pdf_lines (text layer, no font problems). Built by scripts/corpus/death_penalty_protocols.py.",
+    "Kept as published: 'zatiti' (preamble, for 'zaštiti'), 'VijećaEvrope' (no space in the text layer), 'teritoirje' (čl. 5 st. 1), 'koj' (čl. 5 st. 3), 'potrvđivanju' (čl. 7 st. 1), 'deponiranje' (čl. 9 b.); the translation mixes 'Savjet Evrope' and 'Vijeće Evrope'. čl. 3 says 'na osnovu člana 5. Konvencije': in the same publication Article 5 of the Convention is 'Pravo na slobodu i sigurnost' and Article 15 'Odstupanje u vanrednim okolnostima', and Protocol 13 čl. 2 (gazette text) forbids derogation 'po članu 15. Konvencije'; '5.' is probably a misprint of '15.', but it is kept as printed."
+  ]
+}

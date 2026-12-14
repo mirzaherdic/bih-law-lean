@@ -14,7 +14,8 @@ case-insensitive and ignores diacritics (č, ć, đ, š, ž). Issue pages are ca
 (default: a temporary directory) so a second run with other patterns reads nothing again.
 
 Gazettes: bih (Službeni glasnik BiH, level 1), fbih (Službene novine Federacije BiH, level 2),
-ks (Službene novine Kantona Sarajevo, level 5; level 3 lists nothing, checked MH-226). Python 3 standard library only.
+ks (Službene novine Kantona Sarajevo, level 5; level 3 lists nothing, checked MH-226), mu (Službeni glasnik BiH –
+Međunarodni ugovori, level 7, act lists from 1996, MH-244). Python 3 standard library only.
 """
 import argparse
 import hashlib
@@ -29,8 +30,9 @@ import urllib.request
 from pathlib import Path
 
 BASE = "https://www.sluzbenilist.ba"
-LEVELS = {"bih": 1, "fbih": 2, "ks": 5}
-NAMES = {"bih": "Službeni glasnik BiH", "fbih": "Službene novine FBiH", "ks": "Službene novine KS"}
+LEVELS = {"bih": 1, "fbih": 2, "ks": 5, "mu": 7}
+NAMES = {"bih": "Službeni glasnik BiH", "fbih": "Službene novine FBiH", "ks": "Službene novine KS",
+         "mu": "Službeni glasnik BiH – Međunarodni ugovori"}
 
 
 def fold(text: str) -> str:

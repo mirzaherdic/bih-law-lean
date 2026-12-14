@@ -68,6 +68,16 @@ class CheckNorms(unittest.TestCase):
         problems = "\n".join(self.run_check(lines[:1]))
         self.assertIn("no norm for čl. 2a", problems)
 
+    def test_entries_without_article_number_need_no_norm(self):
+        """A preamble or a ratification decision ("preambula", "odluka") has no norm id form (MH-244)."""
+        entries = [{"article": "odluka", "paragraphs": ["Ratifikuje se Protokol."]},
+                   {"article": "preambula", "paragraphs": ["Države članice ovog protokola,"]}] + ARTICLES
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in entries))
+        lines = self.good()
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", f"{self.tmp.name}/probni-zakon")
+        self.assertEqual(self.run_check(lines), [])
+
     def test_unnumbered_paragraphs_by_position(self):
         """RS acts number neither paragraphs nor some points: st. P is the P-th paragraph, tač. T may be "(T)"."""
         articles = [{"article": "čl. 5", "paragraphs": ["Organ rešava na osnovu zakona.",
