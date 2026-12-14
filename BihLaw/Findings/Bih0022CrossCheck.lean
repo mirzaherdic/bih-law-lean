@@ -70,7 +70,7 @@ def bihSrc : Source :=
     gazette := "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09; Protokol 13: Službeni glasnik BiH – Međunarodni ugovori 8/03",
     article := "čl. II st. 2 (Protokol 13 čl. 1)" }
 
-/-- "najteži oblici teških krivičnih djela": which forms of which crimes are the gravest is for the RS
+/-- "najteže oblike teških krivičnih djela": which forms of which crimes are the gravest is for the RS
 legislature (by prescribing) and the court (by imposing) to decide. -/
 def gravest : OpenTerm Offence :=
   { term := "najteže oblike teških krivičnih djela", source := rsSrc,

@@ -83,7 +83,14 @@ def hjpcFederationAppointsMunicipal : Duty Appointment Body :=
 the Federation other than the Constitutional Court, so čl. IV.C.4 st. 4 gives the appointment to
 the Council of BiH; it is a cantonal court, so čl. V.11 item 2 gives it to the Council of the
 Federation. An appointment by either body breaches the other provision. The same holds for a
-judge of a municipal court under čl. VI.7 item 3. -/
+judge of a municipal court under čl. VI.7 item 3.
+
+MH-267 (cross-check): as `Norm`s of one consolidated act, čl. V.11 item 2 and čl. VI.7 item 3 are
+strictly narrower than čl. IV.C.4 st. 4, so by the framework's rules *lex specialis* settles both
+collisions in their favour (`BihLaw.Findings.Bih0029CrossCheck.settled_specialis`,
+`settled_specialis_municipal`); only with each amendment as its own act, ordered by *lex posterior*,
+is the conflict genuine (`genuine_if_amendments_ordered`). The finding is a candidate until that is
+decided. -/
 theorem conflict :
     DutyConflict hjpcBiHAppoints hjpcFederationAppointsCantonal ∧
     DutyConflict hjpcBiHAppoints hjpcFederationAppointsMunicipal :=

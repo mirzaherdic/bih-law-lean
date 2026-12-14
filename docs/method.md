@@ -149,9 +149,9 @@ formalizations made independently** both prove it.
    - The two differ on a reading the text leaves open (a real dispute rather than an error): the
      finding stays `candidate`, both readings described in `explanation`.
 
-The twelve findings certified before this rule (MH-260) stay `certified` until their cross-check
-(MH-265, MH-266, MH-267). `UNCHECKED` in `scripts/check_findings.py` lists them with those issues;
-each cross-check session removes its ids, and the last one removes the list.
+The twelve findings certified before this rule (MH-260) were cross-checked in MH-265, MH-266 and
+MH-267 (ten certified, BIH-0022 and BIH-0029 back to candidate); the transitional `UNCHECKED` list
+of `scripts/check_findings.py` was removed with the last of them.
 
 ## Recording a finding
 

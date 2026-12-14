@@ -23,6 +23,10 @@ def lean_line(f: dict) -> str:
         return f" · Lean: `{lean['theorem']}`, cross-checked by `{cross['theorem']}` ({cross['issue']})"
     if f["status"] == "certified":
         return f" · Lean: `{lean['theorem']}` (one formalization; cross-check pending)"
+    second = "BihLaw.Findings." + f["id"].replace("BIH-", "Bih") + "CrossCheck"
+    if (Path(__file__).resolve().parent.parent / (second.replace(".", "/") + ".lean")).exists():
+        return (f" · Proven once: `{lean['theorem']}`; the cross-check (`{second}`) did not confirm it as a "
+                "genuine conflict, see the explanation")
     return f" · Proven once: `{lean['theorem']}`, awaiting its cross-check"
 
 
@@ -31,8 +35,7 @@ def render(findings: list[dict]) -> str:
            "Generated from `findings/findings.json` by `scripts/render_report.py`. Do not edit by hand.", "",
            "**Certified** means a Lean theorem proves the conflict between the formal versions of the cited articles. "
            "**Cross-checked** means a second formalization, written in a separate session without seeing the first, "
-           "proves it too (`docs/method.md`, \"Cross-check\"); findings certified before that rule are certified "
-           "on one formalization until their cross-check. "
+           "proves it too (`docs/method.md`, \"Cross-check\"); every certified finding is cross-checked. "
            "It is not legal advice: check each citation and quote against the official gazette.", ""]
     status = Counter(f["status"] for f in findings)
     cross_checked = sum(f["status"] == "certified" and bool((f.get("lean") or {}).get("cross_check")) for f in findings)

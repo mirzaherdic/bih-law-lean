@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0011: nullity of every decision the party did not later accept (čl. 247 tač. 4) vs dismissing appeals against lawful decisions (čl. 221 st. 1)
@@ -136,5 +137,45 @@ theorem conflict_whenever_party_appeals (s : Appeal) (h : dismissLawful.applies 
   have e2 : r = .declareNull := h2
   rw [e1] at e2
   cases e2
+
+/-! ## As a genuine conflict (MH-267)
+
+The two duties as `Norm`s, unchanged (`.toNorm`), added after the cross-check
+(`BihLaw.Findings.Bih0011CrossCheck`). Neither article's conditions contain the other's (čl. 221
+st. 1 does not need the party's refusal, čl. 247 tač. 4 does not need a lawful decision), so *lex
+specialis* orders neither; both are in one act (no *lex posterior*) and neither has a clause on
+priority. -/
+
+/-- An appeal under čl. 221 st. 1 by a party who later accepted the decision (tač. 4 does not hold). -/
+def onlyDismiss : Appeal := { witness with partyAccepted := true }
+
+/-- An appeal against an unlawful decision the party did not accept (čl. 221 st. 1 does not hold). -/
+def onlyNull : Appeal := { witness with decisionLawful := false }
+
+theorem unsettled :
+    ¬ Settled dismissLawful.toNorm nullUnaccepted.toNorm ∧
+      ¬ Settled nullUnaccepted.toNorm dismissLawful.toNorm := by
+  constructor
+  · intro ⟨⟨β, hr, hp⟩, _⟩
+    cases β with
+    | specialis =>
+      have h : onlyDismiss.partyAccepted = false := (hp.2.2.1 onlyDismiss ⟨rfl, rfl, rfl, rfl, rfl⟩).1
+      exact absurd h (by decide)
+    | posterior => exact hp.2.2.1 rfl
+    | superior => cases hr
+    | express => rcases hp with h | ⟨h, _⟩ <;> exact h
+  · intro ⟨⟨β, hr, hp⟩, _⟩
+    cases β with
+    | specialis =>
+      have h : onlyNull.decisionLawful = true := (hp.2.2.1 onlyNull ⟨rfl, rfl, rfl⟩).2.2.2.1
+      exact absurd h (by decide)
+    | posterior => exact hp.2.2.1 rfl
+    | superior => cases hr
+    | express => rcases hp with h | ⟨h, _⟩ <;> exact h
+
+/-- The collision `conflict` proves is genuine: no priority rule settles it. -/
+theorem genuine : GenuineConflict dismissLawful.toNorm nullUnaccepted.toNorm := by
+  obtain ⟨s, hc⟩ := (dutyConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled⟩
 
 end BihLaw.Findings.Bih0011
