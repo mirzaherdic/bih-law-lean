@@ -31,9 +31,10 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS = ROOT / "corpus"
 MODALITIES = {"obligation", "prohibition", "permission", "definition", "competence"}
 FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "values", "refs", "quote"]
-# Arabic article numbers (laws, RS Constitution, Brčko Statute) or constitution ids: "čl. IV" (BiH),
-# "čl. IV.B.7", "čl. IX.11f" (FBiH); list items "1)" or lettered "d)" (MH-63).
-ARTICLE = re.compile(r"čl\. (?P<art>\d+[a-z]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
+# Arabic article numbers (laws, RS Constitution, Brčko Statute), numbers per chapter ("čl. 1.5", "čl. 9.12a":
+# Izborni zakon BiH, MH-243) or constitution ids: "čl. IV" (BiH), "čl. IV.B.7", "čl. IX.11f" (FBiH); list items
+# "1)" or lettered "d)" (MH-63).
+ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?[a-z]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 REPEALED = re.compile(r"^\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?$", re.I)
