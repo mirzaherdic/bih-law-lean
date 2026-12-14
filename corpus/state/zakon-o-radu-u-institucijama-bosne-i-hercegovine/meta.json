@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o radu u institucijama Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23",
+  "source_urls": [
+    "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=be39add2-d591-4d43-807d-333b8e2eb5a0&langTag=bs",
+    "https://www.parlament.ba/law/LawDetails?lawId=1229"
+  ],
+  "fetched_at": "2026-12-14T10:43:45Z",
+  "consolidated": true,
+  "articles": 114,
+  "notes": [
+    "Text: Parliamentary Assembly of BiH, 'Zakon o radu u institucijama Bosne i Hercegovine - Neslužbeni prečišćeni tekst (juni 2025.)' (parlament.ba lawId=1229). Its first footnote lists the acts it includes: 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22 and 88/23, each marked in the PDF by its own type style (bold, italic, underlined …), and says the text is for internal use and cannot be relied on in official use. The type styles are not kept. The two latest amendments were checked against their act pages on sluzbenilist.ba (59/22: čl. 43 st. 1; 88/23: čl. 38; same words, the consolidation numbers the paragraphs '1.' where 59/22 prints '(1)'); the earlier amending acts were not compared.",
+    "The final articles of the amending laws, quoted after the last article ('*', '“Službeni glasnik BiH“ broj 7/05', 'Član 2. Ovaj zakon stupa na snagu …'), are cut (fetch_act.split_articles).",
+    "Paragraphs are numbered '1.', '2.' (cited 'stav 2. ovog člana'). The PDF's footnote 2 says the amending act gave no number to the paragraph after čl. 16 st. 4 ('Izuzetno od odredbi stava 4. …'; 'nedostaje broj 5. kao oznaka stava'): it is kept unnumbered as the fifth entry of čl. 16's paragraphs. Čl. 19 and čl. 29 print their first paragraph without '1.' and the second as '2.', kept as published. Footnote 3 says the section numbering error (two sections '6.', none '5.'; section '12.' has only sub-titles 'd)' to 'f)') is in the gazette's Bosnian edition of 26/04; kept as published.",
+    "Kept as published (no space in the source PDF): 'održavnoj' (čl. 1 st. 2 b), 'inaknade' (čl. 98), 'ouvođenju' (čl. 102 st. 1 h), 'zkona' (čl. 105 st. 2), 'doktraju' (čl. 16 st. 3), possibly others; čl. 102 st. 1 runs items 's)' and 'š)' on one line.",
+    "Sections ('1. Zaključivanje ugovora o radu', 'a) Sadržaj ugovora o radu') are given as 'section', with the lettered sub-title after ' / '; chapter titles ('III - PRAVA, OBAVEZE I ODGOVORNOSTI ZAPOSLENIKA') as 'part'.",
+    "Amendments: the act lists of Službeni glasnik BiH 2022-2026 (gazette_toc.py, 2026-12-14) show 59/22 and 88/23 and no later amending act (issues listing no act and not checked: 2/22, 7/22, 9/22, 20/22, 32/22, 34/22, 36/22, 48/22, 52/22, 58/22, 61/22, 63/22, 88/22, 33/23, 67/23, 69/23, 73/23, 89/23, 1/24, 30/24, 45/24, 76/24, 19/25, 27/25, 55/25, 61/25, 80/25, 1/26, 5/26). The Zakon o plaćama i naknadama u institucijama BiH, the Zakon o državnoj službi u institucijama BiH and the entity laws on health and pension insurance (čl. 104) govern related matters and are not ingested.",
+    "Corrected: 'penzionoinvalidskog' → 'penziono-invalidskog' (a hyphen at a line end that pdf_text.py took for a word break).",
+    "Lines joined (a paragraph broken in the PDF): 'a godišnjeg odmora dužeg od 20' + 'radnih dana.'; 'pravo na porođajno odsustvo od' + 'dvanaest mjeseci neprekidno.'.",
+    "Lines put back in reading order (drawn out of order in the PDF): 'Član 71.' above '1. Radni odnos prestaje:'.",
+    "Headings read as čl. Na (printed 'Član N.a') or split from the text on their line: Član 53.a; Član 53.b; Član 53.c; Član 86.a; Član 86.b; Član 86.c; Član 86.d; Član 86.e; Član 86.f."
+  ]
+}
