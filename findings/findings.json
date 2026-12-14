@@ -880,7 +880,11 @@
       }
     ],
     "explanation": "St. 1 applies the recusal rules for officials (čl. 32, under which the head of the body decides) to the record-keeper; st. 2 has the official conducting the procedure decide. A lead noted during MH-56.",
-    "rejected_reason": "St. 1 applies čl. 32 only 'shodno' (as appropriate), and st. 2 is the specific rule on who decides, in the same article; both read together give the decision to the official conducting the procedure. Not a conflict.",
+    "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0019.settled (Settled čl. 34 st. 2 over čl. 32 st. 1-3 read with čl. 34 st. 1, by specialis; collide shows the collision for a record-keeper, more_specific the strict inclusion). čl. 34 st. 1 ('Odredbe člana 32 ovog zakona o izuzeću službenih lica shodno se primjenjuju i na izuzeće zapisničara') widens čl. 32 to the record-keeper, so the general rule on who decides a recusal covers officials and record-keepers, and čl. 34 st. 2 is the rule for record-keepers only. Read as a norm on the record-keeper alone, st. 1 has the same scope as st. 2 and lex specialis cannot apply; then 'shodno' (applied as appropriate, carrying over only what the referring provisions do not settle) reconciles them: settled_B encodes it as st. 1 yielding to st. 2. Either way the official conducting the procedure decides. Earlier reason (MH-61): St. 1 applies čl. 32 only 'shodno' (as appropriate), and st. 2 is the specific rule on who decides, in the same article; both read together give the decision to the official conducting the procedure. Not a conflict.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0019",
+      "theorem": "BihLaw.Findings.Bih0019.settled"
+    },
     "found_in": "MH-61",
     "found_at": "2026-12-14"
   },
@@ -962,7 +966,11 @@
       }
     ],
     "explanation": "The 2019 amendment sends appeals in matters decided under entity substantive law to the body that law names, but left čl. 11 st. 1 (and other articles naming the Appeal Commission, e.g. čl. 214, 219) unchanged.",
-    "rejected_reason": "Resolved: čl. 210 st. 4 is expressly an exception ('Izuzetno od stava 1 ovog člana') and is both later and special; čl. 210 st. 2 also defers to substantive laws on the right of appeal. The articles left naming the Commission state the general rule that st. 4 carves out.",
+    "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0021.settled (Settled čl. 210 st. 4 over čl. 11 st. 1 by specialis; settled_210 likewise over čl. 210 st. 1, and not_genuine_210 shows that čl. 210 st. 1 carrying st. 4 as its exception, 'Izuzetno od stava 1 ovog člana', is defeated wherever st. 4 applies). The 'Izuzetno' names only čl. 210 st. 1; against čl. 11 st. 1 the collision is settled because st. 4 (first-instance acts of bodies of the administration and institutions with public powers, entity substantive law applied) is strictly narrower, in the same act. That st. 4 is later (23/19) plays no part: provisions of one consolidated act are not ordered by lex posterior. Earlier reason (MH-61): čl. 210 st. 4 is expressly an exception and is special; čl. 210 st. 2 also defers to substantive laws on the right of appeal. The articles left naming the Commission (čl. 11 st. 1, 214, 219) state the general rule that st. 4 carves out.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0021",
+      "theorem": "BihLaw.Findings.Bih0021.settled"
+    },
     "found_in": "MH-61",
     "found_at": "2026-12-14"
   },
@@ -1714,7 +1722,11 @@
       }
     ],
     "explanation": "Both paragraphs were inserted by 66/18 čl. 6. An appeal sent electronically reaches the authority's system at 23:00 on the last day of the appeal period; the authority sends the receipt the next morning. Under st. 3 with čl. 90 st. 1 the appeal is lodged after the period expired and would have to be dismissed as late (čl. 219 st. 2); under st. 6 it is timely. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
-    "rejected_reason": "Resolved by the special rule: st. 6 sentence 2 governs precisely the timeliness of electronic submissions and prevails over the general moment of lodging in st. 3 for that question; st. 3 keeps its effect elsewhere (e.g. the start of the time limits for deciding, čl. 206 st. 1).",
+    "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0039.settled (Settled st. 6 over st. 3 by specialis; collide shows the collision on whether an electronic appeal was lodged in time, more_specific the strict inclusion). St. 3 fixes the moment of lodging for every question that turns on it (timeliness under čl. 90 st. 1, the start of the period for deciding under čl. 206 st. 1, and others); st. 6 sentence 2 answers only timeliness, by the reception in the system, so it is the special rule for that question and st. 3 keeps its effect elsewhere.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0039",
+      "theorem": "BihLaw.Findings.Bih0039.settled"
+    },
     "found_in": "MH-66",
     "found_at": "2026-12-14"
   },
@@ -1773,7 +1785,7 @@
     "title": "Party who moved during the procedure without notice: service by posting, deemed after 8 days (čl. 84 st. 2–3) vs temporary representative where the residence cannot be found (čl. 73 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "rejected",
+    "status": "candidate",
     "severity": "low",
     "norms": [
       {
@@ -1804,8 +1816,11 @@
         "quote": "Dostavljanje se smatra izvršenim po isteku osam dana od dana isticanja pismena na oglasnu tablu organa."
       }
     ],
-    "explanation": "A party moves during the procedure without informing the authority (čl. 84 st. 1) and the deliverer cannot find out where. čl. 73 st. 2 (residence cannot be established) requires a temporary representative to be appointed and served; čl. 84 st. 2–3 requires all further service on the party by posting on the notice board, deemed effected after eight days. RS counterpart of the pattern rejected in BIH-0015. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
-    "rejected_reason": "Resolved by settled principle: čl. 84 covers only a party or legal representative who changed residence during the procedure in breach of the duty to report it, a strict subset of the cases of čl. 73 st. 2, so it is the special rule and governs that case.",
+    "explanation": "A party moves during the procedure without informing the authority (čl. 84 st. 1) and the deliverer cannot find out where. čl. 73 st. 2 (residence cannot be established) requires a temporary representative to be appointed and served; čl. 84 st. 2–3 requires all further service on the party by posting on the notice board, deemed effected after eight days. RS counterpart of the pattern rejected in BIH-0015. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). Back to candidate in MH-272, formalized in BihLaw.Findings.Bih0041 (not yet cross-checked). MH-66 had rejected it: 'Resolved by settled principle: čl. 84 covers only a party or legal representative who changed residence during the procedure in breach of the duty to report it, a strict subset of the cases of čl. 73 st. 2, so it is the special rule and governs that case.' As written the two only overlap. čl. 84 st. 2 asks whether the deliverer finds out where the party went ('dostavljač ne sazna kuda su se odselili'), čl. 73 st. 2 whether the residence can be established at all ('ne može utvrditi'): a party the deliverer could not trace but whose new residence the authority can establish (from the residence register, say) falls under čl. 84 only, and a witness or a party who never moved whose residence cannot be established falls under čl. 73 st. 2 only. Neither scope contains the other, so lex specialis does not apply and no other rule orders two provisions of one act: on this literal reading the collision is genuine (conflict, reading A). If 'dostavljač ne sazna' is read as 'the residence cannot be found out', as the rejection and the state counterpart BIH-0015 read it ('dostavljač ne može saznati' against 'nepoznato', closer wording), čl. 84 is strictly narrower and lex specialis settles the collision for it (settled_B). The text leaves the reading open. Two further readings the module states: the situation is limited to natural persons (čl. 84 also covers a legal person's seat, which čl. 73 st. 2 does not), and 'privremenog zastupnika u smislu člana 43.' is read as naming the institution of čl. 43, not importing its condition 'ako to traži hitnost predmeta, a postupak se mora sprovesti'; with that condition the collision would rest on an open term (urgency, decided by the authority).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0041",
+      "theorem": "BihLaw.Findings.Bih0041.conflict"
+    },
     "found_in": "MH-66",
     "found_at": "2026-12-14"
   },
@@ -1887,7 +1902,11 @@
       }
     ],
     "explanation": "A coercive fine under čl. 269 is imposed by conclusion and is a monetary obligation; the provisions on enforcing decisions apply to conclusions (čl. 256 st. 5), and monetary obligations are enforced by the courts (čl. 260 st. 2), fines under the act by 'organi nadležni za izvršavanje novčanih kazni' (čl. 266 st. 1), while čl. 269 st. 5 (50/10 čl. 30) sends an unpaid coercive fine to the Tax Administration for compulsory collection. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
-    "rejected_reason": "Resolved by the special rule: čl. 269 st. 5 governs precisely the unpaid coercive fines of čl. 269 st. 3 and prevails over the general rules on monetary obligations (čl. 260 st. 2) and on fines under the act (čl. 266 st. 1); it may also name the very body čl. 266 st. 1 refers to (the RS law on enforcing fines is not in the corpus).",
+    "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0043.settled_260 (Settled čl. 269 st. 5 over čl. 260 st. 2 by specialis) and settled_266 (over čl. 266 st. 1); collide_260 shows the collision with the courts' competence, collide_266 the one with čl. 266 st. 1 on the assumption that the bodies competent for fines are not the Tax Administration. The cases are nested: a coercive fine of čl. 269 st. 3 is a fine imposed under this act (čl. 266 st. 1), which is a monetary obligation (čl. 260 st. 2), so čl. 269 st. 5 is strictly narrower than both, in the same act; that it came with 50/10 plays no part (one consolidated act). It may also name the very body čl. 266 st. 1 refers to (the RS law on enforcing fines is not in the corpus).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0043",
+      "theorem": "BihLaw.Findings.Bih0043.settled_260"
+    },
     "found_in": "MH-66",
     "found_at": "2026-12-14"
   }
