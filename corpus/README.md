@@ -49,6 +49,13 @@ amendment to the article it changes. `meta.json` `articles` counts numbered arti
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 
+International treaties (MH-244) go under the legal order that ratified them (`state`) with rank `law`, as the schema has
+no rank for treaties; `meta.json` notes say that the act is a treaty and which gazette published its ratification (or that
+it could not be read). The treaty's preamble is `"preambula"`, its articles `"čl. 1"` …; where the ratification decision
+and the treaty's text are published together, the decision is the entry `"odluka"` (enacting sentence, title and its own
+articles, the treaty's text in its "Član 2." following as the other entries). The closing formula ("Sačinjeno u …") is left
+out. Built by `scripts/corpus/death_penalty_protocols.py`.
+
 Where no official consolidated text exists, the act is the original gazette text with each amending act applied by
 `scripts/corpus/amend.py` from an edit list in `scripts/corpus/amendments/<jurisdiction>-<act-slug>.json` (one entry per
 change, naming the amending provision; checked on every run), and `meta.json` says `"consolidated": false` with notes on
@@ -67,7 +74,8 @@ inserted by an amendment keeps the amendment's wording, so an amended article ca
 Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also run by CI):
 
 - One line per norm, in the act's article order; every article has at least one line, except
-  articles whose whole text is "(brisano)". A paragraph with several norms (a duty and an
+  articles whose whole text is "(brisano)" and entries that are not numbered articles (`preambula`, `odluka`, `Aneks I`,
+  `Amandman I`: they have no id form; MH-244). A paragraph with several norms (a duty and an
   exception, two deadlines) gets several lines.
 - `article`: `čl. N`, `čl. N st. P` (paragraph "(P)"), `čl. N st. P tač. T` (list item "T)") or
   `čl. N tač. T` (list item of an article without numbered paragraphs). Use `čl. N` alone for an
