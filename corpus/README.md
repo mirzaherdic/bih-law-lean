@@ -31,6 +31,10 @@ division titles, outermost first, joined by " / ": `PRVI DIO - OPĆE ODREDBE / I
 title) appear only when the act has them; `paragraphs` keep the act's text, one entry per numbered
 paragraph, list items joined by newlines.
 
+The Izborni zakon BiH numbers its articles per chapter and is cited so ("član 1.5 stav (2)"): its ids are `čl. 1.5`, `čl. 1.2b`,
+`čl. 9.12a` (suffix letters in Latin lower case), norms ids `#cl-1.5-2`, `#cl-1.1a-t9`; `part` joins the chapter and sub-chapter
+titles (`POGLAVLJE 9 - … / Potpoglavlje A - …`), and `scripts/corpus/election_law.py` builds it (MH-243).
+
 Constitutions add a few entries and id forms (MH-55): the preamble is the entry `"article": "preambula"`;
 annexes and amendments printed after the articles are `"Aneks I"` (or `"Aneks"`) and `"Amandman I"`; the BiH
 Constitution numbers articles in Roman numerals (`čl. IV`, paragraphs `"1. Kontinuitet\n…"` as it cites

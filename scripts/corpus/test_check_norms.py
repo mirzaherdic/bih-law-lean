@@ -106,6 +106,20 @@ class CheckNorms(unittest.TestCase):
         lines[1]["quote"] = "Svi su državljani."
         self.assertIn("not verbatim in čl. I st. 7 tač. b", "\n".join(self.run_check(lines)))
 
+    def test_chapter_numbered_ids(self):
+        """Articles numbered per chapter, as in the Izborni zakon BiH: "čl. 1.5", "čl. 1.1a tač. 9" (MH-243)."""
+        articles = [{"article": "čl. 1.1a", "paragraphs": ["Izrazi znače:\n9) \"Prebivalište\" je općina."]},
+                    {"article": "čl. 1.5", "paragraphs": ["(1) Državljani glasaju.", "(6) Dvojni državljani glasaju."]}]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = [norm("čl. 1.1a tač. 9", "cl-1.1a-t9", "\"Prebivalište\" je općina."),
+                 norm("čl. 1.5 st. 6", "cl-1.5-6", "Dvojni državljani glasaju.")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        lines[1]["id"] = lines[1]["id"].replace("cl-1.5-6", "cl-1-5-6")
+        self.assertIn("must be", "\n".join(self.run_check(lines)))
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

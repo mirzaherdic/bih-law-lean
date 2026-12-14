@@ -2,6 +2,7 @@
 
 | Jurisdiction | Act | Gazette (version read) | Fetched | Articles | Norms |
 |---|---|---|---|---|---|
+| state | [Izborni zakon Bosne i Hercegovine](state/izborni-zakon-bosne-i-hercegovine/) | Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24 (Parliamentary Assembly's 'tehnički prečišćeni tekst', May 2024, split by `scripts/corpus/election_law.py`; articles numbered per chapter, ids `čl. 1.5`, `čl. 9.12a`). **Its wording differs from the Bosnian gazette edition in many places (about 80 lines against 24/24 alone)**; only čl. 1.1a tač. 15, 19, 20, čl. 1.4, 1.5, 3.2, 3.9, 3.15, 3.16 were checked against the gazette texts and put in their gazette wording (25 edits, `scripts/corpus/amendments/state-izborni-zakon-bosne-i-hercegovine.json`); check any other provision before quoting it (MH-246). No amending act after 24/24 in the act lists 2024–2026 (checked 2026-12-14) | 2026-12-14 | 305 | 47 (voters, residence, voting abroad, dual citizens only; `norms_partial`) |
 | state | [Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini](state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini/) | Službeni glasnik BiH 18/03 (original; copy published by the state agency APOSO, not checked against the gazette page; no amending law in the act lists 2003–2026, checked 2026-12-13) | 2026-12-13 | 61 | — |
 | state | [Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini](state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini/) | Službeni glasnik BiH 63/08 (original; APOSO copy, not checked against the gazette page; no amending law in the act lists 2003–2026) | 2026-12-13 | 25 | — |
 | state | [Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini](state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini/) | Službeni glasnik BiH 59/07, 59/09: **not an official consolidated text**; the 2007 text (copy published by the state agency HEA) with 59/09 applied by `scripts/corpus/education.py` (2 edits); not checked against the gazette pages; no later amending law in the act lists 2009–2026 | 2026-12-13 | 66 | — |
@@ -39,5 +40,7 @@ upravnom mjestu (Službene novine FBiH 23/24), čl. 295 st. 1 reporting instruct
 a subscription, Government site unreachable); Brčko čl. 210a st. 5 Poslovnik o radu Apelacione komisije and čl. 278 reporting decision and forms
 (Government site unreachable, Assembly register holds laws only). Office-operations acts at state level (Odluka o uredskom poslovanju 74/14,
 Uputstvo 30/15, 7/16, 52/16) rest on the Zakon o upravi, not on the administrative procedure law, and are left to a public administration sweep.
+
+Elections (MH-243): the Izborni zakon BiH governs the elections of the state and entity bodies and sets the principles for all levels (čl. 1.1); the entity and Brčko election laws are not ingested.
 
 Amendment checks (phase 6 of `docs/roadmap.md`): `MAINTENANCE.md`, last round 3 (MH-141, 2026-12-13).
