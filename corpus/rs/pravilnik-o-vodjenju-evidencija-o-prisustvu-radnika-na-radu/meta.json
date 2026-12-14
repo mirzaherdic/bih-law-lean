@@ -1,0 +1,22 @@
+{
+  "title": "Правилник о вођењу евиденција о присуству радника на раду",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 40/16",
+  "source_urls": [
+    "https://web.archive.org/web/20240424185306id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Evidencije-o-prisustvu.pdf"
+  ],
+  "fetched_at": "2026-12-14T11:56:35Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Bylaw of the RS Minister of Labour and Veterans' and Disabled Persons' Protection under Zakon o radu (RS) čl. 67 st. 8 (records of workers' attendance), 12 May 2016; in force on the eighth day after publication (čl. 10).",
+    "Text: the gazette page as posted by the RS Ministry of Labour and Veterans' and Disabled Persons' Protection on its page of labour regulations (https://web.archive.org/web/20240425101015/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Pages/Resor-za-rad.aspx); vladars.net/vladars.rs does not answer from the runner, so the PDF was read from the Wayback Machine snapshot named in source_urls. The PDF has a text layer (Cyrillic, extracted by pdf_text.py); the gazette number and date are those of the page's running header.",
+    "The PDF holds Službeni glasnik Republike Srpske 40/16 pp. 6–7: the end of the Правилник о регистрацији колективних уговора (its čl. 9 and forms КУ-1, КУ-2, РКУ) and this act. The two-column layout draws those forms between čl. 3 st. 1 tač. 4 podtač. 6 and podtač. 7 of this act; they are dropped (from 'ПРИЛОГ 1.' up to '7. вријеме теренског рада,'), with the page header between them.",
+    "The attendance form (Прилог 1, 'саставни дио овог правилника', čl. 3 st. 2) is not on the posted pages and is not ingested.",
+    "Amendments: the Ministry's list (snapshot of 25 April 2024) shows no amending act; Službeni glasnik Republike Srpske has no free act lists (corpus/SOURCES.md), so a later amendment cannot be excluded.",
+    "Zakon o radu (RS) čl. 271b, 271v and 271e (119/21, 112/23, 39/24) oblige the makers of bylaws adopted under the law to bring them into line with its čl. 49, 120, 121 and 123; the Ministry's list shows no such amendment of this act.",
+    "Lines joined (a paragraph broken in the source): 'ику или у електронском облику,' + 'уз могућност аутоматизације ко'; 'а раднике са којима има закљу-' + 'чене уговоре о раду за обављањ'.",
+    "Corrected: 'закљу- чене' → 'закључене' (a word hyphenated at the foot of a column, which pdf_text.py does not join)."
+  ]
+}

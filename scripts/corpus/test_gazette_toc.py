@@ -57,6 +57,12 @@ class Parsing(unittest.TestCase):
     def test_fold_ignores_case_and_diacritics(self):
         self.assertEqual(gazette_toc.fold("Ustav Federacije, službeni dio, Đ"), "USTAV FEDERACIJE, SLUZBENI DIO, DJ")
 
+    def test_pattern_keeps_escapes(self):
+        title = gazette_toc.fold("UREDBU O POSTUPKU PRIJEMA U RADNI ODNOS")
+        self.assertTrue(gazette_toc.pattern(r"PRIJEM\w* U RADNI").search(title))
+        self.assertTrue(gazette_toc.pattern("prijema u radni").search(title))
+        self.assertTrue(gazette_toc.pattern("NAJNIŽ").search(gazette_toc.fold("UREDBU O NAJNIŽOJ PLAĆI")))
+
 
 if __name__ == "__main__":
     unittest.main()

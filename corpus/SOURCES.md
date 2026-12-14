@@ -112,6 +112,38 @@ administrative procedure law and are left out (a public administration sweep can
 Pravilnik o kancelarijskom poslovanju u FBiH (Federal Ministry of Justice, Službene novine FBiH 73/19, listed again in 96/19, amended 91/23);
 its legal basis could not be read (subscription). No state, FBiH, RS or Brčko bylaw on electronic delivery under these laws was found.
 
+## Labour bylaws (MH-68)
+
+The bylaws the four labour laws in `corpus/` call for, found by reading every "propisuje ministar", "pravilnikom će propisati",
+"donijeti propis" and "podzakonski akt" clause (employer `pravilnik o radu` left out). Searched on 2026-12-14 in the act lists of
+Službeni glasnik BiH 2004–2026 and Službene novine FBiH 2016–2026 (`gazette_toc.py`), on fmrsp.gov.ba (Federal Ministry of Labour,
+"Zakon o radu / Podzakonski akti"), on the RS Ministry of Labour's archived page of labour regulations (vladars.rs, Wayback
+Machine snapshot of 25 April 2024), on fbihvlada.gov.ba and skupstinabd.ba. Recipe for what is ingested: `scripts/corpus/labour_bylaws.py`.
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| state Zakon o radu u institucijama BiH čl. 9 st. 2 | Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama BiH (Council of Ministers) | Službeni glasnik BiH 19/12 | **Ingested** from the free act page of sluzbenilist.ba |
+| state Zakon o radu u institucijama BiH čl. 54 st. 1 | Odluka o uslovima i načinu prijema pripravnika VII stepena stručne spreme u radni odnos u institucije BiH (Council of Ministers) | Službeni glasnik BiH 52/05, 102/09, 9/15 (9/15 is free HTML) | **Not freely available as a full text**: 52/05 predates the free act pages (~2009); 9/15 is only the amending decision. Filed as a follow-up |
+| state Zakon o radu u institucijama BiH čl. 104 st. 2 | Odluka of the Council of Ministers on parental leave, only if entity and Brčko laws differ | None found in the act lists 2009–2026 (searched 'PORODILJSK') | Not adopted as far as the act lists show, or not needed |
+| FBiH Zakon o radu čl. 20a st. 3 | Uredba o postupku prijema u radni odnos u javnom sektoru u FBiH (Government of FBiH) | Službene novine FBiH 13/19, 9/21, 53/21 | **Ingested** from the Federal Administration for Inspection Affairs' consolidation (fuzip.gov.ba PDF, text layer). Gazette pages need a subscription; the Ministry of Labour's copies (fmrsp.gov.ba) are scanned PDFs with no text layer (OCR out of scope) |
+| FBiH Zakon o radu čl. 42 st. 5 | Pravilnik on which activities count as industry for night work of minors (Federal Minister of Labour) | Not on the Ministry's list of labour bylaws (2026-12-14) | **Not found** |
+| FBiH Zakon o radu čl. 43 st. 5 | Pravilnik o sadržaju i načinu vođenja evidencije o radnicima i drugim licima angažovanim na radu (Federal Minister of Labour) | Službene novine FBiH 92/16; posted on fmrsp.gov.ba (file f032b7de-…) | **Not ingestible here**: the Ministry PDF is scanned (no text layer); gazette pages need a subscription. Filed as a follow-up |
+| FBiH Zakon o radu čl. 78 st. 3 | Uredba o metodologiji izračuna i usklađivanja najniže plaće (Government of FBiH) | Službene novine FBiH 106/21; yearly amount decisions are on fbihvlada.gov.ba (e.g. 2026: 1 027 KM) | **Not freely available as the uredba's text** (subscription; not on the Ministry's labour-bylaw list). The yearly amount decisions are left out (recurring administrative acts). Filed as a follow-up |
+| FBiH Zakon o radu čl. 145 st. 2 | Pravilnik o postupku dostavljanja i vođenju evidencije kolektivnih ugovora (Federal Minister of Labour) | Službene novine FBiH 76/16; posted on fmrsp.gov.ba (file 1496f596-…) | **Not ingestible here**: scanned PDF, no text layer; gazette pages need a subscription. Filed as a follow-up |
+| RS Zakon o radu čl. 35 st. 8 | Правилник о обрасцима уговора о раду (Minister of Labour) | Službeni glasnik Republike Srpske 9/22 (repealed 77/18); Ministry PDF on vladars.net | **Not ingested**: four short articles plus three contract-form annexes, which are not ingested. Filed as a follow-up |
+| RS Zakon o radu čl. 47 st. 2 | Правилник о регистрацији уговора о раду ван просторија послодавца и уговора о раду кућног помоћног особља | Službeni glasnik Republike Srpske 18/16 | **Ingested** from the Ministry's gazette page (Wayback Machine) |
+| RS Zakon o radu čl. 67 st. 8 | Правилник о вођењу евиденција о присуству радника на раду | Službeni glasnik Republike Srpske 40/16 | **Ingested** (Wayback); attendance form not on the posted pages |
+| RS Zakon o radu čl. 103 st. 2 | Правилник о пословима на које не може бити распоређен млађи радник | Službeni glasnik Republike Srpske 86/16 | **Ingested** (Wayback); annex of hazards not on the posted page |
+| RS Zakon o radu čl. 119 st. 6 | Pravilnik on the medical certificate of temporary inability to work (Minister of Health) | Health ministry, not the labour ministry's list | Left to a health-insurance sweep |
+| RS Zakon o radu čl. 126 st. 5 | Правилник о садржају писменог обрачуна плате | Službeni glasnik Republike Srpske 18/22, amended 65/22 | **Ingested** (Wayback); 65/22 applied (1 edit); form not ingested |
+| RS Zakon o radu čl. 212 st. 2 | Правилник о упису синдикалних организација и удружења послодаваца у Регистар | Službeni glasnik Republike Srpske 31/16 | **Ingested** (Wayback); forms not ingested |
+| RS Zakon o radu čl. 255 st. 2 | Правилник о регистрацији колективних уговора | Službeni glasnik Republike Srpske 40/16 | **Ingested** (Wayback); forms not ingested |
+| RS Zakon o radu čl. 260 st. 1 | Правилник о радној књижици | Službeni glasnik Republike Srpske 31/16 | **Ingested** (Wayback); forms not ingested |
+| Brčko Zakon o radu čl. 81 st. 4 (and čl. 83 st. 6) | Podzakonski akt on half-time work with a child who needs extra care (Government of Brčko District, on a proposal of the Department of Health) | Not found | **Not available**: the Assembly register holds laws and Assembly decisions (the odluke listing is a JavaScript app); bdcentral.net (which publishes Službeni glasnik Brčko distrikta) times out from the runner |
+| Brčko Zakon o radu čl. 165 st. 3 | Propis o radnoj knjižici (head of the Department for the public register) | Not found | **Not available**, as above |
+
+The RS Ministry's list also posts occupational-safety rulebooks and shortened-hours orders; those rest on the Zakon o zaštiti na radu, not on the Zakon o radu, and are left to a workplace-safety sweep. Cantonal hiring decrees under FBiH čl. 20a st. 4 belong to the cantonal sweeps.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
