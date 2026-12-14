@@ -1,6 +1,7 @@
 import BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine
 import BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine
 import BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine
+import BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod
 import BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju
 import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine

@@ -1,0 +1,19 @@
+{
+  "title": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+  "source_urls": [
+    "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+    "https://fzzz.ba/ckFinderFiles/files/Regulativa/zakon-o-posredovanju-u-zapoljavanju-i-socijalnoj-sigurnosti-nezaposlenih-osoba.pdf"
+  ],
+  "fetched_at": "2026-12-14T20:47:14Z",
+  "consolidated": false,
+  "articles": 71,
+  "notes": [
+    "Not an official consolidated text: the consolidation of 41/01, 22/05 and 9/08 posted by the Federal Administration for Inspection Affairs (Federalna uprava za inspekcijske poslove, fuzip.gov.ba; PDF with a text layer headed 'Sl. novine FBiH br. 9/2008'). The amending laws 22/05 and 9/08 were not read (Službene novine FBiH needs a subscription; not found on fbihvlada.gov.ba, parlamentfbih.gov.ba or fzzz.ba, 2026-12-14). The base text 41/01 (gazette page posted by the Federal Employment Institute, fzzz.ba) was compared article by article: the articles whose wording differs (čl. 3, 5, 8, 13 '(brisano)', 29, 30, 31, 33, 34, 35, 38, 44, 47, 52) and the inserted ones (čl. 3a, 3b, 4a-4d, 30a) are taken from the consolidation as it prints them, unchecked; čl. 23 differs only in 'ekonomsko-strukturalnih' (41/01: 'ekonomskostrukturalnih'), čl. 20, 51, 62, 64 only in the quotation marks and čl. 53, 60 only in a line-end hyphen of the 41/01 page (scripts/corpus/fbih_employment.py --compare). Articles not listed read as in 41/01. (MH-280)",
+    "The Government of FBiH cites the law as 'br. 55/00, 41/01, 22/05 i 9/08' (Prijedlog zakona o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, 71st session, 16. 7. 2026, which would replace it); the 41/01 text is a complete law ending in its own entry into force, and 55/00 was not read (the free act lists of Službene novine FBiH start in 2001). The act lists 2001-2026 (to 95/26, gazette_toc.py; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004-005 unchecked) show under this title only 41/01, 22/05 ('Zakon o izmjenama i dopunama') and 9/08 ('Zakon o izmjeni', one change).",
+    "Left out: the amending law 22/05's own articles printed after čl. 64 under 'Samostalni članovi Zakona o izmjenama i dopunama Zakona o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba (\"Sl. novine FBiH\", br. 22/2005)': čl. 17 (the Federal Institute forms the advisory commission of čl. 4a within 60 days), čl. 18 (unpaid contributions may be settled by contract), čl. 19 (pending claims decided under the amended law) and čl. 20 (entry into force on the eighth day after publication).",
+    "čl. 61 st. 2: the line break inside 'iz čl. 59. i 60. ovog zakona' was joined (the splitter would read '59.' as a paragraph number). Kept as published: '1.Nezaposlenom' (čl. 3 st. 1, no space after the number)."
+  ]
+}
