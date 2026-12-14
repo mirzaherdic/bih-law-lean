@@ -68,6 +68,24 @@ class CheckNorms(unittest.TestCase):
         problems = "\n".join(self.run_check(lines[:1]))
         self.assertIn("no norm for čl. 2a", problems)
 
+    def test_unnumbered_paragraphs_by_position(self):
+        """RS acts number neither paragraphs nor some points: st. P is the P-th paragraph, tač. T may be "(T)"."""
+        articles = [{"article": "čl. 5", "paragraphs": ["Organ rešava na osnovu zakona.",
+                                                        "Postupak će se ponoviti:\n(1) ako se sazna za nove činjenice;\n(2) ako je isprava lažna."]}]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = [norm("čl. 5 st. 1", "cl-5-1", "Organ rešava na osnovu zakona."),
+                 norm("čl. 5 st. 2", "cl-5-2", "Postupak će se ponoviti"),
+                 norm("čl. 5 st. 2 tač. 2", "cl-5-2-t2", "ako je isprava lažna")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        lines[0]["quote"] = "Postupak će se ponoviti"
+        lines[2]["article"] = "čl. 5 st. 3"
+        problems = "\n".join(self.run_check(lines))
+        self.assertIn("not verbatim in čl. 5 st. 1", problems)
+        self.assertIn("čl. 5 has no paragraph (3)", problems)
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

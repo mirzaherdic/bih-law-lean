@@ -68,7 +68,9 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
 - `article`: `čl. N`, `čl. N st. P` (paragraph "(P)"), `čl. N st. P tač. T` (list item "T)") or
   `čl. N tač. T` (list item of an article without numbered paragraphs). Use `čl. N` alone for an
   article without numbered paragraphs, or for an unnumbered paragraph; items numbered "1." rather
-  than "1)" stay on the paragraph as further norms (`.2`, `.3`, …).
+  than "1)" stay on the paragraph as further norms (`.2`, `.3`, …). Where an act numbers no
+  paragraph of an article but cites them by position ("stav 2. ovog člana", the RS laws), `st. P`
+  is the P-th paragraph of `paragraphs`, and points printed "(T)" are `tač. T` (MH-60).
 - `id`: `<jurisdiction>/<act-slug>#cl-N[-P][-tT]`, built from `article` (`čl. 290 st. 1 tač. 3`
   is `#cl-290-1-t3`); further norms on the same provision add `.2`, `.3`, …
 - `modality`: `obligation` (must / shall, including "rješenje se donosi" phrased passively),
