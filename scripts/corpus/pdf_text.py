@@ -41,6 +41,9 @@ if pypdf.__version__ != PYPDF_VERSION:
 IDENTITY = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
 MARGIN = 0.12            # top and bottom share of the page searched for running headers and footers
 SOFT_HYPHEN = "\u00ad"
+# Gap between glyphs, as a share of the font size, read as a word space. Tightly justified gazette columns
+# need less: Službene novine Kantona Sarajevo 24/17 sets word gaps from 0.15 em (ks_spatial.py uses 0.08).
+SPACE_GAP = 0.2
 MARK_OPEN, MARK_CLOSE = "\ue000", "\ue001"   # private-use characters put around superscripts
 PAGE_NUMBER = re.compile(r"^[-–—\s]*((Strana|Stranica|Str\.|Страна|Стр\.)\s*)?\d{1,4}[-–—\s]*$", re.IGNORECASE)
 # Lines that start a new unit and are never joined to the line before.
@@ -240,8 +243,11 @@ def clean(text: str) -> str:
     return "".join(c for c in text if unicodedata.category(c) != "Cc" and c not in "\ufeff\u200b")
 
 
-def to_lines(pieces: list[Piece]) -> list[Line]:
+def to_lines(pieces: list[Piece], space_gap: float = SPACE_GAP) -> list[Line]:
     """Pieces in stream order into lines: same baseline and not moving left, else a new line.
+
+    A gap wider than space_gap times the font size between two glyphs is a word space (for PDFs that
+    position words instead of drawing space glyphs).
 
     Superscripts (smaller and raised) stay on their line, wrapped in MARK_OPEN and MARK_CLOSE so
     that footnote marks can go with their footnotes (drop_footnotes)."""
@@ -259,7 +265,7 @@ def to_lines(pieces: list[Piece]) -> list[Line]:
             if lowered:
                 cur.text = MARK_OPEN + cur.text.strip() + MARK_CLOSE
                 cur.y, cur.size, cur.font_start, cur.font_end = p.y, p.size, p.font, p.font
-            if p.x0 - cur.x1 > 0.2 * size and not cur.text.endswith(" ") and not p.text.startswith(" "):
+            if p.x0 - cur.x1 > space_gap * size and not cur.text.endswith(" ") and not p.text.startswith(" "):
                 cur.text += " "
             cur.text += MARK_OPEN + p.text + MARK_CLOSE if superscript else p.text
             cur.x1 = max(cur.x1, p.x1)
@@ -389,11 +395,11 @@ def is_heading(text: str) -> bool:
     return len(letters) >= 3 and all(c.isupper() for c in letters)
 
 
-def joins(a: Line, b: Line, same_page: bool, protect=None) -> bool:
-    """Whether line b continues the paragraph of line a."""
+def joins(a: Line, b: Line, same_page: bool, protect=None, item=ITEM) -> bool:
+    """Whether line b continues the paragraph of line a (item: the pattern of a line that starts a list item)."""
     if protect is not None and (protect.match(a.text) or protect.match(b.text)):
         return False
-    if ITEM.match(b.text) and not REFERENCE_END.search(a.text.replace(SOFT_HYPHEN, "")):
+    if item.match(b.text) and not REFERENCE_END.search(a.text.replace(SOFT_HYPHEN, "")):
         return False
     if is_heading(a.text) or is_heading(b.text):
         return False
@@ -413,12 +419,12 @@ def join(a: str, b: str) -> str:
     return a + " " + b
 
 
-def paragraphs(pages: list[list[Line]], protect=None) -> list[str]:
+def paragraphs(pages: list[list[Line]], protect=None, item=ITEM) -> list[str]:
     out: list[str] = []
     previous = None
     for lines in pages:
         for i, line in enumerate(lines):
-            if previous is not None and joins(previous, line, i > 0, protect):
+            if previous is not None and joins(previous, line, i > 0, protect, item):
                 out[-1] = join(out[-1], line.text)
             else:
                 out.append(line.text)
@@ -426,7 +432,7 @@ def paragraphs(pages: list[list[Line]], protect=None) -> list[str]:
     return [text.replace(SOFT_HYPHEN, "") for text in out]
 
 
-def page_lines(raw: bytes) -> list[tuple[float, float, list[Line]]]:
+def page_lines(raw: bytes, space_gap: float = SPACE_GAP) -> list[tuple[float, float, list[Line]]]:
     reader = pypdf.PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:
         reader.decrypt("")
@@ -434,7 +440,7 @@ def page_lines(raw: bytes) -> list[tuple[float, float, list[Line]]]:
     pages = []
     for page in reader.pages:
         box = page.mediabox
-        pages.append((float(box.bottom), float(box.top), to_lines(interpreter.page(page))))
+        pages.append((float(box.bottom), float(box.top), to_lines(interpreter.page(page), space_gap)))
     if not any(lines for _, _, lines in pages):
         raise SystemExit("the PDF has no text layer (scanned?); OCR is out of scope")
     return pages
