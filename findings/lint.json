@@ -281,5 +281,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine.lint_00017",
   "found_in": "MH-270"
+ },
+ {
+  "id": "LINT-00018",
+  "category": "ref_to_deleted",
+  "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+  "article": "čl. IV.B.7",
+  "quote": "članovima IV. B. 5, IV. B.\n8 i IV. C. 6",
+  "target": "čl. IV.B.8",
+  "target_act": "fbih/ustav-federacije-bosne-i-hercegovine",
+  "target_article": "čl. IV.B.8",
+  "target_paragraph": null,
+  "evidence": "fbih/ustav-federacije-bosne-i-hercegovine čl. IV.B.8 is printed with its heading and no text; the source's footnote on it reads '41) Član IV.B.3.8. se briše Amandmanom XCI.' (repealed by Amendment XCI; meta.json 'repealed', read in https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf). The reference names no act; an id of chapter, section letter and article is this Constitution's own numbering (no other act in the corpus numbers so), so it is read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine.lint_00018",
+  "found_in": "MH-271"
+ },
+ {
+  "id": "LINT-00019",
+  "category": "ref_to_deleted",
+  "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+  "article": "čl. IV.B.7",
+  "quote": "članu IV. B. 6. (1)",
+  "target": "čl. IV.B.6",
+  "target_act": "fbih/ustav-federacije-bosne-i-hercegovine",
+  "target_article": "čl. IV.B.6",
+  "target_paragraph": null,
+  "evidence": "fbih/ustav-federacije-bosne-i-hercegovine čl. IV.B.6 is printed with its heading and no text; the source's footnote on it reads '37) Odredbe ovog člana prestale su da važe na osnovu Amandmana XLVI.' (repealed by Amendment XLVI; meta.json 'repealed', read in https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf). The reference names no act; an id of chapter, section letter and article is this Constitution's own numbering (no other act in the corpus numbers so), so it is read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine.lint_00019",
+  "found_in": "MH-271"
  }
 ]

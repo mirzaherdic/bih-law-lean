@@ -105,14 +105,18 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("u članu 230, tačkama 1, 6, 7, 8 i “10” ovog zakona")[0][:2],
                          ("act", [{"art": ["230"], "pt": ["1", "6", "7", "8", "10"]}]))
 
-def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None):
-    """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection."""
+def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None, repealed=None):
+    """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection,
+    `repealed` is meta.json 'repealed' (MH-271)."""
     import run
     act = object.__new__(run.Act)
     act.rel, act.dir, act.touched = rel, None, None
-    act.meta = {"title": title, "jurisdiction": "test", "gazette": "", "rank": rank}
+    act.meta = {"title": title, "jurisdiction": "test", "gazette": "", "rank": rank, "source_urls": ["https://x"]}
+    if repealed:
+        act.meta["repealed"] = repealed
     act.entries = [{"article": a, "paragraphs": ps} for a, ps in articles.items()]
     act.articles = {e["article"]: run.article_facts(e) for e in act.entries}
+    run.apply_repealed(act)
     act.sections = dict(sections or {})
     return act
 
@@ -223,6 +227,41 @@ FBIH_SECTIONS = {"čl. IV.A.17a": "5. Definicija vitalnog interesa", "čl. V.7":
 def fbih(text):
     return lint({**FBIH, "čl. IX.3": [text]}, title="Ustav Federacije Bosne i Hercegovine", rank="constitution",
                 sections=FBIH_SECTIONS)
+
+
+class RepealedTest(unittest.TestCase):
+    """Articles printed without text whose repeal only a footnote states, recorded in meta.json 'repealed' (MH-271)."""
+
+    ARTS = {"čl. IV.B.5": ["(1) a"], "čl. IV.B.6": [], "čl. IV.B.8": [],
+            "čl. IV.B.7": ["u skladu sa članovima IV. B. 5, IV. B.\n8 i IV. C. 6;\npostupka utvrđenog u članu IV. B. 6. (1)."],
+            "čl. IV.C.6": ["(1) a"]}
+    REP = {"čl. IV.B.6": {"by": "Amendment XLVI", "footnote": "37) Odredbe ovog člana prestale su da važe na osnovu Amandmana XLVI."},
+           "čl. IV.B.8": {"by": "Amendment XCI", "footnote": "41) Član IV.B.3.8. se briše Amandmanom XCI."}}
+
+    def run_lint(self, repealed):
+        import run
+        act = fake_act(self.ARTS, title="Ustav Federacije Bosne i Hercegovine", rank="constitution", repealed=repealed)
+        linter = run.Linter([act])
+        return [h for h in linter.lint_act(act) if h["category"] in ("ref_to_deleted", "broken_internal_ref")], linter
+
+    def test_reference_to_a_repealed_article_is_reported(self):
+        hits, linter = self.run_lint(self.REP)
+        self.assertEqual([(h["category"], h["target"], h["target_paragraph"]) for h in hits],
+                         [("ref_to_deleted", "čl. IV.B.8", None), ("ref_to_deleted", "čl. IV.B.6", None)])
+        self.assertIn("'37) Odredbe ovog člana prestale su da važe na osnovu Amandmana XLVI.' (repealed by Amendment XLVI",
+                      hits[1]["evidence"])
+        self.assertEqual(linter.stats["unresolved: paragraph of an article without text"], 0)
+
+    def test_without_the_record_a_paragraph_stays_unresolved(self):
+        hits, linter = self.run_lint(None)
+        self.assertEqual(hits, [])
+        self.assertEqual(linter.stats["unresolved: paragraph of an article without text"], 1)
+
+    def test_record_of_an_article_with_text_is_an_error(self):
+        with self.assertRaises(ValueError):
+            fake_act({"čl. 1": ["(1) a"]}, repealed={"čl. 1": {"by": "x", "footnote": "1) x"}})
+        with self.assertRaises(ValueError):
+            fake_act({"čl. 1": ["(1) a"]}, repealed={"čl. 2": {"by": "x", "footnote": "1) x"}})
 
 
 class UnanchoredTest(unittest.TestCase):

@@ -149,7 +149,8 @@ ACTS = [
             "under Amendment XXXV), čl. IV.B.6 (fn. 37: ceased under Amendment XLVI), čl. IV.B.8 (fn. 41: deleted "
             "by Amendment XCI), čl. IV.B.10 (fn. 42: deleted by Amendment LXV), čl. V.12 (fn. 72: subchapter V.5 "
             "with čl. 12 deleted by Amendment LXXXV), čl. IX.10 (fn. 91: repealed by Amendment CII). Their headings "
-            "are kept so the numbering stays complete.",
+            "are kept so the numbering stays complete; 'repealed' records each footnote verbatim (MH-271), so "
+            "scripts/lint reads them as deleted.",
             "Footnotes on the provisions naming the judicial councils, read in the source PDF for MH-245 (the "
             "extraction drops them): čl. IV.C.4 fn. 45 'Amandmanom LVIII ovaj članak je dopunjen stavovima 3) i "
             "4). Amandmanom CIII stav (4) je promijenjen.'; čl. IV.C.6 fn. 46 'Prvobitne odredbe ovog člana "
@@ -162,6 +163,16 @@ ACTS = [
             "…'); 'Fedracija' (čl. I.2); an empty paragraph '(1)' and no '(3)' in čl. VI.A; numbered items '1)' in "
             "čl. VI.C and IX.11f stay inside one paragraph. The annex ('Aneks', instruments with constitutional "
             "force) is one entry, one paragraph per instrument.",
+        ],
+        # Read in the source PDF (MH-271): the footnote on each heading, copied verbatim.
+        "repealed": [
+            ("čl. IV.A.9", "Amendment XXXV", "21) Odredba ovog člana prestala je da važi na osnovu amandmana XXXV."),
+            ("čl. IV.B.6", "Amendment XLVI", "37) Odredbe ovog člana prestale su da važe na osnovu Amandmana XLVI."),
+            ("čl. IV.B.8", "Amendment XCI", "41) Član IV.B.3.8. se briše Amandmanom XCI."),
+            ("čl. IV.B.10", "Amendment LXV", "42) Ovaj član je brisan Amandmanom LXV."),
+            ("čl. V.12", "Amendment LXXXV", "72) Podpoglavlje V.5. (kantoni sa posebnim režimom), uključujući i član 12. "
+                                            "koji je bio propisan Amandmanom I brisani su Amandmanom LXXXV."),
+            ("čl. IX.10", "Amendment CII", "91) Član 10. je stavljen van snage Amandmanom CII."),
         ],
     },
     {
@@ -208,6 +219,8 @@ def command(act: dict, offline: bool) -> list[str]:
     cmd += act["options"]
     for note in act["notes"]:
         cmd += ["--note", note]
+    for art, by, footnote in act.get("repealed", []):
+        cmd += ["--repealed", art, by, footnote]
     return cmd
 
 

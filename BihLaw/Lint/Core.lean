@@ -12,7 +12,8 @@ What a mechanical error is, and the checkers the generated certificates run.
 * `BrokenRef a r`: `a` are the facts of the act `r` points to, `r`'s target can be looked up there, and it is not
   there (no such article, the article has fewer paragraphs than the one cited, or the paragraph's list has no item
   with that label).
-* `RefToDeleted a r`: `r` points to an article of `a` whose whole text is a deletion note.
+* `RefToDeleted a r`: `r` points to an article of `a` whose whole text is a deletion note, or that is printed without
+  text and recorded as repealed by a footnote of the source (`meta.json` `repealed`, MH-271).
 
 Each generated theorem is `checkBroken_sound (by decide)` or `checkDeleted_sound (by decide)`: the Boolean checker
 runs on the extracted facts in the kernel, and the soundness lemma turns its `true` into the proposition.
@@ -51,7 +52,8 @@ exist there. -/
 def BrokenRef (a : ActFacts) (r : Ref) : Prop :=
   r.target.act = a.path ∧ Listed a r.target ∧ ¬ Resolves a r.target
 
-/-- A reference to a deleted article: the article exists in `a` but its whole text is a deletion note. -/
+/-- A reference to a deleted article: the article exists in `a` but is deleted (its whole text is a deletion note, or
+it has no text and `meta.json` `repealed` records the footnote repealing it, MH-271). -/
 def RefToDeleted (a : ActFacts) (r : Ref) : Prop :=
   r.target.act = a.path ∧ ∃ f ∈ a.articles, f.id = r.target.id ∧ f.deleted = true
 
