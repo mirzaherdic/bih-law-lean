@@ -21,7 +21,9 @@ recipe:
 Assembly's text and the gazette page, including the extraction artefacts the check ignores.
 
 MH-240: Zakon o visokom obrazovanju (67/20, 107/24). MH-241: Zakon o osnovnom vaspitanju i obrazovanju (81/22, 59/26).
-MH-242 (secondary education) can add an entry to ACTS.
+MH-242: Zakon o srednjem obrazovanju i vaspitanju, the original 41/18 only: its first amendment (the decree with force of
+law 35/20) could not be read, and the later amending laws (92/20, 55/23, 59/26) build on it, so none is applied yet; an
+act without "amendments" has no edit list.
 """
 import argparse
 import datetime as dt
@@ -87,6 +89,46 @@ NOTES_OSNOVNO = [
     "as 'part' (GLAVA XI's title is printed over two lines, joined by a space). Articles whose paragraphs the source "
     "does not number (čl. 1, 3, 4, 5, 7, 13, 16, 37, 69, 83, 94, 102, 106–108, 110, 112, 117, 120, 143–145, 148, 151, "
     "159–161, 164, 168, 169, 172, 178, 184, 196, 198a, 199–201, 201a, 202–205, 205a, 206, 207) have one paragraph each.",
+]
+
+NOTES_SREDNJE = [
+    "Not the law in force: this is the original act (Službeni glasnik Republike Srpske 41/18; adopted 22 February 2018, "
+    "Broj: 02/1-021-137/18, in force on the eighth day after publication, čl. 179) with no amendment applied (MH-242). "
+    "Four amending acts exist and are NOT applied: the Uredba sa zakonskom snagom o izmjeni i dopunama Zakona o srednjem "
+    "obrazovanju i vaspitanju (35/20), the Zakon o izmjenama i dopunama Zakona o srednjem obrazovanju i vaspitanju "
+    "92/20 (27 articles), the one of 55/23 (50 articles) and the one of 59/26 (7 articles). Do not extract norms from "
+    "this text or quote it as current law before they are applied.",
+    "Why none is applied: 35/20 is a decree with force of law adopted by the President of the Republic on 10 April 2020 "
+    "during the state of emergency (broj: 01-020-1186/20; the President's site lists it among the five decrees of that "
+    "day), confirmed by the National Assembly on 23 May 2020 (Odluka o potvrđivanju …, Službeni glasnik 53/20, on the "
+    "Assembly's list of decisions). Its text was not found on any official site: not on the Assembly's site (its lists "
+    "and the agenda of the 13th special session give titles only), not on the Ministry of Education and Culture's "
+    "secondary education page (Wayback Machine snapshots 2020–2025; the ministry posted the companion decree for "
+    "primary education, not this one), not on the President's or the Pedagogical Institute's site, and the gazette's "
+    "own issue PDFs need a login. The later amending laws cite the act as '41/18 i 35/20' (92/20), '41/18, 35/20 i "
+    "92/20' (55/23) and '41/18, 35/20, 92/20 i 55/23' (59/26), and amend provisions whose numbering presupposes "
+    "35/20 (e.g. 55/23 amends čl. 4 t. 12 and t. 25, where 41/18 has 24 items; adds čl. 57 st. 7, where 41/18 has 5 "
+    "paragraphs; renumbers čl. 66 st. 2 and 3, where 41/18 has one). Applying them without 35/20 would put text in "
+    "the wrong places, so they wait for its text.",
+    "No other amendment: the National Assembly's list of adopted laws (full-text filters 'srednjem obrazovanju', "
+    "'srednjem vaspitanju', 'srednje'; checked 2026-12-14) shows 41/18, 92/20 (22.09.2020), 55/23 (26.06.2023) and 59/26 "
+    "(26.06.2026; file in the 'javna_rasprava' folder, the adopted text, Broj: 02/1-021-798/26) for this act; its other "
+    "entries (74/08, 106/09, 33/14) are the earlier law that čl. 178 repealed. Amendments made by other laws or "
+    "Constitutional Court decisions would not show up there; none is cited by 59/26, and the Constitutional Court of "
+    "Republika Srpska's search form does not answer automated requests, so none was looked up there.",
+    "Sources. The text is the Assembly's adopted Latin text (narodnaskupstinars.net, law page 'Zakon o srednjem "
+    "obrazovanju i vaspitanju', gazette 41/18, dated 25.05.2018), a legacy Word .doc whose paragraph numbers '(1)' and "
+    "item numbers '1)' are typed into its text (none had to be restored). No copy of the 41/18 gazette page was found "
+    "(the gazette needs a login, vladars.net is unreachable). The text was checked word by word against the Cyrillic "
+    "text the Ministry of Education and Culture posted as 'Zakon o srednjem obrazovanju verzija za sl glasnik NS' (by "
+    "its name the National Assembly's version for the gazette; 71 pages; vladars.net, Wayback Machine snapshot of 12 July 2018): after "
+    "transliteration, ignoring whitespace, hyphens, case and punctuation, the texts are the same word for word, every "
+    "paragraph and item number included (the only differences are 7 compounds such as 'obrazovno-vaspitnog' that the "
+    "PDF breaks at a line end). That copy is not the gazette page itself. Punctuation was not compared. 'python3 "
+    "scripts/corpus/rs_education.py --compare' prints every word difference.",
+    "Language as published: ijekavian. Articles have no titles; the chapter titles 'GLAVA …' are recorded as 'part'. "
+    "Articles whose paragraphs the source does not number (čl. 1, 3–6, 11, 14, 30, 36, 53, 66, 74, 92, 101, 134, 140, "
+    "148, 160, 162, 169, 170, 173–179) have one paragraph each.",
 ]
 
 ACTS = [
@@ -217,6 +259,28 @@ ACTS = [
         ],
         "corrections": [],
         "notes": NOTES_OSNOVNO,
+    },
+    {
+        "slug": "zakon-o-srednjem-obrazovanju-i-vaspitanju",
+        "title": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18 (original; 35/20, 92/20, 55/23 and 59/26 not applied)",
+        "base": {"act": "41/18", "url": ASSEMBLY + "Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+                 "file": "Zakon_o_srednjem_obrazovanju_i_vaspitanju_la.zip"},
+        # No copy of the 41/18 gazette page was found. The check is against the Cyrillic text the Ministry of
+        # Education and Culture posted as the version sent to the gazette ("verzija za Sl. glasnik"), read from
+        # the Wayback Machine (vladars.net is unreachable).
+        "gazette_pages": {
+            "41/18": {"url": "https://web.archive.org/web/20180712193529id_/http://www.vladars.net:80/sr-SP-Cyrl/"
+                             "Vlada/Ministarstva/mpk/Documents/Zakon%20o%20srednjem%20obrazovanju%20verzija%20za%20"
+                             "sl%20glasnik%20NS.pdf",
+                      "file": "Zakon_o_srednjem_obrazovanju_verzija_za_sl_glasnik_NS.pdf",
+                      "start": "ЗАКОН\nО СРЕДЊЕМ ОБРАЗОВАЊУ И ВАСПИТАЊУ", "end": "Број: 02/1-021-137/18"},
+        },
+        # 35/20 (Uredba sa zakonskom snagom o izmjeni i dopunama Zakona o srednjem obrazovanju i vaspitanju) could
+        # not be read; 92/20, 55/23 and 59/26 renumber what it inserted. None is applied until its text is found.
+        "amendments": [],
+        "corrections": [],
+        "notes": NOTES_SREDNJE,
     },
 ]
 
@@ -394,7 +458,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page:\n  " + "\n  ".join(left))
 
-    edits = json.loads((HERE / "amendments" / f"rs-{act['slug']}.json").read_text(encoding="utf8"))
+    edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
+    edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
     sources = {}
     for amendment in act["amendments"]:
         adopted = "\n".join(lines_of(fetch(act, amendment, offline), amendment["file"], "", word_numbering=True))
@@ -428,8 +493,11 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         "articles": count_articles(articles),
         "notes": act["notes"] + [
             (f"{restored} paragraph and item numbers taken from the gazette page, " if restored else "")
-            + f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
-            f"applied by scripts/corpus/rs_education.py (amend.py); every inserted text was found {checked}."],
+            + (f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
+               f"applied by scripts/corpus/rs_education.py (amend.py); every inserted text was found {checked}."
+               if act["amendments"] else
+               f"{len(corrections)} corrections to the wording of the copy it was checked against, and no amending law, "
+               "applied by scripts/corpus/rs_education.py.")],
     }
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
