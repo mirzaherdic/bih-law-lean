@@ -64,8 +64,7 @@ def body(ids: list[str]) -> str:
             "3. If both prove it and no condition one of them leaves out removes the conflict: set "
             "`lean.cross_check` (`module`, `theorem`, `issue`) and status `certified`. Otherwise set it back to "
             "`candidate` (doubt written in `explanation`) or `rejected` with the reason.",
-            "4. Remove these ids from `UNCHECKED` in `scripts/check_findings.py` if they are there (the last "
-            "cross-check of that list removes the list), then run the deliver skill's \"Check\" step.", "",
+            "4. Run the deliver skill's \"Check\" step.", "",
             "Done when every finding above is certified with `lean.cross_check`, back to candidate, or rejected, "
             "and the PR is merged."]
     return "\n".join(out) + "\n"

@@ -108,8 +108,15 @@ def protocol13Norm : Norm Case Conduct :=
   { protocol13.toNorm with outranks := fun src => src.jurisdiction ≠ .state }
 
 /-- RS and the state are different legal orders, so neither *lex specialis* nor *lex posterior*
-reconciles the two, and neither norm gives way to the other: the collision `conflict` proves is
-genuine. -/
+reconciles the two, and, as encoded here, neither norm gives way to the other: the collision
+`conflict` proves is genuine.
+
+MH-267 (cross-check): this leaves out RS čl. 49 st. 3 ("U slučaju različitosti u odredbama o pravima
+i slobodama između Ustava Republike Srpske i Ustava Bosne i Hercegovine, primjenjuju se one odredbe
+koje su za pojedinca povoljnije."). Encoded as a `yields` clause of the RS norm, it settles the
+collision in favour of the BiH provision (`BihLaw.Findings.Bih0022CrossCheck.settled`,
+`not_genuine`). Whether such a clause reconciles, or only decides as *lex superior* does, is the open
+question that keeps the finding a candidate (see the finding's explanation). -/
 theorem genuine : GenuineConflict rsNorm protocol13Norm := by
   obtain ⟨s, hc⟩ := (permissionConflict_iff _ _).1 conflict
   exact ⟨s, hc, unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩

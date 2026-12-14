@@ -13,9 +13,13 @@ import BihLaw.Findings.Bih0008CrossCheck
 import BihLaw.Findings.Bih0009
 import BihLaw.Findings.Bih0009CrossCheck
 import BihLaw.Findings.Bih0011
+import BihLaw.Findings.Bih0011CrossCheck
 import BihLaw.Findings.Bih0012
+import BihLaw.Findings.Bih0012CrossCheck
 import BihLaw.Findings.Bih0022
+import BihLaw.Findings.Bih0022CrossCheck
 import BihLaw.Findings.Bih0029
+import BihLaw.Findings.Bih0029CrossCheck
 import BihLaw.Findings.Bih0035
 import BihLaw.Findings.Bih0035CrossCheck
 import BihLaw.Findings.Bih0036

@@ -6,8 +6,7 @@
 - a certified finding names a theorem that exists in its module, and that module is
   imported by BihLaw/Findings.lean; so does any candidate with `lean` set (proven once);
 - a certified finding has `lean.cross_check` (module, theorem, issue): a second module written
-  blind (docs/method.md "Cross-check"), other than `lean.module`; only the ids in UNCHECKED may
-  lack it while their cross-check issue is open;
+  blind (docs/method.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
 - no `sorry`, `admit` or new `axiom` anywhere under BihLaw/;
@@ -29,12 +28,6 @@ RANKS = {"constitution", "law", "bylaw"}
 NORM_FIELDS = ["jurisdiction", "rank", "act", "gazette", "article", "url", "quote"]
 REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "explanation", "found_in", "found_at"]
 
-# MH-260: findings certified on one formalization before the cross-check rule, each with the open
-# "Cross-check: …" issue that checks it. They may stay certified without lean.cross_check only while
-# that issue is open: each cross-check session removes its ids, and the last one removes UNCHECKED.
-UNCHECKED = {
-    "BIH-0011": "MH-267", "BIH-0012": "MH-267", "BIH-0022": "MH-267", "BIH-0029": "MH-267",
-}
 
 
 def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems: list[str]) -> None:
@@ -192,11 +185,7 @@ def main() -> int:
                 problems.append(f"{label}: lean.cross_check.module must be BihLaw.Findings.<Id>CrossCheck")
             if not re.fullmatch(r"MH-\d+", str(cross.get("issue", ""))):
                 problems.append(f"{label}: lean.cross_check.issue must name the cross-check issue (MH-123)")
-            if f.get("id") in UNCHECKED:
-                problems.append(f"{label}: cross-checked, remove it from UNCHECKED in scripts/check_findings.py")
-        elif f.get("id") in UNCHECKED and f.get("status") != "certified":
-            problems.append(f"{label}: no longer certified, remove it from UNCHECKED in scripts/check_findings.py")
-        elif f.get("status") == "certified" and f.get("id") not in UNCHECKED:
+        elif f.get("status") == "certified":
             problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
                             "leave it a candidate with lean set until a second session cross-checks it")
     lint_count = check_lint(problems)
@@ -213,8 +202,7 @@ def main() -> int:
     if not problems:
         certified = [f for f in findings if f.get("status") == "certified"]
         crossed = sum(bool((f.get("lean") or {}).get("cross_check")) for f in certified)
-        print(f"OK: {len(findings)} finding(s), {len(certified)} certified ({crossed} cross-checked, "
-              f"{len(certified) - crossed} awaiting their cross-check issue); "
+        print(f"OK: {len(findings)} finding(s), {len(certified)} certified ({crossed} cross-checked); "
               f"{lint_count} mechanical error(s), each with a Lean theorem.")
     return 1 if problems else 0
 

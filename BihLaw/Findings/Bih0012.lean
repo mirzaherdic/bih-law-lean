@@ -1,4 +1,5 @@
 import BihLaw.Core
+import BihLaw.Defeasible
 
 /-!
 # BIH-0012: Brčko temporary conclusion 'prije donošenja rješenja' vs 'priloži rješenje uz zaključak'
@@ -61,7 +62,10 @@ def conclusionBeforeDecision : Permission Case Conduct :=
 vodi računa o odredbi člana 237 ovog zakona i priloži rješenje uz zaključak."
 
 Conditions encoded: every temporary conclusion under st. 1 (the obligation probable, the danger,
-the competent body); the sentence has no condition of its own. Compliant: if a temporary conclusion
+the competent body, and, since a conclusion under st. 1 is issued only 'prije donošenja rješenja o
+toj obavezi', the decision not yet issued); the sentence has no condition of its own. (MH-267: the
+last condition was added after the cross-check. Without it the duty's conditions were strictly
+broader than the permission's, which made the permission look like the special rule.) Compliant: if a temporary conclusion
 is issued, the decision is attached to it; a decision can be attached only if it has been issued.
 The reference to čl. 237 (admissibility of a proposal to reopen proceedings) is not encoded: it
 fits nothing here (the state and FBiH laws refer to their rule on the least onerous means) and
@@ -69,7 +73,7 @@ adds a duty, so leaving it out can only remove conflicts, not invent them. -/
 def attachDecision : Duty Case Conduct :=
   { source := { source with article := "čl. 272 st. 1 rečenica 2" }
     applies := fun s => s.obligationProbable = true ∧ s.dangerOfFrustration = true ∧
-      s.competentBody = true
+      s.competentBody = true ∧ s.decisionIssued = false
     compliant := fun s c => c.issuesConclusion = true →
       c.attachesDecision = true ∧ s.decisionIssued = true }
 
@@ -78,7 +82,7 @@ sell off property to frustrate enforcement; the body competent to decide on the 
 yet decided and issues a temporary conclusion to secure it. The first sentence allows exactly this;
 the second requires the decision on the obligation to be attached, and no such decision exists. -/
 theorem conflict : PermissionConflict conclusionBeforeDecision attachDecision :=
-  ⟨⟨true, true, true, false⟩, ⟨true, false⟩, ⟨rfl, rfl, rfl, rfl⟩, ⟨rfl, rfl, rfl⟩, rfl,
+  ⟨⟨true, true, true, false⟩, ⟨true, false⟩, ⟨rfl, rfl, rfl, rfl⟩, ⟨rfl, rfl, rfl, rfl⟩, rfl,
     by simp [attachDecision]⟩
 
 /-- Every use of the first sentence breaches the second: wherever the permission applies, every
@@ -91,5 +95,17 @@ theorem conflict_everywhere (s : Case) (hs : conclusionBeforeDecision.applies s)
   have hyes : s.decisionIssued = true := (h hc).2
   rw [hno] at hyes
   exact Bool.false_ne_true hyes
+
+/-! ## As a genuine conflict (MH-267)
+
+The permission and the duty as `Norm`s, unchanged (`.toNorm`), added after the cross-check
+(`BihLaw.Findings.Bih0012CrossCheck`, which encodes the danger as an `OpenTerm`; here it is the field
+`dangerOfFrustration`). Both sentences are in one paragraph, with the same conditions and no clause on
+priority, so no rule settles the collision. -/
+
+theorem genuine : GenuineConflict conclusionBeforeDecision.toNorm attachDecision.toNorm := by
+  obtain ⟨s, hc⟩ := (permissionConflict_iff _ _).1 conflict
+  exact ⟨s, hc, unsettled_within_act rfl rfl (fun _ => Iff.rfl)
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 end BihLaw.Findings.Bih0012
