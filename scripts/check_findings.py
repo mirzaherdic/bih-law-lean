@@ -4,7 +4,10 @@
 - every finding has the fields docs/method.md requires, with allowed values;
 - ids are unique (BIH-0001, BIH-0002, ...);
 - a certified finding names a theorem that exists in its module, and that module is
-  imported by BihLaw/Findings.lean;
+  imported by BihLaw/Findings.lean; so does any candidate with `lean` set (proven once);
+- a certified finding has `lean.cross_check` (module, theorem, issue): a second module written
+  blind (docs/method.md "Cross-check"), other than `lean.module`; only the ids in UNCHECKED may
+  lack it while their cross-check issue is open;
 - no `sorry`, `admit` or new `axiom` anywhere under BihLaw/;
 - every findings/lint.json entry (MH-258, MH-259) has the required fields of its category, and its theorem exists in a generated module
   imported by BihLaw/Lint/Generated.lean; the generated Lean files are current (scripts/lint/gen_lean.py).
@@ -23,6 +26,34 @@ JURISDICTIONS = re.compile(r"^(state|fbih|rs|brcko|canton:[A-Za-zČĆŽŠĐčć�
 RANKS = {"constitution", "law", "bylaw"}
 NORM_FIELDS = ["jurisdiction", "rank", "act", "gazette", "article", "url", "quote"]
 REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "explanation", "found_in", "found_at"]
+
+# MH-260: findings certified on one formalization before the cross-check rule, each with the open
+# "Cross-check: …" issue that checks it. They may stay certified without lean.cross_check only while
+# that issue is open: each cross-check session removes its ids, and the last one removes UNCHECKED.
+UNCHECKED = {
+    "BIH-0001": "MH-265", "BIH-0002": "MH-265", "BIH-0003": "MH-265", "BIH-0035": "MH-265",
+    "BIH-0007": "MH-266", "BIH-0008": "MH-266", "BIH-0009": "MH-266", "BIH-0036": "MH-266",
+    "BIH-0011": "MH-267", "BIH-0012": "MH-267", "BIH-0022": "MH-267", "BIH-0029": "MH-267",
+}
+
+
+def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems: list[str]) -> None:
+    """`ref` names a module imported by BihLaw/Findings.lean and a theorem declared in it."""
+    module, theorem = ref.get("module", ""), ref.get("theorem", "")
+    if not module or not theorem:
+        problems.append(f"{label}: {what} needs module and theorem")
+        return
+    if not theorem.startswith(module + "."):
+        problems.append(f"{label}: {what}.theorem must be in {module}")
+    if module not in imports:
+        problems.append(f"{label}: {module} is not imported by BihLaw/Findings.lean")
+    path = ROOT / (module.replace(".", "/") + ".lean")
+    if not path.exists():
+        problems.append(f"{label}: {path.relative_to(ROOT)} does not exist")
+        return
+    short = theorem.split(".")[-1]
+    if not re.search(rf"^\s*theorem\s+{re.escape(short)}\b", path.read_text(encoding="utf8"), re.M):
+        problems.append(f"{label}: no theorem {short} in {path.relative_to(ROOT)}")
 
 
 LINT_REQUIRED = ["id", "category", "act", "article", "quote", "target", "evidence", "certainty", "lean", "found_in"]
@@ -121,21 +152,27 @@ def main() -> int:
                 problems.append(f"{label}: norm {i + 1} rank must be one of {sorted(RANKS)}")
         if f.get("status") == "rejected" and not f.get("rejected_reason"):
             problems.append(f"{label}: a rejected finding needs rejected_reason")
-        if f.get("status") == "certified":
-            lean = f.get("lean") or {}
-            module, theorem = lean.get("module", ""), lean.get("theorem", "")
-            if not module or not theorem:
-                problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
-                continue
-            if module not in imports:
-                problems.append(f"{label}: {module} is not imported by BihLaw/Findings.lean")
-            path = ROOT / (module.replace(".", "/") + ".lean")
-            if not path.exists():
-                problems.append(f"{label}: {path.relative_to(ROOT)} does not exist")
-                continue
-            short = theorem.split(".")[-1]
-            if not re.search(rf"^\s*theorem\s+{re.escape(short)}\b", path.read_text(encoding="utf8"), re.M):
-                problems.append(f"{label}: no theorem {short} in {path.relative_to(ROOT)}")
+        lean = f.get("lean") or {}
+        if f.get("status") == "certified" and not lean:
+            problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
+        if lean:
+            check_theorem(label, "lean", lean, imports, problems)
+        cross = lean.get("cross_check") or {}
+        if cross:
+            check_theorem(label, "lean.cross_check", cross, imports, problems)
+            if cross.get("module") == lean.get("module"):
+                problems.append(f"{label}: lean.cross_check must be a second module, not lean.module")
+            elif not str(cross.get("module", "")).endswith("CrossCheck"):
+                problems.append(f"{label}: lean.cross_check.module must be BihLaw.Findings.<Id>CrossCheck")
+            if not re.fullmatch(r"MH-\d+", str(cross.get("issue", ""))):
+                problems.append(f"{label}: lean.cross_check.issue must name the cross-check issue (MH-123)")
+            if f.get("id") in UNCHECKED:
+                problems.append(f"{label}: cross-checked, remove it from UNCHECKED in scripts/check_findings.py")
+        elif f.get("id") in UNCHECKED and f.get("status") != "certified":
+            problems.append(f"{label}: no longer certified, remove it from UNCHECKED in scripts/check_findings.py")
+        elif f.get("status") == "certified" and f.get("id") not in UNCHECKED:
+            problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
+                            "leave it a candidate with lean set until a second session cross-checks it")
     lint_count = check_lint(problems)
     for path in sorted((ROOT / "BihLaw").rglob("*.lean")):
         text = re.sub(r"/-.*?-/", "", path.read_text(encoding="utf8"), flags=re.S)
@@ -148,7 +185,10 @@ def main() -> int:
     for line in problems:
         print(line)
     if not problems:
-        print(f"OK: {len(findings)} finding(s), {sum(f.get('status') == 'certified' for f in findings)} certified; "
+        certified = [f for f in findings if f.get("status") == "certified"]
+        crossed = sum(bool((f.get("lean") or {}).get("cross_check")) for f in certified)
+        print(f"OK: {len(findings)} finding(s), {len(certified)} certified ({crossed} cross-checked, "
+              f"{len(certified) - crossed} awaiting their cross-check issue); "
               f"{lint_count} mechanical error(s), each with a Lean theorem.")
     return 1 if problems else 0
 

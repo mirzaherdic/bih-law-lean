@@ -1,13 +1,15 @@
 # Method: from articles to certified conflicts
 
-The pipeline has four stages. Each stage writes files in this repository, so every
+The pipeline has five stages. Each stage writes files in this repository, so every
 conclusion can be traced back to the official text.
 
 1. **Corpus**: official texts, split into articles (`corpus/`).
 2. **Norm extraction**: each article's norms in a structured form (`corpus/<…>/norms.jsonl`).
 3. **Candidates**: pairs of norms that may conflict (`findings/findings.json`, status `candidate`).
-4. **Certification**: a Lean theorem proving the conflict between the formal versions
-   (`BihLaw/Findings/*.lean`, status `certified`), or a rejection with its reason.
+4. **Formalization**: a Lean theorem proving the conflict between the formal versions
+   (`BihLaw/Findings/<Id>.lean`, the finding stays `candidate` with `lean` set), or a rejection with its reason.
+5. **Cross-check**: a second formalization made independently, in another session that has not seen the
+   first, proves it too (`BihLaw/Findings/<Id>CrossCheck.lean`, status `certified`). See "Cross-check".
 
 ## What counts as a conflict
 
@@ -55,6 +57,44 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
 5. Above the theorem, a doc comment in English: the witness situation in words, and why it
    falls under both articles.
 
+## Cross-check
+
+A single formalization is the weakest point of the pipeline: two careful formalizations of the same
+provision often differ, sometimes because the provision is disputed, often because one of them dropped
+or merged a condition (a 2026 study, arXiv 2605.25186, found about half of nine models' formalizations
+of the same ten EU provisions not logically equivalent). So a conflict is `certified` only when **two
+formalizations made independently** both prove it.
+
+1. **Formalizing session** (a "Certify" issue): formalizes and proves the conflict as above, sets
+   `lean` (module and theorem) and leaves the finding `candidate`. It then files one
+   "Cross-check: BIH-xxxx, BIH-yyyy" issue for the findings it proved (at most 5 per issue), with
+   `python3 scripts/cross_check_issue.py BIH-xxxx BIH-yyyy > body.md` and
+   `python3 scripts/queue.py add --title "Cross-check: BIH-xxxx, BIH-yyyy" --body-file body.md`.
+   The body gives each finding's one-sentence claim (its title) and the articles it cites, and
+   nothing of the first formalization.
+2. **Cross-check session** (a fresh session, on that issue): sees the articles' text in `corpus/` and
+   the claim, and **not** the first Lean module, the finding's `explanation`/`explanation_bs`, its
+   `FINDINGS.md` entry, or the PR and `docs/progress.md` line of the session that proved it. It writes
+   its own module `BihLaw/Findings/<Id>CrossCheck.lean` (namespace `BihLaw.Findings.<Id>CrossCheck`,
+   imported from `BihLaw/Findings.lean`), following "Formalizing a candidate", and commits it
+   **before** opening the first module.
+3. **Compare.** Then it opens the first module and compares: both must prove the conflict, and their
+   `applies` must cover the same legal conditions (the same scope, definitions, exceptions and
+   thresholds, whatever the field names). Every difference, and which reading is right and why, goes
+   into the finding's `explanation`. A formalization error found in the first module is fixed there.
+4. **Outcome.**
+   - Both prove the conflict and no condition either leaves out removes it: set `lean.cross_check`
+     (`module`, `theorem`, `issue`) and status `certified`.
+   - The second cannot prove the conflict, or shows a condition the first left out that removes it:
+     the finding goes back to (or stays) `candidate` with the doubt in `explanation`, or becomes
+     `rejected` with the reason. Keep both modules if they still build; `lean` is left set.
+   - The two differ on a reading the text leaves open (a real dispute rather than an error): the
+     finding stays `candidate`, both readings described in `explanation`.
+
+The twelve findings certified before this rule (MH-260) stay `certified` until their cross-check
+(MH-265, MH-266, MH-267). `UNCHECKED` in `scripts/check_findings.py` lists them with those issues;
+each cross-check session removes its ids, and the last one removes the list.
+
 ## Recording a finding
 
 `findings/findings.json` holds one object per finding (schema checked by
@@ -74,7 +114,9 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
   ],
   "explanation": "Plain English: who is affected, what each article requires, why both cannot be followed.",
   "explanation_bs": "Optional, in Bosnian.",
-  "lean": { "module": "BihLaw.Findings.Bih0007", "theorem": "BihLaw.Findings.Bih0007.conflict" },
+  "lean": { "module": "BihLaw.Findings.Bih0007", "theorem": "BihLaw.Findings.Bih0007.conflict",
+            "cross_check": { "module": "BihLaw.Findings.Bih0007CrossCheck",
+                             "theorem": "BihLaw.Findings.Bih0007CrossCheck.conflict", "issue": "MH-130" } },
   "found_in": "MH-123",
   "found_at": "2026-12-14"
 }
@@ -85,6 +127,9 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
 - `severity`: `high` if people or authorities cannot comply with both in common cases
   (deadlines, sanctions, rights); `medium` for real but narrow cases; `low` for drafting
   slips with little practical effect.
+- `lean` is set by the session that proves the conflict; the finding stays `candidate` until
+  `lean.cross_check` is set by the cross-check session (`issue`: that session's issue). `certified`
+  needs both; `scripts/check_findings.py` enforces it.
 - `status: rejected` needs `rejected_reason`. Keep rejected candidates: they stop the next
   session from re-proposing them.
 

@@ -14,13 +14,30 @@ def where(j: str) -> str:
     return NAMES.get(j, j.replace("canton:", "Canton ") if j.startswith("canton:") else j)
 
 
+def lean_line(f: dict) -> str:
+    lean = f.get("lean") or {}
+    if not lean or f["status"] == "rejected":
+        return ""
+    cross = lean.get("cross_check")
+    if cross:
+        return f" · Lean: `{lean['theorem']}`, cross-checked by `{cross['theorem']}` ({cross['issue']})"
+    if f["status"] == "certified":
+        return f" · Lean: `{lean['theorem']}` (one formalization; cross-check pending)"
+    return f" · Proven once: `{lean['theorem']}`, awaiting its cross-check"
+
+
 def render(findings: list[dict]) -> str:
     out = ["# Findings: contradictions in Bosnia and Herzegovina legislation", "",
            "Generated from `findings/findings.json` by `scripts/render_report.py`. Do not edit by hand.", "",
            "**Certified** means a Lean theorem proves the conflict between the formal versions of the cited articles. "
+           "**Cross-checked** means a second formalization, written in a separate session without seeing the first, "
+           "proves it too (`docs/method.md`, \"Cross-check\"); findings certified before that rule are certified "
+           "on one formalization until their cross-check. "
            "It is not legal advice: check each citation and quote against the official gazette.", ""]
     status = Counter(f["status"] for f in findings)
-    out += [f"Certified: **{status['certified']}** · Candidates: **{status['candidate']}** · Rejected: **{status['rejected']}**", ""]
+    cross_checked = sum(f["status"] == "certified" and bool((f.get("lean") or {}).get("cross_check")) for f in findings)
+    out += [f"Certified: **{status['certified']}** (cross-checked: **{cross_checked}**) · "
+            f"Candidates: **{status['candidate']}** · Rejected: **{status['rejected']}**", ""]
     coverage = ROOT / "corpus" / "INDEX.md"
     if coverage.exists():
         out += ["Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).", ""]
@@ -32,7 +49,7 @@ def render(findings: list[dict]) -> str:
         for f in items:
             out += [f"### {f['id']} · {f['title']}", "",
                     f"Severity: {f['severity']} · Kind: {f['kind'].replace('_', ' ')} · Scope: {f['scope'].replace('_', ' ')}"
-                    + (f" · Lean: `{f['lean']['theorem']}`" if state == "certified" else ""), "",
+                    + lean_line(f), "",
                     f["explanation"], ""]
             for n in f["norms"]:
                 out += [f"- **{where(n['jurisdiction'])}**, {n['act']}, {n['article']} ({n['gazette']}) [source]({n['url']})",

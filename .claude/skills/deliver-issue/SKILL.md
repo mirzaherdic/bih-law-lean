@@ -41,7 +41,15 @@ The issue is one stage from `docs/roadmap.md`. For each kind:
   compatible conditions). Read definitions, scope and transitional articles first. Add
   `candidate` findings with all fields; drop pairs that are only FBiH/RS divergences.
 - **Certify**: for each candidate, formalize and prove it (`docs/method.md`), or set it to
-  `rejected` with the reason. At most 5 per issue; leave the rest as candidates.
+  `rejected` with the reason. At most 5 per issue; leave the rest as candidates. A proven
+  finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …" issue for the
+  findings you proved (`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `docs/method.md`
+  "Cross-check"). Never set `certified` yourself.
+- **Cross-check**: do **not** open the first module (`BihLaw/Findings/<Id>.lean`), the finding's
+  `explanation`, its `FINDINGS.md` entry or the certifying PR until your own
+  `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim and the
+  articles in the issue body. Then compare the two, record differences in `explanation`, and set
+  `lean.cross_check` and `certified`, or send the finding back to `candidate` or `rejected`.
 - **Bootstrap / tooling / anything else**: do what the issue says, in the smallest change.
 
 If the issue turns out much bigger than one session, finish a coherent part, file the rest

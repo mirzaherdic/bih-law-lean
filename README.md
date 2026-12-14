@@ -11,7 +11,8 @@ Linear issue at a time (team MH, label `BiH-Law`), and every issue files the nex
 - **Progress log:** [docs/progress.md](docs/progress.md)
 
 A *certified* finding means Lean proves the conflict between the formal versions of the cited
-articles. Each finding quotes the original text so a lawyer can check the formalization. It is
+articles, in two formalizations written independently (the second without seeing the first; see
+"Cross-check" in the method). Each finding quotes the original text so a lawyer can check the formalization. It is
 not legal advice.
 
 ```bash
