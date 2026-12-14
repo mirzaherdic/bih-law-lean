@@ -1,5 +1,8 @@
 -- Agents: add one `import BihLaw.Findings.<Module>` line per finding module, sorted.
 -- Imports must come first in a Lean file, above the module doc.
+import BihLaw.Findings.Bih0001
+import BihLaw.Findings.Bih0002
+import BihLaw.Findings.Bih0003
 import BihLaw.Findings.Bih0007
 import BihLaw.Findings.Bih0008
 import BihLaw.Findings.Bih0009
