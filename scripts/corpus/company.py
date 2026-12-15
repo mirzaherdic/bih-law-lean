@@ -8,7 +8,7 @@
                      the Assembly's register.
   fbih-registration  Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine: 27/05 (PDF) from the
                      Government of FBiH's register of laws with 68/05, 43/09 and 63/14 (the register's Bosnian pages)
-                     applied by amend.py.
+                     and 85/21 (the FBiH Parliament's adopted text) applied by amend.py.
   brcko-registration Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine 11/20, PDF from the
                      Assembly's register.
 
@@ -38,6 +38,7 @@ BRCKO_ENTERPRISES = "Zakon o preduzec-ima Brc--ko Distrikta BiH"
 BRCKO_REGISTRATION = "Zakon o registraciji poslovnih subjekata"
 
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"
+FBIH_PARLIAMENT = "https://parlamentfbih.gov.ba/v2/userfiles/file/"
 
 BRCKO_CHECKED = ("The Assembly's register (folder '{folder}', checked 2026-12-15) lists no later amending act; the "
                  "Brčko gazette's act lists are not on a free official site, so that is the only check.")
@@ -93,11 +94,13 @@ ACTS = {
         "url": FBIH_REGISTER + "2005/zakoni/16bos.pdf",
         "page": FBIH_REGISTER + "2005/zakoni%20registar%202005.htm",
         "amendment_urls": [FBIH_REGISTER + "2005/zakoni/37bos.htm", FBIH_REGISTER + "2009/zakoni/29bos.htm",
-                           FBIH_REGISTER + "2014/zakoni/26.htm"],
+                           FBIH_REGISTER + "2014/zakoni/26.htm",
+                           FBIH_PARLIAMENT + "Usvojeni%20materijali_2021/"
+                           "Zak_o%20izmj_%20i%20dop_%20Zak_%20o%20reg_%20poslovnih_sub_%20bos.pdf"],
         "jurisdiction": "fbih",
         "slug": "zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine",
         "title": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
         "consolidated": False,
         "start": "I - OPĆE ODREDBE",
         "layout": {"title_below": True},
@@ -110,9 +113,11 @@ ACTS = {
             "Text: the Government of FBiH's register of laws (fbihvlada.gov.ba, 'Hronološki registar zakona' 2005; "
             "scripts/corpus/fbih_register.py), Bosnian text of the law as published in Službene novine Federacije BiH "
             "27/05, a PDF with a text layer (not the gazette page). The signatures after čl. 86 are left out.",
-            "Not an official consolidated text: the three amending acts, read on the same register (its Bosnian pages: "
-            "68/05 2005/zakoni/37bos.htm, 43/09 2009/zakoni/29bos.htm, 63/14 2014/zakoni/26.htm), are applied by "
-            "amend.py. 68/05 čl. 1 replaces the words in čl. 86 ('istekom roka od 60 dana …' by 'kada se za to steknu "
+            "Not an official consolidated text: the four amending acts are applied by amend.py. 68/05, 43/09 and 63/14 "
+            "are read on the same register (its Bosnian pages: 68/05 2005/zakoni/37bos.htm, 43/09 2009/zakoni/29bos.htm, "
+            "63/14 2014/zakoni/26.htm); 85/21 from the FBiH Parliament's PDF of the law as adopted (Usvojeni "
+            "materijali_2021; the Government's 2021 register does not list it, and its old server 80.65.161.138 does "
+            "not answer), not the gazette page. 68/05 čl. 1 replaces the words in čl. 86 ('istekom roka od 60 dana …' by 'kada se za to steknu "
             "tehnički uvjeti, a najkasnije do 31. 12. 2006. godine.'; the quoted words end with a full stop, which "
             "replaces the sentence's own).",
             "43/09 states each change as words to add ('poslije riječi … dodaju riječi …') and then restates the "
@@ -131,8 +136,19 @@ ACTS = {
             "'notarski obrađena' are deleted. Its replacement texts are taken from the register page, whose lines "
             "break inside sentences; the breaks are not kept. Kept as on the page: čl. 74 st. 3 'dostavljana', st. 6 "
             "'po poslovnog subjekta'; čl. 15a st. 1 tač. 7 'lica koje lično odgovaraju'.",
-            "The act lists of Službene novine FBiH 2005–2026 (gazette_toc.py) and the Government's registers of laws "
-            "2005–2026 show no other act amending the law (checked 2026-12-15).",
+            "85/21 (in force the day after publication, applied from 1. 9. 2021) replaces čl. 3, 7, 10, 48, 49, 50, 59, "
+            "60, 74, 76, 78, 82 and 84, inserts čl. 10a and 49a, replaces čl. 4 st. 1 tač. 8, čl. 68 st. 3 and čl. 81 st. 2, "
+            "adds čl. 8 st. 9–12 and čl. 22 st. 1 tač. 10 (tač. 10 becoming tač. 11), adds 'posebnim' in čl. 5 st. 1 and "
+            "'internet stranici registarskog suda' in čl. 73 st. 1. Its čl. 23 (deadlines for the bylaws) and čl. 24 "
+            "(entry into force) are not part of the law's text. Its new titles are printed in parentheses; they are "
+            "recorded without them, as 27/05 prints its titles; where the title of a replaced article is unchanged it "
+            "stays. 85/21 quotes čl. 50, 74 and 82 without a closing quotation mark (the text runs to the next article "
+            "of the amending act). In čl. 73 st. 1 the words are added right after the gazette's name, as instructed "
+            "('… u «Službenim novinama Federacije BiH» internet stranici registarskog suda i na oglasnoj tabli suda'); "
+            "no comma is added.",
+            "The act lists of Službene novine FBiH 2005–2026 (gazette_toc.py; issues 2012/072, 2018/090, 2019/059, "
+            "2019/061, 2022/004–005 and 2025/071 list no act and stay unchecked) show these four amending acts and no "
+            "other (checked 2026-12-15).",
         ],
     },
     "brcko-registration": {
