@@ -156,6 +156,16 @@ class CheckNorms(unittest.TestCase):
         lines[1]["id"] = lines[1]["id"].replace("cl-1.5-6", "cl-1-5-6")
         self.assertIn("must be", "\n".join(self.run_check(lines)))
 
+    def test_rs_suffix_letters(self):
+        """Inserted articles lettered in the RS alphabet, digraphs included: "čl. 30ž", "čl. 30lj", "čl. 30nj" (MH-112)."""
+        articles = [{"article": f"čl. 30{s}", "paragraphs": [f"Koncesionar plaća naknadu {s}."]} for s in ["ž", "lj", "nj"]]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = [norm(f"čl. 30{s} st. 1", f"cl-30{s}-1", f"plaća naknadu {s}.") for s in ["ž", "lj", "nj"]]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []
