@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o privrednim društvima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni%20registar%202015.htm",
+    "https://www.komvp.gov.ba/dokument/132",
+    "https://www.komvp.gov.ba/legislativa/zakoni-i-propisi/zakon-o-privrednim-drustvima",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima-bos.pdf"
+  ],
+  "fetched_at": "2026-12-15T06:47:34Z",
+  "consolidated": false,
+  "articles": 375,
+  "notes": [
+    "Text: the Government of FBiH's register of laws (fbihvlada.gov.ba, 'Hronološki registar zakona' 2015; scripts/corpus/fbih_register.py), Bosnian HTML page of the law as published in Službene novine Federacije BiH 81/15 (not the gazette page). In force the day after publication, applied after 60 days (čl. 374). The signatures after čl. 374 are left out; article titles and division titles are kept with their parentheses, as printed. The page's HTML lists (<ol>) print no paragraph numbers ('(1)') and no point labels ('a)'), and some points are not nested under their paragraph (čl. 5 st. 2).",
+    "Paragraph numbers and point labels: carried over line by line (company.py restore_labels) from the Bosnian copy of 81/15 the FBiH Securities Commission posts ('Zakon o privrednim društvima, Službene novine Federacije BiH br. 81/15', komvp.gov.ba/dokument/132; a retyped PDF with a text layer, not the gazette page). In every article the lines of the two copies correspond one to one; the wording is the register's. The copies differ in wording only in čl. 69 ('ioničarima' in the Commission's copy), čl. 247 st. 2 (register 'na period četiri godine', the Commission's copy 'na period od četiri godine'), čl. 266 ('sprečenosti' / 'spriječenosti'), čl. 300 (the Commission's copy breaks off after 'dioničarima'), čl. 312 ('docnje', 'Isključeni' / 'docnije', 'Isključni') and čl. 356 ('vpovjeriocima'); the register's wording is kept. The register itself prints the labels 'r)' and 's)' of two points of čl. 367; they agree.",
+    "Labels checked against the Croatian text as adopted (Zakon o gospodarskim društvima, House of Peoples, parlamentfbih.gov.ba/dom_naroda/…/usvojeni_p_14_18/Zakon_o_gospodarskim_drustvima_hr.pdf): the sequence of labels agrees in every article except čl. 297 st. 1, whose points the Croatian text labels '1)', '2)' and the Bosnian copy 'a)', 'b)' (the Bosnian labels are kept); the other differences were line breaks of the Croatian PDF. The Commission's unofficial consolidated text (komvp.gov.ba/dokument/130, 'Neslužbeni prečišćeni tekst', not used as a source) labels čl. 62 st. 1–2 'a)', 'b)', čl. 122 st. 3 'c)' and the second-last point of čl. 234 st. 1 'q)', where the 81/15 copy and the Croatian text read '(1)', '(2)', '(3)' and 'r)'; it agrees word for word with the five articles 75/21 changes as applied here.",
+    "Not an official consolidated text: the Zakon o izmjenama i dopunama Zakona o privrednim društvima (Službene novine Federacije BiH 75/21 of 22. 9. 2021; in force the day after publication) is applied by amend.py from the FBiH Parliament's PDF of the law as adopted (Usvojeni materijali_2021), not the gazette page: the Government's register links 75/21 on its old server 80.65.161.138, which does not answer, and the Commission's copy of the gazette page (komvp.gov.ba/dokument/131) has a three-column text layer that cannot be read in order (phrases of each new provision were found in it). 75/21 replaces čl. 6 (its title unchanged) and čl. 60 st. 3, adds čl. 304 st. 3 and čl. 305 st. 2, and inserts čl. 372a with its title '(Započeti postupci)'. Čl. 305 had one paragraph without a number; 75/21 čl. 4 adds 'novi stav (2)' 'iza stava (1)', and the new paragraph cites 'stava (1) ovog člana', so the existing text is numbered '(1)'. Its čl. 6 (entry into force) is not part of the law's text; the closing quotation marks and the full stop after them end the amending sentences and are left out.",
+    "The act lists of Službene novine FBiH 2015–2026 (gazette_toc.py --match 'PRIVREDNIM DRU[SŠ]TVIMA'; issues 2018/090, 2019/059, 2019/061 and 2022/004–005 list no act and stay unchecked) show 81/15 and 75/21 and no other act amending the law (checked 2026-12-15).",
+    "Line break inside a sentence removed: 'DIO PETI -' / '(DRUŠTVO SA OGRANIČENOM ODGOVO'.",
+    "Extracted line 'Predsjedavajuća' removed (1×).",
+    "Extracted line 'Doma naroda' removed (1×).",
+    "Extracted line 'Lidija Bradara' removed (1×).",
+    "Extracted line 'Predsjedavajući' removed (1×).",
+    "Extracted line 'Predstavničkog doma' removed (1×).",
+    "Extracted line 'Edin Mušić' removed (1×).",
+    "Labels restored from the labelled copy: 740 paragraph numbers and 412 point labels, in 374 articles whose lines all correspond one to one; 2 labels the text already printed were checked.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-zakon-o-privrednim-drustvima.json): 75/21 čl. 1: replace_article čl. 6; 75/21 čl. 2: replace_paragraph čl. 60; 75/21 čl. 3: insert_paragraph čl. 304; 75/21 čl. 4: replace_paragraph čl. 305; 75/21 čl. 4: insert_paragraph čl. 305; 75/21 čl. 5: insert_article čl. 372a."
+  ]
+}
