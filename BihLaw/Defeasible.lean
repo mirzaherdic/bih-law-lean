@@ -393,6 +393,34 @@ theorem unsettled_within_act {a b : Norm S C}
   exact ⟨key hord hact hscope hoa hyb,
     key (Eq.symm hord) (Eq.symm hact) (fun t => (hscope t).symm) hob hya⟩
 
+/-- Two norms of one act whose conditions cross (neither strictly narrower than the other) and with
+no clause on priority are never settled: specialis needs a narrower norm, posterior two acts, and
+`superior` does not reconcile. `unsettled_within_act` is the case of equal conditions. (MH-313) -/
+theorem unsettled_within_act_of_incomparable {a b : Norm S C}
+    (hact : a.source.act = b.source.act)
+    (hab : ¬ MoreSpecific a b) (hba : ¬ MoreSpecific b a)
+    (hya : ∀ src, ¬ a.yields src) (hyb : ∀ src, ¬ b.yields src)
+    (hoa : ∀ src, ¬ a.overrides src) (hob : ∀ src, ¬ b.overrides src) :
+    ¬ Settled a b ∧ ¬ Settled b a := by
+  have key : ∀ {x y : Norm S C}, x.source.act = y.source.act →
+      ¬ MoreSpecific x y → (∀ src, ¬ x.overrides src) → (∀ src, ¬ y.yields src) →
+      ¬ Settled x y := by
+    intro x y hxy hs hox hyy ⟨⟨β, hr, hp⟩, _⟩
+    cases β with
+    | specialis => exact hs hp.2.2
+    | posterior => exact hp.2.2.1 hxy
+    | superior => cases hr
+    | express =>
+      cases hp with
+      | inl h => exact hyy _ h
+      | inr h => exact hox _ h.1
+  exact ⟨key hact hab hoa hyb, key (Eq.symm hact) hba hob hya⟩
+
+/-- `a` is not narrower than `b` when some situation falls under `a`'s conditions and not `b`'s. -/
+theorem not_moreSpecific_of {a b : Norm S C} {t : S} (ha : a.scope t) (hb : ¬ b.scope t) :
+    ¬ MoreSpecific a b :=
+  fun h => hb (h.1 t ha)
+
 end Priority
 
 /-! ## Open terms -/
