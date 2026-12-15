@@ -164,6 +164,23 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   provisions name the body that acts, the content of a form or register is one norm on the paragraph, alternative
   cases one norm each; a provision that restates the law it implements is extracted like any other, the law cited in
   `refs` ("Zakon o porezu na dobit čl. 12") where the bylaw names it.
+- Public procurement and concession laws (MH-112) use these addressees where they fit: `contracting authority`
+  (ugovorni organ), `sectoral contracting authority` (sektorski ugovorni organ), `contracting authority or sectoral
+  contracting authority` where the text names both, `economic operator` (privredni subjekat), `tenderer` (ponuđač),
+  `candidate` (kandidat, who asked to take part), `group of tenderers` (grupa ponuđača), `supplier` (dobavljač, the
+  operator awarded the contract), `selected tenderer`, `procurement committee` (komisija za nabavke), `central
+  purchasing body` (centralni nabavni organ), `Public Procurement Agency` (Agencija za javne nabavke), `Procurement
+  Review Body` (Ured za razmatranje žalbi, URŽ), `appellant` (žalilac), `Council of Ministers`, `Court of BiH`,
+  `responsible person`, `any person`; concessions: `concession grantor` (koncedent; the act's own term follows where
+  it differs, e.g. nadležni organ), `concessionaire` (koncesionar), `Concessions Commission` (Komisija za koncesije,
+  with its legal order: BiH, FBiH, RS, Brčko distrikt), `tenderer` (ponuđač), `initiator` (podnosilac
+  samoinicijativne ponude), `government` (Vijeće ministara, Vlada FBiH / RS / Brčko distrikta), `ministry (…)`,
+  `municipality`, `inspector`. Value keys besides deadlines and fines: `threshold_km` (a value class or threshold;
+  `threshold_km_min` where the class starts there), `amount_km` / `amount_km_max` / `amount_km_min`, `percent` /
+  `percent_max` / `percent_min` (a guarantee, a share), `count` / `count_min` / `count_max` (e.g. the minimum number of
+  candidates invited), `period_years` / `period_years_max` (a concession's or contract's duration), `period_months`,
+  `period_days`, `retention_years_min`, `applies_from` (an ISO date). A provision that applies only from a later event
+  (ZJN čl. 4a and 4b from BiH's accession to the EU, 59/22 čl. 59) carries that as a condition.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
