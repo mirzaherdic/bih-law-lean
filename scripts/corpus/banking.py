@@ -14,8 +14,8 @@
                   with 19/07 and 3/22 (same folder) applied by amend.py.
 
 Not ingested here (corpus/SOURCES.md, 'Banking and AML laws (MH-117)', and the follow-up issues): the RS Zakon o bankama
-Republike Srpske and Zakon o Agenciji za bankarstvo Republike Srpske (Assembly texts to be checked against gazette pages
-and consolidated), the state Zakon o Centralnoj banci Bosne i Hercegovine (1/97 and six amending acts, on the Central
+Republike Srpske and Zakon o Agenciji za bankarstvo Republike Srpske (rs_banking.py, MH-318: Assembly texts checked against
+gazette pages, as the RS tax laws are), the state Zakon o Centralnoj banci Bosne i Hercegovine (1/97 and six amending acts, on the Central
 Bank's site) and the Brčko Zakon o sprečavanju pranja novca 14/03 (its PDF's text layer drops č, ć, š, ž, đ).
 
 The build is procurement.py's (build_act): the page is cut between "start" and "end", split into articles, and each

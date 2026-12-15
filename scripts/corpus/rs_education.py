@@ -520,25 +520,39 @@ def law_differences(adopted: str, gazette: str) -> list[str]:
 
 
 LABEL = re.compile(r"^(\(\d+\)|\d+\)|\d+\.|[a-zа-шђјљњћџ]\))\s+")
+DASHED = re.compile(r"^(\(\d+\)|\d+\)|\d+\.|[a-zа-шђјљњћџ]\)|-)\s+")
 HEADING = re.compile(r"^Član \d+[a-z]?\.$")
 
 
-def restore_labels(lines: list[str], gazette: str) -> tuple[list[str], int]:
+def restore_labels(lines: list[str], gazette: str, skip_titles: bool = False, dashes: bool = False,
+                   loose: bool = False) -> tuple[list[str], int]:
     """Puts the paragraph and item numbers ("(2)", "1)", "1.", "a)") that a legacy .doc keeps as Word list numbering,
     outside its text, back in front of the lines: each line of the act is matched, in order, with a numbered line of
     the gazette page that starts with the same words (Latin, whitespace and hyphens ignored; within the next 40
     numbered lines), and an unnumbered line takes that line's number. A number the line already has must be the
     gazette's. Returns the lines and the count of numbers put back; differences() then checks every word and number
-    against the gazette page."""
-    numbered = [(latin(m.group(1)), squeeze(line[m.end():]))
-                for line in gazette.split("\n") for m in [LABEL.match(line)] if m]
+    against the gazette page.
+
+    skip_titles: a line right above "Član N." (an article title, title_above) or right below "GLAVA IX" (a chapter title)
+    is never numbered, so that a short title is not matched with a list item of the same words further on (RS Zakon o
+    bankama Republike Srpske, "Osnivački kapital", MH-318).
+    dashes: indents ("- ") are put back too, as the gazette prints them (a .doc keeps them as list bullets).
+    loose: lines are matched without punctuation (the adopted text and the gazette often differ in commas)."""
+    pattern = DASHED if dashes else LABEL
+    key = (lambda t: re.sub(r"\W", "", squeeze(t))) if loose else squeeze
+    numbered = [(latin(m.group(1)), key(line[m.end():]))
+                for line in gazette.split("\n") for m in [pattern.match(line)] if m]
     out, at, restored = [], 0, 0
-    for line in lines:
+    for k, line in enumerate(lines):
         if not line.strip() or HEADING.match(line):
             out.append(line)
             continue
-        own = LABEL.match(line)
-        text = squeeze(line[own.end():] if own else line)
+        if skip_titles and ((k + 1 < len(lines) and HEADING.match(lines[k + 1]))
+                            or (k > 0 and re.match(r"^GLAVA [IVXL]+$", lines[k - 1]))):
+            out.append(line)
+            continue
+        own = pattern.match(line)
+        text = key(line[own.end():] if own else line)
         hit = None
         for k in range(at, min(at + 40, len(numbered))):
             theirs = numbered[k][1]
@@ -640,9 +654,24 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     # the labels are restored, where a difference near a paragraph's start would keep restore_labels from finding its
     # gazette line (RS Zakon o registraciji poslovnih subjekata, MH-302); each must hit exactly one line of the article.
     text_fixes = apply_text_fixes(lines, act.get("text_fixes", []), act["slug"])
+    # (old, new, count[, articles left out]): the same correction over the whole text, before the labels (RS Zakon o
+    # bankama Republike Srpske: "konsolidovanoj osnovi" for the gazette's "konsolidovanom osnovu", MH-318).
+    article_of, current = [], ""
+    for line in lines:
+        m = re.match(r"^Član (\d+[a-z]?)\.$", line)
+        current = f"čl. {m.group(1)}" if m else current
+        article_of.append(current)
+    for old, new, count, *rest in act.get("text_fixes_all", []):
+        keep = set(rest[0]) if rest else set()
+        hits = sum(line.count(old) for line, a in zip(lines, article_of) if a not in keep)
+        if hits != count:
+            raise SystemExit(f"{act['slug']}: text fix {old!r}: {hits} hits, not {count}")
+        lines = [line if a in keep else line.replace(old, new) for line, a in zip(lines, article_of)]
+        text_fixes.append({"op": "replace", "article": "*", "old": old, "new": new, "count": count})
     restored = 0
     if act.get("labels_from_gazette"):
-        lines, restored = restore_labels(lines, gazette)
+        lines, restored = restore_labels(lines, gazette, act.get("label_skip_titles", False), act.get("label_dashes", False),
+                                         act.get("label_loose", False))
     articles = split_articles(lines, title_above=act.get("title_above", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))
 

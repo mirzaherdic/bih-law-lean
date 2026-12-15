@@ -6,7 +6,8 @@
 The copy of Službeni glasnik Republike Srpske 67/13 that APIF posted (the RS Zakon o registraciji poslovnih
 subjekata, MH-302) draws Cyrillic letters whose text layer reads 'ɇɚ ɨɫɧɨɜɭ ɱɥɚɧɚ' for 'На основу члана': the font's
 ToUnicode table puts А…я (U+0410–U+044F) 0x1D6 code points lower (U+023A–U+0279), and the letters outside that
-block on their own code points (Ј ȳ, Њ ȵ, ђ ɻ, ј ʁ, љ ʂ, њ ʃ, ћ ʄ). Latin letters, digits and punctuation are
+block on their own code points (Ј ȳ, Њ ȵ, ђ ɻ, ј ʁ, љ ʂ, њ ʃ, ћ ʄ; Љ ȴ and Ђ ȭ, read in 'ɍɉɊȺȼȴȺȵȿ' УПРАВЉАЊЕ and 'ɊɍɄɈȼɈȭȿȵȿ' РУКОВОЂЕЊЕ of the RS Zakon o
+Agenciji za bankarstvo 59/13, whose gazette page the Ministry of Finance posted in the same font, MH-318). Latin letters, digits and punctuation are
 read correctly. decode() maps them back; any other character of U+0200–U+02FF stops it, so a letter not yet seen
 (Ђ, Љ, Ћ, Џ, џ) is never guessed.
 
@@ -22,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 SHIFT = 0x1D6
-OTHERS = {"ȳ": "Ј", "ȵ": "Њ", "ɻ": "ђ", "ʁ": "ј", "ʂ": "љ", "ʃ": "њ", "ʄ": "ћ"}
+OTHERS = {"ȭ": "Ђ", "ȳ": "Ј", "ȴ": "Љ", "ȵ": "Њ", "ɻ": "ђ", "ʁ": "ј", "ʂ": "љ", "ʃ": "њ", "ʄ": "ћ"}
 
 
 def decode(text: str) -> str:

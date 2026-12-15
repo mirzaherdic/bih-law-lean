@@ -634,12 +634,13 @@ def trailing_titles(body: list[str], numbered_paragraphs: bool = False,
 
 def is_division(line: str) -> bool:
     """A part/chapter/section title: starts with DIO/GLAVA/…, or is written in capitals only
-    (the digraphs Lj, Nj, Dž count as capitals: "II LjUDSKA PRAVA I SLOBODE")."""
+    (the digraphs Lj, Nj, Dž count as capitals: "II LjUDSKA PRAVA I SLOBODE", also with the Cyrillic 'ј' some RS and FBiH
+    texts type for the Latin 'j': "OSNIVANјE I PRESTANAK RADA BANKE", MH-318)."""
     if DIVISION.match(line):
         return True
     if re.search(r"\d", line) and re.fullmatch(r"[IVXLC\d\s.,;()]+", line):
         return False   # a wrapped cross-reference: "VII.4. (2)."
-    letters = [c for c in re.sub(r"(?<=[LNЛН])j|(?<=D)ž", "", line) if c.isalpha()]
+    letters = [c for c in re.sub(r"(?<=[LNЛН])[jј]|(?<=D)ž", "", line) if c.isalpha()]
     return len(letters) >= 3 and all(c.isupper() for c in letters)
 
 
