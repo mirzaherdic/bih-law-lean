@@ -582,12 +582,19 @@ def build(key: str, offline: bool) -> None:
 def build_act(act: dict, offline: bool) -> None:
     """Splits the act's page, applies its amending acts and writes articles.jsonl and meta.json (also banking.py)."""
     key = act["slug"]
-    lines, notes = prepare(act, reader(act)(labour_bylaws.source(act, offline)))
+    if act.get("read"):   # an act in several files (banking.py: the Central Bank law's chapter PDFs, MH-319)
+        lines, notes = act["read"](act, offline)
+        lines, more = prepare(act, lines)
+        notes += more
+    else:
+        lines, notes = prepare(act, reader(act)(labour_bylaws.source(act, offline)))
     articles = split_articles(lines, **act.get("layout", {}))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{key}: irregular article sequence: {problems}")
     notes = list(act["notes"]) + notes + fix_articles(act, articles)
+    if act.get("fix"):   # repairs only this act's source needs; returns notes on them
+        notes += act["fix"](act, articles)
     if act["amendments"]:
         log = labour_bylaws.apply_amendments(act, articles, offline, reader(act))
         notes.append(f"Amendments applied (amend.py, edits in scripts/corpus/amendments/{act['jurisdiction']}-"
@@ -597,7 +604,7 @@ def build_act(act: dict, offline: bool) -> None:
         "jurisdiction": act["jurisdiction"],
         "rank": "law",
         "gazette": act["gazette"],
-        "source_urls": [act["url"]] + [a["url"] for a in act["amendments"]] + act.get("also", []),
+        "source_urls": act.get("urls", [act["url"]]) + [a["url"] for a in act["amendments"]] + act.get("also", []),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
         "articles": count_articles(articles),
