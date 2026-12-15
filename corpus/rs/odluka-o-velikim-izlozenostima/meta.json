@@ -1,0 +1,31 @@
+{
+  "title": "Одлука о великим изложеностима",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+    "https://abrs.ba/wp-content/uploads/2026/11/UO304Izm1OdlVelIzlozenosti02112026.pdf",
+    "https://abrs.ba/o-velikim-izlozenostima/"
+  ],
+  "fetched_at": "2026-12-15T23:58:50Z",
+  "consolidated": false,
+  "articles": 25,
+  "notes": [
+    "Decision of the Agency's Управни одбор (broj УО-223/25 of 3 December 2025) under Zakon o bankama Republike Srpske čl. 109; Službeni glasnik Republike Srpske 106/25 (5. 12. 2025); in force on the eighth day after publication and applied as Zakon o bankama čl. 292a provides (čl. 22 st. 1). On its entry into force the decision of the same title 89/17, 117/17 (УО-312/17, УО-340/17) ceased to apply (čl. 22 st. 3). Decision of the Управни одбор of the Агенција за банкарство Републике Српске (Zakon o Agenciji za bankarstvo Republike Srpske 59/13, 4/17 čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37). It binds banks with their seat in RS that hold the Agency's licence (and, where it says so, organisational parts of banks from FBiH and Brčko District).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Подзаконски акти - Банке', 'О великим изложеностима', PDF /wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf; the amending decision /2026/11/UO304Izm1OdlVelIzlozenosti02112026.pdf (103/26), a scan with no text layer; text layer, Cyrillic), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Not an official consolidated text: the Одлука о измјенама и допунама Одлуке о великим изложеностима (УО-304/26 of 2 November 2026; Službeni glasnik Republike Srpske 103/26, 3. 11. 2026) is applied by scripts/corpus/banking_bylaws.py (amend.py). It is a 4-page scan; it was rendered (pdf.js) and transcribed (TRANSCRIBED_103_26), and the inserted text checked against the transcription. It entered into force on the eighth day after publication, but its čl. 1 st. 1 (the new čl. 2 st. 1 tač. 2) and čl. 2 (the new čl. 3a, 3b and 3c) apply from 31 December 2026 (its čl. 5 st. 2): until then the text here is not yet the one banks apply in those provisions. The amending act is not named in MH-323; it was found on the Agency's page and in the gazette's table of contents.",
+    "It applies the Одлука о израчунавању капитала банака (corpus/rs/odluka-o-izracunavanju-kapitala-banaka) for the core capital, exposure classes and the trading book (čl. 2, 8 and elsewhere).",
+    "The text layer types many words with Latin letters that look like Cyrillic ones ('кaдa', 'Банкa'), as the Agency's file does; kept as in the file (MH-118 did the same).",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-323; issues 2024/074 and 2024/104 list no act and were not conclusive) list the decision (106/25) and 103/26 as the only act amending it; the Agency's page lists the same.",
+    "čl. 8 st. 3, Табела 1: the text layer gives the column headers on four lines and all six rows on one; written a row per line, the cells joined by ' | ', the header row first, the lines of one header cell joined by a space (read on a pdf.js rendering of page 5).",
+    "The title of čl. 1 ('Предмет') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (4×): čl. 2: 'лана 2. став 1. тачка 24.' + 'Закона о банкама Републик'; čl. 2: 'у са чланом 52. тачка 14.' + 'Одлуке о израчунавању кап'; čl. 11: 'нија које су у Прилогу 1.' + 'Одлуке о израчунавању кап'; čl. 22: 'великим изложеностима бр.' + 'УО-312/17 од 19.09.2017. '. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-velikim-izlozenostima.json; every inserted text was found in the amending act's page): 103/26 čl. 1: replace čl. 2; 103/26 čl. 1: replace čl. 2; 103/26 čl. 2: insert_article čl. 3a; 103/26 čl. 2: insert_article čl. 3b; 103/26 čl. 2: insert_article čl. 3c; 103/26 čl. 3: replace čl. 6; 103/26 čl. 4: replace čl. 21; 103/26 čl. 4: insert_paragraph čl. 21."
+  ],
+  "published": {
+    "issue": "106/25",
+    "date": "2025-12-05",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-323)"
+  }
+}

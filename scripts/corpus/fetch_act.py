@@ -463,7 +463,8 @@ def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
     """For acts that print each article's title above its heading ("Predmet zakona" / "Član 1."; National Assembly
     of RS, MH-240): the lines right above an article heading, back to a line that ends a sentence or list item
     (".", ":", ";", ","), a division title (GLAVA …, capitals), another heading or a list item ("c. obraćanje …",
-    the last item of the article above printed without a full stop, FBiH Zakon o radu čl. 98, MH-277), are the
+    the last item of the article above printed without a full stop, FBiH Zakon o radu čl. 98, MH-277) or a table row
+    (cells joined by " | ", the last row of a table that ends the article above, MH-323), are the
     article's title, joined by spaces when it is wrapped over two lines. Returns the lines without them and, by the
     index of each article heading in those lines, its title."""
     out: list[str] = []
@@ -473,7 +474,7 @@ def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
             j = len(out)
             while (j > 0 and not re.search(r"[.:;,]$", out[j - 1]) and not is_title(out[j - 1])
                    and not heading_of(out[j - 1]) and not PARAGRAPH.match(out[j - 1])
-                   and not TITLE_STOP_ITEM.match(out[j - 1])):
+                   and not TITLE_STOP_ITEM.match(out[j - 1]) and " | " not in out[j - 1]):
                 j -= 1
             if j < len(out):
                 title = " ".join(out[j:])
