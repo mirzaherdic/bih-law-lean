@@ -1,0 +1,17 @@
+[
+  {"op": "replace", "by": "31/23 čl. 1", "article": "čl. 4", "paragraph": 1,
+   "old": "Agencija za javne nabavke (u daljem tekstu: Agencija) je nadležna",
+   "new": "(1) Agencija za javne nabavke (u daljem tekstu: Agencija) je nadležna", "inserts": ["(1)"]},
+  {"op": "insert_paragraph", "by": "31/23 čl. 1", "article": "čl. 4", "after": 1,
+   "text": "(2) Ugovorni organ je dužan omogućiti svom zaposleniku pohađanje obuke za službenika za javne nabavke, koju organizuje i održava Agencija."},
+  {"op": "replace", "by": "31/23 čl. 2", "article": "čl. 5", "paragraph": 3,
+   "old": "svojoj veb stranici", "new": "Informacionom sistemu za upravljanje obukama (u daljem tekstu: TMIS)"},
+  {"op": "delete_paragraph", "by": "31/23 čl. 2", "article": "čl. 5", "paragraph": 5, "expect": "(5) Broj polaznika obuke"},
+  {"op": "replace", "by": "31/23 čl. 3", "article": "čl. 7", "paragraph": 2,
+   "old": "30.", "new": "30 ako se radi o obuci u učionici odnosno 25 ako se obuka održava putem vebinara",
+   "inserts": ["ako se radi o obuci u učionici odnosno 25 ako se obuka održava putem vebinara"]},
+  {"op": "replace", "by": "31/23 čl. 4", "article": "čl. 8", "paragraph": 3,
+   "old": "svojoj veb stranici", "new": "TMIS"},
+  {"op": "replace", "by": "31/23 čl. 4", "article": "čl. 8", "paragraph": 4,
+   "old": "75% nastavnih sati od predviđenog vremena za obuku", "new": "25 nastavnih sati"}
+]

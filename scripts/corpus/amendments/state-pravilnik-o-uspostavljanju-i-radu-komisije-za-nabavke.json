@@ -1,0 +1,13 @@
+[
+  {"op": "replace", "by": "49/23 čl. 1", "article": "čl. 4", "field": "heading",
+   "old": "(Imenovanje članova, sekretara komisije za nabavke i vanjskog stručnjaka)",
+   "new": "(Imenovanje članova komisije, učešće službenika za javne nabavke, imenovanje sekretara komisije za nabavke i pozivanje vanjskih stručnjaka kao članova komisije)",
+   "inserts": ["Imenovanje članova komisije, učešće službenika za javne nabavke, imenovanje sekretara komisije za nabavke i pozivanje vanjskih stručnjaka kao članova komisije"]},
+  {"op": "insert_paragraph", "by": "49/23 čl. 1", "article": "čl. 4", "after": 1,
+   "text": "(2) Ugovorni organ obezbjeđuje da u postupcima nabavke čija procijenjena vrijednost prelazi 250.000,00 KM učestvuje najmanje jedan službenik za javne nabavke. Ugovorni organ koji nema stalnog zaposlenog službenika za javne nabavke na raspolaganju, može angažovati službenika za javne nabavke izvan ugovornog organa, što mora biti posebno obrazloženo."},
+  {"op": "replace", "by": "49/23 čl. 1", "article": "čl. 4", "paragraph": 3,
+   "old": "(2) Ugovorni organ imenuje", "new": "(3) Ugovorni organ imenuje", "inserts": []},
+  {"op": "replace_paragraph", "by": "49/23 čl. 1", "article": "čl. 4", "paragraph": 4, "expect": "(3) Ugovorni organ ili subjekat",
+   "text": "(4) Ugovorni organ ili subjekat koji je osnovao komisiju ima pravo kao članove komisije imenovati stručnjake za slučajeve gdje predmet javne nabavke zahtjeva specifično tehničko ili specijalizovano znanje koje inače nije dostupno unutar ugovornog organa, a koji nisu iz reda zaposlenika ugovornog organa."},
+  {"op": "delete_paragraph", "by": "49/23 čl. 1", "article": "čl. 4", "paragraph": 5, "expect": "(4) Vanjski stručnjak"}
+]
