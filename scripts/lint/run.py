@@ -8,7 +8,7 @@ Reports cross-references that cannot be right, read from the text alone:
 
 - broken_internal_ref: "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" where the article
   has three paragraphs; "stava 1. tačka g) ovog člana" where st. 1 lists points a) to f);
-- ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)", or that is printed without
+- ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)" / "Član brisan …", or that is printed without
   text and whose repeal a footnote of the source states, recorded in meta.json 'repealed' (MH-271: FBiH Constitution);
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
@@ -46,7 +46,8 @@ import text as textchecks  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 LINT = ROOT / "findings" / "lint.json"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
-DELETED = re.compile(r"^\(?\s*(brisan|brisano|брисан|брисано)\b.*\)?\.?$", re.I)
+# "(brisano)", "(brisan Amandmanom C)", and "Član brisan odredbama člana 23 Zakona o izmjenama …" (Brčko, MH-79)
+DELETED = re.compile(r"^\(?\s*(?:(?:član|članak|члан)\s+)?(brisan|brisano|брисан|брисано)\b.*\)?\.?$", re.I)
 
 
 @dataclass

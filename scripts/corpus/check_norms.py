@@ -17,7 +17,7 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
 - `quote` is verbatim from that provision (whitespace may differ; " … " joins
   pieces that appear in this order);
 - every article of the act (in the range) has at least one norm, except articles whose
-  whole text is "(brisan)" / "(brisano)", and except acts whose meta.json has a
+  whole text is "(brisan)" / "(brisano)" / "Član brisan …" (MH-79), and except acts whose meta.json has a
   `norms_partial` note (only some provisions extracted, MH-63);
 - norms follow the act's article order.
 """
@@ -37,7 +37,7 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?[a-zđ]?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
-REPEALED = re.compile(r"^\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?$", re.I)
+REPEALED = re.compile(r"^(\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (brisan|брисан)\b.*)$", re.I)
 ELLIPSIS = " … "
 
 

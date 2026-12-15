@@ -514,13 +514,23 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **28** · reference to a deleted provision: **2** · repeated word: **3**
+Total: broken reference to another act: **1** · broken internal reference: **28** · reference to a deleted provision: **7** · repeated word: **3**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
 broken internal reference: 1
 
 - LINT-00023 (probable, broken internal reference) čl. 74: “član 19 stav 2 tačka f) ovog zakona” → čl. 19 st. 2 tač. f. brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine čl. 19 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point f. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.BrckoZakonOPoreznojUpraviBrckoDistriktaBosneIHercegovine.lint_00023`
+
+### corpus/brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine
+
+reference to a deleted provision: 5
+
+- LINT-00035 (certain, reference to a deleted provision) čl. 280: “član 291 stav 4 ovog zakona” → čl. 291. brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine čl. 291 reads only 'Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH (Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07).'. Lean: `BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine.lint_00035`
+- LINT-00036 (certain, reference to a deleted provision) čl. 294: “članova od 287 do 289 i članova od 291 do 293 ovog zakona” → čl. 291. brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine čl. 291 reads only 'Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH (Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07).'. Lean: `BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine.lint_00036`
+- LINT-00037 (certain, reference to a deleted provision) čl. 298: “članova od 287 do 289 i članova od 291 do 293 ovog zakona” → čl. 291. brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine čl. 291 reads only 'Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH (Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07).'. Lean: `BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine.lint_00037`
+- LINT-00038 (certain, reference to a deleted provision) čl. 432: “člana 291 ovog zakona” → čl. 291. brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine čl. 291 reads only 'Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH (Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07).'. Lean: `BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine.lint_00038`
+- LINT-00039 (probable, reference to a deleted provision) čl. 434: “(član 174 stav 1)” → čl. 174. brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine čl. 174 reads only 'Član brisan odredbama člana 5 Zakona o izmjenama Zakona o predeuzećima Brčko distrikta BiH (Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07 ).'. The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine.lint_00039`
 
 ### corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine
 

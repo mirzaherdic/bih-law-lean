@@ -1,0 +1,18 @@
+[
+  {"op": "replace_paragraph", "by": "11/20 čl. 1", "article": "čl. 4", "paragraph": 1, "expect": "(1) Preduzeće stiče svojstvo pravnog lica upisom u Registar preduzeća",
+   "text": "(1) Preduzeće stiče svojstvo pravnog lica upisom u registar koji vodi registarski sud (u daljnjem tekstu: Registar) propisan zakonom kojim se uređuje organizacija i nadležnost sudova u Brčko distriktu Bosne i Hercegovine."},
+  {"op": "replace_paragraph", "by": "11/20 čl. 2", "article": "čl. 9", "paragraph": 5, "expect": "(5) Podružnica se upisuje u Registar.",
+   "text": "(5) Podružnica domaćeg preduzeća i preduzetnika upisuju se, u skladu s odredbama zakona koji uređuje oblast registracije poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, u Registar u kojem je preduzeće, odnosno preduzetnik upisan."},
+  {"op": "insert_paragraph", "by": "11/20 čl. 2", "article": "čl. 9", "after": 5,
+   "text": "(6) Podružnica preduzeća koje je registrovano van teritorije Bosne i Hercegovine se upisuje u Registar na čijem području je sjedište podružnice."},
+  {"op": "replace_article", "by": "11/20 čl. 3", "article": "čl. 10", "paragraphs": ["(brisano)"]},
+  {"op": "replace_article", "by": "11/20 čl. 4", "article": "čl. 11", "paragraphs": ["(brisano)"]},
+  {"op": "replace_article", "by": "11/20 čl. 5", "article": "čl. 12", "paragraphs": ["(brisano)"]},
+  {"op": "replace", "by": "11/20 čl. 6", "article": "čl. 18", "paragraph": 1,
+   "old": "Zakonom o Registru preduzeća i preduzetnika Brčko dsitrikta Bosne i Hercegovine",
+   "new": "Zakonom o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine"},
+  {"op": "replace_paragraph", "by": "11/20 čl. 7", "article": "čl. 343", "paragraph": 1, "expect": "(1) Osnovni kapital društva iznosi najmanje 2.000 KM",
+   "text": "(1) Osnovni kapital društva s jednim osnivačem iznosi najmanje 1 KM, odnosno najmanje 1.000 KM u slučaju kada društvo osniva više osnivača, ako drugim zakonom nije propisano drugačije."},
+  {"op": "replace_paragraph", "by": "11/20 čl. 8", "article": "čl. 373", "paragraph": 1, "expect": "(1) Članovi imaju jedan glas za svakih punih 100 KM",
+   "text": "(1) Pravo glasa članova društva srazmjerno je udjelima članova u ukupno uplaćenom osnovnom kapitalu društva u vrijeme ostvarivanja tih prava, ako osnivačkim aktom nije drugačije određeno."}
+]
