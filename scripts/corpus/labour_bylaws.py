@@ -401,7 +401,11 @@ def apply_amendments(act: dict, articles: list[dict], offline: bool, reader=None
     for amendment in act.get("amendments", []):
         path = folder(act) / "raw" / amendment["file"]
         if not offline:
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(fetch(amendment["url"]))
+        if amendment.get("transcription"):   # a scan with no text layer, read from a rendering (MH-118)
+            texts[amendment["act"]] = squeeze(amendment["transcription"])
+            continue
         lines = reader(path.read_bytes()) if reader else text_lines(act, path.read_bytes())
         if amendment.get("start"):   # a whole gazette issue: only the amending act's own text (MH-294)
             first = [i for i, line in enumerate(lines) if line.startswith(amendment["start"])]

@@ -442,6 +442,46 @@ the FBiH law 8/00 was repealed by 70/04 and the RS law by 41/05 (act lists); the
 | brcko | Zakon o bankama u Brčko distriktu Bosne i Hercegovine (5/03, 19/07, 3/22) | Assembly register, folder 'Zakon o bankama Brc--ko Distrikta BiH': PDFs of 5/03, 19/07 and 3/22 (text layer); 5/03 repealed the Zakon o bankama Brčko distrikta of 2000 (also in Službeni glasnik BiH 28/00) | **Ingested**, 19/07 and 3/22 applied (11 edits) |
 | brcko | Zakon o sprečavanju pranja novca u Brčko distriktu Bosne i Hercegovine (14/03) | Assembly register, folder 'Zakon o sprec--avanju pranja novca': one PDF, '000 14-03 Zakon o sprec--avanju pranja novca.pdf' (adopted 10 July 2003, broj 0-02-022-212/03), printed with **Win2PDF**: its č, ć, đ, š, ž, Č are drawn as outlines, so the text layer drops them. `scripts/corpus/win2pdf.py` reads it since MH-320 (bold š, ž, Ć, the bold č drawn like a regular Č, and the en dash added); all 31 articles read with no unread glyph outside the Assembly's stamp. **Repealed**: the state Zakon o sprečavanju pranja novca (Službeni glasnik BiH 29/04, published 28. 6. 2004 per its act list; in force six months after publication, čl. 42) čl. 43: 'Danom stupanja na snagu ovog zakona prestaje važiti Zakon o sprečavanju pranja novca u Federaciji Bosne i Hercegovine ("Službene novine Federacije BiH", broj 8/00), Zakon o sprečavanju pranja novca u Republici Srpskoj ("Službeni glasnik Republike Srpske", broj 52/01) i Zakon o sprečavanju pranja novca ("Službeni glasnik Distrikta Brčko Bosne i Hercegovine", broj 14/03).' Read in the Bosnian edition posted by the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, `/files/docs/zakoni/zakon_o_sprecavanju_pranja_novca_29_04_-_bos.pdf`; the English edition `…_29_04_-_eng.pdf` cites the Brčko law as 'No. 13/03'); Službeni glasnik BiH of 2004 has no free act text. The later state laws (47/14, now 13/24) bind the whole country. Nothing else read ends it: the Assembly's 'Odluke' register 2006–2024 (2025 and 2026 list no file) holds no decision on it, no Brčko law in `corpus/` names it, and the register still lists the folder | **Not ingested** (MH-320): no longer in force since the end of 2004 (repealed acts are not ingested); the text can be read with `win2pdf.py` if it is ever needed |
 
+## Banking and AML bylaws (MH-118)
+
+Roadmap phase 4, banking and AML sweep, stage 1b. Recipe: `scripts/corpus/banking_bylaws.py`. Listed on 2026-12-15 from the act
+lists of Službeni glasnik BiH 2014–2026 (`gazette_toc.py --match PRANJ --match TERORIST --match BANKAMA --match BANKARSTV`), Službene
+novine FBiH 2017–2026 (`--match BANK --match KREDITN --match KAPITAL --match PRANJ`, issuing body Agencija za bankarstvo FBiH) and
+Službeni glasnik Republike Srpske 2013–2026 (the same words, issuing body Агенција за банкарство Републике Српске), and from the two
+agencies' pages of bylaws. Texts:
+
+- **State**: the free act pages of Službeni glasnik BiH on sluzbenilist.ba. AML is a state matter (Zakon o sprečavanju pranja novca
+  13/24 čl. 5); the entities and Brčko have no AML bylaws of their own, but the AML law names the banking agencies as supervisors
+  (čl. 93), and they adopt AML decisions for the entities they supervise (below).
+- **FBiH**: the Agencija za bankarstvo FBiH posts its decisions on fba.ba ('Podzakonski akti - Banke', `/bs/podzakonski-akti-banke`,
+  one page per act linking a PDF under `/upload/docs/` or `/images/…`): the text adopted by its Upravni odbor, mostly with a text
+  layer, some as scans. Not the gazette page (Službene novine FBiH has no free act text). The site sends its certificate without the
+  intermediate; `banking_bylaws.fetch` adds the intermediate named in the certificate (Sectigo DV R36, from crt.sectigo.com), so
+  verification stays on; `curl` needs `--http1.1` there (HTTP/2 requests got no answer).
+- **RS**: the Агенција за банкарство Републике Српске posts its decisions on abrs.ba (WordPress; the category pages load their lists
+  by script, but `/wp-json/wp/v2/posts?categories=<id>` returns each topic's post with links to the PDFs under `/wp-content/uploads/`:
+  category 61 'Систем управљања и управљање ризицима', 67 'Издавање дозволе за рад банке …', 64 'Остали прописи', 60 'Капитал и
+  адекватност капитала'). Text layers in Cyrillic, some pages or amending acts scanned. Not the gazette page.
+- **Brčko**: none. The Brčko Zakon o bankama leaves licensing and supervision to the entity banking agencies (čl. 2, 9) and the
+  Central Bank (čl. 7, 11); no Brčko banking or AML bylaw was found.
+
+| Legal order | Act | Gazette | Status |
+|---|---|---|---|
+| state | Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti (CoM) | 8/26 (`/page/akt/dqohz4nh78h771NRZTYCg=`) | **Ingested** (48); replaced 41/15, 24/23 |
+| state | Uputstvo o primjeni ciljanih i proporcionalnih mjera prema rizičnim neprofitnim organizacijama … (CoM) | 35/26 (`/page/akt/d3LQnldnmaU=`) | **Ingested** (27) |
+| state | Decisions of the Central Bank on buying and selling KM and foreign cash with banks | 64/18, 22/21 | Not ingested: operational decisions of the Central Bank, not bylaws of the banking or AML laws listed in the roadmap |
+| fbih | Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke | 90/17 | **Ingested** (18) |
+| fbih | Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije | 89/24 | **Ingested** (8); replaced 81/17 |
+| fbih | Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti | 79/24 (a decision of the same title is also listed in 10/24; which one is in force not read) | Not ingested: the Agency posts only a 25-page scan (`6bos_scen_odluka_o_upravljanju_rizikom_…_pDl.pdf`, scanned images, no text layer); needs a transcription; filed as MH-321 |
+| fbih | Odluka o sistemu internog upravljanja u banci (39/21, 35/25); Odluka o izračunavanju kapitala banke (98/23, ispravka 13/24); Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka (100/25); Odluka o superviziji banaka … (90/17, 94/21, 35/25); Odluka o velikim izloženostima (98/25) | — | Not ingested yet (text-layer PDFs on fba.ba; the credit risk and capital decisions print formulas); filed as MH-321 |
+| rs | Одлука о управљању ризиком од прања новца и финансирања терористичких активности | 22/24 | **Ingested** (47) |
+| rs | Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској | 96/25, 18/26 | **Ingested** (43); 18/26 applied (3 edits); the PDF's last page (36) is a scan, transcribed; replaced 4/18 … 35/23 |
+| rs | Одлука о пословању банака са лицима у посебном односу са банком | 109/24, 115/24 | **Ingested** (5); 115/24 (a one-page scan, transcribed) applied; replaced 15/18, 99/20 |
+| rs | Одлука о систему управљања у банци (and three amendments); Одлука о управљању кредитним ризиком … (2026); Одлука о израчунавању капитала банака …; Одлука о начину провођења надзора банака … (96/25) | — | Not ingested yet; filed as MH-321 |
+
+The agencies' many other decisions (reporting forms, fees, temporary COVID-19 and flood measures, microcredit, leasing and factoring
+companies, restructuring) are not main implementing bylaws of the bank laws in the sense of the roadmap and are not listed.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

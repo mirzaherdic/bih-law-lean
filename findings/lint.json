@@ -714,5 +714,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske.lint_00044",
   "found_in": "MH-318"
+ },
+ {
+  "id": "LINT-00045",
+  "category": "repeated_word",
+  "act": "rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj",
+  "article": "čl. 17",
+  "quote": "има има",
+  "target": "'има' twice",
+  "word": "има",
+  "paragraph": 2,
+  "offset": 1904,
+  "evidence": "'има има' in čl. 17 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsOdlukaOUslovimaIPostupkuIzdavanjaDozvolaOdobrenjaISaglasno.lint_00045",
+  "found_in": "MH-118"
  }
 ]
