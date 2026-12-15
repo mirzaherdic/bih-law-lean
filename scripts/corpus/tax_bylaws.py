@@ -327,6 +327,75 @@ def rs_act(slug: str, title: str, gazette: str, law: str, snapshot: str, url: st
     return act
 
 
+UIO_EXCISE = "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/"
+# The eight amending rulebooks: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML from 2011), except
+# 48/12, whose act page prints '@@*' for some quotation marks: there the free PDF of the whole gazette issue (text layer).
+EXCISE_AMENDMENTS = [
+    {"act": "80/11", "file": "80-11.html", "url": SL + "gztz5k76kjn45hPHSR24jb4k="},
+    gazette_issue("48/12", "U Pravilniku o primjeni Zakona o akcizama u Bosni i Hercegovini (\"Službeni glasnik BiH\", br. 50/09 i "
+                  "80/11)", "Broj 02-02-38-2/12"),
+    {"act": "74/14", "file": "74-14.html", "url": SL + "tlwZ7uTBB5o="},
+    {"act": "85/17", "file": "85-17.html", "url": SL + "n21INzRmF2Q="},
+    {"act": "4/18", "file": "4-18.html", "url": SL + "BRZYicBhN60="},
+    {"act": "3/21", "file": "3-21.html", "url": SL + "m2vSx5jfvOk="},
+    {"act": "62/21", "file": "62-21.html", "url": SL + "jaonSjohz4nh78h77LwhI="},
+    {"act": "85/22", "file": "85-22.html", "url": SL + "jbnW4qSn3tk="},
+]
+EXCISE_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+    "title": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+    "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+    "law": "Zakon o akcizama u Bosni i Hercegovini čl. 43; Zakon o sistemu indirektnog oporezivanja u BiH čl. 14",
+    "url": UIO_EXCISE + "B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+    "start": "Na osnovu člana 14. Zakona o sistemu indirektnog oporezivanja u Bosni i Hercegovini („Službeni glasnik BiH, br. 44/03",
+    "end": "Broj:50-4-66-36/09",
+    "notes": [],
+    "consolidated": False,
+    "amendments": EXCISE_AMENDMENTS,
+    "joins": ["(2) Ostali proizvodi od kahve koji u sebi sadrže 50%"],
+}
+
+STAMPS_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+    "title": "Pravilnik o akciznim markicama za duhanske prerađevine, alkoholna pića, voćnu prirodnu rakiju, kahvu i vino",
+    "gazette": "Službeni glasnik BiH 50/09, 74/14, 85/22",
+    "law": "Zakon o akcizama u Bosni i Hercegovini čl. 25 st. 3; Zakon o sistemu indirektnog oporezivanja u BiH čl. 14 st. 3",
+    "url": UIO_EXCISE + "B-2-Pravilnik-o-akciznim-markicama-za-duhanske-preradevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-"
+           "vino-Sluzbeni-glasnik-BiH-broj-5009.pdf",
+    "start": "Na osnovu člana 14. stav (3) Zakona o sistemu indirektnog oporezivanja",
+    "end": "Broj:50-4-66-35/09",
+    "notes": [],
+    "consolidated": False,
+    "amendments": [
+        {"act": "74/14", "file": "74-14.html", "url": SL + "LefpgSIXBVo="},
+        {"act": "85/22", "file": "85-22.html", "url": SL + "6yQ0AWDJgtA="},
+    ],
+    "corrections": [("3) Izdavanje markica obavlja", "(3) Izdavanje markica obavlja",
+                     "the source prints the paragraph number of čl. 19 st. 3 without its opening bracket, so the splitter "
+                     "would read it as a point of st. 2; 85/22 čl. 1 counts the paragraph after it as st. (4)")],
+}
+
+REGISTRATION_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+    "title": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
+    "gazette": "Službeni glasnik BiH 51/12, 68/16",
+    "law": "Zakon o sistemu indirektnog oporezivanja u BiH čl. 14; Zakon o porezu na dodatu vrijednost čl. 44, 57–62; "
+           "Zakon o postupku indirektnog oporezivanja",
+    "url": SL + "2aEb0HD87is=",
+    "start": "Na osnovu člana 14. Zakona o sistemu indirektnog oporezivanja u Bosni i Hercegovini (\"Službeni glasnik BiH\", br. "
+             "44/03, 52/04 i 49/09)",
+    "end": "Broj 02-02-39-2/12",
+    "notes": [],
+    "consolidated": False,
+    # 68/16: its act page prints 'iješenje' in the new čl. 5 st. 4, where the gazette issue PDF prints 'riješenje';
+    # the PDF's text layer in turn loses hyphens at line ends ('PDVu'), so the act page is the source checked against.
+    "amendments": [{"act": "68/16", "file": "68-16.html", "url": SL + "SDILElzhtRA="}],
+}
+
+
 ACTS = [
     {
         "jurisdiction": "state",
@@ -398,6 +467,9 @@ ACTS = [
                       "source": "act list of Službeni glasnik BiH 93/05 on sluzbenilist.ba (gazette_toc.py, MH-294)"},
     },
     INCOME_ACT,
+    EXCISE_ACT,
+    STAMPS_ACT,
+    REGISTRATION_ACT,
     fbih_act(
         "pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
         "Pravilnik o primjeni Zakona o porezu na dobit",
