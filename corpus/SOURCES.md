@@ -368,7 +368,7 @@ same way, as long as the fonts are embedded with their cmap.
 | rs | Правилник о поступку уступања уговора о концесији и промјени власничке структуре концесионара (Commission; čl. 42, 59 st. 1 tač. g) | 65/14, 61/17 | Commission's Word file `2019/06/Pravilnik-o-postupku-ustupanja-ug-Cir.doc` (retyped, clean) and the 61/17 PDF `2019/06/Pravilnik-za-SAJT-KOMISIJE-cir.pdf` (`font_cmap.py`); a vladars.rs file of 61/17 (Ministry of Energy and Mining, `…/mper/PAO/Documents/Izmjene Pravilnik o postupku ustupanja … broj 6117.pdf`) is indexed by search engines but neither answers from the runner nor is in the Wayback Machine | **Ingested** (20), 61/17 applied (9 edits) |
 | rs | Упутство за процјену постојања јавног интереса код самоиницијативне понуде (Commission, 2005, under the law 25/02; čl. 68 st. 4 of the 2013 law keeps it until a new one) | 103/05 | Commission's PDF `2019/06/UPzaProcjenuPSamoIn-Cir.pdf` (text layer, fonts correct) | **Ingested** (27); the explanatory statement and two undated articles '9 а', '9. б' printed after it not ingested |
 | rs | Правилник о концесионим накнадама и гаранцијама у области електроенергетике, енергената, рударства и геологије (Minister of Industry, Energy and Mining; čl. 30n, 31) | 79/18 | Gazette page posted by the Ministry (vladars.net `…/mper/PAO/Documents/Pravilnik o koncesionim naknadama i garancijama  broj 7918.pdf`, Wayback Machine 25. 1. 2022) | **Ingested** (15) |
-| rs | Other ministries' fee rulebooks under čl. 31 (agriculture, forestry and water management; transport; trade and tourism; spatial planning; health: spas) | not known | not surveyed | Not ingested (MH-309) |
+| rs | Other ministries' fee rulebooks under čl. 30n and 31 (subsections 1.2–1.6: trade and tourism; transport; agriculture, forestry and water management; communal services, waste and protected areas; sport) | 102/19 (trade, tourism, hospitality), 101/14 (agricultural land and public water property); the others not known | No free official text found | Not ingested: see "Concession fee rulebooks of the other ministries (MH-309)" |
 | rs | 'Pravila o postupku javnog nadmetanja' (2025) and 'Odluka' on the register of concession contracts (`2022/03/01-494-Odluka-Registar-Ugovora-o-koncesiji-1.pdf`, a scan without text layer) | not known | Commission's site | Not ingested: the Odluka is a scan (no OCR), the 2025 rules were not found on the 'Zakoni i pravilnici' page; internal acts of the Commission rather than bylaws the law delegates |
 | fbih | Pravila o postupku dodjele koncesija; Pravila o utvrđivanju naknada za koncesije (Komisija za koncesije FBiH) | Službene novine FBiH 17/06, 68/06 (consents; web pages found by search cite the procedure rules as '68/06' and the fee rules as '67/06', not checked), 34/17 | No free text: the Commission's domain does not resolve from the runner, the Government's register (`fbihvlada.gov.ba/bosanski/zakoni/2005/odluke/dodatak 309.pdf` holds the Commission's policy document, not the rules) and web searches (2026-12-15) give no copy | Not ingested: no free official text |
 | brcko | Pravilnik (Government, čl. 5 st. 4, 65 st. 2) and Pravilnik o registru ugovora o koncesijama (Direkcija za finansije, čl. 59 st. 8) of the Zakon o koncesijama 39/25 | Službeni glasnik Brčko distrikta (if adopted) | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-15); the Assembly's register holds laws only; no copy found by web search | Not ingested: no source reachable |
@@ -377,6 +377,48 @@ Found on the way: the Ministry of Energy and Mining's document folder on vladars
 March 2023 captures) also holds the gazette pages of the RS Zakon o koncesijama 70/20 (`ZakonIzmjeneDopuneZakonKoncesijama7020.pdf`)
 (text layer) and 111/21 (`Izmene Zakon o koncesijama 11121.pdf`, a one-page scan without text layer), for which MH-306 found none; the inserted text of both was checked
 against the Assembly's adopted texts only (MH-310 compares them).
+
+## Concession fee rulebooks of the other ministries (MH-309)
+
+Roadmap phase 4, public procurement sweep, stage 1b, part 4 (the rest of MH-308). The RS Zakon o koncesijama čl. 30n and 31
+(`corpus/rs/zakon-o-koncesijama`) oblige the ministry competent for each area of Glava V odjeljak 1 to adopt a rulebook on the
+concession fee and guarantees: 1.1 electricity, energy sources, mining and geology (79/18, ingested in MH-308); 1.2 trade,
+tourism and hospitality; 1.3 transport and communications; 1.4 agriculture, forestry and water management; 1.5 communal
+services, waste management and protected areas; 1.6 sport (added by 111/21). Spas (health) are no subsection of their own.
+The Komisija za koncesije RS's report for 2024 (`koncesije-rs.org/wp-content/uploads/2025/08/Izvjestaj-2024.pdf`, read
+2026-12-15) says 'Појединачним правилницима дефинисане су концесионе накнаде и гаранције у области' all six areas, but names
+only two besides 79/18. **None of the five was ingested: no free official text was found.** Searched on 2026-12-15:
+
+- **Ministry folders on vladars.net / vladars.rs** (Wayback Machine CDX, one ministry at a time, every capture of the
+  ministry's path filtered for 'koncesi'/'концес' in Latin and percent-encoded Cyrillic, and every PDF capture listed):
+  Ministry of Agriculture, Forestry and Water Management (`mps`, 423 PDF captures on vladars.net, 31 on vladars.rs), Transport
+  and Communications (`msv`, 25 and 125), Trade and Tourism (`MTT`, 27 and 42), Spatial Planning, Construction and Ecology
+  (`mgr`, 265 and 213), Family, Youth and Sport (`mpos`, 58 and 9), Health and Social Welfare (`mzsz`). None holds a
+  concession fee rulebook. `mps` holds public calls for agricultural-land concessions (2016, 2017, 2023 scans without a text
+  layer; a 2022 one truncated in the archive) and a report form; MTT's 'Подзаконски акти у области туризма' page was
+  captured only in 2017, before its rulebook. Many CDX queries failed with 504 or 'Temporarily Offline' and were repeated
+  one at a time; the `vladars.rs` listing for `mper` never answered.
+- **Komisija za koncesije RS** (koncesije-rs.org, reachable): its 'Pravni okvir' page lists only the Commission's own acts;
+  its public calls (189 pages found by its site search for the rulebooks' wording) cite 79/18, the **Правилник о
+  критеријумима за одређивање висине концесионе накнаде и висине банкарске гаранције за коришћење пољопривредног земљишта
+  и јавног водног добра** ('Службени гласник Републике Српске', број 101/14; also in the 2024 report, which speaks of the
+  'важећим Правилником') and the **Правилник о концесионим накнадама и гаранцијама у области трговине, туризма и угоститељства**
+  (број 102/19; the call for tourism infrastructure in Teslić). No call cites a rulebook for transport, communal services
+  or sport. The Commission posts no copy of either text.
+- **Poreska uprava RS** (poreskaupravars.org, reachable; it collects the fees): its page 'Прописи о накнадама –
+  подзаконски акти' lists only the repealed Правилник о начину утврђивања концесионе накнаде за кориштење минералних
+  сировина 05/03 and its addition 59/05.
+- **Službeni glasnik Republike Srpske**: issue PDFs (`online.slglasnik.org/sr/propisi/<nn-yyyy>/pdf/…`) redirect to the
+  login; only the advertisement part ('oglasi') is free.
+- Web searches (2026-12-15) found the two titles only on private databases and in news items, and no gazette page of
+  101/14 or 102/19 on any official site.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о критеријумима за одређивање висине концесионе накнаде и висине банкарске гаранције за коришћење пољопривредног земљишта и јавног водног добра (Ministry of Agriculture, Forestry and Water Management; subsection 1.4) | 101/14 (the Commission's calls and 2024 report); adopted before 16/18 added čl. 30ž–30k | none free | Not ingested: no free official text |
+| rs | Правилник о концесионим накнадама и гаранцијама у области трговине, туризма и угоститељства (Ministry of Trade and Tourism; subsection 1.2) | 102/19 (the Commission's Teslić call) | none free | Not ingested: no free official text |
+| rs | Rulebooks for transport and communications (1.3), communal services, waste and protected areas (1.5) and sport (1.6) | not known | none found | Not ingested: neither text nor gazette number found |
+| rs | Amendments of 79/18 (MH-308's rulebook) | — | The Ministry of Energy and Mining's folder on vladars.net (captures to 27. 11. 2025) holds none; the Commission's 2024 report cites it as the 'последњим Правилником' and its calls cite 79/18 alone | No amendment found; one cannot be excluded |
 
 ## Gaps (filed as issues or for the owner)
 

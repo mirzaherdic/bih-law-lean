@@ -195,10 +195,12 @@ ACTS = [
             "Kept as printed: čl. 7 st. 3 tač. 1 'oпекарска глина 0,30 KM/t' with a Latin 'o' and 'KM' (the other "
             "items 'КМ' in Cyrillic), čl. 10 tač. 2 'извршењe' and čl. 12 st. 2 'клаузулe' with a Latin 'e', the "
             "quotation marks “…”.",
-            "Amendments: the Ministry's document folder on vladars.net (Wayback Machine captures 2022–2024) holds no act "
-            "amending this one; Službeni glasnik Republike Srpske has no free act lists, so a later amendment cannot be "
-            "excluded. The other ministries' fee rulebooks (agriculture, forestry and water; transport; tourism; "
-            "spatial planning; health) were not surveyed (MH-308).",
+            "Amendments: the Ministry's document folder on vladars.net (Wayback Machine captures 2022–2025, read again in "
+            "MH-309) holds no act amending this one; the Komisija za koncesije RS's report for 2024 cites it as the "
+            "'последњим Правилником' and its public calls cite 79/18 alone. Službeni glasnik Republike Srpske has no "
+            "free act lists, so a later amendment cannot be excluded. The other ministries' fee rulebooks (101/14 for "
+            "agricultural land and public water property, 102/19 for trade, tourism and hospitality, the others not "
+            "found) have no free official text (MH-309; corpus/SOURCES.md).",
         ],
     },
 ]
