@@ -406,10 +406,9 @@ RS_ACTS = {
                       "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nКОНЦЕСИЈАМА", "end": "Број: 02/1-021-95/18",
                       "drop": [("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ", "2 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 23.2.2018."),
                                ("23.2.2018. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 3", "Број 16 3")]},
-            # pages 3–5 of issue 70 of 16.7.2020; pdf_text.py takes the line 'мијења се и гласи:' at the foot of page
-            # 3 (70/20 čl. 1) for a running footer, as it recurs at the foot of page 5 ("keep")
+            # pages 3–5 of issue 70 of 16.7.2020
             "70/20": {"url": VLADARS_MPER.format("20220125013215") + "ZakonIzmjeneDopuneZakonKoncesijama7020.pdf",
-                      "file": "SG-70-20.pdf", "keep": r"^мијења се и гласи:$",
+                      "file": "SG-70-20.pdf",
                       "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nКОНЦЕСИЈАМА", "end": "Број: 02/1-021-620/20",
                       "drop": [("4 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 70", "16.7.2020.")]},
             "111/21": {"url": VLADARS_MPER.format("20230314105503") + "Izmene%20Zakon%20o%20koncesijama%2011121.pdf",

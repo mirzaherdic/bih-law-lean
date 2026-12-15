@@ -347,6 +347,31 @@ class PdfTest(unittest.TestCase):
         self.assertEqual(len(kept), 4)
         self.assertEqual(pdf_text.paragraphs([kept])[2], "Tekst se odnosi na član 45. stav 4. ovog zakona.")
 
+    def test_body_line_at_a_column_foot_is_kept(self):
+        """RS 70/20 (MH-311): a three-page, two-column gazette copy where 'мијења се и гласи:' falls in the
+        bottom margin on two pages: on page 1 with more text below it in its column, on page 3 as the last
+        line of the left column, level with the right column's last line. The running header (digits aside
+        the same on every page) and a footer page number still go."""
+        def line(x, y, text):
+            return pdf_text.Line(x, x + 240, y, 9.0, "F", "F", text, {9.0: len(text)})
+
+        def page(number, left, right):
+            header = line(40, 765, f"16.7.2020. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 70 {number}")
+            body = [line(40, 740 - 14 * i, text) for i, text in enumerate(left)]    # line 46 at y 96: bottom margin
+            body += [line(300, 740 - 14 * i, text) for i, text in enumerate(right)]
+            return 0.0, 842.0, [header, *body, line(290, 30, str(number))]
+
+        def text(column):   # body lines that differ from page to page in more than their digits
+            return [f"текст {column} ред {i}" for i in range(47)]
+
+        pages = [page(3, text("а")[:46] + ["мијења се и гласи:", "“б) концесионар је", "привредно друштво."], text("б")),
+                 page(4, text("в"), text("г")),
+                 page(5, text("д")[:46] + ["мијења се и гласи:"], text("ђ"))]
+        kept = [[line.text for line in lines] for lines in pdf_text.drop_running(pages, fetch_act.ARTICLE)]
+        self.assertEqual([lines.count("мијења се и гласи:") for lines in kept], [1, 0, 1])
+        self.assertEqual([len(lines) for lines in kept], [49 + 47, 47 + 47, 47 + 47])
+        self.assertFalse(any("ГЛАСНИК" in text or text.isdigit() for lines in kept for text in lines))
+
     def test_scanned_pdf_is_refused(self):
         with self.assertRaises(SystemExit):
             fetch_act.lines_of(build_pdf([[]]), "a.pdf", "application/pdf")
