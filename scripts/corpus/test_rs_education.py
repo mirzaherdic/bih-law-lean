@@ -147,6 +147,21 @@ class ChecksTest(unittest.TestCase):
         self.assertEqual(len(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Наставна звања.")), 1)
 
 
+class GazetteTextTest(unittest.TestCase):
+    def test_transcription(self):
+        # a scan without a text layer is read from its transcription; the scan itself is kept in raw/ (MH-310)
+        act = {"slug": "x", "gazette_pages": {"1/21": {"file": "SG.pdf", "transcription": "Указ\nЗАКОН\nЧлан 1.\nТекст.\nБрој: 1",
+                                                       "start": "ЗАКОН", "end": "Број: 1"}}}
+        fetched = []
+        original = rs_education.fetch
+        rs_education.fetch = lambda act, source, offline: fetched.append(source["file"]) or b""
+        try:
+            self.assertEqual(rs_education.gazette_text(act, "1/21", True), "ЗАКОН\nЧлан 1.\nТекст.\n")
+        finally:
+            rs_education.fetch = original
+        self.assertEqual(fetched, ["SG.pdf"])
+
+
 class RestoreLabelsTest(unittest.TestCase):
     GAZETTE = "\n".join(["Члан 1.", "(1) Школа има:", "1) библиотеку,", "2) зборницу.",
                          "(2) Школа води евиденцију на начин прописан овим законом.", "Члан 2.", "Текст без броја."])
