@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o koncesijama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 40/02, 61/06",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/41bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_hrv.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/41hrv.htm"
+  ],
+  "fetched_at": "2026-12-15T11:20:02Z",
+  "consolidated": false,
+  "articles": 41,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 40/02; in force on the eighth day after publication (čl. 41). It governs concessions in matters of the Federation's exclusive competence (čl. 1); cantons were to pass their own concession laws within six months (čl. 40), and the state Zakon o koncesijama Bosne i Hercegovine (state/zakon-o-koncesijama-bosne-i-hercegovine) governs concessions of state competence.",
+    "Text: Službene novine FBiH of 2002 and 2006 have no free act text on sluzbenilist.ba. The text taken is the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/37_bos.htm, Bosnian; scripts/corpus/fbih_register.py), its copy of the law as published, not a gazette page. The register also has a Croatian version (37_hrv.htm), not used. The act prints no paragraph numbers; the amending act and the law's own references ('stav 3. ovog člana', 'st. 4., 5. i 7') count paragraphs by position, as here.",
+    "Not an official consolidated text: 40/02 with the Zakon o dopunama Zakona o koncesijama, Službene novine Federacije BiH 61/06 (register 2006/zakoni/41bos.htm; in force on the day after publication, its čl. 6), applied by scripts/corpus/procurement.py (amend.py, 6 edits). It adds the procedure for a concession whose good lies wholly or mainly in one municipality (čl. 5 st. 4: the Government decides with the prior consent of the municipal council; čl. 9: the Commission then sits with nine members, two of them from the council's list).",
+    "Readings of 61/06: čl. 2 says it adds 'novi st. 3., 4. i 5.' to čl. 9, but its quoted text (Bosnian and Croatian versions of the register alike) prints two paragraphs ('Kada se pokreće … predmet koncesije.' and 'Lista općinskog vijeća …'); they are kept as two (st. 3, 4), as printed; whether the gazette breaks the first after '… broji devet članova.' could not be checked. Inserted text is taken as quoted, without the full stop that follows the closing quotation mark ('»'.): čl. 5 st. 4, čl. 9 st. 4 ('… st. 4., 5. i 7'), čl. 12 st. 4 end without one. čl. 4 deletes the full stop at the end of čl. 15 st. 1 and adds 'i budžetima općina iz kojih su imenovani promjenljivi članovi', so that paragraph ends without one too. čl. 5 inserts the indent '-utvrđuje način donošenja odluka komisije …' after the second indent of čl. 21 st. 1 (written '- utvrđuje', a space after the dash; it ends with a full stop and is a verb phrase in a list of the matters the rules cover: as printed).",
+    "Amendments: the Government's register lists no other law amending this act in 2002–2018 (fbih_register.py list, MH-305). The act lists of Službene novine FBiH on sluzbenilist.ba, 2002–2026 (gazette_toc.py --match KONCESIJ, read 2026-12-15, MH-305) list 40/02 (21 August 2002) and 61/06 (16 October 2006) and no other law amending it; the other hits are concession decisions, appointments to the Commission, and working groups on a new or amended law (3/08, 10/09, 68/15, and 46/26 of 19 June 2026 for a new Zakon o koncesijama Federacije BiH). Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and their PDFs were not conclusive (not covered).",
+    "Kept as published: 'uvjetia' (čl. 2), 'turitički' (čl. 3), 'usaglašavaju uvjeti' (čl. 5 st. 2), 'Predsjednik zamjenik predsjednika' (čl. 10 st. 3), 'Parlamenu' (čl. 15 st. 4), 'djelatnosi' (čl. 34 st. 2), 'pema' and 'dodjeljena' (čl. 29 st. 3), 'bogatstvo,dobro' (čl. 38); čl. 8 st. 2 ends without a full stop. Paragraph numbers in the 61/06 text and the law's references are by position (see above).",
+    "Lines the register's page breaks inside a sentence joined (1×): 'vlaštenja za pregovore sa' / 'ponuđačem, ukoliko ocijen'.",
+    "A space put after the dash of indents printed without one (2×): '-da je po zakonu koj'; '-da po provedenom po'.",
+    "The last paragraph of čl. 8 ('Komisija djeluje u svojstvu Specijalne z' …) has no full stop and stands right above the title of čl. 9; it is kept as that paragraph, not as part of the title.",
+    "Paragraphs are not numbered; lines '(1) …' are list items of the paragraph above them (as '1. …' and '- …' are), not paragraphs: čl. 24, čl. 29, čl. 30, čl. 31.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-koncesijama.json; every inserted text was found in the amending act's page): 61/06 čl. 1: insert_paragraph čl. 5; 61/06 čl. 2: insert_paragraph čl. 9; 61/06 čl. 2: insert_paragraph čl. 9; 61/06 čl. 3: insert_paragraph čl. 12; 61/06 čl. 4: replace čl. 15; 61/06 čl. 5: replace čl. 21."
+  ],
+  "published": {
+    "issue": "40/02",
+    "date": "2002-08-21",
+    "source": "act list of Službene novine FBiH 40/02 on sluzbenilist.ba (gazette_toc.py, MH-305)"
+  }
+}

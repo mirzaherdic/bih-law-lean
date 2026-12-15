@@ -383,14 +383,15 @@ def inserted(edit: dict) -> list[str]:
     return []
 
 
-def apply_amendments(act: dict, articles: list[dict], offline: bool) -> list[str]:
-    """Applies the act's edit list; every inserted text must appear in the amending act's text."""
+def apply_amendments(act: dict, articles: list[dict], offline: bool, reader=None) -> list[str]:
+    """Applies the act's edit list; every inserted text must appear in the amending act's text. reader(raw) turns
+    an amending act's file into lines (default text_lines; the FBiH register's windows-1250 pages need their own)."""
     texts = {}
     for amendment in act.get("amendments", []):
         path = folder(act) / "raw" / amendment["file"]
         if not offline:
             path.write_bytes(fetch(amendment["url"]))
-        lines = text_lines(act, path.read_bytes())
+        lines = reader(path.read_bytes()) if reader else text_lines(act, path.read_bytes())
         if amendment.get("start"):   # a whole gazette issue: only the amending act's own text (MH-294)
             first = [i for i, line in enumerate(lines) if line.startswith(amendment["start"])]
             if len(first) != 1:

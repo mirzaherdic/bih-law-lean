@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o koncesijama Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 32/02, 56/04",
+  "source_urls": [
+    "https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30",
+    "https://koncesijebih.ba/wp-content/uploads/2024/12/ZAKON-o-izmjeni-zakona-o-koncesijama-BIH.pdf",
+    "https://koncesijebih.ba/wp-content/uploads/2024/12/ZAKON-o-koncesijama-BIH.pdf",
+    "https://koncesijebih.ba/pravni-okvir-bs/",
+    "https://web.archive.org/web/20070904105330id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=19&Itemid=30"
+  ],
+  "fetched_at": "2026-12-15T11:20:01Z",
+  "consolidated": false,
+  "articles": 36,
+  "notes": [
+    "Law of the Parliamentary Assembly of BiH (House of Representatives 16 September 2002, House of Peoples 30 September 2002; PS BiH broj 86/02), Službeni glasnik BiH 32/02 (7 November 2002); in force on the eighth day after publication, and to be published in the gazettes of the entities and of Brčko District too (čl. 36). It ended the application of the Zakon o koncesijama, Službeni list SR BiH 27/91 (čl. 32 st. 4). It governs concessions in sectors of state competence and those whose concession good extends over both entities (čl. 1 st. 2); the entities' own concession laws govern the rest (FBiH: fbih/zakon-o-koncesijama).",
+    "Text: Službeni glasnik BiH 32/02 has no free act text or issue PDF on sluzbenilist.ba (2002). The text taken is the copy the Komisija za koncesije Bosne i Hercegovine (the state body this law establishes, čl. 5) posted on its own site in 2007, read from the Wayback Machine (www.koncesijebih.ba/home/, snapshot 4 September 2007): retyped HTML, Bosnian version, headed by the gazette's page header 'Četvrtak, 7.novembra 2002. SLUŽBENI GLASNIK BiH Broj 32 - Strana 1221'. It was compared word by word with the PDF the Commission posts today (koncesijebih.ba, 'Pravni okvir', retyped in Word in December 2024): they differ only in that the PDF drops 'Član' before '36.' and prints '86/'02' for '86/02'. Neither is a gazette page.",
+    "Not an official consolidated text: 32/02 with the Zakon o izmjeni Zakona o koncesijama Bosne i Hercegovine 56/04 (Parliamentary Assembly, 4 and 23 November 2004, PSBiH broj 117/04; Službeni glasnik BiH 56/04 of 15 December 2004; in force on the eighth day after publication) applied by scripts/corpus/procurement.py (amend.py, 1 edit). 56/04 is taken from the Commission's PDF (Bosnian version: 'Vijeće ministara'); the Commission's 2007 page of it prints the Serbian version ('Savjet ministara', 'objaviće'), otherwise the same.",
+    "Reading of 56/04: čl. 1 replaces čl. 31 st. 2 ('mijenja se i glasi'); the new paragraph is taken as quoted, '\"2. Predsjedavajućeg … u skladu sa članom 8. stav 1. Zakona\".', so it ends without a full stop (the stop after the closing quotation mark ends the amending sentence).",
+    "Amendments: the act lists of Službeni glasnik BiH 2002–2026 (gazette_toc.py --match KONCESIJ, read 2026-12-15, MH-305) list no law amending this act other than 56/04; the other hits are appointments to the Commission, its rules (Poslovnik 75/06, Pravilnik o registru ugovora o koncesijama 55/12), the Dokument o politici dodjele koncesija (82/06) and decisions of the Council of Ministers. The Commission's legal page (2007, 2022 and today) and its report for 2024 also list 32/02 and 56/04 only. A bill to amend the law (Prijedlog zakona o izmjenama i dopunama Zakona o koncesijama BiH, filed 8 June 2006, parlament.ba lawId=1060) was not adopted (House of Peoples, 30 July 2007). Issues whose page lists no act and whose PDF was not conclusive are not covered (gazette_toc.py prints them; 0 to 13 a year).",
+    "Kept as published: čl. 4 st. 3 'između Bosne i Hercegovine i/ili Republike Srpske' (the Federation is not named); čl. 11 st. 2 'čine sredstava'; čl. 19 st. 1 tač. d) 'način rješavanja' and tač. e) 'u unutrašnjoj organizaciji'; čl. 26 st. 1 tač. i) ends with a full stop inside the list; čl. 24 st. 4 has no full stop.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-koncesijama-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 56/04 čl. 1: replace_paragraph čl. 31."
+  ],
+  "published": {
+    "issue": "32/02",
+    "date": "2002-11-07",
+    "source": "act list of Službeni glasnik BiH 32/02 on sluzbenilist.ba (gazette_toc.py, MH-305); the Commission's copy prints the gazette's page header 'Četvrtak, 7.novembra 2002. SLUŽBENI GLASNIK BiH Broj 32 - Strana 1221'"
+  }
+}

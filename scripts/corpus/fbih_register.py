@@ -65,16 +65,18 @@ def text_lines(raw: bytes) -> list[str]:
 ITEM = re.compile(r"^(\d{1,2}\)|[a-z]\)|-|–|•)\s")
 
 
-def unwrap(lines: list[str]) -> tuple[list[str], list[str]]:
+def unwrap(lines: list[str], numbers: bool = True) -> tuple[list[str], list[str]]:
     """Joins the lines a page breaks inside a sentence (<br> where the gazette wraps a line): a line that starts
     with a small letter, or with a number ("41. ovog zakona", "2.500,00 KM") after a line that ends with no
     punctuation (after "…nedopustiv," a line "4. u drugim slučajevima" is the next item). Not a line that starts as a
-    list item ("1) ", "a) ", a dash or bullet). Returns the lines and the joins made, for meta.json notes."""
+    list item ("1) ", "a) ", a dash or bullet). numbers=False joins only lines that start with a small letter: in a
+    list numbered "1." whose items end "… i" (Zakon o koncesijama 40/02, čl. 3, 6, 29) a number starts the next item.
+    Returns the lines and the joins made, for meta.json notes."""
     out: list[str] = []
     joins = []
     for line in lines:
         if out and not ITEM.match(line) and (re.match(r"[a-zčćžšđ]", line) or (
-                re.match(r"\d", line) and not re.search(r"[.:;!?,]$", out[-1]))):
+                numbers and re.match(r"\d", line) and not re.search(r"[.:;!?,]$", out[-1]))):
             joins.append(f"{out[-1][-25:]!r} / {line[:25]!r}")
             out[-1] = out[-1] + " " + line
         else:

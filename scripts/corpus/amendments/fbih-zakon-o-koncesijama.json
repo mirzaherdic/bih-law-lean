@@ -1,0 +1,17 @@
+[
+  {"op": "insert_paragraph", "by": "61/06 čl. 1", "article": "čl. 5", "after": 3, "expect": "Sporove koji nastanu",
+   "text": "U slučajevima kada Vlada Federacije odlučuje o dodjeli koncesije za određeno dobro na osnovu člana 6. ovog Zakona, a kada se to dobro nalazi u cijelosti ili pretežno na području jedne općine, odnosno kada se posljedice dodjele koncesije odnose pretežno na tu općinu, odluku iz stava 1. ovog člana donosi Vlada Federacije na prijedlog resornog ministra i uz prethodnu suglasnost općinskog vijeća lokalne zajednice na čijem području se dodjeljuje koncesija"},
+  {"op": "insert_paragraph", "by": "61/06 čl. 2", "article": "čl. 9", "after": 2, "expect": "Predsjedavajući i zamjenik",
+   "text": "Kada se pokreće postupak za dodjelu koncesija u skladu sa članom 5. stav 4. ovog Zakona, Komisija iz stava 1. ovog člana broji devet članova. Sedam članova Komisije su stalni članovi koji se imenuju u skladu sa članom 10. stav 1. ovog Zakona, a dva promjenljiva člana imenuje resorni ministar sa liste općinskog vijeća na čijoj teritoriji se nalazi predmet koncesije."},
+  {"op": "insert_paragraph", "by": "61/06 čl. 2", "article": "čl. 9", "after": 3, "expect": "Kada se pokreće",
+   "text": "Lista općinskog vijeća mora sadržavati najmanje šest istaknutih stručnjaka u lokalnoj sredini iz oblasti prava, ekonomije i inženjerstva i na njih se primjenjuju ograničenja predviđena u članu 10. st. 4., 5. i 7"},
+  {"op": "insert_paragraph", "by": "61/06 čl. 3", "article": "čl. 12", "after": 3, "expect": "Vlada Federacije utvrđuje visinu plaće",
+   "text": "Vlada Federacije utvrđuje visinu naknada i za promjenljive članove komisije iz lokalne zajednice"},
+  {"op": "replace", "by": "61/06 čl. 4", "article": "čl. 15", "paragraph": 1, "expect": "Sredstva za rad Komisije osiguravaju",
+   "old": "u Budžetu Federacije.", "new": "u Budžetu Federacije i budžetima općina iz kojih su imenovani promjenljivi članovi",
+   "inserts": ["i budžetima općina iz kojih su imenovani promjenljivi članovi"]},
+  {"op": "replace", "by": "61/06 čl. 5", "article": "čl. 21", "paragraph": 1, "expect": "Komisija, uz saglasnost Vlade Federacije, donosi pravila o:",
+   "old": "\n- sjednicama i broju članova Komisije koji će razmatrati zahtjev;\n",
+   "new": "\n- sjednicama i broju članova Komisije koji će razmatrati zahtjev;\n- utvrđuje način donošenja odluka komisije kada odlučuje u slučajevima predviđenim članom 5. stav 4.\n",
+   "inserts": ["- utvrđuje način donošenja odluka komisije kada odlučuje u slučajevima predviđenim članom 5. stav 4."]}
+]
