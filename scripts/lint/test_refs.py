@@ -29,6 +29,12 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("člana 289. stava 2., člana 290. stava 2. i člana 291. stava 2. ovog zakona")[0][1],
                          [{"art": ["289"], "par": ["2"]}, {"art": ["290"], "par": ["2"]}, {"art": ["291"], "par": ["2"]}])
 
+    def test_bare_number_after_parenthesised_paragraph_is_not_a_paragraph(self):
+        # FBiH Odluka o izračunavanju kapitala banke čl. 39 st. 4 (MH-322): "115." is an article, not st. 115
+        chains = parse("ne primjenjuju se član 114. stav (5) i 115. ove odluke.", title="Odluka o izračunavanju kapitala banke")
+        self.assertNotIn([{"art": ["114"], "par": ["5", "115"]}], [c[1] for c in chains])
+        self.assertEqual(parse("iz st. (1), (2) i (4) ovog člana")[0][1], [{"par": ["1", "2", "4"]}])
+
     def test_lower_level_repeated_keeps_article(self):
         self.assertEqual(parse("članom 179. stav 1. tačka 2) i stav 2. ovog zakona")[0][1],
                          [{"art": ["179"], "par": ["1"], "pt": ["2"]}, {"art": ["179"], "par": ["2"]}])
