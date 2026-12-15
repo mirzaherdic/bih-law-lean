@@ -25,7 +25,9 @@ Sources:
     Administration's consolidations of the laws were found to misapply some words, MH-291, MH-293); each act's notes
     say so. The Pravilnik o primjeni Zakona o porezu na dohodak is rebuilt instead (MH-295): the Tax Administration's
     copy of 48/21 with its seventeen amending rulebooks applied by amend.py (INCOME_AMENDMENTS), since its
-    consolidation was found wrong in many places.
+    consolidation was found wrong in many places. The Pravilnik o primjeni Zakona o porezu na dobit (PROFIT_ACT, MH-297)
+    stays the consolidation, compared provision by provision and corrected by an edit list checked against the acts in
+    PROFIT_CHECKED: its 88/16 is posted only in the Croatian edition, so a rebuild would mix editions.
   - RS: gazette pages of Službeni glasnik Republike Srpske posted by the Ministry of Finance (vladars.net
     .../mf/PAO/PublishingImages/Pages/default/ and .../mf/Documents/), read from the Wayback Machine since
     vladars.net does not answer from the runner. Each act is cut from its enacting sentence ('На основу члана …',
@@ -565,6 +567,129 @@ UREDBA_ACT = fbih_act(
 )
 
 
+# MH-297: the profit tax rulebook stays the Tax Administration's consolidation, corrected by an edit list, since its 88/16
+# is posted only in the Croatian edition (a rebuild would mix editions); the acts the corrections are checked against.
+PROFIT_CHECKED = [
+    {"act": act, "file": act.replace("/", "-") + ".pdf", "url": url} for act, url in [
+        ("88/16", PUFBIH + "cbc44-pravilnik-o-primjeni-zakona-o-porezu-na-dobit.pdf"),
+        ("94/19", PUFBIH + "919e8-izmjena-94-19.pdf"),
+        ("87/20", PUFBIH + "374b4-pravilnik-dobit.pdf"),
+        ("36/24", "https://pufbih.ba/v1/public/upload/zakoni/69fe8-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-primjeni-"
+                  "zakona-o-porezu-na-dobit-36-24.pdf"),
+        ("75/25", "https://ik.imagekit.io/9qcwbg8wl/Pravilnik_o_primjeni_Zakona_o_porezu_na_dobit_75-25_izm_7DoerJAmu.pdf"),
+    ]
+]
+PROFIT_OTHERS = [   # the other amending rulebooks, read for the comparison (11/17 is a scan without a text layer)
+    PUFBIH + "e80b5-izmjena-pravilnika-dobit-11-17.pdf",
+    PUFBIH + "71c74-izmjena-dobit-96-17.pdf",
+    PUFBIH + "e08e5-izmjena-33-22.pdf",
+    PUFBIH + "9976a-pravilnik-o-izmjeni-pravilnika-o-primjeni-zakona-o-porezu-na-dobit-84-24.pdf",
+    PUFBIH + "00583-pravilnik-o-izmjenama-i-dopunama-pravilnika-zakona-o-porezu-na-dobit-101-24_.pdf",
+    PUFBIH + "115dc-3840c-pravilnik-o-izmjeni-pravilnika-o-primjeni-zakona-o-porezu-na-dobit-43-25.pdf",
+    "https://pufbih.ba/v1/public/upload/zakoni/03062026izmjena%20Pravilnik%20o%20izmjeni%20i%20dopuni%20pravilnika%20o%20"
+    "primjeni%20zakona%20o%20porezu%20na%20dobit%20%20%2039-26.pdf",
+]
+PROFIT_ACT = fbih_act(
+    "pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
+    "Pravilnik o primjeni Zakona o porezu na dobit",
+    "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+    "Zakon o porezu na dobit (FBiH) čl. 60 st. 1",
+    "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20"
+    "dobit%2039-26.pdf",
+    "I. OSNOVNE ODREDBE", "Broj 05-02-6359/16",
+    [
+        "Bylaw of the Federal Minister of Finance under Zakon o porezu na dobit (FBiH) čl. 60 st. 1 (the enacting "
+        "sentence of 88/16 as posted by the Tax Administration), October 2016 (Broj 05-02-6359/16); in force on the "
+        "eighth day after publication (čl. 126).",
+        "Version: the Tax Administration's consolidation dated 3 June 2026, which lists 88/16 and eleven amending "
+        "rulebooks to 39/26.",
+        "Forms printed after čl. 126 are not ingested, nor the amending acts' changes to them (11/17 čl. 1, 84/24 čl. 1, "
+        "75/25 čl. 1 and 39/26 čl. 1 replace forms named in čl. 1 st. 2 and change no words of the text), nor the "
+        "amending acts' own final articles on entry into force.",
+        "Compared (MH-297) provision by provision with the Tax Administration's copies of 88/16 and of the eleven "
+        "amending rulebooks (API entry 'Z2 - Porez na dobit', 'pravilnici', fields 'prociscena' and 'dopune'; source_urls). "
+        "Its 88/16 ('Bosnian' and 'Croatian' files, the same PDF) is the **Croatian edition** ('Na temelju', 'osobe', "
+        "'gospodarska društva', 'člankom', 'obveza'), while the consolidation and every amending act are in the Bosnian "
+        "edition; outside the amended provisions the two texts agree word for word once the words the two editions "
+        "print differently are set aside (osnovi/osnovu, člankom/članom, obveza/obaveza, izravno/direktno, "
+        "gospodarska/privredna, gospodarstvenik/privrednik, bilanca/bilans, iznimkom/izuzetkom, izvješće/izvještaj and "
+        "the like; the Bosnian edition keeps 'osoba', 'razdoblje', 'ovoga'), except čl. 26 (below). The Bosnian 88/16 "
+        "was not found (the Tax Administration's older file names, Wayback CDX of pufbih.ba, lead to the same PDF; the "
+        "gazette needs a subscription; the Federal Ministry of Finance posts no rulebook), so the Bosnian wording of "
+        "the provisions no amending act wrote is the consolidation's, checked only against the Croatian edition. That "
+        "is also why the act stays the consolidation, corrected by an edit list, and is not rebuilt from 88/16: a "
+        "rebuild would put Bosnian amendments into a Croatian base. The API links 96/17 to the file of 11/17; the Tax "
+        "Administration's own copy of 96/17 (71c74-izmjena-dobit-96-17.pdf, the same file under two other names, found "
+        "through the Wayback CDX and still served) was read. 11/17 is a scan without a text layer; its four pages of "
+        "text were read as page images, and the provisions it wrote (čl. 1 st. 2, 38, 89 st. 2 tač. a), 92 st. 2 tač. a), "
+        "107 st. 3 tač. 9), 110, 118 st. 4) compared by eye. The amending acts' instructions were each checked against "
+        "the consolidation, also where a later act replaced the provision again.",
+        "Corrections (MH-297; edits in scripts/corpus/amendments/fbih-pravilnik-o-primjeni-zakona-o-porezu-na-dobit.json): "
+        "the consolidation is wrong in eight places, each checked on its page image (so they are not text-layer "
+        "errors): čl. 4 tač. j) ends with the closing quotation mark of 75/25 čl. 2; čl. 26 prints st. 9 as '9)' at the "
+        "end of st. 8 (88/16 prints '(9)'; split off); čl. 47 st. 5 reads 'Zakona o provrednim društvima' with curly "
+        "quotation marks (94/19 čl. 3: 'privrednim'); čl. 89 st. 2 tač. a) ends with a full stop 11/17 čl. 3 does not "
+        "print; čl. 105 st. 2 tač. d) lacks the full stop of 87/20 čl. 8; čl. 107 st. 3 tač. 9) ends 'C2..' (11/17 čl. 5: "
+        "'C2.'); čl. 110 st. 3 and 4 read 'OP-820' where 11/17 čl. 6 prints 'OP 820'; čl. 114 prints st. 4 as '4)' at the "
+        "end of st. 3 (36/24 čl. 11 prints '(4)'; split off). The corrections from 11/17 are checked by eye (no text "
+        "layer); the others against the text of 88/16, 94/19, 87/20, 36/24 and 75/25.",
+        "Readings (MH-297), kept as the consolidation prints them: 11/17 čl. 4 replaces čl. 92 st. 2 tač. a) (the "
+        "investment data with its points 1) to 5)) by the balance sheet data, so tač. a) and b) now both name 'podatke "
+        "iz bilansa stanja' (b) as 88/16 prints it, with 'Bilansstanja'); in čl. 89 the same change was made to tač. "
+        "a), which there held the balance sheet data, so 11/17 probably meant tač. b) of čl. 92, but it says a). 33/22 "
+        "čl. 2 and 3 print čl. 41 st. 7 as '7)' and čl. 42 st. 2 as '2)', so those paragraphs stay inside st. 6 and st. 1 "
+        "as printed. 36/24 čl. 5 ends čl. 108 st. 5 with 'kvalificirane elektronske.' (no 'potvrde') and čl. 15 names "
+        "'Obrazac PE-807' in čl. 118 st. 6 (a form of čl. 117); kept. 75/25 čl. 6 adds 'ili na daljinu' after "
+        "'elektronskim putem' in čl. 62 st. 3, which prints 'elektroničkim putem'; added there. 75/25 čl. 7 adds st. (2) "
+        "to čl. 95, whose text 88/16 does not number; the consolidation labels it '(1)'. 101/24 and 43/25 change the "
+        "date '1.1.2025.' in eleven paragraphs where 36/24 wrote '01.01.2025.'; the date is changed (now '1.1.2026.'). "
+        "87/20 čl. 11 and 12 replace words in čl. 108 st. 1 and 109 st. 1 by 'Poreznoj upravi elektronskim putem.' and "
+        "36/24 čl. 5 and 6 delete 'elektronskim putem.' again; the sentences end with the full stop they had. 96/17 "
+        "deletes čl. 121 st. 2; st. 1 keeps its number. The page images show text that the PDF text layer of 36/24 "
+        "drops at the foot of three columns (čl. 94 st. 4, 108 st. 5, 110 st. 7); the consolidation has it.",
+        "Not compared word for word: the consolidation's line breaks inside paragraphs, and spaces around hyphens in "
+        "form numbers ('PP- 803', 'PG- 809'). Kept: čl. 107 st. 3 tač. 8) ends with a full stop the Croatian 88/16 does "
+        "not print (the Bosnian edition may print it).",
+        FBIH_TOC.format("exactly these eleven amending rulebooks and nothing later (36/24 is listed under the "
+                        "Government of FBiH as issuing body)"),
+    ],
+    PROFIT_OTHERS,
+    source=("Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF "
+            "with a text layer, listed by its API (" + PUFBIH_API + ", entry 'Z2 - Porez na dobit', 'pravilnici', field "
+            "'main'), corrected by scripts/corpus/tax_bylaws.py after a comparison with the original and amending "
+            "rulebooks (MH-297, below). Gazette pages of Službene novine FBiH need a subscription. Footnotes of the PDF "
+            "(which amending act changed a provision) are dropped by pdf_text.py."),
+    amendments=PROFIT_CHECKED,
+    corrections=[("Ukupna aktiva oznake AOP", "Ukupna aktiva oznake AOP 067",
+                  "čl. 92 st. 2 tač. b): the number stands alone at the top of a column, and pdf_text.py drops it as a "
+                  "page number")],
+    parts=[("čl. 72", "čl. 75", "II. UTVRĐIVANJE POREZNE OSNOVICE / I. Statusne promjene",
+            "the sub-title 'I. Statusne promjene' follows 'H. Porezno konsolidiranje' in chapter II; the splitter reads "
+            "the letter I as the Roman numeral of a chapter")],
+    continuations=[
+        r"^Zakona\b",   # after 'člana 6.' / 'člana 11.' at a line end
+        r"^Izjava o obračunatom porezu na isplaćene dividende",
+        r"^CD, USB, DVD i drugi prenosivi uređaji\)",
+        r"^b\) ovoga člana\.$",
+        r"^Izvještaja o novčanim tokovima sačinjenog",
+        r"^\(4\) Zakona, ili izvrši isplatu dividende",
+        r"^\(2\) i \(4\) Zakona, gubi pravo na porezni poticaj",
+        r"^- Obrazac PP-801 se sastoji",
+        r"^- dobit poslovne godine, porezna osnovica",
+        r"^– u zavisnosti od predznaka \(\+/-\) utvrđenog iznosa, na poziciji rednog broja 1\.",
+        r"^Kapitalni (dobici|gubici) iz bilansa stanja - ",
+        r"^ILI POREZNI GUBITAK (PRIJE|POSLIJE) TRANSFERNIH$",
+        r"^CIJENA - ",
+        r"^Oporeziva dobit (prije transfernih cijena - iznos|– iznos)",
+        r"^- saglasno odgovarajućim odredbama Zakona i Pravilnika iz člana 46\.",
+        r"^Uklanjanje dvostrukog oporezivanja ukoliko je iskazana",
+        r"^72\. Oporeziva dobit\.$",
+        r"^114\. i 115\. ovoga Pravilnika",
+        r"^38\. stav \(2\) Zakona i usluge",
+    ],
+)
+
+
 ACTS = [
     {
         "jurisdiction": "state",
@@ -641,27 +766,7 @@ ACTS = [
     REGISTRATION_ACT,
     FBIH_ID_ACT,
     UREDBA_ACT,
-    fbih_act(
-        "pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
-        "Pravilnik o primjeni Zakona o porezu na dobit",
-        "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, "
-        "39/26",
-        "Zakon o porezu na dobit (FBiH) čl. 60 st. 1",
-        "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20"
-        "dobit%2039-26.pdf",
-        "I. OSNOVNE ODREDBE", "Broj 05-02-6359/16",
-        [
-            "Bylaw of the Federal Minister of Finance under Zakon o porezu na dobit (FBiH) čl. 60 st. 1 (the enacting "
-            "sentence of 88/16 as posted by the Tax Administration), October 2016 (Broj 05-02-6359/16); in force on the "
-            "eighth day after publication (čl. 126).",
-            "Version: the Tax Administration's consolidation dated 3 June 2026, which lists 88/16 and eleven amending "
-            "rulebooks to 39/26.",
-            "Forms printed after čl. 126 are not ingested.",
-            FBIH_TOC.format("exactly these eleven amending rulebooks and nothing later (36/24 is listed under the "
-                            "Government of FBiH as issuing body)"),
-        ],
-        [PUFBIH + "cbc44-pravilnik-o-primjeni-zakona-o-porezu-na-dobit.pdf"],
-    ),
+    PROFIT_ACT,
     fbih_act(
         "pravilnik-o-transfernim-cijenama",
         "Pravilnik o transfernim cijenama",
@@ -909,7 +1014,18 @@ def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     for first in act.get("joins", []):
         i = unique(act, lines[:-1], lambda line: line.startswith(first), f"join {first!r}")
         lines[i:i + 2] = [lines[i] + " " + lines[i + 1]]
+    continued = []   # lines the source breaks off a sentence, appended to the line above (MH-297)
+    for pattern in act.get("continuations", []):
+        hits = [i for i, line in enumerate(lines) if i and re.match(pattern, line)]
+        if not hits:
+            raise SystemExit(f"{act['slug']}: continuation {pattern!r} matches no line")
+        for i in reversed(hits):
+            continued.append(f"'{lines[i][:30]}'")
+            lines[i - 1:i + 1] = [lines[i - 1] + " " + lines[i]]
     lines, joined = lb.join_continuations(lines)
+    if continued:
+        notes.append(f"Lines appended to the line above (a sentence broken before a word that the splitter would read as "
+                     f"a new line, paragraph or list item, {len(continued)}): " + "; ".join(reversed(continued)) + ".")
     joined += [f"'{first[:30]}' + the next line" for first in act.get("joins", [])]
     if joined:
         notes.append(f"Lines joined (a paragraph broken in the source, {len(joined)}): " + "; ".join(joined) + ".")
@@ -930,6 +1046,11 @@ def build(act: dict, offline: bool) -> None:
             a["section"] = title
         notes.append(f"The sub-title '{title}' (over {first}–{last}) ends with a full stop, which the splitter reads as "
                      "text; it is recorded as those articles' section title.")
+    for first, last, part, why in act.get("parts", []):   # division titles the splitter misreads (MH-297)
+        ids = [a["article"] for a in articles]
+        for a in articles[ids.index(first):ids.index(last) + 1]:
+            a["part"] = part
+        notes.append(f"Division title of {first}–{last} set to '{part}' ({why}).")
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
