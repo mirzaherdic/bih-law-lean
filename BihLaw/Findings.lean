@@ -73,10 +73,15 @@ import BihLaw.Findings.Bih0073
 import BihLaw.Findings.Bih0074
 import BihLaw.Findings.Bih0074CrossCheck
 import BihLaw.Findings.Bih0075
+import BihLaw.Findings.Bih0075CrossCheck
 import BihLaw.Findings.Bih0076
+import BihLaw.Findings.Bih0076CrossCheck
 import BihLaw.Findings.Bih0077
+import BihLaw.Findings.Bih0077CrossCheck
 import BihLaw.Findings.Bih0078
+import BihLaw.Findings.Bih0078CrossCheck
 import BihLaw.Findings.Bih0079
+import BihLaw.Findings.Bih0079CrossCheck
 
 /-!
 # BihLaw.Findings
