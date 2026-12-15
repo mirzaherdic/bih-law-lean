@@ -1,0 +1,24 @@
+{
+  "title": "Pravilnik o mišljenjima Porezne uprave",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 32/24, 67/24",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/0a45d-pravilnik-o-misljenjima-porezne-uprave-preciscen.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/02f2d-pravilnik-o-izmjeni-pravilnika-misljenjima-porezne-uprave-67-24a.pdf"
+  ],
+  "fetched_at": "2026-12-15T04:17:47Z",
+  "consolidated": false,
+  "articles": 36,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance on the Tax Administration's opinions (advance, general and specific tax opinions, answers to questions; čl. 2 names the EU directive it is aligned with), April 2024 (Broj 05-02-02-536/24-1); in force on the day after publication, applied from 1 June 2024 (čl. 36). It repealed the Pravilnik o uslovima, postupku i naknadama za mišljenja Porezne uprave (54/03; čl. 35). The Tax Administration's copy prints no enacting sentence.",
+    "Base text: the Tax Administration of FBiH's copy of 32/24 (PDF with a text layer, listed by its API, https://pufbih.ba/api/regulations/public/all, entry 'Z1 - Zakon o Poreznoj upravi Federacije BiH', 'pravilnici', field 'prociscena', which despite the name holds the original rulebook). Not the gazette page: gazette pages of Službene novine FBiH need a subscription, and neither the Government of FBiH's register of laws nor the Federal Ministry of Finance (fmf.gov.ba, 'Propisi', 2026-12-15) posts the rulebook. Not compared with the gazette page.",
+    "Not an official consolidated text: 32/24 with the Pravilnik o izmjeni (67/24, August 2024, Broj 05-02-2-536/24-6; the Tax Administration's copy, same API entry, field 'dopune'), whose only change (čl. 1) replaces the form 'Obrazac ZM - Zahtjev za prethodno porezno mišljenje' named in čl. 1 st. 2 by a new form of the same name; no word of the text changes. The Tax Administration's consolidation (https://www.pufbih.ba/v1/public/upload/zakoni/0a45d-pravilnik-o-misljenjima-porezne-uprave-preciscen.pdf) was compared line by line (MH-298): it prints the text of 32/24 word for word.",
+    "Kept as printed: čl. 3 tač. a) 'I 44/22'; čl. 8 tač. d) 'koje su s dogodile'.",
+    "The form ZM (čl. 1 st. 2, as replaced by 67/24) is not ingested.",
+    "Amendments: the act lists of Službene novine FBiH 2016–2026 on sluzbenilist.ba (gazette_toc.py, MH-298, read 2026-12-15; 1,123 issues; 5 issues list no act and were not checked: 2018/090, 2019/059 and 061, 2022/004 and 005) show 32/24 and 67/24 and no other act of this title.",
+    "Lines appended to the line above (a sentence broken before a word that the splitter would read as a new line, paragraph or list item, 8): 'ŠIFRA OPĆINE: 077'; 'ŠIFRA OPĆINE: 077'; 'BUDŽETSKA ORGANIZACIJA: 160300'; 'BUDŽETSKA ORGANIZACIJA: 160300'; '698, Union banka d.d. Sarajevo'; '698, Union banka d.d. Sarajevo'; '- Odsjek za porezna mišljenja '; '- Odsjek za porezna mišljenja '.",
+    "Lines joined (a paragraph broken in the source, 4): 'ranje, doprinos za zdravstveno' + 'osiguranje i doprinos za osigu'; 'igovore i postupke koji su već' + 'pokrenuti prije podnošenja zah'; 'mišljenja i edukaciju je dužan' + 'izvršiti provjeru da li su od '; '(2) Sastavni dio ovog pravilni' + the next line."
+  ]
+}

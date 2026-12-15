@@ -27,11 +27,14 @@ Sources:
     copy of 48/21 with its seventeen amending rulebooks applied by amend.py (INCOME_AMENDMENTS), since its
     consolidation was found wrong in many places. The Pravilnik o primjeni Zakona o porezu na dobit (PROFIT_ACT, MH-297)
     stays the consolidation, compared provision by provision and corrected by an edit list checked against the acts in
-    PROFIT_CHECKED: its 88/16 is posted only in the Croatian edition, so a rebuild would mix editions.
+    PROFIT_CHECKED: its 88/16 is posted only in the Croatian edition, so a rebuild would mix editions. MH-298: the
+    forced-collection rulebook (COLLECTION_ACT) likewise (50/02 and 54/03 are Croatian); the other Tax Administration
+    rulebooks and the Government's travel Uredba are rebuilt from the originals.
   - RS: gazette pages of Službeni glasnik Republike Srpske posted by the Ministry of Finance (vladars.net
     .../mf/PAO/PublishingImages/Pages/default/ and .../mf/Documents/), read from the Wayback Machine since
     vladars.net does not answer from the runner. Each act is cut from its enacting sentence ('На основу члана …',
-    kept as the entry "preambula") to its signature line ('Број: …'), as in labour_bylaws.py.
+    kept as the entry "preambula") to its signature line ('Број: …'), as in labour_bylaws.py. MH-298: rs_mf() builds
+    the Wayback URL of a file in the PAO folder from its name; amending rulebooks posted there are applied by amend.py.
 
 Forms and annexes (obrasci, prilozi, anexi with instructions for filling in forms) printed after an act's last article
 are not ingested; each act's notes say so. --offline re-splits the originals already downloaded to
@@ -43,6 +46,7 @@ import json
 import re
 import sys
 import unicodedata
+import urllib.parse
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -59,6 +63,9 @@ RS_MF_PAO = RS_MF + "PAO/PublishingImages/Pages/default/"
 # The Tax Administration's footnotes on the dates of the amending rulebooks ('1 Objavljen u "Službenim novinama
 # Federacije BiH" 15.12.2023. godine – stupio na snagu …'), which pdf_text.py leaves in the text of the first page.
 FBIH_FOOTNOTE = re.compile(r"^\d{1,2} Objavljen ")
+# List items labelled with lower-case Roman numerals ('ii) ne postoji obračun …'), which fetch_act.LIST_ITEM and
+# labour_bylaws.LIST_ITEM do not all know (MH-298).
+ROMAN_ITEM = re.compile(r"^(i{1,3}|iv|vi{0,3}|ix|x)\)\s")
 
 STATE_SOURCE = ("Text: the act page of Službeni glasnik BiH on sluzbenilist.ba (free HTML). sluzbenilist.ba says the act "
                 "'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku'); the Latin text on the page is "
@@ -324,10 +331,10 @@ INCOME_ACT = fbih_act(
 )
 
 def rs_act(slug: str, title: str, gazette: str, law: str, snapshot: str, url: str, start: str, end: str,
-           notes: list[str], **extra) -> dict:
+           notes: list[str], no_list: str = RS_NO_LIST, **extra) -> dict:
     act = {"jurisdiction": "rs", "slug": slug, "title": title, "gazette": gazette, "law": law,
            "url": WAYBACK.format(snapshot, url), "start": start, "end": end,
-           "notes": notes[:1] + [RS_SOURCE] + notes[1:] + [RS_NO_LIST]}
+           "notes": notes[:1] + [RS_SOURCE] + notes[1:] + [no_list]}
     act.update(extra)
     return act
 
@@ -690,6 +697,347 @@ PROFIT_ACT = fbih_act(
 )
 
 
+# MH-298: the forced-collection rulebook stays the Tax Administration's consolidation, corrected by an edit list: its
+# copies of 50/02 and 54/03 are the Croatian edition ('Članak', 'prisilne', 'obveza'), so a rebuild would mix editions.
+FBIH_SCAN_2016 = ("Amendments: the act lists of Službene novine FBiH 2016–2026 on sluzbenilist.ba (gazette_toc.py, MH-298, "
+                  "read 2026-12-15; 1,123 issues; 5 issues list no act and were not checked: 2018/090, 2019/059 and 061, "
+                  "2022/004 and 005) show {}.")
+COLLECTION_CHECKED = [
+    {"act": act, "file": act.replace("/", "-") + ".pdf", "url": PUFBIH + name} for act, name in [
+        ("50/02", "3f33d-pravilnik-o-procedurama-prisilne-naplate-50_02.pdf"),
+        ("54/03", "1e0d3-pravilnik-o-izmjeni-prav-procedure-prin-naplate.pdf"),
+        ("31/11", "3d230-pravilnik-o-dopuni-pravilnika-31_11-bs.pdf"),
+        ("38/16", "6ed01-pravilnik-o-izmjenama-i-dopuni-pravilnika-o-procedurama-prinudne-naplate-poreznih-obveza-38-16.pdf"),
+        ("69/17", "826b5-prisilna_izmjena.pdf"),
+        ("18/21", "575a4-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-procedurama-prinudne-naplate.pdf"),
+        ("30/24", "a6919-pravilnik-o-izm-i-dop-pravilnka-o-procedurama-prinudne-nap-30-24.pdf"),
+        ("27/25", "82cca-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-procedurama-prinudne-naplate-poreznih-obaveza-27-25.pdf"),
+    ]
+]
+COLLECTION_ACT = fbih_act(
+    "pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza",
+    "Pravilnik o procedurama prinudne naplate poreznih obaveza",
+    "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
+    "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine čl. 95, with čl. 43 st. 1",
+    PUFBIH + "5c793-pravilnik-o-procedurama-prinudne-naplate-preciscen-27.pdf",
+    "I - OPŠTE ODREDBE", "Broj 05-02-9413/02",
+    [
+        "Bylaw of the Federal Minister of Finance on the procedures of enforced collection of tax debts (Zakon o Poreznoj "
+        "upravi Federacije BiH čl. 95, with čl. 43 st. 1, 44 st. 2, 49 st. 2, 52 st. 7, 54–57 and 62 by the enacting "
+        "sentence of 50/02), 9 October 2002 (Broj 05-02-9413/02); Službene novine Federacije BiH 50/02. In force on the "
+        "eighth day after publication (čl. 93). The consolidation prints neither the enacting sentence nor the signature.",
+        "Compared (MH-298) with the Tax Administration's copies of 50/02 and of the seven amending rulebooks (same API "
+        "entry, 'Z1 - Zakon o Poreznoj upravi Federacije BiH', 'pravilnici', fields 'prociscena' and 'dopune'; all with a "
+        "text layer; source_urls). Its 50/02 and 54/03 are the **Croatian edition** ('Članak', 'prisilne naplate', "
+        "'obveza', 'osoba', 'sukladno'), the later acts Bosnian, and the consolidation is Bosnian throughout; so the act "
+        "stays the consolidation, corrected where the comparison shows it wrong, and is not rebuilt (a rebuild would put "
+        "Bosnian amendments into a Croatian base). Article by article, outside the amended provisions the consolidation "
+        "says what 50/02 says once edition wording is set aside (prinudne/prisilne, obaveza/obveza, lice/osoba, u skladu "
+        "sa/sukladno, period/razdoblje, stav/stavak, ratama/obrocima, …). Differences that may be edition wording or "
+        "slips of the consolidation, kept as the consolidation prints them since no Bosnian copy of 50/02 was found: čl. 1 "
+        "'plaćanja u ratama' (50/02 'plaćanja duga u obrocima'); čl. 28 st. 1 tač. 5) '(patenti, licence i sl.)' (50/02 "
+        "'(prava, licence i sl.)'); čl. 42 st. 3 'obuhvataju' (50/02 'obuhvata'); čl. 82 st. 3 tač. 3) ends with ';' "
+        "(50/02 '.'); a few commas.",
+        "The amended provisions agree with the amending acts (31/11, 38/16, 69/17, 18/21, 30/24 and 27/25 compared word "
+        "by word; 54/03, Croatian, compared by content: čl. 18 st. 2, čl. 47 st. 1–3, čl. 50, čl. 51 st. 2 and 3, čl. 52, "
+        "čl. 53 st. 1 and 2), except where the edit list corrects them (below). 54/03 čl. 4 replaced čl. 49, which 30/24 "
+        "replaced again; 54/03 čl. 3 inserted a st. 2 into čl. 48, which 30/24 replaced as a whole.",
+        "Corrections (edit list scripts/corpus/amendments/fbih-pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza"
+        ".json): čl. 4 ends '(u daljem tekstu: glavni dužni' in the consolidation (the PDF itself cuts the word); "
+        "'glavni dužnik).' as 50/02 prints it. čl. 48: the consolidation prints the article 30/24 čl. 3 wrote without "
+        "its paragraph numbers (1)–(7); replaced by 30/24's text. Full stops the amending acts print and the "
+        "consolidation drops or turns into a semicolon: čl. 17 st. 3 (69/17), čl. 38 st. 3 tač. 2) (30/24), čl. 53 st. 1 "
+        "(54/03), čl. 64 st. 6 tač. 5) (18/21). čl. 52 st. 5 tač. 2. (38/16 čl. 3) is printed '2. 2. rate … Zakona;'; "
+        "38/16 prints '2. rate se izmiruju u skladu sa članom 39. Zakona' with no semicolon (kept so). Paragraphs the "
+        "consolidation breaks in two are joined, each checked against the act that wrote it: čl. 49 st. 4 (30/24), čl. 65 "
+        "st. 5 (50/02) and st. 6 (18/21), čl. 67 st. 5 tač. 2) and čl. 74 st. 1 tač. 1) (50/02).",
+        "Readings: the act does not number the paragraphs of the articles 50/02 wrote; each paragraph of the consolidation "
+        "is one entry (line_paragraphs), as the amending acts count them (18/21 names čl. 64 st. (6) tačka 5), čl. 65 st. "
+        "(4) and (6), čl. 69 st. (9); 69/17 čl. 17 st. (3)). Articles written by amending acts print numbered paragraphs "
+        "(čl. 17 st. (3) only, čl. 48, 49, 76–78, 83–86). 69/17 writes 'prisline naplate' in čl. 17 st. 3, kept. 54/03 and "
+        "the consolidation print 'l,000.000,00 KM' with a letter l in čl. 47 st. 2, kept. Sub-items 'i)' to 'v)' (čl. 20, "
+        "55, 74) are lines of the paragraph they belong to; čl. 55 st. 1 prints 'iii)' inside the line of 'ii)', as 50/02 "
+        "does. čl. 36 st. 5 prints the content of the order as one line, its indents ('alineje') separated by semicolons, "
+        "as 50/02 does.",
+        "The form of the decision on collection from bank accounts (čl. 35 st. 6, 'u prilogu ovog pravilnika') is not "
+        "ingested.",
+        FBIH_SCAN_2016.format("the amending rulebooks 38/16, 69/17 (dopuna), 18/21, 30/24 and 27/25 and no other act of "
+                              "this title; 50/02, 54/03 and 31/11 predate the lists read"),
+    ],
+    [],
+    source=("Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija', "
+            "Bosnian), PDF with a text layer, listed by its API (" + PUFBIH_API + ", entry 'Z1 - Zakon o Poreznoj upravi "
+            "Federacije BiH', 'pravilnici', field 'main'), corrected by scripts/corpus/tax_bylaws.py after a comparison "
+            "with the original and amending rulebooks (MH-298, below). Gazette pages of Službene novine FBiH need a "
+            "subscription. Footnotes of the PDF (when the last two amending acts were published) are dropped."),
+    amendments=COLLECTION_CHECKED,
+    layout={"line_paragraphs": True},
+    roman_items=True,
+    move=[("Član 3.", "I - OPŠTE ODREDBE", "Član 5.",
+           "the consolidation draws čl. 3 and 4 at the top of its first page, before the chapter title and čl. 1 and 2"),
+          ("Garancija se vraća ili razdužuje", "IX - ŽALBE", "X - ZAVRŠNE RADNJE",
+           "the consolidation prints this sentence as the last paragraph of čl. 89, before the title of chapter IX; 50/02 "
+           "prints it as the last paragraph of čl. 90 ('… rješenje se odmah izvršava.Garancija se vraća ili razdužuje …', "
+           "then 'X - ZAVRŠNE RADNJE'), and no amending act touched čl. 89 or 90")],
+    corrections=[("2. 2. rate se izmiruju", "2. rate se izmiruju",
+                  "čl. 52 st. 5: the consolidation prints the number of the point 38/16 čl. 3 inserted twice"),
+                 ("u ovom članu,sa poreznim", "u ovom članu, sa poreznim", "a missing space; 31/11 prints 'članu, sa'"),
+                 ("stu pa na snagu", "stupa na snagu", "a space inside a word, as 31/11 prints it"),
+                 ("za pe riod do okončanja", "za period do okončanja", "a space inside a word, as 31/11 prints it")],
+    parts=[(first, last, "II - POSTUPAK PODUZIMANJA MJERA PRINUDNE NAPLATE DUGA I USLOVI ZA NJIHOVU PRIMJENU / " + sub,
+            "a numbered sub-title of chapter II; the splitter reads it as a chapter of its own")
+           for first, last, sub in [("čl. 17", "čl. 25", "II - 1 POKRETANJE POSTUPKA PRINUDNE NAPLATE"),
+                                    ("čl. 26", "čl. 46", "II - 2 PLJENIDBA IMOVINE")]]
+          + [(first, last, "IV - SKLADIŠTENJE I PRODAJA ZAPLIJENJENE IMOVINE / IV - 1 PRODAJA ZAPLIJENJENE IMOVINE" + sub,
+              "a sub-title of chapter IV and its unnumbered sub-titles in capitals; the splitter reads each as a chapter")
+             for first, last, sub in [("čl. 62", "čl. 62", ""), ("čl. 63", "čl. 67", " / AUKCIJA"),
+                                      ("čl. 68", "čl. 70", " / DIREKTNA PRODAJA"), ("čl. 71", "čl. 71", " / PRODAJA NA LICITACIJI"),
+                                      ("čl. 72", "čl. 73", " / POSTUPAK NAKON PRODAJE"), ("čl. 74", "čl. 75", " / TROŠKOVI ZAPLJENE")]]
+          + [("čl. 83", "čl. 86", "VII - KRITERIJI ZA ODREĐIVANJE DA LI DALJNJA NASTOJANJA NAPLATE POREZNE OBAVEZE IMAJU ILI "
+              "NEMAJU SMISLA / VII - 1 NELIKVIDNOST DUŽNIKA", "a numbered sub-title of chapter VII")],
+    replace_lines=[
+        ("4) prerađene proizvode, sirovine i uplaćuje na propisani račun dužnih", "4) prerađene proizvode, sirovine i",
+         "čl. 42 st. 3 tač. 4) and the end of a sentence of čl. 44 are drawn on the same two lines (two columns); "
+         "50/02 prints 'sirovine i poluproizvode;' and 'isti uplaćuje na propisani račun dužnih prihoda.'"),
+        ("poluproizvode; prihoda.", "poluproizvode;", "the same two lines"),
+        ("Prihodi i dužnikov prihod od zakupnine plijene se dostavljanjem naloga za zapljenu dužniku i isplatiocu "
+         "primanja. Isplatilac primanja zadržava novac i isti",
+         "Prihodi i dužnikov prihod od zakupnine plijene se dostavljanjem naloga za zapljenu dužniku i isplatiocu "
+         "primanja. Isplatilac primanja zadržava novac i isti uplaćuje na propisani račun dužnih prihoda.",
+         "the end of the sentence, drawn in čl. 42 (above)"),
+        ("III - ODGO\\ENO PLAĆANJE I", "III - ODGOĐENO PLAĆANJE I",
+         "'\\' for 'Đ', a character of the old YU font"),
+    ],
+    joins=["Služba za prinudnu naplatu (u daljem tekstu:",
+           "Plaćanje poreznih obaveza primarno se vrši putem banke",
+           "Postupak prinudne naplate obustavlja se i u slučaju kada je osigurano",
+           "Stopa zatezne kamate propisana je Zakonom",
+           "(4) Garancija banke se dostavlja Poreznoj upravi",
+           "Kupac imovine u roku od pet dana uplaćuje razliku",
+           "Depoziti se mogu uplatiti u gotovom novcu do 5.000 KM",
+           "5) Pravnu obavezu da se položi depozit",
+           "2) traži od kupaca na aukciji da izvrše plaćanje",
+           "1) Naknada za pomoć od strane firmi"],
+    continuations=[r"^Zakona\b"],
+)
+
+
+OPINIONS_ACT = fbih_act(
+    "pravilnik-o-misljenjima-porezne-uprave",
+    "Pravilnik o mišljenjima Porezne uprave",
+    "Službene novine Federacije BiH 32/24, 67/24",
+    "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine čl. 7 (not stated in the source, which prints no enacting "
+    "sentence)",
+    PUFBIH + "9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+    "I. OPĆE ODREDBE", "Broj 05-02-02- 536/24-1",
+    [
+        "Bylaw of the Federal Minister of Finance on the Tax Administration's opinions (advance, general and specific "
+        "tax opinions, answers to questions; čl. 2 names the EU directive it is aligned with), April 2024 (Broj 05-02-02-536/24-1); in force on the day after publication, applied from 1 June 2024 (čl. 36). It "
+        "repealed the Pravilnik o uslovima, postupku i naknadama za mišljenja Porezne uprave (54/03; čl. 35). The Tax "
+        "Administration's copy prints no enacting sentence.",
+        "Not an official consolidated text: 32/24 with the Pravilnik o izmjeni (67/24, August 2024, Broj 05-02-2-536/24-6; "
+        "the Tax Administration's copy, same API entry, field 'dopune'), whose only change (čl. 1) replaces the form "
+        "'Obrazac ZM - Zahtjev za prethodno porezno mišljenje' named in čl. 1 st. 2 by a new form of the same name; no word "
+        "of the text changes. The Tax Administration's consolidation (" + PUFBIH + "0a45d-pravilnik-o-misljenjima-porezne-"
+        "uprave-preciscen.pdf) was compared line by line (MH-298): it prints the text of 32/24 word for word.",
+        "Kept as printed: čl. 3 tač. a) 'I 44/22'; čl. 8 tač. d) 'koje su s dogodile'.",
+        "The form ZM (čl. 1 st. 2, as replaced by 67/24) is not ingested.",
+        FBIH_SCAN_2016.format("32/24 and 67/24 and no other act of this title"),
+    ],
+    [PUFBIH + "0a45d-pravilnik-o-misljenjima-porezne-uprave-preciscen.pdf",
+     PUFBIH + "02f2d-pravilnik-o-izmjeni-pravilnika-misljenjima-porezne-uprave-67-24a.pdf"],
+    source=FBIH_ORIGINAL_SOURCE.format("32/24", "Z1 - Zakon o Poreznoj upravi Federacije BiH"),
+    consolidated=False,
+    joins=["(2) Sastavni dio ovog pravilnika jeste Obrazac ZM"],
+    continuations=[r"^- Odsjek za porezna mišljenja i edukaciju\.$", (r"^698, Union banka", ""),
+                   (r"^BUDŽETSKA ORGANIZACIJA: 1603001$", "\n"), (r"^ŠIFRA OPĆINE: 077$", "\n")],
+)
+REFUND_ACT = fbih_act(
+    "pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata",
+    "Pravilnik o postupku povrata preplaćenih javnih prihoda i obračunu zatezne kamate u postupcima povrata",
+    "Službene novine Federacije BiH 68/26",
+    "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine (not stated in the source, which prints no enacting sentence)",
+    "https://pufbih.ba/v1/public/upload/zakoni/11092026%20Pravilnik%20o%20postupku%20povrata%20prepla%C4%87enih%20javnih"
+    "%20prihoda%20i%20obra%C4%8Dunu%20zatezne%20kamate...68-26.pdf",
+    "I. OPĆE ODREDBE", "Broj 05-02-2-6012/26-1",
+    [
+        "Bylaw of the Federal Minister of Finance on the refund of overpaid public revenues within the Tax "
+        "Administration's competence and the default interest in refund procedures, July 2026 (Broj 05-02-2-6012/26-1); "
+        "in force on the day after publication (čl. 28).",
+        FBIH_SCAN_2016.format("68/26 (2. 9. 2026) and no amending act"),
+    ],
+    [],
+    source=("Text: the Tax Administration of FBiH's copy of 68/26 (PDF with a text layer, listed by its API, " + PUFBIH_API
+            + ", entry 'Z1 - Zakon o Poreznoj upravi Federacije BiH', 'pravilnici', field 'main'); not the gazette page, "
+            "which needs a subscription; not compared with it. It prints no enacting sentence; its footnote on the date "
+            "of publication is dropped. The Tax Administration lists no amendment."),
+    consolidated=False,
+    continuations=[r"^\(4\) i \(5\) ovog pravilnika\.$", r"^- odluka US, 34/10", r"^1\. januara 2010\. godine, nadležni"],
+)
+CERTIFICATES_ACT = fbih_act(
+    "pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-"
+    "hercegovine",
+    "Pravilnik o izdavanju uvjerenja o činjenicama iz službenih evidencija Porezne uprave Federacije Bosne i Hercegovine",
+    "Službene novine Federacije BiH 68/26, 79/26",
+    "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine (not stated in the source, which prints no enacting sentence)",
+    "https://pufbih.ba/v1/public/upload/zakoni/23102026_Pravilnik_o_izdavanju_uvjerenja_68-26.pdf",
+    "I. OPĆE ODREDBE", "Broj 05-02-02-5121-1/26",
+    [
+        "Bylaw of the Federal Minister of Finance on certificates of facts from the Tax Administration's official records "
+        "(certificates of the state of tax obligations and others; forms 250 to 290), June 2026 (Broj 05-02-02-5121-1/26); "
+        "in force on the eighth day after publication (čl. 29), applied from 1 January 2027 by 79/26.",
+        "Not an official consolidated text: 68/26 with the Pravilnik o izmjeni i dopuni (79/26, September 2026, Broj "
+        "05-02-02-5121-2/26; the Tax Administration's copy, same API entry, field 'dopune') applied by "
+        "scripts/corpus/tax_bylaws.py (amend.py; one edit: čl. 29 'a primjenjuje se od 1.1.2027. godine.'). The Tax "
+        "Administration's consolidation of 23 October 2026 (" + "https://pufbih.ba/v1/public/upload/zakoni/23102026_"
+        "Pravilnik_o_izdavanju_uvjerenja_PRECISCEN.pdf) was compared line by line (MH-298): it prints 68/26 word for word "
+        "and 79/26's change with no space after the comma ('BiH\",a primjenjuje').",
+        "Kept as printed: čl. 13 st. 5 'rukovodiocu rganizacione jedinice'; čl. 16 numbers its paragraphs (1), (2), (6), "
+        "(3) (so in 68/26 and in the consolidation); čl. 28 ends with no full stop.",
+        "The forms (Obrazac 250 to 290, čl. 1 st. 2) are not ingested.",
+        FBIH_SCAN_2016.format("68/26 (2. 9. 2026) and 79/26 (7. 10. 2026) and no other act of this title"),
+    ],
+    ["https://pufbih.ba/v1/public/upload/zakoni/23102026_Pravilnik_o_izdavanju_uvjerenja_PRECISCEN.pdf"],
+    source=FBIH_ORIGINAL_SOURCE.format("68/26", "Z1 - Zakon o Poreznoj upravi Federacije BiH"),
+    consolidated=False,
+    amendments=[{"act": "79/26", "file": "79-26.pdf",
+                 "url": "https://pufbih.ba/v1/public/upload/zakoni/23102026Pravilnik_o_izmjeni_i_dopuni_Pravilnika_o_"
+                        "izdavanju_uvjerenja_79-26.pdf"}],    continuations=[r"^- Saglasnost za obradu ličnih podataka\.$", (r"^698, Union banka", ""),
+                   (r"^BUDŽETSKA ORGANIZACIJA: 1603001$", "\n"), (r"^ŠIFRA OPĆINE: 077$", "\n")],
+)
+TRAVEL_ACT = fbih_act(
+    "uredba-o-naknadama-troskova-za-sluzbena-putovanja",
+    "Uredba o naknadama troškova za službena putovanja",
+    "Službene novine Federacije BiH 44/16, 50/16, 31/23, 100/25",
+    "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine čl. 17 and 34",
+    PUFBIH + "18b1d-uredba-o-naknadama-troskova-za-sluzbena-putovanja2.pdf",
+    "Na temelju čl. 17. i 34. Zakona o plaćama", "V. broj 1135/2016",
+    [
+        "Decree (uredba) of the Government of FBiH under Zakon o plaćama i naknadama u organima vlasti Federacije BiH "
+        "čl. 17 and 34 (allowances for official travel of civil servants and employees of federal bodies, applied by čl. "
+        "17 and 19–20 to office holders and other bodies), adopted at its 55th and 56th sessions (27 May and 3 June 2016; "
+        "V. broj 1135/2016); in force on the eighth day after publication (čl. 23). It repealed the Uredba of the same "
+        "title of 63/10, 9/11 and 80/11 (čl. 22). The Tax Administration lists it under the income tax (the tax-free "
+        "allowances of the Zakon o porezu na dohodak refer to such decrees).",
+        "Not an official consolidated text: 44/16 with the amending decrees 50/16 (čl. 18 deleted; its copy is worded "
+        "like 44/16, '24. lipnja 2016.'), 31/23 (čl. 1 words deleted, čl. 4 st. 1 'obuhvaćaju'→'mogu uključivati', čl. 6 "
+        "st. 4 deleted and st. 5 renumbered) and 100/25 (čl. 5 st. 2: 25 KM→45 KM) applied by scripts/corpus/tax_bylaws.py "
+        "(amend.py; MH-298), each from the Tax Administration's copy (same API entry; source_urls). The Tax "
+        "Administration's consolidation (12 October 2026, " + "https://pufbih.ba/v1/public/upload/zakoni/12_10_2026_UREDBA"
+        "%20o%20naknadama%20troskova%20za%20sluzbena%20putovanja%20-%20100-25.pdf) was compared line by line: it applies "
+        "the four acts as they say, but also changes words no amending act changed: čl. 15 st. 1 'stav (1)' for 'stavak "
+        "(1)', čl. 16 'izvještaj' for 'izvješće' (three times); 44/16's words are kept.",
+        "31/23 čl. 2 replaces 'obuhvataju' in čl. 4 st. 1, which prints 'obuhvaćaju'; read as that word. Paragraphs are not "
+        "numbered in the source; each is one entry (31/23 counts them so: čl. 6 st. (4) and (5)).",
+        "Not ingested: Prilog broj 1 (per diem rates abroad by country, čl. 5 st. 3), Prilog broj 2 (travel order form, čl. "
+        "12 st. 3) and Prilog broj 3 (expense statement, čl. 16 st. 4).",
+        FBIH_SCAN_2016.format("44/16 (8. 6. 2016), 50/16, 31/23 and 100/25 (31. 12. 2025) and no other act of this title"),
+    ],
+    [],
+    source=("Base text: the Tax Administration of FBiH's copy of 44/16 (PDF with a text layer, listed by its API, "
+            + PUFBIH_API + ", entry 'Z3 - Porez na dohodak', 'uredbe'); its 'Bosnian' and 'Croatian' links open the same "
+            "file. Its wording is partly Croatian ('Na temelju', 'sukladno', 'izvješće', 'stavak', '03. lipnja 2016.') and "
+            "partly Bosnian ('inostranstvo', 'člana'); it is kept as printed. Not the gazette page (Službene novine FBiH "
+            "need a subscription); not compared with it."),
+    consolidated=False,
+    preamble_start="Na temelju čl. 17. i 34. Zakona o plaćama",
+    layout={"line_paragraphs": True},
+    amendments=[{"act": act, "file": act.replace("/", "-") + ".pdf", "url": url} for act, url in [
+        ("50/16", PUFBIH + "89cee-uredba-o-naknadama-troskova-za-sluzbena-putovanja.pdf"),
+        ("31/23", PUFBIH + "222ac-uredba-o-izmjeni-uredbe-o-naknadma-troskova-za-sluzbena-putovanja-31-23.pdf"),
+        ("100/25", "https://pufbih.ba/v1/public/upload/zakoni/29012026/Uredba%20izmjeni%20Uredbe%20o%20naknadama%20tro"
+                   "%C5%A1kova%20za%20slu%C5%BEbena%20putovanja.pdf"),
+    ]],
+)
+
+
+def rs_mf(snapshot: str, name: str) -> str:
+    """A PDF of the RS Ministry of Finance's gazette folder (mf/PAO/PublishingImages/Pages/default/), in the Wayback
+    Machine snapshot named (MH-298)."""
+    return WAYBACK.format(snapshot, RS_MF_PAO + urllib.parse.quote(name))
+
+
+RS_EXEMPTIONS_ACT = rs_act(
+    "pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-"
+    "poreza-na-dohodak",
+    "Правилник о поступку, начину обрачуна и остваривања права на ослобађање и права на одбитак од пореске основице "
+    "пореза на доходак",
+    "Službeni glasnik Republike Srpske 68/18, 6/20, 17/22", "Zakon o porezu na dohodak (RS) čl. 10 st. 12",
+    "20220120121118", RS_MF_PAO + urllib.parse.quote("Правилник о остваравању права на ослобађање од пореске основице "
+                                                    "СГ РС 68-18.pdf"),
+    "На основу члана 10. став 12. Закона о порезу на доходак", "Број: 06.05/020-2141/18",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 10 st. 12 (60/15, 66/18) "
+        "(exemptions from income tax and deductions from its base: tax-free receipts, personal allowances, tax card), 17 "
+        "July 2018 (Broj 06.05/020-2141/18); in force on 1 September 2018 (čl. 26). It repealed the Правилник о начину и "
+        "поступку остваривања права на ослобађање и умањење пореске основице пореза на доходак (7/16; čl. 25). The "
+        "Ministry's file of 68/18 is named 'Правилник о остваравању права на ослобађање од пореске основице'; the act's "
+        "own title is the one above.",
+        "Not an official consolidated text: 68/18 with the Правилник о измјенама и допуни (6/20, 23 January 2020) and the "
+        "Правилник о измјенама и допунама (17/22, 17 February 2022) applied by scripts/corpus/tax_bylaws.py (amend.py; "
+        "MH-298), both from the Ministry's gazette pages (Wayback; source_urls). 17/22 cites the rulebook as '… начину "
+        "обрачунавања …' and lists 68/18 and 6/20 as its earlier versions.",
+        "Readings: 6/20 čl. 1 inserts a new st. 1 in čl. 4 and renumbers st. 1 and 2 as 2 and 3; the paragraph numbers "
+        "'(1)' and '(2)' printed in 68/18 are changed to '(2)' and '(3)'. 17/22 čl. 2 puts '(1)' before 'Доходак' in čl. "
+        "3 and adds st. 2, whose last point ends with no full stop (as 17/22 prints it, the quotation closing before the "
+        "full stop of the instruction); likewise the new čl. 14 tač. 17) (17/22 čl. 6). 6/20 and 17/22 replace "
+        "references to 'став 1.' of čl. 4 by 'став 2.' in čl. 4 st. 3 (6/20), čl. 5, 6 st. 1 and 7 st. 1 and 2 (17/22); "
+        "čl. 14 tač. 7) and 14) (cited by čl. 15 and 16) are not renumbered. 17/22 deletes čl. 19 st. 5 and čl. 20 st. 7 "
+        "(the annex with examples), and 17/22 čl. 9 the annex itself.",
+        "Not ingested: the annex (Прилог: how the personal allowance is calculated, with tables of examples), which 6/20 "
+        "čl. 4 replaced and 17/22 čl. 9 deleted. 68/18 and 6/20 print the formulas of the annex only there.",
+    ],
+    no_list=RS_NO_LIST.replace("hold no amending act of this title", "hold no amending act of this title other than 6/20 "
+                               "and 17/22"),
+    consolidated=False,
+    amendments=[{"act": act, "file": act.replace("/", "-") + ".pdf", "url": rs_mf(ts, name)} for act, ts, name in [
+        ("6/20", "20220120135049", "Правилник о поступку, начину обрачуна и остваривања права на ослобађање СГ РС 6-20.pdf"),
+        ("17/22", "20221129020109", "Правилник право на ослобађање и одбитак код пореза на доходак, измјене и допуне СГ "
+                                    "РС 17-22.pdf"),
+    ]],
+    joins=["(1) Исплате једнократне помоћи из члана 4. став 1. т."],
+)
+RS_PROFIT_FORMS_ACT = rs_act(
+    "pravilnik-o-formi-i-sadrzaju-obrazaca-i-poreskih-prijava-poreza-na-dobit",
+    "Правилник о форми и садржају образаца и пореских пријава пореза на добит",
+    "Službeni glasnik Republike Srpske 11/17, 77/19", "Zakon o porezu na dobit (RS) čl. 61 tač. 3 (now čl. 39 st. 4)",
+    "20220120122122", RS_MF_PAO + urllib.parse.quote("Правилник о форми и садржају образаца и пореских пријава пореза на "
+                                                    "добит СГ РС 11-17.pdf"),
+    "На основу члана 61. тачка 3) Закона о порезу на добит", "Број: 06.05/020-231/17",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dobit (RS) čl. 61 tač. 3 (94/15, 1/17) (form and "
+        "content of the annual profit tax return, Образац 1101, its supplements, Образац 1102, and the advance payment "
+        "form, Образац 1104), 27 January 2017 (Broj 06.05/020-231/17); in force on the eighth day after publication (čl. "
+        "3).",
+        "The Правилник о измјени (77/19, 11 September 2019, under čl. 39 st. 4 of the law as amended by 58/19; the "
+        "Ministry's gazette page, Wayback, source_urls) replaces the form 1104 in Прилог 3 by a new one; no word of the "
+        "text changes, so the text is that of 11/17.",
+        "Not ingested: the forms 1101, 1102 and 1104 (Прилог 1–3, as replaced by 77/19).",
+    ],
+    also=[rs_mf("20220120113335", "Правилник о форми и садржају образаца и пореских пријава Пореза на добит СГ РС 77-19.pdf")],
+)
+RS_BOOKS_ACT = rs_act(
+    "pravilnik-o-sadrzaju-i-nacinu-vodjenja-knjiga-i-evidencija-i-pravila-za-uskladjivanje-prihoda-i-rashoda-od-"
+    "samostalne-djelatnosti",
+    "Правилник о садржају и начину вођења књига и евиденција и правила за усклађивање прихода и расхода од самосталне "
+    "дјелатности",
+    "Službeni glasnik Republike Srpske 98/15", "Zakon o porezu na dohodak (RS) čl. 27 st. 6",
+    "20220120111554", RS_MF_PAO + urllib.parse.quote("Правилник о садржају и начину вођења књига и евиденција и правила - "
+                                                    "самосталне дјелатности СГ РС 98-15.pdf"),
+    "На основу члана 27. став 6. Закона о порезу на доходак", "Број: 06.05/020-2780/15",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 27 st. 6 (60/15) (books and records "
+        "of the self-employed and the rules for adjusting their income and expenses for the income tax base), 27 November "
+        "2015 (Broj 06.05/020-2780/15); in force on the eighth day after publication (čl. 12).",
+        "Kept as published: čl. 8 numbers its paragraphs (1), (3), (3), (4), (5), (6) (the last cites the norms of 'става "
+        "2.', which the third paragraph, the second '(3)', sets); čl. 11 has two paragraphs numbered (6) (st. 7 cites 'става 6.'). "
+        "It rests on the law as worded in 60/15; the law was later amended, and whether that calls for a new rulebook "
+        "was not checked.",
+        "Not ingested: the forms of the books and records (Прилог 1–4, čl. 11 st. 7).",
+    ],
+)
+
+
 ACTS = [
     {
         "jurisdiction": "state",
@@ -767,6 +1115,11 @@ ACTS = [
     FBIH_ID_ACT,
     UREDBA_ACT,
     PROFIT_ACT,
+    COLLECTION_ACT,
+    OPINIONS_ACT,
+    REFUND_ACT,
+    CERTIFICATES_ACT,
+    TRAVEL_ACT,
     fbih_act(
         "pravilnik-o-transfernim-cijenama",
         "Pravilnik o transfernim cijenama",
@@ -972,6 +1325,9 @@ ACTS = [
         corrections=[(" 1.12.2015. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 98 3", "",
                       "the running header of p. 3, which the PDF draws at the end of čl. 6 st. 1 tač. 1")],
     ),
+    RS_EXEMPTIONS_ACT,
+    RS_PROFIT_FORMS_ACT,
+    RS_BOOKS_ACT,
 ]
 
 
@@ -984,8 +1340,18 @@ def unique(act: dict, lines: list[str], test, what: str) -> int:
 
 def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     """The act's lines after the cut and every listed correction, and the notes recording them."""
-    lines = lb.cut(act, lb.text_lines(act, lb.source(act, offline)))
+    lines = lb.text_lines(act, lb.source(act, offline))
     notes = []
+    for first, until, before, why in act.get("move", []):   # a block the source draws out of place (MH-298)
+        a = unique(act, lines, lambda line: line.startswith(first), f"move {first!r}")
+        b = next((i for i in range(a + 1, len(lines)) if lines[i].startswith(until)), None)
+        if b is None:
+            raise SystemExit(f"{act['slug']}: move end {until!r} not found")
+        block, lines = lines[a:b], lines[:a] + lines[b:]
+        c = unique(act, lines, lambda line: line.startswith(before), f"move before {before!r}")
+        lines[c:c] = block
+        notes.append(f"Lines from '{first}' to the line before '{until}' moved before '{before}' ({why}).")
+    lines = lb.cut(act, lines)
     if act.get("drop_pattern"):
         dropped = [line for line in lines if act["drop_pattern"].match(line)]
         lines = [line for line in lines if not act["drop_pattern"].match(line)]
@@ -1000,8 +1366,8 @@ def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
         del lines[hits[1]:hits[1] + count + 1]
     for old, new, why in act.get("replace_lines", []):
         i = unique(act, lines, lambda line: line == old, f"replace_lines {old!r}")
-        lines[i:i + 1] = new.split("\n")
-        notes.append(f"Line '{old}' replaced by '{new}' ({why}).")
+        lines[i:i + 1] = new.split("\n") if new else []
+        notes.append(f"Line '{old}' replaced by '{new}' ({why})." if new else f"Line '{old}' dropped ({why}).")
     if act.get("math"):  # mathematical italic letters of the formulas → plain letters
         lines = ["".join(unicodedata.normalize("NFKC", c) if 0x1D400 <= ord(c) <= 0x1D7FF else c for c in line)
                  for line in lines]
@@ -1015,14 +1381,17 @@ def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
         i = unique(act, lines[:-1], lambda line: line.startswith(first), f"join {first!r}")
         lines[i:i + 2] = [lines[i] + " " + lines[i + 1]]
     continued = []   # lines the source breaks off a sentence, appended to the line above (MH-297)
-    for pattern in act.get("continuations", []):
+    for entry in act.get("continuations", []):
+        # a pattern, or (pattern, separator): "" glues a number broken at a hyphen, "\n" keeps a line of the paragraph
+        # that the splitter would otherwise read as a division title (MH-298)
+        pattern, sep = entry if isinstance(entry, tuple) else (entry, " ")
         hits = [i for i, line in enumerate(lines) if i and re.match(pattern, line)]
         if not hits:
             raise SystemExit(f"{act['slug']}: continuation {pattern!r} matches no line")
         for i in reversed(hits):
             continued.append(f"'{lines[i][:30]}'")
-            lines[i - 1:i + 1] = [lines[i - 1] + " " + lines[i]]
-    lines, joined = lb.join_continuations(lines)
+            lines[i - 1:i + 1] = [lines[i - 1] + sep + lines[i]]
+    lines, joined = lb.join_continuations(lines, ROMAN_ITEM if act.get("roman_items") else None)
     if continued:
         notes.append(f"Lines appended to the line above (a sentence broken before a word that the splitter would read as "
                      f"a new line, paragraph or list item, {len(continued)}): " + "; ".join(reversed(continued)) + ".")
@@ -1051,6 +1420,15 @@ def build(act: dict, offline: bool) -> None:
         for a in articles[ids.index(first):ids.index(last) + 1]:
             a["part"] = part
         notes.append(f"Division title of {first}–{last} set to '{part}' ({why}).")
+    if act.get("roman_items"):   # sub-items 'i)', 'ii)', … of a list: lines of the paragraph above (MH-298)
+        for a in articles:
+            merged: list[str] = []
+            for p in a["paragraphs"]:
+                if merged and ROMAN_ITEM.match(p):
+                    merged[-1] += "\n" + p
+                else:
+                    merged.append(p)
+            a["paragraphs"] = merged
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")

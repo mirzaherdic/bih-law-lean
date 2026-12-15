@@ -351,12 +351,14 @@ def cut(act: dict, lines: list[str]) -> list[str]:
     return [line for line in lines if not PAGE_HEADER.match(line)]
 
 
-def join_continuations(lines: list[str]) -> tuple[list[str], list[str]]:
-    """A line starting with a lower-case letter that is not a list item continues the line above."""
+def join_continuations(lines: list[str], keep: "re.Pattern | None" = None) -> tuple[list[str], list[str]]:
+    """A line starting with a lower-case letter that is not a list item continues the line above.
+    keep: lines it matches are never joined (list labels LIST_ITEM does not know, e.g. 'iii)'; MH-298)."""
     out: list[str] = []
     joined = []
     for line in lines:
-        if out and LOWER_CONTINUATION.match(line) and not LIST_ITEM.match(line):
+        if (out and LOWER_CONTINUATION.match(line) and not LIST_ITEM.match(line)
+                and not (keep and keep.match(line))):
             joined.append(f"'{out[-1][-30:]}' + '{line[:30]}'")
             out[-1] = out[-1] + " " + line
         else:
