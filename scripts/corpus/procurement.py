@@ -602,7 +602,7 @@ def build_act(act: dict, offline: bool) -> None:
     meta = {
         "title": act["title"],
         "jurisdiction": act["jurisdiction"],
-        "rank": "law",
+        "rank": act.get("rank", "law"),   # banking_bylaws.py: "bylaw" (MH-118)
         "gazette": act["gazette"],
         "source_urls": act.get("urls", [act["url"]]) + [a["url"] for a in act["amendments"]] + act.get("also", []),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

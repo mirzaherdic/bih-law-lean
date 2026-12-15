@@ -1,0 +1,31 @@
+{
+  "title": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf",
+    "https://abrs.ba/wp-content/uploads/2026/03/UO254Izm1OdlSaglLicenciranje25022026.pdf",
+    "https://abrs.ba/category/podzakonski-akti/pod-banke/izdavanje-dozvole-za-rad/"
+  ],
+  "fetched_at": "2026-12-15T22:50:36Z",
+  "consolidated": false,
+  "articles": 43,
+  "notes": [
+    "Decision of the Agency's Управни одбор (21st session, 4 November 2025, broj УО-215/25) under Zakon o bankama Republike Srpske čl. 13, 15, 20 … 267; Službeni glasnik Republike Srpske 96/25 (7. 11. 2025); in force on the eighth day after publication (čl. 43). It replaced the decision of the same title 4/18, 26/22, 117/22, 35/23 (čl. 42). Decision of the Управни одбор of the Агенција за банкарство Републике Српске (Zakon o Agenciji za bankarstvo Republike Srpske 59/13, 4/17 čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37). It binds banks with their seat in RS that hold the Agency's licence (and, where it says so, organisational parts of banks from FBiH and Brčko District).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Подзаконски акти - Банке', 'О условима и поступку издавања дозвола, одобрења и сагласности банкама', PDFs /wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf and, for the amendment, /2026/03/UO254Izm1OdlSaglLicenciranje25022026.pdf; text layer, Cyrillic), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "The questionnaire (Прилог 1, 'Упитник') printed after the articles is not ingested. In the PDF it stands between čl. 40 and the scanned last page; the order of the text is kept as the act numbers it.",
+    "Not an official consolidated text: the Одлука о измјенама … (УО-254/26 of 25 February 2026; Službeni glasnik Republike Srpske 18/26, 3. 3. 2026, the act list naming it among the Agency's acts of that issue; in force on the eighth day after publication, its čl. 3) applied by scripts/corpus/banking_bylaws.py (amend.py).",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2013–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-118) list only the amending decision 18/26; the Agency's page lists the same.",
+    "Page 36 of the PDF is a scan with no text layer; it was rendered (pdf.js) and transcribed by hand (21 lines, from '(3) Издавањем сагласности Агенције за сп' to 'Ова одлука ступа на снагу осмог дана од '; TRANSCRIBED_* in scripts/corpus/banking_bylaws.py).",
+    "The division title 'ИЗДАВАЊЕ, ОДБИЈАЊЕ ИЗДАВАЊА И ОДУЗИМАЊЕ ДОЗВОЛА, ОДОБРЕЊА И САГЛАСНОСТИ' is printed on two lines; joined.",
+    "Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels joined by ' / '.",
+    "Lines of one sentence or item that the PDF breaks (a line inside a paragraph that starts no paragraph or list item) joined with a space (7×): čl. 1: 'анци, на основу члана 46.' + 'Закона,'; čl. 17: 'ли прекршајни за дјела из' + 'т. 15. и 16. Упитника). Д'; čl. 26: 'лове прописане чланом 59.' + 'Закона.'; čl. 26: 'чланове надзорног одбора.' + 'У случајевима када се одб'; čl. 27: 'у прописани чл. 58. и 59.' + 'Закона, или'; čl. 36: 'лови прописани чланом 40.' + 'Закона о рачуноводству и '; čl. 38: 'код надлежне институције.' + 'Одлука о емисији мора сад'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj.json; every inserted text was found in the amending act's page): 18/26 čl. 1: replace čl. 36; 18/26 čl. 1: replace čl. 36; 18/26 čl. 2: replace čl. 37."
+  ],
+  "published": {
+    "issue": "96/25",
+    "date": "2025-11-07",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-118)"
+  }
+}
