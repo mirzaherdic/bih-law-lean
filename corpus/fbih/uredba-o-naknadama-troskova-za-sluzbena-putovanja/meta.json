@@ -1,0 +1,25 @@
+{
+  "title": "Uredba o naknadama troškova za službena putovanja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 44/16, 50/16, 31/23, 100/25",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/18b1d-uredba-o-naknadama-troskova-za-sluzbena-putovanja2.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/89cee-uredba-o-naknadama-troskova-za-sluzbena-putovanja.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/222ac-uredba-o-izmjeni-uredbe-o-naknadma-troskova-za-sluzbena-putovanja-31-23.pdf",
+    "https://pufbih.ba/v1/public/upload/zakoni/29012026/Uredba%20izmjeni%20Uredbe%20o%20naknadama%20tro%C5%A1kova%20za%20slu%C5%BEbena%20putovanja.pdf"
+  ],
+  "fetched_at": "2026-12-15T04:13:52Z",
+  "consolidated": false,
+  "articles": 23,
+  "notes": [
+    "Decree (uredba) of the Government of FBiH under Zakon o plaćama i naknadama u organima vlasti Federacije BiH čl. 17 and 34 (allowances for official travel of civil servants and employees of federal bodies, applied by čl. 17 and 19–20 to office holders and other bodies), adopted at its 55th and 56th sessions (27 May and 3 June 2016; V. broj 1135/2016); in force on the eighth day after publication (čl. 23). It repealed the Uredba of the same title of 63/10, 9/11 and 80/11 (čl. 22). The Tax Administration lists it under the income tax (the tax-free allowances of the Zakon o porezu na dohodak refer to such decrees).",
+    "Base text: the Tax Administration of FBiH's copy of 44/16 (PDF with a text layer, listed by its API, https://pufbih.ba/api/regulations/public/all, entry 'Z3 - Porez na dohodak', 'uredbe'); its 'Bosnian' and 'Croatian' links open the same file. Its wording is partly Croatian ('Na temelju', 'sukladno', 'izvješće', 'stavak', '03. lipnja 2016.') and partly Bosnian ('inostranstvo', 'člana'); it is kept as printed. Not the gazette page (Službene novine FBiH need a subscription); not compared with it.",
+    "Not an official consolidated text: 44/16 with the amending decrees 50/16 (čl. 18 deleted; its copy is worded like 44/16, '24. lipnja 2016.'), 31/23 (čl. 1 words deleted, čl. 4 st. 1 'obuhvaćaju'→'mogu uključivati', čl. 6 st. 4 deleted and st. 5 renumbered) and 100/25 (čl. 5 st. 2: 25 KM→45 KM) applied by scripts/corpus/tax_bylaws.py (amend.py; MH-298), each from the Tax Administration's copy (same API entry; source_urls). The Tax Administration's consolidation (12 October 2026, https://pufbih.ba/v1/public/upload/zakoni/12_10_2026_UREDBA%20o%20naknadama%20troskova%20za%20sluzbena%20putovanja%20-%20100-25.pdf) was compared line by line: it applies the four acts as they say, but also changes words no amending act changed: čl. 15 st. 1 'stav (1)' for 'stavak (1)', čl. 16 'izvještaj' for 'izvješće' (three times); 44/16's words are kept.",
+    "31/23 čl. 2 replaces 'obuhvataju' in čl. 4 st. 1, which prints 'obuhvaćaju'; read as that word. Paragraphs are not numbered in the source; each is one entry (31/23 counts them so: čl. 6 st. (4) and (5)).",
+    "Not ingested: Prilog broj 1 (per diem rates abroad by country, čl. 5 st. 3), Prilog broj 2 (travel order form, čl. 12 st. 3) and Prilog broj 3 (expense statement, čl. 16 st. 4).",
+    "Amendments: the act lists of Službene novine FBiH 2016–2026 on sluzbenilist.ba (gazette_toc.py, MH-298, read 2026-12-15; 1,123 issues; 5 issues list no act and were not checked: 2018/090, 2019/059 and 061, 2022/004 and 005) show 44/16 (8. 6. 2016), 50/16, 31/23 and 100/25 (31. 12. 2025) and no other act of this title.",
+    "Lines joined (a paragraph broken in the source, 1): 'užbenog puta, zajedno s putnim' + 'nalogom i dokazima o iznosima '.",
+    "Amendments applied by scripts/corpus/tax_bylaws.py (amend.py, edits in scripts/corpus/amendments/fbih-uredba-o-naknadama-troskova-za-sluzbena-putovanja.json; every inserted text was found in the amending act): 50/16 čl. 1: replace_article čl. 18; 31/23 čl. 1: replace čl. 1; 31/23 čl. 2: replace čl. 4; 31/23 čl. 3: delete_paragraph čl. 6; 100/25 čl. 1: replace čl. 5."
+  ]
+}

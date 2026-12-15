@@ -1,0 +1,25 @@
+{
+  "title": "Pravilnik o izdavanju uvjerenja o činjenicama iz službenih evidencija Porezne uprave Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 68/26, 79/26",
+  "source_urls": [
+    "https://pufbih.ba/v1/public/upload/zakoni/23102026_Pravilnik_o_izdavanju_uvjerenja_68-26.pdf",
+    "https://pufbih.ba/v1/public/upload/zakoni/23102026_Pravilnik_o_izdavanju_uvjerenja_PRECISCEN.pdf",
+    "https://pufbih.ba/v1/public/upload/zakoni/23102026Pravilnik_o_izmjeni_i_dopuni_Pravilnika_o_izdavanju_uvjerenja_79-26.pdf"
+  ],
+  "fetched_at": "2026-12-15T04:13:51Z",
+  "consolidated": false,
+  "articles": 29,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance on certificates of facts from the Tax Administration's official records (certificates of the state of tax obligations and others; forms 250 to 290), June 2026 (Broj 05-02-02-5121-1/26); in force on the eighth day after publication (čl. 29), applied from 1 January 2027 by 79/26.",
+    "Base text: the Tax Administration of FBiH's copy of 68/26 (PDF with a text layer, listed by its API, https://pufbih.ba/api/regulations/public/all, entry 'Z1 - Zakon o Poreznoj upravi Federacije BiH', 'pravilnici', field 'prociscena', which despite the name holds the original rulebook). Not the gazette page: gazette pages of Službene novine FBiH need a subscription, and neither the Government of FBiH's register of laws nor the Federal Ministry of Finance (fmf.gov.ba, 'Propisi', 2026-12-15) posts the rulebook. Not compared with the gazette page.",
+    "Not an official consolidated text: 68/26 with the Pravilnik o izmjeni i dopuni (79/26, September 2026, Broj 05-02-02-5121-2/26; the Tax Administration's copy, same API entry, field 'dopune') applied by scripts/corpus/tax_bylaws.py (amend.py; one edit: čl. 29 'a primjenjuje se od 1.1.2027. godine.'). The Tax Administration's consolidation of 23 October 2026 (https://pufbih.ba/v1/public/upload/zakoni/23102026_Pravilnik_o_izdavanju_uvjerenja_PRECISCEN.pdf) was compared line by line (MH-298): it prints 68/26 word for word and 79/26's change with no space after the comma ('BiH\",a primjenjuje').",
+    "Kept as printed: čl. 13 st. 5 'rukovodiocu rganizacione jedinice'; čl. 16 numbers its paragraphs (1), (2), (6), (3) (so in 68/26 and in the consolidation); čl. 28 ends with no full stop.",
+    "The forms (Obrazac 250 to 290, čl. 1 st. 2) are not ingested.",
+    "Amendments: the act lists of Službene novine FBiH 2016–2026 on sluzbenilist.ba (gazette_toc.py, MH-298, read 2026-12-15; 1,123 issues; 5 issues list no act and were not checked: 2018/090, 2019/059 and 061, 2022/004 and 005) show 68/26 (2. 9. 2026) and 79/26 (7. 10. 2026) and no other act of this title.",
+    "Lines appended to the line above (a sentence broken before a word that the splitter would read as a new line, paragraph or list item, 4): 'ŠIFRA OPĆINE: 077'; 'BUDŽETSKA ORGANIZACIJA: 160300'; '698, Union banka d.d. Sarajevo'; '- Saglasnost za obradu ličnih '.",
+    "Lines joined (a paragraph broken in the source, 3): 'encije i druge službene zbirke' + 'podataka koje vodi Porezna upr'; 'dnošenjem zahtjeva rukovodiocu' + 'rganizacione jedinice koji je '; 'remenost izdavanja uvjerenja i' + 'potvrda.'.",
+    "Amendments applied by scripts/corpus/tax_bylaws.py (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act): 79/26 čl. 1: replace čl. 29."
+  ]
+}

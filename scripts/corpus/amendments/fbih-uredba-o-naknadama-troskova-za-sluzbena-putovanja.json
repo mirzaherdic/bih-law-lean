@@ -1,0 +1,7 @@
+[
+  {"op": "replace_article", "by": "50/16 čl. 1", "article": "čl. 18", "expect": "Dnevnice utvrđene prema odredbi člana 5.", "paragraphs": ["(brisano)"], "inserts": []},
+  {"op": "replace", "by": "31/23 čl. 1", "article": "čl. 1", "paragraph": 1, "old": "za osobe iz člana 11a. Zakona o državnoj službi u Federaciji Bosne i Hercegovine, državne službenike", "new": "za državne službenike", "inserts": []},
+  {"op": "replace", "by": "31/23 čl. 2", "article": "čl. 4", "paragraph": 1, "old": "obuhvaćaju", "new": "mogu uključivati"},
+  {"op": "delete_paragraph", "by": "31/23 čl. 3", "article": "čl. 6", "paragraph": 4, "expect": "Dnevnice i naknada za topli obrok"},
+  {"op": "replace", "by": "100/25 čl. 1", "article": "čl. 5", "paragraph": 2, "old": "u visini od 25 KM", "new": "u visini od 45 KM", "inserts": ["45"]}
+]
