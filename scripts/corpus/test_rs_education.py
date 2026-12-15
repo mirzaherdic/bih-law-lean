@@ -178,6 +178,40 @@ class RestoreLabelsTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             rs_education.restore_labels(["Član 1.", "(1) Škola ima:", "2) biblioteku,"], self.GAZETTE)
 
+    # RS Zakon o bankama Republike Srpske (MH-318): a short article title also printed as a list item further on, indents,
+    # and a comma the gazette does not print.
+    BANKS = "\n".join(["Члан 33.", "Капитал банке обухвата:", "1) регулаторни капитал,", "2) оснивачки капитал.",
+                       "Оснивачки капитал", "Члан 34.", "(1) Банка, директно или индиректно, има:",
+                       "- учешће у правном лицу,", "- учешће у групи.", "(2) Друго."])
+    BANK_LINES = ["Član 33.", "Kapital banke obuhvata:", "regulatorni kapital,", "osnivački kapital.", "Osnivački kapital",
+                  "Član 34.", "Banka, direktno ili indirektno, ima:", "učešće u pravnom licu,", "učešće u grupi.", "Drugo."]
+
+    def test_titles_dashes_and_commas(self):
+        out, restored = rs_education.restore_labels(self.BANK_LINES, self.BANKS, skip_titles=True, dashes=True, loose=True)
+        self.assertEqual(out, ["Član 33.", "Kapital banke obuhvata:", "1) regulatorni kapital,", "2) osnivački kapital.",
+                               "Osnivački kapital", "Član 34.", "(1) Banka, direktno ili indirektno, ima:",
+                               "- učešće u pravnom licu,", "- učešće u grupi.", "(2) Drugo."])
+        self.assertEqual(restored, 6)
+
+    def test_short_title_matched_without_skip_titles(self):
+        out, _ = rs_education.restore_labels(["Član 33.", "Osnivački kapital", "Član 34."],
+                                             "Члан 33.\n2) оснивачки капитал\nЧлан 34.")
+        self.assertEqual(out[1], "2) Osnivački kapital")
+        out, _ = rs_education.restore_labels(["Član 33.", "Osnivački kapital", "Član 34."],
+                                             "Члан 33.\n2) оснивачки капитал\nЧлан 34.", skip_titles=True)
+        self.assertEqual(out[1], "Osnivački kapital")
+
+
+class DivisionTest(unittest.TestCase):
+    def test_cyrillic_j_in_capitals(self):
+        self.assertTrue(fetch_act.is_division("OSNIVANјE I PRESTANAK RADA BANKE"))
+        self.assertTrue(fetch_act.is_division("UPRAVLjANјE BANKOM"))
+        self.assertFalse(fetch_act.is_division("Osnivanje banke"))
+
+    def test_shifted_cyrillic_letters(self):
+        import shifted_cyrillic  # noqa: PLC0415
+        self.assertEqual(shifted_cyrillic.decode("ɍɉɊȺȼȴȺȵȿ ɊɍɄɈȼɈȭȿȵȿ"), "УПРАВЉАЊЕ РУКОВОЂЕЊЕ")
+
 
 class PrimaryActTest(unittest.TestCase):
     @classmethod

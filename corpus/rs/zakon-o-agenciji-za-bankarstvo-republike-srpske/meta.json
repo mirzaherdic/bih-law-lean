@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o Agenciji za bankarstvo Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 59/13, 4/17",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_agenciji_za_bankarstvo_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20%20Agenciji%20za%20bankarstvo_la.zip",
+    "https://web.archive.org/web/20191017055305id_/http://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/Documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%90%D0%B3%D0%B5%D0%BD%D1%86%D0%B8%D1%98%D0%B8%20%D0%B7%D0%B0%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5%20%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2059_13.pdf",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=Agenciji%20za%20bankarstvo",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-agenciji-za-bankarstvo-republike-srpske",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-o-agenciji-za-bankarstvo-republike-srpske",
+    "https://web.archive.org/web/20170305060425id_/http://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/Documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0%D0%BC%D0%B0%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5%20%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%204-17.pdf",
+    "https://abrs.ba/wp-content/uploads/2023/10/Zakon_o_ABRS.pdf"
+  ],
+  "fetched_at": "2026-12-15T21:32:27Z",
+  "consolidated": false,
+  "articles": 49,
+  "notes": [
+    "Not an official consolidated text: none exists on an official site. The text is the Zakon o Agenciji za bankarstvo Republike Srpske as published in Službeni glasnik Republike Srpske 59/13 (15 July 2013, the act list of the issue (online.slglasnik.org, gazette_toc.py, read 2026-12-15, MH-318); adopted by the National Assembly at its 28th session on 27 June 2013, Vijeće naroda 8 July 2013, ukaz 01-020-2188/13; in force on the eighth day after publication, čl. 44; it repealed the earlier law 10/98 … 40/11, čl. 43), with the Zakon o izmjenama i dopunama Zakona o Agenciji za bankarstvo Republike Srpske (4/17, 17 January 2017; adopted 28 December 2016, ukaz 01-020-58/17; in force on the eighth day after publication, its čl. 13) applied by hand (MH-318), as recorded in scripts/corpus/amendments/rs-zakon-o-agenciji-za-bankarstvo-republike-srpske.json and rebuilt by scripts/corpus/rs_banking.py. The Assembly's page of the amending law gives 'Službeni glasnik: 3/17'; the gazette page and the act list show 4/17. 4/17 čl. 12 (the Agency aligns its Statute within three months) is a provision of the amending law and not in the text.",
+    "Sources. The words are the National Assembly's adopted Latin text of each law (narodnaskupstinars.net, legacy .doc files in ZIPs). The adopted .doc of 4/17 holds the law twice, typed first with the Cyrillic 'ј' for 'j' in some words and then with the Latin 'j'; the edits copy the second, and their texts are looked up in the first.",
+    "Checked against the gazette page of 59/13 that the Ministry of Finance of RS posted (vladars.net, mf/Documents, 'Закон о Агенцији за банкарство Републике Српске СГ РС 59_13.pdf', Wayback snapshot of 17 October 2019; its font maps Cyrillic letters to shifted code points, decoded by shifted_cyrillic.py, whose table this page extended by Љ and Ђ). After transliteration, ignoring whitespace, hyphens, case and punctuation, the adopted text differs from it in 7 places, each corrected to the gazette's wording (rs_banking.py RS_GAZETTE_59_13): 'uređuje se' for 'uređuju se' (čl. 1, čl. 5 st. 3, čl. 36 st. 2), 'smatra se' for 'smatraju se' (čl. 29), 'na pojedinačnoj ili konsolidovanoj osnovi' for 'na pojedinačnom ili konsolidovanom osnovu' (čl. 30), 'tijelima koje' for 'tijelima koji' (čl. 31) and 'broj' for 'br.' (čl. 41). After them the texts are the same word for word. The adopted text prints the chapter titles 'I OSNOVNE ODREDBE', the gazette 'I - ОСНОВНЕ ОДРЕДБЕ'; kept. The paragraph numbers of čl. 19, 24 and 27, which the .doc lacks, were taken from the gazette page.",
+    "4/17 was checked against its gazette page only in part: the Ministry of Finance's PDF of the bank law 4/17 continues into this amending law and stops in its čl. 1, at point d) of the new čl. 5 st. 1; those 178 words are the same as the adopted text. The rest of 4/17 (from čl. 1 point d) to čl. 13) was not compared with a gazette page; the adopted text's 'Odbora za restrukturirinje' (new čl. 22b st. 2) is kept as printed there.",
+    "How 4/17 was read: čl. 1 replaces čl. 5 whole (its three paragraphs become two); čl. 2, 4, 6 and 9 insert čl. 6a, 18a, 20a, 22a and 22b, which have no titles (the law has none); čl. 8 replaces čl. 22 st. 1 t. a), adds 'Statutom i' after 'u skladu sa' in st. 2 and replaces 'sa pravima i dužnostima koja odredi direktor Agencije' with 'sa istim pravima i dužnostima'; čl. 10 inserts its words after 'mjera' in čl. 30 t. b).",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2013–2026 (gazette_toc.py, read 2026-12-15, MH-318) list no other act amending this law; unchecked issues (no act listed, PDF not conclusive): 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. The Assembly's list ('Agenciji za bankarstvo', 2026-12-15) shows the same two laws. The Banking Agency of RS posts 'Zakon_o_ABRS.pdf' (abrs.ba): the Assembly's adopted text of 59/13 followed by the 4/17 amending law, not a consolidation; its words are those of the adopted text of 59/13.",
+    "8 paragraph and item numbers taken from the gazette page, 7 corrections to the gazette's wording and 16 edits of the amending laws applied by scripts/corpus/rs_banking.py (amend.py); every inserted text was found in the amending law's adopted text, and in its gazette page where one was found."
+  ],
+  "published": {
+    "issue": "59/13",
+    "date": "2013-07-15",
+    "source": "the act list of the issue (online.slglasnik.org, gazette_toc.py, read 2026-12-15, MH-318)"
+  }
+}

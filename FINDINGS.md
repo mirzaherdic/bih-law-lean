@@ -664,7 +664,7 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **32** · reference to a deleted provision: **7** · repeated word: **3**
+Total: broken reference to another act: **1** · broken internal reference: **33** · reference to a deleted provision: **7** · repeated word: **3**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -737,6 +737,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00031 (probable, broken internal reference) čl. 4: “става 2. тачка 1) овог члана” → čl. 4 st. 2 tač. 1. rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora čl. 4 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPravaNaOporez.lint_00031`
+
+### corpus/rs/zakon-o-bankama-republike-srpske
+
+broken internal reference: 1
+
+- LINT-00044 (probable, broken internal reference) čl. 92: “članom 71. stav 8. tačka 2. ovog zakona” → čl. 71 st. 8. rs/zakon-o-bankama-republike-srpske čl. 71 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske.lint_00044`
 
 ### corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju
 
