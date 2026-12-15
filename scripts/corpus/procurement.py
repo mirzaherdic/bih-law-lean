@@ -93,9 +93,11 @@ ACTS = {
             "(services; 39/14 printed parts A, B and C, 59/22 čl. 57 replaces it with one list 'Društvene i druge "
             "posebne usluge' by CPV code, JRJN), which the act pages print as tables whose cells the text breaks apart. "
             "Provisions citing them (čl. 2, 8, 10a, 101, 111) cite text not in this corpus.",
-            "Amendments: the act lists of Službeni glasnik BiH 2014–2026 (gazette_toc.py, --match 'JAVNIM NABAVKAMA', "
-            "MH-110) show no law amending this act other than 59/22 and 50/24; the Zakon o dopuni Zakona o javnim "
-            "nabavkama Bosne i Hercegovine they list concerns the repealed law of 2004. Implementing bylaws are MH-111.",
+            "Amendments: the act lists of Službeni glasnik BiH 2014–2026 (gazette_toc.py --match 'JAVNIM NABAVKAMA', read "
+            "2026-12-15, MH-110) list no law amending this act other than 59/22 and 50/24. The 'Zakon o dopuni Zakona o javnim "
+            "nabavkama Bosne i Hercegovine' of 47/14 (17 June 2014) amends the repealed law of 2004 (49/04 … 87/13, čl. 49a), "
+            "not this one (read on its act page). Issues whose page lists no act and whose PDF was not conclusive are not "
+            "covered (gazette_toc.py prints them; 1 to 13 a year). Implementing bylaws are MH-111.",
         ],
     },
 }

@@ -261,6 +261,26 @@ RS's list of adopted laws (`combine=privrednim društvima`, `combine=registracij
 | rs | Zakon o registraciji poslovnih subjekata u Republici Srpskoj (67/13, 15/16, 84/19, 1/26) | National Assembly adopted texts (ZIP per law): 67/13 is a legacy `.doc` whose Word list numbering ('(1)', '(2)', 'a)') is lost; 15/16 and 84/19 DOCX, 1/26 `.doc`. Gazette pages of 67/13 and 15/16: APIF (apif.net, which runs the registration one-stop shop) posted both under `/files/RPS/` (`Zakon_O_RPS.pdf`, `Zakon i izmjenama i dopunama zakona o RPS.pdf`), read from the Wayback Machine; the 67/13 PDF's text layer puts the Cyrillic letters on shifted code points, decoded by `scripts/corpus/shifted_cyrillic.py`. No gazette page of 84/19 or 1/26 found (APIF's later files hold forms and price lists only). The earlier law (42/05, with 118/09, 102/12) was replaced by 67/13 (čl. 90) | **Ingested** (MH-302): 67/13 checked word by word against its gazette page (paragraph and point numbers taken from it), the three amending laws applied |
 | state | Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini (42/04) | Službeni glasnik BiH 42/04 has no free act text (before 2009). The Foreign Investment Promotion Agency of BiH (FIPA, fipa.gov.ba, read from the Wayback Machine: `/publikacije_materijali/zakoni/04.08.2016.Okvirni Zakon o registraciji privrednih subjekata BiH.pdf`) posts a retyped copy whose text layer prints 'ć' as 'd' ('OPDE', 'domadih') and mixes 'Član' and 'Članak'; the Ministry of Justice (mpr.gov.ba) and the Ministry of Foreign Trade (mvteo.gov.ba) archives hold no copy | **Not ingested**: filed as MH-304 |
 
+## Public procurement laws (MH-110)
+
+Roadmap phase 4, public procurement sweep, stage 1: the laws (the bylaws are MH-111). Recipe: `scripts/corpus/procurement.py`.
+BiH has one public procurement law for every level, the state Zakon o javnim nabavkama (čl. 4, 5; čl. 125 st. 2 has it
+published in the entity and Brčko gazettes too); the entities and Brčko District have no procurement law of their own, but
+each legal order has a concession law, which the sweep covers. Searched on 2026-12-15: the act lists of Službeni glasnik BiH
+2014–2026 (`gazette_toc.py --match "JAVNIM NABAVKAMA" --match "KONCESIJ"`), the Parliamentary Assembly's list of unofficial
+consolidated texts, the Government of FBiH's old register (2002, 2006), the Brčko Assembly's register.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o javnim nabavkama (39/14, 59/22, 50/24) | sluzbenilist.ba act pages of 39/14 (`/page/akt/J6bozIhqbMs=`), 59/22 (`WSYn8ifsOUI=`) and 50/24 (`AdO1PKmvmUk=`). The Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (juli 2024.)' (lawId=1216; an older one of novembar 2022., lawId=1189) marks each amending act by its type face; its PDF text layer still holds text 59/22 deleted (presumably struck through), so it serves only as a cross-check | **Ingested**, rebuilt by amend.py (168 edits); annexes (tables) not ingested |
+| state | Zakon o koncesijama Bosne i Hercegovine | Službeni glasnik BiH 2002 has no free act text; the Concessions Commission's sites did not answer from the runner | **Not ingested**: filed as MH-305 |
+| fbih | Zakon o koncesijama (40/02 and a 2006 'Zakon o dopunama') | Government of FBiH, old register: `2002/zakoni/37_bos.htm`, `2006/zakoni/41bos.htm` (Bosnian) | **Not ingested**: hand consolidation, filed as MH-305 |
+| rs | Zakon o koncesijama (59/13 and amending laws) | National Assembly adopted texts (not yet checked) | **Not ingested**: filed as MH-306 |
+| brcko | Zakon o koncesijama Brčko distrikta BiH | Assembly register, folder 'Zakon o koncesijama' | **Not ingested**: filed as MH-306 |
+
+Runner note: `gazette_toc.py` caches whole-issue PDFs of issues whose page lists no act (about 0.5 GB for 2014–2026);
+/tmp has a per-user quota on the runner, so give `--cache` a directory on the home disk.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
