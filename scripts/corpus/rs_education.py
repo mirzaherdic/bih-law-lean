@@ -425,7 +425,9 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     from pdf_text import pdf_lines  # noqa: PLC0415
     page = act["gazette_pages"][key]
     text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
-    text = text[text.index(page["start"]):text.index(page["end"])]
+    # "end": None when the copy stops before the act's end (RS Zakon o porezu na dohodak 60/15: the Ministry of
+    # Finance's PDF holds the pages up to čl. 73; "through" names the last article it prints, MH-292)
+    text = text[text.index(page["start"]):text.index(page["end"]) if page["end"] is not None else len(text)]
     for start, end in page.get("drop", []):
         i = text.index(start)
         j = text.index("\n", text.index(end, i) + len(end))
@@ -610,11 +612,13 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     articles = split_articles(lines, title_above=act.get("title_above", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))
 
+    through = act["gazette_pages"][act["base"]["act"]].get("through")
+    printed = (lambda arts: arts[:amend.find(arts, through) + 1]) if through else (lambda arts: arts)
     if compare:
-        print("\n".join(differences(articles, act["title"], gazette, everything=True)))
+        print("\n".join(differences(printed(articles), act["title"], gazette, everything=True)))
     corrections = [dict(e, by=f"{act['base']['act']} gazette") for e in act["corrections"]]
     amend.apply(articles, corrections)
-    left = differences(articles, act["title"], gazette)
+    left = differences(printed(articles), act["title"], gazette)
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page:\n  " + "\n  ".join(left))
 
