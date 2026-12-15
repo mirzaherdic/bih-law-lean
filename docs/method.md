@@ -59,7 +59,8 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
    to invent a conflict. Write a doc comment above each norm quoting the conditions you encoded.
 4. Prove the theorem `conflict : GenuineConflict a b` (new formalizations from MH-261 on): a
    witness situation, the collision in it, and that no reconciling rule decides it (usually one of
-   `unsettled_within_act`, `unsettled_of_rank_ne`, `unsettled_of_order_ne`,
+   `unsettled_within_act`, `unsettled_within_act_of_incomparable` for one act's norms whose
+   conditions cross, `unsettled_of_rank_ne`, `unsettled_of_order_ne`,
    `unsettled_specialis_posterior`). Prove the collision with `fixes_conflict`, or by hand
    (`omega`, `decide`, `simp`); `dutyConflict_iff` and `permissionConflict_iff` turn a
    `DutyConflict`/`PermissionConflict` into it. No `sorry`, no `axiom`.
