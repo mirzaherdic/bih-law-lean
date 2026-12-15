@@ -1,0 +1,58 @@
+[
+ {
+  "op": "replace_article",
+  "by": "75/21 čl. 1",
+  "article": "čl. 6",
+  "expect": "(1) Društvo počinje obavljati",
+  "paragraphs": [
+   "(1) Društvo počinje obavljati svoju djelatnost nakon upisa u registar društava.",
+   "(2) U postupku upisa u registar društava podnosi se izjava o ispunjenosti uvjeta za obavljanje djelatnosti.",
+   "(3) Izjavu iz stava (2) ovog člana, nadležni registarski sud po službenoj dužnosti, dostavlja nadležnim organima i obavještava ih o izvršenom upisu u registar društava.",
+   "(4) Ispunjenost uvjeta iz stava (2) ovog člana provjeravaju nadležni inspekcijski organi, u postupku redovnog inspekcijskog nadzora.",
+   "(5) Djelatnosti za koje je zakonom utvrđeno da se mogu obavljati samo na osnovu saglasnosti, dozvole ili drugog akta nadležnog organa, mogu se obavljati tek nakon dobijanja dozvole, saglasnosti ili drugog akta nadležnog organa.",
+   "(6) Djelatnosti za koje je posebnim zakonom propisano da se obavljaju u određenom obliku privrednog društva, ne mogu se obavljati u drugom obliku privrednog društva."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "75/21 čl. 2",
+  "article": "čl. 60",
+  "paragraph": 3,
+  "expect": "(3) Upis u registar društava",
+  "text": "(3) Upis u registar društva, vođenje i održavanje registra u štampanom i elektronskom obliku i objavljivanje registracije vrši se u skladu sa propisima o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "75/21 čl. 3",
+  "article": "čl. 304",
+  "after": 2,
+  "text": "(3) Osnivački akt u formi elektronskog dokumenta sadrži potpise osnivača u skladu sa propisima kojim se u Federaciji uređuje elektronski potpis i elektronski dokument."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "75/21 čl. 4",
+  "article": "čl. 305",
+  "paragraph": 1,
+  "expect": "Ugovor iz člana 304. stav (1)",
+  "text": "(1) Ugovor iz člana 304. stav (1) ovog zakona može potpisati punomoćnik osnivača na osnovu punomoći koja se prilaže ugovoru, a kojom je punomoćnik izričito ovlašten za taj posao i na kojoj je potpis osnivača ovjeren u skladu sa zakonom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "75/21 čl. 4",
+  "article": "čl. 305",
+  "after": 1,
+  "text": "(2) Punomoć iz stava (1) ovog člana u formi elektronskog dokumenta sadrži potpise osnivača u skladu sa propisima kojim se u Federaciji uređuje elektronski potpis i elektronski dokument."
+ },
+ {
+  "op": "insert_article",
+  "by": "75/21 čl. 5",
+  "after": "čl. 372",
+  "article": {
+   "article": "čl. 372a",
+   "heading": "(Započeti postupci)",
+   "paragraphs": [
+    "Prijave podnesene prije stupanja na snagu ovog zakona koje se odnose na osnivanje ili promjene osnivača, dioničara i člana društva, isključenje člana društva, kao i prijave postupka izbora organa i donošenja opštih akata društava i drugih oblika organizovanja za obavljanje privredne djelatnosti, okončat će se po odredbama propisa koji su bili na snazi u vrijeme podnošenja tih prijava registru."
+   ]
+  }
+ }
+]

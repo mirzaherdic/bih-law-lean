@@ -11,6 +11,10 @@
                      and 85/21 (the FBiH Parliament's adopted text) applied by amend.py.
   brcko-registration Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine 11/20, PDF from the
                      Assembly's register.
+  fbih-companies     Zakon o privrednim društvima (FBiH): 81/15 from the Government of FBiH's register of laws (HTML,
+                     read with fbih_register.text_lines), whose lists drop every paragraph number and point label; the
+                     labels are carried over line by line from the Bosnian copy the FBiH Securities Commission posts
+                     (restore_labels, MH-301); 75/21 (the FBiH Parliament's adopted text) applied by amend.py.
 
 fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json
 notes ("replace" and "join", fetch_act.prepare). The Brčko Zakon o preduzećima has a fourth division level
@@ -19,10 +23,18 @@ which the splitter does not know (it has three levels): each PODODJELJAK title, 
 written as one title with its ODJELJAK ("ODJELJAK 5: ORGANI DIONIČKOG DRUŠTVA / PODODJELJAK 4: SKUPŠTINA / 2. SAZIVANJE
 SKUPŠTINE"), the ODJELJAK title joined first where it is wrapped over two lines (fold_subsections). Edits of amending acts are in scripts/corpus/amendments/<jurisdiction>-<slug>.json.
 
---offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
+restore_labels (MH-301) takes the text from one source and the paragraph numbers ("(1)") and point labels ("a)", "1)")
+from another copy of the same text: both are split per article, the article's lines must correspond one to one (same
+count, each pair at least 90% alike once labels, spaces and punctuation are set aside), and each line takes the label of
+its counterpart. Any article that does not correspond stops the run; so does a difference in wording outside the
+articles the act's "labels" entry lists, so its notes stay true.
+
+--offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/ (the labelled copy is saved
+there as labels-<name>).
 """
 import argparse
 import datetime as dt
+import difflib
 import json
 import re
 import sys
@@ -33,6 +45,7 @@ import amend  # noqa: E402
 from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of, prepare, raw_name,  # noqa: E402
                        split_articles)
 from tax import BRCKO_LETTERHEAD, brcko_page, brcko_url, split_lines  # noqa: E402
+import fbih_register  # noqa: E402
 
 BRCKO_ENTERPRISES = "Zakon o preduzec-ima Brc--ko Distrikta BiH"
 BRCKO_REGISTRATION = "Zakon o registraciji poslovnih subjekata"
@@ -178,6 +191,66 @@ ACTS = {
             BRCKO_CHECKED.format(folder=BRCKO_REGISTRATION),
         ],
     },
+    "fbih-companies": {
+        "url": FBIH_REGISTER + "2015/zakoni/12.html",
+        "page": FBIH_REGISTER + "2015/zakoni%20registar%202015.htm",
+        "register_html": True,
+        "labels": {"url": "https://www.komvp.gov.ba/dokument/132",
+                   "page": "https://www.komvp.gov.ba/legislativa/zakoni-i-propisi/zakon-o-privrednim-drustvima",
+                   "differ": ["čl. 69", "čl. 247", "čl. 266", "čl. 300", "čl. 312", "čl. 356"]},
+        "amendment_urls": [FBIH_PARLIAMENT + "Usvojeni%20materijali_2021/"
+                           "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima-bos.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-privrednim-drustvima",
+        "title": "Zakon o privrednim društvima",
+        "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+        "consolidated": False,
+        "start": "DIO PRVI - (ZAJEDNIČKE ODREDBE)",
+        "layout": {},
+        "join": ["DIO PETI -"],
+        "replace": [(line, "") for line in ["Predsjedavajuća", "Doma naroda", "Lidija Bradara", "Predsjedavajući",
+                                            "Predstavničkog doma", "Edin Mušić"]],
+        "edits": "fbih-zakon-o-privrednim-drustvima.json",
+        "notes": [
+            "Text: the Government of FBiH's register of laws (fbihvlada.gov.ba, 'Hronološki registar zakona' 2015; "
+            "scripts/corpus/fbih_register.py), Bosnian HTML page of the law as published in Službene novine Federacije "
+            "BiH 81/15 (not the gazette page). In force the day after publication, applied after 60 days (čl. 374). The "
+            "signatures after čl. 374 are left out; article titles and division titles are kept with their parentheses, "
+            "as printed. The page's HTML lists (<ol>) print no paragraph numbers ('(1)') and no point labels ('a)'), and "
+            "some points are not nested under their paragraph (čl. 5 st. 2).",
+            "Paragraph numbers and point labels: carried over line by line (company.py restore_labels) from the Bosnian "
+            "copy of 81/15 the FBiH Securities Commission posts ('Zakon o privrednim društvima, Službene novine "
+            "Federacije BiH br. 81/15', komvp.gov.ba/dokument/132; a retyped PDF with a text layer, not the gazette "
+            "page). In every article the lines of the two copies correspond one to one; the wording is the register's. "
+            "The copies differ in wording only in čl. 69 ('ioničarima' in the Commission's copy), čl. 247 st. 2 (register "
+            "'na period četiri godine', the Commission's copy 'na period od četiri godine'), čl. 266 ('sprečenosti' / "
+            "'spriječenosti'), čl. 300 (the Commission's copy breaks off after 'dioničarima'), čl. 312 ('docnje', "
+            "'Isključeni' / 'docnije', 'Isključni') and čl. 356 ('vpovjeriocima'); the register's wording is kept. The "
+            "register itself prints the labels 'r)' and 's)' of two points of čl. 367; they agree.",
+            "Labels checked against the Croatian text as adopted (Zakon o gospodarskim društvima, House of Peoples, "
+            "parlamentfbih.gov.ba/dom_naroda/…/usvojeni_p_14_18/Zakon_o_gospodarskim_drustvima_hr.pdf): the "
+            "sequence of labels agrees in every article except čl. 297 st. 1, whose points the Croatian text labels '1)', "
+            "'2)' and the Bosnian copy 'a)', 'b)' (the Bosnian labels are kept); the other differences were line breaks "
+            "of the Croatian PDF. The Commission's unofficial consolidated text (komvp.gov.ba/dokument/130, "
+            "'Neslužbeni prečišćeni tekst', not used as a source) labels čl. 62 st. 1–2 'a)', 'b)', čl. 122 st. 3 'c)' "
+            "and the second-last point of čl. 234 st. 1 'q)', where the 81/15 copy and the Croatian text read '(1)', "
+            "'(2)', '(3)' and 'r)'; it agrees word for word with the five articles 75/21 changes as applied here.",
+            "Not an official consolidated text: the Zakon o izmjenama i dopunama Zakona o privrednim društvima "
+            "(Službene novine Federacije BiH 75/21 of 22. 9. 2021; in force the day after publication) is applied by "
+            "amend.py from the FBiH Parliament's PDF of the law as adopted (Usvojeni materijali_2021), not the gazette "
+            "page: the Government's register links 75/21 on its old server 80.65.161.138, which does not answer, and the "
+            "Commission's copy of the gazette page (komvp.gov.ba/dokument/131) has a three-column text layer that "
+            "cannot be read in order (phrases of each new provision were found in it). 75/21 replaces čl. 6 (its title "
+            "unchanged) and čl. 60 st. 3, adds čl. 304 st. 3 and čl. 305 st. 2, and inserts čl. 372a with its title "
+            "'(Započeti postupci)'. Čl. 305 had one paragraph without a number; 75/21 čl. 4 adds 'novi stav (2)' 'iza "
+            "stava (1)', and the new paragraph cites 'stava (1) ovog člana', so the existing text is numbered '(1)'. "
+            "Its čl. 6 (entry into force) is not part of the law's text; the closing quotation marks and the full stop "
+            "after them end the amending sentences and are left out.",
+            "The act lists of Službene novine FBiH 2015–2026 (gazette_toc.py --match 'PRIVREDNIM DRU[SŠ]TVIMA'; issues "
+            "2018/090, 2019/059, 2019/061 and 2022/004–005 list no act and stay unchecked) show 81/15 and 75/21 and no "
+            "other act amending the law (checked 2026-12-15).",
+        ],
+    },
 }
 
 MARKER = re.compile(r"^(DIO|GLAVA|ODJELJAK|PODODJELJAK)\s+\d+\s*:")
@@ -215,24 +288,145 @@ def fold_subsections(lines: list[str]) -> list[str]:
     return out
 
 
+LABEL = re.compile(r"^(\(\d+\)|\d{1,2}\)|[a-zčćžšđ]{1,2}\))(?:\s+|(?=[A-ZČĆŽŠĐ]))")
+LABEL_TITLE = re.compile(r"^(DIO|GLAVA|POGLAVLJE|ODJELJAK)\s|^(Glava|Poglavlje|Odjeljak)\s+[IVXLC\dA-Z]+\.")
+LABEL_ARTICLE = re.compile(r"^Član\s+(\d+[a-z]?)\.?(?:\s+(\(.*\)))?$")
+# a paragraph number or point label the PDF's text layer runs into the line before ("… društva. (5) Prokura …"),
+# not a reference ("stava (1) tač. b) i c)")
+GLUED = re.compile(r"(?<=[.:;])(?<!tač\.)(?<!čl\.)(?<!st\.) (?=\(\d+\) [A-ZČĆŽŠĐ]|[a-z]{1,2}\) |\d{1,2}\) )")
+
+
+def article_bodies(lines: list[str], glued: bool = False) -> dict[str, list[tuple[int, str]]]:
+    """Each article's text lines (index in `lines`, text), the article heading and its title left out. Division titles
+    end an article; a title whose parenthesis is still open goes on over the next lines ("POGLAVLJE VI. (… PODJELA" /
+    "DIONIČKOG DRUŠTVA)"). With glued (a PDF's text layer): the title may follow the heading on its line ("Član 184.
+    (Rezerve)") or run into the first line of text ("(Valjanost poslova) Poslovi …"), labels run into the line before
+    are split off (GLUED), and a line that starts with a number after "čl."/"tač."/"st." continues the line before."""
+    out: dict[str, list[tuple[int, str]]] = {}
+    current = None
+    title_needed = False
+    open_title = 0
+    for i, line in enumerate(lines):
+        if open_title > 0:
+            open_title += line.count("(") - line.count(")")
+            continue
+        m = LABEL_ARTICLE.match(line)
+        if m:
+            current = m.group(1)
+            if current in out:
+                raise SystemExit(f"restore_labels: article {current} twice")
+            out[current] = []
+            title_needed = not m.group(2)
+            continue
+        if LABEL_TITLE.match(line):
+            current = None
+            open_title = line.count("(") - line.count(")")
+            continue
+        if current is None:
+            continue
+        if title_needed:
+            title_needed = False
+            if glued:
+                t = re.match(r"^\([^()]*(?:\([^()]*\)[^()]*)*\)\s*(.*)$", line)
+                if t and not LABEL.match(line):
+                    if t.group(1):
+                        out[current].append((i, t.group(1)))
+                    continue
+            elif line.startswith("(") and line.endswith(")") and not LABEL.match(line):
+                continue
+        parts = GLUED.split(line) if glued else [line]
+        for part in parts:
+            body = out[current]
+            if glued and body and re.match(r"\d", part) and re.search(r"\b(čl|tač|st)\.$", body[-1][1]):
+                body[-1] = (body[-1][0], body[-1][1] + " " + part)
+            else:
+                body.append((i, part))
+    return out
+
+
+def comparable(text: str) -> str:
+    return re.sub(r"[\W_]+", "", LABEL.sub("", text).lower())
+
+
+def restore_labels(lines: list[str], labelled: list[str], differ: list[str]) -> tuple[list[str], list[str]]:
+    """Gives each line of `lines` the paragraph number or point label of its counterpart in `labelled` (module doc).
+    `differ`: the articles whose wording differs between the two (beyond spaces and punctuation); any other difference
+    stops the run. Returns the lines and a note for meta.json."""
+    base, other = article_bodies(lines), article_bodies(labelled, glued=True)
+    if sorted(base) != sorted(other):
+        raise SystemExit(f"restore_labels: articles only in the text {sorted(set(base) - set(other))}, only in the "
+                         f"labelled copy {sorted(set(other) - set(base))}")
+    out = list(lines)
+    paragraphs = points = printed = 0
+    differing = []
+    for number, body in base.items():
+        twin = other[number]
+        if len(body) != len(twin):
+            raise SystemExit(f"restore_labels: čl. {number} has {len(body)} lines in the text, {len(twin)} in the "
+                             f"labelled copy")
+        for (i, text), (_, labelled_text) in zip(body, twin):
+            a, b = comparable(text), comparable(labelled_text)
+            if difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() < 0.9:
+                raise SystemExit(f"restore_labels: čl. {number}: {text[:60]!r} does not match {labelled_text[:60]!r}")
+            if a != b and f"čl. {number}" not in differing:
+                differing.append(f"čl. {number}")
+            m = LABEL.match(labelled_text)
+            if not m:
+                if LABEL.match(text):
+                    raise SystemExit(f"restore_labels: čl. {number}: {text[:40]!r} has a label, its counterpart none")
+                continue
+            label = m.group(1)
+            if text.startswith(label + " "):
+                printed += 1
+            elif LABEL.match(text):
+                raise SystemExit(f"restore_labels: čl. {number}: {text[:40]!r}, but the labelled copy has {label!r}")
+            else:
+                out[i] = f"{label} {text}"
+                if label.startswith("("):
+                    paragraphs += 1
+                else:
+                    points += 1
+    if differing != differ:
+        raise SystemExit(f"restore_labels: wording differs in {differing}, expected {differ}")
+    note = (f"Labels restored from the labelled copy: {paragraphs} paragraph numbers and {points} point labels, in "
+            f"{len(base)} articles whose lines all correspond one to one; {printed} labels the text already printed "
+            f"were checked.")
+    return out, [note]
+
+
 def build(key: str, offline: bool) -> None:
     act = ACTS[key]
     folder = ROOT / "corpus" / act["jurisdiction"] / act["slug"]
+    labels = act.get("labels")
     if offline:
-        raws = sorted((folder / "raw").glob("*"))
+        raws = sorted(p for p in (folder / "raw").glob("*") if not p.name.startswith("labels-"))
         if len(raws) != 1:
             raise SystemExit(f"{key}: expected one file in {folder / 'raw'}, found {len(raws)}")
         raw, content_type, name = raws[0].read_bytes(), "", raws[0].name
+        if labels:
+            labelled_raws = sorted((folder / "raw").glob("labels-*"))
+            if len(labelled_raws) != 1:
+                raise SystemExit(f"{key}: expected one labels-* file in {folder / 'raw'}, found {len(labelled_raws)}")
+            labelled_raw, labelled_type, labelled_name = labelled_raws[0].read_bytes(), "", labelled_raws[0].name
     else:
         raw, content_type, name = download(act["url"])
+        if labels:
+            labelled_raw, labelled_type, labelled_name = download(labels["url"])
         (folder / "raw").mkdir(parents=True, exist_ok=True)
         for old in (folder / "raw").glob("*"):
             old.unlink()
         (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
-    lines = lines_of(raw, name, content_type)
+        if labels:
+            labelled_name = "labels-" + raw_name(labelled_name, labelled_type, labelled_raw)
+            (folder / "raw" / labelled_name).write_bytes(labelled_raw)
+    lines = fbih_register.text_lines(raw) if act.get("register_html") else lines_of(raw, name, content_type)
     if act.get("start"):
         lines = lines[lines.index(act["start"]):]
     lines, notes = prepare(lines, translate=act.get("translate"), replace=act["replace"], join=act["join"])
+    if labels:
+        lines, label_notes = restore_labels(lines, lines_of(labelled_raw, labelled_name, labelled_type),
+                                            labels["differ"])
+        notes += label_notes
     lines, splits = split_lines(lines, act.get("split", []))
     if splits:
         notes.append("Lines that print two paragraphs or list items as one, split: " + "; ".join(splits) + ".")
@@ -252,7 +446,8 @@ def build(key: str, offline: bool) -> None:
         "jurisdiction": act["jurisdiction"],
         "rank": "law",
         "gazette": act["gazette"],
-        "source_urls": [act["url"], act["page"]] + act.get("amendment_urls", []),
+        "source_urls": ([act["url"], act["page"]] + ([labels["url"], labels["page"]] if labels else [])
+                        + act.get("amendment_urls", [])),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": act["consolidated"],
         "articles": count_articles(articles),
