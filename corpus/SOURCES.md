@@ -472,12 +472,27 @@ agencies' pages of bylaws. Texts:
 | state | Decisions of the Central Bank on buying and selling KM and foreign cash with banks | 64/18, 22/21 | Not ingested: operational decisions of the Central Bank, not bylaws of the banking or AML laws listed in the roadmap |
 | fbih | Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke | 90/17 | **Ingested** (18) |
 | fbih | Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije | 89/24 | **Ingested** (8); replaced 81/17 |
-| fbih | Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti | 79/24 (a decision of the same title is also listed in 10/24; which one is in force not read) | Not ingested: the Agency posts only a 25-page scan (`6bos_scen_odluka_o_upravljanju_rizikom_…_pDl.pdf`, scanned images, no text layer); needs a transcription; filed as MH-321 |
-| fbih | Odluka o sistemu internog upravljanja u banci (39/21, 35/25); Odluka o izračunavanju kapitala banke (98/23, ispravka 13/24); Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka (100/25); Odluka o superviziji banaka … (90/17, 94/21, 35/25); Odluka o velikim izloženostima (98/25) | — | Not ingested yet (text-layer PDFs on fba.ba; the credit risk and capital decisions print formulas); filed as MH-321 |
+| fbih | Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti | 79/24 | **Ingested** (48, MH-321): the Agency's 25-page scan transcribed by hand (`scripts/corpus/transcribed/`); its čl. 47 st. 2 repeals the decision of the same title 10/24 |
+| fbih | Odluka o sistemu internog upravljanja u banci | 39/21, 35/25 | **Ingested** (90, MH-321); 35/25 applied (10 edits); replaced six decisions of 2017 (81/17, 90/17) from 31. 12. 2021 |
+| fbih | Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka | 100/25 | **Ingested** (37, MH-321); applied from 30. 6. 2026, replacing 44/19, 37/20, 35/25; tables and formulas written a row or formula per line; Prilog 1 not ingested |
+| fbih | Odluka o superviziji banaka i postupcima Agencije za bankarstvo FBiH | 90/17, 94/21, 35/25 | **Ingested** (26, MH-321); 94/21 and 35/25 applied (15 edits) |
+| fbih | Odluka o izračunavanju kapitala banke (98/23, Ispravka 13/24); Odluka o velikim izloženostima (98/25) | — | Not ingested yet: the capital decision is 99 pages with 150 articles, 22 multi-column tables and formulas set in a symbol font that the text layer scatters (each table and formula must be read on a rendering); filed as MH-322. The Ispravka 13/24 (Director of the Agency, 13. 2. 2024; text layer) corrects čl. 149 st. 6 |
 | rs | Одлука о управљању ризиком од прања новца и финансирања терористичких активности | 22/24 | **Ingested** (47) |
 | rs | Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској | 96/25, 18/26 | **Ingested** (43); 18/26 applied (3 edits); the PDF's last page (36) is a scan, transcribed; replaced 4/18 … 35/23 |
 | rs | Одлука о пословању банака са лицима у посебном односу са банком | 109/24, 115/24 | **Ingested** (5); 115/24 (a one-page scan, transcribed) applied; replaced 15/18, 99/20 |
-| rs | Одлука о систему управљања у банци (and three amendments); Одлука о управљању кредитним ризиком … (2026); Одлука о израчунавању капитала банака …; Одлука о начину провођења надзора банака … (96/25) | — | Not ingested yet; filed as MH-321 |
+| rs | Одлука о систему управљања у банци | 62/21, 26/22, 35/23, 106/25 | **Ingested** (87, MH-321); 26/22 and 35/23 (scans, transcribed) and 106/25 applied (26 edits); Прилог 1–3 not ingested, so 106/25 čl. 15 not applied |
+| rs | Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака | 50/26 | **Ingested** (35, MH-321); applied from 1. 7. 2026, replacing 48/19 … 106/25; tables, diagram and formula written a row or formula per line; ПРИЛОГ 1 not ingested |
+| rs | Одлука о начину провођења надзора банака и предузимању мјера надзора | 96/25 | **Ingested** (23, MH-321); replaced 116/17, 103/21, 43/25 |
+| rs | Одлука о израчунавању капитала банака (6/24, 70/26); Одлука о великим изложеностима (106/25) | — | Not ingested yet (categories 60 and 61 of abrs.ba); filed as MH-323 |
+
+Part 2 (MH-321, 2026-12-15): the same recipe; act lists re-read with `gazette_toc.py` (FBiH 2017–2026, RS 2019–2026, the decisions'
+titles). New hooks in `banking_bylaws.py`: `transcription` (a hand transcription of a scan in `scripts/corpus/transcribed/`, with page
+markers and [[uncertain]] readings listed in `meta.json`), `replace_lines` and `tables` (tables and formulas the text layer gives cell
+by cell, written a row per line with cells joined by " | ", formulas linearised; every replacement named in `meta.json`),
+`join_lower` (only lines starting with a lower-case letter continue the line above; capitalised lines are the acts' own unnumbered
+sentences), `join_preamble`, `split_titles`, `append_lines`, `title_below_in`, `cyrillic_headings` ("Члaн 24." typed with a Latin
+"a"). The FBiH AML decision 79/24 is a 25-page scan with no text layer and no text-layer copy on another official site was found
+(fba.ba posts only the scan; the gazette has no free act text): it was rendered with pdf.js and transcribed by hand, page by page.
 
 The agencies' many other decisions (reporting forms, fees, temporary COVID-19 and flood measures, microcredit, leasing and factoring
 companies, restructuring) are not main implementing bylaws of the bank laws in the sense of the roadmap and are not listed.

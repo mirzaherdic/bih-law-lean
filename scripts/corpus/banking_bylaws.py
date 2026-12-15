@@ -11,14 +11,24 @@
                       (Agencija za bankarstvo FBiH, Službene novine Federacije BiH 90/17): the Agency's PDF (fba.ba).
   fbih-related        Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi
                       banke o obavještavanju Agencije … (89/24): the Agency's PDF.
-  fbih-credit-risk    Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka (100/25): the
-                      Agency's PDF.
   rs-aml              Одлука о управљању ризиком од прања новца и финансирања терористичких активности (Агенција за
                       банкарство Републике Српске, Službeni glasnik Republike Srpske 22/24): the Agency's PDF (abrs.ba).
   rs-licence          Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају
                       дјелатност у Републици Српској (96/25), with its amendment 18/26 applied: the Agency's PDFs.
   rs-related          Одлука о пословању банака са лицима у посебном односу са банком (109/24), with its amendment 115/24
                       (a scan with no text layer, transcribed from a rendering) applied: the Agency's PDFs.
+
+  Part 2 (MH-321):
+  fbih-governance     Odluka o sistemu internog upravljanja u banci (39/21), with 35/25 applied: the Agency's PDFs.
+  fbih-supervision    Odluka o superviziji banaka i postupcima Agencije za bankarstvo FBiH (90/17), with 94/21 and 35/25.
+  fbih-aml            Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti (79/24): the
+                      Agency's PDF is a 25-page scan; the text is the hand transcription in scripts/corpus/transcribed/.
+  fbih-credit-risk    Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka (100/25): tables
+                      and formulas written a row or formula per line (replace_lines).
+  rs-governance       Одлука о систему управљања у банци (62/21), with 26/22 and 35/23 (scans, transcribed) and 106/25.
+  rs-credit-risk      Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака (50/26): tables parsed
+                      row by row ("tables"), the diagram and formula written out.
+  rs-supervision      Одлука о начину провођења надзора банака и предузимању мјера надзора (96/25).
 
 Scope and choice: corpus/SOURCES.md, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
@@ -70,6 +80,16 @@ FBA_SCOPE = ("Decision of the Upravni odbor of the Agencija za bankarstvo Federa
              "under the entity law (Brčko Zakon o bankama čl. 9).")
 FBA_TOC = ("Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py, issuing body Agencija za "
            "bankarstvo FBiH, read 2026-12-15, MH-118) list {}.")
+FBIH_TOC_321 = "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-321)"
+RS_TOC_321 = ("issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, "
+              "MH-321)")
+FBA_TOC_321 = ("Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py, issuing body Agencija za "
+               "bankarstvo FBiH, read 2026-12-15, MH-118 and MH-321; issues 2018/090, 2019/059, 2019/061, 2022/004 and "
+               "2022/005 list no act and were not conclusive) list {}.")
+ABRS_TOC_321 = ("Amendments: the tables of contents of Službeni glasnik Republike Srpske 2019–2026 (gazette_toc.py --gazette "
+                "rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-321; issues 2020/113, "
+                "2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list {}; the Agency's page "
+                "lists the same.")
 ABRS_SOURCE = ("Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Подзаконски акти - Банке', "
                "{}; text layer, Cyrillic), not the gazette page: Službeni glasnik Republike Srpske has no free act text. "
                "Not compared with the gazette.")
@@ -83,9 +103,10 @@ ABRS_TOC = ("Amendments: the tables of contents of Službeni glasnik Republike S
 
 # A numbered section title on a line of its own right above an article heading (or above another such title):
 # "1. Дозвола за рад банке", "1.1. Издавање дозволе за рад банке", "6.1.2. Документација …" (RS licensing decision).
-SECTION = re.compile(r"^(\d+(?:\.\d+)*)\.\s+\S")
-# The start of a paragraph or list item; any other line inside a paragraph continues the line above (see join_lines).
-MARKER = re.compile(r"^(\(\d+\)|\d+\)|\d+(\.\d+)*\.\s|[a-zа-шђјљњћџ]{1,3}\)|[-–•]\s?|„|\")")
+SECTION = re.compile(r"^(\d+(?:\.\d+)*) ?\.\s+\S")   # "3.1 . Mинимaлнe …" (RS credit risk decision, MH-321)
+# The start of a paragraph or list item ("iii. …": a sub-item, FBiH credit risk decision čl. 7, MH-321); any other line
+# inside a paragraph continues the line above (see agency_fix).
+MARKER = re.compile(r"^(\(\d+\)|\d+\)|\d+(\.\d+)*\.\s|[a-zа-шђјљњћџ]{1,3}\)|[ivx]{1,4}\.\s|[-–•]\s?|„|\")")
 
 
 # www.fba.ba sends its server certificate without the intermediate (Sectigo Public Server Authentication CA DV R36), so a
@@ -104,6 +125,11 @@ def fetch(url: str) -> bytes:
         return response.read()
 
 
+# The amending acts are downloaded by labour_bylaws.apply_amendments, which calls labour_bylaws.fetch: route it here so
+# the FBiH Agency's amending decisions on fba.ba are verified with the intermediate too (MH-321).
+labour_bylaws.fetch = fetch
+
+
 def source(act: dict, offline: bool) -> bytes:
     path = procurement.folder(act) / "raw" / "source.pdf"
     if not offline:
@@ -112,12 +138,44 @@ def source(act: dict, offline: bool) -> bytes:
     return path.read_bytes()
 
 
+def transcribed(act: dict) -> tuple[list[str], list[str]]:
+    """The lines of a transcription in scripts/corpus/transcribed/ (format in its header): pages joined, '+CONT+'
+    lines appended to the line above, [[uncertain]] readings unbracketed and listed in a note."""
+    path = Path(__file__).resolve().parent / "transcribed" / act["transcription"]
+    lines, uncertain, page = [], [], 0
+    for line in path.read_text(encoding="utf8").split("\n"):
+        if not line.strip() or line.startswith("#"):
+            continue
+        if line.startswith("=== str. "):
+            page = int(line.split()[2])
+            continue
+        if line.startswith("+CONT+ "):
+            lines[-1] += " " + line[len("+CONT+ "):]
+        else:
+            lines.append(line)
+        for m in re.finditer(r"\[\[(.*?)\]\]", line):
+            uncertain.append(f"page {page}: '{m.group(1)}' in '…{line[max(0, m.start() - 40):m.start()]}[[{m.group(1)}]]…'")
+    lines = [re.sub(r"\[\[(.*?)\]\]", r"\1", line) for line in lines]
+    notes = [f"The Agency's PDF is a scan with no text layer ({page} pages); the text was transcribed by hand from pdf.js "
+             f"renderings, zoomed where the scan is damaged (scripts/corpus/transcribed/{act['transcription']}, one line "
+             "per paragraph, list item or title, page by page). Spelling slips of the printed text are kept as printed; "
+             "letters broken by speckle noise are read as the printed word they show."]
+    if uncertain:
+        notes.append("Readings the scan leaves uncertain (a narrow vertical strip of the scan wipes out single letters; "
+                     "each is the only reading that fits the sentence): " + "; ".join(uncertain) + ".")
+    return lines, notes
+
+
 def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     """The decision's lines from the agency's PDF; scanned pages put in from their transcription ("insert": the
     transcribed lines go right before the line that starts with "before"); numbered section titles lifted out
     ("sections": True), to be put back into "section" by agency_fix."""
-    lines = labour_bylaws.text_lines(act, source(act, offline))
+    raw = source(act, offline)
     notes = []
+    if act.get("transcription"):   # a scan with no text layer, transcribed by hand from a rendering (MH-321)
+        lines, notes = transcribed(act)
+    else:
+        lines = labour_bylaws.text_lines(act, raw)
     if act.get("insert"):
         before, page, text = act["insert"]
         hits = [i for i, line in enumerate(lines) if line.startswith(before)]
@@ -133,13 +191,82 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
             raise SystemExit(f"{act['slug']}: division line {first!r} found {len(hits)} times")
         lines[hits[0]:hits[0] + 2] = [lines[hits[0]] + " " + lines[hits[0] + 1]]
         notes.append(f"The division title {lines[hits[0]]!r} is printed on two lines; joined.")
+    if act.get("join_preamble"):   # the enacting sentence, which the PDF breaks over lines: one paragraph (MH-321)
+        first = next(i for i, line in enumerate(lines) if line.startswith(act["start"]))
+        title = next(i for i in range(first, len(lines)) if lines[i].startswith(act["drop"][0][0]))
+        if title - first > 1:
+            notes.append(f"The enacting sentence is broken over {title - first} lines in the PDF; joined into one.")
+        lines[first:title] = [" ".join(lines[first:title])]
+    for repl in act.get("replace_lines", []):   # formulas and tables the text layer scatters, as written in the recipe
+        first = [i for i, line in enumerate(lines) if line.startswith(repl["first"])]
+        if repl.get("earliest"):   # tables with the same header row: the first one still unreplaced
+            first = first[:1]
+        if len(first) != 1:
+            raise SystemExit(f"{act['slug']}: replace_lines start {repl['first']!r} found {len(first)} times")
+        last = next((i for i in range(first[0], len(lines)) if lines[i].startswith(repl["last"])), None)
+        if last is None or last - first[0] + 1 != repl["count"]:
+            raise SystemExit(f"{act['slug']}: replace_lines {repl['first']!r}: {repl['count']} lines expected, "
+                             f"{None if last is None else last - first[0] + 1} found")
+        lines[first[0]:last + 1] = repl["lines"]
+        notes.append(repl["why"])
+    for table in act.get("tables", []):   # a table whose cells the text layer gives line by line (MH-321)
+        starts = [i for i, line in enumerate(lines)
+                  if (line == table["first"] if table.get("exact") else line.startswith(table["first"]))]
+        if not starts:
+            raise SystemExit(f"{act['slug']}: table header {table['first']!r} not found")
+        i = starts[0] + table["header_lines"]
+        rows = [" | ".join(table["header"])]
+        while len(rows) <= table["rows"]:
+            one = re.match(r"^(\d+\.) (.+) (\d+(?:,\d+)?%?)$", lines[i])
+            if one:
+                rows.append(f"{one.group(1)} | {one.group(2)} | {one.group(3)}")
+                i += 1
+            elif re.fullmatch(r"\d+\.", lines[i]) and re.fullmatch(r"\d+(?:,\d+)?%?", lines[i + 2]):
+                rows.append(f"{lines[i]} | {lines[i + 1]} | {lines[i + 2]}")
+                i += 3
+            else:
+                raise SystemExit(f"{act['slug']}: {table['where']}: unreadable row {lines[i]!r}")
+            if not rows[-1].startswith(f"{len(rows) - 1}. "):
+                raise SystemExit(f"{act['slug']}: {table['where']}: row {rows[-1]!r} out of order")
+        lines[starts[0]:i] = rows
+        notes.append(f"{table['where']}: the text layer gives the table's cells on separate lines; each row is kept as one "
+                     f"line, its cells joined by ' | ', the header row first ({table['rows']} rows).")
+    for line in list(lines):   # "Минималне стопе … Члaн 24." ("Члaн" with a Latin "a"): the title and the article
+        hit = re.fullmatch(r"(?:(.+) )?(Чл[aа]н) (\d+)\.", line)   # heading on one line
+        if act.get("cyrillic_headings") and hit and (hit.group(1) or hit.group(2) != "Члан"):
+            k = lines.index(line)
+            lines[k:k + 1] = ([hit.group(1)] if hit.group(1) else []) + [f"Члан {hit.group(3)}."]
+            notes.append(f"'{line}': " + ("the article's title is printed on the line of its heading; split, and "
+                                          if hit.group(1) else "") + ("'Члaн' is typed with a Latin 'a'; the heading "
+                                                                      "is read as 'Члан'." if hit.group(2) != "Члан"
+                                                                      else "the heading kept."))
+    for first in act.get("append_lines", []):   # a line the PDF starts with "(7) i (8) …", a reference, not a paragraph
+        hits = [i for i, line in enumerate(lines) if i and line.startswith(first)]
+        if len(hits) != 1:
+            raise SystemExit(f"{act['slug']}: append_lines {first!r} found {len(hits)} times")
+        lines[hits[0] - 1:hits[0] + 1] = [lines[hits[0] - 1] + " " + lines[hits[0]]]
+        notes.append(f"The line '{first} …' continues the sentence above it (a reference broken at the line end), not a "
+                     "new paragraph; joined.")
+    split = []
+    for title in act.get("split_titles", []):   # an article's title printed on the line of its first sentence
+        hits = [i for i, line in enumerate(lines) if i and ARTICLE.match(lines[i - 1]) and line.startswith(title + " ")]
+        if len(hits) != 1:
+            raise SystemExit(f"{act['slug']}: title {title!r} found {len(hits)} times under an article heading")
+        lines[hits[0]:hits[0] + 1] = [title, lines[hits[0]][len(title) + 1:]]
+        split.append(f"{lines[hits[0] - 1]} {title!r}")
+    if split:
+        notes.append("The PDF prints the title of these articles on the line of the article's first sentence; split off "
+                     "as the article's heading: " + "; ".join(split) + ".")
     if act.get("sections"):
         out, pending, act["_sections"] = [], [], {}
-        for line in lines:
+        above = act.get("layout", {}).get("title_above")
+        for k, line in enumerate(lines):
             if SECTION.match(line) and len(line) < 320 and not line.rstrip().endswith((";", ",", ":", ".")):
                 pending.append(line)
                 continue
             heading = ARTICLE.match(line)
+            if pending and above and not heading and k + 1 < len(lines) and ARTICLE.match(lines[k + 1]):
+                heading = ARTICLE.match(lines[k + 1])   # the article's own title stands between (RS credit risk)
             if pending and heading:
                 act["_sections"][f"čl. {heading.group(3)}{heading.group(4)}"] = pending
             elif pending:   # numbered lines not above an article: list items, put back
@@ -157,11 +284,13 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
     if act.get("sections"):
         path: list[str] = []
         part = None
+        # the top level may be "2.1." where the chapters are Roman numerals (FBiH governance decision, MH-321)
+        top = min((SECTION.match(t).group(1).count(".") for ts in act["_sections"].values() for t in ts), default=0)
         for a in articles:
             if a.get("part") != part:   # a new chapter (ГЛАВА) starts its own sections
                 path, part = [], a.get("part")
             for title in act["_sections"].get(a["article"], []):
-                depth = SECTION.match(title).group(1).count(".") + 1
+                depth = SECTION.match(title).group(1).count(".") - top + 1
                 path = path[:depth - 1] + [title]
             if path:
                 a["section"] = " / ".join(path)
@@ -175,6 +304,13 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
         a["heading"] = pre["paragraphs"].pop()
         notes.append(f"The title of {ident} ({title!r}) stands between the enacting sentence and the article; kept as "
                      "its heading, not as part of the preamble.")
+    for ident in act.get("title_below_in", []):   # one article printing its title below its heading, the rest above
+        a = next(a for a in articles if a["article"] == ident)
+        if a.get("heading") or MARKER.match(a["paragraphs"][0]) or a["paragraphs"][0].endswith("."):
+            raise SystemExit(f"{act['slug']}: {ident} has no title line under its heading")
+        a["heading"] = a["paragraphs"].pop(0)
+        notes.append(f"{ident} prints its title ({a['heading']!r}) below 'Члан'/'Član', unlike the other articles; kept "
+                     "as its heading.")
     for ident, title in act.get("merged_titles", {}).items():
         a = next(a for a in articles if a["article"] == ident)
         first = a.get("heading") or a["paragraphs"][0]
@@ -194,13 +330,20 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
         for k, text in enumerate(a["paragraphs"]):
             out = []
             for line in text.split("\n"):
-                if out and not MARKER.match(line):
+                if out and (line.startswith(tuple(act.get("join_also", []))) or (
+                        not MARKER.match(line) and not (act.get("join_lower") and not line[:1].islower())
+                        and not line.startswith(tuple(act.get("keep_lines", []))))):
                     joined.append(f"{a['article']}: {out[-1][-25:]!r} + {line[:25]!r}")
                     out[-1] += " " + line
                 else:
                     out.append(line)
             a["paragraphs"][k] = "\n".join(out)
-    if joined:
+    if joined and act.get("join_lower"):
+        notes.append(f"Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts "
+                     f"with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space ({len(joined)}×): " + "; ".join(joined) + ". Lines "
+                     "that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') "
+                     "are the act's own unnumbered sentences after a list and stay on their own line.")
+    elif joined:
         notes.append(f"Lines of one sentence or item that the PDF breaks (a line inside a paragraph that starts no "
                      f"paragraph or list item) joined with a space ({len(joined)}×): " + "; ".join(joined) + ".")
     return notes
@@ -262,6 +405,151 @@ TRANSCRIBED_115_24 = (
     "Члан 2.\n"
     "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“.\n"
     "Број: УО-134/24\nДатум, 25.12.2024. год.\nПРЕДСЈЕДНИК УПРАВНОГ ОДБОРА\nДејан Кустурић"
+)
+
+# Odluka o upravljanju kreditnim rizikom … (Službene novine FBiH 100/25): its tables, the diagram of čl. 27 st. 2 and two
+# formulas, which the text layer scatters over several lines, written out a row per line (cells joined by " | "); the
+# formulas linearised (MH-321). The rows were read against pdf.js renderings of pages 23–25 and 27 (Tabela 4 rows 1–5, on page 26, from the text
+# layer only) and the formulas against pages 19 and 29.
+FBIH_CR_TABLE_1 = [
+    'R.br. | Dani kašnjenja | Minimalni očekivani kreditni gubitak',
+    '1. | do 180 dana | 15%',
+    '2. | od 181 do 270 dana | 25%',
+    '3. | od 271 do 365 dana | 40%',
+    '4. | od 366 do 730 dana | 60%',
+    '5. | od 731 do 1460 dana | 80%',
+    '6. | preko 1460 dana | 100%',
+]
+FBIH_CR_TABLE_2 = [
+    'R.br. | Dani kašnjenja | Minimalni očekivani kreditni gubitak',
+    '1. | do 180 dana | 15%',
+    '2. | od 181 do 270 dana | 45%',
+    '3. | od 271 do 365 dana | 75%',
+    '4. | od 366 do 456 dana | 85%',
+    '5. | preko 456 dana | 100%',
+]
+FBIH_CR_TABLE_3 = [
+    'R.br. | Dani kašnjenja | Minimalni očekivani kreditni gubitak',
+    '1. | nema kašnjenja u materijalno značajnom iznosu | 0,5%',
+    '2. | do 30 dana | 2%',
+    '3. | od 31 do 60 dana | 5%',
+    '4. | od 61 do 90 dana | 10%',
+    '5. | od 91 do 120 dana | 15%',
+    '6. | od 121 do 180 dana | 50%',
+    '7. | od 181 do 365 dana | 75%',
+    '8. | preko 365 dana | 100%',
+]
+FBIH_CR_TABLE_4 = [
+    'R.br. | Vrsta prihvatlјivog kolaterala | Korektivni faktor (%)',
+    '1. | Stambene nekretnine - stan | 20',
+    '2. | Stambene nekretnine - kuća | 30',
+    '3. | Stambene nekretnine - ostale nekretnine koje se ne koriste u stambene svrhe (vikendice, apartmani i sl.) | 40',
+    '4. | Poslovne nekretnine - poslovni prostor | 40',
+    '5. | Poslovne nekretnine - skladišno-industrijski objekti (fabrike, skladišta, polјoprivredni objekti i sl.) | 50',
+    '6. | Poslovne nekretnine - uslužni objekti (hotel i sl.) | 40',
+    '7. | Građevinsko zemlјište | 40',
+    '8. | Polјoprivredno zemlјište | 50',
+    '9. | Pokretna imovina – građevinsko - proizvodne mašine koje se koriste za specifičnu namjenu | 90',
+    '10. | Pokretna imovina - građevinsko-proizvodne mašine koje mogu imati širu namjenu | 70',
+    '11. | Pokretna imovina - putnička vozila | 60',
+    '12. | Pokretna imovina - teretna vozila | 70',
+]
+FBIH_CR_DIAGRAM = [
+    "Izloženost koja nije osigurana prihvatljivim kolateralom | Očekivani gubici u skladu sa Tabelom 2 ovog člana",
+    "Izloženost koja je djelimično osigurana prihvatljivim kolateralom | Neosigurani dio | Očekivani gubici u skladu sa "
+    "Tabelom 2 ovog člana",
+    "Izloženost koja je djelimično osigurana prihvatljivim kolateralom | Osigurani dio | Očekivani gubici u skladu sa "
+    "Tabelom 1 ovog člana",
+    "Izloženost koja je u cijelosti osigurana prihvatljivim kolateralom | Očekivani gubici u skladu sa Tabelom 1 ovog člana",
+]
+FBIH_CR_VMAX = [
+    'Vmax = Med(Vavg_{i=1}^{n}) × ∑T_{n(d-12,d0)}',
+    'gdje je:',
+    'Vmax - ukupna maksimalno prihvatljiva tržišna vrijednost instrumenta',
+    'n(d-12,d0) – broj dana u periodu između datuma odobrenja kredita (d0) i datuma koji je 12 mjeseci (365 dana) prije datuma odobrenja (d-12) za koje je tokom jednog dana napravljena barem jedna transakcija instrumentom na berzi',
+    'Vavg_{i=1}^{n} – prosječna dnevna vrijednost transakcije koja se računa kao iznos prometa ostvarenog na berzi u toku jednog dana podijeljen broj transakcija obavljenih tokom istog dana',
+    'Med(Vavg_{i=1}^{n}) – medijan prosječnih dnevnih vrijednosti transakcija u periodu između datuma odobrenja kredita (d0) i datuma koji je 12 mjeseci (365 dana) prije datuma odobrenja (d-12)',
+    '∑T_{n(d-12,d0)} – ukupan broj transakcija trgovine instrumentom obavljenim putem berze u periodu između datuma odobrenja kredita (d0) i datuma koji je 12 mjeseci (365 dana) prije datuma odobrenja (d-12).',
+]
+RS_CR_DIAGRAM = [
+    "Изложеност која није обезбијеђена прихватљивим колатералом | Очекивани губици у складу са Табелом 2 овог члана",
+    "Изложеност која је дјелимично обезбијеђена прихватљивим колатералом | Необезбијеђени дио | Очекивани губици у "
+    "складу са Табелом 2 овог члана",
+    "Изложеност која је дјелимично обезбијеђена прихватљивим колатералом | Обезбијеђени дио | Очекивани губици у складу "
+    "са Табелом 1 овог члана",
+    "Изложеност која је у цијелости обезбијеђена прихватљивим колатералом | Очекивани губици у складу са Табелом 1 овог "
+    "члана",
+]
+TABLE_NOTE = ("{}: the text layer gives the table's cells on separate lines; each row is kept as one line, its cells joined "
+              "by ' | ', the header row first.")
+
+# Službeni glasnik Republike Srpske 26/22 (УО-320/22 of 21 March 2022) and 35/23 (УО-418/23 of 6 April 2023): the
+# Agency posts both as scans with no text layer (Izm1OdlSistUpravljUBanci.pdf, one page; Izm2OdlSistUpravljUBanci.pdf, two
+# pages). Transcribed from pdf.js renderings (MH-321), a line per paragraph or item; the preambles are left out.
+TRANSCRIBED_26_22 = (
+    "ОДЛУКУ О ИЗМЈЕНАМА И ДОПУНИ ОДЛУКЕ О СИСТЕМУ УПРАВЉАЊА У БАНЦИ\n"
+    "Члан 1.\n"
+    "У Одлуци о систему управљања у банци („Службени гласник Републике Српске”, број 62/21), у члану 2. став 1. тачка "
+    "29. реченица „Обрачунски период је најмање једна година.”, брише се.\n"
+    "Члан 2.\n"
+    "(1) У члану 49. иза става 2. додаје се нови став 3. гласи:\n"
+    "„Варијабилне накнаде додјељују се на крају обрачунског периода. Обрачунски период за идентификоване запослене "
+    "износи најмање годину дана. Када се оцјена успјешности односи на вишегодишњи период, обрачунски периоди се могу "
+    "преклапати (нпр. на начин да нови вишегодишњи период почиње сваке године).“\n"
+    "(2) Досадашњи ставови 3-5 постају ставови 4-6.\n"
+    "Члан 3.\n"
+    "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”.\n"
+    "Број: УО-320/22\nДана: 21.03.2022. год.\nПРЕДСЈЕДНИК УПРАВНОГ ОДБОРА\nБратољуб Радуловић"
+)
+TRANSCRIBED_35_23 = (
+    "ОДЛУКУ О ИЗМЈЕНИ И ДОПУНИ ОДЛУКЕ О СИСТЕМУ УПРАВЉАЊА У БАНЦИ\n"
+    "Члан 1.\n"
+    "У Одлуци о систему управљања у банци („Службени гласник Републике Српске“ бр. 62/21 и 26/22) иза члана 22. додаје "
+    "се нови члан 22а. који гласи:\n"
+    "„(1) Банка је дужна да одговарајућим интерним актима посебно уреди процес доношења, односно измјена њених аката "
+    "којима се уређују накнаде које наплаћује за пружање услуга плаћања (у даљем тексту: тарифа), а нарочито слиједеће:\n"
+    "1) процес доношења одлуке о измјени тарифе, као и сва питања која банка узима у обзир прије доношења одлуке о "
+    "измјени тарифе;\n"
+    "2) механизам формирања цијена за пружање услуга садржаних у тарифи;\n"
+    "3) начин (методологију) на који се спроводи анализа оправданости планиране измјене тарифе;\n"
+    "4) начин на који се провјерава усклађеност намјераване измјене тарифе с релевантним прописима.\n"
+    "(2) Измјеном тарифе из става 1. овог члана, сматра се свака измјена важеће тарифе у складу с којом би банка "
+    "наплаћивала већу накнаду за пружање услуга плаћања у односу на накнаду коју за те услуге наплаћује у складу с "
+    "важећом тарифом, односно свако увођење нових накнада у односу на накнаде које су утврђене важећом тарифом.\n"
+    "(3) Под услугама плаћања, у смислу овог члана, подразумијевају се све услуге плаћања у смислу закона којима се "
+    "уређују те услуге, без обзира на то да ли се те услуге пружају на основу оквирног уговора о услугама плаћања или "
+    "уговора о једнократној платној трансакцији у смислу тих закона, као и друге услуге које се кориснику услуга "
+    "плаћања пружају у вези с платним рачуном, односно у оквиру пакета услуга повезаних с тим рачуном (нпр. обавјештења "
+    "о иницираним или извршеним платним трансакцијама, промјена персонализованих сигурносних елемената платног "
+    "инструмента, провјера стања на рачунима и сл.).\n"
+    "(4) Банка је дужна да, прије измјене тарифе, у складу са актима из става 1. овог члана, предузме сљедеће радње:\n"
+    "1) да спроведе детаљну анализу планиране измјене тарифе која минимално треба да садржи: упоредни преглед тарифе "
+    "прије и послије намјераване измјене, начин обавјештења корисника услуге плаћања о намјераваној измјени тарифе, "
+    "процјену оправданости планиране измјене тарифе са прецизираним разлозима за повећања важећих цијена, коришћене "
+    "механизме формирања увећаних цијена, исказану детаљну структуру трошкова по врстама и промјене тих трошкова због "
+    "којих банка предлаже измјену тарифе (нпр. промјена трошкова у вези са учешћем у платним системима, односно у вези "
+    "са учешћем у картичним системима плаћања у смислу закона којим се уређују међубанкарске накнаде и посебна правила "
+    "пословања код платних трансакција на основу платних картица), као и процјену утицаја измјена тарифе на "
+    "профитабилност банке;\n"
+    "2) да обезбиједи у писаној форми образложено мишљење контролне функције праћења усклађености пословања о "
+    "усклађености те измјене са релевантним прописима и интерним актима банке.\n"
+    "(5) Прије доношења одлуке о измјени тарифе, банка је дужна узети у обзир резултате анализе, као и мишљење "
+    "контролне функције праћења усклађености пословања из става 4. овог члана.\n"
+    "(6) Банка је дужна да обавијести Агенцију о измјени тарифе најкасније 45 дана прије планираног усвајања те измјене "
+    "и да јој уз то обавјештење достави анализу и податке, као и мишљење контролне функције праћења усклађености "
+    "пословања из става 4. овог члана (у даљем тексту: документација).\n"
+    "(7) Рок из става 6. овог члана рачуна се од достављања уредне документације.\n"
+    "(8) Ако је по обавјештењу из става 6. овог члана затражила допуну документације, Агенција може одредити "
+    "одговарајући рок прије чијег истека банка не може доставити допуњену документацију.\n"
+    "(9) Рок из става 8. овог члана не може бити дужи од шест мјесеци.“\n"
+    "Члан 2.\n"
+    "У члану 82. став 7. мијења се и гласи:\n"
+    "„Банка је дужна обезбиједити да је члан органа управљања банке упознат са очекивањима банке везаним за временску "
+    "расположивост. Банка је дужна документовати да је члан органа управљања банке спреман и у могућности да посвети "
+    "довољно времена обављању своје функције.“\n"
+    "Члан 3.\n"
+    "Ова одлука ступа на снагу осмог дана од објављивања у „Службеном гласнику Републике Српске“.\n"
+    "Број: УО-418/23\nДатум, 06.04.2023. год.\nПРЕДСЈЕДНИК УПРАВНОГ ОДБОРА\nБратољуб Радуловић"
 )
 
 ACTS = {
@@ -484,6 +772,377 @@ ACTS = {
             "2. co-financing contracts with a person in a special relationship) is replaced and the second sub-point is "
             "gone.",
             ABRS_TOC.format("only the amending decision 115/24"),
+        ],
+    },
+    "rs-governance": {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "slug": "odluka-o-sistemu-upravljanja-u-banci",
+        "title": "Одлука о систему управљања у банци",
+        "gazette": "Službeni glasnik Republike Srpske 62/21, 26/22, 35/23, 106/25",
+        "published": {"issue": "62/21", "date": "2021-07-05", "source": RS_TOC_321},
+        "url": ABRS + "2023/10/OdlSistUpravljUBanci.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "join_preamble": True,
+        "sections": True,
+        "cyrillic_headings": True,
+        "replace_lines": [
+            {"first": line, "last": line, "count": 1, "lines": parts,
+             "why": "The numbered section title(s) and the title of the article below are printed on one line: "
+                    + " | ".join(repr(p) for p in parts) + "; split."}
+            for line, parts in (
+                ("1. Опште одредбе Предмет одлуке", ["1. Опште одредбе", "Предмет одлуке"]),
+                ("2. Систем управљања у банци 2.1. Општи захтјеви Систем управљања у банци",
+                 ["2. Систем управљања у банци", "2.1. Општи захтјеви", "Систем управљања у банци"]),
+                ("2.2. Организациона структура Општи захтјеви", ["2.2. Организациона структура", "Општи захтјеви"]),
+                ("2.3. Систем управљања ризицима Општи захтјеви", ["2.3. Систем управљања ризицима", "Општи захтјеви"]),
+                ("2.4. Систем унутрашњих контрола и контролне функције банке Општи захтјеви",
+                 ["2.4. Систем унутрашњих контрола и контролне функције банке", "Општи захтјеви"]),
+                ("2.5. Политике и праксе накнада 2.5.1. Доношење и примјена Политике накнада",
+                 ["2.5. Политике и праксе накнада", "2.5.1. Доношење и примјена Политике накнада"]),
+                ("3. Савјесно поступање чланова органа банке 3.1. Основна правила савјесног поступања Професионални и "
+                 "етички стандарди", ["3. Савјесно поступање чланова органа банке",
+                                      "3.1. Основна правила савјесног поступања", "Професионални и етички стандарди"]),
+                ("4.1. Захтјеви за банку Примјена", ["4.1. Захтјеви за банку", "Примјена"]),
+            )
+        ],
+        "start": "На основу члана 5. став 1. тачка. б, члана 20. став 2. тачка б. и члана 37.",
+        "end": "Број: УО-233/21",
+        "drop": [("ОДЛУКУ", "Предмет одлуке")],   # the section title above is lifted out first
+        "heading_from_preamble": ("čl. 1", "Предмет одлуке"),
+        "title_below_in": ["čl. 84"],
+        "join_also": ["8. и 9. овог члана, цијени"],   # "ст." at a line end, the paragraph numbers on the next line
+        "layout": {"preamble_start": "На основу", "title_above": True},
+        "amendments": [
+            {"act": "26/22", "file": "26-22.pdf", "url": ABRS + "2023/10/Izm1OdlSistUpravljUBanci.pdf",
+             "transcription": TRANSCRIBED_26_22},
+            {"act": "35/23", "file": "35-23.pdf", "url": ABRS + "2023/10/Izm2OdlSistUpravljUBanci.pdf",
+             "transcription": TRANSCRIBED_35_23},
+            {"act": "106/25", "file": "106-25.pdf", "url": ABRS + "2025/12/UO224Izm3OdlSistUpravljUBanci03122025.pdf"},
+        ],
+        "also": ["https://abrs.ba/o-sistemu-upravljanja-u-banci/"],
+        "notes": [
+            "Decision of the Agency's Управни одбор (broj УО-233/21 of 15 June 2021) under Zakon o Agenciji za "
+            "bankarstvo Republike Srpske čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37 and Zakon o bankama Republike "
+            "Srpske; Službeni glasnik Republike Srpske 62/21 (5. 7. 2021); in force on the eighth day after publication; "
+            "banks to comply by 31 December 2021 (čl. 86). It replaced five decisions of 2017 (on risk management, "
+            "internal controls, remuneration, conduct and assessment of board members; čl. 86 st. 2). " + ABRS_SCOPE,
+            ABRS_SOURCE.format("'О систему управљања у банци', PDF /wp-content/uploads/2023/10/OdlSistUpravljUBanci.pdf; "
+                               "the amending decisions /2023/10/Izm1OdlSistUpravljUBanci.pdf (26/22) and "
+                               "/2023/10/Izm2OdlSistUpravljUBanci.pdf (35/23), both scans with no text layer, and "
+                               "/2025/12/UO224Izm3OdlSistUpravljUBanci03122025.pdf (106/25, text layer)"),
+            "Not ingested: Прилог 1 (Правила за управљање тржишним ризиком), Прилог 2 (… оперативним ризиком) and "
+            "Прилог 3 (… осталим ризицима), printed after the signature; so 106/25 čl. 15, which changes a number in "
+            "Прилог 1 st. 7 ('113.' to '117.'), is not applied. The questionnaire the Agency posts with the decision "
+            "(Упитник за процјену подобности цјелокупног састава органа управљања, an Excel file) is not ingested.",
+            "The text layer types some words with Latin letters that look like Cyrillic ones, as the Agency's file "
+            "does; kept as in the file (MH-118 did the same).",
+            "Not an official consolidated text: the Одлука о измјенама и допуни … (УО-320/22 of 21 March 2022; Službeni "
+            "glasnik Republike Srpske 26/22), the Одлука о измјени и допуни … (УО-418/23 of 6 April 2023; 35/23) and the "
+            "Одлука о измјенама и допунама … (УО-224/25 of 3 December 2025; 106/25), each in force on the eighth day "
+            "after publication, applied by scripts/corpus/banking_bylaws.py (amend.py). 26/22 and 35/23 are scans; they "
+            "were rendered and transcribed (TRANSCRIBED_26_22, TRANSCRIBED_35_23), and the inserted text checked against "
+            "the transcriptions.",
+            "Readings of the amendments: 26/22 čl. 1 deletes the sentence 'Обрачунски период је најмање једна година.', "
+            "printed as its own line after čl. 2 st. 1 tač. 29; 26/22 čl. 2 quotes the new st. 3 of čl. 49 without its "
+            "number, numbered (3) as its st. 2 renumbers the rest; 35/23 čl. 1 inserts 'члан 22а.' (id čl. 22a) with no "
+            "title; 35/23 čl. 2 quotes the new čl. 82 st. 7 without its number, kept as (7); 106/25 čl. 7 st. 1 deletes "
+            "'овим' in čl. 39 st. 6 tač. 11 ('у складу са законом'); 106/25 čl. 13 st. 3 deletes the 'и' right after "
+            "'Политике накнада' in čl. 67 st. 12 tač. 1, where the new words go; 106/25 čl. 9 adds čl. 44 st. 7 as "
+            "printed, its second sentence on a line of its own.",
+            ABRS_TOC_321.format("26/22, 35/23 and 106/25 as the only acts amending this decision"),
+        ],
+    },
+    "rs-credit-risk": {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "slug": "odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+        "title": "Одлука о управљању кредитним ризиком и утврђивању очекиваних кредитних губитака",
+        "gazette": "Službeni glasnik Republike Srpske 50/26",
+        "published": {"issue": "50/26", "date": "2026-06-05", "source": RS_TOC},
+        "url": ABRS + "2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "sections": True,
+        "cyrillic_headings": True,
+        "join_preamble": True,
+        "keep_lines": ["гдје је:"],
+        "join_also": ["POCI имовини."],   # a page break before a word in Latin capitals
+        "replace_lines": [
+            {"first": "Do =", "last": "NPVo-NPVt NPVo", "count": 2, "lines": ["Do = (NPVo-NPVt) / NPVo"],
+             "why": "čl. 21 st. 7: the formula is printed as a fraction (NPVo-NPVt over NPVo); written on one line as "
+                    "'Do = (NPVo-NPVt) / NPVo', the parentheses and '/' standing for the fraction bar."},
+            {"first": "Изложеност која није обезбијеђена прихватљивим колатералом", "last": "Изложеност која је у "
+             "цијелости обезбијеђена", "count": 6, "lines": RS_CR_DIAGRAM,
+             "why": "čl. 26 st. 2: the 'дијаграм' is a table with merged cells (the partly secured exposure split into "
+                    "its unsecured and secured part, each with its loss rate); written as one line per case, the cells "
+                    "joined by ' | ', a merged cell repeated on each row it spans (read on a pdf.js rendering of page "
+                    "25)."},
+        ],
+        "tables": [
+            {"where": "čl. 26 st. 1, Табела 1", "first": "Р. бр. Дaни кaшњeњa", "header_lines": 2, "rows": 6,
+             "header": ["Р. бр.", "Дaни кaшњeњa", "Mинимaлни oчeкивaни крeдитни губитaк"]},
+            {"where": "čl. 26 st. 1, Табела 2", "first": "Р. бр. Дaни кaшњeњa", "header_lines": 2, "rows": 5,
+             "header": ["Р. бр.", "Дaни кaшњeњa", "Mинимaлни oчeкивaни крeдитни губитaк"]},
+            {"where": "čl. 27 st. 1, Табела 3", "first": "Р. бр. Дaни кaшњeњa", "header_lines": 2, "rows": 8,
+             "header": ["Р. бр.", "Дaни кaшњeњa", "Mинимaлни oчeкивaни крeдитни губитaк"]},
+            {"where": "čl. 30 st. 4, Табела 4", "first": "Р. бр.", "exact": True, "header_lines": 3, "rows": 12,
+             "header": ["Р. бр.", "Врста прихватљивог колатерала", "Корективни фактор (%)"]},
+        ],
+        "start": "На основу чл. 89. и 90. Закона о банкама Републике Српске",
+        "end": "Број: УО-274/26",
+        "drop": [("О Д Л У К У", "Предмет одлуке")],   # the section title above is lifted out first
+        "heading_from_preamble": ("čl. 1", "Предмет одлуке"),
+        "layout": {"preamble_start": "На основу", "title_above": True},
+        "amendments": [],
+        "also": ["https://abrs.ba/o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka/"],
+        "notes": [
+            "Decision of the Agency's Управни одбор (broj УО-274/26 of 27 May 2026) under Zakon o bankama Republike "
+            "Srpske čl. 89 and 90; Službeni glasnik Republike Srpske 50/26 (5. 6. 2026); in force on the eighth day after "
+            "publication, applied from 1 July 2026 (čl. 35 st. 1). From then the decision of the same title 48/19, "
+            "109/19, 73/21, 35/23, 101/23, 106/25 ceased to apply (čl. 35 st. 3). " + ABRS_SCOPE,
+            ABRS_SOURCE.format("'О управљању кредитним ризиком и утврђивању очекиваних кредитних губитака', PDF "
+                               "/wp-content/uploads/2026/06/UO274OdlUpravljanjeKreditnimRizikom27052026.pdf"),
+            "Tables, the diagram and the formula are kept as printed in content (every word, number and symbol), only "
+            "their layout is written on lines: see the notes below.",
+            "Not ingested: ПРИЛОГ 1 ('Сигнали потенцијалног погоршања кредитног квалитета') printed after the signature.",
+            "The text layer types many words with Latin letters that look like Cyrillic ones ('Taбeлa', 'дaнa'), as "
+            "the Agency's file does; kept as in the file (MH-118 did the same).",
+            ABRS_TOC_321.format("no act amending or repealing this decision"),
+        ],
+    },
+    "rs-supervision": {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "slug": "odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora",
+        "title": "Одлука о начину провођења надзора банака и предузимању мјера надзора",
+        "gazette": "Službeni glasnik Republike Srpske 96/25",
+        "published": {"issue": "96/25", "date": "2025-11-07", "source": RS_TOC},
+        "url": ABRS + "2025/11/UO204OdlNadzorBan04112025.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "join_preamble": True,
+        "sections": True,
+        "replace_lines": [
+            {"first": f"{n}. {sec} {art}", "last": f"{n}. {sec} {art}", "count": 1, "lines": [f"{n}. {sec}", art],
+             "why": f"The numbered section title '{n}. {sec}' and the title of the article below it ('{art}') are "
+                    "printed on one line; split."}
+            for n, sec, art in ((1, "Опште одредбе", "Опште одредбе"), (2, "Начин обављања надзора", "Обављање надзора"),
+                                (3, "Мјере надзора", "Предузимање мјера надзора"),
+                                (4, "Надзор банкарске групе на консолидованој основи", "Надзор на консолидованој основи"))
+        ],
+        "start": "На основу члана 183. Закона о банкама Републике Српске",
+        "end": "Број: УО-204/25",
+        "drop": [("OДЛУКУ", "Опште одредбе")],   # the section title above is lifted out first
+        "heading_from_preamble": ("čl. 1", "Опште одредбе"),
+        "layout": {"preamble_start": "На основу", "title_above": True},
+        "amendments": [],
+        "also": ["https://abrs.ba/o-nadzoru-banaka-_/"],
+        "notes": [
+            "Decision of the Agency's Управни одбор (broj УО-204/25 of 4 November 2025) under Zakon o bankama Republike "
+            "Srpske čl. 183; Službeni glasnik Republike Srpske 96/25 (7. 11. 2025); in force on the eighth day after "
+            "publication (čl. 23 st. 1). It replaced the decision of the same title 116/17, 103/21, 43/25 (УО-334/17, "
+            "УО-262/21, УО-170/25; čl. 23 st. 2). " + ABRS_SCOPE,
+            ABRS_SOURCE.format("'О надзору банака', PDF /wp-content/uploads/2025/11/UO204OdlNadzorBan04112025.pdf"),
+            "The text layer types many words with Latin letters that look like Cyrillic ones ('Aгeнциja', 'нaдзoр'), as "
+            "the Agency's file does; kept as in the file (MH-118 did the same).",
+            ABRS_TOC_321.format("no act amending or repealing this decision"),
+        ],
+    },
+    "fbih-aml": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+        "title": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "published": {"issue": "79/24", "date": "2024-10-09", "source": FBIH_TOC},
+        "url": FBA + "/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_"
+                     "aktivnosti_pDl.pdf",
+        "transcription": "fbih-odluka-o-upravljanju-rizikom-od-pranja-novca-79-24.txt",
+        "join_preamble": True,
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu čl. 93. i 101. Zakona o sprečavanju pranja novca",
+        "end": "Broj: U.O.-28-02/24",
+        "drop": [("ODLUKU", "I. Opšte odredbe")],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "amendments": [],
+        "also": [FBA + "/bs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti-"
+                       "sluzbene-novine-federacije-bih-broj-7924"],
+        "notes": [
+            "Adopted at the session of 2 October 2024 (broj U.O.-28-02/24) under the state Zakon o sprečavanju pranja "
+            "novca i finansiranja terorističkih aktivnosti 13/24 čl. 93 and 101 (corpus/state/zakon-o-sprecavanju-pranja-"
+            "novca-i-finansiranja-teroristickih-aktivnosti), Zakon o Agenciji za bankarstvo FBiH čl. 5 st. 1 tač. i, "
+            "čl. 19 st. 1 tač. c and the Agency's Statut; Službene novine Federacije BiH 79/24 (9. 10. 2024); in force "
+            "on the eighth day after publication (čl. 48). It applies to the obliged entities ('obveznici') the Agency "
+            "supervises under that law (čl. 93 of the law makes the entity banking agencies supervisors). " + FBA_SCOPE,
+            "Which decision of this title is in force: 79/24. Its čl. 47 st. 2 repeals the decision of the same title "
+            "in Službene novine Federacije BiH 10/24 (7. 2. 2024) on the day 79/24 enters into force; the act lists show "
+            "no later act of this title or amending 79/24.",
+            FBA_SOURCE.format("page of the decision, PDF /upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_"
+                              "novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf").replace(
+                "text layer, Bosnian", "a 25-page scan with no text layer, Bosnian"),
+            "Kept as printed (the transcription checked each on a zoomed rendering): čl. 1 'uravljanje' (for 'upravljanje') and no colon after "
+            "'Ovom odlukom se propisuju'; čl. 12 st. 6 cites 'stava (4)' for the notice duty of st. 5; čl. 17 st. 1 "
+            "'obveznci'; čl. 19 st. 1 'Pojednostavljenje mjere'; čl. 37 st. 5 'prikupit pisano odobrenja'; čl. 44 "
+            "st. 1 'trasfera'; čl. 45 st. 2–3 'procijeni'/'procijenom rizika'.",
+            FBA_TOC_321.format("no act amending this decision"),
+        ],
+    },
+    "fbih-credit-risk": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+        "title": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "published": {"issue": "100/25", "date": "2025-12-31", "source": FBIH_TOC},
+        "url": FBA + "/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu čl. 80. stav (5) i 81. stav (15) Zakona o bankama",
+        "join_preamble": True,
+        "end": "Broj: U.O.-42-06/25",
+        "drop": [("ODLUKU", "1. Opće odredbe")],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "split_titles": ["Kreditni proces", "Proces raspoređivanja izloženosti u nivoe kreditnog rizika",
+                         "Minimalne stope očekivanih kreditnih gubitaka za nivo kreditnog rizika 2",
+                         "Prihvatlјiv kolateral", "Stupanje na snagu"],
+        "keep_lines": ["gdje je:", "n(d-12,d0) – "],
+        "join_also": ["POCI imovini iz stava (1) ovog člana, pri čemu",   # a page break before a capital
+                      "4. do 17. ove odluke."],   # "čl." at a line end, the article numbers on the next line
+        "replace_lines": [
+            {"first": "NPVo-NPVt", "last": "Do = NPVo gdje je:", "count": 2,
+             "lines": ["Do = (NPVo-NPVt) / NPVo", "gdje je:"],
+             "why": "čl. 21 st. 8: the formula is printed as a fraction (NPVo-NPVt over NPVo); written on one line as "
+                    "'Do = (NPVo-NPVt) / NPVo', the parentheses and '/' standing for the fraction bar."},
+            {"first": "R.br. Dani kašnjenja", "earliest": True, "last": "6. preko 1460 dana", "count": 7, "lines": FBIH_CR_TABLE_1,
+             "why": TABLE_NOTE.format("čl. 27 st. 1, Tabela 1")},
+            {"first": "R.br. Dani kašnjenja", "earliest": True, "last": "5. preko 456 dana", "count": 6, "lines": FBIH_CR_TABLE_2,
+             "why": TABLE_NOTE.format("čl. 27 st. 1, Tabela 2")},
+            {"first": "Izloženost koja nije osigurana prihvatljivim kolateralom", "last": "Osigurani dio", "count": 4,
+             "lines": FBIH_CR_DIAGRAM,
+             "why": "čl. 27 st. 2: the 'dijagram' is a table with merged cells (the partly secured exposure split into "
+                    "its unsecured and secured part, each with its loss rate); written as one line per case, the cells "
+                    "joined by ' | ', a merged cell repeated on each row it spans."},
+            {"first": "R.br. Dani kašnjenja", "earliest": True, "last": "8. preko 365 dana", "count": 11, "lines": FBIH_CR_TABLE_3,
+             "why": TABLE_NOTE.format("čl. 28 st. 1, Tabela 3")},
+            {"first": "R.br. Vrsta prihvat", "last": "12. Pokretna imovina - teretna vozila", "count": 22,
+             "lines": FBIH_CR_TABLE_4, "why": TABLE_NOTE.format("čl. 31 st. 4, Tabela 4")},
+            {"first": "𝑉𝑚𝑎𝑥 = ", "last": "∑𝑇𝑛(𝑑−12,𝑑0) – ", "count": 11, "lines": FBIH_CR_VMAX,
+             "why": "čl. 33 st. 1 tač. h alineja 3): the formula and its symbols are set as mathematics (italic "
+                    "letters, sub- and superscripts), which the text layer breaks over several lines in mathematical "
+                    "italic letters (U+1D400 block); written in plain letters on one line each, a subscript after '_' "
+                    "and a superscript after '^' in braces: 'Vmax = Med(Vavg_{i=1}^{n}) × ∑T_{n(d-12,d0)}'."},
+        ],
+        "amendments": [],
+        "also": [FBA + "/bs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdivanju-ocekivanih-kreditnih-gubitaka-sluzbene-"
+                       "novine-federacije-bih-broj-10025-napomena-primjena-odluke-od"],
+        "notes": [
+            "Adopted at the session of 23 December 2025 (broj U.O.-42-06/25) under Zakon o bankama 27/17, 22/25 čl. 80 "
+            "st. 5 and 81 st. 15, Zakon o Agenciji za bankarstvo FBiH čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c; Službene "
+            "novine Federacije BiH 100/25 (31. 12. 2025); in force on the eighth day after publication, applied from "
+            "30 June 2026 (čl. 37). From then the decision of the same title 44/19, 37/20, 35/25 ceased to apply "
+            "(čl. 36 st. 3). " + FBA_SCOPE,
+            FBA_SOURCE.format("PDF /upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf"),
+            "Tables, the diagram and the formulas are kept as printed in content (every word, number and symbol), "
+            "only their layout is written on lines: see the notes below.",
+            "Not ingested: Prilog 1 ('Signali potencijalnog smanjenja kreditnog boniteta', a list of 20 signals) printed "
+            "after the signature, to which čl. 9 st. 3 refers.",
+            "'lј' and 'nј' are typed with the Cyrillic 'ј' in many words ('upravlјanje', 'slјedeća'), as in the PDF; kept.",
+            FBA_TOC_321.format("no act amending or repealing this decision"),
+        ],
+    },
+    "fbih-governance": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-sistemu-internog-upravljanja-u-banci",
+        "title": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "published": {"issue": "39/21", "date": "2021-05-19", "source": FBIH_TOC_321},
+        "url": FBA + "/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu čl. 48., 63., 64., 80, 81, 83., 131. i 140.",
+        "join_preamble": True,
+        "end": "Broj: U.O.-60-02/21",
+        "drop": [("ODLUKU", "I. OPĆE ODREDBE")],
+        "sections": True,
+        "joins_division": ["IV. PROCJENA ISPUNJAVANJA USLOVA ZA ČLANOVE ORGANA BANKE I"],
+        "append_lines": ["(7) i (8) i 8. stav (2) Odluke o uslovima i postupku"],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "amendments": [
+            {"act": "35/25", "file": "35-25.pdf",
+             "url": FBA + "/upload/docs/4_odluka_o_izmj_i_dop_odluke_o_sist_int_upr_za_uo_bos_ve0.pdf"},
+        ],
+        "also": [FBA + "/bs/odluka-o-sistemu-internog-upravljanja-u-banci-sluzbene-novine-federacije-bih-broj-3921"],
+        "notes": [
+            "Adopted at the session of 12 May 2021 (broj U.O.-60-02/21) under Zakon o bankama 27/17 čl. 48, 63, 64, 80, "
+            "81, 83, 131 and 140 st. 1 tač. f, Zakon o Agenciji za bankarstvo FBiH čl. 5 st. 1 tač. h, čl. 19 st. 1 "
+            "tač. c; Službene novine Federacije BiH 39/21 (19. 5. 2021); in force on the eighth day after publication, "
+            "applied from 31 December 2021 (čl. 90). From then six decisions of 2017 (81/17: risk management, internal "
+            "controls, control functions, remuneration, conduct; 90/17: assessment of board members) ceased to apply "
+            "(čl. 89 st. 1). " + FBA_SCOPE,
+            FBA_SOURCE.format("PDF /upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_"
+                              "uVz.pdf; the amending decision /upload/docs/4_odluka_o_izmj_i_dop_odluke_o_sist_int_upr_za_"
+                              "uo_bos_ve0.pdf"),
+            "Not an official consolidated text: the Odluka o izmjeni i dopunama … (U.O.-34-04/25 of 6 May 2025; Službene "
+            "novine Federacije BiH 35/25, 14. 5. 2025; in force on the eighth day after publication, its čl. 5) applied "
+            "by scripts/corpus/banking_bylaws.py (amend.py).",
+            "Reading of 35/25 čl. 3: the words to replace are quoted with a leading space ('„ čl. 48. stav (6) i 64. "
+            "Zakona“'); matched without it. Its čl. 1 cites the decision as 'Odluci o sistemu internog upravljanje u banci' "
+            "(sic).",
+            FBA_TOC_321.format("35/25 as the only act amending this decision"),
+        ],
+    },
+    "fbih-supervision": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
+        "title": "Odluka o superviziji banaka i postupcima Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 90/17, 94/21, 35/25",
+        "published": {"issue": "90/17", "date": "2017-11-22", "source": FBIH_TOC_321},
+        "url": FBA + "/images/banke_podzakonski_2/Odluka_o_superviziji_FBA_bos.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "start": "Na osnovu člana 5. stav (1) tačka h) i člana 19. stav (1) tačka c)",
+        "join_preamble": True,
+        "end": "Broj: U.O.-10-6/17",
+        "drop": [("ODLUKU", "I. OPĆE ODREDBE")],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "split_titles": ["Oduzimanje dozvole za rad", "Izricanje novčane kazne", "Stupanje na snagu"],
+        "amendments": [
+            {"act": "94/21", "file": "94-21.pdf",
+             "url": FBA + "/upload/docs/odluka_o_izmj_i_dop_odluke_o_superviziji_banaka_bos_uo_19_11_21_B68.pdf"},
+            {"act": "35/25", "file": "35-25.pdf",
+             "url": FBA + "/upload/docs/2_odluka_o_izm_i_dop_odluke_o_superviziji_banaka_za_uo_bos_1QE.pdf"},
+        ],
+        "also": [FBA + "/bs/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-fbihbr-sluzbene-novine-"
+                       "federacije-bih-br9017"],
+        "notes": [
+            "Adopted at the session of 8 November 2017 (broj U.O.-10-6/17) under Zakon o Agenciji za bankarstvo FBiH "
+            "čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c and Zakon o bankama 27/17 čl. 138 st. 3, 164 and 248; Službene "
+            "novine Federacije BiH 90/17 (22. 11. 2017); in force on the eighth day after publication (čl. 26). It "
+            "replaced the decision of the same title 3/03 (čl. 25). " + FBA_SCOPE,
+            FBA_SOURCE.format("page of the decision, PDF /images/banke_podzakonski_2/Odluka_o_superviziji_FBA_bos.pdf; "
+                              "the amending decisions /upload/docs/odluka_o_izmj_i_dop_odluke_o_superviziji_banaka_bos_"
+                              "uo_19_11_21_B68.pdf and /upload/docs/2_odluka_o_izm_i_dop_odluke_o_superviziji_banaka_"
+                              "za_uo_bos_1QE.pdf"),
+            "Not an official consolidated text: the Odluka o izmjenama i dopunama … (U.O.-67-03/21 of 19 November 2021; "
+            "Službene novine Federacije BiH 94/21, 24. 11. 2021) and the Odluka o izmjeni i dopuni … (U.O.-34-02/25 of 6 "
+            "May 2025; 35/25, 14. 5. 2025), each in force on the eighth day after publication, applied by "
+            "scripts/corpus/banking_bylaws.py (amend.py).",
+            "Kept as printed: čl. 24 numbers its paragraphs (1), (2), (2), (4), (5).",
+            "Readings of the amendments: 94/21 čl. 2 adds the words to čl. 4 st. 1 tač. c, which 35/25 čl. 1 then "
+            "relabels d) when it inserts a new c); 35/25 čl. 2 replaces the word 'upozorenja' in čl. 18 st. 1 ('iz "
+            "pisanog upozorenja' → 'iz pisanog naloga'), not 'upozorenjem' earlier in the sentence.",
+            FBA_TOC_321.format("94/21 and 35/25 as the only acts amending this decision"),
         ],
     },
 }
