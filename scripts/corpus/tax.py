@@ -19,7 +19,8 @@
   fbih-income     Zakon o porezu na dohodak: the Tax Administration of FBiH's unofficial consolidated text (10/08, 9/10,
                   44/11, 7/13, 65/13), PDF from pufbih.ba, corrected by amend.py to the Bosnian texts of the five acts
                   on the Government of FBiH's register of laws (MH-291).
-  fbih-profit     Zakon o porezu na dobit: the Tax Administration's consolidated text (15/16, 15/20), one slip corrected.
+  fbih-profit     Zakon o porezu na dobit: the Tax Administration's consolidated text (15/16, 15/20), corrected by
+                  amend.py to the Bosnian texts of both acts on the Government of FBiH's register of laws (MH-293).
   fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: 33/02 from the Government of FBiH's register of
                   laws with 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 and 44/22 applied by amend.py (MH-291).
 
@@ -433,6 +434,7 @@ FBIH_CHECKED = ("The act lists of Službene novine FBiH 2002–2026 (gazette_toc
                 "2026-12-14; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay "
                 "unchecked).")
 
+FBIH_PARLIAMENT = "https://parlamentfbih.gov.ba/v2/userfiles/file/"   # adopted texts (Usvojeni materijali_YYYY)
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"   # the Government of FBiH's old register (fbih_register.py)
 FBIH_ADMIN_CONSOLIDATED = ("https://pufbih.ba/v1/public/upload/zakoni/"
                            "Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf")
@@ -576,7 +578,12 @@ FBIH_ACTS = {
         "url": PUFBIH_CDN + "15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
         "page": PUFBIH_API,
         "amendment_urls": [PUFBIH_CDN + "15-16-zakon-o-porezu-na-dobit_1_TIDKtIiPQ.pdf",
-                           PUFBIH_CDN + "15-20-izmjena-zakona-o-porezu-na-dobit_WppmLJCQR.pdf"],
+                           PUFBIH_CDN + "15-20-izmjena-zakona-o-porezu-na-dobit_WppmLJCQR.pdf",
+                           FBIH_REGISTER + "2016/zakoni/2h.html", FBIH_REGISTER + "2020/Zakoni/2.htm",
+                           FBIH_PARLIAMENT + "Usvojeni%20materijali_2020/"
+                           "Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20porezu%20na%20dobit_bos.pdf",
+                           "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/"
+                           "Zakon%20o%20porezu%20na%20dobit_hr.pdf"],
         "jurisdiction": "fbih",
         "slug": "zakon-o-porezu-na-dobit",
         "title": "Zakon o porezu na dobit",
@@ -611,13 +618,31 @@ FBIH_ACTS = {
             "with the law 15/16 and the amending act 15/20. Not gazette pages; the consolidation is unofficial. Its "
             "title lines and the signatures after čl. 62 are left out. The same API entry lists the earlier Zakon o "
             "porezu na dobit (97/07, 14/08, 39/09) as 'NIJE U PRIMJENI'; čl. 61 of 15/16 repeals it.",
-            "Compared with 15/20 (Tax Administration copy of the Bosnian text) word by word, and with the original "
-            "15/16 where the consolidation looked odd: čl. 49 is as 15/16 and 15/20 make it. One slip corrected to "
-            "15/20 čl. 3 (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dobit.json): čl. 19 st. 7 reads "
-            "'imovine iz stava (1) ovog člana, koji', with the comma the amending act prints.",
-            "Kept as published (also in the 15/16 copy): čl. 37 st. 1 'bruto' at a line end and '- plaće' on the next "
-            "line, joined as 'bruto - plaće'; čl. 19 st. 2 tač. e prints its rate '- 33,3%,' on the next line, "
-            "joined; 'knjigo-vodstveno', 'računo-vodstvenim', 'propisi-ma' in čl. 16 st. 1 as 15/20 prints them.",
+            "Compared (MH-293) article by article with the Bosnian texts on the Government of FBiH's register of laws "
+            "(scripts/corpus/fbih_register.py; the Government's copies of the texts as published): 15/16 "
+            "(" + FBIH_REGISTER + "2016/zakoni/2h.html; the register labels it 'bosanski jezik', 2.html is the "
+            "Croatian) for every provision 15/20 did not write, and 15/20 (" + FBIH_REGISTER + "2020/Zakoni/2.htm, "
+            "linked from the 2020 register on /bs/zakoni) for čl. 16 st. 1 and 2, čl. 18 st. 4, čl. 19 and čl. 49, "
+            "every amending instruction checked against the text it produces. Section and division titles, paragraph "
+            "numbers and list items match 15/16 (čl. 19 and 49 as 15/20 renumbers them). Corrected (edits in "
+            "scripts/corpus/amendments/fbih-zakon-o-porezu-na-dobit.json): to 15/16, čl. 3 st. 1 'inozemnom tržištu' "
+            "(the consolidation 'inostranom'), čl. 41 st. 2 'pod uvjetom da' ('uslovom'), čl. 17 st. 2 'iz člana 9. "
+            "stav (1)' (no full stop after 9), 'uime' in čl. 6 st. 6 and in čl. 38 st. 4 and 5 and čl. 48 st. 3 ('u "
+            "ime'; 15/16 writes 'uime' throughout, also in the Croatian texts), čl. 26 st. 2 'porezno-pravnog' and čl. "
+            "37 st. 1 'bruto-plaće' (the consolidation 'porezno - pravnog', 'bruto - plaće'); to 15/20 čl. 1, čl. 16 "
+            "st. 1 'knjigovodstveno', 'računovodstvenim', 'propisima' (the consolidation keeps its PDF's line-end "
+            "hyphens: 'knjigo-vodstveno', 'računo-vodstvenim', 'propisi-ma') and its second sentence ('Prihodi po "
+            "osnovu umanjenja …') on its own line, as the register and the Parliament's adopted text print it; to 15/20 "
+            "čl. 3, čl. 19 st. 7 'imovine iz stava (1) ovog člana, koji', with the comma the amending act prints.",
+            "Readings of the Bosnian register page not followed, where the Tax Administration's copy of 15/16 and the "
+            "Croatian texts (the register's 2.html and the Parliament's adopted text, usvojeni_p_14_18/'Zakon o porezu "
+            "na dobit_hr.pdf') agree with the consolidation: čl. 2 st. 2 tač. a–c 'obveznik\"znači', 'lice\"znači' (no "
+            "space after the quotation mark), čl. 17 st. 1 'člana 9. Stav (1)', čl. 22 st. 1 'tužbu iliprijedlog', čl. 38 "
+            "st. 6 'brutoiznos', čl. 58 st. 2 tač. g 'čl. Od 44.': kept as 'obveznik\" znači', 'stav', 'ili prijedlog', "
+            "'bruto iznos', 'od'. In 15/20 čl. 3 the register page reads 'imovine iz stave (1)'; the Tax Administration's "
+            "copy and the Parliament's adopted text (Usvojeni materijali_2020) read 'stava', kept.",
+            "Kept as published (also in the register's 15/16 page): čl. 19 st. 2 tač. e prints its rate '- 33,3%,' on "
+            "the next line, joined.",
             FBIH_CHECKED,
         ],
     },
