@@ -27,6 +27,10 @@ edits before it), so write them in the order the amending article states its cha
       An article id may appear only once, unless the edit says "duplicate": true: an amending act that numbers
       a new article like an existing one (RS Zakon o srednjem obrazovanju i vaspitanju, two "Član 173a.", MH-249).
       Later edits that name such an article reach its first entry.
+  {"op": "set_title", "by": …, "article": "čl. 29", "through": "čl. 31", "field": "section", "text": "1. …"}
+      An amending act adds a title ("dodaje se naslov novog odjeljka"): sets the field of every article from
+      "article" through "through" (default: that article alone), replacing a title they had. All must be in one
+      "part" (MH-306, RS Zakon o koncesijama).
   {"op": "absent", "by": …, "pattern": "(?i)\\bdržavn\\w* organ", "allow": ["čl. 1"]}
       A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
 
@@ -121,6 +125,23 @@ def insert_article(articles: list[dict], edit: dict) -> None:
     articles.insert(i + 1, out)
 
 
+def set_title(articles: list[dict], edit: dict) -> None:
+    if edit["field"] not in FIELDS or not edit["text"]:
+        raise EditError(f"no field {edit['field']!r}" if edit["field"] not in FIELDS else "empty title")
+    i = find(articles, edit["article"])
+    j = find(articles, edit.get("through", edit["article"]))
+    if j < i:
+        raise EditError(f"{edit['through']} comes before {edit['article']}")
+    if len({articles[k].get("part") for k in range(i, j + 1)}) != 1:
+        raise EditError(f"{edit['article']} to {edit.get('through')} cross a division title")
+    for k in range(i, j + 1):
+        articles[k][edit["field"]] = edit["text"]
+    # keep the key order of the other entries (part, section, heading, paragraphs)
+    for k in range(i, j + 1):
+        a = articles[k]
+        articles[k] = {key: a[key] for key in ("article", *FIELDS, "paragraphs") if key in a} | a
+
+
 def absent(articles: list[dict], edit: dict) -> None:
     allowed = set(edit.get("allow", []))
     for a in articles:
@@ -163,6 +184,8 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
                 a["paragraphs"].insert(after, edit["text"])
             elif op == "insert_article":
                 insert_article(articles, edit)
+            elif op == "set_title":
+                set_title(articles, edit)
             elif op == "absent":
                 absent(articles, edit)
             else:

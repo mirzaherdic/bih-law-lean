@@ -562,6 +562,8 @@ def added_text(edit: dict) -> list[str]:
     if edit["op"] == "insert_article":
         new = edit["article"]
         return [t for t in [new.get("heading", "")] if t] + new["paragraphs"]
+    if edit["op"] == "set_title":   # the title the amending act adds: the last level of "1. … / 1.1 …"
+        return [edit["text"].split(" / ")[-1]]
     if edit["op"] == "replace":
         old, new = edit["old"], edit["new"]
         i = 0

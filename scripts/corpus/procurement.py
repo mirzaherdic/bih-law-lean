@@ -9,6 +9,12 @@
                      2007 site (koncesijebih.ba, Wayback Machine), with 56/04 (the Commission's PDF) applied (MH-305).
   fbih-concessions   Zakon o koncesijama (FBiH, 40/02): the Government of FBiH's old register (fbih_register.py), with
                      the Zakon o dopunama 61/06 (same register) applied (MH-305).
+  brcko-concessions  Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine (39/25): the Assembly's PDF from its
+                     register; it repealed the law of 2006 (41/06, 19/07, 02/08) (MH-306).
+  rs-concessions     Zakon o koncesijama (RS, 59/13): built by rs_education.build (RS_ACTS), as the RS registration law
+                     is in company.py: the National Assembly's adopted text checked word by word against the 59/13
+                     gazette page (vladars.rs, Wayback Machine), with 16/18 (checked against its gazette page), 70/20
+                     and 111/21 applied by amend.py (MH-306). --compare prints every word difference from the gazette.
 
 Why not the Parliamentary Assembly's unofficial consolidated text (parlament.ba, 'Neslužbeni prečišćeni tekst (juli
 2024.)', lawId=1216): its PDF marks the text of each amending act by its type face, and its text layer still holds
@@ -30,8 +36,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_act import ROOT, check_sequence, count_articles, split_articles  # noqa: E402
+from tax import brcko_page, brcko_url  # noqa: E402
 import fbih_register  # noqa: E402
 import labour_bylaws  # noqa: E402
+import rs_education  # noqa: E402
 
 SL = "https://www.sluzbenilist.ba/page/akt/"
 PARLAMENT = "https://www.parlament.ba/law/"
@@ -107,6 +115,23 @@ FBIH_CONCESSIONS_NOTES = [
     "zamjenik predsjednika' (čl. 10 st. 3), 'Parlamenu' (čl. 15 st. 4), 'djelatnosi' (čl. 34 st. 2), 'pema' and "
     "'dodjeljena' (čl. 29 st. 3), 'bogatstvo,dobro' (čl. 38); čl. 8 st. 2 ends without a full stop. Paragraph numbers "
     "in the 61/06 text and the law's references are by position (see above).",
+]
+BRCKO_CONCESSIONS_NOTES = [
+    "Law of the Assembly of Brčko District, adopted on 29 October 2025 (19th regular session; Broj: 01-02-2022/25), "
+    "published in Službeni glasnik Brčko distrikta BiH 39/25 (register file '01B39-25'; the issue's date was not read: "
+    "the gazette is not on a free official site); in force on the eighth day after publication (čl. 66 st. 1). It "
+    "repeals the Zakon o koncesijama Brčko distrikta Bosne i Hercegovine 41/06, 19/07 and 02/08 (čl. 66 st. 2), which "
+    "MH-306 named as the act to ingest; the earlier law and its amendments are not ingested, as they no longer apply "
+    "(procedures begun under it are finished under it, čl. 64 st. 1). The grantor is the Government of Brčko District "
+    "(čl. 2 tač. a, čl. 4).",
+    "Text: the Assembly's PDF of the law as adopted (skupstinabd.ba, laws register, folder 'Zakon o koncesijama'), with "
+    "a text layer. The Assembly's letterhead and the enacting clause above the title, and the signature, are left out. "
+    "No other copy was found to check it against. Not consolidated: it has no amending act.",
+    "Kept as published: 'ureduju' / 'ureduje' for 'uređuju' / 'uređuje' (čl. 31 st. 1, čl. 55, čl. 57); čl. "
+    "6 st. 1 'Ovaj zakon se ne primjenjuje;' and čl. 62 st. 1 '… pravno lice, ako;' (a semicolon for the colon that "
+    "opens a list); čl. 62 st. 1 tač. a) ends with ':'; čl. 47 st. 4 ends with a comma.",
+    "The Assembly's register (folder 'Zakon o koncesijama', checked 2026-12-15) holds this law only and no amending act; "
+    "the Brčko gazette's act lists are not on a free official site, so that is the only check.",
 ]
 
 ACTS = {
@@ -221,6 +246,199 @@ ACTS = {
         "also": [FBIH_REGISTER + "2002/zakoni/37_hrv.htm", FBIH_REGISTER + "2006/zakoni/41hrv.htm"],
         "notes": FBIH_CONCESSIONS_NOTES,
     },
+    "brcko-concessions": {
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine",
+        "title": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "url": brcko_url("Zakon o koncesijama", "01B39-25  Zakon o koncesijama u Brc--ko distriktu Bosne i "
+                                                "Hercegovine.pdf"),
+        "start": "O KONCESIJAMA U BRČKO DISTRIKTU BOSNE I HERCEGOVINE",
+        "end": "Broj: 01-02-2022/25",
+        "layout": {"title_below": True},
+        "amendments": [],
+        "also": [brcko_page("Zakon o koncesijama")],
+        "notes": BRCKO_CONCESSIONS_NOTES,
+    },
+}
+
+RS_ASSEMBLY = rs_education.ASSEMBLY
+# The RS Ministry of Finance posts gazette pages of laws it administers on vladars.rs; the site did not answer from the
+# runner (connection timed out, 2026-12-15), so they are read from the Wayback Machine (timestamp, path).
+VLADARS = "https://web.archive.org/web/{}id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/"
+RS_DIVISIONS = [("I", "OSNOVNE ODREDBE"), ("II", "PREDMET KONCESIJE"), ("III", "POLITIKA DODJELE KONCESIJA"),
+                ("IV", "NAČIN I POSTUPAK DODJELE KONCESIJE"),
+                ("V", "VRIJEME TRAJANjA KONCESIJE I KONCESIONA NAKNADA"), ("VI", "UGOVOR O KONCESIJI"),
+                ("VII", "PRAVA I OBAVEZE KONCESIONARA"), ("VIII", "PRESTANAK UGOVORA O KONCESIJI"),
+                ("IX", "KOMISIJA ZA KONCESIJE"), ("XI", "KAZNENE ODREDBE"), ("XII", "PRELAZNE I ZAVRŠNE ODREDBE")]
+# Where the Assembly's adopted text of 16/18 words or punctuates its text differently from the gazette page: (adopted
+# wording, gazette wording), each found exactly once; the edits follow the gazette. Two are in its instructions, the
+# others in the text it inserts.
+GAZETTE_WORDING_16_18 = [
+    ("Poslije člana 30. dodaje se:", "Poslije člana 30. dodaju se"),
+    ("0.3 Koncesione naknade", "1.3 Koncesione naknade"),   # the DOCX's list numbering, printed '1.3' in the gazette
+    ("za prethodnu poslovnu godinu i to:", "za prethodnu poslovnu godinu, i to:"),
+    ("u kojima se proizvodi električna energija, javna preduzeća", "u kojima se proizvodi električna energija javna preduzeća"),
+    ("u termoelektrani, ne obračunava", "u termoelektrani ne obračunava"),
+    ("Koeficijent korekcije iz stav 1.", "Koeficijent korekcije iz stava 1."),
+    ("naknada iz stav 3.", "naknada iz stava 3."),
+    ("propisom kojim se uređuje način", "propisom kojim se uređuju način"),
+    ("lokalne smouprave", "lokalne samouprave"),
+    ("koncesiona djelatnost, u razmjeri 5 : 95", "koncesiona djelatnost u razmjeri 5 : 95"),
+    ("naknade za korišćenje, u budžet Republike", "naknade za korišćenje u budžet Republike"),
+    ("srazmajeri", "srazmjeri"),
+    ("privrednog razvoja i zapošljavanja, u procentu", "privrednog razvoja i zapošljavanja u procentu"),
+]
+
+RS_ACTS = {
+    "rs-concessions": {
+        "slug": "zakon-o-koncesijama",
+        "title": "Zakon o koncesijama",
+        "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+        "published": {"issue": "59/13", "date": "2013-07-15",
+                      "source": "the page header of Službeni glasnik Republike Srpske 59/13 on its gazette page ('15.07.2013. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 59')"},
+        "base": {"act": "59/13", "url": RS_ASSEMBLY + "Zakon_o_koncesijama_0.zip", "file": "Zakon_o_koncesijama_0.zip"},
+        "labels_from_gazette": True,
+        # division titles: the gazette prints 'I - ОСНОВНЕ ОДРЕДБЕ', the adopted text 'I OSNOVNE ODREDBE'; title X is
+        # wrapped over two lines in the adopted text
+        "line_fixes": [(f"{n} {t}", f"{n} - {t}") for n, t in RS_DIVISIONS]
+                      + [("X NADZOR, PRAĆENjE IZVRŠENjA UGOVORA O KONCESIJI I",
+                          "X - NADZOR, PRAĆENjE IZVRŠENjA UGOVORA O KONCESIJI I RJEŠAVANjE SPOROVA"),
+                         ("RJEŠAVANjE SPOROVA", None),
+                         # čl. 13 st. 3 is printed '(З)', a Cyrillic Ze for the digit 3, in both texts (70/20 čl. 4
+                         # replaces it as 'Stav 3.')
+                         ("(Z) Za izradu studije iz stava 1. tačka a) ovog člana nadležni organ može angažovati "
+                          "referentna, domaća ili strana, privredna društva ili druga pravna lica.",
+                          "(3) Za izradu studije iz stava 1. tačka a) ovog člana nadležni organ može angažovati "
+                          "referentna, domaća ili strana, privredna društva ili druga pravna lica.")],
+        # Where the adopted text words or punctuates a provision differently from the gazette page, the gazette's
+        # wording (made on the lines before the labels are restored; each must hit one line of the article).
+        "text_fixes": [
+            # čl. 6 st. 1: the gazette ends the points with ';', the adopted text with ','
+            *[("čl. 6", old + ",", old + ";") for old in [
+                "3) aerodroma", "od instalirane snage", "skladištenje, transport i distribuciju nafte i gasa",
+                "eksploatacija mineralnih sirovina", "djelatnosti i ribolov", "igre na sreću",
+                "i međunarodnih komunikacija", "teretni željeznički saobraćaj", "u drumskom saobraćaju",
+                "-istorijskog nasljeđa", "modernizacija komunalnih objekata", "obezbijeđen komunalnom djelatnošću",
+                "i njihovo korišćenje", "infrastrukture i suprastrukture", "u oblasti ugostiteljstva"]],
+            ("čl. 6", "kamena) prema Programu uređenja vodotoka", "kamena) prema programu uređenja vodotoka"),
+            ("čl. 15", "za javno nadmetanje, Komisija za", "za javno nadmetanje Komisija za"),
+            ("čl. 20", "koncesije vodi zapisnik koji potpisuju", "koncesije vodi zapisnik, koji potpisuju"),
+            ("čl. 20", "završetka javnog otvaranja, Komisija za", "završetka javnog otvaranja Komisija za"),
+            ("čl. 20", "za javno nadmetanje, i sačinjava", "za javno nadmetanje i sačinjava"),
+            ("čl. 21", "dužna je da, u roku", "dužna je da u roku"),
+            ("čl. 21", "dana otvaranja ponuda, dostavi koncendentu", "dana otvaranja ponuda dostavi koncendentu"),
+            ("čl. 25", "koncesije se pisanim putem poziva da", "koncesije poziva se pisanim putem da"),
+            ("čl. 25", ". ovog člana, prilikom vrednovanja", ". ovog člana prilikom vrednovanja"),
+            ("čl. 25", "finansijski aspekt) koji iznosi", "finansijski aspekt), koji iznosi"),
+            ("čl. 27", "i drugih uslova, koji su", "i drugih uslova koji su"),
+            ("čl. 27", "ovog člana se donosi u roku", "ovog člana donosi se u roku"),
+            ("čl. 31", ". ovog člana propisuje se i", ". ovog člana propisuju se i"),
+            ("čl. 32", ") Koncesiona naknada, za ustupljeno", ") Koncesiona naknada za ustupljeno"),
+            ("čl. 32", "stav 3. tačke a) ovog zakona, prihod je", "stav 3. tačka a) ovog zakona prihod je"),
+            ("čl. 32", ") Koncesiona naknada, za korišćenje", ") Koncesiona naknada za korišćenje"),
+            ("čl. 32", "tačke b) ovog zakona, za koncesije", "tačke b) ovog zakona za koncesije"),
+            ("čl. 32", "koncesione naknade koja, direktno ili", "koncesione naknade koja direktno ili"),
+            ("čl. 32", ". ovog člana, predstavljaju prihod", ". ovog člana predstavljaju prihod"),
+            ("čl. 35", "ugovora o koncesijama koji vodi", "ugovora o koncesijama, koji vodi"),
+            ("čl. 35", "pravilnik kojim se uređuje sadržaj i", "pravilnik kojim se uređuju sadržaj i"),
+            ("čl. 42", "pravilnik kojim se uređuje postupak ustupanja", "pravilnik kojim se uređuju postupak ustupanja"),
+            ("čl. 45", ". ovog člana, koncesionar može, u roku", ". ovog člana koncesionar može u roku"),
+            ("čl. 47", "koncesije ima pečat koji sadrži", "koncesije ima pečat, koji sadrži"),
+            ("čl. 48", "ima pet članova koji se", "ima pet članova, koji se"),
+            ("čl. 68", ". ovog člana, primjenjuju se", ". ovog člana primjenjuju se"),
+        ],
+        "gazette_pages": {
+            "59/13": {"url": VLADARS.format("20251123181943") + "Documents/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20"
+                             "%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%A0%D0%A1%2C%20"
+                             "%D0%A1%D0%93%2059-13.pdf",
+                      "file": "SG-59-13.pdf",
+                      "start": "ЗАКОН\nО КОНЦЕСИЈАМА\nI - ОСНОВНЕ", "end": "Број: 01-1516/13",
+                      "misprints": [("(З) За израду студије", "(3) За израду студије")]},
+            "16/18": {"url": VLADARS.format("20251107101946") + "PAO/PublishingImages/Pages/default/%D0%97%D0%B0%D0%BA"
+                             "%D0%BE%D0%BD%20%D0%BE%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0"
+                             "%20%D0%A1%D0%93%20%D0%A0%D0%A1%2016_18.pdf",
+                      "file": "SG-16-18.pdf",
+                      "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nКОНЦЕСИЈАМА", "end": "Број: 02/1-021-95/18",
+                      "drop": [("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ", "2 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 23.2.2018."),
+                               ("23.2.2018. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 3", "Број 16 3")]},
+        },
+        "amendments": [
+            {"act": "16/18", "url": RS_ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20koncesijama_la.zip",
+             "file": "Zakon_o_izmj_i_dop_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-95/18", "compare": True,
+             "gazette_wording": GAZETTE_WORDING_16_18},
+            # No gazette page of 70/20 or 111/21 was found; their inserted text is checked against the adopted text only
+            # (and compared by hand with the Concessions Commission's retyped copies, see the notes).
+            {"act": "70/20", "url": RS_ASSEMBLY + "Zak%20izmj%20i%20dop%20Zak%20koncesijama%20RS...lat__la.zip",
+             "file": "Zak_izmj_i_dop_Zak_koncesijama_RS_lat_la.zip", "end": "Broj: 02/1-021-620/20"},
+            {"act": "111/21", "url": RS_ASSEMBLY + "Zakon.%20o%20izmjeni%20i%20dopunama%20Zakona%20o%20koncesijama_la.zip",
+             "file": "Zakon_o_izmjeni_i_dopunama_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-925/21"},
+        ],
+        "corrections": [],
+        "notes": [
+            "Law of the National Assembly of Republika Srpska (adopted 27 June 2013; the Council of Peoples found on 8 July "
+            "2013 that it does not threaten the vital national interest of a constituent people; promulgated 9 July 2013), "
+            "Službeni glasnik Republike Srpske 59/13 of 15 July 2013; in force on the eighth day after publication (čl. 70). "
+            "It repealed the Zakon o koncesijama 25/02, 91/06 and 92/09 (čl. 69). It governs concessions in Republika Srpska "
+            "granted by the Government or by a local self-government unit's assembly (čl. 5 tač. a, čl. 8); the state Zakon "
+            "o koncesijama Bosne i Hercegovine (state/zakon-o-koncesijama-bosne-i-hercegovine) governs concessions of state "
+            "competence. No official consolidated text exists on a free official site.",
+            "Text: the National Assembly's adopted text of 59/13 (legacy .doc in a ZIP, narodnaskupstinars.net, law page "
+            "'Zakon o koncesijama', gazette 59/13), checked word by word, punctuation included, against the 59/13 gazette "
+            "page: the copy of pages 5–10 of the issue the RS Ministry of Finance posts (vladars.rs, Cyrillic, text layer; "
+            "read from the Wayback Machine, 23 November 2025, as vladars.rs did not answer). The .doc keeps most paragraph "
+            "numbers and point labels in its text; 10 it lost to Word's list numbering (e.g. '(1)' of čl. 13, 14, 19, 20, 33, "
+            "61, 68) are taken from the gazette page, and so is the ' - ' of the division titles ('II - PREDMET KONCESIJE'; "
+            "title X, wrapped over two lines in the .doc, is joined). Where the gazette words or punctuates a provision "
+            "differently, the gazette is followed (the 41 'text_fixes' in scripts/corpus/procurement.py): the points of čl. "
+            "6 st. 1 end with ';' in the gazette, ',' in the .doc (15); grammatical number (čl. 31 st. 2 'propisuju se', čl. "
+            "35 st. 5 and čl. 42 'uređuju se', čl. 32 st. 1 'tačka a)'); word order (čl. 25 st. 7 'poziva se pisanim putem', "
+            "čl. 27 st. 3 'donosi se'); čl. 6 st. 1 tač. b podtač. 4 'programu' for 'Programu'; and commas (čl. 15, 20, 21, "
+            "25, 27, 32, 35, 45, 47, 48, 68). Quotation marks are kept as in the adopted text („…“; the gazette prints "
+            "“…”).",
+            "Kept as published: čl. 13 st. 3 is printed '(З)', a Cyrillic Ze for the digit 3, in the gazette and the .doc "
+            "alike; it is read as '(3)' (70/20 čl. 4 replaces it as 'Stav 3.'). The term 'koncendent' (čl. 5 tač. a and "
+            "throughout).",
+            "Not an official consolidated text: the Zakon o izmjenama i dopunama Zakona o koncesijama 16/18 (adopted 8 "
+            "February 2018, published 23 February 2018), the Zakon o izmjenama i dopunama Zakona o koncesijama 70/20 "
+            "(adopted 2 July 2020) and the Zakon o izmjeni i dopunama Zakona o koncesijama 111/21 (adopted 25 November "
+            "2021), each in force on the eighth day after publication, are applied by amend.py from the Assembly's adopted "
+            "texts (DOCX); their articles on entry into force are not part of the law's text. 16/18 is compared word by word "
+            "with its gazette page (the RS Ministry of Finance's copy, vladars.rs, Wayback Machine 7 November 2025), and "
+            "every text it inserts is looked up in both; where they differ (13 places: GAZETTE_WORDING_16_18 in "
+            "procurement.py: 'stav' for 'stava' twice, 'uređuje' for 'uređuju', 'smouprave', 'srazmajeri', the subsection "
+            "number '0.3' the DOCX's list numbering gives for '1.3', commas, and the grammar of an instruction) the gazette "
+            "is followed. No gazette page of 70/20 or 111/21 was found; their inserted text is checked against the adopted "
+            "text only. Both were also compared by hand with the retyped Cyrillic copies the Komisija za koncesije Republike "
+            "Srpske posts (koncesije-rs.org, 'Zakoni i pravilnici'; not gazette pages; the copy of 111/21 is drawn with a "
+            "font that puts 'п' for 'о' and 'о' for 'њ'): the words agree, except that the copy of 70/20 prints "
+            "'концедент' where the adopted text has 'koncendent' (čl. 12 st. 8, čl. 37 st. 1 and 2), kept as adopted.",
+            "How the amendments were read: 16/18 čl. 2, 4 and 5 add section titles to division V: '1. Koncesione naknade i "
+            "garancije' after čl. 28, subsection titles 1.1 to 1.5 above the new čl. 30a, 30đ, 30e, 30ž and 30l, and '2. "
+            "Raspodjela koncesione naknade' after čl. 31; 111/21 čl. 1 adds subsection 1.6 and čl. 30nj 'poslije člana "
+            "30m.', i.e. before čl. 30n, as written (amend.py set_title and insert_article). A title stands over the "
+            "articles that follow it up to the next title, as printed, so čl. 30n and čl. 31, whose content is general, "
+            "stand under the title of subsection 1.6 (1.5 before 111/21). 16/18 čl. 6 renumbers čl. 32 st. 3–5 as st. 5, 6 "
+            "and 8 and replaces former st. 4; the new st. 6 tač. 2) is quoted without a full stop ('… kreditiranje“.'), so "
+            "70/20 čl. 10 ('Na kraju tačke 2) briše se tačka i dodaje riječ: „i“') finds no full stop to delete and only "
+            "adds 'i'; the new tač. 3) it adds is also quoted without one, so čl. 32 st. 6 ends without a full stop. 16/18 "
+            "čl. 1 replaces čl. 6 st. 1 tač. l), puts ';' for the 'i' of tač. nj) and for the full stop of tač. o), and adds "
+            "tač. p), which ends the list with a full stop. 70/20 čl. 5 replaces čl. 25 st. 4, deletes st. 6 and renumbers "
+            "st. 7–9 as 6–8; 70/20 čl. 7 deletes čl. 27 st. 3 and renumbers st. 4–5. 70/20 čl. 3 replaces čl. 12 as a whole "
+            "(st. 8 quotes the gazette's name in ’…’, kept). 70/20 čl. 11 replaces čl. 37, which had one unnumbered "
+            "paragraph, with three numbered ones. 111/21 čl. 2 changes '1.5' to '1.6' in čl. 30n.",
+            "The Assembly's list of adopted laws (searched for 'koncesij', 2026-12-15) shows 59/13, 16/18, 70/20 and 111/21 "
+            "and no other law amending this one; 70/20 čl. 1 cites the law as '59/13 i 16/18' and 111/21 čl. 1 as '59/13, "
+            "16/18 i 70/20'. The Concessions Commission's page of laws lists the same three amending laws (and the amending "
+            "laws 91/06 and 92/09 of the repealed law of 2002). No search for Constitutional Court decisions on this law was "
+            "made.",
+        ],
+        "recipe": "procurement.py",
+        "other_urls": ["https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=koncesij",
+                       "https://koncesije-rs.org/zakoni-i-pravilnici/",
+                       "https://koncesije-rs.org/wp-content/uploads/2020/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-koncesijama-70-20.pdf",
+                       "https://koncesije-rs.org/wp-content/uploads/2022/01/ZOK-111-21-izmjene.pdf"],
+    },
 }
 
 
@@ -294,9 +512,10 @@ def build(key: str, offline: bool) -> None:
     if problems:
         raise SystemExit(f"{key}: irregular article sequence: {problems}")
     notes = list(act["notes"]) + notes + fix_articles(act, articles)
-    log = labour_bylaws.apply_amendments(act, articles, offline, reader(act))
-    notes.append(f"Amendments applied (amend.py, edits in scripts/corpus/amendments/{act['jurisdiction']}-{act['slug']}"
-                 f".json; every inserted text was found in the amending act's page): " + "; ".join(log) + ".")
+    if act["amendments"]:
+        log = labour_bylaws.apply_amendments(act, articles, offline, reader(act))
+        notes.append(f"Amendments applied (amend.py, edits in scripts/corpus/amendments/{act['jurisdiction']}-"
+                     f"{act['slug']}.json; every inserted text was found in the amending act's page): " + "; ".join(log) + ".")
     meta = {
         "title": act["title"],
         "jurisdiction": act["jurisdiction"],
@@ -326,11 +545,15 @@ def build(key: str, offline: bool) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="split the originals in raw/ instead of downloading")
-    parser.add_argument("--only", choices=sorted(ACTS))
+    parser.add_argument("--only", choices=sorted(ACTS) + sorted(RS_ACTS))
+    parser.add_argument("--compare", action="store_true", help="RS: print every word difference from the gazette page")
     args = parser.parse_args()
     for key in ACTS:
         if args.only in (None, key):
             build(key, args.offline)
+    for key, act in RS_ACTS.items():
+        if args.only in (None, key):
+            rs_education.build(act, args.offline, args.compare)
     return 0
 
 
