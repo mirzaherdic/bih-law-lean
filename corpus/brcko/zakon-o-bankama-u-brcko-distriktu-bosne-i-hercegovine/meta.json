@@ -1,0 +1,22 @@
+{
+  "title": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2019-07%20Zakon%20o%20izmjenama%20zakona%20o%20bankama.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/001%20B%2003-22%20Zakon%20o%20izmjeni%20Zakona%20o%20bankama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine%20BOS.pdf",
+    "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH"
+  ],
+  "fetched_at": "2026-12-15T20:48:19Z",
+  "consolidated": false,
+  "articles": 23,
+  "notes": [
+    "Law of the Assembly of Brčko District (60th session, 11 March 2003), Službeni glasnik Brčko distrikta BiH 5/03. It governs banks doing business in the District; licensing and supervision are left to the entity banking agencies and the entity laws on banks apply in the cases it names (čl. 1, 2).",
+    "Text: the Assembly's register (skupstinabd.ba, folder 'Zakon o bankama Brčko Distrikta BiH'), the PDF of 5/03 (text layer); not an official consolidated text: the Zakon o izmjenama Zakona o bankama u Brčko distriktu Bosne i Hercegovine 19/07 and the Zakon o izmjeni Zakona o bankama u Brčko distriktu Bosne i Hercegovine 3/22 (26 January 2022), PDFs of the same folder, applied by scripts/corpus/banking.py (amend.py). The folder holds no other act.",
+    "Reading of 19/07: čl. 1 replaces 'Uprava prihoda' 'u različitim padežima' with 'Direkcija za finansije' 'u odgovarajućim padežima' in čl. 14 st. 3, 5, 6, 7, 8 and 9 (paragraphs counted by position): 'na Upravu prihoda' became 'na Direkciju za finansije', 'Upravi prihoda' 'Direkciji za finansije'; čl. 2 does the same for 'Porezna uprava' in čl. 15 st. 5 and 6 ('Poreznu upravu', 'Porezne uprave', 'Porezna uprava'). 3/22 then replaced čl. 14 as a whole ('član 14 mijenja se i glasi'), so of 19/07 čl. 1 nothing remains.",
+    "Paragraphs are not numbered; each line of the PDF that is not a list item is one paragraph, as the law cites them by position ('stava 1 ovog člana').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 19/07 čl. 1: replace čl. 14; 19/07 čl. 1: replace čl. 14; 19/07 čl. 1: replace čl. 14; 19/07 čl. 1: replace čl. 14; 19/07 čl. 1: replace čl. 14; 19/07 čl. 1: replace čl. 14; 19/07 čl. 2: replace čl. 15; 19/07 čl. 2: replace čl. 15; 19/07 čl. 2: replace čl. 15; 3/22 čl. 1: replace_article čl. 14; 19/07 čl. 1: absent."
+  ]
+}

@@ -664,7 +664,7 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **30** · reference to a deleted provision: **7** · repeated word: **3**
+Total: broken reference to another act: **1** · broken internal reference: **32** · reference to a deleted provision: **7** · repeated word: **3**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -807,3 +807,10 @@ broken internal reference: 3
 broken internal reference: 1
 
 - LINT-00007 (certain, broken internal reference) čl. 26: “članu 2. st. (2) i (3) ovog zakona” → čl. 2 st. 3. state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine čl. 2 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSlobodiPristupaInformacijamaNaNivouInstitucijaBos.lint_00007`
+
+### corpus/state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti
+
+broken internal reference: 2
+
+- LINT-00042 (certain, broken internal reference) čl. 65: “članom 65. stav (4) ovog zakona” → čl. 65 st. 4. state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 65 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00042`
+- LINT-00043 (certain, broken internal reference) čl. 100: “članom 10. st. (6) i (7) ovog zakona” → čl. 10 st. 7. state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 10 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00043`

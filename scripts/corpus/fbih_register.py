@@ -32,7 +32,12 @@ def register_url(year: int) -> str:
 
 def decode(raw: bytes) -> str:
     m = re.search(rb"charset=([\w-]+)", raw[:2000])
-    return raw.decode(m.group(1).decode() if m else "windows-1250", errors="replace")
+    if m:
+        return raw.decode(m.group(1).decode(), errors="replace")
+    try:   # the new register's pages (/bs/…, MH-117) are UTF-8 and declare it only after the first 2000 bytes
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("windows-1250", errors="replace")
 
 
 def laws(year: int) -> list[tuple[str, str, str]]:
@@ -62,7 +67,7 @@ def text_lines(raw: bytes) -> list[str]:
     return normalise("".join(extractor.parts))
 
 
-ITEM = re.compile(r"^(\d{1,2}\)|[a-z]\)|-|–|•)\s")
+ITEM = re.compile(r"^(\d{1,2}\)|[a-z]{1,3}\)|-|–|•)\s")   # "aa) …", "bbb) …": FBiH Zakon o bankama čl. 2 (MH-117)
 
 
 def unwrap(lines: list[str], numbers: bool = True) -> tuple[list[str], list[str]]:
