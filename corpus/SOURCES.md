@@ -241,6 +241,24 @@ bdcentral.net. Eleven acts ingested; the rest is filed as a follow-up (see the q
 | RS | Rulebooks of the Zakon o poreskom postupku (78/20): enforced collection, indirect methods of assessment, filing of returns and registration | Tax Administration of RS media API (2020–2021 uploads) | **Not ingestible**: scans without a text layer (14 files checked) |
 | Brčko | Pravilnik o primjeni Zakona o porezu na dobit and its amendments; an amendment of the income tax rulebook (Department of Finance, 2014) | bdcentral.net (does not answer); Wayback captures of 2015 (`direkcija-za-finansije-pravilnici/doc_download/558-…`, `1280-…`, `4725-…`, `3899-…`) | **Not yet**: the captures predate the 2020–2025 amendments of both laws, so whether they are still in force is not known; the Assembly register holds laws only (follow-up); MH-298, 2026-12-15: bdcentral.net still does not answer (no DNS answer from the runner), a web search found no official copy (only paid databases, which hold the laws), so nothing was ingested |
 
+## Company laws (MH-79)
+
+Roadmap phase 4, company sweep, stage 1: the laws on business companies and on the registration of business entities.
+Recipe: `scripts/corpus/company.py`. Searched on 2026-12-15: the act lists of Službene novine FBiH 2005–2026 and Službeni
+glasnik BiH 2004–2026 (`gazette_toc.py --match "PRIVREDNIM DRU[SŠ]TVIMA" --match "REGISTRACIJI POSLOVNIH"`), the Government
+of FBiH's registers of laws (old register 2005–2018, `fbih_register.py list`; new register 2019–2026), the National Assembly of
+RS's list of adopted laws (`combine=privrednim društvima`, `combine=registraciji poslovnih`), the Brčko Assembly's register.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o preduzećima Brčko distrikta BiH (49/11 consolidated, 11/20) | Assembly register, folder 'Zakon o preduzec-ima Brc--ko Distrikta BiH': the official consolidated text 49/11 and every amending act since 11/01 | **Ingested**, 11/20 applied |
+| brcko | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH (11/20) | Assembly register, folder 'Zakon o registraciji poslovnih subjekata' | **Ingested** |
+| fbih | Zakon o registraciji poslovnih subjekata u FBiH (27/05, 68/05, 43/09, 63/14) | Government of FBiH, old register: 27/05 as PDF (`2005/zakoni/16bos.pdf`), the amending acts as HTML (`2005/zakoni/37bos.htm`, `2009/zakoni/29bos.htm`, `2014/zakoni/26.htm`) | **Ingested**, amending acts applied |
+| fbih | Zakon o privrednim društvima (81/15, 75/21) | Government of FBiH, old register `2015/zakoni/12.html` (Bosnian): its HTML lists (`<ol>`) carry no paragraph or point numbers, and some points are not nested under their paragraph (čl. 5 st. 2). The Croatian text as adopted (Zakon o gospodarskim društvima, House of Peoples `/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon_o_gospodarskim_drustvima_hr.pdf`) prints them; 349 of 374 articles have as many lines in both, so the numbers can be carried over, the other 25 by hand. 75/21 (five articles): Parliament `/v2/userfiles/file/Usvojeni materijali_2021/Zakon o izmj i dop Zakona o privrednim drustvima-bos.pdf`; the register links it on the old server 80.65.161.138, which does not answer | **Not ingested**: filed as its own issue |
+| rs | Zakon o privrednim društvima (127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) | National Assembly adopted texts (ZIP per law); 100/11 is not found by the list's filter; no consolidated text on an official site | **Not ingested**: needs hand consolidation of seven amending acts; filed as its own issue |
+| rs | Zakon o registraciji poslovnih subjekata u Republici Srpskoj (67/13, 15/16, 84/19, 1/26) | National Assembly adopted texts: 67/13 is a legacy `.doc` whose Word list numbering ('(1)', '(2)') is lost in some articles (čl. 13, 14) and kept as text in others (čl. 12); the amending acts cite the paragraphs by number. The earlier law (42/05, with 118/09, 102/12) was replaced by 67/13 | **Not ingested**: filed as its own issue |
+| state | Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini (42/04) | Službeni glasnik BiH 42/04 has no free act text (before 2009). The Foreign Investment Promotion Agency of BiH (FIPA, fipa.gov.ba, read from the Wayback Machine: `/publikacije_materijali/zakoni/04.08.2016.Okvirni Zakon o registraciji privrednih subjekata BiH.pdf`) posts a retyped copy whose text layer prints 'ć' as 'd' ('OPDE', 'domadih') and mixes 'Član' and 'Članak'; the Ministry of Justice (mpr.gov.ba) and the Ministry of Foreign Trade (mvteo.gov.ba) archives hold no copy | **Not ingested**: filed as its own issue |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

@@ -22,6 +22,13 @@ def norm(article: str, nid: str, quote: str, **extra) -> dict:
     return line
 
 
+class Repealed(unittest.TestCase):
+    def test_deleted_article_forms(self):   # MH-79: Brčko Zakon o preduzećima prints "Član brisan odredbama …"
+        for text in ["(brisano)", "brisan.", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima."]:
+            self.assertTrue(check_norms.REPEALED.match(text), text)
+        self.assertFalse(check_norms.REPEALED.match("Član 5. se briše iz registra."))
+
+
 class CheckNorms(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(dir=check_norms.CORPUS))

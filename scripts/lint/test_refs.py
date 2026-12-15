@@ -379,5 +379,18 @@ class UnanchoredTest(unittest.TestCase):
         self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
 
 
+class DeletedArticles(unittest.TestCase):
+    """The forms of a deleted article's text that run.DELETED accepts (MH-79: Brčko Zakon o preduzećima čl. 291)."""
+
+    def test_forms(self):
+        from run import DELETED
+        for text in ["(brisano)", "(brisan Amandmanom C)", "Брисан.",
+                     "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima Brčko distrikta BiH "
+                     "(Službeni glasnik Brčko distrikta Bosne i Hercegovine, broj 34/07)."]:
+            self.assertTrue(DELETED.match(text), text)
+        for text in ["Član 5. ovog zakona primjenjuje se.", "Brisanje iz registra vrši sud."]:
+            self.assertFalse(DELETED.match(text), text)
+
+
 if __name__ == "__main__":
     unittest.main()
