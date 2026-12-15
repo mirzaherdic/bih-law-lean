@@ -68,8 +68,13 @@ open BihLaw
 /-- The tenderer's act or omission and the measures it took (what the authority assesses under
 st. 8). -/
 structure Case where
-  /-- st. 5 tač. d: it misrepresented facts in supplying data needed to check qualification -/
+  /-- st. 5 tač. d: it misrepresented facts in supplying data needed to check qualification (the
+  conditions of čl. 45–51) -/
   misrepresented : Bool
+  /-- st. 5 tač. d only: it misrepresented data for the award criteria, concealed such information or
+  cannot supply supporting documents (split off after the comparison with the first module: čl. 68
+  st. 1 speaks only of information proving the conditions of čl. 45–51) -/
+  otherD : Bool
   /-- another ground of st. 5 (tač. a, b, c or e) -/
   otherGround : Bool
   /-- it submitted evidence of measures under st. 7 -/
@@ -115,7 +120,7 @@ primjerene". Exception: st. 9. Duty: "neće isključiti kandidata/ponuđača iz 
 nabavke". -/
 def selfCleaning : Norm Situation Conduct :=
   { source := src "čl. 45 st. 8",
-    scope := fun s => (s.case.misrepresented = true ∨ s.case.otherGround = true) ∧
+    scope := fun s => (s.case.misrepresented = true ∨ s.case.otherD = true ∨ s.case.otherGround = true) ∧
       s.case.measuresSubmitted = true ∧ adequate.Holds s.case,
     exceptions := [barred],
     deontic := .duty fun _ c => c.rejects = false }
@@ -130,7 +135,8 @@ def reject : Norm Situation Conduct :=
     deontic := .duty fun _ c => c.rejects = true }
 
 /-- The tenderer's case: a false turnover, measures submitted. -/
-def theCase : Case := { misrepresented := true, otherGround := false, measuresSubmitted := true }
+def theCase : Case :=
+  { misrepresented := true, otherD := false, otherGround := false, measuresSubmitted := true }
 
 /-- The witness: the false turnover is in the tender under evaluation; no judicial bar. -/
 def witness : Situation :=
@@ -143,7 +149,7 @@ def laterProcedure : Situation :=
 
 /-- A tender with evidence missing, by a tenderer with no ground of st. 5: only čl. 68 st. 1. -/
 def missingOnly : Situation :=
-  { case := { misrepresented := false, otherGround := false, measuresSubmitted := false },
+  { case := { misrepresented := false, otherD := false, otherGround := false, measuresSubmitted := false },
     inThisTender := false, evidenceMissing := true, judiciallyBarred := false }
 
 theorem collide (h : Determined [adequate] theCase) : Collide selfCleaning reject witness := by

@@ -66,6 +66,10 @@ Pravilnik: 3 % of 20 000 000 KM = 600 000 KM. A bylaw against its law, neither y
   collision is the same (0,5 % of revenue is more). The witness plans 20 000 000 KM.
 * Pravilnik čl. 2 st. 1 ("у складу са одредбама Закона …, овим правилником и уговором о концесији")
   says where the fee's rules are; it is not a clause by which čl. 3 yields to the law, so no `yields`.
+* Pravilnik čl. 9 (a higher fee the tenderer itself offers in an award procedure) is an exception of
+  čl. 3, not met in the witness. Added after the comparison with the first module.
+* The Pravilnik might be read as implementing only čl. 30a st. 1 (new investments), leaving st. 2 to
+  apply directly; its čl. 3 says "у области електроенергетике" with no such limit.
 * Amounts in whole KM; "0,5%" is `1000 · fee = 5 · revenue`, "3%" is `100 · fee = 3 · investment`.
 -/
 
@@ -94,6 +98,9 @@ structure Situation where
   lastYearRevenue : Nat
   /-- the planned investment in the feasibility study or initiative (KM) -/
   plannedInvestment : Nat
+  /-- in the award procedure the tenderer itself offered a higher fee (Pravilnik čl. 9; added after
+  the comparison with the first module) -/
+  higherOffer : Bool
   deriving Repr, DecidableEq
 
 def lawSrc (article : String) : Source :=
@@ -128,22 +135,34 @@ def pravRate (inv : Nat) : Nat :=
   else if inv ≤ 100000000 then 10
   else 5
 
+/-- Pravilnik čl. 9: "Концесиона накнада из члана 2. став 2. овог правилника може бити и већа од
+накнаде утврђене на начин прописан овим правилником, у случају када у поступку додјеле концесије
+понуђач сам понуди већи износ накнаде." Added after the comparison (MH-314): the first module has it,
+this one had missed it; it does not touch the witness. -/
+def offeredMore : Exception Situation :=
+  { source := pravSrc "čl. 9", holds := fun s => s.higherOffer = true }
+
 /-- Pravilnik čl. 3 st. 1, 2. Conditions: the fee for the right granted in the area of electricity,
 determined while the Pravilnik is in force. Duty: the fee is the band's percentage of the planned
-investment. -/
+investment. Exception: čl. 9. -/
 def pravFee : Norm Situation Nat :=
   { source := pravSrc "čl. 3 st. 2",
     scope := fun s => s.electricity = true ∧ s.underPravilnik = true,
+    exceptions := [offeredMore],
     deontic := .duty fun s c => 1000 * c = pravRate s.plannedInvestment * s.plannedInvestment }
 
 /-- The witness: an earlier-built hydropower plant, 100 000 000 KM revenue last year, 20 000 000 KM
 planned investment, fee determined under the Pravilnik. -/
 def witness : Situation :=
   { electricity := true, earlierBuiltPlant := true, kind := .hydro, underPravilnik := true,
-    lastYearRevenue := 100000000, plannedInvestment := 20000000 }
+    lastYearRevenue := 100000000, plannedInvestment := 20000000, higherOffer := false }
 
 theorem collide : Collide lawFee pravFee witness := by
-  refine ⟨⟨⟨rfl, rfl, Or.inl rfl⟩, fun e he => by cases he⟩, ⟨⟨rfl, rfl⟩, fun e he => by cases he⟩, ?_⟩
+  refine ⟨⟨⟨rfl, rfl, Or.inl rfl⟩, fun e he => by cases he⟩, ⟨⟨rfl, rfl⟩, ?_⟩, ?_⟩
+  · intro e he
+    simp [pravFee] at he
+    subst he
+    simp [offeredMore, witness]
   intro c ⟨h1, h2⟩
   have h1' : 1000 * c = 5 * 100000000 := h1
   have h2' : 1000 * c = 30 * 20000000 := h2
