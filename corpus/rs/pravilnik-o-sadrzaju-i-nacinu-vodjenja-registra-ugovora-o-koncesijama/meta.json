@@ -1,0 +1,22 @@
+{
+  "title": "Правилник о садржају и начину вођења регистра уговора о концесијама",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 65/14",
+  "source_urls": [
+    "https://koncesije-rs.org/wp-content/uploads/2019/06/Pravilnik-o-sadr.-nac.-vodj-ug-Cir.pdf",
+    "https://koncesije-rs.org/bs/zakoni/",
+    "https://koncesije-rs.org/wp-content/uploads/2019/06/Prilozi-Cir.docx"
+  ],
+  "fetched_at": "2026-12-15T13:10:53Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Bylaw of the Komisija za koncesije Republike Srpske, with the consent of the RS Government, under Zakon o koncesijama (RS) čl. 35 st. 5 and čl. 59 st. 1 tač. d (the register of concession contracts), no. 01-471/14 of 8 July 2014; Službeni glasnik Republike Srpske 65/14; in force on the eighth day after publication (čl. 15). It repeals the Правилник о Регистру концесија 108/06 (čl. 14). Adopted under the Zakon o koncesijama 59/13 before its amendments 16/18, 70/20 and 111/21 (corpus/rs/zakon-o-koncesijama); where it cites or repeats a provision of the law, read it with the law as amended.",
+    "Text: the copy the Komisija za koncesije Republike Srpske posts on its site (koncesije-rs.org, 'Zakoni i pravilnici'), retyped by the Commission, not a gazette page; no gazette page of this act was found on a free official site (Službeni glasnik Republike Srpske needs a login; the RS Government's ministry pages on vladars.net, read from the Wayback Machine, hold none). The gazette number is the one the Commission's 'Pravni okvir' page (Bosnian version, koncesije-rs.org/bs/zakoni/, read 2026-12-15) gives.",
+    "The PDF was written by Word with Calibri and Cambria embedded as CID fonts whose /ToUnicode tables are wrong: they put 'п' on the glyphs of both 'о' and 'п' and 'о' on the glyph of 'њ', so a plain text extraction reads 'На пснпву члана' (MH-307 left the act out for that reason). The embedded fonts' own cmap tables map those glyphs to 'о', 'п' and 'њ'; the text is read through them (scripts/corpus/font_cmap.py), no letter guessed.",
+    "Annexes not ingested: Прилог 1 (form УК, application for entry), Прилог 2 and Прилог 3 (notice of entry), 'саставни дио овог правилника' (čl. 13), which the Commission posts as a separate DOCX (Prilozi-Cir.docx).",
+    "Kept as printed: čl. 4 st. 4 is followed by an unnumbered sentence ('Обрасци пријаве за упис и пријаве за упис промјена доступни су на интернет страници Комисије.'), kept in st. 4 as its second line; 'Минисатрства' (čl. 3 st. 3), 'Министарсво' (čl. 8 st. 6); čl. 4 st. 2 'уговора o концесији' with a Latin 'o' and closing quotation mark '”' after an opening '\"'; čl. 7 st. 3 'у року 15 дана'.",
+    "Amendments: Službeni glasnik Republike Srpske has no free act lists (corpus/SOURCES.md); the Commission's page lists only 65/14 for it, so a later amendment cannot be excluded."
+  ]
+}
