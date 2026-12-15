@@ -30,6 +30,8 @@ Sources:
     PROFIT_CHECKED: its 88/16 is posted only in the Croatian edition, so a rebuild would mix editions. MH-298: the
     forced-collection rulebook (COLLECTION_ACT) likewise (50/02 and 54/03 are Croatian); the other Tax Administration
     rulebooks and the Government's travel Uredba are rebuilt from the originals.
+    MH-299: the identification rulebook (FBIH_ID_ACT) likewise stays the consolidation, corrected by an edit list checked
+    against the amending rulebooks in ID_CHECKED: its 69/17 is a scan without a text layer, and 79/25 has no copy.
   - RS: gazette pages of Službeni glasnik Republike Srpske posted by the Ministry of Finance (vladars.net
     .../mf/PAO/PublishingImages/Pages/default/ and .../mf/Documents/), read from the Wayback Machine since
     vladars.net does not answer from the runner. Each act is cut from its enacting sentence ('На основу члана …',
@@ -499,36 +501,119 @@ REGISTRATION_ACT = {
     "amendments": [{"act": "68/16", "file": "68-16.html", "url": SL + "SDILElzhtRA="}],
 }
 
+# MH-299: the identification rulebook stays the Tax Administration's consolidation, corrected by an edit list: its copy
+# of 69/17 is a scan without a text layer, so there is no base text to rebuild from. The amending rulebooks the corrections
+# are checked against (79/25 is listed by the API with no file).
+ID_CHECKED = [
+    {"act": act, "file": act.replace("/", "-") + ".pdf", "url": url} for act, url in [
+        ("17/18", PUFBIH + "9905f-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-dodjeljivanju-id-brojeva....pdf"),
+        ("32/20", PUFBIH + "a36ee-izmjena-pravilnik-o-dodjeljivanju-id-brojeva-32-20.pdf"),
+        ("89/22", PUFBIH + "6310b-pravilnik-o-izm-i-dop-pravilnika-o-dodjeljivanju-id-brojeva...-89-22.pdf"),
+        ("36/24", PUFBIH + "7375b-pravilnik-o-izm-i-dop-pravilnika-o-por-registraciji-36-24.pdf"),
+        ("27/25", PUFBIH + "4f9db-pravilnik-o-dopunama-pravilnika-o-dodjeljivanju-id-brojeva-registraciji-i-identifikaciji-i-"
+                           "evidencijama-poreznih-obveznika-na-teritoriji-fbih.pdf"),
+        ("19/26", "https://pufbih.ba/v1/public/upload/zakoni/19032026/19_03_2026_Pravilnik%20o%20izmjenama%20i%20dopunama%20"
+                  "Pravilnika%20o%20dodjeljivanju%20id%20brojeva%2C%20registraciji%20i%20identifikaciji%20i%20evidencijama..%20"
+                  "19-26.pdf"),
+        ("35/26", "https://pufbih.ba/v1/public/upload/zakoni/15052026Pravilnik%20izm%20i%20dop%20Pravilnika%20o%20dodjeljivanju"
+                  "%20ID%20brojeva%2035-26.pdf"),
+    ]
+]
+# The Tax Administration's earlier consolidations, read for the comparison (Wayback Machine copies; MH-299).
+ID_OLDER = [
+    "https://web.archive.org/web/20180820181813id_/http://www.pufbih.ba:80/v1/public/upload/zakoni/677f8-pravilnik-o-"
+    "dodjeljivanju-id-brojeva...precisceni.pdf",
+    "https://web.archive.org/web/20220628181304id_/http://www.pufbih.ba/v1/public/upload/zakoni/5d870-pravilnik-o-"
+    "dodjeljivanju-id-brojeva...precisceni-28.05_-002-.pdf",
+    "https://web.archive.org/web/20240414055115id_/https://www.pufbih.ba/v1/public/upload/zakoni/5edfd-pravilnik-o-"
+    "dodjeljivanju-id-brojeva...-89-22.pdf",
+    "https://web.archive.org/web/20250515101332id_/https://www.pufbih.ba/v1/public/upload/zakoni/d573e-pravilnik-o-"
+    "dodjeljivanju-id-brojeva-precisceni-novi-27-25.pdf",
+]
 FBIH_ID_ACT = fbih_act(
     "pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-"
     "teritoriji-federacije-bosne-i-hercegovine",
     "Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika na "
     "teritoriji Federacije Bosne i Hercegovine",
     "Službene novine Federacije BiH 69/17, 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26, 35/26",
-    "Zakon o Poreznoj upravi Federacije BiH",
+    "Zakon o Poreznoj upravi Federacije BiH čl. 95 st. 1",
     "https://pufbih.ba/v1/public/upload/zakoni/15052026PRAVILNIK%20O%20DODJELJIVANJU%20ID.pdf",
     "I. OSNOVNE ODREDBE", "Ministrica",
     [
         "Bylaw of the Federal Minister of Finance on taxpayer identification numbers, registration and the Tax "
-        "Administration's registers (Zakon o Poreznoj upravi Federacije BiH); Službene novine Federacije BiH 69/17 (13. 9. "
-        "2017). In force on the day after publication, applied from 1 October 2017 (čl. 46); it repealed the Pravilnik o "
-        "dodjeljivanju identifikacionih brojeva i poreznoj registraciji poreznih obveznika na teritoriji Federacije Bosne i "
-        "Hercegovine (čl. 45). The consolidation prints neither the enacting sentence nor the number and date under the "
-        "signature, only 'Ministrica Jelka Milićević, s. r.' (left out).",
+        "Administration's registers, under Zakon o Poreznoj upravi Federacije BiH čl. 95 st. 1 (the enacting sentence as "
+        "the scan of 69/17 prints it); Službene novine Federacije BiH 69/17 (13. 9. 2017). In force on the day after "
+        "publication, applied from 1 October 2017 (čl. 46); it repealed the Pravilnik o dodjeljivanju identifikacionih "
+        "brojeva i poreznoj registraciji poreznih obveznika na teritoriji Federacije Bosne i Hercegovine (čl. 45). The "
+        "consolidation prints neither the enacting sentence nor the number and date under the signature, only 'Ministrica "
+        "Jelka Milićević, s. r.' (left out).",
         "Version: the Tax Administration's consolidation of 15 May 2026, which lists 69/17 and eight amending rulebooks to "
-        "'36/26' (35/26, see below). Its copy of 69/17 (source_urls) is a scan without a text layer, so even the base "
-        "text could not be compared; its API lists copies of 17/18 (under the title 'indentifikacionih'), 32/20, 89/22, "
-        "36/24, 27/25, 19/26 and '36/26' (35/26), and 79/25 with no file (whether each copy has a text layer was not checked). "
-        "The comparison with the amending rulebooks is left to a follow-up issue (as MH-295 did for the other FBiH rulebooks).",
-        "Kept as printed: čl. 6 st. 2 'PJIB i i FJIB' (findings/lint.json LINT-00033; the scan of 69/17 could not be read); "
-        "čl. 22 st. 1 is printed '1)' without its opening bracket.",
-        "The forms (POR-500 to POR-505, EB-506, EB-507, PI-508 and the others named in čl. 1 st. 2) are not ingested.",
+        "'36/26' (35/26, see below). It stays the act's text, corrected by an edit list (below), and is not rebuilt: the "
+        "Tax Administration's copy of 69/17 (d163c-…, source_urls) is a scan without a text layer, and no other copy of the "
+        "base text as text was found (the Federal Ministry of Finance, fmf.gov.ba 'Propisi', posts only laws; gazette pages "
+        "need a subscription).",
+        "Compared (MH-299) with the Tax Administration's copies of the amending rulebooks (API entry of this rulebook, "
+        "field 'dopune'; source_urls): 17/18 (listed under the misspelt title 'indentifikacionih'), 32/20, 89/22, 36/24, "
+        "27/25, 19/26 and 35/26, all PDFs with a text layer. Every instruction of the seven acts was checked against the "
+        "consolidation, also where a later act replaced the provision again. To see where the consolidation changed, the "
+        "Tax Administration's earlier consolidations were read too (Wayback Machine copies of pufbih.ba, ID_OLDER in "
+        "tax_bylaws.py): of 69/17 and 17/18 (2018), to 32/20 (2022), to 89/22 (2024) and to 27/25 (2025); each differs from "
+        "the one before only where the amending act in between wrote, except that the 2022 text also applies 17/18 čl. 7 to "
+        "the second 'ovjerena kopija' of čl. 14 st. 3 tač. a) (below). Every paragraph of the act was then checked: those an "
+        "amending act wrote are word for word in that act; the others are word for word the 2018 consolidation, unchanged "
+        "since. Where a reading needed the base text, the scan of 69/17 was read as page images (mupdf, 3x zoom): čl. 6 "
+        "st. 2, 13 st. 7, 14 st. 3, 15 st. 3, 18 st. 3, 27 st. 3, 31 st. 2, 40 st. 2, 41 st. 3; its thirteen pages of text were "
+        "also read once at page resolution against the provisions no amending act wrote, which agree word for word apart "
+        "from the capital 'Ovog' corrected below, spaces in form numbers ('POR - 500' / 'POR-500'), dashes and quotation "
+        "marks (single-letter slips may have been missed at that resolution).",
+        "Corrections (MH-299; edits in scripts/corpus/amendments/fbih-pravilnik-o-dodjeljivanju-identifikacionih-brojeva-"
+        "…json): čl. 22 st. 1 opens '1)' where 17/18 čl. 11 prints '(1)'; čl. 16 st. 8 'izdatiuvjerenje' (89/22 čl. 5: "
+        "'izdati' + 'uvjerenje'); čl. 13b st. 5 tač. b) lacks the full stop of 19/26 čl. 2; čl. 19 st. 7 '(SM-SPR I "
+        "SM-SPS)' where 19/26 čl. 4 prints 'i'; čl. 19 st. 6 ends with one full stop where 19/26 čl. 4 prints two "
+        "('prava..', kept as printed); čl. 27 st. 3 tač. a) keeps the second '(ovjerena kopija)' (after 'brisanje') that "
+        "17/18 čl. 15 replaces (reading below); čl. 30 st. 2 tač. c) ends with a comma, but 19/26 čl. 6 only adds tač. d) "
+        "after it, so it keeps the full stop of 69/17 (as MH-295 kept such full stops); čl. 31 st. 2 reads '\"Službene "
+        "novine Federacije BIH\" broj 81/15 i 75/21' and 'dodjeljeni', where 69/17 prints '\"Službene novine Federacije "
+        "BiH\", broj 81/15' and 'dodijeljeni' and 89/22 čl. 10 replaces 'broj: 81/15)' by 'br. 81/15 i 75/21)' (the colon "
+        "is not in 69/17; the words are replaced); čl. 13 st. 7, 15 st. 3 and 40 st. 2 print 'člana 7. Ovog pravilnika' "
+        "('člana 9. Ovog') with a capital in 69/17, which the consolidation lowercases (st. 7 and st. 3 otherwise as 89/22 "
+        "wrote them). The consolidation's PDF also breaks seven paragraphs inside a sentence (čl. 3 st. 9, 5 st. 2, 12 st. 9, "
+        "13a st. 2, 13b st. 7, 19 st. 1, 23 st. 1), which the earlier corpus text kept as lines of the paragraph; joined as "
+        "69/17 and the amending acts print them (continuations).",
+        "79/25 (Pravilnik o izmjenama i dopunama, Službene novine FBiH 79/25): no copy found. The Tax Administration's API "
+        "lists it with no file (the field holds the title), the Wayback Machine has no pufbih.ba file of it, and the "
+        "Federal Ministry of Finance posts no rulebook. What the consolidation attributes to it is the difference between "
+        "the 2025 and 2026 consolidations that 19/26 and 35/26 do not explain, and rests on the consolidation alone: čl. 2 "
+        "tač. p) and r) (SM-SPR, SM-SPS), čl. 4 st. (3), the words 'stav (1)' and 'i stava (3)' in čl. 5 st. (2), čl. 15a, "
+        "čl. 22 st. (5) and (6) (the former st. (5) now st. (7)), the deletion of čl. 23a, and čl. 23b st. (3). 19/26 names "
+        "79/25 among the earlier acts and replaces čl. 19, which 79/25 may also have changed. Kept as the consolidation "
+        "prints them: 'SM-SPS)\"' with a stray quotation mark in čl. 2 tač. r), 'pravog lica' (čl. 22 st. 5), 'Deponovaje' "
+        "(st. 5), 'novoosonovana' (čl. 23b st. 3), 'orginal', 'registacionog', 'dodjeliti' (čl. 15a).",
+        "Readings (MH-299): 17/18 čl. 7 and 15 replace the words 'ovjerena kopija' in čl. 14 st. 3 tač. a) and čl. 27 st. 3 "
+        "tač. a), each of which prints them twice in 69/17; both are replaced in both points (the Tax Administration did so "
+        "in čl. 14 from 2022 on, but in čl. 27 only the first). 17/18 čl. 1 quotes the words after which it adds the PI-508 "
+        "form as '(Obrazac EB -507),' and its new words end with a comma; 69/17 ends čl. 1 st. 2 with '(Obrazac EB - 507).', "
+        "so the full stop is deleted, the words added and the paragraph closed with a full stop, as the consolidation does. "
+        "čl. 4 had one unnumbered paragraph in 69/17; since 36/24 čl. 2 adds st. (2), the consolidation numbers the first "
+        "'(1)' (kept). 69/17 prints čl. 41 st. 3 as '3)'; the consolidation's '(3)' is kept (the paragraph 17/18 čl. 18 and "
+        "89/22 čl. 11 address as 'stav (3)'). 36/24 čl. 8 says 'Dosadašnji st. (3) do (5) postaje st. (4) od (6)' (čl. 34); "
+        "renumbered so. 35/26 prints its own heading as 'broj: 36/26' (see below).",
+        "Kept as printed: čl. 6 st. 2 'PJIB i i FJIB' (findings/lint.json LINT-00033), as the scan of 69/17 prints it; čl. 13 "
+        "st. 3 and 18 st. 3 'pravno lili fizičko lice', as 69/17 and 36/24 print it; čl. 23b st. 6 '3 radna dan' (36/24).",
+        "The forms (POR-500 to POR-505, EB-506, EB-507, PI-508 and the others named in čl. 1 st. 2) are not ingested, nor the "
+        "amending acts' own final articles on entry into force.",
         "The last amending rulebook is in issue 35/26 (13. 5. 2026, 'Pravilnik o izmjeni i dopuni …') by the act list of that "
-        "issue; the Tax Administration's consolidation and its API list it as 36/26 (the API's file name reads '35-26'). The "
-        "gazette number of the act list is used.",
+        "issue; the Tax Administration's consolidation, its API and its copy of the act itself ('broj: 36/26' under the "
+        "title) say 36/26, while the API's file name reads '35-26'. The gazette number of the act list is used.",
         FBIH_SCAN.format("69/17 and exactly the eight amending rulebooks 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26 and 35/26"),
     ],
-    [PUFBIH + "d163c-pravilnik-o-dodjeli-id-broja-novi.pdf"],
+    [PUFBIH + "d163c-pravilnik-o-dodjeli-id-broja-novi.pdf"] + ID_OLDER,
+    source=("Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF "
+            "with a text layer, listed by its API (" + PUFBIH_API + ", entry 'pravilnici', field 'main'), corrected by "
+            "scripts/corpus/tax_bylaws.py after a comparison with the amending rulebooks (MH-299, below). Gazette pages of "
+            "Službene novine FBiH need a subscription. Footnotes of the PDF (which amending act changed a provision) are "
+            "dropped by pdf_text.py."),
+    amendments=ID_CHECKED,
     replace_lines=[
         ("Član 23a. se briše", "Član 23a.\n(brisano)",
          "the consolidation prints the heading with the words 'se briše' and no text; recorded as a deleted article"),
@@ -539,6 +624,15 @@ FBIH_ID_ACT = fbih_act(
     ],
     joins=["(2) Sastavni dio ovog pravilnika su obrasci: Prijava za registraciju pravnih lica",
            "(1) Dodjeljivanje identifikacionog broja poreznim obveznicima organima uprave"],
+    continuations=[
+        r"^Činjenica da su radovi vršeni od različitih lica",
+        r"^PJIB\)\.$",
+        r"^Ukoliko se po prijemu prijave za registraciju utvrdi da postoje nedostaci",
+        r"^\(5\) ovog pravilnika, podnose poreznim administracijama",
+        r"^Zakona\.$",
+        r"^\(PJIB\):$",
+        r"^Prijava podataka vrši se putem Obrasca POR-504\.$",
+    ],
 )
 UREDBA_ACT = fbih_act(
     "uredba-o-naknadama-koje-nemaju-karakter-place",
