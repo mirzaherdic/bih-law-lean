@@ -40,6 +40,11 @@ amendment exists.
 40/23), and a **new rulebook of the same title in 17/24** (22. 2. 2024), amended 45/24 and 3/25. The text read is
 therefore probably no longer in force; no official free text of 17/24 was found (the RS Tax Administration's media
 API holds only the 2021 and 2023 amending rulebooks, as scans). No finding cites this act. `INDEX.md` flags it.
+*Resolved by MH-317:* the Tax Administration's notice of 23 February 2024 links a scan of 17/24, whose čl. 3 repeals
+26/16 with all six later acts; the act is re-ingested from 17/24 (transcribed from the scan), with 3/25 (replaces form
+1011 only). 45/24 was not found and is not read (the act's `meta.json` notes). The same "probably out of date" note had
+been copied onto the profit tax forms rulebook (11/17, 77/19) in `INDEX.md`; its act lists 2017–2026 show no later act,
+and the note is removed.
 
 **Hits read and set aside** (not amendments of the text read, or already known):
 

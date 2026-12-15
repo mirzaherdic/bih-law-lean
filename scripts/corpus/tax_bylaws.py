@@ -39,6 +39,9 @@ Sources:
     the Wayback URL of a file in the PAO folder from its name; amending rulebooks posted there are applied by amend.py.
     MH-300: the last five RS rulebooks of the profit and income tax laws in that folder (inventory losses, market value,
     copyright costs with 17/22, tax returns and tax card, tax bookkeeping from mf/Documents/).
+    MH-317: the rulebook on tax returns and the tax card is read from its new text, 17/24, which the Tax Administration of
+    RS posts only as a scan without a text layer: the act is given as a transcription of a rendering ("transcription",
+    one line per paragraph); the scan is still downloaded to raw/.
 
 Forms and annexes (obrasci, prilozi, anexi with instructions for filling in forms) printed after an act's last article
 are not ingested; each act's notes say so. --offline re-splits the originals already downloaded to
@@ -1207,32 +1210,84 @@ RS_COPYRIGHT_ACT = rs_act(
                           "СГ РС 17-22.pdf")}],
     joins=["3) у висини од 40% од укупног прихода"],
 )
-RS_RETURNS_ACT = rs_act(
-    "pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice",
-    "Правилник о облику и садржају пореских пријава и пореске картице",
-    "Službeni glasnik Republike Srpske 26/16, 77/18, 43/20", "Zakon o porezu na dohodak (RS) čl. 63",
-    "20220120141341", RS_MF_PAO + urllib.parse.quote("Правилник о облику и садржају пореских пријава и пореске картице "
-                                                    "СГ РС 26-16.pdf"),
-    "На основу члана 63. Закона о порезу на доходак", "Број: 06.05/020-460/16",
-    [
-        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 63 (60/15) (form and content of the "
-        "income tax returns, the requests and the tax card: Образац 1000–1013), 22 March 2016 (Broj 06.05/020-460/16); in "
-        "force on the eighth day after publication (čl. 3). Službeni glasnik Republike Srpske 26/16 (MH-300).",
-        "The Правилник о измјенама (77/18, 30 July 2018, Broj 06.05/020-2246/18, in force 1 September 2018) and the "
-        "Правилник о измјенама (43/20, 28 April 2020, Broj 06.05/020-1305/20), both from the Ministry's gazette pages "
-        "(Wayback, source_urls), amend 26/16 and do not replace it: each cites it ('број 26/16'; 'бр. 26/16 и 77/18') and "
-        "only replaces annexes (77/18: прилози 1, 3, 4, 6, 7, 8, 9, 10 and 11; 43/20: прилози 3 and 7). No word of the "
-        "three articles changes, so the text is that of 26/16.",
-        "Kept as published: čl. 2 puts the forms in прилози 1–11 in the order it lists them (1004 in прилог 2, 1011 in "
-        "прилог 7), but 26/16 prints form 1004 (with its supplements 1005 and 1006) under 'Прилог број 7' as well as form "
-        "1011, and 77/18 and 43/20 replace form 1004 as 'прилог 7'. The forms are not ingested, so the text is unaffected.",
-        "Not ingested: the forms (Прилог 1–11 as replaced by 77/18 and 43/20).",
+PURS = "https://poreskaupravars.org/wp-content/uploads/"
+# Službeni glasnik Republike Srpske 17/24 p. 8 (act 370), transcribed letter by letter from a pdf.js rendering of the Tax
+# Administration's scan (JBIG2, no text layer; MH-317). One line per paragraph; the line break in 'Зах-тјева' (čl. 2)
+# is undone and the spaced 'д о н о с и' written 'доноси', as corpus/README.md allows.
+GAZETTE_17_24 = """\
+На основу члана 63. Закона о порезу на доходак (“Службени гласник Републике Српске”, бр. 60/15, 5/16, 66/18, 105/19, \
+123/20, 49/21, 119/21, 56/22 и 112/23) и члана 76. став 2. Закона о републичкој управи (“Службени гласник Републике \
+Српске”, бр. 115/18, 111/21, 15/22, 56/22, 132/22 и 90/23), министар финансија доноси
+ПРАВИЛНИК
+О ОБЛИКУ И САДРЖАЈУ ПОРЕСКИХ ПРИЈАВА И ПОРЕСКЕ КАРТИЦЕ
+Члан 1.
+Овим правилником прописују се облик и садржај Мјесечне пријаве пореза по одбитку, Годишње пореске пријаве за порез на \
+доходак, Пореске пријаве за малог предузетника, Аконтације пореза на доходак, Обавјештајне пријаве за доходак остварен \
+по основу заједничког обављања самосталне дјелатности, Пореске пријаве за порез на доходак из страних извора, Захтјева \
+за статус малог предузетника, Захтјева за издавање пореске картице, Пореске картице - извода за умањење пореске \
+основице, Захтјева за статус малог пољопривредника и Захтјева за умањење пореске основице.
+Члан 2.
+Обрасци Мјесечне пријаве пореза по одбитку (Образац 1002), Годишње пореске пријаве за порез на доходак (Образац 1004), \
+Пореске пријаве за малог предузетника (Образац 1007), Аконтације пореза на доходак (Образац 1008), Обавјештајне \
+пријаве за доходак остварен по основу заједничког обављања самосталне дјелатности (Образац 1009), Пореске пријаве за \
+порез на доходак из страних извора (Образац 1010), Захтјева за статус малог предузетника (Образац 1011), Захтјева за \
+издавање пореске картице (Образац 1001), Пореске картице - извод за умањење пореске основице (Образац 1001/1), \
+Захтјева за статус малог пољопривредника (Образац 1012) и Захтјева за умањење пореске основице (Образац 1000) налазе \
+се у прилозима бр. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. и 11. овог правилника и чине његов саставни дио.
+Члан 3.
+Ступањем на снагу овог правилника престаје да важи Правилник о облику и садржају пореских пријава и пореске картице \
+(“Службени гласник Републике Српске”, бр. 26/16, 77/18, 43/20, 92/21, 18/22, 19/22 и 23/23).
+Члан 4.
+Овај правилник ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”.
+Број: 06.05/020-124/24"""
+RS_RETURNS_ACT = {
+    "jurisdiction": "rs",
+    "slug": "pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice",
+    "title": "Правилник о облику и садржају пореских пријава и пореске картице",
+    "gazette": "Službeni glasnik Republike Srpske 17/24, 45/24, 3/25",
+    "law": "Zakon o porezu na dohodak (RS) čl. 63",
+    "url": PURS + "2024/02/Scan23022024.pdf",
+    "transcription": GAZETTE_17_24,
+    "start": "На основу члана 63. Закона о порезу на доходак", "end": "Број: 06.05/020-124/24",
+    "published": {"issue": "17/24", "date": "2024-02-22",
+                  "source": "the page header of Službeni glasnik Republike Srpske 17/24 on its gazette page "
+                            "('СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 17 22.2.2024.')"},
+    "notes": [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 63 (60/15 … 112/23) and Zakon o "
+        "republičkoj upravi čl. 76 st. 2 (form and content of the income tax returns, the requests and the tax card: "
+        "Образац 1000–1012), 12 February 2024 (Broj 06.05/020-124/24); in force on the eighth day after publication (čl. "
+        "4), i.e. 1 March 2024, as the Tax Administration's notice says. Službeni glasnik Republike Srpske 17/24 (22. 2. "
+        "2024) p. 8, act 370. It repeals the rulebook of the same title of 26/16 with its amendments 77/18, 43/20, 92/21, "
+        "18/22, 19/22 and 23/23 (čl. 3), which this folder held until MH-317 (ingested in MH-300 from 26/16). Against "
+        "26/16 it adds the Захтјев за статус малог пољопривредника (Образац 1012) and drops the Пореска картица - "
+        "потврда о оствареном дохотку (Образац 1013).",
+        "Text: the gazette page as posted by the Tax Administration of RS (poreskaupravars.org, 'Правилник о облику и "
+        "садржају пореских пријава и пореске картице', notice of 23 February 2024, and its pages 'Прописи о порезу на "
+        "доходак – подзаконски акти'): a scan of pages 8–29 of issue 17 (the act and its forms) without a text layer "
+        "(JBIG2), rendered with pdf.js and transcribed letter by letter (GAZETTE_17_24 in scripts/corpus/tax_bylaws.py; "
+        "the scan is kept in raw/). The RS Ministry of Finance's archived folders on vladars.net and vladars.rs (Wayback "
+        "CDX, captures to November 2025, read 2026-12-15) hold no copy of 17/24, 45/24 or 3/25.",
+        "Amendments: the act lists of Službeni glasnik Republike Srpske 2024–2026 (gazette_toc.py, read 2026-12-15; two "
+        "issues of 2024, 74 and 104, list no act and were not checked) show two acts of this title after 17/24: the "
+        "Правилник о измјени (45/24, 28. 5. 2024) and the Правилник о измјени (3/25, 17. 1. 2025). 3/25 (Broj "
+        "06.05/020-3438/24, 10 January 2025, in force on the eighth day after publication; gazette pages 9–10, the Tax "
+        "Administration's scan, source_urls, read from a rendering) cites the rulebook as 'број 17/24' and only replaces "
+        "the form 1011 (Захтјев за статус малог предузетника) in Прилог 7; no word of the four articles changes.",
+        "Not read: 45/24. No official free copy was found: not on the Tax Administration's site (its media library, "
+        "searched for the title, '45-24' and uploads of May–July 2024, and its pages of income-tax bylaws and forms), not in "
+        "the Ministry of Finance's archived folders; the gazette's own text needs a login. Its title says it amends one "
+        "provision ('о измјени'). 3/25 and the Ministry's draft of it (December 2024, posted for public consultation on "
+        "vladars.rs) cite the rulebook as '17/24' alone, and the Tax Administration's table of forms in force (page 'Порез "
+        "на доходак', modified 30 September 2026) gives 17/24 for every form but 1011 (3/25), so 45/24 probably replaced a "
+        "form that a later act replaced again or that the table does not record; that it leaves the four articles "
+        "unchanged is not verified.",
+        "Not ingested: the forms (Прилог 1–11, Прилог 7 as replaced by 3/25).",
     ],
-    no_list=RS_NO_LIST.replace("hold no amending act of this title", "hold no amending act of this title other than "
-                               "77/18 and 43/20"),
-    also=[rs_mf("20220120111454", "Правилник о облику и садржају пореских пријава и пореске картице СГ РС 77-18.pdf"),
-          rs_mf("20220120121517", "Правилник о облику и садржају пореских пријава и пореске картице СГ РС 43-20.pdf")],
-)
+    "also": [
+        "https://poreskaupravars.org/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice/",
+        PURS + "2025/01/Scan22012025-1.pdf",
+    ],
+}
 RS_TAX_BOOKKEEPING_ACT = rs_act(
     "pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj",
     "Правилник о систему пореског књиговодства у Републици Српској",
@@ -1569,7 +1624,9 @@ def unique(act: dict, lines: list[str], test, what: str) -> int:
 
 def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     """The act's lines after the cut and every listed correction, and the notes recording them."""
-    lines = lb.text_lines(act, lb.source(act, offline))
+    raw = lb.source(act, offline)   # kept in raw/ also when the act is read from its transcription
+    # a scan without a text layer is read from its transcription, one line per paragraph (RS 17/24, MH-317)
+    lines = act["transcription"].split("\n") if act.get("transcription") else lb.text_lines(act, raw)
     notes = []
     for first, until, before, why in act.get("move", []):   # a block the source draws out of place (MH-298)
         a = unique(act, lines, lambda line: line.startswith(first), f"move {first!r}")
