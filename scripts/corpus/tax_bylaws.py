@@ -20,7 +20,9 @@ Sources:
     scripts/corpus/tax.py). Gazette pages of Službene novine FBiH need a subscription, and the Government's register
     of laws does not hold ministerial rulebooks. Not compared word by word with the amending rulebooks (the Tax
     Administration's consolidations of the laws were found to misapply some words, MH-291, MH-293); each act's notes
-    say so.
+    say so. The Pravilnik o primjeni Zakona o porezu na dohodak is rebuilt instead (MH-295): the Tax Administration's
+    copy of 48/21 with its seventeen amending rulebooks applied by amend.py (INCOME_AMENDMENTS), since its
+    consolidation was found wrong in many places.
   - RS: gazette pages of Službeni glasnik Republike Srpske posted by the Ministry of Finance (vladars.net
     .../mf/PAO/PublishingImages/Pages/default/ and .../mf/Documents/), read from the Wayback Machine since
     vladars.net does not answer from the runner. Each act is cut from its enacting sentence ('На основу члана …',
@@ -176,14 +178,137 @@ VAT_AMENDMENTS = [
 
 
 def fbih_act(slug: str, title: str, gazette: str, law: str, url: str, start: str, end: str, notes: list[str],
-             originals: list[str], **extra) -> dict:
+             originals: list[str], source: str = FBIH_SOURCE, **extra) -> dict:
     act = {"jurisdiction": "fbih", "slug": slug, "title": title, "gazette": gazette, "law": law, "url": url,
            "start": start, "end": end, "preamble_start": "", "consolidated": True,
-           "notes": notes[:1] + [FBIH_SOURCE] + notes[1:], "also": originals,
+           "notes": notes[:1] + [source] + notes[1:], "also": originals,
            "layout": {"lettered_titles": True}, "drop_pattern": FBIH_FOOTNOTE}
     act.update(extra)
     return act
 
+
+FBIH_INCOME_SOURCE = (
+    "Base text: the Tax Administration of FBiH's copy of 48/21 (PDF with a text layer, listed by its API, " + PUFBIH_API
+    + ", entry 'Z3 - Porez na dohodak', 'pravilnici', field 'prociscena', which despite the name holds the original "
+    "rulebook). Not the gazette page: gazette pages of Službene novine FBiH need a subscription, and neither the "
+    "Government of FBiH's register of laws nor the Federal Ministry of Finance (fmf.gov.ba, 'Propisi', 2026-12-15) posts "
+    "the rulebook. Not compared with the gazette page.")
+# The seventeen amending rulebooks, from the same API entry ('dopune'); Bosnian files (the Croatian files of 77/21,
+# 20/22, 36/24, 57/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26 and 12/26 are the same text, MH-295).
+INCOME_AMENDMENTS = [
+    {"act": act, "file": act.replace("/", "-") + ".pdf", "url": url} for act, url in [
+        ("77/21", PUFBIH + "7fd72-pravilnik-o-izmjeni-pravilnika-o-primjeni-zakona-o-porezuna-dohodak-77-21.pdf"),
+        ("20/22", PUFBIH + "76273-pravilnik-o-izmjeni-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-20-22.pdf"),
+        ("57/22", PUFBIH + "c36c6-57_22.pdf"),
+        ("5/23", PUFBIH + "c31bd-pravilnik-o-izmjeni-pravilnika-o-prijeni-zakona-o-porezu-na-dohodak-05-23.pdf"),
+        ("85/23", PUFBIH + "29834-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-"
+                           "85-23-v2.pdf"),
+        ("97/23", PUFBIH + "35b1d-pravilnik-o-izmjenama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-97-23.pdf"),
+        ("36/24", PUFBIH + "5e27f-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-"
+                           "36-24-2-.pdf"),
+        ("57/24", PUFBIH + "7e2fb-pravilnik-o-dopuni-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-57-24.pdf"),
+        ("101/24", PUFBIH + "12b93-pravilnik-o-izmjenama-i-dopunama-zakona-o-porezu-na-dohodak-101-24-.pdf"),
+        ("11/25", PUFBIH + "dae04-pravilnik-o-dopunama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-11-25.pdf"),
+        ("22/25", PUFBIH + "acdfa-pravilnik-o-dopunama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-22-25.pdf"),
+        ("33/25", PUFBIH + "96193-pravilnik-o-izmjenama-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-33-25.pdf"),
+        ("43/25", PUFBIH + "0605c-pravilnik-o-izmjenama-i-dopuni-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-"
+                           "43-25.pdf"),
+        ("60/25", PUFBIH + "477ba-pravilnik-izmjeni-pravilnika-o-primjeni-zakona-o-porezu-na-dohodak-60-25.pdf"),
+        ("9/26", "https://pufbih.ba/v1/public/upload/zakoni/0502206_Porez_na_dohodak_09_26/Pravilnik%20dopuni%20"
+                 "Pravilnika%20o%20primjeni%20Zakona%20o%20porezu%20na%20dohodak%2009-26.pdf"),
+        ("12/26", "https://pufbih.ba/v1/public/upload/zakoni/16_02_2026teksta%20Pravilnika%20o%20primjeni%20Zakona%20o%20"
+                  "porezu%20na%20dohodak_12_26/16_02_2026_Pravilnik%20o%20dopuni%20Pravilnika%20o%20primjeni%20Zakona%20o"
+                  "%20porezu%20na%20dohodak%2012-26.pdf"),
+        ("62/26", "https://pufbih.ba/v1/public/upload/zakoni/04122026/04122026Pravilnik_izmjeni_Pravilnika_o_primjeni_"
+                  "Zakona_o_porezu_na_dohodak_62-26.pdf"),
+    ]
+]
+INCOME_CONSOLIDATION = ("https://pufbih.ba/v1/public/upload/zakoni/04122026/"
+                        "04122026PRECISCENI_Pravilnik_o_primjeni_Zakona_o_porezu_na_dohodak_62-26.pdf")
+INCOME_ACT = fbih_act(
+    "pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
+    "Pravilnik o primjeni Zakona o porezu na dohodak",
+    "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, "
+    "22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+    "Zakon o porezu na dohodak (FBiH)",
+    PUFBIH + "e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+    "POGLAVLJE I. OSNOVNE ODREDBE", "Broj 05-02-2- 4431/21-1",
+    [
+        "Bylaw of the Federal Minister of Finance implementing the Zakon o porezu na dohodak (FBiH), June 2021 "
+        "(Broj 05-02-2-4431/21-1); it replaced the rulebook of 67/08 (and its amendments to 21/20), which the Tax "
+        "Administration marks 'nije u primjeni'. In force on the eighth day after publication, some provisions "
+        "applied later (čl. 86).",
+        "Not an official consolidated text: 48/21 with the seventeen amending rulebooks applied by "
+        "scripts/corpus/tax_bylaws.py (amend.py; MH-295), each from the Tax Administration's copy (PDF with a text "
+        "layer, same API entry, field 'dopune'; source_urls). Until MH-295 the act was the Tax Administration's "
+        "unofficial consolidation of 4 December 2026 (" + INCOME_CONSOLIDATION + "); compared with it provision by "
+        "provision, it was wrong in many places, so the act was rebuilt (the differences are listed below).",
+        "Annexes (ANEX 1–4 with instructions for filling in the forms PK-1001, MIP-1023, PMIP-1024 and GPZ-1052) and the "
+        "forms are not ingested, nor the amending acts' changes to them (77/21 čl. 7, 20/22 čl. 6–8, 5/23 čl. 8, 85/23 "
+        "čl. 7), nor the amending acts' own final articles on entry into force.",
+        "The formula in čl. 50 st. 3 is printed in mathematical italic letters (U+1D400–1D7FF); they are mapped to plain "
+        "letters (NFKC) and the formula kept on the line the PDF draws ('broi mjeseci' as printed).",
+        "Readings (MH-295): 5/23 čl. 3 (čl. 20 st. 10–12 inserted, st. 10–19 renumbered) is not carried out, since "
+        "85/23 čl. 1 replaced the whole of čl. 20 and prints the text 5/23 inserted as its st. 9–11; the earlier edits "
+        "of čl. 20 st. 2 and 3 (77/21 čl. 3, 20/22 čl. 2) are applied before it. 20/22 čl. 5 names 'broj 66/02' where "
+        "čl. 52 st. 1 tač. b) prints 'broj: 66/02', and 85/23 čl. 3 then names the citation as 'br. 66/09, 3/10 i 16/12' "
+        "where 20/22 had written '38/10'; both replace the citation the article prints. 20/22 čl. 3 deletes 'za "
+        "zaposlenike' in čl. 21 st. 1 with the space before it ('djelatnosti, obračunava'). 5/23 čl. 5 replaces 'iz "
+        "člana 12. st. (1), (2) i (3). Zakona' in čl. 57 st. 5; its new words end with a full stop, which replaces the "
+        "one that ended the sentence. 36/24 čl. 5 says 'U članu (10)' for čl. 57 st. (10). 36/24 čl. 6 replaces "
+        "'Poreznoj upravi' at the end of čl. 59 st. 4 by words ending in a full stop, which replaces the sentence's. "
+        "36/24 čl. 11 deletes 'u skladu sa njenim uputama' from čl. 75 st. 1 with one of its two commas (the source "
+        "prints 'uputamа' with a Cyrillic 'а'). 101/24 replaces the date '1.1.2025. godine' in čl. 12 st. 7, 31 st. 6, 33 "
+        "st. 4, 57 st. 11 and 64 st. 8, where 36/24 wrote '01.01.2025. godine'; the date is replaced. New list points "
+        "keep the punctuation the amending acts print: in čl. 10 st. 1 tač. d) to g) each end with a full stop and h) "
+        "(12/26, 62/26) with none, the full stop standing outside the quotation marks; in čl. 14 st. 2 tač. f) ends "
+        "with a full stop before the g) that 43/25 added. 62/26 names 'broj; 10/26)' where h) prints 'broj 10/26)'. The "
+        "amending acts renumber paragraphs without updating every reference to them: čl. 53 st. 4 (st. 3 before 85/23) "
+        "still says 'osim u slučaju iz stava (4) ovog člana' and čl. 45 st. 8 'iz člana 53. stav (4)', meaning the "
+        "paragraph that is st. 5 since 85/23; čl. 86 names čl. 12 st. (5), 31 st. (5), 57 st. (10) and 64 st. (7) as "
+        "numbered in 48/21. Kept as amended.",
+        "Compared (MH-295) with the Tax Administration's consolidation of 4 December 2026, article by article: outside "
+        "the amended provisions the two texts agree word for word (they differ in spaces around hyphens, e.g. 'PK– 1002', "
+        "and in line breaks). In the amended provisions the consolidation is wrong in these places, and the act now "
+        "follows the amending rulebooks: čl. 57 st. 4 and 5 (5/23 čl. 5 not applied: 'iz stava (1)' for '(3)', 'st. (1), "
+        "(2) i (3).'); čl. 53 still prints st. (5) on the 50% reduction to 31. 12. 2022, which 5/23 čl. 4 deleted, and "
+        "reads 'ikojima' in st. 1; čl. 59 st. 4 and čl. 82 st. 7 add 'upotrebom kvalificirane elektronske potvrde', "
+        "words 36/24 čl. 6 and 13 do not print there; čl. 57 st. 9 drops the full stop; čl. 20 prints st. 11 as '11)' "
+        "inside st. 10, so the paragraphs after it are numbered one higher than their place; čl. 21 st. 2 "
+        "'ispolatiocu' for 'isplatiocu'; čl. 31 st. 7 ends with a stray quotation mark; čl. 52 st. 1 tač. b) opens "
+        "'\"Uredbom'; the dates in čl. 12, 31, 33, 57 and 64 read '01.01.2026.' where 43/25 wrote '1.1.2026.'; čl. 14 st. "
+        "2 tač. f) and čl. 10 st. 1 tač. h) end with a comma and a full stop the amending acts do not print. Its PDF "
+        "also breaks čl. 45 st. 2 and čl. 74 st. 1 before '(7) i (8) Zakona' and '(2) Zakona', which the splitter read "
+        "as new paragraphs, and the earlier corpus text carried the last words of čl. 1 ('GPZ-1052).') and of čl. 34 "
+        "('OLP-1021).') as division titles of the articles after them; 48/21 is joined at those places (joins).",
+        FBIH_TOC.format("exactly these seventeen amending rulebooks after 48/21 and nothing later (the amendments "
+                        "listed there before 48/21, 52/16 … 21/20, are of the 67/08 rulebook)"),
+    ],
+    [],
+    source=FBIH_INCOME_SOURCE,
+    consolidated=False,
+    math=True,
+    amendments=INCOME_AMENDMENTS,
+    joins=[
+        # paragraphs the PDF breaks after an article number, 'br.', 'čl.', 'tač.' or '(Obrazac', and article titles
+        # printed on two lines; a line ending '1.' or '(Obrazac' is not joined by labour_bylaws.join_continuations
+        "(3) Sastavni dio ovo", "(3) Sastavni dio ovo", "1. preneseni porezni", "(2) U poreznu osnovi",
+        "b) Zakona o posebnin", "(1) Isplatilac priho", "(3) Porezni obveznik koji", "d) vrijednosti priho",
+        "(3) Mjesečna akontac", "(Sadržaj Obračunskog", "prihodima zaposlenik", "(6) Svaki red Obrasca GIP-1022", "(5) Isplatilac dohotka od samostalnog",
+        "(1) Pored djelatnost", "(3) Poslovnim prihod", "(1) Poreznim obveznicima koji obavljaju samostalnu",
+        "d) Evidencija potraživanja i obaveza (Obrazac", "(6) Popisna lista dugotrajne imovine (Obrazac",
+        "(Popisna lista dugotrajne imovine (Obrazac", "(1) Porezni obveznik je dužan izvršiti popis",
+        "(Evidencija potraživanja i obaveza (Obrazac", "(5) Izuzetno, porezn", "koji će dodijeliti P",
+        "(1) Porez na dohodak od drugih samostalnih djelatnosti iz čl", "(1) Dohodak od zajed", "(1) Dohodak od zajed",
+        "(3) Osnovicu za obračun poreza na dohodak od nagradnih igara", "(2) Dijete koje živi",
+        "2) Popisnu listu dugotrajne imovine (Obrazac", "(3) Ako nakon odbitk",
+        # a paragraph broken before a line that starts like a paragraph number ('st.' / '(7) i (8) Zakona')
+        "(2) Izuzetno od stava (1) ovog člana, porezni obveznici koji samostalnu",
+        "(3) Porez na dohodak od drugih samostalnih djelatnosti iz člana 12. stav (4)",
+        "(3) Rezidentni porezni obveznik iz člana 2. st.",
+        "e) kod dohotka od vremenski ograničenog ustupanja imovinskih prava",
+    ],
+)
 
 def rs_act(slug: str, title: str, gazette: str, law: str, snapshot: str, url: str, start: str, end: str,
            notes: list[str], **extra) -> dict:
@@ -264,32 +389,7 @@ ACTS = [
         "published": {"issue": "93/05", "date": "2005-12-30",
                       "source": "act list of Službeni glasnik BiH 93/05 on sluzbenilist.ba (gazette_toc.py, MH-294)"},
     },
-    fbih_act(
-        "pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
-        "Pravilnik o primjeni Zakona o porezu na dohodak",
-        "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, "
-        "22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
-        "Zakon o porezu na dohodak (FBiH)",
-        "https://pufbih.ba/v1/public/upload/zakoni/04122026/"
-        "04122026PRECISCENI_Pravilnik_o_primjeni_Zakona_o_porezu_na_dohodak_62-26.pdf",
-        "POGLAVLJE I. OSNOVNE ODREDBE", "Broj 05-02-2- 4431/21-1",
-        [
-            "Bylaw of the Federal Minister of Finance implementing the Zakon o porezu na dohodak (FBiH), June 2021 "
-            "(Broj 05-02-2-4431/21-1); it replaced the rulebook of 67/08 (and its amendments to 21/20), which the Tax "
-            "Administration marks 'nije u primjeni'. In force on the eighth day after publication, some provisions "
-            "applied later (čl. 86).",
-            "Version: the Tax Administration's consolidation dated 4 December 2026, which lists 48/21 and seventeen "
-            "amending rulebooks to 62/26.",
-            "Annexes (ANEX 1 … with instructions for filling in the forms PK-1001, MIP-1023 and others) and the forms "
-            "printed after čl. 86 are not ingested.",
-            FBIH_TOC.format("exactly these seventeen amending rulebooks after 48/21 and nothing later (the amendments "
-                            "listed there before 48/21, 52/16 … 21/20, are of the 67/08 rulebook)"),
-        ],
-        [PUFBIH + "e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf"],
-        joins=["(Sadržaj Obračunskog lista plaća (Obrazac", "(Popisna lista dugotrajne imovine (Obrazac",
-               "(Evidencija potraživanja i obaveza (Obrazac",
-               "(Mjesečni izvještaj o isplaćenim plaćama, ostvarenim koristima i drugim oporezivim prihodima zaposlenika"],
-    ),
+    INCOME_ACT,
     fbih_act(
         "pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
         "Pravilnik o primjeni Zakona o porezu na dobit",
