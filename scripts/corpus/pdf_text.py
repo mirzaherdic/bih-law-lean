@@ -11,8 +11,8 @@ the same glyph and tell them apart only by /ActualText.
 Steps:
   1. glyphs with their positions, /ActualText replacing the glyphs it covers;
   2. glyphs into lines by baseline, in content-stream order (keeps columns apart);
-  3. running headers, footers and page numbers dropped (same text, digits aside, in the top or
-     bottom margin of many pages, or a bare page number there);
+  3. running headers, footers and page numbers dropped (same text, digits aside, at the top or
+     bottom edge of many pages, or a bare page number in the margin; see drop_running);
   4. footnotes and their marks dropped (listed on stderr; see drop_footnotes);
   5. lines of one paragraph joined; hyphenation at line ends and soft hyphens undone
      (corpus/README.md allows whitespace and hyphenation changes only).
@@ -323,7 +323,13 @@ def drop_running(pages: list[tuple[float, float, list[Line]]], protect=None) -> 
 
     pages: (bottom, top, lines) per page. A line in the top or bottom margin goes if it is a bare
     page number, or if its text with digits masked recurs in the same margin on at least
-    max(2, 30%) of the pages. Lines matching `protect` (article headings) always stay.
+    max(2, 30%) of the pages at the page's edge: with nothing between it and the top (header) or
+    the bottom (footer) of the page but page numbers and other such lines. Lines on one baseline
+    are taken together, so a body line that ends a column at the foot of a page does not count
+    while the other column has text on that baseline or below it, nor does one with more text
+    below it in its own column (MH-311: 'мијења се и гласи:' fell in the bottom margin on two of
+    the three pages of RS 70/20 and was dropped). Lines matching `protect` (article headings)
+    always stay.
     """
     def key(line, bottom, top):
         height = top - bottom
@@ -337,20 +343,39 @@ def drop_running(pages: list[tuple[float, float, list[Line]]], protect=None) -> 
             return None
         return zone, re.sub(r"\d+", "#", line.text).casefold()
 
-    counts: dict = {}
-    for bottom, top, lines in pages:
-        for k in {key(line, bottom, top) for line in lines} - {None}:
-            counts[k] = counts.get(k, 0) + 1
+    def recurring(lines_of_pages):
+        counts: dict = {}
+        for bottom, top, lines in lines_of_pages:
+            for k in {key(line, bottom, top) for line in lines} - {None}:
+                counts[k] = counts.get(k, 0) + 1
+        return {k for k, n in counts.items() if n >= needed}
+
+    def edge(lines, bottom, top, keys):
+        """The lines at the top and bottom edge of a page whose keys are in `keys` or that are page numbers."""
+        rows: list[list[Line]] = []
+        for line in sorted(lines, key=lambda line: -line.y):
+            if rows and abs(rows[-1][0].y - line.y) <= 0.4 * min(line.size, rows[-1][0].size):
+                rows[-1].append(line)
+            else:
+                rows.append([line])
+        found = []
+        for ordered in (rows, rows[::-1]):
+            for row in ordered:
+                if not all((k := key(line, bottom, top)) is not None and (k in keys or PAGE_NUMBER.match(line.text))
+                           for line in row):
+                    break
+                found += row
+        return found
+
     needed = max(2, math.ceil(0.3 * len(pages)))
+    # Candidates: recurring anywhere in a margin; then counted again at the page edges only.
+    candidates = recurring(pages)
+    keys = recurring([(bottom, top, edge(lines, bottom, top, candidates)) for bottom, top, lines in pages])
     out = []
     for bottom, top, lines in pages:
-        kept = []
-        for line in lines:
-            k = key(line, bottom, top)
-            if k is not None and (counts[k] >= needed or PAGE_NUMBER.match(line.text)):
-                continue
-            kept.append(line)
-        out.append(kept)
+        dropped = {id(line) for line in edge(lines, bottom, top, keys)}
+        out.append([line for line in lines if id(line) not in dropped
+                    and not (key(line, bottom, top) is not None and PAGE_NUMBER.match(line.text))])
     return out
 
 

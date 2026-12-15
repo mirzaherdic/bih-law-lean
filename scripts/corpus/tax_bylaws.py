@@ -296,15 +296,17 @@ INCOME_ACT = fbih_act(
         "and in line breaks). In the amended provisions the consolidation is wrong in these places, and the act now "
         "follows the amending rulebooks: čl. 57 st. 4 and 5 (5/23 čl. 5 not applied: 'iz stava (1)' for '(3)', 'st. (1), "
         "(2) i (3).'); čl. 53 still prints st. (5) on the 50% reduction to 31. 12. 2022, which 5/23 čl. 4 deleted, and "
-        "reads 'ikojima' in st. 1; čl. 59 st. 4 and čl. 82 st. 7 add 'upotrebom kvalificirane elektronske potvrde', "
-        "words 36/24 čl. 6 and 13 do not print there; čl. 57 st. 9 drops the full stop; čl. 20 prints st. 11 as '11)' "
+        "reads 'ikojima' in st. 1; čl. 57 st. 9 drops the full stop; čl. 20 prints st. 11 as '11)' "
         "inside st. 10, so the paragraphs after it are numbered one higher than their place; čl. 21 st. 2 "
         "'ispolatiocu' for 'isplatiocu'; čl. 31 st. 7 ends with a stray quotation mark; čl. 52 st. 1 tač. b) opens "
         "'\"Uredbom'; the dates in čl. 12, 31, 33, 57 and 64 read '01.01.2026.' where 43/25 wrote '1.1.2026.'; čl. 14 st. "
         "2 tač. f) and čl. 10 st. 1 tač. h) end with a comma and a full stop the amending acts do not print. Its PDF "
         "also breaks čl. 45 st. 2 and čl. 74 st. 1 before '(7) i (8) Zakona' and '(2) Zakona', which the splitter read "
         "as new paragraphs, and the earlier corpus text carried the last words of čl. 1 ('GPZ-1052).') and of čl. 34 "
-        "('OLP-1021).') as division titles of the articles after them; 48/21 is joined at those places (joins).",
+        "('OLP-1021).') as division titles of the articles after them; 48/21 is joined at those places (joins). čl. 59 "
+        "st. 4 and čl. 82 st. 7 read 'ili elektronskim putem upotrebom kvalificirane elektronske potvrde', as 36/24 čl. 6 "
+        "and 13 print it and the consolidation has it; until MH-311 pdf_text.py dropped those words, the first line of "
+        "a column at the top of pages 2 and 3 of 36/24, as a running header, and the corpus text lacked them.",
         FBIH_TOC.format("exactly these seventeen amending rulebooks after 48/21 and nothing later (the amendments "
                         "listed there before 48/21, 52/16 … 21/20, are of the 67/08 rulebook)"),
     ],
@@ -748,8 +750,10 @@ PROFIT_ACT = fbih_act(
         "date '1.1.2025.' in eleven paragraphs where 36/24 wrote '01.01.2025.'; the date is changed (now '1.1.2026.'). "
         "87/20 čl. 11 and 12 replace words in čl. 108 st. 1 and 109 st. 1 by 'Poreznoj upravi elektronskim putem.' and "
         "36/24 čl. 5 and 6 delete 'elektronskim putem.' again; the sentences end with the full stop they had. 96/17 "
-        "deletes čl. 121 st. 2; st. 1 keeps its number. The page images show text that the PDF text layer of 36/24 "
-        "drops at the foot of three columns (čl. 94 st. 4, 108 st. 5, 110 st. 7); the consolidation has it.",
+        "deletes čl. 121 st. 2; st. 1 keeps its number. The last line of čl. 94 st. 4 and of čl. 110 st. 7 in 36/24 "
+        "('elektronske potvrde.\"'), each at the foot of a column, is in the PDF's text layer; until MH-311 pdf_text.py "
+        "dropped it as a running footer (MH-297 took it for text the text layer lacks, and also named čl. 108 st. 5, "
+        "which ends 'kvalificirane elektronske.' as noted above). The consolidation has it.",
         "Not compared word for word: the consolidation's line breaks inside paragraphs, and spaces around hyphens in "
         "form numbers ('PP- 803', 'PG- 809'). Kept: čl. 107 st. 3 tač. 8) ends with a full stop the Croatian 88/16 does "
         "not print (the Bosnian edition may print it).",
