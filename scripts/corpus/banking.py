@@ -18,8 +18,8 @@
 
 Not ingested here (corpus/SOURCES.md, 'Banking and AML laws (MH-117)', and the follow-up issues): the RS Zakon o bankama
 Republike Srpske and Zakon o Agenciji za bankarstvo Republike Srpske (rs_banking.py, MH-318: Assembly texts checked against
-gazette pages, as the RS tax laws are) and the Brčko Zakon o sprečavanju pranja novca 14/03 (its PDF's text layer drops č, ć,
-š, ž, đ).
+gazette pages, as the RS tax laws are) and the Brčko Zakon o sprečavanju pranja novca 14/03 (repealed by the state law 29/04
+čl. 43; MH-320).
 
 The build is procurement.py's (build_act): the page is cut between "start" and "end", split into articles, and each
 amending act's edits (scripts/corpus/amendments/<jurisdiction>-<slug>.json) are applied, every inserted text looked up
@@ -50,8 +50,9 @@ STATE_AML_NOTES = [
     "2024, broj 01,02-02-1-2665/23), Službeni glasnik BiH 13/24; in force on the eighth day after publication (čl. 105). "
     "It repealed the Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 47/14, 46/16 (čl. 104). "
     "A state law: it binds the obliged entities of the whole country (čl. 5); the entities and Brčko District have no AML "
-    "law of their own in force, except the Brčko Zakon o sprečavanju pranja novca 14/03, still in the Brčko Assembly's "
-    "register (not ingested, see corpus/SOURCES.md).",
+    "law of their own in force: the first state Zakon o sprečavanju pranja novca 29/04 ended the FBiH law 8/00, the RS law "
+    "52/01 and the Brčko law 14/03 on its entry into force (čl. 43, read in MH-320); the Brčko law is still in the Brčko "
+    "Assembly's register (not ingested, see corpus/SOURCES.md).",
     "Text: the act page of Službeni glasnik BiH 13/24 on sluzbenilist.ba (free HTML, Bosnian edition). The page's "
     "hidden note 'Ovaj akt nije unešen na bosanskom jeziku.' is part of the page template (display: none), not of the "
     "act.",

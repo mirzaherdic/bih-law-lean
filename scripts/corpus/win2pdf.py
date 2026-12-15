@@ -10,7 +10,8 @@ glyphs as filled paths between the text glyphs, in reading order, so the text la
 
 pdf_text.PageReader passes each filled path to outline() below, which reads it by the number of points in each
 of its subpaths (the base letter and the diacritic or the counter), checked against the diacritic's position.
-The table was built from 4/00 (each class looked at in context; about 800 glyphs). A path the table does not know
+The table was built from 4/00 (each class looked at in context; about 800 glyphs) and extended from the Zakon o
+sprečavanju pranja novca 14/03 (MH-320: the bold š, ž, Ć of its headings and the en dash). A path the table does not know
 gives U+FFFD, so the caller can refuse text that still holds one (the Cyrillic lettering of the Assembly's stamp
 under the signature is such a path).
 
@@ -28,7 +29,12 @@ UNKNOWN = "�"
 ACCENTED = {
     (8, 21): "č", (5, 21): "ć", (8, 35): "š", (8, 14): "ž",
     (8, 20): "Č", (8, 24): "Č", (8, 27): "Č", (8, 32): "Š", (8, 37): "Š", (8, 11): "Ž", (8, 13): "Ž",
+    (8, 28): "š", (8, 15): "ž", (5, 20): "Ć",
 }
+# A letter with a diacritic is about 0.74 em tall in lower case and 0.94 em in capitals. Some lower-case bold letters
+# have the point counts of a regular capital (the bold č of 14/03 is drawn like the regular Č, (8, 20)): a "capital"
+# lower than this is read in lower case.
+CAPITAL_MIN = 0.85
 # Letters with a counter (inner subpath) instead of a diacritic.
 BARRED = {(10, 23): "đ", (15, 16): "Đ"}
 
@@ -44,10 +50,13 @@ def outline(subpaths, size):
         accent = min(subpaths, key=len)
         # The diacritic sits above the base letter.
         if min(y for _, y in accent) - bottom >= 0.6 * height:
-            return ACCENTED[key]
+            letter = ACCENTED[key]
+            return letter.lower() if letter.isupper() and height < CAPITAL_MIN * size else letter
         return UNKNOWN
     if key in BARRED:
         return BARRED[key]
+    if key == (7,) and height < 0.1 * size and 0.45 * size < right - left < 0.65 * size:
+        return "–"  # en dash (0.556 em wide in Helvetica), drawn as a flat bar
     if key in ((10,), (10, 10)) and height < 0.3 * size:
         # Quotation mark(s) shaped like commas, set above the baseline: the closing mark (”, ’) has its tail,
         # a single lowest point, at the left; the opening mark (“, ‘) has a flat bottom.
