@@ -243,18 +243,29 @@ ACTS = [
         "jurisdiction": "state",
         "slug": "pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine",
         "title": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
-        "gazette": "Službeni glasnik BiH 19/12",
+        "gazette": "Službeni glasnik BiH 19/12, 49/13",
         "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
         "start": "Na osnovu člana 9. stav 2. Zakona o radu u institucijama Bosne i Hercegovine",
         "end": "VM broj 248/11",
+        "amendments": [
+            {"act": "49/13", "file": "49-13.html", "url": "https://www.sluzbenilist.ba/page/akt/mkWj4cZFeCI="},
+        ],
         "notes": [
             "Bylaw of the Council of Ministers of BiH under Zakon o radu u institucijama Bosne i Hercegovine čl. 9 "
             "st. 2 (internal transfer and assignment of employees), 23 November 2011; in force on the eighth day "
             "after publication (čl. 15). Službeni glasnik BiH 19/12, act page on sluzbenilist.ba (free HTML).",
             "Language: sluzbenilist.ba says the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na "
             "bosanskom jeziku'); the Latin text on the Bosnian and Croatian pages is the one taken.",
-            "No later amendment of this pravilnik was found in the act lists of Službeni glasnik BiH after 19/12 "
-            "(gazette_toc.py, MH-68; civil-service transfer rules of the Agency for Civil Service are a different act).",
+            "Not an official consolidated text. Amended by the Pravilnik o izmjeni Pravilnika o internom premještaju i "
+            "raspoređivanju zaposlenika u institucijama Bosne i Hercegovine (Službeni glasnik BiH 49/13, 21 May 2013, "
+            "VM broj 123/13; in force on the eighth day after publication), which replaces čl. 4 st. 2: a post of a "
+            "higher or lower level is now the post of the next higher or lower rank with the same degree of "
+            "education ('stepen stručne spreme'), no longer a post requiring a higher or lower degree of education. "
+            "The amending act's page on sluzbenilist.ba carries the same 'not entered in Bosnian' notice; its Latin "
+            "text is the one taken. MH-68 had missed 49/13; maintenance round 2 (MH-116) found it in the act lists.",
+            "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py, MH-116, 2026-12-15) show "
+            "no other act amending this pravilnik (civil-service transfer rules of the Agency for Civil Service are "
+            "a different act). Issues whose page lists no act and whose PDF is not free are not covered.",
         ],
     },
     {
