@@ -86,6 +86,17 @@ class Operations(unittest.TestCase):
             run([{"op": "insert_article", "by": "x", "after": "čl. 2", "article": {"article": "čl. 1",
                                                                                   "paragraphs": ["x"]}}])
 
+    def test_set_title_over_a_range(self):
+        a, log = run([{"op": "set_title", "by": "x", "article": "čl. 1", "through": "čl. 2", "field": "section",
+                       "text": "1. Novi odjeljak"}])
+        self.assertEqual([x["section"] for x in a], ["1. Novi odjeljak"] * 2)
+        self.assertEqual(list(a[0]), ["article", "part", "section", "heading", "paragraphs"])
+        self.assertEqual(log, ["x: set_title čl. 1"])
+        with self.assertRaises(amend.EditError):
+            run([{"op": "set_title", "by": "x", "article": "čl. 2", "through": "čl. 1", "field": "section", "text": "t"}])
+        with self.assertRaises(amend.EditError):
+            run([{"op": "set_title", "by": "x", "article": "čl. 1", "field": "section", "text": ""}])
+
     def test_replace_article_keeps_titles(self):
         a, log = run([{"op": "replace_article", "by": "x", "article": "čl. 2", "expect": "Mesna",
                        "paragraphs": ["(1) Prvi.", "(2) Drugi."]}])

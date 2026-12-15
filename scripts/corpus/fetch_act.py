@@ -642,9 +642,13 @@ def is_division(line: str) -> bool:
     return len(letters) >= 3 and all(c.isupper() for c in letters)
 
 
+# The letter after an article number ("12a", "271đ"); RS laws also use the Latin digraphs ("30lj", "30nj", MH-306).
+SUFFIX = r"(?:lj|nj|dž|[a-zа-яđžšćč])?"
+
+
 def count_articles(articles: list[dict]) -> int:
     """Numbered articles only: not the preamble, annexes, amendments or text outside articles ("čl. VI.A")."""
-    return sum(bool(re.match(r"čl\. ((.+\.)?\d+[a-zа-яđ]?|[IVXLC]+)$", a["article"])) for a in articles)
+    return sum(bool(re.match(r"čl\. ((.+\.)?\d+" + SUFFIX + r"|[IVXLC]+)$", a["article"])) for a in articles)
 
 
 def check_sequence(articles: list[dict]) -> list[str]:
@@ -656,7 +660,7 @@ def check_sequence(articles: list[dict]) -> list[str]:
     for a in articles:
         if not a["paragraphs"]:
             problems.append(f"{a['article']} has no text")
-        m = re.match(r"čl\. (?:(?:(.+)\.)?(\d+)|([IVXLC]+))([a-zа-яđ]?)$", a["article"])   # "čl. 271đ" (RS, MH-256)
+        m = re.match(r"čl\. (?:(?:(.+)\.)?(\d+)|([IVXLC]+))(" + SUFFIX + ")$", a["article"])   # "čl. 271đ" (RS, MH-256)
         if not m:
             continue
         if m.group(1) != qualifier:
