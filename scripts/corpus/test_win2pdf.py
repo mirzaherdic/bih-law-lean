@@ -24,6 +24,21 @@ class Outline(unittest.TestCase):
         self.assertEqual(win2pdf.outline([CARON, box(35, 0, 0, 4.4, 5.4)], SIZE), "š")
         self.assertEqual(win2pdf.outline([box(10, 1, 1, 3, 5), box(23, 0, 0, 5.5, 7.3)], SIZE), "đ")
 
+    def test_bold_letters_of_14_03(self):
+        # MH-320: the bold š, ž, Ć of the Brčko Zakon o sprečavanju pranja novca 14/03.
+        self.assertEqual(win2pdf.outline([CARON, box(28, 0, 0, 4.8, 5.4)], SIZE), "š")
+        self.assertEqual(win2pdf.outline([CARON, box(15, 0, 0, 4.7, 5.4)], SIZE), "ž")
+        self.assertEqual(win2pdf.outline([box(5, 2, 8.6, 4, 9.4), box(20, 0, 0, 6.3, 7.4)], SIZE), "Ć")
+
+    def test_short_capital_is_lower_case(self):
+        # The bold č has the point counts of the regular Č (8, 20) but the height of a lower-case letter.
+        self.assertEqual(win2pdf.outline([CARON, box(20, 0, 0, 4.9, 5.4)], SIZE), "č")
+        self.assertEqual(win2pdf.outline([box(8, 2, 8.8, 5, 9.4), box(20, 0, 0, 7, 7.4)], SIZE), "Č")
+
+    def test_en_dash(self):
+        self.assertEqual(win2pdf.outline([box(7, 0, 2.5, 5.5, 3.2)], SIZE), "–")
+        self.assertEqual(win2pdf.outline([box(7, 0, 2.5, 10, 3.2)], SIZE), win2pdf.UNKNOWN)
+
     def test_diacritic_must_be_above(self):
         self.assertEqual(win2pdf.outline([box(8, 1, 0, 4, 1), C_BASE], SIZE), win2pdf.UNKNOWN)
 
