@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingests implementing bylaws of the state Zakon o javnim nabavkama (roadmap phase 4, public procurement sweep,
-stage 1b; MH-111).
+stage 1b; MH-111, MH-307) and of the state Zakon o koncesijama Bosne i Hercegovine (MH-307).
 
   python3 scripts/corpus/procurement_bylaws.py [--offline] [--only SLUG] [--list]
 
@@ -10,7 +10,9 @@ and Brčko District too; the entities and Brčko have no procurement law of thei
 The bylaws were listed from the act lists of Službeni glasnik BiH 2014–2026 (gazette_toc.py, MH-111; see
 corpus/SOURCES.md "Public procurement bylaws (MH-111)", which also lists those not ingested and why). This file
 records, per ingested bylaw, its source, how the act is cut out of it and every correction, so the ingest can be
-repeated when a bylaw is amended (roadmap phase 6).
+repeated when a bylaw is amended (roadmap phase 6). MH-307 added the rest of the procurement bylaws and the one
+concession bylaw with a free official text, the state Pravilnik o registru ugovora o koncesijama (55/12; the
+survey of the concession bylaws of the four legal orders is in corpus/SOURCES.md "Concession bylaws (MH-307)").
 
 Sources: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML), as for the state tax bylaws
 (tax_bylaws.py). The act page of the Uputstvo za pripremu modela tenderske dokumentacije i ponuda (90/14) holds no
@@ -372,6 +374,176 @@ ACTS = [
             "nabavci i centralnom nabavnom organu'). " + LAW,
             SOURCE,
             TOC.format(NO_AMENDMENT),
+        ],
+    },
+    {
+        "slug": "pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-"
+                "nabavkama",
+        "title": "Pravilnik sa popisom ugovornih organa po kategorijama koji su obavezni primjenjivati Zakon o javnim "
+                 "nabavkama",
+        "gazette": "Službeni glasnik BiH 21/15",
+        "url": SL + "tXePZOSOei4=",
+        "start": "Na osnovu člana 4. stav (5) i člana 92. stav (3) tačka a) Zakona o javnim nabavkama",
+        "end": "Broj 04-02-2-2214-12/14",
+        "published": {"issue": "21/15", "date": "2015-03-10",
+                      "source": "act list of Službeni glasnik BiH 21/15 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Bylaw of the director of the Agencija za javne nabavke Bosne i Hercegovine, with the prior consent of the "
+            "Agency's Board, under Zakon o javnim nabavkama čl. 4 st. 5 and čl. 92 st. 3 tač. a), dated 27 February 2015; "
+            "Službeni glasnik BiH 21/15 (10. 3. 2015); in force on the eighth day after publication (čl. 7). " + LAW,
+            SOURCE,
+            LAW_59_22 + " Its čl. 1 and 2 restate the contracting authorities of the law as it read in 39/14 (čl. 4, 5) "
+            "and add the categories; čl. 5 calls the act an aid ('pomoćno sredstvo') and čl. 6 keeps the law's own "
+            "definition decisive for an authority the list leaves out.",
+            "Kept as printed: čl. 1 and čl. 2 number their only paragraph '(1)'; the category lists under points a), b) "
+            "and c) of čl. 1 st. 1 follow a line 'Za tačku … ovog stava utvrđuju se slijedeće kategorije:' and are kept "
+            "as lines of the paragraph; čl. 2 st. 1 says 'ovog Zakona' and čl. 4 'ovog zakona' for the Zakon o javnim "
+            "nabavkama.",
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki",
+        "title": "Odluka o korištenju Jedinstvenog rječnika javnih nabavki",
+        "gazette": "Službeni glasnik BiH 54/15",
+        "url": SL + "MwIfqiKVohz4nh78h77A4=",
+        "start": "Na osnovu člana 38. stav (2) Zakona o javnim nabavkama",
+        "end": "VM broj65/15",
+        "published": {"issue": "54/15", "date": "2015-07-07",
+                      "source": "act list of Službeni glasnik BiH 54/15 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Decision of the Council of Ministers of BiH, on the proposal of the Agencija za javne nabavke, under Zakon o "
+            "javnim nabavkama čl. 38 st. 2 and Zakon o Vijeću ministara čl. 17, adopted at its 11th session on 17 June "
+            "2015; Službeni glasnik BiH 54/15 (7. 7. 2015); in force on the day it was adopted (čl. 4). " + LAW,
+            SOURCE,
+            LAW_59_22,
+            "Vocabulary not ingested: the Jedinstveni rječnik javnih nabavki itself (JRJN, an integral part of the "
+            "decision, čl. 1 st. 2), which the act page prints after the signature as a table headed 'CODE' of about "
+            "9 500 lines, one per code with its description ('03000000-1 Poljoprivredni proizvodi, …'); it is a "
+            "classification, not provisions, and is left out.",
+            "Kept as printed: čl. 2 st. 1 says codes of at most nine digits and st. 2 that a code has 8 digits (the "
+            "ninth, st. 3, is the check digit); the signature line 'VM broj65/15' without a space.",
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki",
+        "title": "Pravila o postupku registracije korisnika na Portalu javnih nabavki",
+        "gazette": "Službeni glasnik BiH 30/23",
+        "url": SL + "PDBHxMohz4nh78h77ed1Q=",
+        "start": "Na osnovu člana 92. stav (3) tačka g) Zakona o javnim nabavkama",
+        "end": "Broj 02-02-2-408-6/23",
+        "published": {"issue": "30/23", "date": "2023-04-28",
+                      "source": "act list of Službeni glasnik BiH 30/23 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Rules of the director of the Agencija za javne nabavke Bosne i Hercegovine, with the consent of the Agency's "
+            "Board, under Zakon o javnim nabavkama čl. 92 st. 3 tač. g) (as amended by 59/22), Zakon o upravi čl. 61 st. "
+            "1 and čl. 4 st. 4 of the Uputstvo o uslovima i načinu objavljivanja obavještenja i dostavljanja izvještaja o "
+            "postupcima javnih nabavki na Portalu javnih nabavki (80/22; corpus/state/uputstvo-o-uslovima-i-nacinu-"
+            "objavljivanja-…), dated 17 April 2023; Službeni glasnik BiH 30/23 (28. 4. 2023); in force on the day they "
+            "were adopted (čl. 5). " + LAW,
+            SOURCE,
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-"
+                "hercegovini",
+        "title": "Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u Bosni i "
+                 "Hercegovini",
+        "gazette": "Službeni glasnik BiH 65/23",
+        "url": SL + "AXXK0ohz4nh78h77CGvdA=",
+        "start": "Na osnovu člana 36. stav (6) Zakona o javnim nabavkama",
+        "end": "VM broj 227/23",
+        "published": {"issue": "65/23", "date": "2023-09-22",
+                      "source": "act list of Službeni glasnik BiH 65/23 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Bylaw of the Council of Ministers of BiH, on the proposal of the Agencija za javne nabavke and with the prior "
+            "consent of its Board, under Zakon o javnim nabavkama čl. 36 st. 6 (as amended by 59/22) and Zakon o Vijeću "
+            "ministara čl. 17, adopted at its 20th session on 23 August 2023; Službeni glasnik BiH 65/23 (22. 9. 2023); in "
+            "force on the eighth day after publication (čl. 6). It binds the JP NIO Službeni list Bosne i Hercegovine "
+            "(the gazette's publisher) and the Agency.",
+            SOURCE,
+            "Kept as printed: čl. 4 st. 3 'otvora', 'obaviještava'; st. 4 'odgovora vrijednosti', 'usaglašnog iznosa'; "
+            "dates in digits '01.01.', '31.12.', '31.01.', '20.02.', '31.03.', '01.04.' with no year.",
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama",
+        "title": "Odluka o obliku izjave o ispunjenosti uslova iz člana 50. stav (1) tač. c), d), e) i f) Zakona o javnim "
+                 "nabavkama u slučaju ograničenog postupka, pregovaračkog postupka s objavom obavještenja, pregovaračkog "
+                 "postupka bez objave obavještenja o nabavci i takmičarskog dijaloga",
+        "gazette": "Službeni glasnik BiH 3/23",
+        "url": SL + "XLoJKSFIpqE=",
+        "start": "Na osnovu člana 50. stav (2) Zakona o javnim nabavkama",
+        "end": "VM broj 184/22",
+        "published": {"issue": "3/23", "date": "2023-01-13",
+                      "source": "act list of Službeni glasnik BiH 3/23 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Decision of the Council of Ministers of BiH, on the proposal of the Agencija za javne nabavke and with the "
+            "prior consent of its Board, under Zakon o javnim nabavkama čl. 50 st. 2 (as amended by 59/22) and Zakon o "
+            "Vijeću ministara čl. 17, adopted at its 85th extraordinary session on 28 December 2022; Službeni glasnik BiH "
+            "3/23 (13. 1. 2023); in force on the day after publication (čl. 8). Services: technical and professional "
+            "ability. The slug is shortened; the title is the act's own (the act list prints 'ISPUNJENJU' for the "
+            "companion decision on works, 'ISPUNJENOSTI' for this one). " + LAW,
+            SOURCE,
+            "Form not ingested: the form of the statement (obrazac, an integral part of the decision, čl. 3), which the "
+            "act page prints after the signature as images.",
+            "Kept as printed: čl. 6 'člana 50. tač. c). d), e) i g)' (a full stop after 'c)').",
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama",
+        "title": "Odluka o obliku izjave o ispunjenju uslova iz člana 51. stav (1) tač. c), d) i f) Zakona o javnim "
+                 "nabavkama u slučaju ograničenog postupka, pregovaračkog postupka s objavom obavještenja, pregovaračkog "
+                 "postupka bez objave obavještenja o nabavci i takmičarskog dijaloga",
+        "gazette": "Službeni glasnik BiH 3/23",
+        "url": SL + "ZJkLqohz4nh78h77m53so=",
+        "start": "Na osnovu člana 51. stav (2) Zakona o javnim nabavkama",
+        "end": "VM broj 183/22",
+        "published": {"issue": "3/23", "date": "2023-01-13",
+                      "source": "act list of Službeni glasnik BiH 3/23 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Decision of the Council of Ministers of BiH, on the proposal of the Agencija za javne nabavke and with the "
+            "prior consent of its Board, under Zakon o javnim nabavkama čl. 51 st. 2 (as amended by 59/22) and Zakon o "
+            "Vijeću ministara čl. 17, adopted at its 85th extraordinary session on 28 December 2022; Službeni glasnik BiH "
+            "3/23 (13. 1. 2023); in force on the day after publication (čl. 8). Works: technical and professional "
+            "ability. The slug is shortened; the title is the act's own. " + LAW,
+            SOURCE + " The enacting sentence reads 'br. 30/03 42/03 81/06' (no commas) and 'Odbora Agencije za javne "
+            "nabavke Vijeće ministara' (no comma), as printed.",
+            "Form not ingested: the form of the statement (obrazac, an integral part of the decision, čl. 3), which the "
+            "act page prints after the signature as images.",
+            "Kept as printed: čl. 6 and 7 'člana 51. tač. c), d), i f)'.",
+            TOC.format(NO_AMENDMENT).replace("MH-111", "MH-307"),
+        ],
+    },
+    {
+        "slug": "pravilnik-o-registru-ugovora-o-koncesijama",
+        "title": "Pravilnik o registru ugovora o koncesijama",
+        "gazette": "Službeni glasnik BiH 55/12",
+        "url": SL + "ZbiFHETNSgM=",
+        "start": "Na osnovu člana 19. stava 1. Zakona o koncesijama Bosne i Hercegovine",
+        "end": "Broj 01-50-1-7-23-5/12",
+        "published": {"issue": "55/12", "date": "2012-07-17",
+                      "source": "act list of Službeni glasnik BiH 55/12 on sluzbenilist.ba (gazette_toc.py, MH-307)"},
+        "notes": [
+            "Bylaw of the Komisija za koncesije Bosne i Hercegovine, with the consent of the Council of Ministers of BiH "
+            "(2nd session, 23 February 2012), under Zakon o koncesijama Bosne i Hercegovine čl. 19 st. 1 (32/02, 56/04; "
+            "corpus/state/zakon-o-koncesijama-bosne-i-hercegovine) and chapter VI point 16 of the Dokument o politici "
+            "dodjele koncesija u Bosni i Hercegovini (82/06, not ingested: no free text), dated 9 July 2012 (Banjaluka); "
+            "Službeni glasnik BiH 55/12; in force on the eighth day after publication, and to be published in the entity "
+            "and Brčko gazettes too (čl. 10). It covers concession contracts the ministries of BiH conclude under the "
+            "state law (čl. 2, 4).",
+            SOURCE,
+            "Forms not ingested: the form of the application for entry in the register (čl. 5 st. 2) and of the extract "
+            "from the register (čl. 8 st. 3), 'sastavni dio ovog Pravilnika', which the act page does not print.",
+            "Kept as printed: 'ovog pravilnika,dostavljaju' (čl. 5 st. 1, no space after the comma); the list of čl. 8 "
+            "st. 1 ends 'g) datum isteka koncesije,' with a comma; čl. 6 tač. d) has no colon.",
+            "Amendments: the act lists of Službeni glasnik BiH 2012–2026 (gazette_toc.py --match KONCESIJ, read "
+            "2026-12-15, MH-307) list no act amending or repealing this one. Issues whose page lists no act and whose PDF "
+            "was not conclusive are not covered (gazette_toc.py prints them).",
         ],
     },
 ]

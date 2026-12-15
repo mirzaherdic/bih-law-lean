@@ -310,19 +310,46 @@ browser; Wayback captures of its old folders (`/legislativa/podzakonskaakta/prav
 | Pravilnik o praćenju postupaka javnih nabavki (CoM) | 72/16 | **Ingested** (19) |
 | Pravilnik o obuci službenika za javne nabavke (CoM) | 8/18, 31/23 | **Ingested** (14), 31/23 applied; programme and annexes not ingested |
 | Pravilnik o provođenju zajedničke nabavke, centralizovane nabavke i uspostavljanju centralnog nabavnog organa (CoM) | 29/24 | **Ingested** (11); replaced 55/15 |
-| Pravilnik sa popisom ugovornih organa po kategorijama koji su obavezni primjenjivati Zakon o javnim nabavkama (Agency) | 21/15 | Not ingested (follow-up issue): act page `/page/akt/tXePZOSOei4=` |
-| Odluka o korištenju Jedinstvenog rječnika javnih nabavki (CoM) | 54/15 | Not ingested (follow-up): act page `/page/akt/MwIfqiKVohz4nh78h77A4=`, mostly the vocabulary (CPV) table |
-| Pravila o postupku registracije korisnika na Portalu javnih nabavki (Agency) | 30/23 | Not ingested (follow-up): `/page/akt/PDBHxMohz4nh78h77ed1Q=` |
-| Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u BiH (CoM) | 65/23 | Not ingested (follow-up): `/page/akt/AXXK0ohz4nh78h77CGvdA=` |
-| Odluka o obliku izjave o ispunjenosti uslova iz člana 50. stav (1) …; … iz člana 51. stav (1) … (CoM, two decisions) | 3/23 | Not ingested (follow-up): `/page/akt/XLoJKSFIpqE=`, `/page/akt/ZJkLqohz4nh78h77m53so=`; mainly the form of a statement |
+| Pravilnik sa popisom ugovornih organa po kategorijama koji su obavezni primjenjivati Zakon o javnim nabavkama (Agency) | 21/15 | **Ingested** (7; MH-307): act page `/page/akt/tXePZOSOei4=` |
+| Odluka o korištenju Jedinstvenog rječnika javnih nabavki (CoM) | 54/15 | **Ingested** (4; MH-307): act page `/page/akt/MwIfqiKVohz4nh78h77A4=`; the vocabulary (CPV table, about 9 500 lines after the signature) not ingested |
+| Pravila o postupku registracije korisnika na Portalu javnih nabavki (Agency) | 30/23 | **Ingested** (5; MH-307): `/page/akt/PDBHxMohz4nh78h77ed1Q=` |
+| Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u BiH (CoM) | 65/23 | **Ingested** (6; MH-307): `/page/akt/AXXK0ohz4nh78h77CGvdA=` |
+| Odluka o obliku izjave o ispunjenosti uslova iz člana 50. stav (1) …; … iz člana 51. stav (1) … (CoM, two decisions) | 3/23 | **Ingested** (8 articles each; MH-307): `/page/akt/XLoJKSFIpqE=`, `/page/akt/ZJkLqohz4nh78h77m53so=`; the forms (images) not ingested |
 | Odluka o obaveznoj primjeni preferencijalnog tretmana domaćeg (CoM) | 103/14, 83/16, 54/19, 34/20 | Not ingested: the last decision (34/20) ceased to apply on 1. 6. 2021 (its čl. 2; adopted for the COVID-19 period); no later one in the act lists |
 | Uputstvo … u informacionom sistemu 'E-nabavke'; Pravilnik … Aneksa II. Dio B; Pravilnik o uslovima i načinu korištenja e-Aukcije; Pravilnik o provođenju postupka zajedničke nabavke i osnivanje CNO | 90/14, 53/15; 104/14, 66/16; 66/16; 55/15 | Repealed by the acts above; not ingested |
 | Pravilnik o uslovima nabavke i načinu korištenja službenih vozila u institucijama BiH (CoM) | 26/14 … 34/23, 84/23 | Not a bylaw of the procurement law (vehicles of state institutions); not ingested |
 | Odluke o izuzeću od primjene odredbi Zakona o javnim nabavkama; Strategija javnih nabavki 2024–2028 | 90/17, 91/17, 48/19; 29/24 | Individual decisions and a policy document; not ingested |
 
-No act of the Ured za razmatranje žalbi appears in the act lists 2014–2026. Implementing acts of the concession laws
-(e.g. the state Pravilnik o registru ugovora o koncesijama 55/12 and the Commission's Poslovnik 75/06, found by MH-305)
-were not surveyed here; they are in the follow-up issue.
+No act of the Ured za razmatranje žalbi appears in the act lists 2014–2026. MH-307 re-read the act lists 2014–2026 for
+the six bylaws it ingested (`--match "POPISOM UGOVORNIH" --match RJECNIKA --match "REGISTRACIJE KORISNIKA" --match
+"FINANSIRANJU ISTRAZIVANJA" --match "OBLIKU IZJAVE"`): none is amended or repealed. Implementing acts of the concession
+laws: next section.
+
+## Concession bylaws (MH-307)
+
+Roadmap phase 4, public procurement sweep, stage 1b, part 2. Recipe: `scripts/corpus/procurement_bylaws.py`. The
+delegations were read in the four concession laws in `corpus/`: state (32/02, 56/04) čl. 10 (the Commission's internal
+organisation and pay rulebooks), čl. 15 (written instructions for a public hearing, case by case), and the register
+the Commission keeps (čl. 19); FBiH (40/02, 61/06) čl. 12 (internal organisation and pay); RS (59/13 …) čl. 25 st. 8,
+čl. 31, čl. 35 st. 5, čl. 42, čl. 59 st. 1 and čl. 68 (Uputstvo o procjeni javnog interesa, the ministries' rulebooks
+on the concession fee and guarantees, the register rulebook, the assignment rulebook; earlier bylaws apply until then,
+čl. 68 st. 4); Brčko (39/25) čl. 5 st. 4 and čl. 65 st. 2 (the Government's rulebook on concession areas, fees and the
+notice form, within six months), čl. 59 st. 8 and čl. 65 st. 3 (the register rulebook of the Direkcija za finansije,
+within three months). Internal organisation, pay and statute acts of the commissions are left out (they govern the
+body, not the concessions). Act lists read 2026-12-15: Službeni glasnik BiH 2012–2026 (`gazette_toc.py --match
+KONCESIJ`; 2013/016 unchecked) and 2006 (issues 75 and 82); Službene novine FBiH 2002–2026 (same pattern).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o registru ugovora o koncesijama (Komisija za koncesije BiH, with the consent of the Council of Ministers) | Službeni glasnik BiH 55/12 | sluzbenilist.ba act page `/page/akt/ZbiFHETNSgM=` (found from the issue page of 55/12) | **Ingested** (10); forms not ingested; no amending act in the act lists 2012–2026 |
+| state | Poslovnik o radu Komisije za koncesije Bosne i Hercegovine | 75/06 | The act list of 75/06 names it, but sluzbenilist.ba has no free act text before 2009 (the issue page links no act) and the issue PDF is not free | Not ingested: no free official text (the Commission's own act; a rule of procedure of the body) |
+| state | Dokument o politici dodjele koncesija u Bosni i Hercegovini (Parliamentary Assembly) | 82/06 | As above: listed, no free text | Not ingested: no free official text; a policy document, cited by the 55/12 rulebook |
+| state | Odluke o kriterijima za imenovanje članova Komisije za koncesije BiH (CoM) | 53/13, 33/21, 16/24, 8/26 (18/16 amended one) | act lists | Not ingested: appointment criteria for the Commission's members, not concession rules |
+| rs | Pravilnik o sadržaju i načinu vođenja registra ugovora o koncesijama (Komisija za koncesije RS, with the Government's consent; čl. 35 st. 5, 59 st. 1 tač. d); dated 8. 7. 2014, repeals Pravilnik o Registru koncesija 108/06) | Službeni glasnik RS: issue not printed on the copy found | koncesije-rs.org ('Zakoni i pravilnici', `/wp-content/uploads/2019/06/Pravilnik-o-sadr.-nac.-vodj-ug-Cir.pdf`): the Commission's retyped PDF, drawn with a font that puts 'п' for both 'о' and 'п' (and 'о' for 'њ'), so the text layer cannot be decoded without guessing; annexes in a separate DOCX | Not ingested (MH-308): needs a gazette page or a clean copy and the gazette number |
+| rs | Pravilnik o postupku ustupanja ugovora o koncesiji i promjeni vlasničke strukture koncesionara (Komisija za koncesije RS; čl. 42, 59 st. 1 tač. g)) and its Pravilnik o izmjenama i dopunama (dated 20. 6. 2017) | Službeni glasnik RS 65/14 (named by the amending rulebook); the amendment's issue not printed | koncesije-rs.org: the 2014 rulebook as a Word .doc (clean Cyrillic), the 2017 amendment as a PDF with the same 'п'/'о' font | Not ingested (MH-308): the amendment cannot be read without guessing and its gazette number is unknown |
+| rs | Uputstvo za procjenu postojanja javnog interesa kod samoinicijativne ponude (čl. 25 st. 8); 'Pravila o postupku javnog nadmetanja' and an 'Odluka' on the register of concession contracts (titles of PDFs posted in 2025 and 2022) | not known | koncesije-rs.org PDFs, not opened | Not ingested (MH-308): gazette numbers and official texts to be found; the ministries' fee rulebooks (čl. 31, 30n) not surveyed |
+| fbih | Pravila o postupku dodjele koncesija (Komisija za koncesije FBiH; the Government's consent 17/06, 68/06), Pravila o utvrđivanju naknada za koncesije (Commission; Odluka o dopuni 34/17, consent 27/17) | Službene novine FBiH 17/06, 68/06, 34/17 (the act lists name the consents and the 2017 addition; the rules themselves are not listed apart) | The act lists 2002–2026 (`--match KONCESIJ`; 2012/072, 2018/090, 2019/059, 2019/061, 2022/004–005 unchecked) name only the consents and the 2017 addition; sluzbenilist.ba issue pages of Službene novine FBiH link no act text (subscription; checked on 34/17). Also listed: Uredba o sadržaju ugovora o koncesiji za istraživanje i eksploataciju nafte i plina (Government, 70/14; a petroleum-law act) and the agricultural-land rulebook (78/09, 31/24; agricultural land law) | Not ingested (MH-308): no free official text found; to try the Commission's own site |
+| brcko | Pravilnik under čl. 5 st. 4 (Government) and Pravilnik o registru ugovora o koncesijama (Direkcija za finansije, čl. 59 st. 8) | Službeni glasnik Brčko distrikta (if adopted; due by spring 2026) | The Assembly register holds laws only; bdcentral.net, which publishes the gazette, did not answer from the runner (2026-12-15) | Not ingested (MH-308): no source reachable (as for the Brčko tax and labour bylaws) |
 
 ## Gaps (filed as issues or for the owner)
 
