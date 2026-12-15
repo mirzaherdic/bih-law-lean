@@ -30,6 +30,17 @@ class FbihRegisterTest(unittest.TestCase):
         self.assertEqual(lines[-2:], ["3. ako nadležni sud utvrdi da je upis bio nedopustiv,", "4. u drugim slučajevima."])
         self.assertEqual(len(joins), 2)
 
+    def test_unwrap_without_numbers(self):
+        # Zakon o koncesijama 40/02 čl. 3: an item ending "… i" is followed by the next numbered item (MH-305)
+        lines = ["18. hoteli i ostali turitički objekti i", "19. prostori i objekti prirodnog i graditeljskog naslijeđa.",
+                 "Ministarstvo podnosi zahtjev Komisiji za dobivanje ovlaštenja za pregovore sa",
+                 "ponuđačem, ukoliko ocijeni da postoji javni interes za koncesiju."]
+        out, joins = fbih_register.unwrap(lines, numbers=False)
+        self.assertEqual(out[:2], lines[:2])
+        self.assertEqual(out[2], lines[2] + " " + lines[3])
+        self.assertEqual(len(joins), 1)
+        self.assertEqual(len(fbih_register.unwrap(lines)[0]), 2)   # the default joins the number too
+
 
 if __name__ == "__main__":
     unittest.main()
