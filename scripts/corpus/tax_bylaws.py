@@ -11,6 +11,10 @@ every correction, so the ingest can be repeated when a bylaw is amended (roadmap
 Sources:
   - state: act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML). The Indirect Taxation Authority's
     PDFs of the same acts (uino.gov.ba) are OCR'd scans ('Članl.', 'dužnrka') and are not used.
+    The Pravilnik o primjeni Zakona o porezu na dodatu vrijednost (MH-294) has no act page for 93/05: its base text is the
+    Authority's Bosnian PDF (with a text layer), and its thirteen amending rulebooks are applied by amend.py (VAT_AMENDMENTS):
+    those of 2006–2010 from the Authority's PDFs, those of 2017 on from the free PDF of the whole gazette issue
+    (gazette_issue(): the Bosnian text is cut out for the check that every inserted text is in the amending act).
   - FBiH: the Tax Administration of FBiH's unofficial consolidated texts ('neslužbena prečišćena verzija'), PDFs with
     a text layer listed by its API (https://pufbih.ba/api/regulations/public/all, entries 'pravilnici'; see
     scripts/corpus/tax.py). Gazette pages of Službene novine FBiH need a subscription, and the Government's register
@@ -70,6 +74,105 @@ FBIH_TOC = ("Amendments: the gazette numbers are those the Tax Administration li
             "no act and were not checked) show {}.")
 STATE_TOC = ("Amendments: no amending act of this title in the act lists of Službeni glasnik BiH {} (gazette_toc.py, "
              "MH-74; issues with no act list and an inconclusive PDF not covered).")
+UIO_VAT = "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/"
+VAT_GAZETTE = ("Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, "
+               "45/26")
+VAT_NOTES = [
+    "Bylaw of the Governing Board of the Indirect Taxation Authority under Zakon o porezu na dodatu vrijednost čl. 70 and "
+    "Zakon o sistemu indirektnog oporezivanja u BiH čl. 14 st. 3, adopted 12 December 2005; Službeni glasnik BiH 93/05. In "
+    "force on the eighth day after publication, applied from 1 January 2006; it repealed the rulebook of the same title of "
+    "52/05 (čl. 140).",
+    "Base text: the Indirect Taxation Authority's PDF of 93/05 (uino.gov.ba, PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/, the "
+    "Bosnian edition), with a text layer (not a scan). It is a retyped copy, not the gazette page: free gazette PDFs on "
+    "sluzbenilist.ba start in 2009. Not compared with the gazette page.",
+    "Not an official consolidated text (none exists on an official site): 93/05 with the thirteen amending rulebooks applied "
+    "by scripts/corpus/tax_bylaws.py (amend.py). The list of amending acts is the one each amending act gives in its first "
+    "article (93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25 and, in 45/26, all "
+    "of them), checked against the act lists of Službeni glasnik BiH (see the last note).",
+    "Sources of the amending acts: 21/06, 60/06, 6/07, 35/08 and 65/10 from the Authority's Bosnian PDFs (text layer). The "
+    "Authority's file names are shifted: its file '…broj-6006' repeats 21/06, the file '…broj-0607' holds 60/06 (65th "
+    "session, 25 July 2006) and the file '…broj-10007' holds 6/07 (71st session, 5 December 2006); each was identified by "
+    "its session and the list of earlier amendments it cites. 100/07 (83rd session, 4 December 2007) is posted only in the "
+    "Croatian and Serbian editions; the Croatian text was applied, and 35/08 čl. 11 then replaced the whole of čl. 35, so "
+    "none of its Croatian wording remains. 85/17, 44/20, 47/22, 87/22, 62/23, 25/25 and 45/26: the Bosnian text in the "
+    "free PDF of the whole gazette issue on sluzbenilist.ba (65/10's issue PDF prints in the old YU font, so the "
+    "Authority's copy was used).",
+    "Text inserted by an amendment keeps the amendment's wording, so the act mixes 'poreski' (93/05) and 'porezni', "
+    "'uslovi' and 'uvjeti'. Article titles of 93/05 are printed without parentheses, those inserted by amendments in "
+    "parentheses (or without, as 25/25 prints them); each is kept as printed.",
+    "Not ingested: the Normativ za utvrđivanje rashoda na koji se ne plaća PDV (čl. 11 st. 4, a separate annex), the "
+    "Uputstvo za popunjavanje PDV prijave (6/07 čl. 14, 85/17, 47/22), Aneks 1 on leasing contracts (35/08 čl. 2) and all "
+    "forms (P PDV, CD-PDV 1, 1M and 2, PDV-SL-1, PDV-SL-2, PDV-SPO, SPP-PDV, I-DH, ZKPS, IKPS). Also not part of the "
+    "text: the amending acts' own transitional and final provisions (21/06 čl. 8, 25/25 čl. 25: applied 90 days after "
+    "entry into force, 45/26 čl. 2), except where an amending act inserts them as articles of the rulebook (čl. 95a by "
+    "44/20, čl. 132a by 60/06).",
+    "Readings: 21/06 čl. 2 deletes čl. 54 st. 2 tač. d) together with its own words; c) keeps its comma. 60/06 čl. 2 "
+    "inserts čl. 132a 'u poglavlju XIX – PRIJELAZNE I ZAVRŠNE ODREDBE ispred člana 133.', so it is given chapter XIX's "
+    "title as 93/05 prints it ('XIX PRELAZNE I ZAVRŠNE ODREDBE'). 6/07 čl. 12 adds 'novi stav (3)' to čl. 78 without "
+    "printing its number; '(3)' is added. 6/07 čl. 13 inserts words ending in a full stop in the middle of čl. 100 st. 1 "
+    "tač. a); the stop is left out (25/25 later replaced the paragraph). 35/08 čl. 15 deletes čl. 73, kept as '(brisano)'. "
+    "47/22 čl. 3 and čl. 6 print an instruction inside the quoted new text ('(3) Dosadašnji stav (2) postaje stav (3).', "
+    "'U stavu (3), na početku stava, iza riječi \"Ispravka\", riječi \" prvobitnog odbitka\" se brišu.'); both are "
+    "carried out as instructions, not inserted as text. 25/25 čl. 17 adds ', ' and tač. h) after the bracket closing tač. "
+    "g) of čl. 80 st. 1; the full stop that ended g) ends h). 25/25 čl. 22 cites the form as \"PDV-SL2\" where čl. 105 "
+    "prints „PDV-SL-2“; the form's name is kept as čl. 105 prints it.",
+    "25/25 čl. 20 replaces 'kupac' and 'strano lice', in every case form, by 'strani državljanin' in the same case 'u "
+    "nastavku tačke c) Poglavlja XIV' (čl. 96–105, after čl. 96 itself was replaced by čl. 19). Replaced, one edit each: "
+    "čl. 98 'kupcu', čl. 99 'Kupac', čl. 100 st. 3 'kupcu', čl. 101 st. 1 'strana lica' (plural: 'strani državljani'), "
+    "čl. 102 st. 1 'Kupcu' and st. 2 'strano lice', čl. 103 'kupac' and its title 'Obaveza kupca', čl. 104 st. 1–5 (five "
+    "forms of 'kupac'), čl. 105 st. 1 'kupcima'. 'kupovine' (purchase) and 'kupljena' are other words and stay. An "
+    "'absent' check confirms that no form of either word is left in čl. 96–105.",
+    "The formulas of čl. 74 (35/08 čl. 16) are printed as fractions; the text keeps the lines in the order the PDF's text "
+    "layer gives them (numerator and denominator on one line). Read them against the source PDF. 93/05 čl. 23 st. 2 "
+    "(the recalculated rate) is kept likewise.",
+    "Amendments: the act lists of Službeni glasnik BiH 2005–2026 (gazette_toc.py --match \"PRIMJENI ZAKONA O POREZU NA "
+    "DODA\", MH-294, read 2026-12-15) show 52/05 (the rulebook 93/05 repealed), 93/05 and exactly the thirteen amending "
+    "rulebooks applied here, the last 45/26 (30. 6. 2026). Not covered: about 70 issues of 2007–2026 that list no act and "
+    "whose PDF does not say it has no official part (gazette_toc.py lists them), two of them too large to download on the "
+    "runner. The Authority's folder also holds a 2024 draft ('…s-list-XX-XX-03-10-2024-TEST'), which no act list shows as "
+    "published.",
+]
+UIO_VAT_B = UIO_VAT + "B/"
+
+
+def gazette_issue(act: str, start: str, end: str) -> dict:
+    number, year = act.split("/")
+    return {"act": act, "file": f"{number}-{year}-issue.pdf", "start": start, "end": end,
+            "url": f"https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja={number}&NivoIzdavanja_FK=1&GodinaIzdanja=20{year}"}
+
+
+VAT_AMENDMENTS = [
+    {"act": "21/06", "file": "21-06.pdf",
+     "url": UIO_VAT_B + "B-1-11-Pravilnik-o-izmjenama-i-dopunama-Pravilnika-o-primjeni-Zakona-o-PDV-broj-2106.pdf"},
+    {"act": "60/06", "file": "60-06.pdf",   # filed by the UIO as '0607'; its file '6006' repeats 21/06
+     "url": UIO_VAT_B + "B-1-13-P-i-d-Pravilnika-o-primjeni-Zakona-o-PDV-uz-Uputstvo-za-popunjavanje-PDV-prijave-broj-0607.pdf"},
+    {"act": "6/07", "file": "6-07.pdf",     # filed by the UIO as '10007'
+     "url": UIO_VAT_B + "B-1-14-Pravilnik-o-dopunama-Pravilnika-o-primjeni-Zakona-o-PDV-broj-10007.pdf"},
+    {"act": "100/07", "file": "100-07-h.pdf",  # only the Croatian and Serbian versions are posted
+     "url": UIO_VAT + "H/H-1-14-Pravilnik-o-dopunama-Pravilnika-o-primjeni-Zakona-o-PDV-broj-10007.pdf"},
+    {"act": "35/08", "file": "35-08.pdf",
+     "url": UIO_VAT_B + "B-1-15-Pravilnik-o-dopunama-Pravilnika-o-primjeni-Zakona-o-PDV-broj-3508.pdf"},
+    {"act": "65/10", "file": "65-10.pdf",   # the gazette issue PDF prints in the old YU font
+     "url": UIO_VAT_B + "B-1-16-Pravilnik-o-dopunama-Pravilnika-o-primjeni-Zakona-o-porezu-na-dodatu-vrijednost-Sluzbeni-glasnik"
+            "-BiH-broj-6510b.pdf"},
+    # From 2017 on: the Bosnian text in the free PDF of the whole gazette issue (sluzbenilist.ba), cut from a line of its
+    # first article that the Croatian version does not share to its signature.
+    gazette_issue("85/17", "U Pravilniku o primjeni Zakona o porezu na dodatu vrijednost (\"Službeni glasnik BiH\", br. 93/05",
+                  "Broj 02-17-86-2/17"),
+    gazette_issue("44/20", "U Pravilniku o primjeni Zakona o porezu na dodanu vrijednost (\"Službeni glasnik BiH\", br. 93/05, "
+                  "21/06, 60/06, 6/07, 100/07, 35/08, 65/10 i 85/17) član 93.", "Broj 02-02-04-1/20"),
+    gazette_issue("47/22", "U Pravilniku o primjeni Zakona o porezu na dodanu vrijednost (\"Službeni glasnik BiH\", br. 93/05, "
+                  "21/06, 60/06, 6/07, 65/10,100/07, 35/08, 85/17 i 44/20) u članu 8.", "Broj 02-02-42-1/22"),
+    gazette_issue("87/22", "\" (5) Porezni obveznici koji imaju status \"velikih obveznika indirektnih poreza\"", "Broj 02-02-89-1/22"),
+    gazette_issue("62/23", "U Pravilniku o primjeni Zakona o porezu na dodanu vrijednost (\"Službeni glasnik BiH\", br. 93/05, "
+                  "21/06, 60/06, 6/07, 65/10, 100/07, 35/08, 85/17, 44/20, 47/22 i 87/22) iza člana 11.", "Broj 02-02-36-1/23"),
+    gazette_issue("25/25", "U Pravilniku o primjeni Zakona o porezu na dodanu vrijednost (\"Službeni glasnik BiH\", br. 93/05, "
+                  "21/06, 60/06, 6/07, 65/10, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22 i 62/23, u daljnjem tekstu: "
+                  "Pravilnik) u članu 2a.", "Broj 02-02-56/24"),
+    gazette_issue("45/26", "U Pravilniku o primjeni Zakona o porezu na dodatu vrijednost (\"Službeni glasnik BiH\", br. 93/05, "
+                  "21/06, 60/06, 6/07, 65/10, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23 i 25/25)",
+                  "Broj 02-02-25-5/25"),
+]
 
 
 def fbih_act(slug: str, title: str, gazette: str, law: str, url: str, start: str, end: str, notes: list[str],
@@ -133,6 +236,33 @@ ACTS = [
             STATE_TOC.format("2016–2026 other than 84/24"),
         ],
         "amendments": [{"act": "84/24", "file": "84-24.html", "url": SL + "5qDnfmgbL40="}],
+    },
+    {
+        "jurisdiction": "state",
+        "slug": "pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+        "title": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+        "gazette": VAT_GAZETTE,
+        "law": "Zakon o porezu na dodatu vrijednost čl. 70; Zakon o sistemu indirektnog oporezivanja u BiH čl. 14",
+        "url": UIO_VAT + "B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+        "start": "Na osnovu člana 70. Zakona o porezu na dodatu vrijednost",
+        "end": "",
+        "notes": VAT_NOTES,
+        "layout": {"title_below": True},
+        "sections": [("a) Redovni povrat PDV-a obveznicima PDV-a.", "čl. 89", "čl. 92"),
+                     ("b) Povrat obveznicima PDV-a registrovanim u inostranstvu.", "čl. 93", "čl. 95"),
+                     ("c) Povrat PDV-a stranim državljanima.", "čl. 96", "čl. 105")],
+        "joins": ["(4) Rješenje kojim se utvrđuje obaveza plaćanja po posebnoj šemi",
+                  "(1) Novosagrađenim građevinskim objektima, u smislu člana 4.",
+                  "(1) Pored upotrebe dobara u vanposlovne svrhe navedenih u članu 5.",
+                  "(1) Uobičajenom količinom poslovnih uzoraka",
+                  "e) obavljanje drugih djelatnosti utvrđenih statutom",
+                  "a) ispunjen CD-PDV 2, koji je sastavni dio ovog pravilnika",
+                  "b) iznos paušalne naknade koju poreski obveznik iskaže",
+                  "(2) Prijava PDV-a podnosi se na jedinstvenom obrascu",
+                  "(1) Obveznici koji promet dobara i usluga naplaćuju gotovinski u skladu sa članovima"],
+        "amendments": VAT_AMENDMENTS,
+        "published": {"issue": "93/05", "date": "2005-12-30",
+                      "source": "act list of Službeni glasnik BiH 93/05 on sluzbenilist.ba (gazette_toc.py, MH-294)"},
     },
     fbih_act(
         "pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
@@ -385,6 +515,9 @@ def prepare_lines(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     for before, new in act.get("insert_before", []):
         i = unique(act, lines, lambda line: line == before, f"insert_before {before!r}")
         lines.insert(i, new)
+    for title, _first, _last in act.get("sections", []):  # recorded as section titles after the split (build)
+        i = unique(act, lines, lambda line: line == title, f"section {title!r}")
+        del lines[i]
     for first in act.get("joins", []):
         i = unique(act, lines[:-1], lambda line: line.startswith(first), f"join {first!r}")
         lines[i:i + 2] = [lines[i] + " " + lines[i + 1]]
@@ -403,6 +536,12 @@ def build(act: dict, offline: bool) -> None:
     lines, extra = prepare_lines(act, offline)
     notes = list(act["notes"]) + extra
     articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]), **act.get("layout", {}))
+    for title, first, last in act.get("sections", []):
+        ids = [a["article"] for a in articles]
+        for a in articles[ids.index(first):ids.index(last) + 1]:
+            a["section"] = title
+        notes.append(f"The sub-title '{title}' (over {first}–{last}) ends with a full stop, which the splitter reads as "
+                     "text; it is recorded as those articles' section title.")
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
@@ -422,6 +561,8 @@ def build(act: dict, offline: bool) -> None:
         "articles": count_articles(articles),
         "notes": notes,
     }
+    if act.get("published"):   # first publication, read by scripts/lint for deadlines (MH-259)
+        meta["published"] = act["published"]
     base = lb.folder(act)
     old = base / "meta.json"
     if old.exists():  # keep notes added by later stages (norms_partial)

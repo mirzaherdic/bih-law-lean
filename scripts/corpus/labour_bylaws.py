@@ -388,7 +388,14 @@ def apply_amendments(act: dict, articles: list[dict], offline: bool) -> list[str
         path = folder(act) / "raw" / amendment["file"]
         if not offline:
             path.write_bytes(fetch(amendment["url"]))
-        texts[amendment["act"]] = squeeze("\n".join(text_lines(act, path.read_bytes())))
+        lines = text_lines(act, path.read_bytes())
+        if amendment.get("start"):   # a whole gazette issue: only the amending act's own text (MH-294)
+            first = [i for i, line in enumerate(lines) if line.startswith(amendment["start"])]
+            if len(first) != 1:
+                raise SystemExit(f"{amendment['act']}: start {amendment['start']!r} found {len(first)} times")
+            last = next(i for i in range(first[0], len(lines)) if lines[i].startswith(amendment["end"]))
+            lines = lines[first[0]:last + 1]
+        texts[amendment["act"]] = squeeze("\n".join(lines))
     edits = json.loads((HERE / "amendments" / f"{act['jurisdiction']}-{act['slug']}.json").read_text(encoding="utf8"))
     problems = []
     for edit in edits:

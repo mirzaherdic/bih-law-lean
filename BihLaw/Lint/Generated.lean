@@ -9,6 +9,7 @@ import BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPrav
 import BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju
 import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.StateIzborniZakonBosneIHercegovine
+import BihLaw.Lint.Generated.StatePravilnikOPrimjeniZakonaOPorezuNaDodatuVrijednost
 import BihLaw.Lint.Generated.StateZakonOAkcizamaUBosniIHercegovini
 import BihLaw.Lint.Generated.StateZakonOPostupkuPrinudneNaplateIndirektnihPoreza
 import BihLaw.Lint.Generated.StateZakonORaduUInstitucijamaBosneIHercegovine
