@@ -3282,5 +3282,821 @@
     "rejected_reason": "Settled by lex specialis: čl. 169 st. 6 governs only workers on unpaid leave for a mandate or appointment in a legislative or executive body or the mayor's mandate positions (st. 2 and 3), a strictly narrower set than all workers whose rights rested under čl. 71 (čl. 72), so its thirty days prevail for them.",
     "found_in": "MH-71",
     "found_at": "2026-12-14"
+  },
+  {
+    "id": "BIH-0070",
+    "title": "Appeal against the tender documents: ten days from publication (ZJN čl. 101 st. 1 tač. a–b, 50/24) vs from the appellant's first download (Portal Uputstvo čl. 9 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 101 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+        "quote": "u roku od deset dana od dana objave obavještenja u odnosu na podatke iz obavještenja o nabavci, odnosno u roku od deset dana od dana objave tenderske dokumentacije na sadržaj tenderske dokumentacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 101 st. 1 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "u roku od deset dana od dana objave izmjene i/ili dopune tenderske dokumentacije u odnosu na sadržaj izmjene i/ili dopune tenderske dokumentacije;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o uslovima i načinu objavljivanja obavještenja i dostavljanja izvještaja o postupcima javnih nabavki na Portalu javnih nabavki",
+        "gazette": "Službeni glasnik BiH 80/22",
+        "article": "čl. 9 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/bprha6Fdkgw=",
+        "quote": "Ako korisnik Portala preuzme tendersku dokumentaciju, izmjene i/ili dopune tenderske dokumentacije, za isti postupak javne nabavke više puta, rok za žalbu iz člana 101. stav (1) tačka a) i b) Zakona računa se od prvog preuzimanja tenderske dokumentacije, odnosno izmjena i/ili dopuna tenderske dokumentacije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 101 st. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Žalilac koji je propustio izjaviti žalbu prema odredbama st. (1) do (5) ovog člana gubi pravo tražiti ispitivanje zakonitosti po istom osnovu, u kasnijoj fazi postupka."
+      }
+    ],
+    "explanation": "An economic operator appeals against the content of the tender documents (or of an amendment to them) in an open procedure. The law counts the ten days from the day the documents (tač. a, as worded by 50/24, which replaced 'preuzimanja' with 'objave') or the amendment (tač. b, worded so since 59/22) were published on the portal; the Agency's Uputstvo of 80/22 counts the same deadline 'from the first download' by that user. Witness: documents published on 1 March, downloaded by the operator on 5 and 8 March, appeal on 13 March. Under the law the appeal is late (ten days ran out on 11 March) and the contracting authority must reject it as untimely (čl. 100 st. 1–2), and the operator loses the ground (čl. 101 st. 7); under the Uputstvo it is timely (the deadline runs to 15 March). For tač. a the collision arose with 50/24 (in 2022 the law still counted from 'preuzimanja', which the Uputstvo only made precise); for tač. b it existed from the day the Uputstvo was adopted. The Uputstvo's bases (ZJN čl. 36 st. 2, 74 st. 3, 75 st. 1, 90 st. 6: form and manner of notices and reports) do not reach appeal deadlines, and specialis does not reach across ranks. Neither 59/22 nor 50/24 has a transitional rule on bylaws (50/24 čl. 7 only keeps pending appeals under the old text). Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0071",
+    "title": "E-auction in the competitive request: price lowered after the deadline (Pravilnik o e-aukciji čl. 3 tač. a, 4 st. 1, 11) vs one price that cannot be changed, no negotiation on price (ZJN čl. 89 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 89 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Svaki ponuđač može ponuditi samo jednu cijenu, i to ukupnu cijenu, koju ne može mijenjati nakon isteka roka za dostavu ponuda. Ugovorni organ ne može pregovarati o ponudi, kao ni o cijeni."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+        "gazette": "Službeni glasnik BiH 80/23",
+        "article": "čl. 4 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+        "quote": "E-Aukciju je moguće koristiti u postupku dodjele ugovora/okvirnog sporazuma putem otvorenog i ograničenog postupka, pregovaračkog postupka sa objavom obavještenja o nabavci, konkurentskog zahtjeva za dostavu ponuda"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+        "gazette": "Službeni glasnik BiH 80/23",
+        "article": "čl. 3 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+        "quote": "\"E-Aukcija\" je elektronski proces provođenja dijela postupka javne nabavke, koji uključuje podnošenje novih cijena, izmijenjenih naniže, i/ili novih vrijednosti određenih elemenata ponude, a odvija se nakon početne ocjene ponuda"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+        "gazette": "Službeni glasnik BiH 80/23",
+        "article": "čl. 11",
+        "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+        "quote": "dužan je predvidjeti provođenje e-Aukcije za najmanje 60% postupaka javne nabavke."
+      }
+    ],
+    "explanation": "A contracting authority runs a competitive request for tenders (konkurentski zahtjev, ZJN čl. 87 st. 2, 88, 89), lowest price, with three acceptable tenders, and holds an e-auction as the Council of Ministers' rulebook of 80/23 allows (čl. 4 st. 1) and, for authorities whose lowest-price procedures are mostly competitive requests, requires (čl. 11: at least 60 % of such procedures). In the e-auction the tenderers submit new, lower prices after the initial evaluation (čl. 3 tač. a, čl. 10). ZJN čl. 89 st. 2 lets each tenderer offer one total price that it cannot change after the deadline for tenders. So the rulebook permits (and through čl. 11 may require) what the law forbids in this procedure. The rulebook's basis, ZJN čl. 123 st. 2 ('Elektronske nabavke, elektronska aukcija … način, rokovi i početak primjene'), delegates the manner of e-auctions but contains no clause letting the bylaw set aside čl. 89 st. 2; specialis does not reach across ranks. Open and restricted procedures are not affected (no such rule in the law). Doubt: a reader may hold that čl. 123 st. 2 implies e-auctions in every procedure; the law never says so for the competitive request. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0072",
+    "title": "Abnormally low price: the authority 'will' ask for a written explanation when it judges the price abnormally low (ZJN čl. 66 st. 1) vs 'may' ask, outside the thresholds of the Uputstvo (Uputstvo za pripremu modela tenderske dokumentacije čl. 17 st. 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 66 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ako ugovorni organ ocijeni da je ponuđena cijena neprirodno niska, pismeno će od ponuđača zahtijevati da obrazloži ponuđenu cijenu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo za pripremu modela tenderske dokumentacije i ponuda",
+        "gazette": "Službeni glasnik BiH 90/14, 20/15",
+        "article": "čl. 17 st. 8",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=90&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+        "quote": "Ugovorni organ može od ponuđača zatražiti objašnjenje cijene ponude, ako smatra da je ona neprirodno niska i iz drugih razloga navedenih u članu 66. Zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo za pripremu modela tenderske dokumentacije i ponuda",
+        "gazette": "Službeni glasnik BiH 90/14, 20/15",
+        "article": "čl. 17 st. 7",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=90&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+        "quote": "Ugovorni organ obavezno od ponuđača traži objašnjenje cijene ponude koju smatra neprirodno niskom ako su ispunjeni slijedeći uslovi:"
+      }
+    ],
+    "explanation": "The lowest tender is 15 % below the second-ranked one (so neither threshold of Uputstvo čl. 17 st. 7, 50 % below the average or 20 % below the second, is met), but the contracting authority judges the price abnormally low (e.g. below the cost of materials). ZJN čl. 66 st. 1 then requires a written request for an explanation, and lets the authority reject only after an unfounded explanation; the Agency's Uputstvo (90/14) makes the request optional ('može') in every case outside st. 7, so it permits accepting or rejecting the tender without asking. The Uputstvo's bases (ZJN čl. 53 st. 3, 55, 57, 58, 66, 67, 88) give the Agency no power to soften čl. 66, and specialis does not reach across ranks. Open term: whether the price is abnormally low is the authority's assessment ('ocijeni' / 'smatra'); the collision arises only where it so judges. Doubt: 'može' may be read as merely restating that the authority can ask, leaving the law's duty in place; the certifying session should decide whether the Uputstvo grants a permission not to ask. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "open_terms": [
+      {
+        "term": "ocijeni da je ponuđena cijena neprirodno niska",
+        "article": "ZJN čl. 66 st. 1; Uputstvo čl. 17 st. 8 ('smatra da je ona neprirodno niska')",
+        "decided_by": "the contracting authority, reviewed by the URŽ on appeal",
+        "why": "the law gives no criteria outside the Uputstvo's thresholds"
+      }
+    ],
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0073",
+    "title": "Tender guarantee: exempted from the binding of the tender (ZJN čl. 58 st. 2) vs to be bound into the tender in a sealed folio, otherwise the tender must be rejected (Pravilnik o formi garancije čl. 3 st. 1 and 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 58 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ponuda mora biti čvrsto uvezana i sve strane ponude numerirane (izuzev dokaza o garanciji iz stava (1) tačka b) ovog člana, te štampane literature, brošura, kataloga i sl.)."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 68 st. 4 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "se uz ponudu zahtijeva garancija za ozbiljnost ponude, a ona nije dostavljena uz ponudu;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+        "gazette": "Službeni glasnik BiH 90/14",
+        "article": "čl. 3 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+        "quote": "Garancija za ozbiljnost ponude dostavlja se u originalu, u zatvorenoj plastičnoj foliji (koja se npr. na vrhu zatvori naljepnicom na kojoj je stavljen pečat ponuđača ili se otvor na foliji zatvori jamstvenikom, a na mjesto vezivanja zalijepi naljepnica i otisne pečat ponuđača) i uvezana u cjelinu čini sastavni dio ponude."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+        "gazette": "Službeni glasnik BiH 90/14",
+        "article": "čl. 3 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+        "quote": "Ukoliko garancija za ozbiljnost ponude nije dostavljena na propisan način, shodno stavu (1) ovog člana, ugovorni organ je obavezan takvu ponudu odbaciti."
+      }
+    ],
+    "explanation": "A tenderer submits the original bank guarantee for the seriousness of its tender loose in the tender envelope, not bound into the tender. ZJN čl. 58 st. 2 exempts the guarantee from the requirement that the tender be firmly bound, and čl. 68 st. 4 tač. b makes the guarantee a ground for rejection only where it was not submitted with the tender; the Agency's rulebook (90/14) requires it to be bound in as part of the tender and makes rejection mandatory otherwise. The rulebook's basis, ZJN čl. 61 st. 6, covers the 'forme garancije', not grounds for rejecting tenders. Doubts: (1) 'izuzev' in čl. 58 st. 2 may exempt the guarantee only from numbering and punching, which the rulebook's sealed folio respects; (2) čl. 68 st. 4 tač. j ('i u drugim opravdanim slučajevima') lets the authority reject in other justified cases, so the law may not forbid rejection here. The finding is a conflict only if the law's exemption is read as allowing a loose guarantee. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0074",
+    "title": "Tender guarantee per lot: allowed when the procurement (the sum of the lots) is worth 100 000 KM or more (ZJN čl. 61 st. 2, 15 st. 2 tač. d) vs only for lots worth 100 000 KM or more (Pravilnik o formi garancije čl. 2 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 61 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ugovorni organ može zahtijevati da se ponuda garantira odgovarajućom garancijom za ozbiljnost ponude. Garancija za ozbiljnost ponude ne može se zahtijevati ako je vrijednost nabavke manja od 100.000,00 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 15 st. 2 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ako je javna nabavka robe, usluga ili radova podijeljena u nekoliko lotova, procijenjena vrijednost predstavlja zbir svih takvih lotova i ona se koristi za određivanje vrijednosnog razreda te nabavke;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+        "gazette": "Službeni glasnik BiH 90/14",
+        "article": "čl. 2 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+        "quote": "U slučaju da je predmet nabavke podijeljen u lotove, garancija za ozbiljnost ponude se dostavlja za svaki lot pojedinačno, ukoliko se zahtijeva, samo ako je vrijednost lota jednaka ili veća od 100.000,00 KM."
+      }
+    ],
+    "explanation": "A procurement of 300 000 KM is split into a lot of 250 000 KM and a lot of 50 000 KM. ZJN čl. 61 st. 2 lets the contracting authority require a tender guarantee unless 'vrijednost nabavke' is below 100 000 KM, and čl. 15 st. 2 tač. d makes the value of a lotted procurement the sum of its lots; so the law allows a guarantee for the 50 000 KM lot. The Agency's rulebook (90/14) allows a per-lot guarantee only for lots of 100 000 KM or more, so it forbids what the law allows. Its basis, ZJN čl. 61 st. 6, covers only the forms of guarantees. Doubt: 'vrijednost nabavke' in čl. 61 st. 2 may be read per lot (the value of what each tenderer is bidding for), in which case the rulebook only repeats the law. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0075",
+    "title": "Appeal fee at exactly 9 000 000 KM: 11 250 KM (ZJN čl. 108 st. 1 tač. f, 'do 9.000.000,00 KM') vs 15 000 KM (tač. g, 'jednaka ili veća od 9.000.000,00 KM')",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 108 st. 1 tač. f",
+        "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+        "quote": "f) 11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 108 st. 1 tač. g",
+        "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+        "quote": "g) 15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 100 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+        "quote": "Ako u roku za izjavljivanje žalbe nije dostavljen dokaz iz člana 105. stav (1) tačka i) ovog zakona o plaćenoj naknadi za pokretanje žalbenog postupka, u iznosu propisanom članom 108. ovog zakona, na osnovu kojeg se može nesumnjivo utvrditi da je transakcija izvršena, ugovorni organ odbacit će žalbu kao neurednu bez pozivanja žalioca na dopunu ili ispravak."
+      }
+    ],
+    "explanation": "An appellant challenges a procurement whose estimated value is exactly 9 000 000,00 KM (the works threshold of čl. 14 st. 3). Fee class f ('od 800.001,00 KM do 9.000.000,00 KM') sets 11 250 KM and class g ('jednaka ili veća od 9.000.000,00 KM') 15 000 KM; both classes include the value. The amount matters: proof of a fee not 'u iznosu propisanom članom 108' makes the appeal irregular, and čl. 100 st. 3 obliges the contracting authority to reject it without inviting a correction, with no appeal to the URŽ. Paid 11 250 KM, the appeal is regular under tač. f and must be rejected under tač. g. Neither class is narrower than the other and no clause orders them (st. 2, 3 and 5 concern the basis of the value, lots and unknown values). The overlap was in 59/22 (7 500 / 10 000 KM) and 50/24 kept it. A drafting slip ('do' where 'do 8.999.999,99' or 'veća od' was meant); low severity. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0076",
+    "title": "Direct agreement not in the procurement plan: a special decision opening the procedure (ZJN čl. 17 st. 3–4) vs no written decision opening a direct agreement (ZJN čl. 18 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 17 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Izuzetno od stava (1) ovog člana, za nabavke koje nisu predviđene u planu nabavki ugovorni organ donosi posebnu odluku o pokretanju postupka javne nabavke kojom mijenja plan javnih nabavki."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 18 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "U postupku direktnog sporazuma ugovorni organ ne donosi odluku ili rješenje o pokretanju postupka u pisanoj formi."
+      }
+    ],
+    "explanation": "A contracting authority buys office supplies worth 2 000 KM by direct agreement (ZJN čl. 87 st. 3, čl. 90); the purchase is not in its procurement plan. čl. 17 st. 3 requires a special decision on opening the procurement procedure, which amends the plan and contains the plan's data (st. 4) and is published as an amendment to the plan (st. 7); čl. 18 st. 3 says that in a direct agreement the authority adopts no written decision on opening the procedure. Both paragraphs were written by 59/22 and neither refers to the other; their scopes cross (unplanned purchases; direct agreements), so neither is the special rule. Doubt: the čl. 17 decision is chiefly an amendment of the plan, and a reader may hold that it is not the 'odluka … o pokretanju postupka' that čl. 18 st. 3 dispenses with, or that it need not be in writing (a decision that amends a published plan hardly can be oral). The 2014 rulebook on direct agreement (90/14 čl. 4 st. 3) required a written decision, but 59/22 čl. 58 tač. b repealed it. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0077",
+    "title": "Self-cleaning: a tenderer whose measures are judged adequate 'will not be excluded' (ZJN čl. 45 st. 5 tač. d, st. 7–8, 59/22) vs the tender of one who misrepresented qualification information is rejected (ZJN čl. 68 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 45 st. 5 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "ako je kandidat/ponuđač lažno prikazao činjenice pri dostavljanju podataka potrebnih za provjeru kvalifikacionih i/ili kriterija za dodjelu ugovora, ako je prikrio takve informacije ili nije u stanju priložiti popratne dokumente;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 45 st. 8",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Ugovorni organ neće isključiti kandidata/ponuđača iz postupka javne nabavke ako je ocijenjeno da su preduzete mjere primjerene."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 68 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ugovorni organ odbacuje zahtjev za učešće ili ponudu ako kandidat/ponuđač nije dostavio tražene dokaze ili je dostavio nepotpune dokaze ili je lažno predstavio informacije koje su dokaz ispunjavanja uslova iz čl. 45. do 51. ovog zakona;"
+      }
+    ],
+    "explanation": "A tenderer gave a false reference (qualification evidence under čl. 49) in the procedure, then submitted proof of self-cleaning measures (čl. 45 st. 7: damages paid, cooperation, organisational measures), and the contracting authority judges them adequate. čl. 45 st. 8 (59/22) then forbids excluding it 'iz postupka javne nabavke'; čl. 68 st. 1 (39/14, not amended) requires rejecting the tender of a tenderer that 'lažno predstavio informacije' proving the conditions of čl. 45 to 51. Neither is narrower: st. 8 needs adequate self-cleaning, čl. 68 st. 1 covers qualification evidence only, while st. 5 tač. d also covers award criteria. Doubts: (1) exclusion under čl. 45 st. 5 is a bar for 12 months (st. 6), which may be a sanction distinct from rejecting the current tender, so the two would not collide; (2) self-cleaning measures fit past conduct (Directive 2014/24 art. 57(6)) and may not be meant for a misrepresentation in the very procedure. Open term: 'primjerene' is the authority's assessment. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "open_terms": [
+      {
+        "term": "ocijenjeno da su preduzete mjere primjerene",
+        "article": "ZJN čl. 45 st. 8",
+        "decided_by": "the contracting authority, reviewed by the URŽ on appeal",
+        "why": "the law names the kinds of measures (st. 7) but not when they suffice"
+      }
+    ],
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0078",
+    "title": "Fee for the right granted to power plants built earlier: a percentage of last year's electricity revenue (RS Zakon o koncesijama čl. 30a st. 2, 16/18) vs a percentage of the planned investment for every electricity concession (Pravilnik o koncesionim naknadama 79/18 čl. 3 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o koncesijama",
+        "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+        "article": "čl. 30a st. 2",
+        "url": "https://web.archive.org/web/20251107101946id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%A1%D0%93%20%D0%A0%D0%A1%2016_18.pdf",
+        "quote": "Izuzetno od stava 1. ovog člana, koncesiona naknada za ustupljeno pravo za preduzeća koja proizvode električnu energiju u ranije izgrađenim objektima izračunava se procentualno od godišnjeg prihoda ostvarenog proizvodnjom električne energije za prethodnu poslovnu godinu, i to:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o koncesijama",
+        "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+        "article": "čl. 30a st. 3",
+        "url": "https://web.archive.org/web/20251107101946id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%A1%D0%93%20%D0%A0%D0%A1%2016_18.pdf",
+        "quote": "Za preostali radni vijek energetskih objekata u kojima se proizvodi električna energija javna preduzeća dužna su zaključiti ugovore o koncesiji do 31. marta 2018. godine, u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о концесионим накнадама и гаранцијама у области електроенергетике, енергената, рударства и геологије",
+        "gazette": "Službeni glasnik Republike Srpske 79/18",
+        "article": "čl. 3 st. 1",
+        "url": "https://web.archive.org/web/20220125014319id_/https://www.vladars.net:443/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/Pravilnik%20o%20koncesionim%20naknadama%20i%20garancijama%20%20broj%207918.pdf",
+        "quote": "Критеријум за одређивање концесионе накнаде за уступљено право у области електроенергетике, енергената, рударства и геологије је висина планиране инвестиције, исказане у студији економске оправданости за предметну концесију или у иницијативи за покретање поступка за додјелу концесије."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о концесионим накнадама и гаранцијама у области електроенергетике, енергената, рударства и геологије",
+        "gazette": "Službeni glasnik Republike Srpske 79/18",
+        "article": "čl. 3 st. 2",
+        "url": "https://web.archive.org/web/20220125014319id_/https://www.vladars.net:443/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/Pravilnik%20o%20koncesionim%20naknadama%20i%20garancijama%20%20broj%207918.pdf",
+        "quote": "Концесиона накнада за уступљено право у области електроенергетике, енергената и рударства утврђује се процентуално од вриједности планиране инвестиције у распону од 0,5% до 5%, како слиједи:"
+      }
+    ],
+    "explanation": "A public enterprise concludes a concession contract for the remaining life of a hydro power plant built earlier (čl. 30a st. 3), on the basis of a study stating a planned investment (e.g. a refurbishment of 20 000 000 KM). The law fixes the one-off fee for the right granted at 0,5 % of last year's revenue from electricity (čl. 30a st. 2 tač. a; 0,2 % for thermal plants); the Minister's rulebook of 2018, adopted under čl. 30n and 31 after 16/18 had inserted čl. 30a, sets the fee for every electricity concession by the planned investment (3 % for 20 000 000 KM) and has no rule for plants built earlier. The contract cannot fix both amounts. The rulebook's bases let it set criteria and amounts within the law (čl. 31 st. 1), not depart from čl. 30a st. 2; specialis does not reach across ranks, so only rank (superior) decides, which does not settle the collision. Doubt: the rulebook may be read as implementing only čl. 30a st. 1 (new investments), leaving st. 2 to apply directly; its text does not say so. Text: RS Zakon o koncesijama 59/13 with 16/18, 70/20 and 111/21 applied in corpus/ (not an official consolidated text); the rulebook from its gazette page 79/18.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0079",
+    "title": "Brčko concessions: the tender binds the tenderer until the deadline for tenders (čl. 21 st. 4) vs the tenderer may withdraw it within that deadline and may only clarify or complete it afterwards (čl. 21 st. 6)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 21 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Ponuda je obavezujuća za ponuđača koji je dostavio ponudu, do isteka roka iz stava 2 ovog člana."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 21 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Rok za dostavljanje ponude ne može biti kraći od 30 dana od dana objave obavještenja o namjeri davanja koncesije na zvaničnoj internet stranici Vlade."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 21 st. 6",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "U roku za dostavu ponude ponuđač može izmijeniti svoju ponudu, dopuniti je ili odustati od ponude, a nakon isteka roka za dostavljanje ponuda, ponuda se može samo pojašnjavati ili dopuniti na zahtjev Komisije."
+      }
+    ],
+    "explanation": "A company submits a tender for a Brčko concession ten days before the deadline for tenders and withdraws it five days later. čl. 21 st. 6 allows the withdrawal ('u roku za dostavu ponude … odustati od ponude'); čl. 21 st. 4 makes the tender binding on the tenderer until the expiry of 'the period of stavak 2', which is the deadline for tenders, so it forbids withdrawal exactly in the period st. 6 allows it. After the deadline the reverse holds: st. 4 no longer binds, while st. 6 lets the tender only be clarified or completed. Neither paragraph is narrower and no clause orders them. The law elsewhere assumes a separate validity period of the tender (čl. 16 st. 2 tač. e 'rok važenja ponude', čl. 17 st. 5, čl. 21 st. 7), so st. 4 probably meant that period; as written, the two paragraphs collide. Text: the law as adopted, Službeni glasnik Brčko distrikta BiH 39/25 (Assembly's register).",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0080",
+    "title": "Brčko concessions: the appeal deadline is 15 days from service of the award decision (čl. 29 st. 1) vs legal protection under the procurement rules (čl. 46 st. 2–3), whose deadline is ten days (ZJN čl. 101 st. 1 tač. d)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 29 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Ugovor o koncesiji ne smije se zaključiti prije isteka roka za žalbu, koji iznosi 15 dana od dana dostave odluke o davanju koncesije svakom ponuđaču."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 46 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Pravna zaštita u postupku davanja koncesija iz člana 18 stava 2 ovog zakona provodi se u skladu s pravilima propisa kojima se uređuju javne nabavke, a koji se odnose na otvoreni postupak."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+        "article": "čl. 46 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Pravna zaštita u postupku davanja koncesije uređena ovim zakonom provodi se u skladu s pravilima propisa kojima se uređuju javne nabavke, u smislu vrijednosnih razreda i primijenjenog postupka."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 101 st. 1 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "u roku od deset dana od prijema odluke o kvalificiranosti kandidata ili odluke o izboru najpovoljnijeg ponuđača ili odluke o poništenju postupka;"
+      }
+    ],
+    "explanation": "In a Brčko concession for public works (čl. 18 st. 2), a tenderer receives the decision awarding the concession to another and appeals on day 12. čl. 29 st. 1 says the appeal deadline 'iznosi 15 dana od dana dostave odluke', so the appeal is timely; čl. 46 st. 3 (and st. 2 for the other concessions) sends legal protection to the rules of the procurement law on the open procedure, and ZJN čl. 101 st. 1 tač. d gives ten days from receipt of the decision on the selection (five days in a competitive request, čl. 101 st. 5 tač. c), so the appeal is late and must be rejected (ZJN čl. 100 st. 2; the Apelaciona komisija decides under čl. 46 st. 1). The subsidiarity clause of čl. 3 st. 9 ('Na pitanja koja nisu uređena ovim zakonom') does not settle it, since čl. 46 refers expressly; specialis is unclear, as čl. 29 st. 1 is narrower in subject (the deadline) and čl. 46 st. 3 in the kind of concession. Doubt: a reader may take čl. 29 st. 1 as the Brčko law's own rule on the deadline, overriding the general reference of čl. 46 (then rejected by specialis). Text: Službeni glasnik Brčko distrikta BiH 39/25 and the state ZJN as rebuilt in corpus/.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0081",
+    "title": "Direct agreement rulebook (90/14): 6 000 KM a year, a written opening decision and a contract above 1 000 KM (čl. 2, 4 st. 3, 7) vs ZJN čl. 87 st. 3, 18 st. 3, 90 st. 5 as amended by 59/22",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku direktnog sporazuma",
+        "gazette": "Službeni glasnik BiH 90/14",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/Np6FZDFrrohz4nh78h77I=",
+        "quote": "Postupak direktnog sporazuma se može provesti kada je procijenjena vrijednost istovrsnih roba, usluga ili radova na godišnjem nivou jednaka ili manja od 6.000,00 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 87 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku direktnog sporazuma",
+        "gazette": "Službeni glasnik BiH 90/14",
+        "article": "čl. 4 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/Np6FZDFrrohz4nh78h77I=",
+        "quote": "Postupak direktnog sporazuma započinje donošenjem odluke ili rješenja u pisanom obliku koje sadrži sve elemente iz člana 18. stav (1) Zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 18 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "U postupku direktnog sporazuma ugovorni organ ne donosi odluku ili rješenje o pokretanju postupka u pisanoj formi."
+      }
+    ],
+    "explanation": "Lead of MH-113: the Agency's rulebook on direct agreement (90/14) sets an annual cap of 6 000 KM for like purchases (čl. 2), opens the procedure by a written decision (čl. 4 st. 3) and requires a contract above 1 000 KM (čl. 7 tač. b), where the law as amended by 59/22 allows 6 000 KM per purchase and 10 000 KM a year (čl. 87 st. 3), adopts no written decision (čl. 18 st. 3) and deems the agreement concluded by the invoice (čl. 90 st. 5). The collisions are real as texts, but the rulebook is no longer in force.",
+    "rejected_reason": "Repealed: the Zakon o izmjenama i dopunama Zakona o javnim nabavkama 59/22, čl. 58 tač. b, provides that 'Danom početka primjene ovog zakona prestaju važiti: … b) Pravilnik o postupku direktnog sporazuma (\"Službeni glasnik BiH\", broj 90/14)' (quoted in the rulebook's meta.json, read on the 59/22 act page). Since 59/22 applies (three months after its entry into force, 59/22 čl. 59), the rulebook no longer governs any direct agreement; the law's provisions apply alone.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0082",
+    "title": "Competitive request with one acceptable tender: conclude within ten days of receipt of the selection decision (ZJN čl. 89 st. 3) vs no signing within 15 days of notice of the selection (ZJN čl. 98 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 89 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Kada ugovorni organ primi jednu prihvatljivu ponudu, dodjeljuje ugovor tom ponuđaču i to najkasnije u roku od deset dana računajući od dana prijema odluke ugovornog organa o izboru najpovoljnijeg ponuđača."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 98 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ugovorni organ ne može potpisati ugovor o javnoj nabavci u roku 15 dana od dana kada su ponuđači obaviješteni o izboru najpovoljnijeg ponuđača."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 110",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Blagovremena, dopuštena, uredna od ovlaštenog lica i lica koje ima aktivnu legitimaciju izjavljena žalba odgađa nastavak postupka javne nabavke, zaključenje i/ili izvršenje ugovora o javnoj nabavci ili okvirnog sporazuma do donošenja odluke URŽ-a."
+      }
+    ],
+    "explanation": "Lead of MH-112. In a competitive request with two tenderers, one of them acceptable, čl. 89 st. 3 requires the contract to be awarded (concluded: the selection decision has already been received) within ten days of receipt of the selection decision, while čl. 98 st. 1 forbids signing within 15 days of the notice of selection (none of the exceptions of čl. 98 st. 2 covers the competitive request). No date satisfies both. If an appeal is lodged, čl. 110 postpones conclusion until the URŽ decides, which suspends the ten days rather than colliding with them. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: čl. 89 st. 3 governs only competitive requests in which a single acceptable tender was received, a strictly narrower set of cases than čl. 98 st. 1 (every contract after notice of selection), so its ten days prevail there (as čl. 98 st. 4 does for small-value procedures without appeal). The appeal case is settled by čl. 110 itself, which postpones conclusion ('odgađa … zaključenje') until the URŽ decides.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0083",
+    "title": "Small-value procurement without appeal: conclude within ten days of notice of the selection (ZJN čl. 98 st. 4) vs no signing within 15 days of that notice (ZJN čl. 98 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 98 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "U slučaju da na odluku o dodjeli ugovora u postupku nabavke male vrijednosti nema žalbe, ugovorni organ dužan je zaključiti ugovor u roku od deset dana od dana obavještavanja učesnika postupka o izboru najpovoljnijeg ponuđača."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 98 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Ugovorni organ ne može potpisati ugovor o javnoj nabavci u roku 15 dana od dana kada su ponuđači obaviješteni o izboru najpovoljnijeg ponuđača."
+      }
+    ],
+    "explanation": "A competitive request (a small-value procedure, čl. 87 st. 1) in which no appeal is lodged against the award decision within the five days of čl. 101 st. 5 tač. c: st. 4 requires the contract to be concluded within ten days of the notice of the selection, st. 1 forbids signing within 15 days of it. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: čl. 98 st. 4 governs only small-value procedures with no appeal against the award decision, a strictly narrower set than st. 1 (every contract), so its ten days prevail there; st. 4 would otherwise have no effect.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0084",
+    "title": "Purchases of 6 000 KM or less: competitive request (ZJN čl. 87 st. 2) vs direct agreement (ZJN čl. 87 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 87 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge, odnosno 80.000,00 KM za radove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 87 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+      }
+    ],
+    "explanation": "Lead of MH-112: a purchase of goods worth 4 000 KM (10 000 KM a year) meets the conditions of both paragraphs, each of which says the authority 'provodi' its procedure. st. 4 lets the authority use a regular procedure instead, but does not choose between st. 2 and st. 3. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: st. 3 covers only purchases of 6 000 KM or less with no more than 10 000 KM a year, strictly inside the range of st. 2, so the direct agreement is the procedure for them; st. 3 would otherwise have no effect.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0085",
+    "title": "Framework agreement: with 'one or more' tenderers (ZJN čl. 32 st. 1) vs with at least three (ZJN čl. 32 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 32 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Jedan ili više ponuđača s kojima će biti zaključen okvirni sporazum biraju se u skladu s kriterijima za dodjelu utvrđenim u članu 64. ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 32 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Okvirni sporazum zaključuje se s više ponuđača za isti predmet nabavke, te broj ponuđača s kojima se zaključuje okvirni sporazum ne može biti manji od tri, pod uslovom da postoji dovoljan broj ponuđača."
+      }
+    ],
+    "explanation": "Lead of MH-112: five acceptable tenders are received; st. 1 seems to allow a framework agreement with one tenderer, st. 4 requires at least three where there are enough tenderers (čl. 69 st. 2 tač. c cancels the procedure otherwise). Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: st. 4 is the rule on the number of parties and governs only where enough tenderers exist, a strictly narrower set of cases than st. 1, which governs the selection criteria for every framework agreement; with fewer acceptable tenderers st. 4 does not apply and st. 1's 'one' stands.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0086",
+    "title": "Framework agreement: its provisions cannot be changed after conclusion (ZJN čl. 32 st. 2) vs modifications during its term under čl. 75 st. 5–11 (ZJN čl. 75 st. 12, 59/22)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 32 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "Nakon zaključenja okvirnog sporazuma, njegove odredbe ne mogu se mijenjati."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 75 st. 12",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Odredbe st. od (5) do (11) ovog člana na odgovarajući način primjenjuju se i na izmjene okvirnog sporazuma tokom njegovog trajanja."
+      }
+    ],
+    "explanation": "A framework agreement for goods meets an unforeseeable price rise of 12 %: čl. 75 st. 5 and 12 allow a modification up to 30 % during its term; čl. 32 st. 2 (39/14, left unchanged by 59/22) forbids any change after conclusion. čl. 75 st. 5 begins 'Izuzetno od odredbi člana 72. stav (5)' and does not name čl. 32. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: čl. 75 st. 12 governs only modifications during the agreement's term meeting the cumulative conditions of st. 5 (unforeseeable circumstances, nature unchanged, at most 30 %), a strictly narrower set than čl. 32 st. 2 (any change), and would otherwise have no effect.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0087",
+    "title": "URŽ: may keep a contract in force only to the extent performed (ZJN čl. 111 st. 4) vs will not annul it where overriding general interest requires it to stay in force (ZJN čl. 111 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 111 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "U opravdanim slučajevima navedenim u stavu (5) ovog člana, URŽ može ostaviti na snazi ugovor ili okvirni sporazum koji je predmet poništenja, u obimu u kojem je ugovor ili okvirni sporazum već izvršen."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 111 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "quote": "URŽ neće poništiti ugovor ili okvirni sporazum ako, nakon što je razmotrio sve relevantne okolnosti, utvrdi da prevladavajući razlozi u vezi s općim interesom zahtijevaju da ugovor treba ostati na snazi."
+      }
+    ],
+    "explanation": "Lead of MH-112: in a case of st. 5 (overriding general interest) where the contract is partly performed, st. 4 lets the URŽ keep only the performed part (annulling the rest and fining the authority), st. 5 forbids annulment. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by lex specialis: st. 4 applies only to the cases of st. 5 in which the contract is already partly performed, a strictly narrower set, so for those it prevails and st. 5 governs the rest; st. 4 would otherwise have no effect. Whether the general interest is overriding is an open term decided by the URŽ in both.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0088",
+    "title": "Public procurement research fund: the gazette publisher pays by the end of February (Pravilnik o finansiranju čl. 4 st. 4) vs at the latest by 31 March, interest from 1 April (čl. 5 st. 2 and 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 65/23",
+        "article": "čl. 4 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/AXXK0ohz4nh78h77CGvdA=",
+        "quote": "JP NIO Službeni list Bosne i Hercegovine je na osnovu dobivenog zahtjeva dužan uplatu izvršiti do kraja februara tekuće godine za prethodnu godinu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 65/23",
+        "article": "čl. 5 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/AXXK0ohz4nh78h77CGvdA=",
+        "quote": "Sredstva koja uplati JP NIO Službeni list Bosne i Hercegovine se vode kao Program posebne namjene i uplata istih se vrši bez obzira da li je Budžet institucija i međunarodnih obaveza Bosne i Hercegovine usvojen, i to najkasnije do 31.03. tekuće godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 65/23",
+        "article": "čl. 5 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/AXXK0ohz4nh78h77CGvdA=",
+        "quote": "Ukoliko JP NIO Službeni list Bosne i Hercegovine ne uplati sredstva do 31.03. tekuće godine, obračunava se kamata, u skladu sa važećim propisima počev od 01.04. tekuće godine do dana uplate."
+      }
+    ],
+    "explanation": "Lead of MH-113: the Council of Ministers' rulebook (65/23) on the 15 % of the gazette's fees for procurement notices (ZJN čl. 36 st. 6) sets two payment dates for the same sum. (The lead's second point, exactly 15 % against the law's 'najmanje 15%', is no conflict: 15 % is at least 15 %.)",
+    "rejected_reason": "No collision: paying by the end of February honours both čl. 4 st. 4 and the outer limit of čl. 5 st. 2; čl. 5 st. 4 only sets when interest starts. A drafting oddity, not a conflict.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0089",
+    "title": "Contract modification: allowed up to 30 % (ZJN čl. 75 st. 5 tač. c) vs not possible for price increases up to 5 % (goods, services) or 10 % (works) (ZJN čl. 75 st. 6–7)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 75 st. 5 tač. c",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "svako povećanje cijene nije veće od 30% vrijednosti prvobitnog ugovora i ne može imati za cilј izbjegavanje primjene ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "article": "čl. 75 st. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+        "quote": "Izmjena ugovora u smislu stava (5) ovog člana nije moguća ako je riječ o povećanju cijena do 5% vrijednosti prvobitnog ugovora robe i usluga, odnosno do 10% vrijednosti prvobitnog ugovora o javnoj nabavci radova."
+      }
+    ],
+    "explanation": "Lead of MH-112: an unforeseeable price rise of 4 % on a goods contract meets st. 5 (up to 30 %) and st. 6 (no modification up to 5 %). Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+    "rejected_reason": "Settled by an express exception: st. 6 says itself that a modification 'u smislu stava (5)' is not possible for increases up to 5 % / 10 %, and st. 7 limits a claim above that to the excess; read together they give one band (the supplier bears the first 5 % / 10 %, the excess up to 30 % may be modified). The `express` rule decides it.",
+    "found_in": "MH-114",
+    "found_at": "2026-12-15"
   }
 ]

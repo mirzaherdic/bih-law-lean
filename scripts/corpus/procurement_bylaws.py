@@ -70,9 +70,14 @@ ACTS = [
             LAW_59_22 + " The act lists show no newer rulebook on direct agreement. Its čl. 2 (6.000,00 KM a year for "
             "like goods, services or works), čl. 4 st. 3 (a written decision opens the procedure) and čl. 7 (a contract "
             "above 1.000,00 KM) differ from the law as it now reads (čl. 87 st. 3: 6.000,00 KM per purchase and 10.000,00 "
-            "KM a year; čl. 18 st. 3: no written decision; čl. 90 st. 5: concluded by attaching the invoice); a lead for "
-            "the candidates stage, not examined here.",
-            TOC.format(NO_AMENDMENT),
+            "KM a year; čl. 18 st. 3: no written decision; čl. 90 st. 5: concluded by attaching the invoice).",
+            "Repealed: the Zakon o izmjenama i dopunama Zakona o javnim nabavkama 59/22, čl. 58 tač. b), provides that "
+            "'Danom početka primjene ovog zakona prestaju važiti: … b) Pravilnik o postupku direktnog sporazuma "
+            "(\"Službeni glasnik BiH\", broj 90/14).' 59/22 applies from three months after its entry into force (čl. 59). "
+            "So this rulebook no longer applies, and its differences from the law are not conflicts (read on the 59/22 "
+            "act page, MH-114; the gazette act lists name no repeal because the repeal is inside the amending law). Kept "
+            "in the corpus as the text in force from 2014 to 2022.",
+            TOC.format(NO_AMENDMENT + " (but see the repeal by 59/22 above)"),
         ],
     },
     {
