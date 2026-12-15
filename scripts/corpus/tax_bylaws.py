@@ -187,6 +187,14 @@ def fbih_act(slug: str, title: str, gazette: str, law: str, url: str, start: str
     return act
 
 
+FBIH_ORIGINAL_SOURCE = (
+    "Base text: the Tax Administration of FBiH's copy of {} (PDF with a text layer, listed by its API, " + PUFBIH_API
+    + ", entry '{}', 'pravilnici', field 'prociscena', which despite the name holds the original rulebook). Not the "
+    "gazette page: gazette pages of Službene novine FBiH need a subscription, and neither the Government of FBiH's "
+    "register of laws nor the Federal Ministry of Finance (fmf.gov.ba, 'Propisi', 2026-12-15) posts the rulebook. Not "
+    "compared with the gazette page.")
+RESIDENCE_CONSOLIDATION = ("https://pufbih.ba/v1/public/upload/zakoni/b4848-7b55c-pravilnik-o-poreznoj-rezidentnosti-"
+                           "precisceni-21-24.pdf")
 FBIH_INCOME_SOURCE = (
     "Base text: the Tax Administration of FBiH's copy of 48/21 (PDF with a text layer, listed by its API, " + PUFBIH_API
     + ", entry 'Z3 - Porez na dohodak', 'pravilnici', field 'prociscena', which despite the name holds the original "
@@ -428,10 +436,19 @@ ACTS = [
             "laid out as fractions; the letters are mapped to plain ones (NFKC) and each formula's lines are kept in "
             "the order the PDF draws them, so a fraction's numerator and denominator follow each other on one line. "
             "Read them against the source PDF.",
+            "Compared (MH-295) provision by provision with the Tax Administration's copies of 67/16 (Bosnian and Croatian "
+            "files, the same text) and of 92/24: the consolidation prints 67/16 word for word, with 92/24 čl. 1 and 2 "
+            "(čl. 70 st. 2, čl. 91 st. 3 and 4) applied as that act says, except in three places, corrected to 67/16 "
+            "(edits in scripts/corpus/amendments/fbih-pravilnik-o-transfernim-cijenama.json): čl. 2 st. 1 ends '(u daljem "
+            "tekstu: Zakon)' with no full stop (the consolidation adds one); čl. 3 tač. 9) reads 'smatra da je vlasni "
+            "nematerijalne/materijalne imovine' in both copies of 67/16 (the consolidation corrects the slip to "
+            "'vlasnik'; kept as 67/16 prints it); čl. 73 'finansijskoj aktivnosti MPL-a' (the consolidation 'MPLa'). "
+            "Not compared: the formulas of čl. 14, 17 and 26, whose letters the text layer of the 67/16 PDF drops (it "
+            "keeps only 'ℎ', 'š', 'č', 'ž' and the signs, which agree with the consolidation's formulas); and line breaks "
+            "inside paragraphs. The consolidation stays the text because its formulas are legible.",
             FBIH_TOC.format("67/16 and 92/24 and nothing else of this title"),
         ],
-        [PUFBIH + "24bd8-pravilnik-o-transfernim-cijenama.pdf",
-         PUFBIH + "80e33-pravilnik-o-izmjenama-pravilnika-o-transfernim-cijenama-92-24.pdf"],
+        [],
         replace_lines=[
             ("IV. POSTUPAK DOKAZIVANJAA.", "IV. POSTUPAK DOKAZIVANJA",
              "the letter of the sub-title 'A. Dokumentacija' is drawn at the end of the chapter title"),
@@ -441,33 +458,61 @@ ACTS = [
              "TRANSFERNIH CIJENAA.' over 'Princip van dohvata ruke', the letter drawn at the end of the chapter title"),
         ],
         math=True,
+        amendments=[  # the acts the corrections are checked against (MH-295)
+            {"act": "67/16", "file": "67-16.pdf", "url": PUFBIH + "24bd8-pravilnik-o-transfernim-cijenama.pdf"},
+            {"act": "92/24", "file": "92-24.pdf",
+             "url": PUFBIH + "80e33-pravilnik-o-izmjenama-pravilnika-o-transfernim-cijenama-92-24.pdf"},
+        ],
     ),
     fbih_act(
         "pravilnik-o-poreznoj-rezidentnosti",
         "Pravilnik o poreznoj rezidentnosti",
         "Službene novine Federacije BiH 33/22, 89/22, 21/24",
         "Zakon o porezu na dohodak (FBiH), Zakon o porezu na dobit (FBiH)",
-        "https://pufbih.ba/v1/public/upload/zakoni/b4848-7b55c-pravilnik-o-poreznoj-rezidentnosti-precisceni-21-24.pdf",
+        PUFBIH + "6a572-pravilnik-o-poreznoj-rezidentnosti-33-22.pdf",
         "I. OSNOVNE ODREDBE", "Broj 05-02-2-2805/22",
         [
             "Bylaw of the Federal Minister of Finance on tax residence (for the double taxation treaties and other "
             "purposes; Zakon o porezu na dohodak (FBiH) čl. 2, Zakon o porezu na dobit (FBiH)), April 2022 (Broj "
             "05-02-2-2805/22); in force on the eighth day after publication, applied from 1 June 2022 (čl. 35). It "
             "repealed the Pravilnik o izdavanju potvrde o rezidentnosti (15/14; čl. 34).",
-            "The heading 'Član 7.' is missing from the source: the consolidated text, and the Tax Administration's copy "
-            "of 33/22 (both its 'Bosnian' and 'Croatian' files), go from čl. 6 to the title of chapter III and the "
+            "Not an official consolidated text: 33/22 with 89/22 and 21/24 applied by scripts/corpus/tax_bylaws.py "
+            "(amend.py; MH-295), both from the Tax Administration's copies (PDF with a text layer, same API entry, field "
+            "'dopune'; source_urls). Until MH-295 the act was the Tax Administration's unofficial consolidation "
+            "(" + RESIDENCE_CONSOLIDATION + "); compared with it provision by provision, its text outside the amended "
+            "provisions is that of 33/22, but it is wrong in three amended places, so the act was rebuilt: čl. 1 st. 2 "
+            "lists COR-102 (A) and (B) and leaves out COR-102 (C), which 21/24 čl. 1 adds; čl. 20 prints st. (5) as '5)' "
+            "inside st. (4), so the paragraphs after it are numbered one lower than their label; and the last words of "
+            "čl. 22 st. 8 as 89/22 čl. 6 left it ('GPD-1051).') stood on a line of their own, which the splitter took for "
+            "the division title of čl. 23–30.",
+            "The heading 'Član 7.' is missing from the source: the Tax Administration's copy of 33/22 (both its "
+            "'Bosnian' and 'Croatian' files) and its consolidated text go from čl. 6 to the title of chapter III and the "
             "article title '(Određivanje rezidentnosti fizičkih lica)' and then to čl. 8. The heading 'Član 7.' is "
             "inserted above that article title (insert_before).",
-            "Cut at the end of čl. 35 (signature 'Broj 05-02-2-2805/22'): the consolidated text then prints the final "
-            "article of an amending rulebook ('Član 4. (Stupanje na snagu)', signature 'Broj 05-02-2-2805-2/22, Marta "
-            "2024') and four annexes with instructions for the forms ZCOR-101, ZCOR-103, CON-108, CON-109; none is "
-            "ingested, nor the forms.",
+            "Readings (MH-295): 89/22 čl. 4 (čl. 20 st. 2 shortened, st. 3 and 4 inserted, st. 3–5 renumbered) is not "
+            "carried out, since 21/24 čl. 2 replaced the whole of čl. 20. 21/24 čl. 1 replaces in čl. 1 st. 2 the forms "
+            "'Potvrda o rezidentnosti fizičkih lica (Obrazac COR-102) i Potvrda o rezidentnosti pravnih lica (Obrazac "
+            "COR-104)', which st. 2 names apart (with ZCOR-103 between them), by six new forms: the three COR-102 forms "
+            "are put where COR-102 stood and the three COR-104 forms where COR-104 stood. Its replacement of the forms "
+            "ZCOR-101 and ZCOR-103 and of the instructions of Anex 1 and 2 by new ones changes no words of the text, nor "
+            "does 89/22 čl. 1 (new forms and instructions). 33/22 prints čl. 25 st. 2 as '2)' (no opening bracket); kept.",
+            "Not ingested: the forms and the annexes with instructions (Anex 1–4 of 33/22, as replaced by 89/22 and "
+            "21/24), and the amending acts' own final articles on entry into force.",
             FBIH_TOC.format("33/22, 89/22, 21/24 and nothing else of this title"),
         ],
-        [PUFBIH + "6a572-pravilnik-o-poreznoj-rezidentnosti-33-22.pdf",
-         PUFBIH + "37c2e-pravilnik-o-izmjenama-i-dopunama-pravilnika-poreznoj-rezidentnosti-89-22.pdf",
-         "https://pufbih.ba/v1/public/upload/zakoni/762a3-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-poreznoj-"
-         "rezidentnosti-21-24.pdf"],
+        [],
+        source=FBIH_ORIGINAL_SOURCE.format("33/22", "Z3 - Porez na dohodak"),
+        consolidated=False,
+        amendments=[
+            {"act": "89/22", "file": "89-22.pdf",
+             "url": PUFBIH + "37c2e-pravilnik-o-izmjenama-i-dopunama-pravilnika-poreznoj-rezidentnosti-89-22.pdf"},
+            {"act": "21/24", "file": "21-24.pdf",
+             "url": "https://pufbih.ba/v1/public/upload/zakoni/762a3-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-"
+                    "poreznoj-rezidentnosti-21-24.pdf"},
+        ],
+        joins=["(1) Ovim pravilnikom uređuje se postupak utvrđivanja rezid",
+               "Zahtjev za izdavanje potvrde o rezidentnosti fizičkih lica (Obrazac ZCOR",
+               "d) Zakon o porezu na dohodak - Zakon"],
         insert_before=[("(Određivanje rezidentnosti fizičkih lica)", "Član 7.")],
     ),
     {
