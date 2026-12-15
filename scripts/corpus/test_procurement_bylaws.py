@@ -59,5 +59,37 @@ class SectorInstruction(unittest.TestCase):
         self.assertNotIn("part", a["čl. 1"])
 
 
+class PartTwo(unittest.TestCase):
+    """MH-307: the remaining bylaws of the procurement law and the state register of concession contracts."""
+
+    def test_vocabulary_left_out(self):
+        a = articles("odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki")
+        self.assertEqual(list(a), ["preambula", "čl. 1", "čl. 2", "čl. 3", "čl. 4"])
+        self.assertNotIn("CODE", a["čl. 4"]["paragraphs"][-1])
+        self.assertEqual(a["čl. 2"]["paragraphs"][1].count("\n"), 4)                 # points a) to d)
+
+    def test_contracting_authorities(self):
+        a = articles("pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-"
+                     "javnim-nabavkama")
+        self.assertEqual(len(a), 8)
+        items = a["čl. 1"]["paragraphs"][0].split("\n")
+        self.assertIn("Za tačku c) ovog stava utvrđuju se slijedeće kategorije:", items)
+        self.assertEqual(items[-1], "13) Zdravstvo.")
+
+    def test_statement_decisions(self):
+        for slug in ("odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama",
+                     "odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama"):
+            a = articles(slug)
+            self.assertEqual(len(a), 9)
+            self.assertNotIn("part", a["čl. 1"])
+            self.assertEqual(a["čl. 8"]["heading"], "(Stupanje na snagu)")
+
+    def test_concession_register(self):
+        a = articles("pravilnik-o-registru-ugovora-o-koncesijama")
+        self.assertEqual(a["čl. 1"]["part"], "DIO PRVI – UVODNE NAPOMENE")
+        self.assertEqual(a["čl. 8"]["part"], "DIO DRUGI- ORGANIZACIJA I VOĐENJE REGISTRA / GLAVA II - DOSTUPNOST PODATAKA")
+        self.assertEqual(len(a["čl. 8"]["paragraphs"]), 5)
+
+
 if __name__ == "__main__":
     unittest.main()
