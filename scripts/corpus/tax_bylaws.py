@@ -37,6 +37,8 @@ Sources:
     vladars.net does not answer from the runner. Each act is cut from its enacting sentence ('На основу члана …',
     kept as the entry "preambula") to its signature line ('Број: …'), as in labour_bylaws.py. MH-298: rs_mf() builds
     the Wayback URL of a file in the PAO folder from its name; amending rulebooks posted there are applied by amend.py.
+    MH-300: the last five RS rulebooks of the profit and income tax laws in that folder (inventory losses, market value,
+    copyright costs with 17/22, tax returns and tax card, tax bookkeeping from mf/Documents/).
 
 Forms and annexes (obrasci, prilozi, anexi with instructions for filling in forms) printed after an act's last article
 are not ingested; each act's notes say so. --offline re-splits the originals already downloaded to
@@ -1131,6 +1133,130 @@ RS_BOOKS_ACT = rs_act(
     ],
 )
 
+RS_INVENTORY_LOSS_ACT = rs_act(
+    "pravilnik-o-primjeni-normativa-rashoda-za-utvrdjivanje-kala-rastura-kvara-i-loma",
+    "Правилник о примјени норматива расхода за утврђивање кала, растура, квара и лома",
+    "Službeni glasnik Republike Srpske 45/16", "Zakon o porezu na dobit (RS) čl. 11 st. 6",
+    "20220120115756", RS_MF_PAO + urllib.parse.quote("Правилник о примјени норматива расхода за утврђивање кала, растура, "
+                                                    "квара и лома СГ РС 45-16.pdf"),
+    "На основу члана 11. став 6. Закона о порезу на добит", "Број: 06.05/020-1335/16",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dobit (RS) čl. 11 st. 6 (94/15) (losses on inventory "
+        "by shrinkage, scattering, spoilage and breakage, 'кало, растур, квар и лом', allowed as a tax-deductible expense up "
+        "to a norm), 30 May 2016 (Broj 06.05/020-1335/16); in force on the eighth day after publication (čl. 3). Službeni "
+        "glasnik Republike Srpske 45/16 (7. 6. 2016) pp. 8–9. The law's čl. 61 tač. 1 names it first among the rulebooks "
+        "the Minister was to adopt. Not in the list of corpus/SOURCES.md; found in the Ministry's folder during MH-300.",
+        "Not ingested: the Прилог (čl. 2), the table of norms in per cent by kind of goods (production; retail; wholesale "
+        "at 50% of the retail norm). It carries the act's substance but is a table, which the PDF's text layer gives with "
+        "rows and columns run together; read it in the source PDF.",
+        "It rests on the law as worded in 94/15; čl. 11 st. 2 and 6 of the law in corpus/ (94/15 … 114/25) still provide "
+        "for the norm and the rulebook.",
+    ],
+)
+RS_MARKET_ACT = rs_act(
+    "pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica",
+    "Правилник о начину утврђивања тржишне вриједности трансакција између повезаних лица",
+    "Službeni glasnik Republike Srpske 98/15", "Zakon o porezu na dohodak (RS) čl. 57 st. 3",
+    "20220120110559", RS_MF_PAO + urllib.parse.quote("Правилник о начину утврђивања тржишне вриједности трансакција између "
+                                                    "повезаних лица СГ РС 98-15.pdf"),
+    "На основу члана 57. став 3. Закона о порезу на доходак", "Број: 06.05/020-2782/15",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 57 st. 3 (60/15) (the arm's length "
+        "method for transactions between related persons of a self-employed taxpayer), 27 November 2015 (Broj "
+        "06.05/020-2782/15); in force on the eighth day after publication (čl. 10). Službeni glasnik Republike Srpske 98/15 "
+        "(1. 12. 2015) pp. 7–8 (MH-300).",
+        "Kept as published: čl. 7 st. 1 tač. 5 speaks of the 'метода подјеле трансакционе добити' and then of the "
+        "'метода подјеле дохотка' and 'заједничког дохотка'; čl. 9 st. 2 labels its points а), б), в).",
+        "It rests on the law as worded in 60/15; the law was later amended (corpus/rs/zakon-o-porezu-na-dohodak), and "
+        "whether that calls for a new rulebook was not checked. Čl. 57 st. 3 of the law in corpus/ still provides for it.",
+    ],
+    joins=["(2) Порески обвезник може да примијени и било коју другу методу"],
+    corrections=[(" 8 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 98 1.12.2015.", "",
+                  "the running header of p. 8, which the PDF draws at the end of a line of čl. 7 st. 1 tač. 5")],
+)
+RS_COPYRIGHT_ACT = rs_act(
+    "pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-"
+    "autorskim-pravima-i-prava-industrijske-svojine",
+    "Правилник о врсти и висини трошкова неопходних за остваривање прихода по основу ауторских права, права сродних "
+    "ауторским правима и права индустријске својине",
+    "Službeni glasnik Republike Srpske 98/15, 17/22", "Zakon o porezu na dohodak (RS) čl. 30 st. 3",
+    "20220120103257", RS_MF_PAO + urllib.parse.quote("Правилник  остваривање прихода по основу ауторских права СГ РС "
+                                                    "98-15.pdf"),
+    "На основу члана 30. став 3. Закона о порезу на доходак", "Број: 06.05/020-2781/15",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 30 st. 3 (60/15) (the standard "
+        "costs, 40%, 50% or 60% of the income, deducted from income from copyright, related rights and industrial "
+        "property), 30 November 2015 (Broj 06.05/020-2781/15); in force on the eighth day after publication (čl. 3). "
+        "Službeni glasnik Republike Srpske 98/15 (1. 12. 2015). The Ministry's file is named 'Правилник  остваривање "
+        "прихода по основу ауторских права'; the act's own title is the one above (MH-300).",
+        "Not an official consolidated text: 98/15 with the Правилник о измјени (17/22, 17 February 2022, Broj "
+        "06.05/020-459-3/22; the Ministry's gazette page, Wayback, source_urls; file named 'Правилник о трошковима за "
+        "приходе по основу ауторских права и индустријске својине, измјене') applied by scripts/corpus/tax_bylaws.py "
+        "(amend.py). 17/22 cites the rulebook by its full title and '98/15', so it amends this act: its čl. 1 deletes čl. 2 "
+        "st. 2 (contributions not counted in the income of an author not otherwise compulsorily insured).",
+        "Reading: after 17/22 čl. 2 has one paragraph, still numbered '(1)' as 98/15 prints it; 17/22 does not renumber it.",
+    ],
+    no_list=RS_NO_LIST.replace("hold no amending act of this title", "hold no amending act of this title other than "
+                               "17/22"),
+    amendments=[{"act": "17/22", "file": "17-22.pdf", "url": rs_mf(
+        "20221208201345", "Правилник о трошковима за приходе по основу ауторских права и индустријске својине, измјене "
+                          "СГ РС 17-22.pdf")}],
+    joins=["3) у висини од 40% од укупног прихода"],
+)
+RS_RETURNS_ACT = rs_act(
+    "pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice",
+    "Правилник о облику и садржају пореских пријава и пореске картице",
+    "Službeni glasnik Republike Srpske 26/16, 77/18, 43/20", "Zakon o porezu na dohodak (RS) čl. 63",
+    "20220120141341", RS_MF_PAO + urllib.parse.quote("Правилник о облику и садржају пореских пријава и пореске картице "
+                                                    "СГ РС 26-16.pdf"),
+    "На основу члана 63. Закона о порезу на доходак", "Број: 06.05/020-460/16",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o porezu na dohodak (RS) čl. 63 (60/15) (form and content of the "
+        "income tax returns, the requests and the tax card: Образац 1000–1013), 22 March 2016 (Broj 06.05/020-460/16); in "
+        "force on the eighth day after publication (čl. 3). Službeni glasnik Republike Srpske 26/16 (MH-300).",
+        "The Правилник о измјенама (77/18, 30 July 2018, Broj 06.05/020-2246/18, in force 1 September 2018) and the "
+        "Правилник о измјенама (43/20, 28 April 2020, Broj 06.05/020-1305/20), both from the Ministry's gazette pages "
+        "(Wayback, source_urls), amend 26/16 and do not replace it: each cites it ('број 26/16'; 'бр. 26/16 и 77/18') and "
+        "only replaces annexes (77/18: прилози 1, 3, 4, 6, 7, 8, 9, 10 and 11; 43/20: прилози 3 and 7). No word of the "
+        "three articles changes, so the text is that of 26/16.",
+        "Kept as published: čl. 2 puts the forms in прилози 1–11 in the order it lists them (1004 in прилог 2, 1011 in "
+        "прилог 7), but 26/16 prints form 1004 (with its supplements 1005 and 1006) under 'Прилог број 7' as well as form "
+        "1011, and 77/18 and 43/20 replace form 1004 as 'прилог 7'. The forms are not ingested, so the text is unaffected.",
+        "Not ingested: the forms (Прилог 1–11 as replaced by 77/18 and 43/20).",
+    ],
+    no_list=RS_NO_LIST.replace("hold no amending act of this title", "hold no amending act of this title other than "
+                               "77/18 and 43/20"),
+    also=[rs_mf("20220120111454", "Правилник о облику и садржају пореских пријава и пореске картице СГ РС 77-18.pdf"),
+          rs_mf("20220120121517", "Правилник о облику и садржају пореских пријава и пореске картице СГ РС 43-20.pdf")],
+)
+RS_TAX_BOOKKEEPING_ACT = rs_act(
+    "pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj",
+    "Правилник о систему пореског књиговодства у Републици Српској",
+    "Službeni glasnik Republike Srpske 109/16",
+    "Zakon o budžetskom sistemu Republike Srpske čl. 59 st. 2; Zakon o poreskom postupku Republike Srpske (102/11) čl. 7 "
+    "and 11",
+    "20170305005451", RS_MF + "Documents/" + urllib.parse.quote("Правилник о систему пореског књиговодства, СГ 109-16.pdf"),
+    "На основу члана 59. став 2. Закона о буџетском систему", "Број: 06.12/020-2672/16",
+    [
+        "Bylaw of the RS Minister of Finance under Zakon o budžetskom sistemu Republike Srpske čl. 59 st. 2 (121/12, 52/14, "
+        "103/15, 15/16) and Zakon o poreskom postupku Republike Srpske čl. 7 and 11 (102/11 … 44/16) (the main and "
+        "auxiliary books of tax records, the taxpayer's tax card, accounting documents and entries), 9 December 2016 (Broj "
+        "06.12/020-2672/16); in force on the eighth day after publication (čl. 23). Službeni glasnik Republike Srpske "
+        "109/16. It repealed the rulebook of the same title of 47/12, except for the financial statements for 2016 (čl. 22) "
+        "(MH-300).",
+        "Kept as published: the enacting sentence reads 'Закона пореском поступку' (without 'о').",
+        "The Zakon o poreskom postupku of 102/11, one of its bases, was repealed by the Zakon o poreskom postupku Republike "
+        "Srpske 78/20 (čl. 124; corpus/rs/zakon-o-poreskom-postupku-republike-srpske). That law keeps the bylaws in force "
+        "until the acts it lists in čl. 122 are adopted (čl. 122 st. 4), and this rulebook is not among them; the law "
+        "itself makes the Tax Administration keep 'poreske evidencije i poresko knjigovodstvo' (čl. 12 st. 1 tač. 11). "
+        "Whether the rulebook is still in force on its other basis (the budget system law) or was replaced is not known: "
+        "the Ministry's archived folders hold no later rulebook of this title. The budget system law is not in corpus/.",
+    ],
+    joins=["Ступањем на снагу овог правилника престаје да важи"],
+    corrections=[("за ду- горочна", "за дугорочна", "a word hyphenated at the foot of a column"),
+                 ("одређе- не категорије", "одређене категорије", "a word hyphenated at the foot of a column")],
+)
+
 
 ACTS = [
     {
@@ -1422,6 +1548,11 @@ ACTS = [
     RS_EXEMPTIONS_ACT,
     RS_PROFIT_FORMS_ACT,
     RS_BOOKS_ACT,
+    RS_INVENTORY_LOSS_ACT,
+    RS_MARKET_ACT,
+    RS_COPYRIGHT_ACT,
+    RS_RETURNS_ACT,
+    RS_TAX_BOOKKEEPING_ACT,
 ]
 
 
