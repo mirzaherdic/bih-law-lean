@@ -206,6 +206,37 @@ consolidations are not reliable word for word: the income tax text misapplies a 
 Bosnian texts of all the FBiH acts are on the Government's old register, see 'Government of FBiH, laws register'). The
 endpoint `/api/regulations/{id}` and others (`/api/obrasci`, `/api/public/vodici-uputstva`) are in the same script.
 
+## Tax bylaws (MH-74)
+
+Roadmap phase 4, tax sweep, stage 1b: the main rulebooks of the tax laws in `corpus/` (section above) that an official site
+offers as text. Recipe: `scripts/corpus/tax_bylaws.py` (it reuses `labour_bylaws.py`'s cutting, joining and amendment
+steps). Searched on 2026-12-15: the Indirect Taxation Authority's WordPress media API (`search=pravilnik`, `uputstvo`,
+`precisceni`), the Tax Administration of FBiH's API (`pravilnici`, `uredbe`, `odluke` of entries Z1–Z3), the Wayback CDX
+of the RS Ministry of Finance's folders (`vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/`, PDFs), the Tax Administration
+of RS's media API (`search=pravilnik`, `amortizac`, `transfern`, `odbitku`, `stranih`), and the Wayback CDX of
+bdcentral.net. Eleven acts ingested; the rest is filed as a follow-up (see the queue line in `docs/progress.md`).
+
+| Legal order | Bylaw (law it implements) | Source | Status |
+|---|---|---|---|
+| state | Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, 35/20 (Zakon o postupku prinudne naplate indirektnih poreza čl. 23 st. 3) | sluzbenilist.ba act page `akt/9BsmhtZT82Y=` | **Ingested**. The UIO PDF (`PROPISI/5_Prinudna_naplata/2_Pravilnik/B/…`) is an OCR'd scan ('Članl.', 'dužnrka') and is not used |
+| state | Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza, 68/16 (Zakon o sistemu indirektnog oporezivanja čl. 14; Zakon o postupku indirektnog oporezivanja čl. 88–91) | sluzbenilist.ba act page `akt/05gg8I2EKnc=` | **Ingested** (UIO PDF OCR'd, not used) |
+| state | Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, 93/05 and about two dozen amending rulebooks to 25/25 (the UIO numbers its files 1-11 … 1-23) | UIO folder `2_Porezi/1_PDV/2_Pravilnici/` (one PDF per act; 93/05 predates the free act pages); amending acts from 2009 on sluzbenilist.ba | **Not yet**: no consolidated text on an official site; needs a hand consolidation (follow-up) |
+| state | Pravilnik o primjeni Zakona o akcizama u BiH, 50/09 and amending rulebooks (80/11, 48/12, 74/14, 3/21, …, from the UIO file names); Pravilnik o akciznim markicama, 50/09, 74/14 | UIO folder `2_Porezi/2_Akciza/2_Pravilnici/`, sluzbenilist.ba | **Not yet** (follow-up; hand consolidation) |
+| state | Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza, 51/12 and amending rulebooks to 68/16 | UIO folder `2_Porezi/1_PDV/2_Pravilnici/B/B-2-…`, sluzbenilist.ba | **Not yet** (follow-up) |
+| FBiH | Pravilnik o primjeni Zakona o porezu na dohodak, 48/21 … 62/26 (18 acts) | Tax Administration's consolidation (pufbih.ba API, 4 Dec 2026) | **Ingested**, not compared word by word with the amending rulebooks (follow-up) |
+| FBiH | Pravilnik o primjeni Zakona o porezu na dobit, 88/16 … 39/26 (12 acts) | Tax Administration's consolidation (3 Jun 2026) | **Ingested**, not compared (follow-up) |
+| FBiH | Pravilnik o transfernim cijenama, 67/16, 92/24 | Tax Administration's consolidation | **Ingested**; two chapter sub-titles corrected from the 67/16 copy |
+| FBiH | Pravilnik o poreznoj rezidentnosti, 33/22, 89/22, 21/24 | Tax Administration's consolidation | **Ingested**; the heading 'Član 7.', missing from every copy, inserted |
+| FBiH | Pravilnik o poreznim prijavama, 36/24 | Tax Administration's copy of 36/24 | **Ingested**; a page-break duplicate of čl. 22 dropped |
+| FBiH | Pravilnik o procedurama prinudne naplate poreznih obaveza (50/02 … 27/25), Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika (69/17 … 36/26), Pravilnik o mišljenjima Porezne uprave (32/24, 67/24), Pravilnik o postupku povrata preplaćenih javnih prihoda (68/26), Pravilnik o izdavanju uvjerenja (68/26, 79/26); Government: Uredba o naknadama koje nemaju karakter plaće (29/25, 48/25), Uredba o naknadama troškova za službena putovanja (44/16 … 100/25) | Tax Administration's API (consolidations with text layers) | **Not yet** (follow-up) |
+| RS | Правилник о амортизацији сталних средстава у пореске сврхе, 96/17 (Zakon o porezu na dobit čl. 12a st. 8) | Ministry of Finance gazette page, Wayback (`mf/PAO/PublishingImages/Pages/default/`) | **Ingested** |
+| RS | Правилник о трансферним цијенама и методама за њихово утврђивање, 47/16 (Zakon o porezu na dobit čl. 35) | same | **Ingested**; a form drawn inside čl. 11 dropped |
+| RS | Правилник о условима и начину опорезивања порезом по одбитку, 115/17 (Zakon o porezu na dobit čl. 52 st. 4) | Ministry of Finance gazette page, Wayback (`mf/Documents/`) | **Ingested** |
+| RS | Правилник о условима, начину и поступку остваривања права на опорезивање дохотка из страних извора, 98/15 (Zakon o porezu na dohodak čl. 46 st. 7) | Ministry of Finance gazette page, Wayback | **Ingested** |
+| RS | Other rulebooks of the profit and income tax laws in the same folder: Правилник о форми и садржају образаца и пореских пријава пореза на добит (11/17, 77/19), о остваривању права на ослобађање од пореске основице (68/18), о поступку, начину обрачуна и остваривања права на ослобађање (6/20), о садржају и начину вођења књига … самосталне дјелатности (98/15), о начину утврђивања тржишне вриједности трансакција између повезаних лица (98/15), право на ослобађање и одбитак код пореза на доходак, измјене (17/22), о трошковима за приходе по основу ауторских права, измјене (17/22) | Ministry of Finance gazette pages, Wayback | **Not yet** (follow-up). The RS gazette has no free act lists, so amendments can be found only through such posted copies |
+| RS | Rulebooks of the Zakon o poreskom postupku (78/20): enforced collection, indirect methods of assessment, filing of returns and registration | Tax Administration of RS media API (2020–2021 uploads) | **Not ingestible**: scans without a text layer (14 files checked) |
+| Brčko | Pravilnik o primjeni Zakona o porezu na dobit and its amendments; an amendment of the income tax rulebook (Department of Finance, 2014) | bdcentral.net (does not answer); Wayback captures of 2015 (`direkcija-za-finansije-pravilnici/doc_download/558-…`, `1280-…`, `4725-…`, `3899-…`) | **Not yet**: the captures predate the 2020–2025 amendments of both laws, so whether they are still in force is not known; the Assembly register holds laws only (follow-up) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

@@ -1,0 +1,22 @@
+[
+  {"op": "replace_article", "by": "84/24 čl. 1", "article": "čl. 6", "expect": "(1) Ograničena provjera pokreće se nalogom",
+   "paragraphs": [
+     "(1) Ograničena provjera pokreće se nalogom za ograničenu provjeru izdanim od strane šefa nadležne organizacione jedinice:\na) na osnovu obrazloženog zahtjeva obveznika za izmjenu prijave samooporezivanja koji se dostavlja Grupi za povrat, knjigovodstveno praćenje i analizu,\nb) u ostalim slučajevima kada se ukaže potreba ili ocijeni ekonomičnim vršenje ograničene provjere.",
+     "(2) U postupku ograničene provjere iz stava (1) tačka a) ovoga člana sačinjava se zapisnik, a rješenje se donosi ukoliko obveznik iznese primjedbe na zapisnik.",
+     "(3) Zapisnik kojim se konstatira da se u postupku ograničene provjere ne mogu utvrditi sve relevantne činjenice koje su predmet ograničene provjere, u skladu sa članom 90. Zakona o postupku indirektnog oporezivanja, dostavlja se nadležnoj kontrolnoj grupi."
+   ],
+   "inserts": ["Ograničena provjera pokreće se nalogom za ograničenu provjeru izdanim od strane šefa nadležne organizacione jedinice:", "U postupku ograničene provjere iz stava (1) tačka a) ovoga člana sačinjava se zapisnik, a rješenje se donosi ukoliko obveznik iznese primjedbe na zapisnik.", "Zapisnik kojim se konstatira da se u postupku ograničene provjere ne mogu utvrditi sve relevantne činjenice koje su predmet ograničene provjere, u skladu sa članom 90. Zakona o postupku indirektnog oporezivanja, dostavlja se nadležnoj kontrolnoj grupi."]},
+  {"op": "insert_paragraph", "by": "84/24 čl. 2", "article": "čl. 12", "after": 2,
+   "text": "(3) Kontrolu poreznih obveznika, vezano za postupak registracije, stečaja, likvidacije i deregistracije poreznih obveznika obavlja ovlašteno lice raspoređeno na poslovima kontrole u grupi za kontrolu registracionih i deregistracionih postupaka - inspektor."},
+  {"op": "replace", "by": "84/24 čl. 2", "article": "čl. 12", "paragraph": 4, "old": "(3) Izuzetno", "new": "(4) Izuzetno", "count": 1, "inserts": []},
+  {"op": "replace", "by": "84/24 čl. 2", "article": "čl. 12", "paragraph": 4, "old": "iz stava (1) odnosno iz stava (2)", "new": "iz st. (1), (2) i (3) koje obavlja kontrolu", "count": 1},
+  {"op": "replace", "by": "84/24 čl. 2", "article": "čl. 12", "paragraph": 5, "old": "(4) Uz suglasnost", "new": "(5) Uz suglasnost", "count": 1, "inserts": []},
+  {"op": "replace", "by": "84/24 čl. 2", "article": "čl. 12", "paragraph": 5, "old": " i u Grupi za reviziju i kontrolu", "new": ", Grupi za reviziju i kontrolu i Grupi za kontrolu registracionih i deregistracionih postupaka", "count": 1,
+   "inserts": ["i Grupi za kontrolu registracionih i deregistracionih postupaka"]},
+  {"op": "replace", "by": "84/24 čl. 3", "article": "čl. 19", "paragraph": 2, "old": "šef grupe za reviziju i kontrolu u regionalnom uredu i šef grupe", "new": "šef grupe za reviziju i kontrolu i šef grupe za kontrolu registracionih i deregistracionih postupaka u regionalnom uredu odnosno šef grupe", "count": 1,
+   "inserts": ["i šef grupe za kontrolu registracionih i deregistracionih postupaka", "odnosno"]},
+  {"op": "replace", "by": "84/24 čl. 4", "article": "čl. 23", "paragraph": 1, "old": "grupe za reviziju i kontrolu u regionalnom uredu", "new": "grupe za reviziju i kontrolu ili nadležne grupe za kontrolu registracionih i deregistracionih postupaka u regionalnom uredu", "count": 1,
+   "inserts": ["ili nadležne grupe za kontrolu registracionih i deregistracionih postupaka"]},
+  {"op": "replace", "by": "84/24 čl. 5", "article": "čl. 35", "paragraph": 3, "old": "šefu Grupe za reviziju i kontrolu u regionalnom uredu", "new": "šefu Grupe za reviziju i kontrolu ili šefu Grupe za kontrolu registracionih i deregistracionih postupaka u regionalnom uredu", "count": 1,
+   "inserts": ["ili šefu Grupe za kontrolu registracionih i deregistracionih postupaka"]}
+]

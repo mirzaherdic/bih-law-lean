@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o transfernim cijenama",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 67/16, 92/24",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/ae0c4-pravilnik-o-transfernim-cijenama-preciscen-tekst.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/24bd8-pravilnik-o-transfernim-cijenama.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/80e33-pravilnik-o-izmjenama-pravilnika-o-transfernim-cijenama-92-24.pdf"
+  ],
+  "fetched_at": "2026-12-15T01:25:11Z",
+  "consolidated": true,
+  "articles": 97,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance on transfer prices (Zakon o porezu na dobit (FBiH)), August 2016 (Broj 05-02-5188/16); in force on the day after publication, čl. 71–74 and 91 applied from 1 January 2018 (čl. 97).",
+    "Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF with a text layer, listed by its API (https://pufbih.ba/api/regulations/public/all, entry 'pravilnici'). It is not an official consolidation and was **not compared word by word** with the original and amending rulebooks (the Tax Administration posts them too, see source_urls); its consolidations of the tax laws misapplied some words (MH-291, MH-293). Gazette pages of Službene novine FBiH need a subscription. Footnotes of the PDF (which amending act changed a provision) are dropped by pdf_text.py.",
+    "ANEX I (instructions for the annual report CBC-901) and the forms TP-900, TP-902 and CBC-901 printed after čl. 97 are not ingested.",
+    "The formulas in čl. 14, 17, 23 and 26 are printed in the PDF as mathematical italic letters (U+1D400–1D7FF) laid out as fractions; the letters are mapped to plain ones (NFKC) and each formula's lines are kept in the order the PDF draws them, so a fraction's numerator and denominator follow each other on one line. Read them against the source PDF.",
+    "Amendments: the gazette numbers are those the Tax Administration lists; the act lists of Službene novine FBiH 2016–2026 (gazette_toc.py, MH-74, checked 2026-12-15; issues 2018/090, 2019/059, 2019/061, 2022/004–005 list no act and were not checked) show 67/16 and 92/24 and nothing else of this title.",
+    "Dropped 1 line(s) of footnotes on the dates of the amending acts, which the source prints at the foot of a page and pdf_text.py leaves in the text: 1 Objavljen u \"Službenim novinama Federacije BiH\" 20.11.2024. godine – stupio na snagu 21.11.2024. godine.",
+    "Line 'IV. POSTUPAK DOKAZIVANJAA.' replaced by 'IV. POSTUPAK DOKAZIVANJA' (the letter of the sub-title 'A. Dokumentacija' is drawn at the end of the chapter title).",
+    "Line 'Dokumentacija' replaced by 'A. Dokumentacija' (that letter put back before the sub-title).",
+    "Line 'Princip van dohvata ruke' replaced by 'A. Princip van dohvata ruke' (the consolidation drops the letter; the Tax Administration's copy of 67/16 prints 'III. UTVRĐIVANJE TRANSFERNIH CIJENAA.' over 'Princip van dohvata ruke', the letter drawn at the end of the chapter title).",
+    "Lines joined (a paragraph broken in the source, 16): 'je obavljaju, preuzete rizike,' + 'transakcije koje se upoređuju,'; 'ℎvata ruke = Troškovi + Trošak' + 'x Uobičajena zarada'; 'i + Trošak x Uobičajena zarada' + 'gdje je'; 'jna cijena x Preprodajna bruto' + 'marža)'; 'ena x Preprodajna bruto marža)' + 'gdje je Preprodajna bruto marž'; 'zanih lica na osnovu relativne' + 'vrijednosti funkcija koje (uze'; 'pouzdanost uporedivih podataka' + 'mora se pažljivo procijeniti i'; 'iona neto marža = 100 × Ukupna' + 'dobit Operativni troškovi'; 'oređenja ekonomski relevantnih' + 'karakteristika transakcije izm'; 'đavanje uporedivih transakcija' + 'uključuje računovodstvena pril'; 'asniva na troškovima utrošenih' + 'resursa u obavljanju navedenih'; 'aja. Ukoliko troškovi pružanja' + 'usluga ne prelaze 15% od ukupn'; 'ovački naziv koji se koriste u' + 'eksploataciji proizvoda, liste'; ', ili održavanje nematerijalne' + 'imovine. Ostali faktori koje s'; 'transfernih cijena sa cijenama' + 'utvrđenim po principu van dohv'; 'g obveznika u transakcijama sa' + 'povezanim licima sa cijenama u'."
+  ]
+}

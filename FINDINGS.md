@@ -514,7 +514,7 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **24** · reference to a deleted provision: **2** · repeated word: **1**
+Total: broken reference to another act: **1** · broken internal reference: **27** · reference to a deleted provision: **2** · repeated word: **1**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -537,6 +537,12 @@ broken internal reference: 4
 - LINT-00004 (probable, broken internal reference) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004`
 - LINT-00009 (probable, broken internal reference) čl. 281: “člana 58 stava 3” → čl. 58 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 58 has 2 paragraph(s) (numbered 1 to 2). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00009`
 
+### corpus/fbih/pravilnik-o-poreznim-prijavama
+
+broken internal reference: 1
+
+- LINT-00029 (certain, broken internal reference) čl. 15: “člana 16. stav (2) tačka a) ovog pravilnika” → čl. 16 st. 2. fbih/pravilnik-o-poreznim-prijavama čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihPravilnikOPoreznimPrijavama.lint_00029`
+
 ### corpus/fbih/ustav-federacije-bosne-i-hercegovine
 
 broken internal reference: 1 · reference to a deleted provision: 2
@@ -553,6 +559,18 @@ broken internal reference: 3
 - LINT-00020 (probable, broken internal reference) čl. 36: “stava 3. člana 16. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00020`
 - LINT-00021 (probable, broken internal reference) čl. 146: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00021`
 - LINT-00022 (probable, broken internal reference) čl. 187: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00022`
+
+### corpus/rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje
+
+broken internal reference: 1
+
+- LINT-00030 (probable, broken internal reference) čl. 4: “става 4. тачка 4) овог члана” → čl. 4 st. 4 tač. 4. rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje čl. 4 st. 4 prints no numbered points at any level, as lines or in its text, so it has no point 4. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOTransfernimCijenamaIMetodamaZaNjihovoUtvrdjivanj.lint_00030`
+
+### corpus/rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora
+
+broken internal reference: 1
+
+- LINT-00031 (probable, broken internal reference) čl. 4: “става 2. тачка 1) овог члана” → čl. 4 st. 2 tač. 1. rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora čl. 4 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOUslovimaNacinuIPostupkuOstvarivanjaPravaNaOporez.lint_00031`
 
 ### corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju
 

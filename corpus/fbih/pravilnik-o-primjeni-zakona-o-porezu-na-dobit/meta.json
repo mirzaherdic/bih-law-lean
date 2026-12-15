@@ -1,0 +1,22 @@
+{
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+  "source_urls": [
+    "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/cbc44-pravilnik-o-primjeni-zakona-o-porezu-na-dobit.pdf"
+  ],
+  "fetched_at": "2026-12-15T01:25:10Z",
+  "consolidated": true,
+  "articles": 126,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance under Zakon o porezu na dobit (FBiH) čl. 60 st. 1 (the enacting sentence of 88/16 as posted by the Tax Administration), October 2016 (Broj 05-02-6359/16); in force on the eighth day after publication (čl. 126).",
+    "Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF with a text layer, listed by its API (https://pufbih.ba/api/regulations/public/all, entry 'pravilnici'). It is not an official consolidation and was **not compared word by word** with the original and amending rulebooks (the Tax Administration posts them too, see source_urls); its consolidations of the tax laws misapplied some words (MH-291, MH-293). Gazette pages of Službene novine FBiH need a subscription. Footnotes of the PDF (which amending act changed a provision) are dropped by pdf_text.py.",
+    "Version: the Tax Administration's consolidation dated 3 June 2026, which lists 88/16 and eleven amending rulebooks to 39/26.",
+    "Forms printed after čl. 126 are not ingested.",
+    "Amendments: the gazette numbers are those the Tax Administration lists; the act lists of Službene novine FBiH 2016–2026 (gazette_toc.py, MH-74, checked 2026-12-15; issues 2018/090, 2019/059, 2019/061, 2022/004–005 list no act and were not checked) show exactly these eleven amending rulebooks and nothing later (36/24 is listed under the Government of FBiH as issuing body).",
+    "Dropped 4 line(s) of footnotes on the dates of the amending acts, which the source prints at the foot of a page and pdf_text.py leaves in the text: 1 Objavljen 17.05.2024.g. – stupio na snagu 25.05.2024.g. / 2 Objavljen 25.10.2024.g. – stupio na snagu 26.10.2024.g. / 3 Objavljen 20.12.2024.g. – stupio na snagu 21.12.2024.g. / 4 Objavljen 11.06.2025. godine – stupio na snagu 12.06.2025. godine 5 Objavljen 29.09.2025. godine – stupio na snagu 30.09.2025. godine 6 Objavljen 22.05.2026. godine – stupio na snagu 22.05.2026. godine.",
+    "Lines joined (a paragraph broken in the source, 18): 'i na njenom teritoriju odnosno' + 'dohodak ili prihod koji je na '; 'jesto stvarne uprave i nadzora' + 'poslovanja na teritoriju Feder'; 'inica iz člana 6. Zakona, čiju' + 'djelatnost na temelju člana 35'; 'odnim standardima financijskog' + 'izvještavanja (u daljnjem teks'; 'eviziji Federacije, usaglašeno' + 'stanje dugovanja i potraživanj'; 'govori predstavljaju bilo koji' + 'oblik ugovornog odnosa kojim n'; ' na ime amortizacije počinje u' + 'mjesecu u kojem je imovina s p'; ' stava (1) ovoga člana prihodi' + 'ostvareni na teritoriju Federa'; 'slučaju primljene odnosno date' + 'vrijednosti'; 'tem zaposlenih ili druge osobe' + 'koju je u tu svrhu angažirala '; 'romociju) koja je direktno ili' + 'nedirektno vezana za umjetničk'; ' 100 – stopa poreza po odbitku' + 'gdje je:'; 'e se ne može koristiti porezni' + 'gubitak kao umanjenje buduće p'; 'orezni obveznik mora navesti i' + 'obrazložiti razloge za izmjenu'; 'NPA ≥ NIA + NFA' + 'gdje je:'; 'ski broj, adresa (ulica, broj,' + 'općina/grad) telefon, e-mail, '; 'jednosti, prodajna ili tržišna' + 'vrijednost imovine i dokument '; 'to iznos kamate, iznos poreza,' + 'razlika kamate, naziv banke pr'."
+  ]
+}

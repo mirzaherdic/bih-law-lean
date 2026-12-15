@@ -1,0 +1,23 @@
+{
+  "title": "Pravilnik o poreznoj rezidentnosti",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 33/22, 89/22, 21/24",
+  "source_urls": [
+    "https://pufbih.ba/v1/public/upload/zakoni/b4848-7b55c-pravilnik-o-poreznoj-rezidentnosti-precisceni-21-24.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/6a572-pravilnik-o-poreznoj-rezidentnosti-33-22.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/37c2e-pravilnik-o-izmjenama-i-dopunama-pravilnika-poreznoj-rezidentnosti-89-22.pdf",
+    "https://pufbih.ba/v1/public/upload/zakoni/762a3-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-poreznoj-rezidentnosti-21-24.pdf"
+  ],
+  "fetched_at": "2026-12-15T01:25:12Z",
+  "consolidated": true,
+  "articles": 35,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance on tax residence (for the double taxation treaties and other purposes; Zakon o porezu na dohodak (FBiH) čl. 2, Zakon o porezu na dobit (FBiH)), April 2022 (Broj 05-02-2-2805/22); in force on the eighth day after publication, applied from 1 June 2022 (čl. 35). It repealed the Pravilnik o izdavanju potvrde o rezidentnosti (15/14; čl. 34).",
+    "Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF with a text layer, listed by its API (https://pufbih.ba/api/regulations/public/all, entry 'pravilnici'). It is not an official consolidation and was **not compared word by word** with the original and amending rulebooks (the Tax Administration posts them too, see source_urls); its consolidations of the tax laws misapplied some words (MH-291, MH-293). Gazette pages of Službene novine FBiH need a subscription. Footnotes of the PDF (which amending act changed a provision) are dropped by pdf_text.py.",
+    "The heading 'Član 7.' is missing from the source: the consolidated text, and the Tax Administration's copy of 33/22 (both its 'Bosnian' and 'Croatian' files), go from čl. 6 to the title of chapter III and the article title '(Određivanje rezidentnosti fizičkih lica)' and then to čl. 8. The heading 'Član 7.' is inserted above that article title (insert_before).",
+    "Cut at the end of čl. 35 (signature 'Broj 05-02-2-2805/22'): the consolidated text then prints the final article of an amending rulebook ('Član 4. (Stupanje na snagu)', signature 'Broj 05-02-2-2805-2/22, Marta 2024') and four annexes with instructions for the forms ZCOR-101, ZCOR-103, CON-108, CON-109; none is ingested, nor the forms.",
+    "Amendments: the gazette numbers are those the Tax Administration lists; the act lists of Službene novine FBiH 2016–2026 (gazette_toc.py, MH-74, checked 2026-12-15; issues 2018/090, 2019/059, 2019/061, 2022/004–005 list no act and were not checked) show 33/22, 89/22, 21/24 and nothing else of this title.",
+    "Lines joined (a paragraph broken in the source, 3): 'ade Godišnje prijave poreza na' + 'dohodak (Obrasca GPD-1051), te'; 'a rad ili obavlja nesamostalnu' + 'djelatnost ili u kojoj se pret'; 'na uprava će utvrditi pravo na' + 'povrat rješenjem i dostaviti p'."
+  ]
+}
