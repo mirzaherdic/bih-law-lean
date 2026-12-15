@@ -281,6 +281,49 @@ consolidated texts, the Government of FBiH's old register (2002, 2006), the Brč
 Runner note: `gazette_toc.py` caches whole-issue PDFs of issues whose page lists no act (about 0.5 GB for 2014–2026);
 /tmp has a per-user quota on the runner, so give `--cache` a directory on the home disk.
 
+## Public procurement bylaws (MH-111)
+
+Roadmap phase 4, public procurement sweep, stage 1b. Recipe: `scripts/corpus/procurement_bylaws.py`. The state Zakon o
+javnim nabavkama is the one procurement law for every level, so its bylaws (of the Council of Ministers and of the
+Agencija za javne nabavke BiH) are state acts that bind FBiH, RS and Brčko too; the entities and Brčko District have no
+procurement bylaws of their own. Listed from the act lists of Službeni glasnik BiH 2014–2026 (`gazette_toc.py --match
+NABAV --match AUKCIJ --match DIREKTN --match TENDERSK --match PONUDJAC --match UGOVORN`, read 2026-12-15, cache of
+MH-110), and from the cached issue pages by issuing body (Agencija za javne nabavke, Ured za razmatranje žalbi) and by
+the words PREFERENCIJAL, GARANCIJ, ZAPISNIK, ANEKS. Texts: the free act pages on sluzbenilist.ba; the Uputstvo za
+pripremu modela tenderske dokumentacije i ponuda (90/14) from the free PDF of issue 90/14, as its act page holds no text.
+The Agency's own site (javnenabavke.gov.ba, 'Legislativa') is an Angular app whose document list loads from an API
+(`api.javnenabavke.gov.ba/Api/Documents/GetList`) that returned 404 to a direct request and nothing to a headless
+browser; Wayback captures of its old folders (`/legislativa/podzakonskaakta/pravilnici/`, `…/upustva/`, `…/odluke/`,
+2015–2024) hold PDFs of the older bylaws only. Not used.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o postupku direktnog sporazuma (Agency) | 90/14 | **Ingested** (9 articles); not adapted to 59/22 (čl. 2, 4, 7 against the law's čl. 87 st. 3, 18 st. 3, 90 st. 5; see meta.json) |
+| Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora (Agency) | 90/14 | **Ingested** (8); forms not ingested |
+| Uputstvo o načinu vođenja zapisnika o otvaranju ponuda (Agency) | 90/14 | **Ingested** (3); form not ingested |
+| Uputstvo za pripremu modela tenderske dokumentacije i ponuda (Agency) | 90/14, 20/15 | **Ingested** (22) from the issue PDF; 20/15 changes only annexes; annexes not ingested |
+| Uputstvo o uslovima i načinu objavljivanja obavještenja i dostavljanja izvještaja o postupcima javnih nabavki na Portalu javnih nabavki (Agency) | 80/22 | **Ingested** (15); replaced the e-Nabavke instruction 90/14, 53/15 |
+| Uputstvo o uslovima i načinu na koji sektorski ugovorni organ dodjeljuje ugovore povezanom preduzeću, … (Council of Ministers) | 97/14 | **Ingested** (9) |
+| Pravilnik o uspostavljanju i radu komisije za nabavke (CoM) | 103/14, 49/23 | **Ingested** (10), 49/23 applied |
+| Pravilnik o postupku dodjele ugovora o uslugama iz Aneksa II. Zakona o javnim nabavkama (CoM) | 2/23 | **Ingested** (10); replaced 66/16 (which replaced 104/14) |
+| Pravilnik o uslovima i načinu korištenja e-aukcije (CoM) | 80/23 | **Ingested** (14); replaced 66/16 |
+| Pravilnik o praćenju postupaka javnih nabavki (CoM) | 72/16 | **Ingested** (19) |
+| Pravilnik o obuci službenika za javne nabavke (CoM) | 8/18, 31/23 | **Ingested** (14), 31/23 applied; programme and annexes not ingested |
+| Pravilnik o provođenju zajedničke nabavke, centralizovane nabavke i uspostavljanju centralnog nabavnog organa (CoM) | 29/24 | **Ingested** (11); replaced 55/15 |
+| Pravilnik sa popisom ugovornih organa po kategorijama koji su obavezni primjenjivati Zakon o javnim nabavkama (Agency) | 21/15 | Not ingested (follow-up issue): act page `/page/akt/tXePZOSOei4=` |
+| Odluka o korištenju Jedinstvenog rječnika javnih nabavki (CoM) | 54/15 | Not ingested (follow-up): act page `/page/akt/MwIfqiKVohz4nh78h77A4=`, mostly the vocabulary (CPV) table |
+| Pravila o postupku registracije korisnika na Portalu javnih nabavki (Agency) | 30/23 | Not ingested (follow-up): `/page/akt/PDBHxMohz4nh78h77ed1Q=` |
+| Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u BiH (CoM) | 65/23 | Not ingested (follow-up): `/page/akt/AXXK0ohz4nh78h77CGvdA=` |
+| Odluka o obliku izjave o ispunjenosti uslova iz člana 50. stav (1) …; … iz člana 51. stav (1) … (CoM, two decisions) | 3/23 | Not ingested (follow-up): `/page/akt/XLoJKSFIpqE=`, `/page/akt/ZJkLqohz4nh78h77m53so=`; mainly the form of a statement |
+| Odluka o obaveznoj primjeni preferencijalnog tretmana domaćeg (CoM) | 103/14, 83/16, 54/19, 34/20 | Not ingested: the last decision (34/20) ceased to apply on 1. 6. 2021 (its čl. 2; adopted for the COVID-19 period); no later one in the act lists |
+| Uputstvo … u informacionom sistemu 'E-nabavke'; Pravilnik … Aneksa II. Dio B; Pravilnik o uslovima i načinu korištenja e-Aukcije; Pravilnik o provođenju postupka zajedničke nabavke i osnivanje CNO | 90/14, 53/15; 104/14, 66/16; 66/16; 55/15 | Repealed by the acts above; not ingested |
+| Pravilnik o uslovima nabavke i načinu korištenja službenih vozila u institucijama BiH (CoM) | 26/14 … 34/23, 84/23 | Not a bylaw of the procurement law (vehicles of state institutions); not ingested |
+| Odluke o izuzeću od primjene odredbi Zakona o javnim nabavkama; Strategija javnih nabavki 2024–2028 | 90/17, 91/17, 48/19; 29/24 | Individual decisions and a policy document; not ingested |
+
+No act of the Ured za razmatranje žalbi appears in the act lists 2014–2026. Implementing acts of the concession laws
+(e.g. the state Pravilnik o registru ugovora o koncesijama 55/12 and the Commission's Poslovnik 75/06, found by MH-305)
+were not surveyed here; they are in the follow-up issue.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
