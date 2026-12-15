@@ -12,23 +12,28 @@
                   no amending act.
   brcko-banks     Zakon o bankama u Brčko distriktu Bosne i Hercegovine (5/03): the Assembly's PDF from its register,
                   with 19/07 and 3/22 (same folder) applied by amend.py.
+  state-cbbh      Zakon o Centralnoj banci Bosne i Hercegovine (state, 1/97; MH-319): the Central Bank's ten chapter PDFs
+                  (cbbh.ba, 'Zakonska regulativa'), the original text, with 29/02, 8/03, 13/03 and its correction 14/03,
+                  9/05 and 76/06 (PDFs of the same page) applied by amend.py.
 
 Not ingested here (corpus/SOURCES.md, 'Banking and AML laws (MH-117)', and the follow-up issues): the RS Zakon o bankama
 Republike Srpske and Zakon o Agenciji za bankarstvo Republike Srpske (rs_banking.py, MH-318: Assembly texts checked against
-gazette pages, as the RS tax laws are), the state Zakon o Centralnoj banci Bosne i Hercegovine (1/97 and six amending acts, on the Central
-Bank's site) and the Brčko Zakon o sprečavanju pranja novca 14/03 (its PDF's text layer drops č, ć, š, ž, đ).
+gazette pages, as the RS tax laws are) and the Brčko Zakon o sprečavanju pranja novca 14/03 (its PDF's text layer drops č, ć,
+š, ž, đ).
 
 The build is procurement.py's (build_act): the page is cut between "start" and "end", split into articles, and each
 amending act's edits (scripts/corpus/amendments/<jurisdiction>-<slug>.json) are applied, every inserted text looked up
 in the amending act's page. --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
 import argparse
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tax import brcko_page, brcko_url  # noqa: E402
 import fbih_register  # noqa: E402
+import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
 
 SL = "https://www.sluzbenilist.ba/page/akt/"
@@ -122,6 +127,157 @@ BRCKO_BANKS_NOTES = [
     "position ('stava 1 ovog člana').",
 ]
 
+CBBH = "https://www.cbbh.ba/content/DownloadAttachment/?id={}&langTag=bs"
+CBBH_PAGE = "https://www.cbbh.ba/Content/Read/14?lang=bs"
+CBBH_INDEX = "245d2787-f56e-4ad7-8e2a-bedb14e5e298"
+CBBH_CHAPTERS = [   # 'Poglavlje I' … 'Poglavlje X' on the Central Bank's page, in order
+    "6fd90820-4d04-4f05-8fd4-c547b4c6e739", "29b362d0-7bc4-415b-a226-47c996162e0f", "09ce87ff-cc59-478f-9062-ab2319de8b3d",
+    "401b9ee3-2c37-44db-b89f-4db44949bdc9", "d58d36cb-8725-42a9-812e-7830da3954db", "7148eb1e-88fd-4c29-bcd6-db24184463c5",
+    "169cb5fa-dfdc-4c7d-b4e0-28b91d8ac86e", "65b9f1f2-15ea-486b-a313-d4caaf3d0de8", "acea8ae7-af51-46bc-aa36-bfa364da7202",
+    "894c4384-330f-49f0-97eb-e6948c0eb186",
+]
+CHAPTER_LINE = re.compile(r"POGLAVLJE [IVX]+")
+# Lines of one paragraph the chapter PDFs break (pdf_text.py keeps them apart): joined to the line above with a space.
+CBBH_JOINS = [
+    "“Centralna banka Bosne i Hercegovine”. Svaka glavna jedinica",     # čl. 1 st. 4, after 'riječima:'
+    "“Centralna banka Bosne i Hercegovine”, te nazivom",                # čl. 1 st. 4
+    "revizora;",                                                        # čl. 64 st. 1 tač. a
+    "uključujući dionice bilo koje finansijske institucije",            # čl. 67 st. 1 tač. c
+    "vlasništva u finansijskom, trgovačkom",                            # čl. 67 st. 1 tač. c
+    "službenika, odnosno za slične potrebe",                            # čl. 67 st. 1 tač. d
+]
+# List items the PDFs print on the line of the item before: put on a line of their own.
+CBBH_SPLITS = ["(b) Ostali osnovni zadaci", "(c) osoba predložena da bude udaljena", "(F) sve terminske kupovine"]
+
+
+def cbbh_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
+    """The law's text from the Central Bank's chapter PDFs, chapter titles taken out (cbbh_fix puts them in "part")."""
+    raw_dir = procurement.folder(act) / "raw"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+
+    def get(name: str, guid: str) -> bytes:
+        path = raw_dir / name
+        if not offline:
+            path.write_bytes(labour_bylaws.fetch(CBBH.format(guid)))
+        return path.read_bytes()
+
+    index = labour_bylaws.text_lines(act, get("index.pdf", CBBH_INDEX))
+    lines: list[str] = []
+    for n, guid in enumerate(CBBH_CHAPTERS, 1):
+        lines += labour_bylaws.text_lines(act, get(f"chapter-{n:02d}.pdf", guid))
+    chapters, out, i = {}, [], 0
+    while i < len(lines):
+        if CHAPTER_LINE.fullmatch(lines[i]):
+            number = re.fullmatch(r"Član (\d+)\.", lines[i + 2])
+            if not number:
+                raise SystemExit(f"cbbh: no article under {lines[i]!r}")
+            chapters[f"čl. {number.group(1)}"] = f"{lines[i]} - {lines[i + 1]}"
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    for first in CBBH_JOINS:
+        hits = [k for k, line in enumerate(out) if k and line.startswith(first)]
+        if len(hits) != 1:
+            raise SystemExit(f"cbbh: join {first!r} matches {len(hits)} lines")
+        out[hits[0] - 1:hits[0] + 1] = [out[hits[0] - 1] + " " + out[hits[0]]]
+    for item in CBBH_SPLITS:
+        hits = [k for k, line in enumerate(out) if " " + item in line]
+        if len(hits) != 1:
+            raise SystemExit(f"cbbh: split {item!r} matches {len(hits)} lines")
+        out[hits[0]:hits[0] + 1] = out[hits[0]].split(" " + item, 1)
+        out[hits[0] + 1] = item + out[hits[0] + 1]
+    act["_chapters"], act["_index"] = chapters, index
+    notes = [
+        "Lines of one paragraph that the chapter PDFs break joined with a space (" + str(len(CBBH_JOINS)) + "×): "
+        + "; ".join(repr(first[:40]) for first in CBBH_JOINS) + ".",
+        "List items printed on the line of the item before them put on a line of their own: "
+        + "; ".join(repr(item) for item in CBBH_SPLITS) + " (čl. 2 st. 4, čl. 11 st. 2, čl. 31 st. 2).",
+    ]
+    return out, notes
+
+
+def cbbh_fix(act: dict, articles: list[dict]) -> list[str]:
+    """Chapter titles into "part"; the article titles compared with the index PDF."""
+    part = None
+    for a in articles:
+        part = act["_chapters"].get(a["article"], part)
+        if part is None:
+            raise SystemExit(f"cbbh: {a['article']} is in no chapter")
+        a["part"] = part
+    index = " ".join(act["_index"])
+    titles = dict(re.findall(r"Član (\d+)\. (.+?)(?= Član \d+\.| Poglavlje | ?$)", index))
+    if len(titles) != len(articles):
+        raise SystemExit(f"cbbh: index lists {len(titles)} articles, the chapters {len(articles)}")
+    differ = [f"{a['article']} {a['heading']!r} (index: {titles[a['article'][4:]]!r})" for a in articles
+              if a["heading"] != titles[a["article"][4:]]]
+    return ["The article titles were compared with the index PDF ('INDEX', headed 'OBJAVLJEN: («Službeni glasnik BiH», "
+            "1/97)'); the chapter PDFs' titles are kept where they differ: " + "; ".join(differ) + "."
+            if differ else "The article titles agree with the index PDF."]
+
+
+CBBH_NOTES = [
+    "Law of the Parliamentary Assembly of BiH, Službeni glasnik BiH 1/97; it set up the Central Bank as a currency board "
+    "(čl. 1, 31). The Central Bank's note under the text: published in 1/97, in force on 20 June 1997 (čl. 76: the eighth "
+    "day after its adoption by the Parliamentary Assembly).",
+    "Text: the Central Bank of BiH's page 'Zakonska regulativa' (cbbh.ba, /Content/Read/14?lang=bs), which posts the law as "
+    "ten chapter PDFs (text layer, Bosnian) and an index PDF headed 'Zakon o Centralnoj banci Bosne i Hercegovine OBJAVLJEN: "
+    "(«Službeni glasnik BiH», 1/97)'; the Central Bank's copy, not a gazette page (Službeni glasnik BiH before 2009 has no "
+    "free act text, and its PDF editions need a subscription). Not compared with the gazette page of 1/97.",
+    "The chapter text is the original 1/97, with no amendment worked in: čl. 2 st. 3 tač. a still has 'po kursu 1 prema 1 u "
+    "odnosu na njemačku marku' (29/02 čl. 1), čl. 10 'Državnog savjeta' (29/02 čl. 2), čl. 20 the old st. 4 and 'Glavni "
+    "kontrolor' (29/02 čl. 3, 9/05 čl. 3), čl. 25 st. 1 the Deutsche Mark equivalent (29/02 čl. 4), čl. 32 one KM for one "
+    "Deutsche Mark (29/02 čl. 6), čl. 36 st. 1 'između 10 i 15%' (29/02 čl. 9), čl. 38 st. 3–6 and čl. 74 tač. j (deleted "
+    "by 29/02 čl. 10, 11), čl. 3 'određeno zakonom' (14/03), čl. 64 st. 2 'deset radnih dana' (76/06 čl. 3).",
+    "Not an official consolidated text (none was found on the Central Bank's or another official site): 1/97 with these "
+    "amending acts applied by scripts/corpus/banking.py (amend.py), each from its PDF on the same page of the Central Bank: "
+    "Zakon o izmjenama i dopunama Zakona o Centralnoj banci Bosne i Hercegovine 29/02 (Parliamentary Assembly, 1 August and "
+    "5 September 2002; in force 20 October 2002 by the Central Bank's note); Zakon o dodatnim izmjenama i dopunama 8/03 "
+    "(enacted by the High Representative's Decision 118/03 of 7 March 2003, in force at once, 'na privremenoj osnovi dok ga "
+    "Parlament Bosne i Hercegovine ne usvoji u istom obliku'); Zakon o izmjenama i dopunama 13/03 (22 and 23 April 2003) with "
+    "its Ispravka 14/03 (27 May 2003); Zakon o izmjenama i dopunama 9/05 (18 and 22 February 2005); Zakon o izmjenama 76/06.",
+    "32/07: the act list of Službeni glasnik BiH 32/07 (30. 4. 2007; gazette_toc.py --match 'CENTRALNOJ BANCI', MH-319) "
+    "lists 'ZAKON O USVAJANJU ZAKONA O DODATNIM IZMJENAMA I DOPUNAMA ZAKONA O CENTRALNOJ BANCI BOSNE I HERCEGOVINE "
+    "(\"SLUŽBENI GLASNIK BIH\", BR. 1/97 I 29/02)' of the Parliamentary Assembly: the adoption of the High Representative's "
+    "8/03 law, which his decision kept in force until the Parliament adopted it 'u istom obliku, bez izmjena i dopuna i bez "
+    "dodatnih uslova'. Its text was not found on a free official site (the issue has no free act text; the Central Bank does "
+    "not post it), so it is not read: the text here assumes it adopted 8/03 unchanged, as that decision requires.",
+    "76/06: the Central Bank's PDF is the proposal's wording followed by its 'Obrazloženje' (no date, number or signatures); "
+    "only the text from 'ZAKON O IZMJENAMA' to its čl. 4 is used, and that wording was not compared with the gazette.",
+    "Readings: 29/02 čl. 4 deletes 'ekvivalentno iznosu 25 miliona njemačkih maraka' from čl. 25 st. 1, which reads 'što je "
+    "ekvivalentno iznosu od dvadeset pet miliona njemačkih maraka': that clause is deleted (9/05 čl. 4 later replaced the "
+    "whole paragraph). 29/02 čl. 9 quotes the sentence of čl. 36 st. 5 it replaces as '… za još jednu sedmicu Centralna "
+    "banka …'; the chapter PDF prints '… za još jednu semicu, Centralna banka …'; that sentence is replaced. 29/02 čl. 6 "
+    "prints the new text of čl. 32 without a closing full stop ('… 1,955830 konvertibilnih maraka”.') and with 'eura,odnosno'; "
+    "kept as printed. 8/03 čl. 1 adds point 'g (i)' after point g of čl. 2 st. 3 (its quotation is not closed in the PDF; the "
+    "point is read to its end, '… u navedenim zakonima.'); 8/03 čl. 2 adds st. 6–8 to čl. 36, which then had five. 14/03 "
+    "puts a new čl. 1 before 13/03 čl. 1 (čl. 3: 'ovim' after 'određeno') and renumbers the rest; 13/03 čl. 1 (now čl. 2) "
+    "replaces 'između 10 i' with 'do' in čl. 36 st. 1, which by then read 'između 10 i 20%' (29/02). 9/05 čl. 2 replaces "
+    "'Glavnog kontrolora' in čl. 7 tač. h with 'Glavni interni revizor', in the nominative, as printed (the sentence then reads "
+    "'imenovanje Viceguvernera i Glavni interni revizor Centralne banke'); 9/05 čl. 3 replaces 'Glavni kontrolor' 'u "
+    "odgovarajućem padežu' in čl. 20 and the whole text: 'Glavni kontrolor' (also the title of čl. 20), 'Glavnog "
+    "kontrolora', and the lower-case 'glavnog kontrolora', 'glavnom kontroloru' that 29/02 čl. 3 wrote into čl. 20 st. 4, "
+    "which became 'glavnog internog revizora', 'glavnom internom revizoru'. 9/05 čl. 4 replaces the whole of čl. 25 st. 1, "
+    "so its second sentence on the authorised capital ('Odobreni kapital …') is gone. 76/06 čl. 3 replaces čl. 64 st. 2: "
+    "the first of two paragraphs that 1/97 numbers '2.' (the second, on publication, is kept with its printed number).",
+    "Provisions of the amending acts that are not edits of the law, and so not in the text: 29/02 čl. 13, 8/03 čl. 3, 13/03 "
+    "čl. 3 (as renumbered), 9/05 čl. 10 and 76/06 čl. 4 (entry into force); 9/05 čl. 9 (the 2004 profit to be distributed "
+    "under the new čl. 27 by 28 February 2005; it cites 'član 17. Zakona', which has to be read as čl. 27).",
+    "Amendments: the act lists of Službeni glasnik BiH (gazette_toc.py --match 'CENTRALNOJ BANCI', 2000–2026 in MH-117, "
+    "2007–2026 again in MH-319, read 2026-12-15) list no act amending this law after 32/07, only decisions of the Council of "
+    "Ministers on escrow accounts at the Central Bank (2007–2008); the Central Bank's page lists none after 76/06. Issues "
+    "whose page lists no act and whose PDF was not conclusive are not covered: 2007/017, 025, 093; 2011/003; 2013/016; "
+    "2014/088, 091; 2015/015, 047, 049, 064, 066; 2016/027, 050, 073; 2017/031, 061, 063, 065; 2018/073; 2019/018, 031, 047, "
+    "049, 051, 057, 058, 067, 071; 2020/003, 005, 009, 011, 019, 037, 042, 050; 2021/037, 055, 072; 2022/002, 007, 009, 020, "
+    "032, 034, 036, 048, 052, 058, 061, 063, 083, 088; 2023/033, 067, 069, 073, 089; 2024/001, 030, 045, 076; 2025/019, 027, "
+    "055, 061, 080; 2026/001, 005.",
+    "Kept as published: typing slips of the Central Bank's copy ('Predsjednišvo' čl. 11, 'člnova' in the title of čl. 12, "
+    "'monetatrnu' čl. 2, 'Centrana' čl. 74, 'semicu' replaced as above) and of the amending acts ('paodrazumijevaju', "
+    "'naiconalne' in čl. 75a, 'ukupog' čl. 27, 'pozajmljena sredstava' čl. 36); the references 'u članu 2. stav a. tačka "
+    "3.' (čl. 2, 7) for čl. 2 st. 3 tač. a. The title of chapter X is 'Različiti propisi' in its PDF, 'RAZLIČITE ODREDBE' in "
+    "the index and 'Razne odredbe' on the Central Bank's page; the chapter PDF's is kept.",
+]
+
 ACTS = {
     "state-aml": {
         "jurisdiction": "state",
@@ -185,6 +341,30 @@ ACTS = {
         ],
         "also": [brcko_page(BRCKO_BANKS)],
         "notes": BRCKO_BANKS_NOTES,
+    },
+    "state-cbbh": {
+        "jurisdiction": "state",
+        "slug": "zakon-o-centralnoj-banci-bosne-i-hercegovine",
+        "title": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "url": CBBH.format(CBBH_CHAPTERS[0]),
+        "urls": [CBBH.format(guid) for guid in CBBH_CHAPTERS],
+        "read": cbbh_read,
+        "fix": cbbh_fix,
+        "start": "Član 1.",
+        "end": "Predsjedavajući",
+        "layout": {"numbered_paragraphs": True, "title_below": True},
+        "amendments": [
+            {"act": "29/02", "file": "29-02.pdf", "url": CBBH.format("9d6a5351-7963-4046-b9af-a3578fb82e1f")},
+            {"act": "8/03", "file": "8-03.pdf", "url": CBBH.format("5cb5e8dc-5bdc-4bca-8fb7-7e18301b79ec")},
+            {"act": "14/03", "file": "14-03.pdf", "url": CBBH.format("df10aaf0-dab4-4d15-98ea-b5acf3d58911")},
+            {"act": "13/03", "file": "13-03.pdf", "url": CBBH.format("573a4823-4b1b-45ba-a318-b19c8ffa24fa")},
+            {"act": "9/05", "file": "9-05.pdf", "url": CBBH.format("e759c990-50b9-4e79-9d48-15c3051ef20a")},
+            {"act": "76/06", "file": "76-06.pdf", "url": CBBH.format("0143eb30-61cf-4dbb-be0e-96dd2450ab18"),
+             "start": "ZAKON O IZMJENAMA", "end": "Ovaj zakon stupa na snagu"},
+        ],
+        "also": [CBBH.format(CBBH_INDEX), CBBH_PAGE],
+        "notes": CBBH_NOTES,
     },
 }
 
