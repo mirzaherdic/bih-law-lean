@@ -550,6 +550,13 @@ def fix_articles(act: dict, articles: list[dict]) -> list[str]:
         articles[i - 1]["paragraphs"].append(sentence)
         notes.append(f"The last paragraph of {articles[i - 1]['article']} ({sentence[:40]!r} …) has no full stop and "
                      f"stands right above the title of {ident}; it is kept as that paragraph, not as part of the title.")
+    for ident in act.get("heading_from_paragraph", []):   # a title printed without its opening parenthesis (MH-117)
+        a = next(a for a in articles if a["article"] == ident)
+        if a.get("heading") or not a["paragraphs"][0].endswith(")") or a["paragraphs"][0].startswith("("):
+            raise SystemExit(f"{act['slug']}: {ident} has no unparenthesised title line: {a['paragraphs'][0][:60]!r}")
+        a["heading"] = a["paragraphs"].pop(0)
+        notes.append(f"{ident}: its title is printed without the opening parenthesis ({a['heading']!r}); kept as "
+                     f"printed, as the article's heading, not as a paragraph.")
     if act.get("items_in_parentheses"):   # list items "(1) …" in an act whose paragraphs are not numbered
         joined = []
         for a in articles:
@@ -569,7 +576,12 @@ def fix_articles(act: dict, articles: list[dict]) -> list[str]:
 
 
 def build(key: str, offline: bool) -> None:
-    act = ACTS[key]
+    build_act(ACTS[key], offline)
+
+
+def build_act(act: dict, offline: bool) -> None:
+    """Splits the act's page, applies its amending acts and writes articles.jsonl and meta.json (also banking.py)."""
+    key = act["slug"]
     lines, notes = prepare(act, reader(act)(labour_bylaws.source(act, offline)))
     articles = split_articles(lines, **act.get("layout", {}))
     problems = check_sequence(articles)

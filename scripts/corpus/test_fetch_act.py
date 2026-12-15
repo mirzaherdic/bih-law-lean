@@ -63,6 +63,14 @@ class SplitTest(unittest.TestCase):
         self.assertEqual((articles[2]["part"], articles[2]["section"]),
                          ("II. UTVRĐIVANJE DOHOTKA / B. Dohodak od samostalne djelatnosti", "1. Porezna osnovica"))
 
+    def test_section_title_with_cyrillic_je(self):
+        # FBiH Zakon o bankama 27/17 on the Government's register types "Odjelјak" with the Cyrillic "ј" (MH-117)
+        lines = ["POGLAVLJE II - OSNIVANJE", "Odjelјak A. Osnivački akt i statut", "Član 1.", "(1) Prvi stav.",
+                 "Odjelјak B. Izdavanje dozvole za rad", "Član 2.", "(1) Drugi stav."]
+        articles = fetch_act.split_articles(lines)
+        self.assertEqual(articles[0]["paragraphs"], ["(1) Prvi stav."])
+        self.assertEqual(articles[1]["part"], "POGLAVLJE II - OSNIVANJE / Odjelјak B. Izdavanje dozvole za rad")
+
     def test_docx_cyrillic(self):
         raw = docx(["ЗАКОН", "Члан 1.", "(1) Први став.", "(2) Други став.", "Члан 2.", "Овај закон ступа на снагу."])
         articles = fetch_act.split_articles(fetch_act.lines_of(raw, "a.docx", ""))

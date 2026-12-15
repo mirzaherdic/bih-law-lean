@@ -421,6 +421,27 @@ only two besides 79/18. **None of the five was ingested: no free official text w
 | rs | Rulebooks for transport and communications (1.3), communal services, waste and protected areas (1.5) and sport (1.6) | not known | none found | Not ingested: neither text nor gazette number found |
 | rs | Amendments of 79/18 (MH-308's rulebook) | — | The Ministry of Energy and Mining's folder on vladars.net (captures to 27. 11. 2025) holds none; the Commission's 2024 report cites it as the 'последњим Правилником' and its calls cite 79/18 alone | No amendment found; one cannot be excluded |
 
+## Banking and AML laws (MH-117)
+
+Roadmap phase 4, banking and AML sweep, stage 1: the laws on banks and banking agencies, the state AML law and the Central Bank
+law (the bylaws are MH-118). Recipe: `scripts/corpus/banking.py`. Searched on 2026-12-15: the act lists of Službeni glasnik BiH,
+Službene novine FBiH and Službeni glasnik Republike Srpske 2000–2026 (`gazette_toc.py --match PRANJ --match "CENTRALNOJ BANCI"
+--match "O BANKAMA" --match "AGENCIJI ZA BANKARSTVO"`), the Government of FBiH's registers (old 2017–2018, new 2019–2026), the
+National Assembly of RS's list of adopted laws (`combine=bankama`, `Agenciji za bankarstvo`, `pranja novca`, `Centralnoj banci`),
+the Brčko Assembly's register and the Central Bank's site. AML is a state matter since the Zakon o sprečavanju pranja novca 29/04:
+the FBiH law 8/00 was repealed by 70/04 and the RS law by 41/05 (act lists); the Brčko law 14/03 is still in the Assembly's register.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti (13/24) | sluzbenilist.ba act page `/page/akt/2ekHY3XoeXY=` (free HTML); repealed 47/14, 46/16 (čl. 104) | **Ingested** |
+| state | Zakon o Centralnoj banci Bosne i Hercegovine (1/97, 29/02, 8/03, 13/03, ispravka 14/03, 9/05, 76/06, 32/07) | Službeni glasnik BiH before 2009 has no free act text. The Central Bank (cbbh.ba, 'Zakonska regulativa', `/Content/Read/14`; files `/content/DownloadAttachment/?id=<guid>&langTag=bs`, which answer 403 without a browser User-Agent) posts the law in ten chapter PDFs plus an index ('OBJAVLJEN: Službeni glasnik BiH 1/97'; whether amendments are worked in is not stated) and the amending acts 29/02, 8/03, 13/03, 14/03, 9/05, 76/06 as PDFs; 32/07 (the Parliamentary Assembly's adoption of the HR's 8/03 law) is in the act lists only | **Not ingested**: needs hand consolidation and a check of the chapter text against 1/97; filed as MH-319 |
+| fbih | Zakon o bankama (27/17, 22/25, dopuna 2026) | Government of FBiH, old register `2017/zakoni/12b.html` (Bosnian; 'lj'/'nj' often typed with the Cyrillic 'ј'; section titles 'Odjelјak' so typed, read by `fetch_act.py` since MH-117); 22/25 and the Zakon o dopuni of 2026 on the new register (`/bs/18-zakon-o-izmjenma-i-dopunama-zakona-o-bankama`, `/bs/19-zakon-o-dopuni-zakona-o-bankama`; UTF-8 pages that declare their charset late, read by `fbih_register.decode` since MH-117). 27/17 repealed the earlier law 39/98 … 66/13 (čl. 253) | **Ingested**, 22/25 and 2026 applied (46 edits) |
+| fbih | Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine (75/17) | Government of FBiH, old register `2017/zakoni/18.html`; repealed the law 9/96 … 77/12 (čl. 53) | **Ingested** |
+| rs | Zakon o bankama Republike Srpske (4/17, 19/18, 54/19, 63/24, 45/25) | National Assembly adopted texts (ZIP per law): the law (page says 3/17), `zakon-o-izmjeni-zakona-o-bankama-republike-srpske` (54/19), `zako-o-dopuni-zakona-o-bankama-republike-srpske` (63/24), `zakon-o-izmjenama-i-dopunama-zakona-o-bankama-republike-srpske-0` (45/25); the list does not show 19/18 (the act lists show the Ispravka Zakona o bankama 19/18; the law itself is 4/17 of 17 January 2017); the 2013 amending law 59/13 belongs to the earlier law 44/03 | **Not ingested**: hand consolidation and gazette-page checks (as `rs_tax.py`); filed as MH-318 |
+| rs | Zakon o Agenciji za bankarstvo Republike Srpske (59/13, 4/17) | National Assembly adopted texts: `zakon-o-agenciji-za-bankarstvo-republike-srpske` (59/13), `zakon-o-izmjenama-i-dopunama-o-agenciji-za-bankarstvo-republike-srpske` (page says 3/17) | **Not ingested**: filed with the RS bank law (MH-318) |
+| brcko | Zakon o bankama u Brčko distriktu Bosne i Hercegovine (5/03, 19/07, 3/22) | Assembly register, folder 'Zakon o bankama Brc--ko Distrikta BiH': PDFs of 5/03, 19/07 and 3/22 (text layer); 5/03 repealed the Zakon o bankama Brčko distrikta of 2000 (also in Službeni glasnik BiH 28/00) | **Ingested**, 19/07 and 3/22 applied (11 edits) |
+| brcko | Zakon o sprečavanju pranja novca u Brčko distriktu Bosne i Hercegovine (14/03) | Assembly register, folder 'Zakon o sprec--avanju pranja novca': one PDF (14/03) whose text layer drops č, ć, š, ž, đ and Č ('O SPRE AVANJU PRANJA NOVCA'), so it cannot be split as text; whether it still applies beside the state law 13/24 is not settled by any text read | **Not ingested**: filed as MH-320 |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

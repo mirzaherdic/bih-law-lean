@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o bankama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+    "https://fbihvlada.gov.ba/bs/18-zakon-o-izmjenma-i-dopunama-zakona-o-bankama",
+    "https://fbihvlada.gov.ba/bs/19-zakon-o-dopuni-zakona-o-bankama",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12hr.html"
+  ],
+  "fetched_at": "2026-12-15T20:48:18Z",
+  "consolidated": false,
+  "articles": 255,
+  "notes": [
+    "Law of the Parliament of FBiH, Službene novine Federacije BiH 27/17; in force on the eighth day after publication (čl. 254).",
+    "Text: the Government of FBiH's register of laws (fbihvlada.gov.ba, 'Hronološki registar zakona' 2017, /bosanski/zakoni/2017/zakoni/12b.html, Bosnian; Croatian 12hr.html), the Government's copy of the text as published, not a gazette page. 'lј' and 'nј' are written with the Cyrillic 'ј' (U+0458) in many words of the page ('upravlјanje', 'dalјem', 'slјedeće'), as published; kept, as in the Zakon o javnim nabavkama (59/22).",
+    "Not an official consolidated text: 27/17 with the Zakon o izmjenama i dopunama Zakona o bankama, Službene novine Federacije BiH 22/25 (Parliament of FBiH: House of Representatives 26 February 2025, House of Peoples 20 March 2025; ukaz of 25 March 2025; in force on the eighth day after publication, čl. 23; čl. 22 gives banks six months to comply) and the Zakon o dopuni Zakona o bankama, Službene novine Federacije BiH 59/26 (5 August 2026; House of Representatives 11 and 12 March 2026, House of Peoples 19 May 2026; ukaz of 31 July 2026; in force the day after publication, čl. 2) applied by scripts/corpus/banking.py (amend.py). Both are taken from the Government's new register (fbihvlada.gov.ba/bs/, 'Hronološki registar zakona' 2025 item 18 and 2026 item 19, the latter without its gazette number); the issue numbers and dates are from the act lists of Službene novine FBiH (gazette_toc.py: 22/25 of 26 March 2025, 59/26 of 5 August 2026, both with the ukaz). 59/26 itself cites the law as '27/17 i 22/25'.",
+    "22/25 čl. 2 (partial transposition of Directive 2019/878, and how directives are cited), čl. 22 and čl. 23 are provisions of the amending act itself, not edits of the law, and are not in the text.",
+    "Readings of 22/25: the paragraphs and points it renumbers ('Dosadašnji st. (5) do (9) postaju st. (6) do (10)', čl. 27; čl. 70, 81, 144; points of čl. 81 st. 1 and čl. 138 st. 1) are relabelled; references to them that it does not change are kept as printed, so they now point one paragraph short: čl. 27 st. (3) and (6) cite 'stava (9)' (now st. (10)), st. (8) 'stava (6)' (now (7)), st. (9) 'st. (1), (2), (4) i (5)' (the old (5) is now (6)); the penal provision čl. 240 cites 'članom 27. stav (5)', 'stav (6)' and 'članom 70. stav (8)' (now (6), (7) and (9)). Whether these mean the old or the renumbered paragraphs is a reading for the norm extraction. čl. 10 prints the new paragraph of čl. 81 as '13) Okolišni …'; written '(13)' as the article numbers its paragraphs. čl. 12 replaces 'priznatog' in čl. 90 st. (3) points b), c) and d): four words (d has two). čl. 1: 'U podtački 3)' is read as sub-point 3) of point z), which the sentence before amends (point k) also ends at a sub-point 3)); the new sub-point '4) roditelji tog lica' continues z)'s list of close family members.",
+    "Readings of 59/26: čl. 1 inserts point s) 'izdavanje elektronskog novca,' in čl. 74 st. (1) and relabels the old s) as t).",
+    "Amendments: the Government's registers (old register 2017–2018, new register 2019–2026, read 2026-12-15) list no other law amending this act; nor do the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --match 'O BANKAMA', MH-117; issues 2022/004–005 unchecked: no act listed, PDF not conclusive).",
+    "Kept as published: 27/17 čl. 2 point z) cited point u) for 'povezana lica' although the persons in a special relationship are point v); 22/25 čl. 1 corrected that to 'iz tačke v)'.",
+    "Lines the register's page breaks inside a sentence joined (5×): 'je člana nadzornog odbora' / 'banke)'; 'vjerava većem broju lica,' / 'mora se imenovati lice od'; 'bankom obuhvataju poslove' / 'koje banka zaključi sa ov'; 'erorističkih aktivnosti u' / 'skladu sa propisom o spre'; 'd 1. januara 2021. godine' / 'ukupnih obaveza, uključuj'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-bankama.json; every inserted text was found in the amending act's page): 22/25 čl. 1: replace čl. 2; 22/25 čl. 1: replace čl. 2; 22/25 čl. 1: replace čl. 2; 22/25 čl. 3: replace čl. 16; 22/25 čl. 3: replace čl. 16; 22/25 čl. 4: insert_paragraph čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 4: replace čl. 27; 22/25 čl. 5: replace čl. 49; 22/25 čl. 6: replace čl. 55; 22/25 čl. 7: replace_paragraph čl. 57; 22/25 čl. 8: insert_paragraph čl. 70; 22/25 čl. 8: replace čl. 70; 22/25 čl. 8: replace čl. 70; 22/25 čl. 8: replace čl. 70; 22/25 čl. 8: replace čl. 70; 22/25 čl. 8: replace čl. 70; 22/25 čl. 9: replace čl. 79; 22/25 čl. 10: replace čl. 81; 22/25 čl. 10: replace čl. 81; 22/25 čl. 10: insert_paragraph čl. 81; 22/25 čl. 10: replace čl. 81; 22/25 čl. 10: replace čl. 81; 22/25 čl. 11: replace čl. 89; 22/25 čl. 12: replace čl. 90; 22/25 čl. 12: replace čl. 90; 22/25 čl. 12: replace čl. 90; 22/25 čl. 13: replace čl. 99; 22/25 čl. 14: insert_article čl. 102a; 22/25 čl. 15: replace čl. 110; 22/25 čl. 15: replace čl. 110; 22/25 čl. 16: replace čl. 124; 22/25 čl. 17: replace čl. 138; 22/25 čl. 18: insert_paragraph čl. 144; 22/25 čl. 18: replace čl. 144; 22/25 čl. 18: replace čl. 144; 22/25 čl. 18: replace čl. 144; 22/25 čl. 18: replace čl. 144; 22/25 čl. 19: replace čl. 151; 22/25 čl. 20: replace čl. 155; 22/25 čl. 21: replace čl. 196; 59/26 čl. 1: replace čl. 74."
+  ],
+  "published": {
+    "issue": "27/17",
+    "date": "2017-04-12",
+    "source": "act list of the issue on sluzbenilist.ba (gazette_toc.py, MH-117)"
+  }
+}

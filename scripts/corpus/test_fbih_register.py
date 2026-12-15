@@ -41,6 +41,19 @@ class FbihRegisterTest(unittest.TestCase):
         self.assertEqual(len(joins), 1)
         self.assertEqual(len(fbih_register.unwrap(lines)[0]), 2)   # the default joins the number too
 
+    def test_decode_utf8_page_without_early_charset(self):
+        # the new register (/bs/…) serves UTF-8 and declares it only after the first 2000 bytes (MH-117)
+        raw = ("<html><head>" + " " * 2100 + '<meta charset="utf-8"></head><body><p>Član 1. U podtački 3) tačka</p>'
+               "</body></html>").encode("utf-8")
+        self.assertEqual(fbih_register.text_lines(raw), ["Član 1. U podtački 3) tačka"])
+        self.assertEqual(fbih_register.decode("čl".encode("windows-1250")), "čl")   # old pages: windows-1250
+
+    def test_unwrap_keeps_multi_letter_items(self):
+        # Zakon o bankama 27/17 čl. 2 labels points a) … z), aa) … vv) (MH-117)
+        lines = ["3) lice koje je stavljeno pod starateljstvo tog lica.", "aa) Nosioci ključnih funkcija su lica …",
+                 "bbb) Postupak procjene adekvatnosti …"]
+        self.assertEqual(fbih_register.unwrap(lines)[0], lines)
+
 
 if __name__ == "__main__":
     unittest.main()
