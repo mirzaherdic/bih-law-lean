@@ -1,0 +1,43 @@
+{
+  "title": "Одлука о систему управљања у банци",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 62/21, 26/22, 35/23, 106/25",
+  "source_urls": [
+    "https://abrs.ba/wp-content/uploads/2023/10/OdlSistUpravljUBanci.pdf",
+    "https://abrs.ba/wp-content/uploads/2023/10/Izm1OdlSistUpravljUBanci.pdf",
+    "https://abrs.ba/wp-content/uploads/2023/10/Izm2OdlSistUpravljUBanci.pdf",
+    "https://abrs.ba/wp-content/uploads/2025/12/UO224Izm3OdlSistUpravljUBanci03122025.pdf",
+    "https://abrs.ba/o-sistemu-upravljanja-u-banci/"
+  ],
+  "fetched_at": "2026-12-15T23:22:05Z",
+  "consolidated": false,
+  "articles": 87,
+  "notes": [
+    "Decision of the Agency's Управни одбор (broj УО-233/21 of 15 June 2021) under Zakon o Agenciji za bankarstvo Republike Srpske čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37 and Zakon o bankama Republike Srpske; Službeni glasnik Republike Srpske 62/21 (5. 7. 2021); in force on the eighth day after publication; banks to comply by 31 December 2021 (čl. 86). It replaced five decisions of 2017 (on risk management, internal controls, remuneration, conduct and assessment of board members; čl. 86 st. 2). Decision of the Управни одбор of the Агенција за банкарство Републике Српске (Zakon o Agenciji za bankarstvo Republike Srpske 59/13, 4/17 čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. 37). It binds banks with their seat in RS that hold the Agency's licence (and, where it says so, organisational parts of banks from FBiH and Brčko District).",
+    "Text: the Agency's PDF of the decision as adopted by its Управни одбор (abrs.ba, 'Подзаконски акти - Банке', 'О систему управљања у банци', PDF /wp-content/uploads/2023/10/OdlSistUpravljUBanci.pdf; the amending decisions /2023/10/Izm1OdlSistUpravljUBanci.pdf (26/22) and /2023/10/Izm2OdlSistUpravljUBanci.pdf (35/23), both scans with no text layer, and /2025/12/UO224Izm3OdlSistUpravljUBanci03122025.pdf (106/25, text layer); text layer, Cyrillic), not the gazette page: Službeni glasnik Republike Srpske has no free act text. Not compared with the gazette.",
+    "Not ingested: Прилог 1 (Правила за управљање тржишним ризиком), Прилог 2 (… оперативним ризиком) and Прилог 3 (… осталим ризицима), printed after the signature; so 106/25 čl. 15, which changes a number in Прилог 1 st. 7 ('113.' to '117.'), is not applied. The questionnaire the Agency posts with the decision (Упитник за процјену подобности цјелокупног састава органа управљања, an Excel file) is not ingested.",
+    "The text layer types some words with Latin letters that look like Cyrillic ones, as the Agency's file does; kept as in the file (MH-118 did the same).",
+    "Not an official consolidated text: the Одлука о измјенама и допуни … (УО-320/22 of 21 March 2022; Službeni glasnik Republike Srpske 26/22), the Одлука о измјени и допуни … (УО-418/23 of 6 April 2023; 35/23) and the Одлука о измјенама и допунама … (УО-224/25 of 3 December 2025; 106/25), each in force on the eighth day after publication, applied by scripts/corpus/banking_bylaws.py (amend.py). 26/22 and 35/23 are scans; they were rendered and transcribed (TRANSCRIBED_26_22, TRANSCRIBED_35_23), and the inserted text checked against the transcriptions.",
+    "Readings of the amendments: 26/22 čl. 1 deletes the sentence 'Обрачунски период је најмање једна година.', printed as its own line after čl. 2 st. 1 tač. 29; 26/22 čl. 2 quotes the new st. 3 of čl. 49 without its number, numbered (3) as its st. 2 renumbers the rest; 35/23 čl. 1 inserts 'члан 22а.' (id čl. 22a) with no title; 35/23 čl. 2 quotes the new čl. 82 st. 7 without its number, kept as (7); 106/25 čl. 7 st. 1 deletes 'овим' in čl. 39 st. 6 tač. 11 ('у складу са законом'); 106/25 čl. 13 st. 3 deletes the 'и' right after 'Политике накнада' in čl. 67 st. 12 tač. 1, where the new words go; 106/25 čl. 9 adds čl. 44 st. 7 as printed, its second sentence on a line of its own.",
+    "Amendments: the tables of contents of Službeni glasnik Republike Srpske 2019–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-321; issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list 26/22, 35/23 and 106/25 as the only acts amending this decision; the Agency's page lists the same.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '1. Опште одредбе' | 'Предмет одлуке'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '2. Систем управљања у банци' | '2.1. Општи захтјеви' | 'Систем управљања у банци'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '2.2. Организациона структура' | 'Општи захтјеви'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '2.3. Систем управљања ризицима' | 'Општи захтјеви'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '2.4. Систем унутрашњих контрола и контролне функције банке' | 'Општи захтјеви'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '2.5. Политике и праксе накнада' | '2.5.1. Доношење и примјена Политике накнада'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '3. Савјесно поступање чланова органа банке' | '3.1. Основна правила савјесног поступања' | 'Професионални и етички стандарди'; split.",
+    "The numbered section title(s) and the title of the article below are printed on one line: '4.1. Захтјеви за банку' | 'Примјена'; split.",
+    "Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels joined by ' / '.",
+    "The title of čl. 1 ('Предмет одлуке') stands between the enacting sentence and the article; kept as its heading, not as part of the preamble.",
+    "čl. 84 prints its title ('Разноликост састава органа управљања банке') below 'Члан'/'Član', unlike the other articles; kept as its heading.",
+    "Lines of one sentence that the PDF breaks at a page end (a line inside a paragraph that starts with a lower-case letter, or one listed in the recipe's 'join_also') joined with a space (1×): čl. 62: 'на управљања банке из ст.' + '8. и 9. овог члана, цијен'. Lines that start with a capital letter and no paragraph or item number ('Međutim, …', 'Pri tome …') are the act's own unnumbered sentences after a list and stay on their own line.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/rs-odluka-o-sistemu-upravljanja-u-banci.json; every inserted text was found in the amending act's page): 26/22 čl. 1: replace čl. 2; 26/22 čl. 2: replace čl. 49; 26/22 čl. 2: replace čl. 49; 26/22 čl. 2: replace čl. 49; 26/22 čl. 2: insert_paragraph čl. 49; 35/23 čl. 1: insert_article čl. 22a; 35/23 čl. 2: replace_paragraph čl. 82; 106/25 čl. 1: replace čl. 2; 106/25 čl. 2: replace čl. 5; 106/25 čl. 3: replace čl. 10; 106/25 čl. 4: replace čl. 12; 106/25 čl. 5: replace čl. 28; 106/25 čl. 6: replace čl. 35; 106/25 čl. 6: replace čl. 35; 106/25 čl. 6: replace čl. 35; 106/25 čl. 7: replace čl. 39; 106/25 čl. 7: replace čl. 39; 106/25 čl. 8: replace čl. 43; 106/25 čl. 9: insert_paragraph čl. 44; 106/25 čl. 10: replace čl. 47; 106/25 čl. 11: replace čl. 50; 106/25 čl. 12: replace čl. 61; 106/25 čl. 13: replace čl. 67; 106/25 čl. 13: replace čl. 67; 106/25 čl. 13: replace čl. 67; 106/25 čl. 14: replace čl. 81."
+  ],
+  "published": {
+    "issue": "62/21",
+    "date": "2021-07-05",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-321)"
+  }
+}
