@@ -6,11 +6,89 @@ not check. Newest round first. An amendment in force means: re-ingest the act, r
 norms, re-check the findings that cite it. `meta.json` notes are rewritten when an act is fetched
 again, so the record of each check lives here.
 
-Gazette tables of contents (state, FBiH, Kanton Sarajevo) are read with
-`python3 scripts/corpus/gazette_toc.py --gazette bih|fbih|ks --from YEAR --to YEAR --match REGEX …`
-(free act lists of sluzbenilist.ba; one line per matching act, then the issues read per year). An
-issue whose page lists no act is checked in its free PDF; where that PDF needs a subscription or
-is missing, the script prints the issue as UNCHECKED.
+Gazette tables of contents (state, FBiH, Kanton Sarajevo, and from MH-116 Republika Srpska) are read with
+`python3 scripts/corpus/gazette_toc.py --gazette bih|fbih|ks|rs --from YEAR --to YEAR --match REGEX …`
+(free act lists of sluzbenilist.ba and online.slglasnik.org; one line per matching act, then the issues read per
+year). An issue whose page lists no act is checked in its free PDF; where that PDF needs a subscription or
+is missing (always, for RS), the script prints the issue as UNCHECKED. `--match .` lists every act, which a round
+can dump once (`--cache DIR`) and match offline against every title in `INDEX.md`.
+
+## Round 2 (MH-116, 2026-12-15)
+
+All 130 acts in `INDEX.md` (121 of them ingested after round 3, on 2026-12-13 to 12-15). The complete free act lists
+were read with `gazette_toc.py --match .`: **Službeni glasnik BiH** 1996–2026 (2 389 issues), **Službene novine FBiH**
+1996–2026 (2 648), **Službene novine Kantona Sarajevo** 1996–2026 (1 307) and, new in this round, **Službeni glasnik
+Republike Srpske** 1992–2026 (3 357 issues; its per-issue tables of contents are free, `corpus/SOURCES.md`), so the RS
+bylaws, which round 3 and the ingest sessions could not check, are covered too. Each act's title (from its second
+word, so 'Zakon o X' also finds 'Zakon o izmjenama … Zakona o X', and Cyrillic titles are transliterated) was matched
+against every listed act of its gazette; every hit whose gazette number is not among those the corpus text names
+and whose title reads like an amendment, correction, repeal, re-enactment or decision on it was read. Brčko: the
+Assembly's register of laws (skupstinabd.ba), each ingested law's folder listed. International treaties (the
+death-penalty protocols) are not amended this way and were not re-checked.
+
+**Found and applied.** The state **Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama BiH**
+(19/12) was amended by the Pravilnik o izmjeni of **49/13** (21. 5. 2013), which replaces čl. 4 st. 2 (a higher or
+lower level of post is now the post of the next higher or lower rank with the same degree of education, no longer a
+post requiring a higher or lower degree of education). MH-68 had reported no amendment. Re-ingested from the act page
+(`scripts/corpus/labour_bylaws.py`, edit in `scripts/corpus/amendments/`), norm čl. 4 st. 2 re-extracted, lint run (no
+entry). Findings re-checked: BIH-0044 (rejected), BIH-0045, BIH-0046 and BIH-0047 (certified) cite čl. 7, 8, 12 and
+13, which 49/13 does not touch: none is resolved and no new conflict arises; their explanations no longer say that no
+amendment exists.
+
+**Found, not read (filed as MH-317).** The RS **Правилник о облику и садржају пореских пријава и пореске картице**
+(26/16, 77/18, 43/20 in the corpus) has later amending rulebooks 92/21, 18/22 (correction 19/22) and 23/23 (correction
+40/23), and a **new rulebook of the same title in 17/24** (22. 2. 2024), amended 45/24 and 3/25. The text read is
+therefore probably no longer in force; no official free text of 17/24 was found (the RS Tax Administration's media
+API holds only the 2021 and 2023 amending rulebooks, as scans). No finding cites this act. `INDEX.md` flags it.
+
+**Hits read and set aside** (not amendments of the text read, or already known):
+
+| Act | Hit | Why it changes nothing |
+|---|---|---|
+| fbih · Ustav FBiH | **18/03**: the High Representative's Decision 134/03 enacting **Amendment LXXXVIII** (čl. IV.B.3.7 a)(ii): the President as commander-in-chief of the Federation's military, subject to civilian command under the BiH Constitution čl. V.5 a)); read in the OHR's text (ohr.int, Laws of BiH, Constitutions, 'HR Decision amending the Constitution of the FBH 134-03') | Missing from the House of Representatives' footnote list (it jumps from LXXXVII to LXXXIX) and from the corpus' gazette list, but its item (II) of čl. IV.B.7 a) is printed **empty** in the consolidated text read, so a later amendment removed the provision (which one was not checked). The text is not affected; the gazette list is incomplete by this one issue. |
+| fbih · Ustav FBiH | 'Amandman' hits 2001–2026 | Amendments of loan and grant agreements, not of the Constitution. Nothing after 31/23. |
+| state · Zakon o sistemu indirektnog oporezivanja | **32/07**: 'Zakon o usvajanju Zakona o izmjenama i dopunama Zakona o sistemu indirektnog oporezivanja' (Parliamentary Assembly, 30. 4. 2007) | An Assembly act adopting a law the High Representative imposed (as 72/05 does for the Zakon o akcizama). Its text is not free (the 2007 issue PDF needs a subscription), so not read. The later amending acts cite the law as 44/03, 52/04, 34/07, 4/08 … (the corpus' `meta.json`), without 32/07, which fits an adoption that changes no text. To read when a text is found. |
+| state · Zakon o javnim nabavkama | 47/14 Zakon o dopuni Zakona o javnim nabavkama BiH | Amends the repealed law of 2004 (MH-110, read on its act page). |
+| state · Odluka … naknadu za porodiljsko odsustvo | 6/26 Odluka … naknadu za vrijeme privremene spriječenosti za rad | A decision on sick-leave pay; its čl. 6 repeals the sick-leave decision 58/09, not this one (read on its act page). Other hits are sister decisions (regres, extended status, …). |
+| state · Izborni zakon BiH | CIK instructions (31/24, 78/26), working groups (70/25) | Not amendments; no amending law or HR decision after 24/24. |
+| state · Ustav BiH | 70/25 working group for draft amendments (with the Election Law) | No amendment after Amendment I (25/09). |
+| state · Pravilnik o postupku direktnog sporazuma | 22/15, 44/15 | Two ministries' own rulebooks on direct agreements. |
+| state · tax bylaws (UIO) | 79/13, 10/18 Uputstvo o registraciji i upisu …; 99/14 Instrukcija … akcizama; 58/09 Pravilnik o provedbi … prinudne naplate | Other acts of the Authority, not the rulebooks ingested. |
+| rs · Ustav RS | 118/05 Council of Peoples' decision on the change of the Constitution; drafts 115/07, 27/08, 19/11; Odluka … novog Ustava (22/25), Nacrt (23/25) | Procedure only. The only amendment proclaimed after those the text read includes (to 117/05) is CXXII (48/11), already in čl. 79; the new Constitution is a draft. 125/08 amends the Constitutional Law on the flag, coat of arms and anthem, not the Constitution. |
+| rs · Pravilnik o koncesionim naknadama … elektroenergetike (79/18) | 102/19 | Another rulebook (trade, tourism and catering). |
+| rs · Pravilnik o postupku ustupanja ugovora o koncesiji | 56/17 | The Government's consent to the draft that became 61/17 (already applied). |
+| rs · laws | drafts and conclusions (22/19, 60/22, …), decisions confirming the 2020 decree 35/20 (53/20) | Procedure only; every amending law listed is in the corpus text. |
+| fbih · laws | working groups for amending the concessions law (3/08, 10/09, 68/15, 46/26) and the civil protection law (21/16, 59/16); rulebooks under the tax laws | No amending law. The FBiH Government formed a working group for a new Zakon o koncesijama on 19. 6. 2026 (46/26). |
+
+Every other act: no act in the lists amends, corrects or repeals it after the version read, and none before it is
+missing from the corpus text. Kanton Sarajevo: Zakon o prostornom uređenju (24/17, 1/18), nothing later.
+
+**Brčko District.** The register lists, per law folder, the original, every amending law and the consolidated texts
+(PDF names carry the gazette numbers); all eleven ingested laws end with the versions in the corpus (koncesije 39/25;
+obrazovanje u osnovnim i srednjim školama 21/24, 27/26, 35/26; Porezna uprava 11/20; porez na dobit 17/22, 38/22; porez
+na dohodak … 5/25; preduzeća 49/11, 11/20; rad 12/25; registracija poslovnih subjekata 11/20; upravni sporovi 4/00, 1/01;
+upravni postupak 48/11, 21/18, 23/19; visoko obrazovanje 21/24, 4/26). **Statute, Amendment I** (čl. 41 st. 2, budget
+review period): adopted in first reading on 2. 12. 2026, public debate 8. 12. 2026; its second reading is item of
+the 43rd regular session on **16. 12. 2026** (Assembly news, 15. 12. 2026). Not adopted on this day; re-check next round.
+
+Not checked, for the next round:
+
+- Issues whose page lists no act and whose PDF is not free: Službeni glasnik BiH 2009–2026: 2013: 016; 2014: 091;
+  2015: 015, 047, 049, 064, 066; 2016: 027, 050, 073; 2017: 031, 061, 063, 065; 2018: 073; 2019: 018, 031, 047, 049,
+  051, 057, 058, 067, 071; 2020: 003, 005, 009, 011, 019, 037, 042, 050; 2021: 037, 055, 072; 2022: 002, 007, 009, 020,
+  032, 034, 036, 048, 052, 058, 061, 063, 088; 2023: 033, 067, 069, 073, 089; 2024: 001, 030, 045, 076; 2025: 019,
+  027, 055, 061, 080; 2026: 001, 005. Službene novine FBiH: 72/12, 90/18, 59/19, 61/19, 4/22, 5/22. Službene novine KS
+  after 24/17: 20/17, 28/17, 40/17, 28/18, 43/18, 8/19, 3/21. Službeni glasnik RS issues with an empty table of contents
+  (179 in all, most before 2002; since 2010: 45, 48, 51, 130/10; 50, 80, 108/12; 39, 105/14; 75, 99/16; 55, 110/18;
+  113/20; 3, 86/21; 116/22; 74, 104/24). Before 2009 many issues of the BiH and FBiH gazettes list no act and were not
+  opened one by one.
+- Constitutional Court decisions that annul provisions: their titles ('Odluku o dopustivosti i meritumu') do not name
+  the act, so title matching does not find them.
+- Amendments made by another law (an omnibus or a new law that changes this one in its final provisions) whose title
+  does not name the act.
+- The texts of 32/07 (state) and of the RS rulebooks listed above (MH-317).
+- The Brčko gazette itself (bdcentral.net does not answer); the Brčko check rests on the Assembly's register.
+
 
 ## Note (MH-59, 2026-12-14): FBiH Constitution before 2008
 

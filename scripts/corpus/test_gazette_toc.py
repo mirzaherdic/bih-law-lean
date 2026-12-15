@@ -64,5 +64,43 @@ class Parsing(unittest.TestCase):
         self.assertTrue(gazette_toc.pattern("NAJNIŽ").search(gazette_toc.fold("UREDBU O NAJNIŽOJ PLAĆI")))
 
 
+RS_YEAR = """{"data":[{"id":877,"title":"Регистар 2016","slug":"-2016-2016","date":"31. decembar 2016."},
+{"id":760,"title":"002","slug":"002-2016","date":"18. januar 2016."},
+{"id":759,"title":"001","slug":"001-2016","date":"12. januar 2016."}]}"""
+
+RS_ISSUE = """<title>Службени гласник 118/2026</title>
+<div class="tab-pane pt-4 show active" id="sr" role="tabpanel" aria-labelledby="sr-tab">
+<p class="date">11. децембар 2026.</p>
+<div class="post-text"><p><span style="font-size: small;">ВИЈЕЋЕ НАРОДА РЕПУБЛИКЕ СРПСКЕ<br>Одлука о избору \
+предсједавајућег Вијећа народа Републике Српске<br><br>МИНИСТАРСТВО ФИНАНСИЈА<br>Правилник о измјенама \
+Правилника о радној књижици<br></span></p></div></div>
+<div class="tab-pane pt-4" id="hr" role="tabpanel"><p>VIJEĆE NARODA<br>Odluka o izboru</p></div>
+"""
+
+
+class RepublikaSrpska(unittest.TestCase):
+    def setUp(self):
+        self.cache = Path(tempfile.mkdtemp())
+        for url, text in [(f"{gazette_toc.RS_BASE}/api/documents/category/2016", RS_YEAR),
+                          (f"{gazette_toc.RS_BASE}/sr/propisi/118-2026", RS_ISSUE)]:
+            name = gazette_toc.hashlib.sha1(url.encode()).hexdigest() + ".html"
+            (self.cache / name).write_text(text, encoding="utf8")
+
+    def test_year_lists_issues_in_order_without_register(self):
+        self.assertEqual(gazette_toc.issues("rs", 2016, self.cache),
+                         [("001", "/sr/propisi/001-2016"), ("002", "/sr/propisi/002-2016")])
+
+    def test_issue_lists_serbian_tab_by_body(self):
+        heading, acts = gazette_toc.acts("/sr/propisi/118-2026", self.cache)
+        self.assertEqual(heading, "118/2026 [11. децембар 2026.]")
+        self.assertEqual(acts, [("ВИЈЕЋЕ НАРОДА РЕПУБЛИКЕ СРПСКЕ", "Одлука о избору предсједавајућег Вијећа народа Републике Српске"),
+                                ("МИНИСТАРСТВО ФИНАНСИЈА", "Правилник о измјенама Правилника о радној књижици")])
+
+    def test_fold_transliterates_cyrillic(self):
+        title = gazette_toc.fold("Правилник о измјенама Правилника о радној књижици, џ ђ љ")
+        self.assertEqual(title, "PRAVILNIK O IZMJENAMA PRAVILNIKA O RADNOJ KNJIZICI, DZ DJ LJ")
+        self.assertTrue(gazette_toc.pattern("radnoj knjižici").search(title))
+
+
 if __name__ == "__main__":
     unittest.main()

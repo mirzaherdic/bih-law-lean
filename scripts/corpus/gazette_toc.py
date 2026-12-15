@@ -15,28 +15,44 @@ case-insensitive and ignores diacritics (č, ć, đ, š, ž). Issue pages are ca
 
 Gazettes: bih (Službeni glasnik BiH, level 1), fbih (Službene novine Federacije BiH, level 2),
 ks (Službene novine Kantona Sarajevo, level 5; level 3 lists nothing, checked MH-226), mu (Službeni glasnik BiH –
-Međunarodni ugovori, level 7, act lists from 1996, MH-244). Python 3 standard library only.
+Međunarodni ugovori, level 7, act lists from 1996, MH-244), rs (Službeni glasnik Republike Srpske: the issue list of
+online.slglasnik.org's JSON API and each issue's free table of contents, /sr/propisi/<n>-<year>, from 1992; the
+texts need a login; MH-116). RS titles are in Cyrillic: fold() transliterates them, so one Latin --match finds
+both scripts. Python 3 standard library only.
 """
 import argparse
 import hashlib
 import subprocess
 import html
+import json
 import re
 import sys
 import tempfile
 import time
 import unicodedata
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 BASE = "https://www.sluzbenilist.ba"
+RS_BASE = "https://online.slglasnik.org"
 LEVELS = {"bih": 1, "fbih": 2, "ks": 5, "mu": 7}
 NAMES = {"bih": "Službeni glasnik BiH", "fbih": "Službene novine FBiH", "ks": "Službene novine KS",
-         "mu": "Službeni glasnik BiH – Međunarodni ugovori"}
+         "mu": "Službeni glasnik BiH – Međunarodni ugovori", "rs": "Službeni glasnik RS"}
+CYRILLIC = dict(zip("абвгдђежзијклљмнњопрстћуфхцчџшАБВГДЂЕЖЗИЈКЛЉМНЊОПРСТЋУФХЦЧЏШ",
+                    ["a", "b", "v", "g", "d", "dj", "e", "ž", "z", "i", "j", "k", "l", "lj", "m", "n", "nj", "o", "p",
+                     "r", "s", "t", "ć", "u", "f", "h", "c", "č", "dž", "š",
+                     "A", "B", "V", "G", "D", "Dj", "E", "Ž", "Z", "I", "J", "K", "L", "Lj", "M", "N", "Nj", "O", "P",
+                     "R", "S", "T", "Ć", "U", "F", "H", "C", "Č", "Dž", "Š"]))
+
+
+def latin(text: str) -> str:
+    """Serbian Cyrillic transliterated to Latin (Latin text unchanged)."""
+    return "".join(CYRILLIC.get(c, c) for c in text)
 
 
 def fold(text: str) -> str:
-    text = text.replace("đ", "dj").replace("Đ", "Dj")
+    text = latin(text).replace("đ", "dj").replace("Đ", "Dj")
     return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c)).upper()
 
 
@@ -52,16 +68,17 @@ def fetch(url: str, cache: Path, suffix: str = ".html") -> Path:
     path = cache / (hashlib.sha1(url.encode()).hexdigest() + suffix)
     if path.exists():
         return path
-    for attempt in range(4):
+    # The runner's connections drop for seconds at a time ("No route to host", MH-116): retry for about two minutes.
+    for attempt in range(10):
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (bih-law corpus maintenance)"})
             with urllib.request.urlopen(request, timeout=60) as response:
                 data = response.read()
             break
         except OSError as error:
-            if attempt == 3:
+            if attempt == 9 or (isinstance(error, urllib.error.HTTPError) and error.code < 500):
                 raise SystemExit(f"cannot read {url}: {error}")
-            time.sleep(3 * (attempt + 1))
+            time.sleep(min(3 * (attempt + 1), 20))
     path.write_bytes(data)
     return path
 
@@ -86,12 +103,42 @@ def no_official_part(gazette: str, year: int, label: str, cache: Path) -> bool:
 
 def issues(gazette: str, year: int, cache: Path) -> list[tuple[str, str]]:
     """(button label, issue path) for every issue of the year, as listed on the year page."""
+    if gazette == "rs":
+        listed = json.loads(get(f"{RS_BASE}/api/documents/category/{year}", cache))["data"]
+        # The year's register ("Регистар 2016", slug "-2016-2016") is an index, not an issue.
+        return [(item["title"], f"/sr/propisi/{item['slug']}") for item in reversed(listed)
+                if item["title"].strip().isdigit()]
     page = get(f"{BASE}/Docs/Izdanja?godina={year}&nivoIzdavanja_FK={LEVELS[gazette]}", cache)
     return re.findall(r'onclick="Doc\(this\)"[^>]*>\s*([^<]*?)\s*</button>\s*<a href="(/page/i/[^"]+)"', page)
 
 
+def rs_acts(path: str, cache: Path) -> tuple[str, list[tuple[str, str]]]:
+    """Službeni glasnik RS: the table of contents of the issue page's first language tab (Serbian), one line per act
+    after a line in capitals naming the issuing body. Corrections ('Исправка …') are listed at the end with no heading
+    of their own, so they carry the last body named, which did not issue them."""
+    page = get(RS_BASE + path, cache)
+    number = re.search(r"<title>[^<]*?(\d+/\d{4})\s*</title>", page)
+    date = re.search(r"\d{1,2}\. [^\W\d]+ \d{4}\.", page)
+    pane = re.search(r'id="sr"[^>]*>(.*?)(?:<div class="tab-pane|$)', page, flags=re.S)
+    text = re.sub(r"<br\s*/?>", "\n", pane.group(1) if pane else "")
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    body, found = "", []
+    for line in (" ".join(raw.split()) for raw in text.split("\n")):
+        if not line or line in ("Преузми ПДФ", "Preuzmi PDF"):
+            continue
+        letters = [c for c in line if c.isalpha()]
+        if letters and all(c.isupper() for c in letters) and len(letters) > 3:
+            body = line
+        elif body:
+            found.append((body, line))
+    heading = (number.group(1) if number else path) + (f" [{date.group(0)}]" if date else "")
+    return heading, found
+
+
 def acts(path: str, cache: Path) -> tuple[str, list[tuple[str, str]]]:
     """Issue heading ('broj 1/26 [9.1.2026.]') and (body, title) of every act listed on the issue page."""
+    if path.startswith("/sr/propisi/"):
+        return rs_acts(path, cache)
     page = get(BASE + path, cache)
     heading = re.search(r"broj\s+([^<\[]+?)\s*\[([^\]]*)\]", page)
     found = re.findall(r'<span class="underline"[^>]*>(.*?)</span>\s*<br\s*/>\s*<span style="padding-left:20px;">(.*?)</span>',
@@ -102,7 +149,7 @@ def acts(path: str, cache: Path) -> tuple[str, list[tuple[str, str]]]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--gazette", choices=sorted(LEVELS), required=True)
+    parser.add_argument("--gazette", choices=sorted(NAMES), required=True)
     parser.add_argument("--from", dest="start", type=int, required=True, help="first year")
     parser.add_argument("--to", dest="end", type=int, required=True, help="last year")
     parser.add_argument("--match", action="append", required=True, help="regular expression on the act title")
@@ -118,7 +165,7 @@ def main() -> int:
         for label, path in listed:
             heading, entries = acts(path, cache)
             if not entries:
-                if no_official_part(args.gazette, year, label, cache):
+                if args.gazette != "rs" and no_official_part(args.gazette, year, label, cache):
                     empty += 1
                 else:
                     unchecked.append(label)
