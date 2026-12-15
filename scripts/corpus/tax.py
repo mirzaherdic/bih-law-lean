@@ -17,11 +17,15 @@
                   with 21/22, 45/22 and 5/25 applied by amend.py.
 
   fbih-income     Zakon o porezu na dohodak: the Tax Administration of FBiH's unofficial consolidated text (10/08, 9/10,
-                  44/11, 7/13, 65/13), PDF from pufbih.ba, with two slips corrected to 65/13 by amend.py.
-  fbih-profit     Zakon o porezu na dobit: the same (15/16, 15/20), one slip corrected to 15/20.
-  fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: the same (33/02 … 44/22).
+                  44/11, 7/13, 65/13), PDF from pufbih.ba, corrected by amend.py to the Bosnian texts of the five acts
+                  on the Government of FBiH's register of laws (MH-291).
+  fbih-profit     Zakon o porezu na dobit: the Tax Administration's consolidated text (15/16, 15/20), one slip corrected.
+  fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: 33/02 from the Government of FBiH's register of
+                  laws with 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 and 44/22 applied by amend.py (MH-291).
 
-The FBiH texts are listed by the Tax Administration's site (a JavaScript app) through its API,
+The Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/YYYY/, scripts/corpus/fbih_register.py)
+has the Bosnian text of each law as published, 2002–2018; fbih-admin is built from it and fbih-income checked against it.
+The FBiH consolidations are listed by the Tax Administration's site (a JavaScript app) through its API,
 https://pufbih.ba/api/regulations/public/all: one entry per law, with the consolidated text ("main"), the original
 ("prociscena", despite the name) and the amending acts ("dopune"), each with a PDF link (MH-288).
 
@@ -49,6 +53,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import amend  # noqa: E402
+import fbih_register  # noqa: E402
 from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of, prepare, raw_name,  # noqa: E402
                        split_articles)
 
@@ -428,11 +433,62 @@ FBIH_CHECKED = ("The act lists of Službene novine FBiH 2002–2026 (gazette_toc
                 "2026-12-14; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay "
                 "unchecked).")
 
+FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"   # the Government of FBiH's old register (fbih_register.py)
+FBIH_ADMIN_CONSOLIDATED = ("https://pufbih.ba/v1/public/upload/zakoni/"
+                           "Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf")
+FBIH_ADMIN_NOTES = [
+    "Text (MH-291): the law as published, 33/02, from the Government of FBiH's register of laws (" + FBIH_REGISTER +
+    "2002/zakoni/33_bos.htm, Bosnian; scripts/corpus/fbih_register.py), with the eight amending acts applied by "
+    "amend.py (edits in scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json): "
+    "28/04, 57/09, 40/10, 27/12 and 7/13 from the same register (Bosnian), 71/14, 91/15 and 44/22 from the Tax "
+    "Administration's copies (pufbih.ba, Bosnian, text layer; the register has no later pages). These are the "
+    "Government's and the Tax Administration's copies of the texts as published, not gazette pages. The Tax "
+    "Administration's copy of 33/02 (6a36f-…_bs.pdf) agrees with the register's word for word, except 'zemljišnoknjižnog' "
+    "for 'zemljišno-knjižnog' in čl. 50 st. 3, which 27/12 replaced.",
+    "Until MH-291 the text was the Tax Administration's unofficial consolidation ('neslužbena prečišćena verzija', " +
+    FBIH_ADMIN_CONSOLIDATED + "). Compared with this text it differs in over a hundred places: it rewords text of "
+    "33/02 that no act amended (čl. 85: 'dužno je … platiti kaznu od' for 'dužna je … platiti i kaznu u iznosu od'; "
+    "čl. 11 'zaposleniku' for 'radniku'), and of 40/10 (čl. 4 st. 2 'Vlada Federacije Bosne i Hercegovine' for 'Vlada "
+    "Federacije,'; čl. 4 st. 5 'u Federacije BiH (\"Sl. novine'; čl. 1 st. 2 'poreza I doprinosa'; čl. 66 st. 7 'kako' "
+    "for 'da'), lower-cases the defined terms of čl. 3, corrects slips the published text prints, and splits or joins "
+    "paragraphs (čl. 5 st. 4, čl. 54). The old consolidation is no longer used.",
+    "Kept as published (in both copies of 33/02): čl. 3 tač. (9) 'na bilo kojom nivou', tač. (14) 'ured Poreze uprave na "
+    "bilo kojoj razini'; čl. 5 st. 6 'aktivnosti. a posebno'; čl. 15 'od kojg se', 'identifikacion broj'; čl. 34 "
+    "'njein nasljednik'; čl. 39 st. 1 'plačanje'; čl. 63 'podatci'; čl. 64 st. 3 ends without a full stop; čl. 85 "
+    "'prijavljjene', 'iz stava 1.'; čl. 86 'propisan l članom'. From 40/10: čl. 15a 'dodijele'; čl. 47 st. 2 point '2.' "
+    "between points '1)' and '3)' (40/10 čl. 22 replaces it so); čl. 73 st. 1 and 2 and čl. 74 st. 1: the indents 40/10 "
+    "replaces end as quoted, without ';' or '; i'. From 27/12: the indents it adds to čl. 3 tač. (4) follow indents that "
+    "end with a full stop.",
+    "Readings: 40/10 čl. 2 replaces 'radnik' with 'zaposlenik' in čl. 3 tač. (9), printed 'Radnik' (capitalised, so "
+    "'Zaposlenik'); 40/10 counts the line 'Postoje:' with its points 1) to 3) in čl. 47 as indent 5 of st. 1 and the "
+    "paragraph after it as st. 2 (here st. 2 and 3, as the page prints them); 40/10 čl. 26 calls the paragraph of čl. "
+    "54 it amends st. 11 and 27/12 adds st. 15 'iza stava 14.': the page prints čl. 54 in one paragraph more, so they "
+    "are st. 12 and 16 here; 40/10 čl. 24 (čl. 50) is not applied, 27/12 čl. 8 replaces the whole article; 27/12 čl. 2 "
+    "adds 'uručenje dokumenata,' after 'akti' and čl. 3 'odgovorno lice u pravnom licu,' after 'pravno lice' (a comma "
+    "before, as the sentence needs); 57/09 prints the full stop of its new čl. 2 st. 2 after the closing quotation "
+    "mark, kept, as 27/12 čl. 2 replaces 'tačka' at its end; 71/14 quotes the words it replaces as '… dospjelih a "
+    "nenaplaćenih … br. 25 /06)' and 91/15 '… broj 48/01, 52/01 i 42/06)', where the text reads 'dospjelih, a', "
+    "'broj 25/06)' and 'br. 48/01, …' (applied to them), and the full stop inside 71/14's new words is left out as the "
+    "paragraph goes on; 7/13 čl. 2 quotes 'kamate na osnovni dug i konačno izmirenje poreznih obaveza' where čl. 63 st. "
+    "2 reads '… i konačno, za izmirenje …'.",
+    "Layout: paragraphs are not numbered (cited by position, 'stava 2. ovog člana'): each line that is not a list item "
+    "is a paragraph. Čl. 3 prints each definition as '(1) Porez' followed by an indent '- novčani iznos …'. The seven "
+    "definitions 40/10 puts into čl. 3 tač. (1) are printed with a bullet in the Tax Administration's copy of 40/10 "
+    "(Serbian edition, Symbol font) and without one on the register's page; they are items '•' here. Čl. 5 st. 4 holds "
+    "two sentences, as both copies print it and as 40/10 čl. 4 counts the paragraphs (seven in 33/02). Čl. 76 st. 1 "
+    "and 2 are printed on one line; split, as 40/10 čl. 39 replaces st. 2 and 3 and renumbers st. 4. The page breaks "
+    "lines inside sentences (<br>); those are joined (listed below). Deleted articles ('Član 77. briše se', 40/10; "
+    "'Čl. 90. do 93. brišu se', 44/22) are entries '(brisano)'. The signatures after čl. 99 are left out.",
+]
+
 FBIH_ACTS = {
     "fbih-income": {
         "url": PUFBIH + "d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
         "page": PUFBIH_API,
-        "amendment_urls": [PUFBIH + "788f3-10_08-bs.pdf", PUFBIH + "6f63b-zakon_9_10-bos.pdf",
+        "amendment_urls": [FBIH_REGISTER + "2008/zakoni/4bos.htm", FBIH_REGISTER + "2010/zakoni/17bos.htm",
+                           FBIH_REGISTER + "2011/zakoni/11bos.html", FBIH_REGISTER + "2013/zakoni/2.html",
+                           FBIH_REGISTER + "2013/zakoni/20bos.html",
+                           PUFBIH + "788f3-10_08-bs.pdf", PUFBIH + "6f63b-zakon_9_10-bos.pdf",
                            PUFBIH + "6a87d-zakon_-44_11.pdf", PUFBIH + "528e6-zakon_7_13-hr_.pdf",
                            PUFBIH + "c0145-zakon_bs-65_13.pdf"],
         "jurisdiction": "fbih",
@@ -464,6 +520,14 @@ FBIH_ACTS = {
             ("Predsjedavajući Doma naroda Parlamenta Federacije BiH Stjepan Krešić Predsjedavajući Predstavničkog doma "
              "Parlamenta Federacije BiH Safet Softić", ""),
         ],
+        # paragraphs and points the PDF prints on one line (10/08 prints each on its own line)
+        "split": [("(4) Amortizacija se priznaje", "(5) Ministar donosi"),
+                  ("(2) Rezidentni porezni obveznici iz člana 2.", "1) 0,5 osnovnog"),
+                  ("4) 0,9 osnovnog ličnog odbitka", "5) 0,3 osnovnog"),
+                  ("(4) Akontacija poreza na dohodak plaća se mjesečno", "(5) Porezna uprava može"),
+                  ("Ministar će u roku od 60 dana", "1) Pravilnik o primjeni"),
+                  ("1) Pravilnik o primjeni Zakona o porezu na dohodak, kojim", "2) Propis o obračunu"),
+                  ("2) Propis o obračunu ubrzane", "3) Propis o utvrđivanju")],
         "edits": "fbih-zakon-o-porezu-na-dohodak.json",
         "notes": [
             "Text: Tax Administration of FBiH (Porezna uprava Federacije BiH, pufbih.ba), 'Zakon o porezu na dohodak - "
@@ -471,17 +535,33 @@ FBIH_ACTS = {
             "65/13), PDF with a text layer, listed by the site's API (" + PUFBIH_API + ", entry 'Z3 - Porez na "
             "dohodak') with the original law and the four amending acts. Not gazette pages; the consolidation is "
             "unofficial. Its title lines and the signatures after čl. 53 are left out.",
-            "Compared with the amending acts the Tax Administration posts: 65/13 (Bosnian) and 9/10 (Bosnian) word by "
-            "word for the provisions they insert or replace; 7/13 is posted in its Croatian edition only, so its "
-            "changes were checked for content, not wording; 44/11 is a scan with no text layer and was not compared. "
-            "Two slips corrected to 65/13 (edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dohodak.json): "
-            "čl. 4 tač. 5 reads 'učešća' (the consolidation prints 'učešće'), and the section title over čl. 34 is "
-            "'8. Obračun poreza na dohodak ostvaren učešćem u nagradnim igrama i igrama na sreću' (the consolidation "
-            "prints '8. Obračun poreza na dohodak od nagradnih igara i igara na sreću').",
-            "Not printed in the consolidation: čl. 51b, which 9/10 čl. 8 inserted ('Izuzetno od odredbe člana 35. stav "
-            "(7) ovog zakona, povrat preplaćenog iznosa poreza na dohodak za 2009. godinu izvršit će se do 31. "
-            "decembra 2010. godine.'). Whether 44/11 (not readable) or 7/13 repealed it could not be checked (7/13 does "
-            "not name it), so it is left out as the consolidation prints the law, and čl. 51c follows čl. 51a.",
+            "Compared (MH-291) article by article with the Bosnian texts of the law and its four amending acts on the "
+            "Government of FBiH's register of laws (fbihvlada.gov.ba/bosanski/zakoni/YYYY/, scripts/corpus/fbih_register.py; "
+            "the Government's copies of the texts as published): 10/08 for every provision no later act wrote, 9/10, 44/11, "
+            "7/13 and 65/13 for the provisions they insert or replace, and every amending instruction checked against the "
+            "text it produces. The section and division titles match 10/08 (čl. 34's as 65/13 wrote it). Corrected "
+            "(edits in scripts/corpus/amendments/fbih-zakon-o-porezu-na-dohodak.json): to 10/08, čl. 10 st. 1 'brutoplaća' "
+            "and čl. 49 'brutoiznosu', 'brutoiznosa', 'netoplaće u brutoplaću' (the consolidation prints 'bruto plaća', "
+            "'bruto iznosu' …); to 9/10, čl. 24 st. 5 'alimentaciju' (consolidation 'alimetaciju') and čl. 15 st. 5 tač. 7 "
+            "ending 'propisima,' (';'); to 44/11, the full stop that ends čl. 35 st. 8; to 7/13, čl. 2 st. 5 'u smislu ovog "
+            "Zakona smatra' (no comma), čl. 24 st. 1, 2 and 6 'iz člana 2. st. (3) i (4)' (consolidation 'stav'), čl. 24 "
+            "st. 7 'iz člana 2. stav (3) ovog Zakona, se' (the consolidation leaves out 'ovog Zakona,'), čl. 37 st. 1 and 2 "
+            "'ovoga Zakona' ('ovog'), and čl. 5 tač. 9 'isplata osigurane sume ili druge naknade, štete': 7/13 čl. 3 puts "
+            "the comma inside the quoted words in its Bosnian, Croatian and Serbian editions, so it is applied as written. "
+            "Čl. 6 tač. 9 ends 'za statistiku,' as tač. 7 does (9/10 čl. 2 adds words ending 'statistiku.' after "
+            "'takmičenjima' in both points; the consolidation keeps the comma of 10/08 at the end of tač. 7 and drops it in "
+            "tač. 9). Čl. 16, 24, 29 and 48: paragraphs and points the PDF prints on one line are split as 10/08 prints them "
+            "(čl. 16 and 29 have five paragraphs).",
+            "Čl. 51b, which 9/10 čl. 8 inserted, was deleted by 44/11 čl. 3 ('Član 51b., briše se.'); the consolidation does "
+            "not print it, and it is an entry '(brisano)' here, as the other FBiH texts in corpus/ print a deleted article.",
+            "Readings kept from the consolidation: 44/11 čl. 2 quotes the words it replaces in čl. 35 st. 7 as 'u roku od 20 "
+            "dana od dana isteka roka …' where the text reads 'u roku od 20 radnih dana …' (applied to the whole phrase: 'u "
+            "roku od 90 dana od dana isteka roka za podnošenje porezne prijave'); 7/13 čl. 11 quotes 'nerezidenti Federacije "
+            "BiH' where čl. 37 st. 2 reads 'nerezidenti Federacije'; 44/11 adds čl. 35 st. 8 without its number, printed "
+            "'(8)' as the other paragraphs; 9/10 čl. 3 replaces čl. 10 st. 4 tač. 5 with text ending 'statistiku.' and no "
+            "closing quotation mark, kept as 'statistiku,' before tač. 6. The formula of čl. 49 is on neither the "
+            "Government's page nor the Tax Administration's copy of 10/08 (an image in the gazette, probably) and is the "
+            "consolidation's, unchecked.",
             "The lettered sub-titles of chapter II ('A. Dohodak od nesamostalne djelatnosti' … 'E. Dohodak od "
             "nagradnih igara i igara na sreću') are division titles (split_articles with lettered_titles, MH-288). Čl. 49 "
             "prints a formula over four lines ('100' / 'neto plaća uposlenika x 95' / 'Bruto= ---…--- = 1.52555' / "
@@ -542,73 +622,31 @@ FBIH_ACTS = {
         ],
     },
     "fbih-admin": {
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf",
-        "page": PUFBIH_API,
-        "amendment_urls": [PUFBIH + "6a36f-zakon_o_poreznoj_upravi_fbih__bs.pdf", PUFBIH + "73457-28_4-bs.pdf",
-                           PUFBIH + "26bfe-57_-09-bs.pdf", PUFBIH + "1d633-40_10-bs.pdf", PUFBIH + "5b779-27_12-bs.pdf",
-                           PUFBIH + "0656f-7_13-bs.pdf", PUFBIH + "21231-izmjena-71-14.pdf",
+        "url": FBIH_REGISTER + "2002/zakoni/33_bos.htm",
+        "page": FBIH_REGISTER + "2002/zakoni%20registar%202002.htm",
+        "amendment_urls": [FBIH_REGISTER + "2004/zakoni/13bos.htm", FBIH_REGISTER + "2009/zakoni/37bos.htm",
+                           FBIH_REGISTER + "2010/zakoni/26bos.html", FBIH_REGISTER + "2012/zakoni/11.html",
+                           FBIH_REGISTER + "2013/zakoni/3.html", PUFBIH + "21231-izmjena-71-14.pdf",
                            PUFBIH + "6203c-izmjena-zakona-o-poreznoj-upravi-91-15.pdf",
-                           PUFBIH + "020ba-zakon-o-izmjenama-i-dopunama-44-22-bs.pdf"],
+                           PUFBIH + "020ba-zakon-o-izmjenama-i-dopunama-44-22-bs.pdf", FBIH_ADMIN_CONSOLIDATED,
+                           PUFBIH + "6a36f-zakon_o_poreznoj_upravi_fbih__bs.pdf", PUFBIH + "1d633-40_10-bs.pdf"],
         "jurisdiction": "fbih",
         "slug": "zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine",
         "title": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
-        "consolidated": True,
+        "consolidated": False,
+        "reader": "fbih_register",
         "layout": {"line_paragraphs": True},
-        "translate": ("", "•"),
-        "join": [
-            "Direktor, uz saglasnost ministra a prema",
-            "- u postupku otkrivanja, istraživanja, s",
-            "Pravno lice ili organizacija iz Federaci",
-            "Ukoliko porezni obveznik koji je trenutno registriran prema gore navedenim stavovima promi",
-            "Organ uprave ili drugi nadležni organ koji vo",
-            "Porezna prijava će se smatrati primljenom od Porezne uprave na da",
-            "Lice koje kupi ili primi na poklon imovi",
-            "Iznosi koji su naplaćeni, prema ovom pog",
-            "Rješenje o naplati porezne obaveze iz novčanih sredstava je ",
-            "Prihod od prodaje imovine poreznog obvez",
-            "Obavijest se upisuje u sudske registre. ",
-            "Na iznos porezne obaveze ili kazne koja ",
-            "Povrat preplate koji porezni obveznik za",
-            "Kada je porezna obaveza dospjela za napl",
-            "Lice koje ne podnese obavijesnu prijavu ",
-            "Zakon o Poreznoj upravi Federacije BiH (",
-        ],
-        "replace": [
-            ("Član 77. Briše se", "Član 77.\n(brisano)"),
-            ("Članovi 90.-93. brisani", "Član 90.\n(brisano)\nČlan 91.\n(brisano)\nČlan 92.\n(brisano)\nČlan 93.\n(brisano)"),
-            ("Predsjedavajući Doma naroda Parlamenta Federacije BiH", ""),
-        ],
+        "translate": None,
+        # čl. 98 is broken over three lines ('br.' / '18/96 i 32/00) … ovog' / 'Zakona.')
+        "join": ["Zakon o Poreznoj upravi Federacije BiH (''Službene"] * 2,
+        "replace": [(line, "") for line in ["Predsjedavajući", "Doma naroda", "Parlamenta Federacije BiH",
+                                            "prof. dr. Ivo Komšić, s.r.", "Predstavničkog doma", "Ismet Briga, s.r."]],
+        # čl. 76: the page prints st. 1 and 2 on one line; 40/10 čl. 39 replaces st. 2 and 3 ('Porezni obveznik ulaže
+        # žalbu …', 'Žalbu u prvom stupnju …') and renumbers st. 4 ('Žalba odlaže …') as st. 5
+        "split": [("Na rješenje Porezne uprave kojim se utvrđuje dodatno", "Porezni obveznik ulaže žalbu")],
         "edits": "fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json",
-        "notes": [
-            "Text: Tax Administration of FBiH (pufbih.ba), 'Zakon o Poreznoj upravi Federacije Bosne i Hercegovine "
-            "('Službene novine FBiH', broj: 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 i 44/22) - "
-            "neslužbena prečišćena verzija -', PDF with a text layer, listed by the site's API (" + PUFBIH_API + ", "
-            "entry 'Z1 - Zakon o Poreznoj upravi Federacije BiH') with the law 33/02 and the eight amending acts. Not "
-            "gazette pages; the consolidation is unofficial. Its title lines and the signature line after čl. 99 are "
-            "left out.",
-            "Paragraphs are not numbered (cited by position, 'stava 2. ovog člana'): each line that is not a list item "
-            "is a paragraph. Čl. 3 numbers its definitions '(1)' … '(14)' and prints the defining text as bullet "
-            "items; the bullets are the Symbol font's U+F0B7, read as '•'.",
-            "Compared with the amending acts the Tax Administration posts (Bosnian texts) word by word for the text "
-            "they insert or replace and that still stands: 7/13 (čl. 39, 63), 91/15 and 44/22 (čl. 2 st. 1, čl. 12a, "
-            "čl. 90 to 93) match; 57/09's text was replaced by 71/14. The consolidation rewords some text of 27/12 and "
-            "71/14, corrected to the amending acts (edits in "
-            "scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json): čl. 2 st. 2 "
-            "(the gazette citations, 'Sl. novine' for 'Službene novine', and 'obveznicama Federacije BiH po osnovu' for "
-            "'obveznicama Federacije Bosne i Hercegovine na osnovu'), čl. 50 ('zemljišnoknjižnog', 'prestaje' for "
-            "'zemljišno-knjižnog', 'a prestaje'), čl. 54 st. 15 (several words), and the second paragraph 27/12 added "
-            "to čl. 81, 84, 88, 94a and 94b ('odgovorna osoba u pravnom licu kaznit će se' for 'odgovorno lice u "
-            "pravnom licu bit će kažnjeno'). Text inserted so keeps the amending act's straight quotation marks. In "
-            "čl. 50 27/12 prints 'Zakonska hipoteka nastaje …' and 'Poreznom obvezniku čija je …' in one paragraph "
-            "(as the copy's text layer reads); the consolidation's two paragraphs are kept. The copy of 40/10 is the "
-            "Serbian edition ('Poreska uprava') and 28/04's provisions were replaced later, so these were checked for "
-            "content only; the text that 40/10 and 33/02 wrote is the consolidation's.",
-            "Deleted articles are printed 'Član 77. Briše se' (40/10 čl. 40) and on one line 'Članovi 90.-93. brisani' "
-            "(44/22 čl. 3: 'Čl. 90. do 93. brišu se.'); each is an entry of its own with the text '(brisano)', as the "
-            "other FBiH texts in corpus/ print a deleted article.",
-            FBIH_CHECKED,
-        ],
+        "notes": FBIH_ADMIN_NOTES + [FBIH_CHECKED],
     },
 }
 ACTS.update(FBIH_ACTS)
@@ -628,6 +666,20 @@ def split_titles(lines: list[str]) -> tuple[list[str], list[str]]:
     return out, split
 
 
+def split_lines(lines: list[str], splits: list[tuple[str, str]]) -> tuple[list[str], list[str]]:
+    """(START, AT): the one line that starts with START and holds AT is split before AT."""
+    done = []
+    for start, at in splits:
+        hits = [i for i, line in enumerate(lines) if line.startswith(start) and at in line[len(start):]]
+        if len(hits) != 1:
+            raise SystemExit(f"split: {len(hits)} lines start with {start!r} and hold {at!r}, expected 1")
+        i = hits[0]
+        k = lines[i].index(at, len(start))
+        done.append(f"{lines[i][max(0, k - 25):k].strip()!r} / {at!r}")
+        lines[i:i + 1] = [lines[i][:k].rstrip(), lines[i][k:]]
+    return lines, done
+
+
 def build(key: str, offline: bool) -> None:
     act = ACTS[key]
     folder = ROOT / "corpus" / act["jurisdiction"] / act["slug"]
@@ -642,8 +694,18 @@ def build(key: str, offline: bool) -> None:
         for old in (folder / "raw").glob("*"):
             old.unlink()
         (folder / "raw" / raw_name(name, content_type, raw)).write_bytes(raw)
-    lines, notes = prepare(lines_of(raw, name, content_type), translate=act.get("translate"), replace=act["replace"],
-                           join=act["join"])
+    if act.get("reader") == "fbih_register":   # the Government of FBiH's old register pages (windows-1250 HTML)
+        lines = fbih_register.text_lines(raw)
+    else:
+        lines = lines_of(raw, name, content_type)
+    lines, notes = prepare(lines, translate=act.get("translate"), replace=act["replace"], join=act["join"])
+    if act.get("reader") == "fbih_register":
+        lines, joins = fbih_register.unwrap(lines)
+        if joins:
+            notes.append(f"Lines the page breaks inside a sentence joined ({len(joins)}×): " + "; ".join(joins) + ".")
+    lines, splits = split_lines(lines, act.get("split", []))
+    if splits:
+        notes.append("Lines that print two paragraphs or list items as one, split: " + "; ".join(splits) + ".")
     notes = act["notes"] + notes
     lines, split = split_titles(lines)
     if split:

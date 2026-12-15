@@ -1,7 +1,19 @@
 [
-  {"op": "replace", "by": "65/13 čl. 1", "article": "čl. 4",
-   "old": "5) učešće u nagradnim igrama i igrama na sreću.", "new": "5) učešća u nagradnim igrama i igrama na sreću."},
-  {"op": "replace", "by": "65/13 čl. 5", "article": "čl. 34", "field": "section",
-   "old": "8. Obračun poreza na dohodak od nagradnih igara i igara na sreću",
-   "new": "8. Obračun poreza na dohodak ostvaren učešćem u nagradnim igrama i igrama na sreću"}
+  {"op": "replace", "by": "65/13 čl. 1", "article": "čl. 4", "old": "5) učešće u nagradnim igrama i igrama na sreću.", "new": "5) učešća u nagradnim igrama i igrama na sreću."},
+  {"op": "replace", "by": "65/13 čl. 5", "article": "čl. 34", "field": "section", "old": "8. Obračun poreza na dohodak od nagradnih igara i igara na sreću", "new": "8. Obračun poreza na dohodak ostvaren učešćem u nagradnim igrama i igrama na sreću"},
+  {"op": "replace", "by": "10/08 čl. 10", "article": "čl. 10", "paragraph": 1, "old": "smatra se: bruto plaća koju", "new": "smatra se: brutoplaća koju"},
+  {"op": "replace", "by": "10/08 čl. 49", "article": "čl. 49", "paragraph": 1, "old": "zaposlenika u bruto iznosu,", "new": "zaposlenika u brutoiznosu,"},
+  {"op": "replace", "by": "10/08 čl. 49", "article": "čl. 49", "paragraph": 1, "old": "na osnovu bruto iznosa plaće", "new": "na osnovu brutoiznosa plaće"},
+  {"op": "replace", "by": "10/08 čl. 49", "article": "čl. 49", "paragraph": 1, "old": "ugovorene neto plaće u bruto plaću", "new": "ugovorene netoplaće u brutoplaću"},
+  {"op": "replace", "by": "9/10 čl. 2", "article": "čl. 6", "paragraph": 1, "old": "nadležnog organa za statistiku\n10) naknade", "new": "nadležnog organa za statistiku,\n10) naknade"},
+  {"op": "replace", "by": "9/10 čl. 4", "article": "čl. 15", "old": "u vezi sa djelatnošću poreznog obveznika, do visine utvrđene posebnim propisima;", "new": "u vezi sa djelatnošću poreznog obveznika, do visine utvrđene posebnim propisima,"},
+  {"op": "replace", "by": "9/10 čl. 5", "article": "čl. 24", "paragraph": 5, "old": "roditelj plaća alimetaciju.", "new": "roditelj plaća alimentaciju."},
+  {"op": "replace", "by": "44/11 čl. 2", "article": "čl. 35", "paragraph": 8, "old": "prebivalište poreznog obveznika", "new": "prebivalište poreznog obveznika."},
+  {"op": "insert_article", "by": "44/11 čl. 3", "after": "čl. 51a", "article": {"article": "čl. 51b", "paragraphs": ["(brisano)"]}},
+  {"op": "replace", "by": "7/13 čl. 1", "article": "čl. 2", "paragraph": 5, "old": "Nerezidentom, u smislu ovog Zakona, smatra", "new": "Nerezidentom, u smislu ovog Zakona smatra"},
+  {"op": "replace", "by": "7/13 čl. 3", "article": "čl. 5", "paragraph": 1, "old": "isplata osigurane sume ili druge naknade štete", "new": "isplata osigurane sume ili druge naknade, štete"},
+  {"op": "replace", "by": "7/13 čl. 8", "article": "čl. 24", "old": "iz člana 2. stav (3) i (4) ovog Zakona,", "new": "iz člana 2. st. (3) i (4) ovog Zakona,", "count": 3},
+  {"op": "replace", "by": "7/13 čl. 8", "article": "čl. 24", "paragraph": 7, "old": "Rezidentnim poreznim obveznicima iz člana 2. stav (3) se lični", "new": "Rezidentnim poreznim obveznicima iz člana 2. stav (3) ovog Zakona, se lični"},
+  {"op": "replace", "by": "7/13 čl. 11", "article": "čl. 37", "paragraph": 1, "old": "iz člana 2. stav (3) ovog Zakona,", "new": "iz člana 2. stav (3) ovoga Zakona,"},
+  {"op": "replace", "by": "7/13 čl. 11", "article": "čl. 37", "paragraph": 2, "old": "iz člana 2. stav (4) ovog Zakona", "new": "iz člana 2. stav (4) ovoga Zakona"}
 ]
