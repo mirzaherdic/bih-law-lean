@@ -15,6 +15,9 @@ Sources:
     Authority's Bosnian PDF (with a text layer), and its thirteen amending rulebooks are applied by amend.py (VAT_AMENDMENTS):
     those of 2006–2010 from the Authority's PDFs, those of 2017 on from the free PDF of the whole gazette issue
     (gazette_issue(): the Bosnian text is cut out for the check that every inserted text is in the amending act).
+    MH-296: the excise and excise-stamp rulebooks (50/09, no act page before 2011) likewise start from the Authority's
+    PDFs, their amending rulebooks from the act pages (2011 on; 48/12 from its issue PDF); the registration rulebook
+    (51/12, 68/16) from act pages only.
   - FBiH: the Tax Administration of FBiH's unofficial consolidated texts ('neslužbena prečišćena verzija'), PDFs with
     a text layer listed by its API (https://pufbih.ba/api/regulations/public/all, entries 'pravilnici'; see
     scripts/corpus/tax.py). Gazette pages of Službene novine FBiH need a subscription, and the Government's register
@@ -327,6 +330,241 @@ def rs_act(slug: str, title: str, gazette: str, law: str, snapshot: str, url: st
     return act
 
 
+FBIH_SCAN = ("Amendments: the act lists of Službene novine FBiH 2017–2026 on sluzbenilist.ba (gazette_toc.py's issue pages, "
+             "MH-296, read 2026-12-15; 5 issues list no act and were not checked: one of 2018, two of 2019, two of 2022) "
+             "show {}.")
+STATE_SCAN = ("Amendments: the act lists of Službeni glasnik BiH 2009–2026 on sluzbenilist.ba (gazette_toc.py's issue pages, "
+              "titles matched for 'PRAVILNIK … AKCIZ | MARKIC | JEDINSTVENI REGISTAR', MH-296, read 2026-12-15) show {}. Issues "
+              "whose page lists no act were not checked.")
+UIO_EXCISE = "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/"
+# The eight amending rulebooks: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML from 2011), except
+# 48/12, whose act page prints '@@*' for some quotation marks: there the free PDF of the whole gazette issue (text layer).
+EXCISE_AMENDMENTS = [
+    {"act": "80/11", "file": "80-11.html", "url": SL + "gztz5k76kjn45hPHSR24jb4k="},
+    gazette_issue("48/12", "U Pravilniku o primjeni Zakona o akcizama u Bosni i Hercegovini (\"Službeni glasnik BiH\", br. 50/09 i "
+                  "80/11)", "Broj 02-02-38-2/12"),
+    {"act": "74/14", "file": "74-14.html", "url": SL + "tlwZ7uTBB5o="},
+    {"act": "85/17", "file": "85-17.html", "url": SL + "n21INzRmF2Q="},
+    {"act": "4/18", "file": "4-18.html", "url": SL + "BRZYicBhN60="},
+    {"act": "3/21", "file": "3-21.html", "url": SL + "m2vSx5jfvOk="},
+    {"act": "62/21", "file": "62-21.html", "url": SL + "jaonSjohz4nh78h77LwhI="},
+    {"act": "85/22", "file": "85-22.html", "url": SL + "jbnW4qSn3tk="},
+]
+EXCISE_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+    "title": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+    "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+    "law": "Zakon o akcizama u Bosni i Hercegovini čl. 43; Zakon o sistemu indirektnog oporezivanja u BiH čl. 14",
+    "url": UIO_EXCISE + "B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+    "start": "Na osnovu člana 14. Zakona o sistemu indirektnog oporezivanja u Bosni i Hercegovini („Službeni glasnik BiH, br. 44/03",
+    "end": "Broj:50-4-66-36/09",
+    "notes": [
+        "Bylaw of the Governing Board of the Indirect Taxation Authority under Zakon o sistemu indirektnog oporezivanja u "
+        "BiH čl. 14 and Zakon o akcizama u BiH čl. 43, adopted at its session of 18 June 2009 (Broj 50-4-66-36/09, signed "
+        "19. 6. 2009); Službeni glasnik BiH 50/09 (29. 6. 2009). In force on the eighth day after publication; it repealed the "
+        "rulebook of the same title of 18/05 and 45/05 (čl. 72).",
+        "Base text: the Indirect Taxation Authority's PDF of 50/09 (uino.gov.ba, PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/, the "
+        "Bosnian edition), with a text layer (not a scan). It is the Authority's copy, not the gazette page: free act pages on "
+        "sluzbenilist.ba start in 2011 and the PDF of issue 50/09 is not free. Not compared with the gazette page.",
+        "Not an official consolidated text (none exists on an official site): 50/09 with the eight amending rulebooks applied "
+        "by scripts/corpus/tax_bylaws.py (amend.py; MH-296). Sources of the amending acts: the act pages of Službeni glasnik BiH "
+        "on sluzbenilist.ba (80/11, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22; free HTML, the publisher's Latin text) and, for "
+        "48/12, the Bosnian text in the free PDF of the whole issue (its act page prints '@@*' for two quotation marks). The "
+        "2012 and 2014 issue PDFs were compared with the act pages where the texts looked odd and print the same words "
+        "('0.013 g/1', 'ne veći od od', '?' between two tariff codes of čl. 9 st. 3 tač. a), '0,20 KM/1', 'srazmjemo'); they "
+        "are kept as printed.",
+        "The amending acts' first articles list the earlier ones: 74/14 '50/09, 80/11 i 48/12', 85/17 '… i 74/14', 4/18 '… i "
+        "85/17', 3/21 '… 85/17 i 4/18', 62/21 '… 4/18 i 3/21'. 85/22 lists '50/09, 80/11, 48/12, 74/14, 85/17 i 4/18' and "
+        "leaves out 3/21 and 62/21, which only change tariff codes in čl. 3, 4, 6, 8, 9 and 10; both are applied.",
+        "Readings: 48/12 čl. 1 replaces the definition of 'držalac skladišta ulja za loženje' in čl. 2 and 'adds' the term "
+        "'Carinska tarifa Bosne i Hercegovine … CT BiH' without saying where; it is put after the last definition, with the "
+        "quotation marks and full stop 48/12 prints. Article titles inserted or replaced keep the amending act's form "
+        "('Kerozin (petrolej)' in čl. 5 is printed without parentheses). Where an amending act replaces a whole article or "
+        "list and closes its quotation after the last item, a full stop printed outside the quotation marks is left out "
+        "(čl. 3 st. 2 tač. e), čl. 5, čl. 49 st. 4, čl. 71a). 48/12 čl. 12 names 'stava (2) Pravilnika' where čl. 49 st. 3 "
+        "tač. a) prints 'stava (2) pravilnika'; it is replaced by 'stava (1) tačka c) Pravilnika' (čl. 46, by then without "
+        "numbered paragraphs, has the invoice clause in tač. c)). 48/12 čl. 13 replaces the full stop after 'iznosu' in čl. 50 "
+        "st. 3 tač. c) by a comma and adds words; the sentence that followed ('Faktura koja ne sadrži …') is kept after a full "
+        "stop. 48/12 čl. 14 deletes the mark 'EX 1' in čl. 51 st. 2 tač. a) together with the dash joining it "
+        "('prijave–EX 1 s'). 74/14 čl. 2 adds ', fizičkog lica' after 'pravnog lica' in čl. 14 st. 2 and 4, where no comma "
+        "follows 'pravnog lica' ('pravnog lica ili preduzetnika'). 4/18 čl. 2, 4 and 5 replace 'd) i e)' by 'd), e) i g)' in "
+        "čl. 13, 29 and 34 st. 1. 3/21 čl. 2 replaces the two tariff codes '2710 20 15 00' and '2710 20 17 00' in čl. 4 tač. b) "
+        "by one, '2710 20 16 00'. 85/22 čl. 1 deletes čl. 19 st. 1 and renumbers st. 2–6; čl. 19 st. 2 (st. 3 before) still "
+        "says 'Na proizvode iz stava (2) ovog člana', meaning the paragraph that is st. 1 since 85/22; kept as amended.",
+        "Not ingested: the forms (PPPA, PSA, PDA with its Uputstvo za popunjavanje prijave akcize as replaced by 85/17 and 4/18 "
+        "čl. 8, SNA, PPLO, ZPLO, RSUL, IKUL, PUT-II to PUT-V) and the amending acts' own articles on entry into force.",
+        STATE_SCAN.format("50/09 and exactly these eight amending rulebooks (80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, "
+                          "85/22), the last of 27. 12. 2022"),
+    ],
+    "consolidated": False,
+    "amendments": EXCISE_AMENDMENTS,
+    "published": {"issue": "50/09", "date": "2009-06-29",
+                  "source": "act list of Službeni glasnik BiH 50/09 on sluzbenilist.ba (gazette_toc.py, MH-296)"},
+    "joins": ["(2) Ostali proizvodi od kahve koji u sebi sadrže 50%"],
+}
+
+STAMPS_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+    "title": "Pravilnik o akciznim markicama za duhanske prerađevine, alkoholna pića, voćnu prirodnu rakiju, kahvu i vino",
+    "gazette": "Službeni glasnik BiH 50/09, 74/14, 85/22",
+    "law": "Zakon o akcizama u Bosni i Hercegovini čl. 25 st. 3; Zakon o sistemu indirektnog oporezivanja u BiH čl. 14 st. 3",
+    "url": UIO_EXCISE + "B-2-Pravilnik-o-akciznim-markicama-za-duhanske-preradevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-"
+           "vino-Sluzbeni-glasnik-BiH-broj-5009.pdf",
+    "start": "Na osnovu člana 14. stav (3) Zakona o sistemu indirektnog oporezivanja",
+    "end": "Broj:50-4-66-35/09",
+    "notes": [
+        "Bylaw of the Governing Board of the Indirect Taxation Authority under Zakon o sistemu indirektnog oporezivanja u "
+        "BiH čl. 14 st. 3 and Zakon o akcizama u BiH čl. 25 st. 3 (excise stamps on tobacco products, alcoholic drinks, fruit "
+        "brandy, coffee and wine), adopted 18 June 2009 (Broj 50-4-66-35/09, signed 19. 6. 2009); Službeni glasnik BiH 50/09 "
+        "(29. 6. 2009). In force on the eighth day after publication; it repealed the Pravilnik o poreznim markicama za "
+        "duhanske prerađevine i kontrolnim markicama za alkoholna pića i vina (18/05, 38/05, 74/05; čl. 27).",
+        "Base text: the Indirect Taxation Authority's PDF of 50/09 (uino.gov.ba, PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/), "
+        "with a text layer; not the gazette page (the PDF of issue 50/09 is not free). Not compared with the gazette page. The "
+        "Governing Board's letterhead printed above the enacting sentence is left out.",
+        "Not an official consolidated text: 50/09 with 74/14 and 85/22 applied by scripts/corpus/tax_bylaws.py (amend.py; "
+        "MH-296), both from their act pages on sluzbenilist.ba. 74/14 čl. 1 is compared with the free PDF of issue 74/14: both "
+        "print 'd) za kahvu na obrascu ZI-KA.2.' (kept).",
+        "Readings: 74/14 čl. 2 adds 'iz člana 12. stav (1) Zakona' after 'porezni obveznici' in čl. 18 st. 2, which begins "
+        "'Porezni obveznici' with a capital. 85/22 čl. 2 deletes čl. 21 st. 1 tač. h) and renames i) h). 85/22 replaces čl. 19 "
+        "st. 4 (the trezor's check that the excise was paid is dropped; only the printing price is checked), čl. 21 st. 2 and "
+        "čl. 22 st. 1–3 and 7.",
+        "Not ingested: the request forms ZI-DP, ZI-DZP, ZI-AL, ZI-KA (čl. 17 st. 3) and 74/14's form.",
+        STATE_SCAN.format("50/09, 74/14 and 85/22 and no other act of this title"),
+    ],
+    "consolidated": False,
+    "amendments": [
+        {"act": "74/14", "file": "74-14.html", "url": SL + "LefpgSIXBVo="},
+        {"act": "85/22", "file": "85-22.html", "url": SL + "6yQ0AWDJgtA="},
+    ],
+    "corrections": [("3) Izdavanje markica obavlja", "(3) Izdavanje markica obavlja",
+                     "the source prints the paragraph number of čl. 19 st. 3 without its opening bracket, so the splitter "
+                     "would read it as a point of st. 2; 85/22 čl. 1 counts the paragraph after it as st. (4)")],
+}
+
+REGISTRATION_ACT = {
+    "jurisdiction": "state",
+    "slug": "pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+    "title": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
+    "gazette": "Službeni glasnik BiH 51/12, 68/16",
+    "law": "Zakon o sistemu indirektnog oporezivanja u BiH čl. 14; Zakon o porezu na dodatu vrijednost čl. 44, 57–62; "
+           "Zakon o postupku indirektnog oporezivanja",
+    "url": SL + "2aEb0HD87is=",
+    "start": "Na osnovu člana 14. Zakona o sistemu indirektnog oporezivanja u Bosni i Hercegovini (\"Službeni glasnik BiH\", br. "
+             "44/03, 52/04 i 49/09)",
+    "end": "Broj 02-02-39-2/12",
+    "notes": [
+        "Bylaw of the Governing Board of the Indirect Taxation Authority under Zakon o sistemu indirektnog oporezivanja u "
+        "BiH čl. 14, Zakon o Upravi za indirektno oporezivanje čl. 15 st. 1 and 18 st. 2 and the VAT, excise and indirect "
+        "taxation procedure laws (registration in the single register of indirect taxpayers), 5 June 2012 (Broj "
+        "02-02-39-2/12); Službeni glasnik BiH 51/12 (3. 7. 2012). In force on the eighth day after publication; it ended the "
+        "application of the rulebook of the same title of 28/07 and 54/10 (čl. 45).",
+        "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba (free HTML, the publisher's Latin text; it says the act "
+        "'was not entered in Bosnian'). The Authority's PDF (uino.gov.ba, PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-2-…) was not "
+        "used. The Uputstvo za popunjavanje zahtjeva za registraciju, the form ZR1 and the model certificate printed after "
+        "the signature are not ingested.",
+        "Not an official consolidated text: 51/12 with the Pravilnik o izmjenama i dopunama (Službeni glasnik BiH 68/16, 13. 9. "
+        "2016, Governing Board, 2 September 2016) applied by scripts/corpus/tax_bylaws.py (amend.py; MH-296, 77 edits), from "
+        "its act page. Where the act page and the free PDF of issue 68/16 differ, the PDF was read: the new čl. 5 st. 4 is "
+        "printed 'riješenje' in the PDF and 'iješenje' on the act page; 'riješenje' is kept (the check that inserted text is "
+        "in the amending act skips that word). 68/16 čl. 23 (pending procedures finished under the new rules) and čl. 24 are "
+        "the amending act's own provisions and are not part of the text.",
+        "Readings: 68/16 čl. 2 deletes the full stop after 'oporezivanje' in čl. 2 and adds the definition of 'povezano lice' "
+        "without other punctuation; it is put on a line of its own. 68/16 čl. 5 deletes 'želi dobrovoljno da' in čl. 12 st. 1 "
+        "tač. b) alineje 1) and 3), which print the same words, and adds 'stav (1) i' after '57.' in both ('člana 57. stav (1) "
+        "i stav (12)'). Its replacement of tač. d) alineje 4) to 7) (4)–6) deleted, a new 4), 7) renumbered 5) and extended) "
+        "is one edit. 68/16 čl. 6 replaces čl. 13 tač. e) by words with no final punctuation; the semicolon that ended e) is "
+        "kept. 68/16 čl. 8 adds the PIB/JIB clause after 'BiH' in čl. 15 st. 1 tač. f) alineja 2), before ', prethodnog "
+        "vlasnika'. 68/16 čl. 17 deletes čl. 37, kept as '(brisano)' with its title. 68/16 čl. 19 adds '34,' after '33' and "
+        "'36,' after '35.' in čl. 39 st. 1 ('čl. 33, 34, 35., 36, 38. i 40.'). 68/16 čl. 20 replaces 'lica koja' by 'obveznika "
+        "koji' in čl. 41 st. 2, which prints 'lica koje obavlja'; read as that phrase ('obveznika koji obavlja'). 68/16 čl. 1 "
+        "replaces 'Odsjek za pružanje usluga poreznim obveznicima' only in the provisions it names; čl. 34 st. 1 and čl. 39 st. "
+        "3, which also printed it, are replaced by 68/16 čl. 15 and 19.",
+        STATE_SCAN.format("51/12 and 68/16 and no other amending act of this title (54/10 amended the earlier rulebook of "
+                          "28/07)"),
+    ],
+    "consolidated": False,
+    # 68/16: its act page prints 'iješenje' in the new čl. 5 st. 4, where the gazette issue PDF prints 'riješenje';
+    # the PDF's text layer in turn loses hyphens at line ends ('PDVu'), so the act page is the source checked against.
+    "amendments": [{"act": "68/16", "file": "68-16.html", "url": SL + "SDILElzhtRA="}],
+}
+
+FBIH_ID_ACT = fbih_act(
+    "pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-"
+    "teritoriji-federacije-bosne-i-hercegovine",
+    "Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika na "
+    "teritoriji Federacije Bosne i Hercegovine",
+    "Službene novine Federacije BiH 69/17, 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26, 35/26",
+    "Zakon o Poreznoj upravi Federacije BiH",
+    "https://pufbih.ba/v1/public/upload/zakoni/15052026PRAVILNIK%20O%20DODJELJIVANJU%20ID.pdf",
+    "I. OSNOVNE ODREDBE", "Ministrica",
+    [
+        "Bylaw of the Federal Minister of Finance on taxpayer identification numbers, registration and the Tax "
+        "Administration's registers (Zakon o Poreznoj upravi Federacije BiH); Službene novine Federacije BiH 69/17 (13. 9. "
+        "2017). In force on the day after publication, applied from 1 October 2017 (čl. 46); it repealed the Pravilnik o "
+        "dodjeljivanju identifikacionih brojeva i poreznoj registraciji poreznih obveznika na teritoriji Federacije Bosne i "
+        "Hercegovine (čl. 45). The consolidation prints neither the enacting sentence nor the number and date under the "
+        "signature, only 'Ministrica Jelka Milićević, s. r.' (left out).",
+        "Version: the Tax Administration's consolidation of 15 May 2026, which lists 69/17 and eight amending rulebooks to "
+        "'36/26' (35/26, see below). Its copy of 69/17 (source_urls) is a scan without a text layer, so even the base "
+        "text could not be compared; its API lists copies of 17/18 (under the title 'indentifikacionih'), 32/20, 89/22, "
+        "36/24, 27/25, 19/26 and '36/26' (35/26), and 79/25 with no file (whether each copy has a text layer was not checked). "
+        "The comparison with the amending rulebooks is left to a follow-up issue (as MH-295 did for the other FBiH rulebooks).",
+        "Kept as printed: čl. 6 st. 2 'PJIB i i FJIB' (findings/lint.json LINT-00033; the scan of 69/17 could not be read); "
+        "čl. 22 st. 1 is printed '1)' without its opening bracket.",
+        "The forms (POR-500 to POR-505, EB-506, EB-507, PI-508 and the others named in čl. 1 st. 2) are not ingested.",
+        "The last amending rulebook is in issue 35/26 (13. 5. 2026, 'Pravilnik o izmjeni i dopuni …') by the act list of that "
+        "issue; the Tax Administration's consolidation and its API list it as 36/26 (the API's file name reads '35-26'). The "
+        "gazette number of the act list is used.",
+        FBIH_SCAN.format("69/17 and exactly the eight amending rulebooks 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26 and 35/26"),
+    ],
+    [PUFBIH + "d163c-pravilnik-o-dodjeli-id-broja-novi.pdf"],
+    replace_lines=[
+        ("Član 23a. se briše", "Član 23a.\n(brisano)",
+         "the consolidation prints the heading with the words 'se briše' and no text; recorded as a deleted article"),
+        ("Član 23c. se briše", "Član 23c.\n(brisano)",
+         "the consolidation prints the heading with the words 'se briše' and no text; recorded as a deleted article"),
+        ("VI. REGISTRI I EVIDENCIJE A. Registri Porezne uprave", "VI. REGISTRI I EVIDENCIJE\nA. Registri Porezne uprave",
+         "the chapter title and the lettered sub-title are drawn on one line"),
+    ],
+    joins=["(2) Sastavni dio ovog pravilnika su obrasci: Prijava za registraciju pravnih lica",
+           "(1) Dodjeljivanje identifikacionog broja poreznim obveznicima organima uprave"],
+)
+UREDBA_ACT = fbih_act(
+    "uredba-o-naknadama-koje-nemaju-karakter-place",
+    "Uredba o naknadama koje nemaju karakter plaće",
+    "Službene novine Federacije BiH 29/25, 48/25",
+    "not stated in the source (it prints no enacting sentence)",
+    PUFBIH + "7e91a-uredba-o-naknadama-koje-nemaju-karakter-place-29-25.pdf",
+    "Član 1.", "V. broj 686/2025",
+    [
+        "Decree of the Government of FBiH on allowances that are not salary (transport, separate life and lodging, severe "
+        "disability or illness, overtime, night and holiday work) of civil servants and employees of federal administrative "
+        "bodies, 16 April 2025 (V. broj 686/2025); Službene novine Federacije BiH 29/25, published 18. 4. 2025, in force the "
+        "next day (čl. 9; dates from the Tax Administration's footnote). It repealed the Uredba o naknadama i drugim "
+        "materijalnim pravima koja nemaju karakter plaće (63/10, 22/11, 66/11, 51/12, 99/22, 15/23, 68/23; čl. 8).",
+        "Not an official consolidated text: 29/25 with the Uredba o dopuni (48/25, V. broj 1045/2025, 25 June 2025, published "
+        "27. 6. 2025) applied by scripts/corpus/tax_bylaws.py (amend.py; MH-296), from the Tax Administration's copy. 48/25 čl. 1 "
+        "adds words after 'bolesti' 'in the seventh line' of čl. 4 st. 2 and deletes the comma there: the only 'bolesti' of "
+        "that paragraph followed by a comma ('druge teške bolesti, kao i'). Compared with the Tax Administration's "
+        "consolidation (ed6f7-…-48-25.pdf): the same words, apart from its footnotes and line breaks.",
+        "Kept as printed: čl. 2 st. 5 has a second, unnumbered paragraph ('Zloupotreba korištenja naknade …'), kept as a "
+        "second line of st. 5.",
+        FBIH_SCAN.format("29/25 and 48/25 and no other act of this title after 29/25 (99/22, 15/23 and 68/23 amended "
+                     "the earlier Uredba of 63/10, which shares the short title 'Uredba o naknadama koje nemaju karakter plaće')"),
+    ],
+    [],
+    source=("Base text: the Tax Administration of FBiH's copy of 29/25 (PDF with a text layer, listed by its API, " + PUFBIH_API +
+        ", entry 'uredbe'). It begins with the title and gazette number and prints no enacting sentence, so the law the decree "
+        "implements is not stated in the text read. Not the gazette page (gazette pages of Službene novine FBiH need a "
+        "subscription); the Government's register of uredbe for 2025 (fbihvlada.gov.ba) lists the title with no text."),
+    consolidated=False,
+    amendments=[{"act": "48/25", "file": "48-25.pdf",
+                 "url": PUFBIH + "3f74a-uredba-o-dopuni-uredbe-o-naknadama-koje-nemaju-karakter-place-48-25.pdf"}],
+)
+
+
 ACTS = [
     {
         "jurisdiction": "state",
@@ -398,6 +636,11 @@ ACTS = [
                       "source": "act list of Službeni glasnik BiH 93/05 on sluzbenilist.ba (gazette_toc.py, MH-294)"},
     },
     INCOME_ACT,
+    EXCISE_ACT,
+    STAMPS_ACT,
+    REGISTRATION_ACT,
+    FBIH_ID_ACT,
+    UREDBA_ACT,
     fbih_act(
         "pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
         "Pravilnik o primjeni Zakona o porezu na dobit",

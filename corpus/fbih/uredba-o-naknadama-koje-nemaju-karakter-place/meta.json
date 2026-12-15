@@ -1,0 +1,22 @@
+{
+  "title": "Uredba o naknadama koje nemaju karakter plaće",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 29/25, 48/25",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/7e91a-uredba-o-naknadama-koje-nemaju-karakter-place-29-25.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/3f74a-uredba-o-dopuni-uredbe-o-naknadama-koje-nemaju-karakter-place-48-25.pdf"
+  ],
+  "fetched_at": "2026-12-15T03:31:36Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "Decree of the Government of FBiH on allowances that are not salary (transport, separate life and lodging, severe disability or illness, overtime, night and holiday work) of civil servants and employees of federal administrative bodies, 16 April 2025 (V. broj 686/2025); Službene novine Federacije BiH 29/25, published 18. 4. 2025, in force the next day (čl. 9; dates from the Tax Administration's footnote). It repealed the Uredba o naknadama i drugim materijalnim pravima koja nemaju karakter plaće (63/10, 22/11, 66/11, 51/12, 99/22, 15/23, 68/23; čl. 8).",
+    "Base text: the Tax Administration of FBiH's copy of 29/25 (PDF with a text layer, listed by its API, https://pufbih.ba/api/regulations/public/all, entry 'uredbe'). It begins with the title and gazette number and prints no enacting sentence, so the law the decree implements is not stated in the text read. Not the gazette page (gazette pages of Službene novine FBiH need a subscription); the Government's register of uredbe for 2025 (fbihvlada.gov.ba) lists the title with no text.",
+    "Not an official consolidated text: 29/25 with the Uredba o dopuni (48/25, V. broj 1045/2025, 25 June 2025, published 27. 6. 2025) applied by scripts/corpus/tax_bylaws.py (amend.py; MH-296), from the Tax Administration's copy. 48/25 čl. 1 adds words after 'bolesti' 'in the seventh line' of čl. 4 st. 2 and deletes the comma there: the only 'bolesti' of that paragraph followed by a comma ('druge teške bolesti, kao i'). Compared with the Tax Administration's consolidation (ed6f7-…-48-25.pdf): the same words, apart from its footnotes and line breaks.",
+    "Kept as printed: čl. 2 st. 5 has a second, unnumbered paragraph ('Zloupotreba korištenja naknade …'), kept as a second line of st. 5.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 on sluzbenilist.ba (gazette_toc.py's issue pages, MH-296, read 2026-12-15; 5 issues list no act and were not checked: one of 2018, two of 2019, two of 2022) show 29/25 and 48/25 and no other act of this title after 29/25 (99/22, 15/23 and 68/23 amended the earlier Uredba of 63/10, which shares the short title 'Uredba o naknadama koje nemaju karakter plaće').",
+    "Lines joined (a paragraph broken in the source, 1): 'i da svakodnevno putuje od tog' + 'mjesta do mjesta rada. Uz zaht'.",
+    "Amendments applied by scripts/corpus/tax_bylaws.py (amend.py, edits in scripts/corpus/amendments/fbih-uredba-o-naknadama-koje-nemaju-karakter-place.json; every inserted text was found in the amending act): 48/25 čl. 1: replace čl. 4."
+  ]
+}
