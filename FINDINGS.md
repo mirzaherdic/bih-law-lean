@@ -514,7 +514,7 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **28** · reference to a deleted provision: **7** · repeated word: **3**
+Total: broken reference to another act: **1** · broken internal reference: **30** · reference to a deleted provision: **7** · repeated word: **3**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -601,6 +601,13 @@ broken internal reference: 2
 
 - LINT-00011 (probable, broken internal reference) čl. 170: “člana 162. stav 1. tačka 5) ovog zakona” → čl. 162 st. 1 tač. 5. rs/zakon-o-radu čl. 162 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 5. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00011`
 - LINT-00012 (probable, broken internal reference) čl. 265: “člana 175. tačka b) ovog zakona” → čl. 175 st. 1 tač. b. rs/zakon-o-radu čl. 175 st. 1 (čl. 175 is printed as a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point b; its list has 8 numbered points (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00012`
+
+### corpus/rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj
+
+broken internal reference: 2
+
+- LINT-00040 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 2. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00040`
+- LINT-00041 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 3. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00041`
 
 ### corpus/state/izborni-zakon-bosne-i-hercegovine
 

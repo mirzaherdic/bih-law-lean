@@ -15,6 +15,11 @@
                      read with fbih_register.text_lines), whose lists drop every paragraph number and point label; the
                      labels are carried over line by line from the Bosnian copy the FBiH Securities Commission posts
                      (restore_labels, MH-301); 75/21 (the FBiH Parliament's adopted text) applied by amend.py.
+  rs-registration    Zakon o registraciji poslovnih subjekata u Republici Srpskoj 67/13, 15/16, 84/19, 1/26 (MH-302), built
+                     as the RS education and tax laws are, by rs_education.build: the National Assembly's adopted text
+                     of 67/13 (legacy .doc, its Word list numbers lost) is checked word by word against the 67/13 gazette
+                     page APIF posted (Wayback Machine; its letters read with shifted_cyrillic.py), which gives back the
+                     paragraph numbers, and the three amending laws are applied by amend.py (RS_ACTS).
 
 fetch_act.py's splitter is used in-process, after corrections of the extracted lines, each written to meta.json
 notes ("replace" and "join", fetch_act.prepare). The Brčko Zakon o preduzećima has a fourth division level
@@ -46,6 +51,7 @@ from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of,
                        split_articles)
 from tax import BRCKO_LETTERHEAD, brcko_page, brcko_url, split_lines  # noqa: E402
 import fbih_register  # noqa: E402
+import rs_education  # noqa: E402
 
 BRCKO_ENTERPRISES = "Zakon o preduzec-ima Brc--ko Distrikta BiH"
 BRCKO_REGISTRATION = "Zakon o registraciji poslovnih subjekata"
@@ -250,6 +256,194 @@ ACTS = {
             "2018/090, 2019/059, 2019/061 and 2022/004–005 list no act and stay unchecked) show 81/15 and 75/21 and no "
             "other act amending the law (checked 2026-12-15).",
         ],
+    },
+}
+
+RS_ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/"
+# APIF (Agencija za posredničke, informatičke i finansijske usluge, which runs the registration one-stop shop) posted the
+# gazette pages of 67/13 and 15/16 under files/RPS; read from the Wayback Machine (timestamp, path).
+APIF = "https://web.archive.org/web/{}id_/http://www.apif.net/files/RPS/"
+RS_MASTHEAD = ("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ ", "552-030-00026976-18")
+
+# Where the Assembly's adopted text of 15/16 words its text differently from the gazette page: (adopted wording, gazette
+# wording), each found exactly once; the edits follow the gazette. Three are in text the law inserts (čl. 34 st. 7 tač. e
+# 'prihvtanju', čl. 35 st. 1 tač. e 'ovlašćnog', čl. 53 st. 4 tač. b 'poslednje'); the others in its instructions.
+GAZETTE_WORDING_15_16 = [
+    ("” briše se zapeta i riječi", "” brišu se zapeta i riječi"),
+    ("dodaje se zapeta i nova tačka n)", "dodaju se zapeta i nova tačka n)"),
+    ("U članu 24. stavu 1.", "U članu 24. stav 1."),
+    ("U članu 32. stavu 1.", "U članu 32. stav 1."),
+    ("U članu 33. stavu 1.", "U članu 33. stav 1."),
+    ("U stavu 2. riječi: „sukcesivnog“ zamjenjuju se riječima:", "U stavu 2. riječ: „sukcesivnog“ zamjenjuje se riječju:"),
+    ("o prihvtanju te dužnosti", "o prihvatanju te dužnosti"),
+    ("potpis lica ovlašćnog za", "potpis lica ovlašćenog za"),
+    ("„i“ briše se i dodaje zapeta", "„i“ briše se i dodaje se zapeta"),
+    ("„Srpske“ dodaje se riječ: „i“", "„Srpske“ dodaju se riječ: „i“"),
+    ("u poslednje tri godine", "u posljednje tri godine"),
+    ("„o promjeni oblika” dodaje se zapeta", "„o promjeni oblika” dodaju se zapeta"),
+    ("U članu 66. stavu 4.", "U članu 66. stav 4."),
+    # commas and quotation marks in the inserted text (čl. 4, 5, 6, 9, 14, 20, 24–26, 28–30, 39 of 15/16)
+    ("preuzela odluku suda, ne interesuje", "preuzela odluku suda ne interesuje"),
+    ("u ''Službenom glasniku Republike Srpske'', objavljuje", "u ‘Službenom glasniku Republike Srpske’ objavljuje"),
+    ("JP ''Pošte Republike Srpske''", "JP ‘Pošte Republike Srpske’"),
+    ("rješenja u ''Službenom glasniku Republike Srpske''.", "rješenja u ‘Službenom glasniku Republike Srpske’."),
+    ("u st. 2. i 3, subjekti", "u st. 2. i 3. subjekti"),
+    ("Republike Srpske, mogu mijenjati", "Republike Srpske mogu mijenjati"),
+    ("kapitala u novcu odnosno vrijednost", "kapitala u novcu, odnosno vrijednost"),
+    ("hartijama od vrijednosti, banka prilaže", "hartijama od vrijednosti banka prilaže"),
+    ("svojstva člana, prilaže", "svojstva člana prilaže"),
+    ("društva sticaoca kao ni izvještaj", "društva sticaoca, kao ni izvještaj"),
+    ("uz pripajanje, ne zahtijeva", "uz pripajanje ne zahtijeva"),
+    ("poslovnog subjekta, primjenjuju se", "poslovnog subjekta primjenjuju se"),
+    ("oznake ''u stečaju'', odnosno ''u likvidaciji''", "oznake ‘u stečaju’, odnosno ‘u likvidaciji’"),
+    ("za registraciju, ukoliko ocijeni", "za registraciju ukoliko ocijeni"),
+    ("međusobno suprotni, obavezno", "međusobno suprotni obavezno"),
+    ("prijavljuju potraživanje, da solidarno", "prijavljuju potraživanje da solidarno"),
+    ("njihov povrat, u postupku", "njihov povrat u postupku"),
+    ("otvorenog akcionarskog društva pretvaranjem rezervi i neraspoređene dobiti u osnovni kapital, podnose",
+     "otvorenog akcionarskog društva pretvaranjem rezervi i neraspoređene dobiti u osnovni kapital podnose"),
+    ("po osnovu novih uloga, podnose", "po osnovu novih uloga podnose"),
+    ("kod zatvorenog akcionarskog društva, podnose", "kod zatvorenog akcionarskog društva podnose"),
+    ("zatvorenog akcionarskog društva pretvaranjem rezervi i neraspoređene dobiti u osnovni kapital, podnose",
+     "zatvorenog akcionarskog društva pretvaranjem rezervi i neraspoređene dobiti u osnovni kapital podnose"),
+    ("pretvaranjem potraživanja u ulog, podnose", "pretvaranjem potraživanja u ulog podnose"),
+]
+
+RS_ACTS = {
+    "rs-registration": {
+        "slug": "zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+        "title": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+        "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+        "published": {"issue": "67/13", "date": "2013-08-08",
+                      "source": "the masthead of Službeni glasnik Republike Srpske 67/13 on its gazette page ('Четвртак, "
+                                "8. август 2013. године')"},
+        "base": {"act": "67/13", "url": RS_ASSEMBLY + "Zakon_o_regist_poslovnih_subjekata_0.zip",
+                 "file": "Zakon_o_regist_poslovnih_subjekata_0.zip"},
+        "labels_from_gazette": True,
+        # The .doc prints the section titles of chapter II without their numbers, the title of section 3 as 'Postunje'
+        # and that of section 4 over two lines; the gazette: '1. Покретање поступка', …, '3. Поступање надлежног
+        # регистарског суда по пријави', '4. Поступак уписа у Регистар дијелова субјекта уписа и промјене сједишта
+        # субјекта уписа'.
+        "line_fixes": [("Pokretanje postupka", "1. Pokretanje postupka"),
+                       ("Postupanje Agencije po prijavi", "2. Postupanje Agencije po prijavi"),
+                       ("Postunje nadležnog registarskog suda po prijavi",
+                        "3. Postupanje nadležnog registarskog suda po prijavi"),
+                       ("Postupak upisa u Registar dijelova subjekta upisa i promjene",
+                        "4. Postupak upisa u Registar dijelova subjekta upisa i promjene sjedišta subjekta upisa"),
+                       ("sjedišta subjekta upisa", None)]
+                      # division titles: the gazette prints 'I - ОСНОВНЕ ОДРЕДБЕ', the .doc 'I OSNOVNE ODREDBE'
+                      + [(f"{n} {t}", f"{n} - {t}") for n, t in [
+                          ("I", "OSNOVNE ODREDBE"), ("II", "POSTUPAK REGISTRACIJE"), ("III", "OBAVEZNI PODACI REGISTRA"),
+                          ("IV", "ISPRAVE I DRUGI AKTI NEOPHODNI ZA UPIS U REGISTAR"),
+                          ("V", "ISPRAVE NEOPHODNE ZA UPIS STATUSNIH PROMJENA I PROMJENA"),
+                          ("VI", "ODLUKE NADLEŽNOG REGISTARSKOG SUDA"), ("VII", "PRAVNA SREDSTVA"),
+                          ("VIII", "BRISANJE UPISA U REGISTAR I LIKVIDACIJA"), ("IX", "OBAVEZNA OBAVJEŠTENJA"),
+                          ("X", "PRELAZNE I ZAVRŠNE ODREDBE")]],
+        # Where the adopted text words a provision differently from the gazette page (typing errors of the adopted
+        # text, a comma, a grammatical number), the gazette's wording.
+        "text_fixes": [
+            ("čl. 2", "na teritorji Republike", "na teritoriji Republike"),
+            ("čl. 2", "koji sardži aktuelne", "koji sadrži aktuelne"),
+            ("čl. 2", "pravni promet subjakata upisa", "pravni promet subjekata upisa"),
+            ("čl. 13", "pribavi odgovorajuću ispravu", "pribavi odgovarajuću ispravu"),
+            ("čl. 18", "registarski sud kojem su dostavljena", "registarski sud kojem je dostavljena"),
+            ("čl. 18", "vratiti ih nadležnom", "vratiti je nadležnom"),
+            ("čl. 20", "upisa koji provedu.", "upisa koji sprovedu."),
+            ("čl. 24", "odnosno boraviše lica", "odnosno boravište lica"),
+            ("čl. 25", "stranog pravnog lica, Agencija dostavlja", "stranog pravnog lica Agencija dostavlja"),
+            ("čl. 27", "glavnu knjigu Registra, u slučaju", "glavnu knjigu Registra u slučaju"),
+            ("čl. 28", "više poslovnih subjekta drugom", "više poslovnih subjekata drugom"),
+            ("čl. 28", "subjekta upisa koje se pripaja", "subjekta upisa koji se pripaja"),
+            ("čl. 28", "subjekta upisa koje prestaje da postoji pripajanjem drugom subjektu upisa, upisuje se",
+             "subjekta upisa koji prestaje da postoji pripajanjem drugom subjektu upisa upisuje se"),
+            ("čl. 28", "upisa upisuje se činjenica pripajanja", "upisa upisuju se činjenica pripajanja"),
+            ("čl. 29", "– brisanja, upisuje se broj", "– brisanja, upisuju se broj"),
+            ("čl. 31", "odnosno stečaja, pravosnažno rješenja suda", "odnosno stečaja pravosnažno rješenje suda"),
+            ("čl. 31", "iz stava 3. ovog člana nadležni", "iz stava 3. ovog člana, nadležni"),
+            ("čl. 47", "akcionara o povećanju osnovnog kapitala i", "akcionara o povećanju osnovnog kapitala,"),
+            ("čl. 66", "svoje rješenje, ako su", "svoje rješenje ako su"),
+            ("čl. 78", "Službenom glasniku Repulike Srpske", "Službenom glasniku Republike Srpske"),
+            ("čl. 80", "rješenja likvidaconom dužniku", "rješenja likvidacionom dužniku"),
+            ("čl. 86", "elektronskim putem proslijeđuje", "elektronskim putem prosljeđuje"),
+            ("čl. 87", "objavljivanje statustnih promjena", "objavljivanje statusnih promjena"),
+            ("čl. 89", "sudovi su dužni osigurati", "sudovi dužni su osigurati"),
+        ],
+        "gazette_pages": {
+            "67/13": {"url": APIF.format("20150220024442") + "Zakon_O_RPS.pdf", "file": "Zakon_O_RPS.pdf",
+                      "decode": "shifted_cyrillic",
+                      "start": "З АКО Н\nО РЕГИСТРАЦИЈИ ПОСЛОВНИХ СУБЈЕКАТА У", "end": "Број: 01-1655/13",
+                      "drop": [RS_MASTHEAD]},
+            "15/16": {"url": APIF.format("20160626150452").replace("http://www.apif.net/", "http://www.apif.net:80/")
+                             + "Zakon%20i%20izmjenama%20i%20dopunama%20zakona%20o%20RPS.pdf",
+                      "file": "Zakon_i_izmjenama_i_dopunama_zakona_o_RPS.pdf",
+                      "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nРЕГИСТРАЦИЈИ", "end": "Број: 02/1-021-131/16"},
+        },
+        "amendments": [
+            {"act": "15/16", "url": RS_ASSEMBLY + "Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20registraciji%20"
+                                                  "poslovnih%20subjekata_la.zip",
+             "file": "Zakon_o_izmjenama_i_dopunama_Zakona_o_registraciji_poslovnih_subjekata_la.zip",
+             "end": "Broj: 02/1-021-131/16", "compare": True, "gazette_wording": GAZETTE_WORDING_15_16},
+            # No gazette page of 84/19 or 1/26 was found; their inserted text is checked against the adopted text only.
+            {"act": "84/19", "url": RS_ASSEMBLY + "Zak%20o%20izmj%20i%20dop%20Zak%20o%20reg%20poslovnih%20subjekata%20u"
+                                                  "%20RS_la.zip",
+             "file": "Zak_o_izmj_i_dop_Zak_o_reg_poslovnih_subjekata_u_RS_la.zip", "end": "Broj: 02/1-021-927/19"},
+            {"act": "1/26", "url": RS_ASSEMBLY + "la/Zak%20o%20izmj%20i%20dop%20Zak%20o%20regis%20posl%20subjekat.zip",
+             "file": "Zak_o_izmj_i_dop_Zak_o_regis_posl_subjekat.zip", "end": "Broj: 02/1-021-1668/25"},
+        ],
+        "corrections": [],
+        "notes": [
+            "Text: the National Assembly's adopted text of the Zakon o registraciji poslovnih subjekata u Republici Srpskoj "
+            "(adopted 18 July 2013, published in Službeni glasnik Republike Srpske 67/13 of 8 August 2013; legacy .doc in a "
+            "ZIP, narodnaskupstinars.net), 91 articles. In force on 1 December 2013 (čl. 91); čl. 90 repeals the earlier law "
+            "(42/05, 118/09, 102/12). No official consolidated text exists on a free official site.",
+            "Checked word by word, numbers included, against the 67/13 gazette page: the copy APIF (Agencija za "
+            "posredničke, informatičke i finansijske usluge) posted (apif.net/files/RPS/Zakon_O_RPS.pdf, read from the "
+            "Wayback Machine, 20 February 2015). Its text layer puts the Cyrillic letters on other code points (А…я 0x1D6 "
+            "lower, U+023A–U+0279; Ј, Њ, ђ, ј, љ, њ, ћ on their own), decoded by scripts/corpus/shifted_cyrillic.py, and its "
+            "printed lines are joined by the first-line indent (yu_font.paragraphs). The .doc keeps Word's list numbers "
+            "outside its text: the paragraph numbers ('(1)') and point labels are taken from the gazette page, and so are "
+            "the numbers of the section titles of chapter II ('1. Pokretanje postupka' …; the .doc also prints the title "
+            "of section 3 as 'Postunje' and that of section 4 over two lines) and the ' - ' of the division titles "
+            "('II - POSTUPAK REGISTRACIJE'). Where the gazette words a provision differently, the gazette is followed "
+            "(the 24 'text_fixes' in scripts/corpus/company.py): typing errors of the adopted text (čl. 2 'teritorji', "
+            "'sardži', 'subjakata'; čl. 13 'odgovorajuću'; čl. 24 'boraviše'; čl. 78 'Repulike'; čl. 80 'likvidaconom'; "
+            "čl. 86 'proslijeđuje'; čl. 87 'statustnih'), grammatical number (čl. 18 st. 4 'kojem je dostavljena … vratiti "
+            "je'; čl. 28, 29 'upisuju se'; čl. 28 'koji'), čl. 20 st. 7 'sprovedu' for 'provedu', čl. 31 st. 3 'rješenje' "
+            "for 'rješenja', čl. 89 st. 1 word order, and commas (čl. 25, 27, 31, 47, 66).",
+            "Kept as published: cross-references as printed (67/13 cites wrong articles in several places, e.g. 'člana 30. "
+            "stav 2.' for the documents of čl. 32; 15/16 corrects most of them), and the points of čl. 2 as 84/19 words "
+            "it, which run '… t), ć), u), f), h)'.",
+            "Not an official consolidated text: the Zakon o izmjenama i dopunama Zakona o registraciji poslovnih subjekata u "
+            "Republici Srpskoj 15/16 (adopted 11 February 2016), 84/19 (adopted 27 September 2019) and 1/26 (adopted 24 "
+            "December 2025), each in force on the eighth day after publication, are applied by amend.py from the "
+            "Assembly's adopted texts (DOCX for 15/16 and 84/19, legacy .doc for 1/26); their articles on entry into force "
+            "are not part of the law's text. 15/16 is compared word by word with its gazette page (APIF's copy, "
+            "apif.net/files/RPS, Wayback Machine 26 June 2016), and every text it inserts is looked up in both; where the "
+            "two differ (35 places: 'gazette_wording' in company.py; 3 in inserted words, 'prihvtanju', 'ovlašćnog', "
+            "'poslednje', the others commas, the quotation marks ‘…’ the gazette prints inside inserted text for the "
+            "adopted text's ''…'', and the grammar of the instructions) the gazette is followed. No gazette page of 84/19 "
+            "or 1/26 was found; their inserted text is checked against the adopted text only.",
+            "How the amendments were read: where a law adds a point 'poslije riječi …' at the end of a list (15/16 čl. 9: "
+            "čl. 22 tač. n; 15/16 čl. 21: čl. 48 st. 1 tač. g; 1/26 čl. 6: čl. 22 tač. nj), the full stop that ended the "
+            "list now ends the new point. 15/16 čl. 27 adds words to čl. 56 that end with a full stop, which replaces the "
+            "sentence's own. 15/16 čl. 16 replaces 'člana 30. stav 1.' 'u odgovarajućem padežu', so in čl. 37, 39 and 41 "
+            "'članom 30. stav 1.' becomes 'članom 32. stav 1.'. 15/16 čl. 34 deletes čl. 76 st. 2 tač. v (which ended "
+            "with 'i') and relabels tač. g as v; tač. b keeps its comma. 15/16 čl. 39 adds st. 2–4 to čl. 83, whose one "
+            "paragraph had no number: it is numbered '(1)' (84/19 says so expressly for čl. 8 and 21: 'dodaje se broj 1 u "
+            "obostranoj zagradi'). 15/16 čl. 30 (new čl. 63): the adopted text breaks four paragraphs inside sentences, "
+            "joined; st. 5 ends with the gazette's full stop. The new čl. 64 st. 1 (15/16 čl. 31) cites 'člana 30. st. 2. i "
+            "3.' in both texts (čl. 63 is meant); kept. 15/16 čl. 23 deletes čl. 50 (kept as '(brisano)'). 15/16 čl. 12 "
+            "changes čl. 32 st. 1 tač. b and v and deletes st. 3; 84/19 čl. 14 and 1/26 čl. 9 then replace čl. 32 as a "
+            "whole. 84/19 čl. 3 and 19 renumber paragraphs (čl. 6 st. 3–4 become 9–10, čl. 66 st. 2–5 become 3–6); 84/19 "
+            "čl. 16 deletes čl. 47 st. 1 tač. b and relabels v, g as b, v; 1/26 čl. 7 inserts čl. 23 tač. d and relabels "
+            "d–e as đ–ž. Inserted articles (7a, 12a, 12b, 12v, 31a, 32a, 58a, 63a, 63b, 84a, 89a; 29a, 54a) take the "
+            "division and section of the article before them.",
+            "The Assembly's list of adopted laws (searched for 'registraciji poslovnih', 2026-12-15) shows 67/13, 15/16, "
+            "84/19 and 1/26, and before them the amendments 118/09 and 102/12 of the repealed law; no other amending law. "
+            "No search for Constitutional Court decisions on this law was made.",
+        ],
+        "recipe": "company.py",
+        "other_urls": ["https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=registraciji%20poslovnih"],
     },
 }
 
@@ -468,11 +662,16 @@ def build(key: str, offline: bool) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="read the originals from the acts' raw/ folders")
-    parser.add_argument("--only", choices=sorted(ACTS))
+    parser.add_argument("--only", choices=sorted(ACTS) + sorted(RS_ACTS))
+    parser.add_argument("--compare", action="store_true",
+                        help="RS acts: print every word difference between the Assembly's text and the gazette page")
     args = parser.parse_args()
     for key in ACTS:
         if args.only in (None, key):
             build(key, args.offline)
+    for key, act in RS_ACTS.items():
+        if args.only in (None, key):
+            rs_education.build(act, args.offline, args.compare)
     return 0
 
 

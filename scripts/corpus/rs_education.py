@@ -26,7 +26,9 @@ a decree with force of law (35/20) with no Assembly text; the only copy found, t
 outlines, so its edits are transcribed ("transcribed": not looked up by check_insertions). Where an amending law's
 adopted text words something differently from its gazette page, "gazette_wording" lists the gazette's wording, which
 the edits follow; with "compare", the whole amending law is compared with its gazette page word by word. An act without
-"amendments" has no edit list.
+"amendments" has no edit list. MH-302 (the RS Zakon o registraciji poslovnih subjekata, entry in company.py): a gazette page
+whose letters sit on shifted code points ("decode": "shifted_cyrillic", shifted_cyrillic.py), and corrections to the
+gazette's wording made on the lines before the labels are restored ("text_fixes").
 """
 import argparse
 import datetime as dt
@@ -424,7 +426,11 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     from pdf_text.py's header detection, which drops some of them at the top of a column (81/22)."""
     from pdf_text import pdf_lines  # noqa: PLC0415
     page = act["gazette_pages"][key]
-    text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
+    if page.get("decode") == "shifted_cyrillic":   # letters on shifted code points (RS 67/13, MH-302)
+        from shifted_cyrillic import gazette_lines  # noqa: PLC0415
+        text = "\n".join(gazette_lines(fetch(act, page, offline)))
+    else:
+        text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
     # "end": None when the copy stops before the act's end (RS Zakon o porezu na dohodak 60/15: the Ministry of
     # Finance's PDF holds the pages up to čl. 73; "through" names the last article it prints, MH-292)
     text = text[text.index(page["start"]):text.index(page["end"]) if page["end"] is not None else len(text)]
@@ -592,6 +598,23 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
     return problems
 
 
+def apply_text_fixes(lines: list[str], fixes: list[tuple[str, str, str]], slug: str) -> list[dict]:
+    """Replaces, in place, the words of each fix (article, old, new) in the one line of that article that holds them;
+    returns them as correction entries (for the count in meta.json)."""
+    starts = [(i, f"čl. {m.group(1)}") for i, line in enumerate(lines) for m in [re.match(r"^Član (\d+[a-z]?)\.$", line)] if m]
+    done = []
+    for article, old, new in fixes:
+        span = [(i, j) for (i, a), (j, _) in zip(starts, starts[1:] + [(len(lines), "")]) if a == article]
+        if not span:
+            raise SystemExit(f"{slug}: text fix: no {article}")
+        hits = [k for k in range(*span[0]) if old in lines[k]]
+        if len(hits) != 1 or lines[hits[0]].count(old) != 1:
+            raise SystemExit(f"{slug}: text fix {old!r} in {article}: found {len(hits)} lines")
+        lines[hits[0]] = lines[hits[0]].replace(old, new)
+        done.append({"op": "replace", "article": article, "old": old, "new": new})
+    return done
+
+
 def build(act: dict, offline: bool, compare: bool) -> None:
     base = folder(act)
     raw = fetch(act, act["base"], offline)
@@ -606,6 +629,10 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             raise SystemExit(f"{act['slug']}: line fix {old!r} matches {len(hits)} lines")
         lines[hits[0]] = new
     lines = [line for line in lines if line is not None]
+    # (article, words as extracted, words as the gazette prints them): corrections to the gazette's wording made before
+    # the labels are restored, where a difference near a paragraph's start would keep restore_labels from finding its
+    # gazette line (RS Zakon o registraciji poslovnih subjekata, MH-302); each must hit exactly one line of the article.
+    text_fixes = apply_text_fixes(lines, act.get("text_fixes", []), act["slug"])
     restored = 0
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette)
@@ -678,10 +705,10 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         "articles": count_articles(articles),
         "notes": act["notes"] + [
             (f"{restored} paragraph and item numbers taken from the gazette page, " if restored else "")
-            + (f"{len(corrections)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
+            + (f"{len(corrections) + len(text_fixes)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
                f"applied by scripts/corpus/{recipe} (amend.py); every inserted text was found {checked}."
                if act["amendments"] else
-               f"{len(corrections)} corrections to the wording of the copy it was checked against, and no amending law, "
+               f"{len(corrections) + len(text_fixes)} corrections to the wording of the copy it was checked against, and no amending law, "
                f"applied by scripts/corpus/{recipe}.")],
     }
     if act.get("published"):   # first publication (issue and date), read by scripts/lint (MH-259)
@@ -692,7 +719,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         for article in articles:
             out.write(json.dumps(article, ensure_ascii=False) + "\n")
     print(f"{base.relative_to(ROOT)}: {meta['articles']} articles after {restored} restored numbers, "
-          f"{len(corrections)} corrections and {len(log)} edits")
+          f"{len(corrections) + len(text_fixes)} corrections and {len(log)} edits")
 
 
 def main() -> int:
