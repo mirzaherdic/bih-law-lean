@@ -181,6 +181,20 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   candidates invited), `period_years` / `period_years_max` (a concession's or contract's duration), `period_months`,
   `period_days`, `retention_years_min`, `applies_from` (an ISO date). A provision that applies only from a later event
   (ZJN čl. 4a and 4b from BiH's accession to the EU, 59/22 čl. 59) carries that as a condition.
+- Public procurement bylaws (MH-113) use the procurement addressees and the bylaw conventions of MH-70 and MH-76 (a
+  list of a notice's, document's or register's content is one norm on the paragraph; lists of duties, powers, sources
+  or exempt cases one norm per item; the law cited in `refs` as "Zakon o javnim nabavkama čl. 87 st. 3"). They add
+  `JP NIO Službeni list BiH (publisher of the official gazette)`, `ministry (Ministarstvo finansija i trezora BiH)`,
+  `Competition Council of BiH (Konkurencijsko vijeće BiH)`, `public procurement officer` (službenik za javne nabavke,
+  lice), `registered user of the Portal`, `applicant`, `procurement committee member`, `director of the Public
+  Procurement Agency`, the roles of a joint procurement (`contracting authority (lead of the joint procurement;
+  Provoditelj zajedničke nabavke)`, `contracting authority (member of the joint procurement)`, `contracting authority
+  (served by a central purchasing body)`) and `e-Procurement system (sistem e-Nabavke, run by the Public Procurement
+  Agency)` for what the system does automatically. Further value keys: `deadline_date` (a calendar date, ISO where the
+  year is fixed, else in words: "31 March of the current year"), `deadline_hours_min`, `period_minutes` /
+  `period_minutes_min` / `period_minutes_max` (an e-Auction's duration), `multiplier_max` (a turnover cap as a multiple
+  of the contract value), `hours_per_year`, `hours_min` (training hours), `reports_per_year_min`. Working days are
+  `deadline_days` with "working days (radni dani)" in `action`.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
