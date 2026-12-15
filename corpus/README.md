@@ -142,6 +142,28 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   paragraph, the items summarised in `action`; a list of alternative cases (exceptions, grounds, fines) gets one norm per
   item. Further value keys: `period_months` (a reference period, e.g. the twelve months an allowance is averaged over),
   `retention_years_min`, `applies_from` (an ISO date), `count_max`.
+- Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) use these addressees where they
+  fit: `taxpayer` (the act's own term follows: porezni obveznik, poreski obveznik, obveznik PDV-a, obveznik akcize,
+  obveznik indirektnih poreza), `registered taxpayer` (registered in the VAT or indirect taxes register), `tax
+  authority` (with its name: Uprava za indirektno oporezivanje, Porezna uprava FBiH, Poreska uprava RS, Porezna uprava
+  Brčko distrikta; its regional centre or branch office (regionalni centar, kantonalni porezni ured, ispostava) follows
+  where the bylaw names it), `tax inspector` (inspektor), `official` (ovlašteno službeno lice), `director` (direktor of
+  the tax authority), `Governing Board` (Upravni odbor UIO), `withholding agent` (isplatilac / platilac prihoda who
+  withholds tax), `employer`, `tax debtor` (porezni dužnik), `guarantor` (jamac / garant), `bank`, `importer`,
+  `exporter`, `producer`, `recipient of supply`, `minister`, `ministry`, `government`, `court`, `responsible person`,
+  `any person`, `other authority` (other public bodies that must supply data). Bylaws add `excise warehouse keeper`
+  (ovlašteni držalac akciznog skladišta), `related persons` (povezana lica / povezane osobe), `requester of an
+  opinion` (podnosilac zahtjeva za mišljenje) and `applicant` (podnosilac zahtjeva for a certificate, a refund or
+  registration). Value keys besides deadlines and fines: `rate_percent` (a tax rate), `percent` / `percent_max` /
+  `percent_min` (other shares), `threshold_km` (a registration, turnover or exemption threshold), `amount_km` /
+  `amount_km_max` / `amount_km_min` (other fixed sums, per unit where the action says so), `amount_eur`,
+  `interest_percent`, `count`, `count_max`, `age_years`, `period_days` (e.g. 183 days of stay), `period_months`,
+  `period_years`, `period_years_min` / `period_years_max`, `hours_per_month_max`, `retention_years_min`,
+  `applies_from` (an ISO date). A tariff (an excise table, a rate schedule, an amortisation group) is one norm per rate.
+  The bylaw conventions of MH-70 apply: Cyrillic quotes stay Cyrillic with Latin terms in parentheses, passive
+  provisions name the body that acts, the content of a form or register is one norm on the paragraph, alternative
+  cases one norm each; a provision that restates the law it implements is extracted like any other, the law cited in
+  `refs` ("Zakon o porezu na dobit čl. 12") where the bylaw names it.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
