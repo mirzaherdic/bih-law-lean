@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the RS tax laws (roadmap phase 4, tax sweep, stage 1; MH-289, the RS part left over from MH-73).
+"""Ingests the RS tax laws (roadmap phase 4, tax sweep, stage 1; MH-289, the RS part left over from MH-73; MH-292).
 
   python3 scripts/corpus/rs_tax.py [--offline] [--only SLUG] [--compare]
 
@@ -17,14 +17,15 @@ no text layer (JBIG2 images), which this recipe cannot read; they are listed in 
 
   zakon-o-poreskom-postupku-republike-srpske  Zakon o poreskom postupku Republike Srpske 78/20, 37/22.
   zakon-o-porezu-na-dobit                     Zakon o porezu na dobit 94/15, 1/17, 58/19, 48/24, 114/25.
-
-The Zakon o porezu na dohodak (60/15, its correction 5/16 and nine amending laws) is left for an issue of its own.
+  zakon-o-porezu-na-dohodak                   Zakon o porezu na dohodak 60/15, ispravka 5/16, 66/18, 105/19, 123/20,
+                                              49/21, 119/21, 56/22, 112/23, 110/24, 114/25 (MH-292).
 
 --offline uses the originals already in the act's raw/ folder. --compare prints every word difference between the
 Assembly's text and the gazette page, including the extraction artefacts the check ignores.
 """
 import argparse
 import sys
+import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -212,6 +213,195 @@ NOTES_DOBIT = [
     "with 'nj' as in the adopted text. Articles whose paragraphs the source does not number have one paragraph each.",
 ]
 
+# (article, adopted text, gazette text[, count]): the Assembly's adopted text of the Zakon o porezu na dohodak 60/15 (a
+# .doc saved after adoption, file name "Prijedlog_zakona_…") differs from the gazette page in these words; the text
+# follows the gazette.
+RS_GAZETTE_60_15 = [
+    ("čl. 1", "Ovim zakonom uređuje se oporezivanje", "Ovim zakonom uređuju se oporezivanje"),
+    ("čl. 4", "skladu sa posebni odredbama", "skladu sa posebnim odredbama"),
+    ("čl. 5", "poreski period se računa prema", "poreski period računa se prema"),
+    ("čl. 6", "ovog zakona, je fizičko lice", "ovog zakona, jeste fizičko lice"),
+    ("čl. 6", "efektivna ekonomska veze sa", "efektivna ekonomska veza sa"),
+    ("čl. 6", "ili vanbračna zajednice sa", "ili vanbračna zajednica sa"),
+    ("čl. 6", "u svakom trenutnku ukoliko", "u svakom trenutku ukoliko"),
+    ("čl. 6", "koja nije namjenjena za", "koja nije namijenjena za"),
+    ("čl. 6", "njegov zahtjev, u kojem slučaju je obavezan", "njegov zahtjev i tada je obavezan"),
+    ("čl. 6", "preduzećima BiH koje se nalaze", "preduzećima BiH koji se nalaze"),
+    ("čl. 8", "radnog odnosa isplaćene do minimalnog", "radnog odnosa isplaćenu do minimalnog"),
+    ("čl. 8", "3) nadoknadu trošova iz", "3) nadoknadu troškova iz"),
+    ("čl. 8", "stava 1. tačke 5) ovog", "stava 1. tačka 5) ovog"),
+    ("čl. 8", "14) prihodi od prodaje", "14) prihode od prodaje"),
+    ("čl. 8", "pokretnih stvari korištenih u", "pokretnih stvari korišćenih u"),
+    ("čl. 10", "jedinica likalne samouprave", "jedinica lokalne samouprave"),
+    ("čl. 10", "osnovice iz st. 1. i 2. t", "osnovice iz stava 1. i stava 2. t"),
+    ("čl. 10", "kojim se propisuje postupak i", "kojim se propisuju postupak i"),
+    ("čl. 11", "4) korištenje službenog vozila", "4) korišćenje službenog vozila"),
+    ("čl. 12", "Doprinosi plaćaeni u skladu", "Doprinosi plaćeni u skladu"),
+    ("čl. 12", "se kao razhodi prilikom", "se kao rashodi prilikom"),
+    ("čl. 14", "samostalne djelatnosti ostvaren u", "samostalne djelatnosti nije ostvaren u"),
+    ("čl. 17", "toplog obroka, nadoknadu putnih troškova", "toplog obroka, nadoknada putnih troškova"),
+    ("čl. 17", "čemu se sačinjava zapisnik i", "čemu se sačinjavaju zapisnik i"),
+    ("čl. 17", "povezanih lica i\n7) donacije", "povezanih lica,\n7) donacije"),
+    ("čl. 17", "8) i svi drugi", "8) svi drugi"),
+    ("čl. 18", "kao rashod mortizacija stalnih", "kao rashod amortizacija stalnih"),
+    ("čl. 18", "rashodi amortizacije sredstva sa kojima", "rashodi amortizacije sredstava sa kojima"),
+    ("čl. 18", "nadležnog organa, s kojima se", "nadležnog organa, kojima se"),
+    ("čl. 18", "obavezno se sačinjava zapisnik i", "obavezno se sačinjavaju zapisnik i"),
+    ("čl. 19", "se rashodi koji je imalo", "se rashodi koje je imalo"),
+    ("čl. 20", "odnosno gubitak se može prenijeti", "odnosno gubitak može se prenijeti"),
+    ("čl. 21", "ovog zakona, je fizičko lice", "ovog zakona, jeste fizičko lice"),
+    ("čl. 21", "svaki od slijedećih uslova", "svaki od sljedećih uslova"),
+    ("čl. 25", "fizičko lice po prvi put", "fizičko lice prvi put"),
+    ("čl. 27", "na obračunskoj osnovi;", "na obračunskom osnovu;"),
+    ("čl. 27", "Princip prostog knjigovodsva (princip", "Princip prostog knjigovodstva (princip"),
+    ("čl. 27", "kojim se propisuje sadržaj i", "kojim se propisuju sadržaj i"),
+    ("čl. 27", "knjiga i evidecija, kao i", "knjiga i evidencija, kao i"),
+    ("čl. 29", "po sljedećim osnovama:", "po sljedećim osnovima:", 3),
+    ("čl. 33", "dao na korištenje društvu", "dao na korišćenje društvu"),
+    ("čl. 33", "ovog člana se uključuje u dohodak", "ovog člana uključuje se u dohodak"),
+    ("čl. 34", "cijenom zakupa se smatra ugovorena", "cijenom zakupa smatra se ugovorena"),
+    ("čl. 36", "nabavne vrijednosti, kojeg obveznik", "nabavne vrijednosti, koji obveznik"),
+    ("čl. 39", "nabavnom cijenom se smatra cijena po", "nabavnom cijenom smatra se cijena po"),
+    ("čl. 39", "iz člana 37. ovog zakona", "iz člana 36. ovog zakona"),
+    ("čl. 39", "u kojoj je to pravo", "u kojoj su to pravo"),
+    ("čl. 39", "ili imovina stečena, a koju", "ili imovina stečeni, a koju"),
+    ("čl. 39", "dokumentuje odgovarajućem izvještajem", "dokumentuje odgovarajućim izvještajem"),
+    ("čl. 39", "nabavnom cijenom se smatra njihova", "nabavnom cijenom smatra se njihova"),
+    ("čl. 40", "neto dobitak se dodaje na", "neto dobitak dodaje se na"),
+    ("čl. 41", "kapitalni gubitak se oduzima od", "kapitalni gubitak oduzima se od"),
+    ("čl. 45", "Kvalifikovani investitor je obavezan prijaviti", "Kvalifikovani investitor obavezan je prijaviti"),
+    ("čl. 46", "6. stav 3. i člana", "6. stav 2. i člana", 3),
+    ("čl. 46", "kojima se uređuje poreski postupak", "kojima se uređuju poreski postupak"),
+    ("čl. 47", "6. stav 3. i člana", "6. stav 2. i člana"),
+    ("čl. 47", "Izuzetno od stav 1. tačka", "Izuzetno od stava 1. tačka"),
+    ("čl. 47", "kvalifikovani investitor je dužan prijaviti", "kvalifikovani investitor dužan je prijaviti"),
+    ("čl. 47", "t. 1, 2. i 3. ovog člana", "t. 1, 3. i 4. ovog člana"),
+    ("čl. 48", "Kvalifikovani investitor je dužan da otvori", "Kvalifikovani investitor dužan je da otvori"),
+    ("čl. 52", "i delegata, prevodioca, estradnih", "i delegata, prevodilaca, estradnih"),
+    ("čl. 54", "sa tržinom cijenompruženih dobara", "sa tržišnom cijenom pruženih dobara"),
+    ("čl. 54", "(5) Posebne veze iz stava", "(5) Posebnim vezama iz stava"),
+    ("čl. 55", "poreskih propisa primjeniće se", "poreskih propisa primijeniće se"),
+    ("čl. 59", "člana 52. stav 1. tačka 8", "člana 52. tačka 8"),
+    ("čl. 60", "podnese Poreskoj uprave poresku", "podnese Poreskoj upravi poresku"),
+    ("čl. 60", "Zaposleni za koje poslodavac plaća", "Zaposleni za koga poslodavac plaća"),
+    ("čl. 61", "poreza po odbitu ne obračuna", "poreza po odbitku ne obračuna"),
+    ("čl. 63", "kojim se propisuje oblik i", "kojim se propisuju oblik i"),
+    ("čl. 64", "prihoda, izuzev nerezidenata iz člana", "prihoda, izuzev nerezidenta iz člana"),
+    ("čl. 64", "Dohodak iz stanih izvora", "Dohodak iz stranih izvora"),
+    ("čl. 66", "odnosno organizacija koja ima", "odnosno organizacije koja ima"),
+    ("čl. 67", "u inostranstvu se umanjuje od poreza", "u inostranstvu umanjuje se od poreza"),
+    ("čl. 71", "Ministar finansija će u roku", "Ministar finansija u roku"),
+    ("čl. 71", "ovog zakona donijeti:", "ovog zakona donijeće:"),
+    ("čl. 71", "na oporezivanje svjetskog dohotka (član 46", "na oporezivanje dohotka iz stranih izvora (član 46"),
+    ("čl. 72", "iz člana 70. ovog zakona", "iz člana 71. ovog zakona"),
+]
+
+NOTES_DOHODAK = [
+    "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text "
+    "is the Zakon o porezu na dohodak as published in Službeni glasnik Republike Srpske 60/15 (30 July 2015; in force on "
+    "1 September 2015, čl. 74; it repealed the earlier law 91/06 … 107/13, čl. 73), with its correction 5/16 and nine "
+    "amending laws applied by hand (MH-292), as recorded edit by edit in "
+    "scripts/corpus/amendments/rs-zakon-o-porezu-na-dohodak.json and rebuilt by scripts/corpus/rs_tax.py: the Ispravka "
+    "of 5/16 (28 January 2016), and the Zakon o izmjenama i dopunama (dopuni, izmjeni, dopunama) Zakona o porezu na "
+    "dohodak of 66/18 (17 July 2018, in force 1 September 2018), 105/19 (10 December 2019, in force on the eighth day "
+    "after publication), 123/20 (14 December 2020, in force 1 January 2021), 49/21 (27 May 2021, in force 1 July 2021), "
+    "119/21 (in force 1 January 2022), 56/22 (in force on the eighth day after publication), 112/23 (in force 1 January "
+    "2024), 110/24 (in force 1 January 2025) and 114/25 (in force 1 January 2026). Each amending law cites the act with "
+    "all the earlier ones ('br. 60/15, 5/16, 66/18, … 112/23 i 110/24').",
+    "Sources. The words are the National Assembly's adopted Latin texts (narodnaskupstinars.net, list of adopted laws "
+    "filtered 'porezu na dohodak'; DOCX or legacy .doc in a ZIP). The 60/15 file is named 'Prijedlog_zakona_o_porezu_na_"
+    "dohodak' but holds the adopted text (Broj: 02/1-021-895/15, 16 July 2015, signed by the President of the National "
+    "Assembly), and so does the 123/20 file 'Prijedlog zakona o izmj i dop …' (Broj: 02/1-021-1053/20, 2 December "
+    "2020). The list shows 114/25 twice (dated 15.01.2025 and 15.01.2026); both ZIPs hold the same .doc (MD5 "
+    "2739e8044ff69c28167538d2b4f3c9a8, Broj: 02/1-021-1630/25, 17 December 2025) and differ only in the time it was "
+    "stored. The correction 5/16 (by the Assembly's Secretary General, 'na osnovu člana 189. stav 3. Poslovnika') is "
+    "not on the list; it is read from its gazette page. The paragraph and item numbers of the .doc files are typed into "
+    "their text; none had to be restored.",
+    "Checked against the 60/15 gazette page: the pages of issue 60/15 (Cyrillic, text layer) that the Ministry of Finance "
+    "posted (vladars.net, mf/Documents, 'Закон о порезу на доходак СГ РС 60-15.pdf'), read from the Wayback Machine's "
+    "snapshot of 10 September 2016 (vladars.net does not answer the runner). The PDF ends with čl. 73: the page with "
+    "čl. 74 and the signature is not in it, so čl. 74 rests on the adopted text alone. After transliteration, ignoring "
+    "whitespace, hyphens, case and punctuation, the adopted text differs from the gazette page in the 77 places of "
+    "rs_tax.py RS_GAZETTE_60_15, each corrected to the gazette's wording: typing slips ('trenutnku', 'trošova', "
+    "'likalne', 'plaćaeni', 'razhodi', 'mortizacija', 'knjigovodsva', 'evidecija', 'tržinom cijenompruženih', 'odbitu', "
+    "'stanih', …), the place of 'se' ('se računa' / 'računa se' and 8 more) and of 'je' (3), 'je' / 'jeste', "
+    "'korištenje' / 'korišćenje', 'propisuje' / 'propisuju', 'osnovama' / 'osnovima', 'obračunskoj osnovi' / "
+    "'obračunskom osnovu', and words that change the meaning: čl. 6 st. 5 'i tada je obavezan' (adopted 'u kojem "
+    "slučaju je obavezan'), čl. 14 'nije ostvaren' (the article 110/24 later replaced), čl. 18 st. 11 'kojima se' "
+    "(adopted 's kojima se'), čl. 39 st. 1 'člana 36.' (adopted '37.'), čl. 46 and 47 'člana 6. stav 2.' (adopted "
+    "'stav 3.', four times), čl. 47 st. 5 't. 1, 3. i 4.' (adopted '1, 2. i 3.'), čl. 59 st. 1 'člana 52. tačka 8)' "
+    "(adopted 'stav 1. tačka 8'), čl. 71 'donijeće', 'dohotka iz stranih izvora' "
+    "(adopted 'svjetskog dohotka') and čl. 72 'člana 71.' (adopted '70.'). Two chapter titles were read as the gazette "
+    "prints them: 'GLAVA III - PORESKA OSLOBAĐANJA' (the adopted text omits 'GLAVA') and 'GLAVA IX' (the adopted text "
+    "prints 'GLAVA IH', the gazette 'ГЛАВА IХ' with a Cyrillic 'Х'). After that the texts are the same word for word, "
+    "every paragraph and item number included. Punctuation was not compared except where a correction changes it (čl. "
+    "17 st. 3 t. 6) ends with a comma, not 'i'). 'python3 scripts/corpus/rs_tax.py --compare' prints every word "
+    "difference.",
+    "Checked against the gazette pages of the amending acts: 5/16, 66/18 (mf/Documents, snapshot of 13 October 2019), "
+    "105/19, 123/20 and 49/21 (mf/PAO/PublishingImages, snapshots of 20 and 21 January 2022), posted by the Ministry of "
+    "Finance with a text layer. The adopted texts of 66/18, 105/19, 123/20 and 49/21 were compared with them word by "
+    "word and differ in 66/18 čl. 7 ('objavljuje se'), 123/20 čl. 4 ('prodajnom cijenom smatra se', in the new čl. 38 st. "
+    "2) and nothing else; every inserted text was also looked up with its punctuation, which found one comma the 105/19 "
+    "gazette does not print ('Republike Srpske do 1.200 KM', new čl. 10 st. 1). The edits follow the gazette (rs_tax.py, "
+    "gazette_wording). 119/21, 56/22, 112/23, 110/24 and 114/25 were checked against their adopted texts only: the "
+    "Ministry of Finance's PDF of 119/21 survives in the Wayback Machine only cut off after 1 MB (snapshot of 29 November "
+    "2022; images, no text), and the Tax Administration of RS posts the gazette pages of the later acts ('dohodak.pdf' of "
+    "December 2023, 'Dohodak.pdf' of December 2025, …) as scans without a text layer, which were not read.",
+    "How the amending acts were read. 5/16 replaces '64.' by '59.' in čl. 65 ('iz člana 59. stav 1. t. 1. do 5.'). "
+    "105/19 čl. 1 puts a new st. 1 at the head of čl. 8 (voluntary pension contributions up to 1.200 KM), so the old st. "
+    "1-3 are st. 2-4 and the later amending laws cite them so; deleting 'osim penzija … do 1.200 KM godišnje,' from st. "
+    "4 t. 1) leaves '1) penzije,'. 66/18 čl. 2 replaced čl. 10, and 105/19 čl. 2 replaced its st. 1 again. 66/18 čl. 5 "
+    "and 119/21 čl. 4 delete čl. 69 and čl. 12 (each kept as '(brisano)'). 66/18 čl. 6 adds chapter 'GLAVA XIIa "
+    "KAZNENE ODREDBE' with čl. 70a-70c; the chapter is recorded as their 'part' ('GLAVA XIIa - KAZNENE ODREDBE'). Where a "
+    "law adds points after the last one 'after a comma' (123/20 čl. 1: čl. 8 st. 4 t. 15-17; 114/25 čl. 2: čl. 8 st. 2 t. "
+    "13), the list's closing full stop moves to the new last point; the 'i' before the old last point is replaced by a "
+    "comma where the law says so (123/20 čl. 1, 114/25 čl. 2 and 4) and so the lists of čl. 8 st. 2 and 4 end without "
+    "'i', as published. Renumberings ('Dosadašnje t. od 5) do 17) postaju tačke od 6) do 18)', 112/23 čl. 2; čl. 52 t. "
+    "8-9 and 10 by 112/23 čl. 6 and 114/25 čl. 4; čl. 39 st. 3-9 by 123/20 čl. 5) change the numbers only; "
+    "cross-references the laws did not update are kept as published (e.g. čl. 39 st. 8 'iz stava 5. ovog člana'; čl. 59 "
+    "st. 1 t. 5) still excepts 'dohodak iz člana 52. tačka 8.', the point on unexplained assets that 112/23 renumbered "
+    "9), so it now names the pupils' practical-training pay 112/23 inserted as t. 8)). 56/22 "
+    "replaces '4,5 KM' in čl. 8 st. 2 t. 11) by words that end with a comma, before 'dnevno po zaposlenom'; kept as "
+    "printed ('… zavoda za statistiku, dnevno po zaposlenom,').",
+    "114/25 čl. 9 says 'Poslije člana 70. dodaje se novi član 71a.'; after čl. 70 stand čl. 70a-70c (66/18) and then "
+    "čl. 71, so an article numbered 71a there would precede čl. 70a. It was put after čl. 71, where its number places it "
+    "and whose subject (bylaws the minister makes within 90 days) it shares. 112/23 čl. 5 numbers its new articles 27a, "
+    "27b and 27v (the Cyrillic order а, б, в), kept as printed. The new čl. 71a, 72a and 72b say 'ovog zakona' meaning "
+    "the amending law that added them (114/25, 119/21, 112/23), kept as published.",
+    "Other amendments: the National Assembly's list of adopted laws (filter 'porezu na dohodak', checked 2026-12-15) "
+    "shows these ten acts and the earlier law (91/06, 120/08, 107/13), which čl. 73 repealed. The Tax Administration's "
+    "media library (WordPress API search 'dohod') lists the same acts and, in June 2022, scans titled 'Zakon o izmjenama "
+    "i dopunama Zakona o doprinosima i porezu na dohodak' (not read; no law of that title is on the Assembly's list). "
+    "Laws of another title that amend this one, and decisions of the Constitutional Court of RS on it, were not searched "
+    "for.",
+    "Kept as published: chapter titles ('GLAVA I - OSNOVNE ODREDBE') are recorded as 'part'; the articles have no "
+    "titles. Text an amending law inserts keeps its wording ('korištenja ličnog odbitka' in čl. 70a, 'propisuju rokove' "
+    "in čl. 52a st. 4, 'Ovaj član primjenjuju se' in čl. 61a st. 5). Articles whose paragraphs the source does not number "
+    "have one paragraph each.",
+]
+
+# The Ministry of Finance's gazette pages of the income tax law and its amending acts (Wayback Machine): (key, timestamp,
+# folder under mf/, file name as posted).
+MF_DOHODAK = {
+    "60/15": ("20160910005853", "Documents/", "Закон о порезу на доходак СГ РС 60-15.pdf"),
+    "5/16": ("20220120112506", "PAO/PublishingImages/Pages/default/", "Исправка Закона о порезу на доходак, СГ РС 5_16.pdf"),
+    "66/18": ("20191013222735", "Documents/", "Закон о измјенама и допунама Закона о порезу на доходак СГ РС 66_18.pdf"),
+    "105/19": ("20220120104345", "PAO/PublishingImages/Pages/default/",
+               "Закон о измјенама и допуни Закона о порезу на доходак СГ РС 105-19.pdf"),
+    "123/20": ("20220120230129", "PAO/PublishingImages/Pages/default/",
+               "Закон о измјенама и допунама Закона о порезу на доходак СГ РС 123-20.pdf"),
+    "49/21": ("20220121031955", "PAO/PublishingImages/Pages/default/",
+              "Закон о измјенама Закона о порезу на доходак СГ РС 49-21.pdf"),
+}
+
+
+def mf_page(key: str, **fields) -> dict:
+    timestamp, where, name = MF_DOHODAK[key]
+    return {"url": MF.format(timestamp) + where + urllib.parse.quote(name, safe=","),
+            "file": "SG_" + key.replace("/", "-") + "_" + name.split(" СГ")[0].replace(",", "").replace(" ", "_") + ".pdf",
+            **fields}
+
+
 ACTS = [
     {
         "slug": "zakon-o-poreskom-postupku-republike-srpske",
@@ -332,6 +522,80 @@ ACTS = [
             "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=porezu%20na%20dobit",
             "https://poreskaupravars.org/wp-content/uploads/2024/06/Zakon.pdf",
             "https://poreskaupravars.org/wp-content/uploads/2025/12/Dobit.pdf",
+        ],
+    },
+    {
+        "slug": "zakon-o-porezu-na-dohodak",
+        "title": "Zakon o porezu na dohodak",
+        "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, "
+                   "110/24, 114/25",
+        "published": {"issue": "60/15", "date": "2015-07-30",
+                      "source": "the masthead of Službeni glasnik Republike Srpske 60/15 on its gazette page ('Четвртак, "
+                                "30. јул 2015. године')"},
+        "base": {"act": "60/15", "url": ASSEMBLY + "Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+                 "file": "Prijedlog_zakona_o_porezu_na_dohodak_0.zip"},
+        "gazette_pages": {
+            # The PDF ends with čl. 73: the page with čl. 74 and the signature is not in it.
+            "60/15": mf_page("60/15", start="ЗАКОН\nО ПОРЕЗУ НА ДОХОДАК\nГЛАВА I", end=None, through="čl. 73",
+                             # the gazette numbers chapter IX with a Cyrillic "Х" after the Latin "I"
+                             misprints=[("ГЛАВА IХ", "ГЛАВА IX")],
+                             drop=[("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ Језик", "Hypo-Alpe-Adria Bank")]),
+            "66/18": mf_page("66/18", start="ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nПОРЕЗУ НА ДОХОДАК",
+                             end="Број: 02/1-021-728/18",
+                             drop=[("32 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 66", "17.7.2018.")]),
+            "105/19": mf_page("105/19", start="ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНИ ЗАКОНА О ПОРЕЗУ НА", end="Број: 02/1-021-1194/19"),
+            "123/20": mf_page("123/20", start="ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О ПОРЕЗУ\nНА ДОХОДАК",
+                              end="Број: 02/1-021-1053/20",
+                              drop=[("14.12.2020. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 123 15", "Број 123 15")]),
+            "49/21": mf_page("49/21", start="ЗАКОН\nО ИЗМЈЕНАМА ЗАКОНА О ПОРЕЗУ НА ДОХОДАК", end="Број: 02/1-021-423/21"),
+        },
+        "amendments": [
+            # The correction 5/16 (by the Assembly's Secretary General) is not on the Assembly's list of laws: its text
+            # is read from its gazette page.
+            mf_page("5/16", act="5/16", end="Број: 02/2-97-1/16"),
+            {"act": "66/18", "url": ASSEMBLY + "Zak%20izmj%20dop%20Zak%20porez%20dohodak_la.zip",
+             "file": "Zak_izmj_dop_Zak_porez_dohodak_la.zip", "end": "Broj: 02/1-021-728/18", "compare": True,
+             "gazette_wording": [("Ovaj zakon se objavljuje u", "Ovaj zakon objavljuje se u")]},
+            {"act": "105/19", "url": ASSEMBLY + "Zak%20izmj%20dop%20Zak%20porezu%20na%20dohodak_la.zip",
+             "file": "Zak_izmj_dop_Zak_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-1194/19", "compare": True,
+             "gazette_wording": [("osiguranje Republike Srpske, do 1.200 KM", "osiguranje Republike Srpske do 1.200 KM")]},
+            {"act": "123/20", "url": ASSEMBLY + "Prijedlog%20zakona%20o%20izmj%20i%20dop%20Zakona%20o%20porezu%20na%20dohodak"
+                                                "%20latinica_la.zip",
+             "file": "Prijedlog_zakona_o_izmj_i_dop_Zakona_o_porezu_na_dohodak_latinica_la.zip",
+             "end": "Broj: 02/1-021-1053/20", "compare": True,
+             "gazette_wording": [("prodajnom cijenom se smatra tržišna", "prodajnom cijenom smatra se tržišna")]},
+            {"act": "49/21", "url": ASSEMBLY + "Zakon%20o%20izmj%20Zakona%20o%20porezu%20na%20dohodak_la.zip",
+             "file": "Zakon_o_izmj_Zakona_o_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-423/21", "compare": True},
+            # No text copy of the gazette pages of 119/21 (the Ministry of Finance's PDF survives only cut off after
+            # 1 MB, in the Wayback Machine, with no text layer), 56/22, 112/23, 110/24 and 114/25 was found.
+            {"act": "119/21", "url": ASSEMBLY + "lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20porezu%20na%20dohodak_la.zip",
+             "file": "lat_Zakon_o_izmj_i_dop_Zakona_o_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021- 1063 /21"},
+            {"act": "56/22", "url": ASSEMBLY + "lat%20Zakon%20o%20izmj%20Zakona%20o%20porezu%20na%20dohodak%2C%20hp_la.zip",
+             "file": "lat_Zakon_o_izmj_Zakona_o_porezu_na_dohodak_hp_la.zip", "end": "Broj: 02/1-021-574/22"},
+            {"act": "112/23", "url": ASSEMBLY + "lat_zakon_o_dop_zakona_o_porezu_na_dohodak_hp_la.zip",
+             "file": "lat_zakon_o_dop_zakona_o_porezu_na_dohodak_hp_la.zip", "end": "Broj: 02/1-021-1449/23"},
+            {"act": "110/24", "url": ASSEMBLY + "lat_zak_o_porezu_na_dohodak_hp_la.zip",
+             "file": "lat_zak_o_porezu_na_dohodak_hp_la.zip", "end": "Broj: 02/1-021-1498/24"},
+            # The Assembly lists 114/25 twice (dated 15.01.2025 and 15.01.2026); both ZIPs hold the same .doc (same
+            # MD5), stored in the archives a quarter of an hour apart.
+            {"act": "114/25", "url": ASSEMBLY + "la/Zak%20o%20izmj%20i%20dop%20Zak%20o%20porezu%20na%20dohodak.zip",
+             "file": "Zak_o_izmj_i_dop_Zak_o_porezu_na_dohodak.zip", "end": "Broj: 02/1-021-1630/25"},
+        ],
+        "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
+                        for c in RS_GAZETTE_60_15]
+                       # chapter titles: the DOCX prints "III PORESKA OSLOBAĐANJA" without "GLAVA" and "GLAVA IH" for IX
+                       + [{"op": "replace", "article": "*", "field": "part", "old": "III PORESKA OSLOBAĐANJA",
+                           "new": "GLAVA III - PORESKA OSLOBAĐANJA", "count": 3},
+                          {"op": "replace", "article": "*", "field": "part", "old": "GLAVA IH DOHODAK IZ STRANIH IZVORA",
+                           "new": "GLAVA IX - DOHODAK IZ STRANIH IZVORA", "count": 9}],
+        "notes": NOTES_DOHODAK,
+        "recipe": "rs_tax.py",
+        "other_urls": [
+            "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni?combine=porezu%20na%20dohodak",
+            ASSEMBLY + "la/Zak%20o%20izmj%20i%20dop%20Zak%20o%20porezu%20na%20dohodak_1.zip",
+            "https://poreskaupravars.org/wp-content/uploads/2026/05/Ispravka-Zakona-o-porezu-na-dohodak-05-16.pdf",
+            "https://poreskaupravars.org/wp-content/uploads/2023/12/dohodak.pdf",
+            "https://poreskaupravars.org/wp-content/uploads/2025/12/Dohodak.pdf",
         ],
     },
 ]
