@@ -180,6 +180,10 @@ class Parser:
             nm = rx.match(text, at)
             if not nm:
                 break
+            # "član 114. stav (5) i 115. ove odluke" (FBiH capital decision čl. 39, MH-322): after a paragraph printed
+            # in parentheses, a bare number is not another paragraph of the list (it is an article); the group ends
+            if kind == "par" and m.group(1) and nm.group(2):
+                break
             label = self.label(kind, next(g for g in nm.groups() if g))
             if rng:
                 ranges.append((items[-1], label))

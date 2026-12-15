@@ -30,6 +30,11 @@
                       row by row ("tables"), the diagram and formula written out.
   rs-supervision      Одлука о начину провођења надзора банака и предузимању мјера надзора (96/25).
 
+  Part 3 (MH-322):
+  fbih-capital        Odluka o izračunavanju kapitala banke (98/23) with its Ispravka 13/24: 22 tables and 16 formulas
+                      written a row or formula per line (scripts/corpus/fbih_capital.py); Prilog I and II as entries.
+  fbih-large-exposures  Odluka o velikim izloženostima (98/25).
+
 Scope and choice: corpus/SOURCES.md, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
@@ -51,6 +56,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fbih_capital  # noqa: E402
 import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
 from fetch_act import ARTICLE, USER_AGENT  # noqa: E402
@@ -104,9 +110,10 @@ ABRS_TOC = ("Amendments: the tables of contents of Službeni glasnik Republike S
 # A numbered section title on a line of its own right above an article heading (or above another such title):
 # "1. Дозвола за рад банке", "1.1. Издавање дозволе за рад банке", "6.1.2. Документација …" (RS licensing decision).
 SECTION = re.compile(r"^(\d+(?:\.\d+)*) ?\.\s+\S")   # "3.1 . Mинимaлнe …" (RS credit risk decision, MH-321)
-# The start of a paragraph or list item ("iii. …": a sub-item, FBiH credit risk decision čl. 7, MH-321); any other line
+# The start of a paragraph or list item ("iii. …": a sub-item, FBiH credit risk decision čl. 7, MH-321; "aaaa)" after
+# "zzz)", FBiH capital decision čl. 2, MH-322); any other line
 # inside a paragraph continues the line above (see agency_fix).
-MARKER = re.compile(r"^(\(\d+\)|\d+\)|\d+(\.\d+)*\.\s|[a-zа-шђјљњћџ]{1,3}\)|[ivx]{1,4}\.\s|[-–•]\s?|„|\")")
+MARKER = re.compile(r"^(\(\d+\)|\d+\)|\d+(\.\d+)*\.\s|[a-zа-шђјљњћџ]{1,4}\)|[ivx]{1,4}\.\s|[-–•]\s?|„|\")")
 
 
 # www.fba.ba sends its server certificate without the intermediate (Sectigo Public Server Authentication CA DV R36), so a
@@ -197,15 +204,34 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
         if title - first > 1:
             notes.append(f"The enacting sentence is broken over {title - first} lines in the PDF; joined into one.")
         lines[first:title] = [" ".join(lines[first:title])]
+    items = []
+    for item in act.get("split_before", []):   # a list item the layout step ran into the line above (MH-322)
+        hits = [i for i, line in enumerate(lines) if f" {item}" in line]
+        if len(hits) != 1 or lines[hits[0]].count(f" {item}") != 1:
+            raise SystemExit(f"{act['slug']}: split_before {item!r} found {len(hits)} times")
+        k = lines[hits[0]].index(f" {item}")
+        lines[hits[0]:hits[0] + 1] = [lines[hits[0]][:k], lines[hits[0]][k + 1:]]
+        items.append(item.split()[0])
+    if items:
+        notes.append("These list items start a line of their own in the PDF, but the text layer runs each into the line "
+                     "above; split off: " + ", ".join(items) + ".")
     for repl in act.get("replace_lines", []):   # formulas and tables the text layer scatters, as written in the recipe
-        first = [i for i, line in enumerate(lines) if line.startswith(repl["first"])]
+        if repl.get("after"):   # the replaced lines start right after this line (a formula's stray glyphs; MH-322)
+            first = [i + 1 for i, line in enumerate(lines) if line.startswith(repl["after"])]
+        else:
+            first = [i for i, line in enumerate(lines) if line.startswith(repl["first"])]
         if repl.get("earliest"):   # tables with the same header row: the first one still unreplaced
             first = first[:1]
         if len(first) != 1:
-            raise SystemExit(f"{act['slug']}: replace_lines start {repl['first']!r} found {len(first)} times")
-        last = next((i for i in range(first[0], len(lines)) if lines[i].startswith(repl["last"])), None)
+            raise SystemExit(f"{act['slug']}: replace_lines start {repl.get('first', repl.get('after'))!r} found "
+                             f"{len(first)} times")
+        if repl.get("at_count"):   # the last line is checked where the count puts it (its words recur above; MH-322)
+            end = first[0] + repl["count"] - 1
+            last = end if end < len(lines) and lines[end].startswith(repl["last"]) else None
+        else:
+            last = next((i for i in range(first[0], len(lines)) if lines[i].startswith(repl["last"])), None)
         if last is None or last - first[0] + 1 != repl["count"]:
-            raise SystemExit(f"{act['slug']}: replace_lines {repl['first']!r}: {repl['count']} lines expected, "
+            raise SystemExit(f"{act['slug']}: replace_lines {repl.get('first', repl.get('after'))!r}: {repl['count']} lines expected, "
                              f"{None if last is None else last - first[0] + 1} found")
         lines[first[0]:last + 1] = repl["lines"]
         notes.append(repl["why"])
@@ -257,11 +283,16 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     if split:
         notes.append("The PDF prints the title of these articles on the line of the article's first sentence; split off "
                      "as the article's heading: " + "; ".join(split) + ".")
-    if act.get("sections"):
+    if act.get("sections") or act.get("subtitles"):
         out, pending, act["_sections"] = [], [], {}
         above = act.get("layout", {}).get("title_above")
+        missing = [t for t in act.get("subtitles", []) if lines.count(t) != 1]
+        if missing:
+            raise SystemExit(f"{act['slug']}: subtitles not found exactly once: {missing}")
         for k, line in enumerate(lines):
-            if SECTION.match(line) and len(line) < 320 and not line.rstrip().endswith((";", ",", ":", ".")):
+            if line in act.get("subtitles", []) or (   # an unnumbered sub-title in capitals (MH-322)
+                    act.get("sections") and SECTION.match(line) and len(line) < 320
+                    and not line.rstrip().endswith((";", ",", ":", "."))):
                 pending.append(line)
                 continue
             heading = ARTICLE.match(line)
@@ -274,6 +305,13 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
             pending = []
             out.append(line)
         lines = out
+    act["_annexes"] = []
+    for ident, heading, until in act.get("annexes", []):   # annexes after the signature, kept as entries (MH-322)
+        first = [i for i, line in enumerate(lines) if line == heading]
+        last = [i for i, line in enumerate(lines) if line.startswith(until)]
+        if len(first) != 1 or len(last) != 1 or last[0] <= first[0]:
+            raise SystemExit(f"{act['slug']}: annex {heading!r} … {until!r} not found once")
+        act["_annexes"].append((ident, heading.split(" - ", 1)[1], lines[first[0] + 1:last[0]]))
     return lines, notes
 
 
@@ -281,21 +319,27 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
     """Section titles back into "section"; titles printed on the first line of the text split off; lines of one
     sentence that the PDF breaks joined."""
     notes = []
-    if act.get("sections"):
+    if act.get("sections") or act.get("subtitles"):
         path: list[str] = []
         part = None
         # the top level may be "2.1." where the chapters are Roman numerals (FBiH governance decision, MH-321)
-        top = min((SECTION.match(t).group(1).count(".") for ts in act["_sections"].values() for t in ts), default=0)
+        top = min((SECTION.match(t).group(1).count(".") for ts in act["_sections"].values() for t in ts
+                   if t not in act.get("subtitles", [])), default=0)
         for a in articles:
             if a.get("part") != part:   # a new chapter (ГЛАВА) starts its own sections
                 path, part = [], a.get("part")
             for title in act["_sections"].get(a["article"], []):
-                depth = SECTION.match(title).group(1).count(".") - top + 1
+                depth = 1 if title in act.get("subtitles", []) else SECTION.match(title).group(1).count(".") - top + 1
                 path = path[:depth - 1] + [title]
             if path:
                 a["section"] = " / ".join(path)
-        notes.append("Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels "
-                     "joined by ' / '.")
+        if act.get("sections"):
+            notes.append("Numbered section titles ('1. …', '1.1. …', '1.1.1. …') are recorded in 'section', the levels "
+                         "joined by ' / '.")
+        if act.get("subtitles"):
+            notes.append("Sub-titles printed in capitals without a number under a numbered part (" + "; ".join(
+                f"'{t}'" for t in act["subtitles"]) + ") are recorded in 'section' of the articles that follow them, "
+                "up to the next sub-title or part.")
     if act.get("heading_from_preamble"):   # the title of the first article, read as a second preamble line
         ident, title = act["heading_from_preamble"]
         pre, a = articles[0], next(a for a in articles if a["article"] == ident)
@@ -325,6 +369,12 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
     if act.get("merged_titles"):
         notes.append("The PDF prints the title of " + ", ".join(act["merged_titles"]) + " on the line of the article's "
                      "first sentence; split off as the article's heading.")
+    for ident, heading, body in act.get("_annexes", []):
+        articles.append({"article": ident, "heading": heading, "paragraphs": ["\n".join(body)]})
+    if act.get("_annexes"):
+        notes.append("Annexes printed after the signature kept as entries after the articles (" + ", ".join(
+            f"'{i}': {h}" for i, h, _ in act["_annexes"]) + "), the heading after 'PRILOG … - ' as 'heading' and the "
+            "text, a line per item, as one entry of 'paragraphs'.")
     joined = []
     for a in articles:
         for k, text in enumerate(a["paragraphs"]):
@@ -332,7 +382,8 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
             for line in text.split("\n"):
                 if out and (line.startswith(tuple(act.get("join_also", []))) or (
                         not MARKER.match(line) and not (act.get("join_lower") and not line[:1].islower())
-                        and not line.startswith(tuple(act.get("keep_lines", []))))):
+                        and not line.startswith(tuple(act.get("keep_lines", [])))
+                        and " | " not in line)):   # a table row is never the end of the line above (MH-322)
                     joined.append(f"{a['article']}: {out[-1][-25:]!r} + {line[:25]!r}")
                     out[-1] += " " + line
                 else:
@@ -551,6 +602,19 @@ TRANSCRIBED_35_23 = (
     "Ова одлука ступа на снагу осмог дана од објављивања у „Службеном гласнику Републике Српске“.\n"
     "Број: УО-418/23\nДатум, 06.04.2023. год.\nПРЕДСЈЕДНИК УПРАВНОГ ОДБОРА\nБратољуб Радуловић"
 )
+
+# Odluka o velikim izloženostima (Službene novine FBiH 98/25), čl. 11 st. 3, Tabela 1 (page 9 of the Agency's PDF), read on a
+# pdf.js rendering (MH-322).
+FBIH_LE_TABLE_1 = [
+    "Kolona 1: Prekoračenje ograničenja ( na osnovu postotka osnovnog kapitala) | Kolona 2: Faktori",
+    "Do 40% | 200%",
+    "Od 40% do 60% | 300%",
+    "Od 60% do 80% | 400%",
+    "Od 80% do 100% | 500%",
+    "Od 100% do 250% | 600%",
+    "Više od 250% | 900%",
+]
+FBIH_TOC_322 = "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-322)"
 
 ACTS = {
     "state-aml-rulebook": {
@@ -1143,6 +1207,137 @@ ACTS = {
             "relabels d) when it inserts a new c); 35/25 čl. 2 replaces the word 'upozorenja' in čl. 18 st. 1 ('iz "
             "pisanog upozorenja' → 'iz pisanog naloga'), not 'upozorenjem' earlier in the sentence.",
             FBA_TOC_321.format("94/21 and 35/25 as the only acts amending this decision"),
+        ],
+    },
+    "fbih-capital": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-izracunavanju-kapitala-banke",
+        "title": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "published": {"issue": "98/23", "date": "2023-12-20", "source": FBIH_TOC_322},
+        "url": FBA + "/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu čl. 27., 28., 80., 81. i 95. Zakona o bankama",
+        "join_preamble": True,
+        "end": "Broj: U.O.-17-02/23",
+        "drop": [("ODLUKU", "Član 1.")],
+        "split_titles": ["Neto pozicije u dužničkim instrumentima"],
+        "split_before": [f"{label}) {words}" for label, words in (
+            ("aa", "Multilateralne"), ("dd", "Finansijska institucija"), ("ee", "Nezavisni procjenitelj"),
+            ("ff", "Smanjenje kreditnog"), ("gg", "Materijalna kreditna"), ("hh", "Nematerijalna kreditna"),
+            ("ii", "Instrument koji"), ("jj", "Vrednovanje po"), ("kk", "Tržišna vrijednost"), ("ll", "Stambena"),
+            ("mm", "Poslovna nekretnina"), ("nn", "Izloženosti u statusu"), ("oo", "Mala i srednja"),
+            ("zz", "Finansijski derivati"), ("aaa", "Osnovni instrument"), ("bbbb", "Kreator tržišta"),
+            ("eeee", "Zemlje članice"))],
+        "replace_lines": fbih_capital.REPLACE,
+        "annexes": [("Prilog I", "PRILOG I - KLASIFIKACIJA VANBILANSNIH STAVKI", "PRILOG II - "),
+                    ("Prilog II", "PRILOG II - VRSTE FINANSIJSKIH DERIVATA", "PRILOG III - ")],
+        "keep_lines": fbih_capital.KEEP_LINES,
+        "append_lines": ["2) ove tačke;"],
+        "join_also": ["European Atomic Energy Community", "3. koji odgovora kreditnoj procjeni",
+                      "17. i dijela relevantnog pokazatelja", "BiH) je banka.", "SME) - su lica"],
+        "joins_division": ["II. FINANSIJSKA POLUGA, ZAŠTITNI SLOJEVI KAPITALA I MJERE ZA"],
+        "subtitles": ["FINANSIJSKA POLUGA", "ZAŠTITNI SLOJEVI KAPITALA", "MJERE ZA OČUVANJE KAPITALA",
+                      "PRIZNAVANJE MATERIJALNE KREDITNE ZAŠTITE", "PRIZNAVANJE NEMATERIJALNE KREDITNE ZAŠTITE",
+                      "ZAHTJEVI ZA MATERIJALNU ZAŠTITU", "NEMATERIJALNA KREDITNA ZAŠTITA",
+                      "IZRAČUN EFEKATA CRM-A KOD MATERIJALNE KREDITNE ZAŠTITE",
+                      "IZRAČUN EFEKATA CRM-A KOD NEMATERIJALNE KREDITNE ZAŠTITE", "ZAHTJEV ZA KNJIGU TRGOVANJA",
+                      "KAPITALNI ZAHTJEV ZA POZICIJSKI RIZIK", "SPECIFIČNI RIZIK", "KAPITALNI ZAHTJEV ZA VALUTNI RIZIK",
+                      "KAPITALNI ZAHTJEV ZA ROBNI RIZIK"],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "amendments": [
+            {"act": "13/24", "file": "13-24.pdf",
+             "url": FBA + "/upload/docs/ispravke_odluke_o_izracunu_kapitala_za_sl_n_13_02_24_bos_lc9.pdf"},
+        ],
+        "also": [FBA + "/bs/odluka-o-izracunavanju-kapitala-banke-sluzbene-novine-federacije-bih-broj-9823"],
+        "notes": [
+            "Adopted at the session of 15 December 2023 (broj U.O.-17-02/23) under Zakon o bankama 27/17 čl. 27, 28, 80, "
+            "81 and 95, Zakon o Agenciji za bankarstvo FBiH čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c and the Agency's "
+            "Statut čl. 7 st. 1 tač. h, čl. 12 tač. d; Službene novine Federacije BiH 98/23 (20. 12. 2023); in force on "
+            "the eighth day after publication, applied from 30 June 2024 (čl. 150). From that day the decision of the "
+            "same title 81/17, 50/19, 37/20, 81/20 ceased to apply (čl. 149 st. 6 as corrected by the Ispravka 13/24). "
+            + FBA_SCOPE,
+            FBA_SOURCE.format("page of the decision, PDF /upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_"
+                              "23_za_uo_bos_3ns.pdf (99 pages); the Ispravka /upload/docs/ispravke_odluke_o_izracunu_"
+                              "kapitala_za_sl_n_13_02_24_bos_lc9.pdf"),
+            "Ispravka (Director of the Agency, broj 01-704/24 of 13 February 2024; Službene novine Federacije BiH 13/24, "
+            "16. 2. 2024, the act list naming it among the Agency's acts of that issue): after comparing the adopted "
+            "text with the one published in 98/23 it corrects a technical error, replacing in čl. 149 st. 6 'Stupanjem "
+            "na snagu ove odluke prestaju' with 'Danom početka primjene ove odluke prestaje'; applied (amend.py). So the "
+            "old decision ceased to apply on 30 June 2024, not when this one entered into force.",
+            "Tables and formulas are kept as printed in content (every word, number and symbol); only their layout is "
+            "written on lines, each read on a pdf.js rendering of its page: see the notes below and "
+            "scripts/corpus/fbih_capital.py. Tabela 16 (čl. 109 st. 1), a one-column list, is kept as the text layer "
+            "gives it, a line per item.",
+            "Annexes: Prilog I (classification of off-balance-sheet items into risk classes, which čl. 41 st. 12 and "
+            "čl. 49 st. 1 turn into conversion factors; also cited by čl. 91, 92, 96 and 99) and Prilog II (types of "
+            "financial derivatives, cited by čl. 2, 38, 39, 41, 49, 50 and 91) are short and normative and are ingested as the entries 'Prilog I' and 'Prilog "
+            "II'. Not ingested: Prilog III (recognised exchanges and clearing houses, four pages of names and market "
+            "identifier codes copied from EU and ESMA lists, with their sources in footnotes) and Prilog IV (third "
+            "countries whose rules the EU Commission's decision 2021/1753 deems equivalent, a list of names whose "
+            "note tells banks to use the Commission's current list instead); čl. 149 st. 2 makes the Agency publish "
+            "web sources for both.",
+            "Kept as printed: čl. 16 numbers its paragraphs (1), (2), (3), (6); 'Član 94' has no full stop (read as "
+            "čl. 94); čl. 149 has no title; čl. 41 st. 12 tač. a "
+            "'vanbilasne'; čl. 60 st. 1, 67 st. 3 and 68 'odgovora' (for 'odgovara'); the sub-title 'SPECIFIČNI "
+            "RIZIK' stands above čl. 129, and čl. 130 to 140 (general risk, equities, funds) follow it with no other "
+            "sub-title.",
+            "Adopted under the Zakon o bankama as it stood in 27/17; the law was amended by 22/25 and 59/26 and this "
+            "decision was not amended since: where it cites the law, read it with corpus/fbih/zakon-o-bankama.",
+            "Amendments: the act lists of Službene novine FBiH 2023–2026 (gazette_toc.py --gazette fbih --match "
+            "'IZRACUNAVANJU KAPITALA', read 2026-12-15, MH-322; 101, 104, 100 and 97 issues, none left unchecked) list "
+            "the decision (98/23) and no act amending or repealing it; the Agency's only act titled 'ISPRAVKA' after it "
+            "is 13/24, applied here.",
+        ],
+    },
+    "fbih-large-exposures": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-velikim-izlozenostima",
+        "title": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "published": {"issue": "98/25", "date": "2025-12-24", "source": FBIH_TOC_322},
+        "url": FBA + "/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu čl. 89. i 90. Zakona o bankama",
+        "join_preamble": True,
+        "end": "Broj: U.O.-41-02/25",
+        "drop": [("ODLUKU", "Član 1.")],
+        "joins_division": ["POGLAVLJE III. UTVRĐIVANJE UKUPNE IZLOŽENOSTI PREMA JEDNOM LICU",
+                           "POGLAVLJE III. UTVRĐIVANJE UKUPNE IZLOŽENOSTI PREMA JEDNOM LICU ILI GRUPI POVEZANIH LICA U "
+                           "VEZI SA TRANSAKCIJAMA SA ODNOSNOM",
+                           "POGLAVLJE IV. UPRAVLJANJE VELIKIM IZLOŽENOSTIMA I IZVJEŠTAVANJE"],
+        "join_also": ["Undertakings for Collective Investment"],   # "(engl." at a line end
+        "replace_lines": [
+            {"first": "Kolona 1: Prekoračenje ograničenja", "last": "Do 40% 200%", "count": 3, "lines": FBIH_LE_TABLE_1,
+             "why": "čl. 11 st. 3, Tabela 1: the text layer gives the column headers on two lines and all six rows on one; "
+                    "written a row per line, the cells joined by ' | ', the header row first (read on a pdf.js rendering "
+                    "of page 9)."},
+        ],
+        "layout": {"preamble_start": "Na osnovu", "title_below": True},
+        "amendments": [],
+        "also": [FBA + "/bs/odluka-o-velikim-izlozenostima-sluzbene-novine-federacije-bih-broj-9825"],
+        "notes": [
+            "Adopted at the session of 16 December 2025 (broj U.O.-41-02/25) under Zakon o bankama 27/17, 22/25 čl. 89 "
+            "and 90, Zakon o Agenciji za bankarstvo FBiH čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c and the Agency's "
+            "Statut čl. 12 st. 1 tač. d; Službene novine Federacije BiH 98/25 (24. 12. 2025); in force on the eighth "
+            "day after publication (čl. 27). On that day the decision of the same title 81/17, 35/25 ceased to apply "
+            "(čl. 26 st. 3). " + FBA_SCOPE,
+            FBA_SOURCE.format("page of the decision, PDF /upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_"
+                              "YDJ.pdf"),
+            "It applies the Odluka o izračunavanju kapitala banke (corpus/fbih/odluka-o-izracunavanju-kapitala-banke) "
+            "for exposure values, credit risk mitigation and the trading book (čl. 2, 7, 11, 13, 14), citing it "
+            "sometimes as 'Odluke o izračunavanju kapitala banaka'.",
+            "Kept as printed: čl. 2 tač. n cites 'tač. a), b), c), e), g.), i), …' of Zakon o bankama čl. 74 st. 1; "
+            "čl. 11 st. 1 'stav 3. tačke b)' and 'stav (3) tačke a)'.",
+            "Amendments: the act lists of Službene novine FBiH 2025–2026 (gazette_toc.py --gazette fbih --match "
+            "'VELIKIM IZLOZENOSTIMA', read 2026-12-15, MH-322; none left unchecked) list the decision (98/25) and no act "
+            "amending or repealing it.",
         ],
     },
 }

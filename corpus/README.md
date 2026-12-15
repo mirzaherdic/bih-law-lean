@@ -54,6 +54,8 @@ article that has text). `scripts/lint` reads such an article as deleted, so a re
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 
+Annexes of a bylaw printed after its signature that are short and normative are entries after the articles, named as the act names them (`"Prilog I"`, with the annex's title as `heading`; FBiH Odluka o izračunavanju kapitala banke, MH-322).
+
 International treaties (MH-244) go under the legal order that ratified them (`state`) with rank `law`, as the schema has
 no rank for treaties; `meta.json` notes say that the act is a treaty and which gazette published its ratification (or that
 it could not be read). The treaty's preamble is `"preambula"`, its articles `"čl. 1"` …; where the ratification decision
