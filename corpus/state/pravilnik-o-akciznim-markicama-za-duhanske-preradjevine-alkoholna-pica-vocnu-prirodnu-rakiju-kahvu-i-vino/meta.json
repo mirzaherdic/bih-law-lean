@@ -8,10 +8,16 @@
     "https://www.sluzbenilist.ba/page/akt/LefpgSIXBVo=",
     "https://www.sluzbenilist.ba/page/akt/6yQ0AWDJgtA="
   ],
-  "fetched_at": "2026-12-15T03:14:21Z",
+  "fetched_at": "2026-12-15T03:30:39Z",
   "consolidated": false,
   "articles": 28,
   "notes": [
+    "Bylaw of the Governing Board of the Indirect Taxation Authority under Zakon o sistemu indirektnog oporezivanja u BiH čl. 14 st. 3 and Zakon o akcizama u BiH čl. 25 st. 3 (excise stamps on tobacco products, alcoholic drinks, fruit brandy, coffee and wine), adopted 18 June 2009 (Broj 50-4-66-35/09, signed 19. 6. 2009); Službeni glasnik BiH 50/09 (29. 6. 2009). In force on the eighth day after publication; it repealed the Pravilnik o poreznim markicama za duhanske prerađevine i kontrolnim markicama za alkoholna pića i vina (18/05, 38/05, 74/05; čl. 27).",
+    "Base text: the Indirect Taxation Authority's PDF of 50/09 (uino.gov.ba, PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/), with a text layer; not the gazette page (the PDF of issue 50/09 is not free). Not compared with the gazette page. The Governing Board's letterhead printed above the enacting sentence is left out.",
+    "Not an official consolidated text: 50/09 with 74/14 and 85/22 applied by scripts/corpus/tax_bylaws.py (amend.py; MH-296), both from their act pages on sluzbenilist.ba. 74/14 čl. 1 is compared with the free PDF of issue 74/14: both print 'd) za kahvu na obrascu ZI-KA.2.' (kept).",
+    "Readings: 74/14 čl. 2 adds 'iz člana 12. stav (1) Zakona' after 'porezni obveznici' in čl. 18 st. 2, which begins 'Porezni obveznici' with a capital. 85/22 čl. 2 deletes čl. 21 st. 1 tač. h) and renames i) h). 85/22 replaces čl. 19 st. 4 (the trezor's check that the excise was paid is dropped; only the printing price is checked), čl. 21 st. 2 and čl. 22 st. 1–3 and 7.",
+    "Not ingested: the request forms ZI-DP, ZI-DZP, ZI-AL, ZI-KA (čl. 17 st. 3) and 74/14's form.",
+    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 on sluzbenilist.ba (gazette_toc.py's issue pages, titles matched for 'PRAVILNIK … AKCIZ | MARKIC | JEDINSTVENI REGISTAR', MH-296, read 2026-12-15) show 50/09, 74/14 and 85/22 and no other act of this title. Issues whose page lists no act were not checked.",
     "Lines joined (a paragraph broken in the source, 2): 'direktno oporezivanje ispisane' + 'štampanim latiničnim i ćirilič'; 'direktno oporezivanje ispisane' + 'štampanim latiničnim i ćirilič'.",
     "Corrected: '3) Izdavanje markica obavlja' → '(3) Izdavanje markica obavlja' (the source prints the paragraph number of čl. 19 st. 3 without its opening bracket, so the splitter would read it as a point of st. 2; 85/22 čl. 1 counts the paragraph after it as st. (4)).",
     "Amendments applied by scripts/corpus/tax_bylaws.py (amend.py, edits in scripts/corpus/amendments/state-pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino.json; every inserted text was found in the amending act): 74/14 čl. 1: replace_paragraph čl. 17; 74/14 čl. 2: replace čl. 18; 85/22 čl. 1: replace_paragraph čl. 19; 85/22 čl. 2: replace čl. 21; 85/22 čl. 2: replace čl. 21; 85/22 čl. 2: replace čl. 21; 85/22 čl. 2: replace_paragraph čl. 21; 85/22 čl. 3: replace_paragraph čl. 22; 85/22 čl. 3: replace_paragraph čl. 22; 85/22 čl. 3: replace_paragraph čl. 22; 85/22 čl. 3: replace_paragraph čl. 22."

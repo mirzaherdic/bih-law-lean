@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 69/17, 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26, 35/26",
+  "source_urls": [
+    "https://pufbih.ba/v1/public/upload/zakoni/15052026PRAVILNIK%20O%20DODJELJIVANJU%20ID.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/d163c-pravilnik-o-dodjeli-id-broja-novi.pdf"
+  ],
+  "fetched_at": "2026-12-15T03:30:41Z",
+  "consolidated": true,
+  "articles": 55,
+  "notes": [
+    "Bylaw of the Federal Minister of Finance on taxpayer identification numbers, registration and the Tax Administration's registers (Zakon o Poreznoj upravi Federacije BiH); Službene novine Federacije BiH 69/17 (13. 9. 2017). In force on the day after publication, applied from 1 October 2017 (čl. 46); it repealed the Pravilnik o dodjeljivanju identifikacionih brojeva i poreznoj registraciji poreznih obveznika na teritoriji Federacije Bosne i Hercegovine (čl. 45). The consolidation prints neither the enacting sentence nor the number and date under the signature, only 'Ministrica Jelka Milićević, s. r.' (left out).",
+    "Text: the Tax Administration of FBiH's unofficial consolidated text ('neslužbena prečišćena verzija'), PDF with a text layer, listed by its API (https://pufbih.ba/api/regulations/public/all, entry 'pravilnici'). It is not an official consolidation and was **not compared word by word** with the original and amending rulebooks (the Tax Administration posts them too, see source_urls); its consolidations of the tax laws misapplied some words (MH-291, MH-293). Gazette pages of Službene novine FBiH need a subscription. Footnotes of the PDF (which amending act changed a provision) are dropped by pdf_text.py.",
+    "Version: the Tax Administration's consolidation of 15 May 2026, which lists 69/17 and eight amending rulebooks to '36/26' (35/26, see below). Its copy of 69/17 (source_urls) is a scan without a text layer, so even the base text could not be compared; its API lists copies of 17/18 (under the title 'indentifikacionih'), 32/20, 89/22, 36/24, 27/25, 19/26 and '36/26' (35/26), and 79/25 with no file (whether each copy has a text layer was not checked). The comparison with the amending rulebooks is left to a follow-up issue (as MH-295 did for the other FBiH rulebooks).",
+    "Kept as printed: čl. 6 st. 2 'PJIB i i FJIB' (findings/lint.json LINT-00033; the scan of 69/17 could not be read); čl. 22 st. 1 is printed '1)' without its opening bracket.",
+    "The forms (POR-500 to POR-505, EB-506, EB-507, PI-508 and the others named in čl. 1 st. 2) are not ingested.",
+    "The last amending rulebook is in issue 35/26 (13. 5. 2026, 'Pravilnik o izmjeni i dopuni …') by the act list of that issue; the Tax Administration's consolidation and its API list it as 36/26 (the API's file name reads '35-26'). The gazette number of the act list is used.",
+    "Amendments: the act lists of Službene novine FBiH 2017–2026 on sluzbenilist.ba (gazette_toc.py's issue pages, MH-296, read 2026-12-15; 5 issues list no act and were not checked: one of 2018, two of 2019, two of 2022) show 69/17 and exactly the eight amending rulebooks 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26 and 35/26.",
+    "Line 'Član 23a. se briše' replaced by 'Član 23a.\n(brisano)' (the consolidation prints the heading with the words 'se briše' and no text; recorded as a deleted article).",
+    "Line 'Član 23c. se briše' replaced by 'Član 23c.\n(brisano)' (the consolidation prints the heading with the words 'se briše' and no text; recorded as a deleted article).",
+    "Line 'VI. REGISTRI I EVIDENCIJE A. Registri Porezne uprave' replaced by 'VI. REGISTRI I EVIDENCIJE\nA. Registri Porezne uprave' (the chapter title and the lettered sub-title are drawn on one line).",
+    "Lines joined (a paragraph broken in the source, 11): '07) i Prijava za dodjeljivanje' + 'identifikacionog broja nerezid'; 'm licu prema sjedištu odnosno,' + 'samostalnom poduzetniku prema '; 'e BiH\" br. 53/21 i 19/25) vrši' + 'se podnošenjem Obrasca POR - 5'; ' 10. ovog pravilnika, izvršiti' + 'upis podataka u Registar iz čl'; 'jene prijave za registraciju i' + 'urednosti dokumentacije prema '; 'Brčko Distrikta, ta lica dužna' + 'su izmiriti sve porezne obavez'; 'meno dodijeljeni PJIB smatrati' + 'konačnim, te će izvršiti upis '; 'ci Porezne uprave prema adresi' + 'nerezidentne poslovne jedinice'; ' te obaveze i uplate prethodno' + 'preknjiže na jedno ili više re'; '(2) Sastavni dio ovog pravilni' + the next line; '(1) Dodjeljivanje identifikaci' + the next line."
+  ]
+}
