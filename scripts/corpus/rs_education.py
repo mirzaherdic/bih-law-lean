@@ -28,7 +28,9 @@ adopted text words something differently from its gazette page, "gazette_wording
 the edits follow; with "compare", the whole amending law is compared with its gazette page word by word. An act without
 "amendments" has no edit list. MH-302 (the RS Zakon o registraciji poslovnih subjekata, entry in company.py): a gazette page
 whose letters sit on shifted code points ("decode": "shifted_cyrillic", shifted_cyrillic.py), and corrections to the
-gazette's wording made on the lines before the labels are restored ("text_fixes").
+gazette's wording made on the lines before the labels are restored ("text_fixes"). MH-310 (RS Zakon o koncesijama, entry in
+procurement.py): a gazette page that is a scan, read from its transcription ("transcription"), and text lines pdf_text.py
+would drop as a running footer ("keep").
 """
 import argparse
 import datetime as dt
@@ -426,11 +428,17 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     from pdf_text.py's header detection, which drops some of them at the top of a column (81/22)."""
     from pdf_text import pdf_lines  # noqa: PLC0415
     page = act["gazette_pages"][key]
-    if page.get("decode") == "shifted_cyrillic":   # letters on shifted code points (RS 67/13, MH-302)
+    if page.get("transcription"):   # a scan without a text layer, transcribed from a rendering (RS 111/21, MH-310)
+        fetch(act, page, offline)   # kept in raw/
+        text = page["transcription"]
+    elif page.get("decode") == "shifted_cyrillic":   # letters on shifted code points (RS 67/13, MH-302)
         from shifted_cyrillic import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
     else:
-        text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
+        # "keep": a pattern of text lines that pdf_text.py would take for a running header or footer, because the
+        # same words end a column on several pages (RS 70/20 'мијења се и гласи:', MH-310); kept like article headings
+        protect = re.compile(f"(?:{ARTICLE.pattern})|(?:{page['keep']})") if page.get("keep") else ARTICLE
+        text = "\n".join(pdf_lines(fetch(act, page, offline), protect))
     # "end": None when the copy stops before the act's end (RS Zakon o porezu na dohodak 60/15: the Ministry of
     # Finance's PDF holds the pages up to čl. 73; "through" names the last article it prints, MH-292)
     text = text[text.index(page["start"]):text.index(page["end"]) if page["end"] is not None else len(text)]

@@ -332,7 +332,7 @@
   "article": "čl. 6",
   "paragraph": 1,
   "old": "v) izgradnja i korišćenje energetskih objekata instalirane snage veće od 250 kW, izuzev energetskih objekata na bio-masu i bio-gas i solarnih postrojenja sa fotonaponskim ćelijama na objektima nezavisno od instalirane snage;",
-  "new": "v) izgradnja i korišćenje energetskih objekata, izuzev energetskih objekata na bio-masu, bio-gas i solarnih postrojenja sa foto-naponskim ćelijama na objektima nezavisno od instalirane snage, kao i solarnih postrojenja sa foto-naponskim ćelijama na zemlji instalirane snage do 250 kW;"
+  "new": "v) izgradnja i korišćenje energetskih objekata, izuzev energetskih objekata na bio-masu, bio-gas i solarnih postrojenja sa fotonaponskim ćelijama na objektima nezavisno od instalirane snage, kao i solarnih postrojenja sa foto-naponskim ćelijama na zemlji instalirane snage do 250 kW;"
  },
  {
   "op": "replace",
@@ -350,12 +350,12 @@
   "paragraphs": [
    "(1) Nadležni organ, u skladu sa Dokumentom o politici i drugim strateškim i razvojnim dokumentima za pojedine privredne oblasti, predlaže donošenje odluke o pokretanju postupka dodjele koncesije.",
    "(2) Ako su za predmet koncesije nadležna dva ili više organa, prijedlog odluke podnosi organ u čijoj je pretežnoj nadležnosti predmet koncesije, uz prethodno pribavljenu saglasnost drugog organa.",
-   "(3) Uz prijedlog odluke iz stava 1. ovog člana prilaže se izvod iz raspoložive prostorno-planske dokumentacije, dokaz o stanju u javnim evidencijama o nepokretnostima i zapisnik o posjeti lokaciji, a po potrebi i zapisnik sa održane javne konsultacije u jedinici lokalne samouprave na čijoj teritoriji će se obavljati koncesiona djelatnost.",
+   "(3) Uz prijedlog odluke iz stava 1. ovog člana prilaže se izvod iz raspoložive prostornoplanske dokumentacije, dokaz o stanju u javnim evidencijama o nepokretnostima i zapisnik o posjeti lokaciji, a po potrebi i zapisnik sa održane javne konsultacije u jedinici lokalne samouprave na čijoj teritoriji će se obavljati koncesiona djelatnost.",
    "(4) Prije predlaganja odluke iz stava 1. ovog člana, nadležni organi vrše konsultacije i pribavljaju mišljenja organa, javnih preduzeća i drugih institucija u čijoj nadležnosti je izdavanje odobrenja, dozvola i saglasnosti potrebnih za realizaciju predmeta koncesije, a za koncesije za čiju dodjelu je nadležna Vlada pribavlja se i mišljenje jedinice lokalne samouprave na čijoj teritoriji će se obavljati koncesiona djelatnost.",
    "(5) Ako je nepokretnost na kojoj će se obavljati privredna djelatnost za koju se planira dati koncesija u svojini Republike ili jedinice lokalne samouprave, pribavlja se i mišljenje Pravobranilaštva Republike Srpske.",
    "(6) Rok za dostavljanje mišljenja iz st. 4. i 5. ovog člana ne može biti duži od 90 dana od dana prijema zahtjeva za davanje mišljenja.",
    "(7) Ako je jedno ili više mišljenja iz st. 4. i 5. ovog člana negativno, nadležni organ ne predlaže pokretanje postupka iz stava 1. ovog člana ako su razlozi za negativno mišljenje neotklonjivi.",
-   "(8) Odluku iz stava 1. ovog člana donosi Vlada, odnosno skupština jedinice lokalne samouprave (u daljem tekstu: koncendent) i ona se objavljuje u ’Službenom glasniku Republike Srpske’."
+   "(8) Odluku iz stava 1. ovog člana donosi Vlada, odnosno skupština jedinice lokalne samouprave (u daljem tekstu: koncedent) i ona se objavljuje u ’Službenom glasniku Republike Srpske’."
   ]
  },
  {
@@ -436,7 +436,7 @@
   "expect": "(1) Izuzetno, bez sprovođenja",
   "paragraphs": [
    "(1) Izuzetno, bez sprovođenja postupka dodjele koncesije putem javnog poziva u skladu sa ovim zakonom, koncesija se može dodijeliti uz shodnu primjenu člana 12. ovog zakona, na osnovu ponude u pregovaračkom postupku, u slučaju:\na) ponude javnog preduzeća koje obavlja djelatnost od opšteg interesa, a koja je predmet koncesije ili ponude javne ustanove kojoj, u funkciji obavljanja djelatnosti od opšteg interesa zbog kojeg je osnovana, može biti dodijeljena koncesija iz člana 6. ovog zakona,\nb) ponude pravnog lica koje je izvršilo istraživanje mineralne sirovine na osnovu ugovora o koncesiji ili odobrenja za istraživanje, a čija ukupna vrijednost istražnih radova prelazi 5.000.000 KM,\nv) sprovođenja zaključenih sporazuma Vlade, koji se odnose na realizaciju predmeta koncesije iz člana 6. ovog zakona,\ng) povećanja instalirane snage postrojenja za koje prije stupanja na snagu ovog zakona nije bilo potrebno pribaviti koncesiju i\nd) u drugim slučajevima predviđenim posebnim zakonom.",
-   "(2) Putem pregovaračkog postupka može se zaključiti aneks ugovora o koncesiji, u slučaju:\na) ponude koncesionara za produženje roka na koji je koncesija dodijeljena i\nb) ponude koncesionara za eksploataciju utvrđenih rezervi mineralne sirovine koje se nalaze van prostora na kome je koncesija dodijeljena, a koje čine neodvojivu cjelinu sa mineralnom sirovinom koja je predmet ugovora o koncesiji.",
+   "(2) Putem pregovaračkog postupka može se zaključiti aneks ugovora o koncesiji u slučaju:\na) ponude koncesionara za produženje roka na koji je koncesija dodijeljena i\nb) ponude koncesionara za eksploataciju utvrđenih rezervi mineralne sirovine koje se nalaze van prostora na kome je koncesija dodijeljena, a koje čine neodvojivu cjelinu sa mineralnom sirovinom koja je predmet ugovora o koncesiji.",
    "(3) Aneksom ugovora iz stava 2. ovog člana definišu se uslovi pod kojim se realizuje ugovor o koncesiji.",
    "(4) Dodjela koncesije iz stava 1. tačka v) ovog člana je u isključivoj nadležnosti Vlade."
   ]
@@ -517,9 +517,9 @@
   "article": "čl. 37",
   "expect": "Ako je u vezi",
   "paragraphs": [
-   "(1) Ako je Republika Srpska nosilac prava svojine na nepokretnosti na kojoj će se obavljati djelatnost za koju se planira dati koncesija, koncendent licu kojem je dodijeljena koncesija dodjeljuje nepokretnost na korišćenje u periodu trajanja koncesije, u obimu koji je nužan za izvršenje koncesije.",
-   "(2) Ako je za izvršenje koncesije nužno i pravo službenosti (izgradnja pristupnih puteva, pravo prolaza, polaganje cjevovoda, polaganje kablova i drugo), koncendent će, ako se radi o zemljištu u svojini Republike Srpske, koncesionaru odobriti pravo službenosti, u skladu sa propisima kojima se uređuje ova oblast.",
-   "(3) Ako Republika Srpska nije nosilac prava svojine na nepokretnosti na kojoj će se obavljati djelatnost za koju se planira dati koncesija, budući koncesionar dužan je urediti imovinsko-pravne odnose na toj nepokretnosti ili se sprovodi postupak eksproprijacije, u skladu sa propisima kojima se uređuje ova oblast."
+   "(1) Ako je Republika Srpska nosilac prava svojine na nepokretnosti na kojoj će se obavljati djelatnost za koju se planira dati koncesija, koncedent licu kojem je dodijeljena koncesija dodjeljuje nepokretnost na korišćenje u periodu trajanja koncesije, u obimu koji je nužan za izvršenje koncesije.",
+   "(2) Ako je za izvršenje koncesije nužno i pravo službenosti (izgradnja pristupnih puteva, pravo prolaza, polaganje cjevovoda, polaganje kablova i drugo), koncedent će, ako se radi o zemljištu u svojini Republike Srpske, koncesionaru odobriti pravo službenosti, u skladu sa propisima kojima se uređuje ova oblast.",
+   "(3) Ako Republika Srpska nije nosilac prava svojine na nepokretnosti na kojoj će se obavljati djelatnost za koju se planira dati koncesija, budući koncesionar dužan je urediti imovinskopravne odnose na toj nepokretnosti ili se sprovodi postupak eksproprijacije, u skladu sa propisima kojima se uređuje ova oblast."
   ]
  },
  {
@@ -547,7 +547,7 @@
    "section": "1. Koncesione naknade i garancije / 1.6 Koncesione naknade u oblasti sporta",
    "paragraphs": [
     "(1) Koncesiona naknada za ustupljeno pravo u oblasti sporta utvrđuje se procentualno od vrijednosti planirane investicije koncesionara u rasponu od 0,5% do 5%.",
-    "(2) Koncesiona naknada za korišćenje koncesije u oblasti sporta utvrđuje se u rasponu od 2% do 5% od godišnjeg prihoda ostvarenog obavljanjem koncesione djelatnosti."
+    "(2) Koncesiona naknada za korišćenje koncesije u oblasti sporta utvrđuje se u rasponu od 2% do 5% od godišnjeg prihoda ostvarenog obavljanjem koncesione djelatnosti"
    ]
   }
  },
@@ -572,6 +572,6 @@
   "article": "čl. 67",
   "after": 4,
   "expect": "(4) Postupci po ponudama",
-  "text": "(5) Postupci u vezi sa izgradnjom energetskih objekata, instalirane snage do 250 kW, započeti prije propisivanja obaveze da se za izgradnju ovih objekata zaključi ugovor o koncesiji u skladu sa ovim zakonom, okončaće se po propisima koji su važili u vrijeme započinjanja tih postupaka."
+  "text": "(5) Postupci u vezi sa izgradnjom energetskih objekata, instalirane snage do 250 kW, započeti prije propisivanja obaveze da se za izgradnju ovih objekata zaključi ugovor o koncesiji u skladu sa ovim zakonom, okončaće se po propisima koji su važili u vrijeme započinjanja tih postupaka"
  }
 ]

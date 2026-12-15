@@ -1,4 +1,4 @@
-"""Offline tests for the concession laws built by procurement.py (MH-306): the RS Zakon o koncesijama and the Brčko
+"""Offline tests for the concession laws built by procurement.py (MH-306, MH-310): the RS Zakon o koncesijama and the Brčko
 Zakon o koncesijama u Brčko distriktu BiH, as built."""
 import json
 import unittest
@@ -41,6 +41,19 @@ class RsConcessions(unittest.TestCase):
         self.assertEqual(len(a["čl. 25"]["paragraphs"]), 8)                          # 70/20 čl. 5
         self.assertEqual(len(a["čl. 12"]["paragraphs"]), 8)                          # 70/20 čl. 3
         self.assertEqual(len(a["čl. 67"]["paragraphs"]), 5)                          # 70/20 čl. 12, 111/21 čl. 3
+
+    def test_gazette_wording_of_70_20_and_111_21(self):
+        # MH-310: the gazette pages of 70/20 and 111/21 are followed where the adopted texts differ
+        a = self.by_id
+        self.assertIn("(u daljem tekstu: koncedent)", a["čl. 12"]["paragraphs"][7])
+        self.assertIn("prostornoplanske", a["čl. 12"]["paragraphs"][2])
+        self.assertIn("aneks ugovora o koncesiji u slučaju:", a["čl. 26"]["paragraphs"][1])
+        self.assertIn("koncesija, koncedent licu", a["čl. 37"]["paragraphs"][0])
+        self.assertIn("imovinskopravne odnose", a["čl. 37"]["paragraphs"][2])
+        self.assertIn("sa fotonaponskim ćelijama na objektima", a["čl. 6"]["paragraphs"][0])
+        self.assertIn("koncendent", a["čl. 5"]["paragraphs"][0])                     # the law of 2013 is unchanged
+        self.assertTrue(a["čl. 30nj"]["paragraphs"][1].endswith("koncesione djelatnosti"))   # 'djelatnosti”.'
+        self.assertTrue(a["čl. 67"]["paragraphs"][4].endswith("tih postupaka"))
 
 
 class BrckoConcessions(unittest.TestCase):

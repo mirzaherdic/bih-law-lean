@@ -13,8 +13,10 @@
                      register; it repealed the law of 2006 (41/06, 19/07, 02/08) (MH-306).
   rs-concessions     Zakon o koncesijama (RS, 59/13): built by rs_education.build (RS_ACTS), as the RS registration law
                      is in company.py: the National Assembly's adopted text checked word by word against the 59/13
-                     gazette page (vladars.rs, Wayback Machine), with 16/18 (checked against its gazette page), 70/20
-                     and 111/21 applied by amend.py (MH-306). --compare prints every word difference from the gazette.
+                     gazette page (vladars.rs, Wayback Machine), with 16/18, 70/20 and 111/21 applied by amend.py
+                     (MH-306), each checked against its gazette page (70/20 and 111/21: the RS Ministry of Energy and
+                     Mining's copies, vladars.net, Wayback Machine; 111/21 a scan, transcribed; MH-310). --compare
+                     prints every word difference from the gazette.
 
 Why not the Parliamentary Assembly's unofficial consolidated text (parlament.ba, 'Neslužbeni prečišćeni tekst (juli
 2024.)', lawId=1216): its PDF marks the text of each amending act by its type face, and its text layer still holds
@@ -289,6 +291,48 @@ GAZETTE_WORDING_16_18 = [
     ("srazmajeri", "srazmjeri"),
     ("privrednog razvoja i zapošljavanja, u procentu", "privrednog razvoja i zapošljavanja u procentu"),
 ]
+# The same for 70/20 (gazette page: the RS Ministry of Energy and Mining's copy, vladars.net; MH-310). One is in its
+# instructions (čl. 4 'dodaju se zapeta i riječi'), the others in the text it inserts: the gazette writes 'koncedent'
+# where the adopted text (and the law of 2013 throughout) has 'koncendent', three compounds without the hyphen, and
+# no comma in čl. 26 st. 2.
+GAZETTE_WORDING_70_20 = [
+    ("dodaje se zapeta i riječi", "dodaju se zapeta i riječi"),
+    ("sa foto-naponskim ćelijama na objektima", "sa fotonaponskim ćelijama na objektima"),
+    ("prostorno-planske", "prostornoplanske"),
+    ("(u daljem tekstu: koncendent)", "(u daljem tekstu: koncedent)"),
+    ("aneks ugovora o koncesiji,\nu slučaju", "aneks ugovora o koncesiji\nu slučaju"),   # a line break in the DOCX
+    ("dati koncesija, koncendent licu", "dati koncesija, koncedent licu"),
+    ("i drugo), koncendent će", "i drugo), koncedent će"),
+    ("imovinsko-pravne odnose", "imovinskopravne odnose"),
+]
+# The same for 111/21: the gazette closes the quotation of čl. 30nj and of čl. 67 st. 5 before the full stop
+# ('djelatnosti”.'), so the inserted paragraphs end without one, as čl. 32 st. 6 does after 70/20 čl. 10.
+GAZETTE_WORDING_111_21 = [
+    ("koncesione djelatnosti.“", "koncesione djelatnosti“."),
+    ("tih postupaka.“", "tih postupaka“."),
+]
+# The gazette page of 111/21 (page 13 of issue 111 of 9.12.2021, the RS Ministry of Energy and Mining's copy) is a
+# scan without a text layer (JBIG2 image). Transcribed letter by letter from a rendering of the page (MH-310), quotation
+# marks as printed; the spaced-out letters of the subsection title read as words.
+GAZETTE_111_21 = """ЗАКОН
+О ИЗМЈЕНИ И ДОПУНАМА ЗАКОНА О
+КОНЦЕСИЈАМА
+Члан 1.
+У Закону о концесијама (“Службени гласник Републике Српске”, бр. 59/13, 16/18 и 70/20) послије члана 30м. додају се нови пододјељак 1.6 и нови члан 30њ, који гласе:
+“1.6 Концесионе накнаде у области спорта
+Члан 30њ.
+(1) Концесиона накнада за уступљено право у области спорта утврђује се процентуално од вриједности планиране инвестиције концесионара у распону од 0,5% до 5%.
+(2) Концесиона накнада за коришћење концесије у области спорта утврђује се у распону од 2% до 5% од годишњег прихода оствареног обављањем концесионе дјелатности”.
+Члан 2.
+У члану 30н. број: “1.5” замјењује се бројем: “1.6”.
+Члан 3.
+У члану 67. послије става 4. додаје се нови став 5, који гласи:
+“(5) Поступци у вези са изградњом енергетских објеката, инсталиране снаге до 250 kW, започети прије прописивања обавезе да се за изградњу ових објеката закључи уговор о концесији у складу са овим законом, окончаће се по прописима који су важили у вријеме започињања тих поступака”.
+Члан 4.
+Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”.
+Број: 02/1-021-925/21
+"""
+VLADARS_MPER = "https://web.archive.org/web/{}id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/"
 
 RS_ACTS = {
     "rs-concessions": {
@@ -362,17 +406,26 @@ RS_ACTS = {
                       "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nКОНЦЕСИЈАМА", "end": "Број: 02/1-021-95/18",
                       "drop": [("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ", "2 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 23.2.2018."),
                                ("23.2.2018. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 16 3", "Број 16 3")]},
+            # pages 3–5 of issue 70 of 16.7.2020; pdf_text.py takes the line 'мијења се и гласи:' at the foot of page
+            # 3 (70/20 čl. 1) for a running footer, as it recurs at the foot of page 5 ("keep")
+            "70/20": {"url": VLADARS_MPER.format("20220125013215") + "ZakonIzmjeneDopuneZakonKoncesijama7020.pdf",
+                      "file": "SG-70-20.pdf", "keep": r"^мијења се и гласи:$",
+                      "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О\nКОНЦЕСИЈАМА", "end": "Број: 02/1-021-620/20",
+                      "drop": [("4 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 70", "16.7.2020.")]},
+            "111/21": {"url": VLADARS_MPER.format("20230314105503") + "Izmene%20Zakon%20o%20koncesijama%2011121.pdf",
+                       "file": "SG-111-21.pdf", "transcription": GAZETTE_111_21,
+                       "start": "ЗАКОН\nО ИЗМЈЕНИ И ДОПУНАМА", "end": "Број: 02/1-021-925/21"},
         },
         "amendments": [
             {"act": "16/18", "url": RS_ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20koncesijama_la.zip",
              "file": "Zakon_o_izmj_i_dop_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-95/18", "compare": True,
              "gazette_wording": GAZETTE_WORDING_16_18},
-            # No gazette page of 70/20 or 111/21 was found; their inserted text is checked against the adopted text only
-            # (and compared by hand with the Concessions Commission's retyped copies, see the notes).
             {"act": "70/20", "url": RS_ASSEMBLY + "Zak%20izmj%20i%20dop%20Zak%20koncesijama%20RS...lat__la.zip",
-             "file": "Zak_izmj_i_dop_Zak_koncesijama_RS_lat_la.zip", "end": "Broj: 02/1-021-620/20"},
+             "file": "Zak_izmj_i_dop_Zak_koncesijama_RS_lat_la.zip", "end": "Broj: 02/1-021-620/20", "compare": True,
+             "gazette_wording": GAZETTE_WORDING_70_20},
             {"act": "111/21", "url": RS_ASSEMBLY + "Zakon.%20o%20izmjeni%20i%20dopunama%20Zakona%20o%20koncesijama_la.zip",
-             "file": "Zakon_o_izmjeni_i_dopunama_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-925/21"},
+             "file": "Zakon_o_izmjeni_i_dopunama_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-925/21",
+             "compare": True, "gazette_wording": GAZETTE_WORDING_111_21},
         ],
         "corrections": [],
         "notes": [
@@ -398,7 +451,8 @@ RS_ACTS = {
             "“…”).",
             "Kept as published: čl. 13 st. 3 is printed '(З)', a Cyrillic Ze for the digit 3, in the gazette and the .doc "
             "alike; it is read as '(3)' (70/20 čl. 4 replaces it as 'Stav 3.'). The term 'koncendent' (čl. 5 tač. a and "
-            "throughout).",
+            "throughout the law of 2013), and 'koncedent' where 70/20 prints it in the text it inserts (čl. 12 st. 8, "
+            "which now introduces the term, and čl. 37 st. 1 and 2).",
             "Not an official consolidated text: the Zakon o izmjenama i dopunama Zakona o koncesijama 16/18 (adopted 8 "
             "February 2018, published 23 February 2018), the Zakon o izmjenama i dopunama Zakona o koncesijama 70/20 "
             "(adopted 2 July 2020) and the Zakon o izmjeni i dopunama Zakona o koncesijama 111/21 (adopted 25 November "
@@ -408,11 +462,22 @@ RS_ACTS = {
             "every text it inserts is looked up in both; where they differ (13 places: GAZETTE_WORDING_16_18 in "
             "procurement.py: 'stav' for 'stava' twice, 'uređuje' for 'uređuju', 'smouprave', 'srazmajeri', the subsection "
             "number '0.3' the DOCX's list numbering gives for '1.3', commas, and the grammar of an instruction) the gazette "
-            "is followed. No gazette page of 70/20 or 111/21 was found; their inserted text is checked against the adopted "
-            "text only. Both were also compared by hand with the retyped Cyrillic copies the Komisija za koncesije Republike "
-            "Srpske posts (koncesije-rs.org, 'Zakoni i pravilnici'; not gazette pages; the copy of 111/21 is drawn with a "
-            "font that puts 'п' for 'о' and 'о' for 'њ'): the words agree, except that the copy of 70/20 prints "
-            "'концедент' where the adopted text has 'koncendent' (čl. 12 st. 8, čl. 37 st. 1 and 2), kept as adopted.",
+            "is followed. 70/20 and 111/21 are checked the same way against their gazette pages, the copies the RS Ministry "
+            "of Energy and Mining posts (vladars.net, read from the Wayback Machine, captures of 25 January 2022 and 14 "
+            "March 2023; MH-310): 70/20 is pages 3–5 of Službeni glasnik Republike Srpske 70 of 16.7.2020 (text layer), "
+            "111/21 page 13 of issue 111 of 9.12.2021, a scan without a text layer, transcribed letter by letter from a "
+            "rendering of the page (GAZETTE_111_21 in procurement.py). Where they differ, the gazette is followed "
+            "(GAZETTE_WORDING_70_20 and GAZETTE_WORDING_111_21): the 70/20 gazette prints 'koncedent' where the adopted "
+            "text has 'koncendent' (čl. 12 st. 8, čl. 37 st. 1 and 2; the law of 2013 keeps 'koncendent' elsewhere), "
+            "'fotonaponskim' (the first of two in čl. 6 st. 1 tač. v; the second keeps the hyphen in both), "
+            "'prostornoplanske' (čl. 12 st. 3) and 'imovinskopravne' (čl. 37 st. 3) without the hyphen, no comma before "
+            "'u slučaju' in čl. 26 st. 2, and 'dodaju se' in an instruction (čl. 4); the 111/21 gazette closes the "
+            "quotation of čl. 30nj st. 2 and of čl. 67 st. 5 before the full stop ('djelatnosti”.', 'postupaka”.'), "
+            "where the adopted text puts the full stop inside, so both paragraphs end without one. Left aside, as they do "
+            "not touch the law's text: the 70/20 gazette ends each quoted text with '.”.' where the adopted text has '.“', "
+            "and writes 'stavu 7, koji' and 'st. 4. i 5, koji' in its instructions. Both laws had earlier been compared "
+            "by hand with the retyped Cyrillic copies the Komisija za koncesije Republike Srpske posts (koncesije-rs.org, "
+            "'Zakoni i pravilnici'; not gazette pages), whose copy of 70/20 also prints 'концедент'.",
             "How the amendments were read: 16/18 čl. 2, 4 and 5 add section titles to division V: '1. Koncesione naknade i "
             "garancije' after čl. 28, subsection titles 1.1 to 1.5 above the new čl. 30a, 30đ, 30e, 30ž and 30l, and '2. "
             "Raspodjela koncesione naknade' after čl. 31; 111/21 čl. 1 adds subsection 1.6 and čl. 30nj 'poslije člana "
