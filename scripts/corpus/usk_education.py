@@ -56,10 +56,11 @@ GAZETTE_NAME = "Službeni glasnik Unsko-sanskog kantona"
 
 # Lines never joined to their neighbours: article headings and article titles on a line of their own.
 PROTECT = re.compile(ARTICLE.pattern + r"|^\([^()]*\)$")
-# List items: those of pdf_text, and two-letter items "aa)" … "ss)". The primary education law also letters items
+# List items: those of pdf_text, and two- and three-letter items "aa)" … "zz)", "aaa)" … "hhh)" (higher education
+# law čl. 2). The primary education law also letters items
 # "q)", "w)", "x)", "y)" (čl. 117, 150, 160).
-ITEM = re.compile(pdf_text.ITEM.pattern + r"|^([a-zčćđšž])\2\)\s")
-LETTERED = re.compile(r"^([a-zčćđšž]|([a-zčćđšž])\2)\)\s")
+ITEM = re.compile(pdf_text.ITEM.pattern + r"|^([a-zčćđšž])\2{1,2}\)\s")
+LETTERED = re.compile(r"^([a-zčćđšž]|([a-zčćđšž])\2{1,2})\)\s")
 MASTHEAD = re.compile(r"^Godina [XVIL]+ – Broj \d+$")
 SIGNATURE = re.compile(r"^Broj:")
 
