@@ -44,7 +44,7 @@ Kept explicit:
   drugačije"), or that together with the conditions of Odluka čl. 3 st. 10 (a three-valued feature:
   st. 10 tač. b is a proof of the contrary, so st. 10 without the law's proof does not occur).
   Situation type restriction, the same for every norm: control only, no economic interdependence
-  (alineja 2, which st. 8 also reaches; the finding is about alineja 1). "Direktnu kontrolu" of st. 8
+  (alineja 2, which st. 8 also reaches; the finding is about alineja 1). St. 8's "direktnu kontrolu"
   is no feature: a government that controls anyone directly or indirectly controls someone directly
   (the first link of the chain).
 * conduct: whether the bank treats the controller and everyone it controls as one group of connected
