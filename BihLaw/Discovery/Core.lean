@@ -339,6 +339,99 @@ theorem not_fmoreSpecific {sa sb : Source} {a b : FRule F Out} {ea eb : List (So
 
 end FeatureNorms
 
+/-! ## Permissions and set-valued outcomes (MH-383)
+
+A rule of a mixed schedule gives a **stance** with its outcome (`Stance × Out`): a duty makes lawful what
+the outcome allows, a permission allows it. With set-valued outcomes (`PermOutcomes.oneOf`) the outcome is a
+list of conducts ('otvoreni ili ograničeni postupak, ili …'), lawful by membership. The schedule's clash test
+is `PermOutcomes.clashS` (proved to be `Deontic.Clash`, `PermOutcomes.clashS_iff`), so the feature search and
+its theorems above apply unchanged (`FSchedule` is generic in the outcome and its clash). `fmnorm` is the BiH
+norm of such a rule; `fmcollide_iff`, `fmapart_of_none`, `fmmoreSpecific` and `not_fmmoreSpecific` are the
+lemmas of `fnorm` for it. Two permissions never collide (`clashS` is `false` on them). -/
+
+section MixedFeatureNorms
+
+open BihLaw.Search (Stance)
+
+variable {S C Out F : Type}
+
+/-- A BiH duty or permission (by the stance of `r.out`) whose own conditions are the feature rule `r`,
+with exceptions written elsewhere (each a source and a test on the features). -/
+def fmnorm (O : PermOutcomes Out C) (R : Reading S) (feat : S → F) (src : Source)
+    (r : FRule F (Stance × Out)) (exs : List (Source × (F → Bool))) : Norm S C where
+  source := src
+  scope s := r.Holds (feat s) (R.read s)
+  exceptions := exs.map fun e => ⟨e.1, fun s => e.2 (feat s) = true⟩
+  deontic := r.out.1.deontic fun _ c => O.lawful r.out.2 c
+
+variable {O : PermOutcomes Out C} {R : Reading S} {feat : S → F}
+
+/-- The norm governs exactly where the rule minus its exceptions holds. -/
+theorem fmnorm_applies_iff (src : Source) (r : FRule F (Stance × Out)) (exs : List (Source × (F → Bool)))
+    (s : S) : (fmnorm O R feat src r exs).applies s ↔ (r.minus (exs.map Prod.snd)).Holds (feat s) (R.read s) := by
+  rw [FRule.holds_minus]
+  simp only [Norm.applies, fmnorm, List.mem_map]
+  constructor
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩
+    cases hpe : p.2 (feat s)
+    · rfl
+    · exact absurd hpe (hn _ ⟨p, hp, rfl⟩)
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩ he
+    have h' := hn _ ⟨p, hp, rfl⟩
+    simp only at he h'
+    rw [h'] at he; cases he
+
+theorem fmcollide_iff (sa sb : Source) (a b : FRule F (Stance × Out)) (ea eb : List (Source × (F → Bool)))
+    (s : S) :
+    Collide (fmnorm O R feat sa a ea) (fmnorm O R feat sb b eb) s ↔
+      (a.minus (ea.map Prod.snd)).Holds (feat s) (R.read s) ∧
+      (b.minus (eb.map Prod.snd)).Holds (feat s) (R.read s) ∧ O.clashS a.out b.out = true := by
+  rw [← fmnorm_applies_iff, ← fmnorm_applies_iff,
+    show O.clashS a.out b.out = O.clashS (a.out.1, a.out.2) (b.out.1, b.out.2) from rfl,
+    O.clashS_iff _ _ _ _ s]
+  exact Iff.rfl
+
+/-- **Never collide**: the two-rule schedule of the norms (exceptions applied, clash by stance) has no
+overlap on any assignment of an enumeration. -/
+theorem fmapart_of_none {limit : Nat} (E : BihLaw.Search.Enumeration F) {sa sb : Source}
+    {a b : FRule F (Stance × Out)} {ea eb : List (Source × (F → Bool))}
+    (h : ∀ f ∈ E.all, checkOverlaps (FSchedule.at ⟨R.measures, [a.minus (ea.map Prod.snd),
+      b.minus (eb.map Prod.snd)], O.clashS⟩ f) limit = .none) :
+    ∀ s, ¬ Collide (fmnorm O R feat sa a ea) (fmnorm O R feat sb b eb) s := by
+  intro s hc
+  obtain ⟨h₁, h₂, cl⟩ := (fmcollide_iff sa sb a b ea eb s).1 hc
+  have := FSchedule.consistent_of_none E h (feat s) (R.read s) _ _ (List.Mem.head _)
+    (List.Mem.tail _ (List.Mem.head _)) h₁ h₂
+  simp only [FRule.minus] at this
+  rw [this] at cl; cases cl
+
+/-- *Lex specialis* from the grid, for duties and permissions alike (it reads the conditions only). -/
+theorem fmmoreSpecific {sa sb : Source} {a b : FRule F (Stance × Out)} {ea eb : List (Source × (F → Bool))}
+    (hin : ∀ f x, a.Holds f x → b.Holds f x) (t : S) (ht : b.Holds (feat t) (R.read t))
+    (hnt : ¬ a.Holds (feat t) (R.read t)) :
+    MoreSpecific (fmnorm O R feat sa a ea) (fmnorm O R feat sb b eb) :=
+  ⟨fun _ h => hin _ _ h, t, ht, hnt⟩
+
+theorem not_fmmoreSpecific {sa sb : Source} {a b : FRule F (Stance × Out)} {ea eb : List (Source × (F → Bool))}
+    (t : S) (ht : a.Holds (feat t) (R.read t)) (hnt : ¬ b.Holds (feat t) (R.read t)) :
+    ¬ MoreSpecific (fmnorm O R feat sa a ea) (fmnorm O R feat sb b eb) :=
+  fun h => hnt (h.1 t ht)
+
+/-- A permission rule never collides with another permission rule, whatever their conditions. -/
+theorem fm_not_collide_of_permissions {sa sb : Source} {a b : FRule F (Stance × Out)}
+    {ea eb : List (Source × (F → Bool))} (ha : a.out.1 = .permission) (hb : b.out.1 = .permission) (s : S) :
+    ¬ Collide (fmnorm O R feat sa a ea) (fmnorm O R feat sb b eb) s := by
+  intro hc
+  have cl := ((fmcollide_iff sa sb a b ea eb s).1 hc).2.2
+  rw [show O.clashS a.out b.out = O.clashS (a.out.1, a.out.2) (b.out.1, b.out.2) from rfl, ha, hb] at cl
+  cases cl
+
+end MixedFeatureNorms
+
 /-! ## Answers as JSON (read by `scripts/discovery/run.py` from a probe file outside `BihLaw/`) -/
 
 private def jsonStr (s : String) : String :=

@@ -1,4 +1,4 @@
-"""Tests of the MH-355/MH-374 discovery pilot (no Lean needed: the answers are read from answers.json, and
+"""Tests of the MH-355/MH-374/MH-383 discovery pilot (no Lean needed: the answers are read from answers.json, and
 `lake build` checks them as theorems)."""
 import copy
 import json
@@ -111,14 +111,87 @@ class Evidence(unittest.TestCase):
         rule(s, "čl. 87 st. 2")["or"][0]["when"][0][2] = 70000
         self.assertTrue(any("threshold 70000" in p for p in run.validate(s)))
 
+    def test_stance_checked_against_words_and_norm(self):
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 2")["stance"] = "permission"  # 'obavezna je'; norms.jsonl: obligation
+        ps = run.validate(s)
+        self.assertTrue(any("needs 'može'" in p for p in ps))
+        self.assertTrue(any("differs from the norm's modality obligation" in p for p in ps))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 87 st. 4")["stance"] = "duty"  # 'može'
+        self.assertTrue(any("do not state a duty" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        del rule(s, "čl. 14 st. 3")["stance"]
+        self.assertTrue(any("needs a stance" in p for p in run.validate(s)))
+
+    def test_outcome_set_checked(self):
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 3")["out"]["members"].append(["konkurentskiZahtjev", "konkurentski zahtjev"])
+        self.assertTrue(any("words for outcome konkurentskiZahtjev" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 87 st. 4")["out"]["articles"] = [25, 34]  # the words say čl. 25.-35.
+        self.assertTrue(any("do not name čl. 25–34" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 1")["out"]["all_except"][0][1] = "osim direktnog sporazuma"
+        self.assertTrue(any("words for outcome direktniSporazum" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        s["outcome"]["values"][0]["label"] = "otvoreni postupak"
+        self.assertTrue(any("label 'otvoreni postupak'" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-87"))
+        rule(s, "čl. 87 st. 2")["stance"] = "duty"  # an enum schedule takes no stances
+        self.assertTrue(any("need a set outcome" in p for p in run.validate(s)))
+
+    def test_outcome_sets(self):
+        s = schedule("zjn-14")
+        six = ["otvoreni", "ograniceni", "pregovarackiSObjavom", "pregovarackiBezObjave", "takmicarskiDijalog", "konkurs"]
+        self.assertEqual(run.rule_members(s, rule(s, "čl. 14 st. 1")), six + ["konkurentskiZahtjev"])
+        self.assertEqual(run.rule_members(s, rule(s, "čl. 87 st. 4")), six)
+        self.assertEqual(run.rule_members(s, rule(s, "čl. 14 st. 3")), six)
+        self.assertEqual(run.rule_members(s, rule(s, "čl. 87 st. 3")), six + ["direktniSporazum"])
+
+    def test_widening_needs_a_permission_and_a_reading(self):
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 87 st. 2")["also"][0]["reading"] = ""
+        self.assertTrue(any("reading that makes it one" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 1")["also"] = copy.deepcopy(rule(s, "čl. 87 st. 2")["also"])
+        self.assertTrue(any("only a duty is widened" in p for p in run.validate(s)))
+
+    def test_referenced_threshold_checked(self):
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 4")["when"][0][0] = "gt"  # 'jednaka ili veća od vrijednosti iz stava (1)'
+        self.assertTrue(any("endpoint gt for 50000" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 4")["when"][0][3]["ref"] = "čl. 14 st. 3"
+        self.assertTrue(any("do not name st. 3" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 4")["when"][1][2] = 300000
+        self.assertTrue(any("threshold 300000 KM is not an amount of the quote of čl. 14 st. 2 tač. a" in p
+                            for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 87 st. 4")["when"][0][0] = "le"  # inherits 'manja od' from st. 2
+        self.assertTrue(any("not what the words of čl. 87 st. 2 say" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 4")["given"][1][3] = "čl. 14 st. 2 tač. b"  # no threshold refers to it
+        self.assertTrue(any("which no threshold of the alternative refers to" in p for p in run.validate(s)))
+
+    def test_shared_endpoint_checked(self):
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 1")["or"][0]["when"][0][0] = "le"  # '... manje od 50.000,00 KM, ..., ili 80.000,00 KM'
+        self.assertTrue(any("not shared from 'manje od'" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-14"))
+        rule(s, "čl. 14 st. 1")["or"][0]["when"][0][3]["shared"] = "postupaka"
+        self.assertTrue(any("not shared from 'postupaka'" in p for p in run.validate(s)))
+
     def test_assignments(self):
         self.assertEqual(run.assignments(schedule("zjn-108")), [(False,), (True,)])
         self.assertEqual(run.assignments(schedule("zjn-87")), [("robaIliUsluge",), ("radovi",)])
+        self.assertEqual(len(run.assignments(schedule("zjn-14"))), 6)
 
     def test_endpoint_words(self):
         cases = {"do": "le", "od": "ge", "manja od iznosa od": "lt", "jednaka ili manja od iznosa od": "le",
                  "u iznosu većem od": "gt", "jednaka ili veća od": "ge", "nije jednaka ili veća od": "lt",
-                 "nije veća od": "le", "prelazi": "gt", "za": None}
+                 "nije veća od": "le", "prelazi": "gt", "manje od": "lt", "za": None}
         for words, op in cases.items():
             self.assertEqual(run.endpoint(words + " "), op, words)
 
@@ -170,6 +243,25 @@ class Answers(unittest.TestCase):
     def test_no_new_candidates(self):
         self.assertEqual([c["pair"] for c in self.cands if c["new"]], [])
 
+    def test_permission_against_set_duty_settled(self):
+        """čl. 14 st. 1 allows the competitive request, which čl. 87 st. 3 (read with st. 4) does not make lawful;
+        st. 3 is narrower for every assignment."""
+        v = self.variant("zjn-14", "text")
+        self.assertEqual([(c["pair"], c["verdict"], c["more_specific"]) for c in v["collisions"]],
+                         [(["čl. 14 st. 1", "čl. 87 st. 3"], "settled", "čl. 87 st. 3")])
+        self.assertEqual((v["gaps"], v["unreachable"]), ("none", []))
+        c = next(c for c in self.cands if c["pair"] == ["čl. 14 st. 1", "čl. 87 st. 3"])
+        self.assertEqual((c["finding_draft"]["kind"], c["new"]), ("permission_conflict", False))
+
+    def test_widening_removes_collisions(self):
+        e = self.by_id["zjn-14"]
+        self.assertEqual(len(self.variant("zjn-14", "noexc")["collisions"]), 5)
+        self.assertEqual(sorted(tuple(c["pair"]) for c in e["removed_by_exceptions"]),
+                         [("čl. 14 st. 1", "čl. 87 st. 2"), ("čl. 87 st. 2", "čl. 87 st. 3"),
+                          ("čl. 87 st. 2", "čl. 87 st. 4"), ("čl. 87 st. 3", "čl. 87 st. 4")])
+        k = e["known"][0]
+        self.assertEqual((k["finding"], k["found"], k["verdict"], k["variant"]), ("BIH-0084", True, "settled", "noexc"))
+
     def test_repaired_control_clean(self):
         v = self.variant("zjn-108", "repaired")
         self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
@@ -208,11 +300,11 @@ LAKE = shutil.which("lake", path=str(Path.home() / ".elan/bin") + os.pathsep + o
 class TamperedAnswers(unittest.TestCase):
     """A module generated from a wrong stored answer must not compile: the answers are theorems."""
 
-    def compiles(self, answers: dict) -> bool:
+    def compiles(self, answers: dict, sid: str = "zjn-108") -> bool:
         schedules = run.load_schedules()
         res, _ = run.analyse(schedules, answers, run.known_findings())
-        i = next(i for i, s in enumerate(schedules) if s["id"] == "zjn-108")
-        text = run.module_text(schedules[i], answers["zjn-108"], res["schedules"][i])
+        i = next(i for i, s in enumerate(schedules) if s["id"] == sid)
+        text = run.module_text(schedules[i], answers[sid], res["schedules"][i])
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "Tampered.lean"
             path.write_text(text, encoding="utf8")
@@ -232,6 +324,11 @@ class TamperedAnswers(unittest.TestCase):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
         answers["zjn-108"]["noexc"]["overlaps"][1] = {"result": "none"}
         self.assertFalse(self.compiles(answers))
+
+    def test_hidden_permission_collision_does_not_compile(self):
+        answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
+        answers["zjn-14"]["text"]["overlaps"][0] = {"result": "none"}
+        self.assertFalse(self.compiles(answers, "zjn-14"))
 
     def test_invented_gap_does_not_compile(self):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
