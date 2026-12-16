@@ -84,6 +84,34 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("članova 46(3) i 47(1) ovog statuta", title="Statut Brčko distrikta")[0][:2],
                          ("act", [{"art": ["46"], "par": ["3"]}, {"art": ["47"], "par": ["1"]}]))
 
+    def test_short_form_paragraph_after_article(self):
+        """MH-421, state Zakon o azilu: "člana N. (P) t)" without "stav" or "tačka"."""
+        self.assertEqual(parse("iz člana 41. (1) a) ovog zakona")[0][:2], ("act", [{"art": ["41"], "par": ["1"], "pt": ["a"]}]))
+        self.assertEqual(parse("člana 42. (1) i (2) ovog zakona")[0][1], [{"art": ["42"], "par": ["1", "2"]}])
+        self.assertEqual(parse("čl. 21. (1), 23. i 53. (1) a) ovog zakona")[0][1],
+                         [{"art": ["21"], "par": ["1"]}, {"art": ["23"]}, {"art": ["53"], "par": ["1"], "pt": ["a"]}])
+        self.assertEqual(parse("čl. 41. (1) d) i 54. (2) ovog zakona")[0][1],
+                         [{"art": ["41"], "par": ["1"], "pt": ["d"]}, {"art": ["54"], "par": ["2"]}])
+        self.assertEqual(parse("člana 41. (1) b), c) i d) i 41. (6) ovog zakona")[0][1],
+                         [{"art": ["41"], "par": ["1"], "pt": ["b", "c", "d"]}, {"art": ["41"], "par": ["6"]}])
+        self.assertEqual(parse("člana 41.(1) b) ovog zakona")[0][1], [{"art": ["41"], "par": ["1"], "pt": ["b"]}])
+        self.assertEqual(parse("članom 52. (1) i) ovog zakona")[0][1], [{"art": ["52"], "par": ["1"], "pt": ["i"]}])
+        self.assertEqual(parse("člana 7. (1) i člana 8. (2) ovog zakona")[0][1],
+                         [{"art": ["7"], "par": ["1"]}, {"art": ["8"], "par": ["2"]}])
+        c = Parser(IDS, act_nouns("Zakon o azilu")).chains("iz člana 41. (1) a) do d) ovog zakona")[0]
+        self.assertEqual((c.subs[0]["pt"].items, c.subs[0]["pt"].ranges), (["a", "d"], [("a", "d")]))
+
+    def test_short_form_points_after_paragraph_keyword(self):
+        self.assertEqual(parse("iz stava (1) a), b) ovog člana")[0][:2], ("article", [{"par": ["1"], "pt": ["a", "b"]}]))
+        self.assertEqual(parse("stava (1) a) i stava (2) ovog člana")[0][1], [{"par": ["1"], "pt": ["a"]}, {"par": ["2"]}])
+
+    def test_short_form_is_not_read_into_other_words(self):
+        # a year in parentheses is no paragraph; a bare number after the list is an article only before another
+        # article or an anchor
+        self.assertEqual(parse("člana 5. (2008) ovog zakona")[0][:2], (None, [{"art": ["5"]}]))
+        self.assertEqual(parse("iz člana 5. (1), 30 dana od dana")[0][1], [{"art": ["5"], "par": ["1"]}])
+        self.assertEqual(parse("iz člana 5. (1) i 6 mjeseci")[0][1], [{"art": ["5"], "par": ["1"]}])
+
 
     # MH-270: references the parser used to cut short before their anchor
     def test_t_for_tacka(self):
@@ -267,6 +295,16 @@ class ItemsTest(unittest.TestCase):
     def test_indent(self):
         hits, _ = lint({"čl. 4": ["Organi su:\n- vlada,\n- ministarstvo."], "čl. 5": ["Iz člana 4. alineja 3. ovog zakona."]})
         self.assertEqual(hits, [("čl. 5", "čl. 4 st. 1 al. 3", {"kind": "indent", "label": "3"}, "certain")])
+
+    def test_short_form_reaches_the_checks(self):
+        """MH-421: "člana 41. (6)" where čl. 41 has two paragraphs; "člana 2. (1) n)" of an article with one
+        unnumbered paragraph reads that paragraph and reports nothing."""
+        arts = {"čl. 2": ["Pojmovi:\na) x,\nb) y."], "čl. 41": ["(1) Ne:\na) x;\nb) y.", "(2) Dva."],
+                "čl. 55": ["(1) Iz člana 41. (1) b) i 41. (6) ovog zakona, člana 41. (1) c) ovog zakona i člana 2. (1) b) "
+                           "ovog zakona."]}
+        hits, _ = lint(arts)
+        self.assertEqual(hits, [("čl. 55", "čl. 41 st. 6", None, "certain"),
+                                ("čl. 55", "čl. 41 st. 1 tač. c", {"kind": "letter", "label": "c"}, "certain")])
 
     def test_unresolved_cases_are_not_reported(self):
         cases = {

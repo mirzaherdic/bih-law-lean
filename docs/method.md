@@ -653,6 +653,12 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   in quotation marks ("tačkama 1, 6 i “10”"). ", odnosno iz" right before an article keyword joins two chains under
   one anchor ("iz člana 208. stav (1), odnosno iz člana 235. stav (1) ovog zakona", MH-274); "i uvjerenja iz" and
   the like are not read, as there the first chain belongs to another noun. Other separators still stay on one line.
+- Short form (MH-421): some state laws print the paragraph in parentheses right after the article number and the
+  point after it, without "stav" or "tačka" ("člana 41. (1) a) ovog zakona", "člana 42. (1) i (2)", "čl. 21. (1), 23.
+  i 53. (1) a)", "čl. 41. (1) d) i 54. (2)", "stava (1) a), b) ovog člana", state Zakon o azilu). Each reads as
+  "člana N. stav (P) tačka t)". In such a list a bare number is an article ("23." above), read only when another
+  article or an anchor follows it; a paragraph after a space is read only up to two digits (no years). "(1)" of an
+  article with one unnumbered paragraph is that paragraph, so nothing is reported for it.
 - A keyword repeated after a list separator ("," / "i" / "ili" / "odnosno") starts a new chain (MH-273): "člana 7.2a,
   člana 7.3 stav (1) tačka 3) i 7)" is čl. 7.2a and čl. 7.3 st. 1 t. 3 and 7, not points of both articles (Izborni
   zakon BiH čl. 6.4, 6.6). A repeated article keeps no lower levels; a repeated paragraph or point keeps the levels
