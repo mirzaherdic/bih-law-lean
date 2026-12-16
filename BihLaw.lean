@@ -6,3 +6,5 @@ import BihLaw.Lint
 import BihLaw.Search
 import BihLaw.SearchDemo
 import BihLaw.Patterns
+import BihLaw.Temporal
+import BihLaw.TemporalPilot

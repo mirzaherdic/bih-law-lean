@@ -108,6 +108,21 @@ empty over all situations, a sample that skips a situation (no collision found, 
 unreachable), uncovered situations on an explicit domain, and an unreachable norm. No corpus-wide search
 and no finding uses the search yet; `docs/method.md` "Finite-case search" gives the rules.
 
+## Adapted ideas (not vendored)
+
+`BihLaw/Temporal.lean` (MH-347) takes two ideas from the pinned commit and rewrites them for
+`BihLaw.Defeasible`, importing nothing from `Logic`:
+
+| Upstream file | Git blob | Idea taken | Where |
+|---|---|---|---|
+| `Logic/Kernel/Time.lean` | `c7f52700f321c7e9dfdc89f5e614146fe9ec8683` | a rule carries the day it takes effect and the first day it no longer applies (`Versioned.inForce`); a fault is a fault of the law at a date (`VLaw.onDay`) | `Validity`, `Temporal`, `Norm.dated` |
+| `Logic/Kernel/Amend.lean` | `7c345a319828d03636a71a43e2bb120b64244187` | a repeal only removes rules, so it cannot create a contradiction (`consistent_of_sub`) | `not_genuine_of_endsBefore`: a norm that has ended collides with nothing |
+
+Differences: dates are calendar `Date`s ordered by `YYYYMMDD` (proved lexicographic), not bare `Nat`
+days; entry into force and the first day of application are separate; a bound may be unknown (an
+`OpenTerm`, so nothing is proved from it); priority is BiH's (`PrevailsBy`, unchanged by dating), not
+upstream's `prevailing` by rank.
+
 ## Reproduce
 
 ```bash
