@@ -444,6 +444,10 @@ class Linter:
                 for dl in textchecks.deadlines(para):
                     self.stats["deadlines"] += 1
                     quote = textchecks.strip_end(para, dl.start, dl.end)
+                    if (act.rel, art, quote) in textchecks.PERIOD_ENDS:
+                        self.stats["deadlines left out"] += 1
+                        self.unresolved.append(f"{act.rel} {art}: deadline left out: end of a period {quote!r}")
+                        continue
                     if pub is None:
                         self.stats["unresolved: deadline in an act with no publication date"] += 1
                         self.unresolved.append(f"{act.rel} {art}: deadline, no publication date: {quote!r}")

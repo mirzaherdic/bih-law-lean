@@ -35,6 +35,9 @@ whose letters sit on shifted code points ("decode": "shifted_cyrillic", shifted_
 gazette's wording made on the lines before the labels are restored ("text_fixes"). MH-310 (RS Zakon o koncesijama, entry in
 procurement.py): a gazette page that is a scan, read from its transcription ("transcription"); its "keep" (text lines
 pdf_text.py dropped as a running footer) is gone since MH-311 made that heuristic look only at the page's edge.
+MH-393 (RS Zakon o penzijskom i invalidskom osiguranju, entry in rs_pension.py): an amending law with no adopted text, whose
+inserted text is looked up in its gazette page alone ("gazette_only"); articles a Constitutional Court decision annulled as a
+whole, kept without paragraphs and recorded in meta.json 'repealed' ("annulled").
 """
 import argparse
 import datetime as dt
@@ -783,13 +786,14 @@ def added_text(edit: dict) -> list[str]:
 
 
 def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcribed: frozenset = frozenset(),
-                     strict: dict[str, str] | None = None) -> list[str]:
+                     strict: dict[str, str] | None = None, gazette_only: frozenset = frozenset()) -> list[str]:
     """Every inserted paragraph and every word added by a replacement must appear in each text of its amending law
     (sources: act -> [adopted text, gazette text]). Paragraph numbers '(N) ', additions shorter than four
     letters (a renumbering, a deleted word) and the '(brisano)' of a deleted article are not looked up. Edits of a
     transcribed act (no machine-readable text) are not looked up. strict (act -> gazette text, MH-372): each text
     of that act must also be in that gazette text with its case (case_squeeze); a text not found there at all (in a
-    part of the law the gazette copy does not print) is not reported again."""
+    part of the law the gazette copy does not print) is not reported again. gazette_only: acts whose one source is
+    their gazette page (no adopted text was found; RS PIO 111/21, MH-393)."""
     problems = []
     squeezed = {act: [squeeze(t) for t in texts] for act, texts in sources.items()}
     cased = {act: (case_squeeze(text), squeeze(text)) for act, text in (strict or {}).items()}
@@ -803,7 +807,8 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
             bare = re.sub(r"^\(\d+\)\s*", "", text)
             if len(re.sub(r"\W", "", bare)) < 4 or bare == "(brisano)":   # a deleted article ("Član 122. briše se.")
                 continue
-            for name, source in zip(("adopted text", "gazette page"), squeezed[act]):
+            names = ("gazette page",) if act in gazette_only else ("adopted text", "gazette page")
+            for name, source in zip(names, squeezed[act]):
                 if squeeze(bare) not in source:
                     problems.append(f"{edit['by']}: not in the {name} of {act}: {text[:70]!r}")
             if act in cased and squeeze(bare) in cased[act][1] and case_squeeze(bare) not in cased[act][0]:
@@ -905,7 +910,14 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
     sources, transcribed = {}, frozenset(a["act"] for a in act["amendments"] if a.get("transcribed"))
     strict = {}   # act -> the gazette text its inserted texts are looked up in case-sensitively (MH-372)
+    gazette_only = frozenset(a["act"] for a in act["amendments"] if a.get("gazette_only"))
     for amendment in act["amendments"]:
+        if amendment.get("gazette_only"):
+            # no adopted text was found: the inserted text is looked up in the gazette page alone (RS Zakon o
+            # penzijskom i invalidskom osiguranju 111/21, whose Assembly page attaches another law; MH-393)
+            page = gazette_text(act, amendment["act"], offline)
+            sources[amendment["act"]] = [page]
+            continue
         if amendment.get("transcribed"):
             fetch(act, amendment, offline)   # kept in raw/: drawn as outlines, its text is transcribed in the edit list
             continue
@@ -951,14 +963,21 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                 raise SystemExit(f"{act['slug']}: the adopted text of {amendment['act']} differs from its gazette page in "
                                  "case or punctuation:\n  " + "\n  ".join(left))
             strict[amendment["act"]] = page
-    problems = check_insertions(edits, sources, transcribed, strict)
+    problems = check_insertions(edits, sources, transcribed, strict, gazette_only)
     if problems:
         raise SystemExit(f"{act['slug']}: inserted text not found:\n  " + "\n  ".join(problems))
     try:
         log = amend.apply(articles, edits)
     except amend.EditError as e:
         raise SystemExit(f"{act['slug']}: {e}")
-    sequence = check_sequence(articles)
+    # articles a Constitutional Court decision annulled whole (RS PIO čl. 95 and 166, MH-393): their paragraphs are
+    # deleted by edits named after the decision, and meta.json 'repealed' records them with the decision's operative
+    # sentence, so scripts/lint reads them as deleted
+    annulled = {a["article"]: a for a in act.get("annulled", [])}
+    for ident in annulled:
+        if [a for a in articles if a["article"] == ident and not a["paragraphs"]] == []:
+            raise SystemExit(f"{act['slug']}: annulled {ident} is missing or still has text")
+    sequence = [p for p in check_sequence(articles) if p.removesuffix(" has no text") not in annulled]
     if sequence:
         raise SystemExit(f"{act['slug']}: irregular article sequence after the amendments: {sequence}")
 
@@ -968,6 +987,9 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                if any(a["act"] in act["gazette_pages"] for a in act["amendments"]) or not act.get("base_copy")
                else "in the amending law's adopted text (no gazette page of an amending law was found)")
     recipe = act.get("recipe", "rs_education.py")   # the script that holds the act's entry (labour.py: RS Zakon o radu)
+    if gazette_only:
+        checked += (f" ({', '.join(sorted(gazette_only))}: in {'its' if len(gazette_only) == 1 else 'their'} gazette page "
+                    "only, no adopted text being found)")
     if transcribed:
         checked += f" (the edits of {', '.join(sorted(transcribed))} were transcribed from the gazette page and not looked up)"
     if strict:
@@ -989,7 +1011,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         "jurisdiction": "rs",
         "rank": "law",
         "gazette": act["gazette"],
-        "source_urls": list(dict.fromkeys([act["base"]["url"]] + [a["url"] for a in act["amendments"]]
+        "source_urls": list(dict.fromkeys([act["base"]["url"]] + [a["url"] for a in act["amendments"] if "url" in a]
                         + [p["url"] for p in act["gazette_pages"].values()]
                         + [a["outline_copy"]["url"] for a in act["amendments"] if a.get("outline_copy")]
                         + act.get("other_urls", []))),
@@ -1010,6 +1032,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     }
     if act.get("published"):   # first publication (issue and date), read by scripts/lint (MH-259)
         meta["published"] = act["published"]
+    if annulled:
+        meta["repealed"] = {ident: {"by": a["by"], "footnote": a["footnote"]} for ident, a in annulled.items()}
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(base / "articles.jsonl", "w", encoding="utf8") as out:

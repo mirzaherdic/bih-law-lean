@@ -97,6 +97,17 @@ class Operations(unittest.TestCase):
         with self.assertRaises(amend.EditError):
             run([{"op": "set_title", "by": "x", "article": "čl. 1", "field": "section", "text": ""}])
 
+    def test_delete_title_over_a_range(self):
+        base = copy.deepcopy(BASE)
+        base[0]["section"] = base[1]["section"]
+        a, log = run([{"op": "delete_title", "by": "x", "article": "čl. 1", "through": "čl. 2", "field": "section",
+                       "expect": "1. Nadležnost / c) Dostavljanje državnim organima"}], base)
+        self.assertEqual(["section" in x for x in a], [False, False])
+        self.assertEqual(log, ["x: delete_title čl. 1"])
+        with self.assertRaises(amend.EditError):   # čl. 1 has no section title in BASE
+            run([{"op": "delete_title", "by": "x", "article": "čl. 1", "through": "čl. 2", "field": "section",
+                  "expect": "1. Nadležnost / c) Dostavljanje državnim organima"}])
+
     def test_replace_article_keeps_titles(self):
         a, log = run([{"op": "replace_article", "by": "x", "article": "čl. 2", "expect": "Mesna",
                        "paragraphs": ["(1) Prvi.", "(2) Drugi."]}])

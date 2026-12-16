@@ -55,6 +55,16 @@ class DeadlineTest(unittest.TestCase):
                          [(date(2004, 6, 30), "najkasnije do juna 2004")])
         self.assertEqual(self.due("najkasnije do kraja 2019. godine"), [(date(2019, 12, 31), "najkasnije do kraja 2019. godine")])
 
+    def test_period_ends_are_deadlines_the_parser_finds(self):
+        """Each PERIOD_ENDS entry names a quote the deadline parser reads in that article of the corpus (MH-393)."""
+        import json  # noqa: PLC0415
+        root = Path(__file__).resolve().parents[2] / "corpus"
+        for rel, article, quote in text.PERIOD_ENDS:
+            entries = [json.loads(line) for line in (root / rel / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+            paras = next(e["paragraphs"] for e in entries if e["article"] == article)
+            quotes = [text.strip_end(p, d.start, d.end) for p in paras for d in text.deadlines(p)]
+            self.assertIn(quote, quotes)
+
     def test_publication(self):
         self.assertEqual(text.publication({"gazette": "Službene novine Federacije BiH 31/23 (28. 4. 2023)"}),
                          ("31/23", date(2023, 4, 28), "meta.json gazette"))

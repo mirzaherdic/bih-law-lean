@@ -1180,7 +1180,7 @@ Candidate only, not formalized. A fixed-term worker (or one who retires) is on s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **12** · repeated word: **9**
+Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **13** · repeated word: **9**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1321,6 +1321,12 @@ broken internal reference: 1 · repeated word: 1
 
 - LINT-00008 (certain, repeated word) čl. 202: “dana dana”. 'dana dana' in čl. 202, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' (Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, read in MH-259). Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00008`
 - LINT-00015 (certain, broken internal reference) čl. 163: “člana 126. stav 1. t. 2) i 3) ovog zakona” → čl. 126 st. 1 tač. 3. rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju čl. 126 st. 1 lists 2 numbered points (1, 2) and no point 3. Lean: `BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju.lint_00015`
+
+### corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju
+
+reference to a deleted provision: 1
+
+- LINT-00066 (probable, reference to a deleted provision) čl. 181: “člana 158. stav 3. ovog zakona” → čl. 158. rs/zakon-o-penzijskom-i-invalidskom-osiguranju čl. 158 reads only '(brisano)'. Deleted by 103/15 čl. 19 (Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOPenzijskomIInvalidskomOsiguranju.lint_00066`
 
 ### corpus/rs/zakon-o-radu
 

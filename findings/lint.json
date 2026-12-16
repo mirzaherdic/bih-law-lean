@@ -1029,5 +1029,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065",
   "found_in": "MH-389"
+ },
+ {
+  "id": "LINT-00066",
+  "category": "ref_to_deleted",
+  "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+  "article": "čl. 181",
+  "quote": "člana 158. stav 3. ovog zakona",
+  "target": "čl. 158",
+  "target_act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+  "target_article": "čl. 158",
+  "target_paragraph": null,
+  "evidence": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju čl. 158 reads only '(brisano)'. Deleted by 103/15 čl. 19 (Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOPenzijskomIInvalidskomOsiguranju.lint_00066",
+  "found_in": "MH-393"
  }
 ]

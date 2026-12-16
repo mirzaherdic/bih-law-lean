@@ -55,7 +55,7 @@ article that has text). `scripts/lint` reads such an article as deleted, so a re
 Articles another act repeals ('stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta …', Brčko 2/12
 čl. 90) are kept the same way: an `amend.py` edit `repeal` empties them after the amending acts before it are applied, and
 `repealed` records each with `by` naming the repealing act and article, `footnote` holding that article's words
-verbatim and `"kind": "act"` (MH-392, Brčko Zakon o registru zemljišta i prava na zemljištu). `meta.json` may carry `notes`: which amendments a
+verbatim and `"kind": "act"` (MH-392, Brčko Zakon o registru zemljišta i prava na zemljištu). An article a decision of a constitutional court annulled as a whole, in an act consolidated by hand, is kept the same way, its paragraphs removed by edits named after the decision, and `repealed` records it with the decision (`by`) and the decision's operative sentence, verbatim, as `footnote` (RS Zakon o penzijskom i invalidskom osiguranju čl. 95 and 166, MH-393; `rs_education.py` "annulled"). `meta.json` may carry `notes`: which amendments a
 consolidated text includes, what was checked against the official amending acts, and quirks of
 the source text kept as published.
 
