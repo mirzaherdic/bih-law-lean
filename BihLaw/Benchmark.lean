@@ -11,6 +11,9 @@ import BihLaw.Benchmark.Bih0058
 import BihLaw.Benchmark.Bih0122
 import BihLaw.Benchmark.Bih0128
 import BihLaw.Benchmark.Bih0096
+import BihLaw.Benchmark.Bih0059
+import BihLaw.Benchmark.Bih0079
+import BihLaw.Benchmark.Bih0108
 
 /-!
 # BihLaw.Benchmark
@@ -27,4 +30,7 @@ all 27 certified permission conflicts by what the adapters need.
 MH-384 (Lexifina 8d) adds three of the nine finite-case fits encoded afresh into the finite-case search's
 permission adapter (`Bih0058`, `Bih0122`, `Bih0128`, `BihLaw.Search.MixedNorm`) and BIH-0096 on the grid
 with a range read as a permission against a range duty (`Bih0096`).
+
+MH-386 (Lexifina 8e) adds three more finite-case fits encoded afresh into `BihLaw.Search.MixedNorm`
+(`Bih0059`, `Bih0079`, `Bih0108`).
 -/

@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16.",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16.",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -93,6 +93,27 @@
       "existing": ["BihLaw/Findings/Bih0096.lean", "BihLaw/Findings/Bih0096CrossCheck.lean"],
       "expected": "found", "found_at": "direct acquisition by a non-bank: čl. 246 st. 2 allows 1 000 KM, below čl. 243 st. 2 (also 8 000 KM the other way)", "certificate": "GenuineConflictAt (MH-384: permission adapter, bounds; both readings of 'drugo pravno lice')",
       "controls": ["two range duties: compatible, none (verified)", "repaired čl. 246 st. 2 (čl. 243's range): no clash (verified)", "fresh encoding restricted to acquisitions: specialis artefact under the non-bank reading (96c5aa3), removed"]
+    },
+    {
+      "id": "BIH-0059", "status": "certified", "kind": "permission_conflict", "shape": "minimum record list vs duty to state start and end, by worker category",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0059.lean",
+      "existing": ["BihLaw/Findings/Bih0059.lean", "BihLaw/Findings/Bih0059CrossCheck.lean"],
+      "expected": "found", "found_at": "remote worker or domestic staff, nothing providing otherwise (ZoR čl. 67 st. 5 vs Pravilnik čl. 7)", "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, Pravilnik čl. 6 st. 1 as an exception)",
+      "controls": ["repaired Pravilnik čl. 7 (start and end in place of the total): no collision over all six situations (verified)", "Pravilnik čl. 3 against čl. 7: settled by specialis within the act (¬ GenuineConflict)", "contract or collective agreement providing otherwise: čl. 6 st. 1 defeats čl. 7"]
+    },
+    {
+      "id": "BIH-0079", "status": "certified", "kind": "permission_conflict", "shape": "binding tender vs permission to withdraw, same period, same article",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0079.lean",
+      "existing": ["BihLaw/Findings/Bih0079.lean", "BihLaw/Findings/Bih0079CrossCheck.lean"],
+      "expected": "found", "found_at": "tenderer before the deadline for tenders (Brčko Zakon o koncesijama čl. 21 st. 4 vs st. 6)", "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, unsettled_within_act)",
+      "controls": ["repaired st. 4 (binding from the expiry of the deadline): no collision over all four situations (verified)", "st. 6 read without the submitted tender (čl. 2 tač. i ignored): st. 4 settled over it by specialis"]
+    },
+    {
+      "id": "BIH-0108", "status": "certified", "kind": "permission_conflict", "shape": "rebuttable grouping by control vs permission not to group a government's companies",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0108.lean",
+      "existing": ["BihLaw/Findings/Bih0108.lean", "BihLaw/Findings/Bih0108CrossCheck.lean"],
+      "expected": "found", "found_at": "entity (or central, cantonal) government in control, nothing proven (ZoB čl. 2 tač. u alineja 1 vs Odluka o velikim izloženostima čl. 3 st. 8-9)", "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, 'ako se ne dokaže drugačije' as an exception; conduct: grouping, not the exposure amounts)",
+      "controls": ["repaired st. 8-9 (only where the contrary is proven): no collision with the law and st. 10 over all 24 situations (verified)", "Odluka čl. 4 st. 1 against st. 8-9 and st. 10: settled by specialis within the act", "contrary proven: the law's exception defeats it"]
     }
   ]
 }
