@@ -14,6 +14,9 @@ import BihLaw.Benchmark.Bih0096
 import BihLaw.Benchmark.Bih0059
 import BihLaw.Benchmark.Bih0079
 import BihLaw.Benchmark.Bih0108
+import BihLaw.Benchmark.Bih0071
+import BihLaw.Benchmark.Bih0099
+import BihLaw.Benchmark.Bih0115
 
 /-!
 # BihLaw.Benchmark
@@ -33,4 +36,7 @@ with a range read as a permission against a range duty (`Bih0096`).
 
 MH-386 (Lexifina 8e) adds three more finite-case fits encoded afresh into `BihLaw.Search.MixedNorm`
 (`Bih0059`, `Bih0079`, `Bih0108`).
+
+MH-388 (Lexifina 8f) adds the last three finite-case fits encoded afresh into `BihLaw.Search.MixedNorm`
+(`Bih0071`, `Bih0099`, `Bih0115`).
 -/
