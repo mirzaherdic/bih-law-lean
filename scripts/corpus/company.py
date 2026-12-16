@@ -268,6 +268,16 @@ RS_MASTHEAD = ("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ
 # Where the Assembly's adopted text of 15/16 words its text differently from the gazette page: (adopted wording, gazette
 # wording), each found exactly once; the edits follow the gazette. Three are in text the law inserts (čl. 34 st. 7 tač. e
 # 'prihvtanju', čl. 35 st. 1 tač. e 'ovlašćnog', čl. 53 st. 4 tač. b 'poslednje'); the others in its instructions.
+# Found by the strict comparison (case and the marks . , ; : ( ) /, MH-381): the citation of the act, and a space the
+# adopted text leaves out in the text the law inserts (čl. 34 st. 3, 15/16 čl. 14: 'vrijednostio davanju').
+GAZETTE_STRICT_15_16 = [
+    ("Srpske” broj 67/13), u članu", "Srpske”, broj 67/13) u članu"),
+    ("od vrijednostio davanju", "od vrijednosti o davanju"),
+    # the full stop that ends the new item n) of čl. 22 (15/16 čl. 9) and the new čl. 63 st. 5 (15/16 čl. 30), which
+    # the adopted text leaves out of the quotation; the edits already have it
+    ("spoljnotrgovinskog poslovanja”.\nČlan 10.", "spoljnotrgovinskog poslovanja.”.\nČlan 10."),
+    ("elektronskom obliku“.\nČlan 31.", "elektronskom obliku.“.\nČlan 31."),
+]
 GAZETTE_WORDING_15_16 = [
     ("” briše se zapeta i riječi", "” brišu se zapeta i riječi"),
     ("dodaje se zapeta i nova tačka n)", "dodaju se zapeta i nova tačka n)"),
@@ -409,7 +419,12 @@ RS_ACTS = {
             {"act": "15/16", "url": RS_ASSEMBLY + "Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20registraciji%20"
                                                   "poslovnih%20subjekata_la.zip",
              "file": "Zakon_o_izmjenama_i_dopunama_Zakona_o_registraciji_poslovnih_subjekata_la.zip",
-             "end": "Broj: 02/1-021-131/16", "compare": True, "gazette_wording": GAZETTE_WORDING_15_16},
+             "end": "Broj: 02/1-021-131/16", "compare": True, "strict": True,
+             "gazette_wording": GAZETTE_WORDING_15_16 + GAZETTE_STRICT_15_16,
+             # the gazette's house style, found by the strict comparison (MH-381): a full stop after the quotation mark
+             # that closes a quoted text, and "dodaje se novi stav 7, koji glasi:", "nova tačka n), koja glasi:"
+             "gazette_wording_all": [('.”\n', '.”.\n', 22), ('.“\n', '.“.\n', 7), (". koji glas", ", koji glas", 8),
+                                     (") koja glas", "), koja glas", 2)]},
             # No gazette page of 84/19 or 1/26 was found; their inserted text is checked against the adopted text only.
             {"act": "84/19", "url": RS_ASSEMBLY + "Zak%20o%20izmj%20i%20dop%20Zak%20o%20reg%20poslovnih%20subjekata%20u"
                                                   "%20RS_la.zip",
@@ -457,7 +472,15 @@ RS_ACTS = {
             "apif.net/files/RPS, Wayback Machine 26 June 2016), and every text it inserts is looked up in both; where the "
             "two differ (35 places: 'gazette_wording' in company.py; 3 in inserted words, 'prihvtanju', 'ovlašćnog', "
             "'poslednje', the others commas, the quotation marks ‘…’ the gazette prints inside inserted text for the "
-            "adopted text's ''…'', and the grammar of the instructions) the gazette is followed. No gazette page of 84/19 "
+            "adopted text's ''…'', and the grammar of the instructions) the gazette is followed. Compared again keeping case "
+            "and the marks . , ; : ( ) / (rs_education option 'strict' for amending laws, MH-381), the amending law's own "
+            "wording differs in the gazette's house style, each written as the gazette prints it (company.py, "
+            "gazette_wording, gazette_wording_all): a full stop after the quotation mark that closes a quoted text (29 "
+            "times), a comma before 'koji/koja glasi (glase)' after the number of a new paragraph or item (10 times) and in "
+            "the citation of the act (čl. 1: 'Srpske”, broj 67/13) u članu'); in inserted text, a space the adopted text "
+            "leaves out (čl. 34 st. 3, 15/16 čl. 14: 'vrijednostio davanju', now 'vrijednosti o davanju' as the gazette "
+            "prints it) and the full stops that end the new čl. 22 tač. n and čl. 63 st. 5 inside the quotation, which the "
+            "edits already had. Every inserted text was found in the gazette page with its case too. No gazette page of 84/19 "
             "or 1/26 was found; their inserted text is checked against the adopted text only.",
             "How the amendments were read: where a law adds a point 'poslije riječi …' at the end of a list (15/16 čl. 9: "
             "čl. 22 tač. n; 15/16 čl. 21: čl. 48 st. 1 tač. g; 1/26 čl. 6: čl. 22 tač. nj), the full stop that ended the "
