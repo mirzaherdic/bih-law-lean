@@ -7,10 +7,10 @@
   "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
   "id": "zjn-108",
   "module": "Zjn108",
-  "title": "ZJN čl. 108 st. 1: appeal fee by the estimated value of the procurement",
+  "title": "ZJN čl. 108 st. 1 and 5: appeal fee by the estimated value of the procurement, or when that value is unknown or not published",
   "situation": {
     "name": "Appeal",
-    "doc": "An appeal (žalba) to the URŽ whose estimated procurement value is known and published, by that value (st. 2: from the tender documents; st. 3: of the lots appealed)."
+    "doc": "An appeal (žalba) to the URŽ, by the estimated value of the procurement (st. 2: from the tender documents; st. 3: of the lots appealed) and by whether that value was unknown when the appeal was lodged or not published (st. 5)."
   },
   "measures": [
     {
@@ -30,7 +30,7 @@
   },
   "domain": {
     "when": [],
-    "doc": "every appeal whose estimated value is known and published: st. 1 obliges every appellant to pay a fee",
+    "doc": "every appeal, whether or not its estimated value is known and published: st. 1 obliges every appellant to pay a fee",
     "evidence": {
       "article": "čl. 108 st. 1",
       "quote": "Žalilac je obavezan platiti naknadu za pokretanje žalbenog postupka u iznosu od"
@@ -48,7 +48,16 @@
         ]
       ],
       "out": 75000,
-      "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+      "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. b",
@@ -66,7 +75,16 @@
         ]
       ],
       "out": 120000,
-      "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+      "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. c",
@@ -84,7 +102,16 @@
         ]
       ],
       "out": 300000,
-      "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+      "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. d",
@@ -102,7 +129,16 @@
         ]
       ],
       "out": 525000,
-      "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+      "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. e",
@@ -120,7 +156,16 @@
         ]
       ],
       "out": 750000,
-      "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+      "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. f",
@@ -138,7 +183,16 @@
         ]
       ],
       "out": 1125000,
-      "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+      "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
     },
     {
       "cite": "čl. 108 st. 1 tač. g",
@@ -151,20 +205,44 @@
         ]
       ],
       "out": 1500000,
-      "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+      "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM",
+      "unless": [
+        {
+          "field": "unknown",
+          "is": true,
+          "cite": "čl. 108 st. 5",
+          "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+          "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 108 st. 5",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-5",
+      "given": [
+        [
+          "unknown",
+          true,
+          "nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena"
+        ]
+      ],
+      "when": [],
+      "out": 200000,
+      "evidence": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM."
     }
   ],
   "readings": [
     "Measure in whole KM: every band of st. 1 is written in whole KM (50.000,00 / 50.001,00), so the primary reading counts the value in whole KM. The fening reading is run as a variant.",
     "'do X' is read inclusive (≤ X), 'od X' inclusive (≥ X), 'jednaka ili veća od X' as ≥ X, as the words say.",
-    "St. 3 only says which value is read (the lots appealed); it adds no condition."
+    "St. 3 only says which value is read (the lots appealed); it adds no condition.",
+    "The feature 'unknown' is one yes/no flag for 'nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena' (the two cases of st. 5 have one outcome, so they are not told apart). The value measure still ranges over every value when the flag is set: the procurement has an estimated value even when the appellant does not know it."
   ],
   "outside": [
     {
       "article": "čl. 108 st. 5",
-      "quote": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+      "quote": "URŽ će pozvati žalioca na plaćanje razlike naknade u određenom roku ako se tokom žalbenog postupka utvrdi da je naknada plaćena u nedovoljnom iznosu.",
       "status": "unsupported",
-      "why": "a yes/no feature (value unknown or not published), not a measure compared with a constant; the situation type is restricted to known, published values in every rule alike"
+      "why": "a computed outcome (the difference between the fee paid and the fee due once the value is established), later in the procedure; the schedule models the fee due when the appeal is lodged"
     }
   ],
   "variants": [
@@ -185,7 +263,16 @@
             ]
           ],
           "out": 75000,
-          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. b",
@@ -203,7 +290,16 @@
             ]
           ],
           "out": 120000,
-          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. c",
@@ -221,7 +317,16 @@
             ]
           ],
           "out": 300000,
-          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. d",
@@ -239,7 +344,16 @@
             ]
           ],
           "out": 525000,
-          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. e",
@@ -257,7 +371,16 @@
             ]
           ],
           "out": 750000,
-          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. f",
@@ -275,7 +398,16 @@
             ]
           ],
           "out": 1125000,
-          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. g",
@@ -288,7 +420,30 @@
             ]
           ],
           "out": 1500000,
-          "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+          "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
+        },
+        {
+          "cite": "čl. 108 st. 5",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-5",
+          "given": [
+            [
+              "unknown",
+              true,
+              "nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena"
+            ]
+          ],
+          "when": [],
+          "out": 200000,
+          "evidence": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM."
         }
       ]
     },
@@ -308,7 +463,16 @@
             ]
           ],
           "out": 75000,
-          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. b",
@@ -326,7 +490,16 @@
             ]
           ],
           "out": 120000,
-          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. c",
@@ -344,7 +517,16 @@
             ]
           ],
           "out": 300000,
-          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. d",
@@ -362,7 +544,16 @@
             ]
           ],
           "out": 525000,
-          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. e",
@@ -380,7 +571,16 @@
             ]
           ],
           "out": 750000,
-          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. f",
@@ -398,7 +598,16 @@
             ]
           ],
           "out": 1125000,
-          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
         },
         {
           "cite": "čl. 108 st. 1 tač. g",
@@ -412,7 +621,30 @@
           ],
           "out": 1500000,
           "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM",
-          "altered": "control: tač. g read 'veća od 9.000.000,00 KM' instead of 'jednaka ili veća od'"
+          "altered": "control: tač. g read 'veća od 9.000.000,00 KM' instead of 'jednaka ili veća od'",
+          "unless": [
+            {
+              "field": "unknown",
+              "is": true,
+              "cite": "čl. 108 st. 5",
+              "words": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+              "reading": "st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled."
+            }
+          ]
+        },
+        {
+          "cite": "čl. 108 st. 5",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-5",
+          "given": [
+            [
+              "unknown",
+              true,
+              "nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena"
+            ]
+          ],
+          "when": [],
+          "out": 200000,
+          "evidence": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM."
         }
       ]
     }
@@ -425,6 +657,17 @@
         "čl. 108 st. 1 tač. g"
       ],
       "role": "positive control"
+    }
+  ],
+  "features": [
+    {
+      "field": "unknown",
+      "kind": "bool",
+      "name": "procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe ili nije objavljena",
+      "evidence": {
+        "article": "čl. 108 st. 5",
+        "quote": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena"
+      }
     }
   ]
 }

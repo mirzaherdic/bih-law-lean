@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MH-355 (Lexifina 9): deterministic discovery on structured fee and threshold schedules.
+"""MH-355, MH-374 (Lexifina 9, 9b): deterministic discovery on structured fee and threshold schedules.
 
     python3 scripts/discovery/run.py --check     # validate evidence, regenerate the Lean modules and
                                                  # the reports from the stored answers, fail on a diff
@@ -24,9 +24,20 @@ states each as a theorem proved by `decide`, so `lake build` fails if one is wro
 collision the module also proves the priority verdict on the BiH norms: `GenuineConflictAt` at the
 grid point (crossing conditions, one act) or `Settled` (one condition strictly narrower). Raw
 collisions are compared with findings/findings.json (duplicates) and exported as finding drafts in
-`documentation/discovery/mh-355-candidates.json`; none is written into findings.json by this script.
+`documentation/discovery/mh-374-candidates.json`; none is written into findings.json by this script.
+
+Finite features (MH-374): yes/no flags and small categories (`features`, each quoted from the article
+that defines it) are fields of a finite type, never measures. A rule may test them (`given`: feature,
+value and the words of its quote that say so), have alternatives (`or`, for 'kao i'/'odnosno'), and have
+exceptions written in another provision (`unless`: feature, value, the provision and its words, and the
+reading that makes it an exception). Lean runs one threshold grid per feature assignment
+(`BihLaw.Discovery.FSchedule`); over the enumeration of all assignments `none` holds for every assignment
+and value. When a rule has exceptions, a variant `noexc` (the provisions without them) is added
+automatically, so the report shows what each exception reading removes, and the module proves that the
+pairs it separates never collide (`apart_…`).
 """
 import argparse
+import itertools
 import json
 import os
 import re
@@ -38,11 +49,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
-RESULTS = ROOT / "documentation/discovery/mh-355-results.json"
-CANDIDATES = ROOT / "documentation/discovery/mh-355-candidates.json"
+RESULTS = ROOT / "documentation/discovery/mh-374-results.json"
+CANDIDATES = ROOT / "documentation/discovery/mh-374-candidates.json"
+COST = ROOT / "documentation/discovery/mh-374-cost.json"
 LEAN_DIR = ROOT / "BihLaw/Discovery"
 PROBE_DIR = ROOT / ".lake/discovery"
-ISSUE = "MH-355"
+ISSUE = "MH-374"
 FOUND_AT = "2026-12-16"
 
 OPS = {"lt", "le", "gt", "ge", "eq"}
@@ -129,29 +141,75 @@ def to_fening(k: int, unit: str) -> int:
     return k * UNIT_FACTOR[unit]
 
 
-def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str) -> list[str]:
+def features(sch: dict) -> list[dict]:
+    return sch.get("features", [])
+
+
+def feature_values(ft: dict) -> list:
+    return [False, True] if ft["kind"] == "bool" else [v["ctor"] for v in ft["values"]]
+
+
+def assignments(sch: dict) -> list[tuple]:
+    """Every assignment of the features, in a fixed order (the order of `assignments` in Lean)."""
+    return list(itertools.product(*[feature_values(ft) for ft in features(sch)]))
+
+
+def alternatives(rule: dict) -> list[dict]:
+    """The rule's conditions as alternatives: its own `given`/`when`/`evidence`, then each of `or`."""
+    return [{"given": rule.get("given", []), "when": rule["when"], "evidence": rule["evidence"]}] + rule.get("or", [])
+
+
+def check_literal(lit, fts: dict, label: str) -> list[str]:
+    field, value = lit[0], lit[1]
+    if field not in fts:
+        return [f"{label}: undeclared feature {field}"]
+    if value not in feature_values(fts[field]) or (fts[field]["kind"] == "bool") != isinstance(value, bool):
+        return [f"{label}: {value!r} is not a value of feature {field}"]
+    return []
+
+
+def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, fts: dict | None = None) -> list[str]:
+    fts = fts or {}
     problems = []
     text = locate(arts, rule["cite"])
     if text is None:
         return [f"{label}: {rule['cite']} not found in the corpus"]
+    for alt in alternatives(rule):
+        q = alt["evidence"]
+        if norm_ws(q) not in norm_ws(text):
+            problems.append(f"{label}: evidence is not verbatim in {rule['cite']}")
+        for lit in alt["given"]:
+            lp = check_literal(lit, fts, label)
+            problems += lp
+            if not lp and norm_ws(lit[2]) not in norm_ws(q):
+                problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} ('{lit[2]}') are not in the quote")
+        amounts = km_amounts(q)
+        for op, measure, k in alt["when"]:
+            if op not in OPS:
+                problems.append(f"{label}: unknown endpoint {op}")
+                continue
+            if measure not in units:
+                problems.append(f"{label}: undeclared measure {measure}")
+                continue
+            f = to_fening(k, units[measure])
+            hits = [pos for v, pos in amounts if v == f]
+            if not hits:
+                problems.append(f"{label}: threshold {k} {units[measure]} is not an amount of the quote")
+            elif not rule.get("altered") and not any(endpoint(q[:pos][-60:]) == op for pos in hits):
+                got = sorted({str(endpoint(q[:pos][-60:])) for pos in hits})
+                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({', '.join(got)})")
+    for ex in rule.get("unless", []):
+        lp = check_literal([ex["field"], ex["is"]], fts, label)
+        problems += lp
+        et = locate(arts, ex["cite"])
+        if et is None:
+            problems.append(f"{label}: exception {ex['cite']} not found in the corpus")
+        elif norm_ws(ex["words"]) not in norm_ws(et):
+            problems.append(f"{label}: the words of exception {ex['cite']} are not verbatim")
+        if ex["cite"] == rule["cite"] or not ex.get("reading"):
+            problems.append(f"{label}: an exception needs another provision and the reading that makes it one")
     q = rule["evidence"]
-    if norm_ws(q) not in norm_ws(text):
-        problems.append(f"{label}: evidence is not verbatim in {rule['cite']}")
     amounts = km_amounts(q)
-    for op, measure, k in rule["when"]:
-        if op not in OPS:
-            problems.append(f"{label}: unknown endpoint {op}")
-            continue
-        if measure not in units:
-            problems.append(f"{label}: undeclared measure {measure}")
-            continue
-        f = to_fening(k, units[measure])
-        hits = [pos for v, pos in amounts if v == f]
-        if not hits:
-            problems.append(f"{label}: threshold {k} {units[measure]} is not an amount of the quote")
-        elif not rule.get("altered") and not any(endpoint(q[:pos][-60:]) == op for pos in hits):
-            got = sorted({str(endpoint(q[:pos][-60:])) for pos in hits})
-            problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({', '.join(got)})")
     if outcome["kind"] == "amount":
         if not any(v == rule["out"] for v, _ in amounts):
             problems.append(f"{label}: outcome {rule['out']} fening is not an amount of the quote")
@@ -161,6 +219,40 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str) -
             problems.append(f"{label}: outcome {rule['out']} is not a declared value")
         elif labels[rule["out"]] not in q:
             problems.append(f"{label}: outcome label '{labels[rule['out']]}' is not in the quote")
+    return problems
+
+
+IDENT = re.compile(r"^[a-z][A-Za-z0-9]*$")
+
+
+def check_features(sch: dict, arts: dict) -> list[str]:
+    problems = []
+    names = [m["field"] for m in sch["measures"]]
+    for ft in features(sch):
+        label = f"{sch['id']}: feature {ft.get('field')}"
+        if not IDENT.match(ft.get("field", "")) or ft["field"] in names:
+            problems.append(f"{label}: field must be a new lower-case identifier")
+        names.append(ft["field"])
+        if ft.get("kind") not in ("bool", "enum"):
+            problems.append(f"{label}: kind must be bool or enum")
+            continue
+        quotes = [ft["evidence"]]
+        if ft["kind"] == "enum":
+            ctors = [v["ctor"] for v in ft["values"]]
+            if len(ctors) < 2 or len(set(ctors)) != len(ctors) or not all(IDENT.match(c) for c in ctors):
+                problems.append(f"{label}: an enum needs two or more distinct lower-case constructors")
+            if not re.match(r"^[A-Z][A-Za-z0-9]*$", ft.get("type", "")) or ft["type"] in ("Features", "Outcome"):
+                problems.append(f"{label}: an enum needs a type name")
+            for v in ft["values"]:
+                quotes.append(v["evidence"])
+                if norm_ws(v["label"]) not in norm_ws(v["evidence"]["quote"]):
+                    problems.append(f"{label}: label '{v['label']}' is not in its quote")
+        for e in quotes:
+            text = locate(arts, e["article"])
+            if text is None:
+                problems.append(f"{label}: {e['article']} not found in the corpus")
+            elif norm_ws(e["quote"]) not in norm_ws(text):
+                problems.append(f"{label}: quote for {e['article']} is not verbatim")
     return problems
 
 
@@ -194,14 +286,17 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
             problems.append(f"{sch['id']}: {e['article']} not found in the corpus")
         elif norm_ws(e["quote"]) not in norm_ws(text):
             problems.append(f"{sch['id']}: quote for {e['article']} is not verbatim")
+    problems += check_features(sch, arts)
+    fts = {ft["field"]: ft for ft in features(sch)}
     fields = [m["field"] for m in sch["measures"]]
     if len(set(fields)) != len(fields):
         problems.append(f"{sch['id']}: duplicate measure field")
     for k in sch.get("constraints", []):
         if k["left"] not in fields or k["right"] not in fields or k["op"] not in OPS:
             problems.append(f"{sch['id']}: constraint {k} names an undeclared measure or endpoint")
-    variants = [("text", None, sch["rules"])] + [(v["name"], v, v["rules"]) for v in sch.get("variants", [])]
-    for name, v, rules in variants:
+    if any(v["name"] in ("text", NOEXC) for v in sch.get("variants", [])):
+        problems.append(f"{sch['id']}: variant names 'text' and '{NOEXC}' are reserved")
+    for name, v, rules in variant_list(sch):
         unit = v.get("unit") if v else None
         units = {m["field"]: unit or m["unit"] for m in sch["measures"]}
         cites = [r["cite"] for r in rules]
@@ -218,7 +313,7 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
                 problems.append(f"{label}: norm {r['norm']} is not this provision")
             if '"' in r["cite"] or "\\" in r["cite"]:
                 problems.append(f"{label}: citation may not hold quotes or backslashes")
-            problems += check_rule(r, arts, units, sch["outcome"], label)
+            problems += check_rule(r, arts, units, sch["outcome"], label, fts)
     for k in sch.get("known", []):
         if not all(c in cites_of(sch) for c in k["pair"]):
             problems.append(f"{sch['id']}: known pair {k['pair']} not among the rules")
@@ -261,12 +356,76 @@ def ident(cite: str) -> str:
     return "c" + "_".join(p.translate(tr) for p in parts)
 
 
+NOEXC = "noexc"
+
+
 def variant_list(sch: dict) -> list[tuple[str, dict | None, list]]:
-    return [("text", None, sch["rules"])] + [(v["name"], v, v["rules"]) for v in sch.get("variants", [])]
+    out = [("text", None, sch["rules"])] + [(v["name"], v, v["rules"]) for v in sch.get("variants", [])]
+    if any(r.get("unless") for r in sch["rules"]):
+        auto = {"name": NOEXC, "kind": "reading", "auto": True,
+                "doc": "the provisions as written without the exceptions read from other provisions (`unless`): "
+                       "what each exception reading removes"}
+        out.append((NOEXC, auto, [{k: v for k, v in r.items() if k != "unless"} for r in sch["rules"]]))
+    return out
+
+
+def lean_val(ft: dict, v) -> str:
+    return ("true" if v else "false") if ft["kind"] == "bool" else f".{v}"
+
+
+def lit_test(sch: dict, lits: list) -> str:
+    """A feature test in Lean: the conjunction of `f.field = value` (true for none)."""
+    fts = {ft["field"]: ft for ft in features(sch)}
+    if not lits:
+        return "fun _ => true"
+    return "fun f => " + " && ".join(f"decide (f.{l[0]} = {lean_val(fts[l[0]], l[1])})" for l in lits)
+
+
+def assignment_lean(sch: dict, a: tuple) -> str:
+    return "⟨" + ", ".join(lean_val(ft, v) for ft, v in zip(features(sch), a)) + "⟩"
+
+
+def assignment_doc(sch: dict, a: tuple) -> str:
+    return ", ".join(f"{ft['field']} = {v if ft['kind'] == 'enum' else str(v).lower()}" for ft, v in zip(features(sch), a)) or "no features"
+
+
+def gident(cite: str) -> str:
+    """The rule as the grid takes it (its exceptions applied): 'g' instead of 'c'."""
+    return "g" + ident(cite)[1:]
+
+
+def features_text(sch: dict) -> list[str]:
+    lines = []
+    for ft in features(sch):
+        if ft["kind"] == "enum":
+            lines += [f"/-- {ft['name']} ({ft['evidence']['article']}: \"{ft['evidence']['quote']}\"). -/",
+                      f"inductive {ft['type']} where"]
+            for v in ft["values"]:
+                lines += [f"  /-- {v['label']} ({v['evidence']['article']}) -/", f"  | {v['ctor']}"]
+            lines += ["  deriving DecidableEq, Repr", ""]
+    lines += ["/-- The finite features the rules test (never measures). -/", "structure Features where"]
+    for ft in features(sch):
+        lines += [f"  /-- {ft['name']} ({ft['evidence']['article']}: \"{ft['evidence']['quote']}\") -/",
+                  f"  {ft['field']} : {'Bool' if ft['kind'] == 'bool' else ft['type']}"]
+    lines += ["  deriving DecidableEq, Repr", ""]
+    asg = assignments(sch)
+    for i, a in enumerate(asg):
+        lines.append(f"/-- {assignment_doc(sch, a)} -/")
+        lines.append(f"def a{i} : Features := {assignment_lean(sch, a)}")
+    n = len(features(sch))
+    if n == 0:
+        proof = "by cases f; decide"
+    else:
+        xs = [f"x{i}" for i in range(n)]
+        proof = f"by cases f with | mk {' '.join(xs)} => " + " <;> ".join(f"cases {x}" for x in xs) + " <;> decide"
+    lines += ["", "/-- Every feature assignment, with the proof that the list holds them all. -/",
+              "def assignments : BihLaw.Search.Enumeration Features :=",
+              f"  ⟨[{', '.join(f'a{i}' for i in range(len(asg)))}], fun f => {proof}⟩", ""]
+    return lines
 
 
 def defs_text(sch: dict) -> str:
-    """Definitions shared by the probe and the module: source, outcome type, measures, schedules."""
+    """Definitions shared by the probe and the module: source, features, outcome type, measures, schedules."""
     fields = [m["field"] for m in sch["measures"]]
     oc = sch["outcome"]
     out_ty = "Nat" if oc["kind"] == "amount" else "Outcome"
@@ -274,6 +433,7 @@ def defs_text(sch: dict) -> str:
              "def src (article : String) : Source :=",
              f"  {{ jurisdiction := .{sch['jurisdiction']}, rank := .{sch['rank']}, act := {lean_str(sch['act'])},",
              f"    gazette := {lean_str(sch['gazette'])}, article }}", ""]
+    lines += features_text(sch)
     if oc["kind"] == "enum":
         lines += [f"/-- {oc['doc']}. -/", "inductive Outcome where"]
         for v in oc["values"]:
@@ -290,15 +450,24 @@ def defs_text(sch: dict) -> str:
         lines += [f"def measures : List Measure := [{ms}]", ""]
         for r in rules:
             note = f" ({r['altered']})" if r.get("altered") else ""
-            lines += [f"/-- {r['cite']}{note}: \"{r['evidence']}\" -/",
-                      f"def {ident(r['cite'])} : Condition := {cond(r['when'], fields, units)}"]
-        lines += ["", f"def rules : List (Rule {out_ty}) :="]
-        items = [f"⟨{lean_str(r['cite'])}, {ident(r['cite'])}, .fixed {out_lean(sch, r['out'])}⟩" for r in rules]
-        lines += ["  [" + ",\n   ".join(items) + "]", ""]
-        lines += [f"def schedule : Schedule {out_ty} :=",
+            alts = ", ".join(f"⟨{lit_test(sch, al['given'])}, {cond(al['when'], fields, units)}⟩" for al in alternatives(r))
+            quotes = " | ".join(f"\"{al['evidence']}\"" for al in alternatives(r))
+            lines += [f"/-- {r['cite']}{note}, its own conditions: {quotes} -/",
+                      f"def {ident(r['cite'])} : FRule Features {out_ty} :=",
+                      f"  ⟨{lean_str(r['cite'])}, [{alts}], {out_lean(sch, r['out'])}⟩"]
+            if r.get("unless"):
+                exs = ", ".join(f"({lit_test(sch, [[e['field'], e['is']]])})" for e in r["unless"])
+                why = "; ".join(f"{e['cite']}: \"{e['words']}\"" for e in r["unless"])
+                lines += [f"/-- {r['cite']} as the grid takes it, minus its exceptions ({why}). -/",
+                          f"def {gident(r['cite'])} : FRule Features {out_ty} := {ident(r['cite'])}.minus [{exs}]"]
+            else:
+                lines += [f"def {gident(r['cite'])} : FRule Features {out_ty} := {ident(r['cite'])}"]
+        lines += ["", f"def rules : List (FRule Features {out_ty}) :=",
+                  "  [" + ", ".join(gident(r["cite"]) for r in rules) + "]", ""]
+        lines += [f"def schedule : FSchedule Features {out_ty} :=",
                   f"  {{ measures := measures, rules := rules, clash := (Outcomes.exact {out_ty}).clash }}", ""]
         if sch.get("domain"):
-            lines += [f"/-- The domain a gap is searched in: {sch['domain']['doc']}. -/",
+            lines += [f"/-- The domain a gap is searched in, for every feature assignment: {sch['domain']['doc']}. -/",
                       f"def domain : Condition := {cond(sch['domain']['when'], fields, units)}", ""]
         lines += [f"end {name.capitalize()}", ""]
     return "\n".join(lines)
@@ -308,20 +477,24 @@ def probe_text(sch: dict) -> str:
     ns = f"BihLaw.DiscoveryProbe.{sch['module']}"
     lines = ["import BihLaw.Discovery.Core", "", f"namespace {ns}", "",
              "open BihLaw.Threshold BihLaw.Discovery", "", defs_text(sch)]
+    n = len(assignments(sch))
     for name, _, rules in variant_list(sch):
         V = name.capitalize()
-        lines.append(f'#eval IO.println ("ANSWER {name} overlaps " ++ overlapsJson (checkOverlaps {V}.schedule))')
-        if sch.get("domain"):
-            lines.append(f'#eval IO.println ("ANSWER {name} gaps " ++ gapsJson (checkGaps {V}.schedule {V}.domain))')
-        for r in rules:
-            c = ident(r["cite"])
-            lines.append(f'#eval IO.println ("ANSWER {name} reach {c} " ++ gapsJson (checkGaps (probe {V}.measures []) {V}.{c}))')
-        for a in rules:
-            for b in rules:
-                if a is not b:
-                    ca, cb = ident(a["cite"]), ident(b["cite"])
-                    lines.append(f'#eval IO.println ("ANSWER {name} incl {ca} {cb} " ++ '
-                                 f'gapsJson (checkGaps (probe {V}.measures [{V}.{cb}]) {V}.{ca}))')
+        for i in range(n):
+            a = f"a{i}"
+            lines.append(f'#eval IO.println ("ANSWER {name} overlaps {i} " ++ overlapsJson (checkOverlaps ({V}.schedule.at {a})))')
+            if sch.get("domain"):
+                lines.append(f'#eval IO.println ("ANSWER {name} gaps {i} " ++ gapsJson (checkGaps ({V}.schedule.at {a}) {V}.domain))')
+            for r in rules:
+                g = gident(r["cite"])
+                lines.append(f'#eval IO.println ("ANSWER {name} reach {ident(r["cite"])} {i} " ++ '
+                             f'gapsJson (checkGaps (probe {V}.measures []) ({V}.{g}.cond {a})))')
+            for x in rules:
+                for y in rules:
+                    if x is not y:
+                        cx, cy = ident(x["cite"]), ident(y["cite"])
+                        lines.append(f'#eval IO.println ("ANSWER {name} incl {cx} {cy} {i} " ++ '
+                                     f'gapsJson (checkGaps (probe {V}.measures [{V}.{cy}.cond {a}]) ({V}.{cx}.cond {a})))')
     lines += ["", f"end {ns}", ""]
     return "\n".join(lines)
 
@@ -351,21 +524,20 @@ def search(sch: dict, timed: bool = False) -> tuple[dict, dict]:
     path = PROBE_DIR / f"{sch['module']}Probe.lean"
     path.write_text(probe_text(sch), encoding="utf8")
     out, cost = run_lean(path, timed)
+    n = len(assignments(sch))
     ans: dict = {}
     for line in out.splitlines():
         if not line.startswith("ANSWER "):
             continue
-        parts = line.split(" ", 3)
-        variant, what, rest = parts[1], parts[2], parts[3]
-        v = ans.setdefault(variant, {"reach": {}, "incl": {}})
+        parts = line.split(" ")
+        variant, what = parts[1], parts[2]
+        v = ans.setdefault(variant, {"overlaps": [None] * n, "reach": {}, "incl": {}})
         if what in ("overlaps", "gaps"):
-            v[what] = json.loads(rest)
+            v.setdefault(what, [None] * n)[int(parts[3])] = json.loads(" ".join(parts[4:]))
         elif what == "reach":
-            c, js = rest.split(" ", 1)
-            v["reach"][c] = json.loads(js)
+            v["reach"].setdefault(parts[3], [None] * n)[int(parts[4])] = json.loads(" ".join(parts[5:]))
         elif what == "incl":
-            a, b, js = rest.split(" ", 2)
-            v["incl"][f"{a} {b}"] = json.loads(js)
+            v["incl"].setdefault(f"{parts[3]} {parts[4]}", [None] * n)[int(parts[5])] = json.loads(" ".join(parts[6:]))
     return ans, cost
 
 # ---------------------------------------------------------------- analysis
@@ -383,35 +555,57 @@ def lean_gaps(g: dict) -> str:
     return ".none" if g["result"] == "none" else f".found {lean_points(g['points'])}"
 
 
+def summary(results: list[dict]) -> str:
+    """One answer for all assignments: no result if any assignment has none, else found if any found."""
+    kinds = [r["result"] for r in results]
+    for k in ("unsupported", "tooLarge"):
+        if k in kinds:
+            return k
+    return "found" if "found" in kinds else "none"
+
+
+def first_found(results: list[dict]) -> tuple[int, list] | None:
+    """The first (assignment, point) of a list of per-assignment gap answers that found one."""
+    return next(((i, r["points"][0]) for i, r in enumerate(results) if r["result"] == "found"), None)
+
+
+def witness(sch: dict, i: int, point: list) -> dict:
+    a = assignments(sch)[i]
+    return {"assignment": i, "features": {ft["field"]: v for ft, v in zip(features(sch), a)}, "point": point}
+
+
 def collisions(sch: dict, answers: dict, variant: str) -> list[dict]:
-    """Raw collisions of a variant as unordered pairs, each with its first grid point and the verdict
-    of the priority layer (both rules of one act and rank: only specialis can settle)."""
+    """Raw collisions of a variant as unordered pairs, each with its first witness (feature assignment and
+    grid point) and the verdict of the priority layer on the rules' own conditions (both rules of one act
+    and rank: only specialis can settle; inclusion must hold for every assignment)."""
     a = answers[variant]
-    if a["overlaps"]["result"] != "found":
-        return []
     rules = {r["cite"]: r for r in dict((n, rs) for n, _, rs in variant_list(sch))[variant]}
     seen, out = set(), []
-    for point, c1, c2 in a["overlaps"]["entries"]:
-        key = tuple(sorted((c1, c2), key=list(rules).index))
-        if key in seen:
+    for i, ov in enumerate(a["overlaps"]):
+        if ov["result"] != "found":
             continue
-        seen.add(key)
-        x, y = key
-        ix, iy = ident(x), ident(y)
-        xy, yx = a["incl"][f"{ix} {iy}"], a["incl"][f"{iy} {ix}"]
-        if xy["result"] == "none" and yx["result"] == "found":
-            verdict, special = "settled", x
-        elif yx["result"] == "none" and xy["result"] == "found":
-            verdict, special = "settled", y
-        elif xy["result"] == "found" and yx["result"] == "found":
-            verdict, special = "genuine", None
-        else:
-            verdict, special = "same_conditions", None
-        c = {"pair": [x, y], "witness": point, "verdict": verdict, "more_specific": special,
-             "x_not_y": xy.get("points", [None])[0], "y_not_x": yx.get("points", [None])[0]}
-        c["constraints_broken"] = [f"{k}: {v}" for k in ("witness", "x_not_y", "y_not_x") if c[k]
-                                   for v in broken_constraints(sch, c[k])]
-        out.append(c)
+        for point, c1, c2 in ov["entries"]:
+            key = tuple(sorted((c1, c2), key=list(rules).index))
+            if key in seen:
+                continue
+            seen.add(key)
+            x, y = key
+            ix, iy = ident(x), ident(y)
+            xy, yx = a["incl"][f"{ix} {iy}"], a["incl"][f"{iy} {ix}"]
+            fxy, fyx = first_found(xy), first_found(yx)
+            if fxy is None and fyx is not None:
+                verdict, special = "settled", x
+            elif fyx is None and fxy is not None:
+                verdict, special = "settled", y
+            elif fxy is not None and fyx is not None:
+                verdict, special = "genuine", None
+            else:
+                verdict, special = "same_conditions", None
+            c = {"pair": [x, y], "witness": witness(sch, i, point), "verdict": verdict, "more_specific": special,
+                 "x_not_y": witness(sch, *fxy) if fxy else None, "y_not_x": witness(sch, *fyx) if fyx else None}
+            c["constraints_broken"] = [f"{k}: {v}" for k in ("witness", "x_not_y", "y_not_x") if c[k]
+                                       for v in broken_constraints(sch, c[k]["point"])]
+            out.append(c)
     return out
 
 
@@ -447,25 +641,38 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
     for sch in schedules:
         ans = answers[sch["id"]]
         entry = {"id": sch["id"], "title": sch["title"], "module": f"BihLaw.Discovery.{sch['module']}",
-                 "rules": len(sch["rules"]), "outside": [{"article": o["article"], "status": o["status"], "why": o["why"]}
-                                                         for o in sch.get("outside", [])],
+                 "rules": len(sch["rules"]),
+                 "features": [{"field": ft["field"], "kind": ft["kind"], "values": feature_values(ft),
+                               "article": ft["evidence"]["article"]} for ft in features(sch)],
+                 "assignments": len(assignments(sch)),
+                 "exceptions": [{"rule": r["cite"], "exception": e["cite"], "when": {e["field"]: e["is"]},
+                                 "reading": e["reading"]} for r in sch["rules"] for e in r.get("unless", [])],
+                 "outside": [{"article": o["article"], "status": o["status"], "why": o["why"]}
+                             for o in sch.get("outside", [])],
                  "variants": []}
         for name, v, rules in variant_list(sch):
             a = ans[name]
-            unreachable = [r["cite"] for r in rules if a["reach"][ident(r["cite"])]["result"] == "none"]
+            unreachable = [r["cite"] for r in rules if summary(a["reach"][ident(r["cite"])]) == "none"]
             cols = collisions(sch, ans, name)
             for c in cols:
-                c["duplicates"] = duplicates(sch, c["pair"], findings) if v is None else []
+                c["duplicates"] = duplicates(sch, c["pair"], findings) if v is None or v.get("auto") else []
+            gaps = a.get("gaps")
             ve = {"name": name, "kind": "text" if v is None else v["kind"],
-                  "overlaps": a["overlaps"]["result"], "gaps": a.get("gaps", {}).get("result", "not searched"),
-                  "gap_points": a.get("gaps", {}).get("points", []), "unreachable": unreachable,
-                  "collisions": cols}
+                  "overlaps": summary(a["overlaps"]), "gaps": summary(gaps) if gaps else "not searched",
+                  "gap_points": [witness(sch, i, p) for i, g in enumerate(gaps or []) if g["result"] == "found"
+                                 for p in g["points"]],
+                  "unreachable": unreachable, "collisions": cols}
             entry["variants"].append(ve)
             if v is None:
                 for c in cols:
                     cands.append(candidate(sch, c))
-        known = []
         text = entry["variants"][0]
+        text_pairs = {tuple(c["pair"]) for c in text["collisions"]}
+        noexc = next((ve for ve in entry["variants"] if ve["name"] == NOEXC), None)
+        entry["removed_by_exceptions"] = [{"pair": c["pair"], "witness": c["witness"], "verdict_without": c["verdict"]}
+                                          for c in (noexc["collisions"] if noexc else [])
+                                          if tuple(c["pair"]) not in text_pairs]
+        known = []
         for k in sch.get("known", []):
             hit = next((c for c in text["collisions"] if set(c["pair"]) == set(k["pair"])), None)
             known.append({"finding": k["finding"], "role": k["role"], "found": hit is not None,
@@ -475,11 +682,17 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
     return res, cands
 
 
+def witness_doc(sch: dict, w: dict) -> str:
+    vals = ", ".join(f"{m['name']} = {v} {m['unit']}" for m, v in zip(sch["measures"], w["point"]))
+    feats = assignment_doc(sch, assignments(sch)[w["assignment"]]) if features(sch) else ""
+    return f"{vals} ({feats})" if feats else vals
+
+
 def candidate(sch: dict, c: dict) -> dict:
     rules = {r["cite"]: r for r in sch["rules"]}
     meta = json.loads((ROOT / "corpus" / sch["act_dir"] / "meta.json").read_text(encoding="utf8"))
     x, y = c["pair"]
-    w = ", ".join(f"{m['name']} = {v} {m['unit']}" for m, v in zip(sch["measures"], c["witness"]))
+    w = witness_doc(sch, c["witness"])
     norms = [{"jurisdiction": sch["jurisdiction"], "rank": sch["rank"], "act": sch["act"], "gazette": sch["gazette"],
               "article": cite, "url": meta["source_urls"][0], "quote": rules[cite]["evidence"]} for cite in (x, y)]
     dup = c["duplicates"]
@@ -491,12 +704,15 @@ def candidate(sch: dict, c: dict) -> dict:
         status_note = "crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point)"
     else:
         status_note = "the two rules have the same conditions: review by hand"
+    exc = [f"{r['cite']} unless {e['cite']} ({e['reading']})" for r in sch["rules"] for e in r.get("unless", [])]
     draft = {"title": f"{sch['title'].split(':')[0]}: {x} and {y} both apply at {w}",
              "kind": "competence" if sch["outcome"].get("type") == "Body" else "duty_conflict",
              "scope": "intra_act", "status": "candidate", "severity": "medium", "norms": norms,
-             "explanation": (f"Found by the MH-355 threshold-grid search on {sch['id']}: at {w} both {x} and {y} apply and "
-                             f"fix different outcomes. Priority: {status_note}. Readings taken as input: "
-                             + " ".join(sch.get("readings", [])) + " Not modelled: "
+             "explanation": (f"Found by the {ISSUE} threshold-grid search with finite features on {sch['id']}: at {w} "
+                             f"both {x} and {y} apply and fix different outcomes. Priority: {status_note}. Readings taken "
+                             "as input: " + " ".join(sch.get("readings", []))
+                             + (" Exceptions read: " + "; ".join(exc) + "." if exc else "")
+                             + " Not modelled: "
                              + "; ".join(f"{o['article']} ({o['why']})" for o in sch.get("outside", [])) + "."),
              "found_in": ISSUE, "found_at": FOUND_AT}
     return {"schedule": sch["id"], "pair": c["pair"], "witness": c["witness"], "verdict": c["verdict"],
@@ -513,6 +729,9 @@ def situation_text(sch: dict) -> list[str]:
     n = len(fields)
     S = sch["situation"]["name"]
     lines = [f"/-- {sch['situation']['doc']} -/", f"structure {S} where"]
+    for ft in features(sch):
+        lines.append(f"  /-- {ft['name']} -/")
+        lines.append(f"  {ft['field']} : {'Bool' if ft['kind'] == 'bool' else ft['type']}")
     for m in sch["measures"]:
         lines.append(f"  /-- {m['name']}, in {m['unit']} -/")
         lines.append(f"  {m['field']} : Nat")
@@ -525,12 +744,21 @@ def situation_text(sch: dict) -> list[str]:
         alts = " ∨ ".join(f"i = {i}" for i in range(n))
         pats = " | ".join("rfl" for _ in range(n))
         proof = [f"    have : {alts} := by simp [Text.measures] at hi; omega", f"    rcases this with {pats} <;> rfl"]
-    lines += [f"/-- The measures of a `{S}`, as the grid reads them (the measures of `Text`). -/",
+    defaults = [lean_val(ft, feature_values(ft)[0]) for ft in features(sch)]
+    lines += [f"/-- The measures of a `{S}`, as the grid reads them (the measures of `Text`; `build` gives the",
+              "features their first value). -/",
               f"def reading : Reading {S} where", "  measures := Text.measures",
               f"  read s {'i' if n > 1 else '_'} := {read}",
-              f"  build x := ⟨{', '.join(f'x {i}' for i in range(n))}⟩",
+              f"  build x := ⟨{', '.join(defaults + [f'x {i}' for i in range(n)])}⟩",
               "  read_build x i hi := by"] + proof + [""]
+    lines += [f"/-- The features of a `{S}`. -/",
+              f"def feat (s : {S}) : Features := ⟨{', '.join('s.' + ft['field'] for ft in features(sch))}⟩", ""]
     return lines
+
+
+def situation_lean(sch: dict, w: dict) -> str:
+    a = assignments(sch)[w["assignment"]]
+    return "⟨" + ", ".join([lean_val(ft, v) for ft, v in zip(features(sch), a)] + [str(v) for v in w["point"]]) + "⟩"
 
 
 def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
@@ -539,19 +767,28 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     out_ty = "Nat" if oc["kind"] == "amount" else "Outcome"
     S = sch["situation"]["name"]
     hdr = [f"import BihLaw.Discovery.Core", "", "/-!", f"# BihLaw.Discovery.{mod}", "",
-           f"**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/{sch['id']}.json` (MH-355); do",
-           "not edit by hand: change the schedule and regenerate. Every answer below is a theorem proved by",
-           "`decide`, so `lake build` fails if the stored answer is wrong.", "",
+           f"**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/{sch['id']}.json` (MH-355,",
+           "MH-374); do not edit by hand: change the schedule and regenerate. Every answer below is a theorem proved",
+           "by `decide`, so `lake build` fails if the stored answer is wrong.", "",
            f"{sch['title']}.", "",
            f"* act: {sch['act']}, {sch['gazette']}; jurisdiction `{sch['jurisdiction']}`, rank `{sch['rank']}`;",
            f"  version: {sch['version']}.",
            f"* situation: {sch['situation']['doc']}",
            "* measures: " + "; ".join(f"{m['name']} ({m['unit']}; {m['evidence']['article']}: \"{m['evidence']['quote']}\")"
                                       for m in sch["measures"]) + "."]
+    for ft in features(sch):
+        vals = "yes/no" if ft["kind"] == "bool" else ", ".join(f"`{v['ctor']}` ({v['label']})" for v in ft["values"])
+        hdr.append(f"* feature `{ft['field']}` ({vals}): {ft['name']} ({ft['evidence']['article']}: \"{ft['evidence']['quote']}\").")
+    if features(sch):
+        hdr.append(f"* the search runs once per feature assignment ({len(assignments(sch))}, `assignments`), each a threshold grid.")
     if sch.get("domain"):
         hdr.append(f"* gap domain: {sch['domain']['doc']} ({sch['domain']['evidence']['article']}: \"{sch['domain']['evidence']['quote']}\").")
     else:
         hdr.append(f"* no gap search: {sch['no_domain_why']}.")
+    for r in sch["rules"]:
+        for e in r.get("unless", []):
+            hdr.append(f"* exception read: {r['cite']} does not apply where {e['field']} = {str(e['is']).lower() if isinstance(e['is'], bool) else e['is']} "
+                       f"({e['cite']}: \"{e['words']}\"): {e['reading']}")
     for r in sch.get("readings", []):
         hdr.append(f"* reading: {r}")
     for k in sch.get("constraints", []):
@@ -563,92 +800,115 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
             "says what the articles say, and certification still needs the independent cross-check.", "-/", "",
             f"namespace BihLaw.Discovery.{mod}", "", "open BihLaw.Threshold BihLaw.Discovery", ""]
     body = [defs_text(sch), "/-! ## Answers -/", ""]
+    lim = "(limit := defaultLimit)"
     for name, v, rules in variant_list(sch):
         V = name.capitalize()
         a = ans[name]
-        ov = a["overlaps"]
-        if ov["result"] == "none":
-            body += [f"/-- {V}: no two rules give different outcomes for any value. -/",
-                     f"theorem {name}_overlaps : checkOverlaps {V}.schedule = .none := by decide", "",
-                     f"theorem {name}_consistent : {V}.schedule.Consistent := Schedule.checkOverlaps_none {name}_overlaps", ""]
-        elif ov["result"] == "found":
-            body += [f"/-- {V}: raw collisions (grid point, the two rules, each pair in both orders). -/",
-                     f"theorem {name}_overlaps : checkOverlaps {V}.schedule =",
-                     f"    .found {lean_list_found(ov['entries'])} := by decide", ""]
-        else:
-            body += [f"-- {V}: overlap check answered {ov['result']} (no result)", ""]
+        for i, ov in enumerate(a["overlaps"]):
+            if ov["result"] == "none":
+                body += [f"/-- {V}, a{i}: no two rules give different outcomes for any value. -/",
+                         f"theorem {name}_overlaps_{i} : checkOverlaps ({V}.schedule.at a{i}) = .none := by decide", ""]
+            elif ov["result"] == "found":
+                body += [f"/-- {V}, a{i}: raw collisions (grid point, the two rules, each pair in both orders). -/",
+                         f"theorem {name}_overlaps_{i} : checkOverlaps ({V}.schedule.at a{i}) =",
+                         f"    .found {lean_list_found(ov['entries'])} := by decide", ""]
+            else:
+                body += [f"-- {V}, a{i}: overlap check answered {ov['result']} (no result)", ""]
+        if summary(a["overlaps"]) == "none":
+            body += [f"/-- {V}: no overlap for any feature assignment and any value. -/",
+                     f"theorem {name}_consistent : {V}.schedule.Consistent :=",
+                     f"  FSchedule.consistent_of_none {lim} assignments (by decide)", ""]
         if sch.get("domain"):
-            g = a["gaps"]
-            if g["result"] == "none":
-                body += [f"/-- {V}: every value of the domain has an outcome. -/",
-                         f"theorem {name}_gaps : checkGaps {V}.schedule {V}.domain = .none := by decide", "",
-                         f"theorem {name}_complete : {V}.schedule.Complete {V}.domain := Schedule.checkGaps_none {name}_gaps", ""]
-            elif g["result"] == "found":
-                body += [f"/-- {V}: values of the domain with no outcome. -/",
-                         f"theorem {name}_gaps : checkGaps {V}.schedule {V}.domain = {lean_gaps(g)} := by decide", ""]
+            for i, g in enumerate(a["gaps"]):
+                if g["result"] == "none":
+                    body += [f"/-- {V}, a{i}: every value of the domain has an outcome. -/",
+                             f"theorem {name}_gaps_{i} : checkGaps ({V}.schedule.at a{i}) {V}.domain = .none := by decide", ""]
+                elif g["result"] == "found":
+                    body += [f"/-- {V}, a{i}: values of the domain with no outcome. -/",
+                             f"theorem {name}_gaps_{i} : checkGaps ({V}.schedule.at a{i}) {V}.domain = {lean_gaps(g)} := by decide", ""]
+            if summary(a["gaps"]) == "none":
+                body += [f"/-- {V}: no gap on the domain for any feature assignment. -/",
+                         f"theorem {name}_complete : {V}.schedule.Complete {V}.domain :=",
+                         f"  FSchedule.complete_of_none {lim} assignments (by decide)", ""]
         for r in rules:
-            c = ident(r["cite"])
-            g = a["reach"][c]
-            if g["result"] == "none":
-                body += [f"/-- {V}: {r['cite']} applies to no value. -/",
-                         f"theorem {name}_unreachable_{c} : ∀ x, ¬ {V}.{c}.Holds x :=",
-                         f"  unreachable_of_none (show checkGaps (probe {V}.measures []) {V}.{c} = .none by decide)", ""]
-            elif g["result"] == "found":
-                body += [f"theorem {name}_reach_{c} : {V}.{c}.Holds (Logic.vecFun {lean_points([g['points'][0]])[1:-1]}) :=",
-                         f"  reachable_of_found (show checkGaps (probe {V}.measures []) {V}.{c} = {lean_gaps(g)} by decide)",
+            c, g = ident(r["cite"]), gident(r["cite"])
+            reach = a["reach"][c]
+            hit = first_found(reach)
+            if summary(reach) == "none":
+                body += [f"/-- {V}: {r['cite']} (exceptions applied) applies to no assignment and value. -/",
+                         f"theorem {name}_unreachable_{c} : ∀ f x, ¬ {V}.{g}.Holds f x :=",
+                         f"  unreachable_of_none' (ms := {V}.measures) {lim} assignments (by decide)", ""]
+            elif hit is not None:
+                i, pt = hit
+                body += [f"theorem {name}_reach_{c} : {V}.{g}.Holds a{i} (Logic.vecFun {lean_points([pt])[1:-1]}) :=",
+                         f"  reachable_of_found' (show checkGaps (probe {V}.measures []) ({V}.{g}.cond a{i}) = {lean_gaps(reach[i])} by decide)",
                          "    (List.Mem.head _)", ""]
     cols = results_entry["variants"][0]["collisions"]
-    if cols:
-        body += ["/-! ## Priority layer on the BiH norms (the provisions as written) -/", ""]
+    apart = results_entry["removed_by_exceptions"]
+    if cols or apart:
+        body += ["/-! ## Priority layer on the BiH norms (the provisions as written, exceptions as `Exception`s) -/", ""]
         body += situation_text(sch)
         oarg = f"(Outcomes.exact {out_ty})"
-        body += [f"abbrev N := ThresholdNorm {S} {out_ty} {out_ty} {oarg} reading", ""]
         done = set()
-        for c in cols:
+        for c in cols + apart:
             for cite in c["pair"]:
                 if cite in done:
                     continue
                 done.add(cite)
                 r = next(r for r in sch["rules"] if r["cite"] == cite)
-                body += [f"/-- {cite}, a duty with no exception written elsewhere. -/",
-                         f"def n_{ident(cite)} : N := plain {oarg} reading (src {lean_str(cite)}) Text.{ident(cite)} {out_lean(sch, r['out'])}", ""]
+                exs = ", ".join(f"(src {lean_str(e['cite'])}, {lit_test(sch, [[e['field'], e['is']]])})" for e in r.get("unless", []))
+                note = ("with its exceptions " + ", ".join(e["cite"] for e in r["unless"])) if r.get("unless") else "with no exception written elsewhere"
+                body += [f"/-- {cite}, a duty {note}. -/",
+                         f"abbrev n_{ident(cite)} : Norm {S} {out_ty} :=",
+                         f"  fnorm {oarg} reading feat (src {lean_str(cite)}) Text.{ident(cite)} [{exs}]", ""]
+        for c in cols:
             x, y = c["pair"]
             ix, iy = ident(x), ident(y)
-            w = "⟨" + ", ".join(map(str, c["witness"])) + "⟩"
-            body += [f"theorem collide_{ix}_{iy} : Collide n_{ix}.norm n_{iy}.norm {w} :=",
-                     f"  (collide_iff n_{ix} n_{iy} _).2 ⟨by decide, by decide, by decide⟩", ""]
+            w = situation_lean(sch, c["witness"])
+            body += [f"theorem collide_{ix}_{iy} : Collide n_{ix} n_{iy} {w} :=",
+                     "  (fcollide_iff _ _ _ _ _ _ _).2 ⟨by decide, by decide, by decide⟩", ""]
             if c["verdict"] == "genuine":
-                p, q = "⟨" + ", ".join(map(str, c["x_not_y"])) + "⟩", "⟨" + ", ".join(map(str, c["y_not_x"])) + "⟩"
+                p, q = situation_lean(sch, c["x_not_y"]), situation_lean(sch, c["y_not_x"])
                 body += [f"/-- Crossing conditions of one act (a situation under {x} only, one under {y} only): no",
                          "priority rule settles the collision. -/",
-                         f"theorem genuine_{ix}_{iy} : GenuineConflictAt n_{ix}.norm n_{iy}.norm {w} :=",
+                         f"theorem genuine_{ix}_{iy} : GenuineConflictAt n_{ix} n_{iy} {w} :=",
                          f"  ⟨collide_{ix}_{iy}, unsettled_within_act_of_incomparable rfl",
-                         f"    (not_moreSpecific_of_witness {p} (by decide) (by decide))",
-                         f"    (not_moreSpecific_of_witness {q} (by decide) (by decide))",
+                         f"    (not_fmoreSpecific {p} (by decide) (by decide))",
+                         f"    (not_fmoreSpecific {q} (by decide) (by decide))",
                          "    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩", ""]
             elif c["verdict"] == "settled":
                 sp = c["more_specific"]
                 gen = y if sp == x else x
                 isp, ige = ident(sp), ident(gen)
-                t = c["y_not_x"] if sp == x else c["x_not_y"]
-                tt = "⟨" + ", ".join(map(str, t)) + "⟩"
-                body += [f"/-- {sp} is strictly narrower than {gen} (one act and rank): settled by *lex specialis*. -/",
-                         f"theorem settled_{ix}_{iy} : Settled n_{isp}.norm n_{ige}.norm :=",
+                t = situation_lean(sch, c["y_not_x"] if sp == x else c["x_not_y"])
+                body += [f"/-- {sp} is strictly narrower than {gen} for every feature assignment (one act and rank):",
+                         "settled by *lex specialis*. -/",
+                         f"theorem settled_{ix}_{iy} : Settled n_{isp} n_{ige} :=",
                          "  settled_specialis_within_act rfl rfl rfl",
-                         f"    (moreSpecific_of_grid (implies_of_none (show checkGaps (probe Text.measures [Text.{ige}]) Text.{isp} = .none by decide))",
-                         f"      {tt} (by decide) (by decide))",
+                         f"    (fmoreSpecific (implies_of_none' (ms := Text.measures) {lim} assignments (by decide))",
+                         f"      {t} (by decide) (by decide))",
                          "    (fun _ h => h) (fun _ h => h) (fun _ h => h)", "",
-                         f"theorem not_genuine_{ix}_{iy} : ¬ GenuineConflict n_{ix}.norm n_{iy}.norm :=",
+                         f"theorem not_genuine_{ix}_{iy} : ¬ GenuineConflict n_{ix} n_{iy} :=",
                          f"  BihLaw.Search.not_genuineConflict_of_settled ({'.inl' if sp == x else '.inr'} settled_{ix}_{iy})", ""]
+        for c in apart:
+            x, y = c["pair"]
+            ix, iy = ident(x), ident(y)
+            body += [f"/-- Without the exceptions {x} and {y} collide ({NOEXC}, {c['verdict_without']}); with them they",
+                     "never do, for any feature assignment and value. -/",
+                     f"theorem apart_{ix}_{iy} : ∀ s, ¬ Collide n_{ix} n_{iy} s :=",
+                     f"  apart_of_none {lim} assignments (by decide)", ""]
     return "\n".join(hdr + body + [f"end BihLaw.Discovery.{mod}", ""])
 
 
 def aggregator(schedules: list[dict]) -> str:
-    lines = ["import BihLaw.Discovery.Core"] + [f"import BihLaw.Discovery.{s['module']}" for s in schedules]
+    lines = ["import BihLaw.Discovery.Core", "import BihLaw.Discovery.FeatureDemo"]
+    lines += [f"import BihLaw.Discovery.{s['module']}" for s in schedules]
     lines += ["", "/-!", "# BihLaw.Discovery", "",
-              "MH-355 (Lexifina 9): deterministic discovery on structured fee and threshold schedules. The",
-              "schedule modules are generated by `scripts/discovery/run.py`; the pilot and its review are in",
-              "`documentation/discovery/mh-355.md`. Nothing here is a finding or changes one.", "-/", ""]
+              "MH-355, MH-374 (Lexifina 9, 9b): deterministic discovery on structured fee and threshold schedules,",
+              "with finite yes/no and category features. The schedule modules are generated by",
+              "`scripts/discovery/run.py`; `FeatureDemo` is the hand-written fictional control. The pilot and its",
+              "review are in `documentation/discovery/mh-355.md` and `mh-374.md`. Nothing here is a finding or",
+              "changes one.", "-/", ""]
     return "\n".join(lines)
 
 # ---------------------------------------------------------------- main
@@ -703,7 +963,7 @@ def main(argv=None) -> int:
         timing = {"search": costs, "modules": {}}
         for s in schedules:
             _, timing["modules"][s["module"]] = run_lean(LEAN_DIR / f"{s['module']}.lean", True)
-        (ROOT / "documentation/discovery/mh-355-cost.json").write_text(dump(timing), encoding="utf8")
+        COST.write_text(dump(timing), encoding="utf8")
     if args.check:
         print("discovery: evidence valid, generated files current")
         return 0

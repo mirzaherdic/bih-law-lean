@@ -94,6 +94,251 @@ theorem not_moreSpecific_of_witness {src₁ src₂ : Source} {c d : Condition} {
 
 end Norms
 
+/-! ## Finite features (MH-374)
+
+Yes/no flags and small categories (the value of the procurement unknown; an institution of BiH; works
+against goods and services) are **not** measures: a feature is a field of a finite type `F` (a structure
+of `Bool`s and small inductives), never a 0/1 number. A rule's conditions are a list of alternatives,
+each a test on the features and a threshold condition on the measures. The search runs one threshold
+grid per feature assignment (`FSchedule.at`); over an `Enumeration F` (a list with a proof that it holds
+every assignment) the answers hold for every assignment and every value (`consistent_of_none`,
+`complete_of_none`, `unreachable_of_none'`, `implies_of_none'`), and every `found` entry is real
+(`collide_of_found'`, `gap_of_found'`, `reachable_of_found'`, `not_implies_of_found'`). -/
+
+/-- Any of the conditions holds (none for the empty list). -/
+def anyOf : List Condition → Condition
+  | [] => .not .always
+  | c :: cs => .or c (anyOf cs)
+
+theorem holds_anyOf {x : Nat → Nat} : ∀ {cs : List Condition}, (anyOf cs).Holds x ↔ ∃ c ∈ cs, c.Holds x
+  | [] => by simp [anyOf, Condition.Holds]
+  | c :: cs => by simp [anyOf, Condition.Holds, holds_anyOf]
+
+section Features
+
+variable {F Out : Type}
+
+/-- One alternative of a rule's conditions: a test on the features and a threshold condition. -/
+structure Alt (F : Type) where
+  given : F → Bool
+  when : Condition
+
+/-- A rule with a fixed outcome whose conditions are alternatives (read with 'ili'/'kao i'). -/
+structure FRule (F Out : Type) where
+  cite : String
+  alts : List (Alt F)
+  out : Out
+
+namespace FRule
+
+/-- The rule's conditions hold for the feature values `f` and the measures `x`. -/
+def Holds (r : FRule F Out) (f : F) (x : Nat → Nat) : Prop :=
+  ∃ a ∈ r.alts, a.given f = true ∧ a.when.Holds x
+
+instance (r : FRule F Out) (f : F) (x : Nat → Nat) : Decidable (r.Holds f x) := by
+  unfold Holds; infer_instance
+
+/-- The threshold condition the rule has once the features are fixed to `f`. -/
+def cond (r : FRule F Out) (f : F) : Condition :=
+  anyOf ((r.alts.filter fun a => a.given f).map Alt.when)
+
+theorem holds_cond (r : FRule F Out) (f : F) (x : Nat → Nat) : (r.cond f).Holds x ↔ r.Holds f x := by
+  simp only [cond, holds_anyOf, Holds, List.mem_map, List.mem_filter]
+  constructor
+  · rintro ⟨_, ⟨a, ⟨ha, hg⟩, rfl⟩, hw⟩
+    exact ⟨a, ha, hg, hw⟩
+  · rintro ⟨a, ha, hg, hw⟩
+    exact ⟨_, ⟨a, ⟨ha, hg⟩, rfl⟩, hw⟩
+
+/-- The rule as a threshold rule under the feature values `f`. -/
+def «at» (r : FRule F Out) (f : F) : Rule Out := ⟨r.cite, r.cond f, .fixed r.out⟩
+
+/-- The rule with exceptions `exs` (tests on the features) taken out of every alternative. -/
+def minus (r : FRule F Out) (exs : List (F → Bool)) : FRule F Out :=
+  { r with alts := r.alts.map fun a => ⟨fun f => a.given f && !(exs.any fun e => e f), a.when⟩ }
+
+theorem holds_minus (r : FRule F Out) (exs : List (F → Bool)) (f : F) (x : Nat → Nat) :
+    (r.minus exs).Holds f x ↔ r.Holds f x ∧ ∀ e ∈ exs, e f = false := by
+  have key : (exs.any fun e => e f) = false ↔ ∀ e ∈ exs, e f = false := by simp
+  constructor
+  · rintro ⟨_, hm, hg, hw⟩
+    obtain ⟨a, ha, rfl⟩ := List.mem_map.1 hm
+    simp only [Bool.and_eq_true, Bool.not_eq_true'] at hg
+    exact ⟨⟨a, ha, hg.1, hw⟩, key.1 hg.2⟩
+  · rintro ⟨⟨a, ha, hg, hw⟩, hn⟩
+    refine ⟨_, List.mem_map_of_mem _ ha, ?_, hw⟩
+    simp only [Bool.and_eq_true, Bool.not_eq_true']
+    exact ⟨hg, key.2 hn⟩
+
+end FRule
+
+/-- Rules over declared measures and a finite feature type. -/
+structure FSchedule (F Out : Type) where
+  measures : List Measure
+  rules : List (FRule F Out)
+  clash : Out → Out → Bool
+
+namespace FSchedule
+
+variable (sch : FSchedule F Out)
+
+/-- The threshold schedule under one feature assignment. -/
+def «at» (f : F) : Schedule Out := ⟨sch.measures, sch.rules.map (FRule.at · f), sch.clash⟩
+
+/-- **No overlap** for every feature assignment and every value. -/
+def Consistent : Prop :=
+  ∀ (f : F) (x : Nat → Nat) (r₁ r₂ : FRule F Out), r₁ ∈ sch.rules → r₂ ∈ sch.rules →
+    r₁.Holds f x → r₂.Holds f x → sch.clash r₁.out r₂.out = false
+
+/-- **No gap on `dom`** (a condition on the measures) for every feature assignment. -/
+def Complete (dom : Condition) : Prop :=
+  ∀ (f : F) (x : Nat → Nat), dom.Holds x → ∃ r ∈ sch.rules, r.Holds f x
+
+variable {sch}
+
+theorem mem_at {f : F} {r : Rule Out} (h : r ∈ (sch.at f).rules) : ∃ q ∈ sch.rules, r = q.at f := by
+  obtain ⟨q, hq, rfl⟩ := List.mem_map.1 h
+  exact ⟨q, hq, rfl⟩
+
+/-- **Verified for every assignment and value**: the overlap check answers `none` on every assignment
+of an enumeration. -/
+theorem consistent_of_none {limit : Nat} (E : BihLaw.Search.Enumeration F)
+    (h : ∀ f ∈ E.all, checkOverlaps (sch.at f) limit = .none) : sch.Consistent := by
+  intro f x r₁ r₂ h₁ h₂ w₁ w₂
+  exact Schedule.checkOverlaps_none (h f (E.complete f)) x (r₁.at f) (r₂.at f) r₁.out r₂.out
+    (List.mem_map_of_mem _ h₁) (List.mem_map_of_mem _ h₂) rfl rfl
+    ((r₁.holds_cond f x).2 w₁) ((r₂.holds_cond f x).2 w₂)
+
+/-- **A grid entry under an assignment is real.** -/
+theorem collide_of_found' {f : F} {limit : Nat} {es : List (List Nat × String × String)}
+    (h : checkOverlaps (sch.at f) limit = .found es) {v : List Nat} {c₁ c₂ : String} (hv : (v, c₁, c₂) ∈ es) :
+    ∃ r₁ ∈ sch.rules, ∃ r₂ ∈ sch.rules, r₁.cite = c₁ ∧ r₂.cite = c₂ ∧ r₁.Holds f (Logic.vecFun v) ∧
+      r₂.Holds f (Logic.vecFun v) ∧ sch.clash r₁.out r₂.out = true := by
+  obtain ⟨q₁, hq₁, q₂, hq₂, o₁, o₂, e₁, e₂, eo₁, eo₂, w₁, w₂, cl⟩ := Schedule.checkOverlaps_found h hv
+  obtain ⟨r₁, hr₁, rfl⟩ := mem_at hq₁
+  obtain ⟨r₂, hr₂, rfl⟩ := mem_at hq₂
+  simp only [FRule.at, Outcome.fixed.injEq] at eo₁ eo₂
+  subst eo₁; subst eo₂
+  exact ⟨r₁, hr₁, r₂, hr₂, e₁, e₂, (r₁.holds_cond f _).1 w₁, (r₂.holds_cond f _).1 w₂, cl⟩
+
+/-- **Verified: no gap** for every assignment of an enumeration and every value of the domain. -/
+theorem complete_of_none {dom : Condition} {limit : Nat} (E : BihLaw.Search.Enumeration F)
+    (h : ∀ f ∈ E.all, checkGaps (sch.at f) dom limit = .none) : sch.Complete dom := by
+  intro f x hx
+  obtain ⟨q, hq, o, _, hw⟩ := Schedule.checkGaps_none (h f (E.complete f)) x hx
+  obtain ⟨r, hr, rfl⟩ := mem_at hq
+  exact ⟨r, hr, (r.holds_cond f x).1 hw⟩
+
+/-- **A gap point under an assignment is real.** -/
+theorem gap_of_found' {f : F} {dom : Condition} {limit : Nat} {vs : List (List Nat)}
+    (h : checkGaps (sch.at f) dom limit = .found vs) {v : List Nat} (hv : v ∈ vs) :
+    dom.Holds (Logic.vecFun v) ∧ ∀ r ∈ sch.rules, ¬ r.Holds f (Logic.vecFun v) := by
+  obtain ⟨hd, hn⟩ := Schedule.checkGaps_found h hv
+  exact ⟨hd, fun r hr hw => hn (r.at f) (List.mem_map_of_mem _ hr) ((r.holds_cond f _).2 hw)⟩
+
+end FSchedule
+
+/-- **Reachable**: a gap point of the empty schedule on the rule's condition under `f`. -/
+theorem reachable_of_found' {ms : List Measure} {r : FRule F Out} {f : F} {limit : Nat}
+    {vs : List (List Nat)} (h : checkGaps (probe ms []) (r.cond f) limit = .found vs) {v : List Nat}
+    (hv : v ∈ vs) : r.Holds f (Logic.vecFun v) :=
+  (r.holds_cond f _).1 (reachable_of_found h hv)
+
+/-- **Unreachable** for every assignment of an enumeration and every value. -/
+theorem unreachable_of_none' {ms : List Measure} {r : FRule F Out} {limit : Nat}
+    (E : BihLaw.Search.Enumeration F) (h : ∀ f ∈ E.all, checkGaps (probe ms []) (r.cond f) limit = .none) :
+    ∀ f x, ¬ r.Holds f x :=
+  fun f x hx => unreachable_of_none (h f (E.complete f)) x ((r.holds_cond f x).2 hx)
+
+/-- **Inclusion** for every assignment of an enumeration and every value. -/
+theorem implies_of_none' {ms : List Measure} {c d : FRule F Out} {limit : Nat}
+    (E : BihLaw.Search.Enumeration F)
+    (h : ∀ f ∈ E.all, checkGaps (probe ms [d.cond f]) (c.cond f) limit = .none) :
+    ∀ f x, c.Holds f x → d.Holds f x :=
+  fun f x hx => (d.holds_cond f x).1
+    (implies_of_none (h f (E.complete f)) x ((c.holds_cond f x).2 hx))
+
+/-- **Not included**: a gap point under `f` meets `c` and not `d`. -/
+theorem not_implies_of_found' {ms : List Measure} {c d : FRule F Out} {f : F} {limit : Nat}
+    {vs : List (List Nat)} (h : checkGaps (probe ms [d.cond f]) (c.cond f) limit = .found vs)
+    {v : List Nat} (hv : v ∈ vs) : c.Holds f (Logic.vecFun v) ∧ ¬ d.Holds f (Logic.vecFun v) := by
+  obtain ⟨h₁, h₂⟩ := not_implies_of_found h hv
+  exact ⟨(c.holds_cond f _).1 h₁, fun hd => h₂ ((d.holds_cond f _).2 hd)⟩
+
+end Features
+
+section FeatureNorms
+
+variable {S C Out F : Type}
+
+/-- A BiH duty whose own conditions are the feature rule `r`, read on a situation through `feat`
+(its features) and `R` (its measures), with exceptions written elsewhere: each a source and a test on
+the features. It makes lawful what the outcome allows. -/
+def fnorm (O : Outcomes Out C) (R : Reading S) (feat : S → F) (src : Source) (r : FRule F Out)
+    (exs : List (Source × (F → Bool))) : Norm S C where
+  source := src
+  scope s := r.Holds (feat s) (R.read s)
+  exceptions := exs.map fun e => ⟨e.1, fun s => e.2 (feat s) = true⟩
+  deontic := .duty fun _ c => O.lawful r.out c
+
+variable {O : Outcomes Out C} {R : Reading S} {feat : S → F}
+
+/-- The norm governs exactly where the rule minus its exceptions holds. -/
+theorem fnorm_applies_iff (src : Source) (r : FRule F Out) (exs : List (Source × (F → Bool))) (s : S) :
+    (fnorm O R feat src r exs).applies s ↔ (r.minus (exs.map Prod.snd)).Holds (feat s) (R.read s) := by
+  rw [FRule.holds_minus]
+  simp only [Norm.applies, fnorm, List.mem_map]
+  constructor
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩
+    cases hpe : p.2 (feat s)
+    · rfl
+    · exact absurd hpe (hn _ ⟨p, hp, rfl⟩)
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩ he
+    have h' := hn _ ⟨p, hp, rfl⟩
+    simp only at he h'
+    rw [h'] at he; cases he
+
+theorem fcollide_iff (sa sb : Source) (a b : FRule F Out) (ea eb : List (Source × (F → Bool))) (s : S) :
+    Collide (fnorm O R feat sa a ea) (fnorm O R feat sb b eb) s ↔
+      (a.minus (ea.map Prod.snd)).Holds (feat s) (R.read s) ∧
+      (b.minus (eb.map Prod.snd)).Holds (feat s) (R.read s) ∧ O.clash a.out b.out = true := by
+  rw [O.clash_iff, ← fnorm_applies_iff, ← fnorm_applies_iff]
+  exact Iff.rfl
+
+/-- **Never collide**: the two-rule schedule of the norms (exceptions applied) has no overlap on any
+assignment of an enumeration. -/
+theorem apart_of_none {limit : Nat} (E : BihLaw.Search.Enumeration F) {sa sb : Source} {a b : FRule F Out}
+    {ea eb : List (Source × (F → Bool))}
+    (h : ∀ f ∈ E.all, checkOverlaps (FSchedule.at ⟨R.measures, [a.minus (ea.map Prod.snd),
+      b.minus (eb.map Prod.snd)], O.clash⟩ f) limit = .none) :
+    ∀ s, ¬ Collide (fnorm O R feat sa a ea) (fnorm O R feat sb b eb) s := by
+  intro s hc
+  obtain ⟨h₁, h₂, cl⟩ := (fcollide_iff sa sb a b ea eb s).1 hc
+  have := FSchedule.consistent_of_none E h (feat s) (R.read s) _ _ (List.Mem.head _)
+    (List.Mem.tail _ (List.Mem.head _)) h₁ h₂
+  simp only [FRule.minus] at this
+  rw [this] at cl; cases cl
+
+/-- *Lex specialis* from the grid, with features: `a`'s own conditions imply `b`'s for every assignment
+and value, and some situation meets `b`'s and not `a`'s. -/
+theorem fmoreSpecific {sa sb : Source} {a b : FRule F Out} {ea eb : List (Source × (F → Bool))}
+    (hin : ∀ f x, a.Holds f x → b.Holds f x) (t : S) (ht : b.Holds (feat t) (R.read t))
+    (hnt : ¬ a.Holds (feat t) (R.read t)) :
+    MoreSpecific (fnorm O R feat sa a ea) (fnorm O R feat sb b eb) :=
+  ⟨fun _ h => hin _ _ h, t, ht, hnt⟩
+
+/-- A situation that meets `a`'s own conditions and not `b`'s: `a` is not more specific than `b`. -/
+theorem not_fmoreSpecific {sa sb : Source} {a b : FRule F Out} {ea eb : List (Source × (F → Bool))}
+    (t : S) (ht : a.Holds (feat t) (R.read t)) (hnt : ¬ b.Holds (feat t) (R.read t)) :
+    ¬ MoreSpecific (fnorm O R feat sa a ea) (fnorm O R feat sb b eb) :=
+  fun h => hnt (h.1 t ht)
+
+end FeatureNorms
+
 /-! ## Answers as JSON (read by `scripts/discovery/run.py` from a probe file outside `BihLaw/`) -/
 
 private def jsonStr (s : String) : String :=

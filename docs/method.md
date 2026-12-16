@@ -200,7 +200,7 @@ Rules for using it:
 `BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
 checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.
 
-**Deterministic discovery (MH-355, pilot).** A threshold schedule can be written as data instead of a module:
+**Deterministic discovery (MH-355, MH-374, pilot).** A threshold schedule can be written as data instead of a module:
 `scripts/discovery/schedules/<id>.json` (measures, rules as `[endpoint, measure, threshold]` conjunctions with a
 fixed outcome, the gap domain with its quote, readings, constraints between measures, and `outside` for every
 provision the grid cannot take). `python3 scripts/discovery/run.py` checks each field against `corpus/` (quote
@@ -209,15 +209,23 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 (`GenuineConflictAt` or `Settled`) is a theorem; `--check` (CI) fails if a generated file is stale. Rules:
 
 - Write the schedule from the article text; never derive a condition from a norm's `action` string or infer a
-  missing one. A yes/no or category feature, a permission or a computed value goes into `outside` as
-  `unsupported`, and the report says it was not searched, never that it has no defect.
+  missing one. A permission or a computed value goes into `outside` as `unsupported`, and the report says it was
+  not searched, never that it has no defect.
+- Yes/no flags and small categories (MH-374) are `features` (`bool` or `enum`, each quoted from the article that
+  defines it), never measures: a rule tests them with `given` (feature, value and the words of its quote that say
+  so), takes alternatives with `or` ('kao i', 'odnosno'), and names an exception written in another provision with
+  `unless` (feature, value, the provision, its words and the **reading** that makes it an exception). Lean runs one
+  grid per feature assignment (`BihLaw.Discovery.FSchedule`), so `none` holds for every assignment and value. A
+  schedule with exceptions also runs without them (variant `noexc`): the report lists each collision an exception
+  reading removes, and the module proves the pair never collides with it (`apart_…`). Whether a clause is an
+  exception is a legal reading: quote it, and if the text does not settle it, the collision stays a candidate.
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - A raw collision is matched against `findings.json` and exported as a draft
-  (`documentation/discovery/mh-355-candidates.json`); a new one enters `findings.json` as `candidate` only
+  (`documentation/discovery/mh-374-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and
   a reading the text itself fixes (the fening holes of ZJN čl. 108 st. 1 are not candidates).
-- The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`.
+- The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`.
 
 ## Temporal scope
 

@@ -7,10 +7,10 @@
   "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
   "id": "zjn-87",
   "module": "Zjn87",
-  "title": "ZJN čl. 87 st. 2–3: procedure for low-value purchases of goods or services",
+  "title": "ZJN čl. 87 st. 2–3: procedure for low-value purchases of goods, services or works",
   "situation": {
     "name": "Purchase",
-    "doc": "A purchase of goods or services (works have the 80.000,00 KM bounds of st. 2 and are left out of the situation type, so out of both rules alike), by its estimated value and the annual estimated value of purchases of the same kind."
+    "doc": "A purchase, by its subject (goods or services, or works), its estimated value and the annual estimated value of purchases of the same kind."
   },
   "measures": [
     {
@@ -65,7 +65,38 @@
         ]
       ],
       "out": "konkurentskiZahtjev",
-      "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge"
+      "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge",
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "nabavke robe ili usluge"
+        ]
+      ],
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "radovi",
+              "za nabavku radova"
+            ]
+          ],
+          "when": [
+            [
+              "lt",
+              "value",
+              80000
+            ],
+            [
+              "lt",
+              "annual",
+              80000
+            ]
+          ],
+          "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge, odnosno 80.000,00 KM za radove."
+        }
+      ]
     },
     {
       "cite": "čl. 87 st. 3",
@@ -88,7 +119,8 @@
   ],
   "readings": [
     "Measures in whole KM, as written; 'manja od' strict, 'jednaka ili manja od' inclusive, 'nije jednaka ili veća od' strict, 'nije veća od' inclusive.",
-    "That the annual value includes the purchase (annual ≥ value) is a constraint between two measures, which the grid does not take: the search ranges over pairs that break it too. Every grid point used as a witness is checked against it by run.py (`constraints`)."
+    "That the annual value includes the purchase (annual ≥ value) is a constraint between two measures, which the grid does not take: the search ranges over pairs that break it too. Every grid point used as a witness is checked against it by run.py (`constraints`).",
+    "Goods and services are one value of the feature 'subject': st. 2 and st. 3 never tell them apart ('robe ili usluge', 'robe, usluga ili radova'); čl. 2 st. 1 tač. a defines the three kinds of contract. St. 3 names all three subjects, so it tests no feature."
   ],
   "outside": [
     {
@@ -96,12 +128,6 @@
       "quote": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
       "status": "unsupported",
       "why": "a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3"
-    },
-    {
-      "article": "čl. 87 st. 2",
-      "quote": "odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM",
-      "status": "unsupported",
-      "why": "works are a category (goods or services vs works); left out of the situation type, so out of both rules alike"
     }
   ],
   "no_domain_why": "čl. 87 names no domain of values it must cover (values from 50.000,00 KM go to čl. 14), so no gap search is run",
@@ -122,6 +148,36 @@
       "op": "ge",
       "right": "value",
       "why": "the annual estimated value of purchases of the same kind includes the purchase itself (read from 'ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou'); a constraint between two measures, which the grid does not take, so every point the search uses is checked against it here"
+    }
+  ],
+  "features": [
+    {
+      "field": "subject",
+      "kind": "enum",
+      "type": "Subject",
+      "name": "predmet nabavke",
+      "evidence": {
+        "article": "čl. 2 st. 1 tač. a",
+        "quote": "ima za cilj nabavku robe, usluga ili izvođenja radova"
+      },
+      "values": [
+        {
+          "ctor": "robaIliUsluge",
+          "label": "robe ili usluge",
+          "evidence": {
+            "article": "čl. 87 st. 2",
+            "quote": "procijenjena vrijednost nabavke robe ili usluge"
+          }
+        },
+        {
+          "ctor": "radovi",
+          "label": "radova",
+          "evidence": {
+            "article": "čl. 87 st. 2",
+            "quote": "kada je za nabavku radova"
+          }
+        }
+      ]
     }
   ]
 }
