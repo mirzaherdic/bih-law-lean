@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124,
-MH-395).
+MH-395, MH-400).
 
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
@@ -23,6 +23,8 @@ Sources:
     by line (act["decode"] = yu_font.decode), and their paragraphs are not numbered (line_paragraphs).
 
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
+The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
+points I.–XX.: roman_points_as_articles stores point I as čl. I, and PACKAGE_ITEM keeps its items in their paragraphs.
 
 Forms and lists printed after an act's last article (prilozi, obrasci, the list of medical devices) are not ingested;
 each act's notes say so. --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
@@ -58,8 +60,18 @@ RS_TOC = ("the act lists of Službeni glasnik Republike Srpske 2023–2026 (gaze
           "2026-12-16, MH-124; issues 2024/074 and 104 list no act and were not conclusive)")
 RS_LIST = "Amendments: the Fund's page (read 2026-12-16) and " + RS_TOC + " list {}."
 SPLIT = "a word the text layer splits with a space"
+HYPHEN = "a word hyphenated at a line end, which the text layer gives as 'X - Y'"
+COMPOUND = ("a compound hyphenated at a line end, which the text layer joins without its hyphen; the act writes it "
+            "with the hyphen elsewhere")
 NUMBER = "a document number the text layer breaks after a hyphen"
 HEADER = "the gazette's running header, which the text layer puts inside the paragraph"
+# Items of the FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava that fetch_act.LIST_ITEM does not know and
+# that stay in their paragraph: 'a. Pro gram …', '4.1. hematološki …', '2. Preventivni programi za odrasle' (MH-400).
+PACKAGE_ITEM = re.compile(r"^(\d{1,2}\.(\d{1,2}\.)?|[a-g]\.)\s")
+AMENDMENTS_21_09 = ("Amendments: the act lists of Službene novine FBiH 2009–2026 (gazette_toc.py --gazette fbih --match "
+                    "'OSNOVNOG PAKETA' --match 'PAKETA ZDRAVSTVENIH', read 2026-12-16, MH-400; 1 833 issues) list 21/09 "
+                    "itself and no act amending it (MH-124 found none either); six issues list no act and their PDFs "
+                    "were not conclusive (2012/072, 2018/090, 2019/059 and 061, 2022/004 and 005).")
 LAW_RS = "Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju)"
 
 
@@ -336,6 +348,135 @@ ACTS = [
                             ("da tum", "datum", "the text layer splits the word with a space")],
         "corrections": [("or - gan", "organ", "a word hyphenated at a line end and split with a space"),
                         ("pe riod", "period", SPLIT), ("stu pa", "stupa", SPLIT)],
+    },
+    {
+        "jurisdiction": "fbih",
+        "slug": "odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava",
+        "title": "Odluka o utvrđivanju osnovnog paketa zdravstvenih prava",
+        "gazette": "Službene novine Federacije BiH 21/09",
+        "published": {"issue": "21/09", "date": "2009-04-01",
+                      "source": "the gazette page's masthead ('Godina XVI – Broj 21 Srijeda, 1. 4. 2009. godine')"},
+        "law": "Zakon o zdravstvenom osiguranju (FBiH) čl. 35 st. 2",
+        "url": ZZH + "5_20251121_1132_odluka-o-utvrdjivanju-osnovnog-paketa-zdr-prava-21-09.pdf",
+        "start": "Na temelju članka 35. stavak 2. Zakona o zdravstvenom osiguranju",
+        "end": "Predsjedatelj Doma naroda Parlamenta Federacije BiH",
+        "decode": yu_font.decode,
+        "drop": [("Godina XVI – Broj 21", "2. preventivno-promotivne programe;")],
+        "line_paragraphs": True,
+        "list_item": PACKAGE_ITEM,
+        "roman_points_as_articles": "Članak",
+        "notes": [
+            "Decision of the Parliament of the Federation of BiH, on a proposal of the Government of the Federation, "
+            "under the Zakon o zdravstvenom osiguranju (FBiH; corpus/fbih/zakon-o-zdravstvenom-osiguranju) čl. 35 st. "
+            "2 (the scope of the rights of compulsory health insurance, 'osnovni paket zdravstvenih prava', with the "
+            "priority federal programmes and the most complex forms of specialist care); adopted by the Zastupnički dom "
+            "on 18 November 2008 and the Dom naroda on 19 March 2009; in force on the day after publication (point "
+            "XX). Službene novine Federacije BiH 21/09 (1. 4. 2009), pp. 1–5 (act no. 259).",
+            "Text: the gazette pages of Službene novine Federacije BiH 21/09 as posted by the Uprava za inspekcijske "
+            "poslove Županije Zapadnohercegovačke (the inspection authority of West Herzegovina Canton) on its page "
+            "'Legislativa → Inspektorat zdravstva i veterinarstva' (https://uip-zzh.com/zakoni-detaljno?id=5, read "
+            "2026-12-16). The PDF is pp. 1–13 of the issue: the decision's text on pp. 1–5 (text layer) and its "
+            "annexes on pp. 6–13 as scanned images with no text layer.",
+            "Language: the posted pages hold the Croatian version only, which is taken as the text (an official "
+            "language version as published in the gazette). The Bosnian version was read in the retyped copy the "
+            "Ministry of Health of Sarajevo Canton posts (https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/"
+            "Odluka%2520o%2520utvrdjivanju%2520Osnovnog%2520paketa%2520slnFBiH21-09.pdf, a Word document of 20 pages, "
+            "not a gazette page) and compared point by point (MH-400): the same points I.–XX., paragraphs, list items, "
+            "numbers, dates and gazette citations in every point; the differences are of language only (osigurane "
+            "osobe / osigurana lica, točka / tačka, stavak / stav, proračun / budžet, povjerenstvo / komisija, naputak / "
+            "uputstvo, kirurgija / hirurgija, obitelj / porodica), among them IV st. 2 tač. 3 'ovlaštenog liječnika' "
+            "(Bosnian 'nadležnog liječnika'), XII and XIII 'ovlašteni zavod' and 'ovlaštena ministarstva' (Bosnian "
+            "'nadležni'), IX st. 3 'Upravno vijeće' (Bosnian 'Upravni odbor'). The Bosnian copy was not used to change "
+            "any word; it confirmed each correction of a split word below.",
+            "The decision is divided into points (točka I.–XX.), not articles; each point is stored as the entry "
+            "'čl. I' … 'čl. XX' (the corpus format has no entry for a point of an act). Cite them as points: 'čl. IX' "
+            "here is točka IX. The paragraphs are not numbered; the decision cites them by position ('stavka 1. ove "
+            "točke'), and each is one entry of 'paragraphs'; numbered and lettered items ('1.', 'a.', '4.1.', 'a)', "
+            "'–') stay in their paragraph (so točka IX st. 2 holds the items '2. Preventivni programi za odrasle' and "
+            "'3. Ostali preventivni programi').",
+            "The annexes are not ingested: Prilog 1 (Lista ortopedskih i drugih pomagala koji se mogu propisivati u "
+            "okviru obveznog zdravstvenog osiguranja, with each aid's duration and the amount the insurance finances, "
+            "named in točka III st. 1 podtočka 4 and X tač. 15 as part of the decision) and Prilog 2 (the cost estimate "
+            "of the package and the missing funds by canton, točka XV st. 3) are scanned images (OCR out of scope).",
+            "The title 'TEMELJNE ODREDBE' over points I.–IV. is not recorded as their 'part': printed right under the "
+            "act's title in capitals, the splitter cannot tell it from the title; the later titles are recorded.",
+            "The gazette's masthead ('Godina XVI – Broj 21 Srijeda, 1. 4. 2009. godine', 'S A R A J E V O', 'ISSN "
+            "1512-7079'), which the text layer puts inside točka IV, is dropped.",
+            "The old gazette font draws č, ž, š, ć, đ, Č, Ž, Š on ASCII code points; decoded by yu_font.decode. The "
+            "PDF's fonts are CC-TimesRoman (regular, bold) and TimesNewRoman, not the Cyrillic YU font CirTimes "
+            "(MH-407): the page is the Latin edition, as a Croatian text must be.",
+            "Kept as published: 'i to kako sijedi' (X), '33. radiodijagnostika' with no semicolon (VIII st. 2), "
+            "'insuficijencija/ hemodijaliza' (XI, the space as the text layer has it), and XVII st. 2, which names "
+            "'Odlukom iz stavka 2. ove točke' within stavak 2 itself (the Odluka o maksimalnim iznosima neposrednog "
+            "sudjelovanja … it names; the Bosnian copy reads the same).",
+            AMENDMENTS_21_09,
+        ],
+        "append_to_previous": ["Zakona o zdravstvenom osiguranju, koriste prava", "26. godine starosti;"],
+        "corrections": [c if len(c) == 3 else (*c, SPLIT) for c in [
+            # Compounds hyphenated at a line end, which the text layer joins without the hyphen; the act writes them
+            # with it elsewhere ('stomatološko- protetske', 'preventivno-promotivnih', 'specijalističko-konsultativn…').
+            ("stomatološkoprotetsku pomoć i stomatološko- protetske", "stomatološko-protetsku pomoć i "
+             "stomatološko-protetske", COMPOUND),
+            ("javno-zdravstvenih i preventivnopromotivnih", "javno-zdravstvenih i preventivno-promotivnih", COMPOUND),
+            ("ostalih specijalističkokonsultativnih", "ostalih specijalističko-konsultativnih", COMPOUND),
+            ("preventiv - no- promotivnih", "preventivno-promotivnih", HYPHEN),
+            # Words hyphenated at a line end, which the text layer gives as 'X - Y'.
+            ("provo - đenje", "provođenje", HYPHEN), ("federal - nog", "federalnog", HYPHEN),
+            ("prioritet - nim najsloženijim", "prioritetnim najsloženijim", HYPHEN),
+            ("prio ritet ni najslo - ženiji", "prioritetni najsloženiji", HYPHEN),
+            ("zdrav - stve noj zaštiti", "zdravstvenoj zaštiti", HYPHEN),
+            ("derma - tologije", "dermatologije", HYPHEN), ("zdrav - stve ne usluge", "zdravstvene usluge", HYPHEN),
+            ("kardio - kirurgije", "kardiokirurgije", HYPHEN), ("obitelj - ske", "obiteljske", HYPHEN),
+            ("progra - mima zdravstvene", "programima zdravstvene", HYPHEN),
+            ("zdrav stve - noj", "zdravstvenoj", HYPHEN), ("nefro - patija", "nefropatija", HYPHEN),
+            ("hemodija - liza", "hemodijaliza", HYPHEN), ("veri fi - cirane", "verificirane", HYPHEN),
+            ("koordi - nirano", "koordinirano", HYPHEN), ("neo si - gu ranih", "neosiguranih", HYPHEN),
+            # Words the text layer splits with spaces.
+            ("z dravstvenom", "zdravstvenom"), ("najslože nije oblike zdra vstvene", "najsloženije oblike zdravstvene"),
+            ("terito riju", "teritoriju"), ("obavlja nje", "obavljanje"), ("Federa cije", "Federacije"), ("He rcegovine", "Hercegovine"),
+            ("nakna du", "naknadu"), ("Herceg ovine,", "Hercegovine,"),
+            ("oblic ima iz određe nih", "oblicima iz određenih"), ("te kstu", "tekstu"),
+            ("aktiv nosti", "aktivnosti"), ("rehab ilitacija (ako n ije", "rehabilitacija (ako nije"),
+            ("zdravstven a zaštita iz o blasti", "zdravstvena zaštita iz oblasti"), ("djela tnosti", "djelatnosti"),
+            ("stomato logije", "stomatologije"), ("ustano va", "ustanova"), ("OR L", "ORL"), ("os tvariti", "ostvariti"),
+            ("z aštite određenih spe cijalističkih", "zaštite određenih specijalističkih"),
+            ("progra mima zdrav - stvene zaštite i priorite tnim najsloženijim oblic ima zdrav stve ne",
+             "programima zdravstvene zaštite i prioritetnim najsloženijim oblicima zdravstvene"),
+            ("progra ma zdrav stvene", "programa zdravstvene"), ("Federaci ju Bos ne i Herceg ovine i prior itetnih",
+                                                                "Federaciju Bosne i Hercegovine i prioritetnih"),
+            ("Federacije Bosn e i Hercego vine (\" Službene novine F ede racije",
+             "Federacije Bosne i Hercegovine (\"Službene novine Federacije", SPLIT + "; a space after the opening "
+             "quotation mark removed"),
+            ("djec e", "djece"), ("kongenital ni", "kongenitalni"),
+            ("Pr ograma i munizacija pučans tva", "Programa imunizacija pučanstva"),
+            ("preve nirali najčešć i", "prevenirali najčešći"), ("Pi lot", "Pilot"), ("ja vno", "javno"),
+            ("reosi guranja Federaci je Bosn e i Her cegovine", "reosiguranja Federacije Bosne i Hercegovine"),
+            ("povjerensta va", "povjerenstava"),
+            ("na jsloženijim oblicima zdravstvene z aštite iz određe nih specijalističkih dje latnosti",
+             "najsloženijim oblicima zdravstvene zaštite iz određenih specijalističkih djelatnosti"),
+            ("imunizac ija", "imunizacija"), ("go jaznosti (savjetovan je, tera pije", "gojaznosti (savjetovanje, "
+                                                                                   "terapije"),
+            ("st omatologije", "stomatologije"), ("drugo b anjsko", "drugo banjsko"), ("ne na laze", "ne nalaze"),
+            ("te ret", "teret"), ("pr ebivalištem", "prebivalištem"),
+            ("ptič ja", "ptičja"), ("hep a ti tis", "hepatitis"), ("men in gi tis", "meningitis"),
+            ("p ertusis, poliomijeli tis", "pertusis, poliomijelitis"), ("tet a nus", "tetanus"),
+            ("dij abetes", "dijabetes"), ("kron ična", "kronična"), ("mul ti ple", "multiple"),
+            ("Prava i z stavk a 1. ove točk e financi raju s e iz sr edstava", "Prava iz stavka 1. ove točke "
+             "financiraju se iz sredstava"), ("zadnje g", "zadnjeg"),
+            ("zdra vstvene usluge utvrđene osnovnim paketom zdravstvenih prava za neosigurane", "zdravstvene usluge "
+             "utvrđene osnovnim paketom zdravstvenih prava za neosigurane"),
+            ("dj elatnosti pri marne zdr avstvene zašti te i mr ežu", "djelatnosti primarne zdravstvene zaštite i "
+             "mrežu"), ("krit eriji", "kriteriji"), ("zdravstve ne zaštite", "zdravstvene zaštite"),
+            ("za visit će", "zavisit će"), ("nač elima", "načelima"), ("sol idarnosti", "solidarnosti"),
+            ("B osne", "Bosne"), ("ra čun", "račun"), ("upla tu", "uplatu"), ("ne dostajućih", "nedostajućih"),
+            ("troškovim a", "troškovima"), ("stu pa", "stupa"),
+            ("Federacije BiH \", broj 29/97)", "Federacije BiH\", broj 29/97)", "a space before the closing "
+                                                                              "quotation mark"),
+        ]],
+        "corrections_all": [
+            ("med i cine", "medicine", "the text layer splits the word with spaces"), ("zdrav - stvene", "zdravstvene", HYPHEN),
+            ("Pro gram", "Program", SPLIT), ("pro gram", "program", SPLIT),
+        ],
     },
     {
         "jurisdiction": "state",
