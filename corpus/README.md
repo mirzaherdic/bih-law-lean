@@ -396,6 +396,50 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and a `covered` record. In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
+- Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
+  inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
+  `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,
+  `adoptee`, `adoptive parent`, `sibling`, `donee` (poklonoprimac), `executor of the will` (izvršitelj / izvršilac
+  testamenta), `testamentary witness`, `authorised person` (for the international will), `estate administrator`
+  (staratelj zaostavštine / upravitelj nasljedstva), `maintenance provider` / `maintenance recipient` (davalac /
+  primalac izdržavanja), `ancestor (predak; ustupilac)` (assignment of property in life), `creditor of the heir`,
+  `guardianship authority` (organ starateljstva), `court` (ostavinski sud; `court (judge; sudija)`), `notary` (as the
+  court's commissioner), `record-keeper (zapisničar)`, `Notary Chamber`, `Judicial Commission of Brčko District`
+  (keeper of the register of wills), `municipality` / `Brčko District` / `Republika Srpska` as heir of last resort;
+  property: `owner`, `co-owner` (suvlasnik), `joint owner` (zajednički vlasnik / zajedničar), `unit owner` (etažni
+  vlasnik), `community of unit owners`, `building manager` (upravitelj / upravnik), `possessor` (`possessor (in good
+  faith)`, `indirect possessor`, `co-possessor`, `possession helper`), `acquirer`, `finder`, `neighbour`, `builder`,
+  `servitude holder` (`servitude holder (usufructuary; plodouživalac)`, `(holder of the right of use)`, `(holder of the
+  right of residence)`), `owner of the servient property` / `owner of the dominant property`, `holder of a real
+  burden`, `holder of the building right` (nosilac prava građenja), `pledgee` / `mortgagee`, `pledgor`, `holder of the
+  land debt`, `creditor`, `debtor`; land registers and cadastre: `land register office` (with the court that keeps it:
+  zemljišnoknjižni ured, Osnovni sud Brčko distrikta), `land register clerk` (zemljišnoknjižni referent), `land register
+  judge`, `applicant` (predlagač / podnosilac zahtjeva), `registered right holder` / `right holder (imalac prava na
+  nepokretnosti)`, `cadastre authority` with its name (Republička uprava za geodetske i imovinsko-pravne poslove and
+  its `područna jedinica`; općinski organ uprave nadležan za poslove katastra; Odjeljenje za javni registar Brčko
+  distrikta), `director of the cadastre authority` (direktor Uprave), `geodetic organisation`, `licensed surveyor`,
+  `commission` (komisija za izlaganje / Vijeće za izlaganje podataka), `investor`, `contractor`, `minister`, `ministry`,
+  `government`, `court`, `notary`, `responsible person`, `any person`. A legal effect the act states ("nasljednik stiče
+  …", "služnost prestaje …", "upis ima dejstvo …") is a `definition` unless the text imposes a duty or a prohibition,
+  grants a right or power ("može", "ima pravo") or confers competence on a body. Value keys besides deadlines and fines:
+  `period_years` / `period_years_min` / `period_years_max` (prescription, dosjelost, outer limits), `period_months`,
+  `period_months_min` / `period_months_max`, `period_weeks_max`, `period_days_max`, `deadline_years_max`,
+  `deadline_months_max`, `deadline_days_min` / `deadline_days_max`, `deadline_date` (in words: "31 January of each
+  year"), `share` / `share_min` / `share_max` (a fraction as a string, "1/2"), `kinship_degree_max` ("do četvrtog
+  stepena": 4), `count` / `count_min` / `count_max` (witnesses, commission members), `notice_months`,
+  `extension_days_min`, `age_years_min`, `amount_km`, `percent` / `percent_min`, `applies_from` (an ISO date: from the
+  text, or reckoned from the `published` date in `meta.json` by "osmog dana od dana objavljivanja", the day of
+  publication not counted), the cadastre law's licence requirements `work_experience_years_min`,
+  `work_experience_months_min`, `ects_credits_min`, `study_years_min`, `count_min_first_order_licence`,
+  `count_min_second_order_licence`. The RS Zakon o zemljišnim knjigama numbers paragraphs "1.", "2." (`st. 1`,
+  `st. 2`); it and the RS Zakon o održavanju premjera i katastra zemljišta apply only in part (`meta.json`): norms are
+  extracted from the whole text and do not mark which provisions still apply; norms of the land register law naming
+  the court as keeper of the register carry a condition citing the cadastre law čl. 190–191. RS Zakon o nasljeđivanju
+  čl. 12 st. 3 is quoted in the 1/09 wording, its norms carrying the doubt of the Ispravka 55/09 (MH-399).
+  Articles kept with no text whose repeal `meta.json` records under `repealed` (Brčko Zakon o registru zemljišta
+  čl. 161–224, RS Zakon o održavanju premjera čl. 6, 7) need no norm (`check_norms.py`, MH-131). Leads noticed while reading:
+  `documentation/leads/mh-137-property.md`. The RS Zakon o stvarnim pravima and Zakon o premjeru i katastru
+  nepokretnosti were left for after their re-recording in Cyrillic (MH-412, MH-413).
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
