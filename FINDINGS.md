@@ -1081,7 +1081,7 @@ The law distinguishes the list each obliged entity draws up under FIU and superv
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **34** · reference to a deleted provision: **7** · repeated word: **6**
+Total: broken reference to another act: **1** · broken internal reference: **38** · reference to a deleted provision: **7** · repeated word: **6**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1184,6 +1184,15 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00044 (probable, broken internal reference) čl. 92: “članom 71. stav 8. tačka 2. ovog zakona” → čl. 71 st. 8. rs/zakon-o-bankama-republike-srpske čl. 71 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske.lint_00044`
+
+### corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju
+
+broken internal reference: 4
+
+- LINT-00049 (probable, broken internal reference) čl. 44: “stava 12. ovog člana” → čl. 44 st. 12. rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 44 has 10 paragraph(s) (numbered 1 to 10). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00049`
+- LINT-00050 (probable, broken internal reference) čl. 71: “člana 28. stav 6. ovog zakona” → čl. 28 st. 6. rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 28 has 3 paragraph(s) (numbered 1 to 3). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00050`
+- LINT-00051 (probable, broken internal reference) čl. 115: “(član 28. stav 6)” → čl. 28 st. 6. rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 28 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00051`
+- LINT-00052 (probable, broken internal reference) čl. 115: “(član 44. stav 11)” → čl. 44 st. 11. rs/zakon-o-obaveznom-zdravstvenom-osiguranju čl. 44 has 10 paragraph(s) (numbered 1 to 10). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju.lint_00052`
 
 ### corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju
 
