@@ -9,7 +9,7 @@ conclusion can be traced back to the official text.
 4. **Formalization**: a Lean theorem proving the conflict between the formal versions
    (`BihLaw/Findings/<Id>.lean`, the finding stays `candidate` with `lean` set), or a rejection with its reason.
 5. **Cross-check**: a second formalization made independently, in another session that has not seen the
-   first, proves it too (`BihLaw/Findings/<Id>CrossCheck.lean`, status `certified`). See "Cross-check".
+   first, proves it too (also for the defect kinds with a proof predicate, "Defects other than conflicts") (`BihLaw/Findings/<Id>CrossCheck.lean`, status `certified`). See "Cross-check".
 
 ## What counts as a conflict
 
@@ -271,6 +271,23 @@ formalizations made independently** both prove it.
    - The two differ on a reading the text leaves open (a real dispute rather than an error): the
      finding stays `candidate`, both readings described in `explanation`.
 
+**Dead rules and impossible duties (MH-357).** The same steps, with the claim taken from the finding's `defect`
+(`cross_check_issue.py` prints its fields; never the `explanation`) and the predicate of the kind instead of
+`GenuineConflict`.
+
+- *What the second session formalizes blind*: the rule's (the duty's) conditions as the article and the
+  definitions and scope articles it relies on write them, its exceptions, the situation type, and for an
+  impossible duty what complying means and every provision that makes it impossible in the situation (the
+  article that issues a document, a time limit, a prerequisite), each quoted. It proves `defect : DeadRule n`
+  or `defect : ImpossibleDuty n` in `BihLaw/Findings/<Id>CrossCheck.lean`.
+- *What must agree*: the same conditions (the same scope, definitions, exceptions and thresholds, and the same
+  reading of 'i' against 'ili' and of which person each condition binds); for an impossible duty also the same
+  compliance condition, the same provisions that make it impossible, and the same **witness situation class**:
+  both witnesses are cases of `defect.situation`, and each module's witness falls under the other's
+  `applies`. A difference is resolved as for conflicts. If either module shows the conditions can hold together,
+  or a complying conduct in the situation, the finding goes back to `candidate` or becomes `rejected` (with that
+  theorem, `¬ DeadRule`/`¬ ImpossibleDuty`, where it is proved).
+
 The twelve findings certified before this rule (MH-260) were cross-checked in MH-265, MH-266 and
 MH-267 (ten certified, BIH-0022 and BIH-0029 back to candidate); the transitional `UNCHECKED` list
 of `scripts/check_findings.py` was removed with the last of them.
@@ -378,14 +395,39 @@ How they are recorded (`scripts/check_findings.py` enforces it):
 | `definition_defect` | `term` (verbatim in one of the definitions' quotes), `definition_norms` (a list), `failure` (`unsatisfiable` or `indeterminate`), `why` |
 | `inverted_rule` | `purpose_norm`, `purpose` (verbatim in its quote), `rule_norm`, `situation`, `why_inverted` |
 
-- **Candidate only.** These kinds have no Lean proof predicate and no cross-check contract yet, so a finding of
-  these kinds is `candidate` or `rejected`, has no `lean`, and is never `certified`; `scripts/cross_check_issue.py`
-  refuses them. A kind becomes certifiable only when (1) its predicate is defined in `BihLaw/` (for example
-  `DeadRule n := ∀ s, ¬ n.scope s`) with fictional positive and repaired controls, (2) this file describes its
-  cross-check (what the second session formalizes blind, what must agree), and (3) it is added to
-  `PROOF_PREDICATE` in `scripts/check_findings.py`. There is no catch-all: a defect that fits none of the kinds is
-  not recorded as one. `competence` and `other` (kept for old findings; do not use it for new ones) are candidate
-  only too.
+- **Proof predicates (MH-357).** `dead_rule` and `impossible_duty` can be proved and certified like conflicts;
+  `gap`, `definition_defect` and `inverted_rule` are still **candidate only** (no `lean`, never `certified`, and
+  `scripts/cross_check_issue.py` refuses them). A kind becomes certifiable only when (1) its predicate is defined in
+  `BihLaw/` with fictional positive and repaired controls, (2) "Cross-check" below describes what the second session
+  formalizes blind and what must agree, and (3) it is added to `PROOF_PREDICATE` in `scripts/check_findings.py`.
+  There is no catch-all: a defect that fits none of the kinds is not recorded as one. `competence` and `other` (kept
+  for old findings; do not use it for new ones) are candidate only too.
+- **Formalizing a dead rule or an impossible duty** (`BihLaw/Defects.lean`): one module per finding as for a
+  conflict (`BihLaw/Findings/<Id>.lean`), the norm written as a `Norm` following "Formalizing a candidate" (every
+  condition of the article and the definitions and scope articles it relies on, quoted in a doc comment), and a
+  theorem `defect : DeadRule n` or `defect : ImpossibleDuty n`; `check_findings.py` requires the theorem (and
+  the cross-check's) to conclude the kind's predicate, and only a rejected finding's to conclude its negation.
+  - `DeadRule n := ∀ s, ¬ n.scope s`, on the article's **own** conditions. Exceptions do not count: a rule that
+    only exceptions empty out is not a dead rule (`deadRule_exceptions`). Read whether the conditions are joined
+    ('i', 'koje', a relative clause) or listed as alternatives ('ili', a list of points one of which suffices)
+    before encoding them: that reading decides the finding. An open term in `scope` can never be what kills the
+    rule (`Holds` cannot be refuted): the proof must come from the formal conditions alone (`deadRule_of_formal`),
+    and a rule that is dead only if a body determines a term one way stays a candidate.
+  - `ImpossibleDuty n := ∃ s, ImpossibleDutyAt n s`: the duty **governs** `s` (`n.applies`, exceptions included:
+    a situation an exception removes is no witness) and no conduct meets its `compliant s c`. `compliant` must
+    say what the duty asks **and** what the legal order makes possible in `s` (a certificate can be enclosed only
+    if it exists, and the article that issues it says when), each from a provision read and quoted; a compliance
+    condition that is false by fiat proves nothing. An open term in `scope` stays a hypothesis, as in
+    `GenuineConflict` (`impossibleDuty_of_determined`, `Determined [t] w`, listed in `open_terms`); an open term
+    in the compliance condition ('u razumnom roku') cannot be refuted, so such a candidate stays a candidate. A
+    permission is never an impossible duty, and a duty that is merely costly or slow is not one.
+  - An impossible duty clashes with every other duty governing the same situation (`ImpossibleDutyAt.clash`):
+    record it once, as `impossible_duty` of that norm, not as `duty_conflict`s with arbitrary partners.
+  - Reject a candidate with a theorem where you can: `¬ DeadRule n` (`not_deadRule_of_scope`, a situation that
+    meets the conditions) or `¬ ImpossibleDuty n` (`not_impossibleDuty_of_meetable`).
+  - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
+    only after the entry it must be enclosed for) and their repaired versions not defective;
+    `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
 - `scripts/schema/fixtures/defect_kinds.json` has one fictional finding of each kind;
   `scripts/schema/test_findings_schema.py` shows each passes and that a missing scope or evidence field fails.
 - **Definition circles** (MH-349): `python3 scripts/corpus/definitions.py [ACT_DIR …]` lists a domain's definitions

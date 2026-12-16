@@ -4,9 +4,10 @@
   cross_check_issue.py BIH-0007 BIH-0008 … > /tmp/body.md
   queue.py add --title "Cross-check: BIH-0007, BIH-0008" --body-file /tmp/body.md
 
-The body gives each finding's one-sentence claim (its title) and the articles it cites, with their
-corpus folders. It leaves out the explanation and the first Lean module on purpose: the cross-check
-session writes its own formalization without seeing them.
+The body gives each finding's one-sentence claim (its title), for a defect kind with a proof predicate
+(`dead_rule`, `impossible_duty`, MH-357) the claim's fields from `defect` and the predicate to prove, and the
+articles it cites, with their corpus folders. It leaves out the explanation and the first Lean module on
+purpose: the cross-check session writes its own formalization without seeing them.
 """
 import json
 import re
@@ -33,11 +34,29 @@ def folder(jurisdiction: str, act: str, dirs: dict[tuple[str, str], str]) -> str
     return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
 
 
-def body(ids: list[str]) -> str:
-    findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
+# what the second formalization proves, by kind (scripts/check_findings.py PROOF_PREDICATE)
+GOAL = {"duty_conflict": "the conflict (`conflict : GenuineConflict a b`)",
+        "permission_conflict": "the conflict (`conflict : GenuineConflict a b`)",
+        "dead_rule": "the dead rule (`defect : DeadRule n`)",
+        "impossible_duty": "the impossible duty (`defect : ImpossibleDuty n`)"}
+
+
+def claim_lines(f: dict) -> list[str]:
+    """A defect kind's claim, field by field from `defect` (never from the explanation)."""
+    if "defect" not in f:
+        return []
+    from render_report import defect_lines
+    return ["Claim in detail (the finding's `defect`):", ""] + defect_lines(f)
+
+
+def body(ids: list[str], findings: dict | None = None) -> str:
+    """The issue body for `ids`; `findings` (id -> finding) defaults to findings/findings.json."""
+    if findings is None:
+        findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
     dirs = corpus_dirs()
     out = ["Second, independent formalization of the findings below (`docs/method.md`, \"Cross-check\"). "
-           "A finding is `certified` only when two formalizations made independently both prove the conflict.", "",
+           "A finding is `certified` only when two formalizations made independently both prove it (the conflict, "
+           "or for a dead rule or an impossible duty the defect).", "",
            "**Do not open the first formalization before your own builds**: not `BihLaw/Findings/<Id>.lean`, not "
            "the finding's `explanation` or `explanation_bs` in `findings/findings.json`, not its entry in "
            "`FINDINGS.md`, and not the PR or `docs/progress.md` line of the issue that proved it. Work from the "
@@ -45,7 +64,8 @@ def body(ids: list[str]) -> str:
            "they rely on, in `corpus/`).", ""]
     for i in ids:
         f = findings[i]
-        out += [f"### {i}", "", f"Claim: {f['title']}", f"Kind: {f['kind'].replace('_', ' ')}", "", "Articles:"]
+        out += [f"### {i}", "", f"Claim: {f['title']}", f"Kind: {f['kind'].replace('_', ' ')}",
+                f"Prove: {GOAL.get(f['kind'], 'the claim')}", ""] + claim_lines(f) + ["Articles:"]
         acts: dict[tuple[str, str, str], list[str]] = {}
         for n in f["norms"]:
             articles = acts.setdefault((n["jurisdiction"], n["act"], n["gazette"]), [])
@@ -57,11 +77,13 @@ def body(ids: list[str]) -> str:
     out += ["### Steps", "",
             "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
             "`BihLaw.Findings.<Id>CrossCheck`, imported from `BihLaw/Findings.lean`) following \"Formalizing a "
-            "candidate\" in `docs/method.md`, and prove the conflict. Commit it before step 2.",
-            "2. Only then open the first module and the explanation, and compare: both must prove the conflict, "
-            "and their `applies` must cover the same legal conditions. Write every difference in the finding's "
-            "`explanation`.",
-            "3. If both prove it and no condition one of them leaves out removes the conflict: set "
+            "candidate\" in `docs/method.md` (for a dead rule or an impossible duty also \"Defects other than "
+            "conflicts\"), and prove what each finding's \"Prove\" line says. Commit it before step 2.",
+            "2. Only then open the first module and the explanation, and compare: both must prove it, and their "
+            "`applies` must cover the same legal conditions (for an impossible duty also the same compliance "
+            "condition and witness situation class; `docs/method.md` \"Cross-check\"). Write every difference in "
+            "the finding's `explanation`.",
+            "3. If both prove it and no condition one of them leaves out removes it: set "
             "`lean.cross_check` (`module`, `theorem`, `issue`) and status `certified`. Otherwise set it back to "
             "`candidate` (doubt written in `explanation`) or `rejected` with the reason.",
             "4. Run the deliver skill's \"Check\" step.", "",
