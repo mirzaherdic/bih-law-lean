@@ -13,5 +13,7 @@
   {"op": "replace", "by": "61/06 čl. 5", "article": "čl. 21", "paragraph": 1, "expect": "Komisija, uz saglasnost Vlade Federacije, donosi pravila o:",
    "old": "\n- sjednicama i broju članova Komisije koji će razmatrati zahtjev;\n",
    "new": "\n- sjednicama i broju članova Komisije koji će razmatrati zahtjev;\n- utvrđuje način donošenja odluka komisije kada odlučuje u slučajevima predviđenim članom 5. stav 4.\n",
-   "inserts": ["- utvrđuje način donošenja odluka komisije kada odlučuje u slučajevima predviđenim članom 5. stav 4."]}
+   "inserts": ["- utvrđuje način donošenja odluka komisije kada odlučuje u slučajevima predviđenim članom 5. stav 4."],
+   "renumber": {"clause": "Dosadašnje alineje 3., 4., 5. i 6. u članu 21. u stavu 1. postaju alineje 4., 5., 6. i 7.",
+                "unit": "indent", "paragraph": 1, "from": [3, 4, 5, 6], "to": [4, 5, 6, 7]}}
 ]

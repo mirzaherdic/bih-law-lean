@@ -343,6 +343,10 @@ class Linter:
         # every reference that resolved to an article with text: (citing act, citing article, quote, target act,
         # target article, cited paragraph or None); scripts/lint/amendment.py follows them across an amendment (MH-353)
         self.refs: list[tuple] = []
+        # every point or indent such a reference names in a regularly labelled list: (citing act, citing article,
+        # quote, target act, target article, paragraph, kind "number"/"letter"/"indent", label); amendment.py follows
+        # them across an amendment as it follows paragraphs (MH-365)
+        self.item_refs: list[tuple] = []
 
     def external(self, act: Act, lat: str, end: int) -> tuple[Act, int] | None:
         """The corpus act whose title follows a chain, in the same legal order, matched exactly up to the end of
@@ -667,6 +671,7 @@ class Linter:
         self.points_log.append(f"{act.rel} {citing}: {para[ch.start:ch.end]!r} -> {target_act.rel} {ident} st. {n} "
                                f"{kind} {grp.items} in {it.labels}")
         by_position = "par" in g and not t.numbered  # "stav 2" read as the 2nd entry of an unnumbered article
+        self.item_refs += [(act.rel, citing, quote, target_act.rel, ident, n, kind, x) for x in grp.items]
         return [self.entry(act, citing, quote, category, target_act, ident, n, anchor, (kind, x, by_position), how,
                            note) for x in grp.items if x not in it.labels]
 
