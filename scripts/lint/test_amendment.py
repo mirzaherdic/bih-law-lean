@@ -1,6 +1,6 @@
-"""Tests of the amendment regression lint (scripts/lint/amendment.py, MH-353) on the fictional act in
+"""Tests of the amendment regression lint (scripts/lint/amendment.py, MH-353, MH-365) on the fictional acts in
 fixtures/amendment: an amendment that leaves stale references, the same amendment corrected, an instruction that
-misses its target, and undoing edits (amend.invert)."""
+misses its target, undoing edits (amend.invert), and points, indents and renumbering clauses (articles-items.jsonl)."""
 import copy
 import io
 import json
@@ -18,12 +18,12 @@ import amendment  # noqa: E402
 FIX = HERE / "fixtures" / "amendment"
 
 
-def report(edits: str | list, tmp: Path | None = None) -> dict:
+def report(edits: str | list, tmp: Path | None = None, base: str = "articles.jsonl") -> dict:
     if isinstance(edits, list):
         path = tmp / "edits.json"
         path.write_text(json.dumps(edits, ensure_ascii=False), encoding="utf8")
         edits = str(path)
-    args = amendment.argparse.Namespace(act=None, base=str(FIX / "articles.jsonl"), meta=str(FIX / "meta.json"),
+    args = amendment.argparse.Namespace(act=None, base=str(FIX / base), meta=str(FIX / "meta.json"),
                                         edits=edits, rel="fixture/zakon-o-probnoj-dozvoli", pilot=None, json=None)
     return amendment.run(args, [])[1]
 
@@ -72,6 +72,64 @@ class Regression(unittest.TestCase):
                     report([edit], Path(tmp))
                 self.assertIn("misses its target", str(e.exception))
                 self.assertIn(why, str(e.exception))
+
+
+class Items(unittest.TestCase):
+    """Points, indents and renumbering clauses (MH-365): čl. 1 st. 1 lists points a) to c), st. 2 two indents; čl. 2
+    cites "stav 1. tačka c)", čl. 3 "stav 2. alineja 2.", čl. 5 "člana 4. stav 3."."""
+
+    def items(self, name: str) -> dict:
+        return report(str(FIX / name), base="articles-items.jsonl")
+
+    def test_stale(self):
+        data = self.items("edits-items-stale.json")
+        self.assertEqual(ids(data["new"]), [("shifted_ref", "čl. 2", "čl. 1 st. 1 tač. c"),
+                                            ("shifted_ref", "čl. 3", "čl. 1 st. 2 al. 2"),
+                                            ("shifted_ref", "čl. 5", "čl. 4 st. 3")])
+        self.assertEqual({d["target"]: d["now"] for d in data["new"]},
+                         {"čl. 1 st. 1 tač. c": "d", "čl. 1 st. 2 al. 2": "3", "čl. 4 st. 3": 4})
+        self.assertTrue(all(d["kind"] == "stale" for d in data["new"]))
+        point, para = data["renumbering"]
+        self.assertTrue(point["agrees"])
+        self.assertEqual(point["computed"], {"b": "c", "c": "d"})
+        self.assertFalse(para["agrees"])   # the clause says st. 4 and 5; the text is at st. 3 and 4
+        self.assertEqual(para["computed"], {"2": "3", "3": "4"})
+        self.assertIn("2 → 4: the text of 2 before is 3 after, not 4", para["problems"])
+        # the indents moved, and no clause says so
+        self.assertEqual(data["unstated_shifts"], [{"article": "čl. 1", "unit": "indent", "paragraph": 2,
+                                                    "from": ["1", "2"], "to": ["2", "3"]}])
+
+    def test_fixed(self):
+        data = self.items("edits-items-fixed.json")
+        self.assertEqual(data["new"], [])
+        self.assertEqual(len(data["renumbering"]), 3)
+        self.assertTrue(all(c["agrees"] for c in data["renumbering"]))
+        self.assertEqual(data["unstated_shifts"], [])
+
+    def test_closing_punctuation(self):
+        # appending a point turns the last point's "." into ";": the point is still the same text
+        lead, kind, texts = amendment.item_texts("1. Zahtjev sadrži:\na) ime;\nb) adresu; i\nc) predmet.")
+        self.assertEqual((lead, kind), ("Zahtjev sadrži:", "letter"))
+        self.assertEqual(texts, {"a": "ime", "b": "adresu", "c": "predmet"})
+        self.assertEqual(amendment.item_texts("Bez liste.")[1], None)
+
+    def test_clause_cannot_be_checked(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            data = report([{"op": "replace", "by": "Nacrt čl. 1", "article": "čl. 1", "paragraph": 1,
+                            "old": "c) predmet zahtjeva.", "new": "c) predmet i razlog zahtjeva.",
+                            "renumber": {"unit": "point", "paragraph": 1, "from": ["c"], "to": ["d"]}}],
+                          Path(tmp), base="articles-items.jsonl")
+        (note,) = data["renumbering"]
+        self.assertFalse(note["agrees"])
+        self.assertIn("cannot be checked", note["problems"][0])
+
+    def test_malformed_note(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaisesRegex(SystemExit, "renumber note needs"):
+                report([{"op": "replace", "by": "Nacrt čl. 1", "article": "čl. 4", "old": "30 dana", "new": "20 dana",
+                         "renumber": {"unit": "stav", "from": [2], "to": [3]}}], Path(tmp), base="articles-items.jsonl")
 
 
 class Invert(unittest.TestCase):

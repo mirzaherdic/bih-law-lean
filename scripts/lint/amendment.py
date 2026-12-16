@@ -22,8 +22,9 @@ citing act, citing article, target, quote; a defect whose quote changed but whos
 - new: only after the amendment. "stale" when the citing article was not edited: an unedited reference the
   amendment broke (it deleted or renumbered what the reference names); "in edited text" otherwise. Besides the
   linter's categories, shifted_ref (probable): a reference printed alike before and after to "st. N" of an article
-  whose st. N before is, word for word, st. M (M ≠ N) after: it still resolves, but probably to the wrong paragraph
-  (paragraphs only; points and indents are not followed);
+  whose st. N before is, word for word, st. M (M ≠ N) after: it still resolves, but probably to the wrong paragraph;
+  and so for a point or indent ("st. 3 tačka l)", "alineja 2") of a paragraph whose lead-in the amendment kept, whose
+  item text (its label and closing ";", "." or "i" aside) moved to another label (MH-365);
 - persisting: in both texts;
 - resolved: only before;
 - unresolved: chains the linter could not resolve (not defects; compared the same way, listed by count).
@@ -32,6 +33,22 @@ Since both texts go through the same parser in one run, a difference is a differ
 In the first form, the defects found after are also compared with findings/lint.json: a difference there comes from
 the parser or the corpus having changed since the entries were recorded, not from legislation, and is listed apart.
 Nothing is written to corpus/ or findings/; --json writes the report there.
+
+Renumbering clauses (MH-365): an amending act often states the shift itself ("Dosadašnji st. 3., 4. i 5. postaju
+st. 4., 5. i 6.", "Dosadašnja tačka l) postaje tačka m)", "Dosadašnje alineje 3. i 4. postaju alineje 4. i 5."). Such a
+clause is data, written on the edit that carries it out as a note amend.py does not apply:
+
+  "renumber": {"clause": "Dosadašnji st. 3., 4. i 5. postaju st. 4., 5. i 6.", "article": "čl. 1",
+               "unit": "paragraph", "from": [3, 4, 5], "to": [4, 5, 6]}
+  "renumber": {"clause": "…", "article": "čl. 60", "unit": "point", "paragraph": 3, "from": ["l"], "to": ["m"]}
+
+("unit": "paragraph", "point" or "indent"; "paragraph" is the paragraph's number before the amendment, and may be left
+out for an article of one paragraph; "article" defaults to the edit's; a list of such notes is allowed.) The report
+compares each with the shift the tool computes from the two texts: where the unit's text before the amendment is,
+word for word (printed number or label aside), after it. A clause agrees, disagrees (the text is at another number),
+or cannot be checked (the text is gone or changed). Shifts the tool computes in an edited article that no clause
+states are listed apart, as facts, not as defects: whether an amending act must state a renumbering is a drafting
+rule the report does not decide.
 
 Dates: a defect list belongs to a text, not to a day. PILOT.json may give "dates": the base act's and the amendment's
 publication, entry into force and start of application, each {"date": "YYYY-MM-DD", "evidence": "…"} or absent. An
@@ -126,9 +143,9 @@ def snapshots(args) -> tuple[str, dict, list[dict], list[dict], list[dict], list
 
 
 def lint_snapshot(rel: str, meta: dict, entries: list[dict], edits: list[dict] | None,
-                  corpus: list) -> tuple[list[dict], list[str], list[tuple]]:
+                  corpus: list) -> tuple[list[dict], list[str], list[tuple], list[tuple]]:
     """The defects of the act as these entries, and of the acts of its legal order that cite it; its unresolved
-    chains; and the references into it that resolved."""
+    chains; the references into it that resolved; and the points and indents they name."""
     act = lint.Act.from_data(rel, meta, entries, edits)
     acts = [a for a in corpus if a.rel != rel] + [act]
     linter = lint.Linter(acts)
@@ -143,18 +160,78 @@ def lint_snapshot(rel: str, meta: dict, entries: list[dict], edits: list[dict] |
             out.append(h)
     unresolved = [u for u in linter.unresolved if u.startswith(rel + " ")]
     refs = [r for r in linter.refs if r[3] == rel]
-    return out, unresolved, refs
+    items = [r for r in linter.item_refs if r[3] == rel]
+    return out, unresolved, refs, items
 
 
-LABEL = re.compile(r"^\(\d+\)\s*")
+LABEL = re.compile(r"^(?:\(\d+\)|\d+\.)\s*")
+ITEM_LABEL = {"indent": re.compile(r"^\s*[„“\"]?[-–—•]\s*"), "number": re.compile(r"^\s*[„“\"]?\(?\d+[).]\s*"),
+              "letter": re.compile(r"^\s*[„“\"]?\(?[^\W\d_]{1,2}[).]\s*")}
+
+
+def item_end(text: str) -> str:
+    """An item's text without its closing ";", "." or "," and a trailing "i" / "ili" / "te" ("b) adresu; i")."""
+    while True:
+        text = text.rstrip(" \n\t;.,")
+        words = text.rsplit(" ", 1)
+        if len(words) == 2 and words[1] in ("i", "ili", "te"):
+            text = words[0]
+        else:
+            return text
 
 
 def paragraphs(entries: list[dict]) -> dict[str, list[str]]:
-    """Each article's paragraphs, without a printed number "(3)", which an amendment renumbers."""
+    """Each article's paragraphs, without a printed number "(3)" or "3.", which an amendment renumbers."""
     return {e["article"]: [LABEL.sub("", p) for p in e["paragraphs"]] for e in entries}
 
 
-def shifted(refs_before: list[tuple], refs_after: list[tuple], before: list[dict], after: list[dict]) -> list[dict]:
+def item_texts(paragraph: str) -> tuple[str, str | None, dict[str, str]]:
+    """(lead-in, kind, {label: text}) of a paragraph's top-level list items as the linter reads them (run.items_of:
+    regularly labelled, "number", "letter" or "indent" by position "1", "2", …); the lead-in is the first line without
+    its printed number; an item's text is its line(s) without the label and without the closing ";", ".", "," or a
+    trailing "i" / "ili" / "te", which an amendment adding an item after it changes. kind None: no usable list."""
+    lines = [ln for ln in paragraph.split("\n") if ln.strip()]
+    lead = LABEL.sub("", lines[0]).strip() if lines else ""
+    its = lint.items_of(paragraph)
+    if its.kind is None:
+        return lead, None, {}
+    top, out = None, []
+    for ln in lines[1:]:
+        st = lint.item_style(ln)
+        top = top or (st[0] if st else None)
+        if st and st[0] == top:
+            out.append(ITEM_LABEL[its.kind].sub("", ln, count=1))
+        elif out:
+            out[-1] += "\n" + ln   # a sub-item, or a line of the item above
+    if len(out) != len(its.labels):
+        return lead, None, {}
+    return lead, its.kind, {lab: item_end(" ".join(t.split())) for lab, t in zip(its.labels, out)}
+
+
+def same_paragraph(old: list[str], new: list[str], n: int) -> int | None:
+    """The paragraph after the amendment that is st. n before it, for its list items: st. n itself when its lead-in
+    is unchanged, else the one paragraph with that lead-in (None: none or several)."""
+    lead = item_texts(old[n - 1])[0]
+    if n <= len(new) and item_texts(new[n - 1])[0] == lead:
+        return n
+    found = [k for k, p in enumerate(new, 1) if item_texts(p)[0] == lead]
+    return found[0] if len(found) == 1 else None
+
+
+def moves(old: dict[str, str], new: dict[str, str]) -> dict[str, str | None]:
+    """For each label before, the label whose text after is word for word its text before (None: gone or changed;
+    texts printed twice are left out)."""
+    out = {}
+    for lab, text in old.items():
+        if list(old.values()).count(text) != 1:
+            continue
+        found = [k for k, t in new.items() if t == text]
+        out[lab] = found[0] if len(found) == 1 else None
+    return out
+
+
+def shifted(refs_before: list[tuple], refs_after: list[tuple], before: list[dict], after: list[dict],
+            items_before: list[tuple] = (), items_after: list[tuple] = ()) -> list[dict]:
     """References printed alike before and after (the amendment did not touch them) to a paragraph whose text the
     amendment moved: before, st. N of the article was this text; after, st. N is other text and this text is st. M.
     Such a reference still resolves, so the existence lint cannot see it; it probably should now read st. M."""
@@ -177,7 +254,116 @@ def shifted(refs_before: list[tuple], refs_after: list[tuple], before: list[dict
                         "evidence": f"{tart} st. {n} before the amendment is st. {moved[0]} after it; the reference, "
                                     f"printed alike before and after, still names st. {n}, which now reads "
                                     f"{new[n - 1][:60]!r}."})
+    raw_b = {e["article"]: e["paragraphs"] for e in before}
+    raw_a = {e["article"]: e["paragraphs"] for e in after}
+    kept, seen = Counter(items_after), set()
+    for r in items_before:
+        cact, cart, quote, tact, tart, n, kind, label = r
+        if not kept[r] or r in seen:
+            continue
+        seen.add(r)
+        old, new = raw_b.get(tart, []), raw_a.get(tart, [])
+        if not 1 <= n <= len(old) or same_paragraph(old, new, n) != n:
+            continue   # the paragraph itself moved or lost its lead-in: the paragraph comparison above covers it
+        _, kb, ib = item_texts(old[n - 1])
+        _, ka, ia = item_texts(new[n - 1])
+        if kb != kind or ka != kind or label not in ib or ia.get(label) == ib[label]:
+            continue
+        now = moves(ib, ia).get(label)
+        if now is None or now == label:
+            continue
+        word = "al." if kind == "indent" else "tač."
+        out.append({"category": "shifted_ref", "act": cact, "article": cart, "quote": quote,
+                    "target": f"{tart} st. {n} {word} {label}", "target_act": tact, "target_article": tart,
+                    "target_paragraph": n, "target_item": [kind, label], "now": now, "certainty": "probable",
+                    "evidence": f"{tart} st. {n} {word} {label} before the amendment is {word} {now} after it; the "
+                                f"reference, printed alike before and after, still names {word} {label}, which now "
+                                f"reads {ia.get(label, '(nothing)')[:60]!r}."})
     return out
+
+
+UNITS = ("paragraph", "point", "indent")
+
+
+def renumber_notes(edits: list[dict]) -> list[dict]:
+    """The renumbering clauses written on the edits ("renumber"), checked for form; each with the edit's "by"."""
+    out = []
+    for number, e in enumerate(edits, 1):
+        notes = e.get("renumber", [])
+        for note in notes if isinstance(notes, list) else [notes]:
+            art = e.get("article")
+            art = note.get("article", art["article"] if isinstance(art, dict) else art)
+            frm, to = note.get("from"), note.get("to")
+            if note.get("unit") not in UNITS or not art or art == "*" or not isinstance(frm, list) or \
+                    not isinstance(to, list) or len(frm) != len(to) or not frm:
+                raise SystemExit(f"edit {number} ({e.get('by', '?')}): a renumber note needs 'unit' "
+                                 f"({', '.join(UNITS)}), an 'article', and 'from' and 'to' lists of one length")
+            out.append({"by": e.get("by", "?"), "clause": note.get("clause", ""), "article": art, "unit": note["unit"],
+                        "paragraph": note.get("paragraph"), "from": [str(x) for x in frm], "to": [str(x) for x in to]})
+    return out
+
+
+def computed_shifts(before: list[dict], after: list[dict], arts: set[str]) -> dict[tuple, dict[str, str | None]]:
+    """{(article, unit, paragraph before or None): {number or label before: number or label after, or None}} for
+    the paragraphs of these articles and the list items of their paragraphs: where each unit's text before the
+    amendment is, word for word, after it (run on the edited articles)."""
+    pb, pa = paragraphs(before), paragraphs(after)
+    raw_b = {e["article"]: e["paragraphs"] for e in before}
+    raw_a = {e["article"]: e["paragraphs"] for e in after}
+    out = {}
+    for art in sorted(arts):
+        if art not in pb or art not in pa:
+            continue
+        out[(art, "paragraph", None)] = moves({str(k): t for k, t in enumerate(pb[art], 1)},
+                                              {str(k): t for k, t in enumerate(pa[art], 1)})
+        for n in range(1, len(raw_b[art]) + 1):
+            m = same_paragraph(raw_b[art], raw_a[art], n)
+            _, kb, ib = item_texts(raw_b[art][n - 1])
+            if m is None or kb is None:
+                continue
+            _, ka, ia = item_texts(raw_a[art][m - 1])
+            if ka == kb:
+                out[(art, "indent" if kb == "indent" else "point", n)] = moves(ib, ia)
+    return out
+
+
+def renumbering(before: list[dict], after: list[dict], edits: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(each renumbering clause compared with the computed shift, the computed shifts no clause states)."""
+    notes = renumber_notes(edits)
+    arts = {a for a in lint.edited_articles(edits) if a != "*"} | {n["article"] for n in notes}
+    shifts = computed_shifts(before, after, arts)
+    stated = set()
+    for note in notes:
+        par = note["paragraph"]
+        if note["unit"] != "paragraph" and par is None:
+            paras = next((e["paragraphs"] for e in before if e["article"] == note["article"]), [])
+            par = 1 if len(paras) == 1 else None
+        key = (note["article"], note["unit"], None if note["unit"] == "paragraph" else par)
+        got = shifts.get(key)
+        problems = []
+        if got is None:
+            problems.append(f"{note['article']}" + (f" st. {par}" if par else "") + f" has no {note['unit']}s the "
+                            "tool can follow on both sides (no such article or paragraph, or no regular list)")
+            got = {}
+        for f, t in zip(note["from"], note["to"]):
+            stated.add(key + (f,))
+            if f not in got:
+                problems.append(f"{f} → {t}: no {note['unit']} {f} before, or its text is printed twice")
+            elif got[f] is None:
+                problems.append(f"{f} → {t}: cannot be checked, the text of {f} before is not found word for word "
+                                f"after (changed or deleted)")
+            elif got[f] != t:
+                problems.append(f"{f} → {t}: the text of {f} before is {got[f]} after, not {t}")
+        note["computed"] = {f: got.get(f) for f in note["from"]}
+        note["agrees"] = not problems
+        note["problems"] = problems
+    unstated = []
+    for (art, unit, par), got in sorted(shifts.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[0][2] or 0)):
+        moved = [(f, t) for f, t in got.items() if t is not None and t != f and (art, unit, par, f) not in stated]
+        if moved:
+            unstated.append({"article": art, "unit": unit, "paragraph": par, "from": [f for f, _ in moved],
+                             "to": [t for _, t in moved]})
+    return notes, unstated
 
 
 def causes(d: dict, rel: str, edits: list[dict]) -> list[str]:
@@ -217,9 +403,10 @@ def show(d: dict) -> str:
 
 def report(rel: str, log: list[str], edits: list[dict], texts: tuple, before: tuple, after: tuple,
            recorded: list[dict] | None, pilot: dict) -> tuple[str, dict]:
-    (hits_b, unres_b, refs_b), (hits_a, unres_a, refs_a) = before, after
+    (hits_b, unres_b, refs_b, items_b), (hits_a, unres_a, refs_a, items_a) = before, after
     new, persisting, resolved = compare(hits_b, hits_a)
-    new += shifted(refs_b, refs_a, *texts)
+    new += shifted(refs_b, refs_a, *texts, items_b, items_a)
+    clauses, unstated = renumbering(*texts, edits)
     touched = lint.edited_articles(edits)
     for d in new:
         edited = d["act"] == rel and (d["article"] in touched or "*" in touched)
@@ -232,7 +419,14 @@ def report(rel: str, log: list[str], edits: list[dict], texts: tuple, before: tu
                   "gone": sorted((ub - ua).elements())}
     data = {"act": rel, "title": pilot.get("title", ""), "amendment": pilot.get("amendment", ""),
             "edits": log, "dates": {k: pilot.get("dates", {}).get(k) for k in DATE_KEYS},
-            "new": new, "persisting": [a for _, a in persisting], "resolved": resolved, "unresolved": unresolved}
+            "new": new, "persisting": [a for _, a in persisting], "resolved": resolved, "unresolved": unresolved,
+            "renumbering": clauses, "unstated_shifts": unstated,
+            "followed": {}}
+    into = lambda rs: [r for r in rs if r[4] in touched or "*" in touched]  # noqa: E731 (refs are into this act)
+    for side, refs, items in (("before", refs_b, items_b), ("after", refs_a, items_a)):
+        data["followed"][side] = len(into(refs))
+        data["followed"]["paragraph_" + side] = len([r for r in into(refs) if r[5] is not None])
+        data["followed"]["item_" + side] = len(into(items))
     lines = [f"Amendment regression lint: {rel}" + (f" ({pilot['amendment']})" if pilot.get("amendment") else ""), "",
              "Edits (each applied exactly as written; an instruction that missed its target would have stopped the run):"]
     lines += [f"  {x}" for x in log]
@@ -245,9 +439,26 @@ def report(rel: str, log: list[str], edits: list[dict], texts: tuple, before: tu
             extra = f" [{d['kind']}; edits: {', '.join(d['caused_by']) or 'none'}]" if "kind" in d else \
                     f" [edits: {', '.join(d['caused_by']) or 'none'}]" if "caused_by" in d else ""
             lines.append(f"  {show(d)}{extra}")
+    lines += [f"References into the edited articles that resolved: {data['followed']['before']} before, "
+              f"{data['followed']['after']} after (to a paragraph: {data['followed']['paragraph_before']} before, "
+              f"{data['followed']['paragraph_after']} after; to a point or indent: {data['followed']['item_before']} "
+              f"before, {data['followed']['item_after']} after). A reference into an article the amendment did not "
+              f"edit cannot shift."]
     lines += [f"Unresolved chains (not defects): {unresolved['before']} before, {unresolved['after']} after; "
               f"{len(unresolved['new'])} new, {len(unresolved['gone'])} gone."]
     lines += [f"  new: {u}" for u in unresolved["new"]] + [f"  gone: {u}" for u in unresolved["gone"]]
+    lines += ["", f"Renumbering clauses: {len(clauses)}; {sum(c['agrees'] for c in clauses)} agree with the computed "
+                  f"shift, {sum(not c['agrees'] for c in clauses)} do not."]
+    for c in clauses:
+        where = c["article"] + (f" st. {c['paragraph']}" if c["paragraph"] else "")
+        pairs = ", ".join(f"{f} → {t}" for f, t in zip(c["from"], c["to"]))
+        lines.append(f"  {c['by']}: {where} {c['unit']}s {pairs}" + (f" ({c['clause']!r})" if c["clause"] else "")
+                     + (": agrees" if c["agrees"] else ": DOES NOT AGREE"))
+        lines += [f"    {p}" for p in c["problems"]]
+    lines.append("Shifts in edited articles that no clause states (facts, not defects):" + ("" if unstated else " none"))
+    for u in unstated:
+        where = u["article"] + (f" st. {u['paragraph']}" if u["paragraph"] else "")
+        lines.append(f"  {where} {u['unit']}s " + ", ".join(f"{f} → {t}" for f, t in zip(u["from"], u["to"])))
     if recorded is not None:
         rec = [r for r in recorded if r["act"] == rel or r.get("target_act") == rel]
         only_now, _, only_recorded = compare(rec, hits_a)

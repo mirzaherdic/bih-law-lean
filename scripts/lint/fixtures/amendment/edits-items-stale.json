@@ -1,0 +1,13 @@
+[
+ {"op": "replace", "by": "Nacrt čl. 1", "article": "čl. 1", "paragraph": 1,
+  "old": "\nb) adresu podnosioca;\nc) predmet zahtjeva.", "new": "\nb) broj telefona podnosioca;\nc) adresu podnosioca;\nd) predmet zahtjeva.",
+  "renumber": {"clause": "Dosadašnje tač. b) i c) postaju tač. c) i d).", "unit": "point", "paragraph": 1,
+               "from": ["b", "c"], "to": ["c", "d"]}},
+ {"op": "replace", "by": "Nacrt čl. 2", "article": "čl. 1", "paragraph": 2,
+  "old": "prilaže:\n", "new": "prilaže:\n- punomoć, ako zahtjev podnosi punomoćnik;\n"},
+ {"op": "insert_paragraph", "by": "Nacrt čl. 3", "article": "čl. 4", "after": 1, "expect": "1. Organ odlučuje",
+  "text": "2. Rok iz stava 1. ovog člana ne teče za vrijeme državnih praznika.",
+  "renumber": {"clause": "Dosadašnji st. 2. i 3. postaju st. 4. i 5.", "unit": "paragraph", "from": [2, 3], "to": [4, 5]}},
+ {"op": "replace", "by": "Nacrt čl. 3", "article": "čl. 4", "paragraph": 3, "old": "2. Organ može", "new": "3. Organ može"},
+ {"op": "replace", "by": "Nacrt čl. 3", "article": "čl. 4", "paragraph": 4, "old": "3. O produženju", "new": "4. O produženju"}
+]

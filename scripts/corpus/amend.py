@@ -35,7 +35,9 @@ edits before it), so write them in the order the amending article states its cha
       A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
 
 "expect" (optional on any paragraph operation) must be the start of the paragraph addressed: it catches a
-wrong paragraph number. Every edit that does not apply exactly as written stops the run with an error.
+wrong paragraph number. "renumber" (optional on any edit) records the amending act's own renumbering clause
+("Dosadašnji st. 3. i 4. postaju st. 4. i 5.") as data; it is not applied here (the printed numbers are changed by
+edits of their own) but compared by scripts/lint/amendment.py with the shift the edits make (MH-365). Every edit that does not apply exactly as written stops the run with an error.
 invert() undoes an edit list where every edit records the text it replaced (scripts/lint/amendment.py, MH-353).
 Python 3 standard library only.
 """
