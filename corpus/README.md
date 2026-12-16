@@ -421,6 +421,10 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   radnik)`, `head of the Department (šef Odjeljenja za obrazovanje)` (Brčko), `employment service` (Zavod za zapošljavanje);
   value keys `age_months_min`, `age_months_min_creche` / `age_years_max_creche` / `age_years_min_kindergarten`,
   `multiplier` (a fee as a multiple of the lowest net salary), `area_m2_per_learner_min`, `computers_per_learner_min`.
+  The Brčko preschool law (MH-424) adds `preschool institution (assistant director; pomoćnik direktora)`, `appointing body
+  (čl. 35 st. 2 and 3)` where a passive provision names none, `preschool employee (zaposlenik predškolske ustanove)`,
+  `contractor (lice angažovano ugovorom o privremenim i povremenim poslovima)`; value keys `hours_min` / `hours_per_day_max`
+  (the compulsory programme), `hours_per_week_direct_work`, `service_years_min` / `service_years_below` (staž of retained staff).
   In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.

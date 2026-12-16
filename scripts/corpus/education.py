@@ -19,6 +19,8 @@ preschool education (a page of Službeni glasnik BiH 88/07), the RS Zakon o obra
 Assembly's DOCX with Word's list numbers) and the Brčko Zakon o obrazovanju odraslih (50/18). The state has no adult
 education law. The RS Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26) and the Brčko Zakon o predškolskom
 vaspitanju i obrazovanju (13/07 and ten amending acts) need work of their own (corpus/SOURCES.md, filed as issues).
+MH-424 added the Brčko law: 13/07 with the ten amending acts applied by hand (amend.py), as no official consolidated
+text exists.
 """
 import argparse
 import json
@@ -47,6 +49,71 @@ AGENCY_NOTE = ("Not checked against the gazette: the whole-issue PDFs of Službe
                "subscription on sluzbenilist.ba, and its issue pages before 2009 list act titles only. The text is "
                "the copy published by {agency}, a state agency that applies this law; it is a retyped text, not a "
                "gazette page.")
+
+
+PRESCHOOL = "Zakon o preds--kolskom odgoju i obrazovanju"
+PRESCHOOL_NOTES = [
+    "Text: Assembly of Brčko District (skupstinabd.ba, laws register, folder 'Zakon o preds--kolskom odgoju i "
+    "obrazovanju'), the law as adopted on 28 February 2007 (Službeni glasnik Brčko distrikta BiH 13/07, file "
+    "'01B13-07'), with the ten amending acts filed in the same folder applied by hand (MH-424): 19/07, 39/08, 21/10, "
+    "48/16, 22/17, 24/20, 13/21, 13/22, 31/23 and 31/25. There is no official consolidated text. The folder's "
+    "'Neslužbena prečišćena verzija' (to 13/21) is not used as the base: it is a re-edited text in the Serbian variant "
+    "('vaspitač', 'opšti', 'časova', 'predlog') that none of the amending acts prescribes, with footnote numbers in the "
+    "text; it was read only to compare how the Assembly's service read the amendments (čl. 10, 27, 36, 41). The "
+    "register lists nothing after 31/25 (checked 2026-12-16). The Assembly's enacting clause before the title is left "
+    "out. Publication days are not on record here (the gazette's site, bdcentral.net, does not answer from the "
+    "runner), so meta.json has no 'published'.",
+    "Title: 13/07 prints 'Zakon o predškolskom odgoju i obrazovanju u Brčko distriktu Bosne i Hercegovine'. No "
+    "amending act renames it; 13/21, 31/23 and 31/25 (and the register's file names) cite it as 'Zakon o predškolskom "
+    "vaspitanju i obrazovanju …', the other amending acts as '… odgoju …'. It is recorded under the 'vaspitanju' form "
+    "the latest amending acts use; the text is the Bosnian edition and says 'odgoj'. The word for the educator varies "
+    "as published: 'odgojitelj' (13/07), 'odgajatelj' (39/08 to 13/22), 'vaspitač' (31/25, čl. 27 st. 3 and 4).",
+    "Edits: scripts/corpus/amendments/brcko-zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-"
+    "hercegovine.json, one per change the amending act states; every inserted text was found word for word in the "
+    "amending act (the 13/07 and 39/08 PDFs print 'đ' as 'ñ' and 'Đ' as 'ð', corrected in both before the comparison; "
+    "an edit's 'words' names the words checked where the edit also adds a list label, a paragraph number or a case "
+    "form).",
+    "How the amendments were read (1): 19/07 čl. 2 replaces 'gradonačelnik' in čl. 26 'stavu 3'; čl. 26 has two "
+    "paragraphs and only st. 2 names the gradonačelnik, so st. 2 was edited (13/22 čl. 5 later replaced it). 19/07 "
+    "čl. 4 (čl. 53: 'gradonačelnik' replaced and 'na prijedlog Odjeljenja' deleted) was applied literally and is "
+    "superseded by 39/08 čl. 23. 39/08 čl. 4 deletes čl. 10 st. 2 and renumbers st. 3 and 4 as 2 and 3, then replaces "
+    "'Stav 4' with a text numbered '(4)': read as the former st. 4, now st. 3, numbered '(3)' (13/22 čl. 3 replaced it "
+    "again). 39/08 čl. 5 replaces the word 'savjet' in čl. 12, which prints the genitive 'Pedagoškog savjeta': read as "
+    "'Pedagoške institucije', the case form 39/08 itself uses (čl. 10, 22). 39/08 čl. 8, 9 and 12 quote the old words "
+    "slightly differently from 13/07 ('sa umanjenim' for 's umanjenim', 'sa lakšim' for 's lakšim', 'aktom "
+    "gradonačelnika' for 'aktima gradonačelnika'); the edits replace the words 13/07 prints. The full stop inside the "
+    "quotation of 39/08 čl. 12 is the paragraph's own. 39/08 čl. 3 adds point h) to čl. 9 'stavu 1' (čl. 9 has one "
+    "unnumbered paragraph); point g) keeps the 'i' it ends with. 39/08 čl. 6 ends the new čl. 13 st. 2 with a stray "
+    "opening quotation mark, left out. 39/08 čl. 20 prints the new čl. 47 st. 3 without '(3)', added as in st. 1 and 2.",
+    "How the amendments were read (2): 21/10 čl. 1 numbers the new paragraphs of čl. 24 '(2)' to '(6)'; its first "
+    "paragraph, unnumbered in 13/07, stays unnumbered. 21/10 čl. 6 adds 'GLAVA Va – KAZNENE ODREDBE' after Glava V: it "
+    "is the part of čl. 51a–51d; čl. 51b st. 1 t. d) ends with a colon, as printed. 48/16 čl. 1 replaces the full stop "
+    "at the end of čl. 27a by a comma and words and gives no new full stop, so čl. 27a ends without one, as the "
+    "amendment literally reads. 48/16 adds čl. 33b–33e without titles; 22/17 replaces čl. 33e with a title. 24/20 "
+    "čl. 1 adds words 'iza riječi direktora' in čl. 38 st. 2, whose only such word is the capitalised 'Direktora' that "
+    "opens it, and 'iza riječi direktor' in st. 4, which has that word once. 24/20 čl. 2 adds 'interpunkcijski znak , i "
+    "riječi osnovnog i srednjeg obrazovanja' after 'odgoja' in čl. 39 t. a), where a comma already follows: read as "
+    "'predškolskog odgoja, osnovnog i srednjeg obrazovanja, pedagogije' (one comma on each side). 13/21 čl. 1 quotes "
+    "the new čl. 27 without a title, where 39/08 and 22/17 quote their new articles with one: the title '(Stručna "
+    "sprema)' is dropped, as in the Assembly's unofficial version.",
+    "How the amendments were read (3): 13/22 čl. 1 ('školska godina' in every case form → 'pedagoška godina') is "
+    "applied as one edit per occurrence: čl. 15 st. 4, čl. 16, čl. 18 st. 3, čl. 31 st. 1 (twice) and čl. 44 st. 3, "
+    "and an 'absent' check confirms that no 'školsk… godin…' is left. 13/22 čl. 2 adds 'i (4)' 'iza broja (3)' in "
+    "čl. 7 st. 5, which prints 'stava 3' without brackets: inserted after it as printed ('Djeca iz stava 3 i (4) ovog "
+    "člana', the children of st. 3 and 4, crèche and kindergarten). 13/22 čl. 4 prints the new point i) of čl. 14 "
+    "st. 2 without its label; 'i)' is added, and point h) keeps its full stop. 13/22 čl. 6 ('iz riječi: vrijeme u "
+    "trajanju od četiri godine zamjenjuju se riječima riječi: do povratka direktora') is applied to the quoted words: "
+    "čl. 38 st. 5 now reads 'na određeno do povratka direktora' (if 'iz' is a misprint of 'iza riječi vrijeme', it "
+    "would read 'na određeno vrijeme do povratka direktora'; the meaning is the same). 13/22 čl. 8's new words end in "
+    "'obuhvata:' where čl. 50 st. 1 already has the colon; one colon is kept. 31/23 čl. 2 replaces čl. 8 st. 2 and "
+    "deletes st. 3 and 4. 31/25 prints the new čl. 27 st. 3 and 4 without '(3)' and '(4)', added as in st. 1 and 2; "
+    "its words ('vaspitno-obrazovnog', 'vaspitači') are kept as published.",
+    "Kept as published: čl. 24 st. 1 and the one-paragraph articles have no number, čl. 37 numbers its only paragraph "
+    "'(1)'; čl. 55 has no title; the section title 'C. Prestanak rada predškolske ustanove' lacks the word "
+    "'Odjeljak'; spaces before punctuation ('programom rada .', '(Izvještaj o radu )', '( Pripravnici)'); 'praćene "
+    "realizacije' (čl. 50 st. 1 t. b)); čl. 52 still names the 'Skupština Distrikta BiH' as founder of 'Naša djeca' "
+    "though čl. 6 and 8 now give that role to the Distrikt and the Vlada.",
+]
 
 
 def bd(folder: str, name: str) -> str:
@@ -297,6 +364,56 @@ ACTS = [
             "than one.",
         ],
     },
+    {
+        "url": bd(PRESCHOOL, "01B13-07 Zakon o preds--kolskom obrazovanju Brc--ko Distrikta BiH.pdf"),
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+        "title": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, "
+                   "31/23, 31/25",
+        "options": ["--translate", "ñð", "đĐ",
+                    "--join", "(2) Inicijativu za pokretanje postupka za razrješenje direktora",
+                    "--join", "(3) Stručnim aktivom rukovodi predsjednik aktiva",
+                    "--replace", "(Prilagođeni programi) Prilagođenim programom predškolskog odgoja i "
+                    "obrazovanja utvrđuju se ciljevi i zadaci sadržaja i oblici odgojno-obrazovnog rada za djecu s "
+                    "lakšim poteškoćama u psihomotornom razvoju.",
+                    "(Prilagođeni programi)\nPrilagođenim programom predškolskog odgoja i obrazovanja "
+                    "utvrđuju se ciljevi i zadaci sadržaja i oblici odgojno-obrazovnog rada za djecu s lakšim "
+                    "poteškoćama u psihomotornom razvoju.",
+                    "--replace", "(Stupanje na snagu ) Ovaj zakon stupa na snagu 8. (osmog) dana od dana objavljivanja "
+                    "u «Službenom glasniku Brčko distrikta Bosne i Hercegovine».",
+                    "(Stupanje na snagu )\nOvaj zakon stupa na snagu 8. (osmog) dana od dana objavljivanja u "
+                    "«Službenom glasniku Brčko distrikta Bosne i Hercegovine»."],
+        "divisions": [("čl. 16", "C. Prestanak rada predškolske ustanove")],
+        "amendment_translate": ("ñð", "đĐ"),
+        "amendments": [
+            {"act": "19/07", "file": "19-07-zakon-o-izmjeni.pdf",
+             "url": bd(PRESCHOOL, "02B19-07 Zakon o izmjenama Zakona o preds--kolskom odgoju i obrazovanju.pdf")},
+            {"act": "39/08", "file": "39-08-zakon-o-izmjenama-i-dopunama.pdf",
+             "url": bd(PRESCHOOL, "03B39-08 Zakon o izmjenama i dopunama Zakona o preds--kolskom obrazovanju.pdf")},
+            {"act": "21/10", "file": "21-10-zakon-o-izmjenama-i-dopunama.pdf",
+             "url": bd(PRESCHOOL, "04B21-10 Zakon o izmjenama i dopunama Zakona preds--kolskom odgoju i "
+                                  "obrazovanju.pdf")},
+            {"act": "48/16", "file": "48-16-zakon-o-izmjenama-i-dopunama.pdf",
+             "url": bd(PRESCHOOL, "05B48-16 Zakon o izmjenama i dopunama Zakona o preds--kolskom odgoju i "
+                                  "obrazovanju u Brc--ko distriktu BiH B.pdf")},
+            {"act": "22/17", "file": "22-17-zakon-o-izmjeni.pdf",
+             "url": bd(PRESCHOOL, "06B22-17 Zakon o izmjeni Zakona o preds--kolskom odgoju i obrazovanju u Brc--ko "
+                                  "distriktu BiH.pdf")},
+            {"act": "24/20", "file": "24-20-zakon-o-dopunama.pdf",
+             "url": bd(PRESCHOOL, "07B24-20 Zakon o dopunama Zakona o preds--kolskom odgoju i obrazovanju.pdf")},
+            {"act": "13/21", "file": "13-21-zakon-o-izmjenama.pdf",
+             "url": bd(PRESCHOOL, "08B13-21 Zakon o izmjenama Zakona o preds--kolskom vaspitanju i obrazovanju.pdf")},
+            {"act": "13/22", "file": "13-22-zakon-o-izmjenama-i-dopunama.pdf",
+             "url": bd(PRESCHOOL, "09B13-22  Zakon o izmjenama i dopunama Zakona o preds--kolskom odgoju i "
+                                  "obrazovanju u Brc--ko distriktu BiH.pdf")},
+            {"act": "31/23", "file": "31-23-zakon-o-izmjenama.pdf",
+             "url": bd(PRESCHOOL, "10B31-23  Zakon o izmjenama Zakona o preds+kolskom vaspitanju i obrazovanju.pdf")},
+            {"act": "31/25", "file": "31-25-zakon-o-izmjeni.pdf",
+             "url": bd(PRESCHOOL, "11B31-25 Zakon o izmjeni Zakona o preds--kolskom vaspitanju i obrazovanju.pdf")},
+        ],
+        "notes": PRESCHOOL_NOTES,
+    },
 ]
 
 
@@ -346,10 +463,18 @@ def squeeze(text: str) -> str:
 
 
 def inserted(edit: dict) -> list[str]:
+    if "words" in edit:
+        # the words the amending act prints, where the edit's text also carries what it does not print (a list label,
+        # the paragraph's number, the case form of a replaced word): those words are checked instead
+        return edit["words"]
     if edit["op"] in ("insert_paragraph", "replace_paragraph"):
         return [edit["text"]]
     if edit["op"] == "insert_article":
         return [edit["article"].get("heading", "")] + edit["article"]["paragraphs"]
+    if edit["op"] == "replace_article":
+        return edit["paragraphs"]
+    if edit["op"] == "set_title" and edit["field"] == "heading":
+        return [edit["text"]]
     if edit["op"] == "replace":
         # words added after the old text ("briše se tačka-zarez i dodaju se riječi: …"): check only the words added
         kept = edit["old"].rstrip(".;,")
@@ -362,7 +487,11 @@ def apply_amendments(act: dict, offline: bool) -> None:
     base = folder(act)
     edits_path = HERE / "amendments" / f"{act['jurisdiction']}-{act['slug']}.json"
     edits = json.loads(edits_path.read_text(encoding="utf8"))
-    texts = {a["act"]: squeeze(fetch_amendment(act, a, offline)) for a in act["amendments"]}
+    texts = {a["act"]: fetch_amendment(act, a, offline) for a in act["amendments"]}
+    if act.get("amendment_translate"):   # an amending act's PDF in the same old YU font as its base text
+        table = str.maketrans(*act["amendment_translate"])
+        texts = {k: v.translate(table) for k, v in texts.items()}
+    texts = {k: squeeze(v) for k, v in texts.items()}
     problems = []
     for edit in edits:
         source = texts[edit["by"].split()[0]]
@@ -408,6 +537,31 @@ def split_paragraphs(act: dict) -> None:
         a["paragraphs"][paragraph - 1:paragraph] = parts
         notes.append(f"{ident}: its unnumbered paragraph {paragraph} holds {len(parts)} lines, one paragraph each "
                      f"(split into {len(parts)} paragraphs, whitespace only).")
+    write(act, articles, [], notes)
+
+
+def move_divisions(act: dict) -> None:
+    """A division title the splitter did not recognise ("C. Prestanak rada …" without the word "Odjeljak") is left as
+    the last line of the article before it: it is removed there and becomes the last level of the "part" of the
+    articles after it, up to the next division the splitter found."""
+    articles = [json.loads(line) for line in (folder(act) / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    notes = []
+    for ident, title in act["divisions"]:
+        i = next(n for n, a in enumerate(articles) if a["article"] == ident)
+        lines = articles[i]["paragraphs"][-1].split("\n")
+        if lines[-1] != title:
+            raise SystemExit(f"{act['slug']}: {ident} does not end with the line {title!r}")
+        articles[i]["paragraphs"][-1] = "\n".join(lines[:-1])
+        part = articles[i]["part"]
+        moved = []
+        for a in articles[i + 1:]:
+            if a.get("part") != part:
+                break
+            a["part"] = part.rsplit(" / ", 1)[0] + " / " + title
+            moved.append(a["article"])
+        notes.append(f"The division title {title!r}, printed without the word 'Odjeljak' that the other sections of "
+                     f"its chapter carry, was left by the splitter as the last line of {ident}; it is the part of "
+                     f"{', '.join(moved)} (the text is unchanged).")
     write(act, articles, [], notes)
 
 
@@ -465,6 +619,8 @@ def main() -> int:
             split_paragraphs(act)
         if act.get("titles"):
             move_titles(act)
+        if act.get("divisions"):
+            move_divisions(act)
         if act.get("amendments"):
             apply_amendments(act, args.offline)
     return 0

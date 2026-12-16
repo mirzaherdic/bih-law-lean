@@ -408,3 +408,57 @@ and adult education laws"); the leads that compare the state framework law with 
 5. **čl. 21 st. 1 and čl. 22 st. 5, 8: who decides on founding.** The head of the Department issues the founding decision (čl. 21 st. 1, čl. 22 st. 8), the Department issues it after the special commission (čl. 22 st. 5). Different bodies for the same kind of decision; the reading is open.
 6. **čl. 23 st. 6 against čl. 14 st. 1 and čl. 13 st. 2–3.** A provider entered in the Register then registers with the court and acquires legal personality; yet natural persons may found providers (čl. 14 st. 1) and existing legal persons (schools, agencies) may be providers (čl. 13 st. 2). The registration steps may not fit them.
 7. **čl. 2 tač. p and čl. 57 st. 4.** Adults are persons over 15 without primary education or over 17 being educated; persons under 18 may not bear programme costs "izuzev u slučajevima propisanim ovim zakonom", but no provision names such a case, while čl. 57 st. 3 puts the costs of other education on learners. Learners aged 17 in non-primary programmes fall under both.
+
+### Brčko Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu BiH (13/07 … 31/25; MH-424)
+
+Noticed while consolidating the act (13/07 with ten amending acts, applied by hand) and extracting its norms. **Not checked
+as conflicts**: the readings of the amendments are in the act's `meta.json` notes, and each lead needs the candidate stage's
+reading of scope and transitional articles. The state framework law binds the District (88/07 čl. 3, čl. 51: laws to be
+harmonised within six months; čl. 1 st. 2: its standards "ne mogu se smanjivati").
+
+Against the state Okvirni zakon o predškolskom odgoju i obrazovanju u BiH (88/07):
+
+1. **Who appoints the director (88/07 čl. 37 st. 1 against Brčko čl. 38 st. 2).** The framework law has the governing board
+   appoint the director "po postupku koji se određuje zakonima … Brčko Distrikta"; the Brčko law (39/08 text) has the
+   gradonačelnik appoint the director (and, since 24/20, the assistant director) of a public institution on a proposal of the
+   Odbor za zapošljavanje u obrazovnim institucijama. Whether "po postupku" leaves the appointing organ to the District is
+   the question.
+2. **Director's qualifications (88/07 čl. 37 st. 2 against Brčko čl. 39 tač. a).** The state law requires higher education in
+   preschool education, pedagogy, special pedagogy or psychology (with an exception for a distinguished preschool teacher);
+   the Brčko law (21/10 with 24/20 čl. 2) also admits higher education in "osnovnog i srednjeg obrazovanja" and in
+   pedagogy-psychology. A permission (Brčko) against a requirement (state); read with čl. 1 st. 2 of 88/07.
+3. **The governing board (88/07 čl. 36 st. 2–5 against Brčko čl. 35).** State: members chosen by public competition run by a
+   commission of the founder, the parents' council and the institution, with parity of the three, the composition reflecting
+   the national structure "prema popisu stanovništva … iz 1991. godine". Brčko (39/08 text): the gradonačelnik appoints the
+   members, no competition, the composition reflecting the national structure of the District's population, of parents and
+   of staff, without the census reference.
+4. **Twenty years of service (88/07 čl. 54 st. 2 against Brčko čl. 54 st. 1).** State: educators "koji imaju više od 20
+   godina staža" with post-secondary or secondary education may stay until retirement; Brčko (39/08 text): "dvadeset i više
+   godina" (and also professional associates). An educator with exactly twenty years falls under the Brčko permission and not
+   the state one; 88/07 čl. 54 st. 3 leaves the transitional period for staff with unsuitable qualifications to the
+   District's law, which may settle it.
+5. **Educators' qualification (88/07 čl. 54 st. 1, čl. 29 st. 2 against Brčko čl. 27 st. 1).** State: higher education "u
+   oblasti predškolskog odgoja"; Brčko (13/21): "odgajatelji sa završenom visokom stručnom spremom" without a field. Whether
+   "odgajatelj" itself implies the field is a reading.
+
+Within the Brčko law:
+
+6. **čl. 35 st. 4–6: five members, three groups, equal representation.** The board has five members (st. 4) chosen from
+   staff, founder and parents (st. 5) "na principu ravnopravne zastupljenosti" (st. 6). Five seats cannot be split equally
+   among three groups; a possible impossible duty (`docs/collective.md` if read as shares of one whole).
+7. **čl. 51b st. 1 tač. e and f cite čl. 31 as it stood in 2008.** tač. e fines the institution for not ensuring the
+   employees' medical examination "(član 31 stav 1)", but čl. 31 st. 1 (39/08) puts the examination on the Odjeljenje; tač. f
+   fines employing a person "suprotno članu 31 stavovi 2 i 3", where st. 2 is who bears the costs. A penal provision without
+   the matching duty of the institution.
+8. **čl. 54 st. 3 and 4 refer to "Licu iz stava 1".** st. 1 lets educators with twenty years' service work until retirement;
+   st. 3 ends the employment of the "lice iz stava 1" who does not obtain the qualification "u roku iz stava 2" (the duty is
+   st. 2's), and st. 4 ends it for the same persons who have not passed the professional examination within a year. Read as
+   printed, st. 4 limits st. 1's permission; st. 3 probably means st. 2.
+9. **čl. 27 st. 1 against st. 2: who carries out care programmes.** st. 1 (13/21): "Realizaciju svih programa … obavljaju
+   odgajatelji sa završenom visokom stručnom spremom"; st. 2: care and protection programmes are carried out by professional
+   associates with higher, post-secondary or secondary medical education. Probably *lex specialis* (st. 2); a candidate only
+   if "svih programa" is read as excluding it.
+10. **čl. 52 against čl. 6 st. 2, čl. 8 st. 2 and čl. 35 st. 2: the founder of the public institution.** The Skupština takes
+   over the founder's rights over "Naša djeca" (13/07 text, never amended), while the District founds public institutions by
+   a decision of the Vlada (31/23) and the gradonačelnik appoints their boards (39/08). Which organ exercises the founder's
+   rights the law reserves (čl. 18 st. 1–4, closure) is not said.
