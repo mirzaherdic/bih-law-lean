@@ -4404,7 +4404,7 @@
     "title": "Auditor of a bank: the general meeting may appoint it until 30 September (ZoB čl. 118 st. 1) vs the Agency appoints it within 30 days of the annual general meeting if the bank has not complied with st. 1 (ZoB čl. 118 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -4426,9 +4426,14 @@
         "quote": "Ukoliko banka ne postupi u skladu sa st. (1) i (2) ovog člana, Agencija će imenovati društvo za reviziju u roku od 30 dana od dana održavanja godišnje sjednice skupštine dioničara."
       }
     ],
-    "explanation": "A bank's annual general meeting is held on 15 June (the audit report is due by 31 May, čl. 124 st. 1, so annual meetings fall in the first half of the year) and appoints no auditor. Read as triggered by the annual meeting's omission, st. 3 obliges the Agency to appoint an auditor by 15 July, while st. 1 still allows the bank's meeting to appoint one until 30 September (two auditors, or the bank's right cut short). Read as triggered only by a breach of st. 1 (after 30 September), the Agency's 30 days from the annual meeting have run out before its duty arises. Either way the two paragraphs cannot both be followed in the common case of an annual meeting before September; no exception clause, one act. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A bank's annual general meeting is held on 15 June (the audit report is due by 31 May, čl. 124 st. 1, so annual meetings fall in the first half of the year) and appoints no auditor. Read as triggered by the annual meeting's omission, st. 3 obliges the Agency to appoint an auditor by 15 July, while st. 1 still allows the bank's meeting to appoint one until 30 September (two auditors, or the bank's right cut short). Read as triggered only by a breach of st. 1 (after 30 September), the Agency's 30 days from the annual meeting have run out before its duty arises. Either way the two paragraphs cannot both be followed in the common case of an annual meeting before September; no exception clause, one act. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-336: see rejected_reason (st. 3 is triggered by a breach of st. 1 or st. 2, which st. 1's permission never overlaps).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0095",
+      "theorem": "BihLaw.Findings.Bih0095.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-336): BihLaw.Findings.Bih0095.compatible. St. 3 applies when the bank 'ne postupi u skladu sa st. (1) i (2)': a breach. St. 1 gives the meeting until 30 September and does not mention the annual meeting, so before then the bank has not failed to comply with it; st. 3 arises after 30 September with no auditor appointed (st. 1's time has run out) or when an appointment was not delivered to the Agency within eight days (st. 2; the appointment has been made). St. 1's permission and st. 3's duty never govern the same situation. The finding's reading (st. 3 triggered by an annual meeting that appointed no auditor) needs words st. 3 does not have; amReading_collides records what it would give. What remains is a drafting slip, not a conflict: st. 3 counts the Agency's 30 days from the annual meeting, usually held in the first half of the year (the audit report is due by 31 May, čl. 124 st. 1), so by the time a breach of st. 1 exists the Agency's time has normally run out."
   },
   {
     "id": "BIH-0096",
@@ -4475,9 +4480,13 @@
         "quote": "Za prekršaj kaznit će se odgovorno lice pravnog lica koji počini prekršaj iz stava (1) ovoga člana novčanom kaznom od 1.000,00 KM do 5.000,00 KM."
       }
     ],
-    "explanation": "A company already holding 5 % of a bank's shares buys up to 15 % without the Agency's consent (čl. 29). Both čl. 243 st. 1 tač. d ('drugo pravno lice') and čl. 246 st. 1 ('dioničar banke koji je pravno lice') describe the offence; the fine on the legal person is the same (10 000–50 000 KM), but for its responsible person čl. 243 st. 2 sets 2 000–10 000 KM and čl. 246 st. 2 1 000–5 000 KM. A fine of 8 000 KM is allowed by one and forbidden by the other; the same overlap exists for failure to obey a sale order (čl. 243 st. 1 tač. f, čl. 246 st. 1). The scopes cross (čl. 243 reaches indirect acquirers who are not shareholders; čl. 246 reaches a bank that is a shareholder, which 'drugo pravno lice' seems to exclude), so specialis does not cleanly decide; one act, no posterior. The fines for natural persons agree (čl. 243 st. 3, čl. 246 st. 3). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A company already holding 5 % of a bank's shares buys up to 15 % without the Agency's consent (čl. 29). Both čl. 243 st. 1 tač. d ('drugo pravno lice') and čl. 246 st. 1 ('dioničar banke koji je pravno lice') describe the offence; the fine on the legal person is the same (10 000–50 000 KM), but for its responsible person čl. 243 st. 2 sets 2 000–10 000 KM and čl. 246 st. 2 1 000–5 000 KM. A fine of 8 000 KM is allowed by one and forbidden by the other; the same overlap exists for failure to obey a sale order (čl. 243 st. 1 tač. f, čl. 246 st. 1). The scopes cross (čl. 243 reaches indirect acquirers who are not shareholders; čl. 246 reaches a bank that is a shareholder, which 'drugo pravno lice' seems to exclude), so specialis does not cleanly decide; one act, no posterior. The fines for natural persons agree (čl. 243 st. 3, čl. 246 st. 3). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-336 (BihLaw.Findings.Bih0096.conflict): 'drugo pravno lice' in čl. 243 st. 1 is read as a legal person that is not a bank. The chapter fines the bank in čl. 240 and 'druga lica' in čl. 243, and the one chapeau governs tač. a (using the word 'banka' contrary to čl. 4 st. 2) and tač. b (taking deposits from the public contrary to čl. 4 st. 4), which only a non-bank can commit; čl. 240 st. 1 tač. a and n fine the bank for the conduct of čl. 243 st. 1 tač. b and l. So čl. 246 is not strictly narrower than čl. 243 (it also reaches a bank that is a shareholder), and čl. 243 reaches a non-bank acquiring through a company it controls, which is no shareholder: the conditions cross and lex specialis does not decide. On the other reading ('drugo' = other than the bank whose shares are acquired) čl. 246 would be strictly narrower and specialis would settle the collision for the shareholder's responsible person; that reading leaves tač. a and b without sense. A range is read as bounding the court and leaving the amount within it to the court: čl. 243 st. 2 as the permission to fine 2 000–10 000 KM, čl. 246 st. 2 as the duty to stay within 1 000–5 000 KM (witness: 8 000 KM for the director of a trading company that held 12 % and bought up to 25 % without consent). Read as two duties only, the ranges overlap at 2 000–5 000 KM and nothing collides; that is the doubt a cross-check should weigh.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0096",
+      "theorem": "BihLaw.Findings.Bih0096.conflict"
+    }
   },
   {
     "id": "BIH-0097",
@@ -4850,9 +4859,13 @@
         "quote": "član nadzornog odbora, član uprave banke, nosilac klјučnih funkcija banke, prokurista banke i članovi uže porodice tih lica"
       }
     ],
-    "explanation": "A bank appoints a head of its risk-management function, as čl. 39 st. 3 requires (also ZoB čl. 83 st. 4). By the decision's own definition the head of a control function is a key function holder (čl. 2 st. 1 tač. mm), and the law makes every key function holder a person in a special relationship with the bank (ZoB čl. 2 tač. v podtač. 5, a definition the decision adopts, čl. 2 st. 2). The head performs control-function work, which čl. 39 st. 2 forbids to persons in a special relationship. Appointing breaches st. 2, not appointing breaches st. 3. One act, neither paragraph narrower than the other. The law itself uses the narrower 'lica povezana sa bankom' for control functions (ZoB čl. 85 st. 5); a purposive reading of st. 2 as 'other' special relationships (owners, board members, their family) removes the collision, which is why the severity is low. Text: Odluka o sistemu internog upravljanja u banci 39/21 with 35/25 as in corpus/.",
+    "explanation": "A bank appoints a head of its risk-management function, as čl. 39 st. 3 requires (also ZoB čl. 83 st. 4). By the decision's own definition the head of a control function is a key function holder (čl. 2 st. 1 tač. mm), and the law makes every key function holder a person in a special relationship with the bank (ZoB čl. 2 tač. v podtač. 5, a definition the decision adopts, čl. 2 st. 2). The head performs control-function work, which čl. 39 st. 2 forbids to persons in a special relationship. Appointing breaches st. 2, not appointing breaches st. 3. One act, neither paragraph narrower than the other. The law itself uses the narrower 'lica povezana sa bankom' for control functions (ZoB čl. 85 st. 5); a purposive reading of st. 2 as 'other' special relationships (owners, board members, their family) removes the collision, which is why the severity is low. Text: Odluka o sistemu internog upravljanja u banci 39/21 with 35/25 as in corpus/. Formalized in MH-336 (BihLaw.Findings.Bih0104.conflict) on the literal reading: the decision does not define 'lica u posebnom odnosu sa bankom', so it takes the law's list (čl. 2 st. 2), which includes every key function holder (ZoB čl. 2 tač. v podtač. 5); the decision's own definition makes heads of control functions key function holders (čl. 2 st. 1 tač. mm, restating the law's criterion of čl. 2 tač. aa); heads perform the function's work (čl. 39 st. 5 groups the head with the unit's employees; čl. 40 st. 3, 5 make heads submit and sign its reports). Both paragraphs bind every bank, in one article: unsettled_within_act. The purposive reading (special relationships other than the one the control function itself creates) reads the defined term against both definitions, so it is noted as the likely practical resolution of a drafting slip, not taken as the reading of the text.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0104",
+      "theorem": "BihLaw.Findings.Bih0104.conflict"
+    }
   },
   {
     "id": "BIH-0105",
@@ -5577,7 +5590,7 @@
     "title": "Verification of a client's identity: before any transaction, deferred only during the establishment of a low-risk relationship or for an account kept free of transactions (AML law čl. 14 st. 1–3) vs deferred until transactions exceed an internally set threshold or a reasonable time has passed (Pravilnik čl. 29 st. 3 tač. a podtač. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -5608,9 +5621,14 @@
         "quote": "provjerom identiteta klijenta i/ili stvarnog vlasnika klijenta kada transakcije premaše internom politikom utvrđeni prag ili po isteku razumnog roka."
       }
     ],
-    "explanation": "A bank opens an account for a low-risk natural person under simplified measures; its internal policy defers verification of identity until the client's transactions exceed 5 000 KM, and the client makes three transfers of 1 000 KM before being verified. The Council of Ministers' Pravilnik allows this (čl. 29 st. 2–3 tač. a podtač. 2). The law requires verification before a transaction (čl. 14 st. 1); its exceptions allow verification during the establishment of a low-risk relationship 'što je prije moguće nakon prvog kontakta' (st. 2) and an account opened by a financial institution on which no transactions run until identification is complete (st. 3), and the law fines a breach (čl. 100). Simplified measures (law čl. 30, 36) do not derogate from čl. 14. Doubt: the Pravilnik's own safeguards include not delaying identification 'u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija' (podtač. 2, item 5), which a reader may take as deferring to čl. 14; read so, the deferral clause would have no case left. The Pravilnik's basis (law čl. 101 st. 1; delegations in čl. 29 st. 3 and 30 st. 6 on enhanced measures and low-risk factors) does not reach verification timing. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Left as candidate by MH-328: besides item 5, the deferral may be read as a way of verifying 'u toku uspostave poslovnog odnosa … što je prije moguće' at low risk (law čl. 14 st. 2, which the Pravilnik's podtač. 1 and 2 both place under 'prilagodbu vremena'); whether transactions under the threshold before verification still fall within the establishment of the relationship is a reading the cross-check of a formalization would have to settle, so the conflict was not formalized.",
+    "explanation": "A bank opens an account for a low-risk natural person under simplified measures; its internal policy defers verification of identity until the client's transactions exceed 5 000 KM, and the client makes three transfers of 1 000 KM before being verified. The Council of Ministers' Pravilnik allows this (čl. 29 st. 2–3 tač. a podtač. 2). The law requires verification before a transaction (čl. 14 st. 1); its exceptions allow verification during the establishment of a low-risk relationship 'što je prije moguće nakon prvog kontakta' (st. 2) and an account opened by a financial institution on which no transactions run until identification is complete (st. 3), and the law fines a breach (čl. 100). Simplified measures (law čl. 30, 36) do not derogate from čl. 14. Doubt: the Pravilnik's own safeguards include not delaying identification 'u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija' (podtač. 2, item 5), which a reader may take as deferring to čl. 14; read so, the deferral clause would have no case left. The Pravilnik's basis (law čl. 101 st. 1; delegations in čl. 29 st. 3 and 30 st. 6 on enhanced measures and low-risk factors) does not reach verification timing. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Left as candidate by MH-328: besides item 5, the deferral may be read as a way of verifying 'u toku uspostave poslovnog odnosa … što je prije moguće' at low risk (law čl. 14 st. 2, which the Pravilnik's podtač. 1 and 2 both place under 'prilagodbu vremena'); whether transactions under the threshold before verification still fall within the establishment of the relationship is a reading the cross-check of a formalization would have to settle, so the conflict was not formalized. Rejected in MH-336: see rejected_reason (item 5 of podtač. 2 keeps the deferral out wherever the law prescribes identification).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0118",
+      "theorem": "BihLaw.Findings.Bih0118.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-336): BihLaw.Findings.Bih0118.compatible. Item 5 of Pravilnik čl. 29 st. 3 tač. a podtač. 2 ('U tom slučaju obveznik mora osigurati da: … 5. ne odgađa identifikaciju i praćenje klijenta u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija') is a condition of the deferral itself: it is allowed only where no law requires the information at that time. The AML law requires identification, with the timing of čl. 14 st. 1–3, in every case of čl. 12 st. 1 (a business relationship, a transaction of 30 000 KM or more, a transfer of 2 000 KM or more, doubt, suspicion), so the deferral and the law's timing never govern the same case. Read so, podtač. 2 keeps a field of its own: occasional transactions below the law's thresholds, where the law requires no identification and the obliged entity may set an internal threshold (podtač. 1 is the law's čl. 14 st. 2); MH-334's doubt that this reading leaves podtač. 2 no case beyond podtač. 1 is answered by the thresholds of čl. 12. Read without item 5 the deferral would collide with čl. 14 st. 1 for a low-risk client's account used before verification, and the collision would be genuine (literal_collides, literal_genuine)."
   },
   {
     "id": "BIH-0119",
@@ -6116,9 +6134,13 @@
         "quote": "Centralna banka neće djelovati kao bankarski ili fiskalni agent bilo Federacije Bosne i Hercegovine ili Republike Srpske, ukoliko ne postoji zajednička odluka oba Entiteta."
       }
     ],
-    "explanation": "The FBiH Government alone asks the Central Bank to hold its deposits, without a joint decision of both Entities. Čl. 2 st. 3 tač. g allows the Central Bank to hold the Entities' deposits if they wish; čl. 52 st. 4 forbids it to act as banker of either Entity without a joint decision, and holding a government's deposits is a banker's service. One act, posterior does not order its provisions; the scopes cross (deposits only vs any banker or fiscal-agent role without a joint decision). Reconciling reading: holding a deposit is not 'acting as banker'; it is weak, hence a candidate of low severity. Text: Zakon o Centralnoj banci Bosne i Hercegovine as consolidated in corpus/ (see its meta.json).",
+    "explanation": "The FBiH Government alone asks the Central Bank to hold its deposits, without a joint decision of both Entities. Čl. 2 st. 3 tač. g allows the Central Bank to hold the Entities' deposits if they wish; čl. 52 st. 4 forbids it to act as banker of either Entity without a joint decision, and holding a government's deposits is a banker's service. One act, posterior does not order its provisions; the scopes cross (deposits only vs any banker or fiscal-agent role without a joint decision). Reconciling reading: holding a deposit is not 'acting as banker'; it is weak, hence a candidate of low severity. Text: Zakon o Centralnoj banci Bosne i Hercegovine as consolidated in corpus/ (see its meta.json). Formalized in MH-336 (BihLaw.Findings.Bih0128.conflict): holding an Entity's deposits is read as acting as its banker (čl. 52 st. 1 makes the Central Bank 'bankar i fiskalni agent' of the State, and čl. 54 st. 1 describes that work as accepting deposits and paying out on the depositor's orders). 'ukoliko to one žele' is feminine plural and may refer only to the institutions and commercial banks; it is encoded for the Entities too, which only narrows the permission. One act; tač. g also covers other public institutions and an Entity with a joint decision, čl. 52 st. 4 also fiscal-agent work: the conditions cross (unsettled_within_act_of_incomparable). Doubt: a court may read the task list of čl. 2 as subject to the detailed rule of čl. 52 st. 4; the act does not say so, and neither provision's conditions are narrower.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0128",
+      "theorem": "BihLaw.Findings.Bih0128.conflict"
+    }
   },
   {
     "id": "BIH-0129",
