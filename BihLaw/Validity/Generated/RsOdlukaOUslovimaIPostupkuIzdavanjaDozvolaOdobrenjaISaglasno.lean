@@ -45,12 +45,12 @@ theorem act_not_retroactive (S : Type) : (act S).retroactive = false := rfl
 
 /-- Provisions of `group1`. -/
 def group1Provisions : List String :=
-  ["čl. 36", "čl. 37"]
+  ["čl. 36 st. 1", "čl. 36 st. 2", "čl. 37 st. 1"]
 
 /-- The amending act whose final article gives `group1`'s dates. -/
 def group1By : String := "18/26"
 
-/-- The provisions čl. 36, čl. 37 as amended by 18/26: their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 36 st. 1, čl. 36 st. 2, čl. 37 st. 1 as amended by 18/26 (18/26 čl. 1 changes čl. 36 st. 1 tač. 5 and st. 2 tač. 7; čl. 2 changes čl. 37 st. 1 tač. 5): their dates (published and in force those of the amending act, ends the act's). -/
 def group1 (S : Type) : Validity S :=
   { published := .known (⟨2026, 3, 3⟩ : Date)
       (.gazette "18/26" "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"),

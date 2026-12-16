@@ -15,6 +15,9 @@ Checked for every meta.json that has `validity`, and for the acts in REQUIRED th
 - published <= in force, applies_from < ends (known dates only);
 - each provision names articles that exist.
 Application before entry into force (retroactive) is not an error; it is listed for review.
+A whole article ('čl. 46') in a group with `by` is warned about (MH-382) when that amending act's edits in
+scripts/corpus/amendments/<jurisdiction>-<slug>.json all name a paragraph of a many-paragraph article: list the paragraphs
+it wrote ('čl. 46 st. 11'), so that the paragraphs it left keep the act's dates.
 
   validity.py                 check, print the acts with unknown dates and those to review
   validity.py --list          one line per act: published, in force, applied from, ends
@@ -30,6 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CORPUS = ROOT / "corpus"
+AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 
 # The banking and AML bylaws (MH-118, MH-321 to MH-324): they must carry `validity` (MH-358).
 REQUIRED = [
@@ -64,6 +68,9 @@ RULES = {"published_plus_8", "from_in_force"}
 # The FBiH texts type 'lj' with the Cyrillic 'ј' in some words ('objavlјivanja'), kept as printed.
 EIGHTH_DAY = re.compile(r"osmog dana od (dana )?(objavl[jј]ivanja|objave)|осмог дана од (дана )?(објављивања|објаве)")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+WHOLE_ARTICLE = re.compile(r"^čl\. [0-9]+[a-zа-ш]?$")
+# Edits that write a whole article (amend.py): a provisions group may list the article itself.
+WHOLE_EDITS = {"replace_article", "insert_article"}
 
 
 def squeeze(text: str) -> str:
@@ -94,6 +101,8 @@ class Act:
         self.meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
         self.articles = read_jsonl(folder / "articles.jsonl")
         self.amending = read_jsonl(folder / "amending_acts.jsonl")
+        edits = AMENDMENTS / (self.name.replace("/", "-", 1) + ".json")
+        self.edits = json.loads(edits.read_text(encoding="utf8")) if edits.exists() else []
 
     def article_text(self, article: str, act: str | None = None) -> str | None:
         """The squeezed text of an article: of this act, or of the amending act `act` (amending_acts.jsonl)."""
@@ -107,6 +116,17 @@ class Act:
         """'čl. 38', 'čl. 2 st. 1 tač. 2', 'Prilog 1': the article (or entry) part must exist."""
         m = re.match(r"^(čl\. [0-9]+[a-zа-ш]?|[A-Za-z]+ [0-9IVX]+)", provision)
         return bool(m) and any(a.get("article") == m.group(1) for a in self.articles)
+
+    def partly_amended(self, article: str, by: str) -> bool:
+        """True when the amending act `by` ('70/26') edited only some paragraphs of a many-paragraph article: each of
+        its edits of the article names a paragraph and none writes the whole article (MH-382)."""
+        mine = [e for e in self.edits if str(e.get("by", "")).split(" ")[0] == by
+                and (e.get("article") if isinstance(e.get("article"), str) else (e.get("article") or {}).get("article"))
+                == article]
+        paragraphs = [a for a in self.articles if a.get("article") == article]
+        if not mine or len(paragraphs) != 1 or len(paragraphs[0].get("paragraphs", [])) < 2:
+            return False
+        return all(e.get("op") not in WHOLE_EDITS and ("paragraph" in e or "after" in e) for e in mine)
 
 
 def check_bound(act: Act, where: str, bound, published: dt.date | None, in_force: dt.date | None,
@@ -189,9 +209,11 @@ def check_window(where: str, published, in_force, applies_from, ends, problems: 
         review.append(f"{where}: applied from {applies_from}, before its entry into force {in_force} (retroactive)")
 
 
-def check_act(act: Act) -> tuple[list[str], list[str], list[str]]:
-    """Returns (problems, unknown dates, retroactive applications to review)."""
+def check_act(act: Act, warnings: list[str] | None = None) -> tuple[list[str], list[str], list[str]]:
+    """Returns (problems, unknown dates, retroactive applications to review); appends whole articles an amending act
+    changed only in part to `warnings`."""
     problems, unknown, review = [], [], []
+    warnings = [] if warnings is None else warnings
     v = act.meta.get("validity")
     name = act.name
     if not isinstance(v, dict):
@@ -230,6 +252,9 @@ def check_act(act: Act) -> tuple[list[str], list[str], list[str]]:
             if not act.has_provision(provision):
                 problems.append(f"{where}: no article for {provision!r} in articles.jsonl")
         by = p.get("by")
+        for provision in p["provisions"]:
+            if by and WHOLE_ARTICLE.match(provision) and act.partly_amended(provision, by):
+                warnings.append(f"{where}: {by} edited only some paragraphs of {provision}; list them ('{provision} st. N')")
         if by is not None and not any(a.get("act") == by for a in act.amending):
             problems.append(f"{where}: amending act {by!r} has no entry in amending_acts.jsonl")
         p_published = check_published(f"{where}.published", p.get("published"), problems) if by else published
@@ -260,7 +285,8 @@ def acts(paths: list[str]) -> list[Path]:
     return sorted(p.parent for p in CORPUS.glob("*/*/meta.json"))
 
 
-def run(folders: list[Path], required: list[str]) -> tuple[list[str], list[str], list[str], int]:
+def run(folders: list[Path], required: list[str],
+        warnings: list[str] | None = None) -> tuple[list[str], list[str], list[str], int]:
     problems, unknown, review, checked = [], [], [], 0
     for folder in folders:
         act = Act(folder)
@@ -270,7 +296,7 @@ def run(folders: list[Path], required: list[str]) -> tuple[list[str], list[str],
         if "validity" not in act.meta:
             continue
         checked += 1
-        p, u, r = check_act(act)
+        p, u, r = check_act(act, warnings)
         problems += p
         unknown += u
         review += r
@@ -301,7 +327,10 @@ def main() -> int:
                       + (f", {len(v.get('provisions', []))} provision group(s) with own dates" if v.get("provisions")
                          else ""))
         return 0
-    problems, unknown, review, checked = run(folders, [] if args.acts else REQUIRED)
+    warnings: list[str] = []
+    problems, unknown, review, checked = run(folders, [] if args.acts else REQUIRED, warnings)
+    for line in warnings:
+        print(f"warning: {line}")
     for line in unknown:
         print(f"unknown: {line}")
     for line in review:
@@ -309,7 +338,7 @@ def main() -> int:
     for line in problems:
         print(f"ERROR {line}")
     print(f"{checked} acts with validity checked: {len(problems)} problem(s), {len(unknown)} unknown date(s), "
-          f"{len(review)} to review")
+          f"{len(review)} to review, {len(warnings)} warning(s)")
     return 1 if problems else 0
 
 

@@ -148,6 +148,36 @@ class Fixture(unittest.TestCase):
     def test_provision_must_exist(self):
         self.assertIn("no article for 'čl. 9'", " ".join(self.check(self.amended(provisions=["čl. 9"]))[0]))
 
+    def warnings(self, provisions, edits, paragraphs=("(1) Banka je dužna …", "(2) Banka može …")):
+        rows = [json.loads(line) for line in (self.folder / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+        rows[0]["paragraphs"] = list(paragraphs)
+        (self.folder / "articles.jsonl").write_text(
+            "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in rows), encoding="utf8")
+        meta = {"title": "Odluka", "validity": self.amended(provisions=provisions),
+                "published": {"issue": "100/25", "date": "2025-12-31", "source": TOC}}
+        (self.folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf8")
+        act = validity.Act(self.folder)
+        act.edits = edits
+        found = []
+        problems, _, _ = validity.check_act(act, found)
+        self.assertEqual(problems, [])
+        return found
+
+    def test_whole_article_changed_in_part_warned(self):
+        edit = {"op": "replace", "by": "5/26 čl. 1", "article": "čl. 1", "paragraph": 2, "old": "može", "new": "mora"}
+        self.assertIn("5/26 edited only some paragraphs of čl. 1", " ".join(self.warnings(["čl. 1"], [edit])))
+        self.assertEqual(self.warnings(["čl. 1 st. 2"], [edit]), [])
+        insert = {"op": "insert_paragraph", "by": "5/26 čl. 1", "article": "čl. 1", "after": 2, "text": "(3) …"}
+        self.assertEqual(len(self.warnings(["čl. 1"], [insert])), 1)
+
+    def test_whole_article_kept_when_written_whole_or_single(self):
+        whole = {"op": "replace_article", "by": "5/26 čl. 1", "article": "čl. 1", "paragraphs": ["(1) …", "(2) …"]}
+        part = {"op": "replace", "by": "5/26 čl. 1", "article": "čl. 1", "paragraph": 1, "old": "dužna", "new": "obavezna"}
+        self.assertEqual(self.warnings(["čl. 1"], [part, whole]), [])
+        self.assertEqual(self.warnings(["čl. 1"], [part], paragraphs=("Banka je dužna …",)), [])
+        other = {**part, "by": "6/26 čl. 1"}
+        self.assertEqual(self.warnings(["čl. 1"], [other]), [])
+
     def test_required(self):
         (self.folder / "meta.json").write_text(json.dumps({"title": "Odluka"}), encoding="utf8")
         act = validity.Act(self.folder)
@@ -157,8 +187,10 @@ class Fixture(unittest.TestCase):
 
 class Corpus(unittest.TestCase):
     def test_corpus(self):
-        problems, _, _, checked = validity.run(validity.acts([]), validity.REQUIRED)
+        warnings = []
+        problems, _, _, checked = validity.run(validity.acts([]), validity.REQUIRED, warnings)
         self.assertEqual(problems, [])
+        self.assertEqual(warnings, [])
         self.assertGreaterEqual(checked, len(validity.REQUIRED))
 
     def test_required_exist(self):

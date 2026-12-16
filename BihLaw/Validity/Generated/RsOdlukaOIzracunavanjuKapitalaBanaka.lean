@@ -43,12 +43,12 @@ theorem act_not_retroactive (S : Type) : (act S).retroactive = false := rfl
 
 /-- Provisions of `group1`. -/
 def group1Provisions : List String :=
-  ["čl. 5", "čl. 16", "čl. 17", "čl. 22", "čl. 38", "čl. 44", "čl. 45", "čl. 46", "čl. 103", "čl. 134", "čl. 135", "čl. 141"]
+  ["čl. 5 st. 1", "čl. 16 st. 2", "čl. 17 st. 1", "čl. 17 st. 2", "čl. 17 st. 5", "čl. 22 st. 2", "čl. 38 st. 1", "čl. 38 st. 4", "čl. 44 st. 2", "čl. 44 st. 3", "čl. 45 st. 4", "čl. 46 st. 11", "čl. 103 st. 3", "čl. 134", "čl. 135", "čl. 141 st. 2"]
 
 /-- The amending act whose final article gives `group1`'s dates. -/
 def group1By : String := "70/26"
 
-/-- The provisions čl. 5, čl. 16, čl. 17, čl. 22, čl. 38, čl. 44, čl. 45, čl. 46, čl. 103, čl. 134, čl. 135, čl. 141 as amended by 70/26 (until 30.12.2026 banks apply the wording 70/26 replaces, which articles.jsonl no longer shows (meta.json notes)): their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 5 st. 1, čl. 16 st. 2, čl. 17 st. 1, čl. 17 st. 2, čl. 17 st. 5, čl. 22 st. 2, čl. 38 st. 1, čl. 38 st. 4, čl. 44 st. 2, čl. 44 st. 3, čl. 45 st. 4, čl. 46 st. 11, čl. 103 st. 3, čl. 134, čl. 135, čl. 141 st. 2 as amended by 70/26 (until 30.12.2026 banks apply the wording 70/26 replaces, which articles.jsonl no longer shows (meta.json notes)): their dates (published and in force those of the amending act, ends the act's). -/
 def group1 (S : Type) : Validity S :=
   { published := .known (⟨2026, 7, 28⟩ : Date)
       (.gazette "70/26" "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"),
