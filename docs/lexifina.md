@@ -78,6 +78,7 @@ How the code is taken:
 | `vendor/lexifina/Logic/Kernel/Search.lean` | `Logic/Kernel/Search.lean` | upstream `41d839a797f62119037e05733b74e438fde34b49`, here `930889f8a052d85d72dfd188f43ce0ce1bcdc068` | adapted (MH-348): `List.mem_map_of_mem _` (3 calls on 2 lines), `List.not_mem_nil _` (2 lines); nothing else |
 | `vendor/lexifina/Logic/Schemes/Boundary.lean` | `Logic/Schemes/Boundary.lean` | `14934b719bb192b2ffda211e9c65d451bfac6b8d` | none (byte-identical; MH-350) |
 | `vendor/lexifina/Logic/Schemes/Figures.lean` | `Logic/Schemes/Figures.lean` | `7195b957dfbf1326b191e31582ce44b493539387` | none (byte-identical; MH-350) |
+| `vendor/lexifina/Logic/Schemes/Definitions.lean` | `Logic/Schemes/Definitions.lean` | `2cd339ef7e5f74e71238069c4feda89607d95cf1` | none (byte-identical; MH-349) |
 
 Check: `git hash-object <file>` equals the blob above (for an adapted file, the second blob; undo the
 listed replacements to get the upstream one), and upstream
@@ -122,6 +123,22 @@ Differences: dates are calendar `Date`s ordered by `YYYYMMDD` (proved lexicograp
 days; entry into force and the first day of application are separate; a bound may be unknown (an
 `OpenTerm`, so nothing is proved from it); priority is BiH's (`PrevailsBy`, unchanged by dating), not
 upstream's `prevailing` by rank.
+
+## Definition circles (MH-349)
+
+Lexifina's `tools/defs.py` (not vendored: it reads the US Code's layout) finds two "means" definitions of one term
+with nested scopes. `scripts/corpus/definitions.py` adapts the idea to the BiH corpus and goes further: every
+definition of a domain's acts keyed by legal order, act, article, scope and version, the uses between them (resolved
+by explicit article references first, never across legal orders), strongly connected components, and a triage of
+each cycle after the schemes of `Logic/Schemes/Definitions.lean` (`restriction`, `exclusion`, `inclusion`,
+`excludingRestriction`, `selfDenial`, `self`). The pilot on procurement and concessions and its review are in
+`documentation/definitions/mh-349-pilot.md`.
+
+`Logic.Schemes.Definitions` is vendored unchanged (it imports only `Logic.Kernel.Law` and builds on 4.15.0).
+`BihLaw/DefinitionsDemo.lean` (fictional) shows the proposed proof shape for a BiH circle: the definitions as a
+`Logic.Defs`, a `Logic.Paradox` (no meaning) or `Logic.Circular` (several meanings) on a witness, and, as the
+negative control, `Defs.Determined` for the repaired reading. No finding uses it; `definition_defect` has no proof
+predicate yet (`docs/method.md` "Defects other than conflicts").
 
 ## Reproduce
 
