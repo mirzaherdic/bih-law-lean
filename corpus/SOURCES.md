@@ -527,6 +527,35 @@ entities and Brčko District: **the state has no health insurance or health care
 | brcko | Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine (19/20 prečišćeni tekst, 14/24) | Assembly register, folder 'Zakon o zdravstvenom osiguranju Brc--ko Distrikta BiH': the official consolidated text 19/20 ('precisceni tekst 07B19-20 …', of the 2002 law, cited there as '01/03', and 7/02, 19/07, 2/08, 34/08, 34/19) and 14/24 ('08B14 -24 …'), text layer with proper Unicode | **Ingested**, 14/24 applied (4 edits) |
 | brcko | Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine (5/23 prečišćeni tekst, 7/23, 31/24, 38/26) | Assembly register, folder 'Zakon o zdravstvenoj zas--titi Brc--ko Distrikta BiH': the official consolidated text 5/23 (of 38/11 … 16/20) and 7/23, 31/24, 38/26 (adopted 2 December 2026); also the earlier consolidated text 52/18 and 50/18, 34/19, 16/20, which 5/23 includes. Some article titles are on the line of the first paragraph in the text layer ('(Izjava) Direktor …') | **Ingested**, 7/23, 31/24, 38/26 applied (16 edits) |
 
+## Health insurance bylaws (MH-124)
+
+Roadmap phase 4, health insurance sweep, stage 1b: the main implementing bylaws of the health insurance laws, at most
+about twelve acts. Recipe: `scripts/corpus/health_insurance_bylaws.py` (the build of `labour_bylaws.py`). Searched on
+2026-12-16: the RS Health Insurance Fund's page 'Propisi → Pravilnici' (`zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/`;
+the page answers scripts with an empty body, its HTML is read through the WordPress API, `/wp-json/wp/v2/pages/25979`; the
+site's PDFs and API answers are cut at 4 096 bytes when fetched with curl from the runner, but not with Python's urllib),
+the Federal Ministry of Health's pages (`fmoh.gov.ba`, 'Lista zakonskih i podzakonskih akata' and the law page
+`/zakoni/4/zakon-o-zdravstvenom-osiguranju`), the FBiH Health Insurance and Reinsurance Institute's documents
+(`zzofbih.ba/dokumenti-zavoda/`, `/ostali-dokumenti/`), and the act lists (`gazette_toc.py`) of Službeni glasnik BiH
+2009–2026 (`--match ZDRAVSTVEN`), Službene novine FBiH 2008–2026 (health insurance, basic package, co-payment, sick-leave
+pay) and Službeni glasnik Republike Srpske 2023–2026 (health insurance, participacija, spriječenost, zdravstvenu zaštitu,
+medical devices and rehabilitation, treatment outside RS).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o načinu ostvarivanja zdravstvenog osiguranja osoba kojima je priznata međunarodna zaštita u BiH (Ministry for Human Rights and Refugees; Zakon o azilu čl. 78, 81) | Službeni glasnik BiH 16/17, Pravilnik o dopuni 17/26 (it repealed 54/10) | sluzbenilist.ba act pages | **Ingested** (14 articles), 17/26 applied (1 edit) |
+| rs | Правилник о поступку остваривања права на здравствену заштиту у Републици Српској (Minister; čl. 28 st. 3) | 53/25, 105/26 | Fund's gazette pages (text layer) | **Ingested** (26), 105/26 applied (8 edits) |
+| rs | Правилник о висини и начину плаћања партиципације (Minister; čl. 49 st. 5) | 112/25, 85/26 | Fund's gazette pages | **Ingested** (17), 85/26 applied (3 edits) |
+| rs | Правилник о поступку утврђивања привремене спријечености за рад (Fund's Management Board; čl. 76 st. 5) | 82/26 (it repealed 15/26) | Fund's gazette pages | **Ingested** (25) |
+| rs | Правилник о поступку обављања контроле извршавања закључених уговора и поступку заштите права осигураних лица (Minister; čl. 47 st. 4) | 58/24 | Fund's gazette pages | **Ingested** (15) |
+| rs | Правилник о условима и поступку за обезбјеђивање медицинских средстава (Fund's Management Board; čl. 44 st. 12) | 14/25, 20/25 (correction of a form), 28/26 | Fund's gazette pages | **Ingested** (58), 28/26 applied (6 edits); the list and price list of devices not ingested |
+| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације (Fund's Management Board; čl. 43 st. 7) | 69/24, 53/26 | Fund's gazette pages | **Ingested** (20), 53/26 applied (7 edits) |
+| rs | Правилник о поступку одобравања лијечења изван Републике Српске и начину остваривања здравствене заштите у иностранству | 106/23 (act lists 2024–2026: no amendment) | Fund's PDF `2025/12/2023-106_Pravilnik.pdf`: 17 scanned pages, no text layer | Not ingested (no OCR); follow-up |
+| rs | Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице | 48/23, 72/23, 11/24, 52/25, 102/25 | Fund's PDFs: 48/23 and 72/23 have a text layer whose Cyrillic is not decoded (neither `pdf_text.py` nor `font_cmap.py` reads it); 11/24, 52/25, 102/25 read | Not ingested; follow-up |
+| rs | Упутство о садржају медицинске и финансијске документације за поврат исплаћене накнаде плате и новчане накнаде; Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања; Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова | 15/26, 82/26; 48/24; 44/23, 98/26 | Fund's gazette pages | Not ingested (beyond this issue's size); follow-up |
+| rs | Правилник о основима за закључивање уговора са даваоцима здравствених услуга у 2026. (97/25, 6/26, 34/26) и 2027. години (99/26); Одлука о специјалистичко-консултативној здравственој заштити … (96/25); the Fund's internal information-security rulebook and policy | — | Fund's page | Not ingested: yearly contracting rules and internal acts, not rules on the insured's rights |
+| fbih | Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (Parliament, 21/09); Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja (Federal Ministry; dopuna 20/19; the base act is not in the act lists 2008–2026, so older); Naredba o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja (82/14, 107/14, 58/18, 1/26); Pravilnik o obimu prava na biomedicinski potpomognutu oplodnju na teret sredstava obaveznog zdravstvenog osiguranja (50/20, 21/22, 78/22); Sporazum o načinu i postupku korištenja zdravstvene zaštite van područja kantonalnog zavoda (Institute; amendments 14/17, 88/18, 27/22, 94/24, 2/26); Odluka o listi lijekova obaveznog zdravstvenog osiguranja (Government, 91/26 the latest) | Službene novine FBiH (act lists) | **No free official text found**: the gazette texts need a subscription; the Federal Ministry's list of acts names only the law, and its infertility page posts the rulebook financed from the Federation budget (a different act); zzofbih.ba posts the Institute's own decisions (co-financing, reimbursement of medicines, tariff) and the contribution-registration rulebook, not these | Not ingested; follow-up (look for copies on cantonal institutes' sites) |
+| brcko | Bylaws of the Zakon o zdravstvenom osiguranju Brčko distrikta (Government and Fund) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16, as in MH-257, MH-308); the Assembly register holds laws; no site of the Brčko Health Insurance Fund resolves (`fzobd.ba`, `fzo-bd.ba`) | Not available |
 ## Property and inheritance laws (MH-135)
 
 Roadmap phase 4, inheritance and property sweep, stage 1: the laws on real rights (stvarna prava), inheritance and land
@@ -548,6 +577,7 @@ Republike Srpske 2008–2026 (`gazette_toc.py --match "STVARNIM PRAVIMA" --match
 | brcko | Zakon o vlasništvu i drugim stvarnim pravima (8/24 prečišćeni tekst) | Assembly register, folder 'Zakon o vlasnis--tvu i dr.stvarnim pravima': the official consolidated text 8/24 ('003 8-24 …', of 11/01, 8/03, 40/04, 19/07, 26/21, 44/22; established 7 February 2024), and the base law and five amending acts; clean text layer | **Ingested** (official consolidated text, nothing later in the folder) |
 | brcko | Zakon o nasljeđivanju Brčko distrikta BiH (36/17) | Assembly register, folder 'Zakon o nasljedjivanju Brc--ko distrikta BiH' ('001 36-17 …'); clean text layer, the Assembly's letterhead repeated on page 2, four article titles on the line of the text | **Ingested** (no amending act in the folder) |
 | brcko | Zakon o registru zemljišta i prava na zemljištu (11/01, 1/03, 14/03, 19/07, 2/08); Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH (2/12, 31/13, 37/15, 48/18, 19/23; Appellate Court judgment 7/24); Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta BiH (26/04) | Assembly register, folders of those names; the 2001–2003 PDFs may be Win2PDF files | **Not ingested**: MH-392 |
+
 
 ## Gaps (filed as issues or for the owner)
 
