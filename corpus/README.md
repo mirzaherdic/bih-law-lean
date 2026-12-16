@@ -197,6 +197,39 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `period_minutes_min` / `period_minutes_max` (an e-Auction's duration), `multiplier_max` (a turnover cap as a multiple
   of the contract value), `hours_per_year`, `hours_min` (training hours), `reports_per_year_min`. Working days are
   `deadline_days` with "working days (radni dani)" in `action`.
+- Banking and AML laws (MH-119) use these addressees where they fit: `bank` (banka), `bank (with its organ)` where the
+  text names the organ that acts: `supervisory board` (nadzorni odbor), `management board` (uprava), `audit committee`
+  (odbor za reviziju), `internal audit` (interna revizija), `compliance function` (funkcija kontrole usklađenosti),
+  `risk management function`; `member of a bank's organ` (član nadzornog odbora / uprave), `founder` (osnivač),
+  `shareholder`, `qualifying holder` (lice sa kvalifikovanim učešćem / vlasnik kvalifikovanog učešća), `acquirer` (sticalac),
+  `branch of a foreign bank` (filijala strane banke), `foreign bank`, `representative office` (predstavništvo), `banking group`,
+  `parent entity`, `client` (klijent / korisnik bankarskih usluga, the act's own term follows), `depositor` (deponent),
+  `guarantor`, `external auditor` (društvo za reviziju / eksterni revizor), `banking agency` with its name (Agencija za
+  bankarstvo FBiH, Agencija za bankarstvo RS; also `banking agency (FBiH or RS)` where a Brčko or state text names either),
+  `Agency's management board` (Upravni odbor Agencije), `Agency's director` (direktor), `Agency employee`, `temporary
+  administrator` (privremeni upravnik / privremeni upravnik banke), `special administrator`, `liquidator` (likvidacioni
+  upravnik), `bankruptcy administrator` (stečajni upravnik), `Deposit Insurance Agency` (Agencija za osiguranje depozita BiH),
+  `Central Bank of BiH` (Centralna banka BiH), `Governing Board` (Upravno vijeće Centralne banke), `Governor` (guverner),
+  `Council of Ministers`, `Presidency of BiH`, `Parliamentary Assembly of BiH`, `Parliament of the FBiH`, `National Assembly
+  of RS`, `government` (Vlada FBiH / RS / Brčko distrikta), `ministry (…)`, `court`, `ombudsman for banking` (ombudsmen za
+  bankarski sistem); AML: `obliged entity` (obveznik), `obliged entity (bank)` and the like where the text names a category,
+  `AML officer` (ovlašteno lice) and `deputy AML officer`, `FIU` (Finansijsko-obavještajno odjeljenje, FOO, of SIPA),
+  `supervisory body` (nadzorni organ: the banking agencies, securities commissions, insurance agencies, tax authorities and
+  the others the act lists; the body's name follows where the text names one), `customer` (stranka), `beneficial owner`
+  (stvarni vlasnik), `politically exposed person`, `lawyer`, `notary`, `auditor`, `prosecutor`, `competent authority`,
+  `responsible person`, `any person`. Value keys besides deadlines and fines: `capital_km_min` (a minimum capital),
+  `amount_km` / `amount_km_min` / `amount_km_max`, `amount_eur` / `amount_eur_min`, `threshold_km` / `threshold_eur` (e.g. a
+  cash transaction reported or a customer identified from that sum), `percent` / `percent_min` / `percent_max` (capital
+  ratios, holding shares, exposure limits), `ratio_min`, `count` / `count_min` / `count_max` (e.g. board members),
+  `period_years` / `period_years_min` / `period_years_max` (a term of office), `period_months`, `period_days`,
+  `retention_years_min` / `retention_years` (records kept), `deadline_date`, `applies_from` (an ISO date), `age_years_min`,
+  `work_experience_years_min` and `ects_credits_min` (a board member's or ombudsman's qualifications), `count_per_year_min` /
+  `reports_per_year_min`, `notice_days_min` / `notice_months_max` and the like, `extension_months_max`, `fine_multiplier` (a
+  repeated offence). List items labelled with two letters ("aa)", "fff)") or with đ, ž, lj have no `tač.` form: they are
+  further norms on the paragraph (or article), the item named at the start of `action` ("(tač. aa) …").
+  Penal provisions: one norm per listed conduct (modality `prohibition`), with the fine range of the legal person in
+  `fine_min_km` / `fine_max_km`; the responsible person's (or natural person's) range is a further norm on the paragraph
+  that names it. A provision that applies only during a transitional period carries that period as a condition.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
