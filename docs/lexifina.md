@@ -189,3 +189,13 @@ measurements by `scripts/benchmark/run.py`, results and the go/no-go in
 outcome), 2 certified through the adapters (BIH-0124 not: the adapters take duties only, MH-369), both
 rejected cases found as raw collisions and proved `Settled`. Go for the narrow MH-355 pilot on fee and
 threshold schedules under the rollout conditions listed there; no corpus-wide run.
+
+## Deterministic discovery pilot (MH-355)
+
+`BihLaw/Discovery/Core.lean` adds grid probes on top of `BihLaw.Threshold`: a rule no value reaches
+(`unreachable_of_none`), one condition implying another for every value (`implies_of_none`, hence *lex specialis*
+via `moreSpecific_of_grid`), and a non-inclusion witness (`not_moreSpecific_of_witness`). `scripts/discovery/run.py`
+turns evidence-linked JSON schedules into generated modules (`BihLaw/Discovery/Zjn108.lean`, `Zjn93`, `Zjn87`) whose
+answers are `decide` theorems. On three ZJN schedules: BIH-0075 found and carried to `GenuineConflictAt`, BIH-0084
+found and `Settled`, čl. 93 st. 7–8 free of overlaps and gaps, controls behave; no new candidate. Report and decision:
+`documentation/discovery/mh-355.md`.

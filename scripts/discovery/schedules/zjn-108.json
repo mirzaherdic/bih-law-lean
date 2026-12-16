@@ -1,0 +1,430 @@
+{
+  "act_dir": "state/zakon-o-javnim-nabavkama",
+  "act": "Zakon o javnim nabavkama",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+  "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
+  "id": "zjn-108",
+  "module": "Zjn108",
+  "title": "ZJN čl. 108 st. 1: appeal fee by the estimated value of the procurement",
+  "situation": {
+    "name": "Appeal",
+    "doc": "An appeal (žalba) to the URŽ whose estimated procurement value is known and published, by that value (st. 2: from the tender documents; st. 3: of the lots appealed)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "procijenjena vrijednost nabavke",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 108 st. 2",
+        "quote": "na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "amount",
+    "unit": "fening",
+    "doc": "the fee the appellant must pay (11.250,00 KM is 1125000)"
+  },
+  "domain": {
+    "when": [],
+    "doc": "every appeal whose estimated value is known and published: st. 1 obliges every appellant to pay a fee",
+    "evidence": {
+      "article": "čl. 108 st. 1",
+      "quote": "Žalilac je obavezan platiti naknadu za pokretanje žalbenog postupka u iznosu od"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 108 st. 1 tač. a",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-ta",
+      "when": [
+        [
+          "le",
+          "value",
+          50000
+        ]
+      ],
+      "out": 75000,
+      "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. b",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tb",
+      "when": [
+        [
+          "ge",
+          "value",
+          50001
+        ],
+        [
+          "le",
+          "value",
+          80000
+        ]
+      ],
+      "out": 120000,
+      "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. c",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tc",
+      "when": [
+        [
+          "ge",
+          "value",
+          80001
+        ],
+        [
+          "le",
+          "value",
+          250000
+        ]
+      ],
+      "out": 300000,
+      "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. d",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-td",
+      "when": [
+        [
+          "ge",
+          "value",
+          250001
+        ],
+        [
+          "le",
+          "value",
+          400000
+        ]
+      ],
+      "out": 525000,
+      "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. e",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-te",
+      "when": [
+        [
+          "ge",
+          "value",
+          400001
+        ],
+        [
+          "le",
+          "value",
+          800000
+        ]
+      ],
+      "out": 750000,
+      "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. f",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tf",
+      "when": [
+        [
+          "ge",
+          "value",
+          800001
+        ],
+        [
+          "le",
+          "value",
+          9000000
+        ]
+      ],
+      "out": 1125000,
+      "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+    },
+    {
+      "cite": "čl. 108 st. 1 tač. g",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tg",
+      "when": [
+        [
+          "ge",
+          "value",
+          9000000
+        ]
+      ],
+      "out": 1500000,
+      "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+    }
+  ],
+  "readings": [
+    "Measure in whole KM: every band of st. 1 is written in whole KM (50.000,00 / 50.001,00), so the primary reading counts the value in whole KM. The fening reading is run as a variant.",
+    "'do X' is read inclusive (≤ X), 'od X' inclusive (≥ X), 'jednaka ili veća od X' as ≥ X, as the words say.",
+    "St. 3 only says which value is read (the lots appealed); it adds no condition."
+  ],
+  "outside": [
+    {
+      "article": "čl. 108 st. 5",
+      "quote": "Ako procijenjena vrijednost nabavke nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena, naknada za pokretanje žalbenog postupka plaća se u iznosu od 2.000,00 KM.",
+      "status": "unsupported",
+      "why": "a yes/no feature (value unknown or not published), not a measure compared with a constant; the situation type is restricted to known, published values in every rule alike"
+    }
+  ],
+  "variants": [
+    {
+      "name": "fening",
+      "kind": "reading",
+      "unit": "fening",
+      "doc": "the same bands with the value counted in fening (the value as a sum of money)",
+      "rules": [
+        {
+          "cite": "čl. 108 st. 1 tač. a",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-ta",
+          "when": [
+            [
+              "le",
+              "value",
+              5000000
+            ]
+          ],
+          "out": 75000,
+          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. b",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tb",
+          "when": [
+            [
+              "ge",
+              "value",
+              5000100
+            ],
+            [
+              "le",
+              "value",
+              8000000
+            ]
+          ],
+          "out": 120000,
+          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. c",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tc",
+          "when": [
+            [
+              "ge",
+              "value",
+              8000100
+            ],
+            [
+              "le",
+              "value",
+              25000000
+            ]
+          ],
+          "out": 300000,
+          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. d",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-td",
+          "when": [
+            [
+              "ge",
+              "value",
+              25000100
+            ],
+            [
+              "le",
+              "value",
+              40000000
+            ]
+          ],
+          "out": 525000,
+          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. e",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-te",
+          "when": [
+            [
+              "ge",
+              "value",
+              40000100
+            ],
+            [
+              "le",
+              "value",
+              80000000
+            ]
+          ],
+          "out": 750000,
+          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. f",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tf",
+          "when": [
+            [
+              "ge",
+              "value",
+              80000100
+            ],
+            [
+              "le",
+              "value",
+              900000000
+            ]
+          ],
+          "out": 1125000,
+          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. g",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tg",
+          "when": [
+            [
+              "ge",
+              "value",
+              900000000
+            ]
+          ],
+          "out": 1500000,
+          "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+        }
+      ]
+    },
+    {
+      "name": "repaired",
+      "kind": "control",
+      "doc": "repaired control: tač. g 'veća od 9.000.000,00 KM'; must come out with no overlap and no gap",
+      "rules": [
+        {
+          "cite": "čl. 108 st. 1 tač. a",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-ta",
+          "when": [
+            [
+              "le",
+              "value",
+              50000
+            ]
+          ],
+          "out": 75000,
+          "evidence": "750,00 KM za procijenjenu vrijednost nabavke do 50.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. b",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tb",
+          "when": [
+            [
+              "ge",
+              "value",
+              50001
+            ],
+            [
+              "le",
+              "value",
+              80000
+            ]
+          ],
+          "out": 120000,
+          "evidence": "1.200,00 KM za procijenjenu vrijednost nabavke od 50.001,00 KM do 80.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. c",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tc",
+          "when": [
+            [
+              "ge",
+              "value",
+              80001
+            ],
+            [
+              "le",
+              "value",
+              250000
+            ]
+          ],
+          "out": 300000,
+          "evidence": "3.000,00 KM za procijenjenu vrijednost nabavke od 80.001,00 KM do 250.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. d",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-td",
+          "when": [
+            [
+              "ge",
+              "value",
+              250001
+            ],
+            [
+              "le",
+              "value",
+              400000
+            ]
+          ],
+          "out": 525000,
+          "evidence": "5.250,00 KM za procijenjenu vrijednost nabavke od 250.001,00 KM do 400.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. e",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-te",
+          "when": [
+            [
+              "ge",
+              "value",
+              400001
+            ],
+            [
+              "le",
+              "value",
+              800000
+            ]
+          ],
+          "out": 750000,
+          "evidence": "7.500,00 KM za procijenjenu vrijednost nabavke od 400.001,00 KM do 800.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. f",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tf",
+          "when": [
+            [
+              "ge",
+              "value",
+              800001
+            ],
+            [
+              "le",
+              "value",
+              9000000
+            ]
+          ],
+          "out": 1125000,
+          "evidence": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+        },
+        {
+          "cite": "čl. 108 st. 1 tač. g",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-108-1-tg",
+          "when": [
+            [
+              "gt",
+              "value",
+              9000000
+            ]
+          ],
+          "out": 1500000,
+          "evidence": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM",
+          "altered": "control: tač. g read 'veća od 9.000.000,00 KM' instead of 'jednaka ili veća od'"
+        }
+      ]
+    }
+  ],
+  "known": [
+    {
+      "finding": "BIH-0075",
+      "pair": [
+        "čl. 108 st. 1 tač. f",
+        "čl. 108 st. 1 tač. g"
+      ],
+      "role": "positive control"
+    }
+  ]
+}

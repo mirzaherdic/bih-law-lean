@@ -1,0 +1,127 @@
+{
+  "act_dir": "state/zakon-o-javnim-nabavkama",
+  "act": "Zakon o javnim nabavkama",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+  "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
+  "id": "zjn-87",
+  "module": "Zjn87",
+  "title": "ZJN čl. 87 st. 2–3: procedure for low-value purchases of goods or services",
+  "situation": {
+    "name": "Purchase",
+    "doc": "A purchase of goods or services (works have the 80.000,00 KM bounds of st. 2 and are left out of the situation type, so out of both rules alike), by its estimated value and the annual estimated value of purchases of the same kind."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "procijenjena vrijednost nabavke",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 87 st. 3",
+        "quote": "čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM"
+      }
+    },
+    {
+      "field": "annual",
+      "name": "ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 87 st. 3",
+        "quote": "ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Procedure",
+    "doc": "the procedure the paragraph makes the contracting authority use",
+    "values": [
+      {
+        "ctor": "konkurentskiZahtjev",
+        "label": "konkurentskog zahtjeva za dostavu ponuda"
+      },
+      {
+        "ctor": "direktniSporazum",
+        "label": "direktnog sporazuma"
+      }
+    ]
+  },
+  "domain": null,
+  "rules": [
+    {
+      "cite": "čl. 87 st. 2",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-87-2",
+      "when": [
+        [
+          "lt",
+          "value",
+          50000
+        ],
+        [
+          "lt",
+          "annual",
+          50000
+        ]
+      ],
+      "out": "konkurentskiZahtjev",
+      "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge"
+    },
+    {
+      "cite": "čl. 87 st. 3",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-87-3",
+      "when": [
+        [
+          "le",
+          "value",
+          6000
+        ],
+        [
+          "le",
+          "annual",
+          10000
+        ]
+      ],
+      "out": "direktniSporazum",
+      "evidence": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+    }
+  ],
+  "readings": [
+    "Measures in whole KM, as written; 'manja od' strict, 'jednaka ili manja od' inclusive, 'nije jednaka ili veća od' strict, 'nije veća od' inclusive.",
+    "That the annual value includes the purchase (annual ≥ value) is a constraint between two measures, which the grid does not take: the search ranges over pairs that break it too. Every grid point used as a witness is checked against it by run.py (`constraints`)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 87 st. 4",
+      "quote": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
+      "status": "unsupported",
+      "why": "a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3"
+    },
+    {
+      "article": "čl. 87 st. 2",
+      "quote": "odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM",
+      "status": "unsupported",
+      "why": "works are a category (goods or services vs works); left out of the situation type, so out of both rules alike"
+    }
+  ],
+  "no_domain_why": "čl. 87 names no domain of values it must cover (values from 50.000,00 KM go to čl. 14), so no gap search is run",
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0084",
+      "pair": [
+        "čl. 87 st. 2",
+        "čl. 87 st. 3"
+      ],
+      "role": "settled control (rejected finding)"
+    }
+  ],
+  "constraints": [
+    {
+      "left": "annual",
+      "op": "ge",
+      "right": "value",
+      "why": "the annual estimated value of purchases of the same kind includes the purchase itself (read from 'ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou'); a constraint between two measures, which the grid does not take, so every point the search uses is checked against it here"
+    }
+  ]
+}
