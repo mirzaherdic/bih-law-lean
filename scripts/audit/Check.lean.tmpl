@@ -3,7 +3,8 @@ Proof integrity audit of a built Lean environment (MH-344), filled in by scripts
 appended to the imports (`import BihLaw`) or to a fixture, and `@REQUIRED@` becomes the list of theorem
 names that must exist.
 
-Audited: every constant of a module under `BihLaw` and every constant of the file itself.
+Audited: every constant of a module under one of `@MODULES@` (`AUDITED_MODULES` in run.py) and every
+constant of the file itself.
 - No axiom is declared, except the compiler's own unsafe auxiliaries (`…_spec_n`), which the kernel
   never lets a safe declaration use.
 - No unsafe declaration other than such compiler auxiliaries (`…_cstage2`, `…_closed_n`).
@@ -20,13 +21,14 @@ run_cmd do
   let allowed : List Name := @ALLOWED@
   let allowedOpaque : List Name := @OPAQUE@
   let required : List String := @REQUIRED@
+  let modules : List Name := @MODULES@
   let mut roots : Array Name := #[]
   let mut problems : Array String := #[]
   let mut audited := 0
   let mut consts : Array (Name × ConstantInfo) := #[]
   for (name, info) in env.constants.map₁.toList do
     let some idx := env.getModuleIdxFor? name | continue
-    if (`BihLaw).isPrefixOf env.header.moduleNames[idx.toNat]! then
+    if modules.any (·.isPrefixOf env.header.moduleNames[idx.toNat]!) then
       consts := consts.push (name, info)
   for (name, info) in env.constants.map₂.toList do
     consts := consts.push (name, info)

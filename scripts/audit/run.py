@@ -30,6 +30,8 @@ TEMPLATE = Path(__file__).resolve().parent / "Check.lean.tmpl"
 ALLOWED_AXIOMS = ["propext", "Quot.sound", "Classical.choice"]
 # opaque constants a theorem may mention; nothing about them is provable, so they assume nothing
 ALLOWED_OPAQUE = ["BihLaw.OpenTerm.Holds"]
+# module prefixes whose declarations are audited: the project and the vendored Lexifina code (docs/lexifina.md)
+AUDITED_MODULES = ["BihLaw", "Logic", "LexifinaCompat"]
 WORKDIR = ROOT / ".lake" / "audit"
 
 
@@ -62,6 +64,7 @@ def audit_source(text: str, required: list[str]) -> str:
     check = (TEMPLATE.read_text(encoding="utf8")
              .replace("@ALLOWED@", _lean_list(ALLOWED_AXIOMS, True))
              .replace("@OPAQUE@", _lean_list(ALLOWED_OPAQUE, True))
+             .replace("@MODULES@", _lean_list(AUDITED_MODULES, True))
              .replace("@REQUIRED@", _lean_list(required, False)))
     return "".join(lines[:k]) + "import Lean\n" + "".join(lines[k:]) + "\n" + check
 
@@ -80,10 +83,10 @@ def lean_audit(text: str, required: list[str], name: str = "Audit") -> tuple[boo
 
 
 def main(argv: list[str]) -> int:
-    problems = scan.scan_tree()
+    problems = scan.scan_tree() + scan.scan_tree(sub="vendor")
     summary = ""
     if "--source-only" not in argv:
-        passed, found, out = lean_audit("import BihLaw\n", required_theorems())
+        passed, found, out = lean_audit("import BihLaw\nimport LexifinaCompat\n", required_theorems())
         problems += found
         if not passed and not found:
             problems.append("the Lean audit did not run (run `lake build` first):\n" + out.strip())
@@ -91,7 +94,7 @@ def main(argv: list[str]) -> int:
     for p in problems:
         print(p)
     if not problems:
-        print("OK: no proof shortcut in BihLaw/" + (f"; {summary}." if summary else "."))
+        print("OK: no proof shortcut in BihLaw/ or vendor/" + (f"; {summary}." if summary else "."))
     return 1 if problems else 0
 
 

@@ -192,7 +192,7 @@ def main() -> int:
     lint_count = check_lint(problems)
     sys.path.insert(0, str(ROOT / "scripts" / "audit"))
     import scan
-    problems += scan.scan_tree(ROOT)
+    problems += scan.scan_tree(ROOT) + scan.scan_tree(ROOT, "vendor")  # vendor/: docs/lexifina.md
     for line in problems:
         print(line)
     if not problems:
