@@ -1180,7 +1180,7 @@ Candidate only, not formalized. A fixed-term worker (or one who retires) is on s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **42** · reference to a deleted provision: **7** · repeated word: **7**
+Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **7** · repeated word: **7**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1239,6 +1239,12 @@ broken internal reference: 1 · reference to a deleted provision: 2
 - LINT-00018 (probable, reference to a deleted provision) čl. IV.B.7: “članovima IV. B. 5, IV. B.
 8 i IV. C. 6” → čl. IV.B.8. fbih/ustav-federacije-bosne-i-hercegovine čl. IV.B.8 is printed with its heading and no text; the source's footnote on it reads '41) Član IV.B.3.8. se briše Amandmanom XCI.' (repealed by Amendment XCI; meta.json 'repealed', read in https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf). The reference names no act; an id of chapter, section letter and article is this Constitution's own numbering (no other act in the corpus numbers so), so it is read as this act. Lean: `BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine.lint_00018`
 - LINT-00019 (probable, reference to a deleted provision) čl. IV.B.7: “članu IV. B. 6. (1)” → čl. IV.B.6. fbih/ustav-federacije-bosne-i-hercegovine čl. IV.B.6 is printed with its heading and no text; the source's footnote on it reads '37) Odredbe ovog člana prestale su da važe na osnovu Amandmana XLVI.' (repealed by Amendment XLVI; meta.json 'repealed', read in https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf). The reference names no act; an id of chapter, section letter and article is this Constitution's own numbering (no other act in the corpus numbers so), so it is read as this act. Lean: `BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine.lint_00019`
+
+### corpus/fbih/zakon-o-bankama
+
+broken internal reference: 1
+
+- LINT-00058 (probable, broken internal reference) čl. 190: “članom 55. stav (2) tačka bb) i članom 67. stav (1) tačka i) ovog zakona” → čl. 55 st. 2. fbih/zakon-o-bankama čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOBankama.lint_00058`
 
 ### corpus/fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca
 

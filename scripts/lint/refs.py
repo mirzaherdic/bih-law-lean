@@ -47,7 +47,7 @@ KW = {
     # "stav. 4." (FBiH Zakon o radu čl. 171) only before a number; "t." for tačka (RS laws: "stav 1. t. 1) i 2)") only
     # before a label closed by ")", so that "t.j." and other abbreviations are not read as points (MH-270)
     "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?\.(?=[ \t]\d)|stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
-    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|t\.(?=\s*(?:\d+|[a-z])\))",
+    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|t\.(?=\s*(?:\d+|[a-z]{1,2})\))",
     "al": r"alinej(?:ama|om|a|e|i|u)|al\.",
 }
 KW_RE = re.compile(r"(?<![\wčćžšđ])(?:(?P<art>%s)|(?P<par>%s)|(?P<pt>%s)|(?P<al>%s))" % (KW["art"], KW["par"], KW["pt"], KW["al"]), re.I)
@@ -145,7 +145,8 @@ class Parser:
             return re.compile(r"\((\d+)\)\.?|(\d+)(?!\d)\.?")
         if kind == "pt":
             # a number in quotation marks: "tačkama 1, 6, 7, 8 i “10” ovog zakona" (Brčko ZUP čl. 231)
-            return re.compile(r"(\d+|[a-zčćžšđ])\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]|([a-z])(?![\wčćžšđ])\.?")
+            # a doubled letter: "tačka nn) ove odluke" (FBiH capital decision čl. 65; MH-377)
+            return re.compile(r"(\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]|([a-z])(?![\wčćžšđ])\.?")
         return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
 
     @staticmethod

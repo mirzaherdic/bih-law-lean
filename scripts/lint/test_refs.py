@@ -183,6 +183,41 @@ class ItemsTest(unittest.TestCase):
         # MH-270: FBiH Zakon o radu čl. 24 prints "k.otkaznom roku"
         self.assertEqual(kl(run.items_of("(1) Uvod:\na. x;\nb.dužini;\nc.druge podatke.")), ("letter", ["a", "b", "c"]))
 
+    def test_doubled_letters(self):
+        """MH-377: a list that reaches the alphabet's last letter goes on with doubled letters in the same order."""
+        import run
+        bih = "abcdefghijklmnoprstuvz"
+        lines = lambda labs: "(1) Pojmovi:\n" + "\n".join(f"{x}) t" for x in labs)
+        self.assertEqual(kl(run.items_of(lines(list(bih) + ["aa", "bb"]))), ("letter", list(bih) + ["aa", "bb"]))
+        latin = "abcdefghijklmnopqrstuvwxyz"   # with q, w, x, y (FBiH Odluka o izračunavanju kapitala banke čl. 2)
+        self.assertEqual(kl(run.items_of(lines(list(latin) + ["aa", "bb", "cc"])))[1][-4:], ["z", "aa", "bb", "cc"])
+        paren = "(1) Pojmovi:\n" + "\n".join(f"({x}) t" for x in list(bih) + ["aa"])  # "(aa)"
+        self.assertEqual(kl(run.items_of(paren))[1][-2:], ["z", "aa"])
+        # a gap in the single letters ("u)" then "z)", no "v)"), among the doubled letters, or doubles before the end
+        self.assertEqual(run.items_of(lines([x for x in bih if x != "v"] + ["aa"])).why, "irregular numbering")
+        self.assertEqual(run.items_of(lines(list(bih) + ["aa", "cc"])).why, "irregular numbering")
+        self.assertEqual(run.items_of(lines(list(bih) + ["bb"])).why, "irregular numbering")
+        self.assertEqual(run.items_of(lines(["a", "b", "c", "aa"])).why, "irregular numbering")
+        self.assertEqual(run.items_of(lines(list(bih) + ["aa", "b"])).why, "irregular numbering")
+        # the doubles follow the alphabet the singles ran in: after "…, x, y, z" (Latin) "pp, qq" is regular, after
+        # "…, v, z" (BiH, no q) it is not
+        self.assertEqual(run.items_of(lines(list(bih) + [c + c for c in "abcdefghijklmnopq"])).why, "irregular numbering")
+        self.assertEqual(run.items_of(lines(list(latin) + [c + c for c in "abcdefghijklmnopr"])).why, "irregular numbering")
+        # the list goes on inside the last item's line (state procurement Uputstvo čl. 20 st. 1: "z) …, aa) …, bb) …")
+        inline = "(1) Pojmovi:\n" + "\n".join(f"{x}) t," for x in bih) + " aa) u, bb) w."
+        self.assertEqual(run.items_of(inline).why, "the list goes on inside a line")
+        self.assertEqual(run.items_of(lines(list(bih) + ["aa"]) + ", bb) w.").why, "the list goes on inside a line")
+        # a citation of the next point inside the last item is no continuation
+        self.assertEqual(kl(run.items_of(lines(list(bih)) + " iz tačke aa) člana 4. ovog zakona."))[1][-1], "z")
+        # a word of two letters is no label: "od) …" is not read as an item
+        self.assertIsNone(run.item_style("ab) x"))
+
+    def test_point_with_doubled_letter(self):
+        bih = "abcdefghijklmnoprstuvz"
+        defs = "(1) Pojmovi:\n" + "\n".join(f"{x}) t;" for x in list(bih) + ["aa", "bb"])
+        hits, _ = lint({"čl. 2": [defs], "čl. 3": ["(1) Iz člana 2. stav (1) tačka cc) i tačka bb) ovog zakona."]})
+        self.assertEqual(hits, [("čl. 3", "čl. 2 st. 1 tač. cc", {"kind": "letter", "label": "cc"}, "certain")])
+
     def test_point_of_this_article(self):
         hits, _ = lint({"čl. 1": ["(1) Organ:\na) x;\nb) y.", "(2) Iz stava 1. tačka c) ovog člana i tačke b) stava 1. ovog člana."]})
         self.assertEqual(hits, [("čl. 1", "čl. 1 st. 1 tač. c", {"kind": "letter", "label": "c"}, "certain")])

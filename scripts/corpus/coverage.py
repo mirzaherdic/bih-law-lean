@@ -248,7 +248,8 @@ def add_items(par: Unit, p: str, offset: int, items, units: list[Unit]) -> None:
     top = [(at, st) for at, st in found if st[0] == style]
     printed = [st[2] for _, st in top]
     spans = []
-    if style in ADDRESSABLE_STYLES and all(re.fullmatch(r"[a-z]|\d+", lab) for lab in printed):
+    # a doubled letter ("aa)") past the last single letter (lint.consecutive, MH-377)
+    if style in ADDRESSABLE_STYLES and all(re.fullmatch(r"([a-z])\1?|\d+", lab) for lab in printed):
         for (at, _), lab in zip(top, printed):
             m = check_norms.list_item_match(p, lab)
             s = m.start() + (1 if m and p[m.start()] == "\n" else 0) if m else -1

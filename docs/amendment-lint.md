@@ -142,7 +142,8 @@ text does. The three persisting defects are the act's own (`findings/lint.json`)
 was noted by hand: čl. 43 st. 4 of the bill writes 'iz stvaa 3. ovog člana' — the parser does not read a misspelt
 'stava' as a reference, so it is neither checked nor counted as unresolved; the new čl. 6 st. 2 is printed '2.' while
 čl. 6's present text has no number and the bill does not say that it becomes st. 1; the new čl. 102 st. 1 lists
-points a) to z) and then 'aa)', 'bb)', which the linter does not read as a regular list. None of these is a finding,
+points a) to z) and then 'aa)', 'bb)', which the linter did not read as a regular list (it does since MH-377; nothing
+cites those points, so the report is unchanged). None of these is a finding,
 and no legal conclusion follows from the report.
 
 ## Fixture
