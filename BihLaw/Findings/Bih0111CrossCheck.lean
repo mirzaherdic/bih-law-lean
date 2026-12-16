@@ -36,10 +36,12 @@ tač. 2: it cannot continue, and the conditions for bankruptcy are not met. The 
 both be taken: compulsory liquidation comes with withdrawal of the licence (čl. 265 st. 4), and a
 bank in restructuring keeps it (below). So the two duties collide (`collide`).
 
-**Why it is not a genuine conflict (my reading).** "uslovi za otvaranje stečajnog postupka" in
+**Why it is not a genuine conflict (my reading; two readings the text leaves open, below).**
+"uslovi za otvaranje stečajnog postupka" in
 čl. 265 st. 1 tač. 2 are the conditions of čl. 272 st. 2, and the first of them is "ako nisu
 ispunjeni uslovi za restrukturiranje banke". So wherever the conditions of čl. 231 st. 1 hold, the
-conditions for bankruptcy do not, and čl. 265 st. 1 tač. 2 applies too: the restructuring duty
+conditions for bankruptcy do not, and čl. 265 st. 1 tač. 2 applies too (tač. 3 holds for every
+licensed bank, below): the restructuring duty
 covers a strict part of the liquidation duty's cases (`restructuring_within_liquidation`), the part
 where the Agency also finds that no other measure would help and that restructuring is in the public
 interest. Within one act, rank and legal order, and with no priority clause either way, the narrower
@@ -57,8 +59,10 @@ odluke o restrukturiranju banke" (čl. 30 st. 1 tač. 7).
   as the grounds only (`liquidationGroundsOnly`), the restructuring duty also reaches banks with a
   ground for bankruptcy (an insolvent bank), the liquidation duty banks without public interest in
   their restructuring, so neither is narrower and the collision is genuine
-  (`conflict_if_grounds_only`). I hold the first reading the right one, so this finding is not
-  certified by this cross-check.
+  (`conflict_if_grounds_only`). The first reading follows the words of čl. 272 st. 2; but čl. 265
+  st. 2 itself uses the two words for one thing ("a nisu ispunjeni uslovi za otvaranje stečajnog
+  postupka" in tač. 3, "a ne postoje razlozi za otvaranje stečajnog postupka" in tač. 4), so the text
+  does not settle it, and the finding is not certified by this cross-check.
 * *Liquidation and restructuring exclude each other.* "banka" is a company "koje ima dozvolu za rad
   Agencije" (čl. 2 tač. 1); the licence of a bank in restructuring is withdrawn only once its assets
   and liabilities were transferred and the goals achieved, or once the goals cannot be achieved
@@ -66,12 +70,20 @@ odluke o restrukturiranju banke" (čl. 30 st. 1 tač. 7).
   odluke o restrukturiranju" (tač. 7). So complying with čl. 231 st. 1 means opening restructuring
   over a bank that keeps its licence, and complying with čl. 265 means withdrawing it at once
   (st. 4). That is the clash encoded in `Conduct`.
-* *The cases of čl. 265 st. 1 are alternatives.* Despite the "i" before tač. 3 the paragraph lists
-  "slučajevi"; tač. 1 (a temporary administrator's report) is plainly a case of its own, as are the
-  four points of st. 2, which close the same way. Tač. 2 is read alone. Read cumulatively, tač. 3
-  ("nisu ispunjeni uslovi za sprovođenje dobrovolјne likvidacije") would hold in every situation
-  modelled here anyway: voluntary liquidation needs "dovolјno finansijskih sredstava za pokriće svih
-  svojih obaveza" (čl. 260 st. 2), which a bank that cannot continue does not have.
+* *Tač. 3 of čl. 265 st. 1.* Despite the "i" before tač. 3 the paragraph lists "slučajevi"; tač. 1
+  (a temporary administrator's report) is plainly a case of its own, as are the four points of st. 2,
+  which close the same way. Tač. 3 ("ako nisu ispunjeni uslovi za sprovođenje dobrovolјne
+  likvidacije") cannot be a case alone (it would order every sound bank liquidated), so it is a
+  condition of tač. 2 (or of both). It is met by every bank `Situation` models: carrying out a
+  voluntary liquidation "može započeti samo nakon pribavlјanja saglasnosti Agencije" (čl. 260 st. 5),
+  and with that consent "prestaje da važi dozvola za rad banke" (st. 7), so a bank that holds its
+  licence (čl. 2 tač. 1) does not meet the conditions for carrying it out. *Revised after the
+  comparison:* the first draft of this module said tač. 3 held because a failing bank lacks the funds
+  for all its obligations (čl. 260 st. 2); an illiquid bank may well have them, so that argument was
+  dropped. Read instead as the general meeting's decision and sufficient funds alone (the consent
+  still to come), tač. 3 fails for an illiquid, solvent bank whose shareholders resolve to wind it up,
+  the restructuring duty is no longer inside the liquidation duty, and the conflict is genuine
+  (`BihLaw.Findings.Bih0111.incomparable` proves that case).
 * *"ne može ili vjerovatno neće moći nastaviti".* Both articles use it; čl. 231 st. 3 defines it
   "u smislu ovog zakona", so it is one predicate (`cannotContinue`) for both norms. Only the present
   facts of st. 3 are modelled ("nastupili su", "imovina banke je manja", "nelikvidna", "zatražila");
@@ -80,9 +92,13 @@ odluke o restrukturiranju banke" (čl. 30 st. 1 tač. 7).
   javnom interesu", st. 4: "na odgovarajući način") are determinations of the Agency (`OpenTerm`).
   The collision needs both determined; that the restructuring duty is *strictly* narrower needs one
   failing bank whose restructuring the Agency does not find in the public interest (`licenceCase`).
-* *Restriction in the situation type.* `Situation` models a bank over which no restructuring has
-  been opened and no temporary administration is running (the claim's case), so čl. 272 st. 3 and
-  čl. 265 st. 1 tač. 1 and st. 2 do not arise. It is a restriction on both norms alike.
+  The grounds of čl. 272 st. 2 tač. 2 (second branch) and tač. 3 rest on the Agency's forecasts too
+  (`imminentInsolvency`, `unableToPay`); the first draft had tač. 3 as a plain `Bool` and left the
+  second branch of tač. 2 out, both corrected after the comparison with the first module.
+* *Restriction in the situation type.* `Situation` models a bank holding its licence, over which no
+  restructuring has been opened and no temporary administration is running (the claim's case), so
+  čl. 272 st. 3 and čl. 265 st. 1 tač. 1 and st. 2 do not arise. It is a restriction on both norms
+  alike.
 -/
 
 namespace BihLaw.Findings.Bih0111CrossCheck
@@ -110,9 +126,9 @@ structure Situation where
   /-- čl. 272 st. 2 tač. 1: its account is blocked on a creditor's order for more than two working
   days -/
   accountBlocked : Bool
-  /-- čl. 272 st. 2 tač. 3: despite supervisory measures it does not meet the capital requirements,
-  will not be able to pay its debts as they fall due, and the conditions for liquidation are not met -/
-  capitalCase : Bool
+  /-- čl. 272 st. 2 tač. 3: despite supervisory measures (or those of a temporary administrator) it does
+  not meet the capital requirements -/
+  capitalShortfall : Bool
   deriving Repr, DecidableEq
 
 /-- The state the Agency's decisions put the bank in. -/
@@ -156,9 +172,26 @@ def publicInterest : OpenTerm Situation :=
 def restructuringConditions (s : Situation) : Prop :=
   cannotContinue s = true ∧ noOtherMeasure.Holds s ∧ publicInterest.Holds s
 
+/-- čl. 272 st. 2 tač. 2, second branch (added after the comparison). -/
+def imminentInsolvency : OpenTerm Situation :=
+  { term := "postoje objektivne okolnosti na osnovu kojih se utvrđuje da će u kratkom periodu biti nesolventna",
+    source := src "čl. 272 st. 2 tač. 2",
+    decidedBy := "the Banking Agency of Republika Srpska",
+    why := "a forecast; 'u kratkom periodu' is not defined" }
+
+/-- čl. 272 st. 2 tač. 3 (added after the comparison). Its tail, "a nisu ispunjeni uslovi za
+likvidaciju", refers back to čl. 265 and is left out: it only narrows a ground no situation used below
+relies on. -/
+def unableToPay : OpenTerm Situation :=
+  { term := "ako procijeni da neće biti sposobna da ispunjava svoje dospjele novčane obaveze",
+    source := src "čl. 272 st. 2 tač. 3",
+    decidedBy := "the Banking Agency of Republika Srpska",
+    why := "the Agency's assessment of the bank's future ability to pay" }
+
 /-- The grounds ("razlozi") of čl. 272 st. 2 tač. 1 to 3. -/
 def bankruptcyGrounds (s : Situation) : Prop :=
-  s.accountBlocked = true ∨ s.assetsBelowLiabilities = true ∨ s.capitalCase = true
+  s.accountBlocked = true ∨ s.assetsBelowLiabilities = true ∨ imminentInsolvency.Holds s ∨
+    (s.capitalShortfall = true ∧ unableToPay.Holds s)
 
 /-- čl. 272 st. 2: the conditions for opening bankruptcy of a bank not in restructuring: "ako nisu
 ispunjeni uslovi za restrukturiranje banke i kada utvrdi postojanje jednog od slјedećih razloga". -/
@@ -183,7 +216,7 @@ def liquidation : Norm Situation Conduct :=
     deontic := .duty fun _ c => c.inCompulsoryLiquidation = true ∧ c.licenceWithdrawn = true }
 
 /-- The other reading: "uslovi za otvaranje stečajnog postupka" as the grounds of čl. 272 st. 2
-tač. 1 to 3 only. -/
+tač. 1 to 3 only (the reading of the first module). -/
 def liquidationGroundsOnly : Norm Situation Conduct :=
   { source := src "čl. 265 st. 1 tač. 2, st. 4",
     scope := fun s => cannotContinue s = true ∧ ¬ bankruptcyGrounds s,
@@ -194,7 +227,7 @@ blocked, no capital case. -/
 def witness : Situation :=
   { licenceGrounds := false, assetsBelowLiabilities := false, illiquid := true,
     shortTermSupport := false, extraordinarySupport := false, supportExceptional := false,
-    accountBlocked := false, capitalCase := false }
+    accountBlocked := false, capitalShortfall := false }
 
 /-- An insolvent bank (assets below liabilities): a ground for bankruptcy. -/
 def insolvent : Situation :=
@@ -233,24 +266,38 @@ theorem restructuring_within_liquidation (t : Situation) (h : restructuring.scop
     liquidation.scope t :=
   ⟨h.1, fun hb => hb.1 h⟩
 
+/-- With no account blocked, no insolvency, no capital shortfall, and no objective circumstances of
+imminent insolvency found, there is no ground for bankruptcy. -/
+theorem no_grounds (t : Situation) (h1 : t.accountBlocked = false)
+    (h2 : t.assetsBelowLiabilities = false) (h3 : t.capitalShortfall = false)
+    (hi : ¬ imminentInsolvency.Holds t) : ¬ bankruptcyGrounds t := by
+  intro hg
+  rcases hg with hg | hg | hg | ⟨hg, _⟩
+  · rw [h1] at hg; cases hg
+  · rw [h2] at hg; cases hg
+  · exact hi hg
+  · rw [h3] at hg; cases hg
+
 /-- The restructuring duty is strictly narrower, given one failing bank whose restructuring the
-Agency does not find in the public interest. -/
-theorem moreSpecific (h : ¬ publicInterest.Holds licenceCase) :
-    MoreSpecific restructuring liquidation := by
-  refine ⟨restructuring_within_liquidation, licenceCase, ⟨rfl, ?_⟩, fun hr => h hr.2.2⟩
-  intro ⟨_, hg⟩
-  rcases hg with hg | hg | hg <;> cases hg
+Agency does not find in the public interest (and that it does not find about to become insolvent). -/
+theorem moreSpecific (h : ¬ publicInterest.Holds licenceCase)
+    (hi : ¬ imminentInsolvency.Holds licenceCase) :
+    MoreSpecific restructuring liquidation :=
+  ⟨restructuring_within_liquidation, licenceCase,
+    ⟨rfl, fun ⟨_, hg⟩ => no_grounds licenceCase rfl rfl rfl hi hg⟩, fun hr => h hr.2.2⟩
 
 /-- *Lex specialis* within one act: čl. 231 st. 1 prevails over čl. 265 st. 1 tač. 2 and no rule
 points the other way. -/
-theorem settled (h : ¬ publicInterest.Holds licenceCase) : Settled restructuring liquidation :=
-  settled_specialis_within_act rfl rfl rfl (moreSpecific h)
+theorem settled (h : ¬ publicInterest.Holds licenceCase)
+    (hi : ¬ imminentInsolvency.Holds licenceCase) : Settled restructuring liquidation :=
+  settled_specialis_within_act rfl rfl rfl (moreSpecific h hi)
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 /-- So, read with čl. 272 st. 2 in full, the collision is no genuine conflict, in any situation. -/
-theorem not_genuine (h : ¬ publicInterest.Holds licenceCase) :
+theorem not_genuine (h : ¬ publicInterest.Holds licenceCase)
+    (hi : ¬ imminentInsolvency.Holds licenceCase) :
     ¬ GenuineConflict restructuring liquidation :=
-  fun ⟨_, hs⟩ => not_genuine_of_settled (Or.inl (settled h)) hs
+  fun ⟨_, hs⟩ => not_genuine_of_settled (Or.inl (settled h hi)) hs
 
 /-- The other reading ("uslovi" = the grounds of čl. 272 st. 2 only): the illiquid bank is under both
 norms; the insolvent bank whose restructuring the Agency finds in the public interest is only under
@@ -259,25 +306,19 @@ act, crossing scopes, no priority clause: a genuine conflict, resting on the Age
 determinations. -/
 theorem conflict_if_grounds_only (h : Determined [noOtherMeasure, publicInterest] witness)
     (hi : Determined [noOtherMeasure, publicInterest] insolvent)
-    (hl : ¬ publicInterest.Holds licenceCase) :
+    (hl : ¬ publicInterest.Holds licenceCase)
+    (hiw : ¬ imminentInsolvency.Holds witness) (hil : ¬ imminentInsolvency.Holds licenceCase) :
     GenuineConflict restructuring liquidationGroundsOnly := by
   have hr : restructuringConditions witness :=
     ⟨rfl, h _ (List.Mem.head _), h _ (List.Mem.tail _ (List.Mem.head _))⟩
   have hri : restructuringConditions insolvent :=
     ⟨rfl, hi _ (List.Mem.head _), hi _ (List.Mem.tail _ (List.Mem.head _))⟩
-  have hnot : ∀ t : Situation, t.accountBlocked = false → t.assetsBelowLiabilities = false →
-      t.capitalCase = false → ¬ bankruptcyGrounds t := by
-    intro t h1 h2 h3 hg
-    rcases hg with hg | hg | hg
-    · rw [h1] at hg; cases hg
-    · rw [h2] at hg; cases hg
-    · rw [h3] at hg; cases hg
   have hab : ¬ MoreSpecific restructuring liquidationGroundsOnly :=
     not_moreSpecific_of (t := insolvent) hri (fun ⟨_, hg⟩ => hg (Or.inr (Or.inl rfl)))
   have hba : ¬ MoreSpecific liquidationGroundsOnly restructuring :=
-    not_moreSpecific_of (t := licenceCase) ⟨rfl, hnot _ rfl rfl rfl⟩ (fun hr => hl hr.2.2)
+    not_moreSpecific_of (t := licenceCase) ⟨rfl, no_grounds _ rfl rfl rfl hil⟩ (fun hr => hl hr.2.2)
   refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl hr,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, hnot _ rfl rfl rfl⟩, clash_grounds_only _⟩, ?_⟩
+    Norm.applies_of_no_exceptions rfl ⟨rfl, no_grounds _ rfl rfl rfl hiw⟩, clash_grounds_only _⟩, ?_⟩
   exact unsettled_within_act_of_incomparable rfl hab hba
     (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
