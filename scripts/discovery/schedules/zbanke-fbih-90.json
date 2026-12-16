@@ -1,0 +1,305 @@
+{
+  "act_dir": "fbih/zakon-o-bankama",
+  "act": "Zakon o bankama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+  "version": "the corpus text of 27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py (not an official consolidated text; čl. 90 as replaced by 22/25 čl. 12)",
+  "id": "zbanke-fbih-90",
+  "module": "Zbanke90",
+  "title": "Zakon o bankama FBiH čl. 90 st. 1–3: the largest exposure of a bank to one person or group of connected persons, and the largest unsecured loan, as shares of the bank's Tier 1 capital",
+  "situation": {
+    "name": "Exposure",
+    "doc": "An amount a bank holds towards one person or group of connected persons: either its exposure after credit risk mitigation (čl. 90 st. 1) or a loan not secured by collateral (čl. 90 st. 2); whether an excess over the limit of st. 1 arises wholly from the trading book (čl. 90 st. 3 tač. a); and the bank's Tier 1 capital (osnovni kapital) in fening. The conduct is the amount, in fening."
+  },
+  "measures": [
+    {
+      "field": "tier1",
+      "name": "osnovni kapital banke",
+      "unit": "fening",
+      "share_words": "osnovnog kapitala banke",
+      "evidence": {
+        "article": "čl. 90 st. 1",
+        "quote": "ne smije prelaziti 25% osnovnog kapitala banke"
+      },
+      "also": [
+        {
+          "article": "čl. 90 st. 2",
+          "quote": "ne smije biti veći od 10% osnovnog kapitala banke"
+        }
+      ],
+      "defined": {
+        "article": "čl. 2 tač. gg",
+        "quote": "Osnovni kapital banke predstavlјa zbir redovnog osnovnog kapitala nakon regulatornog usklađivanja i dodatnog osnovnog kapitala nakon regulatornog usklađivanja."
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "AmountKind",
+      "name": "iznos koji članak ograničava",
+      "evidence": {
+        "article": "čl. 90 st. 1",
+        "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica"
+      },
+      "values": [
+        {
+          "ctor": "izlozenost",
+          "label": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika",
+          "evidence": {
+            "article": "čl. 90 st. 1",
+            "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika"
+          }
+        },
+        {
+          "ctor": "kredit",
+          "label": "iznos kredita koji nije osiguran kolateralom",
+          "evidence": {
+            "article": "čl. 90 st. 2",
+            "quote": "Najveći dopušteni iznos kredita koji nije osiguran kolateralom u skladu sa propisima Agencije prema jednom licu ili grupi povezanih lica"
+          }
+        }
+      ]
+    },
+    {
+      "field": "trading",
+      "kind": "bool",
+      "name": "prekoračenje u potpunosti proizlazi iz knjige trgovanja",
+      "evidence": {
+        "article": "čl. 90 st. 3 tač. a",
+        "quote": "izloženost prema jednom licu ili grupi povezanih lica za izloženosti iz bankarske knjige ne prelazi ograničenje iz stava (1) ovog člana, tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount the bank holds towards the person or group (the exposure, or the unsecured loan)",
+    "unit": "fening",
+    "rounding": {
+      "reading": "'ne smije prelaziti' (st. 1) and 'ne smije biti veći od' (st. 2) are ceilings, inclusive: the amount may equal the share. An amount in whole fening is at most p/q of the capital exactly when it is at most that share rounded down to the fening (`Lim.share_exact`), so rounding down is exact and no rounding rule is read into the text.",
+      "evidence": [
+        {
+          "article": "čl. 90 st. 1",
+          "quote": "ne smije prelaziti 25% osnovnog kapitala banke"
+        },
+        {
+          "article": "čl. 90 st. 2",
+          "quote": "ne smije biti veći od 10% osnovnog kapitala banke"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "čl. 90 names no domain of values its rules must cover: they are ceilings, and an amount of 0 is lawful under every rule, so no gap search is run",
+  "readings": [
+    "One measure, the bank's Tier 1 capital ('osnovni kapital', čl. 2 tač. gg), in whole fening; st. 1, st. 2 and st. 3 all name it ('osnovnog kapitala banke'). Regulatory capital (čl. 2 tač. kk: 'osnovni i dopunski kapital') is another measure and does not occur in čl. 90. 'Izloženost banke' is the sum of all on- and off-balance exposures to one person or group (čl. 2 tač. nn); 'knjiga trgovanja' is defined in čl. 2 tač. oo and the banking book in tač. pp.",
+    "The kind of amount is a feature: the exposure after credit risk mitigation (st. 1) and a loan not secured by collateral (st. 2) are different amounts, so a situation is one of them, and a rule on one never meets a rule on the other. (A loan is also part of the exposure; the two ceilings then bind two different amounts of one bank, and both can be met by staying under the lower.)",
+    "Stances from the words: st. 1 'ne smije prelaziti' and st. 2 'ne smije biti veći od' are prohibitions, read as duties on the amount (at most the share); st. 3 'može … prekoračiti' is a permission.",
+    "St. 3 is read as a permission on the exposure of st. 1 that names no amount ('prekoračiti ograničenja iz stava (1)'): its own ceilings bound other amounts. Tač. c bounds the exposure 'u knjizi trgovanja' (the trading-book part, not the whole exposure of st. 1) and tač. d the sum of all excesses lasting more than 10 days; tač. c's condition counts days since the excess, which the grid does not take. They are in `outside`. So the 500 % and 600 % ceilings are not shares of the amount st. 1 bounds, and the permission is modelled broader than the text (with tač. a only); that can add a collision with st. 1, never hide one.",
+    "Tač. a ('izloženost … iz bankarske knjige ne prelazi ograničenje iz stava (1) ovog člana, tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja') is taken as one yes/no fact of the case, the feature 'trading'. As a comparison it would set the banking-book exposure against 25 % of Tier 1 capital, a second amount; the feature does not decide it, it only names the case where it holds."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 90 st. 1",
+      "norm": "fbih/zakon-o-bankama#cl-90-1",
+      "stance": "duty",
+      "stance_words": "ne smije prelaziti",
+      "given": [
+        [
+          "kind",
+          "izlozenost",
+          "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "25%",
+          "of": "tier1"
+        },
+        "words": "ne smije prelaziti 25% osnovnog kapitala banke"
+      },
+      "evidence": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+    },
+    {
+      "cite": "čl. 90 st. 2",
+      "norm": "fbih/zakon-o-bankama#cl-90-2",
+      "stance": "duty",
+      "stance_words": "ne smije biti veći od",
+      "given": [
+        [
+          "kind",
+          "kredit",
+          "iznos kredita koji nije osiguran kolateralom"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "10%",
+          "of": "tier1"
+        },
+        "words": "ne smije biti veći od 10% osnovnog kapitala banke"
+      },
+      "evidence": "Najveći dopušteni iznos kredita koji nije osiguran kolateralom u skladu sa propisima Agencije prema jednom licu ili grupi povezanih lica ne smije biti veći od 10% osnovnog kapitala banke."
+    },
+    {
+      "cite": "čl. 90 st. 3",
+      "norm": "fbih/zakon-o-bankama#cl-90-3-ta",
+      "stance": "permission",
+      "stance_words": "može u izuzetnom slučaju prekoračiti",
+      "given": [
+        [
+          "kind",
+          "izlozenost",
+          "prekoračiti ograničenja iz stava (1) ovog člana"
+        ],
+        [
+          "trading",
+          true,
+          "tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": null,
+        "words": "prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja"
+      },
+      "evidence": "Banka može u izuzetnom slučaju prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja ako su ispunjeni sljedeći uslovi: a) izloženost prema jednom licu ili grupi povezanih lica za izloženosti iz bankarske knjige ne prelazi ograničenje iz stava (1) ovog člana, tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja,"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 90 st. 3 tač. b",
+      "quote": "banka je dužna ispuniti dodatni kapitalni zahtjev",
+      "status": "unsupported",
+      "why": "a duty to meet an additional capital requirement for the excess: another conduct than the amount held"
+    },
+    {
+      "article": "čl. 90 st. 3 tač. c",
+      "quote": "ako je od prekoračenja iz knjige trgovanja prošlo 10 ili manje dana, izloženost u knjizi trgovanja prema tom licu ili toj grupi povezanih lica ne smije prelaziti 500% osnovnog kapitala banke",
+      "status": "unsupported",
+      "why": "a ceiling on another amount, the exposure in the trading book (st. 1 bounds the whole exposure), under a condition that counts days since the excess (a count of days is not a measure run.py takes): not a share of the amount st. 1 bounds"
+    },
+    {
+      "article": "čl. 90 st. 3 tač. d",
+      "quote": "sva prekoračenja ograničenja od 25% osnovnog kapitala iz knjige trgovanja koja traju duže od 10 dana zajedno ne prelaze 600% osnovnog kapitala banke",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount than the exposure to one person or group"
+    },
+    {
+      "article": "čl. 90 st. 4",
+      "quote": "banka bez odgađanja obavještava Agenciju o iznosu prekoračenja",
+      "status": "unsupported",
+      "why": "a duty to notify the Agency: another conduct"
+    },
+    {
+      "article": "čl. 90 st. 5",
+      "quote": "Banka je dužna uz obavijest priložiti opis mjera",
+      "status": "unsupported",
+      "why": "a duty to describe the measures it will take: another conduct"
+    },
+    {
+      "article": "čl. 90 st. 6",
+      "quote": "Agencija daje rješenje banci za usklađivanje sa ograničenjem",
+      "status": "unsupported",
+      "why": "a competence of the Agency"
+    },
+    {
+      "article": "čl. 90 st. 7",
+      "quote": "Agencija propisuje bliže uslove i način izračuna velike izloženosti",
+      "status": "unsupported",
+      "why": "a competence of the Agency to prescribe the calculation by a bylaw (another act)"
+    }
+  ],
+  "variants": [
+    {
+      "name": "trading500",
+      "kind": "reading",
+      "doc": "a reading the schedule does not take: st. 3 limited by tač. c as if its 500 % bounded the whole exposure; two shares of Tier 1 capital compared",
+      "rules": [
+        {
+          "cite": "čl. 90 st. 1",
+          "norm": "fbih/zakon-o-bankama#cl-90-1",
+          "stance": "duty",
+          "stance_words": "ne smije prelaziti",
+          "given": [
+            [
+              "kind",
+              "izlozenost",
+              "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika"
+            ]
+          ],
+          "when": [],
+          "out": {
+            "hi": {
+              "share": "25%",
+              "of": "tier1"
+            },
+            "words": "ne smije prelaziti 25% osnovnog kapitala banke"
+          },
+          "evidence": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+        },
+        {
+          "cite": "čl. 90 st. 2",
+          "norm": "fbih/zakon-o-bankama#cl-90-2",
+          "stance": "duty",
+          "stance_words": "ne smije biti veći od",
+          "given": [
+            [
+              "kind",
+              "kredit",
+              "iznos kredita koji nije osiguran kolateralom"
+            ]
+          ],
+          "when": [],
+          "out": {
+            "hi": {
+              "share": "10%",
+              "of": "tier1"
+            },
+            "words": "ne smije biti veći od 10% osnovnog kapitala banke"
+          },
+          "evidence": "Najveći dopušteni iznos kredita koji nije osiguran kolateralom u skladu sa propisima Agencije prema jednom licu ili grupi povezanih lica ne smije biti veći od 10% osnovnog kapitala banke."
+        },
+        {
+          "cite": "čl. 90 st. 3",
+          "norm": "fbih/zakon-o-bankama#cl-90-3-ta",
+          "stance": "permission",
+          "stance_words": "može u izuzetnom slučaju prekoračiti",
+          "given": [
+            [
+              "kind",
+              "izlozenost",
+              "prekoračiti ograničenja iz stava (1) ovog člana"
+            ],
+            [
+              "trading",
+              true,
+              "tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja"
+            ]
+          ],
+          "when": [],
+          "out": {
+            "hi": null,
+            "words": "prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja"
+          },
+          "evidence": "Banka može u izuzetnom slučaju prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja ako su ispunjeni sljedeći uslovi: a) izloženost prema jednom licu ili grupi povezanih lica za izloženosti iz bankarske knjige ne prelazi ograničenje iz stava (1) ovog člana, tako da prekoračenje u potpunosti proizlazi iz knjige trgovanja,",
+          "limited_by": {
+            "cite": "čl. 90 st. 3 tač. c",
+            "words": "izloženost u knjizi trgovanja prema tom licu ili toj grupi povezanih lica ne smije prelaziti 500% osnovnog kapitala banke",
+            "out": {
+              "hi": {
+                "share": "500%",
+                "of": "tier1"
+              },
+              "words": "ne smije prelaziti 500% osnovnog kapitala banke"
+            },
+            "reading": "NOT the schedule's reading: tač. c taken as a ceiling on the whole exposure of st. 1, so that st. 3 allows an exposure of at most 500 % of Tier 1 capital (and tač. c's 10-day condition dropped). The text bounds the trading-book exposure instead (see the readings). The variant only shows how a permission of 500 % meets the duty of 25 % of the same capital: two shares of one measure, compared exactly (from 1 fening of capital on)."
+          }
+        }
+      ]
+    }
+  ]
+}

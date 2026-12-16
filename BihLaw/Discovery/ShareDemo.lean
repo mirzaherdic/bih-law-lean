@@ -23,8 +23,17 @@ What the control shows:
   the whole band, and the search verifies that for every value (`repaired_consistent`, `repaired_apart`).
 * čl. 3 against čl. 4 is a **duty against a duty**: 2 % of the value is below the floor of 300 KM until 15.000 KM,
   so from 10.000 KM to 15.000 KM no deposit honours both (`floor_found`, at 10.000 KM).
-* čl. 1 against čl. 4 compares **two different shares** (5 % allowed, 2 % required). The adapter does not decide
-  that comparison; it answers `unsupported` (`two_shares_unsupported`), never a guess.
+* čl. 1 against čl. 4 compares **two shares of one measure** (5 % allowed, 2 % required). MH-394 decides that
+  comparison by a finite case split (`Lim.lt2`, `shareLtShare`): from `⌈q·q'/(p'q − pq')⌉` = 34 fening on the
+  larger share is always above the smaller, and below it the values where it is are listed. The clash starts at
+  20 fening, where 5 % is 1 fening and 2 % is 0 (`two_shares_found`, real by `two_shares_real`).
+* čl. 5 (a permission of 3 %) against čl. 4 shows why this is **not one threshold**: 3 % is above 2 % at 34 fening,
+  not at 50 fening (both 1 fening), and again from 67 fening on (`not_one_threshold`). The split decides it
+  exactly (`three_two_found`).
+* čl. 1 against čl. 6 (a duty of at most 10 %) is clean for every value: 5 % never passes 10 % of the same value
+  (`within_consistent`).
+* čl. 1 against čl. 7, a duty of at most 2 % of **another measure** (the buyer's budget), is still refused as
+  `unsupported` (`two_measures_unsupported`): the grid does not compare two measures.
 -/
 
 namespace BihLaw.Discovery.ShareDemo
@@ -123,11 +132,60 @@ theorem repaired_apart : ∀ s, ¬ Collide n1 n2r s :=
 theorem floor_found :
     checkGaps (probe measures []) (pairCond measures c3 c4 ()) = .found [[1000000]] := by decide
 
-/-! ## Two different shares: refused -/
+/-! ## Two shares of one measure: decided (MH-394) -/
 
-/-- A permission of 5 % against a duty of 2 % compares two shares; the adapter answers `unsupported`. -/
-theorem two_shares_unsupported :
+/-- čl. 5: a deposit of up to 3 % of the value (permission). -/
+def c5 : FRule Unit (Stance × SBound) :=
+  ⟨"čl. 5", [⟨fun _ => true, .always⟩], (.permission, { hi := some (.share 0 3 100) })⟩
+/-- čl. 6: a deposit of at most 10 % of the value (duty). -/
+def c6 : FRule Unit (Stance × SBound) :=
+  ⟨"čl. 6", [⟨fun _ => true, .always⟩], (.duty, { hi := some (.share 0 10 100) })⟩
+
+/-- 2 % below 5 % of one value: from 34 fening on always, and below it at 20–33 fening. -/
+theorem two_shares_split :
+    Lim.lt2 measures (.share 0 2 100) (.share 0 5 100) =
+      .or (.atom (.cmp 0 .ge 34 "fening")) (eqAny 0 "fening" (List.range' 20 14)) := by rfl
+
+/-- A permission of 5 % against a duty of 2 % of the same value: the clash starts at 20 fening. -/
+theorem two_shares_found :
     checkGaps (probe measures []) (pairCond measures c1 c4 ()) =
-      .unsupported [.computed "two shares compared"] := by decide
+      .found ((List.range' 20 15).map fun k => [k]) := by decide
+
+/-- At 20 fening čl. 1 allows a deposit of 1 fening and čl. 4 allows none. -/
+theorem two_shares_real : c1.Holds () (Logic.vecFun [20]) ∧ c4.Holds () (Logic.vecFun [20]) ∧
+    PermOutcomes.bounds.clashS (c1.out.1, c1.out.2.at (Logic.vecFun [20]))
+      (c4.out.1, c4.out.2.at (Logic.vecFun [20])) = true :=
+  sclash_of_found two_shares_found (List.Mem.head _)
+
+/-- 3 % against 2 % of one value is no single threshold: a clash at 34 fening, none at 50, again at 67. -/
+theorem not_one_threshold :
+    (pairCond measures c5 c4 ()).Holds (Logic.vecFun [34]) ∧
+      ¬ (pairCond measures c5 c4 ()).Holds (Logic.vecFun [50]) ∧
+      (pairCond measures c5 c4 ()).Holds (Logic.vecFun [67]) := by decide
+
+set_option maxRecDepth 8000 in
+/-- The case split finds the clashes of 3 % against 2 % at 34–49 fening and from 67 fening on (the grid's points
+up to `⌈q·q'/(p'q − pq')⌉` = 100 fening), and none from 50 to 66 fening. -/
+theorem three_two_found :
+    checkGaps (probe measures []) (pairCond measures c5 c4 ()) =
+      .found ((List.range' 34 16 ++ List.range' 67 34).map fun k => [k]) := by decide
+
+/-- 5 % allowed never passes 10 % required, for every value. -/
+theorem within_consistent : SConsistent [c1, c6] :=
+  sconsistent_of_none (ms := measures) (limit := defaultLimit) assignments (by decide)
+
+/-! ## Shares of two measures: still refused -/
+
+/-- The value of the purchase and the buyer's budget. -/
+def measures2 : List Measure := measures ++ [{ name := "budget of the buyer", unit := "fening" }]
+
+/-- čl. 7: a deposit of at most 2 % of the buyer's budget (duty). -/
+def c7 : FRule Unit (Stance × SBound) :=
+  ⟨"čl. 7", [⟨fun _ => true, .always⟩], (.duty, { hi := some (.share 1 2 100) })⟩
+
+/-- 5 % of the value against 2 % of the budget compares two measures; the adapter answers `unsupported`. -/
+theorem two_measures_unsupported :
+    checkGaps (probe measures2 []) (pairCond measures2 c1 c7 ()) =
+      .unsupported [.computed "shares of two measures compared"] := by decide
 
 end BihLaw.Discovery.ShareDemo

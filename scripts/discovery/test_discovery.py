@@ -1,4 +1,4 @@
-"""Tests of the MH-355/MH-374/MH-383/MH-387 discovery pilot (no Lean needed: the answers are read from answers.json, and
+"""Tests of the MH-355/MH-374/MH-383/MH-387/MH-394 discovery pilot (no Lean needed: the answers are read from answers.json, and
 `lake build` checks them as theorems)."""
 import copy
 import json
@@ -214,6 +214,52 @@ class Evidence(unittest.TestCase):
         del s["outcome"]["rounding"]
         self.assertTrue(any("needs its rounding" in p for p in run.validate(s)))
 
+    def test_banking_ceiling_words(self):
+        """MH-394: the banking ceiling wordings are ceilings; the same words without the negation, or a floor, are not."""
+        for words in ("ne smije prelaziti 25%", "ne smije biti veći od 10%", "ne može biti veće od 25%",
+                      "ne može preći 10%", "ne može, direktno ili indirektno, imati vlasničko učešće u jednom pravnom licu koji prelazi 15%"):
+            self.assertTrue(run.CEILING_WORDS.search(words), words)
+        for words in ("smije prelaziti 25%", "može prelaziti 25%", "smije biti veći od 10%", "ne smije biti manji od 10%",
+                      "može biti veće od 25%", "ne može biti niže od 25%", "može preći 10%", "učešće može preći 49%",
+                      "može imati vlasničko učešće u jednom pravnom licu koji prelazi 15%",
+                      "ne može imati učešće. Učešće koje prelazi 15%"):
+            self.assertFalse(run.CEILING_WORDS.search(words), words)
+
+    def test_banking_ceiling_words_needed(self):
+        """Each banking rule's bound fails without its ceiling word."""
+        for sid, cite, words in (("zbanke-fbih-90", "čl. 90 st. 1", "25% osnovnog kapitala banke"),
+                                 ("zbanke-fbih-90", "čl. 90 st. 2", "10% osnovnog kapitala banke"),
+                                 ("zbanke-fbih-94", "čl. 94 st. 4 clause 1", "imati vlasničko učešće u jednom pravnom licu koji prelazi 15% njenog regulatornog kapitala"),
+                                 ("zbanke-fbih-94", "čl. 94 st. 4 clause 2", "10% njenog regulatornog kapitala"),
+                                 ("zbanke-fbih-94", "čl. 94 st. 5 clause 1", "25% priznatog kapitala banke"),
+                                 ("zbanke-fbih-94", "čl. 94 st. 6", "40% iznosa priznatog kapitala banke")):
+            s = copy.deepcopy(schedule(sid))
+            rule(s, cite)["out"]["words"] = words
+            self.assertTrue(any("no ceiling word" in p for p in run.validate(s)), cite)
+
+    def test_clause_citations(self):
+        arts = run.articles("fbih/zakon-o-bankama")
+        self.assertEqual(run.locate(arts, "čl. 94 st. 4 clause 2"),
+                         "vlasničko učešće u nefinansijskom licu ne može preći 10% njenog regulatornog kapitala")
+        self.assertIsNone(run.locate(arts, "čl. 94 st. 4 clause 4"))
+        self.assertIsNone(run.locate(arts, "čl. 94 st. 6 clause 1"))  # one clause: cite the paragraph
+        self.assertEqual(run.ident("čl. 94 st. 5 clause 2"), "c94_5_k2")
+
+    def test_share_words_of_a_measure(self):
+        """Several share words need the measure's definition, and each must be in one of its quotes."""
+        s = copy.deepcopy(schedule("zbanke-fbih-94"))
+        del s["measures"][0]["defined"]
+        self.assertTrue(any("several share_words but no definition" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zbanke-fbih-94"))
+        s["measures"][0]["share_words"].append("osnovnog kapitala banke")
+        self.assertTrue(any("no share_words in its own quote" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zbanke-fbih-94"))
+        s["measures"][0]["share_words"].remove("iznosa priznatog kapitala banke")
+        self.assertTrue(any("do not give 40%" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zbanke-fbih-94"))
+        s["measures"][0]["also"][0]["quote"] = "ne može biti veće od 25% regulatornog kapitala banke"
+        self.assertTrue(any("quote for čl. 94 st. 5 is not verbatim" in p for p in run.validate(s)))
+
     def test_prohibitions_and_bounds(self):
         s = copy.deepcopy(schedule("zjn-61"))
         rule(s, "čl. 61 st. 2 sentence 2")["stance"] = "permission"  # 'ne može se zahtijevati'; norm: prohibition
@@ -346,6 +392,25 @@ class Answers(unittest.TestCase):
         self.assertEqual(run.overlaps_of_pairs(sch, rules, a["pairs"], 2), a["overlaps"])
         self.assertEqual(len(a["pairs"]), 10)
 
+    def test_banking_schedules(self):
+        """MH-394: čl. 90 st. 3 (no amount on the whole exposure) against st. 1 is settled; čl. 94 has no collision;
+        BIH-0107 (law against bylaw) is related, not a duplicate."""
+        v = self.variant("zbanke-fbih-90", "text")
+        self.assertEqual([(c["pair"], c["verdict"], c["more_specific"], c["duplicates"], [r["id"] for r in c["related"]])
+                          for c in v["collisions"]],
+                         [(["čl. 90 st. 1", "čl. 90 st. 3"], "settled", "čl. 90 st. 3", [], ["BIH-0107"])])
+        r = self.variant("zbanke-fbih-90", "trading500")
+        self.assertEqual([(c["pair"], c["witness"]["point"], c["verdict"]) for c in r["collisions"]],
+                         [(["čl. 90 st. 1", "čl. 90 st. 3"], [1], "settled")])
+        self.assertEqual(self.variant("zbanke-fbih-94", "text")["collisions"], [])
+        self.assertEqual(len(self.answers["zbanke-fbih-94"]["text"]["pairs"]), 10)
+
+    def test_two_shares_in_lean(self):
+        s = schedule("zbanke-fbih-90")
+        r3 = next(r for r in s["variants"][0]["rules"] if r["cite"] == "čl. 90 st. 3")
+        self.assertEqual(run.rule_out_lean(s, r3), "(.permission, ⟨0, some (.share 0 5 1)⟩)")
+        self.assertEqual(run.rule_out_lean(s, rule(s, "čl. 90 st. 1")), "(.duty, ⟨0, some (.share 0 1 4)⟩)")
+
     def test_repaired_control_clean(self):
         v = self.variant("zjn-108", "repaired")
         self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
@@ -424,6 +489,12 @@ class TamperedAnswers(unittest.TestCase):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
         answers["zjn-61"]["noexc"]["pairs"]["c61_4_s1 c61_4_s2"][1] = {"result": "none"}
         self.assertFalse(self.compiles(answers, "zjn-61"))
+
+    def test_hidden_two_share_collision_does_not_compile(self):
+        """Claiming 500 % allowed never passes 25 % required of the same capital must fail (MH-394)."""
+        answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
+        answers["zbanke-fbih-90"]["trading500"]["pairs"]["c90_1 c90_3"][1] = {"result": "none"}
+        self.assertFalse(self.compiles(answers, "zbanke-fbih-90"))
 
     def test_invented_gap_does_not_compile(self):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))

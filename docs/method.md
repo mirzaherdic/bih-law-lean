@@ -180,7 +180,10 @@ Rules for using it:
   vrijednosti ugovora'), as `SBound` with `Lim.share m p q` (rounded down to whole units, which is exact for a
   ceiling: `Lim.share_exact`). Its clash with another bound is a threshold condition (`clashSC`, proved equal
   to the clash at every value by `clashSC_iff`; `share_lt_iff` gives the derived threshold), so the grid of the
-  probe holds the derived thresholds and stays exact; two different shares compared are `unsupported`.
+  probe holds the derived thresholds and stays exact. Two shares of **one** measure are compared exactly by a
+  finite case split (MH-394, `Lim.lt2`/`shareLtShare`: `⌊x·p/q⌋ < ⌊x·p'/q'⌋` never holds for `p/q ≥ p'/q'`, and
+  otherwise holds for every `x ≥ ⌈q·q'/(p'q − pq')⌉` and, below that, at the values listed by computation; it is
+  not one threshold, `ShareDemo.not_one_threshold`); shares of two different measures stay `unsupported`.
 - `none` is verified for every value (`checkOverlaps_none`, `checkGaps_none`); `found` lists concrete
   counterexamples, each proved real (`checkOverlaps_found`, `checkGaps_found`); `tooLarge` means the grid
   (computed before it is built) exceeds the bound (default 100 000 points) and nothing was searched.
@@ -207,7 +210,7 @@ Rules for using it:
 `BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
 checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.
 
-**Deterministic discovery (MH-355, MH-374, MH-383, MH-387, pilot).** A threshold schedule can be written as data instead of a module:
+**Deterministic discovery (MH-355, MH-374, MH-383, MH-387, MH-394, pilot).** A threshold schedule can be written as data instead of a module:
 `scripts/discovery/schedules/<id>.json` (measures, rules as `[endpoint, measure, threshold]` conjunctions with a
 fixed outcome, the gap domain with its quote, readings, constraints between measures, and `outside` for every
 provision the grid cannot take). `python3 scripts/discovery/run.py` checks each field against `corpus/` (quote
@@ -241,7 +244,13 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   a prohibition of one paragraph with the same conditions ('može zahtijevati …' / '… ne može se zahtijevati u
   iznosu većem od 10%') are read together (`limited_by`, with its reading): read apart they collide and no
   priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
-  citation may name a sentence (`čl. 61 st. 2 sentence 2`).
+  citation may name a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
+  ', a ' and ', niti ', MH-394). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
+  biti veće od', 'ne može preći' and 'ne može … imati … koji prelazi'. A measure the act writes in several ways
+  lists them all in `share_words`, each in one of its quotes (`evidence`, `also`), backed by its definition
+  (`defined`): 'regulatorni kapital' and 'priznati kapital' are one measure only because the Zakon o bankama
+  defines them together (čl. 2 tač. kk). A ceiling on another amount than the one the schedule bounds (the
+  trading-book part of an exposure, a sum over all persons) goes into `outside`, however close its words.
 - Yes/no flags and small categories (MH-374) are `features` (`bool` or `enum`, each quoted from the article that
   defines it), never measures: a rule tests them with `given` (feature, value and the words of its quote that say
   so), takes alternatives with `or` ('kao i', 'odnosno'), and names an exception written in another provision with
@@ -253,11 +262,13 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - A raw collision is matched against `findings.json` and exported as a draft
-  (`documentation/discovery/mh-387-candidates.json`); a new one enters `findings.json` as `candidate` only
+  (`documentation/discovery/mh-394-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and
   a reading the text itself fixes (the fening holes of ZJN čl. 108 st. 1 are not candidates).
 - The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`; sets and
-  permissions: `mh-383.md`; share bounds: `mh-387.md`.
+  permissions: `mh-383.md`; share bounds: `mh-387.md`; two shares and the FBiH Zakon o bankama: `mh-394.md`. A
+  finding that cites both provisions of a raw collision together with another act (a law against its bylaw) is
+  listed as `related`, not as a duplicate.
 
 ## Temporal scope
 

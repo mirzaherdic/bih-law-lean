@@ -1036,14 +1036,116 @@ theorem Lim.ltC_iff (ms : List Measure) (L : Nat) (l : Lim) (x : Nat → Nat) (h
       exact (share_lt_iff hpq.1 hpq.2).symm
     · simp [Lim.ltC, hpq, Condition.problems, Atom.problems] at h
 
-/-- "The first limit is below the second" as a threshold condition. Two different shares are not compared
+/-! ### Two shares of one measure (MH-394)
+
+`⌊x·p/q⌋ < ⌊x·p'/q'⌋` is no single threshold on `x`: for `p/q < p'/q'` it holds for every `x ≥ N` with
+`N = ⌈q·q'/(p'q − pq')⌉` (there `x·p'/q' ≥ x·p/q + 1`, `share_lt_share_of_ge`), but below `N` only for some `x`.
+It is decided as a **finite case split**: `x ≥ N`, or `x` is one of the `k < N` where it holds, listed by
+computation (`shareBelow`). For `p/q ≥ p'/q'` it never holds (`share_le_share`). Shares of two different measures
+are not compared. -/
+
+/-- `x` equals one of the constants `ks` (measure `m`, in `u`). -/
+def eqAny (m : Nat) (u : String) : List Nat → Condition
+  | [] => .not .always
+  | k :: ks => .or (.atom (.cmp m .eq k u)) (eqAny m u ks)
+
+theorem holds_eqAny (m : Nat) (u : String) (ks : List Nat) (x : Nat → Nat) :
+    (eqAny m u ks).Holds x ↔ x m ∈ ks := by
+  induction ks with
+  | nil => simp [eqAny, Condition.Holds]
+  | cons k ks ih => simp [eqAny, Condition.Holds, Atom.Holds, Cmp.Holds, ih]
+
+/-- From this point on the share `p'/q'` is always above the share `p/q` (`d = p'q − pq' > 0`):
+`⌈q·q' / d⌉`. -/
+def shareGap (p q p' q' : Nat) : Nat := (q * q' + (p' * q - p * q') - 1) / (p' * q - p * q')
+
+/-- The values below `shareGap` where the share `p/q` is below the share `p'/q'`. -/
+def shareBelow (p q p' q' : Nat) : List Nat :=
+  (List.range (shareGap p q p' q')).filter fun k => decide (k * p / q < k * p' / q')
+
+private theorem le_of_mul_le_mul_right' {a b c : Nat} (hc : 0 < c) (h : a * c ≤ b * c) : a ≤ b :=
+  Nat.le_of_mul_le_mul_left (by rwa [Nat.mul_comm c a, Nat.mul_comm c b]) hc
+
+/-- A share never falls below a share that is not larger. -/
+theorem share_le_share {x p q p' q' : Nat} (hq : 0 < q) (hq' : 0 < q') (hle : p' * q ≤ p * q') :
+    x * p' / q' ≤ x * p / q := by
+  rw [Nat.le_div_iff_mul_le hq]
+  apply le_of_mul_le_mul_right' hq'
+  have h1 : x * p' / q' * q' ≤ x * p' := Nat.div_mul_le_self _ _
+  calc x * p' / q' * q * q' = x * p' / q' * q' * q := Nat.mul_right_comm _ _ _
+    _ ≤ x * p' * q := Nat.mul_le_mul_right _ h1
+    _ = x * (p' * q) := by rw [Nat.mul_assoc]
+    _ ≤ x * (p * q') := Nat.mul_le_mul_left _ hle
+    _ = x * p * q' := by rw [Nat.mul_assoc]
+
+/-- Once `x · (p'q − pq') ≥ q·q'`, the larger share is above the smaller one by at least one unit. -/
+theorem share_lt_share_of_ge {x p q p' q' : Nat} (hq : 0 < q) (hq' : 0 < q')
+    (hx : q * q' ≤ x * (p' * q - p * q')) : x * p / q < x * p' / q' := by
+  show x * p / q + 1 ≤ x * p' / q'
+  rw [Nat.le_div_iff_mul_le hq']
+  apply le_of_mul_le_mul_right' hq
+  have h1 : x * p / q * q ≤ x * p := Nat.div_mul_le_self _ _
+  have h2 : x * (p' * q - p * q') = x * p' * q - x * p * q' := by
+    rw [Nat.mul_sub_left_distrib, Nat.mul_assoc, Nat.mul_assoc]
+  have h3 : x * p / q * q * q' ≤ x * p * q' := Nat.mul_le_mul_right _ h1
+  have h4 : (x * p / q + 1) * q' * q = x * p / q * q * q' + q * q' := by
+    rw [Nat.add_mul, Nat.add_mul, Nat.one_mul, Nat.mul_right_comm (x * p / q) q' q, Nat.mul_comm q' q]
+  have h5 : 0 < q * q' := Nat.mul_pos hq hq'
+  rw [h4]
+  rw [h2] at hx
+  generalize x * p / q * q * q' = A at *
+  generalize q * q' = B at *
+  generalize x * p' * q = C at *
+  generalize x * p * q' = D at *
+  omega
+
+theorem ge_shareGap_iff {x p q p' q' : Nat} (hd : p * q' < p' * q) :
+    shareGap p q p' q' ≤ x ↔ q * q' ≤ x * (p' * q - p * q') := by
+  have hd' : 0 < p' * q - p * q' := by omega
+  unfold shareGap
+  rw [← Nat.lt_succ_iff, Nat.div_lt_iff_lt_mul hd', Nat.succ_mul]
+  generalize p' * q - p * q' = d at *
+  generalize q * q' = a
+  generalize x * d = b
+  omega
+
+/-- Two shares of one measure compared exactly: never when `p/q ≥ p'/q'`, otherwise from `shareGap` on and at
+the listed values below it. -/
+def shareLtShare (ms : List Measure) (m p q p' q' : Nat) : Condition :=
+  if p' * q ≤ p * q' then .not .always
+  else .or (.atom (.cmp m .ge (shareGap p q p' q') (unitOf ms m))) (eqAny m (unitOf ms m) (shareBelow p q p' q'))
+
+theorem holds_shareLtShare (ms : List Measure) {m p q p' q' : Nat} (hq : 0 < q) (hq' : 0 < q')
+    (x : Nat → Nat) :
+    (shareLtShare ms m p q p' q').Holds x ↔ x m * p / q < x m * p' / q' := by
+  unfold shareLtShare
+  by_cases hle : p' * q ≤ p * q'
+  · simp only [hle, ↓reduceIte, Condition.Holds, not_true, false_iff, Nat.not_lt]
+    exact share_le_share hq hq' hle
+  · have hd : p * q' < p' * q := by omega
+    simp only [hle, ↓reduceIte, Condition.Holds, Atom.Holds, Cmp.Holds, holds_eqAny, shareBelow,
+      List.mem_filter, List.mem_range, decide_eq_true_eq]
+    constructor
+    · rintro (h | ⟨_, h⟩)
+      · exact share_lt_share_of_ge hq hq' ((ge_shareGap_iff hd).1 h)
+      · exact h
+    · intro h
+      by_cases hx : shareGap p q p' q' ≤ x m
+      · exact .inl hx
+      · exact .inr ⟨by omega, h⟩
+
+/-- "The first limit is below the second" as a threshold condition. Two shares of one measure are compared by
+`shareLtShare` (MH-394); shares of two different measures, or with `p = 0` or `q = 0`, are not compared
 (`computed`, so unsupported); a share is never below itself. -/
 def Lim.lt2 (ms : List Measure) : Lim → Lim → Condition
   | .const a, .const b => ofBool (decide (a < b))
   | .share m p q, .const b => (Lim.share m p q).ltC ms b
   | .const a, .share m p q => .not ((Lim.share m p q).ltC ms (a + 1))
   | .share m p q, .share m' p' q' =>
-    if m = m' ∧ p = p' ∧ q = q' then .not .always else .atom (.computed "two shares compared")
+    if m = m' ∧ p = p' ∧ q = q' then .not .always
+    else if m ≠ m' then .atom (.computed "shares of two measures compared")
+    else if 0 < p ∧ 0 < q ∧ 0 < p' ∧ 0 < q' then shareLtShare ms m p q p' q'
+    else .atom (.computed "a share with p = 0 or q = 0")
 
 theorem Lim.lt2_iff (ms : List Measure) (a b : Lim) (x : Nat → Nat) (h : (Lim.lt2 ms a b).problems ms = []) :
     (Lim.lt2 ms a b).Holds x ↔ a.at x < b.at x := by
@@ -1062,7 +1164,17 @@ theorem Lim.lt2_iff (ms : List Measure) (a b : Lim) (x : Nat → Nat) (h : (Lim.
       by_cases he : m = m' ∧ p = p' ∧ q = q'
       · obtain ⟨rfl, rfl, rfl⟩ := he
         simp [Lim.lt2, Condition.Holds]
-      · simp [Lim.lt2, he, Condition.problems, Atom.problems] at h
+      · by_cases hm : m ≠ m'
+        · simp [Lim.lt2, he, hm, Condition.problems, Atom.problems] at h
+        · have hm' : m = m' := Classical.byContradiction hm
+          subst hm'
+          by_cases hpos : 0 < p ∧ 0 < q ∧ 0 < p' ∧ 0 < q'
+          · dsimp only [Lim.lt2, Lim.at]
+            rw [if_neg he, if_neg hm, if_pos hpos]
+            exact holds_shareLtShare ms hpos.2.1 hpos.2.2.2 x
+          · dsimp only [Lim.lt2] at h
+            rw [if_neg he, if_neg hm, if_neg hpos] at h
+            simp [Condition.problems, Atom.problems] at h
 
 /-- The clash of two duties with share bounds, as a threshold condition (`Bound.clash` at each value). -/
 def SBound.clashC (ms : List Measure) (a b : SBound) : Condition :=
