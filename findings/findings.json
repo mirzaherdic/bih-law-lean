@@ -4333,7 +4333,7 @@
     "title": "Order to sell shares acquired without consent: an appeal against an Agency act suspends it (Zakon o Agenciji FBiH čl. 12 st. 4) vs the acquirer loses all rights from the shares from receipt of the order (ZoB čl. 37 st. 4, 5)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -4364,9 +4364,22 @@
         "quote": "obezbijedi da sticalac iz stava (1) ovog člana ne ostvaruje nikakva prava ni iz jedne dionice za koju je dat nalog za prodaju,"
       }
     ],
-    "explanation": "A person acquires 15 % of a bank's shares without the Agency's prior consent; the Agency orders the sale (ZoB čl. 37 st. 1), the order is received on 1 March and appealed within 15 days (Zakon o Agenciji čl. 12 st. 2; a sale order is not among the acts of st. 3, which take eight days and no suspension). At a general meeting on 20 March, ZoB obliges the bank to keep the acquirer from voting (čl. 37 st. 4, st. 5 tač. a: 'od prijema rješenja'); under the Zakon o Agenciji the appealed order is suspended, so the acquirer keeps his rights. ZoB čl. 6 st. 2 itself sends appeals to the rules on the Agency. Reconciling readings: the loss of rights may be a statutory effect of receipt rather than execution of the order (but st. 4 ties it expressly to receipt, not finality); and the Agency may find that delay 'moglo imati posljedice na finansijsku stabilnost' (an open term the Agency decides, reviewed by its second-instance commission), in which case the appeal does not suspend and there is no conflict. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A person acquires 15 % of a bank's shares without the Agency's prior consent; the Agency orders the sale (ZoB čl. 37 st. 1), the order is received on 1 March and appealed within 15 days (Zakon o Agenciji čl. 12 st. 2; a sale order is not among the acts of st. 3, which take eight days and no suspension). At a general meeting on 20 March, ZoB obliges the bank to keep the acquirer from voting (čl. 37 st. 4, st. 5 tač. a: 'od prijema rješenja'); under the Zakon o Agenciji the appealed order is suspended, so the acquirer keeps his rights. ZoB čl. 6 st. 2 itself sends appeals to the rules on the Agency. Reconciling readings: the loss of rights may be a statutory effect of receipt rather than execution of the order (but st. 4 ties it expressly to receipt, not finality); and the Agency may find that delay 'moglo imati posljedice na finansijsku stabilnost' (an open term the Agency decides, reviewed by its second-instance commission), in which case the appeal does not suspend and there is no conflict. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-338: see rejected_reason.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0093",
+      "theorem": "BihLaw.Findings.Bih0093.compatible"
+    },
+    "open_terms": [
+      {
+        "term": "gdje bi odlaganje izvršenja rješenja moglo imati posljedice na finansijsku stabilnost",
+        "article": "Zakon o Agenciji čl. 12 st. 4",
+        "decided_by": "Agencija za bankarstvo FBiH, on appeal its second-instance commission (čl. 13)",
+        "why": "an assessment of possible consequences; st. 5 only says such cases concern urgent measures and harm that cannot be prevented otherwise. Used only in the reading not taken (collides_if_suspends_effects); compatible does not rest on it"
+      }
+    ],
+    "rejected_reason": "Proved in Lean (MH-338): BihLaw.Findings.Bih0093.compatible. Zakon o Agenciji čl. 12 st. 4–5 say what the suspensive effect of an appeal is: its exceptions are cases where 'odlaganje izvršenja rješenja' could harm financial stability, 'u kojim žalba ne odlaže izvršenje rješenja'. An appeal postpones the execution of the act, what the act orders: a sale order orders the acquirer to sell and deliver proof of the sale (ZoB čl. 37 st. 1), and pending the appeal the sale cannot be enforced. The loss of rights is not ordered by the act; ZoB čl. 37 st. 4 attaches it by law to the receipt of the order ('Od prijema rješenja'), not to its finality, and the article builds an interim regime on that, running from receipt until the sale (monthly reports 'od prijema rješenja … do isteka određenog roka za prodaju dionica', st. 5 tač. b; the voting delegate 'Izuzetno od stava (4)' whose mandate lasts until the sale, st. 6, 9). Pending the appeal nobody enforces the sale and the acquirer exercises no rights: both are honoured. On the finding's reading (the suspensive effect also suspends the statutory effects of the act) they collide (collides_if_suspends_effects), but the framework settles it: one legal order and rank, the Zakon o Agenciji (in force 12 October 2017) is later than the ZoB (20 April 2017), and the conditions cross (čl. 37 st. 4 governs from receipt whether or not an appeal is lodged), so lex posterior decides for the Zakon o Agenciji and nothing points back (settled_if_suspends_effects; ZoB čl. 6 st. 2 sends the appeal procedure to the law on the Agency). On neither reading is there a genuine conflict."
   },
   {
     "id": "BIH-0094",
@@ -4395,9 +4408,21 @@
         "quote": "Članom nadzornog odbora banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije"
       }
     ],
-    "explanation": "The Agency revokes a supervisory board member's consent on 1 March (čl. 53 st. 1); the bank has no candidate with consent. The urgently convened meeting can be held on 15 March at the earliest (14 days' notice, čl. 44 st. 3), while a consent requires a documented application (čl. 51 st. 3) and the law sets the Agency no deadline. At that session čl. 53 st. 4 obliges the meeting to appoint a new member; čl. 51 st. 1 forbids appointing anyone without prior consent. Unlike the management board (čl. 65 st. 12, an acting chair without consent for up to 90 days), the law gives the supervisory board no interim rule, and čl. 52 st. 2 (dismiss now, apply within 30 days) concerns changes the bank starts. Priority: one act; čl. 53 st. 4 is narrower but has no 'bez prethodne saglasnosti', so whether it overrides čl. 51 st. 1 is unclear. Open term: 'hitno sazvana' — if urgency allows waiting until a candidate has consent, the collision disappears. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "The Agency revokes a supervisory board member's consent on 1 March (čl. 53 st. 1); the bank has no candidate with consent. The urgently convened meeting can be held on 15 March at the earliest (14 days' notice, čl. 44 st. 3), while a consent requires a documented application (čl. 51 st. 3) and the law sets the Agency no deadline. At that session čl. 53 st. 4 obliges the meeting to appoint a new member; čl. 51 st. 1 forbids appointing anyone without prior consent. Unlike the management board (čl. 65 st. 12, an acting chair without consent for up to 90 days), the law gives the supervisory board no interim rule, and čl. 52 st. 2 (dismiss now, apply within 30 days) concerns changes the bank starts. Priority: one act; čl. 53 st. 4 is narrower but has no 'bez prethodne saglasnosti', so whether it overrides čl. 51 st. 1 is unclear. Open term: 'hitno sazvana' — if urgency allows waiting until a candidate has consent, the collision disappears. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-338 (BihLaw.Findings.Bih0094.conflict), on the hypothesis that 'hitno sazvana' is determined not to allow the bank to await the consent procedure (Odluka 90/17 čl. 6 st. 15–16: interview, decision within 30 days of a complete application); if it does allow that, the meeting appoints a consented candidate at the later session and nothing collides (compatible_if_waiting_allowed). Specialis: over all appointments čl. 53 st. 4 would be narrower than čl. 51 st. 1 and the framework would let it prevail, i.e. require an appointment without consent. Not taken: čl. 53 st. 4 has no 'bez prethodne saglasnosti', and the law says so expressly where it allows an appointment without consent (čl. 65 st. 12; čl. 69 st. 7), so the two are cumulative rules, not rule and exception; the situation type is the first meeting after a revocation and the conditions are the same there (unsettled_within_act). The cross-check should weigh that choice.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0094",
+      "theorem": "BihLaw.Findings.Bih0094.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "koja mora biti hitno sazvana",
+        "article": "ZoB čl. 53 st. 4",
+        "decided_by": "Agencija za bankarstvo FBiH in supervision, under review of the courts",
+        "why": "the law fixes no period; whether awaiting the consent procedure (up to 30 days from a complete application, Odluka 90/17 čl. 6 st. 16) is still urgent is a judgement. The conflict rests on its being determined not to allow that wait"
+      }
+    ]
   },
   {
     "id": "BIH-0095",
@@ -4770,9 +4795,13 @@
         "quote": "Banka je dužna, u ovom slučaju, imenovati vršioca dužnosti člana uprave bez saglasnosti Agencije"
       }
     ],
-    "explanation": "A bank dismisses a management board member mid-term and has no candidate. The Agency's decision obliges it to appoint an acting member without consent and to apply for consent for a new candidate '45 dana prije isteka mandata vršioca dužnosti', setting no limit on that mandate (čl. 8 st. 6); the law allows only persons with prior consent on the management board (čl. 66 st. 1). Even if čl. 66 st. 2 ('na odgovarajući način primjenjuju se odredbe člana 65') carries the acting-chair rule of čl. 65 st. 12 over to members, the law allows an acting appointee without consent for at most 90 days; an acting member for, say, six months is allowed by the decision and forbidden by the law. Within the window the two agree (a 90-day acting member without consent), so the conflict lies beyond 90 days, or wholly if čl. 65 st. 12 does not carry over. Law čl. 69 st. 7 (acting member after the Agency revokes consent) is another case. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A bank dismisses a management board member mid-term and has no candidate. The Agency's decision obliges it to appoint an acting member without consent and to apply for consent for a new candidate '45 dana prije isteka mandata vršioca dužnosti', setting no limit on that mandate (čl. 8 st. 6); the law allows only persons with prior consent on the management board (čl. 66 st. 1). Even if čl. 66 st. 2 ('na odgovarajući način primjenjuju se odredbe člana 65') carries the acting-chair rule of čl. 65 st. 12 over to members, the law allows an acting appointee without consent for at most 90 days; an acting member for, say, six months is allowed by the decision and forbidden by the law. Within the window the two agree (a 90-day acting member without consent), so the conflict lies beyond 90 days, or wholly if čl. 65 st. 12 does not carry over. Law čl. 69 st. 7 (acting member after the Agency revokes consent) is another case. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-338 (BihLaw.Findings.Bih0102.conflict). Readings decided: an acting appointment is an appointment under čl. 66 st. 1 (čl. 65 st. 12 needs an express 'bez prethodne saglasnosti Agencije' for the acting chair); čl. 66 st. 2 applies čl. 65 'na izdavanje prethodne saglasnosti', to the issuing of consent (st. 2–11), and does not carry st. 12, an exception to needing consent, over to members; čl. 69 st. 7 (acting member after a revocation) is another case. So the Odluka's acting member without consent collides with the law from the day of appointment. On the other reading (st. 12 carried over: 90 days) the Odluka still allows a longer acting mandate (it leaves it to the bank), so a six-month acting member collides too (conflict_if_carried_over); only that reading together with reading the Odluka's undefined mandate as 90 days removes the conflict (compatible_if_carried_over_and_limited). Bylaw against law: unsettled_of_rank_ne.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0102",
+      "theorem": "BihLaw.Findings.Bih0102.conflict"
+    }
   },
   {
     "id": "BIH-0103",
@@ -5305,9 +5334,21 @@
         "quote": "imenuje privremenog ili posebnog upravnika, ili pokrene postupak likvidacije banke"
       }
     ],
-    "explanation": "In restructuring bank Y the Agency appoints a special administrator (čl. 239 st. 1), limiting his powers as čl. 239 st. 15 allows, and judges that keeping the member of the management board in charge of finance is necessary for the restructuring objectives, so čl. 223 st. 1 tač. 3 allows his partial retention ('djelimično zadržavanje'). Čl. 74 st. 1 tač. 4 nonetheless obliges the Agency to withdraw his consent (and the bank to dismiss him, st. 3); čl. 62 st. 1 tač. 4 does the same for supervisory board members. One act; the scopes cross (čl. 74 also covers temporary administration and liquidation, čl. 223 restructuring without a special administrator); no express clause. Doubt: with a special administrator who takes over all powers (čl. 239 st. 4) retention has little use, but the limits of st. 15 leave room for it. Conditional on the Agency's assessment 'neophodno'. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json).",
+    "explanation": "In restructuring bank Y the Agency appoints a special administrator (čl. 239 st. 1), limiting his powers as čl. 239 st. 15 allows, and judges that keeping the member of the management board in charge of finance is necessary for the restructuring objectives, so čl. 223 st. 1 tač. 3 allows his partial retention ('djelimično zadržavanje'). Čl. 74 st. 1 tač. 4 nonetheless obliges the Agency to withdraw his consent (and the bank to dismiss him, st. 3); čl. 62 st. 1 tač. 4 does the same for supervisory board members. One act; the scopes cross (čl. 74 also covers temporary administration and liquidation, čl. 223 restructuring without a special administrator); no express clause. Doubt: with a special administrator who takes over all powers (čl. 239 st. 4) retention has little use, but the limits of st. 15 leave room for it. Conditional on the Agency's assessment 'neophodno'. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). Formalized in MH-338 (BihLaw.Findings.Bih0112.conflict; conflict_supervisory for čl. 62 st. 1 tač. 4), on the hypothesis that the Agency determines keeping the member necessary; keeping him below the board (senior management, employee) honours both, so the collision is about keeping him on the board, which 'zadržavanje organa upravlјanja' is read to cover. Doubts left for the cross-check: under special administration every power of the board passes to the administrator (čl. 239 st. 4), so keeping a member keeps his mandate rather than his powers; and čl. 223 is a list of principles that can be read as guiding the Agency's choice of measure (if keeping the board is necessary, no special administration, whose condition is that a change of management would help, čl. 239 st. 1), which would make the two complementary and the finding a rejection.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0112",
+      "theorem": "BihLaw.Findings.Bih0112.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zavisno od konkretnih okolnosti, smatra da je potpuno ili djelimično zadržavanje organa upravlјanja i višeg rukovodstva neophodno za postizanje cilјeva restrukturiranja",
+        "article": "ZB RS čl. 223 st. 1 tač. 3",
+        "decided_by": "Agencija za bankarstvo Republike Srpske",
+        "why": "an assessment 'zavisno od konkretnih okolnosti' against the restructuring objectives; the law gives no criteria"
+      }
+    ]
   },
   {
     "id": "BIH-0113",
@@ -5980,7 +6021,7 @@
     "title": "Reliance on a third party in a high-risk country: allowed for the obliged entity's own subsidiary only if it applies equivalent measures and is supervised by local authorities (AML law čl. 23 st. 2) vs allowed for its own branches and subsidiaries there if they follow group policies, 'izuzetno od' st. 3 (čl. 23 st. 5)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -6011,9 +6052,14 @@
         "quote": "Izuzetno od odredbi stava (3), obveznik može povjeriti obavljanje poslova trećeg lica vlastitim filijalama i podružnicama koje se nalaze u zemljama iz člana 86. stav (1) tačka a) ovog zakona pod uslovom da se u potpunosti pridržavaju politika i postupaka grupe."
       }
     ],
-    "explanation": "A bank's subsidiary in a country on the high-risk list follows the group's policies, but no local authority supervises its AML compliance. St. 2 forbids relying on it (the exception for own subsidiaries needs local supervision, tač. b); st. 5 allows entrusting it with the third party's tasks on the sole condition of following group policies. St. 5's 'izuzetno' names st. 3 (outsourcing providers are not third parties), not st. 2, so the express clause does not settle the collision; the scopes cross (st. 5 also covers branches st. 2 does not name), so specialis does not decide. If the reference is read as st. 2, the collision is settled by the express clause (MH-119 noted the reference as misprinted). Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/.",
+    "explanation": "A bank's subsidiary in a country on the high-risk list follows the group's policies, but no local authority supervises its AML compliance. St. 2 forbids relying on it (the exception for own subsidiaries needs local supervision, tač. b); st. 5 allows entrusting it with the third party's tasks on the sole condition of following group policies. St. 5's 'izuzetno' names st. 3 (outsourcing providers are not third parties), not st. 2, so the express clause does not settle the collision; the scopes cross (st. 5 also covers branches st. 2 does not name), so specialis does not decide. If the reference is read as st. 2, the collision is settled by the express clause (MH-119 noted the reference as misprinted). Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. Rejected in MH-338: see rejected_reason.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0125",
+      "theorem": "BihLaw.Findings.Bih0125.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-338): BihLaw.Findings.Bih0125.compatible. Čl. 23 st. 1 defines third parties 'u smislu ovog zakona' as persons that apply equivalent identification, monitoring and record-keeping requirements (tač. a) and whose AML compliance the competent authorities of their seat supervise regularly and continuously (tač. b). St. 5 lets the obliged entity entrust 'obavljanje poslova trećeg lica', a third party's tasks, to its own branches and subsidiaries in high-risk countries; whoever performs them is a third party in the law's sense, and the obliged entity must check beforehand that it meets the law's conditions (čl. 24 st. 2; Pravilnik 8/26 čl. 19 st. 2 repeats both conditions). St. 5's 'Izuzetno od odredbi stava (3)' lifts only st. 3 (outsourcing providers), not st. 1. Read so, st. 5 reaches an own branch or majority-owned subsidiary that follows the group's policies, applies equivalent measures and is supervised in its country: exactly st. 2's exception, so the two never govern the same case ('vlastitim … podružnicama' read as st. 2's 'društvo kćeri u većinskom vlasništvu obveznika'). The finding's reading, st. 5's sole condition being the group's policies, would collide with st. 2 for a subsidiary nobody supervises locally (literal_collides) and the collision would be genuine (literal_genuine), but it ignores the definition in st. 1."
   },
   {
     "id": "BIH-0126",
