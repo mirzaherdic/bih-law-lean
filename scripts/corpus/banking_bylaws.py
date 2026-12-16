@@ -40,6 +40,11 @@
                       blocks written a row or formula per line (scripts/corpus/rs_capital.py); Prilog 1 and 2 as entries.
   rs-large-exposures  Одлука о великим изложеностима (106/25) with 103/26 (a scan, transcribed).
 
+  MH-324:
+  fbih-board-consents  Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno
+                      imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti (90/17); two
+                      articles printed "Član 10." kept as published.
+
 Scope and choice: corpus/SOURCES.md, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
@@ -364,8 +369,9 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
         a["heading"] = a["paragraphs"].pop(0)
         notes.append(f"{ident} prints its title ({a['heading']!r}) below 'Члан'/'Član', unlike the other articles; kept "
                      "as its heading.")
-    for ident, title in act.get("merged_titles", {}).items():
-        a = next(a for a in articles if a["article"] == ident)
+    for ident, title in act.get("merged_titles", {}).items():   # "čl. 10#2": the second article numbered 10 (MH-324)
+        name, _, nth = ident.partition("#")
+        a = [a for a in articles if a["article"] == name][int(nth or 1) - 1]
         first = a.get("heading") or a["paragraphs"][0]
         if not first.startswith(title + " "):
             raise SystemExit(f"{act['slug']}: {ident} does not start with the title {title!r}: {first[:60]!r}")
@@ -376,7 +382,8 @@ def agency_fix(act: dict, articles: list[dict]) -> list[str]:
             a["paragraphs"][0] = rest
         a["heading"] = title
     if act.get("merged_titles"):
-        notes.append("The PDF prints the title of " + ", ".join(act["merged_titles"]) + " on the line of the article's "
+        notes.append("The PDF prints the title of " + ", ".join(
+            re.sub(r"(.+)#2$", r"the second \1", i) for i in act["merged_titles"]) + " on the line of the article's "
                      "first sentence; split off as the article's heading.")
     for ident, heading, body in act.get("_annexes", []):
         articles.append({"article": ident, "heading": heading, "paragraphs": ["\n".join(body)]})
@@ -827,6 +834,7 @@ FBIH_LE_TABLE_1 = [
     "Više od 250% | 900%",
 ]
 FBIH_TOC_322 = "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-322)"
+FBIH_TOC_324 = "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-324)"
 
 RS_TOC_323 = ("issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, "
               "MH-323)")
@@ -1647,6 +1655,71 @@ ACTS = {
             "The text layer types some words with Latin letters that look like Cyrillic ones ('Банкa', 'мјесецa'), as the "
             "Agency's file does; kept as in the file (MH-118 did the same).",
             ABRS_TOC_323.format("the decision (6/24) and 70/26 as the only act amending it"),
+        ],
+    },
+    "fbih-board-consents": {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "slug": "odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-"
+                "clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti",
+        "title": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje "
+                 "članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "published": {"issue": "90/17", "date": "2017-11-22", "source": FBIH_TOC_324},
+        "url": FBA + "/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "start": "Na osnovu člana 5. stav (1) tačka h)",
+        "end": "Broj: U.O.-10-3/17",
+        "drop": [("ODLUKU", "A - OPĆE ODREDBE")],
+        "joins_division": ["B - PRETHODNA SAGLASNOST ZA IZBOR ČLANOVA NADZORNOG ODBORA",
+                           "C - PRETHODNA SAGLASNOST ZA IMENOVANJE PREDSJEDNIKA I ČLANOVA",
+                           "D - UKIDANJE I PRESTANAK VAŽENJA RJEŠENJA O PRETHODNOJ",
+                           "D - UKIDANJE I PRESTANAK VAŽENJA RJEŠENJA O PRETHODNOJ SAGLASNOSTI ZA IMENOVANJE ČLANOVA "
+                           "NADZORNOG ODBORA I"],
+        "subtitles": ["C1 – Prethodna saglasnost za imenovanje predsjednika uprave banke",
+                      "C2 – Prethodna saglasnost za imenovanje članova uprave banke"],
+        "append_lines": ["Agencija).", "Zakona;", "Zakona."],   # after "(u daljem tekstu:", "iz člana 67.", "68."
+        "numbered_twice": ["čl. 10"],   # build_act still checks the rest of the sequence
+        "layout": {"preamble_start": "Na osnovu", "title_below": True, "allow_irregular": True},
+        "merged_titles": {"čl. 1": "Predmet odluke", "čl. 2": "Cilj odluke", "čl. 10#2": "Stavljanje van snage",
+                          "čl. 11": "Stupanje na snagu"},
+        "amendments": [],
+        "also": [FBA + "/bs/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-"
+                       "imenovanje-clanova-nadzornog-odbora-i-uprave"],
+        "notes": [
+            "Adopted at the session of 8 November 2017 (broj U.O.-10-3/17) under Zakon o Agenciji za bankarstvo FBiH 75/17 "
+            "čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c and Zakon o bankama 27/17 čl. 48, 51, 63, 64, 65, 66 and 248; "
+            "Službene novine Federacije BiH 90/17 (22. 11. 2017); in force on the eighth day after publication (the "
+            "second čl. 10, 'Stupanje na snagu', printed 'Član 11.'). It replaced the Uputstvo za licenciranje i druge "
+            "saglasnosti 37/15 (the second čl. 10). " + FBA_SCOPE,
+            FBA_SOURCE.format("page of the decision, PDF /images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf"),
+            "Two articles numbered 10, kept as published: 'Član 10.' (Ukidanje i prestanak važenja saglasnosti za upravu "
+            "banke, part D) and again 'Član 10.' (Stavljanje van snage, part E), followed by 'Član 11.' (Stupanje na "
+            "snagu). articles.jsonl has two entries 'čl. 10', in this order; the second has no numbered paragraphs, so "
+            "its norm is 'čl. 10' (id #cl-10) and the first one's are 'čl. 10 st. P …'.",
+            "Still in force: the Odluka o sistemu internog upravljanja u banci 39/21, 35/25 (corpus/fbih/odluka-o-sistemu-"
+            "internog-upravljanja-u-banci) cites it by this title as a source of conditions for members of a bank's "
+            "organs (čl. 77 st. 1) and its čl. 89 st. 1 tač. f repealed only the Odluka o procjeni ispunjavanja uslova "
+            "za članove nadzornog odbora i uprave banke 90/17, a different decision of the same issue. The first čl. 10 "
+            "st. 1 tač. a still cites the 'Odluke o procjeni ispunjavanja uslova za članove organa banke' (sic), "
+            "presumably that repealed decision; kept as printed.",
+            "Kept as printed: 'izdavanje odbijanje izdavanja' without a comma (čl. 1), 'za članove nadzornog diploma' "
+            "(čl. 6 st. 7, a word missing), 'za člana za nadzornog odbora' (čl. 6 st. 14 tač. e), 'suglasnost' (čl. 9 "
+            "st. 1 tač. d), '(4)Smatra' without a space (čl. 7 st. 4), the full stop missing after 'stava (7)' (čl. 7 st. "
+            "8), and čl. 7 st. 14 and čl. 8 st. 4 ending with ';'. 'lј' and 'nј' are typed with the Cyrillic 'ј' in some "
+            "words ('slјedeće', 'obavlјanje'), as in the PDF; kept.",
+            "The questionnaire for candidates (Prilog 1, 'Upitnik', 19 items and a signed statement) printed after the "
+            "signature is a form and is not ingested; čl. 6 st. 4, 6, 8 and 14 and čl. 7 st. 9 and 12 refer to it "
+            "(tačka 5: professional training). Read it in the Agency's PDF.",
+            "Adopted under the Zakon o bankama as it stood in 27/17; the law was amended by 22/25 and 59/26 and this "
+            "decision was not amended since: where it cites the law, read it with corpus/fbih/zakon-o-bankama.",
+            "Amendments: the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih --match "
+            "'SAGLASNOSTI ZA IZBOR' --match 'CLANOVA NADZORNOG ODBORA I UPRAVE' --match 'AGENCIJ\\w* ZA BANKARSTVO', "
+            "read 2026-12-16, MH-324; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were "
+            "not conclusive) list the decision (90/17) and no act amending or repealing it; the Agency's page of bylaws "
+            "lists it with no amendment.",
         ],
     },
     "rs-large-exposures": {
