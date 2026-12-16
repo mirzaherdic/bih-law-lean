@@ -348,6 +348,54 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   MH-119; a provision applying only during a transitional period carries the period as a condition; a provision a
   Constitutional Court decision annulled (RS čl. 95, 166, and parts of čl. 141 and 164) is extracted from the text that
   stands, with a condition naming the decision where a part was annulled.
+- Education laws (MH-144) use these addressees where they fit: `school` (škola; the kind follows where the text names
+  one: `school (primary; osnovna škola)`, `school (secondary)`, `school (vocational; stručna škola)`, `school (music)`,
+  `school (private)`), `school (its organ)` where the text names the organ that acts: `school (director; direktor)`,
+  `school (school board; školski odbor)`, `school (teachers' council; nastavničko vijeće)`, `school (class council;
+  odjeljensko vijeće)`, `school (parents' council; savjet roditelja)`, `school (pupils' council; savjet / vijeće učenika)`,
+  `school (secretary)`; `institution` (ustanova / obrazovna ustanova where the text does not say school), `teacher`
+  (the act's term follows: nastavnik, učitelj, profesor; `teacher (class teacher; odjeljenski starješina / razrednik)`),
+  `professional associate` (stručni saradnik: pedagog, psiholog, bibliotekar), `school employee` (zaposleni / radnik
+  škole), `pupil` (učenik; a group the article singles out follows: `pupil (with special educational needs)`, `pupil
+  (adult; vanredni učenik)`), `parent` (roditelj, also staratelj / hranitelj / usvojitelj where the text names them),
+  `founder` (osnivač); higher education: `higher education institution` (visokoškolska ustanova; `university`
+  (univerzitet), `college (visoka škola)`, `faculty (fakultet)`, `academy (akademija)` where the text names one), its organs
+  `higher education institution (rector)`, `(senate)`, `(governing board; upravni odbor)`, `(dean)`, `(teaching and
+  research council; nastavno-naučno vijeće)`, `(students' parliament; studentski parlament)`, `(ethics committee)`;
+  `academic staff member` (akademsko osoblje; the title follows: `academic staff member (full professor; redovni
+  profesor)`, `(associate)`), `student` (`student (first cycle)`, `student (part-time; vanredni student)`), `candidate for
+  enrolment` (kandidat za upis), `candidate for appointment` (kandidat for an academic title or a post), `selection
+  committee` (komisija za izbor / konkursna komisija), `accreditation agency` with its name (Agencija za razvoj visokog
+  obrazovanja i osiguranje kvaliteta, HEA; Agencija za akreditaciju visokoškolskih ustanova Republike Srpske),
+  `recognition centre` (Centar za informisanje i priznavanje dokumenata iz oblasti visokog obrazovanja, CIP),
+  `Rectors' Conference` (Rektorska konferencija), `Agency for Pre-primary, Primary and Secondary Education` (APOSO),
+  `pedagogical institute` (Republički pedagoški zavod RS; Pedagoška institucija Brčko distrikta), `council` with its name
+  (Savjet za razvoj visokog obrazovanja, Savjet za razvoj predškolskog …, Savjet za visoko obrazovanje), `Conference of
+  Ministers of Education`, `competent education authority` (nadležne obrazovne vlasti of the framework laws: the entity,
+  cantonal and Brčko bodies competent for education), `ministry` with its name (Ministarstvo civilnih poslova BiH,
+  Ministarstvo prosvjete i kulture RS, Ministarstvo za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo
+  RS), `Department of Education` (Odjeljenje za obrazovanje Vlade Brčko distrikta), `minister`, `government` (Vijeće
+  ministara BiH, Vlada RS / Brčko distrikta), `Assembly` (Parlamentarna skupština BiH, Narodna skupština RS, Skupština
+  Brčko distrikta), `Mayor` (gradonačelnik), `local self-government unit` (jedinica lokalne samouprave), `educational
+  inspector` (prosvjetni inspektor), `employer`, `court`, `responsible person`, `any person`. Value keys besides deadlines
+  and fines: `age_years` / `age_years_min` / `age_years_max` (school age, enrolment), `count` / `count_min` / `count_max`
+  (pupils per class, board members, members of a commission), `period_years` / `period_years_max` (a term of office, a
+  title's duration), `period_months`, `period_days`, `hours_per_week` / `hours_per_week_max` (working hours),
+  `lessons_per_week` / `lessons_per_week_max` (nastavni časovi), `lesson_minutes`, `work_experience_years_min`,
+  `teaching_days_min` / `teaching_days_max` (nastavni dani in a school year), `ects_credits` / `ects_credits_min` /
+  `ects_credits_max`, `study_years` / `study_years_min` / `study_years_max`, `grade_min` / `grade_max` (ocjena), `percent` /
+  `percent_min` / `percent_max`, `amount_km` / `amount_km_min` / `amount_km_max`, `deadline_date`, `applies_from` /
+  `applies_until` (ISO dates), `count_per_year` / `count_per_year_max` (e.g. examination periods); also used:
+  `grade` with `average_min` / `average_max` (a final grade and the average that gives it), `grade_average_min` (a
+  candidate's average), `reelections_max`, `papers_min` / `monographs_min` / `mentorships_min` (selection conditions),
+  `teaching_weeks`, `lessons_per_day_max`, `retention` (`"permanent"`). Penal provisions
+  follow MH-119 (one norm per listed conduct, the legal person's range in `fine_min_km` / `fine_max_km`, the responsible
+  person's a further norm). A provision applying only during a transitional period carries the period as a condition.
+  Lists printed "1.", with dashes or bullets, get one norm per item on the paragraph, the item named at the start of
+  `action` ("(item 3) …"), except the contents of a statute, plan, programme, register or certificate, which are one norm
+  and a `covered` record. In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
+  `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
+  92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
