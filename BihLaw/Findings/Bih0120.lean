@@ -36,8 +36,9 @@ Modelling choices.
   čl. 12 st. 1 tač. e (the doubt is the same as in BIH-0119). The law's čl. 14 st. 4–5 (refuse or end a
   relationship when the measures cannot be carried out) presuppose inability, not a duty to stop.
 * Priority: the decisions are entity bylaws; the state law binds banks in both entities. Different rank
-  (and legal order), neither yielding: genuine (`unsettled_of_rank_ne`). The law prevails where they
-  collide (`superior`), which does not reconcile.
+  (and legal order), neither yielding: genuine (`unsettled_of_rank_ne`). The state law is the one to
+  apply where they collide, but `Basis.superior` reaches across legal orders only through a
+  constitution's priority clause, so no `Prevails` theorem is given (noted in the cross-check, MH-329).
 -/
 
 namespace BihLaw.Findings.Bih0120
