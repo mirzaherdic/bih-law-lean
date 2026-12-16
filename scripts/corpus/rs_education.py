@@ -40,7 +40,11 @@ inserted text is looked up in its gazette page alone ("gazette_only"); articles 
 whole, kept without paragraphs and recorded in meta.json 'repealed' ("annulled"). MH-404 (RS Zakon o stvarnim pravima, entry in
 rs_property.py): gazette pages in an old YU font, read as Latin ("decode": "yu_font", yu_font.py), several gazette pages
 in one PDF (fetched once per run), and an amending law compared letter by letter with a gazette page whose text layer
-spaces words into syllables ("compare_spaced").
+spaces words into syllables ("compare_spaced"). MH-413 (RS Zakon o premjeru i katastru
+nepokretnosti, entry in rs_cadastre.py): a gazette page in a YU Cyrillic font read as Cyrillic ("decode": "yu_cyrillic"),
+and an act the gazette prints in Cyrillic and the Assembly adopted in Latin ("cyrillic"): the checked Latin text is written
+in Cyrillic, must give the Latin text back and be the Cyrillic page word for word, untransliterated; the edit list is
+Cyrillic and is applied to the Latin text too, in Latin letters, as a check.
 """
 import argparse
 import datetime as dt
@@ -550,6 +554,9 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     elif page.get("decode") == "yu_font":   # Cyrillic letters drawn on ASCII code points, read as Latin (RS 34/06, MH-403; RS 124/08, MH-404)
         from yu_font import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
+    elif page.get("decode") == "yu_cyrillic":   # the same, read as the Cyrillic it prints (RS 34/06, MH-413)
+        from yu_font import cyrillic_paragraphs  # noqa: PLC0415
+        text = "\n".join(t for t, _ in cyrillic_paragraphs(fetch(act, page, offline)))
     else:
         # "syllable_spaces": spaces at every hyphenation point dropped (pdf_text.syllable_space; RS 134/11, MH-405)
         text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE, page.get("syllable_spaces", False)))
@@ -604,6 +611,105 @@ def case_squeeze(text: str) -> str:
 def squeeze(text: str) -> str:
     """Latin, lower case, without whitespace, hyphens, dashes, quotation marks and the PDF's 'fi' ligature."""
     return re.sub(r"[\s\-–—­„“”\"']", "", as_latin(text).replace("ﬁ", "fi")).casefold()
+
+
+LATIN_DIGRAPHS = {"nj": "њ", "Nj": "Њ", "NJ": "Њ", "lj": "љ", "Lj": "Љ", "LJ": "Љ", "dž": "џ", "Dž": "Џ", "DŽ": "Џ"}
+LATIN_LETTERS = dict(zip("abcčćdđefghijklmnoprsštuvzžABCČĆDĐEFGHIJKLMNOPRSŠTUVZŽ",
+                         "абцчћдђефгхијклмнопрсштувзжАБЦЧЋДЂЕФГХИЈКЛМНОПРСШТУВЗЖ"))
+ROMAN = re.compile(r"^([IVXL]+) (?:- )?")
+
+
+def cyrillic(text: str) -> str:
+    """Serbian Latin in Cyrillic letters: nj, lj, dž as њ, љ, џ (an act whose gazette page prints no 'нј', 'лј' or 'дж';
+    the comparison with the Cyrillic page checks it), other characters kept. RS 34/06, MH-413."""
+    text = re.sub(r"nj|Nj|NJ|lj|Lj|LJ|dž|Dž|DŽ", lambda m: LATIN_DIGRAPHS[m.group(0)], text)
+    if re.search(r"[qwxyQWXY]", text):
+        raise SystemExit(f"no Cyrillic letter for {text!r}")
+    return "".join(LATIN_LETTERS.get(c, c) for c in text)
+
+
+def cyrillic_part(part: str) -> str:
+    """A division title in Cyrillic, its Roman numeral kept Latin (the gazette sets it in a Latin font) and followed by
+    ' - ', as the gazette prints it ('I - ОСНОВНЕ ОДРЕДБЕ'); each level of 'A / B'."""
+    out = []
+    for level in part.split(" / "):
+        m = ROMAN.match(level)
+        out.append(f"{m.group(1)} - {cyrillic(level[m.end():])}" if m else cyrillic(level))
+    return " / ".join(out)
+
+
+def cyrillic_articles(articles: list[dict]) -> list[dict]:
+    """The articles in Cyrillic: paragraphs, titles and division and section titles ('article' stays Latin)."""
+    out = []
+    for a in articles:
+        b = dict(a, paragraphs=[cyrillic(p) for p in a["paragraphs"]])
+        for key in ("heading", "section"):
+            if a.get(key):
+                b[key] = cyrillic(a[key])
+        if a.get("part"):
+            b["part"] = cyrillic_part(a["part"])
+        out.append(b)
+    return out
+
+
+def latin_edits(edits: list[dict]) -> list[dict]:
+    """An edit list's Cyrillic words in Latin letters (the same edits applied to the Latin text, the check of the
+    conversion): every string but 'by', 'article' and 'op'."""
+    def walk(value, key=""):
+        if key in ("by", "article", "op") and isinstance(value, str):
+            return value
+        if isinstance(value, str):
+            return latin(value)
+        if isinstance(value, list):
+            return [walk(v) for v in value]
+        if isinstance(value, dict):
+            return {k: walk(v, k) for k, v in value.items()}
+        return value
+    return [walk(e) for e in edits]
+
+
+def cyrillic_tokens(text: str) -> list[str]:
+    """Words keeping their letters and case, untransliterated, and the marks . , ; : ( ) / and quotation marks as tokens
+    of their own (the comparison with a Cyrillic gazette page, MH-413). 'Član' is the heading act_words() writes."""
+    return re.findall(r"\w+|[.,;:()/„“”\"]", text.replace("Član ", "Члан "))
+
+
+def cyrillic_differences(articles: list[dict], title: str, gazette: str, title_below: bool = False) -> list[str]:
+    """Token differences (cyrillic_tokens) between Cyrillic articles and the Cyrillic gazette page; a difference that
+    vanishes without whitespace (a word the PDF splits at a line end) is left out."""
+    ours, where = act_words(articles, title.upper(), cyrillic_tokens, title_below)
+    theirs = cyrillic_tokens(gazette)
+    out = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes():
+        a, b = " ".join(ours[i1:i2]), " ".join(theirs[j1:j2])
+        if op != "equal" and re.sub(r"\s", "", a) != re.sub(r"\s", "", b):
+            out.append(f"{where[min(i1, len(where) - 1)]}: {a or '∅'} | gazette: {b or '∅'}")
+    return out
+
+
+def letter_mismatches(cyrillic_text: list[dict], latin_text: list[dict]) -> list[str]:
+    """Where the Cyrillic articles, back in Latin letters (rs_zoup.latin), are not the Latin articles letter for letter
+    ('NJ', 'LJ', 'DŽ' in capitals read as 'Nj', 'Lj', 'Dž', as latin() writes them; a division title's ' - ' after its
+    numeral left out)."""
+    def norm(text: str) -> str:
+        return text.replace("NJ", "Nj").replace("LJ", "Lj").replace("DŽ", "Dž")
+
+    out = []
+    if len(cyrillic_text) != len(latin_text):
+        return [f"{len(cyrillic_text)} articles against {len(latin_text)}"]
+    for c, l in zip(cyrillic_text, latin_text):
+        if c["article"] != l["article"] or len(c["paragraphs"]) != len(l["paragraphs"]):
+            out.append(f"{c['article']}: not {l['article']} or another number of paragraphs")
+            continue
+        pairs = list(zip(c["paragraphs"], l["paragraphs"])) + [(c.get(k, ""), l.get(k, "")) for k in ("heading", "section")]
+        pairs.append((" / ".join(ROMAN.sub(r"\1 ", x) for x in c.get("part", "").split(" / ")), l.get("part", "")))
+        out += [f"{c['article']}: {latin(x)[:60]!r} | {y[:60]!r}" for x, y in pairs if latin(x) != norm(y)]
+    return out
+
+
+def cyrillic_squeeze(text: str) -> str:
+    """The text without whitespace, hyphens, dashes and quotation marks, letters and case kept (MH-413)."""
+    return re.sub(r"[\s\-–—­„“”\"']", "", text)
 
 
 def act_words(articles: list[dict], title: str, tokens=words, title_below: bool = False) -> tuple[list[str], list[str]]:
@@ -932,6 +1038,25 @@ def build(act: dict, offline: bool, compare: bool) -> None:
 
     fixed += act["fix_after"](act, articles) if act.get("fix_after") else []
 
+    # "cyrillic": the gazette prints the act in Cyrillic (a YU Cyrillic font, "decode": "yu_cyrillic"), the adopted text is
+    # Latin. The checked text is written in Cyrillic (cyrillic_articles), must give the Latin text back letter for letter,
+    # and must be the gazette page's Cyrillic word for word, untransliterated, keeping case, the marks . , ; : ( ) / and
+    # quotation marks; every division, section and article title must be printed on the page as it stands. The edit list
+    # is then Cyrillic, and is applied to the Latin text too, in Latin letters, to check the result (RS 34/06, MH-413).
+    latin_base = None
+    if act.get("cyrillic"):
+        latin_base = json.loads(json.dumps(articles))
+        articles = cyrillic_articles(articles)
+        left = letter_mismatches(articles, latin_base)
+        left += cyrillic_differences(printed(articles), act["title"], gazette, title_below=below)
+        flat = " ".join(gazette.split())
+        left += [f"{a['article']}: {key} {a[key]!r} not printed on the gazette page" for a in printed(articles)
+                 for key in ("part", "section", "heading") if a.get(key)
+                 and not all(" ".join(level.split()) in flat for level in a[key].split(" / "))]
+        if left:
+            raise SystemExit(f"{act['slug']}: the Cyrillic text differs from the Latin text or the gazette page:\n  "
+                             + "\n  ".join(left))
+
     edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
     edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
     sources, transcribed = {}, frozenset(a["act"] for a in act["amendments"] if a.get("transcribed"))
@@ -992,12 +1117,28 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                                  "case or punctuation:\n  " + "\n  ".join(left))
             strict[amendment["act"]] = page
     problems = check_insertions(edits, sources, transcribed, strict, gazette_only)
+    if latin_base is not None:   # every Cyrillic text inserted is on the gazette page of its law, letter for letter
+        for edit in edits:
+            page = act["gazette_pages"].get(edit["by"].split()[0])
+            for text in added_text(edit) if page else []:
+                bare = re.sub(r"^\(\d+\)\s*", "", text)
+                if len(re.sub(r"\W", "", bare)) >= 4 and cyrillic_squeeze(bare) not in cyrillic_squeeze(sources[edit["by"].split()[0]][-1]):
+                    problems.append(f"{edit['by']}: not on the Cyrillic gazette page as written: {text[:70]!r}")
     if problems:
         raise SystemExit(f"{act['slug']}: inserted text not found:\n  " + "\n  ".join(problems))
     try:
         log = amend.apply(articles, edits)
     except amend.EditError as e:
         raise SystemExit(f"{act['slug']}: {e}")
+    if latin_base is not None:
+        try:
+            amend.apply(latin_base, latin_edits(edits))
+        except amend.EditError as e:
+            raise SystemExit(f"{act['slug']}: the edit list in Latin letters: {e}")
+        left = letter_mismatches(articles, latin_base)
+        if left:
+            raise SystemExit(f"{act['slug']}: the amended Cyrillic text differs from the amended Latin text:\n  "
+                             + "\n  ".join(left))
     # articles a Constitutional Court decision annulled whole (RS PIO čl. 95 and 166, MH-393): their paragraphs are
     # deleted by edits named after the decision, and meta.json 'repealed' records them with the decision's operative
     # sentence, so scripts/lint reads them as deleted

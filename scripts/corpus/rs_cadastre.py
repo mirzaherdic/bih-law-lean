@@ -21,8 +21,10 @@ dopunama': the pages of 6/12, 110/16, 62/18 and 90/23 that hold the law and the 
                                                  the older law that 6/12 čl. 189 and 198 keep for the cadastre of real
                                                  property it established, built the same way: the Assembly's adopted text of
                                                  34/06 (.doc) and its pages for 110/08 and 15/10 (HTML), checked against the
-                                                 gazette pages rgurs.org posts in one PDF, set in old YU fonts (Cyrillic on
-                                                 ASCII code points, decoded by yu_font.py; gazette page option "decode").
+                                                 gazette pages rgurs.org posts in one PDF, set in old YU Cyrillic fonts
+                                                 (Cyrillic on ASCII code points, read by yu_font.cyrillic_paragraphs; gazette
+                                                 page option "decode": "yu_cyrillic"), and recorded in Cyrillic as the gazette
+                                                 prints it (option "cyrillic", MH-413; its edit list is Cyrillic).
 
 --offline uses the originals already in the act's raw/ folder. --compare prints every word difference between the
 Assembly's text and the gazette page, including the extraction artefacts the check ignores. --only SLUG builds one act.
@@ -376,7 +378,8 @@ ACTS = [
 
 
 # "84_1. Закон о премјеру и катастру непокретности са измјенама и допунама.pdf": the gazette pages of 34/06, 110/08 and
-# 15/10 (MH-403), set in old YU fonts (Cyrillic letters drawn on ASCII code points), read through yu_font.decode
+# 15/10 (MH-403), set in old YU Cyrillic fonts (Cyrillic letters drawn on ASCII code points), read through
+# yu_font.cyrillic_paragraphs (MH-413)
 GAZETTE_URL_2006 = (RUGIPP + "84_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BF%D1%80%D0%B5%D0%BC%D1%98%D0%B5%D1%80"
                     "%D1%83%20%D0%B8%20%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D1%83%20%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA"
                     "%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0"
@@ -386,7 +389,7 @@ ADOPTED = "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/"
 
 
 def page_2006(start: str, end: str, **more) -> dict:
-    return dict({"url": GAZETTE_URL_2006, "file": GAZETTE_FILE_2006, "start": start, "end": end, "decode": "yu_font"},
+    return dict({"url": GAZETTE_URL_2006, "file": GAZETTE_FILE_2006, "start": start, "end": end, "decode": "yu_cyrillic"},
                 **more)
 
 
@@ -505,25 +508,30 @@ NOTES_2006 = [
     "Assembly's list of adopted laws ('premjeru i katastru') shows 34/06, 110/08 and 15/10, and the earlier law of the same "
     "title (55/03, 46/04, 67/05). The lists name decisions of the Constitutional Court by number only; 15/10 čl. 1 cites the "
     "law as '34/06 i 110/08' and 6/12 čl. 185, 189 and 198 as '34/06, 110/08 i 15/10', naming no decision.",
+    "Script. The gazette prints the law in Cyrillic, and it is recorded in Cyrillic (MH-413; MH-403 recorded it in the Latin "
+    "letters of the adopted text). The gazette pages are one PDF that the Republic Administration for Geodetic and Property "
+    "Affairs of RS posts under 'Propisi → Zakoni' (rgurs.org, '84_1. Закон о премјеру и катастру непокретности са "
+    "измјенама и допунама.pdf', 13 pages: 34/06 pp. 14–22, 110/08 pp. 23–24, 15/10 pp. 20–21, with their ukazi). Their text "
+    "is set in the old YU Cyrillic fonts 'CirTimes.New.Roman', 'CirTimes.New.Roman,Bold' and 'CirTimes_New_Roman', which "
+    "carry the Cyrillic letters on ASCII code points, so that the text layer reads like Latin ('katastru', 'nepokretnosti'); "
+    "their glyph widths are those of Cyrillic letters (i 542, l 509, f 640, r 530 per mille in the regular face, against "
+    "278, 278, 333, 333 in the 'YUTimesNewRoman' of the same pages); only Roman numerals (the part titles, 'Amandmana XL' "
+    "in the ukazi) are set in 'YUTimesNewRoman', and the running header of 15/10 in 'CHelv' (scripts/corpus/yu_fonts.py, "
+    "MH-407: the three CirTimes faces 'cyrillic-yu', 'CHelv' 'latin-yu', 'YUTimesNewRoman' 'plain'). "
+    "scripts/corpus/yu_font.py cyrillic_paragraphs decodes only the "
+    "text drawn in a CirTimes font (in the whole PDF: 'q' љ 169×, 'w' њ 463×, '~' ч 299×, '{' ш 326×, '}' ћ 186×, '|' ђ "
+    "175×, '`' ж 239×, '^' Ч 69×, '[' Ш 6×, ']' Ћ 3×, '\\' Ђ 1×, '@' Ж 11×, 'W' Њ 4×; no 'x' or 'Q'), keeps the Roman "
+    "numerals in Latin letters, and joins paragraphs by their first-line indent (rs_education gazette page option 'decode': "
+    "'yu_cyrillic', MH-413).",
     "Sources. The words are the National Assembly's adopted Latin text: 34/06 as a legacy .doc in a ZIP "
-    "(narodnaskupstinars.net, 'Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip'); 110/08 and 15/10 printed on their pages "
-    "of the Assembly's list (HTML, no file). Each was checked against the gazette pages that the Republic Administration for "
-    "Geodetic and Property Affairs of RS posts as one PDF under 'Propisi → Zakoni' (rgurs.org, '84_1. Закон о премјеру и "
-    "катастру непокретности са измјенама и допунама.pdf', 13 pages: 34/06 pp. 14–22, 110/08 pp. 23–24, 15/10 pp. 20–21, "
-    "with their ukazi). Their text layer is set in old YU fonts ('CirTimes New Roman', 'YUTimesNewRoman') that draw "
-    "Cyrillic letters on ASCII code points (the outlines of the embedded font draw н, б, д, г, њ for n, b, d, g, w): the "
-    "gazette prints the law in Cyrillic (the Cyrillic edition: the 'CirTimes' fonts have the glyph widths of Cyrillic "
-    "letters, i 542, l 509, f 640 per mille, and only Roman numerals are set in 'YUTimesNewRoman'; font check MH-407, "
-    "scripts/corpus/yu_fonts.py). The text recorded here is therefore not in the script the gazette printed: its words are "
-    "the Assembly's adopted text, in Latin, and the gazette pages, read through the Latin YU table, serve only to check and "
-    "correct them; recording the act in Cyrillic from the gazette pages is MH-413. scripts/corpus/yu_font.py decodes the code points to the Latin letters they "
-    "transliterate (in the whole PDF: '~' č 299×, '`' ž 239×, '{' š 326×, '}' ć 186×, '|' đ 175×, 'w' nj 1625×, 'q' lj 169×, "
-    "'^' Č 69×, '@' Ž 13×, '[' Š 6×, ']' Ć 3×, '\\' Đ 1×, 'W' NJ 4×; no 'x'), and paragraphs are joined by their first-line "
-    "indent (rs_education gazette page option 'decode': 'yu_font', MH-403). The .doc keeps paragraph and item numbers as "
-    "Word list numbering, outside its text; they are taken from the gazette page (rs_education 'labels_from_gazette', the "
-    "line under 'Član N.' being the article's title and never numbered, option 'title_below'; the indents of čl. 28 st. 2 "
-    "too). After transliteration, ignoring whitespace, hyphens, case and punctuation, the adopted text of 34/06 differs from "
-    "its gazette page in the places corrected to the gazette's wording in rs_cadastre.py (RS_GAZETTE_34_06): the gazette "
+    "(narodnaskupstinars.net, 'Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip'; no Cyrillic copy was found, the file "
+    "names '…_ci.zip', '…_ci_0.zip' and '…_ci.doc' answering 404); 110/08 and 15/10 printed on their pages of the "
+    "Assembly's list (HTML, no file). Each was checked against its gazette pages (the note above). The .doc keeps "
+    "paragraph and item numbers as Word list numbering, outside its text; they are taken from the gazette page "
+    "(rs_education 'labels_from_gazette', the line under 'Члан N.' being the article's title and never numbered, option "
+    "'title_below'; the indents of čl. 28 st. 2 too). Transliterated to Latin letters, ignoring whitespace, hyphens, case "
+    "and punctuation, the adopted text of 34/06 differs from its gazette page in the places corrected to the gazette's "
+    "wording in rs_cadastre.py (RS_GAZETTE_34_06; quoted here in the Latin letters of the comparison): the gazette "
     "writes 'sprovođenje', 'sprovodi', 'sprovode', 'sprovesti', 'sprovedenoj' where the adopted text has 'provođenje', "
     "'provodi', 'provode', 'provesti', 'provedenoj' (18 places), and differs in words (čl. 8 t. 5 'imenovanje', čl. 9 'geodetske radove', čl. 17 "
     "'izradu', čl. 31 'čuvaju se … obezbijeđenim', čl. 37 'veličina', čl. 42 'mjere:' for 'mjere i to:', čl. 48 "
@@ -532,29 +540,35 @@ NOTES_2006 = [
     "keeping case and the marks . , ; : ( ) / (rs_education option 'strict'): 26 more differences, corrected to the "
     "gazette's wording (RS_STRICT_34_06: the items of čl. 1 st. 2 in small letters, commas and full stops, čl. 38 'Poreskoj "
     "upravi'), and the quotation marks of čl. 22, 35, 51 and 52 and 'RADNJE' in the title of Glava X written as the gazette "
-    "prints them. After them the texts are the same letter for letter, case and those marks included. The adopted texts of "
-    "110/08 and 15/10 were compared with their gazette pages in the same two ways and differ only in these marks, each "
-    "inserted text written as the gazette prints it: 110/08 'broj 34/06) u članu 2.' (the page: '“,broj 34/06), u'), the "
-    "full stops closing the new čl. 2 st. 9 and čl. 23 st. 2, and the colons after 'riječ' and 'riječi' in čl. 2 and 9; "
-    "15/10 the full stop closing the new čl. 2 st. 9. Every text the amending laws insert was found in both their adopted "
-    "text and their gazette page.",
-    "How 110/08 was read: čl. 2 adds 'Uprava,' 'poslije riječi: „obavljaju“' in čl. 4 st. 4, where the word occurs twice "
+    "prints them. After them the texts are the same letter for letter, case and those marks included. The corrected text "
+    "is then written in Cyrillic (rs_education option 'cyrillic': nj, lj, dž as њ, љ, џ, the pages printing no нј, лј or "
+    "дж), checked to give the Latin text back letter for letter, and compared with the Cyrillic gazette page as it is, "
+    "untransliterated, keeping case, the marks . , ; : ( ) / and the quotation marks: no difference; every part and "
+    "article title is printed on the page as recorded. Part titles are recorded as the gazette prints them, with ' - ' "
+    "after the numeral ('I - ОСНОВНЕ ОДРЕДБЕ'; the adopted text writes 'I OSNOVNE ODREDBE'). The adopted texts of 110/08 "
+    "and 15/10 were compared with their gazette pages in the same two ways and differ only in these marks, each inserted "
+    "text written as the gazette prints it: 110/08 'broj 34/06) u članu 2.' (the Assembly's page: '“,broj 34/06), u'), the full stops "
+    "closing the new čl. 2 st. 9 and čl. 23 st. 2, and the colons after 'riječ' and 'riječi' in čl. 2 and 9; 15/10 the "
+    "full stop closing the new čl. 2 st. 9. The edit list (scripts/corpus/amendments/rs-zakon-o-premjeru-i-katastru-"
+    "nepokretnosti.json) is in Cyrillic: every text the amending laws insert was found in their adopted text "
+    "(transliterated) and, letter for letter in Cyrillic, on their gazette page; applied in Latin letters to the Latin "
+    "text, the edits give the recorded text back letter for letter.",
+    "How 110/08 was read: čl. 2 adds 'Управа,' 'послије ријечи: “обављају”' in čl. 4 st. 4, where the word occurs twice "
     "(the professional work of st. 4 and the field work of maintaining the cadastre of utility installations); added after "
-    "both. Its words 'geodetsko-tehničke radove u postupku eksproprijacije' are added after 'komasaciji' with no comma, as "
-    "written ('radove u komasaciji geodetsko-tehničke radove u postupku eksproprijacije, kartografske radove'). čl. 3 "
-    "deletes 'područnim centrima' in čl. 8 st. 1 ('u sjedištu, područnim centrima i područnim jedinicama'); the comma "
-    "before them is deleted with them. čl. 5 adds 'izvršiti neophodna snimanja ili' after 'uređaja' in čl. 25 st. 5, "
-    "where a comma follows that word: added after the comma ('na trošak vlasnika komunalnog uređaja, izvršiti neophodna "
-    "snimanja ili angažovati …'). čl. 1 replaced čl. 2 st. 9, which 15/10 then numbered st. 10.",
+    "both. Its words 'геодетско-техничке радове у поступку експропријације' are added after 'комасацији' with no comma, as "
+    "written ('радове у комасацији геодетско-техничке радове у поступку експропријације, картографске радове'). čl. 3 "
+    "deletes 'подручним центрима' in čl. 8 st. 1 ('у сједишту, подручним центрима и подручним јединицама'); the comma "
+    "before them is deleted with them. čl. 5 adds 'извршити неопходна снимања или' after 'уређаја' in čl. 25 st. 5, "
+    "where a comma follows that word: added after the comma ('на трошак власника комуналног уређаја, извршити неопходна "
+    "снимања или ангажовати …'). čl. 1 replaced čl. 2 st. 9, which 15/10 then numbered st. 10.",
     "How 15/10 was read: čl. 1 inserts čl. 2 st. 9 (korisnik, odnosno posjednik nepokretnosti) and renumbers st. 9–14 as "
-    "10–15; čl. 2 inserts čl. 16 st. 3 t. 3 '3. Koncesiji i dugoročnom zakupu' (capital letter and no closing comma, as "
+    "10–15; čl. 2 inserts čl. 16 st. 3 t. 3 '3. Концесији и дугорочном закупу' (capital letter and no closing comma, as "
     "printed) and renumbers t. 3–5 as 4–6. References elsewhere to the renumbered paragraphs and items were not changed by "
     "it and are kept as printed.",
-    "Language as published: ijekavian. Part titles are recorded as 'part' as the adopted text writes them ('I OSNOVNE "
-    "ODREDBE'; the gazette prints 'I - OSNOVNE ODREDBE'); every article has a title, recorded as 'heading'. Kept as "
-    "published: 'katastaru nepokretnosti' (čl. 6 st. 5), 'usklađenosti projektne dokumentacije' (čl. 10 st. 2), 'nekretnini' "
-    "(čl. 48 st. 1 t. 7), 'uspostava, sadržaj i održavanje katastra komunalnih uređaja' (čl. 49 st. 2 t. 6, in the nominative "
-    "among accusatives).",
+    "Language as published: ijekavian, Cyrillic (the Roman numerals of the part titles in Latin letters, as the gazette "
+    "sets them). Every article has a title, recorded as 'heading'. Kept as published: 'катастару непокретности' (čl. 6 "
+    "st. 5), 'усклађености пројектне документације' (čl. 10 st. 2), 'некретнини' (čl. 48 st. 1 t. 7), 'успостава, садржај "
+    "и одржавање катастра комуналних уређаја' (čl. 49 st. 2 t. 6, in the nominative among accusatives).",
 ]
 
 ACTS.append({
@@ -564,7 +578,8 @@ ACTS.append({
     "label_loose": True,
     "title_below": True,   # each article's title is the line under "Član N."
     "label_dashes": True,  # the indents of čl. 28 st. 2, which the .doc keeps as list bullets
-    "title": "Zakon o premjeru i katastru nepokretnosti",
+    "cyrillic": True,      # the gazette prints it in Cyrillic, the adopted text is Latin (MH-413)
+    "title": "Закон о премјеру и катастру непокретности",
     "gazette": "Službeni glasnik Republike Srpske 34/06, 110/08, 15/10",
     "published": {"issue": "34/06", "date": "2006-04-19",
                   "source": "the running header of Službeni glasnik Republike Srpske 34/06 on its gazette page ('Strana "
@@ -572,14 +587,15 @@ ACTS.append({
     "base": {"act": "34/06", "url": ASSEMBLY + "Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip",
              "file": "Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip"},
     "gazette_pages": {
-        "34/06": page_2006("ZAKON\nO PREMJERU I KATASTRU NEPOKRETNOSTI\n", "Broj: 01-337/06"),
+        "34/06": page_2006("ЗАКОН\nО ПРЕМЈЕРУ И КАТАСТРУ НЕПОКРЕТНОСТИ\n", "Број: 01-337/06"),
         # the amending laws from their first article, as the National Assembly's pages print them
-        "110/08": page_2006("Član 1.\nU Zakonu o premjeru i katastru nepokretnosti (“Službeni glasnik Republike Srpske”, broj 34/06)",
-                            "Broj: 01-1741/08",
-                            remove=["Srijeda, 26. novembar 2008. SLUŽBENI GLASNIK REPUBLIKE SRPSKE Broj 110 - Strana 23\n"]),
-        "15/10": page_2006("Član 1.\nU Zakonu o premjeru i katastru nepokretnosti (“Službeni glasnik Republike Srpske”, br. 34/06 i "
-                           "110/08)", "Broj: 01-1352/09",
-                           remove=["20 SLUŽBENI GLASNIK REPUBLIKE SRPSKE - Broj 15 \ue00026.02.2010.\ue001\n"]),
+        "110/08": page_2006("Члан 1.\nУ Закону о премјеру и катастру непокретности (“Службени гласник Републике Српске”, број 34/06)",
+                            "Број: 01-1741/08",
+                            remove=["Сриједа, 26. новембар 2008. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ Број 110 - Страна 23\n"]),
+        # the running header of 15/10 is set in 'CHelv', a Latin YU font, left undecoded ('SLU@BENI' is 'SLUŽBENI')
+        "15/10": page_2006("Члан 1.\nУ Закону о премјеру и катастру непокретности (“Службени гласник Републике Српске”, бр. 34/06 и "
+                           "110/08)", "Број: 01-1352/09",
+                           remove=["20 SLU@BENI GLASNIK REPUBLIKE SRPSKE - Broj 15 \ue00026.02.2010.\ue001\n"]),
     },
     "amendments": [
         {"act": "110/08", "url": ADOPTED + "zakon-o-izmjenama-i-dopunama-zakona-o-premjeru-i-katastru-nepokretnosti-1",
