@@ -377,8 +377,7 @@ was read only for the articles named below.
 Noticed while extracting the norms of the three acts MH-418 ingested: the state Okvirni zakon o predškolskom odgoju i
 obrazovanju u BiH (88/07), the RS Zakon o obrazovanju odraslih (111/21) and the Brčko Zakon o obrazovanju odraslih u Brčko
 distriktu BiH (50/18). **Not checked as conflicts**: each needs the reading of scope, definitions and transitional
-articles that the candidate stage does. The RS and Brčko preschool laws are not yet ingested (`corpus/SOURCES.md`, "Preschool
-and adult education laws"); the leads that compare the state framework law with them wait for those issues.
+articles that the candidate stage does. The Brčko (MH-424) and RS (MH-423) preschool laws followed; their leads are below.
 
 ### Okvirni zakon o predškolskom odgoju i obrazovanju u BiH (88/07)
 
@@ -462,3 +461,75 @@ Within the Brčko law:
    over the founder's rights over "Naša djeca" (13/07 text, never amended), while the District founds public institutions by
    a decision of the Vlada (31/23) and the gradonačelnik appoints their boards (39/08). Which organ exercises the founder's
    rights the law reserves (čl. 18 st. 1–4, closure) is not said.
+
+## RS Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26), MH-423
+
+Noticed while ingesting and extracting the act (958 norms). **Not checked as conflicts**: each needs the reading of scope,
+definitions and transitional articles that the candidate stage does. "ustanova" in this act is defined in čl. 3 st. 3
+(preschool institutions, primary schools, schools for children with developmental disabilities, centres for social work
+and social protection institutions), not only preschool institutions.
+
+### Against the state Okvirni zakon o predškolskom odgoju i obrazovanju u BiH (88/07, `corpus/state/`)
+
+1. **The compulsory year before school (state čl. 16 st. 1).** The state law makes preschool education compulsory "u godini
+   pred polazak u osnovnu školu … za svu djecu predškolskog uzrasta" and leaves financing, programmes and duration to the
+   competent authorities (st. 2). The RS law has no provision making it compulsory: the Program za djecu pred polazak u
+   školu is organised "za djecu koja nisu obuhvaćena nekim oblikom predškolskog vaspitanja i obrazovanja" (čl. 30 st. 1),
+   lasts "najmanje tri mjeseca" (st. 3), a child "prijavi" for it (st. 6), and the Ministry funds it (čl. 105 st. 1).
+   Whether "obavezno" binds the entity to make attendance compulsory, or only to provide the programme, is the reading
+   (`entity_vs_state`; also the RS primary law on the child's enrolment).
+2. **Age of entry (state čl. 19, čl. 29 st. 3) against RS čl. 1, 18 st. 1, 43 st. 3.** The state law's nurseries (jaslice)
+   take children "od šest mjeseci"; the RS law governs children "od devet mjeseci" and its nursery groups start at nine
+   months. State čl. 19 describes organisational forms and may not oblige an entity to admit six-month-olds; a candidate
+   only if it does.
+3. **Who may teach the pre-school programme (state čl. 29 st. 2, čl. 54 st. 1) against RS čl. 30 st. 5.** The state law
+   has programmes carried out by educators and specialists "s visokom stručnom spremom" and requires educators working
+   with children to have "visoku stručnu spremu u oblasti predškolskog odgoja"; the RS law lets a professional associate, a
+   class teacher or, with the minister's consent, "drugo lice osposobljeno za rad u vaspitno-obrazovnom procesu" (no
+   education level named) run the Program za djecu pred polazak u školu when no educator can be engaged.
+4. **Transitional rules for staff (state čl. 54 st. 1–3) against RS čl. 113.** The state law lets educators "sa višom i
+   srednjom školskom spremom" with more than 20 years' service stay until retirement (st. 2) and leaves the transitional
+   period for others to entity law (st. 3); RS čl. 113 st. 1 lets health workers with more than 20 years' service found on
+   educators' posts stay, but "samo u jasličkim vaspitnim grupama". Narrower than st. 2 if they count as "odgajatelji";
+   probably within st. 3.
+5. **Educators' qualification (state čl. 54 st. 1) against RS čl. 53 st. 1 tač. 1.** "Visoka stručna sprema u oblasti
+   predškolskog odgoja" against "završen prvi ciklus studija … i ostvarenih najmanje 180 ECTS bodova": whether a 180-credit
+   first cycle is "visoka stručna sprema" under the state law is a reading (probably yes after the Bologna laws).
+
+### Inside the act, and against the other RS education laws
+
+6. **The Council's term (čl. 10 st. 7) against the RS primary law čl. 15 st. 7 and the secondary law čl. 13 st. 5.** All
+   three laws regulate a "Savjet za razvoj predškolskog, osnovnog i srednjeg …" formed by the Government; here the term is
+   "pet godina", there "četiri godine". The membership differs too (here 15 members proposed by named bodies, čl. 10 st. 2;
+   in the primary law chosen by public call, čl. 15 st. 1), and this act's name adds "i obrazovanja odraslih" (čl. 9 st. 1).
+   Whether it is one body (then a `law_vs_law` candidate; 100/25 is the later act, so *lex posterior* may settle it unless
+   the school laws are special) or a new one is the first question (see lead 9 of the RS primary law above).
+7. **čl. 68 st. 12 against st. 4: a written part of the professional examination.** The examination "sastoji se iz
+   praktičnog i usmenog dijela" (st. 4), but the minister sets dates "za polaganje praktičnog, usmenog i pismenog dijela"
+   (st. 12). A drafting slip or a dead reference; not a conflict between duties.
+8. **čl. 111 st. 4 against čl. 16 st. 16–18: who is fined for not deleting the activity.** The duty to delete preschool
+   education from the founding act is on the institution of čl. 12 st. 6 and 7 (čl. 16 st. 16, 17); st. 18 speaks of its
+   founder not adopting "akt iz stava 16"; čl. 111 st. 4 fines the founder (of a primary school, centre for social work or
+   social protection institution). A penal provision whose addressee differs from the duty's; read with the institutions'
+   founding acts.
+9. **Penal items that cite provisions without the duty.** čl. 111 st. 1 tač. 6 fines not letting parents state "na kojem će
+   jeziku dijete sticati predškolsko vaspitanje i obrazovanje (član 34)", but čl. 34 states no such duty (languages,
+   minorities, a support person, a rulebook); tač. 23 fines late or wrong data to the founder, the Zavod and the Ministry
+   "(čl. 89. i 95)", the competences of the director and of the governing board. Not `broken_internal_ref` (the articles
+   exist); possibly penal provisions without a matching duty.
+10. **čl. 104 st. 6 "sredstva iz stava 4"**: the funds are those of st. 3 (co-financing of preschool institutions); st. 4
+    lists what they may be spent on. Probably harmless.
+11. **čl. 37 st. 2 waives "nalaze iz člana 36. stav 1."**, but čl. 36 st. 1 lists all enrolment documents (medical
+    certificate, birth and residence certificates), of which only the first is a finding. Whether pupils in extended
+    stay need no documents at all is the reading.
+12. **čl. 40 st. 9 against st. 8.** If the parent does not act "u skladu sa stavom 8" within 30 days, the institution
+    informs the centre for social work; st. 8 puts no duty on the parent (the institution informs the parents). The 30 days
+    have no starting event.
+13. **čl. 112a against čl. 112 st. 1, and čl. 114a st. 2 against čl. 114 st. 1 (59/26).** The minister must bring the
+    bylaws into line with 59/26 within 30 days of its entry into force, while čl. 112 st. 1 gave one year from 100/25 to adopt
+    them; institutions must align their general acts with 59/26 within 30 days (čl. 114a st. 2) and with 100/25 within the
+    year of čl. 114 st. 1. Different objects, so probably no conflict; note for temporal checks (`BihLaw/Temporal.lean`).
+14. **čl. 43 st. 9 "umanjuje za dva, odnosno četiri"**: the group size is reduced by two or four for children with
+    developmental disabilities without saying when four applies (one child or two, st. 8). Indeterminate as written.
+15. **čl. 41 st. 4 and 5 bind only schools** as resource centres, though st. 1 lets social protection institutions be
+    resource centres too.
