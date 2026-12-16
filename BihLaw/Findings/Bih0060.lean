@@ -60,7 +60,7 @@ def src (article : String) : Source :=
     article }
 
 /-- Čl. 264 st. 1: "Novačnom kaznom u iznosu od 2.000 KM do 12.000 KM kazniće se za prekršaj
-poslodavac: … 3) ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4. ovog zakona,"
+poslodavac: … 3) ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4. ovog zakona;"
 (the corpus prints 'Novačnom', as published). Čl. 3 st. 6: "Pravilnik o radu donosi nadležni organ
 poslodavca određen statutom, odnosno drugim internim aktom i lice koje samostalno obavlja preduzetničku
 djelatnost, ako zapošljava više od 15 radnika."
@@ -74,7 +74,7 @@ def adoptOrBeFined : Norm Employer Bool :=
     deontic := .duty fun _ adopts => adopts = true }
 
 /-- Čl. 3 st. 4: "Poslodavac koji ne prihvati inicijativu reprezentativnog sindikata za pristupanje
-pregovorima za zaključenje kolektivnog ugovora, ne može Pravilnikom o radu da uredi prava i obaveze iz
+pregovorima za zaključenje kolektivnog ugovora ne može pravilnikom o radu da uredi prava i obaveze iz
 radnog odnosa."
 
 Conditions: the employer refused the representative union's initiative (the small-entrepreneur case

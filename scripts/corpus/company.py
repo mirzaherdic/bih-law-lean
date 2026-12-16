@@ -309,11 +309,38 @@ GAZETTE_WORDING_15_16 = [
     ("pretvaranjem potraživanja u ulog, podnose", "pretvaranjem potraživanja u ulog podnose"),
 ]
 
+# (article, paragraph, adopted text, gazette): where the strict comparison (case and punctuation) finds the adopted
+# text of 67/13 worded otherwise than the gazette page (MH-361): commas, 'Registar' and 'pravilnik'; the text follows
+# the gazette.
+
+RS_STRICT_67_13 = [
+    ("čl. 5", 3, "pravilnikom koji", "pravilnikom, koji"),
+    ("čl. 17", 2, "suda, svi", "suda svi"),
+    ("čl. 18", 5, "osnivanja, podatke", "osnivanja podatke"),
+    ("čl. 22", 1, "prebivalište odnosno", "prebivalište, odnosno"),
+    ("čl. 23", 1, "promet, odnose", "promet odnose"),
+    ("čl. 24", 1, "prebivalište odnosno", "prebivalište, odnosno"),
+    ("čl. 24", 4, "sudu, na", "sudu na"),
+    ("čl. 32", 1, "upisa, uvjerenje", "upisa uvjerenje"),
+    ("čl. 62", 3, "u registar.", "u Registar."),
+    ("čl. 66", 2, "u registar.", "u Registar."),
+    ("čl. 69", 1, "u registar.", "u Registar."),
+    ("čl. 70", 2, "u registar.", "u Registar."),
+    ("čl. 71", 2, "podnese, ili", "podnese ili"),
+    ("čl. 71", 4, "žalbi, prvostepeni", "žalbi prvostepeni"),
+    ("čl. 76", 2, "u registar,", "u Registar,"),
+    ("čl. 88", 1, "registraciji, vrši", "registraciji vrši"),
+    ("čl. 88", 3, "Registra, da", "Registra da"),
+    ("čl. 88", 3, "podatke odnosno", "podatke, odnosno"),
+    ("čl. 89", 2, "donijeti Pravilnik iz", "donijeti pravilnik iz"),
+]
+
 RS_ACTS = {
     "rs-registration": {
         "slug": "zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
         "title": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
         "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
         "published": {"issue": "67/13", "date": "2013-08-08",
                       "source": "the masthead of Službeni glasnik Republike Srpske 67/13 on its gazette page ('Четвртак, "
                                 "8. август 2013. године')"},
@@ -390,7 +417,7 @@ RS_ACTS = {
             {"act": "1/26", "url": RS_ASSEMBLY + "la/Zak%20o%20izmj%20i%20dop%20Zak%20o%20regis%20posl%20subjekat.zip",
              "file": "Zak_o_izmj_i_dop_Zak_o_regis_posl_subjekat.zip", "end": "Broj: 02/1-021-1668/25"},
         ],
-        "corrections": [],
+        "corrections": rs_education.gazette_corrections(RS_STRICT_67_13),
         "notes": [
             "Text: the National Assembly's adopted text of the Zakon o registraciji poslovnih subjekata u Republici Srpskoj "
             "(adopted 18 July 2013, published in Službeni glasnik Republike Srpske 67/13 of 8 August 2013; legacy .doc in a "
@@ -409,7 +436,16 @@ RS_ACTS = {
             "'sardži', 'subjakata'; čl. 13 'odgovorajuću'; čl. 24 'boraviše'; čl. 78 'Repulike'; čl. 80 'likvidaconom'; "
             "čl. 86 'proslijeđuje'; čl. 87 'statustnih'), grammatical number (čl. 18 st. 4 'kojem je dostavljena … vratiti "
             "je'; čl. 28, 29 'upisuju se'; čl. 28 'koji'), čl. 20 st. 7 'sprovedu' for 'provedu', čl. 31 st. 3 'rješenje' "
-            "for 'rješenja', čl. 89 st. 1 word order, and commas (čl. 25, 27, 31, 47, 66).",
+            "for 'rješenja', čl. 89 st. 1 word order, and commas (čl. 25, 27, 31, 47, 66). "
+            "Compared again with case and the punctuation marks . , ; : ( ) / "
+            "(rs_education.py 'strict', "
+            "strict_words; MH-361; quotation marks, hyphens and dashes are not compared): "
+            "the adopted text differs in 19 more places, each corrected to the gazette's wording (RS_STRICT_67_13 in "
+            "company.py): commas (čl. 5, 17, 18, 22, 23, 24, 32, 71, 88), 'u Registar' (čl. 62, 66, 69, 70, 76) and "
+            "'pravilnik' (čl. 89 st. 2). The decoded text layer keeps case: outside these places the adopted text's capitals "
+            "match it everywhere. Two edits of 15/16 that quote the corrected words ('old' of čl. 10 and 12, on čl. 24 "
+            "st. 1 t. d) and čl. 32 st. 1 t. v), amendments/rs-zakon-o-registraciji-poslovnih-subjekata-u-republici-"
+            "srpskoj.json) now read as the gazette.",
             "Kept as published: cross-references as printed (67/13 cites wrong articles in several places, e.g. 'člana 30. "
             "stav 2.' for the documents of čl. 32; 15/16 corrects most of them), and the points of čl. 2 as 84/19 words "
             "it, which run '… t), ć), u), f), h)'.",

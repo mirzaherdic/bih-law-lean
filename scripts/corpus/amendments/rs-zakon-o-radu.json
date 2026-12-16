@@ -1,5 +1,5 @@
 [
-  {"op": "replace_paragraph", "by": "66/18 čl. 1", "article": "čl. 121", "paragraph": 3, "expect": "(3) Pod platom u smislu", "text": "(3) Plata iz stava 1. ovog člana je plata prije oporezivanja porezom na dohodak."},
+  {"op": "replace_paragraph", "by": "66/18 čl. 1", "article": "čl. 121", "paragraph": 3, "expect": "(3) Pod platom u, smislu", "text": "(3) Plata iz stava 1. ovog člana je plata prije oporezivanja porezom na dohodak."},
   {"op": "insert_paragraph", "by": "66/18 čl. 1", "article": "čl. 121", "after": 3, "text": "(4) Bruto plata je plata iz stava 3. ovog člana uvećana za doprinose."},
   {"op": "insert_paragraph", "by": "66/18 čl. 2", "article": "čl. 123", "after": 2, "text": "(3) U elementima za određivanje plate iz st. 1. i 2. ovog člana sadržan je porez na dohodak."},
   {"op": "replace", "by": "66/18 čl. 2", "article": "čl. 123", "paragraph": 4, "old": "(3) Ukoliko cijena rada", "new": "(4) Ukoliko cijena rada"},

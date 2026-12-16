@@ -15,7 +15,7 @@ explanation (docs/method.md, "Cross-check"). Written from the claim and the text
   prisustvu radnika na radu."
 * st. 5: "U evidenciji iz stava 4. ovog člana poslodavac je dužan da navede vrijeme početka i
   završetka dnevnog rada radnika."
-* st. 8: "Bliže uređenje načina vođenja evidencije o prisustvu radnika na radu, pravilnikom će
+* st. 8: "Bliže uređenje načina vođenja evidencije o prisustvu radnika na radu pravilnikom će
   propisati ministar."
 
 St. 4–5 speak of every worker ("radnika"): čl. 2 st. 1 (all workers working in Republika Srpska) and

@@ -51,7 +51,7 @@ inductive Ground where
   deriving Repr, DecidableEq
 
 /-- 'osim ako mu radni odnos prestaje otkazom ugovora o radu u slučajevima iz člana 179. stav 1.
-t. 2) i 5), i st. 2. i 3. istog člana' (čl. 194 st. 1). -/
+t. 2) i 5) i st. 2. i 3. istog člana' (čl. 194 st. 1). -/
 def excluded : Ground → Bool
   | .conviction | .noReturn | .seriousBreach | .discipline => true
   | .results | .redundancy | .refusedAnnex => false
@@ -105,7 +105,7 @@ def floor : Norm Case Nat :=
     exceptions := [otherBenefit]
     deontic := .duty fun s amount => s.completedYears * s.netPay ≤ 3 * amount }
 
-/-- čl. 194 st. 3: "Otpremnina iz stava 2 ovog člana ne može biti veća od šest prosječnih mjesečnih
+/-- čl. 194 st. 3: "Otpremnina iz stava 2. ovog člana ne može biti veća od šest prosječnih mjesečnih
 plata isplaćenih radniku u posljednja tri mjeseca prije prestanka ugovora o radu."
 
 Conditions encoded: the severance of st. 2, i.e. of st. 1 (`severanceDue`); exception: st. 4 (no

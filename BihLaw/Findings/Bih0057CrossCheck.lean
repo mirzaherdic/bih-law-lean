@@ -17,13 +17,13 @@ plate nakon oporezivanja", 119/21 čl. 15 put back "neto prosječne mjesečne pl
 * st. 1: "Radniku koji je zaključio ugovor o radu na neodređeno vrijeme, a kojem radni odnos
   prestaje otkazom ugovora o radu od strane poslodavca, nakon najmanje dvije godine neprekidnog
   rada kod poslodavca, poslodavac je dužan da isplati otpremninu, osim ako mu radni odnos prestaje
-  otkazom ugovora o radu u slučajevima iz člana 179. stav 1. t. 2) i 5), i st. 2. i 3. istog člana
-  ovog Zakona."
+  otkazom ugovora o radu u slučajevima iz člana 179. stav 1. t. 2) i 5) i st. 2. i 3. istog člana
+  ovog zakona."
 * st. 2: "Visina otpremnine iz stava 1. ovog člana utvrđuje se opštim aktom i ugovorom o radu i
   zavisi od dužine rada radnika kod poslodavca, a iznosi najmanje u visini jedne trećine neto
   prosječne mjesečne plate radnika isplaćene u posljednja tri mjeseca prije prestanka ugovora o
   radu, za svaku navršenu godinu rada kod poslodavca."
-* st. 3: "Otpremnina iz stava 2 ovog člana ne može biti veća od šest prosječnih mjesečnih plata
+* st. 3: "Otpremnina iz stava 2. ovog člana ne može biti veća od šest prosječnih mjesečnih plata
   isplaćenih radniku u posljednja tri mjeseca prije prestanka ugovora o radu."
 * st. 4: "Izuzetno od stava 2. ovog člana, poslodavac i radnik se mogu sporazumjeti da se radniku
   obezbijedi neki drugi vid naknade umjesto otpremnine." (an `Exception` to st. 2)
