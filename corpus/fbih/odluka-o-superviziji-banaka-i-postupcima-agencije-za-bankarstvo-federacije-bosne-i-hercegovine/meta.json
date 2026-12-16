@@ -28,5 +28,86 @@
     "issue": "90/17",
     "date": "2017-11-22",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-321)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 26",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    },
+    "applies_from": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 26",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\".",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py, issuing body Agencija za bankarstvo FBiH, read 2026-12-15, MH-118 and MH-321; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 94/21 and 35/25 as the only acts amending this decision; re-read 2026-12-16 (MH-358): the act lists of Službene novine FBiH 2021–2025 (gazette_toc.py --gazette fbih, titles matched on 'SUPERVIZIJI BANAKA' and 'SISTEMU INTERNOG UPRAVLJANJA'; 2022/004 and 2022/005 not conclusive) list no other act of these titles"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 2",
+          "čl. 4",
+          "čl. 5",
+          "čl. 9"
+        ],
+        "by": "94/21",
+        "published": {
+          "issue": "94/21",
+          "date": "2021-11-24",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2021 --to 2025, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2021-12-02",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“."
+        },
+        "applies_from": {
+          "date": "2021-12-02",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        }
+      },
+      {
+        "provisions": [
+          "čl. 4",
+          "čl. 18"
+        ],
+        "by": "35/25",
+        "published": {
+          "issue": "35/25",
+          "date": "2025-05-14",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2021 --to 2025, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2025-05-22",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“."
+        },
+        "applies_from": {
+          "date": "2025-05-22",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "čl. 4 was replaced by 94/21; 35/25 inserts its st. 1 tač. c and relabels c) and d)"
+      }
+    ],
+    "note": "čl. 25 st. 2: supervision procedures begun before entry into force are finished under the decision 3/03 (a carry-over of the replaced decision, not a date of this one).",
+    "issue": "MH-358"
   }
 }

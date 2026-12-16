@@ -24,5 +24,26 @@
     "issue": "90/17",
     "date": "2017-11-22",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-118)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 18",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“."
+    },
+    "applies_from": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 18",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py, issuing body Agencija za bankarstvo FBiH, read 2026-12-15, MH-118) list no act amending or repealing this decision."
+    },
+    "issue": "MH-358"
   }
 }

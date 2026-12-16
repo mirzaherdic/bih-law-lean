@@ -19,5 +19,26 @@
     "issue": "35/26",
     "date": "2026-05-19",
     "source": "act list of the issue on sluzbenilist.ba (gazette_toc.py, MH-118)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-05-27",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 27",
+      "words": "Ovo uputstvo stupa na snagu osmog dana od dana objavljivanja u \"Službenom glasniku BiH\"."
+    },
+    "applies_from": {
+      "date": "2026-05-27",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 27",
+      "words": "Ovo uputstvo stupa na snagu osmog dana od dana objavljivanja u \"Službenom glasniku BiH\".",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik BiH 2024–2026 (gazette_toc.py --match PRANJ --match TERORIST, read 2026-12-15, MH-118) list no act amending this one. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2024/001, 030, 045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005."
+    },
+    "issue": "MH-358"
   }
 }

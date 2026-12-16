@@ -29,6 +29,8 @@ jobs:
         run: python3 -m unittest discover -s scripts/audit
       - name: Corpus tooling tests
         run: python3 -m unittest discover -s scripts/corpus
+      - name: Validity dates (banking decisions, MH-358)
+        run: python3 scripts/corpus/validity.py
       - name: Linter tests
         run: python3 -m unittest discover -s scripts/lint
       - name: Finding model tests (fictional defect kinds)

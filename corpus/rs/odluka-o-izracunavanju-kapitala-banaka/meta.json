@@ -69,5 +69,60 @@
     "issue": "6/24",
     "date": "2024-01-23",
     "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-323)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2024-01-31",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 149",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“."
+    },
+    "applies_from": {
+      "unknown": "čl. 149 names no day of application, yet st. 3 ends the decision 74/17 … 26/22 'С почетком примјене одредаба ове одлуке' and st. 5 speaks of 'почетка примјене одлуке'; st. 2 (align by 30.06.2024) and st. 4 (report under this decision from 30.06.2024) point to 30.06.2024 but do not say that application starts then, so it is not read as the entry into force either",
+      "decided_by": "a statement of the Agencija za bankarstvo RS or an amending act on the day this decision is applied from (the FBiH decision 98/23 čl. 150 says 30.06.2024 expressly)"
+    },
+    "ends": {
+      "unrepealed": "the tables of contents of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-323; issues 2024/074 and 2024/104 list no act and were not conclusive) list the decision (6/24) and 70/26 as the only act amending it; the Agency's page lists the same; re-read 2026-12-16 (MH-358): the tables of contents of Službeni glasnik Republike Srpske 2022–2026 (gazette_toc.py --gazette rs, titles matched on the decisions on governance, capital, large exposures, persons in a special relationship and licences; issues 2022/116, 2024/074 and 2024/104 not conclusive) list no later decision of the same title and no act repealing it"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 5",
+          "čl. 16",
+          "čl. 17",
+          "čl. 22",
+          "čl. 38",
+          "čl. 44",
+          "čl. 45",
+          "čl. 46",
+          "čl. 103",
+          "čl. 134",
+          "čl. 135",
+          "čl. 141"
+        ],
+        "by": "70/26",
+        "published": {
+          "issue": "70/26",
+          "date": "2026-07-28",
+          "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2026-08-05",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 11",
+          "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“, а примјењује се од 31. децембра 2026. године."
+        },
+        "applies_from": {
+          "date": "2026-12-31",
+          "evidence": "text",
+          "article": "čl. 11",
+          "words": "а примјењује се од 31. децембра 2026. године"
+        },
+        "note": "until 30.12.2026 banks apply the wording 70/26 replaces, which articles.jsonl no longer shows (meta.json notes)"
+      }
+    ],
+    "issue": "MH-358"
   }
 }
