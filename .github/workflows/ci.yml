@@ -23,6 +23,10 @@ jobs:
           restore-keys: lean-${{ hashFiles('lean-toolchain', 'lakefile.lean') }}-
       - name: Build (every theorem checked)
         run: lake build
+      - name: Proof integrity audit (no proof shortcuts; standard axioms only)
+        run: python3 scripts/audit/run.py
+      - name: Audit tests and negative controls
+        run: python3 -m unittest discover -s scripts/audit
       - name: Corpus tooling tests
         run: python3 -m unittest discover -s scripts/corpus
       - name: Linter tests

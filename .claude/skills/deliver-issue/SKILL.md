@@ -63,6 +63,7 @@ Run in the worktree, and fix until all pass:
 ```bash
 export PATH="$HOME/.elan/bin:$PATH"
 lake build
+python3 scripts/audit/run.py
 python3 scripts/check_findings.py
 python3 scripts/render_report.py && python3 scripts/render_report.py --check
 ```

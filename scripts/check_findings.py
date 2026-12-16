@@ -9,7 +9,8 @@
   blind (docs/method.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
-- no `sorry`, `admit` or new `axiom` anywhere under BihLaw/;
+- no `sorry`, `admit`, new `axiom`, `native_decide` or other proof shortcut anywhere under BihLaw/ (the
+  source scan of scripts/audit/scan.py; `python3 scripts/audit/run.py` also audits the built theorems' axioms);
 - every findings/lint.json entry (MH-258, MH-259) has the required fields of its category, and its theorem exists in a generated module
   imported by BihLaw/Lint/Generated.lean; the generated Lean files are current (scripts/lint/gen_lean.py).
 """
@@ -189,14 +190,9 @@ def main() -> int:
             problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
                             "leave it a candidate with lean set until a second session cross-checks it")
     lint_count = check_lint(problems)
-    for path in sorted((ROOT / "BihLaw").rglob("*.lean")):
-        text = re.sub(r"/-.*?-/", "", path.read_text(encoding="utf8"), flags=re.S)
-        text = re.sub(r"--.*", "", text)
-        for word in ("sorry", "admit"):
-            if re.search(rf"\b{word}\b", text):
-                problems.append(f"{path.relative_to(ROOT)}: contains {word}")
-        if re.search(r"^\s*axiom\b", text, re.M):
-            problems.append(f"{path.relative_to(ROOT)}: declares an axiom")
+    sys.path.insert(0, str(ROOT / "scripts" / "audit"))
+    import scan
+    problems += scan.scan_tree(ROOT)
     for line in problems:
         print(line)
     if not problems:
