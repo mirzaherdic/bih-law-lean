@@ -1180,7 +1180,7 @@ Candidate only, not formalized. A fixed-term worker (or one who retires) is on s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **7** · repeated word: **7**
+Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **7** · repeated word: **8**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1212,6 +1212,12 @@ broken internal reference: 4
 - LINT-00003 (probable, broken internal reference) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00003`
 - LINT-00004 (probable, broken internal reference) čl. 282: “(član 274 stavovi 3 i 4)” → čl. 274 st. 4. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 274 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00004`
 - LINT-00009 (probable, broken internal reference) čl. 281: “člana 58 stava 3” → čl. 58 st. 3. brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 58 has 2 paragraph(s) (numbered 1 to 2). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.BrckoZakonOUpravnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00009`
+
+### corpus/brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima
+
+repeated word: 1
+
+- LINT-00059 (probable, repeated word) čl. 184: “nije nije”. 'nije nije' in čl. 184 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOVlasnistvuIDrugimStvarnimPravima.lint_00059`
 
 ### corpus/brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine
 

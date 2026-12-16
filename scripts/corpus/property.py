@@ -7,10 +7,18 @@
                      established by the Assembly's Legislative Commission (Službeni glasnik Brčko distrikta BiH 8/24),
                      PDF from the Assembly's register (skupstinabd.ba).
   brcko-inheritance  Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine (36/17), PDF from the same register.
+  fbih-property      Zakon o stvarnim pravima (FBiH, 66/13) from the Government of FBiH's old register, with the Zakon o
+                     izmjenama 100/13 applied by amend.py; sub-title labels from the register's Croatian page.
+  fbih-inheritance   Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine (80/14), Government register.
+  fbih-land-register Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine (19/03), Government register, with 54/04 and
+                     61/22 (the newer register) applied by amend.py.
 
-Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)', and the follow-up issues filed by
-MH-135). The build is procurement.py's (build_act): the page is cut between "start" and "end", split into articles, and
-each amending act's edits (scripts/corpus/amendments/<jurisdiction>-<slug>.json) are applied.
+Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389),
+the RS Zakon o nasljeđivanju (MH-390), the RS Zakon o premjeru i katastru Republike Srpske and the older RS land register
+laws (MH-391), and the Brčko Zakon o registru zemljišta i prava na zemljištu with the Brčko cadastre law (MH-392): each
+needs a consolidation by hand of its own. The build is procurement.py's (build_act): the page is cut between "start" and
+"end", split into articles, repaired by the act's "fix", and each amending act's edits
+(scripts/corpus/amendments/<jurisdiction>-<slug>.json) are applied.
 """
 import argparse
 import html
