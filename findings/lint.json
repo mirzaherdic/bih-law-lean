@@ -729,5 +729,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsOdlukaOUslovimaIPostupkuIzdavanjaDozvolaOdobrenjaISaglasno.lint_00045",
   "found_in": "MH-118"
+ },
+ {
+  "id": "LINT-00046",
+  "category": "repeated_word",
+  "act": "rs/odluka-o-izracunavanju-kapitala-banaka",
+  "article": "čl. 81",
+  "quote": "са са",
+  "target": "'са' twice",
+  "word": "са",
+  "paragraph": 1,
+  "offset": 1710,
+  "evidence": "'са са' in čl. 81, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsOdlukaOIzracunavanjuKapitalaBanaka.lint_00046",
+  "found_in": "MH-323"
  }
 ]

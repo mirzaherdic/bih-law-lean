@@ -35,6 +35,11 @@
                       written a row or formula per line (scripts/corpus/fbih_capital.py); Prilog I and II as entries.
   fbih-large-exposures  Odluka o velikim izloženostima (98/25).
 
+  Part 4 (MH-323):
+  rs-capital          Одлука о израчунавању капитала банака (6/24) with 70/26 (a scan, transcribed): 22 tables and 14 formula
+                      blocks written a row or formula per line (scripts/corpus/rs_capital.py); Prilog 1 and 2 as entries.
+  rs-large-exposures  Одлука о великим изложеностима (106/25) with 103/26 (a scan, transcribed).
+
 Scope and choice: corpus/SOURCES.md, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
@@ -1578,6 +1583,7 @@ ACTS = {
         "sections": True,
         "replace_lines": rs_capital.REPLACE,
         "keep_lines": rs_capital.KEEP_LINES,
+        "split_before": ["4) ванбилансних ставки из става 12. овог члана."],
         "join_also": ["- фактор износи 0,2,", "- фактор износи 0,4,", "UTP).", "ЦББиХ), централним",
                       "European Atomic Energy Community),", "ЕУ (AIFMD);", "Табеле 19. из става 4. овог члана. Затим"],
         "annexes": [("Prilog 1", "ПРИЛОГ 1. КЛАСИФИКАЦИЈА ВАНБИЛАНСНИХ СТАВКИ", "ПРИЛОГ 2. "),
@@ -1591,7 +1597,57 @@ ACTS = {
              "transcription": TRANSCRIBED_70_26},
         ],
         "also": ["https://abrs.ba/o-izracunavanju-kapitala-banaka-i-izvjestavanju-_/"],
-        "notes": [],
+        "notes": [
+            "Decision of the Agency's Управни одбор (broj УО-45/23 of 26 December 2023) under Zakon o bankama Republike "
+            "Srpske čl. 37, Zakon o Agenciji za bankarstvo Republike Srpske čl. 5 st. 1 tač. b, čl. 20 st. 2 tač. b, čl. "
+            "37 and the Agency's Statut čl. 6 st. 1 tač. b, čl. 19 tač. b; Službeni glasnik Republike Srpske 6/24 "
+            "(23. 1. 2024); in force on the eighth day after publication, banks to comply by 30 June 2024 (čl. 149 st. 1, "
+            "2). From the start of its application the decision of the same title 74/17, 114/17, 48/19, 114/20, 120/21, "
+            "26/22 ceased to apply (čl. 149 st. 3). " + ABRS_SCOPE,
+            ABRS_SOURCE.format("'О израчунавању капитала банака и извјештавању', PDF /wp-content/uploads/2024/01/"
+                               "OdlIzrKapBanN.pdf (95 pages); the amending decision /2026/08/Izm1OdlIzrKapBanN21072026-1."
+                               "pdf (70/26), a scan with no text layer"),
+            "Not an official consolidated text: the Одлука о измјенама и допунама Одлуке о израчунавању капитала банака "
+            "(УО-289/26 of 21 July 2026; Službeni glasnik Republike Srpske 70/26, 28. 7. 2026) is applied by "
+            "scripts/corpus/banking_bylaws.py (amend.py). It is a 2-page scan; it was rendered (pdf.js) and transcribed "
+            "(TRANSCRIBED_70_26), and the inserted text checked against the transcription. It entered into force on the "
+            "eighth day after publication but applies from 31 December 2026 (its čl. 11): until then banks apply the "
+            "rates it replaces (CET1 6,75%, Tier 1 9%, own funds 12%, leverage 6% in čl. 38 st. 1; 7,687% in čl. 17; "
+            "6,75% in čl. 44; 8,33 in čl. 38 st. 4; 12% in Табела 14 and čl. 134, 135, 141 st. 2), which this text no "
+            "longer shows.",
+            "Readings of 70/26: its čl. 2 and čl. 4 delete the full stop after 'губитака' at the end of čl. 16 st. 2 tač. "
+            "16 and čl. 22 st. 2 tač. 13, add 'и' and the new point on its own line; čl. 3 replaces '7,687%' twice in čl. "
+            "17 st. 1 tač. 1 (in both of its sub-points 1. and 2.), once in st. 2 and once in st. 5 tač. 1; čl. 9 changes "
+            "the row '5-15' of Табела 14 (written '5-15 | 12' here) to '5-15 | 10'.",
+            "Tables and formulas are kept as printed in content (every word, number and symbol); only their layout is "
+            "written on lines, each read on a pdf.js rendering of its page: see the notes below and "
+            "scripts/corpus/rs_capital.py. Табела 16 (čl. 109 st. 1), a one-column list, is kept as the text layer gives "
+            "it, a line per item.",
+            "Annexes: ПРИЛОГ 1 (classification of off-balance-sheet items into risk classes, which čl. 41 st. 12 turns into "
+            "conversion factors; also cited by čl. 49, 91, 92, 96 and 99) and ПРИЛОГ 2 (financial instruments; cited by "
+            "čl. 2, 38, 39, 41, 49, 50 and 91) are short and normative and are ingested as the entries 'Prilog 1' and 'Prilog 2'. Not "
+            "ingested: ПРИЛОГ 3 (recognised exchanges and clearing houses, lists of names) and ПРИЛОГ 4 (third countries "
+            "whose rules are deemed equivalent, a list of names); čl. 149 st. 7 makes the Agency publish web sources for "
+            "both. Separate acts posted on the same page of abrs.ba are not part of this decision and not ingested: the "
+            "ECAI mapping tables (TabelaECAI2022.pdf), the instructions on reporting, on including profit in CET1 and on "
+            "prudential valuation of software, and the old decision 74/17 … 26/22 with its amendments.",
+            "Section titles: the chapters III, VI and IX are divided into numbered sections printed in bold italics ('1. "
+            "Финансијска полуга', …), recorded in 'section'. ГЛАВА X prints no chapter title in capitals: the line under "
+            "it, 'Прелазне и завршне одредбе', is kept as the title of čl. 149 (it may also name the chapter).",
+            "Kept as printed: čl. 91 st. 7 'За потребе из ст. 5. и 6.' — the PDF prints 'из' struck through (a deletion "
+            "mark left in the adopted text; the text layer has the word), so the word is kept and this note marks it; "
+            "Табела 12's title 'Остали колатерали или врсте изложеност'; čl. 46 st. 3 'из става 2. ове одлуке'. Other "
+            "struck-through words were not searched for page by page.",
+            "Lines: the text layer's paragraph lines are kept as pdf_text.py gives them; a sentence that starts on a new "
+            "line after a full stop stays on its own line even where the PDF's line above is a full (justified) line, "
+            "as in the other acts of this recipe (about 20 places, e.g. čl. 132 st. 4 'Наведено се спроводи …', čl. 148 "
+            "st. 1 'Физичка залиха робе …'); the text is complete either way.",
+            "Adopted under the Zakon o bankama Republike Srpske as it stood in 4/17, 19/18, 54/19; the law was amended "
+            "by 63/24 and 45/25 (corpus/rs/zakon-o-bankama-republike-srpske; 70/26 cites it with them).",
+            "The text layer types some words with Latin letters that look like Cyrillic ones ('Банкa', 'мјесецa'), as the "
+            "Agency's file does; kept as in the file (MH-118 did the same).",
+            ABRS_TOC_323.format("the decision (6/24) and 70/26 as the only act amending it"),
+        ],
     },
     "rs-large-exposures": {
         "jurisdiction": "rs",

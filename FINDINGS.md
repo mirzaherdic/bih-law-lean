@@ -664,7 +664,7 @@ A party moves during the procedure without informing the authority (čl. 84 st. 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **33** · reference to a deleted provision: **7** · repeated word: **4**
+Total: broken reference to another act: **1** · broken internal reference: **33** · reference to a deleted provision: **7** · repeated word: **5**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -725,6 +725,12 @@ broken internal reference: 3
 - LINT-00020 (probable, broken internal reference) čl. 36: “stava 3. člana 16. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00020`
 - LINT-00021 (probable, broken internal reference) čl. 146: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00021`
 - LINT-00022 (probable, broken internal reference) čl. 187: “člana 16. stav 3. ovog zakona” → čl. 16 st. 3. fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca čl. 16 has 2 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod.lint_00022`
+
+### corpus/rs/odluka-o-izracunavanju-kapitala-banaka
+
+repeated word: 1
+
+- LINT-00046 (probable, repeated word) čl. 81: “са са”. 'са са' in čl. 81, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsOdlukaOIzracunavanjuKapitalaBanaka.lint_00046`
 
 ### corpus/rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj
 
