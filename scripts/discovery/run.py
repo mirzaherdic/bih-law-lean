@@ -24,7 +24,7 @@ states each as a theorem proved by `decide`, so `lake build` fails if one is wro
 collision the module also proves the priority verdict on the BiH norms: `GenuineConflictAt` at the
 grid point (crossing conditions, one act) or `Settled` (one condition strictly narrower). Raw
 collisions are compared with findings/findings.json (duplicates) and exported as finding drafts in
-`documentation/discovery/mh-374-candidates.json`; none is written into findings.json by this script.
+`documentation/discovery/mh-383-candidates.json`; none is written into findings.json by this script.
 
 Finite features (MH-374): yes/no flags and small categories (`features`, each quoted from the article
 that defines it) are fields of a finite type, never measures. A rule may test them (`given`: feature,
@@ -35,6 +35,24 @@ reading that makes it an exception). Lean runs one threshold grid per feature as
 and value. When a rule has exceptions, a variant `noexc` (the provisions without them) is added
 automatically, so the report shows what each exception reading removes, and the module proves that the
 pairs it separates never collide (`apart_…`).
+
+Set-valued outcomes and permissions (MH-383): with `outcome.kind = "set"` a rule names a set of conducts
+(each declared value quoted from the article that establishes it, and the declared list as a whole the
+`universe`), lawful by membership, and a `stance` (`duty` or `permission`) with the words of its quote that
+say so ('može' for a permission; 'dužan', 'obavez…', 'provodi', 'primjenjuje' for a duty; the stance must
+also agree with the norm's modality in norms.jsonl). Its `out` is `members` (each value with the words of
+the quote that name it), `all_except` ('jedan od postupaka utvrđenih ovim zakonom, izuzev …': the universe
+minus the named values), or `articles` ('jedan od postupaka iz čl. 25.-35.': the values established by those
+articles). `also` widens a duty by a permission of another provision that names it (the duty read with
+the permission: its lawful set is the union), quoted with its reading; the `noexc` variant drops it. Lean
+runs the search on `Stance × List Outcome` with `PermOutcomes.oneOf`'s clash by stance, and the module's
+norms are `fmnorm`s (a duty or a permission by the stance).
+
+A threshold may come from another paragraph: an atom `[op, measure, k, {"ref", "quote", "words"}]`
+(the amount is in the quote of the cited provision; the rule's `words` say which paragraph and give the
+endpoint, or with `"inherit": true` take the cited provision's own endpoint). An endpoint shared by
+several amounts ('manje od 50.000,00 KM, u slučaju robe i usluga, ili 80.000,00 KM') is an atom with
+`{"shared": words}`: the words come before the amount in the quote with no other endpoint word between.
 """
 import argparse
 import itertools
@@ -49,12 +67,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
-RESULTS = ROOT / "documentation/discovery/mh-374-results.json"
-CANDIDATES = ROOT / "documentation/discovery/mh-374-candidates.json"
-COST = ROOT / "documentation/discovery/mh-374-cost.json"
+RESULTS = ROOT / "documentation/discovery/mh-383-results.json"
+CANDIDATES = ROOT / "documentation/discovery/mh-383-candidates.json"
+COST = ROOT / "documentation/discovery/mh-383-cost.json"
 LEAN_DIR = ROOT / "BihLaw/Discovery"
 PROBE_DIR = ROOT / ".lake/discovery"
-ISSUE = "MH-374"
+ISSUE = "MH-383"
 FOUND_AT = "2026-12-16"
 
 OPS = {"lt", "le", "gt", "ge", "eq"}
@@ -121,12 +139,12 @@ def endpoint(before: str) -> str | None:
     w = norm_ws(before.lower())
     w = re.sub(r"\b(u iznosu|iznosa|iznosu) (većem|veći|veća|manjem|manji|manja) od$", r"\2 od", w)
     stripped = re.sub(r"\s*\b(u )?(iznosa|iznosu) od$", "", w)
-    if stripped != w and re.search(r"(veća|većem|veći|više|prelazi|manja|manjem|manji|niža|ispod)( od)?$", stripped):
+    if stripped != w and re.search(r"(veća|veće|većem|veći|više|prelazi|manja|manje|manjem|manji|niža|ispod)( od)?$", stripped):
         w = stripped
     pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|i više od$"),
             ("le", r"jednaka ili manja od$|jednak ili manji od$"),
-            ("gt", r"(veća|većem|veći|više|prelazi)( od)?$"),
-            ("lt", r"(manja|manjem|manji|niža|ispod)( od)?$"),
+            ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$"),
+            ("lt", r"(manja|manje|manjem|manji|niža|ispod)( od)?$"),
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$")]
     for op, pat in pats:
@@ -159,6 +177,167 @@ def alternatives(rule: dict) -> list[dict]:
     return [{"given": rule.get("given", []), "when": rule["when"], "evidence": rule["evidence"]}] + rule.get("or", [])
 
 
+def atom_parts(atom) -> tuple[str, str, int, dict]:
+    """An atom of a `when`: endpoint, measure, threshold and its optional source (`ref` or `shared`)."""
+    return atom[0], atom[1], atom[2], (atom[3] if len(atom) > 3 else {})
+
+
+ENDPOINT_WORD = re.compile(r"\b(do|od|manj\w*|već\w*|viš\w*|niž\w*|ispod|prelazi|jednak\w*|nije)\b")
+REF_PHRASE = re.compile(r"\bvrijednost\w*\s+(?:nabavke\s+)?iz\b")
+
+
+def cite_parts(cite: str) -> tuple[str, str | None]:
+    m = CITE.match(cite)
+    return (m.group(1), m.group(2)) if m else (cite, None)
+
+
+def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cite: str, units: dict,
+               altered: bool, label: str) -> list[str]:
+    """The evidence of one threshold: in the quote (with its endpoint words before it, or shared with an
+    earlier amount), or in another provision the quote refers to."""
+    problems = []
+    f = to_fening(k, units[measure])
+    if src.get("ref"):
+        rt = locate(arts, src["ref"])
+        if rt is None:
+            return [f"{label}: referenced provision {src['ref']} not found in the corpus"]
+        rq, words = src.get("quote", ""), src.get("words", "")
+        if norm_ws(rq) not in norm_ws(rt):
+            problems.append(f"{label}: the quote of {src['ref']} is not verbatim")
+        if norm_ws(words) not in norm_ws(q):
+            problems.append(f"{label}: the words referring to {src['ref']} are not in the quote")
+        hits = [pos for v, pos in km_amounts(rq) if v == f]
+        if not hits:
+            problems.append(f"{label}: threshold {k} {units[measure]} is not an amount of the quote of {src['ref']}")
+        art, para = cite_parts(src["ref"])
+        if art == cite_parts(cite)[0]:
+            if para and f"({para})" not in words:
+                problems.append(f"{label}: the words '{words}' do not name st. {para}")
+        elif art.split(" ")[1] not in words:
+            problems.append(f"{label}: the words '{words}' do not name {art}")
+        if altered:
+            return problems
+        if src.get("inherit") and src.get("shared"):
+            problems += check_atom(op, measure, k, {"shared": src["shared"]}, rq, arts, src["ref"], units, False,
+                                   f"{label} (in {src['ref']})")
+        elif src.get("inherit"):
+            if hits and not any(endpoint(rq[:pos][-60:]) == op for pos in hits):
+                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words of {src['ref']} say")
+        else:
+            m = REF_PHRASE.search(words)
+            got = endpoint(words[:m.start()] + " ") if m else None
+            if got != op:
+                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({got})")
+        return problems
+    hits = [pos for v, pos in km_amounts(q) if v == f]
+    if not hits:
+        return [f"{label}: threshold {k} {units[measure]} is not an amount of the quote"]
+    if altered:
+        return []
+    if src.get("shared"):
+        words = src["shared"]
+        ok = False
+        for pos in hits:
+            i = q.rfind(words, 0, pos)
+            if i >= 0 and not ENDPOINT_WORD.search(q[i + len(words):pos].lower()):
+                ok = True
+        if not ok or endpoint(words + " ") != op:
+            problems.append(f"{label}: endpoint {op} for {k} {units[measure]} is not shared from '{words}'")
+    elif not any(endpoint(q[:pos][-60:]) == op for pos in hits):
+        got = sorted({str(endpoint(q[:pos][-60:])) for pos in hits})
+        problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({', '.join(got)})")
+    return problems
+
+
+PERMISSION_WORDS = re.compile(r"\bmo(že|gu)\b")
+DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b")
+RANGE = re.compile(r"čl\.\s*(\d+)\.?\s*-\s*(\d+)\.?")
+
+
+def set_kind(sch: dict) -> bool:
+    return sch["outcome"]["kind"] == "set"
+
+
+def value_article(v: dict) -> int:
+    return int(re.match(r"čl\. (\d+)", v["evidence"]["article"]).group(1))
+
+
+def out_set(sch: dict, spec: dict, text: str, label: str) -> tuple[list[str], list[str]]:
+    """The members an `out` names (in the declared order) and the problems of its evidence in `text`."""
+    values = sch["outcome"]["values"]
+    ctors = [v["ctor"] for v in values]
+    problems, chosen = [], set()
+    if not isinstance(spec, dict) or sum(k in spec for k in ("members", "all_except", "articles")) != 1:
+        return [], [f"{label}: a set outcome is one of members, all_except or articles"]
+    for key in ("members", "all_except"):
+        for c, words in spec.get(key, []):
+            if c not in ctors:
+                problems.append(f"{label}: outcome {c} is not a declared value")
+            elif norm_ws(words) not in norm_ws(text):
+                problems.append(f"{label}: the words for outcome {c} ('{words}') are not in the quote")
+            chosen.add(c)
+    if "all_except" in spec or "articles" in spec:
+        if norm_ws(spec.get("words", "")) not in norm_ws(text) or not spec.get("words"):
+            problems.append(f"{label}: the words of the outcome set are not in the quote")
+    if "members" in spec:
+        members = [c for c in ctors if c in chosen]
+    elif "all_except" in spec:
+        members = [c for c in ctors if c not in chosen]
+    else:
+        lo, hi = spec["articles"]
+        m = RANGE.search(spec.get("words", ""))
+        if not m or (int(m.group(1)), int(m.group(2))) != (lo, hi):
+            problems.append(f"{label}: the words do not name čl. {lo}–{hi}")
+        members = [v["ctor"] for v in values if lo <= value_article(v) <= hi]
+    if not members:
+        problems.append(f"{label}: the outcome set is empty")
+    return members, problems
+
+
+def rule_members(sch: dict, rule: dict) -> list[str]:
+    """The lawful set of a set-valued rule: its own `out`, widened by each `also`."""
+    own, _ = out_set(sch, rule["out"], rule["evidence"], "")
+    extra = set()
+    for w in rule.get("also", []):
+        extra |= set(out_set(sch, w["out"], w["words"], "")[0])
+    return [v["ctor"] for v in sch["outcome"]["values"] if v["ctor"] in set(own) | extra]
+
+
+def check_set_rule(sch: dict, rule: dict, arts: dict, label: str) -> list[str]:
+    problems = []
+    q = rule["evidence"]
+    stance, words = rule.get("stance"), rule.get("stance_words", "")
+    if stance not in ("duty", "permission"):
+        return [f"{label}: a set-valued rule needs a stance (duty or permission)"]
+    if not words or norm_ws(words) not in norm_ws(q):
+        problems.append(f"{label}: the stance words are not in the quote")
+    elif stance == "permission" and not PERMISSION_WORDS.search(words):
+        problems.append(f"{label}: a permission needs 'može' in its stance words ('{words}')")
+    elif stance == "duty" and (PERMISSION_WORDS.search(words) or not DUTY_WORDS.search(words)):
+        problems.append(f"{label}: '{words}' do not state a duty")
+    _, ps = out_set(sch, rule["out"], q, label)
+    problems += ps
+    for w in rule.get("also", []):
+        wt = locate(arts, w["cite"])
+        if stance != "duty":
+            problems.append(f"{label}: only a duty is widened by a permission (also)")
+        if wt is None:
+            problems.append(f"{label}: widening {w['cite']} not found in the corpus")
+            continue
+        if norm_ws(w["words"]) not in norm_ws(wt):
+            problems.append(f"{label}: the words of widening {w['cite']} are not verbatim")
+        if not PERMISSION_WORDS.search(w["words"]):
+            problems.append(f"{label}: the widening {w['cite']} is not a permission ('može')")
+        art, para = cite_parts(rule["cite"])
+        if cite_parts(w["cite"])[0] == art and para and f"({para})" not in w["words"]:
+            problems.append(f"{label}: the widening {w['cite']} does not name st. {para}")
+        if w["cite"] == rule["cite"] or not w.get("reading"):
+            problems.append(f"{label}: a widening needs another provision and the reading that makes it one")
+        _, ps = out_set(sch, w["out"], w["words"], label)
+        problems += ps
+    return problems
+
+
 def check_literal(lit, fts: dict, label: str) -> list[str]:
     field, value = lit[0], lit[1]
     if field not in fts:
@@ -178,26 +357,29 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
         q = alt["evidence"]
         if norm_ws(q) not in norm_ws(text):
             problems.append(f"{label}: evidence is not verbatim in {rule['cite']}")
+        refs = {atom_parts(a)[3].get("ref") for a in alt["when"]} - {None}
         for lit in alt["given"]:
             lp = check_literal(lit, fts, label)
             problems += lp
-            if not lp and norm_ws(lit[2]) not in norm_ws(q):
+            if lp:
+                continue
+            if len(lit) > 3:  # the words are in a provision a threshold of this alternative refers to
+                lt = locate(arts, lit[3]) if lit[3] in refs else None
+                if lt is None:
+                    problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} cite {lit[3]}, which no threshold of the alternative refers to")
+                elif norm_ws(lit[2]) not in norm_ws(lt):
+                    problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} ('{lit[2]}') are not in {lit[3]}")
+            elif norm_ws(lit[2]) not in norm_ws(q):
                 problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} ('{lit[2]}') are not in the quote")
-        amounts = km_amounts(q)
-        for op, measure, k in alt["when"]:
+        for atom in alt["when"]:
+            op, measure, k, src = atom_parts(atom)
             if op not in OPS:
                 problems.append(f"{label}: unknown endpoint {op}")
                 continue
             if measure not in units:
                 problems.append(f"{label}: undeclared measure {measure}")
                 continue
-            f = to_fening(k, units[measure])
-            hits = [pos for v, pos in amounts if v == f]
-            if not hits:
-                problems.append(f"{label}: threshold {k} {units[measure]} is not an amount of the quote")
-            elif not rule.get("altered") and not any(endpoint(q[:pos][-60:]) == op for pos in hits):
-                got = sorted({str(endpoint(q[:pos][-60:])) for pos in hits})
-                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({', '.join(got)})")
+            problems += check_atom(op, measure, k, src, q, arts, rule["cite"], units, bool(rule.get("altered")), label)
     for ex in rule.get("unless", []):
         lp = check_literal([ex["field"], ex["is"]], fts, label)
         problems += lp
@@ -210,7 +392,11 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
             problems.append(f"{label}: an exception needs another provision and the reading that makes it one")
     q = rule["evidence"]
     amounts = km_amounts(q)
-    if outcome["kind"] == "amount":
+    if outcome["kind"] == "set":
+        problems += check_set_rule({"outcome": outcome}, rule, arts, label)
+    elif rule.get("stance") or rule.get("also"):
+        problems.append(f"{label}: stances and widenings need a set outcome (kind set)")
+    elif outcome["kind"] == "amount":
         if not any(v == rule["out"] for v, _ in amounts):
             problems.append(f"{label}: outcome {rule['out']} fening is not an amount of the quote")
     else:
@@ -245,6 +431,7 @@ def check_features(sch: dict, arts: dict) -> list[str]:
                 problems.append(f"{label}: an enum needs a type name")
             for v in ft["values"]:
                 quotes.append(v["evidence"])
+                quotes += v.get("defined", [])  # the articles that define the category (MH-383)
                 if norm_ws(v["label"]) not in norm_ws(v["evidence"]["quote"]):
                     problems.append(f"{label}: label '{v['label']}' is not in its quote")
         for e in quotes:
@@ -253,6 +440,31 @@ def check_features(sch: dict, arts: dict) -> list[str]:
                 problems.append(f"{label}: {e['article']} not found in the corpus")
             elif norm_ws(e["quote"]) not in norm_ws(text):
                 problems.append(f"{label}: quote for {e['article']} is not verbatim")
+    return problems
+
+
+def check_outcome_set(sch: dict, arts: dict) -> list[str]:
+    """A set outcome: each value quoted from the article that establishes it, and the list as a whole quoted
+    with the reading that it is the act's whole list (`all_except` takes its complement)."""
+    oc, problems = sch["outcome"], []
+    label = f"{sch['id']}: outcome"
+    ctors = [v["ctor"] for v in oc["values"]]
+    if len(ctors) < 2 or len(set(ctors)) != len(ctors) or not all(IDENT.match(c) for c in ctors):
+        problems.append(f"{label}: a set outcome needs two or more distinct lower-case constructors")
+    uni = oc.get("universe") or {}
+    if not uni.get("reading") or not uni.get("evidence"):
+        problems.append(f"{label}: a set outcome needs its universe (evidence and reading)")
+    quotes = list(uni.get("evidence", []))
+    for v in oc["values"]:
+        quotes.append(v["evidence"])
+        if norm_ws(v["label"]) not in norm_ws(v["evidence"]["quote"]):
+            problems.append(f"{label}: label '{v['label']}' is not in its quote")
+    for e in quotes:
+        text = locate(arts, e["article"])
+        if text is None:
+            problems.append(f"{label}: {e['article']} not found in the corpus")
+        elif norm_ws(e["quote"]) not in norm_ws(text):
+            problems.append(f"{label}: quote for {e['article']} is not verbatim")
     return problems
 
 
@@ -287,6 +499,8 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
         elif norm_ws(e["quote"]) not in norm_ws(text):
             problems.append(f"{sch['id']}: quote for {e['article']} is not verbatim")
     problems += check_features(sch, arts)
+    if set_kind(sch):
+        problems += check_outcome_set(sch, arts)
     fts = {ft["field"]: ft for ft in features(sch)}
     fields = [m["field"] for m in sch["measures"]]
     if len(set(fields)) != len(fields):
@@ -309,10 +523,12 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
             n = norms.get(r.get("norm", ""))
             if n is None:
                 problems.append(f"{label}: norm {r.get('norm')} not in norms.jsonl")
-            elif not r["cite"].startswith(n["article"]) or norm_ws(r["evidence"])[:40] not in norm_ws(n["quote"]) + " " + norm_ws(locate(arts, r["cite"]) or ""):
+            elif not (r["cite"].startswith(n["article"]) or n["article"].startswith(r["cite"] + " ")) or norm_ws(r["evidence"])[:40] not in norm_ws(n["quote"]) + " " + norm_ws(locate(arts, r["cite"]) or ""):
                 problems.append(f"{label}: norm {r['norm']} is not this provision")
             if '"' in r["cite"] or "\\" in r["cite"]:
                 problems.append(f"{label}: citation may not hold quotes or backslashes")
+            elif set_kind(sch) and {"permission": "permission", "obligation": "duty"}.get(n["modality"]) != r.get("stance"):
+                problems.append(f"{label}: stance {r.get('stance')} differs from the norm's modality {n['modality']}")
             problems += check_rule(r, arts, units, sch["outcome"], label, fts)
     for k in sch.get("known", []):
         if not all(c in cites_of(sch) for c in k["pair"]):
@@ -332,7 +548,8 @@ def lean_str(s: str) -> str:
 
 def cond(when: list, fields: list[str], unit: str | dict) -> str:
     atoms = []
-    for op, measure, k in when:
+    for atom in when:
+        op, measure, k, _ = atom_parts(atom)
         i = fields.index(measure)
         u = unit[measure] if isinstance(unit, dict) else unit
         atoms.append(f"(.atom (.cmp {i} .{op} {k} {lean_str(u)}))")
@@ -348,6 +565,26 @@ def out_lean(sch: dict, o) -> str:
     return str(o) if sch["outcome"]["kind"] == "amount" else f"Outcome.{o}"
 
 
+def rule_out_lean(sch: dict, r: dict) -> str:
+    """A rule's outcome in Lean: the value, or for a set outcome its stance with the members."""
+    if not set_kind(sch):
+        return out_lean(sch, r["out"])
+    return f"(.{r['stance']}, [{', '.join(out_lean(sch, c) for c in rule_members(sch, r))}])"
+
+
+def out_type(sch: dict) -> str:
+    oc = sch["outcome"]["kind"]
+    return "Nat" if oc == "amount" else "(Stance × List Outcome)" if oc == "set" else "Outcome"
+
+
+def clash_lean(sch: dict) -> str:
+    return "(PermOutcomes.oneOf Outcome).clashS" if set_kind(sch) else f"(Outcomes.exact {out_type(sch)}).clash"
+
+
+def opens(sch: dict) -> list[str]:
+    return ["open BihLaw.Threshold BihLaw.Discovery"] + (["open BihLaw.Search (Stance)"] if set_kind(sch) else [])
+
+
 def ident(cite: str) -> str:
     """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'."""
     m = CITE.match(cite)
@@ -361,11 +598,14 @@ NOEXC = "noexc"
 
 def variant_list(sch: dict) -> list[tuple[str, dict | None, list]]:
     out = [("text", None, sch["rules"])] + [(v["name"], v, v["rules"]) for v in sch.get("variants", [])]
-    if any(r.get("unless") for r in sch["rules"]):
-        auto = {"name": NOEXC, "kind": "reading", "auto": True,
-                "doc": "the provisions as written without the exceptions read from other provisions (`unless`): "
-                       "what each exception reading removes"}
-        out.append((NOEXC, auto, [{k: v for k, v in r.items() if k != "unless"} for r in sch["rules"]]))
+    if any(r.get("unless") or r.get("also") for r in sch["rules"]):
+        doc = ("the provisions as written without the exceptions read from other provisions (`unless`): "
+               "what each exception reading removes")
+        if any(r.get("also") for r in sch["rules"]):
+            doc = ("the provisions as written without the exceptions and widenings read from other provisions "
+                   "(`unless`, `also`): what each of these readings removes")
+        auto = {"name": NOEXC, "kind": "reading", "auto": True, "doc": doc}
+        out.append((NOEXC, auto, [{k: v for k, v in r.items() if k not in ("unless", "also")} for r in sch["rules"]]))
     return out
 
 
@@ -428,16 +668,17 @@ def defs_text(sch: dict) -> str:
     """Definitions shared by the probe and the module: source, features, outcome type, measures, schedules."""
     fields = [m["field"] for m in sch["measures"]]
     oc = sch["outcome"]
-    out_ty = "Nat" if oc["kind"] == "amount" else "Outcome"
+    out_ty = out_type(sch)
     lines = [f"/-- The source of a provision of the {sch['act']} ({sch['gazette']}). -/",
              "def src (article : String) : Source :=",
              f"  {{ jurisdiction := .{sch['jurisdiction']}, rank := .{sch['rank']}, act := {lean_str(sch['act'])},",
              f"    gazette := {lean_str(sch['gazette'])}, article }}", ""]
     lines += features_text(sch)
-    if oc["kind"] == "enum":
+    if oc["kind"] in ("enum", "set"):
         lines += [f"/-- {oc['doc']}. -/", "inductive Outcome where"]
         for v in oc["values"]:
-            lines.append(f"  /-- {v['label']} -/")
+            est = f" ({v['evidence']['article']}: \"{v['evidence']['quote']}\")" if oc["kind"] == "set" else ""
+            lines.append(f"  /-- {v['label']}{est} -/")
             lines.append(f"  | {v['ctor']}")
         lines += ["  deriving DecidableEq, Repr", ""]
     for name, v, rules in variant_list(sch):
@@ -452,9 +693,14 @@ def defs_text(sch: dict) -> str:
             note = f" ({r['altered']})" if r.get("altered") else ""
             alts = ", ".join(f"⟨{lit_test(sch, al['given'])}, {cond(al['when'], fields, units)}⟩" for al in alternatives(r))
             quotes = " | ".join(f"\"{al['evidence']}\"" for al in alternatives(r))
-            lines += [f"/-- {r['cite']}{note}, its own conditions: {quotes} -/",
+            stance = ""
+            if set_kind(sch):
+                stance = f" A {r['stance']} (\"{r['stance_words']}\")"
+                stance += "".join(f", widened by {w['cite']} (\"{w['words']}\": {w['reading']})" for w in r.get("also", []))
+                stance += "."
+            lines += [f"/-- {r['cite']}{note}, its own conditions: {quotes}{stance} -/",
                       f"def {ident(r['cite'])} : FRule Features {out_ty} :=",
-                      f"  ⟨{lean_str(r['cite'])}, [{alts}], {out_lean(sch, r['out'])}⟩"]
+                      f"  ⟨{lean_str(r['cite'])}, [{alts}], {rule_out_lean(sch, r)}⟩"]
             if r.get("unless"):
                 exs = ", ".join(f"({lit_test(sch, [[e['field'], e['is']]])})" for e in r["unless"])
                 why = "; ".join(f"{e['cite']}: \"{e['words']}\"" for e in r["unless"])
@@ -465,7 +711,7 @@ def defs_text(sch: dict) -> str:
         lines += ["", f"def rules : List (FRule Features {out_ty}) :=",
                   "  [" + ", ".join(gident(r["cite"]) for r in rules) + "]", ""]
         lines += [f"def schedule : FSchedule Features {out_ty} :=",
-                  f"  {{ measures := measures, rules := rules, clash := (Outcomes.exact {out_ty}).clash }}", ""]
+                  f"  {{ measures := measures, rules := rules, clash := {clash_lean(sch)} }}", ""]
         if sch.get("domain"):
             lines += [f"/-- The domain a gap is searched in, for every feature assignment: {sch['domain']['doc']}. -/",
                       f"def domain : Condition := {cond(sch['domain']['when'], fields, units)}", ""]
@@ -476,7 +722,7 @@ def defs_text(sch: dict) -> str:
 def probe_text(sch: dict) -> str:
     ns = f"BihLaw.DiscoveryProbe.{sch['module']}"
     lines = ["import BihLaw.Discovery.Core", "", f"namespace {ns}", "",
-             "open BihLaw.Threshold BihLaw.Discovery", "", defs_text(sch)]
+             *opens(sch), "", defs_text(sch)]
     n = len(assignments(sch))
     for name, _, rules in variant_list(sch):
         V = name.capitalize()
@@ -647,6 +893,10 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
                  "assignments": len(assignments(sch)),
                  "exceptions": [{"rule": r["cite"], "exception": e["cite"], "when": {e["field"]: e["is"]},
                                  "reading": e["reading"]} for r in sch["rules"] for e in r.get("unless", [])],
+                 **({"stances": {r["cite"]: r["stance"] for r in sch["rules"]},
+                     "widenings": [{"rule": r["cite"], "by": w["cite"], "adds": out_set(sch, w["out"], w["words"], "")[0],
+                                    "reading": w["reading"]} for r in sch["rules"] for w in r.get("also", [])]}
+                    if set_kind(sch) else {}),
                  "outside": [{"article": o["article"], "status": o["status"], "why": o["why"]}
                              for o in sch.get("outside", [])],
                  "variants": []}
@@ -674,9 +924,11 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
                                           if tuple(c["pair"]) not in text_pairs]
         known = []
         for k in sch.get("known", []):
-            hit = next((c for c in text["collisions"] if set(c["pair"]) == set(k["pair"])), None)
+            kv = next(ve for ve in entry["variants"] if ve["name"] == k.get("variant", "text"))
+            hit = next((c for c in kv["collisions"] if set(c["pair"]) == set(k["pair"])), None)
             known.append({"finding": k["finding"], "role": k["role"], "found": hit is not None,
-                          "verdict": hit["verdict"] if hit else None})
+                          "verdict": hit["verdict"] if hit else None,
+                          **({"variant": k["variant"]} if k.get("variant") else {})})
         entry["known"] = known
         res["schedules"].append(entry)
     return res, cands
@@ -705,13 +957,18 @@ def candidate(sch: dict, c: dict) -> dict:
     else:
         status_note = "the two rules have the same conditions: review by hand"
     exc = [f"{r['cite']} unless {e['cite']} ({e['reading']})" for r in sch["rules"] for e in r.get("unless", [])]
+    exc += [f"{r['cite']} widened by {w['cite']} ({w['reading']})" for r in sch["rules"] for w in r.get("also", [])]
+    perm = set_kind(sch) and "permission" in (rules[x].get("stance"), rules[y].get("stance"))
+    clash = ("one allows a conduct the other does not make lawful" if perm
+             else "no conduct honours both" if set_kind(sch) else "fix different outcomes")
     draft = {"title": f"{sch['title'].split(':')[0]}: {x} and {y} both apply at {w}",
-             "kind": "competence" if sch["outcome"].get("type") == "Body" else "duty_conflict",
+             "kind": "competence" if sch["outcome"].get("type") == "Body" else "permission_conflict" if perm else "duty_conflict",
              "scope": "intra_act", "status": "candidate", "severity": "medium", "norms": norms,
              "explanation": (f"Found by the {ISSUE} threshold-grid search with finite features on {sch['id']}: at {w} "
-                             f"both {x} and {y} apply and fix different outcomes. Priority: {status_note}. Readings taken "
+                             f"both {x} and {y} apply and {clash}. Priority: {status_note}. Readings taken "
                              "as input: " + " ".join(sch.get("readings", []))
-                             + (" Exceptions read: " + "; ".join(exc) + "." if exc else "")
+                             + (" Exceptions and widenings read: " + "; ".join(exc) + "." if exc and set_kind(sch)
+                                else " Exceptions read: " + "; ".join(exc) + "." if exc else "")
                              + " Not modelled: "
                              + "; ".join(f"{o['article']} ({o['why']})" for o in sch.get("outside", [])) + "."),
              "found_in": ISSUE, "found_at": FOUND_AT}
@@ -764,7 +1021,8 @@ def situation_lean(sch: dict, w: dict) -> str:
 def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     mod = sch["module"]
     oc = sch["outcome"]
-    out_ty = "Nat" if oc["kind"] == "amount" else "Outcome"
+    out_ty = out_type(sch)
+    norm_c = "Outcome" if set_kind(sch) else out_ty
     S = sch["situation"]["name"]
     hdr = [f"import BihLaw.Discovery.Core", "", "/-!", f"# BihLaw.Discovery.{mod}", "",
            f"**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/{sch['id']}.json` (MH-355,",
@@ -779,6 +1037,10 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     for ft in features(sch):
         vals = "yes/no" if ft["kind"] == "bool" else ", ".join(f"`{v['ctor']}` ({v['label']})" for v in ft["values"])
         hdr.append(f"* feature `{ft['field']}` ({vals}): {ft['name']} ({ft['evidence']['article']}: \"{ft['evidence']['quote']}\").")
+    if set_kind(sch):
+        hdr.append(f"* outcomes (MH-383): sets of {oc['doc']}, lawful by membership (`PermOutcomes.oneOf`); each rule is a "
+                   "duty or a permission, and the clash is by stance (two duties: no common member; a permission and a "
+                   f"duty: a member the duty does not list; two permissions: never). The values: {oc['universe']['reading']}")
     if features(sch):
         hdr.append(f"* the search runs once per feature assignment ({len(assignments(sch))}, `assignments`), each a threshold grid.")
     if sch.get("domain"):
@@ -789,6 +1051,8 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
         for e in r.get("unless", []):
             hdr.append(f"* exception read: {r['cite']} does not apply where {e['field']} = {str(e['is']).lower() if isinstance(e['is'], bool) else e['is']} "
                        f"({e['cite']}: \"{e['words']}\"): {e['reading']}")
+        for w in r.get("also", []):
+            hdr.append(f"* widening read: {r['cite']} is read with {w['cite']} (\"{w['words']}\"): {w['reading']}")
     for r in sch.get("readings", []):
         hdr.append(f"* reading: {r}")
     for k in sch.get("constraints", []):
@@ -798,7 +1062,7 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
         hdr.append(f"* not modelled ({o['status']}): {o['article']}, \"{o['quote']}\": {o['why']}.")
     hdr += ["", "A grid entry is a raw collision, a `Candidate` only; it says nothing about whether the encoding",
             "says what the articles say, and certification still needs the independent cross-check.", "-/", "",
-            f"namespace BihLaw.Discovery.{mod}", "", "open BihLaw.Threshold BihLaw.Discovery", ""]
+            f"namespace BihLaw.Discovery.{mod}", "", *opens(sch), ""]
     body = [defs_text(sch), "/-! ## Answers -/", ""]
     lim = "(limit := defaultLimit)"
     for name, v, rules in variant_list(sch):
@@ -848,7 +1112,8 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     if cols or apart:
         body += ["/-! ## Priority layer on the BiH norms (the provisions as written, exceptions as `Exception`s) -/", ""]
         body += situation_text(sch)
-        oarg = f"(Outcomes.exact {out_ty})"
+        oarg = "(PermOutcomes.oneOf Outcome)" if set_kind(sch) else f"(Outcomes.exact {out_ty})"
+        fm = "fm" if set_kind(sch) else "f"
         done = set()
         for c in cols + apart:
             for cite in c["pair"]:
@@ -858,23 +1123,26 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
                 r = next(r for r in sch["rules"] if r["cite"] == cite)
                 exs = ", ".join(f"(src {lean_str(e['cite'])}, {lit_test(sch, [[e['field'], e['is']]])})" for e in r.get("unless", []))
                 note = ("with its exceptions " + ", ".join(e["cite"] for e in r["unless"])) if r.get("unless") else "with no exception written elsewhere"
-                body += [f"/-- {cite}, a duty {note}. -/",
-                         f"abbrev n_{ident(cite)} : Norm {S} {out_ty} :=",
-                         f"  fnorm {oarg} reading feat (src {lean_str(cite)}) Text.{ident(cite)} [{exs}]", ""]
+                if r.get("also"):
+                    note += ", widened by " + ", ".join(w["cite"] for w in r["also"]) + " (its lawful set includes what they allow)"
+                kind = r.get("stance", "duty")
+                body += [f"/-- {cite}, a {kind} {note}. -/",
+                         f"abbrev n_{ident(cite)} : Norm {S} {norm_c} :=",
+                         f"  {fm}norm {oarg} reading feat (src {lean_str(cite)}) Text.{ident(cite)} [{exs}]", ""]
         for c in cols:
             x, y = c["pair"]
             ix, iy = ident(x), ident(y)
             w = situation_lean(sch, c["witness"])
             body += [f"theorem collide_{ix}_{iy} : Collide n_{ix} n_{iy} {w} :=",
-                     "  (fcollide_iff _ _ _ _ _ _ _).2 ⟨by decide, by decide, by decide⟩", ""]
+                     f"  ({fm}collide_iff _ _ _ _ _ _ _).2 ⟨by decide, by decide, by decide⟩", ""]
             if c["verdict"] == "genuine":
                 p, q = situation_lean(sch, c["x_not_y"]), situation_lean(sch, c["y_not_x"])
                 body += [f"/-- Crossing conditions of one act (a situation under {x} only, one under {y} only): no",
                          "priority rule settles the collision. -/",
                          f"theorem genuine_{ix}_{iy} : GenuineConflictAt n_{ix} n_{iy} {w} :=",
                          f"  ⟨collide_{ix}_{iy}, unsettled_within_act_of_incomparable rfl",
-                         f"    (not_fmoreSpecific {p} (by decide) (by decide))",
-                         f"    (not_fmoreSpecific {q} (by decide) (by decide))",
+                         f"    (not_{fm}moreSpecific {p} (by decide) (by decide))",
+                         f"    (not_{fm}moreSpecific {q} (by decide) (by decide))",
                          "    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩", ""]
             elif c["verdict"] == "settled":
                 sp = c["more_specific"]
@@ -885,7 +1153,7 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
                          "settled by *lex specialis*. -/",
                          f"theorem settled_{ix}_{iy} : Settled n_{isp} n_{ige} :=",
                          "  settled_specialis_within_act rfl rfl rfl",
-                         f"    (fmoreSpecific (implies_of_none' (ms := Text.measures) {lim} assignments (by decide))",
+                         f"    ({fm}moreSpecific (implies_of_none' (ms := Text.measures) {lim} assignments (by decide))",
                          f"      {t} (by decide) (by decide))",
                          "    (fun _ h => h) (fun _ h => h) (fun _ h => h)", "",
                          f"theorem not_genuine_{ix}_{iy} : ¬ GenuineConflict n_{ix} n_{iy} :=",
@@ -893,22 +1161,24 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
         for c in apart:
             x, y = c["pair"]
             ix, iy = ident(x), ident(y)
-            body += [f"/-- Without the exceptions {x} and {y} collide ({NOEXC}, {c['verdict_without']}); with them they",
+            what = "the exceptions and widenings" if any(r.get("also") for r in sch["rules"]) else "the exceptions"
+            body += [f"/-- Without {what} {x} and {y} collide ({NOEXC}, {c['verdict_without']}); with them they",
                      "never do, for any feature assignment and value. -/",
                      f"theorem apart_{ix}_{iy} : ∀ s, ¬ Collide n_{ix} n_{iy} s :=",
-                     f"  apart_of_none {lim} assignments (by decide)", ""]
+                     f"  {'fm' if set_kind(sch) else ''}apart_of_none {lim} assignments (by decide)", ""]
     return "\n".join(hdr + body + [f"end BihLaw.Discovery.{mod}", ""])
 
 
 def aggregator(schedules: list[dict]) -> str:
-    lines = ["import BihLaw.Discovery.Core", "import BihLaw.Discovery.FeatureDemo"]
+    lines = ["import BihLaw.Discovery.Core", "import BihLaw.Discovery.FeatureDemo",
+             "import BihLaw.Discovery.PermissionDemo"]
     lines += [f"import BihLaw.Discovery.{s['module']}" for s in schedules]
     lines += ["", "/-!", "# BihLaw.Discovery", "",
-              "MH-355, MH-374 (Lexifina 9, 9b): deterministic discovery on structured fee and threshold schedules,",
-              "with finite yes/no and category features. The schedule modules are generated by",
-              "`scripts/discovery/run.py`; `FeatureDemo` is the hand-written fictional control. The pilot and its",
-              "review are in `documentation/discovery/mh-355.md` and `mh-374.md`. Nothing here is a finding or",
-              "changes one.", "-/", ""]
+              "MH-355, MH-374, MH-383 (Lexifina 9, 9b, 9c): deterministic discovery on structured fee and threshold",
+              "schedules, with finite yes/no and category features, set-valued outcomes and permissions. The schedule",
+              "modules are generated by `scripts/discovery/run.py`; `FeatureDemo` and `PermissionDemo` are the",
+              "hand-written fictional controls. The pilot and its review are in `documentation/discovery/mh-355.md`,",
+              "`mh-374.md` and `mh-383.md`. Nothing here is a finding or changes one.", "-/", ""]
     return "\n".join(lines)
 
 # ---------------------------------------------------------------- main

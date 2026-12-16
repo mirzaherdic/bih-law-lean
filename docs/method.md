@@ -182,12 +182,14 @@ Rules for using it:
 - A gap is always relative to the domain passed to `checkGaps`; state that domain from the act's scope
   article, never "all values" by default (`defects` kind `gap`, "Defects other than conflicts").
 - Outcomes clash only if no conduct honours both (`Outcomes.exact` for fixed values, `Outcomes.bounds` for
-  "at most"/"at least" limits): two compatible bounds are no conflict.
+  "at most"/"at least" limits, `Outcomes.oneOf` for "one of these procedures"): two compatible bounds, or two
+  lists with a common member, are no conflict.
 - For BiH norms use `ThresholdNorm` (its `when` is the article's conditions minus its exceptions, proved
   equal to `Norm.applies`). A grid entry is a `Collide` (`collide_of_found`) and so only a `Candidate`:
   certification still proves `GenuineConflict` with `¬ Settled` both ways, and the cross-check is unchanged.
 - Permissions (MH-369): a mixed list of duties (`ThresholdNorm.toMixed`) and permissions (`PermissionNorm`)
-  goes through `mixedSchedule` on `PermOutcomes` (`.exact`, `.bounds`); a permission clashes with a duty
+  goes through `mixedSchedule` on `PermOutcomes` (`.exact`, `.bounds`, `.oneOf` for sets of conducts, lawful by
+  membership, MH-383); a permission clashes with a duty
   where it allows conduct the duty does not make lawful, never with another permission
   (`PermOutcomes.clashS_iff`); `MixedThresholdNorm.collide_of_found`/`noCollision` as above. A permission
   read *a contrario* from a prohibition ('ne smije … ako prelazi') is a reading: put it in the citation
@@ -200,7 +202,7 @@ Rules for using it:
 `BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
 checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.
 
-**Deterministic discovery (MH-355, MH-374, pilot).** A threshold schedule can be written as data instead of a module:
+**Deterministic discovery (MH-355, MH-374, MH-383, pilot).** A threshold schedule can be written as data instead of a module:
 `scripts/discovery/schedules/<id>.json` (measures, rules as `[endpoint, measure, threshold]` conjunctions with a
 fixed outcome, the gap domain with its quote, readings, constraints between measures, and `outside` for every
 provision the grid cannot take). `python3 scripts/discovery/run.py` checks each field against `corpus/` (quote
@@ -209,8 +211,20 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 (`GenuineConflictAt` or `Settled`) is a theorem; `--check` (CI) fails if a generated file is stale. Rules:
 
 - Write the schedule from the article text; never derive a condition from a norm's `action` string or infer a
-  missing one. A permission or a computed value goes into `outside` as `unsupported`, and the report says it was
-  not searched, never that it has no defect.
+  missing one. A computed value (or anything else the grid cannot take) goes into `outside` as `unsupported`, and
+  the report says it was not searched, never that it has no defect.
+- Sets of conducts and permissions (MH-383): with `outcome.kind = "set"` each value is quoted from the article
+  that establishes it and the list as a whole has a `universe` (its quotes and the reading that it is the act's
+  whole list). A rule names a set (`members` with the words for each, `all_except` for 'izuzev …', `articles`
+  for 'iz čl. 25.-35.') and a `stance` with its words ('može' is a permission; 'dužan', 'obavez…', 'provodi' a
+  duty; it must agree with the norm's modality). The search uses `PermOutcomes.oneOf`: two duties clash when no
+  conduct is in both sets, a permission and a duty when the permission allows a member the duty does not list,
+  two permissions never. A permission that names a duty's cases and allows other conduct there ('može za
+  vrijednosti iz st. (2) i (3) provesti …') is read as widening that duty (`also`, with its reading): read apart,
+  *lex specialis* points to the duty and the permission would have no effect. The `noexc` variant drops the
+  widening and the module proves each removed pair `apart_…`. A threshold written by reference ('od vrijednosti
+  iz stava (1)') is an atom with `ref` (the cited quote holds the amount; the rule's words name the paragraph
+  and give the endpoint, or `inherit` it), and an endpoint shared by several amounts is `shared`.
 - Yes/no flags and small categories (MH-374) are `features` (`bool` or `enum`, each quoted from the article that
   defines it), never measures: a rule tests them with `given` (feature, value and the words of its quote that say
   so), takes alternatives with `or` ('kao i', 'odnosno'), and names an exception written in another provision with
@@ -222,10 +236,11 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - A raw collision is matched against `findings.json` and exported as a draft
-  (`documentation/discovery/mh-374-candidates.json`); a new one enters `findings.json` as `candidate` only
+  (`documentation/discovery/mh-383-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and
   a reading the text itself fixes (the fening holes of ZJN čl. 108 st. 1 are not candidates).
-- The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`.
+- The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`; sets and
+  permissions: `mh-383.md`.
 
 ## Temporal scope
 

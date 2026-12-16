@@ -1,0 +1,889 @@
+{
+  "act_dir": "state/zakon-o-javnim-nabavkama",
+  "act": "Zakon o javnim nabavkama",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+  "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text)",
+  "id": "zjn-14",
+  "module": "Zjn14",
+  "title": "ZJN čl. 14 st. 1–4 and čl. 87 st. 2–4: which procedures a procurement may or must use, by value, subject and kind of contracting authority",
+  "situation": {
+    "name": "Procurement",
+    "doc": "A procurement, by its subject (goods or services, or works), the kind of contracting authority (čl. 4 st. 1 tač. a or c, tač. b, or a sectoral authority of čl. 5), its estimated value and the annual estimated value of procurements of the same kind."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "procijenjena vrijednost nabavke",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 14 st. 4",
+        "quote": "Kada je vrijednost nabavke robe, usluga i radova"
+      }
+    },
+    {
+      "field": "annual",
+      "name": "ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 87 st. 3",
+        "quote": "ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "subject",
+      "kind": "enum",
+      "type": "Subject",
+      "name": "predmet nabavke",
+      "evidence": {
+        "article": "čl. 2 st. 1 tač. a",
+        "quote": "ima za cilj nabavku robe, usluga ili izvođenja radova"
+      },
+      "values": [
+        {
+          "ctor": "robaIliUsluge",
+          "label": "robe i usluga",
+          "evidence": {
+            "article": "čl. 14 st. 1",
+            "quote": "u slučaju robe i usluga"
+          }
+        },
+        {
+          "ctor": "radovi",
+          "label": "radova",
+          "evidence": {
+            "article": "čl. 14 st. 1",
+            "quote": "u slučaju radova"
+          }
+        }
+      ]
+    },
+    {
+      "field": "authority",
+      "kind": "enum",
+      "type": "Authority",
+      "name": "vrsta ugovornog organa",
+      "evidence": {
+        "article": "čl. 1 st. 2",
+        "quote": "koje provodi ugovorni organ ili sektorski ugovorni organ iz čl. 4. i 5. ovog zakona"
+      },
+      "values": [
+        {
+          "ctor": "tackaAiliC",
+          "label": "člana 4. stav (1) tač. a) i c)",
+          "evidence": {
+            "article": "čl. 14 st. 2 tač. a",
+            "quote": "za ugovorne organe iz člana 4. stav (1) tač. a) i c) ovog zakona"
+          },
+          "defined": [
+            {
+              "article": "čl. 4 st. 1 tač. a",
+              "quote": "Svaka institucija vlasti u Bosni i Hercegovini, entitetima, Brčko Distriktu Bosne i Hercegovine, na nivou kantona, grada ili općine"
+            },
+            {
+              "article": "čl. 4 st. 1 tač. c",
+              "quote": "Asocijacija koju su formirali jedna ili više institucija vlasti ili pravna lica definirani u tač. a) i b) ovog stava"
+            }
+          ]
+        },
+        {
+          "ctor": "tackaB",
+          "label": "člana 4. stav (1) tačka b)",
+          "evidence": {
+            "article": "čl. 14 st. 2 tač. b",
+            "quote": "za ugovorne organe iz člana 4. stav (1) tačka b) ovog zakona"
+          },
+          "defined": [
+            {
+              "article": "čl. 4 st. 1 tač. b",
+              "quote": "Pravno lice koje je osnovano za određenu svrhu s ciljem zadovoljavanja potreba od općeg interesa, a koje nema industrijski ili komercijalni karakter"
+            }
+          ]
+        },
+        {
+          "ctor": "sektorski",
+          "label": "sektorske ugovorne organe",
+          "evidence": {
+            "article": "čl. 14 st. 2 tač. c",
+            "quote": "za sektorske ugovorne organe iz člana 5. ovog zakona"
+          },
+          "defined": [
+            {
+              "article": "čl. 5 st. 1",
+              "quote": "Sektorski ugovorni organ je obveznik primjene ovog zakona ako obavlja djelatnosti u oblasti vodosnabdijevanja, energetike, prometa i poštanskih usluga"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "set",
+    "type": "Procedure",
+    "doc": "procurement procedures",
+    "universe": {
+      "reading": "the eight procedures the ZJN establishes: the open, restricted and negotiated (with or without notice) procedures and the competitive dialogue (čl. 19 st. 1, čl. 25–31), the design contest (čl. 19 st. 3, čl. 33–34), and the two low-value procedures, the competitive request and the direct agreement (čl. 87 st. 1, čl. 88–90). A framework agreement (čl. 32) is concluded after a procedure and is not one. 'Jedan od postupaka utvrđenih ovim zakonom' (čl. 14 st. 1) are all eight; 'jedan od postupaka iz čl. 25.-35.' (čl. 87 st. 4) are the six established in čl. 25–34 (čl. 35 is the notice), not the two low-value procedures.",
+      "evidence": [
+        {
+          "article": "čl. 19 st. 1",
+          "quote": "Ugovorni organ iz člana 4. ovog zakona za dodjelu ugovora o javnoj nabavci primjenjuje otvoreni ili ograničeni postupak, kao osnovne i redovne postupke. Pregovarački postupak s objavom obavještenja ili bez objave obavještenja, kao i takmičarski dijalog mogu se primijeniti kao izuzetak"
+        },
+        {
+          "article": "čl. 19 st. 3",
+          "quote": "Ugovorni organ može dodijeliti ugovor nakon provedenog konkursa za izradu idejnog rješenja"
+        },
+        {
+          "article": "čl. 87 st. 1",
+          "quote": "Postupci javne nabavke za dodjelu ugovora male vrijednosti su:"
+        }
+      ]
+    },
+    "values": [
+      {
+        "ctor": "otvoreni",
+        "label": "otvorenog postupka",
+        "evidence": {
+          "article": "čl. 25",
+          "quote": "U provođenju otvorenog postupka"
+        }
+      },
+      {
+        "ctor": "ograniceni",
+        "label": "ograničenog postupka",
+        "evidence": {
+          "article": "čl. 26 st. 1",
+          "quote": "U provođenju ograničenog postupka"
+        }
+      },
+      {
+        "ctor": "pregovarackiSObjavom",
+        "label": "pregovaračkog postupka s objavom obavještenja",
+        "evidence": {
+          "article": "čl. 27",
+          "quote": "U provođenju pregovaračkog postupka s objavom obavještenja o nabavci"
+        }
+      },
+      {
+        "ctor": "pregovarackiBezObjave",
+        "label": "pregovaračkom postupku bez objave obavještenja",
+        "evidence": {
+          "article": "čl. 28 st. 2",
+          "quote": "U pregovaračkom postupku bez objave obavještenja o nabavci"
+        }
+      },
+      {
+        "ctor": "takmicarskiDijalog",
+        "label": "takmičarskog dijaloga",
+        "evidence": {
+          "article": "čl. 29 st. 1",
+          "quote": "u pozivu za dostavljanje ponuda putem takmičarskog dijaloga"
+        }
+      },
+      {
+        "ctor": "konkurs",
+        "label": "Konkurs za izradu idejnog rješenja",
+        "evidence": {
+          "article": "čl. 33 st. 1",
+          "quote": "Konkurs za izradu idejnog rješenja (u daljnjem tekstu: konkurs) provodi se"
+        }
+      },
+      {
+        "ctor": "konkurentskiZahtjev",
+        "label": "konkurentski zahtjev za dostavu ponuda",
+        "evidence": {
+          "article": "čl. 87 st. 1 tač. a",
+          "quote": "konkurentski zahtjev za dostavu ponuda"
+        }
+      },
+      {
+        "ctor": "direktniSporazum",
+        "label": "direktni sporazum",
+        "evidence": {
+          "article": "čl. 87 st. 1 tač. b",
+          "quote": "direktni sporazum"
+        }
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every procurement of goods, services or works by a contracting authority of čl. 4 or 5, whatever its value: čl. 14 ('Vrijednosni razredi') sorts every value into a class",
+    "evidence": {
+      "article": "čl. 1 st. 2",
+      "quote": "Postupak javne nabavke odnosi se na postupke nabavke robe, usluga ili radova koje provodi ugovorni organ ili sektorski ugovorni organ iz čl. 4. i 5. ovog zakona"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 14 st. 1",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-14-1",
+      "stance": "permission",
+      "stance_words": "može primijeniti",
+      "when": [
+        [
+          "lt",
+          "value",
+          50000
+        ]
+      ],
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "u slučaju robe i usluga"
+        ]
+      ],
+      "out": {
+        "all_except": [
+          [
+            "direktniSporazum",
+            "izuzev direktnog sporazuma"
+          ]
+        ],
+        "words": "jedan od postupaka utvrđenih ovim zakonom"
+      },
+      "evidence": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga, ili 80.000,00 KM, u slučaju radova, ugovorni organ može primijeniti jedan od postupaka utvrđenih ovim zakonom, izuzev direktnog sporazuma, uz obavezu ispunjenja propisanih uslova za svaki postupak.",
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "radovi",
+              "u slučaju radova"
+            ]
+          ],
+          "when": [
+            [
+              "lt",
+              "value",
+              80000,
+              {
+                "shared": "manje od"
+              }
+            ]
+          ],
+          "evidence": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga, ili 80.000,00 KM, u slučaju radova"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 14 st. 2",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-14-2-ta",
+      "stance": "duty",
+      "stance_words": "obavezna je",
+      "out": {
+        "members": [
+          [
+            "otvoreni",
+            "otvorenog"
+          ],
+          [
+            "ograniceni",
+            "ograničenog postupka"
+          ],
+          [
+            "pregovarackiSObjavom",
+            "pregovaračkog postupka s objavom obavještenja"
+          ],
+          [
+            "pregovarackiBezObjave",
+            "bez objave obavještenja"
+          ],
+          [
+            "konkurs",
+            "konkursa za izradu idejnog rješenja"
+          ],
+          [
+            "takmicarskiDijalog",
+            "takmičarskog dijaloga"
+          ]
+        ]
+      },
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "za robe i usluge"
+        ],
+        [
+          "authority",
+          "tackaAiliC",
+          "člana 4. stav (1) tač. a) i c)"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "value",
+          250000,
+          {
+            "shared": "jednaka ili veća od"
+          }
+        ]
+      ],
+      "evidence": "Primjena otvorenog ili ograničenog postupka, ili pregovaračkog postupka s objavom obavještenja ili bez objave obavještenja, ili konkursa za izradu idejnog rješenja, ili takmičarskog dijaloga obavezna je u slučaju kada je vrijednost nabavke za robe i usluge jednaka ili veća od: a) 250.000,00 KM, za ugovorne organe iz člana 4. stav (1) tač. a) i c) ovog zakona;",
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "robaIliUsluge",
+              "za robe i usluge"
+            ],
+            [
+              "authority",
+              "tackaB",
+              "člana 4. stav (1) tačka b)"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "value",
+              400000,
+              {
+                "shared": "jednaka ili veća od"
+              }
+            ]
+          ],
+          "evidence": "Primjena otvorenog ili ograničenog postupka, ili pregovaračkog postupka s objavom obavještenja ili bez objave obavještenja, ili konkursa za izradu idejnog rješenja, ili takmičarskog dijaloga obavezna je u slučaju kada je vrijednost nabavke za robe i usluge jednaka ili veća od: a) 250.000,00 KM, za ugovorne organe iz člana 4. stav (1) tač. a) i c) ovog zakona; b) 400.000,00 KM, za ugovorne organe iz člana 4. stav (1) tačka b) ovog zakona;"
+        },
+        {
+          "given": [
+            [
+              "subject",
+              "robaIliUsluge",
+              "za robe i usluge"
+            ],
+            [
+              "authority",
+              "sektorski",
+              "sektorske ugovorne organe iz člana 5."
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "value",
+              800000,
+              {
+                "shared": "jednaka ili veća od"
+              }
+            ]
+          ],
+          "evidence": "Primjena otvorenog ili ograničenog postupka, ili pregovaračkog postupka s objavom obavještenja ili bez objave obavještenja, ili konkursa za izradu idejnog rješenja, ili takmičarskog dijaloga obavezna je u slučaju kada je vrijednost nabavke za robe i usluge jednaka ili veća od: a) 250.000,00 KM, za ugovorne organe iz člana 4. stav (1) tač. a) i c) ovog zakona; b) 400.000,00 KM, za ugovorne organe iz člana 4. stav (1) tačka b) ovog zakona; c) 800.000,00 KM, za sektorske ugovorne organe iz člana 5. ovog zakona."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 14 st. 3",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-14-3",
+      "stance": "duty",
+      "stance_words": "dužan je provesti",
+      "out": {
+        "members": [
+          [
+            "otvoreni",
+            "otvoreni"
+          ],
+          [
+            "ograniceni",
+            "ograničeni postupak"
+          ],
+          [
+            "pregovarackiSObjavom",
+            "pregovarački postupak s objavom obavještenja"
+          ],
+          [
+            "pregovarackiBezObjave",
+            "bez objave obavještenja"
+          ],
+          [
+            "konkurs",
+            "konkurs za izradu idejnog rješenja"
+          ],
+          [
+            "takmicarskiDijalog",
+            "takmičarski dijalog"
+          ]
+        ]
+      },
+      "given": [
+        [
+          "subject",
+          "radovi",
+          "u slučaju radova"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "value",
+          9000000
+        ]
+      ],
+      "evidence": "Kada je vrijednost nabavke, u slučaju radova, jednaka ili veća od 9.000.000,00 KM, ugovorni organ dužan je provesti otvoreni ili ograničeni postupak, ili pregovarački postupak s objavom obavještenja ili bez objave obavještenja, ili konkurs za izradu idejnog rješenja, ili takmičarski dijalog."
+    },
+    {
+      "cite": "čl. 14 st. 4",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-14-4",
+      "stance": "duty",
+      "stance_words": "obavezan je primijeniti",
+      "out": {
+        "members": [
+          [
+            "otvoreni",
+            "otvoreni"
+          ],
+          [
+            "ograniceni",
+            "ograničeni postupak"
+          ],
+          [
+            "pregovarackiSObjavom",
+            "pregovarački postupak s objavom obavještenja"
+          ],
+          [
+            "pregovarackiBezObjave",
+            "bez objave obavještenja"
+          ],
+          [
+            "konkurs",
+            "konkurs za izradu idejnog rješenja"
+          ],
+          [
+            "takmicarskiDijalog",
+            "takmičarski dijalog"
+          ]
+        ]
+      },
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "robe, usluga"
+        ],
+        [
+          "authority",
+          "tackaAiliC",
+          "člana 4. stav (1) tač. a) i c)",
+          "čl. 14 st. 2 tač. a"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "value",
+          50000,
+          {
+            "ref": "čl. 14 st. 1",
+            "quote": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga",
+            "words": "jednaka ili veća od vrijednosti iz stava (1)"
+          }
+        ],
+        [
+          "lt",
+          "value",
+          250000,
+          {
+            "ref": "čl. 14 st. 2 tač. a",
+            "quote": "250.000,00 KM, za ugovorne organe iz člana 4. stav (1) tač. a) i c) ovog zakona",
+            "words": "manja od vrijednosti iz st. (2) i (3)"
+          }
+        ]
+      ],
+      "evidence": "Kada je vrijednost nabavke robe, usluga i radova jednaka ili veća od vrijednosti iz stava (1) ovog člana, a manja od vrijednosti iz st. (2) i (3) ovog člana, ugovorni organ obavezan je primijeniti otvoreni ili ograničeni postupak, ili pregovarački postupak s objavom obavještenja ili bez objave obavještenja, ili konkurs za izradu idejnog rješenja, ili takmičarski dijalog.",
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "robaIliUsluge",
+              "robe, usluga"
+            ],
+            [
+              "authority",
+              "tackaB",
+              "člana 4. stav (1) tačka b)",
+              "čl. 14 st. 2 tač. b"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "value",
+              50000,
+              {
+                "ref": "čl. 14 st. 1",
+                "quote": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga",
+                "words": "jednaka ili veća od vrijednosti iz stava (1)"
+              }
+            ],
+            [
+              "lt",
+              "value",
+              400000,
+              {
+                "ref": "čl. 14 st. 2 tač. b",
+                "quote": "400.000,00 KM, za ugovorne organe iz člana 4. stav (1) tačka b) ovog zakona",
+                "words": "manja od vrijednosti iz st. (2) i (3)"
+              }
+            ]
+          ],
+          "evidence": "Kada je vrijednost nabavke robe, usluga i radova jednaka ili veća od vrijednosti iz stava (1) ovog člana, a manja od vrijednosti iz st. (2) i (3) ovog člana, ugovorni organ obavezan je primijeniti otvoreni ili ograničeni postupak, ili pregovarački postupak s objavom obavještenja ili bez objave obavještenja, ili konkurs za izradu idejnog rješenja, ili takmičarski dijalog."
+        },
+        {
+          "given": [
+            [
+              "subject",
+              "robaIliUsluge",
+              "robe, usluga"
+            ],
+            [
+              "authority",
+              "sektorski",
+              "sektorske ugovorne organe iz člana 5.",
+              "čl. 14 st. 2 tač. c"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "value",
+              50000,
+              {
+                "ref": "čl. 14 st. 1",
+                "quote": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga",
+                "words": "jednaka ili veća od vrijednosti iz stava (1)"
+              }
+            ],
+            [
+              "lt",
+              "value",
+              800000,
+              {
+                "ref": "čl. 14 st. 2 tač. c",
+                "quote": "800.000,00 KM, za sektorske ugovorne organe iz člana 5. ovog zakona",
+                "words": "manja od vrijednosti iz st. (2) i (3)"
+              }
+            ]
+          ],
+          "evidence": "Kada je vrijednost nabavke robe, usluga i radova jednaka ili veća od vrijednosti iz stava (1) ovog člana, a manja od vrijednosti iz st. (2) i (3) ovog člana, ugovorni organ obavezan je primijeniti otvoreni ili ograničeni postupak, ili pregovarački postupak s objavom obavještenja ili bez objave obavještenja, ili konkurs za izradu idejnog rješenja, ili takmičarski dijalog."
+        },
+        {
+          "given": [
+            [
+              "subject",
+              "radovi",
+              "radova"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "value",
+              80000,
+              {
+                "ref": "čl. 14 st. 1",
+                "quote": "ili 80.000,00 KM, u slučaju radova",
+                "words": "jednaka ili veća od vrijednosti iz stava (1)"
+              }
+            ],
+            [
+              "lt",
+              "value",
+              9000000,
+              {
+                "ref": "čl. 14 st. 3",
+                "quote": "jednaka ili veća od 9.000.000,00 KM",
+                "words": "manja od vrijednosti iz st. (2) i (3)"
+              }
+            ]
+          ],
+          "evidence": "Kada je vrijednost nabavke robe, usluga i radova jednaka ili veća od vrijednosti iz stava (1) ovog člana, a manja od vrijednosti iz st. (2) i (3) ovog člana, ugovorni organ obavezan je primijeniti otvoreni ili ograničeni postupak, ili pregovarački postupak s objavom obavještenja ili bez objave obavještenja, ili konkurs za izradu idejnog rješenja, ili takmičarski dijalog."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 87 st. 2",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-87-2",
+      "stance": "duty",
+      "stance_words": "provodi",
+      "out": {
+        "members": [
+          [
+            "konkurentskiZahtjev",
+            "konkurentskog zahtjeva za dostavu ponuda"
+          ]
+        ]
+      },
+      "also": [
+        {
+          "cite": "čl. 87 st. 4",
+          "words": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
+          "out": {
+            "articles": [
+              25,
+              35
+            ],
+            "words": "jedan od postupaka iz čl. 25.-35."
+          },
+          "reading": "st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes"
+        }
+      ],
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "nabavke robe ili usluge"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "value",
+          50000
+        ],
+        [
+          "lt",
+          "annual",
+          50000
+        ]
+      ],
+      "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge",
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "radovi",
+              "za nabavku radova"
+            ]
+          ],
+          "when": [
+            [
+              "lt",
+              "value",
+              80000
+            ],
+            [
+              "lt",
+              "annual",
+              80000,
+              {
+                "shared": "nije jednaka ili veća od"
+              }
+            ]
+          ],
+          "evidence": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge, odnosno 80.000,00 KM za radove."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 87 st. 3",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-87-3",
+      "stance": "duty",
+      "stance_words": "provodi",
+      "out": {
+        "members": [
+          [
+            "direktniSporazum",
+            "direktnog sporazuma"
+          ]
+        ]
+      },
+      "also": [
+        {
+          "cite": "čl. 87 st. 4",
+          "words": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
+          "out": {
+            "articles": [
+              25,
+              35
+            ],
+            "words": "jedan od postupaka iz čl. 25.-35."
+          },
+          "reading": "st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes"
+        }
+      ],
+      "when": [
+        [
+          "le",
+          "value",
+          6000
+        ],
+        [
+          "le",
+          "annual",
+          10000
+        ]
+      ],
+      "evidence": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+    },
+    {
+      "cite": "čl. 87 st. 4",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-87-4",
+      "stance": "permission",
+      "stance_words": "može",
+      "out": {
+        "articles": [
+          25,
+          35
+        ],
+        "words": "jedan od postupaka iz čl. 25.-35."
+      },
+      "evidence": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
+      "given": [
+        [
+          "subject",
+          "robaIliUsluge",
+          "nabavke robe ili usluge",
+          "čl. 87 st. 2"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "value",
+          50000,
+          {
+            "ref": "čl. 87 st. 2",
+            "quote": "procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM",
+            "words": "za vrijednosti nabavke iz st. (2) i (3)",
+            "inherit": true
+          }
+        ],
+        [
+          "lt",
+          "annual",
+          50000,
+          {
+            "ref": "čl. 87 st. 2",
+            "quote": "ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge",
+            "words": "za vrijednosti nabavke iz st. (2) i (3)",
+            "inherit": true
+          }
+        ]
+      ],
+      "or": [
+        {
+          "given": [
+            [
+              "subject",
+              "radovi",
+              "za nabavku radova",
+              "čl. 87 st. 2"
+            ]
+          ],
+          "when": [
+            [
+              "lt",
+              "value",
+              80000,
+              {
+                "ref": "čl. 87 st. 2",
+                "quote": "kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM",
+                "words": "za vrijednosti nabavke iz st. (2) i (3)",
+                "inherit": true
+              }
+            ],
+            [
+              "lt",
+              "annual",
+              80000,
+              {
+                "ref": "čl. 87 st. 2",
+                "quote": "nije jednaka ili veća od 50.000,00 KM za robu ili usluge, odnosno 80.000,00 KM za radove",
+                "words": "za vrijednosti nabavke iz st. (2) i (3)",
+                "inherit": true,
+                "shared": "nije jednaka ili veća od"
+              }
+            ]
+          ],
+          "evidence": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona."
+        },
+        {
+          "given": [],
+          "when": [
+            [
+              "le",
+              "value",
+              6000,
+              {
+                "ref": "čl. 87 st. 3",
+                "quote": "čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM",
+                "words": "za vrijednosti nabavke iz st. (2) i (3)",
+                "inherit": true
+              }
+            ],
+            [
+              "le",
+              "annual",
+              10000,
+              {
+                "ref": "čl. 87 st. 3",
+                "quote": "ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM",
+                "words": "za vrijednosti nabavke iz st. (2) i (3)",
+                "inherit": true
+              }
+            ]
+          ],
+          "evidence": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Measures in whole KM, as written; 'manje od', 'manja od' and 'nije jednaka ili veća od' strict, 'jednaka ili veća od', 'jednaka ili manja od' and 'nije veća od' inclusive. Čl. 14 tests the value only; the annual value of procurements of the same kind is a condition of čl. 87 st. 2–3 alone.",
+    "Stances from the words: čl. 14 st. 1 and čl. 87 st. 4 'može' (permissions); čl. 14 st. 2 'obavezna je', st. 3 'dužan je', st. 4 'obavezan je', čl. 87 st. 2–3 'provodi' (duties). Each list of procedures is read as alternatives ('ili'): any one of them honours the duty.",
+    "Čl. 14 st. 1 is read as written, a permission: 'izuzev direktnog sporazuma' leaves the direct agreement out of what it allows; it is not read a contrario as a prohibition.",
+    "Kind of contracting authority: one value per row of čl. 14 st. 2 (tač. a and c of čl. 4 st. 1 share 250.000,00 KM, so they are one value). The values are read as exclusive: an authority of čl. 4 that procures for the activities of čl. 78–83 is a sectoral authority for that procurement (čl. 5 st. 1 tač. a, 'kada nabavlja robu, usluge ili radove za potrebe obavljanja djelatnosti'), and falls under tač. c only.",
+    "Goods and services are one value of the subject: čl. 14 st. 1–2 and čl. 87 st. 2 never tell them apart ('robe i usluga', 'robe ili usluge'); works are the other. St. 3 names works only; čl. 87 st. 3 names all three subjects, so it tests no feature.",
+    "Čl. 14 st. 4 takes its thresholds from st. 1–3 ('od vrijednosti iz stava (1)', 'manja od vrijednosti iz st. (2) i (3)'): for goods and services from 50.000,00 KM to below the authority's class of st. 2 (250.000, 400.000 or 800.000 KM), for works from 80.000,00 KM to below 9.000.000,00 KM.",
+    "Čl. 87 st. 4 'za vrijednosti nabavke iz st. (2) i (3)' is read as the cases of st. 2 and st. 3, with both of their conditions (the value of the procurement and the annual value).",
+    "That the annual value includes the procurement (annual ≥ value) is a constraint between two measures, which the grid does not take; every grid point used as a witness is checked against it by run.py (`constraints`)."
+  ],
+  "constraints": [
+    {
+      "left": "annual",
+      "op": "ge",
+      "right": "value",
+      "why": "the annual estimated value of procurements of the same kind includes the procurement itself (read from 'ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou'); a constraint between two measures, which the grid does not take, so every point the search uses is checked against it here"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 14 st. 1",
+      "quote": "uz obavezu ispunjenja propisanih uslova za svaki postupak",
+      "status": "unsupported",
+      "why": "the conditions of each procedure (čl. 19 st. 1 'kao izuzetak', čl. 20–24, čl. 30) depend on facts the grid does not have (a failed open procedure, urgency, complexity); the sets of procedures are searched as listed, for every procurement alike"
+    },
+    {
+      "article": "čl. 14 st. 5",
+      "quote": "ugovorni organ dužan je dodatno oglasiti i sažetak obavještenja na engleskom jeziku na portalu Agencije i URŽ-a",
+      "status": "unsupported",
+      "why": "an additional duty about another conduct (publishing an English summary), not about which procedure; it cannot clash with the procedure rules"
+    },
+    {
+      "article": "čl. 14 st. 6",
+      "quote": "Inicijativu za izmjenu i dopunu ovog zakona po hitnom postupku, u pogledu promjene iznosa vrijednosnih razreda, pokreće Agencija",
+      "status": "unsupported",
+      "why": "a competence of the Agency to propose amending the value classes; no rule on a procurement"
+    }
+  ],
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0084",
+      "pair": [
+        "čl. 87 st. 2",
+        "čl. 87 st. 3"
+      ],
+      "variant": "noexc",
+      "role": "settled control (rejected finding), without the widening by čl. 87 st. 4"
+    }
+  ]
+}
