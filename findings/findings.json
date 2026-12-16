@@ -4629,7 +4629,7 @@
   {
     "id": "BIH-0100",
     "title": "Limit of five companies for a supervisory board member: since 22/25 memberships within one group count as one (ZoB čl. 49 st. 4) vs every company counts (Odluka o saglasnostima čl. 6 st. 12, 2017, not aligned)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "medium",
@@ -4662,9 +4662,13 @@
         "quote": "Agencija će odbiti zahtjev za izdavanje prethodne saglasnosti za kandidate za članove nadzornog odbora banke ako ocijeni:"
       }
     ],
-    "explanation": "A candidate for a bank's supervisory board sits on the boards of four companies of one group and of two other companies. Under the law, as amended by 22/25 čl. 5 (in force April 2025), the group counts as one company, so the candidate holds three seats and meets the five-company limit of čl. 49 st. 4; under the Agency's decision of 2017, which repeats the old limit without the group rule, the candidate holds six seats and the Agency must refuse consent (čl. 6 st. 17 tač. a: the candidate does not meet the conditions 'iz Zakona i ove odluke'). The decision was not amended after 22/25 (act lists 2017–2026, MH-324). Its bases (ZoB čl. 48 st. 15: conditions of st. 4 on expertise, procedure, reputation and experience) do not authorise a different count of seats, which the law now fixes itself. Doubt: the law states an eligibility bar, not an entitlement to consent; the conflict is that the decision keeps a bar the law expressly narrowed. Bylaw against law: unsettled (posterior and specialis do not reach across ranks). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A candidate for a bank's supervisory board sits on the boards of four companies of one group and of two other companies. Under the law, as amended by 22/25 čl. 5 (in force April 2025), the group counts as one company, so the candidate holds three seats and meets the five-company limit of čl. 49 st. 4; under the Agency's decision of 2017, which repeats the old limit without the group rule, the candidate holds six seats and the Agency must refuse consent (čl. 6 st. 17 tač. a: the candidate does not meet the conditions 'iz Zakona i ove odluke'). The decision was not amended after 22/25 (act lists 2017–2026, MH-324). Its bases (ZoB čl. 48 st. 15: conditions of st. 4 on expertise, procedure, reputation and experience) do not authorise a different count of seats, which the law now fixes itself. Doubt: the law states an eligibility bar, not an entitlement to consent; the conflict is that the decision keeps a bar the law expressly narrowed. Bylaw against law: unsettled (posterior and specialis do not reach across ranks). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-326 (BihLaw.Findings.Bih0100.conflict, GenuineConflict by unsettled_of_rank_ne) as two duties on how the Agency applies the five-company limit (kind changed from permission_conflict to duty_conflict): the law's limit with its counting rule ('tretira se kao članstvo u jednom pravnom licu') requires holding the candidate over the limit exactly when his seats, a group counted once, exceed five; the decision's st. 12 requires it when his seats in companies exceed five. Witness: four companies of one group and two others (three legal persons, six companies). The situation type has one group and other companies not grouped with each other, for both norms alike; other grounds of refusal are not the conduct. This avoids the bar-versus-entitlement doubt: both are rules for the same limit, which the law ties to the same assessment of available time.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0100",
+      "theorem": "BihLaw.Findings.Bih0100.conflict"
+    }
   },
   {
     "id": "BIH-0101",
@@ -4920,9 +4924,13 @@
         "quote": "Ako banka ne ispunjava zahtjev za kombinovani zaštitni sloj, a namjerava raspodijeliti neku od svoje raspoložive dobiti"
       }
     ],
-    "explanation": "A bank meets its minimum ratios (CET1 6,75 %, Tier 1 9 %, own funds 12 %, čl. 38) but not the combined buffer requirement on top of them (conservation buffer plus, say, a 1 % systemically important bank buffer, čl. 45 st. 7). The Agency's decision makes the consequence a distribution restriction: the bank must calculate the maximum distributable amount (NRI), notify the Agency, and may then distribute within it, each distribution counted against the NRI (čl. 45 st. 9, čl. 46 st. 2–4, 8; e.g. factor 0,6 in the top quartile, st. 6 tač. d); a cash dividend within the NRI is allowed. The law forbids any dividend on ordinary shares while the bank 'ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije', until the reason is removed (čl. 28 st. 1 tač. b, st. 2), and fines it (čl. 240). The decision's bases (ZoB čl. 27, 28, 80, 81, 95) let the Agency set how buffers are kept (čl. 27) and 'dodatne uslove zabrane' (čl. 28 st. 5), not lift the statutory ban; variable pay is left to the Agency (čl. 28 st. 4), so the witness is a dividend. Doubt: 'stope kapitala i zaštitne slojeve' could be read as requiring both to fail, but a ratio breach always breaches the buffer too, so that reading leaves the buffer words without effect. The decision does not state the permission in words; it follows from the NRI mechanism. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/23 with Ispravka 13/24, applied from 30. 6. 2024.",
+    "explanation": "A bank meets its minimum ratios (CET1 6,75 %, Tier 1 9 %, own funds 12 %, čl. 38) but not the combined buffer requirement on top of them (conservation buffer plus, say, a 1 % systemically important bank buffer, čl. 45 st. 7). The Agency's decision makes the consequence a distribution restriction: the bank must calculate the maximum distributable amount (NRI), notify the Agency, and may then distribute within it, each distribution counted against the NRI (čl. 45 st. 9, čl. 46 st. 2–4, 8; e.g. factor 0,6 in the top quartile, st. 6 tač. d); a cash dividend within the NRI is allowed. The law forbids any dividend on ordinary shares while the bank 'ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije', until the reason is removed (čl. 28 st. 1 tač. b, st. 2), and fines it (čl. 240). The decision's bases (ZoB čl. 27, 28, 80, 81, 95) let the Agency set how buffers are kept (čl. 27) and 'dodatne uslove zabrane' (čl. 28 st. 5), not lift the statutory ban; variable pay is left to the Agency (čl. 28 st. 4), so the witness is a dividend. Doubt: 'stope kapitala i zaštitne slojeve' could be read as requiring both to fail, but a ratio breach always breaches the buffer too, so that reading leaves the buffer words without effect. The decision does not state the permission in words; it follows from the NRI mechanism. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/23 with Ispravka 13/24, applied from 30. 6. 2024. Formalized in MH-326 (BihLaw.Findings.Bih0106.conflict, GenuineConflict by unsettled_of_rank_ne): situation an FBiH bank with profit to distribute to which no other ground of čl. 28 st. 1 applies; the law's scope 'fails the ratios or the buffers'; the decision's permission a dividend up to the NRI once the bank, short of the combined buffer, has calculated it and notified the Agency. Witness: ratios met, combined buffer not, factor 0,4, NRI 4 000 000 KM, dividend 3 000 000 KM.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0106",
+      "theorem": "BihLaw.Findings.Bih0106.conflict"
+    }
   },
   {
     "id": "BIH-0107",
@@ -4940,6 +4948,15 @@
         "article": "čl. 90 st. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
         "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 90 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka može u izuzetnom slučaju prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja ako su ispunjeni sljedeći uslovi:"
       },
       {
         "jurisdiction": "fbih",
@@ -4969,9 +4986,13 @@
         "quote": "Zbir izloženosti prema Vijeću ministara BiH, Vladi FBiH, Vladi RS-a i Vladi Brčko Distrikta ne smije prelaziti 300% osnovnog kapitala banke."
       }
     ],
-    "explanation": "A bank holds bonds of the FBiH Government in KM worth 60 % of its Tier 1 capital; they carry a 0 % risk weight (Odluka o izračunavanju kapitala čl. 55). The Agency's decision exempts them from its 25 % limit (čl. 14 tač. b, restating ZoB čl. 90 st. 1 in its čl. 9 st. 1) and caps the governments together at 300 % (čl. 9 st. 4), so the holding is allowed; the law forbids any exposure to one person above 25 % of Tier 1 after credit risk mitigation (čl. 90 st. 1), with its only exception the trading book (st. 3). The law lets the Agency set 'bliže uslove i način izračuna velike izloženosti' (st. 7), which covers how an exposure is calculated, not exempting a calculated exposure from the limit; the 300 % cap shows the exemption is meant to work. The residual clause of the decision (čl. 1 st. 3) could send exempt exposures back to the law, but would leave čl. 14 and čl. 9 st. 4 without effect. The exemptions of tač. g–i (cash collateral, own certificates of deposit, unused credit lines) amount to credit risk mitigation and may be reconcilable; the conflict rests on tač. a–f. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25, applied from 1. 1. 2026.",
+    "explanation": "A bank holds bonds of the FBiH Government in KM worth 60 % of its Tier 1 capital; they carry a 0 % risk weight (Odluka o izračunavanju kapitala čl. 55). The Agency's decision exempts them from its 25 % limit (čl. 14 tač. b, restating ZoB čl. 90 st. 1 in its čl. 9 st. 1) and caps the governments together at 300 % (čl. 9 st. 4), so the holding is allowed; the law forbids any exposure to one person above 25 % of Tier 1 after credit risk mitigation (čl. 90 st. 1), with its only exception the trading book (st. 3). The law lets the Agency set 'bliže uslove i način izračuna velike izloženosti' (st. 7), which covers how an exposure is calculated, not exempting a calculated exposure from the limit; the 300 % cap shows the exemption is meant to work. The residual clause of the decision (čl. 1 st. 3) could send exempt exposures back to the law, but would leave čl. 14 and čl. 9 st. 4 without effect. The exemptions of tač. g–i (cash collateral, own certificates of deposit, unused credit lines) amount to credit risk mitigation and may be reconcilable; the conflict rests on tač. a–f. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25, applied from 1. 1. 2026. Formalized in MH-326 (BihLaw.Findings.Bih0107.conflict, GenuineConflict by unsettled_of_rank_ne) on čl. 14 tač. b with the 300 % cap of čl. 9 st. 4: witness FBiH Government bonds in KM, 0 %-weighted (capital decision čl. 54 st. 4, čl. 55 st. 2), 60 % of Tier 1, banking book, the bank's only government exposure. The trading-book exception (ZoB čl. 90 st. 3) is an Exception taken as holding for every trading-book exposure (its conditions left out, which only narrows the law). ZoB čl. 90 st. 1–3 read as amended by 22/25 čl. 12 (osnovni in place of priznati kapital).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0107",
+      "theorem": "BihLaw.Findings.Bih0107.conflict"
+    }
   },
   {
     "id": "BIH-0108",
@@ -5236,9 +5257,13 @@
         "quote": "Ако банка не испуњава захтјев за комбиновани заштитни слој, а намјерава расподијелити неку од своје расположиве добити"
       }
     ],
-    "explanation": "A bank's CET1 ratio clears the minimum but not the minimum plus the combined buffer, so it 'ne ispunjava zahtjev za kombinovani zaštitni sloj' (čl. 46 st. 11). The Agency's decision makes the consequence a distribution restriction: calculate the maximum distributable amount (MIR), notify the Agency, then distribute within it, each distribution counted against the MIR (čl. 44 st. 4, čl. 46 st. 2–4, 8); a cash dividend within the MIR is allowed. The law forbids any dividend on ordinary shares while the bank does not meet 'uslove održavanja zaštitnih slojeva kapitala u skladu sa zakonom i propisima Agencije', until the reason is removed (čl. 38 st. 1 tač. 2, st. 2). The law lets the Agency only 'razrađuje razloge zabrane' (čl. 38 st. 5) and leaves variable pay to it (st. 4), so the witness is a dividend. Doubt: 'u skladu sa … propisima Agencije' could be read as taking over the decision's consequence too; but the decision itself says the buffer conditions are unmet. The collision exists before and after 31. 12. 2026 (70/26 changed the minimum CET1 rate from 6,75 % to 5,65 %, not the mechanism). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 6/24 with 70/26.",
+    "explanation": "A bank's CET1 ratio clears the minimum but not the minimum plus the combined buffer, so it 'ne ispunjava zahtjev za kombinovani zaštitni sloj' (čl. 46 st. 11). The Agency's decision makes the consequence a distribution restriction: calculate the maximum distributable amount (MIR), notify the Agency, then distribute within it, each distribution counted against the MIR (čl. 44 st. 4, čl. 46 st. 2–4, 8); a cash dividend within the MIR is allowed. The law forbids any dividend on ordinary shares while the bank does not meet 'uslove održavanja zaštitnih slojeva kapitala u skladu sa zakonom i propisima Agencije', until the reason is removed (čl. 38 st. 1 tač. 2, st. 2). The law lets the Agency only 'razrađuje razloge zabrane' (čl. 38 st. 5) and leaves variable pay to it (st. 4), so the witness is a dividend. Doubt: 'u skladu sa … propisima Agencije' could be read as taking over the decision's consequence too; but the decision itself says the buffer conditions are unmet. The collision exists before and after 31. 12. 2026 (70/26 changed the minimum CET1 rate from 6,75 % to 5,65 %, not the mechanism). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 6/24 with 70/26. Formalized in MH-326 (BihLaw.Findings.Bih0113.conflict, GenuineConflict by unsettled_of_rank_ne), as BIH-0106: situation a bank in RS with profit to distribute to which no other ground of čl. 38 st. 1 applies; the law's scope 'fails the ratios or the buffer conditions' (the decision's čl. 46 st. 11 counts a bank short of a ratio as short of the combined buffer); the decision's permission a dividend up to the MIR once calculated and notified. Witness: ratios met, combined buffer not, MIR 4 000 000 KM, dividend 3 000 000 KM.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0113",
+      "theorem": "BihLaw.Findings.Bih0113.conflict"
+    }
   },
   {
     "id": "BIH-0114",
@@ -5259,12 +5284,30 @@
       },
       {
         "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 109 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Banka može, u izuzetnom slučaju, u knjizi trgovanja prekoračiti izloženost iz člana 107. ovog zakona ako su ispunjeni slјedeći uslovi:"
+      },
+      {
+        "jurisdiction": "rs",
         "rank": "bylaw",
         "act": "Одлука о великим изложеностима",
         "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
         "article": "čl. 11",
         "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
         "quote": "Сљедеће изложености изузете су од примјене члана 6. став 1. ове oдлуке:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 11 tač. 1",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "ставке имовине које представљају потраживања од централне владе, централне банке, регионалне владе или локалних власти и субјеката јавног сектора"
       },
       {
         "jurisdiction": "rs",
@@ -5285,9 +5328,13 @@
         "quote": "не смије прелазити 350% основног капитала банке"
       }
     ],
-    "explanation": "A bank lends a company in KM an amount equal to 40 % of its Tier 1 capital, guaranteed on first demand by the Government of Republika Srpska, whose KM exposures carry a 0 % risk weight under the capital decision. The Agency's decision exempts such exposures from its 25 % limit (čl. 11 tač. 1, 3, 4; restating ZB RS čl. 107 st. 1 in its čl. 6 st. 1) and caps the governments together at 350 % (čl. 6 st. 4, 300 % before 103/26), so the loan is allowed; the law forbids any exposure above 25 % of Tier 1 after credit risk mitigation (čl. 107 st. 1), its only exception the trading book (čl. 109 st. 1). The law's delegations (čl. 106 st. 1 deductions 'u skladu sa propisima Agencije', čl. 109 st. 5 'postupak i način obračuna') cover calculating exposures, not exempting them; the decision still requires reporting the exempt large exposures (čl. 21 st. 1). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 106/25 with 103/26 (čl. 11 not changed).",
+    "explanation": "A bank lends a company in KM an amount equal to 40 % of its Tier 1 capital, guaranteed on first demand by the Government of Republika Srpska, whose KM exposures carry a 0 % risk weight under the capital decision. The Agency's decision exempts such exposures from its 25 % limit (čl. 11 tač. 1, 3, 4; restating ZB RS čl. 107 st. 1 in its čl. 6 st. 1) and caps the governments together at 350 % (čl. 6 st. 4, 300 % before 103/26), so the loan is allowed; the law forbids any exposure above 25 % of Tier 1 after credit risk mitigation (čl. 107 st. 1), its only exception the trading book (čl. 109 st. 1). The law's delegations (čl. 106 st. 1 deductions 'u skladu sa propisima Agencije', čl. 109 st. 5 'postupak i način obračuna') cover calculating exposures, not exempting them; the decision still requires reporting the exempt large exposures (čl. 21 st. 1). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 106/25 with 103/26 (čl. 11 not changed). Formalized in MH-326 (BihLaw.Findings.Bih0114.conflict, GenuineConflict by unsettled_of_rank_ne) on čl. 11 tač. 1 with the 350 % cap of čl. 6 st. 4: witness RS Government bonds in KM, 0 %-weighted (capital decision čl. 54 st. 4, čl. 55 st. 2), 60 % of Tier 1, banking book, the bank's only government exposure (a direct holding rather than the guaranteed loan above, so no credit risk mitigation question arises). The trading-book exception (čl. 109 st. 1) is an Exception taken as holding for every trading-book exposure.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0114",
+      "theorem": "BihLaw.Findings.Bih0114.conflict"
+    }
   },
   {
     "id": "BIH-0115",
