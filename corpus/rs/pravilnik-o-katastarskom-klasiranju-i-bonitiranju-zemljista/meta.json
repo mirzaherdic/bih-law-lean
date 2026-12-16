@@ -1,0 +1,21 @@
+{
+  "title": "Правилник о катастарском класирању и бонитирању земљишта",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 74/14",
+  "source_urls": [
+    "https://www.rgurs.org/uploads/laws/142_1.%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%BC%20%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D1%9A%D1%83%20%D0%B8%20%D0%B1%D0%BE%D0%BD%D0%B8%D1%82%D0%B8%D1%80%D0%B0%D1%9A%D1%83%20%D0%B7%D0%B5%D0%BC%D1%99%D0%B8%D1%88%D1%82%D0%B0.pdf"
+  ],
+  "fetched_at": "2026-12-16T23:22:37Z",
+  "consolidated": false,
+  "articles": 59,
+  "notes": [
+    "Bylaw of the acting director of the Republic Administration for Geodetic and Property Affairs of RS, with the consent of the Government (1. 7. 2014), under Zakon o premjeru i katastru Republike Srpske (corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske) čl. 179 tač. e (6/12), and the Zakon o republičkoj upravi čl. 89 st. 2. Službeni glasnik Republike Srpske 74/14 (22. 8. 2014); in force on the eighth day after publication (čl. 59). Its čl. 58 repealed the rulebook of the same title, 34/13; čl. 57 keeps classification procedures begun before it under the rules then in force.",
+    "Text: the gazette pages of Službeni glasnik Republike Srpske as posted by the Republic Administration for Geodetic and Property Affairs of RS (RUGIPP) under 'Propisi → Pravilnici' (https://www.rgurs.org/sr-lat/zakon/2/pravilnici, read 2026-12-16; file named in source_urls). The PDF has a text layer (Cyrillic, extracted by pdf_text.py); the gazette number and date are those of the pages' running header.",
+    "čl. 56 st. 1 prints each subclass as the class figure with a subscript ('прва поткласа 1' with a smaller '1' set below the line); the text layer puts the subscript and the comma after it on lines of their own. They are written as Unicode subscripts ('1₁,', '2₂,'), as printed: the page gives '1₁' and '2₂' for each of the six classes, not the class's own figure.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2002–2026 (gazette_toc.py --gazette rs --match ZEMLJISNO --match \"ULOZENIH UGOVORA\" --match KLASIRANJ --match BONITIRANJ --match \"KATASTRA VODOVA\" --match TESTAMENAT, read 2026-12-16, MH-419; 2 988 issues, of which 2002/001, 021, 029; 2003/004, 025, 046, 072; 2004/079; 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130 and the 2011–2026 issues named in MH-136's notes list no act and their PDFs were not conclusive) list this rulebook (74/14; Government consent 67/14) and no act amending it; earlier rulebooks of the same title are 28/04, 106/08 and 34/13.",
+    "Kept as published: čl. 32 st. 2 lists 'голет' twice (tač. 2 and 6); čl. 35 tač. 10 refers to the barren land 'из члана 34. ст. 2. и 3.' and tač. 11 to land for special purposes 'из члана 35.' (the barren land is čl. 32 st. 2–3, the land for special purposes čl. 33); and Latin letters inside Cyrillic words, as the text layer has them: 'основa' with a Latin 'a' (čl. 6, 7, 8, 10, 14 twice, 17), 'неуспjеха' with a Latin 'j' (čl. 26 tač. 3) and 'виноградa' with a Latin 'a' (čl. 26 tač. 4).",
+    "Lines joined (a paragraph broken in the source): 'ђују угледна земљишта на дије-' + 'лу катастарске општине на коме'; 'мску производњу распоређују се' + 'у једну од осам бонитетних кла'.",
+    "Corrected: 'на дије- лу катастарске' → 'на дијелу катастарске' (a word hyphenated at the foot of a column, which pdf_text.py does not join)."
+  ]
+}

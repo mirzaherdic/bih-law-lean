@@ -25,6 +25,13 @@ Sources:
     in Latin and Cyrillic, on the judicial portal (portalfo1.pravosudje.ba, downloads named below). The Latin texts
     are taken; the Uputstvo is divided into points '1.' … '55.', stored as čl. 1 … čl. 55 (points_as_articles).
 
+  - FBiH (MH-419): the gazette pages of Službene novine Federacije BiH that the Cantonal Court in Livno posts on the
+    judicial portal (portalfo2.pravosudje.ba downloads, LIVNO_PAGE): the land register procedure rulebook and its four
+    amending acts, set in a Latin YU font up to 2022 and read with yu_latin_lines (act "yu_latin").
+  MH-419 adds the RS land register procedure rulebook (YU Cyrillic font, act "yu_cyrillic"), the rulebook on the
+  cadastre of utility lines and the one on cadastral classification (subscripts, act "subscripts"), and the act options
+  "splits" (a title run into the text) and "layout" (split_articles options such as title_below).
+
 Forms and annexes printed after an act's signature (obrasci, prilozi) are not ingested; each act's notes say so.
 --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
@@ -59,6 +66,12 @@ RS_SOURCE = ("Text: the gazette pages of Službeni glasnik Republike Srpske as p
 RS_TOC = ("Amendments: the act lists of Službeni glasnik Republike Srpske 2011–2026 (gazette_toc.py --gazette rs, read "
           "2026-12-16, MH-136; 1 925 issues, of which 14 list no act and their PDFs were not conclusive: 2012/050, 080, 108; "
           "2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104) list {}.")
+RS_TOC_2002 = ("Amendments: the act lists of Službeni glasnik Republike Srpske 2002–2026 (gazette_toc.py --gazette rs --match "
+               "ZEMLJISNO --match \"ULOZENIH UGOVORA\" --match KLASIRANJ --match BONITIRANJ --match \"KATASTRA VODOVA\" "
+               "--match TESTAMENAT, read 2026-12-16, MH-419; 2 988 issues, of which 2002/001, 021, 029; 2003/004, 025, 046, "
+               "072; 2004/079; 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; "
+               "2010/045, 048, 051, 130 and the 2011–2026 issues named in MH-136's notes list no act and their PDFs were not "
+               "conclusive) list {}.")
 BD_SOURCE = ("Text: the Judicial Commission of Brčko District's PDF as posted on the judicial portal ({}, download "
              "named in source_urls, read 2026-12-16; the Commission's list of bylaws is " + PKBD_LIST + "): the text as "
              "adopted and signed, with the Commission's letterhead, not a gazette page. The Commission posts a Latin "
@@ -90,8 +103,44 @@ def fetch(url: str) -> bytes:
 _text_lines = lb.text_lines
 
 
+YU_LATIN_SPACE_GAP = 0.1
+
+
+def yu_latin_lines(raw: bytes, font: str) -> list[str]:
+    """pdf_text.pdf_lines for old Službene novine FBiH pages set in a Latin YU font ('CC-TimesRoman': 'Slu`bene',
+    '~lanak'): the glyphs drawn in a font whose name contains `font` are decoded by yu_font.decode before the lines are
+    built, so that article headings are recognised; text in other fonts (a later issue's Times New Roman, the Serbian
+    version's YU Cyrillic font) is kept as drawn (MH-419). These pages set justified lines with word spaces down to
+    0.15 em and no space glyphs, while the glyphs of a word touch (gap 0): a gap over YU_LATIN_SPACE_GAP em is a space."""
+    import yu_font  # noqa: PLC0415
+    with contextlib.redirect_stderr(io.StringIO()):
+        reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
+        interpreter = pdf_text.PageReader(reader)
+        pages = []
+        for page in reader.pages:
+            pieces = interpreter.page(page)
+            for piece in pieces:
+                if font in piece.font:
+                    piece.text = yu_font.decode(piece.text)
+            box = page.mediabox
+            pages.append((float(box.bottom), float(box.top), pdf_text.to_lines(pieces, YU_LATIN_SPACE_GAP)))
+        lines = pdf_text.paragraphs(pdf_text.drop_footnotes(pdf_text.drop_running(pages, lb.PROTECT)), lb.PROTECT)
+    return [" ".join(line.split()) for line in lines if line.strip()]
+
+
 def text_lines(act: dict, raw: bytes) -> list[str]:
-    """labour_bylaws.text_lines; with act["syllable_spaces"], the 2012 gazette's syllable spaces are dropped."""
+    """labour_bylaws.text_lines; with act["syllable_spaces"], the 2012 gazette's syllable spaces are dropped; with
+    act["yu_cyrillic"], gazette pages set in the YU Cyrillic font ('CirTimes', 2002–2007) are read in Cyrillic by
+    yu_font.cyrillic_paragraphs, which joins lines into paragraphs by their indent (MH-419)."""
+    if raw[:4] == b"%PDF" and act.get("yu_latin"):
+        return yu_latin_lines(raw, act["yu_latin"])
+    if raw[:4] == b"%PDF" and act.get("yu_cyrillic"):
+        import yu_font  # noqa: PLC0415
+        with contextlib.redirect_stderr(io.StringIO()):
+            pairs = yu_font.cyrillic_paragraphs(raw)
+        # the signature block ('Број: …') is set flush left after the last paragraph and joined to it: split it off
+        lines = [" ".join(text.split()) for text, _ in pairs if text.strip()]
+        return [part for line in lines for part in re.split(r" (?=Број: \d)", line)]
     if raw[:4] == b"%PDF" and act.get("syllable_spaces"):
         with contextlib.redirect_stderr(io.StringIO()):
             lines = pdf_text.pdf_lines(raw, lb.PROTECT, syllable_spaces=True)
@@ -111,6 +160,57 @@ lb.fetch = fetch
 lb.text_lines = text_lines
 lb.join_continuations = join_continuations
 
+_split_articles = lb.split_articles
+LAYOUT: list = [{}]   # the act being built's extra split_articles options ("title_below"; MH-419)
+
+
+def split_articles(lines: list[str], **kwargs):
+    """labour_bylaws' split_articles, with the act's "layout" options added (title_below: each article's title stands
+    on the line under its heading, as in the land register rulebooks)."""
+    return _split_articles(lines, **{**kwargs, **LAYOUT[0]})
+
+
+lb.split_articles = split_articles
+
+_cut = lb.cut
+SUBSCRIPT = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+
+
+def cut(act: dict, lines: list[str]) -> list[str]:
+    """labour_bylaws.cut; act["splits"] (first, at): the line starting with `first` is split before `at`; with
+    act["subscripts"], a digit the page sets as a subscript, which the text layer puts on a
+    line of its own with the punctuation after it on the next ('… поткласа 1' / '1' / ','), is written after the
+    digit before it as a Unicode subscript ('… поткласа 1₁,'; MH-419)."""
+    lines = _cut(act, lines)
+    for first, at in act.get("splits", []):   # an article's heading the text layer runs into its first sentence
+        hits = [i for i, line in enumerate(lines) if line.startswith(first) and at in line]
+        if len(hits) != 1:
+            raise SystemExit(f"{act['slug']}: split {first!r} matches {len(hits)} lines")
+        line = lines[hits[0]]
+        k = line.index(at)
+        lines[hits[0]:hits[0] + 1] = [line[:k].rstrip(), line[k:]]
+    if not act.get("subscripts"):
+        return lines
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        if (out and re.fullmatch(r"\d", lines[i]) and out[-1][-1:].isdigit() and i + 1 < len(lines)
+                and re.fullmatch(r"[,.;]", lines[i + 1])):
+            out[-1] += lines[i].translate(SUBSCRIPT) + lines[i + 1]
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    return out
+
+
+lb.cut = cut
+
+
+# The Cantonal Court in Livno posts the gazette pages of the FBiH land register rulebook and its amendments (MH-419)
+LIVNO2 = "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/"
+LIVNO_PAGE = "https://ksud-livno.pravosudje.ba/vstvfo/B/10/article/156349"
+VODOVI = "139_1. Правилник о начину оснивања и одржавања катастра водова са измјенама и допунама.pdf"
 
 ACTS = [
     {
@@ -378,6 +478,205 @@ ACTS = [
             "Brčko distrikta BiH has no free act lists, so a later amendment cannot be excluded.",
         ],
     },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista",
+        "title": "Правилник о катастарском класирању и бонитирању земљишта",
+        "gazette": "Službeni glasnik Republike Srpske 74/14",
+        "url": rugipp("142_1. Правилник о катастарском класирању и бонитирању земљишта.pdf"),
+        "start": "На основу члана 179. тачка е) Закона о премјеру",
+        "end": "Број: 21.01/052-74/14",
+        "subscripts": True,
+        "corrections": [("на дије- лу катастарске", "на дијелу катастарске")],
+        "notes": [
+            "Bylaw of the acting director of the Republic Administration for Geodetic and Property Affairs of RS, with the "
+            "consent of the Government (1. 7. 2014), under " + ZPK + " čl. 179 tač. e (6/12), and the Zakon o republičkoj "
+            "upravi čl. 89 st. 2. Službeni glasnik Republike Srpske 74/14 (22. 8. 2014); in force on the eighth day after "
+            "publication (čl. 59). Its čl. 58 repealed the rulebook of the same title, 34/13; čl. 57 keeps classification "
+            "procedures begun before it under the rules then in force.",
+            RS_SOURCE,
+            "čl. 56 st. 1 prints each subclass as the class figure with a subscript ('прва поткласа 1' with a smaller '1' "
+            "set below the line); the text layer puts the subscript and the comma after it on lines of their own. They are "
+            "written as Unicode subscripts ('1₁,', '2₂,'), as printed: the page gives '1₁' and '2₂' for each of the six "
+            "classes, not the class's own figure.",
+            RS_TOC_2002.format("this rulebook (74/14; Government consent 67/14) and no act amending it; earlier "
+                               "rulebooks of the same title are 28/04, 106/08 and 34/13"),
+            "Kept as published: čl. 32 st. 2 lists 'голет' twice (tač. 2 and 6); čl. 35 tač. 10 refers to the barren land "
+            "'из члана 34. ст. 2. и 3.' and tač. 11 to land for special purposes 'из члана 35.' (the barren land is čl. 32 "
+            "st. 2–3, the land for special purposes čl. 33); and Latin letters inside Cyrillic words, as "
+            "the text layer has them: 'основa' with a Latin 'a' (čl. 6, 7, 8, 10, 14 twice, 17), 'неуспjеха' with a Latin "
+            "'j' (čl. 26 tač. 3) and 'виноградa' with a Latin 'a' (čl. 26 tač. 4).",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima",
+        "title": "Правилник о поступању у земљишнокњижним стварима",
+        "gazette": "Službeni glasnik Republike Srpske 105/03, 23/07",
+        "url": rugipp("150_1. Правилник о поступању у земљишно-књижним стварима са измјенама и допунама.pdf"),
+        "yu_cyrillic": True,
+        "layout": {"title_below": True, "line_paragraphs": True},
+        "start": "На основу члана 27. став 2. и члана 34. Закона о земљишним књигама (",
+        "end": "Број: 01/2-023-82/03",
+        "amendments": [
+            {"act": "23/07", "file": "source.pdf",
+             "url": rugipp("150_1. Правилник о поступању у земљишно-књижним стварима са измјенама и допунама.pdf"),
+             "start": "На основу члана 27. став 2. и члана 34. Закона о земљишним књигама Републике Српске",
+             "end": "Број: 08.01/052-34/07"},
+        ],
+        "notes": [
+            "Bylaw of the Minister of Justice of RS under the Zakon o zemljišnim knjigama čl. 27 st. 2 and čl. 34 (the "
+            "enacting sentence cites Službeni glasnik Republike Srpske 74/02; the law in corpus/ is the Zakon o zemljišnim "
+            "knjigama Republike Srpske 67/03 with 46/04, 109/05, 119/08, corpus/rs/zakon-o-zemljisnim-knjigama-republike-"
+            "srpske, whose čl. 27 st. 2 and čl. 34 make the same delegations: the archive's keeping and conditions, and an "
+            "instruction on receiving and registering requests), and the Zakon o ministarstvima čl. 58. Službeni glasnik "
+            "Republike Srpske 105/03 (11. 12. 2003), pp. 1–7; signed 11. 9. 2003; in force on the eighth day after "
+            "publication (čl. 42).",
+            RS_SOURCE + " The PDF holds the rulebook (105/03) and, after it, the amending rulebook (23/07, with the "
+            "issue's front page). RUGIPP's file name writes 'земљишно-књижним'; the rulebook's own title prints "
+            "'ЗЕМЉИШНОКЊИЖНИМ', the amending rulebook 'ЗЕМЉИШНО-КЊИЖНИМ'.",
+            "The pages are set in the YU Cyrillic font ('CirTimes.New.Roman'; scripts/corpus/yu_fonts.py: cyrillic-yu, "
+            "glyph widths i 542, l 509), whose text layer reads like Latin ('zemqi{ne kwige'): read in Cyrillic with "
+            "yu_font.cyrillic_paragraphs, lines joined into paragraphs by their indent (MH-402, MH-407). The Roman "
+            "numeral in čl. 7 ('Уписни II дио'), set in Times New Roman, stays Latin. The signature block, which the "
+            "page sets flush left after the last paragraph, is split off at 'Број:'. The rulebook numbers no paragraph; "
+            "the articles of 23/07 number theirs '(1)' ….",
+            "Amended by the Правилник о допунама Правилника о поступању у земљишно-књижним стварима, Službeni glasnik "
+            "Republike Srpske 23/07 (29. 3. 2007; signed 20. 3. 2007, Minister of Justice, under the Zakon o zemljišnim "
+            "knjigama Republike Srpske 67/03, 46/04, 109/05, čl. 27 st. 2 and čl. 34), whose čl. 1 inserts čl. 41а "
+            "(harmonising the A sheet with a new survey) and čl. 41б (taking over the real property cadastre) after čl. "
+            "41, applied here. The amending rulebook prints 'Члан 41а.' and 'Члан 41б.' with Cyrillic letters; the ids "
+            "are čl. 41a and čl. 41b. The heading of čl. 41а is printed on two lines, joined here.",
+            RS_TOC_2002.format("this rulebook (105/03) and the amending rulebook 23/07 and no other act amending it"),
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova",
+        "title": "Правилник о начину оснивања и одржавања катастра водова",
+        "gazette": "Službeni glasnik Republike Srpske 11/14, 14/21, 33/26",
+        "url": rugipp(VODOVI),
+        "start": "На основу члана 179. тачка н) Закона о премјеру и катастру Републике Српске (“Службени гласник "
+                 "Републике Српске, број 6/12)",
+        "end": "Број: 21.01/052-644/13",
+        "joins": ["9) канали са цијевима за гориво од цистерне до топлане"],
+        "amendments": [
+            {"act": "14/21", "file": "source.pdf", "url": rugipp(VODOVI),
+             "start": "На основу члана 179. тачка и) Закона о премјеру и катастру Републике Српске (“Службени гласник "
+                      "Републике Српске”, бр. 6/12, 110/16 и 62/18)",
+             "end": "Број: 21.01/052-478/20"},
+            {"act": "33/26", "file": "source.pdf", "url": rugipp(VODOVI),
+             "start": "На основу члана 179. тачка и) Закона о премјеру и катастру Републике Српске (“Службени гласник "
+                      "Републике Српске”, бр. 6/12, 110/16, 22/18",
+             "end": "Број: 21.01/052-478/20"},
+        ],
+        "notes": [
+            "Bylaw of the acting director of the Republic Administration for Geodetic and Property Affairs of RS, with the "
+            "consent of the Government, under " + ZPK + " čl. 179 tač. n (6/12, as the enacting sentence cites it; the "
+            "amending rulebooks cite čl. 179 tač. i of the law as amended), and the Zakon o republičkoj upravi čl. 89 st. "
+            "2. Službeni glasnik Republike Srpske 11/14 (21. 2. 2014); signed 12. 12. 2013; in force on the eighth day "
+            "after publication (čl. 49). Its čl. 48 repealed the rulebook of the same title, 58/12.",
+            RS_SOURCE + " The PDF holds the rulebook (11/14, with Прилог 1–8), the amending rulebook 14/21 (with the "
+            "annexes it adds) and the amending rulebook 33/26 (with the annexes it replaces): one rulebook and two "
+            "amending acts, all in force (MH-136 had read the file as 11/14 and a later rulebook).",
+            "Amended by the Правилник о измјенама и допунама Правилника о начину оснивања и одржавања катастра водова, "
+            "Službeni glasnik Republike Srpske 14/21 (19. 2. 2021; Government consent of 11. 2. 2021; čl. 3, 9, 15, 17, "
+            "31 and 47 replaced, čl. 8 st. 2, čl. 16 st. 4, čl. 26 st. 2, čl. 27 st. 1 and čl. 28 st. 3 replaced, čl. 8 "
+            "st. 3 and čl. 26 st. 3–4 inserted, čl. 16 st. 6 and čl. 38 deleted), and by the Правилник о измјенама "
+            "Правилника … 33/26 (21. 4. 2026; consent of 8. 4. 2026; čl. 8, 26 and 46 replaced, 'и снимање' deleted in "
+            "čl. 9 and 'и базе података катастра непокретности' in čl. 44, Прилог 8 deleted), both applied here, in that "
+            "order. The two amending rulebooks print the same document number, 21.01/052-478/20. A deleted article is "
+            "kept as '(брисано)' (čl. 38).",
+            RS_TOC_2002.format("the rulebook (11/14; Government consent 2/14), the amending rulebooks 14/21 (consent "
+                               "8/21) and 33/26 (consent 28/26) and no other amending act; the earlier rulebook of the "
+                               "same title is 58/12"),
+            "Annexes printed after the signatures are not ingested: Прилог 1 (the code of the lines' basic data, čl. 28 "
+            "st. 2) and Прилог 2–8 (forms) of 11/14; the annexes 14/21 prints (Прилог 9, the topographic key, čl. 3 st. 3, "
+            "and Прилог 10) and those 33/26 prints (Прилог 6, 7, 10 and 11).",
+            "Text of the amending rulebooks: 14/21 čl. 5 hyphenates 'Ре- публике' at a column end; the inserted čl. 16 "
+            "st. 4 reads 'Републике' (the edit checks the text as printed). In 14/21 čl. 4 (čl. 15 st. 1 tač. д item 20 "
+            "and st. 2 tač. д) the text layer runs the next list item 'ђ)' into the line above; it is set on its own "
+            "line, as the other items.",
+            "Kept as published: Latin letters inside Cyrillic words, as the text layer has them: 'хидроелектранa' and "
+            "'термоелектранa' with a Latin 'a' (čl. 15 st. 1 tač. в, 14/21), 'GМL' with a Cyrillic 'М' in čl. 26 st. 1 "
+            "tač. г (33/26), 'oвог' with a Latin 'o' in čl. 8 st. 5 (33/26). čl. 26 st. 3 (33/26) refers to 'става 2.' "
+            "for the description of GML, as printed.",
+        ],
+    },
+    {
+        "jurisdiction": "fbih",
+        "slug": "pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima",
+        "title": "Pravilnik o postupanju u zemljišnoknjižnim stvarima",
+        "gazette": "Službene novine Federacije BiH 5/03, 10/07, 80/11, 6/22, 101/23",
+        "url": LIVNO2 + "153995",
+        "yu_latin": "CC-TimesRoman",
+        "layout": {"title_below": True},
+        "start": "Na temelju članka 27. stavak 2. i članka 34. Zakona o zemljišnim knjigama Federacije Bosne i "
+                 "Hercegovine",
+        "end": "Broj 01-40/02",
+        "splits": [("Rukovanje zemljišnom knjigom Zemljišnom knjigom", "Zemljišnom knjigom može")],
+        "amendments": [
+            {"act": "10/07", "file": "10-07.pdf", "url": LIVNO2 + "153994",
+             "start": "Na temelju članka 27. stavak 2. i članka 34. Zakona o zemljišnim knjigama Federacije Bosne i "
+                      "Hercegovine (\"Službene novine Federacije BiH\", broj 58/02, 19/03 i 54/04)",
+             "end": "Broj 01-40/02 siječanj 2007."},
+            {"act": "80/11", "file": "80-11.pdf", "url": LIVNO2 + "153993",
+             "start": "Na osnovu člana 27. stav 2. i člana 34. Zakona o zemljišnim knjigama",
+             "end": "Stupanje na snagu Ovaj pravilnik"},
+            {"act": "6/22", "file": "6-22.pdf", "url": LIVNO2 + "153992",
+             "start": "Na temelju članka 27. stavak (2) i članka 34. Zakona o zemljišnim knjigama",
+             "end": "Broj 01-02-2-990/21"},
+            {"act": "101/23", "file": "101-23.pdf", "url": LIVNO2 + "154000",
+             "start": "Temeljem članka 27. stavak (2) i članka 34. Zakona o zemljišnim knjigama",
+             "end": "Broj 01-02-2-990/21"},
+        ],
+        "notes": [
+            "Bylaw of the Federal Minister of Justice under the Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine "
+            "(58/02; corpus/fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine, 19/03, 54/04, 61/22) čl. 27 "
+            "st. 2 (the archive's keeping and conditions) and čl. 34 (an instruction on receiving and registering "
+            "requests). Službene novine Federacije BiH 5/03 (10. 2. 2003); signed 27. 12. 2002 (Broj 01-40/02); in force "
+            "on the eighth day after publication (čl. 42).",
+            "Text: the gazette pages of Službene novine Federacije BiH as posted by the Cantonal Court in Livno "
+            "(Kantonalni sud u Livnu) under 'Dokumenti → Zakonska regulativa → Ostali propisi' (" + LIVNO_PAGE + ", item "
+            "of 29. 12. 2023, read 2026-12-16; the files are downloads of the judicial portal, named in source_urls; the "
+            "same five files are posted twice, 153991–153995 and 153996–154000, with equal contents). The Federal Ministry "
+            "of Justice posts no text of the rulebook (MH-136). The court's file of 5/03 holds the rulebook's Croatian "
+            "version only (pp. 219–221 and on); the Bosnian and Serbian versions are not in it. The Croatian version is "
+            "taken, and the amending acts in their Croatian version where the court's file holds it (10/07, 6/22, 101/23); "
+            "80/11 is printed in its file in the Bosnian version only (p. 118), and its text is taken so. The judicial "
+            "portal also holds a typed copy of the Bosnian version of 5/03 (portalfo1.pravosudje.ba download 1990, made "
+            "in 2006, not a gazette page); not used.",
+            "The pages of 5/03, 10/07, 80/11 and 6/22 are set in a Latin YU font ('CC-TimesRoman'; scripts/corpus/"
+            "yu_fonts.py: latin-yu), whose text layer reads 'Slu`bene', '~lanak', 'zemlji{nim': the glyphs in that font are "
+            "decoded by yu_font.decode before the lines are built (property_bylaws.yu_latin_lines); the Croatian text "
+            "writes 'lj' and 'nj' as two letters, and the pages print none of the YU font's code points for brackets or "
+            "w, q, x of their own (checked). The Serbian versions of 10/07 and 6/22 are set in a YU Cyrillic font "
+            "('Times-C') and are not read. The justified lines of 5/03 set word spaces as narrow as 0.15 em with no space "
+            "glyph; a gap over 0.1 em is read as a space (a narrower one never occurs between words). 101/23 is set in "
+            "Times New Roman with Unicode letters.",
+            "Amended by: the Pravilnik o dopunama Pravilnika o postupanju u zemljišnoknjižnim stvarima, Službene novine "
+            "Federacije BiH 10/07 (14. 2. 2007; signed in January 2007, the day not printed; čl. 41a and 41b inserted "
+            "after čl. 41); the Pravilnik o izmjenama i dopunama … 80/11 (30. 11. 2011; signed 17. 11. 2011; čl. 21 st. 1 "
+            "replaced); the Pravilnik o izmjenama i dopunama … 6/22 (28. 1. 2022; signed 6. 12. 2021; čl. 13 st. 1 and "
+            "čl. 25 replaced, čl. 16 deleted, čl. 40a inserted after čl. 40); the Pravilnik o dopunama … 101/23 (29. 12. "
+            "2023; signed 30. 11. 2023; čl. 21 st. 3 inserted, čl. 41c and 41d inserted after čl. 41b); all applied here. "
+            "The act lists of Službene novine FBiH 2002–2026 (gazette_toc.py --gazette fbih, MH-136, read 2026-12-16; "
+            "2 365 issues, of which 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 list no act and their PDFs were "
+            "not conclusive) list the rulebook and these four amending acts under its title and no other. 6/22 and 101/23 "
+            "print the same document number, 01-02-2-990/21.",
+            "How the amendments are printed and kept: 6/22 replaces čl. 25 without its title, which is kept; 6/22 prints "
+            "čl. 40a as '40a.' without 'Članak' and its title in brackets, '(Provođenje upisa kod elektronski vođene "
+            "zemljišne knjige)', and 101/23 prints the titles of čl. 41c and 41d in brackets too: kept with the brackets. "
+            "The unnumbered paragraph printed after čl. 40a st. 2 and after čl. 41c st. 8 is kept in that paragraph, on a "
+            "line of its own. A deleted article is kept as '(brisano)' (čl. 16). 101/23 čl. 41c st. 5 is broken by the "
+            "page's running header ('Petak, 29. 12. 2023. SLUŽBENE NOVINE FEDERACIJE BiH Broj 101 - Strana 141'), "
+            "which is left out (the edit checks both parts of the paragraph against the page).",
+            "Kept as published: the amending acts' wording (80/11 in Bosnian: 'nosioca prava', 'stav'; the Croatian base "
+            "writes 'nositelja', 'stavak'); 6/22 čl. 13 st. 1 '(1)Ukoliko' and 'uslijediti će'; 101/23 čl. 41c st. 2 "
+            "'putem.Zemljišnoknjižni' without a space; čl. 41 of 5/03 'katastarskom¸ uredu' with a stray cedilla; "
+            "10/07 writes 'relevatnim' in čl. 41a st. 4. The division titles 'Prvi dio: Opće odredbe' … are the parts.",
+        ],
+    },
 ]
 
 
@@ -408,6 +707,7 @@ def main() -> int:
             print("\n".join(lb.source_lines(act, args.offline)))
             continue
         KEEP[0] = act.get("keep")
+        LAYOUT[0] = act.get("layout", {})
         lb.build(act, args.offline)
     return 0
 

@@ -82,7 +82,9 @@ QUALIFIED_SECTION = re.compile(r"^([IVXL]+)\s*\.\s*([A-D])\.\s+\S")
 # Part, chapter and section titles between articles.
 # "Odjelјak" with the Cyrillic "ј" (U+0458): the FBiH Zakon o bankama 27/17 on the Government's register (MH-117).
 DIVISION = re.compile(r"^(DIO|GLAVA|POGLAVLJE|ODJELJAK|ДИО|ГЛАВА|ПОГЛАВЉЕ|ОДЈЕЉАК|Dio|Glava|Poglavlje|Odjel[jј]ak|Глава"
-                      r"|Поглавље)\b")
+                      r"|Поглавље|Одјељак)\b"
+                      # "Prvi dio: Opće odredbe" (FBiH Pravilnik o postupanju u zemljišnoknjižnim stvarima 5/03, MH-419)
+                      r"|^(Prvi|Drugi|Treći|Četvrti|Peti|Šesti|Sedmi|Osmi|Deveti|Deseti) dio: ")
 # Levels of division titles, outermost first: parts ("PRVI DIO", "DIO PRVI", "ПРВИ ДЕО"),
 # chapters ("GLAVA II", "II - UPRAVNI POSTUPAK", "I. OSNOVNA NAČELA", "II LjUDSKA PRAVA") and sections ("ODJELJAK A").
 PART = re.compile(r"\b(DIO|DEO|DIJEL|ДИО|ДЕО|Dio|Deo)\b")
