@@ -6,20 +6,23 @@ law MH-129 left over).
 
 No official consolidated text exists (the gazette's e-RP database is paid), so the act is built by rs_education.build:
 the National Assembly's adopted Latin text of 134/11 (narodnaskupstinars.net, legacy .doc in a ZIP) is split, compared
-word by word with a Cyrillic copy of the law, then with case and punctuation too, and the later changes are applied by
-amend.py from scripts/corpus/amendments/rs-zakon-o-penzijskom-i-invalidskom-osiguranju.json, every inserted text looked
-up in the amending law's adopted text and gazette page where they were found.
+word by word with the gazette page, then with case and punctuation too, corrected to the gazette's wording, and the later
+changes are applied by amend.py from scripts/corpus/amendments/rs-zakon-o-penzijskom-i-invalidskom-osiguranju.json, every
+inserted text looked up in the amending law's adopted text and gazette page.
 
-No gazette page of 134/11 was found: the copy it is compared with is the Word text of the law that the Pension and
-Disability Insurance Fund of RS posted (fondpiors.org '268_zakon-o-pio.pdf', printed to PDF on 11 January 2012; read from
-the Wayback Machine), which ends with the Assembly's signature block, not the gazette's. The Fund's uploads also hold the
-gazette pages of 103/15 (text layer), 111/21 (text layer) and 15/22 (a scan, transcribed below).
+The gazette pages (MH-405 found those of 134/11, 82/13 and 132/22; MH-393 read the others): 134/11 and 82/13 as posted by
+the RS Ministry of Labour and Veterans' and Disabled Persons' Protection (vladars.net, read from the Wayback Machine;
+the text layer of 134/11 spaces its words at every hyphenation point, pdf_text.py 'syllable_spaces'), 103/15, 111/21
+and 15/22 (a scan, transcribed below) as posted by the Pension and Disability Insurance Fund of RS (fondpiors.org, read
+from the Wayback Machine), and 132/22 on a page the Health Insurance Fund of RS posts with another law of the issue
+(zdravstvo-srpske.org, rs_health_insurance.py). Until MH-405 the base text was compared with the Fund's Word copy of
+134/11 ('268_zakon-o-pio.pdf'), which follows the adopted text, not the gazette.
 
   zakon-o-penzijskom-i-invalidskom-osiguranju   134/11, 82/13, 96/13 (Ustavni sud RS U-38/12), 103/15, 111/21, 15/22,
                                                 132/22, 43/23 (Ustavni sud RS U-95/21), 105/24 (Ustavni sud RS U-76/23).
 
 --offline uses the originals already in the act's raw/ folder. --compare prints every word difference between the
-Assembly's text and the Fund's copy, including the extraction artefacts the check ignores.
+Assembly's text and the gazette page, including the extraction artefacts the check ignores.
 """
 import argparse
 import sys
@@ -32,6 +35,8 @@ ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokume
 LIST = "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/"
 WAYBACK = "https://web.archive.org/web/"
 FUND = "http://www.fondpiors.org/wp-content/uploads/2025/08/"
+MINISTRY = "https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/"
+HEALTH_FUND = "http://zdravstvo-srpske.org/wp-content/uploads/"
 COURT = "https://www.ustavnisud.org/Odluke.aspx?cat=13&subcat=39&lang=bos&"
 
 # The gazette page of 15/22 (Službeni glasnik Republike Srpske 15/22, pp. 9–10) is a scan without a text layer; its text,
@@ -91,16 +96,34 @@ NOTES = [
     "čl. 166 stay in the text without paragraphs, and meta.json 'repealed' records each with the decision and its operative "
     "sentence, verbatim, so scripts/lint reads them as deleted.",
     "Sources. The base text is the National Assembly's adopted Latin text of 134/11 (narodnaskupstinars.net, "
-    "'Zakon_o_PIO_6.zip', legacy .doc). No gazette page of 134/11 was found: the Pension and Disability Insurance Fund of "
-    "RS (fondpiors.org, not reachable from the runner; its uploads read from the Wayback Machine) posted a Cyrillic copy of "
-    "the law ('268_zakon-o-pio.pdf', 46 pages, a Word file 'zakon o PIO.doc' printed to PDF on 11 January 2012), which ends "
-    "with the Assembly's signature block ('Број: 01-2078/11 … Датум: 23. децембар 2011. године … Мр Игор Радојичић'), not "
-    "the gazette's; the vladars.net uploads in the Wayback Machine could not be searched (the archive timed out, "
-    "2026-12-16). The adopted text was compared with that copy after transliteration, word by word and then keeping case "
-    "and the marks . , ; : ( ) /: no difference, once the paragraph and item numbers, which the .doc keeps as Word list "
-    "numbering, were taken from the copy. Whether the gazette prints the same numbers was not checked.",
+    "'Zakon_o_PIO_6.zip', legacy .doc), checked against the gazette page: the Ministry of Labour and Veterans' and Disabled "
+    "Persons' Protection of RS posted pages 1–17 of Službeni glasnik Republike Srpske 134/11 (vladars.net, "
+    "'mpb/PAO/Documents/Zakon-PIO.pdf', from the issue's masthead and the promulgation decree, Ukaz 01-020-3587/11, to the "
+    "law's end, Broj: 01-2078/11; the live site is not reachable from the runner, read from the Wayback Machine, capture of "
+    "13 April 2024; found MH-405). Its text layer puts a space at every hyphenation point ('Про гла ша вам'), dropped by "
+    "pdf_text.py 'syllable_spaces'. MH-393 had compared the adopted text with the Word copy of the law that the Pension and "
+    "Disability Insurance Fund of RS posted ('268_zakon-o-pio.pdf', which ends with the Assembly's signature block) and "
+    "found no difference; the gazette page differs from both in wording and punctuation (see the next notes). The "
+    "adopted text was compared with the gazette page after transliteration, word by word and then keeping case and the "
+    "marks . , ; : ( ) /, and corrected to the gazette's wording; the paragraph and item numbers, which the .doc keeps as "
+    "Word list numbering, are the gazette's (matched ignoring punctuation, rs_education 'label_loose').",
+    "Where the adopted text of 134/11 differs from the gazette page, the text follows the gazette (MH-405): the gazette "
+    "prints 'korišćenje' and 'ovlašćen' for the Assembly's 'korištenje' and 'ovlašten' throughout (16 and 6 places, "
+    "rs_pension.py TEXT_FIXES_ALL_134_11); 'sprovođenje', 'sprovedene' for 'provođenje', 'provedene' (čl. 55, 98, 165); "
+    "'počevši' for 'počev' (čl. 83, 172); 'stavom 2.' (čl. 37), 'godišnji lični koeficijenti' (čl. 110 st. 1 t. b) 4)), "
+    "'osnov' (čl. 132), 'obustavlja se' (čl. 141), 'prijavilo' (čl. 161 st. 1 t. b)), 'mjesečnog' (čl. 163), 'vrše' "
+    "(čl. 169), '1/09' for '01/09' (čl. 172, 184), 'primjenjivani' (čl. 175), '61 godinu i osam mjeseci', '62 godine i "
+    "četiri mjeseca' (čl. 177), 'lista' (čl. 181 t. a) and v)), '31. decembar 1991.' (čl. 183), 'poslodavac' for the "
+    "adopted text's 'poslodavc' (čl. 34), and in čl. 16 'koju je podnio uplatilaca doprinosa' (kept as printed); čl. 132 is "
+    "two numbered paragraphs where the adopted text runs them together with a comma (rs_pension.py TEXT_FIXES_134_11, "
+    "applied before the numbers are restored). Keeping case and punctuation, 76 more places (rs_pension.py STRICT_134_11): "
+    "the gazette sets a comma before 'odnosno' and drops or adds others, ends the list items of čl. 110 st. 1 t. a)–g) with "
+    "a semicolon, writes 'Komisiji' (čl. 34 st. 6), 'Upravni odbor' (čl. 100) and 'SRBiH' (čl. 47). In čl. 78 st. 2 the "
+    "hyphen of 'uzročno-posljedično' falls at a line end of the gazette page and is read as such (its 'misprints').",
     "Sources of the changes. 82/13: the Assembly's page of the law ('zakon-o-izmjenama-i-dopunama-…', the text in the page, "
-    "no attachment); no gazette page found. 103/15: the Assembly's Cyrillic adopted text ('/ci/…-0', "
+    "no attachment) and the gazette page posted by the same Ministry ('mpb/PAO/Documents/Zakon-PIO-Izmjene1.pdf', issue "
+    "pages 1–2, text layer, Wayback Machine capture of 24 April 2024; MH-405). 103/15: the Assembly's Cyrillic adopted "
+    "text ('/ci/…-0', "
     "'Zakon_o_izmj_i_dop_zakona_o_PIO.zip', .doc; the Latin page answers 'Stranica nije pronađena') and the gazette page "
     "posted by the Fund ('121-zakon-o-izmjenama-i-dopunama-…-broj-10315.pdf', issue pages 1–2, text layer). 111/21: the "
     "gazette page posted by the Fund ('zakon-o-izmjeni-zakona-o-penzijskom-i-invalidskom-osiguranju.pdf', page 12 of the "
@@ -108,8 +131,16 @@ NOTES = [
     "dopunama Zakona o Penzijskom rezervnom fondu RS instead. 15/22: the Assembly's adopted Latin text (DOCX) and the "
     "gazette page posted by the Fund ('zakon-o-izmjeni-zakona-o-pio.pdf', issue pages 9–10, a scan without a text layer, "
     "transcribed in rs_pension.py GAZETTE_15_22 and compared word by word only). 132/22: the Assembly's adopted Latin text "
-    "(DOCX); no gazette page found.",
-    "Where the adopted texts differ from the gazette pages, the edits follow the gazette. 103/15: 'kao i lice koje se nalazi "
+    "(DOCX) and issue page 20, one of the three pages the Health Insurance Fund of RS posts as the Zakon o izmjenama i "
+    "dopunama Zakona o obaveznom zdravstvenom osiguranju (zdravstvo-srpske.org '2022-132_dopune-ZOO.pdf', Cyrillic on "
+    "shifted code points, shifted_cyrillic.py; MH-405). The same Ministry's folder also holds pages of the issues 103/15, "
+    "111/21 and 15/22 ('Zakon-PIO-Izmjene2' to '4', not used: the Fund's copies were read in MH-393) and none of 132/22.",
+    "Where the adopted texts of the amending laws differ from their gazette pages, the edits follow the gazette. 82/13: "
+    "'…ovog zakona Vlada određuje' and 'vanrednog usklađivanja, kao i' (new čl. 85a st. 1), 'iz stava 1. ovog člana Fond "
+    "utvrđuje' (new čl. 162 st. 2), grave accents around the gazette's name in the new čl. 84a st. 3; in the "
+    "instructions, no comma after '134/11)', 'broj: „4.“ zamjenjuje se brojem: „5.“', 'novi stav 2, koji glasi' and a full "
+    "stop after every quotation. 132/22: no comma after '15/22)', 'novi stav 2, koji glasi'. "
+    "103/15: 'kao i lice koje se nalazi "
     "na redovnom školovanju, ne može' (new čl. 20; the adopted text has no comma), no comma before 'kada navrši' (čl. 42 st. "
     "3) or before 'lični koeficijent' (čl. 46 st. 3), and 'obustavlja se', 'određuje se' (new čl. 141) for 'se obustavlja', "
     "'se određuje'; in the instructions, 'Ovaj zakon objavljuje se', 'Poslije člana 153. naziv' and '156. naziv', the "
@@ -123,8 +154,9 @@ NOTES = [
     "How 82/13 was read: čl. 1 inserts 'komercijalnog' after 'nosilac' in čl. 14 and adds st. '(2)'; čl. 14, like čl. 82 "
     "and 83 (82/13 čl. 3 and 4), čl. 162 (čl. 9) and čl. 87 (103/15 čl. 9), prints its first paragraph without a number, "
     "and the amending law adds a numbered '(2)': kept so. čl. 2 changes the cross-references in čl. 34 st. 6 ('iz stava 4.' "
-    "to '5.') and st. 8 ('iz stava 6.' to '7.'). čl. 5 inserts čl. 84a; its st. 3 quotes the gazette as 'ʹSlužbenom "
-    "glasniku Republike Srpskeʹ' (prime marks, as on the Assembly's page), and a run of spaces in st. 2 is one space. čl. 6 "
+    "to '5.') and st. 8 ('iz stava 6.' to '7.'). čl. 5 inserts čl. 84a; its st. 3 quotes the gazette as '`Službenom "
+    "glasniku Republike Srpske`' (grave accents, as the gazette prints it; prime marks on the Assembly's page), and a run "
+    "of spaces in st. 2 is one space. čl. 6 "
     "replaces 'u visini' in čl. 85 st. 3 t. a)–v) by 'ne može biti niža' ('… ne može biti niža od 60%') and in t. g) by 'ne "
     "može biti niža od', and replaces st. 4. čl. 9 inserts 'po službenoj dužnosti' after 'Fond' and deletes 'za' after "
     "'način' in čl. 162 ('rokove i način vraćanja').",
@@ -139,10 +171,127 @@ NOTES = [
     "'po ovom zakonu' become 'po zakonu'. čl. 21 inserts čl. 179a (its 'ovog zakona' means 103/15; kept as printed). 111/21 "
     "replaces čl. 69, 15/22 čl. 39 (three paragraphs). 132/22 puts '(1)' before čl. 15 st. 1 ('dodaje se broj jedan u "
     "obostranoj zagradi') and adds st. 2.",
-    "Language as published: ijekavian (the base text has 'korištenje', 132/22 'korišćenje'). The chapter titles ('I OSNOVNE "
+    "Language as published: ijekavian (the gazette prints 'korišćenje' in the base text and in 132/22). The chapter titles ('I OSNOVNE "
     "ODREDBE' … 'XI PRELAZNE I ZAVRŠNE ODREDBE') are recorded as 'part' and the numbered section titles above some "
     "articles as 'section'; the articles have no titles of their own. Articles whose paragraphs the source does not number "
     "keep one entry per paragraph, cited by position ('stav 2. ovog člana').",
+]
+
+# Where the Assembly's adopted text of 134/11 words its text otherwise than the gazette page (MH-405): (article, adopted
+# words, gazette words), each in one line of the article, applied before the paragraph and item numbers are restored
+# (rs_education 'text_fixes'), so that the lines match the gazette's. The gazette's editors put the Assembly's
+# 'korištenje' and 'ovlašten' into the forms 'korišćenje' and 'ovlašćen' throughout (TEXT_FIXES_ALL_134_11) and changed
+# these words; the text follows the gazette, its misprints included ('koju je podnio uplatilaca doprinosa', čl. 16).
+TEXT_FIXES_134_11 = [
+    ("čl. 16", "koju je podnio uplatioca doprinosa", "koju je podnio uplatilaca doprinosa"),
+    ("čl. 34", "može da podnese poslodavc,", "može da podnese poslodavac,"),
+    ("čl. 37", "tačka b) i stava 2. ovog člana", "tačka b) i stavom 2. ovog člana"),
+    ("čl. 55", "bez obzira na provođenje", "bez obzira na sprovođenje"),
+    ("čl. 83", "svake godine, počev od 2013.", "svake godine, počevši od 2013."),
+    ("čl. 98", "obezbjeđuje provođenje međunarodnih", "obezbjeđuje sprovođenje međunarodnih"),
+    ("čl. 98", "u vezi sa provođenjem", "u vezi sa sprovođenjem"),
+    ("čl. 110", "godišnje lične koeficijente osiguranika,", "godišnji lični koeficijenti osiguranika,"),
+    # the adopted text runs st. 1 into st. 2 with a comma; the gazette prints two numbered paragraphs
+    ("čl. 132", "od dana nastanka invalidnosti,", "od dana nastanka invalidnosti."),
+    ("čl. 132", "kao osnova za invalidsku", "kao osnov za invalidsku"),
+    ("čl. 141", "isplata penzije se obustavlja za", "isplata penzije obustavlja se za"),
+    ("čl. 161", "nije prijavio promjene", "nije prijavilo promjene"),
+    ("čl. 163", "do trećine mesečnog iznosa", "do trećine mjesečnog iznosa"),
+    ("čl. 165", "nisu bile provedene mjere", "nisu bile sprovedene mjere"),
+    ("čl. 169", "nad radom Fonda vrši Ministarstvo", "nad radom Fonda vrše Ministarstvo"),
+    ("čl. 172", "članom 83. ovog zakona, počev od", "članom 83. ovog zakona, počevši od"),
+    ("čl. 172", "33/08, 01/09,", "33/08, 1/09,"),
+    ("čl. 175", "koji su primijenjivani na dan", "koji su primjenjivani na dan"),
+    ("čl. 177", "61 godina i osam mjeseca života", "61 godinu i osam mjeseci života"),
+    ("čl. 177", "62 godine i četiri mjeseci života", "62 godine i četiri mjeseca života"),
+    ("čl. 181", "a) listu tjelesnih", "a) lista tjelesnih"),
+    ("čl. 181", "v) listu profesionalnih", "v) lista profesionalnih"),
+    ("čl. 183", "na dan 31. decembra 1991.", "na dan 31. decembar 1991."),
+    ("čl. 184", "33/08, 01/09,", "33/08, 1/09,"),
+]
+TEXT_FIXES_ALL_134_11 = [("korišten", "korišćen", 15), ("Korišten", "Korišćen", 1), ("KORIŠTEN", "KORIŠĆEN", 1), ("ovlašten", "ovlašćen", 6)]
+
+# (article, paragraph, adopted text, gazette): where the strict comparison (case and the marks . , ; : ( ) /) finds the
+# adopted text of 134/11 worded otherwise than the gazette page (MH-405): commas added or left out (the gazette sets a
+# comma before every 'odnosno'), semicolons at the ends of the list items of čl. 110, capitals ('Komisiji', 'Upravni
+# odbor') and 'SRBiH' for 'SR BiH'; the text follows the gazette.
+STRICT_134_11 = [
+    ("čl. 2", 1, 'osiguranika odnosno', 'osiguranika, odnosno'),
+    ("čl. 12", 1, 'organizacije, koji', 'organizacije koji'),
+    ("čl. 12", 1, 'nadzora, koji', 'nadzora koji'),
+    ("čl. 18", 1, 'zakona, uplatilac', 'zakona uplatilac'),
+    ("čl. 21", 3, 'uzastopno i', 'uzastopno, i'),
+    ("čl. 30", 1, 'štetnom radnom mjestu odnosno poslu,', 'štetnom radnom mjestu, odnosno poslu,'),
+    ("čl. 30", 1, 'na radnom mjestu odnosno poslu na', 'na radnom mjestu, odnosno poslu na'),
+    ("čl. 31", 1, 'mjesto odnosno', 'mjesto, odnosno'),
+    ("čl. 31", 2, 'djelatnost, može', 'djelatnost može'),
+    ("čl. 31", 2, 'mjesto odnosno', 'mjesto, odnosno'),
+    ("čl. 34", 1, 'osnovu, rješenjem', 'osnovu rješenjem'),
+    ("čl. 34", 4, 'trajanjem, Komisija', 'trajanjem Komisija'),
+    ("čl. 34", 6, 'u komisiji imaju', 'u Komisiji imaju'),
+    ("čl. 34", 8, 'člana, ministar', 'člana ministar'),
+    ("čl. 35", 2, 'člana, poslodavac', 'člana poslodavac'),
+    ("čl. 45", 2, 'osiguranika, penzijski', 'osiguranika penzijski'),
+    ("čl. 45", 3, '. odnosno', '., odnosno'),
+    ("čl. 47", 1, 'u SR BiH,', 'u SRBiH,'),
+    ("čl. 47", 4, 'u SR BiH odnosno', 'u SRBiH, odnosno'),
+    ("čl. 49", 1, 'mjestu odnosno', 'mjestu, odnosno'),
+    ("čl. 49", 2, 'na radnom mjestu odnosno poslu iz', 'na radnom mjestu, odnosno poslu iz'),
+    ("čl. 49", 2, 'drugom radnom mjestu odnosno poslu koji', 'drugom radnom mjestu, odnosno poslu koji'),
+    ("čl. 49", 2, 'spremi odnosno', 'spremi, odnosno'),
+    ("čl. 49", 3, 'mjestu odnosno', 'mjestu, odnosno'),
+    ("čl. 49", 3, 'mjesto odnosno', 'mjesto, odnosno'),
+    ("čl. 49", 3, 'odgovara njegovoj stručnoj spremi odnosno radnoj sposobnosti stečenoj', 'odgovara njegovoj stručnoj spremi, odnosno radnoj sposobnosti stečenoj'),
+    ("čl. 49", 3, 'odgovaraju njegovoj stručnoj spremi odnosno radnoj sposobnosti stečenoj', 'odgovaraju njegovoj stručnoj spremi, odnosno radnoj sposobnosti stečenoj'),
+    ("čl. 49", 5, 'djelatnosti odnosno', 'djelatnosti, odnosno'),
+    ("čl. 50", 1, 'osiguranika, prouzrokovana', 'osiguranika prouzrokovana'),
+    ("čl. 53", 1, 'mjestima odnosno', 'mjestima, odnosno'),
+    ("čl. 53", 2, 'profesionalnim, utvrđuje', 'profesionalnim utvrđuje'),
+    ("čl. 53", 2, 'ministar uz', 'ministar, uz'),
+    ("čl. 55", 3, 'osiguranika, može', 'osiguranika može'),
+    ("čl. 65", 1, 'bolešću a', 'bolešću, a'),
+    ("čl. 67", 1, 'mjesec, lični', 'mjesec lični'),
+    ("čl. 70", 1, 'udovica odnosno', 'udovica, odnosno'),
+    ("čl. 72", 8, 'života, ako', 'života ako'),
+    ("čl. 74", 2, 'života, dijete', 'života dijete'),
+    ("čl. 74", 5, 'života a', 'života, a'),
+    ("čl. 74", 5, 'osiguranika odnosno', 'osiguranika, odnosno'),
+    ("čl. 74", 5, 'osiguranik odnosno', 'osiguranik, odnosno'),
+    ("čl. 75", 1, 'osiguranik odnosno', 'osiguranik, odnosno'),
+    ("čl. 76", 1, 'osiguranika odnosno', 'osiguranika, odnosno'),
+    ("čl. 96", 1, 'zakonu ali', 'zakonu, ali'),
+    ("čl. 99", 1, 'poslova, Fond', 'poslova Fond'),
+    ("čl. 100", 1, 'su upravni odbor', 'su Upravni odbor'),
+    ("čl. 101", 2, 'članova koje', 'članova, koje'),
+    ("čl. 110", 1, '),\nb', ');\nb'),
+    ("čl. 110", 1, 'platama odnosno', 'platama, odnosno'),
+    ("čl. 110", 1, 'plata odnosno', 'plata, odnosno'),
+    ("čl. 110", 1, 'prava,\nv', 'prava;\nv'),
+    ("čl. 110", 1, 'radom,\ng', 'radom;\ng'),
+    ("čl. 110", 1, '),\nd', ');\nd'),
+    ("čl. 111", 1, 'šifara koji', 'šifara, koji'),
+    ("čl. 115", 2, 'evidenciju a', 'evidenciju, a'),
+    ("čl. 126", 3, 'staža, u', 'staža u'),
+    ("čl. 139", 1, 'Republici odnosno', 'Republici, odnosno'),
+    ("čl. 140", 1, 'korišćenje odnosno', 'korišćenje, odnosno'),
+    ("čl. 142", 2, 'plate odnosno', 'plate, odnosno'),
+    ("čl. 144", 1, 'zakona, novi', 'zakona novi'),
+    ("čl. 146", 1, 'osiguranja, prestaju', 'osiguranja prestaju'),
+    ("čl. 149", 1, 'osiguranika odnosno', 'osiguranika, odnosno'),
+    ("čl. 150", 2, 'člana, koja', 'člana koja'),
+    ("čl. 150", 2, 'penziju, ima', 'penziju ima'),
+    ("čl. 151", 1, 'života, koji', 'života koji'),
+    ("čl. 151", 2, 'člana, koji', 'člana koji'),
+    ("čl. 151", 2, 'penziju, ima', 'penziju ima'),
+    ("čl. 161", 1, 'neistiniti odnosno', 'neistiniti, odnosno'),
+    ("čl. 162", 1, 'primanja u', 'primanja, u'),
+    ("čl. 169", 4, 'inspektor, za', 'inspektor za'),
+    ("čl. 171", 2, 'člana, novčanom', 'člana novčanom'),
+    ("čl. 172", 1, 'osiguranja, koji', 'osiguranja koji'),
+    ("čl. 172", 1, 'zakona, ta', 'zakona ta'),
+    ("čl. 172", 2, 'snagu, usklađuje', 'snagu usklađuje'),
+    ("čl. 176", 1, 'osiguranja, novi', 'osiguranja novi'),
+    ("čl. 183", 1, 'Republike kojom', 'Republike, kojom'),
 ]
 
 ACTS = [
@@ -157,10 +306,21 @@ ACTS = [
         "base": {"act": "134/11", "url": ASSEMBLY + "Zakon_o_PIO_6.zip", "file": "Zakon_o_PIO_6.zip"},
         "title_above": True,
         "labels_from_gazette": True,
-        "base_copy": "the Fund's Cyrillic copy",   # the legacy .doc keeps paragraph and item numbers as Word list numbering
+        "label_loose": True,   # the gazette's commas differ from the adopted text's (MH-405)
         "gazette_pages": {
-            "134/11": {"url": WAYBACK + "20260119020500id_/" + FUND + "268_zakon-o-pio.pdf", "file": "SG_134-11.pdf",
-                       "start": "ЗАКОН\nО ПЕНЗИЈСКОМ И ИНВАЛИДСКОМ ОСИГУРАЊУ", "end": "Број: 01-2078/11"},
+            # the Ministry of Labour and Veterans' and Disabled Persons' Protection's copy of the issue's pages 1–17 (vladars.net
+            # 'PAO/Documents/Zakon-PIO.pdf', read from the Wayback Machine, MH-405): spaces at every hyphenation point
+            "134/11": {"url": WAYBACK + "20240413001446id_/" + MINISTRY + "Zakon-PIO.pdf", "file": "SG_134-11.pdf",
+                       "syllable_spaces": True,
+                       "start": "ЗАКОН\nО ПЕНЗИЈСКОМ И ИНВАЛИДСКОМ ОСИГУРАЊУ", "end": "Број: 01-2078/11",
+                       # the masthead of the issue's first page, read inside čl. 9
+                       "drop": [("ЈУ Службени гласник Републике Српске, Бања Лука", "српског народа")],
+                       # čl. 78 st. 2: the hyphen of 'узрочно-посљедично' falls at a line end, and the line join drops it
+                       "misprints": [("узрочнопосљедично", "узрочно-посљедично")]},
+            # the same Ministry's copy of the issue's pages 1–2 (MH-405); the masthead of page 1 falls after čl. 8
+            "82/13": {"url": WAYBACK + "20240424193511id_/" + MINISTRY + "Zakon-PIO-Izmjene1.pdf", "file": "SG_82-13.pdf",
+                      "start": "Члан 1.\nУ Закону о пензијском", "end": "Број: 01-1992/13",
+                      "drop": [("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ Језик", "Број 82 24.09.2013.")]},
             "103/15": {"url": WAYBACK + "20260119030659id_/" + FUND + "121-zakon-o-izm%D1%98enama-i-dopunama-zakona-o-"
                               "penzi%D1%98skom-i-invalidskom-osiguranju-sluzbeni-glasnik-republike-srpske-bro%D1%98-10315.pdf",
                        "file": "SG_103-15.pdf",
@@ -174,10 +334,31 @@ ACTS = [
             "15/22": {"url": WAYBACK + "20260119020221id_/" + FUND + "zakon-o-izm%D1%98eni-zakona-o-pio.pdf",
                       "file": "SG_15-22.pdf", "transcription": GAZETTE_15_22,
                       "start": "ЗАКОН\nО ИЗМЈЕНИ ЗАКОНА О ПЕНЗИЈСКОМ", "end": "Број: 02/1-021-124/22"},
+            # three pages of the issue that the Health Insurance Fund of RS posts as the Zakon o izmjenama i dopunama Zakona o
+            # obaveznom zdravstvenom osiguranju (zdravstvo-srpske.org '2022-132_dopune-ZOO.pdf', rs_health_insurance.py); this
+            # law stands before it, on the issue's page 20 (MH-405)
+            "132/22": {"url": HEALTH_FUND + "2025/12/2022-132_dopune-ZOO.pdf", "file": "SG_132-22.pdf",
+                       "decode": "shifted_cyrillic",
+                       "start": "ЗАКОН\nО ДОПУНИ ЗАКОНА О ПЕНЗИЈСКОМ", "end": "Број: 02/1-021-1293/22"},
         },
         "amendments": [
             {"act": "82/13", "url": LIST + "zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
-             "file": "82-13.html", "start": "Član 1.\nU Zakonu o penzijskom", "end": "Broj: 01-1992/13"},
+             "file": "82-13.html", "start": "Član 1.\nU Zakonu o penzijskom", "end": "Broj: 01-1992/13",
+             "compare": True, "strict": True,
+             # the new čl. 84a st. 3 quotes the gazette's name between grave accents (U+0060) in the gazette, between
+             # prime marks (U+02B9) on the Assembly's page
+             "gazette_wording": [("ʹSlužbenom glasniku Republike Srpskeʹ", "`Službenom glasniku Republike Srpske`"),
+                                 # the last six: the strict comparison (MH-405)
+                                 ("broj 134/11), u članu 14.", "broj 134/11) u članu 14."),
+                                 ("u stavu 6. broj „4.“ zamjenjuje se brojem „5.“, a u stavu 8. broj „6.“ zamjenjuje se brojem "
+                                  "„7.“", "u stavu 6. broj: „4.“ zamjenjuje se brojem: „5.“, a u stavu 8. broj: „6.“ zamjenjuje "
+                                  "se brojem: „7.“"),
+                                 ("st. 2. i 3. ovog zakona, Vlada određuje", "st. 2. i 3. ovog zakona Vlada određuje"),
+                                 ("vanrednog usklađivanja kao i iznosa", "vanrednog usklađivanja, kao i iznosa"),
+                                 ("iz stava 1. ovog člana, Fond utvrđuje", "iz stava 1. ovog člana Fond utvrđuje")],
+             # the gazette's house style, as for 103/15: "dodaje se novi stav 2, koji glasi:" and a full stop after every
+             # quotation ("… osiguranja.”.")
+             "gazette_wording_all": [(". koji glasi", ", koji glasi", 7), (".“\n", ".“.\n", 8)]},
             {"act": "103/15", "url": ASSEMBLY + "Zakon_o_izmj_i_dop_zakona_o_PIO.zip", "file": "Zakon_o_izmj_i_dop_zakona_o_PIO.zip",
              "end": "Број: 02/1-021-1522/15", "compare": True, "strict": True,
              "gazette_wording": [("том кориснику се обуставља", "том кориснику обуставља се"),
@@ -198,7 +379,12 @@ ACTS = [
              "end": "Broj: 02/1-021-124/22", "compare": True,
              "gazette_wording": [("111/21), član 39.", "111/21) član 39.")]},
             {"act": "132/22", "url": ASSEMBLY + "lat%20Zakon%20o%20dopuni%20Zakona%20o%20PIO_la.zip",
-             "file": "lat_Zakon_o_dopuni_Zakona_o_PIO_la.zip", "end": "Broj: 02/1-021-1293/22"},
+             "file": "lat_Zakon_o_dopuni_Zakona_o_PIO_la.zip", "end": "Broj: 02/1-021-1293/22",
+             "compare": True, "strict": True,
+             # the strict comparison with the gazette page (MH-405); the gazette closes the new st. 2 with '”.' (…
+             # doprinos”.), the adopted text with '.“': the paragraph ends with a full stop, as for 111/21 and 15/22
+             "gazette_wording": [("i 15/22), u članu 15.", "i 15/22) u članu 15."),
+                                 ("dodaje se novi stav 2. koji glasi", "dodaje se novi stav 2, koji glasi")]},
         ],
         # articles a decision of the Constitutional Court of RS found unconstitutional as a whole: the operative sentence,
         # verbatim from the decision on ustavnisud.org, recorded in meta.json 'repealed'
@@ -212,7 +398,9 @@ ACTS = [
                          "glasnik Republike Srpske“ br. 134/11, 82/13, 96/13 - Odluka Ustavnog suda RS, 103/15, 111/21, 15/22, "
                          "132/22 i 43/23 - Odluka Ustavnog suda RS) nisu u saglasnosti sa Ustavom Republike Srpske."},
         ],
-        "corrections": [],
+        "text_fixes": TEXT_FIXES_134_11,
+        "text_fixes_all": TEXT_FIXES_ALL_134_11,
+        "corrections": rs_education.gazette_corrections(STRICT_134_11),
         "notes": NOTES,
         "recipe": "rs_pension.py",
         "other_urls": [
