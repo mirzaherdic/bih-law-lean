@@ -31,6 +31,8 @@ Sources:
   MH-419 adds the RS land register procedure rulebook (YU Cyrillic font, act "yu_cyrillic"), the rulebook on the
   cadastre of utility lines and the one on cadastral classification (subscripts, act "subscripts"), and the act options
   "splits" (a title run into the text) and "layout" (split_articles options such as title_below).
+  MH-430 adds three RS acts printed partly or wholly as scans (act "read": read_scanned): the text layer of the PDF pages
+  act["text_pages"], then the hand transcription act["transcription"] in scripts/corpus/transcribed/ (format of MH-416).
 
 Forms and annexes printed after an act's signature (obrasci, prilozi) are not ingested; each act's notes say so.
 --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
@@ -72,6 +74,10 @@ RS_TOC_2002 = ("Amendments: the act lists of Službeni glasnik Republike Srpske 
                "072; 2004/079; 2006/048, 055, 080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; "
                "2010/045, 048, 051, 130 and the 2011–2026 issues named in MH-136's notes list no act and their PDFs were not "
                "conclusive) list {}.")
+RS_TOC_1996 = ("Amendments: the act lists of Službeni glasnik Republike Srpske 1996–2002 (gazette_toc.py --gazette rs --from 1996 "
+               "--to 2002 --match \"ULOZENIH UGOVORA\" --match \"UPISNIKA TESTAMENATA\", read 2026-12-16, MH-430; 349 issues, of "
+               "which 100 list no act and their PDFs were not conclusive, among them 2001/046, 049–053, 057–060, 065–067, 069, "
+               "070 after this rulebook's issue) and MH-419's scan of 2002–2026 (" + "--match \"ULOZENIH UGOVORA\"" + ") list {}.")
 BD_SOURCE = ("Text: the Judicial Commission of Brčko District's PDF as posted on the judicial portal ({}, download "
              "named in source_urls, read 2026-12-16; the Commission's list of bylaws is " + PKBD_LIST + "): the text as "
              "adopted and signed, with the Commission's letterhead, not a gazette page. The Commission posts a Latin "
@@ -207,9 +213,53 @@ def cut(act: dict, lines: list[str]) -> list[str]:
 lb.cut = cut
 
 
+def transcribed_lines(name: str) -> list[str]:
+    """The lines of a hand transcription in scripts/corpus/transcribed/ (format in the file's header, as for MH-416):
+    comment and page lines left out, '+CONT+ ' lines appended to the line above. A file with an uncertain reading
+    ([[x]]) is refused: none of this recipe's scans needed one, and a note would have to name it (MH-430)."""
+    lines: list[str] = []
+    for line in (HERE / "transcribed" / name).read_text(encoding="utf8").split("\n"):
+        if not line.strip() or line.startswith("#") or line.startswith("=== str. "):
+            continue
+        if "[[" in line:
+            raise SystemExit(f"{name}: uncertain reading in {line[:60]!r}; name it in the act's notes first")
+        if line.startswith("+CONT+ "):
+            lines[-1] += " " + line[len("+CONT+ "):]
+        else:
+            lines.append(line)
+    return lines
+
+
+def pages_pdf(raw: bytes, pages: list[int]) -> bytes:
+    """A PDF of the given pages (1-based) of `raw`, so that only the pages with a text layer are read."""
+    with contextlib.redirect_stderr(io.StringIO()):
+        reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
+        writer = pdf_text.pypdf.PdfWriter()
+        for n in pages:
+            writer.add_page(reader.pages[n - 1])
+        out = io.BytesIO()
+        writer.write(out)
+    return out.getvalue()
+
+
+def read_scanned(act: dict, offline: bool) -> list[str]:
+    """act["read"] for an act printed partly or wholly as a scan (MH-430): the text layer of the PDF pages
+    act["text_pages"] (none: the whole act is scanned), read as text_lines reads them, then the hand transcription
+    act["transcription"] of the scanned pages that follow."""
+    raw = source(act, offline)
+    lines = text_lines(act, pages_pdf(raw, act["text_pages"])) if act.get("text_pages") else []
+    return lines + transcribed_lines(act["transcription"])
+
+
 # The Cantonal Court in Livno posts the gazette pages of the FBiH land register rulebook and its amendments (MH-419)
 LIVNO2 = "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/"
 LIVNO_PAGE = "https://ksud-livno.pravosudje.ba/vstvfo/B/10/article/156349"
+POSLOVNE = ("147_1. Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда са "
+            "измјенама.pdf")
+STAMBENE = ("146_1. Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова са измјенама и "
+            "допунама.pdf")
+# The Notary Chamber of RS's WordPress uploads; the server answers only a browser User-Agent (fetch_act.USER_AGENT)
+NOTARRS = "https://notarrs.com/wp-content/uploads/"
 VODOVI = "139_1. Правилник о начину оснивања и одржавања катастра водова са измјенама и допунама.pdf"
 
 ACTS = [
@@ -675,6 +725,149 @@ ACTS = [
             "writes 'nositelja', 'stavak'); 6/22 čl. 13 st. 1 '(1)Ukoliko' and 'uslijediti će'; 101/23 čl. 41c st. 2 "
             "'putem.Zemljišnoknjižni' without a space; čl. 41 of 5/03 'katastarskom¸ uredu' with a stray cedilla; "
             "10/07 writes 'relevatnim' in čl. 41a st. 4. The division titles 'Prvi dio: Opće odredbe' … are the parts.",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-"
+                "prostorija-i-garaza",
+        "title": "Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда, пословних "
+                 "просторија и гаража",
+        "gazette": "Službeni glasnik Republike Srpske 60/05, 29/18",
+        "url": rugipp(POSLOVNE),
+        "read": read_scanned,
+        "yu_cyrillic": True,
+        "text_pages": [1],
+        "layout": {"line_paragraphs": True},
+        "corrections": [(" Четвртак, 23. јун 2005. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ Број 60 - Страна 17", "",
+                         "the running header of gazette p. 17, which the text layer puts after the last line of čl. 7")],
+        "transcription": "rs-pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-60-05-str-18.txt",
+        "start": "На основу члана 112. Закона о административној служби у управи Републике Српске",
+        "end": "Број: 01-052-110/05",
+        "amendments": [
+            {"act": "29/18", "file": "source.pdf", "url": rugipp(POSLOVNE),
+             "start": "На основу члана 18. став 2. Закона о приватизацији пословних зграда, пословних просторија и гаража "
+                      "(“Службени гласник Републике Српске”, бр. 98/04, 71/10",
+             "end": "Број: 21.01/052-230/18"},
+        ],
+        "notes": [
+            "Bylaw of the director of the Republic Administration for Geodetic and Property Affairs of RS under the Zakon o "
+            "administrativnoj službi u upravi Republike Srpske čl. 112 (16/02, 62/02, 38/03) and the Zakon o privatizaciji "
+            "poslovnih zgrada, poslovnih prostorija i garaža čl. 18 st. 2 (98/04; neither law is in corpus/). Službeni "
+            "glasnik Republike Srpske 60/05 (23. 6. 2005), pp. 17–18; signed 26. 5. 2005 (acting director); in force on "
+            "the eighth day after publication (čl. 13).",
+            RS_SOURCE.replace("The PDF has a text layer", "PDF p. 1 (gazette p. 17) has a text layer") + " The PDF holds "
+            "p. 17 (čl. 1–7, text layer in the YU Cyrillic font 'CirTimes', read with yu_font.cyrillic_paragraphs as for "
+            "the land register rulebook, MH-419), p. 18 (čl. 8–13, the signature and Прилог 1–2) as a JPEG scan with no "
+            "text layer, the forms Прилог 2–5 as scans (pp. 3–5) and the amending rulebook 29/18 with a text layer (p. 6). "
+            "Only PDF p. 1 is read from the text layer (read_scanned, act \"text_pages\"); p. 18 was transcribed by hand from "
+            "pdf.js renderings of the scan, each column zoomed, and proofread a second time against them "
+            "(scripts/corpus/transcribed/" + "rs-pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-60-05-str-18.txt"
+            ", one line per paragraph or title; MH-430). The transcribed part is not machine-checked: the scan has no text.",
+            "Amended by the Правилник о измјени и допуни Правилника о успостављању и вођењу Књиге уложених уговора о "
+            "продаји пословних зграда, пословних просторија и гаража, Službeni glasnik Republike Srpske 29/18 (4. 4. 2018, "
+            "p. 19; signed 26. 3. 2018 with the consent of the Government; under the same law's čl. 18 st. 2 as amended "
+            "(98/04, 71/10, 30/12, 67/13) and the Zakon o republičkoj upravi čl. 89 st. 2; in force on the eighth day "
+            "after publication, its čl. 3): čl. 1 inserts čl. 1a (a garage includes a clearly bounded parking place in a "
+            "building), čl. 2 replaces čl. 4 st. 2 tač. 4 and st. 3 and 4; applied here. 29/18 prints the new article "
+            "'Члан 1а.' with a Cyrillic letter; the id is čl. 1a. The new tač. 4 is quoted without a closing full stop "
+            "('… премјер и катастар непокретности Републике Српске”.'), kept so.",
+            RS_TOC_2002.format("the rulebook (60/05), the amending rulebook 29/18 (Government consent 26/18) and no other "
+                               "act under this title"),
+            "Forms not ingested: Прилог број 1 (the book's cover) and 2 (the sheet of a deposited contract), printed under "
+            "the signature on p. 18, and Прилог број 3–5 (the floor plan, the alphabetical list of buyers and the extract "
+            "from the book; čl. 4 st. 3, čl. 5, čl. 10), PDF pp. 3–5.",
+            "Kept as published: 'Књига уложених уговора' is written with a capital К in čl. 1–3, 9, 10 and 11 and with a "
+            "small one in čl. 4 st. 1 and čl. 5 ('књигу уложених уговора', 'књига уложених уговора'); čl. 4 st. 3 and 4 "
+            "(as replaced by 29/18) speak of 'подручна јединица' with a small letter, as defined in čl. 2 st. 2.",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova",
+        "title": "Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова",
+        "gazette": "Službeni glasnik Republike Srpske 45/01, 6/02",
+        "url": rugipp(STAMBENE),
+        "read": read_scanned,
+        "yu_cyrillic": True,
+        "layout": {"line_paragraphs": True},
+        "transcription": "rs-pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova-45-01.txt",
+        "start": "На основу члана 67. Закона о приватизацији државних станова („Службени",
+        "end": "Број: 03-952-113/01",
+        "amendments": [
+            {"act": "6/02", "file": "source.pdf", "url": rugipp(STAMBENE),
+             "start": "На основу члана 67. Закона о приватизацији државних станова (“Службени",
+             "end": "Број: 01-952-3/02"},
+        ],
+        "notes": [
+            "Bylaw of the director of the Republic Administration for Geodetic and Property Affairs of RS under the Zakon o "
+            "privatizaciji državnih stanova čl. 67 (11/00, 18/01, 35/01; not in corpus/). Službeni glasnik Republike Srpske "
+            "45/01 (18. 9. 2001), p. 942 (the forms on pp. 943–944); signed 7. 9. 2001; in force on the day of "
+            "publication (čl. 11). The gazette number and date are those of the scan's running header ('Страна 942 - Број "
+            "45 … Уторак, 18. септембар 2001.') and agree with the act list of issue 45/2001.",
+            "Text: RUGIPP's PDF '" + STAMBENE + "' (" + RUGIPP_LIST + ", read 2026-12-16). PDF pp. 1–3 are the gazette "
+            "pages 942–944 of 45/01 as a 300 dpi bilevel scan (35 image strips a page, no text layer); p. 4 is the "
+            "amending rulebook 6/02 (gazette p. 5 of issue 6/02) with a text layer in the YU Cyrillic font 'CirTimes', read "
+            "with yu_font.cyrillic_paragraphs; p. 5 is blank. The rulebook (the lower half of the left column of p. 942 "
+            "and its right column) was transcribed by hand from pdf.js renderings, each column zoomed four times, and "
+            "proofread a second time against them (scripts/corpus/transcribed/rs-pravilnik-o-vodjenju-knjige-ulozenih-"
+            "ugovora-o-otkupu-stambenih-zgrada-i-stanova-45-01.txt, one line per paragraph, list item or title; MH-430); it "
+            "is not machine-checked, the scan has no text. The upper part of the left column of p. 942 is the end of "
+            "another act (the form of an inspector's identity card), not read.",
+            "Amended by the Правилник о изменама и допунама Правилника о вођењу Књиге уложених уговора о откупу стамбених "
+            "зграда и станова, Službeni glasnik Republike Srpske 6/02 (11. 2. 2002, p. 5; signed 6. 2. 2002; in force on the "
+            "day of publication, its čl. 3): čl. 1 deletes čl. 4 st. 2 tač. 2 (proof that the building or flat is not "
+            "entered in the land register), čl. 2 inserts čl. 10a (other owners may enter their buildings and flats, with "
+            "that proof) and čl. 10b (the book may be kept by computer); applied here. The deleted point is removed and "
+            "tač. 3 keeps its number, as 6/02 renumbers nothing; čl. 4 st. 5 still names 'ст. 1, 2. и 3.' (the "
+            "paragraphs). 6/02 prints 'Члан 10а.' and 'Члан 10б.' with Cyrillic letters; the ids are čl. 10a and 10b.",
+            RS_TOC_1996.format("the rulebook (45/01), the amending rulebook 6/02 and no other act under this title; 29/97 "
+                               "lists an Упутство о вођењу књиге уложених уговора о откупу стамбених зграда и станова of the "
+                               "same Administration, which this rulebook does not name or repeal (not read)"),
+            "Forms not ingested: прилог бр. 1–5 (the book's cover, the sheet of a deposited contract, the floor plan, the "
+            "alphabetical list of buyers and the extract; čl. 2 st. 3, čl. 3, čl. 4 st. 3, čl. 5, čl. 10), PDF pp. 2–3.",
+            "Kept as published: the ekavian forms of 2001–2002 ('захтев', 'оверен', 'следећи', 'промена'); 'књига уложених "
+            "уговора' with a small к in the base text and a capital К in čl. 10 and in 6/02; čl. 4 st. 4 refers to "
+            "'претходног става' (st. 3, the floor plan); čl. 9 lets the book 'престаје важити' once the real property "
+            "cadastre is established.",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata",
+        "title": "Одлука о висини накнаде за вођење Уписника тестамената",
+        "gazette": "Službeni glasnik Republike Srpske 35/26",
+        "url": NOTARRS + "2026/05/ODLUKA-UT-2026-22052026125730.pdf",
+        "read": read_scanned,
+        "layout": {"line_paragraphs": True},
+        "transcription": "rs-odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata-35-26.txt",
+        "start": "На основу члана 23. став 1. тачка 12. и члана 50. став 1. тачка 26. Статута Нотарске коморе",
+        "end": "Број: 1036/2026",
+        "notes": [
+            "Decision of the Managing Board (Управни одбор) of the Notary Chamber of RS under the Statute of the Notary "
+            "Chamber (Službeni glasnik Republike Srpske 83/23) čl. 23 st. 1 tač. 12 and čl. 50 st. 1 tač. 26 and the "
+            "Правилник о вођењу уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима (6/26) čl. 15 st. 2 "
+            "('Накнаду, као и обвезнике плаћања накнаде из става 1. овог члана, утврђује се одлуком Коморе'), adopted at "
+            "its session of 20. 4. 2026, signed 21. 4. 2026 (Број: 1036/2026). Službeni glasnik Republike Srpske 35/26 (27. "
+            "4. 2026), p. 23; in force on the eighth day after publication (čl. 6). Its čl. 5 repeals the decision of the "
+            "same title of 19. 7. 2023 (broj 1805/2023; 68/23 by the act lists).",
+            "Why it is here: the Pravilnik 6/26 it implements is the Minister of Justice's, made under the Zakon o "
+            "vanparničnom postupku (RS) čl. 207 st. 3 (36/09, 91/16, 16/23, 27/24) and the Zakon o republičkoj upravi čl. "
+            "76 st. 2 (read on the gazette scan of 6/26 the Notary Chamber posts, notarrs.com 'PRAVILNIK-TESTAMENTI-"
+            "29012026092928.pdf'), not under the notaries law as MH-419 had noted: the register of wills serves the "
+            "inheritance procedure (čl. 1 tač. 3, čl. 3: a request 'у једном оставинском поступку'). It is taken as an "
+            "inheritance bylaw. Neither the Zakon o vanparničnom postupku nor the Pravilnik 6/26 is in corpus/.",
+            "Text: the Notary Chamber's PDF (notarrs.com, WordPress uploads; the server answers only a browser "
+            "User-Agent; read 2026-12-16): a one-page scan of gazette p. 23 of 35/26 (a CCITT fax image, no text layer). "
+            "The decision fills the right column; the left column and the foot of the page hold other acts. It was "
+            "transcribed by hand from pdf.js renderings, zoomed four times (the account number six times), and proofread a "
+            "second time against them (scripts/corpus/transcribed/rs-odluka-o-visini-naknade-za-vodjenje-upisnika-"
+            "testamenata-35-26.txt; MH-430); it is not machine-checked, the scan has no text.",
+            "Amendments: the act lists of Službeni glasnik Republike Srpske 2002–2026 (MH-419's scan, --match TESTAMENAT, "
+            "read 2026-12-16) list decisions of this title in 11/17, 68/23 and 35/26 and no act amending 35/26.",
+            "Kept as published: čl. 1 lists five services and čl. 2 prices four of them (20,00 KM), čl. 3 the fifth, the "
+            "answer to a request in a probate procedure (10,00 KM); čl. 2 names 'враћања једног тестамента' where čl. 1 "
+            "tač. 2 says 'упис враћања'. 'Брчко Дистрикту БиХ' (čl. 4) with a capital Д.",
         ],
     },
 ]
