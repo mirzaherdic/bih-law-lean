@@ -34,7 +34,11 @@ Kept explicit:
   a final decision on an internal transfer taken under the Pravilnik, which the employee says breaches
   a right from employment (čl. 83 st. 4). Situation type restrictions, the same for every norm: the
   parties have not entrusted the dispute to arbitration (čl. 84 st. 1); neither the year from delivery
-  nor the year from adoption contains a 29 February, so "jedne godine" is 365 days exactly.
+  nor the year from adoption contains a 29 February, so "jedne godine" is 365 days exactly; and for an
+  employee of a public enterprise or another body of čl. 1 st. 2 tač. c of the law (Pravilnik čl. 2
+  st. 1 tač. c), no other law provides otherwise ("ako drugim zakonom nije drugačije određeno"). The
+  last restriction was added after the comparison with the existing modules (MH-378 note): the fresh
+  encoding had taken in tač. c without its condition.
 * two measures, in calendar days: days from the delivery of the final decision to the filing, and days
   from its adoption to the filing. Reading: the law's "dostava odluke kojom je povrijeđeno njegovo
   pravo" and the Pravilnik's "prijem konačne odluke" are the same day (delivery is receipt), and for a
@@ -53,7 +57,8 @@ Kept explicit:
   tužbe pred Sudom Bosne i Hercegovine nastupa u roku jedne godine od dana dostave odluke") is not
   an exception to čl. 13: it repeats the law's year for the decision of čl. 7 and is not encoded (a
   collision of čl. 7 st. 4 with čl. 13 st. 2 within the Pravilnik turns on whether "konačne odluke"
-  makes čl. 13 the special rule; not this finding).
+  makes čl. 13 the special rule; not this finding: it is BIH-0044, rejected with a `Settled` theorem,
+  as the comparison after this module was written showed).
 * priority data: law against bylaw; čl. 7 of the law is the law's own statement that the bylaw may not
   lessen rights, it is not a clause by which either norm yields, so no `yields` is set.
 * a **constraint between measures** the grid cannot take: a decision is delivered on or after the day
