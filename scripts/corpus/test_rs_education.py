@@ -158,6 +158,16 @@ class ChecksTest(unittest.TestCase):
         self.assertEqual(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Научнонаставна зва ња."), [])
         self.assertEqual(len(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Наставна звања.")), 1)
 
+    def test_strict_differences_see_case_and_punctuation(self):
+        articles = [{"article": "čl. 1", "part": "GLAVA I - LJUDSKA PRAVA", "heading": "Naslov",
+                     "paragraphs": ["(1) Centar i Komisija, naučno-nastavna zvanja."]}]
+        same = "ЗАКОН ГЛАВА I ЉУДСКА ПРАВА Наслов Члан 1. (1) Центар и Комисија, научнонаставна зва ња."
+        self.assertEqual(rs_education.differences(articles, "Zakon", same, strict=True), [])
+        self.assertEqual(rs_education.differences(articles, "Zakon", same.replace("Комисија,", "комисија;")), [])
+        left = rs_education.differences(articles, "Zakon", same.replace("Комисија,", "комисија;"), strict=True)
+        self.assertEqual(len(left), 1)
+        self.assertTrue(left[0].startswith("čl. 1: Komisija , ") and "gazette: komisija ; " in left[0], left)
+
 
 class GazetteTextTest(unittest.TestCase):
     def test_transcription(self):

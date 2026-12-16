@@ -1083,7 +1083,7 @@ The law distinguishes the list each obliged entity draws up under FIU and superv
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **38** · reference to a deleted provision: **7** · repeated word: **6**
+Total: broken reference to another act: **1** · broken internal reference: **42** · reference to a deleted provision: **7** · repeated word: **7**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1216,6 +1216,16 @@ broken internal reference: 2
 
 - LINT-00040 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 2. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00040`
 - LINT-00041 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 3. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00041`
+
+### corpus/rs/zakon-o-zdravstvenoj-zastiti
+
+broken internal reference: 4 · repeated word: 1
+
+- LINT-00053 (probable, broken internal reference) čl. 216: “(član 110. stav 3)” → čl. 110 st. 3. rs/zakon-o-zdravstvenoj-zastiti čl. 110 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00053`
+- LINT-00054 (probable, broken internal reference) čl. 226: “(član 111. stav 3)” → čl. 111 st. 3. rs/zakon-o-zdravstvenoj-zastiti čl. 111 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00054`
+- LINT-00055 (probable, broken internal reference) čl. 226: “(član 157. stav 13)” → čl. 157 st. 13. rs/zakon-o-zdravstvenoj-zastiti čl. 157 has 12 paragraph(s) (numbered 1 to 12). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00055`
+- LINT-00056 (probable, broken internal reference) čl. 226a: “(član 175. stav 11)” → čl. 175 st. 11. rs/zakon-o-zdravstvenoj-zastiti čl. 175 has 10 paragraph(s) (numbered 1 to 10). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00056`
+- LINT-00057 (certain, repeated word) čl. 203: “donosi donosi”. 'donosi donosi' in čl. 203 st. 12, the same word twice in a row. Checked: the gazette page of Službeni glasnik Republike Srpske 57/22 prints 'уз сагласност министра, доноси доноси Правилник о поступку акредитације' (Health Insurance Fund of RS, '2022-057_Zakon-o-ZdrZastiti.pdf', read in MH-342). Lean: `BihLaw.Lint.Generated.RsZakonOZdravstvenojZastiti.lint_00057`
 
 ### corpus/state/izborni-zakon-bosne-i-hercegovine
 
