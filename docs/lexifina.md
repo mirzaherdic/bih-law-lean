@@ -52,10 +52,10 @@ How the code is taken:
 - Vendored files live in `vendor/lexifina/` under their upstream module names (`Logic.Kernel.*`,
   namespace `Logic`), so upstream `import` lines work unchanged and each file can be diffed against
   the pinned commit. Lake library `Logic` (`srcDir := "vendor/lexifina"`, every submodule of `Logic`).
-- `BihLaw` does **not** import `Logic`. `BihLaw.Core` and `BihLaw.Defeasible` stay the proof base of
+- `BihLaw.Core` and `BihLaw.Defeasible` do **not** import `Logic` and stay the proof base of
   findings; a finding is certified only by its `GenuineConflict` theorems and the cross-check, never
-  by a Lexifina structure alone. Code that bridges the two belongs to the issue that needs it
-  (MH-348 first), in BiH's own modules.
+  by a Lexifina structure alone. Code that bridges the two lives in BiH's own modules: since MH-348,
+  `BihLaw.Search` imports `Logic.Kernel.Search` (see "Finite-case search" below).
 - `vendor/LexifinaCompat.lean` (library `LexifinaCompat`) imports `BihLaw` and `Logic.Kernel.Law`
   together, so a name clash or toolchain break fails `lake build`. Its example is fictional (two rules
   giving 8 and 15 days, and a one-rule repaired control) and says nothing about any BiH law.
@@ -71,14 +71,36 @@ How the code is taken:
 |---|---|---|---|
 | `vendor/lexifina/Logic/Kernel/Law.lean` | `Logic/Kernel/Law.lean` | `22a9c79f381c4bec879db00cd78444429e1cca63` | none (byte-identical) |
 | `vendor/lexifina/LICENSE` | `LICENSE` | `0e259d42c996742e9e3cba14c677129b2c1b6311` | none |
+| `vendor/lexifina/Logic/Kernel/Search.lean` | `Logic/Kernel/Search.lean` | upstream `41d839a797f62119037e05733b74e438fde34b49`, here `930889f8a052d85d72dfd188f43ce0ce1bcdc068` | adapted (MH-348): `List.mem_map_of_mem _` (3 calls on 2 lines), `List.not_mem_nil _` (2 lines); nothing else |
 
-Check: `git hash-object <file>` equals the blob above, and upstream
+Check: `git hash-object <file>` equals the blob above (for an adapted file, the second blob; undo the
+listed replacements to get the upstream one), and upstream
 `git rev-parse 07d1dc15:<upstream path>` gives the same.
 
 To add a module later: copy it from the pinned commit into `vendor/lexifina/` with its imports' closure,
 apply the adaptation above if it fails, add a row here (with "adapted: …" when changed), and run the
 checks. Moving to a newer upstream commit is its own issue: re-run the compatibility test and update
 the pin and every row.
+
+## Finite-case search (MH-348)
+
+`BihLaw/Search.lean` (namespace `BihLaw.Search`) builds on the vendored `Logic.Kernel.Search`:
+
+- `Enumeration` / `DomainEnumeration`: a list with a proof that it holds every situation (of the type,
+  or of a domain); `Enumeration.bool`, `.prod`, `.map` build them for yes/no features.
+- On any `Logic.DLaw`: `overlap_sound`, `gap_of_mem` (sound on any list); `consistent_iff`,
+  `complete_iff`, `dead_iff` (complete only over an enumeration).
+- Adapter `FixingNorm` (a BiH `Norm` fixing one value, with a test equal to `Norm.applies`, exceptions
+  included) → `Logic.DRule`; `collisions`, `report`, `uncovered`, `unreachable` with `collide_of_mem`,
+  `sound`, `mem_of_collide`, `noCollision_iff`, `uncovered_sound`, `covered_iff`, `unreachable_iff`.
+- Bridge: `Candidate` (a raw `Collide`), `Candidate.genuine` (needs `¬ Settled` both ways),
+  `not_genuineConflict_of_settled`.
+
+`BihLaw/SearchDemo.lean` holds the fictional controls: a genuine law/rulebook conflict found by the search
+(and `Prevails` for the law), a specialis collision proved settled, an exception that leaves the search
+empty over all situations, a sample that skips a situation (no collision found, a live norm listed as
+unreachable), uncovered situations on an explicit domain, and an unreachable norm. No corpus-wide search
+and no finding uses the search yet; `docs/method.md` "Finite-case search" gives the rules.
 
 ## Reproduce
 

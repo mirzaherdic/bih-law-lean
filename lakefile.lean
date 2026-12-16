@@ -7,7 +7,7 @@ package bihLaw
 lean_lib BihLaw
 
 /-- Vendored Lexifina `Logic` modules (CC0), byte-identical to the pinned upstream commit or with the
-adaptations listed in `docs/lexifina.md`. `BihLaw` does not import them. -/
+adaptations listed in `docs/lexifina.md`. Only `BihLaw.Search` imports them (MH-348). -/
 @[default_target]
 lean_lib Logic where
   srcDir := "vendor/lexifina"
