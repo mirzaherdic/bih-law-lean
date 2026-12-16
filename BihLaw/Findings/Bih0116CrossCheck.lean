@@ -7,8 +7,8 @@ import BihLaw.Defeasible
 Second formalization, written without reading `BihLaw.Findings.Bih0116` or the finding's
 explanation (docs/method.md, "Cross-check"). Written from the claim and the text in
 `corpus/rs/odluka-o-velikim-izlozenostima/` (Službeni glasnik Republike Srpske 106/25 with the amending
-decision 103/26 applied; 103/26 replaces čl. 2 and 6, inserts čl. 3a–3c and changes čl. 21, and leaves
-čl. 8 as adopted).
+decision 103/26 applied; 103/26 amends čl. 2, čl. 6 st. 4 (300 % to 350 %) and čl. 21 and inserts
+čl. 3a–3c, and leaves čl. 8 as adopted).
 
 **The provisions.** Одлука о великим изложеностима of the Агенција за банкарство Републике Српске,
 binding "Све банке са сједиштем у Републици Српској, којима је Агенција … издала дозволу за рад"
