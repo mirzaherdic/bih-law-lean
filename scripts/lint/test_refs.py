@@ -203,14 +203,48 @@ class ItemsTest(unittest.TestCase):
         # "…, v, z" (BiH, no q) it is not
         self.assertEqual(run.items_of(lines(list(bih) + [c + c for c in "abcdefghijklmnopq"])).why, "irregular numbering")
         self.assertEqual(run.items_of(lines(list(latin) + [c + c for c in "abcdefghijklmnopr"])).why, "irregular numbering")
-        # the list goes on inside the last item's line (state procurement Uputstvo čl. 20 st. 1: "z) …, aa) …, bb) …")
+        # the list goes on inside the last item's line (state procurement Uputstvo čl. 20 st. 1: "z) …, aa) …, bb) …";
+        # MH-385: the labels printed there are read as items)
         inline = "(1) Pojmovi:\n" + "\n".join(f"{x}) t," for x in bih) + " aa) u, bb) w."
-        self.assertEqual(run.items_of(inline).why, "the list goes on inside a line")
-        self.assertEqual(run.items_of(lines(list(bih) + ["aa"]) + ", bb) w.").why, "the list goes on inside a line")
+        self.assertEqual(kl(run.items_of(inline))[1][-3:], ["z", "aa", "bb"])
+        self.assertEqual(kl(run.items_of(lines(list(bih) + ["aa"]) + ", bb) w."))[1][-3:], ["z", "aa", "bb"])
         # a citation of the next point inside the last item is no continuation
         self.assertEqual(kl(run.items_of(lines(list(bih)) + " iz tačke aa) člana 4. ovog zakona."))[1][-1], "z")
         # a word of two letters is no label: "od) …" is not read as an item
         self.assertIsNone(run.item_style("ab) x"))
+
+    def test_list_goes_on_inside_a_line(self):
+        """MH-385: the last item(s) printed inside the line of the item before are items of the list."""
+        import run
+        # KS Zakon o prostornom uređenju čl. 95: "c) izvedbeni projekat i d) projekat izvedenog stanja."
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y;\nc) izvedbeni projekat i d) projekat izvedenog stanja.")),
+                         ("letter", ["a", "b", "c", "d"]))
+        # several labels in one line, in parentheses (state Pravilnik o primjeni Zakona o PDV čl. 77 st. 5)
+        self.assertEqual(kl(run.items_of("(5) Podaci o:\n(a) vrsti, (b) količinama, (c) cijenama, (d) dobavljačima."))[1],
+                         ["a", "b", "c", "d"])
+        # a paragraph's own number "(1)" cited in the last item is no item (FBiH Pravilnik o porezu na dobit čl. 87)
+        self.assertEqual(kl(run.items_of("(2) Uz zahtjev:\na) dokaze iz stava (1) ovoga člana b) potvrda."))[1], ["a", "b"])
+        # a following line after the last item (Brčko Statut čl. 1): only the labels that continue the run
+        self.assertEqual(kl(run.items_of("(6) Primjenjuju se:\n(a) odluke; i (b) nalozi.\nOvi akti imaju veću snagu."))[1],
+                         ["a", "b"])
+        # in Cyrillic: "в) … и г) …"
+        self.assertEqual(kl(run.items_of("Увод:\nа) x;\nб) y;\nв) z и г) w."))[1], ["a", "b", "v", "g"])
+        # a label that does not continue the run is passed over: sub-items inside the last item, a citation, a gap
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y: a) u, b) w i c) z."))[1], ["a", "b", "c"])
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) iz tačke c) člana 4. ovog zakona."))[1], ["a", "b"])
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y i d) z."))[1], ["a", "b"])
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y i c) z, d) w."))[1], ["a", "b", "c", "d"])
+        # a sub-item line of the last item in another style is no continuation, a label inside it is
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y:\n(a) u,\n(c) w.")), ("letter", ["a", "b"]))
+        self.assertEqual(kl(run.items_of("Uvod:\na) x;\nb) y:\n- u,\n- w; i c) z.")), ("letter", ["a", "b", "c"]))
+        # a numbered list is not extended
+        self.assertEqual(kl(run.items_of("Uvod:\n1) x;\n2) y i 3) z.")), ("number", ["1", "2"]))
+
+    def test_point_of_item_printed_inside_a_line(self):
+        """MH-385: a reference to the item printed inside a line is no missing point; one past it is."""
+        par = "(1) Dokumentacija:\na) idejni projekat;\nb) glavni projekat;\nc) izvedbeni projekat i d) projekat izvedenog stanja."
+        hits, _ = lint({"čl. 2": [par], "čl. 3": ["(1) Iz člana 2. stav (1) tačka d) i tačka e) ovog zakona."]})
+        self.assertEqual(hits, [("čl. 3", "čl. 2 st. 1 tač. e", {"kind": "letter", "label": "e"}, "certain")])
 
     def test_point_with_doubled_letter(self):
         bih = "abcdefghijklmnoprstuvz"

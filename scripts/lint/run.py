@@ -140,27 +140,24 @@ def consecutive(labels: list[str]) -> bool:
 INLINE_LABEL = re.compile(r"(?<![\wčćžšđ.,])\(?(?:(?P<let>(?P<l>[a-zčćžšđ])(?P=l)?)|(?P<num>\d+))\)")
 
 
-def next_doubled(labels: list[str]) -> set[str]:
-    """The doubled label a regular letter list would go on with (MH-377): "aa" after a whole alphabet, the next doubled
-    letter after a doubled one; none after any other single letter."""
-    singles = [x for x in labels if len(x) == 1]
-    after = labels[-1][0] if len(labels[-1]) == 2 else None
-    return {(a[a.index(after) + 1] if after else a[0]) * 2 for a in ALPHABETS
-            if singles == list(a) and (after is None or a.index(after) + 1 < len(a))}
-
-
-def goes_on_inline(tail: str, labels: list[str]) -> bool:
-    """Whether the text from the last item line on prints, inside a line and outside citations, the doubled label the
-    list would go on with: the state procurement Uputstvo za pripremu modela tenderske dokumentacije čl. 20 st. 1
-    prints "z) …, aa) …, bb) …" in one line, so its list does not end at z) (MH-377). (A list that goes on with a single
-    letter inside a line, "c) … i d) …", is not looked for here.)"""
-    after = next_doubled(labels)
-    if not after:
-        return False
+def inline_items(tail: str, labels: list[str]) -> list[str]:
+    """The labels a letter list goes on with inside its last item's line(s) (MH-385): from the last item line on, the
+    labels printed inside a line and outside citations that continue the run exactly (each the next label after the
+    list and those already added, `consecutive`), in the order printed. KS Zakon o prostornom uređenju čl. 95 prints
+    "c) izvedbeni projekat i d) projekat izvedenog stanja." in one line, so its list is a) to d); the state procurement
+    Uputstvo za pripremu modela tenderske dokumentacije čl. 20 st. 1 prints "z) …, aa) …, bb) …" in one line (MH-377).
+    A label that does not continue the run (a sub-item "a)" inside item "c)", "tačka d) člana 5.") is passed over, and
+    so is a label that starts a line (a sub-item line of the last item, in another style: "(c) …" under "b)")."""
     lat = read(tail)
     spans = [(c.start, c.end) for c in Parser([], set()).chains(lat)]
-    return any(m.group("let") in after for m in INLINE_LABEL.finditer(lat)
-               if m.group("let") and not any(a <= m.start() < b for a, b in spans))
+    added: list[str] = []
+    for m in INLINE_LABEL.finditer(lat):
+        lab = m.group("let")
+        starts_line = not lat[lat.rfind("\n", 0, m.start()) + 1:m.start()].strip(" \t„“\"")
+        if lab and not starts_line and not any(a <= m.start() < b for a, b in spans) \
+                and consecutive(labels + added + [lab]):
+            added.append(lab)
+    return added
 
 
 def label_kinds(paragraph: str, own_number: bool) -> frozenset:
@@ -212,8 +209,7 @@ def items_of(paragraph: str, own_number: bool = True) -> Items:
         return Items(None, [], "irregular numbering", True, kinds=kinds)
     if kind == "letter":
         last = max(k for k, ln in enumerate(lines) if (st := item_style(ln)) and st[0] == top)
-        if goes_on_inline("\n".join(lines[last:]), labels):
-            return Items(None, [], "the list goes on inside a line", True, kinds=kinds)
+        labels = labels + inline_items("\n".join(lines[last:]), labels)
     if kind == "indent":
         labels = [str(k) for k in range(1, len(labels) + 1)]
     if kind is None:
