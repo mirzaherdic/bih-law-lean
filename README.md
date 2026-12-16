@@ -7,7 +7,7 @@ It runs unattended: the [agent runner](https://github.com/Mirza-Herdic/agent-run
 Linear issue at a time (team MH, label `BiH-Law`), and every issue files the next one.
 
 - **Results:** [FINDINGS.md](FINDINGS.md)
-- **How it works:** [docs/method.md](docs/method.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)
+- **How it works:** [docs/method.md](docs/method.md) · proof templates: [docs/patterns.md](docs/patterns.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)
 - **Progress log:** [docs/progress.md](docs/progress.md)
 
 A *certified* finding means Lean proves the conflict between the formal versions of the cited

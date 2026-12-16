@@ -64,6 +64,10 @@ One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
    `unsettled_specialis_posterior`). Prove the collision with `fixes_conflict`, or by hand
    (`omega`, `decide`, `simp`); `dutyConflict_iff` and `permissionConflict_iff` turn a
    `DutyConflict`/`PermissionConflict` into it. No `sorry`, no `axiom`.
+   For amounts, deadlines, rates and thresholds use the templates of `BihLaw/Patterns/Numeric.lean`
+   (`docs/patterns.md`, MH-350): quantities in exact units (fening, calendar or working days), class
+   bands worded as the article words them, and the lemmas that tell a floor above a ceiling (a clash)
+   from two ceilings or two floors (never a clash between duties).
 5. Above the theorem, a doc comment in English: the witness situation in words, and why it
    falls under both articles.
 

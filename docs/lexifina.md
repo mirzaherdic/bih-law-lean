@@ -58,7 +58,11 @@ How the code is taken:
   `BihLaw.Search` imports `Logic.Kernel.Search` (see "Finite-case search" below).
 - `vendor/LexifinaCompat.lean` (library `LexifinaCompat`) imports `BihLaw` and `Logic.Kernel.Law`
   together, so a name clash or toolchain break fails `lake build`. Its example is fictional (two rules
-  giving 8 and 15 days, and a one-rule repaired control) and says nothing about any BiH law.
+  giving 8 and 15 days, and a one-rule repaired control) and says nothing about any BiH law. Since MH-350 it also imports `Logic.Schemes.Boundary` and
+  `Logic.Schemes.Figures` and proves that the BiH numerical templates (`BihLaw/Patterns/Numeric.lean`,
+  `docs/patterns.md`), which were adapted from them and are stated over `BihLaw.Norm`, agree with them
+  (the same values covered by closed and strict splits; colliding class rules give upstream's
+  `Figures` contradiction).
 - The proof integrity audit (MH-344, `docs/method.md` "Proof integrity") covers the vendored code:
   the source scan (`scripts/audit/scan.py`, from `run.py` and `check_findings.py`) reads `vendor/` as
   well as `BihLaw/`, and the environment audit checks every declaration of the `Logic` and
@@ -72,6 +76,8 @@ How the code is taken:
 | `vendor/lexifina/Logic/Kernel/Law.lean` | `Logic/Kernel/Law.lean` | `22a9c79f381c4bec879db00cd78444429e1cca63` | none (byte-identical) |
 | `vendor/lexifina/LICENSE` | `LICENSE` | `0e259d42c996742e9e3cba14c677129b2c1b6311` | none |
 | `vendor/lexifina/Logic/Kernel/Search.lean` | `Logic/Kernel/Search.lean` | upstream `41d839a797f62119037e05733b74e438fde34b49`, here `930889f8a052d85d72dfd188f43ce0ce1bcdc068` | adapted (MH-348): `List.mem_map_of_mem _` (3 calls on 2 lines), `List.not_mem_nil _` (2 lines); nothing else |
+| `vendor/lexifina/Logic/Schemes/Boundary.lean` | `Logic/Schemes/Boundary.lean` | `14934b719bb192b2ffda211e9c65d451bfac6b8d` | none (byte-identical; MH-350) |
+| `vendor/lexifina/Logic/Schemes/Figures.lean` | `Logic/Schemes/Figures.lean` | `7195b957dfbf1326b191e31582ce44b493539387` | none (byte-identical; MH-350) |
 
 Check: `git hash-object <file>` equals the blob above (for an adapted file, the second blob; undo the
 listed replacements to get the upstream one), and upstream
