@@ -592,15 +592,23 @@ def squeeze(text: str) -> str:
 
 def act_words(articles: list[dict], title: str, tokens=words) -> tuple[list[str], list[str]]:
     """The act's words in reading order (title, division titles, section titles, article titles, headings, text)
-    and, for each word, the article it belongs to. A section title ("4. … / 1) …") is read where it changes, each
-    level once."""
+    and, for each word, the article it belongs to. A division title ("DIO / glava") and a section title ("4. … / 1) …")
+    are read where they change, each level once."""
     out, where, parts = tokens(title), [""] * len(tokens(title)), set()
     section: list[str] = []
+    part: list[str] = []
     for a in articles:
         text = ""
         if a.get("part") and a["part"] not in parts:
+            # a division title of several levels ("PRVI DIO / II PREDMET …") is read where it changes, each level once
+            # (MH-389)
             parts.add(a["part"])
-            text = a["part"] + " "
+            levels = a["part"].split(" / ")
+            k = 0
+            while k < min(len(levels), len(part)) and levels[k] == part[k]:
+                k += 1
+            text = " ".join(levels[k:]) + " "
+            part = levels
             section = []
         levels = a.get("section", "").split(" / ") if a.get("section") else []
         k = 0
@@ -678,6 +686,14 @@ def restore_labels(lines: list[str], gazette: str, skip_titles: bool = False, da
             continue
         if skip_titles and ((k + 1 < len(lines) and HEADING.match(lines[k + 1]))
                             or (k > 0 and re.match(r"^GLAVA [IVXL]+$", lines[k - 1]))):
+            # a numbered section title right above an article that has no title of its own ("4. Stvarne službenosti na
+            # građevinskom zemljištu" over čl. 343, RS Zakon o stvarnim pravima, MH-389) takes the gazette line it equals,
+            # so that the paragraph below is not matched with it
+            own = pattern.match(line)
+            if own:
+                same = [j for j in range(at, min(at + 40, len(numbered)))
+                        if numbered[j] == (latin(own.group(1)), key(line[own.end():]))]
+                at = same[0] + 1 if same else at
             out.append(line)
             continue
         own = pattern.match(line)
@@ -816,6 +832,10 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                                          act.get("label_loose", False))
     articles = split_articles(lines, title_above=act.get("title_above", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))
+    # repairs of the split text (RS Zakon o stvarnim pravima, MH-389), each returning notes for meta.json: "fix" before
+    # the comparison with the gazette page (division titles the splitter nests wrongly), "fix_after" after it and before
+    # the amendments (a wording the copy compared with does not have)
+    fixed = act["fix"](act, articles) if act.get("fix") else []
 
     through = act["gazette_pages"][act["base"]["act"]].get("through")
     printed = (lambda arts: arts[:amend.find(arts, through) + 1]) if through else (lambda arts: arts)
@@ -831,6 +851,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page in case or punctuation:\n  "
                          + "\n  ".join(left))
+
+    fixed += act["fix_after"](act, articles) if act.get("fix_after") else []
 
     edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
     edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
@@ -895,7 +917,9 @@ def build(act: dict, offline: bool, compare: bool) -> None:
 
     checked = ("in the amending law's adopted text and gazette page"
                if all(a["act"] in act["gazette_pages"] for a in act["amendments"])
-               else "in the amending law's adopted text, and in its gazette page where one was found")
+               else "in the amending law's adopted text, and in its gazette page where one was found"
+               if any(a["act"] in act["gazette_pages"] for a in act["amendments"]) or not act.get("base_copy")
+               else "in the amending law's adopted text (no gazette page of an amending law was found)")
     recipe = act.get("recipe", "rs_education.py")   # the script that holds the act's entry (labour.py: RS Zakon o radu)
     if transcribed:
         checked += f" (the edits of {', '.join(sorted(transcribed))} were transcribed from the gazette page and not looked up)"
@@ -925,9 +949,13 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
         "articles": count_articles(articles),
-        "notes": act["notes"] + [
-            (f"{restored} paragraph and item numbers taken from the gazette page, " if restored else "")
-            + (f"{len(corrections) + len(text_fixes)} corrections to the gazette's wording and {len(log)} edits of the amending laws "
+        "notes": act["notes"] + fixed + [
+            # "base_copy": what the base text was compared with when that is not a gazette page (RS Zakon o stvarnim
+            # pravima: the Ministry of Justice's Cyrillic copy of the adopted text, MH-389)
+            (f"{restored} paragraph and item numbers taken from {act.get('base_copy', 'the gazette page')}, " if restored else "")
+            + (f"{len(corrections) + len(text_fixes)} corrections to "
+               + (f"the wording of {act['base_copy']}" if act.get("base_copy") else "the gazette's wording")
+               + f" and {len(log)} edits of the amending laws "
                f"applied by scripts/corpus/{recipe} (amend.py); every inserted text was found {checked}."
                if act["amendments"] else
                f"{len(corrections) + len(text_fixes)} corrections to the wording of the copy it was checked against, and no amending law, "
