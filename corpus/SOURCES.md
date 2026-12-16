@@ -788,6 +788,7 @@ currency was checked in the act lists, not on the page.
 | state | The Agency's other acts (criteria and procedure for selecting experts, instructions, recommendations) and APOSO's | — | HEA's page | Not ingested: internal procedure and recommendations |
 | fbih | — | — | Education is a cantonal competence (MH-142) | No FBiH education bylaws |
 | brcko | Bylaws of the Zakon o obrazovanju u osnovnim i srednjim školama and of the Zakon o visokom obrazovanju (Government, Odjeljenje za obrazovanje) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16); the Assembly's register holds laws only; web searches found no copy on an official site | **Not available** |
+
 ## Asylum law (MH-415)
 
 The state Zakon o azilu, parent law of the health insurance Pravilnik for persons under international protection (MH-124,
