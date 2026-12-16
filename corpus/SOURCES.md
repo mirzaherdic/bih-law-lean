@@ -748,6 +748,48 @@ may deserve a second run.
 | fbih | Odluke o usklađivanju penzija and o usklađivanju vrijednosti općeg boda (Institute, with the Government's consent; čl. 78, 79) | yearly | — | Not ingested: yearly amounts |
 | state, brcko | — | — | No pension and disability insurance law (MH-129) | Not applicable |
 
+## Education bylaws (MH-143)
+
+Roadmap phase 4, education sweep, stage 1b: the main implementing bylaws of the education laws in `corpus/` (MH-142,
+MH-240–MH-249), at most about twelve acts. Recipe: `scripts/corpus/education_bylaws.py` (the build of
+`labour_bylaws.py`). Searched on 2026-12-16: the RS Ministry of Education and Culture's pages (vladars.rs/vladars.net, not
+reachable from the runner, read from the Wayback Machine: the CDX of `…/Ministarstva/mpk/` PDFs, 454 + 116 captures, and
+from 2023 on another 382, and its page of secondary-education regulations, `mpk/PAO/Pages/Srednje_obrazovanje.aspx`,
+capture of 13 January 2026); JU Gimnazija Prnjavor's 'Propisi' (school copies of gazette pages and of the Ministry's
+rulebooks; their text layer lacks most Cyrillic letters); the state agencies APOSO (`aposo.gov.ba`, 'Zakoni i propisi':
+only laws, strategies and its internal rulebook) and HEA (`hea.gov.ba/Content/Read/dokumenti-akreditacije`: the Agency's
+decisions, rulebooks, instructions and recommendations); sluzbenilist.ba act pages; web searches for Brčko education
+bylaws; and the act lists of Službeni glasnik Republike Srpske 2018–2026 (`gazette_toc.py --gazette rs`, patterns for each
+title and 'OBRAZOVANJ'; complete except issues 2018/055 and 110, 2020/113, 2021/003, 2022/116, 2024/074 and 104, which
+list no act) and of Službeni glasnik BiH 2009–2026 (`--gazette bih`, 'OBRAZOV', 'AKREDIT', 'VISOKOSKOL', 'DIPLOM',
+'KVALIFIKACIJ', 'STUDIJ', 'STRUCNJAKA').
+
+The Ministry's PDFs are its own copies of the signed acts (a cover page, the act, its signature, then forms and the
+explanatory statement), with a clean Cyrillic text layer; they are not gazette pages, and the gazette texts (login
+needed) could not be compared. The Ministry's page still links some acts the gazette lists as replaced, so each act's
+currency was checked in the act lists, not on the page.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о оцјењивању ученика у настави и полагању испита у средњој школи (Minister; Zakon o srednjem obrazovanju i vaspitanju čl. 78 st. 11) | 24/19 | Ministry's copy | **Ingested** (48) |
+| rs | Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем (čl. 108 st. 5) | 24/19 | Ministry's copy | **Ingested** (25) |
+| rs | Правилник о упису и начину полагања испита ванредних ученика (čl. 98 st. 5) | 98/19 | Ministry's copy | **Ingested** (15) |
+| rs | Правилник о начину образовања ученика у дуалном систему образовања и практичној настави код послодавца (čl. 46 st. 5) | 5/24 (the earlier rulebook 65/19, 12/21 is not repealed by name) | Ministry's copy | **Ingested** (20); form not ingested |
+| rs | Правилник о поступку спровођења стручно-педагошког надзора у средњој школи (čl. 166 st. 4) | 6/21 | Ministry's copy | **Ingested** (13) |
+| rs | Правилник о садржају и начину полагања матурског испита у гимназији (čl. 80 st. 12) | 34/25 | Ministry's copy | **Ingested** (37) |
+| rs | Правилник о стандардима рада наставника и стручних сарадника у средњој школи (čl. 105 st. 6) | 75/23 | Ministry's copy | **Ingested** (13); Прилог 1 not ingested |
+| rs | Правилник о упису ученика у први разред средњих школа (čl. 63 st. 12) | 31/19, amended 36/25 and 36/26 | Ministry's copy of 31/19 only; the two amending rulebooks were not found (Ministry's folders, web search) | **Not ingested** (it would be out of date) |
+| rs | Правилник о полагању стручног испита у средњој школи (čl. 112) | 66/21 (it replaced 26/19), amended 89/26 | The Ministry posts only the 2019 rulebook (26/19), labelled as current | **Not ingested** (66/21 and 89/26 not found) |
+| rs | Правилник о садржају и начину вођења Регистра средњих школа (čl. 23 st. 4) | 70/23 | Ministry's copy without number and date in its signature line (an unsigned version) | Not ingested |
+| rs | Правилник о садржају и начину полагања завршног и матурског испита у средњим стручним и техничким школама, … у музичким школама; Правилник о условима и поступку избора и разрјешења директора средње школе (8/24); Правилник о садржају и начину вођења документације … у средњој школи (58/24 amends it); Правилник о 40-часовној радној седмици у средњој школи (three amendments); Правилник о нормативима и стандардима за финансирање средњих школа (with a correction); Уредба о педагошким нормативима за средње образовање и васпитање; Правилник о стручним профилима и звањима наставника … у гимназији (mostly a table) | 34/25 and others | Ministry's page (most) | Left for the follow-up issue |
+| rs | Bylaws of the Zakon o osnovnom vaspitanju i obrazovanju 81/22 (e.g. директора основне школе 70/23, школског одбора 72/23, наставни план и програм 74/23, 77/24, 112/25, стручни испит у основној школи 103/26) and of the Zakon o visokom obrazovanju 67/20 | 2023–2026 | The Ministry's folders hold mostly the bylaws of the repealed primary law 44/17 and of the old higher-education law; higher education moved to the Ministry for Scientific-Technological Development and Higher Education | Left for the follow-up issue |
+| state | Pravilnik o vođenju Državnog registra akreditiranih visokoškolskih ustanova u Bosni i Hercegovini (HEA director; Okvirni zakon o visokom obrazovanju čl. 49 al. 8) | 87/24 (it repealed 91/11) | sluzbenilist.ba act page (also HEA's PDF) | **Ingested** (15); annexes and forms not ingested |
+| state | Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini (96/16); Odluka o kriterijima za akreditaciju studijskih programa prvog i drugog ciklusa studija (47/17) | 96/16, 47/17 | sluzbenilist.ba act pages: three articles and an annex of criteria, which the page prints **out of order** (the points of one criterion under the heading of another, the criteria in reverse); HEA posts PDFs | Not ingested; the annex needs the HEA PDF or a gazette page |
+| state | Odluka o normama kojima se određuju minimalni standardi u području visokog obrazovanja u Bosni i Hercegovini (100/11, with an amending decision) | 100/11 | sluzbenilist.ba: points I–III and the 'Pravila' annex in prose (recommendations, 'treba') | Not ingested (no articles; an annex of guidance) |
+| state | The Agency's other acts (criteria and procedure for selecting experts, instructions, recommendations) and APOSO's | — | HEA's page | Not ingested: internal procedure and recommendations |
+| fbih | — | — | Education is a cantonal competence (MH-142) | No FBiH education bylaws |
+| brcko | Bylaws of the Zakon o obrazovanju u osnovnim i srednjim školama and of the Zakon o visokom obrazovanju (Government, Odjeljenje za obrazovanje) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16); the Assembly's register holds laws only; web searches found no copy on an official site | **Not available** |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
