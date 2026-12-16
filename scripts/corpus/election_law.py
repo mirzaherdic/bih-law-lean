@@ -527,7 +527,9 @@ NOTES = [
     "and 15; renumbered by 51/22 and 24/24) put in their gazette wording; tač. 9 (24/24 čl. 1) and tač. 14 (33/08, "
     "as amended by 37/08) differ from the gazette only in quotation marks and are kept. Sources of the gazette texts: 23/01, 24/06 and 33/08 from the copies the "
     "Central Election Commission posts (izbori.ba, Documents/documents/ZAKONI/Sl_gl_BiH_23_01, _24_06, _33_08; the "
-    "2006 and 2008 ones are gazette pages in the old YU font, decoded with yu_font.py); 32/10, 31/16, 41/20, 38/22, "
+    "2006 and 2008 ones are gazette pages in the old YU font, decoded with yu_font.py; Font check (MH-407, scripts/corpus/yu_fonts.py): "
+    "every izbori.ba copy of 2002-2008 in that font sets the text in 'CC-Times Roman', a Latin face, i 273, l 273, f 328 "
+    "per mille, so they are the Bosnian pages in Latin letters); 32/10, 31/16, 41/20, 38/22, "
     "51/22, 67/22 and 24/24 from sluzbenilist.ba. The 24/24 HTML has a control character U+001F for the hyphen in "
     "'diplomatsko-konzularnom' (čl. 3.15 st. 11), written as a hyphen.",
     "Which amending acts touched these provisions: the texts of all 24 amending acts were searched for čl. 1.4, 1.5, "

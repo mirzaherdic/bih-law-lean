@@ -387,7 +387,9 @@ ACTS = [
             "eighth day after publication (čl. 42). Službene novine Federacije BiH 31/02 (12. 7. 2002).",
             ZZH_SOURCE,
             "The old gazette font draws č, ž, š, ć, đ, Č, Ž, Š on ASCII code points ('~lan', 'Slu`bene', 'za{tite'); "
-            "decoded by yu_font.decode (the page has no w or q of its own, which that table would read as nj and lj).",
+            "decoded by yu_font.decode (the page has no w or q of its own, which that table would read as nj and lj). "
+            "Font check (MH-407, scripts/corpus/yu_fonts.py): the font is 'CC-TimesRoman' (and Bold), a Latin face (i 274, l 274, f 328 per mille, the "
+            "widths of Times), so the page shows Latin letters and the decoded text is in the script printed.",
             "Čl. 28 st. 1 names a consent form 'koji je sastavni dio ovog pravilnika'; the posted pages end at the "
             "signature and print no form, so none is ingested.",
             "Kept as published: čl. 41 is headed 'Članak 41.'; 'pravilniika' (čl. 21), 'pavilnika' (čl. 23), "

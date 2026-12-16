@@ -110,6 +110,14 @@ class SplitTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             fetch_act.split_articles(lines)
 
+    def test_cyrillic_chapter_in_sentence_case(self):
+        """'Глава I' over 'ОСНОВНА НАЧЕЛА', as the RS Zakon o opštem upravnom postupku 13/02 prints it in Cyrillic (MH-407)."""
+        lines = ["ЗАКОН", "О ОПШТЕМ УПРАВНОМ ПОСТУПКУ", "ПРВИ ДЕО", "ОСНОВНЕ ОДРЕДБЕ", "Глава I", "ОСНОВНА НАЧЕЛА",
+                 "Члан 1.", "Текст.", "Глава II", "ПРИМЕНА ПРОПИСА", "Члан 2.", "Други текст."]
+        articles = fetch_act.split_articles(lines, line_paragraphs=True)
+        self.assertEqual([a["part"] for a in articles], ["ПРВИ ДЕО - ОСНОВНЕ ОДРЕДБЕ / Глава I - ОСНОВНА НАЧЕЛА",
+                                                        "ПРВИ ДЕО - ОСНОВНЕ ОДРЕДБЕ / Глава II - ПРИМЕНА ПРОПИСА"])
+
     def test_titles_of_a_procedure_law(self):
         """Part and chapter titles, numbered and lettered section titles as in the ZUP texts."""
         lines = ["ZAKON O UPRAVNOM POSTUPKU", "PRVI DIO", "OPĆE ODREDBE", "I - OSNOVNA NAČELA",

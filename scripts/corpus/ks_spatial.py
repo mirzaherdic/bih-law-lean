@@ -157,7 +157,8 @@ def base_articles(raw: bytes) -> tuple[list[dict], list[str]]:
                  + " (the act writes 'kulturno-historijskog' with a hyphen 13 times inside lines).")
     codes = ", ".join(f"'{c}' {YU[c]} {n}×" for c, n in counts.items() if n)
     notes.append(
-        "Base text (24/17) as extracted: the text layer uses the old YU font; its single-letter code points were "
+        "Base text (24/17) as extracted: the text layer uses the old YU font ('CC-TimesRoman' and '-Bold', a Latin face: "
+        "i 274, l 274, f 328 per mille, the widths of Times, so the pages show Latin letters; Font check (MH-407, scripts/corpus/yu_fonts.py)); its single-letter code points were "
         f"replaced by the letters they draw (counts for the whole file: {codes}); 'w', 'q' and 'x' are letters in "
         "this issue ('web stranici', nj and lj are spelled with two letters) and stay; the layout step reads gaps between glyphs wider "
         f"than {SPACE_GAP} em as word spaces (the issue's justified columns set word gaps from 0.15 em, glyphs inside "
