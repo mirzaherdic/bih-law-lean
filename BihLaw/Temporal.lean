@@ -160,9 +160,10 @@ inductive Evidence where
   | text (article : String) (words : String)
   /-- The gazette's record of the issue gives it (the publication day of an issue). -/
   | gazette (issue : String) (record : String)
-  /-- Reckoned from another known date by a rule the text gives; `rule` says how it was counted
-  ('osmog dana od dana objavljivanja', the day of publication not counted). -/
-  | reckoned (rule : String)
+  /-- Reckoned from another known date by a rule the text gives: `rule` says how it was counted
+  ('osmog dana od dana objavljivanja' is the publication day plus eight, the day of publication not
+  counted), `words` are the words of `article` that give the rule (MH-368). -/
+  | reckoned (rule : String) (article : String) (words : String)
   deriving Repr
 
 /-- The start of a window: a known date, or unknown. An unknown bound is an `OpenTerm` whose

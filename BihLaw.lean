@@ -12,6 +12,7 @@ import BihLaw.DefinitionsDemo
 import BihLaw.Patterns
 import BihLaw.Temporal
 import BihLaw.TemporalPilot
+import BihLaw.Validity.Generated
 import BihLaw.Collective
 import BihLaw.CollectiveDemo
 import BihLaw.Collective.Composition
