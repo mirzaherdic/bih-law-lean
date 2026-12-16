@@ -712,7 +712,8 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   something else); a date with a month name is `certain`.
 - Deadlines: only a date with a year after a strong deadline word (najkasnije, najdalje, najduže, zaključno sa,
   u roku do) counts. "do <date>" alone is as often a cut-off ("diplome izdate do 6. aprila 1992. godine") and is
-  left out. "do juna 2004" and "do kraja 2019. godine" are read as the last day of the month or year. The
+  left out. A strong word can also close a period the provision counts ("poseban staž … računa se … a najdalje do 19.
+  juna 1996. godine"): such a date, once read in its sentence, is listed in `text.py` `PERIOD_ENDS` and left out (MH-393). "do juna 2004" and "do kraja 2019. godine" are read as the last day of the month or year. The
   deadline is compared with the act's **first** publication: `meta.json` `"published": {"issue", "date", "source"}`,
   else a date printed right after the first issue in `"gazette"` ("31/23 (28. 4. 2023)") unless that issue is a
   consolidated text. A provision added by a later amendment was published later still, so a deadline past at the

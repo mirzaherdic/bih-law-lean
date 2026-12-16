@@ -7,10 +7,8 @@
         (fbih_register.py), with the amending laws 90/21 (the Parliament of FBiH's PDF of the law as adopted),
         19/22, 47/24, 19/25 and 6/26 (the Government's new register) applied by amend.py.
 
-Not ingested here (corpus/SOURCES.md, 'Pension and disability insurance laws (MH-129)'): the RS Zakon o penzijskom i
-invalidskom osiguranju 134/11, with 82/13, the Constitutional Court's decision 96/13, 103/15, 111/21, 15/22 and
-132/22: a consolidation by hand of its own, filed as a follow-up issue (the 111/21 and 96/13 texts are not on the
-National Assembly's site). The state and Brčko District have no pension and disability insurance law (searched in
+The RS Zakon o penzijskom i invalidskom osiguranju (134/11 with its later changes) is built by rs_pension.py (MH-393).
+The state and Brčko District have no pension and disability insurance law (searched in
 the act lists of Službeni glasnik BiH and the Brčko Assembly's register).
 
 The build is procurement.py's (build_act): the page is cut between "start" and "end_line", split into articles, and

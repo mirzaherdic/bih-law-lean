@@ -11,6 +11,7 @@
   right after the first issue in "gazette" ("31/23 (28. 4. 2023)") unless that issue is a consolidated text. A
   provision added later was published later still, so a deadline past at the first issue was past then too.
   "do juna 2004" and "do kraja 2019. godine" are read as the last day of that month or year (the latest reading).
+  Dates listed in PERIOD_ENDS end a period the provision counts ("računa se … najdalje do 19. juna 1996") and are left out.
 - repeated_word: the same word twice in a row on one line ("u u", "je je", "dana dana"), separated by one space.
   Left out: roman numerals ("I I"), point labels, "da da" (often "da da" = "that (he) gives") and anything across a
   line break, the table cells listed in TABLE_CELLS (two columns that print the same word) and the pairs of
@@ -84,6 +85,16 @@ TWO_WORDS = {
     ("fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine", "čl. 85", "prijavi prijavi"):
         "'Lice koje u svojoj poreznoj prijavi prijavi poreznu obavezu …': the noun 'prijava' (locative, 'in its tax "
         "return') followed by the verb 'prijaviti' ('reports'); MH-288",
+}
+
+
+# Dates after a strong deadline word that end a period the provision counts, read in their sentence (act, article, the
+# quote): not a deadline to act, left out of expired_at_publication (MH-393).
+PERIOD_ENDS = {
+    ("rs/zakon-o-penzijskom-i-invalidskom-osiguranju", "čl. 37", "najdalje do 19. juna 1996"):
+        "'Poseban staž … računa se zaključno sa danom demobilizacije, odnosno sa danom oslobađanja iz zarobljeništva ili "
+        "završetka liječenja i medicinske rehabilitacije, a najdalje do 19. juna 1996. godine': the last day of war service "
+        "counted in double, a period that lies in the past by design, not a deadline; MH-393",
 }
 
 
