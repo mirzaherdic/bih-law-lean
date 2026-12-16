@@ -43,6 +43,7 @@ in one PDF (fetched once per run), and an amending law compared letter by letter
 spaces words into syllables ("compare_spaced").
 """
 import argparse
+import copy
 import datetime as dt
 import difflib
 import json
@@ -550,6 +551,9 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     elif page.get("decode") == "yu_font":   # Cyrillic letters drawn on ASCII code points, read as Latin (RS 34/06, MH-403; RS 124/08, MH-404)
         from yu_font import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
+    elif page.get("decode") == "yu_cyrillic":   # the same pages read in the script they show (RS 124/08, MH-412)
+        from yu_font import cyrillic_paragraphs  # noqa: PLC0415
+        text = "\n".join(t for t, _ in cyrillic_paragraphs(fetch(act, page, offline)))
     else:
         # "syllable_spaces": spaces at every hyphenation point dropped (pdf_text.syllable_space; RS 134/11, MH-405)
         text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE, page.get("syllable_spaces", False)))
@@ -929,6 +933,9 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page in case or punctuation:\n  "
                          + "\n  ".join(left))
 
+    # "script": the act as compared above (the base in the gazette's wording, before the amendments), kept for a
+    # conversion to the script the gazette prints (RS Zakon o stvarnim pravima, MH-412)
+    compared = copy.deepcopy(articles) if act.get("script") else None
     fixed += act["fix_after"](act, articles) if act.get("fix_after") else []
 
     edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
@@ -1007,6 +1014,11 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     sequence = [p for p in check_sequence(articles) if p.removesuffix(" has no text") not in annulled]
     if sequence:
         raise SystemExit(f"{act['slug']}: irregular article sequence after the amendments: {sequence}")
+
+    # "script": a callable that writes the finished Latin text in the gazette's script and checks it against the
+    # gazette pages in that script, returning notes (compared base, finished articles, edits, offline; MH-412)
+    if act.get("script"):
+        fixed += act["script"](act, compared, articles, edits, offline)
 
     checked = ("in the amending law's adopted text and gazette page"
                if all(a["act"] in act["gazette_pages"] for a in act["amendments"])

@@ -17,6 +17,11 @@ numbers ('(2)') the .doc keeps as Word list numbering (rs_education.restore_labe
 the adopted texts of the amending laws are compared with their pages. MH-389 had compared the .doc only with the Ministry
 of Justice of RS's Cyrillic PDF of the adopted law, which has the adopted wording, not the gazette's.
 
+Script (MH-412): the gazette prints the act in Cyrillic, so the finished Latin text is written in Cyrillic (to_cyrillic.py)
+and checked against the same gazette pages read in Cyrillic (cyrillic(): the base letter for letter against 124/08 read with
+yu_font.cyrillic_paragraphs, the inserted texts against the amendments' Cyrillic pages, 21/26 against the Assembly's
+Cyrillic adopted text). articles.jsonl is Cyrillic; the edit list and the corrections stay Latin.
+
   zakon-o-stvarnim-pravima   Zakon o stvarnim pravima 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15,
                              18/16 (U-27/14), 107/19, 1/21 (U-5/20), 119/21 (U-105/20), 21/26.
 
@@ -24,6 +29,7 @@ of Justice of RS's Cyrillic PDF of the adopted law, which has the adopted wordin
 Assembly's Latin text and the gazette page of 124/08.
 """
 import argparse
+import difflib
 import re
 import sys
 from pathlib import Path
@@ -37,7 +43,8 @@ LIST = "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/"
 # правима са измјенама и допунама') posted by the Republička uprava za geodetske i imovinsko-pravne poslove (rgurs.org,
 # 'Zakonska regulativa' > 'Zakoni'), read from the Wayback Machine (rgurs.org does not answer; MH-404). 124/08, 3/09 and
 # 58/09 are set in the Cyrillic YU font 'CirTimes New Roman', whose text layer reads as YU-coded Latin ('Slu`beni', '^lan');
-# yu_font.decode reads it as its Latin transliteration. All pages are the Cyrillic edition (MH-407).
+# yu_font.decode reads it as its Latin transliteration (for the comparison with the Latin adopted text) and
+# yu_font.cyrillic_paragraphs as the Cyrillic it shows (CYRILLIC_PAGES). All pages are the Cyrillic edition (MH-407).
 RGURS = ("https://web.archive.org/web/20230314105546id_/https://www.rgurs.org/uploads/laws/60_1.%20%D0%97%D0%B0%D0%BA%D0%BE"
          "%D0%BD%20%D0%BE%20%D1%81%D1%82%D0%B2%D0%B0%D1%80%D0%BD%D0%B8%D0%BC%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BC%D0%B0%20"
          "%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0"
@@ -408,6 +415,180 @@ def fix(act: dict, articles: list[dict]) -> list[str]:
             "them (rs_property.py, fix)."]
 
 
+# The act in Cyrillic (MH-412). The gazette prints it in Cyrillic (all its pages are the Cyrillic edition: MH-404,
+# MH-407), so the finished Latin text, put word for word in the gazette's wording above, is written in Cyrillic
+# (to_cyrillic) and checked: the base, as compared with the gazette page of 124/08, letter for letter against the same
+# page read in the script it shows (yu_font.cyrillic_paragraphs: the Cyrillic YU font 'CirTimes New Roman'); every text
+# an amendment puts in against that amendment's Cyrillic text; and the Latin transliteration of the result against the
+# Latin text.
+CYRILLIC_TITLE = "Закон о стварним правима"
+# The 124/08, 3/09 and 58/09 pages read in Cyrillic: the same pages as `gazette_pages`, with the markers as they read so.
+CYRILLIC_PAGES = {
+    "124/08": {"url": RGURS, "file": RGURS_FILE, "decode": "yu_cyrillic", "start": "ЗАКОН\nО СТВАРНИМ ПРАВИМА",
+               "end": "Број: 01-1877/08", "drop": [("ЈУ Службени гласник Републике Српске, Бања Лука", "Језик")]},
+    "3/09": {"url": RGURS, "file": RGURS_FILE, "decode": "yu_cyrillic", "start": "ИСПРАВКУ\nЗакона о стварним правима",
+             "end": "Број: 02-2-05/09"},
+    "58/09": {"url": RGURS, "file": RGURS_FILE, "decode": "yu_cyrillic", "start": "Члан 1.\nУ Закону о стварним правима",
+              "end": "Број: 01-960/09"},
+}
+# 21/26: no gazette page was found; the National Assembly's Cyrillic adopted text (its Latin text is the edit's source)
+CYRILLIC_21_26 = {"url": ASSEMBLY + "ci/Zakon%20o%20izmj%20Zakona%20o%20stvarnim%20pravima.zip",
+                  "file": "Zakon_o_izmj_Zakona_o_stvarnim_pravima_ci.zip", "end": "Број: 02/1-021-1667/25"}
+# Latin terms the Cyrillic edition prints in Latin (čl. 53 st. 3, čl. 63 st. 4, …: 'clausula intabulandi')
+KEEP_LATIN = frozenset({"clausula", "clausule", "intabulandi"})
+# Words whose Latin digraph is two Cyrillic letters (none found in this act; the checks below would show one)
+EXCEPTIONS: dict[str, str] = {}
+# A chapter numeral at the start of a level of 'part' ('DRUGI DIO / III PRAVO …'): set in a Latin font on the page
+ROMAN = re.compile(r"^([IVX]+) ")
+# Latin letters typed for their Cyrillic look-alikes inside a Cyrillic word of a source (the 107/19 page 'којe', čl. 4;
+# the 21/26 adopted text 'рјешавањa', čl. 1): read as the Cyrillic letters for the lookups (LOOKALIKES finds them)
+LOOKALIKE_LETTERS = dict(zip("aeojpcxyAEOJPCXYTMHKB", "аеојрсхуАЕОЈРСХУТМНКВ"))
+LOOKALIKE = re.compile(r"\w*[а-яА-Яђјљњћџ]\w*")
+
+
+def lookalikes(text: str) -> tuple[str, list[str]]:
+    """The text with Latin look-alike letters inside Cyrillic words read as Cyrillic, and the words so read."""
+    found = []
+
+    def fix(m: re.Match) -> str:
+        w = m.group(0)
+        if re.search(r"[A-Za-z]", w):
+            found.append(w)
+            return "".join(LOOKALIKE_LETTERS.get(c, c) for c in w)
+        return w
+    return LOOKALIKE.sub(fix, text), found
+
+
+def cyrillic_field(text: str, field: str) -> str:
+    from to_cyrillic import to_cyrillic  # noqa: PLC0415
+    if field != "part":
+        return to_cyrillic(text, EXCEPTIONS, KEEP_LATIN)
+    out = []
+    for level in text.split(" / "):
+        m = ROMAN.match(level)
+        out.append((m.group(1) + " " + to_cyrillic(level[m.end():], EXCEPTIONS, KEEP_LATIN)) if m
+                   else to_cyrillic(level, EXCEPTIONS, KEEP_LATIN))
+    return " / ".join(out)
+
+
+def cyrillic_articles(articles: list[dict]) -> list[dict]:
+    """The articles with every text field in Cyrillic ('article' ids stay Latin: corpus/README.md)."""
+    out = []
+    for a in articles:
+        b = dict(a)
+        for field in ("part", "section", "heading"):
+            if a.get(field):
+                b[field] = cyrillic_field(a[field], field)
+        b["paragraphs"] = [cyrillic_field(p, "text") for p in a["paragraphs"]]
+        out.append(b)
+    return out
+
+
+def cyrillic_tokens(text: str) -> list[str]:
+    """rs_education.strict_words in Cyrillic: words keeping their case (a word in capitals folded) and the marks
+    . , ; : ( ) / as tokens. The article headings act_words writes ('Član N.') read 'Члан N.'."""
+    text = text.replace("Član ", "Члан ")
+    return [t.casefold() if t.isupper() else t for t in re.findall(r"\w+|[.,;:()/]", text)]
+
+
+def cyrillic_squeeze(text: str) -> str:
+    """An inserted text for lookup, letter for letter in Cyrillic and case (a word in capitals folded), without
+    whitespace, hyphens, dashes and quotation marks (95/11 spaces words into syllables and hyphenates them)."""
+    text = re.sub(r"\w+", lambda m: m.group(0).casefold() if m.group(0).isupper() else m.group(0), text)
+    return re.sub(r"[\s\-–—\u00ad„“”\"'‘’]", "", text)
+
+
+def cyrillic(act: dict, compared: list[dict], articles: list[dict], edits: list[dict], offline: bool) -> list[str]:
+    """Writes the articles in Cyrillic, in place, after the checks described above CYRILLIC_TITLE; returns notes."""
+    from fetch_act import lines_of  # noqa: PLC0415
+    from rs_zoup import latin  # noqa: PLC0415
+    pages = dict(act, gazette_pages=dict(act["gazette_pages"], **CYRILLIC_PAGES))
+    problems = []
+    # 1. the base, letter for letter against the 124/08 page in Cyrillic (whitespace-only differences aside, as in the
+    # Latin comparison: 'SR BiH' / 'SRBiH')
+    base = cyrillic_articles(compared)
+    page = rs_education.gazette_text(pages, "124/08", offline)
+    ours, where = rs_education.act_words(base, CYRILLIC_TITLE.upper(), cyrillic_tokens)
+    theirs = cyrillic_tokens(page)
+    base_words = len(ours)
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes():
+        x, y = " ".join(ours[i1:i2]), " ".join(theirs[j1:j2])
+        if op != "equal" and re.sub(r"\s", "", x) != re.sub(r"\s", "", y):
+            problems.append(f"124/08 {where[min(i1, len(where) - 1)]}: {x or '∅'} | gazette: {y or '∅'}")
+    # 2. every text an amendment puts in, in that amendment's Cyrillic text (not the case forms of 'javna evidencija'
+    # 95/11 čl. 1 asks for 'u odgovarajućem padežu' and does not print: 'inflected', as in the Latin lookup)
+    texts = {key: rs_education.gazette_text(pages, key, offline) for key in ("3/09", "58/09", "95/11", "60/15", "107/19")}
+    adopted = "\n".join(lines_of(rs_education.fetch(act, CYRILLIC_21_26, offline), CYRILLIC_21_26["file"], "",
+                                  word_numbering=True))
+    texts["21/26"] = adopted[:adopted.index(CYRILLIC_21_26["end"])]
+    slips = {}
+    for key in texts:
+        texts[key], found = lookalikes(texts[key])
+        if found:
+            slips[key] = found
+    sources = {key: cyrillic_squeeze(text) for key, text in texts.items()}
+    looked_up = 0
+    for edit in edits:
+        key = edit["by"].split()[0]
+        if edit.get("inflected"):
+            continue
+        for text in rs_education.added_text(edit):
+            bare = re.sub(r"^\(\d+\)\s*", "", text)
+            if len(re.sub(r"\W", "", bare)) < 4 or bare == "(brisano)":
+                continue
+            if key not in sources:
+                problems.append(f"{edit['by']}: no Cyrillic text to look up {text[:60]!r} in")
+                continue
+            if cyrillic_squeeze(cyrillic_field(bare, "text")) not in sources[key]:
+                problems.append(f"{edit['by']}: not in its Cyrillic text: {cyrillic_field(bare, 'text')[:70]!r}")
+            looked_up += 1
+    # 3. the finished text, and its Latin transliteration against the Latin text ('NJ' and 'LJ' in capitals read
+    # back 'Nj', 'Lj')
+    done = cyrillic_articles(articles)
+
+    def back(text: str) -> str:
+        return re.sub(r"(?<=[NL])J|(?<=D)Ž", lambda m: m.group(0).lower(), text)
+    for a, b in zip(articles, done):
+        for field in ("part", "section", "heading"):
+            if a.get(field) and latin(b[field]) != back(a[field]):
+                problems.append(f"{a['article']} {field}: {b[field]!r} does not read back as {a[field]!r}")
+        for x, y in zip(a["paragraphs"], b["paragraphs"]):
+            if latin(y) != back(x):
+                problems.append(f"{a['article']}: {y[:60]!r} does not read back as {x[:60]!r}")
+    # 4. every word of the finished text with a letter written from a Latin digraph (љ, њ, џ), or with л, н, д before
+    # ј, ж (a digraph that might be two letters), is in the Cyrillic sources: a word of the 124/08 page, or letters of an
+    # amendment's text (95/11 spaces words into syllables). The other letters map one to one.
+    known = set(cyrillic_squeeze(w).casefold() for w in re.findall(r"\w+", page))
+    pool = "\n".join(sources.values()).casefold()
+    unknown = sorted({w for b in done for t in [b.get("part", ""), b.get("section", ""), b.get("heading", "")] + b["paragraphs"]
+                      for w in re.findall(r"\w+", t.casefold())
+                      if re.search("[љњџ]|лј|нј|дж", w) and w not in known and w not in pool})
+    digraph_words = len({w for b in done for t in [b.get("part", ""), b.get("section", ""), b.get("heading", "")] + b["paragraphs"]
+                         for w in re.findall(r"\w+", t.casefold()) if re.search("[љњџ]|лј|нј|дж", w)})
+    if unknown:
+        problems.append(f"Cyrillic words found in no source: {unknown}")
+    if problems:
+        raise SystemExit(f"{act['slug']}: the Cyrillic text does not check:\n  " + "\n  ".join(problems))
+    articles[:] = done
+    said = "; ".join(f"{key}: {', '.join(repr(w) for w in words)}" for key, words in slips.items())
+    return [f"Script (MH-412): the act is recorded in Cyrillic, the script of its gazette pages (all of them the Cyrillic "
+            f"edition). The text described above was put word for word in the gazette's wording in Latin (the Assembly's "
+            f"Latin adopted text and the Latin edits) and is then written in Cyrillic by scripts/corpus/to_cyrillic.py, "
+            f"letter for letter (lj, nj, dž as љ, њ, џ; no word was found whose digraph is two letters), except the Roman "
+            f"chapter numerals of the division titles and 'clausula intabulandi' (čl. 53, 54), which the Cyrillic edition "
+            f"also prints in Latin. Checked on every build (rs_property.cyrillic): the base text ({base_words} words and "
+            f"marks . , ; : ( ) /, case kept, words in capitals folded) against the gazette page of 124/08 read in "
+            f"Cyrillic (yu_font.cyrillic_paragraphs), letter for letter, with no difference; the {looked_up} texts the "
+            f"amendments put in against the Cyrillic gazette pages of 3/09 and 58/09 (the same YU font), 95/11, 60/15 and "
+            f"107/19 (Unicode text layer), and, for 21/26, whose gazette page was not found, against the National "
+            f"Assembly's Cyrillic adopted text ('ci/Zakon o izmj Zakona o stvarnim pravima.zip'); the {digraph_words} "
+            f"distinct words with љ, њ, џ (or л, н, д before ј, ж) against the same sources; and the Latin "
+            f"transliteration of the text against the Latin text. Latin look-alike letters inside Cyrillic words of these "
+            f"sources are read as the Cyrillic letters ({said}); the text has the Cyrillic letters. Quotation marks „…“ "
+            f"and the spacing the comparison does not read ('СР БиХ' / 'СРБиХ') stay as in the Latin text (the Cyrillic "
+            f"pages print “…”). Words of the act quoted in the other notes are in Latin, as the Latin text reads."]
+
+
 NOTES = [
     "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text is "
     "the Zakon o stvarnim pravima adopted by the National Assembly of Republika Srpska on 25 November 2008 (Broj: "
@@ -427,8 +608,9 @@ NOTES = [
     "The pages of 124/08, 3/09 and 58/09 are set in the Cyrillic YU font 'CirTimes New Roman' (Cyrillic glyph widths), "
     "whose text layer reads as YU-coded Latin ('Slu`beni', '^lan'); scripts/corpus/yu_font.py decodes it to its Latin "
     "transliteration, which is what was compared, and the gazette's words quoted in these notes are so transliterated. "
-    "The act is published in Cyrillic, so this Latin text, the Assembly's own Latin version put in the gazette's wording, "
-    "is not in the published script (corpus/README.md; MH-407, MH-412). The agency's older site "
+    "The act is published in Cyrillic, and since MH-412 it is recorded in Cyrillic: the Latin text so "
+    "built is written in Cyrillic and checked against the same pages read in Cyrillic (the note 'Script' below). "
+    "The agency's older site "
     "posted 124/08 and 95/11 alone in a RAR ('/dokumenti/zakoni/Zakon o stvarnim pravima.rar'): the same text of 124/08, "
     "token for token. MH-389 had compared the .doc only with the Ministry of Justice of RS's Cyrillic PDF of the adopted "
     "law (vladars.net), which has the adopted wording.",
@@ -503,8 +685,7 @@ NOTES = [
     "were read only for the issues named here). The Constitutional Court's search page answered 'Održavanje sajta' "
     "(2026-12-16); the decisions were identified from the citation in 21/26 čl. 1 and the act lists of 18/16, 1/21 and 119/21, and read "
     "as PDFs.",
-    "Kept as published: language ijekavian; the Assembly's Latin text writes Cyrillic 'Њ' in capitals as 'Nj' ('IV PRAVO "
-    "GRAĐENjA'); čl. 307 and čl. 343 print no title; čl. 356 st. 3 (60/15, now st. 4) 'do "
+    "Kept as published: language ijekavian; čl. 307 and čl. 343 print no title; čl. 356 st. 3 (60/15, now st. 4) 'do "
     "donošenja posebnog Zakona'. Article titles printed above 'Član N.' are 'heading', numbered titles ('1. Susvojina') "
     "'section'; the titles of čl. 335 and 336, which the .doc breaks after a comma, are joined as the gazette prints them.",
 ]
@@ -512,7 +693,8 @@ NOTES = [
 ACTS = [
     {
         "slug": "zakon-o-stvarnim-pravima",
-        "title": "Zakon o stvarnim pravima",
+        "title": CYRILLIC_TITLE,   # compared with the gazette's Latin reading through its transliteration (as_latin)
+        "script": cyrillic,         # written in Cyrillic after the Latin checks (MH-412)
         "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words; MH-404)
         "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog "
                    "suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
@@ -600,7 +782,7 @@ ACTS = [
         "recipe": "rs_property.py",
         "other_urls": [LIST + "zakon-o-stvarnim-pravima", LIST + "zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima",
                        LIST + "zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima-1",
-                       LIST + "zakon-o-izmjeni-zakona-o-stvarnim-pravima",
+                       LIST + "zakon-o-izmjeni-zakona-o-stvarnim-pravima", CYRILLIC_21_26["url"],
                        COURT + "U-27_14.pdf", COURT + "U-5_20.pdf", COURT + "U-105_20.pdf"],
     },
 ]

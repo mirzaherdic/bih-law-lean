@@ -23,7 +23,7 @@ Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font 
 ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
 decoding one, run `python3 scripts/corpus/yu_fonts.py FILE.pdf`, which tells them apart by font name and glyph
 widths. Text in a Cyrillic YU font ("CirTimes …", "Times-C") is read in Cyrillic with `yu_font.cyrillic_paragraphs`,
-text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). Official texts of laws are not protected by
+text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). An act built from a Latin text (an Assembly's adopted text) whose gazette prints it in Cyrillic is written in Cyrillic with `scripts/corpus/to_cyrillic.py` and checked letter for letter against the gazette pages read in Cyrillic (an `rs_education` act's `"script"` hook; RS Zakon o stvarnim pravima, MH-412). Official texts of laws are not protected by
 copyright in BiH, but commercial consolidated editions and their notes can be: take text from
 official gazettes and parliament or government sites, not from paid databases.
 
