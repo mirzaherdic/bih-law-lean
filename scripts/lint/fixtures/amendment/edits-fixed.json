@@ -1,0 +1,9 @@
+[
+ {"op": "insert_paragraph", "by": "Nacrt čl. 1", "article": "čl. 2", "after": 1, "expect": "Zahtjev se podnosi",
+  "text": "Zahtjev se može podnijeti i elektronskim putem."},
+ {"op": "replace", "by": "Nacrt čl. 2", "article": "čl. 3", "paragraph": 1, "old": "člana 2. stav 3.", "new": "člana 2. stav 4."},
+ {"op": "replace_article", "by": "Nacrt čl. 3", "article": "čl. 4", "expect": "Organ može produžiti", "paragraphs": ["(brisano)"]},
+ {"op": "replace", "by": "Nacrt čl. 4", "article": "čl. 5", "paragraph": 1, "old": "roka iz člana 4.", "new": "roka iz člana 3."},
+ {"op": "delete_paragraph", "by": "Nacrt čl. 5", "article": "čl. 6", "paragraph": 2, "expect": "Žalba ne odgađa"},
+ {"op": "replace_article", "by": "Nacrt čl. 6", "article": "čl. 7", "expect": "Izuzetno od člana 6.", "paragraphs": ["(brisano)"]}
+]
