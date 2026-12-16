@@ -74,11 +74,15 @@ def paragraph(paragraphs: list[str], st: str) -> str | None:
 
 def list_item_match(text: str, t: str) -> re.Match | None:
     """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237); lettered
-    items "d)" run to the next lettered item (constitutions, MH-63)."""
-    nxt = r"[a-z]" if t.isalpha() else r"\d+"
+    items "d)" run to the next lettered item (constitutions, MH-63), also past "z)" ("mm)", "aaa)": Brčko
+    and FBiH definition and penalty lists, MH-371); else an item "T." on a line of its own after the first
+    (CBBiH čl. 2 st. 3 "g.", FBiH Constitution čl. V.11 "2.", MH-371)."""
+    nxt = r"[a-z]{1,4}" if t.isalpha() else r"\d+"
     match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
     if not match:
         match = re.search(rf"\n\({t}\)(.*?)(?=\n\(\d+\)|\Z)", text, re.S)
+    if not match:
+        match = re.search(rf"\n{t}\.\s(.*?)(?=\n{nxt}\.\s|\Z)", text, re.S)
     return match
 
 

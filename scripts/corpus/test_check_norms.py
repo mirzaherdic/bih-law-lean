@@ -122,6 +122,16 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("not verbatim in čl. 5 st. 1", problems)
         self.assertIn("čl. 5 has no paragraph (3)", problems)
 
+    def test_list_items_past_z_and_with_a_full_stop(self):
+        """MH-371: "mm)" runs to the next lettered item, not to the end; items "g." and "2." on their own lines."""
+        text = "Pojmovi:\nll) prvi pojam,\nmm) drugi pojam,\nnn) treći pojam."
+        self.assertEqual(check_norms.list_item(text, "mm"), "\nmm) drugi pojam,")
+        self.assertEqual(check_norms.list_item(text, "ll"), "\nll) prvi pojam,")
+        text = "Zadaci su:\na. da prima depozite;\nb. da izdaje propise."
+        self.assertEqual(check_norms.list_item(text, "a"), "\na. da prima depozite;")
+        self.assertEqual(check_norms.list_item("1. Prvi stav.\n2. Drugi stav.", "1"), None)  # not the first line
+        self.assertEqual(check_norms.list_item("1. Prvi stav.\n2. Drugi stav.", "2"), "\n2. Drugi stav.")
+
     def test_constitution_ids_and_partial_coverage(self):
         """Roman article ids, paragraphs printed "7. Title", lettered items; norms_partial skips coverage (MH-63)."""
         articles = [{"article": "čl. I", "paragraphs": ["Uvod bez broja.", "7. Državljanstvo\nPostoji državljanstvo, pod uslovom da:\n"
