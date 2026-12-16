@@ -4193,5 +4193,2155 @@
     "rejected_reason": "Settled by an express exception: st. 6 says itself that a modification 'u smislu stava (5)' is not possible for increases up to 5 % / 10 %, and st. 7 limits a claim above that to the excess; read together they give one band (the supplier bears the first 5 % / 10 %, the excess up to 30 % may be modified). The `express` rule decides it.",
     "found_in": "MH-114",
     "found_at": "2026-12-15"
+  },
+  {
+    "id": "BIH-0090",
+    "title": "Extraordinary general meeting of a bank: every step needs two thirds of the represented shares (ZoB čl. 44 st. 7) vs a simple majority for all matters other than čl. 45 st. 1 tač. a, f, h and i (ZoB čl. 45 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 44 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Bilo koji korak poduzet na vanrednoj skupštini mora biti odobren od dvije trećine zastuplјenih dionica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 45 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Skupština banke odlučuje 2/3 većinom zastuplјenih dionica o nadležnostima iz stava (1) tač. a), f), h) i i) ovog člana, a natpolovičnom većinom zastuplјenih dionica u ostalim slučajevima."
+      }
+    ],
+    "explanation": "An extraordinary general meeting of an FBiH bank, convened at the Agency's request (čl. 44 st. 2 tač. c), elects a supervisory board member (čl. 45 st. 1 tač. k); 60 % of the represented shares vote for. Under čl. 45 st. 2 the resolution is adopted (simple majority 'u ostalim slučajevima'); under čl. 44 st. 7 it is not ('bilo koji korak … dvije trećine'). The voting committee (čl. 43 st. 10) cannot declare a result that honours both. Neither article has an exception clause, posterior does not order provisions of one act, and specialis does not clearly decide: čl. 44 st. 7 is narrower by kind of meeting (extraordinary only) but wider by matter (every step), čl. 45 st. 2 the reverse, so the scopes cross. Doubt: a reader may take čl. 44 as the special regime of extraordinary meetings as a whole; if so, the collision is settled for them and čl. 45 st. 2 governs only annual meetings. Neither 22/25 nor 59/26 touched these articles. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0091",
+    "title": "Confidential supervisory information: may be disclosed to no other person except in a form that does not identify the bank (Zakon o Agenciji FBiH čl. 39 st. 1–2) vs the Agency must give the shareholders a report on the bank's operation based on its supervision (ZoB čl. 165 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 39 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Povjerljive informacije ne smiju se otkrivati bilo kojem drugom licu ili državnom tijelu osim u zajedničkom ili sažetom obliku, na osnovu kojeg nije moguće utvrditi pojedine banke"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 39 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Ovlaštena lica moraju čuvati sve informacije koje su dobili tokom supervizije ili obavljanja svojih dužnosti za Agenciju kao povjerljive."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 165 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Agencija će za potrebe skupštine, na osnovu obavljenog nadzora, sačiniti izvještaj o poslovanju banke i učiniti ga dostupnim dioničarima."
+      }
+    ],
+    "explanation": "A bank does not carry out an early-intervention measure (ZoB čl. 164 st. 1 tač. c), so the Agency convenes the general meeting itself (čl. 165 st. 1). ZoB čl. 165 st. 2 obliges it to draw up a report on that bank's operation 'na osnovu obavljenog nadzora' and make it available to the shareholders; the Zakon o Agenciji forbids disclosing information obtained in supervision to any other person except in a form from which the individual bank cannot be identified (čl. 39 st. 2). A report on one named bank cannot be anonymous, and none of the exceptions applies (čl. 39 st. 3: criminal proceedings, bankruptcy or liquidation; čl. 40 uses; čl. 41 st. 1 recipients: supervisors, courts, auditors, deposit insurance and others, not shareholders). Priority: both laws of one order and rank; ZoB 27/17 (published 12. 4. 2017) is the earlier and more special act, the Zakon o Agenciji 75/17 (October 2017) the later and general one: lex posterior generalis against lex prior specialis, unsettled. Neither has a clause yielding to the other. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0092",
+    "title": "Liability of an external administrator: liable to the bank for damage unless he proves he acted conscientiously, through ZoB čl. 171 st. 8 and čl. 56 st. 9, vs not liable unless intent or gross negligence is proven by a final decision (Zakon o Agenciji FBiH čl. 8 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 171 st. 8",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Na eksternog upravnika primjenjuju se odredbe ovoga zakona koje se odnose na odredbe člana 67. stav (1) ovoga zakona i odredbe čl. 55. i 56. ovoga zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 56 st. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Članovi nadzornog odbora banke solidarno odgovaraju banci za štetu koja nastane kao poslјedica činjenja, nečinjenja ili propuštanja ispunjavanja njihovih dužnosti, osim ako ne dokažu da su u ispunjavanju svojih dužnosti obavlјanja nadzora nad upravlјanjem bankom postupali savjesno"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 8 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "ne odgovaraju za štetu koja nastane prilikom obavlјanja dužnosti u primjeni propisa kojima se uređuju banke"
+      }
+    ],
+    "explanation": "An external administrator appointed by the Agency (ZoB čl. 171) negligently, but not grossly, lets a collateral lapse, and the bank sues him. ZoB čl. 171 st. 8 applies čl. 56 to him, and čl. 56 st. 9 makes him liable unless he proves he acted conscientiously (ordinary fault, burden on him). The Zakon o Agenciji čl. 8 st. 2 names 'privremene/eksterne upravnike' and excludes their liability unless a final decision proves intent or gross negligence (and st. 3 keeps that after their duties end). The court cannot both award and refuse the claim. Reconciling attempt: čl. 171 st. 8 cites only čl. 67 st. 1 of the management-board article (duties, not liability), which hints that only duties were meant; but it imports čl. 55 and 56 whole, liability paragraph included. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general (it covers the Agency, its staff, advisers, administrators and liquidators): unsettled (posterior generalis against prior specialis). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0093",
+    "title": "Order to sell shares acquired without consent: an appeal against an Agency act suspends it (Zakon o Agenciji FBiH čl. 12 st. 4) vs the acquirer loses all rights from the shares from receipt of the order (ZoB čl. 37 st. 4, 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 12 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Žalba na akt Agencije ima odloženo dejstvo, osim u slučajevima iz stava (3) ovog člana kao i u svim drugim slučajevima gdje bi odlaganje izvršenja rješenja moglo imati posljedice na finansijsku stabilnost u kojim žalba ne odlaže izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 37 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Od prijema rješenja iz stava (1) ovog člana sticalac ne može ostvarivati nikakva prava ni iz jedne dionice za koju je naložena prodaja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 37 st. 5 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "obezbijedi da sticalac iz stava (1) ovog člana ne ostvaruje nikakva prava ni iz jedne dionice za koju je dat nalog za prodaju,"
+      }
+    ],
+    "explanation": "A person acquires 15 % of a bank's shares without the Agency's prior consent; the Agency orders the sale (ZoB čl. 37 st. 1), the order is received on 1 March and appealed within 15 days (Zakon o Agenciji čl. 12 st. 2; a sale order is not among the acts of st. 3, which take eight days and no suspension). At a general meeting on 20 March, ZoB obliges the bank to keep the acquirer from voting (čl. 37 st. 4, st. 5 tač. a: 'od prijema rješenja'); under the Zakon o Agenciji the appealed order is suspended, so the acquirer keeps his rights. ZoB čl. 6 st. 2 itself sends appeals to the rules on the Agency. Reconciling readings: the loss of rights may be a statutory effect of receipt rather than execution of the order (but st. 4 ties it expressly to receipt, not finality); and the Agency may find that delay 'moglo imati posljedice na finansijsku stabilnost' (an open term the Agency decides, reviewed by its second-instance commission), in which case the appeal does not suspend and there is no conflict. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0094",
+    "title": "Replacing a supervisory board member whose consent the Agency revoked: the general meeting must appoint a new member at its first, urgently convened session (ZoB čl. 53 st. 4) vs only a person with the Agency's prior consent may be appointed (ZoB čl. 51 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 53 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Ako Agencija ukine saglasnost za imenovanje člana nadzornog odbora, skupština banke dužna je, na prvoj narednoj sjednici, koja mora biti hitno sazvana, donijeti odluku o razrješenju člana nadzornog odbora i imenovanju novog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 51 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Članom nadzornog odbora banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije"
+      }
+    ],
+    "explanation": "The Agency revokes a supervisory board member's consent on 1 March (čl. 53 st. 1); the bank has no candidate with consent. The urgently convened meeting can be held on 15 March at the earliest (14 days' notice, čl. 44 st. 3), while a consent requires a documented application (čl. 51 st. 3) and the law sets the Agency no deadline. At that session čl. 53 st. 4 obliges the meeting to appoint a new member; čl. 51 st. 1 forbids appointing anyone without prior consent. Unlike the management board (čl. 65 st. 12, an acting chair without consent for up to 90 days), the law gives the supervisory board no interim rule, and čl. 52 st. 2 (dismiss now, apply within 30 days) concerns changes the bank starts. Priority: one act; čl. 53 st. 4 is narrower but has no 'bez prethodne saglasnosti', so whether it overrides čl. 51 st. 1 is unclear. Open term: 'hitno sazvana' — if urgency allows waiting until a candidate has consent, the collision disappears. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0095",
+    "title": "Auditor of a bank: the general meeting may appoint it until 30 September (ZoB čl. 118 st. 1) vs the Agency appoints it within 30 days of the annual general meeting if the bank has not complied with st. 1 (ZoB čl. 118 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 118 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Skupština banke, uz prethodnu saglasnost Agencije, imenuje društvo za reviziju najkasnije do 30. septembra tekuće godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 118 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Ukoliko banka ne postupi u skladu sa st. (1) i (2) ovog člana, Agencija će imenovati društvo za reviziju u roku od 30 dana od dana održavanja godišnje sjednice skupštine dioničara."
+      }
+    ],
+    "explanation": "A bank's annual general meeting is held on 15 June (the audit report is due by 31 May, čl. 124 st. 1, so annual meetings fall in the first half of the year) and appoints no auditor. Read as triggered by the annual meeting's omission, st. 3 obliges the Agency to appoint an auditor by 15 July, while st. 1 still allows the bank's meeting to appoint one until 30 September (two auditors, or the bank's right cut short). Read as triggered only by a breach of st. 1 (after 30 September), the Agency's 30 days from the annual meeting have run out before its duty arises. Either way the two paragraphs cannot both be followed in the common case of an annual meeting before September; no exception clause, one act. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0096",
+    "title": "Fine on the responsible person of a legal person that acquires bank shares without consent: 2 000–10 000 KM (ZoB čl. 243 st. 1 tač. d, st. 2) vs 1 000–5 000 KM (ZoB čl. 246 st. 1–2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 243 st. 1 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "stekne dionice banke na način suprotno odredbi člana 29. st. (1), (2) i (5) ovog zakona;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 243 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se odgovorno lice iz pravnog lica novčanom kaznom od 2.000,00 KM do 10.000,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 246 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Za prekršaj kaznit će se dioničar banke koji je pravno lice ako stekne dionice banke ili postupi suprotno odredbi člana 29. st. (1), (2) i (5) ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 246 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Za prekršaj kaznit će se odgovorno lice pravnog lica koji počini prekršaj iz stava (1) ovoga člana novčanom kaznom od 1.000,00 KM do 5.000,00 KM."
+      }
+    ],
+    "explanation": "A company already holding 5 % of a bank's shares buys up to 15 % without the Agency's consent (čl. 29). Both čl. 243 st. 1 tač. d ('drugo pravno lice') and čl. 246 st. 1 ('dioničar banke koji je pravno lice') describe the offence; the fine on the legal person is the same (10 000–50 000 KM), but for its responsible person čl. 243 st. 2 sets 2 000–10 000 KM and čl. 246 st. 2 1 000–5 000 KM. A fine of 8 000 KM is allowed by one and forbidden by the other; the same overlap exists for failure to obey a sale order (čl. 243 st. 1 tač. f, čl. 246 st. 1). The scopes cross (čl. 243 reaches indirect acquirers who are not shareholders; čl. 246 reaches a bank that is a shareholder, which 'drugo pravno lice' seems to exclude), so specialis does not cleanly decide; one act, no posterior. The fines for natural persons agree (čl. 243 st. 3, čl. 246 st. 3). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0097",
+    "title": "Agency director, deputy or board member who resigned: stays at most three months from the resignation (Zakon o Agenciji FBiH čl. 29 st. 2) vs one whose mandate has expired stays until Parliament appoints a successor (čl. 26 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 29 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "U slučaju podnošenja ostavke člana Upravnog odbora, direktor i zamjenik direktora ostaje na dužnosti do razrješenja, a najduže tri mjeseca od dana podnošenja ostavke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 26 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Ako se do isteka mandata imenovanih članova Upravnog odbora, direktora ili zamjenika direktora Agencije ne izvrše nova imenovanja, postojeći članovi Upravnog odbora, direktor ili zamjenik direktora Agencije nastavit će obavljati svoje dužnosti do momenta kada Parlament izvrši novo imenovanje ovih članova u skladu sa ovim zakonom."
+      }
+    ],
+    "explanation": "The Agency's director resigns on 1 March; the mandate expires on 31 March; on 1 June Parliament has still appointed no one. Čl. 29 st. 2 ends the director's duty three months after the resignation (1 June); čl. 26 st. 2 keeps a director whose mandate has expired in office until a new appointment. The scopes cross (resignation vs expiry), one act, no exception clause. Doubt: čl. 29 st. 2 is garbled as printed ('ostavke člana Upravnog odbora, direktor i zamjenik direktora ostaje'), and a reader may give the resignation rule priority as the person's own choice. Text: Zakon o Agenciji za bankarstvo FBiH 75/17 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0098",
+    "title": "Appeal against an Agency act dismissing members of a bank's management or supervisory board: eight days and no suspensive effect (Zakon o Agenciji FBiH čl. 12 st. 3–4) vs 15 days with suspensive effect (Odluka o superviziji čl. 21 st. 2, 3, 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Izuzetno, protiv akta Agencije o oduzimanju dozvole, imenovanju savjetnika, privremenog/eksternog upravnika, posebnog upravnika i likvidatora i razrješenja članova uprave i nadzornog odbora, te primjene instrumenta restrukturiranja može se izjaviti žalba u roku osam dana od dana dostavljanja akta stranci."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/17",
+        "article": "čl. 12 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+        "quote": "Žalba na akt Agencije ima odloženo dejstvo, osim u slučajevima iz stava (3) ovog člana kao i u svim drugim slučajevima gdje bi odlaganje izvršenja rješenja moglo imati posljedice na finansijsku stabilnost u kojim žalba ne odlaže izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o superviziji banaka i postupcima Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 90/17, 94/21, 35/25",
+        "article": "čl. 21 st. 2",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_o_superviziji_FBA_bos.pdf",
+        "quote": "Protiv rješenja iz stava (1) ovog člana Banka može izjaviti žalbu Drugostepenoj komisiji Agencije u roku od 15 dana od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o superviziji banaka i postupcima Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 90/17, 94/21, 35/25",
+        "article": "čl. 21 st. 3",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_o_superviziji_FBA_bos.pdf",
+        "quote": "Izuzetno od stava (2) ovog člana, protiv rješenja Agencije o oduzimanju dozvole, imenovanju savjetnika, eksternog upravnika, posebnog upravnika i likvidatora, te primjene instrumenta restrukturiranja, Banka može izjaviti žalbu u roku od 8 dana od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o superviziji banaka i postupcima Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 90/17, 94/21, 35/25",
+        "article": "čl. 21 st. 5",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_o_superviziji_FBA_bos.pdf",
+        "quote": "Žalba na rješenje Agencije ima odloženo dejstvo, izuzev u slučajevima iz stava (3) ovog člana, u kojim žalba ne odlaže izvršenje rješenja."
+      }
+    ],
+    "explanation": "The Agency orders the bank, by a rješenje after an inspection, to remove members of its management board (Odluka o superviziji čl. 19 st. 5: withdrawal of consent and a demand for dismissal). The bank appeals on day 12. The Odluka's list of eight-day acts (čl. 21 st. 3) omits 'razrješenja članova uprave i nadzornog odbora', so under it the general 15 days apply and the appeal suspends execution (st. 2, 5); under the law the appeal is late (eight days, čl. 12 st. 3) and in any case does not suspend (st. 4). The second-instance commission cannot both hear it as timely and reject it as late. The Odluka also omits the law's second non-suspensive class (any act whose delay could affect financial stability). Legal basis of the Odluka: Zakon o Agenciji čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c; ZoB čl. 6 st. 2 sends appeals to the Agency law 'i provedbenim propisima Agencije', which covers procedure but not a different deadline or effect for what the law itself fixes. A bylaw against its law: specialis and posterior do not reach across ranks (the 94/21 and 35/25 amendments of the Odluka did not touch čl. 21). Text: Odluka o superviziji 90/17 with 94/21 and 35/25 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0099",
+    "title": "Founding capital of a bank: shares must be paid in full in cash before registration (ZoB čl. 24 st. 3) vs contributions in kind, transferred after registration, of up to 30 % of the cash capital (Odluka o dozvoli za rad banke čl. 11 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 24 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Dionice banke moraju biti u cijelosti uplaćene u novcu prije registracije banke, kao i prilikom svakog slјedećeg povećanja ukupne vrijednosti dionica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 11 st. 3",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+        "quote": "Osnivači prilažu i notarski ovjerenu izjavu o ulogu u stvarima i pravima, koji će služiti neposredno i isključivo bankarskim poslovima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 11 st. 3",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+        "quote": "u roku od 15 dana od dana registracije banke kod nadležnog suda pokrenuti proceduru prijenosa vlasništva nad nekretninama na banku"
+      }
+    ],
+    "explanation": "Founders subscribe 15 000 000 KM in cash and contribute a building valued at 4 000 000 KM. The Agency's decision (čl. 11 st. 3–4) lets them register the bank and start the transfer of the building within 15 days after registration (paying its value in cash only if the transfer fails, st. 4); the law requires all shares of the bank to be paid in full in cash before registration (čl. 24 st. 3). The law's only exceptions are for capital increases (čl. 25 st. 1 tač. c: in-kind contribution with the Agency's consent; čl. 25 st. 4: the Agency regulates acquisition of shares by non-cash contribution, in that context). Doubt: the law's čl. 8 tač. e and i list, among the minimum contents of the founding contract, the description and valuation of contributions in kind and the deadline to transfer them, which suggests that in-kind founding contributions exist; but it is a list of contents that can be filled without any, and does not lift čl. 24 st. 3. The decision rests on ZoB čl. 10, 13 and 248 (licensing procedure), which do not authorise in-kind founding capital; across ranks specialis does not apply. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 90/17, not amended.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0100",
+    "title": "Limit of five companies for a supervisory board member: since 22/25 memberships within one group count as one (ZoB čl. 49 st. 4) vs every company counts (Odluka o saglasnostima čl. 6 st. 12, 2017, not aligned)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 49 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "s tim da se članstvo unutar grupe tretira kao članstvo u jednom pravnom licu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 6 st. 12",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "to lice ne može biti član nadzornog odbora ili uprave u više od pet privrednih društava."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 6 st. 17",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "Agencija će odbiti zahtjev za izdavanje prethodne saglasnosti za kandidate za članove nadzornog odbora banke ako ocijeni:"
+      }
+    ],
+    "explanation": "A candidate for a bank's supervisory board sits on the boards of four companies of one group and of two other companies. Under the law, as amended by 22/25 čl. 5 (in force April 2025), the group counts as one company, so the candidate holds three seats and meets the five-company limit of čl. 49 st. 4; under the Agency's decision of 2017, which repeats the old limit without the group rule, the candidate holds six seats and the Agency must refuse consent (čl. 6 st. 17 tač. a: the candidate does not meet the conditions 'iz Zakona i ove odluke'). The decision was not amended after 22/25 (act lists 2017–2026, MH-324). Its bases (ZoB čl. 48 st. 15: conditions of st. 4 on expertise, procedure, reputation and experience) do not authorise a different count of seats, which the law now fixes itself. Doubt: the law states an eligibility bar, not an entitlement to consent; the conflict is that the decision keeps a bar the law expressly narrowed. Bylaw against law: unsettled (posterior and specialis do not reach across ranks). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0101",
+    "title": "Supervisory board member employed by another bank: barred only for banks in BiH, with the exception of the persons in st. 3 (ZoB čl. 49 st. 1) vs barred for any other bank, without exception (Odluka o saglasnostima čl. 6 st. 13)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 49 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Član nadzornog odbora ne može biti zaposlenik niti prokurista te banke, a ni druge banke u BiH, izuzev lica iz stava (3) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 6 st. 13",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "Član nadzornog odbora ne može biti zaposlenik i/ili prokurista te banke niti druge banke."
+      }
+    ],
+    "explanation": "A foreign parent bank nominates one of its employees to the supervisory board of its FBiH subsidiary (a common arrangement in banking groups). The law bars a supervisory board member from being an employee or procurator of that bank or of 'druge banke u BiH' (čl. 49 st. 1, unchanged since 27/17), so an employee of a bank abroad is not barred; the Agency's decision of November 2017 drops 'u BiH' and the exception, so the candidate is ineligible and the Agency must refuse consent (čl. 6 st. 17 tač. a). Inside the decision, čl. 6 st. 14 tač. h asks only for a statement that the candidate is not an employee 'izuzev u slučajevima propisanim Zakonom', which softens but does not remove the third sentence of st. 13; čl. 9 st. 1 tač. f makes becoming such an employee a revocation ground. The decision's bases (ZoB čl. 48 st. 15, čl. 51) authorise conditions on expertise, reputation and the procedure, not new incompatibilities. Doubt: as with the five-company limit, the law sets a bar rather than an entitlement; the conflict is the decision's wider bar where the law drew the line at banks in BiH. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0102",
+    "title": "Acting member of a bank's management board: only a person with the Agency's prior consent may be appointed, the exception being an acting chair for up to 90 days (ZoB čl. 66 st. 1–2, čl. 65 st. 12) vs the bank must appoint an acting member without consent, with no time limit (Odluka o saglasnostima čl. 8 st. 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 66 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Članom uprave banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije za obavlјanje funkcije člana uprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 65 st. 12",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "nadzorni odbor banke može, bez prethodne saglasnosti Agencije, imenovati novog predsjednika uprave kao vršioca dužnosti najduže na period od 90 dana od dana imenovanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 8 st. 6",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "Banka je dužna, u ovom slučaju, imenovati vršioca dužnosti člana uprave bez saglasnosti Agencije"
+      }
+    ],
+    "explanation": "A bank dismisses a management board member mid-term and has no candidate. The Agency's decision obliges it to appoint an acting member without consent and to apply for consent for a new candidate '45 dana prije isteka mandata vršioca dužnosti', setting no limit on that mandate (čl. 8 st. 6); the law allows only persons with prior consent on the management board (čl. 66 st. 1). Even if čl. 66 st. 2 ('na odgovarajući način primjenjuju se odredbe člana 65') carries the acting-chair rule of čl. 65 st. 12 over to members, the law allows an acting appointee without consent for at most 90 days; an acting member for, say, six months is allowed by the decision and forbidden by the law. Within the window the two agree (a 90-day acting member without consent), so the conflict lies beyond 90 days, or wholly if čl. 65 st. 12 does not carry over. Law čl. 69 st. 7 (acting member after the Agency revokes consent) is another case. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0103",
+    "title": "Business policy of a bank: the supervisory board proposes it and submits it to the general meeting for final adoption (ZoB čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3) vs the supervisory board adopts it (Odluka o sistemu internog upravljanja čl. 71 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 55 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "utvrđuje prijedlog poslovne politike i strategiju banke i plan poslovanja i podnosi skupštini banke na konačno usvajanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 45 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Skupština banke ne može nadležnosti iz stava (1) ovog člana prenijeti na drugi organ banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "article": "čl. 71 st. 1",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "quote": "Nadzorni odbor banke donosi poslovnu politiku banke"
+      }
+    ],
+    "explanation": "A bank's supervisory board adopts the annual business policy and does not put it to the general meeting. Under the Agency's governance decision (čl. 71, headed 'Usvajanje poslovne politike banke') that is how a business policy is adopted; under the law the supervisory board only fixes the proposal and submits it 'na konačno usvajanje' to the general meeting (čl. 55 tač. d; the meeting decides it under čl. 45 st. 1 tač. s and may not transfer its competences, st. 3), so the policy lacks final adoption. 22/25 changed only tač. m of čl. 55; the decision (39/21, amended 35/25) postdates the text it contradicts. Doubt: if 'donosi' is read as 'adopts its proposal', the two can be read together. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0104",
+    "title": "Heads of a bank's control functions: persons performing control functions may not be persons in a special relationship with the bank (Odluka o sistemu internog upravljanja čl. 39 st. 2) vs the bank must appoint heads of control functions (čl. 39 st. 3), who are key function holders (čl. 2 st. 1 tač. mm) and so persons in a special relationship (ZoB čl. 2 tač. v podtač. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "article": "čl. 39 st. 2",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "quote": "Lica koja obavlјaju poslove kontrolnih funkcija ne mogu biti lica u posebnom odnosu sa bankom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "article": "čl. 39 st. 3",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "quote": "Banka je obavezna imenovati lica odgovorna za rad kontrolnih funkcija, odnosno rukovodioce."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "article": "čl. 2 st. 1 tač. mm",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "quote": "Nosioci ključnih funkcija su lica koja nisu članovi organa banke, ali imaju značajan utjecaj na poslovanje banke i uključuju rukovodioce kontrolnih funkcija"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 2 tač. v podtač. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "član nadzornog odbora, član uprave banke, nosilac klјučnih funkcija banke, prokurista banke i članovi uže porodice tih lica"
+      }
+    ],
+    "explanation": "A bank appoints a head of its risk-management function, as čl. 39 st. 3 requires (also ZoB čl. 83 st. 4). By the decision's own definition the head of a control function is a key function holder (čl. 2 st. 1 tač. mm), and the law makes every key function holder a person in a special relationship with the bank (ZoB čl. 2 tač. v podtač. 5, a definition the decision adopts, čl. 2 st. 2). The head performs control-function work, which čl. 39 st. 2 forbids to persons in a special relationship. Appointing breaches st. 2, not appointing breaches st. 3. One act, neither paragraph narrower than the other. The law itself uses the narrower 'lica povezana sa bankom' for control functions (ZoB čl. 85 st. 5); a purposive reading of st. 2 as 'other' special relationships (owners, board members, their family) removes the collision, which is why the severity is low. Text: Odluka o sistemu internog upravljanja u banci 39/21 with 35/25 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0105",
+    "title": "Payment of a bank's founding capital: into the Agency's account at the Central Bank (ZoB čl. 13 st. 1 tač. d) vs foreign-currency payments into the Agency's account at a commercial bank in the FBiH (Odluka o dozvoli za rad banke čl. 11 st. 2 tač. d)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 13 st. 1 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "iznos uplaćenog osnivačkog kapitala propisan ovim zakonom nije prethodno uplaćen na račun Agencije kod Centralne banke pod uslovima propisanim od Agencije,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 11 st. 2 tač. d",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+        "quote": "Uplata u stranoj valuti vrši se na račun Agencije kod poslovne banke u Federaciji BiH"
+      }
+    ],
+    "explanation": "Founders pay the founding capital in euro into the Agency's account at a commercial bank, as the Agency's decision provides for foreign-currency payments (čl. 11 st. 2 tač. d). The law obliges the Agency to refuse the licence if the founding capital was not first paid 'na račun Agencije kod Centralne banke' (čl. 13 st. 1 tač. d). 'Pod uslovima propisanim od Agencije' delegates the conditions of payment, not the account the law names. Doubt: the Central Bank of BiH may not keep foreign-currency accounts for the Agency, in which case the decision fills a practical gap; the text of the law still names the Central Bank. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0106",
+    "title": "Dividends while the combined capital buffer is unmet: forbidden (ZoB čl. 28 st. 1 tač. b, st. 2) vs allowed up to the maximum distributable amount after calculating it and notifying the Agency (Odluka o izračunavanju kapitala banke čl. 45 st. 9, čl. 46 st. 2–4, 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 28 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "banka ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 28 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka ne smije isplaćivati dobit ili dividendu po osnovu običnih dionica"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "article": "čl. 45 st. 9",
+        "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "quote": "Ako banka ne uspije u potpunosti ispuniti zahtjev iz stava (7) ovog člana, primjenjuju se ograničenja raspodjele iz člana 46. st. (2) i (3) ove odluke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "article": "čl. 46 st. 3",
+        "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "quote": "Banka ne smiju prije izračunavanja NRI-a iz stava (2) ovog člana poduzeti bilo koju od sljedećih aktivnosti:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "article": "čl. 46 st. 4",
+        "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "quote": "NRI se umanjuje za sve aktivnosti iz stava (3) tač. a), b) i c) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "article": "čl. 46 st. 8",
+        "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "quote": "Ako banka ne ispunjava zahtjev za kombinovani zaštitni sloj, a namjerava raspodijeliti neku od svoje raspoložive dobiti"
+      }
+    ],
+    "explanation": "A bank meets its minimum ratios (CET1 6,75 %, Tier 1 9 %, own funds 12 %, čl. 38) but not the combined buffer requirement on top of them (conservation buffer plus, say, a 1 % systemically important bank buffer, čl. 45 st. 7). The Agency's decision makes the consequence a distribution restriction: the bank must calculate the maximum distributable amount (NRI), notify the Agency, and may then distribute within it, each distribution counted against the NRI (čl. 45 st. 9, čl. 46 st. 2–4, 8; e.g. factor 0,6 in the top quartile, st. 6 tač. d); a cash dividend within the NRI is allowed. The law forbids any dividend on ordinary shares while the bank 'ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije', until the reason is removed (čl. 28 st. 1 tač. b, st. 2), and fines it (čl. 240). The decision's bases (ZoB čl. 27, 28, 80, 81, 95) let the Agency set how buffers are kept (čl. 27) and 'dodatne uslove zabrane' (čl. 28 st. 5), not lift the statutory ban; variable pay is left to the Agency (čl. 28 st. 4), so the witness is a dividend. Doubt: 'stope kapitala i zaštitne slojeve' could be read as requiring both to fail, but a ratio breach always breaches the buffer too, so that reading leaves the buffer words without effect. The decision does not state the permission in words; it follows from the NRI mechanism. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/23 with Ispravka 13/24, applied from 30. 6. 2024.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0107",
+    "title": "Large exposure limit: exposure to one person or group may not exceed 25 % of Tier 1 capital, with an exception only for the trading book (ZoB čl. 90 st. 1, 3) vs 0 %-weighted government, central bank and similar exposures exempt from the 25 % limit, subject to a 300 % aggregate cap for the governments (Odluka o velikim izloženostima čl. 14, čl. 9 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 90 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 14",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "Izloženosti koje su izuzete od primjene člana 9. stava (1) ove odluke su:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 14 tač. b",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "stavke imovine koje predstavljaju potraživanja od Vlade FBiH, Vlade Republike Srpske, Vlade Distrikta Brčko, kojima se u skladu sa članom 55. Odluke o izračunavanju kapitala banke, dodjeljuje ponder rizika 0%;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 9 st. 4",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "Zbir izloženosti prema Vijeću ministara BiH, Vladi FBiH, Vladi RS-a i Vladi Brčko Distrikta ne smije prelaziti 300% osnovnog kapitala banke."
+      }
+    ],
+    "explanation": "A bank holds bonds of the FBiH Government in KM worth 60 % of its Tier 1 capital; they carry a 0 % risk weight (Odluka o izračunavanju kapitala čl. 55). The Agency's decision exempts them from its 25 % limit (čl. 14 tač. b, restating ZoB čl. 90 st. 1 in its čl. 9 st. 1) and caps the governments together at 300 % (čl. 9 st. 4), so the holding is allowed; the law forbids any exposure to one person above 25 % of Tier 1 after credit risk mitigation (čl. 90 st. 1), with its only exception the trading book (st. 3). The law lets the Agency set 'bliže uslove i način izračuna velike izloženosti' (st. 7), which covers how an exposure is calculated, not exempting a calculated exposure from the limit; the 300 % cap shows the exemption is meant to work. The residual clause of the decision (čl. 1 st. 3) could send exempt exposures back to the law, but would leave čl. 14 and čl. 9 st. 4 without effect. The exemptions of tač. g–i (cash collateral, own certificates of deposit, unused credit lines) amount to credit risk mitigation and may be reconcilable; the conflict rests on tač. a–f. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25, applied from 1. 1. 2026.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0108",
+    "title": "Group of connected clients: persons one of whom controls the others form one group unless the contrary is proven (ZoB čl. 2 tač. u) vs a government and the entities it controls need not be treated as one group, 'neovisno o' that definition (Odluka o velikim izloženostima čl. 3 st. 8–9)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 2 tač. u alineja 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "dva ili više fizičkih ili pravnih lica koje, ako se ne dokaže drugačije, predstavlјaju jedan rizik, jer jedno od njih, direktno ili indirektno, ima kontrolu nad drugim licem ili drugim licima"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 90 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 3 st. 8",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "neovisno o članu 2. tačka u) alineja 1) i 2) Zakona o bankama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 3 st. 9",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "Odredbe iz stava (8) ovog člana se odnose i na Vladu FBiH, Vladu Republike Srpske, Vladu Brčko distrikta i vlade kantona u FBiH."
+      }
+    ],
+    "explanation": "Two companies are controlled by the FBiH Government; a bank lends each an amount of 15 % of its Tier 1 capital and has not shown that they are separate risks. Under the law the Government and both companies are one group of connected clients (control, rebuttable only by proof: čl. 2 tač. u alineja 1), so the exposure is 30 % and breaches the 25 % limit (čl. 90 st. 1). The Agency's decision provides, expressly 'neovisno o' that definition, that a government and the persons it controls need not be treated as one group but as separate groups of the government with each of them (čl. 3 st. 8–9), so each exposure is 15 % and allowed. The decision's own exception for a bank that documents separate risks (čl. 3 st. 10) matches the law's rebuttal; st. 8 needs no proof. The law's delegation (čl. 90 st. 7: conditions and manner of calculating large exposures) does not reach redefining the group the law defines. There is no conflict where the bank proves, case by case, that the companies are not one risk. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0109",
+    "title": "Additional capital for a trading-book excess lasting up to ten days: 200 % of the requirement (Odluka o velikim izloženostima FBiH čl. 11 st. 2) vs the factors of Table 1, 200 % to 900 %, 'in the period of 10 days' (čl. 11 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "Ako prekoračenje nije trajalo duže od 10 dana, dodatni kapitalni zahtjev iznosi 200% iznosa zahtjeva iz stava (1) ovog člana za navedene stavke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o velikim izloženostima",
+        "gazette": "Službene novine Federacije BiH 98/25",
+        "article": "čl. 11 st. 3",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+        "quote": "U periodu od 10 dana od nastanka prekoračenja, stavke koje čine prekoračenje, odabrane u skladu sa stavom (1) ovog člana, raspoređuju se u odgovarajuće redove u koloni 1 iz Tabele 1."
+      }
+    ],
+    "explanation": "On day 5 of a trading-book excess (ZoB čl. 90 st. 3) amounting to 150 % of Tier 1, st. 2 sets the additional capital requirement at 200 % of the specific-risk requirement for the items in excess, while st. 3 sorts the same items into the rows of Table 1 and multiplies them by factors up to 600 % for that band. The bank reports one total risk exposure amount and cannot follow both. Both paragraphs cover the same window, so specialis does not decide; posterior does not order one act. The model (CRR art. 397) and čl. 12 ('kada navedene izloženosti traju duže od 10 dana') suggest st. 3 was meant for excesses lasting longer than ten days; that is a corrective reading, not the text, which is why the severity is low. MH-120 lead. Text: Odluka o velikim izloženostima 98/25 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0110",
+    "title": "Staging of exposures to the governments: low-risk exposures to the Council of Ministers and the entity and Brčko governments go to credit risk stage 1 (Odluka o upravljanju kreditnim rizikom FBiH čl. 19 st. 1 tač. a, st. 2 tač. b) vs any exposure more than 90 days past due in a material amount goes to stage 3 (čl. 21 st. 1 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "article": "čl. 19 st. 1 tač. a",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "quote": "izloženosti sa niskim kreditnim rizikom iz stava (2) ovog člana,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "article": "čl. 19 st. 2 tač. b",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "quote": "izloženosti prema Vijeću ministara Bosne i Hercegovine, Vladi Federacije Bosne i Hercegovine, Vladi Republike Srpske i Vladi Brčko Distrikta Bosne i Hercegovine,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "article": "čl. 21 st. 1 tač. a",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "quote": "dužnik kasni sa otplatom dospjelih obaveza prema banci duže od 90 dana u materijalno značajnom iznosu,"
+      }
+    ],
+    "explanation": "A loan to the FBiH Government is 100 days past due in a material amount. Čl. 19 st. 1 tač. a, with st. 2 tač. b, puts exposures to the governments, as low-risk exposures, in stage 1 without condition; čl. 21 st. 1 tač. a puts every exposure more than 90 days past due in stage 3 (default). Each exposure has exactly one stage (čl. 18 st. 1). The scopes cross (debtor vs days past due), so specialis does not settle it; one act. A systematic reading points to stage 3: čl. 19 st. 3 lets the bank skip the significant-increase indicators only while there is no delay over 60 days, and stage 3 is default (čl. 18 st. 1 tač. c, čl. 21; the capital decision ties prudential default to it). That reading is why the severity is low. Text: Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka 100/25 (applied from 30. 6. 2026) as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0111",
+    "title": "A failing bank in Republika Srpska: the Agency must open restructuring when its conditions are met (ZB RS čl. 231 st. 1) vs it must open compulsory liquidation, with withdrawal of the licence, when the bank cannot continue and bankruptcy conditions are not met (ZB RS čl. 265 st. 1 tač. 2, st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 231 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Agencija donosi odluku o pokretanju postupka restrukturiranja banke kada utvrdi da su ispunjeni slјedeći uslovi:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 265 st. 1 tač. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "ako banka ne može ili vjerovatno neće moći nastaviti poslovanje, a nisu ispunjeni uslovi za otvaranje stečajnog postupka i"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 265 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Istovremeno sa pokretanjem postupka prinudne likvidacije i imenovanjem likvidacionog upravnika Agencija donosi i rješenje o oduzimanju dozvole za rad banke."
+      }
+    ],
+    "explanation": "Bank X is illiquid (čl. 231 st. 3 tač. 3) but solvent, its account is not blocked and it meets its capital requirements, so no bankruptcy ground of čl. 272 st. 2 applies; the Agency finds that no other measure would help in a reasonable time and that restructuring is in the public interest (X performs critical functions). Čl. 231 st. 1 obliges the Agency to open restructuring, whose tools need a going concern that keeps its licence (sale of shares, bail-in 'za njeno dalјe nesmetano poslovanje', a special administrator); čl. 265 st. 1 tač. 2 obliges it ('pokreće') to open compulsory liquidation of a bank that cannot continue when bankruptcy conditions are not met, withdrawing the licence (st. 4, čl. 30 st. 1 tač. 3) and ending the powers of the bank's organs (st. 5–6). The law carves restructuring out of other mandatory rules (čl. 30 st. 1 tač. 7 'osim u slučaju donošenja odluke o restrukturiranju banke'; čl. 272 st. 2 'ako nisu ispunjeni uslovi za restrukturiranje banke') but not out of čl. 265 or čl. 30 st. 1 tač. 3. One act; the scopes cross (čl. 231 also needs no alternative measure and a public interest, čl. 265 tač. 2 the absence of bankruptcy grounds). Doubts: the list in čl. 265 st. 1 ends with 'i', which a reader could take as cumulative (tač. 1 and 3 would then also be needed); and the open terms of čl. 231 st. 1 tač. 2–3, st. 4 ('nije razumno očekivati …', 'javnom interesu') are the Agency's determinations: the conflict holds if the Agency determines them so. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0112",
+    "title": "Management in restructuring: the bank's organs are dismissed unless keeping them is necessary for the restructuring objectives (ZB RS čl. 223 st. 1 tač. 3) vs the Agency must withdraw the consents of management and supervisory board members when it appoints a special administrator (ZB RS čl. 74 st. 1 tač. 4, čl. 62 st. 1 tač. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 223 st. 1 tač. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "organi upravlјanja i po potrebi više rukovodstvo banke se razrješavaju, osim kada se, zavisno od konkretnih okolnosti, smatra da je potpuno ili djelimično zadržavanje organa upravlјanja i višeg rukovodstva neophodno za postizanje cilјeva restrukturiranja"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 74 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Agencija oduzima saglasnost za obavlјanje funkcije člana uprave, ako"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 74 st. 1 tač. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "imenuje privremenog ili posebnog upravnika, ili pokrene postupak likvidacije banke"
+      }
+    ],
+    "explanation": "In restructuring bank Y the Agency appoints a special administrator (čl. 239 st. 1), limiting his powers as čl. 239 st. 15 allows, and judges that keeping the member of the management board in charge of finance is necessary for the restructuring objectives, so čl. 223 st. 1 tač. 3 allows his partial retention ('djelimično zadržavanje'). Čl. 74 st. 1 tač. 4 nonetheless obliges the Agency to withdraw his consent (and the bank to dismiss him, st. 3); čl. 62 st. 1 tač. 4 does the same for supervisory board members. One act; the scopes cross (čl. 74 also covers temporary administration and liquidation, čl. 223 restructuring without a special administrator); no express clause. Doubt: with a special administrator who takes over all powers (čl. 239 st. 4) retention has little use, but the limits of st. 15 leave room for it. Conditional on the Agency's assessment 'neophodno'. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0113",
+    "title": "Dividends while the combined capital buffer is unmet: forbidden (ZB RS čl. 38 st. 1 tač. 2, st. 2) vs allowed up to the maximum distributable amount after calculating it and notifying the Agency (Odluka o izračunavanju kapitala banaka RS čl. 44 st. 4, čl. 46 st. 2–4, 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 38 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Zabranjeno je banci da vrši isplatu dividendi po osnovu običnih akcija"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 38 st. 1 tač. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "banka ne ispunjava propisane stope adekvatnosti kapitala i uslove održavanja zaštitnih slojeva kapitala u skladu sa zakonom i propisima Agencije,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 44 st. 4",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "примјењују се ограничења расподјеле из члана 46. ст. 2. и 3. ове одлуке"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 46 st. 3",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "Банка прије израчунавања МИР-а из става 2. ове одлуке не смије предузети било коју од сљедећих активности:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 46 st. 4",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "МИР се умањује за све активности које се односе на став 3. т. 1-3. овог члана."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 46 st. 8",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "Ако банка не испуњава захтјев за комбиновани заштитни слој, а намјерава расподијелити неку од своје расположиве добити"
+      }
+    ],
+    "explanation": "A bank's CET1 ratio clears the minimum but not the minimum plus the combined buffer, so it 'ne ispunjava zahtjev za kombinovani zaštitni sloj' (čl. 46 st. 11). The Agency's decision makes the consequence a distribution restriction: calculate the maximum distributable amount (MIR), notify the Agency, then distribute within it, each distribution counted against the MIR (čl. 44 st. 4, čl. 46 st. 2–4, 8); a cash dividend within the MIR is allowed. The law forbids any dividend on ordinary shares while the bank does not meet 'uslove održavanja zaštitnih slojeva kapitala u skladu sa zakonom i propisima Agencije', until the reason is removed (čl. 38 st. 1 tač. 2, st. 2). The law lets the Agency only 'razrađuje razloge zabrane' (čl. 38 st. 5) and leaves variable pay to it (st. 4), so the witness is a dividend. Doubt: 'u skladu sa … propisima Agencije' could be read as taking over the decision's consequence too; but the decision itself says the buffer conditions are unmet. The collision exists before and after 31. 12. 2026 (70/26 changed the minimum CET1 rate from 6,75 % to 5,65 %, not the mechanism). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 6/24 with 70/26.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0114",
+    "title": "Large exposure limit: exposure to one person or group may not exceed 25 % of Tier 1 after credit risk mitigation (ZB RS čl. 107 st. 1) vs 0 %-weighted government and similar exposures, and exposures guaranteed by them, exempt from the 25 % limit, subject to a 350 % aggregate cap (Odluka o velikim izloženostima RS čl. 11, čl. 6 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 107 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Zabranjeno je da izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnike smanjenja kreditnog rizika prelazi 25% njenog osnovnog kapitala."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 11",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "Сљедеће изложености изузете су од примјене члана 6. став 1. ове oдлуке:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 11 tač. 4",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "остале изложености према лицима из т. 1. и 2. овог става или за које гарантују та лица,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 6 st. 4",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "не смије прелазити 350% основног капитала банке"
+      }
+    ],
+    "explanation": "A bank lends a company in KM an amount equal to 40 % of its Tier 1 capital, guaranteed on first demand by the Government of Republika Srpska, whose KM exposures carry a 0 % risk weight under the capital decision. The Agency's decision exempts such exposures from its 25 % limit (čl. 11 tač. 1, 3, 4; restating ZB RS čl. 107 st. 1 in its čl. 6 st. 1) and caps the governments together at 350 % (čl. 6 st. 4, 300 % before 103/26), so the loan is allowed; the law forbids any exposure above 25 % of Tier 1 after credit risk mitigation (čl. 107 st. 1), its only exception the trading book (čl. 109 st. 1). The law's delegations (čl. 106 st. 1 deductions 'u skladu sa propisima Agencije', čl. 109 st. 5 'postupak i način obračuna') cover calculating exposures, not exempting them; the decision still requires reporting the exempt large exposures (čl. 21 st. 1). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 106/25 with 103/26 (čl. 11 not changed).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0115",
+    "title": "Group of connected clients: persons one of whom controls the others form one group unless the contrary is proven (ZB RS čl. 2 st. 1 tač. 24 podtač. 1) vs a government and the entities it controls need not be treated as one group, 'nezavisno od' that definition (Odluka o velikim izloženostima RS čl. 3a st. 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 2 st. 1 tač. 24 podtač. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "dva ili više fizičkih ili pravnih lica koja, ako se ne dokaže drugačije, predstavlјaju jedan rizik za banku, jer jedno od njih neposredno ili posredno ima kontrolu nad drugim licem ili drugim licima"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 107 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Zabranjeno je da izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnike smanjenja kreditnog rizika prelazi 25% njenog osnovnog kapitala."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 3a st. 8",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "Независно од дефиниције групе повезаних лица из члана 2. став 1. тачка 24. подт. 1. и 2. Закона о банкама Републике Српске,"
+      }
+    ],
+    "explanation": "Two companies wholly owned by Republika Srpska each owe a bank 20 % of its Tier 1 capital; the bank has not shown that they are not a single risk. Under the law they form one group with the controlling government (control, rebuttable only by proof), so the exposure is 40 % and forbidden (čl. 107 st. 1). The Agency's decision, expressly 'nezavisno od' the law's definition, lets the bank treat a government and each controlled entity as separate groups (čl. 3a st. 8), so each is 20 % and allowed. Its čl. 3a st. 9–10 (no group where the bank documents that no single risk exists) match the law's rebuttal; st. 8 needs no proof. Timing: čl. 3a was inserted by 103/26 and applies from 31. 12. 2026; until then the same rule stood in the old čl. 2 (in scripts/corpus/amendments/rs-odluka-o-velikim-izlozenostima.json, not in articles.jsonl), so the collision exists before and after that date; the quote is from the text applying from 31. 12. 2026. Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0116",
+    "title": "Additional capital for a trading-book excess lasting up to ten days: 200 % of the requirement (Odluka o velikim izloženostima RS čl. 8 st. 2) vs the factors of Table 1 'in the period of 10 days' (čl. 8 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 8 st. 2",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "Ако прекорачење није трајало дуже од 10 дана, додатни капитални захтјев износи 200% износа захтјева из става 1. за наведене ставке."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о великим изложеностима",
+        "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+        "article": "čl. 8 st. 3",
+        "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+        "quote": "У периоду од 10 дана од настанка прекорачења, ставке које чине прекорачење, одабране у складу са ставом 1. овог члана, распоређују се у одговарајуће редове у колони 1. Табеле 1."
+      }
+    ],
+    "explanation": "On day 5 of a trading-book excess of 120 % of Tier 1, st. 2 sets the additional capital requirement at 200 % of the specific-risk requirement, while st. 3 multiplies items in the higher bands of Table 1 by larger factors in the same ten days. No single amount satisfies both. Same window, so specialis does not decide; one act. The model (CRR art. 397(3)) and čl. 9 st. 1 ('када наведене изложености трају дуже од 10 дана') suggest st. 3 was meant for longer excesses: a corrective reading, hence low severity. MH-120 lead; the FBiH decision has the same slip (separate finding; FBiH/RS difference not recorded). Text: Odluka o velikim izloženostima 106/25 with 103/26 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0117",
+    "title": "Loans to shareholders of a bank in Republika Srpska: forbidden only in the bank's first year of operation (ZB RS čl. 110 st. 8; other related-party deals allowed after the supervisory board's written approval, st. 4) vs also forbidden for one year after a related party became a shareholder (Odluka o poslovanju banaka sa licima u posebnom odnosu čl. 3 st. 1 tač. 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 110 st. 8",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Zabranjeno je da banka odobrava kredite akcionarima prije isteka roka od godinu od dana kada je počela da posluje."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 110 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "Banka može zaklјučiti pravni posao i preduzimati radnje u vezi sa pravnim poslom iz stava 3. ovog člana nakon dobijanja pismenog odobrenja nadzornog odbora banke."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о пословању банака са лицима у посебном односу са банком",
+        "gazette": "Službeni glasnik Republike Srpske 109/24, 115/24",
+        "article": "čl. 3 st. 1 tač. 8",
+        "url": "https://abrs.ba/wp-content/uploads/2024/12/OdlPoslBanLicaPosOdnosSaBankom.pdf",
+        "quote": "прије истека рока од годину дана од када је лице у посебном односу постало акционар банке"
+      }
+    ],
+    "explanation": "A bank has operated for eight years; six months ago a company acquired a qualifying holding and so became a person in a special relationship and a shareholder. The supervisory board approves a loan to it in writing. Under the law the one-year ban has long expired (čl. 110 st. 8) and the deal may be concluded after written approval (st. 4); under the Agency's decision the bank's policy must forbid loans to shareholders for a year from the day a related party became a shareholder (čl. 3 st. 1 tač. 8), and the bank must deal with related parties 'u skladu sa Zakonom, ovom odlukom i politikama banke' (čl. 2 st. 1). The law's delegation (čl. 110 st. 9: 'način obavlјanja poslova banke' with related parties) is narrower than the FBiH law's 'bliže uslove i ograničenja' (the FBiH counterpart is rejected for that reason). Conditional: if st. 4 is read only as a condition, not a permission, the decision adds an authorised restriction and the candidate should be rejected. Bylaw against law. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 109/24 with 115/24.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0118",
+    "title": "Verification of a client's identity: before any transaction, deferred only during the establishment of a low-risk relationship or for an account kept free of transactions (AML law čl. 14 st. 1–3) vs deferred until transactions exceed an internally set threshold or a reasonable time has passed (Pravilnik čl. 29 st. 3 tač. a podtač. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 14 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Provjeru identiteta klijenta i stvarnog vlasnika iz člana 11. ovog zakona obveznik iz člana 5. ovog zakona dužan je izvršiti prije uspostave poslovnog odnosa ili izvršenja transakcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 14 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "može otvoriti račun pod uslovom da postoje odgovarajući zaštitni mehanizmi koji osiguravaju da klijenti ili neko u njihovo ime ne provodi transakcije dok nije postignuta potpuna usklađenost sa zahtjevima identifikacije i praćenja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 29 st. 3 tač. a podtač. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "provjerom identiteta klijenta i/ili stvarnog vlasnika klijenta kada transakcije premaše internom politikom utvrđeni prag ili po isteku razumnog roka."
+      }
+    ],
+    "explanation": "A bank opens an account for a low-risk natural person under simplified measures; its internal policy defers verification of identity until the client's transactions exceed 5 000 KM, and the client makes three transfers of 1 000 KM before being verified. The Council of Ministers' Pravilnik allows this (čl. 29 st. 2–3 tač. a podtač. 2). The law requires verification before a transaction (čl. 14 st. 1); its exceptions allow verification during the establishment of a low-risk relationship 'što je prije moguće nakon prvog kontakta' (st. 2) and an account opened by a financial institution on which no transactions run until identification is complete (st. 3), and the law fines a breach (čl. 100). Simplified measures (law čl. 30, 36) do not derogate from čl. 14. Doubt: the Pravilnik's own safeguards include not delaying identification 'u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija' (podtač. 2, item 5), which a reader may take as deferring to čl. 14; read so, the deferral clause would have no case left. The Pravilnik's basis (law čl. 101 st. 1; delegations in čl. 29 st. 3 and 30 st. 6 on enhanced measures and low-risk factors) does not reach verification timing. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0119",
+    "title": "Client due diligence when money laundering is suspected: required whatever the deviations, exemptions or thresholds (AML law čl. 12 st. 1 tač. e) vs not to be continued if the obliged entity reasonably believes it would tip off the client (Pravilnik čl. 17 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 12 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Obveznik iz člana 5. ovog zakona dužan je preduzeti mjere identifikacije i praćenja klijenta prilikom:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 12 st. 1 tač. e",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "postojanja sumnje na pranje novca ili finansiranje terorističkih aktivnosti bez obzira na iznos transakcije ili sredstava, bez obzira na sva moguća odstupanja, izuzeća ili pragove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 17 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "U slučajevima kada obveznik ustanovi sumnju na pranje novca, finansiranje terorističkih aktivnosti ili finansiranje širenja oružja za masovno uništenje i opravdano vjeruju da će provođenje postupka identifikacije i praćenja klijenta inicirati dojavu klijentu, neće nastaviti postupak i podnijet će izvještaj o sumnjivoj transakciji."
+      }
+    ],
+    "explanation": "An existing client's instruction makes the bank suspect money laundering, and the bank reasonably believes that asking for the source of funds would alert the client. The law obliges it to carry out client due diligence 'prilikom postojanja sumnje', 'bez obzira na sva moguća odstupanja, izuzeća ili pragove' (čl. 12 st. 1 tač. e; also čl. 15 st. 9); the Pravilnik obliges it not to continue the procedure and to file a suspicious transaction report (čl. 17 st. 3, the FATF tipping-off rule, which the law does not contain). The bank cannot both continue and stop. The law's tipping-off ban (čl. 88) forbids disclosing reports and FIU measures, not performing due diligence, so it does not reconcile them; čl. 14 st. 4 (refuse or end the relationship when due diligence cannot be done) presupposes inability, not a duty to stop. The law excludes exemptions expressly, and specialis does not reach across ranks. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. The two entity banking agencies' AML decisions contain a wider version of the same rule (separate finding).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0120",
+    "title": "Client due diligence when money laundering is suspected: required whatever the exemptions (AML law čl. 12 st. 1 tač. e) vs to be stopped whenever it would make the client suspect a report to the FIU (FBiH and RS banking agencies' AML decisions čl. 18 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 12 st. 1 tač. e",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "postojanja sumnje na pranje novca ili finansiranje terorističkih aktivnosti bez obzira na iznos transakcije ili sredstava, bez obzira na sva moguća odstupanja, izuzeća ili pragove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 18 st. 5",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "obveznici su dužni da obustave poduzimanje tih radnji i mjera i o tome sastave službenu zabilješku u pismenoj formi, koju odmah i bez odlaganja treba dostaviti FOO-u."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о управљању ризиком од прања новца и финансирања терористичких активности",
+        "gazette": "Službeni glasnik Republike Srpske 22/24",
+        "article": "čl. 18 st. 5",
+        "url": "https://abrs.ba/wp-content/uploads/2024/03/OdlUprRizSPNFTA.pdf",
+        "quote": "обвезници су дужни да обуставе предузимање тих радњи и мјера и о томе саставе службену забиљешку у писменој форми, коју одмах и без одлагања треба доставити ФОО-у."
+      }
+    ],
+    "explanation": "A bank in either entity comes to suspect money laundering by an existing client and judges that the remaining checks (source of funds, purpose of the transaction) would make the client realise that data are being collected for the FIU. The banking agencies' decisions oblige the bank to stop those checks and send a note to the FIU (FBiH 79/24 and RS 22/24, čl. 18 st. 5, identical in substance); the state law, which binds banks in both entities as obliged entities (čl. 5), obliges it to carry out due diligence because of the suspicion, whatever the exemptions (čl. 12 st. 1 tač. e; čl. 11 st. 4). At onboarding the bank could refuse the relationship (law čl. 14 st. 4) and honour both, so the witness is an existing client; the decisions do not tell the bank to end the relationship. The decisions' trigger does not even require a suspicion, only that the measures might cause the client to suspect. The law's tipping-off ban (čl. 88) is no exception to due diligence. Entity agency decision against state law: the state law prevails where they collide (superior), which does not settle the conflict. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions cite the law 13/24 and its čl. 93 and 101 as their basis.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0121",
+    "title": "Simplified due diligence: allowed only if the obliged entity's own risk analysis identified lower risk, and never in higher-risk scenarios (AML law čl. 30 st. 1–2) vs allowed for state bodies, public companies founded by them and supervised obliged entities by category (FBiH and RS banking agencies' AML decisions čl. 19 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Obveznici iz člana 5. ovog zakona mogu primijeniti pojednostavljene mjere identifikacije i praćenja klijenta samo ako su identificirani niži nivoi rizika, adekvatnom analizom rizika koju je izvršio obveznik."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "nisu prihvatljive kada postoji sumnja na pranje novca i finansiranja terorističkih aktivnosti ili kada se primjenjuju specifični scenariji za više nivoe rizika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 19 st. 1",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "Pojednostavljenje mjere identifikacije obveznici mogu primijeniti u slučajevima kada poslovni odnos uspostavljaju sa klijentima koji su:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 19 st. 1 tač. b",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "javna preduzeća i institucije čiji su osnivači državni organi i institucije iz tačke a) ovog stava;"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о управљању ризиком од прања новца и финансирања терористичких активности",
+        "gazette": "Službeni glasnik Republike Srpske 22/24",
+        "article": "čl. 19 st. 1",
+        "url": "https://abrs.ba/wp-content/uploads/2024/03/OdlUprRizSPNFTA.pdf",
+        "quote": "Поједностављење мјере идентификације обвезници могу примијенити у случајевима када пословни однос успостављају са клијентима који су:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о управљању ризиком од прања новца и финансирања терористичких активности",
+        "gazette": "Službeni glasnik Republike Srpske 22/24",
+        "article": "čl. 19 st. 1 tač. 2",
+        "url": "https://abrs.ba/wp-content/uploads/2024/03/OdlUprRizSPNFTA.pdf",
+        "quote": "јавна предузећа и институције чији су оснивачи државни органи и институције из тачке 1. овог члана,"
+      }
+    ],
+    "explanation": "A municipal utility company opens a bank account; no natural person holds 25 %, so its beneficial owner is its director (law čl. 4 tač. p), who as director of a company majority-owned by a municipality is a politically exposed person (čl. 4 tač. s alineja 10). The decisions allow simplified measures for public companies founded by state bodies as a category (čl. 19 st. 1 tač. b / tač. 2), without the bank's risk analysis (tač. d, 'za koje obveznik na osnovu analize rizika utvrdi', shows that tač. a–c need none). The law allows simplified measures 'samo ako' the obliged entity's adequate risk analysis identified lower risk, never in higher-risk scenarios (čl. 30 st. 1–2), and requires enhanced measures for a PEP beneficial owner (čl. 29 st. 1 tač. d). A simpler witness: a state body that the bank's own analysis rates medium risk. The decisions' st. 3 (collect information on whether the client fits a category) and st. 4 (enhanced measures on suspicion) do not restore the risk-analysis condition. The law lets the Council of Ministers, not the agencies, set low-risk factors (čl. 30 st. 6). MH-120 lead. Entity agency decisions against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions: FBiH 79/24, RS 22/24 (identical in substance).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0122",
+    "title": "Establishing a business relationship before verifying identity: the law allows only a financial institution, only to open an account on which no transactions run (AML law čl. 14 st. 1, 3) vs any obliged entity may establish any business relationship with safeguards (FBiH and RS banking agencies' AML decisions čl. 17 st. 6)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 14 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Provjeru identiteta klijenta i stvarnog vlasnika iz člana 11. ovog zakona obveznik iz člana 5. ovog zakona dužan je izvršiti prije uspostave poslovnog odnosa ili izvršenja transakcije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 14 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Izuzetno od stava (1) ovog člana, obveznik koji je finansijska institucija, može otvoriti račun pod uslovom da postoje odgovarajući zaštitni mehanizmi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 17 st. 6",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "Izuzetno od stava (5) ovog člana obveznici, mogu uspostaviti poslovni odnos pod uslovom da postoje odgovarajući zaštitni mehanizmi"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о управљању ризиком од прања новца и финансирања терористичких активности",
+        "gazette": "Službeni glasnik Republike Srpske 22/24",
+        "article": "čl. 17 st. 6",
+        "url": "https://abrs.ba/wp-content/uploads/2024/03/OdlUprRizSPNFTA.pdf",
+        "quote": "Изузетно од става 5. овог члана обвезници, могу успоставити пословни однос под условом да постоје одговарајући заштитни механизми"
+      }
+    ],
+    "explanation": "A leasing company supervised by the FBiH Agency signs a leasing contract (a business relationship with no account) with a new medium-risk client before verifying his identity, blocking delivery in the meantime. The decisions allow any obliged entity to establish a business relationship before verification if safeguards keep transactions from running (čl. 17 st. 6). The state law requires verification before the relationship is established (čl. 14 st. 1); its exceptions are verification during establishment for low risk (st. 2) and, for a financial institution, opening an account (st. 3). A medium-risk client and a contract that is not an account fall under neither. Within the decisions st. 6 is an express exception to st. 5, but nothing reconciles it with the law. Entity agency decisions against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions: FBiH 79/24, RS 22/24.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0123",
+    "title": "External AML audit: not required of obliged entities with four or fewer employees that are not financial institutions (AML law čl. 55 st. 2, 5) vs required of every obliged entity under the FBiH Agency, exchange offices included (FBiH Agency AML decision čl. 12 st. 1, čl. 3 st. 1 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 55 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Obaveze iz stava (2) ovog člana ne odnose se na obveznike s četiri i manje zaposlenih, ako obveznik nije finansijska institucija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 12 st. 1",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "Obveznici su dužni da sa nezavisnim vanjskim revizorskim društvima ugovore i obavljanje revizije i ocjene usklađenosti poslovanja sa zahtjevima za sprečavanje pranja novca i finansiranja terorističkih aktivnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službene novine Federacije BiH 79/24",
+        "article": "čl. 3 st. 1 tač. b",
+        "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+        "quote": "mikrokreditne organizacije, lizing društva, mjenjače, faktoring društva;"
+      }
+    ],
+    "explanation": "An exchange office in the FBiH run by a sole trader with two employees (the Zakon o Agenciji FBiH čl. 2 tač. h counts entrepreneurs with a contract with a bank as exchange offices). A sole trader is not a legal person and so not a 'finansijska institucija' (law čl. 4 tač. pp), and with four or fewer employees the law exempts him from the duty of independent internal and external audit (čl. 55 st. 5, which removes 'obaveze iz stava (2)' altogether). The FBiH Agency's decision applies to exchange offices (čl. 3 st. 1 tač. b) and obliges every obliged entity to contract an external AML audit (čl. 12 st. 1), with no exemption (its proportionality clause, čl. 15 st. 4, covers policies only). The RS decision does not cover exchange offices (no finding there). Doubt: the law states an exemption from a duty, and a supervisor might argue it may still require an audit under its own powers; but the decision's basis (law čl. 93, 101) does not authorise removing a statutory exemption. Entity agency decision against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decision: FBiH 79/24.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0124",
+    "title": "Cash payments: forbidden only above 30 000 KM (AML law čl. 41 st. 1–2) vs fined when 'in the same or a higher amount' (AML law čl. 100 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 41 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "ne smije od klijenta ili trećeg lica primiti gotov novac za njihovo plaćanje ako prelazi iznos od 30.000 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 100 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Kaznom iz stava (1) ovog člana kaznit će se pravno lice navedeno u članu 41. ovog zakona koje dopusti plaćanje gotovinom u istom ili većem iznosu iz člana 41. st. (1), (2) i (4) ovog zakona."
+      }
+    ],
+    "explanation": "A car-repair company (not an obliged entity) accepts exactly 30 000 KM in cash for a repair. Čl. 41 st. 1–2 forbid receiving cash only where it 'prelazi' 30 000 KM, so the payment is lawful (and st. 3, the duty to take payment on the transaction account, attaches only to st. 1–2 cases); čl. 100 st. 4 fines a legal person that allows cash payment 'u istom ili većem iznosu' (5 000–20 000 KM, st. 1). One act, no exception clause; the offence fixes its own threshold, so the legality principle is at stake. The witness is a single amount, hence low severity. MH-119 lead. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0125",
+    "title": "Reliance on a third party in a high-risk country: allowed for the obliged entity's own subsidiary only if it applies equivalent measures and is supervised by local authorities (AML law čl. 23 st. 2) vs allowed for its own branches and subsidiaries there if they follow group policies, 'izuzetno od' st. 3 (čl. 23 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 23 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Obveznicima iz stava (1) ovog člana Zakona nije dopušteno da se oslanjaju na treća lica sa sjedištem u visokorizičnim zemljama iz člana 86. stav (1) tačka a), izuzev ako je treće lice podružnica, društvo kćeri u većinskom vlasništvu obveznika"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 23 st. 2 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "je usklađenost poslovanja sa zahtjevima sprečavanja pranja novca i finansiranja terorističkih aktivnosti nadzirana redovno i kontinuirano od nadležnih organa u zemlji sjedišta"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 23 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Izuzetno od odredbi stava (3), obveznik može povjeriti obavljanje poslova trećeg lica vlastitim filijalama i podružnicama koje se nalaze u zemljama iz člana 86. stav (1) tačka a) ovog zakona pod uslovom da se u potpunosti pridržavaju politika i postupaka grupe."
+      }
+    ],
+    "explanation": "A bank's subsidiary in a country on the high-risk list follows the group's policies, but no local authority supervises its AML compliance. St. 2 forbids relying on it (the exception for own subsidiaries needs local supervision, tač. b); st. 5 allows entrusting it with the third party's tasks on the sole condition of following group policies. St. 5's 'izuzetno' names st. 3 (outsourcing providers are not third parties), not st. 2, so the express clause does not settle the collision; the scopes cross (st. 5 also covers branches st. 2 does not name), so specialis does not decide. If the reference is read as st. 2, the collision is settled by the express clause (MH-119 noted the reference as misprinted). Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0126",
+    "title": "Family members of a politically exposed person: the law's closest family members are spouses and partners, parents, children and their spouses and partners (AML law čl. 4 tač. u, čl. 34 st. 5) vs the Pravilnik adds siblings, grandparents, grandchildren, in-laws and others for enhanced due diligence (Pravilnik čl. 25 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 4 tač. u",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "\"najbliži članovi porodice\" lica navedenih u tač. s) i t) ovog člana su bračni i vanbračni partneri, roditelji, djeca i njihovi bračni i vanbračni partneri;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Obveznici iz člana 5. ovog zakona mogu primijeniti pojednostavljene mjere identifikacije i praćenja klijenta samo ako su identificirani niži nivoi rizika, adekvatnom analizom rizika koju je izvršio obveznik."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 25 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "U svrhu provođenja mjera pojačane identifikacije i praćenja prema politički eksponiranim licima, članovima porodice politički eksponiranih lica smatraju se:"
+      }
+    ],
+    "explanation": "A minister's brother opens an account; the bank's own risk analysis rates him low risk. The law applies its PEP measures to the PEP and the 'najbliži članovi porodice' it defines exhaustively ('su …': spouses and partners, parents, children and their spouses and partners; čl. 4 tač. u, čl. 34 st. 5), and allows simplified measures where the obliged entity's analysis finds lower risk (čl. 30 st. 1). The Pravilnik counts siblings, grandparents, grandchildren, parents- and children-in-law, adoptive relations and household relatives as PEP family members for enhanced measures (čl. 25 st. 5), which then must be applied (written approval of senior management, source of wealth; law čl. 34 st. 2 via Pravilnik čl. 23 st. 6) and exclude simplified ones (Pravilnik čl. 29 st. 5). The law's delegations (čl. 29 st. 3: content and manner of enhanced measures; čl. 34 st. 6: list of public functions) do not reach widening the defined circle. Doubt: a stricter bylaw usually honours the law; the conflict is that it removes the option the law leaves to the obliged entity's risk analysis for persons outside the statutory definition. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0127",
+    "title": "Reports by notaries and lawyers: every document made to transfer the right to manage or dispose of property (AML law čl. 44 tač. c) vs only gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (Pravilnik čl. 34 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 44 tač. c",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "za svaku ispravu sačinjenu s ciljem prijenosa prava upravljanja i raspolaganja imovinom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 34 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "dostaviti FOO sve isprave sačinjene s ciljem prenosa prava upravljanja i raspolaganja imovinom i to:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 34 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "isprave kojima je cilj poklon novca u iznosu ili protivvrijednosti od 30.000 KM ili više;"
+      }
+    ],
+    "explanation": "A notary certifies a deed of gift of 10 000 KM in money. The law obliges notaries, lawyers and law firms to send the FIU, within eight days, information on 'svaku ispravu' made to transfer the right to manage and dispose of property (čl. 44 tač. c), and fines failure (čl. 100); the Pravilnik, expressly 'u smislu člana 44. tačka c)', lists the documents to be sent 'i to' (namely) gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (čl. 34 st. 1), so the 10 000 KM gift is outside the duty. A notary who reports everything satisfies both, so the conflict is between the law's duty and the Pravilnik's narrower list read as exhaustive. The law sets thresholds only for tač. a and b (30 000 KM); for tač. c it sets none, and its delegations do not authorise one. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0128",
+    "title": "Central Bank of BiH and the entities: it may hold deposits of the Entities if they wish (Zakon o Centralnoj banci čl. 2 st. 3 tač. g) vs it shall not act as banker of the FBiH or RS without a joint decision of both Entities (čl. 52 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 2 st. 3 tač. g",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka može držati i depozite Entiteta i drugih javnih institucija, kao i druge rezerve komercijalnih banaka, ukoliko to one žele;"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 52 st. 4",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka neće djelovati kao bankarski ili fiskalni agent bilo Federacije Bosne i Hercegovine ili Republike Srpske, ukoliko ne postoji zajednička odluka oba Entiteta."
+      }
+    ],
+    "explanation": "The FBiH Government alone asks the Central Bank to hold its deposits, without a joint decision of both Entities. Čl. 2 st. 3 tač. g allows the Central Bank to hold the Entities' deposits if they wish; čl. 52 st. 4 forbids it to act as banker of either Entity without a joint decision, and holding a government's deposits is a banker's service. One act, posterior does not order its provisions; the scopes cross (deposits only vs any banker or fiscal-agent role without a joint decision). Reconciling reading: holding a deposit is not 'acting as banker'; it is weak, hence a candidate of low severity. Text: Zakon o Centralnoj banci Bosne i Hercegovine as consolidated in corpus/ (see its meta.json).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0129",
+    "title": "Register of banks in Brčko District: the Brčko law obliges the Central Bank's branch in Brčko to keep it and to enter a bank within eight working days (Zakon o bankama Brčko distrikta čl. 7) vs the Central Bank's tasks and units are set by the state law and it takes no instructions from any other body (Zakon o Centralnoj banci čl. 2 st. 3, čl. 3)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 7, paragraph 1 (unnumbered)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Filijala Centralne banke Bosne i Hercegovine u Brčkom vodi pregled osnovanih banaka, supsidijarnih lica, filijala i predstavništva u Distriktu."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o bankama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 5/03, 19/07, 3/22",
+        "article": "čl. 7, paragraph 5 (unnumbered)",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20bankama%20Brc--ko%20Distrikta%20BiH/000%2005-03%20Zakon%20o%20bankama%20u%20Brc--ko%20Distriktu.pdf",
+        "quote": "Filijala Centralne banke BiH u Brčkom dužna je banku koja dostavi dokumentaciju iz prethodnog stava upisati u pregled banaka u roku od 8 radnih dana."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Centralnoj banci Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07",
+        "article": "čl. 3",
+        "url": "https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs",
+        "quote": "Centralna banka je potpuno nezavisna od Federacije Bosne i Hercegovine, Republike Srpske, te bilo koje javne agencije i organa"
+      }
+    ],
+    "explanation": "The Assembly of Brčko District, by its banking law, gives the Central Bank of BiH's branch in Brčko binding duties: keep the register of banks, enter a bank within eight working days of complete documentation, refuse entry if documents are not completed (čl. 7); without entry a bank may not start business in the District. The Central Bank is a state institution whose tasks are those of the state law (čl. 2 st. 3, under its Governing Board) and which is fully independent of the Entities and any public agency or organ (čl. 3; the units are opened by the Governing Board, čl. 7). Whether a District law may impose tasks on a state institution is a competence question: recorded as `competence`, never to be certified (docs/method.md). Text: Zakon o bankama u Brčko distriktu 5/03, 19/07, 3/22 and Zakon o Centralnoj banci as in corpus/.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0130",
+    "title": "List of indicators of suspicious transactions: established by a bylaw of the Council of Ministers (AML law čl. 57 st. 5–6) vs adopted and updated by the FIU (Pravilnik čl. 7 st. 1)",
+    "kind": "competence",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 57 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Vijeće ministara BiH, na prijedlog Ministarstva sigurnosti BiH, donosi podzakonski akt kojim se uspostavlja lista indikatora za prepoznavanje sumnjivih transakcija"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 57 st. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Podzakonskim aktom iz stava (5) ovog člana utvrđuju se način i parametri za formiranje, ažuriranje i objavljivanje liste indikatora iz stava (1) ovog člana."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 7 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "iz člana 57. stav (5) Zakona (u daljnjem tekstu: Lista indikatora) donosi i ažurira FOO u saradnji sa nadležnim nadzornim organima iz člana 93. Zakona"
+      }
+    ],
+    "explanation": "The law distinguishes the list each obliged entity draws up under FIU and supervisors' guidelines (čl. 57 st. 1–3) from the list of indicators that a bylaw of the Council of Ministers establishes and that must form part of every entity's list (st. 5); the bylaw also sets how the entities' lists are formed, updated and published (st. 6). The Council of Ministers' Pravilnik does not establish the st. 5 list but provides that the FIU adopts and updates it, per category of obliged entity (čl. 7 st. 1). A list issued by the FIU is then binding on obliged entities (st. 4 of the law) although the law reserves it to an act of the Council of Ministers. Whether the Council of Ministers may so subdelegate is a competence question, recorded as `competence`, not provable in the framework. St. 6 (manner and parameters) concerns the entities' lists of st. 1, not the st. 5 list. MH-120 lead. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0131",
+    "title": "Regulatory capital floor: regulatory capital may not fall below the founding capital required for a licence (Odluka o izračunavanju kapitala banke FBiH čl. 32) vs the law's minimum of 15 000 000 KM is 'minimalni osnovni kapital' (ZoB čl. 24 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o izračunavanju kapitala banke",
+        "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+        "article": "čl. 32",
+        "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+        "quote": "Regulatorni kapital banke ne smije pasti ispod iznosa osnivačkog kapitala koji se u skladu sa odredbama zakonskog propisa zahtijeva prilikom izdavanja dozvole za rad."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 24 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Minimalni iznos uplaćenog osnivačkog kapitala banke i iznos kapitala koji banka mora minimalno održavati, ne može biti ispod 15.000.000,00 KM (minimalni osnovni kapital)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 240 st. 1 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "ne održava iznos regulatornog kapitala u skladu sa članom 24. stav (2) ovog zakona;"
+      }
+    ],
+    "explanation": "MH-120 lead: the decision floors regulatory (total) capital at the founding capital, while the law calls its 15 000 000 KM minimum 'osnovni' (Tier 1) capital. A bank with 14 000 000 KM Tier 1 and 2 000 000 KM Tier 2 meets the decision's floor but not, read literally, the law's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Both can be honoured: both are floors (duties), and a bank that keeps 15 000 000 KM of Tier 1 capital meets both; the decision forbids nothing the law requires and permits nothing the law forbids. The law itself enforces čl. 24 st. 2 as regulatory capital (čl. 240 st. 1 tač. c), so the decision follows the law's own reading.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0132",
+    "title": "Second one-year ban on loans to shareholders, counted from when a related party became a shareholder (Odluka o licima u posebnom odnosu FBiH čl. 3 tač. g) vs the law's single ban in the bank's first year (ZoB čl. 93 st. 7)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 89/24",
+        "article": "čl. 3 tač. g",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_usl_i_ogr_lica_u_pos_odnosu_i_obav_obavj_bos_05_11_24_mZG.pdf",
+        "quote": "da je zabranjeno da banka odobrava kredite dioničarima prije isteka roka od godinu dana od dana kada je počela da posluje, kao i prije isteka roka od godinu dana od kada je lice u posebnom odnosu postalo dioničar banke;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 93 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Zabranjeno je da banka odobrava kredite svojim dioničarima prije isteka roka od jedne godine od dana kada je počela da posluje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 93 st. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Agencija propisuje bliže uslove i ograničenja u obavljanju poslova sa licima u posebnom odnosu sa bankom."
+      }
+    ],
+    "explanation": "MH-120 lead: a bank operating for years lends to a company that became a related shareholder six months ago; the law's ban has expired, the decision's second ban applies. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Settled by an express authorisation: the law lets the Agency prescribe 'bliže uslove i ograničenja' for business with persons in a special relationship (ZoB čl. 93 st. 9), and grants no right to lend to shareholders after the first year; the decision adds an authorised restriction, which the bank honours together with čl. 93 st. 7 by not lending. (The RS counterpart, whose law delegates only the 'način obavlјanja poslova', is kept as a candidate.)",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0133",
+    "title": "Notice of a change in a qualifying holding: within 15 days of learning of it (ZoB čl. 35 st. 5) vs immediately and at the latest within seven days (Odluka o licima u posebnom odnosu FBiH čl. 4 tač. d)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 35 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka je dužna da Agenciju obavijesti i o povećanju za više od 10% ili smanjenju ispod kvalificiranog učešća u banci u roku od 15 dana od dana saznanja za povećanje ili smanjenje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije za bankarstvo Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 89/24",
+        "article": "čl. 4 tač. d",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_usl_i_ogr_lica_u_pos_odnosu_i_obav_obavj_bos_05_11_24_mZG.pdf",
+        "quote": "smanjilo ispod visine za koju je dobio prethodnu saglasnost odmah po saznanju, a najkasnije u roku od sedam dana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 129 st. 2 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "saznanju da je fizičko ili pravno lice steklo kvalificirano učešće ili učešće iz člana 30. ovog zakona"
+      }
+    ],
+    "explanation": "MH-120 lead: a 12 % holder sells down to 8 %; the bank notifies the Agency on day 10. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Both can be honoured: each is a duty to notify within a time limit, and notifying within seven days satisfies both; the 15 days grant the bank no right to wait, and the law itself requires notice of the same event 'bez odgode' (čl. 129 st. 2 tač. d), which the decision implements.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0134",
+    "title": "Notice of the appointment of a head of a control function: without delay and at the latest within eight working days (ZoB čl. 85 st. 3) vs immediately and at the latest within eight days (Odluka o sistemu internog upravljanja FBiH čl. 39 st. 7)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 85 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Banka je dužna bez odgode, a najkasnije u roku od osam radnih dana, obavijestiti Agenciju o imenovanju lica odgovornih za rad svake kontrolne funkcije te o razlozima za zamjenu tih lica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o sistemu internog upravljanja u banci",
+        "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+        "article": "čl. 39 st. 7",
+        "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+        "quote": "Banka je dužna da odmah, a najkasnije u roku od osam dana od imenovanja rukovodioca organizacione jedinice svake kontrolne funkcije, obavijesti Agenciju o imenovanju"
+      }
+    ],
+    "explanation": "MH-120 lead: an appointment on a Thursday, notice on the tenth calendar day (sixth working day): within the law's limit, outside the decision's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Both can be honoured: both oblige the bank to notify without delay ('bez odgode' / 'odmah'), and the outer limits are caps on that duty, not a time the law grants; notifying within eight calendar days satisfies both.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0135",
+    "title": "Acting chair of a bank's management board appointed without the Agency's prior consent (Odluka o saglasnostima čl. 7 st. 17) vs only a person with prior consent may be appointed chair (ZoB čl. 65 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 7 st. 17",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "nadzorni odbor banke može, bez prethodne saglasnosti Agencije, imenovati novog predsjednika uprave kao vršioca dužnosti najduže na period od 90 dana od dana imenovanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 65 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Za predsjednika uprave banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije za obavlјanje funkcije predsjednika uprave banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 65 st. 12",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "nadzorni odbor banke može, bez prethodne saglasnosti Agencije, imenovati novog predsjednika uprave kao vršioca dužnosti najduže na period od 90 dana od dana imenovanja"
+      }
+    ],
+    "explanation": "MH-324 lead. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Settled by the law's own exception: ZoB čl. 65 st. 12 allows exactly this (an acting chair without prior consent for at most 90 days when the chair is dismissed or prevented for more than a month), and the decision copies it word for word. (For an acting member, which the decision imposes without the 90-day limit, see the separate candidate on čl. 8 st. 6.)",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0136",
+    "title": "Interview of a candidate for a bank's management board: the Agency 'will' ask for it (Odluka o saglasnostima čl. 8 st. 7) vs the Agency 'may' ask for it (ZoB čl. 65 st. 7)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+        "gazette": "Službene novine Federacije BiH 90/17",
+        "article": "čl. 8 st. 7",
+        "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+        "quote": "U postupku odlučivanja o prethodnoj saglasnosti, Agencija će zatražiti od kandidata za člana uprave prezentaciju o vođenju poslova banke koja se odnosi na poslove iz njihove nadležnosti (intervju)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 65 st. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "U postupku odlučivanja o prethodnoj saglasnosti Agencija može zatražiti od kandidata za članove uprave banke prezentaciju o vođenju poslova banke koja se odnosi na poslove iz njihove nadležnosti."
+      }
+    ],
+    "explanation": "MH-324 lead. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "Both can be honoured: the discretion is the Agency's own, which it may bind by its general act (ZoB čl. 64 st. 6 tač. b authorises it to regulate the consent procedure); asking for the interview satisfies both, and no addressee loses a permission.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0137",
+    "title": "Remuneration in a bank in Republika Srpska: the general meeting consents to the remuneration policy and decides the variable pay of management board members (Odluka o sistemu upravljanja RS čl. 10 st. 2) vs the supervisory board adopts the pay policy and fixes the management board's remuneration (ZB RS čl. 66 tač. 16, 20)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о систему управљања у банци",
+        "gazette": "Službeni glasnik Republike Srpske 62/21, 26/22, 35/23, 106/25",
+        "article": "čl. 10 st. 2",
+        "url": "https://abrs.ba/wp-content/uploads/2023/10/OdlSistUpravljUBanci.pdf",
+        "quote": "скупштина банке даје сагласност на Политику накнада и на одлуку о максималном износу варијабилног дијела накнада"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 66 tač. 16",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "imenuje i razrješava predsjednika i članove uprave banke, te utvrđuje naknade za njihov rad,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o bankama Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+        "article": "čl. 55 st. 1 tač. 11",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+        "quote": "odlučuje o izdacima po osnovu nagrađivanja članova uprave i nadzornog odbora,"
+      }
+    ],
+    "explanation": "MH-120 lead. Text: Zakon o bankama Republike Srpske and the Agency's Odluka o sistemu upravljanja u banci (62/21, 26/22, 35/23, 106/25) as in corpus/.",
+    "rejected_reason": "No conflict: the law itself gives the general meeting the decision on expenditure for rewarding management and supervisory board members (ZB RS čl. 55 st. 1 tač. 11); the supervisory board still adopts the policy and fixes pay, and the meeting's consent can be obtained alongside. Within the decision, st. 2 departs from st. 1 tač. 14–15 by an express 'Изузетно од'.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0138",
+    "title": "Conversion factor for low-risk off-balance-sheet items: 10 % (Odluka o izračunavanju kapitala banaka RS čl. 41 st. 12) vs 0 % (čl. 49 st. 1 tač. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 41 st. 12",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "Банка утврђује вриједност изложености ванбилансних ставки у складу са чланом 49. став 1. ове одлуке, на које примјењује сљедеће факторe конверзије:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "article": "čl. 49 st. 1 tač. 4",
+        "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+        "quote": "0% за ставке са ниским ризиком."
+      }
+    ],
+    "explanation": "MH-120 lead. Text: Odluka o izračunavanju kapitala banaka 6/24 with 70/26 as in corpus/.",
+    "rejected_reason": "No overlap: čl. 41 governs only the exposure measure of the leverage ratio ('у складу са методологијом из ст. 2-12. овог члана', st. 1), čl. 49 the exposure value for credit risk; the reference to čl. 49 st. 1 takes over the base value only. Two different quantities, no situation in which one figure must be both.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0139",
+    "title": "Supervisory board seats in several banks: none unless the person holds more than 50 % of each (Odluka o dozvolama RS čl. 26 st. 13) vs at most two banks in BiH (čl. 26 st. 14)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+        "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+        "article": "čl. 26 st. 13",
+        "url": "https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf",
+        "quote": "не може бити предсједник или члан надзорног одбора у више банака истовремено, осим уколико то физичко или правно лице посједује више од 50% акција у свакој од тих банака."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+        "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+        "article": "čl. 26 st. 14",
+        "url": "https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf",
+        "quote": "Једно лице може бити члан надзорног одбора у највише двије банке у Босни и Херцеговини."
+      }
+    ],
+    "explanation": "MH-120 lead. Both paragraphs copy ZB RS čl. 59 st. 3–4. Text: Odluka 96/25 with 18/26 as in corpus/.",
+    "rejected_reason": "Cumulative restrictions, no collision: a person without majority holdings may sit on one bank's board, a majority owner on at most two; holding no more seats than both allow honours both. Read as a permission, st. 14 would be the wider rule and st. 13, strictly narrower in the same act, would prevail (lex specialis).",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0140",
+    "title": "Unsecured exposure limit of 10 % of Tier 1: applies to all exposures (ZoB čl. 90 st. 2) vs exposures to the Central Bank, the Council of Ministers, the entity, Brčko and cantonal governments left out (Odluka o upravljanju kreditnim rizikom FBiH čl. 16 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o bankama",
+        "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+        "article": "čl. 90 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+        "quote": "Najveći dopušteni iznos kredita koji nije osiguran kolateralom u skladu sa propisima Agencije prema jednom licu ili grupi povezanih lica ne smije biti veći od 10% osnovnog kapitala banke."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "article": "čl. 16 st. 3",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "quote": "Za sve izloženosti osim izloženosti prema Centralnoj banci Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+        "gazette": "Službene novine Federacije BiH 100/25",
+        "article": "čl. 1 st. 6",
+        "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+        "quote": "Na pitanja vezana za upravlјanje kreditnim rizikom u bankama koja nisu definirana ovom odlukom, a definirana su Zakonom o bankama ili drugim podzakonskim propisima, primjenjivat će se odredbe tog zakona ili drugog podzakonskog propisa."
+      }
+    ],
+    "explanation": "An unsecured loan to a canton government of 18 % of Tier 1: outside the decision's 10 % rule, above the law's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "rejected_reason": "No permission in the decision: čl. 16 st. 3 only does not apply its own limit (and its collateral rule for the excess) to these exposures; it does not allow exceeding the law's, and its čl. 1 st. 6 sends what it does not regulate back to the Zakon o bankama, so the law's 10 % applies to them. (Contrast the large-exposure decision, whose 300 % cap shows a real exemption; separate candidate.)",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0141",
+    "title": "Enhanced measures for clients from high-risk countries: all the measures of the law (AML law čl. 35 st. 1) vs the obliged entity need not apply all the enhanced measures 'listed below' and need only consider senior management approval (Pravilnik čl. 27 st. 3–4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 35 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "obveznik primjenjuje sljedeće mjere pojačane identifikacije i praćenja:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 27 st. 3",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "primijeniti sve mjere pojačane identifikacije i praćenja navedene u nastavku"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 8/26",
+        "article": "čl. 27 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+        "quote": "obveznik je dužan razmotriti:"
+      }
+    ],
+    "explanation": "A client resident in a country on the FATF list; the Pravilnik says not every measure 'navedene u nastavku' is needed. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "rejected_reason": "Reconcilable, both can be honoured: st. 3 relieves the obliged entity only of the Pravilnik's own catalogue 'navedene u nastavku' (st. 4), not of the measures of the law's čl. 35 st. 1, which still apply; and a duty to 'razmotriti' senior management approval permits nothing the law forbids — considering and obtaining approval satisfies both.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0142",
+    "title": "Data held by the FIU: destroyed after ten years (AML law čl. 92 st. 4) vs data stored in the AMLS kept 20 years from last use (čl. 92 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 92 st. 4",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "FOO je dužan čuvati informacije, podatke i dokumentaciju, prikupljene i proslijeđene prema odredbama ovog zakona, deset godina od dana kada ih je dobio ili proslijedio, a uništava ih nakon isteka ovog roka."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+        "gazette": "Službeni glasnik BiH 13/24",
+        "article": "čl. 92 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+        "quote": "Podaci koji su, u skladu s članom 47, pohranjeni u AMLS čuvaju se 20 godina od dana posljednjeg korištenja, nakon čega se brišu."
+      }
+    ],
+    "explanation": "Data the FIU received eleven years ago and stored in its AMLS database. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/.",
+    "rejected_reason": "Settled by lex specialis: data stored in the AMLS under čl. 47 are a subset of the data the FIU collects, so st. 5 is strictly narrower than st. 4 in the same act and rank and prevails for them.",
+    "found_in": "MH-121",
+    "found_at": "2026-12-16"
   }
 ]
