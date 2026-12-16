@@ -1,0 +1,819 @@
+{
+  "issue": "MH-354",
+  "host": {
+    "machine": "x86_64",
+    "cpus": 12
+  },
+  "tokens": "not available (no reliable per-session counter)",
+  "drift": [],
+  "cases": [
+    {
+      "id": "BIH-0075",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0075.lean",
+        "lines": 170,
+        "code_lines": 89,
+        "ok": true,
+        "wall_s": 1.44,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0075.lean",
+          "lines": 115,
+          "code_lines": 51,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0075CrossCheck.lean",
+          "lines": 127,
+          "code_lines": 49,
+          "ok": true,
+          "wall_s": 0.39,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Patterns/Bih0075.lean",
+          "lines": 163,
+          "code_lines": 85,
+          "ok": true,
+          "wall_s": 0.94,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0057",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "unsupported",
+      "certificate": "none (workaround breaks specialis)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0057.lean",
+        "lines": 85,
+        "code_lines": 34,
+        "ok": true,
+        "wall_s": 7.54,
+        "peak_rss_mb": 579
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0057.lean",
+          "lines": 170,
+          "code_lines": 76,
+          "ok": true,
+          "wall_s": 0.47,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0057CrossCheck.lean",
+          "lines": 208,
+          "code_lines": 88,
+          "ok": true,
+          "wall_s": 0.59,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0124",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-369: permission adapter, čl. 41 st. 5 and 8 as exceptions)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0124.lean",
+        "lines": 249,
+        "code_lines": 122,
+        "ok": true,
+        "wall_s": 1.0,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0124.lean",
+          "lines": 144,
+          "code_lines": 47,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0124CrossCheck.lean",
+          "lines": 165,
+          "code_lines": 57,
+          "ok": true,
+          "wall_s": 0.43,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0076",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0076.lean",
+        "lines": 106,
+        "code_lines": 50,
+        "ok": true,
+        "wall_s": 0.45,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0076.lean",
+          "lines": 123,
+          "code_lines": 46,
+          "ok": true,
+          "wall_s": 0.35,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0076CrossCheck.lean",
+          "lines": 124,
+          "code_lines": 42,
+          "ok": true,
+          "wall_s": 0.37,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0015",
+      "status": "rejected",
+      "search": "finite",
+      "expected": "settled",
+      "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0015.lean",
+        "lines": 89,
+        "code_lines": 42,
+        "ok": true,
+        "wall_s": 0.39,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0015.lean",
+          "lines": 104,
+          "code_lines": 39,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0084",
+      "status": "rejected",
+      "search": "threshold",
+      "expected": "settled",
+      "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0084.lean",
+        "lines": 112,
+        "code_lines": 57,
+        "ok": true,
+        "wall_s": 0.54,
+        "peak_rss_mb": 361
+      },
+      "existing": []
+    },
+    {
+      "id": "BIH-0074",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-378: permission adapter, exact outcomes)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0074.lean",
+        "lines": 235,
+        "code_lines": 116,
+        "ok": true,
+        "wall_s": 0.72,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0074.lean",
+          "lines": 110,
+          "code_lines": 40,
+          "ok": true,
+          "wall_s": 0.34,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0074CrossCheck.lean",
+          "lines": 136,
+          "code_lines": 46,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0107",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-378: permission adapter, bounds)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0107.lean",
+        "lines": 230,
+        "code_lines": 109,
+        "ok": true,
+        "wall_s": 0.74,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0107.lean",
+          "lines": 127,
+          "code_lines": 42,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0107CrossCheck.lean",
+          "lines": 157,
+          "code_lines": 56,
+          "ok": true,
+          "wall_s": 0.41,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0045",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-378: permission adapter, limitation as an exception)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0045.lean",
+        "lines": 252,
+        "code_lines": 115,
+        "ok": true,
+        "wall_s": 0.72,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0045.lean",
+          "lines": 114,
+          "code_lines": 40,
+          "ok": true,
+          "wall_s": 0.37,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0045CrossCheck.lean",
+          "lines": 186,
+          "code_lines": 56,
+          "ok": true,
+          "wall_s": 0.39,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0058",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0058.lean",
+        "lines": 175,
+        "code_lines": 71,
+        "ok": true,
+        "wall_s": 0.54,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0058.lean",
+          "lines": 117,
+          "code_lines": 51,
+          "ok": true,
+          "wall_s": 0.36,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0058CrossCheck.lean",
+          "lines": 159,
+          "code_lines": 64,
+          "ok": true,
+          "wall_s": 0.39,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0122",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter, čl. 14 st. 3 and čl. 17 st. 6 as exceptions)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0122.lean",
+        "lines": 248,
+        "code_lines": 111,
+        "ok": true,
+        "wall_s": 0.95,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0122.lean",
+          "lines": 160,
+          "code_lines": 60,
+          "ok": true,
+          "wall_s": 0.36,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0122CrossCheck.lean",
+          "lines": 200,
+          "code_lines": 75,
+          "ok": true,
+          "wall_s": 0.47,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0128",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0128.lean",
+        "lines": 164,
+        "code_lines": 72,
+        "ok": true,
+        "wall_s": 0.48,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0128.lean",
+          "lines": 129,
+          "code_lines": 45,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0128CrossCheck.lean",
+          "lines": 127,
+          "code_lines": 42,
+          "ok": true,
+          "wall_s": 0.43,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0096",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-384: permission adapter, bounds; both readings of 'drugo pravno lice')",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0096.lean",
+        "lines": 302,
+        "code_lines": 153,
+        "ok": true,
+        "wall_s": 1.31,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0096.lean",
+          "lines": 127,
+          "code_lines": 36,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0096CrossCheck.lean",
+          "lines": 216,
+          "code_lines": 85,
+          "ok": true,
+          "wall_s": 0.54,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0059",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, Pravilnik čl. 6 st. 1 as an exception)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0059.lean",
+        "lines": 212,
+        "code_lines": 95,
+        "ok": true,
+        "wall_s": 0.61,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0059.lean",
+          "lines": 137,
+          "code_lines": 50,
+          "ok": true,
+          "wall_s": 0.42,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0059CrossCheck.lean",
+          "lines": 218,
+          "code_lines": 106,
+          "ok": true,
+          "wall_s": 0.53,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0079",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, unsettled_within_act)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0079.lean",
+        "lines": 159,
+        "code_lines": 57,
+        "ok": true,
+        "wall_s": 0.47,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0079.lean",
+          "lines": 103,
+          "code_lines": 35,
+          "ok": true,
+          "wall_s": 0.36,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0079CrossCheck.lean",
+          "lines": 107,
+          "code_lines": 36,
+          "ok": true,
+          "wall_s": 0.36,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0108",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, 'ako se ne dokaže drugačije' as an exception; conduct: grouping, not the exposure amounts)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0108.lean",
+        "lines": 284,
+        "code_lines": 139,
+        "ok": true,
+        "wall_s": 1.18,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0108.lean",
+          "lines": 122,
+          "code_lines": 31,
+          "ok": true,
+          "wall_s": 0.33,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0108CrossCheck.lean",
+          "lines": 184,
+          "code_lines": 63,
+          "ok": true,
+          "wall_s": 0.48,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0071",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, Pravilnik čl. 4 st. 2 and 3 as exceptions)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0071.lean",
+        "lines": 254,
+        "code_lines": 113,
+        "ok": true,
+        "wall_s": 2.16,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0071.lean",
+          "lines": 135,
+          "code_lines": 52,
+          "ok": true,
+          "wall_s": 0.39,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0071CrossCheck.lean",
+          "lines": 159,
+          "code_lines": 61,
+          "ok": true,
+          "wall_s": 0.47,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0099",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, ZoB čl. 25 st. 1 as the law's exception; the 30 % cap outside the search)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0099.lean",
+        "lines": 191,
+        "code_lines": 75,
+        "ok": true,
+        "wall_s": 0.7,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0099.lean",
+          "lines": 126,
+          "code_lines": 39,
+          "ok": true,
+          "wall_s": 0.36,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0099CrossCheck.lean",
+          "lines": 158,
+          "code_lines": 56,
+          "ok": true,
+          "wall_s": 0.39,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0115",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, 'ako se ne dokaže drugačije' and 103/26 čl. 5 st. 2 as exceptions; conduct: grouping, not the exposure amounts)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0115.lean",
+        "lines": 273,
+        "code_lines": 117,
+        "ok": true,
+        "wall_s": 1.81,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0115.lean",
+          "lines": 269,
+          "code_lines": 102,
+          "ok": true,
+          "wall_s": 0.42,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0115CrossCheck.lean",
+          "lines": 181,
+          "code_lines": 64,
+          "ok": true,
+          "wall_s": 0.5,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0046",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-396: permission adapter; constraint working days ≤ calendar days checked by hand; typical case on a weekly calendar, 7 or 8 working days on day 9)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0046.lean",
+        "lines": 231,
+        "code_lines": 94,
+        "ok": true,
+        "wall_s": 0.6,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0046.lean",
+          "lines": 143,
+          "code_lines": 50,
+          "ok": true,
+          "wall_s": 0.41,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0046CrossCheck.lean",
+          "lines": 204,
+          "code_lines": 66,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0050",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-396: permission adapter; tač. e at its grid point, tač. b–d inside the cells of infeasible representatives; Uredba čl. 18 as an exception)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0050.lean",
+        "lines": 388,
+        "code_lines": 191,
+        "ok": true,
+        "wall_s": 24.38,
+        "peak_rss_mb": 1009
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0050.lean",
+          "lines": 157,
+          "code_lines": 60,
+          "ok": true,
+          "wall_s": 0.45,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0050CrossCheck.lean",
+          "lines": 302,
+          "code_lines": 115,
+          "ok": true,
+          "wall_s": 0.61,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0098",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-396: permission adapter, each time limit split into a permission and an a contrario prohibition; transitional articles as exceptions)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0098.lean",
+        "lines": 361,
+        "code_lines": 183,
+        "ok": true,
+        "wall_s": 5.21,
+        "peak_rss_mb": 381
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0098.lean",
+          "lines": 148,
+          "code_lines": 60,
+          "ok": true,
+          "wall_s": 0.41,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0098CrossCheck.lean",
+          "lines": 234,
+          "code_lines": 101,
+          "ok": true,
+          "wall_s": 0.57,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0102",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-397: permission adapter, two readings of čl. 66 st. 2 as two norm lists; constraint 'the Odluka's case is a dismissal' checked by hand, half the entries infeasible)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0102.lean",
+        "lines": 339,
+        "code_lines": 169,
+        "ok": true,
+        "wall_s": 2.51,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0102.lean",
+          "lines": 145,
+          "code_lines": 55,
+          "ok": true,
+          "wall_s": 0.43,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0102CrossCheck.lean",
+          "lines": 172,
+          "code_lines": 67,
+          "ok": true,
+          "wall_s": 0.52,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0114",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-397: permission adapter with bounds, as BIH-0107; aggregate constant on a restricted situation type; 103/26's 300 % → 350 % on a yes/no date measure)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0114.lean",
+        "lines": 350,
+        "code_lines": 189,
+        "ok": true,
+        "wall_s": 3.87,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0114.lean",
+          "lines": 130,
+          "code_lines": 42,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0114CrossCheck.lean",
+          "lines": 163,
+          "code_lines": 56,
+          "ok": true,
+          "wall_s": 0.46,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0127",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt (MH-397: permission adapter; the closed list read from 'i to' as a permission not to report; st. 2's suspicion, an open term, left outside: the certificate is at a lawyer)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0127.lean",
+        "lines": 238,
+        "code_lines": 109,
+        "ok": true,
+        "wall_s": 1.56,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0127.lean",
+          "lines": 154,
+          "code_lines": 53,
+          "ok": true,
+          "wall_s": 0.42,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0127CrossCheck.lean",
+          "lines": 193,
+          "code_lines": 86,
+          "ok": true,
+          "wall_s": 0.57,
+          "peak_rss_mb": 362
+        }
+      ]
+    }
+  ]
+}
