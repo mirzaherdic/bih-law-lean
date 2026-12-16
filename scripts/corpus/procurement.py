@@ -543,7 +543,8 @@ def folder(act: dict) -> Path:
 def reader(act: dict):
     """Turns a downloaded page of this act or of its amending acts into lines."""
     if act.get("reader") == "fbih_register":   # the Government of FBiH's old register: windows-1250 HTML
-        return fbih_register.text_lines
+        # an amending act taken from the Parliament's PDF of the law as adopted is read as a PDF (MH-129)
+        return lambda raw: labour_bylaws.text_lines(act, raw) if raw[:4] == b"%PDF" else fbih_register.text_lines(raw)
     return lambda raw: labour_bylaws.text_lines(act, raw)
 
 
