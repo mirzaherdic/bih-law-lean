@@ -23,7 +23,7 @@ Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font 
 ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
 decoding one, run `python3 scripts/corpus/yu_fonts.py FILE.pdf`, which tells them apart by font name and glyph
 widths. Text in a Cyrillic YU font ("CirTimes …", "Times-C") is read in Cyrillic with `yu_font.cyrillic_paragraphs`,
-text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). Official texts of laws are not protected by
+text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). An act built from a Latin text (an Assembly's adopted text) whose gazette prints it in Cyrillic is written in Cyrillic by `rs_education`'s option `"cyrillic"` and checked word for word against the gazette pages read in Cyrillic, its edit list in Cyrillic (RS Zakon o premjeru i katastru nepokretnosti, MH-413; RS Zakon o stvarnim pravima, MH-412). A 'Microsoft: Print To PDF' copy whose Cyrillic letters are drawn as vector outlines (one filled path per glyph, Latin, digits and spaces as text) is read glyph by glyph by `scripts/corpus/outline_text.py`: list and draw its glyph shapes (`--clusters`, `--sheet`), label each once in a table under `scripts/corpus/outline_glyphs/` (tied to the file's SHA-256), and the reader does the rest; check the words not in the corpus and every rare shape (MH-414, RS Uredba 71/23). Official texts of laws are not protected by
 copyright in BiH, but commercial consolidated editions and their notes can be: take text from
 official gazettes and parliament or government sites, not from paid databases.
 
@@ -396,6 +396,94 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and a `covered` record. In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
+- Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) use the
+  MH-144 addressees, with the cantonal bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta USK)`,
+  `government (Vlada USK)`, `Assembly (Skupština USK)`, `pedagogical institute (Pedagoški zavod USK)`, `council (Savjet za
+  visoko obrazovanje)`, `educational inspector`, `canton` (the cantonal budget); further school organs follow the MH-144
+  form (`school (assistant director; pomoćnik direktora)`, `school (secretary)`, `school (acting director)`), the school's
+  kind `school (primary; osnovna škola)`, `school (secondary; srednja škola)`, `school (public)`, `school (private)`;
+  `trainee teacher (pripravnik)`, `teaching assistant` (asistent u nastavi), `subject-teachers' group (stručni aktiv)`,
+  `pupils' residence (dom učenika)`, `centre for pupils with developmental difficulties (centar)`; in higher education the
+  organs `higher education institution (council of the organisational unit; vijeće organizacione jedinice)`, `(rector, or
+  director of a college)`, `(dean, or director of the organisational unit)`, and `academic staff member (<title>)`
+  (`academic staff member (docent)`, `(associate; asistent)`). Further value keys: `distance_km` (free transport),
+  `duration_years` / `duration_weeks`, `period_years_min` / `period_months_max`, `reelection_count_max`,
+  `election_periods_min`, `count_min_publications`, `count_min_books` and the like (selection conditions),
+  `grade_average_min_alt` (an average on the other grading scale, "8,0 ili 3,5"), `prison_months_min` /
+  `prison_months_max` (a conviction that bars employment), `lessons_per_day_max`, `lessons_per_week_max`. Lists that mix
+  one- and two- or three-letter labels ("a)" … "z)", "aa)" … "hh)", "aaa)" … "hhh)") cite the one-letter items `tač. a` …
+  `tač. z` (also "q)", "w)", "x)", "y)", which the primary law uses); the longer labels have no `tač.` form
+  (check_norms): each such item is a further norm on the paragraph, the item named at the start of `action` ("(tač. aa)
+  …") and its `quote` copied from the item's own words, so that `coverage.py` links it. The secondary law's čl. 164
+  prints its paragraphs (1)–(4) and then (1)–(3) again: the second run is cited on `čl. 164` with a condition naming the
+  printed paragraph. "Ovaj propis" in the secondary law means the law itself. Leads noticed while reading:
+  `documentation/leads/mh-148-usk-education.md`.
+- Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
+  inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
+  `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,
+  `adoptee`, `adoptive parent`, `sibling`, `donee` (poklonoprimac), `executor of the will` (izvršitelj / izvršilac
+  testamenta), `testamentary witness`, `authorised person` (for the international will), `estate administrator`
+  (staratelj zaostavštine / upravitelj nasljedstva), `maintenance provider` / `maintenance recipient` (davalac /
+  primalac izdržavanja), `ancestor (predak; ustupilac)` (assignment of property in life), `creditor of the heir`,
+  `guardianship authority` (organ starateljstva), `court` (ostavinski sud; `court (judge; sudija)`), `notary` (as the
+  court's commissioner), `record-keeper (zapisničar)`, `Notary Chamber`, `Judicial Commission of Brčko District`
+  (keeper of the register of wills), `municipality` / `Brčko District` / `Republika Srpska` as heir of last resort;
+  property: `owner`, `co-owner` (suvlasnik), `joint owner` (zajednički vlasnik / zajedničar), `unit owner` (etažni
+  vlasnik), `community of unit owners`, `building manager` (upravitelj / upravnik), `possessor` (`possessor (in good
+  faith)`, `indirect possessor`, `co-possessor`, `possession helper`), `acquirer`, `finder`, `neighbour`, `builder`,
+  `servitude holder` (`servitude holder (usufructuary; plodouživalac)`, `(holder of the right of use)`, `(holder of the
+  right of residence)`), `owner of the servient property` / `owner of the dominant property`, `holder of a real
+  burden`, `holder of the building right` (nosilac prava građenja), `pledgee` / `mortgagee`, `pledgor`, `holder of the
+  land debt`, `creditor`, `debtor`; land registers and cadastre: `land register office` (with the court that keeps it:
+  zemljišnoknjižni ured, Osnovni sud Brčko distrikta), `land register clerk` (zemljišnoknjižni referent), `land register
+  judge`, `applicant` (predlagač / podnosilac zahtjeva), `registered right holder` / `right holder (imalac prava na
+  nepokretnosti)`, `cadastre authority` with its name (Republička uprava za geodetske i imovinsko-pravne poslove and
+  its `područna jedinica`; općinski organ uprave nadležan za poslove katastra; Odjeljenje za javni registar Brčko
+  distrikta), `director of the cadastre authority` (direktor Uprave), `geodetic organisation`, `licensed surveyor`,
+  `commission` (komisija za izlaganje / Vijeće za izlaganje podataka), `investor`, `contractor`, `minister`, `ministry`,
+  `government`, `court`, `notary`, `responsible person`, `any person`. A legal effect the act states ("nasljednik stiče
+  …", "služnost prestaje …", "upis ima dejstvo …") is a `definition` unless the text imposes a duty or a prohibition,
+  grants a right or power ("može", "ima pravo") or confers competence on a body. Value keys besides deadlines and fines:
+  `period_years` / `period_years_min` / `period_years_max` (prescription, dosjelost, outer limits), `period_months`,
+  `period_months_min` / `period_months_max`, `period_weeks_max`, `period_days_max`, `deadline_years_max`,
+  `deadline_months_max`, `deadline_days_min` / `deadline_days_max`, `deadline_date` (in words: "31 January of each
+  year"), `share` / `share_min` / `share_max` (a fraction as a string, "1/2"), `kinship_degree_max` ("do četvrtog
+  stepena": 4), `count` / `count_min` / `count_max` (witnesses, commission members), `notice_months`,
+  `extension_days_min`, `age_years_min`, `amount_km`, `percent` / `percent_min`, `applies_from` (an ISO date: from the
+  text, or reckoned from the `published` date in `meta.json` by "osmog dana od dana objavljivanja", the day of
+  publication not counted), the cadastre law's licence requirements `work_experience_years_min`,
+  `work_experience_months_min`, `ects_credits_min`, `study_years_min`, `count_min_first_order_licence`,
+  `count_min_second_order_licence`. The RS Zakon o zemljišnim knjigama numbers paragraphs "1.", "2." (`st. 1`,
+  `st. 2`); it and the RS Zakon o održavanju premjera i katastra zemljišta apply only in part (`meta.json`): norms are
+  extracted from the whole text and do not mark which provisions still apply; norms of the land register law naming
+  the court as keeper of the register carry a condition citing the cadastre law čl. 190–191. RS Zakon o nasljeđivanju
+  čl. 12 st. 3 is quoted in the 1/09 wording, its norms carrying the doubt of the Ispravka 55/09 (MH-399).
+  Articles kept with no text whose repeal `meta.json` records under `repealed` (Brčko Zakon o registru zemljišta
+  čl. 161–224, RS Zakon o održavanju premjera čl. 6, 7) need no norm (`check_norms.py`, MH-131). Leads noticed while reading:
+  `documentation/leads/mh-137-property.md`. The RS Zakon o stvarnim pravima and Zakon o premjeru i katastru
+  nepokretnosti were extracted after their re-recording in Cyrillic (MH-412, MH-413) in MH-417, with the same
+  conventions: lists lettered "а)", "б)" in Cyrillic have no `tač.` form, so each item is a norm on its paragraph
+  ("(item а) …"); the ZSP paragraphs left numbered (1), (4) by Constitutional Court decisions (čl. 324, 326, 356) are
+  cited by the printed number; the Zakon o premjeru i katastru nepokretnosti, which applies only in part, is extracted
+  whole like the other two RS laws above. Norms of provisions an amending law worded "од дана ступања на снагу овог
+  закона" carry the doubt whether the 2009 law or the amending law is meant.
+- Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Ministry (Ministarstvo sigurnosti BiH)` (the law's
+  "Ministarstvo"), `Ministry for Human Rights and Refugees (Ministarstvo za ljudska prava i izbjeglice BiH)`, `Ministry of
+  Civil Affairs (Ministarstvo civilnih poslova BiH)`, `Service for Foreigners' Affairs (Služba za poslove sa strancima; its
+  organisational unit)`, `Border Police of BiH (Granična policija BiH)`, `Council of Ministers (Vijeće ministara BiH)`,
+  `Court of BiH (Sud BiH)`, `centre for social work (centar za socijalni rad)`, `foreigner (stranac)`, `foreigner who
+  expressed the intention to apply for asylum (stranac koji je iskazao namjeru)`, `asylum seeker (tražitelj azila)`,
+  `refugee (izbjeglica)`, `foreigner under subsidiary protection (stranac pod supsidijarnom zaštitom)`, `refugee or
+  foreigner under subsidiary protection` where the text names both, `foreigner under temporary protection (stranac pod
+  privremenom zaštitom)`, `guardian (staratelj)`, `competent authority` (the text names no body: non-refoulement, sanctions),
+  `this Law`. Grants of status phrased passively ("bit će odobren") name the Ministry, with the condition that the text
+  names none. The law cites its own provisions in a short form ("člana 41. (1) a)", "čl. 21. (1)"): `refs` give them as
+  `čl. 41 st. 1 tač. a`; a short form naming a paragraph or item that does not exist ('53. (1) a)', '2. (1) n)': čl. 2 and
+  čl. 53 number no paragraph; '41. (6)') is quoted and cited as printed with a condition "reference as printed: …".
+  Value keys besides deadlines: `period_days_max`, `period_months_max`, `period_years`, `period_years_max`, `period_years_min`,
+  `extension_years`, `extension_months`, `extension_count_max`, `extension_days_max`, `total_period_days_max`, `period_months`,
+  `period_months_min`, `age_years`, `age_years_min`, `age_years_max`. An action brought to the Court of BiH and the Court's own
+  deadline are two norms on the paragraph.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.

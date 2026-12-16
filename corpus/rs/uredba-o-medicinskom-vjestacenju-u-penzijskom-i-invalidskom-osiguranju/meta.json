@@ -1,0 +1,22 @@
+{
+  "title": "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 71/23",
+  "source_urls": [
+    "http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf"
+  ],
+  "fetched_at": "2026-12-16T22:29:04Z",
+  "consolidated": true,
+  "articles": 46,
+  "notes": [
+    "Decree of the Government of Republika Srpska under Zakon o penzijskom i invalidskom osiguranju (RS; corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju) čl. 124 st. 2 (medical expert assessment in pension and disability insurance and its procedure), adopted at its 31st session on 27 July 2023; in force on the eighth day after publication (čl. 46). Službeni glasnik Republike Srpske 71/23 (10. 8. 2023). It repealed the Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању, 2/13 (čl. 45); procedures begun before it are finished under that decree (čl. 44).",
+    "Text: the gazette pages of issue 71/23 (pp. 1-15: the decree, its Прилог 1 and Прилог 2) as the RS Pension and Disability Insurance Fund posts them (http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf, read live on 2026-12-16; only over http, and the host answered intermittently). The Wayback Machine holds this file and the Fund's and the Ministry of Labour's earlier uploads of it (wp/wp-content/uploads/2023/08/Uredba.pdf; vladars.net …/mpb/PAO/Documents/Uredba o medicinskom vjestacenju u PiO osiguranju.pdf) only cut at 1 MiB or 5 MiB. The file (SHA-256 7f6f832f…cd214, 'Microsoft: Print To PDF', title 'Broj 71..pdf') keeps Latin letters, digits, punctuation and word spaces as text but draws every Cyrillic letter as a vector outline. It was read glyph by glyph by scripts/corpus/outline_text.py with the table scripts/corpus/outline_glyphs/rs-uredba-o-medicinskom-vjestacenju-71-23.json (205 glyph shapes, each labelled once from drawings of its outline; the case of the small-capital letters from their height, which separates cleanly: 1.0 against 1.4-1.5 x-heights on pages 1-6). Checks of the result (MH-414): every word not found in the RS acts of corpus/ (163 word types, mostly medical terms) was read; each glyph shape used on pages 1-6 was checked in the words it occurs in; the four places where the text layer's word spaces disagree with the gaps between the glyphs, and the doubtful words, were compared with renderings of the page (render_outlines.py).",
+    "Прилог 1 (the forms П-1 to П-4, НОМ-1, НОМ-2, ОМР, НОМ-ТЛ, ОМ-ВК; čl. 8 st. 4 and the others) and Прилог 2 (the list of required medical documentation, čl. 34 st. 1), printed after the signature on pp. 7-15, are not ingested.",
+    "Read from the geometry where the text layer disagrees with it (outline_text.py reports each): no word space in 'медицинске' (čl. 6 st. 3) and '(2)' (čl. 35), where the text layer puts one between touching glyphs; a word space in 'правилности налаза' (čl. 21 st. 1), where it has none across a 2.4 pt gap. čl. 35 st. 2 is printed flush left and is a paragraph of its own. The quotation marks are the font's cp1252 codes 0x93 and 0x94 ('“', '”'), which the file's ToUnicode passes through as U+0093 and U+0094.",
+    "Kept as printed: 'у скалду' (čl. 6 st. 5 and čl. 44, for 'у складу'; the renderings show it so).",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py --gazette rs --from 2023 --match VJESTACENJ, read 2026-12-16, MH-414; 465 issues; issues that list no act and whose PDF was not conclusive: 2024/074, 104) list 71/23 and no act amending it.",
+    "Lines joined (a paragraph broken in the source): 'О МЕДИЦИНСКОМ ВЈЕШТАЧЕЊУ У ПЕН' + the next line.",
+    "Corrected: 'анатомскофизиолошких' → 'анатомско-физиолошких' (a compound hyphenated at a line end, which outline_text.py joins as a broken word)."
+  ]
+}

@@ -619,35 +619,38 @@ LATIN_LETTERS = dict(zip("abcčćdđefghijklmnoprsštuvzžABCČĆDĐEFGHIJKLMNOP
 ROMAN = re.compile(r"^([IVXL]+) (?:- )?")
 
 
-def cyrillic(text: str) -> str:
+def cyrillic(text: str, keep: frozenset = frozenset()) -> str:
     """Serbian Latin in Cyrillic letters: nj, lj, dž as њ, љ, џ (an act whose gazette page prints no 'нј', 'лј' or 'дж';
-    the comparison with the Cyrillic page checks it), other characters kept. RS 34/06, MH-413."""
+    the comparison with the Cyrillic page checks it), other characters kept. RS 34/06, MH-413. keep: words the Cyrillic
+    edition prints in Latin ('clausula intabulandi', RS Zakon o stvarnim pravima; act option "latin_words", MH-412)."""
+    if keep:
+        return re.sub(r"\w+", lambda m: m.group(0) if m.group(0) in keep else cyrillic(m.group(0)), text)
     text = re.sub(r"nj|Nj|NJ|lj|Lj|LJ|dž|Dž|DŽ", lambda m: LATIN_DIGRAPHS[m.group(0)], text)
     if re.search(r"[qwxyQWXY]", text):
         raise SystemExit(f"no Cyrillic letter for {text!r}")
     return "".join(LATIN_LETTERS.get(c, c) for c in text)
 
 
-def cyrillic_part(part: str) -> str:
+def cyrillic_part(part: str, keep: frozenset = frozenset()) -> str:
     """A division title in Cyrillic, its Roman numeral kept Latin (the gazette sets it in a Latin font) and followed by
     ' - ', as the gazette prints it ('I - ОСНОВНЕ ОДРЕДБЕ'); each level of 'A / B'."""
     out = []
     for level in part.split(" / "):
         m = ROMAN.match(level)
-        out.append(f"{m.group(1)} - {cyrillic(level[m.end():])}" if m else cyrillic(level))
+        out.append(f"{m.group(1)} - {cyrillic(level[m.end():], keep)}" if m else cyrillic(level, keep))
     return " / ".join(out)
 
 
-def cyrillic_articles(articles: list[dict]) -> list[dict]:
+def cyrillic_articles(articles: list[dict], keep: frozenset = frozenset()) -> list[dict]:
     """The articles in Cyrillic: paragraphs, titles and division and section titles ('article' stays Latin)."""
     out = []
     for a in articles:
-        b = dict(a, paragraphs=[cyrillic(p) for p in a["paragraphs"]])
+        b = dict(a, paragraphs=[cyrillic(p, keep) for p in a["paragraphs"]])
         for key in ("heading", "section"):
             if a.get(key):
-                b[key] = cyrillic(a[key])
+                b[key] = cyrillic(a[key], keep)
         if a.get("part"):
-            b["part"] = cyrillic_part(a["part"])
+            b["part"] = cyrillic_part(a["part"], keep)
         out.append(b)
     return out
 
@@ -710,6 +713,22 @@ def letter_mismatches(cyrillic_text: list[dict], latin_text: list[dict]) -> list
 def cyrillic_squeeze(text: str) -> str:
     """The text without whitespace, hyphens, dashes and quotation marks, letters and case kept (MH-413)."""
     return re.sub(r"[\s\-–—­„“”\"']", "", text)
+
+
+LOOKALIKES = dict(zip("aeojpcxyAEOJPCXYTMHKB", "аеојрсхуАЕОЈРСХУТМНКВ"))
+
+
+def lookalikes(text: str) -> tuple[str, list[str]]:
+    """The text with Latin letters typed for their Cyrillic look-alikes inside a Cyrillic word read as the Cyrillic
+    letters ('којe' on the RS 107/19 page, 'рјешавањa' in the Assembly's Cyrillic 21/26; MH-412), and the words so read."""
+    found = []
+
+    def fix(m: re.Match) -> str:
+        if not re.search(r"[A-Za-z]", m.group(0)):
+            return m.group(0)
+        found.append(m.group(0))
+        return "".join(LOOKALIKES.get(c, c) for c in m.group(0))
+    return re.sub(r"\w*[а-яА-ЯђјљњћџЂЈЉЊЋЏ]\w*", fix, text), found
 
 
 def act_words(articles: list[dict], title: str, tokens=words, title_below: bool = False) -> tuple[list[str], list[str]]:
@@ -1046,7 +1065,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     latin_base = None
     if act.get("cyrillic"):
         latin_base = json.loads(json.dumps(articles))
-        articles = cyrillic_articles(articles)
+        articles = cyrillic_articles(articles, frozenset(act.get("latin_words", ())))
         left = letter_mismatches(articles, latin_base)
         left += cyrillic_differences(printed(articles), act["title"], gazette, title_below=below)
         flat = " ".join(gazette.split())
@@ -1118,11 +1137,17 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             strict[amendment["act"]] = page
     problems = check_insertions(edits, sources, transcribed, strict, gazette_only)
     if latin_base is not None:   # every Cyrillic text inserted is on the gazette page of its law, letter for letter
+        # (or, for a law whose gazette page was not found, in its Cyrillic adopted text, "cyrillic_text"; RS 21/26,
+        # MH-412). Latin look-alike letters inside the source's Cyrillic words are read as Cyrillic (lookalikes); the
+        # case forms an amendment asks for but does not print ("inflected") are not looked up, as in check_insertions.
+        cyrillic_adopted = {a["act"] for a in act["amendments"] if a.get("cyrillic_text")}
         for edit in edits:
-            page = act["gazette_pages"].get(edit["by"].split()[0])
-            for text in added_text(edit) if page else []:
+            key = edit["by"].split()[0]
+            page = act["gazette_pages"].get(key) or key in cyrillic_adopted
+            source = cyrillic_squeeze(lookalikes(sources[key][-1])[0]) if page and key in sources else ""
+            for text in added_text(edit) if page and not edit.get("inflected") else []:
                 bare = re.sub(r"^\(\d+\)\s*", "", text)
-                if len(re.sub(r"\W", "", bare)) >= 4 and cyrillic_squeeze(bare) not in cyrillic_squeeze(sources[edit["by"].split()[0]][-1]):
+                if len(re.sub(r"\W", "", bare)) >= 4 and latin(bare) != "(brisano)" and cyrillic_squeeze(bare) not in source:
                     problems.append(f"{edit['by']}: not on the Cyrillic gazette page as written: {text[:70]!r}")
     if problems:
         raise SystemExit(f"{act['slug']}: inserted text not found:\n  " + "\n  ".join(problems))

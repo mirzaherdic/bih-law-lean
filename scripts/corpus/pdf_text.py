@@ -92,8 +92,11 @@ def translate(tx, ty, m):
 class PageReader:
     """Interprets a page's content stream (and its form XObjects) into Pieces."""
 
-    def __init__(self, reader: pypdf.PdfReader, outline=None):
+    def __init__(self, reader: pypdf.PdfReader, outline=None, skip_white: bool = False):
         self.reader = reader
+        # skip_white: drop glyphs filled in white or drawn invisibly (Tr 3). Službeni glasnik USK pads indents
+        # with white full stops (".....samouprave", "(1).Na", MH-148); they advance the line but are not seen.
+        self.skip_white = skip_white
         self.fonts: dict = {}
         self.pieces: list[Piece] = []
         # outline(subpaths, size) -> str | (str, rise) | None: reads a filled path drawn between glyphs as a
@@ -130,7 +133,8 @@ class PageReader:
 
     def run(self, operations, resources, ctm, depth):
         resources = resources.get_object()
-        gs = {"ctm": ctm, "font": None, "size": 0.0, "Tc": 0.0, "Tw": 0.0, "Tz": 1.0, "TL": 0.0, "Ts": 0.0}
+        gs = {"ctm": ctm, "font": None, "size": 0.0, "Tc": 0.0, "Tw": 0.0, "Tz": 1.0, "TL": 0.0, "Ts": 0.0,
+              "white": False, "Tr": 0}
         stack = []
         tm = tlm = IDENTITY
         spans: list = []   # marked-content stack: None, or [actual_text, pieces drawn inside]
@@ -160,6 +164,8 @@ class PageReader:
                 scale = math.hypot(start[2], start[3]) or 1.0
                 rise = gs["Ts"] * scale
                 piece = Piece(start[4], end[4], start[5] + rise, size * scale, key, clean(text))
+                if self.skip_white and (gs["white"] or gs["Tr"] in (3, 7)):
+                    continue
                 actual = next((s for s in reversed(spans) if s is not None), None)
                 if actual is not None:
                     actual[1].append(piece)
@@ -200,6 +206,12 @@ class PageReader:
                 gs["TL"] = float(operands[0])
             elif op == b"Ts":
                 gs["Ts"] = float(operands[0])
+            elif op == b"Tr":
+                gs["Tr"] = int(operands[0])
+            elif op in (b"g", b"rg", b"k", b"sc", b"scn"):
+                values = [float(x) for x in operands if isinstance(x, (int, float))]
+                gs["white"] = bool(values) and (all(v == 1.0 for v in values) if op != b"k"
+                                                else all(v == 0.0 for v in values))
             elif op in (b"Td", b"TD"):
                 tx, ty = float(operands[0]), float(operands[1])
                 if op == b"TD":
@@ -503,12 +515,13 @@ def syllable_space(pieces: list[Piece], i: int) -> bool:
 
 
 def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None,
-               syllable_spaces: bool = False) -> list[tuple[float, float, list[Line]]]:
-    """syllable_spaces: drop zero-width spaces that mark syllable breaks (syllable_space)."""
+               syllable_spaces: bool = False, skip_white: bool = False) -> list[tuple[float, float, list[Line]]]:
+    """syllable_spaces: drop zero-width spaces that mark syllable breaks (syllable_space); skip_white: drop
+    glyphs filled in white or drawn with an invisible render mode (PageReader)."""
     reader = pypdf.PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:
         reader.decrypt("")
-    interpreter = PageReader(reader, outline)
+    interpreter = PageReader(reader, outline, skip_white)
     pages = []
     for page in reader.pages:
         box = page.mediabox
