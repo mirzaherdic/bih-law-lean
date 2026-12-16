@@ -9,3 +9,5 @@ import BihLaw.DefinitionsDemo
 import BihLaw.Patterns
 import BihLaw.Temporal
 import BihLaw.TemporalPilot
+import BihLaw.Collective
+import BihLaw.CollectiveDemo

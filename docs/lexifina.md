@@ -140,6 +140,12 @@ each cycle after the schemes of `Logic/Schemes/Definitions.lean` (`restriction`,
 negative control, `Defs.Determined` for the repaired reading. No finding uses it; `definition_defect` has no proof
 predicate yet (`docs/method.md` "Defects other than conflicts").
 
+## Joint compliance (MH-352)
+
+`BihLaw/Collective.lean` adds joint compliance of a list of norms, which neither the BiH pairwise model
+nor upstream's `Law.Consistent` covers. Upstream `Logic/Kernel/Comply.lean` (`Law.Compliable`) was read at
+the pinned commit for comparison and not vendored. `docs/collective.md` gives the comparison.
+
 ## Reproduce
 
 ```bash

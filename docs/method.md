@@ -145,6 +145,14 @@ exceptions are applied before the search. Rules for using it:
 `BihLaw/SearchDemo.lean` shows each case on fictional norms, including a sample that skips a situation
 and so misses a collision and wrongly lists a norm as unreachable.
 
+**Joint compliance (MH-352, experimental).** Some duties can each be met in pairs but not all together
+(three rules each giving at least 40 % of one fund). `BihLaw/Collective.lean` defines this
+(`GenuineJointConflictAt`, `BeyondPairwise`) and proves that for two duties it is exactly
+`GenuineConflictAt`. `BihLaw/Patterns/Shares.lean` decides floors on the parts of one whole with one sum.
+`docs/collective.md` gives the controls and decisions. There is no finding kind for a joint conflict yet:
+do not record one as a `duty_conflict` of two of its norms, and do not give it a `BIH-` id; report it as
+`docs/collective.md` ("Recording") says.
+
 ## Temporal scope
 
 Two norms collide only on a day both govern. `BihLaw/Temporal.lean` (MH-347) says when a provision
