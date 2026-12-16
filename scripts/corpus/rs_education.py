@@ -547,7 +547,7 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     elif page.get("decode") == "shifted_cyrillic":   # letters on shifted code points (RS 67/13, MH-302)
         from shifted_cyrillic import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
-    elif page.get("decode") == "yu_font":   # an old YU font, "Slu`beni", "^lan", read as Latin (RS 124/08, MH-404)
+    elif page.get("decode") == "yu_font":   # Cyrillic letters drawn on ASCII code points, read as Latin (RS 34/06, MH-403; RS 124/08, MH-404)
         from yu_font import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
     else:
@@ -723,7 +723,7 @@ HEADING = re.compile(r"^Član \d+[a-z]?\.$")
 
 
 def restore_labels(lines: list[str], gazette: str, skip_titles: bool = False, dashes: bool = False,
-                   loose: bool = False) -> tuple[list[str], int]:
+                   loose: bool = False, title_below: bool = False) -> tuple[list[str], int]:
     """Puts the paragraph and item numbers ("(2)", "1)", "1.", "a)") that a legacy .doc keeps as Word list numbering,
     outside its text, back in front of the lines: each line of the act is matched, in order, with a numbered line of
     the gazette page that starts with the same words (Latin, whitespace and hyphens ignored; within the next 40
@@ -735,14 +735,17 @@ def restore_labels(lines: list[str], gazette: str, skip_titles: bool = False, da
     is never numbered, so that a short title is not matched with a list item of the same words further on (RS Zakon o
     bankama Republike Srpske, "Osnivački kapital", MH-318).
     dashes: indents ("- ") are put back too, as the gazette prints them (a .doc keeps them as list bullets).
-    loose: lines are matched without punctuation (the adopted text and the gazette often differ in commas)."""
+    loose: lines are matched without punctuation (the adopted text and the gazette often differ in commas).
+    title_below: a line right below "Član N." (the article's title, title_below) is never numbered, so that a title is not
+    matched with the article's first paragraph when that starts with the same words (RS Zakon o premjeru i katastru
+    nepokretnosti, "Kontrola tehničke dokumentacije", MH-403)."""
     pattern = DASHED if dashes else LABEL
     key = (lambda t: re.sub(r"\W", "", squeeze(t))) if loose else squeeze
     numbered = [(latin(m.group(1)), key(line[m.end():]))
                 for line in gazette.split("\n") for m in [pattern.match(line)] if m]
     out, at, restored = [], 0, 0
     for k, line in enumerate(lines):
-        if not line.strip() or HEADING.match(line):
+        if not line.strip() or HEADING.match(line) or (title_below and k > 0 and HEADING.match(lines[k - 1])):
             out.append(line)
             continue
         if skip_titles and ((k + 1 < len(lines) and HEADING.match(lines[k + 1]))
@@ -896,7 +899,7 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     restored = 0
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette, act.get("label_skip_titles", False), act.get("label_dashes", False),
-                                         act.get("label_loose", False))
+                                         act.get("label_loose", False), act.get("title_below", False))
     # title_below: each article's title is the line under "Član N." (RS Zakon o nasljeđivanju, MH-390)
     articles = split_articles(lines, title_above=act.get("title_above", False), title_below=act.get("title_below", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))

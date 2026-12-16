@@ -18,6 +18,14 @@ W and Q become "NJ" and "LJ" inside words written in capitals ("PROGLA[EWU" is "
 no brackets, braces, tildes or the letters w and q of their own (check the counts decode_counts() gives
 before using this on another source).
 
+The Cyrillic edition of the same years uses the YU Cyrillic font ("CirTimes"), which draws the Cyrillic letters on
+the same ASCII keys (a а, c ц, q љ, w њ, x џ, ~ ч, { ш, } ћ, | ђ, ` ж; capitals likewise, ^ Ч, [ Ш, ] Ћ, \\ Ђ,
+@ Ж). Its text layer then reads like the Latin edition ("zemqi{ne kwige"), but the page shows Cyrillic: the font's
+glyph widths are those of Cyrillic letters (i 542, r 530, l 509 per mille, against 278, 333, 278 in Times New Roman),
+and the typesetter switches to a Latin font for Roman numerals and Latin names. cyrillic_paragraphs() reads such a
+PDF glyph by glyph and decodes only the text drawn in a font whose name contains "CirTimes" (decode_cyrillic), so
+that the page's Latin text (Roman numerals "XIV", "Zepter") stays Latin (MH-402, RS Zakon o zemljišnim knjigama 67/03).
+
 gazette_lines() reads such a PDF with pdf_text.py's layout step and differs from pdf_text.pdf_lines in two
 ways: the text is decoded first, so article headings ("Član 22.") at the top of a column are recognised
 and not dropped as running headers; and lines are joined into paragraphs by the first-line indent, not by
@@ -55,6 +63,16 @@ def decode(text: str) -> str:
     for _ in range(2):
         out = re.sub(r"(^|.)([WQ])(.|$)", digraph, out)
     return out
+
+
+CYRILLIC_KEYS = dict(zip("abcdefghijklmnopqrstuvwxz`{}|~ABCDEFGHIJKLMNOPQRSTUVWXZ@[]\\^",
+                         "абцдефгхијклмнопљрстувњџзжшћђчАБЦДЕФГХИЈКЛМНОПЉРСТУВЊЏЗЖШЋЂЧ"))
+CYRILLIC_FONT = "CirTimes"
+
+
+def decode_cyrillic(text: str) -> str:
+    """The text drawn in a YU Cyrillic font, in Cyrillic letters (y and Y draw no letter of their own: kept)."""
+    return "".join(CYRILLIC_KEYS.get(c, c) for c in text)
 
 
 def decode_counts(text: str) -> dict[str, int]:
@@ -137,6 +155,25 @@ def gazette_paragraphs(raw: bytes) -> list[tuple[str, bool]]:
     for _, _, lines in pages:
         for line in lines:
             line.text = decode(line.text)
+    return paragraphs(drop_running(pages, ARTICLE), ARTICLE)
+
+
+def cyrillic_paragraphs(raw: bytes) -> list[tuple[str, bool]]:
+    """(paragraph, centred) pairs of an old RS gazette PDF of the Cyrillic edition, as gazette_paragraphs() gives them:
+    text drawn in a YU Cyrillic font decoded to Cyrillic, text in any other font (Roman numerals) kept as drawn."""
+    import io  # noqa: PLC0415
+    from fetch_act import ARTICLE  # noqa: PLC0415
+    from pdf_text import PageReader, drop_running, pypdf, to_lines  # noqa: PLC0415  (the vendored wheel)
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    interpreter = PageReader(reader)
+    pages = []
+    for page in reader.pages:
+        pieces = interpreter.page(page)
+        for piece in pieces:
+            if CYRILLIC_FONT in piece.font:
+                piece.text = decode_cyrillic(piece.text)
+        box = page.mediabox
+        pages.append((float(box.bottom), float(box.top), to_lines(pieces)))
     return paragraphs(drop_running(pages, ARTICLE), ARTICLE)
 
 

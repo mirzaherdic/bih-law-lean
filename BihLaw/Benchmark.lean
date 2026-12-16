@@ -20,6 +20,9 @@ import BihLaw.Benchmark.Bih0115
 import BihLaw.Benchmark.Bih0046
 import BihLaw.Benchmark.Bih0050
 import BihLaw.Benchmark.Bih0098
+import BihLaw.Benchmark.Bih0102
+import BihLaw.Benchmark.Bih0114
+import BihLaw.Benchmark.Bih0127
 
 /-!
 # BihLaw.Benchmark
@@ -45,4 +48,7 @@ MH-388 (Lexifina 8f) adds the last three finite-case fits encoded afresh into `B
 
 MH-396 (Lexifina 8g) adds three of the six remaining grid fits encoded afresh into the threshold grid's
 permission adapter (`Bih0046`, `Bih0050`, `Bih0098`).
+
+MH-397 (Lexifina 8h) adds the last three grid fits encoded afresh into the threshold grid's permission
+adapter (`Bih0102`, `Bih0114`, `Bih0127`).
 -/

@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16. MH-388 added BIH-0071, BIH-0099, BIH-0115 (finite-case permission adapter), frozen from main 81d0e77, 2026-12-16. MH-396 added BIH-0046, BIH-0050, BIH-0098 (threshold grid's permission adapter), frozen from main 8116655, 2026-12-16.",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16. MH-388 added BIH-0071, BIH-0099, BIH-0115 (finite-case permission adapter), frozen from main 81d0e77, 2026-12-16. MH-396 added BIH-0046, BIH-0050, BIH-0098 (threshold grid's permission adapter), frozen from main 8116655, 2026-12-16. MH-397 added BIH-0102, BIH-0114, BIH-0127 (threshold grid's permission adapter), frozen from main e2c2ea0, 2026-12-16.",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -156,6 +156,27 @@
       "existing": ["BihLaw/Findings/Bih0098.lean", "BihLaw/Findings/Bih0098CrossCheck.lean"],
       "expected": "found", "found_at": "9 days after delivery of a dismissal decision (Zakon o Agenciji FBiH čl. 12 st. 3 a contrario vs Odluka o superviziji čl. 21 st. 2); a dismissal decision under appeal (čl. 12 st. 4 vs čl. 21 st. 5)", "certificate": "GenuineConflictAt (MH-396: permission adapter, each time limit split into a permission and an a contrario prohibition; transitional articles as exceptions)",
       "controls": ["repaired Odluka (st. 3, and so st. 5, naming the dismissal): no collision in either schedule (verified)", "procedure begun before the Odluka: čl. 25 st. 2 defeats its norm", "the law's suspensive duty for other acts left outside (its financial-stability limb is an open term)"]
+    },
+    {
+      "id": "BIH-0102", "status": "certified", "kind": "permission_conflict", "shape": "prohibition of appointing a management board member without prior consent (acting chair up to 90 days excepted) vs permission to appoint an acting member without consent, no limit on the term",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0102.lean",
+      "existing": ["BihLaw/Findings/Bih0102.lean", "BihLaw/Findings/Bih0102CrossCheck.lean"],
+      "expected": "found", "found_at": "an acting member after a dismissal with no new candidate, any term (main reading of ZoB čl. 66 st. 2), or a term over 90 days (broad reading) (Zakon o bankama FBiH čl. 66 st. 1 vs Odluka o saglasnostima čl. 8 st. 6)", "certificate": "GenuineConflictAt (MH-397: permission adapter, two readings of čl. 66 st. 2 as two norm lists; constraint 'the Odluka's case is a dismissal' checked by hand, half the entries infeasible)",
+      "controls": ["repaired Odluka (main reading: last sentence of čl. 8 st. 6 deleted): no collision (verified)", "repaired Odluka (broad reading: acting member's term capped at 90 days): no collision (verified)", "constraint noCandidate → vacancy: entries without a dismissal infeasible"]
+    },
+    {
+      "id": "BIH-0114", "status": "certified", "kind": "permission_conflict", "shape": "exposure limits 25 % (and 15 % unsecured) of Tier 1 vs exemptions allowing up to 350 % (300 % before 11.11.2026) or unbounded, bounds",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0114.lean",
+      "existing": ["BihLaw/Findings/Bih0114.lean", "BihLaw/Findings/Bih0114CrossCheck.lean"],
+      "expected": "found", "found_at": "32 entries over 32 grid points: a 0 %-weighted claim on a government of čl. 6 st. 4 (both dates) or a tač. 4 exposure, against the 25 % limit and, unsecured, the 15 % limit (Zakon o bankama RS čl. 107 st. 1, 2 vs Odluka o velikim izloženostima RS čl. 11 tač. 1, 4, čl. 6 st. 4)", "certificate": "GenuineConflictAt (MH-397: permission adapter with bounds, as BIH-0107; aggregate constant on a restricted situation type; 103/26's 300 % → 350 % on a yes/no date measure)",
+      "controls": ["repaired Odluka (čl. 11 without tač. 1 and 4): no collision (verified)", "trading-book excess: čl. 109 st. 1 defeats the 25 % limit", "the Odluka's own norms are compatible with each other"]
+    },
+    {
+      "id": "BIH-0127", "status": "certified", "kind": "permission_conflict", "shape": "duty to report every document transferring management and disposal of property vs a closed list (gifts of money from 30.000 KM, share transfers, company property)",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0127.lean",
+      "existing": ["BihLaw/Findings/Bih0127.lean", "BihLaw/Findings/Bih0127CrossCheck.lean"],
+      "expected": "found", "found_at": "a lawyer's document of another transfer, or of a gift of money below 30.000 KM, of a non-company's property (AML law čl. 44 tač. c vs Pravilnik čl. 34 st. 1, 'i to')", "certificate": "GenuineConflictAt (MH-397: permission adapter; the closed list read from 'i to' as a permission not to report; st. 2's suspicion, an open term, left outside: the certificate is at a lawyer)",
+      "controls": ["repaired Pravilnik (a tač. d 'and every other such document'): no collision (verified)", "the gift cell: every gift of money below 30.000 KM of a non-company's property collides (collide_gift)"]
     }
   ]
 }
