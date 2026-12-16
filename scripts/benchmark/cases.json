@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16. MH-388 added BIH-0071, BIH-0099, BIH-0115 (finite-case permission adapter), frozen from main 81d0e77, 2026-12-16.",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16. MH-388 added BIH-0071, BIH-0099, BIH-0115 (finite-case permission adapter), frozen from main 81d0e77, 2026-12-16. MH-396 added BIH-0046, BIH-0050, BIH-0098 (threshold grid's permission adapter), frozen from main 8116655, 2026-12-16.",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -135,6 +135,27 @@
       "existing": ["BihLaw/Findings/Bih0115.lean", "BihLaw/Findings/Bih0115CrossCheck.lean"],
       "expected": "found", "found_at": "a named BiH government or a foreign central government in control, nothing proven, on or after 31.12.2026 (ZB RS čl. 2 st. 1 tač. 24 podtač. 1 vs Odluka o velikim izloženostima RS čl. 3a st. 8)", "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, 'ako se ne dokaže drugačije' and 103/26 čl. 5 st. 2 as exceptions; conduct: grouping, not the exposure amounts)",
       "controls": ["repaired st. 8 (only where the contrary is proven): no collision over all 48 situations (verified)", "Odluka čl. 3b st. 1 against st. 8: settled by specialis within the act", "before 31.12.2026: 103/26 čl. 5 st. 2 defeats st. 8 (the replaced čl. 2 st. 1 tač. 2 held the same permission; not searched)"]
+    },
+    {
+      "id": "BIH-0046", "status": "certified", "kind": "permission_conflict", "shape": "permission up to 8 working days from the offer made vs duty within 8 calendar days from the offer drawn up (two measures in their own units)",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0046.lean",
+      "existing": ["BihLaw/Findings/Bih0046.lean", "BihLaw/Findings/Bih0046CrossCheck.lean"],
+      "expected": "found", "found_at": "0 working days after the offer was made, 9 calendar days after it was drawn up (Zakon o radu u institucijama BiH čl. 81 st. 2 vs Pravilnik o internom premještaju čl. 8 st. 2)", "certificate": "GenuineConflictAt (MH-396: permission adapter; constraint working days ≤ calendar days checked by hand; typical case on a weekly calendar, 7 or 8 working days on day 9)",
+      "controls": ["repaired Pravilnik (eight working days from the offer made): no collision (verified)", "constraint workingDays ≤ calendarDays: the entry is feasible (an offer delivered nine days after it was drawn up)"]
+    },
+    {
+      "id": "BIH-0050", "status": "certified", "kind": "permission_conflict", "shape": "duty to advertise every public-sector hiring vs four permitted cases, two bounded by months and a count",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0050.lean",
+      "existing": ["BihLaw/Findings/Bih0050.lean", "BihLaw/Findings/Bih0050CrossCheck.lean"],
+      "expected": "found", "found_at": "256 entries over 256 grid points, all the law's duty against one of Uredba čl. 5 tač. b–e (Zakon o radu FBiH čl. 20a st. 2 vs Uredba o postupku prijema čl. 5 tač. b–e)", "certificate": "GenuineConflictAt (MH-396: permission adapter; tač. e at its grid point, tač. b–d inside the cells of infeasible representatives; Uredba čl. 18 as an exception)",
+      "controls": ["repaired law (the Uredba's cases as the law's own exceptions): no collision (verified)", "Uredba čl. 4 st. 1 meets nothing (čl. 5 is its exception)", "a seven-month fixed-term hiring with no other case: no collision", "procedure begun before the Uredba: čl. 18 defeats the permission"]
+    },
+    {
+      "id": "BIH-0098", "status": "certified", "kind": "permission_conflict", "shape": "appeal time and suspensive effect by act category: 8 days and no stay (law) vs 15 days and a stay (bylaw), two schedules",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0098.lean",
+      "existing": ["BihLaw/Findings/Bih0098.lean", "BihLaw/Findings/Bih0098CrossCheck.lean"],
+      "expected": "found", "found_at": "9 days after delivery of a dismissal decision (Zakon o Agenciji FBiH čl. 12 st. 3 a contrario vs Odluka o superviziji čl. 21 st. 2); a dismissal decision under appeal (čl. 12 st. 4 vs čl. 21 st. 5)", "certificate": "GenuineConflictAt (MH-396: permission adapter, each time limit split into a permission and an a contrario prohibition; transitional articles as exceptions)",
+      "controls": ["repaired Odluka (st. 3, and so st. 5, naming the dismissal): no collision in either schedule (verified)", "procedure begun before the Odluka: čl. 25 st. 2 defeats its norm", "the law's suspensive duty for other acts left outside (its financial-stability limb is an open term)"]
     }
   ]
 }
