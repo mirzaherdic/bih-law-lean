@@ -77,6 +77,10 @@ st. 3 with čl. 7 st. 3; `conflict_familyCare`). A bylaw against its law, neithe
 * The bylaw's čl. 9 st. 3 group is the law's own exception (st. 6); it is an `Exception` of the duty,
   and the permission does not cover it (there no one establishes anything, Pravilnik čl. 4 st. 2).
 * The caps of čl. 7 st. 1 (ZZO čl. 73 st. 1) are a condition of the care permission (`careWithinCaps`).
+* Added after the comparison with the first module (the blind version, commit "Blind cross-check
+  modules", left it out): Pravilnik čl. 6 st. 1 (assessed fit, and within six days incapacity on the
+  same diagnosis is needed again: the doctor refers) is an `Exception` of the permission, since čl. 6
+  st. 3 lifts only st. 2. The witness is no such case, so the conflict is unchanged.
 -/
 
 namespace BihLaw.Findings.Bih0158CrossCheck
@@ -120,6 +124,9 @@ structure Situation where
   careWithinCaps : Bool
   /-- the procedure was begun before the Pravilnik 82/26 entered into force (its čl. 23) -/
   begunBefore82_26 : Bool
+  /-- assessed fit for work and, within the next six days, incapacity on the same diagnosis needed
+  again (Pravilnik čl. 6 st. 1; ZZO čl. 74 st. 3) -/
+  sixDayRelapse : Bool
   deriving Repr, DecidableEq
 
 /-- What the chosen doctor does when establishing incapacity again. -/
@@ -147,6 +154,14 @@ def begunUnderOldRulebook : Exception Situation :=
   { source := pravSrc "čl. 23",
     holds := fun s => s.begunBefore82_26 = true }
 
+/-- Pravilnik čl. 6 st. 1: "У случају да осигураник Фонда буде оцијењен као способан за рад …, а
+изабрани доктор медицине … у наредних шест дана процијени да … постоји потреба за поновним утврђивањем
+привремене спријечености за рад осигураника по истој дијагнози, осигураника без одлагања упућује
+надлежној првостепеној комисији"; čl. 6 st. 3 does not lift it. -/
+def sixDayRelapseCase : Exception Situation :=
+  { source := pravSrc "čl. 6 st. 1",
+    holds := fun s => s.sixDayRelapse = true }
+
 /-- ZZO čl. 74 st. 4. Conditions: "osiguraniku", "u prethodnih šest mjeseci izabrani doktor medicine
 … utvrdio privremenu spriječenost za rad u ukupnom trajanju od 45 dana ili duže po osnovu iste ili
 različite dijagnoze", "prilikom ponovnog utvrđivanja"; "Izuzetno od stava 1." (incapacity up to 30
@@ -161,22 +176,23 @@ def mustRefer : Norm Situation Conduct :=
 /-- Pravilnik čl. 6 st. 3 with čl. 2 st. 1 and čl. 7 st. 3. Conditions: "осигураник Фонда", the
 chosen doctor "коме је Фонд додијелио шифру", incapacity "у трајању до 30 дана непрекидно" (čl. 2
 st. 1), and the cause "медицинско стање повезано са трудноћом" or care of a sick close family member
-(čl. 7, within its caps). Exception: čl. 23. Permission: čl. 6 st. 2 "се не односи" on them, so the
+(čl. 7, within its caps). Exceptions: čl. 6 st. 1 (the six-day case), čl. 23. Permission: čl. 6 st. 2 "се не односи" on them, so the
 chosen doctor establishes the incapacity under čl. 2 st. 1, without a referral. -/
 def noReferralPregnancyOrCare : Norm Situation Conduct :=
   { source := pravSrc "čl. 6 st. 3; čl. 7 st. 3; čl. 2 st. 1",
     scope := fun s => s.insured = true ∧ s.doctorHasCode = true ∧ s.currentDays ≤ 30 ∧
       (s.cause = .pregnancy ∨ (s.cause = .familyCare ∧ s.careWithinCaps = true)),
-    exceptions := [begunUnderOldRulebook],
+    exceptions := [sixDayRelapseCase, begunUnderOldRulebook],
     deontic := .permission fun _ c => c = .establishWithoutReferral }
 
 /-- The witness: an insured woman with 50 days established by her chosen doctor in the previous six
 months, now incapacity established again for 10 days for a complication of pregnancy, outside
-hospital, by a doctor with a Fund code, in a procedure begun under 82/26. -/
+hospital, not a relapse within six days of an assessment as fit, by a doctor with a Fund code, in a
+procedure begun under 82/26. -/
 def witness : Situation :=
   { insured := true, reestablishing := true, priorDays := 50, cause := .pregnancy,
     currentDays := 10, hospitalEscortOrChildAbroad := false, doctorHasCode := true,
-    careWithinCaps := false, begunBefore82_26 := false }
+    careWithinCaps := false, begunBefore82_26 := false, sixDayRelapse := false }
 
 theorem notHospital (s : Situation) (h : s.hospitalEscortOrChildAbroad = false) :
     ∀ e ∈ [hospitalCases], ¬ e.holds s := by
@@ -187,17 +203,20 @@ theorem notHospital (s : Situation) (h : s.hospitalEscortOrChildAbroad = false) 
   rw [h]
   decide
 
-theorem notOld (s : Situation) (h : s.begunBefore82_26 = false) :
-    ∀ e ∈ [begunUnderOldRulebook], ¬ e.holds s := by
+theorem notOld (s : Situation) (h6 : s.sixDayRelapse = false) (h : s.begunBefore82_26 = false) :
+    ∀ e ∈ [sixDayRelapseCase, begunUnderOldRulebook], ¬ e.holds s := by
   intro e he
-  simp only [List.mem_singleton] at he
-  subst he
-  show ¬ (s.begunBefore82_26 = true)
-  rw [h]
-  decide
+  simp only [List.mem_cons, List.mem_nil_iff, or_false] at he
+  rcases he with rfl | rfl
+  · show ¬ (s.sixDayRelapse = true)
+    rw [h6]
+    decide
+  · show ¬ (s.begunBefore82_26 = true)
+    rw [h]
+    decide
 
 theorem collide : Collide noReferralPregnancyOrCare mustRefer witness :=
-  ⟨⟨⟨rfl, rfl, by decide, Or.inl rfl⟩, notOld witness rfl⟩,
+  ⟨⟨⟨rfl, rfl, by decide, Or.inl rfl⟩, notOld witness rfl rfl⟩,
     ⟨⟨rfl, rfl, by decide, by decide⟩, notHospital witness rfl⟩,
     .establishWithoutReferral, rfl, by decide⟩
 
@@ -223,7 +242,7 @@ theorem conflict : GenuineConflict noReferralPregnancyOrCare mustRefer :=
 čl. 6 st. 3 with čl. 7 st. 3). -/
 theorem conflict_familyCare : GenuineConflict noReferralPregnancyOrCare mustRefer :=
   ⟨{ witness with cause := .familyCare, careWithinCaps := true },
-    ⟨⟨⟨rfl, rfl, by decide, Or.inr ⟨rfl, rfl⟩⟩, notOld _ rfl⟩,
+    ⟨⟨⟨rfl, rfl, by decide, Or.inr ⟨rfl, rfl⟩⟩, notOld _ rfl rfl⟩,
       ⟨⟨rfl, rfl, by decide, by decide⟩, notHospital _ rfl⟩,
       .establishWithoutReferral, rfl, by decide⟩,
     unsettled⟩
