@@ -589,7 +589,8 @@ def build_act(act: dict, offline: bool) -> None:
     else:
         lines, notes = prepare(act, reader(act)(labour_bylaws.source(act, offline)))
     articles = split_articles(lines, **act.get("layout", {}))
-    problems = check_sequence(articles)
+    twice = {f"{i} follows {i}" for i in act.get("numbered_twice", [])}   # two articles printed with one number (MH-324)
+    problems = [p for p in check_sequence(articles) if p not in twice]
     if problems:
         raise SystemExit(f"{key}: irregular article sequence: {problems}")
     notes = list(act["notes"]) + notes + fix_articles(act, articles)

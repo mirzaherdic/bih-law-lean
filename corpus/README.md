@@ -251,7 +251,10 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   31. 12. 2026) carries `applies_from` and a condition saying what applies until then; a changed number is the new one, the
   old one under `<key>_until_2026_12_30`. A reference that names no existing provision is quoted and cited as printed, with a condition
   "reference as printed: … (no such provision)". Paragraphs printed twice with one number (FBiH Odluka o superviziji čl. 24,
-  Uputstvo čl. 19) are cited on the article, with a condition naming the printed paragraph.
+  Uputstvo čl. 19) are cited on the article, with a condition naming the printed paragraph. Two articles printed with one number (FBiH
+  Odluka o … saglasnosti za izbor … članova nadzornog odbora i uprave banke 90/17: "Član 10." twice, MH-324) are two entries with that
+  id, as the RS Zakon o srednjem obrazovanju does with čl. 173a; norms of the one without numbered paragraphs sit on `čl. N` with a
+  condition naming it.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
