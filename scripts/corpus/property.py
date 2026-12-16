@@ -19,7 +19,8 @@
                      61/22 (the newer register) applied by amend.py.
 
 Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389,
-scripts/corpus/rs_property.py), the RS Zakon o nasljeđivanju (MH-390) and the older RS land register laws (MH-391: the RS
+scripts/corpus/rs_property.py), the RS Zakon o nasljeđivanju (MH-390,
+scripts/corpus/rs_inheritance.py) and the older RS land register laws (MH-391: the RS
 Zakon o premjeru i katastru Republike Srpske is built by rs_cadastre.py; the older laws are filed as MH-402, MH-403): each
 needs a consolidation by hand of its own. The Brčko cadastre law (2/12) governs geodetic work and the cadastre, not rights,
 and is not ingested (MH-392). The build is procurement.py's (build_act): the page is cut between "start" and

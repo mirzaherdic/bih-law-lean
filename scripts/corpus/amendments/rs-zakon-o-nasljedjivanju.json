@@ -1,0 +1,179 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 1",
+  "article": "čl. 72",
+  "paragraph": 2,
+  "expect": "(2) Notar će testament sačiniti",
+  "text": "(2) Notar sačinjava testament samo u formi originala notarski obrađene isprave, koji stavlja u poseban omot, zapečati i čuva u svojoj arhivi ili ga predaje zavještaocu, na njegov zahtjev."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 2",
+  "article": "čl. 73",
+  "old": "može svojeručni testament, pisani testament pred svjedocima i sudski testament predati",
+  "new": "može testament predati"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 3",
+  "article": "čl. 74",
+  "field": "heading",
+  "old": "Sačinjavanje pisanog testamenta pred svjedocima i sudskog testamenta",
+  "new": "Sačinjavanje pisanog testamenta pred svjedocima, sudskog testamenta i testamenta sačinjenog kod notara"
+ },
+ {
+  "op": "replace_article",
+  "by": "91/16 čl. 3",
+  "article": "čl. 74",
+  "expect": "(1) Pri sačinjavanju pisanog testamenta",
+  "paragraphs": [
+   "Svjedoci pri sačinjavanju pisanog testamenta pred svjedocima, sudskog testamenta i testamenta sačinjenog kod notara moraju biti lica koja ispunjavaju sljedeće kumulativno postavljene uslove, a to su:\na) punoljetna lica,\nb) poslovno sposobna lica,\nv) lica koja znaju čitati i pisati i\ng) lica koja razumiju jezik na kome je testament sačinjen.",
+   "Svjedoci pri sačinjavanju pisanog testamenta pred svjedocima, sudskog testamenta i testamenta sačinjenog kod notara ne mogu biti, niti testament mogu sačiniti po kazivanju zavještaoca u svojstvu sudije ili notara sljedeća lica:\na) potomci zavještaoca,\nb) usvojenici zavještaoca i njihovi potomci,\nv) preci zavještaoca i njegovi usvojioci,\ng) srodnici zavještaoca u pobočnoj liniji do četvrtog stepena zaključno i\nd) supružnici lica iz t. a), b), v) i g) ovog stava i supružnik zavještaoca."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 4",
+  "article": "čl. 75",
+  "old": "nešto sudiji koji",
+  "new": "nešto sudiji ili notaru koji"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 5",
+  "article": "čl. 96",
+  "paragraph": 2,
+  "old": "kod osnovnog suda.",
+  "new": "kod osnovnog suda ili notara."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 5",
+  "article": "čl. 96",
+  "paragraph": 2,
+  "old": "omot i zapečati.",
+  "new": "omot i zapečati, a notar će postupiti po propisima kojim se uređuje notarska služba."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/16 čl. 6",
+  "article": "čl. 145",
+  "after": 1,
+  "text": "(2) Izjava o pristanku iz stava 1. ovog člana notarski se obrađuje."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 6",
+  "article": "čl. 145",
+  "paragraph": 3,
+  "old": "(2) Sud će",
+  "new": "(3) Sud će",
+  "renumber": {
+   "clause": "Dosadašnji stav 2. postaje stav 3.",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 7",
+  "article": "čl. 149",
+  "old": "ostaviocu nužnu pomoć,\nd)",
+  "new": "ostaviocu nužnu pomoć i\nd)"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 7",
+  "article": "čl. 149",
+  "old": "\nd) građanin koji je pobjegao iz zemlje da bi izbjegao osudu za teže krivično dijelo i",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 7",
+  "article": "čl. 149",
+  "old": "\nđ) onaj koji je umišljajno",
+  "new": "\nd) onaj koji je umišljajno",
+  "renumber": {
+   "clause": "Dosadašnja tačka đ) postaje tačka d).",
+   "unit": "point",
+   "from": [
+    "đ"
+   ],
+   "to": [
+    "d"
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "91/16 čl. 8",
+  "article": "čl. 150",
+  "paragraph": 3,
+  "expect": "(3) Oproštaj se ne može dati"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 8",
+  "article": "čl. 150",
+  "paragraph": 3,
+  "old": "(4) Postojanje",
+  "new": "(3) Postojanje",
+  "renumber": {
+   "clause": "Dosadašnji stav 4. postaje stav 3.",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 9",
+  "article": "čl. 154",
+  "paragraph": 1,
+  "expect": "(1) Nasljednik se može odreći od nasljeđa",
+  "text": "(1) Nasljednik se može odreći nasljeđa izjavom do završetka rasprave o zaostavštini."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 10",
+  "article": "čl. 158",
+  "paragraph": 3,
+  "expect": "(3) Za punovažnost ovog sporazuma",
+  "text": "(3) Sporazum iz stava 2. ovog člana sačinjava se u pisanoj formi i sudski ovjerava ili se notarski obrađuje."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 10",
+  "article": "čl. 158",
+  "paragraph": 4,
+  "old": "ovjere sudija će",
+  "new": "ovjere sudija, odnosno prilikom notarske obrade notar će"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 11",
+  "article": "čl. 167",
+  "paragraph": 2,
+  "expect": "(2) Ugovor o prenosu nasljednog dijela mora",
+  "text": "(2) Ugovor o prenosu nasljednog dijela se sudski ovjerava ili notarski obrađuje, a ako je predmet tog nasljednog dijela nepokretnost, notarski se obrađuje."
+ },
+ {
+  "op": "replace",
+  "by": "82/19 čl. 1",
+  "article": "čl. 30",
+  "paragraph": 2,
+  "old": "Ostali potomci umrlog, njegovi usvojenici i njihovi potomci, njegovi",
+  "new": "Ostali potomci umrlog, njegovi"
+ }
+]
