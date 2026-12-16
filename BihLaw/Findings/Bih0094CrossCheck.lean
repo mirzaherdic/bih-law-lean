@@ -25,18 +25,27 @@ consent procedure.
 * Read for context: čl. 51 st. 2–7 (the bank or founders ask for consent, with the documents of
   st. 3; the Agency decides on them and refuses when the conditions of čl. 48 are not met or the
   bank's assessment is missing or negative), čl. 52 st. 2 (a bank that dismisses a member with no
-  candidate files a complete request for a new one "najkasnije 30 dana od dana razrješenja"), and
-  the Odluka čl. 3 st. 3, čl. 5, čl. 6, čl. 9, which set no time limit for the Agency's decision on
-  a supervisory board candidate (the 30 days of čl. 7 st. 16 and čl. 8 st. 5, 8 are for the
-  management board).
+  candidate files a complete request for a new one "najkasnije 30 dana od dana razrješenja"), čl. 44
+  st. 3 (an extraordinary general meeting is announced at least 14 days ahead), and the Odluka čl. 3
+  st. 3, čl. 6 st. 15–16 (an interview, then the Agency's decision "u roku od 30 dana od dana
+  podnošenja urednog odnosno kompletnog zahtjeva"), čl. 9.
+
+  *Corrected after the comparison (MH-339):* the version of this module committed before the first
+  module was opened said the Odluka sets no time limit for supervisory board candidates; čl. 6 st. 16
+  sets 30 days. It also took "no candidate with consent at the session" as a plain fact, though it
+  depends on when the session is held, which 'hitno' governs; the open term `urgent` below was added
+  after reading the first module, which models it so.
 
 **The collision.** The Agency revokes a member's consent (say under čl. 53 st. 1 tač. c, for breach
-of duties). The general meeting is convened urgently; at that first session no candidate holds the
-Agency's prior consent (none was asked for in advance, or the Agency has not yet decided, or it
-refused). Čl. 53 st. 4 requires the meeting to dismiss the member and appoint a new one at that
-session; čl. 51 st. 1 forbids appointing anyone without prior consent. Every course breaks one:
-appointing nobody breaks st. 4, appointing a person without consent breaks čl. 51 st. 1, and a
-person with consent is not there to appoint.
+of duties); the bank has no candidate who already holds consent. It can hold the session 14 days
+on at the earliest; a consent needs a complete request, the bank's assessment, an interview and up
+to 30 days. If a session that waits for the consent procedure is not "hitno sazvana" (an open term,
+`urgent`, for the Agency in supervision and the courts), čl. 53 st. 4 requires the meeting to
+dismiss the member and appoint a new one at a session held before any consent can exist, and čl. 51
+st. 1 forbids appointing anyone without prior consent. Every course breaks one: waiting breaks the
+urgency, appointing nobody breaks st. 4, appointing a person without consent breaks čl. 51 st. 1.
+If waiting is still urgent, the meeting appoints the consented candidate and both are honoured
+(`compatible_if_waiting_urgent`).
 
 **Readings.**
 
@@ -57,9 +66,9 @@ person with consent is not there to appoint.
   honour it.
 * *Ground e) of čl. 53 st. 1* (an external or special administrator appointed) may carry its own
   rules on the bank's organs; the witness uses ground c), so nothing rests on it.
-* *Feasibility.* A person with consent can be appointed only if one exists at the session
-  (`consentedCandidate`); this is put in the conduct the situation makes possible, not in either
-  norm's conditions.
+* *Feasibility.* A person with consent can be appointed only at a session that waited for the
+  consent procedure, or if such a person is at hand anyway (`Possible`); this is put in the conduct
+  the situation makes possible, in both norms alike.
 -/
 
 namespace BihLaw.Findings.Bih0094CrossCheck
@@ -69,8 +78,8 @@ open BihLaw
 /-- The first session of a bank's general meeting after the Agency revoked the consent of a member
 of its supervisory board (čl. 53 st. 1, ground c). -/
 structure Situation where
-  /-- at the session some candidate holds the Agency's prior consent for the seat -/
-  consentedCandidate : Bool
+  /-- a candidate who already holds the Agency's prior consent for the seat is at hand -/
+  consentedCandidateAtHand : Bool
   deriving Repr, DecidableEq
 
 /-- Whom the meeting appoints to the seat. -/
@@ -80,41 +89,44 @@ inductive Appointee where
   | withoutConsent
   deriving Repr, DecidableEq
 
-/-- What the meeting decides at the session. -/
+/-- What the bank and its meeting do. -/
 structure Conduct where
-  /-- dismisses the member whose consent was revoked -/
+  /-- the session is held only once the consent procedure for a new candidate is over -/
+  waits : Bool
+  /-- the meeting dismisses the member whose consent was revoked -/
   dismisses : Bool
   appointee : Appointee
   deriving Repr, DecidableEq
 
-/-- The meeting can appoint a person with consent only if there is one. -/
+/-- A person with consent can be appointed only at a session that waited for the consent procedure,
+or if one is at hand anyway. -/
 def Possible (s : Situation) (c : Conduct) : Prop :=
-  c.appointee = .withConsent → s.consentedCandidate = true
-
-instance (s : Situation) (c : Conduct) : Decidable (Possible s c) :=
-  inferInstanceAs (Decidable (_ → _))
-
-/-- Conduct čl. 51 st. 1 allows: no appointee without consent, among the courses possible. -/
-def ConsentOk (s : Situation) (c : Conduct) : Prop :=
-  Possible s c ∧ c.appointee ≠ .withoutConsent
-
-/-- Conduct čl. 53 st. 4 requires: dismiss and appoint someone, among the courses possible. -/
-def ReplaceOk (s : Situation) (c : Conduct) : Prop :=
-  Possible s c ∧ c.dismisses = true ∧ c.appointee ≠ .nobody
-
-instance (s : Situation) (c : Conduct) : Decidable (ConsentOk s c) :=
-  inferInstanceAs (Decidable (_ ∧ _))
-
-instance (s : Situation) (c : Conduct) : Decidable (ReplaceOk s c) :=
-  inferInstanceAs (Decidable (_ ∧ _))
+  c.appointee = .withConsent → c.waits = true ∨ s.consentedCandidateAtHand = true
 
 def zob (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o bankama",
     gazette := "Službene novine Federacije BiH 27/17, 22/25, 59/26", article }
 
+/-- Čl. 53 st. 4. `Holds s`: in `s`, a session held only after the consent procedure is not
+"hitno sazvana". -/
+def urgent : OpenTerm Situation :=
+  { term := "koja mora biti hitno sazvana",
+    source := zob "čl. 53 st. 4",
+    decidedBy := "the Banking Agency of the Federation in supervision, under the courts' review",
+    why := "the law sets no period; whether waiting for the consent procedure (14 days' notice of the meeting, up to 30 days for the Agency's decision) is still urgent is a judgement" }
+
+/-- Conduct čl. 51 st. 1 allows: no appointee without consent, among the courses possible. -/
+def ConsentOk (s : Situation) (c : Conduct) : Prop :=
+  Possible s c ∧ c.appointee ≠ .withoutConsent
+
+/-- Conduct čl. 53 st. 4 requires: an urgent session (waiting only where that is still urgent) that
+dismisses and appoints someone, among the courses possible. -/
+def ReplaceOk (s : Situation) (c : Conduct) : Prop :=
+  Possible s c ∧ (c.waits = true → ¬ urgent.Holds s) ∧ c.dismisses = true ∧ c.appointee ≠ .nobody
+
 /-- Zakon o bankama čl. 51 st. 1. Conditions: an appointment of a member of a bank's supervisory
 board (every session of the situation type, which is about filling the seat). Lawful: appointing no
-one, or "samo lice koje je dobilo prethodnu saglasnost Agencije", among the courses possible. -/
+one, or "samo lice koje je dobilo prethodnu saglasnost Agencije". -/
 def consentRule : Norm Situation Conduct :=
   { source := zob "čl. 51 st. 1",
     enacted := 20170420,
@@ -123,40 +135,46 @@ def consentRule : Norm Situation Conduct :=
 
 /-- Zakon o bankama čl. 53 st. 4. Conditions: "Ako Agencija ukine saglasnost za imenovanje člana
 nadzornog odbora", "na prvoj narednoj sjednici" of the general meeting (every situation of the
-type). Duty: "donijeti odluku o razrješenju člana nadzornog odbora i imenovanju novog člana". -/
+type). Duty: at a session "koja mora biti hitno sazvana", "donijeti odluku o razrješenju člana
+nadzornog odbora i imenovanju novog člana". -/
 def replaceRule : Norm Situation Conduct :=
   { source := zob "čl. 53 st. 4",
     enacted := 20170420,
     scope := fun _ => True,
     deontic := .duty ReplaceOk }
 
-/-- No candidate holds consent at the urgently convened session. -/
-def witness : Situation := { consentedCandidate := false }
+/-- No candidate with consent is at hand when the consent is revoked. -/
+def witness : Situation := { consentedCandidateAtHand := false }
 
-theorem collide : Collide consentRule replaceRule witness := by
+theorem collide (h : Determined [urgent] witness) : Collide consentRule replaceRule witness := by
   refine ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl trivial, ?_⟩
-  intro ⟨d, a⟩ ⟨⟨hp, hn⟩, _, _, ha⟩
-  cases a with
-  | nobody => exact ha rfl
-  | withConsent => exact absurd (hp rfl) (by decide)
-  | withoutConsent => exact hn rfl
+  intro ⟨w, d, a⟩ ⟨⟨hp, hn⟩, _, hw, _, ha⟩
+  cases w with
+  | true => exact hw rfl (h _ (List.Mem.head _))
+  | false =>
+    cases a with
+    | nobody => exact ha rfl
+    | withConsent => exact Bool.noConfusion ((hp rfl).elim id id)
+    | withoutConsent => exact hn rfl
 
 /-- One act, one rank, the same conditions, no clause on priority: neither is settled. -/
 theorem unsettled : ¬ Settled consentRule replaceRule ∧ ¬ Settled replaceRule consentRule :=
   unsettled_within_act rfl rfl (fun _ => Iff.rfl)
     (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
-/-- The Agency revokes a supervisory board member's consent for breach of duties; at the general
-meeting's first, urgently convened session no candidate holds the Agency's prior consent. Čl. 53
-st. 4 requires the meeting to appoint a new member at that session, čl. 51 st. 1 forbids appointing
-anyone without prior consent, and no one with consent is there to appoint. -/
-theorem conflict : GenuineConflict consentRule replaceRule :=
-  ⟨witness, collide, unsettled⟩
+/-- The Agency revokes a supervisory board member's consent for breach of duties and the bank has no
+candidate holding consent. If a session that waits for the consent procedure (14 days' notice, up to
+30 days for the Agency) is not "hitno sazvana" (the hypothesis), čl. 53 st. 4 requires the meeting
+to appoint a new member at a session held before any consent can exist, and čl. 51 st. 1 forbids
+appointing anyone without prior consent. -/
+theorem conflict (h : Determined [urgent] witness) : GenuineConflict consentRule replaceRule :=
+  ⟨witness, collide h, unsettled⟩
 
-/-- With a consented candidate at the session, both are honoured: dismiss and appoint that
-candidate. The conflict is only the case of the witness. -/
-theorem compatible_with_candidate :
-    ∃ c, ConsentOk ⟨true⟩ c ∧ ReplaceOk ⟨true⟩ c :=
-  ⟨⟨true, .withConsent⟩, by decide, by decide⟩
+/-- If waiting for the consent procedure is still urgent, the meeting waits, dismisses and appoints
+the consented candidate: both are honoured. -/
+theorem compatible_if_waiting_urgent (s : Situation) (h : ¬ urgent.Holds s) :
+    ConsentOk s ⟨true, true, .withConsent⟩ ∧ ReplaceOk s ⟨true, true, .withConsent⟩ :=
+  ⟨⟨fun _ => Or.inl rfl, fun e => Appointee.noConfusion e⟩,
+    ⟨fun _ => Or.inl rfl, fun _ => h, rfl, fun e => Appointee.noConfusion e⟩⟩
 
 end BihLaw.Findings.Bih0094CrossCheck
