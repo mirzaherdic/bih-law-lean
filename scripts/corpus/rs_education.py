@@ -590,10 +590,11 @@ def squeeze(text: str) -> str:
     return re.sub(r"[\s\-–—­„“”\"']", "", as_latin(text).replace("ﬁ", "fi")).casefold()
 
 
-def act_words(articles: list[dict], title: str, tokens=words) -> tuple[list[str], list[str]]:
+def act_words(articles: list[dict], title: str, tokens=words, title_below: bool = False) -> tuple[list[str], list[str]]:
     """The act's words in reading order (title, division titles, section titles, article titles, headings, text)
     and, for each word, the article it belongs to. A division title ("DIO / glava") and a section title ("4. … / 1) …")
-    are read where they change, each level once."""
+    are read where they change, each level once. title_below: the article's title is read after its heading "Član N."
+    (MH-390)."""
     out, where, parts = tokens(title), [""] * len(tokens(title)), set()
     section: list[str] = []
     part: list[str] = []
@@ -617,7 +618,8 @@ def act_words(articles: list[dict], title: str, tokens=words) -> tuple[list[str]
         text += " ".join(levels[k:]) + " "
         section = levels
         number = a["article"].removeprefix("čl. ")
-        text += f"{a.get('heading', '')} Član {number}. " + " ".join(a["paragraphs"])
+        text += (f"Član {number}. {a.get('heading', '')} " if title_below else f"{a.get('heading', '')} Član {number}. ") \
+            + " ".join(a["paragraphs"])
         w = tokens(text)
         out += w
         where += [a["article"]] * len(w)
@@ -657,7 +659,7 @@ def spaced_differences(articles: list[dict], title: str, gazette: str, strict: b
 
 
 def differences(articles: list[dict], title: str, gazette: str, everything: bool = False,
-                strict: bool = False, spaced: bool = False) -> list[str]:
+                strict: bool = False, spaced: bool = False, title_below: bool = False) -> list[str]:
     """Word differences between the articles and the gazette page; unless everything, those that vanish without
     whitespace and hyphens (words the PDF splits or joins at line ends) are left out. strict: case and the punctuation
     marks of strict_words() count too (a word the PDF splits at a line end is still left out). spaced: the gazette's
@@ -665,7 +667,7 @@ def differences(articles: list[dict], title: str, gazette: str, everything: bool
     if spaced:
         return spaced_differences(articles, title, gazette, strict)
     tokens = strict_words if strict else words
-    ours, where = act_words(articles, title.upper() if strict else title, tokens)   # the gazette prints titles in capitals
+    ours, where = act_words(articles, title.upper() if strict else title, tokens, title_below)   # the gazette prints titles in capitals
     theirs = tokens(gazette)
     out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes():
@@ -869,26 +871,29 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if act.get("labels_from_gazette"):
         lines, restored = restore_labels(lines, gazette, act.get("label_skip_titles", False), act.get("label_dashes", False),
                                          act.get("label_loose", False))
-    articles = split_articles(lines, title_above=act.get("title_above", False),
+    # title_below: each article's title is the line under "Član N." (RS Zakon o nasljeđivanju, MH-390)
+    articles = split_articles(lines, title_above=act.get("title_above", False), title_below=act.get("title_below", False),
                               numbered_subtitles=act.get("numbered_subtitles", False))
     # repairs of the split text (RS Zakon o stvarnim pravima, MH-389), each returning notes for meta.json: "fix" before
     # the comparison with the gazette page (division titles the splitter nests wrongly), "fix_after" after it and before
     # the amendments (a wording the copy compared with does not have)
     fixed = act["fix"](act, articles) if act.get("fix") else []
 
+    below = act.get("title_below", False)
     through = act["gazette_pages"][act["base"]["act"]].get("through")
     printed = (lambda arts: arts[:amend.find(arts, through) + 1]) if through else (lambda arts: arts)
     # "spaced": a gazette page whose text layer spaces words into syllables (RS 6/12, MH-391)
     spaced = act.get("spaced", False)
     if compare:
-        print("\n".join(differences(printed(articles), act["title"], gazette, everything=True, spaced=spaced)))
+        print("\n".join(differences(printed(articles), act["title"], gazette, everything=True, spaced=spaced,
+                                         title_below=below)))
     corrections = [dict(e, by=f"{act['base']['act']} gazette") for e in act["corrections"]]
     amend.apply(articles, corrections)
-    left = differences(printed(articles), act["title"], gazette, spaced=spaced)
+    left = differences(printed(articles), act["title"], gazette, spaced=spaced, title_below=below)
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page:\n  " + "\n  ".join(left))
     # "strict": compared again with case and punctuation (RS Zakon o zdravstvenoj zaštiti, MH-342)
-    left = (differences(printed(articles), act["title"], gazette, strict=True, spaced=spaced)
+    left = (differences(printed(articles), act["title"], gazette, strict=True, spaced=spaced, title_below=below)
             if act.get("strict") else [])
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page in case or punctuation:\n  "
