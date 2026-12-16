@@ -18,6 +18,7 @@ uses it**; nothing here certifies anything.
 | `BihLaw/Collective.lean` | The predicates and their links to the pairwise model (below). |
 | `BihLaw/Patterns/Shares.lean` | Arithmetic template: floors on the parts of one finite whole. |
 | `BihLaw/CollectiveDemo.lean` | Fictional controls ("DEMO Law on Cultural Funds"). |
+| `BihLaw/Collective/Composition.lean` | Corpus pilot (MH-364): composition rules of university senates and the FBiH and RS Governments, each jointly compliable ("Corpus pilot" below). |
 
 ### Predicates (`BihLaw.Collective`)
 
@@ -118,8 +119,7 @@ state framework law and an entity or Brčko law. Examples: the senate of an RS u
 obrazovanju čl. 53 st. 3 lists its members by office; st. 5 asks at least 15 % students), university
 senates under the state framework law (čl. 16) and the Brčko law (čl. 52 st. 2), and the governments
 under the FBiH Constitution čl. IV.B.4 and the RS Constitution čl. 92. Whether any of these is jointly
-impossible was **not** examined here: no legal reading was made. That is the continuation (filed in
-MH-364).
+impossible was not examined in MH-352; MH-364 did it ("Corpus pilot" below): none is.
 
 **Recording.** The finding schema has no aggregate kind and no cross-check contract for a list of norms.
 A joint conflict found in the corpus is not recorded as a finding until (1) a kind is added (for example
@@ -127,3 +127,72 @@ A joint conflict found in the corpus is not recorded as a finding until (1) a ki
 `docs/method.md` describes what the second session formalizes blind (the same list of provisions; its
 own situation, conduct and whole), and (3) `scripts/check_findings.py` accepts it. Until then a pilot
 reports joint conflicts in its PR and `docs/progress.md` only, with no `BIH-` id.
+
+## Corpus pilot (MH-364)
+
+Each body MH-364 lists was read in `corpus/` with every rule on its composition, and asked: can one
+composition meet all of them, in every situation the texts allow? **Every body is jointly compliable.**
+The proofs are in `BihLaw/Collective/Composition.lean`; each gives the witness composition. Nothing was
+recorded as a finding and no finding changed.
+
+| Body | Rules read (all in `corpus/`) | Result | Witness / theorem |
+|---|---|---|---|
+| Senate of an RS university | RS Zakon o visokom obrazovanju čl. 53 st. 3 (members: rector, prorectors, deans, directors of research institutes, students), st. 5 (at least 15 % full-time first-enrolled students, from all cycles), čl. 31 st. 1 t. 3 (a university runs all three cycles); state Okvirni zakon čl. 16 st. 1 (academic staff and students), st. 4 (at least 15 % students, from each cycle), st. 5 (size by statute), binding the RS law by čl. 63 | compliable for every number `k` of office-holders | the `k` office-holders and `studentsFor k = ⌊(15k + 54)/55⌋ + 1` students from each cycle (`k = 20`: 7 per cycle, 41 members); `senate_compliable` |
+| Senate of a Brčko university | Brčko Zakon o visokom obrazovanju čl. 52 st. 1 (academic staff from all scientific-teaching units, and students), st. 2 (at least 15 % students from each cycle), čl. 53 st. 3 (size by statute), čl. 2 t. t (three cycles); state čl. 16 st. 1 and 4 | compliable for every number `u` of units | one academic representative per unit and `studentsFor u` students from each cycle; `senate_compliable` |
+| FBiH Government | FBiH Constitution čl. IV.B.4 st. 1 (transitional: PM and 16 ministers, 8 Bosniak, 5 Croat, 3 Serb, one Other possible on the Bosniak quota; two deputies from different constituent peoples among the ministers), st. 2 (after Annex 7: 15 %, 35 %, one Other), čl. IV.D.1 st. 2 as replaced by Amendment CXXIV (79/22: President of the Federation and PM not from the same constituent people) | compliable for every group of the President, in both periods | PM Croat (Serb if the President is Croat); 7 Bosniak ministers and 1 Other on the Bosniak quota, 5 Croat, 3 Serb; deputies a Bosniak and a Croat minister; `fed_compliable` |
+| RS Government | RS Constitution čl. 92 st. 3 (President of the Government and vice-presidents not from the same constituent people), st. 4 (after Annex 7: 15 %, 35 %, one Other), st. 5 (transitional: 8 Serb, 5 Bosniak, 3 Croat, one Other possible on the Serb quota), st. 6 (two deputies from different constituent peoples among the ministers), čl. 69 st. 7 (of six functions, at most two from one group) | compliable whenever the other five functions of čl. 69 st. 7 do not already break it | President of the Government from a constituent people holding at most one of the other five functions; 7 Serb ministers and 1 Other, 5 Bosniak, 3 Croat; deputies from the other two peoples; `rs_compliable` |
+
+**Why none is jointly impossible.** In every senate rule set the only fixed numbers are the members
+by office (RS) or the units to be represented (Brčko); the students are bounded only from below and the
+size is left to the statute, so adding students always meets the 15 % floor: `15 (k + 3s) ≤ 100 s` for
+`s = studentsFor k`, checked by `omega`. The Governments have a fixed size only in the transitional period
+(17), and the transitional quota also meets the later shares (`SharesAt 17 7 6 3`). After Annex 7 no text
+fixes the size; the shares can be met **exactly when the Government has at least four members**
+(`shares_iff`). With three members, the three 15 % floors and "one from the Others" cannot all be met
+although any three of the four can (`three_members_impossible`): a beyond-pairwise shape, but not a defect, because no text fixes the
+size at three.
+
+**Readings taken** (each the stricter one, so the witnesses meet the laxer readings too):
+
+- State čl. 16 st. 4 and Brčko čl. 52 st. 2 ("Najmanje 15 % članova senata su studenti, predstavnici
+  studenata iz svakog ciklusa"): both "15 % students, every cycle represented" and "15 % from each
+  cycle" are encoded, and one witness meets both.
+- "Najmanje 15 % članova Vlade mora biti iz jednog konstitutivnog naroda. Najmanje 35 % … iz dva
+  konstitutivna naroda": read as every constituent people, and every two of them. "Jedan član … iz
+  reda ostalih": read as exactly one.
+- RS čl. 92 st. 3: the President of the Government is from neither deputy's people; "potpredsjednici"
+  (st. 1, 3) and "zamjenici" (st. 6) read as the same office.
+- FBiH čl. IV.D.1 st. 1 as amended (at most one of PM and the two Speakers from one group) is not a rule
+  on the Government: st. 3 makes the Houses ensure it after the PM is appointed.
+- "Potpuna provedba Aneksa 7" is an `OpenTerm` in the transitional and later rules. No theorem needs it:
+  each witness meets both periods' rules (`fed_honours_all`, `rs_honours_all`).
+- RS čl. 69 st. 7 is tested only where the other five functions do not already break it among
+  themselves (`RsSituation.Valid`); if they do, no Government can repair it, which is a breach by those
+  appointments, not a conflict among the Government's rules.
+- RS members by office count as academic staff for state čl. 16 st. 1 (rector a full professor, RS
+  čl. 56 st. 2; prorectors professors, st. 4). For deans and directors of research institutes this
+  article sets no rank; if one is not academic staff, state čl. 16 st. 1 and RS čl. 53 st. 3 collide as
+  a **pair**, not jointly (below).
+- Who counts is not modelled (an RS student member must be a full-time student enrolled in the year for
+  the first time). If a cycle had no such student, RS čl. 53 st. 5 could not be met: a factual
+  impossibility of one rule, not a joint conflict.
+- Whether the state framework law binds Brčko is not settled by its čl. 63 (which names RS and cantonal
+  laws only). It does not matter here: the Brčko witness meets the state rules too.
+
+**Overlapping groups.** The sum template (`Patterns.Shares`) needs disjoint parts. The counted groups are
+disjoint in these texts: a member sits by office or as a student, and belongs to one constituent people
+or the Others. A member in two groups (a prorector also enrolled as a doctoral student) could only make
+the floors easier to meet, so the disjoint witnesses suffice.
+
+**Pairwise leads for the education candidates stage** (not joint, not recorded; passed to MH-146):
+
+- RS čl. 50 st. 2 and 5: the board of a public university has 11 members, three appointed by the
+  Government for the founder (the others by the senate, st. 4, 6); state čl. 15 st. 1 asks that the
+  founder appoint at least one third (3 < 11/3). Brčko čl. 49 st. 2 repeats the state rule.
+- State čl. 16 st. 1 (the senate "čine predstavnici akademskog osoblja i studenata") against RS čl. 53
+  st. 3 (members by office, among them directors of research institutes).
+
+**Assessment.** The composition rules read here have free sizes or self-consistent fixed quotas. A joint
+impossibility needs a fixed size together with floors, and no listed body has both. The joint-compliance
+predicates decided each case briefly but found nothing a pairwise check would miss, so the
+`joint_conflict` finding kind stays unbuilt until a corpus case needs it.
