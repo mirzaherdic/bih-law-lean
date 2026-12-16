@@ -1,4 +1,4 @@
-"""Tests of the MH-355/MH-374/MH-383 discovery pilot (no Lean needed: the answers are read from answers.json, and
+"""Tests of the MH-355/MH-374/MH-383/MH-387 discovery pilot (no Lean needed: the answers are read from answers.json, and
 `lake build` checks them as theorems)."""
 import copy
 import json
@@ -139,7 +139,7 @@ class Evidence(unittest.TestCase):
         self.assertTrue(any("label 'otvoreni postupak'" in p for p in run.validate(s)))
         s = copy.deepcopy(schedule("zjn-87"))
         rule(s, "čl. 87 st. 2")["stance"] = "duty"  # an enum schedule takes no stances
-        self.assertTrue(any("need a set outcome" in p for p in run.validate(s)))
+        self.assertTrue(any("need a set or bound outcome" in p for p in run.validate(s)))
 
     def test_outcome_sets(self):
         s = schedule("zjn-14")
@@ -182,6 +182,69 @@ class Evidence(unittest.TestCase):
         s = copy.deepcopy(schedule("zjn-14"))
         rule(s, "čl. 14 st. 1")["or"][0]["when"][0][3]["shared"] = "postupaka"
         self.assertTrue(any("not shared from 'postupaka'" in p for p in run.validate(s)))
+
+    def test_sentence_citations(self):
+        arts = run.articles("state/zakon-o-javnim-nabavkama")
+        self.assertEqual(run.locate(arts, "čl. 61 st. 2 sentence 2"),
+                         "Garancija za ozbiljnost ponude ne može se zahtijevati ako je vrijednost nabavke manja od 100.000,00 KM.")
+        self.assertIsNone(run.locate(arts, "čl. 61 st. 2 sentence 3"))
+        self.assertEqual(run.ident("čl. 61 st. 4 sentence 2"), "c61_4_s2")
+
+    def test_percentages(self):
+        from fractions import Fraction
+        self.assertEqual(run.percent_fraction("1,5%"), Fraction(3, 200))
+        self.assertEqual(run.percent_fraction("10%"), Fraction(1, 10))
+        self.assertIsNone(run.percent_fraction("1.5%"))
+
+    def test_share_checked_against_the_quote(self):
+        """The percentage and the measure it is a share of must follow each other in the words."""
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 3 sentence 1")["out"]["hi"]["of"] = "contract"  # 'procijenjene vrijednosti ugovora'
+        self.assertTrue(any("do not give 1,5% of 'vrijednosti ugovora'" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 3 sentence 1")["out"]["hi"]["share"] = "1,6%"
+        self.assertTrue(any("do not give 1,6%" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 4 sentence 2")["out"]["words"] = "10% od vrijednosti ugovora"  # no ceiling word
+        self.assertTrue(any("no ceiling word" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        s["measures"][2]["unit"] = "KM"
+        self.assertTrue(any("not in the outcome's unit" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        del s["outcome"]["rounding"]
+        self.assertTrue(any("needs its rounding" in p for p in run.validate(s)))
+
+    def test_prohibitions_and_bounds(self):
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 2 sentence 2")["stance"] = "permission"  # 'ne može se zahtijevati'; norm: prohibition
+        ps = run.validate(s)
+        self.assertTrue(any("needs 'može'" in p for p in ps))
+        self.assertTrue(any("differs from the norm's modality prohibition" in p for p in ps))
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 2 sentence 2")["out"] = {"hi": {"const": 0}, "words": "Garancija za ozbiljnost ponude"}
+        self.assertTrue(any("a bound of 0 is a prohibition" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 3 sentence 1")["out"]["hi"] = None  # a duty naming no amount
+        self.assertTrue(any("only a permission may name no upper end" in p for p in run.validate(s)))
+
+    def test_limit_needs_its_paragraph_a_prohibition_and_a_reading(self):
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 4 sentence 1")["limited_by"]["reading"] = ""
+        self.assertTrue(any("a limit needs the reading" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        lim = rule(s, "čl. 61 st. 4 sentence 1")["limited_by"]
+        lim["cite"], lim["words"] = "čl. 61 st. 3 sentence 1", "neće preći 1,5% procijenjene vrijednosti ugovora"
+        self.assertTrue(any("another sentence of the rule's own paragraph" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-61"))
+        rule(s, "čl. 61 st. 2 sentence 2")["limited_by"] = copy.deepcopy(rule(s, "čl. 61 st. 4 sentence 1")["limited_by"])
+        self.assertTrue(any("only a permission naming no amount is limited" in p for p in run.validate(s)))
+
+    def test_bounds_in_lean(self):
+        s = schedule("zjn-61")
+        self.assertEqual(run.rule_out_lean(s, rule(s, "čl. 61 st. 3 sentence 1")), "(.duty, ⟨0, some (.share 1 3 200)⟩)")
+        self.assertEqual(run.rule_out_lean(s, rule(s, "čl. 61 st. 2 sentence 2")), "(.duty, ⟨0, some (.const 0)⟩)")
+        # the permission of st. 4 sentence 1 is read with its limit (sentence 2)
+        self.assertEqual(run.rule_out_lean(s, rule(s, "čl. 61 st. 4 sentence 1")), "(.permission, ⟨0, some (.share 2 1 10)⟩)")
 
     def test_assignments(self):
         self.assertEqual(run.assignments(schedule("zjn-108")), [(False,), (True,)])
@@ -262,6 +325,27 @@ class Answers(unittest.TestCase):
         k = e["known"][0]
         self.assertEqual((k["finding"], k["found"], k["verdict"], k["variant"]), ("BIH-0084", True, "settled", "noexc"))
 
+    def test_share_schedule_settled(self):
+        """ZJN čl. 61: the permissions of st. 2 name no amount; st. 2 sentence 2 and st. 3 are narrower."""
+        v = self.variant("zjn-61", "text")
+        self.assertEqual([(c["pair"], c["verdict"], c["more_specific"]) for c in v["collisions"]],
+                         [(["čl. 61 st. 2 sentence 1", "čl. 61 st. 2 sentence 2"], "settled", "čl. 61 st. 2 sentence 2"),
+                          (["čl. 61 st. 2 sentence 1", "čl. 61 st. 3 sentence 1"], "settled", "čl. 61 st. 3 sentence 1")])
+        self.assertEqual((v["gaps"], v["unreachable"]), ("not searched", []))
+
+    def test_limit_removes_the_same_conditions_collision(self):
+        e = self.by_id["zjn-61"]
+        self.assertEqual([(c["pair"], c["verdict_without"]) for c in e["removed_by_exceptions"]],
+                         [(["čl. 61 st. 4 sentence 1", "čl. 61 st. 4 sentence 2"], "same_conditions")])
+        self.assertEqual(e["limits"][0]["to"], "at most 10% of vrijednost ugovora (⌊x·1/10⌋ fening)")
+
+    def test_share_overlaps_built_from_pairs(self):
+        sch = schedule("zjn-61")
+        a = self.answers["zjn-61"]["text"]
+        rules = sch["rules"]
+        self.assertEqual(run.overlaps_of_pairs(sch, rules, a["pairs"], 2), a["overlaps"])
+        self.assertEqual(len(a["pairs"]), 10)
+
     def test_repaired_control_clean(self):
         v = self.variant("zjn-108", "repaired")
         self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
@@ -329,6 +413,17 @@ class TamperedAnswers(unittest.TestCase):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
         answers["zjn-14"]["text"]["overlaps"][0] = {"result": "none"}
         self.assertFalse(self.compiles(answers, "zjn-14"))
+
+    def test_hidden_share_collision_does_not_compile(self):
+        answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
+        answers["zjn-61"]["text"]["pairs"]["c61_2_s1 c61_3_s1"][0] = {"result": "none"}
+        self.assertFalse(self.compiles(answers, "zjn-61"))
+
+    def test_hidden_limit_collision_does_not_compile(self):
+        """Claiming the noexc pair of st. 4 never clashes (it does without the limit) must fail."""
+        answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
+        answers["zjn-61"]["noexc"]["pairs"]["c61_4_s1 c61_4_s2"][1] = {"result": "none"}
+        self.assertFalse(self.compiles(answers, "zjn-61"))
 
     def test_invented_gap_does_not_compile(self):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))

@@ -432,6 +432,156 @@ theorem fm_not_collide_of_permissions {sa sb : Source} {a b : FRule F (Stance ×
 
 end MixedFeatureNorms
 
+/-! ## Bounds as a share of a measure (MH-387)
+
+A rule may give a stanced bound whose upper end is a share of a measure (`SBound`, `BihLaw.Threshold`): 'neće
+preći 1,5% procijenjene vrijednosti ugovora'. The lawful conduct then depends on the values, so the clash is not
+a fixed relation between outcomes and `FSchedule`'s overlap check does not apply. Instead each pair of rules is
+searched with one probe: the conjunction of both rules' conditions (exceptions applied) with their clash written
+as a threshold condition (`pairCond`, by `clashSC`). Its constants include the **derived thresholds** of the
+shares, so the grid of `checkGaps` decides it for every assignment and value: `none` means the two norms never
+collide (`fsapart_of_none`; for a whole list `sconsistent_of_none`), and every `found` point is a real clash
+(`sclash_of_found`). `fsnorm` is the BiH norm of such a rule. -/
+
+section ShareNorms
+
+open BihLaw.Search (Stance)
+
+variable {S F Out : Type}
+
+/-- A probe that answers `none` had no unsupported part. -/
+theorem problems_nil_of_none {ms : List Measure} {c : Condition} {limit : Nat}
+    (h : checkGaps (probe ms []) c limit = .none) : c.problems ms = [] := by
+  cases hp : c.problems ms with
+  | nil => rfl
+  | cons u us =>
+    simp [checkGaps, hp, probe, Schedule.problems] at h
+
+/-- A probe that answers `found` had no unsupported part. -/
+theorem problems_nil_of_found {ms : List Measure} {c : Condition} {limit : Nat} {vs : List (List Nat)}
+    (h : checkGaps (probe ms []) c limit = .found vs) : c.problems ms = [] := by
+  cases hp : c.problems ms with
+  | nil => rfl
+  | cons u us =>
+    simp [checkGaps, hp, probe, Schedule.problems] at h
+
+/-- The rule has an alternative whose feature test `f` passes. -/
+def FRule.open? (r : FRule F Out) (f : F) : Bool := r.alts.any fun al => al.given f
+
+theorem FRule.open_of_holds {r : FRule F Out} {f : F} {x : Nat → Nat} (h : r.Holds f x) : r.open? f = true := by
+  obtain ⟨al, ha, hg, _⟩ := h
+  exact List.any_eq_true.2 ⟨al, ha, hg⟩
+
+/-- The probe of a pair of rules under the features `f`: both hold and their stanced bounds clash. A pair whose
+feature tests exclude each other under `f` is never compared (its probe is the empty condition), so two shares of
+rules that cannot meet do not make the probe unsupported. -/
+def pairCond (ms : List Measure) (a b : FRule F (Stance × SBound)) (f : F) : Condition :=
+  if a.open? f && b.open? f then .and (a.cond f) (.and (b.cond f) (clashSC ms a.out b.out)) else .not .always
+
+theorem holds_pairCond {ms : List Measure} {a b : FRule F (Stance × SBound)} {f : F} {x : Nat → Nat}
+    (hp : (pairCond ms a b f).problems ms = []) :
+    (pairCond ms a b f).Holds x ↔ a.Holds f x ∧ b.Holds f x ∧
+      PermOutcomes.bounds.clashS (a.out.1, a.out.2.at x) (b.out.1, b.out.2.at x) = true := by
+  by_cases hab : (a.open? f && b.open? f) = true
+  · obtain ⟨ca, aa, ka, oa⟩ := a
+    obtain ⟨cb, ab, kb, ob⟩ := b
+    simp only [pairCond, hab, ↓reduceIte, Condition.problems, List.append_eq_nil] at hp ⊢
+    simp only [Condition.Holds, FRule.holds_cond, clashSC_iff ms ka kb oa ob x hp.2.2]
+  · simp only [pairCond, hab, Bool.false_eq_true, ↓reduceIte, Condition.Holds, not_true, false_iff]
+    rintro ⟨h₁, h₂, _⟩
+    exact hab (by rw [FRule.open_of_holds h₁, FRule.open_of_holds h₂]; rfl)
+
+/-- **A found point is a clash**: both rules hold there and their bounds, evaluated there, clash. -/
+theorem sclash_of_found {ms : List Measure} {a b : FRule F (Stance × SBound)} {f : F} {limit : Nat}
+    {vs : List (List Nat)} (h : checkGaps (probe ms []) (pairCond ms a b f) limit = .found vs) {v : List Nat}
+    (hv : v ∈ vs) : a.Holds f (Logic.vecFun v) ∧ b.Holds f (Logic.vecFun v) ∧
+      PermOutcomes.bounds.clashS (a.out.1, a.out.2.at (Logic.vecFun v)) (b.out.1, b.out.2.at (Logic.vecFun v)) = true :=
+  (holds_pairCond (problems_nil_of_found h)).1 (reachable_of_found h hv)
+
+/-- **No overlap** in a list of rules with share bounds, for every assignment and value. -/
+def SConsistent (rules : List (FRule F (Stance × SBound))) : Prop :=
+  ∀ (f : F) (x : Nat → Nat) (r₁ r₂ : FRule F (Stance × SBound)), r₁ ∈ rules → r₂ ∈ rules →
+    r₁.Holds f x → r₂.Holds f x →
+      PermOutcomes.bounds.clashS (r₁.out.1, r₁.out.2.at x) (r₂.out.1, r₂.out.2.at x) = false
+
+/-- **Verified for every assignment and value**: every pair's probe answers `none`. -/
+theorem sconsistent_of_none {ms : List Measure} {rules : List (FRule F (Stance × SBound))} {limit : Nat}
+    (E : BihLaw.Search.Enumeration F)
+    (h : ∀ f ∈ E.all, ∀ r₁ ∈ rules, ∀ r₂ ∈ rules, checkGaps (probe ms []) (pairCond ms r₁ r₂ f) limit = .none) :
+    SConsistent rules := by
+  intro f x r₁ r₂ h₁ h₂ w₁ w₂
+  cases hcl : PermOutcomes.bounds.clashS (r₁.out.1, r₁.out.2.at x) (r₂.out.1, r₂.out.2.at x)
+  · rfl
+  · exfalso
+    have hn := h f (E.complete f) r₁ h₁ r₂ h₂
+    exact unreachable_of_none hn x ((holds_pairCond (problems_nil_of_none hn)).2 ⟨w₁, w₂, hcl⟩)
+
+/-- A BiH duty or permission (by the stance of `r.out`) whose own conditions are the feature rule `r`, with
+exceptions written elsewhere, and whose lawful conduct in a situation is what its bound allows at the
+situation's measures. -/
+def fsnorm (R : Reading S) (feat : S → F) (src : Source) (r : FRule F (Stance × SBound))
+    (exs : List (Source × (F → Bool))) : Norm S Nat where
+  source := src
+  scope s := r.Holds (feat s) (R.read s)
+  exceptions := exs.map fun e => ⟨e.1, fun s => e.2 (feat s) = true⟩
+  deontic := r.out.1.deontic fun s c => (r.out.2.at (R.read s)).Allows c
+
+variable {R : Reading S} {feat : S → F}
+
+theorem fsnorm_applies_iff (src : Source) (r : FRule F (Stance × SBound)) (exs : List (Source × (F → Bool)))
+    (s : S) : (fsnorm R feat src r exs).applies s ↔ (r.minus (exs.map Prod.snd)).Holds (feat s) (R.read s) := by
+  rw [FRule.holds_minus]
+  simp only [Norm.applies, fsnorm, List.mem_map]
+  constructor
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩
+    cases hpe : p.2 (feat s)
+    · rfl
+    · exact absurd hpe (hn _ ⟨p, hp, rfl⟩)
+  · rintro ⟨h, hn⟩
+    refine ⟨h, ?_⟩
+    rintro e ⟨p, hp, rfl⟩ he
+    have h' := hn _ ⟨p, hp, rfl⟩
+    simp only at he h'
+    rw [h'] at he; cases he
+
+theorem fscollide_iff (sa sb : Source) (a b : FRule F (Stance × SBound)) (ea eb : List (Source × (F → Bool)))
+    (s : S) :
+    Collide (fsnorm R feat sa a ea) (fsnorm R feat sb b eb) s ↔
+      (a.minus (ea.map Prod.snd)).Holds (feat s) (R.read s) ∧
+      (b.minus (eb.map Prod.snd)).Holds (feat s) (R.read s) ∧
+      PermOutcomes.bounds.clashS (a.out.1, a.out.2.at (R.read s)) (b.out.1, b.out.2.at (R.read s)) = true := by
+  rw [← fsnorm_applies_iff, ← fsnorm_applies_iff, PermOutcomes.clashS_iff _ _ _ _ _ s]
+  obtain ⟨ca, aa, ka, oa⟩ := a
+  obtain ⟨cb, ab, kb, ob⟩ := b
+  cases ka <;> cases kb <;> exact Iff.rfl
+
+/-- **Never collide**: the pair's probe (exceptions applied) answers `none` on every assignment. -/
+theorem fsapart_of_none {limit : Nat} (E : BihLaw.Search.Enumeration F) {sa sb : Source}
+    {a b : FRule F (Stance × SBound)} {ea eb : List (Source × (F → Bool))}
+    (h : ∀ f ∈ E.all, checkGaps (probe R.measures [])
+      (pairCond R.measures (a.minus (ea.map Prod.snd)) (b.minus (eb.map Prod.snd)) f) limit = .none) :
+    ∀ s, ¬ Collide (fsnorm R feat sa a ea) (fsnorm R feat sb b eb) s := by
+  intro s hc
+  obtain ⟨h₁, h₂, cl⟩ := (fscollide_iff sa sb a b ea eb s).1 hc
+  have hn := h (feat s) (E.complete (feat s))
+  exact unreachable_of_none hn (R.read s) ((holds_pairCond (problems_nil_of_none hn)).2 ⟨h₁, h₂, cl⟩)
+
+/-- *Lex specialis* from the grid (it reads the conditions only). -/
+theorem fsmoreSpecific {sa sb : Source} {a b : FRule F (Stance × SBound)} {ea eb : List (Source × (F → Bool))}
+    (hin : ∀ f x, a.Holds f x → b.Holds f x) (t : S) (ht : b.Holds (feat t) (R.read t))
+    (hnt : ¬ a.Holds (feat t) (R.read t)) :
+    MoreSpecific (fsnorm R feat sa a ea) (fsnorm R feat sb b eb) :=
+  ⟨fun _ h => hin _ _ h, t, ht, hnt⟩
+
+theorem not_fsmoreSpecific {sa sb : Source} {a b : FRule F (Stance × SBound)} {ea eb : List (Source × (F → Bool))}
+    (t : S) (ht : a.Holds (feat t) (R.read t)) (hnt : ¬ b.Holds (feat t) (R.read t)) :
+    ¬ MoreSpecific (fsnorm R feat sa a ea) (fsnorm R feat sb b eb) :=
+  fun h => hnt (h.1 t ht)
+
+end ShareNorms
+
 /-! ## Answers as JSON (read by `scripts/discovery/run.py` from a probe file outside `BihLaw/`) -/
 
 private def jsonStr (s : String) : String :=

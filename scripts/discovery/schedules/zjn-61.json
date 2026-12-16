@@ -1,0 +1,263 @@
+{
+  "act_dir": "state/zakon-o-javnim-nabavkama",
+  "act": "Zakon o javnim nabavkama",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+  "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text)",
+  "id": "zjn-61",
+  "module": "Zjn61",
+  "title": "ZJN čl. 61 st. 2–4: the bid guarantee and the performance guarantee a contracting authority may require, bounded by the value of the procurement and as a share of the contract value",
+  "situation": {
+    "name": "Guarantee",
+    "doc": "A guarantee a contracting authority requires in a procurement: its kind (čl. 61 st. 1: for the seriousness of the tender, or for the performance of the contract), the value of the procurement, the estimated value of the contract and the value of the contract, each in fening. The conduct is the amount of the guarantee required, in fening (0: none required)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost nabavke",
+      "unit": "fening",
+      "evidence": {
+        "article": "čl. 61 st. 2",
+        "quote": "ako je vrijednost nabavke manja od 100.000,00 KM"
+      }
+    },
+    {
+      "field": "estContract",
+      "name": "procijenjena vrijednost ugovora",
+      "unit": "fening",
+      "share_words": "procijenjene vrijednosti ugovora",
+      "evidence": {
+        "article": "čl. 61 st. 3",
+        "quote": "neće preći 1,5% procijenjene vrijednosti ugovora"
+      }
+    },
+    {
+      "field": "contract",
+      "name": "vrijednost ugovora",
+      "unit": "fening",
+      "share_words": "vrijednosti ugovora",
+      "evidence": {
+        "article": "čl. 61 st. 4",
+        "quote": "u iznosu većem od 10% od vrijednosti ugovora"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "GuaranteeKind",
+      "name": "vrsta garancije",
+      "evidence": {
+        "article": "čl. 61 st. 1",
+        "quote": "Vrste garancija su"
+      },
+      "values": [
+        {
+          "ctor": "ozbiljnost",
+          "label": "garancija za ozbiljnost ponude",
+          "evidence": {
+            "article": "čl. 61 st. 1 tač. a",
+            "quote": "garancija za ozbiljnost ponude je garancija u slučaju da ponuđač odustane od svoje ponude u roku važenja ponude"
+          }
+        },
+        {
+          "ctor": "izvrsenje",
+          "label": "garancija za uredno izvršenje ugovora",
+          "evidence": {
+            "article": "čl. 61 st. 1 tač. b",
+            "quote": "garancija za uredno izvršenje ugovora je garancija u slučaju da ponuđač kojem je dodijeljen ugovor ne izvršava svoje obaveze iz ugovora ili ih neuredno izvršava"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the guarantee the contracting authority requires",
+    "unit": "fening",
+    "rounding": {
+      "reading": "the guarantee 'neće preći' (st. 3) and may not be required 'u iznosu većem od' (st. 4) the share: both are ceilings, inclusive. An amount in whole fening is at most p/q of a value exactly when it is at most that share rounded down to the fening (`Lim.share_exact`), so rounding down is exact and no rounding rule is read into the text.",
+      "evidence": [
+        {
+          "article": "čl. 61 st. 3",
+          "quote": "garancija za ozbiljnost ponude neće preći 1,5% procijenjene vrijednosti ugovora"
+        },
+        {
+          "article": "čl. 61 st. 4",
+          "quote": "Garancija za izvršenje ne može se zahtijevati u iznosu većem od 10% od vrijednosti ugovora"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "čl. 61 names no domain of values its rules must cover: the permissions of st. 2 and st. 4 apply to every procurement, and a guarantee not required (amount 0) is lawful under every rule, so no gap search is run",
+  "readings": [
+    "Measures in whole fening: the threshold of st. 2 is written in KM with fening ('100.000,00 KM'), and the shares of st. 3 and st. 4 are amounts of money, counted in whole fening like the guarantee.",
+    "The three values are kept apart, as the article words them: 'vrijednost nabavke' (the thresholds of st. 2 and st. 3), 'procijenjena vrijednost ugovora' (the share of st. 3) and 'vrijednost ugovora' (the share of st. 4). The grid does not equate them; BIH-0074's cross-check already noted that the article tells the procurement's value from the contract's.",
+    "The kind of guarantee is a feature (čl. 61 st. 1 tač. a and b): a situation is one guarantee, so a rule on the bid guarantee and a rule on the performance guarantee never apply together.",
+    "Stances from the words: st. 2 sentence 1 and st. 4 sentence 1 'može zahtijevati' (permissions); st. 2 sentence 2 and st. 4 sentence 2 'ne može se zahtijevati' and st. 3 'neće preći' (prohibitions, read as duties on the amount). 'Ne može se zahtijevati ako …' forbids requiring the guarantee at all: the lawful amount is 0.",
+    "The permissions name no amount ('odgovarajućom garancijom'): they allow any amount, and their limits come from the prohibitions. Against st. 2 sentence 2 and st. 3 that is settled by lex specialis (both are narrower than st. 2 sentence 1); st. 4 sentence 1 is read with its own sentence 2 (limited_by).",
+    "'U slučaju kada je vrijednost nabavke jednaka ili veća od vrijednosti iz stava (2)' (st. 3) is 100.000,00 KM and above, inclusive; st. 2 sentence 2 'manja od 100.000,00 KM' is strict, so the two meet without a hole or an overlap."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 61 st. 2 sentence 1",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-61-2",
+      "stance": "permission",
+      "stance_words": "može zahtijevati",
+      "given": [
+        [
+          "kind",
+          "ozbiljnost",
+          "garancijom za ozbiljnost ponude"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": null,
+        "words": "odgovarajućom garancijom za ozbiljnost ponude"
+      },
+      "evidence": "Ugovorni organ može zahtijevati da se ponuda garantira odgovarajućom garancijom za ozbiljnost ponude."
+    },
+    {
+      "cite": "čl. 61 st. 2 sentence 2",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-61-2.2",
+      "stance": "duty",
+      "stance_words": "ne može se zahtijevati",
+      "given": [
+        [
+          "kind",
+          "ozbiljnost",
+          "Garancija za ozbiljnost ponude"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "value",
+          10000000
+        ]
+      ],
+      "out": {
+        "hi": {
+          "const": 0
+        },
+        "words": "ne može se zahtijevati"
+      },
+      "evidence": "Garancija za ozbiljnost ponude ne može se zahtijevati ako je vrijednost nabavke manja od 100.000,00 KM."
+    },
+    {
+      "cite": "čl. 61 st. 3 sentence 1",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-61-3",
+      "stance": "duty",
+      "stance_words": "neće preći",
+      "given": [
+        [
+          "kind",
+          "ozbiljnost",
+          "garancija za ozbiljnost ponude"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "value",
+          10000000,
+          {
+            "ref": "čl. 61 st. 2",
+            "quote": "ako je vrijednost nabavke manja od 100.000,00 KM",
+            "words": "jednaka ili veća od vrijednosti iz stava (2)"
+          }
+        ]
+      ],
+      "out": {
+        "hi": {
+          "share": "1,5%",
+          "of": "estContract"
+        },
+        "words": "neće preći 1,5% procijenjene vrijednosti ugovora"
+      },
+      "evidence": "U slučaju kada je vrijednost nabavke jednaka ili veća od vrijednosti iz stava (2) ovog člana, garancija za ozbiljnost ponude neće preći 1,5% procijenjene vrijednosti ugovora."
+    },
+    {
+      "cite": "čl. 61 st. 4 sentence 1",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-61-4",
+      "stance": "permission",
+      "stance_words": "može zahtijevati",
+      "given": [
+        [
+          "kind",
+          "izvrsenje",
+          "garancijom za izvršenje ugovora"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": null,
+        "words": "odgovarajućom garancijom za izvršenje ugovora"
+      },
+      "limited_by": {
+        "cite": "čl. 61 st. 4 sentence 2",
+        "words": "Garancija za izvršenje ne može se zahtijevati u iznosu većem od 10% od vrijednosti ugovora",
+        "out": {
+          "hi": {
+            "share": "10%",
+            "of": "contract"
+          },
+          "words": "ne može se zahtijevati u iznosu većem od 10% od vrijednosti ugovora"
+        },
+        "reading": "st. 4 is one paragraph about the performance guarantee: sentence 1 allows the authority to require one ('može zahtijevati … odgovarajućom garancijom'), naming no amount, and sentence 2, with the same conditions, forbids requiring it 'u iznosu većem od 10% od vrijednosti ugovora'. Read together, sentence 1 allows a guarantee of at most 10 % of the contract value. Read apart, the two sentences would collide wherever a guarantee is required and no priority rule could order them (same conditions, one act), so sentence 2 would have no effect; the noexc variant shows exactly that collision."
+      },
+      "evidence": "Ugovorni organ može zahtijevati da se izvršenje ugovora garantira odgovarajućom garancijom za izvršenje ugovora."
+    },
+    {
+      "cite": "čl. 61 st. 4 sentence 2",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-61-4.2",
+      "stance": "duty",
+      "stance_words": "ne može se zahtijevati",
+      "given": [
+        [
+          "kind",
+          "izvrsenje",
+          "Garancija za izvršenje"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "10%",
+          "of": "contract"
+        },
+        "words": "ne može se zahtijevati u iznosu većem od 10% od vrijednosti ugovora"
+      },
+      "evidence": "Garancija za izvršenje ne može se zahtijevati u iznosu većem od 10% od vrijednosti ugovora."
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 61 st. 1",
+      "quote": "Vrste garancija su",
+      "status": "definition",
+      "why": "the definitions of the two kinds of guarantee; no rule on an amount. They define the feature 'kind'"
+    },
+    {
+      "article": "čl. 61 st. 3",
+      "quote": "Grupa ponuđača dostavlja garanciju koja odgovara traženom iznosu bez obzira da li je dostavlja jedan član, više ili svi članovi grupe ponuđača.",
+      "status": "unsupported",
+      "why": "sentence 2 of st. 3 (and the same sentence 3 of st. 4): a duty of a group of tenderers about who submits the guarantee, another addressee and conduct than the amount the authority requires"
+    },
+    {
+      "article": "čl. 61 st. 5",
+      "quote": "Ugovorni organ ne može odbaciti garanciju za ozbiljnost ponude ili garanciju za uredno izvršenje ugovora na osnovu činjenice da garancija nije izdata u Bosni i Hercegovini",
+      "status": "unsupported",
+      "why": "a prohibition about another conduct (rejecting a guarantee issued abroad), not about the amount required"
+    },
+    {
+      "article": "čl. 61 st. 6",
+      "quote": "Forme garancije za ozbiljnost ponude i izvršenje ugovora definirat će se podzakonskim aktom koji donosi Agencija.",
+      "status": "unsupported",
+      "why": "a competence of the Agency to define the forms of guarantees by a bylaw; the bylaw is another act and is not in this schedule (one act per schedule)"
+    }
+  ]
+}

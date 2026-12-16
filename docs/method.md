@@ -175,7 +175,12 @@ Rules for using it:
 - The checks answer `unsupported` (no result) for a measure compared with another measure, a computed
   value or outcome (a percentage, a date plus some days), an open term, a measure that is not whole and
   non-negative (`Scale.dense`, `.signed`), a threshold in another unit than its measure, an undeclared
-  measure. Never "fix" such a case by inventing a threshold; formalize it by hand or leave it.
+  measure. Never "fix" such a case by inventing a threshold; formalize it by hand or leave it. One computed
+  outcome is taken (MH-387): an upper bound that is a share of a measure ('neće preći 1,5% procijenjene
+  vrijednosti ugovora'), as `SBound` with `Lim.share m p q` (rounded down to whole units, which is exact for a
+  ceiling: `Lim.share_exact`). Its clash with another bound is a threshold condition (`clashSC`, proved equal
+  to the clash at every value by `clashSC_iff`; `share_lt_iff` gives the derived threshold), so the grid of the
+  probe holds the derived thresholds and stays exact; two different shares compared are `unsupported`.
 - `none` is verified for every value (`checkOverlaps_none`, `checkGaps_none`); `found` lists concrete
   counterexamples, each proved real (`checkOverlaps_found`, `checkGaps_found`); `tooLarge` means the grid
   (computed before it is built) exceeds the bound (default 100 000 points) and nothing was searched.
@@ -202,7 +207,7 @@ Rules for using it:
 `BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
 checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.
 
-**Deterministic discovery (MH-355, MH-374, MH-383, pilot).** A threshold schedule can be written as data instead of a module:
+**Deterministic discovery (MH-355, MH-374, MH-383, MH-387, pilot).** A threshold schedule can be written as data instead of a module:
 `scripts/discovery/schedules/<id>.json` (measures, rules as `[endpoint, measure, threshold]` conjunctions with a
 fixed outcome, the gap domain with its quote, readings, constraints between measures, and `outside` for every
 provision the grid cannot take). `python3 scripts/discovery/run.py` checks each field against `corpus/` (quote
@@ -225,6 +230,18 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   widening and the module proves each removed pair `apart_…`. A threshold written by reference ('od vrijednosti
   iz stava (1)') is an atom with `ref` (the cited quote holds the amount; the rule's words name the paragraph
   and give the endpoint, or `inherit` it), and an endpoint shared by several amounts is `shared`.
+- Bounds as a share of a measure (MH-387): with `outcome.kind = "bound"` (an amount in a whole `unit`, with the
+  rounding's reading and quotes) a rule gives a `stance` and `out.hi`: none (a permission naming no amount), a
+  constant (`0` for 'ne može se zahtijevati': not at all), or a share (`{"share": "1,5%", "of": measure}`).
+  `run.py` checks that the percentage and the measure's own `share_words` follow each other in the rule's words
+  after a ceiling word ('neće preći', 'ne … u iznosu većem od'), and that the measure is counted in the
+  outcome's unit. A prohibition ('ne može', 'neće') states a duty. Each pair of rules is searched with one probe
+  (`pairCond`: both conditions and their clash as a threshold condition), so `none` holds for every value and
+  each `found` point is a real clash (`fsapart_of_none`, `sclash_of_found`, norms by `fsnorm`). A permission and
+  a prohibition of one paragraph with the same conditions ('može zahtijevati …' / '… ne može se zahtijevati u
+  iznosu većem od 10%') are read together (`limited_by`, with its reading): read apart they collide and no
+  priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
+  citation may name a sentence (`čl. 61 st. 2 sentence 2`).
 - Yes/no flags and small categories (MH-374) are `features` (`bool` or `enum`, each quoted from the article that
   defines it), never measures: a rule tests them with `given` (feature, value and the words of its quote that say
   so), takes alternatives with `or` ('kao i', 'odnosno'), and names an exception written in another provision with
@@ -236,11 +253,11 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - A raw collision is matched against `findings.json` and exported as a draft
-  (`documentation/discovery/mh-383-candidates.json`); a new one enters `findings.json` as `candidate` only
+  (`documentation/discovery/mh-387-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and
   a reading the text itself fixes (the fening holes of ZJN čl. 108 st. 1 are not candidates).
 - The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`; sets and
-  permissions: `mh-383.md`.
+  permissions: `mh-383.md`; share bounds: `mh-387.md`.
 
 ## Temporal scope
 
