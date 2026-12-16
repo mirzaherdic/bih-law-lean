@@ -310,7 +310,12 @@ NOTES_BANKE = [
     "BIH-0111 and BIH-0112 that cite the changed sentences were brought in line. The "
     "adopted texts of 54/19 and 45/25 differ from their gazette pages in one word each, both slips of the adopted text "
     "('Službeni glasnika' in 54/19 čl. 1; 'dugih mjera' in 45/25 čl. 32, new čl. 200a t. 7, written 'drugih' as the "
-    "gazette prints it); the adopted text of 63/24 and its gazette page are the same word for word. 'python3 "
+    "gazette prints it); the adopted text of 63/24 and its gazette page are the same word for word. Compared again keeping "
+    "case and the marks . , ; : ( ) / (rs_education option 'strict' for amending laws, MH-372): 54/19 and 63/24 are the "
+    "same token for token; 45/25 differs in two places of its own wording, a colon ('ispred riječi: „Banka“', čl. 2) "
+    "and a full stop after a closing quotation mark (čl. 42), written as the gazette prints them (gazette_wording). "
+    "Every text the three laws insert was found in their gazette pages with its case too; no text of the act changed. "
+    "'python3 "
     "scripts/corpus/rs_banking.py --compare' prints every word difference of the base text, including extraction "
     "artefacts.",
     "The adopted .doc of 4/17 keeps paragraph and item numbers and indent dashes as Word list numbering, outside its text; "
@@ -403,7 +408,9 @@ NOTES_AGENCIJA = [
     "lacks, were taken from the gazette page.",
     "4/17 was checked against its gazette page only in part: the Ministry of Finance's PDF of the bank law 4/17 continues "
     "into this amending law and stops in its čl. 1, at point d) of the new čl. 5 st. 1; those 178 words are the same as the "
-    "adopted text. The rest of 4/17 (from čl. 1 point d) to čl. 13) was not compared with a gazette page; the adopted "
+    "adopted text, also keeping case and the marks . , ; : ( ) / (206 tokens; rs_education 'strict' with 'strict_page' "
+    "and 'strict_through', MH-372), and the inserted text in that part has the gazette's case. The rest of 4/17 (from "
+    "čl. 1 point d) to čl. 13) was not compared with a gazette page; the adopted "
     "text's 'Odbora za restrukturirinje' (new čl. 22b st. 2) is kept as printed there.",
     "How 4/17 was read: čl. 1 replaces čl. 5 whole (its three paragraphs become two); čl. 2, 4, 6 and 9 insert čl. 6a, 18a, "
     "20a, 22a and 22b, which have no titles (the law has none); čl. 8 replaces čl. 22 st. 1 t. a), adds 'Statutom i' after "
@@ -457,13 +464,16 @@ ACTS = [
             {"act": "19/18", "transcribed": True, "file": "SG_19-18_Ispravka_Zakona_o_bankama.pdf",
              "url": wayback("20191015210843", MF_NET, "Documents/Закон о банкама Републике Српске_исправка СГ РС 19_18.pdf")},
             {"act": "54/19", "url": ASSEMBLY + "Zak%20o%20izm%20zak%20bankama_la.zip", "file": "Zak_o_izm_zak_bankama_la.zip",
-             "end": "Broj:02/1-021-584/19", "compare": True,
+             "end": "Broj:02/1-021-584/19", "compare": True, "strict": True,
              "gazette_wording": [("(„Službeni glasnika Republike", "(„Službeni glasnik Republike")]},
             {"act": "63/24", "url": ASSEMBLY + "lat_zakon_o_dop_zakona_o_bankama_rs_la.zip",
-             "file": "lat_zakon_o_dop_zakona_o_bankama_rs_la.zip", "end": "Broj: 02/1-021-772/24", "compare": True},
+             "file": "lat_zakon_o_dop_zakona_o_bankama_rs_la.zip", "end": "Broj: 02/1-021-772/24", "compare": True, "strict": True},
             {"act": "45/25", "url": ASSEMBLY + "lat_zakon_o_izmj_i_dop_zakona_o_bankama_rs_2_la.zip",
-             "file": "lat_zakon_o_izmj_i_dop_zakona_o_bankama_rs_2_la.zip", "end": "Broj: 02/1-021- 650/25", "compare": True,
-             "gazette_wording": [("samo primjenom dugih mjera", "samo primjenom drugih mjera")]},
+             "file": "lat_zakon_o_izmj_i_dop_zakona_o_bankama_rs_2_la.zip", "end": "Broj: 02/1-021- 650/25", "compare": True, "strict": True,
+             # the last two: the strict comparison (case and punctuation, MH-372)
+             "gazette_wording": [("samo primjenom dugih mjera", "samo primjenom drugih mjera"),
+                                 ("ispred riječi „Banka“", "ispred riječi: „Banka“"),
+                                 ("„4, 5. i 9.“\nTačka 37)", "„4, 5. i 9.“.\nTačka 37)")]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
                         for c in RS_GAZETTE_4_17 + RS_STRICT_4_17]
@@ -491,13 +501,19 @@ ACTS = [
                                                                "РС 59_13.pdf"),
                       "file": "SG_59-13_Zakon_o_Agenciji_za_bankarstvo_Republike_Srpske.pdf", "decode": "shifted_cyrillic",
                       "start": "ЗАКОН\nО АГЕНЦИЈИ ЗА БАНКАРСТВО РЕПУБЛИКЕ СРПСКЕ", "end": "Број: 01-1517/13"},
+            # the end of the bank law's PDF of 4/17: this amending law from its title to čl. 1, new čl. 5 st. 1 t. d)
+            # '… posredni i neposredni nadzor', where the copy stops (the strict check of 4/17, MH-372)
+            "4/17 (part)": dict(GAZETTE_4_17, start="ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О АГЕНЦИЈИ ЗА", end=None),
         },
         # The gazette page of 4/17 (the Ministry of Finance's PDF of the bank law, which goes on into the agency law's
-        # amendment and stops in its čl. 1, point d) is not used for the lookups: the 178 words it prints of this law
-        # were compared with the adopted text by hand (meta.json notes).
+        # amendment and stops in its čl. 1, point d) is not used for the lookups; the words it prints of this law are
+        # compared with the adopted text keeping case and punctuation ("strict_page", "strict_through", MH-372).
         "amendments": [
             {"act": "4/17", "url": ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20%20Agenciji%20za%20bankarstvo_la.zip",
-             "file": "Zakon_o_izmj_i_dop_Zakona_o__Agenciji_za_bankarstvo_la.zip", "end": "Broj: 02/1-021-1573/16"},
+             "file": "Zakon_o_izmj_i_dop_Zakona_o__Agenciji_za_bankarstvo_la.zip", "end": "Broj: 02/1-021-1573/16",
+             "strict": True, "strict_page": "4/17 (part)",
+             "strict_through": "d) izdavanje i oduzimanje štedno-kreditnim organizacijama dozvole za rad i drugih "
+                               "odgovarajućih akata u skladu sa svojim ovlašćenjima, posredni i neposredni nadzor"},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
                         for c in RS_GAZETTE_59_13 + RS_STRICT_59_13],
@@ -505,7 +521,7 @@ ACTS = [
         "recipe": "rs_banking.py",
         "other_urls": [LIST + "?combine=Agenciji%20za%20bankarstvo", LIST + "/zakon-o-agenciji-za-bankarstvo-republike-srpske",
                        LIST + "/zakon-o-izmjenama-i-dopunama-o-agenciji-za-bankarstvo-republike-srpske",
-                       GAZETTE_4_17["url"], "https://abrs.ba/wp-content/uploads/2023/10/Zakon_o_ABRS.pdf"],
+                       "https://abrs.ba/wp-content/uploads/2023/10/Zakon_o_ABRS.pdf"],
     },
 ]
 

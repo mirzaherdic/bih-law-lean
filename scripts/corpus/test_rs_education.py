@@ -154,6 +154,36 @@ class ChecksTest(unittest.TestCase):
         self.assertEqual(len(rs_education.law_differences("Javni poziv se objavljuje u decembru.",
                                                           "Јавни позив објављује се у децембру.")), 2)
 
+    def test_strict_law_differences(self):
+        # MH-372: an amending law compared with its gazette page keeping case and . , ; : ( ) /
+        adopted = "U članu 5. riječi: „Agencija za bankarstvo“ zamjenjuju se riječju: „Agencija“."
+        page = "У члану 5. ријечи: „Агенција за банкарство” замјењују се ријечју: „Агенција”."
+        self.assertEqual(rs_education.law_differences(adopted, page, strict=True), [])
+        self.assertEqual(rs_education.law_differences(adopted, page.replace("„Агенција”.", "„агенција”;")), [])
+        left = rs_education.law_differences(adopted, page.replace("„Агенција”.", "„агенција”;"), strict=True)
+        self.assertEqual(len(left), 1)
+        self.assertIn("Agencija . | gazette: agencija ;", left[0])
+        # a word the PDF splits at a line end, and a title in capitals ('Lj' from 'Љ'), are no difference
+        self.assertEqual(rs_education.law_differences("ZAKON O LJUDSKIM PRAVIMA naučno-nastavni",
+                                                      "ЗАКОН О ЉУДСКИМ ПРАВИМА научнонаставни", strict=True), [])
+
+    def test_strict_insertion_lookup_sees_case(self):
+        # MH-372: with 'strict', an inserted text must be in the gazette page with its case too
+        edit = {"op": "replace", "by": "54/19 čl. 1", "old": "u skladu sa zakonom", "new": "u skladu sa Zakonom o Agenciji"}
+        sources = {"54/19": ["riječi: „u skladu sa Zakonom o Agenciji“", "ријечи: „у складу са законом о Агенцији”"]}
+        self.assertEqual(rs_education.check_insertions([edit], sources), [])   # case folded
+        left = rs_education.check_insertions([edit], sources, strict={"54/19": sources["54/19"][1]})
+        self.assertEqual(len(left), 1)
+        self.assertIn("only with another case", left[0])
+        sources["54/19"][1] = "ријечи: „у складу са Законом о Агенцији”"
+        self.assertEqual(rs_education.check_insertions([edit], sources, strict={"54/19": sources["54/19"][1]}), [])
+        # a strict page that prints the law only in part: a text it does not hold is not reported again
+        self.assertEqual(rs_education.check_insertions([edit], sources, strict={"54/19": "ријечи: друго"}), [])
+
+    def test_case_squeeze(self):
+        self.assertEqual(rs_education.case_squeeze("„Agencija za ban-\nkarstvo“ ZAKONOM"), "Agencijazabankarstvozakonom")
+        self.assertEqual(rs_education.case_squeeze("ЉУДСКА Љиљана"), "ljudskaLjiljana")
+
     def test_gazette_differences_ignore_line_end_splits(self):
         articles = [{"article": "čl. 1", "heading": "Naslov", "paragraphs": ["(1) Naučno-nastavna zvanja."]}]
         self.assertEqual(rs_education.differences(articles, "Zakon", "Закон Наслов Члан 1. (1) Научнонаставна зва ња."), [])
