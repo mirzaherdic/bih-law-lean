@@ -230,6 +230,28 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Penal provisions: one norm per listed conduct (modality `prohibition`), with the fine range of the legal person in
   `fine_min_km` / `fine_max_km`; the responsible person's (or natural person's) range is a further norm on the paragraph
   that names it. A provision that applies only during a transitional period carries that period as a condition.
+- Banking and AML bylaws (MH-120) use the banking and AML addressees of MH-119 and the bylaw conventions of MH-70, MH-76
+  and MH-113. A bank's organ, committee or function follows the word: `bank (risk committee)`, `bank (head of internal
+  audit)`, `bank (general meeting; skupština)`, `bank employee (compliance function)`; likewise `obliged entity (senior
+  management; najviše rukovodstvo)`, `member of a bank's organ (nomination committee)`. They add `Agency's director`,
+  `Agency employee (ovlašteno lice)`, `applicant (podnosilac zahtjeva)`, `founder (applicant)`, `procurator (prokurista)`,
+  `independent valuer` (procjenitelj), `issuer of covered bonds`, and for the NPO Uputstvo `non-profit organisation
+  (neprofitna organizacija)`, `Standing Coordination Body (Stalni koordinacioni organ)`, `registration authority`, `ministry
+  (Ministarstvo pravde BiH)`; scope and entry-into-force articles may name `this Decision` / `this Pravilnik`. A table that
+  maps classes to numbers (risk weights by credit quality step, haircuts, conversion factors, minimum loss rates by days
+  past due, the large-exposure charge factors) is one norm on the paragraph that carries it (or one per row group), the
+  mapping written out in `action` and each number in `values` with the class last; formulas are one norm saying in words
+  what is computed. Value keys besides MH-119's: `risk_weight_percent` (`_min`, `_cqs_1` … `_cqs_6`, and other classes),
+  `conversion_factor_percent_<low|medium_low|medium|high>_risk`, `haircut_percent_…` (`haircut_percent_min_<collateral>` for
+  the credit-risk floors), `ecl_percent` (`_min`, `_max`, `_min_stage_1`, `_min_dpd_<from>_<to>`), `factor_percent_excess_<from>_<to>`,
+  `capital_charge_percent_days_<from>_<to>`, `pfe_factor_percent_…`, `specific_risk_percent_…`, `weight_percent_…` and
+  `assumed_rate_change_percent_…` (market risk bands and zones), `ratio_percent_min`, `multiplier`, `days_past_due_min` /
+  `days_past_due_max`, `count_per_year`, `count_per_month_min`, `count_per_year_max`, `period_days_max`, `period_months_max`,
+  `recovery_period_months`. A provision an amending decision inserts or changes from a later date (RS 70/26 and 103/26 from
+  31. 12. 2026) carries `applies_from` and a condition saying what applies until then; a changed number is the new one, the
+  old one under `<key>_until_2026_12_30`. A reference that names no existing provision is quoted and cited as printed, with a condition
+  "reference as printed: … (no such provision)". Paragraphs printed twice with one number (FBiH Odluka o superviziji čl. 24,
+  Uputstvo čl. 19) are cited on the article, with a condition naming the printed paragraph.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
