@@ -1,0 +1,23 @@
+{
+  "title": "Uputstvo o primjeni Pravilnika o načinu vođenja Registra testamenata i drugih nasljednopravnih poslova u Brčko distriktu Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Brčko distrikta BiH (issue number not found; adopted 26. 4. 2018)",
+  "source_urls": [
+    "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/78976"
+  ],
+  "fetched_at": "2026-12-16T21:48:13Z",
+  "consolidated": false,
+  "articles": 55,
+  "notes": [
+    "Instruction of the President of the Judicial Commission of Brčko District under Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine (corpus/brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine) čl. 128 and čl. 35 of the Pravilnik o načinu vođenja Registra testamenata … (13/18) (corpus/brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-…), 26 April 2018 (SuPK-668/18); in force on the day after publication in Službeni glasnik Brčko distrikta BiH (point 55). The PDF names no gazette number and none was found on a free official source.",
+    "Text: the Judicial Commission of Brčko District's PDF as posted on the judicial portal (https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/78976 'Uputstvo lat.pdf'; Cyrillic: 78982, download named in source_urls, read 2026-12-16; the Commission's list of bylaws is https://pkbd.pravosudje.ba/vstvfo/B/683/kategorije-vijesti/117642/117827/117828): the text as adopted and signed, with the Commission's letterhead, not a gazette page. The Commission posts a Latin and a Cyrillic version; the Latin one is taken (the Inheritance Act it implements is in corpus/ in Latin).",
+    "The instruction is divided into points ('1. …' to '55.'), not articles; each point is stored as the entry 'čl. N' (points_as_articles, as for the RS refund instruction, MH-395). Cite them as points: 'čl. 22' here is point 22. The titles 'I - RUČNO VOĐENJE REGISTRA' … 'VII - ELEKTRONSKO VOĐENJE REGISTRA' are recorded as 'part'; point 1 stands before the first of them.",
+    "The forms the instruction names (point 54: the books R1–R3 and the request and extract forms R1-JT, R1-PT, R2, R3, R1-A, R1-B, R2-A, R3-A, R4–R7, 'sastavni dio ovog Uputstva') are not in the posted PDF and are not ingested.",
+    "Kept as published: the preamble cites čl. 35 of the Pravilnik, whose čl. 36 provides for this instruction; point 39 writes 'Registra testamenta' and 'članu 16. Pravilnika' for the fee, which the Pravilnik sets in čl. 28; 'upustva' (point 52), 'distrika' (preamble).",
+    "Amendments: the Commission's list of bylaws (https://pkbd.pravosudje.ba/vstvfo/B/683/kategorije-vijesti/117642/117827/117828, read 2026-12-16) shows none; Službeni glasnik Brčko distrikta BiH has no free act lists, so a later amendment cannot be excluded.",
+    "Lines joined (a paragraph broken in the source): 'a komisija Brčko distrikta BiH' + 'u formi izvoda – obrazac R6, n'; the previous line + '13/18), predsjednik Pravosudne'; the previous line + 'Registar (Knjiga Registra, upi'; the previous line + 'Na toj stranici se upisuje kal'.",
+    "Corrected: 'R1“ -“Upisnik Ugovora o nasljeđivanju – R2“ -“Upisnik Sporazuma' → 'R1“\n-“Upisnik Ugovora o nasljeđivanju – R2“\n-“Upisnik Sporazuma' (three lines of a list that pdf_text.py joins into one; kept one item per line as printed).",
+    "Corrected: 'Obrazac R1- JT,' → 'Obrazac R1-JT,' (a form label broken at a line end after its hyphen; the Uputstvo writes 'R1-JT' everywhere else)."
+  ]
+}
