@@ -13,7 +13,7 @@ open BihLaw.Lint BihLaw.Lint.Generated
 /-- LINT-00065 (ref_to_deleted, probable): čl. 335 cites čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(brisano)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
 theorem lint_00065 : RefToDeleted Facts.RsZakonOStvarnimPravima.act
     { act := "rs/zakon-o-stvarnim-pravima", article := "čl. 335",
-      quote := "člana 331. ovoga zakona",
+      quote := "člana 331. ovog zakona",
       target := .article "rs/zakon-o-stvarnim-pravima" "čl. 331" } :=
   checkDeleted_sound (by decide +kernel)
 

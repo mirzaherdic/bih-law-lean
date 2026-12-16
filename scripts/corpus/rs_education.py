@@ -37,7 +37,10 @@ procurement.py): a gazette page that is a scan, read from its transcription ("tr
 pdf_text.py dropped as a running footer) is gone since MH-311 made that heuristic look only at the page's edge.
 MH-393 (RS Zakon o penzijskom i invalidskom osiguranju, entry in rs_pension.py): an amending law with no adopted text, whose
 inserted text is looked up in its gazette page alone ("gazette_only"); articles a Constitutional Court decision annulled as a
-whole, kept without paragraphs and recorded in meta.json 'repealed' ("annulled").
+whole, kept without paragraphs and recorded in meta.json 'repealed' ("annulled"). MH-404 (RS Zakon o stvarnim pravima, entry in
+rs_property.py): gazette pages in an old YU font, read as Latin ("decode": "yu_font", yu_font.py), several gazette pages
+in one PDF (fetched once per run), and an amending law compared letter by letter with a gazette page whose text layer
+spaces words into syllables ("compare_spaced").
 """
 import argparse
 import datetime as dt
@@ -515,15 +518,21 @@ def folder(act: dict) -> Path:
     return ROOT / "corpus" / "rs" / act["slug"]
 
 
+_fetched: dict[tuple[Path, str], bytes] = {}   # one download per file and run (MH-404: six gazette pages in one PDF)
+
+
 def fetch(act: dict, source: dict, offline: bool) -> bytes:
     path = folder(act) / "raw" / source["file"]
     if offline:
         return path.read_bytes()
+    if (path, source["url"]) in _fetched:
+        return _fetched[path, source["url"]]
     request = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=180) as response:
         raw = response.read()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(raw)
+    _fetched[path, source["url"]] = raw
     return raw
 
 
@@ -537,6 +546,9 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
         text = page["transcription"]
     elif page.get("decode") == "shifted_cyrillic":   # letters on shifted code points (RS 67/13, MH-302)
         from shifted_cyrillic import gazette_lines  # noqa: PLC0415
+        text = "\n".join(gazette_lines(fetch(act, page, offline)))
+    elif page.get("decode") == "yu_font":   # an old YU font, "Slu`beni", "^lan", read as Latin (RS 124/08, MH-404)
+        from yu_font import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
     else:
         text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
@@ -694,6 +706,15 @@ def law_differences(adopted: str, gazette: str, strict: bool = False) -> list[st
         if op != "equal" and (re.sub(r"\s", "", a) != re.sub(r"\s", "", b) if strict else squeeze(a) != squeeze(b)):
             out.append(f"… {' '.join(ours[max(0, i1 - 5):i1])}: {a or '∅'} | gazette: {b or '∅'}")
     return out
+
+
+def spaced_law_differences(adopted: str, gazette: str) -> list[str]:
+    """Differences between an amending law's adopted text and a gazette page whose text layer spaces words into syllables
+    ('За ко на', RS 95/11, MH-404): both are compared letter by letter, without whitespace, hyphens, quotation marks and
+    the marks . , ; : ( ) / (punctuation is not compared). A difference is printed with the letters before it."""
+    x, y = (re.sub(r"[.,;:()/]", "", squeeze(t)) for t in (adopted, gazette))
+    return [f"…{x[max(0, i1 - 30):i1]}[{x[i1:i2]}] | gazette: [{y[j1:j2]}]"
+            for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes() if op != "equal"]
 
 
 LABEL = re.compile(r"^(\(\d+\)|\d+\)|\d+\.|[a-zа-шђјљњћџ]\))\s+")
@@ -941,7 +962,9 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         sources[amendment["act"]] = [adopted]
         if amendment["act"] in act["gazette_pages"]:
             page = gazette_text(act, amendment["act"], offline)
-            left = law_differences(adopted, page) if amendment.get("compare") else []
+            # "compare_spaced": the page spaces words into syllables, so it is compared letter by letter (MH-404)
+            left = (law_differences(adopted, page) if amendment.get("compare") else
+                    spaced_law_differences(adopted, page) if amendment.get("compare_spaced") else [])
             if left:
                 raise SystemExit(f"{act['slug']}: the adopted text of {amendment['act']} differs from its gazette page:\n  "
                                  + "\n  ".join(left))

@@ -1346,7 +1346,7 @@ broken internal reference: 2
 
 reference to a deleted provision: 1
 
-- LINT-00065 (probable, reference to a deleted provision) čl. 335: “člana 331. ovoga zakona” → čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(brisano)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065`
+- LINT-00065 (probable, reference to a deleted provision) čl. 335: “člana 331. ovog zakona” → čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(brisano)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065`
 
 ### corpus/rs/zakon-o-zdravstvenoj-zastiti
 
