@@ -1,0 +1,192 @@
+{
+  "issue": "MH-354",
+  "host": {
+    "machine": "x86_64",
+    "cpus": 12
+  },
+  "tokens": "not available (no reliable per-session counter)",
+  "drift": [],
+  "cases": [
+    {
+      "id": "BIH-0075",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "GenuineConflictAt",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0075.lean",
+        "lines": 170,
+        "code_lines": 89,
+        "ok": true,
+        "wall_s": 1.49,
+        "peak_rss_mb": 361
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0075.lean",
+          "lines": 115,
+          "code_lines": 51,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0075CrossCheck.lean",
+          "lines": 127,
+          "code_lines": 49,
+          "ok": true,
+          "wall_s": 0.4,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Patterns/Bih0075.lean",
+          "lines": 163,
+          "code_lines": 85,
+          "ok": true,
+          "wall_s": 1.03,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0057",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "unsupported",
+      "certificate": "none (workaround breaks specialis)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0057.lean",
+        "lines": 85,
+        "code_lines": 34,
+        "ok": true,
+        "wall_s": 8.22,
+        "peak_rss_mb": 578
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0057.lean",
+          "lines": 170,
+          "code_lines": 76,
+          "ok": true,
+          "wall_s": 0.53,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0057CrossCheck.lean",
+          "lines": 208,
+          "code_lines": 88,
+          "ok": true,
+          "wall_s": 0.66,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0124",
+      "status": "certified",
+      "search": "threshold",
+      "expected": "found",
+      "certificate": "none (adapter takes duties only)",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0124.lean",
+        "lines": 77,
+        "code_lines": 26,
+        "ok": true,
+        "wall_s": 0.49,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0124.lean",
+          "lines": 144,
+          "code_lines": 47,
+          "ok": true,
+          "wall_s": 0.44,
+          "peak_rss_mb": 362
+        },
+        {
+          "file": "BihLaw/Findings/Bih0124CrossCheck.lean",
+          "lines": 165,
+          "code_lines": 57,
+          "ok": true,
+          "wall_s": 0.48,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0076",
+      "status": "certified",
+      "search": "finite",
+      "expected": "found",
+      "certificate": "GenuineConflictAt",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0076.lean",
+        "lines": 106,
+        "code_lines": 50,
+        "ok": true,
+        "wall_s": 0.52,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0076.lean",
+          "lines": 123,
+          "code_lines": 46,
+          "ok": true,
+          "wall_s": 0.38,
+          "peak_rss_mb": 361
+        },
+        {
+          "file": "BihLaw/Findings/Bih0076CrossCheck.lean",
+          "lines": 124,
+          "code_lines": 42,
+          "ok": true,
+          "wall_s": 0.41,
+          "peak_rss_mb": 361
+        }
+      ]
+    },
+    {
+      "id": "BIH-0015",
+      "status": "rejected",
+      "search": "finite",
+      "expected": "settled",
+      "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0015.lean",
+        "lines": 89,
+        "code_lines": 42,
+        "ok": true,
+        "wall_s": 0.44,
+        "peak_rss_mb": 362
+      },
+      "existing": [
+        {
+          "file": "BihLaw/Findings/Bih0015.lean",
+          "lines": 104,
+          "code_lines": 39,
+          "ok": true,
+          "wall_s": 0.44,
+          "peak_rss_mb": 362
+        }
+      ]
+    },
+    {
+      "id": "BIH-0084",
+      "status": "rejected",
+      "search": "threshold",
+      "expected": "settled",
+      "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "benchmark": {
+        "file": "BihLaw/Benchmark/Bih0084.lean",
+        "lines": 112,
+        "code_lines": 57,
+        "ok": true,
+        "wall_s": 0.62,
+        "peak_rss_mb": 362
+      },
+      "existing": []
+    }
+  ]
+}

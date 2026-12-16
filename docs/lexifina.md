@@ -176,3 +176,14 @@ rm -rf .lake && lake build      # builds BihLaw, Logic and LexifinaCompat on 4.1
 python3 scripts/audit/run.py
 python3 scripts/check_findings.py
 ```
+
+## Benchmark against existing findings (MH-354)
+
+`BihLaw/Benchmark/` re-encodes six findings (BIH-0075, 0057, 0124, 0076 certified; BIH-0015, 0084
+rejected) from the corpus text into the threshold grid and the finite-case search, without their
+existing modules, and states each search answer as a theorem. Sample in `scripts/benchmark/cases.json`,
+measurements by `scripts/benchmark/run.py`, results and the go/no-go in
+`documentation/benchmark/mh-354.md`: 3 of 4 known defects found (BIH-0057 unsupported: computed
+outcome), 2 certified through the adapters (BIH-0124 not: the adapters take duties only, MH-369), both
+rejected cases found as raw collisions and proved `Settled`. Go for the narrow MH-355 pilot on fee and
+threshold schedules under the rollout conditions listed there; no corpus-wide run.

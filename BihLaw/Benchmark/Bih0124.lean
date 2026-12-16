@@ -20,6 +20,12 @@ Kept explicit:
 * scope: a legal person of čl. 41 st. 1 (not an obliged entity of čl. 5, registered to sell goods,
   real estate or services in BiH) receiving one cash payment; the measure is the amount in fening.
   Linked transactions (st. 2) and loans (st. 4) are other situations of the same rule.
+* not encoded (found on comparison, after this module was committed): čl. 41 st. 5 (a real-estate
+  sale of 30.000 KM or more must be paid by bank transfer) and st. 8 (further cash limits the Council
+  of Ministers may set) take cases out of the *a contrario* permission; the first module keeps them
+  as exceptions. They do not touch the point found (a payment for a service), but a corpus run would
+  have to add them, and the grid has no place for a yes/no condition such as "real-estate sale" other
+  than as a 0/1 measure.
 * the **permission** is a reading: čl. 41 st. 1 only forbids amounts that "prelazi" 30.000 KM; that
   it allows receiving 30.000 KM is read *a contrario* (as the finding does). The grid cannot check
   that reading; it is written here as a third rule so that it can be searched.
