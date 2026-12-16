@@ -14,6 +14,7 @@ import BihLaw.Temporal
 import BihLaw.TemporalPilot
 import BihLaw.Collective
 import BihLaw.CollectiveDemo
+import BihLaw.Collective.Composition
 import BihLaw.Threshold
 import BihLaw.ThresholdDemo
 import BihLaw.Benchmark
