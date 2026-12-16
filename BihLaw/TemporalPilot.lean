@@ -1,4 +1,5 @@
 import BihLaw.Temporal
+import BihLaw.Validity.Generated.FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani
 
 /-!
 # BihLaw.TemporalPilot
@@ -8,7 +9,10 @@ kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka** of the Agencij
 (Službene novine Federacije BiH 100/25; `corpus/fbih/odluka-o-upravljanju-kreditnim-riziko…/`), and the
 decision of the same title it replaces (44/19, 37/20, 35/25), which is **not** in `corpus/`.
 
-What the texts give, and nothing more:
+The dates of 100/25 are not written here: `validityNew` is the `Validity` generated from its `meta.json`
+`validity` (MH-358) by `scripts/corpus/validity_lean.py` (MH-368), in
+`BihLaw/Validity/Generated/FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani.lean`. What the texts
+give, and nothing more:
 
 * published 31. 12. 2025: the act list of Službene novine FBiH (`meta.json` `published`, MH-118);
 * čl. 37: "Ova odluka stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije
@@ -53,15 +57,17 @@ def gap (S : Type) (what : String) : OpenTerm S :=
     decidedBy := "the gazette record of Službene novine FBiH 44/19 and that decision's final article",
     why := "source history incomplete: the replaced decision is not in corpus/" }
 
-/-- The 100/25 decision: every provision has these dates (no article sets its own). -/
-def validityNew (S : Type) : Validity S :=
-  { published := .known published
-      (.gazette "100/25" "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-118)"),
-    inForce := .known (published.addDays 8)
-      (.reckoned "čl. 37 'stupa na snagu osmog dana od dana objavljivanja': publication day plus eight"),
-    appliesFrom := .known appliesFrom (.text "čl. 37" "a primjenjuje se od 30.06.2026. godine"),
-    ends := .unrepealed
-      "act lists of Službene novine FBiH 2017–2026, Agencija za bankarstvo FBiH, read 2026-12-15 (MH-118, MH-321)" }
+/-- The 100/25 decision: every provision has these dates (no article sets its own, so the generated module
+has no provision group). Generated from `meta.json` `validity`. -/
+abbrev validityNew (S : Type) : Validity S :=
+  BihLaw.Validity.Generated.FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani.act S
+
+/-- The generated dates are the ones read above: published 31. 12. 2025, applied from 30. 6. 2026 by čl. 37,
+unrepealed. -/
+theorem validityNew_dates (S : Type) :
+    (validityNew S).published.date? = some published ∧ (validityNew S).appliesFrom.date? = some appliesFrom ∧
+      (validityNew S).ends.date? = none :=
+  ⟨rfl, rfl, rfl⟩
 
 /-- The replaced decision: only its end is known, from čl. 36 st. 3 of 100/25. -/
 def validityOld (S : Type) : Validity S :=
@@ -72,16 +78,20 @@ def validityOld (S : Type) : Validity S :=
       (.text "čl. 36 st. 3 and čl. 37 of 100/25" "Danom početka primjene ove odluke prestaje da važi …") }
 
 /-- The 100/25 decision's dates check: published ≤ in force, applied from a day before any end; and
-application does not start before entry into force (not retroactive). -/
+application does not start before entry into force (not retroactive). Proved in the generated module. -/
 theorem new_wellFormed (S : Type) :
-    (validityNew S).wellFormed = true ∧ (validityNew S).retroactive = false := by
-  simp only [validityNew, Validity.wellFormed, Validity.retroactive, Bound.date?, Ends.date?]
-  decide
+    (validityNew S).wellFormed = true ∧ (validityNew S).retroactive = false :=
+  ⟨BihLaw.Validity.Generated.FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani.act_wellFormed S,
+    BihLaw.Validity.Generated.FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani.act_not_retroactive S⟩
 
 /-- 'Osmog dana od dana objavljivanja' from 31. 12. 2025 is 8. 1. 2026, across the turn of the year;
 as `Norm.enacted` it would be `20260108`. -/
 theorem inForce_day : published.addDays 8 = ⟨2026, 1, 8⟩ ∧ (published.addDays 8).key = 20260108 := by
   decide
+
+/-- The generated entry into force is that day ('osmog dana od dana objavljivanja', čl. 37). -/
+theorem inForce_generated (S : Type) : (validityNew S).inForce.date? = some (published.addDays 8) :=
+  (BihLaw.Validity.Generated.FbihOdlukaOUpravljanjuKreditnimRizikomIUtvrdjivanjuOcekivani.act_inForce_reckoned S).symm
 
 theorem dates_valid : published.Valid ∧ appliesFrom.Valid ∧ (published.addDays 8).Valid := by decide
 
@@ -90,7 +100,7 @@ into force and application are different dates. -/
 theorem eve_in_force_not_applied {S : Type} (s : S) :
     (validityNew S).InForceAt s ⟨2026, 6, 29⟩ ∧ ¬ (validityNew S).AppliesAt s ⟨2026, 6, 29⟩ := by
   refine ⟨⟨?_, trivial⟩, fun ⟨h, _⟩ => ?_⟩
-  · show (published.addDays 8).key ≤ (⟨2026, 6, 29⟩ : Date).key
+  · show (⟨2026, 1, 8⟩ : Date).key ≤ (⟨2026, 6, 29⟩ : Date).key
     decide
   · have : ¬ appliesFrom.key ≤ (⟨2026, 6, 29⟩ : Date).key := by decide
     exact this h

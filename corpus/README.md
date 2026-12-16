@@ -341,6 +341,14 @@ day, that the words occur in the article named, that reckoned dates follow their
 applies_from < ends, and that each provision exists; it lists application before entry into force (retroactive) for
 review, and every unknown date.
 
+`python3 scripts/corpus/validity_lean.py` (MH-368) turns each act's `validity` into a Lean module,
+`BihLaw/Validity/Generated/<Act>.lean`: `act S` and one `groupN S` per `provisions` group, each a `Validity S` with
+the evidence as recorded (`text`, `reckoned` with its rule, article and words, `gazette` from `published`; an unknown
+date an `OpenTerm` with its `why` and `decided_by`; `unrepealed` with its check), and theorems that the known dates are
+calendar days, reckoned dates follow their rule, the dates are `wellFormed` and, unless `validity.py` lists it for
+review, not retroactive. It refuses to write while `validity.py` reports a problem. After changing a `validity`, run it
+and commit its output; CI runs `validity_lean.py --check`, which fails on a stale, missing or stray module.
+
 Dates that stay unknown (MH-358):
 
 - RS Одлука о израчунавању капитала банака (6/24) `applies_from`: čl. 149 names no day of application, though st. 3 and
