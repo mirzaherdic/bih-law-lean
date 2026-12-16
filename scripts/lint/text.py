@@ -62,6 +62,9 @@ GAZETTE_CHECKED = {
         "the gazette page of Službeni glasnik Republike Srpske 81/22 prints 'у року од годину дана дана ступања' "
         "(Cyrillic edition posted by JU OŠ 'Branko Radičević' Banja Luka, Wayback Machine snapshot of 7 October 2025, "
         "read in MH-259)",
+    ("rs/zakon-o-zdravstvenoj-zastiti", "čl. 203", "donosi donosi"):
+        "the gazette page of Službeni glasnik Republike Srpske 57/22 prints 'уз сагласност министра, доноси доноси Правилник "
+        "о поступку акредитације' (Health Insurance Fund of RS, '2022-057_Zakon-o-ZdrZastiti.pdf', read in MH-342)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):

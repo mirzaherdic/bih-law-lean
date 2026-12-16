@@ -466,16 +466,24 @@ def words(text: str) -> list[str]:
     return re.findall(r"\w+", as_latin(text).casefold())
 
 
+def strict_words(text: str) -> list[str]:
+    """Words keeping their case, and the punctuation marks . , ; : ( ) / as tokens of their own (the 'strict' comparison,
+    MH-342). A word in capitals is folded: the transliteration writes Cyrillic 'Љ', 'Њ' in capitals as 'Lj', 'Nj'
+    ('LjUDSKIM'), the Latin text 'LJ'."""
+    return [t.casefold() if t.replace("j", "J").isupper() else t
+            for t in re.findall(r"\w+|[.,;:()/]", as_latin(text))]
+
+
 def squeeze(text: str) -> str:
     """Latin, lower case, without whitespace, hyphens, dashes, quotation marks and the PDF's 'fi' ligature."""
     return re.sub(r"[\s\-–—­„“”\"']", "", as_latin(text).replace("ﬁ", "fi")).casefold()
 
 
-def act_words(articles: list[dict], title: str) -> tuple[list[str], list[str]]:
+def act_words(articles: list[dict], title: str, tokens=words) -> tuple[list[str], list[str]]:
     """The act's words in reading order (title, division titles, section titles, article titles, headings, text)
     and, for each word, the article it belongs to. A section title ("4. … / 1) …") is read where it changes, each
     level once."""
-    out, where, parts = words(title), [""] * len(words(title)), set()
+    out, where, parts = tokens(title), [""] * len(tokens(title)), set()
     section: list[str] = []
     for a in articles:
         text = ""
@@ -491,23 +499,26 @@ def act_words(articles: list[dict], title: str) -> tuple[list[str], list[str]]:
         section = levels
         number = a["article"].removeprefix("čl. ")
         text += f"{a.get('heading', '')} Član {number}. " + " ".join(a["paragraphs"])
-        w = words(text)
+        w = tokens(text)
         out += w
         where += [a["article"]] * len(w)
     return out, where
 
 
-def differences(articles: list[dict], title: str, gazette: str, everything: bool = False) -> list[str]:
+def differences(articles: list[dict], title: str, gazette: str, everything: bool = False,
+                strict: bool = False) -> list[str]:
     """Word differences between the articles and the gazette page; unless everything, those that vanish without
-    whitespace and hyphens (words the PDF splits or joins at line ends) are left out."""
-    ours, where = act_words(articles, title)
-    theirs = words(gazette)
+    whitespace and hyphens (words the PDF splits or joins at line ends) are left out. strict: case and the punctuation
+    marks of strict_words() count too (a word the PDF splits at a line end is still left out)."""
+    tokens = strict_words if strict else words
+    ours, where = act_words(articles, title.upper() if strict else title, tokens)   # the gazette prints titles in capitals
+    theirs = tokens(gazette)
     out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes():
         if op == "equal":
             continue
         a, b = " ".join(ours[i1:i2]), " ".join(theirs[j1:j2])
-        if not everything and squeeze(a) == squeeze(b):
+        if not everything and (re.sub(r"\s", "", a) == re.sub(r"\s", "", b) if strict else squeeze(a) == squeeze(b)):
             continue
         out.append(f"{where[min(i1, len(where) - 1)]}: {a or '∅'} | gazette: {b or '∅'}")
     return out
@@ -696,6 +707,11 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     left = differences(printed(articles), act["title"], gazette)
     if left:
         raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page:\n  " + "\n  ".join(left))
+    # "strict": compared again with case and punctuation (RS Zakon o zdravstvenoj zaštiti, MH-342)
+    left = differences(printed(articles), act["title"], gazette, strict=True) if act.get("strict") else []
+    if left:
+        raise SystemExit(f"{act['slug']}: the adopted text differs from the gazette page in case or punctuation:\n  "
+                         + "\n  ".join(left))
 
     edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
     edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
