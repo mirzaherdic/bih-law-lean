@@ -288,6 +288,26 @@ formalizations made independently** both prove it.
   or a complying conduct in the situation, the finding goes back to `candidate` or becomes `rejected` (with that
   theorem, `¬ DeadRule`/`¬ ImpossibleDuty`, where it is proved).
 
+**Definition defects (MH-363).** The same steps, with the claim taken from the finding's `defect` (`term`,
+`definition_norms`, `failure`, `why`, `reading`; `cross_check_issue.py` prints them) and the predicate of its
+`failure` instead of `GenuineConflict`.
+
+- *What the second session formalizes blind*: from the quotes of `definition_norms` and the articles in `corpus/`,
+  every definition of the term in its scope and of the terms they use in that scope (it looks for definitions the
+  claim does not list: a third definition of the term in the same scope belongs in the set), the scope of each, the
+  thing type, and the reading the claim states. It proves `defect : DefinitionUnsatisfiable D` or
+  `defect : DefinitionIndeterminate D` in `BihLaw/Findings/<Id>CrossCheck.lean`.
+- *What must agree*: the same definitions in the set (no definition of the scope left out or added), the same
+  scope for each, the same meaning of each definition (the same conditions, 'i' against 'ili', the same words read
+  as defined terms and as facts), the **same reading**, and the same failure. A witness thing of one module must
+  be a case where the other's definitions fail too (for `unsatisfiable`, the other's proof on that thing; for
+  `indeterminate`, the two meanings differ there in both).
+- *Outcome*: as for conflicts. If either module shows a meaning that satisfies the set (`¬ DefinitionUnsatisfiable`)
+  or that the set is `Determined`, the finding goes back to `candidate` or is `rejected` with that theorem. If the
+  two modules prove the failure on **different readings**, or one session finds the claim's reading not the act's
+  (the act itself points to another, as the pilot found for čl. 5 st. 2 of the ZJN), the finding stays a
+  `candidate` with both readings in `explanation`: a difference of reading is never resolved by certifying.
+
 The twelve findings certified before this rule (MH-260) were cross-checked in MH-265, MH-266 and
 MH-267 (ten certified, BIH-0022 and BIH-0029 back to candidate); the transitional `UNCHECKED` list
 of `scripts/check_findings.py` was removed with the last of them.
@@ -392,11 +412,11 @@ How they are recorded (`scripts/check_findings.py` enforces it):
 | `gap` | `domain` (what the act says it governs), `domain_norm` (where it says so), `situation` (a case of the domain with no outcome), `searched` (every provision and act read for an outcome, the subsidiary ones included), `not_discretion` (why it is neither silence, a discretion nor covered by a residual rule) |
 | `dead_rule` | `rule_norm`, `condition` (verbatim in its quote), `why_unsatisfiable` |
 | `impossible_duty` | `duty_norm`, `situation` (a case in its scope: the scope is not empty), `why_impossible` |
-| `definition_defect` | `term` (verbatim in one of the definitions' quotes), `definition_norms` (a list), `failure` (`unsatisfiable` or `indeterminate`), `why` |
+| `definition_defect` | `term` (verbatim in one of the definitions' quotes), `definition_norms` (a list), `failure` (`unsatisfiable` or `indeterminate`), `why`, `reading` (the reading the failure rests on: which definition each ambiguous use takes, and for `indeterminate` why the act does not pick one meaning, the least included) |
 | `inverted_rule` | `purpose_norm`, `purpose` (verbatim in its quote), `rule_norm`, `situation`, `why_inverted` |
 
-- **Proof predicates (MH-357).** `dead_rule` and `impossible_duty` can be proved and certified like conflicts;
-  `gap`, `definition_defect` and `inverted_rule` are still **candidate only** (no `lean`, never `certified`, and
+- **Proof predicates (MH-357, MH-363).** `dead_rule`, `impossible_duty` and `definition_defect` can be proved and
+  certified like conflicts; `gap` and `inverted_rule` are still **candidate only** (no `lean`, never `certified`, and
   `scripts/cross_check_issue.py` refuses them). A kind becomes certifiable only when (1) its predicate is defined in
   `BihLaw/` with fictional positive and repaired controls, (2) "Cross-check" below describes what the second session
   formalizes blind and what must agree, and (3) it is added to `PROOF_PREDICATE` in `scripts/check_findings.py`.
@@ -428,6 +448,36 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
+- **Formalizing a definition defect** (`BihLaw/Definitions.lean`, MH-363): one module per finding
+  (`BihLaw/Findings/<Id>.lean`). Write the definitions of the term **in its scope**, and of every term they use that
+  is defined in the same scope, as a `DefinitionSet`: one `Definition` per definition (its `Source`, the scope
+  words and its own words verbatim, and its `meaning` given the meanings of all terms), several for one term where
+  the act defines it more than once in that scope. Words the set does not define (facts, terms of another act or
+  scope) are fields of the thing type, never terms (`defined`). Then prove `defect : DefinitionUnsatisfiable D`
+  (`failure: unsatisfiable`, Lexifina's `Logic.Paradox`: no meaning satisfies the definitions; `unsatisfiable_of`,
+  usually on one thing, the witness) or `defect : DefinitionIndeterminate D` (`failure: indeterminate`,
+  `Logic.Circular`: two meanings satisfy them and differ; `indeterminate_of`, two meanings and the thing they differ
+  on); `check_findings.py` requires the theorem to conclude the predicate of the finding's `failure`.
+  - **The reading.** Every choice the text leaves to the reader goes into the set's `readings` (`Reading`: the words
+    verbatim, their source, the reading taken, why) and the finding's `defect.reading`, as an open term goes into
+    `open_terms`. Where the text allows more than one reading (which definition "ugovorni organ u smislu ovog
+    zakona" takes in čl. 5 st. 2), write the set as a function of an inductive type with one constructor per reading
+    and let the theorem name the one it rests on (`DefinitionUnsatisfiable (sector .whole)`). Prove the other
+    reading's result too where it helps (`Determined`, as the pilot's repaired reading): the reader sees what the
+    finding depends on.
+  - **Indeterminate needs more than a circle.** A chain built step by step ("supervised by a public body") is
+    satisfied by many meanings, and its **least** meaning (`LeastMeaning`) is the usual, inductive reading: such a
+    circle is harmless unless `reading` says why the act cannot mean the least one (it would leave the term empty
+    where the act plainly applies it, as in fixture BIH-9004). Where no least meaning exists (`NoLeastMeaning`,
+    mutual exclusion), say so and prove it.
+  - Definitions that rest on an open term cannot be written here (meanings are `Bool`, and an open term may not
+    be decided); such a candidate stays a candidate. Reject a candidate with a theorem where you can:
+    `¬ DefinitionUnsatisfiable D` (`not_unsatisfiable_of_satisfied`, a meaning that satisfies them) or
+    `¬ DefinitionIndeterminate D` (`not_indeterminate_of_determined`).
+  - `BihLaw/DefinitionsDemo.lean` proves fixture BIH-9004 (household and family member, indeterminate), two
+    definitions of one term in one scope (unsatisfiable), the MH-349 circle through a negation on the reading that
+    makes it a paradox, and the supervision circle with its least meaning; the repaired sets and the other reading
+    are proved not to fail, and `scripts/audit/test_audit.py` shows the failure proofs do not compile on them.
 - `scripts/schema/fixtures/defect_kinds.json` has one fictional finding of each kind;
   `scripts/schema/test_findings_schema.py` shows each passes and that a missing scope or evidence field fails.
 - **Definition circles** (MH-349): `python3 scripts/corpus/definitions.py [ACT_DIR …]` lists a domain's definitions
@@ -437,8 +487,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   `harmless_recursion?`, `needs_interpretation`) are questions for a reader: a circle is a `definition_defect` only
   after reading the whole act, and most are harmless (a tenderer submits a tender, a tender is what a tenderer
   submits). Record one only when the failure survives the reading the act itself suggests, and say which reading
-  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the proposed proof shape
-  (`Logic.Paradox`, `Logic.Circular`, `Defs.Determined` for the repaired reading): `BihLaw/DefinitionsDemo.lean`.
+  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the proof shape: "Formalizing
+  a definition defect" above.
 
 ## Four separate axes
 
@@ -449,7 +499,7 @@ A finding is described along four axes that do not imply each other:
    formalizations, `lean.cross_check`); `rejected` (with the reason, a `Settled` theorem where possible). Only kinds
    with a proof predicate get past `candidate`.
 3. **Interpretation**: what the result rests on that the text leaves to someone: `open_terms` (a body decides the
-   term), and readings the text leaves open, written in `explanation`. A certified conflict that rests on an open
+   term), a definition defect's `defect.reading`, and readings the text leaves open, written in `explanation`. A certified conflict that rests on an open
    term is a conflict only if the body determines the term so.
 4. **Human legal review**: `legal_review` (`reviewer`, `date` `YYYY-MM-DD`, `verdict` `agrees`/`disagrees`/`unsure`,
    `note`), set only by a lawyer who has read the finding, never by an agent session. Certified means proved twice

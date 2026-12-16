@@ -5,7 +5,7 @@
   queue.py add --title "Cross-check: BIH-0007, BIH-0008" --body-file /tmp/body.md
 
 The body gives each finding's one-sentence claim (its title), for a defect kind with a proof predicate
-(`dead_rule`, `impossible_duty`, MH-357) the claim's fields from `defect` and the predicate to prove, and the
+(`dead_rule`, `impossible_duty`, MH-357; `definition_defect`, MH-363, with the reading it rests on) the claim's fields from `defect` and the predicate to prove, and the
 articles it cites, with their corpus folders. It leaves out the explanation and the first Lean module on
 purpose: the cross-check session writes its own formalization without seeing them.
 """
@@ -38,7 +38,9 @@ def folder(jurisdiction: str, act: str, dirs: dict[tuple[str, str], str]) -> str
 GOAL = {"duty_conflict": "the conflict (`conflict : GenuineConflict a b`)",
         "permission_conflict": "the conflict (`conflict : GenuineConflict a b`)",
         "dead_rule": "the dead rule (`defect : DeadRule n`)",
-        "impossible_duty": "the impossible duty (`defect : ImpossibleDuty n`)"}
+        "impossible_duty": "the impossible duty (`defect : ImpossibleDuty n`)",
+        "definition_defect": "the definition defect on the stated reading (`defect : DefinitionUnsatisfiable D` or "
+                             "`defect : DefinitionIndeterminate D`, as the failure says)"}
 
 
 def claim_lines(f: dict) -> list[str]:
@@ -56,7 +58,7 @@ def body(ids: list[str], findings: dict | None = None) -> str:
     dirs = corpus_dirs()
     out = ["Second, independent formalization of the findings below (`docs/method.md`, \"Cross-check\"). "
            "A finding is `certified` only when two formalizations made independently both prove it (the conflict, "
-           "or for a dead rule or an impossible duty the defect).", "",
+           "or for a dead rule, an impossible duty or a definition defect the defect).", "",
            "**Do not open the first formalization before your own builds**: not `BihLaw/Findings/<Id>.lean`, not "
            "the finding's `explanation` or `explanation_bs` in `findings/findings.json`, not its entry in "
            "`FINDINGS.md`, and not the PR or `docs/progress.md` line of the issue that proved it. Work from the "
@@ -77,12 +79,13 @@ def body(ids: list[str], findings: dict | None = None) -> str:
     out += ["### Steps", "",
             "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
             "`BihLaw.Findings.<Id>CrossCheck`, imported from `BihLaw/Findings.lean`) following \"Formalizing a "
-            "candidate\" in `docs/method.md` (for a dead rule or an impossible duty also \"Defects other than "
-            "conflicts\"), and prove what each finding's \"Prove\" line says. Commit it before step 2.",
+            "candidate\" in `docs/method.md` (for a dead rule, an impossible duty or a definition defect also "
+            "\"Defects other than conflicts\"), and prove what each finding's \"Prove\" line says. Commit it before step 2.",
             "2. Only then open the first module and the explanation, and compare: both must prove it, and their "
             "`applies` must cover the same legal conditions (for an impossible duty also the same compliance "
-            "condition and witness situation class; `docs/method.md` \"Cross-check\"). Write every difference in "
-            "the finding's `explanation`.",
+            "condition and witness situation class; for a definition defect the same definitions, scope and "
+            "reading, and the same failure; `docs/method.md` \"Cross-check\"). Write every difference in the "
+            "finding's `explanation`.",
             "3. If both prove it and no condition one of them leaves out removes it: set "
             "`lean.cross_check` (`module`, `theorem`, `issue`) and status `certified`. Otherwise set it back to "
             "`candidate` (doubt written in `explanation`) or `rejected` with the reason.",

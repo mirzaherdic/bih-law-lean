@@ -7,6 +7,7 @@ import BihLaw.Findings
 import BihLaw.Lint
 import BihLaw.Search
 import BihLaw.SearchDemo
+import BihLaw.Definitions
 import BihLaw.DefinitionsDemo
 import BihLaw.Patterns
 import BihLaw.Temporal

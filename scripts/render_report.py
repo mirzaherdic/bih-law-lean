@@ -16,7 +16,8 @@ DEFECT_LABELS = {
             ("searched", "Provisions read"), ("not_discretion", "Why not silence or a discretion")],
     "dead_rule": [("condition", "Condition no situation meets"), ("rule_norm", "in"), ("why_unsatisfiable", "Why")],
     "impossible_duty": [("duty_norm", "Duty"), ("situation", "Situation in its scope"), ("why_impossible", "Why it cannot be met")],
-    "definition_defect": [("term", "Term"), ("definition_norms", "defined in"), ("failure", "Failure"), ("why", "Why")],
+    "definition_defect": [("term", "Term"), ("definition_norms", "defined in"), ("failure", "Failure"), ("why", "Why"),
+                          ("reading", "Reading it rests on")],
     "inverted_rule": [("purpose", "Stated purpose"), ("purpose_norm", "in"), ("rule_norm", "Rule"),
                       ("situation", "Situation"), ("why_inverted", "Why it works against the purpose")],
 }
@@ -78,7 +79,7 @@ def render(findings: list[dict]) -> str:
            "It is not legal advice: check each citation and quote against the official gazette.", "",
            "Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead "
            "rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven "
-           "once, certified, rejected; conflicts, dead rules and impossible duties can be certified so far); the **interpretation** it rests on (open "
+           "once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open "
            "terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has "
            "reviewed the finding. Certified does not mean reviewed.", ""]
     status = Counter(f["status"] for f in findings)

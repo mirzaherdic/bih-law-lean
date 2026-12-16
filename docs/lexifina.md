@@ -138,10 +138,12 @@ each cycle after the schemes of `Logic/Schemes/Definitions.lean` (`restriction`,
 `documentation/definitions/mh-349-pilot.md`.
 
 `Logic.Schemes.Definitions` is vendored unchanged (it imports only `Logic.Kernel.Law` and builds on 4.15.0).
-`BihLaw/DefinitionsDemo.lean` (fictional) shows the proposed proof shape for a BiH circle: the definitions as a
-`Logic.Defs`, a `Logic.Paradox` (no meaning) or `Logic.Circular` (several meanings) on a witness, and, as the
-negative control, `Defs.Determined` for the repaired reading. No finding uses it; `definition_defect` has no proof
-predicate yet (`docs/method.md` "Defects other than conflicts").
+`BihLaw/Definitions.lean` (MH-363) makes this the proof predicate of `definition_defect`: a `DefinitionSet` of
+sourced, quoted definitions (several per term allowed) turned into one `Logic.Defs` (`toDefs`, `satisfied_iff`),
+`DefinitionUnsatisfiable` (a `Logic.Paradox`), `DefinitionIndeterminate` (a `Logic.Circular`), the reading each
+result rests on (`Reading`), and the inductive reading (`LeastMeaning`, `NoLeastMeaning`), which upstream does not
+model. `BihLaw/DefinitionsDemo.lean` (fictional) holds the controls, with `Defs.Determined` for each repaired set or
+other reading (`docs/method.md` "Defects other than conflicts").
 
 ## Joint compliance (MH-352)
 
