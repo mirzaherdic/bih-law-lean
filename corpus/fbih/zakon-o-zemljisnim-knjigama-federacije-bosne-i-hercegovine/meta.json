@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/37bos.htm",
+    "https://fbihvlada.gov.ba/bs/33-zakon-o-dopuni-zakona-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11hrv.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/37hrv.htm",
+    "https://fbihvlada.gov.ba/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2022-godini"
+  ],
+  "fetched_at": "2026-12-16T18:30:36Z",
+  "consolidated": false,
+  "articles": 95,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 19/03 (13 May 2003, from the act list); in force on the eighth day after publication and applied six months after its entry into force (čl. 95). The High Representative had imposed a law of the same title by decision, 58/02 (19 November 2002); 19/03 is the Parliament's law, and the amending acts cite the law as '19/03' only. It governs keeping, maintaining and establishing land registers and the registration of real property and rights in them (čl. 1).",
+    "Text: the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm, Bosnian), its copy of the law as published, not a gazette page; the Croatian page (11hrv.htm) was used only for the title of čl. 78, whose 'P' the Bosnian page drops ('ravo na izvode …').",
+    "Not an official consolidated text: 19/03 with two amending acts applied by scripts/corpus/property.py (amend.py, 3 edits): the Zakon o izmjenama i dopunama Zakona o zemljišnim knjigama Federacije Bosne i Hercegovine, 54/04 (16 October 2004; register 2004/zakoni/37bos.htm; in force on the day after publication, its čl. 3), and the Zakon o dopuni Zakona o zemljišnim knjigama Federacije Bosne i Hercegovine, 61/22 (3 August 2022; House of Representatives 26 July 2022, House of Peoples 28 July 2022; the Government's newer register, item 33 of 2022, /bs/33-zakon-o-dopuni-…; in force on the eighth day after publication, its čl. 2).",
+    "Readings: 54/04 čl. 1 replaces 'godinu dana' 'in the second line' of čl. 84 st. 1, the only place the words stand there ('u roku od godinu dana' becomes 'u roku od dvije godine'). 54/04 čl. 2 replaces the full stop at the end of the first sentence of čl. 93 with a comma and adds its words, so the sentence ends '… ovog Zakona.' (capital 'Z' as printed). 61/22 čl. 1 adds st. (3) to čl. 88, taken as quoted, with the full stop inside the closing quotation mark.",
+    "The act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --match 'STVARNIM PRAVIMA' --match NASLJE --match 'ZEMLJISNIM KNJIGAMA', read 2026-12-16, MH-135) list 58/02, 19/03, 54/04 and 61/22 and no other act amending this law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "Kept as published: words split at a line end with a hyphen and a space ('zemljišno- knjižni', 'zem- ljišta', 're- ferent', 'utvrđiva- njem'), as the register prints them: whether each is one word or a compound with a hyphen was not decided here.",
+    "Extracted line 'ravo na izvode zemljišnoknjižnih uložaka' replaced by 'Pravo na izvode zemljišnoknjižnih uložaka' (1×).",
+    "Article titles printed on the line of the first paragraph taken onto a line of their own: 'Član 69.'.",
+    "Lines that the source breaks inside a paragraph and that start no list item joined to the line above with a space (1×): čl. 3 ' se zahtjev temelji.' + 'To mogu biti:'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 54/04 čl. 1: replace čl. 84; 54/04 čl. 2: replace čl. 93; 61/22 čl. 1: insert_paragraph čl. 88."
+  ],
+  "published": {
+    "issue": "19/03",
+    "date": "2003-05-13",
+    "source": "act list of Službene novine FBiH 19/03 on sluzbenilist.ba (gazette_toc.py, MH-135)"
+  }
+}
