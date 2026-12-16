@@ -1,0 +1,232 @@
+[
+ {
+  "op": "replace",
+  "by": "25/17 čl. 1",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "old": "upisani na dodiplomski i postdiplomski",
+  "new": "upisani na postdiplomski"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "25/17 čl. 1",
+  "article": "čl. 43",
+  "paragraph": 3,
+  "expect": "(3) Prava i obaveze završetka studija",
+  "text": "(3) Prava i obaveze završetka studija po ovom članu ograničava se na 31.12.2018.godine"
+ },
+ {
+  "op": "replace",
+  "by": "25/17 čl. 2",
+  "article": "čl. 43a",
+  "paragraph": 1,
+  "old": "najkasnije do 31.12.2017. godine",
+  "new": "najkasnije do 31.12.2018. godine"
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "old": "f) Visoka zdravstvena škola (osnovana kao Viša medicinska škola Odlukom Skupštine USK broj 01-1-87/98 od 9. jula 1998 a preimenovana u Visoku zdravstvenu školu uz saglasnost Kantonalnog ministarstva obrazovanja, nauke, kulture i sporta broj: 10-05-8923- UP-1-2/06 od 18. oktobra 2006)",
+  "new": "f) Fakultet zdravstvenih studija Univerziteta u Bihaću."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/25 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "expect": "(2) Upravni odbor Univerziteta ima devet članova",
+  "text": "(2) Upravni odbor Univerziteta ima devet članova i to pet koje imenuje Vlada Unsko-sanskog kantona u javnoj i transparentnoj konkursnoj proceduri i četiri iz reda akademske zajednice koje u javnoj i transparentnoj konkursnoj proceduri imenuje Senat Univerziteta u Bihaću."
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "old": "u Bihaću vrši osnivač.",
+  "new": "u Bihaću vrši Vlada Unsko-sanskog kantona."
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 3",
+  "article": "čl. 18",
+  "expect": "(1) Osnivač, odnosno Senat",
+  "paragraphs": [
+   "(1) Vlada, odnosno Senat mogu razriješiti člana Upravnog odbora kojeg su imenovali i prije isteka mandata u skladu sa ovim Zakonom i Statutom, a posebno iz sljedećih razloga:\na) na njegov lični zahtjev;\nb) ako utvrdi da je odgovoran za neuspješan ili nezakonit rad Univerziteta;\nc) ukoliko utvrdi da ima lične ili druge interese koji su u suprotnosti sa interesima Univerziteta (sukob interesa);\nd) ako svojim radom povrijedi ugled dužnosti koju obavlja;\ne) ukoliko zbog odsutnosti ili spriječenosti ne obavlja dužnost člana Upravnog odbora u periodu dužem od tri mjeseca i\nf) u drugim slučajevima utvrđenim zakonom, osnivačkim aktom i drugim propisima.",
+   "(2) Razrješenje člana Upravnog odbora bliže se uređuje odlukom Vlade o utvrđivanju postupka imenovanja članova upravnog odbora Univerziteta u Bihaću koje imenuje Vlada, odnosno Statutom."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/25 čl. 4",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "expect": "(1) Upravni odbor obavlja poslove",
+  "text": "(1) Upravni odbor obavlja poslove utvrđene Zakonom i Statutom, a posebno:\na) daje mišljenje o Statutu Univerziteta u Bihaću;\nb) donosi pravilnik o unutrašnjoj organizaciji i sistematizaciji radnih mjesta, na prijedlog rektora, po prethodno pribavljenom mišljenju sindikata visokog obrazovanja;\nc) utvrđuje planove finansiranja i razvoja;\nd) donosi godišnji program rada Univerziteta, na prijedlog Senata;\ne) donosi finansijski plan i usvaja godišnji obračun;\nf) usmjerava, kontrolira i ocjenjuje rad rektora u domenu finansijskog poslovanja;\ng) odlučuje o korištenju sredstava preko iznosa utvrđenog Statutom;\nh) odlučuje o prigovoru zaposlenih na odluke tijela Univerziteta koji su u prvom stepenu odlučivali o pravima, obavezama i odgovornostima zaposlenih iz radnog odnosa;\ni) podnosi osnivaču najmanje jedanput godišnje izvještaj o poslovanju Univerziteta;\nj) donosi odluku o formiranju i ukidanju organizacionih jedinica na prijedlog Senata;\nk) daje prethodnu saglasnost na izbor dekana i rektora;\nl) vrši i druge poslove u skladu sa Zakonom i Statutom."
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 5",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "Zakonom o visokom obrazovanju („Službeni glasnik Unsko-sanskog kantona“, broj: 8/09)",
+  "new": "Zakonom o visokom obrazovanju na području Unsko-sanskog kantona („Službeni glasnik Unsko-sanskog kantona“, broj 26/24)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "19/25 čl. 6",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "expect": "(1) Senat Univerziteta odlučuje",
+  "text": "(1) Senat Univerziteta odlučuje o svim akademskim i stručnim pitanjima, a posebno:\na) odlučuje o pitanjima nastavne, naučne, umjetničke i stručne djelatnosti Univerziteta;\nb) donosi Statut Univerziteta u skladu sa zakonom;\nc) donosi opće akte u skladu sa zakonom i Statutom;\nd) donosi na prijedlog naučno-nastavnog vijeća, odnosno umjetničko-naučno-nastavnog vijeća za studijske programe prvog, drugog, trećeg ciklusa studija, integrisane studijske programe I i II ciklusa, programe cjeloživotnog i neclikličnog obrazovanja, kratkim studijskim programima, ljetne/zimske škole te interdiciplinarne programe;\ne) donosi pravila studiranja;\nf) imenuje članove Upravnog odbora iz reda predstavnika Univerziteta;\ng) bira i razrješava rektora;\nh) objavljuje konkurs za izbor nastavnika i saradnika i vrši izbor akademskog i naučno-istraživačkog osoblja na prijedlog nastavno-naučnog i nastavno-umjetničkog vijeća organizacione jedinice;\ni) imenuje komisije u postupku sticanja doktorata nauka;\nj) usvaja izvještaje u postupku sticanja naučnog zvanja doktora nauka;\nk) dodjeljuje počasna zvanja profesor emeritus te počasni doktor nauka;\nl) predlaže Ministarstvu broj studenata za upis u prvu godinu studija svih ciklusa studija;\nm) donosi Etički kodeks studenata, nastavnog i nenastavog osoblja;\nn) daje prijedlog Upravnom odboru za osnivanje i ukidanje fakulteta i drugih organizacionih jedinica na Univerzitetu na osnovu ovog Zakona, Zakona o visokom obrazovanju i Statuta;\no) razmatra prijedloge članica o realizaciji studija u saradnji sa drugim visokoškolskim ustanovama koje mogu imati za rezultat izdavanje dvojnih ili zajedničkih diploma."
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 7",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "za to zvanje na Univerzitetu.",
+  "new": "za to zvanje na Univerzitetu"
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 7",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "za to zvanje na Univerzitetu",
+  "new": "za to zvanje na Univerzitetu koji je u radnom odnosu sa punim radnim vremenom na Univerzitetu."
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 8",
+  "article": "čl. 26",
+  "expect": "Rektor obavlja poslove",
+  "paragraphs": [
+   "Rektor obavlja poslove utvrđene Zakonom o visokom obrazovanju i Statutom, a naročito:\na) zastupa i predstavlja Univerzitet;\nb) organizira i rukovodi radom Univerziteta i odgovoran je za zakonitost rada;\nc) donosi pojedinačne akte u skladu sa zakonom i Statutom;\nd) predlaže opće akte u skladu sa zakonom i Statutom;\ne) predlaže organima Univerziteta mjere za unapređenje rada;\nf) predlaže Upravnom odboru mjere za efikasno i zakonito obavljanje djelatnosti Univerziteta;\ng) predlaže osnove planova rada i razvoja Univerziteta Upravnom odboru;\nh) predlaže Upravnom odboru pravilnik o radu sa organizacijom i sistematizacijom radnih mjesta u skladu sa zakonom;\ni) imenuje i razrješava prorektore;\nj) izvršava odluke Upravnog odbora i drugih organa Univerziteta;\nk) odlučuje o korištenju sredstava do iznosa utvrđenog Statutom;\nl) odlučuje o pravima, obavezama i odgovornostima radnika iz radnog odnosa;\nm) odlučuje o radnom statusu akademskog osoblja na prijedlog naučno-nastavnog vijeća organizacione jedinice;\nn) podnosi Upravnom odboru izvještaj o finansijskom poslovanju Univerziteta;\no) izvršava finansijski plan;\np) učestvuje u radu Rektorske konferencije Bosne i Hercegovine;\nr) obavlja i druge poslove u skladu sa zakonom i Statutom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 8",
+  "article": "čl. 26",
+  "field": "heading",
+  "old": "(Djelokrug)",
+  "new": "(Nadležnosti rektora)"
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 9",
+  "article": "čl. 27",
+  "expect": "(1) Rektor je odgovoran",
+  "paragraphs": [
+   "(1) Rektor za svoj rad u domenu akademskih pitanja odgovara Senatu.",
+   "(2) Rektor za svoj rad u domenu poslovanja odgovara Upravnom odboru, u skladu sa odredbama Zakona o visokom obrazovanju koje se odnose na odgovornost za poslovanje visokoškolske ustanove.",
+   "(3) Rektor jednom godišnje podnosi Senatu izvještaj o svom radu u domenu akademskih pitanja početkom akademske godine za prethodnu akademsku godinu, a Upravnom odboru izvještaj o radu i poslovanju početkom kalendarske godine za prethodnu godinu."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 9",
+  "article": "čl. 27",
+  "field": "heading",
+  "old": "(Odgovornost)",
+  "new": "(Odgovornost rektora)"
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 10",
+  "article": "čl. 28",
+  "paragraph": 2,
+  "old": "može dati osnivač, jedna trećina",
+  "new": "može dati osnivač, Ministarstvo obrazovanja, nauke, kulture i sporta, jedna trećina"
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 11",
+  "article": "čl. 30",
+  "expect": "(1) Rektoru u radu pomažu prorektori",
+  "paragraphs": [
+   "(1) Rektoru u radu pomažu prorektori, koje imenuje i razrješava rektor.",
+   "(2) Broj, uslovi imenovanja i razrješenja i ovlaštenja prorektora bliže se uređuju Statutom.",
+   "(3) Prorektori ne mogu biti birani ili imenovani u organima izvršne i zakonodavne vlasti, gradskim i općinskim vijećima, u organima političkih stranaka i sindikalnim organizacijama za vrijeme trajanja mandata.",
+   "(4) Prorektori u toku mandata ne mogu vršiti funkciju dekana / direktora ili prodekana organizacione jedinice, kao ni člana Upravnog odbora.",
+   "(5) Mandat prorektora vezan je za mandat rektora."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 11",
+  "article": "čl. 30",
+  "field": "heading",
+  "old": "(Porektori)",
+  "new": "(Prorektori)"
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 12",
+  "article": "čl. 32",
+  "expect": "(1) Nastavno-naučno, odnosno",
+  "paragraphs": [
+   "(1) Stručni organ fakulteta, odnosno umjetničke akademije je nastavno-naučno vijeće, odnosno nastavno-umjetničko vijeće (u daljnjem tekstu: vijeće).",
+   "(2) Vijeće čine svi nastavnici i saradnici koji su sa punim radnim vremenom zaposleni na Univerzitetu i koji učestvuju u naučno-nastavnom procesu organizacione jedinice. U sastavu vijeća mora biti najmanje 15% članova iz reda studenata – predstavnika studenata, sa svih ciklusa studija koji se organiziraju na organizacionoj jedinici.",
+   "(3) Članovi vijeća iz reda studenata biraju se neposredno na organizacionoj jedinici, iz reda najuspješnijih studenata, vodeći računa o ravnomjernoj zastupljenosti svih godina i ciklusa studija.",
+   "(4) Statutom će se propisati način i postupak izbora članova vijeća iz reda studenata.",
+   "(5) Vijeće u okviru svoje nadležnosti:\na) daje mišljenje i prijedloge Senatu o akademskim, naučnim, umjetničkim i stručnim pitanjima, u skladu sa Statutom;\nb) daje prijedloge Senatu u vezi sa promjenama u strukturi i sadržaju studijskih programa i nastavnim metodama;\nc) daje prijedlog Rektoru u vezi sa radnim statusom akademskog osoblja;\nd) bira predstavnika u Senat;\ne) predlaže program razvoja organizacione jedinice;\nf) imenuje komisiju za podnošenje izvještaja za izbor u naučno-nastavno, odnosno umjetničko-nastavno zvanje i utvrđuje prijedlog odluke o izboru kandidata;\ng) imenuje komisije u postupku izrade završnog diplomskog-master rada na drugom ciklusu studija;\nh) odlučuje po žalbama studenata na prvostepene odluke dekana o pojedinačnim pravima studenata;\ni) obavlja i druge poslove u skladu sa Statutom i drugim općim aktima Univerziteta i fakulteta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 12",
+  "article": "čl. 32",
+  "field": "heading",
+  "old": "(Nastavno-naučno i nastavno-umjetničko vijeće)",
+  "new": "(Nastavno-naučno vijeće, odnosno nastavno-umjetničko vijeće)"
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 13",
+  "article": "čl. 33",
+  "expect": "(1) Dekan/direktor organizuje",
+  "paragraphs": [
+   "(1) Dekan / direktor predstavlja i zastupa organizacionu jedinicu, odgovoran je za zakonitost rada organizacione jedinice te organizira i rukovodi radom na organizacionoj jedinici.",
+   "(2) Dekan u okviru svoje nadležnosti:\na) saziva i predsjedava sjednicama vijeća;\nb) predlaže rektoru unutrašnju organizaciju i sistematizaciju radnih mjesta organizacione jedinice;\nc) imenuje i razrješava prodekane;\nd) odlučuje u prvom stepenu o pojedinačnim pravima studenata;\ne) odlučuje i snosi odgovornost za korištenje sredstava kojima raspolaže organizaciona jedinica u skladu sa općim aktom Univerziteta;\nf) naredbodavac je za izvršenje finansijskog plana koji se odnosi na organizacionu jedinicu u skladu sa općim aktom Univerziteta;\ng) odgovoran je za organizaciju nastavnog procesa na organizacionoj jedinici kojom rukovodi;\nh) odgovoran je za evidenciju prisustva na poslu radnika organizacione jedinice kojom rukovodi;\ni) provodi odluke Upravnog odbora, Senata, vijeća, rektora te drugih tijela Univerziteta u skladu sa zakonom i Statutom;\nj) obavlja i druge poslove utvrđene Statutom.",
+   "(3) Dekan može raspolagati sredstvima organizacione jedinice do iznosa utvrđenog Statutom."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 14",
+  "article": "čl. 34",
+  "expect": "(1) Dekana/direktora bira i razrješava",
+  "paragraphs": [
+   "(1) Dekana/direktora bira vijeće organizacione jedinice, sa liste kandidata na koju prethodnu saglasnost daje Upravni odbor.",
+   "(2) Za dekana može biti izabran nastavnik u naučno-nastavnom zvanju vanrednog ili redovnog profesora, koji je zaposlen sa punim radnim vremenom na Univerzitetu i koji je član vijeća tog fakulteta.",
+   "(3) Dekan/direktor se bira na mandat od četiri godine po proceduri javnog konkursa i može biti izabran za dekana ukupno dva mandata računajući od osnivanja Univerziteta.",
+   "(4) Dekan ne može biti biran ili imenovan u organima izvršne i zakonodavne vlasti, gradskim i općinskim vijećima, u organima političkih stranaka i sindikalnim organizacijama za vrijeme trajanja mandata.",
+   "(5) Ako je pozicija dekana/direktora prije isteka perioda na koji je izabran ostala upražnjena, vijeće iz članova vijeća te organizacione jedinice u naučno-nastavnom zvanju vanrednog ili redovnog profesora imenuje vršioca dužnosti dekana/direktora, uz prethodnu saglasnost Upravnog odbora, koji obavlja dužnost do izbora novog dekana/direktora, a najduže šest mjeseci.",
+   "(6) Istovremeno sa imenovanjem vršioca dužnosti dekana/direktora iz stava (5) ovog člana, vijeće će pokrenuti proceduru izbora dekana.",
+   "(7) Bliže odredbe o uslovima i postupku izbora dekana/direktora uredit će se Statutom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 15",
+  "article": "čl. 35",
+  "paragraph": 1,
+  "old": "može dati osnivač, rektor,",
+  "new": "može dati osnivač, Ministarstvo obrazovanja, nauke, kulture i sporta, rektor,"
+ },
+ {
+  "op": "insert_article",
+  "by": "19/25 čl. 16",
+  "after": "čl. 51",
+  "article": {
+   "article": "čl. 52",
+   "heading": "(Rok za usaglašavanje Statuta)",
+   "paragraphs": [
+    "Senat Univerziteta u Bihaću je u obavezi u narednih 90 dana od dana stupanja na snagu izmjena i dopuna ovog Zakona, usaglasiti odredbe Statuta Univerziteta u Bihaću sa odredbama izmjena i dopuna ovog Zakona."
+   ]
+  }
+ }
+]

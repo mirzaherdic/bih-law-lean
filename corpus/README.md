@@ -449,7 +449,21 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   …") and its `quote` copied from the item's own words, so that `coverage.py` links it. The secondary law's čl. 164
   prints its paragraphs (1)–(4) and then (1)–(3) again: the second run is cited on `čl. 164` with a condition naming the
   printed paragraph. "Ovaj propis" in the secondary law means the law itself. Leads noticed while reading:
-  `documentation/leads/mh-148-usk-education.md`.
+  `documentation/leads/mh-148-usk-education.md`. The canton's preschool, adult education and University laws (MH-422) follow the same forms: `preschool
+  institution` (predškolska ustanova; `(public)`, `(private)`, and its organs `preschool institution (director; direktor)`,
+  `(governing board; upravni odbor)`, `(supervisory board; nadzorni odbor)`, `(professional council; stručno vijeće)`,
+  `(professional group; stručni aktiv)`, `(parents' council; vijeće roditelja)`, `(secretary)`), `preschool institution
+  employee (zaposlenik)`, `educator (odgajatelj)`, `playroom (igraonica)`, `child (<group>)`; `adult education provider
+  (organizator obrazovanja odraslih)`, `adult learner (polaznik)`, `expert commission (ekspertna komisija)`, `Adult
+  Education Council (Vijeće za obrazovanje odraslih)`; `University (Univerzitet u Bihaću)` and its organs `University
+  (governing board; Upravni odbor)`, `(senate; Senat)`, `(rector; rektor)`, `(vice-rector; prorektor)`, `organisational
+  unit (council; vijeće)`, `organisational unit (dean, or director; dekan/direktor)`, `founder (Skupština USK)`. Provisions
+  of the University law that 25/17 or 19/25 changed carry a condition "as amended by" / "as replaced by" / "inserted by"
+  the amending law with its entry into force. Further value keys: `year_of_life` (`_min`, `_max`), `age_months_min`,
+  `hours_total`, `hours_per_day_min` / `_max`, `first_half_from` … `second_half_until` (the pedagogical year's halves),
+  `count_from_founder` and the like (a board's members by who appoints them), `ects_credits_min`, `diameter_mm`,
+  `founded_on`, `fraction_min` (a string, "1/3"), `education_level_max`, `grade_min` / `grade_max`, `lessons_min`. Leads:
+  `documentation/leads/mh-422-usk-education.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,

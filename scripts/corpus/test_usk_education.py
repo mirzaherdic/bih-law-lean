@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests of usk_education.py (MH-148) and of pdf_text's skip_white option, on fixtures (no network)."""
+"""Tests of usk_education.py (MH-148, MH-422) and of pdf_text's skip_white option, on fixtures (no network)."""
 import sys
 import unittest
 from pathlib import Path
@@ -92,6 +92,48 @@ class RecipeTest(unittest.TestCase):
         usk.check_inserted([edit], {"20/24": "iza riječi „ima“ dodaje se tekst koji glasi: „VI ili“."})
         with self.assertRaises(SystemExit):
             usk.check_inserted([edit], {"20/24": "iza riječi „ima“ dodaje se tekst „V ili“."})
+
+    def test_repeated_hyphen_kept_once(self):
+        hyphens = []
+        self.assertEqual(usk.join("na prijedlog nastavno-", "-naučnog vijeća", hyphens), "na prijedlog nastavno-naučnog vijeća")
+        self.assertIn(("REPEATED nastavno", "naučnog"), hyphens)
+
+    def test_parenthesis_lines_rejoined(self):
+        self.assertTrue(usk.broken("s ciljem unapređenja kompetencija", "(odnosno znanja, vještina i stavova)"))
+        self.assertTrue(usk.broken("e) Programe odgojno-obrazovnog rada", "(član 26. Zakona)"))
+        self.assertTrue(usk.broken("na jeziku nacionalnih manjina (član 8.", "Zakona)"))
+        self.assertTrue(usk.broken("donosi ministar, a programe iz tačaka", "b) i d) donosi predškolska ustanova"))
+        self.assertTrue(usk.broken("traje od 1. septembra do", "31. decembra, a drugo"))
+        self.assertTrue(usk.broken("u slučajevima iz st. (13), (14) i", "(15) člana 62. ovog Zakona,"))
+        self.assertTrue(usk.broken("koje imenuje Vlada Unsko", "- sanskog kantona na prijedlog"))
+        self.assertFalse(usk.broken("koji traje do", "1. Opće odredbe"))
+        self.assertFalse(usk.broken("Član 2.", "(Upotreba ženskog ili muškog roda)"))
+        self.assertFalse(usk.broken("Član 43a.", "(Okončanje postupka)"))
+
+    def test_unpunctuated_items_are_not_titles(self):
+        lines = ["Član 1.", "(Sadržaj Zakona)", "Ovim Zakonom uređuju se, a naročito:", "a) Osnivač i Statut",
+                 "b) Djelatnost", "c) Nadzor", "Član 2.", "(Osnivač)", "(1) Osnivač je Skupština."]
+        articles = usk.unmask(usk.split_articles(usk.mask(lines)))
+        self.assertEqual(articles[0]["paragraphs"],
+                         ["Ovim Zakonom uređuju se, a naročito:\na) Osnivač i Statut\nb) Djelatnost\nc) Nadzor"])
+        self.assertNotIn("section", articles[1])
+
+    def test_wrong_code_points_translated_before_joining(self):
+        def line(y, t):
+            return pdf_text.Line(72, 300, y, 12, "F1", "F1", t)
+        pages = [(0, 800, [line(700, "Ĉlan 1."), line(686, "(Predmet)"), line(672, "Zakon ureĎuje cjeloţivotno uĉenje")]),
+                 (0, 800, [line(700, "i provoĊenje.")])]
+        lines, _ = usk.joined_lines(pages, usk.WRONG_CODE_POINTS)
+        self.assertEqual(lines, ["Član 1.", "(Predmet)", "Zakon uređuje cjeloživotno učenje i provođenje."])
+
+    def test_edit_list_of_university_law(self):
+        import json
+        edits = json.loads((HERE / "amendments" /
+                            "canton-unsko-sanski-zakon-o-univerzitetu-u-bihacu.json").read_text(encoding="utf8"))
+        known = {a["number"] for a in usk.ACTS["zakon-o-univerzitetu-u-bihacu"]["amendments"]}
+        self.assertEqual({e["by"].split()[0] for e in edits}, known)
+        new = next(e for e in edits if e["op"] == "insert_article")
+        self.assertTrue(usk.inserted(new)[0].startswith("(Rok za usaglašavanje"))
 
     def test_edit_list_names_existing_amendments(self):
         import json
