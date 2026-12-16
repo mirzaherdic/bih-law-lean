@@ -852,6 +852,39 @@ no amending act (issues listing no act: 2007/017, 025 and a few a year from 2013
 | brcko | Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine (50/18) | Assembly register, folder 'Zakon o obrazovanju odraslih' (`001 50-18 Zakon o obrazovanju odraslih B.pdf`), the only file | **Ingested** (MH-418) |
 | brcko | Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine (13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25) | Assembly register, folder 'Zakon o preds--kolskom odgoju i obrazovanju': the original 13/07, each amending act, and an unofficial consolidated version of 2022 ('Neslužbena prečišćena verzija', to 13/21; footnote numbers and quotation marks of amended text run into the text, some paragraph numbers skip: čl. 18, 24, 31) | **Not yet**: no official consolidated text; needs a hand consolidation (the unofficial version checked against the amending acts, then 13/22, 31/23 and 31/25 applied; 13/22 čl. 1 replaces 'školska godina' by 'pedagoška godina' in every case form throughout the act). Filed as MH-424 |
 
+## Education bylaws, part 2 (MH-420)
+
+The rest of MH-143 (above), at most about twelve acts; recipe `scripts/corpus/education_bylaws.py`. Searched on
+2026-12-16: the act lists of Službeni glasnik Republike Srpske 2018–2026 (`gazette_toc.py --gazette rs`, patterns
+'OBRAZOVANJ', 'SKOL', 'UCENIK', 'STRUCNOG ISPITA', 'MATURSK', 'ZAVRSN'; complete except the issues listing no act listed under
+MH-143) and of Službeni glasnik BiH 2011–2026 (`--gazette bih`, 'AKREDIT', 'VISOKOSKOL'; 1–13 issues a year listing no act
+and with no conclusive PDF unchecked); the Wayback Machine's CDX of the RS Ministry of Education and Culture's folders
+(`…/Ministarstva/mpk/*`, `…/mpk/PublishingImages/*`, `…/mpk/Pages/*`, `…/PAO/PublishingImages/Pages/Osnovno_obrazovanje/*`,
+on vladars.rs and www.vladars.net) and its captures of the pages 'Средње образовање' (13 January 2026), 'Основно
+образовање' (12 August 2025), 'Закони и правилници у образовању' (4 February 2026) and 'Полагање стручног испита' (1
+October 2026); the Republic Pedagogical Institute (rpz-rs.org: 'Документациони центар', 'Корисни материјали', no
+bylaws); web searches for each title; the HEA's page of accreditation documents. vladars.rs refuses connections from the
+runner and from the fetch tool (2026-12-16), so only archived copies could be read.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о садржају и начину полагања завршног и матурског испита у средњим стручним и техничким школама (čl. 80 st. 12) | 34/25 | Ministry's copy (page 'Средње образовање', Wayback) | **Ingested** (36: the copy numbers čl. 1–37 and has no 'Члан 21.'; čl. 26 cites čl. 21, LINT-00071) |
+| rs | Правилник о садржају и начину полагања матурског испита у музичким школама (čl. 80 st. 12) | 34/25 | Ministry's copy | **Ingested** (34) |
+| rs | Правилник о садржају и начину вођења документације и евиденције и обрасцима јавних исправа у средњој школи (čl. 151 st. 5) | 71/19, amended 58/24 | Ministry's copies of both | **Ingested** (37), 58/24 applied (10 edits); forms not ingested |
+| rs | Правилник о упису ученика у први разред средњих школа (čl. 63 st. 12) | 31/19, amended 36/25 and 36/26 (act lists) | Ministry's copy of 31/19 only; no copy of 36/25 or 36/26 in the Ministry's folders (CDX), on its pages, on rpz-rs.org or found by web search | **Not ingested** (it would be out of date) |
+| rs | Правилник o полагању стручнoг испита у средњој школи (čl. 112) | 66/21 (it replaced 26/19), amended 89/26 (act lists) | The Ministry posts only 26/19 (labelled current); its exam page (capture of 1 October 2026) links schedules and decisions, not the rulebook; no copy found elsewhere | **Not ingested** (neither 66/21 nor 89/26 found) |
+| rs | Правилник о условима и поступку избора и разрјешења директора средње школе | 8/24 (act lists) | Not linked on the Ministry's page; no copy in its folders or found by web search | **Not ingested** (not found) |
+| rs | Правилник о садржају и начину вођења Регистра средњих школа (čl. 23 st. 4) | 70/23 (act lists) | Ministry's copy without number and date in its signature line (an unsigned version); no signed copy or gazette page found | **Not ingested** |
+| rs | Правилник о условима и поступку избора и разрјешења директора основне школе; Правилник о раду и поступку избора и разрјешења чланова школског одбора (Zakon o osnovnom vaspitanju i obrazovanju 81/22) | 70/23; 72/23 (act lists) | The Ministry's page 'Основно образовање' (capture of 12 August 2025) links PDFs of both titles (which versions they hold could not be read); vladars.rs refuses connections and the Wayback Machine holds no copy of either PDF (CDX and its availability API) | **Not ingested** (not readable); the other primary bylaws it links are of the repealed law 44/17 or older |
+| rs | Правилник о 40-часовној радној седмици у средњој школи (82/21; amended 74/22, 70/23, 80/25); Правилник о нормативима и стандардима за финансирање средњих школа (109/23; Исправка 5/24); Уредба о педагошким нормативима за средње образовање и васпитање | — | Ministry's page (copies of most) | Not in this issue's list; left for a later issue |
+| state | Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini | 96/16 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
+| state | Odluka o kriterijima za akreditaciju studijskih programa prvog i drugog ciklusa studija u Bosni i Hercegovini | 47/17 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
+| brcko | Education bylaws | — | bdcentral.net retried 2026-12-16: connection timed out (https and http) | **Not available** |
+
+MH-143 noted that sluzbenilist.ba prints the annexes of 96/16 and 47/17 out of order. On 2026-12-16 both pages print the
+criteria in order, in their HTML and in their text, and agree word for word with the HEA's PDFs except for punctuation,
+the signature block and two spellings (listed in each act's notes); the page text is the one ingested.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

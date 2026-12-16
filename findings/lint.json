@@ -1104,5 +1104,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.BrckoZakonOObrazovanjuOdraslihUBrckoDistriktuBosneIHercegovi.lint_00070",
   "found_in": "MH-418"
+ },
+ {
+  "id": "LINT-00071",
+  "category": "broken_internal_ref",
+  "act": "rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama",
+  "article": "čl. 26",
+  "quote": "члана 21. овог правилника",
+  "target": "čl. 21",
+  "target_act": "rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama",
+  "target_article": "čl. 21",
+  "target_paragraph": null,
+  "evidence": "rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama has 36 numbered articles, čl. 1 to čl. 37, and no čl. 21 (article list: rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOSadrzajuINacinuPolaganjaZavrsnogIMaturskogIspita.lint_00071",
+  "found_in": "MH-420"
  }
 ]
