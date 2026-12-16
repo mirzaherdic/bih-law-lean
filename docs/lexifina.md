@@ -1,0 +1,90 @@
+# Lexifina upstream: pin and Lean compatibility (MH-343)
+
+Decision record for reusing the jurisdiction-independent `Logic` library of Lexifina's
+`lean-us-law` in this project. Later Lexifina issues (MH-347, MH-348, MH-350, MH-351, …)
+follow it.
+
+## Source
+
+| | |
+|---|---|
+| Repository | <https://github.com/lexifina/lean-us-law> |
+| Pinned commit | `07d1dc154aefdea4e156a0fdb794ed8ac71d43cc` (2026-12-10, "Logical errors in Lean") |
+| Upstream toolchain | `leanprover/lean4:v4.35.0` (`lean-toolchain`) |
+| Lake configuration | `lakefile.toml`, libraries `UsLaw`, `States`, `Godel`, `Logic`; **no package dependencies** (no Mathlib; `lake-manifest.json` lists none) |
+| Licence | CC0 1.0 Universal (`LICENSE`, copied to `vendor/lexifina/LICENSE`) |
+
+Only the `Logic` library is of interest. Its dependency closure is small and self-contained:
+`Logic/Kernel/Law.lean` imports nothing; every other `Logic/Kernel` and `Logic/Schemes` module imports
+only `Logic.Kernel.*` (13 Kernel modules and 7 Schemes modules, 2 178 lines). No module in that closure
+declares an `axiom` or uses `sorry`, `admit` or `native_decide`. The rest of the repository (the US
+corpus, `UsLaw`, `States`, `Godel`, `Logic/Faults`, generated findings, `data/`, `results/`) is not
+taken.
+
+## Compatibility test
+
+Done in a scratch Lake project on this project's toolchain, `leanprover/lean4:v4.15.0`, with the 20
+modules of `Logic/Kernel` and `Logic/Schemes` at the pinned commit:
+
+- 16 modules compile unchanged: Kernel `Law`, `Norm`, `Sound`, `Resolution`, `Comply`, `Time`,
+  `Amend`, `Unify`, `Reading`; all 7 Schemes.
+- 4 fail: `Search`, `Refine`, `Measure`, `Grid` (and only because of `Search` for the last two). The
+  cause is one core-library change between 4.15 and 4.35: `List.mem_map_of_mem` and
+  `List.not_mem_nil` took their first argument explicitly in 4.15 and implicitly later.
+- With that adaptation (16 lines in 4 files, no proof changed otherwise) all 20 modules build on
+  4.15.0. Replace, in those files only:
+  - `List.mem_map_of_mem h` → `List.mem_map_of_mem _ h`
+  - `exact List.not_mem_nil this` → `exact List.not_mem_nil _ this`
+- Axioms after adaptation: `Logic.Contradiction.inconsistent` depends on none;
+  `Logic.DLaw.consistent_iff` (Search) on `propext`, `Classical.choice`, `Quot.sound` only, the
+  same standard axioms the BiH proofs use.
+
+## Decision
+
+**Stay on Lean 4.15.0 and adapt the vendored modules; no toolchain upgrade.** The closure is
+small and the adaptation is mechanical, so an upgrade (twenty minor versions of core changes
+under every BiH proof) buys nothing now. Revisit only if a module needed later fails
+on 4.15 for a reason that is not a local, mechanical fix; then test BiH on the upstream toolchain in
+its own issue first.
+
+How the code is taken:
+
+- Vendored files live in `vendor/lexifina/` under their upstream module names (`Logic.Kernel.*`,
+  namespace `Logic`), so upstream `import` lines work unchanged and each file can be diffed against
+  the pinned commit. Lake library `Logic` (`srcDir := "vendor/lexifina"`, every submodule of `Logic`).
+- `BihLaw` does **not** import `Logic`. `BihLaw.Core` and `BihLaw.Defeasible` stay the proof base of
+  findings; a finding is certified only by its `GenuineConflict` theorems and the cross-check, never
+  by a Lexifina structure alone. Code that bridges the two belongs to the issue that needs it
+  (MH-348 first), in BiH's own modules.
+- `vendor/LexifinaCompat.lean` (library `LexifinaCompat`) imports `BihLaw` and `Logic.Kernel.Law`
+  together, so a name clash or toolchain break fails `lake build`. Its example is fictional (two rules
+  giving 8 and 15 days, and a one-rule repaired control) and says nothing about any BiH law.
+- The proof integrity audit (MH-344, `docs/method.md` "Proof integrity") covers the vendored code:
+  the source scan (`scripts/audit/scan.py`, from `run.py` and `check_findings.py`) reads `vendor/` as
+  well as `BihLaw/`, and the environment audit checks every declaration of the `Logic` and
+  `LexifinaCompat` modules too (`AUDITED_MODULES` in `scripts/audit/run.py`): standard axioms only.
+- Every added or adapted file is listed below with its upstream path and change.
+
+## Vendored files
+
+| File | Upstream path at the pinned commit | Git blob | Change |
+|---|---|---|---|
+| `vendor/lexifina/Logic/Kernel/Law.lean` | `Logic/Kernel/Law.lean` | `22a9c79f381c4bec879db00cd78444429e1cca63` | none (byte-identical) |
+| `vendor/lexifina/LICENSE` | `LICENSE` | `0e259d42c996742e9e3cba14c677129b2c1b6311` | none |
+
+Check: `git hash-object <file>` equals the blob above, and upstream
+`git rev-parse 07d1dc15:<upstream path>` gives the same.
+
+To add a module later: copy it from the pinned commit into `vendor/lexifina/` with its imports' closure,
+apply the adaptation above if it fails, add a row here (with "adapted: …" when changed), and run the
+checks. Moving to a newer upstream commit is its own issue: re-run the compatibility test and update
+the pin and every row.
+
+## Reproduce
+
+```bash
+export PATH="$HOME/.elan/bin:$PATH"
+rm -rf .lake && lake build      # builds BihLaw, Logic and LexifinaCompat on 4.15.0
+python3 scripts/audit/run.py
+python3 scripts/check_findings.py
+```
