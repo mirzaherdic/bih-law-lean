@@ -199,6 +199,31 @@ class ChecksTest(unittest.TestCase):
         self.assertEqual(len(left), 1)
         self.assertTrue(left[0].startswith("čl. 1: Komisija , ") and "gazette: komisija ; " in left[0], left)
 
+    def test_spaced_differences(self):
+        # a gazette text layer that spaces words into syllables (RS 6/12, MH-391) is compared article by article,
+        # letter by letter
+        articles = [{"article": "čl. 1", "paragraphs": ["(1) Ovim zakonom uređuju se poslovi."]},
+                    {"article": "čl. 2", "paragraphs": ["Zakon stupa na snagu, osmog dana."]}]
+        same = "ЗА КОН Члан 1. (1) Овим за ко ном уре ђу ју се по сло ви. Члан 2. За кон сту па на сна гу, осмог да на."
+        self.assertEqual(rs_education.differences(articles, "Zakon", same, spaced=True), [])
+        self.assertEqual(rs_education.differences(articles, "Zakon", same, strict=True, spaced=True), [])
+        left = rs_education.differences(articles, "Zakon", same.replace("сту па", "сту пи"), spaced=True)
+        self.assertEqual(len(left), 1)
+        self.assertTrue(left[0].startswith("čl. 2: …") and left[0].endswith("[a] | gazette: [i]"), left)
+        self.assertEqual(rs_education.differences(articles, "Zakon", same.replace("сна гу,", "сна гу"), spaced=True), [])
+        self.assertEqual(len(rs_education.differences(articles, "Zakon", same.replace("сна гу,", "сна гу"), strict=True,
+                                                      spaced=True)), 1)
+
+    def test_added_names_the_inserted_words(self):
+        # words inserted before text that starts like them: the difference of old and new would take ' u' along (MH-391)
+        edit = {"op": "replace", "by": "90/23 čl. 8", "old": "obilježavanja u oblasti",
+                "new": "obilježavanja u inženjersko-tehničkim oblastima u oblasti"}
+        self.assertEqual(rs_education.added_text(edit), ["inženjersko-tehničkim oblastima u"])
+        edit["added"] = "u inženjersko-tehničkim oblastima"
+        self.assertEqual(rs_education.added_text(edit), ["u inženjersko-tehničkim oblastima"])
+        source = {"90/23": ["dodaju se riječi: „u inženjersko-tehničkim oblastima“."]}
+        self.assertEqual(rs_education.check_insertions([edit], source), [])
+
     def test_strict_reads_the_fi_ligature(self):
         # the PDF's 'ﬁ' split at a line end ('Qualiﬁ cations', RS 67/20 čl. 14, MH-361) is no difference
         articles = [{"article": "čl. 1", "paragraphs": ["European Qualifications Framework."]}]
