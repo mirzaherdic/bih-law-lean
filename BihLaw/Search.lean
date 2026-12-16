@@ -23,7 +23,8 @@ Two directions, kept apart on purpose:
 
 The adapter at the end maps BiH norms that fix one value where they apply (a deadline, an amount, a
 quorum) to Lexifina rules, exceptions included, and maps each search entry back to a `Collide` of
-the two norms. **A collision is not a finding.** `GenuineConflictAt` also needs that neither norm is
+the two norms. `MixedNorm` (MH-369) does the same for a list of such duties and permissions that
+allow one value. **A collision is not a finding.** `GenuineConflictAt` also needs that neither norm is
 `Settled` over the other (*lex specialis*, *posterior*, an express clause), proved with
 `BihLaw.Defeasible`; a collision that only *lex superior* decides stays genuine (the lower norm is
 unlawful there, `Prevails` says which applies). A finding is certified only by its
@@ -267,6 +268,142 @@ theorem unreachable_iff {ns : List (FixingNorm S C)} (E : Enumeration S) {n : Fi
 
 end Adapter
 
+/-! ## Adapter: duties and permissions that fix a value (MH-369)
+
+`FixingNorm` takes duties only. A permission that allows one value where it applies ('may receive
+the payment in cash', 'may extend the deadline to 30 days') clashes with a duty exactly when the
+value it allows is not the one the duty makes lawful; two permissions never clash
+(`Deontic.Clash`). `MixedNorm` carries the norm's `Stance`, and the search on a mixed list uses
+that clash test, proved to be `Deontic.Clash` (`MixedNorm.clash_iff`). -/
+
+/-- Whether a norm obliges (or forbids) or permits. -/
+inductive Stance where
+  | duty
+  | permission
+  deriving DecidableEq, Repr
+
+/-- The deontic content of a norm with this stance: `f` is what it makes lawful (a duty) or what it
+allows (a permission). -/
+def Stance.deontic {S C : Type} : Stance → (S → C → Prop) → Deontic S C
+  | .duty, f => .duty f
+  | .permission, f => .permission f
+
+section Mixed
+
+variable {S C : Type}
+
+/-- A BiH norm that, where it applies, makes exactly one value lawful (`stance = .duty`, as a
+`FixingNorm`) or allows exactly one value (`stance = .permission`), with a test that decides where
+it applies, **exceptions included**. -/
+structure MixedNorm (S C : Type) where
+  norm : Norm S C
+  stance : Stance
+  test : S → Bool
+  value : S → C
+  test_iff : ∀ s, test s = true ↔ norm.applies s
+  fixes : norm.deontic = stance.deontic (fun s c => c = value s)
+
+/-- A value-fixing duty in a mixed list. -/
+def FixingNorm.toMixed (n : FixingNorm S C) : MixedNorm S C :=
+  ⟨n.norm, .duty, n.test, n.value, n.test_iff, n.fixes⟩
+
+namespace MixedNorm
+
+/-- The norm as a Lexifina rule yielding its stance and value. -/
+def toDRule (n : MixedNorm S C) : DRule S (Stance × C) :=
+  { cite := n.norm.source.article, test := n.test, yields := fun s => (n.stance, n.value s) }
+
+/-- Two stances with their values clash unless both are permissions or the values agree. -/
+def clash [DecidableEq C] : Stance × C → Stance × C → Bool
+  | (.duty, x), (.duty, y) => decide (x ≠ y)
+  | (.permission, x), (.duty, y) => decide (x ≠ y)
+  | (.duty, x), (.permission, y) => decide (x ≠ y)
+  | (.permission, _), (.permission, _) => false
+
+/-- The clash test is `Deontic.Clash`: two duties fixing different values, a permission allowing a
+value a duty does not make lawful (either order); never two permissions. -/
+theorem clash_iff [DecidableEq C] (a b : MixedNorm S C) (s : S) :
+    Deontic.Clash a.norm.deontic b.norm.deontic s ↔
+      clash (a.stance, a.value s) (b.stance, b.value s) = true := by
+  rw [a.fixes, b.fixes]
+  cases a.stance <;> cases b.stance <;>
+    simp only [Stance.deontic, Deontic.Clash, clash, decide_eq_true_eq, Bool.false_eq_true,
+      iff_false, not_false_eq_true]
+  · exact ⟨fun h e => h (a.value s) ⟨rfl, e⟩, fun h c ⟨h₁, h₂⟩ => h (h₁.symm.trans h₂)⟩
+  · exact ⟨fun ⟨c, h₁, h₂⟩ e => h₂ (h₁.trans e.symm), fun h => ⟨b.value s, rfl, fun e => h e.symm⟩⟩
+  · exact ⟨fun ⟨c, h₁, h₂⟩ e => h₂ (h₁.trans e), fun h => ⟨a.value s, rfl, h⟩⟩
+
+theorem collide_iff [DecidableEq C] (a b : MixedNorm S C) (s : S) :
+    Collide a.norm b.norm s ↔
+      a.test s = true ∧ b.test s = true ∧ clash (a.stance, a.value s) (b.stance, b.value s) = true := by
+  rw [a.test_iff, b.test_iff, ← clash_iff]
+  exact Iff.rfl
+
+/-- Two permissions never collide. -/
+theorem not_collide_of_permissions [DecidableEq C] {a b : MixedNorm S C}
+    (ha : a.stance = .permission) (hb : b.stance = .permission) (s : S) : ¬ Collide a.norm b.norm s := by
+  intro h
+  have := ((collide_iff a b s).1 h).2.2
+  rw [ha, hb] at this
+  cases this
+
+variable [DecidableEq C]
+
+/-- Mixed norms as a Lexifina body of law with the mixed clash test. -/
+def toDLaw (ns : List (MixedNorm S C)) : Logic.DLaw S (Stance × C) :=
+  { rules := ns.map toDRule, clash := clash }
+
+/-- Every listed situation and ordered pair of norms that govern it and clash. -/
+def collisions (ns : List (MixedNorm S C)) (all : List S) :
+    List (S × DRule S (Stance × C) × DRule S (Stance × C)) :=
+  (toDLaw ns).contradictions all
+
+def report (ns : List (MixedNorm S C)) (all : List S) : List (S × String × String) :=
+  (collisions ns all).map fun (s, r₁, r₂) => (s, r₁.cite, r₂.cite)
+
+/-- Sound on any list: an entry for two given norms is a collision of the two norms. -/
+theorem collide_of_mem {ns : List (MixedNorm S C)} {all : List S} {a b : MixedNorm S C} {s : S}
+    (h : (s, a.toDRule, b.toDRule) ∈ collisions ns all) : Collide a.norm b.norm s := by
+  obtain ⟨_, _, _, ta, tb, cl⟩ := ((toDLaw ns).mem_contradictions).1 h
+  exact (collide_iff a b s).2 ⟨ta, tb, cl⟩
+
+/-- Sound on any list: every entry is a collision of two of the norms searched. -/
+theorem sound {ns : List (MixedNorm S C)} {all : List S} {s : S} {r₁ r₂ : DRule S (Stance × C)}
+    (h : (s, r₁, r₂) ∈ collisions ns all) :
+    ∃ a ∈ ns, ∃ b ∈ ns, r₁ = a.toDRule ∧ r₂ = b.toDRule ∧ Collide a.norm b.norm s := by
+  obtain ⟨_, h₁, h₂, _, _, _⟩ := ((toDLaw ns).mem_contradictions).1 h
+  simp only [toDLaw, List.mem_map] at h₁ h₂
+  obtain ⟨a, ha, rfl⟩ := h₁
+  obtain ⟨b, hb, rfl⟩ := h₂
+  exact ⟨a, ha, b, hb, rfl, rfl, collide_of_mem h⟩
+
+/-- Every collision of two searched norms in a listed situation is found. -/
+theorem mem_of_collide {ns : List (MixedNorm S C)} {all : List S} {a b : MixedNorm S C} {s : S}
+    (ha : a ∈ ns) (hb : b ∈ ns) (hs : s ∈ all) (h : Collide a.norm b.norm s) :
+    (s, a.toDRule, b.toDRule) ∈ collisions ns all := by
+  obtain ⟨ta, tb, cl⟩ := (collide_iff a b s).1 h
+  exact ((toDLaw ns).mem_contradictions).2
+    ⟨hs, List.mem_map_of_mem _ ha, List.mem_map_of_mem _ hb, ta, tb, cl⟩
+
+/-- Complete over an explicit enumeration: no two of the norms collide in any situation exactly
+when the search finds nothing. -/
+theorem noCollision_iff (ns : List (MixedNorm S C)) (E : Enumeration S) :
+    collisions ns E.all = [] ↔ ∀ a ∈ ns, ∀ b ∈ ns, ∀ s, ¬ Collide a.norm b.norm s := by
+  constructor
+  · intro h a ha b hb s hc
+    have hm := mem_of_collide ha hb (E.complete s) hc
+    rw [h] at hm
+    exact List.not_mem_nil _ hm
+  · intro h
+    apply List.eq_nil_iff_forall_not_mem.2
+    rintro ⟨s, r₁, r₂⟩ hm
+    obtain ⟨a, ha, b, hb, _, _, hc⟩ := sound hm
+    exact h a ha b hb s hc
+
+end MixedNorm
+
+end Mixed
+
 /-! ## From a collision to a finding -/
 
 section Bridge
@@ -284,6 +421,12 @@ def Candidate.ofMem [DecidableEq C] {ns : List (FixingNorm S C)} {all : List S}
     {a b : FixingNorm S C} {s : S} (h : (s, a.toDRule, b.toDRule) ∈ collisions ns all) :
     Candidate a.norm b.norm :=
   ⟨s, collide_of_mem h⟩
+
+/-- A search entry for two given norms of a mixed list is a candidate. -/
+def Candidate.ofMixedMem [DecidableEq C] {ns : List (MixedNorm S C)} {all : List S}
+    {a b : MixedNorm S C} {s : S} (h : (s, a.toDRule, b.toDRule) ∈ MixedNorm.collisions ns all) :
+    Candidate a.norm b.norm :=
+  ⟨s, MixedNorm.collide_of_mem h⟩
 
 /-- A candidate becomes a genuine conflict only with proofs that neither norm is settled over the
 other: no *lex specialis*, *posterior* or express clause reconciles them. -/

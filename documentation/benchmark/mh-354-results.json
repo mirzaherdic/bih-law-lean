@@ -86,14 +86,15 @@
       "status": "certified",
       "search": "threshold",
       "expected": "found",
-      "certificate": "none (adapter takes duties only)",
+      "certificate": "GenuineConflictAt (MH-369: permission adapter, čl. 41 st. 5 and 8 as exceptions)",
       "benchmark": {
         "file": "BihLaw/Benchmark/Bih0124.lean",
-        "lines": 77,
-        "code_lines": 26,
+        "lines": 249,
+        "code_lines": 122,
         "ok": true,
-        "wall_s": 0.49,
-        "peak_rss_mb": 362
+        "wall_s": 1.23,
+        "peak_rss_mb": 362,
+        "remeasured": "MH-369"
       },
       "existing": [
         {

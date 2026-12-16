@@ -21,8 +21,8 @@
       "id": "BIH-0124", "status": "certified", "kind": "permission_conflict", "shape": "permission vs penalty at a threshold",
       "search": "threshold", "module": "BihLaw/Benchmark/Bih0124.lean",
       "existing": ["BihLaw/Findings/Bih0124.lean", "BihLaw/Findings/Bih0124CrossCheck.lean"],
-      "expected": "found", "found_at": "30 000 KM (a contrario permission vs čl. 100 st. 4)", "certificate": "none (adapter takes duties only)",
-      "controls": ["text without the a contrario reading: no clash", "repaired penalty ('u većem iznosu'): no clash (verified)"]
+      "expected": "found", "found_at": "30 000 KM (a contrario permission vs čl. 100 st. 4)", "certificate": "GenuineConflictAt (MH-369: permission adapter, čl. 41 st. 5 and 8 as exceptions)",
+      "controls": ["text without the a contrario reading: no clash (verified)", "repaired penalty ('u većem iznosu'): no clash (verified)", "either exception (st. 5, st. 8): no conflict at the point", "permission without its exceptions: same search answer, false collision in a real-estate sale"]
     },
     {
       "id": "BIH-0076", "status": "certified", "kind": "duty_conflict", "shape": "two yes/no conditions, yes/no conduct",

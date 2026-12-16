@@ -136,8 +136,10 @@ exceptions are applied before the search. Rules for using it:
   posterior or an express clause has no genuine conflict anywhere (`not_genuineConflict_of_settled`).
   A collision only `superior` decides stays genuine (subordinate illegality). The cross-check is unchanged.
 - Whether the situation type, the tests and the values say what the articles say is checked as for any
-  formal norm; a search result is never a legal conclusion by itself. The adapter covers value-fixing
-  duties only; permissions and duties with several lawful conducts are formalized by hand.
+  formal norm; a search result is never a legal conclusion by itself. `FixingNorm` covers value-fixing
+  duties; `MixedNorm` (MH-369) also takes permissions that allow one value (a permission clashes with a
+  duty where the values differ, never with another permission). Duties with several lawful conducts are
+  formalized by hand.
 - `unreachable` lists norms that govern no situation, **exceptions included** (`Norm.applies`). That is
   not the `dead_rule` defect kind ("Defects other than conflicts": `∀ s, ¬ n.scope s`, the article's own
   conditions); a norm that only its exceptions empty out is not a `dead_rule`.
@@ -184,6 +186,16 @@ Rules for using it:
 - For BiH norms use `ThresholdNorm` (its `when` is the article's conditions minus its exceptions, proved
   equal to `Norm.applies`). A grid entry is a `Collide` (`collide_of_found`) and so only a `Candidate`:
   certification still proves `GenuineConflict` with `¬ Settled` both ways, and the cross-check is unchanged.
+- Permissions (MH-369): a mixed list of duties (`ThresholdNorm.toMixed`) and permissions (`PermissionNorm`)
+  goes through `mixedSchedule` on `PermOutcomes` (`.exact`, `.bounds`); a permission clashes with a duty
+  where it allows conduct the duty does not make lawful, never with another permission
+  (`PermOutcomes.clashS_iff`); `MixedThresholdNorm.collide_of_found`/`noCollision` as above. A permission
+  read *a contrario* from a prohibition ('ne smije … ako prelazi') is a reading: put it in the citation
+  (`"čl. 41 st. 1 (a contrario)"`) and quote the article. Its exceptions are `Exception`s; a yes/no
+  exception enters the grid as a 0/1 measure that `when` excludes. The grid cannot tell a missing
+  exception: a yes/no measure no rule names has only the grid value 0, so leaving the exception out
+  gives the same answer (`BihLaw/Benchmark/Bih0124.lean`, `withoutExceptions`). Read the exceptions
+  article by article.
 
 `BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
 checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.

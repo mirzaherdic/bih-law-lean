@@ -29,6 +29,10 @@ enough to look, measure by measure, at `0` and the named thresholds: a finite gr
 * maps BiH norms (`BihLaw.Defeasible`, exceptions included) to schedules (`ThresholdNorm`), so a
   grid entry becomes a `Collide` and then a `BihLaw.Search.Candidate`, which is genuine only with
   `¬ Settled` both ways.
+* takes permissions as well as duties (MH-369): `PermissionNorm` and `MixedThresholdNorm` on outcomes
+  with an `escapes` test (`PermOutcomes`), whose clash test on a mixed list is proved to be
+  `Deontic.Clash` (`PermOutcomes.clashS_iff`); `MixedThresholdNorm.noCollision` and
+  `MixedThresholdNorm.collide_of_found` are the analogues of `noCollision` and `collide_of_found`.
 
 A result is about the formal schedule. Whether the measures, units, thresholds and outcomes say
 what the articles say is checked as for any formal norm (`docs/method.md`); compilation alone is
@@ -752,5 +756,184 @@ theorem collide_of_found {ns : List (ThresholdNorm S C Out O R)} {limit : Nat}
   · exact (holds_read_build (Schedule.scoped_of_problems hp hr₂) _).2 h₂
 
 end Adapter
+
+/-! ## Permissions on the grid (MH-369)
+
+`ThresholdNorm` takes duties only. A permission makes lawful conduct **allowed** where it applies;
+it clashes with a duty when it allows some conduct the duty does not make lawful, and never with
+another permission (`Deontic.Clash`). For that the outcomes need a second test, `escapes`, proved
+to mean "some conduct one outcome allows that the other does not" (`PermOutcomes`). A mixed list of
+duties and permissions becomes a schedule over `Stance × Out`, whose clash test is proved to be
+`Deontic.Clash` (`PermOutcomes.clashS_iff`), so the checks and their correctness theorems apply
+unchanged and a grid entry is again a `Collide`. -/
+
+open BihLaw.Search (Stance)
+
+/-- Outcomes with a test for "the first allows some conduct the second does not make lawful". -/
+structure PermOutcomes (Out C : Type) extends Outcomes Out C where
+  escapes : Out → Out → Bool
+  escapes_iff : ∀ p d, escapes p d = true ↔ ∃ c, lawful p c ∧ ¬ lawful d c
+
+/-- Exact values: a permission allowing value `p` escapes a duty fixing `d` when `p ≠ d`. -/
+def PermOutcomes.exact (C : Type) [DecidableEq C] : PermOutcomes C C where
+  toOutcomes := Outcomes.exact C
+  escapes p d := decide (p ≠ d)
+  escapes_iff p d := by
+    show decide (p ≠ d) = true ↔ ∃ c, c = p ∧ ¬ c = d
+    simp only [decide_eq_true_eq]
+    exact ⟨fun h => ⟨p, rfl, h⟩, fun ⟨c, h₁, h₂⟩ e => h₂ (h₁.trans e)⟩
+
+/-- Some value `p` allows lies outside `d`: below `d.lo`, or above `d.hi`. -/
+def Bound.escapes (p d : Bound) : Bool :=
+  match p.hi, d.hi with
+  | none, none => decide (p.lo < d.lo)
+  | none, some _ => true
+  | some ph, none => decide (p.lo ≤ ph ∧ p.lo < d.lo)
+  | some ph, some h => decide (p.lo ≤ ph ∧ (p.lo < d.lo ∨ h < ph))
+
+theorem Bound.escapes_iff (p d : Bound) :
+    p.escapes d = true ↔ ∃ v, p.Allows v ∧ ¬ d.Allows v := by
+  obtain ⟨pl, ph⟩ := p
+  obtain ⟨dl, dh⟩ := d
+  cases ph with
+  | none => cases dh with
+    | none =>
+      simp only [Bound.escapes, Bound.Allows, decide_eq_true_eq, reduceCtorEq, false_implies,
+        implies_true, and_true]
+      exact ⟨fun h => ⟨pl, Nat.le_refl _, by omega⟩, fun ⟨v, h₁, h₂⟩ => by omega⟩
+    | some h =>
+      simp only [Bound.escapes, Bound.Allows, reduceCtorEq, false_implies, implies_true, and_true,
+        Option.some.injEq, forall_eq', true_iff]
+      exact ⟨max pl (h + 1), Nat.le_max_left _ _, by omega⟩
+  | some ph => cases dh with
+    | none =>
+      simp only [Bound.escapes, Bound.Allows, decide_eq_true_eq, reduceCtorEq, false_implies,
+        implies_true, and_true, Option.some.injEq, forall_eq']
+      exact ⟨fun ⟨h₁, h₂⟩ => ⟨pl, ⟨Nat.le_refl _, h₁⟩, by omega⟩, fun ⟨v, ⟨h₁, h₂⟩, h₃⟩ => by omega⟩
+    | some h =>
+      simp only [Bound.escapes, Bound.Allows, decide_eq_true_eq, Option.some.injEq, forall_eq']
+      constructor
+      · rintro ⟨h₁, h₂ | h₂⟩
+        · exact ⟨pl, ⟨Nat.le_refl _, h₁⟩, by omega⟩
+        · exact ⟨ph, ⟨h₁, Nat.le_refl _⟩, by omega⟩
+      · rintro ⟨v, ⟨h₁, h₂⟩, h₃⟩
+        omega
+
+/-- Bounds: a permission allowing the values of `p` escapes a duty requiring a value in `d`. -/
+def PermOutcomes.bounds : PermOutcomes Bound Nat where
+  toOutcomes := Outcomes.bounds
+  escapes := Bound.escapes
+  escapes_iff := Bound.escapes_iff
+
+section Mixed
+
+variable {S C Out : Type}
+
+/-- The clash test of two stances with their outcomes: two duties by `clash`, a permission and a duty
+(either order) by `escapes`, two permissions never. -/
+def PermOutcomes.clashS (O : PermOutcomes Out C) : Stance × Out → Stance × Out → Bool
+  | (.duty, a), (.duty, b) => O.clash a b
+  | (.permission, p), (.duty, d) => O.escapes p d
+  | (.duty, d), (.permission, p) => O.escapes p d
+  | (.permission, _), (.permission, _) => false
+
+/-- **The clash test is `Deontic.Clash`**, in every situation, for every pair of stances. -/
+theorem PermOutcomes.clashS_iff (O : PermOutcomes Out C) (k₁ k₂ : Stance) (o₁ o₂ : Out) (s : S) :
+    O.clashS (k₁, o₁) (k₂, o₂) = true ↔
+      Deontic.Clash (k₁.deontic fun (_ : S) c => O.lawful o₁ c) (k₂.deontic fun _ c => O.lawful o₂ c) s := by
+  cases k₁ <;> cases k₂
+  · exact O.clash_iff o₁ o₂
+  · exact O.escapes_iff o₂ o₁
+  · exact O.escapes_iff o₁ o₂
+  · exact ⟨fun h => Bool.noConfusion h, fun h => h.elim⟩
+
+variable {O : PermOutcomes Out C} {R : Reading S}
+
+/-- A BiH **permission** whose conditions (its own, minus its exceptions) are a threshold condition on
+the measures, and that allows what one outcome makes lawful. -/
+structure PermissionNorm (S C Out : Type) (O : PermOutcomes Out C) (R : Reading S) where
+  norm : Norm S C
+  when : Condition
+  out : Out
+  applies_iff : ∀ s, norm.applies s ↔ when.Holds (R.read s)
+  deontic_eq : norm.deontic = .permission fun _ c => O.lawful out c
+
+/-- A duty (`ThresholdNorm`) or a permission (`PermissionNorm`) on the grid. -/
+structure MixedThresholdNorm (S C Out : Type) (O : PermOutcomes Out C) (R : Reading S) where
+  norm : Norm S C
+  when : Condition
+  stance : Stance
+  out : Out
+  applies_iff : ∀ s, norm.applies s ↔ when.Holds (R.read s)
+  deontic_eq : norm.deontic = stance.deontic fun _ c => O.lawful out c
+
+def ThresholdNorm.toMixed (n : ThresholdNorm S C Out O.toOutcomes R) : MixedThresholdNorm S C Out O R :=
+  ⟨n.norm, n.when, .duty, n.out, n.applies_iff, n.deontic_eq⟩
+
+def PermissionNorm.toMixed (n : PermissionNorm S C Out O R) : MixedThresholdNorm S C Out O R :=
+  ⟨n.norm, n.when, .permission, n.out, n.applies_iff, n.deontic_eq⟩
+
+namespace MixedThresholdNorm
+
+def rule (n : MixedThresholdNorm S C Out O R) : Rule (Stance × Out) :=
+  ⟨n.norm.source.article, n.when, .fixed (n.stance, n.out)⟩
+
+end MixedThresholdNorm
+
+/-- The schedule of a mixed list: outcomes are stances with their outcomes, clashing by `clashS`. -/
+def mixedSchedule (O : PermOutcomes Out C) (R : Reading S) (ns : List (MixedThresholdNorm S C Out O R)) :
+    Schedule (Stance × Out) :=
+  ⟨R.measures, ns.map MixedThresholdNorm.rule, O.clashS⟩
+
+namespace MixedThresholdNorm
+
+theorem collide_iff (a b : MixedThresholdNorm S C Out O R) (s : S) :
+    Collide a.norm b.norm s ↔
+      a.when.Holds (R.read s) ∧ b.when.Holds (R.read s) ∧ O.clashS (a.stance, a.out) (b.stance, b.out) = true := by
+  rw [O.clashS_iff _ _ _ _ s, ← a.applies_iff, ← b.applies_iff, ← a.deontic_eq, ← b.deontic_eq]
+  exact Iff.rfl
+
+/-- Two permissions never collide, whatever their conditions. -/
+theorem not_collide_of_permissions {a b : MixedThresholdNorm S C Out O R}
+    (ha : a.stance = .permission) (hb : b.stance = .permission) (s : S) : ¬ Collide a.norm b.norm s := by
+  intro h
+  have := ((collide_iff a b s).1 h).2.2
+  rw [ha, hb] at this
+  cases this
+
+/-- **Verified: no collision** in a mixed list. If the overlap check on the norms' schedule answers
+`none`, no two of the norms (duties or permissions) collide in any situation, exceptions included. -/
+theorem noCollision {ns : List (MixedThresholdNorm S C Out O R)} {limit : Nat}
+    (h : checkOverlaps (mixedSchedule O R ns) limit = .none) :
+    ∀ a ∈ ns, ∀ b ∈ ns, ∀ s, ¬ Collide a.norm b.norm s := by
+  intro a ha b hb s hc
+  obtain ⟨h₁, h₂, cl⟩ := (collide_iff a b s).1 hc
+  have := Schedule.checkOverlaps_none h (R.read s) a.rule b.rule (a.stance, a.out) (b.stance, b.out)
+    (List.mem_map_of_mem _ ha) (List.mem_map_of_mem _ hb) rfl rfl h₁ h₂
+  change O.clashS (a.stance, a.out) (b.stance, b.out) = false at this
+  rw [this] at cl; cases cl
+
+/-- **A grid entry is a collision** in a mixed list: two of the norms (by citation) and a situation,
+built from the listed values, in which they collide. -/
+theorem collide_of_found {ns : List (MixedThresholdNorm S C Out O R)} {limit : Nat}
+    {es : List (List Nat × String × String)} (h : checkOverlaps (mixedSchedule O R ns) limit = .found es)
+    {v : List Nat} {c₁ c₂ : String} (hv : (v, c₁, c₂) ∈ es) :
+    ∃ a ∈ ns, ∃ b ∈ ns, a.norm.source.article = c₁ ∧ b.norm.source.article = c₂ ∧
+      Collide a.norm b.norm (R.build (vecFun v)) := by
+  obtain ⟨r₁, hr₁, r₂, hr₂, o₁, o₂, ec₁, ec₂, eo₁, eo₂, h₁, h₂, cl⟩ :=
+    Schedule.checkOverlaps_found h hv
+  have hp : (mixedSchedule O R ns).problems = [] := Schedule.problems_nil_of_checkOverlaps
+    (by intro ps hc; rw [h] at hc; cases hc)
+  obtain ⟨a, ha, rfl⟩ := List.mem_map.1 hr₁
+  obtain ⟨b, hb, rfl⟩ := List.mem_map.1 hr₂
+  simp only [MixedThresholdNorm.rule, Outcome.fixed.injEq] at eo₁ eo₂
+  subst eo₁; subst eo₂
+  refine ⟨a, ha, b, hb, ec₁, ec₂, (collide_iff a b _).2 ⟨?_, ?_, cl⟩⟩
+  · exact (holds_read_build (Schedule.scoped_of_problems hp hr₁) _).2 h₁
+  · exact (holds_read_build (Schedule.scoped_of_problems hp hr₂) _).2 h₂
+
+end MixedThresholdNorm
+
+end Mixed
 
 end BihLaw.Threshold
