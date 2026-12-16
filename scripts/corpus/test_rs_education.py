@@ -311,6 +311,48 @@ class RestoreLabelsTest(unittest.TestCase):
         self.assertEqual(restored, 2)
 
 
+class CyrillicTest(unittest.TestCase):
+    """An act the gazette prints in Cyrillic and the Assembly adopted in Latin (MH-413)."""
+
+    def test_digraphs_and_capitals(self):
+        self.assertEqual(rs_education.cyrillic("Njegova ovlašćenja, LJUDI i DŽEP; džep"), "Његова овлашћења, ЉУДИ и ЏЕП; џеп")
+
+    def test_part_keeps_roman_numeral(self):
+        self.assertEqual(rs_education.cyrillic_part("XII PRELAZNE I ZAVRŠNE ODREDBE"), "XII - ПРЕЛАЗНЕ И ЗАВРШНЕ ОДРЕДБЕ")
+
+    def test_letters_without_cyrillic(self):
+        with self.assertRaises(SystemExit):
+            rs_education.cyrillic("WGS84")
+
+    def test_letter_mismatches(self):
+        latin = [{"article": "čl. 1", "part": "X GEODETSKE RADNJE", "heading": "Ovlašćenja", "paragraphs": ["(1) Uprava."]}]
+        cyr = rs_education.cyrillic_articles(latin)
+        self.assertEqual(cyr[0]["part"], "X - ГЕОДЕТСКЕ РАДЊЕ")
+        self.assertEqual(rs_education.letter_mismatches(cyr, latin), [])
+        cyr[0]["paragraphs"] = ["(1) Управе."]
+        self.assertEqual(len(rs_education.letter_mismatches(cyr, latin)), 1)
+
+    def test_tokens_keep_letters_and_quotes(self):
+        self.assertEqual(rs_education.cyrillic_tokens("Član 2. у “Службеном”"), ["Члан", "2", ".", "у", "“", "Службеном", "”"])
+        gazette = "ЗАКОН\nО ПРЕМЈЕРУ\nI - ОСНОВНЕ ОДРЕДБЕ\nЧлан 1.\nПредмет\n(1) Њива."
+        arts = [{"article": "čl. 1", "part": "I - ОСНОВНЕ ОДРЕДБЕ", "heading": "Предмет", "paragraphs": ["(1) Њива."]}]
+        self.assertEqual(rs_education.cyrillic_differences(arts, "Закон о премјеру", gazette, title_below=True), [])
+        arts[0]["paragraphs"] = ["(1) Нјива."]
+        self.assertEqual(len(rs_education.cyrillic_differences(arts, "Закон о премјеру", gazette, title_below=True)), 1)
+
+    def test_cadastre_act_is_cyrillic(self):
+        folder = ROOT / "corpus" / "rs" / "zakon-o-premjeru-i-katastru-nepokretnosti"
+        meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+        self.assertEqual(meta["title"], "Закон о премјеру и катастру непокретности")
+        text = " ".join(" ".join(a["paragraphs"] + [a.get("heading", ""), a.get("part", "")])
+                        for a in map(json.loads, (folder / "articles.jsonl").read_text(encoding="utf8").splitlines()))
+        letters = set(re.findall(r"[A-Za-zčćžšđČĆŽŠĐ]+", text))   # Latin: only the Roman numerals of the part titles
+        self.assertLessEqual(letters, {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"})
+        edits = json.loads((Path(__file__).resolve().parent / "amendments"
+                            / "rs-zakon-o-premjeru-i-katastru-nepokretnosti.json").read_text(encoding="utf8"))
+        self.assertIn("Концесији и дугорочном закупу", json.dumps(edits, ensure_ascii=False))
+
+
 class DivisionTest(unittest.TestCase):
     def test_cyrillic_j_in_capitals(self):
         self.assertTrue(fetch_act.is_division("OSNIVANјE I PRESTANAK RADA BANKE"))
