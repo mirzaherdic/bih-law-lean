@@ -1,0 +1,23 @@
+{
+  "title": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+  "source_urls": [
+    "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+    "https://web.archive.org/web/20180821002540id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf"
+  ],
+  "fetched_at": "2026-12-16T21:54:45Z",
+  "consolidated": false,
+  "articles": 17,
+  "notes": [
+    "Bylaw of the RS Minister of Labour and Veterans' and Disabled Persons' Protection under Zakon o penzijskom i invalidskom osiguranju (RS; corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju) čl. 34 st. 8 (the procedure for establishing and reviewing the jobs on which insurance periods count with increased duration, the kinds of risk, the documentation and the conditions for the authorised organisations), 26 June 2013; in force on the eighth day after publication (čl. 16). Službeni glasnik Republike Srpske 57/13 (8. 7. 2013).",
+    "Text: the gazette pages as posted by the RS Ministry of Labour and Veterans' and Disabled Persons' Protection in its folder mpb/PAO/Documents on vladars.net (listed by the Wayback Machine, https://web.archive.org/cdx/search/cdx?url=vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/&matchType=prefix, read 2026-12-16, MH-130); vladars.net does not answer from the runner, so the PDF was read from the Wayback Machine snapshot named in source_urls. The PDF has a text layer (Cyrillic, extracted by pdf_text.py); the gazette number and date are those of the pages' running headers.",
+    "Прилог 1 (the methodology for the analysis and opinion, čl. 4 st. 2) is not ingested.",
+    "Amended by the Правилник о допуни Правилника о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем (Službeni glasnik Republike Srpske 45/14, 3. 6. 2014, p. 38; posted in the same folder, 'Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf'; in force on the eighth day after publication, its čl. 2), which inserts čl. 12a; applied here.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2012–2026 (gazette_toc.py --gazette rs --match VJESTACENJ --match 'UVECANIM TRAJANJEM' --match 'PROFESIONALNIH BOLESTI' --match 'TJELESNIH OSTECENJA' --match PENZIJ --match INVALIDSK, read 2026-12-16, MH-130; 1 791 issues; issues that list no act and whose PDF was not conclusive: 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104) list 57/13, 45/14 and no other act amending or replacing it.",
+    "Kept as printed: 'равизију' (čl. 12, for 'ревизију').",
+    "Lines joined (a paragraph broken in the source): 'ж осигурања рачуна са увећаним' + 'трајањем могу да поднесу посло'; '(2) Евиденције из става 1. ово' + the next line.",
+    "Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-postupku-utvrdjivanja-radnih-mjesta-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem.json; every inserted text was found in the amending act): 45/14 čl. 1: insert_article čl. 12a."
+  ]
+}
