@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124).
+"""Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124,
+MH-395).
 
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
 Scope: the main bylaws (rulebooks) of the laws ingested by MH-123/MH-340/MH-341 that are freely available from an
 official source. The survey of the four legal orders, with what could not be read and why, is in corpus/SOURCES.md
-("Health insurance bylaws (MH-124)").
+("Health insurance bylaws (MH-124)" and "Health insurance bylaws, part 2 (MH-395)").
 
 Sources:
   - RS: the gazette pages of Službeni glasnik Republike Srpske that the Health Insurance Fund of RS (Fond zdravstvenog
@@ -17,6 +18,11 @@ Sources:
     way and applied by amend.py (edits in scripts/corpus/amendments/rs-<slug>.json), every inserted text checked
     against the amending act's page (labour_bylaws.apply_amendments).
   - state: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML).
+  - FBiH: the gazette pages of Službene novine Federacije BiH that the inspection authority of West Herzegovina Canton
+    (Uprava za inspekcijske poslove ŽZH) posts on uip-zzh.com; the 2002 pages are set in the old YU font, decoded line
+    by line (act["decode"] = yu_font.decode), and their paragraphs are not numbered (line_paragraphs).
+
+The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 
 Forms and lists printed after an act's last article (prilozi, obrasci, the list of medical devices) are not ingested;
 each act's notes say so. --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
@@ -31,10 +37,17 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import labour_bylaws as lb  # noqa: E402  (source, cut, joins, corrections, amendments and the build are shared)
+import yu_font  # noqa: E402
 
 FUND = "https://zdravstvo-srpske.org/wp-content/uploads/"
 FUND_LIST = "https://zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/"
 SL = "https://www.sluzbenilist.ba/page/akt/"
+ZZH = "https://uip-zzh.com/Datoteke/Legislativa/"
+ZZH_SOURCE = ("Text: the gazette pages of Službene novine Federacije BiH as posted by the Uprava za inspekcijske poslove "
+              "Županije Zapadnohercegovačke (the inspection authority of West Herzegovina Canton) on its page "
+              "'Legislativa → Inspektorat zdravstva i veterinarstva' (https://uip-zzh.com/zakoni-detaljno?id=5, read "
+              "2026-12-16). The PDF is a page range of the gazette issue with a text layer; it holds the end of an "
+              "earlier act before this one, which is cut off.")
 
 RS_SOURCE = ("Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
              "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's "
@@ -226,6 +239,104 @@ ACTS = [
                                  "обезбјеђивање-медицинске-рехабилитације-1.pdf"),
                      "start": "На основу члана 43. став 7. и члана 101. тачка 3)", "end": "Број: 02/002-2163-7/26"}],
     ),
+    rs_act(
+        "uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade",
+        "Упутство о садржају медицинске и финансијске документације за поврат исплаћене накнаде плате и новчане накнаде",
+        "Službeni glasnik Republike Srpske 15/26, 82/26", "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 87 st. 6",
+        "2026/03/Упутство-о-садржају-медицинске-и-финансијске-документације-за-поврат-исплаћене-накнаде-плате-и-новчане-"
+        "накнаде.pdf",
+        "На основу члана 87. став 6. и члана 102. тачка 2) Закона о обавезном здравственом осигурању",
+        "Број: 01/004-751/26",
+        [
+            "Bylaw of the acting director of the Health Insurance Fund of RS under " + LAW_RS + " čl. 87 st. 6 and čl. "
+            "102 tač. 2 (the medical and financial documents an employer files to recover the wage compensation paid "
+            "for temporary inability to work longer than 30 days, and a self-employed insured person files for the "
+            "compensation), 4 February 2026; in force on 2 March 2026 (its point 16). Službeni glasnik Republike Srpske "
+            "15/26 (23. 2. 2026), from p. 32. It repealed the instruction of the same title, 113/23 and 36/24 (point 15).",
+            "The instruction is divided into numbered points (тачка 1.–16.), not articles; each point is stored as the "
+            "entry 'čl. N', N being the point's number (the corpus format has no entry for a point of an act). Cite "
+            "them as points: 'čl. 6' here is тачка 6.",
+            "The forms (Прилог 1–6: Образац Реф – 01, 02, 03, 03а, 04 and the medical forms of point 14) printed after "
+            "the signature are not ingested.",
+            "Amended by the Упутство о измјенама Упутства … (Službeni glasnik Republike Srpske 82/26, 2. 9. 2026, p. "
+            "58; posted by the Fund; acting director, 30 July 2026, broj 01/004-751-1/26; in force on the eighth day after publication, its point "
+            "4): its points 1–3 replace Прилог 3 (point 6 subpoint 1), Прилог 5 (point 9) and Прилог 6 (point 14) by "
+            "new annexes, which are not ingested; no ingested word changes.",
+            RS_LIST.format("82/26 as the only amending act").replace("MH-124;", "MH-124, again MH-395;"),
+        ],
+        append_to_previous=["2026. године, доноси", "Фонд), на Обрасцу Реф – 01"],
+        points_as_articles="Члан",
+    ),
+    rs_act(
+        "pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja",
+        "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+        "Službeni glasnik Republike Srpske 48/24", "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 45 st. 5",
+        "2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+        "На основу члана 45. став 5. Закона о обавезном здравственом осигурању", "Број: 11/06-020-30/23",
+        [
+            "Bylaw of the RS Minister of Health and Social Protection under " + LAW_RS + " čl. 45 st. 5 (the bases of "
+            "the standards and norms of health care from compulsory health insurance) and the Zakon o republičkoj "
+            "upravi čl. 76 st. 2, 30 May 2024; in force on the eighth day after publication (čl. 42). Službeni glasnik "
+            "Republike Srpske 48/24 (6. 6. 2024), from p. 6. It repealed the rulebook of the same title, 18/11, 83/11, 76/12 and 14/14 (čl. 41).",
+            "The annexes (Прилог 1–20: the tables of standards and norms by level of care and activity, to which the "
+            "articles refer) are not ingested.",
+            RS_LIST.format("no amending act").replace("MH-124;", "MH-124, again MH-395;"),
+        ],
+        append_to_previous=["2024. године, доноси"],
+        corrections=[("за хирургију специјалистичкоконсултативне", "за хирургију специјалистичко-консултативне",
+                      "a compound hyphenated at a line end, which the text layer joins without its hyphen; the act "
+                      "writes 'специјалистичко-консултативн…' everywhere else")],
+    ),
+    {
+        "jurisdiction": "fbih",
+        "slug": "pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja",
+        "title": "Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja",
+        "gazette": "Službene novine Federacije BiH 31/02, 20/19",
+        "law": "Zakon o zdravstvenom osiguranju (FBiH) čl. 35 st. 4, čl. 122",
+        "url": ZZH + "5_20251121_1129_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-31-02.pdf",
+        "start": "Na osnovu člana 35 stav 4. i člana 122. Zakona o zdravstvenom osiguranju",
+        "end": "Broj 01-37-3365/02",
+        "decode": yu_font.decode,
+        "line_paragraphs": True,   # paragraphs are not numbered; the page's lines are paragraphs once joined
+        "amendments": [{"act": "20/19", "file": "20-19.pdf",
+                        "url": ZZH + "5_20251121_1130_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-"
+                                     "20-19.pdf",
+                        "start": "Na osnovu člana 35. stav (4) Zakona o zdravstvenom osiguranju",
+                        "end": "Ministar Doc. dr. Vjekoslav Mandić"}],
+        "notes": [
+            "Bylaw of the Federal Minister of Health under the Zakon o zdravstvenom osiguranju (FBiH; corpus/fbih/"
+            "zakon-o-zdravstvenom-osiguranju) čl. 35 st. 4 and čl. 122 (the manner of exercising rights from "
+            "compulsory health insurance: primary, specialist and hospital care, referral outside the canton and at "
+            "the cost of the federal solidarity fund, the two-instance procedure), 28 June 2002; in force on the "
+            "eighth day after publication (čl. 42). Službene novine Federacije BiH 31/02 (12. 7. 2002).",
+            ZZH_SOURCE,
+            "The old gazette font draws č, ž, š, ć, đ, Č, Ž, Š on ASCII code points ('~lan', 'Slu`bene', 'za{tite'); "
+            "decoded by yu_font.decode (the page has no w or q of its own, which that table would read as nj and lj).",
+            "Čl. 28 st. 1 names a consent form 'koji je sastavni dio ovog pravilnika'; the posted pages end at the "
+            "signature and print no form, so none is ingested.",
+            "Kept as published: čl. 41 is headed 'Članak 41.'; 'pravilniika' (čl. 21), 'pavilnika' (čl. 23), "
+            "'stučnog' (čl. 20), 'zdrastvene' (čl. 19), 'Osigurno' (čl. 34), 'slučajevim' (čl. 5), 'preveznog' (čl. "
+            "20), 'područna ambulantna' (čl. 34), 'u koju je upuće.' (čl. 22, the end of the article).",
+            "Amended by the Pravilnik o dopuni Pravilnika o načinu ostvarivanja prava iz obaveznog zdravstvenog "
+            "osiguranja (Službene novine Federacije BiH 20/19, 29. 3. 2019, p. 7; Federal Minister of Health, 25 March "
+            "2019; in force on the eighth day after publication, its čl. 2), applied here: it inserts čl. 38a "
+            "(co-financing of services, medicines and medical devices the institute does not finance). The page "
+            "prints it in Serbian (Cyrillic), Bosnian and Croatian; the Bosnian text is taken.",
+            "Amendments: the act lists of Službene novine FBiH 2002–2007 (gazette_toc.py --gazette fbih --match "
+            "'OSTVARIVANJA PRAVA IZ OBAVEZNOG', read 2026-12-16, MH-395) list only 31/02 itself, and those of 2008–2026 "
+            "(read in MH-124, corpus/SOURCES.md 'Health insurance bylaws (MH-124)') list 20/19 as the only act "
+            "amending it.",
+        ],
+        "append_to_previous": ["30/97 i 7/02), federalni ministar zdravstva", "Federalni zavod osiguranja i reosiguranja) "
+                               "zaključio", "Zakona o zdravstvenom osiguranju.", "Odluka o utvrđivanju prioriteta u "
+                               "zdravstvenoj zaštiti), do", "19. ovog pravilniika osigurano."],
+        "corrections_all": [("med i - cine", "medicine", "a word hyphenated at a line end and split with spaces"),
+                            ("med i cine", "medicine", "the text layer splits the word with spaces"),
+                            ("or gan", "organ", "the text layer splits the word with a space"),
+                            ("da tum", "datum", "the text layer splits the word with a space")],
+        "corrections": [("or - gan", "organ", "a word hyphenated at a line end and split with a space"),
+                        ("pe riod", "period", SPLIT), ("stu pa", "stupa", SPLIT)],
+    },
     {
         "jurisdiction": "state",
         "slug": "pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-"
@@ -299,7 +410,7 @@ def main() -> int:
         if args.only and act["slug"] != args.only:
             continue
         if args.list:
-            print("\n".join(lb.cut(act, lb.text_lines(act, lb.source(act, args.offline)))))
+            print("\n".join(lb.source_lines(act, args.offline)))
             continue
         lb.build(act, args.offline)
         note_mixed_script(act)
