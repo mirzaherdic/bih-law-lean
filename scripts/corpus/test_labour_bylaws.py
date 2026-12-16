@@ -53,6 +53,11 @@ class RomanPointsAsArticles(unittest.TestCase):
         self.assertEqual(lb.roman_points_as_articles(["iz točke I. ove Odluke", "XI ove Odluke", "IV ."], "Članak"),
                          ["iz točke I. ove Odluke", "XI ove Odluke", "IV ."])
 
+    def test_arabic(self):
+        out = lb.roman_points_as_articles(["NAREDBU", "I.", "Tekst.", "XIV.", "Cijena.", "XVII."], "Članak", arabic=True)
+        self.assertEqual(out, ["NAREDBU", "Članak 1.", "Tekst.", "Članak 14.", "Cijena.", "Članak 17."])
+        self.assertEqual([lb.roman(n) for n in ("IV", "IX", "XVII", "XL")], [4, 9, 17, 40])
+
 
 if __name__ == "__main__":
     unittest.main()
