@@ -32,12 +32,17 @@ identifikaciji i praćenju." The RS decision's čl. 17 st. 5–6 say the same in
 става 5. овог члана обвезници, могу успоставити пословни однос под условом да постоје одговарајући
 заштитни механизми …").
 
-Scope: each decision applies to the obliged entities its Agency supervises (FBiH čl. 3 st. 1: "banke i
-bankarske grupe, mikrokreditne organizacije, lizing društva, mjenjače, faktoring društva" and others
+Scope: each decision applies to the obliged entities its Agency supervises (FBiH čl. 3 st. 1: "a) banke i
+bankarske grupe, b) mikrokreditne organizacije, lizing društva, mjenjače, faktoring društva;" and others
 under the Agency's supervision; RS čl. 3 st. 1: banks, microcredit organisations, leasing providers,
 e-money institutions and others under the Agency's supervision); all are obliged entities of law čl. 5
-st. 1. Terms have the law's meaning (FBiH čl. 2 st. 1). The law does not define "finansijska
-institucija".
+st. 1. Terms have the law's meaning (FBiH čl. 2 st. 1). Law čl. 4 tač. pp: "finansijske institucije" are
+"pravna lica u finansijskom sektoru", notably banks, microcredit organisations, "lica koja obavljaju
+poslove finansijskog lizinga" and others mainly in financial business; exchange offices and e-money
+institutions are not named, so whether the obliged entity is a financial institution stays a feature.
+čl. 4 tač. m: a "poslovni odnos" is a relationship expected to last; a loan or leasing contract is one, and
+is not the opening of an account. (The fresh encoding, commit c7ef2ae, said the law has no definition of
+financial institution; that was wrong, found on comparison, and changes no norm or proof.)
 
 Kept explicit:
 * situation: an obliged entity under one of the two decisions, about to establish a business
