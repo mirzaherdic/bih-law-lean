@@ -324,6 +324,16 @@ class CyrillicTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             rs_education.cyrillic("WGS84")
 
+    def test_latin_words_kept(self):
+        keep = frozenset({"clausula", "intabulandi"})
+        self.assertEqual(rs_education.cyrillic("na stjecaoca (clausula intabulandi). Njegova", keep),
+                         "на стјецаоца (clausula intabulandi). Његова")
+
+    def test_lookalikes(self):
+        text, found = rs_education.lookalikes("којe служи, рјешавањa питања, Volksbank а.д.")
+        self.assertEqual(text, "које служи, рјешавања питања, Volksbank а.д.")
+        self.assertEqual(found, ["којe", "рјешавањa"])
+
     def test_letter_mismatches(self):
         latin = [{"article": "čl. 1", "part": "X GEODETSKE RADNJE", "heading": "Ovlašćenja", "paragraphs": ["(1) Uprava."]}]
         cyr = rs_education.cyrillic_articles(latin)
@@ -351,6 +361,16 @@ class CyrillicTest(unittest.TestCase):
         edits = json.loads((Path(__file__).resolve().parent / "amendments"
                             / "rs-zakon-o-premjeru-i-katastru-nepokretnosti.json").read_text(encoding="utf8"))
         self.assertIn("Концесији и дугорочном закупу", json.dumps(edits, ensure_ascii=False))
+
+    def test_property_act_is_cyrillic(self):
+        folder = ROOT / "corpus" / "rs" / "zakon-o-stvarnim-pravima"
+        meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+        self.assertEqual(meta["title"], "Закон о стварним правима")
+        text = " ".join(" ".join(a["paragraphs"] + [a.get(k, "") for k in ("heading", "section", "part")])
+                        for a in map(json.loads, (folder / "articles.jsonl").read_text(encoding="utf8").splitlines()))
+        letters = set(re.findall(r"[A-Za-zčćžšđČĆŽŠĐ]+", text))   # Latin: part numerals and 'clausula intabulandi' (MH-412)
+        self.assertLessEqual(letters, {"I", "II", "III", "IV", "V", "clausula", "clausule", "intabulandi"})
+        self.assertNotIn("„", text)   # the gazette's quotation marks “…”
 
 
 class DivisionTest(unittest.TestCase):

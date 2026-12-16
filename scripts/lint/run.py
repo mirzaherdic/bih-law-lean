@@ -873,7 +873,9 @@ FIELDS = {"broken_internal_ref": REF_FIELDS, "ref_to_deleted": REF_FIELDS, "brok
 
 
 def key(e: dict) -> tuple:
-    return (e["category"], e["act"], e["article"], e["quote"], e["target"])
+    """An entry's identity. The quote is compared in Latin, so that an entry keeps its id when its act is rewritten in
+    the script its gazette prints (RS Zakon o stvarnim pravima, MH-412: LINT-00065)."""
+    return (e["category"], e["act"], e["article"], latin(e["quote"]), e["target"])
 
 
 def main() -> int:
