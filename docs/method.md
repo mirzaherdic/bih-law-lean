@@ -153,6 +153,39 @@ and so misses a collision and wrongly lists a norm as unreachable.
 do not record one as a `duty_conflict` of two of its norms, and do not give it a `BIH-` id; report it as
 `docs/collective.md` ("Recording") says.
 
+**Threshold-grid search (MH-351).** Where norms sort cases by amounts, dates or counts compared with
+constant thresholds (a fee by the value of the claim, a deadline by the number of employees),
+`BihLaw/Threshold.lean` (on Lexifina's `Logic.Kernel.Measure`/`Grid`, `docs/lexifina.md`) decides overlaps
+and gaps for **every** value by searching a finite grid: per measure, `0` and the thresholds named for it.
+Rules for using it:
+
+- Write each condition in the surface grammar `Condition` with the endpoint as the text gives it (`lt`
+  "below/manje od", `le` "up to/do", `gt` "above/više od", `ge` "from/od … i više", `eq`) and the threshold's
+  unit; `Condition.eval_compile` proves the compiled form means exactly that. Pick an exact whole unit
+  (fening, not KM with decimals; calendar day or working day, never one for the other) and say which in
+  the measure's `unit`. "Do 1.000 KM" inclusive or not is a reading of the article: quote it.
+- A date is a measure in days counted from a fixed epoch (unit e.g. "day since 1.1.2000"), not a `YYYYMMDD`
+  number (`BihLaw.Temporal`'s `Date` is for validity windows, not for the grid): `le`/`gt` move the endpoint by one unit, and the day after 20250131 is not 20250132. Counting
+  days between dates is the formalizer's work, done once and stated; date arithmetic inside a condition
+  ("15 days from service") is `computed`.
+- The checks answer `unsupported` (no result) for a measure compared with another measure, a computed
+  value or outcome (a percentage, a date plus some days), an open term, a measure that is not whole and
+  non-negative (`Scale.dense`, `.signed`), a threshold in another unit than its measure, an undeclared
+  measure. Never "fix" such a case by inventing a threshold; formalize it by hand or leave it.
+- `none` is verified for every value (`checkOverlaps_none`, `checkGaps_none`); `found` lists concrete
+  counterexamples, each proved real (`checkOverlaps_found`, `checkGaps_found`); `tooLarge` means the grid
+  (computed before it is built) exceeds the bound (default 100 000 points) and nothing was searched.
+- A gap is always relative to the domain passed to `checkGaps`; state that domain from the act's scope
+  article, never "all values" by default (`defects` kind `gap`, "Defects other than conflicts").
+- Outcomes clash only if no conduct honours both (`Outcomes.exact` for fixed values, `Outcomes.bounds` for
+  "at most"/"at least" limits): two compatible bounds are no conflict.
+- For BiH norms use `ThresholdNorm` (its `when` is the article's conditions minus its exceptions, proved
+  equal to `Norm.applies`). A grid entry is a `Collide` (`collide_of_found`) and so only a `Candidate`:
+  certification still proves `GenuineConflict` with `¬ Settled` both ways, and the cross-check is unchanged.
+
+`BihLaw/ThresholdDemo.lean` shows each case on fictional schedules; `scripts/audit/test_threshold.py`
+checks that a "no overlap"/"no gap" proof does not compile on the defective schedules.
+
 ## Temporal scope
 
 Two norms collide only on a day both govern. `BihLaw/Temporal.lean` (MH-347) says when a provision

@@ -1,0 +1,756 @@
+import BihLaw.Search
+import Logic.Kernel.Grid
+
+/-!
+# BihLaw.Threshold
+
+Verified threshold-grid search (MH-351) for schedules that sort cases by **amounts, dates and
+counts** compared with constant thresholds: a fee by the value of a claim, a deadline by the number
+of employees, a duty from a date on. Built on Lexifina's `Logic.Kernel.Measure` and
+`Logic.Kernel.Grid` (vendored, `docs/lexifina.md`).
+
+The values of a measure are endless, yet a schedule that compares measure `i` only with the
+thresholds it names for `i` treats alike all values between two neighbouring thresholds. So it is
+enough to look, measure by measure, at `0` and the named thresholds: a finite grid. This module
+
+* fixes a **surface grammar** (`Condition`) with the endpoint written as in the text (`lt`, `le`,
+  `gt`, `ge`, `eq`) and the unit of every threshold, and proves the compiled condition means
+  exactly what the surface says (`Condition.eval_compile`): strict and inclusive endpoints differ
+  by one whole unit, never by a guess;
+* refuses what the grid cannot decide (`Unsupported`): a measure compared with another measure, a
+  computed value or outcome (a percentage of the amount, a date plus some days), an open term, a
+  measure that is not counted in non-negative whole units (a dense or signed quantity), a
+  threshold in another unit than its measure (no conversion is ever assumed, so calendar days are
+  never working days and KM are never fening). Such a schedule gets `unsupported`, not a result;
+* computes the grid's size **before** building it and answers `tooLarge` above a limit;
+* returns concrete counterexamples (`found`), each proved to be one (`checkOverlaps_found`,
+  `checkGaps_found`), or a proof that there is none for **every** value (`checkOverlaps_none`,
+  `checkGaps_none`, gaps always against an explicitly given domain);
+* maps BiH norms (`BihLaw.Defeasible`, exceptions included) to schedules (`ThresholdNorm`), so a
+  grid entry becomes a `Collide` and then a `BihLaw.Search.Candidate`, which is genuine only with
+  `¬ Settled` both ways.
+
+A result is about the formal schedule. Whether the measures, units, thresholds and outcomes say
+what the articles say is checked as for any formal norm (`docs/method.md`); compilation alone is
+never a legal conclusion.
+-/
+
+namespace BihLaw.Threshold
+
+open Logic
+
+/-! ## Measures and the surface grammar -/
+
+/-- How a measure is counted. Only `whole` (non-negative whole units: fening, calendar days,
+working days, persons, days since an epoch) is supported. -/
+inductive Scale where
+  | whole
+  /-- Fractions of the unit matter (a rate of 2.5 %): give an exact smaller unit instead. -/
+  | dense
+  /-- Negative values occur (a balance, a temperature). -/
+  | signed
+  deriving DecidableEq, Repr
+
+/-- A quantity the schedule sorts by, in one exact unit. -/
+structure Measure where
+  name : String
+  unit : String
+  scale : Scale := .whole
+  deriving Repr
+
+/-- A comparison with a threshold, with the endpoint as the text writes it. -/
+inductive Cmp where
+  | lt | le | gt | ge | eq
+  deriving DecidableEq, Repr
+
+/-- The comparison's meaning on whole numbers. -/
+def Cmp.Holds : Cmp → Nat → Nat → Prop
+  | .lt, x, k => x < k
+  | .le, x, k => x ≤ k
+  | .gt, x, k => k < x
+  | .ge, x, k => k ≤ x
+  | .eq, x, k => x = k
+
+/-- An atomic condition. Only `cmp` is supported; the others exist so that a formalizer can write
+what the article says and get `unsupported` instead of a silently wrong result. -/
+inductive Atom where
+  /-- Measure number `measure` compared with the constant `k`, given in `unit`. -/
+  | cmp (measure : Nat) (op : Cmp) (k : Nat) (unit : String)
+  /-- One measure compared with another (paid amount below the amount due). -/
+  | measures (a : Nat) (op : Cmp) (b : Nat)
+  /-- A value computed from the case (a date plus 15 working days, 2 % of the amount). -/
+  | computed (what : String)
+  /-- A condition only a body can decide ('opravdani razlozi'). -/
+  | openTerm (words : String)
+  deriving Repr
+
+inductive Condition where
+  | atom (a : Atom)
+  | and (a b : Condition)
+  | or (a b : Condition)
+  | not (a : Condition)
+  | always
+  deriving Repr
+
+/-- Why a schedule is outside what the grid decides. -/
+inductive Unsupported where
+  | unknownMeasure (measure : Nat)
+  | notWhole (measure : String)
+  | unitMismatch (measure measureUnit thresholdUnit : String)
+  | measureVsMeasure (a b : Nat)
+  | computed (what : String)
+  | openTerm (words : String)
+  | computedOutcome (cite what : String)
+  deriving DecidableEq, Repr
+
+/-- Meaning of a supported atom. Unsupported atoms are read as `False` here only so that the
+compiled form is total; any condition containing one is reported `unsupported` by the checks. -/
+def Atom.Holds (x : Nat → Nat) : Atom → Prop
+  | .cmp i op k _ => op.Holds (x i) k
+  | _ => False
+
+def Condition.Holds (x : Nat → Nat) : Condition → Prop
+  | .atom a => a.Holds x
+  | .and a b => a.Holds x ∧ b.Holds x
+  | .or a b => a.Holds x ∨ b.Holds x
+  | .not a => ¬ a.Holds x
+  | .always => True
+
+/-- The atom in Lexifina's threshold grammar (`under i k`: `x i < k`; `atLeast i k`: `k ≤ x i`).
+On whole numbers `≤ k` is `< k + 1` and `> k` is `≥ k + 1`. -/
+def Atom.compile : Atom → GCond
+  | .cmp i .lt k _ => .under i k
+  | .cmp i .le k _ => .under i (k + 1)
+  | .cmp i .gt k _ => .atLeast i (k + 1)
+  | .cmp i .ge k _ => .atLeast i k
+  | .cmp i .eq k _ => .both (.atLeast i k) (.under i (k + 1))
+  | _ => .neg .always
+
+def Condition.compile : Condition → GCond
+  | .atom a => a.compile
+  | .and a b => .both a.compile b.compile
+  | .or a b => .either a.compile b.compile
+  | .not a => .neg a.compile
+  | .always => .always
+
+/-- The compiled condition means what the surface condition says, endpoints included. -/
+theorem Atom.eval_compile (a : Atom) (x : Nat → Nat) : a.compile.eval x = true ↔ a.Holds x := by
+  cases a with
+  | cmp i op k u =>
+    cases op <;>
+      simp only [Atom.compile, Atom.Holds, Cmp.Holds, GCond.eval, decide_eq_true_eq,
+        Bool.and_eq_true] <;> omega
+  | measures => simp [Atom.compile, Atom.Holds, GCond.eval]
+  | computed => simp [Atom.compile, Atom.Holds, GCond.eval]
+  | openTerm => simp [Atom.compile, Atom.Holds, GCond.eval]
+
+theorem Condition.eval_compile (c : Condition) (x : Nat → Nat) :
+    c.compile.eval x = true ↔ c.Holds x := by
+  induction c with
+  | atom a => exact a.eval_compile x
+  | and a b iha ihb =>
+    simp only [Condition.compile, GCond.eval, Bool.and_eq_true, Condition.Holds, iha, ihb]
+  | or a b iha ihb =>
+    simp only [Condition.compile, GCond.eval, Bool.or_eq_true, Condition.Holds, iha, ihb]
+  | not a ih =>
+    simp only [Condition.compile, GCond.eval, Bool.not_eq_true', Condition.Holds, ← ih]
+    cases a.compile.eval x <;> simp
+  | always => simp [Condition.compile, GCond.eval, Condition.Holds]
+
+instance (c : Condition) (x : Nat → Nat) : Decidable (c.Holds x) :=
+  decidable_of_iff _ (c.eval_compile x)
+
+/-! ### What the grid cannot decide -/
+
+def Atom.problems (ms : List Measure) : Atom → List Unsupported
+  | .cmp i _ _ u =>
+    match ms[i]? with
+    | none => [.unknownMeasure i]
+    | some m =>
+      (if m.scale = .whole then [] else [.notWhole m.name]) ++
+        (if m.unit = u then [] else [.unitMismatch m.name m.unit u])
+  | .measures a _ b => [.measureVsMeasure a b]
+  | .computed w => [.computed w]
+  | .openTerm w => [.openTerm w]
+
+def Condition.problems (ms : List Measure) : Condition → List Unsupported
+  | .atom a => a.problems ms
+  | .and a b | .or a b => a.problems ms ++ b.problems ms
+  | .not a => a.problems ms
+  | .always => []
+
+/-- A condition without problems names only declared measures. -/
+theorem Condition.scoped {ms : List Measure} {c : Condition} (h : c.problems ms = []) :
+    ∀ p ∈ c.compile.consts, p.1 < ms.length := by
+  induction c with
+  | atom a =>
+    cases a with
+    | cmp i op k u =>
+      have hi : i < ms.length := by
+        simp only [Condition.problems, Atom.problems] at h
+        cases hm : ms[i]? with
+        | none => rw [hm] at h; cases h
+        | some m => exact (List.getElem?_eq_some_iff.1 hm).1
+      intro p hp
+      cases op <;> simp only [Condition.compile, Atom.compile, GCond.consts, List.mem_singleton,
+        List.mem_append] at hp <;> rcases hp with rfl | rfl <;> exact hi
+    | measures => simp [Condition.problems, Atom.problems] at h
+    | computed => simp [Condition.problems, Atom.problems] at h
+    | openTerm => simp [Condition.problems, Atom.problems] at h
+  | and a b iha ihb | or a b iha ihb =>
+    simp only [Condition.problems, List.append_eq_nil] at h
+    intro p hp
+    simp only [Condition.compile, GCond.consts, List.mem_append] at hp
+    rcases hp with hp | hp
+    · exact iha h.1 p hp
+    · exact ihb h.2 p hp
+  | not a ih => exact ih h
+  | always => intro p hp; cases hp
+
+/-! ## Schedules -/
+
+/-- What a rule gives where it applies: a fixed outcome, or one computed from the case
+(unsupported). -/
+inductive Outcome (Out : Type) where
+  | fixed (o : Out)
+  | computed (what : String)
+
+structure Rule (Out : Type) where
+  cite : String
+  when : Condition
+  out : Outcome Out
+
+/-- Rules over declared measures, with the relation saying which two outcomes cannot both be
+honoured. -/
+structure Schedule (Out : Type) where
+  measures : List Measure
+  rules : List (Rule Out)
+  clash : Out → Out → Bool
+
+namespace Schedule
+
+variable {Out : Type} (sch : Schedule Out)
+
+/-- **No overlap**, read directly on the schedule: for every value of the measures, two rules
+that both apply never give clashing outcomes. -/
+def Consistent : Prop :=
+  ∀ (x : Nat → Nat) (r₁ r₂ : Rule Out) (o₁ o₂ : Out), r₁ ∈ sch.rules → r₂ ∈ sch.rules →
+    r₁.out = .fixed o₁ → r₂.out = .fixed o₂ → r₁.when.Holds x → r₂.when.Holds x →
+      sch.clash o₁ o₂ = false
+
+/-- **No gap on `dom`**: for every value of the measures in the domain, some rule applies and
+gives an outcome. -/
+def Complete (dom : Condition) : Prop :=
+  ∀ x : Nat → Nat, dom.Holds x → ∃ r ∈ sch.rules, ∃ o, r.out = .fixed o ∧ r.when.Holds x
+
+def ruleProblems (r : Rule Out) (ms : List Measure) : List Unsupported :=
+  r.when.problems ms ++ match r.out with
+    | .fixed _ => []
+    | .computed w => [.computedOutcome r.cite w]
+
+def problems : List Unsupported := sch.rules.flatMap fun r => ruleProblems r sch.measures
+
+/-- The rule in compiled form, if its outcome is fixed. -/
+def Rule.compile? : Rule Out → Option (GRule Out)
+  | ⟨cite, when, .fixed o⟩ => some ⟨cite, when.compile, o⟩
+  | ⟨_, _, .computed _⟩ => none
+
+def toGLaw : GLaw Out := ⟨sch.measures.length, sch.rules.filterMap Rule.compile?, sch.clash⟩
+
+theorem mem_toGLaw {r : Rule Out} {o : Out} (hr : r ∈ sch.rules) (ho : r.out = .fixed o) :
+    (⟨r.cite, r.when.compile, o⟩ : GRule Out) ∈ sch.toGLaw.rules := by
+  apply List.mem_filterMap.2
+  refine ⟨r, hr, ?_⟩
+  obtain ⟨c, w, out⟩ := r
+  simp only at ho
+  subst ho
+  rfl
+
+theorem of_mem_toGLaw {g : GRule Out} (hg : g ∈ sch.toGLaw.rules) :
+    ∃ r ∈ sch.rules, r.cite = g.cite ∧ r.out = .fixed g.out ∧ r.when.compile = g.cond := by
+  obtain ⟨r, hr, he⟩ := List.mem_filterMap.1 hg
+  obtain ⟨c, w, out⟩ := r
+  cases out with
+  | fixed o =>
+    simp only [Rule.compile?, Option.some.injEq] at he
+    subst he
+    exact ⟨_, hr, rfl, rfl, rfl⟩
+  | computed => cases he
+
+end Schedule
+
+/-! ## The grid, bounded -/
+
+/-- The list without repeated entries (same members). -/
+def dedup (l : List (Nat × Nat)) : List (Nat × Nat) :=
+  l.foldr (fun p acc => if p ∈ acc then acc else p :: acc) []
+
+theorem mem_dedup {l : List (Nat × Nat)} {p : Nat × Nat} : p ∈ dedup l ↔ p ∈ l := by
+  induction l with
+  | nil => simp [dedup]
+  | cons q qs ih =>
+    show p ∈ (if q ∈ dedup qs then dedup qs else q :: dedup qs) ↔ _
+    split
+    · rename_i hq
+      rw [ih, List.mem_cons]
+      constructor
+      · exact Or.inr
+      · rintro (rfl | h)
+        · exact ih.1 hq
+        · exact h
+    · rw [List.mem_cons, ih, List.mem_cons]
+
+/-- The number of grid points, computed without building the grid. -/
+def gridSize (K : List (Nat × Nat)) : Nat → Nat
+  | 0 => 1
+  | n + 1 => gridSize K n * ((thresholdsOn K n).length + 1)
+
+theorem length_flatMap_map {A B : Type} (l : List A) (m : List B) (f : A → B → A) :
+    (l.flatMap fun v => m.map (f v)).length = l.length * m.length := by
+  induction l with
+  | nil => simp
+  | cons a as ih => simp [List.flatMap_cons, ih, Nat.succ_mul, Nat.add_comm]
+
+/-- `gridSize` is the grid's length, so the bound in the checks bounds the work. -/
+theorem length_grid (K : List (Nat × Nat)) (n : Nat) : (grid K n).length = gridSize K n := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    simp only [grid, gridSize]
+    rw [length_flatMap_map (grid K n) (0 :: thresholdsOn K n) (fun v k => v ++ [k]), ih]
+    rfl
+
+/-- On the grid point of `x` (each measure lowered to the largest of `0` and its thresholds not
+above it), a condition over thresholds in `K` and measures below `n` gives the same answer. -/
+theorem eval_gridPoint (K : List (Nat × Nat)) (n : Nat) (x : Nat → Nat) (c : GCond)
+    (hK : ∀ p ∈ c.consts, p ∈ K) (hn : ∀ p ∈ c.consts, p.1 < n) :
+    c.eval (vecFun (take (repv K x) n)) = c.eval x :=
+  (c.eval_congr _ _ fun p hp => vecFun_take _ _ _ (hn p hp)).trans (c.eval_repv K hK x)
+
+/-- The default bound on grid points. -/
+def defaultLimit : Nat := 100000
+
+namespace Schedule
+
+variable {Out : Type} (sch : Schedule Out)
+
+/-- The thresholds of the schedule, without repetition. -/
+def keys : List (Nat × Nat) := dedup sch.toGLaw.consts
+
+def overlapGridSize : Nat := gridSize sch.keys sch.measures.length
+
+def overlapEntries : List (List Nat × DRule (List Nat) Out × DRule (List Nat) Out) :=
+  sch.toGLaw.toDLaw.contradictions (grid sch.keys sch.measures.length)
+
+/-- The thresholds of the schedule and of the domain, without repetition. -/
+def gapKeys (dom : Condition) : List (Nat × Nat) := dedup (sch.toGLaw.consts ++ dom.compile.consts)
+
+def gapGridSize (dom : Condition) : Nat := gridSize (sch.gapKeys dom) sch.measures.length
+
+def gapPoints (dom : Condition) : List (List Nat) :=
+  sch.toGLaw.toDLaw.gaps (grid (sch.gapKeys dom) sch.measures.length)
+    (fun v => dom.compile.eval (vecFun v))
+
+end Schedule
+
+/-- The answer of the overlap check. Only `none` is a verified result for every value; `found`
+lists counterexamples (values of the measures in their order, and the two rules' citations, each
+pair in both orders); `unsupported` and `tooLarge` are no result at all. -/
+inductive Overlaps where
+  | unsupported (why : List Unsupported)
+  | tooLarge (points limit : Nat)
+  | found (entries : List (List Nat × String × String))
+  | none
+  deriving DecidableEq, Repr
+
+inductive Gaps where
+  | unsupported (why : List Unsupported)
+  | tooLarge (points limit : Nat)
+  | found (points : List (List Nat))
+  | none
+  deriving DecidableEq, Repr
+
+/-- Search the schedule for two rules that apply to the same values and give clashing outcomes. -/
+def checkOverlaps {Out : Type} (sch : Schedule Out) (limit : Nat := defaultLimit) : Overlaps :=
+  if !sch.problems.isEmpty then .unsupported sch.problems
+  else if limit < sch.overlapGridSize then .tooLarge sch.overlapGridSize limit
+  else match sch.overlapEntries with
+    | [] => .none
+    | es => .found (es.map fun e => (e.1, e.2.1.cite, e.2.2.cite))
+
+/-- Search the explicitly given domain `dom` for values no rule gives an outcome for. -/
+def checkGaps {Out : Type} (sch : Schedule Out) (dom : Condition) (limit : Nat := defaultLimit) :
+    Gaps :=
+  let ps := sch.problems ++ dom.problems sch.measures
+  if !ps.isEmpty then .unsupported ps
+  else if limit < sch.gapGridSize dom then .tooLarge (sch.gapGridSize dom) limit
+  else match sch.gapPoints dom with
+    | [] => .none
+    | vs => .found vs
+
+/-! ## Correctness of the checks -/
+
+namespace Schedule
+
+variable {Out : Type} {sch : Schedule Out}
+
+theorem scoped_of_problems (h : sch.problems = []) {r : Rule Out} (hr : r ∈ sch.rules) :
+    ∀ p ∈ r.when.compile.consts, p.1 < sch.measures.length := by
+  have : ruleProblems r sch.measures = [] :=
+    List.eq_nil_iff_forall_not_mem.2 fun u hu =>
+      List.not_mem_nil u (h ▸ List.mem_flatMap.2 ⟨r, hr, hu⟩)
+  simp only [ruleProblems, List.append_eq_nil] at this
+  exact Condition.scoped this.1
+
+theorem fixed_of_problems (h : sch.problems = []) {r : Rule Out} (hr : r ∈ sch.rules) :
+    ∃ o, r.out = .fixed o := by
+  cases hro : r.out with
+  | fixed o => exact ⟨o, rfl⟩
+  | computed w =>
+    have hu : Unsupported.computedOutcome r.cite w ∈ sch.problems :=
+      List.mem_flatMap.2 ⟨r, hr, by simp [ruleProblems, hro]⟩
+    rw [h] at hu; cases hu
+
+theorem problems_nil_of_checkOverlaps {limit : Nat} (h : ∀ ps, checkOverlaps sch limit ≠ .unsupported ps) :
+    sch.problems = [] := by
+  cases hp : sch.problems with
+  | nil => rfl
+  | cons u us =>
+    exfalso; apply h (u :: us)
+    simp [checkOverlaps, hp]
+
+/-- **Verified: no overlap for any value.** If the check answers `none`, then for every value of
+every measure (not only the grid points) no two applicable rules give clashing outcomes. -/
+theorem checkOverlaps_none {limit : Nat} (h : checkOverlaps sch limit = .none) : sch.Consistent := by
+  have hp : sch.problems = [] := problems_nil_of_checkOverlaps (by intro ps hc; rw [h] at hc; cases hc)
+  have he : sch.overlapEntries = [] := by
+    unfold checkOverlaps at h
+    rw [hp] at h
+    simp only [List.isEmpty_nil, Bool.not_true, Bool.false_eq_true, ↓reduceIte] at h
+    split at h
+    · cases h
+    · split at h
+      · assumption
+      · cases h
+  intro x r₁ r₂ o₁ o₂ hr₁ hr₂ ho₁ ho₂ h₁ h₂
+  cases hcl : sch.clash o₁ o₂
+  · rfl
+  · exfalso
+    let K := sch.keys
+    let n := sch.measures.length
+    have back : ∀ r ∈ sch.rules,
+        (r.when.compile).eval (vecFun (take (repv K x) n)) = r.when.compile.eval x := by
+      intro r hr
+      obtain ⟨o, ho⟩ := fixed_of_problems hp hr
+      exact eval_gridPoint K n x _
+        (fun p hp' => mem_dedup.2 (List.mem_flatMap.2 ⟨_, mem_toGLaw sch hr ho, hp'⟩))
+        (scoped_of_problems hp hr)
+    have hm : (take (repv K x) n, (⟨r₁.cite, fun v => r₁.when.compile.eval (vecFun v), fun _ => o₁⟩ :
+        DRule (List Nat) Out), (⟨r₂.cite, fun v => r₂.when.compile.eval (vecFun v), fun _ => o₂⟩ :
+        DRule (List Nat) Out)) ∈ sch.overlapEntries := by
+      refine (sch.toGLaw.toDLaw.mem_contradictions).2 ⟨take_repv_mem _ _ _,
+        List.mem_map_of_mem _ (mem_toGLaw sch hr₁ ho₁), List.mem_map_of_mem _ (mem_toGLaw sch hr₂ ho₂),
+        ?_, ?_, hcl⟩
+      · show r₁.when.compile.eval _ = true
+        rw [back r₁ hr₁]; exact (r₁.when.eval_compile x).2 h₁
+      · show r₂.when.compile.eval _ = true
+        rw [back r₂ hr₂]; exact (r₂.when.eval_compile x).2 h₂
+    rw [he] at hm
+    exact List.not_mem_nil _ hm
+
+/-- **Counterexamples are real.** Every entry of `found` names two rules of the schedule that both
+apply at the listed values and give clashing outcomes. -/
+theorem checkOverlaps_found {limit : Nat} {es : List (List Nat × String × String)}
+    (h : checkOverlaps sch limit = .found es) {v : List Nat} {c₁ c₂ : String} (hv : (v, c₁, c₂) ∈ es) :
+    ∃ r₁ ∈ sch.rules, ∃ r₂ ∈ sch.rules, ∃ o₁ o₂, r₁.cite = c₁ ∧ r₂.cite = c₂ ∧
+      r₁.out = .fixed o₁ ∧ r₂.out = .fixed o₂ ∧ r₁.when.Holds (vecFun v) ∧
+        r₂.when.Holds (vecFun v) ∧ sch.clash o₁ o₂ = true := by
+  have hes : es = sch.overlapEntries.map fun e => (e.1, e.2.1.cite, e.2.2.cite) := by
+    unfold checkOverlaps at h
+    split at h
+    · cases h
+    · split at h
+      · cases h
+      · split at h
+        · cases h
+        · injection h with h; exact h.symm
+  rw [hes] at hv
+  obtain ⟨⟨v', d₁, d₂⟩, hm, he⟩ := List.mem_map.1 hv
+  simp only [Prod.mk.injEq] at he
+  obtain ⟨rfl, rfl, rfl⟩ := he
+  obtain ⟨_, hd₁, hd₂, t₁, t₂, cl⟩ := (sch.toGLaw.toDLaw.mem_contradictions).1 hm
+  simp only [GLaw.toDLaw, List.mem_map] at hd₁ hd₂
+  obtain ⟨g₁, hg₁, rfl⟩ := hd₁
+  obtain ⟨g₂, hg₂, rfl⟩ := hd₂
+  obtain ⟨r₁, hr₁, ec₁, eo₁, ew₁⟩ := of_mem_toGLaw sch hg₁
+  obtain ⟨r₂, hr₂, ec₂, eo₂, ew₂⟩ := of_mem_toGLaw sch hg₂
+  refine ⟨r₁, hr₁, r₂, hr₂, g₁.out, g₂.out, ec₁, ec₂, eo₁, eo₂, ?_, ?_, cl⟩
+  · exact (r₁.when.eval_compile _).1 (ew₁ ▸ t₁)
+  · exact (r₂.when.eval_compile _).1 (ew₂ ▸ t₂)
+
+/-- A counterexample refutes consistency. -/
+theorem not_consistent_of_found {limit : Nat} {es : List (List Nat × String × String)}
+    (h : checkOverlaps sch limit = .found es) {e : List Nat × String × String} (he : e ∈ es) :
+    ¬ sch.Consistent := by
+  intro hc
+  obtain ⟨r₁, hr₁, r₂, hr₂, o₁, o₂, _, _, eo₁, eo₂, h₁, h₂, cl⟩ := checkOverlaps_found h he
+  rw [hc _ r₁ r₂ o₁ o₂ hr₁ hr₂ eo₁ eo₂ h₁ h₂] at cl
+  cases cl
+
+private theorem checkGaps_parts {dom : Condition} {limit : Nat} {r : Gaps}
+    (h : checkGaps sch dom limit = r) (hu : ∀ ps, r ≠ .unsupported ps) :
+    sch.problems = [] ∧ dom.problems sch.measures = [] := by
+  cases hp : sch.problems ++ dom.problems sch.measures with
+  | nil => exact List.append_eq_nil.1 hp
+  | cons u us =>
+    exfalso; apply hu (u :: us)
+    rw [← h]; simp [checkGaps, hp]
+
+/-- **Verified: no gap on the domain for any value.** -/
+theorem checkGaps_none {dom : Condition} {limit : Nat} (h : checkGaps sch dom limit = .none) :
+    sch.Complete dom := by
+  obtain ⟨hp, hd⟩ := checkGaps_parts h (by intro ps hc; cases hc)
+  have hg : sch.gapPoints dom = [] := by
+    unfold checkGaps at h
+    simp only [hp, hd, List.append_nil, List.isEmpty_nil, Bool.not_true, Bool.false_eq_true,
+      ↓reduceIte] at h
+    split at h
+    · cases h
+    · split at h
+      · assumption
+      · cases h
+  intro x hx
+  apply Classical.byContradiction
+  intro hn
+  let K := sch.gapKeys dom
+  let n := sch.measures.length
+  let v := take (repv K x) n
+  have hm : v ∈ sch.gapPoints dom := by
+    simp only [Schedule.gapPoints, DLaw.gaps, List.mem_filter, Bool.and_eq_true, List.all_eq_true,
+      Bool.not_eq_true']
+    refine ⟨take_repv_mem _ _ _, ?_, fun d hd' => ?_⟩
+    · rw [eval_gridPoint K n x _ (fun p hp' => mem_dedup.2 (List.mem_append_right _ hp'))
+        (Condition.scoped hd)]
+      exact (dom.eval_compile x).2 hx
+    · simp only [GLaw.toDLaw, List.mem_map] at hd'
+      obtain ⟨g, hg', rfl⟩ := hd'
+      obtain ⟨r, hr, _, eo, ew⟩ := of_mem_toGLaw sch hg'
+      show g.cond.eval (vecFun v) = false
+      rw [← ew, eval_gridPoint K n x _
+        (fun p hp' => mem_dedup.2 (List.mem_append_left _ (List.mem_flatMap.2 ⟨g, hg', ew ▸ hp'⟩)))
+        (scoped_of_problems hp hr)]
+      cases e : r.when.compile.eval x
+      · rfl
+      · exact absurd ⟨r, hr, g.out, eo, (r.when.eval_compile x).1 e⟩ hn
+  rw [hg] at hm
+  exact List.not_mem_nil _ hm
+
+/-- **Gap counterexamples are real**: each listed point is in the domain and no rule applies. -/
+theorem checkGaps_found {dom : Condition} {limit : Nat} {vs : List (List Nat)}
+    (h : checkGaps sch dom limit = .found vs) {v : List Nat} (hv : v ∈ vs) :
+    dom.Holds (vecFun v) ∧ ∀ r ∈ sch.rules, ¬ r.when.Holds (vecFun v) := by
+  obtain ⟨hp, hd⟩ := checkGaps_parts h (by intro ps hc; cases hc)
+  have hvs : vs = sch.gapPoints dom := by
+    unfold checkGaps at h
+    simp only [hp, hd, List.append_nil, List.isEmpty_nil, Bool.not_true, Bool.false_eq_true,
+      ↓reduceIte] at h
+    split at h
+    · cases h
+    · split at h
+      · cases h
+      · injection h with h; exact h.symm
+  rw [hvs] at hv
+  simp only [Schedule.gapPoints, DLaw.gaps, List.mem_filter, Bool.and_eq_true, List.all_eq_true,
+    Bool.not_eq_true'] at hv
+  obtain ⟨_, hdom, hn⟩ := hv
+  refine ⟨(dom.eval_compile _).1 hdom, fun r hr hw => ?_⟩
+  cases hro : r.out with
+  | computed w =>
+    have hu : Unsupported.computedOutcome r.cite w ∈ sch.problems :=
+      List.mem_flatMap.2 ⟨r, hr, by simp [ruleProblems, hro]⟩
+    rw [hp] at hu; cases hu
+  | fixed o =>
+    have := hn _ (List.mem_map_of_mem _ (mem_toGLaw sch hr hro))
+    simp only at this
+    rw [(r.when.eval_compile _).2 hw] at this
+    cases this
+
+theorem not_complete_of_found {dom : Condition} {limit : Nat} {vs : List (List Nat)}
+    (h : checkGaps sch dom limit = .found vs) {v : List Nat} (hv : v ∈ vs) : ¬ sch.Complete dom := by
+  intro hc
+  obtain ⟨hdom, hn⟩ := checkGaps_found h hv
+  obtain ⟨r, hr, _, _, hw⟩ := hc _ hdom
+  exact hn r hr hw
+
+end Schedule
+
+/-! ## Outcomes: exact values and bounds -/
+
+/-- Outcomes and what they make lawful, with a clash test proved to mean "no conduct honours
+both". -/
+structure Outcomes (Out C : Type) where
+  clash : Out → Out → Bool
+  lawful : Out → C → Prop
+  clash_iff : ∀ o₁ o₂, clash o₁ o₂ = true ↔ ∀ c, ¬ (lawful o₁ c ∧ lawful o₂ c)
+
+/-- A norm fixes one value: two outcomes clash when they differ. -/
+def Outcomes.exact (C : Type) [DecidableEq C] : Outcomes C C where
+  clash a b := decide (a ≠ b)
+  lawful o c := c = o
+  clash_iff a b := by
+    simp only [decide_eq_true_eq]
+    exact ⟨fun h c ⟨h₁, h₂⟩ => h (h₁.symm.trans h₂), fun h e => h a ⟨rfl, e ▸ rfl⟩⟩
+
+/-- The whole values a norm allows for a quantity: from `lo` to `hi` inclusive (`none`: no upper
+bound). "at most 30 days" is `⟨0, some 30⟩`, "at least 100 KM" in fening `⟨10000, none⟩`. -/
+structure Bound where
+  lo : Nat := 0
+  hi : Option Nat := none
+  deriving DecidableEq, Repr
+
+def Bound.Allows (b : Bound) (v : Nat) : Prop := b.lo ≤ v ∧ ∀ h, b.hi = some h → v ≤ h
+
+/-- Two bounds clash when no value meets both. -/
+def Bound.clash (a b : Bound) : Bool :=
+  match a.hi, b.hi with
+  | none, none => false
+  | some h, none => decide (h < max a.lo b.lo)
+  | none, some h => decide (h < max a.lo b.lo)
+  | some h₁, some h₂ => decide (min h₁ h₂ < max a.lo b.lo)
+
+theorem Bound.clash_iff (a b : Bound) : a.clash b = true ↔ ∀ v, ¬ (a.Allows v ∧ b.Allows v) := by
+  obtain ⟨la, ha⟩ := a
+  obtain ⟨lb, hb⟩ := b
+  constructor
+  · intro hc v ⟨⟨hla, hha⟩, ⟨hlb, hhb⟩⟩
+    dsimp only at hla hlb
+    cases ha with
+    | none => cases hb with
+      | none => cases hc
+      | some h₂ =>
+        have := hhb h₂ rfl
+        simp only [Bound.clash, decide_eq_true_eq] at hc
+        omega
+    | some h₁ => cases hb with
+      | none =>
+        have := hha h₁ rfl
+        simp only [Bound.clash, decide_eq_true_eq] at hc
+        omega
+      | some h₂ =>
+        have := hha h₁ rfl
+        have := hhb h₂ rfl
+        simp only [Bound.clash, decide_eq_true_eq] at hc
+        omega
+  · intro hn
+    cases ha with
+    | none => cases hb with
+      | none =>
+        exact absurd ⟨⟨Nat.le_max_left la lb, fun _ e => by cases e⟩,
+          ⟨Nat.le_max_right la lb, fun _ e => by cases e⟩⟩ (hn (max la lb))
+      | some h₂ =>
+        simp only [Bound.clash, decide_eq_true_eq]
+        apply Nat.lt_of_not_le
+        intro hle
+        exact hn (max la lb) ⟨⟨Nat.le_max_left la lb, fun _ e => by cases e⟩,
+          ⟨Nat.le_max_right la lb, fun _ e => by cases e; exact hle⟩⟩
+    | some h₁ => cases hb with
+      | none =>
+        simp only [Bound.clash, decide_eq_true_eq]
+        apply Nat.lt_of_not_le
+        intro hle
+        exact hn (max la lb) ⟨⟨Nat.le_max_left la lb, fun _ e => by cases e; exact hle⟩,
+          ⟨Nat.le_max_right la lb, fun _ e => by cases e⟩⟩
+      | some h₂ =>
+        simp only [Bound.clash, decide_eq_true_eq]
+        apply Nat.lt_of_not_le
+        intro hle
+        exact hn (max la lb) ⟨⟨Nat.le_max_left la lb, fun _ e => by
+            cases e; exact Nat.le_trans hle (Nat.min_le_left _ _)⟩,
+          ⟨Nat.le_max_right la lb, fun _ e => by cases e; exact Nat.le_trans hle (Nat.min_le_right _ _)⟩⟩
+
+def Outcomes.bounds : Outcomes Bound Nat where
+  clash := Bound.clash
+  lawful := Bound.Allows
+  clash_iff := Bound.clash_iff
+
+/-! ## BiH norms on the grid -/
+
+section Adapter
+
+variable {S C Out : Type}
+
+/-- How a situation gives the measures: `read` its values; `build` makes a situation with given values
+of the declared measures (so a grid point is a situation). -/
+structure Reading (S : Type) where
+  measures : List Measure
+  read : S → Nat → Nat
+  build : (Nat → Nat) → S
+  read_build : ∀ x i, i < measures.length → read (build x) i = x i
+
+/-- A BiH norm whose conditions (its own, **minus its exceptions**) are a threshold condition on the
+measures, and that makes lawful what one outcome allows. -/
+structure ThresholdNorm (S C Out : Type) (O : Outcomes Out C) (R : Reading S) where
+  norm : Norm S C
+  when : Condition
+  out : Out
+  applies_iff : ∀ s, norm.applies s ↔ when.Holds (R.read s)
+  deontic_eq : norm.deontic = .duty fun _ c => O.lawful out c
+
+variable {O : Outcomes Out C} {R : Reading S}
+
+def ThresholdNorm.rule (n : ThresholdNorm S C Out O R) : Rule Out :=
+  ⟨n.norm.source.article, n.when, .fixed n.out⟩
+
+def schedule (O : Outcomes Out C) (R : Reading S) (ns : List (ThresholdNorm S C Out O R)) :
+    Schedule Out :=
+  ⟨R.measures, ns.map ThresholdNorm.rule, O.clash⟩
+
+/-- A condition looks only at the declared measures, so it agrees on a situation built from the
+values `x` and on `x`. -/
+theorem holds_read_build {c : Condition} (hc : ∀ p ∈ c.compile.consts, p.1 < R.measures.length)
+    (x : Nat → Nat) : c.Holds (R.read (R.build x)) ↔ c.Holds x := by
+  rw [← c.eval_compile, ← c.eval_compile,
+    c.compile.eval_congr _ _ fun p hp => R.read_build x p.1 (hc p hp)]
+
+theorem collide_iff (a b : ThresholdNorm S C Out O R) (s : S) :
+    Collide a.norm b.norm s ↔
+      a.when.Holds (R.read s) ∧ b.when.Holds (R.read s) ∧ O.clash a.out b.out = true := by
+  rw [O.clash_iff, ← a.applies_iff, ← b.applies_iff]
+  unfold Collide
+  rw [a.deontic_eq, b.deontic_eq]
+  exact Iff.rfl
+
+/-- **Verified: no collision.** If the overlap check on the norms' schedule answers `none`, no two
+of the norms collide in any situation, exceptions included. -/
+theorem noCollision {ns : List (ThresholdNorm S C Out O R)} {limit : Nat}
+    (h : checkOverlaps (schedule O R ns) limit = .none) :
+    ∀ a ∈ ns, ∀ b ∈ ns, ∀ s, ¬ Collide a.norm b.norm s := by
+  intro a ha b hb s hc
+  obtain ⟨h₁, h₂, cl⟩ := (collide_iff a b s).1 hc
+  have := Schedule.checkOverlaps_none h (R.read s) a.rule b.rule a.out b.out
+    (List.mem_map_of_mem _ ha) (List.mem_map_of_mem _ hb) rfl rfl h₁ h₂
+  change O.clash a.out b.out = false at this
+  rw [this] at cl; cases cl
+
+/-- **A grid entry is a collision.** Every entry of `found` gives two of the norms (by citation) and
+a situation, built from the listed values, in which they collide. -/
+theorem collide_of_found {ns : List (ThresholdNorm S C Out O R)} {limit : Nat}
+    {es : List (List Nat × String × String)} (h : checkOverlaps (schedule O R ns) limit = .found es)
+    {v : List Nat} {c₁ c₂ : String} (hv : (v, c₁, c₂) ∈ es) :
+    ∃ a ∈ ns, ∃ b ∈ ns, a.norm.source.article = c₁ ∧ b.norm.source.article = c₂ ∧
+      Collide a.norm b.norm (R.build (vecFun v)) := by
+  obtain ⟨r₁, hr₁, r₂, hr₂, o₁, o₂, ec₁, ec₂, eo₁, eo₂, h₁, h₂, cl⟩ :=
+    Schedule.checkOverlaps_found h hv
+  have hp : (schedule O R ns).problems = [] := Schedule.problems_nil_of_checkOverlaps
+    (by intro ps hc; rw [h] at hc; cases hc)
+  obtain ⟨a, ha, rfl⟩ := List.mem_map.1 hr₁
+  obtain ⟨b, hb, rfl⟩ := List.mem_map.1 hr₂
+  simp only [ThresholdNorm.rule, Outcome.fixed.injEq] at eo₁ eo₂
+  subst eo₁; subst eo₂
+  refine ⟨a, ha, b, hb, ec₁, ec₂, (collide_iff a b _).2 ⟨?_, ?_, cl⟩⟩
+  · exact (holds_read_build (Schedule.scoped_of_problems hp hr₁) _).2 h₁
+  · exact (holds_read_build (Schedule.scoped_of_problems hp hr₂) _).2 h₂
+
+end Adapter
+
+end BihLaw.Threshold

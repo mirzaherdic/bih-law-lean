@@ -11,3 +11,5 @@ import BihLaw.Temporal
 import BihLaw.TemporalPilot
 import BihLaw.Collective
 import BihLaw.CollectiveDemo
+import BihLaw.Threshold
+import BihLaw.ThresholdDemo
