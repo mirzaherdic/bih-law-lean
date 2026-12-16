@@ -1,0 +1,31 @@
+{
+  "title": "Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 31/02, 20/19",
+  "source_urls": [
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1129_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-31-02.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1130_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-20-19.pdf"
+  ],
+  "fetched_at": "2026-12-16T19:38:30Z",
+  "consolidated": false,
+  "articles": 43,
+  "notes": [
+    "Bylaw of the Federal Minister of Health under the Zakon o zdravstvenom osiguranju (FBiH; corpus/fbih/zakon-o-zdravstvenom-osiguranju) čl. 35 st. 4 and čl. 122 (the manner of exercising rights from compulsory health insurance: primary, specialist and hospital care, referral outside the canton and at the cost of the federal solidarity fund, the two-instance procedure), 28 June 2002; in force on the eighth day after publication (čl. 42). Službene novine Federacije BiH 31/02 (12. 7. 2002).",
+    "Text: the gazette pages of Službene novine Federacije BiH as posted by the Uprava za inspekcijske poslove Županije Zapadnohercegovačke (the inspection authority of West Herzegovina Canton) on its page 'Legislativa → Inspektorat zdravstva i veterinarstva' (https://uip-zzh.com/zakoni-detaljno?id=5, read 2026-12-16). The PDF is a page range of the gazette issue with a text layer; it holds the end of an earlier act before this one, which is cut off.",
+    "The old gazette font draws č, ž, š, ć, đ, Č, Ž, Š on ASCII code points ('~lan', 'Slu`bene', 'za{tite'); decoded by yu_font.decode (the page has no w or q of its own, which that table would read as nj and lj).",
+    "Čl. 28 st. 1 names a consent form 'koji je sastavni dio ovog pravilnika'; the posted pages end at the signature and print no form, so none is ingested.",
+    "Kept as published: čl. 41 is headed 'Članak 41.'; 'pravilniika' (čl. 21), 'pavilnika' (čl. 23), 'stučnog' (čl. 20), 'zdrastvene' (čl. 19), 'Osigurno' (čl. 34), 'slučajevim' (čl. 5), 'preveznog' (čl. 20), 'područna ambulantna' (čl. 34), 'u koju je upuće.' (čl. 22, the end of the article).",
+    "Amended by the Pravilnik o dopuni Pravilnika o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja (Službene novine Federacije BiH 20/19, 29. 3. 2019, p. 7; Federal Minister of Health, 25 March 2019; in force on the eighth day after publication, its čl. 2), applied here: it inserts čl. 38a (co-financing of services, medicines and medical devices the institute does not finance). The page prints it in Serbian (Cyrillic), Bosnian and Croatian; the Bosnian text is taken.",
+    "Amendments: the act lists of Službene novine FBiH 2002–2007 (gazette_toc.py --gazette fbih --match 'OSTVARIVANJA PRAVA IZ OBAVEZNOG', read 2026-12-16, MH-395) list only 31/02 itself, and those of 2008–2026 (read in MH-124, corpus/SOURCES.md 'Health insurance bylaws (MH-124)') list 20/19 as the only act amending it.",
+    "Lines joined (a paragraph broken in the source): 'nja ne zahtijeva upućivanje na' + 'bolničko liječenje, kao i osig'; the previous line + '30/97 i 7/02), federalni minis'; the previous line + 'Federalni zavod osiguranja i r'; the previous line + 'Zakona o zdravstvenom osiguran'; the previous line + 'Odluka o utvrđivanju prioritet'; the previous line + '19. ovog pravilniika osigurano'.",
+    "Corrected: 'or - gan' → 'organ' (a word hyphenated at a line end and split with a space).",
+    "Corrected: 'pe riod' → 'period' (a word the text layer splits with a space).",
+    "Corrected: 'stu pa' → 'stupa' (a word the text layer splits with a space).",
+    "Corrected everywhere: 'med i - cine' → 'medicine', 2 times (a word hyphenated at a line end and split with spaces).",
+    "Corrected everywhere: 'med i cine' → 'medicine', 45 times (the text layer splits the word with spaces).",
+    "Corrected everywhere: 'or gan' → 'organ', 4 times (the text layer splits the word with a space).",
+    "Corrected everywhere: 'da tum' → 'datum', 2 times (the text layer splits the word with a space).",
+    "Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja.json; every inserted text was found in the amending act): 20/19 čl. 1: insert_article čl. 38a."
+  ]
+}

@@ -432,8 +432,30 @@ def apply_amendments(act: dict, articles: list[dict], offline: bool, reader=None
         raise SystemExit(f"{act['slug']}: {e}")
 
 
+POINT = re.compile(r"^(\d{1,3})\.\s+(\S.*)$")
+
+
+def points_as_articles(lines: list[str], heading: str) -> list[str]:
+    """An act divided into numbered points ('1. Овим упутством …') instead of articles (an RS instruction, MH-395):
+    each point line becomes the heading '<heading> N.' and its text, so split_articles stores point N as 'čl. N'.
+    Run after the joins, so a line opening with a number inside a sentence is already joined."""
+    out = []
+    for line in lines:
+        m = POINT.match(line)
+        out += [f"{heading} {m.group(1)}.", m.group(2)] if m else [line]
+    return out
+
+
+def source_lines(act: dict, offline: bool) -> list[str]:
+    """The act's cut-out lines; act["decode"] maps each line first (old YU-font gazette pages, MH-395)."""
+    lines = text_lines(act, source(act, offline))
+    if act.get("decode"):
+        lines = [act["decode"](line) for line in lines]
+    return cut(act, lines)
+
+
 def build(act: dict, offline: bool) -> None:
-    lines = cut(act, text_lines(act, source(act, offline)))
+    lines = source_lines(act, offline)
     notes = list(act["notes"])
     for first in act.get("joins", []):
         hits = [i for i, line in enumerate(lines[:-1]) if line.startswith(first)]
@@ -458,8 +480,17 @@ def build(act: dict, offline: bool) -> None:
         lines[hits[0]] = lines[hits[0]].replace(old, new)
         reason = why[0] if why else "a word hyphenated at the foot of a column, which pdf_text.py does not join"
         notes.append(f"Corrected: '{old}' → '{new}' ({reason}).")
+    for old, new, why in act.get("corrections_all", []):   # the same split on many lines (MH-395)
+        count = sum(line.count(old) for line in lines)
+        if not count:
+            raise SystemExit(f"{act['slug']}: correction {old!r} matches no line")
+        lines = [line.replace(old, new) for line in lines]
+        notes.append(f"Corrected everywhere: '{old}' → '{new}', {count} times ({why}).")
+    if act.get("points_as_articles"):
+        lines = points_as_articles(lines, act["points_as_articles"])
     articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]),
-                              numbered_paragraphs=act.get("numbered_paragraphs", False))
+                              numbered_paragraphs=act.get("numbered_paragraphs", False),
+                              line_paragraphs=act.get("line_paragraphs", False))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
