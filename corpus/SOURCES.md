@@ -803,6 +803,28 @@ were not conclusive, listed in the act's notes).
 | state | Pravilnik o standardima funkcioniranja i drugim pitanjima značajnim za rad centra za prihvat i smještaj tražilaca azila (Council of Ministers; čl. 81 st. 4) | 85/22 | act list only (not opened) | Not ingested: outside this issue |
 | state | Zakon o kretanju i boravku stranaca i azilu, Chapter VII (36/08, 87/12) | — | — | Not ingested: ended by čl. 82 st. 1; applies only to cases pending on 27. 2. 2016 (čl. 82 st. 3) |
 
+## Preschool and adult education laws (MH-418)
+
+Roadmap phase 4, education sweep, a gap found in MH-144: the laws on preschool and on adult education at every level that
+has them (FBiH none: education is cantonal, see the FBiH table). Recipe: `scripts/corpus/education.py`. Searched on
+2026-12-16: APOSO's media list (`/bs/wp-json/wp/v2/media?search=zakon`, `search=predskol`), the National Assembly of RS's
+adopted laws (`combine=predškolskom`, `combine=obrazovanju odraslih`, `combine=odraslih`; law pages give the gazette
+numbers), the Brčko Assembly's register (directory listing `https://skupstinabd.ba/3-zakon/ba/`, folders matching 'pred',
+'odrasl', 'obrazov', 'vaspit', 'odgoj') and the act lists of Službeni glasnik BiH 2007–2026 and Službeni glasnik Republike
+Srpske 2021–2026 (`gazette_toc.py --match PREDSKOLSK --match ODRASLIH`).
+
+**The state has no law on adult education**: the act lists of Službeni glasnik BiH 2007–2026 (`--match ODRASLIH`) list
+none, and APOSO, which posts the state framework laws, lists none. (The Council of Ministers' principles and standards for
+adult education are not a law and were not searched for.)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini (88/07) | APOSO, `/sadrzaj/uploads/Okvirni-zakon-o-predškolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf`: a page of Službeni glasnik BiH 88/07 (20. 11. 2007), text layer with two YU-font letters in titles | **Ingested** (MH-418); no amending law in the act lists |
+| rs | Zakon o obrazovanju odraslih (111/21; repealed 59/09, 1/12) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-obrazovanju-odraslih-0` (`Zakon. o obrazovanju odraslih_la.zip`, DOCX; `--word-numbering`). Gazette page 11 of 111/21 (čl. 50 st. 2–55) in the RS Ministry of the Interior's PDF of the Zakon o dopunama Zakona o republičkoj upravi (mup.vladars.rs, Wayback 20240714110116); the Ministry of Education and Culture's copy of the law (vladars.rs `PAO/PublishingImages/Pages/Srednje_obrazovanje/Закон о образовању одраслих.pdf`, Wayback 20260113134836, 7 pages) has no text layer and no filled outlines `render_outlines.py` can draw | **Ingested** (MH-418); čl. 1 to čl. 50 st. 1 not checked against the gazette |
+| rs | Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26; 100/25 replaced the law 79/15, 63/20, 64/22) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-predskolskom-vaspitanju-i-obrazovanju-0` (`lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip`; Cyrillic `/ci/…/zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip`), both legacy `.doc`, and 59/26 (`/akti/javna_rasprava/Zak o izmj i dop Zak o predskol vaspit.zip`, DOCX: čl. 65 st. 3, 66 st. 1, 67 st. 2, 69 st. 1 'godinu dana' → 'šest mjeseci', new čl. 112a, 114a) | **Not yet**: the `.doc` files have lost Word's automatic numbers: the first paragraph number of čl. 18, 21, 36, 61, 78, 81, 102, 112 and every number of some paragraphs and lists (čl. 3, 18 st. 2, 22, 33, 36, 42, 47, 60, 61, 84, 93, 105, 111, 112, …), as in MH-241. No gazette page of 100/25 was found: the Savez sindikata RS link (`savezsindikatars.org/wp-content/uploads/2025/11/zakon-o-predskolskom-25.pdf`) answers 'not found' and is not in the Wayback Machine; the Ministry's page 'Predškolsko obrazovanje' (vladars.rs, unreachable) has no archived copy of the law; a kindergarten's HTML copy (vrticprijedor.org) is a retyped text, not used. Filed as its own issue |
+| brcko | Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine (50/18) | Assembly register, folder 'Zakon o obrazovanju odraslih' (`001 50-18 Zakon o obrazovanju odraslih B.pdf`), the only file | **Ingested** (MH-418) |
+| brcko | Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine (13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25) | Assembly register, folder 'Zakon o preds--kolskom odgoju i obrazovanju': the original 13/07, each amending act, and an unofficial consolidated version of 2022 ('Neslužbena prečišćena verzija', to 13/21; footnote numbers and quotation marks of amended text run into the text, some paragraph numbers skip: čl. 18, 24, 31) | **Not yet**: no official consolidated text; needs a hand consolidation (the unofficial version checked against the amending acts, then 13/22, 31/23 and 31/25 applied; 13/22 čl. 1 replaces 'školska godina' by 'pedagoška godina' in every case form throughout the act). Filed as its own issue |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

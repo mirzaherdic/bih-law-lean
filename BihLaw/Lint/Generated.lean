@@ -1,3 +1,4 @@
+import BihLaw.Lint.Generated.BrckoZakonOObrazovanjuOdraslihUBrckoDistriktuBosneIHercegovi
 import BihLaw.Lint.Generated.BrckoZakonOPoreznojUpraviBrckoDistriktaBosneIHercegovine
 import BihLaw.Lint.Generated.BrckoZakonOPreduzecimaBrckoDistriktaBosneIHercegovine
 import BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine

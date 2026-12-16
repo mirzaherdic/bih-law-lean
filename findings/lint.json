@@ -1089,5 +1089,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.StateZakonOAzilu.lint_00069",
   "found_in": "MH-421"
+ },
+ {
+  "id": "LINT-00070",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
+  "article": "čl. 66",
+  "quote": "član 54 stav 6 ovog zakona",
+  "target": "čl. 54 st. 6",
+  "target_act": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
+  "target_article": "čl. 54",
+  "target_paragraph": 6,
+  "evidence": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine čl. 54 has 5 paragraph(s) (numbered 1 to 5).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOObrazovanjuOdraslihUBrckoDistriktuBosneIHercegovi.lint_00070",
+  "found_in": "MH-418"
  }
 ]

@@ -13,6 +13,12 @@ Scope (MH-142): the main laws on primary, secondary and higher education at each
 none: education is a cantonal competence (FBiH Constitution čl. III.4 b), so cantonal laws come in phase 5. The RS
 laws have no official consolidated text and several amendments each; they are hand consolidations of their own
 (filed as separate issues).
+
+MH-418 added the laws on preschool and adult education that have a clean official source: the state framework law on
+preschool education (a page of Službeni glasnik BiH 88/07), the RS Zakon o obrazovanju odraslih (111/21, the
+Assembly's DOCX with Word's list numbers) and the Brčko Zakon o obrazovanju odraslih (50/18). The state has no adult
+education law. The RS Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26) and the Brčko Zakon o predškolskom
+vaspitanju i obrazovanju (13/07 and ten amending acts) need work of their own (corpus/SOURCES.md, filed as issues).
 """
 import argparse
 import json
@@ -33,6 +39,7 @@ from fetch_act import USER_AGENT, check_sequence, count_articles  # noqa: E402
 APOSO = "https://aposo.gov.ba/sadrzaj/uploads/"
 HEA = "https://www.hea.gov.ba/Content/Open/"
 BD = "https://skupstinabd.ba/3-zakon/ba/"
+RS_ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/"
 
 UNCHECKED = (" Issues whose page lists no act and whose PDF is not free stay unchecked (2007: 17, 25; from 2013 a few "
              "a year, listed by gazette_toc.py); they are probably issues without an official part.")
@@ -214,6 +221,82 @@ ACTS = [
             "Kept as published: čl. 14 prints its first paragraph without a number, followed by '(2)' and '(3)'.",
         ],
     },
+    {
+        "url": APOSO + "Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "jurisdiction": "state",
+        "slug": "okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini",
+        "title": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "published": {"issue": "88/07", "date": "2007-11-20",
+                      "source": "the gazette page's masthead: 'Godina XI Utorak, 20. novembra/studenoga 2007. godine'"},
+        "options": ["--translate", "]\\", "ĆĐ",
+                    "--replace", "(Sredstva za djecu iz hraniteljskih porodica) Smještaj djece u predškolske ustanove "
+                    "za djecu iz hraniteljskih porodica finansira se pod istim uvjetima.",
+                    "(Sredstva za djecu iz hraniteljskih porodica)\nSmještaj djece u predškolske ustanove za djecu iz "
+                    "hraniteljskih porodica finansira se pod istim uvjetima."],
+        "notes": [
+            "Text: Agency for Preschool, Primary and Secondary Education (aposo.gov.ba, 'Zakoni i propisi'), a page of "
+            "Službeni glasnik BiH 88/07 of 20 November 2007 (Bosnian edition) with the act as adopted by the House of "
+            "Representatives on 11 and 30 October and the House of Peoples on 29 October 2007 (MH-418). No amending law: none in the act lists of Službeni glasnik BiH 2007–2026 "
+            "(scripts/corpus/gazette_toc.py --match PREDSKOLSK, checked 2026-12-16)." + UNCHECKED,
+            "The gazette page's title lines, masthead and signatures are left out. Its fonts map two letters of an old YU "
+            "font to ']' (Ć) and '\\' (Đ), corrected below; they occur only in division titles ('DIO TREĆI', "
+            "'RUKOVOĐENJE', 'UREĐIVANJE', 'PRAĆENJE', 'PROVOĐENJEM').",
+            "Kept as published: there is no 'DIO DRUGI' (the parts run DIO PRVI, DIO TREĆI, …) and two parts are "
+            "numbered 'DIO SEDMI' ('FINANSIRANJE' over čl. 40–47 and 'PRAĆENJE I NADZOR NAD PROVOĐENJEM ZAKONA' over "
+            "čl. 48). Paragraphs are numbered '(1)' where an article has more than one.",
+            "čl. 47's title '(Sredstva za djecu iz hraniteljskih porodica)' comes out of the text layer on the line of "
+            "the article's sentence; it is put on its own line, as every other title (correction below).",
+        ],
+    },
+    {
+        "url": RS_ASSEMBLY + "Zakon.%20o%20obrazovanju%20odraslih_la.zip",
+        "jurisdiction": "rs",
+        "slug": "zakon-o-obrazovanju-odraslih",
+        "title": "Zakon o obrazovanju odraslih",
+        "gazette": "Službeni glasnik Republike Srpske 111/21",
+        "published": {"issue": "111/21", "date": "2021-12-09",
+                      "source": "the gazette page's running head '9.12.2021. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 111' "
+                                "(page 11, posted by the RS Ministry of the Interior, read from the Wayback Machine)"},
+        "options": ["--word-numbering"],
+        "notes": [
+            "Text: National Assembly of RS (narodnaskupstinars.net, law page 'Zakon o obrazovanju odraslih', "
+            "Službeni glasnik 111/21, dated 14.12.2021), the adopted Latin text (DOCX in a ZIP) of 25 November 2021, "
+            "with Word's automatic paragraph and item numbers ('(1)', '1)') written into the text by --word-numbering "
+            "(without it, the first paragraph of čl. 16 and 26 has no number). čl. 54 repeals the earlier law (59/09, "
+            "1/12). No amending law: the Assembly's list of adopted laws (filters 'obrazovanju odraslih', 'odraslih') "
+            "shows only 59/09, its amendment 1/12 and 111/21, and the act lists of Službeni glasnik Republike Srpske "
+            "2021–2026 (gazette_toc.py --match ODRASLIH) show nothing later (checked 2026-12-16).",
+            "Checked against the gazette page: only page 11 of issue 111/21 (9 December 2021) could be read, from the "
+            "Ministry of the Interior's copy of the issue's pages that carry the Zakon o dopunama Zakona o republičkoj "
+            "upravi (mup.vladars.rs, file 'ZAKONA O DOPUNAMA ZAKONA O REPUBLICKOJ UPRAVI (Sluzbeni glasnik RS, broj "
+            "111.21).pdf', snapshot web.archive.org/web/20240714110116); transliterated, its text from čl. 50 st. 2 to "
+            "čl. 55 is word for word the Assembly's. The Ministry of Education and Culture's copy of the law "
+            "(vladars.rs, PAO/Srednje_obrazovanje, 'Закон о образовању одраслих.pdf', snapshot 20260113134836) has no "
+            "text layer and nothing a renderer of filled outlines draws, so the rest (čl. 1 to čl. 50 st. 1) is the "
+            "Assembly's text, not checked against the gazette.",
+            "Kept as in the Assembly's text: 'oa pola' (čl. 8, for 'oba pola'), 'Ciljevi obrazovanje odraslih su' "
+            "(čl. 3). Articles have no titles; the chapter titles 'GLAVA …' are recorded as part.",
+        ],
+    },
+    {
+        "url": bd("Zakon o obrazovanju odraslih", "001 50-18 Zakon o obrazovanju odraslih B.pdf"),
+        "jurisdiction": "brcko",
+        "slug": "zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
+        "title": "Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 50/18",
+        "options": ["--drop", "BOSNA I HERCEGOVINA", "f) „generički deskriptori"],
+        "notes": [
+            "Text: Assembly of Brčko District (skupstinabd.ba, laws register, folder 'Zakon o obrazovanju odraslih'), the "
+            "law as adopted on 30 October 2018, filed as '001 50-18' (Službeni glasnik Brčko distrikta BiH 50/18); the "
+            "folder holds no amending act (checked 2026-12-16). The Assembly's enacting clause before the title is left "
+            "out. The publication day of 50/18 is not on record here (the gazette's site, bdcentral.net, does not "
+            "answer from the runner), so meta.json has no 'published'.",
+            "The Assembly's letterhead, printed at the top of the second page inside čl. 2, is left out (the lines "
+            "from 'BOSNA I HERCEGOVINA' to the address line). Paragraphs are numbered '(1)' where an article has more "
+            "than one.",
+        ],
+    },
 ]
 
 
@@ -305,6 +388,15 @@ def apply_amendments(act: dict, offline: bool) -> None:
     print(f"{base.relative_to(ROOT)}: {count_articles(articles)} articles after {len(log)} edits")
 
 
+def set_published(act: dict) -> None:
+    """The first issue's publication day (read from the gazette page, never guessed) for the deadline checks of
+    scripts/lint (docs/method.md, "Mechanical errors")."""
+    path = folder(act) / "meta.json"
+    meta = json.loads(path.read_text(encoding="utf8"))
+    meta["published"] = act["published"]
+    path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
 def split_paragraphs(act: dict) -> None:
     """Paragraphs the source prints without numbers inside a numbered article are run together by the splitter;
     each of their lines becomes its own paragraph again."""
@@ -367,6 +459,8 @@ def main() -> int:
                 print(line, file=sys.stderr)
         if result.returncode:
             return result.returncode
+        if act.get("published"):
+            set_published(act)
         if act.get("split"):
             split_paragraphs(act)
         if act.get("titles"):
