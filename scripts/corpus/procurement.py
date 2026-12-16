@@ -612,7 +612,7 @@ def build_act(act: dict, offline: bool) -> None:
         "gazette": act["gazette"],
         "source_urls": act.get("urls", [act["url"]]) + [a["url"] for a in act["amendments"]] + act.get("also", []),
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "consolidated": False,
+        "consolidated": act.get("consolidated", False),
         "articles": count_articles(articles),
         "notes": notes,
     }
