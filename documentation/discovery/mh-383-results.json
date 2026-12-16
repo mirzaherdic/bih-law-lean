@@ -1,5 +1,5 @@
 {
-  "issue": "MH-374",
+  "issue": "MH-383",
   "schedules": [
     {
       "id": "zjn-108",
@@ -676,6 +676,388 @@
       ]
     },
     {
+      "id": "zjn-14",
+      "title": "ZJN čl. 14 st. 1–4 and čl. 87 st. 2–4: which procedures a procurement may or must use, by value, subject and kind of contracting authority",
+      "module": "BihLaw.Discovery.Zjn14",
+      "rules": 7,
+      "features": [
+        {
+          "field": "subject",
+          "kind": "enum",
+          "values": [
+            "robaIliUsluge",
+            "radovi"
+          ],
+          "article": "čl. 2 st. 1 tač. a"
+        },
+        {
+          "field": "authority",
+          "kind": "enum",
+          "values": [
+            "tackaAiliC",
+            "tackaB",
+            "sektorski"
+          ],
+          "article": "čl. 1 st. 2"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "stances": {
+        "čl. 14 st. 1": "permission",
+        "čl. 14 st. 2": "duty",
+        "čl. 14 st. 3": "duty",
+        "čl. 14 st. 4": "duty",
+        "čl. 87 st. 2": "duty",
+        "čl. 87 st. 3": "duty",
+        "čl. 87 st. 4": "permission"
+      },
+      "widenings": [
+        {
+          "rule": "čl. 87 st. 2",
+          "by": "čl. 87 st. 4",
+          "adds": [
+            "otvoreni",
+            "ograniceni",
+            "pregovarackiSObjavom",
+            "pregovarackiBezObjave",
+            "takmicarskiDijalog",
+            "konkurs"
+          ],
+          "reading": "st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes"
+        },
+        {
+          "rule": "čl. 87 st. 3",
+          "by": "čl. 87 st. 4",
+          "adds": [
+            "otvoreni",
+            "ograniceni",
+            "pregovarackiSObjavom",
+            "pregovarackiBezObjave",
+            "takmicarskiDijalog",
+            "konkurs"
+          ],
+          "reading": "st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 14 st. 1",
+          "status": "unsupported",
+          "why": "the conditions of each procedure (čl. 19 st. 1 'kao izuzetak', čl. 20–24, čl. 30) depend on facts the grid does not have (a failed open procedure, urgency, complexity); the sets of procedures are searched as listed, for every procurement alike"
+        },
+        {
+          "article": "čl. 14 st. 5",
+          "status": "unsupported",
+          "why": "an additional duty about another conduct (publishing an English summary), not about which procedure; it cannot clash with the procedure rules"
+        },
+        {
+          "article": "čl. 14 st. 6",
+          "status": "unsupported",
+          "why": "a competence of the Agency to propose amending the value classes; no rule on a procurement"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 1",
+                "čl. 87 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 1",
+                "čl. 87 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  50000
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 14 st. 1",
+                "čl. 87 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 87 st. 2",
+                "čl. 87 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0084",
+                  "status": "rejected",
+                  "kind": "duty_conflict"
+                }
+              ]
+            },
+            {
+              "pair": [
+                "čl. 87 st. 2",
+                "čl. 87 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 87 st. 3",
+                "čl. 87 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 3",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "subject": "robaIliUsluge",
+                  "authority": "tackaAiliC"
+                },
+                "point": [
+                  0,
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 14 st. 1",
+            "čl. 87 st. 2"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "subject": "robaIliUsluge",
+              "authority": "tackaAiliC"
+            },
+            "point": [
+              0,
+              0
+            ]
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 87 st. 2",
+            "čl. 87 st. 3"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "subject": "robaIliUsluge",
+              "authority": "tackaAiliC"
+            },
+            "point": [
+              0,
+              0
+            ]
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 87 st. 2",
+            "čl. 87 st. 4"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "subject": "robaIliUsluge",
+              "authority": "tackaAiliC"
+            },
+            "point": [
+              0,
+              0
+            ]
+          },
+          "verdict_without": "same_conditions"
+        },
+        {
+          "pair": [
+            "čl. 87 st. 3",
+            "čl. 87 st. 4"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "subject": "robaIliUsluge",
+              "authority": "tackaAiliC"
+            },
+            "point": [
+              0,
+              0
+            ]
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-0084",
+          "role": "settled control (rejected finding), without the widening by čl. 87 st. 4",
+          "found": true,
+          "verdict": "settled",
+          "variant": "noexc"
+        }
+      ]
+    },
+    {
       "id": "zjn-87",
       "title": "ZJN čl. 87 st. 2–3: procedure for low-value purchases of goods, services or works",
       "module": "BihLaw.Discovery.Zjn87",
@@ -697,7 +1079,7 @@
         {
           "article": "čl. 87 st. 4",
           "status": "unsupported",
-          "why": "a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3"
+          "why": "a permission across both paragraphs; this schedule keeps the single-procedure outcome of MH-355/MH-374, and st. 4 is modelled with set-valued outcomes in zjn-14 (MH-383), as a permission and as widening st. 2 and st. 3"
         }
       ],
       "variants": [

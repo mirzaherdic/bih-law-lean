@@ -127,7 +127,7 @@
       "article": "čl. 87 st. 4",
       "quote": "Ugovorni organ može za vrijednosti nabavke iz st. (2) i (3) ovog člana provesti jedan od postupaka iz čl. 25.-35. ovog zakona.",
       "status": "unsupported",
-      "why": "a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3"
+      "why": "a permission across both paragraphs; this schedule keeps the single-procedure outcome of MH-355/MH-374, and st. 4 is modelled with set-valued outcomes in zjn-14 (MH-383), as a permission and as widening st. 2 and st. 3"
     }
   ],
   "no_domain_why": "čl. 87 names no domain of values it must cover (values from 50.000,00 KM go to čl. 14), so no gap search is run",

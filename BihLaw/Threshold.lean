@@ -825,6 +825,24 @@ def PermOutcomes.bounds : PermOutcomes Bound Nat where
   escapes := Bound.escapes
   escapes_iff := Bound.escapes_iff
 
+/-- **Set-valued outcomes** (MH-383): a norm names a set of conducts, listed ('otvoreni ili ograničeni
+postupak, ili pregovarački postupak …'). A conduct is lawful when it is a member. Two duties clash when no
+conduct is in both lists (`clash_iff`: no conduct honours both); a permission escapes a duty when it allows a
+member the duty does not list. A duty fixing one value is the one-member list. -/
+def Outcomes.oneOf (C : Type) [DecidableEq C] : Outcomes (List C) C where
+  clash a b := a.all fun c => !decide (c ∈ b)
+  lawful o c := c ∈ o
+  clash_iff a b := by
+    simp only [List.all_eq_true, Bool.not_eq_true', decide_eq_false_iff_not]
+    exact ⟨fun h c ⟨h₁, h₂⟩ => h c h₁ h₂, fun h c h₁ h₂ => h c ⟨h₁, h₂⟩⟩
+
+def PermOutcomes.oneOf (C : Type) [DecidableEq C] : PermOutcomes (List C) C where
+  toOutcomes := Outcomes.oneOf C
+  escapes p d := p.any fun c => !decide (c ∈ d)
+  escapes_iff p d := by
+    show (p.any fun c => !decide (c ∈ d)) = true ↔ ∃ c, c ∈ p ∧ ¬ c ∈ d
+    simp only [List.any_eq_true, Bool.not_eq_true', decide_eq_false_iff_not]
+
 section Mixed
 
 variable {S C Out : Type}

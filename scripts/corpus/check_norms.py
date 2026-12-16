@@ -38,7 +38,8 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
-REPEALED = re.compile(r"^(\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (brisan|брисан)\b.*)$", re.I)
+# "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125)
+REPEALED = re.compile(r"^(\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
 ELLIPSIS = " … "
 
 

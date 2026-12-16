@@ -256,6 +256,44 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Odluka o … saglasnosti za izbor … članova nadzornog odbora i uprave banke 90/17: "Član 10." twice, MH-324) are two entries with that
   id, as the RS Zakon o srednjem obrazovanju does with čl. 173a; norms of the one without numbered paragraphs sit on `čl. N` with a
   condition naming it.
+- Health insurance and health care laws (MH-125) use these addressees where they fit: `insured person` (osiguranik /
+  osigurano lice, the act's own term follows), `family member of the insured person` (član porodice osiguranika),
+  `contribution payer` (obveznik uplate / plaćanja doprinosa; the act's term follows), `employer` (poslodavac),
+  `health insurance fund` with its name (Zavod zdravstvenog osiguranja i reosiguranja Federacije BiH, `cantonal health
+  insurance institute` (kantonalni zavod zdravstvenog osiguranja), Fond zdravstvenog osiguranja Republike Srpske, Fond
+  zdravstvenog osiguranja Brčko distrikta), `health care institution` (zdravstvena ustanova; its kind follows where the
+  text names one: dom zdravlja, bolnica, klinički centar, apoteka, zavod za javno zdravstvo), `private practice`
+  (privatna praksa), `health care provider` (davalac zdravstvenih usluga / zdravstvena ustanova i privatna praksa,
+  where the text names both), `health worker` (zdravstveni radnik; `health worker (doctor)` and the like where the
+  text names a profession), `health associate` (zdravstveni saradnik), `chosen doctor` (izabrani doktor / izabrani
+  ljekar / porodični doktor), `patient` (pacijent), `head of health care institution` (direktor), `governing board`
+  (upravni odbor), `supervisory board` (nadzorni odbor), `expert council` (stručni savjet / stručni kolegij), `ethics
+  committee` (etički komitet), `chamber` (komora, with its name), `medical commission` (ljekarska komisija / komisija
+  for assessing incapacity), `institute of public health` (Zavod za javno zdravstvo FBiH, Institut za javno zdravstvo
+  RS, the cantonal institutes), `accreditation agency` (AKAZ, Agencija za sertifikaciju, akreditaciju i unapređenje
+  kvaliteta zdravstvene zaštite RS), `health inspector` (zdravstveni / sanitarni inspektor), `ministry` with its name
+  (Federalno ministarstvo zdravstva, `cantonal ministry of health`, Ministarstvo zdravlja i socijalne zaštite RS),
+  `Department of Health` (Odjeljenje za zdravstvo i ostale usluge Brčko distrikta), `minister`, `government`
+  (Vlada FBiH / RS / Brčko distrikta), `canton`, `Assembly` (Parlament FBiH, Narodna skupština RS, Skupština Brčko
+  distrikta), `Mayor` (gradonačelnik), `municipality` / `local self-government unit` (jedinica lokalne samouprave),
+  `founder` (osnivač of an institution), `court`, `responsible person`, `any person`; a group the article singles out
+  follows the word: `insured person (pensioner)`, `insured person (unemployed)`, `patient (minor)`.
+  Value keys besides deadlines and fines: `rate_percent` (a contribution rate), `percent` / `percent_min` /
+  `percent_max` (a share of a base, a sick-pay compensation, a co-payment), `copayment_km` / `copayment_km_max`,
+  `amount_km` / `amount_km_min` / `amount_km_max`, `age_years` / `age_years_min` / `age_years_max`, `period_days` /
+  `period_days_max` (e.g. days of sick leave paid by the employer), `period_months`, `period_years` /
+  `period_years_max` (a term of office), `count` / `count_min` / `count_max` (e.g. board members, population per team),
+  `work_experience_years_min`, `retention_years_min`, `hours_per_week`, `applies_from` (an ISO date), `deadline_date`.
+  A provision an amending act inserted or changed from a later date carries `applies_from`; a provision that applies
+  only during a transitional period carries the period as a condition. Penal provisions: one norm per listed conduct
+  (modality `prohibition`) with the legal person's range in `fine_min_km` / `fine_max_km`; the responsible person's,
+  private practitioner's or natural person's range is a further norm on the paragraph that names it.
+  Lists printed with bullets ('•'), dashes or '1.' (no `tač.` form) get one norm per item on the paragraph, the item named in
+  `action` ("(item 3) …"); the contents of a statute, plan or study are one norm and a `covered` record. A reference an
+  amending act left pointing at a renumbered or missing provision is quoted as printed, cited in `refs` as printed, with a
+  condition "reference as printed: … (the provision meant is …)"; "ovog zakona" in an article an amending act inserted is
+  read as the amending act where it dates a deadline, and the condition says so. Articles printed "Član 24 brisan Zakonom o
+  izmjenama …" (Brčko Zakon o zdravstvenom osiguranju 19/20) are deleted articles like "Član brisan …" (`check_norms.REPEALED`).
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.

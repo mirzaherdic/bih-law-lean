@@ -7,6 +7,10 @@ import BihLaw.Benchmark.Bih0084
 import BihLaw.Benchmark.Bih0074
 import BihLaw.Benchmark.Bih0107
 import BihLaw.Benchmark.Bih0045
+import BihLaw.Benchmark.Bih0058
+import BihLaw.Benchmark.Bih0122
+import BihLaw.Benchmark.Bih0128
+import BihLaw.Benchmark.Bih0096
 
 /-!
 # BihLaw.Benchmark
@@ -19,4 +23,8 @@ Nothing here is a finding or changes one; `documentation/benchmark/mh-354.md` ha
 MH-378 (Lexifina 8c) adds three certified permission conflicts encoded afresh into the threshold grid's
 permission adapter (`Bih0074`, `Bih0107`, `Bih0045`); `documentation/benchmark/mh-369b.md` classifies
 all 27 certified permission conflicts by what the adapters need.
+
+MH-384 (Lexifina 8d) adds three of the nine finite-case fits encoded afresh into the finite-case search's
+permission adapter (`Bih0058`, `Bih0122`, `Bih0128`, `BihLaw.Search.MixedNorm`) and BIH-0096 on the grid
+with a range read as a permission against a range duty (`Bih0096`).
 -/
