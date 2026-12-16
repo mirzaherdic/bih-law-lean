@@ -302,6 +302,24 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   condition "reference as printed: … (the provision meant is …)"; "ovog zakona" in an article an amending act inserted is
   read as the amending act where it dates a deadline, and the condition says so. Articles printed "Član 24 brisan Zakonom o
   izmjenama …" (Brčko Zakon o zdravstvenom osiguranju 19/20) are deleted articles like "Član brisan …" (`check_norms.REPEALED`).
+- Health insurance bylaws (MH-126) use the MH-125 addressees and the bylaw conventions of MH-70, MH-76 and MH-113. The
+  fund's or ministry's organ follows the word: `health insurance fund (director; direktor Fonda)`, `health insurance fund
+  (head of branch office)`, `health insurance fund (Commission …)`, `medical commission (first-instance; …)` / `(second-
+  instance; …)`; they add `supplier of medical devices (isporučilac)`, `producer of the medical device`, `controller
+  (kontrolor Fonda)` and `Expert Commission (Stručno povjerenstvo)`. A staffing standard (a team's composition) is one
+  norm per paragraph or item, each post a value `<profession>_count` (a fraction is the share of one full-time post:
+  `nurse_higher_education_count: 0.5`), with the population or caseload it serves in `count` / `count_min` /
+  `count_max`, `visits_per_insured_person_per_year`, `visit_duration_minutes`, `cases_per_1000_insured_persons`,
+  `per_mille`, `beds_count_min` / `beds_count_max`, `population_min` / `population_max`; a co-payment schedule is one norm
+  per rate (`copayment_km`, `percent`). Further keys: `document_age_months_max` (findings no older than),
+  `quantity_multiplier`, `weight_kg_min`, `code` (a string: the code of a device in the List), `count_per_year` /
+  `count_per_year_min`, `period_hours`, `day_of_month`, `start_date` and `period_from` (a date in words: "1 January of the
+  following year"). Points of a decision, order or instruction stored as `čl. N` / `čl. I` (FBiH Odluka o osnovnom paketu,
+  Naredba, RS Uputstvo) are cited so. A provision an amending bylaw inserted or changed carries a condition naming it and
+  `applies_from` where the date differs from the act's (counted as the act says: 'osmog dana od dana objavljivanja' is the
+  eighth day after publication). A provision that only points to an annex not in `corpus/` carries the condition "the
+  annex is not ingested"; a passive provision that names no body gets the body that acts under the bylaw with a condition
+  saying the text names none.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary
