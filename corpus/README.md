@@ -327,9 +327,13 @@ governs on a day; `in_force` is kept for the reader. The banking and AML bylaws 
   `provisions` group with `by`, of that amending act's entry in `amending_acts.jsonl`.
 - `ends` is `{"unrepealed": check}` while no repealing act was found (the history as read, not a guarantee), or a date
   with evidence, or unknown.
-- `provisions` lists provisions whose dates differ from the act's: the articles an amending act changed (`by`, with its
-  own `published`, `in_force` and `applies_from`; the current wording of an article listed under several amending acts is
-  the latest one's), or an article with its own day of application. A day in an article's conditions ('izloženosti
+- `provisions` lists provisions whose dates differ from the act's: the paragraphs an amending act wrote (`by`, with its
+  own `published`, `in_force` and `applies_from`; the current wording of a provision listed under several amending acts is
+  the latest one's), or an article with its own day of application. List `čl. N st. M` for each paragraph the amending
+  act replaced, changed or inserted (MH-382); the whole article only where it replaced or inserted the whole article,
+  or where the article has a single unnumbered paragraph. Where an inserted paragraph renumbers later ones, list the new
+  paragraph and say in the group's `note` that the renumbering is the only change to the paragraphs after it: they keep
+  the act's dates. A day in an article's conditions ('izloženosti
   restrukturirane nakon 01.01.2018.') is scope, not validity, and a deadline to align ('dužna je uskladiti … do') is not a
   day of application.
 - `amending_acts.jsonl`: one line per amending act, `{"act": "70/26", "title", "number", "article": "čl. 11",
@@ -339,7 +343,8 @@ governs on a day; `in_force` is kept for the reader. The banking and AML bylaws 
 `python3 scripts/corpus/validity.py` (run by CI; `--list` prints the dates) checks that every known date is a calendar
 day, that the words occur in the article named, that reckoned dates follow their rule, that published ≤ in force and
 applies_from < ends, and that each provision exists; it lists application before entry into force (retroactive) for
-review, and every unknown date.
+review, and every unknown date. It warns about a whole article in a group with `by` when that amending act's edits in
+`scripts/corpus/amendments/<jurisdiction>-<slug>.json` all name a paragraph of an article of several paragraphs.
 
 `python3 scripts/corpus/validity_lean.py` (MH-368) turns each act's `validity` into a Lean module,
 `BihLaw/Validity/Generated/<Act>.lean`: `act S` and one `groupN S` per `provisions` group, each a `Validity S` with

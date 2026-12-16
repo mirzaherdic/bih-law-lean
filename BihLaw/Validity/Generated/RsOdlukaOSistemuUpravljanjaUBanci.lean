@@ -45,12 +45,12 @@ theorem act_not_retroactive (S : Type) : (act S).retroactive = false := rfl
 
 /-- Provisions of `group1`. -/
 def group1Provisions : List String :=
-  ["čl. 2", "čl. 49"]
+  ["čl. 2 st. 1", "čl. 49 st. 3"]
 
 /-- The amending act whose final article gives `group1`'s dates. -/
 def group1By : String := "26/22"
 
-/-- The provisions čl. 2, čl. 49 as amended by 26/22: their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 2 st. 1, čl. 49 st. 3 as amended by 26/22 (26/22 čl. 1 changes čl. 2 st. 1 (whose wording is now 26/22's and 106/25's); čl. 2 inserts čl. 49 st. 3. The old st. 3 to 5 of čl. 49 became st. 4 to 6: renumbering the paragraphs after an inserted one is the only change to them; they keep the act's dates): their dates (published and in force those of the amending act, ends the act's). -/
 def group1 (S : Type) : Validity S :=
   { published := .known (⟨2022, 3, 28⟩ : Date)
       (.gazette "26/22" "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"),
@@ -82,12 +82,12 @@ theorem group1_not_retroactive (S : Type) : (group1 S).retroactive = false := rf
 
 /-- Provisions of `group2`. -/
 def group2Provisions : List String :=
-  ["čl. 22a", "čl. 82"]
+  ["čl. 22a", "čl. 82 st. 7"]
 
 /-- The amending act whose final article gives `group2`'s dates. -/
 def group2By : String := "35/23"
 
-/-- The provisions čl. 22a, čl. 82 as amended by 35/23: their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 22a, čl. 82 st. 7 as amended by 35/23 (35/23 čl. 1 inserts čl. 22a; čl. 2 replaces čl. 82 st. 7): their dates (published and in force those of the amending act, ends the act's). -/
 def group2 (S : Type) : Validity S :=
   { published := .known (⟨2023, 4, 13⟩ : Date)
       (.gazette "35/23" "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"),
@@ -119,12 +119,12 @@ theorem group2_not_retroactive (S : Type) : (group2 S).retroactive = false := rf
 
 /-- Provisions of `group3`. -/
 def group3Provisions : List String :=
-  ["čl. 2", "čl. 5", "čl. 10", "čl. 12", "čl. 28", "čl. 35", "čl. 39", "čl. 43", "čl. 44", "čl. 47", "čl. 50", "čl. 61", "čl. 67", "čl. 81"]
+  ["čl. 2 st. 1", "čl. 5 st. 4", "čl. 10 st. 1", "čl. 12 st. 4", "čl. 28 st. 1", "čl. 35 st. 2", "čl. 35 st. 5", "čl. 35 st. 10", "čl. 39 st. 6", "čl. 39 st. 10", "čl. 43 st. 1", "čl. 44 st. 7", "čl. 47 st. 8", "čl. 50 st. 9", "čl. 61 st. 1", "čl. 67 st. 1", "čl. 67 st. 2", "čl. 67 st. 12", "čl. 81 st. 2"]
 
 /-- The amending act whose final article gives `group3`'s dates. -/
 def group3By : String := "106/25"
 
-/-- The provisions čl. 2, čl. 5, čl. 10, čl. 12, čl. 28, čl. 35, čl. 39, čl. 43, čl. 44, čl. 47, čl. 50, čl. 61, čl. 67, čl. 81 as amended by 106/25: their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 2 st. 1, čl. 5 st. 4, čl. 10 st. 1, čl. 12 st. 4, čl. 28 st. 1, čl. 35 st. 2, čl. 35 st. 5, čl. 35 st. 10, čl. 39 st. 6, čl. 39 st. 10, čl. 43 st. 1, čl. 44 st. 7, čl. 47 st. 8, čl. 50 st. 9, čl. 61 st. 1, čl. 67 st. 1, čl. 67 st. 2, čl. 67 st. 12, čl. 81 st. 2 as amended by 106/25 (106/25 changes only these paragraphs (čl. 44 st. 7 inserted, the last of its article)): their dates (published and in force those of the amending act, ends the act's). -/
 def group3 (S : Type) : Validity S :=
   { published := .known (⟨2025, 12, 5⟩ : Date)
       (.gazette "106/25" "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"),

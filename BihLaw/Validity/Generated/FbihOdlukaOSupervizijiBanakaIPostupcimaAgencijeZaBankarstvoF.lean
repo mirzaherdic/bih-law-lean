@@ -45,12 +45,12 @@ theorem act_not_retroactive (S : Type) : (act S).retroactive = false := rfl
 
 /-- Provisions of `group1`. -/
 def group1Provisions : List String :=
-  ["čl. 2", "čl. 4", "čl. 5", "čl. 9"]
+  ["čl. 2 st. 4", "čl. 2 st. 5", "čl. 4 st. 1", "čl. 5 st. 3", "čl. 5 st. 4", "čl. 5 st. 5", "čl. 9 st. 4", "čl. 9 st. 5"]
 
 /-- The amending act whose final article gives `group1`'s dates. -/
 def group1By : String := "94/21"
 
-/-- The provisions čl. 2, čl. 4, čl. 5, čl. 9 as amended by 94/21: their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 2 st. 4, čl. 2 st. 5, čl. 4 st. 1, čl. 5 st. 3, čl. 5 st. 4, čl. 5 st. 5, čl. 9 st. 4, čl. 9 st. 5 as amended by 94/21 (94/21 čl. 1 replaces čl. 2 st. 4 and inserts st. 5; čl. 2 adds words to čl. 4 st. 1 tač. c (now tač. d); čl. 3 replaces čl. 5 st. 3 and inserts st. 4 and 5; čl. 4 replaces čl. 9 st. 4 and inserts st. 5. The old st. 5 of čl. 2 and st. 5 and 6 of čl. 9 became st. 6 and st. 6 and 7: renumbering the paragraphs after an inserted one is the only change to them; they keep the act's dates): their dates (published and in force those of the amending act, ends the act's). -/
 def group1 (S : Type) : Validity S :=
   { published := .known (⟨2021, 11, 24⟩ : Date)
       (.gazette "94/21" "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2021 --to 2025, read 2026-12-16, MH-358)"),
@@ -82,12 +82,12 @@ theorem group1_not_retroactive (S : Type) : (group1 S).retroactive = false := rf
 
 /-- Provisions of `group2`. -/
 def group2Provisions : List String :=
-  ["čl. 4", "čl. 18"]
+  ["čl. 4 st. 1", "čl. 18 st. 1"]
 
 /-- The amending act whose final article gives `group2`'s dates. -/
 def group2By : String := "35/25"
 
-/-- The provisions čl. 4, čl. 18 as amended by 35/25 (čl. 4 was replaced by 94/21; 35/25 inserts its st. 1 tač. c and relabels c) and d)): their dates (published and in force those of the amending act, ends the act's). -/
+/-- The provisions čl. 4 st. 1, čl. 18 st. 1 as amended by 35/25 (35/25 čl. 1 inserts čl. 4 st. 1 tač. c and relabels c) and d) as d) and e) (the wording of st. 1 is 94/21's and 35/25's); čl. 2 replaces a word in čl. 18 st. 1): their dates (published and in force those of the amending act, ends the act's). -/
 def group2 (S : Type) : Validity S :=
   { published := .known (⟨2025, 5, 14⟩ : Date)
       (.gazette "35/25" "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2021 --to 2025, read 2026-12-16, MH-358)"),
