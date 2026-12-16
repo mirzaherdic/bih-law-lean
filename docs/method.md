@@ -347,6 +347,15 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   only too.
 - `scripts/schema/fixtures/defect_kinds.json` has one fictional finding of each kind;
   `scripts/schema/test_findings_schema.py` shows each passes and that a missing scope or evidence field fails.
+- **Definition circles** (MH-349): `python3 scripts/corpus/definitions.py [ACT_DIR …]` lists a domain's definitions
+  keyed by legal order, act, article, scope and version, which definition uses which (never across legal orders),
+  the circles, and pairs of definitions of one term (same scope: a candidate; a narrower scope, a bylaw's own scope,
+  another act or legal order: controls, never compared). Its classes (`no_meaning?`, `multiple_meanings?`,
+  `harmless_recursion?`, `needs_interpretation`) are questions for a reader: a circle is a `definition_defect` only
+  after reading the whole act, and most are harmless (a tenderer submits a tender, a tender is what a tenderer
+  submits). Record one only when the failure survives the reading the act itself suggests, and say which reading
+  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the proposed proof shape
+  (`Logic.Paradox`, `Logic.Circular`, `Defs.Determined` for the repaired reading): `BihLaw/DefinitionsDemo.lean`.
 
 ## Four separate axes
 
