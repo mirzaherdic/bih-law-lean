@@ -4751,7 +4751,7 @@
     "title": "Business policy of a bank: the supervisory board proposes it and submits it to the general meeting for final adoption (ZoB čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3) vs the supervisory board adopts it (Odluka o sistemu internog upravljanja čl. 71 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -4782,9 +4782,14 @@
         "quote": "Nadzorni odbor banke donosi poslovnu politiku banke"
       }
     ],
-    "explanation": "A bank's supervisory board adopts the annual business policy and does not put it to the general meeting. Under the Agency's governance decision (čl. 71, headed 'Usvajanje poslovne politike banke') that is how a business policy is adopted; under the law the supervisory board only fixes the proposal and submits it 'na konačno usvajanje' to the general meeting (čl. 55 tač. d; the meeting decides it under čl. 45 st. 1 tač. s and may not transfer its competences, st. 3), so the policy lacks final adoption. 22/25 changed only tač. m of čl. 55; the decision (39/21, amended 35/25) postdates the text it contradicts. Doubt: if 'donosi' is read as 'adopts its proposal', the two can be read together. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A bank's supervisory board adopts the annual business policy and does not put it to the general meeting. Under the Agency's governance decision (čl. 71, headed 'Usvajanje poslovne politike banke') that is how a business policy is adopted; under the law the supervisory board only fixes the proposal and submits it 'na konačno usvajanje' to the general meeting (čl. 55 tač. d; the meeting decides it under čl. 45 st. 1 tač. s and may not transfer its competences, st. 3), so the policy lacks final adoption. 22/25 changed only tač. m of čl. 55; the decision (39/21, amended 35/25) postdates the text it contradicts. Doubt: if 'donosi' is read as 'adopts its proposal', the two can be read together. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-332: see rejected_reason (the decision's 'donosi' does not exclude the submission to the general meeting; doing both honours both).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0103",
+      "theorem": "BihLaw.Findings.Bih0103.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-332): BihLaw.Findings.Bih0103.compatible. Read as final adoption by the supervisory board, the decision's čl. 71 st. 1 ('Nadzorni odbor banke donosi poslovnu politiku banke, prethodno procjenjujući da li ista omogućava provođenje poslovne strategije banke') would collide with the law's čl. 55 tač. d (literal_collides, literal_genuine record that reading). But the decision says nothing of the general meeting: it requires the board to adopt the policy after assessing it against the strategy, neither calls that act final nor excludes the submission the law requires, sets 'minimalni zahtjevi' (čl. 1 st. 1) and leaves matters other regulations govern to them (čl. 1 st. 5). A board that assesses and adopts the policy and submits it to the general meeting, which adopts it 'na konačno usvajanje' (čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3), honours both texts in every situation. The wording differs ('donosi' against 'utvrđuje prijedlog'); the norms do not collide."
   },
   {
     "id": "BIH-0104",
@@ -5188,9 +5193,39 @@
         "quote": "Istovremeno sa pokretanjem postupka prinudne likvidacije i imenovanjem likvidacionog upravnika Agencija donosi i rješenje o oduzimanju dozvole za rad banke."
       }
     ],
-    "explanation": "Bank X is illiquid (čl. 231 st. 3 tač. 3) but solvent, its account is not blocked and it meets its capital requirements, so no bankruptcy ground of čl. 272 st. 2 applies; the Agency finds that no other measure would help in a reasonable time and that restructuring is in the public interest (X performs critical functions). Čl. 231 st. 1 obliges the Agency to open restructuring, whose tools need a going concern that keeps its licence (sale of shares, bail-in 'za njeno dalјe nesmetano poslovanje', a special administrator); čl. 265 st. 1 tač. 2 obliges it ('pokreće') to open compulsory liquidation of a bank that cannot continue when bankruptcy conditions are not met, withdrawing the licence (st. 4, čl. 30 st. 1 tač. 3) and ending the powers of the bank's organs (st. 5–6). The law carves restructuring out of other mandatory rules (čl. 30 st. 1 tač. 7 'osim u slučaju donošenja odluke o restrukturiranju banke'; čl. 272 st. 2 'ako nisu ispunjeni uslovi za restrukturiranje banke') but not out of čl. 265 or čl. 30 st. 1 tač. 3. One act; the scopes cross (čl. 231 also needs no alternative measure and a public interest, čl. 265 tač. 2 the absence of bankruptcy grounds). Doubts: the list in čl. 265 st. 1 ends with 'i', which a reader could take as cumulative (tač. 1 and 3 would then also be needed); and the open terms of čl. 231 st. 1 tač. 2–3, st. 4 ('nije razumno očekivati …', 'javnom interesu') are the Agency's determinations: the conflict holds if the Agency determines them so. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json).",
+    "explanation": "Bank X is illiquid (čl. 231 st. 3 tač. 3) but solvent, its account is not blocked and it meets its capital requirements, so no bankruptcy ground of čl. 272 st. 2 applies; the Agency finds that no other measure would help in a reasonable time and that restructuring is in the public interest (X performs critical functions). Čl. 231 st. 1 obliges the Agency to open restructuring, whose tools need a going concern that keeps its licence (sale of shares, bail-in 'za njeno dalјe nesmetano poslovanje', a special administrator); čl. 265 st. 1 tač. 2 obliges it ('pokreće') to open compulsory liquidation of a bank that cannot continue when bankruptcy conditions are not met, withdrawing the licence (st. 4, čl. 30 st. 1 tač. 3) and ending the powers of the bank's organs (st. 5–6). The law carves restructuring out of other mandatory rules (čl. 30 st. 1 tač. 7 'osim u slučaju donošenja odluke o restrukturiranju banke'; čl. 272 st. 2 'ako nisu ispunjeni uslovi za restrukturiranje banke') but not out of čl. 265 or čl. 30 st. 1 tač. 3. One act; the scopes cross (čl. 231 also needs no alternative measure and a public interest, čl. 265 tač. 2 the absence of bankruptcy grounds). Doubts: the list in čl. 265 st. 1 ends with 'i', which a reader could take as cumulative (tač. 1 and 3 would then also be needed); and the open terms of čl. 231 st. 1 tač. 2–3, st. 4 ('nije razumno očekivati …', 'javnom interesu') are the Agency's determinations: the conflict holds if the Agency determines them so. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). Formalized in MH-332 (BihLaw.Findings.Bih0111.conflict): conduct is the procedure the Agency opens, restructuring and compulsory liquidation excluding each other (čl. 231 st. 4 compares them as alternatives; a bank in restructuring keeps its licence until čl. 30 st. 1 tač. 4–5 and its organs' powers pass to a special administrator, čl. 239 st. 4, whereas liquidation withdraws the licence at once and hands every power to a liquidator, čl. 265 st. 4–6). The liquidation norm encodes čl. 265 st. 1 tač. 2 together with tač. 3, so the witness falls under it whether the final 'i' joins alternatives (as in čl. 30 st. 1 and čl. 265 st. 2) or makes tač. 3 a condition of tač. 2; only the reading that also requires tač. 1 (a provisional administrator's report) removes the conflict. 'Uslovi za otvaranje stečajnog postupka' read as the grounds of čl. 272 st. 2 tač. 1–3 (read to include 'ako nisu ispunjeni uslovi za restrukturiranje banke', they would never be met where restructuring is due, which only widens the overlap). The theorem takes the Agency's determinations as hypotheses: the two open terms of čl. 231 st. 1 met for the witness and for a bank whose shareholders could liquidate it voluntarily, public interest not met for the same bank without critical functions, and no objective circumstances of imminent insolvency (čl. 272 st. 2 tač. 2); these show the scopes cross (unsettled_within_act_of_incomparable).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0111",
+      "theorem": "BihLaw.Findings.Bih0111.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "nije razumno očekivati da bi bilo koja druga mjera … mogle u razumnom roku otkloniti smetnje za nastavak poslovanja banke",
+        "article": "čl. 231 st. 1 tač. 2",
+        "decided_by": "Agencija za bankarstvo Republike Srpske",
+        "why": "a forecast 'uzimajući u obzir sve okolnosti pojedinačnog slučaja'; the law gives no criteria"
+      },
+      {
+        "term": "da je restrukturiranje banke u javnom interesu",
+        "article": "čl. 231 st. 1 tač. 3, st. 4",
+        "decided_by": "Agencija za bankarstvo Republike Srpske",
+        "why": "st. 4 ties it to financial stability and to goals not achievable to the same extent by liquidation or bankruptcy: an assessment"
+      },
+      {
+        "term": "postoje objektivne okolnosti na osnovu kojih se utvrđuje da će u kratkom periodu biti nesolventna",
+        "article": "čl. 272 st. 2 tač. 2",
+        "decided_by": "Agencija za bankarstvo Republike Srpske",
+        "why": "a forecast; 'kratak period' is not defined (the theorem assumes the Agency finds no such circumstances)"
+      },
+      {
+        "term": "ako procijeni da neće biti sposobna da ispunjava svoje dospjele novčane obaveze",
+        "article": "čl. 272 st. 2 tač. 3",
+        "decided_by": "Agencija za bankarstvo Republike Srpske",
+        "why": "the Agency's assessment of future solvency (not needed by the theorem: the witness has no capital shortfall)"
+      }
+    ]
   },
   {
     "id": "BIH-0112",
@@ -5808,7 +5843,7 @@
     "title": "External AML audit: not required of obliged entities with four or fewer employees that are not financial institutions (AML law čl. 55 st. 2, 5) vs required of every obliged entity under the FBiH Agency, exchange offices included (FBiH Agency AML decision čl. 12 st. 1, čl. 3 st. 1 tač. b)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -5839,9 +5874,14 @@
         "quote": "mikrokreditne organizacije, lizing društva, mjenjače, faktoring društva;"
       }
     ],
-    "explanation": "An exchange office in the FBiH run by a sole trader with two employees (the Zakon o Agenciji FBiH čl. 2 tač. h counts entrepreneurs with a contract with a bank as exchange offices). A sole trader is not a legal person and so not a 'finansijska institucija' (law čl. 4 tač. pp), and with four or fewer employees the law exempts him from the duty of independent internal and external audit (čl. 55 st. 5, which removes 'obaveze iz stava (2)' altogether). The FBiH Agency's decision applies to exchange offices (čl. 3 st. 1 tač. b) and obliges every obliged entity to contract an external AML audit (čl. 12 st. 1), with no exemption (its proportionality clause, čl. 15 st. 4, covers policies only). The RS decision does not cover exchange offices (no finding there). Doubt: the law states an exemption from a duty, and a supervisor might argue it may still require an audit under its own powers; but the decision's basis (law čl. 93, 101) does not authorise removing a statutory exemption. Entity agency decision against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decision: FBiH 79/24.",
+    "explanation": "An exchange office in the FBiH run by a sole trader with two employees (the Zakon o Agenciji FBiH čl. 2 tač. h counts entrepreneurs with a contract with a bank as exchange offices). A sole trader is not a legal person and so not a 'finansijska institucija' (law čl. 4 tač. pp), and with four or fewer employees the law exempts him from the duty of independent internal and external audit (čl. 55 st. 5, which removes 'obaveze iz stava (2)' altogether). The FBiH Agency's decision applies to exchange offices (čl. 3 st. 1 tač. b) and obliges every obliged entity to contract an external AML audit (čl. 12 st. 1), with no exemption (its proportionality clause, čl. 15 st. 4, covers policies only). The RS decision does not cover exchange offices (no finding there). Doubt: the law states an exemption from a duty, and a supervisor might argue it may still require an audit under its own powers; but the decision's basis (law čl. 93, 101) does not authorise removing a statutory exemption. Entity agency decision against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decision: FBiH 79/24. Rejected in MH-332: see rejected_reason (st. 5 removes the law's duty, it is not a permission; the audit honours both).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0123",
+      "theorem": "BihLaw.Findings.Bih0123.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-332): BihLaw.Findings.Bih0123.compatible. Read as a permission to go without an external AML audit, čl. 55 st. 5 of the AML law would collide with the FBiH Agency decision's čl. 12 st. 1 for a small exchange office (literal_collides, literal_genuine record the candidate's reading). But st. 5 says only that 'Obaveze iz stava (2) ovog člana ne odnose se na obveznike s četiri i manje zaposlenih, ako obveznik nije finansijska institucija': it removes the law's own duty and grants no freedom from audit. St. 2 itself expects others to require the audit: 'kada obveznik ili nadzorni organ obveznika procijeni da je … potrebno …, a obavezno kada je zakonom ili podzakonskim aktima kojima se uređuje djelatnost obveznika propisana obaveza postojanja interne i eksterne revizije'. An exchange office that contracts the audit the decision requires honours both texts in every situation. Whether the Agency may impose the audit on an entity the law exempts is a question of its competence, not a conflict of norms."
   },
   {
     "id": "BIH-0124",
@@ -5999,9 +6039,13 @@
         "quote": "isprave kojima je cilj poklon novca u iznosu ili protivvrijednosti od 30.000 KM ili više;"
       }
     ],
-    "explanation": "A notary certifies a deed of gift of 10 000 KM in money. The law obliges notaries, lawyers and law firms to send the FIU, within eight days, information on 'svaku ispravu' made to transfer the right to manage and dispose of property (čl. 44 tač. c), and fines failure (čl. 100); the Pravilnik, expressly 'u smislu člana 44. tačka c)', lists the documents to be sent 'i to' (namely) gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (čl. 34 st. 1), so the 10 000 KM gift is outside the duty. A notary who reports everything satisfies both, so the conflict is between the law's duty and the Pravilnik's narrower list read as exhaustive. The law sets thresholds only for tač. a and b (30 000 KM); for tač. c it sets none, and its delegations do not authorise one. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "explanation": "A notary certifies a deed of gift of 10 000 KM in money. The law obliges notaries, lawyers and law firms to send the FIU, within eight days, information on 'svaku ispravu' made to transfer the right to manage and dispose of property (čl. 44 tač. c), and fines failure (čl. 100); the Pravilnik, expressly 'u smislu člana 44. tačka c)', lists the documents to be sent 'i to' (namely) gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (čl. 34 st. 1), so the 10 000 KM gift is outside the duty. A notary who reports everything satisfies both, so the conflict is between the law's duty and the Pravilnik's narrower list read as exhaustive. The law sets thresholds only for tač. a and b (30 000 KM); for tač. c it sets none, and its delegations do not authorise one. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Formalized in MH-332 (BihLaw.Findings.Bih0127.conflict) with another witness: a notarised general power of attorney by which a natural person gives another the right to manage and dispose of her flat, which is squarely a document 'sačinjena s ciljem prijenosa prava upravljanja i raspolaganja imovinom' and none of the Pravilnik's three kinds, so the conflict does not depend on whether a gift deed falls under tač. c. 'u smislu člana 44. tačka c) … sve isprave … i to:' read as a closed list (with 'sve', 'i to' means 'namely', and the 30 000 KM threshold for gifts makes sense only as a limit of the duty); the Pravilnik's st. 2 (reports on suspicion 'u svim drugim situacijama') is an exception to its release. Failing to send what čl. 44 requires is an offence (čl. 100 st. 3 tač. i, st. 8). A state bylaw against the state law, neither yielding (unsettled_of_rank_ne).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0127",
+      "theorem": "BihLaw.Findings.Bih0127.conflict"
+    }
   },
   {
     "id": "BIH-0128",
