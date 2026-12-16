@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124,
-MH-395, MH-400, MH-401, MH-411, MH-416).
+MH-395, MH-400, MH-401, MH-411, MH-416, MH-425).
 
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
@@ -30,6 +30,8 @@ Sources:
     (render_outlines.py --text) into scripts/corpus/transcribed/; act["read"] = transcribed reads them, and
     check_transcription.py compares their digits, Latin letters and punctuation with the PDF's text layer inside
     act["regions"] on every build. A transcribed amending act gives "transcription_file" and "regions" the same way.
+    106/23 (MH-425) is a scan traced to vector paths with no text at all: transcribed the same way from renderings
+    (render_outlines.py), with no "regions", so nothing of it is machine-checked.
 
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
@@ -678,6 +680,52 @@ ACTS = [
             "5.–11. (no 4.); čl. 2 st. 1 'коме је прописом' but čl. 2 st. 2 'којем се'; čl. 11 'т. од 1) до 17)'; "
             "čl. 31 st. 2 tač. 2 item 3 'прописима којим'; the signature 'Бањалука' (72/23 'Бања Лука'); 'Сагласност' "
             "capitalised in the enacting sentence.",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-"
+                "zastite-u-inostranstvu",
+        "title": "Правилник о поступку одобравања лијечења изван Републике Српске и начину остваривања здравствене заштите "
+                 "у иностранству",
+        "gazette": "Službeni glasnik Republike Srpske 106/23",
+        "law": "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 57 st. 4",
+        "url": fund("2025/12/2023-106_Pravilnik.pdf"),
+        "read": transcribed,
+        "transcription": "rs-pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-106-23.txt",
+        # no "regions": the PDF is a scan traced to filled vector paths and has no text layer at all
+        "transcription_note": "The Fund's PDF (pages 15–31 of the issue) is a scan traced to filled vector paths: it "
+                              "has no text layer and no images, so no text extractor reads it (corpus/SOURCES.md, "
+                              "MH-395, MH-416). The text was transcribed by hand from renderings of the pages "
+                              "(scripts/corpus/render_outlines.py, which skips the white page background; column crops "
+                              "at scale 3.5, every column proofread a second time at scale 5; MH-425)",
+        "start": "На основу члана 57. став 4. Закона о обавезном здравственом осигурању",
+        "end": "Број: 11/06-505-186/23",
+        "notes": [
+            "Bylaw of the Minister of Health and Social Protection, on a proposal of the Management Board of the Health "
+            "Insurance Fund of RS (broj 02/002-4611-4/23, 8 November 2023), under " + LAW_RS + " čl. 57 st. 4 (the "
+            "procedure for approving treatment outside the Republic and the manner of exercising health care abroad) and "
+            "the Zakon o republičkoj upravi čl. 76 st. 2, 30 November 2023 (broj 11/06-505-186/23); in force on the "
+            "eighth day after publication (čl. 29). Službeni glasnik Republike Srpske 106/23 (8. 12. 2023), pp. 15–19. "
+            "It repealed the rulebook of the same title, 51/23 (9. 6. 2023; čl. 28), under which procedures begun before "
+            "it entered into force are completed (čl. 27).",
+            "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
+            "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
+            "API on 2026-12-16). No other copy was found (corpus/SOURCES.md, MH-395, MH-416, MH-425): the Fund's old "
+            "folder holds the 2017 amending rulebook (58/17), which shares no sentence with this text, and forms; no "
+            "copy of 51/23 was found; the National Assembly and the Government do not publish the Ministry's "
+            "rulebooks.",
+            "Not ingested: Прилог 1 (ЛИСТА СТАЊА, ОБОЉЕЊА И ПОВРЕДА ЗА КОЈЕ СЕ МОЖЕ ОДОБРИТИ ПРУЖАЊЕ УСЛУГЕ ЛИЈЕЧЕЊА "
+            "И/ИЛИ ДИЈАГНОСТИЧКОГ ПОСТУПКА ИЗВАН РЕПУБЛИКЕ СРПСКЕ, the List of čl. 4 st. 1: services by code and name, "
+            "pp. 19–29), Прилог 2 (the form ПРИЈЕДЛОГ И ЗАХТЈЕВ ЗА ОДОБРАВАЊЕ ЛИЈЕЧЕЊА / ДИЈАГНОСТИЧКОГ ПОСТУПКА ИЗВАН "
+            "РЕПУБЛИКЕ СРПСКЕ of čl. 8 st. 2, pp. 30–31) and Прилог 3 (the form ОЦЈЕНА ЗДРАВСТВЕНОГ СТАЊА ОСИГУРАНОГ "
+            "ЛИЦА of čl. 21 st. 2, p. 31).",
+            RS_LIST.format("no amending act (only 51/23 and 106/23 under this title; searched again in MH-425 with "
+                           "'LIJECENJA IZVAN|ODOBRAVANJA LIJECENJA|ZDRAVSTVENE ZASTITE U INOSTRANSTVU')"),
+            "Kept as printed: čl. 6 'прописима којим'; čl. 15 st. 3 'из ст 1. и 2.' (no full stop after 'ст'); čl. 21 "
+            "st. 5 'из ст. 1, 3. и 4.'; čl. 23 st. 2 'Иноообразац' (three о; 'Инообразац' everywhere else) and čl. 23 "
+            "st. 3 'инообрасцима' in lower case; the chapter title 'ПРЕЛАЗНА И ЗАВРШНЕ ОДРЕДБЕ'; 'Брчко Дистрикта' in "
+            "čl. 5; the signature 'Бањалука'.",
         ],
     },
     {

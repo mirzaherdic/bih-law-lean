@@ -1,0 +1,20 @@
+{
+  "title": "Правилник о поступку одобравања лијечења изван Републике Српске и начину остваривања здравствене заштите у иностранству",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 106/23",
+  "source_urls": [
+    "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/2023-106_Pravilnik.pdf"
+  ],
+  "fetched_at": "2026-12-16T23:31:41Z",
+  "consolidated": false,
+  "articles": 29,
+  "notes": [
+    "Bylaw of the Minister of Health and Social Protection, on a proposal of the Management Board of the Health Insurance Fund of RS (broj 02/002-4611-4/23, 8 November 2023), under Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju) čl. 57 st. 4 (the procedure for approving treatment outside the Republic and the manner of exercising health care abroad) and the Zakon o republičkoj upravi čl. 76 st. 2, 30 November 2023 (broj 11/06-505-186/23); in force on the eighth day after publication (čl. 29). Službeni glasnik Republike Srpske 106/23 (8. 12. 2023), pp. 15–19. It repealed the rulebook of the same title, 51/23 (9. 6. 2023; čl. 28), under which procedures begun before it entered into force are completed (čl. 27).",
+    "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja Republike Srpske) on its page 'Propisi → Pravilnici' (https://zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/, read through the site's WordPress API on 2026-12-16). No other copy was found (corpus/SOURCES.md, MH-395, MH-416, MH-425): the Fund's old folder holds the 2017 amending rulebook (58/17), which shares no sentence with this text, and forms; no copy of 51/23 was found; the National Assembly and the Government do not publish the Ministry's rulebooks.",
+    "Not ingested: Прилог 1 (ЛИСТА СТАЊА, ОБОЉЕЊА И ПОВРЕДА ЗА КОЈЕ СЕ МОЖЕ ОДОБРИТИ ПРУЖАЊЕ УСЛУГЕ ЛИЈЕЧЕЊА И/ИЛИ ДИЈАГНОСТИЧКОГ ПОСТУПКА ИЗВАН РЕПУБЛИКЕ СРПСКЕ, the List of čl. 4 st. 1: services by code and name, pp. 19–29), Прилог 2 (the form ПРИЈЕДЛОГ И ЗАХТЈЕВ ЗА ОДОБРАВАЊЕ ЛИЈЕЧЕЊА / ДИЈАГНОСТИЧКОГ ПОСТУПКА ИЗВАН РЕПУБЛИКЕ СРПСКЕ of čl. 8 st. 2, pp. 30–31) and Прилог 3 (the form ОЦЈЕНА ЗДРАВСТВЕНОГ СТАЊА ОСИГУРАНОГ ЛИЦА of čl. 21 st. 2, p. 31).",
+    "Amendments: the Fund's page (read 2026-12-16) and the act lists of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py on online.slglasnik.org, read 2026-12-16, MH-124; issues 2024/074 and 104 list no act and were not conclusive) list no amending act (only 51/23 and 106/23 under this title; searched again in MH-425 with 'LIJECENJA IZVAN|ODOBRAVANJA LIJECENJA|ZDRAVSTVENE ZASTITE U INOSTRANSTVU').",
+    "Kept as printed: čl. 6 'прописима којим'; čl. 15 st. 3 'из ст 1. и 2.' (no full stop after 'ст'); čl. 21 st. 5 'из ст. 1, 3. и 4.'; čl. 23 st. 2 'Иноообразац' (three о; 'Инообразац' everywhere else) and čl. 23 st. 3 'инообрасцима' in lower case; the chapter title 'ПРЕЛАЗНА И ЗАВРШНЕ ОДРЕДБЕ'; 'Брчко Дистрикта' in čl. 5; the signature 'Бањалука'.",
+    "The Fund's PDF (pages 15–31 of the issue) is a scan traced to filled vector paths: it has no text layer and no images, so no text extractor reads it (corpus/SOURCES.md, MH-395, MH-416). The text was transcribed by hand from renderings of the pages (scripts/corpus/render_outlines.py, which skips the white page background; column crops at scale 3.5, every column proofread a second time at scale 5; MH-425) (scripts/corpus/transcribed/rs-pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-106-23.txt, one line per paragraph, list item or title). Nothing of it is machine-checked: the PDF has no text."
+  ]
+}
