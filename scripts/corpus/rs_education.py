@@ -297,6 +297,51 @@ STRICT_67_20 = [
     ("čl. 149", 2, "važećeg Zakona.", "važećeg zakona."),
 ]
 
+NOTES_PREDSKOLSKO = [
+    "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid), so the "
+    "text is the original act (Službeni glasnik Republike Srpske 100/25, 18 November 2025, adopted 6 November 2025, Broj: "
+    "02/1-021-1360/25, in force on the eighth day after publication, čl. 116) with the Zakon o izmjenama i dopunama Zakona "
+    "o predškolskom vaspitanju i obrazovanju (59/26, 26 June 2026, adopted 17 June 2026, Broj: 02/1-021-796/26, in force on "
+    "the eighth day after publication, čl. 7; 7 articles) applied by hand (MH-423), as recorded edit by edit in "
+    "scripts/corpus/amendments/rs-zakon-o-predskolskom-vaspitanju-i-obrazovanju.json and rebuilt by "
+    "scripts/corpus/rs_education.py.",
+    "Which act: 100/25 čl. 115 repealed the earlier law ('Zakon o predškolskom vaspitanju i obrazovanju', 'br. 79/15, 63/20 "
+    "i 64/22'), which is not ingested. No other amendment: 59/26 čl. 1 cites the act as 'broj 100/25' alone, and the "
+    "National Assembly's list of adopted laws (full-text filters 'predškolskom' and 'predskolskom', checked 2026-12-16) "
+    "shows 59/26 as the only amending law after 100/25 (the others it lists, 1/12, 63/20 and 64/22, amend the earlier "
+    "laws). Decisions of the Constitutional Court of Republika Srpska on this act were not searched for.",
+    "Sources. The text is the Assembly's adopted Latin text of each law (narodnaskupstinars.net, law pages 'Zakon o "
+    "predškolskom vaspitanju i obrazovanju', gazette 100/25, dated 18.11.2025, and 'Zakon o izmjenama i dopunama Zakona o "
+    "predškolskom vaspitanju i obrazovanju', gazette 59/26, dated 26.06.2026; the 59/26 file sits in the site's "
+    "'javna_rasprava' folder but is the adopted text, signed by the Assembly's President). The 100/25 file is a legacy "
+    "Word .doc: paragraph and item numbers typed into the text are kept, but Word's automatic list numbers (the paragraph "
+    "numbers '(1)' of some articles, e.g. čl. 3, 22, 42, 47, the first paragraph number of čl. 18, 21, 36, 61, 78, 81, 102, "
+    "112, and the items '1)' of čl. 33, 36, 60, 61, 84, 87, 93, 111, 112) are not part of its text; they were taken from the "
+    "gazette page, line by line (rs_education.restore_labels), and every number the .doc does carry agreed with the "
+    "gazette.",
+    "Checked against the 100/25 gazette page: the issue's pages (Cyrillic edition, text layer, act 2277 with its "
+    "promulgation decree) as posted by Savez sindikata Republike Srpske (savezsindikatars.org; the file moved from "
+    "/wp-content/uploads/2025/11/ to /2026/07/; the gazette's own site needs a login, and the Ministry of Education and "
+    "Culture's copy on vladars.rs is unreachable and not in the Wayback Machine). The page's text layer runs the words of "
+    "three lines together ('2)рачуновођеможеобављати…', čl. 61 st. 2 t. 2; čl. 19 st. 7; čl. 103 st. 2); the spaces and the "
+    "line break before the item were put back ('layer_fixes', whitespace only). After transliteration, ignoring "
+    "whitespace, hyphens, case and punctuation, the adopted text differs from the gazette in three words, each corrected "
+    "to the gazette: čl. 40 st. 3 'pri tom' → 'pri tome', čl. 42 st. 1 'djetata' (a typo) → 'djeteta', čl. 104 st. 5 "
+    "'utrošku sredstva' → 'utrošku sredstava'. Compared again with case and the punctuation marks . , ; : ( ) / "
+    "(rs_education.py 'strict', strict_words; quotation marks, hyphens and dashes are not compared): the gazette prints two "
+    "commas the adopted text does not (čl. 21 st. 4 'programu rada, vraća ga', čl. 66 st. 6 'radnog odnosa, prestaje mu'), "
+    "both added. 'python3 scripts/corpus/rs_education.py --compare' prints every word difference, including extraction "
+    "artefacts.",
+    "59/26 was checked against its adopted text only: no copy of its gazette page was found (the trade union's pages of "
+    "issue 59/26 hold other acts, the Zakon o izmjeni i dopunama Zakona o radu among them). How 59/26 was read: čl. 1 to 4 replace 'godinu dana' with 'šest "
+    "mjeseci' in čl. 65 st. 3, čl. 66 st. 1, čl. 67 st. 2 and čl. 69 st. 1 (each paragraph has the words once). The new čl. "
+    "112a and 114a (no titles, in GLAVA XI) say 'ovog zakona' meaning the amending law 59/26 (its entry into force), kept "
+    "as published.",
+    "Language as published: ijekavian throughout. Articles have no titles; the chapter titles 'GLAVA …' are recorded as "
+    "'part'. Articles whose paragraphs the source does not number (čl. 1, 4, 5, 6, 11, 23, 24, 25, 39, 44, 48, 64, 71, 91, "
+    "95, 97, 107, 112a, 115, 116) have one paragraph each.",
+]
+
 ACTS = [
     {
         "slug": "zakon-o-visokom-obrazovanju",
@@ -515,6 +560,49 @@ ACTS = [
         "corrections": [],
         "notes": NOTES_SREDNJE,
     },
+    {
+        "slug": "zakon-o-predskolskom-vaspitanju-i-obrazovanju",
+        "title": "Zakon o predškolskom vaspitanju i obrazovanju",
+        "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
+        "published": {"issue": "100/25", "date": "2025-11-18",
+                      "source": "masthead of Službeni glasnik Republike Srpske 100/25 ('Уторак, 18. новембар 2025. године')"},
+        "base": {"act": "100/25", "url": ASSEMBLY + "la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+                 "file": "lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip"},
+        # The adopted text is a legacy .doc: its Word list numbers ("(1)", "1)") are not in the text and are taken from
+        # the gazette page (restore_labels; MH-423).
+        "labels_from_gazette": True,
+        "gazette_pages": {
+            # Copy of the 100/25 issue's pages (text layer) posted by Savez sindikata Republike Srpske (the RS trade union
+            # confederation), moved from /2025/11/ to /2026/07/ (MH-418 found the old link dead); `drop` removes the
+            # issue's masthead (inside čl. 5).
+            "100/25": {"url": "https://savezsindikatars.org/wp-content/uploads/2026/07/zakon-o-predskolskom-25.pdf",
+                       "file": "zakon-o-predskolskom-25.pdf",
+                       "start": "З А К О Н\nО ПРЕДШКОЛСКОМ ВАСПИТАЊУ И ОБРАЗОВАЊУ", "end": "Број: 02/1-021-1360/25",
+                       "drop": [("СЛУЖБЕНИ ГЛАСНИК\nРЕПУБЛИКЕ СРПСКЕ Језик", "552-030-00026976-18")],
+                       "layer_fixes": [("правни факултет, 2)рачуновођеможеобављатилицесазавршенимпрвим циклусом",
+                                        "правни факултет,\n2) рачуновође може обављати лице са завршеним првим циклусом"),
+                                       ("(7)Услучајуизстава6.овогчлана,привреднодруштво,",
+                                        "(7) У случају из става 6. овог члана, привредно друштво,"),
+                                       ("(2)Угрупудиректнихииндиректнихтрошковаисхране",
+                                        "(2) У групу директних и индиректних трошкова исхране")]},
+        },
+        "amendments": [
+            # No gazette page of 59/26 was found; the inserted text is checked against the adopted text only.
+            {"act": "59/26", "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/"
+                                    "javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20predskol%20vaspit.zip",
+             "file": "Zak_o_izmj_i_dop_Zak_o_predskol_vaspit.zip", "end": "Broj: 02/1-021- 796/26"},
+        ],
+        # where the adopted text words 100/25 otherwise than the gazette page; the text follows the gazette
+        "corrections": gazette_corrections([
+            ("čl. 21", 4, "programu rada vraća ga", "programu rada, vraća ga"),
+            ("čl. 40", 3, "poštujući pri tom princip", "poštujući pri tome princip"),
+            ("čl. 42", 1, "i djetata sa smetnjama", "i djeteta sa smetnjama"),
+            ("čl. 66", 6, "radnog odnosa prestaje mu", "radnog odnosa, prestaje mu"),
+            ("čl. 104", 5, "utrošku sredstva u skladu", "utrošku sredstava u skladu"),
+        ]),
+        "notes": NOTES_PREDSKOLSKO,
+    },
 ]
 
 
@@ -572,6 +660,14 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
         i = text.index(start)
         j = text.index("\n", text.index(end, i) + len(end))
         text = text[:i] + text[j:]
+    # (as extracted, as printed): words the text layer runs together, with the line break before an item lost
+    # ("2)рачуновођеможеобављати…", RS 100/25 čl. 61 st. 2, MH-423); each found exactly once, and the repair may only add
+    # whitespace (every other character stays as extracted).
+    for extracted, printed in page.get("layer_fixes", []):
+        if text.count(extracted) != 1 or re.sub(r"\s", "", extracted) != re.sub(r"\s", "", printed):
+            raise SystemExit(f"{act['slug']}: gazette layer fix {extracted!r}: found {text.count(extracted)} times, "
+                             "or it changes more than whitespace")
+        text = text.replace(extracted, printed)
     # (as printed, as read): misprinted article headings ("Члана 267.") read as headings; each found exactly once.
     for printed, read in page.get("misprints", []):
         if text.count(printed) != 1:

@@ -425,6 +425,14 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   (čl. 35 st. 2 and 3)` where a passive provision names none, `preschool employee (zaposlenik predškolske ustanove)`,
   `contractor (lice angažovano ugovorom o privremenim i povremenim poslovima)`; value keys `hours_min` / `hours_per_day_max`
   (the compulsory programme), `hours_per_week_direct_work`, `service_years_min` / `service_years_below` (staž of retained staff).
+  The RS Zakon o predškolskom vaspitanju i obrazovanju (MH-423) defines "ustanove" (čl. 3 st. 3) as preschool institutions,
+  primary schools, schools for children with developmental disabilities, centres for social work and social protection
+  institutions: its norms say `institution (ustanova)` where the text says "ustanova" and `preschool institution` only for
+  "predškolska ustanova"; further addressees are the act's own bodies (`educational staff member (vaspitno-obrazovni
+  radnik)`, `assistant to the educator (saradnik za vaspitača)`, `extended stay leader (voditelj produženog boravka)`,
+  `resource centre for inclusive education`, `playroom (igraonica)`, `Public Child Protection Fund (…)`); value keys
+  with `_above` are exclusive lower bounds ('više od': `work_experience_years_above`, `hours_per_day_above`,
+  `absence_days_above`, `groups_above`), `priority_rank` and `level` order the items of a ranked list.
   In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.

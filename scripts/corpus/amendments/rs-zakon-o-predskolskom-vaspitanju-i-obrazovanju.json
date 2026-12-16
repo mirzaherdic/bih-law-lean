@@ -1,0 +1,8 @@
+[
+  {"op": "replace", "by": "59/26 čl. 1", "article": "čl. 65", "paragraph": 3, "expect": "(3) U slučaju da se raspisuje konkurs", "old": "u trajanju od godinu dana, a nisu", "new": "u trajanju od šest mjeseci, a nisu"},
+  {"op": "replace", "by": "59/26 čl. 2", "article": "čl. 66", "paragraph": 1, "expect": "(1) U slučajevima iznenadnog odsustva", "old": "od najmanje godinu dana i koji", "new": "od najmanje šest mjeseci i koji"},
+  {"op": "replace", "by": "59/26 čl. 3", "article": "čl. 67", "paragraph": 2, "expect": "(2) Pripravnički staž za lica", "old": "traje godinu dana, a za", "new": "traje šest mjeseci, a za"},
+  {"op": "replace", "by": "59/26 čl. 4", "article": "čl. 69", "paragraph": 1, "expect": "(1) Lice sa stečenim visokim obrazovanjem", "old": "u trajanju od godinu dana van", "new": "u trajanju od šest mjeseci van"},
+  {"op": "insert_article", "by": "59/26 čl. 5", "after": "čl. 112", "article": {"article": "čl. 112a", "paragraphs": ["U roku do 30 dana od dana stupanja na snagu ovog zakona ministar će uskladiti podzakonske akte sa odredbama ovog zakona."]}},
+  {"op": "insert_article", "by": "59/26 čl. 6", "after": "čl. 114", "article": {"article": "čl. 114a", "paragraphs": ["(1) Postupci u vezi sa ostvarivanjem prava na pripravnički staž i trajanje pripravničkog staža, koji su započeti prije stupanja na snagu ovog zakona, okončaće se prema odredbama koje su važile do dana stupanja na snagu ovog zakona.", "(2) U roku do 30 dana od dana stupanja na snagu ovog zakona predškolske ustanove su dužne svoje opšte akte uskladiti sa odredbama ovog zakona."]}}
+]

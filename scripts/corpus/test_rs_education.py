@@ -1,6 +1,7 @@
 """Offline tests for Word list numbering and titles above articles (fetch_act.py), the checks of rs_education.py
 and the RS acts it builds: Zakon o visokom obrazovanju (MH-240), Zakon o osnovnom vaspitanju i obrazovanju (MH-241),
-Zakon o srednjem obrazovanju i vaspitanju (MH-242, amendments applied in MH-249)."""
+Zakon o srednjem obrazovanju i vaspitanju (MH-242, amendments applied in MH-249), Zakon o predškolskom vaspitanju i
+obrazovanju (MH-423)."""
 import io
 import json
 import re
@@ -18,6 +19,7 @@ EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-visokom-obr
 PRIMARY = ROOT / "corpus" / "rs" / "zakon-o-osnovnom-vaspitanju-i-obrazovanju"
 PRIMARY_EDITS = Path(__file__).resolve().parent / "amendments" / "rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json"
 SECONDARY = ROOT / "corpus" / "rs" / "zakon-o-srednjem-obrazovanju-i-vaspitanju"
+PRESCHOOL = ROOT / "corpus" / "rs" / "zakon-o-predskolskom-vaspitanju-i-obrazovanju"
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 NUMBERING = f"""<w:numbering xmlns:w="{W}">
@@ -257,6 +259,22 @@ class GazetteTextTest(unittest.TestCase):
         self.assertEqual(fetched, ["SG.pdf"])
 
 
+    def test_layer_fixes_add_whitespace_only(self):
+        # words the text layer runs together are spaced again, the item's line break put back (RS 100/25, MH-423)
+        page = {"file": "SG.pdf", "transcription": "ЗАКОН\nЧлан 1.\n1) један, 2)другидио\nБрој: 1", "start": "ЗАКОН",
+                "end": "Број: 1", "layer_fixes": [("1) један, 2)другидио", "1) један,\n2) други дио")]}
+        original = rs_education.fetch
+        rs_education.fetch = lambda act, source, offline: b""
+        try:
+            act = {"slug": "x", "gazette_pages": {"1/21": page}}
+            self.assertEqual(rs_education.gazette_text(act, "1/21", True), "ЗАКОН\nЧлан 1.\n1) један,\n2) други дио\n")
+            page["layer_fixes"] = [("2)другидио", "2) други део")]   # a changed letter is refused
+            with self.assertRaises(SystemExit):
+                rs_education.gazette_text(act, "1/21", True)
+        finally:
+            rs_education.fetch = original
+
+
 class RestoreLabelsTest(unittest.TestCase):
     GAZETTE = "\n".join(["Члан 1.", "(1) Школа има:", "1) библиотеку,", "2) зборницу.",
                          "(2) Школа води евиденцију на начин прописан овим законом.", "Члан 2.", "Текст без броја."])
@@ -422,6 +440,52 @@ class PrimaryActTest(unittest.TestCase):
             ids = [a["article"] for a in self.articles]
             self.assertEqual(ids.index(new), ids.index(after) + 1)
         self.assertEqual(len(json.loads(PRIMARY_EDITS.read_text(encoding="utf8"))), 10)
+
+
+class PreschoolActTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.articles = [json.loads(line) for line in (PRESCHOOL / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+        cls.by_id = {a["article"]: a for a in cls.articles}
+        cls.meta = json.loads((PRESCHOOL / "meta.json").read_text(encoding="utf8"))
+
+    def test_meta(self):
+        self.assertFalse(self.meta["consolidated"])
+        self.assertEqual(self.meta["gazette"], "Službeni glasnik Republike Srpske 100/25, 59/26")
+        self.assertEqual(self.meta["articles"], 118)
+        self.assertEqual(len(self.articles), 118)
+        self.assertEqual(self.meta["published"]["date"], "2025-11-18")
+        self.assertTrue(all(a.get("part", "").startswith("GLAVA ") for a in self.articles))
+        self.assertIn("142 paragraph and item numbers taken from the gazette page", self.meta["notes"][-1])
+
+    def test_numbers_restored_without_gaps(self):
+        for a in self.articles:
+            numbers = [int(m[1]) for p in a["paragraphs"] for m in [re.match(r"^\((\d+)\) ", p)] if m]
+            if numbers:
+                self.assertEqual(numbers, list(range(1, len(a["paragraphs"]) + 1)), a["article"])
+            else:
+                self.assertEqual(len(a["paragraphs"]), 1, a["article"])
+            for p in a["paragraphs"]:
+                lines = p.split("\n")
+                items = [int(m[1]) for line in lines for m in [re.match(r"^(\d+)\) ", line)] if m]
+                self.assertEqual(items, list(range(1, len(items) + 1)), a["article"])
+                for line in lines[1:]:   # every further line of a paragraph is a numbered item (sub-items "1.": čl. 44)
+                    self.assertRegex(line, r"^(\d+\)|\d+\.) ", a["article"])
+        # numbers the .doc keeps as Word list numbering: čl. 3 (all five paragraphs), čl. 33 st. 10, čl. 111 t. 1-24
+        self.assertEqual([p[:3] for p in self.by_id["čl. 3"]["paragraphs"]], ["(1)", "(2)", "(3)", "(4)", "(5)"])
+        self.assertTrue(self.by_id["čl. 33"]["paragraphs"][9].startswith("(10) Izuzetno, ustanova"))
+        self.assertTrue(self.by_id["čl. 111"]["paragraphs"][0].split("\n")[-1].startswith("24) "))
+
+    def test_gazette_wording_and_amendments(self):
+        self.assertIn("i djeteta sa smetnjama u razvoju", self.by_id["čl. 42"]["paragraphs"][0])
+        self.assertIn("poštujući pri tome princip", self.by_id["čl. 40"]["paragraphs"][2])
+        for article, i in (("čl. 65", 2), ("čl. 66", 0), ("čl. 67", 1), ("čl. 69", 0)):
+            self.assertIn("šest mjeseci", self.by_id[article]["paragraphs"][i], article)
+            self.assertNotIn("godinu dana", self.by_id[article]["paragraphs"][i], article)
+        ids = [a["article"] for a in self.articles]
+        for new, after in (("čl. 112a", "čl. 112"), ("čl. 114a", "čl. 114")):
+            self.assertEqual(ids.index(new), ids.index(after) + 1)
+        self.assertEqual(len(self.by_id["čl. 114a"]["paragraphs"]), 2)
 
 
 class ActTest(unittest.TestCase):
