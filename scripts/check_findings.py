@@ -9,6 +9,12 @@
   blind (docs/method.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
+- kinds without a Lean proof predicate (`competence`, `other` and the defect kinds of MH-346: `gap`,
+  `dead_rule`, `impossible_duty`, `definition_defect`, `inverted_rule`) are never `certified` and the defect
+  kinds have no `lean`; each defect kind states its claim in `defect`, with the fields its kind needs (the
+  intended domain of a gap, the condition of a dead rule, ...), norm indices into `norms` and sub-quotes
+  verbatim in the cited norm's quote (docs/method.md "Defects other than conflicts");
+- `legal_review`, when present (set by a human lawyer only), has reviewer, date, verdict and note;
 - no `sorry`, `admit`, new `axiom`, `native_decide` or other proof shortcut anywhere under BihLaw/ (the
   source scan of scripts/audit/scan.py; `python3 scripts/audit/run.py` also audits the built theorems' axioms);
 - every findings/lint.json entry (MH-258, MH-259) has the required fields of its category, and its theorem exists in a generated module
@@ -20,7 +26,28 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"duty_conflict", "permission_conflict", "competence", "other"}
+# kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method.md)
+PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict"}
+# kinds with no proof predicate: `candidate` or `rejected` only (MH-346)
+LEGACY_KINDS = {"competence", "other"}
+# defect kinds (MH-346): field -> what it must be. "norm": a 1-based index into `norms`; "norms": a non-empty
+# list of such indices; "text": a non-empty string; "list": a non-empty list of non-empty strings; a set: one of
+# its values. VERBATIM: (field, norm field) pairs whose text must be copied from that norm's quote.
+DEFECT_KINDS = {
+    "gap": {"domain": "text", "domain_norm": "norm", "situation": "text", "searched": "list",
+            "not_discretion": "text"},
+    "dead_rule": {"rule_norm": "norm", "condition": "text", "why_unsatisfiable": "text"},
+    "impossible_duty": {"duty_norm": "norm", "situation": "text", "why_impossible": "text"},
+    "definition_defect": {"term": "text", "definition_norms": "norms",
+                          "failure": {"unsatisfiable", "indeterminate"}, "why": "text"},
+    "inverted_rule": {"purpose_norm": "norm", "purpose": "text", "rule_norm": "norm", "situation": "text",
+                      "why_inverted": "text"},
+}
+VERBATIM = {"dead_rule": [("condition", "rule_norm")], "definition_defect": [("term", "definition_norms")],
+            "inverted_rule": [("purpose", "purpose_norm")]}
+KINDS = set(PROOF_PREDICATE) | LEGACY_KINDS | set(DEFECT_KINDS)
+REVIEW_FIELDS = ["reviewer", "date", "verdict", "note"]
+REVIEW_VERDICTS = {"agrees", "disagrees", "unsure"}
 SCOPES = {"intra_act", "law_vs_bylaw", "law_vs_law", "entity_vs_state", "amendment", "cross_jurisdiction"}
 STATUSES = {"certified", "candidate", "rejected"}
 SEVERITIES = {"high", "medium", "low"}
@@ -137,6 +164,121 @@ def check_lint(problems: list[str]) -> int:
     return len(entries)
 
 
+def check_defect(label: str, f: dict, problems: list[str]) -> None:
+    """A defect kind states its claim in `defect`: the scope and evidence its kind needs (docs/method.md)."""
+    spec = DEFECT_KINDS[f["kind"]]
+    norms = f.get("norms") or []
+    defect = f.get("defect")
+    if not isinstance(defect, dict):
+        problems.append(f"{label}: a {f['kind']} finding needs defect with {', '.join(spec)}")
+        return
+    for key, want in spec.items():
+        v = defect.get(key)
+        indices = [v] if want == "norm" else v if want == "norms" and isinstance(v, list) and v else None
+        if want in ("norm", "norms"):
+            if not indices or not all(isinstance(i, int) and not isinstance(i, bool) and 1 <= i <= len(norms)
+                                      for i in indices):
+                problems.append(f"{label}: defect.{key} must be "
+                                + ("a norm number" if want == "norm" else "a non-empty list of norm numbers")
+                                + f" (1 to {len(norms)})")
+        elif want == "text":
+            if not isinstance(v, str) or not v.strip():
+                problems.append(f"{label}: defect is missing {key}")
+        elif want == "list":
+            if not isinstance(v, list) or not v or not all(isinstance(x, str) and x.strip() for x in v):
+                problems.append(f"{label}: defect.{key} must be a non-empty list of provisions read")
+        elif v not in want:
+            problems.append(f"{label}: defect.{key} must be one of {sorted(want)}")
+    for key in sorted(set(defect) - set(spec)):
+        problems.append(f"{label}: defect.{key} is not a field of {f['kind']}")
+    for key, where in VERBATIM.get(f["kind"], []):
+        text, refs = defect.get(key), defect.get(where)
+        refs = refs if isinstance(refs, list) else [refs]
+        quotes = [norms[i - 1].get("quote", "") for i in refs
+                  if isinstance(i, int) and not isinstance(i, bool) and 1 <= i <= len(norms)]
+        if isinstance(text, str) and text.strip() and quotes and not any(text in q for q in quotes):
+            problems.append(f"{label}: defect.{key} is not verbatim in the quote of defect.{where}")
+
+
+def check_review(label: str, f: dict, problems: list[str]) -> None:
+    """Human legal review is its own axis: `certified` (two formalizations) never implies it."""
+    review = f.get("legal_review")
+    if review is None:
+        return
+    if not isinstance(review, dict):
+        problems.append(f"{label}: legal_review must be an object with {', '.join(REVIEW_FIELDS)}")
+        return
+    for key in REVIEW_FIELDS:
+        if not isinstance(review.get(key), str) or not review[key].strip():
+            problems.append(f"{label}: legal_review is missing {key}")
+    if review.get("verdict") not in REVIEW_VERDICTS:
+        problems.append(f"{label}: legal_review.verdict must be one of {sorted(REVIEW_VERDICTS)}")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(review.get("date", ""))):
+        problems.append(f"{label}: legal_review.date must look like 2026-12-31")
+
+
+def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -> None:
+    """Every rule on one finding of findings/findings.json (ids are checked across findings by main)."""
+    for key in REQUIRED:
+        if key not in f or f[key] in ("", None, []):
+            problems.append(f"{label}: missing {key}")
+    if not re.fullmatch(r"BIH-\d{4}", str(f.get("id", ""))):
+        problems.append(f"{label}: id must look like BIH-0001")
+    for key, allowed in (("kind", KINDS), ("scope", SCOPES), ("status", STATUSES), ("severity", SEVERITIES)):
+        if f.get(key) not in allowed:
+            problems.append(f"{label}: {key} must be one of {sorted(allowed)}")
+    kind = f.get("kind")
+    norms = f.get("norms") or []
+    if not isinstance(norms, list):
+        problems.append(f"{label}: norms must be a list")
+        norms = []
+    if kind in DEFECT_KINDS:
+        # a defect may sit in one provision (a dead rule) or need several (a gap: the domain and what was read)
+        if not norms:
+            problems.append(f"{label}: a {kind} finding needs at least one norm")
+        check_defect(label, f, problems)
+        if f.get("lean"):
+            problems.append(f"{label}: {kind} has no Lean proof predicate yet, so no lean (docs/method.md "
+                            "\"Defects other than conflicts\"); it stays a candidate")
+    else:
+        if len(norms) < 2:
+            problems.append(f"{label}: a conflict needs at least two norms")
+        if "defect" in f:
+            problems.append(f"{label}: defect is only for the kinds {sorted(DEFECT_KINDS)}")
+    if f.get("status") == "certified" and kind not in PROOF_PREDICATE:
+        problems.append(f"{label}: kind {kind} has no Lean proof predicate and cross-check contract, so it cannot be "
+                        f"certified (only {sorted(PROOF_PREDICATE)})")
+    check_review(label, f, problems)
+    for i, norm in enumerate(norms):
+        for key in NORM_FIELDS:
+            if not norm.get(key):
+                problems.append(f"{label}: norm {i + 1} is missing {key}")
+        if norm.get("jurisdiction") and not JURISDICTIONS.match(norm["jurisdiction"]):
+            problems.append(f"{label}: norm {i + 1} jurisdiction must be state, fbih, rs, brcko or canton:<name>")
+        if norm.get("rank") and norm["rank"] not in RANKS:
+            problems.append(f"{label}: norm {i + 1} rank must be one of {sorted(RANKS)}")
+    if f.get("status") == "rejected" and not f.get("rejected_reason"):
+        problems.append(f"{label}: a rejected finding needs rejected_reason")
+    lean = f.get("lean") or {}
+    if f.get("status") == "certified" and not lean:
+        problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
+    if lean:
+        check_theorem(label, "lean", lean, imports, problems)
+    check_open_terms(label, f, problems)
+    cross = lean.get("cross_check") or {}
+    if cross:
+        check_theorem(label, "lean.cross_check", cross, imports, problems)
+        if cross.get("module") == lean.get("module"):
+            problems.append(f"{label}: lean.cross_check must be a second module, not lean.module")
+        elif not str(cross.get("module", "")).endswith("CrossCheck"):
+            problems.append(f"{label}: lean.cross_check.module must be BihLaw.Findings.<Id>CrossCheck")
+        if not re.fullmatch(r"MH-\d+", str(cross.get("issue", ""))):
+            problems.append(f"{label}: lean.cross_check.issue must name the cross-check issue (MH-123)")
+    elif f.get("status") == "certified":
+        problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
+                        "leave it a candidate with lean set until a second session cross-checks it")
+
+
 def main() -> int:
     problems: list[str] = []
     findings = json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))
@@ -147,48 +289,10 @@ def main() -> int:
     seen: set[str] = set()
     for n, f in enumerate(findings):
         label = f.get("id", f"#{n}")
-        for key in REQUIRED:
-            if key not in f or f[key] in ("", None, []):
-                problems.append(f"{label}: missing {key}")
-        if not re.fullmatch(r"BIH-\d{4}", str(f.get("id", ""))):
-            problems.append(f"{label}: id must look like BIH-0001")
         if f.get("id") in seen:
             problems.append(f"{label}: duplicate id")
         seen.add(f.get("id"))
-        for key, allowed in (("kind", KINDS), ("scope", SCOPES), ("status", STATUSES), ("severity", SEVERITIES)):
-            if f.get(key) not in allowed:
-                problems.append(f"{label}: {key} must be one of {sorted(allowed)}")
-        norms = f.get("norms") or []
-        if len(norms) < 2:
-            problems.append(f"{label}: a conflict needs at least two norms")
-        for i, norm in enumerate(norms):
-            for key in NORM_FIELDS:
-                if not norm.get(key):
-                    problems.append(f"{label}: norm {i + 1} is missing {key}")
-            if norm.get("jurisdiction") and not JURISDICTIONS.match(norm["jurisdiction"]):
-                problems.append(f"{label}: norm {i + 1} jurisdiction must be state, fbih, rs, brcko or canton:<name>")
-            if norm.get("rank") and norm["rank"] not in RANKS:
-                problems.append(f"{label}: norm {i + 1} rank must be one of {sorted(RANKS)}")
-        if f.get("status") == "rejected" and not f.get("rejected_reason"):
-            problems.append(f"{label}: a rejected finding needs rejected_reason")
-        lean = f.get("lean") or {}
-        if f.get("status") == "certified" and not lean:
-            problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
-        if lean:
-            check_theorem(label, "lean", lean, imports, problems)
-        check_open_terms(label, f, problems)
-        cross = lean.get("cross_check") or {}
-        if cross:
-            check_theorem(label, "lean.cross_check", cross, imports, problems)
-            if cross.get("module") == lean.get("module"):
-                problems.append(f"{label}: lean.cross_check must be a second module, not lean.module")
-            elif not str(cross.get("module", "")).endswith("CrossCheck"):
-                problems.append(f"{label}: lean.cross_check.module must be BihLaw.Findings.<Id>CrossCheck")
-            if not re.fullmatch(r"MH-\d+", str(cross.get("issue", ""))):
-                problems.append(f"{label}: lean.cross_check.issue must name the cross-check issue (MH-123)")
-        elif f.get("status") == "certified":
-            problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
-                            "leave it a candidate with lean set until a second session cross-checks it")
+        check_finding(label, f, imports, problems)
     lint_count = check_lint(problems)
     sys.path.insert(0, str(ROOT / "scripts" / "audit"))
     import scan

@@ -219,11 +219,70 @@ from their statements; whether the statements say what the articles say is the c
 - `lean` is set by the session that proves the conflict; the finding stays `candidate` until
   `lean.cross_check` is set by the cross-check session (`issue`: that session's issue). `certified`
   needs both; `scripts/check_findings.py` enforces it.
+- `kind`: `duty_conflict` or `permission_conflict` for conflicts, `competence` (above), or a kind of "Defects
+  other than conflicts" with its `defect` object.
 - `open_terms` only when the theorem rests on an `OpenTerm` (see above); otherwise leave it out.
+- `legal_review` only from a lawyer (see "Four separate axes").
 - `status: rejected` needs `rejected_reason`. Keep rejected candidates: they stop the next
   session from re-proposing them.
 
 After any change run `python3 scripts/render_report.py` so `FINDINGS.md` stays current.
+
+## Defects other than conflicts
+
+Besides conflicts between norms, a provision can be defective on its own or by what it leaves out (MH-346,
+after Lexifina's defect shapes). Five kinds are recorded, each with a narrow mathematical and legal meaning. In
+the formulas `n` is a `Norm` read with every condition of its article and the definitions and scope articles it
+relies on, `S` the situations the act's own definitions admit.
+
+| Kind | Meaning | Not this kind |
+|---|---|---|
+| `gap` | The act **expressly** names a domain it governs (`D`, quoted: "ovim zakonom uređuje se upis, promjena i brisanje …"), and in a situation of that domain no norm of the act, of the acts it refers to, or of the general act that applies subsidiarily gives an outcome: `∃ s, D s ∧ ∀ n ∈ N, ¬ n.applies s`. | Silence on a matter the act never says it governs; a matter left to a body's discretion or decision (a power to decide is an outcome); a matter a residual or subsidiary rule covers (ZUP, a general clause); a bylaw the law calls for and nobody adopted (a failure to implement, not a defect of the text). |
+| `dead_rule` | A rule's conditions, as written, can never hold together: `∀ s : S, ¬ n.scope s`. | A condition nobody meets today in fact; a rule an exception removes in some cases; a rule whose only cases are rare. |
+| `impossible_duty` | A duty's scope is non-empty and in a relevant situation within it no conduct complies: `∃ s, n.applies s ∧ ∀ c, ¬ compliant s c` (a duty to enclose a certificate issued only after the act it is enclosed for). | A duty that is costly, slow or hard; a situation outside the duty's scope; two duties that cannot both be met (that is `duty_conflict`). |
+| `definition_defect` | The definitions of one term in one scope fail: `unsatisfiable` (no meaning satisfies them all) or `indeterminate` (several meanings do, and nothing in the act picks one). | A cycle alone: recursion that fixes one meaning is harmless (MH-349 sorts the cases); two definitions in different scopes ("u smislu ovog člana", another act). |
+| `inverted_rule` | An **express** purpose provision of the act ("cilj ovog zakona je …", quoted) and a rule of the same act that, in a situation within its scope, produces the outcome that purpose is against, where not applying it would serve the purpose. | A purpose inferred from the title, the materials or policy; a rule that serves the purpose less well than another would. |
+
+How they are recorded (`scripts/check_findings.py` enforces it):
+
+- `norms`: one or more cited provisions (a conflict needs two). Each has `quote`, `gazette` and `url` as usual.
+- `defect`: the claim, with exactly the fields of its kind; `*_norm` fields are 1-based numbers into `norms`, and
+  the words marked verbatim must be copied from that norm's quote.
+
+| Kind | `defect` fields |
+|---|---|
+| `gap` | `domain` (what the act says it governs), `domain_norm` (where it says so), `situation` (a case of the domain with no outcome), `searched` (every provision and act read for an outcome, the subsidiary ones included), `not_discretion` (why it is neither silence, a discretion nor covered by a residual rule) |
+| `dead_rule` | `rule_norm`, `condition` (verbatim in its quote), `why_unsatisfiable` |
+| `impossible_duty` | `duty_norm`, `situation` (a case in its scope: the scope is not empty), `why_impossible` |
+| `definition_defect` | `term` (verbatim in one of the definitions' quotes), `definition_norms` (a list), `failure` (`unsatisfiable` or `indeterminate`), `why` |
+| `inverted_rule` | `purpose_norm`, `purpose` (verbatim in its quote), `rule_norm`, `situation`, `why_inverted` |
+
+- **Candidate only.** These kinds have no Lean proof predicate and no cross-check contract yet, so a finding of
+  these kinds is `candidate` or `rejected`, has no `lean`, and is never `certified`; `scripts/cross_check_issue.py`
+  refuses them. A kind becomes certifiable only when (1) its predicate is defined in `BihLaw/` (for example
+  `DeadRule n := ∀ s, ¬ n.scope s`) with fictional positive and repaired controls, (2) this file describes its
+  cross-check (what the second session formalizes blind, what must agree), and (3) it is added to
+  `PROOF_PREDICATE` in `scripts/check_findings.py`. There is no catch-all: a defect that fits none of the kinds is
+  not recorded as one. `competence` and `other` (kept for old findings; do not use it for new ones) are candidate
+  only too.
+- `scripts/schema/fixtures/defect_kinds.json` has one fictional finding of each kind;
+  `scripts/schema/test_findings_schema.py` shows each passes and that a missing scope or evidence field fails.
+
+## Four separate axes
+
+A finding is described along four axes that do not imply each other:
+
+1. **Kind**: the shape of the defect (`duty_conflict`, `permission_conflict`, `competence`, the kinds above).
+2. **Proof status**: `candidate`; proven once (`candidate` with `lean`); `certified` (two independent
+   formalizations, `lean.cross_check`); `rejected` (with the reason, a `Settled` theorem where possible). Only kinds
+   with a proof predicate get past `candidate`.
+3. **Interpretation**: what the result rests on that the text leaves to someone: `open_terms` (a body decides the
+   term), and readings the text leaves open, written in `explanation`. A certified conflict that rests on an open
+   term is a conflict only if the body determines the term so.
+4. **Human legal review**: `legal_review` (`reviewer`, `date` `YYYY-MM-DD`, `verdict` `agrees`/`disagrees`/`unsure`,
+   `note`), set only by a lawyer who has read the finding, never by an agent session. Certified means proved twice
+   from formal versions of the text; it does not mean reviewed, and compiling proves nothing about whether a
+   formal version says what the article says.
 
 ## Mechanical errors
 
