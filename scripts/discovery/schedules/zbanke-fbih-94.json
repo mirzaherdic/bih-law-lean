@@ -1,0 +1,294 @@
+{
+  "act_dir": "fbih/zakon-o-bankama",
+  "act": "Zakon o bankama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+  "version": "the corpus text of 27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py (not an official consolidated text; neither amendment changes čl. 94)",
+  "id": "zbanke-fbih-94",
+  "module": "Zbanke94",
+  "title": "Zakon o bankama FBiH čl. 94 st. 4–6: ceilings on a bank's ownership holdings and fixed assets as shares of its regulatory (eligible) capital",
+  "situation": {
+    "name": "Investment",
+    "doc": "An investment of a bank: its kind (a holding in one legal person, čl. 94 st. 4; the total of its holdings in persons of one sector, st. 5; its total investment in fixed assets, st. 6), whether the persons are persons in the financial sector (čl. 2 tač. dd), and the bank's regulatory capital (regulatorni, also called priznati, kapital; čl. 2 tač. kk) in fening. The conduct is the amount of the investment, in fening."
+  },
+  "measures": [
+    {
+      "field": "regcap",
+      "name": "regulatorni (priznati) kapital banke",
+      "unit": "fening",
+      "share_words": [
+        "njenog regulatornog kapitala",
+        "priznatog kapitala banke",
+        "njenog priznatog kapitala",
+        "iznosa priznatog kapitala banke"
+      ],
+      "evidence": {
+        "article": "čl. 94 st. 4",
+        "quote": "ne može preći 10% njenog regulatornog kapitala"
+      },
+      "also": [
+        {
+          "article": "čl. 94 st. 5",
+          "quote": "ne može biti veće od 25% priznatog kapitala banke"
+        },
+        {
+          "article": "čl. 94 st. 5",
+          "quote": "ne može preći 50% njenog priznatog kapitala"
+        },
+        {
+          "article": "čl. 94 st. 6",
+          "quote": "ne može biti veće od 40% iznosa priznatog kapitala banke"
+        }
+      ],
+      "defined": {
+        "article": "čl. 2 tač. kk",
+        "quote": "Regulatorni kapital (priznati kapital) predstavlјa zbir osnovnog i dopunskog kapitala, nakon regulatornih usklađivanja."
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "InvestmentKind",
+      "name": "vrsta ulaganja",
+      "evidence": {
+        "article": "čl. 94 st. 7",
+        "quote": "smatrat će se ulaganjima u smislu ograničenja u ovom članu"
+      },
+      "values": [
+        {
+          "ctor": "jedno",
+          "label": "vlasničko učešće u jednom pravnom licu",
+          "evidence": {
+            "article": "čl. 94 st. 4",
+            "quote": "imati vlasničko učešće u jednom pravnom licu"
+          }
+        },
+        {
+          "ctor": "ukupno",
+          "label": "Ukupno učešće banke",
+          "evidence": {
+            "article": "čl. 94 st. 5",
+            "quote": "Ukupno učešće banke u licima koja nisu lica u finansijskom sektoru"
+          }
+        },
+        {
+          "ctor": "osnovna",
+          "label": "Ukupno ulaganje banke u osnovna sredstva",
+          "evidence": {
+            "article": "čl. 94 st. 6",
+            "quote": "Ukupno ulaganje banke u osnovna sredstva"
+          }
+        }
+      ]
+    },
+    {
+      "field": "financial",
+      "kind": "bool",
+      "name": "lice u finansijskom sektoru",
+      "evidence": {
+        "article": "čl. 2 tač. dd",
+        "quote": "Lice u finansijskom sektoru je banka, razvojna banka, društvo za osiguranje, mikrokreditna organizacija"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the investment (the holding, the total of the holdings in one sector, or the fixed assets)",
+    "unit": "fening",
+    "rounding": {
+      "reading": "'koji prelazi' after 'ne može … imati' (st. 4), 'ne može preći' (st. 4, st. 5) and 'ne može biti veće od' (st. 5, st. 6) are ceilings, inclusive: the investment may equal the share. An amount in whole fening is at most p/q of the capital exactly when it is at most that share rounded down to the fening (`Lim.share_exact`), so rounding down is exact and no rounding rule is read into the text.",
+      "evidence": [
+        {
+          "article": "čl. 94 st. 4",
+          "quote": "ne može preći 10% njenog regulatornog kapitala"
+        },
+        {
+          "article": "čl. 94 st. 6",
+          "quote": "ne može biti veće od 40% iznosa priznatog kapitala banke"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "čl. 94 names no domain of values its rules must cover: they are ceilings, and an investment of 0 is lawful under every rule, so no gap search is run",
+  "readings": [
+    "One measure: 'regulatorni kapital' (st. 4) and 'priznati kapital' (st. 5, st. 6) are the same capital, because čl. 2 tač. kk defines them together ('Regulatorni kapital (priznati kapital) predstavlјa zbir osnovnog i dopunskog kapitala'). Tier 1 capital ('osnovni kapital', čl. 2 tač. gg) is another measure and does not occur in st. 4–6. 'Njenog' is the bank's.",
+    "The kind of investment is a feature: a holding in one legal person (st. 4), the total of the holdings in persons of one sector (st. 5) and the total investment in fixed assets (st. 6) are different amounts, so a situation is one of them. A holding is also part of a total; the ceilings then bind different amounts of one bank, each met by staying under it.",
+    "'Nefinansijsko lice' (st. 4) and 'lica koja nisu lica u finansijskom sektoru' (st. 5) are read as persons that are not persons in the financial sector as čl. 2 tač. dd defines them: the feature 'financial' false. 'Jedno pravno lice' (st. 4 clause 1) is any legal person, of either sector.",
+    "Stances from the words: every rule is a prohibition ('ne može'), read as a duty on the amount (at most the share). St. 4 clause 1 ('ne može … imati vlasničko učešće u jednom pravnom licu koji prelazi 15%') forbids a holding above 15 %, so the holding may be at most 15 %.",
+    "No exception is modelled: čl. 95 st. 1 (the bank may exceed st. 4 and 5 if the excess is fully covered by regulatory capital, a comparison of two amounts) and st. 8 (investments acquired in exchange for claims do not count for three years) are in `outside`. Every rule here is a duty with a ceiling, and an exception can only remove a collision, never add one."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 94 st. 4 clause 1",
+      "norm": "fbih/zakon-o-bankama#cl-94-4",
+      "stance": "duty",
+      "stance_words": "ne može",
+      "given": [
+        [
+          "kind",
+          "jedno",
+          "vlasničko učešće u jednom pravnom licu"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "15%",
+          "of": "regcap"
+        },
+        "words": "ne može, direktno ili indirektno, imati vlasničko učešće u jednom pravnom licu koji prelazi 15% njenog regulatornog kapitala"
+      },
+      "evidence": "Banka ne može, direktno ili indirektno, imati vlasničko učešće u jednom pravnom licu koji prelazi 15% njenog regulatornog kapitala"
+    },
+    {
+      "cite": "čl. 94 st. 4 clause 2",
+      "norm": "fbih/zakon-o-bankama#cl-94-4.2",
+      "stance": "duty",
+      "stance_words": "ne može preći",
+      "given": [
+        [
+          "kind",
+          "jedno",
+          "vlasničko učešće u nefinansijskom licu"
+        ],
+        [
+          "financial",
+          false,
+          "u nefinansijskom licu"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "10%",
+          "of": "regcap"
+        },
+        "words": "ne može preći 10% njenog regulatornog kapitala"
+      },
+      "evidence": "vlasničko učešće u nefinansijskom licu ne može preći 10% njenog regulatornog kapitala"
+    },
+    {
+      "cite": "čl. 94 st. 5 clause 1",
+      "norm": "fbih/zakon-o-bankama#cl-94-5",
+      "stance": "duty",
+      "stance_words": "ne može biti veće od",
+      "given": [
+        [
+          "kind",
+          "ukupno",
+          "Ukupno učešće banke"
+        ],
+        [
+          "financial",
+          false,
+          "u licima koja nisu lica u finansijskom sektoru"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "25%",
+          "of": "regcap"
+        },
+        "words": "ne može biti veće od 25% priznatog kapitala banke"
+      },
+      "evidence": "Ukupno učešće banke u licima koja nisu lica u finansijskom sektoru ne može biti veće od 25% priznatog kapitala banke"
+    },
+    {
+      "cite": "čl. 94 st. 5 clause 2",
+      "norm": "fbih/zakon-o-bankama#cl-94-5.2",
+      "stance": "duty",
+      "stance_words": "ne može preći",
+      "given": [
+        [
+          "kind",
+          "ukupno",
+          "ukupno učešće banke"
+        ],
+        [
+          "financial",
+          true,
+          "u licima u finansijskom sektoru"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "50%",
+          "of": "regcap"
+        },
+        "words": "ne može preći 50% njenog priznatog kapitala"
+      },
+      "evidence": "ukupno učešće banke u licima u finansijskom sektoru ne može preći 50% njenog priznatog kapitala."
+    },
+    {
+      "cite": "čl. 94 st. 6",
+      "norm": "fbih/zakon-o-bankama#cl-94-6",
+      "stance": "duty",
+      "stance_words": "ne može biti veće od",
+      "given": [
+        [
+          "kind",
+          "osnovna",
+          "Ukupno ulaganje banke u osnovna sredstva"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "40%",
+          "of": "regcap"
+        },
+        "words": "ne može biti veće od 40% iznosa priznatog kapitala banke"
+      },
+      "evidence": "Ukupno ulaganje banke u osnovna sredstva ne može biti veće od 40% iznosa priznatog kapitala banke."
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 94 st. 1",
+      "quote": "Banka ne može, direktno ili indirektno, bez prethodnog pisanog odobrenja Agencije imati",
+      "status": "unsupported",
+      "why": "a prior approval for a significant ownership interest 'koji prelazi iznos od 5% regulatornog kapitala banke' (tač. a) and for the total net value of all holdings 'iznad 20% regulatornog kapitala banke' (tač. b). Left out as MH-394 directs (a comparison of an amount with a share of a measure). It could also be read as a ceiling on the holding held without the approval (the approval and 'značajan' as features), which the adapter takes; that reading is not taken here"
+    },
+    {
+      "article": "čl. 94 st. 2",
+      "quote": "Kriteriji za odlučivanje o izdavanju odobrenja Agencije",
+      "status": "unsupported",
+      "why": "criteria of the Agency's decision on the approval of st. 1: a competence"
+    },
+    {
+      "article": "čl. 94 st. 3",
+      "quote": "za prekogranična ulaganja banke",
+      "status": "unsupported",
+      "why": "further criteria for cross-border investments: a competence"
+    },
+    {
+      "article": "čl. 94 st. 4",
+      "quote": "niti vlasničko učešće može preći 49% vlasništva nefinansijskog pravnog lica",
+      "status": "unsupported",
+      "why": "clause 3 of st. 4: a ceiling on the holding as a share of the ownership of the non-financial legal person, a proportion of that person's ownership rather than an amount of the bank's investment in fening: another quantity"
+    },
+    {
+      "article": "čl. 94 st. 7",
+      "quote": "Krediti banke pravnim licima u kojima banka ima investicije smatrat će se ulaganjima u smislu ograničenja u ovom članu",
+      "status": "definition",
+      "why": "what counts as an investment for the limits of the article (loans to legal persons in which the bank has investments); it defines the amounts, not a rule on them"
+    },
+    {
+      "article": "čl. 94 st. 8",
+      "quote": "Ulaganjima iz st. (4), (5) i (6) ovog člana ne smatraju se ulaganja koja je banka stekla, u prve tri godine nakon sticanja, u zamjenu za svoja potraživanja",
+      "status": "unsupported",
+      "why": "an exception to st. 4–6 (investments acquired in exchange for claims, for three years), not modelled: it can only remove collisions of these duties, and there are none"
+    },
+    {
+      "article": "čl. 95 st. 1",
+      "quote": "Banka može prekoračiti ograničenja iz člana 94. st. (4) i (5) ovog zakona ako je iznos ulaganja koji prekoračuje ograničenje u potpunosti pokriven regulatornim kapitalom.",
+      "status": "unsupported",
+      "why": "a permission to exceed st. 4 and 5 whose condition compares the excess with regulatory capital, two amounts: not a threshold the grid takes. It is the express exception to st. 4 and 5; no collision depends on it"
+    }
+  ]
+}

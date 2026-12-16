@@ -1,6 +1,271 @@
 {
-  "issue": "MH-387",
+  "issue": "MH-394",
   "schedules": [
+    {
+      "id": "zbanke-fbih-90",
+      "title": "Zakon o bankama FBiH čl. 90 st. 1–3: the largest exposure of a bank to one person or group of connected persons, and the largest unsecured loan, as shares of the bank's Tier 1 capital",
+      "module": "BihLaw.Discovery.Zbanke90",
+      "rules": 3,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "izlozenost",
+            "kredit"
+          ],
+          "article": "čl. 90 st. 1"
+        },
+        {
+          "field": "trading",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 90 st. 3 tač. a"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "stances": {
+        "čl. 90 st. 1": "duty",
+        "čl. 90 st. 2": "duty",
+        "čl. 90 st. 3": "permission"
+      },
+      "bounds": {
+        "čl. 90 st. 1": "at most 25% of osnovni kapital banke (⌊x·1/4⌋ fening)",
+        "čl. 90 st. 2": "at most 10% of osnovni kapital banke (⌊x·1/10⌋ fening)",
+        "čl. 90 st. 3": "any amount (no upper end)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 90 st. 3 tač. b",
+          "status": "unsupported",
+          "why": "a duty to meet an additional capital requirement for the excess: another conduct than the amount held"
+        },
+        {
+          "article": "čl. 90 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "a ceiling on another amount, the exposure in the trading book (st. 1 bounds the whole exposure), under a condition that counts days since the excess (a count of days is not a measure run.py takes): not a share of the amount st. 1 bounds"
+        },
+        {
+          "article": "čl. 90 st. 3 tač. d",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount than the exposure to one person or group"
+        },
+        {
+          "article": "čl. 90 st. 4",
+          "status": "unsupported",
+          "why": "a duty to notify the Agency: another conduct"
+        },
+        {
+          "article": "čl. 90 st. 5",
+          "status": "unsupported",
+          "why": "a duty to describe the measures it will take: another conduct"
+        },
+        {
+          "article": "čl. 90 st. 6",
+          "status": "unsupported",
+          "why": "a competence of the Agency"
+        },
+        {
+          "article": "čl. 90 st. 7",
+          "status": "unsupported",
+          "why": "a competence of the Agency to prescribe the calculation by a bylaw (another act)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 90 st. 1",
+                "čl. 90 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "kind": "izlozenost",
+                  "trading": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 90 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "izlozenost",
+                  "trading": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-0107",
+                  "status": "certified",
+                  "kind": "permission_conflict",
+                  "scope": "law_vs_bylaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "trading500",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 90 st. 1",
+                "čl. 90 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "kind": "izlozenost",
+                  "trading": true
+                },
+                "point": [
+                  1
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 90 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "izlozenost",
+                  "trading": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zbanke-fbih-94",
+      "title": "Zakon o bankama FBiH čl. 94 st. 4–6: ceilings on a bank's ownership holdings and fixed assets as shares of its regulatory (eligible) capital",
+      "module": "BihLaw.Discovery.Zbanke94",
+      "rules": 5,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "jedno",
+            "ukupno",
+            "osnovna"
+          ],
+          "article": "čl. 94 st. 7"
+        },
+        {
+          "field": "financial",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 2 tač. dd"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "stances": {
+        "čl. 94 st. 4 clause 1": "duty",
+        "čl. 94 st. 4 clause 2": "duty",
+        "čl. 94 st. 5 clause 1": "duty",
+        "čl. 94 st. 5 clause 2": "duty",
+        "čl. 94 st. 6": "duty"
+      },
+      "bounds": {
+        "čl. 94 st. 4 clause 1": "at most 15% of regulatorni (priznati) kapital banke (⌊x·3/20⌋ fening)",
+        "čl. 94 st. 4 clause 2": "at most 10% of regulatorni (priznati) kapital banke (⌊x·1/10⌋ fening)",
+        "čl. 94 st. 5 clause 1": "at most 25% of regulatorni (priznati) kapital banke (⌊x·1/4⌋ fening)",
+        "čl. 94 st. 5 clause 2": "at most 50% of regulatorni (priznati) kapital banke (⌊x·1/2⌋ fening)",
+        "čl. 94 st. 6": "at most 40% of regulatorni (priznati) kapital banke (⌊x·2/5⌋ fening)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 94 st. 1",
+          "status": "unsupported",
+          "why": "a prior approval for a significant ownership interest 'koji prelazi iznos od 5% regulatornog kapitala banke' (tač. a) and for the total net value of all holdings 'iznad 20% regulatornog kapitala banke' (tač. b). Left out as MH-394 directs (a comparison of an amount with a share of a measure). It could also be read as a ceiling on the holding held without the approval (the approval and 'značajan' as features), which the adapter takes; that reading is not taken here"
+        },
+        {
+          "article": "čl. 94 st. 2",
+          "status": "unsupported",
+          "why": "criteria of the Agency's decision on the approval of st. 1: a competence"
+        },
+        {
+          "article": "čl. 94 st. 3",
+          "status": "unsupported",
+          "why": "further criteria for cross-border investments: a competence"
+        },
+        {
+          "article": "čl. 94 st. 4",
+          "status": "unsupported",
+          "why": "clause 3 of st. 4: a ceiling on the holding as a share of the ownership of the non-financial legal person, a proportion of that person's ownership rather than an amount of the bank's investment in fening: another quantity"
+        },
+        {
+          "article": "čl. 94 st. 7",
+          "status": "definition",
+          "why": "what counts as an investment for the limits of the article (loans to legal persons in which the bank has investments); it defines the amounts, not a rule on them"
+        },
+        {
+          "article": "čl. 94 st. 8",
+          "status": "unsupported",
+          "why": "an exception to st. 4–6 (investments acquired in exchange for claims, for three years), not modelled: it can only remove collisions of these duties, and there are none"
+        },
+        {
+          "article": "čl. 95 st. 1",
+          "status": "unsupported",
+          "why": "a permission to exceed st. 4 and 5 whose condition compares the excess with regulatory capital, two amounts: not a threshold the grid takes. It is the express exception to st. 4 and 5; no collision depends on it"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
     {
       "id": "zjn-108",
       "title": "ZJN čl. 108 st. 1 and 5: appeal fee by the estimated value of the procurement, or when that value is unknown or not published",
@@ -131,9 +396,11 @@
                 {
                   "id": "BIH-0075",
                   "status": "certified",
-                  "kind": "duty_conflict"
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
                 }
-              ]
+              ],
+              "related": []
             }
           ]
         },
@@ -226,7 +493,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         },
@@ -286,9 +554,11 @@
                 {
                   "id": "BIH-0075",
                   "status": "certified",
-                  "kind": "duty_conflict"
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
                 }
-              ]
+              ],
+              "related": []
             },
             {
               "pair": [
@@ -325,7 +595,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -362,7 +633,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -399,7 +671,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -436,7 +709,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -473,7 +747,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -510,7 +785,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -547,7 +823,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         }
@@ -797,7 +1074,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         },
@@ -840,7 +1118,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -873,7 +1152,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -910,9 +1190,11 @@
                 {
                   "id": "BIH-0084",
                   "status": "rejected",
-                  "kind": "duty_conflict"
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
                 }
-              ]
+              ],
+              "related": []
             },
             {
               "pair": [
@@ -935,7 +1217,8 @@
               "x_not_y": null,
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -968,7 +1251,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         }
@@ -1159,7 +1443,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -1192,7 +1477,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         },
@@ -1235,7 +1521,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -1268,7 +1555,8 @@
               },
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             },
             {
               "pair": [
@@ -1291,7 +1579,8 @@
               "x_not_y": null,
               "y_not_x": null,
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         }
@@ -1385,9 +1674,11 @@
                 {
                   "id": "BIH-0084",
                   "status": "rejected",
-                  "kind": "duty_conflict"
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
                 }
-              ]
+              ],
+              "related": []
             }
           ]
         }
@@ -1517,7 +1808,8 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": []
+              "duplicates": [],
+              "related": []
             }
           ]
         }
