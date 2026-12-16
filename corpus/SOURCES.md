@@ -789,6 +789,20 @@ currency was checked in the act lists, not on the page.
 | fbih | — | — | Education is a cantonal competence (MH-142) | No FBiH education bylaws |
 | brcko | Bylaws of the Zakon o obrazovanju u osnovnim i srednjim školama and of the Zakon o visokom obrazovanju (Government, Odjeljenje za obrazovanje) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16); the Assembly's register holds laws only; web searches found no copy on an official site | **Not available** |
 
+## Asylum law (MH-415)
+
+The state Zakon o azilu, parent law of the health insurance Pravilnik for persons under international protection (MH-124,
+MH-126). Recipe: `scripts/corpus/state_asylum.py`. Searched on 2026-12-16: the act lists of Službeni glasnik BiH 2016–2026
+(`gazette_toc.py --gazette bih --match AZIL --match 'MEĐUNARODN.*ZAŠTIT'`, 972 issues; 57 issues list no act and their PDFs
+were not conclusive, listed in the act's notes).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o azilu (Parliamentary Assembly) | Službeni glasnik BiH 11/16, Ispravka 16/16 (no amending act found) | sluzbenilist.ba act pages `/page/akt/inCqYohz4nh78h77PG4gI=` (11/16) and `/page/akt/c2pUXEz6Nok=` (16/16), free HTML | **Ingested** (83 articles), the Ispravka applied (3 edits); 440 norms |
+| state | Pravilnik o azilu (Ministry of Security; čl. 81 st. 1), Pravilnik o dopunama Pravilnika o azilu | 69/16, 75/21 | act lists only (not opened) | Not ingested: outside this issue (procedure, forms, documents) |
+| state | Pravilnik o standardima funkcioniranja i drugim pitanjima značajnim za rad centra za prihvat i smještaj tražilaca azila (Council of Ministers; čl. 81 st. 4) | 85/22 | act list only (not opened) | Not ingested: outside this issue |
+| state | Zakon o kretanju i boravku stranaca i azilu, Chapter VII (36/08, 87/12) | — | — | Not ingested: ended by čl. 82 st. 1; applies only to cases pending on 27. 2. 2016 (čl. 82 st. 3) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

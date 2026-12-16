@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o azilu",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 11/16, 16/16",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
+    "https://www.sluzbenilist.ba/page/akt/c2pUXEz6Nok="
+  ],
+  "fetched_at": "2026-12-16T22:30:57Z",
+  "consolidated": false,
+  "articles": 83,
+  "published": {
+    "issue": "11/16",
+    "date": "2016-02-19",
+    "source": "the issue page of Službeni glasnik BiH 11/16 on sluzbenilist.ba ('Broj 11/16 19.2.2016.')"
+  },
+  "notes": [
+    "Law of the Parliamentary Assembly of BiH, adopted by the House of Representatives and the House of Peoples (Broj 01,02-02-1-12/15, 9. februara 2016.), published in Službeni glasnik BiH 11/16 (19. 2. 2016, the issue page on sluzbenilist.ba); in force on the eighth day after publication (čl. 83). It ended Chapter VII ('Međunarodna i privremena zaštita (azil)') of the Zakon o kretanju i boravku stranaca i azilu (36/08, 87/12; čl. 82 st. 1).",
+    "Text: the act page of Službeni glasnik BiH 11/16 on sluzbenilist.ba (free HTML), split by fetch_act.py.",
+    "Ispravka Zakona o azilu (Službeni glasnik BiH 16/16, 8. 3. 2016; the secretaries of both Houses, 29. februara 2016.; act page on sluzbenilist.ba), applied here: in čl. 13 st. 1, čl. 14 st. 1 and čl. 63 st. 1 the mark '2. (1) k)' is replaced by '2. (1) n)'. The mark keeps the '(1)' of a paragraph čl. 2 does not number (čl. 2 is one paragraph with items a) to ii); item n) defines the family members), as the Ispravka writes it.",
+    "Amendments: the act lists of Službeni glasnik BiH 2016–2026 (gazette_toc.py --match AZIL --match 'MEĐUNARODN.*ZAŠTIT', read 2026-12-16, MH-415; 972 issues) list the law (11/16), its Ispravka (16/16) and no act amending it. They list bylaws under it, not ingested: the Pravilnik o azilu of the Ministry of Security (69/16) and its Pravilnik o dopunama (75/21), the Council of Ministers' Pravilnik o standardima funkcioniranja i drugim pitanjima značajnim za rad centra za prihvat i smještaj tražilaca azila (85/22), and the health insurance Pravilnik (16/17, 17/26; in corpus/). 57 issues list no act and their PDFs were not conclusive (2016: 027 050 073; 2017: 031 061 063 065; 2018: 073; 2019: 018 031 047 049 051 057 058 067 071; 2020: 003 005 009 011 019 037 042 050; 2021: 037 055 072; 2022: 002 007 009 020 032 034 036 048 052 058 061 063 088; 2023: 033 067 069 073 089; 2024: 001 030 045 076; 2025: 019 027 055 061 080; 2026: 001 005).",
+    "Kept as published: the definitions of čl. 2 end with a stray closing quote ('… ženskih spolnih organa.\"'); čl. 2 item o) 'volja lica bez državljanstva' (the definition of the intention to apply names stateless persons only); čl. 21 st. 2 and čl. 58 print their items '(a)', '(b)'; čl. 27 prints item a) with a Cyrillic 'а'; čl. 7, 46, 54 and 55 cite provisions by the law's short form ('čl. 21. (1)', '53. (1) a)', '41. (6)'), including provisions that do not exist (čl. 53 has no paragraphs, čl. 41 no paragraph (6)); čl. 54 st. 6 'Izuzetno od stava (4)' (st. 4 bars removal; the exception fits st. 5, the right to state reasons) and 'g), h) i) i j)'; čl. 52 st. 1 tač. b 'džavljanstvo'; čl. 54 st. 2 'vaćanja'; čl. 43 st. 6 'supsdijarne'; čl. 73 st. 4 'zaštititi'; čl. 78 st. 1 tač. f 'zadravstvenu'; čl. 66 st. 3 'Tražiocu'.",
+    "Ispravka applied by scripts/corpus/state_asylum.py (amend.py, edits in scripts/corpus/amendments/state-zakon-o-azilu.json; every inserted text was found in the Ispravka): 16/16 Ispravka: replace čl. 13; 16/16 Ispravka: replace čl. 14; 16/16 Ispravka: replace čl. 63."
+  ]
+}
