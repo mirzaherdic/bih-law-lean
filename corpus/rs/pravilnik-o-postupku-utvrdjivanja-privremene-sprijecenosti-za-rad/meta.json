@@ -1,0 +1,20 @@
+{
+  "title": "Правилник о поступку утврђивања привремене спријечености за рад",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 82/26",
+  "source_urls": [
+    "https://zdravstvo-srpske.org/wp-content/uploads/2026/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D1%83%D1%82%D0%B2%D1%80%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B0-%D0%BF%D1%80%D0%B8%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B5-%D1%81%D0%BF%D1%80%D0%B8%D1%98%D0%B5%D1%87%D0%B5%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B4-%D0%9F%D0%A0%D0%98%D0%9C%D0%88%D0%95%D0%9D%D0%90-%D0%9E%D0%94-10.9.2026.pdf"
+  ],
+  "fetched_at": "2026-12-16T18:36:31Z",
+  "consolidated": false,
+  "articles": 25,
+  "notes": [
+    "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health and Social Protection, under Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju) čl. 76 st. 5 and čl. 101 tač. 3 (procedure for establishing temporary inability to work), 30 July 2026; in force on the eighth day after publication (čl. 25); the Fund's page says it applies from 10 September 2026. Službeni glasnik Republike Srpske 82/26 (2. 9. 2026). It repealed the rulebook of the same title, 15/26 (čl. 24); procedures begun before it continue under 15/26 (čl. 23).",
+    "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja Republike Srpske) on its page 'Propisi → Pravilnici' (https://zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/, read through the site's WordPress API on 2026-12-16). The PDF has a text layer (Cyrillic, extracted by pdf_text.py); the gazette number and date are those of the page's running header. The PDF holds other acts of the same issue before and after this one; they are cut off.",
+    "The forms and annexes printed after the signature (ПРИЛОГ 1 …) are not ingested.",
+    "Amendments: the Fund's page (read 2026-12-16) and the act lists of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py on online.slglasnik.org, read 2026-12-16, MH-124; issues 2024/074 and 104 list no act and were not conclusive) list no amending act.",
+    "Lines joined (a paragraph broken in the source): 'едицине у тиму породичне меди-' + 'цине утврдио привремену сприје'; 'а изабраном доктору медицине у' + 'тиму породичне медицине код ко'; the previous line + 'Оштра Лука, Нови Град'; the previous line + 'Угљевик, Лопаре'; the previous line + 'Шековићи, Власеница'; the previous line + 'Билећа, Љубиње'.",
+    "Corrected: 'меди- цине' → 'медицине' (a word hyphenated at the foot of a column, which pdf_text.py does not join)."
+  ]
+}

@@ -448,13 +448,13 @@ def build(act: dict, offline: bool) -> None:
     joined += [f"the previous line + '{first[:30]}'" for first in act.get("append_to_previous", [])]
     if joined:
         notes.append("Lines joined (a paragraph broken in the source): " + "; ".join(joined) + ".")
-    for old, new in act.get("corrections", []):
+    for old, new, *why in act.get("corrections", []):   # why: the reason, if not a hyphenated word (MH-124)
         hits = [i for i, line in enumerate(lines) if old in line]
         if len(hits) != 1:
             raise SystemExit(f"{act['slug']}: correction {old!r} matches {len(hits)} lines")
         lines[hits[0]] = lines[hits[0]].replace(old, new)
-        notes.append(f"Corrected: '{old}' → '{new}' (a word hyphenated at the foot of a column, which pdf_text.py "
-                     "does not join).")
+        reason = why[0] if why else "a word hyphenated at the foot of a column, which pdf_text.py does not join"
+        notes.append(f"Corrected: '{old}' → '{new}' ({reason}).")
     articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]),
                               numbered_paragraphs=act.get("numbered_paragraphs", False))
     problems = check_sequence(articles)
