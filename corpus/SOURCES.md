@@ -883,7 +883,7 @@ runner and from the fetch tool (2026-12-16), so only archived copies could be re
 | rs | Правилник о условима и поступку избора и разрјешења директора средње школе | 8/24 (act lists) | Not linked on the Ministry's page; no copy in its folders or found by web search | **Not ingested** (not found) |
 | rs | Правилник о садржају и начину вођења Регистра средњих школа (čl. 23 st. 4) | 70/23 (act lists) | Ministry's copy without number and date in its signature line (an unsigned version); no signed copy or gazette page found | **Not ingested** |
 | rs | Правилник о условима и поступку избора и разрјешења директора основне школе; Правилник о раду и поступку избора и разрјешења чланова школског одбора (Zakon o osnovnom vaspitanju i obrazovanju 81/22) | 70/23; 72/23 (act lists) | The Ministry's page 'Основно образовање' (capture of 12 August 2025) links PDFs of both titles (which versions they hold could not be read); vladars.rs refuses connections and the Wayback Machine holds no copy of either PDF (CDX and its availability API) | **Not ingested** (not readable); the other primary bylaws it links are of the repealed law 44/17 or older |
-| rs | Правилник о 40-часовној радној седмици у средњој школи (82/21; amended 74/22, 70/23, 80/25); Правилник о нормативима и стандардима за финансирање средњих школа (109/23; Исправка 5/24); Уредба о педагошким нормативима за средње образовање и васпитање | — | Ministry's page (copies of most) | Not in this issue's list; left for a later issue |
+| rs | Правилник о 40-часовној радној седмици у средњој школи (82/21; amended 74/22, 70/23, 80/25); Правилник о нормативима и стандардима за финансирање средњих школа (109/23; Исправка 5/24); Уредба о педагошким нормативима за средње образовање и васпитање | — | Ministry's page (copies of most) | Not in this issue's list; ingested by MH-427 (below) |
 | state | Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini | 96/16 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
 | state | Odluka o kriterijima za akreditaciju studijskih programa prvog i drugog ciklusa studija u Bosni i Hercegovini | 47/17 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
 | brcko | Education bylaws | — | bdcentral.net retried 2026-12-16: connection timed out (https and http) | **Not available** |
@@ -891,6 +891,32 @@ runner and from the fetch tool (2026-12-16), so only archived copies could be re
 MH-143 noted that sluzbenilist.ba prints the annexes of 96/16 and 47/17 out of order. On 2026-12-16 both pages print the
 criteria in order, in their HTML and in their text, and agree word for word with the HEA's PDFs except for punctuation,
 the signature block and two spellings (listed in each act's notes); the page text is the one ingested.
+
+## Education bylaws, part 3 (MH-427)
+
+The RS secondary-school bylaws the Ministry of Education and Culture posts with their amendments, which MH-420 left
+(above); recipe `scripts/corpus/education_bylaws.py`. Searched on 2026-12-16: the Ministry's page 'Средње образовање'
+(`mpk/PAO/Pages/Srednje_obrazovanje.aspx`, Wayback capture of 13 January 2026), which links all seven files; the Wayback
+Machine's CDX for each file on vladars.rs and www.vladars.net (one capture each on vladars.rs, of 13 January 2026; the
+base rulebook and 74/22 also on www.vladars.net, 2023); and the act lists of Službeni glasnik Republike Srpske 2010–2026
+(`gazette_toc.py --gazette rs`, patterns '40-CASOVN', '40 CASOVN', 'FINANSIRANJE SREDNJIH', 'NORMATIV.*SREDNJ', 'PEDAGOSKIM
+NORMATIVIMA' for 2015–2026 and 'PEDAGOSKIM NORMATIVIMA', 'PEDAGOSKIM STANDARDIMA', '40-CASOVN', 'FINANSIRANJ.*SREDNJIH' for
+2010–2014; issues listing no act with no conclusive PDF unchecked: 2010/045, 048, 051, 130, 2012/050, 080, 108, 2014/039,
+105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104). vladars.rs refuses connections from the
+runner, so only archived copies could be read.
+
+The two rulebooks are the Ministry's own copies of the acts (a cover page, cut off; the financing rulebook also its
+explanatory statement, cut off), with a Cyrillic text layer; not gazette pages. The Uredba's file is a copy of the gazette
+pages themselves, printed with 'Microsoft: Print To PDF', every glyph drawn as an outline in blocks of whole words (so
+`outline_text.py`, which needs one glyph per block, does not read it) and no text layer; it was transcribed by hand from
+renderings (`render_outlines.py`, `scripts/corpus/transcribed/`), not machine-checked.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о 40-часовној радној седмици у средњој школи (Minister; Zakon o srednjem obrazovanju i vaspitanju čl. 114 st. 4) | 82/21, amended 74/22, 70/23, 80/25 (act lists: 10. 9. 2021, 5. 8. 2022, 8. 8. 2023, 16. 9. 2025) | Ministry's copies of all four (page 'Средње образовање', Wayback); the copy of 70/23 is unsigned ('Број: МИНИСТАР Датум:', no number or date) | **Ingested** (26, čl. 13 deleted by 74/22), the three amendments applied (15 edits). Article headings written 'Члaн' with a Latin 'a' (three of them open a page, which `pdf_text.py` would drop as running headers): read with `latin_a_lines` and corrected; the other 1 056 mixed-script words kept as published and counted in the notes |
+| rs | Правилник о нормативима и стандардима за финансирање средњих школа (Minister; čl. 158 st. 7) | 109/23 (19. 12. 2023), Исправка 5/24 (19. 1. 2024) | Ministry's copies of both; the rulebook's copy is unsigned (no number or date) but has '3.' in čl. 11 st. 1–3 where the Исправка says the published text has it, so it is the published text | **Ingested** (38), the Исправка applied (3 edits) |
+| rs | Уредба о педагошким нормативима за средње образовање (Government; Zakon o srednjem obrazovanju i vaspitanju 74/08 čl. 14 st. 4) | 4/11 (21. 1. 2011); no amending act and no new decree in the act lists 2010–2026 | Gazette pages 1–2 posted by the Ministry (the file named '… за средње образовање и васпитање') | **Ingested** (16), transcribed by hand. Still applied: the 2018 law requires a new Уредба о педагошким нормативима за средње образовање и васпитање (čl. 16 st. 2, čl. 172 st. 1) and until then applies bylaws of the law 74/08 not contrary to it (čl. 175); none was adopted. The tables of norms (čl. 10, 11 st. 2) were left for a separate publication, not in the gazette |
+| rs | Уредба о педагошким стандардима за средње образовање (Government) | 5/10, amended 76/11, 70/13, 120/14 (act lists) | Not looked for (named in čl. 3 st. 2 of the Uredba above) | Not ingested: outside this issue |
 
 ## Gaps (filed as issues or for the owner)
 
