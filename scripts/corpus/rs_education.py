@@ -830,7 +830,8 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
             continue
         for text in added_text(edit):
             bare = re.sub(r"^\(\d+\)\s*", "", text)
-            if len(re.sub(r"\W", "", bare)) < 4 or bare == "(brisano)":   # a deleted article ("Član 122. briše se.")
+            # a deleted article ("Član 122. briše se."), also in a Cyrillic act ("(брисано)", MH-409)
+            if len(re.sub(r"\W", "", bare)) < 4 or as_latin(bare) == "(brisano)":
                 continue
             names = ("gazette page",) if act in gazette_only else ("adopted text", "gazette page")
             for name, source in zip(names, squeezed[act]):
