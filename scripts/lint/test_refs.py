@@ -347,6 +347,15 @@ class RepealedTest(unittest.TestCase):
                       hits[1]["evidence"])
         self.assertEqual(linter.stats["unresolved: paragraph of an article without text"], 0)
 
+    def test_article_another_act_repealed(self):
+        # MH-392: Brčko 2/12 čl. 90 repeals čl. 161–224 of the Zakon o registru zemljišta; "kind": "act".
+        rep = {"čl. IV.B.6": {"by": "Zakon X 2/12, čl. 90", "footnote": "Stavljaju se van snage članovi …", "kind": "act"}}
+        hits, _ = self.run_lint(rep)
+        self.assertEqual([h["target"] for h in hits if h["category"] == "ref_to_deleted"], ["čl. IV.B.6"])
+        evidence = [h for h in hits if h["target"] == "čl. IV.B.6"][0]["evidence"]
+        self.assertIn("was repealed by Zakon X 2/12, čl. 90, which reads 'Stavljaju se van snage članovi …'", evidence)
+        self.assertNotIn("footnote", evidence)
+
     def test_without_the_record_a_paragraph_stays_unresolved(self):
         hits, linter = self.run_lint(None)
         self.assertEqual(hits, [])

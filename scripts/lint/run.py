@@ -9,7 +9,8 @@ Reports cross-references that cannot be right, read from the text alone:
 - broken_internal_ref: "člana 312 ovog zakona" where the act has no čl. 312; "stav 4. ovog člana" where the article
   has three paragraphs; "stava 1. tačka g) ovog člana" where st. 1 lists points a) to f);
 - ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)" / "Član brisan …", or that is printed without
-  text and whose repeal a footnote of the source states, recorded in meta.json 'repealed' (MH-271: FBiH Constitution);
+  text and whose repeal a footnote of the source states, recorded in meta.json 'repealed' (MH-271: FBiH Constitution),
+  or that another act repealed (meta.json 'repealed' with "kind": "act", MH-392: Brčko Zakon o registru zemljišta);
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
 
@@ -758,6 +759,9 @@ class Linter:
         if t is None:
             evidence = (f"{target_act.rel} has {len(ids)} numbered articles, {ids[0]} to {ids[-1]}, and no {art} "
                         f"(article list: {target_act.rel}/articles.jsonl).")
+        elif t.repealed and t.repealed.get("kind") == "act":   # repealed by another act (MH-392)
+            evidence = (f"{target_act.rel} {art} was repealed by {t.repealed['by']}, which reads "
+                        f"{t.repealed['footnote']!r}; it is kept without text (meta.json 'repealed').")
         elif t.repealed:
             evidence = (f"{target_act.rel} {art} is printed with its heading and no text; the source's footnote on it "
                         f"reads {t.repealed['footnote']!r} (repealed by {t.repealed['by']}; meta.json 'repealed', read "

@@ -11,7 +11,9 @@ glyphs as filled paths between the text glyphs, in reading order, so the text la
 pdf_text.PageReader passes each filled path to outline() below, which reads it by the number of points in each
 of its subpaths (the base letter and the diacritic or the counter), checked against the diacritic's position.
 The table was built from 4/00 (each class looked at in context; about 800 glyphs) and extended from the Zakon o
-sprečavanju pranja novca 14/03 (MH-320: the bold š, ž, Ć of its headings and the en dash). A path the table does not know
+sprečavanju pranja novca 14/03 (MH-320: the bold š, ž, Ć of its headings and the en dash). A second table (SERIF) reads
+the Courier of the Zakon o registru zemljišta i prava na zemljištu 11/01 (MH-392), whose caron and acute accent have
+the same point counts and are told apart by their shape. A path the table does not know
 gives U+FFFD, so the caller can refuse text that still holds one (the Cyrillic lettering of the Assembly's stamp
 under the signature is such a path).
 
@@ -37,6 +39,18 @@ ACCENTED = {
 CAPITAL_MIN = 0.85
 # Letters with a counter (inner subpath) instead of a diacritic.
 BARRED = {(10, 23): "đ", (15, 16): "Đ"}
+# Courier (regular, bold and their italics) as drawn by the Zakon o registru zemljišta i prava na zemljištu 11/01 (MH-392):
+# its caron and acute accent both have 12 to 14 points, so the point counts give only the base letter, and the accent's
+# shape gives the diacritic: a caron is a V (lowest point in the middle), an acute accent a slanted stroke (lowest point at
+# the left). Built from 11/01, every class looked at in context (about 4,800 glyphs). Capitals are at least 0.76 em tall,
+# lower-case letters at most 0.68 em.
+SERIF = {
+    (14, 30): "c", (14, 39): "c", (13, 29): "c", (13, 37): "c", (13, 38): "c", (13, 44): "c", (12, 31): "c", (12, 38): "c",
+    (14, 46): "s", (14, 48): "s", (13, 45): "s", (13, 46): "s", (13, 49): "s", (13, 55): "s",
+    (14, 21): "z", (14, 23): "z", (13, 20): "z", (13, 21): "z", (13, 23): "z", (13, 25): "z",
+}
+SERIF_CAPITAL_MIN = 0.72
+SERIF_BARRED = {(10, 38): "đ", (10, 42): "đ", (21, 30): "Đ", (21, 31): "Đ"}
 
 
 def outline(subpaths, size):
@@ -55,6 +69,24 @@ def outline(subpaths, size):
         return UNKNOWN
     if key in BARRED:
         return BARRED[key]
+    if key in SERIF_BARRED:
+        return SERIF_BARRED[key]
+    if key in SERIF:
+        accent = min(subpaths, key=len)
+        if min(y for _, y in accent) - bottom < 0.6 * height:
+            return UNKNOWN
+        ax = [x for x, _ in accent]
+        low = min(y for _, y in accent)
+        lows = [x for x, y in accent if y - low < 0.02 * size]
+        where = (sum(lows) / len(lows) - min(ax)) / ((max(ax) - min(ax)) or 1.0)
+        base = SERIF[key]
+        if 0.3 < where < 0.7:
+            letter = {"c": "č", "s": "š", "z": "ž"}[base]
+        elif where <= 0.3 and base == "c":
+            letter = "ć"
+        else:
+            return UNKNOWN
+        return letter.upper() if height >= SERIF_CAPITAL_MIN * size else letter
     if key == (7,) and height < 0.1 * size and 0.45 * size < right - left < 0.65 * size:
         return "–"  # en dash (0.556 em wide in Helvetica), drawn as a flat bar
     if key in ((10,), (10, 10)) and height < 0.3 * size:

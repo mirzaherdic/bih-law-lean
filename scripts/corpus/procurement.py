@@ -545,7 +545,15 @@ def reader(act: dict):
     if act.get("reader") == "fbih_register":   # the Government of FBiH's old register: windows-1250 HTML
         # an amending act taken from the Parliament's PDF of the law as adopted is read as a PDF (MH-129)
         return lambda raw: labour_bylaws.text_lines(act, raw) if raw[:4] == b"%PDF" else fbih_register.text_lines(raw)
+    if act.get("reader") == "win2pdf":   # Brčko PDFs printed with Win2PDF, letters drawn as outlines (MH-392)
+        return lambda raw: win2pdf_lines(raw) if b"Win2PDF" in raw else labour_bylaws.text_lines(act, raw)
     return lambda raw: labour_bylaws.text_lines(act, raw)
+
+
+def win2pdf_lines(raw: bytes) -> list[str]:
+    import win2pdf
+    lines = win2pdf.pdf_lines(raw, labour_bylaws.PROTECT)
+    return [re.sub(r"\s+", " ", line).strip() for line in lines if line.strip()]
 
 
 def prepare(act: dict, lines: list[str]) -> tuple[list[str], list[str]]:
@@ -650,6 +658,11 @@ def build_act(act: dict, offline: bool) -> None:
                 meta[k] = old[k]
     if act.get("published"):
         meta["published"] = act["published"]
+    if act.get("repealed"):   # articles another act repealed, emptied by an amend.py "repeal" edit (MH-392)
+        empty = {a["article"] for a in articles if not a["paragraphs"]}
+        if set(act["repealed"]) != empty:
+            raise SystemExit(f"{key}: 'repealed' names {sorted(set(act['repealed']) ^ empty)} wrongly")
+        meta["repealed"] = act["repealed"]
     with (base / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False) + "\n")

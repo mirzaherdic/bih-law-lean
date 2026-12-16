@@ -106,6 +106,22 @@ class Operations(unittest.TestCase):
         with self.assertRaisesRegex(amend.EditError, "expected 'Rok'"):
             run([{"op": "replace_article", "by": "x", "article": "čl. 2", "expect": "Rok", "paragraphs": ["y"]}])
 
+    def test_repeal_empties_a_range_and_keeps_titles(self):
+        # MH-392: another act repeals articles of this one ("stavljaju se van snage članovi od … do …").
+        a, log = run([{"op": "repeal", "by": "2/12 čl. 90", "article": "čl. 1", "through": "čl. 2",
+                       "expect": ["Po ovom", "Mesna"]}])
+        self.assertEqual([x["paragraphs"] for x in a], [[], []])
+        self.assertEqual(a[1]["section"], BASE[1]["section"])
+        self.assertEqual(log, ["2/12 čl. 90: repeal čl. 1"])
+        with self.assertRaisesRegex(amend.EditError, "expected 'Rok'"):
+            run([{"op": "repeal", "by": "x", "article": "čl. 2", "expect": ["Rok"]}])
+        with self.assertRaisesRegex(amend.EditError, "2 expected starts for 1 articles"):
+            run([{"op": "repeal", "by": "x", "article": "čl. 2", "expect": ["Mesna", "x"]}])
+        with self.assertRaisesRegex(amend.EditError, "has no text to repeal"):
+            run([{"op": "repeal", "by": "x", "article": "čl. 1"}] * 2)
+        with self.assertRaisesRegex(amend.EditError, "cannot be undone"):
+            amend.invert(a, [{"op": "repeal", "by": "x", "article": "čl. 1"}])
+
     def test_duplicate_article_only_when_flagged(self):
         a, _ = run([{"op": "insert_article", "by": "x", "after": "čl. 1", "duplicate": True,
                      "article": {"article": "čl. 2", "paragraphs": ["Drugi član 2."]}}])
