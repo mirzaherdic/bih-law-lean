@@ -270,7 +270,11 @@ Cyrillic letters or irregularly have no `tač.` form, so their paragraph is the 
 unit its `article` names and to each unit its verbatim `quote` copies (12 characters or more); a norm on the article or
 paragraph alone is never taken as coverage of the units inside it. Each paragraph and item is `linked`, `reviewed`
 (a review record covers it), `unread` (no norm on it or around it: in an act with `norms_partial`, reported as partial)
-or `ambiguous` (only a unit around it has a norm, or a list without `tač.` form has fewer norms than items). Deleted
+or `ambiguous` (only a unit around it has a norm, or a list without `tač.` form has fewer norms than items). The
+classes are exclusive: a unit with a linked norm is `linked` even when a review record covers it too, so `reviewed`
+counts only units a record alone reads; a record on such a paragraph still settles its list without `tač.` form
+(MH-360). A line that starts with "(N)" and continues a sentence ("u roku od trideset\n(30) dana", a line break of the
+source) is not a list item; a number printed with no space before its word ("18.trudnici") is. Deleted
 provisions and entries that are not numbered articles are left out. The report never fails; `--check` fails only on an
 invalid review record (run by the corpus tests).
 

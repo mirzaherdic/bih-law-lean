@@ -21,6 +21,9 @@ down. Each numbered article of an act is split into provision units, keyed as no
   every top-level item is printed "1)", "a)", "(1)" or "(a)" with a Latin letter or a number and
   check_norms.list_item finds it at that line. Lists printed "1.", with dashes, in Cyrillic letters, with irregular
   labels or two-letter labels have no `tač.` form (corpus/README.md): their paragraph is the smallest unit.
+  A line that starts with "(N)" and continues a sentence (the line before ends without ":", ";" or "." and N is
+  neither 1 nor the next "(N)" label: "u roku od trideset\\n(30) dana") is no item; a number printed with no space
+  before its word ("18.trudnici") is an item "18." (MH-360).
 
 A norm is linked to the unit its `article` names exactly (a paragraph or item; an article only when it has a single
 paragraph), and to every unit a piece of its verbatim `quote` shares at least 12 characters with (a quote that copies
@@ -37,6 +40,11 @@ Each paragraph and item unit gets one class:
   meta.json has `norms_partial`, the class is still `unread`, reported as partial);
 - `ambiguous`: only a unit around it has a norm (`parent only`: the norm may summarise it, or it may have been
   skipped), or it is a paragraph whose list has no `tač.` form and fewer norms are linked to it than it has items.
+
+The classes are exclusive, in this order: a unit with a linked norm is `linked` even when a review record covers it
+too (MH-360: intended, a norm is the stronger evidence), so `reviewed` counts only units a record alone reads. A record
+on a linked paragraph still counts: it settles a list with no `tač.` form that has fewer norms than items, which is
+otherwise `ambiguous`.
 
 Deleted provisions ("(brisano)", meta.json `repealed`) and entries that are not numbered articles ("preambula",
 "Aneks I") are left out. Nothing here is verified coverage except `linked` and `reviewed`; the report never fails on
@@ -186,6 +194,39 @@ def build_entry(e: dict, index: int, key: str, repealed: set[str]) -> Entry:
     return Entry(key, e["article"], index, paras, text, art, units)
 
 
+UNSPACED_NUM = re.compile(r"(\d+)\.(?=[a-zčćžšđ]{2})")
+
+
+def item_style(line: str) -> tuple[str, str, str] | None:
+    """lint.item_style, and a number label printed with no space before its word ("18.trudnici", FBiH Zakon o radu
+    čl. 171 st. 1; MH-360) read as a "num." item, as lint reads "k.otkaznom" as "let."."""
+    st = lint.item_style(line)
+    if st is None and (m := UNSPACED_NUM.match(lint.latin(line.strip()))):
+        return "num.", m.group(1), line.strip()[m.start(1):m.end(1)]
+    return st
+
+
+def list_lines(lines: list[tuple[int, str]]) -> list[tuple[int, tuple[str, str, str]]]:
+    """(offset, item_style) of a paragraph's item lines after its first. A line that starts with "(N)" and continues
+    a sentence is no item (MH-360: "u roku od trideset\\n(30) dana", a line break of the source): the line before it
+    ends without ":", ";" or "." and N is neither 1 nor the label after the last "(N)" item."""
+    found, last, prev = [], 0, lines[0][1] if lines else ""
+    for at, ln in lines[1:]:
+        if not ln.strip():
+            continue
+        st = item_style(ln)
+        if st and st[0] == "(num)":
+            n = int(st[1])
+            if not prev.rstrip().endswith((":", ";", ".")) and n not in (1, last + 1):
+                st = None
+            else:
+                last = n
+        if st:
+            found.append((at, st))
+        prev = ln
+    return found
+
+
 def add_items(par: Unit, p: str, offset: int, items, units: list[Unit]) -> None:
     """Item units of a paragraph whose top-level list has a tač. form; otherwise a note on the paragraph."""
     if items is None or not items.raw:
@@ -194,12 +235,12 @@ def add_items(par: Unit, p: str, offset: int, items, units: list[Unit]) -> None:
     for ln in p.split("\n"):
         lines.append((pos, ln))
         pos += len(ln) + 1
-    found = [(at, st) for at, ln in lines[1:] if ln.strip() and (st := lint.item_style(ln))]
+    found = list_lines(lines)
     if not found:
         return
     if items.kind is None:
         par.note = f"list not read ({items.why}): no tač. form"
-        first = lint.item_style(lines[0][1])
+        first = item_style(lines[0][1])
         par.unaddressed_items = sum(1 for _, st in found if st[0] == found[0][1][0]) + (
             1 if first and first[0] == found[0][1][0] else 0)   # a paragraph that is itself an item (RS acts)
         return
