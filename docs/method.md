@@ -517,8 +517,9 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   `harmless_recursion?`, `needs_interpretation`) are questions for a reader: a circle is a `definition_defect` only
   after reading the whole act, and most are harmless (a tenderer submits a tender, a tender is what a tenderer
   submits). Record one only when the failure survives the reading the act itself suggests, and say which reading
-  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the proof shape: "Formalizing
-  a definition defect" above.
+  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the labour and indirect-tax run
+  (`--domain labour`, `--domain indirect-tax`) and its review, which found BIH-0147: `documentation/definitions/mh-370-review.md`;
+  the proof shape: "Formalizing a definition defect" above.
 
 ## Four separate axes
 

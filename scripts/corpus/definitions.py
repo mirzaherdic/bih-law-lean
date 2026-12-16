@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scope-aware definition dependency graph and circularity triage (MH-349, pilot). Read-only.
 
-  definitions.py [--domain procurement] [ACT_DIR ...]   Markdown report on stdout
+  definitions.py [--domain procurement|labour|indirect-tax] [ACT_DIR ...]   Markdown report on stdout
   definitions.py --json [...]                            the same as JSON
 
 Adapted from Lexifina's `tools/defs.py` (pinned commit in docs/lexifina.md): there, two "means" definitions of one
@@ -19,6 +19,10 @@ each pair of definitions of one term is sorted for a reader. Nothing here is a f
 - standalone: "TERM, u smislu ovog X, je|su|znači|smatra se …" (either order), "Pod TERM se podrazumijeva …", and a
   sentence-initial "TERM znači|podrazumijeva|odnosi se na|obuhvata …"; an article whose heading is "(TERM)" and
   whose text opens "TERM je …" defines TERM by the whole article (verb `heading`).
+- an article headed "Definicije", "Pojmovi", "Izrazi", "Tumačenje" or "Značenje …" is a glossary from its first line,
+  with no lead-in ('"Poreski obveznik" ima značenje dato članom 12.', "Poreski obveznik je svako lice …", ZPDV čl. 12
+  and 71); 'pojam "TERM" znači|odnosi se na …' with or before a scope phrase; "jeste" and "ima značenje" are
+  defining verbs (MH-370).
 - aliases "(u daljnjem tekstu: X)" are listed (verb `alias`) and are not graph nodes.
 
 **Key** of a definition: legal order (jurisdiction), act, article (with paragraph and item), scope, version (the
@@ -79,7 +83,14 @@ CORPUS = ROOT / "corpus"
 DOMAINS = {
     # public procurement and concessions (MH-110, MH-111, MH-305–MH-309); one regex on the act directory's name
     "procurement": r"nabav|koncesi|ugovorn|e-aukcij|tendersk|garancije-za|ponuda|direktnog-sporazuma",
+    # the four Zakon o radu and their bylaws (MH-48, MH-68, MH-256; MH-370)
+    "labour": r"zakon-o-radu|radni-odnos|mladji-radnik|radnoj-knjizici|kolektivnih-ugovora|ugovora-o-radu|"
+              r"obracuna-plate|sindikalnih-organizacija|prisustvu-radnika|internom-premjestaju|porodiljsko-odsustvo",
+    # state indirect taxation: VAT, excise, the ITA system and procedure laws and their bylaws (MH-370)
+    "indirect-tax": r"indirekt|akciz|dodatu-vrijednost",
 }
+DOMAIN_TITLES = {"procurement": "public procurement and concessions", "labour": "labour (Zakon o radu and bylaws)",
+                 "indirect-tax": "indirect taxation"}
 
 CYR = dict(zip("абвгдђежзијклљмнњопрстћуфхцчџшАБВГДЂЕЖЗИЈКЛЉМНЊОПРСТЋУФХЦЧЏШ",
                ["a", "b", "v", "g", "d", "đ", "e", "ž", "z", "i", "j", "k", "l", "lj", "m", "n", "nj", "o", "p",
@@ -106,7 +117,7 @@ def variant_key(key: str) -> str:
 
 # ---------------------------------------------------------------- parsing
 
-VERBS = r"je|su|znači|znace|označava|označavaju|podrazumijeva|podrazumijevaju|podrazumeva|podrazumevaju|" \
+VERBS = r"ima značenje|imaju značenje|jeste|je|su|znači|znace|označava|označavaju|podrazumijeva|podrazumijevaju|podrazumeva|podrazumevaju|" \
         r"odnosi se na|odnose se na|predstavlja|predstavljaju|obuhvata|obuhvataju"
 SCOPE_PHRASE = r"u smislu ov(?:og|e|ih)\s+(?P<sw>zakona|pravilnika|uputstva|odluke|uredbe|člana|stava|tačke|poglavlja|dijela|glave)"
 SCOPE_OF = {"zakona": "act", "pravilnika": "act", "uputstva": "act", "odluke": "act", "uredbe": "act",
@@ -144,9 +155,16 @@ GLOSS = re.compile(rf"^[\"“„]?(?P<term>[^\"“”„:;]{{1,120}}?)[\"”“]
                    rf"(?:{SCOPE_PHRASE},?\s*)?(?<![\wčćžšđ])(?P<verb>{VERBS}|-|–)(?:\s+|(?=:))(?P<body>.*)$", re.I)
 STAND = re.compile(rf"(?:^|(?<=\.\s))(?P<term>[A-ZČĆŽŠĐ][^,.:;()]{{1,100}}?)\s*(?:\([^)]*\)\s*)?,?\s*{SCOPE_PHRASE},?\s*"
                    rf"(?P<verb>{VERBS}|smatra se|smatraju se)(?:\s+|(?=:))(?P<body>.*)$")
-STAND2 = re.compile(rf"(?:^|(?<=\.\s))(?P<term>[A-ZČĆŽŠĐ][^,.:;()]{{1,100}}?)\s+(?P<verb>je|su),?\s*{SCOPE_PHRASE},?\s*(?P<body>.*)$")
+STAND2 = re.compile(rf"(?:^|(?<=\.\s))(?P<term>[A-ZČĆŽŠĐ][^,.:;()]{{1,100}}?)\s+(?P<verb>jeste|je|su),?\s*{SCOPE_PHRASE},?\s*(?P<body>.*)$")
 POD = re.compile(r"(?:^|(?<=\.\s))Pod\s+(?P<term>[^,.:;]{2,80}?)\s+(?:se\s+)?(?P<verb>podrazumijeva\w*|podrazumeva\w*|smatra\w*)"
                  r"(?:\s+se)?\s+(?P<body>.*)$")
+# 'pojam "TERM" znači …', 'U smislu ovog zakona, pojam "TERM" odnosi se na …' (MH-370: ZSIO čl. 1, ZPIO čl. 6, ZPDV čl. 44)
+POJAM = re.compile(rf"(?:^|(?<=\.\s))(?:{SCOPE_PHRASE},?\s*)?(?:[Pp]ojam|[Ii]zraz|[Tt]ermin)\s+[\"“„](?P<term>[^\"“”„]{{1,80}})[\"”“]"
+                   rf",?\s*(?P<verb>{VERBS})\s+(?P<body>.*)$", re.I)
+# an article headed "Definicije", "Pojmovi", "Tumačenje", "Značenje izraza" … is a glossary from its first line (MH-370:
+# ZPDV čl. 12 "Poreski obveznik je …" and čl. 71 '"Poreski obveznik" ima značenje …' have no lead-in)
+GLOSS_HEADING = re.compile(r"^(?:definicij[ae]|pojmovi|izrazi|tumačenje|značenje(?: \w+){0,2}|definicija pojmova|"
+                           r"pojmovi i definicije|definicije pojmova)$", re.I)
 INIT = re.compile(r"(?:^|(?<=\.\s))(?P<term>[A-ZČĆŽŠĐ][\wčćžšđ]*(?: [\wčćžšđ]+){0,6}?)\s+"
                   r"(?P<verb>znači|podrazumijeva|podrazumijevaju|odnosi se na|obuhvata)\s+(?P<body>.*)$")
 
@@ -187,7 +205,8 @@ def extract(act: dict) -> list[dict]:
         art = a["article"]
         paras = a.get("paragraphs", [])
         heading = clean_term((a.get("heading") or "").strip().strip("()"))
-        in_gloss, gloss_scope = False, "act"
+        heading_gloss = bool(GLOSS_HEADING.match(latin(heading)))
+        in_gloss, gloss_scope = heading_gloss, "act"
         for pi, p in enumerate(paras):
             pl = para_label(p, pi)
             lines = p.split("\n")
@@ -239,13 +258,14 @@ def extract(act: dict) -> list[dict]:
                             parent["_lead_kao"] = b.endswith("kao:")
                             parent["_lead_biti"] = bool(re.search(r"može biti:$|mogu biti:$", b))
                         continue
-                    if not sub and not label and li == 0 and pi > 0:
+                    if not sub and not label and li == 0 and pi > 0 and not heading_gloss:
                         in_gloss = False   # a new numbered paragraph without a definition ends the glossary
-                    if not sub and (label or li > 0):
+                    if not sub and (label or li > 0) and not (heading_gloss and li == 0):
                         parent = None if not label else parent
                         continue
                 # standalone definitions
-                for rx, how in ((STAND, "scope_phrase"), (STAND2, "scope_phrase"), (POD, "pod"), (INIT, "initial")):
+                for rx, how in ((STAND, "scope_phrase"), (STAND2, "scope_phrase"), (POJAM, "pojam"), (POD, "pod"),
+                                (INIT, "initial")):
                     m = rx.search(body_text)
                     if not m:
                         continue
@@ -584,14 +604,14 @@ def short(text: str, n: int = 160) -> str:
     return (t[:n] + " …") if len(t) > n else t
 
 
-def markdown(g: dict) -> str:
+def markdown(g: dict, title: str = "the acts given") -> str:
     by_id = {d["id"]: d for d in g["definitions"]}
 
     def name(i):
         d = by_id[i]
         return f"{i} «{d['term']}» ({d['jurisdiction']}, {d['title']}, {d['provision']}, scope `{d['scope']}`)"
 
-    L = ["# Definition graph: public procurement and concessions (generated by `scripts/corpus/definitions.py`)", "",
+    L = [f"# Definition graph: {title} (generated by `scripts/corpus/definitions.py`)", "",
          "Generated, read-only triage for a reader (MH-349). Classes end in `?`: they are questions, not results; "
          "nothing here is a finding.", ""]
     L += ["## Acts", "", "| Act | Order | Rank | Version read | Parent laws seen | Definitions |", "|---|---|---|---|---|---|"]
@@ -667,7 +687,7 @@ def main(argv=None) -> int:
         json.dump(g, sys.stdout, ensure_ascii=False, indent=1)
         print()
     else:
-        sys.stdout.write(markdown(g))
+        sys.stdout.write(markdown(g, "the acts given" if args.acts else DOMAIN_TITLES[args.domain]))
     return 0
 
 
