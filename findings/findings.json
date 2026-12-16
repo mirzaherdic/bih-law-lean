@@ -5094,16 +5094,20 @@
         "quote": "U periodu od 10 dana od nastanka prekoračenja, stavke koje čine prekoračenje, odabrane u skladu sa stavom (1) ovog člana, raspoređuju se u odgovarajuće redove u koloni 1 iz Tabele 1."
       }
     ],
-    "explanation": "On day 5 of a trading-book excess (ZoB čl. 90 st. 3) amounting to 150 % of Tier 1, st. 2 sets the additional capital requirement at 200 % of the specific-risk requirement for the items in excess, while st. 3 sorts the same items into the rows of Table 1 and multiplies them by factors up to 600 % for that band. The bank reports one total risk exposure amount and cannot follow both. Both paragraphs cover the same window, so specialis does not decide; posterior does not order one act. The model (CRR art. 397) and čl. 12 ('kada navedene izloženosti traju duže od 10 dana') suggest st. 3 was meant for excesses lasting longer than ten days; that is a corrective reading, not the text, which is why the severity is low. MH-120 lead. Text: Odluka o velikim izloženostima 98/25 as in corpus/.",
+    "explanation": "On day 5 of a trading-book excess (čl. 9 st. 3) of 50 % of Tier 1 capital, st. 2 (an excess that 'nije trajalo duže od 10 dana') sets the additional capital requirement at 200 % of the specific-risk requirement of the items in excess, while st. 3 ('U periodu od 10 dana od nastanka prekoračenja') sorts the same items into the rows of Table 1 and multiplies them by 200 % up to 40 % of Tier 1 and 300 % from 40 % to 60 % (factors up to 900 % for larger excesses). The bank calculates and reports one additional requirement and cannot follow both. Both paragraphs cover the same window, so specialis does not decide; posterior does not order one act. The model (CRR art. 397) and čl. 12 ('kada navedene izloženosti traju duže od 10 dana') suggest st. 3 was meant for excesses lasting longer than ten days; that is a corrective reading, not the text, which is why the severity is low. MH-120 lead. Text: Odluka o velikim izloženostima 98/25 as in corpus/. Formalized in MH-330 (BihLaw.Findings.Bih0109): the conduct is the additional requirement the bank calculates, each paragraph a rule of calculation fixing it; 'nije trajalo duže od 10 dana' and 'u periodu od 10 dana od nastanka' both read as at most ten days, the excess wholly from the trading book in both, so the two norms have the same conditions (unsettled_within_act). Witness: excess items up to 40 % of Tier 1 with a specific-risk requirement of 40 000 KM and from 40 % to 50 % with 10 000 KM: 100 000 KM under st. 2, 110 000 KM under st. 3. Doubt for the cross-check: a bank holding own funds that cover the larger amount meets the capital ratios under either paragraph, so the clash is in the calculation (on which the ratios, the report and a finding of breach depend); čl. 1 st. 1 calls the rules 'minimalni zahtjevi', and if that lets the bank calculate the larger amount, st. 3's amount honours both and the candidate should be rejected as BIH-0110 was. Unlike the credit risk decision (čl. 1 st. 2), this decision has no clause that the bank may apply stricter requirements.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0109",
+      "theorem": "BihLaw.Findings.Bih0109.conflict"
+    }
   },
   {
     "id": "BIH-0110",
     "title": "Staging of exposures to the governments: low-risk exposures to the Council of Ministers and the entity and Brčko governments go to credit risk stage 1 (Odluka o upravljanju kreditnim rizikom FBiH čl. 19 st. 1 tač. a, st. 2 tač. b) vs any exposure more than 90 days past due in a material amount goes to stage 3 (čl. 21 st. 1 tač. a)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -5136,7 +5140,12 @@
     ],
     "explanation": "A loan to the FBiH Government is 100 days past due in a material amount. Čl. 19 st. 1 tač. a, with st. 2 tač. b, puts exposures to the governments, as low-risk exposures, in stage 1 without condition; čl. 21 st. 1 tač. a puts every exposure more than 90 days past due in stage 3 (default). Each exposure has exactly one stage (čl. 18 st. 1). The scopes cross (debtor vs days past due), so specialis does not settle it; one act. A systematic reading points to stage 3: čl. 19 st. 3 lets the bank skip the significant-increase indicators only while there is no delay over 60 days, and stage 3 is default (čl. 18 st. 1 tač. c, čl. 21; the capital decision ties prudential default to it). That reading is why the severity is low. Text: Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka 100/25 (applied from 30. 6. 2026) as in corpus/.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0110",
+      "theorem": "BihLaw.Findings.Bih0110.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-330): BihLaw.Findings.Bih0110.compatible. Read alone, čl. 19 st. 1 tač. a (with st. 2 tač. b) and čl. 21 st. 1 tač. a collide for a government loan more than 90 days past due in a material amount (literal_collides, literal_genuine record the candidate's reading). But the decision sets minimum requirements: 'Ovom odlukom propisuju se minimalni zahtjevi, a banka može primijeniti strožije zahtjeve' (čl. 1 st. 2). Stage 3 is the stricter classification (čl. 18 st. 1: stage 1 'nizak nivo kreditnog rizika', stage 3 exposures in default; čl. 18 st. 6 lets the Agency order a 'viši nivo kreditnog rizika' whatever the criteria), so stage 1 is the floor for a low-risk government exposure, not a bar on a higher stage, and classifying the defaulted exposure in stage 3 honours both articles in every situation. The decision itself expects such exposures to leave stage 1: čl. 19 st. 3 frees the bank from the indicators of significant increase only 'Ukoliko ne postoji kašnjenje u materijalno značajnom iznosu dužem od 60 dana', and čl. 20 st. 2 makes a delay over 30 days a stage-2 criterion 'osim u slučajevima iz člana 19. stav (3)'."
   },
   {
     "id": "BIH-0111",
@@ -5446,16 +5455,20 @@
         "quote": "У периоду од 10 дана од настанка прекорачења, ставке које чине прекорачење, одабране у складу са ставом 1. овог члана, распоређују се у одговарајуће редове у колони 1. Табеле 1."
       }
     ],
-    "explanation": "On day 5 of a trading-book excess of 120 % of Tier 1, st. 2 sets the additional capital requirement at 200 % of the specific-risk requirement, while st. 3 multiplies items in the higher bands of Table 1 by larger factors in the same ten days. No single amount satisfies both. Same window, so specialis does not decide; one act. The model (CRR art. 397(3)) and čl. 9 st. 1 ('када наведене изложености трају дуже од 10 дана') suggest st. 3 was meant for longer excesses: a corrective reading, hence low severity. MH-120 lead; the FBiH decision has the same slip (separate finding; FBiH/RS difference not recorded). Text: Odluka o velikim izloženostima 106/25 with 103/26 as in corpus/.",
+    "explanation": "On day 5 of a trading-book excess (čl. 6 st. 3) of 50 % of Tier 1 capital, st. 2 ('није трајало дуже од 10 дана') sets the additional capital requirement at 200 % of the specific-risk requirement of the items in excess, while st. 3 ('У периоду од 10 дана од настанка прекорачења') multiplies the items in the higher bands of Table 1 by larger factors (300 % from 40 % to 60 % of Tier 1, up to 900 %) in the same ten days. No single amount satisfies both. Same window, so specialis does not decide; one act. The model (CRR art. 397(3)) and čl. 9 st. 1 ('када наведене изложености трају дуже од 10 дана') suggest st. 3 was meant for longer excesses: a corrective reading, hence low severity. MH-120 lead; the FBiH decision has the same slip (separate finding BIH-0109; FBiH/RS difference not recorded). Text: Odluka o velikim izloženostima 106/25 with 103/26 as in corpus/ (103/26 changed only st. 4 of čl. 6, 300 % to 350 %, and did not touch čl. 8). Formalized in MH-330 (BihLaw.Findings.Bih0116), as BIH-0109: the conduct is the additional requirement the bank calculates; both paragraphs read as at most ten days, the excess wholly from the trading book, so the conditions are the same (unsettled_within_act). Witness: excess items up to 40 % of Tier 1 with a specific-risk requirement of 40 000 KM and from 40 % to 50 % with 10 000 KM: 100 000 KM under st. 2, 110 000 KM under st. 3. Doubt for the cross-check: own funds covering the larger amount meet the ratios under either paragraph, so the clash is in the calculation; čl. 1 st. 1 calls the rules 'минимални захтјеви', and if that lets the bank calculate the larger amount, st. 3's amount honours both and the candidate should be rejected. The decision has no clause that the bank may apply stricter requirements.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0116",
+      "theorem": "BihLaw.Findings.Bih0116.conflict"
+    }
   },
   {
     "id": "BIH-0117",
     "title": "Loans to shareholders of a bank in Republika Srpska: forbidden only in the bank's first year of operation (ZB RS čl. 110 st. 8; other related-party deals allowed after the supervisory board's written approval, st. 4) vs also forbidden for one year after a related party became a shareholder (Odluka o poslovanju banaka sa licima u posebnom odnosu čl. 3 st. 1 tač. 8)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -5488,7 +5501,12 @@
     ],
     "explanation": "A bank has operated for eight years; six months ago a company acquired a qualifying holding and so became a person in a special relationship and a shareholder. The supervisory board approves a loan to it in writing. Under the law the one-year ban has long expired (čl. 110 st. 8) and the deal may be concluded after written approval (st. 4); under the Agency's decision the bank's policy must forbid loans to shareholders for a year from the day a related party became a shareholder (čl. 3 st. 1 tač. 8), and the bank must deal with related parties 'u skladu sa Zakonom, ovom odlukom i politikama banke' (čl. 2 st. 1). The law's delegation (čl. 110 st. 9: 'način obavlјanja poslova banke' with related parties) is narrower than the FBiH law's 'bliže uslove i ograničenja' (the FBiH counterpart is rejected for that reason). Conditional: if st. 4 is read only as a condition, not a permission, the decision adds an authorised restriction and the candidate should be rejected. Bylaw against law. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 109/24 with 115/24.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0117",
+      "theorem": "BihLaw.Findings.Bih0117.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-330): BihLaw.Findings.Bih0117.compatible. The candidate rested on reading čl. 110 st. 4 ('Banka može zaključiti pravni posao … iz stava 3. ovog člana nakon dobijanja pismenog odobrenja nadzornog odbora banke') as a permission; on that reading it collides with the decision's ban (permission_reading_collides), but equally with st. 8 of the same article, since a board-approved loan to a shareholder in the bank's first year would be both allowed and forbidden (permission_reading_breaks_law), and it would free board-approved deals from every other limit (čl. 107 among them). St. 4 states a condition, not a right: a deal above the Agency's amount (st. 3) only after written approval, and a deal concluded 'suprotno uslovima propisanim u st. 2, 3, 4. i 5.' is void (st. 6). St. 8 forbids loans to shareholders in the first year; that the law forbids nothing more grants no right to lend. Not granting the loan honours st. 4, st. 8 and the decision's čl. 3 st. 1 tač. 8 together in every situation. Whether a one-year ban on new shareholders is a 'način obavljanja poslova' the Agency may prescribe under st. 9 (the FBiH law delegates 'bliže uslove i ograničenja', BIH-0132) is a question of the decision's legality under its delegation, not a collision of norms this framework records."
   },
   {
     "id": "BIH-0118",
@@ -5842,9 +5860,13 @@
         "quote": "Kaznom iz stava (1) ovog člana kaznit će se pravno lice navedeno u članu 41. ovog zakona koje dopusti plaćanje gotovinom u istom ili većem iznosu iz člana 41. st. (1), (2) i (4) ovog zakona."
       }
     ],
-    "explanation": "A car-repair company (not an obliged entity) accepts exactly 30 000 KM in cash for a repair. Čl. 41 st. 1–2 forbid receiving cash only where it 'prelazi' 30 000 KM, so the payment is lawful (and st. 3, the duty to take payment on the transaction account, attaches only to st. 1–2 cases); čl. 100 st. 4 fines a legal person that allows cash payment 'u istom ili većem iznosu' (5 000–20 000 KM, st. 1). One act, no exception clause; the offence fixes its own threshold, so the legality principle is at stake. The witness is a single amount, hence low severity. MH-119 lead. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/.",
+    "explanation": "A car-repair company (not an obliged entity) accepts exactly 30 000 KM in cash for a repair. Čl. 41 st. 1–2 forbid receiving cash only where it 'prelazi' 30 000 KM, so the payment is lawful (and st. 3, the duty to take payment on the transaction account, attaches only to st. 1–2 cases); čl. 100 st. 4 fines a legal person that allows cash payment 'u istom ili većem iznosu' (5 000–20 000 KM, st. 1). One act, no exception clause; the offence fixes its own threshold, so the legality principle is at stake. The witness is a single amount, hence low severity. MH-119 lead. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. Formalized in MH-330 (BihLaw.Findings.Bih0124): čl. 41 st. 1–2 as a permission to receive a cash payment (or linked payments) not over 30 000 KM, for a person, legal or natural, that is not an obliged entity of čl. 5 and carries on a registered activity of selling goods, real estate or services in BiH; the law's choice of 'prelazi' is deliberate, since where it means 30 000 KM and more it says so (čl. 12 st. 1 tač. b 'u iznosu 30.000 KM ili više', čl. 43 st. 1 'iznosi ili prelazi', čl. 41 st. 5 '30.000 KM ili više'). Čl. 100 st. 4 as a prohibition on a legal person addressed by čl. 41 receiving 30 000 KM or more in cash. The conditions cross (the permission also covers natural persons and smaller sums, the penalty larger sums), one act, no clause on priority (unsettled_within_act_of_incomparable). A court may read the offence through the primary norm it cites ('iz člana 41.'), which would fine only payments over 30 000 KM; that is a reading that corrects the penalty's text.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0124",
+      "theorem": "BihLaw.Findings.Bih0124.conflict"
+    }
   },
   {
     "id": "BIH-0125",
