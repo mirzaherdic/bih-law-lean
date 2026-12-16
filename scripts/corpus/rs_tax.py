@@ -137,7 +137,9 @@ NOTES_ZPP = [
     "gazette's wording (rs_tax.py RS_STRICT_78_20): 29 commas the gazette leaves out (most before 'ako': 'Poreska uprava, "
     "ako' → 'Poreska uprava ako'), one it adds (čl. 10 st. 4 'direktor, koga') and 'Zakonom' → 'zakonom' (čl. 120). "
     "After them the texts are the same token for token, case and these marks included. The adopted text of 37/22 and its gazette page are the same word for "
-    "word. 'python3 scripts/corpus/rs_tax.py --compare' prints every word difference, including extraction artefacts.",
+    "word, and, compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict' for amending laws, "
+    "MH-372), differ only in the full stop the gazette prints after the quoted new title of čl. 38 (37/22 čl. 2), written "
+    "as the gazette prints it; every inserted text was found in the gazette page with its case too. 'python3 scripts/corpus/rs_tax.py --compare' prints every word difference, including extraction artefacts.",
     "The Tax Administration of RS (poreskaupravars.org) posts the same gazette pages of 78/20 and 37/22, as scans "
     "without a text layer ('Zakon-o-poreskom-postupku-78-20.pdf', 'Zakon-i-izmjenama-i-dopunama-zakona-o-poreskom-"
     "postupku-37-22.pdf', uploaded May 2026); they were not read. Its file 'broj 1-26 Zakon o izmjenama i dopunama' "
@@ -249,7 +251,15 @@ NOTES_DOBIT = [
     "'dodaje se riječ' (58/19 čl. 2); the edits follow the gazette. Every text an edit inserts was also looked up with "
     "its punctuation, which found eight commas the 1/17 gazette prints differently from the adopted text (in its čl. 1, "
     "5, 6, 9, 10 and 13; e.g. 'u Republici Srpskoj, Federaciji BiH', 'osnovice, i to primjenom'); the edits follow the "
-    "gazette (rs_tax.py, gazette_wording of 1/17). 48/24 and 114/25 were checked against their adopted texts only: the "
+    "gazette (rs_tax.py, gazette_wording of 1/17). Compared again keeping case and the marks . , ; : ( ) / (rs_education "
+    "option 'strict' for amending laws, MH-372), the amending laws' own wording differs in the gazette's house style, "
+    "each written as the gazette prints it (gazette_wording, gazette_wording_all): a full stop after the quotation mark "
+    "that closes a quoted text ('… godini.”.', 1/17 14 times, 58/19 5 times), a comma before 'koji/koja glasi (glase)' "
+    "after the number of a new paragraph, point or article (1/17 7 times, 58/19 4 times), a colon after 'riječima' and a "
+    "comma before 'koji stupa na snagu' (58/19 čl. 2 and 13). One difference is in inserted text: the new čl. 52 st. 2 "
+    "(1/17 čl. 19) reads 'dužan je da pribavi potvrdu o rezidetnosti' in the gazette, where the adopted text has "
+    "'Potvrdu'; the text follows the gazette (lower case; 'rezidetnosti' as both print it). Every other inserted text was "
+    "found in the gazette pages with its case. 48/24 and 114/25 were checked against their adopted texts only: the "
     "Tax Administration of RS posts their gazette pages ('Zakon.pdf' of June 2024, 'Dobit.pdf' of December 2025) as "
     "scans without a text layer, which were not read, and no other copy was found.",
     "How the amending laws were read. 1/17 čl. 12 replaces 'strano pravno lice' by 'nerezident' 'u odgovarajućem "
@@ -490,7 +500,14 @@ NOTES_DOHODAK = [
     "word and differ in 66/18 čl. 7 ('objavljuje se'), 123/20 čl. 4 ('prodajnom cijenom smatra se', in the new čl. 38 st. "
     "2) and nothing else; every inserted text was also looked up with its punctuation, which found one comma the 105/19 "
     "gazette does not print ('Republike Srpske do 1.200 KM', new čl. 10 st. 1). The edits follow the gazette (rs_tax.py, "
-    "gazette_wording). 119/21, 56/22, 112/23, 110/24 and 114/25 were checked against their adopted texts only: the "
+    "gazette_wording). Compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict' for amending "
+    "laws, MH-372), the amending laws' own wording differs in the gazette's house style, each written as the gazette "
+    "prints it (gazette_wording, gazette_wording_all): a full stop after the quotation mark that closes a quoted text "
+    "(66/18 4 times, 105/19 twice, 123/20 3 times), a comma before 'koji glasi' (105/19 once), commas around 'koji postaje "
+    "stav 3' and 'koji postaje stav 4' (105/19 čl. 2) and no comma after the citation of the act (66/18 and 105/19 čl. "
+    "1); 49/21 is the same token for token. Every inserted text was found in the gazette pages with its case too; no text "
+    "of the act changed. 5/16 has no adopted text (its text is read from the gazette page) and its one edit inserts only "
+    "a number. 119/21, 56/22, 112/23, 110/24 and 114/25 were checked against their adopted texts only: the "
     "Ministry of Finance's PDF of 119/21 survives in the Wayback Machine only cut off after 1 MB (snapshot of 29 November "
     "2022; images, no text), and the Tax Administration of RS posts the gazette pages of the later acts ('dohodak.pdf' of "
     "December 2023, 'Dohodak.pdf' of December 2025, …) as scans without a text layer, which were not read.",
@@ -576,7 +593,9 @@ ACTS = [
         "amendments": [
             {"act": "37/22", "url": ASSEMBLY + "lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20poreskom%20postupku%20RS_la.zip",
              "file": "lat_Zakon_o_izmj_i_dop_Zakona_o_poreskom_postupku_RS_la.zip", "end": "Broj: 02/1-021- /22",
-             "compare": True},
+             "compare": True, "strict": True,
+             # the strict comparison (MH-372): a full stop after the quoted title, as the gazette prints it
+             "gazette_wording": [("doprinosa“\nČlan 3.", "doprinosa“.\nČlan 3.")]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
                         for c in RS_GAZETTE_78_20 + RS_STRICT_78_20],
@@ -632,7 +651,7 @@ ACTS = [
         },
         "amendments": [
             {"act": "1/17", "url": ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20porezu%20na%20dobit_la.zip",
-             "file": "Zakon_o_izmj_i_dop_Zakona_o_porezu_na_dobit_la.zip", "end": "Broj: 02/1-021-1575/16", "compare": True,
+             "file": "Zakon_o_izmj_i_dop_Zakona_o_porezu_na_dobit_la.zip", "end": "Broj: 02/1-021-1575/16", "compare": True, "strict": True,
              # the file holds the law in Cyrillic and then in Latin; the Latin text is read
              "start": "ZAKON\nO IZMJENAMA I DOPUNAMA ZAKONA O POREZU NA DOBIT",
              "gazette_wording": [("„zaliha“ dodaje se riječ", "„zaliha“ dodaju se riječ"),
@@ -648,10 +667,22 @@ ACTS = [
                                   "nematerijalna sredstva, osim gudvila (engl. goodwill), čiji"),
                                  ("tekućeg poreskog perioda, umanjuje", "tekućeg poreskog perioda umanjuje"),
                                  ("(2) Izuzetno, od stava 1. ovog člana godišnja", "(2) Izuzetno od stava 1. ovog člana, godišnja"),
-                                 ("Poslije stava 1. dodaje se novi st. 2. i 3.", "Poslije stava 1. dodaju se novi st. 2. i 3.")]},
+                                 ("Poslije stava 1. dodaje se novi st. 2. i 3.", "Poslije stava 1. dodaju se novi st. 2. i 3."),
+                                 # the strict comparison (case and punctuation, MH-372): the new čl. 52 st. 2 in lower case
+                                 ("pribavi Potvrdu o rezidetnosti", "pribavi potvrdu o rezidetnosti")],
+             # the gazette's house style, found by the strict comparison (MH-372): a full stop after the quotation mark
+             # that closes a quoted text ("… godini.”."), and "novi član 12a, koji glasi:"
+             "gazette_wording_all": [('.“\n', '.“.\n', 14), (". koji glas", ", koji glas", 6),
+                                     (") koja glasi", "), koja glasi", 1)]},
             {"act": "58/19", "url": ASSEMBLY + "Zak%20izmj%20dop%20Zak%20porezu%20na%20dobit_la.zip",
-             "file": "Zak_izmj_dop_Zak_porezu_na_dobit_la.zip", "end": "Broj:02/1-021- /19", "compare": True,
-             "gazette_wording": [("tačka se briše i dodaje riječ", "tačka se briše i dodaje se riječ")]},
+             "file": "Zak_izmj_dop_Zak_porezu_na_dobit_la.zip", "end": "Broj:02/1-021- /19", "compare": True, "strict": True,
+             "gazette_wording": [("tačka se briše i dodaje riječ", "tačka se briše i dodaje se riječ"),
+                                 # the last two: the strict comparison (MH-372)
+                                 ("mijenjaju se riječima „u opremu", "mijenjaju se riječima: „u opremu"),
+                                 ("osim člana 8. ovog zakona koji stupa", "osim člana 8. ovog zakona, koji stupa")],
+             # the gazette's house style, found by the strict comparison (MH-372), as in 1/17
+             "gazette_wording_all": [('.“\n', '.“.\n', 5), (". koji glas", ", koji glas", 3),
+                                     (") koja glasi", "), koja glasi", 1)]},
             # No text copy of the 48/24 and 114/25 gazette pages was found (the Tax Administration's are scans).
             {"act": "48/24", "url": ASSEMBLY + "lat_zakon_o_izmj_i_dop_zakona_o_porezu_na_dobit_hp_la.zip",
              "file": "lat_zakon_o_izmj_i_dop_zakona_o_porezu_na_dobit_hp_la.zip", "end": "Broj: 02/1-021-573/24"},
@@ -704,18 +735,29 @@ ACTS = [
             # is read from its gazette page.
             mf_page("5/16", act="5/16", end="Број: 02/2-97-1/16"),
             {"act": "66/18", "url": ASSEMBLY + "Zak%20izmj%20dop%20Zak%20porez%20dohodak_la.zip",
-             "file": "Zak_izmj_dop_Zak_porez_dohodak_la.zip", "end": "Broj: 02/1-021-728/18", "compare": True,
-             "gazette_wording": [("Ovaj zakon se objavljuje u", "Ovaj zakon objavljuje se u")]},
+             "file": "Zak_izmj_dop_Zak_porez_dohodak_la.zip", "end": "Broj: 02/1-021-728/18", "compare": True, "strict": True,
+             "gazette_wording": [("Ovaj zakon se objavljuje u", "Ovaj zakon objavljuje se u"),
+                                 ("5/16), u članu", "5/16) u članu")],   # strict comparison (MH-372)
+             # the gazette's house style, found by the strict comparison (MH-372): a full stop after the closing quotation mark
+             "gazette_wording_all": [('.“\n', '.“.\n', 4)]},
             {"act": "105/19", "url": ASSEMBLY + "Zak%20izmj%20dop%20Zak%20porezu%20na%20dohodak_la.zip",
-             "file": "Zak_izmj_dop_Zak_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-1194/19", "compare": True,
-             "gazette_wording": [("osiguranje Republike Srpske, do 1.200 KM", "osiguranje Republike Srpske do 1.200 KM")]},
+             "file": "Zak_izmj_dop_Zak_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-1194/19", "compare": True, "strict": True,
+             "gazette_wording": [("osiguranje Republike Srpske, do 1.200 KM", "osiguranje Republike Srpske do 1.200 KM"),
+                                 # the last three: the strict comparison (MH-372)
+                                 ("66/18), u članu", "66/18) u članu"),
+                                 ("stavu 2. koji postaje stav 3. riječi", "stavu 2, koji postaje stav 3, riječi"),
+                                 ("stavu 3. koji postaje stav 4. u tački", "stavu 3, koji postaje stav 4, u tački")],
+             # the gazette's house style, found by the strict comparison (MH-372): a full stop after the closing quotation mark
+             "gazette_wording_all": [('.“\n', '.“.\n', 2), (". koji glas", ", koji glas", 1)]},
             {"act": "123/20", "url": ASSEMBLY + "Prijedlog%20zakona%20o%20izmj%20i%20dop%20Zakona%20o%20porezu%20na%20dohodak"
                                                 "%20latinica_la.zip",
              "file": "Prijedlog_zakona_o_izmj_i_dop_Zakona_o_porezu_na_dohodak_latinica_la.zip",
-             "end": "Broj: 02/1-021-1053/20", "compare": True,
-             "gazette_wording": [("prodajnom cijenom se smatra tržišna", "prodajnom cijenom smatra se tržišna")]},
+             "end": "Broj: 02/1-021-1053/20", "compare": True, "strict": True,
+             "gazette_wording": [("prodajnom cijenom se smatra tržišna", "prodajnom cijenom smatra se tržišna")],
+             # the gazette's house style, found by the strict comparison (MH-372): a full stop after the closing quotation mark
+             "gazette_wording_all": [('.“\n', '.“.\n', 3)]},
             {"act": "49/21", "url": ASSEMBLY + "Zakon%20o%20izmj%20Zakona%20o%20porezu%20na%20dohodak_la.zip",
-             "file": "Zakon_o_izmj_Zakona_o_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-423/21", "compare": True},
+             "file": "Zakon_o_izmj_Zakona_o_porezu_na_dohodak_la.zip", "end": "Broj: 02/1-021-423/21", "compare": True, "strict": True},
             # No text copy of the gazette pages of 119/21 (the Ministry of Finance's PDF survives only cut off after
             # 1 MB, in the Wayback Machine, with no text layer), 56/22, 112/23, 110/24 and 114/25 was found.
             {"act": "119/21", "url": ASSEMBLY + "lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20porezu%20na%20dohodak_la.zip",

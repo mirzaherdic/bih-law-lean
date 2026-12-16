@@ -157,7 +157,12 @@ NOTES = [
     "'zdravstvene' (new čl. 171 st. 4 t. 2) and st. 5), 'ajurveda – ' for 'ajurveda - ' (new čl. 175 st. 1); 59/26 'број' for "
     "'бр.' in its čl. 1 and the full stops that close the new čl. 223a st. 2 and čl. 227a, which the adopted text puts after "
     "the closing quotation mark. Every text the amending laws insert was found in both their adopted text and their gazette "
-    "page, punctuation included.",
+    "page, punctuation included. Compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict' "
+    "for amending laws, MH-372), the amending laws' own wording differs in the gazette's house style, each written as the "
+    "gazette prints it (gazette_wording, gazette_wording_all): a comma before 'koji/koja/koje glasi (glase)' after the "
+    "number of a new paragraph, point or article (62/25 23 times, 59/26 twice) and no comma after the citation of the act "
+    "in 59/26 čl. 1 ('62/25) u članu 134.'). Every inserted text was found in the gazette pages with its case too; no "
+    "text of the act changed.",
     "How 62/25 was read: čl. 2 replaces čl. 16 t. 22), which defined 'rijetke bolesti', by a definition of 'medicinske "
     "procedure antiejdžing (engl. antiageing) estetske medicine'; the definition of rare diseases is gone, though čl. 79 still "
     "uses the term (kept as printed). čl. 3 and 7 add t. 27) to čl. 27 and t. 32)–34) to čl. 57 st. 2 after a comma as "
@@ -233,13 +238,19 @@ ACTS = [
         "amendments": [
             {"act": "62/25", "url": ASSEMBLY + "usvojeni_zakoni/zakon_o_izmj_i_dop_zakona_o_zdravstv_zastiti_0.zip",
              "file": "zakon_o_izmj_i_dop_zakona_o_zdravstv_zastiti_0.zip", "end": "Broj: 02/1-021-838/25",
-             "compare": True, "gazette_wording": GAZETTE_62_25},
+             "compare": True, "strict": True, "gazette_wording": GAZETTE_62_25,
+             # the gazette's house style, found by the strict comparison (MH-372): "novi stav 4, koji glasi:"
+             "gazette_wording_all": [(". koji glas", ", koji glas", 18), (") koja glasi", "), koja glasi", 2),
+                                     (") koje glase", "), koje glase", 3)]},
             # Cyrillic DOCX, linked from the list of adopted laws but stored under 'javna_rasprava'
             {"act": "59/26", "url": ASSEMBLY + "javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20zdr%20zastiti.zip",
-             "file": "Zak_o_izmj_i_dop_Zak_o_zdr_zastiti.zip", "end": "Број: 02/1-021-802/26", "compare": True,
+             "file": "Zak_o_izmj_i_dop_Zak_o_zdr_zastiti.zip", "end": "Број: 02/1-021-802/26", "compare": True, "strict": True,
              "gazette_wording": [("број 57/22 и 62/25", "бр. 57/22 и 62/25"),
                                  ("са одредбама овог закона“.\nЧлан 3.", "са одредбама овог закона.“\nЧлан 3."),
-                                 ("са одредбама овог закона“.\nЧлан 4.", "са одредбама овог закона.“\nЧлан 4.")]},
+                                 ("са одредбама овог закона“.\nЧлан 4.", "са одредбама овог закона.“\nЧлан 4."),
+                                 ("62/25), у члану", "62/25) у члану")],   # strict comparison (MH-372)
+             # the gazette's house style, found by the strict comparison (MH-372): "нови члан 223а, који гласи:"
+             "gazette_wording_all": [(". који глас", ", који глас", 2)]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
                         for c in RS_GAZETTE_57_22],

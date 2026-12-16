@@ -26,7 +26,10 @@ MH-242/MH-249: Zakon o srednjem obrazovanju i vaspitanju (41/18, 35/20, 92/20, 5
 a decree with force of law (35/20) with no Assembly text; the only copy found, the gazette pages, is drawn as vector
 outlines, so its edits are transcribed ("transcribed": not looked up by check_insertions). Where an amending law's
 adopted text words something differently from its gazette page, "gazette_wording" lists the gazette's wording, which
-the edits follow; with "compare", the whole amending law is compared with its gazette page word by word. An act without
+the edits follow ("gazette_wording_all": the same difference throughout the law, with its count); with "compare", the whole amending law is compared with its gazette page word by word; with "strict"
+(MH-372) it is compared again keeping case and the marks . , ; : ( ) / (strict_words), and every text the law inserts
+must also be found case-sensitively in the gazette page (case_squeeze; "strict_through": only the part of the gazette
+page up to that string, where the copy stops inside the amending law, RS Agency law 4/17). An act without
 "amendments" has no edit list. MH-302 (the RS Zakon o registraciji poslovnih subjekata, entry in company.py): a gazette page
 whose letters sit on shifted code points ("decode": "shifted_cyrillic", shifted_cyrillic.py), and corrections to the
 gazette's wording made on the lines before the labels are restored ("text_fixes"). MH-310 (RS Zakon o koncesijama, entry in
@@ -542,6 +545,14 @@ def strict_words(text: str) -> list[str]:
 
 
 
+def case_squeeze(text: str) -> str:
+    """squeeze() keeping case (the strict lookup of inserted text, MH-372); a word in capitals is folded, as in
+    strict_words(), and so is a word that turns to capitals after its first letter ('LjUDSKA' from Cyrillic 'ЉУДСКА')."""
+    text = as_latin(text).replace("ﬁ", "fi")
+    text = re.sub(r"\w+", lambda m: m.group(0).casefold() if m.group(0).replace("j", "J").isupper() else m.group(0), text)
+    return re.sub(r"[\s\-–—­„“”\"']", "", text)
+
+
 def squeeze(text: str) -> str:
     """Latin, lower case, without whitespace, hyphens, dashes, quotation marks and the PDF's 'fi' ligature."""
     return re.sub(r"[\s\-–—­„“”\"']", "", as_latin(text).replace("ﬁ", "fi")).casefold()
@@ -592,13 +603,15 @@ def differences(articles: list[dict], title: str, gazette: str, everything: bool
     return out
 
 
-def law_differences(adopted: str, gazette: str) -> list[str]:
-    """Word differences between an amending law's adopted text and its gazette page (as differences())."""
-    ours, theirs = words(adopted), words(gazette)
+def law_differences(adopted: str, gazette: str, strict: bool = False) -> list[str]:
+    """Word differences between an amending law's adopted text and its gazette page (as differences(); strict: case
+    and the punctuation marks of strict_words() count too, MH-372)."""
+    tokens = strict_words if strict else words
+    ours, theirs = tokens(adopted), tokens(gazette)
     out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes():
         a, b = " ".join(ours[i1:i2]), " ".join(theirs[j1:j2])
-        if op != "equal" and squeeze(a) != squeeze(b):
+        if op != "equal" and (re.sub(r"\s", "", a) != re.sub(r"\s", "", b) if strict else squeeze(a) != squeeze(b)):
             out.append(f"… {' '.join(ours[max(0, i1 - 5):i1])}: {a or '∅'} | gazette: {b or '∅'}")
     return out
 
@@ -680,13 +693,17 @@ def added_text(edit: dict) -> list[str]:
     return []
 
 
-def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcribed: frozenset = frozenset()) -> list[str]:
+def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcribed: frozenset = frozenset(),
+                     strict: dict[str, str] | None = None) -> list[str]:
     """Every inserted paragraph and every word added by a replacement must appear in each text of its amending law
     (sources: act -> [adopted text, gazette text]). Paragraph numbers '(N) ', additions shorter than four
     letters (a renumbering, a deleted word) and the '(brisano)' of a deleted article are not looked up. Edits of a
-    transcribed act (no machine-readable text) are not looked up."""
+    transcribed act (no machine-readable text) are not looked up. strict (act -> gazette text, MH-372): each text
+    of that act must also be in that gazette text with its case (case_squeeze); a text not found there at all (in a
+    part of the law the gazette copy does not print) is not reported again."""
     problems = []
     squeezed = {act: [squeeze(t) for t in texts] for act, texts in sources.items()}
+    cased = {act: (case_squeeze(text), squeeze(text)) for act, text in (strict or {}).items()}
     for edit in edits:
         act = edit["by"].split()[0]
         # "inflected": a case form of words the amending law names in one form ("riječi: 'strano pravno lice'
@@ -700,6 +717,8 @@ def check_insertions(edits: list[dict], sources: dict[str, list[str]], transcrib
             for name, source in zip(("adopted text", "gazette page"), squeezed[act]):
                 if squeeze(bare) not in source:
                     problems.append(f"{edit['by']}: not in the {name} of {act}: {text[:70]!r}")
+            if act in cased and squeeze(bare) in cased[act][1] and case_squeeze(bare) not in cased[act][0]:
+                problems.append(f"{edit['by']}: in the gazette page of {act} only with another case: {text[:70]!r}")
     return problems
 
 
@@ -784,12 +803,14 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     edit_list = HERE / "amendments" / f"rs-{act['slug']}.json"
     edits = json.loads(edit_list.read_text(encoding="utf8")) if act["amendments"] else []
     sources, transcribed = {}, frozenset(a["act"] for a in act["amendments"] if a.get("transcribed"))
+    strict = {}   # act -> the gazette text its inserted texts are looked up in case-sensitively (MH-372)
     for amendment in act["amendments"]:
         if amendment.get("transcribed"):
             fetch(act, amendment, offline)   # kept in raw/: drawn as outlines, its text is transcribed in the edit list
             continue
         if amendment.get("outline_copy"):
             fetch(act, amendment["outline_copy"], offline)
+        page = None
         adopted = "\n".join(lines_of(fetch(act, amendment, offline), amendment["file"], "", word_numbering=True))
         adopted = adopted[:adopted.index(amendment["end"])]
         if amendment.get("start"):   # a file that holds the law twice, Cyrillic then Latin (RS profit tax 1/17)
@@ -797,6 +818,12 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         for old, new in amendment.get("gazette_wording", []):
             if adopted.count(old) != 1:
                 raise SystemExit(f"{act['slug']}: {amendment['act']}: {old!r} found {adopted.count(old)} times")
+            adopted = adopted.replace(old, new)
+        # (old, new, count): the same difference over the whole amending law, the gazette's house style ("dodaje se novi
+        # stav 7, koji glasi:" where the adopted text has "stav 7. koji glasi:"; the strict comparison, MH-372)
+        for old, new, count in amendment.get("gazette_wording_all", []):
+            if adopted.count(old) != count:
+                raise SystemExit(f"{act['slug']}: {amendment['act']}: {old!r} found {adopted.count(old)} times, not {count}")
             adopted = adopted.replace(old, new)
         sources[amendment["act"]] = [adopted]
         if amendment["act"] in act["gazette_pages"]:
@@ -806,7 +833,24 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                 raise SystemExit(f"{act['slug']}: the adopted text of {amendment['act']} differs from its gazette page:\n  "
                                  + "\n  ".join(left))
             sources[amendment["act"]].append(page)
-    problems = check_insertions(edits, sources, transcribed)
+        elif amendment.get("strict_page"):
+            # a gazette page that prints the amending law only in part (it is not used for the lookups above; RS Agency
+            # law 4/17, whose copy is the end of the bank law's PDF): "strict_through" ends the adopted text where the
+            # page ends (MH-372)
+            page = gazette_text(act, amendment["strict_page"], offline)
+        if amendment.get("strict"):
+            if page is None:
+                raise SystemExit(f"{act['slug']}: {amendment['act']}: 'strict' needs a gazette page")
+            through = amendment.get("strict_through")
+            if through and through not in adopted:   # cut at its first occurrence (the 4/17 .doc holds the law twice)
+                raise SystemExit(f"{act['slug']}: {amendment['act']}: strict_through {through!r} not found")
+            part = adopted[:adopted.index(through) + len(through)] if through else adopted
+            left = law_differences(part, page, strict=True)
+            if left:
+                raise SystemExit(f"{act['slug']}: the adopted text of {amendment['act']} differs from its gazette page in "
+                                 "case or punctuation:\n  " + "\n  ".join(left))
+            strict[amendment["act"]] = page
+    problems = check_insertions(edits, sources, transcribed, strict)
     if problems:
         raise SystemExit(f"{act['slug']}: inserted text not found:\n  " + "\n  ".join(problems))
     try:
@@ -823,6 +867,20 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     recipe = act.get("recipe", "rs_education.py")   # the script that holds the act's entry (labour.py: RS Zakon o radu)
     if transcribed:
         checked += f" (the edits of {', '.join(sorted(transcribed))} were transcribed from the gazette page and not looked up)"
+    if strict:
+        whole = [a for a in strict if not next(m for m in act["amendments"] if m["act"] == a).get("strict_through")]
+        part = [a for a in strict if a not in whole]
+        said = []
+        if whole:
+            said.append(f"the adopted text{'s' if len(whole) > 1 else ''} of {', '.join(whole)} "
+                        f"{'were' if len(whole) > 1 else 'was'} also compared with {'their gazette pages' if len(whole) > 1 else 'its gazette page'} "
+                        "keeping case and the marks . , ; : ( ) /, and every inserted text found there "
+                        "case-sensitively")
+        if part:
+            said.append(f"the part of {', '.join(part)} that {'its' if len(part) == 1 else 'their'} gazette copy prints was "
+                        "compared with it keeping case and the marks . , ; : ( ) /, and the inserted texts in that part "
+                        "found there case-sensitively")
+        checked += "; " + " and ".join(said) + " (rs_education 'strict', MH-372)"
     meta = {
         "title": act["title"],
         "jurisdiction": "rs",

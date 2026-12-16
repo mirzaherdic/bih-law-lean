@@ -91,7 +91,15 @@ NOTES = [
     "the gazette prints it: 132/22 '01/09' for '1/09' (new čl. 114a) and a comma after 'ugovorom o radu' (new čl. 83 st. "
     "5); 67/26 the paragraph numbers (1) and (2) of the new čl. 29a, which the .doc keeps as Word list numbering, "
     "'donošenje rješenje' for 'donošenje rješenja' (new čl. 69 st. 6) and 'počev' for 'počevši' (new čl. 74 st. 2). Every "
-    "text the amending laws insert was found in both their adopted text and their gazette page, punctuation included.",
+    "text the amending laws insert was found in both their adopted text and their gazette page, punctuation included. "
+    "Compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict' for amending laws, MH-372), "
+    "the amending laws' own wording differs in the gazette's house style, each written as the gazette prints it "
+    "(gazette_wording, gazette_wording_all): a comma before 'koji/koja/koje glasi (glase)' after the number of a new "
+    "paragraph, point or article (132/22 8 times, 67/26 8 times), commas around 'koja postaje tačka 7)', 'koja postaje "
+    "tačka 17)' and 'koji postaje stav 3' (67/26, three places), and no comma after the citation of the act in 132/22 čl. 1 ('93/22) u članu "
+    "15.'). The 132/22 page is decoded from shifted code points; these are punctuation marks in the instructions, the "
+    "same as in the clean 67/26 page, not letters. Every inserted text was found in the gazette pages with its case "
+    "too; no text of the act changed.",
     "How 132/22 was read: čl. 1 inserts t. 17) into čl. 15 and the old t. 17) becomes t. 18); čl. 7 says 'dodaju se novi st. "
     "4, 5. i 6.' after čl. 45 st. 3 but quotes four paragraphs, (4) to (7), all inserted (st. 6 says 'Pravilnikom iz stava 4.' "
     "of the pravilnik of st. 5; kept as printed); čl. 8 inserts t. 6) into čl. 50 and renumbers t. 6) and 7); čl. 9 adds the "
@@ -174,17 +182,27 @@ ACTS = [
             {"act": "132/22", "url": ASSEMBLY + "lat%20Zak%20o%20izmj%20i%20dop%20Zakona%20o%20obaveznom%20zdravstvenom%20"
                                                 "osiguranju_la.zip",
              "file": "lat_Zak_o_izmj_i_dop_Zakona_o_obaveznom_zdravstvenom_osiguranju_la.zip",
-             "end": "Broj: 02/1-021-1296/22", "compare": True,
+             "end": "Broj: 02/1-021-1296/22", "compare": True, "strict": True,
              "gazette_wording": [("17/08, 01/09, 106/09", "17/08, 1/09, 106/09"),
-                                 ("ugovorom o radu, može se propisati veći osnov", "ugovorom o radu može se propisati veći osnov")]},
+                                 ("ugovorom o radu, može se propisati veći osnov", "ugovorom o radu može se propisati veći osnov"),
+                                 ("93/22), u članu", "93/22) u članu")],   # strict comparison (MH-372)
+             # the gazette's house style, found by the strict comparison (MH-372): "novi stav 7, koji glasi:"
+             "gazette_wording_all": [(". koji glas", ", koji glas", 6), (") koja glasi", "), koja glasi", 2)]},
             {"act": "67/26", "url": ASSEMBLY + "la/Zak%20o%20izmj%20i%20dop%20Zak%20o%20obav%20zdravst%20osig.zip",
-             "file": "Zak_o_izmj_i_dop_Zak_o_obav_zdravst_osig.zip", "end": "Broj: 02/1-021- /26", "compare": True,
+             "file": "Zak_o_izmj_i_dop_Zak_o_obav_zdravst_osig.zip", "end": "Broj: 02/1-021- /26", "compare": True, "strict": True,
              # the legacy .doc keeps the paragraph numbers (1) and (2) of the new čl. 29a as Word list numbering
              "gazette_wording": [("Član 29a.\nProgrami zdravstvene", "Član 29a.\n(1) Programi zdravstvene"),
                                  ("\nUpravni odbor Fonda, uz saglasnost ministra, do 31. jula",
                                   "\n(2) Upravni odbor Fonda, uz saglasnost ministra, do 31. jula"),
                                  ("predlaže donošenje rješenje po žalbi", "predlaže donošenje rješenja po žalbi"),
-                                 ("duže od 30 dana, počev od 31. dana", "duže od 30 dana, počevši od 31. dana")]},
+                                 ("duže od 30 dana, počev od 31. dana", "duže od 30 dana, počevši od 31. dana"),
+                                 # the last three: the strict comparison (MH-372)
+                                 ("tačka 5) koja postaje tačka 7) mijenja", "tačka 5), koja postaje tačka 7), mijenja"),
+                                 ("tački 15) koja postaje tačka 17) poslije", "tački 15), koja postaje tačka 17), poslije"),
+                                 ("stavu 4. koji postaje stav 3. u tački", "stavu 4, koji postaje stav 3, u tački")],
+             # the gazette's house style, found by the strict comparison (MH-372): "novi stav 4, koji glasi:"
+             "gazette_wording_all": [(". koji glas", ", koji glas", 6), (") koja glasi", "), koja glasi", 1),
+                                     (") koje glase", "), koje glase", 1)]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
                         for c in RS_GAZETTE_93_22 + RS_STRICT_93_22],
