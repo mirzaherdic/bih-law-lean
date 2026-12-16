@@ -4199,7 +4199,7 @@
     "title": "Extraordinary general meeting of a bank: every step needs two thirds of the represented shares (ZoB čl. 44 st. 7) vs a simple majority for all matters other than čl. 45 st. 1 tač. a, f, h and i (ZoB čl. 45 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -4223,7 +4223,12 @@
     ],
     "explanation": "An extraordinary general meeting of an FBiH bank, convened at the Agency's request (čl. 44 st. 2 tač. c), elects a supervisory board member (čl. 45 st. 1 tač. k); 60 % of the represented shares vote for. Under čl. 45 st. 2 the resolution is adopted (simple majority 'u ostalim slučajevima'); under čl. 44 st. 7 it is not ('bilo koji korak … dvije trećine'). The voting committee (čl. 43 st. 10) cannot declare a result that honours both. Neither article has an exception clause, posterior does not order provisions of one act, and specialis does not clearly decide: čl. 44 st. 7 is narrower by kind of meeting (extraordinary only) but wider by matter (every step), čl. 45 st. 2 the reverse, so the scopes cross. Doubt: a reader may take čl. 44 as the special regime of extraordinary meetings as a whole; if so, the collision is settled for them and čl. 45 st. 2 governs only annual meetings. Neither 22/25 nor 59/26 touched these articles. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0090",
+      "theorem": "BihLaw.Findings.Bih0090.settled"
+    },
+    "rejected_reason": "Proved in Lean (MH-122): BihLaw.Findings.Bih0090.settled (and not_genuine). The collision is real (collide: at an extraordinary meeting electing a supervisory board member with 60 % of the represented shares, čl. 45 st. 2 requires the resolution to be declared adopted, čl. 44 st. 7 forbids it), but settled by lex specialis within one act: čl. 45 st. 2 is one rule fixing the majority for every resolution of the general meeting, graded by matter (two thirds for st. 1 tač. a, f, h, i, a simple majority 'u ostalim slučajevima'), and čl. 44 st. 7 ('Bilo koji korak poduzet na vanrednoj skupštini mora biti odobren od dvije trećine zastupljenih dionica'), in the article that sets the whole regime of extraordinary meetings (who may ask for one, notice, who votes, and in st. 7 its own quorum as well as its own majority), governs the same resolutions when the meeting is extraordinary: strictly narrower, no clause on priority in either. At an extraordinary meeting every resolution needs two thirds. The candidate's reading split čl. 45 st. 2 and took its residual clause as a norm whose scope is the other matters, so that the scopes cross and the collision is genuine (split_reading_genuine, recorded in the module); that makes the list of matters, which only grades the majority, a condition of the general rule and lets its residual clause compete with the rule written for extraordinary meetings, and is not taken."
   },
   {
     "id": "BIH-0091",
@@ -4261,9 +4266,13 @@
         "quote": "Agencija će za potrebe skupštine, na osnovu obavljenog nadzora, sačiniti izvještaj o poslovanju banke i učiniti ga dostupnim dioničarima."
       }
     ],
-    "explanation": "A bank does not carry out an early-intervention measure (ZoB čl. 164 st. 1 tač. c), so the Agency convenes the general meeting itself (čl. 165 st. 1). ZoB čl. 165 st. 2 obliges it to draw up a report on that bank's operation 'na osnovu obavljenog nadzora' and make it available to the shareholders; the Zakon o Agenciji forbids disclosing information obtained in supervision to any other person except in a form from which the individual bank cannot be identified (čl. 39 st. 2). A report on one named bank cannot be anonymous, and none of the exceptions applies (čl. 39 st. 3: criminal proceedings, bankruptcy or liquidation; čl. 40 uses; čl. 41 st. 1 recipients: supervisors, courts, auditors, deposit insurance and others, not shareholders). Priority: both laws of one order and rank; ZoB 27/17 (published 12. 4. 2017) is the earlier and more special act, the Zakon o Agenciji 75/17 (October 2017) the later and general one: lex posterior generalis against lex prior specialis, unsettled. Neither has a clause yielding to the other. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A bank does not carry out an early-intervention measure (ZoB čl. 164 st. 1 tač. c), so the Agency convenes the general meeting itself (čl. 165 st. 1). ZoB čl. 165 st. 2 obliges it to draw up a report on that bank's operation 'na osnovu obavljenog nadzora' and make it available to the shareholders; the Zakon o Agenciji forbids disclosing information obtained in supervision to any other person except in a form from which the individual bank cannot be identified (čl. 39 st. 2). A report on one named bank cannot be anonymous, and none of the exceptions applies (čl. 39 st. 3: criminal proceedings, bankruptcy or liquidation; čl. 40 uses; čl. 41 st. 1 recipients: supervisors, courts, auditors, deposit insurance and others, not shareholders). Priority: both laws of one order and rank; ZoB 27/17 (published 12. 4. 2017) is the earlier and more special act, the Zakon o Agenciji 75/17 (October 2017) the later and general one: lex posterior generalis against lex prior specialis, unsettled. Neither has a clause yielding to the other. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-122 (BihLaw.Findings.Bih0091.conflict, GenuineConflict by unsettled_specialis_posterior): the situation is the information a report on one bank to its shareholders would carry, so disclosure identifies the bank for both norms alike; ZoA čl. 39 st. 3 tač. a and b as exceptions of the ban; ZoB čl. 165 st. 2 strictly narrower (Agency-convened meeting, report based on supervision) and in force 20. 4. 2017, ZoA in force 12. 10. 2017.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0091",
+      "theorem": "BihLaw.Findings.Bih0091.conflict"
+    }
   },
   {
     "id": "BIH-0092",
@@ -4301,9 +4310,13 @@
         "quote": "ne odgovaraju za štetu koja nastane prilikom obavlјanja dužnosti u primjeni propisa kojima se uređuju banke"
       }
     ],
-    "explanation": "An external administrator appointed by the Agency (ZoB čl. 171) negligently, but not grossly, lets a collateral lapse, and the bank sues him. ZoB čl. 171 st. 8 applies čl. 56 to him, and čl. 56 st. 9 makes him liable unless he proves he acted conscientiously (ordinary fault, burden on him). The Zakon o Agenciji čl. 8 st. 2 names 'privremene/eksterne upravnike' and excludes their liability unless a final decision proves intent or gross negligence (and st. 3 keeps that after their duties end). The court cannot both award and refuse the claim. Reconciling attempt: čl. 171 st. 8 cites only čl. 67 st. 1 of the management-board article (duties, not liability), which hints that only duties were meant; but it imports čl. 55 and 56 whole, liability paragraph included. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general (it covers the Agency, its staff, advisers, administrators and liquidators): unsettled (posterior generalis against prior specialis). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "An external administrator appointed by the Agency (ZoB čl. 171) negligently, but not grossly, lets a collateral lapse, and the bank sues him. ZoB čl. 171 st. 8 applies čl. 56 to him, and čl. 56 st. 9 makes him liable unless he proves he acted conscientiously (ordinary fault, burden on him). The Zakon o Agenciji čl. 8 st. 2 names 'privremene/eksterne upravnike' and excludes their liability unless a final decision proves intent or gross negligence (and st. 3 keeps that after their duties end). The court cannot both award and refuse the claim. Reconciling attempt: čl. 171 st. 8 cites only čl. 67 st. 1 of the management-board article (duties, not liability), which hints that only duties were meant; but it imports čl. 55 and 56 whole, liability paragraph included. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general (it covers the Agency, its staff, advisers, administrators and liquidators): unsettled (posterior generalis against prior specialis). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-122 (BihLaw.Findings.Bih0092.conflict, GenuineConflict by unsettled_specialis_posterior): the fault standards are the deontic content (ZoB: liable exactly when due care is not proven; ZoA: liable only if intent or gross negligence is proven by a final decision), the scopes the persons and damage governed (ZoB: external administrators only; ZoA: every person of čl. 8 st. 2), so ZoB is strictly narrower; witness: ordinary negligence. ZoB čl. 67 st. 3 is not applied to the administrator (čl. 171 st. 8 cites only čl. 67 st. 1).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0092",
+      "theorem": "BihLaw.Findings.Bih0092.conflict"
+    }
   },
   {
     "id": "BIH-0093",
@@ -4541,9 +4554,13 @@
         "quote": "Žalba na rješenje Agencije ima odloženo dejstvo, izuzev u slučajevima iz stava (3) ovog člana, u kojim žalba ne odlaže izvršenje rješenja."
       }
     ],
-    "explanation": "The Agency orders the bank, by a rješenje after an inspection, to remove members of its management board (Odluka o superviziji čl. 19 st. 5: withdrawal of consent and a demand for dismissal). The bank appeals on day 12. The Odluka's list of eight-day acts (čl. 21 st. 3) omits 'razrješenja članova uprave i nadzornog odbora', so under it the general 15 days apply and the appeal suspends execution (st. 2, 5); under the law the appeal is late (eight days, čl. 12 st. 3) and in any case does not suspend (st. 4). The second-instance commission cannot both hear it as timely and reject it as late. The Odluka also omits the law's second non-suspensive class (any act whose delay could affect financial stability). Legal basis of the Odluka: Zakon o Agenciji čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c; ZoB čl. 6 st. 2 sends appeals to the Agency law 'i provedbenim propisima Agencije', which covers procedure but not a different deadline or effect for what the law itself fixes. A bylaw against its law: specialis and posterior do not reach across ranks (the 94/21 and 35/25 amendments of the Odluka did not touch čl. 21). Text: Odluka o superviziji 90/17 with 94/21 and 35/25 as in corpus/.",
+    "explanation": "The Agency orders the bank, by a rješenje after an inspection, to remove members of its management board (Odluka o superviziji čl. 19 st. 5: withdrawal of consent and a demand for dismissal). The bank appeals on day 12. The Odluka's list of eight-day acts (čl. 21 st. 3) omits 'razrješenja članova uprave i nadzornog odbora', so under it the general 15 days apply and the appeal suspends execution (st. 2, 5); under the law the appeal is late (eight days, čl. 12 st. 3) and in any case does not suspend (st. 4). The second-instance commission cannot both hear it as timely and reject it as late. The Odluka also omits the law's second non-suspensive class (any act whose delay could affect financial stability). Legal basis of the Odluka: Zakon o Agenciji čl. 5 st. 1 tač. h, čl. 19 st. 1 tač. c; ZoB čl. 6 st. 2 sends appeals to the Agency law 'i provedbenim propisima Agencije', which covers procedure but not a different deadline or effect for what the law itself fixes. A bylaw against its law: specialis and posterior do not reach across ranks (the 94/21 and 35/25 amendments of the Odluka did not touch čl. 21). Text: Odluka o superviziji 90/17 with 94/21 and 35/25 as in corpus/. Formalized in MH-122 (BihLaw.Findings.Bih0098.conflict, GenuineConflict by unsettled_of_rank_ne; Prevails for the law in BihLaw.Findings.Bih0098.prevails): the deadline collision only (Odluka čl. 21 st. 2 as a permission with st. 3 as an exception, against ZoA čl. 12 st. 3), witness an appeal on day 12 against a čl. 19 st. 5 rješenje; the suspensive-effect collision (čl. 12 st. 4 vs čl. 21 st. 5) has the same cause and is not formalized. ZoB čl. 6 st. 2 read as giving neither text priority (no yields).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0098",
+      "theorem": "BihLaw.Findings.Bih0098.conflict"
+    }
   },
   {
     "id": "BIH-0099",
@@ -4581,9 +4598,13 @@
         "quote": "u roku od 15 dana od dana registracije banke kod nadležnog suda pokrenuti proceduru prijenosa vlasništva nad nekretninama na banku"
       }
     ],
-    "explanation": "Founders subscribe 15 000 000 KM in cash and contribute a building valued at 4 000 000 KM. The Agency's decision (čl. 11 st. 3–4) lets them register the bank and start the transfer of the building within 15 days after registration (paying its value in cash only if the transfer fails, st. 4); the law requires all shares of the bank to be paid in full in cash before registration (čl. 24 st. 3). The law's only exceptions are for capital increases (čl. 25 st. 1 tač. c: in-kind contribution with the Agency's consent; čl. 25 st. 4: the Agency regulates acquisition of shares by non-cash contribution, in that context). Doubt: the law's čl. 8 tač. e and i list, among the minimum contents of the founding contract, the description and valuation of contributions in kind and the deadline to transfer them, which suggests that in-kind founding contributions exist; but it is a list of contents that can be filled without any, and does not lift čl. 24 st. 3. The decision rests on ZoB čl. 10, 13 and 248 (licensing procedure), which do not authorise in-kind founding capital; across ranks specialis does not apply. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 90/17, not amended.",
+    "explanation": "Founders subscribe 15 000 000 KM in cash and contribute a building valued at 4 000 000 KM. The Agency's decision (čl. 11 st. 3–4) lets them register the bank and start the transfer of the building within 15 days after registration (paying its value in cash only if the transfer fails, st. 4); the law requires all shares of the bank to be paid in full in cash before registration (čl. 24 st. 3). The law's only exceptions are for capital increases (čl. 25 st. 1 tač. c: in-kind contribution with the Agency's consent; čl. 25 st. 4: the Agency regulates acquisition of shares by non-cash contribution, in that context). Doubt: the law's čl. 8 tač. e and i list, among the minimum contents of the founding contract, the description and valuation of contributions in kind and the deadline to transfer them, which suggests that in-kind founding contributions exist; but it is a list of contents that can be filled without any, and does not lift čl. 24 st. 3. The decision rests on ZoB čl. 10, 13 and 248 (licensing procedure), which do not authorise in-kind founding capital; across ranks specialis does not apply. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 90/17, not amended. Formalized in MH-122 (BihLaw.Findings.Bih0099.conflict, GenuineConflict by unsettled_of_rank_ne): the decision's permission is read from čl. 11 st. 3–4 (conditions of the contribution in kind; transfer, or payment of its value in cash, after registration), not stated in words; witness 15 000 000 KM cash and a 4 000 000 KM building. ZoB čl. 25 st. 4 ('Sticanje dionica banke u nenovčanom ulogu propisat će Agencija') read in its article on capital increases; neither it nor čl. 8 tač. e, i is a clause by which čl. 24 st. 3 yields.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0099",
+      "theorem": "BihLaw.Findings.Bih0099.conflict"
+    }
   },
   {
     "id": "BIH-0100",
