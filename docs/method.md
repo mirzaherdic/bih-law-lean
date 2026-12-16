@@ -405,8 +405,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
 - **Formalizing a dead rule or an impossible duty** (`BihLaw/Defects.lean`): one module per finding as for a
   conflict (`BihLaw/Findings/<Id>.lean`), the norm written as a `Norm` following "Formalizing a candidate" (every
   condition of the article and the definitions and scope articles it relies on, quoted in a doc comment), and a
-  theorem `defect : DeadRule n` or `defect : ImpossibleDuty n`; `check_findings.py` requires the theorem's
-  statement to use the kind's predicate.
+  theorem `defect : DeadRule n` or `defect : ImpossibleDuty n`; `check_findings.py` requires the theorem (and
+  the cross-check's) to conclude the kind's predicate, and only a rejected finding's to conclude its negation.
   - `DeadRule n := ∀ s, ¬ n.scope s`, on the article's **own** conditions. Exceptions do not count: a rule that
     only exceptions empty out is not a dead rule (`deadRule_exceptions`). Read whether the conditions are joined
     ('i', 'koje', a relative clause) or listed as alternatives ('ili', a list of points one of which suffices)
