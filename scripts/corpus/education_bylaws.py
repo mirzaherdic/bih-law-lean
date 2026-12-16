@@ -210,11 +210,12 @@ ACTS = [
         "jurisdiction": "state",
         "slug": "pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini",
         "title": "Pravilnik o vođenju Državnog registra akreditiranih visokoškolskih ustanova u Bosni i Hercegovini",
-        "gazette": "Službeni glasnik BiH 87/24",
+        "gazette": "Službeni glasnik BiH 87/24, 36/26",
         "law": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini čl. 49 al. 8",
         "url": SL + "hKFMvvX1USg=",
         "start": "Na temelju člana 16. Zakona o upravi",
         "end": "Broj 05-02-2-579-1/24",
+        "amendments": [{"act": "36/26", "file": "36-26.html", "url": SL + "sYtRAbN1J6Y="}],
         "flat_parts": "I. OPŠTI DIO",
         "notes": [
             "Bylaw of the director of the Agency for Development of Higher Education and Quality Assurance of BiH "
@@ -232,8 +233,14 @@ ACTS = [
             "The page prints the Agency's explanatory statement (Obrazloženje) after the signature; it is cut off. The "
             "annexes čl. 5 st. 3 names (the register's layout and the instructions for filling it in) and the forms "
             "(Obrazac broj 1 and 2, čl. 7 st. 1 and čl. 13 st. 1) are not on the page and are not ingested.",
-            "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih, read 2026-12-16, "
-            "MH-143) list 87/24 and no act amending it.",
+            "Amended by the Pravilnik o izmjeni Pravilnika … (Službeni glasnik BiH 36/26, 22. 5. 2026; act page on "
+            "sluzbenilist.ba; the director, with the Management Board's consent of 5 May 2026, 14 May 2026, broj "
+            "05-02-2-579-5/24; in force on the eighth day after publication, its čl. 2), applied here: its čl. 1 replaces "
+            "the time limit for the electronic register in čl. 15 st. 3. It names the act 'Pravilnik o vođenju Državnog "
+            "registra akreditovanih visokoškolskih ustanova' ('akreditovanih' for the act's own 'akreditiranih').",
+            "Amendments: the act lists of Službeni glasnik BiH 2024–2026 (gazette_toc.py --gazette bih, read 2026-12-16, "
+            "MH-143) list 87/24 and 36/26 and no other act amending it; issues whose page lists no act and whose PDF was "
+            "not conclusive (2–5 a year) are not covered.",
         ],
     },
 ]

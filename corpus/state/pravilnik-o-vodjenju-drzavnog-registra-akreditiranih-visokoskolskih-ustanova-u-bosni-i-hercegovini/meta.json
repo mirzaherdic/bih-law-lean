@@ -2,18 +2,21 @@
   "title": "Pravilnik o vođenju Državnog registra akreditiranih visokoškolskih ustanova u Bosni i Hercegovini",
   "jurisdiction": "state",
   "rank": "bylaw",
-  "gazette": "Službeni glasnik BiH 87/24",
+  "gazette": "Službeni glasnik BiH 87/24, 36/26",
   "source_urls": [
-    "https://www.sluzbenilist.ba/page/akt/hKFMvvX1USg="
+    "https://www.sluzbenilist.ba/page/akt/hKFMvvX1USg=",
+    "https://www.sluzbenilist.ba/page/akt/sYtRAbN1J6Y="
   ],
-  "fetched_at": "2026-12-16T22:18:19Z",
+  "fetched_at": "2026-12-16T22:25:37Z",
   "consolidated": false,
   "articles": 15,
   "notes": [
     "Bylaw of the director of the Agency for Development of Higher Education and Quality Assurance of BiH (Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta) under the Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini (corpus/state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini) čl. 49 al. 8 (the Agency keeps the state register of accredited higher education institutions), with the consent of its Management Board of 3 October 2024, 17 October 2024 (broj 05-02-2-579-1/24); in force 60 days after its adoption (čl. 15 st. 1). Službeni glasnik BiH 87/24 (17. 12. 2024). It repealed the Pravilnik o vođenju Državnog registra akreditiranih visokoškolskih ustanova u Bosni i Hercegovini, 91/11 (čl. 15 st. 2).",
     "Text: the act page of Službeni glasnik BiH on sluzbenilist.ba (free HTML). sluzbenilist.ba says the act 'was not entered in Bosnian' ('Ovaj akt nije unešen na bosanskom jeziku'); the Latin text the page shows is the one taken (its wording mixes Bosnian and Croatian forms: 'Na temelju', 'suglasnost', 'Član'). The Agency posts the same act as a PDF (hea.gov.ba, 'Dokumenti akreditacije', /Content/Open/101945).",
     "The page prints the Agency's explanatory statement (Obrazloženje) after the signature; it is cut off. The annexes čl. 5 st. 3 names (the register's layout and the instructions for filling it in) and the forms (Obrazac broj 1 and 2, čl. 7 st. 1 and čl. 13 st. 1) are not on the page and are not ingested.",
-    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih, read 2026-12-16, MH-143) list 87/24 and no act amending it.",
+    "Amended by the Pravilnik o izmjeni Pravilnika … (Službeni glasnik BiH 36/26, 22. 5. 2026; act page on sluzbenilist.ba; the director, with the Management Board's consent of 5 May 2026, 14 May 2026, broj 05-02-2-579-5/24; in force on the eighth day after publication, its čl. 2), applied here: its čl. 1 replaces the time limit for the electronic register in čl. 15 st. 3. It names the act 'Pravilnik o vođenju Državnog registra akreditovanih visokoškolskih ustanova' ('akreditovanih' for the act's own 'akreditiranih').",
+    "Amendments: the act lists of Službeni glasnik BiH 2024–2026 (gazette_toc.py --gazette bih, read 2026-12-16, MH-143) list 87/24 and 36/26 and no other act amending it; issues whose page lists no act and whose PDF was not conclusive (2–5 a year) are not covered.",
+    "Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/amendments/state-pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini.json; every inserted text was found in the amending act): 36/26 čl. 1: replace čl. 15.",
     "The division titles I.–VI. are of one level: 'I. OPŠTI DIO' was dropped from the part of čl. 4–čl. 15, which fetch_act.py read as its chapters (it reads 'DIO' as a part)."
   ]
 }
