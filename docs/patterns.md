@@ -27,7 +27,7 @@ contradiction (`docs/lexifina.md`).
 | A permitted period longer than a required one, in the same unit | `mayUpTo`, `atMost`, `clash_mayUpTo_atMost` | yes: the last permitted days are late under the other | BIH-0045 (one year against 30 days); BIH-0046 is this shape across working and calendar days, which the templates do not support (see Units) |
 
 Shapes left for later issues: percentages of a base that itself varies, fractional floors ("jedna trećina
-… za svaku godinu", BIH-0057 keeps its own arithmetic), sums of parts against a whole (MH-352), date
+… za svaku godinu", BIH-0057 keeps its own arithmetic), sums of parts against a whole (MH-352: `BihLaw/Patterns/Shares.lean`, `docs/collective.md`), date
 arithmetic and calendars (MH-347), searching a whole schedule for overlaps and holes (MH-351).
 
 ## Filling a `ClassRule`
