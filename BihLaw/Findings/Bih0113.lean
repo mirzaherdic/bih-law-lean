@@ -59,6 +59,9 @@ structure Bank where
   agencyNotified : Bool
   /-- The maximum distributable amount left, KM (Odluka čl. 46 st. 4). -/
   mir : Nat
+  /-- The Agency has prescribed stricter distribution rules for this bank (Odluka čl. 47 st. 4 tač. 2; added in
+  the cross-check, MH-327). -/
+  stricterRules : Bool := false
   deriving Repr
 
 /-- Conduct: the cash dividend on ordinary shares paid, KM. -/
@@ -84,6 +87,13 @@ def noDividend : Norm Bank Dividend :=
     scope := fun b => b.meetsRatios = false ∨ b.meetsCombinedBuffer = false
     deontic := .duty fun _ d => d = 0 }
 
+/-- Odluka čl. 47 st. 4 tač. 2: where the Agency does not approve the capital conservation plan it may
+take this measure: "2) прописује за ту банку строжа правила за расподјелу од утврђених у члану 46. ове одлуке."
+Stricter rules replace the distribution permission of čl. 46 for that bank: an exception (added in
+the cross-check, MH-327). -/
+def stricterRules : Exception Bank :=
+  { source := odlukaSource "čl. 47 st. 4 tač. 2", holds := fun b => b.stricterRules = true }
+
 /-- Odluka čl. 44 st. 4: "Уколико банка не испуњава захтјеве из става 1. овог члана, примјењују се
 ограничења расподјеле из члана 46. ст. 2. и 3. ове одлуке …" čl. 46 st. 2: "Банка која не испуњава
 захтјев за комбиновани заштитни слој дужна је израчунавати максимални износ за расподјелу (МИР) и о томе
@@ -95,10 +105,12 @@ St. 4: "… МИР се умањује за све активности које
 добити коју намјерава распоредити на сљедеће: 1. исплату дивиденди, …"
 
 Conditions encoded: the bank does not meet the combined buffer requirement, has calculated the МИР and
-notified the Agency. Allows: a dividend up to the МИР. -/
+notified the Agency. Allows: a dividend up to the МИР. Exception: stricter rules under čl. 47 st. 4
+tač. 2 (`stricterRules`). -/
 def withinMir : Norm Bank Dividend :=
   { source := odlukaSource "čl. 44 st. 4, čl. 46 st. 2–4, 8"
     scope := fun b => b.meetsCombinedBuffer = false ∧ b.mirCalculated = true ∧ b.agencyNotified = true
+    exceptions := [stricterRules]
     deontic := .permission fun b d => d ≤ b.mir }
 
 /-- Witness: a bank meets the ratios but not the combined buffer, its leftover CET1 in the third quartile
@@ -109,7 +121,10 @@ def witness : Bank :=
     mir := 4000000 }
 
 theorem collide : Collide withinMir noDividend witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+  ⟨⟨⟨rfl, rfl, rfl⟩, fun e he hs => by
+      have he' : e = stricterRules := List.mem_singleton.mp he
+      subst he'
+      exact Bool.false_ne_true hs⟩,
     Norm.applies_of_no_exceptions rfl (Or.inr rfl),
     ⟨3000000, by decide, by decide⟩⟩
 

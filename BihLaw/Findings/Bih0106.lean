@@ -54,6 +54,9 @@ structure Bank where
   agencyNotified : Bool
   /-- The maximum distributable amount left, KM (Odluka čl. 46 st. 4). -/
   nri : Nat
+  /-- The Agency has prescribed stricter distribution rules for this bank (Odluka čl. 47 st. 4 tač. b; added in
+  the cross-check, MH-327). -/
+  stricterRules : Bool := false
   deriving Repr
 
 /-- Conduct: the cash dividend on ordinary shares paid, KM. -/
@@ -77,6 +80,13 @@ def noDividend : Norm Bank Dividend :=
     scope := fun b => b.meetsRatios = false ∨ b.meetsCombinedBuffer = false
     deontic := .duty fun _ d => d = 0 }
 
+/-- Odluka čl. 47 st. 4 tač. b: where the Agency does not approve the capital conservation plan it may
+take this measure: "b) propisuje za tu banku stroža pravila za raspodjelu od utvrđenih u članu 46. ove odluke."
+Stricter rules replace the distribution permission of čl. 46 for that bank: an exception (added in
+the cross-check, MH-327). -/
+def stricterRules : Exception Bank :=
+  { source := odlukaSource "čl. 47 st. 4 tač. b", holds := fun b => b.stricterRules = true }
+
 /-- Odluka čl. 45 st. 9: "Ako banka ne uspije u potpunosti ispuniti zahtjev iz stava (7) ovog člana,
 primjenjuju se ograničenja raspodjele iz člana 46. st. (2) i (3) ove odluke." čl. 46 st. 2: "Banka koje
 ne ispunjava zahtjev za kombinovani zaštitni sloj dužna je izračunavati najveći raspodjeljivi iznos
@@ -89,10 +99,12 @@ informacije: … d) iznos raspoložive dobiti koju namjerava rasporediti na slje
 dividendi, …"
 
 Conditions encoded: the bank does not meet the combined buffer requirement, has calculated the NRI and
-notified the Agency. Allows: a dividend up to the NRI. -/
+notified the Agency. Allows: a dividend up to the NRI. Exception: stricter rules under čl. 47 st. 4
+tač. b (`stricterRules`). -/
 def withinNri : Norm Bank Dividend :=
   { source := odlukaSource "čl. 45 st. 9, čl. 46 st. 2–4, 8"
     scope := fun b => b.meetsCombinedBuffer = false ∧ b.nriCalculated = true ∧ b.agencyNotified = true
+    exceptions := [stricterRules]
     deontic := .permission fun b d => d ≤ b.nri }
 
 /-- Witness: a bank meets the ratios but not the combined buffer, its leftover CET1 in the third quartile
@@ -103,7 +115,10 @@ def witness : Bank :=
     nri := 4000000 }
 
 theorem collide : Collide withinNri noDividend witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+  ⟨⟨⟨rfl, rfl, rfl⟩, fun e he hs => by
+      have he' : e = stricterRules := List.mem_singleton.mp he
+      subst he'
+      exact Bool.false_ne_true hs⟩,
     Norm.applies_of_no_exceptions rfl (Or.inr rfl),
     ⟨3000000, by decide, by decide⟩⟩
 
