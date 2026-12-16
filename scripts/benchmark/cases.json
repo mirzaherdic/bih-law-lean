@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it.",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md).",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -44,6 +44,27 @@
       "existing": [],
       "expected": "settled", "found_at": "0 KM / 0 KM a year (every purchase up to 6 000 KM)", "certificate": "Settled (specialis), ¬ GenuineConflict",
       "controls": []
+    },
+    {
+      "id": "BIH-0074", "status": "certified", "kind": "permission_conflict", "shape": "permission vs prohibition on two amounts (procurement, lot)",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0074.lean",
+      "existing": ["BihLaw/Findings/Bih0074.lean", "BihLaw/Findings/Bih0074CrossCheck.lean"],
+      "expected": "found", "found_at": "100 000 KM procurement, 0 KM lot (ZJN čl. 61 st. 2 vs Pravilnik čl. 2 st. 2)", "certificate": "GenuineConflictAt (MH-378: permission adapter, exact outcomes)",
+      "controls": ["repaired Pravilnik (threshold on the procurement's value): no clash (verified)", "entry at 0 KM / 100 000 KM breaks lot ≤ total: no situation (checked by hand)", "collision for every lot below 100 000 KM of a procurement of 100 000 KM or more"]
+    },
+    {
+      "id": "BIH-0107", "status": "certified", "kind": "permission_conflict", "shape": "permission with a bound vs a duty with a bound (share of Tier 1)",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0107.lean",
+      "existing": ["BihLaw/Findings/Bih0107.lean", "BihLaw/Findings/Bih0107CrossCheck.lean"],
+      "expected": "found", "found_at": "0 %-weighted entity-government claim, banking book (ZoB čl. 90 st. 1 vs Odluka čl. 14 tač. b)", "certificate": "GenuineConflictAt (MH-378: permission adapter, bounds)",
+      "controls": ["repaired Odluka (čl. 14 without tač. b): no clash (verified)", "trading-book exception (čl. 90 st. 3): no conflict at the point", "Odluka's own 25 % limit and 300 % aggregate: compatible (verified within the schedule)"]
+    },
+    {
+      "id": "BIH-0045", "status": "certified", "kind": "permission_conflict", "shape": "permission vs time limits on two day counts (delivery, adoption)",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0045.lean",
+      "existing": ["BihLaw/Findings/Bih0045.lean", "BihLaw/Findings/Bih0045CrossCheck.lean"],
+      "expected": "found", "found_at": "31 days after delivery, 366 after adoption (Zakon čl. 83 st. 4 vs Pravilnik čl. 13 st. 2)", "certificate": "GenuineConflictAt (MH-378: permission adapter, limitation as an exception)",
+      "controls": ["repaired Pravilnik (one year from receipt): no clash (verified)", "entry at 31 / 0 days breaks delivery after adoption, its cell holds real cases (31 / 31 days)", "limitation of čl. 83 st. 5: no conflict after a year from delivery"]
     }
   ]
 }
