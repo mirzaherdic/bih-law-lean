@@ -79,7 +79,9 @@ structure Situation where
   extensionRequested : Bool
   /-- The tenderer agreed to extend and notified the authority in writing (ZJN čl. 60 st. 4). -/
   agreedInWriting : Bool
-  /-- The tenderer extended its tender guarantee (ZJN čl. 60 st. 3, 4). -/
+  /-- The tenderer extended its tender guarantee, or none was required (ZJN čl. 60 st. 3, 4; čl. 61
+  st. 2). Read so after the cross-check (MH-410): st. 3 removes only a tender whose required guarantee
+  was not extended. -/
   guaranteeExtended : Bool
   /-- The last day of the original period of validity (ZJN čl. 60 st. 1). -/
   validUntil : Nat
