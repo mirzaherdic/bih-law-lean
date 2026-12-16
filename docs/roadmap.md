@@ -29,7 +29,8 @@ is the plan those sessions follow.
    implementing bylaws, and runs as these issues:
    1. *Ingest <domain>*: acts into `corpus/`, `corpus/INDEX.md` updated, and the cross-reference linter run on
       them (`python3 scripts/lint/run.py`, `docs/method.md` "Mechanical errors"), its new entries committed.
-   2. *Extract norms <domain>*: `norms.jsonl` per act.
+   2. *Extract norms <domain>*: `norms.jsonl` per act, every paragraph and list item linked to a norm or a review
+      record (`python3 scripts/corpus/coverage.py`, `corpus/README.md` "Coverage by paragraph and list item").
    3. *Find candidates <domain>*: within each act, act vs its bylaws, act vs its
       amendments, entity vs state where the state law binds. Candidates into `findings.json`.
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay

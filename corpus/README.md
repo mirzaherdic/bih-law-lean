@@ -258,3 +258,36 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
+
+## Coverage by paragraph and list item (MH-345)
+
+One norm per article does not show that the article's other paragraphs and list items were read.
+`python3 scripts/corpus/coverage.py [ACT_DIR …]` (read-only; `--summary`, `--json`, `--limit N`) splits each numbered
+article into units keyed as norms cite them (`čl. 12 st. 2`, `čl. 12 st. 2 tač. b`, `čl. 12 tač. b` in an article of
+one paragraph; `čl. 12@2` for a second article printed with the same number; `čl. 12 ¶3` for a paragraph no `st.`
+reaches: unnumbered among numbered ones, or repeating an earlier printed number). Lists printed "1.", with dashes, in
+Cyrillic letters or irregularly have no `tač.` form, so their paragraph is the smallest unit. A norm is linked to the
+unit its `article` names and to each unit its verbatim `quote` copies (12 characters or more); a norm on the article or
+paragraph alone is never taken as coverage of the units inside it. Each paragraph and item is `linked`, `reviewed`
+(a review record covers it), `unread` (no norm on it or around it: in an act with `norms_partial`, reported as partial)
+or `ambiguous` (only a unit around it has a norm, or a list without `tač.` form has fewer norms than items). Deleted
+provisions and entries that are not numbered articles are left out. The report never fails; `--check` fails only on an
+invalid review record (run by the corpus tests).
+
+Review records go in `coverage.jsonl` next to `norms.jsonl`, one per line, only after the provision was read:
+
+```json
+{"provision": "čl. 53 st. 3", "status": "covered", "norms": ["state/zakon-o-javnim-nabavkama#cl-53-3"],
+ "note": "Read in MH-345: items a) to s): the action lists all eighteen …", "issue": "MH-345"}
+{"provision": "čl. 12 st. 3", "status": "no_norm", "note": "Read: only names the annex the form is printed in", "issue": "MH-…"}
+```
+
+- `covered`: the named norms (ids in this act's norms.jsonl, on the same article) carry the unit and the units inside it,
+  e.g. a norm on the paragraph whose `action` lists every item, or whose `conditions` hold every item of a list of
+  conditions. Write it only when each item is really in the norm; otherwise add the missing norms.
+- `no_norm`: the unit states nothing to extract (a lead-in "… sadrži:" whose items have their own norms, a heading-like
+  sentence); `note` says why. A `no_norm` record on a unit a norm is linked to is invalid.
+- `provision` is a key the report prints; after re-ingesting an act, run `--check` and fix keys that no longer exist.
+
+A session that extracts norms runs the report on its acts and leaves no `unread` unit and no `ambiguous` unit without a
+norm or a record. Acts extracted before MH-345 are remediated gradually (`documentation/coverage/`).

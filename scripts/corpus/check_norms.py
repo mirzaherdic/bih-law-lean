@@ -50,29 +50,40 @@ def strip_quotes(text: str) -> str:
     return text.strip().lstrip("„“\"").rstrip("“”\"")
 
 
-def paragraph(paragraphs: list[str], st: str) -> str | None:
-    """Paragraph "(P)"; else one printed "P. Title" (BiH Constitution, MH-63); else, in an article
-    with no numbered paragraph, the P-th paragraph (RS, MH-60)."""
-    for p in paragraphs:
+def paragraph_index(paragraphs: list[str], st: str) -> int | None:
+    """Position of paragraph "(P)"; else of one printed "P. Title" (BiH Constitution, MH-63); else, in an
+    article with no numbered paragraph, P - 1 (RS, MH-60). Used by coverage.py too (MH-345)."""
+    for i, p in enumerate(paragraphs):
         if re.match(rf"[„“\"]?\({st}\)", p):
-            return p
+            return i
     if any(re.match(r"[„“\"]?\(\d+\)", p) for p in paragraphs):
         return None
-    for p in paragraphs:
+    for i, p in enumerate(paragraphs):
         if re.match(rf"{st}\.(\s|$)", p):
-            return p
+            return i
     if 1 <= int(st) <= len(paragraphs):
-        return paragraphs[int(st) - 1]
+        return int(st) - 1
     return None
 
 
-def list_item(text: str, t: str) -> str | None:
+def paragraph(paragraphs: list[str], st: str) -> str | None:
+    """The paragraph a norm's "st. P" names (paragraph_index)."""
+    i = paragraph_index(paragraphs, st)
+    return None if i is None else paragraphs[i]
+
+
+def list_item_match(text: str, t: str) -> re.Match | None:
     """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237); lettered
     items "d)" run to the next lettered item (constitutions, MH-63)."""
     nxt = r"[a-z]" if t.isalpha() else r"\d+"
     match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
     if not match:
         match = re.search(rf"\n\({t}\)(.*?)(?=\n\(\d+\)|\Z)", text, re.S)
+    return match
+
+
+def list_item(text: str, t: str) -> str | None:
+    match = list_item_match(text, t)
     return match.group(0) if match else None
 
 
