@@ -7,10 +7,10 @@
   "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
   "id": "zjn-93",
   "module": "Zjn93",
-  "title": "ZJN čl. 93 st. 7–8: which part of the URŽ decides an appeal, by the value of the procurement",
+  "title": "ZJN čl. 93 st. 7–8: which part of the URŽ decides an appeal, by the value of the procurement and the category of the contracting authority",
   "situation": {
     "name": "Appeal",
-    "doc": "An appeal to the URŽ in a procurement whose contracting authority is not an institution of BiH or Brčko District nor another contracting authority of BiH or Brčko District (see 'outside'), by the value of the procurement."
+    "doc": "An appeal to the URŽ in a public procurement procedure, by the value of the procurement and by whether the contracting authority is an institution of BiH or of Brčko District, or another contracting authority of BiH or of Brčko District (st. 7)."
   },
   "measures": [
     {
@@ -58,7 +58,20 @@
         ]
       ],
       "out": "sarajevo",
-      "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+      "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM",
+      "or": [
+        {
+          "given": [
+            [
+              "stateOrBrcko",
+              true,
+              "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH"
+            ]
+          ],
+          "when": [],
+          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM, kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH."
+        }
+      ]
     },
     {
       "cite": "čl. 93 st. 8",
@@ -71,25 +84,29 @@
         ]
       ],
       "out": "filijala",
-      "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+      "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM.",
+      "unless": [
+        {
+          "field": "stateOrBrcko",
+          "is": true,
+          "cite": "čl. 93 st. 7",
+          "words": "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH",
+          "reading": "the second clause of st. 7 is read as an exception to st. 8: it gives the URŽ in Sarajevo 'sve nabavke' (all procurements, whatever their value) of these authorities, so the value split of st. 8 is read for the other contracting authorities only; st. 8 sentence 2 ('prema entitetskom sjedištu ugovornog organa') points the same way. Read the other way (st. 8 for every value up to 800.000,00 KM), the two paragraphs name two bodies for one appeal: the noexc variant shows that collision."
+        }
+      ]
     }
   ],
   "readings": [
     "Measure in whole KM, as written; 'do 800.000,00 KM' inclusive, 'u iznosu većem od 800.000,00 KM' strict.",
-    "The outcome is the body competent to decide; two different bodies for one appeal is a clash (Outcomes.exact). A finding of this shape would be kind competence (candidate only)."
+    "The outcome is the body competent to decide; two different bodies for one appeal is a clash (Outcomes.exact). A finding of this shape would be kind competence (candidate only).",
+    "The feature 'stateOrBrcko' is one yes/no flag for the whole list of st. 7 ('institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH'): every item has the same outcome. Which authorities are 'drugi ugovorni organi Bosne i Hercegovine' (čl. 4) is not decided here."
   ],
   "outside": [
-    {
-      "article": "čl. 93 st. 7",
-      "quote": "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH.",
-      "status": "unsupported",
-      "why": "a category of contracting authority, not a measure; where it meets st. 8 (such an authority, value up to 800.000,00 KM) the grid cannot look, so that case is not searched and gets no result (it reads as an exception to st. 8, which a hand formalization would have to show)"
-    },
     {
       "article": "čl. 93 st. 8",
       "quote": "Nadležnost filijale određuje se prema entitetskom sjedištu ugovornog organa.",
       "status": "unsupported",
-      "why": "chooses between the two branches by the authority's entity seat, a category; the schedule treats the branches as one outcome"
+      "why": "chooses between the two branches by the authority's entity seat, a category the schedule could take, but the act does not say which seat goes to which branch, so the schedule treats the branches as one outcome"
     }
   ],
   "variants": [
@@ -110,7 +127,20 @@
             ]
           ],
           "out": "sarajevo",
-          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM",
+          "or": [
+            {
+              "given": [
+                [
+                  "stateOrBrcko",
+                  true,
+                  "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH"
+                ]
+              ],
+              "when": [],
+              "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM, kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH."
+            }
+          ]
         },
         {
           "cite": "čl. 93 st. 8",
@@ -123,7 +153,16 @@
             ]
           ],
           "out": "filijala",
-          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM.",
+          "unless": [
+            {
+              "field": "stateOrBrcko",
+              "is": true,
+              "cite": "čl. 93 st. 7",
+              "words": "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH",
+              "reading": "the second clause of st. 7 is read as an exception to st. 8: it gives the URŽ in Sarajevo 'sve nabavke' (all procurements, whatever their value) of these authorities, so the value split of st. 8 is read for the other contracting authorities only; st. 8 sentence 2 ('prema entitetskom sjedištu ugovornog organa') points the same way. Read the other way (st. 8 for every value up to 800.000,00 KM), the two paragraphs name two bodies for one appeal: the noexc variant shows that collision."
+            }
+          ]
         }
       ]
     },
@@ -143,7 +182,20 @@
             ]
           ],
           "out": "sarajevo",
-          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM",
+          "or": [
+            {
+              "given": [
+                [
+                  "stateOrBrcko",
+                  true,
+                  "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH"
+                ]
+              ],
+              "when": [],
+              "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM, kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH."
+            }
+          ]
         },
         {
           "cite": "čl. 93 st. 8",
@@ -157,10 +209,30 @@
           ],
           "out": "filijala",
           "altered": "control: 'do' replaced by 'manje od'",
-          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM.",
+          "unless": [
+            {
+              "field": "stateOrBrcko",
+              "is": true,
+              "cite": "čl. 93 st. 7",
+              "words": "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH",
+              "reading": "the second clause of st. 7 is read as an exception to st. 8: it gives the URŽ in Sarajevo 'sve nabavke' (all procurements, whatever their value) of these authorities, so the value split of st. 8 is read for the other contracting authorities only; st. 8 sentence 2 ('prema entitetskom sjedištu ugovornog organa') points the same way. Read the other way (st. 8 for every value up to 800.000,00 KM), the two paragraphs name two bodies for one appeal: the noexc variant shows that collision."
+            }
+          ]
         }
       ]
     }
   ],
-  "known": []
+  "known": [],
+  "features": [
+    {
+      "field": "stateOrBrcko",
+      "kind": "bool",
+      "name": "ugovorni organ je institucija Bosne i Hercegovine ili Brčko Distrikta BiH, ili drugi ugovorni organ Bosne i Hercegovine ili Brčko Distrikta BiH",
+      "evidence": {
+        "article": "čl. 93 st. 7",
+        "quote": "institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH"
+      }
+    }
+  ]
 }

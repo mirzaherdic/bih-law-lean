@@ -1,4 +1,4 @@
-"""Tests of the MH-355 discovery pilot (no Lean needed: the answers are read from answers.json, and
+"""Tests of the MH-355/MH-374 discovery pilot (no Lean needed: the answers are read from answers.json, and
 `lake build` checks them as theorems)."""
 import copy
 import json
@@ -69,6 +69,52 @@ class Evidence(unittest.TestCase):
         s["outside"][0]["article"] = "čl. 93 st. 40"
         self.assertTrue(any("not found" in p for p in run.validate(s)))
 
+    def test_feature_words_must_be_in_the_quote(self):
+        s = copy.deepcopy(schedule("zjn-108"))
+        rule(s, "čl. 108 st. 5")["given"][0][2] = "nije poznata u trenutku donošenja odluke"
+        self.assertTrue(any("words for unknown" in p for p in run.validate(s)))
+
+    def test_undeclared_feature_or_value_fails(self):
+        s = copy.deepcopy(schedule("zjn-87"))
+        rule(s, "čl. 87 st. 2")["given"][0][1] = "usluge"
+        self.assertTrue(any("not a value of feature subject" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-108"))
+        rule(s, "čl. 108 st. 5")["given"][0][0] = "published"
+        self.assertTrue(any("undeclared feature published" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-108"))
+        rule(s, "čl. 108 st. 5")["given"][0][1] = 1  # a feature is never a number
+        self.assertTrue(any("not a value of feature unknown" in p for p in run.validate(s)))
+
+    def test_feature_quote_and_label_checked(self):
+        s = copy.deepcopy(schedule("zjn-93"))
+        s["features"][0]["evidence"]["quote"] = "institucija entiteta"
+        self.assertTrue(any("feature stateOrBrcko: quote" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-87"))
+        s["features"][0]["values"][1]["label"] = "radove"
+        self.assertTrue(any("label 'radove'" in p for p in run.validate(s)))
+
+    def test_feature_is_not_a_measure(self):
+        s = copy.deepcopy(schedule("zjn-108"))
+        s["features"][0]["field"] = "value"
+        self.assertTrue(any("new lower-case identifier" in p for p in run.validate(s)))
+
+    def test_exception_needs_words_and_reading(self):
+        s = copy.deepcopy(schedule("zjn-93"))
+        rule(s, "čl. 93 st. 8")["unless"][0]["words"] = "osim institucija Bosne i Hercegovine"
+        self.assertTrue(any("exception čl. 93 st. 7 are not verbatim" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("zjn-93"))
+        rule(s, "čl. 93 st. 8")["unless"][0]["reading"] = ""
+        self.assertTrue(any("reading that makes it one" in p for p in run.validate(s)))
+
+    def test_alternative_evidence_checked(self):
+        s = copy.deepcopy(schedule("zjn-87"))
+        rule(s, "čl. 87 st. 2")["or"][0]["when"][0][2] = 70000
+        self.assertTrue(any("threshold 70000" in p for p in run.validate(s)))
+
+    def test_assignments(self):
+        self.assertEqual(run.assignments(schedule("zjn-108")), [(False,), (True,)])
+        self.assertEqual(run.assignments(schedule("zjn-87")), [("robaIliUsluge",), ("radovi",)])
+
     def test_endpoint_words(self):
         cases = {"do": "le", "od": "ge", "manja od iznosa od": "lt", "jednaka ili manja od iznosa od": "le",
                  "u iznosu većem od": "gt", "jednaka ili veća od": "ge", "nije jednaka ili veća od": "lt",
@@ -95,6 +141,35 @@ class Answers(unittest.TestCase):
         k = self.by_id["zjn-108"]["known"][0]
         self.assertEqual((k["finding"], k["found"], k["verdict"]), ("BIH-0075", True, "genuine"))
 
+    def test_feature_only_overlap_found_without_the_exception(self):
+        """st. 5 has no threshold: its collisions with st. 1 exist only through the feature (noexc)."""
+        v = self.variant("zjn-108", "noexc")
+        pairs = {tuple(c["pair"]): c for c in v["collisions"]}
+        c = pairs[("čl. 108 st. 1 tač. a", "čl. 108 st. 5")]
+        self.assertEqual((c["witness"]["features"], c["witness"]["point"]), ({"unknown": True}, [0]))
+        self.assertEqual(len([p for p in pairs if "čl. 108 st. 5" in p]), 7)
+
+    def test_exception_repairs_it(self):
+        text = self.variant("zjn-108", "text")
+        self.assertEqual([c["pair"] for c in text["collisions"]], [["čl. 108 st. 1 tač. f", "čl. 108 st. 1 tač. g"]])
+        self.assertEqual(len(self.by_id["zjn-108"]["removed_by_exceptions"]), 7)
+        self.assertEqual(self.variant("zjn-108", "text")["gaps"], "none")
+
+    def test_category_clause_of_93(self):
+        self.assertEqual(self.variant("zjn-93", "text")["overlaps"], "none")
+        v = self.variant("zjn-93", "noexc")
+        self.assertEqual([(c["pair"], c["witness"]["features"], c["verdict"]) for c in v["collisions"]],
+                         [(["čl. 93 st. 7", "čl. 93 st. 8"], {"stateOrBrcko": True}, "genuine")])
+
+    def test_works_settled_for_every_subject(self):
+        v = self.variant("zjn-87", "text")
+        self.assertEqual([(c["pair"], c["verdict"]) for c in v["collisions"]], [(["čl. 87 st. 2", "čl. 87 st. 3"], "settled")])
+        incl = self.answers["zjn-87"]["text"]["incl"]["c87_3 c87_2"]
+        self.assertEqual([r["result"] for r in incl], ["none", "none"])
+
+    def test_no_new_candidates(self):
+        self.assertEqual([c["pair"] for c in self.cands if c["new"]], [])
+
     def test_repaired_control_clean(self):
         v = self.variant("zjn-108", "repaired")
         self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
@@ -105,7 +180,8 @@ class Answers(unittest.TestCase):
 
     def test_broken_control_gap(self):
         v = self.variant("zjn-93", "broken")
-        self.assertEqual((v["gaps"], v["gap_points"]), ("found", [[800000]]))
+        self.assertEqual((v["gaps"], [(g["features"], g["point"]) for g in v["gap_points"]]),
+                         ("found", [({"stateOrBrcko": False}, [800000])]))
 
     def test_constraint_check(self):
         s = schedule("zjn-87")
@@ -149,12 +225,17 @@ class TamperedAnswers(unittest.TestCase):
 
     def test_hidden_overlap_does_not_compile(self):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
-        answers["zjn-108"]["text"]["overlaps"] = {"result": "none"}
+        answers["zjn-108"]["text"]["overlaps"][0] = {"result": "none"}
+        self.assertFalse(self.compiles(answers))
+
+    def test_hidden_feature_only_overlap_does_not_compile(self):
+        answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
+        answers["zjn-108"]["noexc"]["overlaps"][1] = {"result": "none"}
         self.assertFalse(self.compiles(answers))
 
     def test_invented_gap_does_not_compile(self):
         answers = json.loads(run.ANSWERS.read_text(encoding="utf8"))
-        answers["zjn-108"]["repaired"]["gaps"] = {"result": "found", "points": [[9000000]]}
+        answers["zjn-108"]["repaired"]["gaps"][0] = {"result": "found", "points": [[9000000]]}
         self.assertFalse(self.compiles(answers))
 
 

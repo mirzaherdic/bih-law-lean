@@ -208,3 +208,14 @@ turns evidence-linked JSON schedules into generated modules (`BihLaw/Discovery/Z
 answers are `decide` theorems. On three ZJN schedules: BIH-0075 found and carried to `GenuineConflictAt`, BIH-0084
 found and `Settled`, čl. 93 st. 7–8 free of overlaps and gaps, controls behave; no new candidate. Report and decision:
 `documentation/discovery/mh-355.md`.
+
+### Finite features (MH-374)
+
+Yes/no flags and small categories enter as fields of a finite type `F`, never as measures: `FRule` (a rule whose
+conditions are alternatives, each a test on `F` and a threshold condition), `FSchedule.at f` (the threshold schedule
+under one assignment), and over an `Enumeration F` the answers hold for every assignment and value
+(`FSchedule.consistent_of_none`, `complete_of_none`, `unreachable_of_none'`, `implies_of_none'`; every `found` entry
+real: `collide_of_found'`, `gap_of_found'`). `fnorm` is a BiH duty whose exceptions written elsewhere are feature tests
+(`fnorm_applies_iff`, `fcollide_iff`, `apart_of_none`, `fmoreSpecific`). The fictional control is
+`BihLaw/Discovery/FeatureDemo.lean`. Re-run on the three ZJN schedules with čl. 108 st. 5, the authority category of
+čl. 93 st. 7 and works in čl. 87 st. 2: no new candidate (`documentation/discovery/mh-374.md`).
