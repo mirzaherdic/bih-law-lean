@@ -17,9 +17,15 @@ uprava za geodetske i imovinsko-pravne poslove, rgurs.org, 'Propisi → Zakoni')
 dopunama': the pages of 6/12, 110/16, 62/18 and 90/23 that hold the law and the three amending laws, with their ukazi.
 
   zakon-o-premjeru-i-katastru-republike-srpske   Zakon o premjeru i katastru Republike Srpske 6/12, 110/16, 62/18, 90/23.
+  zakon-o-premjeru-i-katastru-nepokretnosti      Zakon o premjeru i katastru nepokretnosti 34/06, 110/08, 15/10 (MH-403),
+                                                 the older law that 6/12 čl. 189 and 198 keep for the cadastre of real
+                                                 property it established, built the same way: the Assembly's adopted text of
+                                                 34/06 (.doc) and its pages for 110/08 and 15/10 (HTML), checked against the
+                                                 gazette pages rgurs.org posts in one PDF, set in old YU fonts (Cyrillic on
+                                                 ASCII code points, decoded by yu_font.py; gazette page option "decode").
 
 --offline uses the originals already in the act's raw/ folder. --compare prints every word difference between the
-Assembly's text and the gazette page, including the extraction artefacts the check ignores.
+Assembly's text and the gazette page, including the extraction artefacts the check ignores. --only SLUG builds one act.
 """
 import argparse
 import ssl
@@ -369,13 +375,242 @@ ACTS = [
 ]
 
 
+# "84_1. Закон о премјеру и катастру непокретности са измјенама и допунама.pdf": the gazette pages of 34/06, 110/08 and
+# 15/10 (MH-403), set in old YU fonts (Cyrillic letters drawn on ASCII code points), read through yu_font.decode
+GAZETTE_URL_2006 = (RUGIPP + "84_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BF%D1%80%D0%B5%D0%BC%D1%98%D0%B5%D1%80"
+                    "%D1%83%20%D0%B8%20%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D1%83%20%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA"
+                    "%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0"
+                    "%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf")
+GAZETTE_FILE_2006 = "RUGIPP_Zakon_o_premjeru_i_katastru_nepokretnosti_sa_izmjenama.pdf"
+ADOPTED = "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/"
+
+
+def page_2006(start: str, end: str, **more) -> dict:
+    return dict({"url": GAZETTE_URL_2006, "file": GAZETTE_FILE_2006, "start": start, "end": end, "decode": "yu_font"},
+                **more)
+
+
+# (article, adopted text, gazette text): the Assembly's adopted text of 34/06 differs from the gazette page in these words
+# (applied before the paragraph and item numbers are taken from the gazette; a title printed after an article's text is
+# fixed under that article); the text follows the gazette.
+RS_GAZETTE_34_06 = [
+    ("čl. 3", "radi provođenja promjene", "radi sprovođenja promjene"),
+    ("čl. 6", "utvrđivanja i provođenja promjene", "utvrđivanja i sprovođenja promjene"),
+    ("čl. 6", "dužnosti provesti u", "dužnosti sprovesti u"),
+    ("čl. 8", "provođenje promjena na održavanju", "sprovođenje promjena na održavanju"),
+    ("čl. 8", "imenovanja, praćenje rada", "imenovanje, praćenje rada"),
+    ("čl. 8", "provođenje upravnog i stručnog", "sprovođenje upravnog i stručnog"),
+    ("čl. 8", "stručni nadzor provođenja", "stručni nadzor sprovođenja"),
+    ("čl. 9", "druge geodetske radova", "druge geodetske radove"),
+    ("čl. 10", "može provesti reviziju", "može sprovesti reviziju"),
+    ("čl. 17", "izrada katastarskog operata", "izradu katastarskog operata"),
+    ("čl. 19", "listova provodi komisija", "listova sprovodi komisija"),
+    ("čl. 22", "predaju na provođenje", "predaju na sprovođenje"),
+    ("čl. 23", "izvrši provođenje promjene i donese rješenje o provedenoj", "izvrši sprovođenje promjene i donese rješenje o sprovedenoj"),
+    ("čl. 23", "se može provesti naknadno", "se može sprovesti naknadno"),
+    ("čl. 25", "nadležnom organu na provođenje", "nadležnom organu na sprovođenje"),
+    ("čl. 25", "uređaja provode se po", "uređaja sprovode se po"),
+    ("čl. 28", "iz člana 9. stav (2) i (3)", "iz člana 9. st. (2) i (3)"),
+    ("čl. 31", "obliku čuva se u posebno obezbjeđenim", "obliku čuvaju se u posebno obezbijeđenim"),
+    ("čl. 31", "sistema provode se", "sistema sprovode se"),
+    ("čl. 37", "Oblik, veličinu, sadržaj", "Oblik, veličina, sadržaj"),
+    ("čl. 42", "izreći mjere i to:", "izreći mjere:"),
+    ("čl. 43", "podataka na provođenje", "podataka na sprovođenje"),
+    ("čl. 48", "pomjeranju ili izmiještanju", "pomjeranju ili izmještanju"),
+    ("čl. 48", "iz stava (1), tačke 1.-8. i tačke 13.", "iz stava (1) t. 1-8. i tačke 13."),
+    ("čl. 48", "iz stava (1), tačka 9. i 13.", "iz stava (1) t. 9. i 13."),
+    ("čl. 49", "godinu dana donijeti podzakonske akte za provođenje", "godinu dana donijeti podzakonske akte za sprovođenje"),
+    ("čl. 49", "60 dana donijeti podzakonske akte za provođenje", "60 dana donijeti podzakonske akte za sprovođenje"),
+    ("čl. 49", "koje vodi ovlašćeni geodeta i", "koje vodi ovlašćeni geodeta."),
+    ("čl. 50", "prestaju da važe 31.12.2008.godine.", "prestaju da važe 31. decembra 2008. godine."),
+    ("čl. 51", "(\"Službeni glasnik Republike Srpske\", broj 55/03, 46/04, 67/05) i odredbe člana 6. i 7.",
+     "(“Službeni glasnik Republike Srpske”, br. 55/03, 46/04 i 67/05) i odredbe čl. 6. i 7."),
+    ("čl. 51", "zemljišta (\"Službeni glasnik Republike Srpske\", broj 19/96)", "zemljišta (“Službeni glasnik Republike Srpske”, broj 19/96)"),
+]
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 34/06 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words) found these differences, which the word comparison let through; the text
+# follows the gazette.
+RS_STRICT_34_06 = [
+    ("čl. 1", "Osnovni geodetski radovi,", "osnovni geodetski radovi,"),
+    ("čl. 1", "Premjer,", "premjer,"),
+    ("čl. 1", "Katastarski premjer,", "katastarski premjer,"),
+    ("čl. 1", "Uspostava i održavanje katastra nepokretnosti,", "uspostava i održavanje katastra nepokretnosti,"),
+    ("čl. 1", "Uspostava i održavanje geodetskog", "uspostava i održavanje geodetskog"),
+    ("čl. 1", "Uspostava i održavanje katastra komunalnih", "uspostava i održavanje katastra komunalnih"),
+    ("čl. 2", "povezanih katastarskih opština", "povezanih katastarskih opština."),
+    ("čl. 13", "Područna jedinica Uprave odnosno", "Područna jedinica Uprave, odnosno"),
+    ("čl. 16", "površinama i katastarskim prihodom.", "površinama i katastarskim prihodom,"),
+    ("čl. 19", "na javni uvid, korisnik nepokretnosti ne uloži prigovor u", "na javni uvid korisnik nepokretnosti ne uloži prigovor, u"),
+    ("čl. 20", "prigovor opravdan izvršiće", "prigovor opravdan, izvršiće"),
+    ("čl. 20", "prigovor ne uvaži izdaće", "prigovor ne uvaži, izdaće"),
+    ("čl. 22", "u \"Službenom glasniku Republike Srpske\", kojim", "u “Službenom glasniku Republike Srpske”, kojim"),
+    ("čl. 22", "dijelovima zgrada i korisniku nepokretnosti,", "dijelovima zgrada i korisniku nepokretnosti."),
+    ("čl. 27", "iz člana 26, stav (1)", "iz člana 26. stav (1)"),
+    ("čl. 29", "iz člana 26. stav (1), tačka 1.", "iz člana 26. stav (1) tačka 1."),
+    ("čl. 38", "prijavu poreskoj upravi", "prijavu Poreskoj upravi"),
+    ("čl. 46", "održavanja katastra komunalnih uređaja,", "održavanja katastra komunalnih uređaja."),
+    ("čl. 47", "stav (4) ovog zakona. vrši Uprava.", "stav (4) ovog zakona vrši Uprava."),
+    ("čl. 48", "(član 24. stav (3),", "(član 24. stav (3)),"),
+    ("čl. 48", "za prekršaj iz stava (1) ovog člana,", "za prekršaj iz stava (1) ovog člana."),
+    ("čl. 48", "i tačke 13. ovog člana,", "i tačke 13. ovog člana."),
+    ("čl. 48", "t. 9. i 13. ovog člana,", "t. 9. i 13. ovog člana."),
+    ("čl. 42", "pismena opomena", "pismena opomena,"),
+    ("čl. 49", "i kartografsku projekciju,", "i kartografsku projekciju."),
+    ("čl. 49", "utvrđivanja odgovornosti ovlašćenog geodete.", "utvrđivanja odgovornosti ovlašćenog geodete,"),
+    ("čl. 50", "člana 45. stav (1) ovog zakona,", "člana 45. stav (1) ovog zakona."),
+    # marks the comparison does not read, written as the gazette prints them: its quotation marks, and 'NJ' for the
+    # .doc's 'Nj' in the title of Glava X (printed after čl. 44)
+    ("čl. 35", "oznakom \"OVLAŠĆENI GEODETA\".", "oznakom “OVLAŠĆENI GEODETA”."),
+    ("čl. 52", "u \"Službenom glasniku Republike Srpske\".", "u “Službenom glasniku Republike Srpske”."),
+    ("čl. 44", "GEODETSKE RADNjE", "GEODETSKE RADNJE"),
+]
+NOTES_2006 = [
+    "Not an official consolidated text: none was found on an official site (the act lists below show none; the gazette's "
+    "e-RP database is paid). The text is the Zakon o premjeru i katastru nepokretnosti as published in Službeni glasnik "
+    "Republike Srpske 34/06 (19 April 2006, pp. 14–22; adopted by the National Assembly on 30 and 31 March 2006, Broj: "
+    "01-337/06; the Council of Peoples confirmed on 12 April 2006 that no vital national interest was threatened; ukaz "
+    "01-020-180/06 of 13 April 2006; in force on the eighth day after publication, čl. 52), with two amending laws applied "
+    "by hand (MH-403), as recorded edit by edit in scripts/corpus/amendments/rs-zakon-o-premjeru-i-katastru-nepokretnosti.json "
+    "and rebuilt by scripts/corpus/rs_cadastre.py: the Zakon o izmjenama i dopunama Zakona o premjeru i katastru "
+    "nepokretnosti 110/08 (26 November 2008, pp. 23–24; adopted 4 November 2008, Broj: 01-1741/08; Council of Peoples 17 "
+    "November 2008; ukaz 01-020-1454/08; 11 articles; in force on the eighth day after publication, its čl. 11) and the "
+    "Zakon o dopunama Zakona o premjeru i katastru nepokretnosti 15/10 (26 February 2010, pp. 20–21; adopted 23 September "
+    "2009, Broj: 01-1352/09; the Council for the Protection of Vital Interest of the Constitutional Court found no breach, "
+    "UV-4/09 of 26 January 2010; ukaz 01-020-152/10; 3 articles; in force on the eighth day after publication, its čl. 3). "
+    "110/08 čl. 10 (bylaws to be aligned within 60 days) is not part of the law's text.",
+    "Which part still applies. The Zakon o premjeru i katastru Republike Srpske (6/12; corpus/rs/zakon-o-premjeru-i-katastru-"
+    "republike-srpske) repealed this law on entering into force (the eighth day after 26 January 2012), 'osim odredaba tih "
+    "zakona koje se odnose na korišćenje i održavanje evidencija iz člana 189. ovog zakona' (čl. 198). Among those registers "
+    "čl. 189 names the 'katastar nepokretnosti sa utvrđenim korisnikom uspostavljeni na osnovu premjera u Gaus-Krigerovoj "
+    "projekciji u skladu sa odredbama Zakona o premjeru i katastru nepokretnosti (… br. 34/06, 110/08 i 15/10)', to be used "
+    "and maintained until the cadastre of real property is established; in each cadastral municipality (or part) it ceases "
+    "on the day the cadastre of real property begins to apply there (čl. 187). So the provisions of this law on the use and "
+    "maintenance of the cadastre of real property it established (such as its content, čl. 16, and its "
+    "maintenance by cadastral survey, čl. 23; the cadastre of utility installations, čl. 24 and 25, is not among the "
+    "registers of čl. 189) still apply in the cadastral municipalities where the new "
+    "cadastre is not yet established; which article is such a provision is a matter of reading, not marked here. In "
+    "addition, a procedure of establishing the cadastre of real property begun and not finished when 6/12 entered into force "
+    "'završiće se prema odredbama Zakona o premjeru i katastru nepokretnosti (… br. 34/06, 110/08 i 15/10)' (6/12 čl. 185 st. "
+    "1); 62/18 inserted čl. 185a (such procedures to be finished under the new law), which the Constitutional Court annulled "
+    "(U-74/18, 95/19), so čl. 185 st. 1 stands. This law itself repealed the earlier Zakon o premjeru i katastru "
+    "nepokretnosti (55/03, 46/04, 67/05) and čl. 6 and 7 of the Zakon o održavanju premjera i katastra zemljišta (19/96) "
+    "(čl. 51).",
+    "Amendments and decisions: the act lists of Službeni glasnik Republike Srpske 2006–2011 (gazette_toc.py --match "
+    "'PREMJERU I KATASTRU' --match 'PREMERU I KATASTRU' --match 'ODRZAVANJU PREMJERA' --match 'ODRZAVANJU PREMERA', read "
+    "2026-12-16, MH-403; 743 issues) list this law (34/06, with the National Assembly's Zaključak on its draft), 110/08 and "
+    "15/10 (with, in 15/10, the Zakon o izmjenama i dopunama Zakona o održavanju premera i katastra zemljišta), and no other "
+    "act amending it and no consolidated text; issues whose page lists no act were not checked: 2006/048, 055, 080, 089, "
+    "096, 114, 2007/021, 025, 033, 2008/050, 058, 082, 109, 119, 2010/045, 048, 051, 130. The lists of 2011–2026 (read for "
+    "MH-391 with --match 'PREMJERU I KATASTRU') show no act on this law either (6/12 repealed it in part). The National "
+    "Assembly's list of adopted laws ('premjeru i katastru') shows 34/06, 110/08 and 15/10, and the earlier law of the same "
+    "title (55/03, 46/04, 67/05). The lists name decisions of the Constitutional Court by number only; 15/10 čl. 1 cites the "
+    "law as '34/06 i 110/08' and 6/12 čl. 185, 189 and 198 as '34/06, 110/08 i 15/10', naming no decision.",
+    "Sources. The words are the National Assembly's adopted Latin text: 34/06 as a legacy .doc in a ZIP "
+    "(narodnaskupstinars.net, 'Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip'); 110/08 and 15/10 printed on their pages "
+    "of the Assembly's list (HTML, no file). Each was checked against the gazette pages that the Republic Administration for "
+    "Geodetic and Property Affairs of RS posts as one PDF under 'Propisi → Zakoni' (rgurs.org, '84_1. Закон о премјеру и "
+    "катастру непокретности са измјенама и допунама.pdf', 13 pages: 34/06 pp. 14–22, 110/08 pp. 23–24, 15/10 pp. 20–21, "
+    "with their ukazi). Their text layer is set in old YU fonts ('CirTimes New Roman', 'YUTimesNewRoman') that draw "
+    "Cyrillic letters on ASCII code points (the outlines of the embedded font draw н, б, д, г, њ for n, b, d, g, w): the "
+    "gazette prints the law in Cyrillic. scripts/corpus/yu_font.py decodes the code points to the Latin letters they "
+    "transliterate (in the whole PDF: '~' č 299×, '`' ž 239×, '{' š 326×, '}' ć 186×, '|' đ 175×, 'w' nj 1625×, 'q' lj 169×, "
+    "'^' Č 69×, '@' Ž 13×, '[' Š 6×, ']' Ć 3×, '\\' Đ 1×, 'W' NJ 4×; no 'x'), and paragraphs are joined by their first-line "
+    "indent (rs_education gazette page option 'decode': 'yu_font', MH-403). The .doc keeps paragraph and item numbers as "
+    "Word list numbering, outside its text; they are taken from the gazette page (rs_education 'labels_from_gazette', the "
+    "line under 'Član N.' being the article's title and never numbered, option 'title_below'; the indents of čl. 28 st. 2 "
+    "too). After transliteration, ignoring whitespace, hyphens, case and punctuation, the adopted text of 34/06 differs from "
+    "its gazette page in the places corrected to the gazette's wording in rs_cadastre.py (RS_GAZETTE_34_06): the gazette "
+    "writes 'sprovođenje', 'sprovodi', 'sprovode', 'sprovesti', 'sprovedenoj' where the adopted text has 'provođenje', "
+    "'provodi', 'provode', 'provesti', 'provedenoj' (18 places), and differs in words (čl. 8 t. 5 'imenovanje', čl. 9 'geodetske radove', čl. 17 "
+    "'izradu', čl. 31 'čuvaju se … obezbijeđenim', čl. 37 'veličina', čl. 42 'mjere:' for 'mjere i to:', čl. 48 "
+    "'izmještanju', 't. 1-8.' and 't. 9.', čl. 49 st. 3 t. 7 ending the list with a full stop where the adopted text adds "
+    "'i', čl. 50 '31. decembra 2008. godine', čl. 51 'br. 55/03, 46/04 i 67/05' and 'čl. 6. i 7.'). Then compared again "
+    "keeping case and the marks . , ; : ( ) / (rs_education option 'strict'): 26 more differences, corrected to the "
+    "gazette's wording (RS_STRICT_34_06: the items of čl. 1 st. 2 in small letters, commas and full stops, čl. 38 'Poreskoj "
+    "upravi'), and the quotation marks of čl. 22, 35, 51 and 52 and 'RADNJE' in the title of Glava X written as the gazette "
+    "prints them. After them the texts are the same letter for letter, case and those marks included. The adopted texts of "
+    "110/08 and 15/10 were compared with their gazette pages in the same two ways and differ only in these marks, each "
+    "inserted text written as the gazette prints it: 110/08 'broj 34/06) u članu 2.' (the page: '“,broj 34/06), u'), the "
+    "full stops closing the new čl. 2 st. 9 and čl. 23 st. 2, and the colons after 'riječ' and 'riječi' in čl. 2 and 9; "
+    "15/10 the full stop closing the new čl. 2 st. 9. Every text the amending laws insert was found in both their adopted "
+    "text and their gazette page.",
+    "How 110/08 was read: čl. 2 adds 'Uprava,' 'poslije riječi: „obavljaju“' in čl. 4 st. 4, where the word occurs twice "
+    "(the professional work of st. 4 and the field work of maintaining the cadastre of utility installations); added after "
+    "both. Its words 'geodetsko-tehničke radove u postupku eksproprijacije' are added after 'komasaciji' with no comma, as "
+    "written ('radove u komasaciji geodetsko-tehničke radove u postupku eksproprijacije, kartografske radove'). čl. 3 "
+    "deletes 'područnim centrima' in čl. 8 st. 1 ('u sjedištu, područnim centrima i područnim jedinicama'); the comma "
+    "before them is deleted with them. čl. 5 adds 'izvršiti neophodna snimanja ili' after 'uređaja' in čl. 25 st. 5, "
+    "where a comma follows that word: added after the comma ('na trošak vlasnika komunalnog uređaja, izvršiti neophodna "
+    "snimanja ili angažovati …'). čl. 1 replaced čl. 2 st. 9, which 15/10 then numbered st. 10.",
+    "How 15/10 was read: čl. 1 inserts čl. 2 st. 9 (korisnik, odnosno posjednik nepokretnosti) and renumbers st. 9–14 as "
+    "10–15; čl. 2 inserts čl. 16 st. 3 t. 3 '3. Koncesiji i dugoročnom zakupu' (capital letter and no closing comma, as "
+    "printed) and renumbers t. 3–5 as 4–6. References elsewhere to the renumbered paragraphs and items were not changed by "
+    "it and are kept as printed.",
+    "Language as published: ijekavian. Part titles are recorded as 'part' as the adopted text writes them ('I OSNOVNE "
+    "ODREDBE'; the gazette prints 'I - OSNOVNE ODREDBE'); every article has a title, recorded as 'heading'. Kept as "
+    "published: 'katastaru nepokretnosti' (čl. 6 st. 5), 'usklađenosti projektne dokumentacije' (čl. 10 st. 2), 'nekretnini' "
+    "(čl. 48 st. 1 t. 7), 'uspostava, sadržaj i održavanje katastra komunalnih uređaja' (čl. 49 st. 2 t. 6, in the nominative "
+    "among accusatives).",
+]
+
+ACTS.append({
+    "slug": "zakon-o-premjeru-i-katastru-nepokretnosti",
+    "strict": True,
+    "labels_from_gazette": True,
+    "label_loose": True,
+    "title_below": True,   # each article's title is the line under "Član N."
+    "label_dashes": True,  # the indents of čl. 28 st. 2, which the .doc keeps as list bullets
+    "title": "Zakon o premjeru i katastru nepokretnosti",
+    "gazette": "Službeni glasnik Republike Srpske 34/06, 110/08, 15/10",
+    "published": {"issue": "34/06", "date": "2006-04-19",
+                  "source": "the running header of Službeni glasnik Republike Srpske 34/06 on its gazette page ('Strana "
+                            "14 - Broj 34 SLUŽBENI GLASNIK REPUBLIKE SRPSKE Srijeda, 19. april 2006.')"},
+    "base": {"act": "34/06", "url": ASSEMBLY + "Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip",
+             "file": "Zakon_o_premjeru_i_katastaru_nepokretnosti_0.zip"},
+    "gazette_pages": {
+        "34/06": page_2006("ZAKON\nO PREMJERU I KATASTRU NEPOKRETNOSTI\n", "Broj: 01-337/06"),
+        # the amending laws from their first article, as the National Assembly's pages print them
+        "110/08": page_2006("Član 1.\nU Zakonu o premjeru i katastru nepokretnosti (“Službeni glasnik Republike Srpske”, broj 34/06)",
+                            "Broj: 01-1741/08",
+                            remove=["Srijeda, 26. novembar 2008. SLUŽBENI GLASNIK REPUBLIKE SRPSKE Broj 110 - Strana 23\n"]),
+        "15/10": page_2006("Član 1.\nU Zakonu o premjeru i katastru nepokretnosti (“Službeni glasnik Republike Srpske”, br. 34/06 i "
+                           "110/08)", "Broj: 01-1352/09",
+                           remove=["20 SLUŽBENI GLASNIK REPUBLIKE SRPSKE - Broj 15 \ue00026.02.2010.\ue001\n"]),
+    },
+    "amendments": [
+        {"act": "110/08", "url": ADOPTED + "zakon-o-izmjenama-i-dopunama-zakona-o-premjeru-i-katastru-nepokretnosti-1",
+         "file": "NSRS_110-08.html", "start": "Član 1.\nU Zakonu o premjeru", "end": "Broj: 01-1741/08", "compare": True, "strict": True,
+         # (adopted text, gazette text): the Assembly's page differs from the gazette page in these marks; the gazette's
+         # wording is taken (quotation marks as the page has them)
+         "gazette_wording": [("Srpske“,broj 34/06), u članu 2.", "Srpske“, broj 34/06) u članu 2."),
+                             ("katastarskog premjera“.", "katastarskog premjera.“."),
+                             ("dodaje se riječ „Uprava,“.\nU stavu 4.", "dodaje se riječ: „Uprava,“.\nU stavu 4."),
+                             ("obavlja Uprava“.", "obavlja Uprava.“."),
+                             ("dodaju se riječi „izvođenje", "dodaju se riječi: „izvođenje")]},
+        {"act": "15/10", "url": ADOPTED + "zakon-o-dopunama-zakona-o-premjeru-i-katastru-nepokretnosti",
+         "file": "NSRS_15-10.html", "start": "Član 1.\nU Zakonu o premjeru", "end": "Broj: 01-1352/09", "compare": True, "strict": True,
+         "gazette_wording": [("„ (9) Korisnik", "„(9) Korisnik"), ("(posredni posjednik)“.", "(posredni posjednik).“.")]},
+    ],
+    "line_fixes": [(".", None)],   # a line holding only a full stop under the title of čl. 48
+    "join_lines": ["obavlja u sjedištu, područnim centrima i"],
+    "text_fixes": RS_GAZETTE_34_06 + RS_STRICT_34_06,
+    "corrections": [],
+    "notes": NOTES_2006,
+    "recipe": "rs_cadastre.py",
+    "other_urls": [LIST + "?combine=premjeru%20i%20katastru", ADOPTED + "zakon-o-premjeru-i-katastru-nepokretnosti",
+                   "https://www.rgurs.org/sr-lat/zakon/1/zakoni"],
+})
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="use the originals in the act's raw/ folder")
     parser.add_argument("--compare", action="store_true", help="print every word difference from the gazette page")
+    parser.add_argument("--only", help="build only the act with this slug")
     args = parser.parse_args()
     for act in ACTS:
-        rs_education.build(act, args.offline, args.compare)
+        if not args.only or act["slug"] == args.only:
+            rs_education.build(act, args.offline, args.compare)
     return 0
 
 

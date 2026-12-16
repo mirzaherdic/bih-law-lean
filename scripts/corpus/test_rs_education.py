@@ -296,6 +296,20 @@ class RestoreLabelsTest(unittest.TestCase):
                                              "Члан 33.\n2) оснивачки капитал\nЧлан 34.", skip_titles=True)
         self.assertEqual(out[1], "Osnivački kapital")
 
+    def test_title_below_is_not_numbered(self):
+        # RS Zakon o premjeru i katastru nepokretnosti (MH-403): the title under "Član 10." starts like the second
+        # paragraph, and without title_below it would take that paragraph's number
+        gazette = ("Član 10.\nKontrola tehničke dokumentacije\n(1) Uprava kao investitor imenuje lice.\n"
+                   "(2) Kontrola tehničke dokumentacije obuhvata naročito: usklađenost.")
+        lines = ["Član 10.", "Kontrola tehničke dokumentacije", "Uprava kao investitor imenuje lice.",
+                 "Kontrola tehničke dokumentacije obuhvata naročito: usklađenost."]
+        out, _ = rs_education.restore_labels(lines, gazette)
+        self.assertEqual(out[1], "(2) Kontrola tehničke dokumentacije")
+        out, restored = rs_education.restore_labels(lines, gazette, title_below=True)
+        self.assertEqual(out, ["Član 10.", "Kontrola tehničke dokumentacije", "(1) Uprava kao investitor imenuje lice.",
+                               "(2) Kontrola tehničke dokumentacije obuhvata naročito: usklađenost."])
+        self.assertEqual(restored, 2)
+
 
 class DivisionTest(unittest.TestCase):
     def test_cyrillic_j_in_capitals(self):
