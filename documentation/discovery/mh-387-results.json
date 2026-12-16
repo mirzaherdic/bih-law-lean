@@ -1,5 +1,5 @@
 {
-  "issue": "MH-383",
+  "issue": "MH-387",
   "schedules": [
     {
       "id": "zjn-108",
@@ -1056,6 +1056,267 @@
           "variant": "noexc"
         }
       ]
+    },
+    {
+      "id": "zjn-61",
+      "title": "ZJN čl. 61 st. 2–4: the bid guarantee and the performance guarantee a contracting authority may require, bounded by the value of the procurement and as a share of the contract value",
+      "module": "BihLaw.Discovery.Zjn61",
+      "rules": 5,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "ozbiljnost",
+            "izvrsenje"
+          ],
+          "article": "čl. 61 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "stances": {
+        "čl. 61 st. 2 sentence 1": "permission",
+        "čl. 61 st. 2 sentence 2": "duty",
+        "čl. 61 st. 3 sentence 1": "duty",
+        "čl. 61 st. 4 sentence 1": "permission",
+        "čl. 61 st. 4 sentence 2": "duty"
+      },
+      "bounds": {
+        "čl. 61 st. 2 sentence 1": "any amount (no upper end)",
+        "čl. 61 st. 2 sentence 2": "no amount (0)",
+        "čl. 61 st. 3 sentence 1": "at most 1,5% of procijenjena vrijednost ugovora (⌊x·3/200⌋ fening)",
+        "čl. 61 st. 4 sentence 1": "at most 10% of vrijednost ugovora (⌊x·1/10⌋ fening)",
+        "čl. 61 st. 4 sentence 2": "at most 10% of vrijednost ugovora (⌊x·1/10⌋ fening)"
+      },
+      "limits": [
+        {
+          "rule": "čl. 61 st. 4 sentence 1",
+          "by": "čl. 61 st. 4 sentence 2",
+          "to": "at most 10% of vrijednost ugovora (⌊x·1/10⌋ fening)",
+          "reading": "st. 4 is one paragraph about the performance guarantee: sentence 1 allows the authority to require one ('može zahtijevati … odgovarajućom garancijom'), naming no amount, and sentence 2, with the same conditions, forbids requiring it 'u iznosu većem od 10% od vrijednosti ugovora'. Read together, sentence 1 allows a guarantee of at most 10 % of the contract value. Read apart, the two sentences would collide wherever a guarantee is required and no priority rule could order them (same conditions, one act), so sentence 2 would have no effect; the noexc variant shows exactly that collision."
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 61 st. 1",
+          "status": "definition",
+          "why": "the definitions of the two kinds of guarantee; no rule on an amount. They define the feature 'kind'"
+        },
+        {
+          "article": "čl. 61 st. 3",
+          "status": "unsupported",
+          "why": "sentence 2 of st. 3 (and the same sentence 3 of st. 4): a duty of a group of tenderers about who submits the guarantee, another addressee and conduct than the amount the authority requires"
+        },
+        {
+          "article": "čl. 61 st. 5",
+          "status": "unsupported",
+          "why": "a prohibition about another conduct (rejecting a guarantee issued abroad), not about the amount required"
+        },
+        {
+          "article": "čl. 61 st. 6",
+          "status": "unsupported",
+          "why": "a competence of the Agency to define the forms of guarantees by a bylaw; the bylaw is another act and is not in this schedule (one act per schedule)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 61 st. 2 sentence 1",
+                "čl. 61 st. 2 sentence 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 61 st. 2 sentence 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  10000000,
+                  0,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 61 st. 2 sentence 1",
+                "čl. 61 st. 3 sentence 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  10000000,
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 61 st. 3 sentence 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 61 st. 2 sentence 1",
+                "čl. 61 st. 2 sentence 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 61 st. 2 sentence 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  10000000,
+                  0,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 61 st. 2 sentence 1",
+                "čl. 61 st. 3 sentence 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  10000000,
+                  0,
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 61 st. 3 sentence 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "ozbiljnost"
+                },
+                "point": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            },
+            {
+              "pair": [
+                "čl. 61 st. 4 sentence 1",
+                "čl. 61 st. 4 sentence 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "kind": "izvrsenje"
+                },
+                "point": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 61 st. 4 sentence 1",
+            "čl. 61 st. 4 sentence 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "kind": "izvrsenje"
+            },
+            "point": [
+              0,
+              0,
+              0
+            ]
+          },
+          "verdict_without": "same_conditions"
+        }
+      ],
+      "known": []
     },
     {
       "id": "zjn-87",

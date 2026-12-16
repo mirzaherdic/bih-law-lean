@@ -24,7 +24,7 @@ states each as a theorem proved by `decide`, so `lake build` fails if one is wro
 collision the module also proves the priority verdict on the BiH norms: `GenuineConflictAt` at the
 grid point (crossing conditions, one act) or `Settled` (one condition strictly narrower). Raw
 collisions are compared with findings/findings.json (duplicates) and exported as finding drafts in
-`documentation/discovery/mh-383-candidates.json`; none is written into findings.json by this script.
+`documentation/discovery/mh-387-candidates.json`; none is written into findings.json by this script.
 
 Finite features (MH-374): yes/no flags and small categories (`features`, each quoted from the article
 that defines it) are fields of a finite type, never measures. A rule may test them (`given`: feature,
@@ -53,9 +53,22 @@ A threshold may come from another paragraph: an atom `[op, measure, k, {"ref", "
 endpoint, or with `"inherit": true` take the cited provision's own endpoint). An endpoint shared by
 several amounts ('manje od 50.000,00 KM, u slučaju robe i usluga, ili 80.000,00 KM') is an atom with
 `{"shared": words}`: the words come before the amount in the quote with no other endpoint word between.
+
+Bounds as a share of a measure (MH-387): with `outcome.kind = "bound"` a rule gives a stance and an upper bound
+on an amount counted in the outcome's whole unit (`out.hi`): none (a permission that names no amount), a
+constant (`{"const": k}`; 0 for 'ne može se zahtijevati', the conduct not allowed at all), or a share
+(`{"share": "1,5%", "of": measure}`): the percentage and the measure's own words (`share_words`) must follow
+each other in the rule's words, with a ceiling word ('neće preći', 'ne … u iznosu većem od') before them. The
+share is rounded down to whole units, which is exact for a ceiling (`Lim.share_exact`). A prohibition ('ne
+može', 'neće') states a duty. Lean searches each pair of rules with one probe whose condition is both rules'
+conditions and their clash as a threshold condition (`BihLaw.Discovery.pairCond`, `clashSC`), so the shares'
+derived thresholds are in the grid. `limited_by` reads a permission with a prohibition of its own paragraph
+that bounds it (quoted, with the reading); the `noexc` variant drops it. A citation may name a sentence of a
+paragraph (`čl. 61 st. 2 sentence 2`).
 """
 import argparse
 import itertools
+from fractions import Fraction
 import json
 import os
 import re
@@ -67,12 +80,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
-RESULTS = ROOT / "documentation/discovery/mh-383-results.json"
-CANDIDATES = ROOT / "documentation/discovery/mh-383-candidates.json"
-COST = ROOT / "documentation/discovery/mh-383-cost.json"
+RESULTS = ROOT / "documentation/discovery/mh-387-results.json"
+CANDIDATES = ROOT / "documentation/discovery/mh-387-candidates.json"
+COST = ROOT / "documentation/discovery/mh-387-cost.json"
 LEAN_DIR = ROOT / "BihLaw/Discovery"
 PROBE_DIR = ROOT / ".lake/discovery"
-ISSUE = "MH-383"
+ISSUE = "MH-387"
 FOUND_AT = "2026-12-16"
 
 OPS = {"lt", "le", "gt", "ge", "eq"}
@@ -98,7 +111,13 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
     return out
 
 
-CITE = re.compile(r"^(čl\. [0-9]+[a-z]?)(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?$")
+CITE = re.compile(r"^(čl\. [0-9]+[a-z]?)(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?$")
+SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
+
+
+def sentences(text: str) -> list[str]:
+    """A paragraph's sentences: split after '.' or ';' before a capital letter (amounts like 100.000,00 stay)."""
+    return SENTENCE_END.split(text.strip())
 
 
 def locate(arts: dict, cite: str) -> str | None:
@@ -118,9 +137,15 @@ def locate(arts: dict, cite: str) -> str | None:
             break
         block.append(p)
     if not m.group(3):
-        return " ".join(block)
-    lines = [ln.strip() for p in block for ln in p.split("\n")]
-    return next((ln for ln in lines if ln.startswith(f"{m.group(3)})")), None)
+        text = " ".join(block)
+    else:
+        lines = [ln.strip() for p in block for ln in p.split("\n")]
+        text = next((ln for ln in lines if ln.startswith(f"{m.group(3)})")), None)
+    if m.group(4) and text is not None:
+        ss = sentences(text)
+        n = int(m.group(4))
+        return ss[n - 1] if 1 <= n <= len(ss) else None
+    return text
 
 
 KM = re.compile(r"(\d{1,3}(?:\.\d{3})*),(\d{2}) KM")
@@ -249,13 +274,152 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
     return problems
 
 
-PERMISSION_WORDS = re.compile(r"\bmo(že|gu)\b")
+PERMISSION_WORDS = re.compile(r"(?<!\bne )\bmo(že|gu)\b")
 DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b")
+PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b")
+CEILING_WORDS = re.compile(r"\bneće preći\b|\bne smije preći\b|\bne (može|mogu) se \w+ u iznosu većem od\b|\bnajviše\b")
+PERCENT = re.compile(r"^(\d+)(?:,(\d+))?%$")
 RANGE = re.compile(r"čl\.\s*(\d+)\.?\s*-\s*(\d+)\.?")
 
 
 def set_kind(sch: dict) -> bool:
     return sch["outcome"]["kind"] == "set"
+
+
+def bound_kind(sch: dict) -> bool:
+    return sch["outcome"]["kind"] == "bound"
+
+
+def stanced(sch: dict) -> bool:
+    """Rules carry a stance (duty or permission): set-valued (MH-383) and bound (MH-387) outcomes."""
+    return set_kind(sch) or bound_kind(sch)
+
+
+def check_stance(rule: dict, q: str, label: str) -> list[str]:
+    """The stance against the words of the quote: 'može' (not 'ne može') for a permission; 'dužan', 'obavez…',
+    'provodi', 'primjenjuje', or a prohibition ('ne može', 'ne smije', 'neće') for a duty."""
+    stance, words = rule.get("stance"), rule.get("stance_words", "")
+    if stance not in ("duty", "permission"):
+        return [f"{label}: a rule with a stanced outcome needs a stance (duty or permission)"]
+    if not words or norm_ws(words) not in norm_ws(q):
+        return [f"{label}: the stance words are not in the quote"]
+    if stance == "permission" and (not PERMISSION_WORDS.search(words) or PROHIBITION_WORDS.search(words)):
+        return [f"{label}: a permission needs 'može' in its stance words ('{words}')"]
+    if stance == "duty" and (PERMISSION_WORDS.search(words) or not (DUTY_WORDS.search(words) or PROHIBITION_WORDS.search(words))):
+        return [f"{label}: '{words}' do not state a duty"]
+    return []
+
+
+def percent_fraction(pc: str) -> Fraction | None:
+    """'1,5%' -> 3/200; None if it is not a percentage as the text writes it."""
+    m = PERCENT.match(pc)
+    if not m:
+        return None
+    dec = m.group(2) or ""
+    return Fraction(int(m.group(1) + dec), 10 ** len(dec)) / 100
+
+
+def check_bound_out(sch: dict, spec: dict, text: str, stance: str | None, label: str) -> list[str]:
+    """A bound outcome's evidence in `text`: no upper end (a permission naming no amount), a constant, or a share
+    of a declared measure whose percentage and words follow each other after a ceiling word."""
+    oc = sch["outcome"]
+    words = spec.get("words", "") if isinstance(spec, dict) else ""
+    if not isinstance(spec, dict) or "hi" not in spec:
+        return [f"{label}: a bound outcome needs hi (null, const or share)"]
+    if not words or norm_ws(words) not in norm_ws(text):
+        return [f"{label}: the words of the bound are not in the quote"]
+    hi = spec["hi"]
+    if hi is None:
+        if stance != "permission":
+            return [f"{label}: only a permission may name no upper end"]
+        if "%" in words or km_amounts(words):
+            return [f"{label}: the words name an amount, but the bound has no upper end"]
+        return []
+    if "const" in hi:
+        k = hi["const"]
+        if k == 0:
+            if stance != "duty" or not PROHIBITION_WORDS.search(words):
+                return [f"{label}: a bound of 0 is a prohibition ('ne može se zahtijevati') of a duty"]
+            return []
+        f = to_fening(k, oc["unit"])
+        hits = [pos for v, pos in km_amounts(words) if v == f]
+        if not hits or not CEILING_WORDS.search(words[:hits[0]]):
+            return [f"{label}: the bound {k} {oc['unit']} is not an amount after a ceiling word in the words"]
+        return []
+    if "share" in hi:
+        problems = []
+        ms = {m["field"]: m for m in sch["measures"]}
+        m = ms.get(hi.get("of"))
+        frac = percent_fraction(hi["share"])
+        if m is None:
+            return [f"{label}: the share is of an undeclared measure {hi.get('of')}"]
+        if frac is None or frac <= 0:
+            problems.append(f"{label}: '{hi['share']}' is not a percentage")
+        if m["unit"] != oc["unit"]:
+            problems.append(f"{label}: the share of {m['field']} ({m['unit']}) is not in the outcome's unit ({oc['unit']})")
+        sw = m.get("share_words", "")
+        if not sw or norm_ws(sw) not in norm_ws(m["evidence"]["quote"]):
+            problems.append(f"{label}: measure {m['field']} has no share_words in its own quote")
+        pos = norm_ws(words).find(f"{hi['share']} ")
+        tail = norm_ws(words)[pos + len(hi["share"]) + 1:] if pos >= 0 else ""
+        if pos < 0 or not (tail.startswith(sw) or tail.startswith(f"od {sw}")):
+            problems.append(f"{label}: the words do not give {hi['share']} of '{sw}'")
+        elif not CEILING_WORDS.search(norm_ws(words)[:pos]):
+            problems.append(f"{label}: no ceiling word ('neće preći', 'ne … u iznosu većem od') before {hi['share']}")
+        return problems
+    return [f"{label}: hi must be null, const or share"]
+
+
+def bound_lean(sch: dict, spec: dict) -> str:
+    """A bound outcome in Lean (`SBound`): lower end 0, the upper end none, a constant or a share."""
+    hi = spec["hi"]
+    if hi is None:
+        return "⟨0, none⟩"
+    if "const" in hi:
+        return f"⟨0, some (.const {to_fening(hi['const'], sch['outcome']['unit'])})⟩"
+    frac = percent_fraction(hi["share"])
+    i = [m["field"] for m in sch["measures"]].index(hi["of"])
+    return f"⟨0, some (.share {i} {frac.numerator} {frac.denominator})⟩"
+
+
+def bound_doc(sch: dict, spec: dict) -> str:
+    hi = spec["hi"]
+    unit = sch["outcome"]["unit"]
+    if hi is None:
+        return "any amount (no upper end)"
+    if "const" in hi:
+        return "no amount (0)" if hi["const"] == 0 else f"at most {hi['const']} {unit}"
+    m = next(m for m in sch["measures"] if m["field"] == hi["of"])
+    f = percent_fraction(hi["share"])
+    return f"at most {hi['share']} of {m['name']} (⌊x·{f.numerator}/{f.denominator}⌋ {unit})"
+
+
+def rule_bound(rule: dict) -> dict:
+    """The bound a rule gives: its own, or for a permission limited by a prohibition, the prohibition's."""
+    return rule["limited_by"]["out"] if rule.get("limited_by") else rule["out"]
+
+
+def check_bound_rule(sch: dict, rule: dict, arts: dict, label: str) -> list[str]:
+    q = rule["evidence"]
+    problems = check_stance(rule, q, label)
+    problems += check_bound_out(sch, rule["out"], q, rule.get("stance"), label)
+    lim = rule.get("limited_by")
+    if lim:
+        lt = locate(arts, lim.get("cite", ""))
+        if rule.get("stance") != "permission" or rule["out"].get("hi") is not None:
+            problems.append(f"{label}: only a permission naming no amount is limited (limited_by)")
+        if lt is None:
+            return problems + [f"{label}: limiting provision {lim.get('cite')} not found in the corpus"]
+        if cite_parts(lim["cite"]) != cite_parts(rule["cite"]) or lim["cite"] == rule["cite"]:
+            problems.append(f"{label}: a limit must be another sentence of the rule's own paragraph")
+        if norm_ws(lim.get("words", "")) not in norm_ws(lt) or not lim.get("words"):
+            problems.append(f"{label}: the words of limit {lim['cite']} are not verbatim")
+        elif not PROHIBITION_WORDS.search(lim["words"]):
+            problems.append(f"{label}: the limit {lim['cite']} is not a prohibition ('ne može', 'neće')")
+        if not lim.get("reading"):
+            problems.append(f"{label}: a limit needs the reading that makes it one")
+        problems += check_bound_out(sch, lim.get("out", {}), lim.get("words", ""), "duty", f"{label} (limit)")
+    return problems
 
 
 def value_article(v: dict) -> int:
@@ -304,17 +468,11 @@ def rule_members(sch: dict, rule: dict) -> list[str]:
 
 
 def check_set_rule(sch: dict, rule: dict, arts: dict, label: str) -> list[str]:
-    problems = []
     q = rule["evidence"]
-    stance, words = rule.get("stance"), rule.get("stance_words", "")
+    stance = rule.get("stance")
     if stance not in ("duty", "permission"):
         return [f"{label}: a set-valued rule needs a stance (duty or permission)"]
-    if not words or norm_ws(words) not in norm_ws(q):
-        problems.append(f"{label}: the stance words are not in the quote")
-    elif stance == "permission" and not PERMISSION_WORDS.search(words):
-        problems.append(f"{label}: a permission needs 'može' in its stance words ('{words}')")
-    elif stance == "duty" and (PERMISSION_WORDS.search(words) or not DUTY_WORDS.search(words)):
-        problems.append(f"{label}: '{words}' do not state a duty")
+    problems = check_stance(rule, q, label)
     _, ps = out_set(sch, rule["out"], q, label)
     problems += ps
     for w in rule.get("also", []):
@@ -347,7 +505,8 @@ def check_literal(lit, fts: dict, label: str) -> list[str]:
     return []
 
 
-def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, fts: dict | None = None) -> list[str]:
+def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, fts: dict | None = None,
+               sch: dict | None = None) -> list[str]:
     fts = fts or {}
     problems = []
     text = locate(arts, rule["cite"])
@@ -394,8 +553,14 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
     amounts = km_amounts(q)
     if outcome["kind"] == "set":
         problems += check_set_rule({"outcome": outcome}, rule, arts, label)
-    elif rule.get("stance") or rule.get("also"):
-        problems.append(f"{label}: stances and widenings need a set outcome (kind set)")
+        if rule.get("limited_by"):
+            problems.append(f"{label}: limits need a bound outcome (kind bound)")
+    elif outcome["kind"] == "bound":
+        problems += check_bound_rule(sch or {"outcome": outcome, "measures": []}, rule, arts, label)
+        if rule.get("also"):
+            problems.append(f"{label}: widenings need a set outcome (kind set)")
+    elif rule.get("stance") or rule.get("also") or rule.get("limited_by"):
+        problems.append(f"{label}: stances, widenings and limits need a set or bound outcome")
     elif outcome["kind"] == "amount":
         if not any(v == rule["out"] for v, _ in amounts):
             problems.append(f"{label}: outcome {rule['out']} fening is not an amount of the quote")
@@ -468,6 +633,26 @@ def check_outcome_set(sch: dict, arts: dict) -> list[str]:
     return problems
 
 
+def check_outcome_bound(sch: dict, arts: dict) -> list[str]:
+    """A bound outcome: an amount in a whole unit, with the rounding of shares stated and quoted."""
+    oc, problems = sch["outcome"], []
+    label = f"{sch['id']}: outcome"
+    if oc.get("unit") not in UNIT_FACTOR:
+        problems.append(f"{label}: the unit of a bound outcome must be one of {sorted(UNIT_FACTOR)}")
+    rnd = oc.get("rounding") or {}
+    if not rnd.get("reading") or not rnd.get("evidence"):
+        problems.append(f"{label}: a bound outcome needs its rounding (evidence and reading)")
+    for e in rnd.get("evidence", []):
+        text = locate(arts, e["article"])
+        if text is None:
+            problems.append(f"{label}: {e['article']} not found in the corpus")
+        elif norm_ws(e["quote"]) not in norm_ws(text):
+            problems.append(f"{label}: quote for {e['article']} is not verbatim")
+    if sch.get("domain"):
+        problems.append(f"{label}: no gap search on bound schedules yet (give no_domain_why)")
+    return problems
+
+
 def norms_index(act_dir: str, root: Path = ROOT) -> dict:
     out = {}
     for line in (root / "corpus" / act_dir / "norms.jsonl").read_text(encoding="utf8").splitlines():
@@ -501,6 +686,8 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
     problems += check_features(sch, arts)
     if set_kind(sch):
         problems += check_outcome_set(sch, arts)
+    if bound_kind(sch):
+        problems += check_outcome_bound(sch, arts)
     fts = {ft["field"]: ft for ft in features(sch)}
     fields = [m["field"] for m in sch["measures"]]
     if len(set(fields)) != len(fields):
@@ -527,9 +714,10 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
                 problems.append(f"{label}: norm {r['norm']} is not this provision")
             if '"' in r["cite"] or "\\" in r["cite"]:
                 problems.append(f"{label}: citation may not hold quotes or backslashes")
-            elif set_kind(sch) and {"permission": "permission", "obligation": "duty"}.get(n["modality"]) != r.get("stance"):
+            elif stanced(sch) and {"permission": "permission", "obligation": "duty",
+                                   "prohibition": "duty"}.get(n["modality"]) != r.get("stance"):
                 problems.append(f"{label}: stance {r.get('stance')} differs from the norm's modality {n['modality']}")
-            problems += check_rule(r, arts, units, sch["outcome"], label, fts)
+            problems += check_rule(r, arts, units, sch["outcome"], label, fts, sch)
     for k in sch.get("known", []):
         if not all(c in cites_of(sch) for c in k["pair"]):
             problems.append(f"{sch['id']}: known pair {k['pair']} not among the rules")
@@ -566,7 +754,10 @@ def out_lean(sch: dict, o) -> str:
 
 
 def rule_out_lean(sch: dict, r: dict) -> str:
-    """A rule's outcome in Lean: the value, or for a set outcome its stance with the members."""
+    """A rule's outcome in Lean: the value, or for a set outcome its stance with the members, or for a bound
+    outcome its stance with the bound."""
+    if bound_kind(sch):
+        return f"(.{r['stance']}, {bound_lean(sch, rule_bound(r))})"
     if not set_kind(sch):
         return out_lean(sch, r["out"])
     return f"(.{r['stance']}, [{', '.join(out_lean(sch, c) for c in rule_members(sch, r))}])"
@@ -574,7 +765,8 @@ def rule_out_lean(sch: dict, r: dict) -> str:
 
 def out_type(sch: dict) -> str:
     oc = sch["outcome"]["kind"]
-    return "Nat" if oc == "amount" else "(Stance × List Outcome)" if oc == "set" else "Outcome"
+    return ("Nat" if oc == "amount" else "(Stance × List Outcome)" if oc == "set"
+            else "(Stance × SBound)" if oc == "bound" else "Outcome")
 
 
 def clash_lean(sch: dict) -> str:
@@ -582,13 +774,13 @@ def clash_lean(sch: dict) -> str:
 
 
 def opens(sch: dict) -> list[str]:
-    return ["open BihLaw.Threshold BihLaw.Discovery"] + (["open BihLaw.Search (Stance)"] if set_kind(sch) else [])
+    return ["open BihLaw.Threshold BihLaw.Discovery"] + (["open BihLaw.Search (Stance)"] if stanced(sch) else [])
 
 
 def ident(cite: str) -> str:
     """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'."""
     m = CITE.match(cite)
-    parts = [m.group(1)[4:]] + [g for g in m.groups()[1:] if g]
+    parts = [m.group(1)[4:]] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
     return "c" + "_".join(p.translate(tr) for p in parts)
 
@@ -598,14 +790,18 @@ NOEXC = "noexc"
 
 def variant_list(sch: dict) -> list[tuple[str, dict | None, list]]:
     out = [("text", None, sch["rules"])] + [(v["name"], v, v["rules"]) for v in sch.get("variants", [])]
-    if any(r.get("unless") or r.get("also") for r in sch["rules"]):
+    if any(r.get("unless") or r.get("also") or r.get("limited_by") for r in sch["rules"]):
         doc = ("the provisions as written without the exceptions read from other provisions (`unless`): "
                "what each exception reading removes")
         if any(r.get("also") for r in sch["rules"]):
             doc = ("the provisions as written without the exceptions and widenings read from other provisions "
                    "(`unless`, `also`): what each of these readings removes")
+        if any(r.get("limited_by") for r in sch["rules"]):
+            doc = ("the provisions as written without the exceptions and limits read from other provisions "
+                   "(`unless`, `limited_by`): what each of these readings removes")
         auto = {"name": NOEXC, "kind": "reading", "auto": True, "doc": doc}
-        out.append((NOEXC, auto, [{k: v for k, v in r.items() if k not in ("unless", "also")} for r in sch["rules"]]))
+        out.append((NOEXC, auto, [{k: v for k, v in r.items() if k not in ("unless", "also", "limited_by")}
+                                  for r in sch["rules"]]))
     return out
 
 
@@ -694,6 +890,13 @@ def defs_text(sch: dict) -> str:
             alts = ", ".join(f"⟨{lit_test(sch, al['given'])}, {cond(al['when'], fields, units)}⟩" for al in alternatives(r))
             quotes = " | ".join(f"\"{al['evidence']}\"" for al in alternatives(r))
             stance = ""
+            if bound_kind(sch):
+                stance = f" A {r['stance']} (\"{r['stance_words']}\"): {bound_doc(sch, r['out'])} (\"{r['out']['words']}\")"
+                if r.get("limited_by"):
+                    lim = r["limited_by"]
+                    stance += (f", limited by {lim['cite']} (\"{lim['words']}\": {lim['reading']}) to "
+                               f"{bound_doc(sch, lim['out'])}")
+                stance += "."
             if set_kind(sch):
                 stance = f" A {r['stance']} (\"{r['stance_words']}\")"
                 stance += "".join(f", widened by {w['cite']} (\"{w['words']}\": {w['reading']})" for w in r.get("also", []))
@@ -710,8 +913,9 @@ def defs_text(sch: dict) -> str:
                 lines += [f"def {gident(r['cite'])} : FRule Features {out_ty} := {ident(r['cite'])}"]
         lines += ["", f"def rules : List (FRule Features {out_ty}) :=",
                   "  [" + ", ".join(gident(r["cite"]) for r in rules) + "]", ""]
-        lines += [f"def schedule : FSchedule Features {out_ty} :=",
-                  f"  {{ measures := measures, rules := rules, clash := {clash_lean(sch)} }}", ""]
+        if not bound_kind(sch):
+            lines += [f"def schedule : FSchedule Features {out_ty} :=",
+                      f"  {{ measures := measures, rules := rules, clash := {clash_lean(sch)} }}", ""]
         if sch.get("domain"):
             lines += [f"/-- The domain a gap is searched in, for every feature assignment: {sch['domain']['doc']}. -/",
                       f"def domain : Condition := {cond(sch['domain']['when'], fields, units)}", ""]
@@ -728,7 +932,13 @@ def probe_text(sch: dict) -> str:
         V = name.capitalize()
         for i in range(n):
             a = f"a{i}"
-            lines.append(f'#eval IO.println ("ANSWER {name} overlaps {i} " ++ overlapsJson (checkOverlaps ({V}.schedule.at {a})))')
+            if bound_kind(sch):
+                for x, y in pairs(rules):
+                    lines.append(f'#eval IO.println ("ANSWER {name} pair {ident(x["cite"])} {ident(y["cite"])} {i} " ++ '
+                                 f'gapsJson (checkGaps (probe {V}.measures []) (pairCond {V}.measures {V}.{gident(x["cite"])} '
+                                 f'{V}.{gident(y["cite"])} {a})))')
+            else:
+                lines.append(f'#eval IO.println ("ANSWER {name} overlaps {i} " ++ overlapsJson (checkOverlaps ({V}.schedule.at {a})))')
             if sch.get("domain"):
                 lines.append(f'#eval IO.println ("ANSWER {name} gaps {i} " ++ gapsJson (checkGaps ({V}.schedule.at {a}) {V}.domain))')
             for r in rules:
@@ -743,6 +953,29 @@ def probe_text(sch: dict) -> str:
                                      f'gapsJson (checkGaps (probe {V}.measures [{V}.{cy}.cond {a}]) ({V}.{cx}.cond {a})))')
     lines += ["", f"end {ns}", ""]
     return "\n".join(lines)
+
+
+def pairs(rules: list) -> list[tuple[dict, dict]]:
+    """Each unordered pair of rules once, in schedule order."""
+    return [(x, y) for i, x in enumerate(rules) for y in rules[i + 1:]]
+
+
+def overlaps_of_pairs(sch: dict, rules: list, pair_answers: dict, n: int) -> list[dict]:
+    """The per-assignment overlap answers of a bound schedule, built from its pair probes (the format of
+    `checkOverlaps`: each found pair in both orders, at its first point)."""
+    out = []
+    for i in range(n):
+        res = [(x, y, pair_answers[f"{ident(x['cite'])} {ident(y['cite'])}"][i]) for x, y in pairs(rules)]
+        bad = [r for _, _, r in res if r["result"] in ("unsupported", "tooLarge")]
+        if bad:
+            out.append(bad[0])
+            continue
+        es = []
+        for x, y, r in res:
+            if r["result"] == "found":
+                es += [[r["points"][0], x["cite"], y["cite"]], [r["points"][0], y["cite"], x["cite"]]]
+        out.append({"result": "found", "entries": es} if es else {"result": "none"})
+    return out
 
 
 def lake_env() -> dict:
@@ -784,6 +1017,11 @@ def search(sch: dict, timed: bool = False) -> tuple[dict, dict]:
             v["reach"].setdefault(parts[3], [None] * n)[int(parts[4])] = json.loads(" ".join(parts[5:]))
         elif what == "incl":
             v["incl"].setdefault(f"{parts[3]} {parts[4]}", [None] * n)[int(parts[5])] = json.loads(" ".join(parts[6:]))
+        elif what == "pair":
+            v.setdefault("pairs", {}).setdefault(f"{parts[3]} {parts[4]}", [None] * n)[int(parts[5])] = json.loads(" ".join(parts[6:]))
+    if bound_kind(sch):
+        for name, _, rules in variant_list(sch):
+            ans[name]["overlaps"] = overlaps_of_pairs(sch, rules, ans[name].get("pairs", {}), n)
     return ans, cost
 
 # ---------------------------------------------------------------- analysis
@@ -886,6 +1124,10 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
     cands = []
     for sch in schedules:
         ans = answers[sch["id"]]
+        if bound_kind(sch):
+            n = len(assignments(sch))
+            for name, _, rules in variant_list(sch):
+                ans[name]["overlaps"] = overlaps_of_pairs(sch, rules, ans[name].get("pairs", {}), n)
         entry = {"id": sch["id"], "title": sch["title"], "module": f"BihLaw.Discovery.{sch['module']}",
                  "rules": len(sch["rules"]),
                  "features": [{"field": ft["field"], "kind": ft["kind"], "values": feature_values(ft),
@@ -897,6 +1139,12 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
                      "widenings": [{"rule": r["cite"], "by": w["cite"], "adds": out_set(sch, w["out"], w["words"], "")[0],
                                     "reading": w["reading"]} for r in sch["rules"] for w in r.get("also", [])]}
                     if set_kind(sch) else {}),
+                 **({"stances": {r["cite"]: r["stance"] for r in sch["rules"]},
+                     "bounds": {r["cite"]: bound_doc(sch, rule_bound(r)) for r in sch["rules"]},
+                     "limits": [{"rule": r["cite"], "by": r["limited_by"]["cite"],
+                                 "to": bound_doc(sch, r["limited_by"]["out"]), "reading": r["limited_by"]["reading"]}
+                                for r in sch["rules"] if r.get("limited_by")]}
+                    if bound_kind(sch) else {}),
                  "outside": [{"article": o["article"], "status": o["status"], "why": o["why"]}
                              for o in sch.get("outside", [])],
                  "variants": []}
@@ -958,16 +1206,18 @@ def candidate(sch: dict, c: dict) -> dict:
         status_note = "the two rules have the same conditions: review by hand"
     exc = [f"{r['cite']} unless {e['cite']} ({e['reading']})" for r in sch["rules"] for e in r.get("unless", [])]
     exc += [f"{r['cite']} widened by {w['cite']} ({w['reading']})" for r in sch["rules"] for w in r.get("also", [])]
-    perm = set_kind(sch) and "permission" in (rules[x].get("stance"), rules[y].get("stance"))
+    exc += [f"{r['cite']} limited by {r['limited_by']['cite']} ({r['limited_by']['reading']})" for r in sch["rules"]
+            if r.get("limited_by")]
+    perm = stanced(sch) and "permission" in (rules[x].get("stance"), rules[y].get("stance"))
     clash = ("one allows a conduct the other does not make lawful" if perm
-             else "no conduct honours both" if set_kind(sch) else "fix different outcomes")
+             else "no conduct honours both" if stanced(sch) else "fix different outcomes")
     draft = {"title": f"{sch['title'].split(':')[0]}: {x} and {y} both apply at {w}",
              "kind": "competence" if sch["outcome"].get("type") == "Body" else "permission_conflict" if perm else "duty_conflict",
              "scope": "intra_act", "status": "candidate", "severity": "medium", "norms": norms,
              "explanation": (f"Found by the {ISSUE} threshold-grid search with finite features on {sch['id']}: at {w} "
                              f"both {x} and {y} apply and {clash}. Priority: {status_note}. Readings taken "
                              "as input: " + " ".join(sch.get("readings", []))
-                             + (" Exceptions and widenings read: " + "; ".join(exc) + "." if exc and set_kind(sch)
+                             + (" Exceptions, widenings and limits read: " + "; ".join(exc) + "." if exc and stanced(sch)
                                 else " Exceptions read: " + "; ".join(exc) + "." if exc else "")
                              + " Not modelled: "
                              + "; ".join(f"{o['article']} ({o['why']})" for o in sch.get("outside", [])) + "."),
@@ -1022,7 +1272,7 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     mod = sch["module"]
     oc = sch["outcome"]
     out_ty = out_type(sch)
-    norm_c = "Outcome" if set_kind(sch) else out_ty
+    norm_c = "Outcome" if set_kind(sch) else "Nat" if bound_kind(sch) else out_ty
     S = sch["situation"]["name"]
     hdr = [f"import BihLaw.Discovery.Core", "", "/-!", f"# BihLaw.Discovery.{mod}", "",
            f"**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/{sch['id']}.json` (MH-355,",
@@ -1041,6 +1291,14 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
         hdr.append(f"* outcomes (MH-383): sets of {oc['doc']}, lawful by membership (`PermOutcomes.oneOf`); each rule is a "
                    "duty or a permission, and the clash is by stance (two duties: no common member; a permission and a "
                    f"duty: a member the duty does not list; two permissions: never). The values: {oc['universe']['reading']}")
+    if bound_kind(sch):
+        hdr.append(f"* outcomes (MH-387): {oc['doc']}, in whole {oc['unit']}; each rule is a duty or a permission with an "
+                   "upper bound that is none, a constant or a share of a measure (`SBound`), and the clash is by stance "
+                   "(two duties: no amount within both bounds; a permission and a duty: an amount the permission allows "
+                   "above the duty's bound; two permissions: never). Each pair of rules is searched with one probe "
+                   "(`pairCond`): both conditions and the clash as a threshold condition (`clashSC`), whose derived "
+                   "thresholds join the grid, so `none` holds for every value. Rounding: "
+                   f"{oc['rounding']['reading']}")
     if features(sch):
         hdr.append(f"* the search runs once per feature assignment ({len(assignments(sch))}, `assignments`), each a threshold grid.")
     if sch.get("domain"):
@@ -1053,6 +1311,9 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
                        f"({e['cite']}: \"{e['words']}\"): {e['reading']}")
         for w in r.get("also", []):
             hdr.append(f"* widening read: {r['cite']} is read with {w['cite']} (\"{w['words']}\"): {w['reading']}")
+        if r.get("limited_by"):
+            lim = r["limited_by"]
+            hdr.append(f"* limit read: {r['cite']} is read with {lim['cite']} (\"{lim['words']}\"): {lim['reading']}")
     for r in sch.get("readings", []):
         hdr.append(f"* reading: {r}")
     for k in sch.get("constraints", []):
@@ -1068,7 +1329,9 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     for name, v, rules in variant_list(sch):
         V = name.capitalize()
         a = ans[name]
-        for i, ov in enumerate(a["overlaps"]):
+        if bound_kind(sch):
+            body += bound_answers(sch, name, rules, a, lim)
+        for i, ov in enumerate([] if bound_kind(sch) else a["overlaps"]):
             if ov["result"] == "none":
                 body += [f"/-- {V}, a{i}: no two rules give different outcomes for any value. -/",
                          f"theorem {name}_overlaps_{i} : checkOverlaps ({V}.schedule.at a{i}) = .none := by decide", ""]
@@ -1078,7 +1341,7 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
                          f"    .found {lean_list_found(ov['entries'])} := by decide", ""]
             else:
                 body += [f"-- {V}, a{i}: overlap check answered {ov['result']} (no result)", ""]
-        if summary(a["overlaps"]) == "none":
+        if summary(a["overlaps"]) == "none" and not bound_kind(sch):
             body += [f"/-- {V}: no overlap for any feature assignment and any value. -/",
                      f"theorem {name}_consistent : {V}.schedule.Consistent :=",
                      f"  FSchedule.consistent_of_none {lim} assignments (by decide)", ""]
@@ -1112,8 +1375,8 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
     if cols or apart:
         body += ["/-! ## Priority layer on the BiH norms (the provisions as written, exceptions as `Exception`s) -/", ""]
         body += situation_text(sch)
-        oarg = "(PermOutcomes.oneOf Outcome)" if set_kind(sch) else f"(Outcomes.exact {out_ty})"
-        fm = "fm" if set_kind(sch) else "f"
+        oarg = "(PermOutcomes.oneOf Outcome) " if set_kind(sch) else "" if bound_kind(sch) else f"(Outcomes.exact {out_ty}) "
+        fm = "fm" if set_kind(sch) else "fs" if bound_kind(sch) else "f"
         done = set()
         for c in cols + apart:
             for cite in c["pair"]:
@@ -1125,10 +1388,12 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
                 note = ("with its exceptions " + ", ".join(e["cite"] for e in r["unless"])) if r.get("unless") else "with no exception written elsewhere"
                 if r.get("also"):
                     note += ", widened by " + ", ".join(w["cite"] for w in r["also"]) + " (its lawful set includes what they allow)"
+                if r.get("limited_by"):
+                    note += f", limited by {r['limited_by']['cite']} (it allows {bound_doc(sch, r['limited_by']['out'])})"
                 kind = r.get("stance", "duty")
                 body += [f"/-- {cite}, a {kind} {note}. -/",
                          f"abbrev n_{ident(cite)} : Norm {S} {norm_c} :=",
-                         f"  {fm}norm {oarg} reading feat (src {lean_str(cite)}) Text.{ident(cite)} [{exs}]", ""]
+                         f"  {fm}norm {oarg}reading feat (src {lean_str(cite)}) Text.{ident(cite)} [{exs}]", ""]
         for c in cols:
             x, y = c["pair"]
             ix, iy = ident(x), ident(y)
@@ -1161,24 +1426,50 @@ def module_text(sch: dict, ans: dict, results_entry: dict) -> str:
         for c in apart:
             x, y = c["pair"]
             ix, iy = ident(x), ident(y)
-            what = "the exceptions and widenings" if any(r.get("also") for r in sch["rules"]) else "the exceptions"
+            what = ("the exceptions and widenings" if any(r.get("also") for r in sch["rules"])
+                    else "the exceptions and limits" if any(r.get("limited_by") for r in sch["rules"]) else "the exceptions")
             body += [f"/-- Without {what} {x} and {y} collide ({NOEXC}, {c['verdict_without']}); with them they",
                      "never do, for any feature assignment and value. -/",
                      f"theorem apart_{ix}_{iy} : ∀ s, ¬ Collide n_{ix} n_{iy} s :=",
-                     f"  {'fm' if set_kind(sch) else ''}apart_of_none {lim} assignments (by decide)", ""]
+                     f"  {'fm' if set_kind(sch) else 'fs' if bound_kind(sch) else ''}apart_of_none {lim} assignments (by decide)", ""]
     return "\n".join(hdr + body + [f"end BihLaw.Discovery.{mod}", ""])
+
+
+def bound_answers(sch: dict, name: str, rules: list, a: dict, lim: str) -> list[str]:
+    """The pair probes of a bound schedule as theorems, and consistency when every probe answers none."""
+    V = name.capitalize()
+    body = []
+    for i in range(len(assignments(sch))):
+        for x, y in pairs(rules):
+            cx, cy = ident(x["cite"]), ident(y["cite"])
+            r = a["pairs"][f"{cx} {cy}"][i]
+            lhs = f"checkGaps (probe {V}.measures []) (pairCond {V}.measures {V}.{gident(x['cite'])} {V}.{gident(y['cite'])} a{i})"
+            if r["result"] == "none":
+                body += [f"/-- {V}, a{i}: {x['cite']} and {y['cite']} never clash where both apply, for any value. -/",
+                         f"theorem {name}_pair_{cx}_{cy}_{i} : {lhs} = .none := by decide", ""]
+            elif r["result"] == "found":
+                body += [f"/-- {V}, a{i}: {x['cite']} and {y['cite']} both apply and clash at these grid points. -/",
+                         f"theorem {name}_pair_{cx}_{cy}_{i} : {lhs} =", f"    {lean_gaps(r)} := by decide", ""]
+            else:
+                body += [f"-- {V}, a{i}: the probe of {x['cite']} and {y['cite']} answered {r['result']} (no result)", ""]
+    if summary(a["overlaps"]) == "none":
+        body += [f"/-- {V}: no two rules clash for any feature assignment and any value. -/",
+                 f"theorem {name}_consistent : SConsistent {V}.rules :=",
+                 f"  sconsistent_of_none (ms := {V}.measures) {lim} assignments (by decide)", ""]
+    return body
 
 
 def aggregator(schedules: list[dict]) -> str:
     lines = ["import BihLaw.Discovery.Core", "import BihLaw.Discovery.FeatureDemo",
-             "import BihLaw.Discovery.PermissionDemo"]
+             "import BihLaw.Discovery.PermissionDemo", "import BihLaw.Discovery.ShareDemo"]
     lines += [f"import BihLaw.Discovery.{s['module']}" for s in schedules]
     lines += ["", "/-!", "# BihLaw.Discovery", "",
-              "MH-355, MH-374, MH-383 (Lexifina 9, 9b, 9c): deterministic discovery on structured fee and threshold",
-              "schedules, with finite yes/no and category features, set-valued outcomes and permissions. The schedule",
-              "modules are generated by `scripts/discovery/run.py`; `FeatureDemo` and `PermissionDemo` are the",
-              "hand-written fictional controls. The pilot and its review are in `documentation/discovery/mh-355.md`,",
-              "`mh-374.md` and `mh-383.md`. Nothing here is a finding or changes one.", "-/", ""]
+              "MH-355, MH-374, MH-383, MH-387 (Lexifina 9, 9b, 9c, 9d): deterministic discovery on structured fee and",
+              "threshold schedules, with finite yes/no and category features, set-valued outcomes and permissions, and",
+              "bounds that are a share of a measure. The schedule modules are generated by `scripts/discovery/run.py`;",
+              "`FeatureDemo`, `PermissionDemo` and `ShareDemo` are the hand-written fictional controls. The pilot and its",
+              "review are in `documentation/discovery/mh-355.md`, `mh-374.md`, `mh-383.md` and `mh-387.md`. Nothing",
+              "here is a finding or changes one.", "-/", ""]
     return "\n".join(lines)
 
 # ---------------------------------------------------------------- main

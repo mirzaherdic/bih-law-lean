@@ -1,0 +1,294 @@
+{
+  "issue": "MH-387",
+  "candidates": [
+    {
+      "schedule": "zjn-108",
+      "pair": [
+        "čl. 108 st. 1 tač. f",
+        "čl. 108 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "unknown": false
+        },
+        "point": [
+          9000000
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn108",
+        "theorem": "BihLaw.Discovery.Zjn108.genuine_c108_1_f_c108_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0075",
+          "status": "certified",
+          "kind": "duty_conflict"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 108 st. 1 and 5: čl. 108 st. 1 tač. f and čl. 108 st. 1 tač. g both apply at procijenjena vrijednost nabavke = 9000000 KM (unknown = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 108 st. 1 tač. f",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 108 st. 1 tač. g",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+          }
+        ],
+        "explanation": "Found by the MH-387 threshold-grid search with finite features on zjn-108: at procijenjena vrijednost nabavke = 9000000 KM (unknown = false) both čl. 108 st. 1 tač. f and čl. 108 st. 1 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure in whole KM: every band of st. 1 is written in whole KM (50.000,00 / 50.001,00), so the primary reading counts the value in whole KM. The fening reading is run as a variant. 'do X' is read inclusive (≤ X), 'od X' inclusive (≥ X), 'jednaka ili veća od X' as ≥ X, as the words say. St. 3 only says which value is read (the lots appealed); it adds no condition. The feature 'unknown' is one yes/no flag for 'nije poznata u trenutku izjavljivanja žalbe URŽ-u ili nije objavljena' (the two cases of st. 5 have one outcome, so they are not told apart). The value measure still ranges over every value when the flag is set: the procurement has an estimated value even when the appellant does not know it. Exceptions read: čl. 108 st. 1 tač. a unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. b unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. c unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. d unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. e unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. f unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.); čl. 108 st. 1 tač. g unless čl. 108 st. 5 (st. 5 is read as an exception to the bands of st. 1 for the fee paid when the appeal is lodged: st. 1 is paid on the estimated value in the tender documents (st. 2: 'na osnovu podataka o procijenjenoj vrijednosti nabavke iz tenderske dokumentacije'), and st. 5 names the case where that value is not known or not published and fixes 2.000,00 KM for it; what happens once the value is known (st. 5 sentence 2) is not modelled.). Not modelled: čl. 108 st. 5 (a computed outcome (the difference between the fee paid and the fee due once the value is established), later in the procedure; the schedule models the fee due when the appeal is lodged).",
+        "found_in": "MH-387",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zjn-14",
+      "pair": [
+        "čl. 14 st. 1",
+        "čl. 87 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "subject": "robaIliUsluge",
+          "authority": "tackaAiliC"
+        },
+        "point": [
+          0,
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn14",
+        "theorem": "BihLaw.Discovery.Zjn14.settled_c14_1_c87_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 14 st. 1–4 and čl. 87 st. 2–4: čl. 14 st. 1 and čl. 87 st. 3 both apply at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM (subject = robaIliUsluge, authority = tackaAiliC)",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 14 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Za nabavke vrijednosti manje od 50.000,00 KM, u slučaju robe i usluga, ili 80.000,00 KM, u slučaju radova, ugovorni organ može primijeniti jedan od postupaka utvrđenih ovim zakonom, izuzev direktnog sporazuma, uz obavezu ispunjenja propisanih uslova za svaki postupak."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 87 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-387 threshold-grid search with finite features on zjn-14: at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM (subject = robaIliUsluge, authority = tackaAiliC) both čl. 14 st. 1 and čl. 87 st. 3 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 87 st. 3 is strictly narrower): not a candidate. Readings taken as input: Measures in whole KM, as written; 'manje od', 'manja od' and 'nije jednaka ili veća od' strict, 'jednaka ili veća od', 'jednaka ili manja od' and 'nije veća od' inclusive. Čl. 14 tests the value only; the annual value of procurements of the same kind is a condition of čl. 87 st. 2–3 alone. Stances from the words: čl. 14 st. 1 and čl. 87 st. 4 'može' (permissions); čl. 14 st. 2 'obavezna je', st. 3 'dužan je', st. 4 'obavezan je', čl. 87 st. 2–3 'provodi' (duties). Each list of procedures is read as alternatives ('ili'): any one of them honours the duty. Čl. 14 st. 1 is read as written, a permission: 'izuzev direktnog sporazuma' leaves the direct agreement out of what it allows; it is not read a contrario as a prohibition. Kind of contracting authority: one value per row of čl. 14 st. 2 (tač. a and c of čl. 4 st. 1 share 250.000,00 KM, so they are one value). The values are read as exclusive: an authority of čl. 4 that procures for the activities of čl. 78–83 is a sectoral authority for that procurement (čl. 5 st. 1 tač. a, 'kada nabavlja robu, usluge ili radove za potrebe obavljanja djelatnosti'), and falls under tač. c only. Goods and services are one value of the subject: čl. 14 st. 1–2 and čl. 87 st. 2 never tell them apart ('robe i usluga', 'robe ili usluge'); works are the other. St. 3 names works only; čl. 87 st. 3 names all three subjects, so it tests no feature. Čl. 14 st. 4 takes its thresholds from st. 1–3 ('od vrijednosti iz stava (1)', 'manja od vrijednosti iz st. (2) i (3)'): for goods and services from 50.000,00 KM to below the authority's class of st. 2 (250.000, 400.000 or 800.000 KM), for works from 80.000,00 KM to below 9.000.000,00 KM. Čl. 87 st. 4 'za vrijednosti nabavke iz st. (2) i (3)' is read as the cases of st. 2 and st. 3, with both of their conditions (the value of the procurement and the annual value). That the annual value includes the procurement (annual ≥ value) is a constraint between two measures, which the grid does not take; every grid point used as a witness is checked against it by run.py (`constraints`). Exceptions, widenings and limits read: čl. 87 st. 2 widened by čl. 87 st. 4 (st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes); čl. 87 st. 3 widened by čl. 87 st. 4 (st. 4 names the values of st. 2 and st. 3 and lets the authority use one of the procedures of čl. 25–35 there ('može … provesti'): read together, the paragraph's duty is to use its own procedure or one of those. Read apart, st. 4 would give way wherever st. 2 or st. 3 applies (each is as narrow as st. 4 or narrower, so lex specialis points to them) and would have no effect at all; the noexc variant shows the collisions this reading removes). Not modelled: čl. 14 st. 1 (the conditions of each procedure (čl. 19 st. 1 'kao izuzetak', čl. 20–24, čl. 30) depend on facts the grid does not have (a failed open procedure, urgency, complexity); the sets of procedures are searched as listed, for every procurement alike); čl. 14 st. 5 (an additional duty about another conduct (publishing an English summary), not about which procedure; it cannot clash with the procedure rules); čl. 14 st. 6 (a competence of the Agency to propose amending the value classes; no rule on a procurement).",
+        "found_in": "MH-387",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zjn-61",
+      "pair": [
+        "čl. 61 st. 2 sentence 1",
+        "čl. 61 st. 2 sentence 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "kind": "ozbiljnost"
+        },
+        "point": [
+          0,
+          0,
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn61",
+        "theorem": "BihLaw.Discovery.Zjn61.settled_c61_2_s1_c61_2_s2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 61 st. 2–4: čl. 61 st. 2 sentence 1 and čl. 61 st. 2 sentence 2 both apply at vrijednost nabavke = 0 fening, procijenjena vrijednost ugovora = 0 fening, vrijednost ugovora = 0 fening (kind = ozbiljnost)",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 61 st. 2 sentence 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ može zahtijevati da se ponuda garantira odgovarajućom garancijom za ozbiljnost ponude."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 61 st. 2 sentence 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Garancija za ozbiljnost ponude ne može se zahtijevati ako je vrijednost nabavke manja od 100.000,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-387 threshold-grid search with finite features on zjn-61: at vrijednost nabavke = 0 fening, procijenjena vrijednost ugovora = 0 fening, vrijednost ugovora = 0 fening (kind = ozbiljnost) both čl. 61 st. 2 sentence 1 and čl. 61 st. 2 sentence 2 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 61 st. 2 sentence 2 is strictly narrower): not a candidate. Readings taken as input: Measures in whole fening: the threshold of st. 2 is written in KM with fening ('100.000,00 KM'), and the shares of st. 3 and st. 4 are amounts of money, counted in whole fening like the guarantee. The three values are kept apart, as the article words them: 'vrijednost nabavke' (the thresholds of st. 2 and st. 3), 'procijenjena vrijednost ugovora' (the share of st. 3) and 'vrijednost ugovora' (the share of st. 4). The grid does not equate them; BIH-0074's cross-check already noted that the article tells the procurement's value from the contract's. The kind of guarantee is a feature (čl. 61 st. 1 tač. a and b): a situation is one guarantee, so a rule on the bid guarantee and a rule on the performance guarantee never apply together. Stances from the words: st. 2 sentence 1 and st. 4 sentence 1 'može zahtijevati' (permissions); st. 2 sentence 2 and st. 4 sentence 2 'ne može se zahtijevati' and st. 3 'neće preći' (prohibitions, read as duties on the amount). 'Ne može se zahtijevati ako …' forbids requiring the guarantee at all: the lawful amount is 0. The permissions name no amount ('odgovarajućom garancijom'): they allow any amount, and their limits come from the prohibitions. Against st. 2 sentence 2 and st. 3 that is settled by lex specialis (both are narrower than st. 2 sentence 1); st. 4 sentence 1 is read with its own sentence 2 (limited_by). 'U slučaju kada je vrijednost nabavke jednaka ili veća od vrijednosti iz stava (2)' (st. 3) is 100.000,00 KM and above, inclusive; st. 2 sentence 2 'manja od 100.000,00 KM' is strict, so the two meet without a hole or an overlap. Exceptions, widenings and limits read: čl. 61 st. 4 sentence 1 limited by čl. 61 st. 4 sentence 2 (st. 4 is one paragraph about the performance guarantee: sentence 1 allows the authority to require one ('može zahtijevati … odgovarajućom garancijom'), naming no amount, and sentence 2, with the same conditions, forbids requiring it 'u iznosu većem od 10% od vrijednosti ugovora'. Read together, sentence 1 allows a guarantee of at most 10 % of the contract value. Read apart, the two sentences would collide wherever a guarantee is required and no priority rule could order them (same conditions, one act), so sentence 2 would have no effect; the noexc variant shows exactly that collision.). Not modelled: čl. 61 st. 1 (the definitions of the two kinds of guarantee; no rule on an amount. They define the feature 'kind'); čl. 61 st. 3 (sentence 2 of st. 3 (and the same sentence 3 of st. 4): a duty of a group of tenderers about who submits the guarantee, another addressee and conduct than the amount the authority requires); čl. 61 st. 5 (a prohibition about another conduct (rejecting a guarantee issued abroad), not about the amount required); čl. 61 st. 6 (a competence of the Agency to define the forms of guarantees by a bylaw; the bylaw is another act and is not in this schedule (one act per schedule)).",
+        "found_in": "MH-387",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zjn-61",
+      "pair": [
+        "čl. 61 st. 2 sentence 1",
+        "čl. 61 st. 3 sentence 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "kind": "ozbiljnost"
+        },
+        "point": [
+          10000000,
+          0,
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn61",
+        "theorem": "BihLaw.Discovery.Zjn61.settled_c61_2_s1_c61_3_s1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 61 st. 2–4: čl. 61 st. 2 sentence 1 and čl. 61 st. 3 sentence 1 both apply at vrijednost nabavke = 10000000 fening, procijenjena vrijednost ugovora = 0 fening, vrijednost ugovora = 0 fening (kind = ozbiljnost)",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 61 st. 2 sentence 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ može zahtijevati da se ponuda garantira odgovarajućom garancijom za ozbiljnost ponude."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 61 st. 3 sentence 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "U slučaju kada je vrijednost nabavke jednaka ili veća od vrijednosti iz stava (2) ovog člana, garancija za ozbiljnost ponude neće preći 1,5% procijenjene vrijednosti ugovora."
+          }
+        ],
+        "explanation": "Found by the MH-387 threshold-grid search with finite features on zjn-61: at vrijednost nabavke = 10000000 fening, procijenjena vrijednost ugovora = 0 fening, vrijednost ugovora = 0 fening (kind = ozbiljnost) both čl. 61 st. 2 sentence 1 and čl. 61 st. 3 sentence 1 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 61 st. 3 sentence 1 is strictly narrower): not a candidate. Readings taken as input: Measures in whole fening: the threshold of st. 2 is written in KM with fening ('100.000,00 KM'), and the shares of st. 3 and st. 4 are amounts of money, counted in whole fening like the guarantee. The three values are kept apart, as the article words them: 'vrijednost nabavke' (the thresholds of st. 2 and st. 3), 'procijenjena vrijednost ugovora' (the share of st. 3) and 'vrijednost ugovora' (the share of st. 4). The grid does not equate them; BIH-0074's cross-check already noted that the article tells the procurement's value from the contract's. The kind of guarantee is a feature (čl. 61 st. 1 tač. a and b): a situation is one guarantee, so a rule on the bid guarantee and a rule on the performance guarantee never apply together. Stances from the words: st. 2 sentence 1 and st. 4 sentence 1 'može zahtijevati' (permissions); st. 2 sentence 2 and st. 4 sentence 2 'ne može se zahtijevati' and st. 3 'neće preći' (prohibitions, read as duties on the amount). 'Ne može se zahtijevati ako …' forbids requiring the guarantee at all: the lawful amount is 0. The permissions name no amount ('odgovarajućom garancijom'): they allow any amount, and their limits come from the prohibitions. Against st. 2 sentence 2 and st. 3 that is settled by lex specialis (both are narrower than st. 2 sentence 1); st. 4 sentence 1 is read with its own sentence 2 (limited_by). 'U slučaju kada je vrijednost nabavke jednaka ili veća od vrijednosti iz stava (2)' (st. 3) is 100.000,00 KM and above, inclusive; st. 2 sentence 2 'manja od 100.000,00 KM' is strict, so the two meet without a hole or an overlap. Exceptions, widenings and limits read: čl. 61 st. 4 sentence 1 limited by čl. 61 st. 4 sentence 2 (st. 4 is one paragraph about the performance guarantee: sentence 1 allows the authority to require one ('može zahtijevati … odgovarajućom garancijom'), naming no amount, and sentence 2, with the same conditions, forbids requiring it 'u iznosu većem od 10% od vrijednosti ugovora'. Read together, sentence 1 allows a guarantee of at most 10 % of the contract value. Read apart, the two sentences would collide wherever a guarantee is required and no priority rule could order them (same conditions, one act), so sentence 2 would have no effect; the noexc variant shows exactly that collision.). Not modelled: čl. 61 st. 1 (the definitions of the two kinds of guarantee; no rule on an amount. They define the feature 'kind'); čl. 61 st. 3 (sentence 2 of st. 3 (and the same sentence 3 of st. 4): a duty of a group of tenderers about who submits the guarantee, another addressee and conduct than the amount the authority requires); čl. 61 st. 5 (a prohibition about another conduct (rejecting a guarantee issued abroad), not about the amount required); čl. 61 st. 6 (a competence of the Agency to define the forms of guarantees by a bylaw; the bylaw is another act and is not in this schedule (one act per schedule)).",
+        "found_in": "MH-387",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zjn-87",
+      "pair": [
+        "čl. 87 st. 2",
+        "čl. 87 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "subject": "robaIliUsluge"
+        },
+        "point": [
+          0,
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn87",
+        "theorem": "BihLaw.Discovery.Zjn87.settled_c87_2_c87_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0084",
+          "status": "rejected",
+          "kind": "duty_conflict"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 87 st. 2–3: čl. 87 st. 2 and čl. 87 st. 3 both apply at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM (subject = robaIliUsluge)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 87 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 87 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-387 threshold-grid search with finite features on zjn-87: at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM (subject = robaIliUsluge) both čl. 87 st. 2 and čl. 87 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 87 st. 3 is strictly narrower): not a candidate. Readings taken as input: Measures in whole KM, as written; 'manja od' strict, 'jednaka ili manja od' inclusive, 'nije jednaka ili veća od' strict, 'nije veća od' inclusive. That the annual value includes the purchase (annual ≥ value) is a constraint between two measures, which the grid does not take: the search ranges over pairs that break it too. Every grid point used as a witness is checked against it by run.py (`constraints`). Goods and services are one value of the feature 'subject': st. 2 and st. 3 never tell them apart ('robe ili usluge', 'robe, usluga ili radova'); čl. 2 st. 1 tač. a defines the three kinds of contract. St. 3 names all three subjects, so it tests no feature. Not modelled: čl. 87 st. 4 (a permission across both paragraphs; this schedule keeps the single-procedure outcome of MH-355/MH-374, and st. 4 is modelled with set-valued outcomes in zjn-14 (MH-383), as a permission and as widening st. 2 and st. 3).",
+        "found_in": "MH-387",
+        "found_at": "2026-12-16"
+      }
+    }
+  ]
+}

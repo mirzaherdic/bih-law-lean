@@ -18,7 +18,8 @@ enough to look, measure by measure, at `0` and the named thresholds: a finite gr
   exactly what the surface says (`Condition.eval_compile`): strict and inclusive endpoints differ
   by one whole unit, never by a guess;
 * refuses what the grid cannot decide (`Unsupported`): a measure compared with another measure, a
-  computed value or outcome (a percentage of the amount, a date plus some days), an open term, a
+  computed value or outcome (a percentage of the amount, a date plus some days; an upper bound that is a
+  share of a measure is taken by `SBound`, MH-387, at the end of this module), an open term, a
   measure that is not counted in non-negative whole units (a dense or signed quantity), a
   threshold in another unit than its measure (no conversion is ever assumed, so calendar days are
   never working days and KM are never fening). Such a schedule gets `unsupported`, not a result;
@@ -953,5 +954,193 @@ theorem collide_of_found {ns : List (MixedThresholdNorm S C Out O R)} {limit : N
 end MixedThresholdNorm
 
 end Mixed
+
+/-! ## Bounds as a share of a measure (MH-387)
+
+'Garancija … neće preći 1,5% procijenjene vrijednosti ugovora': the upper end of the bound is not a constant
+but a **share of a measure** of the case. `Lim` is a constant or the share `p/q` of measure `m`, rounded down
+to whole units; rounding down is no reading, because the conduct is counted in whole units too
+(`Lim.share_exact`: a whole amount is at most `p/q` of `x` exactly when it is at most `⌊x·p/q⌋`). At each
+value of the measures a share bound is a `Bound` (`SBound.at`), so `Bound.clash_iff` and `Bound.escapes_iff`
+hold for it pointwise.
+
+The grid stays exact because the clash of two stanced share bounds is itself a threshold condition on the
+measures (`clashSC`): `⌊x·p/q⌋ < L` holds exactly when `x < ⌈L·q/p⌉` (`share_lt_iff`), so each comparison of a
+share with a constant adds one **derived threshold** to the measure the share is of. `clashSC_iff` proves the
+condition equal to `PermOutcomes.bounds.clashS` at every value. A probe on the conjunction of two rules'
+conditions with their `clashSC` therefore has those derived thresholds among its constants, and the grid of
+`checkGaps` decides it for every value (`checkGaps_none`, `checkGaps_found`), with no monotonicity argument.
+What the condition cannot express it marks `computed` (two different shares compared; a share with `p = 0`
+or `q = 0`), which every check answers `unsupported`. -/
+
+/-- The upper end of a bound: a constant, or the share `p/q` of measure `m` rounded down. -/
+inductive Lim where
+  | const (k : Nat)
+  | share (m p q : Nat)
+  deriving DecidableEq, Repr
+
+/-- The limit at the values `x` of the measures. -/
+def Lim.at (x : Nat → Nat) : Lim → Nat
+  | .const k => k
+  | .share m p q => x m * p / q
+
+/-- **Rounding down is exact** for a ceiling on whole units: a whole amount `a` is at most `p/q` of `v`
+(`a · q ≤ v · p`) exactly when it is at most `⌊v · p / q⌋`. -/
+theorem Lim.share_exact {a v p q : Nat} (hq : 0 < q) : a ≤ v * p / q ↔ a * q ≤ v * p :=
+  Nat.le_div_iff_mul_le hq
+
+/-- A bound whose upper end may be a share of a measure (`hi = none`: no upper end). -/
+structure SBound where
+  lo : Nat := 0
+  hi : Option Lim := none
+  deriving DecidableEq, Repr
+
+/-- The bound at the values `x` of the measures. -/
+def SBound.at (x : Nat → Nat) (b : SBound) : Bound := ⟨b.lo, b.hi.map (Lim.at x)⟩
+
+/-- `⌊x · p / q⌋ < L` exactly when `x < ⌈L · q / p⌉`: the derived threshold. -/
+theorem share_lt_iff {x p q L : Nat} (hp : 0 < p) (hq : 0 < q) :
+    x * p / q < L ↔ x < (L * q + p - 1) / p := by
+  rw [Nat.div_lt_iff_lt_mul hq, show (x < (L * q + p - 1) / p) ↔ (x + 1 ≤ (L * q + p - 1) / p) from Iff.rfl,
+    Nat.le_div_iff_mul_le hp, Nat.succ_mul]
+  generalize x * p = a
+  generalize L * q = b
+  omega
+
+/-- The unit of measure `m` (empty if undeclared; `Condition.problems` reports that). -/
+def unitOf (ms : List Measure) (m : Nat) : String := (ms[m]?.map Measure.unit).getD ""
+
+/-- A condition for a decided truth value. -/
+def ofBool (b : Bool) : Condition := if b then .always else .not .always
+
+theorem holds_ofBool (b : Bool) (x : Nat → Nat) : (ofBool b).Holds x ↔ b = true := by
+  cases b <;> simp [ofBool, Condition.Holds]
+
+theorem problems_ofBool (ms : List Measure) (b : Bool) : (ofBool b).problems ms = [] := by
+  cases b <;> rfl
+
+/-- "The limit is below `L`" as a threshold condition. -/
+def Lim.ltC (ms : List Measure) (L : Nat) : Lim → Condition
+  | .const k => ofBool (decide (k < L))
+  | .share m p q =>
+    if 0 < p ∧ 0 < q then .atom (.cmp m .lt ((L * q + p - 1) / p) (unitOf ms m))
+    else .atom (.computed "a share with p = 0 or q = 0")
+
+theorem Lim.ltC_iff (ms : List Measure) (L : Nat) (l : Lim) (x : Nat → Nat) (h : (l.ltC ms L).problems ms = []) :
+    (l.ltC ms L).Holds x ↔ l.at x < L := by
+  cases l with
+  | const k => simp [Lim.ltC, Lim.at, holds_ofBool]
+  | share m p q =>
+    by_cases hpq : 0 < p ∧ 0 < q
+    · simp only [Lim.ltC, hpq, and_self, ↓reduceIte, Condition.Holds, Atom.Holds, Cmp.Holds, Lim.at]
+      exact (share_lt_iff hpq.1 hpq.2).symm
+    · simp [Lim.ltC, hpq, Condition.problems, Atom.problems] at h
+
+/-- "The first limit is below the second" as a threshold condition. Two different shares are not compared
+(`computed`, so unsupported); a share is never below itself. -/
+def Lim.lt2 (ms : List Measure) : Lim → Lim → Condition
+  | .const a, .const b => ofBool (decide (a < b))
+  | .share m p q, .const b => (Lim.share m p q).ltC ms b
+  | .const a, .share m p q => .not ((Lim.share m p q).ltC ms (a + 1))
+  | .share m p q, .share m' p' q' =>
+    if m = m' ∧ p = p' ∧ q = q' then .not .always else .atom (.computed "two shares compared")
+
+theorem Lim.lt2_iff (ms : List Measure) (a b : Lim) (x : Nat → Nat) (h : (Lim.lt2 ms a b).problems ms = []) :
+    (Lim.lt2 ms a b).Holds x ↔ a.at x < b.at x := by
+  cases a with
+  | const a => cases b with
+    | const b => simp [Lim.lt2, Lim.at, holds_ofBool]
+    | share m p q =>
+      simp only [Lim.lt2, Condition.problems] at h
+      simp only [Lim.lt2, Condition.Holds, Lim.ltC_iff ms _ _ x h, Lim.at]
+      omega
+  | share m p q => cases b with
+    | const b =>
+      simp only [Lim.lt2] at h ⊢
+      exact Lim.ltC_iff ms b _ x h
+    | share m' p' q' =>
+      by_cases he : m = m' ∧ p = p' ∧ q = q'
+      · obtain ⟨rfl, rfl, rfl⟩ := he
+        simp [Lim.lt2, Condition.Holds]
+      · simp [Lim.lt2, he, Condition.problems, Atom.problems] at h
+
+/-- The clash of two duties with share bounds, as a threshold condition (`Bound.clash` at each value). -/
+def SBound.clashC (ms : List Measure) (a b : SBound) : Condition :=
+  match a.hi, b.hi with
+  | none, none => .not .always
+  | some h, none => h.ltC ms (max a.lo b.lo)
+  | none, some h => h.ltC ms (max a.lo b.lo)
+  | some h₁, some h₂ => .or (h₁.ltC ms (max a.lo b.lo)) (h₂.ltC ms (max a.lo b.lo))
+
+/-- A permission with bound `p` escapes a duty with bound `d`, as a threshold condition (`Bound.escapes`). -/
+def SBound.escC (ms : List Measure) (p d : SBound) : Condition :=
+  match p.hi, d.hi with
+  | none, none => ofBool (decide (p.lo < d.lo))
+  | none, some _ => .always
+  | some ph, none => .and (.not (ph.ltC ms p.lo)) (ofBool (decide (p.lo < d.lo)))
+  | some ph, some h => .and (.not (ph.ltC ms p.lo)) (.or (ofBool (decide (p.lo < d.lo))) (Lim.lt2 ms h ph))
+
+/-- The clash of two stanced share bounds as a threshold condition: two duties by `clashC`, a permission and
+a duty by `escC`, two permissions never. -/
+def clashSC (ms : List Measure) : Stance × SBound → Stance × SBound → Condition
+  | (.duty, a), (.duty, b) => SBound.clashC ms a b
+  | (.permission, p), (.duty, d) => SBound.escC ms p d
+  | (.duty, d), (.permission, p) => SBound.escC ms p d
+  | (.permission, _), (.permission, _) => .not .always
+
+theorem SBound.clashC_iff (ms : List Measure) (a b : SBound) (x : Nat → Nat)
+    (h : (SBound.clashC ms a b).problems ms = []) :
+    (SBound.clashC ms a b).Holds x ↔ (a.at x).clash (b.at x) = true := by
+  obtain ⟨la, ha⟩ := a
+  obtain ⟨lb, hb⟩ := b
+  cases ha with
+  | none => cases hb with
+    | none => simp [SBound.clashC, SBound.at, Bound.clash, Condition.Holds]
+    | some h₂ =>
+      simp only [SBound.clashC] at h ⊢
+      simp only [Lim.ltC_iff ms _ _ x h, SBound.at, Option.map, Bound.clash, decide_eq_true_eq]
+  | some h₁ => cases hb with
+    | none =>
+      simp only [SBound.clashC] at h ⊢
+      simp only [Lim.ltC_iff ms _ _ x h, SBound.at, Option.map, Bound.clash, decide_eq_true_eq]
+    | some h₂ =>
+      simp only [SBound.clashC, Condition.problems, List.append_eq_nil] at h ⊢
+      simp only [Condition.Holds, Lim.ltC_iff ms _ _ x h.1, Lim.ltC_iff ms _ _ x h.2, SBound.at, Option.map,
+        Bound.clash, decide_eq_true_eq]
+      omega
+
+theorem SBound.escC_iff (ms : List Measure) (p d : SBound) (x : Nat → Nat)
+    (h : (SBound.escC ms p d).problems ms = []) :
+    (SBound.escC ms p d).Holds x ↔ (p.at x).escapes (d.at x) = true := by
+  obtain ⟨lp, hp⟩ := p
+  obtain ⟨ld, hd⟩ := d
+  cases hp with
+  | none => cases hd with
+    | none => simp [SBound.escC, SBound.at, Bound.escapes, holds_ofBool]
+    | some h₂ => simp [SBound.escC, SBound.at, Bound.escapes, Condition.Holds]
+  | some ph => cases hd with
+    | none =>
+      simp only [SBound.escC, Condition.problems, List.append_eq_nil] at h ⊢
+      simp only [Condition.Holds, Lim.ltC_iff ms _ _ x h.1, holds_ofBool, SBound.at, Option.map, Bound.escapes,
+        decide_eq_true_eq]
+      omega
+    | some h₂ =>
+      simp only [SBound.escC, Condition.problems, List.append_eq_nil] at h ⊢
+      simp only [Condition.Holds, Lim.ltC_iff ms _ _ x h.1, holds_ofBool, Lim.lt2_iff ms _ _ x h.2.2,
+        SBound.at, Option.map, Bound.escapes, decide_eq_true_eq]
+      omega
+
+/-- **The share clash is a threshold condition**: wherever `clashSC` has no unsupported part, it holds at
+the values `x` exactly when the two stanced bounds, evaluated at `x`, clash (`PermOutcomes.clashS`, itself
+`Deontic.Clash` by `PermOutcomes.clashS_iff`). -/
+theorem clashSC_iff (ms : List Measure) (k₁ k₂ : Stance) (b₁ b₂ : SBound) (x : Nat → Nat)
+    (h : (clashSC ms (k₁, b₁) (k₂, b₂)).problems ms = []) :
+    (clashSC ms (k₁, b₁) (k₂, b₂)).Holds x ↔
+      PermOutcomes.bounds.clashS (k₁, b₁.at x) (k₂, b₂.at x) = true := by
+  cases k₁ <;> cases k₂
+  · exact SBound.clashC_iff ms b₁ b₂ x h
+  · exact SBound.escC_iff ms b₂ b₁ x h
+  · exact SBound.escC_iff ms b₁ b₂ x h
+  · simp [clashSC, Condition.Holds, PermOutcomes.clashS]
 
 end BihLaw.Threshold
