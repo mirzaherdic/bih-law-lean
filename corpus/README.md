@@ -396,6 +396,28 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and a `covered` record. In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
+- Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) use the
+  MH-144 addressees, with the cantonal bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta USK)`,
+  `government (Vlada USK)`, `Assembly (Skupština USK)`, `pedagogical institute (Pedagoški zavod USK)`, `council (Savjet za
+  visoko obrazovanje)`, `educational inspector`, `canton` (the cantonal budget); further school organs follow the MH-144
+  form (`school (assistant director; pomoćnik direktora)`, `school (secretary)`, `school (acting director)`), the school's
+  kind `school (primary; osnovna škola)`, `school (secondary; srednja škola)`, `school (public)`, `school (private)`;
+  `trainee teacher (pripravnik)`, `teaching assistant` (asistent u nastavi), `subject-teachers' group (stručni aktiv)`,
+  `pupils' residence (dom učenika)`, `centre for pupils with developmental difficulties (centar)`; in higher education the
+  organs `higher education institution (council of the organisational unit; vijeće organizacione jedinice)`, `(rector, or
+  director of a college)`, `(dean, or director of the organisational unit)`, and `academic staff member (<title>)`
+  (`academic staff member (docent)`, `(associate; asistent)`). Further value keys: `distance_km` (free transport),
+  `duration_years` / `duration_weeks`, `period_years_min` / `period_months_max`, `reelection_count_max`,
+  `election_periods_min`, `count_min_publications`, `count_min_books` and the like (selection conditions),
+  `grade_average_min_alt` (an average on the other grading scale, "8,0 ili 3,5"), `prison_months_min` /
+  `prison_months_max` (a conviction that bars employment), `lessons_per_day_max`, `lessons_per_week_max`. Lists that mix
+  one- and two- or three-letter labels ("a)" … "z)", "aa)" … "hh)", "aaa)" … "hhh)") cite the one-letter items `tač. a` …
+  `tač. z` (also "q)", "w)", "x)", "y)", which the primary law uses); the longer labels have no `tač.` form
+  (check_norms): each such item is a further norm on the paragraph, the item named at the start of `action` ("(tač. aa)
+  …") and its `quote` copied from the item's own words, so that `coverage.py` links it. The secondary law's čl. 164
+  prints its paragraphs (1)–(4) and then (1)–(3) again: the second run is cited on `čl. 164` with a condition naming the
+  printed paragraph. "Ovaj propis" in the secondary law means the law itself. Leads noticed while reading:
+  `documentation/leads/mh-148-usk-education.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,
