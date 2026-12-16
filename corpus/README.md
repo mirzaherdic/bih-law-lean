@@ -348,6 +348,24 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   MH-119; a provision applying only during a transitional period carries the period as a condition; a provision a
   Constitutional Court decision annulled (RS čl. 95, 166, and parts of čl. 141 and 164) is extracted from the text that
   stands, with a condition naming the decision where a part was annulled.
+- Pension and disability insurance bylaws (MH-132: the four RS bylaws in `corpus/`; no FBiH one is ingested) use the
+  MH-131 addressees and the bylaw conventions of MH-70, MH-76, MH-113 and MH-126. The Uredba o medicinskom vještačenju
+  names the Fund's organs: `medical assessment body (first instance; organ vještačenja u prvom stepenu)`, `(second
+  instance; …)`, `(expert at first instance; vještak u prvostepenom postupku)`, `(expert at second instance; …)`, `(review
+  body; organ za reviziju)`, `(review experts; …)`, `(head; rukovodilac organa vještačenja)`, `(expert who gave the finding;
+  …)`; `pension insurer (deciding body at first instance; organ rješavanja u prvom stepenu)`, `(… second instance …)`,
+  `pension insurer (director; direktor Fonda)`, `pension insurer (extraordinary control commission; …)`; and `family doctor
+  (doktor porodične medicine)`, `health institution (zdravstvena ustanova)`, `applicant (podnosilac zahtjeva)`. The
+  rulebook on increased-duration jobs adds `commission (Komisija za utvrđivanje radnih mjesta …)`, `authorised organisation
+  (ovlašćena organizacija)` and `labour inspector`, `trade union`, `worker` as in MH-69; the two lists' 'иновира се' names
+  the minister with a condition that the text names no actor. The forms (Прилог 1) and lists (Прилог 2, the lists of
+  diseases and impairments, the Methodology) are not ingested: norms pointing to them carry "the annex (…) is not
+  ingested", and the lists' norms carry the doubt of the 103/25 amendments whose text was not found. The contents of a
+  form or record are one norm on the paragraph (`covered` records where the items are Cyrillic letters); a
+  'Подносилац захтјева из члана 3. став 2.' that fits only the employer is kept with a condition saying so. Further
+  value keys: `work_experience_years_min`, `age_years_below` (an exclusive bound, 'испод 50 година'),
+  `months_effective` / `months_credited_min` / `months_credited_max` (12 months counted as 13 to 18),
+  `document_age_months_max`, `count_min`.
 - Education laws (MH-144) use these addressees where they fit: `school` (škola; the kind follows where the text names
   one: `school (primary; osnovna škola)`, `school (secondary)`, `school (vocational; stručna škola)`, `school (music)`,
   `school (private)`), `school (its organ)` where the text names the organ that acts: `school (director; direktor)`,
