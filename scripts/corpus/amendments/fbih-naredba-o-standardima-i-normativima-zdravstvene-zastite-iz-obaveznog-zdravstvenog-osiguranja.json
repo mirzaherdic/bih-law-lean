@@ -1,0 +1,25 @@
+[
+  {"op": "replace", "by": "107/14 tač. I", "article": "čl. 10", "paragraph": 1, "old": ",\nb) normativ vremena.", "new": ",", "inserts": []},
+  {"op": "delete_paragraph", "by": "107/14 tač. II", "article": "čl. 11", "paragraph": 1, "expect": "(1) Normativ vremena predstavlja"},
+  {"op": "replace", "by": "107/14 tač. II", "article": "čl. 11", "paragraph": 1, "old": "(2) Normativ medicinskog kadra", "new": "(1) Normativ medicinskog kadra", "inserts": [], "renumber": "a dosadašnji stavak (2) postaje stavak (1)"},
+  {"op": "replace_article", "by": "107/14 tač. III", "article": "čl. 12", "expect": "(1) Normativ vremena čini", "paragraphs": ["(brisano)"], "inserts": []},
+  {"op": "insert_article", "by": "107/14 tač. IV", "after": "čl. 15", "article": {"article": "čl. 15a", "paragraphs": [
+    "(1) Nomenklatura usluga zdravstvene zaštite čini pregled usluga koje se pružaju u zdravstvenim ustanovama koje obavljaju zdravstvenu djelatnost na primarnoj, sekundarnoj i tercijarnoj razini zdravstvene zaštite.",
+    "(2) Nomenklatura usluga iz stavka (1) ove točke utvrđena je u Prilogu broj 2., koji čini sastavni dio ove naredbe.",
+    "(3) Zdravstvena ustanova koja obavlja zdravstvenu djelatnost na primarnoj, sekundarnoj i tercijarnoj razini zdravstvene zaštite može pružati samo one zdravstvene usluge iz stavka (2) ove točke, koje su sukladne djelatnosti za koju je zdravstvena ustanova osnovana, a koje su utvrđene propisima o zdravstvenoj zaštiti."]}},
+  {"op": "set_title", "by": "107/14 tač. IV", "article": "čl. 15a", "field": "part", "text": "NOMENKLATURA USLUGA ZDRAVSTVENE ZAŠTITE", "inserts": ["NOMENKLATURA USLUGA ZDRAVSTVENE ZAŠTITE"]},
+  {"op": "insert_article", "by": "107/14 tač. IV", "after": "čl. 15a", "article": {"article": "čl. 15b", "paragraphs": [
+    "(1) Praćenje primjene standarda i normativa zdravstvene zaštite, kao i nomenklature usluga zdravstvene zaštite osigurava se putem Stručnog povjerenstva koje formira federalni ministar zdravstva posebnim rješenjem, a koja u svom radu surađuje sa zdravstvenim ustanovama, zdravstvenim profesionalcima, komorama u zdravstvu, stručnim udrugama, zavodima zdravstvenog osiguranja i drugim subjektima u sektoru zdravstva.",
+    "(2) Stručno povjerenstvo iz stavka (1) ove točke najmanje jednom godišnje revidira standarde i normative zdravstvene zaštite, kao i nomenklaturu usluga zdravstvene zaštite utvrđene ovom naredbom."]}},
+  {"op": "set_title", "by": "107/14 tač. IV", "article": "čl. 15b", "field": "part", "text": "PRAĆENJE PRIMJENE STANDARDA I NORMATIVA ZDRAVSTVENE ZAŠTITE I NOMENKLATURE USLUGA ZDRAVSTVENE ZAŠTITE", "inserts": ["PRAĆENJE PRIMJENE STANDARDA I NORMATIVA ZDRAVSTVENE ZAŠTITE I NOMENKLATURE USLUGA ZDRAVSTVENE ZAŠTITE"]},
+  {"op": "insert_article", "by": "58/18 tač. II", "after": "čl. 3", "article": {"article": "čl. 3a", "paragraphs": [
+    "(1) Normativ zdravstvene zaštite utvrđuje se brojem osiguranih osoba po jednom radnom timu.",
+    "(2) Normativi broja osiguranika su prikazani tako da obuhvataju sve dobne skupine osiguranih osoba bez obzira što pojedini timovi (prema djelatnostima) pružaju zdravstvene usluge samo određenoj dobnoj ili spolnoj skupini."]}},
+  {"op": "replace_article", "by": "58/18 tač. III", "article": "čl. 4", "expect": "Standard primarne zdravstvene zaštite utvrđuje se", "paragraphs": [
+    "(1) Standard primarne zdravstvene zaštite utvrđuje se brojem osiguranih osoba po jednom radnom timu, po specijalnostima.",
+    "(2) U okviru zdravstvene zaštite predškolske djece obvezno je u svakom kantonu organizirati rad najmanje jednog tima za imunizaciju i jednog tima za rani rast i razvoj."]},
+  {"op": "replace_article", "by": "58/18 tač. IV", "article": "čl. 5", "expect": "Za sekundarnu i tercijarnu razinu", "paragraphs": ["(brisano)"], "inserts": []},
+  {"op": "replace_article", "by": "58/18 tač. V", "article": "čl. 6", "expect": "Standard hitne medicinske pomoći", "paragraphs": [
+    "(1) Standard hitne medicinske pomoći, higijensko-epidemiološke djelatnosti, te djelatnosti epidemiologije, higijene i socijalne medicine, organizacije i ekonomike zdravstva utvrđuje se brojem stanovnika po jednom radnom timu, po specijalnosti, s tim da se dio sredstava financira iz obveznog zdravstvenog osiguranja, a dio iz proračuna osnivača.",
+    "(2) Sudjelovanje sredstava zdravstvenog osiguranja u financiranju ovih djelatnosti iznosi 90%."]}
+]

@@ -447,13 +447,23 @@ def points_as_articles(lines: list[str], heading: str) -> list[str]:
 
 
 ROMAN_POINT = re.compile(r"^([IVXL]+)\.$")
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
 
 
-def roman_points_as_articles(lines: list[str], heading: str) -> list[str]:
+def roman(numeral: str) -> int:
+    """'XIV' → 14."""
+    values = [ROMAN[c] for c in numeral]
+    return sum(-v if i + 1 < len(values) and v < values[i + 1] else v for i, v in enumerate(values))
+
+
+def roman_points_as_articles(lines: list[str], heading: str, arabic: bool = False) -> list[str]:
     """An act divided into points numbered in Roman numerals, each on a line of its own ('I.', 'II.'), instead of
     articles (an FBiH decision of the Parliament, MH-400): the line becomes the heading '<heading> I.', so
-    split_articles stores point I as 'čl. I'."""
-    return [f"{heading} {m.group(1)}." if (m := ROMAN_POINT.match(line)) else line for line in lines]
+    split_articles stores point I as 'čl. I'. arabic: the heading gets the number in Arabic numerals ('<heading> 14.'
+    for 'XIV.', stored as 'čl. 14'), for an act whose amendments insert lettered points ('IIIa.', stored as 'čl. 3a'),
+    which the tools read only after an Arabic number (MH-401)."""
+    return [f"{heading} {roman(m.group(1)) if arabic else m.group(1)}." if (m := ROMAN_POINT.match(line)) else line
+            for line in lines]
 
 
 def source_lines(act: dict, offline: bool) -> list[str]:
@@ -499,7 +509,7 @@ def build(act: dict, offline: bool) -> None:
     if act.get("points_as_articles"):
         lines = points_as_articles(lines, act["points_as_articles"])
     if act.get("roman_points_as_articles"):
-        lines = roman_points_as_articles(lines, act["roman_points_as_articles"])
+        lines = roman_points_as_articles(lines, act["roman_points_as_articles"], act.get("roman_points_arabic", False))
     articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]),
                               numbered_paragraphs=act.get("numbered_paragraphs", False),
                               line_paragraphs=act.get("line_paragraphs", False),
@@ -507,6 +517,21 @@ def build(act: dict, offline: bool) -> None:
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
+    if act.get("first_part"):   # a division title split_articles takes for the act's own title (MH-401)
+        title = act["first_part"]
+        if lines.count(title) != 1:
+            raise SystemExit(f"{act['slug']}: first_part {title!r} is not one line of the act")
+        first = [i for i, a in enumerate(articles) if a["article"].startswith("čl. ")]
+        if articles[first[0]].get("part"):
+            raise SystemExit(f"{act['slug']}: first_part {title!r}, but {articles[first[0]]['article']} has a part")
+        for i in first:
+            if articles[i].get("part"):
+                break
+            articles[i] = {"article": articles[i]["article"], "part": title,
+                           **{k: v for k, v in articles[i].items() if k != "article"}}
+        notes.append(f"The division title '{title}' printed between the act's title and its first article is set as "
+                     f"the part of the articles up to the next division title (split_articles cannot tell it from "
+                     f"the act's title in capitals).")
     if act.get("amendments"):
         log = apply_amendments(act, articles, offline)
         notes.append(f"Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/"
