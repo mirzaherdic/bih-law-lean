@@ -222,7 +222,11 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   cash transaction reported or a customer identified from that sum), `percent` / `percent_min` / `percent_max` (capital
   ratios, holding shares, exposure limits), `ratio_min`, `count` / `count_min` / `count_max` (e.g. board members),
   `period_years` / `period_years_min` / `period_years_max` (a term of office), `period_months`, `period_days`,
-  `retention_years_min` / `retention_years` (records kept), `deadline_date`, `applies_from` (an ISO date), `age_years_min`.
+  `retention_years_min` / `retention_years` (records kept), `deadline_date`, `applies_from` (an ISO date), `age_years_min`,
+  `work_experience_years_min` and `ects_credits_min` (a board member's or ombudsman's qualifications), `count_per_year_min` /
+  `reports_per_year_min`, `notice_days_min` / `notice_months_max` and the like, `extension_months_max`, `fine_multiplier` (a
+  repeated offence). List items labelled with two letters ("aa)", "fff)") or with đ, ž, lj have no `tač.` form: they are
+  further norms on the paragraph (or article), the item named at the start of `action` ("(tač. aa) …").
   Penal provisions: one norm per listed conduct (modality `prohibition`), with the fine range of the legal person in
   `fine_min_km` / `fine_max_km`; the responsible person's (or natural person's) range is a further norm on the paragraph
   that names it. A provision that applies only during a transitional period carries that period as a condition.
