@@ -69,8 +69,9 @@ HEADER = "the gazette's running header, which the text layer puts inside the par
 # that stay in their paragraph: 'a. Pro gram …', '4.1. hematološki …', '2. Preventivni programi za odrasle' (MH-400).
 PACKAGE_ITEM = re.compile(r"^(\d{1,2}\.(\d{1,2}\.)?|[a-g]\.)\s")
 AMENDMENTS_21_09 = ("Amendments: the act lists of Službene novine FBiH 2009–2026 (gazette_toc.py --gazette fbih --match "
-                    "'OSNOVNOG PAKETA' --match 'PAKETA ZDRAVSTVENIH', read 2026-12-16, MH-400) list no act amending it "
-                    "(MH-124 found none either).")
+                    "'OSNOVNOG PAKETA' --match 'PAKETA ZDRAVSTVENIH', read 2026-12-16, MH-400; 1 833 issues) list 21/09 "
+                    "itself and no act amending it (MH-124 found none either); six issues list no act and their PDFs "
+                    "were not conclusive (2012/072, 2018/090, 2019/059 and 061, 2022/004 and 005).")
 LAW_RS = "Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju)"
 
 

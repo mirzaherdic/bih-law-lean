@@ -11,7 +11,7 @@
   "source_urls": [
     "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1132_odluka-o-utvrdjivanju-osnovnog-paketa-zdr-prava-21-09.pdf"
   ],
-  "fetched_at": "2026-12-16T20:55:37Z",
+  "fetched_at": "2026-12-16T21:02:15Z",
   "consolidated": false,
   "articles": 20,
   "notes": [
@@ -24,7 +24,7 @@
     "The gazette's masthead ('Godina XVI – Broj 21 Srijeda, 1. 4. 2009. godine', 'S A R A J E V O', 'ISSN 1512-7079'), which the text layer puts inside točka IV, is dropped.",
     "The old gazette font draws č, ž, š, ć, đ, Č, Ž, Š on ASCII code points; decoded by yu_font.decode. The PDF's fonts are CC-TimesRoman (regular, bold) and TimesNewRoman, not the Cyrillic YU font CirTimes (MH-407): the page is the Latin edition, as a Croatian text must be.",
     "Kept as published: 'i to kako sijedi' (X), '33. radiodijagnostika' with no semicolon (VIII st. 2), 'insuficijencija/ hemodijaliza' (XI, the space as the text layer has it), and XVII st. 2, which names 'Odlukom iz stavka 2. ove točke' within stavak 2 itself (the Odluka o maksimalnim iznosima neposrednog sudjelovanja … it names; the Bosnian copy reads the same).",
-    "Amendments: the act lists of Službene novine FBiH 2009–2026 (gazette_toc.py --gazette fbih --match 'OSNOVNOG PAKETA' --match 'PAKETA ZDRAVSTVENIH', read 2026-12-16, MH-400) list no act amending it (MH-124 found none either).",
+    "Amendments: the act lists of Službene novine FBiH 2009–2026 (gazette_toc.py --gazette fbih --match 'OSNOVNOG PAKETA' --match 'PAKETA ZDRAVSTVENIH', read 2026-12-16, MH-400; 1 833 issues) list 21/09 itself and no act amending it (MH-124 found none either); six issues list no act and their PDFs were not conclusive (2012/072, 2018/090, 2019/059 and 061, 2022/004 and 005).",
     "Lines joined (a paragraph broken in the source): 'ranja u Federaciji, kao i veri' + 'fi - cirane zdravstvene ustano'; the previous line + 'Zakona o zdravstvenom osiguran'; the previous line + '26. godine starosti;'.",
     "Corrected: 'stomatološkoprotetsku pomoć i stomatološko- protetske' → 'stomatološko-protetsku pomoć i stomatološko-protetske' (a compound hyphenated at a line end, which the text layer joins without its hyphen; the act writes it with the hyphen elsewhere).",
     "Corrected: 'javno-zdravstvenih i preventivnopromotivnih' → 'javno-zdravstvenih i preventivno-promotivnih' (a compound hyphenated at a line end, which the text layer joins without its hyphen; the act writes it with the hyphen elsewhere).",
