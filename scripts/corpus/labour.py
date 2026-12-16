@@ -363,7 +363,15 @@ NOTES_RS = [
     "with its gazette page (Ministry copy): they differ only in 'Ovaj zakon se objavljuje' / 'objavljuje se'; "
     "Zakon o izmjenama i dopunama Zakona o radu 119/21 (29 December 2021, in force 1 January 2022), compared word by "
     "word with its gazette page (Ministry copy): they differ only in 'br. 01/16' / '1/16' and 'se objavljuje' / "
-    "'objavljuje se'; Zakon o izmjeni Zakona o radu 112/23 (22 December 2023, in force 1 January 2024), its new čl. 112 "
+    "'objavljuje se'. Both were compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict' "
+    "for amending laws, MH-381); their own wording differs only in the gazette's house style, each written as the "
+    "gazette prints it (labour.py, gazette_wording, gazette_wording_all): a comma before 'koji/koja glasi (glase)' "
+    "after the number of a new paragraph, item or article (66/18 5 times, 119/21 5 times), commas around 'koji postaje "
+    "stav 4' (119/21 čl. 6), no comma after the citation of the act (both čl. 1) and after 'rokovima' (119/21 čl. 16), "
+    "and in 66/18 a full stop after the quotation mark that closes a quoted text (3 times), where the gazette twice "
+    "prints a comma instead (after the new čl. 121 st. 4 and čl. 123 st. 3: 'doprinose.”,', 'na dohodak.”,'; kept as "
+    "printed, as its text layer reads). Every inserted text was found in the gazette pages with its case too; no "
+    "text of the act changed. Zakon o izmjeni Zakona o radu 112/23 (22 December 2023, in force 1 January 2024), its new čl. 112 "
     "found in the gazette page (Ministry copy, whose text layer runs some words together, so not compared word by "
     "word); Zakon o dopunama Zakona o radu 39/24 (in force the day after publication) and Zakon o izmjeni i dopunama "
     "Zakona o radu 59/26 (adopted 17 June 2026, in force the eighth day after publication; stored under "
@@ -627,11 +635,25 @@ RS = {
     },
     "amendments": [
         {"act": "66/18", "url": RS_ASSEMBLY + "usvojeni_zakoni/Zak%20izmj%20dop%20Zak%20radu_la.zip",
-         "file": "Zak_izmj_dop_Zak_radu_la.zip", "end": "Broj: 02/1-021-727", "compare": True,
-         "gazette_wording": [("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se")]},
+         "file": "Zak_izmj_dop_Zak_radu_la.zip", "end": "Broj: 02/1-021-727", "compare": True, "strict": True,
+         "gazette_wording": [("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se"),
+                             # the last three: the strict comparison (MH-381); the gazette closes the quoted new čl. 121
+                             # st. 4 and čl. 123 st. 3 with a comma after the quotation mark (”,), kept as printed
+                             ("1/16), u članu", "1/16) u članu"),
+                             ("doprinose.“\nČlan 2.", "doprinose.“,\nČlan 2."),
+                             ("porez na dohodak.“\nDosadašnji", "porez na dohodak.“,\nDosadašnji")],
+         # the gazette's house style, found by the strict comparison (MH-381): a full stop after the quotation mark
+         # that closes a quoted text, and "dodaje se novi stav 4, koji glasi:", "nova tačka 30), koja glasi:"
+         "gazette_wording_all": [('.“\n', '.“.\n', 3), (". koji glas", ", koji glas", 3),
+                                 (") koja glas", "), koja glas", 2)]},
         {"act": "119/21", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20radu_la.zip",
-         "file": "lat_Zakon_o_izmj_i_dop_Zakona_o_radu_la.zip", "end": "Broj: 02/1-021- 1067", "compare": True,
-         "gazette_wording": [("br. 01/16,", "br. 1/16,"), ("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se")]},
+         "file": "lat_Zakon_o_izmj_i_dop_Zakona_o_radu_la.zip", "end": "Broj: 02/1-021- 1067", "compare": True, "strict": True,
+         "gazette_wording": [("br. 01/16,", "br. 1/16,"), ("Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se"),
+                             # the last three: the strict comparison (MH-381)
+                             ("Srpske), u članu", "Srpske) u članu"), ("„rokovima“, dodaju", "„rokovima“ dodaju"),
+                             ("stavu 3. koji postaje stav 4. riječ", "stavu 3, koji postaje stav 4, riječ")],
+         # the gazette's house style, found by the strict comparison (MH-381): "dodaje se novi stav 3, koji glasi:"
+         "gazette_wording_all": [(". koji glas", ", koji glas", 5)]},
         {"act": "112/23", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat_zakon_o_izmj_zakona_o_radu_hp_la.zip",
          "file": "lat_zakon_o_izmj_zakona_o_radu_hp_la.zip", "end": "Broj: 02/1-021-1457/23"},
         {"act": "39/24", "url": RS_ASSEMBLY + "usvojeni_zakoni/lat_zakon_o_dopunama_zakona_o_radu_la.zip",

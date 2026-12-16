@@ -419,13 +419,31 @@ RS_ACTS = {
         "amendments": [
             {"act": "16/18", "url": RS_ASSEMBLY + "Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20koncesijama_la.zip",
              "file": "Zakon_o_izmj_i_dop_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-95/18", "compare": True,
-             "gazette_wording": GAZETTE_WORDING_16_18},
+             "strict": True,
+             "gazette_wording": GAZETTE_WORDING_16_18 + [
+                 # the strict comparison (MH-381)
+                 ("1.1 koji glasi", "1.1, koji glasi"), ("1.2 koji glasi", "1.2, koji glasi"),
+                 ("1.4 koji glasi", "1.4, koji glasi"), ("1.5 koji glasi", "1.5, koji glasi"),
+                 ("Dosadašnji stav. 4. koji postaje stav. 6 mijenja", "Dosadašnji stav 4, koji postaje stav 6, mijenja"),
+                 ("stava 4. koji postaje stav 6. dodaje", "stava 4, koji postaje stav 6, dodaje"),
+                 ("stavu 5. koji postaje stav 8. broj", "stavu 5, koji postaje stav 8, broj")],
+             # the gazette's house style, found by the strict comparison (MH-381): a full stop after the quotation mark
+             # that closes a quoted text, and "dodaje se naslov novog odjeljka 1, koji glasi:", "nova tačka p), koja glasi:"
+             "gazette_wording_all": [('.“\n', '.“.\n', 5), (". koji glas", ", koji glas", 5),
+                                     (") koja glas", "), koja glas", 1)]},
             {"act": "70/20", "url": RS_ASSEMBLY + "Zak%20izmj%20i%20dop%20Zak%20koncesijama%20RS...lat__la.zip",
              "file": "Zak_izmj_i_dop_Zak_koncesijama_RS_lat_la.zip", "end": "Broj: 02/1-021-620/20", "compare": True,
-             "gazette_wording": GAZETTE_WORDING_70_20},
+             "strict": True,
+             "gazette_wording": GAZETTE_WORDING_70_20 + [
+                 ("stavu 7. koji postaje stav 6. riječi", "stavu 7, koji postaje stav 6, riječi")],   # strict (MH-381)
+             # the gazette's house style, found by the strict comparison (MH-381), as in 16/18
+             "gazette_wording_all": [('.“\n', '.“.\n', 8), (". koji glas", ", koji glas", 2)]},
             {"act": "111/21", "url": RS_ASSEMBLY + "Zakon.%20o%20izmjeni%20i%20dopunama%20Zakona%20o%20koncesijama_la.zip",
              "file": "Zakon_o_izmjeni_i_dopunama_Zakona_o_koncesijama_la.zip", "end": "Broj: 02/1-021-925/21",
              "compare": True, "gazette_wording": GAZETTE_WORDING_111_21},
+            # No "strict" for 111/21 (MH-381): its gazette text is the transcription of a scan (GAZETTE_111_21), so a
+            # strict comparison would check the adopted text against our own reading of the page, not against a text
+            # layer; tried once, it found no difference from the transcription.,
         ],
         "corrections": [],
         "notes": [
@@ -477,9 +495,16 @@ RS_ACTS = {
             "'prostornoplanske' (čl. 12 st. 3) and 'imovinskopravne' (čl. 37 st. 3) without the hyphen, no comma before "
             "'u slučaju' in čl. 26 st. 2, and 'dodaju se' in an instruction (čl. 4); the 111/21 gazette closes the "
             "quotation of čl. 30nj st. 2 and of čl. 67 st. 5 before the full stop ('djelatnosti”.', 'postupaka”.'), "
-            "where the adopted text puts the full stop inside, so both paragraphs end without one. Left aside, as they do "
-            "not touch the law's text: the 70/20 gazette ends each quoted text with '.”.' where the adopted text has '.“', "
-            "and writes 'stavu 7, koji' and 'st. 4. i 5, koji' in its instructions. Both laws had earlier been compared "
+            "where the adopted text puts the full stop inside, so both paragraphs end without one. Compared again keeping "
+            "case and the marks . , ; : ( ) / (rs_education option 'strict' for amending laws, MH-381), 16/18 and 70/20 "
+            "differ from their gazette pages only in the gazette's house style in their own wording, each written as the "
+            "gazette prints it (gazette_wording, gazette_wording_all in procurement.py): a full stop after the quotation "
+            "mark that closes a quoted text ('.”.', 16/18 5 times, 70/20 8 times), a comma before 'koji/koja glasi (glase)' "
+            "after the number of a new section, subsection, paragraph or item (16/18 10 times, 70/20 twice) and commas "
+            "around 'koji postaje stav …' (16/18 čl. 6, 70/20 čl. 5); every inserted text was found in the gazette pages "
+            "with its case too, and no text of the act changed. 111/21 is not checked this way: its gazette text is our "
+            "transcription of a scan, so a strict comparison would test the adopted text against that reading rather "
+            "than against a printed text layer (tried once, it found no difference from the transcription). Both laws had earlier been compared "
             "by hand with the retyped Cyrillic copies the Komisija za koncesije Republike Srpske posts (koncesije-rs.org, "
             "'Zakoni i pravilnici'; not gazette pages), whose copy of 70/20 also prints 'концедент'.",
             "How the amendments were read: 16/18 čl. 2, 4 and 5 add section titles to division V: '1. Koncesione naknade i "

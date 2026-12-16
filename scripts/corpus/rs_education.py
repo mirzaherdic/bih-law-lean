@@ -168,7 +168,13 @@ NOTES_SREDNJE = [
     "objavljuje se' (čl. 17, čl. 119a st. 3), 'Pomoćnik direktora imenuje se' (čl. 20, čl. 135 st. 8), three commas "
     "(čl. 44 st. 5, čl. 119a st. 1 and 10), a comma ending čl. 173a t. 3, and in čl. 4, which in the gazette adds "
     "'novi st. 5. i 6' to čl. 44 (the adopted text says 'novi stav 5.' and quotes both); every inserted text was "
-    "found, punctuation included, in the gazette page. 55/23 (vector outlines, no text layer): read from renderings "
+    "found, punctuation included, in the gazette page. Compared again keeping case and the marks . , ; : ( ) / "
+    "(rs_education option 'strict' for amending laws, MH-381), 92/20's own wording differs only in the gazette's house "
+    "style, each written as the gazette prints it (gazette_wording, gazette_wording_all): a full stop after the "
+    "quotation mark that closes a quoted text (25 times), a comma before 'koji/koja glasi (glase)' after the number of a "
+    "new paragraph, item or article (16 times), no comma after the citation of the act (čl. 1), and in čl. 4 the new "
+    "st. 5 and 6 of čl. 44 quoted together; every inserted text was found in the gazette page with its case too, and "
+    "no text of the act changed. 55/23 (vector outlines, no text layer): read from renderings "
     "against the adopted text; the gazette differs in 'društveno koristan' (no hyphen, čl. 50 st. 2 and 6), 'učenika "
     "s ciljem' and '(u daljem tekstu: Tim) s ciljem' (no comma, čl. 61a st. 1 and 2), 'javnog konkursa koji "
     "raspisuje MUP' (čl. 66 st. 2), 's ciljem prelaska' (čl. 94a st. 2 t. 5), 'svog rada' (čl. 119a st. 6 t. 8), "
@@ -301,11 +307,22 @@ ACTS = [
                       "drop": [("СЛУЖБЕНИ ГЛАСНИК\n", "\nЖиро рачуни:")]},
             "107/24": {"url": "https://unibl.org/uploads/files/strane/zakoni_i_interni_propisi/Sl.glasnik.107.24.pdf",
                        "file": "Sl.glasnik.107.24.pdf",
-                       "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О ВИСОКОМ", "end": "Број: 02/1-021-1409/24"},
+                       "start": "ЗАКОН\nО ИЗМЈЕНАМА И ДОПУНАМА ЗАКОНА О ВИСОКОМ", "end": "Број: 02/1-021-1409/24",
+                       # the page's running header, which the text layer puts inside čl. 12 (MH-381)
+                       "remove": ["12.12.2024. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 107 23\n"]},
         },
         "amendments": [
             {"act": "107/24", "url": ASSEMBLY + "lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip",
-             "file": "lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip", "end": "Broj: 02/1-021-1409/24"},
+             "file": "lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip", "end": "Broj: 02/1-021-1409/24",
+             "compare": True, "strict": True,
+             # the gazette's wording of the amending sentence of čl. 25 (compared since MH-381)
+             "gazette_wording": [("„disertacije“ dodaje se zapeta", "„disertacije“ dodaju se zapeta"),
+                                 # the last two: the strict comparison (MH-381)
+                                 ("67/20), u članu", "67/20) u članu"),
+                                 ("stavu 5. koji postaje stav 6. riječi: „stava 4.“",
+                                  "stavu 5, koji postaje stav 6, riječi: „stava 4.“")],
+             # the gazette's house style, found by the strict comparison (MH-381): "dodaje se novi stav 3, koji glasi:"
+             "gazette_wording_all": [(". koji glas", ", koji glas", 8)]},
         ],
         # Where the Assembly's adopted text of 67/20 words a provision differently from the gazette page, the gazette
         # is followed (amend.py edits, applied before the amendments).
@@ -375,7 +392,13 @@ ACTS = [
             "Checked against the 107/24 gazette page: every paragraph, item and word that 107/24 inserts appears in both "
             "the Assembly's adopted text and the gazette page (in čl. 18, the new čl. 75, the gazette prints 'ECTS' twice "
             "with Cyrillic look-alike letters, read as 'ECTS'). The adopted text and the gazette page differ only in 'dodaje se zapeta' / "
-            "'додају се запета' in the amending sentence of čl. 25.",
+            "'додају се запета' in the amending sentence of čl. 25 and in the gazette's punctuation: compared word by word "
+            "and again keeping case and the marks . , ; : ( ) / (rs_education options 'compare' and 'strict' for amending "
+            "laws, MH-381; the page's running header, which the text layer puts inside čl. 12, is removed), the amending "
+            "law's own wording differs in a comma before 'koji glasi (glase)' after the number of a new paragraph (8 times), "
+            "commas around 'koji postaje stav 6' (čl. 12) and no comma after the citation of the act (čl. 1), each written "
+            "as the gazette prints it (gazette_wording, gazette_wording_all). Every inserted text was found in the gazette "
+            "page with its case too; no text of the act changed.",
             "How 107/24 was read: čl. 7, 20 and 23 put the number '(1)' before the single paragraph of čl. 41, 81 and 100 "
             "and then add paragraphs. Where 107/24 renumbers paragraphs ('Dosadašnji st. 3, 4, 5. i 6. postaju st. 4, 5, "
             "6. i 7.'; čl. 40, 62, 64, 69, 74 and 103 of the act) the numbers '(N)' are changed. čl. 18 replaces the "
@@ -459,7 +482,16 @@ ACTS = [
             {"act": "92/20", "url": ASSEMBLY + "Pr%20%20zak%20izmj%20%20i%20dop%20%20Zak%20srednjem%20obraz%20i%20vasp"
                                                "%20LAT_la.zip",
              "file": "Pr_zak_izmj_i_dop_Zak_srednjem_obraz_i_vasp_LAT_la.zip", "end": "Broj: 02/1-021-576/20",
-             "gazette_wording": GAZETTE_WORDING_92_20, "compare": True},
+             "gazette_wording": GAZETTE_WORDING_92_20 + [
+                 # the strict comparison (MH-381): no comma after the citation, and the new st. 5 and 6 of čl. 44 quoted
+                 # together, as the gazette's "dodaju se novi st. 5. i 6" (above) says
+                 ("35/20), u članu", "35/20) u članu"),
+                 ("odgovarajućim normativima.“\n„(6) Za učenika", "odgovarajućim normativima.\n(6) Za učenika")],
+             "compare": True, "strict": True,
+             # the gazette's house style, found by the strict comparison (MH-381): a full stop after the quotation mark
+             # that closes a quoted text, and "dodaje se novi stav 6, koji glasi:", "nova tačka 13), koja glasi:"
+             "gazette_wording_all": [('.“\n', '.“.\n', 25), (". koji glas", ", koji glas", 13),
+                                     (") koja glas", "), koja glas", 3)]},
             {"act": "55/23", "url": ASSEMBLY + "Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20srednjem%20vaspitanju"
                                                "%20i%20obrazovanju_la.zip",
              "file": "Zakon_o_izmjenama_i_dopunama_Zakona_o_srednjem_vaspitanju_i_obrazovanju_la.zip",
