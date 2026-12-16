@@ -342,7 +342,8 @@ def split_preamble(lines: list[str], start: str) -> tuple[list[str], list[str]]:
 def split_articles(lines: list[str], allow_irregular: bool = False, numbered_paragraphs: bool = False,
                    title_below: bool = False, qualified: bool = False, preamble_start: str = "",
                    line_paragraphs: bool = False, title_above: bool = False,
-                   numbered_subtitles: bool = False, lettered_titles: bool = False) -> list[dict]:
+                   numbered_subtitles: bool = False, lettered_titles: bool = False,
+                   list_item: "re.Pattern | None" = None) -> list[dict]:
     """Splits an act's lines into articles (and preamble, annexes, amendments; corpus/README.md).
 
     numbered_paragraphs: paragraphs are numbered "1.", "2." instead of "(1)"; such lines are not section titles.
@@ -355,6 +356,8 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     sub-title of the numbered section title, recorded like a lettered one ("4. … / 1) …").
     lettered_titles: a line "A. Dohodak od …" (capital letter and full stop, then a title in sentence case) between
     articles is a lettered division title, like "A. OPĆA NAČELA".
+    list_item: with line_paragraphs, further lines that are list items and stay in their paragraph (items "a. …",
+    "4.1. …" and "2. Preventivni …" of the FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava, MH-400).
     """
     for marker in END_MARKERS:
         for i, line in enumerate(lines):
@@ -434,7 +437,8 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
             if paragraphs and number_carried_over(paragraphs[-1], line):
                 paragraphs[-1] += "\n" + line
             elif (starts_paragraph(line, numbered_paragraphs or bool(entry)) or not paragraphs
-                    or (line_paragraphs and not LIST_ITEM.match(line))):
+                    or (line_paragraphs and not LIST_ITEM.match(line)
+                        and not (list_item and list_item.match(line)))):
                 paragraphs.append(line)
             else:
                 paragraphs[-1] += "\n" + line
