@@ -249,11 +249,11 @@ NOTES = [
     "Applies only in part (MH-402). The Zakon o premjeru i katastru Republike Srpske (6/12 …; "
     "corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske) repeals this law in its čl. 198 'osim odredaba tih zakona koje "
     "se odnose na korišćenje i održavanje evidencija iz člana 189. ovog zakona'. Its čl. 189 keeps the land register "
-    "('zemljišna knjiga … vođena na osnovu Zakona o zemljišnim knjigama Republike Srpske', cited there as 67/03, 46/04, "
-    "109/05 i 119/08) among the registers used and maintained until the cadastre of real property is established for a "
+    "('zemljišna knjiga u skladu sa odredbama Zakona o zemljišnim knjigama Republike Srpske („Službeni glasnik Republike "
+    "Srpske“, br. 67/03, 46/04, 109/05 i 119/08)') among the registers used and maintained until the cadastre of real property is established for a "
     "cadastral municipality; čl. 190 and 191 hand the land registers to the regional units of the Republic Administration "
-    "for Geodetic and Property Affairs, which apply 'odredbe Zakona o zemljišnim knjigama koje se odnose na korišćenje i "
-    "održavanje evidencije u zemljišnim knjigama' (čl. 191 st. 2), and čl. 187 ends each older register where the cadastre "
+    "for Geodetic and Property Affairs, which keep them 'primjenom odredaba Zakona o zemljišnim knjigama koje se odnose na "
+    "korišćenje i održavanje evidencije u zemljišnim knjigama' (čl. 191 st. 2), and čl. 187 ends each older register where the cadastre "
     "of real property begins to apply. Which provisions of this law are 'on the use and maintenance' of the register is a "
     "reading for later stages: the whole text is kept here as last amended, none of it marked repealed. The courts named "
     "in čl. 11-14, 65, 84 and elsewhere as keepers of the register no longer keep it (cadastre law čl. 190, 191).",
@@ -294,8 +294,8 @@ NOTES = [
     "Радана 32А …' to 'РЕПУБЛИКЕ СРПСКЕ'), which the text layer prints after čl. 8, and the running headers ('Страна 2 - "
     "Број 67 СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ Петак, 15. август 2003.' and the like), which it runs into the paragraph they "
     "interrupt (čl. 20, 29, 41, 55, 64, 73, 83, 93), are left out; the part title 'XII - ЕЛЕКТРОНСКО ВОЂЕЊЕ ЗЕМЉИШНЕ КЊИГЕ', "
-    "printed above čl. 81, is run into the end of čl. 80 by the text layer and is read as a title. Every article has a "
-    "title, printed under 'Члан N.'. Paragraphs are numbered '1.', '2.' …; list items are numbered '1.', '2.' … too, after "
+    "printed above čl. 81, is run into the end of čl. 80 by the text layer and is read as a title. Every article but čl. 60 "
+    "has a title, printed under 'Члан N.'. Paragraphs are numbered '1.', '2.' …; list items are numbered '1.', '2.' … too, after "
     "a line ending ':', and are kept in their paragraph, one line each, as are indents ('- …') and unnumbered lines inside "
     "a numbered paragraph ('То могу бити:' in čl. 3 st. 2). A numbered line after a list is the next paragraph when its "
     "number is the next paragraph's, the next item when its number continues the list; where both fit, a line starting "
@@ -330,7 +330,7 @@ NOTES = [
     "and the last paragraph keeps its number 5). St. 4 still refers to 'става 3. тачка 4. ( друга реченица)', the point "
     "now numbered 2 (kept as printed; scripts/lint does not read a chain broken by a parenthesis, so it is not reported). "
     "čl. 4 adds 'писмено ће' to čl. 71 st. 1 after 'земљишне књиге' (the first occurrence; the sentence then reads "
-    "'обавијестиће … писмено ће обавијестиће', kept as written), deletes st. 3 and renumbers st. 4 as st. 3; čl. 5 "
+    "'Суд који је надлежан за успостављање земљишне књиге писмено ће обавијестиће сва …', kept as written), deletes st. 3 and renumbers st. 4 as st. 3; čl. 5 "
     "deletes the words 'и које се није пријавило ради учешћа у поступку успостављања' from čl. 72 st. 1 and deletes st. "
     "2, so the article keeps one paragraph, numbered '1.'. 119/08 čl. 1 replaces čl. 30 whole, its title included "
     "('Упис етажног власништва' for 'Власништво на стану које се уписује у земљишну књигу'); its st. 6 asks the Minister of "
@@ -343,14 +343,22 @@ NOTES = [
 ]
 
 
-def gazette_toc_note() -> str:
-    return ("the act lists of Službeni glasnik Republike Srpske 2002-2026 (gazette_toc.py --gazette rs --match 'ZEMLJISNIM "
-            "KNJIGAMA' --match 'ZEMLJISNE KNJIGE' --match 'ZEMLJISNIH KNJIGA', read 2026-12-16, MH-402) list the High "
-            "Representative's decision imposing the law (74/02), the law (67/03) and the amending laws 46/04, 109/05 and "
-            "119/08, and no other act amending it and no consolidated text; see TOC_NOTE in rs_land_register.py.")
-
-
-TOC_NOTE = None   # set below, after the scan (MH-402)
+# The act lists of Službeni glasnik Republike Srpske, read for this act (MH-402); 2011-2026 were read in MH-391 (see the notes
+# of corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske).
+TOC_NOTE = (
+    "the act lists of Službeni glasnik Republike Srpske 2002-2011 (gazette_toc.py --gazette rs --from 2002 --to 2011 --match "
+    "'ZEMLJISNIM KNJIGAMA' --match 'ZEMLJISNE KNJIGE' --match 'ZEMLJISNIH KNJIGA', read 2026-12-16, MH-402; 1,197 issues) list "
+    "the High Representative's decision (74/02; the list names the Komisija za hartije od vrijednosti as its issuer), the law "
+    "(67/03), 46/04 ('Закон о измјенама Закона о земљишним књигама') and 109/05, and two acts under it that do not amend it: the "
+    "Pravilnik o elektronskom vođenju zemljišnih knjiga (105/03, Government) and the Odluka o osnivanju Organizacione jedinice "
+    "za registraciju zemljišnih knjiga u Ministarstvu pravde (1/06). 119/08 is not listed: the page of issue 119/2008 lists no "
+    "act (it is among the issues not checked: 2002/001, 021, 029; 2003/004, 025, 046, 072; 2004/079; 2006/048, 055, 080, 089, "
+    "096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130); its gazette page is in the rgurs.org "
+    "file. MH-391 read the lists of 2011-2026 with --match 'ZEMLJISNIM KNJIGAMA' and found no act on land registers there; "
+    "the Zakon o premjeru i katastru RS (6/12) cites the law as '67/03, 46/04, 109/05 i 119/08'. No consolidated text is "
+    "listed. Decisions of the Constitutional Court of RS are listed by number only; none is cited by the amending laws or by "
+    "the cadastre law, and none was searched for on ustavnisud.org (its site has no search by act)."
+)
 
 
 def build(offline: bool, compare_older: bool) -> int:
@@ -377,7 +385,7 @@ def build(offline: bool, compare_older: bool) -> int:
     if sequence:
         raise SystemExit("irregular article sequence:\n  " + "\n  ".join(sequence))
     notes = list(NOTES)
-    notes[3] = notes[3].format(toc=TOC_NOTE or gazette_toc_note())
+    notes[3] = notes[3].format(toc=TOC_NOTE)
     notes[4] = notes[4].format(counts=raw_counts(raw))
     items = sorted({a for a, small in doubts if small}, key=lambda a: int(a.split()[1]))
     paras = sorted({a for a, small in doubts if not small}, key=lambda a: int(a.split()[1]))
