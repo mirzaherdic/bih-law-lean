@@ -116,6 +116,28 @@ requires it when the module uses `OpenTerm`, and `FINDINGS.md` prints it. Never 
 as a plain `Bool` the witness sets to `true`: that hides the determination.
 `BihLaw/Demo.lean` shows each of these on a fictional law.
 
+**Finite-case search (MH-348).** Where the situations a group of norms distinguishes can be listed
+(yes/no features, a few categories), `BihLaw/Search.lean` (on Lexifina's `Logic.Kernel.Search`,
+`docs/lexifina.md`) searches them for overlaps (two norms govern a situation and fix different values),
+situations of an explicitly given domain no norm governs, and norms no situation reaches. Norms enter as
+`FixingNorm`: a `Norm` that fixes one value, with a `Bool` test proved equal to `Norm.applies`, so
+exceptions are applied before the search. Rules for using it:
+
+- Every entry is sound on any list (`collide_of_mem`, `sound`, `uncovered_sound`). An empty result, or
+  a norm listed as unreachable, proves something only over an `Enumeration` (a list with a proof that it
+  holds every situation: `noCollision_iff`, `covered_iff`, `unreachable_iff`). Never present a search
+  over a sample as exhaustive.
+- A search entry is a `Candidate` (a raw `Collide`), not a finding. Certification still proves
+  `GenuineConflict` with `¬ Settled` both ways (`Candidate.genuine`); a pair settled by specialis,
+  posterior or an express clause has no genuine conflict anywhere (`not_genuineConflict_of_settled`).
+  A collision only `superior` decides stays genuine (subordinate illegality). The cross-check is unchanged.
+- Whether the situation type, the tests and the values say what the articles say is checked as for any
+  formal norm; a search result is never a legal conclusion by itself. The adapter covers value-fixing
+  duties only; permissions and duties with several lawful conducts are formalized by hand.
+
+`BihLaw/SearchDemo.lean` shows each case on fictional norms, including a sample that skips a situation
+and so misses a collision and wrongly lists a norm as unreachable.
+
 ## Cross-check
 
 A single formalization is the weakest point of the pipeline: two careful formalizations of the same

@@ -6,7 +6,7 @@ import Logic.Kernel.Law
 
 Builds the vendored Lexifina module `Logic.Kernel.Law` (`vendor/lexifina/`, CC0, pinned commit in
 `docs/lexifina.md`) in one environment with the whole BiH proof base, so a name clash or a toolchain
-incompatibility breaks `lake build`. `BihLaw` does not import `Logic`; nothing here is a finding.
+incompatibility breaks `lake build`. Only `BihLaw.Search` imports `Logic` (MH-348); nothing here is a finding.
 
 The example is fictional: two rules over the same case give different appeal deadlines. It shows the
 upstream definitions are usable from BiH code; it says nothing about any BiH law.
