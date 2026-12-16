@@ -18,3 +18,4 @@ import BihLaw.Collective.Composition
 import BihLaw.Threshold
 import BihLaw.ThresholdDemo
 import BihLaw.Benchmark
+import BihLaw.Discovery

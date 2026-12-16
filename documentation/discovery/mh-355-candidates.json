@@ -1,0 +1,114 @@
+{
+  "issue": "MH-355",
+  "candidates": [
+    {
+      "schedule": "zjn-108",
+      "pair": [
+        "čl. 108 st. 1 tač. f",
+        "čl. 108 st. 1 tač. g"
+      ],
+      "witness": [
+        9000000
+      ],
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn108",
+        "theorem": "BihLaw.Discovery.Zjn108.genuine_c108_1_f_c108_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0075",
+          "status": "certified",
+          "kind": "duty_conflict"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 108 st. 1: čl. 108 st. 1 tač. f and čl. 108 st. 1 tač. g both apply at procijenjena vrijednost nabavke = 9000000 KM",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 108 st. 1 tač. f",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 108 st. 1 tač. g",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM"
+          }
+        ],
+        "explanation": "Found by the MH-355 threshold-grid search on zjn-108: at procijenjena vrijednost nabavke = 9000000 KM both čl. 108 st. 1 tač. f and čl. 108 st. 1 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure in whole KM: every band of st. 1 is written in whole KM (50.000,00 / 50.001,00), so the primary reading counts the value in whole KM. The fening reading is run as a variant. 'do X' is read inclusive (≤ X), 'od X' inclusive (≥ X), 'jednaka ili veća od X' as ≥ X, as the words say. St. 3 only says which value is read (the lots appealed); it adds no condition. Not modelled: čl. 108 st. 5 (a yes/no feature (value unknown or not published), not a measure compared with a constant; the situation type is restricted to known, published values in every rule alike).",
+        "found_in": "MH-355",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zjn-87",
+      "pair": [
+        "čl. 87 st. 2",
+        "čl. 87 st. 3"
+      ],
+      "witness": [
+        0,
+        0
+      ],
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Zjn87",
+        "theorem": "BihLaw.Discovery.Zjn87.settled_c87_2_c87_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0084",
+          "status": "rejected",
+          "kind": "duty_conflict"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZJN čl. 87 st. 2–3: čl. 87 st. 2 and čl. 87 st. 3 both apply at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 87 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o javnim nabavkama",
+            "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+            "article": "čl. 87 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+            "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+          }
+        ],
+        "explanation": "Found by the MH-355 threshold-grid search on zjn-87: at procijenjena vrijednost nabavke = 0 KM, ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou = 0 KM both čl. 87 st. 2 and čl. 87 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 87 st. 3 is strictly narrower): not a candidate. Readings taken as input: Measures in whole KM, as written; 'manja od' strict, 'jednaka ili manja od' inclusive, 'nije jednaka ili veća od' strict, 'nije veća od' inclusive. That the annual value includes the purchase (annual ≥ value) is a constraint between two measures, which the grid does not take: the search ranges over pairs that break it too. Every grid point used as a witness is checked against it by run.py (`constraints`). Not modelled: čl. 87 st. 4 (a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3); čl. 87 st. 2 (works are a category (goods or services vs works); left out of the situation type, so out of both rules alike).",
+        "found_in": "MH-355",
+        "found_at": "2026-12-16"
+      }
+    }
+  ]
+}

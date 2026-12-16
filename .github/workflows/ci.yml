@@ -37,6 +37,10 @@ jobs:
         run: python3 -m unittest discover -s scripts/schema
       - name: Benchmark sample tests
         run: python3 -m unittest discover -s scripts/benchmark
+      - name: Discovery pilot (MH-355; evidence valid, generated modules current, tampered answers rejected)
+        run: |
+          python3 scripts/discovery/run.py --check
+          python3 -m unittest discover -s scripts/discovery
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current

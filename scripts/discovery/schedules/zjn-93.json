@@ -1,0 +1,166 @@
+{
+  "act_dir": "state/zakon-o-javnim-nabavkama",
+  "act": "Zakon o javnim nabavkama",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+  "version": "the corpus rebuild of 39/14 with 59/22 and 50/24 applied (not an official consolidated text; 50/24 rewrote čl. 108 st. 1)",
+  "id": "zjn-93",
+  "module": "Zjn93",
+  "title": "ZJN čl. 93 st. 7–8: which part of the URŽ decides an appeal, by the value of the procurement",
+  "situation": {
+    "name": "Appeal",
+    "doc": "An appeal to the URŽ in a procurement whose contracting authority is not an institution of BiH or Brčko District nor another contracting authority of BiH or Brčko District (see 'outside'), by the value of the procurement."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost nabavke",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 93 st. 7",
+        "quote": "za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Body",
+    "doc": "the part of the URŽ competent to decide the appeal",
+    "values": [
+      {
+        "ctor": "sarajevo",
+        "label": "URŽ sa sjedištem u Sarajevu"
+      },
+      {
+        "ctor": "filijala",
+        "label": "Filijale URŽ-a u Banjoj Luci i Mostaru"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every appeal in a public procurement procedure (st. 9)",
+    "evidence": {
+      "article": "čl. 93 st. 9",
+      "quote": "URŽ rješava po žalbama u postupcima javne nabavke."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 93 st. 7",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-93-7",
+      "when": [
+        [
+          "gt",
+          "value",
+          800000
+        ]
+      ],
+      "out": "sarajevo",
+      "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+    },
+    {
+      "cite": "čl. 93 st. 8",
+      "norm": "state/zakon-o-javnim-nabavkama#cl-93-8",
+      "when": [
+        [
+          "le",
+          "value",
+          800000
+        ]
+      ],
+      "out": "filijala",
+      "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+    }
+  ],
+  "readings": [
+    "Measure in whole KM, as written; 'do 800.000,00 KM' inclusive, 'u iznosu većem od 800.000,00 KM' strict.",
+    "The outcome is the body competent to decide; two different bodies for one appeal is a clash (Outcomes.exact). A finding of this shape would be kind competence (candidate only)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 93 st. 7",
+      "quote": "kao i za sve nabavke institucija Bosne i Hercegovine i institucija Brčko Distrikta BiH, i drugih ugovornih organa Bosne i Hercegovine i Brčko Distrikta BiH.",
+      "status": "unsupported",
+      "why": "a category of contracting authority, not a measure; where it meets st. 8 (such an authority, value up to 800.000,00 KM) the grid cannot look, so that case is not searched and gets no result (it reads as an exception to st. 8, which a hand formalization would have to show)"
+    },
+    {
+      "article": "čl. 93 st. 8",
+      "quote": "Nadležnost filijale određuje se prema entitetskom sjedištu ugovornog organa.",
+      "status": "unsupported",
+      "why": "chooses between the two branches by the authority's entity seat, a category; the schedule treats the branches as one outcome"
+    }
+  ],
+  "variants": [
+    {
+      "name": "fening",
+      "kind": "reading",
+      "unit": "fening",
+      "doc": "the same rules with the value counted in fening",
+      "rules": [
+        {
+          "cite": "čl. 93 st. 7",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-93-7",
+          "when": [
+            [
+              "gt",
+              "value",
+              80000000
+            ]
+          ],
+          "out": "sarajevo",
+          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+        },
+        {
+          "cite": "čl. 93 st. 8",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-93-8",
+          "when": [
+            [
+              "le",
+              "value",
+              80000000
+            ]
+          ],
+          "out": "filijala",
+          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+        }
+      ]
+    },
+    {
+      "name": "broken",
+      "kind": "control",
+      "doc": "defective control: st. 8 read 'manje od 800.000,00 KM'; must leave exactly 800.000 KM with no competent body",
+      "rules": [
+        {
+          "cite": "čl. 93 st. 7",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-93-7",
+          "when": [
+            [
+              "gt",
+              "value",
+              800000
+            ]
+          ],
+          "out": "sarajevo",
+          "evidence": "URŽ sa sjedištem u Sarajevu nadležan je za donošenje odluka po žalbama za vrijednosti nabavke u iznosu većem od 800.000,00 KM"
+        },
+        {
+          "cite": "čl. 93 st. 8",
+          "norm": "state/zakon-o-javnim-nabavkama#cl-93-8",
+          "when": [
+            [
+              "lt",
+              "value",
+              800000
+            ]
+          ],
+          "out": "filijala",
+          "altered": "control: 'do' replaced by 'manje od'",
+          "evidence": "Filijale URŽ-a u Banjoj Luci i Mostaru nadležne su za donošenje odluka po žalbama za vrijednosti nabavke do 800.000,00 KM."
+        }
+      ]
+    }
+  ],
+  "known": []
+}

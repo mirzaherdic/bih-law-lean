@@ -1,0 +1,232 @@
+{
+  "issue": "MH-355",
+  "schedules": [
+    {
+      "id": "zjn-108",
+      "title": "ZJN čl. 108 st. 1: appeal fee by the estimated value of the procurement",
+      "module": "BihLaw.Discovery.Zjn108",
+      "rules": 7,
+      "outside": [
+        {
+          "article": "čl. 108 st. 5",
+          "status": "unsupported",
+          "why": "a yes/no feature (value unknown or not published), not a measure compared with a constant; the situation type is restricted to known, published values in every rule alike"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 108 st. 1 tač. f",
+                "čl. 108 st. 1 tač. g"
+              ],
+              "witness": [
+                9000000
+              ],
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": [
+                800001
+              ],
+              "y_not_x": [
+                9000001
+              ],
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0075",
+                  "status": "certified",
+                  "kind": "duty_conflict"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            [
+              5000001
+            ],
+            [
+              8000001
+            ],
+            [
+              25000001
+            ],
+            [
+              40000001
+            ],
+            [
+              80000001
+            ]
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 108 st. 1 tač. f",
+                "čl. 108 st. 1 tač. g"
+              ],
+              "witness": [
+                900000000
+              ],
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": [
+                80000100
+              ],
+              "y_not_x": [
+                900000001
+              ],
+              "constraints_broken": [],
+              "duplicates": []
+            }
+          ]
+        },
+        {
+          "name": "repaired",
+          "kind": "control",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-0075",
+          "role": "positive control",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
+      "id": "zjn-87",
+      "title": "ZJN čl. 87 st. 2–3: procedure for low-value purchases of goods or services",
+      "module": "BihLaw.Discovery.Zjn87",
+      "rules": 2,
+      "outside": [
+        {
+          "article": "čl. 87 st. 4",
+          "status": "unsupported",
+          "why": "a permission across both paragraphs (permissions are not in the adapter, MH-369); it does not choose between st. 2 and st. 3"
+        },
+        {
+          "article": "čl. 87 st. 2",
+          "status": "unsupported",
+          "why": "works are a category (goods or services vs works); left out of the situation type, so out of both rules alike"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 87 st. 2",
+                "čl. 87 st. 3"
+              ],
+              "witness": [
+                0,
+                0
+              ],
+              "verdict": "settled",
+              "more_specific": "čl. 87 st. 3",
+              "x_not_y": [
+                0,
+                10001
+              ],
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0084",
+                  "status": "rejected",
+                  "kind": "duty_conflict"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-0084",
+          "role": "settled control (rejected finding)",
+          "found": true,
+          "verdict": "settled"
+        }
+      ]
+    },
+    {
+      "id": "zjn-93",
+      "title": "ZJN čl. 93 st. 7–8: which part of the URŽ decides an appeal, by the value of the procurement",
+      "module": "BihLaw.Discovery.Zjn93",
+      "rules": 2,
+      "outside": [
+        {
+          "article": "čl. 93 st. 7",
+          "status": "unsupported",
+          "why": "a category of contracting authority, not a measure; where it meets st. 8 (such an authority, value up to 800.000,00 KM) the grid cannot look, so that case is not searched and gets no result (it reads as an exception to st. 8, which a hand formalization would have to show)"
+        },
+        {
+          "article": "čl. 93 st. 8",
+          "status": "unsupported",
+          "why": "chooses between the two branches by the authority's entity seat, a category; the schedule treats the branches as one outcome"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "broken",
+          "kind": "control",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            [
+              800000
+            ]
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "known": []
+    }
+  ]
+}
