@@ -8475,5 +8475,174 @@
     "rejected_reason": "No conflict: one conduct honours both. Adopting the rulebook within the shorter period complies with both deadlines; a deadline to adopt a bylaw is a duty, it grants no permission to wait that the shorter deadline would deny. Moreover the periods do not run together on the likelier reading: čl. 226 was enacted with 57/22 (in force June 2022), so its one-year period ended in June 2023, before 62/25 inserted čl. 226a (in force July 2025), whose 'ovog zakona' in an inserted transitional article most plausibly counts from 62/25; on that reading čl. 226a sets a new deadline for duties already overdue. Stale paragraph references in both lists (e.g. čl. 108 st. 14, 134 st. 7, 145 st. 7, 178 st. 11, 198 st. 5 for the reporting system of čl. 197) are mechanical, recorded in G-notes.md.",
     "found_in": "MH-127",
     "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0180",
+    "title": "Who pays for the first health card: the Fund for all insured persons (Pravilnik o … elektronske zdravstvene kartice čl. 26 st. 1) vs the osiguranik, charged at actual cost (ZZO čl. 26 st. 3–4)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+        "article": "čl. 26 st. 1",
+        "quote": "Трошкове издавања здравствене картице сноси осигураник, у случају издавања здравствене картице за осигураника и у случају издавања здравствене картице за осигурано лице, а трошкове издавања прве здравствене картице за сва осигурана лица сноси Фонд."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+        "article": "čl. 26 st. 4",
+        "quote": "Troškove izdavanja zdravstvene kartice snosi osiguranik, u slučaju izdavanja zdravstvene kartice za osiguranika, i u slučaju izdavanja zdravstvene kartice za osigurano lice."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+        "article": "čl. 26 st. 3",
+        "quote": "Troškovi izdavanja zdravstvene kartice se naplaćuju u visini stvarnih troškova izrade zdravstvene kartice."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee of both: the Health Insurance Fund of RS, which issues the electronic health card to every person whose status as an insured person it has established (ZZO čl. 26 st. 1; bylaw čl. 5 st. 1) and charges for it. The law says who bears the cost and how much is charged, with no exception: the cost of issuing a card 'se naplaćuju u visini stvarnih troškova izrade' (čl. 26 st. 3) and is borne by the osiguranik, both for the osiguranik's own card and for the card of an insured person insured through the osiguranik (čl. 26 st. 4). The bylaw (adopted under čl. 26 st. 5, which empowers it to regulate the 'postupak … izdavanja i upotrebe zdravstvene kartice', not the cost) copies st. 4 and then adds 'а трошкове издавања прве здравствене картице за сва осигурана лица сноси Фонд'. Witness: an employee registered in the Jedinstveni sistem in 2024 (ZZO čl. 15 t. 1) applies for a first card (bylaw čl. 27 st. 1). Under the law the Fund must charge the employee the actual cost of making the card; under the bylaw the Fund bears that cost itself and charges the employee nothing. No conduct of the Fund honours both: either the osiguranik pays (against the bylaw) or the Fund does (against the law). No priority rule settles it: the law has no clause leaving the cost to the bylaw ('ako pravilnikom nije drugačije određeno'), and a bylaw against its law is a genuine conflict that lex superior decides without settling. Within the bylaw, the first-card clause is the special rule against the first half of the same sentence; that does not help it against the law. The law also lets the Fund earn income from 'usluge izdavanja/zamjene zdravstvene kartice' (čl. 106), which assumes the card is paid for. Transitional provisions checked: ZZO čl. 113 st. 3 (persons without an e-card keep their old document until the e-card is issued) and bylaw čl. 35–36 (cards without expiry; old cards stay valid) say nothing on the cost of a first card. Doubts for certify: whether 'snosi osiguranik' only fixes who pays as between the osiguranik and the insured person, leaving the Fund free to waive the charge (against: st. 3 says the costs 'se naplaćuju', a duty to charge, and the bylaw's waiver covers 'сва осигурана лица', the general case, not an exception); and whether 'first card' was meant for the switch from the old health booklet, a case the law's transitional articles do not single out. Versions: ZZO čl. 26 is the 93/22 text, changed by neither 132/22 nor 67/26, so the bylaw departed from the law it was adopted under. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 48/23 with 72/23 and 52/25 applied (čl. 26 st. 1 unchanged since 48/23; Cyrillic transcribed by hand, MH-416).",
+    "found_in": "MH-426",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0181",
+    "title": "Replacement health card: a fixed 10 KM (Pravilnik o … elektronske zdravstvene kartice čl. 26 st. 4, 52/25) vs the actual cost of making the card (ZZO čl. 26 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_dopuni_Pravilnika_o_utvrdjivanju_svojstva_osig._lica__i_EZK.pdf",
+        "article": "čl. 26 st. 4",
+        "quote": "Трошкове израде нове картице у случају из става 2. овог члана Фонд наплаћује у износу од 10 КМ."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+        "article": "čl. 26 st. 2",
+        "quote": "Трошкове израде нове картице након поништавања оштећене, украдене или изгубљене картице или у случају промјене личних података сноси осигурано лице или његов законски заступник."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+        "article": "čl. 26 st. 3",
+        "quote": "Troškovi izdavanja zdravstvene kartice se naplaćuju u visini stvarnih troškova izrade zdravstvene kartice."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee of both: the Health Insurance Fund of RS when it charges for a new card that replaces a damaged, stolen or lost one, or after a change of personal data (bylaw čl. 26 st. 2, čl. 28 st. 1–2). The law fixes the amount by a fact: the costs of issuing a card 'se naplaćuju u visini stvarnih troškova izrade zdravstvene kartice' (ZZO čl. 26 st. 3). The bylaw's st. 3 repeats this for st. 1 and 2, but st. 4, added by 52/25 (in force 1. 7. 2025), fixes the charge for the st. 2 cases at 10 KM. Inside the bylaw st. 4 is the special rule and prevails over st. 3 (settled). Against the law it is a bylaw replacing a cost-based amount with a flat one: wherever the actual cost of making a card is not 10 KM, the Fund cannot charge both the actual cost (law) and 10 KM (bylaw). Witness: a person reports a lost card (bylaw čl. 28 st. 2) and asks for a new one; the actual cost of making the card is, say, 7 KM (or 14 KM). The law requires a charge of 7 KM, the bylaw 10 KM. No priority rule settles it: the law leaves no room for the bylaw on the amount (čl. 26 st. 5 empowers it to regulate the procedure, look, content, issue and use of the card), and lex superior decides without settling. Doubts for certify: (1) the conflict exists only if the actual cost differs from 10 KM. The actual cost is a fact the Fund knows and corpus does not; 52/25 gives no reasons, and the Fund may have set 10 KM as its actual cost per card. A formalization must take the actual cost as a variable of the situation (or an open term determined by the Fund's costing) and say so; it cannot assume a value. (2) Whether a new card after cancellation is 'izdavanje' in the sense of čl. 26 st. 3: ZZO čl. 106 speaks of 'usluge izdavanja/zamjene zdravstvene kartice', which could set replacement apart, but the bylaw's own st. 3 calls the st. 2 cards 'издавање', and a replacement card is issued like any other (bylaw čl. 27 st. 1 'Захтјев за издавање или замјену'). Related: BIH-0180 (first card) and BIH-0182 (who pays for a replacement card), same article. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 48/23 with 72/23 and 52/25 applied (st. 4 inserted by 52/25 čl. 1; Cyrillic of 48/23 transcribed by hand, 52/25 read from its text layer, MH-416).",
+    "found_in": "MH-426",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0182",
+    "title": "Who pays for a family member's replacement health card: the insured person or the legal representative (Pravilnik o … elektronske zdravstvene kartice čl. 26 st. 2) vs the osiguranik (ZZO čl. 26 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+        "article": "čl. 26 st. 2",
+        "quote": "Трошкове израде нове картице након поништавања оштећене, украдене или изгубљене картице или у случају промјене личних података сноси осигурано лице или његов законски заступник."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+        "article": "čl. 2 st. 2",
+        "quote": "Осигурано лице је осигураник, те члан породице или члан породичног домаћинства осигураника, као и друго лице којем се, у складу са Законом, обезбјеђује право на здравствену заштиту из обавезног здравственог осигурања."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+        "article": "čl. 26 st. 4",
+        "quote": "Troškove izdavanja zdravstvene kartice snosi osiguranik, u slučaju izdavanja zdravstvene kartice za osiguranika, i u slučaju izdavanja zdravstvene kartice za osigurano lice."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee of both: the Health Insurance Fund of RS when it charges for a new card that replaces a damaged, stolen or lost card or follows a change of personal data. The law puts the cost of issuing a card on the osiguranik (the contributor, ZZO čl. 14 st. 1), expressly also where the card is for an insured person insured through the osiguranik ('i u slučaju izdavanja zdravstvene kartice za osigurano lice', čl. 26 st. 4). The bylaw puts the cost of such a new card on 'осигурано лице или његов законски заступник' (čl. 26 st. 2), and 'осигурано лице' includes the osiguranik's family and household members (bylaw čl. 2 st. 2, as ZZO čl. 14 st. 2). Witness: the adult spouse of an employee, insured as a member of the employee's close family (ZZO čl. 19 st. 1, 4), loses the card and asks for a new one (bylaw čl. 28 st. 2, čl. 27 st. 1). Under the law the employee bears the cost; under the bylaw the spouse does. For an osiguranik's own card, or a child whose legal representative is the osiguranik, the two agree; for an adult family member they name different debtors, and the Fund cannot charge the cost to both or to either without breaking the other rule. No priority rule settles it: the law gives the bylaw no power over the cost (čl. 26 st. 5), and lex superior decides without settling. Doubts for certify: (1) whether a replacement card is 'izdavanje' in the sense of čl. 26 st. 4 (ZZO čl. 106 says 'izdavanja/zamjene'; the bylaw's own st. 3 calls the st. 2 cards 'издавање'); if replacement were outside st. 4, the law would be silent and the bylaw free. (2) Whether 'snosi' in the law fixes the debtor towards the Fund or only the final bearer of the cost within the family. Related: BIH-0180 and BIH-0181, same article. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 48/23 with 72/23 and 52/25 applied (čl. 2 and čl. 26 st. 2 unchanged since 48/23; Cyrillic transcribed by hand, MH-416).",
+    "found_in": "MH-426",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-0183",
+    "title": "A new medicine of exceptional importance on a Fund commission's proposal: on every list, the List of prescription medicines included (Pravilnik o … листе лијекова čl. 4 st. 3, 98/26) vs only on the lists of ZZO čl. 38 st. 1 t. 2–4 (ZZO čl. 40 st. 1, 3, 67/26)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова",
+        "gazette": "Službeni glasnik Republike Srpske 44/23, 98/26",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/10/Pravilnik-o-izmjeni-Pravilnika-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa.pdf",
+        "article": "čl. 4 st. 3",
+        "quote": "Изузетно од става 1. овог члана, нови лијек који је од изузетног значаја за здравље становништва може се ставити на листе лијекова на посебно образложен приједлог стручних комисија Фонда."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова",
+        "gazette": "Službeni glasnik Republike Srpske 44/23, 98/26",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/2023-044_Pravilnik-lijekovi_liste.pdf",
+        "article": "čl. 1",
+        "quote": "Овим правилником прописује се поступак за стављање, промјену статуса или брисању лијекова са Листе лијекова који се издају на рецепт, Листе лијекова за амбуланте породичне медицине и домове здравља, Листе лијекова који се примјењују у болничкој здравственој заштити и Листе цитотоксичних, биолошких и пратећих лијекова (у даљем тексту: листа лијекова)"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+        "article": "čl. 40 st. 3",
+        "quote": "Izuzetno od stava 1. ovog člana, novi lijek koji je od izuzetnog značaja za zdravlje stanovništva može se staviti na liste lijekova iz člana 38. stav 1. t. 2), 3) i 4) ovog zakona na posebno obrazložen prijedlog nadležne zdravstvene ustanove ili stručne komisije za lijekove"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obaveznom zdravstvenom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+        "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+        "article": "čl. 40 st. 1",
+        "quote": "Prijedlog za stavljanje novog lijeka na liste lijekova iz člana 38. ovog Zakona Fondu može podnijeti nosilac dozvole za stavljanje lijeka u promet (u daljem tekstu: podnosilac prijedloga)."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee of both: the Management Board of the Health Insurance Fund of RS, which decides, with the Minister's consent and after the expert commission's opinion, on putting a new medicine on the lists (ZZO čl. 39 st. 3; bylaw čl. 19 st. 2), and the Fund's expert commissions for medicines. The law: a proposal to put a new medicine on the lists of čl. 38 may be made by the marketing authorisation holder (čl. 40 st. 1); by way of exception, by the competent health institution where no authorised medicine exists (st. 2); and, by way of exception, a new medicine of exceptional importance for public health may be put on the lists of čl. 38 st. 1 'tačke 2), 3) i 4)' (family medicine and health centres, hospital, cytotoxic and biological medicines) on a reasoned proposal of the competent institution or the expert commission (st. 3, as replaced by 67/26, in force July 2026). The List of prescription medicines (čl. 38 st. 1 t. 1) is left out of the exception, so for it a commission's own proposal is not a lawful basis (a contrario from 'Izuzetno od stava 1.' limited to three lists; a reading). The bylaw, as amended by 98/26 (adopted 29 September 2026, after 67/26), lets such a medicine be put 'на листе лијекова' on a reasoned proposal of the Fund's expert commissions (čl. 4 st. 3), and 'листа лијекова' is defined in čl. 1 as all four lists, the List of prescription medicines first. Witness: a new medicine of exceptional importance, dispensed on prescription, for which the marketing authorisation holder has made no proposal; the Fund's commission proposes it, with reasons, for the List of prescription medicines. The bylaw allows the Board to put it there on that proposal; the law allows the exceptional route only for the other three lists. Allowing the listing honours the bylaw and breaks the law's limit. No priority rule settles it: the law has no clause leaving the lists to the bylaw, čl. 39 st. 4 empowers the bylaw to regulate the 'postupak', and lex superior decides without settling. Medicines for the Program lijekova (ZZO čl. 29a st. 5) are not in issue: st. 3 of the bylaw names only the lists. Doubts for certify: (1) 'листе лијекова' (plural) in st. 3 could be read in conformity with the law as 'the lists on which the law allows it', but the bylaw defines the term once for all four lists and uses the same plural in st. 2 for all of them; (2) whether čl. 40 st. 1 makes the holder's proposal a condition of listing (the a contrario reading) or only grants holders a right to propose, leaving the Board free to list on other initiatives under čl. 39 st. 3 (against: st. 2 and st. 3 are both worded 'Izuzetno od stava 1.', which would be pointless if st. 1 did not limit who may propose). The bylaw also leaves out the competent health institution named in the law's st. 3; that is a narrowing the law itself fills, not a conflict. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 44/23 with 98/26 applied (čl. 4 replaced by 98/26 čl. 1; 44/23 transcribed by hand, 98/26 read from its text layer, MH-416).",
+    "found_in": "MH-426",
+    "found_at": "2026-12-16"
   }
 ]
