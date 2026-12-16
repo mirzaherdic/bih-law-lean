@@ -6,6 +6,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from check_findings import PROOF_PREDICATE  # noqa: E402  kinds that can be proved and certified
 NAMES = {"state": "BiH (state)", "fbih": "Federation of BiH", "rs": "Republika Srpska", "brcko": "Brčko District"}
 ORDER = {"high": 0, "medium": 1, "low": 2}
 # how each field of a defect kind's `defect` (scripts/check_findings.py DEFECT_KINDS) is printed, in this order
@@ -48,7 +50,7 @@ def defect_lines(f: dict) -> list[str]:
 
 
 def lean_line(f: dict) -> str:
-    if f["kind"] in DEFECT_LABELS and f["status"] != "rejected":
+    if f["kind"] not in PROOF_PREDICATE and f["kind"] in DEFECT_LABELS and f["status"] != "rejected":
         return " · No Lean proof predicate for this kind yet: candidate only"
     lean = f.get("lean") or {}
     if not lean or f["status"] == "rejected":
@@ -60,21 +62,23 @@ def lean_line(f: dict) -> str:
         return f" · Lean: `{lean['theorem']}` (one formalization; cross-check pending)"
     second = "BihLaw.Findings." + f["id"].replace("BIH-", "Bih") + "CrossCheck"
     if (Path(__file__).resolve().parent.parent / (second.replace(".", "/") + ".lean")).exists():
-        return (f" · Proven once: `{lean['theorem']}`; the cross-check (`{second}`) did not confirm it as a "
-                "genuine conflict, see the explanation")
+        what = "a genuine conflict" if f["kind"] not in DEFECT_LABELS else f"a {f['kind'].replace('_', ' ')}"
+        return (f" · Proven once: `{lean['theorem']}`; the cross-check (`{second}`) did not confirm it as "
+                f"{what}, see the explanation")
     return f" · Proven once: `{lean['theorem']}`, awaiting its cross-check"
 
 
 def render(findings: list[dict]) -> str:
     out = ["# Findings: contradictions in Bosnia and Herzegovina legislation", "",
            "Generated from `findings/findings.json` by `scripts/render_report.py`. Do not edit by hand.", "",
-           "**Certified** means a Lean theorem proves the conflict between the formal versions of the cited articles. "
+           "**Certified** means a Lean theorem proves the conflict (or the defect) on the formal versions of the cited "
+           "articles. "
            "**Cross-checked** means a second formalization, written in a separate session without seeing the first, "
            "proves it too (`docs/method.md`, \"Cross-check\"); every certified finding is cross-checked. "
            "It is not legal advice: check each citation and quote against the official gazette.", "",
            "Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead "
            "rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven "
-           "once, certified, rejected; only conflicts can be certified so far); the **interpretation** it rests on (open "
+           "once, certified, rejected; conflicts, dead rules and impossible duties can be certified so far); the **interpretation** it rests on (open "
            "terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has "
            "reviewed the finding. Certified does not mean reviewed.", ""]
     status = Counter(f["status"] for f in findings)
@@ -84,7 +88,7 @@ def render(findings: list[dict]) -> str:
     coverage = ROOT / "corpus" / "INDEX.md"
     if coverage.exists():
         out += ["Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).", ""]
-    for state, title in (("certified", "Certified conflicts"), ("candidate", "Candidates (not yet proven)")):
+    for state, title in (("certified", "Certified findings"), ("candidate", "Candidates (not yet proven)")):
         items = sorted((f for f in findings if f["status"] == state), key=lambda f: (ORDER.get(f["severity"], 3), f["id"]))
         out += [f"## {title}", ""]
         if not items:

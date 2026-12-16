@@ -2,15 +2,15 @@
 
 Generated from `findings/findings.json` by `scripts/render_report.py`. Do not edit by hand.
 
-**Certified** means a Lean theorem proves the conflict between the formal versions of the cited articles. **Cross-checked** means a second formalization, written in a separate session without seeing the first, proves it too (`docs/method.md`, "Cross-check"); every certified finding is cross-checked. It is not legal advice: check each citation and quote against the official gazette.
+**Certified** means a Lean theorem proves the conflict (or the defect) on the formal versions of the cited articles. **Cross-checked** means a second formalization, written in a separate session without seeing the first, proves it too (`docs/method.md`, "Cross-check"); every certified finding is cross-checked. It is not legal advice: check each citation and quote against the official gazette.
 
-Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; only conflicts can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
+Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules and impossible duties can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
 Certified: **54** (cross-checked: **54**) · Candidates: **12** · Rejected: **76**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
-## Certified conflicts
+## Certified findings
 
 ### BIH-0050 · Public-sector hiring without public advertisement in the cases of the Uredba čl. 5 tač. b–e (fixed-term up to six months, employment programmes, emergencies, transfers within a group) vs the law's duty to hire only after mandatory public advertisement (Zakon o radu čl. 20a st. 2)
 

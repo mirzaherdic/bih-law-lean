@@ -9,9 +9,10 @@
   blind (docs/method.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
-- kinds without a Lean proof predicate (`competence`, `other` and the defect kinds of MH-346: `gap`,
-  `dead_rule`, `impossible_duty`, `definition_defect`, `inverted_rule`) are never `certified` and the defect
-  kinds have no `lean`; each defect kind states its claim in `defect`, with the fields its kind needs (the
+- kinds without a Lean proof predicate (`competence`, `other` and the defect kinds `gap`, `definition_defect`,
+  `inverted_rule` of MH-346) are never `certified` and those defect kinds have no `lean`; `dead_rule` and
+  `impossible_duty` have one (`DeadRule`, `ImpossibleDuty` in BihLaw/Defects.lean, MH-357), and their theorem's
+  statement (and the cross-check's) must use it; each defect kind states its claim in `defect`, with the fields its kind needs (the
   intended domain of a gap, the condition of a dead rule, ...), norm indices into `norms` and sub-quotes
   verbatim in the cited norm's quote (docs/method.md "Defects other than conflicts");
 - `legal_review`, when present (set by a human lawyer only), has reviewer, date, verdict and note;
@@ -27,7 +28,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method.md)
-PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict"}
+PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict",
+                   "dead_rule": "DeadRule", "impossible_duty": "ImpossibleDuty"}  # the last two: MH-357
 # kinds with no proof predicate: `candidate` or `rejected` only (MH-346)
 LEGACY_KINDS = {"competence", "other"}
 # defect kinds (MH-346): field -> what it must be. "norm": a 1-based index into `norms`; "norms": a non-empty
@@ -58,8 +60,31 @@ REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "expl
 
 
 
-def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems: list[str]) -> None:
-    """`ref` names a module imported by BihLaw/Findings.lean and a theorem declared in it."""
+def theorem_statement(text: str, short: str) -> str | None:
+    """The statement of `theorem short` in Lean source `text` (from the name to `:=`), comments removed."""
+    code = re.sub(r"--.*", "", re.sub(r"/-.*?-/", "", text, flags=re.S))
+    m = re.search(rf"^\s*theorem\s+{re.escape(short)}\b(.*?):=", code, re.M | re.S)
+    return m.group(1) if m else None
+
+
+def conclusion(statement: str) -> str:
+    """What a theorem statement concludes: the text after its last `:` outside brackets (binders come first)."""
+    depth, cut = 0, -1
+    for i, ch in enumerate(statement):
+        if ch in "([{⟨":
+            depth += 1
+        elif ch in ")]}⟩":
+            depth -= 1
+        elif ch == ":" and depth == 0:
+            cut = i
+    return statement[cut + 1:].strip()
+
+
+def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems: list[str],
+                  predicate: str | None = None, negated: bool = False) -> None:
+    """`ref` names a module imported by BihLaw/Findings.lean and a theorem declared in it; with `predicate`, the
+    theorem concludes it (a defect kind's theorem proves its kind's predicate, not some other fact), and only a
+    rejected finding's theorem may conclude its negation (`negated`)."""
     module, theorem = ref.get("module", ""), ref.get("theorem", "")
     if not module or not theorem:
         problems.append(f"{label}: {what} needs module and theorem")
@@ -73,8 +98,15 @@ def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems:
         problems.append(f"{label}: {path.relative_to(ROOT)} does not exist")
         return
     short = theorem.split(".")[-1]
-    if not re.search(rf"^\s*theorem\s+{re.escape(short)}\b", path.read_text(encoding="utf8"), re.M):
+    text = path.read_text(encoding="utf8")
+    if not re.search(rf"^\s*theorem\s+{re.escape(short)}\b", text, re.M):
         problems.append(f"{label}: no theorem {short} in {path.relative_to(ROOT)}")
+    elif predicate:
+        goal = conclusion(theorem_statement(text, short) or "")
+        if not re.search(rf"\b{predicate}\b", goal):
+            problems.append(f"{label}: {what}.theorem {short} must prove {predicate} (docs/method.md)")
+        elif goal.startswith("¬") and not negated:
+            problems.append(f"{label}: {what}.theorem {short} proves ¬ {predicate}: that rejects the finding")
 
 
 OPEN_TERM_FIELDS = ["term", "article", "decided_by", "why"]
@@ -237,7 +269,7 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
         if not norms:
             problems.append(f"{label}: a {kind} finding needs at least one norm")
         check_defect(label, f, problems)
-        if f.get("lean"):
+        if f.get("lean") and kind not in PROOF_PREDICATE:
             problems.append(f"{label}: {kind} has no Lean proof predicate yet, so no lean (docs/method.md "
                             "\"Defects other than conflicts\"); it stays a candidate")
     else:
@@ -262,12 +294,14 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
     lean = f.get("lean") or {}
     if f.get("status") == "certified" and not lean:
         problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
+    # the predicate is checked by name for the defect kinds; conflicts proved before MH-261 state DutyConflict
+    predicate = PROOF_PREDICATE.get(kind) if kind in DEFECT_KINDS else None
     if lean:
-        check_theorem(label, "lean", lean, imports, problems)
+        check_theorem(label, "lean", lean, imports, problems, predicate, f.get("status") == "rejected")
     check_open_terms(label, f, problems)
     cross = lean.get("cross_check") or {}
     if cross:
-        check_theorem(label, "lean.cross_check", cross, imports, problems)
+        check_theorem(label, "lean.cross_check", cross, imports, problems, predicate, f.get("status") == "rejected")
         if cross.get("module") == lean.get("module"):
             problems.append(f"{label}: lean.cross_check must be a second module, not lean.module")
         elif not str(cross.get("module", "")).endswith("CrossCheck"):

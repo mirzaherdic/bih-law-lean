@@ -1,5 +1,7 @@
 import BihLaw.Core
 import BihLaw.Defeasible
+import BihLaw.Defects
+import BihLaw.DefectsDemo
 import BihLaw.Demo
 import BihLaw.Findings
 import BihLaw.Lint

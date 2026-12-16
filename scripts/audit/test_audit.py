@@ -12,6 +12,10 @@ The fixtures in fixtures/ are fictional and disposable (no finding depends on th
 - RepairedSorry / RepairedAxiom / RepairedNativeDecide / RepairedExit.lean: the conflict (or a step of it)
   claimed by a shortcut that Lean itself accepts with at most a warning. The audit must reject each.
 - CommentsAndStrings.lean: the forbidden words only in comments and strings. Passes.
+- Defects.lean (MH-357): the dead rule and the impossible duty of BihLaw/DefectsDemo.lean proved, and their repaired
+  versions proved not to be defects. Passes.
+- DeadRuleFalseProof.lean / ImpossibleDutyFalseProof.lean: the defect proofs of Defects.lean, unchanged but for
+  the norm's name, on the repaired norms. Must not compile.
 """
 import os
 import shutil
@@ -70,7 +74,8 @@ class ScanTest(unittest.TestCase):
                   "RepairedNativeDecide.lean": "native_decide", "RepairedExit.lean": "#exit"}
         for name, word in expect.items():
             self.assertIn(word, words((FIXTURES / name).read_text(encoding="utf8"), name), name)
-        for name in ("Conflict.lean", "Repaired.lean", "RepairedFalseProof.lean"):
+        for name in ("Conflict.lean", "Repaired.lean", "RepairedFalseProof.lean", "Defects.lean",
+                     "DeadRuleFalseProof.lean", "ImpossibleDutyFalseProof.lean"):
             self.assertEqual(words((FIXTURES / name).read_text(encoding="utf8"), name), [], name)
 
 
@@ -127,6 +132,27 @@ class NegativeControlTest(unittest.TestCase):
     def test_comments_and_strings_pass(self):
         passed, problems, out = self.audit("CommentsAndStrings.lean", ["AuditFixture.quote_nonempty"])
         self.assertTrue(passed, out)
+
+    def test_defects_and_repairs_pass(self):
+        passed, problems, out = self.audit("Defects.lean", ["AuditFixture.dead", "AuditFixture.impossible",
+                                                            "AuditFixture.repaired_live",
+                                                            "AuditFixture.repaired_possible"])
+        self.assertTrue(passed, out)
+
+    def test_dead_rule_proof_fails_on_repaired_rule(self):
+        passed, problems, out = self.audit("DeadRuleFalseProof.lean", ["AuditFixture.dead"])
+        self.assertFalse(passed)
+        self.assertIn("omega could not prove the goal", out)
+
+    def test_impossible_duty_proof_fails_on_repaired_duty(self):
+        passed, problems, out = self.audit("ImpossibleDutyFalseProof.lean",
+                                           ["AuditFixture.impossible", "AuditFixture.impossible_in_scope"])
+        self.assertFalse(passed)
+        # the old witness is outside the repaired scope, and a witness inside it has a complying filing
+        self.assertIn("encloseRepaired.scope { application := Application.entry, entered := false }", out)
+        self.assertIn("CertificateExists { application := Application.change, entered := true }", out)
+        self.assertIn("AuditFixture.impossible depends on [sorryAx]", problems)
+        self.assertIn("AuditFixture.impossible_in_scope depends on [sorryAx]", problems)
 
 
 if __name__ == "__main__":

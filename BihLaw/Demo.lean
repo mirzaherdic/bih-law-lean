@@ -11,6 +11,7 @@ A law fixes an 8-day appeal deadline for first-instance decisions; its implement
 bylaw fixes 15 days for the same decisions. The second half shows the defeasible layer
 (`BihLaw.Defeasible`): the same conflict proved genuine, an exception, a *lex specialis* case
 proved settled instead of rejected by prose, and a conclusion that rests on an open term.
+`BihLaw.DefectsDemo` shows the defect kinds with a proof predicate.
 -/
 
 namespace BihLaw.Demo
