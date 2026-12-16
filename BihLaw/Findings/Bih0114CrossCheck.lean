@@ -7,8 +7,9 @@ import BihLaw.Defeasible
 Second formalization, written without reading `BihLaw.Findings.Bih0114` or the finding's
 explanation (docs/method.md, "Cross-check"). Written from the claim and the texts in
 `corpus/rs/zakon-o-bankama-republike-srpske/` (4/17, 19/18, 54/19, 63/24, 45/25),
-`corpus/rs/odluka-o-velikim-izlozenostima/` (106/25 with 103/26 applied; 103/26 does not touch čl. 6
-or 11) and, for the risk weights it cites, `corpus/rs/odluka-o-izracunavanju-kapitala-banaka/`
+`corpus/rs/odluka-o-velikim-izlozenostima/` (106/25 with 103/26 applied; 103/26 does not touch čl. 11,
+but its čl. 3 replaced "300%" by "350%" in čl. 6 st. 4, applied from its entry into force on 11. 11. 2026;
+corrected in MH-408) and, for the risk weights it cites, `corpus/rs/odluka-o-izracunavanju-kapitala-banaka/`
 (6/24, 70/26).
 
 **The provisions.** Zakon o bankama Republike Srpske (Službeni glasnik Republike Srpske 4/17, 19/18,
@@ -29,7 +30,8 @@ their seat in RS licensed by the Agency (čl. 1 st. 2):
 
 * čl. 6 st. 1: the same 25 % limit; st. 4: "Збир изложености према Савјету министара Босне и
   Херцеговине, Влади Републике Српске, Влади Федерације Босне и Херцеговине и Влади Брчко Дистрикта Босне
-  и Херцеговине не смије прелазити 350% основног капитала банке."
+  и Херцеговине не смије прелазити 350% основног капитала банке." (103/26 čl. 3, from 11. 11. 2026;
+  before that day the text read "300%")
 * čl. 11: "Сљедеће изложености изузете су од примјене члана 6. став 1. ове одлуке: 1) ставке имовине које
   представљају потраживања од централне владе, централне банке, регионалне владе или локалних власти и
   субјеката јавног сектора којима се у складу са чл. 54-56. Одлуке о израчунавању капитала банака …
@@ -46,7 +48,8 @@ exposures to the Савјет министара БиХ, and čl. 54 st. 4 weigh
 
 **The collision.** A bank in RS holds a claim on the Government of RS in KM in its banking book (0 %
 weight) of 40 % of its Tier 1 capital, with no other exposure to the governments of čl. 6 st. 4. The
-decision exempts it from the 25 % limit (čl. 11 tač. 1) and the 350 % aggregate is met: allowed. The law
+decision exempts it from the 25 % limit (čl. 11 tač. 1) and the aggregate is met, below both the 350 %
+of 103/26 and the 300 % before 11. 11. 2026: allowed. The law
 forbids any exposure to one person above 25 % of Tier 1 after credit risk mitigation; its only exception,
 the trading book (čl. 109 st. 1), does not apply.
 
@@ -63,7 +66,7 @@ the trading book (čl. 109 st. 1), does not apply.
 * čl. 109 st. 5 lets the Agency set "postupak i način obračuna"; an exemption of whole classes of
   exposures from the limit is read as beyond that delegation, not a calculation method.
 * "изузете су од примјене члана 6. став 1." is read as a permission to exceed 25 % for such claims,
-  limited only by the 350 % aggregate of čl. 6 st. 4.
+  limited only by the aggregate of čl. 6 st. 4 (350 % from 11. 11. 2026, 300 % before).
 * The trading-book exception of čl. 109 st. 1 is one `Exception` that holds when all of its conditions
   1–4 do; the witness's claim is in the banking book.
 -/
@@ -119,7 +122,8 @@ def lawLimit : Norm Situation Conduct :=
 /-- Decision čl. 11 tač. 1 with čl. 6 st. 4: claims on governments and similar bodies weighted 0 %
 "изузете су од примјене члана 6. став 1."; the sum of exposures to the Council of Ministers and the
 governments of RS, FBiH and Brčko "не смије прелазити 350% основног капитала банке". Conditions: an RS
-bank, such a claim, 0 % weight. Allows: an exposure that keeps the aggregate within 350 %. -/
+bank, such a claim, 0 % weight. Allows: an exposure that keeps the aggregate within 350 % (the text of
+103/26 čl. 3, from 11. 11. 2026; 300 % before, which the witness meets too). -/
 def exemption : Norm Situation Conduct :=
   { source := leSrc "čl. 11 tač. 1, čl. 6 st. 4",
     enacted := 20251213,
@@ -154,7 +158,7 @@ theorem law_prevails : Prevails lawLimit exemption witness :=
 
 /-- A bank in RS holds a banking-book claim on the Government of RS in KM (0 % weight) of 40 % of its
 Tier 1 capital and no other government exposure. Decision čl. 11 tač. 1 exempts it from the 25 % limit
-and the 350 % aggregate of čl. 6 st. 4 is met; ZB RS čl. 107 st. 1 forbids any exposure to one person
+and the aggregate of čl. 6 st. 4 is met (350 % from 11. 11. 2026, 300 % before); ZB RS čl. 107 st. 1 forbids any exposure to one person
 above 25 %, with an exception only for the trading book (čl. 109 st. 1). Bylaw against law: no
 reconciling rule decides it. -/
 theorem conflict : GenuineConflict exemption lawLimit :=
