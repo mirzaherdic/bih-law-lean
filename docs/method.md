@@ -134,6 +134,9 @@ exceptions are applied before the search. Rules for using it:
 - Whether the situation type, the tests and the values say what the articles say is checked as for any
   formal norm; a search result is never a legal conclusion by itself. The adapter covers value-fixing
   duties only; permissions and duties with several lawful conducts are formalized by hand.
+- `unreachable` lists norms that govern no situation, **exceptions included** (`Norm.applies`). That is
+  not the `dead_rule` defect kind ("Defects other than conflicts": `∀ s, ¬ n.scope s`, the article's own
+  conditions); a norm that only its exceptions empty out is not a `dead_rule`.
 
 `BihLaw/SearchDemo.lean` shows each case on fictional norms, including a sample that skips a situation
 and so misses a collision and wrongly lists a norm as unreachable.

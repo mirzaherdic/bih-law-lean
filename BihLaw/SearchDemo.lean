@@ -180,7 +180,8 @@ theorem demo_covered :
   (covered_iff demoNorms (allCases.onDomain fun s => s.firstInstance)).1 (by decide)
 
 /-- Art. 8: 5 days for urgent matters, except in urgent matters (Art. 8(2)): an exception that takes
-out every situation the rule covers. -/
+out every situation the rule covers. Unreachable, but not a `dead_rule` in the sense of
+`docs/method.md` (its own conditions can hold; only the exception empties it). -/
 def deadRule : FixingNorm Case Nat where
   norm := { source := lawArt "Art. 8", scope := fun s => s.urgent = true,
             exceptions := [{ source := lawArt "Art. 8(2)", holds := fun s => s.urgent = true }],
