@@ -55,7 +55,8 @@ How the code is taken:
 - `BihLaw.Core` and `BihLaw.Defeasible` do **not** import `Logic` and stay the proof base of
   findings; a finding is certified only by its `GenuineConflict` theorems and the cross-check, never
   by a Lexifina structure alone. Code that bridges the two lives in BiH's own modules: since MH-348,
-  `BihLaw.Search` imports `Logic.Kernel.Search` (see "Finite-case search" below).
+  `BihLaw.Search` imports `Logic.Kernel.Search` (see "Finite-case search" below), and since MH-351
+  `BihLaw.Threshold` imports `Logic.Kernel.Grid` ("Threshold-grid search").
 - `vendor/LexifinaCompat.lean` (library `LexifinaCompat`) imports `BihLaw` and `Logic.Kernel.Law`
   together, so a name clash or toolchain break fails `lake build`. Its example is fictional (two rules
   giving 8 and 15 days, and a one-rule repaired control) and says nothing about any BiH law. Since MH-350 it also imports `Logic.Schemes.Boundary` and
@@ -79,6 +80,8 @@ How the code is taken:
 | `vendor/lexifina/Logic/Schemes/Boundary.lean` | `Logic/Schemes/Boundary.lean` | `14934b719bb192b2ffda211e9c65d451bfac6b8d` | none (byte-identical; MH-350) |
 | `vendor/lexifina/Logic/Schemes/Figures.lean` | `Logic/Schemes/Figures.lean` | `7195b957dfbf1326b191e31582ce44b493539387` | none (byte-identical; MH-350) |
 | `vendor/lexifina/Logic/Schemes/Definitions.lean` | `Logic/Schemes/Definitions.lean` | `2cd339ef7e5f74e71238069c4feda89607d95cf1` | none (byte-identical; MH-349) |
+| `vendor/lexifina/Logic/Kernel/Measure.lean` | `Logic/Kernel/Measure.lean` | upstream `91a032a67977cd47ed3f09cb7112532788b63584`, here `d2bae21e76717955b26bef9078afcd2f602d0917` | adapted (MH-351): `List.mem_map_of_mem _` (1 line), `List.not_mem_nil _` (2 lines); nothing else |
+| `vendor/lexifina/Logic/Kernel/Grid.lean` | `Logic/Kernel/Grid.lean` | upstream `fc7829596c15e59d6d50eb5ddc06b7abca9e68e2`, here `8c5eacb8f7cf65dea8e9c33a55d05c2ab47ffe17` | adapted (MH-351): `List.mem_map_of_mem _` (4 lines), `List.not_mem_nil _` (2 lines); nothing else |
 
 Check: `git hash-object <file>` equals the blob above (for an adapted file, the second blob; undo the
 listed replacements to get the upstream one), and upstream
@@ -145,6 +148,25 @@ predicate yet (`docs/method.md` "Defects other than conflicts").
 `BihLaw/Collective.lean` adds joint compliance of a list of norms, which neither the BiH pairwise model
 nor upstream's `Law.Consistent` covers. Upstream `Logic/Kernel/Comply.lean` (`Law.Compliable`) was read at
 the pinned commit for comparison and not vendored. `docs/collective.md` gives the comparison.
+
+## Threshold-grid search (MH-351)
+
+`BihLaw/Threshold.lean` (namespace `BihLaw.Threshold`) builds on the vendored `Logic.Kernel.Grid`
+(`GCond`, `grid`, `repv`, `take_repv_mem`, `GCond.eval_repv`/`eval_congr`) for amounts, dates and counts
+compared with constant thresholds, over any number of measures:
+
+- Surface grammar `Condition` (endpoints `lt`/`le`/`gt`/`ge`/`eq`, the threshold's unit; unsupported atoms
+  for measure-vs-measure, computed values and open terms) compiled to `GCond`, proved faithful
+  (`Condition.eval_compile`); `Unsupported` lists why a schedule gets no result.
+- `checkOverlaps` / `checkGaps` search the grid of the deduplicated thresholds, after computing its size
+  (`gridSize`, proved equal to the grid's length, `length_grid`) and refusing it above a bound (`tooLarge`).
+  `checkOverlaps_none`/`checkGaps_none` give the property for every value, `checkOverlaps_found`/
+  `checkGaps_found` prove each counterexample. The proofs restate upstream's `GLaw.consistent_iff`/
+  `complete_iff` for a threshold list containing the law's (here the deduplicated one).
+- `Outcomes.exact`, `Outcomes.bounds` (`Bound.clash_iff`); adapter `ThresholdNorm` (exceptions included) with
+  `noCollision` and `collide_of_found` into `Collide`, then `BihLaw.Search.Candidate`.
+
+`BihLaw/ThresholdDemo.lean` holds the fictional controls; `docs/method.md` "Threshold-grid search" the rules.
 
 ## Reproduce
 
