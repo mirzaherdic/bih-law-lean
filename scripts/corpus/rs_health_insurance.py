@@ -6,8 +6,8 @@ RS law left over from MH-123).
 
 No official consolidated text exists (the gazette's e-RP database is paid), so the act is built as the RS banking and
 education laws are, by rs_education.build: the National Assembly's adopted Latin text (narodnaskupstinars.net, DOCX or
-legacy .doc in a ZIP) is split, compared word by word with the gazette page of the original act and corrected to its
-wording, and the amending laws are applied by amend.py from
+legacy .doc in a ZIP) is split, compared word by word with the gazette page of the original act, then with case and
+punctuation too ("strict", MH-362), and corrected to its wording, and the amending laws are applied by amend.py from
 scripts/corpus/amendments/rs-zakon-o-obaveznom-zdravstvenom-osiguranju.json, every inserted text looked up in the amending
 law's adopted text and gazette page.
 
@@ -35,6 +35,14 @@ FUND = "http://zdravstvo-srpske.org/wp-content/uploads/"
 # these words; the text follows the gazette.
 RS_GAZETTE_93_22 = [
     ("čl. 71", "BMI većim od 35 kg/m2,", "BMI većim od 35 kg/m²,"),
+]
+
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 93/22 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_93_22 = [
+    ('čl. 41', 'zdravlja,\n2', 'zdravlja;\n2'),
+    ('čl. 41', 'lijeka,\n3', 'lijeka;\n3'),
 ]
 
 NOTES = [
@@ -76,8 +84,10 @@ NOTES = [
     "font, with other acts of the issue around it) and 67/26 (the whole issue, clean Cyrillic). After transliteration, "
     "ignoring whitespace, hyphens, case and punctuation, the adopted text of 93/22 differs from its gazette page in one "
     "place, corrected to the gazette's wording: 'kg/m2' for 'кг/м²' (čl. 71 t. 15). After it the texts are the same word "
-    "for word, every paragraph and item number, title and division title included. Punctuation was not compared for the "
-    "base text. The adopted texts of the amending laws differ from their gazette pages in these places, each written as "
+    "for word, every paragraph and item number, title and division title included. Then compared again keeping case and "
+    "the marks . , ; : ( ) / (rs_education option 'strict', MH-362): two more differences, corrected to the gazette's "
+    "wording (rs_health_insurance.py RS_STRICT_93_22): čl. 41 st. 1 t. 1) and 2) end with ';', not ','. After them the "
+    "texts are the same token for token. The adopted texts of the amending laws differ from their gazette pages in these places, each written as "
     "the gazette prints it: 132/22 '01/09' for '1/09' (new čl. 114a) and a comma after 'ugovorom o radu' (new čl. 83 st. "
     "5); 67/26 the paragraph numbers (1) and (2) of the new čl. 29a, which the .doc keeps as Word list numbering, "
     "'donošenje rješenje' for 'donošenje rješenja' (new čl. 69 st. 6) and 'počev' for 'počevši' (new čl. 74 st. 2). Every "
@@ -116,6 +126,7 @@ NOTES = [
 ACTS = [
     {
         "slug": "zakon-o-obaveznom-zdravstvenom-osiguranju",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o obaveznom zdravstvenom osiguranju",
         "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
         "published": {"issue": "93/22", "date": "2022-09-21",
@@ -176,7 +187,7 @@ ACTS = [
                                  ("duže od 30 dana, počev od 31. dana", "duže od 30 dana, počevši od 31. dana")]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_93_22],
+                        for c in RS_GAZETTE_93_22 + RS_STRICT_93_22],
         "notes": NOTES,
         "recipe": "rs_health_insurance.py",
         "other_urls": [LIST + "?combine=zdravstvenom%20osiguranju", LIST + "/zakon-o-obaveznom-zdravstvenom-osiguranju",

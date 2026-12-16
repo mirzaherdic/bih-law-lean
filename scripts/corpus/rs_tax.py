@@ -5,8 +5,8 @@
 
 No official consolidated text of these laws exists on an official site (the gazette's e-RP database is paid), so each
 act is built as the RS Zakon o radu is (labour.py, MH-256), by rs_education.build: the National Assembly's adopted
-text (narodnaskupstinars.net, DOCX in a ZIP) is split, compared word by word with the gazette page of the original act
-and corrected to its wording, and the amending laws are applied by amend.py from
+text (narodnaskupstinars.net, DOCX in a ZIP) is split, compared word by word with the gazette page of the original act,
+then with case and punctuation too ("strict", MH-362), and corrected to its wording, and the amending laws are applied by amend.py from
 scripts/corpus/amendments/rs-<slug>.json, every inserted text looked up in the amending law's adopted text and gazette
 page.
 
@@ -72,6 +72,43 @@ RS_GAZETTE_78_20 = [
     ("čl. 120", "Poreske uprave,\nili utvrđena", "Poreske uprave, ili utvrđena"),
 ]
 
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 78/20 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_78_20 = [
+    ('čl. 4', 'uprava, ako', 'uprava ako'),
+    ('čl. 4', 'obaveznika, ako', 'obaveznika ako'),
+    ('čl. 10', 'rukovodi direktor koga', 'rukovodi direktor, koga'),
+    ('čl. 14', 'organu, obavještava', 'organu obavještava'),
+    ('čl. 28', 'registraciju, ako', 'registraciju ako'),
+    ('čl. 28', 'aktom, ako', 'aktom ako'),
+    ('čl. 30', 'lica, ako', 'lica ako'),
+    ('čl. 31', 'društava, ako', 'društava ako'),
+    ('čl. 35', 'dužnosti, ako', 'dužnosti ako'),
+    ('čl. 37', 'doprinosa, ako', 'doprinosa ako'),
+    ('čl. 44', 'obveznika, ako', 'obveznika ako'),
+    ('čl. 44', 'lica, ako', 'lica ako'),
+    ('čl. 44', 'naplate, ako', 'naplate ako'),
+    ('čl. 46', 'pečata, ako', 'pečata ako'),
+    ('čl. 58', 'imovine, ako', 'imovine ako'),
+    ('čl. 62', 'organa, ako', 'organa ako'),
+    ('čl. 90', 'uprave, ako', 'uprave ako'),
+    ('čl. 94', 'obveznika, ako', 'obveznika ako'),
+    ('čl. 95', 'da, ako', 'da ako'),
+    ('čl. 96', 'obveznika, ako', 'obveznika ako'),
+    ('čl. 100', 'kontrolu, ako', 'kontrolu ako'),
+    ('čl. 100', 'vrijeme, ako', 'vrijeme ako'),
+    ('čl. 101', 'kontrole, ako', 'kontrole ako'),
+    ('čl. 106', 'organ, povodom', 'organ povodom'),
+    ('čl. 112', 'pravno lice ili drugi subjekt, ako:\n1) se', 'pravno lice ili drugi subjekt ako:\n1) se'),
+    ('čl. 112', 'pravno lice ili drugi subjekt, ako:\n1) ne', 'pravno lice ili drugi subjekt ako:\n1) ne'),
+    ('čl. 116', 'banka, ako', 'banka ako'),
+    ('čl. 117', 'lice, ako', 'lice ako'),
+    ('čl. 118', 'lica, ako', 'lica ako'),
+    ('čl. 120', 'određeni Zakonom koji', 'određeni zakonom koji'),
+    ('čl. 122', 'zakona, ako', 'zakona ako'),
+]
+
 NOTES_ZPP = [
     "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text "
     "is the Zakon o poreskom postupku Republike Srpske as published in Službeni glasnik Republike Srpske 78/20 (5 August "
@@ -95,8 +132,11 @@ NOTES_ZPP = [
     "'zadršava', 'Drugostopeni', 'kaziniće' twice), 'dana dana' in čl. 61 st. 1, 'metoda' for the gazette's 'metod' in "
     "čl. 27 st. 1 t. 5) and 6), 'uplatioca' for 'uplatilaca' in čl. 28 st. 3, 'u cilju' for 's ciljem' in čl. 72 st. 1 "
     "and čl. 101 st. 3, and ', kao i drugi načini' for ' i drugi načini' in čl. 1. After them the texts are the same "
-    "word for word, every paragraph and item number and every article title included. Punctuation was not compared "
-    "except where a correction changes it (čl. 1). The adopted text of 37/22 and its gazette page are the same word for "
+    "word for word, every paragraph and item number and every article title included. Then compared again keeping case "
+    "and the marks . , ; : ( ) / (rs_education option 'strict', MH-362): 31 more differences, each corrected to the "
+    "gazette's wording (rs_tax.py RS_STRICT_78_20): 29 commas the gazette leaves out (most before 'ako': 'Poreska uprava, "
+    "ako' → 'Poreska uprava ako'), one it adds (čl. 10 st. 4 'direktor, koga') and 'Zakonom' → 'zakonom' (čl. 120). "
+    "After them the texts are the same token for token, case and these marks included. The adopted text of 37/22 and its gazette page are the same word for "
     "word. 'python3 scripts/corpus/rs_tax.py --compare' prints every word difference, including extraction artefacts.",
     "The Tax Administration of RS (poreskaupravars.org) posts the same gazette pages of 78/20 and 37/22, as scans "
     "without a text layer ('Zakon-o-poreskom-postupku-78-20.pdf', 'Zakon-i-izmjenama-i-dopunama-zakona-o-poreskom-"
@@ -150,6 +190,29 @@ RS_GAZETTE_94_15 = [
     ("čl. 64", "Ovaj zakon se objavljuje", "Ovaj zakon objavljuje se"),
 ]
 
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 94/15 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_94_15 = [
+    ('čl. 12', 'ovog člana amortizacija', 'ovog člana, amortizacija'),
+    ('čl. 25', 'Republici Srpskoj uzimaju', 'Republici Srpskoj, uzimaju'),
+    ('čl. 30', 'u oporezivanju u', 'u oporezivanju, u'),
+    ('čl. 30', 'ovog člana postoji', 'ovog člana, postoji'),
+    ('čl. 32', 'ruke“, ukoliko', 'ruke“ ukoliko'),
+    ('čl. 33', 'ruke“, može', 'ruke“ može'),
+    ('čl. 34', 'ministar, dužan', 'ministar dužan'),
+    ('čl. 42', 'poslovanja, dužan', 'poslovanja dužan'),
+    ('čl. 50', 'drugo lice odbija', 'drugo lice, odbija'),
+    ('čl. 51', 'na dobit u', 'na dobit, u'),
+    ('čl. 51', 'ovog člana ne', 'ovog člana, ne'),
+    ('čl. 52', 'odbitku, ugovorili', 'odbitku ugovorili'),
+    ('čl. 52', 'oporezivanja, potrebne', 'oporezivanja potrebne'),
+    ('čl. 54', 'dobiti, ukoliko', 'dobiti ukoliko'),
+    ('čl. 58', 'lice, ako', 'lice ako'),
+    ('čl. 61', 'će, u', 'će u'),
+    ('čl. 61', 'zakona, donijeti', 'zakona donijeti'),
+]
+
 NOTES_DOBIT = [
     "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text "
     "is the Zakon o porezu na dobit as published in Službeni glasnik Republike Srpske 94/15 (16 November 2015; in force "
@@ -175,7 +238,11 @@ NOTES_DOBIT = [
     "which the adopted text prints as two unnumbered sentences and the gazette as paragraphs '(1)' and '(2)'. The DOCX prints sections 1 and 2 of "
     "chapter III without their numbers and wraps the titles of sections 4 and 6; they are read as the gazette prints "
     "them ('1. Usklađivanje prihoda', '6. Transakcije između povezanih lica (Pravila o transfernim cijenama)'). After "
-    "that the texts are the same word for word. 'python3 scripts/corpus/rs_tax.py --compare' prints every word "
+    "that the texts are the same word for word. Then compared again keeping case and the marks . , ; : ( ) / "
+    "(rs_education option 'strict', MH-362; the PDF's 'ﬁ' ligature read as 'fi'): 17 more differences, all commas, each "
+    "corrected to the gazette's wording (rs_tax.py RS_STRICT_94_15; 8 the gazette adds, e.g. čl. 30 st. 2 and čl. 51 st. 2 "
+    "'…, u smislu stava 1. ovog člana, …', 9 it leaves out, e.g. čl. 61 'Ministar će u roku od 90 dana … donijeti'). After "
+    "them the texts are the same token for token. 'python3 scripts/corpus/rs_tax.py --compare' prints every word "
     "difference.",
     "Checked against the gazette pages of 1/17 and 58/19: the adopted texts are compared with them word by word and "
     "differ in 'dodaje se' / 'dodaju se' (1/17 čl. 4 and 16), 'kapitani' and 'preske' (1/17 čl. 9) and 'dodaje riječ' / "
@@ -296,6 +363,80 @@ RS_GAZETTE_60_15 = [
     ("čl. 72", "iz člana 70. ovog zakona", "iz člana 71. ovog zakona"),
 ]
 
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 60/15 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_60_15 = [
+    ('čl. 6', 'člana, prestaje', 'člana prestaje'),
+    ('čl. 8', 'poslovne banke\n13', 'poslovne banke,\n13'),
+    ('čl. 9', 'organizacija, oslobođeni', 'organizacija oslobođeni'),
+    ('čl. 9', 'država, za', 'država za'),
+    ('čl. 10', 'stambenog pitanja i', 'stambenog pitanja, i'),
+    ('čl. 10', 'iz Budžeta Republike', 'iz budžeta Republike'),
+    ('čl. 10', 'zakona, godišnje', 'zakona godišnje'),
+    ('čl. 10', ': Ministar)', ': ministar)'),
+    ('čl. 14', ', inžEnjeri,', ', inženjeri,'),
+    ('čl. 14', 'gotovom novcu već', 'gotovom novcu, već'),
+    ('čl. 14', 'člana, predstavlja', 'člana predstavlja'),
+    ('čl. 17', 'poreskoj godini 4', 'poreskoj godini, 4'),
+    ('čl. 17', 'nadležnog organa o', 'nadležnog organa, o'),
+    ('čl. 18', 'sredstva, i', 'sredstva i'),
+    ('čl. 18', 'Republici Srpskoj mogu', 'Republici Srpskoj, mogu'),
+    ('čl. 18', 'katastrofa, popisom', 'katastrofa popisom'),
+    ('čl. 19', 'člana, utvrđuje', 'člana utvrđuje'),
+    ('čl. 19', 'svoj rad kao', 'svoj rad, kao'),
+    ('čl. 19', 'člana, ulaze', 'člana ulaze'),
+    ('čl. 25', 'zahtjevu, iz', 'zahtjevu iz'),
+    ('čl. 26', 'opoziva, mali', 'opoziva mali'),
+    ('čl. 27', 'donosi Pravilnik kojim', 'donosi pravilnik kojim'),
+    ('čl. 30', 'donosi Pravilnik kojim', 'donosi pravilnik kojim'),
+    ('čl. 33', 'odnosno, ortačkoj', 'odnosno ortačkoj'),
+    ('čl. 33', 'iznos kamate, ako je', 'iznos kamate ako je'),
+    ('čl. 33', 'razliku kamate, ako je', 'razliku kamate ako je'),
+    ('čl. 34', 'člana, cijenom', 'člana cijenom'),
+    ('čl. 38', 'pravo, prodajnom', 'pravo prodajnom'),
+    ('čl. 39', 'izgradio, nabavnom', 'izgradio nabavnom'),
+    ('čl. 39', 'člana, smatra', 'člana smatra'),
+    ('čl. 39', 'izgradnji, nabavnu', 'izgradnji nabavnu'),
+    ('čl. 39', 'člana, čini', 'člana čini'),
+    ('čl. 39', 'berzi, smatra', 'berzi smatra'),
+    ('čl. 40', 'obveznika, nabavljena', 'obveznika nabavljena'),
+    ('čl. 40', 'obveznika, ukoliko', 'obveznika ukoliko'),
+    ('čl. 42', 'investitoru, isplaćen', 'investitoru isplaćen'),
+    ('čl. 43', 'privredna društva kao', 'privredna društva, kao'),
+    ('čl. 43', 'Republika Srpska izuzev', 'Republika Srpska, izuzev'),
+    ('čl. 44', 'apsolutnom iznosu i', 'apsolutnom iznosu, i'),
+    ('čl. 44', '000.000 KM, godišnji porez iznosi 250', '000.000 KM godišnji porez iznosi 250'),
+    ('čl. 44', '000 KM\n3', '000 KM,\n3'),
+    ('čl. 44', '000 KM\n4', '000 KM,\n4'),
+    ('čl. 44', '000 KM\n5', '000 KM,\n5'),
+    ('čl. 44', '000.000 KM, godišnji porez iznosi 800', '000.000 KM godišnji porez iznosi 800'),
+    ('čl. 45', 'tekuće godine za', 'tekuće godine, za'),
+    ('čl. 46', 'člana, kvalifikovani', 'člana kvalifikovani'),
+    ('čl. 46', 'obaveze, Poreska', 'obaveze Poreska'),
+    ('čl. 46', 'rješenja, poreskom', 'rješenja poreskom'),
+    ('čl. 47', 'izdati Opomenu u', 'izdati opomenu u'),
+    ('čl. 47', 'prestaje, kvalifikovani', 'prestaje kvalifikovani'),
+    ('čl. 50', 'kvalifikovane investitore oni', 'kvalifikovane investitore, oni'),
+    ('čl. 51', 'kom osnovu osim', 'kom osnovu, osim'),
+    ('čl. 52', 'isplatioca)\n6', 'isplatioca),\n6'),
+    ('čl. 56', 'ruke“, može', 'ruke“ može'),
+    ('čl. 57', 'cijenama, koriste', 'cijenama koriste'),
+    ('čl. 59', 'primanja;\n2) ostalog dohotka;\n3', 'primanja,\n2) ostalog dohotka,\n3'),
+    ('čl. 60', 'zakona, dužan', 'zakona dužan'),
+    ('čl. 60', 'zakona, prilikom', 'zakona prilikom'),
+    ('čl. 61', 'zakona, isplatilac', 'zakona isplatilac'),
+    ('čl. 62', 'kartica, u', 'kartica u'),
+    ('čl. 64', 'kapitala, ostvaren', 'kapitala ostvaren'),
+    ('čl. 64', 'imovine, plaća', 'imovine plaća'),
+    ('čl. 64', 'ovog zakona koji', 'ovog zakona, koji'),
+    ('čl. 65', 'zakona, plaćaju', 'zakona plaćaju'),
+    ('čl. 71', 'dohodak, (', 'dohodak ('),
+    ('čl. 71', '6.)', '6)'),
+    ('čl. 71', 'stav 3.),', 'stav 3),'),
+    ('čl. 71', '63.)', '63)'),
+]
+
 NOTES_DOHODAK = [
     "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid). The text "
     "is the Zakon o porezu na dohodak as published in Službeni glasnik Republike Srpske 60/15 (30 July 2015; in force on "
@@ -334,8 +475,14 @@ NOTES_DOHODAK = [
     "(adopted 'svjetskog dohotka') and čl. 72 'člana 71.' (adopted '70.'). Two chapter titles were read as the gazette "
     "prints them: 'GLAVA III - PORESKA OSLOBAĐANJA' (the adopted text omits 'GLAVA') and 'GLAVA IX' (the adopted text "
     "prints 'GLAVA IH', the gazette 'ГЛАВА IХ' with a Cyrillic 'Х'). After that the texts are the same word for word, "
-    "every paragraph and item number included. Punctuation was not compared except where a correction changes it (čl. "
-    "17 st. 3 t. 6) ends with a comma, not 'i'). 'python3 scripts/corpus/rs_tax.py --compare' prints every word "
+    "every paragraph and item number included. Then compared again keeping case and the marks . , ; : ( ) / "
+    "(rs_education option 'strict', MH-362; before it punctuation was compared only where a correction changed it, čl. 17 "
+    "st. 3 t. 6)): 68 more differences, each corrected to the gazette's wording (rs_tax.py RS_STRICT_60_15): 62 in "
+    "punctuation (commas the gazette adds or leaves out, the item ends of čl. 44 and 59, and '(član 27. stav 6)', "
+    "'(član 30. stav 3)', '(član 63)' in čl. 71 without the adopted text's full stop) and 6 in case: 'budžeta Republike' "
+    "(čl. 10 st. 5), '(u daljem tekstu: ministar)' (čl. 10 st. 7), 'inženjeri' for the adopted 'inžEnjeri' (čl. 14), "
+    "'donosi pravilnik' (čl. 27 st. 6, čl. 30 st. 3) and 'izdati opomenu' (čl. 47). After them the texts of čl. 1 to 73 "
+    "are the same token for token. 'python3 scripts/corpus/rs_tax.py --compare' prints every word "
     "difference.",
     "Checked against the gazette pages of the amending acts: 5/16, 66/18 (mf/Documents, snapshot of 13 October 2019), "
     "105/19, 123/20 and 49/21 (mf/PAO/PublishingImages, snapshots of 20 and 21 January 2022), posted by the Ministry of "
@@ -405,6 +552,7 @@ def mf_page(key: str, **fields) -> dict:
 ACTS = [
     {
         "slug": "zakon-o-poreskom-postupku-republike-srpske",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o poreskom postupku Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 78/20, 37/22",
         "published": {"issue": "78/20", "date": "2020-08-05",
@@ -431,7 +579,7 @@ ACTS = [
              "compare": True},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_78_20],
+                        for c in RS_GAZETTE_78_20 + RS_STRICT_78_20],
         "notes": NOTES_ZPP,
         "recipe": "rs_tax.py",
         "other_urls": [
@@ -442,6 +590,7 @@ ACTS = [
     },
     {
         "slug": "zakon-o-porezu-na-dobit",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o porezu na dobit",
         "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
         "published": {"issue": "94/15", "date": "2015-11-16",
@@ -510,7 +659,7 @@ ACTS = [
              "file": "Zak_o_izmj_i_dop_Zak_o_porezu_na_dobit.zip", "end": "Broj: 02/1-021-1632/25"},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_94_15]
+                        for c in RS_GAZETTE_94_15 + RS_STRICT_94_15]
                        # čl. 36: the adopted text prints two unnumbered sentences ("se plaća"), the gazette two paragraphs
                        + [{"op": "replace_article", "article": "čl. 36", "expect": "Porez na dobit se plaća po stopi",
                            "paragraphs": ["(1) Porez na dobit plaća se po stopi od 10% na poresku osnovicu za tu poresku godinu.",
@@ -526,6 +675,7 @@ ACTS = [
     },
     {
         "slug": "zakon-o-porezu-na-dohodak",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o porezu na dohodak",
         "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, "
                    "110/24, 114/25",
@@ -582,7 +732,7 @@ ACTS = [
              "file": "Zak_o_izmj_i_dop_Zak_o_porezu_na_dohodak.zip", "end": "Broj: 02/1-021-1630/25"},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_60_15]
+                        for c in RS_GAZETTE_60_15 + RS_STRICT_60_15]
                        # chapter titles: the DOCX prints "III PORESKA OSLOBAĐANJA" without "GLAVA" and "GLAVA IH" for IX
                        + [{"op": "replace", "article": "*", "field": "part", "old": "III PORESKA OSLOBAĐANJA",
                            "new": "GLAVA III - PORESKA OSLOBAĐANJA", "count": 3},

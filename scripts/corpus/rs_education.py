@@ -535,7 +535,8 @@ def words(text: str) -> list[str]:
 def strict_words(text: str) -> list[str]:
     """Words keeping their case, and the punctuation marks . , ; : ( ) / as tokens of their own (the 'strict' comparison,
     MH-342). A word in capitals is folded: the transliteration writes Cyrillic 'Љ', 'Њ' in capitals as 'Lj', 'Nj'
-    ('LjUDSKIM'), the Latin text 'LJ'. The PDF's 'fi' ligature is read as 'fi' (RS 67/20 'Qualiﬁ cations', MH-361)."""
+    ('LjUDSKIM'), the Latin text 'LJ'. The PDF's 'fi' ligature is read as 'fi' (RS 67/20 'Qualiﬁ cations', MH-361;
+    RS 94/15 'ﬁ rst', MH-362)."""
     return [t.casefold() if t.replace("j", "J").isupper() else t
             for t in re.findall(r"\w+|[.,;:()/]", as_latin(text).replace("ﬁ", "fi"))]
 
