@@ -1180,7 +1180,7 @@ Candidate only, not formalized. A fixed-term worker (or one who retires) is on s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **7** · repeated word: **8**
+Total: broken reference to another act: **1** · broken internal reference: **43** · reference to a deleted provision: **11** · repeated word: **9**
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
@@ -1203,6 +1203,16 @@ reference to a deleted provision: 5
 broken internal reference: 1
 
 - LINT-00001 (certain, broken internal reference) čl. 85: “člana 31 stava 3 ovog zakona” → čl. 31 st. 3. brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine čl. 31 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.BrckoZakonORaduBrckoDistriktaBosneIHercegovine.lint_00001`
+
+### corpus/brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu
+
+reference to a deleted provision: 4 · repeated word: 1
+
+- LINT-00060 (certain, reference to a deleted provision) čl. 227: “članovima 182-191 ovog Zakona” → čl. 182. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 182 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00060`
+- LINT-00061 (certain, reference to a deleted provision) čl. 227: “članovima 182-191 ovog Zakona” → čl. 191. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 191 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00061`
+- LINT-00062 (certain, reference to a deleted provision) čl. 227: “članovima 192-200 ovog Zakona” → čl. 192. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 192 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00062`
+- LINT-00063 (certain, reference to a deleted provision) čl. 227: “članovima 192-200 ovog Zakona” → čl. 200. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 200 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00063`
+- LINT-00064 (probable, repeated word) čl. 244: “može može”. 'može može' in čl. 244, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00064`
 
 ### corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine
 

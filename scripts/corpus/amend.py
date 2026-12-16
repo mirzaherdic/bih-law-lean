@@ -31,6 +31,11 @@ edits before it), so write them in the order the amending article states its cha
       An amending act adds a title ("dodaje se naslov novog odjeljka"): sets the field of every article from
       "article" through "through" (default: that article alone), replacing a title they had. All must be in one
       "part" (MH-306, RS Zakon o koncesijama).
+  {"op": "repeal", "by": …, "article": "čl. 161", "through": "čl. 224", "expect": ["(1) Katastarski premjer", …]}
+      Another act repeals the articles ("stavljaju se van snage članovi od 161 do 224 Zakona o …", MH-392): their
+      paragraphs are emptied and their titles stay; "expect" (optional) gives the start of each article's first
+      paragraph. Record each repealed article in meta.json "repealed" (corpus/README.md), so the linter and
+      coverage read it as deleted.
   {"op": "absent", "by": …, "pattern": "(?i)\\bdržavn\\w* organ", "allow": ["čl. 1"]}
       A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
 
@@ -145,6 +150,23 @@ def set_title(articles: list[dict], edit: dict) -> None:
         articles[k] = {key: a[key] for key in ("article", *FIELDS, "paragraphs") if key in a} | a
 
 
+def repeal(articles: list[dict], edit: dict) -> None:
+    i = find(articles, edit["article"])
+    j = find(articles, edit.get("through", edit["article"]))
+    if j < i:
+        raise EditError(f"{edit['through']} comes before {edit['article']}")
+    expect = edit.get("expect")
+    if expect is not None and len(expect) != j - i + 1:
+        raise EditError(f"{len(expect)} expected starts for {j - i + 1} articles")
+    for k in range(i, j + 1):
+        if not articles[k]["paragraphs"]:
+            raise EditError(f"{articles[k]['article']} has no text to repeal")
+        if expect is not None:
+            paragraph_index(articles[k], {"paragraph": 1, "expect": expect[k - i]})
+    for k in range(i, j + 1):
+        articles[k]["paragraphs"] = []
+
+
 def absent(articles: list[dict], edit: dict) -> None:
     allowed = set(edit.get("allow", []))
     for a in articles:
@@ -189,6 +211,8 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
                 insert_article(articles, edit)
             elif op == "set_title":
                 set_title(articles, edit)
+            elif op == "repeal":
+                repeal(articles, edit)
             elif op == "absent":
                 absent(articles, edit)
             else:
@@ -208,7 +232,7 @@ def invert(articles: list[dict], edits: list[dict]) -> list[str]:
     Only edits that record the text they replaced can be undone: "replace" whose new text is not empty (its new text
     must occur exactly `count` times where the edit ran, so it cannot be confused with older text), "insert_paragraph"
     and "insert_article" (the paragraph or article must still read as inserted), and the check "absent". Others
-    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", a "replace" that deletes) raise
+    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", "repeal", a "replace" that deletes) raise
     EditError: the act's earlier text must then come from its gazette. Run apply on the result to check the round trip."""
     log = []
     for number in range(len(edits), 0, -1):

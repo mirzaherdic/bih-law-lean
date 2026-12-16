@@ -1,0 +1,271 @@
+[
+ {
+  "op": "replace_article",
+  "by": "1/03 čl. 1",
+  "article": "čl. 229",
+  "expect": "(1) Izlaganje podataka vrši Vijeće",
+  "paragraphs": [
+   "(1) Izlaganje podataka vrši Vijeće za izlaganje podataka o nekretninama i utvrđivanje prava na zemljištu (u daljem tekstu: Vijeće), koje imenuje predsjednik Osnovnog suda Brčko Distrikta BiH.",
+   "(2) Predsjednik Vijeća imenuje se iz reda diplomiranih pravnika s položenim pravosudnim ispitom, na prijedlog Pravosudne komisije. Jedan član se imenuje iz reda diplomiranih inžinjera geodezije, geodetskih inžinjera ili geometara, sa najmanje 5 (pet) godina iskustva na poslovima premjera, svi s položenim stručnim ispitom, na prijedlog gradonačelnika, a drugi član iz reda građana s područja katastarske općine u kojoj se izlažu podaci, a na prijedlog mjesne zajednice.",
+   "(3) Pored predsjednika i dva člana, svako Vijeće ima i svog zapisničara, odnosno lice koje priprema dokumentaciju i sjednice Vijeća, a imenuje se na prijedlog gradonačelnika."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "14/03 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "A. ZEMLJIŠNE KNJIGE",
+  "new": "A. Zemljišne knjige i knjiga položenih ugovora",
+  "count": 87
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "14/03 čl. 2",
+  "article": "čl. 2",
+  "after": 1,
+  "expect": "O pravnom stanju zemljišta",
+  "text": "(2) U slučaju da nekretnina nije upisana u zemljišne knjige, o pravnom stanju posebnog dijela nekretnine vodi se knjiga položenih ugovora."
+ },
+ {
+  "op": "replace_article",
+  "by": "14/03 čl. 3",
+  "article": "čl. 5",
+  "expect": "Upis u zemljišnu knjigu je pretpostavka",
+  "paragraphs": [
+   "(1) Upis u zemljišnu knjigu, odnosno knjigu položenih ugovora, je pretpostavka sticanja, promjene, ograničenja i prestanka prava na zemljištima.",
+   "(2) Upisi u zemljišnu knjigu i knjigu položenih ugovora imaju identično pravno dejstvo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "14/03 čl. 4",
+  "article": "čl. 6",
+  "expect": "Zemljišnu knjigu vodi Osnovni sud",
+  "paragraphs": [
+   "(1) Zemljišnu knjigu i knjigu položenih ugovora vodi Osnovni sud Brčko Distrikta Bosne i Hercegovine (u daljem tekstu: Osnovni sud).",
+   "(2) Knjiga položenih ugovora vodi se na način propisan od Pravosudne komisije Brčko Distrikta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 1",
+  "article": "čl. 120",
+  "paragraph": 7,
+  "old": "poreskoj upravi.",
+  "new": "poreskoj upravi Direkcije za finansije Distrikta.",
+  "inserts": [
+   "Direkcije za finansije Distrikta"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 2",
+  "article": "čl. 168",
+  "old": "određuje gradonačelnik,",
+  "new": "određuje Vlada Brčko distrikta Bosne i Hercegovine (u daljnjem tekstu: Vlada),",
+  "inserts": [
+   "Vlada Brčko distrikta Bosne i Hercegovine (u daljnjem tekstu: Vlada)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 3",
+  "article": "čl. 170",
+  "paragraph": 1,
+  "old": "gradonačelnik",
+  "new": "Vlada na prijedlog šefa Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 4",
+  "article": "čl. 171",
+  "paragraph": 2,
+  "old": "Gradonačelnik",
+  "new": "Šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 5",
+  "article": "čl. 185",
+  "paragraph": 3,
+  "old": "Skupština po prethodno pribavljenom stručnom mišljenju Gradonačelnika.",
+  "new": "Skupština na prijedlog gradonačelnika koji je prethodno odobren od Vlade.",
+  "inserts": [
+   "na prijedlog gradonačelnika koji je prethodno odobren od Vlade"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 6",
+  "article": "čl. 187",
+  "old": "po prijedlogu gradonačelnika.",
+  "new": "po prijedlogu gradonačelnika koji je prethodno odobren od Vlade.",
+  "inserts": [
+   "koji je prethodno odobren od Vlade"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 7",
+  "article": "čl. 188",
+  "paragraph": 1,
+  "old": "po prijedlogu gradonačelnika.",
+  "new": "po prijedlogu gradonačelnika koji je prethodno odobren od Vlade.",
+  "inserts": [
+   "koji je prethodno odobren od Vlade"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 8",
+  "article": "čl. 189",
+  "paragraph": 2,
+  "old": "gradonačelnik",
+  "new": "Vlada",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 9",
+  "article": "čl. 195",
+  "paragraph": 3,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 10",
+  "article": "čl. 198",
+  "paragraph": 1,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 11",
+  "article": "čl. 205",
+  "paragraph": 1,
+  "old": "Gradonačelnik",
+  "new": "Šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 11",
+  "article": "čl. 205",
+  "paragraph": 2,
+  "old": "Gradonačelnik",
+  "new": "Šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 12",
+  "article": "čl. 215",
+  "paragraph": 4,
+  "old": "gradonačelnik",
+  "new": "Vlada",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 13",
+  "article": "čl. 217",
+  "paragraph": 1,
+  "old": "gradonačelniku",
+  "new": "šefu Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 14",
+  "article": "čl. 218",
+  "paragraph": 1,
+  "old": "Gradonačelnik",
+  "new": "Šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 14",
+  "article": "čl. 218",
+  "paragraph": 3,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 15",
+  "article": "čl. 219",
+  "paragraph": 1,
+  "old": "predložiće gradonačelniku da donese",
+  "new": "donosi"
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 15",
+  "article": "čl. 219",
+  "paragraph": 2,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 16",
+  "article": "čl. 224",
+  "paragraph": 2,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 16",
+  "article": "čl. 224",
+  "paragraph": 3,
+  "old": "Gradonačelnik",
+  "new": "Odjeljenje za javni registar",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 16",
+  "article": "čl. 224",
+  "paragraph": 3,
+  "old": "ako Odjeljenje za javni registar utvrdi",
+  "new": "ako utvrdi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "2/08 čl. 1",
+  "article": "čl. 10",
+  "paragraph": 4,
+  "old": "stava 4",
+  "new": "stava 3",
+  "inserts": [
+   "3"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "2/08 čl. 2",
+  "article": "čl. 167",
+  "paragraph": 2,
+  "old": "gradonačelnik Brčko Distrikta Bosne i Hercegovine (u daljem tekstu: gradonačelnik)",
+  "new": "šef Odjeljenja za javni registar"
+ },
+ {
+  "op": "repeal",
+  "by": "2/12 čl. 90",
+  "article": "čl. 161",
+  "through": "čl. 224"
+ }
+]

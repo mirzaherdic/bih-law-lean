@@ -35,6 +35,22 @@ class Outline(unittest.TestCase):
         self.assertEqual(win2pdf.outline([CARON, box(20, 0, 0, 4.9, 5.4)], SIZE), "č")
         self.assertEqual(win2pdf.outline([box(8, 2, 8.8, 5, 9.4), box(20, 0, 0, 7, 7.4)], SIZE), "Č")
 
+    def test_courier_of_11_01(self):
+        # MH-392: the Courier of the Brčko Zakon o registru zemljišta 11/01. Caron and acute accent both have 14 points;
+        # a caron is a V (lowest point in the middle), an acute a stroke whose lowest point is at the left.
+        caron = [(1, 6.6), (2.5, 5.6), (4, 6.6)] + [(2.5, 5.6)] * 11
+        acute = [(1, 5.6), (4, 6.6)] + [(1, 5.6)] * 12
+        c_base = box(30, 0, 0, 4.5, 4.6)
+        self.assertEqual(win2pdf.outline([caron, c_base], SIZE), "č")
+        self.assertEqual(win2pdf.outline([acute, c_base], SIZE), "ć")
+        self.assertEqual(win2pdf.outline([caron, box(46, 0, 0, 4, 4.6)], SIZE), "š")
+        self.assertEqual(win2pdf.outline([caron, box(21, 0, 0, 4, 4.6)], SIZE), "ž")
+        self.assertEqual(win2pdf.outline([acute, box(46, 0, 0, 4, 4.6)], SIZE), win2pdf.UNKNOWN)   # no "ś"
+        # capitals by height (at least 0.72 em): the Č of "Član" is 0.83 em tall
+        cap_caron = [(1, 8.3), (2.5, 7.3), (4, 8.3)] + [(2.5, 7.3)] * 10
+        self.assertEqual(win2pdf.outline([cap_caron, box(38, 0, 0, 5, 6.6)], SIZE), "Č")
+        self.assertEqual(win2pdf.outline([box(10, 1, 0.5, 3, 3), box(42, 0, 0, 5, 6.3)], SIZE), "đ")
+
     def test_en_dash(self):
         self.assertEqual(win2pdf.outline([box(7, 0, 2.5, 5.5, 3.2)], SIZE), "–")
         self.assertEqual(win2pdf.outline([box(7, 0, 2.5, 10, 3.2)], SIZE), win2pdf.UNKNOWN)
