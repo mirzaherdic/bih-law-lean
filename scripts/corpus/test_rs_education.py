@@ -8,6 +8,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
+import amend
 import fetch_act
 import rs_education
 
@@ -167,6 +168,23 @@ class ChecksTest(unittest.TestCase):
         left = rs_education.differences(articles, "Zakon", same.replace("Комисија,", "комисија;"), strict=True)
         self.assertEqual(len(left), 1)
         self.assertTrue(left[0].startswith("čl. 1: Komisija , ") and "gazette: komisija ; " in left[0], left)
+
+    def test_strict_reads_the_fi_ligature(self):
+        # the PDF's 'ﬁ' split at a line end ('Qualiﬁ cations', RS 67/20 čl. 14, MH-361) is no difference
+        articles = [{"article": "čl. 1", "paragraphs": ["European Qualifications Framework."]}]
+        self.assertEqual(rs_education.differences(articles, "Zakon", "ЗАКОН Члан 1. European Qualiﬁ cations Framework.",
+                                                  strict=True), [])
+
+    def test_gazette_corrections(self):
+        # (article, paragraph number or title field, adopted text, gazette) as amend.py edits (MH-361)
+        edits = rs_education.gazette_corrections([("čl. 1", 2, "a, b", "a b"), ("čl. 3", "heading", "x", "X")])
+        self.assertEqual(edits, [{"op": "replace", "article": "čl. 1", "paragraph": 2, "old": "a, b", "new": "a b"},
+                                 {"op": "replace", "article": "čl. 3", "field": "heading", "old": "x", "new": "X"}])
+        articles = [{"article": "čl. 1", "paragraphs": ["(1) x", "(2) a, b"]},
+                    {"article": "čl. 3", "heading": "x", "paragraphs": ["x"]}]
+        amend.apply(articles, edits)
+        self.assertEqual((articles[0]["paragraphs"][1], articles[1]["heading"], articles[1]["paragraphs"]),
+                         ("(2) a b", "X", ["x"]))
 
 
 class GazetteTextTest(unittest.TestCase):

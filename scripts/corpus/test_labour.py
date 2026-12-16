@@ -88,7 +88,7 @@ class RsZakonORaduTest(unittest.TestCase):
     def test_sections_and_subtitles(self):
         self.assertEqual(self.by_id["čl. 12"]["section"], "4. Osnovna prava i obaveze / 1) Prava radnika")
         self.assertEqual(self.by_id["čl. 179"]["section"],
-                         "2. Otkaz ugovora o radu od strane poslodavca / 2.1 Razlozi za otkaz ugovora o radu")
+                         "2. Otkaz ugovora o radu od strane poslodavca / 2.1. Razlozi za otkaz ugovora o radu")   # gazette, MH-361
         self.assertEqual(self.by_id["čl. 242"]["section"], "4. Pregovaranje i zaključivanje kolektivnih ugovora")
         self.assertEqual(self.by_id["čl. 126a"]["section"], "2. Osnovna plata")
         for a in self.articles:
@@ -115,7 +115,8 @@ class RsZakonORaduTest(unittest.TestCase):
         for e in edits:
             self.assertIn(e["op"], {"replace", "replace_paragraph", "insert_paragraph", "replace_article",
                                     "insert_article"})
-        self.assertEqual(len(labour.RS["corrections"]), len(labour.RS_GAZETTE_1_16))
+        self.assertEqual(len(labour.RS["corrections"]), len(labour.RS_GAZETTE_1_16) + len(labour.RS_STRICT_1_16))
+        self.assertTrue(labour.RS["strict"])   # compared with case and punctuation (MH-361)
 
     def test_inserted_text_is_in_the_act(self):
         # replaced by 119/21 čl. 2, 5 and 15 (čl. 121, čl. 123 and čl. 194 st. 2)

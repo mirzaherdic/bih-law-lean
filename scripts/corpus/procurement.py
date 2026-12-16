@@ -339,6 +339,7 @@ RS_ACTS = {
         "slug": "zakon-o-koncesijama",
         "title": "Zakon o koncesijama",
         "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
         "published": {"issue": "59/13", "date": "2013-07-15",
                       "source": "the page header of Službeni glasnik Republike Srpske 59/13 on its gazette page ('15.07.2013. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 59')"},
         "base": {"act": "59/13", "url": RS_ASSEMBLY + "Zakon_o_koncesijama_0.zip", "file": "Zakon_o_koncesijama_0.zip"},
@@ -447,7 +448,11 @@ RS_ACTS = {
             "35 st. 5 and čl. 42 'uređuju se', čl. 32 st. 1 'tačka a)'); word order (čl. 25 st. 7 'poziva se pisanim putem', "
             "čl. 27 st. 3 'donosi se'); čl. 6 st. 1 tač. b podtač. 4 'programu' for 'Programu'; and commas (čl. 15, 20, 21, "
             "25, 27, 32, 35, 45, 47, 48, 68). Quotation marks are kept as in the adopted text („…“; the gazette prints "
-            "“…”).",
+            "“…”). "
+            "Compared again with case and the punctuation marks . , ; : ( ) / "
+            "(rs_education.py 'strict', "
+            "strict_words; MH-361; quotation marks, hyphens and dashes are not compared): after "
+            "these corrections the texts are the same; no further correction was needed.",
             "Kept as published: čl. 13 st. 3 is printed '(З)', a Cyrillic Ze for the digit 3, in the gazette and the .doc "
             "alike; it is read as '(3)' (70/20 čl. 4 replaces it as 'Stav 3.'). The term 'koncendent' (čl. 5 tač. a and "
             "throughout the law of 2013), and 'koncedent' where 70/20 prints it in the text it inserts (čl. 12 st. 8, "

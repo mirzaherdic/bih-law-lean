@@ -12,9 +12,9 @@ explanation (docs/method.md, "Cross-check"). Written from the claim and the text
 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26):
 
 * čl. 264 st. 1 tač. 3: "Novačnom kaznom u iznosu od 2.000 KM do 12.000 KM kazniće se za prekršaj
-  poslodavac: … 3) ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4. ovog zakona,"
+  poslodavac: … 3) ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4. ovog zakona;"
 * čl. 3 st. 4: "Poslodavac koji ne prihvati inicijativu reprezentativnog sindikata za pristupanje
-  pregovorima za zaključenje kolektivnog ugovora, ne može Pravilnikom o radu da uredi prava i obaveze
+  pregovorima za zaključenje kolektivnog ugovora ne može pravilnikom o radu da uredi prava i obaveze
   iz radnog odnosa."
 * čl. 3 st. 2: rights and duties are regulated by a pravilnik o radu only if (1) there is no
   representative union, (2) no party starts negotiations, (3) the parties do not agree within 60 days,
@@ -22,7 +22,7 @@ explanation (docs/method.md, "Cross-check"). Written from the claim and the text
 * čl. 3 st. 6: "Pravilnik o radu donosi nadležni organ poslodavca određen statutom, odnosno drugim
   internim aktom i lice koje samostalno obavlja preduzetničku djelatnost, ako zapošljava više od 15
   radnika."
-* čl. 1 st. 4: rights are regulated "pravilnikom o radu i ugovorom o radu, samo kada je to ovim
+* čl. 1 st. 4: rights are regulated "pravilnikom o radu i ugovorom o radu samo kada je to ovim
   zakonom određeno"; čl. 7 st. 3: a pravilnik o radu is one the employer adopted "u skladu sa
   članom 3."; čl. 1 st. 1: "ako posebnim zakonima nije drugačije određeno".
 

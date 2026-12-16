@@ -12,7 +12,8 @@ recipe:
      from the gazette page (restore_labels);
   2. compares it word by word with the gazette page of the original act (Cyrillic, transliterated; whitespace,
      hyphens, case and punctuation ignored) and applies CORRECTIONS where the gazette's wording differs; any other
-     difference stops the run;
+     difference stops the run; with "strict" (MH-342; set for every act built here since MH-361) it compares again
+     keeping case and the marks . , ; : ( ) / (strict_words), and any difference left stops the run too;
   3. checks every text an amending law inserts against the Assembly's adopted text of the amending law and its
      gazette page (where one was found), then applies the edits in scripts/corpus/amendments/rs-<slug>.json with amend.py;
   4. writes corpus/rs/<slug>/{meta.json,articles.jsonl} ("consolidated": false).
@@ -118,8 +119,11 @@ NOTES_OSNOVNO = [
     "'Branko Radičević' Banja Luka, read from the Wayback Machine's snapshot of 7 October 2025 (the school's link is "
     "dead now; the gazette's own site needs a login). After transliteration, ignoring whitespace, hyphens, case and "
     "punctuation, the texts are the same word for word, every paragraph and item number included; no correction "
-    "was needed. Punctuation was not compared. 'python3 scripts/corpus/rs_education.py --compare' prints every word "
-    "difference, including extraction artefacts.",
+    "was needed. "
+    "Compared again with case and the punctuation marks . , ; : ( ) / "
+    "(rs_education.py 'strict', strict_words; MH-361; quotation marks, hyphens and dashes are not compared): "
+    "the texts are the same; no correction was needed. "
+    "'python3 scripts/corpus/rs_education.py --compare' prints every word difference, including extraction artefacts.",
     "59/26 was checked against its adopted text only: no copy of its gazette page was found (pravosudje.ba posts only "
     "the issue's page 16, with another act; slglasnik.org needs a login). How 59/26 was read: čl. 3 replaces in čl. "
     "123 st. 11 'broj: „10“ … brojem: „5“, a broj: „5“ … brojem: „3“', read as the fees of the commission's chair "
@@ -216,12 +220,62 @@ NOTES_SREDNJE = [
     "punctuation, the texts are the same word for word, every paragraph and item number included (the only "
     "differences are 7 compounds such as 'obrazovno-vaspitnog' that the PDF breaks at a line end). That copy is not "
     "the gazette page itself (JU Gimnazija Prnjavor posts the 41/18 issue too, but its text layer lacks most "
-    "Cyrillic letters). Punctuation was not compared. 'python3 scripts/corpus/rs_education.py --compare' prints every "
-    "word difference.",
+    "Cyrillic letters). "
+    "Compared again with case and the punctuation marks . , ; : ( ) / "
+    "(rs_education.py 'strict', strict_words; MH-361; quotation marks, hyphens and dashes are not compared): "
+    "the texts are the same; no correction was needed. "
+    "'python3 scripts/corpus/rs_education.py --compare' prints every word difference.",
     "Language as published: ijekavian; text inserted by 35/20 and the later laws keeps their wording. Articles have "
     "no titles; the chapter titles 'GLAVA …' are recorded as 'part'. Articles whose paragraphs the source does not "
     "number (čl. 1, 3–6, 11, 14, 30, 36, 53, 92, 101, 140, 148, 160, 162, 169, 171a, 173, both 173a, 173b, 173v, "
     "173g, 174, 174a, 175–179) have one paragraph each.",
+]
+
+def gazette_corrections(rows: list[tuple]) -> list[dict]:
+    """(article, paragraph number or title field, the adopted text's words, the gazette's words) as amend.py 'replace'
+    edits: the corrections the strict comparison asks for (MH-361), each found once in its paragraph or title."""
+    return [{"op": "replace", "article": a, ("field" if isinstance(where, str) else "paragraph"): where, "old": old,
+             "new": new} for a, where, old, new in rows]
+
+
+# (article, paragraph or title field, adopted text, gazette): where the strict comparison (case and punctuation) finds
+# the adopted text of 67/20 worded otherwise than the gazette page (MH-361): commas the gazette prints as semicolons
+# at the ends of list items, commas added or left out, capitals; the text follows the gazette. Čl. 130 st. 2 t. 7)
+# ends with a colon in the gazette, a misprint for the semicolon of the other items, kept as printed.
+
+STRICT_67_20 = [
+    ("čl. 1", "heading", "Predmet zakona", "Predmet Zakona"),
+    ("čl. 10", 8, "imenovan, ako:", "imenovan ako:"),
+    ("čl. 81", 1, "perioda,\n2)", "perioda;\n2)"),
+    ("čl. 81", 1, "zakona,\n3)", "zakona;\n3)"),
+    ("čl. 81", 1, "zakona,\n4)", "zakona;\n4)"),
+    ("čl. 81", 1, "ekvivalent,\n5)", "ekvivalent;\n5)"),
+    ("čl. 81", 1, "ekvivalent,\n6)", "ekvivalent;\n6)"),
+    ("čl. 82", 1, "perioda,\n2)", "perioda;\n2)"),
+    ("čl. 82", 1, "umjetnosti,\n3)", "umjetnosti;\n3)"),
+    ("čl. 83", 1, "prezentacijama,\n2)", "prezentacijama;\n2)"),
+    ("čl. 83", 1, "ekvivalent,\n3)", "ekvivalent;\n3)"),
+    ("čl. 83", 1, "stvaralaštva,\n4)", "stvaralaštva;\n4)"),
+    ("čl. 84", 1, "recenzijom,\n2)", "recenzijom;\n2)"),
+    ("čl. 85", 1, "perioda,\n2)", "perioda;\n2)"),
+    ("čl. 85", 1, "perioda,\n3)", "perioda;\n3)"),
+    ("čl. 85", 1, "prezentacijama,\n4)", "prezentacijama;\n4)"),
+    ("čl. 130", 2, "dokumentacije,\n2)", "dokumentacije;\n2)"),
+    ("čl. 130", 2, "propisima,\n3)", "propisima;\n3)"),
+    ("čl. 130", 2, "statutom,\n4)", "statutom;\n4)"),
+    ("čl. 130", 2, "ustanove,\n5)", "ustanove;\n5)"),
+    ("čl. 130", 2, "saradnika,\n6)", "saradnika;\n6)"),
+    ("čl. 130", 2, "zvanje,\n7)", "zvanje;\n7)"),
+    ("čl. 130", 2, "saradnika,\n8)", "saradnika:\n8)"),
+    ("čl. 130", 2, "upisa,\n9)", "upisa;\n9)"),
+    ("čl. 130", 2, "ustanove,\n10)", "ustanove;\n10)"),
+    ("čl. 130", 2, "ustanove,\n11)", "ustanove;\n11)"),
+    ("čl. 130", 2, "priznavanja,\n12)", "priznavanja;\n12)"),
+    ("čl. 130", 2, "odredi,\n13)", "odredi;\n13)"),
+    ("čl. 130", 2, "propisima ovlašćen,", "propisima ovlašćen."),
+    ("čl. 131", 1, "ustanova, ako:", "ustanova ako:"),
+    ("čl. 133", "heading", "Imenovanje savjeta", "Imenovanje Savjeta"),
+    ("čl. 149", 2, "važećeg Zakona.", "važećeg zakona."),
 ]
 
 ACTS = [
@@ -229,6 +283,7 @@ ACTS = [
         "slug": "zakon-o-visokom-obrazovanju",
         "title": "Zakon o visokom obrazovanju",
         "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
         "published": {"issue": "67/20", "date": "2020-07-10",
                       "source": "issue date as recorded in MH-240 (notes: Službeni glasnik Republike Srpske 67/20, 10 July 2020)"},
         "base": {"act": "67/20", "url": ASSEMBLY + "Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
@@ -270,7 +325,7 @@ ACTS = [
             {"op": "replace", "article": "čl. 86", "old": "od čl. 81. do čl. 85.", "new": "od člana 81. do člana 85."},
             {"op": "replace", "article": "čl. 130", "paragraph": 2, "old": "propisima ovlašten,",
              "new": "propisima ovlašćen,"},
-        ],
+        ] + gazette_corrections(STRICT_67_20),
         "notes": [
             "Not an official consolidated text: none exists on an official site (the gazette's e-RP database is paid), so "
             "the text is the original act (Službeni glasnik Republike Srpske 67/20, 10 July 2020, in force on the eighth "
@@ -301,8 +356,17 @@ ACTS = [
             "2 t. 13) and 'ESTS' → 'ECTS' (29 times, čl. 15, 16, 22–25, 75, 81, 83–85). The gazette prints the abbreviation "
             "'ECTS' (defined in čl. 15 st. 1) in Latin letters in 14 places and in the other 29 with Cyrillic letters that "
             "look the same ('ЕСТS', 'EСТS', 'ЕCТS', 'ECТS': Cyrillic Е, С, Т mixed with Latin letters); the Assembly's "
-            "Latin text transliterated those to 'ESTS'; read as 'ECTS'. Punctuation "
-            "was not compared. Hyphenated compounds ('naučno-nastavna', 'umjetničko-nastavna') keep the Assembly's "
+            "Latin text transliterated those to 'ESTS'; read as 'ECTS'. "
+            "Compared again with case and the punctuation marks . , ; : ( ) / "
+            "(rs_education.py 'strict', "
+            "strict_words; MH-361; quotation marks, hyphens and dashes are not compared): the "
+            "adopted text differs in 32 places, each corrected to the gazette's wording (STRICT_67_20 in rs_education.py): "
+            "items of lists the gazette ends with ';' where the adopted text has ',' (čl. 81–85 st. 1, 130 st. 2; 25), "
+            "commas the gazette leaves out (čl. 10 st. 8, 131 st. 1), a full stop ending čl. 130 st. 2 t. 13), and "
+            "capitals (titles of čl. 1 'Predmet Zakona' and čl. 133 'Imenovanje Savjeta'; čl. 149 st. 2 'važećeg "
+            "zakona'). Kept as printed: čl. 130 st. 2 t. 7) ends with a colon in the gazette, likely a misprint for the "
+            "semicolon of the other items. The PDF's 'fi' ligature ('Qualiﬁ cations', čl. 14) is read as 'fi'. "
+            "Hyphenated compounds ('naučno-nastavna', 'umjetničko-nastavna') keep the Assembly's "
             "hyphen: the gazette breaks these words at its line ends, where a hyphen cannot be told from a line-end "
             "hyphen. 'python3 scripts/corpus/rs_education.py --compare' prints every word difference.",
             "Checked against the 107/24 gazette page: every paragraph, item and word that 107/24 inserts appears in both "
@@ -332,6 +396,7 @@ ACTS = [
         "slug": "zakon-o-osnovnom-vaspitanju-i-obrazovanju",
         "title": "Zakon o osnovnom vaspitanju i obrazovanju",
         "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
         "base": {"act": "81/22", "url": ASSEMBLY + "lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
                  "file": "lat_Zakon_o_osnovnom_vaspitanju_i_obrazovanju_la.zip"},
         # The adopted text is a legacy .doc: its Word list numbers ("1)", some "(2)") are not in the text and are
@@ -359,6 +424,7 @@ ACTS = [
         "slug": "zakon-o-srednjem-obrazovanju-i-vaspitanju",
         "title": "Zakon o srednjem obrazovanju i vaspitanju",
         "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "strict": True,   # compared with the gazette page with case and punctuation too (rs_education.strict_words, MH-361)
         "base": {"act": "41/18", "url": ASSEMBLY + "Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
                  "file": "Zakon_o_srednjem_obrazovanju_i_vaspitanju_la.zip"},
         # No copy of the 41/18 gazette page was found. The check is against the Cyrillic text the Ministry of
@@ -469,9 +535,10 @@ def words(text: str) -> list[str]:
 def strict_words(text: str) -> list[str]:
     """Words keeping their case, and the punctuation marks . , ; : ( ) / as tokens of their own (the 'strict' comparison,
     MH-342). A word in capitals is folded: the transliteration writes Cyrillic 'Љ', 'Њ' in capitals as 'Lj', 'Nj'
-    ('LjUDSKIM'), the Latin text 'LJ'."""
+    ('LjUDSKIM'), the Latin text 'LJ'. The PDF's 'fi' ligature is read as 'fi' (RS 67/20 'Qualiﬁ cations', MH-361)."""
     return [t.casefold() if t.replace("j", "J").isupper() else t
-            for t in re.findall(r"\w+|[.,;:()/]", as_latin(text))]
+            for t in re.findall(r"\w+|[.,;:()/]", as_latin(text).replace("ﬁ", "fi"))]
+
 
 
 def squeeze(text: str) -> str:
