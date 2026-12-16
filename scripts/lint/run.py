@@ -25,6 +25,11 @@ indents (alineja) are checked against the list items of the cited paragraph when
 level of a nested list, MH-262, MH-269), and a point cited in a paragraph that prints no item of its kind is reported
 as probable (MH-269, see items_of, label_kinds, check_items and unlisted_items).
 
+Some state laws cite their own provisions in a short form, the paragraph in parentheses right after the article and
+the point after it (MH-421, refs.Parser.short_form: "člana 41. (1) a) ovog zakona", "čl. 21. (1), 23. i 53. (1) a)"):
+read as "člana N. stav (P) tačka t)". "(1)" of an article with one unnumbered paragraph is that paragraph ("člana 2.
+(1) n)" where čl. 2 lists its points a) to z) without a number), so nothing is reported for it.
+
 Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
 regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
 entries of other acts are kept as they are.

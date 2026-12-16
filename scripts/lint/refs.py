@@ -5,6 +5,9 @@ provision or act it is in: "ovog člana" (this article), "ovog zakona" / "ovog s
 act, when the noun names the act's own kind) or the title of another act. A chain without such an anchor is not
 resolved here; run.py applies its anchor rules to it (MH-263) or counts it as unresolved and never reports it.
 
+Groups are named by keywords ("člana 5. stav 2. tačka a)") or, in the short form of some state laws, by position: a
+paragraph in parentheses right after the article and the points after it ("člana 41. (1) a)", MH-421, short_form).
+
 Cyrillic is transliterated one character for one character before matching (`read`: Cyrillic letters slipped into
 Latin text by shape, the rest by sound), so offsets into the original text stay valid and quotes are copied from the
 original.
@@ -114,6 +117,13 @@ def quoted_spans(text: str) -> list[tuple[int, int]]:
 
 
 class Parser:
+    # points after a parenthesised paragraph (MH-421): "a)", "nn)", "12)"
+    PT_LABEL = re.compile(r"(?P<p>\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)")
+    BARE_PT = re.compile(r"[ \t]+(?P<p>\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)")
+    # "a) b) i c)", "h) i) i j)" (Zakon o azilu čl. 20, 54): a comma left out between two labels
+    PT_SEP = re.compile(r"[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+)?|[ \t]+(?:i/ili|ili|i)[ \t]+|(?<=\))(?:i|ili)[ \t]+"
+                        r"|[ \t]*(?:do|–|-)[ \t]*|[ \t]+", re.I)
+
     def __init__(self, article_ids: list[str], nouns: set[str]):
         dotted = any(re.fullmatch(r"čl\. \d+\.\d+[a-z]?", a) for a in article_ids)
         roman = any(re.fullmatch(r"čl\. [IVXL]+(\..*)?", a) for a in article_ids)
@@ -194,6 +204,81 @@ class Parser:
             return None
         return Group(kind, items, ranges), i
 
+    def bare_points(self, lat: str, i: int, sub: dict[str, Group]) -> int:
+        """Points printed right after a paragraph in parentheses, without "tačka": "(1) a)", "(1) a), b) i d)",
+        "(2) c) do f)", "(1) a) b) i c)" (MH-421). Only labels closed by ")" are read, so a bare number after them ("d) i 54. (2)") is
+        left for the next article."""
+        m = self.BARE_PT.match(lat, i)
+        if not m:
+            return i
+        items, ranges = [m.group("p")], []
+        i = m.end()
+        while (s := self.PT_SEP.match(lat, i)) and (n := self.PT_LABEL.match(lat, s.end())):
+            if RANGE_RE.search(lat[i:s.end()]):
+                ranges.append((items[-1], n.group("p")))
+            items.append(n.group("p"))
+            i = n.end()
+        sub["pt"] = Group("pt", items, ranges)
+        return i
+
+    def short_form(self, lat: str, i: int, subs: list[dict[str, Group]]) -> int:
+        """A paragraph in parentheses right after an article number, without "stav" (MH-421 for the plain form).
+
+        Brčko Statute: "članu 45(1)"; FBiH Constitution: "članom IV. C. 10. (1)"; state laws (Zakon o azilu): "člana
+        41. (1) a)", "člana 42. (1) i (2)", "čl. 21. (1), 23. i 53. (1) a)", "čl. 41. (1) d) i 54. (2)", "čl. 41., 43. (5)"
+        (the paragraph of the last article listed). Each is read
+        as "člana N. stav (P) tačka t)". Further articles of the list follow with their own paragraph, or bare ("23."
+        above) when another article or an anchor follows them, as only an article can stand there. A paragraph
+        separated by a space is read only up to two digits ("člana 5. (2008)" is no paragraph)."""
+        par = (r"[ \t]?\((\d+)\)" if self.roman else r"\((\d+)\)|[ \t]\((\d{1,2})\)")
+        pm = re.compile(par).match(lat, i)
+        if not pm:
+            return i
+        pars = [next(g for g in pm.groups() if g)]
+        i = pm.end()
+        arts = subs[-1]["art"].items
+        if len(arts) > 1:
+            # "čl. 41., 43. (5) i (6)": the paragraph is the last article's
+            subs.append({"art": Group("art", [arts.pop()])})
+        while (pm := re.compile(r"\s?\(([a-z])\)").match(lat, i)):
+            i = pm.end()
+        # "(1) i (2)", "(1), (2) i (4)"
+        while (pm := re.compile(r"(?:[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+)?|[ \t]+(?:i|ili)[ \t]+)\((\d{1,2})\)", re.I).match(lat, i)):
+            pars.append(pm.group(1))
+            i = pm.end()
+        subs[-1]["par"] = Group("par", pars)
+        i = self.bare_points(lat, i, subs[-1])
+        # "članova 46(3) i 47(1)": further articles with their paragraph in parentheses
+        # (FBiH Constitution: "članom IV. C. 10. (3) i članom IV. C. 10. (4)"; Zakon o azilu: "41. (1) d) i 54. (2)")
+        gap = r"\.?[ \t]?" if self.roman else r"\.?\.?[ \t]?"
+        sep = r"(?:\s*,\s*(?:i\s+|ili\s+)?|\s+i\s+|\s+ili\s+)"
+        while True:
+            nm = re.compile(r"%s(?:član\w*\s+)?(%s)%s(?=\()" % (sep, self.art_num, gap), re.I).match(lat, i)
+            if nm:
+                sub = {"art": Group("art", [self.label("art", nm.group(1))])}
+                subs.append(sub)
+                pm = re.compile(r"\((\d+)\)").match(lat, nm.end())
+                pars = [pm.group(1)]
+                i = pm.end()
+                while not self.roman and (pm := re.compile(r"%s\((\d{1,2})\)" % sep, re.I).match(lat, i)):
+                    pars.append(pm.group(1))
+                    i = pm.end()
+                sub["par"] = Group("par", pars)
+                if not self.roman:
+                    i = self.bare_points(lat, i, sub)
+                continue
+            if self.roman:
+                break
+            # a bare article ("23." in "čl. 21. (1), 23. i 53. (1) a)") only when another article or an anchor follows
+            nm = re.compile(r"[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+)?|[ \t]+(?:i|ili)[ \t]+", re.I).match(lat, i)
+            tsep = r"(?:[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+)?|[ \t]+i[ \t]+|[ \t]+ili[ \t]+)"
+            am = nm and re.compile(r"(%s)\.?\.?(?=%s\d|\s+(?:ovog|ovoga|ove)\s)" % (self.art_num, tsep), re.I).match(lat, nm.end())
+            if not am:
+                break
+            subs.append({"art": Group("art", [self.label("art", am.group(1))])})
+            i = am.end()
+        return i
+
     def chains(self, text: str) -> list[Chain]:
         lat = read(text)
         quotes = quoted_spans(lat)
@@ -245,22 +330,13 @@ class Parser:
                     cur[kind] = grp
                 last = kind
                 i = j
-                if kind == "art" and len(grp.items) == 1:
-                    # Brčko Statute: "članu 45(1)"; FBiH Constitution: "članom IV. C. 10. (1)"
-                    pm = re.compile(r"[ \t]?\((\d+)\)" if self.roman else r"\((\d+)\)").match(lat, i)
-                    if pm and "par" not in subs[-1]:
-                        subs[-1]["par"] = Group("par", [pm.group(1)])
-                        i = pm.end()
-                        while (pm := re.compile(r"\s?\(([a-z])\)").match(lat, i)):
-                            i = pm.end()
-                        # "članova 46(3) i 47(1)": further articles with their paragraph in parentheses
-                        # (FBiH Constitution: "članom IV. C. 10. (3) i članom IV. C. 10. (4)")
-                        gap = r"\.?[ \t]?" if self.roman else ""
-                        while (nm := re.compile(r"(?:\s*,\s*|\s+i\s+|\s+ili\s+)(?:član\w*\s+)?(%s)%s\((\d+)\)"
-                                                % (self.art_num, gap), re.I).match(lat, i)):
-                            subs.append({"art": Group("art", [self.label("art", nm.group(1))]),
-                                         "par": Group("par", [nm.group(2)])})
-                            i = nm.end()
+                if kind == "art" and "par" not in subs[-1] and (len(grp.items) == 1 or not grp.ranges):
+                    i = self.short_form(lat, i, subs)
+                elif kind == "par" and lat[i - 1] == ")" and "pt" not in subs[-1]:
+                    # "stava (1) a), b) ovog člana" (state Zakon o azilu, MH-421): points without "tačka"
+                    i = self.bare_points(lat, i, subs[-1])
+                    if "pt" in subs[-1]:
+                        last = "pt"  # "stava (1) a) i stava (2)": the second paragraph starts its own chain
                 # ", odnosno" (FBiH ZUP čl. 294: "stava 2., odnosno stava 4. ovog člana", MH-270)
                 gm = re.compile(r"[ \t]*,[ \t]*(?:i/ili[ \t]+|ili[ \t]+|i[ \t]+|odnosno[ \t]+)?|[ \t]+(?:i/ili|ili|i|odnosno)[ \t]+|[ \t]*", re.I).match(lat, i)
                 # ", odnosno iz" right before an article keyword starts a second chain with the same anchor (state ZUP
