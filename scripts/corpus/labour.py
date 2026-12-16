@@ -348,7 +348,7 @@ NOTES_RS = [
     "čl. 196). Kept as printed, though likely misprints: čl. 121 st. 3 'Pod platom u, smislu stava 1, odnosno' (replaced "
     "by 66/18 and 119/21 in any case) and čl. 221 st. 1 'na nivou Republike, pod uslovom, da'. The start of čl. 121 "
     "st. 3 that the edit of 66/18 čl. 1 checks ('expect' in amendments/rs-zakon-o-radu.json) now reads as the gazette, "
-    "and the 131 quotes of norms.jsonl the corrections touched were re-read against the corrected text.",
+    "and the 150 quotes of norms.jsonl the corrections touched were re-read against the corrected text.",
     "Kept as published (in the gazette too): čl. 172 numbers its third paragraph '(2)' again; the heading of čl. 267 "
     "is printed 'Члана 267.' ('Člana 267.' in the adopted text, which also prints 'Člana 177.'), read as article "
     "headings; the sections of Glava XIV are numbered '1.', '2.', '3. Otkaz ugovora o radu od strane radnika', then '2. "
