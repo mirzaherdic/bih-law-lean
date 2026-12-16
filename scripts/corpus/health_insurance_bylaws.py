@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124,
-MH-395, MH-400, MH-401, MH-411).
+MH-395, MH-400, MH-401, MH-411, MH-416).
 
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
 Scope: the main bylaws (rulebooks) of the laws ingested by MH-123/MH-340/MH-341 that are freely available from an
 official source. The survey of the four legal orders, with what could not be read and why, is in corpus/SOURCES.md
-("Health insurance bylaws (MH-124)" and "Health insurance bylaws, part 2 (MH-395)").
+("Health insurance bylaws (MH-124)", "Health insurance bylaws, part 2 (MH-395)" and "… part 3 (MH-416)").
 
 Sources:
   - RS: the gazette pages of Službeni glasnik Republike Srpske that the Health Insurance Fund of RS (Fond zdravstvenog
@@ -25,6 +25,12 @@ Sources:
     Health (82/14), the FBiH Institute of Public Health (107/14) and the Federal Ministry (58/18); its 1/26 amendment
     is a scan posted by JZU Dom zdravlja Tuzla, transcribed in GAZETTE_1_26.
 
+  - RS, transcribed (MH-416): the Fund's copies of 44/23, 48/23 and 72/23 were printed with 'Microsoft: Print To
+    PDF', which draws the Cyrillic letters as outlines. They were transcribed by hand from renderings
+    (render_outlines.py --text) into scripts/corpus/transcribed/; act["read"] = transcribed reads them, and
+    check_transcription.py compares their digits, Latin letters and punctuation with the PDF's text layer inside
+    act["regions"] on every build. A transcribed amending act gives "transcription_file" and "regions" the same way.
+
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
 points I.–XX.: roman_points_as_articles stores point I as čl. I, and PACKAGE_ITEM keeps its items in their paragraphs.
@@ -41,6 +47,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import check_transcription  # noqa: E402
 import labour_bylaws as lb  # noqa: E402  (source, cut, joins, corrections, amendments and the build are shared)
 import yu_font  # noqa: E402
 
@@ -250,6 +257,61 @@ NAREDBA_NOTES = [
 def fund(path: str) -> str:
     """A file under the Fund's uploads folder, its Cyrillic name percent-encoded as urllib needs."""
     return FUND + urllib.parse.quote(path, safe="/")
+
+
+def transcribed(act: dict, offline: bool) -> list[str]:
+    """The act's lines from its hand transcription in scripts/corpus/transcribed/ (MH-416; format in the file's header),
+    for a PDF whose Cyrillic is drawn as outlines or traced from a scan. The PDF is still downloaded to raw/; where it
+    has a text layer for digits, Latin letters and punctuation (act["regions"]), the transcription is checked against
+    it (check_transcription.py) and the build stops on any difference."""
+    lb.source(act, offline)
+    path = HERE / "transcribed" / act["transcription"]
+    raw = lb.folder(act) / "raw" / "source.pdf"
+    notes = act["notes"]
+    problems = []
+    if act.get("regions"):
+        problems += check_transcription.check(path, raw, act["regions"], act.get("drawn", ""))
+    for amendment in act.get("amendments", []):   # an amending act transcribed the same way
+        if amendment.get("regions"):
+            pdf = lb.folder(act) / "raw" / amendment["file"]
+            if not offline:
+                pdf.write_bytes(lb.fetch(amendment["url"]))
+            problems += check_transcription.check(HERE / "transcribed" / amendment["transcription_file"], pdf,
+                                                  amendment["regions"])
+    if problems:
+        raise SystemExit("\n".join(problems))
+    lines, uncertain, page = [], [], ""
+    for line in path.read_text(encoding="utf8").split("\n"):
+        if not line.strip() or line.startswith("#"):
+            continue
+        if line.startswith("=== str. "):
+            page = line.split()[2]
+            continue
+        for m in re.finditer(r"\[\[(.*?)\]\]", line):
+            uncertain.append(f"p. {page}: '{m.group(1)}' in '…{line[max(0, m.start() - 40):m.start()]}[[{m.group(1)}]]…'")
+        line = re.sub(r"\[\[(.*?)\]\]", r"\1", line)
+        if line.startswith("+CONT+ "):
+            lines[-1] += " " + line[len("+CONT+ "):]
+        else:
+            lines.append(line)
+    notes.append(act["transcription_note"] + f" (scripts/corpus/transcribed/{act['transcription']}, one line per paragraph, "
+                 "list item or title)." + (" The digits, Latin letters and punctuation of the transcription agree, "
+                                           "character by character, with the PDF's text layer (check_transcription.py, "
+                                           "run on every build); the Cyrillic letters were read by hand and are not "
+                                           "machine-checked." if act.get("regions") else
+                                           " Nothing of it is machine-checked: the PDF has no text."))
+    if uncertain:
+        notes.append("Readings the rendering leaves uncertain (each the only reading that fits the sentence): "
+                     + "; ".join(uncertain) + ".")
+    return lines
+
+
+def transcription(name: str) -> str:
+    """The text of a transcription in scripts/corpus/transcribed/, comment and page lines left out, for an amending act
+    (labour_bylaws.apply_amendments looks each inserted text up in it)."""
+    lines = [line.removeprefix("+CONT+ ") for line in (HERE / "transcribed" / name).read_text(encoding="utf8").split("\n")
+             if line.strip() and not line.startswith("#") and not line.startswith("=== str. ")]
+    return "\n".join(re.sub(r"\[\[(.*?)\]\]", r"\1", line) for line in lines)
 
 
 def rs_act(slug: str, title: str, gazette: str, law: str, path: str, start: str, end: str, notes: list[str],
@@ -471,6 +533,153 @@ ACTS = [
                       "a compound hyphenated at a line end, which the text layer joins without its hyphen; the act "
                       "writes 'специјалистичко-консултативн…' everywhere else")],
     ),
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-"
+                "lijekova",
+        "title": "Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма "
+                 "лијекова",
+        "gazette": "Službeni glasnik Republike Srpske 44/23, 98/26",
+        "law": "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 39 st. 4",
+        "url": fund("2025/12/2023-044_Pravilnik-lijekovi_liste.pdf"),
+        "read": transcribed,
+        "transcription": "rs-pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-"
+                         "programa-lijekova-44-23.txt",
+        # pages 39-42 of the issue (PDF pages 0-3), left column then right column; the act starts below the end of
+        # the act before it (p. 39) and ends above the form Прилог 1 (p. 42); the running header (y 765) is left out
+        "regions": ["0:0,0,303,430", "0:303,0,595,430", "1:0,0,303,760", "1:303,0,595,760", "2:0,0,303,760",
+                    "2:303,0,595,760", "3:0,125,303,760", "3:303,160,595,760"],
+        "transcription_note": "The Fund's PDF (pages 39–43 of the issue) was printed with 'Microsoft: Print To PDF': "
+                              "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
+                              "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
+                              "renderings of the pages (scripts/corpus/render_outlines.py --text, which draws the "
+                              "outlines and the glyphs of the text layer, MH-416)",
+        "start": "На основу члана 39. став 4. и члана 101. тачка 3) Закона о обавезном здравственом осигурању",
+        "end": "Број: 02/002-1883-5/23",
+        "amendments": [{"act": "98/26", "file": "98-26.pdf",
+                        "url": fund("2026/10/Pravilnik-o-izmjeni-Pravilnika-o-postupku-stavljanja-promjeni-statusa-"
+                                    "ili-brisanju-lijekova-sa-liste-lijekova-i-programa.pdf"),
+                        "start": "На основу члана 39. став 4. и члана 101. тачка 3) Закона о обавезном здравственом "
+                                 "осигурању",
+                        "end": "Број: 02/002-4828-2/26"}],
+        "notes": [
+            "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health "
+            "and Social Protection, under " + LAW_RS + " čl. 39 st. 4 (the procedure for putting medicines on the lists "
+            "of medicines and the Programme of medicines, changing their status or deleting them) and čl. 101 tač. 3, "
+            "27 March 2023 (broj 02/002-1883-5/23); in force on the eighth day after publication (čl. 22). Službeni "
+            "glasnik Republike Srpske 44/23 (16. 5. 2023), pp. 39–42. It repealed the Правилник о условима и поступку "
+            "за стављање лијекова на листе лијекова Фонда здравственог осигурања Републике Српске и на Посебан програм "
+            "лијекова који се примјењују у ограничено доступним количинама (87/22; čl. 21).",
+            "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
+            "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
+            "API on 2026-12-16). No other copy was found: the Fund's old folder holds only the March 2023 draft "
+            "(corpus/SOURCES.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
+            "rulebooks.",
+            "Not ingested: the form Прилог 1 (ПРИЈЕДЛОГ ЗА СТАВЉАЊЕ ЛИЈЕКА НА ЛИСТУ ЛИЈЕКОВА ИЛИ ПРОГРАМ ЛИЈЕКОВА, pp. "
+            "42–43), which čl. 4 st. 1 names; 98/26 prints a new one after its čl. 2 (pp. 18–19, also not ingested).",
+            "Amended by the Правилник о измјени Правилника о поступку стављања, промјени статуса или брисању лијекова са "
+            "листе лијекова и програма лијекова (Službeni glasnik Republike Srpske 98/26, 20. 10. 2026, p. 18; the "
+            "Fund's Management Board, 29 September 2026, broj 02/002-4828-2/26; in force on the eighth day after "
+            "publication, its čl. 2), applied here from the Fund's copy (text layer): its čl. 1 replaces čl. 4 (new st. "
+            "3 on a new medicine of exceptional importance put on the lists on a reasoned proposal of the Fund's expert "
+            "commissions, st. 9 extends the price steps to biosimilar medicines, new st. 10 on proof of the control of "
+            "the first batch; the old st. 3–8 become st. 4–9 and the old st. 9–11 become st. 11–13). Read with the law "
+            "as amended by 67/26.",
+            RS_LIST.format("98/26 as the only amending act"),
+            "Kept as printed: čl. 1 'прописује се поступак за стављање, промјену статуса или брисању лијекова' (the "
+            "last noun in another case); čl. 3 st. 1 'ревизију листи лијекова'; čl. 11 st. 2 and čl. 19 st. 1 "
+            "'прописима којим'; čl. 16 st. 4 'овога члана'; 'Сагласност' capitalised in the enacting sentence; čl. 4 st. "
+            "1 'у Прилогу 1. овог правилника' as 98/26 words it (44/23 had 'у Прилогу 1').",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-vodjenju-podataka-u-maticnoj-evidenciji-i-"
+                "izgledu-sadrzaju-i-postupku-izdavanja-i-upotrebe-elektronske-zdravstvene-kartice",
+        "title": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и "
+                 "изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+        "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+        "law": "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 26 st. 5",
+        "url": fund("2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf"),
+        "read": transcribed,
+        "transcription": "rs-pravilnik-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-48-23.txt",
+        # pages 20-26 of the issue (PDF pages 0-6; the gazette page is printed scaled on a Letter page, so the columns
+        # meet at x 300 on odd pages and 309 on even ones), left column then right column; the act starts below the
+        # signature of the decision before it (p. 20) and ends above the form Прилог 1 (p. 26); header at y 720
+        "regions": ["0:309,50,560,264", "1:60,50,300,715", "1:300,50,560,715", "2:60,50,309,715", "2:309,50,560,715",
+                    "3:60,50,300,715", "3:300,50,560,715", "4:60,50,309,715", "4:309,50,560,715", "5:60,50,300,715",
+                    "5:300,50,560,715", "6:60,440,309,715", "6:309,450,560,715"],
+        "drawn": "·",
+        "transcription_note": "The Fund's PDF (pages 20–28 of the issue) was printed with 'Microsoft: Print To PDF': "
+                              "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
+                              "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
+                              "renderings of the pages (scripts/corpus/render_outlines.py --text, which draws the "
+                              "outlines and the glyphs of the text layer, MH-416). The sign between '85,6 mm' and "
+                              "'53,98 mm' in čl. 25 st. 2 is drawn as an outline too (a small raised dot, transcribed "
+                              "'·'; the Fund's draft of March 2023 has 'x')",
+        "start": "На основу члана 26. став 5. и члана 101. тачка 3) Закона о обавезном здравственом осигурању",
+        "end": "Број: 02/002-1883-7/23",
+        "amendments": [
+            {"act": "72/23", "file": "72-23.pdf",
+             "url": fund("2025/12/Pravilnik-izmj-pravilnika-postupak-utvrdjivanja-svojstva-osig-lica.pdf"),
+             "transcription_file": "rs-pravilnik-o-izmjenama-pravilnika-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-"
+                                   "72-23.txt",
+             "transcription": transcription("rs-pravilnik-o-izmjenama-pravilnika-o-postupku-utvrdjivanja-svojstva-"
+                                            "osiguranog-lica-72-23.txt"),
+             "regions": ["0:40,470,297,760", "0:297,470,570,760"]},
+            {"act": "11/24", "file": "11-24.pdf", "url": fund("2025/12/broj_011-22-24.pdf")},
+            {"act": "52/25", "file": "52-25.pdf",
+             "url": fund("2025/12/Pravilnik_o_dopuni_Pravilnika_o_utvrdjivanju_svojstva_osig._lica__i_EZK.pdf"),
+             "start": "На основу члана 26. став 5. и члана 101. тачка 3) Закона о обавезном здравственом осигурању",
+             "end": "Број: 02/002-2332-6/25"},
+            {"act": "102/25", "file": "102-25.pdf",
+             "url": fund("2026/03/Pravilnik_o_izmjeni_Pravilnika_o_utvrdjivanju_svojstva_osig_lica_-_Prilog_3.pdf")},
+        ],
+        "notes": [
+            "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health "
+            "and Social Protection, under " + LAW_RS + " čl. 26 st. 5 (the procedure for establishing the status of an "
+            "insured person, keeping the data of the register (matična evidencija), and the look, content, issue and use "
+            "of the electronic health card) and čl. 101 tač. 3, 27 March 2023 (broj 02/002-1883-7/23); in force on the "
+            "eighth day after publication (čl. 38). Službeni glasnik Republike Srpske 48/23 (1. 6. 2023), pp. 20–26. It "
+            "repealed the Правилник о утврђивању својства осигураног лица, матичној евиденцији, здравственој књижици и "
+            "електронској здравственој картици (37/22; čl. 37).",
+            "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
+            "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
+            "API on 2026-12-16). No other copy was found: the Fund's old folder holds only the March 2023 draft "
+            "(corpus/SOURCES.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
+            "rulebooks.",
+            "Not ingested: the forms Прилог 1 (application for compulsory health insurance, образац ПР-1, čl. 8 st. 2), "
+            "Прилог 2 (request for issuing or replacing the card, čl. 27 st. 1), Прилог 3 (confirmation of receipt of "
+            "the card, čl. 27 st. 3) and Прилог 4 (confirmation of health insurance, čl. 29 st. 1), pp. 26–28; 72/23 "
+            "replaces all four, 11/24 replaces Прилог 4 again and 102/25 Прилог 3 again (not ingested either).",
+            "Amended by the Правилник о измјенама Правилника о поступку утврђивања својства осигураног лица, вођењу "
+            "података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене "
+            "картице (Službeni glasnik Republike Srpske 72/23, 15. 8. 2023, p. 23; the Fund's Management Board, 13 July "
+            "2023, broj 02/002-3054-8/23; in force on the eighth day after publication, its čl. 5), applied here from "
+            "its transcription: the Fund's PDF of 72/23 is a 'Print To PDF' file like that of 48/23, transcribed the "
+            "same way (scripts/corpus/transcribed/rs-pravilnik-o-izmjenama-pravilnika-o-postupku-utvrdjivanja-"
+            "svojstva-osiguranog-lica-72-23.txt; its digits, Latin letters and punctuation checked against the text "
+            "layer). Its čl. 2 replaces čl. 25 st. 4 (the card's front shows the holder's name, identification number "
+            "and date of birth and the card's identification number; the validity date is gone), its čl. 3 replaces čl. "
+            "27 st. 6, and its čl. 1, 3 and 4 replace the forms. The inserted paragraphs close with '”.' on the page; "
+            "the quotation mark is dropped.",
+            "Amended by the Правилник о измјени Правилника … (Službeni glasnik Republike Srpske 11/24, 2. 2. 2024; the "
+            "Fund's Management Board, 27 December 2023, broj 02/002-5243-5/23; Fund's copy, text layer): its čl. 1 only "
+            "replaces Прилог 4 (not ingested), so it changes no article.",
+            "Amended by the Правилник о допуни Правилника … (Službeni glasnik Republike Srpske 52/25, 20. 6. 2025; the "
+            "Fund's Management Board, 29 May 2025, broj 02/002-2332-6/25; Fund's copy, text layer; 'ступа на снагу 1. "
+            "јула 2025. године', its čl. 2), applied here: its čl. 1 adds čl. 26 st. 4 (10 KM for a new card replacing "
+            "a damaged, stolen or lost one or after a change of personal data).",
+            "Amended by the Правилник о измјени Правилника … (Službeni glasnik Republike Srpske 102/25, 20. 11. 2025; the "
+            "Fund's Management Board, 3 November 2025, broj 02/002-5750-1/25; Fund's copy, text layer): its čl. 1 only "
+            "replaces Прилог 3 (not ingested), so it changes no article.",
+            RS_LIST.format("72/23, 11/24, 52/25 and 102/25 as the amending acts"),
+            "Kept as printed: čl. 31 st. 2 tač. 1 numbers its sub-items 1.–15., čl. 32 tač. 1 numbers them 1., 2., 3., "
+            "5.–11. (no 4.); čl. 2 st. 1 'коме је прописом' but čl. 2 st. 2 'којем се'; čl. 11 'т. од 1) до 17)'; "
+            "čl. 31 st. 2 tač. 2 item 3 'прописима којим'; the signature 'Бањалука' (72/23 'Бања Лука'); 'Сагласност' "
+            "capitalised in the enacting sentence.",
+        ],
+    },
     {
         "jurisdiction": "fbih",
         "slug": "pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja",
