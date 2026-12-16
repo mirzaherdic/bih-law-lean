@@ -95,6 +95,11 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("člana 41. (1) b), c) i d) i 41. (6) ovog zakona")[0][1],
                          [{"art": ["41"], "par": ["1"], "pt": ["b", "c", "d"]}, {"art": ["41"], "par": ["6"]}])
         self.assertEqual(parse("člana 41.(1) b) ovog zakona")[0][1], [{"art": ["41"], "par": ["1"], "pt": ["b"]}])
+        self.assertEqual(parse("čl. 41., 43. (5) i (6) i 54. (1) ovog zakona")[0][1],
+                         [{"art": ["41"]}, {"art": ["43"], "par": ["5", "6"]}, {"art": ["54"], "par": ["1"]}])
+        self.assertEqual(parse("članu 21. (1) a) b) i c) ovog zakona")[0][1], [{"art": ["21"], "par": ["1"], "pt": ["a", "b", "c"]}])
+        self.assertEqual(parse("člana 52. (1) g), h) i) i j) ovog zakona")[0][1],
+                         [{"art": ["52"], "par": ["1"], "pt": ["g", "h", "i", "j"]}])
         self.assertEqual(parse("članom 52. (1) i) ovog zakona")[0][1], [{"art": ["52"], "par": ["1"], "pt": ["i"]}])
         self.assertEqual(parse("člana 7. (1) i člana 8. (2) ovog zakona")[0][1],
                          [{"art": ["7"], "par": ["1"]}, {"art": ["8"], "par": ["2"]}])

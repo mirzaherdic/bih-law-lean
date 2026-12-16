@@ -120,8 +120,9 @@ class Parser:
     # points after a parenthesised paragraph (MH-421): "a)", "nn)", "12)"
     PT_LABEL = re.compile(r"(?P<p>\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)")
     BARE_PT = re.compile(r"[ \t]+(?P<p>\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)")
+    # "a) b) i c)", "h) i) i j)" (Zakon o azilu čl. 20, 54): a comma left out between two labels
     PT_SEP = re.compile(r"[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+)?|[ \t]+(?:i/ili|ili|i)[ \t]+|(?<=\))(?:i|ili)[ \t]+"
-                        r"|[ \t]*(?:do|–|-)[ \t]*", re.I)
+                        r"|[ \t]*(?:do|–|-)[ \t]*|[ \t]+", re.I)
 
     def __init__(self, article_ids: list[str], nouns: set[str]):
         dotted = any(re.fullmatch(r"čl\. \d+\.\d+[a-z]?", a) for a in article_ids)
@@ -205,7 +206,7 @@ class Parser:
 
     def bare_points(self, lat: str, i: int, sub: dict[str, Group]) -> int:
         """Points printed right after a paragraph in parentheses, without "tačka": "(1) a)", "(1) a), b) i d)",
-        "(2) c) do f)" (MH-421). Only labels closed by ")" are read, so a bare number after them ("d) i 54. (2)") is
+        "(2) c) do f)", "(1) a) b) i c)" (MH-421). Only labels closed by ")" are read, so a bare number after them ("d) i 54. (2)") is
         left for the next article."""
         m = self.BARE_PT.match(lat, i)
         if not m:
@@ -224,7 +225,8 @@ class Parser:
         """A paragraph in parentheses right after an article number, without "stav" (MH-421 for the plain form).
 
         Brčko Statute: "članu 45(1)"; FBiH Constitution: "članom IV. C. 10. (1)"; state laws (Zakon o azilu): "člana
-        41. (1) a)", "člana 42. (1) i (2)", "čl. 21. (1), 23. i 53. (1) a)", "čl. 41. (1) d) i 54. (2)". Each is read
+        41. (1) a)", "člana 42. (1) i (2)", "čl. 21. (1), 23. i 53. (1) a)", "čl. 41. (1) d) i 54. (2)", "čl. 41., 43. (5)"
+        (the paragraph of the last article listed). Each is read
         as "člana N. stav (P) tačka t)". Further articles of the list follow with their own paragraph, or bare ("23."
         above) when another article or an anchor follows them, as only an article can stand there. A paragraph
         separated by a space is read only up to two digits ("člana 5. (2008)" is no paragraph)."""
@@ -234,6 +236,10 @@ class Parser:
             return i
         pars = [next(g for g in pm.groups() if g)]
         i = pm.end()
+        arts = subs[-1]["art"].items
+        if len(arts) > 1:
+            # "čl. 41., 43. (5) i (6)": the paragraph is the last article's
+            subs.append({"art": Group("art", [arts.pop()])})
         while (pm := re.compile(r"\s?\(([a-z])\)").match(lat, i)):
             i = pm.end()
         # "(1) i (2)", "(1), (2) i (4)"
@@ -324,7 +330,7 @@ class Parser:
                     cur[kind] = grp
                 last = kind
                 i = j
-                if kind == "art" and len(grp.items) == 1 and "par" not in subs[-1]:
+                if kind == "art" and "par" not in subs[-1] and (len(grp.items) == 1 or not grp.ranges):
                     i = self.short_form(lat, i, subs)
                 elif kind == "par" and lat[i - 1] == ")" and "pt" not in subs[-1]:
                     # "stava (1) a), b) ovog člana" (state Zakon o azilu, MH-421): points without "tačka"
