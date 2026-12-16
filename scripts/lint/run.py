@@ -81,8 +81,9 @@ class Items:
 
 # Item styles at the start of a line (on transliterated text). Order matters: "(1)" before "1)".
 # "let." also without a space before a word: FBiH Zakon o radu prints "k.otkaznom roku" (čl. 24, 25, 16; MH-270).
-ITEM_STYLES = [("(num)", r"\((\d+)\)\s"), ("(let)", r"\(([a-zčćžšđ])\)\s"), ("num)", r"(\d+)\)\s"),
-               ("let)", r"([a-zčćžšđ])\)\s"), ("num.", r"(\d+)\.\s"), ("let.", r"([a-zčćžšđ])\.(?:\s|(?=[a-zčćžšđ]{2}))"),
+# A letter may be doubled ("aa)", "(bb)"): lists that run past the alphabet's last letter go on so (MH-377).
+ITEM_STYLES = [("(num)", r"\((\d+)\)\s"), ("(let)", r"\(((?P<l1>[a-zčćžšđ])(?P=l1)?)\)\s"), ("num)", r"(\d+)\)\s"),
+               ("let)", r"((?P<l2>[a-zčćžšđ])(?P=l2)?)\)\s"), ("num.", r"(\d+)\.\s"), ("let.", r"([a-zčćžšđ])\.(?:\s|(?=[a-zčćžšđ]{2}))"),
                ("LET", r"\(?([A-ZČĆŽŠĐ])[).]\s"), ("dash", r"([-–—•])\s*\S")]
 STYLE_KIND = {"(num)": "number", "num)": "number", "num.": "number", "(let)": "letter", "let)": "letter",
               "let.": "letter", "dash": "indent", "LET": None}
@@ -122,14 +123,44 @@ ALPHABETS = ["abcdefghijklmnopqrstuvwxyz", "abcdefghijklmnoprstuvz", "abcčćdđ
 
 def consecutive(labels: list[str]) -> bool:
     """Letters a, b, c, … from "a", each the next letter of the one before in one of ALPHABETS (MH-269: a gap, as
-    "a, b, d, e" or "k, m" where an "l)" is misprinted "1)", leaves the list unread)."""
-    return bool(labels) and labels[0] == "a" and all(
-        any(x in a and a.index(x) + 1 < len(a) and a[a.index(x) + 1] == y for a in ALPHABETS)
-        for x, y in zip(labels, labels[1:]))
+    "a, b, d, e" or "k, m" where an "l)" is misprinted "1)", leaves the list unread). A list that reaches the last
+    letter of an alphabet may go on with that alphabet's letters doubled, in order: "…, v, z, aa, bb, cc" (FBiH Zakon o
+    bankama čl. 2), "…, x, y, z, aa, bb" (FBiH Odluka o izračunavanju kapitala banke čl. 2; MH-377)."""
+    singles = [x for x in labels if len(x) == 1]
+    doubles = labels[len(singles):]
+    if not singles or singles[0] != "a" or not all(
+            any(x in a and a.index(x) + 1 < len(a) and a[a.index(x) + 1] == y for a in ALPHABETS)
+            for x, y in zip(singles, singles[1:])):
+        return False
+    # the single letters are a whole alphabet, the doubles that alphabet's first letters doubled
+    return not doubles or any(singles == list(a) and doubles == [c + c for c in a[:len(doubles)]] for a in ALPHABETS)
 
 
 # Item labels inside a line ("… kako slijedi: a) x, b) y"), read outside citations (MH-269).
-INLINE_LABEL = re.compile(r"(?<![\wčćžšđ.,])\(?(?:(?P<let>[a-zčćžšđ])|(?P<num>\d+))\)")
+INLINE_LABEL = re.compile(r"(?<![\wčćžšđ.,])\(?(?:(?P<let>(?P<l>[a-zčćžšđ])(?P=l)?)|(?P<num>\d+))\)")
+
+
+def next_doubled(labels: list[str]) -> set[str]:
+    """The doubled label a regular letter list would go on with (MH-377): "aa" after a whole alphabet, the next doubled
+    letter after a doubled one; none after any other single letter."""
+    singles = [x for x in labels if len(x) == 1]
+    after = labels[-1][0] if len(labels[-1]) == 2 else None
+    return {(a[a.index(after) + 1] if after else a[0]) * 2 for a in ALPHABETS
+            if singles == list(a) and (after is None or a.index(after) + 1 < len(a))}
+
+
+def goes_on_inline(tail: str, labels: list[str]) -> bool:
+    """Whether the text from the last item line on prints, inside a line and outside citations, the doubled label the
+    list would go on with: the state procurement Uputstvo za pripremu modela tenderske dokumentacije čl. 20 st. 1
+    prints "z) …, aa) …, bb) …" in one line, so its list does not end at z) (MH-377). (A list that goes on with a single
+    letter inside a line, "c) … i d) …", is not looked for here.)"""
+    after = next_doubled(labels)
+    if not after:
+        return False
+    lat = read(tail)
+    spans = [(c.start, c.end) for c in Parser([], set()).chains(lat)]
+    return any(m.group("let") in after for m in INLINE_LABEL.finditer(lat)
+               if m.group("let") and not any(a <= m.start() < b for a, b in spans))
 
 
 def label_kinds(paragraph: str, own_number: bool) -> frozenset:
@@ -179,6 +210,10 @@ def items_of(paragraph: str, own_number: bool = True) -> Items:
         return Items(None, [], "irregular numbering", True, kinds=kinds)
     if kind == "letter" and not consecutive(labels):
         return Items(None, [], "irregular numbering", True, kinds=kinds)
+    if kind == "letter":
+        last = max(k for k, ln in enumerate(lines) if (st := item_style(ln)) and st[0] == top)
+        if goes_on_inline("\n".join(lines[last:]), labels):
+            return Items(None, [], "the list goes on inside a line", True, kinds=kinds)
     if kind == "indent":
         labels = [str(k) for k in range(1, len(labels) + 1)]
     if kind is None:
@@ -278,7 +313,7 @@ def numbering(e: dict) -> Article:
     # reference beyond every reading is reported: entries, "(N)" labels, lines that are not list items, and
     # top-level items printed "N)" or "N." (some acts number paragraphs so, e.g. FBiH Constitution čl. V.7a).
     lines = [ln for p in paras for ln in p.split("\n") if ln.strip()]
-    plain = [ln for ln in lines if not re.match(r"\s*(\(?\d+[).]|\(?[a-zčćžšđ]\)|[-–•]|\d+\.)", ln)]
+    plain = [ln for ln in lines if not re.match(r"\s*(\(?\d+[).]|\(?([a-zčćžšđ])\2?\)|[-–•]|\d+\.)", ln)]
     nums = [int(m.group(1)) for m in labels if m]
     items = [int(m.group(1)) for ln in lines if (m := re.match(r"\s*\(?(\d+)[).]\s", ln))]
     run = 0
@@ -648,7 +683,7 @@ class Linter:
         if "al" in g:
             kind = "indent" if all(x.isdigit() for x in grp.items) else None
         else:
-            kinds = {"number" if x.isdigit() else "letter" if re.fullmatch(r"[a-zčćžšđ]", x) else None for x in grp.items}
+            kinds = {"number" if x.isdigit() else "letter" if re.fullmatch(r"([a-zčćžšđ])\1?", x) else None for x in grp.items}
             kind = kinds.pop() if len(kinds) == 1 else None
         if kind in ("number", "letter") and kind not in it.kinds:
             return self.unlisted_items(act, citing, para, ch, quote, category, target_act, ident, g, grp, kind, n,

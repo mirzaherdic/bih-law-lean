@@ -625,7 +625,10 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   sub-items of the item above them and are not checked. A point is reported when the cited paragraph's top-level
   items are all of that kind and regularly labelled (1, 2, 3, …; letters a, b, c, … each the next of the one before
   in the Latin alphabet, the BiH one without q, w, x, y, the one with diacritics, or the Cyrillic azbuka, so a gap
-  such as "k), 1), m)" for a misprinted "l)" leaves the list unread), and none has the label.
+  such as "k), 1), m)" for a misprinted "l)" leaves the list unread), and none has the label. A list that runs
+  through a whole alphabet may go on with its letters doubled in the same order ("…, v), z), aa), bb)", FBiH Zakon o
+  bankama čl. 2; MH-377); one whose next doubled label is printed inside its last item's line ("z) …, aa) …", state
+  procurement Uputstvo čl. 20) is left unread.
 - A point cited in a paragraph that prints **no item of its kind** at any level, as a line or inside its text outside
   citations (MH-269), is reported too, as `probable`: no items at all ("stava (2) tačke d) i e)" where st. 2 is one
   sentence and st. 3 has the points, Izborni zakon BiH čl. 3.8), or items of the other kind only ("tačka b)" into a
