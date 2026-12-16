@@ -33,6 +33,10 @@ Modelling choices.
   in BiH, and a payment (or linked payments) not over 30 000 KM.
 * Čl. 100 st. 4 as a duty (a fine for the conduct is its prohibition): a legal person addressed by čl. 41
   (not an obliged entity, with such a registered activity), and a cash payment of 30 000 KM or more.
+* Exceptions (added in the cross-check, MH-331): čl. 41 st. 5 (a real-estate sale contract of 30 000 KM
+  or more is paid by bank transfer only, so 30 000 KM in cash is unlawful there under čl. 41 too) and st. 8
+  (a cash restriction the Council of Ministers adds) take cases out of the permission. The witness is a
+  service with neither.
 * Priority: one act; the permission covers natural persons and smaller amounts, the penalty larger
   amounts, so the conditions cross; no clause on priority: `unsettled_within_act_of_incomparable`.
 -/
@@ -49,6 +53,12 @@ structure Case where
   legalPerson : Bool
   /-- The cash payment, or the total of linked cash payments, in KM. -/
   cashTotal : Nat
+  /-- A contract for the sale of real estate with transactions of 30 000 KM or more (čl. 41 st. 5;
+  added in the cross-check, MH-331). -/
+  realEstateContract : Bool := false
+  /-- The Council of Ministers has added a cash restriction covering this market, sector or activity
+  (čl. 41 st. 8; added in the cross-check, MH-331). -/
+  addedRestriction : Bool := false
   deriving Repr
 
 /-- Conduct: the seller receives the payment in cash. -/
@@ -59,6 +69,18 @@ def zakonSource (article : String) : Source :=
     act := "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
     gazette := "Službeni glasnik BiH 13/24", article }
 
+/-- Čl. 41 st. 5: "Kada kupoprodajni ugovor o prometu nekretnina uključuje transakciju ili transakcije
+odnosno sredstva u novčanoj vrednosti od 30.000 KM ili više …, osim ako nije drugačije regulirano drugim
+zakonom, svaka transakcija mora biti izvršena putem bankovnog naloga za plaćanje ili bankovnog transfera."
+Added in the cross-check (MH-331): there 30 000 KM in cash is not lawful under čl. 41 either. -/
+def realEstateTransfer : Exception Case :=
+  { source := zakonSource "čl. 41 st. 5", holds := fun s => s.realEstateContract = true }
+
+/-- Čl. 41 st. 8: the Council of Ministers "može … uvesti dodatna ograničenja plaćanja gotovinom na
+identificiranim tržištima, sektorima ili djelatnostima". Added in the cross-check (MH-331). -/
+def addedLimit : Exception Case :=
+  { source := zakonSource "čl. 41 st. 8", holds := fun s => s.addedRestriction = true }
+
 /-- Čl. 41 st. 1: "Pravno i fizičko lice koje nije obveznik iz člana 5. ovog zakona, a koje obavlja
 registriranu djelatnost prodaje robe, nepokretnosti ili vršenja usluga u BiH ne smije od klijenta ili
 trećeg lica primiti gotov novac za njihovo plaćanje ako prelazi iznos od 30.000 KM."; st. 2: the same
@@ -66,10 +88,12 @@ trećeg lica primiti gotov novac za njihovo plaćanje ako prelazi iznos od 30.00
 30.000 KM".
 
 Conditions encoded: not an obliged entity, a registered activity of selling goods, real estate or services
-in BiH, and a cash payment (or linked payments) not over 30 000 KM. Allows: receiving it in cash. -/
+in BiH, and a cash payment (or linked payments) not over 30 000 KM. Allows: receiving it in cash.
+Exceptions: čl. 41 st. 5 and st. 8. -/
 def cashUpToLimit : Norm Case ReceivesCash :=
   { source := zakonSource "čl. 41 st. 1–2"
     scope := fun s => s.obligedEntity = false ∧ s.registeredSale = true ∧ s.cashTotal ≤ 30000
+    exceptions := [realEstateTransfer, addedLimit]
     deontic := .permission fun _ c => c = true }
 
 /-- Čl. 100 st. 4: "Kaznom iz stava (1) ovog člana kaznit će se pravno lice navedeno u članu 41. ovog
@@ -90,7 +114,10 @@ repair. -/
 def witness : Case := { obligedEntity := false, registeredSale := true, legalPerson := true, cashTotal := 30000 }
 
 theorem collide : Collide cashUpToLimit finedFromLimit witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, by decide⟩,
+  ⟨⟨⟨rfl, rfl, by decide⟩, by
+      intro e he
+      simp only [cashUpToLimit, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at he
+      rcases he with rfl | rfl <;> simp [realEstateTransfer, addedLimit, witness]⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, by decide⟩,
     ⟨true, rfl, by decide⟩⟩
 
