@@ -16,7 +16,7 @@
 Not ingested here (corpus/SOURCES.md, 'Health insurance laws (MH-123)', and the follow-up issues): the FBiH Zakon o
 zdravstvenom osiguranju 30/97 (gazette pages in the old YU font, five amending acts in Bosnian and Croatian versions),
 the RS Zakon o obaveznom zdravstvenom osiguranju 93/22 (with 132/22 and 67/26, about 80 edits) and the RS Zakon o
-zdravstvenoj zaštiti 57/22 (with its amending acts): each needs a consolidation by hand of its own. The state has no
+zdravstvenoj zaštiti 57/22 (with 62/25 and 59/26): each needs a consolidation by hand of its own (MH-340, MH-341, MH-342). The state has no
 health insurance or health care law: health is a matter of the entities and Brčko District (checked in the act lists of
 Službeni glasnik BiH 2009–2026).
 
@@ -69,21 +69,25 @@ def move_subtitles(act: dict, articles: list[dict]) -> list[str]:
             raise SystemExit(f"{act['slug']}: {ident}: not a section title: {titles}")
         new_main = numbered[0] if numbered else old_main
         current = lettered[0] if lettered else None
-        moved = []
+        under: dict[str, list[str]] = {t: [] for t in titles}
         for b in articles[i + 1:]:
             main, _, sub = (b.get("section") or "").partition(" / ")
             if main != old_main or b.get("part") != a.get("part"):
                 break
             if sub:
                 current = None
-            if current or numbered and not sub:
-                moved.append(b["article"])
+            for t in numbered:
+                under[t].append(b["article"])
+            if current:
+                under[current].append(b["article"])
             sub = sub or current
             b["section"] = new_main + (" / " + sub if sub else "")
-        if not moved:
+        if not all(under.values()):
             raise SystemExit(f"{act['slug']}: {ident}: no article under {titles}")
-        notes.append(f"The title line(s) {', '.join(repr(t) for t in titles)} printed after {ident} are section titles "
-                     f"over {moved[0] + ('–' + moved[-1][4:] if len(moved) > 1 else '')} (the splitter took them for list items of {ident}).")
+        span = {t: arts[0] + ("–" + arts[-1][4:] if len(arts) > 1 else "") for t, arts in under.items()}
+        notes.append(f"Section title(s) printed after the last paragraph of {ident}, which the splitter took for list "
+                     f"items of it, moved to the section of the articles under them: "
+                     + "; ".join(f"{t!r} ({span[t]})" for t in titles) + ".")
     return notes
 
 
@@ -132,20 +136,56 @@ def join_items(act: dict, articles: list[dict]) -> list[str]:
             "paragraphs: " + ", ".join(joined) + "."] if joined else []
 
 
+def group_titles(act: dict, articles: list[dict]) -> list[str]:
+    """Titles over a group of articles that the act prints on their own line above an article's own title ("Zdravstvene
+    ustanove primarne zdravstvene zaštite" / "Dom zdravlja" / "Član 83."): titles_above joins the lines into one heading.
+    act["group_titles"] lists (article, group title, last article or None): the group title is taken off the start of
+    the heading (the heading is dropped if nothing is left) and becomes the "section" of the articles from that one to the
+    next group title without a last article, or to the end of the part; a group title with a last article is a sub-title,
+    added after " / " to the section of the articles up to that one."""
+    notes = []
+    index = {a["article"]: i for i, a in enumerate(articles)}
+    groups = act.get("group_titles", [])
+    for ident, title, last in sorted(groups, key=lambda g: g[2] is not None):
+        i = index[ident]
+        heading = articles[i].get("heading", "")
+        if heading == title:
+            del articles[i]["heading"]
+        elif heading.startswith(title + " "):
+            articles[i]["heading"] = heading[len(title) + 1:]
+        else:
+            raise SystemExit(f"{act['slug']}: {ident} heading {heading!r} does not start with {title!r}")
+        if last is None:
+            starts = {index[g[0]] for g in groups if g[2] is None}
+            j = i
+            while (j + 1 < len(articles) and j + 1 not in starts
+                   and articles[j + 1].get("part") == articles[i].get("part")):
+                j += 1
+        else:
+            j = index[last]
+        for a in articles[i:j + 1]:
+            a["section"] = a["section"] + " / " + title if last and a.get("section") else title
+        notes.append(f"{title!r}: a title over {ident}–{articles[j]['article'][4:]}, printed above {ident} (and its own title); "
+                     f"recorded as {'a sub-title in ' if last else ''}their section.")
+    return notes
+
+
 def fix(act: dict, articles: list[dict]) -> list[str]:
-    return move_subtitles(act, articles) + (join_items(act, articles) if act.get("join_items") else [])
+    return (move_subtitles(act, articles) + group_titles(act, articles)
+            + (join_items(act, articles) if act.get("join_items") else []))
 
 BRCKO_INSURANCE_NOTES = [
-    "Law of the Assembly of Brčko District, Službeni glasnik Brčko distrikta BiH 1/02 (in force 7 February 2002), amended "
-    "by 7/02, 19/07, 2/08, 34/08 and 34/19 (čl. 102 of the consolidated text gives the dates each entered into force). "
+    "Law of the Assembly of Brčko District (in force 7 February 2002), amended by 7/02, 19/07, 2/08, 34/08 and 34/19 (čl. "
+    "102 of the consolidated text gives the dates each entered into force). "
     "It governs compulsory, extended and voluntary health insurance in the District, run by the Fond zdravstvenog "
     "osiguranja Brčko distrikta (čl. 1, 4, 5); on its entry into force the entity laws on health care stopped applying in "
     "the District (čl. 101).",
     "Text: the official consolidated text ('prečišćeni tekst') established by the Legislative Commission of the Assembly "
     "on 25 February 2020 (broj 01-02-209-02/20) and published as Službeni glasnik Brčko distrikta BiH 19/20; PDF with a "
     "text layer from the Assembly's register (skupstinabd.ba, folder 'Zakon o zdravstvenom osiguranju Brčko Distrikta "
-    "BiH'). The Commission's header cites the base law as '01/03'; the consolidated text's own čl. 102 and the gazette "
-    "list of the amending acts (07/02 …) show that 1/02 is meant. Kept as published.",
+    "BiH'). The Commission's header cites the base law as 'broj 01/03', which cannot be right for a law in force since 7 "
+    "February 2002 and amended by 07/02 (čl. 102); its own gazette number was not checked (the register's folder holds "
+    "only 19/20 and 14/24). Kept as published.",
     "Not an official consolidated text as a whole: 19/20 with the Zakon o izmjenama i dopunama Zakona o zdravstvenom "
     "osiguranju Brčko distrikta Bosne i Hercegovine (Assembly, IV continuation of the 55th session, 14 March 2024, broj "
     "01-02-1450/24; in force on the eighth day after publication, its čl. 5), PDF of the same folder, named '08B14-24', "
@@ -205,7 +245,19 @@ FBIH_CARE_NOTES = [
     "Not an official consolidated text: 46/10 with the Zakon o dopuni Zakona o zdravstvenoj zaštiti, Službene novine "
     "Federacije BiH 75/13 (House of Representatives 23 July 2013, House of Peoples 12 September 2013; ukaz of 18 September "
     "2013; in force the day after publication, its čl. 2), applied by scripts/corpus/health_insurance.py (amend.py, 1 "
-    "edit), from the gazette pages the Ministry posts ('ZZZ_75_13.pdf', pages 3-4 of the issue of 27. 9. 2013).",
+    "edit), from the gazette pages the Ministry posts ('ZZZ_75_13.pdf', pages 3-4 of the issue of 27. 9. 2013; its "
+    "Bosnian version, which the issue prints after the Serbian one and before the Croatian one).",
+    "Paragraphs are not numbered; each paragraph of the PDF that is not a list item is one paragraph, as the law cites "
+    "them by position ('stava 1. ovog člana'). Article titles are printed above the heading for some articles only "
+    "(čl. 9, 13, 15–26, …), kept as 'heading'. List bullets are the Symbol font's private-use character U+F0B7 in the "
+    "PDF, written '•'. The Ministry's footnote on čl. 3 ('1 Zakon objavljen 02.08.2010.godine'), which the text layer "
+    "draws inside the paragraph, is left out.",
+    "Amendments: the act lists of Službene novine FBiH 2010–2026 (gazette_toc.py --match 'ZDRAVSTVENOJ ZA[SŠ]TITI', read "
+    "2026-12-16, MH-123) list the law (46/10) and the Zakon o dopuni 75/13 and no other act amending it (the other hits "
+    "are the Government's decisions on the hospital medicines list); the Ministry's page lists the same two. Issues whose "
+    "page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, "
+    "005.",
+    "Kept as published: 'specijalizovnog' in the title of čl. 23.",
 ]
 
 ACTS = {
@@ -261,6 +313,16 @@ ACTS = {
         "layout": {"line_paragraphs": True, "title_above": True},
         "fix": fix,
         "join_items": True,
+        "group_titles": [
+            ("čl. 64", "Upravljanje, rukovođenje i nadzor nad zdravstvenim ustanovama, kao i stručna tijela zdravstvene "
+                       "ustanove", None),
+            ("čl. 75", "Etički komitet", "čl. 78"),
+            ("čl. 83", "Zdravstvene ustanove primarne zdravstvene zaštite", None),
+            ("čl. 95", "Zdravstvene ustanove sekundarne zdravstvene zaštite", None),
+            ("čl. 108", "Zdravstvene ustanove tercijarne zdravstvene zaštite", None),
+            ("čl. 115", "Federalni zdravstveni zavodi", None),
+            ("čl. 119", "Kantonalni zdravstveni zavodi", None),
+        ],
         "replace": [("Načelo stalnog unapređenja kvaliteta zdravstvene zaštite Član 24.",
                      "Načelo stalnog unapređenja kvaliteta zdravstvene zaštite\nČlan 24."),
                     ("1 Zakon objavljen 02.08.2010.godine Svako lice obavezno je brinuti se o svom zdravlju.",
