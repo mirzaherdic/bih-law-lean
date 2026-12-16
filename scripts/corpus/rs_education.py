@@ -439,6 +439,11 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
     # "end": None when the copy stops before the act's end (RS Zakon o porezu na dohodak 60/15: the Ministry of
     # Finance's PDF holds the pages up to čl. 73; "through" names the last article it prints, MH-292)
     text = text[text.index(page["start"]):text.index(page["end"]) if page["end"] is not None else len(text)]
+    # strings removed, each found exactly once: a running header the text layer puts inside a paragraph (RS 132/22, MH-341)
+    for stray in page.get("remove", []):
+        if text.count(stray) != 1:
+            raise SystemExit(f"{act['slug']}: gazette {key}: {stray!r} found {text.count(stray)} times")
+        text = text.replace(stray, "")
     for start, end in page.get("drop", []):
         i = text.index(start)
         j = text.index("\n", text.index(end, i) + len(end))
@@ -650,6 +655,13 @@ def build(act: dict, offline: bool, compare: bool) -> None:
             raise SystemExit(f"{act['slug']}: line fix {old!r} matches {len(hits)} lines")
         lines[hits[0]] = new
     lines = [line for line in lines if line is not None]
+    # line ends after which the source breaks a sentence or title with a hard line break (RS Zakon o obaveznom
+    # zdravstvenom osiguranju, MH-341): each must end exactly one line, which is joined to the next with a space.
+    for end in act.get("join_lines", []):
+        hits = [i for i, line in enumerate(lines[:-1]) if line.endswith(end)]
+        if len(hits) != 1:
+            raise SystemExit(f"{act['slug']}: line join {end!r} matches {len(hits)} lines")
+        lines[hits[0]:hits[0] + 2] = [lines[hits[0]].rstrip() + " " + lines[hits[0] + 1].lstrip()]
     # (article, words as extracted, words as the gazette prints them): corrections to the gazette's wording made before
     # the labels are restored, where a difference near a paragraph's start would keep restore_labels from finding its
     # gazette line (RS Zakon o registraciji poslovnih subjekata, MH-302); each must hit exactly one line of the article.

@@ -372,7 +372,7 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
         lines, preamble = split_preamble(lines, preamble_start)
     above: dict[int, str] = {}
     if title_above:
-        lines, above = titles_above(lines)
+        lines, above = titles_above(lines, numbered_subtitles)
     starts = [i for i, line in enumerate(lines) if heading_of(line) or entry_of(line)
               or (qualified and opens_section_text(lines, i))]
     if not any(heading_of(lines[i]) for i in starts):
@@ -459,14 +459,15 @@ def split_articles(lines: list[str], allow_irregular: bool = False, numbered_par
     return articles
 
 
-def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
+def titles_above(lines: list[str], numbered_subtitles: bool = False) -> tuple[list[str], dict[int, str]]:
     """For acts that print each article's title above its heading ("Predmet zakona" / "Član 1."; National Assembly
     of RS, MH-240): the lines right above an article heading, back to a line that ends a sentence or list item
     (".", ":", ";", ","), a division title (GLAVA …, capitals), another heading or a list item ("c. obraćanje …",
     the last item of the article above printed without a full stop, FBiH Zakon o radu čl. 98, MH-277) or a table row
     (cells joined by " | ", the last row of a table that ends the article above, MH-323), are the
     article's title, joined by spaces when it is wrapped over two lines. Returns the lines without them and, by the
-    index of each article heading in those lines, its title."""
+    index of each article heading in those lines, its title. With numbered_subtitles, a numbered sub-title ("2.1.
+    Utvrđivanje …", NUMBER_TITLE) also ends the search (RS Zakon o obaveznom zdravstvenom osiguranju, MH-341)."""
     out: list[str] = []
     above: dict[int, str] = {}
     for line in lines:
@@ -474,7 +475,8 @@ def titles_above(lines: list[str]) -> tuple[list[str], dict[int, str]]:
             j = len(out)
             while (j > 0 and not re.search(r"[.:;,]$", out[j - 1]) and not is_title(out[j - 1])
                    and not heading_of(out[j - 1]) and not PARAGRAPH.match(out[j - 1])
-                   and not TITLE_STOP_ITEM.match(out[j - 1]) and " | " not in out[j - 1]):
+                   and not TITLE_STOP_ITEM.match(out[j - 1]) and " | " not in out[j - 1]
+                   and not (numbered_subtitles and NUMBER_TITLE.match(out[j - 1]))):
                 j -= 1
             if j < len(out):
                 title = " ".join(out[j:])

@@ -102,6 +102,18 @@ class TitlesAboveTest(unittest.TestCase):
         self.assertEqual(articles[1]["heading"], "Naslov drugog člana")
 
 
+    def test_numbered_subtitle_is_not_part_of_the_title_above(self):
+        # RS Zakon o obaveznom zdravstvenom osiguranju (MH-341): "2.1. …" under "2. …", then the article's title.
+        lines = ["GLAVA III", "PRAVA", "2. Pravo na naknade", "2.1. Utvrđivanje spriječenosti", "Razlozi spriječenosti",
+                 "Član 1.", "Tekst."]
+        articles = fetch_act.split_articles(lines, title_above=True, numbered_subtitles=True)
+        self.assertEqual(articles[0]["section"], "2. Pravo na naknade / 2.1. Utvrđivanje spriječenosti")
+        self.assertEqual(articles[0]["heading"], "Razlozi spriječenosti")
+
+    def test_shifted_cyrillic_tshe(self):
+        import shifted_cyrillic
+        self.assertEqual(shifted_cyrillic.decode("ɂɋɉɅȺȶȿɇɂɏ"), "ИСПЛАЋЕНИХ")
+
 class ChecksTest(unittest.TestCase):
     def test_look_alike_ects(self):
         # Cyrillic Е, С, Т mixed with a Latin S, as the 67/20 gazette prints the abbreviation

@@ -15,7 +15,7 @@
 
 Not ingested here (corpus/SOURCES.md, 'Health insurance laws (MH-123)', and the follow-up issues): the FBiH Zakon o
 zdravstvenom osiguranju 30/97 (gazette pages in the old YU font, five amending acts; built by fbih_health_insurance.py,
-MH-340), the RS Zakon o obaveznom zdravstvenom osiguranju 93/22 (with 132/22 and 67/26, about 80 edits) and the RS Zakon o
+MH-340), the RS Zakon o obaveznom zdravstvenom osiguranju 93/22 (with 132/22 and 67/26; built by rs_health_insurance.py, MH-341) and the RS Zakon o
 zdravstvenoj zaštiti 57/22 (with 62/25 and 59/26): each needs a consolidation by hand of its own (MH-340, MH-341, MH-342). The state has no
 health insurance or health care law: health is a matter of the entities and Brčko District (checked in the act lists of
 Službeni glasnik BiH 2009–2026).
