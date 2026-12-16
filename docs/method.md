@@ -413,6 +413,15 @@ from their statements; whether the statements say what the articles say is the c
 
 - `quote`: the original-language words of the article that carry the norm, copied
   exactly from the official text. Short: the operative sentence, not the whole article.
+  `scripts/check_findings.py` checks it (MH-371): the act is the one in `corpus/<jurisdiction>/` whose
+  `meta.json` title is `act` (and `gazette`, where two share a title), and the quote is verbatim in the
+  provision `article` cites, read as `scripts/corpus/check_norms.py` reads norms (whitespace may differ,
+  " … " joins pieces in order; a point may be quoted with its paragraph's lead-in; a sub-point or indent,
+  "podtač. 5", "alineja 1", is checked against its point; an entry not numbered "čl.", such as "Amandman
+  CXXIII", is cited by its name, optionally with a note in brackets). A norm whose act is not in `corpus/`
+  or whose provision the reader cannot resolve (a paragraph number printed twice) is listed in the
+  finding's `quote_exceptions` (`norm`: its 1-based number, `reason`); its quote must then still be in the
+  cited article, and an entry the check no longer needs is reported.
 - `severity`: `high` if people or authorities cannot comply with both in common cases
   (deadlines, sanctions, rights); `medium` for real but narrow cases; `low` for drafting
   slips with little practical effect.

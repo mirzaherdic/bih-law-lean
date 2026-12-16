@@ -16,6 +16,9 @@
   MH-363); their theorem's statement (and the cross-check's) must conclude it; each defect kind states its claim in `defect`, with the fields its kind needs (the
   intended domain of a gap, the condition of a dead rule, ...), norm indices into `norms` and sub-quotes
   verbatim in the cited norm's quote (docs/method.md "Defects other than conflicts");
+- each norm's quote is verbatim in the provision it cites, in the act of corpus/<jurisdiction>/ whose meta.json has
+  the norm's `act` as title (MH-371; scripts/corpus/check_norms.py reads the provision and compares); a norm whose act
+  is not in corpus/ or whose provision cannot be read needs a `quote_exceptions` entry (norm number, reason);
 - `legal_review`, when present (set by a human lawyer only), has reviewer, date, verdict and note;
 - no `sorry`, `admit`, new `axiom`, `native_decide` or other proof shortcut anywhere under BihLaw/ (the
   source scan of scripts/audit/scan.py; `python3 scripts/audit/run.py` also audits the built theorems' axioms);
@@ -247,6 +250,117 @@ def check_defect(label: str, f: dict, problems: list[str]) -> None:
             problems.append(f"{label}: defect.{key} is not verbatim in the quote of defect.{where}")
 
 
+sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
+import check_norms  # noqa: E402
+
+# A norm's `article` (MH-371): what check_norms reads ("čl. N", "st. P", "tač. T"), with points lettered past "z)"
+# ("tač. mm") and a sub-point or indent ("podtač. 5", "alineja 1"), which is checked against its point.
+FINDING_REF = re.compile(check_norms.ARTICLE.pattern.replace(r"(?P<t>\d+|[a-z])", r"(?P<t>\d+|[a-z]{1,4})")
+                         + r"(?: (?:podtač\.|alineja) (?P<sub>\d+|[a-z]))?")
+assert "(?P<t>\\d+|[a-z]{1,4})" in FINDING_REF.pattern, "check_norms.ARTICLE changed: update FINDING_REF"
+
+
+class Corpus:
+    """The acts in corpus/<jurisdiction>/<slug>/ by jurisdiction and meta.json title, articles read once."""
+
+    def __init__(self, root: Path):
+        self.acts: dict[tuple[str, str], list[tuple[Path, dict]]] = {}
+        self._articles: dict[Path, list[dict]] = {}
+        for meta in sorted(root.glob("*/*/meta.json")):
+            data = json.loads(meta.read_text(encoding="utf8"))
+            self.acts.setdefault((meta.parent.parent.name, data.get("title", "")), []).append((meta.parent, data))
+
+    def act(self, norm: dict) -> tuple[Path | None, str | None]:
+        """The act a norm cites: same jurisdiction ("canton:Sarajevo" is corpus/canton-sarajevo) and title; where
+        two share both, also the same gazette. Else None and why."""
+        where = re.sub(r"\s+", "-", str(norm.get("jurisdiction", "")).replace(":", "-").strip()).lower()
+        found = self.acts.get((where, norm.get("act", "")), [])
+        if len(found) > 1:
+            found = [a for a in found if a[1].get("gazette") == norm.get("gazette")]
+        if len(found) != 1:
+            return None, (f"act {norm.get('act')!r} is not in corpus/{where}/ (no meta.json with that title)"
+                          if not found else f"act {norm.get('act')!r} matches several acts in corpus/{where}/")
+        return found[0][0], None
+
+    def articles(self, act: Path) -> list[dict]:
+        if act not in self._articles:
+            self._articles[act] = [json.loads(line) for line in
+                                   (act / "articles.jsonl").read_text(encoding="utf8").splitlines() if line.strip()]
+        return self._articles[act]
+
+
+def provision_texts(articles: list[dict], article: str) -> tuple[list[str], list[str], str | None]:
+    """The texts the reference `article` names (one per entry of that name: an amending act may repeat a number, as
+    check_norms accepts), the texts of the article(s) around them, and why none can be read. A point's text carries
+    its paragraph's lead-in ("Sljedeća pitanja su …: … a) Vanjska politika."). An entry not numbered "čl. N"
+    ("Amandman CXXIII", "Prilog 1") is cited by its name, optionally followed by a note in brackets."""
+    match = FINDING_REF.fullmatch(article)
+    if not match:
+        name = re.sub(r"\s*\(.*\)$", "", article)
+        entries = [a for a in articles if a["article"] == article
+                   or a["article"] == name and not name.startswith("čl. ")]
+        texts = ["\n".join(a["paragraphs"]) for a in entries]
+        return texts, texts, None if entries else f"{article!r} is not a reference check_norms reads, nor an entry"
+    entries = [a for a in articles if a["article"] == f"čl. {match['art']}"]
+    if not entries:
+        return [], [], f"čl. {match['art']} is not an article of the act"
+    texts, failure = [], None
+    for a in entries:
+        text, why = check_norms.provision(a["paragraphs"], match)
+        if text is None:
+            failure = why
+            continue
+        if match["t"]:
+            whole = check_norms.paragraph(a["paragraphs"], match["st"]) if match["st"] else "\n".join(a["paragraphs"])
+            first = re.search(r"\n(?:\(?(?:\d+|[a-z]{1,4})[).]|[-–•])", whole or "")
+            if first:
+                text = whole[:first.start()] + "\n" + text
+        texts.append(text)
+    return texts, ["\n".join(a["paragraphs"]) for a in entries], None if texts else failure
+
+
+def check_quotes(label: str, f: dict, corpus: Corpus, problems: list[str]) -> None:
+    """Each norm's quote is verbatim in the provision it cites (docs/method.md: "copied exactly from the official
+    text"; whitespace may differ and " … " joins pieces in order, as check_norms reads norms.jsonl). A norm whose act
+    is not in corpus/ or whose provision cannot be read is a problem, unless `quote_exceptions` lists it with a
+    reason; then its quote must still be in the cited article where that can be read, and an exception the check no
+    longer needs is reported, so the list shrinks as the corpus and the reader improve."""
+    norms = f.get("norms") if isinstance(f.get("norms"), list) else []
+    exceptions = f.get("quote_exceptions")
+    excused: dict[int, str] = {}
+    if exceptions is not None:
+        if not isinstance(exceptions, list) or not exceptions:
+            problems.append(f"{label}: quote_exceptions must be a non-empty list (or absent)")
+            exceptions = []
+        for e in exceptions:
+            n = e.get("norm") if isinstance(e, dict) else None
+            if not isinstance(n, int) or isinstance(n, bool) or not 1 <= n <= len(norms):
+                problems.append(f"{label}: quote_exceptions norm must be a norm number (1 to {len(norms)})")
+            elif not isinstance(e.get("reason"), str) or not e["reason"].strip():
+                problems.append(f"{label}: quote exception for norm {n} needs a reason")
+            else:
+                excused[n] = e["reason"]
+    for i, norm in enumerate(norms, 1):
+        quote, article = norm.get("quote"), norm.get("article")
+        if not isinstance(quote, str) or not quote.strip() or not isinstance(article, str) or not article:
+            continue  # reported as missing by check_finding
+        act, failure = corpus.act(norm)
+        texts, around = [], []
+        if act:
+            texts, around, failure = provision_texts(corpus.articles(act), article)
+        rel = act.relative_to(act.parent.parent.parent).as_posix() if act else ""
+        if failure is None:
+            if not any(check_norms.quote_in(quote, t) for t in texts):
+                problems.append(f"{label}: norm {i} quote is not verbatim in {rel} {article}: {quote[:70]!r}")
+            elif i in excused:
+                problems.append(f"{label}: norm {i} quote is verbatim in {rel} {article}: drop its quote_exceptions entry")
+        elif i not in excused:
+            problems.append(f"{label}: norm {i} quote cannot be checked: {failure}"
+                            + (f" ({rel})" if rel else "") + "; fix the norm or add a quote_exceptions entry")
+        elif around and not any(check_norms.quote_in(quote, t) for t in around):
+            problems.append(f"{label}: norm {i} quote is not verbatim in {rel} {article} (whole article read)")
+
+
 def check_review(label: str, f: dict, problems: list[str]) -> None:
     """Human legal review is its own axis: `certified` (two formalizations) never implies it."""
     review = f.get("legal_review")
@@ -335,12 +449,14 @@ def main() -> int:
         return 1
     imports = set(re.findall(r"^import\s+(\S+)", (ROOT / "BihLaw/Findings.lean").read_text(encoding="utf8"), re.M))
     seen: set[str] = set()
+    corpus = Corpus(ROOT / "corpus")
     for n, f in enumerate(findings):
         label = f.get("id", f"#{n}")
         if f.get("id") in seen:
             problems.append(f"{label}: duplicate id")
         seen.add(f.get("id"))
         check_finding(label, f, imports, problems)
+        check_quotes(label, f, corpus, problems)
     lint_count = check_lint(problems)
     sys.path.insert(0, str(ROOT / "scripts" / "audit"))
     import scan
