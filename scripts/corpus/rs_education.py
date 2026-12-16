@@ -542,7 +542,8 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
         from yu_font import gazette_lines  # noqa: PLC0415
         text = "\n".join(gazette_lines(fetch(act, page, offline)))
     else:
-        text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE))
+        # "syllable_spaces": spaces at every hyphenation point dropped (pdf_text.syllable_space; RS 134/11, MH-405)
+        text = "\n".join(pdf_lines(fetch(act, page, offline), ARTICLE, page.get("syllable_spaces", False)))
     # "end": None when the copy stops before the act's end (RS Zakon o porezu na dohodak 60/15: the Ministry of
     # Finance's PDF holds the pages up to čl. 73; "through" names the last article it prints, MH-292)
     text = text[text.index(page["start"]):text.index(page["end"]) if page["end"] is not None else len(text)]
