@@ -262,3 +262,56 @@ These are leads only. Nothing here has been checked as a finding.
 - čl. 141: the original st. 1 was annulled by U-38/12 (96/13), and the whole article was replaced by 103/15 čl. 14. The current text suspends payment of a family pension while the beneficiary is insured. Compare it with čl. 142, under which old-age and disability pensioners who become insured keep their pension and may have it recalculated.
 - čl. 164 st. 4 was annulled by U-76/23 (105/24), and čl. 166 fell as a whole. St. 1–3 still stand. čl. 171 st. 1 đ) still penalises breaches of čl. 164 st. 1 and 165, both of which remain in force.
 - The schedules in čl. 177 (ending 2018) and čl. 178 (ending 2024) have run out. From 2019 čl. 41 governs, and from 2025 čl. 42 st. 1–2. In čl. 178 st. 1 the 2024 row is 59 years 8 months against 60 in čl. 42 st. 1, so the schedule leads into the permanent rule without a gap.
+
+## RS pension and disability insurance bylaws (noticed in MH-132)
+
+Noticed while extracting the norms of the four RS bylaws in `corpus/` (Правилник о Листи професионалних болести 84/18,
+Правилник о Листи тјелесних оштећења 84/18, Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања
+рачуна са увећаним трајањем 57/13 with 45/14, Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању 71/23),
+each against the RS Zakon o penzijskom i invalidskom osiguranju as it stands in `corpus/`. **Not checked as conflicts.**
+
+1. **Grounds for increased-duration jobs: 'и' against two separate grounds.** Zakon čl. 31 gives two grounds in two
+   paragraphs: st. 1 (harmful influences despite all protective measures *and* a continuous work process) and st. 2 (jobs
+   in which physiological functions decline with age so that the occupation cannot be carried on). Pravilnik čl. 2 joins
+   them in one list, item а) (harmful influences in a continuous work process despite all measures) "и" item б) (the
+   decline with age), so on its words a job qualifies only if both hold. Pravilnik čl. 11 st. 1 defines review as a new
+   assessment of "услова из члана 2. овог правилника", Zakon čl. 36 st. 2 as one of "uslova iz člana 31. ovog zakona".
+   A bylaw that narrows the law's grounds (`law_vs_bylaw`); read whether "и" can be read as joining two alternative
+   grounds before proposing it.
+2. **Counting after the review time limit.** Zakon čl. 36 st. 5: where the authorised applicant does not start the review
+   within five years (st. 4), counting with increased duration "prestaje istekom tog roka". Pravilnik čl. 12a (inserted by
+   45/14) lets the employer and the Fund agree, where the review request was not submitted, that insurance periods count
+   with increased duration "од истека рока за ревизију до ступања на снагу рјешења из члана 6." (st. 2), for jobs counted
+   under regulations in force until 31 December 2011 that a later čl. 6 decision establishes again. Check which review
+   time limit applied to jobs established before 2012 (the 2011 law's transitional provisions name none for them) before
+   proposing it.
+3. **Definition of a professional disease widened.** Zakon čl. 53 st. 1 defines professional diseases as diseases arising
+   during insurance "prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada". Pravilnik o Listi
+   професионалних болести čl. 2 repeats this and adds "као и болести за које је познато да могу бити посљедица дјеловања
+   штетности … у вези са процесом рада или радном средином", with exposure at a level known to damage health. A bylaw
+   definition wider than the law's; čl. 53 st. 2 lets the minister set "uslove pod kojima se smatraju profesionalnim",
+   which may cover it.
+4. **An employer's duty the law does not name.** Pravilnik o поступку čl. 3 st. 2 obliges the employer to request the
+   establishment of increased-duration jobs where the risk assessment act finds a risk that cannot be removed (or
+   proposes the request); Zakon čl. 34 st. 2 only lets the employer (and others) request it, and čl. 34 st. 8 empowers
+   the minister to regulate "postupak utvrđivanja". Possibly a bylaw beyond its authorisation (`competence`, candidate only).
+5. **"Подносилац захтјева из члана 3. став 2."** Pravilnik čl. 4 st. 1 and 3 oblige "the applicant of čl. 3 st. 2" to
+   enclose the Analysis and opinion and the statement of the Zavod za medicinu rada i sporta; čl. 3 st. 2 names only the
+   employer's duty, while requests by the labour inspector, trade union or worker (st. 1, 3) leave the documentation to the
+   employer (st. 4). Probably a drafting slip (the applicants of čl. 3 meant), not a conflict.
+6. **Bodily impairment of 30% against 70%.** Pravilnik o Листи тјелесних оштећења čl. 2 and 3 define a bodily impairment
+   as one of at least 30%, and čl. 1 says the List holds the impairments "на основу којих се стаж осигурања рачуна са
+   увећаним трајањем"; Zakon čl. 32 st. 1 tač. a counts increased duration only for persons with at least 70% bodily
+   impairment. Not a conflict on its face (the List defines impairments, the law the threshold), but čl. 1's wording
+   overstates the List's effect; the List itself (Прилог 1) is not ingested.
+7. **Degree of increase.** Pravilnik čl. 10 (12 months counted as 13 to 18) stays within Zakon čl. 30 st. 2 ("najviše
+   50%"; 18/12 = 150%): no lead, recorded so it is not re-checked.
+8. **Uredba: references into the law.** čl. 15 st. 3 tač. 4–12 cite Zakon čl. 49 st. 2, 3, 5, 7, čl. 74 st. 7, čl. 55 st. 5
+   and čl. 37 st. 1; each exists and says what the Uredba relies on (čl. 37 st. 1 lists the fighters whose service counts
+   double, čl. 52 equates their war injuries with injuries at work). The Uredba's 'ревизија' (čl. 26–28, a check of the
+   finding before the decision, 20 days) is not the law's 'revizija' of first-instance decisions (Zakon čl. 128, 129,
+   three months): two procedures with one name, not a conflict.
+9. **Uredba čl. 19 st. 2 and st. 6.** The compulsory control examination is set "најкасније у року од три године", and the
+   employer or insured person must request it at least 60 days before "истека рока из става 2." The law has no provision
+   on control examinations (searched 'kontroln'); check whether the time limit runs from the day disability was
+   established for both.
