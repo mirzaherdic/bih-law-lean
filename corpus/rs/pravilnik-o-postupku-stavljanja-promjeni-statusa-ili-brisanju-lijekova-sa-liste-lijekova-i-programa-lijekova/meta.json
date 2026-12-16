@@ -1,0 +1,23 @@
+{
+  "title": "Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 44/23, 98/26",
+  "source_urls": [
+    "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/2023-044_Pravilnik-lijekovi_liste.pdf",
+    "https://zdravstvo-srpske.org/wp-content/uploads/2026/10/Pravilnik-o-izmjeni-Pravilnika-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa.pdf"
+  ],
+  "fetched_at": "2026-12-16T23:04:50Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health and Social Protection, under Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju) čl. 39 st. 4 (the procedure for putting medicines on the lists of medicines and the Programme of medicines, changing their status or deleting them) and čl. 101 tač. 3, 27 March 2023 (broj 02/002-1883-5/23); in force on the eighth day after publication (čl. 22). Službeni glasnik Republike Srpske 44/23 (16. 5. 2023), pp. 39–42. It repealed the Правилник о условима и поступку за стављање лијекова на листе лијекова Фонда здравственог осигурања Републике Српске и на Посебан програм лијекова који се примјењују у ограничено доступним количинама (87/22; čl. 21).",
+    "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja Republike Srpske) on its page 'Propisi → Pravilnici' (https://zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/, read through the site's WordPress API on 2026-12-16). No other copy was found: the Fund's old folder holds only the March 2023 draft (corpus/SOURCES.md, MH-395), and the National Assembly and the Government do not publish the Fund's rulebooks.",
+    "Not ingested: the form Прилог 1 (ПРИЈЕДЛОГ ЗА СТАВЉАЊЕ ЛИЈЕКА НА ЛИСТУ ЛИЈЕКОВА ИЛИ ПРОГРАМ ЛИЈЕКОВА, pp. 42–43), which čl. 4 st. 1 names; 98/26 prints a new one after its čl. 2 (pp. 18–19, also not ingested).",
+    "Amended by the Правилник о измјени Правилника о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова (Službeni glasnik Republike Srpske 98/26, 20. 10. 2026, p. 18; the Fund's Management Board, 29 September 2026, broj 02/002-4828-2/26; in force on the eighth day after publication, its čl. 2), applied here from the Fund's copy (text layer): its čl. 1 replaces čl. 4 (new st. 3 on a new medicine of exceptional importance put on the lists on a reasoned proposal of the Fund's expert commissions, st. 9 extends the price steps to biosimilar medicines, new st. 10 on proof of the control of the first batch; the old st. 3–8 become st. 4–9 and the old st. 9–11 become st. 11–13). Read with the law as amended by 67/26.",
+    "Amendments: the Fund's page (read 2026-12-16) and the act lists of Službeni glasnik Republike Srpske 2023–2026 (gazette_toc.py on online.slglasnik.org, read 2026-12-16, MH-124; issues 2024/074 and 104 list no act and were not conclusive) list 98/26 as the only amending act.",
+    "Kept as printed: čl. 1 'прописује се поступак за стављање, промјену статуса или брисању лијекова' (the last noun in another case); čl. 3 st. 1 'ревизију листи лијекова'; čl. 11 st. 2 and čl. 19 st. 1 'прописима којим'; čl. 16 st. 4 'овога члана'; 'Сагласност' capitalised in the enacting sentence; čl. 4 st. 1 'у Прилогу 1. овог правилника' as 98/26 words it (44/23 had 'у Прилогу 1').",
+    "The Fund's PDF (pages 39–43 of the issue) was printed with 'Microsoft: Print To PDF': the Cyrillic letters are drawn as vector outlines and are not text, so no text extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from renderings of the pages (scripts/corpus/render_outlines.py --text, which draws the outlines and the glyphs of the text layer, MH-416) (scripts/corpus/transcribed/rs-pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova-44-23.txt, one line per paragraph, list item or title). The digits, Latin letters and punctuation of the transcription agree, character by character, with the PDF's text layer (check_transcription.py, run on every build); the Cyrillic letters were read by hand and are not machine-checked.",
+    "Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova.json; every inserted text was found in the amending act): 98/26 čl. 1: replace_article čl. 4."
+  ]
+}

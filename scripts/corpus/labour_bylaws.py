@@ -468,9 +468,13 @@ def roman_points_as_articles(lines: list[str], heading: str, arabic: bool = Fals
 
 def source_lines(act: dict, offline: bool) -> list[str]:
     """The act's cut-out lines; act["decode"] maps each line first (old YU-font gazette pages, MH-395); act["reader"]
-    turns the source into lines instead of text_lines (glyphs drawn as outlines, outline_text.py; MH-414)."""
-    raw = source(act, offline)
-    lines = act["reader"](raw) if act.get("reader") else text_lines(act, raw)
+    turns the source into lines instead of text_lines (glyphs drawn as outlines, outline_text.py; MH-414); act["read"]
+    reads them itself (a hand transcription of a page with no readable text, MH-416)."""
+    if act.get("read"):
+        lines = act["read"](act, offline)
+    else:
+        raw = source(act, offline)
+        lines = act["reader"](raw) if act.get("reader") else text_lines(act, raw)
     if act.get("decode"):
         lines = [act["decode"](line) for line in lines]
     return cut(act, lines)
@@ -512,11 +516,20 @@ def build(act: dict, offline: bool) -> None:
         lines = points_as_articles(lines, act["points_as_articles"])
     if act.get("roman_points_as_articles"):
         lines = roman_points_as_articles(lines, act["roman_points_as_articles"], act.get("roman_points_arabic", False))
-    articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]),
+    articles = split_articles(lines, allow_irregular=bool(act.get("skipped_numbers")),
+                              preamble_start=act.get("preamble_start", act["start"]),
                               numbered_paragraphs=act.get("numbered_paragraphs", False),
                               line_paragraphs=act.get("line_paragraphs", False),
                               list_item=act.get("list_item"))
-    problems = check_sequence(articles)
+    checked = list(articles)
+    for skipped, why in act.get("skipped_numbers", []):   # a number the act itself skips (MH-420)
+        n = int(skipped.split()[1])
+        before = [i for i, a in enumerate(checked) if a["article"] == f"čl. {n - 1}"]
+        if len(before) != 1 or any(a["article"] == skipped for a in checked):
+            raise SystemExit(f"{act['slug']}: skipped_numbers {skipped!r}: not a number the act skips")
+        checked.insert(before[0] + 1, {"article": skipped, "paragraphs": ["(skipped)"]})
+        notes.append(f"Kept as published: no {skipped} ({why}).")
+    problems = check_sequence(checked)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
     if act.get("first_part"):   # a division title split_articles takes for the act's own title (MH-401)
