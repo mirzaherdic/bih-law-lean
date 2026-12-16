@@ -90,3 +90,35 @@ class Paragraphs(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FontVerdict(unittest.TestCase):
+    """yu_fonts.verdict: which script a YU font shows, from its name and glyph widths (MH-407)."""
+
+    LATIN = dict(zip("abcdefghijklmnopqrstuvwxyz", [438, 500, 438, 500, 438, 328, 500, 500, 274, 274, 500, 274, 774, 500,
+                                                    500, 500, 500, 328, 383, 274, 500, 500, 719, 500, 500, 438]))
+    # "Times-C" (Službeni glasnik BiH 8/03, the Serbian edition): a Cyrillic face on ASCII keys, no "CirTimes" in its name.
+    TIMES_C = dict(zip("abcdefghijklmnopqrstuvwxyz", [440, 489, 489, 440, 440, 685, 391, 440, 489, 245, 489, 489, 588, 489,
+                                                      489, 489, 685, 489, 391, 440, 440, 440, 685, 489, 0, 391]))
+
+    def test_cirtimes_by_name(self):
+        import yu_fonts
+        self.assertEqual(yu_fonts.verdict("CirTimes_New_Roman,Bold", self.LATIN, "Slu`beni"), "cyrillic-yu")
+        self.assertEqual(yu_fonts.verdict("CirTimes.New.Roman", self.LATIN, "Slu`beni"), "cyrillic-yu")
+
+    def test_cyrillic_by_widths(self):
+        import yu_fonts
+        self.assertEqual(yu_fonts.verdict("Times-C", self.TIMES_C, "Na osnovu ~lana"), "cyrillic-yu")
+
+    def test_placeholder_widths_are_not_cyrillic(self):
+        # A form-field font with one width for every glyph it lacks (CHelv, 750) is not a Cyrillic face.
+        import yu_fonts
+        widths = {c: 750 for c in "abcdefghijklmnopqrstuvwxyz"} | {"r": 556}
+        self.assertEqual(yu_fonts.verdict("CHelv", widths, "SLU@BENI GLASNIK"), "latin-yu")
+
+    def test_latin_yu_and_plain(self):
+        import yu_fonts
+        self.assertEqual(yu_fonts.verdict("CC-TimesRoman", self.LATIN, "Na osnovu ~lana 12."), "latin-yu")
+        self.assertEqual(yu_fonts.verdict("TimesNewRomanPSMT", self.LATIN, "Na osnovu člana 12. [1]"), "plain")
+        # Unicode Cyrillic text with a bracket after a letter is not YU-encoded.
+        self.assertEqual(yu_fonts.verdict("TimesNewRomanPSMT", self.LATIN, "члана 12[1] закона"), "plain")

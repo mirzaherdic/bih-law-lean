@@ -180,8 +180,8 @@ class RsZoup(unittest.TestCase):
 
     def test_replaced_terms_are_gone(self):
         text = json.dumps(self.articles, ensure_ascii=False)
-        for pattern in (r"državni organ", r"državnog organa", r"preduzeće", r"preduzeća", r"javni tužilac",
-                        r"Javni tužilac", r"javnog tužioca", "telegrafski"):
+        for pattern in (r"државни орган", r"државног органа", r"предузеће", r"предузећа", r"јавни тужилац",
+                        r"Јавни тужилац", r"јавног тужиоца", "телеграфски"):
             self.assertNotIn(pattern, text)
 
     def test_meta(self):
@@ -191,10 +191,26 @@ class RsZoup(unittest.TestCase):
         self.assertEqual(len(self.articles), 277 + 11)
 
     def test_squeeze_ignores_layout(self):
-        self.assertEqual(rs_zoup.squeeze("Над зор над спро во ђе њем – „x“"), rs_zoup.squeeze("Nadzor nad sprovođenjem x"))
+        self.assertEqual(rs_zoup.squeeze("Над зор над спро во ђе њем – „x“"), rs_zoup.squeeze("Надзор над спровођењем x"))
+        # Letter for letter in the script: a transliteration is not the text (MH-407).
+        self.assertNotEqual(rs_zoup.squeeze("Надзор над спровођењем"), rs_zoup.squeeze("Nadzor nad sprovođenjem"))
         self.assertTrue(rs_zoup.verify_insertions(
-            [{"op": "insert_paragraph", "by": "50/10 čl. 32", "text": "Nadzor nad provođenjem"}],
+            [{"op": "insert_paragraph", "by": "50/10 čl. 32", "text": "Надзор над провођењем"}],
             {"50/10": "Над зор над спро во ђе њем"}))
+        self.assertFalse(rs_zoup.verify_insertions(
+            [{"op": "insert_paragraph", "by": "50/10 čl. 32", "text": "Надзор над спровођењем"}],
+            {"50/10": "Над зор над спро во ђе њем"}))
+
+    def test_no_latin_words_brought_in(self):
+        problems = rs_zoup.verify_insertions(
+            [{"op": "replace", "by": "66/18 čl. 10", "article": "čl. 206", "old": "у року од мјесец дана", "new": "u roku od 30 dana"},
+             {"op": "insert_paragraph", "by": "66/18 čl. 1", "text": "Глава XVIII и члан 5."}], {})
+        self.assertEqual(problems, ["66/18 čl. 10: Latin letters in 'u roku od 30 dana'"])
+
+    def test_text_is_cyrillic(self):
+        text = " ".join(p for a in self.articles for p in a["paragraphs"])
+        self.assertIsNone(rs_zoup.LATIN_WORD.search(text))
+        self.assertEqual(self.meta["title"], "Закон о општем управном поступку")
 
 
 if __name__ == "__main__":

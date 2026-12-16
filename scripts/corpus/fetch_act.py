@@ -81,11 +81,12 @@ QUALIFIER_LETTER = re.compile(r"^(?:([IVXL]+)\s*\.\s*)?([A-D])\.\s+\S")
 QUALIFIED_SECTION = re.compile(r"^([IVXL]+)\s*\.\s*([A-D])\.\s+\S")
 # Part, chapter and section titles between articles.
 # "Odjelјak" with the Cyrillic "ј" (U+0458): the FBiH Zakon o bankama 27/17 on the Government's register (MH-117).
-DIVISION = re.compile(r"^(DIO|GLAVA|POGLAVLJE|ODJELJAK|ДИО|ГЛАВА|ПОГЛАВЉЕ|ОДЈЕЉАК|Dio|Glava|Poglavlje|Odjel[jј]ak)\b")
+DIVISION = re.compile(r"^(DIO|GLAVA|POGLAVLJE|ODJELJAK|ДИО|ГЛАВА|ПОГЛАВЉЕ|ОДЈЕЉАК|Dio|Glava|Poglavlje|Odjel[jј]ak|Глава"
+                      r"|Поглавље)\b")
 # Levels of division titles, outermost first: parts ("PRVI DIO", "DIO PRVI", "ПРВИ ДЕО"),
 # chapters ("GLAVA II", "II - UPRAVNI POSTUPAK", "I. OSNOVNA NAČELA", "II LjUDSKA PRAVA") and sections ("ODJELJAK A").
 PART = re.compile(r"\b(DIO|DEO|DIJEL|ДИО|ДЕО|Dio|Deo)\b")
-CHAPTER = re.compile(r"^(GLAVA|POGLAVLJE|ГЛАВА|ПОГЛАВЉЕ|Glava|Poglavlje|Г л а в а|G l a v a)\b"
+CHAPTER = re.compile(r"^(GLAVA|POGLAVLJE|ГЛАВА|ПОГЛАВЉЕ|Glava|Poglavlje|Глава|Поглавље|Г л а в а|G l a v a)\b"
                      r"|^(?![CL][.)]\s)[IVXLC]+\s*(\.(?!\s*\d)|\s-|\s–|$|\s+[A-ZČĆŽŠĐ][A-ZČĆŽŠĐj]|\s+[A-ZČĆŽŠĐ] [A-ZČĆŽŠĐ] [A-ZČĆŽŠĐ])")
 # (not "VII.4. (2).", a wrapped reference; "VII M E Đ U N A R O D N I O D N O S I" is spaced out)
 SECTION_DIVISION = re.compile(r"^(ODJELJAK|ОДЈЕЉАК|Odjel[jј]ak)\b")
@@ -523,7 +524,7 @@ def starts_paragraph(line: str, numbered: bool) -> bool:
 
 
 MARKER_WORDS = {"DIO", "DEO", "DIJEL", "ДИО", "ДЕО", "Dio", "Deo", "GLAVA", "Glava", "ГЛАВА", "Глава", "POGLAVLJE",
-                "Poglavlje", "ПОГЛАВЉЕ", "ODJELJAK", "Odjeljak", "Odjelјak", "ОДЈЕЉАК", "PRVI", "DRUGI", "TREĆI", "ČETVRTI",
+                "Poglavlje", "ПОГЛАВЉЕ", "Поглавље", "ODJELJAK", "Odjeljak", "Odjelјak", "ОДЈЕЉАК", "PRVI", "DRUGI", "TREĆI", "ČETVRTI",
                 "PETI", "ŠESTI", "SEDMI", "OSMI", "DEVETI", "DESETI", "ПРВИ", "ДРУГИ", "ТРЕЋИ", "ЧЕТВРТИ", "ПЕТИ",
                 "ШЕСТИ", "СЕДМИ", "ОСМИ", "ДЕВЕТИ", "ДЕСЕТИ", "-", "–"}
 
@@ -584,7 +585,7 @@ class Titles:
             if PART.search(t) and not wrapped:
                 level = 0
             elif CHAPTER.match(t) and not wrapped:
-                level = 2 if re.match(r"(POGLAVLJE|ПОГЛАВЉЕ|Poglavlje)\b", t) and re.match(r"(GLAVA|ГЛАВА|Glava)\b", self.levels[1]) else 1
+                level = 2 if re.match(r"(POGLAVLJE|ПОГЛАВЉЕ|Poglavlje|Поглавље)\b", t) and re.match(r"(GLAVA|ГЛАВА|Glava|Глава)\b", self.levels[1]) else 1
             elif (SECTION_DIVISION.match(t) or LETTER_DIVISION.match(t)) and not wrapped:
                 level = 2
             elif previous is not None:

@@ -426,7 +426,10 @@ NOTES = [
     "i 8.', čl. 15, čl. 18 'alineje 5. do 11.'; 70/08 retyped in Croatian; 48/11 and 61/22 gazette pages with other "
     "acts; 36/18 with a broken text layer). The text layer of 30/97 draws some letters with an old YU font, decoded by "
     "scripts/corpus/yu_font.py, and ž as '‘', mapped here (code points decoded on the Bosnian pages: {counts}; no 'w', "
-    "'q', 'x', 'W' or 'Q', so the font's nj/lj/dž code points are not used). Words are separated at gaps of 0.12 em.",
+    "'q', 'x', 'W' or 'Q', so the font's nj/lj/dž code points are not used). Words are separated at gaps of 0.12 em. "
+    "Font check (MH-407, scripts/corpus/yu_fonts.py): the YU font of the 30/97 pages is 'CC-TimesRoman' (also Bold and Italic), a Latin face (i 273, l 273, "
+    "f 328 per mille, the widths of Times; the Cyrillic YU faces have about 490-540 for i and l and 640-685 for f), so the "
+    "pages show Latin letters and the decoded text is in the script printed.",
     "Paragraphs are not numbered in this act (the amending acts cite them 'stav 2.' by position): each paragraph is one "
     "entry of 'paragraphs', list items ('1.', 'a)', '-') on their own lines inside it (the dashed sub-items of čl. 19 "
     "t. 12 and čl. 86 t. 7a after their point). Chapter titles ('II - OBAVEZNO ZDRAVSTVENO OSIGURANJE') are 'part', "

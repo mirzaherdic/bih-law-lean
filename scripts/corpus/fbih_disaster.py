@@ -332,7 +332,10 @@ NOTES = [
     "decoded by scripts/corpus/yu_font.py ({counts}; 'q' only in the running headers' 'Ponedjeqak'; no 'w', 'W', 'Q' or "
     "'x', so the font's nj/lj/dž code points are not used: the pages print 'nj', 'lj' as two letters). Words are "
     "separated at gaps of 0.12 em or more (pdf_text.py's default 0.2 em runs words of the tightly justified columns "
-    "together).",
+    "together). Font check (MH-407, scripts/corpus/yu_fonts.py): the text of all three issues is set in 'CC-TimesRoman' (also Bold and Italic), a Latin "
+    "face (i 274, l 274, f 328 per mille, the widths of Times), so the pages show Latin letters and the decoded text is in the "
+    "script printed; only the running header of 22/06 is set in 'Times-C', a Cyrillic face on the same code points (i 489, "
+    "l 489, f 685), and running headers are not part of the text.",
     "Paragraphs are not numbered in this act (the amending laws cite them 'stav 2.' by position): each paragraph is "
     "one entry of 'paragraphs', list items ('1)', '–') on their own lines inside it. Chapter titles ('XIV - RADNI "
     "ODNOSI') are 'part', section titles ('1. Nadležnost organa Federacije') 'section', with the sub-titles of "

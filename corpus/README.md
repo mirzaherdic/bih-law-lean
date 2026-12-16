@@ -19,7 +19,11 @@ corpus/
 lower-case ASCII title, e.g. `zakon-o-upravnom-postupku`.
 
 Text stays in its original language and script (Latin or Cyrillic) exactly as published.
-Normalise only whitespace and hyphenation. Official texts of laws are not protected by
+Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font (about 1997-2010) draw letters on
+ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
+decoding one, run `python3 scripts/corpus/yu_fonts.py FILE.pdf`, which tells them apart by font name and glyph
+widths. Text in a Cyrillic YU font ("CirTimes …", "Times-C") is read in Cyrillic with `yu_font.cyrillic_paragraphs`,
+text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). Official texts of laws are not protected by
 copyright in BiH, but commercial consolidated editions and their notes can be: take text from
 official gazettes and parliament or government sites, not from paid databases.
 
