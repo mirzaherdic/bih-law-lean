@@ -43,5 +43,17 @@ class SectionLineTest(unittest.TestCase):
         self.assertFalse(bb.SECTION.match("1) писани извјештај"))
 
 
+class TitlesAboveTest(unittest.TestCase):
+    def test_a_table_row_ending_the_article_above_is_not_a_title(self):
+        # RS large exposures decision čl. 8 ends with Табела 1, whose last row has no full stop (MH-323).
+        from fetch_act import titles_above
+        lines = ["Члан 8.", "(3) … из колоне 2. Табеле 1.", "Табела 1.", "Колона 1. Прекорачење | Колона 2. Фактори",
+                 "Више од 250% | 900%", "Поступци којима се банке спречавају", "да избјегавају додатне захтјеве",
+                 "Члан 9.", "(1) Банка не смије …"]
+        out, above = titles_above(lines)
+        self.assertIn("Више од 250% | 900%", out)
+        self.assertEqual(list(above.values())[-1], "Поступци којима се банке спречавају да избјегавају додатне захтјеве")
+
+
 if __name__ == "__main__":
     unittest.main()
