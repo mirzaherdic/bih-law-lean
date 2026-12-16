@@ -638,7 +638,9 @@ def is_division(line: str) -> bool:
     (the digraphs Lj, Nj, Dž count as capitals: "II LjUDSKA PRAVA I SLOBODE", also with the Cyrillic 'ј' some RS and FBiH
     texts type for the Latin 'j': "OSNIVANјE I PRESTANAK RADA BANKE", MH-318)."""
     if DIVISION.match(line):
-        return True
+        # not a sentence that starts with the word in sentence case: "Dio djelatnosti doma zdravlja može se pružati …
+        # privatnom praksom." (FBiH Zakon o zdravstvenoj zaštiti čl. 85, MH-123)
+        return not (line[1:2].islower() and re.search(r"[.;:]$", line) and len(line.split()) >= 5)
     if re.search(r"\d", line) and re.fullmatch(r"[IVXLC\d\s.,;()]+", line):
         return False   # a wrapped cross-reference: "VII.4. (2)."
     letters = [c for c in re.sub(r"(?<=[LNЛН])[jј]|(?<=D)ž", "", line) if c.isalpha()]

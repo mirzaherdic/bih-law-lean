@@ -744,5 +744,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsOdlukaOIzracunavanjuKapitalaBanaka.lint_00046",
   "found_in": "MH-323"
+ },
+ {
+  "id": "LINT-00047",
+  "category": "repeated_word",
+  "act": "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 71",
+  "quote": "za za",
+  "target": "'za' twice",
+  "word": "za",
+  "paragraph": 1,
+  "offset": 395,
+  "evidence": "'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047",
+  "found_in": "MH-123"
  }
 ]
