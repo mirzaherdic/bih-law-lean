@@ -1,0 +1,25 @@
+{
+  "title": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 88/07",
+  "source_urls": [
+    "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf"
+  ],
+  "fetched_at": "2026-12-16T22:43:53Z",
+  "consolidated": false,
+  "articles": 55,
+  "notes": [
+    "Text: Agency for Preschool, Primary and Secondary Education (aposo.gov.ba, 'Zakoni i propisi'), a page of Službeni glasnik BiH 88/07 of 20 November 2007 (Bosnian edition) with the act as adopted by the House of Representatives on 11 and 30 October and the House of Peoples on 29 October 2007 (MH-418). No amending law: none in the act lists of Službeni glasnik BiH 2007–2026 (scripts/corpus/gazette_toc.py --match PREDSKOLSK, checked 2026-12-16). Issues whose page lists no act and whose PDF is not free stay unchecked (2007: 17, 25; from 2013 a few a year, listed by gazette_toc.py); they are probably issues without an official part.",
+    "The gazette page's title lines, masthead and signatures are left out. Its fonts map two letters of an old YU font to ']' (Ć) and '\\' (Đ), corrected below; they occur only in division titles ('DIO TREĆI', 'RUKOVOĐENJE', 'UREĐIVANJE', 'PRAĆENJE', 'PROVOĐENJEM').",
+    "Kept as published: there is no 'DIO DRUGI' (the parts run DIO PRVI, DIO TREĆI, …) and two parts are numbered 'DIO SEDMI' ('FINANSIRANJE' over čl. 40–47 and 'PRAĆENJE I NADZOR NAD PROVOĐENJEM ZAKONA' over čl. 48). Paragraphs are numbered '(1)' where an article has more than one.",
+    "čl. 47's title '(Sredstva za djecu iz hraniteljskih porodica)' comes out of the text layer on the line of the article's sentence; it is put on its own line, as every other title (correction below).",
+    "Characters the PDF's fonts map to wrong code points were corrected: ']' to 'Ć' (2×), '\\' to 'Đ' (3×).",
+    "Extracted line '(Sredstva za djecu iz hraniteljskih porodica) Smještaj djece u predškolske ustanove za djecu iz hraniteljskih porodica finansira se pod istim uvjetima.' replaced by '(Sredstva za djecu iz hraniteljskih porodica)' / 'Smještaj djece u predškolske ustanove za djecu iz hraniteljskih porodica finansira se pod istim uvjetima.' (1×)."
+  ],
+  "published": {
+    "issue": "88/07",
+    "date": "2007-11-20",
+    "source": "the gazette page's masthead: 'Godina XI Utorak, 20. novembra/studenoga 2007. godine'"
+  }
+}

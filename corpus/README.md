@@ -393,7 +393,17 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   person's a further norm). A provision applying only during a transitional period carries the period as a condition.
   Lists printed "1.", with dashes or bullets, get one norm per item on the paragraph, the item named at the start of
   `action` ("(item 3) …"), except the contents of a statute, plan, programme, register or certificate, which are one norm
-  and a `covered` record. In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
+  and a `covered` record. Preschool and adult education laws (MH-418) add `preschool institution` (predškolska ustanova;
+  `(public)`, `(private)` and its organs as for schools: `preschool institution (governing board; upravni odbor)`, `(director)`,
+  `(professional council; stručno vijeće)`, `(professional team; stručni aktiv)`, `(parents' council; vijeće roditelja)`),
+  `educator (odgajatelj)`, `child`, `user of services (korisnik usluga; parent)`, `adult education provider (organizator
+  obrazovanja odraslih)` (`(formal)`, `(non-formal)` where the text says so), `adult learner (polaznik)`, `adult (odrasli)`,
+  `adult education institute (Zavod za obrazovanje odraslih)` (RS; its `Examination Centre (Ispitni centar …)`), `expert
+  commission (ekspertna komisija)`, `examination committee (ispitna komisija)`, `andragogical staff member (andragoški
+  radnik)`, `head of the Department (šef Odjeljenja za obrazovanje)` (Brčko), `employment service` (Zavod za zapošljavanje);
+  value keys `age_months_min`, `age_months_min_creche` / `age_years_max_creche` / `age_years_min_kindergarten`,
+  `multiplier` (a fee as a multiple of the lowest net salary), `area_m2_per_learner_min`, `computers_per_learner_min`.
+  In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
   `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
   92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
 - Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) use the

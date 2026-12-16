@@ -1199,7 +1199,13 @@ Candidate only, not formalized. A fixed-term worker (or one who retires) is on s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **44** · reference to a deleted provision: **13** · repeated word: **11**
+Total: broken reference to another act: **1** · broken internal reference: **45** · reference to a deleted provision: **13** · repeated word: **11**
+
+### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
+
+broken internal reference: 1
+
+- LINT-00070 (certain, broken internal reference) čl. 66: “član 54 stav 6 ovog zakona” → čl. 54 st. 6. brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine čl. 54 has 5 paragraph(s) (numbered 1 to 5). Lean: `BihLaw.Lint.Generated.BrckoZakonOObrazovanjuOdraslihUBrckoDistriktuBosneIHercegovi.lint_00070`
 
 ### corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine
 
