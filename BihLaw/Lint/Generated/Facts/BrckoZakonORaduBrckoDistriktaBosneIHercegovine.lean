@@ -241,6 +241,7 @@ def act : ActFacts where
     ⟨"čl. 142", 1, .letter, ["a", "b", "c", "d"]⟩,
     ⟨"čl. 151", 1, .letter, ["a", "b"]⟩,
     ⟨"čl. 171", 7, .letter, ["a", "b"]⟩,
+    ⟨"čl. 173", 1, .letter, ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "aa", "bb", "cc", "dd", "ee", "ff", "gg", "hh", "ii", "jj", "kk", "ll", "mm", "nn", "oo", "pp", "qq", "rr", "ss", "tt", "uu", "vv", "ww", "xx", "yy", "zz"]⟩,
     ⟨"čl. 174", 1, .letter, ["a", "b"]⟩
   ]
   kinds := [

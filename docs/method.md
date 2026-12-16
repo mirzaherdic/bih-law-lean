@@ -659,8 +659,13 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   in the Latin alphabet, the BiH one without q, w, x, y, the one with diacritics, or the Cyrillic azbuka, so a gap
   such as "k), 1), m)" for a misprinted "l)" leaves the list unread), and none has the label. A list that runs
   through a whole alphabet may go on with its letters doubled in the same order ("…, v), z), aa), bb)", FBiH Zakon o
-  bankama čl. 2; MH-377); one whose next doubled label is printed inside its last item's line ("z) …, aa) …", state
-  procurement Uputstvo čl. 20) is left unread.
+  bankama čl. 2; MH-377). Labels printed inside the last item's line(s) that continue the run exactly, outside
+  citations, are items too (MH-385): "c) izvedbeni projekat i d) projekat izvedenog stanja." lists a) to d) (KS Zakon o
+  prostornom uređenju čl. 95), "z) …, aa) …, bb) …" goes on to bb) (state procurement Uputstvo čl. 20). Reading them,
+  rather than leaving such a list unread, keeps the point checks of its other items and the coverage item units of
+  its lines (only item lines have a `tač.` unit; the labels inside a line stay in the unit of the line). A label that
+  does not continue the run (a sub-item "a)" inside "c)", a gap, "tačke cc) ovoga člana") is passed over; tripled
+  labels ("aaa)") are not read, and no citation of one is parsed.
 - A point cited in a paragraph that prints **no item of its kind** at any level, as a line or inside its text outside
   citations (MH-269), is reported too, as `probable`: no items at all ("stava (2) tačke d) i e)" where st. 2 is one
   sentence and st. 3 has the points, Izborni zakon BiH čl. 3.8), or items of the other kind only ("tačka b)" into a
