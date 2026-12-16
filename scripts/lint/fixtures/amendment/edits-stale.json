@@ -1,0 +1,6 @@
+[
+ {"op": "insert_paragraph", "by": "Nacrt čl. 1", "article": "čl. 2", "after": 1, "expect": "Zahtjev se podnosi",
+  "text": "Zahtjev se može podnijeti i elektronskim putem."},
+ {"op": "replace_article", "by": "Nacrt čl. 2", "article": "čl. 4", "expect": "Organ može produžiti", "paragraphs": ["(brisano)"]},
+ {"op": "delete_paragraph", "by": "Nacrt čl. 3", "article": "čl. 6", "paragraph": 2, "expect": "Žalba ne odgađa"}
+]

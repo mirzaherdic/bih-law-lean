@@ -36,6 +36,7 @@ edits before it), so write them in the order the amending article states its cha
 
 "expect" (optional on any paragraph operation) must be the start of the paragraph addressed: it catches a
 wrong paragraph number. Every edit that does not apply exactly as written stops the run with an error.
+invert() undoes an edit list where every edit records the text it replaced (scripts/lint/amendment.py, MH-353).
 Python 3 standard library only.
 """
 import argparse
@@ -196,6 +197,51 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
         if isinstance(target, dict):
             target = target.get("article", "")
         log.append(f"{edit.get('by', '?')}: {op} {target}".rstrip())
+    return log
+
+
+def invert(articles: list[dict], edits: list[dict]) -> list[str]:
+    """Undoes the edits in place, last first, giving the text before them (MH-353); returns one log line per edit.
+
+    Only edits that record the text they replaced can be undone: "replace" whose new text is not empty (its new text
+    must occur exactly `count` times where the edit ran, so it cannot be confused with older text), "insert_paragraph"
+    and "insert_article" (the paragraph or article must still read as inserted), and the check "absent". Others
+    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", a "replace" that deletes) raise
+    EditError: the act's earlier text must then come from its gazette. Run apply on the result to check the round trip."""
+    log = []
+    for number in range(len(edits), 0, -1):
+        edit = edits[number - 1]
+        op = edit.get("op")
+        try:
+            if op == "replace":
+                if not edit["new"]:
+                    raise EditError("deletes text; what it deleted is known, but not where, once the text is gone")
+                replace(articles, {**edit, "old": edit["new"], "new": edit["old"]})
+            elif op == "insert_paragraph":
+                a = articles[find(articles, edit["article"])]
+                i = edit["after"]
+                if i >= len(a["paragraphs"]) or a["paragraphs"][i] != edit["text"]:
+                    raise EditError(f"{a['article']} paragraph {i + 1} is not the inserted text")
+                del a["paragraphs"][i]
+            elif op == "insert_article":
+                ident = edit["article"]["article"]
+                found = [k for k, a in enumerate(articles) if a["article"] == ident]
+                if len(found) != 1 or edit.get("duplicate"):
+                    raise EditError(f"{ident} appears {len(found)} times")
+                if articles[found[0]]["paragraphs"] != edit["article"]["paragraphs"] or \
+                        articles[found[0] - 1]["article"] != edit["after"]:
+                    raise EditError(f"{ident} does not read as inserted after {edit['after']}")
+                del articles[found[0]]
+            elif op == "absent":
+                pass
+            else:
+                raise EditError(f"{op!r} does not record the text it replaced")
+        except (EditError, KeyError) as e:
+            raise EditError(f"edit {number} ({edit.get('by', '?')}, {op}) cannot be undone: {e}") from None
+        target = edit.get("article", edit.get("after", ""))
+        if isinstance(target, dict):
+            target = target.get("article", "")
+        log.append(f"{edit.get('by', '?')}: undo {op} {target}".rstrip())
     return log
 
 

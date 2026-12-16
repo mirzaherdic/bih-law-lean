@@ -501,6 +501,11 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
 - After ingesting or re-consolidating acts, run `python3 scripts/lint/run.py --issue MH-<n> <jurisdiction>/<slug> …`
   on them, read every new entry against `articles.jsonl`, and commit `findings/lint.json`, the generated Lean files
   and `FINDINGS.md`. Ids of entries already recorded are kept.
+- Amendment regression lint (pilot, MH-353; `docs/amendment-lint.md`): `python3 scripts/lint/amendment.py` lints an
+  act before and after an amendment in one run (the text before rebuilt by undoing `amend.py` edits, or a draft's
+  edits applied to the act as it stands) and lists defects as new (stale where the citing text was not edited),
+  persisting and resolved, plus `shifted_ref` (a reference to "st. N" whose paragraph the amendment moved). It
+  writes nothing to `corpus/` or `findings/`; its output is a review aid, not an entry or a finding.
 
 ## Honesty rules
 

@@ -192,13 +192,26 @@ class Act:
         self.rel = str(self.dir.relative_to(ROOT / "corpus"))
         self.meta = json.loads((self.dir / "meta.json").read_text(encoding="utf8"))
         self.entries = [json.loads(line) for line in path.read_text(encoding="utf8").splitlines() if line.strip()]
+        self.edits = None   # the act's edit list, read from scripts/corpus/amendments/ when needed
+        self.index(touched_articles(self.rel))
+
+    @classmethod
+    def from_data(cls, rel: str, meta: dict, entries: list[dict], edits: list[dict] | None) -> "Act":
+        """An act held in memory, not read from corpus/ (a snapshot before or after an amendment, MH-353). `edits` are
+        the amend.py edits its text went through (None: none), which the linter reads as scripts/corpus/amendments/."""
+        self = cls.__new__(cls)
+        self.dir, self.rel, self.meta, self.entries, self.edits = None, rel, meta, entries, edits
+        self.index(None if edits is None else edited_articles(edits))
+        return self
+
+    def index(self, touched: set[str] | None) -> None:
         self.articles: dict[str, Article] = {}
         for e in self.entries:
             if not e["article"].startswith("čl. ") or e["article"] in self.articles:
                 continue
             self.articles[e["article"]] = article_facts(e)
         apply_repealed(self)
-        self.touched = touched_articles(self.rel)
+        self.touched = touched
         self.sections = {e["article"]: e["section"] for e in self.entries if e.get("section")}
 
     def resolve(self, label: str) -> tuple[str, str | None]:
@@ -285,8 +298,13 @@ def touched_articles(rel: str) -> set[str] | None:
     path = AMENDMENTS / (rel.replace("/", "-", 1) + ".json")
     if not path.exists():
         return None
+    return edited_articles(json.loads(path.read_text(encoding="utf8")))
+
+
+def edited_articles(edits: list[dict]) -> set[str]:
+    """The articles an amend.py edit list changes ("*": the whole act, where an edit there changes a number)."""
     out: set[str] = set()
-    for e in json.loads(path.read_text(encoding="utf8")):
+    for e in edits:
         if e.get("field") == "section":
             continue  # a section title renamed ("2. Osnovna plata", RS Zakon o radu 119/21 čl. 3) edits no provision
         art = e.get("article")
@@ -322,6 +340,9 @@ class Linter:
         self.points_log: list[str] = []
         self.section_log: list[str] = []
         self.rule_log: list[str] = []
+        # every reference that resolved to an article with text: (citing act, citing article, quote, target act,
+        # target article, cited paragraph or None); scripts/lint/amendment.py follows them across an amendment (MH-353)
+        self.refs: list[tuple] = []
 
     def external(self, act: Act, lat: str, end: int) -> tuple[Act, int] | None:
         """The corpus act whose title follows a chain, in the same legal order, matched exactly up to the end of
@@ -514,6 +535,8 @@ class Linter:
             self.stats["resolved"] += 1
             art = act.articles[citing]
             for g in ch.subs:
+                self.refs += [(act.rel, citing, quote, act.rel, citing, int(p)) for p in g["par"].items] if "par" in g \
+                    else [(act.rel, citing, quote, act.rel, citing, None)]
                 bad = [p for p in (g["par"].items if "par" in g else []) if not 1 <= int(p) <= art.count]
                 for p in bad:
                     hits.append(self.entry(act, citing, quote, "broken_internal_ref", target_act, citing, int(p)))
@@ -542,9 +565,12 @@ class Linter:
                     # paragraph of it cannot be checked
                     self.skip(act, citing, para, ch, "paragraph of an article without text")
                 elif len(arts) > 1:
+                    self.refs.append((act.rel, citing, quote, target_act.rel, ident, None))
                     if "pt" in g or "al" in g:
                         self.skip_items(act, citing, para, ch, "points of several articles")
                 else:
+                    self.refs += [(act.rel, citing, quote, target_act.rel, ident, int(p)) for p in g["par"].items] \
+                        if "par" in g else [(act.rel, citing, quote, target_act.rel, ident, None)]
                     bad = [p for p in (g["par"].items if "par" in g else []) if not 1 <= int(p) <= t.count]
                     for p in bad:
                         hits.append(self.entry(act, citing, quote, category, target_act, ident, int(p), anchor,
@@ -780,8 +806,9 @@ ACT_NAME = re.compile(r"\b(?:Zakon|Pravilnik|Uredb|Odluk|Statut|Ustav|Konvencij|
 
 def deleting_edit(act: Act, art: str) -> str | None:
     path = AMENDMENTS / (act.rel.replace("/", "-", 1) + ".json")
-    if path.exists():
-        for e in json.loads(path.read_text(encoding="utf8")):
+    edits = act.edits if act.dir is None else json.loads(path.read_text(encoding="utf8")) if path.exists() else None
+    if edits:
+        for e in edits:
             if e.get("article") == art and e.get("op") in ("replace_article", "replace_paragraph") and \
                     DELETED.match(" ".join(e.get("paragraphs") or [e.get("text", "")])):
                 return f"{e['by']} ({act.meta.get('gazette', '')})"

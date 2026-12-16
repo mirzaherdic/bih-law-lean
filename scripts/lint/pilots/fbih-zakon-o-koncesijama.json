@@ -1,0 +1,11 @@
+{
+ "title": "Zakon o koncesijama (FBiH), Službene novine Federacije BiH 40/02",
+ "amendment": "Zakon o dopunama Zakona o koncesijama, Službene novine Federacije BiH 61/06",
+ "dates": {
+  "base_published": {"date": "2002-08-21", "evidence": "meta.json 'published': act list of Službene novine FBiH 40/02 on sluzbenilist.ba (gazette_toc.py, MH-305)"},
+  "base_in_force": {"date": "2002-08-29", "evidence": "reckoned: čl. 41 'stupa na snagu osmog dana od dana objavljivanja', publication + 8 days (BihLaw/Temporal.lean addDays)"},
+  "amendment_published": {"date": "2006-10-16", "evidence": "meta.json notes: act list of Službene novine FBiH 61/06 on sluzbenilist.ba (gazette_toc.py, MH-305)"},
+  "amendment_in_force": {"date": "2006-10-17", "evidence": "reckoned: 61/06 čl. 6 'stupa na snagu narednog dana od dana objavljivanja' (Government of FBiH register, 2006/zakoni/41bos.htm), publication + 1 day"},
+  "amendment_applied_from": {"date": "2006-10-17", "evidence": "the day it enters into force: none of the six articles of 61/06 sets another date"}
+ }
+}
