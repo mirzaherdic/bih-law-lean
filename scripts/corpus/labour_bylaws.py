@@ -33,6 +33,7 @@ import io
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -378,6 +379,8 @@ def join_continuations(lines: list[str], keep: "re.Pattern | None" = None) -> tu
 
 
 def squeeze(text: str) -> str:
+    # NFC: a page may write a letter decomposed ("c" + combining caron, FBiH 6/26 on fbihvlada.gov.ba; MH-129)
+    text = unicodedata.normalize("NFC", text)
     return "".join(c for c in text if not c.isspace() and c not in "„“”\"").casefold()
 
 

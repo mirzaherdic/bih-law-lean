@@ -578,6 +578,31 @@ Republike Srpske 2008–2026 (`gazette_toc.py --match "STVARNIM PRAVIMA" --match
 | brcko | Zakon o nasljeđivanju Brčko distrikta BiH (36/17) | Assembly register, folder 'Zakon o nasljedjivanju Brc--ko distrikta BiH' ('001 36-17 …'); clean text layer, the Assembly's letterhead repeated on page 2, four article titles on the line of the text | **Ingested** (no amending act in the folder) |
 | brcko | Zakon o registru zemljišta i prava na zemljištu (11/01, 1/03, 14/03, 19/07, 2/08); Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH (2/12, 31/13, 37/15, 48/18, 19/23; Appellate Court judgment 7/24); Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta BiH (26/04) | Assembly register, folders of those names; the 2001–2003 PDFs may be Win2PDF files | **Not ingested**: MH-392 |
 
+## Pension and disability insurance laws (MH-129)
+
+Roadmap phase 4, pensions sweep, stage 1: the laws on pension and disability insurance at every level that has them; the
+bylaws are MH-130. Recipe: `scripts/corpus/pension.py`. Searched on 2026-12-16: the Government of FBiH's registers (old
+register 2018, `fbih_register.py list 2018 --match PENZIJ`; new register, the yearly 'Hronološki registar zakona' pages
+2019–2026), the Parliament of FBiH's 'Usvojeni materijali_2021' folder, the National Assembly of RS's adopted laws
+(`combine=penzijskom`, Latin and Cyrillic lists), the Brčko Assembly's register (201 laws) and the act lists of Službeni
+glasnik BiH 2009–2026, Službene novine FBiH 2017–2026 and Službeni glasnik Republike Srpske 2011–2026 (`gazette_toc.py
+--match PENZIJ --match MIROVIN`). The pension institutes' own sites (FBiH: mio.ba does not resolve; RS: fondpiors.org) did
+not answer from the runner; the Wayback Machine holds the RS Fund's uploads of 2025-08, among them gazette PDFs of the RS law
+and of 103/15 (CDX `fondpiors.org/`, `filter=mimetype:application/pdf`; not opened here).
+
+**The state has no pension and disability insurance law**: the act lists of Službeni glasnik BiH 2009–2026 (`--match PENZIJ --match MIROVIN`) list none; the hits are customs and licence 'suspenzije', the Council of Ministers' Odluka o načinu i postupku ostvarivanja prava na otpremninu prilikom odlaska u penziju u institucijama Bosne i Hercegovine (58/09, a severance payment, not insurance) and an appointment in the Ministry of Civil Affairs' sector for pensions (40/24). Issues whose page lists no act and whose PDF was not conclusive (0–13 a year; 2022: 13) are not covered.
+
+**Brčko District has no pension and disability insurance law**: the Assembly's register lists none (folders matching
+'penz', 'invalid', 'mirov', 'osigur': health insurance, insurance business, disabled persons' employment, veterans' rights
+only). The entity laws name Brčko District in some provisions (FBiH čl. 82 st. 2–3 and čl. 147 st. 1 as amended by 6/26; RS
+čl. 19 as replaced by 103/15 čl. 2, voluntary insurance of residents of the Republic or of Brčko District).
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o penzijskom i invalidskom osiguranju (13/18, 90/21, 19/22, 47/24, 19/25, 6/26) | Government of FBiH, old register `2018/zakoni/7.htm` (Bosnian; Croatian `7h.htm`), the text as published; 90/21 from the Parliament's PDF of the law as adopted (`/v2/userfiles/file/Usvojeni materijali_2021/Zakon-izm- PIO_bos.pdf`; the Government's 2021 register lists it without a page); 19/22, 47/24, 19/25, 6/26 from the new register (`/bs/10-zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/zakon-o-izmjeni-i-dopuni-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/12-zakon-o-izmjenama-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju`). The 6/26 page writes one 'č' decomposed (c + combining caron); `labour_bylaws.squeeze` now compares NFC. No official consolidated text found; act lists 2017–2026 show these five amending laws only, besides two special laws on pensions under the state Zakon o službi u Oružanim snagama BiH (25/22, 81/23), which do not amend it (issues 2018/090, 2019/059, 061, 2022/004, 005 unchecked) | **Ingested**, consolidated by hand with `scripts/corpus/pension.py` (41 edits) |
+| rs | Zakon o penzijskom i invalidskom osiguranju (134/11, 82/13, 96/13 Constitutional Court, 103/15, 111/21, 15/22, 132/22) | National Assembly adopted texts: `/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju` (134/11, `Zakon_o_PIO_6.zip`, legacy `.doc`, Latin), `zakon-o-izmjenama-i-dopunama-…` (82/13, text in the page body, no attachment), Cyrillic `/ci/…/zakon-o-izmjenama-i-dopunama-…-0` (103/15, Cyrillic `.doc`; the Latin page answers 'Stranica nije pronađena'), `zakon-o-izmjeni-…-0` (15/22, DOCX), `zakon-o-dopuni-…` (132/22, DOCX). The page of 111/21 (`zakon-o-izmjeni-…`, both scripts) attaches the Zakon o izmjenama i dopunama Zakona o Penzijskom rezervnom fondu RS instead, so the text of 111/21 was not found; nor the Constitutional Court's decision 96/13. The act lists 2011–2026 show 134/11, 82/13, 103/15, 111/21, 15/22 (with a decision on early entry into force) and 132/22 (likewise) | **Not ingested**: a consolidation by hand with two texts still to find, filed as MH-393 |
+| state | — | — | No pension and disability insurance law (see above) |
+| brcko | — | — | No pension and disability insurance law (see above) |
 
 ## Gaps (filed as issues or for the owner)
 
