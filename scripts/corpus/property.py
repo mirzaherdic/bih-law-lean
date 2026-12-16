@@ -18,8 +18,8 @@
   fbih-land-register Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine (19/03), Government register, with 54/04 and
                      61/22 (the newer register) applied by amend.py.
 
-Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389),
-the RS Zakon o nasljeđivanju (MH-390) and the RS Zakon o premjeru i katastru Republike Srpske and the older RS land
+Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389,
+scripts/corpus/rs_property.py), the RS Zakon o nasljeđivanju (MH-390) and the RS Zakon o premjeru i katastru Republike Srpske and the older RS land
 register laws (MH-391): each needs a consolidation by hand of its own. The Brčko cadastre law (2/12) governs geodetic work
 and the cadastre, not rights, and is not ingested (MH-392). The build is procurement.py's (build_act): the page is cut between "start" and
 "end", split into articles, repaired by the act's "fix", and each amending act's edits
