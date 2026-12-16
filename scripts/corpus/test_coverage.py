@@ -51,7 +51,9 @@ NORMS = [
 ]
 
 
-class Fixture(unittest.TestCase):
+class ActDir(unittest.TestCase):
+    """A temporary act in corpus/, with the fixture's articles and norms."""
+
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(dir=coverage.CORPUS))
         self.act = self.tmp / "probni-zakon"
@@ -68,6 +70,8 @@ class Fixture(unittest.TestCase):
         act = act or coverage.load(self.act)
         return {u.key: u for en in act.entries for u in en.units}
 
+
+class Fixture(ActDir):
     def test_keys(self):
         # a one-paragraph article's paragraph carries the article's key
         self.assertEqual(list(self.units()), [
@@ -163,6 +167,57 @@ class Fixture(unittest.TestCase):
         with redirect_stdout(buf):
             coverage.main(["--json", str(self.act)])
         self.assertEqual(json.loads(buf.getvalue())[0]["paragraphs"]["unread"], 5)   # čl. 1 st. 2, čl. 5 st. 2, ¶3, ¶4, čl. 7
+
+
+class Quirks(ActDir):
+    """MH-360: report quirks found in the MH-356 remediation."""
+
+    def setUp(self):
+        super().setUp()
+        self.write("articles.jsonl", [
+            # a line break of the source before a bracketed number inside a sentence (Brčko ZUP čl. 203 st. 2)
+            {"article": "čl. 1", "paragraphs": [
+                "(1) Organ je dužan da donese rješenje najkasnije u roku od trideset\n(30) dana od dana prijema zahtjeva.",
+                "(2) Zahtjev sadrži\n(1) ime i prezime podnosioca zahtjeva;\n(2) adresu stanovanja podnosioca zahtjeva."]},
+            # items printed with no space after the number (FBiH Zakon o radu čl. 171 st. 1)
+            {"article": "čl. 2", "paragraphs": [
+                "(1) Novčanom kaznom kaznit će se poslodavac ako:\n1. ne isplati plaću u roku;\n2.uskrati radniku godišnji odmor;\n"
+                "3. ne vodi evidenciju o radnicima."]},
+        ])
+        self.write("norms.jsonl", [
+            norm("čl. 1 st. 1", "cl-1-1", "Organ je dužan da donese rješenje najkasnije u roku od trideset (30) dana"),
+            norm("čl. 1 st. 2", "cl-1-2", "Zahtjev sadrži"),
+            norm("čl. 2 st. 1", "cl-2-1", "Novčanom kaznom kaznit će se poslodavac ako:"),
+        ])
+
+    def test_bracketed_number_after_line_break_is_no_item(self):
+        units = self.units()
+        st1 = units["čl. 1 st. 1"]
+        self.assertEqual((st1.cls, st1.note, st1.unaddressed_items, st1.children), ("linked", "", 0, []))
+        # a "(1)" after a lead-in with no colon still starts a list
+        self.assertIn("čl. 1 st. 2 tač. 1", units)
+        self.assertIn("čl. 1 st. 2 tač. 2", units)
+
+    def test_unspaced_number_label_is_an_item(self):
+        st1 = self.units()["čl. 2 st. 1"]
+        self.assertEqual(st1.unaddressed_items, 3)
+        self.assertEqual(st1.cls, "ambiguous")
+        self.assertIn("3 list items with no tač. form, 1 norm(s) linked", st1.why)
+
+    def test_linked_wins_over_reviewed(self):
+        self.write("coverage.jsonl", [
+            {"provision": "čl. 2 st. 1", "status": "covered", "norms": ["test/probni-zakon#cl-2-1"], "note": "all three items",
+             "issue": "MH-360"},
+            {"provision": "čl. 1 st. 1", "status": "covered", "norms": ["test/probni-zakon#cl-1-1"], "note": "one sentence",
+             "issue": "MH-360"},
+        ])
+        act = coverage.load(self.act)
+        self.assertEqual(act.problems, [])
+        units = self.units(act)
+        # the record settles the list with no tač. form, but the paragraph counts as linked, not reviewed
+        self.assertEqual(units["čl. 2 st. 1"].cls, "linked")
+        self.assertEqual(units["čl. 1 st. 1"].cls, "linked")
+        self.assertEqual(act.metrics()["paragraphs"]["reviewed"], 0)
 
 
 class Corpus(unittest.TestCase):
