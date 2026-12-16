@@ -24,7 +24,7 @@ def norm(article: str, nid: str, quote: str, **extra) -> dict:
 
 class Repealed(unittest.TestCase):
     def test_deleted_article_forms(self):   # MH-79: Brčko Zakon o preduzećima prints "Član brisan odredbama …"
-        for text in ["(brisano)", "brisan.", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima.",
+        for text in ["(brisano)", "(брисано)", "brisan.", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima.",
                      "Članak 72 brisan Zakonom o izmjenama i dopunama Zakon o zdravstvenom osiguranju (MH-125)"]:
             self.assertTrue(check_norms.REPEALED.match(text), text)
         self.assertFalse(check_norms.REPEALED.match("Član 5. se briše iz registra."))
@@ -76,6 +76,15 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("čl. 1 is out of article order", problems)
         problems = "\n".join(self.run_check(lines[:1]))
         self.assertIn("no norm for čl. 2a", problems)
+
+    def test_article_annulled_in_meta_needs_no_norm(self):
+        """An article meta.json lists under `repealed` (annulled, empty text) needs no norm (MH-131)."""
+        lines = self.good()
+        problems = "\n".join(self.run_check(lines[:1]))
+        self.assertIn("no norm for čl. 2a", problems)
+        (self.act / "meta.json").write_text(json.dumps({"repealed": {"čl. 2a": {"by": "U-1/26"}}}))
+        problems = "\n".join(self.run_check(lines[:1]))
+        self.assertNotIn("no norm for čl. 2a", problems)
 
     def test_entries_without_article_number_need_no_norm(self):
         """A preamble or a ratification decision ("preambula", "odluka") has no norm id form (MH-244)."""

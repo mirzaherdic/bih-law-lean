@@ -23,7 +23,7 @@ Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font 
 ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
 decoding one, run `python3 scripts/corpus/yu_fonts.py FILE.pdf`, which tells them apart by font name and glyph
 widths. Text in a Cyrillic YU font ("CirTimes …", "Times-C") is read in Cyrillic with `yu_font.cyrillic_paragraphs`,
-text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). An act built from a Latin text (an Assembly's adopted text) whose gazette prints it in Cyrillic is written in Cyrillic with `scripts/corpus/to_cyrillic.py` and checked letter for letter against the gazette pages read in Cyrillic (an `rs_education` act's `"script"` hook; RS Zakon o stvarnim pravima, MH-412). Official texts of laws are not protected by
+text in a Latin one with `yu_font.decode`; the act's notes name the font and its verdict (MH-407). An act built from a Latin text (an Assembly's adopted text) whose gazette prints it in Cyrillic is written in Cyrillic by `rs_education`'s option `"cyrillic"` and checked word for word against the gazette pages read in Cyrillic, its edit list in Cyrillic (RS Zakon o premjeru i katastru nepokretnosti, MH-413; RS Zakon o stvarnim pravima, MH-412). Official texts of laws are not protected by
 copyright in BiH, but commercial consolidated editions and their notes can be: take text from
 official gazettes and parliament or government sites, not from paid databases.
 
@@ -302,6 +302,52 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   condition "reference as printed: … (the provision meant is …)"; "ovog zakona" in an article an amending act inserted is
   read as the amending act where it dates a deadline, and the condition says so. Articles printed "Član 24 brisan Zakonom o
   izmjenama …" (Brčko Zakon o zdravstvenom osiguranju 19/20) are deleted articles like "Član brisan …" (`check_norms.REPEALED`).
+- Health insurance bylaws (MH-126) use the MH-125 addressees and the bylaw conventions of MH-70, MH-76 and MH-113. The
+  fund's or ministry's organ follows the word: `health insurance fund (director; direktor Fonda)`, `health insurance fund
+  (head of branch office)`, `health insurance fund (Commission …)`, `medical commission (first-instance; …)` / `(second-
+  instance; …)`; they add `supplier of medical devices (isporučilac)`, `producer of the medical device`, `controller
+  (kontrolor Fonda)` and `Expert Commission (Stručno povjerenstvo)`. A staffing standard (a team's composition) is one
+  norm per paragraph or item, each post a value `<profession>_count` (a fraction is the share of one full-time post:
+  `nurse_higher_education_count: 0.5`), with the population or caseload it serves in `count` / `count_min` /
+  `count_max`, `visits_per_insured_person_per_year`, `visit_duration_minutes`, `cases_per_1000_insured_persons`,
+  `per_mille`, `beds_count_min` / `beds_count_max`, `population_min` / `population_max`; a co-payment schedule is one norm
+  per rate (`copayment_km`, `percent`). Further keys: `document_age_months_max` (findings no older than),
+  `quantity_multiplier`, `weight_kg_min`, `code` (a string: the code of a device in the List), `count_per_year` /
+  `count_per_year_min`, `period_hours`, `day_of_month`, `start_date` and `period_from` (a date in words: "1 January of the
+  following year"). Points of a decision, order or instruction stored as `čl. N` / `čl. I` (FBiH Odluka o osnovnom paketu,
+  Naredba, RS Uputstvo) are cited so. A provision an amending bylaw inserted or changed carries a condition naming it and
+  `applies_from` where the date differs from the act's (counted as the act says: 'osmog dana od dana objavljivanja' is the
+  eighth day after publication). A provision that only points to an annex not in `corpus/` carries the condition "the
+  annex is not ingested"; a passive provision that names no body gets the body that acts under the bylaw with a condition
+  saying the text names none.
+- Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
+  the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
+  person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary
+  insurance)`), `beneficiary` (korisnik prava; `beneficiary (pensioner; korisnik penzije)` where the text names a
+  pension), `family member` (član porodice; `family member (surviving spouse)`, `family member (child)` where the text
+  singles one out), `contribution payer` (obveznik doprinosa / obveznik obračunavanja i uplate doprinosa), `employer`
+  (poslodavac), `pension insurer` with its name (Federalni zavod za penzijsko i invalidsko osiguranje, "nosilac
+  osiguranja"; Fond za penzijsko i invalidsko osiguranje Republike Srpske, "Fond"), `pension insurer (its organ)` where
+  the text names one: `pension insurer (director)`, `pension insurer (governing board; upravni odbor)`, `pension insurer
+  (supervisory board)`; `medical assessment body` (Institut za medicinsko vještačenje zdravstvenog stanja, FBiH; organ
+  vještačenja Fonda, RS), `tax authority` with its name (Porezna uprava FBiH, Poreska uprava RS), `ministry` with its name
+  (Federalno ministarstvo rada i socijalne politike, Ministarstvo rada i boračko-invalidske zaštite RS, the ministries of
+  finance), `minister`, `government` (Vlada FBiH / RS), `Parliament` (Parlament FBiH, Narodna skupština RS), `court`,
+  `inspector`, `responsible person`, `any person`. Value keys besides deadlines and fines: `age_years` / `age_years_min` /
+  `age_years_max`, `insurance_period_years_min` (staž osiguranja), `pension_service_years_min` (penzijski staž),
+  `insurance_period_months_min`, `period_years` / `period_months` / `period_days`, `percent` / `percent_min` /
+  `percent_max` (a share of a base, a degree of disability, an increase of service), `rate_percent` (a contribution
+  rate), `points` (bodovi) and `coefficient` (a personal or general coefficient, a value of a point), `amount_km` /
+  `amount_km_min` / `amount_km_max`, `count`, `count_max`, `applies_from` / `applies_until` (ISO dates), `deadline_date`;
+  a schedule (age and service by year, the reduction of the pensionable age, the share of the base per degree of
+  disability) is one norm per row, the row's year or class last in the key (`age_years_min_2026`, `age_months_min_2014`: the
+  age in whole months, so rows with extra months compare; `percent_degree_3`). Further keys: `pension_service_years_below`
+  (an exclusive upper bound, "manje od"), `period_from` / `period_until` (ISO dates of a period counted, e.g. the war
+  service of 18. 9. 1991 to 23. 12. 1995), `cutoff_date`, `retroactive_period_months` ("za tri mjeseca unazad"),
+  `multiplier` (service counted double), `coefficient_min` / `coefficient_max`, `points_per_year` and the like. Penal provisions follow
+  MH-119; a provision applying only during a transitional period carries the period as a condition; a provision a
+  Constitutional Court decision annulled (RS čl. 95, 166, and parts of čl. 141 and 164) is extracted from the text that
+  stands, with a condition naming the decision where a part was annulled.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.

@@ -17,7 +17,8 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
 - `quote` is verbatim from that provision (whitespace may differ; " … " joins
   pieces that appear in this order);
 - every article of the act (in the range) has at least one norm, except articles whose
-  whole text is "(brisan)" / "(brisano)" / "Član brisan …" (MH-79), and except acts whose meta.json has a
+  whole text is "(brisan)" / "(brisano)" / "Član brisan …" (MH-79) or that meta.json lists under `repealed`
+  (annulled by a Constitutional Court, text left empty; MH-131), and except acts whose meta.json has a
   `norms_partial` note (only some provisions extracted, MH-63);
 - norms follow the act's article order.
 """
@@ -38,8 +39,9 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
-# "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125)
-REPEALED = re.compile(r"^(\(?(brisan[oa]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
+# "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
+# act kept in Cyrillic (RS Zakon o održavanju premjera i katastra zemljišta, MH-409)
+REPEALED = re.compile(r"^(\(?(brisan[oa]?|брисан[оа]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
 ELLIPSIS = " … "
 
 
@@ -143,7 +145,9 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
     if first and first not in order or last and last not in order:
         return [f"{rel}: range article not in the act"]
     meta_path = act_dir / "meta.json"
-    partial = meta_path.exists() and bool(json.loads(meta_path.read_text(encoding="utf8")).get("norms_partial"))
+    meta = json.loads(meta_path.read_text(encoding="utf8")) if meta_path.exists() else {}
+    partial = bool(meta.get("norms_partial"))
+    repealed = set(meta.get("repealed", {}))   # annulled articles (MH-131)
     covered: set[int] = set()   # positions of the articles that have a norm
     seen: set[str] = set()
     last_index = -1
@@ -228,7 +232,7 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
             problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
     # Only numbered articles need a norm: entries such as "preambula", "odluka" or "Aneks I" have no norm id form.
     for i, a in enumerate(articles[lo:hi + 1] if not partial else [], lo):
-        if a["article"].startswith("čl. ") and i not in covered and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
+        if a["article"].startswith("čl. ") and i not in covered and a["article"] not in repealed and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
     return problems
 

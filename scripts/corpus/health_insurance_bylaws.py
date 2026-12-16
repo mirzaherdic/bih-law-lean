@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingests implementing bylaws of the health insurance laws (roadmap phase 4, health insurance sweep, stage 1b; MH-124,
-MH-395, MH-400).
+MH-395, MH-400, MH-401, MH-411).
 
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
@@ -20,7 +20,10 @@ Sources:
   - state: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML).
   - FBiH: the gazette pages of Službene novine Federacije BiH that the inspection authority of West Herzegovina Canton
     (Uprava za inspekcijske poslove ŽZH) posts on uip-zzh.com; the 2002 pages are set in the old YU font, decoded line
-    by line (act["decode"] = yu_font.decode), and their paragraphs are not numbered (line_paragraphs).
+    by line (act["decode"] = yu_font.decode), and their paragraphs are not numbered (line_paragraphs). The Naredba o
+    standardima i normativima (MH-401, MH-411) is read in Bosnian from the copies of the Sarajevo Canton Ministry of
+    Health (82/14), the FBiH Institute of Public Health (107/14) and the Federal Ministry (58/18); its 1/26 amendment
+    is a scan posted by JZU Dom zdravlja Tuzla, transcribed in GAZETTE_1_26.
 
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
@@ -78,6 +81,92 @@ NAREDBA_TOC = ("Amendments: the act lists of Službene novine FBiH 2014–2026 (
                "'STANDARDIMA I NORMATIVIMA', read 2026-12-16, MH-401; 1 333 issues) list 82/14 itself and the Naredbe o "
                "izmjenama i dopunama of 107/14, 58/18 and 1/26, and no other act of this title; issues 2018/090, 2019/059 "
                "and 061, 2022/004 and 005 list no act and their PDF was not conclusive.")
+MZKS_82_14 = "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/naredba_plava_knjiga.pdf"
+ZZJZ_107_14 = "https://www.zzjzfbih.ba/wp-content/uploads/2014/10/Naredba-FMZ-standardi-i-normativi-ZZ-Sl-N-107-14.pdf"
+DZT_1_26 = "https://dztuzla.ba/wp-content/uploads/2026/02/Standardi-i-normativi-iz-obaveznog-zdravstvenog-osiguranja-FBIH.pdf"
+# Službene novine FBiH 1/26, pp. 106–107: the Bosnian text of the Naredba o izmjenama i dopunama, from a scan with no
+# text layer (JZU Dom zdravlja Tuzla's copy, DZT_1_26). Transcribed from renderings of the scan's two layers (the CCITT
+# text masks and the JPEG background, which holds some letters the masks miss), MH-411; one paragraph per line, the
+# line breaks and the hyphenation of the page undone, quotation marks as printed ('zavoda"."' at the end of IIa st. 4).
+GAZETTE_1_26 = """\
+Na osnovu člana 35. stav (4) Zakona o zdravstvenom osiguranju ("Službene novine Federacije BiH", br. 30/97, 7/02, \
+70/08, 48/11, 36/18 i 61/22), federalni ministar zdravstva donosi
+NAREDBU
+O IZMJENAMA I DOPUNAMA NAREDBE O STANDARDIMA I NORMATIVIMA ZDRAVSTVENE ZAŠTITE IZ OBAVEZNOG ZDRAVSTVENOG \
+OSIGURANJA U FEDERACIJI BOSNE I HERCEGOVINE
+I.
+U Naredbi o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Federaciji Bosne i \
+Hercegovine ("Službene novine Federacije BiH", br. 82/14, 107/14 i 58/18), u tački I. Prilog 1. "Standardi i \
+normativi" mijenja se i glasi i čini sastavni dio ove naredbe (Prilog 1.).
+II.
+Iza tačke II. dodaje se nova tačka IIa. koja glasi:
+"IIa.
+(1) Standardi i normativi zdravstvene zaštite iz obaveznog zdravstvenog osiguranja ovom naredbom se utvrđuju kao \
+minimum standarda i normativa.
+(2) Prilikom izrade programa zdravstvene zaštite kantonalnog ministarstva zdravstva definisaće se mreža djelatnosti \
+zdravstvene zaštite za područje kantona na način da se obezbjedi odgovarajuća dostupnost pojedinih djelatnosti \
+zdravstvene zaštite uzimajući u obzir racionalno korištenje resursa.
+(3) Programom zdravstvene zaštite iz stava (2) ove tačke, može se utvrditi standard i normativ zdravstvene zaštite iz \
+obaveznog zdravstvenog osiguranja i iznad minimuma utvrđenog ovom naredbom, a uz obrazloženje nadležnog zavoda za \
+javno zdravstvo kantona o opravdanosti. Cilj ovakvog programskog opredjeljenja je obezbjediti bolju dostupnost \
+zdravstvene zaštite, unapređenje kvaliteta zdravstvene zaštite ili drugu dokazanu potrebu za zdravstvenom zaštitom \
+na nivou kantona.
+(4) Saglasno programu zdravstvene zaštite kantonalnog ministarstva zdravstva, standardi i normativi zdravstvene \
+zaštite iz stava (3) ove tačke osnov su ugovaranja zavoda zdravstvenog osiguranja kantona sa zdravstvenim \
+ustanovama, pri čemu se ne smije ugroziti poslovanje zavoda"."
+III.
+Tačka VI. mijenja se i glasi:
+"VI.
+(1) Standard hitne medicinske pomoći, higijensko-epidemiološke djelatnosti, centara za promociju zdravlja i \
+prevenciju bolesti i javnog zdravstva utvrđuje se brojem stanovnika po jednom radnom timu, po specijalnosti, s tim \
+da se dio sredstava finansira iz obaveznog zdravstvenog osiguranja, a dio iz budžeta.
+(2) Učešće sredstava zdravstvenog osiguranja u finansiranju djelatnosti iz stava (1) ove tačke iznosi 85%.
+(3) Ukoliko u određenom kantonu, udio osiguranih lica u ukupnom broju stanovnika odstupa značajno od procenta iz \
+stava (2) ove tačke, kantonalno ministarstvo zdravstva može utvrditi drugi udio koji se za djelatnosti iz stava (1) \
+ove tačke finansira iz sredstava obaveznog zdravstvenog osiguranja.".
+IV.
+Iza tačke VI. dodaje se nova tačka VIa koja glasi:
+"VIa
+Ukoliko se higijensko-epidemiološka djelatnost, djelatnost hitne medicinske pomoći, djelatnost ranog rasta i \
+razvoja, djelatnost centara za promociju zdravlja i prevenciju bolesti, centara za mentalno zdravlje u zajednici, \
+centara za fizikalnu rehabilitaciju obavlja u okviru doma zdravlja organizuje se na taj način da se uspostavlja rad \
+kompletnih stručnih timova spram veličine područja za koji se osniva dom zdravlja.".
+V.
+Iza tačke XIII dodaje se nova tačka XIIIa. koja glasi:
+"XIIIa.
+(1) Sastav radnog tima je definisan određenim brojem članova tima po profilima i nivou obrazovanja.
+(2) Navedeni nivo obrazovanja je po važećem kvalifikacionom okviru prikazan kao prvi ciklus VSS (Bachelor) i drugi \
+ciklus VSS (Master), što podrazumijeva da je prvom ciklusu VSS ekvivalentan VŠ VI stepen obrazovanja, a drugom \
+ciklusu VSS ekvivalentan je VSS VII stepen obrazovanja.
+(3) Ukoliko za određenu djelatnost postoji kadar posebne struke, prednost pri popunjavanju timova će se dati tom \
+profilu, a ukoliko ne postoji, uz saglasnost ministarstva, angažovaće se kadar raspoloživog profila.".
+VI.
+(1) Prilog 2. "Nomenklatura usluga zdravstvene zaštite", u dijelu "Nomenklatura usluga u primarnoj zdravstvenoj \
+zaštiti" i u dijelu "Nomenklatura usluga javnog zdravstva", mijenja se i dopunjuje, te glasi i čini sastavni dio ove \
+naredbe (Prilog 2.).
+(2) Izmjene i dopune u naslovu "Nomenklatura usluga u primarnoj zdravstvenoj zaštiti" odnose se na sljedeće:
+a) Usluge opšte i porodične medicine;
+b) Usluge Centra za promociju zdravlja i prevenciju bolesti (CPP);
+c) Usluge zdravstvene zaštite predškolske djece;
+d) Usluge Centra za rani rast i razvoj;
+e) Usluge zdravstvene zaštite žena i
+f) Usluge zaštita zdravlja zuba i usta kod djece i mladih (do 18 godina).
+(3) Dopune u dijelu "Nomenklatura usluga javnog zdravstva", odnose se na nove usluge u cilju podrške Centru za \
+promociju zdravlja i prevenciju bolesti (CPP), i to za kantonalne zavode za javno zdravstvo i za Zavod za javno \
+zdravstvo Federacije Bosne i Hercegovine.
+(4) U preostalom dijelu Prilog 2. "Nomenklatura usluga zdravstvene zaštite" ostaje nepromijenjen.
+VII.
+Izuzetno od roka utvrđenog tačkom VIII. ove naredbe, standardi i normativi za djelatnost centara za promociju \
+zdravlja i prevenciju bolesti mogu se primjeniti i tokom 2026. godine, ukoliko određeni dom zdravlja ispuni \
+propisane uslove i ukoliko je to u skladu sa finansijskim planovima nadležnog zavoda zdravstvenog osiguranja kantona.
+VIII.
+Ova naredba stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije BiH", a \
+primjenjivaće se od 01.01.2027. godine.
+Broj 02-02-7224-1/25
+06. januara 2026. godine
+Sarajevo
+Ministar
+Dr. Nediljko Rimac, s. r."""
 FMOH_58_18 = ("https://fmoh.gov.ba/images/federalno_ministarstvo_zdravstva/novosti/dokumenti/Naredba_standardi_58_18.pdf")
 NAREDBA_NOTES = [
     "Bylaw of the Federal Minister of Health under the Zakon o zdravstvenom osiguranju (FBiH; corpus/fbih/"
@@ -86,55 +175,74 @@ NAREDBA_NOTES = [
     "basis of the contracts of the cantonal health insurance institutes with health institutions), 2 October 2014 "
     "(broj 01-37-6460/14); in force on the eighth day after publication and applied from 1 January 2015 (point XVII). "
     "Službene novine Federacije BiH 82/14 (8. 10. 2014). It repealed the Odluka o standardima i normativima "
-    "zdravstvene zaštite iz obveznog zdravstvenog osiguranja (5/03, 18/04, 57/07, 53/08) and the Naredbe of 36/05, "
+    "zdravstvene zaštite iz obaveznog zdravstvenog osiguranja (5/03, 18/04, 57/07, 53/08) and the Naredbe of 36/05, "
     "6/11 and 104/13 (point XVI).",
-    "Text: the gazette pages of Službene novine Federacije BiH 82/14 as posted by the Uprava za inspekcijske poslove "
-    "Županije Zapadnohercegovačke (the inspection authority of West Herzegovina Canton) on its page 'Legislativa → "
-    "Inspektorat zdravstva i veterinarstva' (https://uip-zzh.com/zakoni-detaljno?id=5, read 2026-12-16): pages 36–52 "
-    "of the issue (PDFium, with a text layer). They open with the end of the annex of the Bosnian text, which is "
-    "printed first, on pages before p. 36 that are not posted; then the whole Croatian text (the points on pp. 36–37, "
-    "Prilog 1 on pp. 37–52); then the Serbian text, cut after point IX at p. 52.",
-    "**The Croatian text is ingested**, as the only complete language version found (corpus/README.md: text in its "
-    "original language, as published); the amending acts are applied in their Croatian texts too. The title is given "
-    "as the Bosnian text, the gazette's act lists and 58/18 name the act ('obaveznog'); the Croatian text writes 'iz "
-    "obveznog zdravstvenog osiguranja'.",
+    "**The Bosnian text is ingested** (since MH-411), the base act and all four amending acts in their Bosnian texts as "
+    "published. Text of 82/14: the gazette pages 20–36 of issue 82/14 posted by the Ministry of Health of Sarajevo "
+    "Canton on its page 'Propisi ministarstva' as '82/14' (" + MZKS_82_14 + ", read 2026-12-16; PDF with a text layer, "
+    "its trailer damaged but readable): the Bosnian text (points on pp. 20–21, Prilog 1 on pp. 21–36), then the start "
+    "of the Croatian text on p. 36. MH-401 had ingested the Croatian text of the West Herzegovina Canton inspection "
+    "authority's copy (uip-zzh.com, pp. 36–52), the only complete version it found; the 1/26 amendment was found only "
+    "in Bosnian (below), so the act was moved to the Bosnian text rather than mix languages.",
     "The Naredba is divided into points numbered in Roman numerals (I.–XVII.), not articles; point N is stored as the "
-    "entry 'čl. N' with N in Arabic numerals (roman_points_as_articles with roman_points_arabic; point IIIa as 'čl. 3a', "
-    "XVa and XVb as 'čl. 15a' and 'čl. 15b'). Unlike the FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava "
-    "(MH-400, 'čl. I'), the ids are Arabic because the amending acts insert lettered points, which check_norms.py and "
-    "count_articles read only after an Arabic number, and because the act itself cites its points so ('iz članka 1. "
-    "stavak (2) ove naredbe' in point II means point I st. 2); the amending acts cite them as 'točka'. Cite them as "
-    "points: 'čl. 6' here is točka VI.",
-    "Not ingested: Prilog 1 'Standardi i normativi' (82/14 pp. 37–52: the composition of each team, the insured "
+    "entry 'čl. N' with N in Arabic numerals (roman_points_as_articles with roman_points_arabic; points IIa, IIIa, VIa, "
+    "XIIIa, XVa and XVb as 'čl. 2a', 'čl. 3a', 'čl. 6a', 'čl. 13a', 'čl. 15a' and 'čl. 15b'). Unlike the FBiH Odluka o "
+    "utvrđivanju osnovnog paketa zdravstvenih prava (MH-400, 'čl. I'), the ids are Arabic because the amending acts "
+    "insert lettered points, which check_norms.py and count_articles read only after an Arabic number, and because the "
+    "act itself cites its points so ('iz člana 1. stav (2) ove naredbe' in point II means point I st. 2); the amending "
+    "acts cite them as 'tačka'. Cite them as points: 'čl. 6' here is tačka VI.",
+    "Not ingested: Prilog 1 'Standardi i normativi' (82/14 pp. 21–36: the composition of each team, the insured "
     "persons, inhabitants or beds per team and the yearly value of its work in points, by activity, mostly tables), "
-    "which 58/18 point I replaces by a new Prilog 1 (58/18 pp. 22–37, not ingested either); and Prilog 2, the "
-    "nomenclature of health services that point XVa st. 2 (107/14) names, which the uip-zzh.com page of 107/14 does "
-    "not print (107/14 pp. 74 ff. in the FBiH Institute of Public Health's copy).",
-    "Amended by the Naredba o izmjenama i dopunama Naredbe … (Službene novine Federacije BiH 107/14, 31. 12. 2014, p. "
-    "73; Federal Minister of Health, 29 December 2014, broj 01-37-8422/14; in force on the eighth day after "
-    "publication, its point V), applied here from its Croatian text (uip-zzh.com, "
-    "'5_20251124_1157_naredba-o-standardima-i-normativnima-107-14.pdf': p. 73, Croatian and Serbian; the Bosnian text "
-    "follows on p. 74, which the FBiH Institute of Public Health's copy prints, "
-    "https://www.zzjzfbih.ba/wp-content/uploads/2014/10/Naredba-FMZ-standardi-i-normativi-ZZ-Sl-N-107-14.pdf): it deletes point X b), point XI st. (1) (st. (2) becomes st. (1)) and point XII, and "
-    "inserts points XVa and XVb, each under a subtitle in capitals, stored as the entry's part like the act's other "
-    "titles. After the deletion point X ends 'a) normativ medicinskog kadra,' with the comma of 82/14, kept so.",
+    "which 58/18 point I and 1/26 point I each replace by a new Prilog 1 (58/18 pp. 22–37; 1/26 from p. 107 on, in the "
+    "scan below); and Prilog 2, the nomenclature of health services that point XVa st. 2 (107/14) names (107/14 pp. 74 "
+    "ff. in the FBiH Institute of Public Health's copy), whose parts on primary health care and on public health 1/26 "
+    "point VI replaces and supplements.",
+    "Amended by the Naredba o izmjenama i dopunama Naredbe … (Službene novine Federacije BiH 107/14, 31. 12. 2014; "
+    "Federal Minister of Health, 29 December 2014, broj 01-37-8422/14; in force on the eighth day after publication, "
+    "its point V), applied here from its Bosnian text on p. 74 of the issue as posted by the FBiH Institute of Public "
+    "Health (" + ZZJZ_107_14 + ", read 2026-12-16; text layer; the Croatian and Serbian texts are on p. 73): it deletes "
+    "point X b), point XI st. (1) (st. (2) becomes st. (1)) and point XII, and inserts points XVa and XVb, each under a "
+    "subtitle in capitals, stored as the entry's part like the act's other titles. After the deletion point X ends 'a) "
+    "normativ medicinskog kadra,' with the comma of 82/14, kept so. XVb st. 2 closes the quoted points with '\"' and "
+    "point V follows on the same line ('ovom naredbom.\" V.'); the entry ends 'ovom naredbom.'.",
     "Amended by the Naredba o izmjenama i dopunama Naredbe … (Službene novine Federacije BiH 58/18, 25. 7. 2018, p. "
     "21; Federal Minister of Health, 19 July 2018, broj 01-37-4146-1/18; in force on the eighth day after publication "
-    "and applied from 1 January 2019, its point VI), applied here from its Croatian text. Text: the gazette pages "
-    "21–37 of issue 58/18 posted by the Federal Ministry of Health (" + FMOH_58_18 + ", read 2026-12-16; Bosnian, "
-    "Croatian and Serbian texts and the new Prilog 1); the file uip-zzh.com posts as "
+    "and applied from 1 January 2019, its point VI), applied here from its Bosnian text. Text: the gazette pages 21–37 "
+    "of issue 58/18 posted by the Federal Ministry of Health (" + FMOH_58_18 + ", read 2026-12-16; Bosnian, Croatian "
+    "and Serbian texts and the new Prilog 1); the file uip-zzh.com posts as "
     "'5_20251124_1158_naredba-o-standardima-i-normativnima-58-18.pdf' is one page holding only a decision of the Federal "
-    "Ministry of Agriculture on the veterinary medicines commission (p. 21), which ends with the heading 'FEDERALNO "
-    "MINISTARSTVO ZDRAVSTVA' under which the Naredba begins. Its "
-    "point I replaces Prilog 1 (not ingested; the Croatian text calls it 'Privitak 1.'), point II inserts point IIIa, "
-    "point III replaces point IV, point IV deletes point V and point V replaces point VI.",
-    "**Not current: the amendment of Službene novine Federacije BiH 1/26 is missing.** The act list of issue 1/26 (9. 1. "
-    "2026; gazette_toc.py, read 2026-12-16) lists a 'Naredbu o izmjenama i dopunama Naredbe o standardima i "
-    "normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Federaciji Bosne i Hercegovine' of the "
-    "Federal Ministry of Health. No free official copy was found (uip-zzh.com, fmoh.gov.ba with the Wayback Machine's "
-    "captures of its upload folders, mz.ks.gov.ba, zzjzfbih.ba, web searches; the gazette's own text needs a "
-    "subscription), so it is not applied: the text here is 82/14 with 107/14 and 58/18, and any point may have been "
-    "changed by 1/26.",
+    "Ministry of Agriculture on the veterinary medicines commission (p. 21). Its point I replaces Prilog 1 (not "
+    "ingested), point II inserts point IIIa, point III replaces point IV, point IV deletes point V and point V replaces "
+    "point VI.",
+    "Amended by the Naredba o izmjenama i dopunama Naredbe … (Službene novine Federacije BiH 1/26, 9. 1. 2026, pp. "
+    "106–107; Federal Minister of Health Dr. Nediljko Rimac, 6 January 2026, broj 02-02-7224-1/25), applied here from "
+    "its Bosnian text. Text: the gazette pages 106–133 of issue 1/26 posted by JZU Dom zdravlja Tuzla, a public health "
+    "centre, on its news page 'Novi standardi i normativi u Federaciji Bosne i Hercegovine' (" + DZT_1_26 + ", uploaded "
+    "February 2026, read 2026-12-16): a scan of 28 pages (Canon copier, 24. 2. 2026) with no text layer. They open with "
+    "the end of the Serbian text (p. 106, left column), then the whole Bosnian text (p. 106 right column to p. 107), "
+    "then the new Prilog 1 and Prilog 2 to p. 133; the Croatian text, printed on pages before p. 106, is not in the "
+    "scan. The Bosnian text was transcribed (GAZETTE_1_26 in health_insurance_bylaws.py, MH-411) from renderings of the "
+    "scan's two layers: the CCITT masks that hold most of the text, and the JPEG background, which holds the letters "
+    "the masks miss (in point VIa 'icinske', 'moć', 'asta', 'centara', 'pro', 'venc'; in XIIIa st. 2 '(Maste', 'razum', "
+    "'prvo', 'ekviva', 'VI ste', 'anja,'). Point I replaces Prilog 1 and point VI Prilog 2 in part (not ingested); point "
+    "II inserts point IIa, point III replaces point VI, point IV inserts point VIa and point V inserts point XIIIa.",
+    "**1/26 is in force but applies only from 1 January 2027**: 'Ova naredba stupa na snagu osmog dana od dana "
+    "objavljivanja u \"Službenim novinama Federacije BiH\", a primjenjivaće se od 01.01.2027. godine.' (its point VIII; "
+    "published 9. 1. 2026, so in force from 17. 1. 2026). Its point VII: 'Izuzetno od roka utvrđenog tačkom VIII. ove "
+    "naredbe, standardi i normativi za djelatnost centara za promociju zdravlja i prevenciju bolesti mogu se primjeniti "
+    "i tokom 2026. godine, ukoliko određeni dom zdravlja ispuni propisane uslove i ukoliko je to u skladu sa finansijskim "
+    "planovima nadležnog zavoda zdravstvenog osiguranja kantona.' The entries čl. 2a, 6, 6a and 13a hold the wording of "
+    "1/26. Until 31 December 2026 point VI applies as 58/18 worded it: '(1) Standard hitne medicinske pomoći, "
+    "higijensko-epidemiološke djelatnosti, te djelatnosti epidemiologije, higijene i socijalne medicine, organizacije i "
+    "ekonomike zdravstva utvrđuje se brojem stanovnika po jednom radnom timu, po specijalnosti, s tim da se dio "
+    "sredstava finansira iz obaveznog zdravstvenog osiguranja, a dio iz budžeta osnivača. (2) Učešće sredstava "
+    "zdravstvenog osiguranja u finansiranju ovih djelatnosti iznosi 90%.', and points IIa, VIa and XIIIa do not yet "
+    "apply.",
+    "Kept as printed in 1/26: 'obezbjedi' and 'obezbjediti' (IIa st. 2 and 3), 'definisaće', 'angažovaće'; XIIIa st. 2 "
+    "'što podrazumijeva da je prvom ciklusu VSS ekvivalentan VŠ VI stepen obrazovanja' (no 'u'; the Serbian text of p. "
+    "106 reads 'да је у првом циклусу'); 'mogu se primjeniti' (point VII); the heading 'VIa' has no full stop. IIa st. 4 "
+    "ends 'poslovanje zavoda\".\"' on the page: the quotation marks closing the inserted point are dropped, as for the "
+    "other amendments, and the entry ends 'poslovanje zavoda.'.",
     NAREDBA_TOC,
 ]
 
@@ -549,23 +657,23 @@ ACTS = [
         "slug": "naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja",
         "title": "Naredba o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u "
                  "Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 82/14, 107/14, 58/18 (1/26 not found)",
+        "gazette": "Službene novine Federacije BiH 82/14, 107/14, 58/18, 1/26",
         "published": {"issue": "82/14", "date": "2014-10-08",
                       "source": "the gazette pages' running header ('Srijeda, 8. 10. 2014.')"},
         "law": "Zakon o zdravstvenom osiguranju (FBiH) čl. 35 st. 4",
-        "url": ZZH + "5_20251124_1157_naredba-o-standardima-i-normativnima-82-14.pdf",
-        "start": "Na temelju članka 35. stavak 4. Zakona o zdravstvenom osiguranju",
+        "url": MZKS_82_14,
+        "start": "Na osnovu člana 35. stav 4. Zakona o zdravstvenom osiguranju",
         "end": "Broj 01-37-6460/14",
-        "roman_points_as_articles": "Članak",
+        "roman_points_as_articles": "Član",
         "roman_points_arabic": True,
-        "first_part": "TEMELJNE ODREDBE",
-        "amendments": [{"act": "107/14", "file": "107-14.pdf",
-                        "url": ZZH + "5_20251124_1157_naredba-o-standardima-i-normativnima-107-14.pdf",
-                        "start": "Temeljem članka 35. stavak 4. Zakona o zdravstvenom osiguranju",
-                        "end": "Ministar Prof. dr. Rusmir Mesihović, v. r."},
+        "first_part": "OSNOVNE ODREDBE",
+        "amendments": [{"act": "107/14", "file": "107-14.pdf", "url": ZZJZ_107_14,
+                        "start": "Na osnovu člana 35. stav 4. Zakona o zdravstvenom osiguranju",
+                        "end": "Ministar Prof. dr. Rusmir Mesihović, s. r."},
                        {"act": "58/18", "file": "58-18.pdf", "url": FMOH_58_18,
-                        "start": "Na temelju članka 35. stavak (4) Zakona o zdravstvenom osiguranju",
-                        "end": "Ministar Doc. dr. Vjekoslav Mandić, v. r."}],
+                        "start": "Na osnovu člana 35. stav (4) Zakona o zdravstvenom osiguranju",
+                        "end": "Ministar Doc. dr. Vjekoslav Mandić, s. r."},
+                       {"act": "1/26", "file": "1-26.pdf", "url": DZT_1_26, "transcription": GAZETTE_1_26}],
         "notes": NAREDBA_NOTES,
     },
     {
