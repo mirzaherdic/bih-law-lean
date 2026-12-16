@@ -33,5 +33,26 @@
     "issue": "90/17",
     "date": "2017-11-22",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-324)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 11",
+      "words": "Ova Odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“."
+    },
+    "applies_from": {
+      "date": "2017-11-30",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 11",
+      "words": "Ova Odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama Federacije BiH“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py --gazette fbih --match 'SAGLASNOSTI ZA IZBOR' --match 'CLANOVA NADZORNOG ODBORA I UPRAVE' --match 'AGENCIJ\\w* ZA BANKARSTVO', read 2026-12-16, MH-324; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list the decision (90/17) and no act amending or repealing it; the Agency's page of bylaws lists it with no amendment."
+    },
+    "issue": "MH-358"
   }
 }

@@ -138,7 +138,7 @@ def main() -> None:
         "articles": fetch_act.count_articles(articles),
         "notes": NOTES,
     }
-    for key in ("norms_partial", "published"):
+    for key in ("norms_partial", "published", "validity"):
         if old.get(key):
             meta[key] = old[key]
     FOLDER.mkdir(parents=True, exist_ok=True)

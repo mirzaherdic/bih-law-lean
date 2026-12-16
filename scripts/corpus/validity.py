@@ -1,0 +1,317 @@
+#!/usr/bin/env python3
+"""Check the structured validity dates in meta.json (MH-358; corpus/README.md "Validity dates").
+
+`validity` keeps apart, as `BihLaw/Temporal.lean` does, when an act entered into force (`in_force`), when it is
+applied from (`applies_from`) and when it ends (`ends`); `published` is the act's top-level `published` record (the
+gazette's act list). `provisions` gives the dates of provisions that differ from the act's: the wording an amending
+act put in, or an article with its own date of application. A date is either known, with its evidence, or unknown
+with the reason; never guessed.
+
+Checked for every meta.json that has `validity`, and for the acts in REQUIRED that it is there:
+- each known date is a real calendar day; evidence `text` quotes `words` that occur in the named article (of the act's
+  articles.jsonl, or of an amending act's final article in amending_acts.jsonl); `reckoned` dates follow their rule
+  ('osmog dana od dana objavljivanja' is the publication day plus eight, from a `published` date of the gazette's act
+  list; 'from_in_force' repeats the entry into force where the act names no other day of application);
+- published <= in force, applies_from < ends (known dates only);
+- each provision names articles that exist.
+Application before entry into force (retroactive) is not an error; it is listed for review.
+
+  validity.py                 check, print the acts with unknown dates and those to review
+  validity.py --list          one line per act: published, in force, applied from, ends
+
+Python 3 standard library only.
+"""
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CORPUS = ROOT / "corpus"
+
+# The banking and AML bylaws (MH-118, MH-321 to MH-324): they must carry `validity` (MH-358).
+REQUIRED = [
+    "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+    "state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-"
+    "sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti",
+    "fbih/odluka-o-izracunavanju-kapitala-banke",
+    "fbih/odluka-o-sistemu-internog-upravljanja-u-banci",
+    "fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
+    "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+    "fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+    "fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-"
+    "o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
+    "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-"
+    "clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti",
+    "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
+    "fbih/odluka-o-velikim-izlozenostima",
+    "rs/odluka-o-izracunavanju-kapitala-banaka",
+    "rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora",
+    "rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom",
+    "rs/odluka-o-sistemu-upravljanja-u-banci",
+    "rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+    "rs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+    "rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-"
+    "republici-srpskoj",
+    "rs/odluka-o-velikim-izlozenostima",
+]
+
+EVIDENCE = {"text", "gazette", "reckoned"}
+RULES = {"published_plus_8", "from_in_force"}
+# 'osmog dana od (dana) objavljivanja / objave', Latin or Cyrillic.
+# The FBiH texts type 'lj' with the Cyrillic 'ј' in some words ('objavlјivanja'), kept as printed.
+EIGHTH_DAY = re.compile(r"osmog dana od (dana )?(objavl[jј]ivanja|objave)|осмог дана од (дана )?(објављивања|објаве)")
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def squeeze(text: str) -> str:
+    return " ".join(text.split())
+
+
+def day(value) -> dt.date | None:
+    if not isinstance(value, str) or not ISO.match(value):
+        return None
+    try:
+        return dt.date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def read_jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [json.loads(line) for line in path.read_text(encoding="utf8").splitlines() if line.strip()]
+
+
+class Act:
+    """An act directory: its meta.json, its articles and the final articles of its amending acts."""
+
+    def __init__(self, folder: Path):
+        self.folder = folder
+        self.name = str(folder.relative_to(CORPUS)) if folder.is_relative_to(CORPUS) else folder.name
+        self.meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+        self.articles = read_jsonl(folder / "articles.jsonl")
+        self.amending = read_jsonl(folder / "amending_acts.jsonl")
+
+    def article_text(self, article: str, act: str | None = None) -> str | None:
+        """The squeezed text of an article: of this act, or of the amending act `act` (amending_acts.jsonl)."""
+        rows = [a for a in self.amending if a.get("act") == act] if act else self.articles
+        hits = [a for a in rows if a.get("article") == article]
+        if not hits:
+            return None
+        return squeeze(" ".join(" ".join([a.get("heading", "")] + a.get("paragraphs", [])) for a in hits))
+
+    def has_provision(self, provision: str) -> bool:
+        """'čl. 38', 'čl. 2 st. 1 tač. 2', 'Prilog 1': the article (or entry) part must exist."""
+        m = re.match(r"^(čl\. [0-9]+[a-zа-ш]?|[A-Za-z]+ [0-9IVX]+)", provision)
+        return bool(m) and any(a.get("article") == m.group(1) for a in self.articles)
+
+
+def check_bound(act: Act, where: str, bound, published: dt.date | None, in_force: dt.date | None,
+                amending: str | None, problems: list[str]) -> dt.date | None:
+    """Checks one date record; returns its day when known."""
+    if not isinstance(bound, dict):
+        problems.append(f"{where}: not an object")
+        return None
+    if "unknown" in bound:
+        if not isinstance(bound["unknown"], str) or not bound["unknown"].strip():
+            problems.append(f"{where}: 'unknown' must say why")
+        if not isinstance(bound.get("decided_by"), str) or not bound["decided_by"].strip():
+            problems.append(f"{where}: an unknown date needs 'decided_by' (where it would be found)")
+        if "date" in bound:
+            problems.append(f"{where}: both 'unknown' and 'date'")
+        return None
+    date = day(bound.get("date"))
+    if date is None:
+        problems.append(f"{where}: date {bound.get('date')!r} is not a calendar day YYYY-MM-DD")
+        return None
+    evidence = bound.get("evidence")
+    if evidence not in EVIDENCE:
+        problems.append(f"{where}: evidence {evidence!r} is not one of {sorted(EVIDENCE)}")
+        return date
+    if evidence in ("text", "reckoned"):
+        article, words = bound.get("article"), bound.get("words")
+        if not isinstance(article, str) or not isinstance(words, str) or not words.strip():
+            problems.append(f"{where}: evidence {evidence} needs 'article' and 'words'")
+        else:
+            text = act.article_text(article, amending)
+            if text is None:
+                problems.append(f"{where}: no article {article!r} in "
+                                + (f"amending_acts.jsonl ({amending})" if amending else "articles.jsonl"))
+            elif squeeze(words) not in text:
+                problems.append(f"{where}: words not in {article}" + (f" of {amending}" if amending else "")
+                                + f": {words[:80]!r}")
+    if evidence == "reckoned":
+        rule = bound.get("rule")
+        if rule not in RULES:
+            problems.append(f"{where}: rule {rule!r} is not one of {sorted(RULES)}")
+        elif rule == "published_plus_8":
+            if published is None:
+                problems.append(f"{where}: reckoned from the publication day, but no published date is known")
+            elif date != published + dt.timedelta(days=8):
+                problems.append(f"{where}: {date} is not the publication day {published} plus eight")
+            if not EIGHTH_DAY.search(bound.get("words", "")):
+                problems.append(f"{where}: rule published_plus_8 but the words do not say 'osmog dana od … objavljivanja'")
+        elif rule == "from_in_force":
+            if in_force is None or date != in_force:
+                problems.append(f"{where}: from_in_force but {date} is not the entry into force {in_force}")
+    if evidence == "gazette" and not bound.get("source"):
+        problems.append(f"{where}: evidence gazette needs 'source' (the act list read)")
+    return date
+
+
+def check_published(where: str, record, problems: list[str]) -> dt.date | None:
+    if record is None:
+        return None
+    if not isinstance(record, dict):
+        problems.append(f"{where}: not an object")
+        return None
+    if "unknown" in record:
+        if not record.get("decided_by"):
+            problems.append(f"{where}: an unknown date needs 'decided_by'")
+        return None
+    date = day(record.get("date"))
+    if date is None:
+        problems.append(f"{where}: date {record.get('date')!r} is not a calendar day YYYY-MM-DD")
+    if not record.get("issue") or not record.get("source"):
+        problems.append(f"{where}: needs 'issue' and 'source' (the gazette's act list)")
+    return date
+
+
+def check_window(where: str, published, in_force, applies_from, ends, problems: list[str], review: list[str]):
+    if published and in_force and not published <= in_force:
+        problems.append(f"{where}: in force {in_force} before published {published}")
+    if applies_from and ends and not applies_from < ends:
+        problems.append(f"{where}: applied from {applies_from}, not before its end {ends}")
+    if applies_from and in_force and applies_from < in_force:
+        review.append(f"{where}: applied from {applies_from}, before its entry into force {in_force} (retroactive)")
+
+
+def check_act(act: Act) -> tuple[list[str], list[str], list[str]]:
+    """Returns (problems, unknown dates, retroactive applications to review)."""
+    problems, unknown, review = [], [], []
+    v = act.meta.get("validity")
+    name = act.name
+    if not isinstance(v, dict):
+        return [f"{name}: no validity object"], unknown, review
+    for key in ("in_force", "applies_from", "ends"):
+        if key not in v:
+            problems.append(f"{name}: validity.{key} missing")
+    extra = set(v) - {"in_force", "applies_from", "ends", "provisions", "issue", "note"}
+    if extra:
+        problems.append(f"{name}: unknown validity keys {sorted(extra)}")
+    published = check_published(f"{name}: published", act.meta.get("published"), problems)
+    if published is None:
+        unknown.append(f"{name}: published (no record from the gazette's act list)")
+    in_force = check_bound(act, f"{name}: in_force", v.get("in_force", {}), published, None, None, problems)
+    applies = check_bound(act, f"{name}: applies_from", v.get("applies_from", {}), published, in_force, None,
+                          problems)
+    for key, date in (("in_force", in_force), ("applies_from", applies)):
+        if date is None and isinstance(v.get(key), dict) and "unknown" in v[key]:
+            unknown.append(f"{name}: {key}: {v[key]['unknown']}")
+    ends = v.get("ends", {})
+    end = None
+    if isinstance(ends, dict) and "unrepealed" in ends:
+        if not isinstance(ends["unrepealed"], str) or not ends["unrepealed"].strip():
+            problems.append(f"{name}: ends.unrepealed must say which act lists were read, and when")
+    else:
+        end = check_bound(act, f"{name}: ends", ends, published, in_force, None, problems)
+        if end is None and isinstance(ends, dict) and "unknown" in ends:
+            unknown.append(f"{name}: ends: {ends['unknown']}")
+    check_window(name, published, in_force, applies, end, problems, review)
+    for i, p in enumerate(v.get("provisions", [])):
+        where = f"{name}: provisions[{i}]"
+        if not isinstance(p, dict) or not p.get("provisions"):
+            problems.append(f"{where}: needs a non-empty 'provisions' list")
+            continue
+        for provision in p["provisions"]:
+            if not act.has_provision(provision):
+                problems.append(f"{where}: no article for {provision!r} in articles.jsonl")
+        by = p.get("by")
+        if by is not None and not any(a.get("act") == by for a in act.amending):
+            problems.append(f"{where}: amending act {by!r} has no entry in amending_acts.jsonl")
+        p_published = check_published(f"{where}.published", p.get("published"), problems) if by else published
+        if by and p_published is None:
+            unknown.append(f"{where} ({by}): published: "
+                           + (p.get("published", {}).get("unknown", "no record") if isinstance(p.get("published"), dict)
+                              else "no record"))
+        p_in_force = in_force
+        if "in_force" in p:
+            p_in_force = check_bound(act, f"{where}.in_force", p["in_force"], p_published, None, by, problems)
+            if p_in_force is None and "unknown" in p["in_force"]:
+                unknown.append(f"{where} ({by or 'own date'}): in_force: {p['in_force']['unknown']}")
+        elif by:
+            problems.append(f"{where}: an amending act's provisions need 'in_force'")
+        if "applies_from" not in p:
+            problems.append(f"{where}: applies_from missing")
+            continue
+        p_applies = check_bound(act, f"{where}.applies_from", p["applies_from"], p_published, p_in_force, by, problems)
+        if p_applies is None and "unknown" in p["applies_from"]:
+            unknown.append(f"{where} ({by or 'own date'}): applies_from: {p['applies_from']['unknown']}")
+        check_window(f"{where} ({by or 'own date'})", p_published, p_in_force, p_applies, end, problems, review)
+    return problems, unknown, review
+
+
+def acts(paths: list[str]) -> list[Path]:
+    if paths:
+        return [Path(p).resolve() for p in paths]
+    return sorted(p.parent for p in CORPUS.glob("*/*/meta.json"))
+
+
+def run(folders: list[Path], required: list[str]) -> tuple[list[str], list[str], list[str], int]:
+    problems, unknown, review, checked = [], [], [], 0
+    for folder in folders:
+        act = Act(folder)
+        if act.name in required and "validity" not in act.meta:
+            problems.append(f"{act.name}: no validity (required, MH-358)")
+            continue
+        if "validity" not in act.meta:
+            continue
+        checked += 1
+        p, u, r = check_act(act)
+        problems += p
+        unknown += u
+        review += r
+    return problems, unknown, review, checked
+
+
+def show(bound) -> str:
+    if not isinstance(bound, dict):
+        return "?"
+    if "unrepealed" in bound:
+        return "unrepealed"
+    return bound.get("date", "unknown")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("acts", nargs="*", help="act directories (default: every act in corpus/)")
+    parser.add_argument("--list", action="store_true", help="print the dates of every act with validity")
+    args = parser.parse_args()
+    folders = acts(args.acts)
+    if args.list:
+        for folder in folders:
+            act = Act(folder)
+            v = act.meta.get("validity")
+            if v:
+                print(f"{act.name}: published {act.meta.get('published', {}).get('date', 'unknown')}, in force "
+                      f"{show(v.get('in_force'))}, applied from {show(v.get('applies_from'))}, ends {show(v.get('ends'))}"
+                      + (f", {len(v.get('provisions', []))} provision group(s) with own dates" if v.get("provisions")
+                         else ""))
+        return 0
+    problems, unknown, review, checked = run(folders, [] if args.acts else REQUIRED)
+    for line in unknown:
+        print(f"unknown: {line}")
+    for line in review:
+        print(f"review: {line}")
+    for line in problems:
+        print(f"ERROR {line}")
+    print(f"{checked} acts with validity checked: {len(problems)} problem(s), {len(unknown)} unknown date(s), "
+          f"{len(review)} to review")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

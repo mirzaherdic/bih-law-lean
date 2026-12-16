@@ -21,5 +21,26 @@
     "issue": "22/24",
     "date": "2024-03-08",
     "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-118)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2024-03-16",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 47",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“."
+    },
+    "applies_from": {
+      "date": "2024-03-16",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 47",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the tables of contents of Službeni glasnik Republike Srpske 2013–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-118) list no act amending or repealing this decision; the Agency's page lists the same."
+    },
+    "issue": "MH-358"
   }
 }

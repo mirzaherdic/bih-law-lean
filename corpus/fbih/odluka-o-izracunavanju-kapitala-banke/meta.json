@@ -69,5 +69,25 @@
     "issue": "98/23",
     "date": "2023-12-20",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-322)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2023-12-28",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 150",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\", a primjenjuje se od 30.06.2024. godine."
+    },
+    "applies_from": {
+      "date": "2024-06-30",
+      "evidence": "text",
+      "article": "čl. 150",
+      "words": "a primjenjuje se od 30.06.2024. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2023–2026 (gazette_toc.py --gazette fbih --match 'IZRACUNAVANJU KAPITALA', read 2026-12-15, MH-322; 101, 104, 100 and 97 issues, none left unchecked) list the decision (98/23) and no act amending or repealing it; the Agency's only act titled 'ISPRAVKA' after it is 13/24, applied here."
+    },
+    "note": "The Ispravka 13/24 (16. 2. 2024) corrects čl. 149 st. 6 as a technical error of the published text; read as part of the act as published, it has no date of its own.",
+    "issue": "MH-358"
   }
 }

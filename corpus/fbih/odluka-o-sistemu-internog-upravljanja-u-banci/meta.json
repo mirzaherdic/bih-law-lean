@@ -26,5 +26,56 @@
     "issue": "39/21",
     "date": "2021-05-19",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-321)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2021-05-27",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 90",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavlјivanja u „Službenim novinama Federacije BiH“, a primjenjuje se od 31.12.2021. godine."
+    },
+    "applies_from": {
+      "date": "2021-12-31",
+      "evidence": "text",
+      "article": "čl. 90",
+      "words": "a primjenjuje se od 31.12.2021. godine"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2017–2026 (gazette_toc.py, issuing body Agencija za bankarstvo FBiH, read 2026-12-15, MH-118 and MH-321; issues 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list 35/25 as the only act amending this decision; re-read 2026-12-16 (MH-358): the act lists of Službene novine FBiH 2021–2025 (gazette_toc.py --gazette fbih, titles matched on 'SUPERVIZIJI BANAKA' and 'SISTEMU INTERNOG UPRAVLJANJA'; 2022/004 and 2022/005 not conclusive) list no other act of these titles"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 47",
+          "čl. 49",
+          "čl. 77",
+          "čl. 84"
+        ],
+        "by": "35/25",
+        "published": {
+          "issue": "35/25",
+          "date": "2025-05-14",
+          "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py --gazette fbih --from 2021 --to 2025, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2025-05-22",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“."
+        },
+        "applies_from": {
+          "date": "2025-05-22",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 5",
+          "words": "Ova odluka stupa na snagu osmog dana od dana objave u „Službenim novinama Federacije BiH“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        }
+      }
+    ],
+    "note": "čl. 89 st. 2: banks align their business by 31.12.2021, the day of application.",
+    "issue": "MH-358"
   }
 }

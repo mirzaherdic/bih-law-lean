@@ -36,5 +36,24 @@
     "issue": "50/26",
     "date": "2026-06-05",
     "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-118)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-06-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 35",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“, а примјењује се од 01.07.2026. године."
+    },
+    "applies_from": {
+      "date": "2026-07-01",
+      "evidence": "text",
+      "article": "čl. 35",
+      "words": "а примјењује се од 01.07.2026. године"
+    },
+    "ends": {
+      "unrepealed": "the tables of contents of Službeni glasnik Republike Srpske 2019–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-321; issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list no act amending or repealing this decision; the Agency's page lists the same."
+    },
+    "issue": "MH-358"
   }
 }

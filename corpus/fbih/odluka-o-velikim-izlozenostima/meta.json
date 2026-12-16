@@ -26,5 +26,26 @@
     "issue": "98/25",
     "date": "2025-12-24",
     "source": "act list of Službene novine FBiH on sluzbenilist.ba (gazette_toc.py, MH-322)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2026-01-01",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 27",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    },
+    "applies_from": {
+      "date": "2026-01-01",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 27",
+      "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\".",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2025–2026 (gazette_toc.py --gazette fbih --match 'VELIKIM IZLOZENOSTIMA', read 2026-12-15, MH-322; none left unchecked) list the decision (98/25) and no act amending or repealing it."
+    },
+    "issue": "MH-358"
   }
 }

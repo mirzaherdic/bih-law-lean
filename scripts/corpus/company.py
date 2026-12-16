@@ -649,7 +649,7 @@ def build(key: str, offline: bool) -> None:
     }
     if (folder / "meta.json").exists():   # keep what later stages added (MH-63, MH-259)
         old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
-        for k in ("norms_partial", "published"):
+        for k in ("norms_partial", "published", "validity"):
             if old.get(k):
                 meta[k] = old[k]
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:

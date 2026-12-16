@@ -1,0 +1,170 @@
+"""Tests for validity.py (MH-358): fictional acts in a temporary directory, then the real corpus."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import validity  # noqa: E402
+
+FINAL = "Ova odluka stupa na snagu osmog dana od dana objavljivanja u „Službenim novinama“, a primjenjuje se od 30.06.2026. godine."
+TOC = "act list (test)"
+
+
+def bound(date, article="čl. 3", words=None, evidence="text", **extra):
+    b = {"date": date, "evidence": evidence, "article": article, "words": words or FINAL}
+    b.update(extra)
+    return b
+
+
+def good_validity():
+    in_force = bound("2026-01-08", evidence="reckoned", rule="published_plus_8",
+                     words="Ova odluka stupa na snagu osmog dana od dana objavljivanja")
+    return {
+        "in_force": in_force,
+        "applies_from": bound("2026-06-30", words="a primjenjuje se od 30.06.2026. godine"),
+        "ends": {"unrepealed": "act lists 2025–2026 read 2026-12-16"},
+        "issue": "MH-358",
+    }
+
+
+class Fixture(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.folder = Path(self.tmp.name) / "fbih" / "odluka-test"
+        self.folder.mkdir(parents=True)
+        articles = [{"article": "čl. 1", "paragraphs": ["(1) Banka je dužna …"]},
+                    {"article": "čl. 2", "paragraphs": ["Član 1. primjenjuje se …"]},
+                    {"article": "čl. 3", "heading": "Stupanje na snagu", "paragraphs": [FINAL]}]
+        (self.folder / "articles.jsonl").write_text(
+            "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles), encoding="utf8")
+        amending = [{"act": "5/26", "article": "čl. 2",
+                     "paragraphs": ["(1) Ova odluka stupa na snagu osmog dana od dana objave.",
+                                    "(2) Član 1. ove odluke primjenjuje se od 31.12.2026. godine."]}]
+        (self.folder / "amending_acts.jsonl").write_text(
+            "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in amending), encoding="utf8")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def check(self, v, published="2025-12-31"):
+        meta = {"title": "Odluka", "validity": v}
+        if published:
+            meta["published"] = {"issue": "100/25", "date": published, "source": TOC}
+        (self.folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf8")
+        return validity.check_act(validity.Act(self.folder))
+
+    def test_good(self):
+        problems, unknown, review = self.check(good_validity())
+        self.assertEqual((problems, unknown, review), ([], [], []))
+
+    def test_bad_calendar_day(self):
+        v = good_validity()
+        v["applies_from"]["date"] = "2026-02-30"
+        self.assertIn("not a calendar day", " ".join(self.check(v)[0]))
+
+    def test_reckoning(self):
+        v = good_validity()
+        v["in_force"]["date"] = "2026-01-07"   # publication day plus seven
+        self.assertIn("plus eight", " ".join(self.check(v)[0]))
+
+    def test_reckoning_needs_published(self):
+        problems = self.check(good_validity(), published=None)[0]
+        self.assertIn("no published date is known", " ".join(problems))
+
+    def test_reckoning_needs_eighth_day_words(self):
+        v = good_validity()
+        v["in_force"]["words"] = "a primjenjuje se od 30.06.2026. godine"
+        self.assertIn("do not say 'osmog dana", " ".join(self.check(v)[0]))
+
+    def test_words_must_occur(self):
+        v = good_validity()
+        v["applies_from"]["words"] = "a primjenjuje se od 01.07.2026. godine"
+        self.assertIn("words not in čl. 3", " ".join(self.check(v)[0]))
+
+    def test_words_in_other_article(self):
+        v = good_validity()
+        v["applies_from"]["article"] = "čl. 2"
+        self.assertIn("words not in čl. 2", " ".join(self.check(v)[0]))
+
+    def test_order(self):
+        v = good_validity()
+        v["ends"] = bound("2026-06-30", words="a primjenjuje se od 30.06.2026. godine")
+        self.assertIn("not before its end", " ".join(self.check(v)[0]))
+        v = good_validity()
+        v["in_force"].update(date="2025-12-30", evidence="text")   # before publication (and not reckoned)
+        self.assertIn("before published", " ".join(self.check(v)[0]))
+
+    def test_retroactive_is_review(self):
+        v = good_validity()
+        v["applies_from"] = bound("2025-06-30", words="a primjenjuje se od 30.06.2026. godine")
+        v["applies_from"]["evidence"] = "gazette"
+        v["applies_from"]["source"] = TOC
+        problems, _, review = self.check(v)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(review), 1)
+        self.assertIn("retroactive", review[0])
+
+    def test_unknown_needs_reason(self):
+        v = good_validity()
+        v["applies_from"] = {"unknown": "no day named"}
+        self.assertIn("decided_by", " ".join(self.check(v)[0]))
+        v["applies_from"]["decided_by"] = "the Agency"
+        problems, unknown, _ = self.check(v)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(unknown), 1)
+
+    def test_from_in_force(self):
+        v = good_validity()
+        v["applies_from"] = dict(v["in_force"], rule="from_in_force")
+        self.assertEqual(self.check(v)[0], [])
+        v["applies_from"]["date"] = "2026-01-09"
+        self.assertIn("from_in_force", " ".join(self.check(v)[0]))
+
+    def amended(self, **over):
+        v = good_validity()
+        group = {"provisions": ["čl. 1 st. 1"], "by": "5/26",
+                 "published": {"issue": "5/26", "date": "2026-01-20", "source": TOC},
+                 "in_force": {"date": "2026-01-28", "evidence": "reckoned", "rule": "published_plus_8",
+                              "article": "čl. 2", "words": "Ova odluka stupa na snagu osmog dana od dana objave."},
+                 "applies_from": {"date": "2026-12-31", "evidence": "text", "article": "čl. 2",
+                                  "words": "Član 1. ove odluke primjenjuje se od 31.12.2026. godine."}}
+        group.update(over)
+        v["provisions"] = [group]
+        return v
+
+    def test_amending_act(self):
+        self.assertEqual(self.check(self.amended())[0], [])
+
+    def test_amending_act_words_checked_there(self):
+        v = self.amended(applies_from={"date": "2026-12-31", "evidence": "text", "article": "čl. 3",
+                                       "words": "a primjenjuje se od 30.06.2026. godine"})
+        self.assertIn("no article 'čl. 3' in amending_acts.jsonl", " ".join(self.check(v)[0]))
+
+    def test_amending_act_must_be_recorded(self):
+        self.assertIn("no entry in amending_acts.jsonl", " ".join(self.check(self.amended(by="6/26"))[0]))
+
+    def test_provision_must_exist(self):
+        self.assertIn("no article for 'čl. 9'", " ".join(self.check(self.amended(provisions=["čl. 9"]))[0]))
+
+    def test_required(self):
+        (self.folder / "meta.json").write_text(json.dumps({"title": "Odluka"}), encoding="utf8")
+        act = validity.Act(self.folder)
+        problems, *_ = validity.run([self.folder], [act.name])
+        self.assertIn("no validity (required", " ".join(problems))
+
+
+class Corpus(unittest.TestCase):
+    def test_corpus(self):
+        problems, _, _, checked = validity.run(validity.acts([]), validity.REQUIRED)
+        self.assertEqual(problems, [])
+        self.assertGreaterEqual(checked, len(validity.REQUIRED))
+
+    def test_required_exist(self):
+        for name in validity.REQUIRED:
+            self.assertTrue((validity.CORPUS / name / "meta.json").exists(), name)
+
+
+if __name__ == "__main__":
+    unittest.main()

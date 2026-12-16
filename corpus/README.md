@@ -11,6 +11,7 @@ corpus/
     meta.json                     title, jurisdiction, rank, gazette refs, source URL(s), fetched_at, consolidated: bool
     articles.jsonl                one {"article": "čl. 12", "part": "DIO …", "section": "1. …", "heading": "(…)", "paragraphs": ["(1) …", "(2) …"]} per line
     norms.jsonl                   extracted norms (docs/method.md stage 2)
+    amending_acts.jsonl           final articles of the amending acts, verbatim, for the validity dates (MH-358)
     raw/                          downloaded originals (git-ignored)
 ```
 
@@ -295,3 +296,58 @@ Review records go in `coverage.jsonl` next to `norms.jsonl`, one per line, only 
 
 A session that extracts norms runs the report on its acts and leaves no `unread` unit and no `ambiguous` unit without a
 norm or a record. Acts extracted before MH-345 are remediated gradually (`documentation/coverage/`).
+
+## Validity dates (MH-358)
+
+`meta.json` `validity` says when an act governs, in the four dates of `BihLaw/Temporal.lean` (`docs/method.md`, "Temporal
+scope"): `published` is the top-level `published` record (the gazette's act list); `in_force` ('stupa na snagu'),
+`applies_from` ('a primjenjuje se od …') and `ends` are in `validity`. Only `applies_from` and `ends` decide whether a norm
+governs on a day; `in_force` is kept for the reader. The banking and AML bylaws carry it (19 acts, `REQUIRED` in
+`scripts/corpus/validity.py`); other acts may follow.
+
+```json
+"validity": {
+  "in_force": {"date": "2026-01-08", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 37",
+               "words": "Ova odluka stupa na snagu osmog dana od dana objavljivanja u …"},
+  "applies_from": {"date": "2026-06-30", "evidence": "text", "article": "čl. 37",
+                   "words": "a primjenjuje se od 30.06.2026. godine"},
+  "ends": {"unrepealed": "which act lists were read, when, and which issues were not conclusive"},
+  "provisions": [{"provisions": ["čl. 5", "čl. 16"], "by": "70/26",
+                  "published": {"issue": "70/26", "date": "2026-07-28", "source": "…"},
+                  "in_force": {…}, "applies_from": {"date": "2026-12-31", "evidence": "text", "article": "čl. 11", "words": "…"}}],
+  "note": "…", "issue": "MH-358"
+}
+```
+
+- A date is known, `{date, evidence, article, words}`, or unknown, `{"unknown": why, "decided_by": where it would be
+  found}`; never guessed. `evidence` is `text` (the act's words give the day), `reckoned` (a `rule` counts it:
+  `published_plus_8` for 'osmog dana od dana objavljivanja', the day of publication not counted, and only from a
+  `published` date of the gazette's act list; `from_in_force` where the act names no other day of application) or
+  `gazette` (an act list gives it, with `source`). `words` are copied verbatim from `article`: of `articles.jsonl`, or, in a
+  `provisions` group with `by`, of that amending act's entry in `amending_acts.jsonl`.
+- `ends` is `{"unrepealed": check}` while no repealing act was found (the history as read, not a guarantee), or a date
+  with evidence, or unknown.
+- `provisions` lists provisions whose dates differ from the act's: the articles an amending act changed (`by`, with its
+  own `published`, `in_force` and `applies_from`; the current wording of an article listed under several amending acts is
+  the latest one's), or an article with its own day of application. A day in an article's conditions ('izloženosti
+  restrukturirane nakon 01.01.2018.') is scope, not validity, and a deadline to align ('dužna je uskladiti … do') is not a
+  day of application.
+- `amending_acts.jsonl`: one line per amending act, `{"act": "70/26", "title", "number", "article": "čl. 11",
+  "paragraphs": […], "source", "issue"}`, its final article as printed (from a transcription in
+  `scripts/corpus/banking_bylaws.py` or the Agency's PDF text layer, named in `source`).
+
+`python3 scripts/corpus/validity.py` (run by CI; `--list` prints the dates) checks that every known date is a calendar
+day, that the words occur in the article named, that reckoned dates follow their rule, that published ≤ in force and
+applies_from < ends, and that each provision exists; it lists application before entry into force (retroactive) for
+review, and every unknown date.
+
+Dates that stay unknown (MH-358):
+
+- RS Одлука о израчунавању капитала банака (6/24) `applies_from`: čl. 149 names no day of application, though st. 3 and
+  st. 5 speak of its start and st. 2 and st. 4 point to 30.06.2024 (the FBiH decision 98/23 says 30.06.2024 expressly).
+- RS Одлука о великим изложеностима (106/25) `applies_from`: čl. 22 st. 1 ties application to 'примјена члана 292а.
+  Закона о банкама Републике Српске', which sets a nine-month alignment period from the amending law 45/25's entry into
+  force, not a day; the publication day of 45/25 is not on record from the act list.
+- The replaced decisions named in the final articles (e.g. FBiH 44/19, 37/20, 35/25 on credit risk) are not in `corpus/`;
+  their dates are unknown and are not recorded here.
+

@@ -865,6 +865,8 @@ def main() -> int:
             meta["norms_partial"] = old["norms_partial"]
         if old.get("published"):   # first publication date, read by scripts/lint (MH-259)
             meta["published"] = old["published"]
+        if old.get("validity"):   # structured validity dates, checked by validity.py (MH-358)
+            meta["validity"] = old["validity"]
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:

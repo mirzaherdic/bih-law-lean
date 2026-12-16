@@ -39,5 +39,122 @@
     "issue": "62/21",
     "date": "2021-07-05",
     "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py, MH-321)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2021-07-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 86",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”."
+    },
+    "applies_from": {
+      "date": "2021-07-13",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 86",
+      "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the tables of contents of Službeni glasnik Republike Srpske 2019–2026 (gazette_toc.py --gazette rs, issuing body Агенција за банкарство Републике Српске, read 2026-12-15, MH-321; issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 list no act and were not conclusive) list 26/22, 35/23 and 106/25 as the only acts amending this decision; the Agency's page lists the same; re-read 2026-12-16 (MH-358): the tables of contents of Službeni glasnik Republike Srpske 2022–2026 (gazette_toc.py --gazette rs, titles matched on the decisions on governance, capital, large exposures, persons in a special relationship and licences; issues 2022/116, 2024/074 and 2024/104 not conclusive) list no later decision of the same title and no act repealing it"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 2",
+          "čl. 49"
+        ],
+        "by": "26/22",
+        "published": {
+          "issue": "26/22",
+          "date": "2022-03-28",
+          "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2022-04-05",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”."
+        },
+        "applies_from": {
+          "date": "2022-04-05",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        }
+      },
+      {
+        "provisions": [
+          "čl. 22a",
+          "čl. 82"
+        ],
+        "by": "35/23",
+        "published": {
+          "issue": "35/23",
+          "date": "2023-04-13",
+          "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2023-04-21",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 3",
+          "words": "Ова одлука ступа на снагу осмог дана од објављивања у „Службеном гласнику Републике Српске“."
+        },
+        "applies_from": {
+          "date": "2023-04-21",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 3",
+          "words": "Ова одлука ступа на снагу осмог дана од објављивања у „Службеном гласнику Републике Српске“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        }
+      },
+      {
+        "provisions": [
+          "čl. 2",
+          "čl. 5",
+          "čl. 10",
+          "čl. 12",
+          "čl. 28",
+          "čl. 35",
+          "čl. 39",
+          "čl. 43",
+          "čl. 44",
+          "čl. 47",
+          "čl. 50",
+          "čl. 61",
+          "čl. 67",
+          "čl. 81"
+        ],
+        "by": "106/25",
+        "published": {
+          "issue": "106/25",
+          "date": "2025-12-05",
+          "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2022 --to 2026, read 2026-12-16, MH-358)"
+        },
+        "in_force": {
+          "date": "2025-12-13",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 16",
+          "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”."
+        },
+        "applies_from": {
+          "date": "2025-12-13",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 16",
+          "words": "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске”.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        }
+      }
+    ],
+    "note": "čl. 86 st. 3: banks align their business by 31.12.2021 (a deadline, not a day of application).",
+    "issue": "MH-358"
   }
 }
