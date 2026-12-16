@@ -1,0 +1,969 @@
+[
+ {
+  "op": "replace",
+  "by": "19/07 čl. 1",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "old": "na prijedlog Odjeljenja donosi gradonačelnik",
+  "new": "donosi šef Odjeljenja"
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 1",
+  "article": "čl. 10",
+  "paragraph": 4,
+  "old": "gradonačelnik",
+  "new": "Vlada Brčko distrikta BiH (u daljnjem tekstu: Vlada)"
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 2",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "gradonačelnik",
+  "new": "šef Odjeljenja"
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 3",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "gradonačelnik",
+  "new": "Vlada"
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 4",
+  "article": "čl. 53",
+  "old": ", na prijedlog Odjeljenja,",
+  "new": ",",
+  "words": []
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 4",
+  "article": "čl. 53",
+  "old": "Gradonačelnik",
+  "new": "Šef Odjeljenja, odnosno Vlada na prijedlog Odjeljenja,",
+  "words": [
+   "šef Odjeljenja, odnosno Vlada na prijedlog Odjeljenja,"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 1",
+  "article": "čl. 6",
+  "expect": "(1) Predškolsku ustanovu u skladu",
+  "paragraphs": [
+   "(1) Predškolsku ustanovu mogu osnovati domaća i strana fizička i pravna lica u skladu sa ovim zakonom.",
+   "(2) Predškolska ustanova, koju osniva Distrikt, ima status javne ustanove i finansira se iz budžeta Distrikta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 1",
+  "article": "čl. 6",
+  "field": "heading",
+  "old": "(Osnivač predškolske ustanove)",
+  "new": "(Osnivanje predškolske ustanove)"
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 2",
+  "article": "čl. 8",
+  "expect": "(1) Prije donošenja akta",
+  "paragraphs": [
+   "(1) Predškolska ustanova može se osnovati kao javna i kao privatna predškolska ustanova.",
+   "(2) Predškolska ustanova, koja se osniva kao javna ustanova, osniva se odlukom koju donosi Skupština Distrikta u skladu sa ovim zakonom.",
+   "(3) Prije donošenja odluke iz stava 2 ovog člana, Odjeljenje izrađuje elaborat o društveno-ekonomskoj opravdanosti osnivanja predškolske ustanove.",
+   "(4) Vlada Distrikta daje saglasnost na elaborat iz stava 3 ovog člana."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 2",
+  "article": "čl. 8",
+  "field": "heading",
+  "old": "(Akt o osnivanju)",
+  "new": "(Osnivanje predškolske ustanove)"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "\nh) druge obaveze osnivača.",
+  "new": "\nh) vrstu obrazovanja;\ni) druge obaveze osnivača.",
+  "words": [
+   "h) vrstu obrazovanja;"
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 4",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "expect": "(2) Propise iz stava 1"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 4",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "old": "(3) Privatna",
+  "new": "(2) Privatna",
+  "words": []
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "39/08 čl. 4",
+  "article": "čl. 10",
+  "paragraph": 3,
+  "expect": "(4) Pedagoške standarde",
+  "text": "(3) Pedagoške standarde i normative na prijedlog Odjeljenja donosi Vlada Brčko distrikta BiH (u daljnjem tekstu: Vlada)."
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 5",
+  "article": "čl. 12",
+  "old": "Pedagoškog savjeta",
+  "new": "Pedagoške institucije",
+  "words": [
+   "institucija"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 6",
+  "article": "čl. 13",
+  "after": 1,
+  "text": "(2) Nadzor nad javnošću rada predškolske ustanove ostvaruje se u skladu sa podzakonskim aktima."
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "old": "(2) Predškolska ustanova ima svoj pečat.",
+  "new": "(3) Predškolska ustanova ima svoj pečat.",
+  "words": []
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "39/08 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "expect": "(3) Bliži opis",
+  "text": "(4) Izrada i upotreba pečata obavlja se u skladu sa Zakonom o pečatu Brčko distrikta Bosne i Hercegovine i pravilima predškolske ustanove."
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 7",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "će izdati akt o prestanku rada predškolske ustanove",
+  "new": "predlaže osnivaču da donese odluku o prestanku rada predškolske ustanove"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "39/08 čl. 7",
+  "article": "čl. 18",
+  "paragraph": 2,
+  "expect": "(2) Aktom o prestanku",
+  "text": "(2) Ako osnivač predškolske ustanove u roku od tri mjeseca od dana dostavljanja prijedloga iz stava 1 ovog člana ne donese odluku o prestanku rada predškolske ustanove, smatra se da je osnivač saglasan s prijedlogom odluke o prestanku rada predškolske ustanove i provodi se postupak brisanja predškolske ustanove iz registra."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 7",
+  "article": "čl. 18",
+  "after": 2,
+  "text": "(3) Odlukom o prestanku rada predškolske ustanove, određuje se rok prestanka rada predškolske ustanove, koji ne može biti kraći od vremena potrebnog za završetak tekuće školske godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 7",
+  "article": "čl. 18",
+  "after": 3,
+  "text": "(4) Odluka o prestanku rada predškolske ustanove objavljuje se u Službenom glasniku Brčko distrikta BiH."
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "djeca s umanjenim psihofizičkim sposobnostima",
+  "new": "djeca s posebnim potrebama"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 9",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "za djecu s lakšim poteškoćama u psihomotornom razvoju",
+  "new": "za djecu sa posebnim potrebama"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "39/08 čl. 10",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "expect": "(1) Realizaciju programa",
+  "text": "(1) Realizaciju programa u predškolskim ustanovama obavljaju odgajatelji i stručni saradnici sa završenom visokom stručnom spremom, zanimanja psihologa, pedagoga, pedagoga-psihologa, ljekara, socijalnog radnika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 10",
+  "article": "čl. 27",
+  "after": 2,
+  "text": "(3) U slučaju deficita kadrova, realizacija programa njege i zaštite može se povjeriti odgajatelju sa nižim stepenom stručne spreme u skladu sa podzakonskim aktom koji donosi šef Odjeljenja na prijedlog Pedagoške institucije."
+ },
+ {
+  "op": "insert_article",
+  "by": "39/08 čl. 11",
+  "after": "čl. 27",
+  "article": {
+   "article": "čl. 27a",
+   "heading": "(Zasnivanje radnog odnosa)",
+   "paragraphs": [
+    "U pogledu uslova, načina i postupka zapošljavanja u javnim predškolskim ustanovama u Distriktu analogno se primjenjuju odredbe dijela sedam Zakona o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 12",
+  "article": "čl. 28",
+  "paragraph": 3,
+  "old": "regulišu se aktima gradonačelnika",
+  "new": "uređuju se pravilnikom koji donosi šef Odjeljenja"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 12",
+  "article": "čl. 28",
+  "paragraph": 4,
+  "expect": "(4) Gradonačelnik će"
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 13",
+  "article": "čl. 31",
+  "expect": "(1) Odgojitelj i stručni saradnik",
+  "paragraphs": [
+   "(1) Odjeljenje je dužno prije početka školske godine za sve zaposlenike u predškolskim ustanovama organizovati sistematski ljekarski pregled za tekuću školsku godinu.",
+   "(2) Troškove pregleda snosi Odjeljenje.",
+   "(3) U predškolskoj ustanovi ne može raditi lice koje boluje od zarazne, duševne ili socijalne bolesti, kao što je alkoholizam, narkomanija ili sociopatsko ponašanje.",
+   "(4) Kada komisija utvrdi da postoje indicije da je licu iz stava 1 ovoga člana narušeno psihičko ili fizičko zdravlje u mjeri koja bitno smanjuje njegovu radnu sposobnost, donosi odluku o upućivanju na vanredni ljekarski pregled.",
+   "(5) Komisiju iz stava 4 ovog člana imenuje šef Odjeljenja, koju čine psiholog, pedagog i direktor predškolske ustanove.",
+   "(6) Nakon stručnog nalaza zdravstvene ustanove, Odjeljenje odlučuje o daljnjem angažovanju zaposlenika u skladu sa zakonom.",
+   "(7) Odluku o upućivanju lica iz stava 1 ovog člana na vanredni ljekarski pregled može donijeti upravni odbor na prijedlog direktora predškolske ustanove.",
+   "(8) Licu iz stava 7 ovog člana, koje odbije izvršenje odluke upravnog odbora o upućivanju na ljekarski pregled, prestaje radni odnos."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 14",
+  "article": "čl. 35",
+  "expect": "(1) Organ upravljanja",
+  "paragraphs": [
+   "(1) Upravni odbor predškolske ustanove (u daljnjem tekstu: upravni odbor) je organ upravljanja u predškolskoj ustanovi.",
+   "(2) Članove upravnog odbora predškolske ustanove koju osniva Distrikt imenuje gradonačelnik.",
+   "(3) Članove upravnog odbora privatne predškolske ustanove imenuje osnivač.",
+   "(4) Upravni odbor sastoji se od pet članova.",
+   "(5) Članovi upravnog odbora biraju se iz reda:\na) osoblja predškolske ustanove;\nb) osnivača;\nc) roditelja.",
+   "(6) Članovi upravnog odbora biraju se u skladu s propisanom procedurom, a na principu ravnopravne zastupljenosti predstavnika navedenih struktura.",
+   "(7) Sastav upravnog odbora odražava nacionalnu strukturu stanovništva Distrikta, roditelja i osoblja predškolske ustanove.",
+   "(8) Za člana upravnog odbora iz reda osoblja predškolske ustanove i roditelja može biti imenovano lice koje ima najmanje srednju stručnu spremu.",
+   "(9) Za člana upravnog odbora na prijedlog osnivača može biti imenovano lice koje ima najmanje višu stručnu spremu.",
+   "(10) Članovi upravnog odbora ne mogu biti članovi upravnih i drugih odbora političkih organizacija niti biti izabrani dužnosnici i nosioci političkih funkcija.",
+   "(11) Lice može biti član samo jednog upravnog odbora.",
+   "(12) Dužnost člana upravnog odbora vrši se uz naknadu putnih troškova i prisutnosti na sjednicama upravnog odbora.",
+   "(13) Način obračuna navedenih troškova uređuje se odlukom, koju donosi gradonačelnik na prijedlog šefa Odjeljenja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 14",
+  "article": "čl. 35",
+  "field": "heading",
+  "old": "(Upravni odbor )",
+  "new": "(Upravni odbor)"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 15",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\ne) provodi postupak izbora kandidata za direktora i osoblje u predškolskoj ustanovi po internom konkursu, odnosno javnom konkursu i donosi odluku o izboru kandidata;\nf) nadzire rad direktora;\ng) donosi poslovnik o radu;\nh) donosi pravila o postupku rada upravnog odbora za izbor direktora i osoblja u predškolskoj ustanovi;\ni) obavlja",
+  "new": "\ne) donosi poslovnik o radu;\nf) obavlja",
+  "words": []
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 15",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "expect": "(2) Kandidat koji"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 15",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "expect": "(3) Apelaciona komisija"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 15",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "expect": "(4) Sva pitanja"
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 16",
+  "article": "čl. 38",
+  "expect": "(1) Predškolskom ustanovom",
+  "paragraphs": [
+   "(1) Predškolskom ustanovom rukovodi direktor.",
+   "(2) Direktora javne predškolske ustanove imenuje gradonačelnik na prijedlog Odbora za zapošljavanje u obrazovnim institucijama, na period od četiri godine, a može ga razriješiti dužnosti i prije isteka mandata, na prijedlog upravnog odbora ili na vlastiti zahtjev.",
+   "(3) Ukoliko direktor nije u mogućnosti da obavlja svoje dužnosti zamjenjuje ga lice koje on ovlasti, u skladu sa organizacionim planom.",
+   "(4) Nakon isteka mandata ili prestanka dužnosti, direktor javne predškolske ustanove ima pravo da se vrati na radno mjesto sa kojeg je imenovan na mjesto direktora.",
+   "(5) Za radno mjesto, upražnjeno imenovanjem direktora javne predškolske ustanove, raspisuje se javni konkurs na određeno vrijeme u trajanju od četiri godine.",
+   "(6) Direktora privatne predškolske ustanove imenuje osnivač."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 16",
+  "article": "čl. 38",
+  "field": "heading",
+  "old": "(Imenovanje )",
+  "new": "(Imenovanje direktora)"
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 17",
+  "article": "čl. 39",
+  "expect": "Za direktora predškolske ustanove",
+  "paragraphs": [
+   "Za direktora predškolske ustanove može biti imenovano lice koje, pored općih uslova, ima visoku stručnu spremu u oblasti predškolskog odgoja, pedagogije, pedagogije-psihologije, specijalne pedagogije ili psihologije i najmanje pet godina radnog iskustva u struci."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 18",
+  "article": "čl. 40",
+  "paragraph": 1,
+  "old": "Pedagoškom savjetu koji",
+  "new": "Pedagoškoj instituciji koja"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 18",
+  "article": "čl. 40",
+  "paragraph": 1,
+  "old": "učestvuje u ocjenjivanju njihovog rada",
+  "new": "ocjenjuje njihov rad"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "39/08 čl. 19",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "expect": "(2) Inicijativu za pokretanje"
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 19",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "old": "(3) Direktora privatne",
+  "new": "(2) Direktora privatne",
+  "words": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 20",
+  "article": "čl. 47",
+  "after": 2,
+  "text": "(3) Uslovi za primanje i raspolaganje finansijskim sredstvima iz stavova 1 i 2 ovog člana, za predškolske ustanove koje je osnovao Distrikt, detaljnije se utvrđuju podzakonskim aktom koji donosi šef Odjeljenja."
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 21",
+  "article": "čl. 49",
+  "expect": "Nadzor nad zakonitošću",
+  "paragraphs": [
+   "Nadzor nad zakonitošću rada predškolskih ustanova vrši se u skladu sa odredbama Zakona o obrazovanju u osnovnim i srednjim školama u Brčko distriktu BiH."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 22",
+  "article": "čl. 50",
+  "paragraph": 2,
+  "old": "Pedagoški savjet",
+  "new": "Pedagoška institucija"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "39/08 čl. 22",
+  "article": "čl. 50",
+  "after": 2,
+  "text": "(3) Vršenje stručno-pedagoškog nadzora bliže se uređuje podzakonskim aktom koji, na prijedlog Pedagoške institucije, donosi šef Odjeljenja."
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 23",
+  "article": "čl. 53",
+  "expect": "Šef Odjeljenja, odnosno Vlada",
+  "paragraphs": [
+   "(1) Nadležni organi i lica dužni su u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti sve podzakonske akte predviđene ovim zakonom.",
+   "(2) Do donošenja podzakonskih akata iz stava 1 ovoga člana primjenjuju se podzakonski akti koji su na snazi na dan stupanja na snagu ovog zakona, ukoliko nisu u suprotnosti sa odredbama ovog zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 23",
+  "article": "čl. 53",
+  "field": "heading",
+  "old": "(Podzakonski akti i način donošenja)",
+  "new": "(Podzakonski akti)"
+ },
+ {
+  "op": "replace_article",
+  "by": "39/08 čl. 24",
+  "article": "čl. 54",
+  "expect": "(1) Zatečeni odgojitelji",
+  "paragraphs": [
+   "(1) Zatečeni odgajatelj i stručni saradnik koji ima dvadeset i više godina staža u predškolskim ustanovama na dan donošenja ovog zakona može obavljati posao do odlaska u penziju.",
+   "(2) Zatečeni odgajatelj i stručni saradnik koji stupanjem na snagu ovog zakona ima manje od dvadeset godina staža u predškolskim ustanovama dužan je steći stručnu spremu propisanu organizacionim planom, da bi zadržao status, u roku od pet godina od dana donošenja ovoga zakona.",
+   "(3) Licu iz stava 1 ovog člana prestaje radni odnos po sili zakona, ukoliko ne stekne potrebnu stručnu spremu u roku iz stava 2 ovog člana.",
+   "(4) Licu iz stava 1 ovog člana koje nema položen stručni ispit propisan organizacionim planom, kao poseban uslov za njegovo radno mjesto, prestaje radni odnos po sili zakona ukoliko ne položi stručni ispit u roku od godinu dana od dana stupanja na snagu ovoga zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "39/08 čl. 24",
+  "article": "čl. 54",
+  "field": "heading",
+  "old": "(Status zatečenih odgojitelja)",
+  "new": "(Status zatečenih odgajatelja i stručnih saradnika)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/10 čl. 1",
+  "article": "čl. 24",
+  "after": 1,
+  "text": "(2) Dijete iz stava 1 ovoga člana je dijete čiji je status određen u skladu s Pravilnikom o smetnjama u razvoju koji donosi šef Odjeljenja za zdravstvo i ostale usluge (u daljnjem tekstu: Odjeljenje za zdravstvo) kao i nadareno dijete."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/10 čl. 1",
+  "article": "čl. 24",
+  "after": 2,
+  "text": "(3) Nadareno dijete je dijete koje ima određene sposobnosti za razne vrste umjetnosti ili sporta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/10 čl. 1",
+  "article": "čl. 24",
+  "after": 3,
+  "text": "(4) Za svako dijete iz stava 2 ovoga člana predškolska ustanova je dužna da pokrene proceduru izrade individualnog obrazovnog plana prilikom upisa u predškolsku ustanovu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/10 čl. 1",
+  "article": "čl. 24",
+  "after": 4,
+  "text": "(5) Rok za izradu prvog individualnog obrazovnog plana je najkasnije tri mjeseca od pokretanja procedure iz stava 4 ovoga člana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/10 čl. 1",
+  "article": "čl. 24",
+  "after": 5,
+  "text": "(6) Individualni obrazovni plan se izrađuje u skladu s pravilnikom koji donosi šef Odjeljenja nakon pribavljenog mišljenja Odjeljenja za zdravstvo."
+ },
+ {
+  "op": "replace_article",
+  "by": "21/10 čl. 2",
+  "article": "čl. 25",
+  "expect": "(1) Program pripreme",
+  "paragraphs": [
+   "(1) U godini pred polazak u osnovnu školu, predškolski odgoj i obrazovanje obavezno je za svu djecu predškolskog uzrasta.",
+   "(2) Predškolski odgoj i obrazovanje je planirana aktivnost koja traje najmanje 150 sati, a može se organizovati jednom ili nekoliko puta u sedmici u najdužem dnevnom trajanju od tri sata, u skladu sa potrebama i interesima porodice i djeteta.",
+   "(3) Predškolski odgoj i obrazovanje iz stava 2 ovoga člana realizuje se u školi i predškolskoj ustanovi.",
+   "(4) Predškolski odgoj i obrazovanje iz stava 2 ovoga člana finansira Odjeljenje.",
+   "(5) Predškolska ustanova je obavezna svakom djetetu koje je pohađalo predškolski odgoj i obrazovanje izdati potvrdu."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "21/10 čl. 2",
+  "article": "čl. 25",
+  "field": "heading",
+  "old": "(Program pripreme djece za školu)",
+  "new": "(Vrijeme obaveznog uključivanja djece u predškolsko obrazovanje)"
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 3",
+  "after": "čl. 31",
+  "article": {
+   "article": "čl. 31a",
+   "heading": "(Dužnost sufinansiranja)",
+   "paragraphs": [
+    "Odjeljenje za zdravstvo dužno je sufinansirati:\na) preventivne programe i programe zaštite i unapređenja zdravlja djece;\nb) potrošni materijal za jaslice;\nc) profesionalno usavršavanje zdravstvenih djelatnika i specijalnih pedagoga;\nd) pregled djece pred upis u predškolsku ustanovu."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 4",
+  "after": "čl. 33",
+  "article": {
+   "article": "čl. 33a",
+   "heading": "(Zamjena odsutnog odgajatelja i stručnog saradnika)",
+   "paragraphs": [
+    "(1) Zbog potrebnog kontinuiteta odgojno-obrazovnog procesa, u slučaju privremene spriječenosti za rad, plaćenog i neplaćenog odsustva, odgajatelj i stručni saradnik zamjenjuje drugog odgajatelja i stručnog saradnika.",
+    "(2) Osnovna plata zaposlenog koji radi na zamjeni zaposlenika iz stava 1 ovoga člana uvećava se u skladu sa brojem sati.",
+    "(3) Cijena sata iz stava 2 ovoga člana određuje se podzakonskim aktom koji donosi Vlada Distrikta, na prijedlog šefa Odjeljenja.",
+    "(4) Zamjena odsutnog odgajatelja i stručnog saradnika iz stava 1 ovoga člana, može trajati najduže do tri mjeseca."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "21/10 čl. 5",
+  "article": "čl. 39",
+  "expect": "Za direktora predškolske ustanove",
+  "paragraphs": [
+   "Za direktora predškolske ustanove može biti imenovana osoba koja pored općih uslova ispunjava i sljedeće posebne uslove:\na) visoka stručna sprema u oblasti predškolskog odgoja, pedagogije, specijalne pedagogije, psihologije ili pedagogije-psihologije;\nb) najmanje pet godina radnog iskustva u struci nakon sticanja visoke stručne spreme;\nc) izražene organizacione sposobnosti."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 6",
+  "after": "čl. 51",
+  "article": {
+   "article": "čl. 51a",
+   "heading": "(Novčana kazna od 2.000 KM do 10.000 KM)",
+   "paragraphs": [
+    "(1) Novčanom kaznom od 2.000 KM do 10.000 KM bit će kažnjena za prekršaj predškolska ustanova ako:\na) započne sa radom prije donošenja Rješenja o odobrenju za obavljanje djelatnosti predškolskog odgoja i obrazovanja (član 11);\nb) nastavi obavljati djelatnost suprotno članu 17 tački c ovoga zakona.",
+    "(2) Za prekršaj iz stava 1 ovoga člana bit će kažnjeno i odgovorno lice u predškolskoj ustanovi novčanom kaznom od 500 KM do 3.000 KM.",
+    "(3) Za prekršaj iz stava 1 ovoga člana uz novčanu kaznu može se izreći i zaštitna mjera zabrane obavljanja djelatnosti predškolskoj ustanovi.",
+    "(4) Za prekršaj iz stava 1 ovoga člana uz novčanu kaznu iz stava 2 ovoga člana može se izreći i zaštitna mjera zabrane obavljanja dužnosti odgovornom licu u predškolskoj ustanovi."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 6",
+  "after": "čl. 51a",
+  "article": {
+   "article": "čl. 51b",
+   "heading": "(Novčana kazna od 1.000 KM do 5.000 KM)",
+   "paragraphs": [
+    "(1) Novčanom kaznom od 1.000 KM do 5.000 KM bit će kažnjena za prekršaj predškolska ustanova ako:\na) ne dostavi u roku godišnji program rada (član 15 stav 4);\nb) ne dostavi u roku izvještaj o radu (član 16);\nc) zaposli lice neodgovarajuće stručne spreme za realizaciju programa u predškolskim ustanovama (član 27 stav 1);\nd) zaposli lice suprotno članu 27a ovoga zakona:\ne) ne osigura zdravstveni pregled zaposlenika (član 31 stav 1);\nf) zaposli lice suprotno članu 31 stavovi 2 i 3 ovoga zakona.",
+    "(2) Za prekršaj iz stava 1 ovoga člana bit će kažnjeno i odgovorno lice u predškolskoj ustanovi novčanom kaznom od 500 KM do 2.000 KM."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 6",
+  "after": "čl. 51b",
+  "article": {
+   "article": "čl. 51c",
+   "heading": "(Novčana kazna od 1.000 KM do 3.000 KM)",
+   "paragraphs": [
+    "(1) Novčanom kaznom od 1.000 KM do 3.000 KM bit će kažnjena za prekršaj predškolska ustanova ako upiše dijete bez uvjerenja o zdravstvenoj sposobnosti.",
+    "(2) Za prekršaj iz stava 1 ovoga člana bit će kažnjeno i odgovorno lice u predškolskoj ustanovi novčanom kaznom od 300 KM do 1.500 KM."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "21/10 čl. 6",
+  "after": "čl. 51c",
+  "article": {
+   "article": "čl. 51d",
+   "heading": "(Novčana kazna od 500 do 1.500,00 KM)",
+   "paragraphs": [
+    "Novčanom kaznom od 500,00 do 1.500,00 KM kaznit će se za prekršaj roditelj odnosno, staratelj koji svom djetetu, koje nije pohađalo predškolsku ustanovu, ne obezbijedi redovno pohađanje pripreme za školu u godini pred polazak u školu."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "21/10 čl. 6",
+  "article": "čl. 51a",
+  "through": "čl. 51d",
+  "field": "part",
+  "text": "DIO DRUGI – PREDŠKOLSKE USTANOVE / GLAVA Va – KAZNENE ODREDBE"
+ },
+ {
+  "op": "replace",
+  "by": "48/16 čl. 1",
+  "article": "čl. 27a",
+  "paragraph": 1,
+  "old": "Bosne i Hercegovine.",
+  "new": "Bosne i Hercegovine, osim u izuzetnim slučajevima, propisanim ovim zakonom",
+  "words": [
+   "osim u izuzetnim slučajevima, propisanim ovim zakonom"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "48/16 čl. 2",
+  "after": "čl. 33a",
+  "article": {
+   "article": "čl. 33b",
+   "paragraphs": [
+    "Izuzetno od člana 33a, na radno mjesto odgajatelja, stručnog saradnika i kuhara može se angažovati lice, zaključivanjem ugovora o obavljanju privremenih i povremenih poslova."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "48/16 čl. 2",
+  "after": "čl. 33b",
+  "article": {
+   "article": "čl. 33c",
+   "paragraphs": [
+    "(1) Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova vrši se na osnovu saglasnosti Vlade Brčko distrikta BiH, u slučaju:\na) zamjene odsutnog odgajatelja, stručnog saradnika i kuhara,\nb) nedostatka, odnosno upražnjenih pozicija odgajatelja, stručnog saradnika i kuhara.",
+    "(2) Angažovanje lica po osnovu ugovora o obavljanju privremenih i povremenih poslova može trajati do popunjavanja pozicije putem javnog konkursa, koji je nadležno Odjeljenje dužno raspisati u roku od 3 (tri) mjeseca od momenta nastanka potrebe za kadrovima."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "48/16 čl. 2",
+  "after": "čl. 33c",
+  "article": {
+   "article": "čl. 33d",
+   "paragraphs": [
+    "Lica s kojima se zaključuje ugovor o obavljanju privremenih i povremenih poslova moraju ispunjavati sljedeće uslove:\na) opće uslove propisane članom 23 stavom 3 Zakona o državnoj službi u organima uprave Brčko distrikta BiH,\nb) posebne uslove predviđene Organizacionim planom, za svako radno mjesto u pogledu vrste i stepena stručne spreme."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "48/16 čl. 2",
+  "after": "čl. 33d",
+  "article": {
+   "article": "čl. 33e",
+   "paragraphs": [
+    "(1) Lica, s kojima se zaključuje ugovor o obavljanju privremenih i povremenih poslova, angažuju se s evidencije Zavoda za zapošljavanje Brčko distrikta BiH, vodeći računa o dužini prijave na evidenciji Zavoda za zapošljavanje u struci i strukturi stanovništva.",
+    "(2) Lice koje se angažuje, mora biti prijavljeno na evidenciji Zavoda za zapošljavanje Brčko distrikta BiH, najmanje godinu dana prije angažovanja."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "22/17 čl. 1",
+  "article": "čl. 33e",
+  "expect": "(1) Lica, s kojima",
+  "paragraphs": [
+   "Lica s kojima se zaključuje ugovor o obavljanju privremenih i povremenih poslova angažuju se s evidencije zavoda za zapošljavanje u Bosni i Hercegovini, vodeći računa o strukturi stanovništva."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "22/17 čl. 1",
+  "article": "čl. 33e",
+  "field": "heading",
+  "text": "(Angažovanje lica po osnovu ugovora)"
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 1 st. 1",
+  "article": "čl. 38",
+  "paragraph": 2,
+  "old": "Direktora",
+  "new": "Direktora i pomoćnika direktora",
+  "word": true,
+  "words": [
+   "i pomoćnika direktora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 1 st. 2",
+  "article": "čl. 38",
+  "paragraph": 4,
+  "old": "direktor javne",
+  "new": "direktor odnosno pomoćnik direktora javne",
+  "words": [
+   "odnosno pomoćnik direktora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 1 st. 3",
+  "article": "čl. 38",
+  "paragraph": 5,
+  "old": "imenovanjem direktora",
+  "new": "imenovanjem direktora odnosno pomoćnika direktora",
+  "words": [
+   "odnosno pomoćnika direktora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "Za direktora predškolske",
+  "new": "Za direktora i pomoćnika direktora predškolske",
+  "words": [
+   "i pomoćnika direktora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "predškolskog odgoja,",
+  "new": "predškolskog odgoja, osnovnog i srednjeg obrazovanja,",
+  "words": [
+   "osnovnog i srednjeg obrazovanja"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "24/20 čl. 3",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "Ako direktor predškolske",
+  "new": "Ako direktor odnosno pomoćnik direktora predškolske",
+  "words": [
+   "odnosno pomoćnik direktora"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "13/21 čl. 1",
+  "article": "čl. 27",
+  "expect": "(1) Realizaciju programa",
+  "paragraphs": [
+   "(1) Realizaciju svih programa u predškolskim ustanovama obavljaju odgajatelji sa završenom visokom stručnom spremom.",
+   "(2) Realizaciju programa njege i zaštite djece obavljaju stručni saradnici sa završenom visokom, višom ili srednjom stručnom spremom medicinskog smjera.",
+   "(3) Realizaciju specijalizovanih i prilagođenih programa odgojno-obrazovnog rada u predškolskim ustanovama mogu obavljati stručni saradnici sa završenom visokom stručnom spremom.",
+   "(4) U svojstvu asistenta, realizaciju programa odgojno-obrazovnog rada u predškolskim ustanovama mogu obavljati stručni saradnici sa završenom visokom stručnom spremom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/21 čl. 1",
+  "article": "čl. 27",
+  "field": "heading",
+  "old": "(Stručna sprema)",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/21 čl. 2",
+  "article": "čl. 48",
+  "paragraph": 4,
+  "expect": "(4) Finansiranje privatne",
+  "text": "(4) Finansiranje privatne predškolske ustanove vrši se iz sredstava osnivača, donacija i drugih izvora."
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 15",
+  "paragraph": 4,
+  "old": "tekuće školske godine",
+  "new": "tekuće pedagoške godine",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "proteklu školsku godinu",
+  "new": "proteklu pedagošku godinu",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "old": "tekuće školske godine",
+  "new": "tekuće pedagoške godine",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "početka školske godine",
+  "new": "početka pedagoške godine",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "tekuću školsku godinu",
+  "new": "tekuću pedagošku godinu",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "svaku školsku godinu",
+  "new": "svaku pedagošku godinu",
+  "words": [
+   "pedagoška godina"
+  ]
+ },
+ {
+  "op": "absent",
+  "by": "13/22 čl. 1",
+  "pattern": "(?i)školsk\\w* godin"
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 5,
+  "old": "Djeca iz stava 3 ovog",
+  "new": "Djeca iz stava 3 i (4) ovog",
+  "words": [
+   "i (4)"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/22 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 3,
+  "expect": "(3) Pedagoške standarde",
+  "text": "(3) Pedagoške standarde i normative donosi Vlada, na prijedlog Pedagoške institucije."
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 4",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "old": "kao i načinu njihovog donošenja.",
+  "new": "kao i načinu njihovog donošenja.\ni) rad Stručnog vijeća, Vijeća roditelja i Stručnog aktiva odgajatelja.",
+  "words": [
+   "rad Stručnog vijeća, Vijeća roditelja i Stručnog aktiva odgajatelja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 5",
+  "article": "čl. 26",
+  "field": "heading",
+  "old": "(Pedagoška evidencija)",
+  "new": "(Pedagoška evidencija i dokumentacija)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/22 čl. 5",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "expect": "(2) Sadržaj obrasca",
+  "text": "(2) Sadržaj i način vođenja pedagoške evidencije i dokumentacije predškolske ustanove utvrđuje se podzakonskim aktom koji donosi šef Odjeljenja za obrazovanje na prijedlog Pedagoške institucije."
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 6",
+  "article": "čl. 38",
+  "paragraph": 5,
+  "old": "vrijeme u trajanju od četiri godine",
+  "new": "do povratka direktora"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/22 čl. 7",
+  "article": "čl. 40",
+  "after": 1,
+  "text": "(2) Pomoćnik direktora predškolske ustanove obavlja sljedeće poslove:\na) pomaže u rukovođenju radom predškolske ustanove;\nb) odgovoran je za zakonitost rada predškolske ustanove u skladu s povjerenim ovlaštenjima;\nc) prati realizaciju ostvarenja plana i programa rada predškolske ustanove;\nd) pomaže direktoru u izradi izvještaja Upravnom odboru o radu i rezultatima rada;\ne) pomaže direktoru u izradi informacije za Upravni odbor;\nf) učestvuje kao član komisije za javne nabavke u svim fazama nabavke;\ng) obavlja i druge poslove u skladu sa zakonom i pravilima predškolske ustanove, kao i poslove po nalogu direktora predškolske ustanove."
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 8",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "Nadzor nad stručnim radom predškolske ustanove (u daljnjem tekstu: stručni nadzor) obuhvata",
+  "new": "Stručno pedagoški nadzor nad radom predškolske ustanove (u daljnjem tekstu: stručni nadzor) obuhvata"
+ },
+ {
+  "op": "replace",
+  "by": "13/22 čl. 8",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": " i direktora predškolske ustanove",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "31/23 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "(1) Predškolsku ustanovu mogu",
+  "text": "(1) Predškolsku ustanovu mogu osnovati domaća i strana fizička i pravna lica u skladu s ovim zakonom i Zakonom o pravnim licima koja osniva Brčko distrikt."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "31/23 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "expect": "(2) Predškolska ustanova, koja",
+  "text": "(2) Predškolska ustanova, koja se osniva kao javna ustanova, osniva se odlukom koju donosi Vlada u skladu s ovim zakonom i Zakonom o pravnim licima koja osniva Brčko distrikt."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "31/23 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 4,
+  "expect": "(4) Vlada Distrikta"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "31/23 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 3,
+  "expect": "(3) Prije donošenja"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "31/25 čl. 1",
+  "article": "čl. 27",
+  "paragraph": 3,
+  "expect": "(3) Realizaciju specijalizovanih",
+  "text": "(3) Realizaciju specijalizovanih i prilagođenih programa vaspitno-obrazovnog rada u predškolskim ustanovama obavljaju vaspitači sa završenom visokom stručnom spremom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "31/25 čl. 1",
+  "article": "čl. 27",
+  "paragraph": 4,
+  "expect": "(4) U svojstvu asistenta",
+  "text": "(4) U svojstvu asistenta, u vaspitno-obrazovnom radu za pružanje podrške djeci s posebnim potrebama u predškolskim ustanovama, mogu se angažovati vaspitači i stručni saradnici sa završenom visokom stručnom spremom odgovarajućeg smjera."
+ }
+]
