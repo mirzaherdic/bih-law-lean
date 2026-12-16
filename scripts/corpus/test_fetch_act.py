@@ -63,6 +63,17 @@ class SplitTest(unittest.TestCase):
         self.assertEqual((articles[2]["part"], articles[2]["section"]),
                          ("II. UTVRĐIVANJE DOHOTKA / B. Dohodak od samostalne djelatnosti", "1. Porezna osnovica"))
 
+    def test_sentence_starting_with_dio_is_text(self):
+        # FBiH Zakon o zdravstvenoj zaštiti 46/10 čl. 85 (MH-123): "Dio" opens a sentence, not a part title.
+        self.assertFalse(fetch_act.is_division("Dio djelatnosti doma zdravlja može se pružati ugovaranjem."))
+        self.assertTrue(fetch_act.is_division("Dio prvi"))
+        self.assertTrue(fetch_act.is_division("DIO DRUGI - ZAVRŠNE ODREDBE"))
+        articles = fetch_act.split_articles(["Član 1.", "Prvi stav.", "Član 2.",
+                                             "Dio djelatnosti doma zdravlja može se pružati ugovaranjem.", "Član 3.",
+                                             "Treći."], line_paragraphs=True)
+        self.assertEqual(articles[1]["paragraphs"], ["Dio djelatnosti doma zdravlja može se pružati ugovaranjem."])
+        self.assertNotIn("part", articles[2])
+
     def test_section_title_with_cyrillic_je(self):
         # FBiH Zakon o bankama 27/17 on the Government's register types "Odjelјak" with the Cyrillic "ј" (MH-117)
         lines = ["POGLAVLJE II - OSNIVANJE", "Odjelјak A. Osnivački akt i statut", "Član 1.", "(1) Prvi stav.",

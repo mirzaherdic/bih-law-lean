@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/08B14%20-24%20Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20zdravstvenom%20osiguranju.pdf",
+    "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH"
+  ],
+  "fetched_at": "2026-12-16T12:50:56Z",
+  "consolidated": false,
+  "articles": 102,
+  "notes": [
+    "Law of the Assembly of Brčko District (in force 7 February 2002), amended by 7/02, 19/07, 2/08, 34/08 and 34/19 (čl. 102 of the consolidated text gives the dates each entered into force). It governs compulsory, extended and voluntary health insurance in the District, run by the Fond zdravstvenog osiguranja Brčko distrikta (čl. 1, 4, 5); on its entry into force the entity laws on health care stopped applying in the District (čl. 101).",
+    "Text: the official consolidated text ('prečišćeni tekst') established by the Legislative Commission of the Assembly on 25 February 2020 (broj 01-02-209-02/20) and published as Službeni glasnik Brčko distrikta BiH 19/20; PDF with a text layer from the Assembly's register (skupstinabd.ba, folder 'Zakon o zdravstvenom osiguranju Brčko Distrikta BiH'). The Commission's header cites the base law as 'broj 01/03', which cannot be right for a law in force since 7 February 2002 and amended by 07/02 (čl. 102); its own gazette number was not checked (the register's folder holds only 19/20 and 14/24). Kept as published.",
+    "Not an official consolidated text as a whole: 19/20 with the Zakon o izmjenama i dopunama Zakona o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine (Assembly, IV continuation of the 55th session, 14 March 2024, broj 01-02-1450/24; in force on the eighth day after publication, its čl. 5), PDF of the same folder, named '08B14-24', that is Službeni glasnik Brčko distrikta BiH 14/24, applied by scripts/corpus/health_insurance.py (amend.py). The folder holds no other act.",
+    "Reading of 14/24: čl. 2 adds point e) after point d) of čl. 37 st. 2, the last point (d ends with a full stop, as printed); čl. 4 adds 'i tačka e)' after 'tačka c)' in čl. 48 st. 1 ('iz člana 37, stav 2, tačka c) i tačka e) ovog zakona').",
+    "Kept as published: čl. 68 numbers its paragraphs (1), (3), (4) (no (2)); the articles the amending acts deleted keep the consolidated text's note ('Član 24 brisan Zakonom o izmjenama i dopunama …', čl. 24, 43, 72; čl. 72 says 'Članak'); čl. 83 st. 7 is followed by an unnumbered sentence ('Fond zdravstenog osiguranja konstantno prati …'), kept as a line of st. 7; čl. 88 prints its points 2 and 3 on the line of point 1 ('… (član 71, tačka 1), 2.ako ne informiše …'); typing slips ('zdravstenog', 'siguranja' in čl. 67 st. 3, 'osiguranjareosiguranja' in čl. 39).",
+    "Lines of one sentence or title that the PDF breaks joined with a space (1×): '20. februara 2008.'.",
+    "Section title(s) printed after the last paragraph of čl. 83, which the splitter took for list items of it, moved to the section of the articles under them: '2. Davaoci usluga' (čl. 84–86); 'a) porodični ljekar- doktor medicine' (čl. 84).",
+    "Section title(s) printed after the last paragraph of čl. 39, which the splitter took for list items of it, moved to the section of the articles under them: 'c) putni troškovi' (čl. 40–43).",
+    "Section title(s) printed after the last paragraph of čl. 31, which the splitter took for list items of it, moved to the section of the articles under them: 'b) novčane naknade' (čl. 32–39).",
+    "Section title(s) printed after the last paragraph of čl. 20, which the splitter took for list items of it, moved to the section of the articles under them: 'a) zdravstvena zaštita' (čl. 21–31).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 14/24 čl. 1: replace čl. 33; 14/24 čl. 2: replace čl. 37; 14/24 čl. 3: replace čl. 39; 14/24 čl. 4: replace čl. 48."
+  ]
+}

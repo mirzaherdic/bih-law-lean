@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/11B7-23%20Zakon%20o%20izmjenama%20Zakona%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/12B31-24%20Zakon%20o%20izmjenama%20zdravstvenoj%20zas--titi.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/13B38-26%20Zakon%20o%20izmjeni%20i%20dopuni%20Zakona%20o%20zdravstvenoj%20zas--titi.pdf",
+    "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH"
+  ],
+  "fetched_at": "2026-12-16T12:49:29Z",
+  "consolidated": false,
+  "articles": 193,
+  "notes": [
+    "Law of the Assembly of Brčko District, Službeni glasnik Brčko distrikta BiH 38/11, amended by 9/13, 27/14, 3/15, 50/18, 34/19 and 16/20. It governs the provision of health care in the District, the health institutions and health workers; insurance rights are set by the Zakon o zdravstvenom osiguranju Brčko distrikta (brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine).",
+    "Text: the official consolidated text ('prečišćeni tekst') established by the Legislative Commission of the Assembly on 18 January 2023 (broj 01.3-02-118/23) and published as Službeni glasnik Brčko distrikta BiH 5/23; PDF with a text layer from the Assembly's register (skupstinabd.ba, folder 'Zakon o zdravstvenoj zaštiti Brčko Distrikta BiH'). The folder also holds the earlier consolidated text 52/18 and the amending acts 50/18, 34/19 and 16/20, which 5/23 includes.",
+    "Not an official consolidated text as a whole: 5/23 with three amending acts of the Assembly, PDFs of the same folder, applied by scripts/corpus/health_insurance.py (amend.py): the Zakon o izmjenama Zakona o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine, 7/23 (22 February 2023, broj 01-02-773/23); the Zakon o izmjenama Zakona o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine, 31/24 (4 September 2024, broj 01-02-4873/24); the Zakon o izmjeni i dopuni Zakona o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine, 38/26 (2 December 2026, broj 01-02-1589-K/26). Each is in force on the eighth day after publication. The gazette numbers are those of the register's file names ('11B7-23', '12B31-24', '13B38-26') and of the amending acts' own citations (31/24 cites '5/23 i broj 7/23', 38/26 '5/23 – prečišćeni tekst, 7/23 i 31/24').",
+    "Readings of the amending acts: 7/23 čl. 3 deletes čl. 122 st. 3 and renumbers st. 4–7 as st. 3–6; the reference it leaves in the new st. 4 ('komisije iz stava 4 ovog člana', the committee of the old st. 4, now st. 3) is kept as printed. 31/24 numbers two articles 'Član 2' (čl. 80 st. 1; čl. 83 st. 3 tačka b)); the second is applied as '31/24 čl. 2 (the second article so numbered)', to the first of the two paragraphs that 5/23 numbers '(3)' in čl. 83, the one with the points; 38/26 čl. 1 then replaced čl. 83 as a whole, with its title. 31/24 čl. 1 adds point g) after point f) of čl. 72 st. 2 (f ends with a full stop, as printed). 31/24 čl. 3 prints the points of the new čl. 85 st. 4 as c), d), c), d); kept as printed. čl. 188a (31/24) and čl. 188b (38/26) are inserted as articles of the law, as the amending acts say ('Iza člana 188 dodaje se član 188a').",
+    "38/26: adopted on 2 December 2026; the date of the gazette issue was not read (the register names the file '13B38-26'). Read as in force, although it may enter into force only on the eighth day after a publication in December 2026.",
+    "Kept as published: 5/23 has an article čl. 85a; typing slips of the amending acts ('supa na snagu', 31/24 čl. 5, not part of the text; 'tački d), i), j), k i l)' in čl. 83 st. 3).",
+    "Lines of one sentence or title that the PDF breaks joined with a space (3×): 'i privatnih praksi)'; 'odnosno zdravstvenog saradnika)'; '2014. godine, 6. marta'.",
+    "Article titles that the text layer puts on the line of the first paragraph taken onto a line of their own: '(Izjava)'; '(Nadležnosti komore)'; '(Nadzor)'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 7/23 čl. 1: replace_paragraph čl. 121; 7/23 čl. 2: replace_paragraph čl. 122; 7/23 čl. 3: delete_paragraph čl. 122; 7/23 čl. 3: replace čl. 122; 7/23 čl. 3: replace čl. 122; 7/23 čl. 3: replace čl. 122; 7/23 čl. 3: replace čl. 122; 31/24 čl. 1: replace čl. 72; 31/24 čl. 1: replace čl. 72; 31/24 čl. 2: replace_paragraph čl. 80; 31/24 čl. 2 (the second article so numbered): replace čl. 83; 31/24 čl. 3: replace_paragraph čl. 85; 31/24 čl. 4: insert_article čl. 188a; 38/26 čl. 1: replace_article čl. 83; 38/26 čl. 1: replace čl. 83; 38/26 čl. 2: insert_article čl. 188b."
+  ]
+}
