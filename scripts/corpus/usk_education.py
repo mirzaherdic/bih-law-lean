@@ -69,13 +69,15 @@ PROTECT = re.compile(ARTICLE.pattern + r"|^\([^()]*\)$")
 # "q)", "w)", "x)", "y)" (čl. 117, 150, 160).
 ITEM = re.compile(pdf_text.ITEM.pattern + r"|^([a-zčćđšž])\2{1,2}\)\s")
 LETTERED = re.compile(r"^([a-zčćđšž]|([a-zčćđšž])\2{1,2})\)\s")
-MASTHEAD = re.compile(r"^Godina [XVIL]+ – Broj \d+$")
+MASTHEAD = re.compile(r"^Godina [XVIL]+ [–-] Broj \d+$")   # 4/21 prints a hyphen: "Godina XXV - Broj 4"
 SIGNATURE = re.compile(r"^Broj:")
 MASK = " ;\u2060item"   # see mask()
 
 # Issues before 2023 (15/21, 25/17) draw 'č', 'Č', 'ž' and 'đ' in some fonts as 'ĉ', 'Ĉ', 'ţ', and 'Ď' or 'Ċ' (both
 # lower-case 'đ': 'ureĎuje', 'provoĊenje'; no upper-case 'Đ' or 'Ž' is so drawn in the acts read here).
 WRONG_CODE_POINTS = ("ĉĈţĎĊ", "čČžđđ")
+# Issue 4/21 also draws the upper-case 'Ž' as 'Ţ' ('NAUĈNOISTRAŢIVAĈKOJ', 'TRŢIŠTU', 'Ţalba'; MH-428).
+WRONG_CODE_POINTS_4_21 = (WRONG_CODE_POINTS[0] + "Ţ", WRONG_CODE_POINTS[1] + "Ž")
 
 ACTS = {
     "zakon-o-osnovnom-odgoju-i-obrazovanju": {
@@ -158,6 +160,34 @@ ACTS = {
         "monks": [],
         "hyphens_read": "24/17, 25/17 and 19/25",
         "expected": 57,
+    },
+    "zakon-o-naucnoistrazivackoj-djelatnosti": {
+        "title": "Zakon o naučnoistraživačkoj djelatnosti",
+        "issue": {"number": "4/21", "date": "2021-02-05", "file": "601d60687dcec_04.pdf", "id": 531,
+                  "masthead": "Petak, 5. februar 2021.", "translate": WRONG_CODE_POINTS_4_21},
+        "number": "52.",
+        "start": "ZAKON",
+        "amendments": [],
+        "monks": [],
+        "hyphens_read": "4/21",
+        # čl. 24 st. (10): "… koji dobije potrebnu većinu glasova." ends a full-width line, and "Ukoliko niti jedan
+        # kandidat …" goes on at the same left edge, not indented (page 15, left column).
+        "continues": ["Ukoliko niti jedan kandidat ne dobije potrebnu većinu glasova, glasanje se ponavlja."],
+        "expected": 38,
+    },
+    "zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija": {
+        "title": "Zakon o priznavanju inostranih obrazovnih kvalifikacija",
+        "issue": {"number": "4/21", "date": "2021-02-05", "file": "601d60687dcec_04.pdf", "id": 531,
+                  "masthead": "Petak, 5. februar 2021.", "translate": WRONG_CODE_POINTS_4_21},
+        "number": "53.",
+        "start": "ZAKON",
+        "amendments": [],
+        "monks": [],
+        "hyphens_read": "4/21",
+        # čl. 7: "… vjerodostojnost obrazovne kvalifikacije." ends a full-width line, and "Provjeru vjerodostojnosti …"
+        # goes on at the same left edge, not indented (page 28, right column).
+        "continues": ["Provjeru vjerodostojnosti može izvršiti"],
+        "expected": 22,
     },
 }
 
@@ -257,15 +287,17 @@ def broken(a: str, b: str) -> bool:
     return not ITEM.match(b) and not re.search(r"[.:;!?]$", a)   # "na račun Budžeta" / "Unsko-sanskog kantona, …"
 
 
-def rejoin(lines: list[str], hyphens: list[tuple[str, str]]) -> tuple[list[str], list[str], list[str]]:
-    """Drops the masthead, rejoins lines broken at column and page ends; returns (lines, dropped, joined)."""
+def rejoin(lines: list[str], hyphens: list[tuple[str, str]], continues: tuple[str, ...] = ()) -> tuple[list[str], list[str], list[str]]:
+    """Drops the masthead, rejoins lines broken at column and page ends; returns (lines, dropped, joined). A line
+    that starts with one of `continues` (read on the page: a full-width line of a justified paragraph, not indented,
+    after a sentence that ends at the column's right edge) continues the line before."""
     dropped = [line for line in lines if MASTHEAD.match(line)]
     merged: list[str] = []
     joined: list[str] = []
     for line in lines:
         if MASTHEAD.match(line):
             continue
-        if merged and broken(merged[-1], line):
+        if merged and (broken(merged[-1], line) or (continues and line.startswith(continues))):
             joined.append(f"{merged[-1][-25:]!r} / {line[:25]!r}")
             merged[-1] = join(merged[-1], line, hyphens)
         else:
@@ -320,7 +352,7 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
         counts = {c: sum(line.count(c) for line in plain) for c in translate[0]}
     lines, hyphens = joined_lines(pages, translate)
     lines = cut(lines, act)
-    lines, dropped, joined = rejoin(lines, hyphens)
+    lines, dropped, joined = rejoin(lines, hyphens, tuple(act.get("continues", ())))
     text = "\n".join(lines)
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
     repeated = sorted({f"{a[9:]}-{b}" for a, b in hyphens if a.startswith("REPEATED ") and f"{a[9:]}-{b}" in text})
@@ -600,6 +632,41 @@ NOTES: dict[str, list[str]] = {
         "seal's inscription in čl. 6 st. (2) is printed on three lines; čl. 50 ('Ovaj Zakon stupa na snagu osmog dana "
         "…') and čl. 51 (the consolidated text's own clause) are part of the text; the sections '1. Upravni odbor', "
         "'2. Senat', '3. Rektor' divide the fifth chapter.",
+    ],
+    "zakon-o-naucnoistrazivackoj-djelatnosti": [
+        "Original text, the current version: Službeni glasnik USK 4/21 (5 February 2021, item 52; adopted by the "
+        "Assembly at its 14th regular session on 17. 12. 2020, Broj: 01-02-1-281/20, under the Constitution of the "
+        "Canton and čl. 21 of the Okvirni zakon o osnovama naučnoistraživačke djelatnosti i koordinaciji unutrašnje i "
+        "međunarodne naučnoistraživačke saradnje Bosne i Hercegovine, 43/09); in force on the eighth day after "
+        "publication (čl. 38). No amending law (see the amendment check). The act names no earlier law it repeals.",
+        SOURCE_NOTE + " File: 4/21 601d60687dcec_04.pdf (archive id 531; the same issue carries the Zakon o "
+        "priznavanju inostranih obrazovnih kvalifikacija, item 53).",
+        AMENDMENT_CHECK.format(found='none amends it; Government decisions in 10/23, 18/23, 29/23, 15/24, 29/24, 32/24, 27/25 and 30/25 are adopted under it and other acts in 26/22, 3/25 and 1/26 cite it', ministry="the Ministry's register was not consulted").replace(
+            "from 1/23 to 28/26 (29. 11. 2026, the last in the archive; 126 issues)",
+            "from 4/21 to 28/26 (29. 11. 2026, the last in the archive; 195 issues)").replace(
+            "The Ministry's register lists the Ministry's register was not consulted.",
+            "The Ministry's register was not consulted."),
+        "Kept as published: 'Unsko - sanskog lantona' (čl. 1, for 'kantona'); 'načnoistraživačkog' (čl. 11 st. 3); "
+        "čl. 8 st. (8) lists one item, a); čl. 19 st. (1) prints its item c) as 'c) c)usvojen statut;' and its item i) "
+        "is a sentence on the five-yearly check rather than a document; čl. 21 st. (11) cites 'stava (8)' for the "
+        "decision of the senate or the Ministry, which st. (2) and (10) give; 'vršit se' (čl. 37 st. 3).",
+    ],
+    "zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija": [
+        "Original text, the current version: Službeni glasnik USK 4/21 (5 February 2021, item 53; adopted by the "
+        "Assembly at its 14th regular session on 17. 12. 2020, Broj: 01-02-1-282/20); in force on the eighth day after "
+        "publication (čl. 22). No amending law (see the amendment check). čl. 19 ended the Zakon o nostrifikaciji i "
+        "ekvivalenciji inozemnih školskih svjedodžbi (23/11) and the Pravilnik o nostrifikaciji i ekvivalenciji "
+        "inozemnih školskih svjedodžbi (15/12); čl. 20 keeps them for procedures begun before.",
+        SOURCE_NOTE + " File: 4/21 601d60687dcec_04.pdf (archive id 531; the same issue carries the Zakon o "
+        "naučnoistraživačkoj djelatnosti, item 52).",
+        AMENDMENT_CHECK.format(found='none amends it; the Zakon o osnovnom odgoju i obrazovanju 19/23 (čl. 83) and an act in 29/25 cite it', ministry="the Ministry's register was not consulted").replace(
+            "from 1/23 to 28/26 (29. 11. 2026, the last in the archive; 126 issues)",
+            "from 4/21 to 28/26 (29. 11. 2026, the last in the archive; 195 issues)").replace(
+            "The Ministry's register lists the Ministry's register was not consulted.",
+            "The Ministry's register was not consulted."),
+        "Kept as published: čl. 3 numbers its only paragraph (1); čl. 14 st. (4) lists one item, a), and st. (3) a) "
+        "speaks of 'licu koje je izdalo rješenje' (the person the decision was issued to, read so); '200, 00 KM' (čl. "
+        "18 st. 2) with a space after the comma; 'Visinu naknade … donosi' (čl. 18 st. 1).",
     ],
 }
 
