@@ -103,6 +103,10 @@ the pin and every row.
 - Adapter `FixingNorm` (a BiH `Norm` fixing one value, with a test equal to `Norm.applies`, exceptions
   included) → `Logic.DRule`; `collisions`, `report`, `uncovered`, `unreachable` with `collide_of_mem`,
   `sound`, `mem_of_collide`, `noCollision_iff`, `uncovered_sound`, `covered_iff`, `unreachable_iff`.
+- Adapter `MixedNorm` (MH-369): a value-fixing duty or a permission allowing one value (`Stance`), with
+  `MixedNorm.clash_iff` (the clash test is `Deontic.Clash`), `collisions`, `report`, `collide_of_mem`,
+  `sound`, `mem_of_collide`, `noCollision_iff`, `not_collide_of_permissions`; `FixingNorm.toMixed`,
+  `Candidate.ofMixedMem`. Gaps and unreachable norms do not depend on the deontic and stay on `FixingNorm`.
 - Bridge: `Candidate` (a raw `Collide`), `Candidate.genuine` (needs `¬ Settled` both ways),
   `not_genuineConflict_of_settled`.
 
@@ -167,6 +171,11 @@ compared with constant thresholds, over any number of measures:
   `complete_iff` for a threshold list containing the law's (here the deduplicated one).
 - `Outcomes.exact`, `Outcomes.bounds` (`Bound.clash_iff`); adapter `ThresholdNorm` (exceptions included) with
   `noCollision` and `collide_of_found` into `Collide`, then `BihLaw.Search.Candidate`.
+- Permissions (MH-369): `PermOutcomes` (outcomes with `escapes`: some conduct one allows that the other
+  does not), `PermOutcomes.exact`, `PermOutcomes.bounds` (`Bound.escapes_iff`); `PermissionNorm` and
+  `MixedThresholdNorm` (`ThresholdNorm.toMixed`, `PermissionNorm.toMixed`), `mixedSchedule` over
+  `Stance × Out` with `PermOutcomes.clashS` proved to be `Deontic.Clash` (`clashS_iff`), and
+  `MixedThresholdNorm.collide_iff`, `noCollision`, `collide_of_found`, `not_collide_of_permissions`.
 
 `BihLaw/ThresholdDemo.lean` holds the fictional controls; `docs/method.md` "Threshold-grid search" the rules.
 

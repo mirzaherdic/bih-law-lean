@@ -23,6 +23,10 @@ fening (1 KM = 100 fening) so that "1.000 KM" is the whole number `100000`.
 * BiH norms: a grid entry between a law and a rulebook is a genuine conflict; one between two
   articles of one act that *lex specialis* settles is not; an exception, applied before the search,
   leaves nothing to find.
+* Permissions (MH-369): a permission against a prohibition at a shared endpoint is found and proved
+  genuine; with adjacent thresholds it is verified clean for every value; two permissions never clash,
+  even where both apply; the bounds test (`PermOutcomes.bounds`) tells a permitted range inside a
+  required one from one that reaches outside it.
 -/
 
 namespace BihLaw.ThresholdDemo
@@ -298,5 +302,127 @@ theorem exception_check : checkOverlaps (schedule _ claims [art10except, art12])
 theorem exception_no_collision :
     ∀ a ∈ [art10except, art12], ∀ b ∈ [art10except, art12], ∀ s, ¬ Collide a.norm b.norm s :=
   noCollision exception_check
+
+/-! ## Permissions on the grid (MH-369) -/
+
+/-- A seller and the cash payment it receives, in fening. -/
+structure Sale where
+  cash : Nat
+  deriving DecidableEq, Repr
+
+def cash : Measure := { name := "cash payment", unit := "fening" }
+
+def sales : Reading Sale where
+  measures := [cash]
+  read s _ := s.cash
+  build x := ⟨x 0⟩
+  read_build x i hi := by
+    have : i = 0 := by simp at hi; omega
+    subst this; rfl
+
+def cashArt (article : String) : Source :=
+  { jurisdiction := .state, rank := .law, act := "DEMO Law on Cash Payments",
+    gazette := "fictional", article }
+
+/-- Conduct: the seller receives the payment in cash (`true`) or not. -/
+abbrev CashO := PermOutcomes.exact Bool
+
+/-- A permission without exceptions: receiving cash is allowed where `when` holds. -/
+def mayReceive (src : Source) (when : Condition) : PermissionNorm Sale Bool Bool CashO sales where
+  norm := { source := src, scope := fun s => when.Holds (sales.read s),
+            deontic := .permission fun _ c => c = true }
+  when := when
+  out := true
+  applies_iff _ := ⟨fun h => h.1, fun h => ⟨h, fun _ he => nomatch he⟩⟩
+  deontic_eq := rfl
+
+/-- A prohibition without exceptions: receiving cash is forbidden where `when` holds. -/
+def mayNotReceive (src : Source) (when : Condition) : ThresholdNorm Sale Bool Bool CashO.toOutcomes sales where
+  norm := { source := src, scope := fun s => when.Holds (sales.read s),
+            deontic := .duty fun _ c => c = false }
+  when := when
+  out := false
+  applies_iff _ := ⟨fun h => h.1, fun h => ⟨h, fun _ he => nomatch he⟩⟩
+  deontic_eq := rfl
+
+/-- Art. 20: cash may be received up to 10.000 KM (inclusive). -/
+def art20 : PermissionNorm Sale Bool Bool CashO sales := mayReceive (cashArt "Art. 20") (le 0 1000000 "fening")
+
+/-- Art. 21: cash may not be received from 10.000 KM on. -/
+def art21 : ThresholdNorm Sale Bool Bool CashO.toOutcomes sales :=
+  mayNotReceive (cashArt "Art. 21") (ge 0 1000000 "fening")
+
+def permProhib : List (MixedThresholdNorm Sale Bool Bool CashO sales) := [art20.toMixed, art21.toMixed]
+
+/-- The shared endpoint: exactly 10.000 KM is both allowed and forbidden. -/
+theorem permission_prohibition_check : checkOverlaps (mixedSchedule CashO sales permProhib) =
+    .found [([1000000], "Art. 20", "Art. 21"), ([1000000], "Art. 21", "Art. 20")] := by decide
+
+/-- The grid entry, carried by the library to a collision of the two norms. -/
+theorem permission_prohibition_collide : Collide art20.norm art21.norm ⟨1000000⟩ := by
+  obtain ⟨a, ha, b, hb, ea, eb, hc⟩ :=
+    MixedThresholdNorm.collide_of_found permission_prohibition_check (List.Mem.head _)
+  simp only [permProhib, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at ha hb
+  rcases ha with rfl | rfl <;> rcases hb with rfl | rfl <;>
+    first | exact hc | (exfalso; revert ea eb; decide)
+
+/-- One act, crossing conditions (Art. 20 also covers 0 KM, Art. 21 also 20.000 KM), no clause on
+priority: genuine. -/
+theorem permission_prohibition_genuine : GenuineConflictAt art20.norm art21.norm ⟨1000000⟩ :=
+  have h := unsettled_within_act_of_incomparable (a := art20.norm) (b := art21.norm) rfl
+    (not_moreSpecific_of (t := (⟨0⟩ : Sale))
+      (show (le 0 1000000 "fening").Holds (sales.read ⟨0⟩) by decide)
+      (show ¬ (ge 0 1000000 "fening").Holds (sales.read ⟨0⟩) by decide))
+    (not_moreSpecific_of (t := (⟨2000000⟩ : Sale))
+      (show (ge 0 1000000 "fening").Holds (sales.read ⟨2000000⟩) by decide)
+      (show ¬ (le 0 1000000 "fening").Holds (sales.read ⟨2000000⟩) by decide))
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)
+  BihLaw.Search.Candidate.genuine ⟨⟨1000000⟩, permission_prohibition_collide⟩ h.1 h.2
+
+/-- Repaired: Art. 20 written "below 10.000 KM", adjacent to Art. 21. -/
+def art20Repaired : PermissionNorm Sale Bool Bool CashO sales :=
+  mayReceive (cashArt "Art. 20 (repaired)") (lt 0 1000000 "fening")
+
+def permProhibRepaired : List (MixedThresholdNorm Sale Bool Bool CashO sales) :=
+  [art20Repaired.toMixed, art21.toMixed]
+
+theorem permission_prohibition_repaired_check :
+    checkOverlaps (mixedSchedule CashO sales permProhibRepaired) = .none := by decide
+
+/-- Verified for every amount: the repaired permission and the prohibition never collide. -/
+theorem permission_prohibition_repaired :
+    ∀ a ∈ permProhibRepaired, ∀ b ∈ permProhibRepaired, ∀ s, ¬ Collide a.norm b.norm s :=
+  MixedThresholdNorm.noCollision permission_prohibition_repaired_check
+
+/-- Art. 22: cash may be received from 5.000 KM on (overlapping Art. 20 from 5.000 to 10.000 KM). -/
+def art22 : PermissionNorm Sale Bool Bool CashO sales := mayReceive (cashArt "Art. 22") (ge 0 500000 "fening")
+
+def twoPermissions : List (MixedThresholdNorm Sale Bool Bool CashO sales) := [art20.toMixed, art22.toMixed]
+
+/-- Both permissions govern 5.000 to 10.000 KM, yet nothing clashes … -/
+theorem permissions_check : checkOverlaps (mixedSchedule CashO sales twoPermissions) = .none := by decide
+
+theorem permissions_both_apply : art20.norm.applies ⟨700000⟩ ∧ art22.norm.applies ⟨700000⟩ :=
+  ⟨(art20.applies_iff _).2 (by decide), (art22.applies_iff _).2 (by decide)⟩
+
+/-- … and two permissions never collide, whatever their conditions (`not_collide_of_permissions`). -/
+theorem permissions_never_clash : ∀ s, ¬ Collide art20.norm art22.norm s :=
+  MixedThresholdNorm.not_collide_of_permissions (a := art20.toMixed) (b := art22.toMixed) rfl rfl
+
+/-! ### Bounds: a permitted range against a required one -/
+
+/-- A permission allowing 0 to 30 days stays inside a duty of "at most 30 days": no clash. Allowing up
+to 45 days escapes it (31 days are allowed and unlawful); allowing 10 to 20 days stays inside a duty of
+"at least 5 days". -/
+theorem bounds_escapes :
+    Bound.escapes { hi := some 30 } { hi := some 30 } = false ∧
+    Bound.escapes { hi := some 45 } { hi := some 30 } = true ∧
+    Bound.escapes { lo := 10, hi := some 20 } { lo := 5 } = false ∧
+    Bound.escapes { lo := 0 } { lo := 5 } = true := by decide
+
+/-- The 45-day permission against the 30-day duty: 31 days is the conduct that escapes. -/
+theorem bounds_escape_witness :
+    ∃ v, Bound.Allows { hi := some 45 } v ∧ ¬ Bound.Allows { hi := some 30 } v :=
+  (Bound.escapes_iff _ _).1 rfl
 
 end BihLaw.ThresholdDemo

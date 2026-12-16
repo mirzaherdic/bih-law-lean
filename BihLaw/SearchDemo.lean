@@ -20,6 +20,9 @@ features, so four situations, all listed with a proof (`allCases`).
 * Incomplete enumeration: a sample that skips the urgent first-instance situation finds no
   collision of Art. 7 and Art. 1(1) and lists Art. 7 as unreachable; both are false.
 * Uncovered situations on an explicit domain, and an unreachable rule.
+* Permissions (MH-369, `MixedNorm`): a permission to shorten the deadline to 3 days in urgent matters
+  collides with the 8-day duty there; two permissions with different values never collide, verified
+  over every situation.
 -/
 
 namespace BihLaw.SearchDemo
@@ -199,5 +202,52 @@ theorem demo_unreachable : ∀ s, ¬ deadRule.norm.applies s :=
   (unreachable_iff (ns := [general, deadRule]) allCases (List.Mem.tail _ (List.Mem.head _))).2 (by
     show deadRule.toDRule ∈ List.filter _ _
     exact List.mem_filter.2 ⟨List.Mem.tail _ (List.Mem.head _), by decide⟩)
+
+/-! ## Permissions in the search (MH-369) -/
+
+/-- A permission without exceptions allowing `v` where `test` holds. -/
+def mayFix (src : Source) (test : Case → Bool) (v : Nat) : MixedNorm Case Nat where
+  norm := { source := src, scope := fun s => test s = true, deontic := .permission fun _ c => c = v }
+  stance := .permission
+  test := test
+  value := fun _ => v
+  test_iff := fun _ => ⟨fun h => ⟨h, fun _ he => nomatch he⟩, fun h => h.1⟩
+  fixes := rfl
+
+/-- Art. 9: in an urgent matter the authority may set 3 days to appeal. -/
+def mayShorten : MixedNorm Case Nat := mayFix (lawArt "Art. 9") (fun s => s.urgent) 3
+
+/-- Art. 10: in any first-instance matter the authority may set 15 days. -/
+def mayExtend : MixedNorm Case Nat := mayFix (lawArt "Art. 10") (fun s => s.firstInstance) 15
+
+def mixedNorms : List (MixedNorm Case Nat) := [general.toMixed, mayShorten]
+
+/-- The permission allows 3 days where Art. 1(1) makes only 8 lawful: urgent first-instance matters. -/
+theorem mixed_report : MixedNorm.report mixedNorms allCases.all =
+    [(⟨true, true⟩, "Art. 1(1)", "Art. 9"), (⟨true, true⟩, "Art. 9", "Art. 1(1)")] := by decide
+
+theorem mixed_found :
+    (⟨true, true⟩, general.toMixed.toDRule, mayShorten.toDRule) ∈
+      MixedNorm.collisions mixedNorms allCases.all :=
+  MixedNorm.mem_of_collide (List.Mem.head _) (List.Mem.tail _ (List.Mem.head _))
+    (allCases.complete _) ((MixedNorm.collide_iff _ _ _).2 ⟨rfl, rfl, by decide⟩)
+
+/-- One act, crossing conditions (Art. 9 also covers urgent second-instance matters), no clause on
+priority: genuine. -/
+theorem mixed_genuine : GenuineConflictAt general.norm mayShorten.norm ⟨true, true⟩ :=
+  have h := unsettled_within_act_of_incomparable (a := general.norm) (b := mayShorten.norm) rfl
+    (not_moreSpecific_of (t := (⟨true, false⟩ : Case)) rfl (fun h => nomatch h))
+    (not_moreSpecific_of (t := (⟨false, true⟩ : Case)) rfl (fun h => nomatch h))
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)
+  (Candidate.ofMixedMem mixed_found).genuine h.1 h.2
+
+/-- Two permissions allowing different deadlines, both applicable in urgent first-instance matters:
+over every situation the search finds nothing, which proves they never collide. -/
+theorem permissions_none : (MixedNorm.collisions [mayShorten, mayExtend] allCases.all).isEmpty := by
+  decide
+
+theorem permissions_never_collide :
+    ∀ a ∈ [mayShorten, mayExtend], ∀ b ∈ [mayShorten, mayExtend], ∀ s, ¬ Collide a.norm b.norm s :=
+  (MixedNorm.noCollision_iff _ allCases).1 (List.isEmpty_iff.1 permissions_none)
 
 end BihLaw.SearchDemo
