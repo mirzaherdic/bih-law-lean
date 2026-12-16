@@ -124,6 +124,33 @@ class Definitions(unittest.TestCase):
         self.assertEqual(targets, {by[("state/zakon-o-demo-nabavkama", "ugovorni organ")]["id"],
                                    by[("state/pravilnik-o-demo", "ugovorni organ")]["id"]})
 
+    def test_glossary_by_heading_pojam_and_jeste(self):
+        """MH-370: articles headed "Definicije"/"Tumačenje" are glossaries without a lead-in ('"X" ima značenje …');
+        'pojam "X" odnosi se na' and 'X, u smislu ovog zakona, jeste' are definitions."""
+        law = act(self.root, "state", "zakon-o-demo-porezu", "Zakon o demo porezu", "law", [
+            {"article": "čl. 1", "heading": "Nadležnost", "paragraphs": [
+                "Ovim zakonom uređuje se demo porez.",
+                "U smislu ovog zakona, pojam \"indirektni porez\" odnosi se na demo porez i akcize."]},
+            {"article": "čl. 12", "heading": "Definicije", "paragraphs": [
+                "Poreski obveznik je svako lice koje samostalno obavlja privrednu djelatnost.",
+                "Pod pojmom djelatnosti, u smislu stava 1. ovog člana, podrazumijeva se djelatnost trgovca.",
+                "Obveznik je lice u čije ime se vrši promet."]},
+            {"article": "čl. 20", "paragraphs": ["(1) Radnik, u smislu ovog zakona, jeste fizičko lice."]},
+            {"article": "čl. 71", "heading": "Tumačenje", "paragraphs": [
+                "U ovom zakonu \"poslovanje\" uključuje svaki oblik trgovine.",
+                "\"Dokument\" znači sve na čemu su zabilježeni podaci.",
+                "\"Poreski obveznik\" ima značenje dato članom 12. i predstavlja lice koje je obavezno da se registrira."]},
+            {"article": "čl. 80", "heading": "Rokovi", "paragraphs": ["Obveznik je dužan platiti porez."]},
+        ])
+        g = graph(law)
+        got = {(d["key"], d["provision"], d["verb"]) for d in g["definitions"]}
+        self.assertTrue({("indirektni porez", "čl. 1 ¶2", "odnosi se na"), ("poreski obveznik", "čl. 12", "je"),
+                         ("obveznik", "čl. 12 ¶3", "je"), ("radnik", "čl. 20 st. 1", "jeste"),
+                         ("dokument", "čl. 71 ¶2", "znači"), ("poreski obveznik", "čl. 71 ¶3", "ima značenje")} <= got)
+        self.assertFalse([k for k, p, _ in got if p.startswith("čl. 80")])   # no heading glossary, no definition
+        pairs = [(p["kind"], p["key"]) for p in g["pairs"]]
+        self.assertIn(("same_scope", "poreski obveznik"), pairs)
+
     def test_term_key_is_cautious(self):
         self.assertEqual(D.term_key("„Концесионар“"), "koncesionar")
         self.assertEqual(D.term_key("Jedinstveni rječnik (CPV)"), "jedinstveni rječnik")
