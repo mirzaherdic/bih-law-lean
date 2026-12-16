@@ -5,8 +5,8 @@
 
 No official consolidated text of these laws exists on an official site (the gazette's e-RP database is paid), so each act
 is built as the RS tax laws are (rs_tax.py), by rs_education.build: the National Assembly's adopted text
-(narodnaskupstinars.net, .doc or DOCX in a ZIP) is split, compared word by word with the gazette page of the original act
-and corrected to its wording, and the amending laws are applied by amend.py from scripts/corpus/amendments/rs-<slug>.json,
+(narodnaskupstinars.net, .doc or DOCX in a ZIP) is split, compared word by word with the gazette page of the original act,
+then with case and punctuation too ("strict", MH-362), and corrected to its wording, and the amending laws are applied by amend.py from scripts/corpus/amendments/rs-<slug>.json,
 every inserted text looked up in the amending law's adopted text and gazette page.
 
 The gazette pages are the PDFs the Ministry of Finance of RS posted (vladars.net and vladars.rs, folders mf/Documents and
@@ -73,6 +73,182 @@ RS_GAZETTE_4_17 = [
     ("čl. 285", "pojedinačnoj, potkonsolidovanoj ili", "pojedinačnoj, potkonsolidovanom ili"),
     ("čl. 291", "iz čl. 221. do 259.", "iz čl. od 221. do 259."),
 ]
+
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 4/17 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_4_17 = [
+    ('čl. 2', 'zakonom,\n2', 'zakonom;\n2'),
+    ('čl. 2', 'države,\n3', 'države;\n3'),
+    ('čl. 2', 'ovim zakonom,\n4)', 'ovim zakonom;\n4)'),
+    ('čl. 2', 'osnovala,\n5', 'osnovala;\n5'),
+    ('čl. 2', 'unije,\n6', 'unije;\n6'),
+    ('čl. 2', 'rad,\n7', 'rad;\n7'),
+    ('čl. 2', 'djelatnošću,\n8', 'djelatnošću;\n8'),
+    ('čl. 2', 'licu,\n9', 'licu;\n9'),
+    ('čl. 2', 'bankom,\n10', 'bankom;\n10'),
+    ('čl. 2', 'lica,\n11', 'lica;\n11'),
+    ('čl. 2', 'lica,\n12', 'lica;\n12'),
+    ('čl. 2', 'društva,\n13', 'društva;\n13'),
+    ('čl. 2', 'učešće,\n14', 'učešće;\n14'),
+    ('čl. 2', 'učešće,\n15', 'učešće;\n15'),
+    ('čl. 2', 'učešće,\n16', 'učešće;\n16'),
+    ('čl. 2', 'lica,\n17', 'lica;\n17'),
+    ('čl. 2', 'lica,\n18', 'lica;\n18'),
+    ('čl. 2', 'učešće,\n19', 'učešće;\n19'),
+    ('čl. 2', 'društva,\n20', 'društva;\n20'),
+    ('čl. 2', 'grupe,\n21', 'grupe;\n21'),
+    ('čl. 2', 'banku,\n22', 'banku;\n22'),
+    ('čl. 2', 'državi,\n23', 'državi;\n23'),
+    ('čl. 2', 'društva,\n24', 'društva;\n24'),
+    ('čl. 2', 'duga,\n25', 'duga;\n25'),
+    ('čl. 2', 'bankom, predstavlјa', 'bankom predstavlјa'),
+    ('čl. 2', 'glasa,\n26', 'glasa;\n26'),
+    ('čl. 2', 'lica,\n27', 'lica;\n27'),
+    ('čl. 2', 'identifikovala,\n28', 'identifikovala;\n28'),
+    ('čl. 2', 'zakona,\n29', 'zakona;\n29'),
+    ('čl. 2', 'odnosi,\n30', 'odnosi;\n30'),
+    ('čl. 2', 'upravi,\n31', 'upravi;\n31'),
+    ('čl. 2', 'cjelini,\n32', 'cjelini;\n32'),
+    ('čl. 2', 'sektora,\n33', 'sektora;\n33'),
+    ('čl. 2', 'društva,\n34', 'društva;\n34'),
+    ('čl. 2', 'poslova,\n35', 'poslova;\n35'),
+    ('čl. 2', 'pripada,\n36', 'pripada;\n36'),
+    ('čl. 2', 'unije,\n37', 'unije;\n37'),
+    ('čl. 2', 'trgovanja,\n38', 'trgovanja;\n38'),
+    ('čl. 2', 'trgovanja,\n39', 'trgovanja;\n39'),
+    ('čl. 2', 'društva,\n40', 'društva;\n40'),
+    ('čl. 2', 'zakonom,\n41', 'zakonom;\n41'),
+    ('čl. 2', 'javne registre i', 'javne registre, i'),
+    ('čl. 2', 'zajednički djeluju, ima direktno ili indirektno, 50%', 'zajednički djeluju ima, direktno ili indirektno, 50%'),
+    ('čl. 4', 'Srpske, ako', 'Srpske ako'),
+    ('čl. 5', 'usluga, bez', 'usluga bez'),
+    ('čl. 5', 'sporazumom, ili', 'sporazumom ili'),
+    ('čl. 9', 'banke, ne', 'banke ne'),
+    ('čl. 18', 'banke, ako', 'banke ako'),
+    ('čl. 23', 'zakona, ako', 'zakona ako'),
+    ('čl. 30', 'slučajevima, ako', 'slučajevima ako'),
+    ('čl. 33', 'banke, ako', 'banke ako'),
+    ('čl. 36', 'kapitala, nakon', 'kapitala nakon'),
+    ('čl. 42', 'istim licem i', 'istim licem, i'),
+    ('čl. 43', 'pravnom licu to', 'pravnom licu, to'),
+    ('čl. 44', 'učešća, ako', 'učešća ako'),
+    ('čl. 50', 'učešća, ako', 'učešća ako'),
+    ('čl. 62', 'odbora, ako', 'odbora ako'),
+    ('čl. 67', 'kontroli,\n2', 'kontroli;\n2'),
+    ('čl. 67', 'rizicima,\n3', 'rizicima;\n3'),
+    ('čl. 67', 'izvještajima,\n4', 'izvještajima;\n4'),
+    ('čl. 71', 'upravlјanja,\n2', 'upravlјanja;\n2'),
+    ('čl. 71', 'Agencije,\n3', 'Agencije;\n3'),
+    ('čl. 71', 'kapitalom,\n4', 'kapitalom;\n4'),
+    ('čl. 71', 'izmjene,\n5', 'izmjene;\n5'),
+    ('čl. 71', 'revizija,\n6', 'revizija;\n6'),
+    ('čl. 71', 'banke,\n7', 'banke;\n7'),
+    ('čl. 71', 'banke,\n8', 'banke;\n8'),
+    ('čl. 71', 'interesa,\n9', 'interesa;\n9'),
+    ('čl. 71', 'banke,\n10', 'banke;\n10'),
+    ('čl. 71', 'banke,\n11', 'banke;\n11'),
+    ('čl. 71', 'banke,\n12', 'banke;\n12'),
+    ('čl. 71', 'rad,\n13', 'rad;\n13'),
+    ('čl. 71', 'banke,\n14', 'banke;\n14'),
+    ('čl. 71', 'odnose,\n15', 'odnose;\n15'),
+    ('čl. 71', 'poslovanja,\n16', 'poslovanja;\n16'),
+    ('čl. 71', 'banke,\n17', 'banke;\n17'),
+    ('čl. 73', 'dužan je da bez odgađanja, u pisanoj formi, obavijesti nadzorni odbor banke o', 'dužan je da bez odgađanja u pisanoj formi obavijesti nadzorni odbor banke o'),
+    ('čl. 73', 'nadzornog odbora i', 'nadzornog odbora, i'),
+    ('čl. 74', 'saglasnost za obavlјanje funkcije člana uprave, ako:\n1) je saglasnost', 'saglasnost za obavlјanje funkcije člana uprave ako:\n1) je saglasnost'),
+    ('čl. 74', 'upravnika, ili', 'upravnika ili'),
+    ('čl. 74', 'saglasnost za obavlјanje funkcije člana uprave, ako:\n1) je član', 'saglasnost za obavlјanje funkcije člana uprave ako:\n1) je član'),
+    ('čl. 74', 'važi, ako', 'važi ako'),
+    ('čl. 77', 'naknade, koji', 'naknade koji'),
+    ('čl. 87', 'upravlјanja, koji', 'upravlјanja koji'),
+    ('čl. 87', 'rizicima, koji', 'rizicima koji'),
+    ('čl. 87', 'kontrola, koji', 'kontrola koji'),
+    ('čl. 89', 'rizicima,\n2', 'rizicima;\n2'),
+    ('čl. 89', 'rizicima,\n3', 'rizicima;\n3'),
+    ('čl. 89', 'interesa,\n4', 'interesa;\n4'),
+    ('čl. 89', 'izložena,\n5', 'izložena;\n5'),
+    ('čl. 92', 'tehničku podršku i', 'tehničku podršku, i'),
+    ('čl. 94', ', mjerenje odnosno', ', mjerenje, odnosno'),
+    ('čl. 95', 'tih područja i', 'tih područja, i'),
+    ('čl. 111', 'banka, direktno ili indirektno, bez', 'banka direktno ili indirektno bez'),
+    ('čl. 111', 'sektora, direktno ili indirektno, može', 'sektora direktno ili indirektno može'),
+    ('čl. 120', 'prodajna cijena\n3', 'prodajna cijena,\n3'),
+    ('čl. 128', 'predviđenim sporazumom o saradnji zaklјučenim između banaka', 'predviđenim sporazumom o saradnji, zaklјučenim između banaka'),
+    ('čl. 134', 'korisnika, u smislu ovog zakona, su', 'korisnika u smislu ovog zakona su'),
+    ('čl. 143', 'korisnika, u', 'korisnika u'),
+    ('čl. 143', 'ugovorom, obavijesti', 'ugovorom obavijesti'),
+    ('čl. 149', 'zakona, koji', 'zakona koji'),
+    ('čl. 158', 'kredita, u određenom periodu, može', 'kredita u određenom periodu može'),
+    ('čl. 163', 'uređena zakonom o', 'uređena Zakonom o'),
+    ('čl. 165', 'društvom, podnosi', 'društvom podnosi'),
+    ('čl. 166', 'izvještaje, ako', 'izvještaje ako'),
+    ('čl. 170', 'i nepristrasnost i', 'i nepristrasnost, i'),
+    ('čl. 177', 'banke, dužne', 'banke dužne'),
+    ('čl. 184', 'poslovanja banke uklјučujući', 'poslovanja banke, uklјučujući'),
+    ('čl. 184', 'i rizike i', 'i rizike, i'),
+    ('čl. 184', 'nadzora banke uzimajući', 'nadzora banke, uzimajući'),
+    ('čl. 186', 'nadzora banaka koji', 'nadzora banaka, koji'),
+    ('čl. 190', 'nadzora neophodno mogu', 'nadzora neophodno, mogu'),
+    ('čl. 193', 'ovog člana Agencija', 'ovog člana, Agencija'),
+    ('čl. 197', 'banci, Agencija', 'banci Agencija'),
+    ('čl. 200', 'više mjera i', 'više mjera, i'),
+    ('čl. 200', 'izložena,\n2', 'izložena;\n2'),
+    ('čl. 200', 'Agencije,\n3', 'Agencije;\n3'),
+    ('čl. 200', 'naknada,\n4', 'naknada;\n4'),
+    ('čl. 200', 'primjenu,\n5', 'primjenu;\n5'),
+    ('čl. 200', 'rezervisanja,\n6', 'rezervisanja;\n6'),
+    ('čl. 200', 'stavki,\n7', 'stavki;\n7'),
+    ('čl. 200', 'poslovanja,\n8', 'poslovanja;\n8'),
+    ('čl. 200', 'poslova,\n9', 'poslova;\n9'),
+    ('čl. 200', 'proizvoda,\n10', 'proizvoda;\n10'),
+    ('čl. 200', 'banke,\n11', 'banke;\n11'),
+    ('čl. 200', 'banke,\n12', 'banke;\n12'),
+    ('čl. 200', 'zaposlenima,\n13', 'zaposlenima;\n13'),
+    ('čl. 200', 'banke,\n14', 'banke;\n14'),
+    ('čl. 200', 'dobiti,\n15', 'dobiti;\n15'),
+    ('čl. 200', 'banke,\n16', 'banke;\n16'),
+    ('čl. 200', 'poslovanja,\n17', 'poslovanja;\n17'),
+    ('čl. 200', 'obaveza,\n18', 'obaveza;\n18'),
+    ('čl. 204', 'ona odredi i', 'ona odredi, i'),
+    ('čl. 205', 'člana, ako', 'člana ako'),
+    ('čl. 210', 'upravlјanja, kada', 'upravlјanja kada'),
+    ('čl. 210', 'člana, ako', 'člana ako'),
+    ('čl. 215', 'društva na konsolidovanom osnovu', 'društva na konsolidovanom osnovu.'),
+    ('čl. 215', 'u cjelini i', 'u cjelini, i'),
+    ('čl. 219', 'rizicima, koje', 'rizicima koje'),
+    ('čl. 222', 'imovine banke osim', 'imovine banke, osim'),
+    ('čl. 223', 'poslovanjem, odgovaraju', 'poslovanjem odgovaraju'),
+    ('čl. 229', 'banke, ako', 'banke ako'),
+    ('čl. 229', 'pojedinačnog slučaja i', 'pojedinačnog slučaja, i'),
+    ('čl. 230', 'je manje i', 'je manje, i'),
+    ('čl. 230', 'elemenata kapitala prestaju', 'elemenata kapitala, prestaju'),
+    ('čl. 231', 'zakona, ako', 'zakona ako'),
+    ('čl. 231', 'nastati,\n2', 'nastati;\n2'),
+    ('čl. 231', 'obaveza,\n3', 'obaveza;\n3'),
+    ('čl. 231', 'podrška,\n4', 'podrška;\n4'),
+    ('čl. 231', 'utvrđuje Agencija i', 'utvrđuje Agencija, i'),
+    ('čl. 236', 'mjera restrukturiranja Agencija', 'mjera restrukturiranja, Agencija'),
+    ('čl. 236', 'ugovorne strane uklјučujući', 'ugovorne strane, uklјučujući'),
+    ('čl. 240', 'banaka, imaju', 'banaka imaju'),
+    ('čl. 240', 'dijela, sa', 'dijela sa'),
+    ('čl. 241', 'restrukturiranju, ili', 'restrukturiranju ili'),
+    ('čl. 241', 'obavezama, i', 'obavezama i'),
+    ('čl. 245', 'restrukturiranju, ili', 'restrukturiranju ili'),
+    ('čl. 249', '. godine\nukupnih', '. godine,\nukupnih'),
+    ('čl. 252', 'banke, u', 'banke u'),
+    ('čl. 255', 'restrukturiranju, akcionarima', 'restrukturiranju akcionarima'),
+    ('čl. 257', 'člana, Agencija', 'člana Agencija'),
+    ('čl. 258', 'banka, utvrđeno', 'banka utvrđeno'),
+    ('čl. 259', '. godine\nukupnih', '. godine,\nukupnih'),
+    ('čl. 269', ', takođe nemaju', ', takođe, nemaju'),
+    ('čl. 274', 'banke,\n2', 'banke;\n2'),
+    ('čl. 285', 'banka, ako', 'banka ako'),
+    ('čl. 287', 'ovog zakona\n11', 'ovog zakona,\n11'),
+    ('čl. 292', '3.,', '3,'),
+    ('čl. 292', '), dužna', ') dužna'),
+    ('čl. 294', 'saglasnosti Agencije koji', 'saglasnosti Agencije, koji'),
+]
 # (article, adopted text, gazette text): the same, corrected before the paragraph and item numbers are taken from the
 # gazette page, where the slip keeps the line from being matched with its numbered gazette line.
 RS_TEXT_FIXES_4_17 = [
@@ -123,7 +299,15 @@ NOTES_BANKE = [
     "'ovog zakona' in čl. 74, 'se izračunava' for 'izračunava se' in čl. 37, a doubled 'člana' in čl. 236, a stray 'i' "
     "closing čl. 120 st. 2 t. 2), 'roba' for 'robe' in čl. 249, and 'st. 1. do' for 'st. od 1. do' in čl. 258 (twice) and "
     "čl. 291. After them the texts are the same word for word, every paragraph and item number, title and division title "
-    "included. Punctuation was not compared: the gazette closes list items with ';' where the adopted text has ','. The "
+    "included. Then compared again keeping case and the marks . , ; : ( ) / (rs_education option 'strict', MH-362): 170 "
+    "more differences, each corrected to the gazette's wording (rs_banking.py RS_STRICT_4_17): 84 list items the gazette "
+    "closes with ';' where the adopted text has ',' (čl. 2, 67, 71, 89, 200, 231, 274), commas the gazette adds or leaves "
+    "out (e.g. čl. 111 'da banka direktno ili indirektno bez prethodne saglasnosti'), the full stop that closes čl. 215 "
+    "st. 1 ('na konsolidovanom osnovu.'), the comma of čl. 2 t. 12 podt. 1 ('zajednički djeluju ima, direktno ili "
+    "indirektno,', where the adopted text has 'djeluju, ima direktno ili indirektno,') and 'Zakonom o lizingu' (čl. 163 "
+    "st. 2). After them the texts are the same token for token; the 'old' text of eight edits of 45/25 (čl. 2 t. 7, 21, "
+    "22, 23, 25, 39 and 41, čl. 230) was rewritten with that punctuation, and 106 quotes of norms.jsonl and the quotes of "
+    "BIH-0111 and BIH-0112 that cite the changed sentences were brought in line. The "
     "adopted texts of 54/19 and 45/25 differ from their gazette pages in one word each, both slips of the adopted text "
     "('Službeni glasnika' in 54/19 čl. 1; 'dugih mjera' in 45/25 čl. 32, new čl. 200a t. 7, written 'drugih' as the "
     "gazette prints it); the adopted text of 63/24 and its gazette page are the same word for word. 'python3 "
@@ -172,6 +356,23 @@ RS_GAZETTE_59_13 = [
     ("čl. 41", "Republike Srpske'', broj 10/98", "Republike Srpske'', br. 10/98"),
 ]
 
+# (article, adopted text, gazette text): the strict comparison with the gazette page of 59/13 (case and the marks
+# . , ; : ( ) /, rs_education.strict_words; MH-362) found these differences, which the word comparison let through;
+# the text follows the gazette.
+RS_STRICT_59_13 = [
+    ('čl. 2', 'o Makroprudencijalnoj kontroli', 'o makroprudencijalnoj kontroli'),
+    ('čl. 4', 'sistema, i', 'sistema i'),
+    ('čl. 17', 'Ombudsmana, koja', 'Ombudsmana koja'),
+    ('čl. 17', 'zakonom, primjenjuju', 'zakonom primjenjuju'),
+    ('čl. 22', 'i obaveza vrši', 'i obaveza, vrši'),
+    ('čl. 27', 'članu upravnog odbora', 'članu Upravnog odbora'),
+    ('čl. 27', 'člana upravnog odbora', 'člana Upravnog odbora'),
+    ('čl. 30', 'odobrenja, koje', 'odobrenja koje'),
+    ('čl. 34', 'rad, ako', 'rad ako'),
+    ('čl. 41', 'direktora Agencije koji', 'direktora Agencije, koji'),
+    ('čl. 42', 'člana, primjenjuju', 'člana primjenjuju'),
+]
+
 NOTES_AGENCIJA = [
     "Not an official consolidated text: none exists on an official site. The text is the Zakon o Agenciji za bankarstvo "
     "Republike Srpske as published in Službeni glasnik Republike Srpske 59/13 (15 July 2013, " + TOC + "; adopted by the "
@@ -193,7 +394,11 @@ NOTES_AGENCIJA = [
     "places, each corrected to the gazette's wording (rs_banking.py RS_GAZETTE_59_13): 'uređuje se' for 'uređuju se' (čl. "
     "1, čl. 5 st. 3, čl. 36 st. 2), 'smatra se' for 'smatraju se' (čl. 29), 'na pojedinačnoj ili konsolidovanoj osnovi' "
     "for 'na pojedinačnom ili konsolidovanom osnovu' (čl. 30), 'tijelima koje' for 'tijelima koji' (čl. 31) and 'broj' "
-    "for 'br.' (čl. 41). After them the texts are the same word for word. The adopted text prints the chapter titles 'I "
+    "for 'br.' (čl. 41). After them the texts are the same word for word. Then compared again keeping case and the marks "
+    ". , ; : ( ) / (rs_education option 'strict', MH-362): 11 more differences, each corrected to the gazette's wording "
+    "(rs_banking.py RS_STRICT_59_13): 8 commas (čl. 4, 17, 22, 30, 34, 41, 42) and 3 in case: 'Odluka … o "
+    "makroprudencijalnoj kontroli' (čl. 2 t. e)) and 'Upravnog odbora' twice in čl. 27. After them the texts are the same "
+    "token for token, and 8 quotes of norms.jsonl that cite the changed sentences were brought in line. The adopted text prints the chapter titles 'I "
     "OSNOVNE ODREDBE', the gazette 'I - ОСНОВНЕ ОДРЕДБЕ'; kept. The paragraph numbers of čl. 19, 24 and 27, which the .doc "
     "lacks, were taken from the gazette page.",
     "4/17 was checked against its gazette page only in part: the Ministry of Finance's PDF of the bank law 4/17 continues "
@@ -214,6 +419,7 @@ NOTES_AGENCIJA = [
 ACTS = [
     {
         "slug": "zakon-o-bankama-republike-srpske",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o bankama Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
         "published": {"issue": "4/17", "date": "2017-01-17",
@@ -260,7 +466,7 @@ ACTS = [
              "gazette_wording": [("samo primjenom dugih mjera", "samo primjenom drugih mjera")]},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_4_17]
+                        for c in RS_GAZETTE_4_17 + RS_STRICT_4_17]
                        + [{"op": "replace", "article": "čl. 286", "field": "heading", "old": "Bosne i Hecegovine i",
                            "new": "Bosne i Hercegovine i"}],
         "notes": NOTES_BANKE,
@@ -272,6 +478,7 @@ ACTS = [
     },
     {
         "slug": "zakon-o-agenciji-za-bankarstvo-republike-srpske",
+        "strict": True,   # compared with case and punctuation too (MH-362)
         "title": "Zakon o Agenciji za bankarstvo Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 59/13, 4/17",
         "published": {"issue": "59/13", "date": "2013-07-15", "source": TOC},
@@ -293,7 +500,7 @@ ACTS = [
              "file": "Zakon_o_izmj_i_dop_Zakona_o__Agenciji_za_bankarstvo_la.zip", "end": "Broj: 02/1-021-1573/16"},
         ],
         "corrections": [{"op": "replace", "article": c[0], "old": c[1], "new": c[2], "count": (c[3:] or (1,))[0]}
-                        for c in RS_GAZETTE_59_13],
+                        for c in RS_GAZETTE_59_13 + RS_STRICT_59_13],
         "notes": NOTES_AGENCIJA,
         "recipe": "rs_banking.py",
         "other_urls": [LIST + "?combine=Agenciji%20za%20bankarstvo", LIST + "/zakon-o-agenciji-za-bankarstvo-republike-srpske",

@@ -148,7 +148,7 @@ def src (article : String) : Source :=
     gazette := "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25", article }
 
 /-- čl. 231 st. 3: "Smatra se da je stanje banke takvo da ona ne može ili vjerovatno neće moći
-nastaviti sa poslovanjem u smislu ovog zakona, ako je ispunjen najmanje jedan od slјedećih uslova"
+nastaviti sa poslovanjem u smislu ovog zakona ako je ispunjen najmanje jedan od slјedećih uslova"
 (the present facts of tač. 1 to 4, with the exceptions of tač. 3 and 4). -/
 def cannotContinue (s : Situation) : Bool :=
   s.licenceGrounds || s.assetsBelowLiabilities || (s.illiquid && !s.shortTermSupport) ||

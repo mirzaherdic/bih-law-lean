@@ -17,8 +17,8 @@ the corpus).
   zadržavanje organa upravlјanja i višeg rukovodstva neophodno za postizanje cilјeva
   restrukturiranja". The "organi upravlјanja" are the supervisory board and the management board
   (čl. 52 st. 3).
-* čl. 74 st. 1 tač. 4: "Agencija oduzima saglasnost za obavlјanje funkcije člana uprave, ako: … 4)
-  imenuje privremenog ili posebnog upravnika, ili pokrene postupak likvidacije banke." St. 3: where
+* čl. 74 st. 1 tač. 4: "Agencija oduzima saglasnost za obavlјanje funkcije člana uprave ako: … 4)
+  imenuje privremenog ili posebnog upravnika ili pokrene postupak likvidacije banke." St. 3: where
   the Agency withdraws a member's consent, the supervisory board must within five days dismiss the
   member and appoint an acting member under čl. 70 st. 8.
 * čl. 62 st. 1 tač. 4: the same for members of the supervisory board ("Agencija oduzima saglasnost

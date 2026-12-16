@@ -10,8 +10,8 @@ text in `corpus/` has the amendments applied). Formalized in MH-338.
 The texts. 'Postupak restrukturiranja sprovodi se u skladu sa slјedećim načelima: … 3) organi upravlјanja i
 po potrebi više rukovodstvo banke se razrješavaju, osim kada se, zavisno od konkretnih okolnosti, smatra da
 je potpuno ili djelimično zadržavanje organa upravlјanja i višeg rukovodstva neophodno za postizanje cilјeva
-restrukturiranja' (čl. 223 st. 1). 'Agencija oduzima saglasnost za obavlјanje funkcije člana uprave, ako: …
-4) imenuje privremenog ili posebnog upravnika, ili pokrene postupak likvidacije banke.' (čl. 74 st. 1); the
+restrukturiranja' (čl. 223 st. 1). 'Agencija oduzima saglasnost za obavlјanje funkcije člana uprave ako: …
+4) imenuje privremenog ili posebnog upravnika ili pokrene postupak likvidacije banke.' (čl. 74 st. 1); the
 supervisory board must then dismiss the member within five days (st. 3). 'Agencija oduzima saglasnost za
 obavlјanje funkcije člana nadzornog odbora, ako: … 4) Agencija imenuje privremenog ili posebnog upravnika'
 (čl. 62 st. 1). Special administration: the Agency appoints one or more special administrators 'ako ocijeni
@@ -92,8 +92,8 @@ def retain : Norm Case Fate :=
     scope := fun s => s.restructuring = true ∧ necessary.Holds s
     deontic := .permission fun _ c => c = .keptOnBoard }
 
-/-- Čl. 74 st. 1 tač. 4: "Agencija oduzima saglasnost za obavlјanje funkcije člana uprave, ako: … 4) imenuje
-privremenog ili posebnog upravnika, ili pokrene postupak likvidacije banke."
+/-- Čl. 74 st. 1 tač. 4: "Agencija oduzima saglasnost za obavlјanje funkcije člana uprave ako: … 4) imenuje
+privremenog ili posebnog upravnika ili pokrene postupak likvidacije banke."
 
 Conditions encoded: a temporary or special administrator appointed, or liquidation opened. Compliant: the
 consent is withdrawn, so the member does not stay on the board. -/

@@ -12,7 +12,7 @@ da su ispunjeni slјedeći uslovi: 1) da je stanje banke takvo da ona ne može i
 nastaviti sa poslovanjem, 2) da nije razumno očekivati da bi bilo koja druga mjera … mogla u razumnom roku
 otkloniti smetnje za nastavak poslovanja banke …, 3) da je restrukturiranje banke u javnom interesu'
 (čl. 231 st. 1). 'Smatra se da je stanje banke takvo da ona ne može ili vjerovatno neće moći nastaviti sa
-poslovanjem u smislu ovog zakona, ako je ispunjen najmanje jedan od slјedećih uslova: … 3) banka je
+poslovanjem u smislu ovog zakona ako je ispunjen najmanje jedan od slјedećih uslova: … 3) banka je
 nelikvidna …, osim ako joj je za te namjene već odobrena kratkoročna javna finansijska podrška' (st. 3).
 Compulsory liquidation: 'Agencija pokreće postupak prinudne likvidacije banke u slјedećim slučajevima:
 1) ako usvoji izvještaj privremenog upravnika …, 2) ako banka ne može ili vjerovatno neće moći nastaviti
