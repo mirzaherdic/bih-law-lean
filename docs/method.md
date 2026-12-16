@@ -154,6 +154,33 @@ The twelve findings certified before this rule (MH-260) were cross-checked in MH
 MH-267 (ten certified, BIH-0022 and BIH-0029 back to candidate); the transitional `UNCHECKED` list
 of `scripts/check_findings.py` was removed with the last of them.
 
+## Proof integrity
+
+`lake build` checks every proof, but Lean also accepts proofs that are not checked: `sorry` (a warning
+only), a new `axiom`, `native_decide` (the compiler's word, not the kernel's), and metaprograms or options
+that bypass the kernel. `python3 scripts/audit/run.py` (in CI after `lake build`, MH-344) rejects them:
+
+1. A source scan (`scripts/audit/scan.py`, also run by `check_findings.py`) of every `BihLaw/**/*.lean`,
+   ignoring comments and strings: no `sorry`/`admit`, `native_decide`/`+native`, `axiom`, `unsafe`,
+   `implemented_by`/`extern`, `#eval`/`run_cmd`/`elab`/`macro`/`syntax`/`initialize`, `#exit`,
+   `set_option debug.…`; `opaque` only in `BihLaw/Defeasible.lean`.
+2. An audit of the built environment (`scripts/audit/Check.lean.tmpl`): every declaration of a `BihLaw`
+   module depends on no axiom but Lean's standard three (`propext`, `Quot.sound`, `Classical.choice`);
+   none is an axiom or unsafe (the compiler's own auxiliaries aside); opaque constants only from
+   `ALLOWED_OPAQUE` in `run.py`; and every theorem `findings.json` and `lint.json` name exists as a theorem.
+
+**Axioms and open terms differ.** An axiom asserts a proposition without proof; every theorem may use it,
+and it shows only in `#print axioms`. `OpenTerm.Holds` is an opaque *constant*: it asserts nothing, so
+nothing about it can be proved, and a theorem that needs it to hold takes `Determined [t] s` as a
+hypothesis in its own statement, where the reader sees it and the finding lists it in `open_terms`. A new
+opaque constant needs the same reasoning and an entry in `ALLOWED_OPAQUE`; a new axiom is never allowed.
+
+The negative controls (`scripts/audit/test_audit.py`, fictional fixtures in `scripts/audit/fixtures/`) show
+the check works: a fictional conflict and its repaired version (with a proof of no conflict) pass; the
+conflict's proof, unchanged, fails to compile on the repaired norms; and `sorry`, an axiom, `native_decide`
+or `#exit` standing in for that proof is rejected. A passing audit says only that the theorems are proved
+from their statements; whether the statements say what the articles say is the cross-check's job.
+
 ## Recording a finding
 
 `findings/findings.json` holds one object per finding (schema checked by

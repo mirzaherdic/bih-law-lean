@@ -1,0 +1,63 @@
+/-
+Proof integrity audit of a built Lean environment (MH-344), filled in by scripts/audit/run.py: it is
+appended to the imports (`import BihLaw`) or to a fixture, and `@REQUIRED@` becomes the list of theorem
+names that must exist.
+
+Audited: every constant of a module under `BihLaw` and every constant of the file itself.
+- No axiom is declared, except the compiler's own unsafe auxiliaries (`…_spec_n`), which the kernel
+  never lets a safe declaration use.
+- No unsafe declaration other than such compiler auxiliaries (`…_cstage2`, `…_closed_n`).
+- Opaque constants only from `@OPAQUE@` (open terms: nothing about them can be proved, so a theorem
+  that needs one takes it as a hypothesis in its statement).
+- Every safe declaration depends on no axiom outside `@ALLOWED@` (`sorry` is `sorryAx`,
+  `native_decide` is `Lean.ofReduceBool`, a new `axiom` is itself).
+- Each required name is a theorem.
+Each problem is an error line `AUDIT: …`; the summary is an info line `AUDIT OK: …`.
+-/
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let allowed : List Name := @ALLOWED@
+  let allowedOpaque : List Name := @OPAQUE@
+  let required : List String := @REQUIRED@
+  let mut roots : Array Name := #[]
+  let mut problems : Array String := #[]
+  let mut audited := 0
+  let mut consts : Array (Name × ConstantInfo) := #[]
+  for (name, info) in env.constants.map₁.toList do
+    let some idx := env.getModuleIdxFor? name | continue
+    if (`BihLaw).isPrefixOf env.header.moduleNames[idx.toNat]! then
+      consts := consts.push (name, info)
+  for (name, info) in env.constants.map₂.toList do
+    consts := consts.push (name, info)
+  for (name, info) in consts do
+    audited := audited + 1
+    let compilerAux := info.isUnsafe && name.isInternal
+    match info with
+    | .axiomInfo _ =>
+      unless compilerAux do problems := problems.push s!"{name} is an axiom"
+    | .opaqueInfo _ =>
+      unless allowedOpaque.contains name do
+        problems := problems.push s!"{name} is opaque and not in the allowed list"
+    | _ => pure ()
+    if info.isUnsafe && !compilerAux then
+      problems := problems.push s!"{name} is unsafe"
+    unless info.isUnsafe do roots := roots.push name
+  -- one traversal for the whole environment, and a second per declaration only when it fails
+  let (_, st) := ((roots.forM fun c => CollectAxioms.collect c).run env).run {}
+  let bad := st.axioms.filter (fun a => !allowed.contains a)
+  unless bad.isEmpty do
+    for c in roots do
+      if c.isInternal then continue
+      let (_, s) := ((CollectAxioms.collect c).run env).run {}
+      let b := s.axioms.filter (fun a => !allowed.contains a)
+      unless b.isEmpty do problems := problems.push s!"{c} depends on {b.toList}"
+  let mut theorems := 0
+  for r in required do
+    match env.find? r.toName with
+    | some (.thmInfo _) => theorems := theorems + 1
+    | some _ => problems := problems.push s!"{r} is not a theorem"
+    | none => problems := problems.push s!"{r} does not exist in the built environment"
+  for p in problems do logError s!"AUDIT: {p}"
+  if problems.isEmpty then
+    logInfo s!"AUDIT OK: {audited} declarations audited, axioms used {st.axioms.toList}, {theorems} named theorems found"
