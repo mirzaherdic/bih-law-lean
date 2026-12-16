@@ -24,7 +24,7 @@ states each as a theorem proved by `decide`, so `lake build` fails if one is wro
 collision the module also proves the priority verdict on the BiH norms: `GenuineConflictAt` at the
 grid point (crossing conditions, one act) or `Settled` (one condition strictly narrower). Raw
 collisions are compared with findings/findings.json (duplicates) and exported as finding drafts in
-`documentation/discovery/mh-387-candidates.json`; none is written into findings.json by this script.
+`documentation/discovery/mh-394-candidates.json`; none is written into findings.json by this script.
 
 Finite features (MH-374): yes/no flags and small categories (`features`, each quoted from the article
 that defines it) are fields of a finite type, never measures. A rule may test them (`given`: feature,
@@ -65,6 +65,12 @@ conditions and their clash as a threshold condition (`BihLaw.Discovery.pairCond`
 derived thresholds are in the grid. `limited_by` reads a permission with a prohibition of its own paragraph
 that bounds it (quoted, with the reading); the `noexc` variant drops it. A citation may name a sentence of a
 paragraph (`čl. 61 st. 2 sentence 2`).
+
+MH-394: two shares of one measure are compared exactly in Lean (`Lim.lt2`, a finite case split); shares of two
+measures stay unsupported. Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može biti
+veće od', 'ne može preći' and 'ne može … imati … koji prelazi'. A citation may name a clause of a sentence
+(`čl. 94 st. 4 clause 2`: split at ', a ' and ', niti '). A measure may list several `share_words` when the act
+writes it in several ways, each in one of its quotes (`evidence`, `also`), backed by its definition (`defined`).
 """
 import argparse
 import itertools
@@ -80,12 +86,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
-RESULTS = ROOT / "documentation/discovery/mh-387-results.json"
-CANDIDATES = ROOT / "documentation/discovery/mh-387-candidates.json"
-COST = ROOT / "documentation/discovery/mh-387-cost.json"
+RESULTS = ROOT / "documentation/discovery/mh-394-results.json"
+CANDIDATES = ROOT / "documentation/discovery/mh-394-candidates.json"
+COST = ROOT / "documentation/discovery/mh-394-cost.json"
 LEAN_DIR = ROOT / "BihLaw/Discovery"
 PROBE_DIR = ROOT / ".lake/discovery"
-ISSUE = "MH-387"
+ISSUE = "MH-394"
 FOUND_AT = "2026-12-16"
 
 OPS = {"lt", "le", "gt", "ge", "eq"}
@@ -111,8 +117,16 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
     return out
 
 
-CITE = re.compile(r"^(čl\. [0-9]+[a-z]?)(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?$")
+CITE = re.compile(r"^(čl\. [0-9]+[a-z]?)(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?"
+                  r"(?: clause ([0-9]+))?$")
+CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")
 SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
+
+
+def clauses(text: str) -> list[str]:
+    """A sentence's clauses (MH-394): split at ', a ' and ', niti ', which join two rules in one sentence
+    ('… ne smije …, a … ne može preći …')."""
+    return CLAUSE_SPLIT.split(text.strip())
 
 
 def sentences(text: str) -> list[str]:
@@ -144,7 +158,11 @@ def locate(arts: dict, cite: str) -> str | None:
     if m.group(4) and text is not None:
         ss = sentences(text)
         n = int(m.group(4))
-        return ss[n - 1] if 1 <= n <= len(ss) else None
+        text = ss[n - 1] if 1 <= n <= len(ss) else None
+    if m.group(5) and text is not None:
+        cs = clauses(text)
+        n = int(m.group(5))
+        text = cs[n - 1] if 1 <= n <= len(cs) and len(cs) > 1 else None
     return text
 
 
@@ -277,7 +295,12 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
 PERMISSION_WORDS = re.compile(r"(?<!\bne )\bmo(že|gu)\b")
 DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b")
 PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b")
-CEILING_WORDS = re.compile(r"\bneće preći\b|\bne smije preći\b|\bne (može|mogu) se \w+ u iznosu većem od\b|\bnajviše\b")
+CEILING_WORDS = re.compile(r"\bneće preći\b"
+                           r"|\bne (smije|smiju|može|mogu) (preći|prelaziti)\b"  # MH-394: 'ne smije prelaziti', 'ne može preći'
+                           r"|\bne (smije|smiju|može|mogu) biti već(i|a|e) od\b"  # 'ne smije biti veći od', 'ne može biti veće od'
+                           r"|\bne (može|mogu) se \w+ u iznosu većem od\b"
+                           r"|\bne (može|mogu)\b[^.;%]*\bkoj[iae] prelaz[ie]\b"  # 'ne može … imati … učešće … koji prelazi'
+                           r"|\bnajviše\b")
 PERCENT = re.compile(r"^(\d+)(?:,(\d+))?%$")
 RANGE = re.compile(r"čl\.\s*(\d+)\.?\s*-\s*(\d+)\.?")
 
@@ -357,17 +380,33 @@ def check_bound_out(sch: dict, spec: dict, text: str, stance: str | None, label:
             problems.append(f"{label}: '{hi['share']}' is not a percentage")
         if m["unit"] != oc["unit"]:
             problems.append(f"{label}: the share of {m['field']} ({m['unit']}) is not in the outcome's unit ({oc['unit']})")
-        sw = m.get("share_words", "")
-        if not sw or norm_ws(sw) not in norm_ws(m["evidence"]["quote"]):
+        sws = share_words(m)
+        own = [norm_ws(e["quote"]) for e in measure_quotes(m)]
+        if not sws or not all(any(norm_ws(sw) in q for q in own) for sw in sws):
             problems.append(f"{label}: measure {m['field']} has no share_words in its own quote")
+        if len(sws) > 1 and not m.get("defined"):
+            problems.append(f"{label}: measure {m['field']} has several share_words but no definition (defined)")
         pos = norm_ws(words).find(f"{hi['share']} ")
         tail = norm_ws(words)[pos + len(hi["share"]) + 1:] if pos >= 0 else ""
-        if pos < 0 or not (tail.startswith(sw) or tail.startswith(f"od {sw}")):
-            problems.append(f"{label}: the words do not give {hi['share']} of '{sw}'")
+        if pos < 0 or not any(tail.startswith(sw) or tail.startswith(f"od {sw}") for sw in sws):
+            problems.append(f"{label}: the words do not give {hi['share']} of '{' / '.join(sws)}'")
         elif not CEILING_WORDS.search(norm_ws(words)[:pos]):
             problems.append(f"{label}: no ceiling word ('neće preći', 'ne … u iznosu većem od') before {hi['share']}")
         return problems
     return [f"{label}: hi must be null, const or share"]
+
+
+def share_words(m: dict) -> list[str]:
+    """The words a share of the measure follows ('1,5% procijenjene vrijednosti ugovora'): one string, or a list
+    when the act writes the measure in several ways ('njenog regulatornog kapitala', 'priznatog kapitala banke';
+    MH-394), each in one of the measure's quotes and the list backed by the definition (`defined`)."""
+    sw = m.get("share_words")
+    return [sw] if isinstance(sw, str) and sw else list(sw or [])
+
+
+def measure_quotes(m: dict) -> list[dict]:
+    """The measure's evidence, the further quotes of its share words (`also`) and its definition (`defined`)."""
+    return [m["evidence"]] + list(m.get("also", [])) + ([m["defined"]] if m.get("defined") else [])
 
 
 def bound_lean(sch: dict, spec: dict) -> str:
@@ -672,7 +711,7 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
         if sch[key] != want:
             problems.append(f"{sch['id']}: {key} '{sch[key]}' differs from meta.json '{want}'")
     norms = norms_index(sch["act_dir"], root)
-    evid = [m["evidence"] for m in sch["measures"]] + [o for o in sch.get("outside", [])]
+    evid = [e for m in sch["measures"] for e in measure_quotes(m)] + [o for o in sch.get("outside", [])]
     if sch.get("domain"):
         evid.append(sch["domain"]["evidence"])
     elif not sch.get("no_domain_why"):
@@ -780,7 +819,8 @@ def opens(sch: dict) -> list[str]:
 def ident(cite: str) -> str:
     """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'."""
     m = CITE.match(cite)
-    parts = [m.group(1)[4:]] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else [])
+    parts = [m.group(1)[4:]] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
+        ([f"k{m.group(5)}"] if m.group(5) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
     return "c" + "_".join(p.translate(tr) for p in parts)
 
@@ -1109,14 +1149,27 @@ def known_findings(root: Path = ROOT) -> list[dict]:
     return json.loads((root / "findings/findings.json").read_text(encoding="utf8"))
 
 
-def duplicates(sch: dict, pair: list[str], findings: list[dict]) -> list[dict]:
-    """Findings of the same act citing both provisions of the pair."""
+def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict, bool]]:
+    """Findings citing both provisions of the pair in the schedule's act, each with whether all its norms are of
+    that act."""
     out = []
     for f in findings:
-        arts = {n["article"] for n in f["norms"] if n["act"] == sch["act"] and n["jurisdiction"] == sch["jurisdiction"]}
+        same = [n["act"] == sch["act"] and n["jurisdiction"] == sch["jurisdiction"] for n in f["norms"]]
+        arts = {n["article"] for n, ok in zip(f["norms"], same) if ok}
         if all(c in arts for c in pair):
-            out.append({"id": f["id"], "status": f["status"], "kind": f["kind"]})
+            out.append(({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, all(same)))
     return out
+
+
+def duplicates(sch: dict, pair: list[str], findings: list[dict]) -> list[dict]:
+    """Findings of the same act citing both provisions of the pair, and no provision of another act."""
+    return [e for e, own in citing(sch, pair, findings) if own]
+
+
+def related(sch: dict, pair: list[str], findings: list[dict]) -> list[dict]:
+    """Findings citing both provisions of the pair together with provisions of another act (a law against its
+    bylaw, MH-394): not duplicates of an intra-act collision, but listed for the reader."""
+    return [e for e, own in citing(sch, pair, findings) if not own]
 
 
 def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple[dict, list]:
@@ -1154,6 +1207,7 @@ def analyse(schedules: list[dict], answers: dict, findings: list[dict]) -> tuple
             cols = collisions(sch, ans, name)
             for c in cols:
                 c["duplicates"] = duplicates(sch, c["pair"], findings) if v is None or v.get("auto") else []
+                c["related"] = related(sch, c["pair"], findings) if v is None or v.get("auto") else []
             gaps = a.get("gaps")
             ve = {"name": name, "kind": "text" if v is None else v["kind"],
                   "overlaps": summary(a["overlaps"]), "gaps": summary(gaps) if gaps else "not searched",
@@ -1464,12 +1518,12 @@ def aggregator(schedules: list[dict]) -> str:
              "import BihLaw.Discovery.PermissionDemo", "import BihLaw.Discovery.ShareDemo"]
     lines += [f"import BihLaw.Discovery.{s['module']}" for s in schedules]
     lines += ["", "/-!", "# BihLaw.Discovery", "",
-              "MH-355, MH-374, MH-383, MH-387 (Lexifina 9, 9b, 9c, 9d): deterministic discovery on structured fee and",
+              "MH-355, MH-374, MH-383, MH-387, MH-394 (Lexifina 9, 9b–9e): deterministic discovery on structured fee and",
               "threshold schedules, with finite yes/no and category features, set-valued outcomes and permissions, and",
               "bounds that are a share of a measure. The schedule modules are generated by `scripts/discovery/run.py`;",
               "`FeatureDemo`, `PermissionDemo` and `ShareDemo` are the hand-written fictional controls. The pilot and its",
-              "review are in `documentation/discovery/mh-355.md`, `mh-374.md`, `mh-383.md` and `mh-387.md`. Nothing",
-              "here is a finding or changes one.", "-/", ""]
+              "review are in `documentation/discovery/mh-355.md`, `mh-374.md`, `mh-383.md`, `mh-387.md` and `mh-394.md`.",
+              "Nothing here is a finding or changes one.", "-/", ""]
     return "\n".join(lines)
 
 # ---------------------------------------------------------------- main
@@ -1536,6 +1590,7 @@ def main(argv=None) -> int:
                   + (f", unreachable {v['unreachable']}" if v["unreachable"] else "")
                   + "".join(f"\n    collision {c['pair']} at {c['witness']}: {c['verdict']}"
                             + (f", duplicate of {[d['id'] + ' (' + d['status'] + ')' for d in c['duplicates']]}" if c["duplicates"] else "")
+                            + (f", related {[d['id'] + ' (' + str(d['scope']) + ')' for d in c['related']]}" if c["related"] else "")
                             for c in v["collisions"]))
         for k in e["known"]:
             print(f"  known {k['finding']} ({k['role']}): {'found, ' + k['verdict'] if k['found'] else 'MISSED'}")
