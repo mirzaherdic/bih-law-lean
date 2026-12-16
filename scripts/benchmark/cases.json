@@ -1,0 +1,49 @@
+{
+  "issue": "MH-354",
+  "frozen_at": "2026-12-16",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it.",
+  "cases": [
+    {
+      "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0075.lean",
+      "existing": ["BihLaw/Findings/Bih0075.lean", "BihLaw/Findings/Bih0075CrossCheck.lean", "BihLaw/Patterns/Bih0075.lean"],
+      "expected": "found", "found_at": "9 000 000 KM (tač. f vs tač. g)", "certificate": "GenuineConflictAt",
+      "controls": ["repaired tač. g ('veća od'): no overlap, no gap (verified)", "fening reading: 5 uncovered intervals (fixture, not findings)"]
+    },
+    {
+      "id": "BIH-0057", "status": "certified", "kind": "duty_conflict", "shape": "floor computed from the case vs cap",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0057.lean",
+      "existing": ["BihLaw/Findings/Bih0057.lean", "BihLaw/Findings/Bih0057CrossCheck.lean"],
+      "expected": "unsupported", "found_at": "per-year workaround, net reading only: 19 years and more", "certificate": "none (workaround breaks specialis)",
+      "controls": ["gross reading: unsupported", "repaired cap of 24 thirds: no clash (verified, up to 24 years)"]
+    },
+    {
+      "id": "BIH-0124", "status": "certified", "kind": "permission_conflict", "shape": "permission vs penalty at a threshold",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0124.lean",
+      "existing": ["BihLaw/Findings/Bih0124.lean", "BihLaw/Findings/Bih0124CrossCheck.lean"],
+      "expected": "found", "found_at": "30 000 KM (a contrario permission vs čl. 100 st. 4)", "certificate": "none (adapter takes duties only)",
+      "controls": ["text without the a contrario reading: no clash", "repaired penalty ('u većem iznosu'): no clash (verified)"]
+    },
+    {
+      "id": "BIH-0076", "status": "certified", "kind": "duty_conflict", "shape": "two yes/no conditions, yes/no conduct",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0076.lean",
+      "existing": ["BihLaw/Findings/Bih0076.lean", "BihLaw/Findings/Bih0076CrossCheck.lean"],
+      "expected": "found", "found_at": "unplanned direct agreement", "certificate": "GenuineConflictAt",
+      "controls": ["repaired čl. 18 st. 3 with an exception: no collision over all situations (verified)"]
+    },
+    {
+      "id": "BIH-0015", "status": "rejected", "kind": "duty_conflict", "shape": "two deadlines, nested conditions",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0015.lean",
+      "existing": ["BihLaw/Findings/Bih0015.lean"],
+      "expected": "settled", "found_at": "moved without notice and not findable (8 vs 15 days)", "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "controls": []
+    },
+    {
+      "id": "BIH-0084", "status": "rejected", "kind": "duty_conflict", "shape": "procedure by value thresholds over two amounts",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0084.lean",
+      "existing": [],
+      "expected": "settled", "found_at": "0 KM / 0 KM a year (every purchase up to 6 000 KM)", "certificate": "Settled (specialis), ¬ GenuineConflict",
+      "controls": []
+    }
+  ]
+}

@@ -15,3 +15,4 @@ import BihLaw.Collective
 import BihLaw.CollectiveDemo
 import BihLaw.Threshold
 import BihLaw.ThresholdDemo
+import BihLaw.Benchmark
