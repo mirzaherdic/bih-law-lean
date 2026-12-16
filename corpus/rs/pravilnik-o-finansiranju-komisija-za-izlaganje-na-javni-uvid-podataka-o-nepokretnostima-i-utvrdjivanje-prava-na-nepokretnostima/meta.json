@@ -6,12 +6,13 @@
   "source_urls": [
     "https://www.rgurs.org/uploads/laws/135_1.%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%B0%D1%9A%D1%83%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%81%D0%B8%D1%98%D0%B0%20%D0%B7%D0%B0%20%D0%B8%D0%B7%D0%BB%D0%B0%D0%B3%D0%B0%D1%9A%D0%B5%20%D0%BD%D0%B0%20%D1%98%D0%B0%D0%B2%D0%BD%D0%B8%20%D1%83%D0%B2%D0%B8%D0%B4%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D0%BA%D0%B0%20%D0%BE%20%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BC%D0%B0%20%D0%B8%20%D1%83.pdf"
   ],
-  "fetched_at": "2026-12-16T21:48:11Z",
+  "fetched_at": "2026-12-16T22:11:49Z",
   "consolidated": false,
   "articles": 5,
   "notes": [
     "Bylaw of the acting director of the Republic Administration for Geodetic and Property Affairs of RS, with the consent of the Government, under Zakon o premjeru i katastru Republike Srpske (corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske) čl. 179 tač. n (6/12) and the Zakon o republičkoj upravi čl. 89 st. 2. Službeni glasnik Republike Srpske 25/14 (3. 4. 2014), pp. 44–45; in force on the eighth day after publication (čl. 5).",
     "Text: the gazette pages of Službeni glasnik Republike Srpske as posted by the Republic Administration for Geodetic and Property Affairs of RS (RUGIPP) under 'Propisi → Pravilnici' (https://www.rgurs.org/sr-lat/zakon/2/pravilnici, read 2026-12-16; file named in source_urls). The PDF has a text layer (Cyrillic, extracted by pdf_text.py); the gazette number and date are those of the pages' running header.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2011–2026 (gazette_toc.py --gazette rs, read 2026-12-16, MH-136; 1 925 issues, of which 14 list no act and their PDFs were not conclusive: 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104) list this rulebook (25/14; Government consent 12/14) and no act amending it.",
     "Reading for later stages: čl. 4 leaves the amount of the commission's fee to an act of the Government; Zakon o premjeru i katastru Republike Srpske čl. 71 st. 7 (as amended) names it the Odluka o visini naknade za rad komisija za izlaganje (RUGIPP posts the 2026 decision under 'Odluke i uputstva'; not ingested).",
     "Lines joined (a paragraph broken in the source): 'е на јавни увид података о не-' + 'покретностима и утврђивање пра'.",
     "Corrected: 'података о не- покретностима' → 'података о непокретностима' (a word hyphenated at the foot of a column, which pdf_text.py does not join)."

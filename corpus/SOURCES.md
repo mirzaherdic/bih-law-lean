@@ -616,6 +616,68 @@ Republike Srpske 2008–2026 (`gazette_toc.py --match "STVARNIM PRAVIMA" --match
 | brcko | Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH (2/12, 31/13, 37/15, 48/18, 19/23; Appellate Court judgment 7/24 on 19/23 čl. 1) | Assembly register, folder 'Zakon o premjeru i katastru nekretnina u Brc--ko distriktu BiH'; text layers | **Not ingested** (MH-392): it governs geodetic work, the cadastre and licensed surveyors (čl. 1), not the registration of rights; its čl. 90 repeals čl. 161–224 of the land register law from 1. 7. 2012 (čl. 91), which is applied there. Belongs to a cadastre or spatial-planning sweep if one is planned |
 | brcko | Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta BiH (26/04) | Assembly register, folder 'Zakon o upisu stvarnih prava' ('000 26-04 …'); text layer | **Ingested** (MH-392); no amending act in the folder |
 
+## Property and inheritance bylaws (MH-136)
+
+Roadmap phase 4, inheritance and property sweep, stage 1b: the main implementing bylaws of the laws on real rights,
+inheritance, land registers and the cadastre in `corpus/` (MH-135, MH-389–MH-392, MH-402, MH-403). Recipe:
+`scripts/corpus/property_bylaws.py` (the build of `labour_bylaws.py`). The laws' own delegations were read first (grep for
+'pravilnik', 'propis', 'uputstvo', 'uredb', 'donijet' in each `articles.jsonl`). Searched on 2026-12-16. Amendment checks:
+the act lists of Službeni glasnik Republike Srpske 2011–2026 (`gazette_toc.py --gazette rs --match "JAVNOG KONKURSA ZA RASPOLAGANJE" --match "KATASTRA NEPOKRETNOSTI" --match "REGISTRA CIJENA" --match "MASOVNE PROCJENE" --match "FINANSIRANJU KOMISIJA" --match "KATASTRA VODOVA" --match TESTAMENAT`;
+1 925 issues, 14 listing no act with an inconclusive PDF, named in each act's notes) and of Službene novine FBiH 2002–2026
+(`--match TESTAMENAT --match "JAVNOG KONKURSA" --match OSTAVINSK --match ZEMLJISNOKNJIZN --match "ZEMLJISNE KNJIG" --match "ZEMLJISNIH KNJIGA" --match ETAZN --match "STVARNIM PRAVIMA"`;
+2 365 issues; 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not conclusive). Brčko: the Judicial
+Commission's list (below); Službeni glasnik Brčko distrikta BiH has no free act lists.
+
+- **State**: no property or inheritance law (MH-135), so no bylaws.
+- **FBiH**: the laws call for the Pravilnik on the register of wills (Zakon o nasljeđivanju čl. 124 st. 2, čl. 271 st. 1;
+  Federal Minister of Justice) and the one on notaries' fees in probate (čl. 267 st. 2, čl. 268 st. 1), the rulebook on the
+  public tender for disposing of real property owned by the Federation, cantons and municipalities (Zakon o stvarnim pravima
+  čl. 363 st. 2) and a Government regulation on the costs of registering condominium ownership (čl. 349 st. 7), and the
+  land register bylaws (Zakon o zemljišnim knjigama čl. 14 st. 2 and čl. 91–92: education and examination of land register
+  clerks; čl. 34: instruction on receiving requests; čl. 81 st. 2: electronic land books). **No free official text found**:
+  the Federal Ministry of Justice (fmp.gov.ba, WordPress; `/wp-json/wp/v2/media?search=…` lists only the bar exam and civil
+  service exam rulebooks; its page 'zk-referenti' cites the Pravilnik o obrazovanju i stručnom ispitu za zemljišnoknjižnog
+  referenta, Službene novine FBiH 5/03, 53/06, 72/07, 22/13, without its text); the Government's registers hold laws only;
+  Službene novine FBiH texts need a subscription; no site of the Notarska komora FBiH was found. Gazette numbers, from the act lists: Pravilnik o načinu vođenja registra testamenata … 23/15 and the Uputstvo o primjeni … 18/16; Pravilnik o visini nagrade i
+  naknade troškova notara kao povjerenika suda u ostavinskom postupku 57/17 (it replaced 23/15, 59/15, 59/16); Pravilnik o
+  postupku javnog konkursa … 17/14; Pravilnik o postupanju u zemljišnoknjižnim stvarima 5/03, 10/07, 80/11, 6/22, 101/23;
+  Pravilnik o elektronskom načinu vođenja zemljišnih knjiga 5/03, 103/18, 101/23; Pravilnik o obrazovanju i stručnom ispitu za
+  zemljišnoknjižnog referenta 5/03, 53/06, 22/13 (the Ministry's page also names 72/07, which the act lists do not show under
+  that title); no regulation under ZSP čl. 349 st. 7 found in them. Filed as MH-419.
+- **RS**: the Republic Administration for Geodetic and Property Affairs (RUGIPP) posts the gazette pages of its rulebooks
+  under 'Propisi → Pravilnici' (`https://www.rgurs.org/sr-lat/zakon/2/pravilnici`; 'Uredbe' is `/zakon/3/…`, 'Odluke i
+  uputstva' `/zakon/4/…`), each 'са измјенама и допунама' file holding the amending rulebooks after the base text; the server
+  omits its intermediate certificate (fetched from the certificate's AIA address, as in `rs_cadastre.py`). The pages of 2012
+  space words into syllables in their text layer (`pdf_text.py` `syllable_spaces`). The Zakon o nasljeđivanju RS calls for no
+  bylaw. Ingested five (table). Not ingested (filed as MH-419): Правилник о поступању у земљишно-књижним стварима са
+  измјенама и допунама (under the Zakon o zemljišnim knjigama RS), Правилник о начину оснивања и одржавања катастра водова са
+  измјенама и допунама (the file holds 11/14 and a later rulebook with its amendment), Правилник о катастарском класирању и
+  бонитирању земљишта, the rulebooks on the books of deposited contracts (књига уложених уговора), the Notary Chamber of RS's
+  Одлука о висини накнаде за вођење Уписника тестамената (68/23, 35/26, act lists), and the Government's
+  uredbe under Zakon o stvarnim pravima čl. 348 st. 10 and čl. 348a st. 3 (not on rgurs.org; vladars.net does not answer from
+  the runner). The technical rulebooks of the cadastre law (geodetic works, licences, examinations, digital plans and archive,
+  GIS, data issue, building outlines, survey reports; ZPK čl. 179) are left to a cadastre sweep, if one is planned.
+- **Brčko District**: the Judicial Commission of Brčko District (Pravosudna komisija) lists its bylaws on the judicial portal
+  (`https://pkbd.pravosudje.ba/vstvfo/B/683/kategorije-vijesti/117642/117827/117828`; the page is a Next.js app whose data is in
+  the `__NEXT_DATA__` script: 30 entries in December 2026). The three acts under the Inheritance Act (čl. 128 st. 2, čl. 272
+  st. 1, čl. 275) are not on that list but are downloads of the same portal (`https://portalfo1.pravosudje.ba/vstvfo-api/
+  vijest/download/78974`–`78976` Latin, `78980`–`78982` Cyrillic), the texts as adopted and signed, not gazette pages. The
+  Zakon o vlasništvu i drugim stvarnim pravima calls for no bylaw; the zemljišnoknjižni poslovnik of the Zakon o registru
+  zemljišta i prava na zemljištu (čl. 262 st. 1) was not found (filed as MH-419). Službeni glasnik Brčko distrikta BiH has
+  no free act lists, and bdcentral.net does not answer from the runner.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Правилник о поступку јавног конкурса за располагање непокретностима у својини Републике Српске и јединица локалне самоуправе (20/12) | rgurs.org `138_1. Правилник о поступку јавног конкурса.pdf` (gazette pages, syllable-spaced text layer) | **Ingested** (27 articles) |
+| rs | Правилник о начину оснивања и одржавања катастра непокретности Републике Српске (11/14, 25/14, 31/15) | rgurs.org `136_1. … са измјенама и допунама.pdf` (gazette pages of all three) | **Ingested**, 25/14 and 31/15 applied (14 edits); forms not ingested |
+| rs | Правилник о финансирању комисија за излагање на јавни увид података о непокретностима и утврђивање права на непокретностима (25/14) | rgurs.org `135_1. …pdf` | **Ingested** (5 articles) |
+| rs | Правилник о садржају и начину вођења Регистра цијена непокретности (2/18) | rgurs.org `149_1. …pdf` | **Ingested** (30 articles); Прилог 1–2 not ingested |
+| rs | Правилник о начину оснивања и одржавања система масовне процјене вриједности непокретности и садржају и начину вођења Регистра процијењених вриједности непокретности (92/24, 81/26) | rgurs.org `208_1. … СА ИЗМЈЕНАМА И ДОПУНАМА.pdf` | **Ingested**, 81/26 applied (7 edits); Прилог 1–5 not ingested |
+| brcko | Pravilnik o načinu vođenja Registra testamenata i drugih nasljednopravnih poslova u Brčko distriktu BiH (13/18) | judicial portal, download 78974 | **Ingested** (38 articles) |
+| brcko | Pravilnik o visini nagrade i naknade troškova notara kao povjerenika suda u ostavinskom postupku (2018; gazette number not found) | judicial portal, download 78975 | **Ingested** (13 articles) |
+| brcko | Uputstvo o primjeni Pravilnika o načinu vođenja Registra testamenata … (2018; gazette number not found) | judicial portal, download 78976 | **Ingested** (55 points as articles); forms not in the PDF |
+| fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees in probate 57/17; public tender 17/14; land register procedure 5/03 …; electronic land books 5/03 …; land register clerks 5/03 … | — | **Not found** on a free official source; MH-419 |
+
 ## Pension and disability insurance laws (MH-129)
 
 Roadmap phase 4, pensions sweep, stage 1: the laws on pension and disability insurance at every level that has them; the

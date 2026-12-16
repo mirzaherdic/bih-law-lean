@@ -56,8 +56,9 @@ RS_SOURCE = ("Text: the gazette pages of Službeni glasnik Republike Srpske as p
              "Geodetic and Property Affairs of RS (RUGIPP) under 'Propisi → Pravilnici' (" + RUGIPP_LIST + ", read "
              "2026-12-16; file named in source_urls). The PDF has a text layer (Cyrillic, extracted by pdf_text.py); "
              "the gazette number and date are those of the pages' running header.")
-RS_TOC = ("the act lists of Službeni glasnik Republike Srpske 2011–2026 (gazette_toc.py --gazette rs, read 2026-12-16, "
-          "MH-136)")
+RS_TOC = ("Amendments: the act lists of Službeni glasnik Republike Srpske 2011–2026 (gazette_toc.py --gazette rs, read "
+          "2026-12-16, MH-136; 1 925 issues, of which 14 list no act and their PDFs were not conclusive: 2012/050, 080, 108; "
+          "2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104) list {}.")
 BD_SOURCE = ("Text: the Judicial Commission of Brčko District's PDF as posted on the judicial portal ({}, download "
              "named in source_urls, read 2026-12-16; the Commission's list of bylaws is " + PKBD_LIST + "): the text as "
              "adopted and signed, with the Commission's letterhead, not a gazette page. The Commission posts a Latin "
@@ -136,6 +137,7 @@ ACTS = [
             "result were checked against the vocabulary of the RS acts in corpus/ (none left split). The running header of "
             "p. 26, set in the gazette's old Latin font ('26 SLU@BENI GLASNIK REPUBLIKE SRPSKE - Broj 20 6.03.2012.'), "
             "which the text layer puts inside čl. 1, is dropped.",
+            RS_TOC.format("this rulebook (20/12) and no act amending it"),
             "Kept as published: čl. 20 tač. a names 'чланом 6, односно чланом 7.' and tač. b 'члану 9.' (the decision on "
             "the conditions is čl. 5–6, the conditions čl. 7–8, the notice čl. 10); čl. 21 st. 2 says 'става 1. овог "
             "правилника'.",
@@ -189,6 +191,9 @@ ACTS = [
             "'премjеру' with a Latin 'j' in the enacting sentence. čl. 59 st. 5 of 11/14 ('покре- нутом') is replaced by "
             "25/14, so its hyphenation was not corrected. The clause text of čl. 62 st. 2 stays on its own line within "
             "the paragraph.",
+            RS_TOC.format("the rulebook (11/14, after the Government's consent, 2/14), the amending rulebooks 25/14 (consent "
+                          "23/14) and 31/15 (consent 32/15, published after the rulebook) and no other amending act; it "
+                          "repealed the rulebook of the same title 62/12"),
             "Reading for later stages: čl. 2 st. 3 and čl. 87a (25/14) let the cadastre be established for part of a "
             "cadastral municipality, at least one parcel, 'у складу са чланом 71. став 3. Закона'; " + ZPK.split(" (")[0] +
             " čl. 71 st. 2 as it stands in corpus/ (after 110/16, 62/18, 90/23) says 'Katastar nepokretnosti osniva se za "
@@ -214,6 +219,7 @@ ACTS = [
             "st. 2. Službeni glasnik Republike Srpske 25/14 (3. 4. 2014), pp. 44–45; in force on the eighth day after "
             "publication (čl. 5).",
             RS_SOURCE,
+            RS_TOC.format("this rulebook (25/14; Government consent 12/14) and no act amending it"),
             "Reading for later stages: čl. 4 leaves the amount of the commission's fee to an act of the Government; " +
             ZPK.split(" (")[0] + " čl. 71 st. 7 (as amended) names it the Odluka o visini naknade za rad komisija za "
             "izlaganje (RUGIPP posts the 2026 decision under 'Odluke i uputstva'; not ingested).",
@@ -234,6 +240,7 @@ ACTS = [
             "republičkoj upravi čl. 89 st. 2. Službeni glasnik Republike Srpske 2/18 (8. 1. 2018); in force on the eighth "
             "day after publication (čl. 30).",
             RS_SOURCE,
+            RS_TOC.format("this rulebook (2/18; Government consent 110/17) and no act amending it"),
             "The annexes printed after the signature are not ingested: ПРИЛОГ 1 (Шифре непокретности, the code list of "
             "kinds of real property) and ПРИЛОГ 2 (the instruction for filling in the questionnaire for the Register, with "
             "its forms).",
@@ -274,6 +281,8 @@ ACTS = [
             "'10б.', '10в.', '16а.', '16б.', '16в.' (Cyrillic letters); the ids are čl. 10a, 10b, 10v, 16a, 16b, 16v. 81/26 "
             "keeps the document number of 92/24 (21.01/052-295/24), as printed; čl. 16a st. 5 'синхро-' at a line end is "
             "read 'синхронизацију'.",
+            RS_TOC.format("the rulebook (92/24; Government consent 87/24), the amending rulebook 81/26 (consent 76/26) and "
+                          "no other amending act"),
             "The annexes are not ingested: Прилог 1 and 2 (the data on buildings and on their separate parts that the "
             "Register of Real Property holds, printed after the signature of 92/24 and named in čl. 8 st. 2–3) and Прилог "
             "3–5 (the enumerator's card, the record of cards issued and the notice left at the property, printed after "
