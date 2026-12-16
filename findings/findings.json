@@ -4506,9 +4506,13 @@
         "quote": "Ako se do isteka mandata imenovanih članova Upravnog odbora, direktora ili zamjenika direktora Agencije ne izvrše nova imenovanja, postojeći članovi Upravnog odbora, direktor ili zamjenik direktora Agencije nastavit će obavljati svoje dužnosti do momenta kada Parlament izvrši novo imenovanje ovih članova u skladu sa ovim zakonom."
       }
     ],
-    "explanation": "The Agency's director resigns on 1 March; the mandate expires on 31 March; on 1 June Parliament has still appointed no one. Čl. 29 st. 2 ends the director's duty three months after the resignation (1 June); čl. 26 st. 2 keeps a director whose mandate has expired in office until a new appointment. The scopes cross (resignation vs expiry), one act, no exception clause. Doubt: čl. 29 st. 2 is garbled as printed ('ostavke člana Upravnog odbora, direktor i zamjenik direktora ostaje'), and a reader may give the resignation rule priority as the person's own choice. Text: Zakon o Agenciji za bankarstvo FBiH 75/17 as in corpus/.",
+    "explanation": "The Agency's director resigns on 1 March; the mandate expires on 31 March; on 1 June Parliament has still appointed no one. Čl. 29 st. 2 ends the director's duty three months after the resignation (1 June); čl. 26 st. 2 keeps a director whose mandate has expired in office until a new appointment. The scopes cross (resignation vs expiry), one act, no exception clause. Doubt: čl. 29 st. 2 is garbled as printed ('ostavke člana Upravnog odbora, direktor i zamjenik direktora ostaje'), and a reader may give the resignation rule priority as the person's own choice. Text: Zakon o Agenciji za bankarstvo FBiH 75/17 as in corpus/. Formalized in MH-334 (BihLaw.Findings.Bih0097.conflict): čl. 29 st. 2 read as 'when a board member, the director or the deputy resigns, [the person] stays in office until dismissal, at most three months from the resignation' (the singular 'ostaje', the three offices of st. 1 and čl. 28 tač. b support it; the other parse, that the director and deputy stay when a board member resigns, gives no sense). Its conditions: a resignation submitted during the mandate (the article's heading, 'Razrješenje dužnosti prije isteka mandata') and more than three months passed; čl. 26 st. 2's: the mandate expired, no new appointment by Parliament, an existing (not dismissed) holder. Witness: the director resigns on 1 March, the four-year mandate (čl. 22 st. 2) expires on 31 March, Parliament neither dismisses (čl. 28 tač. b) nor appoints; on 2 June čl. 29 st. 2 has ended the office and čl. 26 st. 2 obliges the director to go on. One act, conditions cross (expiry without resignation; resignation with the mandate running), no clause on priority: unsettled_within_act_of_incomparable.",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0097",
+      "theorem": "BihLaw.Findings.Bih0097.conflict"
+    }
   },
   {
     "id": "BIH-0098",
@@ -4680,7 +4684,7 @@
     "title": "Supervisory board member employed by another bank: barred only for banks in BiH, with the exception of the persons in st. 3 (ZoB čl. 49 st. 1) vs barred for any other bank, without exception (Odluka o saglasnostima čl. 6 st. 13)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -4702,9 +4706,14 @@
         "quote": "Član nadzornog odbora ne može biti zaposlenik i/ili prokurista te banke niti druge banke."
       }
     ],
-    "explanation": "A foreign parent bank nominates one of its employees to the supervisory board of its FBiH subsidiary (a common arrangement in banking groups). The law bars a supervisory board member from being an employee or procurator of that bank or of 'druge banke u BiH' (čl. 49 st. 1, unchanged since 27/17), so an employee of a bank abroad is not barred; the Agency's decision of November 2017 drops 'u BiH' and the exception, so the candidate is ineligible and the Agency must refuse consent (čl. 6 st. 17 tač. a). Inside the decision, čl. 6 st. 14 tač. h asks only for a statement that the candidate is not an employee 'izuzev u slučajevima propisanim Zakonom', which softens but does not remove the third sentence of st. 13; čl. 9 st. 1 tač. f makes becoming such an employee a revocation ground. The decision's bases (ZoB čl. 48 st. 15, čl. 51) authorise conditions on expertise, reputation and the procedure, not new incompatibilities. Doubt: as with the five-company limit, the law sets a bar rather than an entitlement; the conflict is the decision's wider bar where the law drew the line at banks in BiH. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "A foreign parent bank nominates one of its employees to the supervisory board of its FBiH subsidiary (a common arrangement in banking groups). The law bars a supervisory board member from being an employee or procurator of that bank or of 'druge banke u BiH' (čl. 49 st. 1, unchanged since 27/17), so an employee of a bank abroad is not barred; the Agency's decision of November 2017 drops 'u BiH' and the exception, so the candidate is ineligible and the Agency must refuse consent (čl. 6 st. 17 tač. a). Inside the decision, čl. 6 st. 14 tač. h asks only for a statement that the candidate is not an employee 'izuzev u slučajevima propisanim Zakonom', which softens but does not remove the third sentence of st. 13; čl. 9 st. 1 tač. f makes becoming such an employee a revocation ground. The decision's bases (ZoB čl. 48 st. 15, čl. 51) authorise conditions on expertise, reputation and the procedure, not new incompatibilities. Doubt: as with the five-company limit, the law sets a bar rather than an entitlement; the conflict is the decision's wider bar where the law drew the line at banks in BiH. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-334: see rejected_reason (the law's čl. 49 st. 1 is a bar, not an entitlement; not appointing honours both).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0101",
+      "theorem": "BihLaw.Findings.Bih0101.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0101.compatible. Read as an entitlement, ZoB čl. 49 st. 1 ('Član nadzornog odbora ne može biti zaposlenik niti prokurista te banke, a ni druge banke u BiH, izuzev lica iz stava (3) ovog člana') would collide with the decision's čl. 6 st. 13 ('… niti druge banke') for an employee of a foreign parent bank (literal_collides, literal_genuine record that reading). But čl. 49 st. 1 is a bar: what it does not bar it does not grant. The law obliges no one to appoint or approve a particular candidate (the Agency 'odlučuje', čl. 51 st. 5) and itself lets the Agency refuse a candidate whom the assessment shows unsuitable 'u skladu sa podzakonskim propisom Agencije' (čl. 51 st. 6 tač. b). Not appointing a candidate the decision bars honours both texts in every situation, and a candidate employed by no bank may be appointed under both (both_allow_unemployed). The decision itself asks only for a statement that the candidate is no such employee 'izuzev u slučajevima propisanim Zakonom' (čl. 6 st. 14 tač. h). Whether the Agency may add an incompatibility the law did not write is a question of its bylaw-making power, not a conflict of norms."
   },
   {
     "id": "BIH-0102",
@@ -4845,7 +4854,7 @@
     "title": "Payment of a bank's founding capital: into the Agency's account at the Central Bank (ZoB čl. 13 st. 1 tač. d) vs foreign-currency payments into the Agency's account at a commercial bank in the FBiH (Odluka o dozvoli za rad banke čl. 11 st. 2 tač. d)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -4867,9 +4876,14 @@
         "quote": "Uplata u stranoj valuti vrši se na račun Agencije kod poslovne banke u Federaciji BiH"
       }
     ],
-    "explanation": "Founders pay the founding capital in euro into the Agency's account at a commercial bank, as the Agency's decision provides for foreign-currency payments (čl. 11 st. 2 tač. d). The law obliges the Agency to refuse the licence if the founding capital was not first paid 'na račun Agencije kod Centralne banke' (čl. 13 st. 1 tač. d). 'Pod uslovima propisanim od Agencije' delegates the conditions of payment, not the account the law names. Doubt: the Central Bank of BiH may not keep foreign-currency accounts for the Agency, in which case the decision fills a practical gap; the text of the law still names the Central Bank. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+    "explanation": "Founders pay the founding capital in euro into the Agency's account at a commercial bank, as the Agency's decision provides for foreign-currency payments (čl. 11 st. 2 tač. d). The law obliges the Agency to refuse the licence if the founding capital was not first paid 'na račun Agencije kod Centralne banke' (čl. 13 st. 1 tač. d). 'Pod uslovima propisanim od Agencije' delegates the conditions of payment, not the account the law names. Doubt: the Central Bank of BiH may not keep foreign-currency accounts for the Agency, in which case the decision fills a practical gap; the text of the law still names the Central Bank. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-334: see rejected_reason (the decision fixes the account for a foreign-currency payment and keeps the law's refusal grounds; paying in KM into the Central Bank account honours both).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0105",
+      "theorem": "BihLaw.Findings.Bih0105.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0105.compatible. Read as letting founders meet the capital condition by paying foreign currency into the Agency's account at a commercial bank, the decision's čl. 11 st. 2 tač. d would collide with ZoB čl. 13 st. 1 tač. d (refusal unless the capital was 'prethodno uplaćen na račun Agencije kod Centralne banke'; literal_collides, literal_genuine record that reading). But the decision only says where a foreign-currency payment goes ('Uplata u stranoj valuti vrši se na račun Agencije kod poslovne banke u Federaciji BiH, a u domaćoj valuti na račun Agencije kod Centralne banke Bosne i Hercegovine'); it obliges no one to pay in foreign currency and does not say that such a payment suffices for the licence, and its own čl. 14 st. 1 tač. a keeps every condition the law prescribes as a ground for refusal. Founders paying in KM into the Central Bank account honour both and may be licensed (km_honours_both); in every situation, the account that goes with the currency and a licence only on a Central Bank payment honour both. Timing: the decision's čl. 14 st. 1 tač. e also requires the capital to be 'prethodno uplaćen', so the Agency's notice of a positive outcome (čl. 11 st. 2 tač. d) precedes the licence."
   },
   {
     "id": "BIH-0106",
@@ -5718,7 +5732,7 @@
     "title": "Simplified due diligence: allowed only if the obliged entity's own risk analysis identified lower risk, and never in higher-risk scenarios (AML law čl. 30 st. 1–2) vs allowed for state bodies, public companies founded by them and supervised obliged entities by category (FBiH and RS banking agencies' AML decisions čl. 19 st. 1)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -5776,9 +5790,14 @@
         "quote": "јавна предузећа и институције чији су оснивачи државни органи и институције из тачке 1. овог члана,"
       }
     ],
-    "explanation": "A municipal utility company opens a bank account; no natural person holds 25 %, so its beneficial owner is its director (law čl. 4 tač. p), who as director of a company majority-owned by a municipality is a politically exposed person (čl. 4 tač. s alineja 10). The decisions allow simplified measures for public companies founded by state bodies as a category (čl. 19 st. 1 tač. b / tač. 2), without the bank's risk analysis (tač. d, 'za koje obveznik na osnovu analize rizika utvrdi', shows that tač. a–c need none). The law allows simplified measures 'samo ako' the obliged entity's adequate risk analysis identified lower risk, never in higher-risk scenarios (čl. 30 st. 1–2), and requires enhanced measures for a PEP beneficial owner (čl. 29 st. 1 tač. d). A simpler witness: a state body that the bank's own analysis rates medium risk. The decisions' st. 3 (collect information on whether the client fits a category) and st. 4 (enhanced measures on suspicion) do not restore the risk-analysis condition. The law lets the Council of Ministers, not the agencies, set low-risk factors (čl. 30 st. 6). MH-120 lead. Entity agency decisions against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions: FBiH 79/24, RS 22/24 (identical in substance). Doubt (MH-328, not formalized): read as a whole, the decisions themselves require each client to be placed in a risk category by the obliged entity's analysis (FBiH and RS čl. 33 st. 5), grade the measures by that category ('za klijente niskog rizika … pojednostavljeni postupak …, za klijente za srednjim rizikom standardni postupak', čl. 18 st. 7; standard measures for medium-risk clients, čl. 20 st. 3) and require enhanced measures where the client or its beneficial owner is a PEP (čl. 38 st. 4–5). On that reading čl. 19 st. 1 tač. a–c names clients for whom simplified measures may be used once the analysis rates them low, and both witnesses (a medium-risk state body; a PEP beneficial owner) fall under the decisions' own stricter rules. Note also that the Council of Ministers' Pravilnik (8/26) čl. 28 st. 1 lists the same categories, so the same question arises for the state bylaw against the law.",
+    "explanation": "A municipal utility company opens a bank account; no natural person holds 25 %, so its beneficial owner is its director (law čl. 4 tač. p), who as director of a company majority-owned by a municipality is a politically exposed person (čl. 4 tač. s alineja 10). The decisions allow simplified measures for public companies founded by state bodies as a category (čl. 19 st. 1 tač. b / tač. 2), without the bank's risk analysis (tač. d, 'za koje obveznik na osnovu analize rizika utvrdi', shows that tač. a–c need none). The law allows simplified measures 'samo ako' the obliged entity's adequate risk analysis identified lower risk, never in higher-risk scenarios (čl. 30 st. 1–2), and requires enhanced measures for a PEP beneficial owner (čl. 29 st. 1 tač. d). A simpler witness: a state body that the bank's own analysis rates medium risk. The decisions' st. 3 (collect information on whether the client fits a category) and st. 4 (enhanced measures on suspicion) do not restore the risk-analysis condition. The law lets the Council of Ministers, not the agencies, set low-risk factors (čl. 30 st. 6). MH-120 lead. Entity agency decisions against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions: FBiH 79/24, RS 22/24 (identical in substance). Doubt (MH-328, not formalized): read as a whole, the decisions themselves require each client to be placed in a risk category by the obliged entity's analysis (FBiH and RS čl. 33 st. 5), grade the measures by that category ('za klijente niskog rizika … pojednostavljeni postupak …, za klijente za srednjim rizikom standardni postupak', čl. 18 st. 7; standard measures for medium-risk clients, čl. 20 st. 3) and require enhanced measures where the client or its beneficial owner is a PEP (čl. 38 st. 4–5). On that reading čl. 19 st. 1 tač. a–c names clients for whom simplified measures may be used once the analysis rates them low, and both witnesses (a medium-risk state body; a PEP beneficial owner) fall under the decisions' own stricter rules. Note also that the Council of Ministers' Pravilnik (8/26) čl. 28 st. 1 lists the same categories, so the same question arises for the state bylaw against the law. Rejected in MH-334: see rejected_reason (read as a whole, the decisions allow simplified measures only to clients their analysis rates low; čl. 19 read literally would contradict their own čl. 20 st. 3).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0121",
+      "theorem": "BihLaw.Findings.Bih0121.compatible_fbih"
+    },
+    "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0121.compatible_fbih and BihLaw.Findings.Bih0121.compatible_rs. Read as allowing simplified measures for state bodies, public companies founded by them and supervised obliged entities as a category, the FBiH and RS decisions' čl. 19 st. 1 tač. a–c / 1–3 would collide with AML law čl. 30 st. 1–2 for a state body the bank rates medium risk (literal_collides, literal_genuine), and would also contradict the decisions' own čl. 20 st. 3 ('Standardne mjere identifikacije i praćenja primjenjuju se na klijente srednjeg rizika'; literal_contradicts_own_standard). The decisions grade the measures by the risk category the obliged entity's analysis assigns to every client (čl. 17 st. 1, čl. 18 st. 7: 'za klijente niskog rizika … pojednostavljeni postupak …, za klijente za srednjim rizikom standardni …, za klijente sa visokim rizikom pojačane mjere'; čl. 33 st. 5), require enhanced measures where 'Zakonom ili NRA ili procjenom obveznika utvrđen visok nivo rizika' (čl. 21 st. 1), on suspicion (čl. 19 st. 4) and for PEP beneficial owners (čl. 38 st. 4–5). Read as a whole, with those provisions as exceptions to čl. 19 st. 1, the decisions allow simplified measures only for a client the entity's analysis rated low, without suspicion and outside the law's higher-risk scenarios, which the law allows too. The finding's witnesses (a municipal company whose beneficial owner is a PEP; a state body rated medium) fall under the decisions' own stricter rules."
   },
   {
     "id": "BIH-0122",
@@ -5968,7 +5987,7 @@
     "title": "Family members of a politically exposed person: the law's closest family members are spouses and partners, parents, children and their spouses and partners (AML law čl. 4 tač. u, čl. 34 st. 5) vs the Pravilnik adds siblings, grandparents, grandchildren, in-laws and others for enhanced due diligence (Pravilnik čl. 25 st. 5)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -5999,9 +6018,14 @@
         "quote": "U svrhu provođenja mjera pojačane identifikacije i praćenja prema politički eksponiranim licima, članovima porodice politički eksponiranih lica smatraju se:"
       }
     ],
-    "explanation": "A minister's brother opens an account; the bank's own risk analysis rates him low risk. The law applies its PEP measures to the PEP and the 'najbliži članovi porodice' it defines exhaustively ('su …': spouses and partners, parents, children and their spouses and partners; čl. 4 tač. u, čl. 34 st. 5), and allows simplified measures where the obliged entity's analysis finds lower risk (čl. 30 st. 1). The Pravilnik counts siblings, grandparents, grandchildren, parents- and children-in-law, adoptive relations and household relatives as PEP family members for enhanced measures (čl. 25 st. 5), which then must be applied (written approval of senior management, source of wealth; law čl. 34 st. 2 via Pravilnik čl. 23 st. 6) and exclude simplified ones (Pravilnik čl. 29 st. 5). The law's delegations (čl. 29 st. 3: content and manner of enhanced measures; čl. 34 st. 6: list of public functions) do not reach widening the defined circle. Doubt: a stricter bylaw usually honours the law; the conflict is that it removes the option the law leaves to the obliged entity's risk analysis for persons outside the statutory definition. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+    "explanation": "A minister's brother opens an account; the bank's own risk analysis rates him low risk. The law applies its PEP measures to the PEP and the 'najbliži članovi porodice' it defines exhaustively ('su …': spouses and partners, parents, children and their spouses and partners; čl. 4 tač. u, čl. 34 st. 5), and allows simplified measures where the obliged entity's analysis finds lower risk (čl. 30 st. 1). The Pravilnik counts siblings, grandparents, grandchildren, parents- and children-in-law, adoptive relations and household relatives as PEP family members for enhanced measures (čl. 25 st. 5), which then must be applied (written approval of senior management, source of wealth; law čl. 34 st. 2 via Pravilnik čl. 23 st. 6) and exclude simplified ones (Pravilnik čl. 29 st. 5). The law's delegations (čl. 29 st. 3: content and manner of enhanced measures; čl. 34 st. 6: list of public functions) do not reach widening the defined circle. Doubt: a stricter bylaw usually honours the law; the conflict is that it removes the option the law leaves to the obliged entity's risk analysis for persons outside the statutory definition. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Rejected in MH-334: see rejected_reason (law čl. 30 st. 1 restricts simplified measures and grants no right to them; enhanced measures honour both).",
     "found_in": "MH-121",
-    "found_at": "2026-12-16"
+    "found_at": "2026-12-16",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0126",
+      "theorem": "BihLaw.Findings.Bih0126.compatible"
+    },
+    "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0126.compatible. Read as a right to simplified measures for any client the obliged entity's analysis rates low, AML law čl. 30 st. 1 would collide with the Pravilnik's čl. 25 st. 5 (with čl. 23 st. 1, 6 and čl. 29 st. 5) for a minister's brother (literal_collides, literal_genuine record that reading). But 'mogu primijeniti pojednostavljene mjere … samo ako su identificirani niži nivoi rizika' restricts simplified measures and grants no right to them. Nothing in the law forbids enhanced measures for a client outside the statutory circle of čl. 4 tač. u: čl. 29 st. 2 requires them 'i u drugim slučajevima', and the law leaves the low-risk factors (čl. 30 st. 6) and the content and manner of enhanced measures (čl. 29 st. 3) to the Council of Ministers, which wrote the Pravilnik. Enhanced measures honour the law's restriction, its PEP-family duty (čl. 34 st. 5) and the Pravilnik in every situation (compatible, compatible_pep). The Pravilnik's čl. 23 st. 6 ('kako su propisane članom 34. Zakona') against its čl. 25 st. 5 is a drafting tension inside the Pravilnik; whether the Council of Ministers may widen a term the law defines is a question of its delegation, not a conflict of norms."
   },
   {
     "id": "BIH-0127",
