@@ -60,6 +60,11 @@ Kept explicit:
   the value in cash after registration) and st. 5 (valuing securities) follow from st. 3.
 * exceptions read article by article: ZoB čl. 25 st. 1 for čl. 24 st. 3 (increases only); none for
   Odluka čl. 11 st. 3 (čl. 14, refusal of the licence, and čl. 15–16 take nothing out of it).
+* **Added after the comparison with the existing modules (MH-388):** ZoB čl. 252 ("Postupci za izdavanje
+  dozvole za rad banke … koji su započeti do dana stupanja na snagu ovog zakona, završiće se u skladu sa
+  odredbama Zakona o bankama" of 1998–2013) was not read by the fresh encoding; the cross-check module
+  encodes it as an `Exception` of both norms. Situation type restriction, the same for every norm:
+  licence procedures begun after ZoB 27/17 entered into force. No search answer or proof changes.
 
 Results: over all 12 situations the search finds 2 entries: ZoB čl. 24 st. 3 against Odluka čl. 11
 st. 3 at founding, things serving banking business, unencumbered (1 situation), both orders. On an

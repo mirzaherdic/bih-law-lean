@@ -70,8 +70,13 @@ Kept explicit:
 Results: over all 48 situations the search finds 8 entries: the law against st. 8, and Odluka čl. 3b
 st. 1 against st. 8, for a named BiH government or a foreign central government in control with
 nothing proven on or after 31.12.2026 (2 situations); each both orders. st. 9 meets nothing: where it
-applies the contrary is proven, which defeats both duties. Before 31.12.2026 nothing collides (the Odluka
-norms do not apply yet). The law against st. 8 is carried to `GenuineConflictAt` (law against bylaw,
+applies the contrary is proven, which defeats both duties. Before 31.12.2026 nothing collides on the text in
+`corpus/` (čl. 3a and 3b do not apply yet). **Added after the comparison (MH-388):** until 30.12.2026 the
+decision's earlier čl. 2 st. 1 tač. 2, which 103/26 čl. 1 st. 1 replaced (its old wording is in
+`scripts/corpus/amendments/rs-odluka-o-velikim-izlozenostima.json`), held the same permission ("Независно од
+подт. 1. и 2. дефиниције групе повезаних лица …"), as the first module notes; that wording is not in
+`corpus/` and was not searched, so "nothing before 31.12.2026" is a statement about the text searched, not
+about the law on those days. The law against st. 8 is carried to `GenuineConflictAt` (law against bylaw,
 `unsettled_of_rank_ne`; "независно од" as `overrides`, which reaches only the same rank). The čl. 3b entries
 are **settled**: st. 8 is strictly narrower within one act (`settled_govt`). Repaired control: st. 8 limited
 to a group whose contrary is proven is verified clean (`repaired`).

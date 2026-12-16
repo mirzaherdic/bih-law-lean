@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16.",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16. MH-386 added BIH-0059, BIH-0079, BIH-0108 (finite-case permission adapter), frozen from main b90a139, 2026-12-16. MH-388 added BIH-0071, BIH-0099, BIH-0115 (finite-case permission adapter), frozen from main 81d0e77, 2026-12-16.",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -114,6 +114,27 @@
       "existing": ["BihLaw/Findings/Bih0108.lean", "BihLaw/Findings/Bih0108CrossCheck.lean"],
       "expected": "found", "found_at": "entity (or central, cantonal) government in control, nothing proven (ZoB čl. 2 tač. u alineja 1 vs Odluka o velikim izloženostima čl. 3 st. 8-9)", "certificate": "GenuineConflictAt (MH-386: finite-case permission adapter, 'ako se ne dokaže drugačije' as an exception; conduct: grouping, not the exposure amounts)",
       "controls": ["repaired st. 8-9 (only where the contrary is proven): no collision with the law and st. 10 over all 24 situations (verified)", "Odluka čl. 4 st. 1 against st. 8-9 and st. 10: settled by specialis within the act", "contrary proven: the law's exception defeats it"]
+    },
+    {
+      "id": "BIH-0071", "status": "certified", "kind": "permission_conflict", "shape": "one price after the deadline vs e-auction lowering it, by procedure type",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0071.lean",
+      "existing": ["BihLaw/Findings/Bih0071.lean", "BihLaw/Findings/Bih0071CrossCheck.lean"],
+      "expected": "found", "found_at": "competitive request, e-auction provided, several acceptable tenders, no unrankable intellectual work (ZJN čl. 89 st. 2 vs Pravilnik o e-aukciji čl. 4 st. 1 with čl. 3 tač. a)", "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, Pravilnik čl. 4 st. 2 and 3 as exceptions)",
+      "controls": ["repaired čl. 4 st. 1 (no competitive request, not during an extension of validity): no collision over all 80 situations (verified)", "single acceptable tender or unrankable intellectual work: čl. 4 st. 2, 3 defeat the permission", "ZJN čl. 60 st. 4 (no change during an accepted extension of validity) against čl. 4 st. 1 in all four procedures: entries outside the finding (genuine_extended), not a finding"]
+    },
+    {
+      "id": "BIH-0099", "status": "certified", "kind": "permission_conflict", "shape": "founding shares paid in cash before registration vs founders' contributions in kind",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0099.lean",
+      "existing": ["BihLaw/Findings/Bih0099.lean", "BihLaw/Findings/Bih0099CrossCheck.lean"],
+      "expected": "found", "found_at": "founding, things serving banking business, unencumbered (ZoB FBiH čl. 24 st. 3 vs Odluka o dozvoli za rad banke čl. 11 st. 3)", "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, ZoB čl. 25 st. 1 as the law's exception; the 30 % cap outside the search)",
+      "controls": ["repaired čl. 11 st. 3 (increases on a čl. 25 st. 1 ground only): no collision over all 12 situations (verified)", "increase on a čl. 25 st. 1 ground: the law's exception defeats it", "ZoB čl. 252 (procedures begun under the old law) missed by the fresh encoding, added as a situation type restriction after the comparison"]
+    },
+    {
+      "id": "BIH-0115", "status": "certified", "kind": "permission_conflict", "shape": "rebuttable grouping by control vs permission not to group a government's companies, dated",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0115.lean",
+      "existing": ["BihLaw/Findings/Bih0115.lean", "BihLaw/Findings/Bih0115CrossCheck.lean"],
+      "expected": "found", "found_at": "a named BiH government or a foreign central government in control, nothing proven, on or after 31.12.2026 (ZB RS čl. 2 st. 1 tač. 24 podtač. 1 vs Odluka o velikim izloženostima RS čl. 3a st. 8)", "certificate": "GenuineConflictAt (MH-388: finite-case permission adapter, 'ako se ne dokaže drugačije' and 103/26 čl. 5 st. 2 as exceptions; conduct: grouping, not the exposure amounts)",
+      "controls": ["repaired st. 8 (only where the contrary is proven): no collision over all 48 situations (verified)", "Odluka čl. 3b st. 1 against st. 8: settled by specialis within the act", "before 31.12.2026: 103/26 čl. 5 st. 2 defeats st. 8 (the replaced čl. 2 st. 1 tač. 2 held the same permission; not searched)"]
     }
   ]
 }
