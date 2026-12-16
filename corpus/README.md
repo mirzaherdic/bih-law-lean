@@ -461,7 +461,12 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Articles kept with no text whose repeal `meta.json` records under `repealed` (Brčko Zakon o registru zemljišta
   čl. 161–224, RS Zakon o održavanju premjera čl. 6, 7) need no norm (`check_norms.py`, MH-131). Leads noticed while reading:
   `documentation/leads/mh-137-property.md`. The RS Zakon o stvarnim pravima and Zakon o premjeru i katastru
-  nepokretnosti were left for after their re-recording in Cyrillic (MH-412, MH-413).
+  nepokretnosti were extracted after their re-recording in Cyrillic (MH-412, MH-413) in MH-417, with the same
+  conventions: lists lettered "а)", "б)" in Cyrillic have no `tač.` form, so each item is a norm on its paragraph
+  ("(item а) …"); the ZSP paragraphs left numbered (1), (4) by Constitutional Court decisions (čl. 324, 326, 356) are
+  cited by the printed number; the Zakon o premjeru i katastru nepokretnosti, which applies only in part, is extracted
+  whole like the other two RS laws above. Norms of provisions an amending law worded "од дана ступања на снагу овог
+  закона" carry the doubt whether the 2009 law or the amending law is meant.
 - Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Ministry (Ministarstvo sigurnosti BiH)` (the law's
   "Ministarstvo"), `Ministry for Human Rights and Refugees (Ministarstvo za ljudska prava i izbjeglice BiH)`, `Ministry of
   Civil Affairs (Ministarstvo civilnih poslova BiH)`, `Service for Foreigners' Affairs (Služba za poslove sa strancima; its
