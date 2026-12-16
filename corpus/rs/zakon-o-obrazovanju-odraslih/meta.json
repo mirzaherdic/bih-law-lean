@@ -1,0 +1,22 @@
+{
+  "title": "Zakon o obrazovanju odraslih",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 111/21",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon.%20o%20obrazovanju%20odraslih_la.zip"
+  ],
+  "fetched_at": "2026-12-16T22:43:26Z",
+  "consolidated": false,
+  "articles": 55,
+  "notes": [
+    "Text: National Assembly of RS (narodnaskupstinars.net, law page 'Zakon o obrazovanju odraslih', Službeni glasnik 111/21, dated 14.12.2021), the adopted Latin text (DOCX in a ZIP) of 25 November 2021, with Word's automatic paragraph and item numbers ('(1)', '1)') written into the text by --word-numbering (without it, the first paragraph of čl. 16 and 26 has no number). čl. 54 repeals the earlier law (59/09, 1/12). No amending law: the Assembly's list of adopted laws (filters 'obrazovanju odraslih', 'odraslih') shows only 59/09, its amendment 1/12 and 111/21, and the act lists of Službeni glasnik Republike Srpske 2021–2026 (gazette_toc.py --match ODRASLIH) show nothing later (checked 2026-12-16).",
+    "Checked against the gazette page: only page 11 of issue 111/21 (9 December 2021) could be read, from the Ministry of the Interior's copy of the issue's pages that carry the Zakon o dopunama Zakona o republičkoj upravi (mup.vladars.rs, file 'ZAKONA O DOPUNAMA ZAKONA O REPUBLICKOJ UPRAVI (Sluzbeni glasnik RS, broj 111.21).pdf', snapshot web.archive.org/web/20240714110116); transliterated, its text from čl. 50 st. 2 to čl. 55 is word for word the Assembly's. The Ministry of Education and Culture's copy of the law (vladars.rs, PAO/Srednje_obrazovanje, 'Закон о образовању одраслих.pdf', snapshot 20260113134836) has no text layer and nothing a renderer of filled outlines draws, so the rest (čl. 1 to čl. 50 st. 1) is the Assembly's text, not checked against the gazette.",
+    "Kept as in the Assembly's text: 'oa pola' (čl. 8, for 'oba pola'), 'Ciljevi obrazovanje odraslih su' (čl. 3). Articles have no titles; the chapter titles 'GLAVA …' are recorded as part."
+  ],
+  "published": {
+    "issue": "111/21",
+    "date": "2021-12-09",
+    "source": "the gazette page's running head '9.12.2021. СЛУЖБЕНИ ГЛАСНИК РЕПУБЛИКЕ СРПСКЕ - Број 111' (page 11, posted by the RS Ministry of the Interior, read from the Wayback Machine)"
+  }
+}
