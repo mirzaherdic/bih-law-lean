@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **54** (cross-checked: **54**) · Candidates: **12** · Rejected: **76**
+Certified: **54** (cross-checked: **54**) · Candidates: **16** · Rejected: **76**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -896,6 +896,25 @@ Rests on a human determination: 'ako procijeni da neće biti sposobna da ispunja
 - **Republika Srpska**, Zakon o bankama Republike Srpske, čl. 265 st. 4 (Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip)
   > Istovremeno sa pokretanjem postupka prinudne likvidacije i imenovanjem likvidacionog upravnika Agencija donosi i rješenje o oduzimanju dozvole za rad banke.
 
+### BIH-0143 · Annual-leave decision due 'najkasnije do 30. maja tekuće godine' (Brčko Zakon o radu čl. 65 st. 2): impossible for a worker whose employment begins after 30 May
+
+Severity: medium · Kind: impossible duty · Scope: intra act · Proven once: `BihLaw.Findings.Bih0143.defect`, awaiting its cross-check
+
+Every year, every worker whose employment begins after 30 May. Čl. 61 st. 1 gives annual leave 'za svaku kalendarsku godinu' and čl. 62 st. 3 gives a worker who has not yet completed six months at least one day for each completed month in that calendar year, so a worker hired on 1 July has leave for that year (and may use part of it until 30 June of the next year, čl. 64 st. 2). Čl. 65 st. 2 obliges the employer, without any condition, to inform 'radnika' by written decision of the duration and period of the leave 'najkasnije do 30. maja tekuće godine', and čl. 173 st. 1 tač. aaa fines an employer that does not issue that decision. Before the employment began the person was not the employer's worker (čl. 2 tač. b, c), so for this worker the deadline had passed before the duty could arise: no conduct complies, and the employer is exposed to a fine for the year of hiring. The act has no rule for workers hired after 30 May and no exception to čl. 65 st. 2. Reading: the duty is read as applying to every worker of the year, as written; a reading that limits it to workers employed on 30 May adds a condition the text does not have (and would leave the hired-later worker with no decision at all). The model counts days of the year (30 May is day 150, or 151 in a leap year) and takes the person to be a worker from the first day of employment, which only helps compliance. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/.
+
+- Duty: Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 65 st. 2
+- Situation in its scope: a worker whose employment with the employer begins on 1 July of a common year (day 182); the worker has annual leave for that year (čl. 62 st. 3: one day for each completed month of work in it)
+- Why it cannot be met: čl. 65 st. 2 requires the written decision to inform the worker by 30 May of the current year, but on every day up to 30 May the person was not yet the employer's worker (čl. 2 tač. b, c: the employment relationship arises with the contract and the start of work); no decision day is both no later than 30 May and a day on which the addressee is a worker
+
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 65 st. 2 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Poslodavac je dužan pisanom odlukom obavijestiti radnika o trajanju godišnjeg odmora i periodu njegovog korištenja najkasnije do 30. maja tekuće godine.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 2 tač. c (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > „radni odnos” je odnos između poslodavca i radnika, koji se zasniva zaključivanjem ugovora o radu i stupanjem radnika na rad;
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 62 st. 3 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Do trenutka dok radnik ne ostvari pravo na godišnji odmor u skladu sa stavom 1 ovog člana, ima pravo na najmanje jedan dan godišnjeg odmora za svaki navršeni mjesec dana rada u toj kalendarskoj godini.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 173 st. 1 tač. aaa (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > ne donese pisanu odluku u skladu s članom 65 stavom 2 ovog zakona
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -999,6 +1018,59 @@ The law distinguishes the list each obliged entity draws up under FIU and superv
   > Podzakonskim aktom iz stava (5) ovog člana utvrđuju se način i parametri za formiranje, ažuriranje i objavljivanje liste indikatora iz stava (1) ovog člana.
 - **BiH (state)**, Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti, čl. 7 st. 1 (Službeni glasnik BiH 8/26) [source](https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=)
   > iz člana 57. stav (5) Zakona (u daljnjem tekstu: Lista indikatora) donosi i ažurira FOO u saradnji sa nadležnim nadzornim organima iz člana 93. Zakona
+
+### BIH-0144 · Break of at least 15 minutes for a working day of more than four hours (Brčko Zakon o radu čl. 58 st. 2) cannot be placed outside the first and last two hours (st. 4) in a day under 4 h 15 min
+
+Severity: low · Kind: impossible duty · Scope: intra act · Proven once: `BihLaw.Findings.Bih0144.defect`, awaiting its cross-check
+
+A worker whose daily working time is just over four hours, e.g. a part-time worker on 4 h 10 min a day (part-time work of at least a quarter of full weekly time is allowed, čl. 34 st. 1, čl. 48 st. 1). Čl. 58 st. 2 gives such a worker a break of at least 15 minutes; the employer must ensure it (čl. 173 st. 1 tač. tt fines an employer that 'ne osigura odmor u toku radnog vremena u skladu s članom 58'). St. 4 forbids using the break in the first two or the last two hours of the worker's working time, and st. 5 counts the break as working time, so the break lies inside the day's working time. In a day of 250 minutes the break must start at minute 120 or later and end at minute 130 or earlier: no break of 15 minutes fits. Only working days of more than 240 and less than 255 minutes are affected (from 255 minutes a break at minute 120 fits; the module proves this control too). Readings: st. 4 is read as forbidding any part of the break in those hours (a break straddling minute 120 is used partly 'u prva dva … sata'); without st. 5 (a break added on top of working time) the break would fit, so the defect rests on st. 5. St. 6 and st. 7 (organisation of the break; manner and time by general act and contract) do not set aside st. 2 and st. 4. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/.
+
+- Duty: Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 58 st. 2
+- Situation in its scope: a (part-time) worker whose working time on a day is 4 hours 10 minutes (250 minutes), break included
+- Why it cannot be met: the break counts as working time (st. 5), so it must lie within the 250 minutes, and it may not be used in the first 120 or the last 120 minutes (st. 4); that leaves 10 minutes (minute 120 to 130), shorter than the 15 minutes st. 2 requires; the same holds for every working day of more than 240 and less than 255 minutes
+
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 58 st. 2 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Radnik koji radi duže od četiri sata, a kraće od šest sati dnevno ima pravo na odmor u toku rada u trajanju od najmanje petnaest (15) minuta.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 58 st. 4 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Odmor u toku radnog dana ne može se koristiti u prva dva ili posljednja dva sata radnog vremena radnika.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 58 st. 5 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Vrijeme odmora iz stavova od 1 do 3 ovog člana uračunava se u radno vrijeme.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 173 st. 1 tač. tt (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > radniku ne osigura odmor u toku radnog vremena u skladu s članom 58 ovog zakona
+
+### BIH-0145 · Appeal to the URŽ against the 'rješenje … iz stava (3)' of ZJN čl. 100 (st. 5): st. 3 decides only by a zaključak with no appeal to the URŽ, so st. 5 applies to nothing
+
+Severity: low · Kind: dead rule · Scope: amendment · Proven once: `BihLaw.Findings.Bih0145.defect`, awaiting its cross-check
+
+Čl. 100 st. 5 gives an appeal to the URŽ, lodged through the contracting authority, against the authority's 'rješenje … iz stava (3) ovog člana', and obliges the authority to forward that appeal within five days. In the text in force, st. 3 is the rule (inserted by the amending law 50/24, as corpus/state/zakon-o-javnim-nabavkama/meta.json records from the amending act) that an appeal without proof of the paid fee is rejected as irregular; that decision is a zaključak, final, with no appeal to the URŽ. No decision under st. 3 is a rješenje, so the condition of st. 5 holds in no case: as written, st. 5 governs nothing, neither the permission nor the forwarding duty. The rješenje st. 5 evidently means is that of st. 4 (the authority finds the appeal founded and corrects the act by its rješenje), which st. 5 cited as 'stava (3)' before 50/24 inserted the new st. 3 and moved it to st. 4; 50/24 did not change the reference. Read literally, a participant affected by a st. 4 rješenje has no appeal under st. 5 and the authority no forwarding duty; read loosely ('rješenje' as any decision under st. 3), st. 5 would allow an appeal to the URŽ that st. 3 expressly excludes. The module proves the literal reading dead and the repaired reference ('iz stava (4)') live. Lint does not catch it: st. 3 exists. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).
+
+- Condition no situation meets: rješenja ugovornog organa iz stava (3) ovog člana
+- in: Zakon o javnim nabavkama, čl. 100 st. 5
+- Why: čl. 100 st. 3 issues no rješenje: it rejects an appeal without proof of the paid fee as irregular by a zaključak ('Na ovaj zaključak …'), so no decision is both a rješenje and one under st. 3; the rješenje of the authority that upholds an appeal is in st. 4
+
+- **BiH (state)**, Zakon o javnim nabavkama, čl. 100 st. 5 (Službeni glasnik BiH 39/14, 59/22, 50/24) [source](https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=)
+  > Protiv rješenja ugovornog organa iz stava (3) ovog člana može se izjaviti žalba URŽ-u, putem ugovornog organa, u roku od deset dana od dana prijema rješenja. Ugovorni organ prosljeđuje žalbu URŽ-u sa svojim izjašnjenjem i dokumentacijom u roku od pet dana od datuma zaprimanja.
+- **BiH (state)**, Zakon o javnim nabavkama, čl. 100 st. 3 (Službeni glasnik BiH 39/14, 59/22, 50/24) [source](https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=)
+  > ugovorni organ odbacit će žalbu kao neurednu bez pozivanja žalioca na dopunu ili ispravak. Na ovaj zaključak ugovornog organa žalilac nema pravo žalbe URŽ-u i on je konačan.
+- **BiH (state)**, Zakon o javnim nabavkama, čl. 100 st. 4 (Službeni glasnik BiH 39/14, 59/22, 50/24) [source](https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=)
+  > ugovorni organ, razmatrajući žalbu, može utvrditi da je ona djelimično ili u cijelosti osnovana i svojim rješenjem ispraviti radnju
+
+### BIH-0146 · Duty to ensure use of annual leave before a fixed-term employment ends or the worker retires (Brčko Zakon o radu čl. 67 st. 2), where the worker is unfit for work until the end
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Candidate only, not formalized. A fixed-term worker (or one who retires) is on sick leave without interruption from 1 January until the employment ends. Čl. 67 st. 2 obliges the employer to 'osigurati korištenje godišnjeg odmora prije prestanka radnog odnosa', and čl. 173 st. 1 tač. ccc fines an employer that does not. Leave cannot run during temporary unfitness for work (čl. 63 st. 3; čl. 63 st. 4 lets interrupted leave continue after the unfitness, which here ends with or after the employment), so no day before the end can be a day of leave. Čl. 67 st. 4 allows payment instead of leave only by a written agreement of both. Doubts that keep it a candidate: 'osigurati korištenje' may be read as a duty to make use possible (schedule and allow it) rather than to bring about its use, and čl. 67 st. 3 itself foresees leave not used 'zbog okolnosti navedenih u stavovima 1 i 2' and compensates it; on that reading the employer complies by offering the leave and the duty is not impossible. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/.
+
+- Duty: Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 67 st. 2
+- Situation in its scope: a fixed-term worker temporarily unfit for work (sick leave) without interruption from the start of the calendar year until the fixed term expires, who does not agree to payment instead of leave
+- Why it cannot be met: leave cannot run during temporary unfitness for work (čl. 63 st. 3), and on every day before the end of employment the worker is unfit, so no leave can be used before the employment ends; the only exception (čl. 67 st. 4) needs a written agreement the worker can refuse
+
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 67 st. 2 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Radniku kojem prestaje radni odnos zbog ispunjavanja uslova za odlazak u starosnu penziju i radniku kojem prestaje radni odnos na određeno vrijeme, poslodavac je dužan osigurati korištenje godišnjeg odmora prije prestanka radnog odnosa, odnosno sticanja uslova za starosnu penziju.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 63 st. 3 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > U trajanje godišnjeg odmora ne uračunava se vrijeme privremene spriječenosti za rad, vrijeme praznika i drugih neradnih dana, kao i drugo vrijeme odsustvovanja s rada koje se radniku priznaje u staž osiguranja.
+- **Brčko District**, Zakon o radu Brčko distrikta Bosne i Hercegovine, čl. 67 st. 4 (Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf)
+  > Izuzetno od stavova 1 i 2 ovog člana poslodavac i radnik mogu zaključiti pisani sporazum da radniku bude isplaćena naknada za neiskorišteni godišnji odmor.
 
 ## Rejected candidates
 
