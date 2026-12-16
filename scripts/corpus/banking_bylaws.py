@@ -59,6 +59,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fbih_capital  # noqa: E402
 import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
+import rs_capital  # noqa: E402
 from fetch_act import ARTICLE, USER_AGENT  # noqa: E402
 
 SL = "https://www.sluzbenilist.ba/page/akt/"
@@ -218,6 +219,8 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     for repl in act.get("replace_lines", []):   # formulas and tables the text layer scatters, as written in the recipe
         if repl.get("after"):   # the replaced lines start right after this line (a formula's stray glyphs; MH-322)
             first = [i + 1 for i, line in enumerate(lines) if line.startswith(repl["after"])]
+        elif repl.get("exact"):   # the whole line ("Табела 1", not "Табела 10"; MH-323)
+            first = [i for i, line in enumerate(lines) if line == repl["first"]]
         else:
             first = [i for i, line in enumerate(lines) if line.startswith(repl["first"])]
         if repl.get("earliest"):   # tables with the same header row: the first one still unreplaced
@@ -311,7 +314,8 @@ def agency_read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
         last = [i for i, line in enumerate(lines) if line.startswith(until)]
         if len(first) != 1 or len(last) != 1 or last[0] <= first[0]:
             raise SystemExit(f"{act['slug']}: annex {heading!r} … {until!r} not found once")
-        act["_annexes"].append((ident, heading.split(" - ", 1)[1], lines[first[0] + 1:last[0]]))
+        title = heading.split(" - ", 1)[1] if " - " in heading else heading.split(" ", 2)[2]   # "ПРИЛОГ 1. …" (MH-323)
+        act["_annexes"].append((ident, title, lines[first[0] + 1:last[0]]))
     return lines, notes
 
 
@@ -605,6 +609,64 @@ TRANSCRIBED_35_23 = (
 
 # Odluka o velikim izloženostima (Službene novine FBiH 98/25), čl. 11 st. 3, Tabela 1 (page 9 of the Agency's PDF), read on a
 # pdf.js rendering (MH-322).
+# УО-289/26 (Službeni glasnik Republike Srpske 70/26), the Agency's PDF: a 2-page scan with no text layer. Transcribed from
+# pdf.js renderings (MH-323), a line per paragraph, list item or title.
+TRANSCRIBED_70_26 = (
+    "На основу чл. 37. и 291а. Закона о банкама Републике Српске („Службени гласник Републике Српске“, бр. 04/17, "
+    "19/18, 54/19, 63/24 и 45/25), чл. 5. став 1. тачка б, 20. став 2. тачка б. и 37. Закона о Агенцији за банкарство "
+    "Републике Српске („Службени гласник Републике Српске“, бр. 59/13 и 04/17), те чл. 6. став 1. тачка б. и 19. "
+    "тачка б. Статута Агенције за банкарство Републике Српске („Службени гласник Републике Српске“, број 63/17), "
+    "Управни одбор Агенције за банкарство Републике Српске, на 28. сједници одржаној дана 21.07.2026. године, д о н о с и\n"
+    "ОДЛУКА О ИЗМЈЕНАМА И ДОПУНАМА ОДЛУКЕ О ИЗРАЧУНАВАЊУ КАПИТАЛА БАНАКА\n"
+    "Члан 1.\n"
+    "У Одлуци о израчунавању капитала банака број: УО-45/23 од 26.12.2023. године („Службени гласник Републике "
+    "Српске“, број 06/24) у члану 5. у ставу 1. послије ријечи и броја: „регулаторног капитала из члана 31. ове "
+    "одлуке“ додају се ријечи и број: „и захтјева за одбитке када се примјењује консолидација из члана 14. ове одлуке“.\n"
+    "Члан 2.\n"
+    "У члану 16. у ставу 2. у тачки 16) послије ријечи: „губитака“ брише се тачка и додаје ријеч: „и“.\n"
+    "Послије тачке 16) додаје се нова тачка 17) која гласи:\n"
+    "„17) одредбе којима се уређују инструменти захтијевају да ће по доношењу одлуке Агенције о спровођењу отписа и "
+    "конверзије у складу са Законом, бити извршен отпис главнице инструмента или да ће инструмент бити конвертован у "
+    "инструменте редовног основног капитала.“\n"
+    "Члан 3.\n"
+    "У члану 17. у ставу 1. у тачки 1), у ставу 2. и у ставу 5. у тачки 1) број: „7,687%“ замјењује се бројем: "
+    "„6,435%“.\n"
+    "Члан 4.\n"
+    "У члану 22. у ставу 2. у тачки 13) послије ријечи: „губитака“ брише се тачка и додаје ријеч: „и“. Послије тачке "
+    "13) додаје се нова тачка 14) која гласи:\n"
+    "„14) одредбе којима се уређују инструменти захтијевају да ће по доношењу одлуке Агенције о спровођењу отписа и "
+    "конверзије у складу са Законом, бити извршен отпис главнице инструмента или да ће инструмент бити конвертован у "
+    "инструменте редовног основног капитала.“\n"
+    "Члан 5.\n"
+    "(1) У члану 38. став 1. мијења се и гласи:\n"
+    "„(1) Поступајући у складу са чланом 32. ове одлуке и прописаним захтјевима у вези са одступањем за мали обим "
+    "пословања из књиге трговања из члана 39. ове одлуке, банка мора у сваком тренутку испуњавати сљедеће капиталне "
+    "захтјеве:\n"
+    "1) стопу редовног основног капитала од 5,65%,\n"
+    "2) стопу основног капитала од 7,5%,\n"
+    "3) стопу регулаторног капитала од 10%,\n"
+    "4) стопу финансијске полуге од 5%.“\n"
+    "(2) У члану 38. у ставу 4. у тачки 2) број: „8,33“ замјењује се бројем: „10“.\n"
+    "Члан 6.\n"
+    "У члану 44. у ст. 2. и 3. број: „6,75%“ замјењује се бројем: „5,65%“.\n"
+    "Члан 7.\n"
+    "У члану 45. став 4. мијења се и гласи:\n"
+    "„(4) Примјена захтјева из става 3. т. 1-3. овог члана прописује се посебним актима.“\n"
+    "Члан 8.\n"
+    "У члану 46. иза става 10. додаје се нови став 11. који гласи:\n"
+    "„(11) Сматра се да банка не испуњава захтјеве за комбиновани заштитни слој ако износ и квалитет регулаторног "
+    "капитала којим банка располаже није довољан за истовремено испуњавање захтјева за комбиновани заштитни слој и "
+    "захтјева из члана 38. став 1. т. 1-3. ове одлуке увећане за додатне капиталне захтјеве након поступка надзорног "
+    "прегледа и оцјене банака.“\n"
+    "Члан 9.\n"
+    "У члану 103. у ставу 3. у Табели 14. у реду „5-15“ број: „12“ замјењује се бројем: „10“.\n"
+    "Члан 10.\n"
+    "У чл. 134. и 135. те члану 141. у ставу 2. број: „12%“ замјењује се бројем: „10%“.\n"
+    "Члан 11.\n"
+    "Ова одлука ступа на снагу осмог дана од дана објављивања у „Службеном гласнику Републике Српске“, а примјењује се "
+    "од 31. децембра 2026. године.\n"
+    "Број: УО-289/26\nДатум, 21.07.2026. год.\nПРЕДСЈЕДНИК УПРАВНОГ ОДБОРА\nДејан Кустурић"
+)
 # УО-304/26 (Službeni glasnik Republike Srpske 103/26), the Agency's PDF: a 4-page scan with no text layer. Transcribed from
 # pdf.js renderings (MH-323), a line per paragraph, list item or title; italics ('према доле', 'према горе') not marked.
 TRANSCRIBED_103_26 = (
@@ -1499,6 +1561,37 @@ ACTS = {
             "'VELIKIM IZLOZENOSTIMA', read 2026-12-15, MH-322; none left unchecked) list the decision (98/25) and no act "
             "amending or repealing it.",
         ],
+    },
+    "rs-capital": {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "slug": "odluka-o-izracunavanju-kapitala-banaka",
+        "title": "Одлука о израчунавању капитала банака",
+        "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+        "published": {"issue": "6/24", "date": "2024-01-23", "source": RS_TOC_323},
+        "url": ABRS + "2024/01/OdlIzrKapBanN.pdf",
+        "read": agency_read,
+        "fix": agency_fix,
+        "join_lower": True,
+        "join_preamble": True,
+        "cyrillic_headings": True,
+        "sections": True,
+        "replace_lines": rs_capital.REPLACE,
+        "keep_lines": rs_capital.KEEP_LINES,
+        "join_also": ["- фактор износи 0,2,", "- фактор износи 0,4,", "UTP).", "ЦББиХ), централним",
+                      "European Atomic Energy Community),", "ЕУ (AIFMD);", "Табеле 19. из става 4. овог члана. Затим"],
+        "annexes": [("Prilog 1", "ПРИЛОГ 1. КЛАСИФИКАЦИЈА ВАНБИЛАНСНИХ СТАВКИ", "ПРИЛОГ 2. "),
+                    ("Prilog 2", "ПРИЛОГ 2. ФИНАНСИЈСКИ ИНСТРУМЕНТИ", "ПРИЛОГ 3. ")],
+        "start": "На основу члана 37. Закона о банкама Републике Српске",
+        "end": "Број: УО-45/23",
+        "drop": [("О Д Л У К У", "ГЛАВА I")],
+        "layout": {"preamble_start": "На основу", "title_above": True},
+        "amendments": [
+            {"act": "70/26", "file": "70-26.pdf", "url": ABRS + "2026/08/Izm1OdlIzrKapBanN21072026-1.pdf",
+             "transcription": TRANSCRIBED_70_26},
+        ],
+        "also": ["https://abrs.ba/o-izracunavanju-kapitala-banaka-i-izvjestavanju-_/"],
+        "notes": [],
     },
     "rs-large-exposures": {
         "jurisdiction": "rs",
