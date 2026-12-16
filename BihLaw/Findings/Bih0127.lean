@@ -37,7 +37,12 @@ Modelling choices.
 * Situation: a document a notary certifies or draws up; whether it is made to transfer the right to manage and
   dispose of property (law tač. c); whether it is a gift of money and its amount, a transfer of a share in a
   company, or a transfer of a company's right to manage or dispose of its property (Pravilnik tač. a–c);
-  whether there is suspicion of money laundering or terrorist financing (Pravilnik st. 2).
+  whether it is a document of law čl. 44 tač. a or b, which the Pravilnik keeps ('Pored isprava iz člana 44.
+  tač. a) i b)'). Suspicion of money laundering or terrorist financing (Pravilnik st. 2) is an `OpenTerm`
+  the notary determines, and the theorem assumes it is not met.
+* Cross-check (MH-333): `BihLaw.Findings.Bih0127CrossCheck` proves the conflict with a lawyer's 9 000 KM gift
+  of money. Two corrections came from the comparison: the Pravilnik's carve-out of tač. a and b documents
+  (`pointAOrB`) was missing from `listOnly`, and suspicion was a plain `Bool` the witness set to false.
 * Witness: a general power of attorney by which a natural person transfers the right to manage and dispose of
   her flat to another person. It is squarely a document 'sačinjena s ciljem prijenosa prava upravljanja i
   raspolaganja imovinom' and none of the Pravilnik's three kinds, so the witness does not depend on whether a
@@ -60,8 +65,9 @@ structure Case where
   shareTransfer : Bool
   /-- A transfer of the right to manage or dispose of a company's property (tač. c). -/
   companyProperty : Bool
-  /-- There is suspicion of money laundering or terrorist financing (Pravilnik čl. 34 st. 2). -/
-  suspicion : Bool
+  /-- A sale contract of real property or a loan contract of 30 000 KM or more (law čl. 44 tač. a, b;
+  added in the cross-check, MH-333). -/
+  pointAOrB : Bool
   deriving Repr
 
 /-- Conduct: whether the notary sends the information to the FIU within eight days. -/
@@ -92,10 +98,17 @@ def reportEvery : Norm Case Reports :=
     scope := fun s => s.transfersManagementAndDisposal = true
     deontic := .duty fun _ c => c = true }
 
+/-- Pravilnik čl. 34 st. 2 (an open term since the cross-check, MH-333; it was a plain `Bool`). -/
+def suspicion : OpenTerm Case :=
+  { term := "Ako postoji sumnja da se radi o pranju novca ili finansiranju terorističkih aktivnosti ili finansiranju širenja oružja za masovno uništenje"
+    source := pravilnikSource "čl. 34 st. 2"
+    decidedBy := "the notary, under the FIU's and the supervisors' review"
+    why := "suspicion is the notary's own assessment; no formal test" }
+
 /-- Pravilnik čl. 34 st. 2: "Ako postoji sumnja da se radi o pranju novca ili finansiranju terorističkih
 aktivnosti …, notar je dužan FOO dostaviti informacije i podatke … i u svim drugim situacijama." -/
 def onSuspicion : Exception Case :=
-  { source := pravilnikSource "čl. 34 st. 2", holds := fun s => s.suspicion = true }
+  { source := pravilnikSource "čl. 34 st. 2", holds := fun s => suspicion.Holds s }
 
 /-- Pravilnik čl. 34 st. 1: "… notari, advokati i advokatska društva su dužni, u smislu člana 44. tačka c),
 dostaviti FOO sve isprave sačinjene s ciljem prenosa prava upravljanja i raspolaganja imovinom i to: a) isprave
@@ -104,36 +117,38 @@ prenos članskog udjela u privrednim društvima bez obzira na visinu kapitala dr
 prenos prava upravljanja ili raspolaganja imovinom privrednog društva."
 
 Read as the closed list of the documents tač. c covers (module comment). Conditions encoded: a document made
-to transfer the right to manage and dispose of property, not of the three listed kinds; exception: suspicion
+to transfer the right to manage and dispose of property, not one of law čl. 44 tač. a or b ("Pored isprava iz
+člana 44. tač. a) i b) Zakona", added in the cross-check), not of the three listed kinds; exception: suspicion
 (st. 2). Allows: not reporting it. -/
 def listOnly : Norm Case Reports :=
   { source := pravilnikSource "čl. 34 st. 1"
-    scope := fun s => s.transfersManagementAndDisposal = true ∧ ¬ listed s
+    scope := fun s => s.transfersManagementAndDisposal = true ∧ s.pointAOrB = false ∧ ¬ listed s
     exceptions := [onSuspicion]
     deontic := .permission fun _ c => c = false }
 
 /-- A general power of attorney over a natural person's flat, no suspicion. -/
 def witness : Case :=
   { transfersManagementAndDisposal := true, moneyGift := false, amountKM := 0, shareTransfer := false,
-    companyProperty := false, suspicion := false }
+    companyProperty := false, pointAOrB := false }
 
-theorem listOnly_applies : listOnly.applies witness := by
-  refine ⟨⟨rfl, ?_⟩, ?_⟩
+theorem listOnly_applies (hs : ¬ suspicion.Holds witness) : listOnly.applies witness := by
+  refine ⟨⟨rfl, rfl, ?_⟩, ?_⟩
   · intro h
     rcases h with ⟨h, _⟩ | h | h <;> exact Bool.false_ne_true h
-  · intro e he hs
+  · intro e he he'
     simp only [listOnly, List.mem_singleton] at he
     subst he
-    exact Bool.false_ne_true hs
+    exact hs he'
 
 /-- The witness in words: a notary certifies a power of attorney by which a natural person gives another the
 right to manage and dispose of her flat, with no suspicion of money laundering. The law obliges the notary to
 send the FIU the information within eight days, as for every document made to transfer the right to manage and
 dispose of property (čl. 44 tač. c). The Pravilnik, stating what tač. c covers, lists only gifts of money of
 30 000 KM or more, transfers of company shares and of a company's property (čl. 34 st. 1), so the notary need
-not report this document. A bylaw against its law, neither yielding: the conflict is genuine. -/
-theorem conflict : GenuineConflict listOnly reportEvery :=
-  ⟨witness, ⟨listOnly_applies, Norm.applies_of_no_exceptions rfl rfl, ⟨false, rfl, Bool.noConfusion⟩⟩,
+not report this document. A bylaw against its law, neither yielding: the conflict is genuine, given the
+notary's finding of no suspicion (st. 2). -/
+theorem conflict (hs : ¬ suspicion.Holds witness) : GenuineConflict listOnly reportEvery :=
+  ⟨witness, ⟨listOnly_applies hs, Norm.applies_of_no_exceptions rfl rfl, ⟨false, rfl, Bool.noConfusion⟩⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 end BihLaw.Findings.Bih0127

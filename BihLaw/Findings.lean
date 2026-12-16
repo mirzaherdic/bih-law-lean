@@ -106,6 +106,7 @@ import BihLaw.Findings.Bih0109
 import BihLaw.Findings.Bih0109CrossCheck
 import BihLaw.Findings.Bih0110
 import BihLaw.Findings.Bih0111
+import BihLaw.Findings.Bih0111CrossCheck
 import BihLaw.Findings.Bih0113
 import BihLaw.Findings.Bih0113CrossCheck
 import BihLaw.Findings.Bih0114
@@ -125,6 +126,7 @@ import BihLaw.Findings.Bih0123
 import BihLaw.Findings.Bih0124
 import BihLaw.Findings.Bih0124CrossCheck
 import BihLaw.Findings.Bih0127
+import BihLaw.Findings.Bih0127CrossCheck
 
 /-!
 # BihLaw.Findings

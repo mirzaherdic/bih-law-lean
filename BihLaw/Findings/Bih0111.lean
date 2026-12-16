@@ -56,6 +56,15 @@ Modelling choices.
 * Priority: one act, one legal order and rank; the scopes cross (restructuring also needs the open terms of
   čl. 231 st. 1 tač. 2–3, liquidation the absence of bankruptcy grounds and of voluntary liquidation); no
   clause on priority between them: `unsettled_within_act_of_incomparable`.
+
+Cross-check (MH-333, `BihLaw.Findings.Bih0111CrossCheck`). The remark above that the reading of 'uslovi za
+otvaranje stečajnog postupka' with čl. 272 st. 2's clause 'ako nisu ispunjeni uslovi za restrukturiranje
+banke' "only widens the overlap" misses its effect: under it the restructuring duty lies inside the
+liquidation duty, and if tač. 3 of čl. 265 st. 1 holds for every licensed bank (the Agency's consent to a
+voluntary liquidation ends the licence, čl. 260 st. 5, 7), *lex specialis* settles the collision
+(`Bih0111CrossCheck.settled`). The conflict proved here rests on reading 'uslovi' as the grounds only, or
+the conditions of voluntary liquidation as the general meeting's decision and sufficient funds without the
+consent (`voluntaryBank`); the finding stays a candidate.
 -/
 
 namespace BihLaw.Findings.Bih0111
