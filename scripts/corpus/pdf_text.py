@@ -490,7 +490,21 @@ def paragraphs(pages: list[list[Line]], protect=None, item=ITEM) -> list[str]:
     return [text.replace(SOFT_HYPHEN, "") for text in out]
 
 
-def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None) -> list[tuple[float, float, list[Line]]]:
+def syllable_space(pieces: list[Piece], i: int) -> bool:
+    """A space glyph that the next glyph on the line draws over from the space's own start: a syllable break, not a
+    word space. The Ministry of Labour's copy of Službeni glasnik Republike Srpske 134/11 marks every hyphenation point
+    of its text so ("Про гла ша вам"), with a zero-width space or one the next glyph steps back over; after a word space
+    the next glyph starts at least a fifth of an em further on (MH-405)."""
+    p = pieces[i]
+    if p.text != " " or i + 1 == len(pieces):
+        return False
+    q = pieces[i + 1]
+    return abs(q.y - p.y) <= 0.4 * p.size and abs(q.x0 - p.x0) <= 0.05 * p.size
+
+
+def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None,
+               syllable_spaces: bool = False) -> list[tuple[float, float, list[Line]]]:
+    """syllable_spaces: drop zero-width spaces that mark syllable breaks (syllable_space)."""
     reader = pypdf.PdfReader(io.BytesIO(raw))
     if reader.is_encrypted:
         reader.decrypt("")
@@ -498,15 +512,18 @@ def page_lines(raw: bytes, space_gap: float = SPACE_GAP, outline=None) -> list[t
     pages = []
     for page in reader.pages:
         box = page.mediabox
-        pages.append((float(box.bottom), float(box.top), to_lines(interpreter.page(page), space_gap)))
+        pieces = interpreter.page(page)
+        if syllable_spaces:
+            pieces = [p for i, p in enumerate(pieces) if not syllable_space(pieces, i)]
+        pages.append((float(box.bottom), float(box.top), to_lines(pieces, space_gap)))
     if not any(lines for _, _, lines in pages):
         raise SystemExit("the PDF has no text layer (scanned?); OCR is out of scope")
     return pages
 
 
-def pdf_lines(raw: bytes, protect=None) -> list[str]:
+def pdf_lines(raw: bytes, protect=None, syllable_spaces: bool = False) -> list[str]:
     """The text of a PDF as paragraph lines, running headers and footers dropped."""
-    return paragraphs(drop_footnotes(drop_running(page_lines(raw), protect)), protect)
+    return paragraphs(drop_footnotes(drop_running(page_lines(raw, syllable_spaces=syllable_spaces), protect)), protect)
 
 
 def main() -> int:

@@ -446,6 +446,16 @@ def points_as_articles(lines: list[str], heading: str) -> list[str]:
     return out
 
 
+ROMAN_POINT = re.compile(r"^([IVXL]+)\.$")
+
+
+def roman_points_as_articles(lines: list[str], heading: str) -> list[str]:
+    """An act divided into points numbered in Roman numerals, each on a line of its own ('I.', 'II.'), instead of
+    articles (an FBiH decision of the Parliament, MH-400): the line becomes the heading '<heading> I.', so
+    split_articles stores point I as 'čl. I'."""
+    return [f"{heading} {m.group(1)}." if (m := ROMAN_POINT.match(line)) else line for line in lines]
+
+
 def source_lines(act: dict, offline: bool) -> list[str]:
     """The act's cut-out lines; act["decode"] maps each line first (old YU-font gazette pages, MH-395)."""
     lines = text_lines(act, source(act, offline))
@@ -488,9 +498,12 @@ def build(act: dict, offline: bool) -> None:
         notes.append(f"Corrected everywhere: '{old}' → '{new}', {count} times ({why}).")
     if act.get("points_as_articles"):
         lines = points_as_articles(lines, act["points_as_articles"])
+    if act.get("roman_points_as_articles"):
+        lines = roman_points_as_articles(lines, act["roman_points_as_articles"])
     articles = split_articles(lines, preamble_start=act.get("preamble_start", act["start"]),
                               numbered_paragraphs=act.get("numbered_paragraphs", False),
-                              line_paragraphs=act.get("line_paragraphs", False))
+                              line_paragraphs=act.get("line_paragraphs", False),
+                              list_item=act.get("list_item"))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['slug']}: irregular article sequence: {problems}")
@@ -504,6 +517,7 @@ def build(act: dict, offline: bool) -> None:
         "jurisdiction": act["jurisdiction"],
         "rank": "bylaw",
         "gazette": act["gazette"],
+        **({"published": act["published"]} if act.get("published") else {}),   # the first issue (MH-400)
         "source_urls": [act["url"]] + [a["url"] for a in act.get("amendments", [])],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": act.get("consolidated", False),

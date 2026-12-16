@@ -95,6 +95,13 @@ PERIOD_ENDS = {
         "'Poseban staž … računa se zaključno sa danom demobilizacije, odnosno sa danom oslobađanja iz zarobljeništva ili "
         "završetka liječenja i medicinske rehabilitacije, a najdalje do 19. juna 1996. godine': the last day of war service "
         "counted in double, a period that lies in the past by design, not a deadline; MH-393",
+    ("fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava", "čl. XVII", "zaključno sa 31.12.2008"):
+        "'… u roku od 120 dana od dana stupanja na snagu ove odluke, a naročito: … osiguraju da doprinos za zdravstveno "
+        "osiguranje bude uredno plaćen od svih pravnih subjekata s područja kantona, zaključno sa 31.12.2008. godine': the "
+        "last day of the contribution periods to be paid up, within a deadline of 120 days from entry into force; a period "
+        "that ends before the decision by design, not a deadline (the Bosnian version reads the same). Read as a deadline it "
+        "would contradict the 120 days that govern the whole list; the Zastupnički dom adopted the text on 18 November "
+        "2008, before that date, so a slip cannot be excluded, but the text does not read so; MH-400",
 }
 
 
