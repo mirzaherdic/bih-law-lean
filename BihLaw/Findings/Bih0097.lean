@@ -29,7 +29,9 @@ Modelling choices.
   Parliament, and a dismissal already made.
 * Conduct: whether the person stays in office (performs its duties) that day.
 * Čl. 26 st. 2 as a duty: the mandate has expired, no new appointment has been made, and the person is an
-  'existing' holder (not dismissed). Compliant: staying in office.
+  'existing' holder (in office when the mandate expired, and not dismissed). Compliant: staying in office.
+  The condition 'in office when the mandate expired' was added in the cross-check (MH-335): without it,
+  a person whose three months had run out before the mandate expired would be obliged to come back.
 * Čl. 29 st. 2 as a duty: a resignation submitted during the mandate and more than three months passed
   since. 'ostaje na dužnosti … najduže tri mjeseca' ends the office then; whether the person was dismissed
   earlier makes no difference to leaving ('do razrješenja'). Compliant: not staying.
@@ -51,6 +53,9 @@ structure Case where
   newAppointment : Bool
   /-- The person has been dismissed (čl. 28, čl. 29 st. 2 'do razrješenja'). -/
   dismissed : Bool
+  /-- The person still held the office when the mandate expired (čl. 26 st. 2, 'postojeći'); added in
+  the cross-check (MH-335). -/
+  inOfficeAtExpiry : Bool
   deriving Repr
 
 /-- Conduct: the person stays in office (performs its duties) that day. -/
@@ -67,10 +72,11 @@ direktora Agencije nastavit će obavljati svoje dužnosti do momenta kada Parlam
 ovih članova u skladu sa ovim zakonom."
 
 Conditions encoded: the mandate has expired, Parliament has made no new appointment, and the person is an
-existing holder (not dismissed). Compliant: staying in office. -/
+existing holder: in office when the mandate expired, and not dismissed. Compliant: staying in office. -/
 def continueUntilAppointment : Norm Case Stays :=
   { source := zakonSource "čl. 26 st. 2"
-    scope := fun s => s.mandateExpired = true ∧ s.newAppointment = false ∧ s.dismissed = false
+    scope := fun s => s.mandateExpired = true ∧ s.newAppointment = false ∧ s.dismissed = false ∧
+      s.inOfficeAtExpiry = true
     deontic := .duty fun _ c => c = true }
 
 /-- Čl. 29 st. 2: "U slučaju podnošenja ostavke člana Upravnog odbora, direktor i zamjenik direktora ostaje
@@ -87,20 +93,20 @@ def leaveAfterThreeMonths : Norm Case Stays :=
 have passed since the resignation, Parliament has appointed no successor and has not dismissed the director. -/
 def witness : Case :=
   { resignedInMandate := true, pastThreeMonths := true, mandateExpired := true, newAppointment := false,
-    dismissed := false }
+    dismissed := false, inOfficeAtExpiry := true }
 
 /-- A director whose mandate expired without a resignation: under čl. 26 st. 2 only. -/
 def expiredOnly : Case :=
   { resignedInMandate := false, pastThreeMonths := false, mandateExpired := true, newAppointment := false,
-    dismissed := false }
+    dismissed := false, inOfficeAtExpiry := true }
 
 /-- A director who resigned more than three months ago, mandate still running: under čl. 29 st. 2 only. -/
 def resignedOnly : Case :=
   { resignedInMandate := true, pastThreeMonths := true, mandateExpired := false, newAppointment := false,
-    dismissed := false }
+    dismissed := false, inOfficeAtExpiry := false }
 
 theorem collide : Collide continueUntilAppointment leaveAfterThreeMonths witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
     fun c ⟨h1, h2⟩ => by rw [h1] at h2; exact Bool.noConfusion h2⟩
 
@@ -115,7 +121,7 @@ the mandate still runs), and neither paragraph says which prevails: the conflict
 theorem conflict : GenuineConflict continueUntilAppointment leaveAfterThreeMonths :=
   ⟨witness, collide,
     unsettled_within_act_of_incomparable rfl
-      (not_moreSpecific_of (t := expiredOnly) ⟨rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.1))
+      (not_moreSpecific_of (t := expiredOnly) ⟨rfl, rfl, rfl, rfl⟩ (fun h => Bool.noConfusion h.1))
       (not_moreSpecific_of (t := resignedOnly) ⟨rfl, rfl⟩ (fun h => Bool.noConfusion h.1))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
