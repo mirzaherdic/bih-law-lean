@@ -41,7 +41,7 @@ st. 1. Terms have the law's meaning (FBiH čl. 2 st. 1). Law čl. 4 tač. pp: "f
 poslove finansijskog lizinga" and others mainly in financial business; exchange offices and e-money
 institutions are not named, so whether the obliged entity is a financial institution stays a feature.
 čl. 4 tač. m: a "poslovni odnos" is a relationship expected to last; a loan or leasing contract is one, and
-is not the opening of an account. (The fresh encoding, commit c7ef2ae, said the law has no definition of
+is not the opening of an account. (The fresh encoding, commit 96c5aa3, said the law has no definition of
 financial institution; that was wrong, found on comparison, and changes no norm or proof.)
 
 Kept explicit:

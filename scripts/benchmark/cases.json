@@ -92,7 +92,7 @@
       "search": "threshold", "module": "BihLaw/Benchmark/Bih0096.lean",
       "existing": ["BihLaw/Findings/Bih0096.lean", "BihLaw/Findings/Bih0096CrossCheck.lean"],
       "expected": "found", "found_at": "direct acquisition by a non-bank: čl. 246 st. 2 allows 1 000 KM, below čl. 243 st. 2 (also 8 000 KM the other way)", "certificate": "GenuineConflictAt (MH-384: permission adapter, bounds; both readings of 'drugo pravno lice')",
-      "controls": ["two range duties: compatible, none (verified)", "repaired čl. 246 st. 2 (čl. 243's range): no clash (verified)", "fresh encoding restricted to acquisitions: specialis artefact under the non-bank reading (c7ef2ae), removed"]
+      "controls": ["two range duties: compatible, none (verified)", "repaired čl. 246 st. 2 (čl. 243's range): no clash (verified)", "fresh encoding restricted to acquisitions: specialis artefact under the non-bank reading (96c5aa3), removed"]
     }
   ]
 }

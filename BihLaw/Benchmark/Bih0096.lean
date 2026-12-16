@@ -7,7 +7,7 @@ MH-384 (Lexifina 8d): a certified permission conflict encoded afresh from the co
 threshold grid's permission adapter with **bounds** (`PermOutcomes.bounds`). It is the first range read as
 a permission against a range duty (MH-378 used bounds only for a permission with an upper bound, BIH-0107).
 
-The fresh encoding was committed (c7ef2ae) before the existing modules were opened. It restricted the
+The fresh encoding was committed (96c5aa3) before the existing modules were opened. It restricted the
 situation type to acquisitions, which made both articles cover the same cases; under the reading of
 "drugo pravno lice" the existing modules take (not a bank) čl. 243 then looked strictly narrower and lex
 specialis settled the pair. That was an artefact of the restriction: in full the two articles' conditions
