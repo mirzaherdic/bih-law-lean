@@ -3,12 +3,18 @@
 
   python3 scripts/corpus/usk_education.py [--offline] [--only SLUG] [--compare]
 
-The canton's laws on primary, secondary and higher education, each in its current version:
+The canton's laws on primary, secondary and higher education (MH-148), and on preschool and adult education and the
+University of Bihać (MH-422), each in its current version:
 
   * Zakon o osnovnom odgoju i obrazovanju, 19/23, with the amending laws 20/24 and 5/26 applied by amend.py
     (scripts/corpus/amendments/canton-unsko-sanski-zakon-o-osnovnom-odgoju-i-obrazovanju.json);
   * Zakon o srednjem obrazovanju, 29/25 (no amending law to 28/26);
-  * Zakon o visokom obrazovanju na području Unsko-sanskog kantona, 26/24 (no amending law to 28/26).
+  * Zakon o visokom obrazovanju na području Unsko-sanskog kantona, 26/24 (no amending law to 28/26);
+  * Zakon o predškolskom odgoju i obrazovanju, 5/26 (no amending law to 28/26);
+  * Zakon o obrazovanju odraslih, 15/21 (no amending law to 28/26; the issue's fonts map 'č', 'Č', 'ž', 'đ' to wrong
+    code points, corrected before lines are joined: WRONG_CODE_POINTS);
+  * Zakon o Univerzitetu u Bihaću, 24/17 – prečišćeni tekst, with the amending laws 25/17 and 19/25 applied by amend.py
+    (scripts/corpus/amendments/canton-unsko-sanski-zakon-o-univerzitetu-u-bihacu.json).
 
 Source: the whole issues of Službeni glasnik Unsko-sanskog kantona on www.sluzbeniglasnikusk.com, the gazette
 archive kept by the Government's Ured za zajedničke poslove (vladausk.ba and skupstinausk.ba show only "Web
@@ -32,6 +38,7 @@ by the cantonal Ministry of Education (Ministarstvo obrazovanja, nauke, kulture 
 "Propisi ministarstva") and reports whether their articles are identical to the gazette's.
 """
 import argparse
+import dataclasses
 import datetime as dt
 import difflib
 import json
@@ -46,6 +53,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
 import amend  # noqa: E402
+import fetch_act  # noqa: E402
 import pdf_text  # noqa: E402
 from fetch_act import ARTICLE, USER_AGENT, check_sequence, count_articles, split_articles  # noqa: E402
 
@@ -63,6 +71,11 @@ ITEM = re.compile(pdf_text.ITEM.pattern + r"|^([a-zčćđšž])\2{1,2}\)\s")
 LETTERED = re.compile(r"^([a-zčćđšž]|([a-zčćđšž])\2{1,2})\)\s")
 MASTHEAD = re.compile(r"^Godina [XVIL]+ – Broj \d+$")
 SIGNATURE = re.compile(r"^Broj:")
+MASK = " ;\u2060item"   # see mask()
+
+# Issues before 2023 (15/21, 25/17) draw 'č', 'Č', 'ž' and 'đ' in some fonts as 'ĉ', 'Ĉ', 'ţ', and 'Ď' or 'Ċ' (both
+# lower-case 'đ': 'ureĎuje', 'provoĊenje'; no upper-case 'Đ' or 'Ž' is so drawn in the acts read here).
+WRONG_CODE_POINTS = ("ĉĈţĎĊ", "čČžđđ")
 
 ACTS = {
     "zakon-o-osnovnom-odgoju-i-obrazovanju": {
@@ -104,6 +117,48 @@ ACTS = {
         "monks": [],
         "expected": 145,
     },
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": {
+        "title": "Zakon o predškolskom odgoju i obrazovanju",
+        "issue": {"number": "5/26", "date": "2026-03-10", "file": "69affe8d9b663_05.pdf", "id": 715,
+                  "masthead": "Utorak, 10. marta 2026."},
+        "number": "226.",
+        "start": "Z A K O N",
+        "amendments": [],
+        "monks": [],
+        "hyphens_read": "5/26",
+        "expected": 98,
+    },
+    "zakon-o-obrazovanju-odraslih": {
+        "title": "Zakon o obrazovanju odraslih",
+        "issue": {"number": "15/21", "date": "2021-06-07", "file": "60be1cd2be445_15.pdf", "id": 542,
+                  "masthead": "Ponedjeljak, 7. juni 2021.", "translate": WRONG_CODE_POINTS},
+        "number": "464.",
+        "start": "ZAKON",
+        "amendments": [],
+        "monks": [],
+        "hyphens_read": "15/21",
+        "expected": 73,
+    },
+    "zakon-o-univerzitetu-u-bihacu": {
+        "title": "Zakon o Univerzitetu u Bihaću",
+        "issue": {"number": "24/17", "date": "2017-12-22", "file": "5a428610502fa_24.pdf", "id": 408,
+                  "masthead": "Ponedjeljak, 22. decembar 2017.", "consolidated": True},
+        "number": "1117.",
+        "start": "ZAKON",
+        "amendments": [
+            {"number": "25/17", "date": "2017-12-25", "file": "sluzbeniglasnik25_2017.pdf", "id": 413,
+             "title": "Zakon o izmjenama Zakona o Univerzitetu u Bihaću", "item": "1149.",
+             "adopted": "22. 12. 2017", "articles": "čl. 1 (čl. 43 st. 1, 3), čl. 2 (čl. 43a), čl. 3 (entry into force)",
+             "translate": WRONG_CODE_POINTS},
+            {"number": "19/25", "date": "2025-07-29", "file": "6889ef77cf737_19.pdf", "id": 698,
+             "title": "Zakon o izmjenama i dopunama Zakona o Univerzitetu u Bihaću", "item": "926.",
+             "adopted": "15. 7. 2025", "articles": "čl. 1-15 (čl. 13, 16, 18, 19, 21, 22, 23, 26, 27, 28, 30, 32, 33, "
+                                                   "34, 35), čl. 16 (new čl. 52), čl. 17 (entry into force)"},
+        ],
+        "monks": [],
+        "hyphens_read": "24/17, 25/17 and 19/25",
+        "expected": 57,
+    },
 }
 
 
@@ -122,10 +177,23 @@ def issue_url(issue: dict) -> str:
     return GAZETTE + "files/" + issue["file"]
 
 
-def joined_lines(raw: bytes) -> tuple[list[str], list[tuple[str, str]]]:
+def translated(pages: list, translate: tuple[str, str] | None) -> list:
+    """The page lines with the characters a font maps to wrong code points corrected (issues before 2023 draw
+    'č', 'Č', 'ž' and 'đ' as 'ĉ', 'Ĉ', 'ţ' and 'Ď' or 'Ċ'), before lines are joined, so that 'Ĉlan 5.' is read as
+    an article heading."""
+    if not translate:
+        return pages
+    table = str.maketrans(*translate)
+    return [(top, bottom, [dataclasses.replace(line, text=line.text.translate(table)) for line in lines])
+            for top, bottom, lines in pages]
+
+
+def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None) -> tuple[list[str], list[tuple[str, str]]]:
     """Paragraph lines of a gazette PDF (pdf_text.paragraphs with white glyphs dropped and two-letter items) and
-    the (before, after) fragments around every hyphen at a line end (kept, see join)."""
-    pages = pdf_text.drop_footnotes(pdf_text.drop_running(pdf_text.page_lines(raw, skip_white=True), PROTECT))
+    the (before, after) fragments around every hyphen at a line end (kept, see join). raw may also be the PDF's
+    pdf_text.page_lines already read."""
+    pages = pdf_text.page_lines(raw, skip_white=True) if isinstance(raw, bytes) else raw
+    pages = pdf_text.drop_footnotes(pdf_text.drop_running(translated(pages, translate), PROTECT))
     out: list[str] = []
     hyphens: list[tuple[str, str]] = []
     previous = None
@@ -142,6 +210,9 @@ def joined_lines(raw: bytes) -> tuple[list[str], list[tuple[str, str]]]:
 def join(a: str, b: str, hyphens: list[tuple[str, str]]) -> str:
     """pdf_text.join, but a hyphen at the end of a line stays (the gazette divides no word at a line end)."""
     if re.search(r"[^\W\d_]-$", a) and not a.endswith(pdf_text.SOFT_HYPHEN):
+        if re.match(r"-[^\W\d_]", b):   # the hyphen repeated at the start of the next line: "nastavno-" / "-naučnog"
+            b = b[1:]
+            hyphens.append(("REPEATED " + re.search(r"(\S*)-$", a).group(1), re.match(r"\S*", b).group(0)))
         hyphens.append((re.search(r"(\S*)-$", a).group(1), re.match(r"\S*", b).group(0)))
         return a + b
     return pdf_text.join(a, b)
@@ -157,6 +228,21 @@ def cut(lines: list[str], act: dict) -> list[str]:
 def broken(a: str, b: str) -> bool:
     """Whether line b continues line a although the layout step (column or page end) left them apart."""
     if re.match(r"^\([A-Z]+\),", b):                    # "centrima za djecu s teškoćama u razvoju" / "(CRIP),"
+        return True
+    if re.search(r"\b(do|od|i)$", a) and re.match(r"^\d{1,2}\. [a-zčćđšž]", b):   # "od 1. septembra do" / "31. decembra"
+        return True
+    if re.search(r"\bst\.( \(\d+\),)* \(\d+\) i$", a) and re.match(r"^\(\d+\) člana", b):   # "st. (13), (14) i" / "(15) člana 62."
+        return True
+    if re.search(r"\bUnsko$", a) and re.match(r"^- sansk", b):         # "Vlada Unsko" / "- sanskog kantona" (15/21)
+        return True
+    if re.search(r"\btač(ka|ke|ki|kom|aka|kama)$", a) and LETTERED.match(b):   # "programe iz tačaka" / "b) i d) donosi"
+        return True
+    if re.search(r"\(član \d+\.$", a) and re.match(r"^Zakona\)", b):   # "(član 8." / "Zakona)" (5/26 čl. 91)
+        return True
+    if re.match(r"^\([^()]*\)$", b) and not ARTICLE.match(a) and not re.search(r"[:;]$", a):
+        # a parenthesis on a line of its own that is not an article's title (titles follow "Član N."):
+        # "unapređenja kompetencija" / "(odnosno znanja, vještina i stavova)", "Kantona" / "(u daljnjem tekstu: Plan
+        # obrazovanja)" (15/21 čl. 2, 33), "Programe odgojno-obrazovnog rada" / "(član 26. Zakona)" (5/26 čl. 91)
         return True
     if PROTECT.match(a) or PROTECT.match(b) or pdf_text.is_heading(a) or pdf_text.is_heading(b) or a.startswith("POGLAVLJE"):
         return False
@@ -208,23 +294,48 @@ def move_titles(articles: list[dict]) -> list[str]:
     return moved
 
 
+def mask(lines: list[str]) -> list[str]:
+    """These acts have no lettered section titles (their divisions are POGLAVLJE / GLAVA and, in the University law,
+    numbered sections "1. Upravni odbor"): a lettered list item without punctuation ("b) Djelatnost", "h) Nadzor",
+    University law čl. 1) is marked so that the splitter does not read the last items before an article heading
+    as section titles; unmask removes the mark."""
+    return [line + MASK if fetch_act.LETTER_TITLE.match(line) else line for line in lines]
+
+
+def unmask(articles: list[dict]) -> list[dict]:
+    for a in articles:
+        for key in ("part", "section", "heading"):
+            if MASK in a.get(key, ""):
+                raise SystemExit(f"{a['article']}: a list item read as a title: {a[key]!r}")
+        a["paragraphs"] = [p.replace(MASK, "") for p in a["paragraphs"]]
+    return articles
+
+
 def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
-    lines, hyphens = joined_lines(raw)
+    pages = pdf_text.page_lines(raw, skip_white=True)
+    translate = act["issue"].get("translate")
+    counts = {}
+    if translate:
+        plain = cut(joined_lines(pages)[0], act)
+        counts = {c: sum(line.count(c) for line in plain) for c in translate[0]}
+    lines, hyphens = joined_lines(pages, translate)
     lines = cut(lines, act)
     lines, dropped, joined = rejoin(lines, hyphens)
     text = "\n".join(lines)
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
-    articles = split_articles(lines)
+    repeated = sorted({f"{a[9:]}-{b}" for a, b in hyphens if a.startswith("REPEATED ") and f"{a[9:]}-{b}" in text})
+    articles = unmask(split_articles(mask(lines)))
     moved = move_titles(articles)
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
-    return articles, {"dropped": dropped, "joined": joined, "kept": kept, "moved": moved}
+    return articles, {"dropped": dropped, "joined": joined, "kept": kept, "moved": moved, "translated": counts,
+                      "repeated": repeated}
 
 
 def amending_act_text(raw: bytes, amendment: dict) -> str:
     """The amending act's text in its issue, from its item number to its signature, whitespace collapsed."""
-    lines, _ = joined_lines(raw)
+    lines, _ = joined_lines(raw, amendment.get("translate"))
     start = lines.index(amendment["item"])
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
     return " ".join(" ".join(lines[start:end]).split())
@@ -238,6 +349,11 @@ def inserted(edit: dict) -> list[str]:
         return [" ".join(new[j1:j2]).strip(",.") for tag, _, _, j1, j2 in runs if tag in ("replace", "insert")]
     if edit["op"] in ("replace_paragraph", "insert_paragraph"):
         return [re.sub(r"^\(\d+\)\s*", "", edit["text"])]
+    if edit["op"] == "replace_article":
+        return [re.sub(r"^\(\d+\)\s*", "", text) for text in edit["paragraphs"]]
+    if edit["op"] == "insert_article":
+        new = edit["article"]
+        return [new["heading"]] * ("heading" in new) + [re.sub(r"^\(\d+\)\s*", "", text) for text in new["paragraphs"]]
     return []
 
 
@@ -286,27 +402,41 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
         "title": act["title"],
         "jurisdiction": JURISDICTION,
         "rank": "law",
-        "gazette": f"{GAZETTE_NAME} " + ", ".join([issue["number"]] + [a["number"] for a in act["amendments"]]),
+        "gazette": f"{GAZETTE_NAME} " + ", ".join([issue["number"] + (" – prečišćeni tekst" if issue.get("consolidated")
+                                                                      else "")] + [a["number"] for a in act["amendments"]]),
         "source_urls": [issue_url(issue)] + [issue_url(a) for a in act["amendments"]],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
         "articles": count_articles(articles),
-        "published": {"issue": issue["number"], "date": issue["date"],
-                      "source": f"the issue's masthead ('{issue['masthead']}')"},
+        # A consolidated text (24/17) is not the act's first publication, which is not read here: no "published".
+        **({} if issue.get("consolidated") else {"published": {
+            "issue": issue["number"], "date": issue["date"],
+            "source": f"the issue's masthead ('{issue['masthead']}')"}}),
         "notes": NOTES[slug] + [
             "Text as extracted (scripts/corpus/usk_education.py): the issue's text layer, glyphs filled in white "
             "left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; "
-            "they are not seen on the page). The masthead line the PDF draws inside the first page's text was "
-            f"dropped ({'; '.join(repr(d) for d in report['dropped'])}), as were the running headers and page "
-            "numbers. The enacting clause above the title and the signature below the last article are left out.",
+            "they are not seen on the page). "
+            + (f"The masthead line the PDF draws inside the first page's text was dropped "
+               f"({'; '.join(repr(d) for d in report['dropped'])}), as were the running headers and page numbers. "
+               if report["dropped"] else "The running headers and page numbers were dropped. ")
+            + "The enacting clause above the title and the signature below the last article are left out.",
             *([f"Chapter titles moved from the end of the article before them to the articles they head: "
                + "; ".join(report["moved"]) + "; the gazette prints 'l' (a lower-case L) for the conjunction 'I' in "
                "the title, kept as printed."] if report["moved"] else []),
             f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])}): "
             + "; ".join(report["joined"]) + ".",
-            "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 19/23, 26/24 "
-            "and 29/25 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is "
-            f"the compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".",
+            "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues "
+            f"{act.get('hyphens_read', '19/23, 26/24 and 29/25')} every line that ends in a hyphen ends in the first "
+            f"part of a compound), so the hyphen is the compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".",
+            *([f"Where the hyphen is printed again at the start of the next line ('nastavno-' / '-naučnog'), it was "
+               f"kept once ({len(report['repeated'])}): " + ", ".join(report["repeated"]) + "; hyphens printed twice "
+               "inside a line ('naučno- -nastavnom', 'nastavno- - umjetničko') are kept as printed."]
+              if report["repeated"] else []),
+            *(["Characters the issue's fonts map to wrong code points were corrected before the lines were joined: "
+               + ", ".join(f"'{a}' to '{b}' ({report['translated'][a]}×)" for a, b in zip(*issue["translate"])
+                           if report["translated"].get(a)) + " (no other character of these fonts is so mapped in "
+               "the act; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje')."]
+              if report["translated"] else []),
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     folder.mkdir(parents=True, exist_ok=True)
@@ -397,6 +527,79 @@ NOTES: dict[str, list[str]] = {
         "(preuzmi.php?putanja=propisi/b3e3e393c77e35a4a3f3cbd1e429b5dc103.pdf) is a 27-page scan without a text layer "
         "(the register links the same file for two other acts), so no second copy was compared.",
         AMENDMENT_CHECK.format(found="none amends it", ministry="26/24 alone"),
+    ],
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": [
+        "Original text, the current version: Službeni glasnik USK 5/26 (10 March 2026, item 226; adopted by the "
+        "Assembly at its 35th regular session on 25. 2. 2026); in force on the eighth day after publication (čl. 98). "
+        "No amending law (see the amendment check). čl. 96 st. 1 ended the Zakon o predškolstvu (3/97, 6/05, 23/11 and "
+        "17/19) and the Zakon o predškolskom odgoju i obrazovanju (8/10), which the Government's work programmes of "
+        "2017-2019 describe as adopted in 2010 but never in force.",
+        SOURCE_NOTE + " File: 5/26 69affe8d9b663_05.pdf (the same issue carries the amending law 5/26 of the Zakon o "
+        "osnovnom odgoju i obrazovanju). The Ministry's register lists the law as 5/26; its file was not compared.",
+        AMENDMENT_CHECK.format(found="none amends it", ministry="5/26 alone").replace("from 1/23", "from 5/26"),
+    ],
+    "zakon-o-obrazovanju-odraslih": [
+        "Original text, the current version: Službeni glasnik USK 15/21 (7 June 2021, item 464; adopted by the Assembly "
+        "at its 17th session on 19. 5. 2021); in force on the eighth day after publication (čl. 73). No amending law "
+        "(see the amendment check). čl. 71 ended the Zakon o obrazovanju odraslih (10/13).",
+        SOURCE_NOTE + " File: 15/21 60be1cd2be445_15.pdf. The Ministry's register lists the law as 15/21; its file was "
+        "not compared.",
+        AMENDMENT_CHECK.format(found="none amends it", ministry="15/21 alone").replace(
+            "from 1/23 to 28/26 (29. 11. 2026, the last in the archive; 126 issues)",
+            "from 1/17 to 28/26 (29. 11. 2026, the last in the archive; 324 issues)").replace(
+            "Decisions of the Constitutional", "The Constitutional Court opinions on a 'Zakon o obrazovanju odraslih' "
+            "printed in 8/21 concern the law of Srednjobosanski kanton. Decisions of the Constitutional"),
+        "Kept as in the issue's text layer: 'obrazovanjao buhvataju' (čl. 11 st. 2), 'a pa osnovu' (čl. 41 st. 2), "
+        "'obrazovanjei/ili' (čl. 57 st. 1).",
+    ],
+    "zakon-o-univerzitetu-u-bihacu": [
+        "Not an official consolidated text as a whole: the base is the official consolidated text (Službeni prečišćeni "
+        "tekst) Službeni glasnik USK 24/17 (22 December 2017, item 1117), which the Assembly's Komisija za ustavna, "
+        "zakonodavno-pravna i pitanja evropskih integracija established at its 52nd session (signed 27 October 2017) from "
+        "the Zakon o Univerzitetu u Bihaću 16/09 and the amending laws 4/11, 6/13, 22/13, 2/15 and 11/16 (čl. 51); the "
+        "two later amending laws were applied by hand (MH-422), as recorded edit by edit in "
+        "scripts/corpus/amendments/canton-unsko-sanski-zakon-o-univerzitetu-u-bihacu.json and rebuilt by "
+        "scripts/corpus/usk_education.py: the Zakon o izmjenama Zakona o Univerzitetu u Bihaću (25/17, 25 December "
+        "2017, item 1149; adopted 22. 12. 2017; in force on the day after publication) and the Zakon o izmjenama i "
+        "dopunama Zakona o Univerzitetu u Bihaću (19/25, 29 July 2025, item 926; adopted 15. 7. 2025 'u vezi sa članom "
+        "144. stav (3)' of the Zakon o visokom obrazovanju na području USK 26/24; in force on the eighth day after "
+        "publication). Every text an edit inserts was checked to appear word for word in the amending act's gazette "
+        "text. The first publication (16/09) was not read, so meta.json has no 'published' date.",
+        SOURCE_NOTE + " Files: 24/17 5a428610502fa_24.pdf, 25/17 sluzbeniglasnik25_2017.pdf, 19/25 6889ef77cf737_19.pdf "
+        "(the archive lists 24/17 and 25/17 under 26. 12. 2017 and 9. 1. 2018; the dates used are the issues' "
+        "mastheads). The Ministry's register lists 24/17, 25/17 and 19/25; its files were not compared.",
+        "Applying 25/17 (its text in a font that maps 'č', 'Č', 'ž', 'đ' to 'ĉ', 'Ĉ', 'ţ', 'Ď'/'Ċ', corrected as for the "
+        "act): čl. 1 deletes 'dodiplomski i' in čl. 43 st. (1) and replaces st. (3) ('… ograničava se na "
+        "31.12.2018.godine', printed without a full stop, kept so); čl. 2 changes, in 'član 5.' of the amending law it "
+        "cites as 22/15, the date in čl. 43a from 31.12.2017 to 31.12.2018. 25/17 cites the base act as '16/09, 4/11, "
+        "6/13, 22/13 i 22/15'; no amending law 22/15 is listed in 24/17 čl. 51, and the law that inserted čl. 43a by its "
+        "čl. 5 is 2/15 (Službeni glasnik USK 2/15, 22 April 2015, read in the archive), so '22/15' is read as 2/15 and "
+        "the edit was made in čl. 43a.",
+        "Applying 19/25: čl. 1 (čl. 13 st. 4 f), now 'Fakultet zdravstvenih studija Univerziteta u Bihaću.'), čl. 2 "
+        "(čl. 16 st. 2 replaced; in st. 3 'osnivač' becomes 'Vlada Unsko-sanskog kantona'), čl. 3 (čl. 18 replaced, its "
+        "title unchanged), čl. 4 (čl. 19 st. 1 replaced), čl. 5 (čl. 21 st. 2: the law cited is now the Zakon o visokom "
+        "obrazovanju na području USK 26/24), čl. 6 (čl. 22 st. 1 replaced), čl. 7 (čl. 23 st. 2: the full stop deleted "
+        "and 'koji je u radnom odnosu sa punim radnim vremenom na Univerzitetu.' added, no comma, as the amending article "
+        "says), čl. 8, 9, 11, 12, 13, 14 (čl. 26, 27, 30, 32, 33, 34 replaced; the new titles of čl. 26, 27, 30 and 32 "
+        "replace the old ones; čl. 33 and 34 keep theirs), čl. 10 and 15 (after the word 'osnivač' in čl. 28 st. 2 and "
+        "čl. 35 st. 2 the words 'Ministarstvo obrazovanja, nauke, kulture i sporta' and a comma are added: the comma "
+        "already after 'osnivač' is kept, so the text reads 'osnivač, Ministarstvo obrazovanja, nauke, kulture i "
+        "sporta, …'), čl. 16 (new čl. 52 after čl. 51). Two readings: čl. 35 of 24/17 numbers no paragraph, and its "
+        "'stav (2)' is the sentence after the list ('Prijedlog za razrješenje dekana/direktora … može dati osnivač, "
+        "rektor, …'), kept in the article's one entry; in the new čl. 30 the closing quotation mark is printed after "
+        "st. (4) and st. (5) ('Mandat prorektora vezan je za mandat rektora.') after it, before the amending law's čl. "
+        "12, so st. (5) was taken as part of the new article. The amending law's čl. 17 is its entry into force.",
+        AMENDMENT_CHECK.format(found="only 25/17 and 19/25 amend the consolidated text; 2/15 was read for the 25/17 "
+                               "reference", ministry="24/17, 25/17 and 19/25").replace(
+            "from 1/23 to 28/26 (29. 11. 2026, the last in the archive; 126 issues)",
+            "from 1/17 to 28/26 (29. 11. 2026, the last in the archive; 324 issues)").replace(
+            "Decisions of the Constitutional", "The Constitutional Court decisions in 11/17 and 14/17 concern a "
+            "Decision on a provisional governing board, not the law. Decisions of the Constitutional"),
+        "Kept as published in 24/17: čl. 31 st. (1) ends with an unnumbered sentence ('Organizacione jedinice iz stava "
+        "(1) ovog člana mogu imati i druge organe …'); čl. 44 numbers its only paragraph (1); čl. 49a has no title; the "
+        "seal's inscription in čl. 6 st. (2) is printed on three lines; čl. 50 ('Ovaj Zakon stupa na snagu osmog dana "
+        "…') and čl. 51 (the consolidated text's own clause) are part of the text; the sections '1. Upravni odbor', "
+        "'2. Senat', '3. Rektor' divide the fifth chapter.",
     ],
 }
 
