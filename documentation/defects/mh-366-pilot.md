@@ -25,9 +25,9 @@ under "Considered and not recorded" were dismissed in the reader passes and not 
 
 | Finding | Kind | Article | Status |
 |---|---|---|---|
-| BIH-0143 | `impossible_duty` | Brčko Zakon o radu čl. 65 st. 2: the written annual-leave decision is due "najkasnije do 30. maja tekuće godine", also for a worker hired after 30 May who has leave for that year (čl. 62 st. 3) | proved (`Bih0143.defect`), candidate |
-| BIH-0144 | `impossible_duty` | Brčko Zakon o radu čl. 58 st. 2, 4, 5: a 15-minute break, counted in working time, outside the first and last two hours does not fit a working day of more than 240 and less than 255 minutes | proved (`Bih0144.defect`), candidate |
-| BIH-0145 | `dead_rule` | ZJN čl. 100 st. 5: appeal against the "rješenje … iz stava (3)", where st. 3 (inserted by 50/24) decides only by a final zaključak; the rješenje meant is in st. 4 | proved (`Bih0145.defect`), candidate |
+| BIH-0143 | `impossible_duty` | Brčko Zakon o radu čl. 65 st. 2: the written annual-leave decision is due "najkasnije do 30. maja tekuće godine", also for a worker hired after 30 May who has leave for that year (čl. 62 st. 3) | proved (`Bih0143.defect`), certified after the cross-check (`Bih0143CrossCheck.defect`, MH-373) |
+| BIH-0144 | `impossible_duty` | Brčko Zakon o radu čl. 58 st. 2, 4, 5: a 15-minute break, counted in working time, outside the first and last two hours does not fit a working day of more than 240 and less than 255 minutes | proved (`Bih0144.defect`), certified after the cross-check (`Bih0144CrossCheck.defect`, MH-373) |
+| BIH-0145 | `dead_rule` | ZJN čl. 100 st. 5: appeal against the "rješenje … iz stava (3)", where st. 3 (inserted by 50/24) decides only by a final zaključak; the rješenje meant is in st. 4 | proved (`Bih0145.defect`), certified after the cross-check (`Bih0145CrossCheck.defect`, MH-373) |
 | BIH-0146 | `impossible_duty` | Brčko Zakon o radu čl. 67 st. 2: ensure use of leave before a fixed-term employment ends, where the worker is unfit for work until the end (čl. 63 st. 3) | candidate, not formalized ("osigurati korištenje" may be a duty to enable, not to bring about) |
 
 Each proved module also proves a control: that the duty is meetable, or the rule live, just outside the defect
