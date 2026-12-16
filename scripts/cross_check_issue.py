@@ -75,6 +75,18 @@ def main() -> int:
     if not ids or len(ids) > MAX or any(not re.fullmatch(r"BIH-\d{4}", i) for i in ids):
         print(f"usage: cross_check_issue.py BIH-0001 [… at most {MAX} ids]", file=sys.stderr)
         return 2
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from check_findings import PROOF_PREDICATE
+    findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
+    unknown = [i for i in ids if i not in findings]
+    unprovable = [i for i in ids if i in findings and findings[i]["kind"] not in PROOF_PREDICATE]
+    if unknown or unprovable:
+        for i in unknown:
+            print(f"{i}: no such finding", file=sys.stderr)
+        for i in unprovable:
+            print(f"{i}: kind {findings[i]['kind']} has no Lean proof predicate and cross-check contract yet "
+                  "(docs/method.md \"Defects other than conflicts\")", file=sys.stderr)
+        return 2
     sys.stdout.write(body(ids))
     return 0
 

@@ -31,6 +31,8 @@ jobs:
         run: python3 -m unittest discover -s scripts/corpus
       - name: Linter tests
         run: python3 -m unittest discover -s scripts/lint
+      - name: Finding model tests (fictional defect kinds)
+        run: python3 -m unittest discover -s scripts/schema
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current

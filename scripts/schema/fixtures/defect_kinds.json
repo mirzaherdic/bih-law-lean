@@ -1,0 +1,124 @@
+[
+  {
+    "id": "BIH-9001",
+    "title": "Fictional: the act governs changes to register entries but no article says how an entry is changed",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 1", "url": "https://example.invalid/fictional",
+        "quote": "Ovim zakonom uređuje se upis, promjena i brisanje udruženja u registru." },
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 10", "url": "https://example.invalid/fictional",
+        "quote": "Udruženje se upisuje u registar na osnovu prijave osnivača." }
+    ],
+    "defect": {
+      "domain": "changes (promjena) of an association's entry in the register",
+      "domain_norm": 1,
+      "situation": "a registered association moves its seat and applies to have its entry changed",
+      "searched": ["čl. 1–30 of the fictional act", "its implementing rulebook (fictional)"],
+      "not_discretion": "čl. 1 names promjena among the matters the act governs; no article gives the registrar a power to decide it or refers it to another act, so it is not silence or a discretion"
+    },
+    "explanation": "Fictional fixture for scripts/schema/test_findings_schema.py.",
+    "found_in": "MH-346",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-9002",
+    "title": "Fictional: the benefit's condition (under 18 and aged 65 or more) is met by no one",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnoj naknadi (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 5 st. 2", "url": "https://example.invalid/fictional",
+        "quote": "Pravo na naknadu ima lice mlađe od 18 godina koje je navršilo 65 godina života." }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "mlađe od 18 godina koje je navršilo 65 godina života",
+      "why_unsatisfiable": "an age below 18 and an age of at least 65 exclude each other"
+    },
+    "explanation": "Fictional fixture for scripts/schema/test_findings_schema.py.",
+    "found_in": "MH-346",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-9003",
+    "title": "Fictional: a first application must enclose the certificate of the entry it applies for",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 7", "url": "https://example.invalid/fictional",
+        "quote": "Podnosilac je dužan uz prijavu za upis u registar priložiti uvjerenje o upisu u registar." },
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 12", "url": "https://example.invalid/fictional",
+        "quote": "Uvjerenje o upisu izdaje se nakon upisa u registar." }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "an association not yet registered files its first application for entry",
+      "why_impossible": "the certificate exists only after the entry (čl. 12), and the entry needs the application with the certificate (čl. 7)"
+    },
+    "explanation": "Fictional fixture for scripts/schema/test_findings_schema.py.",
+    "found_in": "MH-346",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-9004",
+    "title": "Fictional: 'household' and 'family member' are defined only by each other",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnoj naknadi (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 2 tač. 3", "url": "https://example.invalid/fictional",
+        "quote": "Član porodice je lice koje živi u domaćinstvu." },
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnoj naknadi (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 2 tač. 4", "url": "https://example.invalid/fictional",
+        "quote": "Domaćinstvo je zajednica članova porodice." }
+    ],
+    "defect": {
+      "term": "Domaćinstvo",
+      "definition_norms": [1, 2],
+      "failure": "indeterminate",
+      "why": "any group of people living together satisfies both definitions, and so does each of its subgroups; nothing else in the act picks one"
+    },
+    "explanation": "Fictional fixture for scripts/schema/test_findings_schema.py.",
+    "found_in": "MH-346",
+    "found_at": "2026-12-16"
+  },
+  {
+    "id": "BIH-9005",
+    "title": "Fictional: an act made to speed up registration makes every application wait 90 days",
+    "kind": "inverted_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 1 st. 2", "url": "https://example.invalid/fictional",
+        "quote": "Cilj ovog zakona je da se ubrza postupak upisa." },
+      { "jurisdiction": "state", "rank": "law", "act": "Zakon o fiktivnom registru (fictional fixture)",
+        "gazette": "fictional", "article": "čl. 9", "url": "https://example.invalid/fictional",
+        "quote": "Rok za odlučivanje o prijavi počinje teći po proteku 90 dana od dana podnošenja prijave." }
+    ],
+    "defect": {
+      "purpose_norm": 1,
+      "purpose": "da se ubrza postupak upisa",
+      "rule_norm": 2,
+      "situation": "a complete application that the registrar could decide on the day it is filed",
+      "why_inverted": "čl. 9 forbids deciding it for 90 days, so the rule slows down exactly the cases the stated purpose is about"
+    },
+    "explanation": "Fictional fixture for scripts/schema/test_findings_schema.py.",
+    "found_in": "MH-346",
+    "found_at": "2026-12-16"
+  }
+]
