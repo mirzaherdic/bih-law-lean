@@ -467,8 +467,10 @@ def roman_points_as_articles(lines: list[str], heading: str, arabic: bool = Fals
 
 
 def source_lines(act: dict, offline: bool) -> list[str]:
-    """The act's cut-out lines; act["decode"] maps each line first (old YU-font gazette pages, MH-395)."""
-    lines = text_lines(act, source(act, offline))
+    """The act's cut-out lines; act["decode"] maps each line first (old YU-font gazette pages, MH-395); act["reader"]
+    turns the source into lines instead of text_lines (glyphs drawn as outlines, outline_text.py; MH-414)."""
+    raw = source(act, offline)
+    lines = act["reader"](raw) if act.get("reader") else text_lines(act, raw)
     if act.get("decode"):
         lines = [act["decode"](line) for line in lines]
     return cut(act, lines)
