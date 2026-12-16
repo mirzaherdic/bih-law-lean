@@ -144,6 +144,9 @@ import BihLaw.Findings.Bih0125
 import BihLaw.Findings.Bih0126
 import BihLaw.Findings.Bih0127
 import BihLaw.Findings.Bih0127CrossCheck
+import BihLaw.Findings.Bih0094CrossCheck
+import BihLaw.Findings.Bih0102CrossCheck
+import BihLaw.Findings.Bih0112CrossCheck
 import BihLaw.Findings.Bih0128
 import BihLaw.Findings.Bih0128CrossCheck
 
