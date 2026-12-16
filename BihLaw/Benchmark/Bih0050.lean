@@ -86,14 +86,20 @@ Kept explicit:
 * priority data: law against bylaw; the Uredba's own norms are one act (čl. 4 and čl. 5 are ordered by the
   express exception, not by specialis). Law čl. 20a st. 3 ("donijeti propis kojim će propisati postupak
   prijema u radni odnos iz stava (2)") is a delegation of the procedure, not a clause by which čl. 20a
-  st. 2 yields, so no `yields` is set.
+  st. 2 yields, so no `yields` is set. Added after the comparison with the existing modules (MH-396 note):
+  the Uredba's "osim ako posebnim propisom nije drugačije određeno" (čl. 1 st. 1) and the law's "ako drugim
+  zakonom … nije drugačije određeno" (čl. 1) are encoded here as restrictions of the situation type (no
+  such regulation provides otherwise for the hiring), not as `yields`; the `¬ Settled` proofs rest on the
+  reading, which both existing modules state, that the Zakon o radu itself is no "poseban propis" for the
+  Uredba (it is the general law the Uredba implements). Read otherwise, the Uredba would yield to the law
+  and the pair would be settled by the express rule.
 * a **constraint between measures** the grid cannot take: a fixed-term contract has a term of at least one
   day (`1 ≤ months`), a contract without a term has none (`months = 0`), and under tač. d this contract is
   part of the total (`months ≤ monthsD`). Entries are checked against it below.
 
-Results (`search`): the grid finds 256 entries over its 256 points (`search_length`; the equality is a
+Results (`search`): the grid finds 256 entries over its 256 points (`search_summary`; the equality is a
 coincidence of the counts), and every entry is the law's duty against one of the four permissions, in both
-orders (`search_pairs`): tač. e at 64 points, tač. c at 32, tač. b and d at 16 each (`search_counts`); Uredba
+orders: tač. e at 64 points, tač. c at 32, tač. b and d at 16 each; Uredba
 čl. 4 st. 1 meets nothing (each case of čl. 5 is its `Exception`). The entries' points with a fixed-term
 contract of 0 months are infeasible representatives (`infeasible_b`) of cells that hold real hirings
 (`genuine_b`: a fixed-term contract of three months, the first on the post this year; `genuine_c`,
@@ -262,23 +268,22 @@ def found : List (List Nat × String × String) :=
 /-- **The search answer**: the check finds collisions (the list is `found`) … -/
 theorem search : checkOverlaps (mixedSchedule O hirings norms) = .found found := by decide
 
-/-- … 256 entries over the 256 grid points … -/
-theorem search_length : found.length = 256 := by decide
-
-/-- … and every entry is the law's duty against one of the four permissions (both orders); Uredba čl. 4
-st. 1 is in none. -/
-theorem search_pairs : (found.map fun e => (e.2.1, e.2.2)).eraseDups =
-    [("čl. 20a st. 2", "čl. 5 tač. e"), ("čl. 5 tač. e", "čl. 20a st. 2"),
-     ("čl. 20a st. 2", "čl. 5 tač. b"), ("čl. 5 tač. b", "čl. 20a st. 2"),
-     ("čl. 20a st. 2", "čl. 5 tač. d"), ("čl. 5 tač. d", "čl. 20a st. 2"),
-     ("čl. 20a st. 2", "čl. 5 tač. c"), ("čl. 5 tač. c", "čl. 20a st. 2")] := by decide
-
-/-- Entries per pair (one order): tač. e 64, tač. b 16, tač. c 32, tač. d 16 grid points. -/
-theorem search_counts :
+/-- … with 256 entries over the 256 grid points; every entry is the law's duty against one of the four
+permissions (both orders) and Uredba čl. 4 st. 1 is in none; per pair (one order) tač. e has 64 points,
+tač. b 16, tač. c 32, tač. d 16; the entries for tač. e and b at their first points are among them. One
+`decide`, so the grid is evaluated once for all of these facts. -/
+theorem search_summary : found.length = 256 ∧
+    (found.map fun e => (e.2.1, e.2.2)).eraseDups =
+      [("čl. 20a st. 2", "čl. 5 tač. e"), ("čl. 5 tač. e", "čl. 20a st. 2"),
+       ("čl. 20a st. 2", "čl. 5 tač. b"), ("čl. 5 tač. b", "čl. 20a st. 2"),
+       ("čl. 20a st. 2", "čl. 5 tač. d"), ("čl. 5 tač. d", "čl. 20a st. 2"),
+       ("čl. 20a st. 2", "čl. 5 tač. c"), ("čl. 5 tač. c", "čl. 20a st. 2")] ∧
     (found.filter fun e => e.2.1 == "čl. 20a st. 2" && e.2.2 == "čl. 5 tač. e").length = 64 ∧
     (found.filter fun e => e.2.1 == "čl. 20a st. 2" && e.2.2 == "čl. 5 tač. b").length = 16 ∧
     (found.filter fun e => e.2.1 == "čl. 20a st. 2" && e.2.2 == "čl. 5 tač. c").length = 32 ∧
-    (found.filter fun e => e.2.1 == "čl. 20a st. 2" && e.2.2 == "čl. 5 tač. d").length = 16 := by decide
+    (found.filter fun e => e.2.1 == "čl. 20a st. 2" && e.2.2 == "čl. 5 tač. d").length = 16 ∧
+    ([0, 0, 0, 0, 0, 0, 1, 0], "čl. 20a st. 2", "čl. 5 tač. e") ∈ found ∧
+    ([1, 0, 0, 0, 0, 0, 0, 0], "čl. 20a st. 2", "čl. 5 tač. b") ∈ found := by decide
 
 /-- The constraint between measures (header): a fixed-term contract has a term, a contract without a
 term has none, and a tač. d contract is part of the tač. d total. -/
@@ -301,7 +306,8 @@ theorem unsettledE : ¬ Settled lawDuty.norm permE.norm ∧ ¬ Settled permE.nor
 /-- The tač. b entry's point (a fixed-term contract of 0 months, the grid's representative of "at most six
 months") is infeasible … -/
 theorem infeasible_b : ([1, 0, 0, 0, 0, 0, 0, 0], "čl. 20a st. 2", "čl. 5 tač. b") ∈ found ∧
-    ¬ Feasible (hirings.build (Logic.vecFun [1, 0, 0, 0, 0, 0, 0, 0])) := by decide
+    ¬ Feasible (hirings.build (Logic.vecFun [1, 0, 0, 0, 0, 0, 0, 0])) :=
+  ⟨search_summary.2.2.2.2.2.2.2, by decide⟩
 
 /-- **The grid entry is a collision**, carried by the library (the tač. e entry, feasible as it stands:
 an indefinite hiring of a surplus worker of the same concern). -/
@@ -310,8 +316,8 @@ def pointE : Hiring := hirings.build (Logic.vecFun [0, 0, 0, 0, 0, 0, 1, 0])
 theorem pointE_feasible : Feasible pointE := by decide
 
 theorem collideE : Collide lawDuty.norm permE.norm pointE := by
-  have hm : ([0, 0, 0, 0, 0, 0, 1, 0], "čl. 20a st. 2", "čl. 5 tač. e") ∈ found := by decide
-  obtain ⟨a, ha, b, hb, ea, eb, hc⟩ := MixedThresholdNorm.collide_of_found search hm
+  obtain ⟨a, ha, b, hb, ea, eb, hc⟩ :=
+    MixedThresholdNorm.collide_of_found search search_summary.2.2.2.2.2.2.1
   simp only [norms, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at ha hb
   rcases ha with rfl | rfl | rfl | rfl | rfl | rfl <;> rcases hb with rfl | rfl | rfl | rfl | rfl | rfl <;>
     first | exact hc | (exfalso; revert ea eb; decide)
