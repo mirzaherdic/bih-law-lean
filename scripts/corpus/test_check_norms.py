@@ -77,6 +77,15 @@ class CheckNorms(unittest.TestCase):
         problems = "\n".join(self.run_check(lines[:1]))
         self.assertIn("no norm for čl. 2a", problems)
 
+    def test_article_annulled_in_meta_needs_no_norm(self):
+        """An article meta.json lists under `repealed` (annulled, empty text) needs no norm (MH-131)."""
+        lines = self.good()
+        problems = "\n".join(self.run_check(lines[:1]))
+        self.assertIn("no norm for čl. 2a", problems)
+        (self.act / "meta.json").write_text(json.dumps({"repealed": {"čl. 2a": {"by": "U-1/26"}}}))
+        problems = "\n".join(self.run_check(lines[:1]))
+        self.assertNotIn("no norm for čl. 2a", problems)
+
     def test_entries_without_article_number_need_no_norm(self):
         """A preamble or a ratification decision ("preambula", "odluka") has no norm id form (MH-244)."""
         entries = [{"article": "odluka", "paragraphs": ["Ratifikuje se Protokol."]},
