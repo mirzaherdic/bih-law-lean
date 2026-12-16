@@ -16,6 +16,12 @@ University of Bihać (MH-422), each in its current version:
   * Zakon o Univerzitetu u Bihaću, 24/17 – prečišćeni tekst, with the amending laws 25/17 and 19/25 applied by amend.py
     (scripts/corpus/amendments/canton-unsko-sanski-zakon-o-univerzitetu-u-bihacu.json).
 
+and on scientific research and the recognition of foreign educational qualifications (MH-428), both in 4/21 (no
+amending law to 28/26; the issue also draws 'Ž' as 'Ţ': WRONG_CODE_POINTS_4_21):
+
+  * Zakon o naučnoistraživačkoj djelatnosti, 4/21;
+  * Zakon o priznavanju inostranih obrazovnih kvalifikacija, 4/21.
+
 Source: the whole issues of Službeni glasnik Unsko-sanskog kantona on www.sluzbeniglasnikusk.com, the gazette
 archive kept by the Government's Ured za zajedničke poslove (vladausk.ba and skupstinausk.ba show only "Web
 stranica je u izradi"). The issues are PDFs with a text layer; this recipe
