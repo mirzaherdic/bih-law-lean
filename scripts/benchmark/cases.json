@@ -1,7 +1,7 @@
 {
   "issue": "MH-354",
   "frozen_at": "2026-12-16",
-  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md).",
+  "note": "Sample frozen from findings/findings.json at main 476de8e. 'status' is the status then; run.py reports drift, it does not fail on it. MH-378 added BIH-0074, BIH-0107 and BIH-0045 (frozen from main 723f749, 2026-12-16): certified permission conflicts re-encoded on the grid's permission adapter (documentation/benchmark/mh-369b.md). MH-384 added BIH-0058, BIH-0122, BIH-0128 (finite-case permission adapter) and BIH-0096 (grid bounds), frozen from main d114b16, 2026-12-16.",
   "cases": [
     {
       "id": "BIH-0075", "status": "certified", "kind": "duty_conflict", "shape": "fee bands on one amount",
@@ -65,6 +65,34 @@
       "existing": ["BihLaw/Findings/Bih0045.lean", "BihLaw/Findings/Bih0045CrossCheck.lean"],
       "expected": "found", "found_at": "31 days after delivery, 366 after adoption (Zakon čl. 83 st. 4 vs Pravilnik čl. 13 st. 2)", "certificate": "GenuineConflictAt (MH-378: permission adapter, limitation as an exception)",
       "controls": ["repaired Pravilnik (one year from receipt): no clash (verified)", "entry at 31 / 0 days breaks delivery after adoption, its cell holds real cases (31 / 31 days)", "limitation of čl. 83 st. 5: no conflict after a year from delivery"]
+    },
+    {
+      "id": "BIH-0058", "status": "certified", "kind": "permission_conflict", "shape": "facultative registration vs duty, by agreement kind",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0058.lean",
+      "existing": ["BihLaw/Findings/Bih0058.lean", "BihLaw/Findings/Bih0058CrossCheck.lean"],
+      "expected": "found", "found_at": "employer-level agreement that provides for entry (ZoR čl. 255 st. 1 vs Pravilnik čl. 2 st. 2); a contrario duty where it does not", "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter)",
+      "controls": ["repaired Pravilnik (every employer-level agreement entered): no collision over all six situations (verified)", "Pravilnik čl. 2 st. 1 agrees with the law (no entry)"]
+    },
+    {
+      "id": "BIH-0122", "status": "certified", "kind": "permission_conflict", "shape": "permission with safeguards vs duty with an exception, two entity bylaws",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0122.lean",
+      "existing": ["BihLaw/Findings/Bih0122.lean", "BihLaw/Findings/Bih0122CrossCheck.lean"],
+      "expected": "found", "found_at": "bank, relationship other than an account, safeguards (AML law čl. 14 st. 1 vs FBiH and RS decisions čl. 17 st. 6)", "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter, čl. 14 st. 3 and čl. 17 st. 6 as exceptions)",
+      "controls": ["repaired decisions (st. 6 worded as law st. 3): no collision over all sixteen situations (verified)", "financial institution opening an account: law st. 3 defeats st. 1", "law st. 2 (low risk) left outside the situation type: evaluative, and it widens the lawful conduct"]
+    },
+    {
+      "id": "BIH-0128", "status": "certified", "kind": "permission_conflict", "shape": "permission on the depositor's wish vs prohibition without a joint decision",
+      "search": "finite", "module": "BihLaw/Benchmark/Bih0128.lean",
+      "existing": ["BihLaw/Findings/Bih0128.lean", "BihLaw/Findings/Bih0128CrossCheck.lean"],
+      "expected": "found", "found_at": "Entity wishes, no joint decision (ZCB čl. 2 st. 3 tač. g vs čl. 52 st. 4)", "certificate": "GenuineConflictAt (MH-384: finite-case permission adapter)",
+      "controls": ["repaired tač. g (with a joint decision): no collision over all four situations (verified)", "čl. 67 st. 1 tač. b against tač. g: settled by its express clause (¬ GenuineConflict)"]
+    },
+    {
+      "id": "BIH-0096", "status": "certified", "kind": "permission_conflict", "shape": "range read as a permission vs range duty (fines), same act",
+      "search": "threshold", "module": "BihLaw/Benchmark/Bih0096.lean",
+      "existing": ["BihLaw/Findings/Bih0096.lean", "BihLaw/Findings/Bih0096CrossCheck.lean"],
+      "expected": "found", "found_at": "direct acquisition by a non-bank: čl. 246 st. 2 allows 1 000 KM, below čl. 243 st. 2 (also 8 000 KM the other way)", "certificate": "GenuineConflictAt (MH-384: permission adapter, bounds; both readings of 'drugo pravno lice')",
+      "controls": ["two range duties: compatible, none (verified)", "repaired čl. 246 st. 2 (čl. 243's range): no clash (verified)", "fresh encoding restricted to acquisitions: specialis artefact under the non-bank reading (96c5aa3), removed"]
     }
   ]
 }
