@@ -7,7 +7,7 @@ package bihLaw
 lean_lib BihLaw
 
 /-- Vendored Lexifina `Logic` modules (CC0), byte-identical to the pinned upstream commit or with the
-adaptations listed in `docs/lexifina.md`. Only `BihLaw.Search` (MH-348) and `BihLaw.Threshold` (MH-351) import them. -/
+adaptations listed in `docs/lexifina.md`. `BihLaw.Search` (MH-348), `BihLaw.Threshold` (MH-351) and `BihLaw.Definitions` (MH-363) import them, with their demos. -/
 @[default_target]
 lean_lib Logic where
   srcDir := "vendor/lexifina"

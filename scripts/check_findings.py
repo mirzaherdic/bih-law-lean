@@ -9,10 +9,11 @@
   blind (docs/method.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
-- kinds without a Lean proof predicate (`competence`, `other` and the defect kinds `gap`, `definition_defect`,
-  `inverted_rule` of MH-346) are never `certified` and those defect kinds have no `lean`; `dead_rule` and
-  `impossible_duty` have one (`DeadRule`, `ImpossibleDuty` in BihLaw/Defects.lean, MH-357), and their theorem's
-  statement (and the cross-check's) must use it; each defect kind states its claim in `defect`, with the fields its kind needs (the
+- kinds without a Lean proof predicate (`competence`, `other` and the defect kinds `gap`, `inverted_rule` of
+  MH-346) are never `certified` and those defect kinds have no `lean`; `dead_rule` and `impossible_duty` have one
+  (`DeadRule`, `ImpossibleDuty` in BihLaw/Defects.lean, MH-357), and so has `definition_defect`
+  (`DefinitionUnsatisfiable` or `DefinitionIndeterminate` in BihLaw/Definitions.lean, as `defect.failure` says,
+  MH-363); their theorem's statement (and the cross-check's) must conclude it; each defect kind states its claim in `defect`, with the fields its kind needs (the
   intended domain of a gap, the condition of a dead rule, ...), norm indices into `norms` and sub-quotes
   verbatim in the cited norm's quote (docs/method.md "Defects other than conflicts");
 - `legal_review`, when present (set by a human lawyer only), has reviewer, date, verdict and note;
@@ -29,7 +30,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 # kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method.md)
 PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict",
-                   "dead_rule": "DeadRule", "impossible_duty": "ImpossibleDuty"}  # the last two: MH-357
+                   "dead_rule": "DeadRule", "impossible_duty": "ImpossibleDuty",  # MH-357
+                   "definition_defect": "DefinitionUnsatisfiable or DefinitionIndeterminate"}  # MH-363, by failure
+# a definition defect's theorem proves the predicate of its `defect.failure` (BihLaw/Definitions.lean)
+FAILURE_PREDICATE = {"unsatisfiable": "DefinitionUnsatisfiable", "indeterminate": "DefinitionIndeterminate"}
 # kinds with no proof predicate: `candidate` or `rejected` only (MH-346)
 LEGACY_KINDS = {"competence", "other"}
 # defect kinds (MH-346): field -> what it must be. "norm": a 1-based index into `norms`; "norms": a non-empty
@@ -41,7 +45,7 @@ DEFECT_KINDS = {
     "dead_rule": {"rule_norm": "norm", "condition": "text", "why_unsatisfiable": "text"},
     "impossible_duty": {"duty_norm": "norm", "situation": "text", "why_impossible": "text"},
     "definition_defect": {"term": "text", "definition_norms": "norms",
-                          "failure": {"unsatisfiable", "indeterminate"}, "why": "text"},
+                          "failure": {"unsatisfiable", "indeterminate"}, "why": "text", "reading": "text"},
     "inverted_rule": {"purpose_norm": "norm", "purpose": "text", "rule_norm": "norm", "situation": "text",
                       "why_inverted": "text"},
 }
@@ -58,6 +62,17 @@ RANKS = {"constitution", "law", "bylaw"}
 NORM_FIELDS = ["jurisdiction", "rank", "act", "gazette", "article", "url", "quote"]
 REQUIRED = ["id", "title", "kind", "scope", "status", "severity", "norms", "explanation", "found_in", "found_at"]
 
+
+
+def proof_predicate(f: dict) -> str | None:
+    """The predicate a defect finding's theorem must conclude, checked by name; None for conflicts (those proved
+    before MH-261 state DutyConflict) and for a definition defect whose failure is not one of the two."""
+    kind = f.get("kind")
+    if kind not in DEFECT_KINDS:
+        return None
+    if kind == "definition_defect":
+        return FAILURE_PREDICATE.get(str((f.get("defect") or {}).get("failure")))
+    return PROOF_PREDICATE.get(kind)
 
 
 def theorem_statement(text: str, short: str) -> str | None:
@@ -294,8 +309,7 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
     lean = f.get("lean") or {}
     if f.get("status") == "certified" and not lean:
         problems.append(f"{label}: a certified finding needs lean.module and lean.theorem")
-    # the predicate is checked by name for the defect kinds; conflicts proved before MH-261 state DutyConflict
-    predicate = PROOF_PREDICATE.get(kind) if kind in DEFECT_KINDS else None
+    predicate = proof_predicate(f)
     if lean:
         check_theorem(label, "lean", lean, imports, problems, predicate, f.get("status") == "rejected")
     check_open_terms(label, f, problems)

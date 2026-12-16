@@ -16,6 +16,10 @@ The fixtures in fixtures/ are fictional and disposable (no finding depends on th
   versions proved not to be defects. Passes.
 - DeadRuleFalseProof.lean / ImpossibleDutyFalseProof.lean: the defect proofs of Defects.lean, unchanged but for
   the norm's name, on the repaired norms. Must not compile.
+- Definitions.lean (MH-363): the definition defects of BihLaw/DefinitionsDemo.lean (several meanings; two
+  definitions of one term) proved, and their repaired sets proved not to fail. Passes.
+- DefinitionFalseProof.lean: the definition-defect proofs of Definitions.lean, unchanged but for the set's name,
+  on the repaired sets. Must not compile.
 """
 import os
 import shutil
@@ -75,7 +79,8 @@ class ScanTest(unittest.TestCase):
         for name, word in expect.items():
             self.assertIn(word, words((FIXTURES / name).read_text(encoding="utf8"), name), name)
         for name in ("Conflict.lean", "Repaired.lean", "RepairedFalseProof.lean", "Defects.lean",
-                     "DeadRuleFalseProof.lean", "ImpossibleDutyFalseProof.lean"):
+                     "DeadRuleFalseProof.lean", "ImpossibleDutyFalseProof.lean", "Definitions.lean",
+                     "DefinitionFalseProof.lean"):
             self.assertEqual(words((FIXTURES / name).read_text(encoding="utf8"), name), [], name)
 
 
@@ -153,6 +158,23 @@ class NegativeControlTest(unittest.TestCase):
         self.assertIn("CertificateExists { application := Application.change, entered := true }", out)
         self.assertIn("AuditFixture.impossible depends on [sorryAx]", problems)
         self.assertIn("AuditFixture.impossible_in_scope depends on [sorryAx]", problems)
+
+    def test_definition_defects_and_repairs_pass(self):
+        passed, problems, out = self.audit("Definitions.lean", ["AuditFixture.indeterminate",
+                                                                "AuditFixture.unsatisfiable",
+                                                                "AuditFixture.repaired_determined",
+                                                                "AuditFixture.repaired_satisfiable"])
+        self.assertTrue(passed, out)
+
+    def test_definition_defect_proofs_fail_on_repaired_sets(self):
+        passed, problems, out = self.audit("DefinitionFalseProof.lean",
+                                           ["AuditFixture.indeterminate", "AuditFixture.unsatisfiable"])
+        self.assertFalse(passed)
+        self.assertIn("AuditFixture.indeterminate depends on [sorryAx]", problems)
+        self.assertIn("AuditFixture.unsatisfiable depends on [sorryAx]", problems)
+        # "nobody" no longer satisfies the repaired household definition; čl. 30 is no longer in the set
+        self.assertIn("⊢ p.community = false", out)
+        self.assertIn("⊢ young25 = young18", out)
 
 
 if __name__ == "__main__":

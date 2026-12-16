@@ -9,7 +9,8 @@ positions in that run, not stable ids). This file is the reader's review of that
 
 **Nothing here is a finding and nothing is certified.** The triage classes end in `?` because they are questions.
 A cycle in the graph is not a defect; a definition defect (`definition_defect`, `docs/method.md` "Defects other
-than conflicts") needs a reading of the whole act, and has no proof predicate or cross-check contract yet.
+than conflicts") needs a reading of the whole act (its proof predicate and cross-check contract came after this
+pilot, in MH-363: `BihLaw/Definitions.lean`).
 
 ## What the tool does
 
@@ -146,5 +147,6 @@ C3 and C2, with the vendored `Logic.Schemes.Definitions` (byte-identical, `docs/
 For a BiH finding the theorem states the reading it rests on (as open terms do for conflicts): here, "if
 'ugovorni organ' in čl. 5 st. 2 takes the čl. 2 st. 1 tač. b meaning". A cross-check would formalize the
 definitions blind from the quotes and must reach the same `Paradox` / `Circular` / `Determined` result on the same
-reading. That predicate, its cross-check contract and `PROOF_PREDICATE` entry for `definition_defect` are the
-follow-up issue, not this pilot.
+reading. That predicate, its cross-check contract and `PROOF_PREDICATE` entry for `definition_defect` were added in
+MH-363 (`BihLaw/Definitions.lean`; `DefinitionsDemo.lean` now builds on it, with this circle as `sector .whole` /
+`sector .listed`). MH-363 did not record the ZJN lead as a candidate, for the reason given above.

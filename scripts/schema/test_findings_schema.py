@@ -6,7 +6,8 @@ Each enabled defect kind has one valid fictional finding in fixtures/defect_kind
 passes, that dropping any field of its claim (its scope or evidence) or citing a norm that is not there fails, that
 the defect kinds without a proof predicate can carry no Lean theorem and are never certified, that `dead_rule` and
 `impossible_duty` (MH-357) can, with a theorem that proves their predicate (the fictional controls of
-BihLaw/DefectsDemo.lean), and that every finding already in findings/findings.json still passes unchanged.
+BihLaw/DefectsDemo.lean), that `definition_defect` (MH-363) can, with a theorem that proves the predicate of its
+`failure` (BihLaw/DefinitionsDemo.lean), and that every finding already in findings/findings.json still passes unchanged.
 """
 import copy
 import json
@@ -130,7 +131,7 @@ class DefectKinds(unittest.TestCase):
         self.assertNotEqual(problems(g), [])
 
     def test_defect_kinds_without_predicate_cannot_be_certified_or_carry_lean(self):
-        self.assertEqual({"gap", "definition_defect", "inverted_rule"},
+        self.assertEqual({"gap", "inverted_rule"},
                          set(check_findings.DEFECT_KINDS) - set(check_findings.PROOF_PREDICATE))
         for f in FIXTURES:
             if f["kind"] in check_findings.PROOF_PREDICATE:
@@ -238,7 +239,92 @@ class ProvableDefects(unittest.TestCase):
     def test_cross_check_goal_for_every_provable_kind(self):
         self.assertEqual(set(cross_check_issue.GOAL), set(check_findings.PROOF_PREDICATE))
         for kind, predicate in check_findings.PROOF_PREDICATE.items():
-            self.assertIn(predicate, cross_check_issue.GOAL[kind])
+            if kind == "definition_defect":
+                for name in check_findings.FAILURE_PREDICATE.values():
+                    self.assertIn(name, predicate)
+                    self.assertIn(name, cross_check_issue.GOAL[kind])
+            else:
+                self.assertIn(predicate, cross_check_issue.GOAL[kind])
+
+
+DEFINITIONS_DEMO = {"BihLaw.DefinitionsDemo"}  # the fictional controls of BihLaw/Definitions.lean
+
+
+def defined(theorem: str, failure: str = "indeterminate", status: str = "candidate") -> dict:
+    f = by_kind("definition_defect")
+    f["defect"]["failure"] = failure
+    f["status"] = status
+    f["lean"] = {"module": "BihLaw.DefinitionsDemo", "theorem": f"BihLaw.DefinitionsDemo.{theorem}"}
+    return f
+
+
+class DefinitionDefects(unittest.TestCase):
+    """definition_defect has Lean predicates (BihLaw/Definitions.lean), one per failure, and a cross-check contract."""
+
+    def test_predicates(self):
+        self.assertIn("definition_defect", check_findings.PROOF_PREDICATE)
+        self.assertEqual(check_findings.FAILURE_PREDICATE, {"unsatisfiable": "DefinitionUnsatisfiable",
+                                                            "indeterminate": "DefinitionIndeterminate"})
+        self.assertEqual(set(check_findings.FAILURE_PREDICATE), check_findings.DEFECT_KINDS["definition_defect"]["failure"])
+
+    def test_proved_once_passes(self):
+        self.assertEqual(problems(defined("household_indeterminate"), DEFINITIONS_DEMO), [])
+        self.assertEqual(problems(defined("young_unsatisfiable", "unsatisfiable"), DEFINITIONS_DEMO), [])
+        self.assertEqual(problems(defined("sector_paradox", "unsatisfiable"), DEFINITIONS_DEMO), [])
+
+    def test_theorem_must_prove_the_failure_claimed(self):
+        found = problems(defined("young_unsatisfiable", "indeterminate"), DEFINITIONS_DEMO)
+        self.assertTrue(any("must prove DefinitionIndeterminate" in p for p in found), found)
+        found = problems(defined("household_indeterminate", "unsatisfiable"), DEFINITIONS_DEMO)
+        self.assertTrue(any("must prove DefinitionUnsatisfiable" in p for p in found), found)
+        # a determinacy or least-meaning theorem is not the defect
+        found = problems(defined("householdRepaired_determined"), DEFINITIONS_DEMO)
+        self.assertTrue(any("must prove DefinitionIndeterminate" in p for p in found), found)
+        found = problems(defined("supervision_least"), DEFINITIONS_DEMO)
+        self.assertTrue(any("must prove DefinitionIndeterminate" in p for p in found), found)
+
+    def test_negation_only_rejects(self):
+        found = problems(defined("householdRepaired_not_indeterminate"), DEFINITIONS_DEMO)
+        self.assertTrue(any("proves ¬ DefinitionIndeterminate" in p for p in found), found)
+        g = defined("youngRepaired_satisfiable", "unsatisfiable", "rejected")
+        g["rejected_reason"] = "čl. 30 defines the term for its own article only (youngRepaired_satisfiable)"
+        self.assertEqual(problems(g, DEFINITIONS_DEMO), [])
+
+    def test_reading_is_part_of_the_claim(self):
+        g = defined("household_indeterminate")
+        del g["defect"]["reading"]
+        self.assertTrue(any("defect is missing reading" in p or "defect.reading" in p
+                            for p in problems(g, DEFINITIONS_DEMO)), problems(g, DEFINITIONS_DEMO))
+
+    def test_certified_needs_the_cross_check(self):
+        g = defined("household_indeterminate", status="certified")
+        found = problems(g, DEFINITIONS_DEMO)
+        self.assertTrue(any("needs lean.cross_check" in p for p in found), found)
+        self.assertFalse(any("cannot be certified" in p for p in found), found)
+        g["lean"]["cross_check"] = {"module": "BihLaw.Findings.Bih9004CrossCheck",
+                                    "theorem": "BihLaw.Findings.Bih9004CrossCheck.defect", "issue": "MH-363"}
+        found = problems(g, DEFINITIONS_DEMO)
+        self.assertTrue(found and all("Bih9004CrossCheck" in p for p in found), found)
+
+    def test_render(self):
+        once = defined("household_indeterminate")
+        text = render_report.render([once])
+        candidates = text.split("## Candidates (not yet proven)")[1].split("## Mechanical errors")[0]
+        self.assertIn("Proven once: `BihLaw.DefinitionsDemo.household_indeterminate`, awaiting its cross-check",
+                      candidates)
+        self.assertIn("- Reading it rests on: both definitions read as fixed points", candidates)
+        self.assertNotIn("No Lean proof predicate", text)
+
+    def test_cross_check_body_states_the_claim_and_reading(self):
+        findings = {f["id"]: f for f in FIXTURES}
+        findings["BIH-9004"]["explanation"] = "FIRST FORMALIZATION'S EXPLANATION"
+        text = cross_check_issue.body(["BIH-9004"], findings)
+        self.assertNotIn("FIRST FORMALIZATION", text)
+        self.assertIn("`defect : DefinitionIndeterminate D`", text)
+        self.assertIn("- Failure: indeterminate", text)
+        self.assertIn("- Reading it rests on: both definitions read as fixed points", text)
+        self.assertIn("čl. 2 tač. 3; čl. 2 tač. 4", text)
+        self.assertNotIn("BihLaw.DefinitionsDemo", text)
 
 
 class Conflicts(unittest.TestCase):
