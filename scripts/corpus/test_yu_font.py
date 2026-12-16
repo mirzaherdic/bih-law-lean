@@ -31,6 +31,13 @@ class Decode(unittest.TestCase):
     def test_decoded_heading_matches_article_pattern(self):
         self.assertTrue(fetch_act.ARTICLE.match(yu_font.decode("^lan 22.")))
 
+    def test_cyrillic_font(self):
+        # The YU Cyrillic font ("CirTimes") draws Cyrillic letters on the same keys (MH-402).
+        self.assertEqual(yu_font.decode_cyrillic("Slu`beni glasnik ^lan zemqi{ne kwige |ak ku}a buxet"),
+                         "Службени гласник Члан земљишне књиге ђак кућа буџет")
+        self.assertEqual(yu_font.decode_cyrillic("@ALBA [EF ]UPRIJA \\URO QUDI WIVA"), "ЖАЛБА ШЕФ ЋУПРИЈА ЂУРО ЉУДИ ЊИВА")
+        self.assertEqual(yu_font.decode_cyrillic("67/03, (u daqem tekstu: RS)."), "67/03, (у даљем тексту: РС).")
+
     def test_counts(self):
         self.assertEqual(yu_font.decode_counts("re{ewe {"), {"{": 2, "w": 1})
 
