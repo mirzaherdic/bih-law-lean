@@ -1,5 +1,6 @@
 import BihLaw.Core
 import BihLaw.Defeasible
+import BihLaw.Findings.Bih0190
 
 /-!
 # BIH-0190, cross-check (MH-463)
@@ -193,5 +194,30 @@ theorem collide_of_ne {c : Claim} (hg : governed c) (ht : c.requestInTime = true
 theorem agree_of_eq {c : Claim} (ht : c.requestInTime = true) (he : c.arose = c.established) :
     ¬ Deontic.Clash fromArising.deontic fromEstablishment.deontic c :=
   fun h => h ⟨c.arose⟩ ⟨rfl, fun _ => he, fun hf => by rw [ht] at hf; cases hf⟩
+
+/-! ## Comparison with the first module (added after the blind version above was committed)
+
+`BihLaw.Findings.Bih0190` reads čl. 83 into both paragraphs as a floor on the start
+(`max … dayAfterInsuranceEnds`) and takes every invalidity pension; this module keeps only the
+cases where insurance ended before invalidity arose (both norms alike) and carries čl. 58 and čl. 84.
+This module's witness, stated in the first module's terms, is a collision there too. The first
+module's witness (insurance ending after onset) lies outside `governed`, which leaves that case out
+for both norms alike. -/
+
+/-- This module's witness in the first module's situation type: onset day 100, first day after
+insurance day 91, finding day 160, a timely request. -/
+def witnessAsFirst : BihLaw.Findings.Bih0190.Request :=
+  { kind := .invalidity, onsetDay := 100, dayAfterInsuranceEnds := 91, findingDay := 160,
+    timely := true, threeMonthsBeforeRequest := 20, conditionsMetDay := 100 }
+
+theorem first_collides_on_witness :
+    Collide BihLaw.Findings.Bih0190.fromOnset BihLaw.Findings.Bih0190.fromFinding witnessAsFirst :=
+  ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl,
+    fun start ⟨h₁, h₂⟩ => by
+      have e : max witnessAsFirst.onsetDay witnessAsFirst.dayAfterInsuranceEnds =
+          max (if witnessAsFirst.timely then witnessAsFirst.findingDay
+            else witnessAsFirst.threeMonthsBeforeRequest) witnessAsFirst.dayAfterInsuranceEnds :=
+        h₁.symm.trans h₂
+      exact absurd e (by decide)⟩
 
 end BihLaw.Findings.Bih0190CrossCheck
