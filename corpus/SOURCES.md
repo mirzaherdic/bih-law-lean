@@ -1336,6 +1336,20 @@ calls for funding. A commercial register (paragraf.ba, not used for text) lists 
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (26.05.2026) | 7/26 | '2026/Narodne novine ŽP br. 7.pdf' | Applied (27 articles; čl. 28, the 90 days for the minister's regulations, stays in the amending law) |
 | canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | Not ingested (a bylaw; filed as a follow-up) |
 
+## FBiH law on citizenship of the Federation (MH-517)
+
+Follow-up of MH-500 (BIH-0400): which tasks a cantonal ministry of internal affairs performs on acquisition of the
+Federation's citizenship is set by the federal citizenship law. Searched on 2026-12-17 in the act lists of Službene novine
+FBiH 2016–2026 (`gazette_toc.py --gazette fbih --match DRZAVLJANSTV`; unchecked issues 2018/090, 2019/059, 061, 2022/004,
+005) and in the Government's registers (old register 2001–2018 via `fbih_register.py list --match državljanstv`; the newer
+yearly registers 2019–2026 list no citizenship law).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine | 34/16 (4. 5. 2016) | Government register, `/bosanski/zakoni/2016/zakoni/10.html` (Bosnian; Croatian `10h.html` not used) | **Ingested** (MH-517), `scripts/corpus/fbih_citizenship.py`; no amending act in the act lists |
+| fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine (earlier law) | 43/01, 22/09, 61/09, 65/11 | Government register (`2001/zakoni/23%20bos.htm`, `2009/zakoni/11bos.htm`; 61/09 and 65/11 are not linked under that title) | Not ingested: repealed by 34/16 čl. 50 |
+| fbih | Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana | 85/16, 38/22, 26/25 (Federal Ministry of Internal Affairs, 34/16 čl. 48) | act lists only | Not ingested: not needed for BIH-0400; text not looked for |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

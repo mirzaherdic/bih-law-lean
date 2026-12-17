@@ -21530,7 +21530,7 @@
     "title": "Acquisition of citizenship of the Federation: listed among the internal affairs within the competence of Unsko-sanski kanton (USK Zakon o unutrašnjim poslovima čl. 8 tač. dd, čl. 21 tač. g) vs a task of the Federal Ministry (FBiH Zakon o unutrašnjim poslovima čl. 3 st. 1 tač. 4, čl. 14 st. 1 tač. 4) in the Federation's exclusive competence (Ustav FBiH čl. III.1 tač. a)",
     "kind": "competence",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -21595,11 +21595,66 @@
         "article": "čl. III.2 tač. f",
         "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
         "quote": "Federalna vlast i kantoni nadležni su za: … f) provođenje zakona i drugih propisa o državljanstvu i putnim ispravama državljana Bosne i Hercegovine sa teritorije Federacije, i o boravku i kretanju stranaca;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 32 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Kantonalno ministarstvo unutrašnjih poslova (u daljnjem tekstu: kantonalno ministarstvo) rješava i donosi rješenja za zahtjeve koji se odnose na sticanje državljanstva Federacije i to: a) za lica iz člana 27. stav (1) ovog zakona; b) za lica iz člana 47. stav (1) ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 27 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Državljanin Republike Srpske koji ima prebivalište na teritoriji Federacije stiče državljanstvo Federacije promjenom entitetskog državljanstva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 33",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Federalno ministarstvo unutrašnjih poslova (u daljnjem tekstu: Federalno ministarstvo) rješava i donosi rješenja za zahtjeve koji se odnose na sticanje, odnosno prestanak državljanstva Federacije i to: … c) za lica iz člana 29. stav (2) ovog zakona o sticanju državljanstva Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 34 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Kantonalno ministarstvo dužno je primiti zahtjev iz stava (2) ovog člana za sticanje, odnosno prestanak državljanstva Federacije i taj zahtjev s kompletnom dokumentacijom odmah dostaviti Federalnom ministarstvu na rješavanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 38 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Protiv prvostepenih rješenja matične službe općine i grada i rješenja kantonalnog ministarstva koja se donose u skladu sa ovim zakonom može se izjaviti žalba Federalnom ministarstvu u roku 15 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 45 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "Nadzor nad provođenjem ovog zakona i propisa donesenih na osnovu njega vrši Federalno ministarstvo."
       }
     ],
-    "explanation": "Candidate only, kind `competence` (not provable in the framework, docs/method.md). The Constitution of the Federation puts 'državljanstvo Federacije' in the Federation's exclusive competence (čl. III.1 tač. a) and the 'provođenje zakona i drugih propisa o državljanstvu' in the competence the Federation shares with the cantons (čl. III.2 tač. f); čl. II.A.5 leaves acquisition and loss of the Federation's citizenship to a federal law. The FBiH Zakon o unutrašnjim poslovima 81/14 follows that line: 'sticanje i prestanak državljanstva Federacije' is an internal affair of the Federal Ministry (čl. 3 st. 1 tač. 4), which 'rješava u upravnim stvarima o državljanstvu Federacije utvrđenim federalnim zakonom' (čl. 14 st. 1 tač. 4), while implementing the citizenship laws is shared (čl. 3 st. 2). The USK law (13/16) lists 'poslovi koji se odnose na sticanje državljanstva Federacije Bosne i Hercegovine i promjene entitetskog državljanstva' among the internal affairs 'iz nadležnosti Kantona' (čl. 8 tač. dd), performed by the Ministry's organisational units as 'sticanje državljanstva Federacije i promjena entitetskog državljanstva' (čl. 21 tač. g, not changed by 8/24). Read as deciding on acquisition, the cantonal law claims a task the federal law and the Constitution reserve to the Federation; read as the tasks of implementing the citizenship law (receiving applications, records, the procedure before the federal decision), it stays within the shared competence and nothing collides. 'Poslovi koji se odnose na' in tač. dd fits the second reading; čl. 21 tač. g has no such qualifier. Which tasks a cantonal ministry performs in citizenship matters is set by the federal citizenship law, which is not in corpus/; the question is left open until a reader with that law checks whether it gives cantonal ministries any decision on acquisition. Change of entity citizenship is not named in 81/14 čl. 3 st. 1 and falls under the shared implementation. 81/14 čl. 6 st. 1 gives conflicts of competence between the Federal Ministry and a cantonal ministry to the Constitutional Court of the Federation only for the tasks of čl. 3 st. 2 and 3. Not a divergence between two cantons: the federal law fixes which tasks are federal for every canton.",
+    "explanation": "Kind `competence` (not provable in the framework, docs/method.md). The Constitution of the Federation puts 'državljanstvo Federacije' in the Federation's exclusive competence (čl. III.1 tač. a) and the 'provođenje zakona i drugih propisa o državljanstvu' in the competence the Federation shares with the cantons (čl. III.2 tač. f). The FBiH Zakon o unutrašnjim poslovima 81/14 lists 'sticanje i prestanak državljanstva Federacije' among the internal affairs of the Federal Ministry (čl. 3 st. 1 tač. 4), which 'rješava u upravnim stvarima o državljanstvu Federacije utvrđenim federalnim zakonom' (čl. 14 st. 1 tač. 4), and makes implementing the citizenship laws shared (čl. 3 st. 2). The USK law (13/16) lists 'poslovi koji se odnose na sticanje državljanstva Federacije Bosne i Hercegovine i promjene entitetskog državljanstva' among the internal affairs 'iz nadležnosti Kantona' (čl. 8 tač. dd), performed by the Ministry's organisational units as 'sticanje državljanstva Federacije i promjena entitetskog državljanstva' (čl. 21 tač. g, not changed by 8/24). MH-500 left open whether this claims for the canton a decision the Federation reserves, because the federal citizenship law was not in corpus/. MH-517 ingested that law, the Zakon o državljanstvu Federacije Bosne i Hercegovine 34/16 (in force since 5 May 2016; the gazette's act lists 2016–2026 show no amending act; it replaced 43/01 with 22/09, 61/09 and 65/11, čl. 50). It divides the decisions on acquisition itself: the cantonal ministry of internal affairs decides at first instance on acquisition by change of entity citizenship of an RS citizen resident in the Federation (čl. 32 st. 1 tač. a with čl. 27 st. 1) and on the transitional acquisition of persons born and registered in RS who lived in the Federation on 6 April 1992 and when applying (čl. 32 st. 1 tač. b, čl. 47 st. 1), and sends a copy to the RS authority (čl. 32 st. 3); for naturalisation and the other grounds of čl. 29 st. 2 it receives the application, completes the documents and forwards them to the Federal Ministry, which decides (čl. 34 st. 2 and 3, čl. 33 tač. c). The Federal Ministry decides on the other acquisitions and on loss (čl. 33), on appeals against the cantonal ministry's decisions (čl. 38 st. 1 and 2), and supervises the cantonal ministries' application of the law (čl. 45 st. 1 to 3, 5). The municipal and city registry offices decide on entering in the register of births citizenship acquired by descent, birth and adoption and the čl. 47 st. 1 and 2 cases not given to the cantonal ministry (čl. 30 st. 1 and 4). So the tasks USK čl. 8 tač. dd and čl. 21 tač. g list, acquisition of the Federation's citizenship and change of entity citizenship, are the tasks the federal law itself gives every cantonal ministry, performed under federal appeal and supervision: implementing the federal law, within the shared competence of Ustav FBiH čl. III.2 tač. f and 81/14 čl. 3 st. 2. Neither USK provision claims the decisions the federal law keeps for the Federal Ministry (čl. 33, čl. 38), or the power to regulate acquisition. 81/14 čl. 3 st. 1 tač. 4 names the field of the Federal Ministry's affairs; its čl. 14 st. 1 tač. 4 leaves the administrative matters to the federal law, and 34/16, the later and special act, gives the Federal Ministry the decisions, appeals and supervision there. The finding is rejected (MH-517).",
     "found_in": "MH-500",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "rejected_reason": "The federal citizenship law gives the cantonal ministries of internal affairs these very tasks: the cantonal ministry 'rješava i donosi rješenja za zahtjeve koji se odnose na sticanje državljanstva Federacije' for acquisition by change of entity citizenship (Zakon o državljanstvu Federacije BiH 34/16 čl. 32 st. 1 tač. a, čl. 27 st. 1) and the transitional cases of čl. 47 st. 1 (čl. 32 st. 1 tač. b), and receives and completes the other applications for the Federal Ministry (čl. 34 st. 3); appeals go to the Federal Ministry (čl. 38 st. 1), which supervises (čl. 45). USK čl. 8 tač. dd and čl. 21 tač. g list only those tasks, performed under the federal law: implementation within the shared competence (Ustav FBiH čl. III.2 tač. f; 81/14 čl. 3 st. 2), not a claim of the Federation's exclusive competence. Rejected by prose: kind `competence` has no proof predicate."
   },
   {
     "id": "BIH-0401",
