@@ -656,8 +656,10 @@ Srpske 2023–2024 list no act amending 49/23.
 
 The annexes of 49/23 (MH-467, 2026-12-17): the same file holds them **complete**, Прилог 1 (the List) from under the
 signature on the PDF's page 5 to page 15 (gazette pp. 8–18) and Прилог 2 (the proposal form) on page 15, before the next act;
-MH-447 read only the act (it stops at y = 350 on page 5). Their Cyrillic is outlines at the table's smaller size, which the
-glyph table lacks, so they are not read yet (MH-473); the ICD codes, Latin names and digits are text. No other official copy
+MH-447 read only the act (it stops at y = 350 on page 5). Their Cyrillic is outlines like the act's (the glyph table had all
+but 3 bold shapes of the group titles, added in MH-473); the ICD codes, Latin names and digits are text. They are read glyph
+by glyph by `scripts/corpus/rs_rehabilitation_annexes_49_23.py` (cells from the stroked table rules; MH-473), entries
+`Prilog 1` and `Prilog 2`, and compared word by word with the draft annexes below. No other official copy
 with a text layer was found: the Fund's current site posts only 69/24 and 53/26 with their annexes; the old site's CDX listing
 holds the draft annexes of March 2023 (`files/dokumenti/Prilog1-Lista-bolesti-stanja-i-posljedica-povreda-za-koje-se-obezb-med-rehabilitacija.pdf`,
 `files/dokumenti/Prilog2-Prijedlog-za-obezbjedjivanje-med-rehabilitacije.pdf`, captures of 5 May 2023, posted with the draft
@@ -669,7 +671,7 @@ The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације | 49/23 (repealed by 69/24 from 14. 8. 2024) | Fund's old site, Wayback capture of `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`; read by `outline_text.py` (PDF pp. 1–5) | **Ingested** (21 articles; MH-447); Прилог 1 (list) and Прилог 2 (proposal form), complete in the same file (PDF pp. 5–15), not read: outlines at a size the glyph table lacks (MH-473) |
+| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације | 49/23 (repealed by 69/24 from 14. 8. 2024) | Fund's old site, Wayback capture of `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`; read by `outline_text.py` (PDF pp. 1–5) and `rs_rehabilitation_annexes_49_23.py` (PDF pp. 5–15) | **Ingested** (21 articles; MH-447); Прилог 1 (list, 60 rows) and Прилог 2 (proposal form) from the same file (MH-473) |
 
 ## Property and inheritance laws (MH-135)
 

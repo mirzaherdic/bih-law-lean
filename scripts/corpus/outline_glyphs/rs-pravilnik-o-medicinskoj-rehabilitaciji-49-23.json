@@ -1,7 +1,7 @@
 {
   "file": "Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације, Službeni glasnik Republike Srpske 49/23 (the Fund's old site, files/dokumenti/2023-049_Pravilnik-med-reh.pdf, Wayback capture of 13 May 2024; the whole issue 49/23)",
   "sha256": "95642fbaef6f4c6532f77647d0a6e04650372c827c127a7c0fd4ea2a415f4021",
-  "made": "MH-447, 2026-12-17: the issue is set in the same font as 71/23 and printed the same way, so the shapes of the 71/23 table (MH-414) that occur in this file are taken over with their letters (counts and sheet ids recounted here, outline_text.py --clusters); the 11 shapes of pages 1-5 it lacks (the title 'ПРАВИЛНИК' and the large 'Ђ', 'Х' of the title, 'Ђ' of the title of Глава II, the bold 'И' of the signature) were labelled from renderings (render_outlines.py --text, scale 6). Shapes not listed (the masthead, the list of Прилог 1, letters of other acts of the issue) read as U+FFFD; the act's pages 1-5 hold none.",
+  "made": "MH-447, 2026-12-17: the issue is set in the same font as 71/23 and printed the same way, so the shapes of the 71/23 table (MH-414) that occur in this file are taken over with their letters (counts and sheet ids recounted here, outline_text.py --clusters); the 11 shapes of pages 1-5 it lacks (the title 'ПРАВИЛНИК' and the large 'Ђ', 'Х' of the title, 'Ђ' of the title of Глава II, the bold 'И' of the signature) were labelled from renderings (render_outlines.py --text, scale 6). Shapes not listed (the masthead, the list of Прилог 1, letters of other acts of the issue) read as U+FFFD; the act's pages 1-5 hold none. MH-473: the 3 shapes of the annexes (Прилог 1 and 2, pages 5-15 under the signature) the table lacked, all bold capitals of the List's group titles and the form's title ('Љ' of 'ОБОЉЕЊА', 'Ж' of 'КОЖЕ', 'Ђ' of 'ОБЕЗБЈЕЂУЈЕ'/'ОБЕЗБЈЕЂИВАЊЕ'), labelled from a sheet (outline_text.py --sheet, sheet ids 118, 131, 159) and checked on renderings of the pages; every other shape of the annexes was already in the table.",
   "glyphs": [
     {"key": "mccclllccclcclllccllcclllccclccclllccllh|5|5", "char": "и", "count": 4104, "sheet_id": 0},
     {"key": "mcclccccclccccccccclcccclcccccccchmccccclclh|4|5", "char": "а", "count": 3200, "sheet_id": 1, "xheight": true},
@@ -156,6 +156,9 @@
     {"key": "mccclllcccccllccclllccllccclllccccllccccclllccllh|8|8", "char": "Х", "count": 1, "sheet_id": 178},
     {"key": "mcclccclllcclccclcclcclllcclcclccclcclllcclccclllch|12|8", "char": "Ш", "count": 1, "sheet_id": 179},
     {"key": "mcccllccccccllccclllcclcccccccccclllhmcccccllh|9|7", "char": "Љ", "count": 1, "sheet_id": 180},
-    {"key": "mcclcclllllcclcclllllcclcclcclcclllllcclcclcclcclllllh|11|7", "char": "Ш", "count": 1, "sheet_id": 181}
+    {"key": "mcclcclllllcclcclllllcclcclcclcclllllcclcclcclcclllllh|11|7", "char": "Ш", "count": 1, "sheet_id": 181},
+    {"key": "mcclllccclcccccccccccclllcccllcccccllhmccccccclch|10|7", "char": "Љ", "count": 7, "sheet_id": 118, "labelled": "MH-473"},
+    {"key": "mlcclccccccccccccccccccclllcclccclllccclcclllcclccccccccccccccccccclccllh|10|7", "char": "Ж", "count": 4, "sheet_id": 131, "labelled": "MH-473"},
+    {"key": "mccclllllccllccclllccclccccclccccccllh|7|7", "char": "Ђ", "count": 2, "sheet_id": 159, "labelled": "MH-473"}
   ]
 }
