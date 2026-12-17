@@ -46,7 +46,7 @@ conflicts; the cross-reference linter does not catch those whose target exists. 
 
 ## Zakon o obrazovanju odraslih (10/19, 4/26)
 
-- Wrong references: čl. 55 st. 1 tač. a ("članka 22. stavak (2)": čl. 22 has items a) and b), LINT-00083); čl. 21
+- Wrong references: čl. 55 st. 1 tač. a ("članka 22. stavak (2)": čl. 22 has items a) and b), LINT-00084); čl. 21
   st. 1 ("programi iz članka 39.": čl. 39 is on craft and master examinations; čl. 15 probably meant); čl. 56 lists
   "članka 54. stavak (2)", which calls for no regulation.
 - Minimum age of a learner: "navršenih 15 godina" (čl. 2 tač. b) against "starija od 15 godina" (čl. 27 st. 2).
