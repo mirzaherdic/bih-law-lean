@@ -12,7 +12,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 1 | 30 | 118 | 41 | 0 | 0 | 0 | 81 | 190 |
+| semantic | 1 | 30 | 118 | 40 | 0 | 0 | 0 | 82 | 189 |
 | finite_case | 2 | 30 | 139 | 100 | 0 | 0 | 0 | 0 | 271 |
 | threshold_grid | 2 | 30 | 180 | 58 | 0 | 0 | 1 | 0 | 270 |
 | dead_rule | 3 | 30 | 13 | 224 | 0 | 0 | 0 | 1 | 270 |
@@ -31,7 +31,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 | banking | 0 | 0 | 46 | 119 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 0 | 0 | 142 | 222 | 0 | 11 | 23 | 52 | 364 |
+| education | 0 | 0 | 142 | 221 | 0 | 11 | 23 | 53 | 363 |
 | elections | 0 | 0 | 1 | 7 | 0 | 1 | 0 | 1 | 8 |
 | health | 8 | 8 | 126 | 125 | 0 | 13 | 14 | 36 | 267 |
 | internal-affairs | 0 | 0 | 0 | 21 | 0 | 3 | 3 | 3 | 21 |
@@ -50,7 +50,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 | brcko | 2 | 48 | 53 | 98 | 0 | 9 | 9 | 21 | 201 |
 | canton-posavski | 0 | 0 | 105 | 6 | 0 | 1 | 6 | 2 | 111 |
 | canton-sarajevo | 0 | 0 | 6 | 2 | 0 | 1 | 0 | 1 | 8 |
-| canton-unsko-sanski | 0 | 0 | 19 | 107 | 0 | 7 | 9 | 18 | 126 |
+| canton-unsko-sanski | 0 | 0 | 19 | 106 | 0 | 7 | 9 | 19 | 125 |
 | fbih | 17 | 112 | 97 | 227 | 0 | 20 | 22 | 65 | 453 |
 | rs | 0 | 32 | 310 | 454 | 0 | 42 | 49 | 143 | 796 |
 | state | 0 | 48 | 135 | 264 | 0 | 24 | 28 | 91 | 447 |
@@ -88,7 +88,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 | `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | partial | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | pending | partial | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
@@ -316,5 +316,6 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 - `documentation/screening/mh-538.json (MH-538)`
 - `documentation/screening/mh-539.json (MH-539)`
 - `documentation/screening/mh-541.json (MH-541)`
+- `documentation/screening/mh-543.json (MH-543)`
 
-Findings named by `searched` entries (new or related): 146.
+Findings named by `searched` entries (new or related): 167.
