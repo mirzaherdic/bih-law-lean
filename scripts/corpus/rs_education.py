@@ -44,7 +44,8 @@ spaces words into syllables ("compare_spaced"). MH-413 (RS Zakon o premjeru i ka
 nepokretnosti, entry in rs_cadastre.py): a gazette page in a YU Cyrillic font read as Cyrillic ("decode": "yu_cyrillic"),
 and an act the gazette prints in Cyrillic and the Assembly adopted in Latin ("cyrillic"): the checked Latin text is written
 in Cyrillic, must give the Latin text back and be the Cyrillic page word for word, untransliterated; the edit list is
-Cyrillic and is applied to the Latin text too, in Latin letters, as a check.
+Cyrillic and is applied to the Latin text too, in Latin letters, as a check. MH-433 (RS Zakon o sportu Republike Srpske, entry
+in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json.
 """
 import argparse
 import datetime as dt
@@ -1322,8 +1323,10 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     }
     if act.get("published"):   # first publication (issue and date), read by scripts/lint (MH-259)
         meta["published"] = act["published"]
+    if act.get("norms_partial"):   # only some provisions extracted (corpus/README.md "Partial extraction"; MH-433)
+        meta["norms_partial"] = act["norms_partial"]
     if annulled:
-        meta["repealed"] = {ident: {"by": a["by"], "footnote": a["footnote"]} for ident, a in annulled.items()}
+        meta["repealed"] ={ident: {"by": a["by"], "footnote": a["footnote"]} for ident, a in annulled.items()}
     base.mkdir(parents=True, exist_ok=True)
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(base / "articles.jsonl", "w", encoding="utf8") as out:

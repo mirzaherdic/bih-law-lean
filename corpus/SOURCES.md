@@ -1011,6 +1011,18 @@ renderings (`render_outlines.py`, `scripts/corpus/transcribed/`), not machine-ch
 | rs | Уредба о педагошким нормативима за средње образовање (Government; Zakon o srednjem obrazovanju i vaspitanju 74/08 čl. 14 st. 4) | 4/11 (21. 1. 2011); no amending act and no new decree in the act lists 2010–2026 | Gazette pages 1–2 posted by the Ministry (the file named '… за средње образовање и васпитање') | **Ingested** (16), transcribed by hand. Still applied: the 2018 law requires a new Уредба о педагошким нормативима за средње образовање и васпитање (čl. 16 st. 2, čl. 172 st. 1) and until then applies bylaws of the law 74/08 not contrary to it (čl. 175); none was adopted. The tables of norms (čl. 10, 11 st. 2) were left for a separate publication, not in the gazette |
 | rs | Уредба о педагошким стандардима за средње образовање (Government) | 5/10, amended 76/11, 70/13, 120/14 (act lists) | Not looked for (named in čl. 3 st. 2 of the Uredba above) | Not ingested: outside this issue |
 
+## Sports law (MH-433)
+
+Not a domain sweep: the RS Zakon o sportu was read for candidate BIH-0151 (the RS bylaw 48/24 čl. 38 st. 2 refers to "закон
+којим се уређује област спорта"). Searched on 2026-12-16: the National Assembly of RS's adopted laws (`combine=sportu`: this
+law, 79/20, and 73/08, an amending law of the earlier law 4/02) and the act lists of Službeni glasnik Republike Srpske
+2020–2026 (`gazette_toc.py --gazette rs --match SPORT --match SPORTIST`; unchecked issues 113/20, 3/21, 116/22, 74/24, 104/24).
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Zakon o sportu Republike Srpske (79/20; repealed the law 4/02, 66/03, 73/08, 102/08) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-sportu-republike-srpske` (`Pr zakona o sportu RS - lat_la.zip`, DOCX, Word list numbering; the Cyrillic `… - cir_ci.zip` is a legacy .doc). Gazette page of 79/20 (the issue's pages with the act, Cyrillic, text layer): High Judicial and Prosecutorial Council of BiH, `portalfo1.pravosudje.ba/vstvfo-api/vijest/download/88052` ('Zakon o sportu RS-79-2020.pdf'), found by a web search | **Ingested** (MH-433), `scripts/corpus/rs_sport.py`; 44 corrections to the gazette; norms for the athletes' and health-care provisions only (`norms_partial`) |
+| rs | Pravilnik o zdravstvenoj zaštiti sportista (47/21; Ministry of Health and Social Welfare, under the law's čl. 121) | not searched | Not ingested: filed MH-439 |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

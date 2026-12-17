@@ -552,6 +552,15 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `extension_years`, `extension_months`, `extension_count_max`, `extension_days_max`, `total_period_days_max`, `period_months`,
   `period_months_min`, `age_years`, `age_years_min`, `age_years_max`. An action brought to the Court of BiH and the Court's own
   deadline are two norms on the paragraph.
+- The RS Zakon o sportu Republike Srpske (MH-433, extracted in part for the health care of athletes) uses these addressees
+  where they fit: `athlete (sportista)`, `amateur athlete (sportista-amater)`, `competing athlete (sportista takmičar)`,
+  `sports organisation (sportska organizacija)` (`… or other legal person` where a penal provision says so), `republic sports
+  federation (republički sportski savez)`, `sports professional (sportski stručnjak)`, `professional in sport (stručnjak u sportu)`,
+  `ministry (Ministarstvo porodice, omladine i sporta)`, `minister (…)` with the ministry, and the health insurance words of MH-125
+  for the health side (`health care institution (Zavod za medicinu rada i sporta Republike Srpske)`, `health worker (doctor; …)`,
+  `health inspector`). A list of contract terms the parties "utvrđuju" is an obligation of both parties, one norm per item;
+  the definitions of čl. 21 and the general interest of čl. 108 are one `definition` per item. Value keys as MH-125, plus
+  `count_per_year` (examinations a year paid by the Ministry) and `amount_km_min_<case>` (a minimum sum insured per case).
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
