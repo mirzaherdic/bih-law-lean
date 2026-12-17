@@ -1165,10 +1165,32 @@ cites the rulebook as 5/20. Web searches found 5/20 on uip-zzh.com only (the Upr
 Zapadnohercegovačka, an official cantonal body, already a source for MH-395), not on mz.ks.gov.ba, zzjzfbih.ba or the
 Ministry's site.
 
+**1/26 searched again on 2026-12-17 (MH-516).** Found on the site of the **Komora doktora stomatologije Federacije BiH**
+(stomatoloskakomora.ba; the dental chamber, a professional body under the Zakon o stomatološkoj djelatnosti; WordPress, it
+answers 406 to a bare `Mozilla/5.0` User-Agent and serves the PDF to the corpus User-Agent): its notice 'Novine u važećim
+pravilnicima u oblasti stomatologije' of 12. 1. 2026 attaches `wp-content/uploads/2026/01/PRAVILNIK-ustanove-izmjena-2026.pdf`
+(the Bosnian text, 11 pages, smallpdf export of a typed copy with a text layer, headed 'Službene novine Federacije BiH, broj
+1/26', with the Ministry's number 02-02-7225-2/25 of 6. 1. 2026 and the minister's signature, not the gazette pages; SHA-256
+`1ad52d0d…cc7d`) and the Pravilnik o dopuni Pravilnika o uvjetima za obavljanje privatne prakse of the same issue
+(`…/Pravilnik-privatna-praksa-izmjena-2026-3.pdf`, not read). The notice says both were published on 6. 1. 2026 and enter
+into force on publication; the act lists date 1/26 9. 1. 2026 and the copy's čl. 21 says the eighth day. Searched without
+another copy: fmoh.gov.ba (the Wayback Machine's CDX of `fmoh.gov.ba/uploads/*` from 2025: every PDF and document
+captured from 2025 on: the 46 hashed `file_manager` PDFs and documents by their text layer, the two scans captured in
+2026 by their first page (a decision on funds of 31. 12. 2025 and a job notice), the other scans and two truncated files
+by capture or creation date before 2026; the named `files/` uploads by title, the newest rulebook among them the
+amendment of the immunisation rulebook, 53/25); uip-zzh.com (its four legislation pages
+`zakoni-detaljno?id=1…6`: health uploads stop at November 2025; the CDX of `Datoteke/Legislativa/` holds only 5/20);
+mzrss-zzh.com (the West Herzegovina Canton Ministry of Health: cantonal pharmacy rulebooks only); mz.ks.gov.ba (its page of
+5/20, node 7664: **a 30-page scan of 5/20 with no text layer**, by its file name the gazette pages of 5/20,
+`sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf`, CCITT strips
+too narrow for `g4.py`; no 1/26); vladahbz.com (Canton 10 Ministry of Health's regulations page: 26/12 and 15/14 only);
+web searches for the title, the gazette number and phrases of the new čl. 118a. The act lists of 2026 were read again
+(`gazette_toc.py --gazette fbih --from 2026 --to 2026`, 98 issues): 1/26 is the only act amending 5/20.
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Bosnian and Serbian texts (pp. 44–72) were not found | **Ingested** (MH-495), the Croatian text, 222 articles |
-| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026) | **No free official text found** (2026-12-17): sluzbenilist.ba needs a subscription; not on fmoh.gov.ba (law page, list of regulations, the Wayback Machine's 2025–2026 captures of `fmoh.gov.ba/`), uip-zzh.com (legislation page, last uploads of the health rulebooks November 2025), dztuzla.ba (media library; its scan of the Naredba 1/26 is pp. 106–133, MH-411) or in web searches | Not applied (follow-up issue) |
+| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits): the provisions it writes are in Bosnian, the rest of the act in Croatian; moving the act to the Bosnian text of 5/20 (mz.ks.gov.ba scan) is a follow-up |
 | fbih | The same title, 26/12 with 23/13, 90/13, 15/14, 82/14, 83/15, 58/18, 89/18 (repealed by 5/20 čl. 221 from 30. 1. 2020) | 26/12 … 89/18 | 26/12: the Federal Ministry of Health (above); the seven amending acts were not looked for | Not ingested (repealed) |
 
 ## Agricultural land law (MH-471)
