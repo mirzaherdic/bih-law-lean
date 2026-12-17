@@ -35,7 +35,8 @@ is the plan those sessions follow.
       amendments, entity vs state where the state law binds, by reading and with every technique that
       applies (finite cases; thresholds, permissions, sets and shares; dead rules; impossible duties;
       definitions; gaps; temporal scope; joint compliance), recorded in `documentation/screening/<issue>.json`
-      (`docs/method.md`, "Applicable analysis in every candidate search"). Candidates into `findings.json`.
+      (`docs/method.md`, "Applicable analysis in every candidate search"), then the coverage ledger rebuilt
+      (`python3 scripts/ledger/ledger.py`, `documentation/ledger/`). Candidates into `findings.json`.
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
       `candidate` with `lean` set), or rejected.
    5. *Cross-check: BIH-xxxx, …*: filed by each certify batch for the findings it proved (at most 5
@@ -64,7 +65,8 @@ before the planned backlog):
 - a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
 - a technique a candidate search recorded as `deferred` (`docs/method.md`, "Applicable analysis in every candidate
   search"), unless an open issue already takes it (the Lexifina rollout issues take the bulk and retrospective
-  searches: MH-507 to MH-510); never one issue per act or provision.
+  searches: MH-508 to MH-510, which take their work from the coverage ledger `documentation/ledger/outstanding.jsonl`);
+  never one issue per act or provision.
 
 Rules:
 

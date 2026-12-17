@@ -171,6 +171,27 @@ class Findings(Base):
         rec["techniques"]["semantic"] = [{"state": "searched_no_defect", "provisions": ["čl. 1–2"], "note": "read"}]
         self.fails(rec, "BIH-9101: found in MH-9001")
 
+    def test_ledger_fields_pass_when_well_formed(self):
+        rec = copy.deepcopy(self.rec)
+        e = self.entry(rec, "impossible_duty")
+        e.update({"whole_act": True, "acts": ["fixture/zakon-o-primjeru"], "replaces": ["MH-9000"]})
+        rec["techniques"]["amendment_regression"] = [{"state": "not_applicable", "note": "one version"}]
+        self.assertEqual(self.errors(rec), [])
+
+    def test_ledger_fields_are_checked(self):
+        rec = copy.deepcopy(self.rec)
+        e = self.entry(rec, "impossible_duty")
+        e.update({"whole_act": "yes", "acts": ["fixture/drugi"], "replaces": ["9000"]})
+        self.entry(rec, "gap")["whole_act"] = True
+        self.fails(rec, "`whole_act` is true or false", "`acts` lists act dirs", "`replaces` lists issue ids",
+                   "a deferred entry covers nothing yet")
+
+    def test_amendment_regression_search_cites_its_command(self):
+        rec = copy.deepcopy(self.rec)
+        rec["techniques"]["amendment_regression"] = [{"state": "searched_no_defect", "provisions": ["1/26"],
+                                                      "note": "x"}]
+        self.fails(rec, "scripts/lint/amendment.py")
+
     def test_record_missing_entirely(self):
         (self.root / RECORD).unlink()
         errs = self.errors()

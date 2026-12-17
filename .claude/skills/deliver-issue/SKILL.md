@@ -77,7 +77,11 @@ python3 scripts/audit/run.py
 python3 scripts/check_findings.py
 python3 scripts/screening/check.py
 python3 scripts/render_report.py && python3 scripts/render_report.py --check
+python3 scripts/ledger/ledger.py && python3 scripts/ledger/ledger.py --check
 ```
+
+The ledger rebuild (`documentation/ledger/`, MH-507) picks up your applicable-analysis record and any act you changed;
+commit its files with your work.
 
 `scripts/screening/check.py` checks the records are complete and their evidence exists; it does not search
 again, so a green check never stands in for running the tools.

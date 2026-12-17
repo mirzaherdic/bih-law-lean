@@ -47,6 +47,10 @@ jobs:
         run: |
           python3 scripts/screening/check.py --stale
           python3 -m unittest discover -s scripts/screening
+      - name: Coverage ledger is current (MH-507; derived from records, seed and corpus, not a fresh search)
+        run: |
+          python3 scripts/ledger/ledger.py --check
+          python3 -m unittest discover -s scripts/ledger
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current

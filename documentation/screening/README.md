@@ -20,6 +20,12 @@ or why not), `evidence` (repository paths: schedules, generated modules, review 
 
 Record kinds: `sweep` (a Find candidates stage), `discovery`, `retrospective`, `replay`.
 
+Optional entry fields for the coverage ledger (MH-507, `documentation/ledger/README.md`): `whole_act` (true when the
+entry covers every provision of its acts: a reading of every article, a `definitions.py` run over the act), `acts`
+(the record's acts the entry covers, when not all), `replaces` (issues whose entries of this technique it closes). A
+record may add the technique `amendment_regression` (a `scripts/lint/amendment.py` run, cited in `command`). After
+writing the record, run `python3 scripts/ledger/ledger.py` and commit `documentation/ledger/` with it.
+
 ## Replay: the state Zakon o javnim nabavkama (`mh-506.json`)
 
 This replay shows a candidate search going through the new path on an act that is fully extracted (1 053 norms; 542
