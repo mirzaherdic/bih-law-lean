@@ -247,6 +247,7 @@ import BihLaw.Findings.Bih0230
 import BihLaw.Findings.Bih0230CrossCheck
 import BihLaw.Findings.Bih0231
 import BihLaw.Findings.Bih0232
+import BihLaw.Findings.Bih0232CrossCheck
 import BihLaw.Findings.Bih0256
 import BihLaw.Findings.Bih0257
 
