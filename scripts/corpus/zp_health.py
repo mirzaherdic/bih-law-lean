@@ -56,7 +56,16 @@ NOTES = [
     "Applied as printed, with consequences for later stages: 7/26 čl. 15 first replaces words in čl. 41 st. 2 and then replaces st. 2 and 3 by its two paragraphs. The 6/03 st. 4 ('Izuzetno, za vrijeme ratnog stanja … Vlada Županije, odnosno Općinsko vijeće') is not named and stays: čl. 41 now has two paragraphs on appointment in wartime (st. 3, the new one with 'Gradsko vijeće', and st. 4) and no paragraph on directors of the Županija's own institutions (6/03 st. 2, now the city and municipal one). 7/26 čl. 8 replaces čl. 32 (professional secrecy, which 1/13 čl. 6 had written into the new čl. 72a) with the patients' complaints committee. 13/19 čl. 19 deletes čl. 134 (entry '(brisano)'), 13/19 čl. 17 čl. 111 st. 3, 13/19 čl. 20 čl. 135 st. 1, 7/26 čl. 21 čl. 89 st. 2. 13/19 čl. 11 sets the board at '3 - 5 članova' with '1 - 3 (jedan do tri)' founder's members, replacing 1/13's five and three members.",
 ]
 
-AMENDMENT_CHECK = "Amendment check: pending."
+AMENDMENT_CHECK = (
+    "Amendment check (2026-12-17, MH-159): the share holds the gazette from 1/96 to 14/26 (no issue after 14/26 on "
+    "2026-12-17). The yearly 'Kronološki registar' of 1998-2009, 2015 and 2018-2025 list no law on health care or "
+    "health institutions besides this law (2003) and its amending law of 2019; for the years without a register in the "
+    "share (1996, 1997, 2010-2014, 2016, 2017, 2026) the text of every issue of Narodne novine was searched for law "
+    "titles ('Zakon o …' with 'zdravstv', 'ljekarn', 'apotek', 'bolnic', 'lijekov', 'pacijent', 'zarazn', "
+    "'medicin', 'lječilišt') and amending laws: none but 1/13 and 7/26. No correction (ispravak) and no decision of a "
+    "constitutional court naming the act was found. Later issues cite it as '6/03, 1/13, 13/19, 7/26' (e.g. 13/26); "
+    "the Government's work programme for 2026 (2/26) listed the amending law of 7/26 as planned. Decisions of the "
+    "Constitutional Court of the Federation published only in Službene novine FBiH were not searched.")
 
 WRONG_CODE_POINTS = str.maketrans({"ţ": "ž", "Ţ": "Ž", "ĉ": "č", "Ĉ": "Č", "Ď": "đ", "Ċ": "đ"})
 PART = re.compile(r"^([IVX]+)\s+([A-ZČĆŽŠĐ][A-ZČĆŽŠĐ ,]+)$")

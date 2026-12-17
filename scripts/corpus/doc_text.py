@@ -45,14 +45,29 @@ class Ole:
             if s not in (FREE, END):
                 self.fat.extend(struct.unpack_from(f"<{self.ssize // 4}I", self.sector(s)))
         directory = self.chain(dir_start)
-        self.entries = {}
-        for off in range(0, len(directory), 128):
+        raw_entries = []
+        for off in range(0, len(directory) - 127, 128):
             name_len, kind = struct.unpack_from("<HB", directory, off + 64)
-            if kind == 0 or name_len < 2:
-                continue
-            name = directory[off:off + name_len - 2].decode("utf-16-le")
+            left, right, child = struct.unpack_from("<III", directory, off + 68)
+            name = directory[off:off + max(name_len - 2, 0)].decode("utf-16-le", errors="replace")
             start, size = struct.unpack_from("<II", directory, off + 116)
-            self.entries[name] = (kind, start, size)
+            raw_entries.append((name, kind, left, right, child, start, size))
+        # The root storage is the first entry, of type 5 (some converters name it otherwise than "Root Entry":
+        # Narodne novine Županije Posavske 2008, "Y:\\Dokument", MH-159). Only the root's own children are
+        # streams of the document: an embedded object (ObjectPool) has its own "WordDocument" or "1Table", which
+        # must not replace the document's (MH-159). The children are the red-black tree under the root's child.
+        root = raw_entries[0]
+        self.entries = {"Root Entry": (root[1], root[5], root[6])}
+        todo, seen = [root[4]], set()
+        while todo:
+            i = todo.pop()
+            if i in (FREE, END) or i >= len(raw_entries) or i in seen:
+                continue
+            seen.add(i)
+            name, kind, left, right, _, start, size = raw_entries[i]
+            if kind:
+                self.entries.setdefault(name, (kind, start, size))
+            todo += [left, right]
         root_kind, root_start, root_size = self.entries["Root Entry"]
         self.ministream = self.chain(root_start)[:root_size]
         self.minifat = []
@@ -165,11 +180,8 @@ def roman(n: int) -> str:
 
 
 def letter(n: int) -> str:
-    out = ""
-    while n > 0:  # Word repeats the letter past z: aa, bb, …
-        out = chr(ord("a") + (n - 1) % 26) * ((n - 1) // 26 + 1)
-        break
-    return out
+    """Word's lower-case letter numbering: a … z, then the letter repeated (aa, bb, …)."""
+    return chr(ord("a") + (n - 1) % 26) * ((n - 1) // 26 + 1) if n > 0 else ""
 
 
 def number_text(nfc: int, n: int) -> str:
