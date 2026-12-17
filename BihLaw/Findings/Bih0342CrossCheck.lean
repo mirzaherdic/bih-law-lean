@@ -32,7 +32,11 @@ iskustva u struci nakon sticanja visoke stručne spreme; c) izražene organizaci
 **Reading.** 'pedagogija-psihologija' is counted as pedagogy and psychology, so the state law accepts it
 too; only 'osnovnog i srednjeg obrazovanja' is outside the state list. A degree for teaching in primary or
 secondary schools does not make its holder an 'istaknuti, u praksi dokazani nastavnik predškolskog odgoja
-i obrazovanja'. Neither law gives way to the other.
+i obrazovanja'. Neither law gives way to the other. 'izražene organizacione sposobnosti' (tač. c) is an
+open term, decided by the gradonačelnik on the proposal of the Odbor za zapošljavanje u obrazovnim
+institucijama (Brčko čl. 38 st. 2), by the founder for a private institution (čl. 38 st. 6); the conflict is
+proved on its determination. (The blind version encoded it as a `Bool` the witness set to true; changed to
+an `OpenTerm` after the comparison with `BihLaw.Findings.Bih0342`, as docs/method.md "Open terms" requires.)
 -/
 
 namespace BihLaw.Findings.Bih0342CrossCheck
@@ -57,8 +61,6 @@ structure Situation where
   vssPrimarySecondary : Bool
   /-- at least five years' experience in the profession after the degree (Brčko čl. 39 tač. b) -/
   fiveYears : Bool
-  /-- marked organisational abilities (Brčko čl. 39 tač. c) -/
-  organisational : Bool
   /-- a distinguished preschool teacher proven in practice (Okvirni zakon čl. 37 st. 2, second
   sentence) -/
   distinguishedPreschoolTeacher : Bool
@@ -79,6 +81,13 @@ def zpvoBd (article : String) : Source :=
     act := "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
     gazette := "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, " ++
       "13/21, 13/22, 31/23, 31/25", article }
+
+/-- Brčko čl. 39 tač. c: 'izražene organizacione sposobnosti'. -/
+def organisationalAbility : OpenTerm Situation :=
+  { term := "izražene organizacione sposobnosti", source := zpvoBd "čl. 39 tač. c",
+    decidedBy := "the gradonačelnik on the proposal of the Odbor za zapošljavanje u obrazovnim " ++
+      "institucijama (čl. 38 st. 2); the founder of a private institution (čl. 38 st. 6)",
+    why := "the law gives no criteria for organisational ability" }
 
 /-- Okvirni zakon čl. 37 st. 2, second sentence: "Izuzetno, za direktora predškolske ustanove može biti
 imenovan istaknuti, u praksi dokazani nastavnik predškolskog odgoja i obrazovanja." -/
@@ -105,17 +114,17 @@ def brckoQualification : Norm Situation Conduct :=
   { source := zpvoBd "čl. 39",
     scope := fun s => s.brckoPreschool = true ∧ s.directorPost = true ∧ s.generalConditions = true ∧
       (s.vssPreschool = true ∨ s.vssPrimarySecondary = true ∨ s.vssPedagogyPsychology = true) ∧
-      s.fiveYears = true ∧ s.organisational = true,
+      s.fiveYears = true ∧ organisationalAbility.Holds s,
     deontic := .permission fun _ c => c.appoint = true }
 
 /-- The witness: a candidate for director of a public kindergarten in Brčko District, registered for
 preschool education, who holds a university degree as a primary school class teacher, has eight years'
-teaching experience and marked organisational abilities, meets the general conditions, holds no degree in
+teaching experience, meets the general conditions, holds no degree in
 preschool education, pedagogy, special pedagogy or psychology, and has never been a preschool teacher. -/
 def witness : Situation :=
   { registeredPreschool := true, brckoPreschool := true, directorPost := true, generalConditions := true,
     vssPreschool := false, vssPedagogyPsychology := false, vssPrimarySecondary := true,
-    fiveYears := true, organisational := true, distinguishedPreschoolTeacher := false }
+    fiveYears := true, distinguishedPreschoolTeacher := false }
 
 theorem state_applies : stateQualification.applies witness := by
   refine ⟨⟨rfl, rfl⟩, ?_⟩
@@ -124,17 +133,21 @@ theorem state_applies : stateQualification.applies witness := by
   subst he
   simp [distinguishedTeacher, witness]
 
-theorem brcko_applies : brckoQualification.applies witness :=
-  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr (Or.inl rfl), rfl, rfl⟩
+theorem brcko_applies (h : Determined [organisationalAbility] witness) :
+    brckoQualification.applies witness :=
+  Norm.applies_of_no_exceptions rfl
+    ⟨rfl, rfl, rfl, Or.inr (Or.inl rfl), rfl, h _ (List.mem_singleton.mpr rfl)⟩
 
 /-- Appointing the candidate: allowed by Brčko čl. 39, not compliant with Okvirni zakon čl. 37 st. 2. -/
 theorem clash : Deontic.Clash stateQualification.deontic brckoQualification.deontic witness :=
   ⟨⟨true⟩, rfl, by simp [witness]⟩
 
-/-- A class teacher appointed director of a Brčko kindergarten: allowed by the Brčko law, excluded by the
-Okvirni zakon. Different legal orders, neither yielding: genuine. -/
-theorem conflict : GenuineConflict stateQualification brckoQualification :=
-  ⟨witness, ⟨state_applies, brcko_applies, clash⟩,
+/-- A class teacher appointed director of a Brčko kindergarten: if the appointing body finds her
+organisational abilities marked, allowed by the Brčko law, excluded by the Okvirni zakon. Different legal
+orders, neither yielding: genuine. -/
+theorem conflict (h : Determined [organisationalAbility] witness) :
+    GenuineConflict stateQualification brckoQualification :=
+  ⟨witness, ⟨state_applies, brcko_applies h, clash⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 end BihLaw.Findings.Bih0342CrossCheck

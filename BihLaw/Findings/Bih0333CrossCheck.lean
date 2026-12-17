@@ -43,7 +43,11 @@ entering it).
 
 **Reading.** The approval of the rector, director, head of a unit or persons they authorised is one fact,
 the institution's approval. Preventing harm from a natural disaster or another accident is neither
-preventing nor stopping a crime.
+preventing nor stopping a crime. 'neophodne mjere' (Brčko st. 3) is an open term: the police decide
+which measures are necessary, under court review; the conflict is proved on its determination
+(`Determined [necessaryMeasures] witness`). (The blind version of this module encoded it as a `Bool` the
+witness set to true; changed to an `OpenTerm` after the comparison with `BihLaw.Findings.Bih0333`, as
+docs/method.md "Open terms" requires.)
 -/
 
 namespace BihLaw.Findings.Bih0333CrossCheck
@@ -64,8 +68,6 @@ structure Situation where
   preventOrStopCrime : Bool
   /-- the aim is to prevent harmful consequences of a natural disaster or another accident -/
   disasterOrAccident : Bool
-  /-- the measures to be taken inside are necessary ("neophodne mjere") -/
-  measuresNecessary : Bool
   deriving Repr, DecidableEq
 
 /-- What the police do. -/
@@ -82,6 +84,12 @@ def zvoBd (article : String) : Source :=
   { jurisdiction := .brcko, rank := .law,
     act := "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
     gazette := "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26", article }
+
+/-- Brčko čl. 8 st. 3: 'neophodne mjere'. -/
+def necessaryMeasures : OpenTerm Situation :=
+  { term := "neophodne mjere", source := zvoBd "čl. 8 st. 3",
+    decidedBy := "the police taking the measures, reviewed by the courts",
+    why := "the law does not say which measures are necessary" }
 
 /-- Okvirni zakon čl. 23 st. 3: "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja
 izvršenja krivičnog djela mogu se preduzeti neophodne mjere". -/
@@ -104,11 +112,11 @@ def stateNoAccess : Norm Situation Conduct :=
 drugih nesreća, organi iz stava 2 ovog člana … mogu preduzeti neophodne mjere unutar objekta
 visokoškolske ustanove". Conditions: a Brčko higher education institution, the police (an organ of
 st. 2), no approval (the case st. 3 excepts from st. 2), the disaster or accident aim, necessary
-measures. -/
+measures (open term). -/
 def brckoDisaster : Norm Situation Conduct :=
   { source := zvoBd "čl. 8 st. 3",
     scope := fun s => s.brckoInstitution = true ∧ s.police = true ∧ s.institutionApproval = false ∧
-      s.disasterOrAccident = true ∧ s.measuresNecessary = true,
+      s.disasterOrAccident = true ∧ necessaryMeasures.Holds s,
     deontic := .permission fun _ c => c.enter = true }
 
 /-- The witness: a flood reaches a licensed university in Brčko District at night; the police must go in
@@ -116,7 +124,7 @@ to move equipment and close off the building to prevent harm; nobody has reached
 no crime is involved. -/
 def witness : Situation :=
   { licensedInstitution := true, brckoInstitution := true, police := true, institutionApproval := false,
-    preventOrStopCrime := false, disasterOrAccident := true, measuresNecessary := true }
+    preventOrStopCrime := false, disasterOrAccident := true }
 
 theorem state_applies : stateNoAccess.applies witness := by
   refine ⟨⟨rfl, rfl, rfl⟩, ?_⟩
@@ -125,22 +133,25 @@ theorem state_applies : stateNoAccess.applies witness := by
   subst he
   simp [crimePrevention, witness]
 
-theorem brcko_applies : brckoDisaster.applies witness :=
-  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl⟩
+theorem brcko_applies (h : Determined [necessaryMeasures] witness) : brckoDisaster.applies witness :=
+  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, h _ (List.mem_singleton.mpr rfl)⟩
 
 theorem clash : Deontic.Clash stateNoAccess.deontic brckoDisaster.deontic witness :=
   ⟨⟨true⟩, rfl, by decide⟩
 
-/-- Police entering a Brčko university to prevent harm from a flood without the rector's approval: the
-Brčko law allows it, the Okvirni zakon denies access. Different legal orders, neither yielding: genuine. -/
-theorem conflict : GenuineConflict stateNoAccess brckoDisaster :=
-  ⟨witness, ⟨state_applies, brcko_applies, clash⟩,
+/-- Police entering a Brčko university to prevent harm from a flood without the rector's approval: if the
+entry is determined necessary, the Brčko law allows it and the Okvirni zakon denies access. Different
+legal orders, neither yielding: genuine. -/
+theorem conflict (h : Determined [necessaryMeasures] witness) :
+    GenuineConflict stateNoAccess brckoDisaster :=
+  ⟨witness, ⟨state_applies, brcko_applies h, clash⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Under Statut čl. 1 st. 4 the state norm is the one to apply (superior); the Brčko norm is the one out
 of line with the state law. -/
-theorem state_prevails : Prevails stateNoAccess brckoDisaster witness := by
-  refine ⟨state_applies, brcko_applies, ⟨.superior, ?_⟩, ?_⟩
+theorem state_prevails (h : Determined [necessaryMeasures] witness) :
+    Prevails stateNoAccess brckoDisaster witness := by
+  refine ⟨state_applies, brcko_applies h, ⟨.superior, ?_⟩, ?_⟩
   · exact ⟨Or.inr (Or.inr rfl), fun h => h⟩
   · intro β h
     cases β with

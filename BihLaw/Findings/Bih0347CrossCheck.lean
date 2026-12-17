@@ -22,6 +22,15 @@ BiH 88/07), čl. 54:
   educators without the qualification; that would empty st. 1. See "Reading" below.
 * čl. 3: the education authorities of the "Republici Srpskoj" and the institutions registered in BiH for
   preschool education "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom".
+* čl. 29 st. 2: "Različite programe predškolskog odgoja i obrazovanja u javnom i privatnom sektoru
+  realiziraju odgajatelji, specijalizirani stručnjaci različitih profila (pedagozi, specijalni pedagozi,
+  logopedi, psiholozi, ljekari, socijalni radnici) s visokom stručnom spremom." The state law itself lets
+  these specialists carry out programmes, so a specialist of that list working with a group is treated as
+  outside čl. 54 st. 1 (an `Exception`; it only narrows the state norm). Added after the comparison: the
+  blind version of this module had no such exception and a pedagogue as witness; the first module's doubt
+  (3) pointed to čl. 29 st. 2, and the witness is now a class teacher, whom čl. 29 st. 2 does not list.
+  čl. 30 admits persons of an educational orientation only "u svojstvu asistenta i volontera", not as
+  educators.
 
 **RS law.** Zakon o predškolskom vaspitanju i obrazovanju (Službeni glasnik Republike Srpske 100/25,
 59/26):
@@ -74,6 +83,9 @@ structure Situation where
   newCompetition : Bool
   /-- the person meets the conditions for a stručni saradnik or a class teacher post -/
   saradnikOrClassTeacher : Bool
+  /-- the person is a specialist listed in Okvirni zakon čl. 29 st. 2 (pedagogue, special pedagogue,
+  speech therapist, psychologist, doctor, social worker) with higher education -/
+  listedSpecialist : Bool
   /-- fewer than two years have passed since the employment began (RS čl. 66 st. 4, 6) -/
   withinTwoYears : Bool
   /-- the organisational unit employs at least one educator meeting čl. 53 st. 1 (RS čl. 66 st. 8) -/
@@ -99,6 +111,12 @@ qualification may remain until retirement. -/
 def longService : Exception Situation :=
   { source := ozpoo "čl. 54 st. 2", holds := fun s => s.twentyYearsOlderQualification = true }
 
+/-- Okvirni zakon čl. 29 st. 2: programmes are carried out by educators and by "specijalizirani
+stručnjaci različitih profila (pedagozi, specijalni pedagozi, logopedi, psiholozi, ljekari, socijalni
+radnici) s visokom stručnom spremom". -/
+def specialist : Exception Situation :=
+  { source := ozpoo "čl. 29 st. 2", holds := fun s => s.listedSpecialist = true }
+
 /-- Okvirni zakon čl. 54 st. 3: "Prijelazni period za zaposlene s neodgovarajućom stručnom spremom
 regulira se zakonom koji utvrde nadležne obrazovne vlasti." (Those employed when the law entered into
 force.) -/
@@ -107,11 +125,12 @@ def transitional : Exception Situation :=
 
 /-- Okvirni zakon čl. 54 st. 1: "odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati
 visoku stručnu spremu u oblasti predškolskog odgoja." Condition: an institution registered for preschool
-education (čl. 3). Only a person with that qualification may work as educator. Exceptions: st. 2, st. 3. -/
+education (čl. 3). Only a person with that qualification may work as educator. Exceptions: st. 2, st. 3,
+and the specialists of čl. 29 st. 2. -/
 def stateQualification : Norm Situation Conduct :=
   { source := ozpoo "čl. 54 st. 1",
     scope := fun s => s.registeredPreschool = true,
-    exceptions := [longService, transitional],
+    exceptions := [longService, transitional, specialist],
     deontic := .duty fun s c => c.worksAsEducator = true → s.vssPreschool = true }
 
 /-- RS čl. 66 st. 4 (with st. 6, st. 8 and čl. 49 st. 1): where no one meeting čl. 53 st. 1 applied, "se
@@ -127,20 +146,20 @@ def rsSubstitute : Norm Situation Conduct :=
 
 /-- The witness: in 2026 a kindergarten in the RS, registered for preschool education, advertises an
 educator post; no one with a preschool education degree applies; the director advertises again and hires
-a graduate pedagogue who meets the conditions for a stručni saradnik, for a fixed term, in a unit that
-already has a qualified educator. A year later the pedagogue still works with a group of children. The
-pedagogue was not employed in 2007 and has no 20 years' service. -/
+a graduate class teacher (nastavnik razredne nastave), for a fixed term, in a unit that already has a
+qualified educator. A year later the teacher still works with a group of children. The teacher was not
+employed in 2007, has no 20 years' service and is none of the specialists of Okvirni zakon čl. 29 st. 2. -/
 def witness : Situation :=
   { registeredPreschool := true, rsPreschool := true, vssPreschool := false,
     twentyYearsOlderQualification := false, employedAtEntryIntoForce := false,
     noQualifiedApplicant := true, newCompetition := true, saradnikOrClassTeacher := true,
-    withinTwoYears := true, unitHasQualifiedEducator := true }
+    listedSpecialist := false, withinTwoYears := true, unitHasQualifiedEducator := true }
 
 theorem state_applies : stateQualification.applies witness := by
   refine ⟨rfl, ?_⟩
   intro e he
   simp only [stateQualification, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at he
-  rcases he with rfl | rfl <;> simp [longService, transitional, witness]
+  rcases he with rfl | rfl | rfl <;> simp [longService, transitional, specialist, witness]
 
 theorem rs_applies : rsSubstitute.applies witness :=
   Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl, rfl⟩
@@ -148,7 +167,7 @@ theorem rs_applies : rsSubstitute.applies witness :=
 theorem clash : Deontic.Clash stateQualification.deontic rsSubstitute.deontic witness :=
   ⟨⟨true⟩, rfl, by simp [witness]⟩
 
-/-- A pedagogue working as an educator in an RS kindergarten under čl. 66 st. 4: allowed by the RS law,
+/-- A class teacher working as an educator in an RS kindergarten under čl. 66 st. 4: allowed by the RS law,
 excluded by Okvirni zakon čl. 54 st. 1. Different legal orders, neither yielding: genuine. -/
 theorem conflict : GenuineConflict stateQualification rsSubstitute :=
   ⟨witness, ⟨state_applies, rs_applies, clash⟩,
