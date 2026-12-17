@@ -1,0 +1,170 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
+  "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+  "version": "the corpus text of 27/18 with 31/21, 26/22 and 25/25 applied (not an official consolidated text)",
+  "id": "usk-pspo-12",
+  "module": "UskPspo12",
+  "title": "USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5 and 7–8: an incumbent secretary or bookkeeper with a IV- or VI-level qualification, by years of work experience",
+  "situation": {
+    "name": "Incumbent",
+    "doc": "A person found in the post of secretary(-cashier) or bookkeeper of a preschool institution with a IV- or VI-level qualification, by the post and the years of work experience."
+  },
+  "measures": [
+    {
+      "field": "experience",
+      "name": "radno iskustvo",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. XII st. 4",
+        "quote": "sa preko 25 godina radnog iskustva"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "post",
+      "kind": "enum",
+      "type": "Post",
+      "name": "poslovi na kojima je zatečen",
+      "evidence": {
+        "article": "čl. XII st. 3",
+        "quote": "Stručna sprema sekretara-blagajnika:"
+      },
+      "values": [
+        {
+          "ctor": "sekretar",
+          "label": "Sekretar",
+          "evidence": {
+            "article": "čl. XII st. 4",
+            "quote": "Sekretar zatečen na poslovima i zadacima sekretara"
+          }
+        },
+        {
+          "ctor": "knjigovodja",
+          "label": "Knjigovođa",
+          "evidence": {
+            "article": "čl. XII st. 7",
+            "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Incumbent",
+    "doc": "what the bylaw gives an incumbent with a IV-level qualification: the right to keep the post, or the duty to acquire the prescribed qualification within four years",
+    "values": [
+      {
+        "ctor": "zadrzava",
+        "label": "ima pravo zadržati poziciju"
+      },
+      {
+        "ctor": "stjece",
+        "label": "obavezan je u roku od četiri godine steći kvalifikaciju"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every incumbent secretary or bookkeeper with a IV- or VI-level qualification: st. 4 and 7 give those 'sa preko 25 godina' the right to keep the post and st. 5 and 8 oblige those 's manje od 25 godina' to requalify",
+    "evidence": {
+      "article": "čl. XII st. 4",
+      "quote": "Sekretar zatečen na poslovima i zadacima sekretara sa IV i VI stepenom stručne spreme"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. XII st. 4",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje#cl-XII-4",
+      "given": [
+        [
+          "post",
+          "sekretar",
+          "Sekretar zatečen"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "zadrzava",
+      "evidence": "Sekretar zatečen na poslovima i zadacima sekretara sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+    },
+    {
+      "cite": "čl. XII st. 5",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje#cl-XII-5",
+      "given": [
+        [
+          "post",
+          "sekretar",
+          "Sekretar iz prethodnog stava"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "stjece",
+      "evidence": "Sekretar iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+    },
+    {
+      "cite": "čl. XII st. 7",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje#cl-XII-7",
+      "given": [
+        [
+          "post",
+          "knjigovodja",
+          "Knjigovođa zatečen"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "zadrzava",
+      "evidence": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+    },
+    {
+      "cite": "čl. XII st. 8",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje#cl-XII-8",
+      "given": [
+        [
+          "post",
+          "knjigovodja",
+          "Knjigovođa iz prethodnog stava"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "stjece",
+      "evidence": "Knjigovođa iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+    }
+  ],
+  "readings": [
+    "Measure: the incumbent's work experience in whole years; 'sa preko 25 godina' strictly above, 's manje od 25 godina' strictly below, as the words say. The hole at exactly 25 years does not depend on the unit (both bands use the same number with strict endpoints).",
+    "St. 5 and 8 refer back to the incumbents of st. 4 and 7 ('iz prethodnog stava').",
+    "The outcome is the incumbent's position under the bylaw (keep the post by right, or requalify within four years); the search is for a gap."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

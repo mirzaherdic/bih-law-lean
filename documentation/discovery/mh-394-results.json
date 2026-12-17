@@ -110,6 +110,258 @@
       ]
     },
     {
+      "id": "fpio-140",
+      "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
+      "module": "BihLaw.Discovery.Fpio140",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 140 st. 1",
+          "status": "unsupported",
+          "why": "keeps the amount reached (a computed value); st. 2–3 add the increases to it"
+        },
+        {
+          "article": "čl. 140 st. 4",
+          "status": "unsupported",
+          "why": "a prohibition to redetermine earlier rights: another conduct"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 140 st. 2",
+                "čl. 140 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3133
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3134
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0192",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0192",
+          "role": "positive control (certified duty conflict, MH-208 reading)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
+      "id": "odvi-fbih-9",
+      "title": "Odluka o velikim izloženostima FBiH čl. 9 st. 1 and 3 (with čl. 14): the largest exposure of a bank to one person or group of connected persons as a share of its Tier 1 capital, the trading-book permission to exceed it and the exempt exposures",
+      "module": "BihLaw.Discovery.Odvi9",
+      "rules": 2,
+      "features": [
+        {
+          "field": "trading",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 9 st. 3 tač. a"
+        },
+        {
+          "field": "exempt",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 9 st. 1",
+          "exception": "čl. 14",
+          "when": {
+            "exempt": true
+          },
+          "reading": "čl. 14 names the exposures to which čl. 9 st. 1 does not apply (claims with a 0 % risk weight on governments, central banks and international organisations, exposures secured by cash deposits or deposit certificates with the lending bank, certain undrawn credit lines): an express exception to st. 1 written in another article, taken as one yes/no fact of the exposure (the feature 'exempt'); which exposures fall under tač. a–i is not decided by the grid."
+        }
+      ],
+      "stances": {
+        "čl. 9 st. 1": "duty",
+        "čl. 9 st. 3": "permission"
+      },
+      "bounds": {
+        "čl. 9 st. 1": "at most 25% of osnovni kapital banke (⌊x·1/4⌋ fening)",
+        "čl. 9 st. 3": "any amount (no upper end)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 9 st. 2",
+          "status": "unsupported",
+          "why": "restates the duty of st. 1 ('u skladu sa članom 10.', at every moment): no other amount or outcome"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. b",
+          "status": "unsupported",
+          "why": "a duty to meet an additional capital requirement for the excess: another conduct than the amount held"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "a ceiling on another amount, the exposure in the trading book, under a condition counting days since the excess: not a share of the amount st. 1 bounds"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. d",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount"
+        },
+        {
+          "article": "čl. 9 st. 4",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of the exposures to four governments: another amount than the exposure to one person or group"
+        },
+        {
+          "article": "čl. 9 st. 5",
+          "status": "unsupported",
+          "why": "a duty to notify the Agency: another conduct"
+        },
+        {
+          "article": "čl. 9 st. 6",
+          "status": "unsupported",
+          "why": "how the exposure is calculated (which credit protection counts): no condition or outcome of the rules"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "pkopip-18-2",
       "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
       "module": "BihLaw.Discovery.Pkopip18",
@@ -205,6 +457,65 @@
           "overlaps": "none",
           "gaps": "none",
           "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "pppnip-24",
+      "title": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: which organisational unit decides a request for deferred payment, by the principal debt",
+      "module": "BihLaw.Discovery.Pppnip24",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 24 st. 2",
+          "status": "unsupported",
+          "why": "another question (whether deferral within the regular period may be granted at all, on the amount deferred), not which unit decides; no other rule of the act answers that question on a threshold, so a grid has nothing to set it against"
+        },
+        {
+          "article": "čl. 24 st. 3",
+          "status": "unsupported",
+          "why": "ceilings on the period of the deferral, counted in years: another measure and another outcome than the competence of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                30000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                3000000
+              ]
+            }
+          ],
           "unreachable": [],
           "collisions": []
         }
@@ -433,6 +744,121 @@
           "verdict": "genuine"
         }
       ]
+    },
+    {
+      "id": "usk-pson-41",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. a, b, d, e: an incumbent school secretary or bookkeeper with a IV-level qualification, by years of work experience",
+      "module": "BihLaw.Discovery.UskPson41",
+      "rules": 4,
+      "features": [
+        {
+          "field": "post",
+          "kind": "enum",
+          "values": [
+            "sekretar",
+            "knjigovodja"
+          ],
+          "article": "čl. 41 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 41 st. 4 tač. a",
+          "status": "unsupported",
+          "why": "the qualification required for the post: no measure; its incumbents with a lower qualification are what the rules sort"
+        },
+        {
+          "article": "čl. 41 st. 4 tač. c",
+          "status": "unsupported",
+          "why": "the qualification required for the post: no measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "post": "sekretar"
+              },
+              "point": [
+                25
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "post": "knjigovodja"
+              },
+              "point": [
+                25
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-pspo-12",
+      "title": "USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5 and 7–8: an incumbent secretary or bookkeeper with a IV- or VI-level qualification, by years of work experience",
+      "module": "BihLaw.Discovery.UskPspo12",
+      "rules": 4,
+      "features": [
+        {
+          "field": "post",
+          "kind": "enum",
+          "values": [
+            "sekretar",
+            "knjigovodja"
+          ],
+          "article": "čl. XII st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "post": "sekretar"
+              },
+              "point": [
+                25
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "post": "knjigovodja"
+              },
+              "point": [
+                25
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     },
     {
       "id": "zbanke-fbih-90",
@@ -2265,6 +2691,40 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "zkonc-rs-30j",
+      "title": "Zakon o koncesijama RS čl. 30j st. 1–2: the correction coefficient of the hunting concession fee for the right granted, by the value of the planned investment",
+      "module": "BihLaw.Discovery.Zkonc30j",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 30j st. 1",
+          "status": "unsupported",
+          "why": "the fee itself is computed from the coefficient and the investment (a product), a computed outcome; only the coefficient each band fixes is searched"
+        },
+        {
+          "article": "čl. 30j st. 4",
+          "status": "unsupported",
+          "why": "the fee for use is a share of another amount (the value of the game planned for culling) with no threshold condition: a computed outcome, and another fee than the one st. 2 sorts"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     }
   ]

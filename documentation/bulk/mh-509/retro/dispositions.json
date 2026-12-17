@@ -135,6 +135,22 @@
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0049": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZRI BiH čl. 48 st. 2 and st. 4 tač. a: computed outcomes (0,5 % per year of service, capped at 20 %), which no schedule takes (recorded unsupported); the two paragraphs still fix the uplift twice (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0050": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "FBiH ZoR čl. 20a st. 2–4: the same 'više od 50% ukupnog kapitala' in all three paragraphs (a ratio, unsupported); the finding turns on the Uredba's exceptions, which no grid touches (MH-531).",
+   "result": "unchanged"
+  },
   "BIH-0054": {
    "checks": [
     "temporal_scope"
@@ -167,6 +183,22 @@
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0072": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "Uputstvo čl. 17 st. 7: the price against shares of other prices (unsupported); the finding (st. 7–8 against ZJN čl. 66) is unaffected (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0074": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZJN čl. 61 is the schedule zjn-61 (MH-394), searched fresh by MH-508; the finding is the law against the Pravilnik o formi garancije, which a one-act grid does not search (MH-531).",
+   "result": "unchanged"
+  },
   "BIH-0076": {
    "checks": [
     "temporal_scope"
@@ -185,11 +217,28 @@
   },
   "BIH-0081": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "The rejection rests on the repeal of the rulebook 90/14 by 59/22 čl. 58 tač. b from the day 59/22 applies (three months after its entry into force, čl. 59); the rulebook's meta.json records the repeal in a note, not as `validity`, so no generated module exists and not_genuine_of_endsBefore was not applied; the prose reasoning matches the text read (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-531",
+   "note": "The rejection rests on the repeal of the rulebook 90/14 by 59/22 čl. 58 tač. b from the day 59/22 applies (three months after its entry into force, čl. 59); the rulebook's meta.json records the repeal in a note, not as `validity`, so no generated module exists and not_genuine_of_endsBefore was not applied; the prose reasoning matches the text read (MH-532). threshold_grid (MH-531): Pravilnik o postupku direktnog sporazuma čl. 2: two permissions, which never clash (unsupported); the rulebook ceased to apply under ZJN 59/22 čl. 58 tač. b, the rejection's reason, which the grid does not touch.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
+  },
+  "BIH-0086": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZJN čl. 75 st. 5–6: the increase against a share of the original value in a condition (unsupported); the lex specialis reading of st. 12 against čl. 32 st. 2 stands (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0089": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZJN čl. 75 st. 5 tač. c and st. 6: unsupported (a share of another measure in a condition); reread: st. 6 names st. 5 ('Izmjena ugovora u smislu stava (5)'), the express exception of the rejection (MH-531).",
+   "result": "unchanged"
   },
   "BIH-0090": {
    "checks": [
@@ -247,13 +296,38 @@
    "note": "Law (22/25, ukaz 25 March 2025, in force on the eighth day after publication) against a bylaw (90/17) both governing now; 'in force April 2025' is consistent with the corpus record (publication day not recorded), and the conflict does not rest on the day (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0107": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "new schedule odvi-fbih-9 (Odluka o velikim izloženostima čl. 9 st. 1, 3 with čl. 14 as an exception): one raw collision, st. 1 against st. 3, settled; the finding is the law's čl. 90 against the decision's čl. 14 and čl. 9 st. 4, a law-versus-bylaw question the grid does not search (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0108": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "Odluka o velikim izloženostima čl. 3 st. 10 tač. d: a ceiling the bank sets, one rule (unsupported); the finding (čl. 3 st. 8–9 against ZoB čl. 2 tač. u) is a definition question no grid touches (MH-531).",
+   "result": "unchanged"
+  },
   "BIH-0109": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-531",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532). threshold_grid (MH-531): Odluka o velikim izloženostima čl. 11 Table 1: a ratio measure (the excess as a share of osnovni kapital), unsupported; reread: st. 3 allocates the items progressively ('prema rastućem redoslijedu'), so the table's shared endpoints are no second defect; st. 2 against st. 3 stands.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
+  },
+  "BIH-0110": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "Odluka o upravljanju kreditnim rizikom čl. 21 st. 7–8: ratios and a computed value (unsupported); the rejection (čl. 19 against čl. 21 st. 1, minimum requirements) is unaffected (MH-531).",
+   "result": "unchanged"
   },
   "BIH-0115": {
    "checks": [
@@ -278,6 +352,30 @@
    "issue": "MH-533",
    "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
    "result": "confirmed"
+  },
+  "BIH-0132": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "Odluka o licima u posebnom odnosu čl. 3 tač. d and h: one duty with KM thresholds and two share ceilings (unsupported); the rejection concerns tač. g (a time ban) (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0133": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZoB FBiH čl. 35 st. 4–5: ratios and two different duties (unsupported); the rejection turns on the notice periods (15 and 7 days), compatible duties (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0140": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "ZoB FBiH čl. 90 is the schedule zbanke-fbih-90 (MH-394), searched fresh by MH-508; the rejection (the decision's čl. 16 st. 3 grants no permission) is a law-versus-bylaw reading the grid does not search (MH-531).",
+   "result": "unchanged"
   },
   "BIH-0145": {
    "checks": [
@@ -367,6 +465,14 @@
    "note": "Dates checked: 57/22 published 16 June 2022, in force 24 June 2022; 62/25 published 18 July 2025, in force 26 July 2025 (meta.json); the rejection (one conduct honours both deadlines) does not rest on them. Its reading of 'ovog zakona' in the inserted čl. 226a (counted from 62/25) is the other reading of the new candidate BIH-0423, which says so (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0183": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "RS ZOZO čl. 40 st. 6: one range on the proposal fee (unsupported: a floor and a ceiling); the finding concerns who may propose a medicine (st. 1–3) (MH-531).",
+   "result": "unchanged"
+  },
   "BIH-0187": {
    "checks": [
     "temporal_scope"
@@ -389,6 +495,14 @@
    ],
    "issue": "MH-532",
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0192": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-531",
+   "note": "new counted-unit schedule fpio-140 (FBiH ZPIO čl. 140 st. 2–3, a date measure): the raw collision at 31.07.1998 found again, genuine (positive control); certified reading confirmed (MH-531).",
    "result": "confirmed"
   },
   "BIH-0193": {
@@ -833,11 +947,11 @@
   },
   "BIH-0285": {
    "checks": [
-    "temporal_scope"
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: The collision (a secretary with 25–30 years must qualify under the law but may keep the post under the standards) does not depend on dates. The side claim that below 25 years both deadlines can be met holds: the standards' four years from Jun or Jul 2024 end before the law's five years from 26 Sep 2023. Checked: Auxiliary date claim: USK primary law meta.json (19/23 published 18 Sep 2023; čl. 170 eighth day, so 26 Sep 2023) and čl. 167 st. 3–4 (five years); standards 20/24 meta.json and čl. 83 (in force on adoption, 19 Jun 2024; published 26 Jul 2024) and čl. 41 st. 4.",
-   "result": "confirmed"
+   "issue": "MH-531",
+   "note": "new counted-unit schedule usk-pson-41 (the bylaw's čl. 41 st. 4): a gap at exactly 25 years; for secretaries the law's čl. 167 st. 4 gives the outcome, so the finding's conflict for more than 25 and less than 30 years stands; the bookkeeper's gap is BIH-0449 (MH-531).",
+   "result": "unchanged"
   },
   "BIH-0286": {
    "checks": [
@@ -1567,13 +1681,13 @@
  "owners": [
   {
    "domains": null,
-   "issue": "MH-531",
+   "issue": "MH-538",
    "techniques": [
     "threshold_grid",
     "finite_case",
     "joint_compliance"
    ],
-   "what": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
+   "what": "bulk continuation 4 (the rest of MH-531): counted-unit schedules (MH-525 merged), the RS Zakon o bankama čl. 111 and PDV pravilnik čl. 94 schedules (run.py words first), the 959 category and 261 composition leads, and the threshold rechecks of the findings those touch; MH-531 did the 74 KM and percent groups (documentation/screening/mh-531.json)"
   },
   {
    "domains": [
@@ -1640,7 +1754,7 @@
   },
   {
    "domains": null,
-   "issue": "MH-531",
+   "issue": "MH-538",
    "techniques": [
     "definition_defect"
    ],
@@ -1674,15 +1788,20 @@
   "confirmations": [
    "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading",
    "MH-532: the 64 findings of these domains whose reasoning turns on dates or a later text rechecked against meta.json validity and the generated modules: none changes (findings_reviewed); BIH-0179 and BIH-0210 read 'ovog zakona' in inserted articles as the amending act, the counter-reading of BIH-0423 and BIH-0426",
+   "threshold_grid (MH-531): the 15 findings the KM and percent groups touch reread against the groups (findings_reviewed): none changed; odvi-fbih-9's only raw collision is settled",
    "temporal_scope: the 137 findings of education, property, internal affairs, spatial planning, constitutions, elections and other whose reasoning mentions posterior, repeal or ceasing to apply rechecked (MH-533): 118 do not rest on dates; the 19 that do (BIH-0029, 0240, 0245, 0247, 0253, 0284, 0286, 0327, 0353, 0360, 0375, 0384, 0391, 0395, 0407, 0409, 0410, 0416, 0418) agree with meta.json, the acts' final articles, the edit lists, the generated validity modules (BIH-0327, 0384) and their Lean enacted dates"
   ],
   "duplicates": [
-   "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)"
+   "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)",
+   "threshold_grid (MH-531): BIH-0192 found again by fpio-140 (positive control)"
   ],
   "new_candidates": [
    "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
    "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534",
    "MH-532: BIH-0421 to BIH-0430 (impossible_duty: time limits 'od dana stupanja na snagu ovog zakona' in text amending acts inserted, read in the act already past when the duty arose: RS Zakon o radu čl. 271a, 271g; RS Zakon o zdravstvenoj zaštiti čl. 147a, 223a; Županija Posavska Zakon o zdravstvenoj zaštiti čl. 133a; RS ZPIO čl. 179a; RS Zakon o koncesijama čl. 30b; RS Zakon o bankama čl. 291a; FBiH Zakon o zdravstvenom osiguranju čl. 35 st. 2; FBiH Zakon o radu čl. 20a) and BIH-0431, BIH-0432 (dead_rule: appeals against 'rješenje iz stava 8.' and 'iz stava 3.' after 67/26 renumbered the paragraphs of the RS Zakon o obaveznom zdravstvenom osiguranju čl. 44 and 64); certify batch MH-542 (five), the rest to the next batch",
+   "BIH-0448 (gap, state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: a principal debt of exactly 30.000 KM, no competent unit; MH-531, schedule pppnip-24)",
+   "BIH-0449 (gap, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d–e: an incumbent bookkeeper with exactly 25 years; MH-531, schedule usk-pson-41)",
+   "BIH-0450 (gap, USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8: an incumbent secretary or bookkeeper with exactly 25 years; MH-531, schedule usk-pspo-12); gaps have no proof predicate and stay candidates, so no certify issue",
    "MH-533 reading: BIH-0440 and BIH-0443 to BIH-0447 (impossible duties, the BIH-0409 shape: a period 'od dana stupanja na snagu ovog zakona' in text an amending act wrote into the FBiH Zakon o prostornom planiranju čl. 116a, RS Zakon o osnovnom vaspitanju čl. 201a, Zakon o srednjem obrazovanju čl. 173b, Zakon o premjeru i katastru čl. 179v, Zakon o stvarnim pravima čl. 348a, Zakon o vanparničnom postupku čl. 155), BIH-0441 and BIH-0442 (dead rules, the BIH-0407 shape: FBiH Zakon o prostornom planiranju čl. 56 st. 4, RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5); certify batches MH-544, MH-545; 34 further leads to MH-543"
   ]
  },
@@ -1693,6 +1812,7 @@
   "amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)",
   "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)",
   "MH-532 (reading techniques, 7 domains, wall clock 2026-12-17 07:52-08:35 UTC, one session): reading_leads.py over the 128 acts (7 771 articles) 40 s, listing 116 domain clauses, 577 transitional and final provisions, 289 dated provisions, 140 time limits counted from an entry into force (42 in amended text), 42 exclusive-'i' and 104 moved-reference leads; reading the leads, checking each amended time limit against the edit list and the dates, and writing the 12 candidates took about 20 minutes (about 380 acts or 3 000 lead provisions an hour for the scripted screen, not a reading of whole acts); the 64 findings' dates about 5 minutes; 23 small acts (about 250 articles) read whole in about 10 minutes (about 1 500 articles an hour, small bylaws against their law); definitions.py rerun on the 128 acts 4 s; record, ledger and checkpoint generated by script",
+  "MH-531: the 74 KM and percent groups (43 acts with the counted-unit ones, 158 provisions of the groups) read and dispositioned, six schedules written and searched (three KM or share, three counted units), 17 findings reread, in about 2 hours of session time (about 20 acts and 80 group provisions per hour); a fresh Lean search of a new schedule takes 1–2 s once the library is built (lake build about 3 min on the shared host)",
   "MH-533 reading: 98 acts, 8 761 articles; reading_screen.py over the 100 acts 4 s (1 928 leads: 85 domain, 1 190 transitional, 221 deadlines, 217 exclusive, 215 amended references); the leads and the whole text of 23 acts read by six parallel readers in 10–17 minutes each (about 25 minutes wall-clock, i.e. about 230 acts or 4 600 lead provisions per hour), 42 raw candidates, 8 reread and recorded in about 50 minutes; temporal recheck of 137 findings: 63 settled by a script screen, 74 read in 10 minutes by one reader; definitions.py rerun over the 100 acts 4 s"
  ],
  "unextracted": {

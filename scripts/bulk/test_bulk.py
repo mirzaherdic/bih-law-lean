@@ -232,6 +232,11 @@ class Discovery(unittest.TestCase):
     def test_preko_and_spaced_amounts(self):
         self.assertEqual(R.endpoint("za iznos gradivnog PDV preko "), "gt")
         self.assertEqual(R.km_amounts("do 2.000.000, 00 KM"), [(200000000, 3)])
+        # MH-531: whole amounts printed without decimals, and never the tail of a longer number
+        self.assertEqual(R.km_amounts("preko 30.000 KM,"), [(3000000, 6)])
+        self.assertEqual(R.km_amounts("od 200.000 KM do 499.999 KM"), [(20000000, 3), (49999900, 17)])
+        self.assertEqual(R.km_amounts("0,30 KM po litru"), [(30, 0)])
+        self.assertEqual(R.km_amounts("1234 KM"), [])
 
 
 if __name__ == "__main__":
