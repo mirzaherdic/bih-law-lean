@@ -13944,7 +13944,7 @@
         "quote": "Vlada će na prijedlog Ministarstva, u roku od 6 mjeseci od dana stupanja na snagu ovog Zakona donijeti: b) Pravilnik o kriterijima i načinu izbora direktora."
       }
     ],
-    "explanation": "Candidate only, not formalized. Addressees: the minister and the Government of the Canton; through them the school board, which may appoint a director only after the procedure the rulebook sets. čl. 138 st. 2: the board appoints 'uz saglasnost ministra i provedene procedure utvrđene pravilnikom kojeg donosi ministar'; čl. 139 st. 2 runs the competition 'u skladu sa pravilnikom iz člana 138.'. čl. 164 st. 1 tač. b: the Government 'će na prijedlog Ministarstva, u roku od 6 mjeseci … donijeti … Pravilnik o kriterijima i načinu izbora direktora'. Witness: the rulebook due after the law entered into force (September 2023): adopted by the minister it meets čl. 138 st. 2 and leaves the Government's duty unmet; adopted by the Government, a board that appoints after its procedure has not followed a procedure 'utvrđene pravilnikom kojeg donosi ministar'. Priority rules considered: one act (the 20/24 amendment replaced čl. 138 but is consolidated into it, so no posterior); no express clause; the same rulebook, so specialis does not decide. Doubt: the two may be meant as different acts (the minister's on the procedure, the Government's on the criteria); the Government's title covers both 'kriterijima i načinu izbora'. Text: čl. 138 as replaced by 20/24 (read as applied in corpus), čl. 164 as published in 19/23.",
+    "explanation": "Candidate only, not formalized. Addressees: the minister and the Government of the Canton; through them the school board, which may appoint a director only after the procedure the rulebook sets. čl. 138 st. 2: the board appoints 'uz saglasnost ministra i provedene procedure utvrđene pravilnikom kojeg donosi ministar'; čl. 139 st. 2 runs the competition 'u skladu sa pravilnikom iz člana 138.'. čl. 164 st. 1 tač. b: the Government 'će na prijedlog Ministarstva, u roku od 6 mjeseci … donijeti … Pravilnik o kriterijima i načinu izbora direktora'. Witness: the rulebook due after the law entered into force (September 2023): adopted by the minister it meets čl. 138 st. 2 and leaves the Government's duty unmet; adopted by the Government, a board that appoints after its procedure has not followed a procedure 'utvrđene pravilnikom kojeg donosi ministar'. Priority rules considered: one act (the 20/24 amendment replaced čl. 138 but is consolidated into it, so no posterior); no express clause; the same rulebook, so specialis does not decide. Doubt: the two may be meant as different acts (the minister's on the procedure, the Government's on the criteria); the Government's title covers both 'kriterijima i načinu izbora'. Text: čl. 138 as replaced by 20/24 (read as applied in corpus), čl. 164 as published in 19/23. Corrected in the MH-533 temporal recheck: 20/24 čl. 1 did not replace čl. 138, it changed only st. 1 (the qualification: 'VI ili VII stepen', 'viša školska sprema'; scripts/corpus/amendments/canton-unsko-sanski-zakon-o-osnovnom-odgoju-i-obrazovanju.json); st. 2, the minister's rulebook, is 19/23 text like čl. 164, so both have governed together since the law entered into force (26 September 2023, čl. 170) and posterior has nothing to order either way. The conclusion is unchanged.",
     "found_in": "MH-149",
     "found_at": "2026-12-17"
   },
@@ -23088,6 +23088,357 @@
     },
     "explanation": "Found in the MH-509 retrospective sweep: definitions.py flagged the two definitions of 'sportista' (čl. 21 st. 1 tač. 5, čl. 24); the articles were reread in corpus/rs/zakon-o-sportu-republike-srpske (79/20, no amendment; norms extracted for čl. 21, 24, 30, 35, 120-124 and the penal items, MH-433). Who is affected: recreational athletes and the clubs, organisers and other persons that the act's duties towards 'sportista' bind (čl. 30, 35, 120). Witness: a recreational runner who never competes is a sportista under čl. 21 st. 1 tač. 5 and not under čl. 24 st. 1. Read literally, no meaning of 'sportista' satisfies both definitions; on the reading that čl. 24 st. 1 only describes, there is no defect. Candidate only, not formalized: it goes to a certify batch (DefinitionUnsatisfiable, BihLaw/Definitions.lean) and the blind cross-check. Not related to BIH-0151 (health care of athletes outside compulsory insurance), which turns on the rulebook, not on this definition.",
     "found_in": "MH-509",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0440",
+    "title": "Cantonal assemblies to align their spatial-planning laws 'u roku od šest mjeseci od dana stupanja na snagu ovoga zakona' (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 116a, inserted by 4/10): read in the act, the period ended on 26 July 2006, more than three years before the duty existed (2010)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/3bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona u roku od šest mjeseci od dana stupanja na snagu ovoga zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 118",
+        "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u ”Službenim novinama Federacije BiH”."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a cantonal assembly whose spatial-planning law is not in line with the act as amended by 4/10 (for instance with the zoning plan and the location information 4/10 introduced, čl. 6, 22a–22c, 46a) on the day 4/10 enters into force in 2010",
+      "why_impossible": "read as a provision of the act it was inserted into, 'stupanja na snagu ovoga zakona' is the act's entry into force under čl. 118, the eighth day after its publication in Službene novine FBiH 2/06 on 18 January 2006, i.e. 26 January 2006; the six months ended on 26 July 2006, and the duty exists only from the entry into force of 4/10 (published in 2010, in force on the eighth day after publication), so no conduct after the duty arises meets its time limit, and no cantonal law could have been aligned in 2006 with provisions 4/10 added in 2010"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 4/10 čl. 44 inserted čl. 116a into the transitional and final provisions (part IX) of the 2/06 law ('Iza člana 116. dodaje se novi član 116a.'; edit '4/10 čl. 44' in scripts/corpus/amendments/fbih-zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.json, the inserted text found on the Government register's page of 4/10, meta.json): cantonal assemblies must align their spatial-planning laws 'sa odredbama ovog zakona u roku od šest mjeseci od dana stupanja na snagu ovoga zakona'. Inside the act, 'ovaj zakon' is the Zakon o prostornom planiranju i korištenju zemljišta, whose entry into force čl. 118 fixes on the eighth day after publication; 2/06 appeared on 18 January 2006 (meta.json, the gazette's act list), so the act is in force from 26 January 2006 and the six months ran to 26 July 2006. The duty itself exists only from the entry into force of 4/10 (gazette issue 4 of 2010; in force on the eighth day after publication, meta.json; the day of publication is not recorded in corpus/, which does not change the result, as any day of 2010 is years after 26 July 2006). Same shape as BIH-0409 (RS 106/15 inserting čl. 191a). meta.json itself paraphrases the article as 4/10 giving the cantons six months, the intended reading. 4/10 has no transitional article of its own on the period (meta.json: its own articles outside the act are the consolidation mandate, čl. 45, and the entry into force). The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0441",
+    "title": "Local self-government unit a party to the building-permit procedure 'ako ispunjava neki od uvjeta iz stava 4. ovog člana' (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 56 st. 4): since 4/10 deleted st. 2 and renumbered, the reference names st. 4 itself, which states no condition, so the rule applies to nothing",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 56 st. 4",
+        "quote": "Strankom u postupku smatra se i jedinica lokalne samouprave, ako ispunjava neki od uvjeta iz stava 4. ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 56 st. 3",
+        "quote": "Strankama u postupku iz stava 3. ovog člana smatraju se: pravno i/ili fizičko lice na čiji zahtjev se vodi postupak izdavanja odobrenja za građenje, vlasnik nekretnine i nosilac drugih stvarnih prava na nekretnini za koju se izdaje dozvola, kao i vlasnik i nosilac drugih stvarnih prava na nekretnini koja neposredno graniči sa nekretninom za koju se izdaje odobrenje za građenje."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "ako ispunjava neki od uvjeta iz stava 4. ovog člana",
+      "why_unsatisfiable": "since 4/10 čl. 27 deleted čl. 56 st. 2 and made the former st. 3 to 8 st. 2 to 7, the paragraph that grants the status is itself st. 4, and 'neki od uvjeta iz stava 4.' refers to it; st. 4 states no condition other than that reference, so nothing satisfies it (the circle has no case to start from) and the local self-government unit is never made a party by this rule; the list of conditions it was written for (owner or holder of a real right on the plot or a neighbouring plot) is now st. 3"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). In 2/06 čl. 56 had eight paragraphs: st. 2 ('Ako Ministarstvo prilikom …', the procedure where the main design departs from the conditions), st. 3 (the inspection of the main design), st. 4 (the parties: 'Strankama u postupku iz stava 3. ovog člana smatraju se: … vlasnik nekretnine … kao i vlasnik i nosilac drugih stvarnih prava na nekretnini koja neposredno graniči …') and st. 5, the local self-government unit as a party 'ako ispunjava neki od uvjeta iz stava 4.' 4/10 čl. 27 deleted st. 2 and renumbered ('Dosadašnji st. 3. do 8. postaju st. 2. do 7.', edit '4/10 čl. 27' in the act's edit list), without changing the references: the parties' list now says 'iz stava 3.' of itself (harmless: it still names the parties itself) and the local unit's paragraph, now st. 4, says 'iz stava 4.' of itself. Read as written its condition holds in no case: a dead rule of the BIH-0407 shape (a reference left unchanged when an amendment renumbered its target), which scripts/lint does not catch because st. 4 exists. Doubt: a reader will take 'stava 4.' as a slip for st. 3 and apply it so; even so the rule adds little, since a local unit that owns the plot or a neighbouring one, or holds a real right on it, is already a party under st. 3. The finding records what the text says, as BIH-0407 does. Text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 from the Government register with the amending laws applied by scripts/corpus/fbih_spatial.py; no official consolidated text, meta.json).",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0442",
+    "title": "Duty of the 'Организација, предузеће и установа из става 3. овог члана' to give fertiliser recommendations with the test report (RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5): since 58/19 renumbered čl. 20, st. 3 names no organisation, enterprise or institution, so the duty governs no one",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о пољопривредном земљишту",
+        "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+        "article": "čl. 20 st. 5",
+        "quote": "(5) Организација, предузеће и установа из става 3. овог члана дужна је да уз извјештај о резултатима испитивања даје и препоруку за употребу појединих врста минералних и органских ђубрива, као и мјере за побољшање хемијских и биолошких својстава земљишта."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о пољопривредном земљишту",
+        "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+        "article": "čl. 20 st. 3",
+        "quote": "(3) Контрола плодности обрадивог пољопривредног земљишта и утврђивање количине унесених минералних ђубрива и пестицида врши се под условима, на начин и према методама утврђеним посебним прописом који доноси Министарство."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о пољопривредном земљишту",
+        "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+        "article": "čl. 20 st. 2",
+        "quote": "(2) Утврђивање стања и контролу плодности обрадивог пољопривредног земљишта и количине унесених минералних ђубрива и пестицида из става 1. овог члана може да врши организација, предузеће и установа која има одговарајућу опрему и стручне кадрове и коју овласти Министарство."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "Организација, предузеће и установа из става 3. овог члана",
+      "why_unsatisfiable": "58/19 čl. 10 deleted čl. 20 st. 2 and made the former st. 3 to 6 st. 2 to 5 ('Досадашњи ст. 3, 4, 5. и 6. постају ст. 2, 3, 4. и 5.') without changing the reference in the former st. 6; st. 3 is now the rule that the fertility control is carried out under the conditions, in the manner and by the methods of a special regulation of the Ministry, and names no organisation, enterprise or institution, so none is one 'из става 3.' (the authorised organisation, enterprise or institution is in st. 2)"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). čl. 20 st. 5 obliges 'Организација, предузеће и установа из става 3. овог члана' to give, with the report on the test results, recommendations on mineral and organic fertilisers and measures to improve the soil. Before 58/19 the reference named the paragraph that lets an organisation, enterprise or institution with suitable equipment and staff, authorised by the Ministry, carry out the fertility control. 58/19 čl. 10 replaced st. 1, deleted st. 2 and renumbered the rest (edits '58/19 čl. 10' in scripts/corpus/amendments/rs-zakon-o-poljoprivrednom-zemljistu.json; 58/19 in force on the eighth day after publication, meta.json), so that paragraph is now st. 2 and st. 3 is the Ministry's regulation on conditions and methods. Read as written the addressee condition of st. 5 holds for no one and the duty governs no case: the BIH-0407 shape, not caught by scripts/lint because st. 3 exists. Doubt: the reference is plainly meant as st. 2, and a loose reading ('the bodies that carry out the control st. 3 speaks of') gives the rule its cases; the finding records what the text says, as BIH-0407 does. Text: corpus/rs/zakon-o-poljoprivrednom-zemljistu (93/06 with the amending laws applied by hand; no official consolidated text, meta.json).",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0443",
+    "title": "Minister to align the bylaws, and schools their general acts, 'U roku do 30 dana od dana stupanja na snagu ovog zakona' (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 201a and 205a, inserted by 59/26): read in the act, the period ended on 2 October 2022, before the duties existed (4 July 2026)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+        "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20osnovnom%20vaspit_0.zip",
+        "article": "čl. 201a",
+        "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona ministar će uskladiti podzakonske akte sa odredbama ovog zakona."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+        "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+        "article": "čl. 207",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+        "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20osnovnom%20vaspit_0.zip",
+        "article": "čl. 205a",
+        "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona škole su dužne uskladiti svoje opšte akte sa odredbama ovog zakona."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a bylaw of the minister under the act (for instance on the professional examination, whose internship and fees 59/26 changed in čl. 122 and 123) that still states the rule 59/26 replaced on 4 July 2026, when čl. 201a enters into force",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 207, the eighth day after its publication in Službeni glasnik Republike Srpske 81/22 on 25 August 2022, i.e. 2 September 2022; the 30 days ended on 2 October 2022, and the duty exists only from the entry into force of 59/26 (published 26 June 2026, in force on the eighth day, 4 July 2026), so no conduct after the duty arises meets its time limit, and no bylaw could be aligned in 2022 with provisions 59/26 added in 2026"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 59/26 čl. 5 and 6 inserted čl. 201a and čl. 205a into GLAVA XIX (transitional and final provisions) of the 81/22 act, worded as the act's own text (edits '59/26 čl. 5' and '59/26 čl. 6' in scripts/corpus/amendments/rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json, from the National Assembly's adopted text of 59/26, meta.json). Inside the act, 'ovaj zakon' is the Zakon o osnovnom vaspitanju i obrazovanju, in force from 2 September 2022 (81/22 of 25 August 2022, čl. 207: eighth day); the 30 days ran to 2 October 2022. The duties exist only from 4 July 2026 (59/26 of 26 June 2026, eighth day, meta.json). čl. 205a (schools' general acts) has the same shape and is recorded in this finding as norm 3, not apart; on the literal reading it also collides with čl. 205 (nine months from the bylaws), a further sign that the words count from 59/26. meta.json records the reading the corpus took: in čl. 198a, 201a and 205a 'ovog zakona' means the amending law 59/26, kept as published. Whether any bylaw or school act was out of line on 4 July 2026 is not verified (the bylaws are not in corpus/); the scope is not empty whenever one was. The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0444",
+    "title": "Minister to adopt seven rulebooks, two instructions and a catalogue 'u roku od šest mjeseci od dana stupanja na snagu ovog zakona' (RS Zakon o srednjem obrazovanju i vaspitanju čl. 173b, 173v and 173g, inserted by 55/23): read in the act, the period ended in 2018 or early 2019, about four years before the duties existed (2023)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20%20zak%20izmj%20%20i%20dop%20%20Zak%20srednjem%20obraz%20i%20vasp%20LAT_la.zip",
+        "article": "čl. 173b",
+        "quote": "Ministar će u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+        "article": "čl. 179",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20%20zak%20izmj%20%20i%20dop%20%20Zak%20srednjem%20obraz%20i%20vasp%20LAT_la.zip",
+        "article": "čl. 173v",
+        "quote": "Ministar će u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20%20zak%20izmj%20%20i%20dop%20%20Zak%20srednjem%20obraz%20i%20vasp%20LAT_la.zip",
+        "article": "čl. 173g",
+        "quote": "Ministar će u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti Katalog programa obuka i usavršavanja (član 116. stav 4)."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a rulebook čl. 173b lists that the minister has not adopted when 55/23 enters into force in 2023, for instance the Pravilnik o izvođenju ferijalne prakse of čl. 46a st. 5, an article 55/23 itself inserted",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the entry into force of the 41/18 act under čl. 179 (eighth day after publication in Službeni glasnik Republike Srpske 41/18, adopted 22 February 2018, so in force in 2018); six months from then ended in 2018 or, at the very latest, early 2019, while the duty exists only from the entry into force of 55/23 (Assembly list 26 June 2023, eighth day after publication); no conduct after the duty arises meets the time limit, and rulebooks on institutions 55/23 created could not have been adopted in 2018"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 55/23 čl. 49 inserted čl. 173b, 173v and 173g into GLAVA XVIII (transitional and final provisions) of the 41/18 act, worded as the act's own (edits '55/23 čl. 49' in scripts/corpus/amendments/rs-zakon-o-srednjem-obrazovanju-i-vaspitanju.json; 55/23 checked against its gazette page, meta.json): the minister adopts within six months 'od dana stupanja na snagu ovog zakona' seven rulebooks (čl. 173b), two instructions (čl. 173v) and the catalogue of training programmes (čl. 173g). Inside the act 'ovaj zakon' is the Zakon o srednjem obrazovanju i vaspitanju, in force on the eighth day after its publication in 41/18 (čl. 179; adopted 22 February 2018; the day of publication is not recorded in corpus/, but any day of 2018 puts the end of the six months no later than mid-2019). The duties exist only from 55/23 (2023). čl. 173v and 173g are recorded in this finding (norms 3 and 4), not apart. Doubt beyond the reading: the addressee in fact counted from 55/23: the Pravilnik o načinu obrazovanja učenika u dualnom sistemu obrazovanja (čl. 173b item 3) and the Pravilnik o normativima i standardima za finansiranje srednjih škola (item 7) are in corpus/ with gazette numbers 5/24 and 109/23, within six months of 55/23; that bears on compliance, not on the text. The same shape recurs in čl. 173a as written by 92/20 and in čl. 173a and 176a as inserted by 59/26 (leads left to the continuation of MH-533). The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0445",
+    "title": "Government and the director of the Uprava to adopt two fee acts and seven rulebooks 'u roku od šest mjeseci od dana stupanja na snagu ovog zakona' (RS Zakon o premjeru i katastru Republike Srpske čl. 179v, inserted by 90/23): read in the act, the period ended on 3 August 2012, eleven years before the duty existed (17 October 2023)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o premjeru i katastru Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zakona_o_premjeru_i_katastru_rs_la.zip",
+        "article": "čl. 179v st. 1",
+        "quote": "(1) Vlada Republike Srpske, u roku od šest mjeseci od dana stupanja na snagu ovog zakona, donijeće:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o premjeru i katastru Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20premjeru%20i%20katastru_la.zip",
+        "article": "čl. 201",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske”."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o premjeru i katastru Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zakona_o_premjeru_i_katastru_rs_la.zip",
+        "article": "čl. 179v st. 2",
+        "quote": "(2) Direktor Uprave, u roku od šest mjeseci od dana stupanja na snagu ovog zakona, donijeće:"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Government of Republika Srpska on 17 October 2023, when čl. 179v enters into force, without the regulation on the fees of the examination commission (čl. 10 st. 10) or the decision on the fees of the exposure commissions (čl. 71 st. 7)",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 201, the eighth day after its publication in Službeni glasnik Republike Srpske 6/12 on 26 January 2012, i.e. 3 February 2012; the six months ended on 3 August 2012, and the duty exists only from the entry into force of 90/23 (published 9 October 2023, in force on the eighth day, 17 October 2023), so no conduct after the duty arises meets the time limit"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 90/23 čl. 43 inserted čl. 179v into chapter XIV 'Ovlašćenje za donošenje podzakonskih akata' of the 6/12 act, worded as its own text (edit '90/23 čl. 43' in scripts/corpus/amendments/rs-zakon-o-premjeru-i-katastru-republike-srpske.json; 90/23 checked against its gazette page, meta.json). Inside the act 'ovaj zakon' is the Zakon o premjeru i katastru Republike Srpske, in force from 3 February 2012 (6/12 of 26 January 2012, čl. 201: eighth day); the six months ran to 3 August 2012. The duties exist only from 17 October 2023 (90/23 of 9 October 2023, eighth day, meta.json), and several of their legal bases (čl. 29a, 68a, 118d) were themselves inserted by later amendments. st. 2 (the director's seven rulebooks) has the same shape and is recorded here as norm 3. 90/23's own articles outside the act are only the consolidation mandate and its entry into force (meta.json), so it restates no period of its own. The same shape recurs in čl. 179a (110/16), 179b (62/18) and 195 st. 2 (90/23) of this act (leads left to the continuation of MH-533). The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0446",
+    "title": "Government and local assemblies to adopt the regulations on building rights without charge 'у року од шест мјесеци од дана ступања на снагу овог закона' (RS Zakon o stvarnim pravima čl. 348a st. 4, inserted by 60/15): read in the act, the period ended on 4 July 2009, six years before the duty existed (7 August 2015)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima-0",
+        "article": "čl. 348a st. 4",
+        "quote": "(4) Прописе из става 3. овог члана, Влада и скупштина јединице локалне самоуправе донијеће у року од шест мјесеци од дана ступања на снагу овог закона."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+        "article": "čl. 357",
+        "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima-0",
+        "article": "čl. 348a st. 3",
+        "quote": "(3) Детаљније услове и начин оснивања права грађења на непокретностима из ст. 1. и 2. овог члана, уредбом прописује Влада за непокретности у својини Републике, односно правилником скупштине јединице локалне самоуправе за непокретности у својини јединице локалне самоуправе."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Government of Republika Srpska on 7 August 2015, when čl. 348a enters into force, without the regulation (uredba) on the conditions and manner of establishing a building right without charge on real property of the Republic (st. 3)",
+      "why_impossible": "read as a provision of the act, 'ступања на снагу овог закона' is the act's entry into force under čl. 357, the eighth day after its publication in Službeni glasnik Republike Srpske 124/08 on 27 December 2008, i.e. 4 January 2009; the six months ended on 4 July 2009, and the duty exists only from the entry into force of 60/15 (published 30 July 2015, in force on the eighth day, 7 August 2015), so no conduct after the duty arises meets the time limit"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 60/15 čl. 3 inserted čl. 348a into the final provisions (ПЕТИ ДИО, II) of the 124/08 act (edit '60/15 čl. 3' in scripts/corpus/amendments/rs-zakon-o-stvarnim-pravima.json; its text found on the Cyrillic gazette page of 60/15, meta.json); 21/26 čl. 1 later replaced only st. 2. st. 4 obliges the Government and the local assemblies to adopt the regulations of st. 3 within six months 'од дана ступања на снагу овог закона'. Inside the act 'овај закон' is the Zakon o stvarnim pravima, in force from 4 January 2009 (124/08 of 27 December 2008, čl. 357: eighth day; the clause deferring its application to 1 January 2010 was removed by the Constitutional Court's decision U-105/20, 119/21, and concerned application, not entry into force); the six months ran to 4 July 2009. The duty exists only from 7 August 2015 (60/15 of 30 July 2015, eighth day, meta.json). The same shape recurs in čl. 348 st. 11 (60/15) and čl. 355 st. 3 (95/11) of this act (leads left to the continuation of MH-533). The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0447",
+    "title": "Courts to hand untouched estate cases to notaries 'u roku od 30 dana od dana stupanja na snagu ovog zakona' (RS Zakon o vanparničnom postupku čl. 155 st. 1, replaced by 91/16): read in the act, the period ended on 14 June 2009, seven years before the duty existed (5 November 2016)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o vanparničnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20van%20postupku_la.zip",
+        "article": "čl. 155 st. 1",
+        "quote": "(1) Sud će ostavinske predmete, u kojima nije preduzeo nijednu procesnu radnju do dana stupanja na snagu ovog zakona, povjeriti na sprovođenje notarima, u skladu sa odredbama člana 94. stav 3. ovog zakona, u roku od 30 dana od dana stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o vanparničnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip",
+        "article": "čl. 242",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o vanparničnom postupku",
+        "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20van%20postupku_la.zip",
+        "article": "čl. 94 st. 3",
+        "quote": "(3) Sud povjerava notaru sprovođenje ostavinskog postupka, u skladu sa odredbama ovog zakona, u roku od osam dana od dana prijema smrtovnice iz člana 102. ovog zakona, osim u slučaju kada neki od nasljednika zahtijeva sprovođenje postupka isključivo pred sudom."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "an estate case pending before a basic court on 5 November 2016, when the new čl. 155 enters into force, in which the court had taken no procedural step by the act's entry into force",
+      "why_impossible": "read as a provision of the act, both 'do dana stupanja na snagu ovog zakona' and 'u roku od 30 dana od dana stupanja na snagu ovog zakona' name the act's entry into force under čl. 242, the eighth day after its publication in Službeni glasnik Republike Srpske 36/09 on 7 May 2009, i.e. 15 May 2009; the 30 days ended on 14 June 2009, and the duty exists only from the entry into force of 91/16 (published 28 October 2016, in force on the eighth day, 5 November 2016), so the court can no longer hand such a case over in time"
+    },
+    "explanation": "Candidate only, not formalized (MH-533). 91/16 čl. 11 replaced čl. 155 whole (edit '91/16 čl. 11' in scripts/corpus/amendments/rs-zakon-o-vanparnicnom-postupku.json; the former article began 'Kad na području suda', meta.json), and 91/16 čl. 3 made the court's entrusting of estate proceedings to a notary a duty ('Sud povjerava notaru …', čl. 94 st. 3; in 36/09 it was a power, 'Sud može povjeriti notaru'). The new st. 1 obliges the court to entrust to notaries, under čl. 94 st. 3, the estate cases in which it took no procedural step 'do dana stupanja na snagu ovog zakona', 'u roku od 30 dana od dana stupanja na snagu ovog zakona'. Inside the act 'ovaj zakon' is the Zakon o vanparničnom postupku, in force from 15 May 2009 (36/09 of 7 May 2009, čl. 242: eighth day); the 30 days ran to 14 June 2009. The duty exists only from 5 November 2016 (91/16 of 28 October 2016, eighth day, meta.json). The scope on the literal reading is the cases with no step by 15 May 2009 still with the court in November 2016, a rare but possible situation; on the intended reading (cases untouched by 91/16's entry into force, 30 days from then) the duty is ordinary. 91/16 has 15 articles, the last fixing its entry into force (meta.json); it restates no period of its own. The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
+    "found_in": "MH-533",
     "found_at": "2026-12-17"
   }
 ]

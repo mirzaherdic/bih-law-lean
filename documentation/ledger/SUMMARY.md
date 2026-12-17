@@ -12,14 +12,14 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 1 | 30 | 222 | 13 | 0 | 0 | 0 | 2 | 266 |
+| semantic | 1 | 30 | 199 | 15 | 0 | 0 | 0 | 23 | 245 |
 | finite_case | 1 | 30 | 223 | 14 | 0 | 0 | 0 | 0 | 268 |
 | threshold_grid | 1 | 30 | 220 | 16 | 0 | 0 | 1 | 0 | 267 |
-| dead_rule | 2 | 30 | 224 | 11 | 0 | 0 | 0 | 1 | 267 |
-| impossible_duty | 2 | 30 | 224 | 11 | 0 | 0 | 0 | 1 | 267 |
-| definition_defect | 1 | 0 | 34 | 0 | 0 | 0 | 2 | 231 | 35 |
-| gap | 1 | 30 | 224 | 13 | 0 | 0 | 0 | 0 | 268 |
-| temporal_scope | 1 | 30 | 227 | 10 | 0 | 0 | 0 | 0 | 268 |
+| dead_rule | 2 | 30 | 133 | 102 | 0 | 0 | 0 | 1 | 267 |
+| impossible_duty | 2 | 30 | 133 | 102 | 0 | 0 | 0 | 1 | 267 |
+| definition_defect | 1 | 0 | 34 | 0 | 0 | 0 | 0 | 233 | 35 |
+| gap | 1 | 30 | 134 | 103 | 0 | 0 | 0 | 0 | 268 |
+| temporal_scope | 1 | 30 | 136 | 101 | 0 | 0 | 0 | 0 | 268 |
 | joint_compliance | 1 | 30 | 226 | 6 | 0 | 0 | 5 | 0 | 263 |
 | amendment_regression | 1 | 0 | 22 | 0 | 0 | 102 | 116 | 27 | 23 |
 
@@ -30,16 +30,16 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | administrative-procedure | 0 | 8 | 42 | 0 | 0 | 5 | 0 | 5 | 50 |
 | banking | 0 | 0 | 166 | 2 | 0 | 5 | 12 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
-| constitutions | 0 | 24 | 59 | 0 | 0 | 6 | 4 | 7 | 83 |
-| education | 0 | 0 | 346 | 4 | 0 | 11 | 23 | 46 | 350 |
-| elections | 0 | 0 | 8 | 0 | 0 | 1 | 0 | 1 | 8 |
+| constitutions | 0 | 24 | 29 | 28 | 0 | 6 | 4 | 9 | 81 |
+| education | 0 | 0 | 180 | 164 | 0 | 11 | 23 | 52 | 344 |
+| elections | 0 | 0 | 3 | 5 | 0 | 1 | 0 | 1 | 8 |
 | health | 10 | 8 | 239 | 16 | 0 | 13 | 14 | 30 | 273 |
-| internal-affairs | 0 | 0 | 0 | 21 | 0 | 1 | 7 | 1 | 21 |
+| internal-affairs | 0 | 0 | 0 | 21 | 0 | 1 | 5 | 3 | 21 |
 | labour | 2 | 24 | 115 | 8 | 0 | 8 | 7 | 16 | 149 |
-| other | 0 | 24 | 108 | 12 | 0 | 5 | 11 | 20 | 144 |
+| other | 0 | 24 | 51 | 64 | 0 | 5 | 11 | 25 | 139 |
 | pensions | 0 | 0 | 61 | 3 | 0 | 4 | 3 | 9 | 64 |
 | procurement | 0 | 0 | 210 | 5 | 0 | 7 | 19 | 29 | 215 |
-| property | 0 | 0 | 240 | 15 | 0 | 17 | 12 | 36 | 255 |
+| property | 0 | 0 | 112 | 135 | 0 | 17 | 12 | 44 | 247 |
 | spatial-planning | 0 | 0 | 16 | 7 | 0 | 3 | 1 | 3 | 23 |
 | taxes | 0 | 112 | 227 | 1 | 0 | 16 | 10 | 34 | 340 |
 
@@ -47,57 +47,57 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 2 | 48 | 152 | 0 | 0 | 9 | 9 | 20 | 202 |
+| brcko | 2 | 48 | 103 | 48 | 0 | 9 | 9 | 21 | 201 |
 | canton-posavski | 0 | 0 | 92 | 0 | 0 | 1 | 6 | 1 | 92 |
 | canton-sarajevo | 0 | 0 | 8 | 0 | 0 | 1 | 0 | 1 | 8 |
-| canton-unsko-sanski | 0 | 0 | 93 | 34 | 0 | 6 | 11 | 16 | 127 |
-| fbih | 10 | 112 | 311 | 25 | 0 | 19 | 21 | 52 | 458 |
-| rs | 0 | 32 | 769 | 29 | 0 | 42 | 49 | 109 | 830 |
-| state | 0 | 48 | 421 | 6 | 0 | 24 | 28 | 63 | 475 |
+| canton-unsko-sanski | 0 | 0 | 48 | 78 | 0 | 6 | 10 | 18 | 126 |
+| fbih | 10 | 112 | 282 | 53 | 0 | 19 | 20 | 54 | 457 |
+| rs | 0 | 32 | 572 | 213 | 0 | 42 | 49 | 122 | 817 |
+| state | 0 | 48 | 355 | 67 | 0 | 24 | 28 | 68 | 470 |
 
 ## Acts with recorded analysis
 
 | Act | semantic | finite_case | threshold_grid | dead_rule | impossible_duty | definition_defect | gap | temporal_scope | joint_compliance | amendment_regression |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `brcko/statut-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `brcko/statut-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | stale | stale | searched | pending | pending | pending | unsupported |
-| `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | pending | partial | pending | pending | searched | partial | pending | pending | not_applicable |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | pending | partial | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
-| `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-obrazovanju-odraslih` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija` | partial | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
+| `canton-unsko-sanski/zakon-o-srednjem-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/odluka-o-izracunavanju-kapitala-banke` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `fbih/odluka-o-sistemu-internog-upravljanja-u-banci` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
+| `fbih/odluka-o-sistemu-internog-upravljanja-u-banci` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -113,63 +113,63 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/pravilnik-o-poreznim-prijavama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/pravilnik-o-poreznoj-rezidentnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/pravilnik-o-transfernim-cijenama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `fbih/ustav-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `fbih/ustav-federacije-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-bankama` | pending | partial | partial | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/zakon-o-radu` | partial | partial | partial | partial | partial | searched | pending | pending | pending | unsupported |
-| `fbih/zakon-o-stvarnim-pravima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
+| `fbih/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/odluka-o-izracunavanju-kapitala-banaka` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/odluka-o-izracunavanju-kapitala-banaka` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/odluka-o-sistemu-upravljanja-u-banci` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/odluka-o-sistemu-upravljanja-u-banci` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `rs/odluka-o-velikim-izlozenostima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-amortizaciji-stalnih-sredstava-u-poreske-svrhe` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-finansiranju-komisija-za-izlaganje-na-javni-uvid-podataka-o-nepokretnostima-i-utvrdjivanje-prava-na-nepokretnostima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-finansiranju-komisija-za-izlaganje-na-javni-uvid-podataka-o-nepokretnostima-i-utvrdjivanje-prava-na-nepokretnostima` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-formi-i-sadrzaju-obrazaca-i-poreskih-prijava-poreza-na-dobit` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-listi-profesionalnih-bolesti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-listi-tjelesnih-ostecenja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
+| `rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `rs/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/pravilnik-o-postupku-javnog-konkursa-za-raspolaganje-nepokretnostima-u-svojini-republike-srpske-i-jedinica-lokalne-samouprave` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/pravilnik-o-postupku-javnog-konkursa-za-raspolaganje-nepokretnostima-u-svojini-republike-srpske-i-jedinica-lokalne-samouprave` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-poreza-na-dohodak` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-zastite-u-inostranstvu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -180,74 +180,74 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `rs/pravilnik-o-radnoj-knjizici` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-registraciji-kolektivnih-ugovora` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-registraciji-ugovora-o-radu-van-prostorija-poslodavca-i-ugovora-o-radu-kucnog-pomocnog-osoblja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-gimnaziji` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-muzickim-skolama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-i-obrascima-javnih-isprava-u-srednjoj-skoli` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-knjiga-i-evidencija-i-pravila-za-uskladjivanje-prihoda-i-rashoda-od-samostalne-djelatnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-cijena-nepokretnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-gimnaziji` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-muzickim-skolama` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-i-obrascima-javnih-isprava-u-srednjoj-skoli` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-knjiga-i-evidencija-i-pravila-za-uskladjivanje-prihoda-i-rashoda-od-samostalne-djelatnosti` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-cijena-nepokretnosti` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-ugovora-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-pismenog-obracuna-plate` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `rs/pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-standardima-rada-nastavnika-i-strucnih-saradnika-u-srednjoj-skoli` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-standardima-rada-nastavnika-i-strucnih-saradnika-u-srednjoj-skoli` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-upisu-i-nacinu-polaganja-ispita-vanrednih-ucenika` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-upisu-i-nacinu-polaganja-ispita-vanrednih-ucenika` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-uslovima-i-nacinu-oporezivanja-porezom-po-odbitku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije-49-23` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinskih-sredstava` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-prostorija-i-garaza` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-prostorija-i-garaza` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-visini-i-nacinu-placanja-participacije` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-autorskim-pravima-i-prava-industrijske-svojine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/pravilnik-o-zdravstvenoj-zastiti-sportista` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/uredba-o-medicinskom-vjestacenju-u-penzijskom-i-invalidskom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/ustav-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/ustav-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-agenciji-za-bankarstvo-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/zakon-o-bankama-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
-| `rs/zakon-o-nasljedjivanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/zakon-o-nasljedjivanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-obaveznom-zdravstvenom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-obrazovanju-odraslih` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/zakon-o-obrazovanju-odraslih` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-opstem-upravnom-postupku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
+| `rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `rs/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | pending | partial | pending | pending | searched | partial | pending | pending | unsupported |
 | `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-premjeru-i-katastru-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-premjeru-i-katastru-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-radu` | partial | partial | partial | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-sportu-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `rs/zakon-o-srednjem-obrazovanju-i-vaspitanju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-stvarnim-pravima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/zakon-o-sportu-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/zakon-o-srednjem-obrazovanju-i-vaspitanju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
-| `rs/zakon-o-vanparnicnom-postupku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-visokom-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | partial | unsupported |
+| `rs/zakon-o-vanparnicnom-postupku` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-visokom-obrazovanju` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-zdravstvenoj-zastiti` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `rs/zakon-o-zemljisnim-knjigama-republike-srpske` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `rs/zakon-o-zemljisnim-knjigama-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/izborni-zakon-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/izborni-zakon-bosne-i-hercegovine` | partial | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
+| `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -268,10 +268,10 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `state/pravilnik-o-registru-ugovora-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
+| `state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -279,13 +279,13 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/ustav-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `state/ustav-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/zakon-o-akcizama-u-bosni-i-hercegovini` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | unsupported |
-| `state/zakon-o-azilu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
-| `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `state/zakon-o-azilu` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-javnim-nabavkama` | searched | partial | partial | partial | partial | searched | partial | pending | pending | unsupported |
 | `state/zakon-o-koncesijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
+| `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-porezu-na-dodatu-vrijednost` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-indirektnog-oporezivanja` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | unsupported |
@@ -309,5 +309,6 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 - `documentation/screening/mh-520.json (MH-520)`
 - `documentation/screening/mh-523.json (MH-523)`
 - `documentation/screening/mh-525.json (MH-525)`
+- `documentation/screening/mh-533.json (MH-533)`
 
-Findings named by `searched` entries (new or related): 60.
+Findings named by `searched` entries (new or related): 66.
