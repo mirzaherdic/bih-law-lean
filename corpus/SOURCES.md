@@ -1146,6 +1146,31 @@ hospital law as still to be drafted and a 'Zakon o bolničkoj djelatnosti' as pl
 | canton-unsko-sanski | Pravilnik o uvjetima za rad Kantonalne bolnice (cantonal Minister of Health, Labour and Social Policy; the law's čl. 5 st. (1) and čl. 9) | 21/17 (item 935, pp. 1285–1307, 96 articles), Pravilnik o dopunama **24/20** (25. 9. 2020, item 875; first listed here as 20/20, which is id 515 of 21. 8. 2020 and does not contain it) | Whole issues, ids 404 (`files/5a2500c1e42c7_21.pdf`) and 519 (`files/5f6dab7252751_24.pdf`), text layer; bullets are the Symbol font's private-use U+F0B7 (read as '•'); paragraphs are not numbered and not indented, so one per printed line (`usk_education` options `line_paragraphs`, `breaks`, `continues`, `list_item`, read on the pages); 24/20 draws č, ž, đ as 'ĉ', 'ţ', 'Ċ' | **Ingested** (MH-477), `scripts/corpus/usk_health.py`, 24/20 applied by `amend.py`; the issues 22/17–28/26 (ids 405–738, all with a text layer) searched for further amending acts: none |
 | canton-unsko-sanski | Odluka o zadržavanju prava i obaveza osnivača prema zdravstvenoj ustanovi Kantonalna bolnica "Dr. Irfan Ljubijankić" Bihać (Assembly) | 9/98, 18/12 | 9/98 is a scan without a text layer | Not ingested (a founding decision, not a law) |
 
+## FBiH rulebook on space, equipment and staff of health institutions (MH-495)
+
+The Federal Minister of Health's Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene
+djelatnosti u zdravstvenim ustanovama (Zakon o zdravstvenoj zaštiti čl. 55 st. (4)), which the USK Zakon o uvjetima za rad
+Kantonalne bolnice (12/17) čl. 6 and 7 apply to the Cantonal Hospital, citing it as 26/12, 23/13, 90/13, 15/14, 82/14 and
+83/15. Recipe: `scripts/corpus/fbih_health_facilities.py`. Searched on 2026-12-17: the act lists of Službene novine FBiH
+2012–2026 (`gazette_toc.py --gazette fbih --from 2012 --to 2026 --match "PROSTORA, OPREME I KADRA" --match "BLIZIM UVJETIMA
+PROSTORA" --match "BLIZIM USLOVIMA PROSTORA"`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive): the
+rulebook in 26/12 (23. 3. 2012), its amendments 23/13 (Pravilnik o izmjeni), 90/13 (o dopuni), 15/14 and 82/14 (o izmjenama i
+dopunama), 83/15 (o izmjeni), **58/18** (o izmjenama i dopunama) and **89/18** (o izmjenama), which the USK law does not
+cite, and **a new rulebook of the same title in 5/20** (22. 1. 2020), whose čl. 221 repeals 26/12 with all eight acts, and
+**a Pravilnik o izmjenama i dopunama of 5/20 in 1/26** (9. 1. 2026; after the Naredba o izmjenama i dopunama Naredbe o
+standardima i normativima in the same issue), the only act amending it to 97/26. The Federal Ministry of Health's page of the Zakon o zdravstvenoj zaštiti (`fmoh.gov.ba/zakoni/3/…`)
+posts only the repealed 26/12 (`uploads/files/Pravilnik_uvjetima_za_zdravstvene_ustanove.pdf`: gazette pp. 37–104, the
+Croatian, Serbian and Bosnian texts, text layer); its list of regulations ('LISTA PROPISA - za WEB -azurirana 20072023.pdf')
+cites the rulebook as 5/20. Web searches found 5/20 on uip-zzh.com only (the Uprava za inspekcijske poslove of Županija
+Zapadnohercegovačka, an official cantonal body, already a source for MH-395), not on mz.ks.gov.ba, zzjzfbih.ba or the
+Ministry's site.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Bosnian and Serbian texts (pp. 44–72) were not found | **Ingested** (MH-495), the Croatian text, 222 articles |
+| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026) | **No free official text found** (2026-12-17): sluzbenilist.ba needs a subscription; not on fmoh.gov.ba (law page, list of regulations, the Wayback Machine's 2025–2026 captures of `fmoh.gov.ba/`), uip-zzh.com (legislation page, last uploads of the health rulebooks November 2025), dztuzla.ba (media library; its scan of the Naredba 1/26 is pp. 106–133, MH-411) or in web searches | Not applied (follow-up issue) |
+| fbih | The same title, 26/12 with 23/13, 90/13, 15/14, 82/14, 83/15, 58/18, 89/18 (repealed by 5/20 čl. 221 from 30. 1. 2020) | 26/12 … 89/18 | 26/12: the Federal Ministry of Health (above); the seven amending acts were not looked for | Not ingested (repealed) |
+
 ## Agricultural land law (MH-471)
 
 The RS Zakon o poljoprivrednom zemljištu, which the candidate BIH-0229 needs for the notion of agricultural land (gap found

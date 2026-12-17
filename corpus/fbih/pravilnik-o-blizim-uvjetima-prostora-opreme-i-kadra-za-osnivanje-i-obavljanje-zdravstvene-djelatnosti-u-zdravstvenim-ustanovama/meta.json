@@ -1,0 +1,67 @@
+{
+  "title": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 5/20",
+  "source_urls": [
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf"
+  ],
+  "fetched_at": "2026-12-17T04:51:29Z",
+  "consolidated": false,
+  "articles": 222,
+  "published": {
+    "issue": "5/20",
+    "date": "2020-01-22",
+    "source": "act list of Službene novine FBiH 5/20 on sluzbenilist.ba (gazette_toc.py) and the gazette pages' running headers"
+  },
+  "notes": [
+    "Text: the Croatian version of the gazette pages of Službene novine Federacije BiH 5/20 (22. 1. 2020, pp. 73-102), as posted by uip-zzh.com (Uprava za inspekcijske poslove Županije Zapadnohercegovačke, 'Legislativa', file uploaded 17. 11. 2025): a text layer with proper Unicode. The pages hold the end of the Bosnian text (čl. 219-222 and the signature), the whole Croatian text (its own signature: 'Broj 05-02-5887-1/19, 14. siječnja 2020. godine, Sarajevo, Ministar Doc. dr. Vjekoslav Mandić, v. r.') and the start of a judgment of the Constitutional Court of the Federation; only the Croatian text is ingested. The Bosnian (pp. 44-72) and Serbian texts were not found on an official site (MH-495; see corpus/SOURCES.md). Adopted by the Federal Minister of Health under čl. 55 st. (4) of the Zakon o zdravstvenoj zaštiti (46/10, 75/13); in force on the eighth day after publication (čl. 222), 30. 1. 2020.",
+    "Repeal: čl. 221 repeals the Pravilnik of the same title in 26/12 with its amendments 23/13, 90/13, 15/14, 82/14, 83/15, 58/18 and 89/18 (each in the act lists of Službene novine FBiH, gazette_toc.py). That earlier rulebook is the one the USK Zakon o uvjetima za rad Kantonalne bolnice (12/17, čl. 6) cites; its 26/12 gazette pages (all three versions, pp. 37-104) are on the Federal Ministry of Health's page of the Zakon o zdravstvenoj zaštiti (fmoh.gov.ba/uploads/files/Pravilnik_uvjetima_za_zdravstvene_ustanove.pdf), not ingested.",
+    "**The Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama, Službene novine Federacije BiH 1/26 (9. 1. 2026), is not applied: its text was not found on a free official site**, so the articles it changes are not known and this text is the 5/20 text as published, not the text in force. The act list of 1/26 names it (after the Naredba o izmjenama i dopunama Naredbe o standardima i normativima, before a judgment of the Constitutional Court of the Federation); searched on 2026-12-17: sluzbenilist.ba (act texts and issue PDFs need a subscription), fmoh.gov.ba (the law's page, the list of regulations of 20. 7. 2023, the Wayback Machine's 2025-2026 captures of the site), uip-zzh.com (its legislation page, uploads of November 2025 and later), dztuzla.ba (media library; its scan of the Naredba 1/26 holds gazette pp. 106-133 only, MH-411) and web searches.",
+    "Amendments: the act lists of Službene novine FBiH 2020-2026 (to 97/26; gazette_toc.py --match \"BLIZIM UVJETIMA PROSTORA\" and \"PROSTORA, OPREME I KADRA\"; issues 2022/004, 005 not conclusive) list one act amending 5/20, the Pravilnik o izmjenama i dopunama in 1/26 (not applied, above). The Federal Ministry of Health's list of regulations (updated 20. 7. 2023) cites the rulebook as 5/20.",
+    "Printed as in the gazette: the heading of čl. 87 is 'Član 87.' (Bosnian) in the Croatian text.",
+    "Article titles: each article has a title in parentheses. Where the article's paragraphs are numbered the title is a line of its own; where they are not, the text layer joins it to the first line of the text ('(Sanitarni čvor) Sanitarni čvor za pacijente …'), and scripts/corpus/fbih_health_facilities.py splits it off before splitting the articles.",
+    "Titles split off the first line of the text: 107 articles.",
+    "Compounds broken at a line end after their hyphen, the hyphen kept: sestra-tehničar… (10), sestara-tehničar… (5), sestre-tehničar… (4), medicinsko-biokemijsk… (1), medicinsko-tehničk… (2), sanitarno-tehničk… (2), specijalističko-konzultativn… (2), administrativno-financijsk… (3), prostorno-komunikacijsk… (1), tehničara-služba… (2); 'mikromo-' / 'torom' at a column end (čl. 119 st. (1)) is joined as 'mikromotorom'; other words broken at a line end are joined without the hyphen (e.g. 'dijagnostike', 'mikrobiološke', 'urokatetere', as the text also prints it inside a line).",
+    "Line break inside a sentence removed: 'vstva, u smislu članka 57. st.' / '(2) i (3) Zakona o zdravstveno'.",
+    "Line break inside a sentence removed: ' ustanove, zvučne i svjetlosne' / 'signalne uređaje kao i informa'.",
+    "Line break inside a sentence removed: 'anku 34. Zakona o zdravstvenoj' / 'zaštiti, te sukladno potrebama'.",
+    "Line break inside a sentence removed: 'ta za otpatke i dodatna oprema' / 'potrebna za promotivno-prevent'.",
+    "Line break inside a sentence removed: 'te sa instrumentima, aparat za' / 'krioterapiju, kardiotokograf, '.",
+    "Line break inside a sentence removed: 'defibrilator s ekranom, pulsni' / 'oksimetar, otvarač za usta, Ma'.",
+    "Line break inside a sentence removed: 'ehnički radni stol (s mikromo-' / 'torom, usisivačem, lupom, osvj'.",
+    "Line break inside a sentence removed: 'I, ASA II i stabilni bolesnici' / 'ASA III,'.",
+    "Line break inside a sentence removed: 'e pružiti odgovarajući tretman' / 'pacijenta u slučaju komplikaci'.",
+    "Line break inside a sentence removed: ' propisom temeljem članka 100.' / 'Zakona o zdravstvenoj zaštiti.'.",
+    "Line break inside a sentence removed: 'remom, kao i prostore za razne' / 'urološke dijagnostičke i terap'.",
+    "Line break inside a sentence removed: 'entar ili osigurana dostupnost' / 'telemedicinskih usluga potrebn'.",
+    "Line break inside a sentence removed: 'trombocita, vage za tariranje,' / 'vage za vaganje krvnih priprav'.",
+    "Line break inside a sentence removed: 'posjedovanje plana upravljanja' / 'medicinskim otpadom, opreme i '.",
+    "Line break inside a sentence removed: 'cijskoj sali i prostorijama za' / 'reanimaciju i postoperativnu n'.",
+    "Line break inside a sentence removed: 'i higijenske uvjete iz čl. 2.-' / '17. ovog pravilnika.'.",
+    "Line break inside a sentence removed: 'uvjete za bolnicu iz čl. 136.-' / '148. ovog pravilnika, te dodat'.",
+    "The text is read from the line 'Na temelju članka 55. stavak (4) Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", br. 46/10 i 75/13), federalni ministar zdravstva donosi'; the 12 lines before it (title page, contents) are skipped."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2020-01-30",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 222",
+      "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objave u \"Službenim novinama Federacije BiH\"."
+    },
+    "applies_from": {
+      "date": "2020-01-30",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 222",
+      "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objave u \"Službenim novinama Federacije BiH\".",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match 'BLIZIM UVJETIMA PROSTORA' --match 'PROSTORA, OPREME I KADRA', read 2026-12-17, MH-495; issues 2022/004, 005 not conclusive) list the rulebook (5/20), the Pravilnik o izmjenama i dopunama in 1/26 and no act repealing it."
+    },
+    "note": "The Pravilnik o izmjenama i dopunama, Službene novine FBiH 1/26 (9. 1. 2026), changes provisions not known here (its text was not found, MH-495): their own dates are not recorded.",
+    "issue": "MH-495"
+  }
+}
