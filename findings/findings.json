@@ -13269,5 +13269,72 @@
       "theorem": "BihLaw.Findings.Bih0256.compatible"
     },
     "rejected_reason": "Proved in Lean (MH-464): BihLaw.Findings.Bih0256.compatible (and no_genuine). Read on its words alone, čl. 108 st. 2 gives the widow of a pensioner who was 45 to 49 at his death the family pension from the month after the death, years before čl. 70 st. 6 gives her the right ('kad navrši 50 godina života'), and the conditions cross, so specialis does not settle it (literal_collides, literal_unsettled). But the act reads čl. 108 st. 2 as fixing the moment for a family member who has the right at the death, not as backdating a right whose conditions are met later: čl. 110 st. 3 gives the one later-conditions case the act backdates to a pensioner's death, the mother of a child born after it (čl. 70 st. 8), an express rule ('prvog dana narednog mjeseca od dana smrti korisnika penzije, ukoliko je zahtjev podnijela u roku od tri mjeseca od dana rođenja djeteta'), which would repeat čl. 108 st. 2 word for word if st. 2 already covered every later day of meeting the conditions; čl. 70 st. 6 names the moment itself, and with čl. 4 st. 2 ('pod uslovima propisanim ovim zakonom') the widow has no right before; the backdating reading would pay the widow of a pensioner for up to five years in which no condition held while the widow of an insured person in the same position starts at 50 (čl. 108 st. 1); and čl. 108 st. 3 too pays only 'ako su na taj dan ispunjeni uslovi'. On that reading čl. 108 st. 2 governs only a family member who meets the conditions on the day of death, which the widow of čl. 70 st. 6 never does: no collision in any situation. Her pension runs from her fiftieth birthday (čl. 70 st. 6, čl. 112). The counter-argument, that st. 2's time limit runs 'od dana ispunjenja uslova', is answered by the paragraph copying st. 1's formula: for the family member it governs that day is the day of death. So čl. 70 st. 6 does not need to be the special rule in substance; the question does not arise."
+  },
+  {
+    "id": "BIH-0257",
+    "title": "Who prescribes respiratory devices, insulin-pump supplies, glucose sensors and the epidermolysis bullosa set: the doctor in the family medicine team on a specialist's proposal (Pravilnik o medicinskim sredstvima čl. 22 st. 2) vs the specialist alone (List rows 7.3.1–7.3.9, 7.4.2–7.4.4, 7.4.10–7.4.11, 7.6.8)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "čl. 22 st. 2",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_uslovima_i_postupku_-_primjena_od_1.3.2025_compressed.pdf",
+        "quote": "Медицинска средства из става 1. овог члана осигураном лицу прописује овлашћени доктор у тиму породичне медицине на основу приједлога специјалиста одговарајуће гране медицине, а у складу са медицинским индикацијама из Листе."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "Prilog 1 tač. 7.3.3",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0-%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D0%B7%D0%B0-%D0%BE%D0%B1%D0%B5%D0%B7%D0%B1%D1%98%D0%B5%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0.pdf",
+        "quote": "3. | 6020214 | Ендотрахеална канила (метална) | Специјалиста оториноларинголог |  | ДА | ДА"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "Prilog 1 tač. 7.4.2",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0-%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D0%B7%D0%B0-%D0%BE%D0%B1%D0%B5%D0%B7%D0%B1%D1%98%D0%B5%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0.pdf",
+        "quote": "2. | 6020260 | Катетер за инсулинску пумпу | Интерниста ендокринолог, педијатар ендокринолог |  | ДА | ДА"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "Prilog 1 tač. 7.4.10",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0-%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D0%B7%D0%B0-%D0%BE%D0%B1%D0%B5%D0%B7%D0%B1%D1%98%D0%B5%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0.pdf",
+        "quote": "10. | 6020283 | Сензор за очитавање континуираног мјерења нивоа глукозе у крви током 7 дана | Специјалиста педијатар ендокринолог |  | ДА | ДА"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "Prilog 1 tač. 7.6.8",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/04/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0-%D0%B8-%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83-%D0%B7%D0%B0-%D0%BE%D0%B1%D0%B5%D0%B7%D0%B1%D1%98%D0%B5%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0.pdf",
+        "quote": "8. | 6020285 | Сет медицинских средстава за обољеле од булозне епидермолизе | Доктор медицине специјалиста дерматовенеролог |  | ДА | ДА"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+        "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+        "article": "čl. 25 st. 2",
+        "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_uslovima_i_postupku_-_primjena_od_1.3.2025_compressed.pdf",
+        "quote": "Медицинска средства за респираторни систем прописују се и одобравају осигураном лицу према медицинској индикацији и условима из Листе."
+      }
+    ],
+    "explanation": "Candidate only, not formalized (lead 2 of documentation/leads/mh-462-medical-devices-list.md, weighed in MH-469). Who: the doctors who issue the Nalog for a device of group 7 ('друга медицинска средства', čl. 22 st. 1) and the Fund branch that certifies it (čl. 41 st. 1). Čl. 22 st. 2: the devices of st. 1 are prescribed to the insured person by the authorised doctor in the family medicine team on a specialist's proposal (MH-448 read this, in rejecting BIH-0155, as naming the level at which these devices are prescribed: the chosen primary-care doctor, family doctor or paediatrician, as against the devices of čl. 9–20 that a specialist prescribes directly). The List (Prilog 1, part of the rulebook under čl. 6 st. 1; čl. 6 st. 2 and 41 st. 2 make it state 'начин одобравања') agrees for most of group 7: in 7.1, 7.2, 7.4.1, 7.4.5–7.4.9, 7.5 and 7.6.1–7.6.7 only the column 'Изабр. др породичне мед./педијатар' of 'Надлежност за прописивање или одобравање мед. средства' is 'ДА'. In sixteen rows only the column 'Доктор специјалиста' is 'ДА' and the chosen doctor's is empty: 7.3.1–7.3.9 (inhalers, endotracheal cannulas, tracheostomy shields and filters, transtracheal catheter, oxygen concentrator; čl. 25), 7.4.2–7.4.4 (insulin pump catheter, reservoir, battery) and 7.4.10–7.4.11 (glucose sensors; čl. 26), and 7.6.8 (the epidermolysis bullosa set; čl. 28 st. 1 names it, its article cell is empty). The norms cite four of them; the others read alike. Witness: an adult with a permanent tracheostomy, registered with a family medicine team; an otorhinolaryngologist of a contracted institution finds the metal endotracheal cannula 6020214 indicated (7.3.3). Under čl. 22 st. 2 the family doctor prescribes it on the ORL's proposal; under the List the specialist prescribes it and the chosen doctor has no competence. The branch either certifies the family doctor's Nalog, against the List, or the specialist's, against čl. 22 st. 2. Both specialists may prescribe in general (čl. 33 st. 1 tač. 3), so the collision is only with čl. 22 st. 2, read as fixing who prescribes. Priority, for the certify batch: one act and rank, no clause on priority between the article and the List, so posterior does not apply. (1) Specialis: each row governs one device of group 7, a strict part of what čl. 22 st. 2 governs, as MH-458 held for the List row 6050001 against čl. 20 st. 2 (BIH-0154, rejected, `Bih0154.settled`); the expected result is a rejection with a `Settled` theorem for the rows. (2) Express reference: čl. 25 st. 2 (respiratory), čl. 26 st. 2 (diabetes) and čl. 28 st. 2 (other) say these devices 'прописују се и одобравају' according to the indications and 'условима из Листе', while čl. 22 st. 2 refers to the List for indications only; if 'условима' covers who prescribes, those articles, each narrower than čl. 22 st. 2, point to the List too. Doubts: whether the List's competence columns are rules of who may prescribe (as MH-458 read them) or a record of who approves; and that the rows, if specialis governs, leave čl. 22 st. 2 without effect for the whole of 7.3 (all nine rows), so for respiratory devices the 'level' rule MH-448 read into it never applies. Severity low: the specialist rows are the expensive, Fund-approved devices ('Рјешење Фонда' is 'ДА' in all of them but 7.3.6–7.3.7), where a specialist prescribing is the sensible rule. Text: čl. 22 and 25 as published in 14/25 (unchanged by 28/26); the List as 28/26 čl. 1 replaced it, for orders issued from 11. 4. 2026 (28/26 čl. 8 keeps the List of 14/25, not read, for earlier orders). Not an official consolidated text.",
+    "found_in": "MH-469",
+    "found_at": "2026-12-17"
   }
 ]
