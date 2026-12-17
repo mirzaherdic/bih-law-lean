@@ -1,0 +1,1 @@
+-- Fictional placeholder for a generated discovery module (never compiled; MH-506 fixture).

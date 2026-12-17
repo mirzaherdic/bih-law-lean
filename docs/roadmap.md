@@ -32,14 +32,18 @@ is the plan those sessions follow.
    2. *Extract norms <domain>*: `norms.jsonl` per act, every paragraph and list item linked to a norm or a review
       record (`python3 scripts/corpus/coverage.py`, `corpus/README.md` "Coverage by paragraph and list item").
    3. *Find candidates <domain>*: within each act, act vs its bylaws, act vs its
-      amendments, entity vs state where the state law binds. Candidates into `findings.json`.
+      amendments, entity vs state where the state law binds, by reading and with every technique that
+      applies (finite cases; thresholds, permissions, sets and shares; dead rules; impossible duties;
+      definitions; gaps; temporal scope; joint compliance), recorded in `documentation/screening/<issue>.json`
+      (`docs/method.md`, "Applicable analysis in every candidate search"). Candidates into `findings.json`.
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
       `candidate` with `lean` set), or rejected.
    5. *Cross-check: BIH-xxxx, …*: filed by each certify batch for the findings it proved (at most 5
       per issue, medium priority). A fresh session formalizes them again without opening the first
       modules, compares the two, and only then marks them `certified` (`docs/method.md`, "Cross-check").
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
-   (education, health, police, spatial planning), one canton per sweep.
+   (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
+   extraction and the same applicable-analysis record for each candidate search.
 6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-run the
    affected candidates; mark findings an amendment resolved as `rejected` ("resolved by …").
 
@@ -58,6 +62,9 @@ before the planned backlog):
   `python3 scripts/cross_check_issue.py BIH-xxxx …`), not blocked by anything;
 - the remainder of an issue that was too big for one session;
 - a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
+- a technique a candidate search recorded as `deferred` (`docs/method.md`, "Applicable analysis in every candidate
+  search"), unless an open issue already takes it (the Lexifina rollout issues take the bulk and retrospective
+  searches: MH-507 to MH-510); never one issue per act or provision.
 
 Rules:
 

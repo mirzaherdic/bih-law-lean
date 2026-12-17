@@ -1,0 +1,208 @@
+"""Tests and negative controls for applicable-analysis records (MH-506): python3 -m unittest discover -s scripts/screening
+
+The fixture tree (fixtures/tree) is a fictional act, findings and one record that passes; each test breaks one thing
+in a copy of it and expects the checker to say so. The repository's own records must pass too."""
+import copy
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import check  # noqa: E402
+
+TREE = HERE / "fixtures/tree"
+RECORD = "documentation/screening/mh-9001.json"
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.root = self.tmp / "tree"
+        shutil.copytree(TREE, self.root)
+        self.rec = json.loads((self.root / RECORD).read_text(encoding="utf8"))
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def errors(self, rec=None, stale=None):
+        if rec is not None:
+            (self.root / RECORD).write_text(json.dumps(rec, ensure_ascii=False), encoding="utf8")
+        return check.check_all(self.root, stale)
+
+    def fails(self, rec, *words):
+        errs = self.errors(rec)
+        self.assertTrue(errs, "expected a problem")
+        joined = "\n".join(errs)
+        for w in words:
+            self.assertIn(w, joined)
+        return errs
+
+    def entry(self, rec, tech, i=0):
+        return rec["techniques"][tech][i]
+
+
+class Passing(Base):
+    def test_repository_records_pass(self):
+        self.assertEqual(check.check_all(check.ROOT), [])
+
+    def test_fixture_passes(self):
+        self.assertEqual(self.errors(), [])
+
+    def test_every_technique_in_method_is_checked(self):
+        method = (check.ROOT / "docs/method.md").read_text(encoding="utf8")
+        for t in check.TECHNIQUES:
+            self.assertTrue(f"`{t}`" in method, f"docs/method.md does not name technique `{t}`")
+
+    def test_skeleton_must_be_filled(self):
+        sk = check.skeleton("MH-9001", ["fixture/zakon-o-primjeru"], root=self.root)
+        self.assertEqual(set(sk["techniques"]), set(check.TECHNIQUES))
+        self.fails(sk, "state `todo`")
+
+    def test_older_unlisted_finding_is_exempt(self):
+        # BIH-9102 was found before ENFORCED_FROM and has no record: no problem (fixture passes).
+        self.assertLess("2026-12-10", check.ENFORCED_FROM)
+
+
+class Completeness(Base):
+    def test_missing_technique(self):
+        rec = copy.deepcopy(self.rec)
+        del rec["techniques"]["joint_compliance"]
+        self.fails(rec, "technique `joint_compliance` is missing")
+
+    def test_unknown_state(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "gap")["state"] = "clean"
+        self.fails(rec, "state `clean`")
+
+    def test_note_required(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "finite_case")["note"] = ""
+        self.fails(rec, "`note`")
+
+    def test_unsupported_names_its_provisions(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "threshold_grid", 1)["provisions"] = []
+        self.fails(rec, "`provisions`")
+
+    def test_deferred_needs_an_issue(self):
+        rec = copy.deepcopy(self.rec)
+        del self.entry(rec, "gap")["issue"]
+        self.fails(rec, "deferred needs the `issue`")
+
+    def test_semantic_reading_is_never_skipped(self):
+        rec = copy.deepcopy(self.rec)
+        rec["techniques"]["semantic"] = [{"state": "not_applicable", "note": "tools found nothing"}]
+        self.fails(rec, "always applicable")
+
+    def test_file_name_matches_issue(self):
+        rec = copy.deepcopy(self.rec)
+        rec["issue"] = "MH-9009"
+        self.fails(rec, "name the file mh-9009.json")
+
+
+class Evidence(Base):
+    def test_grid_search_cites_its_artifact(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "threshold_grid")["evidence"] = []
+        self.fails(rec, "cites the artifact")
+
+    def test_definition_search_lists_the_command(self):
+        rec = copy.deepcopy(self.rec)
+        rec["techniques"]["definition_defect"] = [{"state": "searched_no_defect", "provisions": ["čl. 1"],
+                                                    "note": "read", "evidence": ["documentation/review/definitions.md"]}]
+        self.fails(rec, "scripts/corpus/definitions.py")
+        rec["techniques"]["definition_defect"][0]["command"] = ["python3 scripts/corpus/definitions.py corpus/fixture/zakon-o-primjeru"]
+        self.assertEqual(self.errors(rec), [])
+
+    def test_evidence_must_exist(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "threshold_grid")["evidence"].append("scripts/discovery/schedules/missing.json")
+        self.fails(rec, "does not exist")
+
+    def test_act_needs_norms(self):
+        rec = copy.deepcopy(self.rec)
+        rec["acts"][0]["dir"] = "fixture/nema"
+        self.fails(rec, "no norms.jsonl")
+
+
+class Findings(Base):
+    def test_lint_entries_stay_separate(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "semantic")["findings"].append("LINT-00001")
+        self.fails(rec, "lint entry")
+
+    def test_kind_must_match_technique(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "dead_rule", 1)["related"] = ["BIH-9101"]
+        self.fails(rec, "does not produce")
+
+    def test_new_finding_must_be_from_this_issue(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "semantic")["findings"].append("BIH-9102")
+        self.fails(rec, "list it under `related`")
+
+    def test_unknown_finding(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "semantic")["findings"].append("BIH-9999")
+        self.fails(rec, "not in findings/findings.json")
+
+    def test_found_lists_something(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "semantic")["findings"] = []
+        self.fails(rec, "`found` lists")
+
+    def test_only_found_lists_findings(self):
+        rec = copy.deepcopy(self.rec)
+        self.entry(rec, "impossible_duty")["related"] = ["BIH-9103"]
+        self.fails(rec, "only a `found` entry")
+
+    def test_joint_compliance_has_no_finding_kind(self):
+        rec = copy.deepcopy(self.rec)
+        rec["techniques"]["joint_compliance"] = [{"state": "found", "provisions": ["čl. 1"], "note": "x",
+                                                  "evidence": ["BihLaw/Discovery/Primjer.lean"], "related": ["BIH-9101"]}]
+        self.fails(rec, "no finding kind")
+
+    def test_new_finding_needs_its_issue_record(self):
+        rec = copy.deepcopy(self.rec)
+        rec["techniques"]["semantic"] = [{"state": "searched_no_defect", "provisions": ["čl. 1–2"], "note": "read"}]
+        self.fails(rec, "BIH-9101: found in MH-9001")
+
+    def test_record_missing_entirely(self):
+        (self.root / RECORD).unlink()
+        errs = self.errors()
+        self.assertTrue(any(e.startswith("BIH-9101") for e in errs))
+
+
+class Coverage(Base):
+    def test_stale_record_warns_only(self):
+        norms = self.root / "corpus/fixture/zakon-o-primjeru/norms.jsonl"
+        norms.write_text(norms.read_text(encoding="utf8").splitlines()[0] + "\n", encoding="utf8")
+        stale: list[str] = []
+        self.assertEqual(self.errors(stale=stale), [])
+        self.assertEqual(len(stale), 1)
+
+    def test_coverage_must_match_while_fresh(self):
+        rec = copy.deepcopy(self.rec)
+        rec["acts"][0]["coverage"]["paragraphs_unread"] = 1
+        rec["acts"][0]["coverage_note"] = "x"
+        self.fails(rec, "does not match coverage.py")
+
+    def test_unread_provisions_need_a_note(self):
+        norms = self.root / "corpus/fixture/zakon-o-primjeru/norms.jsonl"
+        norms.write_text("\n".join(norms.read_text(encoding="utf8").splitlines()[:2]) + "\n", encoding="utf8")
+        d = self.root / "corpus/fixture/zakon-o-primjeru"
+        rec = copy.deepcopy(self.rec)
+        rec["acts"][0]["fingerprint"] = check.fingerprint(d)
+        rec["acts"][0]["coverage"] = check.coverage_counts(d, self.root)
+        self.assertEqual(rec["acts"][0]["coverage"]["paragraphs_unread"], 1)
+        self.fails(rec, "coverage_note")
+        rec["acts"][0]["coverage_note"] = "čl. 2 not extracted; deferred to MH-9003"
+        self.assertEqual(self.errors(rec), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

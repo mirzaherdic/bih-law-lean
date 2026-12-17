@@ -36,9 +36,19 @@ The issue is one stage from `docs/roadmap.md`. For each kind:
   as `corpus/README.md` says and update `corpus/INDEX.md`. If a site blocks automated access or
   needs an account, record that in `corpus/SOURCES.md` and use another official source; never
   use paid databases.
-- **Extract norms**: read every article; write `norms.jsonl`. Quotes are verbatim.
-- **Find candidates**: compare norms whose situations can overlap (same addressee and action,
-  compatible conditions). Read definitions, scope and transitional articles first. Add
+- **Extract norms**: read every article; write `norms.jsonl`. Quotes are verbatim. Link every paragraph and
+  list item to a norm or a review record and run `python3 scripts/corpus/coverage.py --summary <act dirs>`
+  (`corpus/README.md`, "Coverage by paragraph and list item"); say in the PR what is left unread and why.
+- **Find candidates** (any issue that searches for candidates, also a canton or follow-up one, whatever its
+  body says): compare norms whose situations can overlap (same addressee and action, compatible conditions).
+  Read definitions, scope and transitional articles first. Then screen the acts for every technique of
+  `docs/method.md` "Applicable analysis in every candidate search": finite cases; thresholds, permissions, sets,
+  shares and exceptions (write evidence-linked schedules and run `python3 scripts/discovery/run.py --search`);
+  dead rules; impossible duties; definitions (`scripts/corpus/definitions.py`); gaps; temporal scope; joint
+  compliance. Write the record `documentation/screening/<issue-id-lower>.json`
+  (`python3 scripts/screening/check.py --new <ISSUE-ID> <act dirs>`), each technique `found`,
+  `searched_no_defect`, `not_applicable`, `unsupported` or `deferred` (with the issue that will do it), never
+  "no defect" for what was not searched. Reread each tool hit against the articles before adding it. Add
   `candidate` findings with all fields; drop pairs that are only FBiH/RS divergences.
 - **Certify**: for each candidate, formalize and prove it as a `GenuineConflict`
   (`BihLaw/Defeasible.lean`, `docs/method.md`), or set it to `rejected` with the reason (a
@@ -65,8 +75,12 @@ export PATH="$HOME/.elan/bin:$PATH"
 lake build
 python3 scripts/audit/run.py
 python3 scripts/check_findings.py
+python3 scripts/screening/check.py
 python3 scripts/render_report.py && python3 scripts/render_report.py --check
 ```
+
+`scripts/screening/check.py` checks the records are complete and their evidence exists; it does not search
+again, so a green check never stands in for running the tools.
 
 For ingest issues (and any issue that changes `articles.jsonl`), first run
 `python3 scripts/lint/run.py --issue <ISSUE-ID> <jurisdiction>/<act-slug> …` on the acts you ingested or changed,
@@ -104,7 +118,8 @@ An issue is `implemented` only when its PR is merged to `main`.
 The final message is only the JSON report the runner asked for:
 
 - `summary`: two or three plain sentences: what changed, and the numbers (acts ingested,
-  norms extracted, candidates added, findings certified or rejected).
+  norms extracted, candidates added, findings certified or rejected; for a candidate search, the techniques
+  searched, unsupported and deferred).
 - `pr_number`: the merged PR.
 - `assumptions_and_decisions`: legal-reading choices you made (e.g. "read čl. 12 with the 2018 amendment applied").
 - `not_verified`: anything you could not check against an official text.
