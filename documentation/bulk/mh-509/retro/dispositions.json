@@ -31,6 +31,38 @@
   "_note": "taken over by MH-531 (finite_case, threshold_grid, joint_compliance) and MH-532/MH-533 (the reading techniques) by domain"
  },
  "findings_reviewed": {
+  "BIH-0004": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0005": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0014": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0021": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
   "BIH-0022": {
    "checks": [
     "temporal_scope"
@@ -47,12 +79,364 @@
    "note": "rests on dates: The open priority question (does a later general amendment, CIII of 2004, displace an earlier special one, LXII and LXIII of 2002?) uses the right order of years. The finding stays a candidate on a question of method, not of dates. Checked: fbih/ustav-federacije-bosne-i-hercegovine meta.json notes (footnotes 45, 46, 71, 76 and the first footnote's list: LVIII–LXIII in 22/02, LXXXIV in 52/02, CIII–CIV in 20/04, CV in 33/04; CXXIII replaces čl. IV.C.6 st. 1–2); Bih0029CrossCheck.lean enacted 20040000 (CIII) and 20020000 (LXII).",
    "result": "confirmed"
   },
+  "BIH-0036": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0037": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0038": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0042": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0043": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0044": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0045": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0054": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0057": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0065": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0066": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0076": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0080": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0081": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "The rejection rests on the repeal of the rulebook 90/14 by 59/22 čl. 58 tač. b from the day 59/22 applies (three months after its entry into force, čl. 59); the rulebook's meta.json records the repeal in a note, not as `validity`, so no generated module exists and not_genuine_of_endsBefore was not applied; the prose reasoning matches the text read (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0090": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0091": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Lex posterior generalis against lex prior specialis: the ZoB 27/17 and the Zakon o Agenciji 75/17 are issues 27 and 75 of Službene novine FBiH of 2017, so the Agency law is the later one whatever the days; the days 20.4.2017 and 12.10.2017 the explanation gives are not recorded in corpus/ (no validity block); the conclusion needs only the order (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0092": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "As BIH-0091: the order 27/17 before 75/17 is certain from the gazette issues of 2017; the exact days are not recorded in corpus/; unchanged (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0093": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "As BIH-0091: the Zakon o Agenciji (75/17) is later than the ZoB (27/17), which is all the hypothetical lex posterior of the rejection needs; the exact days are not recorded in corpus/ (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0096": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0098": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0100": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Law (22/25, ukaz 25 March 2025, in force on the eighth day after publication) against a bylaw (90/17) both governing now; 'in force April 2025' is consistent with the corpus record (publication day not recorded), and the conflict does not rest on the day (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0109": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0115": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Already dated in Lean against the generated validity module of the RS Odluka o velikim izloženostima (103/26 groups published 2026-11-03; applies_from unknown, an OpenTerm); rechecked against meta.json: unchanged (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0118": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
   "BIH-0128": {
    "checks": [
     "temporal_scope"
    ],
    "issue": "MH-533",
    "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
+   "result": "confirmed"
+  },
+  "BIH-0145": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0148": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0149": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0153": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0156": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "The generated module of the Pravilnik 49/23 (BihLaw/Validity/Generated/RsPravilnikOUslovimaIPostupkuZaObezbjedjivanjeMedici4726ac43.lean) ends on 14 August 2024, the entry into force of 69/24 (published 6. 8. 2024, eighth day); the finding's 'before 69/24 entered into force (August 2024)' matches; unchanged (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0159": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0165": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0168": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0169": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0176": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "14/24 re-enacted čl. 33 st. 1 as a later general rule against the earlier special čl. 38 st. 1 and 49 of the same act; the rejection by specialis does not rest on dates; unchanged (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0179": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates checked: 57/22 published 16 June 2022, in force 24 June 2022; 62/25 published 18 July 2025, in force 26 July 2025 (meta.json); the rejection (one conduct honours both deadlines) does not rest on them. Its reading of 'ovog zakona' in the inserted čl. 226a (counted from 62/25) is the other reading of the new candidate BIH-0423, which says so (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0187": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0188": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0189": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0193": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0196": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0207": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "13/18 published 21 February 2018, in force on the eighth day (čl. 153), so 'najduže od dvije godine' ended in early March 2020, as the rejection says; unchanged (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0210": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates checked: 134/11 in force 1 January 2012 (čl. 185), 103/15 in force 1 January 2016 (meta.json); the rejection (meeting 60 days meets 90) stands. Its reading of 'ovog zakona' in the inserted čl. 179a (the amending law) is the other reading of the new candidate BIH-0426, which says so (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0211": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0214": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "The dates are conditions of the rules (periods of service 1973–1992, 1990–1992), not validity windows; unchanged (MH-532).",
    "result": "confirmed"
   },
   "BIH-0216": {
@@ -213,6 +597,22 @@
    ],
    "issue": "MH-533",
    "note": "does not rest on dates: Rejected by specialis within one consolidated act; posterior expressly not used. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion (14 Oct 2001 matches čl. 211).",
+   "result": "confirmed"
+  },
+  "BIH-0256": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0257": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0258": {
@@ -635,32 +1035,32 @@
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Bylaw against laws: genuine by rank. Not temporal. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion.",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0318": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Bylaw against law: genuine by rank. Both texts are current. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion; čl. 102 st. 4 as replaced by 55/23 matches the edit list (55/23 čl. 26).",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0319": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Bylaw against law: genuine by rank. enacted 20190330 is correct but carries nothing. Side observation: the rulebook's meta.json says law čl. 108 was 'amended by 55/23 and 59/26', but the law's edit list has no edit to čl. 108, which agrees with the finding's 'unchanged since 41/18'. The meta note is what is inconsistent, not the finding. Checked: Bih0319.lean enacted 20190330 against rulebook 24/19 meta.json (published 22 Mar 2019, eighth day per čl. 25, so 30 Mar 2019); law čl. 108 against the edit list.",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0320": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Bylaw against law: genuine by rank. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion.",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0321": {
@@ -931,16 +1331,16 @@
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Rejected by the express clauses of Zakon o radu čl. 1 st. 1 and čl. 2 st. 2. Posterior is only said to agree; '81/22 in force September 2022 against čl. 39 as in 1/16' checks out. Checked: Auxiliary posterior claim: meta.json of rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju (81/22 of 25 Aug 2022, in force on the eighth day, čl. 207, i.e. 2 Sep 2022) and rs/zakon-o-radu (1/16 of 12 Jan 2016); scripts/corpus/amendments/rs-zakon-o-radu.json and rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json show no edit to Zakon o radu čl. 1, 2, 39 or to education law čl. 37, 125.",
+   "issue": "MH-532",
+   "note": "Lex specialis and posterior agree (81/22, September 2022, against the RS Zakon o radu 1/16); the express clause decides it anyway; unchanged (MH-532).",
    "result": "confirmed"
   },
   "BIH-0357": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Settled by the express clause of Zakon o radu čl. 2 st. 2. Posterior only agrees, and its dates are right. Checked: Auxiliary posterior claim: as for BIH-0356 (81/22 in force 2 Sep 2022; no edit to Zakon o radu čl. 2, 175 or education law čl. 134 in the edit lists).",
+   "issue": "MH-532",
+   "note": "As BIH-0356 (81/22 later and special; the express clause of the Zakon o radu decides); unchanged (MH-532).",
    "result": "confirmed"
   },
   "BIH-0358": {
@@ -995,24 +1395,24 @@
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0382": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0383": {
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0384": {
@@ -1021,6 +1421,38 @@
    ],
    "issue": "MH-533",
    "note": "rests on dates: The conflict needs both norms to govern at the witness's date (an election in 2027, after 10 Aug 2023; a candidate outside čl. 138 st. 2). enacted 20230810 equals the generated in-force date; the module does not import the generated validity module and states the date by hand. The witness arithmetic (about two of six years served on 10 Aug 2023) holds. Checked: Rulebook meta.json validity and BihLaw/Validity/Generated/RsPravilnikOUslovimaZaIzborUNaucnoNastavnaUmjetnickoNastavna.lean (published 2023-08-02, inForce and appliesFrom 2023-08-10; the 53/24 group covers čl. 29, 30 st. 1, 34, 36 st. 3 only); čl. 40–41; Bih0384.lean enacted 20230810; law čl. 138 st. 2–3 (articles.jsonl); 107/24 edits (none to čl. 80, 88, 138); 67/20 published 10 Jul 2020.",
+   "result": "confirmed"
+  },
+  "BIH-0386": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0387": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0388": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0389": {
+   "checks": [
+    "temporal_scope"
+   ],
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0390": {
@@ -1067,8 +1499,8 @@
    "checks": [
     "temporal_scope"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
+   "issue": "MH-532",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
   "BIH-0397": {
@@ -1153,15 +1585,30 @@
     "pensions",
     "health"
    ],
-   "issue": "MH-532",
+   "issue": "MH-541",
    "techniques": [
-    "semantic",
+    "semantic"
+   ],
+   "what": "bulk continuation 5 (rest of MH-532): the ordinary reading of the 36 acts without findings that MH-532 did not read (23 were read whole in MH-532)"
+  },
+  {
+   "domains": [
+    "procurement",
+    "labour",
+    "administrative-procedure",
+    "taxes",
+    "banking",
+    "pensions",
+    "health"
+   ],
+   "issue": null,
+   "techniques": [
     "dead_rule",
     "impossible_duty",
     "gap",
     "temporal_scope"
    ],
-   "what": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
+   "what": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
   },
   {
    "domains": [
@@ -1226,6 +1673,7 @@
   ],
   "confirmations": [
    "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading",
+   "MH-532: the 64 findings of these domains whose reasoning turns on dates or a later text rechecked against meta.json validity and the generated modules: none changes (findings_reviewed); BIH-0179 and BIH-0210 read 'ovog zakona' in inserted articles as the amending act, the counter-reading of BIH-0423 and BIH-0426",
    "temporal_scope: the 137 findings of education, property, internal affairs, spatial planning, constitutions, elections and other whose reasoning mentions posterior, repeal or ceasing to apply rechecked (MH-533): 118 do not rest on dates; the 19 that do (BIH-0029, 0240, 0245, 0247, 0253, 0284, 0286, 0327, 0353, 0360, 0375, 0384, 0391, 0395, 0407, 0409, 0410, 0416, 0418) agree with meta.json, the acts' final articles, the edit lists, the generated validity modules (BIH-0327, 0384) and their Lean enacted dates"
   ],
   "duplicates": [
@@ -1234,6 +1682,7 @@
   "new_candidates": [
    "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
    "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534",
+   "MH-532: BIH-0421 to BIH-0430 (impossible_duty: time limits 'od dana stupanja na snagu ovog zakona' in text amending acts inserted, read in the act already past when the duty arose: RS Zakon o radu čl. 271a, 271g; RS Zakon o zdravstvenoj zaštiti čl. 147a, 223a; Županija Posavska Zakon o zdravstvenoj zaštiti čl. 133a; RS ZPIO čl. 179a; RS Zakon o koncesijama čl. 30b; RS Zakon o bankama čl. 291a; FBiH Zakon o zdravstvenom osiguranju čl. 35 st. 2; FBiH Zakon o radu čl. 20a) and BIH-0431, BIH-0432 (dead_rule: appeals against 'rješenje iz stava 8.' and 'iz stava 3.' after 67/26 renumbered the paragraphs of the RS Zakon o obaveznom zdravstvenom osiguranju čl. 44 and 64); certify batch MH-542 (five), the rest to the next batch",
    "MH-533 reading: BIH-0440 and BIH-0443 to BIH-0447 (impossible duties, the BIH-0409 shape: a period 'od dana stupanja na snagu ovog zakona' in text an amending act wrote into the FBiH Zakon o prostornom planiranju čl. 116a, RS Zakon o osnovnom vaspitanju čl. 201a, Zakon o srednjem obrazovanju čl. 173b, Zakon o premjeru i katastru čl. 179v, Zakon o stvarnim pravima čl. 348a, Zakon o vanparničnom postupku čl. 155), BIH-0441 and BIH-0442 (dead rules, the BIH-0407 shape: FBiH Zakon o prostornom planiranju čl. 56 st. 4, RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5); certify batches MH-544, MH-545; 34 further leads to MH-543"
   ]
  },
@@ -1243,6 +1692,7 @@
   "definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over",
   "amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)",
   "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)",
+  "MH-532 (reading techniques, 7 domains, wall clock 2026-12-17 07:52-08:35 UTC, one session): reading_leads.py over the 128 acts (7 771 articles) 40 s, listing 116 domain clauses, 577 transitional and final provisions, 289 dated provisions, 140 time limits counted from an entry into force (42 in amended text), 42 exclusive-'i' and 104 moved-reference leads; reading the leads, checking each amended time limit against the edit list and the dates, and writing the 12 candidates took about 20 minutes (about 380 acts or 3 000 lead provisions an hour for the scripted screen, not a reading of whole acts); the 64 findings' dates about 5 minutes; 23 small acts (about 250 articles) read whole in about 10 minutes (about 1 500 articles an hour, small bylaws against their law); definitions.py rerun on the 128 acts 4 s; record, ledger and checkpoint generated by script",
   "MH-533 reading: 98 acts, 8 761 articles; reading_screen.py over the 100 acts 4 s (1 928 leads: 85 domain, 1 190 transitional, 221 deadlines, 217 exclusive, 215 amended references); the leads and the whole text of 23 acts read by six parallel readers in 10–17 minutes each (about 25 minutes wall-clock, i.e. about 230 acts or 4 600 lead provisions per hour), 42 raw candidates, 8 reread and recorded in about 50 minutes; temporal recheck of 137 findings: 63 settled by a script screen, 74 read in 10 minutes by one reader; definitions.py rerun over the 100 acts 4 s"
  ],
  "unextracted": {
