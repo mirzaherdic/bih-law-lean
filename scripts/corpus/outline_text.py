@@ -265,7 +265,14 @@ def group_lines(items: list[dict]) -> list[list[dict]]:
     return [sorted(line, key=lambda d: d["x0"]) for line in lines]
 
 
-def line_text(line: list[dict], table: dict, flags: list[str]) -> str:
+def line_text(line: list[dict], table: dict, flags: list[str], fallback_xheight: "float | None" = None,
+              one_letter_words: bool = False) -> str:
+    """The line's text. fallback_xheight: the x-height (points) for a line that holds no x-height letter ('а', 'е'), used
+    before the estimate from the size of its text glyphs (a short cell of a table, 'ДА', 'до 21 дан'; the caller measures
+    it on the other lines of the same size, MH-473). one_letter_words: a glyph with a wide gap (no text space) on both
+    sides and a narrow one beyond each is a word of one letter, so both gaps are word spaces ('медицине и рехабилитације'
+    in a line of 49/23's List whose text layer has no space at all, MH-473); without it two wide gaps in a row read as a
+    letter-spaced word and stay closed."""
     chars = []
     for d in line:
         if d["kind"] == "o":
@@ -277,7 +284,8 @@ def line_text(line: list[dict], table: dict, flags: list[str]) -> str:
     base = statistics.median(bases) if bases else (statistics.median(tbases) if tbases else None)
     xh = [d["y1"] - base for d in line if d["kind"] == "o" and d["row"].get("xheight")] if base is not None else []
     sizes = [d["size"] for d in line if d["kind"] == "t"]
-    xheight = statistics.median(xh) if xh else (0.46 * statistics.median(sizes) if sizes else None)
+    xheight = (statistics.median(xh) if xh else fallback_xheight if fallback_xheight is not None
+               else 0.46 * statistics.median(sizes) if sizes else None)
     # word spaces: the text layer's spaces, checked against the gaps between the glyphs they stand between
     visible = [d for d in line if not (d["kind"] == "t" and d["ch"] == " ")]
     gaps = [b["x0"] - a["x1"] for a, b in zip(visible, visible[1:])]
@@ -311,7 +319,9 @@ def line_text(line: list[dict], table: dict, flags: list[str]) -> str:
         if space and gaps[i] < PHANTOM_GAP:
             flags.append(f"space dropped between {a['ch']!r} and {b['ch']!r} (glyphs {gaps[i]:.2f} pt apart)")
             space = False
-        elif not space and gaps[i] > SPACE_GAP and narrow(i - 1) and narrow(i + 1):
+        elif not space and gaps[i] > SPACE_GAP and (narrow(i - 1) and narrow(i + 1) or one_letter_words and (
+                (narrow(i - 1) and not narrow(i + 1) and narrow(i + 2))
+                or (not narrow(i - 1) and narrow(i - 2) and narrow(i + 1)))):
             flags.append(f"space added between {a['ch']!r} and {b['ch']!r} (glyphs {gaps[i]:.2f} pt apart)")
             space = True
         after[id(a)] = space

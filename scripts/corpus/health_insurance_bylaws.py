@@ -45,8 +45,9 @@ points I.–XX.: roman_points_as_articles stores point I as čl. I, and PACKAGE_
 Forms and lists printed after an act's last article (prilozi, obrasci) are not ingested; each act's notes say so. The
 exceptions: Прилог 1 of the RS rulebook on medical devices, the List of devices (MH-456), and Прилог 1 and 2 of the RS
 rulebook on medical rehabilitation, the List of diseases and the proposal form, in the 53/26 version and as first
-published in 69/24 (MH-467): act["annex"] appends them after the build (rs_medical_devices_list.py,
-rs_rehabilitation_annexes.py). --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
+published in 69/24 (MH-467), and the same two annexes of its predecessor 49/23, read glyph by glyph (MH-473):
+act["annex"] appends them after the build (rs_medical_devices_list.py, rs_rehabilitation_annexes.py,
+rs_rehabilitation_annexes_49_23.py). --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
 import argparse
 import json
@@ -393,8 +394,8 @@ REHAB_49_23_START = "На основу члана 43. став 7. и члана 
 
 def rehab_49_23_lines(raw: bytes) -> list[str]:
     """Pages 1-5 of issue 49/23, read glyph by glyph; on page 5 the list of Прилог 1 begins across both columns under
-    the signature (y < 350), so the reading stops there (the annexes run on to page 15 and are not read, MH-473). The act's text (from its enacting sentence) must hold no glyph the
-    table does not know."""
+    the signature (y < 350), so the reading stops there (the annexes run on to page 15: rehabilitation_annexes_49_23,
+    MH-473). The act's text (from its enacting sentence) must hold no glyph the table does not know."""
     import outline_text
     report: list[str] = []
     lines = outline_text.checked_lines(raw, REHAB_49_23_TABLE, range(1, 6), None, report, {5: 350.0})
@@ -602,6 +603,7 @@ ACTS = [
         "start": REHAB_49_23_START,
         "end": "Број: 02/002-1883-4/23",
         "reader": rehab_49_23_lines,
+        "annex": lambda act: rehabilitation_annexes_49_23(act),
         "consolidated": True,
         "corrections": [("стручномедицинских", "стручно-медицинских",
                          "a compound hyphenated at a line end, which outline_text.py joins as a broken word; the act "
@@ -656,7 +658,8 @@ ACTS = [
             "rs-pravilnik-o-medicinskoj-rehabilitaciji-49-23.json: the issue is set in the same font as 71/23, so the "
             "shapes of the 71/23 table (MH-414) are taken over, and the 11 shapes of the act's pages it lacks (the title "
             "letters, the large 'Ђ' and 'Х', the bold 'И' of the signature) were labelled from renderings. On the PDF's "
-            "page 5 the list of Прилог 1 starts across both columns under the signature; the reading stops there (below y = 350). "
+            "page 5 the list of Прилог 1 starts across both columns under the signature; the act's reading stops there "
+            "(below y = 350). "
             "Checks: every Cyrillic word of the act occurs elsewhere in corpus/ or in the Fund's draft of March 2023 "
             "(" + REHAB_49_23_DRAFT + ", a PDF with a text layer, 'ПРИЈЕДЛОГ'); compared word by word with that draft, "
             "the 258 differences are the changes between draft and adopted text (punctuation of the lists, 'Када' → "
@@ -666,18 +669,13 @@ ACTS = [
             "(outline_text.py reports each): a space the text layer puts inside 'здравственој' (čl. 6 st. 3, glyphs "
             "0.12 pt apart) is dropped, and the space it lacks in 'регистровано у' (čl. 8 st. 9, a gap of 4.08 pt) "
             "is added.",
-            "The annexes (Прилог 1, the list of diseases, conditions and consequences of injury; Прилог 2, the proposal "
-            "form) are not ingested. They are complete in the Fund's copy (MH-467; earlier notes said Прилог 1 was cut "
-            "off, but only the reading stops on page 5): Прилог 1 runs from under the signature on the PDF's page 5 to "
-            "page 15 (gazette pp. 8–18), Прилог 2 is on page 15 (gazette p. 18), before the next act of the issue. As in "
-            "the act, their ICD codes, Latin names, digits and punctuation are text and every Cyrillic letter is an "
-            "outline, here at the table's smaller size, whose shapes the glyph table lacks; reading them is MH-473. The "
-            "codes of the text layer, in its order, show the List of 49/23 with the diagnoses of the List of 69/24 "
-            "(Prilog 1 (69/24) in corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-"
-            "rehabilitacije) in the same order, but for M91 (Остеохондроза кука), which only 69/24 has, and G81, G82: "
-            "49/23 prints 'G81 G82 G83' after I60–I63 and G82 again after T09, where 69/24 has the rows 'I60 I61 I63 "
-            "G81 G83', 'G82' (Paraplegia et tetraplegia) and 'G81 G82' (hemiplegia of children up to 18). What the "
-            "Cyrillic columns say (proposer, documentation, time limits, prior approval, duration) is not read.",
+            "Прилог 1, the List of diseases, conditions and consequences of injury for which medical rehabilitation is "
+            "provided (Листа болести, стања и посљедица повреда за које се обезбјеђује медицинска рехабилитација, čl. 4 "
+            "st. 1), and Прилог 2, the proposal form (čl. 7 st. 1), are the entries 'Prilog 1' and 'Prilog 2' after the "
+            "articles (MH-473). They are complete in the Fund's copy: Прилог 1 runs from under the signature on the PDF's "
+            "page 5 to page 15 (gazette pp. 8–18), Прилог 2 is on page 15 (gazette p. 18), before the next act of the "
+            "issue. As in the act, their ICD codes, Latin names, digits and punctuation are text and every Cyrillic letter "
+            "is an outline; they are read glyph by glyph by scripts/corpus/rs_rehabilitation_annexes_49_23.py (below).",
             "Amendments: the act lists of Službeni glasnik Republike Srpske 2023–2024 (gazette_toc.py --gazette rs --match "
             "'MEDICINSKE REHABILITAC', read 2026-12-17, MH-447; 229 issues; 2024/074 and 104, after 69/24, list no act "
             "and were not conclusive) list 49/23 and 69/24 and no act amending 49/23. The act list names "
@@ -1289,6 +1287,79 @@ def rehabilitation_annexes(act: dict) -> None:
         "a search for the Latin code misses them.")
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(f"{base.relative_to(lb.ROOT)}: Prilog 1 with {rows_new} rows (53/26), {rows_old} rows (69/24); Prilog 2 twice")
+
+
+def rehabilitation_annexes_49_23(act: dict) -> None:
+    """Appends Прилог 1 and 2 of the RS rulebook on medical rehabilitation 49/23, read glyph by glyph from the issue
+    saved to raw/source.pdf, as "Prilog 1" and "Prilog 2" (rs_rehabilitation_annexes_49_23.py, MH-473)."""
+    import rs_rehabilitation_annexes_49_23 as annexes  # noqa: PLC0415
+    base = lb.folder(act)
+    raw = (base / "raw" / "source.pdf").read_bytes()
+    entries = annexes.entries(raw)
+    cyrillic = annexes.check_codes(raw, entries[0]["paragraphs"])
+    with (base / "articles.jsonl").open("a", encoding="utf8") as f:
+        for entry in entries:
+            f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    body = entries[0]["paragraphs"][1:]
+    rows = [p for p in body if " | " in p]
+    codes = sum(len(p.split(" | ")[0].replace("L 4", "L4").split()) for p in rows)
+    flags = "; ".join(f.replace("page ", "p. ") for f in annexes.FLAGS)
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["notes"].append(
+        "Prilog 1 read by scripts/corpus/rs_rehabilitation_annexes_49_23.py: the List's cells come from the table rules, "
+        "which the PDF strokes ('S'), while the glyphs are filled paths, so only stroked segments count as rules; each "
+        "glyph (outline or text) belongs to the cell whose rules enclose its middle, and each cell is read by "
+        "outline_text.py with the glyph table of this file (letter case from the height above the baseline; a cell line "
+        "with no 'а' or 'е' takes the median x-height of the List's lines). The layout follows the List of 69/24 "
+        "(corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije, 'Prilog 1 (69/24)'): "
+        "the header (one level here: Шифра дијагнозе (МКБ), Назив дијагнозе болести, стања и повреде, Медицинску "
+        "рехабилитацију предлаже (…), Медицинска документација, Рокови за коришћење медицинске рехабилитације, "
+        f"Трајање), then {len(body) - len(rows)} group titles and {len(rows)} rows of 6 cells joined by ' | ' "
+        f"({codes} codes). The List of 49/23 has no columns of its own for prior approval and for the renewal: what it "
+        "says on them is written in the documentation and time-limit cells ('*прва рехабилитација – …', '*обнова "
+        "рехабилитације – …', '… – доношење рјешења Фонда на основу приједлога Комисије стручно-медицинских "
+        "консултаната'). Within a cell its lines are joined by a space and line-end hyphens before a lower-case letter "
+        f"undone ({len([j for j in annexes.JOINS if not j[2]])}, each a syllable break; listed by "
+        "'rs_rehabilitation_annexes_49_23.py FILE joins'), but in 'стручно-медицинских', whose hyphen is kept "
+        f"({len([j for j in annexes.JOINS if j[2]])} times, as the act writes it). A row a page break cuts is one row "
+        f"({'; '.join(annexes.CUT)}). In the rows {'; '.join(annexes.SPLIT)} the code and name cells span two rule rows "
+        "of the right-hand columns (the first rehabilitation, then 'Једна рехабилитација годишње' for 14 days): each is "
+        "one row, the cells of the two rule rows joined in order ('Једна рехабилитација након ампутације Једна "
+        "рехабилитација годишње | до 28 дана до 14 дана'). In those rows the name cell prints, under the name and at the "
+        "height of the second rule row, 'изабрани доктор медицине специјалиста породичне медицине'; kept in the name "
+        "cell, where it is printed. The title '1.1. Т У М О Р И' is printed letter-spaced and written without the "
+        f"spaces. What the glyph reader reported: {flags} (the spaces added are in a line of the documentation cell of "
+        "the row M50.0 … on p. 12, 'цине и рехабилитације са ис-', whose text layer has no word space at all: its spaces come from the gaps, 'медицине и рехабилитације' with the "
+        "one-letter word read as a word, outline_text.line_text one_letter_words).")
+    meta["notes"].append(
+        "Prilog 1 checked (MH-473): every diagnosis code of the text layer on the List's part of the pages (read by "
+        "pdf_text.py, independently of the glyph reader) is in the code column once and in the same order; the codes "
+        f"{', '.join(cyrillic)} are written with a Cyrillic first letter (an outline, so only their digits are in the "
+        "text layer; the List of 69/24 writes them so too); 'L 40' and 'L 41' are printed with a space (the text "
+        "layer's; 69/24: 'L40', 'L41'). Every glyph of each cell is in the entry once (hyphens undone and spaces aside). "
+        "The Cyrillic words occur elsewhere in corpus/ (the List of 69/24 among them) but for 'цереберална' (G11.1; "
+        "69/24 and the draft: 'церебеларна'), 'Псоријазни', 'алкохоличара', 'дијабетичара', 'искључују', "
+        "'егзацербације', 'фемура', 'хумеруса' and '(ре)хабилитација', each checked on a rendering "
+        "(render_outlines.py --text, scale 6–8), and words with a Latin letter of the same shape in the text layer "
+        "(kept as published: 'ЗA' of the title, as in 69/24; '*Oбнова', 'Oстеохондроза', 'aстма', 'данa', "
+        "'опструкцијa', 'рехабилитацијe', 'Сљедећe'). Compared word by word with the Fund's draft of March 2023 "
+        "(https://web.archive.org/web/20230505id_/https://www.zdravstvo-srpske.org/files/dokumenti/Prilog1-Lista-"
+        "bolesti-stanja-i-posljedica-povreda-za-koje-se-obezb-med-rehabilitacija.pdf, a PDF with a text layer): the "
+        "differences are changes between draft and adopted text, each consistent ('кориштења' → 'коришћења', "
+        "'проведеном' → 'спроведеном', 'Barthel index' → 'BARTEL индекс', the draft's typing errors 'специјалсита', "
+        "'сисиема', 'сатусом', 'фунцкионалног' corrected, a few cells in another order); the draft's 'Доплер' is "
+        "'доплер' here, checked on a rendering; no reading error was found.")
+    meta["notes"].append(
+        "Prilog 2, the proposal form, read the same way from page 15, from the line after 'ПРИЛОГ 2' to the next act of "
+        "the issue (Правилник о условима и поступку за обезбјеђивање медицинских средстава, whose first line is "
+        "checked): its lines are set over the whole page width; the title lines ('П Р И Ј Е Д Л О Г', printed "
+        "letter-spaced, and 'ЗА ОБЕЗБЈЕЂИВАЊЕ МЕДИЦИНСКЕ РЕХАБИЛИТАЦИЈЕ') are the heading, every other printed line is "
+        "a paragraph as printed (the blanks '____' are text and kept; a label wrapped over two lines joined). It is the "
+        "form of 69/24 as first published ('Prilog 2 (69/24)' there) but for the length of the blanks and spacing "
+        "around them; compared with the Fund's draft (…/Prilog2-Prijedlog-za-obezbjedjivanje-med-rehabilitacije.pdf, "
+        "capture 2023-05-05) it differs only in 'провођење' → 'спровођење' (twice).")
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    print(f"{base.relative_to(lb.ROOT)}: Prilog 1 with {len(rows)} rows, Prilog 2")
 
 
 def medical_devices_list(act: dict, file: str) -> None:
