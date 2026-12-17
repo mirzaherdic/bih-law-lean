@@ -54,6 +54,16 @@ DESCENDERS = set("руфдцџјщРУФДЦЏЈ")
 # SPACE_GAP with no space is a word space unless its neighbours are as wide (a letter-spaced word, 'д о н о с и').
 PHANTOM_GAP = 1.0
 SPACE_GAP = 1.45
+# A line with no text glyph at all (106/23: a scan traced to paths, no text layer; MH-461) has no text spaces, so every
+# word space comes from the gaps. Measured on 106/23 (pages 1-5, page scale cm 0.75 with y flipped, body text 9 pt)
+# against the hand transcription: gaps inside words at most 1.5 pt, word spaces from 1.6 pt; after '1' (its outline
+# is narrow inside its advance) gaps inside numbers reach 1.7 pt; before 'ј' (its hook reaches under the letter before)
+# gaps inside words are at most 0.4 pt, word spaces from 1.2 pt. A run of three or more one-glyph words is a
+# letter-spaced word ('д о н о с и', 'П Р А В И Л Н И К') and is closed up.
+TEXTLESS_SPACE_GAP = 1.55
+TEXTLESS_GAP_AFTER = {"1": 1.9}
+TEXTLESS_GAP_BEFORE = {"ј": 0.8}
+LETTER_SPACED_RUN = 3
 
 
 def mult(m, n):
@@ -129,9 +139,10 @@ def shape_key(path) -> str:
 
 
 def fonts(page) -> dict:
-    """font resource name → (widths by CID, ToUnicode by CID)."""
+    """font resource name → (widths by CID, ToUnicode by CID); none for a page with no /Font resource (a scan traced
+    to paths, 106/23: every glyph is an outline, MH-461)."""
     out = {}
-    for name, f in page["/Resources"]["/Font"].items():
+    for name, f in page["/Resources"].get("/Font", {}).items():
         f = f.get_object()
         widths: dict[int, float] = {}
         if "/DescendantFonts" in f:
@@ -169,8 +180,10 @@ def page_glyphs(page) -> list[dict]:
     for ctm, path in outlines:
         x0, y0, x1, y1 = bbox(path)
         (ax, ay), (bx, by) = apply(ctm, x0, y0), apply(ctm, x1, y1)
+        sx, sy = (float(v) for v in NUM.findall(path[0])[:2])
         items.append({"kind": "o", "key": shape_key(path), "x0": min(ax, bx), "x1": max(ax, bx),
-                      "y0": min(ay, by), "y1": max(ay, by)})
+                      "y0": min(ay, by), "y1": max(ay, by),
+                      "start": ((sx - x0) / ((x1 - x0) or 1), (sy - y0) / ((y1 - y0) or 1))})
     info = fonts(page)
     for font, size, tm, ctm, s in texts:
         widths, uni = info[font]
@@ -201,6 +214,16 @@ def load_table(path: Path) -> dict:
     return {r["key"]: r for r in rows}
 
 
+def turned(row: dict, start: tuple) -> str:
+    """The row's character, or for a shape whose 180° turn has the same key ('(' and ')', '“' and '”' in 106/23,
+    MH-461) the one row["start"] = {"axis": "x" or "y", "low": char, "high": char} gives by where the path starts in its
+    own box (below or above half along the axis, in the outline's coordinates)."""
+    if "start" not in row:
+        return row["char"]
+    rule = row["start"]
+    return rule["high"] if start[0 if rule["axis"] == "x" else 1] > 0.5 else rule["low"]
+
+
 def group_lines(items: list[dict]) -> list[list[dict]]:
     def centre(d):
         return d["base"] + 0.3 * d["size"] if d["kind"] == "t" and d["ch"] == " " else (d["y0"] + d["y1"]) / 2
@@ -222,7 +245,7 @@ def line_text(line: list[dict], table: dict, flags: list[str]) -> str:
     for d in line:
         if d["kind"] == "o":
             row = table.get(d["key"])
-            d["ch"] = row["char"] if row else UNKNOWN
+            d["ch"] = turned(row, d["start"]) if row else UNKNOWN
             d["row"] = row or {}
     bases = [d["y0"] for d in line if d["kind"] == "o" and d["ch"] not in DESCENDERS and d["ch"] != UNKNOWN]
     tbases = [d["base"] for d in line if d["kind"] == "t"]
@@ -239,7 +262,26 @@ def line_text(line: list[dict], table: dict, flags: list[str]) -> str:
     def narrow(j):   # a neighbouring gap inside a word (no text space, glyphs close)
         return j < 0 or j >= len(gaps) or spaced[j] or gaps[j] < SPACE_GAP
     after = {}
-    for i, (a, b) in enumerate(zip(visible, visible[1:])):
+    textless = not any(d["kind"] == "t" for d in line)
+    if textless and visible:   # no text layer: the gaps alone decide (MH-461)
+        wide = [g > TEXTLESS_GAP_BEFORE.get(b["ch"], TEXTLESS_GAP_AFTER.get(a["ch"], TEXTLESS_SPACE_GAP))
+                for g, a, b in zip(gaps, visible, visible[1:])]
+        starts = [0] + [i + 1 for i, w in enumerate(wide) if w]   # the first glyph of each word
+        lengths = [b - a for a, b in zip(starts, starts[1:] + [len(visible)])]
+        k = 0
+        while k < len(lengths):
+            j = k
+            while j < len(lengths) and lengths[j] == 1:
+                j += 1
+            if j - k >= LETTER_SPACED_RUN:
+                word = "".join(visible[starts[n]]["ch"] for n in range(k, j))
+                flags.append(f"letter-spaced word closed up: {word!r}")
+                for n in range(k, j - 1):
+                    wide[starts[n]] = False
+            k = max(j, k + 1)
+        for i, a in enumerate(visible[:-1]):
+            after[id(a)] = wide[i]
+    for i, (a, b) in enumerate(zip(visible, visible[1:]) if not textless else ()):
         space = spaced[i]
         if space and gaps[i] < PHANTOM_GAP:
             flags.append(f"space dropped between {a['ch']!r} and {b['ch']!r} (glyphs {gaps[i]:.2f} pt apart)")
