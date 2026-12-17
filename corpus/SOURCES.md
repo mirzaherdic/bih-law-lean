@@ -549,7 +549,7 @@ medical devices and rehabilitation, treatment outside RS).
 | rs | Правилник о поступку утврђивања привремене спријечености за рад (Fund's Management Board; čl. 76 st. 5) | 82/26 (it repealed 15/26) | Fund's gazette pages | **Ingested** (25) |
 | rs | Правилник о поступку обављања контроле извршавања закључених уговора и поступку заштите права осигураних лица (Minister; čl. 47 st. 4) | 58/24 | Fund's gazette pages | **Ingested** (15) |
 | rs | Правилник о условима и поступку за обезбјеђивање медицинских средстава (Fund's Management Board; čl. 44 st. 12) | 14/25, 20/25 (correction of a form), 28/26 | Fund's gazette pages | **Ingested** (58), 28/26 applied (6 edits); the list and price list of devices not ingested |
-| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације (Fund's Management Board; čl. 43 st. 7) | 69/24, 53/26 | Fund's gazette pages | **Ingested** (20), 53/26 applied (7 edits) |
+| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације (Fund's Management Board; čl. 43 st. 7) | 69/24, 53/26 | Fund's gazette pages | **Ingested** (20), 53/26 applied (7 edits); Прилог 1–2 in the 53/26 version and as first published in 69/24 (MH-467) |
 | rs | Правилник о поступку одобравања лијечења изван Републике Српске и начину остваривања здравствене заштите у иностранству | 106/23 (act lists 2024–2026: no amendment) | Fund's PDF `2025/12/2023-106_Pravilnik.pdf`: 17 scanned pages, no text layer | **Ingested in MH-425** (transcribed by hand; see MH-416 below) |
 | rs | Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице | 48/23, 72/23, 11/24, 52/25, 102/25 | Fund's PDFs: 48/23 and 72/23 have a text layer whose Cyrillic is not decoded (neither `pdf_text.py` nor `font_cmap.py` reads it); 11/24, 52/25, 102/25 read | Not ingested; see MH-395 below |
 | rs | Упутство о садржају медицинске и финансијске документације за поврат исплаћене накнаде плате и новчане накнаде; Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања; Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова | 15/26, 82/26; 48/24; 44/23, 98/26 | Fund's gazette pages | MH-395 below: the instruction and 48/24 ingested; 44/23 not readable |
@@ -654,9 +654,22 @@ whole issue, 15 pages; the live URL answers 404). The Fund printed it with 'Micr
 `2023-049_Pravilnik-med-sredstva_.pdf`, `2023-050_…`) may be read the same way. The act lists of Službeni glasnik Republike
 Srpske 2023–2024 list no act amending 49/23.
 
+The annexes of 49/23 (MH-467, 2026-12-17): the same file holds them **complete**, Прилог 1 (the List) from under the
+signature on the PDF's page 5 to page 15 (gazette pp. 8–18) and Прилог 2 (the proposal form) on page 15, before the next act;
+MH-447 read only the act (it stops at y = 350 on page 5). Their Cyrillic is outlines at the table's smaller size, which the
+glyph table lacks, so they are not read yet (MH-473); the ICD codes, Latin names and digits are text. No other official copy
+with a text layer was found: the Fund's current site posts only 69/24 and 53/26 with their annexes; the old site's CDX listing
+holds the draft annexes of March 2023 (`files/dokumenti/Prilog1-Lista-bolesti-stanja-i-posljedica-povreda-za-koje-se-obezb-med-rehabilitacija.pdf`,
+`files/dokumenti/Prilog2-Prijedlog-za-obezbjedjivanje-med-rehabilitacije.pdf`, captures of 5 May 2023, posted with the draft
+rulebook, so a draft, not the adopted text) and a separate proposal form (`files/dokumenti/Prijedlog-za-obezbjedjivanje_med-rehabilitacije.pdf`,
+capture of 21 February 2024, a Fund form, not a gazette page); the gazette's own issue PDFs need a login.
+The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and 2) are on the gazette pages the Fund posts for
+69/24 (pp. 9–17) and 53/26 (pp. 24–36), both with a text layer; `scripts/corpus/rs_rehabilitation_annexes.py` reads them
+(entries `Prilog 1`, `Prilog 2`, `Prilog 1 (69/24)`, `Prilog 2 (69/24)`).
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације | 49/23 (repealed by 69/24 from 14. 8. 2024) | Fund's old site, Wayback capture of `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`; read by `outline_text.py` (PDF pp. 1–5) | **Ingested** (21 articles; MH-447); Прилог 1 (list) and Прилог 2 (proposal form) not ingested |
+| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације | 49/23 (repealed by 69/24 from 14. 8. 2024) | Fund's old site, Wayback capture of `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`; read by `outline_text.py` (PDF pp. 1–5) | **Ingested** (21 articles; MH-447); Прилог 1 (list) and Прилог 2 (proposal form), complete in the same file (PDF pp. 5–15), not read: outlines at a size the glyph table lacks (MH-473) |
 
 ## Property and inheritance laws (MH-135)
 
