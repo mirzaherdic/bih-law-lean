@@ -601,10 +601,21 @@ copy exists, so the acts were transcribed by hand:
   and punctuation are text in embedded TrueType fonts. `scripts/corpus/render_outlines.py --text` (MH-416) draws both, so a
   page renders complete; the transcriptions are in `scripts/corpus/transcribed/`, and `scripts/corpus/check_transcription.py`
   checks on every build that their digits, Latin letters and punctuation are, in order, the PDF's text layer (a line-end
-  hyphen may be dropped). Only the Cyrillic letters rest on reading alone; they were proofread against the drafts (word
-  differences checked again on the rendering: one slip found and fixed in 44/23).
+  hyphen may be dropped). The Cyrillic letters were proofread against the drafts (word differences checked again on the
+  rendering: one slip found and fixed in 44/23). Since MH-455 they are machine-checked too: the Fund's copies are set in
+  the font of 71/23 and 49/23 (MH-414, MH-447), so `scripts/corpus/outline_text.py` reads them glyph by glyph with a glyph
+  table per file (`scripts/corpus/outline_glyphs/`: the 49/23 table plus the shapes it lacks, labelled from drawings; 48/23
+  is printed scaled on a Letter page, so 39 of its letters round to a size one unit off), and every build compares that
+  reading with the transcription word by word from the enacting sentence to the 'Број:' line
+  (`check_transcription.cross_check`). The comparison found no letter read differently (3 125, 4 791 and 301 words);
+  the only differences are artefacts of the reader, listed with their reasons in each act's notes (the letter-spaced
+  title 'П РАВИЛНИК'; a hyphen at a line end in '11/06-505-63-3/23' and in '“e-beba”', where the page cannot tell a
+  hyphenated word from a hyphen the word has and the transcription keeps 'e-beba').
 - **106/23**: not a bitmap scan but a scan traced to filled vector paths, with a white page background as the first fill;
-  `render_outlines.py` now skips white fills and renders it cleanly. No text at all, so nothing can be machine-checked.
+  `render_outlines.py` now skips white fills and renders it cleanly. No text at all, so nothing is machine-checked yet.
+  MH-455 found that its paths repeat letter by letter (26 435 fills on the act's pages, 280 distinct shapes), so
+  `outline_text.py` could read it too, but with a glyph table of its own (no shape is shared with the font of 49/23);
+  filed as MH-461.
   Transcribed in MH-425 from column crops (the gazette pages sit scaled on Letter pages with mirrored margins: columns
   at x 52–266 and 279–493 on odd gazette pages, 65–279 and 292–506 on even ones; rendered at scale 3.5), every column
   proofread a second time at scale 5 and the two printing slips kept ('из ст 1. и 2.', 'Иноообразац') confirmed at

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reads the text of a PDF whose letters are drawn as vector outlines, one filled path per glyph (MH-414).
 
-  outline_text.py FILE.pdf --table TABLE.json [--pages 1-6] [--skip-top 1:515] [--raw]   print the text
+  outline_text.py FILE.pdf --table TABLE.json [--pages 1-6] [--skip-top 1:515] [--skip-below 5:350] [--raw]
   outline_text.py FILE.pdf --clusters OUT.json                                          list the glyph shapes
   outline_text.py FILE.pdf --sheet OUT.png --clusters C.json [--first N --count M]        draw them for labelling
 
@@ -273,8 +273,10 @@ def page_columns(items: list[dict]) -> list[list[dict]]:
 
 
 def read(raw: bytes, table: dict, pages: "range | None" = None, skip_top: "dict | None" = None,
-         header_y: float = 755.0, report: "list | None" = None) -> list[tuple[str, float, float]]:
-    """(text, x0 of the line, its column's left edge) per printed line, columns in reading order."""
+         header_y: float = 755.0, report: "list | None" = None,
+         skip_below: "dict | None" = None) -> list[tuple[str, float, float]]:
+    """(text, x0 of the line, its column's left edge) per printed line, columns in reading order. `skip_below`
+    ({page: y}) drops what lies below y on that page (an annex set across both columns under the act's end, MH-447)."""
     import io
     reader = pypdf.PdfReader(io.BytesIO(raw))
     out = []
@@ -282,7 +284,9 @@ def read(raw: bytes, table: dict, pages: "range | None" = None, skip_top: "dict 
         if pages and number not in pages:
             continue
         top = min(header_y, (skip_top or {}).get(number, header_y))
-        items = [d for d in page_glyphs(page) if d["y0"] < top and d["y1"] - d["y0"] < 30 and d["x1"] - d["x0"] < 30]
+        bottom = (skip_below or {}).get(number, float("-inf"))
+        items = [d for d in page_glyphs(page) if bottom <= d["y0"] < top and d["y1"] - d["y0"] < 30
+                 and d["x1"] - d["x0"] < 30]
         for column in page_columns(items):
             lines = group_lines(column)
             flags: list[str] = []
@@ -317,14 +321,14 @@ def paragraphs(lines: list[tuple[str, float, float]], indent: float = 3.0, break
 
 
 def checked_lines(raw: bytes, table_path: Path, pages: "range | None" = None, skip_top: "dict | None" = None,
-                  report: "list | None" = None) -> list[str]:
+                  report: "list | None" = None, skip_below: "dict | None" = None) -> list[str]:
     """The paragraphs of the file the table was made for (its SHA-256 is checked)."""
     import hashlib
     meta = json.loads(table_path.read_text(encoding="utf8"))
     digest = hashlib.sha256(raw).hexdigest()
     if digest != meta["sha256"]:
         raise SystemExit(f"{table_path.name}: the PDF's SHA-256 is {digest}, not {meta['sha256']}: label its glyphs again")
-    return paragraphs(read(raw, load_table(table_path), pages, skip_top, report=report))
+    return paragraphs(read(raw, load_table(table_path), pages, skip_top, report=report, skip_below=skip_below))
 
 
 # --- labelling helpers -------------------------------------------------------------------------------------------
@@ -430,6 +434,7 @@ def main() -> int:
     parser.add_argument("--table", type=Path)
     parser.add_argument("--pages", help="e.g. 1-6")
     parser.add_argument("--skip-top", action="append", default=[], help="PAGE:Y, drop what lies above Y on PAGE")
+    parser.add_argument("--skip-below", action="append", default=[], help="PAGE:Y, drop what lies below Y on PAGE")
     parser.add_argument("--raw", action="store_true", help="printed lines with their indent, not paragraphs")
     parser.add_argument("--clusters", type=Path)
     parser.add_argument("--sheet", type=Path)
@@ -450,7 +455,8 @@ def main() -> int:
         pages = range(int(a), int(b or a) + 1)
     skip = {int(p): float(y) for p, y in (s.split(":") for s in args.skip_top)}
     report: list[str] = []
-    lines = read(raw, load_table(args.table), pages, skip, report=report)
+    below = {int(p): float(y) for p, y in (s.split(":") for s in args.skip_below)}
+    lines = read(raw, load_table(args.table), pages, skip, report=report, skip_below=below)
     if args.raw:
         for text, x0, left in lines:
             print(f"{x0 - left:6.1f} {text}")
