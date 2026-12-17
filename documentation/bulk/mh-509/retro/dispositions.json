@@ -1844,11 +1844,11 @@
     "pensions",
     "health"
    ],
-   "issue": "MH-541",
+   "issue": null,
    "techniques": [
     "semantic"
    ],
-   "what": "bulk continuation 5 (rest of MH-532): the ordinary reading of the 36 acts without findings that MH-532 did not read (23 were read whole in MH-532)"
+   "what": "closed by MH-541: the ordinary reading of the 36 acts without findings that MH-532 did not read, every article of each act read (definitions, scope and transitional articles first) within the act and against its parent law in corpus/ (the tax laws read as text, not extracted, MH-75); one semantic entry per act, whole_act, replaces MH-532 (documentation/screening/mh-541.json, readers' notes documentation/bulk/mh-509/steps/reading-mh541.jsonl); 58 candidates BIH-0456 to BIH-0513, 8 readers' pairs dropped on rereading"
   },
   {
    "domains": [
@@ -1868,6 +1868,17 @@
     "temporal_scope"
    ],
    "what": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
+  },
+  {
+   "domains": [
+    "taxes"
+   ],
+   "issue": "MH-549",
+   "techniques": [
+    "dead_rule",
+    "definition_defect"
+   ],
+   "what": "two reading leads MH-541's readers reported and MH-541 did not reread: state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 15 st. 1 tač. a (dead_rule) and FBiH Pravilnik o poreznoj rezidentnosti čl. 4 st. 1–2 (definition_defect); the ledger entries deferred to MH-549 name them"
   },
   {
    "domains": [
@@ -1943,7 +1954,8 @@
    "BIH-0448 (gap, state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: a principal debt of exactly 30.000 KM, no competent unit; MH-531, schedule pppnip-24)",
    "BIH-0449 (gap, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d–e: an incumbent bookkeeper with exactly 25 years; MH-531, schedule usk-pson-41)",
    "BIH-0450 (gap, USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8: an incumbent secretary or bookkeeper with exactly 25 years; MH-531, schedule usk-pspo-12); gaps have no proof predicate and stay candidates, so no certify issue",
-   "MH-533 reading: BIH-0440 and BIH-0443 to BIH-0447 (impossible duties, the BIH-0409 shape: a period 'od dana stupanja na snagu ovog zakona' in text an amending act wrote into the FBiH Zakon o prostornom planiranju čl. 116a, RS Zakon o osnovnom vaspitanju čl. 201a, Zakon o srednjem obrazovanju čl. 173b, Zakon o premjeru i katastru čl. 179v, Zakon o stvarnim pravima čl. 348a, Zakon o vanparničnom postupku čl. 155), BIH-0441 and BIH-0442 (dead rules, the BIH-0407 shape: FBiH Zakon o prostornom planiranju čl. 56 st. 4, RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5); certify batches MH-544, MH-545; 34 further leads to MH-543"
+   "MH-533 reading: BIH-0440 and BIH-0443 to BIH-0447 (impossible duties, the BIH-0409 shape: a period 'od dana stupanja na snagu ovog zakona' in text an amending act wrote into the FBiH Zakon o prostornom planiranju čl. 116a, RS Zakon o osnovnom vaspitanju čl. 201a, Zakon o srednjem obrazovanju čl. 173b, Zakon o premjeru i katastru čl. 179v, Zakon o stvarnim pravima čl. 348a, Zakon o vanparničnom postupku čl. 155), BIH-0441 and BIH-0442 (dead rules, the BIH-0407 shape: FBiH Zakon o prostornom planiranju čl. 56 st. 4, RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5); certify batches MH-544, MH-545; 34 further leads to MH-543",
+   "MH-541: BIH-0456 to BIH-0513 (58 candidates of the ordinary reading: 46 law_vs_bylaw, mostly tax bylaws that keep an amount, add or remove a condition, or fix another body or base than their law (FBiH profit and income tax, Porezna uprava enforcement and opinions; state VAT, excise, control and enforcement of indirect taxes; RS depreciation, exemptions, transfer pricing) and the FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra čl. 29 against the law čl. 87 st. 3; 7 cross_jurisdiction (Županija Posavska Zakon o zdravstvenoj zaštiti against the FBiH Zakon o zdravstvenoj zaštiti and Zakon o inspekcijama); 5 intra_act); certify batch MH-553 (BIH-0466, 0487, 0492, 0503, 0505), the rest to the next batches"
   ]
  },
  "semantic_prior_stage": "not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead",
@@ -1955,7 +1967,8 @@
   "MH-532 (reading techniques, 7 domains, wall clock 2026-12-17 07:52-08:35 UTC, one session): reading_leads.py over the 128 acts (7 771 articles) 40 s, listing 116 domain clauses, 577 transitional and final provisions, 289 dated provisions, 140 time limits counted from an entry into force (42 in amended text), 42 exclusive-'i' and 104 moved-reference leads; reading the leads, checking each amended time limit against the edit list and the dates, and writing the 12 candidates took about 20 minutes (about 380 acts or 3 000 lead provisions an hour for the scripted screen, not a reading of whole acts); the 64 findings' dates about 5 minutes; 23 small acts (about 250 articles) read whole in about 10 minutes (about 1 500 articles an hour, small bylaws against their law); definitions.py rerun on the 128 acts 4 s; record, ledger and checkpoint generated by script",
   "MH-531: the 74 KM and percent groups (43 acts with the counted-unit ones, 158 provisions of the groups) read and dispositioned, six schedules written and searched (three KM or share, three counted units), 17 findings reread, in about 2 hours of session time (about 20 acts and 80 group provisions per hour); a fresh Lean search of a new schedule takes 1–2 s once the library is built (lake build about 3 min on the shared host)",
   "MH-533 reading: 98 acts, 8 761 articles; reading_screen.py over the 100 acts 4 s (1 928 leads: 85 domain, 1 190 transitional, 221 deadlines, 217 exclusive, 215 amended references); the leads and the whole text of 23 acts read by six parallel readers in 10–17 minutes each (about 25 minutes wall-clock, i.e. about 230 acts or 4 600 lead provisions per hour), 42 raw candidates, 8 reread and recorded in about 50 minutes; temporal recheck of 137 findings: 63 settled by a script screen, 74 read in 10 minutes by one reader; definitions.py rerun over the 100 acts 4 s",
-  "MH-538 (one session, 2026-12-17): run.py extensions with tests and four schedules (validated and searched, about 2 s of Lean each); 31 counted-unit groups read in full and 31 findings reread (about 40 minutes); scripts/bulk/category_screen.py over 1 217 leads in under 3 s, the 134 pair leads read in about 20 minutes; batch run 58 s (triage of 229 acts again because the schedules changed)"
+  "MH-538 (one session, 2026-12-17): run.py extensions with tests and four schedules (validated and searched, about 2 s of Lean each); 31 counted-unit groups read in full and 31 findings reread (about 40 minutes); scripts/bulk/category_screen.py over 1 217 leads in under 3 s, the 134 pair leads read in about 20 minutes; batch run 58 s (triage of 229 acts again because the schedules changed)",
+  "MH-541 (one session, 2026-12-17): 36 acts (1 842 articles, 2.3 MB of text) and the parts of their parent laws they implement read by 11 parallel readers in 6 to 14 minutes each (about 2.7 million reader tokens in all); the 66 candidate pairs they proposed reread against corpus/ in about 60 minutes (58 kept, 8 dropped), the records written by script"
  ],
  "unextracted": {
   "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine": {
