@@ -1,0 +1,53 @@
+{
+  "title": "Zakon o osnovnom školstvu",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-17T05:33:10Z",
+  "consolidated": false,
+  "articles": 99,
+  "source_files": {
+    "12/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP broj 12_.pdf",
+      "sha256": "2335291a171cba90bb2939f90866d0968f4c18495f3b66e53b5abef9164a94e5"
+    },
+    "18/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 18_ .pdf",
+      "sha256": "8f3386cf461949327d67e95a0a6289bbe03b48a5dc9c75edd1bcdf092d6a4156"
+    },
+    "11/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 11_ .pdf",
+      "sha256": "b495ddb53de4165224bb4348eb4cc5d6a6fdc04f610db1ee1767855106f2dd98"
+    },
+    "14/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 14_ .pdf",
+      "sha256": "24b1c4f7c2802bb07552c18ddc7a9b359e7efae7032a280e7e94f5f82379fece"
+    },
+    "7/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 7_.pdf",
+      "sha256": "2c4aa1c0adaf48ddc9cb4b4fc10e1b8a619a8183ee969995c635d91cc4ea0a79"
+    },
+    "7/24": {
+      "folder": "2024",
+      "name": "Narodne novine ŽP br. 7.pdf",
+      "sha256": "5e4e9046a2394c6c43af703d74aef1db15cd2077da6a8a4ec46df02ee9cb1e37"
+    }
+  },
+  "notes": [
+    "The official consolidated text ('Prečišćeni tekst', established by the Assembly's Odbor za Ustav, Poslovnik i zakonodavstvo on 13. 11. 2019; Narodne novine Županije Posavske 12/19, 15 November 2019), consolidating 3/04, 4/04, 8/08, 7/12, 10/13 and 10/16 (its čl. 97), with the five later amending laws applied by hand (MH-157): not itself an official consolidation, hence consolidated false.",
+    "Source: the whole issues of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is an encrypted JavaScript application, so the files were downloaded with a headless browser on 2026-12-17 and are identified by their names and SHA-256 in source_files. No other official copy was found: the Assembly has no site with acts, and the cantonal Ministry of Education's page on zupanijaposavska.ba links none.",
+    "Text as extracted (scripts/corpus/zp_education.py): the issue's text layer; lines joined into paragraphs where a line reaches its column's right edge (the columns are justified, so a line that stops short ends its paragraph); running headers and page numbers dropped; the enacting clause above the title and the signature block below the last article left out.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (1621× in the issue), 'Ĉ' to 'Č' (289× in the issue), 'ţ' to 'ž' (776× in the issue), 'Ţ' to 'Ž' (446× in the issue), 'Ċ' to 'đ' (402× in the issue), '' to '–' (151× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ': 'utvrĊuje', 'utvrĎenih'; U+F02D is the list dash of the Symbol font).",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that ends in a hyphen ends in the first part of a compound). Compounds so joined (2): odgojno-obrazovnim, odgojno-obrazovnog.",
+    "Amendment check (2026-12-17): the chronological registers of the acts published in Narodne novine Županije Posavske ('Kronološki registar', one per year in the share) for 2019 to 2025 list, for this act, only the amending laws applied here; the share holds no register for 2026, so the text of all 14 issues of 2026 (to 14/26, 1 December 2026) was searched for the act's title: it is cited only as a legal basis of bylaws, with the gazette numbers used here. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched."
+  ]
+}
