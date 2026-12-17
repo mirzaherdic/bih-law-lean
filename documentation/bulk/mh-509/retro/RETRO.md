@@ -82,7 +82,7 @@ Linted acts with defects only after the amendment: 0. Mechanical errors are neve
 
 ## Existing findings rechecked
 
-423 findings screened (candidate 101, certified 123, rejected 199). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 73, joint_compliance 29, temporal_scope 197, threshold_grid 48 (`retro/findings-screen.jsonl`).
+423 findings screened (candidate 96, certified 128, rejected 199). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 73, joint_compliance 29, temporal_scope 197, threshold_grid 48 (`retro/findings-screen.jsonl`).
 
 Reread this far: 17.
 
