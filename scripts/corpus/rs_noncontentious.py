@@ -52,8 +52,9 @@ NOTES = [
     "27/24 '02.04.2024.'. 91/16 cites the act as 'broj 36/09', 16/23 as 'br. 36/09 i 91/16', 27/24 as 'br. 36/09, 91/16 i "
     "16/23', and the rulebook 6/26 as '36/09, 91/16, 16/23 и 27/24'.",
     "Amendments: the act lists of Službeni glasnik Republike Srpske 2009–2026 (gazette_toc.py --gazette rs --from 2009 --to "
-    "2026 --match VANPARNI, read 2026-12-17, MH-440) list the law (36/09), 91/16, 16/23 and 27/24 and no other act of that "
-    "title. Decisions of the Constitutional Court are listed by number only, so such a search does not find them; none was "
+    "2026 --match VANPARNI, read 2026-12-17, MH-440; 2,179 issues) list the law (36/09), 91/16, 16/23 and 27/24 and no other "
+    "act of that title. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2010/045, 048, 051, "
+    "130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. Decisions of the Constitutional Court are listed by number only, so such a search does not find them; none was "
     "found citing this law (a web search, the citations of the amending laws and of the rulebook 6/26, which name no "
     "decision), but another decision on it would not be found this way. The Assembly's list also holds a Zakon o izmjenama "
     "i dopunama Zakona o vanparničnom postupku 74/05: it amended the law of 1989 and is repealed by čl. 241.",

@@ -1044,7 +1044,7 @@ The RS Zakon o vanparničnom postupku, parent law of the Ministry of Justice's P
 (`combine=vanparničnom`: five law pages, the law, three amending laws and the 74/05 amendment of the 1989 law); the Ministry of
 Justice of RS's folder `mpr/Documents/` in the Wayback Machine (the CDX list MH-399 made); the High Judicial and Prosecutorial
 Council's portal (downloads 18127 and 17285, typed copies posted by courts); act lists of Službeni glasnik Republike Srpske
-2009–2026 (`gazette_toc.py --gazette rs --from 2009 --to 2026 --match VANPARNI`).
+2009–2026 (`gazette_toc.py --gazette rs --from 2009 --to 2026 --match VANPARNI`; 2 179 issues, the 19 inconclusive ones named in the act's notes).
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|

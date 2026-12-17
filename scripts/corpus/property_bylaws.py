@@ -859,8 +859,8 @@ ACTS = [
             "76 st. 2 (read on the gazette scan of 6/26 the Notary Chamber posts, notarrs.com 'PRAVILNIK-TESTAMENTI-"
             "29012026092928.pdf'), not under the notaries law as MH-419 had noted: the register of wills serves the "
             "inheritance procedure (čl. 1 tač. 3, čl. 3: a request 'у једном оставинском поступку'). It is taken as an "
-            "inheritance bylaw. The Pravilnik 6/26 is in corpus/ (rs/" + TESTAMENTI + ", MH-434); the Zakon o "
-            "vanparničnom postupku is not.",
+            "inheritance bylaw. The Pravilnik 6/26 is in corpus/ (rs/" + TESTAMENTI + ", MH-434), and so is the Zakon o "
+            "vanparničnom postupku (rs/zakon-o-vanparnicnom-postupku, MH-440).",
             "Text: the Notary Chamber's PDF (notarrs.com, WordPress uploads; the server answers only a browser "
             "User-Agent; read 2026-12-16): a one-page scan of gazette p. 23 of 35/26 (a CCITT fax image, no text layer). "
             "The decision fills the right column; the left column and the foot of the page hold other acts. It was "
@@ -888,7 +888,8 @@ ACTS = [
         "notes": [
             "Bylaw of the Minister of Justice of RS under the Zakon o vanparničnom postupku (RS) čl. 207 st. 3 (36/09, "
             "91/16, 16/23, 27/24) and the Zakon o republičkoj upravi čl. 76 st. 2 (115/18, 111/21, 15/22, 56/22, 132/22, "
-            "90/23; neither law is in corpus/). Službeni glasnik Republike Srpske 6/26 (27. 1. 2026), pp. 6–7 (act no. "
+            "90/23; the Zakon o vanparničnom postupku is in corpus/, rs/zakon-o-vanparnicnom-postupku, MH-440; the Zakon o "
+            "republičkoj upravi is not). Službeni glasnik Republike Srpske 6/26 (27. 1. 2026), pp. 6–7 (act no. "
             "106 of the issue); signed 5. 1. 2026 (Број: 08.040/020-2140/24, Minister Goran Selak); in force on the "
             "eighth day after publication (čl. 17). Its čl. 16 repeals the Правилник о вођењу Уписника о сачињеним, "
             "похрањеним и проглашеним нотарским тестаментима (61/15; not in corpus/). Its čl. 15 st. 2 leaves the fees "
