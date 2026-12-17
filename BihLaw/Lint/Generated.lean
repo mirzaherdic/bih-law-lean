@@ -25,6 +25,7 @@ import BihLaw.Lint.Generated.RsZakonOBankamaRepublikeSrpske
 import BihLaw.Lint.Generated.RsZakonOObaveznomZdravstvenomOsiguranju
 import BihLaw.Lint.Generated.RsZakonOOsnovnomVaspitanjuIObrazovanju
 import BihLaw.Lint.Generated.RsZakonOPenzijskomIInvalidskomOsiguranju
+import BihLaw.Lint.Generated.RsZakonOPoljoprivrednomZemljistu
 import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj
 import BihLaw.Lint.Generated.RsZakonOStvarnimPravima

@@ -1146,6 +1146,23 @@ hospital law as still to be drafted and a 'Zakon o bolničkoj djelatnosti' as pl
 | canton-unsko-sanski | Pravilnik o uvjetima za rad Kantonalne bolnice (cantonal Minister of Health, Labour and Social Policy; the law's čl. 5 st. (1) and čl. 9) | 21/17 (item 935, pp. 1285–1307, 96 articles), Pravilnik o dopunama 20/20 (item 875) | Whole issues, ids 404 and 519 (text layer) | Not ingested: filed as a follow-up issue |
 | canton-unsko-sanski | Odluka o zadržavanju prava i obaveza osnivača prema zdravstvenoj ustanovi Kantonalna bolnica "Dr. Irfan Ljubijankić" Bihać (Assembly) | 9/98, 18/12 | 9/98 is a scan without a text layer | Not ingested (a founding decision, not a law) |
 
+## Agricultural land law (MH-471)
+
+The RS Zakon o poljoprivrednom zemljištu, which the candidate BIH-0229 needs for the notion of agricultural land (gap found
+in MH-466). Recipe: `scripts/corpus/rs_agricultural_land.py` (rs_education.build, option "cyrillic"). Searched on
+2026-12-17: the National Assembly of RS's adopted laws (`combine=poljoprivrednom zemlji`, Latin and Cyrillic lists: the law,
+six amending laws, and 49/04, which amended the earlier law 14/04); the Ministry of Agriculture, Forestry and Water
+Management's folder `mps/Documents/` in the Wayback Machine (CDX of `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/`); rgurs.org
+in the Wayback Machine (CDX); act lists of Službeni glasnik Republike Srpske 2006–2026 (`gazette_toc.py --gazette rs --from
+2006 --to 2026 --match "POLJOPRIVREDNOM ZEMLJI" --match "POLJOPRIVREDNO ZEMLJI"`) and of Službeni glasnik BiH 2020 (for
+U-8/19; it lists no decision of the Constitutional Court); ustavnisud.ba; web searches.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Zakon o poljoprivrednom zemljištu (National Assembly) | 93/06, 86/07, 14/10, 5/12, 58/19, 119/21, 106/22 | Assembly: 93/06 `Zakon_o_poljoprivrednom_zemljistu_2.zip` (legacy .doc, Latin; `_0.zip` is the Cyrillic .doc), 86/07 text printed on its law page, 14/10 `izmjene_i_dopune_Zakona_o_poljoprivrednom_zemljistu_0.zip` (.doc), 58/19 `Zakona izmj dop Zak poljoprivrednom zemljistu_ci.zip` (Cyrillic .doc; **the Latin `_la.zip` holds an empty file**), 119/21 and 106/22 `lat … _la.zip` (DOCX). **5/12: the Assembly's page (`…-zakona-o-poljoprivrednom-zemljistu-1`) attaches the 2006 law** (Latin `_1.zip` and Cyrillic `_0.zip` alike), so it has no adopted text. **Gazette pages of all seven laws**: rgurs.org `uploads/laws/81_1. Закон о пољопривредном земљишту са измјенама и допунама.pdf` (Wayback capture 2023-03-14; rgurs.org does not answer), 35 pages: 93/06, 86/07 and 14/10 in the Cyrillic YU font 'CirTimes New Roman' (`yu_font.cyrillic_paragraphs`; superscripts marked by `pdf_text.py`, read with the page option `superscripts`), 5/12 with a space at every hyphenation point (`syllable_spaces`), 58/19, 119/21, 106/22 plain; the Assembly's older site had the same law in `/dokumenti/zakoni/Zakon o poljoprivrednom zemljistu.rar` (2016 capture, not used). The Ministry of Agriculture's `mps/Documents/закон о пољопривредном земљишту 93 06.pdf`, `… 86 07.pdf`, `… 14 10.pdf` are Cyrillic printouts of the adopted texts, not gazette pages | **Ingested**, consolidated by hand (78 corrections to the gazette's wording, 173 edits; MH-471), in Cyrillic |
+| state | Constitutional Court of BiH, U-8/19 (6 February 2020): čl. 53 of the law not in conformity with the BiH Constitution, annulled | Službeni glasnik BiH (issue not identified) | ustavnisud.ba `uploads/odluke/_bs/U-8-19-1212620.pdf` (text layer); found by a web search | Applied (čl. 53 kept without text, meta.json `repealed`) |
+| rs | Constitutional Court of RS decisions on the law | — | Act lists name decisions by number only; the citations in the amending laws name none | None found (not conclusive) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;

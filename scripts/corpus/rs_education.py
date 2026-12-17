@@ -45,7 +45,9 @@ nepokretnosti, entry in rs_cadastre.py): a gazette page in a YU Cyrillic font re
 and an act the gazette prints in Cyrillic and the Assembly adopted in Latin ("cyrillic"): the checked Latin text is written
 in Cyrillic, must give the Latin text back and be the Cyrillic page word for word, untransliterated; the edit list is
 Cyrillic and is applied to the Latin text too, in Latin letters, as a check. MH-433 (RS Zakon o sportu Republike Srpske, entry
-in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json.
+in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json. MH-471 (RS Zakon o
+poljoprivrednom zemljištu, entry in rs_agricultural_land.py): superscript digits on a YU-font gazette page read as '²'
+("superscripts"), and the words of a division title written in Cyrillic whatever "latin_words" holds (cyrillic_part).
 """
 import argparse
 import datetime as dt
