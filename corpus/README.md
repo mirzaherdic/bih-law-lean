@@ -738,6 +738,12 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   medicine – specijalista medicine sporta)` for the specialist who assesses and decides; the content of each kind of
   examination is one `definition` per item ("(item 3) …"), a 'може да садржи' a `permission` of the Zavod, and passive
   duties ('уписују се', 'доставља се') name the doctor and the Zavod with the condition that the text is passive.
+- The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479, extracted in part: čl. 12, the Ministry for Human
+  Rights and Refugees, for BIH-0164) gives each item of a ministry's list of competences ('nadležno je za: - …', dashes,
+  no `tač.` form) one `competence` norm on the paragraph (`čl. 12 st. 1`, ids `#cl-12-1`, `#cl-12-1.2` … in the list's
+  order), the action 'is competent for (item N) …', the quote the lead-in and the item joined by ' … '; the addressee is
+  `ministry (Ministarstvo za ljudska prava i izbjeglice BiH)` as in the Zakon o azilu. Its paragraphs are not numbered
+  but cited by position ('u članu 12. stav 1.'), so `st. P` is the P-th paragraph.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
