@@ -682,7 +682,7 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Roman numerals as strings) for the change-of-purpose fee (čl. 33), `area_ha_min`, `area_m2_max`,
   `period_economic_years_above`, `count_min_doctors`, `percent_republic` / `percent_municipality` / `percent_local`.
   čl. 53 (annulled, U-8/19) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md`.
-- The RS Zakon o uređenju prostora i građenju (MH-502, čl. 1–85; `norms_partial`, the rest in MH-503; Cyrillic) uses the
+- The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 čl. 86–199; Cyrillic) uses the
   MH-483 conventions and these addressees: `Ministry (Ministarstvo za prostorno uređenje, građevinarstvo i ekologiju)`,
   `minister (ministar nadležan za poslove prostornog uređenja i građenja)`, `government (Vlada Republike Srpske)`, `National
   Assembly (…)`, `competent assembly (nadležna skupština)`, `assembly of the local self-government unit (…)`, `bearer of
@@ -698,7 +698,27 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   article and day of entry into force (31 December 2015, 18 October 2019). Value keys besides the MH-137 ones:
   `coefficient_kr` (čl. 80), `percent_increase_max` (rent, čl. 82), `height_m_min` / `height_m_max`, `area_m2_below`,
   `count_flats_max`, `count_storeys_above_ground_max`, `distance_m_min`, `interval_km_min`, `voltage_kv_min`,
-  `power_kw_max_excepted`. Leads: `documentation/leads/mh-483-agricultural-land.md` (MH-502 section).
+  `power_kw_max_excepted`. Part 2 (MH-503) adds the participants in building as the text names them: `contractor
+  (izvođač)`, `designer (projektant)`, `reviser (revident)`, `supervisory body (nadzorni organ)`, `Fund (Fond za zaštitu
+  životne sredine i energetsku efikasnost Republike Srpske)`, `Chamber of Engineers (Komora)`, `commission for the technical
+  inspection (komisija za tehnički pregled)`, `competent urban-planning and construction inspector (nadležni
+  urbanističko-građevinski inspektor)`. The content of a design or permit (čl. 99, 105, 123 st. 2, 132, 149 st. 4) is one
+  norm with a `covered` record; the inspector's powers (čl. 171 st. 1), the contractor's and supervisor's duties (čl. 117,
+  119), licence requirements and offences are one norm per item. Penal provisions (čl. 176–188а) follow MH-119: one
+  `prohibition` per listed conduct with `fine_min_km` / `fine_max_km`, the responsible person's range a further norm on its
+  paragraph, and the protective measure (ban on the licensed activity up to six months) a `permission` of `court
+  (misdemeanour court)`. čl. 195 (SFRY technical regulations applied until the rulebooks are adopted) is one norm per
+  listed regulation. Further value keys: `validity_years`, `update_interval_years`, `interval_years`, `experience_years_min`,
+  `ects_credits`, `area_m2_max_excepted`, `count_storeys_max`, `count_storeys_above`, `height_m_above`, `power_kw_above`,
+  `percent_energy_below`, `weight_kg_max`, `capacity_l_max`, `volume_m3_max`. Chapter V (čl. 151–168, deleted by 84/19 čl.
+  21) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md` (MH-502 and MH-503 sections).
+- The RS Zakon o legalizaciji bespravno izgrađenih objekata (MH-503, Cyrillic) uses the addressees of the Zakon o uređenju
+  prostora i građenju and `investor or owner of the illegal structure (investitor, odnosno vlasnik bespravnog objekta)`,
+  `authority of the local self-government unit competent for legalisation (…)`, `Republic Administration for Geodetic and
+  Property Affairs (…)`. Items are printed "1)" and have the `tač.` form (`čl. 6 st. 3 tač. 4`). The content of the as-built
+  design (čl. 6 st. 5) is one norm quoting every item. čl. 8 as 93/22 čl. 2 replaced it and čl. 1а, 12 st. 2, 16 st. 1–2 carry
+  "as replaced by" / "inserted by" 93/22 (in force 29 September 2022); dates the act fixes are in `cutoff_date`
+  (1991-12-31, 2013-12-31, 2016-12-31, 2018-07-18, its entry into force).
 - Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, Brčko 3, FBiH 1, RS 12) use the MH-137 addressees
   and the bylaw conventions of MH-70 and MH-76. Further addressees: wills registers: `Judicial Commission of Brčko District
   (Pravosudna komisija Brčko distrikta BiH)` (`… keeper of the Register`; its `(authorised person of the Register; ovlaštena

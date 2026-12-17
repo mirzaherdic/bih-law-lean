@@ -462,7 +462,6 @@ ACTS = [
                       "source": "act list of Službeni glasnik Republike Srpske 40/2013 on online.slglasnik.org (gazette_toc.py, "
                                 "MH-490)"},
         "recipe": "rs_spatial_planning.py",
-        "norms_partial": "čl. 1–85 extracted (MH-502); čl. 86–199 in the next part",
         "other_urls": [LIST + "zakon-o-uredjenju-prostora-i-gradjenju",
                        LIST + "zakon-o-izmjenama-i-dopunama-zakona-o-uredjenju-prostora-i-gradjenju",
                        LIST + "zakon-o-izmjenama-i-dopunama-zakona-o-uredjenju-prostora-i-gradjenju-0",
