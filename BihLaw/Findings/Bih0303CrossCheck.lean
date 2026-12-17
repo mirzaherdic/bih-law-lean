@@ -51,10 +51,13 @@ against its law, neither yielding: genuine (`unsettled_of_rank_ne`); the law is 
 * The bylaw's t. 5 is read as what it says: an end of status by operation of the rule, not a measure the
   teachers' council imposes (that is st. 2, which repeats the law). As a norm it is a permission (here
   read as the weakest thing it gives): the school may treat the status as ended.
-* 'Kada izgubi pravo na redovno školovanje' (čl. 86 st. 1 t. 5) is read as a loss the law states: the
+* 'Kada izgubi pravo na redovno školovanje' (čl. 86 st. 1 t. 5) is not read as filled by the bylaw: the
   Minister's bylaw rests on čl. 78 st. 11 (assessment and examinations), and the conditions for ending
-  the status are left to the school's acts (čl. 86 st. 3), not to the Minister. The witness's
-  `otherGround` is false.
+  the status are left to the school's acts (čl. 86 st. 3), not to the Minister.
+* After the comparison with `BihLaw.Findings.Bih0303` (MH-504): the blind version folded every other ground
+  of čl. 86 st. 1 into one `Bool` the witness set to false. T. 4 ('napuštanjem škole') and t. 5 are open
+  terms the school determines under its acts (st. 3), so they are now `OpenTerm`s and the theorems take as
+  hypotheses that neither is met in the witness, as the first module does (docs/method.md, "Open terms").
 * The law's duty is encoded in its weakest form: ending the status for absence needs the council's
   decision and the director's rješenje (the appeal of st. 4 presupposes the rješenje). A stricter reading
   (the appeal decided, the decision final) only widens the clash.
@@ -74,9 +77,10 @@ structure Situation where
   councilDecision : Bool
   /-- čl. 83 st. 3: the director issued the rješenje on expulsion -/
   directorRjesenje : Bool
-  /-- a ground of čl. 86 st. 1 other than expulsion holds: education completed, withdrawal, leaving the
-  school, or a loss of the right the law itself states (čl. 77 st. 7, čl. 84 st. 11) -/
-  otherGround : Bool
+  /-- čl. 86 st. 1 t. 1: education completed -/
+  completed : Bool
+  /-- čl. 86 st. 1 t. 2: withdrawn from the school ('ispisivanjem iz škole') -/
+  withdrawn : Bool
   deriving Repr, DecidableEq
 
 /-- Whether the school treats the pupil's regular status as ended. -/
@@ -94,6 +98,18 @@ def bylawSrc (article : String) : Source :=
     act := "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
     gazette := "Službeni glasnik Republike Srpske 24/19", article }
 
+/-- Law čl. 86 st. 1 t. 4: 'napuštanjem škole'. Added after the comparison (see below). -/
+def leftSchool : OpenTerm Situation :=
+  { term := "napuštanjem škole", source := lawSrc "čl. 86 st. 1 tač. 4",
+    decidedBy := "the school, under its acts (čl. 86 st. 3), under review of the school board and the courts",
+    why := "the law does not say when a pupil has left the school; st. 3 leaves the conditions to the school's acts" }
+
+/-- Law čl. 86 st. 1 t. 5: 'kada izgubi pravo na redovno školovanje'. Added after the comparison. -/
+def lostRight : OpenTerm Situation :=
+  { term := "kada izgubi pravo na redovno školovanje", source := lawSrc "čl. 86 st. 1 tač. 5",
+    decidedBy := "the school, under the law and its acts (čl. 86 st. 3), under review of the school board and the courts",
+    why := "the law names cases (čl. 77 st. 7, čl. 84 st. 11) but no closed list; st. 3 leaves the conditions to the school's acts" }
+
 /-- Bylaw čl. 26 st. 1 t. 5: "ако ученик неоправдано изостане са наставе више од 26 часова, престаје му
 статус редовног ученика." Conditions: a regular pupil, more than 26 unexcused lessons. Permission: treat
 the regular status as ended, with no decision required. -/
@@ -105,37 +121,45 @@ def statusEndsOfItself : Norm Situation Conduct :=
 /-- Law čl. 86 st. 1 with čl. 83 st. 1–4: regular status is lost only on a ground of čl. 86 st. 1; for
 unexcused absence (a graver breach, čl. 83 st. 2 t. 11) that is expulsion (t. 3), imposed "na osnovu
 odluke nastavničkog vijeća" by the director's "rješenje o isključenju", open to appeal. Conditions: a
-regular pupil. Duty: end the status only on another ground of čl. 86 st. 1 or with the council's decision
-and the director's rješenje. -/
+regular pupil. Duty: end the status only on another ground of čl. 86 st. 1 (t. 4 and 5 as open terms) or with
+the council's decision and the director's rješenje. -/
 def lossOnlyByLaw : Norm Situation Conduct :=
   { source := lawSrc "čl. 86 st. 1",
     scope := fun s => s.regularPupil = true,
     deontic := .duty fun s c =>
-      c.endStatus = true → (s.otherGround = true ∨ (s.councilDecision = true ∧ s.directorRjesenje = true)) }
+      c.endStatus = true → (s.completed = true ∨ s.withdrawn = true ∨ leftSchool.Holds s ∨ lostRight.Holds s ∨
+        (s.councilDecision = true ∧ s.directorRjesenje = true)) }
 
 /-- A regular pupil with 27 unexcused lessons who still attends; no expulsion decided. -/
 def witness : Situation :=
   { regularPupil := true, unexcusedLessons := 27, councilDecision := false, directorRjesenje := false,
-    otherGround := false }
+    completed := false, withdrawn := false }
 
-theorem collide : Collide statusEndsOfItself lossOnlyByLaw witness := by
+theorem collide (hl : ¬ leftSchool.Holds witness) (hr : ¬ lostRight.Holds witness) :
+    Collide statusEndsOfItself lossOnlyByLaw witness := by
   refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, by decide⟩,
     Norm.applies_of_no_exceptions rfl rfl, ⟨⟨true⟩, rfl, ?_⟩⟩
   intro h
-  have := h rfl
-  simp [witness] at this
+  rcases h rfl with h | h | h | h | ⟨h, _⟩
+  · cases h
+  · cases h
+  · exact hl h
+  · exact hr h
+  · cases h
 
 /-- The pupil has 27 unexcused lessons and still attends; nobody has decided on expulsion. The bylaw lets
 the school treat the regular status as ended (čl. 26 st. 1 t. 5); the law lets it end, for absence, only by
 the teachers' council's decision and the director's rješenje (čl. 86 st. 1 t. 3, čl. 83 st. 1–4). A bylaw
 against its law, neither yielding: genuine. -/
-theorem conflict : GenuineConflict statusEndsOfItself lossOnlyByLaw :=
-  ⟨witness, collide, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+theorem conflict (hl : ¬ leftSchool.Holds witness) (hr : ¬ lostRight.Holds witness) :
+    GenuineConflict statusEndsOfItself lossOnlyByLaw :=
+  ⟨witness, collide hl hr, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The law is the one to apply where they collide (*lex superior*). -/
-theorem law_prevails : Prevails lossOnlyByLaw statusEndsOfItself witness :=
+theorem law_prevails (hl : ¬ leftSchool.Holds witness) (hr : ¬ lostRight.Holds witness) :
+    Prevails lossOnlyByLaw statusEndsOfItself witness :=
   (superior_beats_posterior (a := lossOnlyByLaw) (b := statusEndsOfItself) rfl (by decide)
-    (fun h => h) (fun h => h) collide.2.1 collide.1).2
+    (fun h => h) (fun h => h) (collide hl hr).2.1 (collide hl hr).1).2
 
 /-- Control: once the teachers' council has decided and the director has issued the rješenje, ending the
 status honours the law too, so there is no collision. -/
@@ -143,7 +167,7 @@ theorem no_collision_after_expulsion :
     ¬ Collide statusEndsOfItself lossOnlyByLaw
       { witness with councilDecision := true, directorRjesenje := true } := by
   intro ⟨_, _, c, _, hn⟩
-  exact hn fun _ => Or.inr ⟨rfl, rfl⟩
+  exact hn fun _ => Or.inr (Or.inr (Or.inr (Or.inr ⟨rfl, rfl⟩)))
 
 /-- Control: at 26 unexcused lessons the bylaw's t. 5 does not apply (it needs more than 26). -/
 theorem no_collision_at_26 :
