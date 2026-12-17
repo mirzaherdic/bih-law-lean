@@ -1298,6 +1298,23 @@ newer yearly registers 2019–2026, whose 2023, 2025 and 2026 pages did not load
 | fbih | Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine (earlier laws) | 19/03 with Ispravka 21/03; 49/05 with Zakon o dopunama 75/13 | Government register (`2003/zakoni/3bos.htm`, `2005/zakoni/30bos.htm`, `2013/zakoni/33bos.html`) | Not ingested: repealed by 81/14 čl. 102 (49/05, 75/13); the issue named 49/05, which no longer applies |
 | fbih | Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine | 12/03 (HR's Odluka kojom se donosi Zakon o ministarskim i vladinim imenovanjima FBiH, 28. 3. 2003), 34/03 (Parliament, 25. 7. 2003), 65/13 (Zakon o izmjenama i dopunama, 23. 8. 2013) | Government register, `2003/zakoni/44bos.htm` (34/03; the 2003 register starts with 19/03, so 12/03 was not read) and `2013/zakoni/21bos.html` (65/13); Croatian pages `44hrv.htm`, `21hrv.html` not used | **Ingested** (MH-499): 34/03 with 65/13 applied by `amend.py` (no official consolidated text found) |
 
+## FBiH Zakon o organizaciji organa uprave (MH-513)
+
+Gap found in MH-499: the Zakon o unutrašnjim poslovima FBiH 81/14 bases federal–cantonal relations on 'čl. od 83. do 86.
+Zakona o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH, br. 35/05)' (čl. 65) and
+lets the federal bodies perform a canton's tasks directly 'u skladu sa čl. 85. i 86.' (čl. 67); the USK Zakon o unutrašnjim
+poslovima cites it too (čl. 22). Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py
+--gazette fbih --match 'ORGANIZACIJI ORGANA UPRAVE' --match 'ORGANIZACIJI UPRAVE' --match 'ORGANA UPRAVE U FEDERACIJI' --match
+'ZAKON O UPRAVI'`; unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005) and in the Government's registers (old
+register 2005–2018 via `fbih_register.py list`; newer yearly registers 2019–2022 and 2024, the 2023, 2025 and 2026 pages did not
+load). The Government's site and sluzbenilist.ba each stopped answering for a while during the session and came back.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine | 35/05 (20. 6. 2005) | Government register, `/bosanski/zakoni/2005/zakoni/26bos.pdf` (Bosnian PDF with a text layer; `26hrv.pdf` Croatian, not used) | **Ingested** (MH-513), `scripts/corpus/fbih_administration.py`; no amending act in the act lists |
+| fbih | Zakon o upravi u Federaciji Bosne i Hercegovine | 28/97, 26/02 | — | Not ingested: repealed by 35/05 čl. 155 |
+| fbih | Pravilnik o obliku i sadržaju iskaznice inspektora organa uprave u FBiH (Federal Ministry of Justice) | 73/06, 15/08 | Act lists only | Not ingested: the inspector's identity card, no bearing on federal–cantonal relations |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
