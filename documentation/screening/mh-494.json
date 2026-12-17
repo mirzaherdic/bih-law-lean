@@ -1,0 +1,211 @@
+{
+ "issue": "MH-494",
+ "kind": "sweep",
+ "title": "Find candidates: RS Zakon o poljoprivrednom zemljištu (93/06 … 106/22) vs the Zakon o uređenju prostora i građenju (40/13 … 84/19) and the Zakon o legalizaciji bespravno izgrađenih objekata (62/18, 93/22)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-poljoprivrednom-zemljistu",
+   "fingerprint": "4d7bbafce93b4954da5309c96d29367cb46283125ca0e56b40fed353e9d75f52",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-uredjenju-prostora-i-gradjenju",
+   "fingerprint": "b62d10920dbfa32d5b2c4a69ab3b5b69e9755a53c7fbcb1d9806ce82dad5e79b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata",
+   "fingerprint": "b0b78f12b410bf4ea07d6023cabd5ee460c852504714ded0bd939a9c725b8c49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 1–6, 26–36, 73a–83",
+     "ZUPG čl. 1–6, 14, 20, 25, 28, 31, 42, 46–48, 59–63, 73, 124–136, 141a",
+     "ZL čl. 1–19 (all)"
+    ],
+    "note": "Pairwise reading of every pair of the issue and of the MH-502/MH-503 leads against the ZPZ, scope, definition and transitional articles first (ZPZ čl. 1–5, 77–83; ZUPG čl. 1–6, čl. 2 st. 2 tač. у; ZL čl. 1–4, 18). 21 pairs weighed, all dropped with the reason in the leads file ('Weighed in MH-494'): change of purpose vs location conditions and the building permit (ZPZ čl. 27, 31, 32 st. 4, 34 st. 4 item а), st. 8 vs ZUPG čl. 59–63, 128, 131, 133): the ZUPG makes location conditions subject to special laws and lays no duty on the permit authority that the ZPZ forbids; ZPZ čl. 34 st. 8 binds the investor, who can meet both. Legalisation (ZPZ čl. 29 st. 3, 32 st. 5, 34 st. 4 item б), 36 st. 1 item к) and st. 5 item в), 81 vs ZL čl. 2, 3, 6, 8, 13): both acts free owners of structures deemed legally built, the ZL expressly 'у складу са условима прописаним Законом о пољопривредном земљишту'; MH-491's reading of item к) as an exception to čl. 81 st. 1 holds, on a narrower overlap (čl. 8 owners file a request for a decision on legality, not a legalisation request).",
+    "evidence": [
+     "documentation/leads/mh-483-agricultural-land.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPZ čl. 27 st. 2 items а)–в) (kinds of structure) against ZUPG čl. 60 st. 2, čl. 128 st. 3",
+     "ZPZ čl. 36 st. 1 items а), и), ј), к) against ZL čl. 8 st. 1–2, 7–8"
+    ],
+    "note": "Categories of structure sort the cases, but the pairs are across two acts and a discovery schedule (features) takes one act and version at a time; BihLaw/Search.lean would need a hand-built situation type joining both acts. Read instead (semantic). Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPZ within the act (all 88 articles): read pairwise in MH-491 before MH-506; no schedule yet"
+    ],
+    "issue": "MH-509",
+    "note": "No schedule for the ZPZ; the within-act finite-case screen belongs to the retrospective sweep. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "The find-candidates issue of the ZUPG and the ZL. Not searched here."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPZ čl. 36 st. 1 items а), и), ј) ('површине до 500 m²') against ZL čl. 6 st. 2, čl. 8 st. 2, čl. 12 st. 1 ('мања од 400 m2')",
+     "ZPZ čl. 29 st. 3, čl. 36 st. 5 item в) (the legalisation deadline) against ZL čl. 8 st. 1–2 (end of 1991; 31 December 2013)"
+    ],
+    "note": "Cross-act numeric pairs; a schedule takes one act. Read instead: the 500 m² and 400 m² thresholds fix different outcomes (a fee exemption, a procedure), so no outcome clashes; the deadline is read per kind of structure (leads file). Not searched by a tool."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPZ within the act: čl. 33 (fee multipliers by class), čl. 36 st. 1 (500 m² items), čl. 43 (minimum parcel), čl. 58, 71 (lease and concession periods), čl. 74–76 (fines)"
+    ],
+    "issue": "MH-508",
+    "note": "No schedule for the ZPZ yet; the bulk triage of supported searches takes it. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "The ZUPG and ZL amounts, areas and deadlines belong to their find-candidates issue. Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 27, 29 st. 3, 32 st. 5, 34 st. 4, st. 8, 36 st. 1 item к) and st. 5 item в), 81",
+     "ZL čl. 2, 6, 8"
+    ],
+    "note": "Read for conditions that can never hold together. Near miss, not a dead rule: ZPZ čl. 36 st. 1 item к) exempts 'легализације' of structures deemed legally built, while ZL čl. 2 st. 1 defines legalisation 'у смислу овог закона' as subsequent location conditions and permit and ZL čl. 8 gives such structures a decision on legality instead. The ZL definition has another act's scope; read as the procedures of the 'посебни пропис о легализацији', item к) has cases (leads file)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "Not read for dead rules here beyond the provisions above."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 27 st. 2, 32 st. 2, 4, 5, 34 st. 3, 4, 8, 36 st. 5 item в), 81",
+     "ZUPG čl. 59, 61, 62, 125, 128",
+     "ZL čl. 6, 8"
+    ],
+    "note": "Read for duties some case in scope cannot meet. ZPZ čl. 27 st. 2 asks for location conditions where ZUPG čl. 128 st. 3 says they 'нису потребни' (not forbidden: they can still be obtained, čl. 61); ZPZ čl. 34 st. 4 item а) for a legalised house without location conditions is met by urban-technical conditions or replaced by item б) (čl. 32 st. 5); ZPZ čl. 34 st. 8 for structures needing no permit (ZUPG čl. 125) has nothing to attach to, while čl. 32 st. 2 still gates use; the proof of čl. 36 st. 5 item в) is the ZL čl. 8 decision. None impossible."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "Not read here beyond the provisions above."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 2–4, 30, 36 st. 2–3",
+     "ZUPG čl. 2, 4 st. 2, 16 st. 2, 17 st. 2, 71 st. 5–6, 77 st. 1, 90 st. 5, 115 st. 2, 140 st. 2",
+     "ZL čl. 2"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-poljoprivrednom-zemljistu corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata"
+    ],
+    "note": "100 definitions, 3 circles, 3 same-scope pairs. The same-scope pairs are the ZPZ's cumulative definitions (čl. 3 st. 1 and st. 2 'сматрају се и', čl. 4 st. 1 and st. 2 'подразумијева се и', čl. 30 st. 1 and st. 2 'сматра се и'): one meaning, the union, so neither unsatisfiable nor indeterminate. The circles are ZUPG-internal (зграда/објекат, насељено мјесто, пројектовање/исколчавање): recursion that fixes one meaning, left to MH-520 for the act itself. Across the acts: 'легализација' (ZL čl. 2 st. 1) and 'промјена намјене' (ZUPG čl. 2 st. 2 tač. с 9), of a building) have scopes other than the ZPZ's uses, so they are not compared as one term (docs/method.md)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 1 (domain: 'планирање, заштита, уређење, коришћење и располагање пољопривредним земљиштем'), čl. 27–36, 81",
+     "ZL čl. 1, 8"
+    ],
+    "note": "Read for cases of the ZPZ's express domain with no outcome where the two partner acts meet it: the fee and consent for legalised structures (čl. 81, čl. 36 st. 1 item к), ZL čl. 8 st. 8), for extensions (ZL čl. 8 st. 7) and for temporarily kept structures (ZL čl. 13) each have an outcome. Which plan prevails where an Osnova and a spatial plan disagree (ZPZ čl. 6 st. 3) is not a matter the ZPZ names as governed. None found."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "Not searched here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPZ čl. 36 st. 1 item к) (106/22, in force 4 November 2022), čl. 29 st. 3 (106/22), čl. 81 (14/10)",
+     "ZL čl. 8 (93/22, in force 29 September 2022), čl. 18"
+    ],
+    "note": "Read the dates of the provisions that point at each other: between 29 September and 4 November 2022 ZL čl. 8 st. 8 freed owners only 'у складу са условима' of the ZPZ as then worded, an express deferral, so no collision in that window; ZPZ čl. 81 (2010) and ZL (2018) give no colliding pair to order. One consolidated version of each act otherwise; no validity module needed."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act (čl. 1–199)",
+     "ZUPG against ZL (connection ban, removal orders, ZL čl. 18 after 84/19)",
+     "ZL within the act"
+    ],
+    "issue": "MH-520",
+    "note": "The 84/19 transitional overlap with ZL čl. 18 belongs there. Not searched here."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "The pairs read hold no duties on parts of one whole (no quotas, shares or composition rules); the ZPZ fee split of čl. 35 st. 1 (30 % / 70 %) is one rule that sums to 100 %."
+   }
+  ]
+ }
+}
