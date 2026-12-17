@@ -111,3 +111,34 @@ Runtime on the runner host (two build slots shared): triage of all 226 extracted
 of unchanged input 0.1 s, with "outputs: unchanged (nothing to do)" and no file rewritten. After the ledger rebuild
 and after `--force`, the step keys, `answers.json`, `outcomes.jsonl` and `candidates.json` were byte-identical; only
 the runtimes in `state.json` and `REPORT.md` changed.
+
+## The retrospective sweep (MH-509, `mh-509/`)
+
+Lexifina rollout 4 rechecks the whole processed corpus with the enhanced techniques. It does not redo ingestion,
+extraction or a pilot's still-valid evidence. It is one batch over every act that had `norms.jsonl` at the start
+(`batch.json` lists the 229 acts of 259 that had norms; a list, not a `select`, so a change of `triage.py` cannot move the scope), plus a checkpoint kept by `scripts/bulk/retro.py`:
+
+| File | What |
+|---|---|
+| `mh-509/retro/snapshot.json` | the corpus at the start (2946c12): every act, its fingerprint and version, the findings citing it, and for the 30 acts without norms the issue that extracts them (MH-75 tax laws, MH-81 company laws) or why none does (context acts ingested for one finding, constitutional instruments mapped into the FBiH Constitution) |
+| `mh-509/retro/dispositions.json` | by hand: which issue owns each open technique by domain, the decision on `semantic`, findings rechecked, results, throughput |
+| `mh-509/retro/findings-screen.jsonl` | each finding with the enhanced checks whose tool or lead touches its provisions (threshold groups, category and composition leads, definition questions, temporal reasoning) and whether they ran |
+| `mh-509/retro/progress.json`, `RETRO.md` | the checkpoint (per act and technique: ledger status, owner) and the consolidated report |
+| `mh-509/steps/amendment.jsonl` | `scripts/bulk/amend_sweep.py`: `amendment.py`'s look-back lint over the acts the ledger listed pending, resumable, the corpus loaded once |
+
+```bash
+python3 scripts/bulk/batch.py run documentation/bulk/mh-509                 # the batch (resumes; 0.1 s when unchanged)
+python3 scripts/bulk/amend_sweep.py documentation/bulk/mh-509/steps/amendment.jsonl --outstanding   # resumes per act
+python3 scripts/bulk/retro.py build documentation/bulk/mh-509              # after a record and a ledger rebuild
+```
+
+The first session (MH-509) took the techniques a script can carry across all 229 acts. `definition_defect`: every
+definition (1725) and every question (59) read, and the technique is now searched on every extracted act; two
+candidates came out of it (BIH-0419, BIH-0420). `amendment_regression`: every consolidated act amendment.py can rebuild
+was linted (none has a defect only after its amendment), and the rest are `unsupported` (their edits do not record the replaced text). Triage covered every act.
+The rest is owned by three bulk continuations that share the checkpoint: MH-531 (schedules, category and composition
+leads, threshold rechecks of findings), MH-532 and MH-533 (the reading techniques and the temporal rechecks of findings,
+split by domain). The ordinary reading of acts an earlier domain stage searched is not redone wholesale; its reading
+is not recorded per provision, so `semantic` stays pending there and is reopened only where a lead points to it.
+Unlike the ledger, the retro outputs are not checked in CI: they describe the ledger and findings at their last build.
+A session that continues the sweep runs `retro.py build` before and after its record.
