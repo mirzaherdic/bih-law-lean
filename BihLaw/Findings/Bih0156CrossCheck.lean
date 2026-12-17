@@ -320,4 +320,123 @@ theorem settled_on_amending_reading : Settled dated16 (dated16a .amending) := by
 theorem not_genuine_on_amending_reading : ¬ GenuineConflict dated16 (dated16a .amending) :=
   fun ⟨_, hg⟩ => not_genuine_of_settled (Or.inl settled_on_amending_reading) hg
 
+/-! ## Added after the comparison with `BihLaw.Findings.Bih0156` (MH-478)
+
+The blind witness above (G20, first rehabilitation), like the first module's (I60 I61 I63 G81 G83, first
+rehabilitation), reads 49/23 čl. 7 st. 1 as sending every rehabilitation for a listed diagnosis to the
+Fund. The List of 49/23 (Prilog 1, in `corpus/` from MH-473, merged while this cross-check was open) writes
+"доношење рјешења Фонда на основу приједлога Комисије стручно-медицинских консултаната" for both the first
+rehabilitation and the renewal only in G35 and G54.2 G54.4; in the rows G20 and I60 I61 I63 G81 G82 G83 it
+writes it for the renewal only ("Прва рехабилитација након болничког лијечења / постављања дијагнозе
+Обнова рехабилитације … – доношење рјешења Фонда …"). On the List's reading a first rehabilitation for G20
+or a stroke needs no Fund decision under 49/23 either, and both blind witnesses fall away
+(`no_collision_first_G20_on_list_reading`).
+
+This section proves the conflict on a witness the two readings of 49/23 agree on: a **renewal** for M40
+(Hyperkyphosis). 49/23 čl. 7 st. 1 lists M40, and its List row M40 writes "Обнова рехабилитације по
+потреби, зависно од функционалног статуса – доношење рјешења Фонда на основу приједлога Комисије
+стручно-медицинских консултаната"; the List of 69/24 (Prilog 1 (69/24)) and that of 53/26 (Prilog 1) both
+give M40's renewal ("по потреби, зависно од функционалног статуса") "НЕ" under "Претходно одобрење -
+Рјешење Фонда". The 49/23 duty is now stated only where the article and the List agree (`RCase.agree49`),
+so neither reading of 49/23 is assumed. The branch drops "first rehabilitation" and leaves out the
+renewals both rulebooks route by referral in their own article (49/23 čl. 13, 69/24 čl. 11: Z89.1–Z89.8
+and G82). M40's first rehabilitation is for children ("за дјецу до 18 година"); the witness is an adult's
+renewal, so the children's articles (49/23 čl. 11–12, 69/24 čl. 10) stay out. -/
+
+/-- A request with the two facts the renewal case needs. -/
+structure RCase extends Situation where
+  /-- a renewal 49/23 čl. 13 or 69/24 čl. 11 routes by referral (Z89.1–Z89.8, G82) -/
+  referralRenewalArticle : Bool
+  /-- the List of 49/23 (Prilog 1) writes "доношење рјешења Фонда …" for this diagnosis and this (first or
+  renewed) rehabilitation -/
+  fundDecisionIn49List : Bool
+  deriving Repr
+
+/-- The modelled branch, first rehabilitations and renewals alike. -/
+def RCase.branch (c : RCase) : Bool :=
+  c.adult && c.specialisedInstitutionRS && !c.directTransfer && !c.extension && !c.exceptional &&
+    !c.referralRenewalArticle
+
+/-- 49/23 čl. 7 st. 1 and its List say the same about a Fund decision for this case. -/
+def RCase.agree49 (c : RCase) : Bool := c.listedIn49Art7 == c.fundDecisionIn49List
+
+/-- 69/24 čl. 16, as `art16`, with 49/23's requirement stated only where its čl. 7 st. 1 and its List
+agree (čl. 7 st. 1, 2, 4, 6; čl. 6 st. 1–2; Prilog 1). -/
+def art16R : Norm RCase Conduct :=
+  { source := src "čl. 16 (with 49/23 čl. 6 st. 1–2, čl. 7 st. 1, 2, 4, 6, Prilog 1)",
+    scope := fun c => transitionalScope entry69 c.toSituation,
+    deontic := .duty fun c m => c.branch = true → c.agree49 = true →
+      m.meritsDecisionByCommission = c.listedIn49Art7 }
+
+/-- 69/24 čl. 16a, as `art16a`, on the renewal branch too (čl. 7 st. 1, 3, 5, 7; čl. 6 st. 1–2;
+Prilog 1 (69/24), first rehabilitation and renewal columns). -/
+def art16aR (r : Reading) : Norm RCase Conduct :=
+  { source := src "čl. 16a (53/26 čl. 5; with 69/24 čl. 6 st. 1–2, čl. 7 st. 1, 3, 5, 7, Prilog 1 (69/24))",
+    scope := fun c => transitionalScope r.cutoff c.toSituation,
+    deontic := .duty fun c m => c.branch = true → m.meritsDecisionByCommission = c.priorApprovalIn69List }
+
+def τ16R : Temporal RCase :=
+  { validity := { published := .known ⟨2024, 8, 6⟩ (.gazette "69/24" "as in validity69"),
+                  inForce := .known entry69 (.reckoned "published_plus_8" "čl. 19"
+                    "Овај правилник ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."),
+                  appliesFrom := .known entry69 (.reckoned "from_in_force" "čl. 19" "Овај правилник ступа на снагу"),
+                  ends := .unrepealed "as in validity69" },
+    source := src "čl. 19", time := fun c => c.decidedOn }
+
+def τ16aR : Temporal RCase :=
+  { validity := { published := .known ⟨2026, 6, 12⟩ (.gazette "53/26" "as in validity53"),
+                  inForce := .known entry53 (.reckoned "published_plus_8" "čl. 6 of 53/26"
+                    "Овај правилник ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."),
+                  appliesFrom := .known entry53 (.reckoned "from_in_force" "čl. 6 of 53/26" "Овај правилник ступа на снагу"),
+                  ends := .unrepealed "as in validity53" },
+    source := src "čl. 16a; 53/26 čl. 6", time := fun c => c.decidedOn }
+
+/-- The renewal witness: an adult (who had a first rehabilitation for hyperkyphosis as a child) asks for a
+renewal in a specialised institution in RS on a proposal issued on 1. 8. 2024 and filed with the Fund; the
+Fund decides on 1. 7. 2026. M40 is in 49/23 čl. 7 st. 1, its List gives the renewal a Fund decision, and
+the Lists of 69/24 and 53/26 say "НЕ". -/
+def witnessRenewal : RCase :=
+  { witness with firstRehabilitation := false, listedIn49Art7 := true, priorApprovalIn69List := false,
+                 referralRenewalArticle := false, fundDecisionIn49List := true }
+
+theorem collide_renewal : Collide art16R (art16aR .inserted) witnessRenewal := by
+  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, by decide⟩,
+    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, by decide⟩, ?_⟩
+  intro m ⟨h1, h2⟩
+  have e1 : m.meritsDecisionByCommission = true := h1 rfl rfl
+  have e2 : m.meritsDecisionByCommission = false := h2 rfl
+  rw [e1] at e2
+  cases e2
+
+/-- An adult's renewal for hyperkyphosis (M40) on a proposal issued before 14. 8. 2024, decided on
+1. 7. 2026: čl. 16 sends it to 49/23, whose čl. 7 st. 1 and List both have the Fund's Commission and a
+rješenje decide it; čl. 16a, read as the rulebook it is inserted into, to 69/24's procedure, under which
+the renewal needs no prior approval ("НЕ") and the chosen doctor refers. Same conditions, one act, no
+priority clause, both governing on that day. -/
+theorem conflict_renewal : GenuineConflict (art16R.dated τ16R) ((art16aR .inserted).dated τ16aR) :=
+  ⟨witnessRenewal, (genuineAt_dated _ _ _ _ _).2
+    ⟨⟨collide_renewal, unsettled_within_act rfl rfl (fun _ => Iff.rfl) (fun _ h => h) (fun _ h => h)
+        (fun _ h => h) (fun _ h => h)⟩,
+      ⟨show entry69 ≤ witnessRenewal.decidedOn by decide, Or.inl trivial⟩,
+      ⟨show entry53 ≤ witnessRenewal.decidedOn by decide, Or.inl trivial⟩⟩⟩
+
+/-- On the List's reading the blind witness falls away: for a first rehabilitation for G20 the List of
+49/23 writes no Fund decision, its čl. 7 st. 1 lists G20, so they disagree and the formal 49/23 duty asks
+nothing; deciding without the Commission honours both. -/
+theorem no_collision_first_G20_on_list_reading (r : Reading) :
+    ¬ Collide art16R (art16aR r)
+      { witness with referralRenewalArticle := false, fundDecisionIn49List := false } := by
+  intro ⟨_, _, hc⟩
+  exact hc ⟨false⟩ ⟨fun _ h => absurd h (by decide), fun _ => rfl⟩
+
+/-- On the other reading of čl. 16a the renewal collision is settled by *lex specialis* as well. -/
+theorem settled_renewal_on_amending_reading : Settled (art16R.dated τ16R) ((art16aR .amending).dated τ16aR) := by
+  rw [settled_dated]
+  refine settled_specialis_within_act rfl rfl rfl ⟨?_, ?_⟩ (fun _ h => h) (fun _ h => h) (fun _ h => h)
+  · intro t ⟨h1, h2, h3⟩
+    exact ⟨h1, h2, Nat.lt_trans h3 (by decide)⟩
+  · refine ⟨{ witnessRenewal with proposalIssued := ⟨2025, 1, 15⟩ }, ⟨rfl, rfl, by decide⟩, ?_⟩
+    intro ⟨_, _, h⟩
+    exact absurd h (by decide)
+
 end BihLaw.Findings.Bih0156CrossCheck
