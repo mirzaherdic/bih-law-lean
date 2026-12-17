@@ -90,6 +90,8 @@ structure Stay where
   urgent : Bool
   /-- The person went to the state 'u cilju liječenja' (treaty čl. 11 st. 1 tač. 3). -/
   wentForTreatment : Bool
+  /-- A temporary stay is 'ради приватног посла' (rulebook čl. 21 st. 1; added in the MH-450 cross-check). -/
+  privateBusiness : Bool
   /-- The person notified the Fund without delay (ZZO čl. 60 st. 1). -/
   notifiedFund : Bool
   /-- Before departure the person was found not to suffer from the diseases and states of rulebook čl. 21 st. 1. -/
@@ -162,7 +164,8 @@ Conditions encoded: an official trip, regular schooling or a temporary private s
 free of those diseases and states, or no Inoobrazac was issued. Allows: the Fund does not bear the cost. -/
 def rulebookNoCover : Norm Stay Cover :=
   { source := rulebookSource "čl. 21 st. 1 (a contrario), st. 7"
-    scope := fun s => (s.ground = .officialTrip ∨ s.ground = .schooling ∨ s.ground = .temporaryStay) ∧
+    scope := fun s => (s.ground = .officialTrip ∨ s.ground = .schooling ∨
+        (s.ground = .temporaryStay ∧ s.privateBusiness = true)) ∧
       (s.foundFree = false ∨ s.formIssued = false)
     deontic := .permission fun _ c => c = .notBorne }
 
@@ -172,7 +175,8 @@ employee falls, fractures a wrist and needs urgent care that cannot wait; the tr
 employee notifies the Fund at once. -/
 def witness : Stay :=
   { ground := .officialTrip, destination := .serbia, cannotWait := true, urgent := true,
-    wentForTreatment := false, notifiedFund := true, foundFree := false, formIssued := false }
+    wentForTreatment := false, privateBusiness := false, notifiedFund := true, foundFree := false,
+    formIssued := false }
 
 theorem collide : Collide rulebookNoCover lawRight witness := by
   refine ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, Or.inl rfl⟩, ?_, ?_⟩
