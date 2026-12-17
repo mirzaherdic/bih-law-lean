@@ -10,6 +10,7 @@ article text, and `scripts/discovery/run.py` validates every schedule against `c
 |---|---|
 | `scripts/bulk/triage.py` | leads per act: threshold-shaped clauses grouped by article and measure kind, categories, permissions next to duties, sets, exceptions, composition rules, definitions, bound-order dead-rule leads; ranked by domain impact |
 | `scripts/bulk/batch.py` | the batch runner: `run`, `check` (CI), `record` (a draft applicable-analysis record) |
+| `scripts/bulk/reading_leads.py` | MH-532: per act, the provisions to read for the reading techniques: express domain clauses with the parts and headings (`gap`), transitional and final provisions and dates (`temporal_scope`), time limits counted from an entry into force, marked where an amending act wrote them (`impossible_duty`), exclusive 'i' leads and references into paragraphs an amendment moved (`dead_rule`); leads only |
 | `documentation/bulk/<id>/batch.json` | a batch's scope and budget, by hand |
 | `documentation/bulk/<id>/steps/` | step outputs (generated) |
 | `documentation/bulk/<id>/outcomes.jsonl`, `candidates.json`, `REPORT.md` | consolidated coverage outcomes, raw leads, the report (generated) |
@@ -69,7 +70,8 @@ from a stated epoch: `docs/method.md`, "Deterministic discovery"), so every grou
 | `definition_defect` | `definitions.py` on the scope; the questions (circles, two definitions in one scope) | reads each question against the whole act, records the answer (a `REVIEW.md`) |
 | `joint_compliance` | reports the pilot results for the scope's acts; composition leads | formalizes composition rules by hand (`BihLaw/Collective.lean`, experimental, no finding kind) |
 | `dead_rule` | bound-order leads | reads every condition ('i' against 'ili'); proves `DeadRule` |
-| `semantic`, `impossible_duty`, `gap`, `temporal_scope` | nothing | the ordinary reading, compliance conditions, the act's express domain, dates and transitional clauses |
+| `semantic` | nothing | the ordinary reading |
+| `impossible_duty`, `gap`, `temporal_scope` | nothing (`reading_leads.py` lists the provisions to read) | compliance conditions, the act's express domain, dates and transitional clauses |
 
 **How the unattended runner invokes it.** There is no separate agent step inside `batch.py`. A bulk issue (MH-509,
 MH-525, a domain "Find candidates" stage that chooses to use a batch) is run by the agent runner like any other
