@@ -2,428 +2,8 @@
  "batch": "mh-509",
  "acts": [
   {
-   "act": "rs/zakon-o-radu",
-   "fingerprint": "e983319d3f33c950d4171c71723b02525da13db8f688a277d571223a13623646",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-javnim-nabavkama",
-   "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-bankama",
-   "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-koncesijama",
-   "fingerprint": "14aeca35cb286f81af4b23970adc420c966e001c9100e2900aa079540d751c57",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-bankama-republike-srpske",
-   "fingerprint": "7b4b23f63cefc6cf29d052b4e8ef70d2aad449ffcd0916dd72b779f68bd16450",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju",
-   "fingerprint": "2d443d407aef156eec9813fe6adc6f9a62fbbf389fe13c58f0bd1afedba9b870",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti",
-   "fingerprint": "d0fa9c3b80374fb2bfbabd87369fa2968c25fa13efe9d00f7c3d3de6374ba022",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
-   "fingerprint": "6d47121937940d3d8c6e09a939b21bc71e68318f2ecda4ae710bf6086047d9ac",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
-   "fingerprint": "652e12fc5ff4f60e71e7751458994c0b82dc9b13807c2df6742b23d84b70f0fa",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
-   "fingerprint": "aedec85cc44fc974d6cc2670d1e8b8b9ca97c911b15253e3349f0017770a5ef6",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
-   "fingerprint": "7e59dde2ecce7ce6fe801663fda593f885d99e3971fa3a12878ef5dc9a44f360",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
-   "fingerprint": "3081ffa25bffdb2d77f9c1a15a2aefe8d44c59f3d98ac927d98b30be7b58ee80",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-srednjem-obrazovanju-i-vaspitanju",
-   "fingerprint": "0c0401591b0d2b35633f4bbe9e4398856089b316568db8ec03c36a629b52153d",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-radu",
-   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
-   "fingerprint": "08b6ef6810ba41a6c2053a0acee01896262fea1d7b1c45a6bd5b5e0e075225d1",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-velikim-izlozenostima",
-   "fingerprint": "a0e851340e0fdc5b7814727c9b0d14375ccbbc4c2c4f3abe89752b6f120b0d8d",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju",
-   "fingerprint": "9a3eda4cc89805fe6af9b15f2cf44cd3fc1c80580f63c935e6f09347c0ca9fba",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
-   "fingerprint": "855a919398063e0fbfa05a81bf5a251852fc05dbd9d648f2afb957aad324f22c",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-izracunavanju-kapitala-banke",
-   "fingerprint": "3328688607e33049cb371dd88d8ae48ea67139d0b26f392c69315c2630cde8bd",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
-   "fingerprint": "5b9e4c41d1d6f1e717b6c5448c3f1dbfe8b9fb18c0b3f1d502a69034b1d40c1e",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
-   "fingerprint": "33e5e6f88cb8373b1223c7bed75bbeb4aa36738b83d0497f467de10f10868494",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
-   "fingerprint": "231c7568ecb0d0ae2f6179361669e69ce8236fb0d3ab0519f278d1b8336c6363",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
-   "fingerprint": "6dbb6ca611740b79537bd0c17e9306b34ea930111cc6ac66f1f9c828a89a7c2b",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-zdravstvenoj-zastiti",
-   "fingerprint": "7e809362a69637fcc88546220e34fd9b465a44db23a4356b52978f8370e076c9",
-   "norms": true
-  },
-  {
-   "act": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
-   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
-   "fingerprint": "1921d2f19299cf211b131ec42b60d27fb9aeb6652d2c41d7f44aa9104bacc817",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-premjeru-i-katastru-republike-srpske",
-   "fingerprint": "67c38c3f9a0b24292937883ecbe549765e2beb912e92537c8d18f149af9cb516",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
-   "fingerprint": "c9b0ed0c51c31baf2b4c7666c9b11d33a4c8d87dedfee72196889e96c2a47a54",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine",
-   "fingerprint": "dbee33f82f6c35a5abf9727bcf609780c66244bc2aade85f5dd806c11e25a89c",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata",
-   "fingerprint": "673612e59d6f12282a422a3bd9ab2d8841641480498f8f3e219af5a09de54404",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
-   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
-   "fingerprint": "2fb9040cd089adddf63ab8e4acb3b59a16bf46c753026be12464d36f280c86d9",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
-   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
-   "fingerprint": "1531753bb3059b3a52335b333a49c8a9d596e27a73e253df503cfb131a86c4de",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
-   "fingerprint": "e80a4f4b73a4c4a0381992b7e3871fd63758abfabbcd48fc25d5d2edb0045718",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine",
-   "fingerprint": "6652f180aca2b277c3ef01512e0166cfc871468734de2445ed230aad037e2fb3",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
-   "fingerprint": "b2600ebed421007de81847876f26e08b468da76a0a9ee2d3ca0fcaf96a5c6f70",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
-   "fingerprint": "74c7b6facbf93172bf415a0e507279b5b8166f2e4b1c48aed59a36d36a238ae4",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
-   "fingerprint": "88a412497271499c43c0f8d199c26ffa8d72cb93faa843cc57a767384d4c71bc",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-visokom-obrazovanju",
-   "fingerprint": "e79be180a66d14f1246759877c76e98ae6ea4039f78eb1bfa3c6a7fae81390f7",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
-   "fingerprint": "aa2e2062b992b235cb430351f1385268c8a93e1779d41ebccf6d8517335c3807",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
-   "fingerprint": "744232f157a5dcba203a8ee9c1e7e7b95f841b2fdfc060d7f91d7d9d4dc21086",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-misljenjima-porezne-uprave",
-   "fingerprint": "74b92ce86432d06081a279bc1c767be5cf4881018e1d281a367f21d4c417e2d8",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-poreznoj-rezidentnosti",
-   "fingerprint": "84c86ea398d9f5e562f4a2c489f31a8f5883a4d9b45b224f7985269b94cdf42e",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
-   "fingerprint": "022df20c2a267d120ac9cf670b007e3e68716bcc3a2fcd68d53fe6415ab85408",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-sportu-republike-srpske",
-   "fingerprint": "8ff4a79bc84702ba1afba8e6eff6cff7fe321b5d8fdaeb2b5bb4c8211df4e3f5",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
-   "fingerprint": "e806e290c62e8ab4be7e9fc5f2162f33e0b41e1f60e4ebae388d236ddf045814",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
-   "fingerprint": "beeb294c1e63098c1a5158e0959d85964fc88d6aece7dd891decae6b0b6d6fd4",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama",
-   "fingerprint": "7744725b4b419445de0874fd09433d260a2fd610550207e0301eb4f03665d3bb",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
-   "fingerprint": "4ad0fd60a899c3f76aeb91c4478dc07cdd2170104facaf36de8e7db7875dd805",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
-   "fingerprint": "2103b864760189210d075b3e4ca875433085a0b1a230f23aaf583a08f8048999",
-   "norms": true
-  },
-  {
-   "act": "state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda",
-   "fingerprint": "a25c2efa09ab2ebe45e66eba8cafcdec81be9b33cce9674dcd1ab9ae00220fd1",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
-   "fingerprint": "865bc906e24a7239061bf9ae0e74bf08bc3d476a6e4561609404417d75fae5ef",
-   "norms": true
-  },
-  {
-   "act": "state/izborni-zakon-bosne-i-hercegovine",
-   "fingerprint": "bb7d5707b327f8969f6f169fc8d3fdf18e88caf072f6cdcb7a6afa3e9d26c82d",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine",
-   "fingerprint": "3cccdce38c3e2876826d197b096c068901f697844015cf1c0cea871d3037eaaa",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
-   "fingerprint": "5b83ebf1e6578d4a588d0f51705f6b1a499c1268d197917ef349737c9c28730f",
-   "norms": true
-  },
-  {
-   "act": "fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza",
-   "fingerprint": "b313d8eb958534f4057d75ed818fe52d521e415a8bd9ce0e9fe785bfb36ab65b",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-postupku-direktnog-sporazuma",
-   "fingerprint": "6692c9bc1b6973af841c61f8390198187e6ef6b4bfeb73830f56c8c44c984975",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
-   "fingerprint": "88b2eb9f58d0e696173bf85649367a83999295f45a9b4079a50cca6d47ed619b",
-   "norms": true
-  },
-  {
-   "act": "state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu",
-   "fingerprint": "c0a2064138b845eb3296d0603e65e3d7eed790373a87515c822c0cf46beba9ac",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
-   "fingerprint": "ada19cd4fe8457ac779d0370d6310b36fa25f233d9faf18769b6a2e5621dddf2",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
-   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava",
-   "fingerprint": "27dc3b6e5c4494819f14869abd2bf44aa5d0982647f48d88466cf0c34f157a08",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-upravnom-postupku",
-   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-zdravstvenoj-zastiti",
-   "fingerprint": "50972066c165a666f38af56b3794f9554963db0df7de5227a8e16bd7754a9a04",
-   "norms": true
-  },
-  {
-   "act": "rs/zakon-o-obrazovanju-odraslih",
-   "fingerprint": "9353cb6c8d9c747bab675fdc31e03fe9e034f7f6a5ce7dedbd52fd45d5aee4a2",
-   "norms": true
-  },
-  {
-   "act": "state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju",
-   "fingerprint": "f561289949b319e1a78c8a40af9501e867a1f93cbb80fdea3865c986cb423d03",
-   "norms": true
-  },
-  {
-   "act": "state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju",
-   "fingerprint": "e9d14071801a7fd17c52c77b73610b02f0f422a2cf788514d6ab157952100ce2",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-upravnom-postupku",
-   "fingerprint": "0889601a4751d31447df39c73fc5ef95b31dbbe59e680b8a5166b2b74dadbaf5",
-   "norms": true
-  },
-  {
    "act": "brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih",
    "fingerprint": "1a7c66986fd198c9d14345f5ba1cfbfd3e100918966c1931ed796e544a979223",
-   "norms": true
-  },
-  {
-   "act": "fbih/odluka-o-sistemu-internog-upravljanja-u-banci",
-   "fingerprint": "77d612d97a53928a93dda5798d98c9935959595af1f69855de05e786e0dde795",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
-   "fingerprint": "8eec523fc56d0531467a6784ded704ca8c4b092f1ad8b45f51d024c2438e6d43",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
-   "fingerprint": "2f1a83c7f7e5c4c23a3c6eccd7499b95b53cf05d66af138d3839d2451f9d5ec8",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
-   "fingerprint": "7d6ea6b5ebc5471a239931f3389c3dd18616658d632e6ed15089a2ba32a8762f",
-   "norms": true
-  },
-  {
-   "act": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
-   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-azilu",
-   "fingerprint": "2bd65321bd33518cda759fb8683c86d35332d503e52f2cfbc5aeaf37ee93aaa3",
-   "norms": true
-  },
-  {
-   "act": "fbih/zakon-o-koncesijama",
-   "fingerprint": "f7536ad0a8a385daafdbfd5287a9957ae31dcae71ea8f6d9fcfa163dc1b606ab",
-   "norms": true
-  },
-  {
-   "act": "state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke",
-   "fingerprint": "5d93f5238014a00c3b71571bef246f183adfb6a5d2492d80c74a65e83ed091f6",
-   "norms": true
-  },
-  {
-   "act": "state/zakon-o-koncesijama-bosne-i-hercegovine",
-   "fingerprint": "8592272f67ed63f8dc64cf3ffe336a1d79ddec281919e3455c5dbdd1204b6007",
-   "norms": true
-  },
-  {
-   "act": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
-   "fingerprint": "4c05f35a39bfa9eeaf9152f6f7dee858c2a740bc77ac8adb622ba0dab202dd03",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
-   "fingerprint": "107343cd858f0d14fcdeab63a6836e929e946b46c0f32319e22a4f88c2340084",
-   "norms": true
-  },
-  {
-   "act": "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
-   "fingerprint": "6ae0e995770395b45d45b252999d169dee0602cfad3527b676cb89fa2d66349f",
-   "norms": true
-  },
-  {
-   "act": "fbih/ustav-federacije-bosne-i-hercegovine",
-   "fingerprint": "6548407c609af8affccc528e8c485ffc765a9dbd5a3e3e1284be628e2462ba63",
-   "norms": true
-  },
-  {
-   "act": "state/ustav-bosne-i-hercegovine",
-   "fingerprint": "aad4b1b64b2efdbcff0984869830c7c2694742a6fd7133def5c7337449b65d4d",
-   "norms": true
-  },
-  {
-   "act": "rs/ustav-republike-srpske",
-   "fingerprint": "d98f7b2d17f380b0f523fe415e34112a500b08fdb8b4d8312f9761568072290f",
    "norms": true
   },
   {
@@ -447,13 +27,33 @@
    "norms": true
   },
   {
+   "act": "brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "dbee33f82f6c35a5abf9727bcf609780c66244bc2aade85f5dd806c11e25a89c",
+   "norms": true
+  },
+  {
    "act": "brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine",
    "fingerprint": "1bf2701b3c813aa82c87b0299227111b3846a52c88fe885a78b3fc1d004eb3e1",
    "norms": true
   },
   {
+   "act": "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "4c05f35a39bfa9eeaf9152f6f7dee858c2a740bc77ac8adb622ba0dab202dd03",
+   "norms": true
+  },
+  {
+   "act": "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "3cccdce38c3e2876826d197b096c068901f697844015cf1c0cea871d3037eaaa",
+   "norms": true
+  },
+  {
    "act": "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
    "fingerprint": "6b2c47a65bef42e49456c899c100165fd7b249ffcf74426c935f3db9ac74d386",
+   "norms": true
+  },
+  {
+   "act": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "e80a4f4b73a4c4a0381992b7e3871fd63758abfabbcd48fc25d5d2edb0045718",
    "norms": true
   },
   {
@@ -467,8 +67,23 @@
    "norms": true
   },
   {
+   "act": "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "ada19cd4fe8457ac779d0370d6310b36fa25f233d9faf18769b6a2e5621dddf2",
+   "norms": true
+  },
+  {
+   "act": "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "5b83ebf1e6578d4a588d0f51705f6b1a499c1268d197917ef349737c9c28730f",
+   "norms": true
+  },
+  {
    "act": "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima",
    "fingerprint": "a3669d7258aae17b3633b09a61725e4828a76915a0e5718e767e94d35652d145",
+   "norms": true
+  },
+  {
+   "act": "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "6652f180aca2b277c3ef01512e0166cfc871468734de2445ed230aad037e2fb3",
    "norms": true
   },
   {
@@ -482,8 +97,53 @@
    "norms": true
   },
   {
+   "act": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "fingerprint": "5b9e4c41d1d6f1e717b6c5448c3f1dbfe8b9fb18c0b3f1d502a69034b1d40c1e",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
+   "fingerprint": "1921d2f19299cf211b131ec42b60d27fb9aeb6652d2c41d7f44aa9104bacc817",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+   "fingerprint": "b2600ebed421007de81847876f26e08b468da76a0a9ee2d3ca0fcaf96a5c6f70",
+   "norms": true
+  },
+  {
    "act": "canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice",
    "fingerprint": "2187304a1551cb68a3f7983ac1572b87c289552ae9800dd807a0a895b59be57f",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "74c7b6facbf93172bf415a0e507279b5b8166f2e4b1c48aed59a36d36a238ae4",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+   "fingerprint": "107343cd858f0d14fcdeab63a6836e929e946b46c0f32319e22a4f88c2340084",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "c9b0ed0c51c31baf2b4c7666c9b11d33a4c8d87dedfee72196889e96c2a47a54",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+   "fingerprint": "2fb9040cd089adddf63ab8e4acb3b59a16bf46c753026be12464d36f280c86d9",
    "norms": true
   },
   {
@@ -492,8 +152,33 @@
    "norms": true
   },
   {
+   "act": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+   "fingerprint": "7e59dde2ecce7ce6fe801663fda593f885d99e3971fa3a12878ef5dc9a44f360",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+   "fingerprint": "6ae0e995770395b45d45b252999d169dee0602cfad3527b676cb89fa2d66349f",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "norms": true
+  },
+  {
    "act": "canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice",
    "fingerprint": "fc6dd1634b4f903c9d97c77f9d5a6903ae6a122644b386afbff96941e316c7c9",
+   "norms": true
+  },
+  {
+   "act": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
+   "fingerprint": "1531753bb3059b3a52335b333a49c8a9d596e27a73e253df503cfb131a86c4de",
    "norms": true
   },
   {
@@ -502,13 +187,58 @@
    "norms": true
   },
   {
+   "act": "fbih/odluka-o-izracunavanju-kapitala-banke",
+   "fingerprint": "3328688607e33049cb371dd88d8ae48ea67139d0b26f392c69315c2630cde8bd",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-sistemu-internog-upravljanja-u-banci",
+   "fingerprint": "77d612d97a53928a93dda5798d98c9935959595af1f69855de05e786e0dde795",
+   "norms": true
+  },
+  {
    "act": "fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
    "fingerprint": "3a7e4d749c3ef75bae39159f28492f08949883aaa25379da09ee4078645aed94",
    "norms": true
   },
   {
+   "act": "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka",
+   "fingerprint": "6dbb6ca611740b79537bd0c17e9306b34ea930111cc6ac66f1f9c828a89a7c2b",
+   "norms": true
+  },
+  {
    "act": "fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
    "fingerprint": "a3b08a82ebb05e68733964d08c8e21883cd5a527f5453596ea99ef9ae7474acd",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine",
+   "fingerprint": "aa2e2062b992b235cb430351f1385268c8a93e1779d41ebccf6d8517335c3807",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti",
+   "fingerprint": "d0fa9c3b80374fb2bfbabd87369fa2968c25fa13efe9d00f7c3d3de6374ba022",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke",
+   "fingerprint": "744232f157a5dcba203a8ee9c1e7e7b95f841b2fdfc060d7f91d7d9d4dc21086",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava",
+   "fingerprint": "27dc3b6e5c4494819f14869abd2bf44aa5d0982647f48d88466cf0c34f157a08",
+   "norms": true
+  },
+  {
+   "act": "fbih/odluka-o-velikim-izlozenostima",
+   "fingerprint": "a0e851340e0fdc5b7814727c9b0d14375ccbbc4c2c4f3abe89752b6f120b0d8d",
+   "norms": true
+  },
+  {
+   "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+   "fingerprint": "88a412497271499c43c0f8d199c26ffa8d72cb93faa843cc57a767384d4c71bc",
    "norms": true
   },
   {
@@ -522,6 +252,11 @@
    "norms": true
   },
   {
+   "act": "fbih/pravilnik-o-misljenjima-porezne-uprave",
+   "fingerprint": "74b92ce86432d06081a279bc1c767be5cf4881018e1d281a367f21d4c417e2d8",
+   "norms": true
+  },
+  {
    "act": "fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja",
    "fingerprint": "ab2e3c908e4245054dc0bf930dcee8e00bacc1724dd1cdb55267869569bd86c6",
    "norms": true
@@ -532,8 +267,33 @@
    "norms": true
   },
   {
+   "act": "fbih/pravilnik-o-poreznoj-rezidentnosti",
+   "fingerprint": "84c86ea398d9f5e562f4a2c489f31a8f5883a4d9b45b224f7985269b94cdf42e",
+   "norms": true
+  },
+  {
    "act": "fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima",
    "fingerprint": "8ff4ca521a8d13316c69bd29338b2cffa3968edf150aeaebb328c7209d374318",
+   "norms": true
+  },
+  {
+   "act": "fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata",
+   "fingerprint": "673612e59d6f12282a422a3bd9ab2d8841641480498f8f3e219af5a09de54404",
+   "norms": true
+  },
+  {
+   "act": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
+   "fingerprint": "652e12fc5ff4f60e71e7751458994c0b82dc9b13807c2df6742b23d84b70f0fa",
+   "norms": true
+  },
+  {
+   "act": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
+   "fingerprint": "aedec85cc44fc974d6cc2670d1e8b8b9ca97c911b15253e3349f0017770a5ef6",
+   "norms": true
+  },
+  {
+   "act": "fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza",
+   "fingerprint": "b313d8eb958534f4057d75ed818fe52d521e415a8bd9ce0e9fe785bfb36ab65b",
    "norms": true
   },
   {
@@ -547,8 +307,43 @@
    "norms": true
   },
   {
+   "act": "fbih/ustav-federacije-bosne-i-hercegovine",
+   "fingerprint": "6548407c609af8affccc528e8c485ffc765a9dbd5a3e3e1284be628e2462ba63",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine",
+   "fingerprint": "022df20c2a267d120ac9cf670b007e3e68716bcc3a2fcd68d53fe6415ab85408",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-bankama",
+   "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-koncesijama",
+   "fingerprint": "f7536ad0a8a385daafdbfd5287a9957ae31dcae71ea8f6d9fcfa163dc1b606ab",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+   "fingerprint": "8eec523fc56d0531467a6784ded704ca8c4b092f1ad8b45f51d024c2438e6d43",
+   "norms": true
+  },
+  {
    "act": "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
    "fingerprint": "a7b787dc1d1f5feba9611c55246a85579b594f0fc9e757c43f8b35d9f790165e",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "2f1a83c7f7e5c4c23a3c6eccd7499b95b53cf05d66af138d3839d2451f9d5ec8",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "33e5e6f88cb8373b1223c7bed75bbeb4aa36738b83d0497f467de10f10868494",
    "norms": true
   },
   {
@@ -557,8 +352,28 @@
    "norms": true
   },
   {
+   "act": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "norms": true
+  },
+  {
    "act": "fbih/zakon-o-stvarnim-pravima",
    "fingerprint": "79a6a3297cef967b9dfe6062c20ea7e990e5c1ad3d959f70b945b9259a8470a0",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
+   "fingerprint": "7d6ea6b5ebc5471a239931f3389c3dd18616658d632e6ed15089a2ba32a8762f",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-upravnom-postupku",
+   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
+   "norms": true
+  },
+  {
+   "act": "fbih/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "50972066c165a666f38af56b3794f9554963db0df7de5227a8e16bd7754a9a04",
    "norms": true
   },
   {
@@ -942,8 +757,23 @@
    "norms": true
   },
   {
+   "act": "rs/ustav-republike-srpske",
+   "fingerprint": "d98f7b2d17f380b0f523fe415e34112a500b08fdb8b4d8312f9761568072290f",
+   "norms": true
+  },
+  {
    "act": "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske",
    "fingerprint": "d205f6ccb85ce822b801d265b3225794e949cc939f547134d44b46ba5aec1429",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-bankama-republike-srpske",
+   "fingerprint": "7b4b23f63cefc6cf29d052b4e8ef70d2aad449ffcd0916dd72b779f68bd16450",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-koncesijama",
+   "fingerprint": "14aeca35cb286f81af4b23970adc420c966e001c9100e2900aa079540d751c57",
    "norms": true
   },
   {
@@ -957,6 +787,16 @@
    "norms": true
   },
   {
+   "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "fingerprint": "855a919398063e0fbfa05a81bf5a251852fc05dbd9d648f2afb957aad324f22c",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-obrazovanju-odraslih",
+   "fingerprint": "9353cb6c8d9c747bab675fdc31e03fe9e034f7f6a5ce7dedbd52fd45d5aee4a2",
+   "norms": true
+  },
+  {
    "act": "rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista",
    "fingerprint": "3f2db788b00612b7f2fadf3fa7744045fa218f6a13814a94cfddd68ef4404294",
    "norms": true
@@ -967,13 +807,48 @@
    "norms": true
   },
   {
+   "act": "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju",
+   "fingerprint": "2d443d407aef156eec9813fe6adc6f9a62fbbf389fe13c58f0bd1afedba9b870",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "3081ffa25bffdb2d77f9c1a15a2aefe8d44c59f3d98ac927d98b30be7b58ee80",
+   "norms": true
+  },
+  {
    "act": "rs/zakon-o-poljoprivrednom-zemljistu",
    "fingerprint": "4d7bbafce93b4954da5309c96d29367cb46283125ca0e56b40fed353e9d75f52",
    "norms": true
   },
   {
+   "act": "rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju",
+   "fingerprint": "9a3eda4cc89805fe6af9b15f2cf44cd3fc1c80580f63c935e6f09347c0ca9fba",
+   "norms": true
+  },
+  {
    "act": "rs/zakon-o-premjeru-i-katastru-nepokretnosti",
    "fingerprint": "bc63f19a26e022a998580b4512bd1b7f42ce78ed1afeb0a87b62d77a2fd27f4b",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-premjeru-i-katastru-republike-srpske",
+   "fingerprint": "67c38c3f9a0b24292937883ecbe549765e2beb912e92537c8d18f149af9cb516",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-radu",
+   "fingerprint": "e983319d3f33c950d4171c71723b02525da13db8f688a277d571223a13623646",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-sportu-republike-srpske",
+   "fingerprint": "8ff4a79bc84702ba1afba8e6eff6cff7fe321b5d8fdaeb2b5bb4c8211df4e3f5",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-srednjem-obrazovanju-i-vaspitanju",
+   "fingerprint": "0c0401591b0d2b35633f4bbe9e4398856089b316568db8ec03c36a629b52153d",
    "norms": true
   },
   {
@@ -992,13 +867,33 @@
    "norms": true
   },
   {
+   "act": "rs/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e79be180a66d14f1246759877c76e98ae6ea4039f78eb1bfa3c6a7fae81390f7",
+   "norms": true
+  },
+  {
+   "act": "rs/zakon-o-zdravstvenoj-zastiti",
+   "fingerprint": "7e809362a69637fcc88546220e34fd9b465a44db23a4356b52978f8370e076c9",
+   "norms": true
+  },
+  {
    "act": "rs/zakon-o-zemljisnim-knjigama-republike-srpske",
    "fingerprint": "180d5b2009034398cc65109b12a2a01eff7c1e05cc9c72ffcfe35d485f76ad27",
    "norms": true
   },
   {
+   "act": "state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju",
+   "fingerprint": "f561289949b319e1a78c8a40af9501e867a1f93cbb80fdea3865c986cb423d03",
+   "norms": true
+  },
+  {
    "act": "state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne",
    "fingerprint": "b3ea40127f06e67b6c57115dcfd5d9c0578fe34cec5bef645cd7fc617cb0f361",
+   "norms": true
+  },
+  {
+   "act": "state/izborni-zakon-bosne-i-hercegovine",
+   "fingerprint": "bb7d5707b327f8969f6f169fc8d3fdf18e88caf072f6cdcb7a6afa3e9d26c82d",
    "norms": true
   },
   {
@@ -1047,8 +942,18 @@
    "norms": true
   },
   {
+   "act": "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini",
+   "fingerprint": "b68d0415ca6ec6261f21df757b8a1da2f33533d613260d90e411b336199904b7",
+   "norms": true
+  },
+  {
    "act": "state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki",
    "fingerprint": "4d3fe00832fbef8debc69b0a5c3abd674cb0cdc6718bb00f933765b97b422f1f",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+   "fingerprint": "e806e290c62e8ab4be7e9fc5f2162f33e0b41e1f60e4ebae388d236ddf045814",
    "norms": true
   },
   {
@@ -1067,6 +972,11 @@
    "norms": true
   },
   {
+   "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "fingerprint": "beeb294c1e63098c1a5158e0959d85964fc88d6aece7dd891decae6b0b6d6fd4",
+   "norms": true
+  },
+  {
    "act": "state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini",
    "fingerprint": "55d19b1504fd1709e22c669cb74a211f07b4a3dbbc650384a0fe89cc5e88fc8c",
    "norms": true
@@ -1077,13 +987,48 @@
    "norms": true
   },
   {
+   "act": "state/pravilnik-o-postupku-direktnog-sporazuma",
+   "fingerprint": "6692c9bc1b6973af841c61f8390198187e6ef6b4bfeb73830f56c8c44c984975",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama",
+   "fingerprint": "7744725b4b419445de0874fd09433d260a2fd610550207e0301eb4f03665d3bb",
+   "norms": true
+  },
+  {
    "act": "state/pravilnik-o-pracenju-postupaka-javnih-nabavki",
    "fingerprint": "3bca987812e65c6fc0930321770eeb664dffdaaaf2d3b9de2719f78e92e33caf",
    "norms": true
   },
   {
+   "act": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+   "fingerprint": "08b6ef6810ba41a6c2053a0acee01896262fea1d7b1c45a6bd5b5e0e075225d1",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "6d47121937940d3d8c6e09a939b21bc71e68318f2ecda4ae710bf6086047d9ac",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "88b2eb9f58d0e696173bf85649367a83999295f45a9b4079a50cca6d47ed619b",
+   "norms": true
+  },
+  {
    "act": "state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa",
    "fingerprint": "92cd30cd515fb2f3063fb03fe11722a1b805449782d350282a63d91658e36759",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+   "fingerprint": "4ad0fd60a899c3f76aeb91c4478dc07cdd2170104facaf36de8e7db7875dd805",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+   "fingerprint": "2103b864760189210d075b3e4ca875433085a0b1a230f23aaf583a08f8048999",
    "norms": true
   },
   {
@@ -1094,6 +1039,11 @@
   {
    "act": "state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije",
    "fingerprint": "7bf776ef1299d55538eb4d2b7e973ab38194f0f6d400a5cb8ac48c64d9d97f04",
+   "norms": true
+  },
+  {
+   "act": "state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke",
+   "fingerprint": "5d93f5238014a00c3b71571bef246f183adfb6a5d2492d80c74a65e83ed091f6",
    "norms": true
   },
   {
@@ -1117,6 +1067,11 @@
    "norms": true
   },
   {
+   "act": "state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju",
+   "fingerprint": "e9d14071801a7fd17c52c77b73610b02f0f422a2cf788514d6ab157952100ce2",
+   "norms": true
+  },
+  {
    "act": "state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku",
    "fingerprint": "3b5d2ad03215f315d68ee056b3244ab7f53973fcbbd85cef0b7055b0af918eec",
    "norms": true
@@ -1132,8 +1087,28 @@
    "norms": true
   },
   {
+   "act": "state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu",
+   "fingerprint": "c0a2064138b845eb3296d0603e65e3d7eed790373a87515c822c0cf46beba9ac",
+   "norms": true
+  },
+  {
    "act": "state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki",
    "fingerprint": "8bf427dd8711d54e5acf35f7426379b8d0f3a9d5df1da7391263caecfab84323",
+   "norms": true
+  },
+  {
+   "act": "state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda",
+   "fingerprint": "a25c2efa09ab2ebe45e66eba8cafcdec81be9b33cce9674dcd1ab9ae00220fd1",
+   "norms": true
+  },
+  {
+   "act": "state/ustav-bosne-i-hercegovine",
+   "fingerprint": "aad4b1b64b2efdbcff0984869830c7c2694742a6fd7133def5c7337449b65d4d",
+   "norms": true
+  },
+  {
+   "act": "state/zakon-o-azilu",
+   "fingerprint": "2bd65321bd33518cda759fb8683c86d35332d503e52f2cfbc5aeaf37ee93aaa3",
    "norms": true
   },
   {
@@ -1142,8 +1117,33 @@
    "norms": true
   },
   {
+   "act": "state/zakon-o-javnim-nabavkama",
+   "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+   "norms": true
+  },
+  {
+   "act": "state/zakon-o-koncesijama-bosne-i-hercegovine",
+   "fingerprint": "8592272f67ed63f8dc64cf3ffe336a1d79ddec281919e3455c5dbdd1204b6007",
+   "norms": true
+  },
+  {
    "act": "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
    "fingerprint": "ef2eae806733db37a49f5897430faa9c5dac9ba93fd3399cf6af334c94a196db",
+   "norms": true
+  },
+  {
+   "act": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+   "fingerprint": "231c7568ecb0d0ae2f6179361669e69ce8236fb0d3ab0519f278d1b8336c6363",
+   "norms": true
+  },
+  {
+   "act": "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti",
+   "fingerprint": "865bc906e24a7239061bf9ae0e74bf08bc3d476a6e4561609404417d75fae5ef",
+   "norms": true
+  },
+  {
+   "act": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0889601a4751d31447df39c73fc5ef95b31dbbe59e680b8a5166b2b74dadbaf5",
    "norms": true
   }
  ]

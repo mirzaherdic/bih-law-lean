@@ -1,26 +1,10 @@
 {
  "acts": {
-  "rs/zakon-o-visokom-obrazovanju": [
-   {
-    "module": "BihLaw/Collective/Composition.lean",
-    "issue": "MH-364",
-    "provisions": "čl. 53 st. 3, 5 (university senate)",
-    "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
-   }
-  ],
   "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine": [
    {
     "module": "BihLaw/Collective/Composition.lean",
     "issue": "MH-364",
     "provisions": "čl. 52 st. 1, 2, čl. 53 st. 3 (university senate)",
-    "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
-   }
-  ],
-  "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini": [
-   {
-    "module": "BihLaw/Collective/Composition.lean",
-    "issue": "MH-364",
-    "provisions": "čl. 16 st. 1, 4, 5 (university senate)",
     "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
    }
   ],
@@ -37,6 +21,22 @@
     "module": "BihLaw/Collective/Composition.lean",
     "issue": "MH-364",
     "provisions": "čl. 92 st. 3–6, čl. 69 st. 7 (Government)",
+    "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
+   }
+  ],
+  "rs/zakon-o-visokom-obrazovanju": [
+   {
+    "module": "BihLaw/Collective/Composition.lean",
+    "issue": "MH-364",
+    "provisions": "čl. 53 st. 3, 5 (university senate)",
+    "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
+   }
+  ],
+  "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini": [
+   {
+    "module": "BihLaw/Collective/Composition.lean",
+    "issue": "MH-364",
+    "provisions": "čl. 16 st. 1, 4, 5 (university senate)",
     "result": "jointly compliable for every situation the texts allow (one witness composition per body)"
    }
   ]

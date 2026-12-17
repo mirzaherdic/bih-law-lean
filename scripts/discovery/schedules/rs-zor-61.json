@@ -1,0 +1,111 @@
+{
+  "act_dir": "rs/zakon-o-radu",
+  "act": "Zakon o radu",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+  "version": "the corpus consolidation of 1/16 with the later amendments and Constitutional Court decisions of the gazette list applied (not an official consolidated text)",
+  "id": "rs-zor-61",
+  "module": "RsZor61",
+  "title": "RS Zakon o radu čl. 61 st. 2–3: the yearly ceiling on a worker's overtime hours, and the higher maximum a collective agreement may fix",
+  "situation": {
+    "name": "Overtime",
+    "doc": "Overtime of one worker (čl. 60) in one calendar year, by the hours worked overtime in that year and by whether a collective agreement fixes the maximum of čl. 61 st. 3."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "prekovremeni rad radnika u toku kalendarske godine (časova)",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 61 st. 2",
+        "quote": "Radnik u toku kalendarske godine ne može raditi prekovremeno više od 180 časova"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "agreement",
+      "kind": "bool",
+      "name": "kolektivni ugovor utvrđuje maksimalno trajanje prekovremenog rada iz stava 3",
+      "evidence": {
+        "article": "čl. 61 st. 3",
+        "quote": "kolektivnim ugovorom može se utvrditi maksimalno trajanje prekovremenog rada"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Overtime",
+    "doc": "whether the worker's overtime hours are allowed",
+    "values": [
+      {
+        "ctor": "zabranjen",
+        "label": "ne može raditi prekovremeno"
+      },
+      {
+        "ctor": "dopusten",
+        "label": "može se utvrditi maksimalno trajanje prekovremenog rada"
+      }
+    ]
+  },
+  "no_domain_why": "st. 2 and st. 3 only bound overtime from above; overtime within the bounds rests on čl. 60, whose conditions are open terms ('neplaniranog povećanja obima posla', 'u drugim slučajevima kada je to neophodno'), so a gap search on this schedule would list only the hours below the ceilings, which no rule here has to govern",
+  "rules": [
+    {
+      "cite": "čl. 61 st. 2",
+      "norm": "rs/zakon-o-radu#cl-61-2",
+      "when": [
+        [
+          "gt",
+          "hours",
+          180
+        ]
+      ],
+      "out": "zabranjen",
+      "evidence": "Radnik u toku kalendarske godine ne može raditi prekovremeno više od 180 časova.",
+      "unless": [
+        {
+          "field": "agreement",
+          "is": true,
+          "cite": "čl. 61 st. 3",
+          "words": "Izuzetno od stava 2. ovog člana, kolektivnim ugovorom može se utvrditi",
+          "reading": "'Izuzetno od stava 2. ovog člana' makes st. 3 an express exception to st. 2: where a collective agreement fixes the maximum under st. 3, the 180-hour ceiling of st. 2 does not apply, so st. 2 is read for the other workers only. Read without it, st. 2 forbids and st. 3 allows the hours from 181 to 230 for one worker: the noexc variant shows that collision."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 61 st. 3",
+      "norm": "rs/zakon-o-radu#cl-61-3",
+      "given": [
+        [
+          "agreement",
+          true,
+          "kolektivnim ugovorom"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "hours",
+          230
+        ]
+      ],
+      "out": "dopusten",
+      "evidence": "Izuzetno od stava 2. ovog člana, kolektivnim ugovorom može se utvrditi maksimalno trajanje prekovremenog rada do 230 časova godišnje."
+    }
+  ],
+  "readings": [
+    "Measure in whole hours of overtime ('časova') of one worker in one calendar year ('u toku kalendarske godine', 'godišnje'); 'više od 180 časova' strict, 'do 230 časova' inclusive.",
+    "st. 3 is read as allowing the worker's overtime up to the maximum the collective agreement fixes, and the feature 'agreement' as an agreement that fixes it at the 230 hours st. 3 allows; a lower maximum fixed by an agreement would be a measure compared with a measure, which the grid does not take.",
+    "The outcome says whether the hours are allowed: a prohibition (st. 2, 'ne može') and an allowance (st. 3, 'može se utvrditi') of the same hours clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 61 st. 1",
+      "quote": "Prekovremeni rad iz člana 60. ovog zakona ne može trajati više od deset časova sedmično, niti duže od četiri časa dnevno.",
+      "status": "unsupported",
+      "why": "weekly and daily ceilings: other measures than the yearly hours this schedule sorts. st. 3 lets the collective agreement raise only the yearly maximum, so it neither widens nor collides with st. 1 (both clauses of st. 1 are prohibitions of the same kind, which cannot clash with each other)"
+    }
+  ],
+  "known": []
+}

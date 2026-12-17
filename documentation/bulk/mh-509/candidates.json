@@ -108,6 +108,29 @@
    "status": "review"
   },
   {
+   "key": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje|discovery|usk-pson-40|čl. 40 st. 5 tač. a + čl. 40 st. 5 tač. b",
+   "source": "discovery",
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "schedule": "usk-pson-40",
+   "provisions": [
+    "čl. 40 st. 5 tač. a",
+    "čl. 40 st. 5 tač. b"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {},
+    "point": [
+     400
+    ]
+   },
+   "lean": "BihLaw.Discovery.UskPson40.genuine_c40_5_a_c40_5_b",
+   "duplicate_of": [
+    "BIH-0270 (candidate)"
+   ],
+   "status": "duplicate"
+  },
+  {
    "key": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih|definitions|čl. 2 tač. q + čl. 36|same_scope",
    "source": "definitions",
    "act": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
@@ -134,8 +157,10 @@
    "terms": [
     "investitor"
    ],
-   "related": [],
-   "status": "review"
+   "related": [
+    "BIH-0419"
+   ],
+   "status": "related"
   },
   {
    "key": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju|definitions|čl. 4 tač. tt + čl. 95|same_scope",
@@ -353,6 +378,32 @@
    ],
    "related": [],
    "status": "review"
+  },
+  {
+   "key": "fbih/zakon-o-radu|discovery|fbih-zor-38|čl. 38 st. 3 + čl. 38 st. 4",
+   "source": "discovery",
+   "act": "fbih/zakon-o-radu",
+   "schedule": "fbih-zor-38",
+   "provisions": [
+    "čl. 38 st. 3",
+    "čl. 38 st. 4"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 3,
+    "features": {
+     "category": "trudnica",
+     "consent": true
+    },
+    "point": [
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.FbihZor38.settled_c38_3_c38_4",
+   "duplicate_of": [
+    "BIH-0055 (rejected)"
+   ],
+   "status": "duplicate"
   },
   {
    "key": "fbih/zakon-o-stvarnim-pravima|definitions|čl. 5 st. 1 + čl. 5 st. 2|same_scope",
@@ -795,8 +846,10 @@
     "Školski sport",
     "školski sport"
    ],
-   "related": [],
-   "status": "review"
+   "related": [
+    "BIH-0420"
+   ],
+   "status": "related"
   },
   {
    "key": "rs/zakon-o-sportu-republike-srpske|definitions|čl. 144 st. 1 + čl. 21 1) 20)|same_scope",
@@ -840,8 +893,10 @@
    "terms": [
     "sportista"
    ],
-   "related": [],
-   "status": "review"
+   "related": [
+    "BIH-0420"
+   ],
+   "status": "related"
   },
   {
    "key": "rs/zakon-o-stvarnim-pravima|definitions|čl. 5 st. 1 + čl. 5 st. 2|same_scope",

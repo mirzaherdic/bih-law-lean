@@ -96,7 +96,18 @@ class Triage(unittest.TestCase):
 
     def test_dead_rule_lead_and_counted_unit(self):
         self.assertEqual([d["provision"] for d in self.r["leads"]["dead_rule"]], ["čl. 3 st. 1"])
-        self.assertEqual(self.group("čl. 3/age")["tool"], "counted_unit")
+        self.assertEqual(self.group("čl. 3/age")["tool"], "schedule")  # MH-525: run.py takes counted units
+
+    def test_every_triage_unit_word_is_a_counted_unit_of_run_py(self):
+        """MH-525: a group is `schedule` only because run.py's evidence check takes its unit words."""
+        samples = {"dan": "10 dana", "radni dan": "10 radnih dana", "mjesec": "tri mjeseca", "godina": "pet godina",
+                   "sat": "osam sati", "sedmica": "tri sedmice", "član": "pet članova", "radnik": "10 radnika",
+                   "lice": "dva lica", "učenik": "30 učenika", "glas": "pet glasova", "bod": "50 bodova"}
+        for unit, text in samples.items():
+            self.assertTrue(R.counted_amounts(text, unit), unit)
+            kind = next((k for k, rx in T.MEASURE_RES if rx.search(text)), None)
+            self.assertEqual(T.SCHEDULE_TOOL[kind], "schedule", text)
+        self.assertEqual(set(T.SCHEDULE_TOOL.values()), {"schedule"})
 
     def test_a_ladder_of_bands_is_no_dead_rule_lead(self):
         text = "škola do 250 učenika, 0,25 izvršioca, škola od 251-500 učenika, 0,50 izvršioca i škola preko 750 učenika"

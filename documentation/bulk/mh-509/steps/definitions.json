@@ -1,76 +1,278 @@
 {
- "command": "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-radu corpus/state/zakon-o-javnim-nabavkama corpus/fbih/zakon-o-bankama corpus/rs/zakon-o-koncesijama corpus/rs/zakon-o-bankama-republike-srpske corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju corpus/fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti corpus/state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak corpus/canton-unsko-sanski/zakon-o-srednjem-obrazovanju corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/rs/zakon-o-srednjem-obrazovanju-i-vaspitanju corpus/fbih/zakon-o-radu corpus/state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini corpus/fbih/odluka-o-velikim-izlozenostima corpus/rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju corpus/fbih/odluka-o-izracunavanju-kapitala-banke corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje corpus/fbih/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine corpus/fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka corpus/rs/zakon-o-zdravstvenoj-zastiti corpus/canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske corpus/canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine corpus/fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje corpus/canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama corpus/rs/zakon-o-visokom-obrazovanju corpus/fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine corpus/fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke corpus/fbih/pravilnik-o-misljenjima-porezne-uprave corpus/fbih/pravilnik-o-poreznoj-rezidentnosti corpus/fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine corpus/rs/zakon-o-sportu-republike-srpske corpus/state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino corpus/state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza corpus/state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama corpus/state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza corpus/state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda corpus/state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/state/izborni-zakon-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza corpus/state/pravilnik-o-postupku-direktnog-sporazuma corpus/state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza corpus/state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju corpus/fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava corpus/fbih/zakon-o-upravnom-postupku corpus/fbih/zakon-o-zdravstvenoj-zastiti corpus/rs/zakon-o-obrazovanju-odraslih corpus/state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju corpus/state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju corpus/state/zakon-o-upravnom-postupku corpus/brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih corpus/fbih/odluka-o-sistemu-internog-upravljanja-u-banci corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine corpus/state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini corpus/state/zakon-o-azilu corpus/fbih/zakon-o-koncesijama corpus/state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke corpus/state/zakon-o-koncesijama-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih corpus/canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu corpus/fbih/ustav-federacije-bosne-i-hercegovine corpus/state/ustav-bosne-i-hercegovine corpus/rs/ustav-republike-srpske corpus/brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku corpus/brcko/statut-brcko-distrikta-bosne-i-hercegovine corpus/brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu corpus/brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima corpus/brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine corpus/canton-posavski/zakon-o-zdravstvenoj-zastiti corpus/canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice corpus/canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija corpus/canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice corpus/fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja corpus/fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine corpus/fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja corpus/fbih/pravilnik-o-poreznim-prijavama corpus/fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima corpus/fbih/pravilnik-o-transfernim-cijenama corpus/fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-stvarnim-pravima corpus/fbih/zakon-o-zdravstvenom-osiguranju corpus/fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine corpus/rs/odluka-o-izracunavanju-kapitala-banaka corpus/rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora corpus/rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom corpus/rs/odluka-o-sistemu-upravljanja-u-banci corpus/rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka corpus/rs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj corpus/rs/odluka-o-velikim-izlozenostima corpus/rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata corpus/rs/pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli corpus/rs/pravilnik-o-amortizaciji-stalnih-sredstava-u-poreske-svrhe corpus/rs/pravilnik-o-finansiranju-komisija-za-izlaganje-na-javni-uvid-podataka-o-nepokretnostima-i-utvrdjivanje-prava-na-nepokretnostima corpus/rs/pravilnik-o-formi-i-sadrzaju-obrazaca-i-poreskih-prijava-poreza-na-dobit corpus/rs/pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista corpus/rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije corpus/rs/pravilnik-o-listi-profesionalnih-bolesti corpus/rs/pravilnik-o-listi-tjelesnih-ostecenja corpus/rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti corpus/rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica corpus/rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola corpus/rs/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice corpus/rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli corpus/rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja corpus/rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik corpus/rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima corpus/rs/pravilnik-o-postupku-javnog-konkursa-za-raspolaganje-nepokretnostima-u-svojini-republike-srpske-i-jedinica-lokalne-samouprave corpus/rs/pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-poreza-na-dohodak corpus/rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica corpus/rs/pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-zastite-u-inostranstvu corpus/rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj corpus/rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli corpus/rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova corpus/rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara corpus/rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad corpus/rs/pravilnik-o-postupku-utvrdjivanja-radnih-mjesta-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem corpus/rs/pravilnik-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-vodjenju-podataka-u-maticnoj-evidenciji-i-izgledu-sadrzaju-i-postupku-izdavanja-i-upotrebe-elektronske-zdravstvene-kartice corpus/rs/pravilnik-o-postupku-za-prijem-u-radni-odnos-u-srednjoj-skoli-i-nacinu-bodovanja-kriterijuma-za-prijem corpus/rs/pravilnik-o-primjeni-normativa-rashoda-za-utvrdjivanje-kala-rastura-kvara-i-loma corpus/rs/pravilnik-o-radnoj-knjizici corpus/rs/pravilnik-o-registraciji-kolektivnih-ugovora corpus/rs/pravilnik-o-registraciji-ugovora-o-radu-van-prostorija-poslodavca-i-ugovora-o-radu-kucnog-pomocnog-osoblja corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-gimnaziji corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-muzickim-skolama corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-i-obrascima-javnih-isprava-u-srednjoj-skoli corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-knjiga-i-evidencija-i-pravila-za-uskladjivanje-prihoda-i-rashoda-od-samostalne-djelatnosti corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-cijena-nepokretnosti corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-ugovora-o-koncesijama corpus/rs/pravilnik-o-sadrzaju-pismenog-obracuna-plate corpus/rs/pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj corpus/rs/pravilnik-o-standardima-rada-nastavnika-i-strucnih-saradnika-u-srednjoj-skoli corpus/rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje corpus/rs/pravilnik-o-upisu-i-nacinu-polaganja-ispita-vanrednih-ucenika corpus/rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar corpus/rs/pravilnik-o-uslovima-i-nacinu-oporezivanja-porezom-po-odbitku corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije-49-23 corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinskih-sredstava corpus/rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora corpus/rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja corpus/rs/pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-prostorija-i-garaza corpus/rs/pravilnik-o-visini-i-nacinu-placanja-participacije corpus/rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu corpus/rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova corpus/rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima corpus/rs/pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-autorskim-pravima-i-prava-industrijske-svojine corpus/rs/pravilnik-o-zdravstvenoj-zastiti-sportista corpus/rs/uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade corpus/rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude corpus/rs/uredba-o-medicinskom-vjestacenju-u-penzijskom-i-invalidskom-osiguranju corpus/rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje corpus/rs/zakon-o-agenciji-za-bankarstvo-republike-srpske corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata corpus/rs/zakon-o-nasljedjivanju corpus/rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista corpus/rs/zakon-o-opstem-upravnom-postupku corpus/rs/zakon-o-poljoprivrednom-zemljistu corpus/rs/zakon-o-premjeru-i-katastru-nepokretnosti corpus/rs/zakon-o-stvarnim-pravima corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju corpus/rs/zakon-o-vanparnicnom-postupku corpus/rs/zakon-o-zemljisnim-knjigama-republike-srpske corpus/state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne corpus/state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki corpus/state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini corpus/state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama corpus/state/odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini corpus/state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki corpus/state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini corpus/state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora corpus/state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine corpus/state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini corpus/state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke corpus/state/pravilnik-o-pracenju-postupaka-javnih-nabavki corpus/state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa corpus/state/pravilnik-o-registru-ugovora-o-koncesijama corpus/state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije corpus/state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini corpus/state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama corpus/state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima corpus/state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne corpus/state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku corpus/state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda corpus/state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti corpus/state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki corpus/state/zakon-o-centralnoj-banci-bosne-i-hercegovine corpus/state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine",
+ "command": "python3 scripts/corpus/definitions.py corpus/brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih corpus/brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku corpus/brcko/statut-brcko-distrikta-bosne-i-hercegovine corpus/brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu corpus/brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima corpus/brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine corpus/brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine corpus/canton-posavski/zakon-o-zdravstvenoj-zastiti corpus/canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje corpus/canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice corpus/canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih corpus/canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju corpus/canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju corpus/canton-unsko-sanski/zakon-o-srednjem-obrazovanju corpus/canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice corpus/canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona corpus/fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja corpus/fbih/odluka-o-izracunavanju-kapitala-banke corpus/fbih/odluka-o-sistemu-internog-upravljanja-u-banci corpus/fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine corpus/fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka corpus/fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine corpus/fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti corpus/fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke corpus/fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava corpus/fbih/odluka-o-velikim-izlozenostima corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama corpus/fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-misljenjima-porezne-uprave corpus/fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja corpus/fbih/pravilnik-o-poreznim-prijavama corpus/fbih/pravilnik-o-poreznoj-rezidentnosti corpus/fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima corpus/fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak corpus/fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza corpus/fbih/pravilnik-o-transfernim-cijenama corpus/fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine corpus/fbih/ustav-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-bankama corpus/fbih/zakon-o-koncesijama corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-radu corpus/fbih/zakon-o-stvarnim-pravima corpus/fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-upravnom-postupku corpus/fbih/zakon-o-zdravstvenoj-zastiti corpus/fbih/zakon-o-zdravstvenom-osiguranju corpus/fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine corpus/rs/odluka-o-izracunavanju-kapitala-banaka corpus/rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora corpus/rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom corpus/rs/odluka-o-sistemu-upravljanja-u-banci corpus/rs/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka corpus/rs/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/rs/odluka-o-uslovima-i-postupku-izdavanja-dozvola-odobrenja-i-saglasnosti-bankama-koje-obavljaju-djelatnost-u-republici-srpskoj corpus/rs/odluka-o-velikim-izlozenostima corpus/rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata corpus/rs/pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli corpus/rs/pravilnik-o-amortizaciji-stalnih-sredstava-u-poreske-svrhe corpus/rs/pravilnik-o-finansiranju-komisija-za-izlaganje-na-javni-uvid-podataka-o-nepokretnostima-i-utvrdjivanje-prava-na-nepokretnostima corpus/rs/pravilnik-o-formi-i-sadrzaju-obrazaca-i-poreskih-prijava-poreza-na-dobit corpus/rs/pravilnik-o-katastarskom-klasiranju-i-bonitiranju-zemljista corpus/rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije corpus/rs/pravilnik-o-listi-profesionalnih-bolesti corpus/rs/pravilnik-o-listi-tjelesnih-ostecenja corpus/rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova corpus/rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-sistema-masovne-procjene-vrijednosti-nepokretnosti-i-sadrzaju-i-nacinu-vodjenja-registra-procijenjenih-vrijednosti-nepokretnosti corpus/rs/pravilnik-o-nacinu-utvrdjivanja-trzisne-vrijednosti-transakcija-izmedju-povezanih-lica corpus/rs/pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola corpus/rs/pravilnik-o-obliku-i-sadrzaju-poreskih-prijava-i-poreske-kartice corpus/rs/pravilnik-o-ocjenjivanju-ucenika-u-nastavi-i-polaganju-ispita-u-srednjoj-skoli corpus/rs/pravilnik-o-osnovama-standarda-i-normativa-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja corpus/rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik corpus/rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima corpus/rs/pravilnik-o-postupku-javnog-konkursa-za-raspolaganje-nepokretnostima-u-svojini-republike-srpske-i-jedinica-lokalne-samouprave corpus/rs/pravilnik-o-postupku-nacinu-obracuna-i-ostvarivanja-prava-na-oslobadjanje-i-prava-na-odbitak-od-poreske-osnovice-poreza-na-dohodak corpus/rs/pravilnik-o-postupku-obavljanja-kontrole-izvrsavanja-zakljucenih-ugovora-i-postupku-zastite-prava-osiguranih-lica corpus/rs/pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-i-nacinu-ostvarivanja-zdravstvene-zastite-u-inostranstvu corpus/rs/pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj corpus/rs/pravilnik-o-postupku-sprovodjenja-strucno-pedagoskog-nadzora-u-srednjoj-skoli corpus/rs/pravilnik-o-postupku-stavljanja-promjeni-statusa-ili-brisanju-lijekova-sa-liste-lijekova-i-programa-lijekova corpus/rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara corpus/rs/pravilnik-o-postupku-utvrdjivanja-privremene-sprijecenosti-za-rad corpus/rs/pravilnik-o-postupku-utvrdjivanja-radnih-mjesta-na-kojima-se-staz-osiguranja-racuna-sa-uvecanim-trajanjem corpus/rs/pravilnik-o-postupku-utvrdjivanja-svojstva-osiguranog-lica-vodjenju-podataka-u-maticnoj-evidenciji-i-izgledu-sadrzaju-i-postupku-izdavanja-i-upotrebe-elektronske-zdravstvene-kartice corpus/rs/pravilnik-o-postupku-za-prijem-u-radni-odnos-u-srednjoj-skoli-i-nacinu-bodovanja-kriterijuma-za-prijem corpus/rs/pravilnik-o-primjeni-normativa-rashoda-za-utvrdjivanje-kala-rastura-kvara-i-loma corpus/rs/pravilnik-o-radnoj-knjizici corpus/rs/pravilnik-o-registraciji-kolektivnih-ugovora corpus/rs/pravilnik-o-registraciji-ugovora-o-radu-van-prostorija-poslodavca-i-ugovora-o-radu-kucnog-pomocnog-osoblja corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-gimnaziji corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-muzickim-skolama corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-i-obrascima-javnih-isprava-u-srednjoj-skoli corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-knjiga-i-evidencija-i-pravila-za-uskladjivanje-prihoda-i-rashoda-od-samostalne-djelatnosti corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-cijena-nepokretnosti corpus/rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-ugovora-o-koncesijama corpus/rs/pravilnik-o-sadrzaju-pismenog-obracuna-plate corpus/rs/pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj corpus/rs/pravilnik-o-standardima-rada-nastavnika-i-strucnih-saradnika-u-srednjoj-skoli corpus/rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje corpus/rs/pravilnik-o-upisu-i-nacinu-polaganja-ispita-vanrednih-ucenika corpus/rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar corpus/rs/pravilnik-o-uslovima-i-nacinu-oporezivanja-porezom-po-odbitku corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije-49-23 corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinskih-sredstava corpus/rs/pravilnik-o-uslovima-nacinu-i-postupku-ostvarivanja-prava-na-oporezivanje-dohotka-iz-stranih-izvora corpus/rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja corpus/rs/pravilnik-o-uspostavljanju-i-vodjenju-knjige-ulozenih-ugovora-o-prodaji-poslovnih-zgrada-poslovnih-prostorija-i-garaza corpus/rs/pravilnik-o-visini-i-nacinu-placanja-participacije corpus/rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu corpus/rs/pravilnik-o-vodjenju-knjige-ulozenih-ugovora-o-otkupu-stambenih-zgrada-i-stanova corpus/rs/pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima corpus/rs/pravilnik-o-vrsti-i-visini-troskova-neophodnih-za-ostvarivanje-prihoda-po-osnovu-autorskih-prava-prava-srodnih-autorskim-pravima-i-prava-industrijske-svojine corpus/rs/pravilnik-o-zdravstvenoj-zastiti-sportista corpus/rs/uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade corpus/rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude corpus/rs/uredba-o-medicinskom-vjestacenju-u-penzijskom-i-invalidskom-osiguranju corpus/rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje corpus/rs/ustav-republike-srpske corpus/rs/zakon-o-agenciji-za-bankarstvo-republike-srpske corpus/rs/zakon-o-bankama-republike-srpske corpus/rs/zakon-o-koncesijama corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata corpus/rs/zakon-o-nasljedjivanju corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju corpus/rs/zakon-o-obrazovanju-odraslih corpus/rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista corpus/rs/zakon-o-opstem-upravnom-postupku corpus/rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/rs/zakon-o-poljoprivrednom-zemljistu corpus/rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju corpus/rs/zakon-o-premjeru-i-katastru-nepokretnosti corpus/rs/zakon-o-premjeru-i-katastru-republike-srpske corpus/rs/zakon-o-radu corpus/rs/zakon-o-sportu-republike-srpske corpus/rs/zakon-o-srednjem-obrazovanju-i-vaspitanju corpus/rs/zakon-o-stvarnim-pravima corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju corpus/rs/zakon-o-vanparnicnom-postupku corpus/rs/zakon-o-visokom-obrazovanju corpus/rs/zakon-o-zdravstvenoj-zastiti corpus/rs/zakon-o-zemljisnim-knjigama-republike-srpske corpus/state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju corpus/state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne corpus/state/izborni-zakon-bosne-i-hercegovine corpus/state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki corpus/state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini corpus/state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini corpus/state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine corpus/state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama corpus/state/odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini corpus/state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini corpus/state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki corpus/state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino corpus/state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini corpus/state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora corpus/state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine corpus/state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza corpus/state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini corpus/state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke corpus/state/pravilnik-o-postupku-direktnog-sporazuma corpus/state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama corpus/state/pravilnik-o-pracenju-postupaka-javnih-nabavki corpus/state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini corpus/state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost corpus/state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza corpus/state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa corpus/state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza corpus/state/pravilnik-o-registru-ugovora-o-koncesijama corpus/state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije corpus/state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke corpus/state/pravilnik-o-vodjenju-drzavnog-registra-akreditiranih-visokoskolskih-ustanova-u-bosni-i-hercegovini corpus/state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama corpus/state/protokol-13-evropske-konvencije-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne-u-svim-okolnostima corpus/state/protokol-broj-6-uz-konvenciju-o-zastiti-ljudskih-prava-i-osnovnih-sloboda-koji-se-odnosi-na-ukidanje-smrtne-kazne corpus/state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju corpus/state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku corpus/state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda corpus/state/uputstvo-o-primjeni-ciljanih-i-proporcionalnih-mjera-prema-rizicnim-neprofitnim-organizacijama-s-ciljem-sprecavanja-zloupotrebe-neprofitnih-organizacija-za-finansiranje-teroristickih-aktivnosti corpus/state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu corpus/state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki corpus/state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda corpus/state/ustav-bosne-i-hercegovine corpus/state/zakon-o-azilu corpus/state/zakon-o-centralnoj-banci-bosne-i-hercegovine corpus/state/zakon-o-javnim-nabavkama corpus/state/zakon-o-koncesijama-bosne-i-hercegovine corpus/state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine corpus/state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti corpus/state/zakon-o-upravnom-postupku",
  "acts": {
-  "rs/zakon-o-radu": {
-   "definitions": 14,
+  "brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/statut-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 3,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 16,
+   "circles": {},
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "davalac koncesije"
+     ],
+     "provisions": [
+      "čl. 2 tač. a",
+      "čl. 4"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 5,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 34,
+   "circles": {},
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "obrazovanje odraslih"
+     ],
+     "provisions": [
+      "čl. 2 tač. o",
+      "čl. 32"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 9,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 13,
+   "circles": {
+    "needs_interpretation": 2
+   },
+   "questions": []
+  },
+  "brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu": {
+   "definitions": 1,
+   "circles": {
+    "needs_interpretation": 1
+   },
+   "questions": []
+  },
+  "brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 6,
+   "circles": {},
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "službenom evidencijom"
+     ],
+     "provisions": [
+      "čl. 156 st. 4",
+      "čl. 17 st. 2"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 24,
+   "circles": {
+    "harmless_recursion?": 1,
+    "needs_interpretation": 1
+   },
+   "questions": []
+  },
+  "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima": {
+   "definitions": 5,
+   "circles": {
+    "needs_interpretation": 1
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "stvari"
+     ],
+     "provisions": [
+      "čl. 6 st. 1",
+      "čl. 6 st. 2"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine": {
+   "definitions": 39,
+   "circles": {
+    "harmless_recursion?": 1,
+    "needs_interpretation": 2
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "akreditacija"
+     ],
+     "provisions": [
+      "čl. 132",
+      "čl. 2 tač. k"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "javno zdravstvo"
+     ],
+     "provisions": [
+      "čl. 49",
+      "čl. 49 st. 2"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "canton-posavski/zakon-o-zdravstvenoj-zastiti": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
+  "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo": {
+   "definitions": 64,
    "circles": {
     "multiple_meanings?": 1,
-    "needs_interpretation": 1
+    "needs_interpretation": 3
    },
    "questions": [
     {
      "kind": "circle",
      "class": "multiple_meanings?",
      "terms": [
-      "Pravilnikom o radu"
+      "Sigurnost"
      ],
      "provisions": [
-      "čl. 7 st. 3"
+      "čl. 85 st. 3"
      ],
      "related": []
     }
    ]
   },
-  "state/zakon-o-javnim-nabavkama": {
-   "definitions": 43,
+  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": {
+   "definitions": 11,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti": {
+   "definitions": 6,
    "circles": {
-    "harmless_recursion?": 2,
-    "needs_interpretation": 2,
-    "no_meaning?": 1
+    "needs_interpretation": 1
+   },
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-obrazovanju-odraslih": {
+   "definitions": 32,
+   "circles": {
+    "needs_interpretation": 1
    },
    "questions": [
     {
-     "kind": "circle",
-     "class": "no_meaning?",
-     "terms": [
-      "Postupak javne nabavke",
-      "Sektorski ugovorni organ",
-      "ugovorni organ"
-     ],
-     "provisions": [
-      "čl. 1 st. 2",
-      "čl. 2 st. 1 tač. b",
-      "čl. 5"
-     ],
-     "related": []
-    },
-    {
      "kind": "same_term_same_scope",
      "class": "same_scope",
      "terms": [
-      "alternativna ponuda"
+      "obrazovanje odraslih"
      ],
      "provisions": [
-      "čl. 2 st. 1 tač. m",
-      "čl. 59"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "ugovorni organ"
-     ],
-     "provisions": [
-      "čl. 2 st. 1 tač. b",
-      "čl. 4 st. 1"
+      "čl. 2 tač. q",
+      "čl. 36"
      ],
      "related": []
     }
    ]
   },
-  "fbih/zakon-o-bankama": {
+  "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju": {
+   "definitions": 5,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija": {
+   "definitions": 12,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju": {
    "definitions": 50,
    "circles": {
     "harmless_recursion?": 1,
@@ -81,11 +283,25 @@
      "kind": "same_term_same_scope",
      "class": "same_scope",
      "terms": [
-      "povezana lica"
+      "investitor"
      ],
      "provisions": [
-      "čl. 2",
-      "čl. 2 tač. u"
+      "čl. 4 tač. qq",
+      "čl. 91"
+     ],
+     "related": [
+      "BIH-0419"
+     ]
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "nadzorni organ"
+     ],
+     "provisions": [
+      "čl. 4 tač. tt",
+      "čl. 95"
      ],
      "related": []
     },
@@ -93,89 +309,15 @@
      "kind": "same_term_same_scope",
      "class": "same_scope",
      "terms": [
-      "ukidanje saglasnosti agencije"
+      "uređenje građevinskog zemljišta"
      ],
      "provisions": [
-      "čl. 53 st. 2",
-      "čl. 65 st. 13"
+      "čl. 55",
+      "čl. 55 st. 2"
      ],
      "related": []
     }
    ]
-  },
-  "rs/zakon-o-koncesijama": {
-   "definitions": 10,
-   "circles": {
-    "harmless_recursion?": 1
-   },
-   "questions": []
-  },
-  "rs/zakon-o-bankama-republike-srpske": {
-   "definitions": 53,
-   "circles": {
-    "needs_interpretation": 2,
-    "no_meaning?": 1
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "no_meaning?",
-     "terms": [
-      "banka",
-      "bankarska grupa",
-      "država porijekla",
-      "holding",
-      "lice u finansijskom sektoru",
-      "mješoviti holding",
-      "nadređena banka u bankarskoj grupi",
-      "predstavništvo",
-      "regulatorni organ",
-      "strana banka",
-      "učešće"
-     ],
-     "provisions": [
-      "čl. 2 1)",
-      "čl. 2 1) 19)",
-      "čl. 2 1) 2)",
-      "čl. 2 1) 20)",
-      "čl. 2 1) 21)",
-      "čl. 2 1) 22)",
-      "čl. 2 1) 4)",
-      "čl. 2 1) 5)",
-      "čl. 2 1) 6)",
-      "čl. 2 1) 7)",
-      "čl. 2 1) 9)"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju": {
-   "definitions": 34,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti": {
-   "definitions": 3,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost": {
-   "definitions": 14,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit": {
-   "definitions": 15,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
   },
   "canton-unsko-sanski/zakon-o-srednjem-obrazovanju": {
    "definitions": 30,
@@ -196,73 +338,46 @@
     }
    ]
   },
-  "rs/zakon-o-penzijskom-i-invalidskom-osiguranju": {
+  "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu": {
    "definitions": 2,
-   "circles": {
-    "multiple_meanings?": 1
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "stažom osiguranja"
-     ],
-     "provisions": [
-      "čl. 23"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "rs/zakon-o-srednjem-obrazovanju-i-vaspitanju": {
-   "definitions": 23,
-   "circles": {
-    "needs_interpretation": 2
-   },
-   "questions": []
-  },
-  "fbih/zakon-o-radu": {
-   "definitions": 4,
    "circles": {},
    "questions": []
   },
-  "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini": {
-   "definitions": 13,
+  "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona": {
+   "definitions": 1,
    "circles": {},
    "questions": []
   },
-  "fbih/odluka-o-velikim-izlozenostima": {
-   "definitions": 14,
+  "canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona": {
+   "definitions": 49,
    "circles": {
     "harmless_recursion?": 1,
     "needs_interpretation": 3
    },
-   "questions": []
-  },
-  "rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "rs/zakon-o-obaveznom-zdravstvenom-osiguranju": {
-   "definitions": 7,
-   "circles": {
-    "no_meaning?": 1
-   },
    "questions": [
     {
-     "kind": "circle",
-     "class": "no_meaning?",
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
      "terms": [
-      "Osiguranik"
+      "nastava na daljinu"
      ],
      "provisions": [
-      "čl. 15"
+      "čl. 2 tač. dd",
+      "čl. 51 st. 10"
      ],
      "related": []
     }
    ]
+  },
+  "fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
   },
   "fbih/odluka-o-izracunavanju-kapitala-banke": {
    "definitions": 90,
@@ -309,8 +424,217 @@
     }
    ]
   },
-  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": {
+  "fbih/odluka-o-sistemu-internog-upravljanja-u-banci": {
+   "definitions": 37,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 2
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Finansijski instrumenti"
+     ],
+     "provisions": [
+      "čl. 50 st. 9"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "naknade"
+     ],
+     "provisions": [
+      "čl. 2 st. 1",
+      "čl. 2 st. 1 tač. r"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka": {
+   "definitions": 18,
+   "circles": {
+    "needs_interpretation": 2
+   },
+   "questions": []
+  },
+  "fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
+   "definitions": 13,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti": {
+   "definitions": 3,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/odluka-o-velikim-izlozenostima": {
+   "definitions": 14,
+   "circles": {
+    "harmless_recursion?": 1,
+    "needs_interpretation": 3
+   },
+   "questions": []
+  },
+  "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama": {
+   "definitions": 17,
+   "circles": {
+    "needs_interpretation": 1
+   },
+   "questions": []
+  },
+  "fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-misljenjima-porezne-uprave": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-poreznim-prijavama": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-poreznoj-rezidentnosti": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit": {
+   "definitions": 15,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza": {
+   "definitions": 3,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/pravilnik-o-transfernim-cijenama": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/ustav-federacije-bosne-i-hercegovine": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine": {
    "definitions": 11,
+   "circles": {
+    "needs_interpretation": 2
+   },
+   "questions": []
+  },
+  "fbih/zakon-o-bankama": {
+   "definitions": 50,
+   "circles": {
+    "harmless_recursion?": 1,
+    "needs_interpretation": 3
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "povezana lica"
+     ],
+     "provisions": [
+      "čl. 2",
+      "čl. 2 tač. u"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "ukidanje saglasnosti agencije"
+     ],
+     "provisions": [
+      "čl. 53 st. 2",
+      "čl. 65 st. 13"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "fbih/zakon-o-koncesijama": {
+   "definitions": 3,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine": {
+   "definitions": 5,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine": {
+   "definitions": 1,
    "circles": {},
    "questions": []
   },
@@ -348,863 +672,12 @@
     }
    ]
   },
-  "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine": {
-   "definitions": 5,
-   "circles": {
-    "harmless_recursion?": 1
-   },
-   "questions": []
-  },
-  "fbih/odluka-o-upravljanju-kreditnim-rizikom-i-utvrdjivanju-ocekivanih-kreditnih-gubitaka": {
-   "definitions": 18,
-   "circles": {
-    "needs_interpretation": 2
-   },
-   "questions": []
-  },
-  "rs/zakon-o-zdravstvenoj-zastiti": {
-   "definitions": 74,
-   "circles": {
-    "needs_interpretation": 3
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "zdravstvena zaštita"
-     ],
-     "provisions": [
-      "čl. 2",
-      "čl. 2 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo": {
-   "definitions": 64,
-   "circles": {
-    "multiple_meanings?": 1,
-    "needs_interpretation": 3
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "Sigurnost"
-     ],
-     "provisions": [
-      "čl. 85 st. 3"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "rs/zakon-o-premjeru-i-katastru-republike-srpske": {
-   "definitions": 39,
-   "circles": {
-    "needs_interpretation": 4
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "igprs"
-     ],
-     "provisions": [
-      "čl. 158 st. 1",
-      "čl. 2 tač. s"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "tehnička dokumentacija"
-     ],
-     "provisions": [
-      "čl. 2 tač. f",
-      "čl. 23"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju": {
-   "definitions": 5,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 16,
-   "circles": {},
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "davalac koncesije"
-     ],
-     "provisions": [
-      "čl. 2 tač. a",
-      "čl. 4"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona": {
-   "definitions": 6,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju": {
-   "definitions": 6,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona": {
-   "definitions": 49,
-   "circles": {
-    "harmless_recursion?": 1,
-    "needs_interpretation": 3
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "nastava na daljinu"
-     ],
-     "provisions": [
-      "čl. 2 tač. dd",
-      "čl. 51 st. 10"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 13,
-   "circles": {
-    "needs_interpretation": 2
-   },
-   "questions": []
-  },
-  "brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 39,
-   "circles": {
-    "harmless_recursion?": 1,
-    "needs_interpretation": 2
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "akreditacija"
-     ],
-     "provisions": [
-      "čl. 132",
-      "čl. 2 tač. k"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "javno zdravstvo"
-     ],
-     "provisions": [
-      "čl. 49",
-      "čl. 49 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti": {
-   "definitions": 6,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama": {
-   "definitions": 17,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "rs/zakon-o-visokom-obrazovanju": {
-   "definitions": 7,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/odluka-o-uslovima-i-ogranicenjima-u-obavljanju-poslova-s-licima-u-posebnom-odnosu-s-bankom-i-obavezi-banke-o-obavjestavanju-agencije-za-bankarstvo-federacije-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-misljenjima-porezne-uprave": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-poreznoj-rezidentnosti": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine": {
-   "definitions": 11,
-   "circles": {
-    "needs_interpretation": 2
-   },
-   "questions": []
-  },
-  "rs/zakon-o-sportu-republike-srpske": {
-   "definitions": 36,
-   "circles": {
-    "multiple_meanings?": 1
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "Univerzitetski sport",
-      "grana sporta",
-      "kategorisani sportista",
-      "licenca",
-      "međunarodna sportska manifestacija",
-      "profesionalni sportista",
-      "rekreativni sport",
-      "republički sportski savez",
-      "republičkom kategorizacijom",
-      "sportista",
-      "sportista takmičar",
-      "sportista-amater",
-      "sportska aktivnost",
-      "sportska grana",
-      "sportska manifestacija",
-      "sportska organizacija",
-      "sportski stručnjak",
-      "sportsko pravilo",
-      "stručnjak u sportu",
-      "univerzitetski sport",
-      "vrhunski sport",
-      "vrhunski sportista",
-      "Školski sport",
-      "školski sport"
-     ],
-     "provisions": [
-      "čl. 118 st. 1",
-      "čl. 144 st. 1",
-      "čl. 144 st. 2",
-      "čl. 21 1)",
-      "čl. 21 1) 10)",
-      "čl. 21 1) 11)",
-      "čl. 21 1) 12)",
-      "čl. 21 1) 13)",
-      "čl. 21 1) 14)",
-      "čl. 21 1) 16)",
-      "čl. 21 1) 17)",
-      "čl. 21 1) 19)",
-      "čl. 21 1) 20)",
-      "čl. 21 1) 21)",
-      "čl. 21 1) 22)",
-      "čl. 21 1) 23)",
-      "čl. 21 1) 24)",
-      "čl. 21 1) 3)",
-      "čl. 21 1) 4)",
-      "čl. 21 1) 5)",
-      "čl. 21 1) 6)",
-      "čl. 21 1) 7)",
-      "čl. 21 1) 8)",
-      "čl. 21 1) 9)"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "sportista"
-     ],
-     "provisions": [
-      "čl. 21 1) 5)",
-      "čl. 24"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "univerzitetski sport"
-     ],
-     "provisions": [
-      "čl. 144 st. 2",
-      "čl. 21 1) 21)"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "školski sport"
-     ],
-     "provisions": [
-      "čl. 144 st. 1",
-      "čl. 21 1) 20)"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza": {
-   "definitions": 17,
-   "circles": {
-    "multiple_meanings?": 1,
-    "needs_interpretation": 2
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "Kontrola"
-     ],
-     "provisions": [
-      "čl. 7 st. 1"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "kontrolirano lice"
-     ],
-     "provisions": [
-      "čl. 3 st. 2",
-      "čl. 43"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
-   "definitions": 4,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza": {
-   "definitions": 4,
-   "circles": {},
-   "questions": []
-  },
-  "state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
-   "definitions": 11,
-   "circles": {},
-   "questions": []
-  },
-  "state/izborni-zakon-bosne-i-hercegovine": {
-   "definitions": 3,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-obrazovanju-u-osnovnim-i-srednjim-skolama-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 9,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 24,
-   "circles": {
-    "harmless_recursion?": 1,
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza": {
-   "definitions": 3,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-postupku-direktnog-sporazuma": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza": {
-   "definitions": 6,
-   "circles": {},
-   "questions": []
-  },
-  "state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 6,
-   "circles": {},
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "službenom evidencijom"
-     ],
-     "provisions": [
-      "čl. 156 st. 4",
-      "čl. 17 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju": {
-   "definitions": 50,
-   "circles": {
-    "harmless_recursion?": 1,
-    "needs_interpretation": 3
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "investitor"
-     ],
-     "provisions": [
-      "čl. 4 tač. qq",
-      "čl. 91"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "nadzorni organ"
-     ],
-     "provisions": [
-      "čl. 4 tač. tt",
-      "čl. 95"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "uređenje građevinskog zemljišta"
-     ],
-     "provisions": [
-      "čl. 55",
-      "čl. 55 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-upravnom-postupku": {
-   "definitions": 5,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-zdravstvenoj-zastiti": {
-   "definitions": 33,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "rs/zakon-o-obrazovanju-odraslih": {
-   "definitions": 8,
-   "circles": {},
-   "questions": []
-  },
-  "state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/zakon-o-upravnom-postupku": {
-   "definitions": 5,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/pravilnik-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bih": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/odluka-o-sistemu-internog-upravljanja-u-banci": {
-   "definitions": 37,
-   "circles": {
-    "multiple_meanings?": 1,
-    "needs_interpretation": 2
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "Finansijski instrumenti"
-     ],
-     "provisions": [
-      "čl. 50 st. 9"
-     ],
-     "related": []
-    },
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "naknade"
-     ],
-     "provisions": [
-      "čl. 2 st. 1",
-      "čl. 2 st. 1 tač. r"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine": {
-   "definitions": 5,
-   "circles": {
-    "multiple_meanings?": 1,
-    "needs_interpretation": 1
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "multiple_meanings?",
-     "terms": [
-      "Organizirani kriminal"
-     ],
-     "provisions": [
-      "čl. 4 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "state/zakon-o-azilu": {
-   "definitions": 26,
-   "circles": {
-    "needs_interpretation": 2,
-    "no_meaning?": 1
-   },
-   "questions": [
-    {
-     "kind": "circle",
-     "class": "no_meaning?",
-     "terms": [
-      "vanbračna zajednica"
-     ],
-     "provisions": [
-      "čl. 2 tač. t"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "fbih/zakon-o-koncesijama": {
-   "definitions": 3,
-   "circles": {},
-   "questions": []
-  },
-  "state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "state/zakon-o-koncesijama-bosne-i-hercegovine": {
-   "definitions": 3,
-   "circles": {
-    "harmless_recursion?": 1
-   },
-   "questions": []
-  },
-  "brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 34,
-   "circles": {},
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "obrazovanje odraslih"
-     ],
-     "provisions": [
-      "čl. 2 tač. o",
-      "čl. 32"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/zakon-o-obrazovanju-odraslih": {
-   "definitions": 32,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "obrazovanje odraslih"
-     ],
-     "provisions": [
-      "čl. 2 tač. q",
-      "čl. 36"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/ustav-federacije-bosne-i-hercegovine": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "state/ustav-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "rs/ustav-republike-srpske": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/pravilnik-o-visini-nagrade-i-naknade-troskova-notara-kao-povjerenika-suda-u-ostavinskom-postupku": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/statut-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 3,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/uputstvo-o-primjeni-pravilnika-o-nacinu-vodjenja-registra-testamenata-i-drugih-nasljednopravnih-poslova-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-bankama-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 5,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu": {
-   "definitions": 1,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": []
-  },
-  "brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima": {
-   "definitions": 5,
-   "circles": {
-    "needs_interpretation": 1
-   },
-   "questions": [
-    {
-     "kind": "same_term_same_scope",
-     "class": "same_scope",
-     "terms": [
-      "stvari"
-     ],
-     "provisions": [
-      "čl. 6 st. 1",
-      "čl. 6 st. 2"
-     ],
-     "related": []
-    }
-   ]
-  },
-  "brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "canton-posavski/zakon-o-zdravstvenoj-zastiti": {
-   "definitions": 6,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija": {
-   "definitions": 12,
-   "circles": {},
-   "questions": []
-  },
-  "canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/odluka-o-superviziji-banaka-i-postupcima-agencije-za-bankarstvo-federacije-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/odluka-o-upravljanju-rizikom-od-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
-   "definitions": 13,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja": {
-   "definitions": 1,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-poreznim-prijavama": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima": {
-   "definitions": 2,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/pravilnik-o-transfernim-cijenama": {
-   "definitions": 6,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine": {
-   "definitions": 0,
-   "circles": {},
-   "questions": []
-  },
-  "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine": {
-   "definitions": 5,
-   "circles": {},
-   "questions": []
-  },
   "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine": {
+   "definitions": 4,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-radu": {
    "definitions": 4,
    "circles": {},
    "questions": []
@@ -1228,6 +701,38 @@
      "related": []
     }
    ]
+  },
+  "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine": {
+   "definitions": 5,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Organizirani kriminal"
+     ],
+     "provisions": [
+      "čl. 4 st. 2"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "fbih/zakon-o-upravnom-postupku": {
+   "definitions": 5,
+   "circles": {},
+   "questions": []
+  },
+  "fbih/zakon-o-zdravstvenoj-zastiti": {
+   "definitions": 33,
+   "circles": {
+    "needs_interpretation": 1
+   },
+   "questions": []
   },
   "fbih/zakon-o-zdravstvenom-osiguranju": {
    "definitions": 1,
@@ -1794,10 +1299,62 @@
    "circles": {},
    "questions": []
   },
+  "rs/ustav-republike-srpske": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
   "rs/zakon-o-agenciji-za-bankarstvo-republike-srpske": {
    "definitions": 6,
    "circles": {
     "needs_interpretation": 2
+   },
+   "questions": []
+  },
+  "rs/zakon-o-bankama-republike-srpske": {
+   "definitions": 53,
+   "circles": {
+    "needs_interpretation": 2,
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "banka",
+      "bankarska grupa",
+      "država porijekla",
+      "holding",
+      "lice u finansijskom sektoru",
+      "mješoviti holding",
+      "nadređena banka u bankarskoj grupi",
+      "predstavništvo",
+      "regulatorni organ",
+      "strana banka",
+      "učešće"
+     ],
+     "provisions": [
+      "čl. 2 1)",
+      "čl. 2 1) 19)",
+      "čl. 2 1) 2)",
+      "čl. 2 1) 20)",
+      "čl. 2 1) 21)",
+      "čl. 2 1) 22)",
+      "čl. 2 1) 4)",
+      "čl. 2 1) 5)",
+      "čl. 2 1) 6)",
+      "čl. 2 1) 7)",
+      "čl. 2 1) 9)"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-koncesijama": {
+   "definitions": 10,
+   "circles": {
+    "harmless_recursion?": 1
    },
    "questions": []
   },
@@ -1811,6 +1368,30 @@
    "circles": {},
    "questions": []
   },
+  "rs/zakon-o-obaveznom-zdravstvenom-osiguranju": {
+   "definitions": 7,
+   "circles": {
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "Osiguranik"
+     ],
+     "provisions": [
+      "čl. 15"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-obrazovanju-odraslih": {
+   "definitions": 8,
+   "circles": {},
+   "questions": []
+  },
   "rs/zakon-o-odrzavanju-premjera-i-katastra-zemljista": {
    "definitions": 1,
    "circles": {},
@@ -1820,6 +1401,32 @@
    "definitions": 2,
    "circles": {},
    "questions": []
+  },
+  "rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju": {
+   "definitions": 34,
+   "circles": {
+    "needs_interpretation": 1
+   },
+   "questions": []
+  },
+  "rs/zakon-o-penzijskom-i-invalidskom-osiguranju": {
+   "definitions": 2,
+   "circles": {
+    "multiple_meanings?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "stažom osiguranja"
+     ],
+     "provisions": [
+      "čl. 23"
+     ],
+     "related": []
+    }
+   ]
   },
   "rs/zakon-o-poljoprivrednom-zemljistu": {
    "definitions": 18,
@@ -1863,9 +1470,178 @@
     }
    ]
   },
+  "rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju": {
+   "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
   "rs/zakon-o-premjeru-i-katastru-nepokretnosti": {
    "definitions": 6,
    "circles": {},
+   "questions": []
+  },
+  "rs/zakon-o-premjeru-i-katastru-republike-srpske": {
+   "definitions": 39,
+   "circles": {
+    "needs_interpretation": 4
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "igprs"
+     ],
+     "provisions": [
+      "čl. 158 st. 1",
+      "čl. 2 tač. s"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "tehnička dokumentacija"
+     ],
+     "provisions": [
+      "čl. 2 tač. f",
+      "čl. 23"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-radu": {
+   "definitions": 14,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Pravilnikom o radu"
+     ],
+     "provisions": [
+      "čl. 7 st. 3"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-sportu-republike-srpske": {
+   "definitions": 36,
+   "circles": {
+    "multiple_meanings?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Univerzitetski sport",
+      "grana sporta",
+      "kategorisani sportista",
+      "licenca",
+      "međunarodna sportska manifestacija",
+      "profesionalni sportista",
+      "rekreativni sport",
+      "republički sportski savez",
+      "republičkom kategorizacijom",
+      "sportista",
+      "sportista takmičar",
+      "sportista-amater",
+      "sportska aktivnost",
+      "sportska grana",
+      "sportska manifestacija",
+      "sportska organizacija",
+      "sportski stručnjak",
+      "sportsko pravilo",
+      "stručnjak u sportu",
+      "univerzitetski sport",
+      "vrhunski sport",
+      "vrhunski sportista",
+      "Školski sport",
+      "školski sport"
+     ],
+     "provisions": [
+      "čl. 118 st. 1",
+      "čl. 144 st. 1",
+      "čl. 144 st. 2",
+      "čl. 21 1)",
+      "čl. 21 1) 10)",
+      "čl. 21 1) 11)",
+      "čl. 21 1) 12)",
+      "čl. 21 1) 13)",
+      "čl. 21 1) 14)",
+      "čl. 21 1) 16)",
+      "čl. 21 1) 17)",
+      "čl. 21 1) 19)",
+      "čl. 21 1) 20)",
+      "čl. 21 1) 21)",
+      "čl. 21 1) 22)",
+      "čl. 21 1) 23)",
+      "čl. 21 1) 24)",
+      "čl. 21 1) 3)",
+      "čl. 21 1) 4)",
+      "čl. 21 1) 5)",
+      "čl. 21 1) 6)",
+      "čl. 21 1) 7)",
+      "čl. 21 1) 8)",
+      "čl. 21 1) 9)"
+     ],
+     "related": [
+      "BIH-0420"
+     ]
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "sportista"
+     ],
+     "provisions": [
+      "čl. 21 1) 5)",
+      "čl. 24"
+     ],
+     "related": [
+      "BIH-0420"
+     ]
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "univerzitetski sport"
+     ],
+     "provisions": [
+      "čl. 144 st. 2",
+      "čl. 21 1) 21)"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "školski sport"
+     ],
+     "provisions": [
+      "čl. 144 st. 1",
+      "čl. 21 1) 20)"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-srednjem-obrazovanju-i-vaspitanju": {
+   "definitions": 23,
+   "circles": {
+    "needs_interpretation": 2
+   },
    "questions": []
   },
   "rs/zakon-o-stvarnim-pravima": {
@@ -1902,13 +1678,48 @@
    },
    "questions": []
   },
+  "rs/zakon-o-visokom-obrazovanju": {
+   "definitions": 7,
+   "circles": {},
+   "questions": []
+  },
+  "rs/zakon-o-zdravstvenoj-zastiti": {
+   "definitions": 74,
+   "circles": {
+    "needs_interpretation": 3
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "zdravstvena zaštita"
+     ],
+     "provisions": [
+      "čl. 2",
+      "čl. 2 st. 2"
+     ],
+     "related": []
+    }
+   ]
+  },
   "rs/zakon-o-zemljisnim-knjigama-republike-srpske": {
    "definitions": 2,
    "circles": {},
    "questions": []
   },
+  "state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
   "state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne": {
    "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/izborni-zakon-bosne-i-hercegovine": {
+   "definitions": 3,
    "circles": {},
    "questions": []
   },
@@ -1957,8 +1768,18 @@
    "circles": {},
    "questions": []
   },
+  "state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
   "state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki": {
    "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino": {
+   "definitions": 1,
    "circles": {},
    "questions": []
   },
@@ -1977,6 +1798,38 @@
    "circles": {},
    "questions": []
   },
+  "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza": {
+   "definitions": 17,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 2
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Kontrola"
+     ],
+     "provisions": [
+      "čl. 7 st. 1"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "kontrolirano lice"
+     ],
+     "provisions": [
+      "čl. 3 st. 2",
+      "čl. 43"
+     ],
+     "related": []
+    }
+   ]
+  },
   "state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini": {
    "definitions": 0,
    "circles": {},
@@ -1987,13 +1840,48 @@
    "circles": {},
    "questions": []
   },
+  "state/pravilnik-o-postupku-direktnog-sporazuma": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
   "state/pravilnik-o-pracenju-postupaka-javnih-nabavki": {
    "definitions": 1,
    "circles": {},
    "questions": []
   },
+  "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini": {
+   "definitions": 13,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost": {
+   "definitions": 14,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
   "state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa": {
    "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
+   "definitions": 4,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza": {
+   "definitions": 4,
    "circles": {},
    "questions": []
   },
@@ -2004,6 +1892,11 @@
   },
   "state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije": {
    "definitions": 2,
+   "circles": {},
+   "questions": []
+  },
+  "state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke": {
+   "definitions": 0,
    "circles": {},
    "questions": []
   },
@@ -2027,6 +1920,11 @@
    "circles": {},
    "questions": []
   },
+  "state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
   "state/uputstvo-o-nacinu-iskazivanja-podataka-u-godisnjim-izvjestajima-u-organima-uprave-bosne-i-hercegovine-o-rjesavanju-upravnih-stvari-u-upravnom-postupku": {
    "definitions": 0,
    "circles": {},
@@ -2044,18 +1942,126 @@
    },
    "questions": []
   },
+  "state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
   "state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki": {
    "definitions": 0,
    "circles": {},
    "questions": []
+  },
+  "state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/ustav-bosne-i-hercegovine": {
+   "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/zakon-o-azilu": {
+   "definitions": 26,
+   "circles": {
+    "needs_interpretation": 2,
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "vanbračna zajednica"
+     ],
+     "provisions": [
+      "čl. 2 tač. t"
+     ],
+     "related": []
+    }
+   ]
   },
   "state/zakon-o-centralnoj-banci-bosne-i-hercegovine": {
    "definitions": 0,
    "circles": {},
    "questions": []
   },
+  "state/zakon-o-javnim-nabavkama": {
+   "definitions": 43,
+   "circles": {
+    "harmless_recursion?": 2,
+    "needs_interpretation": 2,
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "Postupak javne nabavke",
+      "Sektorski ugovorni organ",
+      "ugovorni organ"
+     ],
+     "provisions": [
+      "čl. 1 st. 2",
+      "čl. 2 st. 1 tač. b",
+      "čl. 5"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "alternativna ponuda"
+     ],
+     "provisions": [
+      "čl. 2 st. 1 tač. m",
+      "čl. 59"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "ugovorni organ"
+     ],
+     "provisions": [
+      "čl. 2 st. 1 tač. b",
+      "čl. 4 st. 1"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "state/zakon-o-koncesijama-bosne-i-hercegovine": {
+   "definitions": 3,
+   "circles": {
+    "harmless_recursion?": 1
+   },
+   "questions": []
+  },
   "state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine": {
    "definitions": 0,
+   "circles": {},
+   "questions": []
+  },
+  "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine": {
+   "definitions": 5,
+   "circles": {
+    "harmless_recursion?": 1
+   },
+   "questions": []
+  },
+  "state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti": {
+   "definitions": 11,
+   "circles": {},
+   "questions": []
+  },
+  "state/zakon-o-upravnom-postupku": {
+   "definitions": 5,
    "circles": {},
    "questions": []
   }

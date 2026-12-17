@@ -5,14 +5,17 @@ Hand-written, unlike the generated files beside it. The batch `mh-509` covers ev
 the articles in `corpus/` before deciding. **Two leads became candidates**, BIH-0419 and BIH-0420 (definition
 defects, certify batch MH-534); no other finding was added or changed.
 
-## Discovery (9 schedules)
+## Discovery (13 schedules)
 
-The scope's nine schedules (ZJN čl. 14, 61, 87, 93, 108; ZoB FBiH čl. 90, 94; Pravilnik o kontroli i ograničenoj
-provjeri indirektnih poreza čl. 18 st. 2, st. 3) have the same input keys as at their fresh search in MH-508
-(`scripts/discovery/answer-inputs.json`), so `run.py --resume` did not search them again: the MH-508 answers stand
-and are not repeated here (the six raw collisions: duplicates of BIH-0075 and BIH-0084, four settled;
-`documentation/bulk/mh-508/REVIEW.md`). No schedule was written in this session; the 74 KM and percent groups
-without a schedule go to MH-531, the 141 counted-unit groups to MH-525 and then MH-531.
+The scope's thirteen schedules have the same input keys as at their last fresh search
+(`scripts/discovery/answer-inputs.json`), so `run.py --resume` did not search them again and their answers stand. Nine
+are MH-508's (ZJN čl. 14, 61, 87, 93, 108; ZoB FBiH čl. 90, 94; Pravilnik o kontroli i ograničenoj provjeri
+indirektnih poreza čl. 18 st. 2, st. 3; six raw collisions: duplicates of BIH-0075 and BIH-0084, four settled;
+`documentation/bulk/mh-508/REVIEW.md`). Four are MH-525's counted-unit schedules (FBiH Zakon o radu čl. 38, RS Zakon o
+radu čl. 61, RS Zakon o PIO čl. 85, USK Pedagoški standardi za osnovno obrazovanje čl. 40; two raw collisions,
+duplicates of BIH-0055 and BIH-0270; `documentation/screening/mh-525.json`). No schedule was written in this session.
+Since MH-525, `run.py` takes counted units, so all 210 eligible groups without a schedule (KM, percentages, days,
+months, years, persons, ages, dates) can be written as schedules; they go to MH-531.
 
 ## Definitions (`definitions.py` over 229 acts: 1725 definitions, 59 questions)
 

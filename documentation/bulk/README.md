@@ -57,9 +57,9 @@ text, like a stale ledger entry, and the next `run` triages that act again.
 **Budget and limits.** A schedule over the budget is listed `over_budget` and not searched. Triage enumerates
 nothing: an eligible group is a place to write a schedule, never a search. Its heuristics miss shapes and over-match
 others (the first MH-508 run's only dead-rule lead was a ladder of bands, and the heuristic was tightened), so a
-triage count is not coverage. Groups carry `tool`. `schedule` means KM amounts and percentages, which run.py's
-evidence check takes. `counted_unit` means days, months, years, ages, persons, hours and dates, which it does not
-take yet (MH-525). Lean's grid takes any whole unit; only the schedule format lacks them.
+triage count is not coverage. Groups carry `tool`. MH-508 marked days, months, years, ages, persons, hours and dates
+`counted_unit`, which run.py's evidence check did not take; since MH-525 it takes them (`COUNTED_UNITS`, dates as days
+from a stated epoch: `docs/method.md`, "Deterministic discovery"), so every group is `schedule` (triage VERSION 3).
 
 ## What still needs a session (agent semantic modelling)
 
@@ -116,7 +116,7 @@ the runtimes in `state.json` and `REPORT.md` changed.
 
 Lexifina rollout 4 rechecks the whole processed corpus with the enhanced techniques. It does not redo ingestion,
 extraction or a pilot's still-valid evidence. It is one batch over every act that had `norms.jsonl` at the start
-(`batch.json` selects all open acts with norms; 229 of 259), plus a checkpoint kept by `scripts/bulk/retro.py`:
+(`batch.json` lists the 229 acts of 259 that had norms; a list, not a `select`, so a change of `triage.py` cannot move the scope), plus a checkpoint kept by `scripts/bulk/retro.py`:
 
 | File | What |
 |---|---|

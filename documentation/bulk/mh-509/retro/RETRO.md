@@ -49,7 +49,7 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 |---|---:|---:|---:|---:|---:|
 | semantic | 2 | 0 | 85 | 142 | 0 |
 | finite_case | 0 | 0 | 229 | 0 | 0 |
-| threshold_grid | 2 | 0 | 227 | 0 | 0 |
+| threshold_grid | 1 | 0 | 228 | 0 | 0 |
 | dead_rule | 1 | 0 | 228 | 0 | 0 |
 | impossible_duty | 1 | 0 | 228 | 0 | 0 |
 | definition_defect | 229 | 0 | 0 | 0 | 0 |
@@ -60,7 +60,7 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 
 Owners of the open work (`retro/dispositions.json`):
 
-- **MH-531**: threshold_grid, finite_case, joint_compliance (every domain): bulk continuation 1: schedules for the KM and percent groups, counted-unit groups after MH-525, category and composition leads, and the threshold rechecks of existing findings
+- **MH-531**: threshold_grid, finite_case, joint_compliance (every domain): bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings
 - **MH-532**: semantic, dead_rule, impossible_duty, gap, temporal_scope (procurement, labour, administrative-procedure, taxes, banking, pensions, health): bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains
 - **MH-533**: semantic, dead_rule, impossible_duty, gap, temporal_scope (education, property, internal-affairs, spatial-planning, constitutions, elections, other): bulk continuation 3: the reading techniques, and the temporal rechecks of existing findings, for these domains
 - **MH-238**: amendment_regression (every domain): maintenance (scripts/maintenance/delta.py): amendment lint of acts amendment.py could not take here or that change later
@@ -71,7 +71,7 @@ Owners of the open work (`retro/dispositions.json`):
 ## What the tools did
 
 - `definition_defect`: `definitions.py` over 229 acts, 1725 definitions, 59 questions, every question read (`REVIEW.md`).
-- `threshold_grid`, `finite_case`: 9 discovery schedules in scope, their input keys unchanged since their last fresh search (not searched again: `run.py --resume`); 215 eligible triage groups without a schedule (74 KM or percent, 141 counted units).
+- `threshold_grid`, `finite_case`: 13 discovery schedules in scope, their input keys unchanged since their last fresh search (not searched again: `run.py --resume`); 210 eligible triage groups without a schedule (210 KM or percent, 0 counted units).
 - `amendment_regression`: `amendment.py` over 129 acts the ledger listed pending: linted 30, stopped 99 (`steps/amendment.jsonl`).
 
 Unsupported or blocked reasons: an edit (delete_paragraph) does not record the text it replaced: 13; an edit (delete_title) does not record the text it replaced: 1; an edit (repeal) does not record the text it replaced: 1; an edit (replace_article) does not record the text it replaced: 26; an edit (replace_paragraph) does not record the text it replaced: 35; an edit (set_title) does not record the text it replaced: 1; an edit deletes text without recording where it stood: 12; undoing an edit does not meet the text it expects (a paragraph number or a phrase moved or repeated): 10
@@ -80,7 +80,7 @@ Linted acts with defects only after the amendment: 0. Mechanical errors are neve
 
 ## Existing findings rechecked
 
-420 findings screened (candidate 104, certified 119, rejected 197). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 71, joint_compliance 29, temporal_scope 196, threshold_grid 48 (`retro/findings-screen.jsonl`).
+420 findings screened (candidate 100, certified 123, rejected 197). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 71, joint_compliance 29, temporal_scope 196, threshold_grid 46 (`retro/findings-screen.jsonl`).
 
 Reread this far: 0.
 
@@ -90,7 +90,7 @@ Reread this far: 0.
 ## Results
 
 - new candidates: BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor'); BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534
-- duplicates: discovery: BIH-0075 and BIH-0084 found again by the nine schedules (answers of MH-508's fresh search, keys unchanged)
+- duplicates: discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)
 - confirmations: definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading
 - changed or rejected: none
 
@@ -105,4 +105,4 @@ Reread this far: 0.
 
 `retro/progress.json` holds, per snapshot act and technique, the ledger status and the owner of what is open. A continuation session writes its record, rebuilds the ledger and runs `retro.py build`; nothing else is kept by hand but `retro/dispositions.json`.
 
-Totals (pairs): clean 382, closed_not_clean 103, open_dispositioned 245, open_owned 1860
+Totals (pairs): clean 381, closed_not_clean 103, open_dispositioned 245, open_owned 1861
