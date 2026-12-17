@@ -538,6 +538,44 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   cited by the printed number; the Zakon o premjeru i katastru nepokretnosti, which applies only in part, is extracted
   whole like the other two RS laws above. Norms of provisions an amending law worded "од дана ступања на снагу овог
   закона" carry the doubt whether the 2009 law or the amending law is meant.
+- Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, Brčko 3, FBiH 1, RS 12) use the MH-137 addressees
+  and the bylaw conventions of MH-70 and MH-76. Further addressees: wills registers: `Judicial Commission of Brčko District
+  (Pravosudna komisija Brčko distrikta BiH)` (`… keeper of the Register`; its `(authorised person of the Register; ovlaštena
+  osoba Registra)`, `(responsible person of the Register; odgovorna osoba Registra)`, `(Expert Service; Stručna služba)`),
+  `President of the Judicial Commission of Brčko District (predsjednik Pravosudne komisije)`, `authorised user of the
+  Register (ovlašteni korisnik)`, `diplomatic-consular mission of BiH (diplomatsko-konzularno predstavništvo)`, `Ministry of
+  Foreign Affairs of BiH`, `party to an inheritance contract or renunciation agreement (ugovorna strana)`, `Notary Chamber
+  (Notarska komora Republike Srpske)` (`… keeper of the Register of wills`, `(authorised employee; …)`), `lawyer (advokat)`,
+  `notary (payer of the fee; obveznik plaćanja)`, `payer of the fee (obveznik plaćanja naknade)`; land registers: `head of
+  the land register office (rukovoditelj zemljišnoknjižnog ureda / rukovodilac zemljišnoknjižne kancelarije)`, `president
+  of the court (predsjednik suda)`, `court (land register court; zemljišnoknjižni sud)`, `land register clerk (competent;
+  nadležni referent)`, `official (the employee receiving requests)`, `land register information system (zemljišnoknjižni
+  informacijski sustav)` (automatic steps, FBiH čl. 41c–41d), `interested person (zainteresovano lice / zainteresirana
+  stranka)`; cadastre: `cadastre authority (…)` with the unit the text names (`područna jedinica Uprave`, `nadležna
+  organizaciona jedinica Uprave`, `organizaciona jedinica Uprave nadležna za poslove tržišta nepokretnosti`, `katastarski
+  ured`, `općinski / opštinski organ koji vodi katastar`), `president of the commission (predsjednik Komisije)`, `commission
+  members (članovi Komisije)`, `holder of the right in the utility line (nosilac prava na vodu)` (the bylaw's word; the law
+  says imalac), `investor (investitor)`, `land user (korisnik zemljišta)`, `enumerator (popisivač)` (mass valuation),
+  `right holder (nosilac prava)`; public tender for state property: `commission (Komisija za sprovođenje javnog
+  nadmetanja)` with `chair of the commission` and `commission member`, `bidder (učesnik u licitaciji)`, `legal person (pravno
+  lice that acquired ownership under Zakon o stvarnim pravima čl. 324)`, `governing body of the legal person (organ
+  upravljanja)`, `Republika Srpska; local self-government unit`; `this Pravilnik` / `this Instruction` / `this Decision`
+  for definitions, scope, repeal and entry into force. Passive provisions name the body that acts, with a condition "the
+  text names no actor" and the article that makes it the actor. The RS land register rulebook's norms that name the court,
+  its president, seal or rules (Poslovnik o radu suda) carry the MH-137 condition citing the Zakon o premjeru i katastru
+  Republike Srpske čl. 190–191. The Brčko Uputstvo's points are cited as articles (`čl. 22`). Fee tariffs are one norm per
+  row (`amount_km`, the band in `estate_value_km_min_exclusive` / `estate_value_km_max`); the land classification
+  rulebook's classes and corrections are one norm per row or item (`class_min` / `class_max`, `class_shift`: +1 one class
+  weaker, `mark`, `bonitet_class`, `subclass_count_max`, `area_m2_min` / `area_m2_max` / `area_m2_above`). Further value
+  keys: `count_sheets` (a number, or a string "50 or 100"), `count_pages`, `deadline_minutes`, `count_digits`,
+  `first_digit`, `count_serial_digits` (the enumerator card number), `coefficient`, `scale` (a string), `line_width_mm`,
+  `decimal_places`, `standard_deviation_cm_below` (a strict bound), `standard_deviation_multiplier_max`,
+  `detail_points_per_control_point`, `certificate_age_years_max`, `segment_length_m_max`, `width_m_below`. Forms and annexes
+  (Prilog, Obrazac) are not ingested: norms pointing to them say so in a condition. Provisions an amending rulebook inserted
+  or replaced carry "inserted by" / "as replaced by" / "as amended by" with the gazette number (and the day it entered
+  into force where it was reckoned). Entry into force has `applies_from` reckoned from the `published` day in `meta.json`
+  (+ 8 days for 'осмог дана од дана објављивања'); the three Brčko acts, whose gazette day is not known, have none. Leads
+  noticed while reading: `documentation/leads/mh-138-property-bylaws.md`.
 - Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Ministry (Ministarstvo sigurnosti BiH)` (the law's
   "Ministarstvo"), `Ministry for Human Rights and Refugees (Ministarstvo za ljudska prava i izbjeglice BiH)`, `Ministry of
   Civil Affairs (Ministarstvo civilnih poslova BiH)`, `Service for Foreigners' Affairs (Služba za poslove sa strancima; its
