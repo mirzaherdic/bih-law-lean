@@ -2,6 +2,58 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "fbih-pbu-145",
+      "pair": [
+        "čl. 145 tač. a",
+        "čl. 145 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          2
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPbu145",
+        "theorem": "BihLaw.Discovery.FbihPbu145.genuine_c145_a_c145_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: čl. 145 tač. a and čl. 145 tač. b both apply at uzrast pacijenta = 2 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+            "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+            "article": "čl. 145 tač. a",
+            "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+            "quote": "a) za novorođenčad i djecu do 2 godine - 4,0 m2"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+            "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+            "article": "čl. 145 tač. b",
+            "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+            "quote": "b) za djecu od 2 do 6 godina - 4,5 m2"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pbu-145: at uzrast pacijenta = 2 godina both čl. 145 tač. a and čl. 145 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the patient's age in whole years. 'do 2 godine' is at most 2, 'od 2 do 6 godina' 2 to 6 inclusive, 'stariju od 7 godina' above 7 ('stariji od' gt, MH-525; the accusative 'stariju' read like 'stariji', MH-548). Adults are above 7. Whatever the unit, tač. b ends at 6 and tač. c begins above 7: counted in completed years the hole is the child of exactly 7 years; read as continuous age, every child older than 6 and not older than 7. Only a reading that takes 'od 2 do 6 godina' in completed years and 'starije od 7 godina' as 'from the seventh birthday' closes it, and the words do not say so. The areas are minimum conditions of the rulebook ('bližim uvjetima'): a bed for a child of exactly 2 years meets tač. a and b with 4,5 m2, so their meeting at 2 is no conflict. The gap is the finding the search looks for. Not modelled: čl. 145 (another category of patient (adults with infectious diseases), left out of the situation); čl. 145 (another category of patient (reduced functional ability), left out of the situation); čl. 145 (intensive care beds, left out of the situation; the distances in cm are another measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zor-38",
       "pair": [
         "čl. 38 st. 3",
@@ -293,6 +345,58 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-pson-40: at broj učenika škole = 400 učenik both čl. 40 st. 5 tač. a and čl. 40 st. 5 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the school's number of pupils, a whole count. 'do 400 učenika' and 'od 400 do 600 učenika' are read inclusively ('do', 'od'), 'preko 600 učenika' strictly (MH-508); the same bylaw writes 'manje od 250' where it means below (čl. 11 st. 5), so 'do' is not read as 'manje od' here. The outcome is the supplement recognised; two different supplements for one director's pay clash (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-zso-155",
+      "pair": [
+        "čl. 155 st. 1 tač. b",
+        "čl. 155 st. 1 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          200
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskZso155",
+        "theorem": "BihLaw.Discovery.UskZso155.genuine_c155_1_b_c155_1_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "USK Zakon o srednjem obrazovanju čl. 155 st. 1: čl. 155 st. 1 tač. b and čl. 155 st. 1 tač. c both apply at broj učenika = 200 učenik",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o srednjem obrazovanju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+            "article": "čl. 155 st. 1 tač. b",
+            "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+            "quote": "b) škola koja ima od 200 do 300 učenika – 50% norme izvršilaca,"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o srednjem obrazovanju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+            "article": "čl. 155 st. 1 tač. c",
+            "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+            "quote": "c) škola koja ima od 150 do 200 učenika – 20% norme izvršilaca."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-zso-155: at broj učenika = 200 učenik both čl. 155 st. 1 tač. b and čl. 155 st. 1 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the school's number of pupils. 'preko 300' is above 300 (MH-508); 'od 200 do 300' and 'od 150 do 200' are inclusive at both ends, as 'od … do' reads elsewhere in the law's ladders, so tač. a and b meet at no value and tač. b and c both take exactly 200 pupils. The outcome is the share of a norm at which the school may have an assistant director; the items answer one question for one school. Whether two items that meet at one number of pupils clash is read after the search: both are permissions ('može imati'). Not modelled: čl. 155 st. 2 (the assistant's duties: no count); čl. 155 st. 3 (a delegation to the school's rules).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

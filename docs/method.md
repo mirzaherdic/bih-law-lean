@@ -340,7 +340,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   a prohibition of one paragraph with the same conditions ('može zahtijevati …' / '… ne može se zahtijevati u
   iznosu većem od 10%') are read together (`limited_by`, with its reading): read apart they collide and no
   priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
-  citation may name a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
+  citation may name an item numbered '1)' (`čl. 73 st. 1 tač. 1`, MH-548), a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
   ', a ' and ', niti ', MH-394). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
   biti veće od', 'ne može preći', 'ne može … imati … koji prelazi' and 'Zabranjeno je … ima … učešće … koje prelazi'
   (MH-538; 'Zabranjeno je' is a prohibition); 'može biti najviše do 15%' sets a maximum and is read as a duty, never a
@@ -368,7 +368,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
   number shares the unit word), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
-  od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
+  od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' read like 'stariji od'/'mlađi od' (MH-548), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
   after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
   converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. A
   canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`

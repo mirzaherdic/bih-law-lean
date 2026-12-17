@@ -1,9 +1,70 @@
 {
- "command": "python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pdv-pravilnik-94 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-192 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 usk-zoo-167 zbanke-fbih-90 zbanke-fbih-94 zbanke-rs-111 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j",
+ "command": "python3 scripts/discovery/run.py --search --resume --only fbih-pbu-145 fbih-zor-38 fpio-140 fpio-81 odvi-fbih-9 pdv-pravilnik-94 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-192 rs-zor-61 rs-zozo-73 rs-zpio-85 usk-pson-11 usk-pson-40 usk-pson-41 usk-pspo-12 usk-zoo-167 usk-zso-155 zbanke-fbih-90 zbanke-fbih-94 zbanke-rs-111 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j",
  "searched_this_run": [],
  "not_searched": [],
  "over_budget": [],
  "schedules": [
+  {
+   "id": "fbih-pbu-145",
+   "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+   "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: the floor area per bed in a patient room, by the patient's age",
+   "module": "BihLaw.Discovery.FbihPbu145",
+   "input_key": "a3f35fec59a7095d6c0f0d96d27ec8719a21abb032435671c9996423d7f71d72",
+   "provisions": [
+    "čl. 145 tač. a",
+    "čl. 145 tač. b",
+    "čl. 145 tač. c"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 145",
+     "status": "unsupported",
+     "why": "another category of patient (adults with infectious diseases), left out of the situation"
+    },
+    {
+     "provision": "čl. 145",
+     "status": "unsupported",
+     "why": "another category of patient (reduced functional ability), left out of the situation"
+    },
+    {
+     "provision": "čl. 145",
+     "status": "unsupported",
+     "why": "intensive care beds, left out of the situation; the distances in cm are another measure"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "found",
+     "gaps": "found",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [],
+   "candidates": [
+    {
+     "pair": [
+      "čl. 145 tač. a",
+      "čl. 145 tač. b"
+     ],
+     "verdict": "genuine",
+     "witness": {
+      "assignment": 0,
+      "features": {},
+      "point": [
+       2
+      ]
+     },
+     "lean": "BihLaw.Discovery.FbihPbu145.genuine_c145_a_c145_b",
+     "duplicate_of": [],
+     "new": true
+    }
+   ]
+  },
   {
    "id": "fbih-zor-38",
    "act": "fbih/zakon-o-radu",
@@ -148,6 +209,57 @@
      "new": false
     }
    ]
+  },
+  {
+   "id": "fpio-81",
+   "act": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 81 st. 2: the floor of the lowest old-age pension, by the years of pensionable service",
+   "module": "BihLaw.Discovery.Fpio81",
+   "input_key": "957798e08869b938bd99ee08b5a0169f0c09158595f6d057c299694fa9c3aa71",
+   "provisions": [
+    "čl. 81 st. 2 tač. a",
+    "čl. 81 st. 2 tač. b",
+    "čl. 81 st. 2 tač. c",
+    "čl. 81 st. 2 tač. d",
+    "čl. 81 st. 2 tač. e",
+    "čl. 81 st. 2 tač. f"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 81 st. 1",
+     "status": "unsupported",
+     "why": "the payment of the difference up to the lowest amount: no count"
+    },
+    {
+     "provision": "čl. 81 st. 3",
+     "status": "unsupported",
+     "why": "the guaranteed pension, on another measure (staž osiguranja, not penzijski staž) and another outcome (an amount)"
+    },
+    {
+     "provision": "čl. 81 st. 4",
+     "status": "unsupported",
+     "why": "family and invalidity pensions: another situation"
+    },
+    {
+     "provision": "čl. 81 st. 5",
+     "status": "unsupported",
+     "why": "the highest pension, a computed amount"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
   },
   {
    "id": "odvi-fbih-9",
@@ -582,6 +694,43 @@
    "candidates": []
   },
   {
+   "id": "rs-zozo-73",
+   "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "title": "RS Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1–2: the longest leave to nurse a sick child, by the child's age",
+   "module": "BihLaw.Discovery.RsZozo73",
+   "input_key": "9f61ba6d8435a3317aab795513b6ecd243fa36aaa358779b7842147a2285eae3",
+   "provisions": [
+    "čl. 73 st. 1 tač. 1",
+    "čl. 73 st. 1 tač. 2"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 73 st. 1 tač. 3",
+     "status": "unsupported",
+     "why": "another category of child (a severe condition established by a tertiary institution), left out of the situation; the words 'do navršenih 18' put 'navršenih' before the count, which the evidence check does not take"
+    },
+    {
+     "provision": "čl. 73 st. 1 tač. 4",
+     "status": "unsupported",
+     "why": "another person nursed (a spouse or parent): another situation"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "found",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
    "id": "rs-zpio-85",
    "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
    "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
@@ -610,6 +759,44 @@
      "provision": "čl. 85 st. 4",
      "status": "unsupported",
      "why": "a competence of the Government to set the amounts by an act; no condition on the length of service"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
+   "id": "usk-pson-11",
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
+   "module": "BihLaw.Discovery.UskPson11",
+   "input_key": "1c6cc7fb57e6f101b48d872848d4419ce127b54867defe7674feddb9f52f05e9",
+   "provisions": [
+    "čl. 11 st. 5 sentence 2",
+    "čl. 11 st. 5 sentence 3",
+    "čl. 11 st. 5 sentence 4"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 11 st. 9",
+     "status": "unsupported",
+     "why": "the social worker: another post and another question, a single rule"
+    },
+    {
+     "provision": "čl. 11 st. 5",
+     "status": "unsupported",
+     "why": "the director's budgeting duty: no count"
     }
    ],
    "variants": [
@@ -789,6 +976,62 @@
    ],
    "known": [],
    "candidates": []
+  },
+  {
+   "id": "usk-zso-155",
+   "act": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+   "title": "USK Zakon o srednjem obrazovanju čl. 155 st. 1: the share of a full norm at which a public secondary school may have an assistant director, by the number of pupils",
+   "module": "BihLaw.Discovery.UskZso155",
+   "input_key": "b2d9863f1f87193a4c21b5f15a4614bfeae5592071838425431923eb0b20b388",
+   "provisions": [
+    "čl. 155 st. 1 tač. a",
+    "čl. 155 st. 1 tač. b",
+    "čl. 155 st. 1 tač. c"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 155 st. 2",
+     "status": "unsupported",
+     "why": "the assistant's duties: no count"
+    },
+    {
+     "provision": "čl. 155 st. 3",
+     "status": "unsupported",
+     "why": "a delegation to the school's rules"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "found",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [],
+   "candidates": [
+    {
+     "pair": [
+      "čl. 155 st. 1 tač. b",
+      "čl. 155 st. 1 tač. c"
+     ],
+     "verdict": "genuine",
+     "witness": {
+      "assignment": 0,
+      "features": {},
+      "point": [
+       200
+      ]
+     },
+     "lean": "BihLaw.Discovery.UskZso155.genuine_c155_1_b_c155_1_c",
+     "duplicate_of": [],
+     "new": true
+    }
+   ]
   },
   {
    "id": "zbanke-fbih-90",

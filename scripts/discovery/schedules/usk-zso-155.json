@@ -1,0 +1,131 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+  "act": "Zakon o srednjem obrazovanju",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+  "version": "29/25 as published (no amending law found)",
+  "id": "usk-zso-155",
+  "module": "UskZso155",
+  "title": "USK Zakon o srednjem obrazovanju čl. 155 st. 1: the share of a full norm at which a public secondary school may have an assistant director, by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A public secondary school (javna ustanova), by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 155 st. 1 tač. b",
+        "quote": "škola koja ima od 200 do 300 učenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Assistant",
+    "doc": "the share of a full norm (norma izvršilaca) at which the school may have an assistant director",
+    "values": [
+      {
+        "ctor": "n100",
+        "label": "100% norme izvršilaca"
+      },
+      {
+        "ctor": "n50",
+        "label": "50% norme izvršilaca"
+      },
+      {
+        "ctor": "n20",
+        "label": "20% norme izvršilaca"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "pupils",
+        150
+      ]
+    ],
+    "doc": "every public secondary school with at least 150 pupils: the three items of st. 1 give a share for 'od 150' pupils upward; below 150 the law gives no assistant director, which is not a gap",
+    "evidence": {
+      "article": "čl. 155 st. 1 tač. c",
+      "quote": "škola koja ima od 150 do 200 učenika"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 155 st. 1 tač. a",
+      "norm": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju#cl-155-1-ta",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          300
+        ]
+      ],
+      "out": "n100",
+      "evidence": "a) škola koja ima preko 300 učenika – 100% norme izvršilaca,"
+    },
+    {
+      "cite": "čl. 155 st. 1 tač. b",
+      "norm": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju#cl-155-1-tb",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          200
+        ],
+        [
+          "le",
+          "pupils",
+          300
+        ]
+      ],
+      "out": "n50",
+      "evidence": "b) škola koja ima od 200 do 300 učenika – 50% norme izvršilaca,"
+    },
+    {
+      "cite": "čl. 155 st. 1 tač. c",
+      "norm": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju#cl-155-1-tc",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          150
+        ],
+        [
+          "le",
+          "pupils",
+          200
+        ]
+      ],
+      "out": "n20",
+      "evidence": "c) škola koja ima od 150 do 200 učenika – 20% norme izvršilaca."
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils. 'preko 300' is above 300 (MH-508); 'od 200 do 300' and 'od 150 do 200' are inclusive at both ends, as 'od … do' reads elsewhere in the law's ladders, so tač. a and b meet at no value and tač. b and c both take exactly 200 pupils.",
+    "The outcome is the share of a norm at which the school may have an assistant director; the items answer one question for one school. Whether two items that meet at one number of pupils clash is read after the search: both are permissions ('može imati')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 155 st. 2",
+      "quote": "Pomoćnik direktora ustanove pomaže direktoru u organizovanju odgojno-obrazovnog rada.",
+      "status": "unsupported",
+      "why": "the assistant's duties: no count"
+    },
+    {
+      "article": "čl. 155 st. 3",
+      "quote": "Poslovi i zadaci pomoćnika direktora bliže se utvrđuju pravilima škole.",
+      "status": "unsupported",
+      "why": "a delegation to the school's rules"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

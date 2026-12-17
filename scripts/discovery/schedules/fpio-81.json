@@ -1,0 +1,197 @@
+{
+  "act_dir": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+  "act": "Zakon o penzijskom i invalidskom osiguranju",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+  "version": "the corpus text of 13/18 with its amendments applied (not an official consolidated text; čl. 81 as 6/26 replaced it)",
+  "id": "fpio-81",
+  "module": "Fpio81",
+  "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 81 st. 2: the floor of the lowest old-age pension, by the years of pensionable service",
+  "situation": {
+    "name": "Pensioner",
+    "doc": "A beneficiary of an old-age pension whose lowest amount čl. 81 st. 2 fixes, by the years of pensionable service (penzijski staž)."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "penzijski staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 81 st. 2 tač. b",
+        "quote": "za 20 godina penzijskog staža i više, a manje od 25 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Floor",
+    "doc": "the floor of the lowest old-age pension, as a share of the average pension paid for December of the previous year",
+    "values": [
+      {
+        "ctor": "p60",
+        "label": "ne može biti niža od 60%"
+      },
+      {
+        "ctor": "p65",
+        "label": "ne može biti niža od 65%"
+      },
+      {
+        "ctor": "p70",
+        "label": "ne može biti niža od 70%"
+      },
+      {
+        "ctor": "p75",
+        "label": "ne može biti niža od 75%"
+      },
+      {
+        "ctor": "p85",
+        "label": "ne može biti niža od 85%"
+      },
+      {
+        "ctor": "p95",
+        "label": "ne može biti niža od 95%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every old-age pensioner: st. 2 makes the lowest old-age pension depend on the length of pensionable service and gives a floor for each length, from 'manje od 20 godina' to '40 godina … i više'",
+    "evidence": {
+      "article": "čl. 81 st. 2",
+      "quote": "Najniža starosna penzija zavisi od dužine penzijskog staža"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 81 st. 2 tač. a",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-ta",
+      "when": [
+        [
+          "lt",
+          "service",
+          20
+        ]
+      ],
+      "out": "p60",
+      "evidence": "a) za manje od 20 godina penzijskog staža ne može biti niža od 60%,"
+    },
+    {
+      "cite": "čl. 81 st. 2 tač. b",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-tb",
+      "when": [
+        [
+          "ge",
+          "service",
+          20
+        ],
+        [
+          "lt",
+          "service",
+          25
+        ]
+      ],
+      "out": "p65",
+      "evidence": "b) za 20 godina penzijskog staža i više, a manje od 25 godina ne može biti niža od 65%,"
+    },
+    {
+      "cite": "čl. 81 st. 2 tač. c",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-tc",
+      "when": [
+        [
+          "ge",
+          "service",
+          25
+        ],
+        [
+          "lt",
+          "service",
+          30
+        ]
+      ],
+      "out": "p70",
+      "evidence": "c) za 25 godina penzijskog staža i više, a manje od 30 godina ne može biti niža od 70%,"
+    },
+    {
+      "cite": "čl. 81 st. 2 tač. d",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-td",
+      "when": [
+        [
+          "ge",
+          "service",
+          30
+        ],
+        [
+          "lt",
+          "service",
+          35
+        ]
+      ],
+      "out": "p75",
+      "evidence": "d) za 30 godina penzijskog staža i više, a manje od 35 godina ne može biti niža od 75%,"
+    },
+    {
+      "cite": "čl. 81 st. 2 tač. e",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-te",
+      "when": [
+        [
+          "ge",
+          "service",
+          35
+        ],
+        [
+          "lt",
+          "service",
+          40
+        ]
+      ],
+      "out": "p85",
+      "evidence": "e) za 35 godina penzijskog staža i više, a manje od 40 godina ne može biti niža od 85%,"
+    },
+    {
+      "cite": "čl. 81 st. 2 tač. f",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-81-2-tf",
+      "when": [
+        [
+          "ge",
+          "service",
+          40
+        ]
+      ],
+      "out": "p95",
+      "evidence": "f) za 40 godina penzijskog staža i više, ne može biti niža od 95%."
+    }
+  ],
+  "readings": [
+    "Measure: pensionable service in whole years. 'i više' after the count is the lower endpoint, inclusive (MH-525); 'a manje od N godina' the upper, exclusive, so each band is [N, M) and 'za manje od 20 godina' is below 20.",
+    "The outcome is the floor each band fixes for the same pensioner; two bands that met at one length of service would give one pensioner two floors. The search is for an overlap or a gap."
+  ],
+  "outside": [
+    {
+      "article": "čl. 81 st. 1",
+      "quote": "Korisniku kome je starosna penzija određena u manjem iznosu od najnižeg iznosa penzije utvrđenog ovim članom isplaćuje se",
+      "status": "unsupported",
+      "why": "the payment of the difference up to the lowest amount: no count"
+    },
+    {
+      "article": "čl. 81 st. 3",
+      "quote": "Zajamčena penzija pripada osiguraniku koji je ostvario pravo na penziju sa 40 godina staža osiguranja i više",
+      "status": "unsupported",
+      "why": "the guaranteed pension, on another measure (staž osiguranja, not penzijski staž) and another outcome (an amount)"
+    },
+    {
+      "article": "čl. 81 st. 4",
+      "quote": "Korisniku kome je porodična odnosno invalidska penzija određena u manjem iznosu od najnižeg iznosa penzije utvrđenog ovim članom",
+      "status": "unsupported",
+      "why": "family and invalidity pensions: another situation"
+    },
+    {
+      "article": "čl. 81 st. 5",
+      "quote": "Najviši iznos penzije iznosi 5 (pet) najnižih penzija",
+      "status": "unsupported",
+      "why": "the highest pension, a computed amount"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

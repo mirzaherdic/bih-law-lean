@@ -2,8 +2,10 @@ import BihLaw.Discovery.Core
 import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
+import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.Fpio140
+import BihLaw.Discovery.Fpio81
 import BihLaw.Discovery.Odvi9
 import BihLaw.Discovery.PdvPravilnik94
 import BihLaw.Discovery.Pkopip18
@@ -11,11 +13,14 @@ import BihLaw.Discovery.Pkopip18s3
 import BihLaw.Discovery.Pppnip24
 import BihLaw.Discovery.RsZor192
 import BihLaw.Discovery.RsZor61
+import BihLaw.Discovery.RsZozo73
 import BihLaw.Discovery.RsZpio85
+import BihLaw.Discovery.UskPson11
 import BihLaw.Discovery.UskPson40
 import BihLaw.Discovery.UskPson41
 import BihLaw.Discovery.UskPspo12
 import BihLaw.Discovery.UskZoo167
+import BihLaw.Discovery.UskZso155
 import BihLaw.Discovery.Zbanke90
 import BihLaw.Discovery.Zbanke94
 import BihLaw.Discovery.ZbankeRs111

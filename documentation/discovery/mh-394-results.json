@@ -2,6 +2,86 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "fbih-pbu-145",
+      "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: the floor area per bed in a patient room, by the patient's age",
+      "module": "BihLaw.Discovery.FbihPbu145",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 145",
+          "status": "unsupported",
+          "why": "another category of patient (adults with infectious diseases), left out of the situation"
+        },
+        {
+          "article": "čl. 145",
+          "status": "unsupported",
+          "why": "another category of patient (reduced functional ability), left out of the situation"
+        },
+        {
+          "article": "čl. 145",
+          "status": "unsupported",
+          "why": "intensive care beds, left out of the situation; the distances in cm are another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                7
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 145 tač. a",
+                "čl. 145 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  2
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zor-38",
       "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
       "module": "BihLaw.Discovery.FbihZor38",
@@ -189,6 +269,50 @@
           "verdict": "genuine"
         }
       ]
+    },
+    {
+      "id": "fpio-81",
+      "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 81 st. 2: the floor of the lowest old-age pension, by the years of pensionable service",
+      "module": "BihLaw.Discovery.Fpio81",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 81 st. 1",
+          "status": "unsupported",
+          "why": "the payment of the difference up to the lowest amount: no count"
+        },
+        {
+          "article": "čl. 81 st. 3",
+          "status": "unsupported",
+          "why": "the guaranteed pension, on another measure (staž osiguranja, not penzijski staž) and another outcome (an amount)"
+        },
+        {
+          "article": "čl. 81 st. 4",
+          "status": "unsupported",
+          "why": "family and invalidity pensions: another situation"
+        },
+        {
+          "article": "čl. 81 st. 5",
+          "status": "unsupported",
+          "why": "the highest pension, a computed amount"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     },
     {
       "id": "odvi-fbih-9",
@@ -867,6 +991,48 @@
       "known": []
     },
     {
+      "id": "rs-zozo-73",
+      "title": "RS Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1–2: the longest leave to nurse a sick child, by the child's age",
+      "module": "BihLaw.Discovery.RsZozo73",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 73 st. 1 tač. 3",
+          "status": "unsupported",
+          "why": "another category of child (a severe condition established by a tertiary institution), left out of the situation; the words 'do navršenih 18' put 'navršenih' before the count, which the evidence check does not take"
+        },
+        {
+          "article": "čl. 73 st. 1 tač. 4",
+          "status": "unsupported",
+          "why": "another person nursed (a spouse or parent): another situation"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                15
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zpio-85",
       "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
       "module": "BihLaw.Discovery.RsZpio85",
@@ -889,6 +1055,40 @@
           "article": "čl. 85 st. 4",
           "status": "unsupported",
           "why": "a competence of the Government to set the amounts by an act; no condition on the length of service"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-pson-11",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
+      "module": "BihLaw.Discovery.UskPson11",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 11 st. 9",
+          "status": "unsupported",
+          "why": "the social worker: another post and another question, a single rule"
+        },
+        {
+          "article": "čl. 11 st. 5",
+          "status": "unsupported",
+          "why": "the director's budgeting duty: no count"
         }
       ],
       "variants": [
@@ -1119,6 +1319,73 @@
           "gap_points": [],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-zso-155",
+      "title": "USK Zakon o srednjem obrazovanju čl. 155 st. 1: the share of a full norm at which a public secondary school may have an assistant director, by the number of pupils",
+      "module": "BihLaw.Discovery.UskZso155",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 155 st. 2",
+          "status": "unsupported",
+          "why": "the assistant's duties: no count"
+        },
+        {
+          "article": "čl. 155 st. 3",
+          "status": "unsupported",
+          "why": "a delegation to the school's rules"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 155 st. 1 tač. b",
+                "čl. 155 st. 1 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  200
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  201
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  150
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],
