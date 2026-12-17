@@ -165,6 +165,13 @@ physiological decline (law st. 1 alone). -/
 theorem collide_st1_only : Collide lawTwoGrounds bylawBothGrounds ⟨true, true, false⟩ :=
   (collide_iff _).2 ⟨Or.inl ⟨rfl, rfl⟩, fun h => by cases h.2⟩
 
+/-- The conflict on the job of st. 1 alone (harmful exposure in a continuous process, no physiological
+decline), the kind of job the bylaw's čl. 2 names in the law's own words. Added after the comparison
+with the first module (MH-453), from `collide_st1_only` and `unsettled` of this module as written blind:
+the first module proves the conflict on this witness only. -/
+theorem conflict_st1_only : GenuineConflict lawTwoGrounds bylawBothGrounds :=
+  ⟨⟨true, true, false⟩, collide_st1_only, unsettled⟩
+
 /-- Control: a job meeting both grounds may be established under both. -/
 theorem no_collision_both (j : Job) (h1 : j.harmfulDespiteMeasures = true)
     (h2 : j.continuousProcess = true) (h3 : j.physiologicalDecline = true) :
