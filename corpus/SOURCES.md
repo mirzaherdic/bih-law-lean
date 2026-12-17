@@ -794,13 +794,26 @@ read; the rulebook neither names nor repeals it).
   upravi čl. 76 st. 2, not under the notaries law as part 2 noted; the register of wills serves the probate procedure, so the
   decision is taken as an inheritance bylaw. The Pravilnik 6/26 itself (it repeals the rulebook 61/15) and the Zakon o
   vanparničnom postupku are not in corpus/; the Pravilnik is filed as MH-434.
+- **Правилник о вођењу Уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима** of the Minister of Justice
+  (6/26; MH-434, read 2026-12-17): the Notary Chamber's two-page scan (`PRAVILNIK-TESTAMENTI-29012026092928.pdf`, gazette
+  pp. 6–7, no text layer; the server answers only a browser User-Agent) transcribed by hand from pdf.js renderings (each
+  column in five overlapping parts zoomed four times, proofread a second time against renderings cut differently; no
+  uncertain reading), read by `read_scanned` with no `text_pages`. The rulebook starts in the lower left column of p. 6
+  after two Government decisions (not read). Amendments: the act lists of 2026 (`gazette_toc.py --gazette rs --from 2026
+  --to 2026 --match TESTAMEN`, issues 1–120, all listing acts) list the rulebook (6/26) and the fee decision (35/26) only.
+  Note for later scans: `--match TESTAMENT` misses 'тестамената' (TESTAMEN-ATA) and `--match TESTAMENAT` misses
+  'тестаментима'; `TESTAMEN` finds both. The repealed rulebook 61/15 (Правилник о вођењу Уписника о сачињеним, похрањеним
+  и проглашеним нотарским тестаментима) is not ingested: no longer in force. **The Zakon o vanparničnom postupku of RS**
+  (36/09, 91/16, 16/23, 27/24), the law the rulebook is made under (čl. 207 st. 3), is not in corpus/ and no planned issue
+  covers it (MH-85, the civil procedure sweep's ingest, names the civil procedure and enforcement laws only); MH-399's search saw it posted by courts on the
+  judicial portal (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/<n>`, in the ranges 17262–17292 and 18118–18136). Filed as MH-440.
 
 | Legal order | Act | Source | Status |
 |---|---|---|---|
 | rs | Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда, пословних просторија и гаража (60/05, 29/18) | rgurs.org `147_1. …pdf` (p. 17 text layer, p. 18 scan) | **Ingested** (13 articles and čl. 1a; p. 18 transcribed; 4 edits) |
 | rs | Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова (45/01, 6/02) | rgurs.org `146_1. …pdf` (45/01 scan, 6/02 text layer) | **Ingested** (11 articles and čl. 10a, 10b; transcribed; 3 edits) |
 | rs | Одлука о висини накнаде за вођење Уписника тестамената (35/26) | notarrs.com `ODLUKA-UT-2026-22052026125730.pdf` (scan) | **Ingested** (6 articles; transcribed) |
-| rs | Правилник о вођењу уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима (6/26) | notarrs.com (scan) | **Not ingested**: outside this issue; MH-434 |
+| rs | Правилник о вођењу Уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима (6/26) | notarrs.com `PRAVILNIK-TESTAMENTI-29012026092928.pdf` (scan) | **Ingested in MH-434** (17 articles; transcribed) |
 
 ## Pension and disability insurance laws (MH-129)
 

@@ -33,6 +33,8 @@ Sources:
   "splits" (a title run into the text) and "layout" (split_articles options such as title_below).
   MH-430 adds three RS acts printed partly or wholly as scans (act "read": read_scanned): the text layer of the PDF pages
   act["text_pages"], then the hand transcription act["transcription"] in scripts/corpus/transcribed/ (format of MH-416).
+  MH-434 adds the Minister of Justice's rulebook on the register of wills (6/26), the rulebook the Notary Chamber's fee
+  decision 35/26 is made under, wholly scanned (read_scanned with no text_pages).
 
 Forms and annexes printed after an act's signature (obrasci, prilozi) are not ingested; each act's notes say so.
 --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
@@ -260,6 +262,7 @@ STAMBENE = ("146_1. Правилник о вођењу књиге уложени
             "допунама.pdf")
 # The Notary Chamber of RS's WordPress uploads; the server answers only a browser User-Agent (fetch_act.USER_AGENT)
 NOTARRS = "https://notarrs.com/wp-content/uploads/"
+TESTAMENTI = "pravilnik-o-vodjenju-upisnika-o-sacinjenim-pohranjenim-opozvanim-i-proglasenim-testamentima"
 VODOVI = "139_1. Правилник о начину оснивања и одржавања катастра водова са измјенама и допунама.pdf"
 
 ACTS = [
@@ -856,7 +859,8 @@ ACTS = [
             "76 st. 2 (read on the gazette scan of 6/26 the Notary Chamber posts, notarrs.com 'PRAVILNIK-TESTAMENTI-"
             "29012026092928.pdf'), not under the notaries law as MH-419 had noted: the register of wills serves the "
             "inheritance procedure (čl. 1 tač. 3, čl. 3: a request 'у једном оставинском поступку'). It is taken as an "
-            "inheritance bylaw. Neither the Zakon o vanparničnom postupku nor the Pravilnik 6/26 is in corpus/.",
+            "inheritance bylaw. The Pravilnik 6/26 is in corpus/ (rs/" + TESTAMENTI + ", MH-434); the Zakon o "
+            "vanparničnom postupku is not.",
             "Text: the Notary Chamber's PDF (notarrs.com, WordPress uploads; the server answers only a browser "
             "User-Agent; read 2026-12-16): a one-page scan of gazette p. 23 of 35/26 (a CCITT fax image, no text layer). "
             "The decision fills the right column; the left column and the foot of the page hold other acts. It was "
@@ -868,6 +872,47 @@ ACTS = [
             "Kept as published: čl. 1 lists five services and čl. 2 prices four of them (20,00 KM), čl. 3 the fifth, the "
             "answer to a request in a probate procedure (10,00 KM); čl. 2 names 'враћања једног тестамента' where čl. 1 "
             "tač. 2 says 'упис враћања'. 'Брчко Дистрикту БиХ' (čl. 4) with a capital Д.",
+        ],
+    },
+    {
+        "jurisdiction": "rs",
+        "slug": TESTAMENTI,
+        "title": "Правилник о вођењу Уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима",
+        "gazette": "Službeni glasnik Republike Srpske 6/26",
+        "url": NOTARRS + "2026/01/PRAVILNIK-TESTAMENTI-29012026092928.pdf",
+        "read": read_scanned,
+        "layout": {"line_paragraphs": True},
+        "transcription": "rs-pravilnik-o-vodjenju-upisnika-testamenata-6-26.txt",
+        "start": "На основу члана 207. став 3. Закона о ванпарничном поступку",
+        "end": "Број: 08.040/020-2140/24",
+        "notes": [
+            "Bylaw of the Minister of Justice of RS under the Zakon o vanparničnom postupku (RS) čl. 207 st. 3 (36/09, "
+            "91/16, 16/23, 27/24) and the Zakon o republičkoj upravi čl. 76 st. 2 (115/18, 111/21, 15/22, 56/22, 132/22, "
+            "90/23; neither law is in corpus/). Službeni glasnik Republike Srpske 6/26 (27. 1. 2026), pp. 6–7 (act no. "
+            "106 of the issue); signed 5. 1. 2026 (Број: 08.040/020-2140/24, Minister Goran Selak); in force on the "
+            "eighth day after publication (čl. 17). Its čl. 16 repeals the Правилник о вођењу Уписника о сачињеним, "
+            "похрањеним и проглашеним нотарским тестаментима (61/15; not in corpus/). Its čl. 15 st. 2 leaves the fees "
+            "and who pays them to a decision of the Notary Chamber: the Одлука о висини накнаде за вођење Уписника "
+            "тестамената (35/26, rs/odluka-o-visini-naknade-za-vodjenje-upisnika-testamenata, MH-430).",
+            "Text: the Notary Chamber of RS's PDF (notarrs.com, WordPress uploads; the server answers only a browser "
+            "User-Agent; read 2026-12-17): a two-page scan of gazette pp. 6–7 of 6/26 with no text layer. The rulebook "
+            "starts in the lower half of the left column of p. 6, after two decisions of the Government (the dismissal "
+            "and the appointment of an acting director of the JZU Zavod za medicinu rada i sporta), not read, and ends "
+            "with the signature in the right column of p. 7. It was transcribed by hand from pdf.js renderings, each "
+            "column zoomed four times, and proofread a second time against them (scripts/corpus/transcribed/"
+            "rs-pravilnik-o-vodjenju-upisnika-testamenata-6-26.txt, one line per paragraph, list item or title; MH-434); "
+            "it is not machine-checked, the scan has no text. The gazette's own issue PDFs need a login "
+            "(corpus/SOURCES.md, Službeni glasnik Republike Srpske); the Ministry of Justice's site was not searched "
+            "for another copy.",
+            "Amendments: the act lists of Službeni glasnik Republike Srpske 2026 (gazette_toc.py --gazette rs --from "
+            "2026 --to 2026 --match TESTAMEN, read 2026-12-17, MH-434; issues 1–120, the last of 16. 12. 2026, every "
+            "one listing acts) list this rulebook (6/26), the Notary Chamber's fee decision (35/26) and no act amending "
+            "the rulebook.",
+            "The title is printed in capitals; it is written here as čl. 1 and the act list of 6/26 write it, with "
+            "'Уписника' capitalised (the fee decision 35/26 cites it with a small у). Kept as published: čl. 16 names "
+            "the repealed rulebook 'Правилник о вођењу Уписника о сачињеним, похрањеним и проглашеним нотарским "
+            "тестаментима' (without 'опозваним'); čl. 6 st. 1 tač. 3 and st. 3 tač. 2 write a hyphen between spaces "
+            "('јединствени матични број - ЈМБ', 'похрањивање - чување тестамента').",
         ],
     },
 ]
