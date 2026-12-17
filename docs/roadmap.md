@@ -69,7 +69,8 @@ before the planned backlog):
 - a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
 - a technique a candidate search recorded as `deferred` (`docs/method.md`, "Applicable analysis in every candidate
   search"), unless an open issue already takes it (the Lexifina rollout issues take the bulk and retrospective
-  searches: MH-508 to MH-510, which take their work from the coverage ledger `documentation/ledger/outstanding.jsonl`);
+  searches: MH-508 to MH-510, and the retrospective sweep's continuations MH-531 to MH-533, which take their work from the
+  coverage ledger `documentation/ledger/outstanding.jsonl` and the checkpoint `documentation/bulk/mh-509/retro/`);
   never one issue per act or provision.
 
 Rules:
