@@ -83,6 +83,11 @@ class Fixture(unittest.TestCase):
         self.assertTrue(validity.EIGHTH_DAY.search("Ovaj zakon stupa na snagu osmog dana nakon objavljivanja u …"))
         self.assertFalse(validity.EIGHTH_DAY.search("Ovaj zakon stupa na snagu osmog dana nakon potpisivanja"))
 
+    def test_eighth_day_words_with_latin_twins(self):   # MH-484: 'Oвaj прaвилник ступa нa снaгу oсмoг дaнa …'
+        self.assertTrue(validity.EIGHTH_DAY.search("ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa".translate(
+            validity.LATIN_TWINS)))
+        self.assertIsNone(validity.EIGHTH_DAY.search("ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa"))
+
     def test_words_must_occur(self):
         v = good_validity()
         v["applies_from"]["words"] = "a primjenjuje se od 01.07.2026. godine"

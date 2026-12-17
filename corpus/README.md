@@ -604,6 +604,18 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   into force, counted as each act says (the eighth day after publication); čl. 11 of the financing rulebook is read as
   corrected by the Ispravka 5/24. References printed wrongly are quoted as printed with a condition naming the provision
   meant (vocational matura rulebook čl. 26 → čl. 21, LINT-00071). Leads: `documentation/leads/mh-145-education-bylaws.md`.
+- The RS Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (MH-484, 69/23
+  with 53/24) uses the MH-144 and MH-145 words. Each article of minimum conditions (čl. 7–26) is one `permission` of the
+  `candidate for appointment (kandidat)` on the article, every item a condition '(item N) …' (sub-items printed '1.' inside
+  it), quoted from the lead-in and the first line of each item, its law article in `refs` (Zakon o visokom obrazovanju čl.
+  81–85). Lists of what a supplementary condition, an artistic reference or a category of journal comprises (čl. 27, 39 st. 2)
+  are one `definition` per item; definitions of journals, meetings, textbooks and monographs (čl. 29–37) take the defined thing
+  as addressee. Value keys besides MH-144's: `election_periods_min`, `papers_international_min`,
+  `papers_prominent_international_min`, `supplementary_conditions_min`, `references_min`, `categories_min`,
+  `artistic_achievements_min`, `heterocitations_min`, `reviewers_min`, `reviewers_external_min`, `pages_per_author_min`,
+  `characters_per_page`, `self_citations_per_author_min`, `percent_max`. Provisions 53/24 wrote carry 'as replaced by' /
+  'inserted by' with its entry into force (26. 6. 2024) and what the 69/23 wording said. Leads:
+  `documentation/leads/mh-484-rs-election-rulebook.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,

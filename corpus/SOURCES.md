@@ -1163,6 +1163,25 @@ U-8/19; it lists no decision of the Constitutional Court); ustavnisud.ba; web se
 | state | Constitutional Court of BiH, U-8/19 (6 February 2020): čl. 53 of the law not in conformity with the BiH Constitution, annulled | Službeni glasnik BiH (issue not identified) | ustavnisud.ba `uploads/odluke/_bs/U-8-19-1212620.pdf` (text layer); found by a web search | Applied (čl. 53 kept without text, meta.json `repealed`) |
 | rs | Constitutional Court of RS decisions on the law | — | Act lists name decisions by number only; the citations in the amending laws name none | None found (not conclusive) |
 
+## Rulebook on election to academic titles (MH-484)
+
+The RS Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања, the rulebook the
+minister adopts under the Zakon o visokom obrazovanju čl. 87 st. 1 and from whose entry into force čl. 138 st. 3 applies the
+law's minimum conditions for election (čl. 81–85). Recipe: `scripts/corpus/education_bylaws.py` (the act `pravilnik-o-uslovima-za-izbor-…`).
+Searched on 2026-12-17: act lists of Službeni glasnik Republike Srpske 2020–2026 (`gazette_toc.py --gazette rs --from 2020
+--to 2026`, patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR U ZVANJ', 'KATEGORIZACIJ.*CASOPIS', 'VISOKOM
+OBRAZOVANJU'; 850 issues, not conclusive: 2020/113, 2021/003, 2022/116, 2024/074, 104); web searches for each title (Latin and
+Cyrillic) and gazette number; the Wayback Machine's CDX for the Ministry's folder (`…/Ministarstva/mnrvoid/`: 14 captures,
+none of the rulebooks; the Archive answered 'Temporarily Offline' to part of the requests). vladars.rs was not tried again
+(it refuses the runner, MH-420).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (first rulebook; Minister for Scientific-Technological Development, Higher Education and Information Society) | 2/22 (17. 1. 2022) | Only a copy in the style of a commercial consolidation ('("Сл. гласник РС", бр. 2/2022)', no enacting sentence or signature) on the site of the University of Bijeljina (ubn.rs.ba), not an official source; its čl. 9 there reads 'ступа на снагу осмог дана од дана објављивања' | **Not ingested** (no official copy); repealed by 69/23 čl. 40 |
+| rs | Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (Minister; Zakon o visokom obrazovanju čl. 87 st. 1) | 69/23 (2. 8. 2023) | Gazette pages of issue 69/23 (acts 1702–1707, text layer) posted by the Faculty of Orthodox Theology of the University of East Sarajevo (`bogoslovski.ues.rs.ba/wp-content/uploads/2024/02/Sluzbeni-glasnik-RS-69-23-…pdf`) | **Ingested** (41), 53/24 applied (4 edits) |
+| rs | Правилник о измјенама и допунама Правилника о условима за избор … (Minister for Scientific-Technological Development and Higher Education) | 53/24 (18. 6. 2024) | The Ministry's signed copy (number and date) posted by the University of East Sarajevo (`ues.rs.ba/wp-content/uploads/2025/09/13.1.-Pravilnik-o-izmjenama-izbor-u-zvanja.pdf`); no gazette page found | Applied to 69/23 |
+| rs | The same acts in English and a consolidated text of 69/23 with 53/24 | — | University of East Sarajevo (translations, 2026) and ubn.rs.ba (consolidation in the style of a commercial database) | Not used as text; the ingested text was compared with the ubn.rs.ba consolidation word for word only to look for reading errors (it agrees except where that copy drops the hyphen of a compound broken at a line end) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
