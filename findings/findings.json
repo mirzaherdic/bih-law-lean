@@ -21340,5 +21340,547 @@
     "rejected_reason": "No collision: both are upper limits on different stretches. An internal procedure closed by day 30 and a decision by day 60 meets čl. 108 st. 4 and čl. 116 st. 1; the 60 days cover the decision the 30 days do not. For severe breaches the longest sum of the stage limits (five months, then 7 + 7 + 90 days from the initiative) stays under nine months, and every stage closed within its own limit meets čl. 116 st. 2.",
     "found_in": "MH-153",
     "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0399",
+    "title": "Union member of the USK police board: appointed by the Government on the union's nomination, outside the public competition (USK Zakon o policijskim službenicima čl. 125 st. 2) vs no final appointment to a regulated body without the advertised open competition (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1, 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "article": "čl. 125 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "quote": "Članove policijskog odbora imenuje Vlada Kantona, na prijedlog Ministarstva, a biraju se putem javnog konkursa koji raspisuje Vlada Kantona, izuzev člana koji se imenuje iz reda aktivnih policijskih službenika Uprave policije na prijedlog sindikata. Sindikat je u roku od 7 dana od dana prijema poziva, dužan delegirati svog predstavnika u policijski odbor, a ukoliko to ne učini u propisanom roku, direktor Uprave policije će putem Ministarstva Vladi Kantona dostaviti prijedlog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "''Regulirani organ ili organi'' (zavisno od konteksta) je: (i) organ u kojem vlada, kantonalni, gradski ili općinski organi vlasti imaju pravni interes"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "article": "čl. 125 st. 8",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "quote": "Odredbe Zakona o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine („Službene novine Federacije Bosne i Hercegovine“, broj: 12/03, 34/03 i 65/13) primijenjuju se na izbor članova policijskog odbora, ukoliko nije drugačije određeno ovim Zakonom."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "article": "čl. 124 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "quote": "Policijski odbor uspostavlja Vlada Kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 5",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Ako je u zakonu ili statutu propisano da i drugi organ ima ovlaštenje za imenovanje svojih predstavnika u regulirani organ, tada odgovorni javni službenik tog organa imenuje svoju komisiju za izbor za one predstavnike za koje je nadležan i provodi postupak u skladu sa ovim zakonom."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the Government of Unsko-sanski kanton, which establishes the police board (ZPS čl. 124 st. 1) and appoints its members (čl. 125 st. 2). ZPS čl. 125 st. 1–2: the board has five members, two of them active police officers of the Police Administration, 'od kojih se jedan imenuje na prijedlog sindikata'; the members are appointed by the Government on the Ministry's proposal and chosen by a public competition the Government announces, 'izuzev' the member nominated by the union; the union must delegate its representative within seven days of the invitation, and if it does not, the director of the Police Administration proposes a member through the Ministry. So one seat is filled on the union's (or the director's) nomination, with no competition. Appointments law (34/03 with 65/13): it applies at all levels of government, cantons included (čl. 1 st. 2), to final appointments and re-appointments to a 'regulirani organ' by an open selection procedure (čl. 1 st. 1). The police board is such a body: the cantonal Government has a legal interest in it (it establishes it), the civil service law does not cover it, and the Government has the legal right to appoint to it (čl. 2 st. 1 tač. 1.5 (i)–(iii)); ZPS čl. 125 st. 8 itself applies the federal law to the election of the board's members. Under it a final appointment may not be made unless the principles of čl. 3 are respected (čl. 3 st. 1: among them quality, 'dobro informiran izbor', and openness), the responsible public official (the Government, which established the board, čl. 2 st. 1 tač. 1.6) must ensure that no final appointment is made unless the law's provisions were applied (čl. 6 st. 1), the vacancy 'obavezno mora' be advertised (čl. 8 st. 1), a selection commission of five reviews, interviews and ranks the candidates (čl. 9–12), and the official ensures that the first on the list is appointed (čl. 12 st. 3). Witness: the union delegates an active police officer within seven days; no vacancy notice is published for that seat. ZPS čl. 125 st. 2 requires the Government to appoint the union's delegate to the seat without a competition; the appointments law forbids a final appointment to the board without the advertised open competition, and where one is held requires the first-ranked candidate, who need not be the union's delegate. No conduct of the Government honours both. The same holds for the member the director proposes when the union does not delegate. Priority, for the certify session. (1) ZPS čl. 125 st. 8, 'ukoliko nije drugačije određeno ovim Zakonom', is the cantonal law's own reservation for its own provisions; it binds no federal body and, in the framework, `overrides` orders only norms of one legal order and rank, so it does not settle a collision with the federal law. (2) Appointments law čl. 9 st. 3 (added by 65/13): where the law or statute on whose basis the body was established prescribes 'posebni postupak izbora ili sastava komisije za izbor', 'postupa se po odredbama tog zakona ili statuta'. If the ZPS, on whose basis the Government establishes the board, is that law and the union's nomination a 'posebni postupak izbora', the federal law yields (`express`) and the collision is settled: reject with a `Settled` theorem. Against that reading: the paragraph sits in the article on the selection commission and opens 'Prilikom imenovanja komisije za izbor'; čl. 9 st. 5 requires another body with a power to appoint its representatives to name its own selection commission and run the procedure 'u skladu sa ovim zakonom', which points against dispensing with the competition for a nominated seat (whether a trade union is such an 'organ' is itself open); and čl. 3 st. 1 makes the principles a condition of every final appointment. The override is therefore unclear, and the pair stays a candidate. (3) čl. 18 st. 1 reads the law together with existing laws 'Federacije odnosno Bosne i Hercegovine' unless they are contrary to it and keeps the person or body authorised to appoint; it names no cantonal law and does not decide the case. (4) Specialis and posterior do not reach across the federal and the cantonal legal order; whether the federal law outranks the cantonal one here, and so prevails, would not settle the collision anyway. Related, not recorded separately: ZPS čl. 125b st. 1–2 lets the Government, on the minister's proposal, authorise a police officer from a list or a civil servant of the Ministry to act 'u konkretnom predmetu' in place of a member whose objectivity is in doubt or who has a conflict of interest, also without a competition; whether such a member for one case is a 'nominacija/imenovanje na kraći period' (čl. 4: at most three months, not repeatable) is unclear, since 65/13 turned čl. 4 into a bare definition while čl. 3 st. 2 still excepts what 'člana 4.' exempts. Text: ZPS 27/24 – prečišćeni tekst; the appointments law 34/03 with 65/13 applied by hand (MH-499), not an official consolidated text.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0400",
+    "title": "Acquisition of citizenship of the Federation: listed among the internal affairs within the competence of Unsko-sanski kanton (USK Zakon o unutrašnjim poslovima čl. 8 tač. dd, čl. 21 tač. g) vs a task of the Federal Ministry (FBiH Zakon o unutrašnjim poslovima čl. 3 st. 1 tač. 4, čl. 14 st. 1 tač. 4) in the Federation's exclusive competence (Ustav FBiH čl. III.1 tač. a)",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 8 tač. dd",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Unutrašnji poslovi iz nadležnosti Kantona su: … dd) poslovi koji se odnose na sticanje državljanstva Federacije Bosne i Hercegovine i promjene entitetskog državljanstva;"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 21 tač. g",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "U okviru poslova iz člana 8. ovog zakona, Ministarstvo preko svojih osnovnih organizacionih jedinica, obavlja sljedeće poslove: … g) sticanje državljanstva Federacije i promjena entitetskog državljanstva;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 3 st. 1 tač. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Unutrašnji poslovi iz nadležnosti Federalnog ministarstva su: … 4) sticanje i prestanak državljanstva Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 14 st. 1 tač. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "U obavljanju poslova iz člana 13. ovog zakona Federalno ministarstvo naročito: … 4) rješava u upravnim stvarima o državljanstvu Federacije utvrđenim federalnim zakonom;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 3 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Unutrašnji poslovi iz zajedničke nadležnosti Federacije i kantona su: provođenje zakona i drugih propisa o državljanstvu,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. III.1 tač. a",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "U isključivoj su nadležnosti Federacije: a) državljanstvo Federacije,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+        "article": "čl. III.2 tač. f",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "quote": "Federalna vlast i kantoni nadležni su za: … f) provođenje zakona i drugih propisa o državljanstvu i putnim ispravama državljana Bosne i Hercegovine sa teritorije Federacije, i o boravku i kretanju stranaca;"
+      }
+    ],
+    "explanation": "Candidate only, kind `competence` (not provable in the framework, docs/method.md). The Constitution of the Federation puts 'državljanstvo Federacije' in the Federation's exclusive competence (čl. III.1 tač. a) and the 'provođenje zakona i drugih propisa o državljanstvu' in the competence the Federation shares with the cantons (čl. III.2 tač. f); čl. II.A.5 leaves acquisition and loss of the Federation's citizenship to a federal law. The FBiH Zakon o unutrašnjim poslovima 81/14 follows that line: 'sticanje i prestanak državljanstva Federacije' is an internal affair of the Federal Ministry (čl. 3 st. 1 tač. 4), which 'rješava u upravnim stvarima o državljanstvu Federacije utvrđenim federalnim zakonom' (čl. 14 st. 1 tač. 4), while implementing the citizenship laws is shared (čl. 3 st. 2). The USK law (13/16) lists 'poslovi koji se odnose na sticanje državljanstva Federacije Bosne i Hercegovine i promjene entitetskog državljanstva' among the internal affairs 'iz nadležnosti Kantona' (čl. 8 tač. dd), performed by the Ministry's organisational units as 'sticanje državljanstva Federacije i promjena entitetskog državljanstva' (čl. 21 tač. g, not changed by 8/24). Read as deciding on acquisition, the cantonal law claims a task the federal law and the Constitution reserve to the Federation; read as the tasks of implementing the citizenship law (receiving applications, records, the procedure before the federal decision), it stays within the shared competence and nothing collides. 'Poslovi koji se odnose na' in tač. dd fits the second reading; čl. 21 tač. g has no such qualifier. Which tasks a cantonal ministry performs in citizenship matters is set by the federal citizenship law, which is not in corpus/; the question is left open until a reader with that law checks whether it gives cantonal ministries any decision on acquisition. Change of entity citizenship is not named in 81/14 čl. 3 st. 1 and falls under the shared implementation. 81/14 čl. 6 st. 1 gives conflicts of competence between the Federal Ministry and a cantonal ministry to the Constitutional Court of the Federation only for the tasks of čl. 3 st. 2 and 3. Not a divergence between two cantons: the federal law fixes which tasks are federal for every canton.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0401",
+    "title": "Selection of the members of the USK Independent Board: appointed by the Assembly on the proposal of its Komisija za izbor i imenovanja (USK Zakon o unutrašnjim poslovima čl. 28 st. 2) vs the advertised open competition, a five-member selection commission and the first-ranked candidate (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 8 st. 1, 9 st. 2, 12 st. 3): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 28 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Na prijedlog Komisije za izbor i imenovanja Skupštine Kantona (u daljem tekstu: Komisija za izbor), Skupština Kantona imenuje Nezavisni odbor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Odgovorni javni službenik imenuje članove komisije za izbor. Komisija za izbor se sastoji od pet članova."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 32 st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Odredbe Zakona o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine se primjenjuju na izbor članova Nezavisnog odbora, ukoliko nije drugačije određeno ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Oglas se mora objaviti najmanje u ''Službenim novinama Federacije BiH'' i barem jednom dnevnom listu velikog tiraža s ciljem da bude dostupan najširoj javnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      }
+    ],
+    "explanation": "Compared under MH-500 (the issue's starting point: USK ZUP čl. 28–37 against the federal appointments law, which čl. 32 st. 5 applies 'ukoliko nije drugačije određeno'). The Independent Board is an independent body of the Assembly that conducts the selection and dismissal of the director of the Police Administration (USK ZUP čl. 28 st. 3); the Assembly appoints it on the proposal of its Komisija za izbor i imenovanja (čl. 28 st. 2) and fills a vacated seat the same way (čl. 34 st. 5, čl. 35 st. 5). The USK law prescribes no competition for the Board's members and no medium for one. The appointments law applies to the Board through USK čl. 32 st. 5 and on its own terms (čl. 1 st. 2, čl. 2 st. 1 tač. 1.5). Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); the appointments law 34/03 with 65/13 applied by hand (MH-499).",
+    "rejected_reason": "No collision. The USK law says who proposes (the Assembly's Komisija za izbor i imenovanja) and who appoints (the Assembly) and is silent on the competition. The federal law requires the vacancy notice in Službene novine FBiH and a daily (čl. 8 st. 1), a selection commission of five appointed by the responsible official (čl. 9 st. 2; the Assembly, under čl. 2 st. 1 tač. 1.6, if it counts as the Board's founder), and the appointment of the first-ranked candidate (čl. 12 st. 3), and lets the founding law fix 'posebni postupak izbora ili sastava komisije za izbor' (čl. 9 st. 3). The Assembly honours both by advertising the seats under čl. 8, having the candidates reviewed, interviewed and ranked by its Komisija (or by a five-member selection commission whose ranked list the Komisija proposes), and appointing the first-ranked on the Komisija's proposal. Neither law forbids what the other requires; whether the Assembly in fact follows the ranking is compliance, not a collision of texts.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0402",
+    "title": "Conflict of interest of a member of the USK Independent Board: a personal interest in police affairs (USK Zakon o unutrašnjim poslovima čl. 31) vs a private interest in the regulated body (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 2 st. 1 tač. 1.2, čl. 6 st. 2): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 31",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Član Nezavisnog odbora ne smije imati sukob interesa s radom policijskog organa i Ministarstva. … Sukob interesa postoji kada lice predloženo za imenovanje ima lični interes u policijskim poslovima, koji mogu utjecati na zakonitost, transparentnost, objektivnost i nepristrasnost u vršenju funkcije u Nezavisnom odboru."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "''Sukob interesa'' predstavlja situaciju u kojoj lice predloženo za imenovanje, u skladu s odredbama ovog zakona ima privatni interes u reguliranom organu u koje se predlaže da bude imenovano, a što može imati uticaja na zakonitost, javnost, objektivnost i nepristrasnost u vršenju njegove funkcije u reguliranom organu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik je dužan da osigura da postupak imenovanja bude adekvatan kako bi se prije konačnog imenovanja kandidata moglo ustanoviti postojanje bilo kakvog sukoba interesa koji bi bio prepreka navedenomu imenovanju."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 32 st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Odredbe Zakona o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine se primjenjuju na izbor članova Nezavisnog odbora, ukoliko nije drugačije određeno ovim zakonom."
+      }
+    ],
+    "explanation": "Compared under MH-500 (the issue's starting point: conflicts of interest in USK ZUP čl. 28–37 against the federal appointments law). The two laws define a conflict of interest differently: the USK law by a personal interest in police affairs (čl. 31 st. 2), the federal law by a private interest in the regulated body (čl. 2 st. 1 tač. 1.2). The USK Assembly dismisses a member who has one (USK ZUP čl. 34 st. 1 tač. e); the federal law requires a procedure apt to detect one before the appointment (čl. 6 st. 2), a declaration at the interview (čl. 11 st. 2), and lets the official pass over a candidate whose appointment would lead to one (čl. 12 st. 3). Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); the appointments law 34/03 with 65/13 applied by hand (MH-499).",
+    "rejected_reason": "No collision: both are bars to appointment, and bars add up. A candidate with neither interest may be appointed under both laws; one with either interest is barred by one law, and no provision of either permits appointing a person in a conflict of interest, so leaving him out honours both. If USK čl. 31 is 'drugačije određeno' in the sense of čl. 32 st. 5 and displaces the federal definition, the federal bar falls away for the Board and nothing collides either.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0403",
+    "title": "Mandate of the USK Independent Board: four years, one consecutive re-election, the old Board in office until the new one is appointed (USK Zakon o unutrašnjim poslovima čl. 32 st. 1, 2, 4) vs re-appointment by the open procedure and short-term appointments of at most three months (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1 st. 1, čl. 4): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 32 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Članovi Nezavisnog odbora iz stava (1) ovog člana mogu biti ponovno izabrani u Nezavisni odbor samo jednom uzastopno."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 32 st. 4",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Ukoliko mandat Nezavisnog odbora istekne prije imenovanja novog Nezavisnog odbora, postojeći Nezavisni odbor nastavlja u kontinuitetu vršiti svoje dužnosti sve do imenovanja novog Nezavisnog odbora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Nominacije/imenovanja na kraći period su nominacije ili imenovanja na najviše tri mjeseca koja se ne mogu ponoviti."
+      }
+    ],
+    "explanation": "Compared under MH-500 (the issue's starting point: mandate and re-election in USK ZUP čl. 28–37 and ZPS čl. 125–125b against the federal appointments law). USK ZUP čl. 32: a four-year mandate (st. 1), one consecutive re-election (st. 2), the procedure for the new Board started at the latest six months before the mandate ends (st. 3), and the existing Board in office until the new one is appointed (st. 4). ZPS čl. 125 st. 5–7 says the same of the police board, without a continuation clause. The appointments law since 65/13 (which deleted čl. 14 on dismissal and replaced čl. 4 by the definition of short-term nominations) sets no length of mandate and no limit on re-appointment. Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); ZPS 27/24 – prečišćeni tekst; the appointments law 34/03 with 65/13 applied by hand (MH-499).",
+    "rejected_reason": "No collision. The federal law requires only that a re-appointment ('ponovno imenovanje', čl. 1 st. 1) go through the open procedure; USK čl. 32 st. 2 lets members be 'ponovno izabrani' once in a row, which presupposes a new selection and is met by one (čl. 32 st. 3 starts it six months ahead). čl. 32 st. 4 keeps the existing Board in office until the new one is appointed: that is no nomination or appointment, so it is not a short-term nomination of čl. 4 (at most three months, not repeatable), which since 65/13 only defines the term and attaches no rule to it. The police board's mandate and re-election (ZPS čl. 125 st. 5–7) read the same way.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0404",
+    "title": "Conflicts of competence of the USK Ministry of Internal Affairs: any conflict with the Federal Ministry or another cantonal ministry, with the federal minister's interim decision applying (USK Zakon o unutrašnjim poslovima čl. 11) vs conflicts with the Federal Ministry over the shared tasks of čl. 3 st. 2 and 3 (FBiH Zakon o unutrašnjim poslovima čl. 6): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "U slučaju sukoba nadležnosti između Federalnog ministarstva unutrašnjih poslova i Ministarstva i između drugog kantonalnog ministarstva unutrašnjih poslova (u daljem tekstu: kantonalno ministarstvo) i Ministarstva, Ustavni sud Federacije Bosne i Hercegovine riješit će to svojom odlukom."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Ako je potrebno hitno postupiti radi sprečavanja nastanka neotklonjivih štetnih posljedica do odluke Ustavnog suda Federacije Bosne i Hercegovine primjenjivat će se odluka koju donosi ministar Federalnog ministarstva unutrašnjih poslova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "U slučaju sukoba nadležnosti u obavljanju poslova iz člana 3. st. (2) i (3) ovog zakona između Federalnog ministarstva i kantonalnog ministarstva, Ustavni sud Federacije Bosne i Hercegovine riješit će to svojom odlukom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 6 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Ako je potrebno hitno postupiti radi sprečavanja nastanka neotklonjivih štetnih posljedica, do odluke Ustavnog suda Federacije Bosne i Hercegovine primjenjivat će se odluka koju donese ministar."
+      }
+    ],
+    "explanation": "Compared under MH-500 (the issue's starting point: USK ZUP čl. 11 against 81/14 čl. 6). The USK article copies the federal one and widens it: every conflict of competence between the USK Ministry and the Federal Ministry or another cantonal ministry goes to the Constitutional Court of the Federation, and in urgent cases the federal minister's decision applies until the Court decides (st. 1–2), the federal minister informing the federal Prime Minister and the cantonal minister concerned (st. 3, as 81/14 čl. 6 st. 3). 81/14 čl. 6 covers only conflicts between the Federal Ministry and a cantonal ministry over the tasks of its čl. 3 st. 2 and 3. Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); 81/14 as published (MH-499).",
+    "rejected_reason": "No collision. Where both apply (a conflict between the Federal Ministry and the USK Ministry over a shared task of 81/14 čl. 3 st. 2 or 3) they say the same. Beyond that the USK article covers conflicts 81/14 does not address: 81/14 neither forbids the USK Ministry to follow an interim decision of the federal minister nor gives one effect, so the two laws prescribe nothing incompatible. Whether a cantonal law may give the federal minister an interim say in a dispute between two cantons (Ustav FBiH čl. IV.C.10 st. 1 tač. a gives disputes between cantons to the Constitutional Court) is a competence question about the USK law alone; it binds only the USK Ministry and was not recorded.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0405",
+    "title": "Entrusted and shared federal tasks: the USK Ministry applies federal law directly under the Federal Ministry's supervision, and the Federal Ministry bears the extra costs of tasks it entrusts (USK Zakon o unutrašnjim poslovima čl. 10, 81) vs the Federal Ministry's instructions, data requests and supervision (FBiH Zakon o unutrašnjim poslovima čl. 3 st. 3, 66 st. 2, 96): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 10 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "U slučaju kada je Ministarstvu povjereno vršenje poslova iz nadležnosti Federacije ili prilikom vršenja poslova iz zajedničke nadležnosti Federacije i Kantona, Ministarstvo neposredno primjenjuje zakone i druge propise Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 96",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Nadzor nad provođenjem ovog zakona i podzakonskih propisa donesenih na osnovu ovog zakona u Upravi policije i kantonalnim ministarstvima vrši Federalno ministarstvo"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 10 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Federalno ministarstvo unutrašnjih poslova nadzire sprovođenje propisa iz stava (1) ovog člana."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 81 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Federalno ministarstvo unutrašnjih poslova može povjeriti Ministarstvu poslove iz svoje nadležnosti u skladu sa Zakonom o unutrašnjim poslovima Federacije Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 81 st. 4",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "U slučaju da Ministarstvo poduzme aktivnosti navedene u st. (1) i (2) ovog člana, Federalno ministarstvo unutrašnjih poslova ili ministarstvo unutrašnjih poslova drugog kantona snosi dodatne troškove izvršenja tih zadataka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 3 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Kada su Vlada Federacije Bosne i Hercegovine (u daljnjem tekstu: Vlada Federacije) i federalni ministar unutrašnjih poslova (u daljnjem tekstu: ministar) zakonom ovlašteni da donose propise u pitanjima iz stava (2) ovog člana, u tom slučaju Federalno ministarstvo daje upute i koordinira aktivnostima koje provode kantonalna ministarstva u tim oblastima, ako federalnim zakonom nije drukčije propisano."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 66 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "U obavljanju poslova iz stava (1) ovog člana Federalno ministarstvo i Uprava policije imaju pravo tražiti od kantonalnih ministarstava podatke, spise, dokumentaciju i obavještenja o obavljanju poslova predviđenih federalnim zakonima, a kantonalna ministarstva dužna su dostaviti tražene podatke, spise, dokumentaciju i obavještenja u rokovima koje odredi Federalno ministarstvo, odnosno Uprava policije."
+      }
+    ],
+    "explanation": "Compared under MH-500 (the issue's starting points: USK ZUP čl. 10 and 81 against 81/14 čl. 3 st. 2–3, 65–68 and 96). USK čl. 10: in entrusted and shared tasks the USK Ministry applies federal laws directly and the Federal Ministry supervises that. USK čl. 81: the Federal Ministry may entrust tasks 'u skladu sa Zakonom o unutrašnjim poslovima Federacije', the USK Ministry performs them, and the Federal Ministry (or the ministry of another canton the USK Ministry helps) bears the extra costs, details by contract. 81/14: instructions and coordination by the Federal Ministry in the shared tasks (čl. 3 st. 3), relations with cantonal ministries on the basis of čl. 83–86 of the Zakon o organizaciji organa uprave u FBiH 35/05 (čl. 65; not in corpus, MH-513), data requests the cantonal ministries must answer (čl. 66 st. 2), direct performance by the Federal Ministry where a cantonal ministry does not implement federal law (čl. 67), pooled funds by agreement (čl. 69), and supervision of the law in cantonal ministries (čl. 96). Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); 81/14 as published (MH-499).",
+    "rejected_reason": "No collision. USK čl. 10 and 81/14 čl. 3 st. 3, 66 st. 2 and 96 state one arrangement from both sides: the canton applies federal law, the Federal Ministry instructs, asks for data and supervises; nothing in the USK law refuses the data or the supervision. 81/14 has no provision on entrusting federal tasks to a cantonal ministry, so USK čl. 81 st. 1–2 has no case under 81/14 alone, and čl. 81 st. 4 (costs) addresses a matter 81/14 leaves to agreement (čl. 69); no federal norm requires the canton to bear such costs. Re-read čl. 81 against čl. 83–86 of the Zakon o organizaciji organa uprave u FBiH once it is in corpus (MH-513).",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0406",
+    "title": "Offences in the Federation's competence (terrorism, inter-cantonal and organised crime, drug trafficking): the USK Police Administration's prevention and investigation of offences in the canton, with notice to the competent body after urgent measures (USK Zakon o unutrašnjim poslovima čl. 8 tač. b, čl. 89) vs tasks of the Federal Ministry, to which a cantonal ministry must report so that it takes over (FBiH Zakon o unutrašnjim poslovima čl. 3 st. 1 tač. 1, čl. 38 st. 2): no collision",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 89 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "U slučaju da vršeći zadatke iz svoje nadležnosti, otkrije da se priprema izvršenje ili je izvršeno krivično djelo u nadležnosti drugih policijskih organa u Bosni i Hercegovini, Uprava policije poduzima neophodne mjere i aktivnosti na sprečavanju izvršenja tog krivičnog djela ili pronalaženju i hvatanju učinioca krivičnog djela."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 38 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Kantonalno ministarstvo mora obavijestiti Upravu policije kada u obavljanju poslova iz svoje nadležnosti dođe do saznanja da se priprema izvršenje krivičnog djela iz nadležnosti Federacije, odnosno da je takvo krivično djelo izvršeno, kao i o poduzetim mjerama i radnjama radi sprečavanja i izvršenja, odnosno otkrivanja i hvatanja izvršioca tog krivičnog djela, kako bi Uprava policije preuzela postupak u odnosu na ta djela."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 89 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Nakon poduzimanja mjera i aktivnosti iz stava (1) ovog člana, Uprava policije će odmah obavijestiti policijski organ nadležan za ta krivična djela."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+        "article": "čl. 8 tač. b",
+        "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+        "quote": "Unutrašnji poslovi iz nadležnosti Kantona su: … b) sprečavanje, otkrivanje i istraga krivičnih djela i prekršaja na području Kantona, u skladu sa zakonom;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 81/14",
+        "article": "čl. 3 st. 1 tač. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+        "quote": "Unutrašnji poslovi iz nadležnosti Federalnog ministarstva su: 1) sprečavanje i otkrivanje krivičnih djela terorizma, međukantonalnog kriminala, stavljanja u promet opojnih droga i organiziranog kriminala, te pronalaženje i hvatanje učinilaca tih krivičnih djela i njihovo privođenje nadležnim organima;"
+      }
+    ],
+    "explanation": "Compared under MH-500 (federal tasks binding the canton: 81/14 čl. 3 st. 1 and čl. 37–38 against USK ZUP čl. 8 and 89). 81/14 gives the Federal Ministry the prevention and detection of terrorism, inter-cantonal crime, drug trafficking and organised crime (čl. 3 st. 1 tač. 1; Ustav FBiH čl. III.1 tač. d) and obliges a cantonal ministry that learns of such an offence to inform the Federal Police Administration, also of the measures it took, so that it takes over (čl. 38 st. 2). The USK law gives its Police Administration the prevention, detection and investigation of offences in the canton 'u skladu sa zakonom' (čl. 8 tač. b) and, for an offence within another police body's competence, the necessary measures followed by immediate notice to the competent body (čl. 89). Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); 81/14 as published (MH-499).",
+    "rejected_reason": "No collision. Urgent measures followed by immediate notice (USK čl. 89) honour 81/14 čl. 38 st. 2, which itself speaks of the measures the cantonal ministry took; nothing in the USK law lets its police keep a federal case, and the general words of čl. 8 tač. b are bounded by 'u skladu sa zakonom' and by čl. 89.",
+    "found_in": "MH-500",
+    "found_at": "2026-12-17"
   }
 ]
