@@ -129,8 +129,9 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 
 
 # MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
+# MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method.md, "Deterministic discovery")
 CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?"
-                  r"(?: clause ([0-9]+))?$")
+                  r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")
 SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
 
@@ -179,8 +180,9 @@ def locate(arts: dict, cite: str) -> str | None:
 
 
 # MH-508: '2.000.000, 00 KM' as printed (a space after the comma); MH-531: whole amounts without decimals
-# ('preko 30.000 KM', 'od 200.000 KM do 499.999 KM'), as many acts print them
-KM = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*)(?:, ?(\d{2}))? KM")
+# ('preko 30.000 KM', 'od 200.000 KM do 499.999 KM'), as many acts print them; MH-538: the currency written out
+# ('veće od 800 konvertibilnih maraka'), as the state PDV pravilnik prints it
+KM = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*)(?:, ?(\d{2}))? (?:KM\b|konvertibiln(?:ih|e|a) mar(?:aka|ke|ka)\b)")
 
 
 def km_amounts(text: str) -> list[tuple[int, int]]:
@@ -475,12 +477,15 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
 
 PERMISSION_WORDS = re.compile(r"(?<!\bne )\bmo(že|gu)\b")
 DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b")
-PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b")
+PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b|\b[Zz]abranjeno je\b")  # MH-538: 'Zabranjeno je'
+# MH-538: 'može biti najviše do 15%' sets a maximum: a ceiling with a prohibition's modality, read as a duty, not a permission
+MAXIMUM_WORDS = re.compile(r"\bmo(že|gu) biti najviše\b")
 CEILING_WORDS = re.compile(r"\bneće preći\b"
                            r"|\bne (smije|smiju|može|mogu) (preći|prelaziti)\b"  # MH-394: 'ne smije prelaziti', 'ne može preći'
                            r"|\bne (smije|smiju|može|mogu) biti već(i|a|e) od\b"  # 'ne smije biti veći od', 'ne može biti veće od'
                            r"|\bne (može|mogu) se \w+ u iznosu većem od\b"
                            r"|\bne (može|mogu)\b[^.;%]*\bkoj[iae] prelaz[ie]\b"  # 'ne može … imati … učešće … koji prelazi'
+                           r"|\b[Zz]abranjeno je\b[^.;%]*\bkoj[iae] prelaz[ie]\b"  # MH-538: 'Zabranjeno je … ima … učešće … koje prelazi'
                            r"|\bnajviše\b")
 PERCENT = re.compile(r"^(\d+)(?:,(\d+))?%$")
 RANGE = re.compile(r"čl\.\s*(\d+)\.?\s*-\s*(\d+)\.?")
@@ -507,9 +512,10 @@ def check_stance(rule: dict, q: str, label: str) -> list[str]:
         return [f"{label}: a rule with a stanced outcome needs a stance (duty or permission)"]
     if not words or norm_ws(words) not in norm_ws(q):
         return [f"{label}: the stance words are not in the quote"]
-    if stance == "permission" and (not PERMISSION_WORDS.search(words) or PROHIBITION_WORDS.search(words)):
-        return [f"{label}: a permission needs 'može' in its stance words ('{words}')"]
-    if stance == "duty" and (PERMISSION_WORDS.search(words) or not (DUTY_WORDS.search(words) or PROHIBITION_WORDS.search(words))):
+    maximum = MAXIMUM_WORDS.search(words) is not None  # MH-538: 'može biti najviše do' is a duty
+    if stance == "permission" and (not PERMISSION_WORDS.search(words) or PROHIBITION_WORDS.search(words) or maximum):
+        return [f"{label}: a permission needs 'može' in its stance words ('{words}'), not a maximum ('može biti najviše')"]
+    if stance == "duty" and not maximum and (PERMISSION_WORDS.search(words) or not (DUTY_WORDS.search(words) or PROHIBITION_WORDS.search(words))):
         return [f"{label}: '{words}' do not state a duty"]
     return []
 
@@ -732,6 +738,11 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
     text = locate(arts, rule["cite"])
     if text is None:
         return [f"{label}: {rule['cite']} not found in the corpus"]
+    contra = contrario(rule)
+    if contra:
+        problems += check_contrario(rule, outcome, label)
+    elif rule.get("contrario"):
+        problems.append(f"{label}: a rule read a contrario needs ' (a contrario)' in its citation")
     for alt in alternatives(rule):
         q = alt["evidence"]
         if norm_ws(q) not in norm_ws(text):
@@ -758,7 +769,12 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
             if measure not in units:
                 problems.append(f"{label}: undeclared measure {measure}")
                 continue
-            problems += check_atom(op, measure, k, src, q, arts, rule["cite"], units, bool(rule.get("altered")), label)
+            if contra and INVERT[op] is None:
+                problems.append(f"{label}: an equality cannot be read a contrario")
+                continue
+            # MH-538: read a contrario, each threshold's endpoint is the opposite of the one the words give
+            problems += check_atom(INVERT[op] if contra else op, measure, k, src, q, arts, rule["cite"], units,
+                                   bool(rule.get("altered")), label)
     for ex in rule.get("unless", []):
         lp = check_literal([ex["field"], ex["is"]], fts, label)
         problems += lp
@@ -784,12 +800,44 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
     elif outcome["kind"] == "amount":
         if not any(v == rule["out"] for v, _ in amounts):
             problems.append(f"{label}: outcome {rule['out']} fening is not an amount of the quote")
+    elif contra:
+        pass  # check_contrario: the outcome the words state is the other value's
     else:
         labels = {v["ctor"]: v["label"] for v in outcome["values"]}
         if rule["out"] not in labels:
             problems.append(f"{label}: outcome {rule['out']} is not a declared value")
         elif labels[rule["out"]] not in q:
             problems.append(f"{label}: outcome label '{labels[rule['out']]}' is not in the quote")
+    return problems
+
+
+def contrario(rule: dict) -> bool:
+    """MH-538: the rule is read a contrario from its provision ('čl. 94 st. 5 (a contrario)')."""
+    m = CITE.match(rule.get("cite", ""))
+    return bool(m and m.group(6))
+
+
+def check_contrario(rule: dict, outcome: dict, label: str) -> list[str]:
+    """A rule read a contrario (MH-538): the provision states outcome `of` on one side of its thresholds ('podnosi se
+    samo za iznose … veće od 800'), and the rule gives the other value on the other side. Only for a fixed outcome of
+    two values; the words that make the provision exclusive ('samo', 'ne može biti manji od') are in the quote, and
+    the reading that allows the a contrario argument is written."""
+    c = rule.get("contrario") or {}
+    if outcome.get("kind") != "enum" or len(outcome.get("values", [])) != 2:
+        return [f"{label}: a contrario only for a fixed outcome of two values"]
+    labels = {v["ctor"]: v["label"] for v in outcome["values"]}
+    problems = []
+    if c.get("of") not in labels or c.get("of") == rule.get("out") or rule.get("out") not in labels:
+        problems.append(f"{label}: a contrario needs 'of', the value the words state, and the other value as out")
+    elif labels[c["of"]] not in rule["evidence"]:
+        problems.append(f"{label}: outcome label '{labels[c['of']]}' of the value read a contrario is not in the quote")
+    if not c.get("words") or norm_ws(c["words"]) not in norm_ws(rule["evidence"]):
+        problems.append(f"{label}: the words that allow the a contrario reading are not in the quote")
+    if not c.get("reading"):
+        problems.append(f"{label}: a contrario needs its reading")
+    if len(rule.get("when", [])) != 1 or rule.get("or"):
+        # the other side of one threshold; the other side of a conjunction or of alternatives is not one rule
+        problems.append(f"{label}: a contrario needs exactly one threshold and no alternatives")
     return problems
 
 
@@ -1020,7 +1068,7 @@ def ident(cite: str) -> str:
     """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'."""
     m = CITE.match(cite)
     parts = [m.group(1)[4:]] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
-        ([f"k{m.group(5)}"] if m.group(5) else [])
+        ([f"k{m.group(5)}"] if m.group(5) else []) + (["ac"] if m.group(6) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
     return "c" + "_".join(p.translate(tr) for p in parts)
 

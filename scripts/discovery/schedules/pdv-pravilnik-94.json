@@ -1,0 +1,145 @@
+{
+  "act_dir": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+  "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+  "version": "the corpus text of 93/05 with the thirteen amending rulebooks applied by scripts/corpus/tax_bylaws.py (not an official consolidated text)",
+  "id": "pdv-pravilnik-94",
+  "module": "PdvPravilnik94",
+  "title": "Pravilnik o primjeni Zakona o PDV čl. 94 st. 5–6: whether a foreign taxable person's request for a VAT refund may be lodged, by the VAT amount claimed and whether the request covers one calendar year",
+  "situation": {
+    "name": "RefundRequest",
+    "doc": "A request of a foreign taxable person for a VAT refund under čl. 53 of the Law (čl. 94 st. 1), by the amount of VAT claimed, in fening, and by whether the request is lodged for a period of one calendar year (čl. 94 st. 6)."
+  },
+  "measures": [
+    {
+      "field": "vat",
+      "name": "iznos PDV-a za koji se traži povrat",
+      "unit": "fening",
+      "evidence": {
+        "article": "čl. 94 st. 6",
+        "quote": "iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "annual",
+      "kind": "bool",
+      "name": "zahtjev se podnosi za period od jedne kalendarske godine",
+      "evidence": {
+        "article": "čl. 94 st. 6",
+        "quote": "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Admissible",
+    "doc": "whether the request may be lodged for the amount claimed",
+    "values": [
+      {
+        "ctor": "podnosi",
+        "label": "podnosi se"
+      },
+      {
+        "ctor": "neMoze",
+        "label": "ne može biti"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every request for a VAT refund of a foreign taxable person, whatever the amount claimed (st. 1: the right to a refund under čl. 53 of the Law is exercised by such a request)",
+    "evidence": {
+      "article": "čl. 94 st. 1",
+      "quote": "Strani porezni obveznik ostvaruje pravo na povrat iz člana 53. Zakona putem zahtjeva za povrat PDV"
+    }
+  },
+  "readings": [
+    "One measure, the VAT amount claimed, in whole fening (amounts of VAT carry fening; the thresholds 800 and 100 KM are 80.000 and 10.000 fening exactly, so whole KM would give the same answers). 'konvertibilnih maraka' is the currency written out, KM.",
+    "The outcome is whether the request may be lodged for the amount: st. 5 'podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka' and st. 6 'iznos PDV-a … ne može biti manji od 100 konvertibilnih maraka'. Two different outcomes for one request is a clash (Outcomes.exact).",
+    "St. 5 is read a contrario on its own words: 'samo' ('only for amounts above 800 KM') makes the paragraph exclusive, so a request for 800 KM or less is not lodged (čl. 94 st. 5 (a contrario)). St. 6 is read a contrario too: it states the floor of an annual request ('ne može biti manji od 100'), so an annual request for 100 KM or more may be lodged (čl. 94 st. 6 (a contrario)); without that reading st. 6 would only forbid, and 'Izuzetno od stava (5)' would have no effect for annual requests between 100 and 800 KM.",
+    "St. 6 opens 'Izuzetno od stava (5) ovog člana': it is read as an exception to the a contrario part of st. 5 for annual requests (the `unless`). St. 5's own words (amounts above 800 KM may be lodged) give the same outcome as st. 6 for an annual request and need no exception. The noexc variant drops the exception and shows the collision it removes.",
+    "The period of the request (st. 3: at least three months, at most a calendar year) is taken only as the yes/no feature st. 6 names; whether the request is quarterly or for a shorter last quarter does not change the outcome under st. 5–6."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 94 st. 5",
+      "norm": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost#cl-94-5",
+      "when": [["gt", "vat", 80000]],
+      "out": "podnosi",
+      "evidence": "Zahtjev za povrat PDV podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka."
+    },
+    {
+      "cite": "čl. 94 st. 5 (a contrario)",
+      "norm": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost#cl-94-5",
+      "when": [["le", "vat", 80000]],
+      "out": "neMoze",
+      "evidence": "Zahtjev za povrat PDV podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka.",
+      "contrario": {
+        "of": "podnosi",
+        "words": "samo za iznose PDV-a veće od",
+        "reading": "'samo' makes st. 5 exclusive: a request is lodged only for amounts above 800 KM, so for 800 KM or less it is not"
+      },
+      "unless": [
+        {
+          "field": "annual",
+          "is": true,
+          "cite": "čl. 94 st. 6",
+          "words": "Izuzetno od stava (5) ovog člana, ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine",
+          "reading": "st. 6 states itself an exception to st. 5 ('Izuzetno od stava (5) ovog člana') for a request lodged for one calendar year, and gives such a request its own floor of 100 KM; so the exclusion of amounts up to 800 KM is read for the other requests only"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 94 st. 6",
+      "norm": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost#cl-94-6",
+      "given": [["annual", true, "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine"]],
+      "when": [["lt", "vat", 10000]],
+      "out": "neMoze",
+      "evidence": "Izuzetno od stava (5) ovog člana, ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka."
+    },
+    {
+      "cite": "čl. 94 st. 6 (a contrario)",
+      "norm": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost#cl-94-6",
+      "given": [["annual", true, "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine"]],
+      "when": [["ge", "vat", 10000]],
+      "out": "podnosi",
+      "evidence": "Izuzetno od stava (5) ovog člana, ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka.",
+      "contrario": {
+        "of": "neMoze",
+        "words": "Izuzetno od stava (5) ovog člana",
+        "reading": "st. 6 is an exception to st. 5 that sets the floor of an annual request at 100 KM: read with 'Izuzetno od stava (5)', an annual request for 100 KM or more may be lodged (otherwise the exception would change nothing between 100 and 800 KM)"
+      }
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 94 st. 1",
+      "quote": "Zahtjev za povrat PDV u ime stranog poreznog obveznika podnosi njegov zastupnik.",
+      "status": "unsupported",
+      "why": "who lodges the request and on which form: another question than the amount, with no threshold"
+    },
+    {
+      "article": "čl. 94 st. 2",
+      "quote": "strani porezni obveznik prilaže originale poreznih faktura",
+      "status": "unsupported",
+      "why": "documents to attach: another conduct"
+    },
+    {
+      "article": "čl. 94 st. 3",
+      "quote": "Zahtjev za povrat PDV se podnosi za period koji obuhvata najmanje tri mjeseca, a najviše kalendarsku godinu.",
+      "status": "unsupported",
+      "why": "bounds on the period a request covers (months, calendar quarters, a calendar year): another measure and outcome; only the yes/no fact that the period is one calendar year enters the schedule (feature annual)"
+    },
+    {
+      "article": "čl. 94 st. 4",
+      "quote": "Zahtjev za povrat PDV podnosi se najkasnije do 30. juna tekuće za prethodnu kalendarsku godinu",
+      "status": "unsupported",
+      "why": "a time limit counted to a date of the current year (a computed date relative to the year claimed), another measure"
+    }
+  ],
+  "known": []
+}
