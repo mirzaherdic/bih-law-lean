@@ -340,6 +340,16 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   indications, one per bullet; `refs` the articles of the column 'Члан из Правилника'; the quote is the whole row. The
   column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
   hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
+- The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space, equipment and staff of the cantonal hospital)
+  numbers no paragraph, so `st. P` is the P-th printed line that is not a list item (`line_paragraphs`), as the act's
+  own 'stava 1. ovog člana' counts. Addressees: `health care institution (bolnica: Kantonalna bolnica)`, a department or
+  service after a semicolon (`…; Odjel za urologiju`), `minister (cantonal minister of health; ministar)`, `expert
+  commission (stručna komisija)`. Its general building and space conditions (čl. 4, 20, 22, 23, 37, 44, 51) have one norm
+  per bullet, as do čl. 61 and 89; a department's inventory of rooms or equipment (čl. 3, 34, 35, 40, 41, 46, 49, 50, 52–55, 69–88) is one norm
+  on the paragraph whose `action` names every item in order, with a `covered` record. Areas are `area_m2_min`, lighting
+  `lux_min` / `lux_max`. Its references to bullet lists by letter or number ('tačke c) i d) člana 22') and to articles
+  that name no equipment ('opremom utvrđenom u članu 38.') are quoted as printed with a condition "reference as
+  printed: …" giving the reading taken, or saying that the provision meant is not clear.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary

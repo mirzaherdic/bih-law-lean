@@ -103,6 +103,34 @@ class RecipeTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             usk.check_inserted([edit], {"20/24": "iza riječi „ima“ dodaje se tekst „V ili“."})
 
+    def test_inserted_words_named_by_the_edit(self):
+        # the hospital rulebook's 24/20 čl. 1: "briše se tačka i dodaju se riječi „ i kabinet za ESWL.“" (MH-477)
+        edit = {"op": "replace", "by": "24/20 čl. 1", "article": "čl. 38", "old": "kabinet za cistoskopiju.",
+                "new": "kabinet za cistoskopiju i kabinet za ESWL.", "words": "i kabinet za ESWL."}
+        self.assertEqual(usk.inserted(edit), ["i kabinet za ESWL."])
+        usk.check_inserted([edit], {"24/20": "briše se tačka i dodaju se riječi „ i kabinet za ESWL.“"})
+        with self.assertRaises(SystemExit):   # the words must end the new text
+            usk.inserted(dict(edit, words="i kabinet za EEG."))
+
+    def test_rejoin_breaks_and_continues(self):
+        # the hospital rulebook 21/17 (MH-477): a lead-in after an item without punctuation starts a line; the second
+        # line of a title in brackets that starts with a dash goes on the title's line
+        lines = ["24) Specijalističke ambulante", "Odjel interne medicine organiziran je u 6 odsjeka, i to:",
+                 "(Površina i specifičan prostor hematološko", "– biohemijskog laboratorija)"]
+        merged, _, joined = usk.rejoin(list(lines), [])
+        self.assertEqual(merged[0], "24) Specijalističke ambulante Odjel interne medicine organiziran je u 6 odsjeka, i to:")
+        merged, _, joined = usk.rejoin(list(lines), [], ("– biohemijskog laboratorija)",), ("Odjel interne medicine",))
+        self.assertEqual(merged, ["24) Specijalističke ambulante", "Odjel interne medicine organiziran je u 6 odsjeka, i to:",
+                                  "(Površina i specifičan prostor hematološko – biohemijskog laboratorija)"])
+        self.assertEqual(len(joined), 1)
+
+    def test_hospital_rulebook_edit_list(self):
+        import json
+        import usk_health
+        slug = "pravilnik-o-uvjetima-za-rad-kantonalne-bolnice"
+        edits = json.loads((HERE / "amendments" / f"canton-unsko-sanski-{slug}.json").read_text(encoding="utf8"))
+        self.assertEqual({e["by"].split()[0] for e in edits}, {a["number"] for a in usk_health.ACTS[slug]["amendments"]})
+
     def test_repeated_hyphen_kept_once(self):
         hyphens = []
         self.assertEqual(usk.join("na prijedlog nastavno-", "-naučnog vijeća", hyphens), "na prijedlog nastavno-naučnog vijeća")
