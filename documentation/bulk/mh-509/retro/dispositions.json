@@ -1181,7 +1181,7 @@
     "gap",
     "temporal_scope"
    ],
-   "what": "the 34 reading leads MH-533's readers reported and MH-533 did not reread (steps/reading-mh533.jsonl, status deferred); the rest of each act beyond the scripted leads is not reopened (reading_rest_of_act); the Kanton Sarajevo and USK spatial-planning laws are their stages' (MH-227, MH-155)"
+   "what": "the 34 reading leads MH-533's readers reported and MH-533 did not reread (steps/reading-mh533.jsonl, status deferred; the ledger entries deferred to MH-543 name them)"
   },
   {
    "domains": null,
@@ -1200,7 +1200,26 @@
    "what": "definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch"
   }
  ],
- "reading_rest_of_act": "MH-533 (education, property, internal affairs, spatial planning, constitutions, elections, other) read the scripted leads of every act for dead_rule, impossible_duty, gap and temporal_scope (scripts/bulk/reading_screen.py: domain clauses, transitional and final provisions, time limits counted from an entry into force or to a date, 'i'-joined exclusive conditions, references into restructured articles), and the whole text of the acts no finding cited for semantic; the rest of each act is not read again article by article: the leads are the shapes these techniques look for, so the ledger keeps the rest pending (partial) and a later lead reopens it, as for semantic_prior_stage",
+ "reading_rest_of_act": {
+  "domains": [
+   "education",
+   "property",
+   "internal-affairs",
+   "spatial-planning",
+   "constitutions",
+   "elections",
+   "other"
+  ],
+  "issue": "MH-533",
+  "techniques": [
+   "semantic",
+   "dead_rule",
+   "impossible_duty",
+   "gap",
+   "temporal_scope"
+  ],
+  "why": "MH-533 (education, property, internal affairs, spatial planning, constitutions, elections, other) read the scripted leads of every act for dead_rule, impossible_duty, gap and temporal_scope (scripts/bulk/reading_screen.py: domain clauses, transitional and final provisions, time limits counted from an entry into force or to a date, 'i'-joined exclusive conditions, references into restructured articles), and the whole text of the acts no finding cited for semantic; the rest of each act is not read again article by article: the leads are the shapes these techniques look for, so the ledger keeps the rest pending (partial) and a later lead reopens it, as for semantic_prior_stage"
+ },
  "results": {
   "changed_or_rejected": [
    "BIH-0268: explanation corrected (20/24 changed only čl. 138 st. 1, not the whole article); conclusion unchanged (MH-533)"

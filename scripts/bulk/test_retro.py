@@ -32,6 +32,24 @@ class Retro(unittest.TestCase):
         act = {**ACT, "disposition": {"in_sweep": False, "owner": "MH-75", "reason": "tax extraction"}}
         self.assertEqual(R.owner_of(DISP, act, "gap")["owner"], "MH-75")
 
+    def test_deferral_to_an_issue_without_a_record_owns_it(self):
+        row = {"status": "partial", "entries": [{"state": "searched", "issue": "MH-3"},
+                                                {"state": "pending", "issue": "MH-3", "deferred_to": "MH-4"}]}
+        self.assertEqual(R.owner_of(DISP, ACT, "gap", row, frozenset({"MH-3"}))["owner"], "MH-4")
+        # once MH-4 has its own record, the deferral no longer names the owner: the rules below decide
+        self.assertEqual(R.owner_of(DISP, ACT, "gap", row, frozenset({"MH-3", "MH-4"}))["owner"], "MH-1")
+
+    def test_rest_of_an_act_read_on_leads_is_dispositioned(self):
+        disp = {**DISP, "reading_rest_of_act": {"issue": "MH-3", "domains": ["labour"], "techniques": ["gap"],
+                                                "why": "leads only"}}
+        row = {"status": "partial", "entries": [{"state": "searched", "issue": "MH-3"},
+                                                {"derived": True, "state": "pending"}]}
+        o = R.owner_of(disp, ACT, "gap", row, frozenset({"MH-3"}))
+        self.assertIsNone(o["owner"])
+        self.assertEqual(o["why"], "leads only")
+        # a cell the leads reading did not touch keeps its owner
+        self.assertEqual(R.owner_of(disp, ACT, "gap", {"status": "pending", "entries": []}, frozenset())["owner"], "MH-1")
+
 
 if __name__ == "__main__":
     unittest.main()

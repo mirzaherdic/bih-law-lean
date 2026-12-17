@@ -10,7 +10,7 @@ DIR is the sweep's directory (`documentation/bulk/mh-509`). Files in DIR/retro/:
 | File | What | Written by |
 |---|---|---|
 | `snapshot.json` | every act in corpus/ at the start: identity, version, fingerprint, norms, findings citing it, and whether it is in the sweep (extracted) or, if not, which issue or reason owns it | `snapshot`, once |
-| `dispositions.json` | the session's decisions: which issue owns each open technique (by domain group), the decision on `semantic` for acts an earlier domain stage read, the findings rechecked and their result | by hand |
+| `dispositions.json` | the session's decisions: which issue owns each open technique (by domain group), the decision on `semantic` for acts an earlier domain stage read, the rest of acts read on leads (`reading_rest_of_act`), the findings rechecked and their result | by hand |
 | `findings-screen.jsonl` | one line per finding: its acts, the enhanced techniques whose tool or lead touches its provisions, whether that tool already ran on them, and its recheck priority | `build` |
 | `progress.json` | the checkpoint: per snapshot act and technique, the ledger status now and who owns what is open | `build` |
 | `RETRO.md` | the consolidated retrospective report | `build` |
@@ -181,10 +181,24 @@ def screen_findings(directory: Path, root: Path) -> list[dict]:
     return rows
 
 
-def owner_of(disp: dict, act: dict, tech: str) -> dict:
-    """Who takes an open technique of a snapshot act (dispositions.json)."""
+def owner_of(disp: dict, act: dict, tech: str, row: dict | None = None, ran: frozenset = frozenset()) -> dict:
+    """Who takes an open technique of a snapshot act (dispositions.json). `row` is the act's ledger cell for `tech`:
+    an entry deferred to an issue that has no record yet (`ran`: the issues of documentation/screening/) names that
+    issue; a partial cell whose searched part is the leads reading that
+    dispositions.json `reading_rest_of_act` describes is dispositioned, not owned."""
     if not act["disposition"]["in_sweep"]:
         return {"owner": act["disposition"].get("owner"), "why": act["disposition"].get("reason")}
+    entries = (row or {}).get("entries", [])
+    # an issue with its own record has run: what it left is in its own entries, not in deferrals to it
+    deferred = sorted({e["deferred_to"] for e in entries
+                       if e.get("deferred_to") and not e.get("stale") and e["deferred_to"] not in ran})
+    if deferred:
+        return {"owner": ", ".join(deferred), "why": "deferred to it by a record (ledger entry)"}
+    rest = disp.get("reading_rest_of_act")
+    if (isinstance(rest, dict) and tech in rest.get("techniques", []) and act["domain"] in rest.get("domains", [])
+            and (row or {}).get("status") == "partial"
+            and any(e.get("issue") == rest.get("issue") and e.get("state") == "searched" for e in entries)):
+        return {"owner": None, "why": rest["why"]}
     if tech == "semantic" and act["prior_findings"] and disp.get("semantic_prior_stage"):
         return {"owner": None, "why": disp["semantic_prior_stage"]}
     for rule in disp.get("owners", []):
@@ -197,6 +211,7 @@ def progress(directory: Path, root: Path, snap: dict) -> dict:
     disp = read_json(directory / "retro/dispositions.json", {})
     ledger = {r["act"]: r for r in read_jsonl(root / "documentation/ledger/ledger.jsonl")}
     acts, totals = [], Counter()
+    ran = frozenset(p.stem.upper() for p in (root / "documentation/screening").glob("mh-*.json"))
     for a in snap["acts"]:
         now = ledger.get(a["act"])
         row = {"act": a["act"], "domain": a["domain"], "in_sweep": a["disposition"]["in_sweep"],
@@ -206,7 +221,7 @@ def progress(directory: Path, root: Path, snap: dict) -> dict:
             st = now["techniques"][t]["status"] if now else "removed"
             cell = {"status": st}
             if st in OPEN:
-                cell.update(owner_of(disp, a, t))
+                cell.update(owner_of(disp, a, t, now["techniques"][t] if now else None, ran))
                 totals["open_owned" if cell["owner"] else "open_dispositioned"] += 1
                 if not cell["owner"] and cell["why"] == "no owner recorded":
                     totals["open_unowned"] += 1

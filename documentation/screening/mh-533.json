@@ -1,7 +1,7 @@
 {
  "issue": "MH-533",
  "kind": "retrospective",
- "title": "Retrospective sweep (MH-509) continuation 3: reading techniques (dead_rule, impossible_duty, gap, temporal_scope; semantic on the acts no finding cited) over the 100 education, property, internal affairs, spatial planning, constitution, election and other acts of the snapshot",
+ "title": "Retrospective sweep (MH-509) continuation 3: reading techniques (dead_rule, impossible_duty, gap, temporal_scope; semantic on the acts no finding cited) over the 101 education, property, internal affairs, spatial planning, constitution, election and other acts of the snapshot",
  "date": "2026-12-17",
  "acts": [
   {
@@ -1010,6 +1010,16 @@
     "items_ambiguous": 0
    },
    "coverage_note": "norms extracted for part of the act only; the reading techniques read the leads in articles.jsonl, the full text"
+  },
+  {
+   "dir": "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "2f1a83c7f7e5c4c23a3c6eccd7499b95b53cf05d66af138d3839d2451f9d5ec8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
   }
  ],
  "techniques": {
@@ -1504,6 +1514,7 @@
      "fbih/ustav-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
      "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-stvarnim-pravima",
      "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
@@ -1616,6 +1627,7 @@
      "fbih/ustav-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
      "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
      "fbih/zakon-o-stvarnim-pravima",
      "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
@@ -2291,6 +2303,26 @@
      "no leads"
     ],
     "note": "Read for conditions that can never hold together: the 'exclusive' and 'amended_refs' leads, each whole article and the definitions it relies on. No [exclusive] or [amended_refs] leads; no amendments.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 74 st. 1, 121 st. 2, 130 st. 1, 139 st. 1, 145 st. 2 (exclusive leads); no amended references (no amendment)"
+    ],
+    "note": "Read for conditions that can never hold together: the 'exclusive' and 'amended_refs' leads, each whole article and the definitions it relies on. Every lead is plural coordination ('fizičko i pravno lice', 'u prvostepenom i drugostepenom upravnom postupku'): each case satisfies one of the two. No condition that cannot hold. (MH-523 searched this technique on its own leads.)",
     "evidence": [
      "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
      "scripts/bulk/reading_screen.py"
@@ -4364,6 +4396,26 @@
     ]
    },
    {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 151 st. 1, 152 st. 1, 153 st. 2, 154 st. 1 (deadlines leads)"
+    ],
+    "note": "Read for duties some case in scope cannot meet: the 'deadlines' leads (time limits counted from an entry into force or to a date; those an amending act wrote checked against the edit list and meta.json), each whole article. All time limits count from the act's own entry into force (35/05 of 20 June 2005, čl. 156: eighth day, 28 June 2005); one version, no amending act (meta.json), so none was written later than the act it counts from. Nothing impossible.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
     "state": "found",
     "acts": [
      "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
@@ -5886,17 +5938,17 @@
    {
     "state": "searched_no_defect",
     "provisions": [
-     "every definition of each act (947)"
+     "every definition of each act (948)"
     ],
     "whole_act": true,
     "command": [
-     "python3 scripts/corpus/definitions.py --json corpus/<each of the 100 acts>"
+     "python3 scripts/corpus/definitions.py --json corpus/<each of the 101 acts>"
     ],
     "evidence": [
      "documentation/bulk/mh-509/steps/definitions.json",
      "documentation/bulk/mh-509/REVIEW.md"
     ],
-    "note": "definitions.py rerun over the 100 acts: 947 definitions, the count MH-509's batch gives for them (steps/definitions.json); no act changed since the snapshot, so the 35 questions are MH-509's and were read there (REVIEW.md). No defect."
+    "note": "definitions.py rerun over the 101 acts: 948 definitions, the count MH-509's batch gives for them (steps/definitions.json); no act changed since the snapshot, so the 35 questions are MH-509's and were read there (REVIEW.md). No defect."
    }
   ],
   "gap": [
@@ -6489,6 +6541,26 @@
      "no leads; čl. 1 st. 2, 269, 276 read"
     ],
     "note": "Read the express domain clauses ('domain' leads) against the provisions that give outcomes. No [domain] lead. čl. 1 st. 2 has the same domain wording as the Brčko law; the same near miss (pending probate with a first-instance decision already made, outside čl. 269 st. 4–5) is answered by the general part of the Zakon o vanparničnom postupku, only čl. 91–145 of which čl. 276 repeals.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 1 (domain)"
+    ],
+    "note": "Read the express domain clauses ('domain' leads) against the provisions that give outcomes. Domain: 'organizacija i način funkcioniranja organa državne uprave u Federaciji'; MH-523 read it against čl. 2–156 (documentation/screening/mh-523.json); the leads add nothing new.",
     "evidence": [
      "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
      "scripts/bulk/reading_screen.py"
@@ -8495,6 +8567,26 @@
      "čl. 75 st. 2, 76 st. 2, 77 st. 2, 163 st. 1, 234 st. 3, 236 st. 3, 269–277"
     ],
     "note": "Read the transitional and final provisions ('transitional' leads) and the dates in meta.json. Dates: 80/14 published 1.10.2014, in force 9.10.2014, applied from 9.1.2015 (čl. 277; meta.json). Same structure as the Brčko law: čl. 269 st. 2/4/5 split pending probates; čl. 270 keeps the 1980 law for earlier wills/contracts with the express exception of st. 3; čl. 275 repeals the SRBiH Zakon o nasljeđivanju and čl. 276 ZVP čl. 91–145 (neither in corpus). Leads in čl. 75–77, 163, 234, 236 are time limits of wills or declarations. Nothing.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 151–156; meta.json (35/05 of 20 June 2005)"
+    ],
+    "note": "Read the transitional and final provisions ('transitional' leads) and the dates in meta.json. In force 28 June 2005 (čl. 156); čl. 155 repeals the Zakon o upravi u FBiH 28/97, 26/02, not in corpus/; organisation and alignment periods (čl. 151–154) count from that day and ended in 2005–2006. No act or version to order against another; no carry-over clause.",
     "evidence": [
      "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
      "scripts/bulk/reading_screen.py"

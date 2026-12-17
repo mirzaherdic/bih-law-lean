@@ -140,5 +140,14 @@ The rest is owned by three bulk continuations that share the checkpoint: MH-531 
 leads, threshold rechecks of findings), MH-532 and MH-533 (the reading techniques and the temporal rechecks of findings,
 split by domain). The ordinary reading of acts an earlier domain stage searched is not redone wholesale; its reading
 is not recorded per provision, so `semantic` stays pending there and is reopened only where a lead points to it.
+MH-533 took the reading techniques for education, property, internal affairs, spatial planning, constitutions,
+elections and other (101 acts). `scripts/bulk/reading_screen.py` lists, per act, the provisions those techniques look
+at: express domain clauses (`gap`), transitional and final provisions (`temporal_scope`), time limits counted from an
+entry into force or to a date, marked when an amending act wrote them (`impossible_duty`, the BIH-0409 shape), 'i'-joined
+exclusive conditions and references into articles an amendment restructured (`dead_rule`, the BIH-0407 shape). The leads
+of 98 acts and the whole text of the acts no finding cited were read; the readers' notes and candidates are in
+`mh-509/steps/reading-mh533.jsonl` (8 recorded, BIH-0440 to BIH-0447; 34 left to MH-543). The rest of each act beyond
+the leads is dispositioned, not owned (`reading_rest_of_act` in `retro/dispositions.json`): the ledger shows those
+pairs `partial`, and `retro.py` names as owner the issue an entry is deferred to when that issue has no record yet.
 Unlike the ledger, the retro outputs are not checked in CI: they describe the ledger and findings at their last build.
 A session that continues the sweep runs `retro.py build` before and after its record.
