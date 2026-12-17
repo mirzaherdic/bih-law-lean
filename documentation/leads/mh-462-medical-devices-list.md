@@ -75,3 +75,33 @@ the reverse. They are not findings. Read each against `articles.jsonl` before yo
    second wheelchair 'по процјени комисије'. The articles name the Комисија стручно-медицинских консултаната
    (čl. 41 st. 3), which assesses proposals that need a decision of the Fund. The note does not say which
    commission it means.
+
+## Outcome (MH-469)
+
+Each lead read against `articles.jsonl` (čl. 1–58 and the entry `Prilog 1`) and `norms.jsonl`:
+
+1. Dropped: BIH-0154 (rejected in MH-458, `Bih0154.settled`) already weighs every dental row; no new finding.
+2. Candidate **BIH-0257**: in 7.3.1–7.3.9, 7.4.2–7.4.4, 7.4.10–7.4.11 and 7.6.8 the List gives the prescription to the
+   specialist, čl. 22 st. 2 to the family medicine doctor on a specialist's proposal (permission conflict within the act,
+   the annex being part of the rulebook, čl. 6 st. 1). Čl. 25 st. 2, 26 st. 2 and 28 st. 2 ('прописују се и одобравају …
+   у складу са … условима из Листе') and lex specialis (as for row 6050001 in BIH-0154) probably settle it; left to the
+   certify batch to prove `Settled` or a genuine conflict.
+3. Dropped: the paediatrician in the column heading is the reading MH-448 gave čl. 22 st. 2 in rejecting BIH-0155
+   (the chosen primary-care doctor); čl. 46 st. 2 adds nothing new; no duplicate.
+4. Dropped: in these rows the stručni tim is in the proposer column ('Медицинско средство предлаже', with 'Прво
+   прописивање –' naming which prescription the proposal is for) and the prescribing column is 'Доктор специјалиста',
+   as čl. 9 st. 4 and 10 st. 2 say; a team proposing and a specialist prescribing do not collide, and first fitting at
+   the qualified institution is what čl. 9 st. 5 and 10 st. 3 provide.
+5. Dropped: two permissions (chosen doctor and specialist, both within čl. 33 st. 1 tač. 1 and 3) never collide, and
+   čl. 21 names no prescriber for typhlotechnical devices.
+6. Dropped: 'под редним бројем од 1 до 4' reads as the numbers 1. to 4. of the set table printed in the same note
+   (6020055, 6020056, 6020247, 6020213), the four items the set holds; read so, nothing is inconsistent. The reading of
+   the List's rows 1–4 of 7.2 would put urostomy bags in an incontinence set and leave out the table's own catheter and
+   diapers. Not a mechanical error either: the reference has a target on both readings.
+7. Dropped: the article column only points to the articles; čl. 24 st. 1 itself takes discs, paste and belt from the
+   gastrointestinal group (čl. 23), and an empty article cell in 7.6.8 creates and removes no rule.
+8. Dropped: those items are issued on prescription (čl. 31 st. 3, čl. 46 st. 1–2), not on a Nalog, and get their codes
+   in the Fund's information system (čl. 46 st. 3); čl. 35 (code on the Nalog) does not reach them.
+9. Dropped: a second wheelchair is beyond the List's quantity ('Изузетно'), so the procedure is čl. 35 and čl. 43 st. 2,
+   a decision on the proposal of the Комисија стручно-медицинских консултаната (čl. 41 st. 3); the note's 'комисије'
+   names that commission, and nothing collides.
