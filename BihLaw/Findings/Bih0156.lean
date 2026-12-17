@@ -70,6 +70,8 @@ inductive Diagnosis where
   | stroke
   /-- Row 'G 35': multiple sclerosis. -/
   | ms
+  /-- Row 'M40': hyperkyphosis (added in MH-478). -/
+  | hyperkyphosis
   deriving DecidableEq, Repr
 
 /-- A pending request for medical rehabilitation filed with the Fund. -/
@@ -97,6 +99,7 @@ I63 G81 G83' "… | до шест мјесеци након постављања
 def priorApproval69 : Diagnosis → Bool → Bool
   | .stroke, renewal => renewal
   | .ms, _ => true
+  | .hyperkyphosis, _ => false
 
 /-- The handling 69/24 prescribes (čl. 6 st. 2, čl. 7 st. 1). -/
 def procedure69 (r : Request) : Handling :=
@@ -194,15 +197,20 @@ theorem settled_intended : Settled under49 (under69 .intended) :=
 theorem not_genuine_intended : ∀ r, ¬ GenuineConflictAt under49 (under69 .intended) r :=
   fun _ => not_genuine_of_settled (.inl settled_intended)
 
-/-- For a renewal both procedures lead to a decision of the Fund. -/
-theorem no_collision_renewal (rd : Reading) (r : Request) (h : r.renewal = true) :
+/-- For a renewal after a stroke or for multiple sclerosis both procedures lead to a decision of the
+Fund (not for hyperkyphosis: `conflict_renewal`). -/
+theorem no_collision_renewal (rd : Reading) (r : Request) (h : r.renewal = true)
+    (hd : r.diagnosis ≠ .hyperkyphosis) :
     ¬ Collide under49 (under69 rd) r := by
   intro ⟨_, _, hc⟩
   apply hc .fundDecision
   refine ⟨rfl, ?_⟩
   show Handling.fundDecision = procedure69 r
   unfold procedure69 priorApproval69
-  cases r.diagnosis <;> simp [h]
+  cases hr : r.diagnosis with
+  | stroke => simp [h]
+  | ms => simp
+  | hyperkyphosis => exact absurd hr hd
 
 /-- For multiple sclerosis both procedures lead to a decision of the Fund. -/
 theorem no_collision_ms (rd : Reading) (r : Request) (h : r.diagnosis = .ms) :
@@ -213,5 +221,38 @@ theorem no_collision_ms (rd : Reading) (r : Request) (h : r.diagnosis = .ms) :
   show Handling.fundDecision = procedure69 r
   unfold procedure69 priorApproval69
   simp [h]
+
+/-! ## Added in MH-478 (cross-check)
+
+The List of 49/23 (Prilog 1, in `corpus/` from MH-473) writes "доношење рјешења Фонда на основу приједлога
+Комисије стручно-медицинских консултаната" for the renewal only in the row 'I60 I61 I63 G81 G82 G83', not for
+the first rehabilitation. Read with its List, 49/23 would not send a first rehabilitation after a stroke to
+the Fund either, and `witness` would fall away; `procedure49` above follows the words of 49/23 čl. 7 st. 1.
+A witness on which article and List agree: a renewal for hyperkyphosis. 49/23 čl. 7 st. 1 lists M40, and its
+List row M40 reads "Обнова рехабилитације по потреби, зависно од функционалног статуса – доношење рјешења
+Фонда на основу приједлога Комисије стручно-медицинских консултаната"; the Lists of 69/24 and 53/26 give the
+M40 renewal ("по потреби, зависно од функционалног статуса") "НЕ" in 'Претходно одобрење - Рјешење Фонда'.
+M40's first rehabilitation is for children ("за дјецу до 18 година"); the renewal witness is an adult. -/
+
+/-- Witness: an adult's renewal for hyperkyphosis (M40), proposed before 14. 8. 2024 and filed with the
+Fund, decided after 20. 6. 2026. čl. 16: a decision of the Fund (49/23 čl. 7 st. 1 and its List); čl. 16a:
+a referral without one ('НЕ'). -/
+def witnessRenewal : Request := ⟨.before69, .hyperkyphosis, true⟩
+
+theorem collide_renewal (rd : Reading) : Collide under49 (under69 rd) witnessRenewal := by
+  refine ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl ?_, ?_⟩
+  · cases rd <;> rfl
+  · intro h ⟨h1, h2⟩
+    rw [h1] at h2
+    exact absurd h2 (by decide)
+
+/-- The conflict on the renewal witness, which does not depend on reading 49/23 čl. 7 st. 1 against its
+List. -/
+theorem conflict_renewal : GenuineConflict under49 (under69 .literal) :=
+  ⟨witnessRenewal, collide_renewal .literal, unsettled_within_act rfl rfl
+    (fun r => by
+      show r.issued = .before69 ↔ (r.issued == .before69) = true
+      cases r.issued <;> decide)
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 end BihLaw.Findings.Bih0156
