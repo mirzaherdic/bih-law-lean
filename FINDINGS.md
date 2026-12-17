@@ -2178,7 +2178,7 @@ Candidate only, not formalized. Addressee: the probate court (Osnovni sud). A no
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **48** · reference to a deleted provision: **13** · repeated word: **11**
+Total: broken reference to another act: **1** · broken internal reference: **48** · reference to a deleted provision: **13** · repeated word: **12**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -2238,6 +2238,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00047 (probable, repeated word) čl. 71: “za za”. 'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047`
+
+### corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje
+
+repeated word: 1
+
+- LINT-00074 (certain, repeated word) čl. 30: “kabineta kabineta”. 'kabineta kabineta' in čl. 30 st. 2, the same word twice in a row. Checked: the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPedagoskiStandardiINormativiZaOsnovnoObrazo.lint_00074`
 
 ### corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih
 
