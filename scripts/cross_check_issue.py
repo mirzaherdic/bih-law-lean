@@ -18,19 +18,23 @@ ROOT = Path(__file__).resolve().parent.parent
 MAX = 5
 
 
-def corpus_dirs() -> dict[tuple[str, str], str]:
-    # keyed by legal order and title: the state and FBiH laws share titles ("Zakon o upravnom postupku")
+def corpus_dirs() -> dict[tuple, str]:
+    # keyed by legal order and title: the state and FBiH laws share titles ("Zakon o upravnom postupku");
+    # and by gazette too, for two versions of one act with the same title (RS rehabilitation rulebook 49/23, 69/24)
     out = {}
     for meta in sorted((ROOT / "corpus").glob("*/*/meta.json")):
         m = json.loads(meta.read_text(encoding="utf8"))
-        out[(m.get("jurisdiction", meta.parent.parent.name), m["title"])] = str(meta.parent.relative_to(ROOT))
+        key = (m.get("jurisdiction", meta.parent.parent.name), m["title"])
+        out[key] = str(meta.parent.relative_to(ROOT))
+        out[key + (m.get("gazette", ""),)] = str(meta.parent.relative_to(ROOT))
     return out
 
 
-def folder(jurisdiction: str, act: str, dirs: dict[tuple[str, str], str]) -> str:
+def folder(jurisdiction: str, act: str, dirs: dict[tuple, str], gazette: str = "") -> str:
     # norms may add a note in parentheses after the title: "… (international treaty)"
     plain = re.sub(r"\s*\([^()]*\)\s*$", "", act)
-    found = dirs.get((jurisdiction, act)) or dirs.get((jurisdiction, plain))
+    found = (dirs.get((jurisdiction, act, gazette)) or dirs.get((jurisdiction, plain, gazette))
+             or dirs.get((jurisdiction, act)) or dirs.get((jurisdiction, plain)))
     return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
 
 
@@ -74,7 +78,7 @@ def body(ids: list[str], findings: dict | None = None) -> str:
             if n["article"] not in articles:
                 articles.append(n["article"])
         for (jurisdiction, act, gazette), articles in acts.items():
-            out.append(f"- {act} ({gazette}): {'; '.join(articles)}. Text: {folder(jurisdiction, act, dirs)}")
+            out.append(f"- {act} ({gazette}): {'; '.join(articles)}. Text: {folder(jurisdiction, act, dirs, gazette)}")
         out.append("")
     out += ["### Steps", "",
             "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
