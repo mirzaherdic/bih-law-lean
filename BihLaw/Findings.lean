@@ -174,8 +174,11 @@ import BihLaw.Findings.Bih0170
 import BihLaw.Findings.Bih0180
 import BihLaw.Findings.Bih0180CrossCheck
 import BihLaw.Findings.Bih0181
+import BihLaw.Findings.Bih0181CrossCheck
 import BihLaw.Findings.Bih0182
+import BihLaw.Findings.Bih0182CrossCheck
 import BihLaw.Findings.Bih0186
+import BihLaw.Findings.Bih0186CrossCheck
 
 /-!
 # BihLaw.Findings
