@@ -35,8 +35,10 @@ Modelling choices.
   'ukoliko nisu u suprotnosti sa ovim zakonom', and 90/23 čl. 179v st. 3 keeps existing bylaws in application 'do
   usklađivanja'; neither lets the bylaw prevail over the law (no 'bez obzira na', no yield clause in čl. 71), and the
   second keeps the rulebook governing, so both norms govern today.
-* Leftovers of the deleted exception elsewhere in the law (čl. 191 st. 1 and čl. 192, 'dio katastarske opštine ili
-  jednu parcelu u skladu sa članom 71. stav 3.', and čl. 78 st. 2 tač. b, čl. 116 st. 1, čl. 187) presuppose
+* Leftovers of the deleted exception elsewhere in the law (čl. 191 st. 1, 'dio katastarske opštine ili jednu parcelu
+  u skladu sa članom 71. stav 3.', čl. 192, the same words with 'članom 76. stav 3.' (corrected in the cross-check,
+  MH-470: čl. 192 cites čl. 76, whose st. 3 is the professional exam since 110/16), and čl. 78 st. 2 tač. b, čl. 116
+  st. 1, čl. 187) presuppose
   establishment for a part but grant no power to decide it; they are not encoded as exceptions to čl. 71 st. 2.
 -/
 

@@ -540,6 +540,60 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   st. 4) say so in a condition. Empty table cells (čl. 4 st. 1 tač. a, čl. 10 st. 2), hours that do not add up (čl. 13 st.
   8 against st. 2 and 9; čl. 19 st. 3 and čl. 20 st. 5 rows without hours) and the crossed phrases of čl. 19 st. 2–3 are
   conditions of the norms concerned. Leads: `documentation/leads/mh-452-usk-secondary-standards.md`.
+- Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
+  acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
+  conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
+  because several texts mix in Latin look-alike letters; terms in parentheses transliterated; passive provisions name the
+  body that acts, with a condition that the text names none; the contents of a form, register, record, contract or
+  diploma one norm on the paragraph with a `covered` record where its items have no `tač.` form; duties, powers,
+  prohibitions, documents to submit and alternative cases one norm per item). Examinations: `examination board (ispitni
+  odbor)` (the final and matura examinations) with `(president; predsjednik ispitnog odbora)`, `(secretary; sekretar
+  ispitnog odbora)`, `examination board member`; `examination committee (ispitna komisija / komisija za polaganje ispita)`
+  with `(president)`, `(examiner; ispitivač)`, `(permanent member; stalni član)`, `examination committee member`; `teacher
+  (on duty; dežurni nastavnik)`, `teacher (mentor; nastavnik-mentor)`, `teacher (subject teacher; predmetni nastavnik)`,
+  `pupil (regular; redovan učenik)`, `pupil (final grade)`, `pupil (music performer; muzički izvođač)`, `pupil (music
+  associate – theorist; muzički saradnik – teoretičar)`; the parts of an examination as addressees of definitions
+  (`matura examination (maturski ispit)`, `matura work`, `oral examination`, `examination slip (listić)`). Staff and work:
+  `teacher (<kind of school or post>)` (`teacher (gimnazija; nastavnik)`, `teacher (practical teaching; master craftsman or
+  specialist)`, `teacher (head of a subject teachers' group; rukovodilac stručnog aktiva)`, `teacher (mentor to a trainee;
+  mentor pripravniku)`), `professional associate (coordinator of practical training; koordinator praktične nastave)`,
+  `(social worker; socijalni radnik)`, `(special educator and rehabilitator; defektolog / specijalni edukator i
+  rehabilitator)`, `school employee (worker outside teaching; radnik van nastave)`, `school (satellite class; područno
+  odjeljenje)`, `work standards (standardi rada)`, `pedagogical norms (pedagoški normativi)`, `professional-pedagogical
+  supervision (stručno-pedagoški nadzor)`. Hiring and dual education: `selection committee (komisija za prijem radnika)`
+  and `selection committee member`, `job applicant (kandidat)`, `issuer of the certificate of service`, `mentor (mentor)`,
+  `pupil (in the dual system or practical training at an employer)`, `employer (poslodavac)`, `Chamber of Commerce
+  (Privredna komora Republike Srpske)`, `Union of Employers (Unija poslodavaca Republike Srpske)`, `Chamber of Crafts and
+  Entrepreneurship (Zanatsko-preduzetnička komora Republike Srpske)`; documentation: `form (Obrazac broj N)` for a form's
+  printed specification (modality `definition`), `Register (Registar)`, `accreditation agency (authorised person;
+  ovlaštena osoba)`, `religious community (nadležna vjerska zajednica)`. Further value keys: `points` / `points_min` /
+  `points_max` (a scored hiring criterion, per `period_months` of service where the text says so), `priority_rank` (tie-break
+  orders), `absence_hours_min` / `_max` / `_above` (unexcused lessons for a conduct grade), `percent_above`, `grade`,
+  `grade_completed`, `decimals`, `fraction_min` ("2/3", a quorum), `duration_lessons`, `duration_minutes_max`,
+  `period_weeks_min` / `period_days_min` (an examination period's earliest start after teaching ends), `period_school_years`,
+  `deadline_date_august`, `count_above_pupils` / `count_above_candidates` (slips printed beyond the number of pupils),
+  `count_per_day_max`, `count_per_week_max`, `pupils_per_day_max`, `preparation_hours_per_lesson` (40-hour week rulebook čl. 5),
+  `hours_per_week_per_school_max`, `hours_per_year_teaching_weeks_min`, `lessons_per_week_increase_max`, `hours_per_week_options`
+  (a string, "20 or 40"), `accounting_classes` / `accounting_classes_min` (obračunska odjeljenja of the financing rulebook) and
+  staffing as `<post>_count` (`cleaner_count`, `staff_count_per_accounting_class`), `work_time_percent` (a post's share of full
+  time), `pupils_per_post`, `<item>_count` for equipment (Uredba čl. 9: `computers_count`, `video_projectors_count`, …),
+  `format_mm` (a string, "250 x 353"), `page_count`, `paper_weight_g_per_m2`, `emblem_diameter_mm`. The work standards of
+  teachers and professional associates (75/23 čl. 5–11) are one `definition` norm per key task (sub-items "1." of each `tač.`,
+  further norms on the item), not obligations: čl. 4 st. 2 calls them a generic framework that does not cover all specific
+  duties; their competences are in Prilog 1, not ingested. The state Agency's accreditation criteria, printed after the
+  signature as the entry `Kriteriji` (no id form), are one norm per criterion point on `čl. 1 st. 2`, the paragraph that
+  makes them part of the decision (`#cl-1-2.2` …, in criteria order): the quote is that paragraph's sentence, the only text
+  `check_norms.py` accepts there, and the point's own words are kept verbatim in a condition "Kriteriji, criterion N
+  (<title as printed>), point M, verbatim: '…'" (copied by script and checked against the entry). Every norm of the RS Uredba o
+  pedagoškim normativima (4/11, adopted under the 74/08 law) carries the condition that it applies under the 2018 law's čl. 175
+  only so far as it is not contrary to that law, and a second condition naming the 2018 article it was compared with and the
+  result ("not contrary", "possibly contrary …", or no provision found); only čl. 12 item а (religious communities set the
+  norms of religious schools, against the 2018 law's čl. 16 st. 2) was found possibly contrary. Cyrillic lettered items (а),
+  б), …) have no `tač.` form and are further norms on the article. Provisions an amending rulebook inserted or changed (58/24,
+  74/22, 70/23, 80/25) carry "inserted by" / "as amended by" / "as replaced by" with the gazette number and the day of entry
+  into force, counted as each act says (the eighth day after publication); čl. 11 of the financing rulebook is read as
+  corrected by the Ispravka 5/24. References printed wrongly are quoted as printed with a condition naming the provision
+  meant (vocational matura rulebook čl. 26 → čl. 21, LINT-00071). Leads: `documentation/leads/mh-145-education-bylaws.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,
