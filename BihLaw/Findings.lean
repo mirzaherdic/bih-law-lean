@@ -339,6 +339,8 @@ import BihLaw.Findings.Bih0408
 import BihLaw.Findings.Bih0409
 import BihLaw.Findings.Bih0410
 import BihLaw.Findings.Bih0418
+import BihLaw.Findings.Bih0419
+import BihLaw.Findings.Bih0420
 
 /-!
 # BihLaw.Findings
