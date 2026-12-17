@@ -53,7 +53,8 @@ ROOT = Path(__file__).resolve().parents[2]
 LINT = ROOT / "findings" / "lint.json"
 AMENDMENTS = ROOT / "scripts" / "corpus" / "amendments"
 # "(brisano)", "(brisan Amandmanom C)", and "Član brisan odredbama člana 23 Zakona o izmjenama …" (Brčko, MH-79)
-DELETED = re.compile(r"^\(?\s*(?:(?:član|članak|члан)\s+)?(brisan|brisano|брисан|брисано)\b.*\)?\.?$", re.I)
+# "Briše se." (USK Zakon o prostornom uređenju i građenju 8/25 čl. 112, MH-154)
+DELETED = re.compile(r"^\(?\s*(?:(?:član|članak|члан)\s+)?(brisan|brisano|брисан|брисано|briše se)\b.*\)?\.?$", re.I)
 
 
 @dataclass

@@ -638,6 +638,12 @@ def amending_act_text(raw: bytes, amendment: dict) -> str:
     lines, _ = joined_lines(pages, amendment.get("translate"), amendment.get("keep_numbers", False))
     # the masthead line drawn inside the first page's text (8/24: inside the new čl. 27 st. (1); MH-152)
     lines = [line for line in lines if not MASTHEAD.match(line)]
+    # Other lines of the first page's title block drawn inside the text (8/26: the date, 'BIHAĆ' and 'Izdanje na
+    # bosanskom jeziku' inside the new čl. 71 st. (4); MH-154), each dropped once where the amendment lists it.
+    for line in amendment.get("drop", ()):
+        if line not in lines:
+            raise SystemExit(f"{amendment['item']}: masthead line not found: {line!r}")
+        lines.remove(line)
     start = next(i for i, line in enumerate(lines) if line == amendment["item"]
                  or line.startswith(amendment["item"] + " "))
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))

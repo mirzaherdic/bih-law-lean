@@ -49,9 +49,10 @@ ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+))(?: (?P<kind>tač\.|napomena
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
-# "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
+# "Briše se." (a deleted article or paragraph kept in an official consolidated text: USK Zakon o prostornom uređenju
+# i građenju 8/25 čl. 71a st. (2), čl. 112; MH-154), "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
 # act kept in Cyrillic (RS Zakon o održavanju premjera i katastra zemljišta, MH-409)
-REPEALED = re.compile(r"^(\(?(brisan[oa]?|брисан[оа]?|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
+REPEALED = re.compile(r"^(\(?(brisan[oa]?|брисан[оа]?|briše se|prestao da važi|prestaje da važi)\)?\.?|(član|članak|члан) (\d+[a-zčćđšž]? )?(brisan|брисан)\b.*)$", re.I)
 ELLIPSIS = " … "
 
 
