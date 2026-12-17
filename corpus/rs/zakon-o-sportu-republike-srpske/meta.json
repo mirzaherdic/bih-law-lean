@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o sportu Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 79/20",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip",
+    "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/88052"
+  ],
+  "fetched_at": "2026-12-17T00:03:15Z",
+  "consolidated": false,
+  "articles": 174,
+  "notes": [
+    "Not an official consolidated text, but none is needed: the act is the original Zakon o sportu Republike Srpske (Službeni glasnik Republike Srpske 79/20, 7 August 2020, adopted 22 July 2020, Broj: 02/1-021-676/20, in force on 1 January 2021, čl. 174) with no amending act. The act lists of Službeni glasnik Republike Srpske 2020-2026 (scripts/corpus/gazette_toc.py --gazette rs --match SPORT, read 2026-12-16) list no Zakon o izmjenama i dopunama of this act and no decision of the Constitutional Court of Republika Srpska on it (issues listing no act and not conclusive from their PDF: 113/20, 3/21, 116/22, 74/24, 104/24); the National Assembly's list of adopted laws (full-text filter 'sportu', read 2026-12-16) shows this law and the amending law 73/08 of the earlier law only.",
+    "Which act: čl. 173 repealed the earlier Zakon o sportu ('br. 4/02, 66/03, 73/08 i 102/08'), which is not ingested; čl. 171 st. 5 keeps the bylaws made under it in force, where they do not conflict with this act, until the bylaws of čl. 171 st. 1-4 are adopted.",
+    "Sources. The text is the Assembly's adopted Latin text (narodnaskupstinars.net, law page 'Zakon o sportu Republike Srpske', gazette 79/20, dated 24.08.2020; 'Pr zakona o sportu RS - lat_la.zip', DOCX; its paragraph and item numbers are Word list numbering). Its closing line gives 'Broj: 02/1-021-576/20' where the gazette prints '02/1-021-676/20'; the gazette's number is recorded here. The Cyrillic attachment ('… - cir_ci.zip') is a legacy .doc and was not used.",
+    "Checked against the 79/20 gazette page: the issue's pages printing the act (Cyrillic, text layer, with its promulgation decree, Ukaz 01-020-2227/20) as posted by the High Judicial and Prosecutorial Council of BiH (portalfo1.pravosudje.ba/vstvfo-api/vijest/download/88052, 'Zakon o sportu RS-79-2020.pdf'). The issue's masthead falls inside čl. 6 and is left out. The comparison after transliteration (whitespace, hyphens, case and punctuation ignored) and the strict one keeping case and the marks . , ; : ( ) / (rs_education.py 'strict', strict_words; quotation marks, hyphens and dashes are not compared) found the differences listed in rs_sport.py CORRECTIONS, each corrected to the gazette. 'python3 scripts/corpus/rs_sport.py --compare' prints every word difference, including extraction artefacts.",
+    "Language as published: ijekavian. Every article has a title ('heading'); the chapter titles 'GLAVA …' and their numbered sub-titles are recorded as 'part' or 'section' as the splitter reads them. Articles whose paragraphs the source does not number have one paragraph each, their list items joined by newlines.",
+    "44 corrections to the wording of the copy it was checked against, and no amending law, applied by scripts/corpus/rs_sport.py."
+  ],
+  "published": {
+    "issue": "79/20",
+    "date": "2020-08-07",
+    "source": "masthead of Službeni glasnik Republike Srpske 79/20 ('Петак, 7. август 2020. године')"
+  },
+  "norms_partial": "MH-433: norms extracted only for the provisions on athletes and their health care, read for candidate BIH-0151: čl. 21 (definitions), 24, 30, 31, 33, 35, 38, 44, 108, 120-124, 148, 159, 172, and the items of the penal articles on those provisions (čl. 163 st. 1 tač. 1, 2, 15, 22 and st. 2; čl. 164 st. 1 tač. 11 and st. 2; čl. 165 tač. 1 and 5). Every paragraph and item of the other listed articles has a norm; the rest of the act is not extracted."
+}
