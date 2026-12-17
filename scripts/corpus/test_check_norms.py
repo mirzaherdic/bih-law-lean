@@ -187,6 +187,39 @@ class CheckNorms(unittest.TestCase):
             line["id"] = line["id"].replace("state/probni-zakon", rel)
         self.assertEqual(self.run_check(lines), [])
 
+    def test_table_annex(self):   # MH-462: rows and notes of a table annex (RS Pravilnik o … medicinskih sredstava, Prilog 1)
+        annex = {"article": "Prilog 1", "heading": "ЛИСТА", "paragraphs": [
+            "Редни бр. | Шифра | Назив", "1. ОРТОПЕДСКА СРЕДСТВА", "1.1. Протезе",
+            "1. | 6010656 | Протеза стопала", "2. | 6010657 | Протеза по Пирогову", "Напомена за протезе.",
+            "1. | 6020207 | Болеснички кревет", "1.3.2.1.1.Ортозе за врат", "1. | 6020001 | Оковратник"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        self.assertEqual([k for k, _ in check_norms.annex_units(annex["paragraphs"])],
+                         ["tač. 1.1.1", "tač. 1.1.2", "napomena 1.1", "tač. 1.1.1@2", "tač. 1.3.2.1.1.1"])
+        rel = f"{self.tmp.name}/probni-zakon"
+        rows = [norm("Prilog 1 tač. 1.1.1", "prilog-1-t1.1.1", "6010656 | Протеза стопала"),
+                norm("Prilog 1 tač. 1.1.2", "prilog-1-t1.1.2", "Протеза по Пирогову"),
+                norm("Prilog 1 napomena 1.1", "prilog-1-n1.1", "Напомена за протезе."),
+                norm("Prilog 1 tač. 1.1.1@2", "prilog-1-t1.1.1@2", "Болеснички кревет"),
+                norm("Prilog 1 tač. 1.3.2.1.1.1", "prilog-1-t1.3.2.1.1.1", "Оковратник")]
+        lines = self.good() + rows
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        problems = self.run_check(lines[:5] + [lines[6], lines[5]] + lines[8:])
+        self.assertIn("norms.jsonl:7: Prilog 1 tač. 1.1.2 is out of article order", "\n".join(problems))
+        self.assertIn("no norm for Prilog 1 tač. 1.1.1@2", "\n".join(problems))
+        bad = [dict(lines[4], article="Prilog 1 tač. 1.1.9"), dict(lines[4], article="Prilog 2"),
+               dict(lines[4], id=f"{rel}#prilog-1-t1.1"), dict(lines[4], quote="Протеза шаке")]
+        problems = "\n".join(self.run_check([dict(l, id=l["id"].replace("state/probni-zakon", rel)) for l in self.good()] + bad))
+        for text in ["Prilog 1 has no tač. 1.1.9", "Prilog 2 is not an entry", "must be 'probni-zakon#prilog-1-t1.1.1'",
+                     "quote is not verbatim in Prilog 1 tač. 1.1.1"]:
+            self.assertIn(text, problems)
+        # an annex that is no table is cited by its name alone
+        annex["paragraphs"] = ["Прилог без табеле."]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        problems = "\n".join(self.run_check([dict(rows[0], id=rows[0]["id"].replace("state/probni-zakon", rel))]))
+        self.assertIn("Prilog 1 is no table", problems)
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

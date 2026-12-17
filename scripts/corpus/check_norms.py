@@ -20,7 +20,13 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   whole text is "(brisan)" / "(brisano)" / "Član brisan …" (MH-79) or that meta.json lists under `repealed`
   (annulled by a Constitutional Court, text left empty; MH-131), and except acts whose meta.json has a
   `norms_partial` note (only some provisions extracted, MH-63);
-- norms follow the act's article order.
+- norms follow the act's article order;
+- an annex entry printed after the articles ("Prilog 1") is cited by its name; where it is a table (rows of cells
+  joined by " | ", corpus/README.md "Annexes printed as tables", MH-462) also by row, `Prilog 1 tač. 5.2.3` (row
+  "3." under the group title "5.2."; `@2` for a row number printed again under the same title), or by note,
+  `Prilog 1 napomena 1.1.2` (a paragraph printed over the table's width after the rows of 1.1.2); ids
+  `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`. A table annex any norm cites needs a norm on each
+  row and note, in the annex's order.
 """
 import argparse
 import json
@@ -38,6 +44,10 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 # digraphs and letters with diacritics included ("čl. 30ž", "čl. 30lj", "čl. 30nj": RS Zakon o koncesijama, MH-112).
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
+# Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2".
+ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+))(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
+ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
+ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 # "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
 # act kept in Cyrillic (RS Zakon o održavanju premjera i katastra zemljišta, MH-409)
@@ -123,6 +133,52 @@ def provision(paragraphs: list[str], match: re.Match) -> tuple[str | None, str |
     return text, None
 
 
+def annex_units(paragraphs: list[str]) -> list[tuple[str, int]] | None:
+    """The rows and notes of an annex printed as a table (paragraphs of cells joined by " | "), as (key, paragraph
+    index) in order: "tač. G.R" for row "R." under the last title "G." (rows before any title "tač. R"), "napomena G"
+    for another paragraph printed over the table's width; a key printed again gets "@2", "@3", … . Header rows
+    (whose first cell is not a row number) and titles are no units. None if the annex is no table."""
+    if not any(" | " in p for p in paragraphs):
+        return None
+    units, seen, group = [], {}, None
+    for i, p in enumerate(paragraphs):
+        if " | " in p:
+            m = ANNEX_ROW.fullmatch(p.split(" | ", 1)[0].strip())
+            if not m:
+                continue
+            key = f"tač. {group}.{m[1]}" if group else f"tač. {m[1]}"
+        elif m := ANNEX_TITLE.match(p):
+            group = m[1]
+            continue
+        else:
+            key = f"napomena {group}" if group else "napomena"
+        seen[key] = seen.get(key, 0) + 1
+        units.append((key if seen[key] == 1 else f"{key}@{seen[key]}", i))
+    return units
+
+
+def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None, int, str | None]:
+    """The text an annex reference names (the whole entry, a row or a note), its position among the annex's units
+    (-1 for the whole entry), or a reason it has none."""
+    if not match["kind"]:
+        return "\n".join(paragraphs), -1, None
+    units = annex_units(paragraphs)
+    if units is None:
+        return None, -1, f"{match['name']} is no table: cite it by its name alone"
+    key = f"{match['kind']} {match['key']}"
+    for pos, (k, i) in enumerate(units):
+        if k == key:
+            return paragraphs[i], pos, None
+    return None, -1, f"{match['name']} has no {key}"
+
+
+def annex_id(match: re.Match) -> str:
+    base = "prilog-" + match["name"].split(" ", 1)[1]
+    if match["kind"]:
+        base += ("-t" if match["kind"] == "tač." else "-n") + match["key"]
+    return base
+
+
 def article_key(article: str) -> str:
     return "cl-" + article.removeprefix("čl. ")
 
@@ -149,8 +205,10 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
     partial = bool(meta.get("norms_partial"))
     repealed = set(meta.get("repealed", {}))   # annulled articles (MH-131)
     covered: set[int] = set()   # positions of the articles that have a norm
+    annex_covered: dict[int, set[int]] = {}   # annex entry position -> positions of its units that have a norm
     seen: set[str] = set()
     last_index = -1
+    last_unit = -1   # within an annex entry, the last unit cited
     label = norms_path.name if norms_path.name != "norms.jsonl" else f"{rel}/norms.jsonl"
     for n, line in enumerate(norms_path.read_text(encoding="utf8").splitlines(), 1):
         if not line.strip():
@@ -191,9 +249,33 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
         article = norm.get("article")
         if not isinstance(article, str):
             continue
+        annex = ANNEX.fullmatch(article)
+        if annex:
+            if annex["name"] not in by_name:
+                problems.append(f"{where}: {annex['name']} is not an entry of {rel}")
+                continue
+            index = order[annex["name"]]
+            text, pos, failure = annex_provision(articles[index]["paragraphs"], annex)
+            if not lo <= index <= hi:
+                problems.append(f"{where}: {annex['name']} is outside the range checked")
+            if index < last_index or index == last_index and 0 <= pos < last_unit:
+                problems.append(f"{where}: {article} is out of article order")
+            if index != last_index:
+                last_unit = -1
+            last_index = max(last_index, index)
+            last_unit = max(last_unit, pos)
+            annex_covered.setdefault(index, set())
+            if failure:
+                problems.append(f"{where}: {failure}")
+                continue
+            if pos >= 0:
+                annex_covered[index].add(pos)
+            check_id_quote(norm, f"{rel}#{annex_id(annex)}", text, article, where, seen, problems)
+            continue
         match = ARTICLE.fullmatch(article)
         if not match:
-            problems.append(f"{where}: article {article!r} must read 'čl. N', 'čl. N st. P' or 'čl. N st. P tač. T'")
+            problems.append(f"{where}: article {article!r} must read 'čl. N', 'čl. N st. P' or 'čl. N st. P tač. T'"
+                            " (or name an annex: 'Prilog 1', 'Prilog 1 tač. G.R', 'Prilog 1 napomena G')")
             continue
         name = f"čl. {match['art']}"
         if name not in by_name:
@@ -213,28 +295,41 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
             problems.append(f"{where}: {name} is outside the range checked")
         if index < last_index:
             problems.append(f"{where}: {name} is out of article order")
+        if index != last_index:
+            last_unit = -1
         last_index = max(last_index, index)
         covered.add(index)
         if failure:
             problems.append(f"{where}: {failure}")
             continue
         base = article_key(name) + (f"-{match['st']}" if match["st"] else "") + (f"-t{match['t']}" if match["t"] else "")
-        norm_id = norm.get("id")
-        if isinstance(norm_id, str):
-            id_match = re.fullmatch(rf"{re.escape(rel)}#{re.escape(base)}(?:\.(\d+))?", norm_id)
-            if not id_match or (id_match[1] is not None and int(id_match[1]) < 2):
-                problems.append(f"{where}: id {norm_id!r} must be '{rel}#{base}' (or '.2', '.3', … for further norms)")
-            if norm_id in seen:
-                problems.append(f"{where}: duplicate id {norm_id}")
-            seen.add(norm_id)
-        quote = norm.get("quote")
-        if isinstance(quote, str) and quote.strip() and not quote_in(quote, text):
-            problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
+        check_id_quote(norm, f"{rel}#{base}", text, article, where, seen, problems)
     # Only numbered articles need a norm: entries such as "preambula", "odluka" or "Aneks I" have no norm id form.
     for i, a in enumerate(articles[lo:hi + 1] if not partial else [], lo):
         if a["article"].startswith("čl. ") and i not in covered and a["article"] not in repealed and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
+    # A table annex that norms cite needs a norm on each row and note (MH-462).
+    for index, done in annex_covered.items():
+        units = annex_units(articles[index]["paragraphs"]) or []
+        for pos, (key, _) in enumerate(units):
+            if pos not in done:
+                problems.append(f"{label}: no norm for {articles[index]['article']} {key}")
     return problems
+
+
+def check_id_quote(norm: dict, full: str, text: str, article: str, where: str, seen: set[str], problems: list[str]) -> None:
+    """The norm's id is `full` (or `full.2`, `full.3`, …), unique, and its quote is verbatim in `text`."""
+    norm_id = norm.get("id")
+    if isinstance(norm_id, str):
+        id_match = re.fullmatch(rf"{re.escape(full)}(?:\.(\d+))?", norm_id)
+        if not id_match or (id_match[1] is not None and int(id_match[1]) < 2):
+            problems.append(f"{where}: id {norm_id!r} must be '{full}' (or '.2', '.3', … for further norms)")
+        if norm_id in seen:
+            problems.append(f"{where}: duplicate id {norm_id}")
+        seen.add(norm_id)
+    quote = norm.get("quote")
+    if isinstance(quote, str) and quote.strip() and not quote_in(quote, text):
+        problems.append(f"{where}: quote is not verbatim in {article}: {quote[:70]!r}")
 
 
 def main() -> int:

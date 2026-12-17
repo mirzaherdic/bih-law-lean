@@ -67,6 +67,8 @@ An act with no articles that is divided into numbered chapters, each with paragr
 
 Annexes of a bylaw printed after its signature that are short and normative are entries after the articles, named as the act names them (`"Prilog I"`, with the annex's title as `heading`; FBiH Odluka o izračunavanju kapitala banke, MH-322).
 
+Annexes printed as tables (MH-462). An annex entry whose paragraphs are table rows, their cells joined by " | " (the RS List of medical devices, `Prilog 1`, MH-456), is cited in `norms.jsonl` by row and by note: `Prilog 1 tač. 5.2.3` is the row numbered "3." under the last group or subgroup title printed above it ("5.2. Ортодонски апарат"), and `Prilog 1 napomena 1.1.2` the paragraph printed over the table's width after the rows of 1.1.2. A row number printed again under the same title gets `@2` (`Prilog 1 tač. 1.6.1@2`: the rows the List starts again at "1." after the note under 1.6, with no title of their own). Header rows (whose first cell is no row number) and titles are not cited. Ids are `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2` (further norms `.2`, …); the whole entry is `Prilog 1` (`#prilog-1`). `check_norms.annex_units` reads the rows and notes. A table annex that any norm cites needs a norm on each row and note, in the annex's order; `coverage.py` leaves annex entries out. Findings cite a row the same way (`check_findings.py`).
+
 International treaties (MH-244) go under the legal order that ratified them (`state`) with rank `law`, as the schema has
 no rank for treaties; `meta.json` notes say that the act is a treaty and which gazette published its ratification (or that
 it could not be read). The treaty's preamble is `"preambula"`, its articles `"čl. 1"` …; where the ratification decision
@@ -324,6 +326,20 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   saying the text names none. The repealed RS rulebook on medical rehabilitation 49/23 (MH-447; its slug ends in `-49-23`, as
   its successor 69/24 has the same title) is extracted like the others; every norm of its čl. 1–17 carries a condition
   naming its repeal by 69/24 from 14. 8. 2024 and the cases 69/24 čl. 16 and 17 keep under it.
+  The List of medical devices (Prilog 1 of the RS Pravilnik o uslovima i postupku za obezbjeđivanje medicinskih sredstava,
+  MH-462) is written by `scripts/corpus/rs_medical_devices_norms.py` from `rs_medical_devices_norms.json` (English keyed by
+  the cell text as printed): one `competence` norm per device row, the addressee the proposer ('Медицинско средство
+  предлаже'); `action` names the device, the prescribing columns, the duration or quantity and the contracted supplier;
+  `values` carry `code`, `chosen_doctor`, `doctor_specialist`, `fund_decision`, `return_required`,
+  `functionality_assessment`, `repair_possible` ("yes" / "no" for 'ДА' / 'НЕ' or an empty cell; `chosen_doctor` "yes
+  (doctor of dentistry)" as row 5.1.1 prints it) and the numbers of the duration or quantity (`duration_months`,
+  `duration_months_age_under_18`, `duration_months_age_18_to_65`, `duration_months_age_over_65`, `duration_months_age_over_18`,
+  `duration_months_age_from_18` and other age bands named so, `duration_years`, `count_per_day` / `_month` / `_year`,
+  `count_per_year_group_N` for the numbered patient groups of the diabetes rows, `order_period_months` /
+  `order_period_months_max` (the period one order covers), `prescription_period_days_max`); `conditions` are the medical
+  indications, one per bullet; `refs` the articles of the column 'Члан из Правилника'; the quote is the whole row. The
+  column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
+  hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary

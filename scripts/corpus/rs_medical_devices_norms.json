@@ -1,0 +1,1893 @@
+{
+ "_about": "Translations for scripts/corpus/rs_medical_devices_norms.py (MH-462), keyed by the cell text of Prilog 1 as in articles.jsonl. Durations carry their values; notes are the norms on the paragraphs printed over the table's width.",
+ "names": {
+  "Протеза послије дјелимичне ампутације стопала - Shopart": "Prosthesis after partial foot amputation - Shopart",
+  "Протеза послије ампутације по Пирогову, пластична са Sach стопалом": "Prosthesis after Pirogoff amputation, plastic, with Sach foot",
+  "Протеза послије ампутације по Пирогову, пластична са Dynamik стопалом": "Prosthesis after Pirogoff amputation, plastic, with Dynamik foot",
+  "Протеза послије ампутације по Сајму, пластична са Sach стопалом": "Prosthesis after Syme amputation, plastic, with Sach foot",
+  "Протеза послије ампутације по Сајму, пластична са Dynamik стопалом": "Prosthesis after Syme amputation, plastic, with Dynamik foot",
+  "Лежиште протезе стопала": "Foot prosthesis socket",
+  "Поткољена протеза, пластична са Sach стопалом": "Below-knee prosthesis, plastic, with Sach foot",
+  "Поткољена протеза, пластична са Dynamik стопалом": "Below-knee prosthesis, plastic, with Dynamik foot",
+  "Поткољена протеза, пластична са Sach стопалом, са суспензијом": "Below-knee prosthesis, plastic, with Sach foot, with suspension",
+  "Поткољена протеза, пластична или модулска са силиконским улошком – Liner и Dynamik стопало": "Below-knee prosthesis, plastic or modular, with silicone Liner and Dynamik foot",
+  "Поткољена протеза модулска за високоактивне, пластично лежиште, динамичко стопало": "Modular below-knee prosthesis for highly active users, plastic socket, dynamic foot",
+  "Поткољена протеза модулска за високоактивне, пластично лежиште, карбонско стопало": "Modular below-knee prosthesis for highly active users, plastic socket, carbon foot",
+  "Поткољена протеза кожна са суспензијом и једноосовинским кољеним зглобом, Sach стопало": "Below-knee leather prosthesis with suspension and single-axis knee joint, Sach foot",
+  "Поткољена протеза, пластична за флексиону контрактуру": "Below-knee prosthesis, plastic, for flexion contracture",
+  "Навлака за батаљак - поткољена": "Stump sock - below-knee",
+  "Дерма гел навлака за батаљак": "Dermo gel stump sock",
+  "Лежиште за поткољену протезу": "Socket for below-knee prosthesis",
+  "Силиконски уложак за поткољену протезу - Liner": "Silicone Liner for below-knee prosthesis",
+  "Наткољена протеза са дрвеним или пластичним лежиштем, Sach или Педилан стопало, механичко кољено са кочницом": "Above-knee prosthesis with wooden or plastic socket, Sach or Pedilan foot, mechanical knee with brake",
+  "Наткољена протеза са пластичним квадрилатералним лежиштем, Sach стопало, механичко једноосовинско кољено": "Above-knee prosthesis with plastic quadrilateral socket, Sach foot, mechanical single-axis knee",
+  "Наткољена протеза са уздужно овалним (ISNY) лежиштем, Dynamik стопало, механичко вишеосовинско кољено - титан": "Above-knee prosthesis with longitudinally oval (ISNY) socket, Dynamik foot, mechanical polycentric knee - titanium",
+  "Наткољена протеза са пластичним лежиштем, Dynamik стопало, механичко вишеосовинско кољено-челик": "Above-knee prosthesis with plastic socket, Dynamik foot, mechanical polycentric knee - steel",
+  "Наткољена протеза са пластичним лежиштем и силиконским улошком - Liner, Dynamik стопало, механичко вишеосовинско кољено - титан": "Above-knee prosthesis with plastic socket and silicone Liner, Dynamik foot, mechanical polycentric knee - titanium",
+  "Наткољена протеза за високоактивне, динамичко стопало, пнеуматско вишеосовинско кољено": "Above-knee prosthesis for highly active users, dynamic foot, pneumatic polycentric knee",
+  "Наткољена протеза за високоактивне, карбонско стопало, пнеуматско вишеосовинско кољено": "Above-knee prosthesis for highly active users, carbon foot, pneumatic polycentric knee",
+  "Протеза за дезартикулацију кука са пластичним лежиштем, једноосовинско кољено са кочницом, Sach стопало": "Hip disarticulation prosthesis with plastic socket, single-axis knee with brake, Sach foot",
+  "Протеза за дезартикулацију кука са пластичним лежиштем, вишеосовинско кољено, Dynamik стопало": "Hip disarticulation prosthesis with plastic socket, polycentric knee, Dynamik foot",
+  "Протеза за дезартикулацију кољена са пластичним лежиштем, вишеосовинско кољено, Sach стопало": "Knee disarticulation prosthesis with plastic socket, polycentric knee, Sach foot",
+  "Протеза за дезартикулацију кољена са пластичним лежиштем, вишеосовинско кољено, Dynamik стопало": "Knee disarticulation prosthesis with plastic socket, polycentric knee, Dynamik foot",
+  "Навлака за батаљак - наткољена": "Stump sock - above-knee",
+  "Лежиште за наткољену протезу": "Socket for above-knee prosthesis",
+  "Силиконски уложак за наткољену протезу - Liner": "Silicone Liner for above-knee prosthesis",
+  "Протеза након дјелимичне ампутације прста": "Prosthesis after partial finger amputation",
+  "Протеза за шаку": "Hand prosthesis",
+  "Подлакатна протеза - естетска (пасивна)": "Below-elbow (forearm) prosthesis - cosmetic (passive)",
+  "Подлакатна протеза функционално - механичка": "Below-elbow (forearm) prosthesis, functional - mechanical",
+  "Протеза за дезартикулацију лакта функционално – механичка": "Elbow disarticulation prosthesis, functional - mechanical",
+  "Лежиште подлакатне протезе": "Socket for below-elbow (forearm) prosthesis",
+  "Надлакатна протеза, естетска, пластична": "Above-elbow prosthesis, cosmetic, plastic",
+  "Надлакатна протеза, модулска": "Above-elbow prosthesis, modular",
+  "Надлакатна протеза, функционално – механичка": "Above-elbow prosthesis, functional - mechanical",
+  "Протеза за дезартикулацију рамена, пластична, естетска": "Shoulder disarticulation prosthesis, plastic, cosmetic",
+  "Естетска рукавица": "Cosmetic glove",
+  "Навлака за батаљак - надлакатна": "Stump sock - above-elbow",
+  "Навлака за батаљак - подлакатна": "Stump sock - below-elbow (forearm)",
+  "Лежиште надлакатне протезе": "Socket for above-elbow prosthesis",
+  "Ортопротеза за поткољеницу, пластична, Sach стопало": "Orthoprosthesis for lower leg, plastic, Sach foot",
+  "Ортопротеза за наткољеницу, модулска или пластична, Sach стопало": "Orthoprosthesis for thigh, modular or plastic, Sach foot",
+  "Ортопротеза за поткољеницу, модулска, Sach стопало": "Orthoprosthesis for lower leg, modular, Sach foot",
+  "Лежиште за ортопротезу": "Socket for orthoprosthesis",
+  "Ортоза за вратни дио кичме, мека (Шанц оковратник)": "Cervical spine orthosis, soft (Schanz collar)",
+  "Ортоза за вратни дио кичме, тврда (Филаделфија оковратник)": "Cervical spine orthosis, rigid (Philadelphia collar)",
+  "Ортоза за вратни дио кичме са нараменицама (цервикоторакостернална ортоза – CTSO) Минерва ортоза": "Cervical spine orthosis with shoulder straps (cervicothoracosternal orthosis - CTSO), Minerva orthosis",
+  "Ортоза за кичму, високи растеретни мидер од пластичне масе": "Spine orthosis, high weight-relieving plastic corset",
+  "Ортоза за кичму (Милвоки корективни мидер за сколиозу)": "Spine orthosis (Milwaukee corrective brace for scoliosis)",
+  "Ортоза за кичму (ТLSO корективни мидер за сколиозу)": "Spine orthosis (TLSO corrective brace for scoliosis)",
+  "Ортоза за кичму (реклинациони корективни мидер за хиперкифозу)": "Spine orthosis (reclination corrective brace for hyperkyphosis)",
+  "Ортоза за кичму (CTM корективни мидер за сколиозу – Шено мидер)": "Spine orthosis (CTM corrective brace for scoliosis - Cheneau brace)",
+  "Ортоза за кичму, високи платнени растеретни мидер са дорзалним ојачањем и крикнама": "Spine orthosis, high fabric weight-relieving corset with dorsal reinforcement and stays (krikne)",
+  "Корективни апарат за Pectus carinatum": "Corrective device for pectus carinatum",
+  "Корективни aпарат за Pectus carinatum, у два нивоа": "Corrective device for pectus carinatum, two-level",
+  "Стабилизацијска ортоза за раме и лакат": "Stabilizing orthosis for shoulder and elbow",
+  "Ортоза за лакат": "Elbow orthosis",
+  "Ортоза за подлактицу и шаку, пластична": "Forearm and hand orthosis, plastic",
+  "Наткољени апарат отвореног типа са пластичном бутном и поткољеном рајфном": "Above-knee open-type brace with plastic thigh and lower-leg cuffs",
+  "Ортоза за наткољеницу (четвородијелни Хесинг апарат)": "Thigh (above-knee) orthosis (four-part Hessing brace)",
+  "Ортоза за наткољеницу (тродијелни Хесинг апарат)": "Thigh (above-knee) orthosis (three-part Hessing brace)",
+  "Ортоза за стабилизацију кољена од пластичне масе са механичким зглобом, са кочницом или без кочнице": "Knee stabilization orthosis of plastic with mechanical joint, with or without brake",
+  "Ортоза за поткољеницу и стопало (дводијелни Хесинг апарат) у споју са ципелама - Клензак апарат": "Lower leg and foot orthosis (two-part Hessing brace) connected to shoes - Klenzak brace",
+  "Ортоза за поткољеницу и стопало, пластична са зглобом": "Lower leg and foot orthosis, plastic, with joint",
+  "Перонеална ортоза, пластична, по гипс моделу": "Peroneal orthosis, plastic, made from plaster model",
+  "Терапијске гаћице": "Therapeutic briefs",
+  "Павликови ремени": "Pavlik harness",
+  "Апарат за корекцију стопала за дјецу по Денис Брауну (у споју са ципелама)": "Foot correction device for children according to Denis Browne (connected to shoes)",
+  "Наткољена корективна шина, пластична, за дјецу": "Above-knee corrective splint, plastic, for children",
+  "Поткољена корективна шина, пластична, за дјецу": "Below-knee corrective splint, plastic, for children",
+  "Ортопедске ципеле за одрасле": "Orthopaedic shoes for adults",
+  "Ортопедске ципеле за одрасле, са повишењем од 2,5 cm до 6 cm": "Orthopaedic shoes for adults, with raise from 2.5 cm to 6 cm",
+  "Ортопедске ципеле за одрасле, са повишењем преко 6 cm": "Orthopaedic shoes for adults, with raise over 6 cm",
+  "Ортопедске ципеле за дјецу": "Orthopaedic shoes for children",
+  "Ортопедске ципеле за дјецу, са повишењем од 1,5 cm до 3 cm": "Orthopaedic shoes for children, with raise from 1.5 cm to 3 cm",
+  "Ортопедске ципеле за дјецу, са повишењем од 3 cm до 6 cm": "Orthopaedic shoes for children, with raise from 3 cm to 6 cm",
+  "Ортопедске ципеле за дјецу, са повишењем од 6 cm до 10 cm": "Orthopaedic shoes for children, with raise from 6 cm to 10 cm",
+  "Ортопедске ципеле за дјецу, са повишењем преко 10 cm": "Orthopaedic shoes for children, with raise over 10 cm",
+  "Ортопедски улошци за дјецу": "Orthopaedic insoles for children",
+  "Филтри (умеци) код парцијалне ампутације стопала": "Filters (inserts) for partial foot amputation",
+  "Подлакатне штаке": "Forearm crutches",
+  "Потпазушне штаке": "Underarm (axillary) crutches",
+  "Штап за ходање са три ослонца": "Walking stick with three supports",
+  "Штап за ходање са четири ослонца": "Walking stick with four supports",
+  "Сталак за ходање, обични дубак за дјецу и за одрасле": "Walking frame, ordinary, for children and adults",
+  "Сталак за вертикализацију за дјецу и одрасле": "Standing frame (verticalization frame) for children and adults",
+  "Инвалидска колица за особу зависну од другог лица": "Wheelchair for a person dependent on another person",
+  "Инвалидска колица за собну и вањску употребу – активна": "Wheelchair for indoor and outdoor use - active",
+  "Тоалетна колица": "Toilet wheelchair",
+  "Инвалидска колица за собну и вањску употребу са погоном на једну руку": "Wheelchair for indoor and outdoor use, one-hand drive",
+  "Активна – лака инвалидска колица": "Active - lightweight wheelchair",
+  "Електромоторна инвалидска колица са акумулатором": "Electric wheelchair with battery",
+  "Акумулатор за електромоторна инвалидска колица": "Battery for electric wheelchair",
+  "Инвалидска колица за дјецу зависну од другог лица": "Wheelchair for children dependent on another person",
+  "Инвалидска колица за дјецу за самосталну употребу": "Wheelchair for children for independent use",
+  "Инвалидска колица, прилагођена": "Wheelchair, adapted",
+  "Болеснички кревет": "Hospital bed",
+  "Антидекубитални душек за привремену употребу": "Anti-decubitus mattress for temporary use",
+  "Антидекубитални душек са компресором": "Anti-decubitus mattress with compressor",
+  "Антидекубитални јастук пуњен ваздухом": "Anti-decubitus air-filled cushion",
+  "Стакла за корекцију од ±0,5 D до ±2 D": "Correction lenses from ±0.5 D to ±2 D",
+  "Стакла за корекцију преко ±2 D до ±4 D": "Correction lenses over ±2 D to ±4 D",
+  "Стакла за корекцију од ±4 D до ±6 D": "Correction lenses from ±4 D to ±6 D",
+  "Стакла за корекцију до ±2 D/2": "Correction lenses up to ±2 D/2",
+  "Стакла за корекцију од ±2 D/2 до ±4 D/2": "Correction lenses from ±2 D/2 to ±4 D/2",
+  "Стакла за корекцију од ±4 D/2 до ±6 D/2": "Correction lenses from ±4 D/2 to ±6 D/2",
+  "Стакла за корекцију од ±2 D/4": "Correction lenses from ±2 D/4",
+  "Стакла за корекцију од ±2 D/4 до ±4 D/4": "Correction lenses from ±2 D/4 to ±4 D/4",
+  "Стакла за корекцију од ±4 D/4 до ±6 D/4": "Correction lenses from ±4 D/4 to ±6 D/4",
+  "Лентикуларна стакла ЦР 39 сфера 6-8": "Lenticular lenses CR 39 sphere 6-8",
+  "Лентикуларна стакла ЦР 39 сфера 8-10": "Lenticular lenses CR 39 sphere 8-10",
+  "Лентикуларна стакла ЦР 39 сфера 10-13": "Lenticular lenses CR 39 sphere 10-13",
+  "Лентикуларна стакла ЦР 39 сфера 8/2": "Lenticular lenses CR 39 sphere 8/2",
+  "Лентикуларна стакла ЦР 39 сфера 10/2 и више": "Lenticular lenses CR 39 sphere 10/2 and above",
+  "Лентикуларна стакла ЦР 39 сфера 6/4 и више": "Lenticular lenses CR 39 sphere 6/4 and above",
+  "Систем сочива – телескопске наочаре монокуларне": "Lens system - telescopic spectacles, monocular",
+  "Систем сочива – телескопске наочаре бинокуларне": "Lens system - telescopic spectacles, binocular",
+  "Призма стакла за наочаре": "Prism lenses for spectacles",
+  "Наочаре са тамним стаклима": "Spectacles with dark lenses",
+  "Дјечији оквир за наочаре – пластични": "Children's spectacle frame - plastic",
+  "Оквир за наочаре – пластични за одрасле": "Spectacle frame - plastic, for adults",
+  "Тамне наочаре са бочним штитницима": "Dark spectacles with side shields",
+  "Контактна сочива – полутврда": "Contact lenses - semi-rigid",
+  "Полутврда торична контактна сочива": "Semi-rigid toric contact lenses",
+  "Контактна сочива – мека": "Contact lenses - soft",
+  "Мека торична контактна сочива": "Soft toric contact lenses",
+  "Слушни апарат за дјецу": "Hearing aid for children",
+  "Слушни апарат за одрасле": "Hearing aid for adults",
+  "Олива за слушни апарат": "Earmould for hearing aid",
+  "Апарат за омогућавање гласа и говора (електроларинкс)": "Device for enabling voice and speech (electrolarynx)",
+  "Покретне протезе – тоталне од акрилата": "Removable dentures - complete, of acrylic",
+  "Активни покретни ортодонтски апарат без завртња": "Active removable orthodontic appliance without screw",
+  "Активни покретни ортодонтски апарат са једним завртњем": "Active removable orthodontic appliance with one screw",
+  "Активни покретни ортодонтски апарат са два завртња": "Active removable orthodontic appliance with two screws",
+  "Активни покретни ортодонтски апарат са три завртња": "Active removable orthodontic appliance with three screws",
+  "Функционални ортодонтски апарат – моноблок": "Functional orthodontic appliance - monobloc",
+  "Подвез браде": "Chin strap",
+  "Покретни чувар простора": "Removable space maintainer",
+  "Функционални апарат скелетирани (типа груде, Karwetzky, Simon, еластични и остали из исте групе)": "Functional appliance, skeletonized (Gruber type, Karwetzky, Simon, elastic and others of the same group)",
+  "Стимулатор": "Stimulator",
+  "Маска по Делеру": "Delaire mask",
+  "Денталне надокнаде код урођених и стечених аномалија орофацијалног система": "Dental restorations for congenital and acquired anomalies of the orofacial system",
+  "Фиксни ортодонски апарат": "Fixed orthodontic appliance",
+  "Сплинтови за безубе вилице": "Splints for edentulous jaws",
+  "Оптуратор плоча без зуба": "Obturator plate without teeth",
+  "Протеза са оптуратором": "Prosthesis with obturator",
+  "Брајева писаћа машина": "Braille typewriter",
+  "Рачунар опремљен говорним софтвером": "Computer equipped with speech software",
+  "Репродуктор": "Speaker (playback device)",
+  "Апарат за мјерење притиска за слијепа лица": "Blood pressure measuring device for blind persons",
+  "Бијели штап за слијепа лица": "White cane for blind persons",
+  "Кеса за колостому, дводијелна": "Colostomy bag, two-piece",
+  "Кеса за илеостому са уграђеном диск подлогом, једнодијелна": "Ileostomy bag with integrated disc base plate, one-piece",
+  "Кеса за илеостому, дводијелна": "Ileostomy bag, two-piece",
+  "Кеса за колостому са уграђеном диск подлогом, једнодијелна": "Colostomy bag with integrated disc base plate, one-piece",
+  "Каиш за стому": "Ostomy belt strap",
+  "Појас за стому": "Ostomy belt",
+  "Диск подлога": "Disc base plate",
+  "Конвексна диск подлога": "Convex disc base plate",
+  "Паста за његу стоме и попуњавање неравнина у подручју стоме": "Paste for stoma care and filling uneven areas around the stoma",
+  "Кеса за урин": "Urine bag",
+  "Кеса за уростому, дводијелна": "Urostomy bag, two-piece",
+  "Кеса за уростому са уграђеном диск подлогом, једнодијелна": "Urostomy bag with integrated disc base plate, one-piece",
+  "Уринарни кондом": "Urinary condom",
+  "Силиконски уринарни кондом": "Silicone urinary condom",
+  "Уринарни катетер, стални": "Urinary catheter, indwelling",
+  "Уринарни катетер за једнократну употребу": "Urinary catheter, single-use",
+  "Пелене за одрасле": "Diapers for adults",
+  "Пелене за дјецу": "Diapers for children",
+  "Инхалатор": "Inhaler",
+  "Инхалатор за обољеле од цистичне фиброзе": "Inhaler for persons with cystic fibrosis",
+  "Ендотрахеална канила (метална)": "Endotracheal cannula (metal)",
+  "Ендотрахеална канила (силиконска, по потреби са кафом)": "Endotracheal cannula (silicone, with cuff if needed)",
+  "Ендотрахеална канила (пластична, по потреби са кафом)": "Endotracheal cannula (plastic, with cuff if needed)",
+  "Штитник за трахеостому приликом туширања": "Tracheostomy shower protector",
+  "Филтери за трахеостому": "Tracheostomy filters",
+  "Транстрахеални катетер (назални или биназални)": "Transtracheal catheter (nasal or binasal)",
+  "Концентратор кисеоника": "Oxygen concentrator",
+  "Апарат за одређивање глукозе у крви": "Blood glucose measuring device",
+  "Катетер за инсулинску пумпу": "Catheter for insulin pump",
+  "Резервоар за инсулин": "Insulin reservoir",
+  "Батерија": "Battery",
+  "Дијагностичке траке за мјерење глукозе у крви": "Diagnostic strips for measuring blood glucose",
+  "Ланцета": "Lancet",
+  "Траке за мјерење кетона и глукозе у урину": "Strips for measuring ketones and glucose in urine",
+  "Апликатор за инјицирање инсулина": "Applicator for insulin injection",
+  "Инсулинске игле за једнократну употребу уз пен бризгалицу": "Single-use insulin needles for pen injector",
+  "Сензор за очитавање континуираног мјерења нивоа глукозе у крви током 7 дана": "Sensor for continuous blood glucose monitoring over 7 days",
+  "Сензор за очитавање континуираног мјерења нивоа глукозе у крви током 14 дана": "Sensor for continuous blood glucose monitoring over 14 days",
+  "Протеза за груди (дојку)": "Breast prosthesis",
+  "Специјални грудњак за протезу дојке": "Special bra for breast prosthesis",
+  "Естетска корекција губитка косе (власуља)": "Aesthetic correction of hair loss (wig)",
+  "Појас за килу ингвинални, једнострани": "Inguinal hernia belt, unilateral",
+  "Појас за килу ингвинални, обострани": "Inguinal hernia belt, bilateral",
+  "Појас за килу, једнострани, феморални са суспензоријумом": "Hernia belt, unilateral, femoral, with suspensory",
+  "Појас за килу, обострани, феморални са суспензоријумом": "Hernia belt, bilateral, femoral, with suspensory",
+  "Еластично-компресивни терапијски рукав са рукавицом": "Elastic compression therapeutic sleeve with glove",
+  "Еластично-компресивна, градуисана терапијска чарапа за постојећи ulcus cruris": "Elastic compression graduated therapeutic stocking for existing ulcus cruris",
+  "Еластично-компресивна чарапа": "Elastic compression stocking",
+  "Сет медицинских средстава за обољеле од булозне епидермолизе": "Set of medical devices for persons with epidermolysis bullosa"
+ },
+ "proposers": {
+  "Прво прописивање – стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагала; Свако сљедеће прописивање – специјалиста физикалне медицине и рехабилитације, специјалиста ортопед": "health worker: first prescription: expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove); each following prescription: specialist in physical medicine and rehabilitation or orthopaedic specialist (specijalista fizikalne medicine i rehabilitacije, specijalista ortoped)",
+  "Прво прописивање – Стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагала; Свако сљедеће прописивање – специјалиста физикалне медицине и рехабилитације, специјалиста ортопед": "health worker: first prescription: expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove); each following prescription: specialist in physical medicine and rehabilitation or orthopaedic specialist (specijalista fizikalne medicine i rehabilitacije, specijalista ortoped)",
+  "Прво прописивање – стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагалa; Свако сљедеће прописивање – специјалиста физикалне медицине и рехабилитације, специјалиста ортопед": "health worker: first prescription: expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove); each following prescription: specialist in physical medicine and rehabilitation or orthopaedic specialist (specijalista fizikalne medicine i rehabilitacije, specijalista ortoped)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста ортопед": "health worker (doctor specialist: specialist in physical medicine and rehabilitation or orthopaedic specialist; specijalista fizikalne medicine i rehabilitacije, specijalista ortoped)",
+  "Стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагала": "health worker (expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove))",
+  "Прописивање – стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагала; специјалиста физикалне медицине и рехабилитације, специјалиста ортопед": "health worker (prescription: expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove); specialist in physical medicine and rehabilitation or orthopaedic specialist; specijalista fizikalne medicine i rehabilitacije, specijalista ortoped)",
+  "Специјалиста физикалне медицине и рехабилитације": "health worker (doctor specialist: specialist in physical medicine and rehabilitation; specijalista fizikalne medicine i rehabilitacije)",
+  "Прво прописивање – стручни тим уговорне здравствене установе оспособљене за израду и апликацију ортопедских помагала; Свако сљедеће прописивање – специјалиста физикалне медицине и рехабилитације": "health worker: first prescription: expert team of a contracted health care institution qualified to make and fit orthopaedic aids (stručni tim ugovorne zdravstvene ustanove); each following prescription: specialist in physical medicine and rehabilitation (specijalista fizikalne medicine i rehabilitacije)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста неуролог": "health worker (doctor specialist: specialist in physical medicine and rehabilitation or neurologist; specijalista fizikalne medicine i rehabilitacije, specijalista neurolog)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста ортопед, специјалиста педијатар": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, orthopaedic specialist or paediatrician; specijalista fizikalne medicine i rehabilitacije, ortoped, pedijatar)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста ортопед, специјалиста дјечије хирургије": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, orthopaedic specialist or paediatric surgeon; specijalista fizikalne medicine i rehabilitacije, ortoped, dječije hirurgije)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста ортопед, специјалиста неуролог": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, orthopaedic specialist or neurologist; specijalista fizikalne medicine i rehabilitacije, ortoped, neurolog)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста неуролог, дјечији неуролог": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, neurologist or paediatric neurologist; specijalista fizikalne medicine i rehabilitacije, neurolog, dječiji neurolog)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста ортопед, специјалиста неуролог, специјалиста неурохирург": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, orthopaedic specialist, neurologist or neurosurgeon; specijalista fizikalne medicine i rehabilitacije, ortoped, neurolog, neurohirurg)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста пластичне хирургије": "health worker (doctor specialist: specialist in physical medicine and rehabilitation or plastic surgeon; specijalista fizikalne medicine i rehabilitacije, specijalista plastične hirurgije)",
+  "Специјалиста офталмолог": "health worker (doctor specialist: ophthalmologist; specijalista oftalmolog)",
+  "Специјалиста оториноларинголог": "health worker (doctor specialist: otorhinolaryngologist; specijalista otorinolaringolog)",
+  "Специјалиста оторино- ларинголог": "health worker (doctor specialist: otorhinolaryngologist; specijalista otorinolaringolog)",
+  "Доктор стоматологије, Специјалиста протетике": "health worker (doctor of dentistry or specialist in prosthodontics; doktor stomatologije, specijalista protetike)",
+  "Специјалиста ортодонт": "health worker (specialist orthodontist; specijalista ortodont)",
+  "Специјалиста оралне хирургије, специјалиста ортодонт, специјалиста максилофацијалне хирургије": "health worker (specialist in oral surgery, orthodontist or specialist in maxillofacial surgery; specijalista oralne hirurgije, specijalista ortodont, specijalista maksilofacijalne hirurgije)",
+  "Конзилијум специјалиста пластичне и реконструктивне хирургије, педијатрије, оториноларингологије, максилофацијалне хирургије и ортодонције.": "medical board (konzilijum) of specialists in plastic and reconstructive surgery, paediatrics, otorhinolaryngology, maxillofacial surgery and orthodontics",
+  "Специјалиста максило- фацијалне хирургије": "health worker (specialist in maxillofacial surgery; specijalista maksilofacijalne hirurgije)",
+  "Специјалиста протетике": "health worker (specialist in prosthodontics; specijalista protetike)",
+  "Специјалиста офталмолог и специјалиста кардиолог/дјечији кардиолог": "health worker (doctor specialist: ophthalmologist and cardiologist or paediatric cardiologist; specijalista oftalmolog i specijalista kardiolog/dječiji kardiolog)",
+  "Специјалиста хирург, специјалиста дјечји хирург": "health worker (doctor specialist: surgeon or paediatric surgeon; specijalista hirurg, specijalista dječji hirurg)",
+  "Специјалиста хирург, специјалиста дјечји хирург, специјалиста уролог": "health worker (doctor specialist: surgeon, paediatric surgeon or urologist; specijalista hirurg, dječji hirurg, urolog)",
+  "Специјалиста уролог, специјалиста дјечји хирург": "health worker (doctor specialist: urologist or paediatric surgeon; specijalista urolog, specijalista dječji hirurg)",
+  "Специјалиста уролог, специјалиста дјечји хирург, специјалиста дерматолог": "health worker (doctor specialist: urologist, paediatric surgeon or dermatologist; specijalista urolog, dječji hirurg, dermatolog)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста уролог, специјалиста неуролог": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, urologist or neurologist; specijalista fizikalne medicine i rehabilitacije, urolog, neurolog)",
+  "Специјалиста физикалне медицине и рехабилитације, специјалиста уролог, специјалиста неуролог, специјалиста неуропедијатар, специјалиста дјечји неуролог": "health worker (doctor specialist: specialist in physical medicine and rehabilitation, urologist, neurologist, neuropaediatrician or paediatric neurologist; specijalista fizikalne medicine i rehabilitacije, urolog, neurolog, neuropedijatar, dječji neurolog)",
+  "Специјалиста пулмолог, специјалиста педијатар": "health worker (doctor specialist: pulmonologist or paediatrician; specijalista pulmolog, specijalista pedijatar)",
+  "Специјалиста пулмолог, специјалиста пнеумофтизиолог, специјалиста педијатар пулмолог": "health worker (doctor specialist: pulmonologist, pneumophthisiologist or paediatric pulmonologist; specijalista pulmolog, pneumoftiziolog, pedijatar pulmolog)",
+  "Специјалиста оториноларинголог – супспецијалиста ларинголог или супспецијалиста хирургије главе и врата, супспецијалиста интензивне медицине, специјалиста педијатрије са искуством лијечења пацијената у јединицама педијатријске интензивне његе": "health worker (doctor specialist: otorhinolaryngologist with a subspecialty in laryngology or head and neck surgery, subspecialist in intensive care medicine, or paediatrician experienced in treating patients in paediatric intensive care units)",
+  "Специјалиста оториноларинголог, специјалиста максилофацијалне хирургије": "health worker (doctor specialist: otorhinolaryngologist or specialist in maxillofacial surgery; specijalista otorinolaringolog, specijalista maksilofacijalne hirurgije)",
+  "Конзилијум пулмолога здравствене установе терцијарног нивоа здравствене заштите или три љекара специјалиста из референтних здравствених установа секундарног нивоа здравствене заштите": "medical board (konzilijum) of pulmonologists of a tertiary-level health care institution, or three specialist doctors of reference secondary-level health care institutions",
+  "Интерниста ендокринолог, педијатар ендокринолог": "health worker (doctor specialist: internist endocrinologist or paediatric endocrinologist; internista endokrinolog, pedijatar endokrinolog)",
+  "Интерниста ендокринолог, педијатар ендокринолог, интерниста дијабетолог": "health worker (doctor specialist: internist endocrinologist, paediatric endocrinologist or internist diabetologist; internista endokrinolog, pedijatar endokrinolog, internista dijabetolog)",
+  "1) Интерниста ендокринолог, педијатар ендокринолог или ендокринолог; 2) Интерниста ендокринолог, педијатар ендокринолог, ендокринолог или интерниста дијабетолог": "health worker (doctor specialist: (1) internist endocrinologist, paediatric endocrinologist or endocrinologist; (2) internist endocrinologist, paediatric endocrinologist, endocrinologist or internist diabetologist)",
+  "Специјалиста педијатар ендокринолог": "health worker (doctor specialist: paediatric endocrinologist; specijalista pedijatar endokrinolog)",
+  "Интерниста онколог, специјалиста хирург": "health worker (doctor specialist: internist oncologist or surgeon; internista onkolog, specijalista hirurg)",
+  "Интерниста онколог, дерматовенеролог, хематолог": "health worker (doctor specialist: internist oncologist, dermatovenereologist or haematologist; internista onkolog, dermatovenerolog, hematolog)",
+  "Специјалиста хирург": "health worker (doctor specialist: surgeon; specijalista hirurg)",
+  "Специјалиста физикалне медицине и рехабилитације – ангиолог или специјалиста васкуларне хирургије": "health worker (doctor specialist: specialist in physical medicine and rehabilitation (angiologist) or specialist in vascular surgery; specijalista fizikalne medicine i rehabilitacije – angiolog, specijalista vaskularne hirurgije)",
+  "Доктор медицине специјалиста дерматовенеролог": "health worker (doctor of medicine, specialist dermatovenereologist; doktor medicine specijalista dermatovenerolog)"
+ },
+ "durations": {
+  "Узраста до 18 година – 10 мјесеци Преко 18 година – 24 мјесецa": {
+   "en": "up to 18 years of age: 10 months; over 18: 24 months",
+   "values": {
+    "duration_months_age_under_18": 10,
+    "duration_months_age_over_18": 24
+   }
+  },
+  "Узраста до 18 година – 10 мјесеци Преко 18 година – 36 мјесеци": {
+   "en": "up to 18 years of age: 10 months; over 18: 36 months",
+   "values": {
+    "duration_months_age_under_18": 10,
+    "duration_months_age_over_18": 36
+   }
+  },
+  "Jедном у року трајања протезе": {
+   "en": "once during the duration of the prosthesis",
+   "values": {
+    "count_per_duration_of_prosthesis": 1
+   }
+  },
+  "Узраста до навршених 18 година – 10 мјесеци Преко 18 година – 36 мјесеци": {
+   "en": "up to 18 full years of age: 10 months; over 18: 36 months",
+   "values": {
+    "duration_months_age_under_18": 10,
+    "duration_months_age_over_18": 36
+   }
+  },
+  "12 комада годишње": {
+   "en": "12 pieces a year",
+   "values": {
+    "count_per_year": 12
+   }
+  },
+  "6 комада годишње": {
+   "en": "6 pieces a year",
+   "values": {
+    "count_per_year": 6
+   }
+  },
+  "36 мјесеци": {
+   "en": "36 months",
+   "values": {
+    "duration_months": 36
+   }
+  },
+  "12 мјесеци": {
+   "en": "12 months",
+   "values": {
+    "duration_months": 12
+   }
+  },
+  "Узраста до 18 година – 10 мјесеци Од 18 година до 65 година – 36 мјесеци Преко 65 година – 60 мјесеци": {
+   "en": "up to 18 years of age: 10 months; from 18 to 65: 36 months; over 65: 60 months",
+   "values": {
+    "duration_months_age_under_18": 10,
+    "duration_months_age_18_to_65": 36,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "Узраста до 18 година – 10 мјесеци Од 18 до 65 година – 36 мјесеци": {
+   "en": "up to 18 years of age: 10 months; from 18 to 65: 36 months",
+   "values": {
+    "duration_months_age_under_18": 10,
+    "duration_months_age_18_to_65": 36
+   }
+  },
+  "Узраста до 18 година – 12 мјесеци Од 18 година – 36 мјесеци": {
+   "en": "up to 18 years of age: 12 months; from 18: 36 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_from_18": 36
+   }
+  },
+  "Узраста до 18 година – 18 мјесеци Од 18 до 65 година – 36 мјесеци Преко 65 година – 60 мјесеци": {
+   "en": "up to 18 years of age: 18 months; from 18 to 65: 36 months; over 65: 60 months",
+   "values": {
+    "duration_months_age_under_18": 18,
+    "duration_months_age_18_to_65": 36,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "Узраста до 18 година – 18 мјесеци Преко 18 година – 48 мјесеци": {
+   "en": "up to 18 years of age: 18 months; over 18: 48 months",
+   "values": {
+    "duration_months_age_under_18": 18,
+    "duration_months_age_over_18": 48
+   }
+  },
+  "Узраста до 18 година – 12 мјесеци": {
+   "en": "up to 18 years of age: 12 months",
+   "values": {
+    "duration_months_age_under_18": 12
+   }
+  },
+  "Узраста до 18 година – 10 мјесеци": {
+   "en": "up to 18 years of age: 10 months",
+   "values": {
+    "duration_months_age_under_18": 10
+   }
+  },
+  "Узраста до 18 година – 6 мјесеци": {
+   "en": "up to 18 years of age: 6 months",
+   "values": {
+    "duration_months_age_under_18": 6
+   }
+  },
+  "Узраста до 18 година – 12 мјесеци Преко 18 година – 36 мјесеци": {
+   "en": "up to 18 years of age: 12 months; over 18: 36 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_over_18": 36
+   }
+  },
+  "Узраста до 18 година – 12 мјесеци Од 18 до 65 година – 36 мјесеци Преко 65 година – 60 мјесеци": {
+   "en": "up to 18 years of age: 12 months; from 18 to 65: 36 months; over 65: 60 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_65": 36,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "До 18 година – 12 мјесеци Од 18 до 65 година – 48 мјесеци Преко 65 година – 60 мјесеци": {
+   "en": "up to 18 years: 12 months; from 18 to 65: 48 months; over 65: 60 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_65": 48,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "До 18 година – 12 мјесеци Од 18 до 65 година – 36 мјесеци Преко 65 година – 60 мјесеци (Осим ортопедских ципела, чији рок је утврђен према шифри помагала)": {
+   "en": "up to 18 years: 12 months; from 18 to 65: 36 months; over 65: 60 months (except orthopaedic shoes, whose duration is fixed by the device code)",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_65": 36,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "До 18 година – 12 мјесеци Од 18 до 65 година – 36 мјесеци Преко 65 година – 60 мјесеци": {
+   "en": "up to 18 years: 12 months; from 18 to 65: 36 months; over 65: 60 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_65": 36,
+    "duration_months_age_over_65": 60
+   }
+  },
+  "До 18 година – 12 мјесеци Преко 18 година – 36 мјесеци": {
+   "en": "up to 18 years: 12 months; over 18: 36 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_over_18": 36
+   }
+  },
+  "3 мјесеца": {
+   "en": "3 months",
+   "values": {
+    "duration_months": 3
+   }
+  },
+  "12 мјесеци (Осим ортопедских ципела које се мијењају на 6 мјесеци)": {
+   "en": "12 months (except orthopaedic shoes, which are replaced every 6 months)",
+   "values": {
+    "duration_months": 12,
+    "duration_months_orthopaedic_shoes": 6
+   }
+  },
+  "За дјецу до 8 година – 6 мјесеци За дјецу од 8 до 15 година – 8 мјесеци За дјецу од 15 до 18 година – 12 мјесеци": {
+   "en": "children up to 8 years: 6 months; children from 8 to 15: 8 months; children from 15 to 18: 12 months",
+   "values": {
+    "duration_months_age_under_8": 6,
+    "duration_months_age_8_to_15": 8,
+    "duration_months_age_15_to_18": 12
+   }
+  },
+  "За дјецу узраста до 8 година – 6 мјесеци За дјецу од 8 до 15 година – 8 мјесеци За дјецу од 15 до 18 година – 12 мјесеци": {
+   "en": "children aged up to 8 years: 6 months; children from 8 to 15: 8 months; children from 15 to 18: 12 months",
+   "values": {
+    "duration_months_age_under_8": 6,
+    "duration_months_age_8_to_15": 8,
+    "duration_months_age_15_to_18": 12
+   }
+  },
+  "Узраста од 18 година – 12 мјесеци": {
+   "en": "from 18 years of age: 12 months",
+   "values": {
+    "duration_months_age_from_18": 12
+   }
+  },
+  "Узраста oд 18 година – 12 мјесеци": {
+   "en": "from 18 years of age: 12 months",
+   "values": {
+    "duration_months_age_from_18": 12
+   }
+  },
+  "Узраста до 8 година – 6 мјесеци Од 8 до 15 година – 8 мјесеци Од 15 до 18 година – 10 мјесеци": {
+   "en": "up to 8 years of age: 6 months; from 8 to 15: 8 months; from 15 to 18: 10 months",
+   "values": {
+    "duration_months_age_under_8": 6,
+    "duration_months_age_8_to_15": 8,
+    "duration_months_age_15_to_18": 10
+   }
+  },
+  "Од 3 до 8 година – 6 мјесеци Од 8 до 15 година – 8 мјесеци Од 15 до 18 година – 10 мјесеци": {
+   "en": "from 3 to 8 years: 6 months; from 8 to 15: 8 months; from 15 to 18: 10 months",
+   "values": {
+    "duration_months_age_3_to_8": 6,
+    "duration_months_age_8_to_15": 8,
+    "duration_months_age_15_to_18": 10
+   }
+  },
+  "До 8 година – 6 мјесеци Од 8 до 15 година – 8 мјесеци Од 15 до 18 година – 10 мјесеци Преко 18 година – 12 мјесеци": {
+   "en": "up to 8 years: 6 months; from 8 to 15: 8 months; from 15 to 18: 10 months; over 18: 12 months",
+   "values": {
+    "duration_months_age_under_8": 6,
+    "duration_months_age_8_to_15": 8,
+    "duration_months_age_15_to_18": 10,
+    "duration_months_age_over_18": 12
+   }
+  },
+  "До 18 година – 24 мјесеца; Преко 18 година – 60 мјесеци Један пар": {
+   "en": "up to 18 years: 24 months; over 18: 60 months; one pair",
+   "values": {
+    "duration_months_age_under_18": 24,
+    "duration_months_age_over_18": 60,
+    "count": 1
+   }
+  },
+  "96 мјесеци": {
+   "en": "96 months",
+   "values": {
+    "duration_months": 96
+   }
+  },
+  "До 18 година – 36 мјесеци Преко 18 година – 96 мјесеци": {
+   "en": "up to 18 years: 36 months; over 18: 96 months",
+   "values": {
+    "duration_months_age_under_18": 36,
+    "duration_months_age_over_18": 96
+   }
+  },
+  "До 18 година – 24 мјесеца Преко 18 година – 120 мјесеци": {
+   "en": "up to 18 years: 24 months; over 18: 120 months",
+   "values": {
+    "duration_months_age_under_18": 24,
+    "duration_months_age_over_18": 120
+   }
+  },
+  "60 мјесеци": {
+   "en": "60 months",
+   "values": {
+    "duration_months": 60
+   }
+  },
+  "Дјеца узраста од 16 до 18 година – 36 мјесеци Од навршених 18 година – 60 мјесеци": {
+   "en": "children aged 16 to 18: 36 months; from 18 full years: 60 months",
+   "values": {
+    "duration_months_age_16_to_18": 36,
+    "duration_months_age_from_18": 60
+   }
+  },
+  "Од 16 до 18 година – 36 мјесеци Преко 18 година – 60 мјесеци": {
+   "en": "from 16 to 18 years: 36 months; over 18: 60 months",
+   "values": {
+    "duration_months_age_16_to_18": 36,
+    "duration_months_age_over_18": 60
+   }
+  },
+  "30 мјесеци/два комада": {
+   "en": "30 months / two pieces",
+   "values": {
+    "duration_months": 30,
+    "count": 2
+   }
+  },
+  "Од 2 до 7 година – 24 мјесеца; Од 7 до 18 година – 48 мјесеци.": {
+   "en": "from 2 to 7 years: 24 months; from 7 to 18: 48 months",
+   "values": {
+    "duration_months_age_2_to_7": 24,
+    "duration_months_age_7_to_18": 48
+   }
+  },
+  "Од 7 до 14 година – 24 мјесеца; Од 14 до 18 година – 48 мјесеци": {
+   "en": "from 7 to 14 years: 24 months; from 14 to 18: 48 months",
+   "values": {
+    "duration_months_age_7_to_14": 24,
+    "duration_months_age_14_to_18": 48
+   }
+  },
+  "Од 2 до 7 година – 24 мјесеца; Од 7 до 18 година – 48 мјесеци; Преко 18 година - 60 мјесеци": {
+   "en": "from 2 to 7 years: 24 months; from 7 to 18: 48 months; over 18: 60 months",
+   "values": {
+    "duration_months_age_2_to_7": 24,
+    "duration_months_age_7_to_18": 48,
+    "duration_months_age_over_18": 60
+   }
+  },
+  "Узраста од 15 година – 120 мјесеци": {
+   "en": "from 15 years of age: 120 months",
+   "values": {
+    "duration_months_age_from_15": 120
+   }
+  },
+  "24 мјесеца": {
+   "en": "24 months",
+   "values": {
+    "duration_months": 24
+   }
+  },
+  "Осигураном лицу до навршене 18 и од 18 до навршене 26 године, а које је на редовном школовању на период од 12 мјесеци, осим у случају промјене диоптрије од 0.5 код осигураног лица до навршене 18 године и 1.0 код осигураног лица од 18 до навршене 26 године, које је на редовном школовању и прије истека рока.": {
+   "en": "insured persons up to 18 full years and from 18 to 26 full years in regular schooling: for 12 months, except where the dioptre changes by 0.5 (under 18) or 1.0 (from 18 to 26, in regular schooling), also before the period expires",
+   "values": {
+    "duration_months": 12,
+    "age_years_max": 26,
+    "dioptre_change_under_18": 0.5,
+    "dioptre_change_18_to_26": 1.0
+   }
+  },
+  "Осигураном лицу до навршене 18 и од 18 до навршене 26 године, које је на редовном школовању на период од 12 мјесеци, осим у случају промјене диоптрије од 0.5 код осигураног лица до навршене 18 године и 1.0 код осигураног лица од 18 до навршене 26 године, које је на редовном школовању и прије истека рока.": {
+   "en": "insured persons up to 18 full years and from 18 to 26 full years in regular schooling: for 12 months, except where the dioptre changes by 0.5 (under 18) or 1.0 (from 18 to 26, in regular schooling), also before the period expires",
+   "values": {
+    "duration_months": 12,
+    "age_years_max": 26,
+    "dioptre_change_under_18": 0.5,
+    "dioptre_change_18_to_26": 1.0
+   }
+  },
+  "Осигураном лицу до навршене 18 и од 18 до навршене 26 године живота које је на редовном школовању на период од 12 мјесеци, осим у случају промјене диоптрије од 0.5 код осигураног лица до навршене 18 године живота и 1.0 код осигураног лица од 18 до навршене 26 године живота које је на редовном школовању и прије истека рока.": {
+   "en": "insured persons up to 18 full years and from 18 to 26 full years in regular schooling: for 12 months, except where the dioptre changes by 0.5 (under 18) or 1.0 (from 18 to 26, in regular schooling), also before the period expires",
+   "values": {
+    "duration_months": 12,
+    "age_years_max": 26,
+    "dioptre_change_under_18": 0.5,
+    "dioptre_change_18_to_26": 1.0
+   }
+  },
+  "Осигураном лицу до навршене 18 и од 18 до навршене 26 године које је на редовном школовању на период од 12 мјесеци, осим у случају промјене диоптрије од 0.5 код осигураног лица до навршене 18 године и 1.0 код осигураног лица од 18 до навршене 26 године, које је на редовном школовању и прије истека рока.": {
+   "en": "insured persons up to 18 full years and from 18 to 26 full years in regular schooling: for 12 months, except where the dioptre changes by 0.5 (under 18) or 1.0 (from 18 to 26, in regular schooling), also before the period expires",
+   "values": {
+    "duration_months": 12,
+    "age_years_max": 26,
+    "dioptre_change_under_18": 0.5,
+    "dioptre_change_18_to_26": 1.0
+   }
+  },
+  "Осигурана лица до навршених 18 година живота на период од 12 мјесеци, свака промјена диоптрије од 0.5 и прије истека рока трајања Осигурана лица од 18 до навршених 26 година живота који су на редовном школовању на период од 12 мјесеци, свака промјена диоптрије од 1.0 и више, и прије истека рока трајања.": {
+   "en": "insured persons up to 18 full years: for 12 months, and at every change of dioptre of 0.5 also before the period expires; insured persons from 18 to 26 full years in regular schooling: for 12 months, and at every change of dioptre of 1.0 or more also before the period expires",
+   "values": {
+    "duration_months": 12,
+    "age_years_max": 26,
+    "dioptre_change_under_18": 0.5,
+    "dioptre_change_18_to_26": 1.0
+   }
+  },
+  "Свака промјена диоптрије по мишљењу доктора специјалисте офталмолога.": {
+   "en": "at every change of dioptre, in the opinion of a specialist ophthalmologist",
+   "values": {}
+  },
+  "До навршених 7 година – 12 мјесеци; Од 7 до навршених 18 година – 24 мјесеца": {
+   "en": "up to 7 full years: 12 months; from 7 to 18 full years: 24 months",
+   "values": {
+    "duration_months_age_under_7": 12,
+    "duration_months_age_7_to_18": 24
+   }
+  },
+  "До навршених 18 година – 24 мјесеца": {
+   "en": "up to 18 full years: 24 months",
+   "values": {
+    "duration_months_age_under_18": 24
+   }
+  },
+  "Осигураном лицу од 18 до навршених 26 година, које је на редовном школовању на период 60 мјесеци.": {
+   "en": "insured persons from 18 to 26 full years in regular schooling: for 60 months",
+   "values": {
+    "duration_months": 60,
+    "age_years_min": 18,
+    "age_years_max": 26
+   }
+  },
+  "До навршених 18 година – 12 мјесеци; Преко 18 година – 60 мјесеци": {
+   "en": "up to 18 full years: 12 months; over 18: 60 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_over_18": 60
+   }
+  },
+  "До навршених 18 година – 12 мјесеци; Oд 18 до навршених 26 година, лицима која су на редовном школовању – 24 мјесеца": {
+   "en": "up to 18 full years: 12 months; from 18 to 26 full years, persons in regular schooling: 24 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_26": 24
+   }
+  },
+  "До навршених 18 година – 12 мјесеци; Од 18 до навршених 26 година, лицима која су на редовном школовању – 24 мјесеца": {
+   "en": "up to 18 full years: 12 months; from 18 to 26 full years, persons in regular schooling: 24 months",
+   "values": {
+    "duration_months_age_under_18": 12,
+    "duration_months_age_18_to_26": 24
+   }
+  },
+  "Узраста до навршених 7 година – 24 мјесеца; Од 7 до навршених 18 година – 36 мјесеци": {
+   "en": "up to 7 full years: 24 months; from 7 to 18 full years: 36 months",
+   "values": {
+    "duration_months_age_under_7": 24,
+    "duration_months_age_7_to_18": 36
+   }
+  },
+  "Од 18 до навршених 26 година – 60 мјесеци; Од 26 до навршених 65 година – 84 мјесеца": {
+   "en": "from 18 to 26 full years: 60 months; from 26 to 65 full years: 84 months",
+   "values": {
+    "duration_months_age_18_to_26": 60,
+    "duration_months_age_26_to_65": 84
+   }
+  },
+  "До навршених 18 година – 24 мјесеца; Од 18 година – 60 мјесеци": {
+   "en": "up to 18 full years: 24 months; from 18: 60 months",
+   "values": {
+    "duration_months_age_under_18": 24,
+    "duration_months_age_from_18": 60
+   }
+  },
+  "120 мјесеци": {
+   "en": "120 months",
+   "values": {
+    "duration_months": 120
+   }
+  },
+  "Трајно": {
+   "en": "permanent",
+   "values": {}
+  },
+  "Према мишљењу доктора специјалисте ортодонта.": {
+   "en": "in the opinion of a specialist orthodontist",
+   "values": {}
+  },
+  "Према мишљењу доктора специјалисте ортодонта, максилофацијалног и оралног хирурга.": {
+   "en": "in the opinion of a specialist orthodontist, maxillofacial and oral surgeon",
+   "values": {}
+  },
+  "Према процјени конзилијума.": {
+   "en": "as the medical board (konzilijum) assesses",
+   "values": {}
+  },
+  "Једнократно": {
+   "en": "once",
+   "values": {
+    "count": 1
+   }
+  },
+  "Једнократно.": {
+   "en": "once",
+   "values": {
+    "count": 1
+   }
+  },
+  "1 година": {
+   "en": "1 year",
+   "values": {
+    "duration_years": 1
+   }
+  },
+  "180 мјесеци": {
+   "en": "180 months",
+   "values": {
+    "duration_months": 180
+   }
+  },
+  "84 мјесеца": {
+   "en": "84 months",
+   "values": {
+    "duration_months": 84
+   }
+  },
+  "1 комад дневно (налог се може издати за: мјесечне, двомјесечне или тромјесечне потребе)": {
+   "en": "1 piece a day (the order may be issued for one-, two- or three-month needs)",
+   "values": {
+    "count_per_day": 1,
+    "order_period_months_max": 3
+   }
+  },
+  "20 комада мјесечно (налог се може издати за: мјесечне, двомјесечне или тромјесечне потребе)": {
+   "en": "20 pieces a month (the order may be issued for one-, two- or three-month needs)",
+   "values": {
+    "count_per_month": 20,
+    "order_period_months_max": 3
+   }
+  },
+  "1 комад годишње": {
+   "en": "1 piece a year",
+   "values": {
+    "count_per_year": 1
+   }
+  },
+  "10 комада мјесечно (налог се може издати за: мјесечне, двомјесечне или тромјесечне потребе)": {
+   "en": "10 pieces a month (the order may be issued for one-, two- or three-month needs)",
+   "values": {
+    "count_per_month": 10,
+    "order_period_months_max": 3
+   }
+  },
+  "1 кутија 6 мјесеци": {
+   "en": "1 box per 6 months",
+   "values": {
+    "count": 1,
+    "period_months": 6
+   }
+  },
+  "2 комада мјесечно (налог се може издати за: мјесечне, двомјесечне или тромјесечне потребе)": {
+   "en": "2 pieces a month (the order may be issued for one-, two- or three-month needs)",
+   "values": {
+    "count_per_month": 2,
+    "order_period_months_max": 3
+   }
+  },
+  "80 комада мјесечно (налог се издаје за тромјесечне потребе)": {
+   "en": "80 pieces a month (the order is issued for three-month needs)",
+   "values": {
+    "count_per_month": 80,
+    "order_period_months": 3
+   }
+  },
+  "Дјеца узраста до 18 година – 60 мјесеци": {
+   "en": "children up to 18 years: 60 months",
+   "values": {
+    "duration_months_age_under_18": 60
+   }
+  },
+  "По процјени доктора специјалисте оториноларингологије.": {
+   "en": "as a specialist otorhinolaryngologist assesses",
+   "values": {}
+  },
+  "По процјени доктора специјалисте који је предложио прво прописивање.": {
+   "en": "as the specialist who proposed the first prescription assesses",
+   "values": {}
+  },
+  "15 комада мјесечно": {
+   "en": "15 pieces a month",
+   "values": {
+    "count_per_month": 15
+   }
+  },
+  "1 комад 6 мјесеци": {
+   "en": "1 piece per 6 months",
+   "values": {
+    "count": 1,
+    "period_months": 6
+   }
+  },
+  "5 година": {
+   "en": "5 years",
+   "values": {
+    "duration_years": 5
+   }
+  },
+  "10 катетера мјесечно (налог се издаје за шестомјесечне потребе)": {
+   "en": "10 catheters a month (the order is issued for six-month needs)",
+   "values": {
+    "count_per_month": 10,
+    "order_period_months": 6
+   }
+  },
+  "10 резервоара мјесечно (налог се издаје за шестомјесечне потребе)": {
+   "en": "10 reservoirs a month (the order is issued for six-month needs)",
+   "values": {
+    "count_per_month": 10,
+    "order_period_months": 6
+   }
+  },
+  "8 батерија на годишњем нивоу": {
+   "en": "8 batteries a year",
+   "values": {
+    "count_per_year": 8
+   }
+  },
+  "1) 1800 трака годишње (прописује се на рецепт за период до 90 дана употребе); 2) 600 трака годишње (прописује се на рецепт за период до 90 дана употребе); 3) 150 трака годишње (прописује се на рецепт); 4) 50 трака годишње (прописује се на рецепт).": {
+   "en": "(1) 1800 strips a year (prescribed on a prescription for up to 90 days of use); (2) 600 strips a year (prescribed on a prescription for up to 90 days of use); (3) 150 strips a year (on a prescription); (4) 50 strips a year (on a prescription)",
+   "values": {
+    "count_per_year_group_1": 1800,
+    "count_per_year_group_2": 600,
+    "count_per_year_group_3": 150,
+    "count_per_year_group_4": 50,
+    "prescription_period_days_max": 90
+   }
+  },
+  "1) 1200 ланцета годишње (прописује се на рецепт за период до 90 дана употребе); 2) 600 ланцета годишње (прописује се на рецепт за период до 90 дана употребе); 3) 150 ланцета годишње (прописује се на рецепт); 4) 50 ланцета годишње (прописује се на рецепт).": {
+   "en": "(1) 1200 lancets a year (prescribed on a prescription for up to 90 days of use); (2) 600 lancets a year (prescribed on a prescription for up to 90 days of use); (3) 150 lancets a year (on a prescription); (4) 50 lancets a year (on a prescription)",
+   "values": {
+    "count_per_year_group_1": 1200,
+    "count_per_year_group_2": 600,
+    "count_per_year_group_3": 150,
+    "count_per_year_group_4": 50,
+    "prescription_period_days_max": 90
+   }
+  },
+  "1) 150 трака годишње (прописује се на рецепт); 2) 100 трака годишње (прописује се на рецепт); 3) 50 трака годишње (прописује се на рецепт).": {
+   "en": "(1) 150 strips a year (on a prescription); (2) 100 strips a year (on a prescription); (3) 50 strips a year (on a prescription)",
+   "values": {
+    "count_per_year_group_1": 150,
+    "count_per_year_group_2": 100,
+    "count_per_year_group_3": 50
+   }
+  },
+  "По процјени овлашћеног доктора прописује се на рецепт за период до 90 дана употребе.": {
+   "en": "as the authorised doctor assesses; prescribed on a prescription for up to 90 days of use",
+   "values": {
+    "prescription_period_days_max": 90
+   }
+  },
+  "52 комада годишње (налог се издаје за полугодишње потребе)": {
+   "en": "52 pieces a year (the order is issued for half-yearly needs)",
+   "values": {
+    "count_per_year": 52,
+    "order_period_months": 6
+   }
+  },
+  "26 комада годишње (налог се издаје за полугодишње потребе - првих 6 мјесеци 14 комада, других 6 мјесеци 12 комада)": {
+   "en": "26 pieces a year (the order is issued for half-yearly needs: 14 pieces in the first 6 months, 12 in the second)",
+   "values": {
+    "count_per_year": 26,
+    "order_period_months": 6
+   }
+  },
+  "2 комада годишње": {
+   "en": "2 pieces a year",
+   "values": {
+    "count_per_year": 2
+   }
+  },
+  "Узраста до 18 година – 8 мјесеци Преко 18 година – 60 мјесеци": {
+   "en": "up to 18 years of age: 8 months; over 18: 60 months",
+   "values": {
+    "duration_months_age_under_18": 8,
+    "duration_months_age_over_18": 60
+   }
+  },
+  "До 18 година – 8 мјесеци Преко 18 година – 60 мјесеци": {
+   "en": "up to 18 years: 8 months; over 18: 60 months",
+   "values": {
+    "duration_months_age_under_18": 8,
+    "duration_months_age_over_18": 60
+   }
+  },
+  "До 18 година – 8 мјесеци Преко 18 година – 12 мјесеци": {
+   "en": "up to 18 years: 8 months; over 18: 12 months",
+   "values": {
+    "duration_months_age_under_18": 8,
+    "duration_months_age_over_18": 12
+   }
+  },
+  "До 18 година – 8 мјесеци Преко 18 година – 12 месеци": {
+   "en": "up to 18 years: 8 months; over 18: 12 months",
+   "values": {
+    "duration_months_age_under_18": 8,
+    "duration_months_age_over_18": 12
+   }
+  },
+  "Преко 18 година – 12 мјесеци": {
+   "en": "over 18 years: 12 months",
+   "values": {
+    "duration_months_age_over_18": 12
+   }
+  },
+  "Узраста преко 18 година – 12 мјесеци 1 комад за 1 екстремитет": {
+   "en": "over 18 years of age: 12 months; 1 piece per limb",
+   "values": {
+    "duration_months_age_over_18": 12,
+    "count_per_limb": 1
+   }
+  },
+  "Преко 18 година – 12 мјесеци 1 комад за 1 екстремитет": {
+   "en": "over 18 years: 12 months; 1 piece per limb",
+   "values": {
+    "duration_months_age_over_18": 12,
+    "count_per_limb": 1
+   }
+  },
+  "1 сет мјесечно (налог се издаје за тромјесечне потребе)": {
+   "en": "1 set a month (the order is issued for three-month needs)",
+   "values": {
+    "count_per_month": 1,
+    "order_period_months": 3
+   }
+  }
+ },
+ "suppliers": {
+  "Прва апликација у здравственој установи оспособљеној за израду и апликацију ортопедских помагала; Свака сљедећа апликација код произвођача ортопедских помагала.": "first fitting: health care institution qualified to make and fit orthopaedic aids; each following fitting: producer of orthopaedic aids",
+  "Прва апликација у здравственој установи оспособљеној за израду и апликацију ортопедских помагала; Свака сљедећа апликација код произвођача ортопедских помагала": "first fitting: health care institution qualified to make and fit orthopaedic aids; each following fitting: producer of orthopaedic aids",
+  "Здравствена установа оспособљена за израду и апликацију ортопедских помагала; Произвођач ортопедских помагала.": "health care institution qualified to make and fit orthopaedic aids; producer of orthopaedic aids",
+  "Произвођач ортопедских помагала.": "producer of orthopaedic aids",
+  "Специјализована продавница; Апотека.": "specialised shop; pharmacy",
+  "Здравствена установа оспособљена за израду и апликацију ортопедских помагала; Произвођач ортопедских помагала; Специјализована продавница; Апотека.": "health care institution qualified to make and fit orthopaedic aids; producer of orthopaedic aids; specialised shop; pharmacy",
+  "Здравствена установа оспособљена за израду и апликацију ортопедских помагала.": "health care institution qualified to make and fit orthopaedic aids",
+  "Специјализована продавница; Апотека .": "specialised shop; pharmacy",
+  "Специјализована продавница.": "specialised shop",
+  "Здравствена установа оспособљена за израду и апликацију денталних медицинских средстава.": "health care institution qualified to make and fit dental medical devices",
+  "Апотека.": "pharmacy"
+ },
+ "indications": {
+  "● Дјелимична ампутација стопала по Листфранку или Шопарту; ● Урођени недостатак стопала (Q72.3); ● Стечени недостатак стопала (Y83.5, S98, Z89.4)": [
+   "Partial amputation of the foot according to Lisfranc or Chopart",
+   "Congenital absence of the foot (Q72.3)",
+   "Acquired absence of the foot (Y83.5, S98, Z89.4)"
+  ],
+  "● Ампутација по Пирогову; ● Урођени недостатак стопала (Q72.3); ● Стечени недостатак стопала (Y83.5, S98, Z89.4); - ниво активности низак.": [
+   "Pirogoff amputation",
+   "Congenital absence of the foot (Q72.3)",
+   "Acquired absence of the foot (Y83.5, S98, Z89.4)",
+   "Activity level: low"
+  ],
+  "● Ампутација по Пирогову; ● Урођени недостатак стопала (Q72.3); ● Стечени недостатак стопала (Y83.5, S98, Z89.4); - ниво активности висок.": [
+   "Pirogoff amputation",
+   "Congenital absence of the foot (Q72.3)",
+   "Acquired absence of the foot (Y83.5, S98, Z89.4)",
+   "Activity level: high"
+  ],
+  "● Поткољена ампутација по Сајму; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак стопала поткољенице (S88, Z89.5, Y83.5); - ниво активности средњи и низак.": [
+   "Below-knee amputation according to Syme",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the foot and lower leg (S88, Z89.5, Y83.5)",
+   "Activity level: medium and low"
+  ],
+  "● Поткољена ампутација по Сајму; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак стопала поткољенице (S88, Z89.5, Y83.5); - ниво активности висок.": [
+   "Below-knee amputation according to Syme",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the foot and lower leg (S88, Z89.5, Y83.5)",
+   "Activity level: high"
+  ],
+  "● Замјена код анатомских и функционалних промјена.": [
+   "Replacement in case of anatomical and functional changes"
+  ],
+  "● Поткољена ампутација, ● Урођени недостатак; поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5); - ниво активности средњи и низак.": [
+   "Below-knee amputation",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)",
+   "Activity level: medium and low"
+  ],
+  "● Поткољена ампутација; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5); - ниво активности висок.": [
+   "Below-knee amputation",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)",
+   "Activity level: high"
+  ],
+  "● Поткољена ампутација, тибија краћа од 10 cm; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5); - ниво активности средњи и низак.": [
+   "Below-knee amputation, tibia shorter than 10 cm",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)",
+   "Activity level: medium and low"
+  ],
+  "● Поткољена ампутација, тибија краћа од 10 cm; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5); - ниво активности висок.": [
+   "Below-knee amputation, tibia shorter than 10 cm",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)",
+   "Activity level: high"
+  ],
+  "● Поткољена ампутација; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5); - ниво активности изразито висок, и то неограничено кретање вањским простором на различитим нивоима са врло високим захтјевима, средњом, високом и промјењивом брзином уз савладавање већине препрека. Може имати стручне, терапијске вјежбе или активности које захтијевају протетско коришћење више од једноставног кретања, без употребе додатних помагала.": [
+   "Below-knee amputation",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)",
+   "Activity level: very high, namely unrestricted movement outdoors on different levels with very high demands, at moderate, high and variable speed, overcoming most obstacles. May have professional, therapeutic exercises or activities that require prosthetic use beyond simple walking, without the use of additional aids"
+  ],
+  "● Поткољена ампутација код пацијената који су навикли на овакву врсту медицинског средства; ● Урођени недостатак поткољенице и стопала (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5).": [
+   "Below-knee amputation in patients who are accustomed to this type of medical device",
+   "Congenital absence of the lower leg and foot (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)"
+  ],
+  "● Поткољена ампутација, батаљак у флексионој контрактури 90 степени; ● Урођени недостатак цијеле поткољенице у нивоу кољена (Q72.2); ● Стечени недостатак поткољенице и стопала (S88, Z89.5, Y83.5).": [
+   "Below-knee amputation, stump in a flexion contracture of 90 degrees",
+   "Congenital absence of the whole lower leg at knee level (Q72.2)",
+   "Acquired absence of the lower leg and foot (S88, Z89.5, Y83.5)"
+  ],
+  "● Ампутација поткољенице (Z89.5); ● Урођени недостатак поткољенице (S88, Q72.2, Y83.5); ● Ампутација стопала (корисници протеза стопала); ● Корисници ортопротезе Не одобравају се осигураницима - корисницима поткољене протезе са Liner улошком и корисницима Дерма гел навлакa за батаљак.": [
+   "Amputation of the lower leg (Z89.5)",
+   "Congenital absence of the lower leg (S88, Q72.2, Y83.5)",
+   "Amputation of the foot (users of foot prostheses)",
+   "Users of an orthoprosthesis. Not approved to insured persons who are users of a below-knee prosthesis with a liner insert and users of a gel (Derma gel) stump sleeve"
+  ],
+  "● Корисницима поткољених протеза (Z89.5, S88, Q72.2, Y83.5); Не одобравају се корисницима протезе стопала, поткољене протезе са Liner улошком и корисницима навлака за батаљак 6020089.": [
+   "Users of below-knee prostheses (Z89.5, S88, Q72.2, Y83.5); Not approved to users of a foot prosthesis, a below-knee prosthesis with a liner insert, and users of a stump sleeve 6020089"
+  ],
+  "● Замјена код дотрајалости (за кориснике протезе 6010006).": [
+   "Replacement due to wear (for users of prosthesis 6010006)"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); - ниво активности низак.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Activity level: low"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); - ниво активности средњи и низак.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Activity level: medium and low"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); - ниво активности средњи и висок.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Activity level: medium and high"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); - батаљак краћи од 12 cm; - ниво активности висок.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Stump shorter than 12 cm",
+   "Activity level: high"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); - ниво активности изразито висок, и то неограничено кретање вањским простором на различитим нивоима са врло високим захтјевима, средњом, високом и промјењивом брзином уз савладавање већине препрека. Може имати стручне, терапијске вјежбе или активности које захтијевају протетско коришћење више од једноставног кретања, без употребе додатних помагала": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Activity level: very high, namely unrestricted movement outdoors on different levels with very high demands, at moderate, high and variable speed, overcoming most obstacles. May have professional, therapeutic exercises or activities that require prosthetic use beyond simple walking, without the use of additional aids"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак поткољенице и дијела бутне кости (Q72.0); – ниво активности изразито висок, и то неограничено кретање вањским простором на различитим нивоима са врло високим захтјевима, средњом, високом и промјењивом брзином уз савладавање већине препрека. Може имати стручне, терапијске вјежбе или активности које захтијевају протетско коришћење више од једноставног кретања, без употребе додатних помагала.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the lower leg and part of the femur (Q72.0)",
+   "Activity level: very high, namely unrestricted movement outdoors on different levels with very high demands, at moderate, high and variable speed, overcoming most obstacles. May have professional, therapeutic exercises or activities that require prosthetic use beyond simple walking, without the use of additional aids"
+  ],
+  "● Дезартикулација кука (S78, Y83, Z89.9); – ниво активности низак.": [
+   "Hip disarticulation (S78, Y83, Z89.9)",
+   "Activity level: low"
+  ],
+  "● Дезартикулација кука (S78, Y83.5, Z89.9); – ниво активности висок.": [
+   "Hip disarticulation (S78, Y83.5, Z89.9)",
+   "Activity level: high"
+  ],
+  "● Дезартикулација кољена (S88, S87, Y83.5, Z89.5); – ниво активности низак.": [
+   "Knee disarticulation (S88, S87, Y83.5, Z89.5)",
+   "Activity level: low"
+  ],
+  "● Дезартикулација кољена (S87, S88, Y83.5, Z89.5); – ниво активности висок.": [
+   "Knee disarticulation (S87, S88, Y83.5, Z89.5)",
+   "Activity level: high"
+  ],
+  "● Наткољена ампутација (S78, Z89.6, Y83.5); ● Урођени недостатак наткољенице (Q72.0); Не одобравају се осигураницима -корисницима протеза за високоактивне, протеза са уздужно овалним лежиштем и Liner улошком.": [
+   "Above-knee amputation (S78, Z89.6, Y83.5)",
+   "Congenital absence of the thigh (Q72.0)",
+   "Not approved to insured persons who are users of prostheses for highly active persons, prostheses with a longitudinally oval socket, and a liner insert"
+  ],
+  "Замјена код анатомских и функционалних промјена.": [
+   "Replacement in case of anatomical and functional changes"
+  ],
+  "Замјена код дотрајалости (за кориснике протезе 6010003).": [
+   "Replacement due to wear (for users of prosthesis 6010003)"
+  ],
+  "● Ампутација прстију руке (S68, S67, Z89.8, Y83.5); ● Кожно-мишићни дефект прста; ● Урођени недостатак шаке и прстију (Q71.3).": [
+   "Amputation of fingers of the hand (S68, S67, Z89.8, Y83.5)",
+   "Skin and muscle defect of a finger",
+   "Congenital absence of the hand and fingers (Q71.3)"
+  ],
+  "● Ампутација прстију руке (S68, Z89.0, Y83.5, Z89.3); ● Кожно-мишићни дефект прста; ● Урођени недостатак шаке и прстију (Q71.3).": [
+   "Amputation of fingers of the hand (S68, Z89.0, Y83.5, Z89.3)",
+   "Skin and muscle defect of a finger",
+   "Congenital absence of the hand and fingers (Q71.3)"
+  ],
+  "● Ампутација подлактице (S58.1, Z89.2, Y83.6); ● Урођени недостатак подлактице (Q71.2).": [
+   "Amputation of the forearm (S58.1, Z89.2, Y83.6)",
+   "Congenital absence of the forearm (Q71.2)"
+  ],
+  "● Ампутација подлактице (S58.1, Z89.2, Y83.5); ● Урођени недостатак подлактице (Q71.2).": [
+   "Amputation of the forearm (S58.1, Z89.2, Y83.5)",
+   "Congenital absence of the forearm (Q71.2)"
+  ],
+  "● Дезартикулација у предјелу лакта (S58.0, Y83.5).": [
+   "Disarticulation in the elbow region (S58.0, Y83.5)"
+  ],
+  "● Ампутација надлактице (S48, Z89.0, Z89.2, Y83.5); ● Урођени недостатак надлактице (Q71.1).": [
+   "Amputation of the upper arm (S48, Z89.0, Z89.2, Y83.5)",
+   "Congenital absence of the upper arm (Q71.1)"
+  ],
+  "● Дезартикулација у предјелу рамена (S48.1, Y83.5, Z89.8); ● Урођени недостатак надлактице (Q71.1).": [
+   "Disarticulation in the shoulder region (S48.1, Y83.5, Z89.8)",
+   "Congenital absence of the upper arm (Q71.1)"
+  ],
+  "● Уз подлакaтну и надлакaтну протезу, након дотрајалости и немогућности употребе; ● Естетска рукавица се не одобрава засебно приликом одобравања протезе, јер је у саставу протезе.": [
+   "With a forearm and upper arm prosthesis, after wear and impossibility of use",
+   "An aesthetic glove is not approved separately when a prosthesis is approved, because it is part of the prosthesis"
+  ],
+  "● Ампутација горњих екстремитета; (S48, S58, S68, Z89, Y83.5).": [
+   "Amputation of the upper extremities (S48, S58, S68, Z89, Y83.5)"
+  ],
+  "● Ампутација подлактице S52 и Y83.5": [
+   "Amputation of the forearm S52 and Y83.5"
+  ],
+  "● Замјена код анатомских промјена.": [
+   "Replacement in case of anatomical changes"
+  ],
+  "● Урођене аномалије, обољења и посттрауматска стања у доба развоја (Q72, S83).": [
+   "Congenital anomalies, diseases and post-traumatic conditions during the period of growth (Q72, S83)"
+  ],
+  "● Урођене аномалије, обољења и посттрауматска стања у доба развоја (Q72, S73).": [
+   "Congenital anomalies, diseases and post-traumatic conditions during the period of growth (Q72, S73)"
+  ],
+  "● Урођене аномалије, обољења и посттрауматска стања у доба развоја (Q72, Z89.9).": [
+   "Congenital anomalies, diseases and post-traumatic conditions during the period of growth (Q72, Z89.9)"
+  ],
+  "● Стања након повреда (S13.4, M50); ● Акутни или учестали болни и вертигинозни синдром; ● Стања након оперативних захвата.": [
+   "Conditions after injuries (S13.4, M50)",
+   "Acute or frequent pain and vertiginous syndrome",
+   "Conditions after surgical procedures"
+  ],
+  "● Стања након комоције кичмене мождине, луксација, прелома, листезе (S12, S13, S14); ● Стања након оперативних захвата.": [
+   "Conditions after concussion of the spinal cord, luxations, fractures, listhesis (S12, S13, S14)",
+   "Conditions after surgical procedures"
+  ],
+  "● Имобилизација кичме код повреда, патолошких прелома, након спондилолистезе (S12, S14, М43.1, Q76.2, T91.3); ● Атлантоаксијалне луксације код реуматоидног артритиса (M05, M06).": [
+   "Immobilisation of the spine in injuries, pathological fractures, after spondylolisthesis (S12, S14, M43.1, Q76.2, T91.3)",
+   "Atlantoaxial luxations in rheumatoid arthritis (M05, M06)"
+  ],
+  "● У току и након болничког конзервативног или постоперативног лијечења кичменог стуба (патолошки и трауматски преломи пршљена); ● Секундарна сколиоза, деформитети грудног коша код неуромускуларних обољења мишићне дистрофије и церебралне парализе.": [
+   "During and after inpatient conservative or postoperative treatment of the spinal column (pathological and traumatic vertebral fractures)",
+   "Secondary scoliosis, deformities of the chest in neuromuscular diseases, muscular dystrophy and cerebral palsy"
+  ],
+  "● Код идиопатске сколиозе, Cobb-ов угао од 20 степени навише (M41.1).": [
+   "In idiopathic scoliosis, Cobb angle of 20 degrees or more (M41.1)"
+  ],
+  "● Код хиперкифозе дијагностиковане РТГ снимком (М40); ● Mb Scheuermann (M42.0).": [
+   "In hyperkyphosis diagnosed by X-ray image (M40)",
+   "Scheuermann's disease, Mb Scheuermann (M42.0)"
+  ],
+  "● Код идиопатске сколиозе (M41.1).": [
+   "In idiopathic scoliosis (M41.1)"
+  ],
+  "● Компресивни преломи пршљена код остеопорозе, доказани очитаним радиолошким налазом или отпусним писмом; ● Стабилни преломи тораколумбалних пршљенова (S22, S32) доказани очитаним радиолошким налазом или отпусним писмом; ● Тумори пршљенова доказани очитаним радиолошким налазом или отпусним писмом; ● Спондилолистеза II степена (М43.1, Q76.2) доказана очитаним радиолошким налазом или отпусним писмом.": [
+   "Compression fractures of vertebrae in osteoporosis, proven by a read-out radiological finding or discharge letter",
+   "Stable fractures of thoracolumbar vertebrae (S22, S32) proven by a read-out radiological finding or discharge letter",
+   "Tumours of the vertebrae proven by a read-out radiological finding or discharge letter",
+   "Spondylolisthesis of the second degree (M43.1, Q76.2) proven by a read-out radiological finding or discharge letter"
+  ],
+  "● Испупчен грудни кош (Q67.7)": [
+   "Protruding chest (Q67.7)"
+  ],
+  "● Испупчен грудни кош са другим урођеним дефромацијама при којима се не може аплицирати једнодијелни апарат (Q67.8)": [
+   "Protruding chest with other congenital deformations in which a one-piece appliance cannot be applied (Q67.8)"
+  ],
+  "● Код трајног стања оштећења функције горњег екстремитета, након болничког лијечења повреда и прелома, или оперативних захвата раменог зглоба (уз отпусно писмо након спроведене рехабилитације).": [
+   "In a permanent condition of impaired function of the upper extremity, after inpatient treatment of injuries and fractures, or surgical procedures on the shoulder joint (with a discharge letter after completed rehabilitation)"
+  ],
+  "● Код трајног стања нестабилности лакатног зглоба и/или оштећења нерава након повреде, послије болничког конзервативног или оперативног лијечења (уз отпусно писмо након спроведене рехабилитације).": [
+   "In a permanent condition of instability of the elbow joint and/or nerve damage after an injury, after inpatient conservative or surgical treatment (with a discharge letter after completed rehabilitation)"
+  ],
+  "● Трајна плегија руке након повреде и/или обољења нерва подлактице и шаке (G83.2); ● Урођени деформитети ручног зглоба и шаке.": [
+   "Permanent plegia of the arm after injury and/or disease of the nerve of the forearm and hand (G83.2)",
+   "Congenital deformities of the wrist and hand"
+  ],
+  "● Клинички евидентирана хронична нестабилност кољена (M23.5) код неоперативних ишчашења и повреда кољеног зглоба и трајних неуролошких обољења која су верификована ЕМНГ налазом на доњим екстремитетима.": [
+   "Clinically evident chronic instability of the knee (M23.5) in non-operated dislocations and injuries of the knee joint and permanent neurological diseases verified by an EMNG (electromyoneurography) finding on the lower extremities"
+  ],
+  "● За омогућавање стајања и хода и спречавање настанка деформитета код одузетости доњих екстремитета било које генезе са промјенама у леђно-слабинској кичми, посљедица повреде или обољења; ● Оштећење централног/периферног моторног неурона са дисфункцијом доњих екстремитета.": [
+   "To enable standing and walking and to prevent the development of deformities in paralysis of the lower extremities of any origin with changes in the dorsolumbar spine, resulting from injury or disease",
+   "Damage to the central/peripheral motor neuron with dysfunction of the lower extremities"
+  ],
+  "● За омогућавање хода, статике тијела и спречавање настанка трајних деформитета у подручју скочног и кољеног зглоба и кука.": [
+   "To enable walking, body statics and to prevent the development of permanent deformities in the area of the ankle, knee joint and hip"
+  ],
+  "● Клинички евидентирана хронична нестабилност кољена (M23.5 код неоперативних ишчашења и повреда кољеног зглоба и трајних неуролошких обољења која су верификована ЕМНГ налазом на доњим екстремитетима).": [
+   "Clinically evident chronic instability of the knee (M23.5 in non-operated dislocations and injuries of the knee joint and permanent neurological diseases verified by an EMNG (electromyoneurography) finding on the lower extremities)"
+  ],
+  "● За омогућавање хода код оштећења централног или периферног мотонеурона са дисфункцијом доњих екстремитета и развијеним контрактурама/деформитетима стопала (верификована ЕМНГ налазом на доњим екстермитетима код одраслих).": [
+   "To enable walking in damage to the central or peripheral motoneuron with dysfunction of the lower extremities and developed contractures/deformities of the foot (verified by an EMNG (electromyoneurography) finding on the lower extremities in adults)"
+  ],
+  "● За растерећење поткољенице и стопала код несраслих прелома поткољенице, када су исцрпљени сви остали методи лијечења; ● Код неуролошких оштећења (верификована ЕМНГ налазом на доњим екстермитетима код одраслих).": [
+   "To relieve the lower leg and foot in non-united fractures of the lower leg, when all other methods of treatment have been exhausted",
+   "In neurological damage (verified by an EMNG (electromyoneurography) finding on the lower extremities in adults)"
+  ],
+  "● За омогућавање хода код одузетости перонеалног нерва, централне или периферне етиологиије.": [
+   "To enable walking in paralysis of the peroneal nerve, of central or peripheral aetiology"
+  ],
+  "● Развојни поремећај кукова (Q65).": [
+   "Developmental disorder of the hips (Q65)"
+  ],
+  "● Урођени деформитети стопала (Q66).": [
+   "Congenital deformities of the foot (Q66)"
+  ],
+  "● Неуролошка обољења - парезе или парализе; ● Стање након оперативног лијечења деформитета стопала.": [
+   "Neurological diseases - paresis or paralysis",
+   "Condition after surgical treatment of foot deformities"
+  ],
+  "● Неуролошка обољења – парезе или парализе; ● Стање након оперативног лијечења деформитета стопала.": [
+   "Neurological diseases - paresis or paralysis",
+   "Condition after surgical treatment of foot deformities"
+  ],
+  "● Тешки деформитети стопала, настали усљед: лоше сраслих или несраслих прелома костију стопала, повреда скочног зглоба или усљед реуматских обољења (M21); ● Урођени деформитети стопала (Q66.0, Q66.1, Q66.2, Q66.4, Q66.7) уз документацију о ранијем лијечењу или медицинској рехабилитацији/хабилитацији; ● У функцији саставног дијела ортопротезе, ортозе и Шопарт апарата (Z99.8); ● Изражене трофичке промјене стопала са улцерацијама код Angiopathia diabetica peripherica (I79.2); ● Недостатак најмање три прста или палца на стопалу (Z89.0, S98.2).": [
+   "Severe foot deformities resulting from: poorly healed or non-united fractures of the foot bones, ankle injuries or rheumatic diseases (M21)",
+   "Congenital foot deformities (Q66.0, Q66.1, Q66.2, Q66.4, Q66.7) with documentation of earlier treatment or medical rehabilitation/habilitation",
+   "As a functional component of an orthoprosthesis, orthosis and Chopart appliance (Z99.8)",
+   "Pronounced trophic changes of the foot with ulcerations in Angiopathia diabetica peripherica (I79.2)",
+   "Absence of at least three toes or the big toe on the foot (Z89.0, S98.2)"
+  ],
+  "● Скраћење ноге од 2,5 cm до 6 cm као посљедица урођеног или стеченог деформитета (Q72, M21.7) и у функцији саставног дијела ортопротезе, ортозе и Шопарт апарата (Z99.8)": [
+   "Shortening of the leg from 2.5 cm to 6 cm as a consequence of a congenital or acquired deformity (Q72, M21.7) and as a functional component of an orthoprosthesis, orthosis and Chopart appliance (Z99.8)"
+  ],
+  "● Скраћење ноге преко 6 cm као посљедица урођеног или стеченог деформитета (Q72, M21.7) и у функцији саставног дијела ортопротезе, ортозе и Шопарт апарата (Z99.8).": [
+   "Shortening of the leg of more than 6 cm as a consequence of a congenital or acquired deformity (Q72, M21.7) and as a functional component of an orthoprosthesis, orthosis and Chopart appliance (Z99.8)"
+  ],
+  "● Урођени или стечени деформитети стопала код којих корекција није могућа ортопедским улошцима, уз документацију о ранијем лијечењу или медицинској рехабилитацији/хабилитацији (M21.5, Q66.0, Q66.1, Q66.2, Q66.4, Q66.7); ● У функцији саставног дијела ортопротезе и ортозе (Z99.8); ● Скраћење ноге до 1.5 cm као посљедица урођеног или стеченог деформитета стопала (Q72, M21.7)": [
+   "Congenital or acquired foot deformities in which correction is not possible with orthopaedic insoles, with documentation of earlier treatment or medical rehabilitation/habilitation (M21.5, Q66.0, Q66.1, Q66.2, Q66.4, Q66.7)",
+   "As a functional component of an orthoprosthesis and orthosis (Z99.8)",
+   "Shortening of the leg of up to 1.5 cm as a consequence of a congenital or acquired foot deformity (Q72, M21.7)"
+  ],
+  "● Скраћење ноге од 1.5 cm до 3 cm као посљедица урођеног или стеченог деформитета стопала (Q72, M21.7); ● У функцији саставног дијела ортопротезе и ортозе (Z99.8).": [
+   "Shortening of the leg from 1.5 cm to 3 cm as a consequence of a congenital or acquired foot deformity (Q72, M21.7)",
+   "As a functional component of an orthoprosthesis and orthosis (Z99.8)"
+  ],
+  "● Скраћење ноге од 3 cm до 6 cm као посљедица урођеног или стеченог деформитета стопала (Q72, M21.7); ● У функцији саставног дијела ортопротезе и ортозе (Z99.8).": [
+   "Shortening of the leg from 3 cm to 6 cm as a consequence of a congenital or acquired foot deformity (Q72, M21.7)",
+   "As a functional component of an orthoprosthesis and orthosis (Z99.8)"
+  ],
+  "● Скраћење ноге од 6 cm до 10 cm као посљедица урођеног или стеченог деформитета стопала (Q72, M21.7); ● У функцији саставног дијела ортопротезе и ортозе (Z99.8).": [
+   "Shortening of the leg from 6 cm to 10 cm as a consequence of a congenital or acquired foot deformity (Q72, M21.7)",
+   "As a functional component of an orthoprosthesis and orthosis (Z99.8)"
+  ],
+  "● Скраћење ноге од преко 10 cm као посљедица урођеног или стеченог деформитета стопала (Q72, M21.7); ● У функцији саставног дијела ортопротезе и ортозе (Z99.8).": [
+   "Shortening of the leg of more than 10 cm as a consequence of a congenital or acquired foot deformity (Q72, M21.7)",
+   "As a functional component of an orthoprosthesis and orthosis (Z99.8)"
+  ],
+  "● M21.4; ● M21.7; ● Q66.5; ● Q72 (pes planus gradus III и IV).": [
+   "M21.4",
+   "M21.7",
+   "Q66.5",
+   "Q72 (pes planus gradus III and IV)"
+  ],
+  "● М20, Q66 Парцијална ампутација стопала; ● Деформитети стопала или урођени недостатак дијела стопала.": [
+   "M20, Q66 Partial amputation of the foot",
+   "Foot deformities or congenital absence of part of the foot"
+  ],
+  "● Болести и стања код којих је ход омогућен или олакшан употребом штака, у зависности од функционалног статуса.": [
+   "Diseases and conditions in which walking is made possible or easier by the use of crutches, depending on functional status"
+  ],
+  "● Код једностране одузетости.": [
+   "In unilateral paralysis"
+  ],
+  "● Код отежаног кретања усљед посљедица реуматских и неуролошких болести, посттрауматских и постоперативних стања, те након ампутација доњих екстремитета.": [
+   "In difficult mobility due to the consequences of rheumatic and neurological diseases, post-traumatic and postoperative conditions, and after amputations of the lower extremities"
+  ],
+  "● Ради омогућавања вертикализације са стабилизацијом главе, трупа и екстремитета код оштећења и обољења централног нервног система и неуромускуларних обољења.": [
+   "To enable verticalisation with stabilisation of the head, trunk and extremities in damage to and diseases of the central nervous system and neuromuscular diseases"
+  ],
+  "● За сва лица која због посљедица болести и /или повреде није могуће оспособити за ход ни за самостално руковање другим медицинским средствима, укључујући инвалидска колица, а за руковање колицима неопходна је помоћ друге особе; ● Право на колица остварују и лица са ампутацијом обје ноге иако су протетисане.": [
+   "For all persons who, because of the consequences of illness and/or injury, cannot be trained to walk or to operate other medical devices independently, including wheelchairs, and who need the help of another person to operate a wheelchair",
+   "The right to a wheelchair is also held by persons with amputation of both legs even though they have been fitted with prostheses"
+  ],
+  "● За сва лица која због посљедица болести и/или повреде није могуће оспособити за ход, нити за самостално руковање другим медицинским средствима, а која су способна за самостално управљање инвалидским колицима на механички погон; ● Право на колица остварују и лица са ампутацијом обје ноге иако су протетисане.": [
+   "For all persons who, because of the consequences of illness and/or injury, cannot be trained to walk, nor to operate other medical devices independently, and who are able to independently operate a mechanically powered wheelchair",
+   "The right to a wheelchair is also held by persons with amputation of both legs even though they have been fitted with prostheses"
+  ],
+  "● За сва лица која због посљедица болести и/или повреде нису способна за самозбрињавање, нити за коришћење инвалидских колица за кретање; ● За лица са трајним неуролошким дефицитом уз образложење индикације и клинички статус, ако лице није инконтинентно.": [
+   "For all persons who, as a consequence of illness and/or injury, are unable to care for themselves or to use a wheelchair for movement",
+   "For persons with a permanent neurological deficit, with a justification of the indication and the clinical status, if the person is not incontinent"
+  ],
+  "● За лица код којих је очувана функција само једне руке, уз приложени клинички и функционални статус, а постоји индикација за коришћење инвалидских колица": [
+   "For persons in whom the function of only one hand is preserved, with the clinical and functional status attached, where there is an indication for the use of a wheelchair"
+  ],
+  "● Лица која због посљедица болести и/или повреде није могуће оспособити за ход, нити за самостално руковање другим медицинским средствима, а која имају изразито висок ниво активности који превазилази АДЖ и професионалне активности, која се активно или рекреативно баве спортом; ● Право на колица остварују и особе са ампутацијама обје ноге иако су протетисане, а која имају изразито висок ниво активности који превазилази АДЖ и професионалне активности, која се активно или рекреативно баве спортом; ● Уз приложени клинички и функционални статус и медицинско-технички мјерни лист - ниво активности изразито висок.": [
+   "Persons who, as a consequence of illness and/or injury, cannot be trained to walk or to independently handle other medical devices, and who have an extremely high level of activity exceeding activities of daily living (ADL) and professional activities, and who engage in sport actively or recreationally",
+   "The right to a wheelchair is also held by persons with amputations of both legs even though they are fitted with prostheses, and who have an extremely high level of activity exceeding activities of daily living (ADL) and professional activities, and who engage in sport actively or recreationally",
+   "With the clinical and functional status and the medical-technical measurement sheet attached - level of activity extremely high"
+  ],
+  "● За лица старија од 16 година са највећим степеном функционалне онеспособљености система за кретање; ● Код лица које због одузетости или деформација руку и ногу не могу активно покренути колица на ручни погон, али покретом прстију или главе могу сигурно управљати електромоторним инвалидским колицима – конзилијарно мишљење трију доктора специјалиста референтне здравствене установе; ● Верификовати сљедећом документацијом: историја болести, EMNG налаз горњих и доњих екстремитета, налаз и мишљење психолога о сигурном управљању инвалидским колицима, а код неуромускуларних и сродних болести налаз неуролога; ● Код малољетних лица потребна је сагласност родитеља или старатеља.; ● Уз приложени клинички и функционални статус и медицинско-технички мјерни лист.": [
+   "For persons older than 16 years with the highest degree of functional disability of the locomotor system",
+   "For persons who, because of paralysis or deformities of the arms and legs, cannot actively propel a manually driven wheelchair, but can safely control an electric-motor wheelchair by movement of the fingers or head - joint opinion of a medical board (konzilijum) of three specialists of a reference health institution",
+   "To be verified by the following documentation: medical history, EMNG (electromyoneurography) findings of the upper and lower extremities, findings and opinion of a psychologist on safe control of the wheelchair, and, in neuromuscular and related diseases, findings of a neurologist",
+   "For minors, the consent of a parent or guardian is required",
+   "With the clinical and functional status and the medical-technical measurement sheet attached"
+  ],
+  "● За кориснике еклектромоторних колица.": [
+   "For users of electric-motor wheelchairs"
+  ],
+  "● За дјецу коју због посљедица болести и/или повреде није могуће оспособити за ход ни за самостално руковање другим медицинским средствима, укључујући инвалидска колица; ● За дјецу која су потпуно овисна о туђој помоћи.": [
+   "For children who, as a consequence of illness and/or injury, cannot be trained to walk or to independently handle other medical devices, including wheelchairs",
+   "For children who are completely dependent on the help of others"
+  ],
+  "● За дјецу коју због посљедица болести и/или повреде није могуће оспособити за ход ни за самостално руковање другим медицинским средствима, а која су способна за самостално и сигурно управљање инвалидским колицима на механички погон.": [
+   "For children who, as a consequence of illness and/or injury, cannot be trained to walk or to independently handle other medical devices, and who are capable of independent and safe control of a mechanically driven wheelchair"
+  ],
+  "● За дјецу која не могу самостално задржати сједећи положај, не могу управљати колицима; ● За дјецу која су потпуно овисна о туђој помоћи; ● За обољеле од церебралне парализе и преко 18 година (који су раније били корисници прилагођених инвалидских колица и који испуњавају претходна два критеријума).": [
+   "For children who cannot independently maintain a sitting position and cannot control a wheelchair",
+   "For children who are completely dependent on the help of others",
+   "For persons with cerebral palsy over 18 years of age (who were previously users of adapted wheelchairs and who meet the previous two criteria)"
+  ],
+  "● Трајна непокретност – квадриплегија (G82.3, G82.4, G82.5) верификована отпусним писмом.": [
+   "Permanent immobility - quadriplegia (G82.3, G82.4, G82.5) verified by a discharge letter"
+  ],
+  "● Ради превенције декубитуса код пацијената који морају дужи временски период да проводе у кревету због: - коматозних стања, - квадриплегије (G82.3, G82.4 и G82.5), - параплегије (G82.0, G82.1 и G82.2), - ријетких болести, - тешких неуромишићних болести, - церебралне парализе (G80) или - терминалне фазе обољења код онколошких пацијената.": [
+   "To prevent decubitus ulcers in patients who must spend a longer period of time in bed because of: - comatose states, - quadriplegia (G82.3, G82.4 and G82.5), - paraplegia (G82.0, G82.1 and G82.2), - rare diseases, - severe neuromuscular diseases, - cerebral palsy (G80) or - the terminal phase of disease in oncology patients"
+  ],
+  "● Ради превенције декубитуса код пацијената који морају дужи временски период да проводе у кревету због: - коматозних стања, - квадриплегије (G82.3, G82.4 и G82.5), - ријетких болести, - тешких неуромишићних болести, - церебралне парализе (G80) или - терминалне фазе обољења код онколошких пацијената.": [
+   "To prevent decubitus ulcers in patients who must spend a longer period of time in bed because of: - comatose states, - quadriplegia (G82.3, G82.4 and G82.5), - rare diseases, - severe neuromuscular diseases, - cerebral palsy (G80) or - the terminal phase of disease in oncology patients"
+  ],
+  "● За лица која користе инвалидска колица и немају потпуни губитак сензибилитета. (Одобравају се корисницима активних и електромотрних колица)": [
+   "For persons who use wheelchairs and do not have a complete loss of sensibility. (Approved for users of active and electric-motor wheelchairs)"
+  ],
+  "● Поремећаји вида (H52, H53, H54).": [
+   "Visual disorders (H52, H53, H54)"
+  ],
+  "● Аметропија већа од 6.0 D (H52.3).": [
+   "Ametropia greater than 6.0 D (H52.3)"
+  ],
+  "● Аметропија већа од 8.0 D (H52.3).": [
+   "Ametropia greater than 8.0 D (H52.3)"
+  ],
+  "● Аметропија већа од 10.0 D (H52.3).": [
+   "Ametropia greater than 10.0 D (H52.3)"
+  ],
+  "● Сфера од 8 до 10 /цилиндра 2-4.": [
+   "Sphere from 8 to 10 / cylinder 2-4"
+  ],
+  "● Сфера од 10 до 12/2-4 цилиндра.": [
+   "Sphere from 10 to 12 / cylinder 2-4"
+  ],
+  "● Сфера од 6 до 8/4-6 цилиндра.": [
+   "Sphere from 6 to 8 / cylinder 4-6"
+  ],
+  "● Слабовидост мања од 0,4 уз школовање или за потребе занимања.": [
+   "Low vision (slabovidost) below 0.4, with schooling or for the needs of an occupation"
+  ],
+  "● Хетерофорија (H50.5); ● Страбизам (H50).": [
+   "Heterophoria (H50.5)",
+   "Strabismus (H50)"
+  ],
+  "● Сљепоћа (H54); ● Трајна унакаженост.": [
+   "Blindness (H54)",
+   "Permanent disfigurement"
+  ],
+  "● Одобрена стакла за корекцију.": [
+   "Approved correction lenses"
+  ],
+  "● Одстрањивање мрежњаче (H35); ● Обољења мрежњаче, аблација (H33), тумори, повреде које доводе до слабовидости.": [
+   "Removal of the retina (H35)",
+   "Retinal diseases, detachment (H33), tumours, injuries leading to low vision"
+  ],
+  "● Кератоконус (H18.6); ● Анизометропија (H52.3); ● Myopia (H52.1); ● Hypermetropia (H52.0); ●Astigmtismus већи од 2.0; (H52.2); Само у случају када са наочарама није постигнута задовољавајућа оштрина вида.": [
+   "Keratoconus (H18.6)",
+   "Anisometropia (H52.3)",
+   "Myopia (H52.1)",
+   "Hypermetropia (H52.0)",
+   "Astigmatism greater than 2.0 (H52.2)",
+   "Only where satisfactory visual acuity has not been achieved with spectacles"
+  ],
+  "● Астигматизам већи од 2,5 (H52.2) и Кератоконус (H18.6).": [
+   "Astigmatism greater than 2.5 (H52.2) and keratoconus (H18.6)"
+  ],
+  "● Кератоконус (H18.6); ● Анизометропија (H52.3); ● Myopia (H52.1); ● Hypermetropia (H52.0); ●Astigmtismus, већи од 1.0; (H52.2); ● Само у случају када наочарама није постигнута одговарајућа оштрина вида.": [
+   "Keratoconus (H18.6)",
+   "Anisometropia (H52.3)",
+   "Myopia (H52.1)",
+   "Hypermetropia (H52.0)",
+   "Astigmatism greater than 1.0 (H52.2)",
+   "Only where adequate visual acuity has not been achieved with spectacles"
+  ],
+  "● Астигматизам већи од 2/1 (H52.2).": [
+   "Astigmatism greater than 2/1 (H52.2)"
+  ],
+  "● Обострани трајни губитак слуха код дјеце узраста до 18 година за оштећења преко 40 dB у говорном подручју до 2000 Hz.": [
+   "Bilateral permanent hearing loss in children up to 18 years of age, for impairment over 40 dB in the speech range up to 2000 Hz"
+  ],
+  "● Код лица старости од 18 до 26 година који су на редовном школовању; Код лица старости од 18 до 65 година са трајним обостраним оштећењем преко 60 dB у говорном подручју до 2000 Hz (H90).": [
+   "For persons aged 18 to 26 years who are in regular schooling; for persons aged 18 to 65 years with permanent bilateral impairment over 60 dB in the speech range up to 2000 Hz (H90)"
+  ],
+  "● Уз слушни апарат; ● За дјецу до 18 година у току рока трајања слушног апарата у случају анатомских промјена ува.": [
+   "Together with a hearing aid",
+   "For children up to 18 years of age during the service life of the hearing aid, in the case of anatomical changes of the ear"
+  ],
+  "● Тотална ларингектомија – трајни губитак говора без обзира на етиологију.": [
+   "Total laryngectomy - permanent loss of speech regardless of aetiology"
+  ],
+  "● За лица старости преко 65 година са тоталном безубости.": [
+   "For persons over 65 years of age with total edentulism"
+  ],
+  "● За исправљање аномалија вилица за дјецу до 18 година (K07).": [
+   "For correcting jaw anomalies in children up to 18 years of age (K07)"
+  ],
+  "● Пријевремени губитак млијечних зуба.": [
+   "Premature loss of milk teeth"
+  ],
+  "● Отворени загрижај ортодонске неправилности (K07).": [
+   "Open bite, orthodontic irregularities (K07)"
+  ],
+  "● Ортодонске неправилности (K07).": [
+   "Orthodontic irregularities (K07)"
+  ],
+  "● Максиларни ретрогнатизам, III скелетна класа (K07, Q35, Q37).": [
+   "Maxillary retrognathism, skeletal class III (K07, Q35, Q37)"
+  ],
+  "● Урођене или стечене аномалије орофацијалног система.": [
+   "Congenital or acquired anomalies of the orofacial system"
+  ],
+  "● Прописује се особама са урођеним или стеченим аномалијама (Q35, Q37) – прије операције или постоперативно.": [
+   "Prescribed to persons with congenital or acquired anomalies (Q35, Q37) - before surgery or postoperatively"
+  ],
+  "● Имобилизација безубих вилица код повреда (S02).": [
+   "Immobilisation of edentulous jaws in injuries (S02)"
+  ],
+  "● Код ресекција ткива орофацијалног система као посљедица трауме или операције малигних неоплазми (D10, C10, K0).": [
+   "In resections of tissue of the orofacial system as a consequence of trauma or surgery of malignant neoplasms (D10, C10, K0)"
+  ],
+  "● Ресекција виличних костију у терапији карцинома.": [
+   "Resection of the jaw bones in the treatment of carcinoma"
+  ],
+  "● Слијепо лице које се налази на редовном школовању, до навршених 26 година, које је савладало Брајеву азбуку. ● Осигураном лицу које је слијепо, а није на редовном школовању може бити одобрена Брајева писаћа машина уколико је одобравање овог медицинског средства препоручио Савез слијепих Републике Српске због специфичне активности слијепог осигураног лица. ● Потврда Савеза слијепих Републике Српске (H54).": [
+   "A blind person in regular schooling, up to 26 years of age completed, who has mastered Braille",
+   "A Braille typewriter may be approved to an insured person who is blind and not in regular schooling if the approval of this medical device was recommended by the Union of the Blind of Republika Srpska because of a specific activity of the blind insured person",
+   "Certificate of the Union of the Blind of Republika Srpska (H54)"
+  ],
+  "● Слијепо лице од 8 до 65 година које је савладало информатичку обуку (потврда Савеза слијепих Републике Српске) (H54).": [
+   "A blind person aged 8 to 65 years who has completed information technology training (certificate of the Union of the Blind of Republika Srpska) (H54)"
+  ],
+  "● Слијепо лице које се налази на редовном школовању до навршених 26 година, члан Специјалне библиотеке за слијепа и слабовида лица Републике Српске; ● Потврда Савеза слијепих Републике Српске (H54).": [
+   "A blind person in regular schooling up to 26 years of age completed, a member of the Special Library for the Blind and Visually Impaired Persons of Republika Srpska",
+   "Certificate of the Union of the Blind of Republika Srpska (H54)"
+  ],
+  "● Слијепо лице старије од 15 година са дијагнозом хипертензије на антихипертензивној терапији (I10, H54).": [
+   "A blind person older than 15 years with a diagnosis of hypertension on antihypertensive therapy (I10, H54)"
+  ],
+  "● Слијепа лица (H54).": [
+   "Blind persons (H54)"
+  ],
+  "● Код привремене и трајне колостоме (Y83.3, C18, C19, C20, K50, K51, Q43, C67).": [
+   "In temporary and permanent colostomy (Y83.3, C18, C19, C20, K50, K51, Q43, C67)"
+  ],
+  "● Код привремене и трајне илеостоме (Y83.3, C18, C19, C20, K50, K51, Q43, C67, C17).": [
+   "In temporary and permanent ileostomy (Y83.3, C18, C19, C20, K50, K51, Q43, C67, C17)"
+  ],
+  "● Код привремене и трајне стоме (Y83.3, C18, C19, C20, K50, K51, Q43, C67, С17).": [
+   "In temporary and permanent stoma (Y83.3, C18, C19, C20, K50, K51, Q43, C67, C17)"
+  ],
+  "● Код корисника стоме који имају појаву киле око стома отвора и проблема ретенције диска на стома отвор, потврђено налазом и мишљењем доктора специјалисте хирурга – оператера (Y83.3, C18, C19, C20, K50, K51, Q43, C67, С17).": [
+   "For stoma users who develop a hernia around the stoma opening and problems with retention of the disc on the stoma opening, confirmed by the findings and opinion of a specialist surgeon - the operating surgeon (Y83.3, C18, C19, C20, K50, K51, Q43, C67, C17)"
+  ],
+  "● Код привремене и трајне стоме, код које није могуће коришћење диск подлоге 6020214, потврђено налазом и мишљењем доктора специјалисте хирурга – оператера (Y83.3, C18, C19, C20, K50, K51, Q43, C67, С17).": [
+   "In temporary and permanent stoma, where use of the disc base plate 6020214 is not possible, confirmed by the findings and opinion of a specialist surgeon - the operating surgeon (Y83.3, C18, C19, C20, K50, K51, Q43, C67, C17)"
+  ],
+  "● Инконтиненција урина или присуство уростоме, потврђено налазом и мишљењем доктора специјалисте уролога": [
+   "Urinary incontinence or the presence of a urostomy, confirmed by the findings and opinion of a specialist urologist"
+  ],
+  "● Код уростоме, потврђене налазом и мишљењем доктора специјалисте уролога.": [
+   "In urostomy, confirmed by the findings and opinion of a specialist urologist"
+  ],
+  "● Инконтиненција урина потврђена налазом и мишљењем доктора специјалисте уролога.": [
+   "Urinary incontinence confirmed by the findings and opinion of a specialist urologist"
+  ],
+  "● Инконтиненција урина потврђена налазом и мишљењем доктора специјалисте уролога уз налаз доктора специјалисте дерматолога да постоји алергија на латекс.": [
+   "Urinary incontinence confirmed by the findings and opinion of a specialist urologist, together with the findings of a specialist dermatologist that a latex allergy exists"
+  ],
+  "● Инконтиненција урина потврђена налазом и мишљењем доктора специјалисте уролога (лице обучено да само себи апликује катетер).": [
+   "Urinary incontinence confirmed by the findings and opinion of a specialist urologist (a person trained to apply the catheter to themselves)"
+  ],
+  "● Неуролошко обољење/стање (F73 - дубока ментална ретардација, G80.0 - церебрална парализа, G 80.1 - спастична диплегија, G82 - параплегија и тетраплегија, G20 - Паркинсонова болест, G30.1 - Алцхајмерова болест) потврђено медицинском документацијом и/или отпусним писмом која даје увид у ток болести, уз трајну инконтиненцију урина и/или столице потврђену налазом уролога.": [
+   "A neurological disease/condition (F73 - profound mental retardation, G80.0 - cerebral palsy, G 80.1 - spastic diplegia, G82 - paraplegia and tetraplegia, G20 - Parkinson's disease, G30.1 - Alzheimer's disease) confirmed by medical documentation and/or a discharge letter giving insight into the course of the disease, together with permanent urinary and/or faecal incontinence confirmed by the findings of a urologist"
+  ],
+  "● Неуролошко обољење (F72, F73, G80.0, G82.1) код дјеце узраста од навршене 3 године потврђено комплетном медицинском документацијом и/или отпусним писмом уз трајну инконтиненцију урина и/или столице потврђену налазом уролога.": [
+   "A neurological disease (F72, F73, G80.0, G82.1) in children from the completed age of 3 years, confirmed by complete medical documentation and/or a discharge letter, together with permanent urinary and/or faecal incontinence confirmed by the findings of a urologist"
+  ],
+  "● Респираторна инсуфицијенција, клинички доказан тешки облик астме (муковисцидоза, ХОБП), (Ј46, Ј47).": [
+   "Respiratory insufficiency, clinically proven severe form of asthma (mucoviscidosis, COPD) (J46, J47)"
+  ],
+  "Цистична фиброза Е84.": [
+   "Cystic fibrosis E84"
+  ],
+  "● Код трајне трахеостоме без обзира на етиологију.": [
+   "In permanent tracheostomy regardless of aetiology"
+  ],
+  "● Стеноза душника (трајна трахеостома), (C33).": [
+   "Stenosis of the trachea (permanent tracheostomy) (C33)"
+  ],
+  "Постојање респираторне инсуфицијенције, ако је болест стабилна најмање три седмице са парцијалним притиском кисеоника < 7.3 kPa (< 55 mmHg) и сатурацијом кисеоника < 88%; Три хоспитализације на клиници или одјељењу за плућне болести, потврђене отпусним писмом.": [
+   "Existence of respiratory insufficiency, if the disease is stable for at least three weeks, with partial pressure of oxygen < 7.3 kPa (< 55 mmHg) and oxygen saturation < 88%",
+   "Three hospitalisations at a clinic or department for lung diseases, confirmed by a discharge letter"
+  ],
+  "● Дијабетес лијечен инсулином (Е10).": [
+   "Diabetes treated with insulin (E10)"
+  ],
+  "● Обољели од дијабетеса типа 1 на терапији инсулинском пумпом.": [
+   "Persons with type 1 diabetes on insulin pump therapy"
+  ],
+  "1) Интензивирана инсулинска терапија код дјеце до 18 година, трудница и обољелих од дијабетеса тип 1 на терапији инсулинском пумпом, изузев корисника сензора за очитавање континуираног мјерења нивоа шећера; 2) Остали на интензивираној инсулинској терапији и корисници сензора за очитавање континуираног мјерења нивоа шећера; 3) Остали на инсулинској терапији; 4) Дијабетес без инсулинске терапије.": [
+   "(1) Intensified insulin therapy in children up to 18 years of age, pregnant women and persons with type 1 diabetes on insulin pump therapy, except users of a sensor for continuous glucose monitoring",
+   "(2) Others on intensified insulin therapy and users of a sensor for continuous glucose monitoring",
+   "(3) Others on insulin therapy",
+   "(4) Diabetes without insulin therapy"
+  ],
+  "1) Интензивирана инсулинска терапија код дјеце до 18 година, трудница и обољелих од дијабетеса тип I на терапији инсулинском пумпом, изузев корисника сензора за очитавање континуираног мјерења нивоа шећера; 2) Остали на интензивираној инсулинској терапији и корисници сензора за очитавање континуираног мјерења нивоа шећера; 3) Остали на инсулинској терапији.": [
+   "(1) Intensified insulin therapy in children up to 18 years of age, pregnant women and persons with type I diabetes on insulin pump therapy, except users of a sensor for continuous glucose monitoring",
+   "(2) Others on intensified insulin therapy and users of a sensor for continuous glucose monitoring",
+   "(3) Others on insulin therapy"
+  ],
+  "Дијабетес лијечен инсулином.": [
+   "Diabetes treated with insulin"
+  ],
+  "1) Хипопитуитаризам (E23.0), Турнеров синдром (Q96), као супституциона терапија код младих особа са урођеним или стеченим дефицитом хормона раста; 2) Дијабетес.": [
+   "(1) Hypopituitarism (E23.0), Turner syndrome (Q96), as substitution therapy in young persons with a congenital or acquired growth hormone deficiency",
+   "(2) Diabetes"
+  ],
+  "Дијабетес тип 1 код дјеце до 18 година.": [
+   "Type 1 diabetes in children up to 18 years of age"
+  ],
+  "● Потпуна ампутација дојке (Z90, Y83.6).": [
+   "Complete amputation of the breast (Z90, Y83.6)"
+  ],
+  "Ампутација једне или обје дојке (Z90, Y83.6).": [
+   "Amputation of one or both breasts (Z90, Y83.6)"
+  ],
+  "● Губитак косе као посљедица радиотерапије и хемиотерапије (Z51.0, Z51.1, Z51.2); ● Тотална алопеција (L63).": [
+   "Hair loss as a consequence of radiotherapy and chemotherapy (Z51.0, Z51.1, Z51.2)",
+   "Total alopecia (L63)"
+  ],
+  "● Иноперабилна једнострана ингвинална кила (K40.9).": [
+   "Inoperable unilateral inguinal hernia (K40.9)"
+  ],
+  "● Иноперабилна обострана ингвинална кила (K40.2).": [
+   "Inoperable bilateral inguinal hernia (K40.2)"
+  ],
+  "● Иноперабилна једнострана феморална кила (K41.9).": [
+   "Inoperable unilateral femoral hernia (K41.9)"
+  ],
+  "● Иноперабилна обострана феморална кила (K41.2).": [
+   "Inoperable bilateral femoral hernia (K41.2)"
+  ],
+  "● Трајна дисфункција лимфног система (примарни и секундарни лимфедем), оток руке код ампутације дојке (C50).": [
+   "Permanent dysfunction of the lymphatic system (primary and secondary lymphoedema), swelling of the arm after breast amputation (C50)"
+  ],
+  "● Kао компресивна терапија код ulcus cruris који је у третману (I83.0, I83.2).": [
+   "As compression therapy for ulcus cruris (leg ulcer) that is under treatment (I83.0, I83.2)"
+  ],
+  "● За лијечење варикозних вена другог и трећег степена са флеботромбозом (I82); ●Трајна дисфункција лимфног система (примарни и секундарни лимфедем I89.0); ● Код флебитиса и тромбофлебитиса површинских крвних судова (Q82.0, I80.0, I97.8).": [
+   "For treatment of varicose veins of the second and third degree with phlebothrombosis (I82)",
+   "Permanent dysfunction of the lymphatic system (primary and secondary lymphoedema I89.0)",
+   "In phlebitis and thrombophlebitis of superficial blood vessels (Q82.0, I80.0, I97.8)"
+  ],
+  "Булозна епидермолиза – Q81.": [
+   "Epidermolysis bullosa - Q81"
+  ]
+ },
+ "notes": [
+  {
+   "note": "1.1.2",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "approves the first stump sock (navlaka za bataljak) by certifying the order (ovjera naloga) after a prior decision of the Fund (rješenje Fonda), and each following one by certifying the order alone",
+   "conditions": [
+    "the note is printed under subgroup 1.1.2 (below-knee prostheses)"
+   ],
+   "values": {
+    "fund_decision_first_approval": "yes"
+   },
+   "refs": [],
+   "quote": "Прво одобравање навлаке за батаљак врши се овјером налога уз претходно доношење рјешења Фонда, а свако наредно само овјером налога."
+  },
+  {
+   "note": "1.1.2",
+   "modality": "permission",
+   "addressee": "insured person (user of a below-knee prosthesis)",
+   "action": "may receive only one kind of stump sock",
+   "conditions": [
+    "except users of a prosthesis with a Liner insert, who are not approved stump socks"
+   ],
+   "values": {
+    "count_max": 1
+   },
+   "refs": [],
+   "quote": "Осигуранa лица - корисници поткољених протеза могу добити само једну врсту навлака за батаљак"
+  },
+  {
+   "note": "1.1.2",
+   "modality": "prohibition",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "does not approve stump socks for users of a prosthesis with a Liner insert",
+   "conditions": [],
+   "values": {},
+   "refs": [],
+   "quote": "осим корисника протезе са Liner улошком, којима се не одобравају навлаке за батаљак"
+  },
+  {
+   "note": "1.1.3",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "approves the first stump sock (navlaka za bataljak) by certifying the order (ovjera naloga) after a prior decision of the Fund (rješenje Fonda), and each following one by certifying the order alone",
+   "conditions": [
+    "the note is printed under subgroup 1.1.3 (above-knee prostheses)"
+   ],
+   "values": {
+    "fund_decision_first_approval": "yes"
+   },
+   "refs": [],
+   "quote": "Прво одобравање навлаке за батаљак врши се овјером налога уз претходно доношење рјешења Фонда, а свако наредно само овјером налога."
+  },
+  {
+   "note": "1.4.3",
+   "modality": "permission",
+   "addressee": "insured person (able to walk)",
+   "action": "is approved orthopaedic shoes",
+   "conditions": [
+    "the insured person can move (walk)",
+    "any of: (1) because of a disease or deformity of the foot cannot use ready-made footwear; (2) orthopaedic footwear is necessary for using a lower-limb orthosis, an orthoprosthesis or a Chopart appliance; (3) the deformity cannot be corrected with orthopaedic insoles (in children)"
+   ],
+   "values": {},
+   "refs": [],
+   "quote": "Ортопедске ципеле се одобравају осигураном лицу које може да се креће (хода) уколико: 1) због болести или деформитета стопала не може да користи конфекцијску обућу, 2) је ортопедска обућа неопходна за коришћење ортозе за доње екстремитете, ортопротезе или Шопарт апарата, 3) се корекција деформитета не може постићи ортопедским улошцима (код дјеце)."
+  },
+  {
+   "note": "1.4.3",
+   "modality": "permission",
+   "addressee": "insured person (under 18, moving with a wheelchair)",
+   "action": "is approved orthopaedic shoes",
+   "conditions": [
+    "the insured person is up to 18 years old and moves with the help of a wheelchair",
+    "because of a disease or deformity of the foot cannot use ready-made footwear"
+   ],
+   "values": {
+    "age_years_max": 18
+   },
+   "refs": [],
+   "quote": "Ортопедске ципеле се одобравају осигураном лицу до 18 година које се креће уз помоћ инвалидских колица, а које због болести или деформитета стопала не може да користи конфекцијску обућу."
+  },
+  {
+   "note": "1.4.3",
+   "modality": "permission",
+   "addressee": "insured person",
+   "action": "has the right, with an orthopaedic shoe, also to a shoe for the healthy leg",
+   "conditions": [],
+   "values": {},
+   "refs": [],
+   "quote": "Осигурано лице уз ортопедску ципелу има право и на ципелу за здраву ногу."
+  },
+  {
+   "note": "1.4.3",
+   "modality": "permission",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "may approve only one device to an insured person aged from 3 to 18 full years who can walk: orthopaedic shoes or orthopaedic insoles",
+   "conditions": [
+    "the insured person is from 3 to 18 full years old",
+    "the insured person can move (walk)",
+    "the passive provision names no body; the Fund approves devices under this Pravilnik"
+   ],
+   "values": {
+    "age_years_min": 3,
+    "age_years_max": 18,
+    "count_max": 1
+   },
+   "refs": [],
+   "quote": "Осигураном лицу од навршене 3. до навршене 18. године, које може да се креће (хода), може се одобрити једно медицинско средство, и то ортопедске ципеле или ортопедски улошци."
+  },
+  {
+   "note": "1.5",
+   "modality": "permission",
+   "addressee": "insured person",
+   "action": "has the right to one of the devices 6020084, 6020077, 6020203, 6020204 or 6020239 (walking aids)",
+   "conditions": [],
+   "values": {
+    "count_max": 1
+   },
+   "refs": [],
+   "quote": "Осигурано лице има право на једно од медицинских средстава 6020084,6020077, 6020203, 6020204 или 6020239."
+  },
+  {
+   "note": "1.6",
+   "modality": "permission",
+   "addressee": "insured person",
+   "action": "receives for use only one wheelchair, as a rule after inpatient medical rehabilitation: for indoor or outdoor use, with one-hand drive, or an electric wheelchair with a battery",
+   "conditions": [
+    "as a rule after completed inpatient medical rehabilitation",
+    "provided that, in the opinion of the authorised doctor of the relevant branch of medicine, the insured person has the physical fitness and the intellectual and mental ability to operate it under the prescribed conditions"
+   ],
+   "values": {
+    "count_max": 1
+   },
+   "refs": [],
+   "quote": "Осигурано лице добија на употребу само једна инвалидска колица, по правилу након проведене стационарне медицинске рехабилитације, и то за собну или вањску употребу, са погоном на једну руку или електромоторна колица са акумулатором под условом да, према мишљењу овлашћеног доктора одговарајуће гране медицине има потребну физичку кондицију, те интелектуалну и психичку способност за управљање истим по прописаним условима."
+  },
+  {
+   "note": "1.6",
+   "modality": "permission",
+   "addressee": "insured person (up to 26, in regular schooling)",
+   "action": "has the right to one more wheelchair of standard make with manual drive, or a toilet wheelchair, whose duration is doubled",
+   "conditions": [
+    "exceptionally, as the commission (komisija) assesses",
+    "the insured person is up to 26 full years old and in regular schooling"
+   ],
+   "values": {
+    "age_years_max": 26,
+    "count": 1,
+    "duration_multiplier": 2
+   },
+   "refs": [],
+   "quote": "Изузетно, по процјени комисије осигурано лице до навршене 26. године живота, а које је на редовном школовању има право на још једна инвалидска колица стандардне израде на ручни погон или тоалетна колица, чији се рок трајања утврђује у двоструком трајању."
+  },
+  {
+   "note": "2.2",
+   "modality": "permission",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "may approve only one device to an insured person: glasses or contact lenses, as a specialist ophthalmologist assesses",
+   "conditions": [
+    "as assessed by a specialist ophthalmologist",
+    "the passive provision names no body; the Fund approves devices under this Pravilnik"
+   ],
+   "values": {
+    "count_max": 1
+   },
+   "refs": [],
+   "quote": "Осигураном лицу може се одобрити само једно медицинско средство, и то наочаре или контактна сочива по процјени доктора специјалисте офталмолога."
+  },
+  {
+   "note": "3",
+   "modality": "permission",
+   "addressee": "insured person (child up to 18, or in regular schooling up to 26)",
+   "action": "is approved two hearing aids in bilateral hearing loss",
+   "conditions": [
+    "bilateral hearing loss",
+    "a child up to 18 years of age, or a person in regular schooling up to 26 full years"
+   ],
+   "values": {
+    "count": 2,
+    "age_years_max": 26
+   },
+   "refs": [],
+   "quote": "Код обостраног губитка слуха за дјецу до 18 године живота, као и за вријеме редовног школовања до навршених 26 година живота одобравају се два слушна апарата."
+  },
+  {
+   "note": "3",
+   "modality": "permission",
+   "addressee": "insured person (from 18 to 65)",
+   "action": "is approved one hearing aid in bilateral hearing loss",
+   "conditions": [
+    "bilateral hearing loss",
+    "a person from 18 to 65 years of age"
+   ],
+   "values": {
+    "count": 1,
+    "age_years_min": 18,
+    "age_years_max": 65
+   },
+   "refs": [],
+   "quote": "Код обостраног губитка слуха за лица од 18 до 65 година живота одобрава се један слушни апарат."
+  },
+  {
+   "note": "7.2",
+   "modality": "permission",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "may approve a set of incontinence devices in combinations adapted to the insured person's individual needs, within a total of 90 pieces; the order is issued for three-month needs",
+   "conditions": [
+    "in certain medically indicated cases confirmed by the findings and opinion of at least two specialist doctors of particular specialties (urologist, neurologist or specialist in physical medicine and rehabilitation)",
+    "for the devices under row numbers 1 to 4 (as printed; under 7.2 these are 6020055, 6020069, 6020136 and 6020056, while the set printed below lists 6020055, 6020056, 6020247 and 6020213)",
+    "the passive provision names no body; the Fund approves devices under this Pravilnik"
+   ],
+   "values": {
+    "count_max": 90,
+    "order_period_months": 3
+   },
+   "refs": [
+    "Prilog 1 tač. 7.2.1",
+    "Prilog 1 tač. 7.2.4"
+   ],
+   "quote": "У одређеним медицински индикованим случајевима који су потврђени налазом и мишљењем најмање двају доктора специјалиста одређених грана специјалности (уролога, неуролога или специјалисте физикалне медицине и рехабилитације), код медицинских средстава под редним бројем од 1 до 4, може се одобрити сет медицинских средстава за инконтиненцију у комбинацијама које су прилагођене индивидуалним потребама осигураног лица, а у оквиру укупне количине од 90 комада (укупно 90 комада медицинских средстава из сета, у комбинацијама по индивидуалној потреби). Налог се издаје за тромјесечне потребе."
+  },
+  {
+   "note": "7.2",
+   "modality": "definition",
+   "addressee": "List of medical devices (Lista, Prilog 1 of this Pravilnik)",
+   "action": "the set of incontinence devices (a small table: number and name, code, quantity and duration) holds: (1) urine bag 6020055, 1 piece a day; (2) urinary condom 6020056, 1 piece a day; (3) single-use urinary catheter 6020247, 1 piece a day; (4) diapers 6020213, 1 piece a day",
+   "conditions": [],
+   "values": {
+    "count_per_day": 1
+   },
+   "refs": [],
+   "quote": "Број и назив: ____________________ Шифра: ____________ Количина и рок трајања 1. кеса за урин 6020055 1 комад дневно 2. уринарни кондом 6020056 1 комад дневно 3. уринарни катетер за једнократну употребу 6020247 1 комад дневно 4. пелене 6020213 1 комад дневно"
+  },
+  {
+   "note": "7.2",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "approves the first adult diapers (pelene za odrasle), also within the set, by certifying the order (ovjera naloga) after a prior decision of the Fund (rješenje Fonda), and each following one by certifying the order alone",
+   "conditions": [],
+   "values": {
+    "fund_decision_first_approval": "yes"
+   },
+   "refs": [],
+   "quote": "* Прво одобравање пелена за одрасле и у оквиру сета врши се овјером налога уз претходно доношење рјешења Фонда, а свако наредно само овјером налога."
+  },
+  {
+   "note": "7.2",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "determines the quantity of adult diapers under the rule for the set, where a set of incontinence devices is proposed for an insured person who already has adult diapers approved by a decision of the Fund in the quantity the Pravilnik prescribes",
+   "conditions": [
+    "the insured person already has the right to adult diapers by a decision of the Fund",
+    "a set of incontinence devices is proposed",
+    "the passive provision names no body"
+   ],
+   "values": {},
+   "refs": [],
+   "quote": "* Уколико се за осигураника који рјешењем Фонда већ има одобрено право на пелене за одрасле у количини прописаној правилником предложи одобравање сета медицинских средстава за инконтиненцију, количина пелена за одрасле се одређује у складу са правилом остваривања права на сет."
+  },
+  {
+   "note": "7.2",
+   "modality": "permission",
+   "addressee": "insured person (with a urostomy)",
+   "action": "has the right to stoma discs, paste, and a belt or girdle from the group of devices for the gastrointestinal system",
+   "conditions": [],
+   "values": {},
+   "refs": [
+    "Prilog 1 (7.1, devices for the gastrointestinal system)"
+   ],
+   "quote": "*Осигурано лице којем је изведена уростома има право на дискове за стому, пасту, каиш или појас из групе медицинских средстава за гастроинтестинални систем."
+  },
+  {
+   "note": "7.4",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "approves the first consumables for an insulin pump (potrošni materijal za insulinsku pumpu) by certifying the order (ovjera naloga) after a prior decision of the Fund (rješenje Fonda), and each following one by certifying the order alone",
+   "conditions": [
+    "'свако наредно сам овјером' is printed so ('сам' for 'само')"
+   ],
+   "values": {
+    "fund_decision_first_approval": "yes"
+   },
+   "refs": [],
+   "quote": "Прво одобравање потрошног материјала за инсулинску пумпу врши се овјером налога уз претходно доношење рјешења Фонда, а свако наредно сам овјером налога."
+  },
+  {
+   "note": "7.6",
+   "modality": "definition",
+   "addressee": "List of medical devices (Lista, Prilog 1 of this Pravilnik)",
+   "action": "the set for persons with epidermolysis bullosa holds: non-adherent absorbent sterile dressings; soft silicone bandage, non-adherent, permeable; non-adherent absorbent antimicrobial dressing; sterile non-woven pad; sterile woven gauze compress; antimicrobial sterile bandage absorbing exudate with hydrophilic gel; non-adhesive permeable wound bandage; non-sterile woven gauze on a roll; hypodermic needles; woven gauze compress; plaster on a reel; non-adhesive bandage for fixing a device; non-sterile wound irrigation solution; eye lubricant; gel to protect, relieve pain and help heal damaged tissue of the oral cavity; drops to moisten and care for the eye; Mepilex Transfer 20 cm x 50 cm; Tubifast (yellow, green, blue, 10 m); non-sterile gauze 10 m",
+   "conditions": [],
+   "values": {},
+   "refs": [],
+   "quote": "Сет медицинских средстава за обољеле од булозне епидермолизе садржи сљедеће: непријањајуће облоге, апсорбентне стерилне; мекани силиконски завој, непријањајући пропусан; непријањајућа облога, апсорбентна антимикробна; неткана подлога стерилна; стерилна компреса од газе, ткана; повој за апсорпцију ексудата са хидрофилним гелом, антимикробни, стерилни; нељепљиви повој за ране, пропусни; ткана газа у ролни, нестерилна; игле поткожне; ткана компреса од газе; фластер у колуту; нељепљиви завој за фиксирање медицинског средства; раствор за испирање рана, нестерилан; лубрикант за око; гел за заштиту, ублажавање бола, поспјешивање зарастања оштећеног ткива усне шупљине; капи за влажење и његу ока, Mepilex Transfer 20 cm x 50 cm, Tubifast (жути, зелени, плави – 10 m), нестерилна газу 10 m."
+  },
+  {
+   "note": "7.6",
+   "modality": "competence",
+   "addressee": "health insurance fund (Fond zdravstvenog osiguranja Republike Srpske)",
+   "action": "approves the first set for persons with epidermolysis bullosa by certifying the order (ovjera naloga) after a prior decision of the Fund (rješenje Fonda), and each following one by certifying the order alone",
+   "conditions": [],
+   "values": {
+    "fund_decision_first_approval": "yes"
+   },
+   "refs": [],
+   "quote": "* Прво одобравање сета медицинских средстава за обољеле од булозне епидермолизе врши се овјером налога уз претходно доношење рјешења Фонда, а свако наредно само овјером налога."
+  }
+ ]
+}
