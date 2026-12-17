@@ -12,15 +12,15 @@ Acts: 256 (227 with extracted norms). Techniques: 10. Pairs: 2560.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 0 | 29 | 222 | 4 | 0 | 0 | 0 | 1 | 255 |
-| finite_case | 0 | 29 | 221 | 6 | 0 | 0 | 0 | 0 | 256 |
-| threshold_grid | 0 | 29 | 221 | 6 | 0 | 0 | 0 | 0 | 256 |
-| dead_rule | 1 | 29 | 220 | 4 | 0 | 0 | 0 | 2 | 254 |
-| impossible_duty | 1 | 29 | 220 | 4 | 0 | 0 | 0 | 2 | 254 |
-| definition_defect | 0 | 0 | 200 | 4 | 0 | 0 | 0 | 52 | 204 |
-| gap | 0 | 29 | 222 | 5 | 0 | 0 | 0 | 0 | 256 |
-| temporal_scope | 0 | 29 | 223 | 4 | 0 | 0 | 0 | 0 | 256 |
-| joint_compliance | 0 | 29 | 223 | 4 | 0 | 0 | 0 | 0 | 256 |
+| semantic | 0 | 29 | 219 | 7 | 0 | 0 | 0 | 1 | 255 |
+| finite_case | 0 | 29 | 218 | 9 | 0 | 0 | 0 | 0 | 256 |
+| threshold_grid | 0 | 29 | 218 | 9 | 0 | 0 | 0 | 0 | 256 |
+| dead_rule | 1 | 29 | 217 | 7 | 0 | 0 | 0 | 2 | 254 |
+| impossible_duty | 1 | 29 | 217 | 7 | 0 | 0 | 0 | 2 | 254 |
+| definition_defect | 0 | 0 | 197 | 7 | 0 | 0 | 0 | 52 | 204 |
+| gap | 0 | 29 | 219 | 8 | 0 | 0 | 0 | 0 | 256 |
+| temporal_scope | 0 | 29 | 220 | 7 | 0 | 0 | 0 | 0 | 256 |
+| joint_compliance | 0 | 29 | 220 | 4 | 0 | 0 | 3 | 0 | 253 |
 | amendment_regression | 0 | 0 | 124 | 0 | 0 | 22 | 109 | 1 | 124 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,8 +39,8 @@ Acts: 256 (227 with extracted norms). Techniques: 10. Pairs: 2560.
 | other | 0 | 16 | 127 | 9 | 0 | 0 | 8 | 0 | 152 |
 | pensions | 0 | 0 | 76 | 0 | 0 | 1 | 3 | 0 | 76 |
 | procurement | 0 | 0 | 216 | 3 | 0 | 1 | 19 | 31 | 219 |
-| property | 0 | 0 | 308 | 0 | 0 | 1 | 11 | 0 | 308 |
-| spatial-planning | 0 | 0 | 30 | 0 | 0 | 0 | 0 | 0 | 30 |
+| property | 0 | 0 | 290 | 16 | 0 | 1 | 13 | 0 | 306 |
+| spatial-planning | 0 | 0 | 21 | 8 | 0 | 0 | 1 | 0 | 29 |
 | taxes | 0 | 112 | 262 | 0 | 0 | 5 | 10 | 11 | 374 |
 
 ## By legal order
@@ -51,7 +51,7 @@ Acts: 256 (227 with extracted norms). Techniques: 10. Pairs: 2560.
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-unsko-sanski | 0 | 0 | 133 | 18 | 0 | 0 | 9 | 0 | 151 |
 | fbih | 0 | 104 | 378 | 20 | 0 | 6 | 16 | 6 | 502 |
-| rs | 0 | 32 | 935 | 0 | 0 | 4 | 47 | 12 | 967 |
+| rs | 0 | 32 | 908 | 24 | 0 | 4 | 50 | 12 | 964 |
 | state | 0 | 48 | 465 | 3 | 0 | 8 | 28 | 38 | 516 |
 
 ## Acts with recorded analysis
@@ -79,7 +79,10 @@ Acts: 256 (227 with extracted norms). Techniques: 10. Pairs: 2560.
 | `rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
+| `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `rs/zakon-o-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
+| `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -123,6 +126,7 @@ Acts: 256 (227 with extracted norms). Techniques: 10. Pairs: 2560.
 - `documentation/ledger/seed.json (MH-366)`
 - `documentation/ledger/seed.json (MH-370)`
 - `documentation/ledger/seed.json (MH-394)`
+- `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-500.json (MH-500)`
 - `documentation/screening/mh-506.json (MH-506)`
 
