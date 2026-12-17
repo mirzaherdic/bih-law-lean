@@ -2,6 +2,114 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "fbih-zor-38",
+      "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
+      "module": "BihLaw.Discovery.FbihZor38",
+      "rules": 2,
+      "features": [
+        {
+          "field": "category",
+          "kind": "enum",
+          "values": [
+            "maloljetni",
+            "trudnica",
+            "majka",
+            "samohrani",
+            "ostali"
+          ],
+          "article": "čl. 38 st. 3"
+        },
+        {
+          "field": "consent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 38 st. 4"
+        }
+      ],
+      "assignments": 10,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 38 st. 1",
+          "status": "unsupported",
+          "why": "the duty to work overtime on the employer's request under open terms ('više sile', 'neophodne potrebe') and its weekly ceiling ('najviše do osam sati sedmično'): another measure (weekly hours) than the child's age, and a duty whose conditions the grid cannot decide; whether st. 3 is an exception to it is read in BIH-0055's terms, not searched"
+        },
+        {
+          "article": "čl. 38 st. 2",
+          "status": "unsupported",
+          "why": "a duty to inform the inspectorate after three weeks without a break or ten weeks in a year: another conduct (a notice), counted in weeks, which cannot clash with the allowance or prohibition of overtime"
+        },
+        {
+          "article": "čl. 38 st. 5",
+          "status": "unsupported",
+          "why": "the inspectorate's duty to forbid overtime introduced against st. 1–4: it follows the outcome of the other paragraphs and adds no condition"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 38 st. 3",
+                "čl. 38 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "category": "trudnica",
+                  "consent": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 38 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "category": "maloljetni",
+                  "consent": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0055",
+                  "status": "rejected",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0055",
+          "role": "positive control (rejected: settled by lex specialis)",
+          "found": true,
+          "verdict": "settled"
+        }
+      ]
+    },
+    {
       "id": "pkopip-18-2",
       "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
       "module": "BihLaw.Discovery.Pkopip18",
@@ -105,23 +213,37 @@
       "known": []
     },
     {
-      "id": "pppnip-24",
-      "title": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: which organisational unit decides a request for deferred payment, by the principal debt",
-      "module": "BihLaw.Discovery.Pppnip24",
+      "id": "rs-zor-61",
+      "title": "RS Zakon o radu čl. 61 st. 2–3: the yearly ceiling on a worker's overtime hours, and the higher maximum a collective agreement may fix",
+      "module": "BihLaw.Discovery.RsZor61",
       "rules": 2,
-      "features": [],
-      "assignments": 1,
-      "exceptions": [],
+      "features": [
+        {
+          "field": "agreement",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 61 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 61 st. 2",
+          "exception": "čl. 61 st. 3",
+          "when": {
+            "agreement": true
+          },
+          "reading": "'Izuzetno od stava 2. ovog člana' makes st. 3 an express exception to st. 2: where a collective agreement fixes the maximum under st. 3, the 180-hour ceiling of st. 2 does not apply, so st. 2 is read for the other workers only. Read without it, st. 2 forbids and st. 3 allows the hours from 181 to 230 for one worker: the noexc variant shows that collision."
+        }
+      ],
       "outside": [
         {
-          "article": "čl. 24 st. 2",
+          "article": "čl. 61 st. 1",
           "status": "unsupported",
-          "why": "another question (whether deferral within the regular period may be granted at all, on the amount deferred), not which unit decides; no other rule of the act answers that question on a threshold, so a grid has nothing to set it against"
-        },
-        {
-          "article": "čl. 24 st. 3",
-          "status": "unsupported",
-          "why": "ceilings on the period of the deferral, counted in years: another measure and another outcome than the competence of st. 1"
+          "why": "weekly and daily ceilings: other measures than the yearly hours this schedule sorts. st. 3 lets the collective agreement raise only the yearly maximum, so it neither widens nor collides with st. 1 (both clauses of st. 1 are prohibitions of the same kind, which cannot clash with each other)"
         }
       ],
       "variants": [
@@ -129,39 +251,188 @@
           "name": "text",
           "kind": "text",
           "overlaps": "none",
-          "gaps": "found",
-          "gap_points": [
-            {
-              "assignment": 0,
-              "features": {},
-              "point": [
-                30000
-              ]
-            }
-          ],
+          "gaps": "not searched",
+          "gap_points": [],
           "unreachable": [],
           "collisions": []
         },
         {
-          "name": "fening",
+          "name": "noexc",
           "kind": "reading",
-          "overlaps": "none",
-          "gaps": "found",
-          "gap_points": [
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
             {
-              "assignment": 0,
-              "features": {},
-              "point": [
-                3000000
-              ]
+              "pair": [
+                "čl. 61 st. 2",
+                "čl. 61 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "agreement": true
+                },
+                "point": [
+                  181
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "agreement": false
+                },
+                "point": [
+                  181
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "agreement": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
             }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 61 st. 2",
+            "čl. 61 st. 3"
           ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "agreement": true
+            },
+            "point": [
+              181
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "rs-zpio-85",
+      "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
+      "module": "BihLaw.Discovery.RsZpio85",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 85 st. 2",
+          "status": "unsupported",
+          "why": "a floor for every lowest pension, below each floor of st. 3: lower bounds of one pension are compatible, so it cannot clash with a band; it is the only floor below 15 years of service, which is why the gap domain starts at 15"
+        },
+        {
+          "article": "čl. 85 st. 1",
+          "status": "unsupported",
+          "why": "the duty to pay the lowest pension where the pension determined is lower: a pension amount compared with a computed floor (a share of an average), which the grid does not take"
+        },
+        {
+          "article": "čl. 85 st. 4",
+          "status": "unsupported",
+          "why": "a competence of the Government to set the amounts by an act; no condition on the length of service"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
           "unreachable": [],
           "collisions": []
         }
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "usk-pson-40",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 40 st. 5: the primary school director's pay supplement by the number of pupils",
+      "module": "BihLaw.Discovery.UskPson40",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 40 st. 5 tač. a",
+                "čl. 40 st. 5 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  400
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  401
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0270",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0270",
+          "role": "positive control (found by reading, MH-149)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
     },
     {
       "id": "zbanke-fbih-90",
@@ -1994,40 +2265,6 @@
           "verdict_without": "genuine"
         }
       ],
-      "known": []
-    },
-    {
-      "id": "zkonc-rs-30j",
-      "title": "Zakon o koncesijama RS čl. 30j st. 1–2: the correction coefficient of the hunting concession fee for the right granted, by the value of the planned investment",
-      "module": "BihLaw.Discovery.Zkonc30j",
-      "rules": 2,
-      "features": [],
-      "assignments": 1,
-      "exceptions": [],
-      "outside": [
-        {
-          "article": "čl. 30j st. 1",
-          "status": "unsupported",
-          "why": "the fee itself is computed from the coefficient and the investment (a product), a computed outcome; only the coefficient each band fixes is searched"
-        },
-        {
-          "article": "čl. 30j st. 4",
-          "status": "unsupported",
-          "why": "the fee for use is a share of another amount (the value of the game planned for culling) with no threshold condition: a computed outcome, and another fee than the one st. 2 sorts"
-        }
-      ],
-      "variants": [
-        {
-          "name": "text",
-          "kind": "text",
-          "overlaps": "none",
-          "gaps": "none",
-          "gap_points": [],
-          "unreachable": [],
-          "collisions": []
-        }
-      ],
-      "removed_by_exceptions": [],
       "known": []
     }
   ]

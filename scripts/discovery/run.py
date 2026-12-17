@@ -73,6 +73,14 @@ measures stay unsupported. Ceiling words also include 'ne smije prelaziti', 'ne 
 veće od', 'ne može preći' and 'ne može … imati … koji prelazi'. A citation may name a clause of a sentence
 (`čl. 94 st. 4 clause 2`: split at ', a ' and ', niti '). A measure may list several `share_words` when the act
 writes it in several ways, each in one of its quotes (`evidence`, `also`), backed by its definition (`defined`).
+
+MH-525: counted units. A measure's unit may be a counted unit of `COUNTED_UNITS` ('dan', 'radni dan', 'sedmica',
+'mjesec', 'godina', 'sat', 'radnik', 'član', 'lice', 'učenik', …) or a date counted in days from the epoch the unit
+states ('dan od 1.1.2000'). Its thresholds are counts in digits or number words just before a word naming the unit
+(`counted_amounts`; the first number of a range 'od 400 do 600 učenika' shares the unit word), or dates of the quote,
+with the counted endpoint words (`counted_endpoint`: 'najmanje', 'najviše', 'ne više od', 'duže od', 'stariji od', …,
+'nije' inverting; an 'i više' after the count, `endpoint_at`). Units are never converted into each other. KM and
+fening thresholds are checked exactly as before. A canton's schedule names the canton (`canton_name`).
 """
 import argparse
 import itertools
@@ -207,6 +215,166 @@ def to_fening(k: int, unit: str) -> int:
     return k * UNIT_FACTOR[unit]
 
 
+# MH-525: counted whole units. A measure counted in one of these units (or in days from a stated epoch, a date) has
+# its thresholds checked as counts written in digits ('10', '1.000') or in number words ('deset', 'dvadeset i pet')
+# just before a word that names the unit. Units are never converted into each other: a calendar day is not a
+# working day ('radni dan'), a month is not 30 days. The KM path above is unchanged.
+COUNTED_UNITS = {
+    "dan": r"(?:kalendarsk(?:i|a|ih|og|om)\s+)?dan(?:a|u|e|i)?",  # calendar days ('15 dana', '15 kalendarskih dana')
+    "radni dan": r"radn(?:i|a|ih|og|om|im)\s+dan(?:a|u|e|i)?",
+    "sedmica": r"sedmic(?:a|e|u|i|ama)|nedjelj(?:a|e|u|i|ama)",
+    "mjesec": r"mj?esec(?:a|i|u|e|ima)?",
+    "godina": r"godin(?:a|e|u|i|ama)",
+    "sat": r"sat(?:a|i|u|ima)?|čas(?:a|ova|u|ovi|ovima)?",
+    "radnik": r"radni(?:k|ka|ke|ku|ci|cima)|zaposlen(?:i|ih|ima|ik|ika|ike|ici)",
+    "član": r"član(?:a|ova|ovi|u|om|ove)?",
+    "lice": r"lic(?:e|a|u|ima)|osob(?:a|e|u|i|ama)",
+    "učenik": r"učeni(?:k|ka|ke|ci|cima)",
+    "student": r"student(?:a|i|e|ima)?",
+    "predstavnik": r"predstavni(?:k|ka|ke|ci|cima)",
+    "glas": r"glas(?:a|ova|ovi)?",
+    "poslanik": r"poslani(?:k|ka|ke|ci|cima)",
+    "delegat": r"delegat(?:a|i|e)?",
+    "zastupnik": r"zastupni(?:k|ka|ke|ci|cima)",
+    "sudija": r"sudij(?:a|e|u|ama)",
+    "mjesto": r"mjest(?:o|a|ima)",
+    "krevet": r"krevet(?:a|i|e)?",
+    "bod": r"bod(?:a|ova|ovi)?",
+}
+EPOCH_UNIT = re.compile(r"^dan od (\d{1,2})\.(\d{1,2})\.(\d{4})$")  # a date: days counted from the stated epoch
+NUM_ONES = {"jedan": 1, "jedna": 1, "jedno": 1, "jednog": 1, "jednu": 1, "jedne": 1, "jednoj": 1, "jednom": 1,
+            "dva": 2, "dvije": 2, "dvaju": 2, "tri": 3, "triju": 3, "četiri": 4, "pet": 5, "šest": 6, "sedam": 7,
+            "osam": 8, "devet": 9}
+NUM_TEENS = {"deset": 10, "jedanaest": 11, "dvanaest": 12, "trinaest": 13, "četrnaest": 14, "petnaest": 15,
+             "šesnaest": 16, "sedamnaest": 17, "osamnaest": 18, "devetnaest": 19}
+NUM_TENS = {"dvadeset": 20, "trideset": 30, "četrdeset": 40, "pedeset": 50, "šezdeset": 60, "sedamdeset": 70,
+            "osamdeset": 80, "devedeset": 90}
+NUM_HUNDREDS = {"sto": 100, "stotinu": 100, "dvjesto": 200, "dvjesta": 200, "tristo": 300, "trista": 300,
+                "četiristo": 400, "petsto": 500, "šeststo": 600, "sedamsto": 700, "osamsto": 800, "devetsto": 900}
+NUM_WORDS = {**NUM_ONES, **NUM_TEENS, **NUM_TENS, **NUM_HUNDREDS}
+
+
+def _alt(d: dict) -> str:
+    return r"\b(?:" + "|".join(sorted(d, key=len, reverse=True)) + r")\b"
+
+
+_O, _TEEN, _T, _H = _alt(NUM_ONES), _alt(NUM_TEENS), _alt(NUM_TENS), _alt(NUM_HUNDREDS)
+_SEP = r"\s+(?:i\s+)?"
+_BELOW100 = rf"(?:{_T}(?:{_SEP}{_O})?|{_TEEN}|{_O})"
+NUMBER_WORDS = rf"(?:{_H}(?:{_SEP}{_BELOW100})?|{_BELOW100})"
+NUMBER_DIGITS = r"(?:\d{1,3}(?:\.\d{3})+|\d+)(?![.,]\d)"
+MONTHS = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "augusta", "septembra", "oktobra",
+          "novembra", "decembra"]
+DATE = re.compile(r"(?<![\d.])(\d{1,2})\.\s*(?:(\d{1,2})\.|(" + "|".join(MONTHS) + r"))\s*((?:19|20)\d{2})\b", re.I)
+
+
+def number_value(s: str) -> int:
+    """'1.000' -> 1000; 'dvadeset i pet' -> 25 (the grammar of NUMBER_WORDS: the parts add up)."""
+    s = norm_ws(s.lower())
+    if s[0].isdigit():
+        return int(s.replace(".", ""))
+    return sum(NUM_WORDS[t] for t in s.split(" ") if t != "i")
+
+
+def known_unit(unit: str) -> bool:
+    return unit in UNIT_FACTOR or unit in COUNTED_UNITS or EPOCH_UNIT.match(unit or "") is not None
+
+
+def counted_amounts(text: str, unit: str) -> list[tuple[int, int]]:
+    """Each count of `unit` in the text: (value, start offset). A count is a number in digits or words followed by a
+    word naming the unit ('deset časova', '180 časova', 'najmanje pet članova'; 'navršenih'/'punih' may stand between);
+    a date unit ('dan od 1.1.2000') takes each calendar date of the text as the days from that epoch."""
+    import datetime
+    m = EPOCH_UNIT.match(unit)
+    if m:
+        epoch = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        out = []
+        for d in DATE.finditer(text):
+            month = int(d.group(2)) if d.group(2) else MONTHS.index(d.group(3).lower()) + 1
+            try:
+                day = datetime.date(int(d.group(4)), month, int(d.group(1)))
+            except ValueError:
+                continue
+            if day >= epoch:
+                out.append(((day - epoch).days, d.start()))
+        return out
+    counts = list(count_re(unit).finditer(text))
+    out = [(number_value(x.group(1)), x.start()) for x in counts]
+    # the first number of a range whose unit word follows the second ('od 400 do 600 učenika', '18 i 30 godina'),
+    # unless it starts inside a count ('dvadeset i pet dana' is 25, not a range from 20 to 5)
+    out += [(number_value(x.group(1)), x.start()) for x in range_re(unit).finditer(text)
+            if not any(c.start() <= x.start() < c.end() for c in counts)]
+    return sorted(out, key=lambda vp: vp[1])
+
+
+_NUM = rf"({NUMBER_DIGITS}|{NUMBER_WORDS})"
+_QUAL = r"(?:(?:navršen|pun)\w*\s+)?"
+
+
+def count_re(unit: str) -> re.Pattern:
+    """A count of a counted unit: a number, then (after 'navršenih'/'punih') a word naming the unit."""
+    return re.compile(rf"(?<![\w.,]){_NUM}\s+{_QUAL}(?:{COUNTED_UNITS[unit]})\b", re.I)
+
+
+def range_re(unit: str) -> re.Pattern:
+    """A range whose unit word follows only its second number: group 1 is the first number."""
+    return re.compile(rf"(?<![\w.,]){_NUM}(?:\s*[-–]\s*|\s+(?:do|i)\s+)(?=(?:{NUMBER_DIGITS}|{NUMBER_WORDS})\s+{_QUAL}"
+                      rf"(?:{COUNTED_UNITS[unit]})\b)", re.I)
+
+
+# An endpoint written after the count ('za 15 godina penzijskog staža i više'): at most three words between.
+POSTFIX_ENDPOINT = re.compile(r"(?:\s+[a-zčćšđž]+){0,3}?\s+i\s+(više|duže|starij\w*|manje|kraće|mlađ\w*)\b", re.I)
+
+
+def counted_endpoint(before: str) -> str | None:
+    """The endpoint the words just before a count give (MH-525): 'najmanje', 'ne manje od' (ge); 'najviše', 'ne više
+    od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
+    'prije' (lt); 'od' (ge). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le)."""
+    w = norm_ws(before.lower())
+    if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
+        return endpoint(before)
+    pats = [("ge", r"(^|\s)najmanje$"),
+            ("le", r"(^|\s)najviše$"),
+            ("gt", r"(^|\s)(duž[iae]|starij[iae]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać[iae]|mlađ[iae]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("ge", r"(^|\s)od$"),
+            ("le", r"(^|\s)do$")]
+    for op, pat in pats:
+        m = re.search(pat, w)
+        if m:
+            negated = re.search(r"(^|\s)(ne|nije|nisu)$", w[:m.start()].rstrip()) is not None
+            return INVERT[op] if negated else op
+    return None
+
+
+def unit_amounts(text: str, unit: str) -> list[tuple[int, int]]:
+    """The amounts of `unit` in the text: KM amounts in fening for KM and fening (unchanged), counts otherwise."""
+    return km_amounts(text) if unit in UNIT_FACTOR else counted_amounts(text, unit)
+
+
+def unit_value(k: int, unit: str) -> int:
+    """A threshold as `unit_amounts` gives it: fening for KM and fening, the count itself otherwise."""
+    return to_fening(k, unit) if unit in UNIT_FACTOR else k
+
+
+def unit_endpoint(before: str, unit: str) -> str | None:
+    return endpoint(before) if unit in UNIT_FACTOR else counted_endpoint(before)
+
+
+def endpoint_at(text: str, pos: int, unit: str) -> str | None:
+    """The endpoint of the amount at `pos`: the words before it (KM as before; counted units by `counted_endpoint`),
+    or for a count with none before it, an 'i više' / 'i manje' just after its unit word (MH-525)."""
+    if unit in UNIT_FACTOR:
+        return endpoint(text[:pos][-60:])
+    got = counted_endpoint(text[:pos][-60:])
+    if got is None and not EPOCH_UNIT.match(unit):
+        m = count_re(unit).match(text, pos)
+        post = POSTFIX_ENDPOINT.match(text, m.end()) if m else None
+        if post:
+            got = "le" if re.match(r"manje|kraće|mlađ", post.group(1), re.I) else "ge"
+    return got
+
+
 def features(sch: dict) -> list[dict]:
     return sch.get("features", [])
 
@@ -232,6 +400,8 @@ def atom_parts(atom) -> tuple[str, str, int, dict]:
 
 ENDPOINT_WORD = re.compile(r"\b(do|od|manj\w*|već\w*|viš\w*|niž\w*|ispod|prelazi|jednak\w*|nije)\b")
 REF_PHRASE = re.compile(r"\bvrijednost\w*\s+(?:nabavke\s+)?iz\b")
+COUNTED_ENDPOINT_WORD = re.compile(r"\b(do|od|najmanje|najviše|manj\w*|već\w*|viš\w*|niž\w*|ispod|iznad|preko|duž\w*|"
+                                   r"krać\w*|starij\w*|mlađ\w*|nakon|poslije|prije|prelazi|jednak\w*|nije)\b")
 
 
 def cite_parts(cite: str) -> tuple[str, str | None]:
@@ -242,9 +412,13 @@ def cite_parts(cite: str) -> tuple[str, str | None]:
 def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cite: str, units: dict,
                altered: bool, label: str) -> list[str]:
     """The evidence of one threshold: in the quote (with its endpoint words before it, or shared with an
-    earlier amount), or in another provision the quote refers to."""
+    earlier amount), or in another provision the quote refers to. KM and fening thresholds are KM amounts of the
+    text; a counted unit's (MH-525) are counts of that unit (`counted_amounts`, `counted_endpoint`)."""
     problems = []
-    f = to_fening(k, units[measure])
+    unit = units[measure]
+    if not known_unit(unit):
+        return [f"{label}: unit '{unit}' of {measure} is not a known unit (KM, fening, a counted unit or a date)"]
+    f = unit_value(k, unit)
     if src.get("ref"):
         rt = locate(arts, src["ref"])
         if rt is None:
@@ -254,9 +428,9 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
             problems.append(f"{label}: the quote of {src['ref']} is not verbatim")
         if norm_ws(words) not in norm_ws(q):
             problems.append(f"{label}: the words referring to {src['ref']} are not in the quote")
-        hits = [pos for v, pos in km_amounts(rq) if v == f]
+        hits = [pos for v, pos in unit_amounts(rq, unit) if v == f]
         if not hits:
-            problems.append(f"{label}: threshold {k} {units[measure]} is not an amount of the quote of {src['ref']}")
+            problems.append(f"{label}: threshold {k} {unit} is not an amount of the quote of {src['ref']}")
         art, para = cite_parts(src["ref"])
         if art == cite_parts(cite)[0]:
             if para and f"({para})" not in words:
@@ -269,31 +443,32 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
             problems += check_atom(op, measure, k, {"shared": src["shared"]}, rq, arts, src["ref"], units, False,
                                    f"{label} (in {src['ref']})")
         elif src.get("inherit"):
-            if hits and not any(endpoint(rq[:pos][-60:]) == op for pos in hits):
-                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words of {src['ref']} say")
+            if hits and not any(endpoint_at(rq, pos, unit) == op for pos in hits):
+                problems.append(f"{label}: endpoint {op} for {k} {unit} not what the words of {src['ref']} say")
         else:
             m = REF_PHRASE.search(words)
-            got = endpoint(words[:m.start()] + " ") if m else None
+            got = unit_endpoint(words[:m.start()] + " ", unit) if m else None
             if got != op:
-                problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({got})")
+                problems.append(f"{label}: endpoint {op} for {k} {unit} not what the words say ({got})")
         return problems
-    hits = [pos for v, pos in km_amounts(q) if v == f]
+    hits = [pos for v, pos in unit_amounts(q, unit) if v == f]
     if not hits:
-        return [f"{label}: threshold {k} {units[measure]} is not an amount of the quote"]
+        return [f"{label}: threshold {k} {unit} is not an amount of the quote"]
     if altered:
         return []
     if src.get("shared"):
         words = src["shared"]
+        between = ENDPOINT_WORD if unit in UNIT_FACTOR else COUNTED_ENDPOINT_WORD
         ok = False
         for pos in hits:
             i = q.rfind(words, 0, pos)
-            if i >= 0 and not ENDPOINT_WORD.search(q[i + len(words):pos].lower()):
+            if i >= 0 and not between.search(q[i + len(words):pos].lower()):
                 ok = True
-        if not ok or endpoint(words + " ") != op:
-            problems.append(f"{label}: endpoint {op} for {k} {units[measure]} is not shared from '{words}'")
-    elif not any(endpoint(q[:pos][-60:]) == op for pos in hits):
-        got = sorted({str(endpoint(q[:pos][-60:])) for pos in hits})
-        problems.append(f"{label}: endpoint {op} for {k} {units[measure]} not what the words say ({', '.join(got)})")
+        if not ok or unit_endpoint(words + " ", unit) != op:
+            problems.append(f"{label}: endpoint {op} for {k} {unit} is not shared from '{words}'")
+    elif not any(endpoint_at(q, pos, unit) == op for pos in hits):
+        got = sorted({str(endpoint_at(q, pos, unit)) for pos in hits})
+        problems.append(f"{label}: endpoint {op} for {k} {unit} not what the words say ({', '.join(got)})")
     return problems
 
 
@@ -706,6 +881,18 @@ def norms_index(act_dir: str, root: Path = ROOT) -> dict:
     return out
 
 
+def findings_jurisdiction(sch: dict) -> str:
+    """The jurisdiction as findings.json writes it: a canton's corpus code 'canton-unsko-sanski' is 'canton:' with the
+    schedule's `canton_name` ('canton:Unsko-sanski', MH-525); the others are the same."""
+    j = sch["jurisdiction"]
+    return f"canton:{sch.get('canton_name', '')}" if j.startswith("canton-") else j
+
+
+def lean_jurisdiction(sch: dict) -> str:
+    j = sch["jurisdiction"]
+    return f".canton {lean_str(sch.get('canton_name', ''))}" if j.startswith("canton-") else f".{j}"
+
+
 def validate(sch: dict, root: Path = ROOT) -> list[str]:
     """Every link between the schedule and the corpus, checked mechanically."""
     problems = []
@@ -715,6 +902,10 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
         want = meta["title"] if key == "act" else meta[key]
         if sch[key] != want:
             problems.append(f"{sch['id']}: {key} '{sch[key]}' differs from meta.json '{want}'")
+    if sch["jurisdiction"].startswith("canton-"):
+        name = sch.get("canton_name") or ""
+        if "canton-" + name.lower().replace(" ", "-") != sch["jurisdiction"]:
+            problems.append(f"{sch['id']}: a canton's schedule needs canton_name matching {sch['jurisdiction']}")
     norms = norms_index(sch["act_dir"], root)
     evid = [e for m in sch["measures"] for e in measure_quotes(m)] + [o for o in sch.get("outside", [])]
     if sch.get("domain"):
@@ -736,6 +927,9 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
     fields = [m["field"] for m in sch["measures"]]
     if len(set(fields)) != len(fields):
         problems.append(f"{sch['id']}: duplicate measure field")
+    for m in sch["measures"]:  # MH-525: KM, fening, a counted unit (COUNTED_UNITS) or a date ('dan od 1.1.2000')
+        if not known_unit(m.get("unit", "")):
+            problems.append(f"{sch['id']}: measure {m['field']} has an unknown unit '{m.get('unit')}'")
     for k in sch.get("constraints", []):
         if k["left"] not in fields or k["right"] not in fields or k["op"] not in OPS:
             problems.append(f"{sch['id']}: constraint {k} names an undeclared measure or endpoint")
@@ -912,7 +1106,7 @@ def defs_text(sch: dict) -> str:
     out_ty = out_type(sch)
     lines = [f"/-- The source of a provision of the {sch['act']} ({sch['gazette']}). -/",
              "def src (article : String) : Source :=",
-             f"  {{ jurisdiction := .{sch['jurisdiction']}, rank := .{sch['rank']}, act := {lean_str(sch['act'])},",
+             f"  {{ jurisdiction := {lean_jurisdiction(sch)}, rank := .{sch['rank']}, act := {lean_str(sch['act'])},",
              f"    gazette := {lean_str(sch['gazette'])}, article }}", ""]
     lines += features_text(sch)
     if oc["kind"] in ("enum", "set"):
@@ -1195,7 +1389,7 @@ def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict,
     that act."""
     out = []
     for f in findings:
-        same = [n["act"] == sch["act"] and n["jurisdiction"] == sch["jurisdiction"] for n in f["norms"]]
+        same = [n["act"] == sch["act"] and n["jurisdiction"] == findings_jurisdiction(sch) for n in f["norms"]]
         arts = {n["article"] for n, ok in zip(f["norms"], same) if ok}
         if all(c in arts for c in pair):
             out.append(({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, all(same)))
@@ -1288,7 +1482,7 @@ def candidate(sch: dict, c: dict) -> dict:
     meta = json.loads((ROOT / "corpus" / sch["act_dir"] / "meta.json").read_text(encoding="utf8"))
     x, y = c["pair"]
     w = witness_doc(sch, c["witness"])
-    norms = [{"jurisdiction": sch["jurisdiction"], "rank": sch["rank"], "act": sch["act"], "gazette": sch["gazette"],
+    norms = [{"jurisdiction": findings_jurisdiction(sch), "rank": sch["rank"], "act": sch["act"], "gazette": sch["gazette"],
               "article": cite, "url": meta["source_urls"][0], "quote": rules[cite]["evidence"]} for cite in (x, y)]
     dup = c["duplicates"]
     if c["constraints_broken"]:

@@ -351,8 +351,17 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
-  it, is read as the amount; 'preko X' is above X, MH-508). Counted measures (days, months, years, persons, hours,
-  dates) have no evidence check yet (MH-525): a group of them is not written as a schedule. `--search --only ID…`
+  it, is read as the amount; 'preko X' is above X, MH-508). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
+  in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
+  'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od
+  1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just
+  before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
+  number shares the unit word), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
+  add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
+  od' (lt), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
+  after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
+  converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. A
+  canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`
   (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
   (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
 - A raw collision is matched against `findings.json` and exported as a draft

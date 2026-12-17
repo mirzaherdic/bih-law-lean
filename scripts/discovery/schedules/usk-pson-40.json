@@ -1,0 +1,115 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+  "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+  "version": "20/24 as published (no amending act found, BIH-0270)",
+  "id": "usk-pson-40",
+  "module": "UskPson40",
+  "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 40 st. 5: the primary school director's pay supplement by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A primary school whose director is recognised a pay supplement (čl. 40 st. 5), by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika škole",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 40 st. 5 tač. a",
+        "quote": "škola koja ima do 400 učenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Supplement",
+    "doc": "the director's pay supplement",
+    "values": [
+      {
+        "ctor": "d10",
+        "label": "od 10%"
+      },
+      {
+        "ctor": "d15",
+        "label": "od 15%"
+      },
+      {
+        "ctor": "d20",
+        "label": "od 20%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every primary school: st. 5 gives every director a supplement ('Direktoru se priznaje dodatak na platu kako slijedi')",
+    "evidence": {
+      "article": "čl. 40 st. 5",
+      "quote": "Direktoru se priznaje dodatak na platu kako slijedi:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 40 st. 5 tač. a",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-40-5-ta",
+      "when": [
+        [
+          "le",
+          "pupils",
+          400
+        ]
+      ],
+      "out": "d10",
+      "evidence": "škola koja ima do 400 učenika, priznaje se dodatak na platu direktoru škole od 10%"
+    },
+    {
+      "cite": "čl. 40 st. 5 tač. b",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-40-5-tb",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          400
+        ],
+        [
+          "le",
+          "pupils",
+          600
+        ]
+      ],
+      "out": "d15",
+      "evidence": "škola koja ima od 400 do 600 učenika, priznaje se dodatak na platu direktoru škole od 15%"
+    },
+    {
+      "cite": "čl. 40 st. 5 tač. c",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-40-5-tc",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          600
+        ]
+      ],
+      "out": "d20",
+      "evidence": "škola koja ima preko 600 učenika, priznaje se dodatak na platu direktoru škole od 20%"
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils, a whole count. 'do 400 učenika' and 'od 400 do 600 učenika' are read inclusively ('do', 'od'), 'preko 600 učenika' strictly (MH-508); the same bylaw writes 'manje od 250' where it means below (čl. 11 st. 5), so 'do' is not read as 'manje od' here.",
+    "The outcome is the supplement recognised; two different supplements for one director's pay clash (Outcomes.exact)."
+  ],
+  "outside": [],
+  "known": [
+    {
+      "finding": "BIH-0270",
+      "pair": [
+        "čl. 40 st. 5 tač. a",
+        "čl. 40 st. 5 tač. b"
+      ],
+      "role": "positive control (found by reading, MH-149)"
+    }
+  ]
+}
