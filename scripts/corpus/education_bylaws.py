@@ -76,6 +76,17 @@ NO_AMENDMENT = ("Amendments: " + RS_TOC + " list this act and no act amending or
                 "with 'OBRAZOVANJ' for every act on education); the Ministry's page of January 2026 lists none either.")
 
 
+# MH-484: the RS rulebook on election to academic titles (Zakon o visokom obrazovanju čl. 87), from the gazette pages of
+# 69/23 posted by the University of East Sarajevo's Faculty of Orthodox Theology and the Ministry's signed copy of 53/24.
+IZBOR_SLUG = "pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja"
+IZBOR_69_23 = ("https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2024/02/"
+               "Sluzbeni-glasnik-RS-69-23-pravilnik-objasnjenja-za-izbor-u-zvanje.pdf")
+IZBOR_53_24 = "https://www.ues.rs.ba/wp-content/uploads/2025/09/13.1.-Pravilnik-o-izmjenama-izbor-u-zvanja.pdf"
+LAW_HE = "Zakon o visokom obrazovanju (RS; corpus/rs/zakon-o-visokom-obrazovanju)"
+RS_TOC_HE = ("the act lists of Službeni glasnik Republike Srpske 2020–2026 (gazette_toc.py --gazette rs, read 2026-12-17, "
+             "MH-484)")
+
+
 def mpk(snapshot: str, path: str, host: str = MPK) -> str:
     """A Wayback snapshot of a file under the Ministry's folder, its Cyrillic name percent-encoded."""
     return WAYBACK.format(snapshot, host + urllib.parse.quote(path, safe="/"))
@@ -616,6 +627,56 @@ ACTS = [
         transcription="rs-uredba-o-pedagoskim-normativima-za-srednje-obrazovanje-4-11.txt",
         transcription_note="Transcribed by hand from renderings of the two gazette pages (render_outlines.py, MH-427)",
     ),
+    rs_act(
+        IZBOR_SLUG,
+        "Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања",
+        "Službeni glasnik Republike Srpske 69/23, 53/24", LAW_HE + " čl. 87 st. 1",
+        IZBOR_69_23, "На основу члана 87. став 1. Закона о високом образовању", "Број: 19.040/020-1863-4/23",
+        [
+            "Bylaw of the RS Minister for Scientific-Technological Development, Higher Education and Information Society "
+            "under " + LAW_HE + " čl. 87 st. 1 (and čl. 76 st. 2 of the Zakon o republičkoj upravi), 19 July 2023 (број "
+            "19.040/020-1863-4/23); in force on the eighth day after publication (čl. 41). Službeni glasnik Republike "
+            "Srpske 69/23 (2. 8. 2023; " + RS_TOC_HE + "), act 1706. It is the rulebook čl. 87 st. 1 of the law requires "
+            "and from whose entry into force čl. 138 st. 3 of the law applies the law's minimum conditions for election "
+            "(čl. 81–85). It repealed the first rulebook of the same title, 2/22 (17. 1. 2022), on its entry into force "
+            "(čl. 40); 2/22 is not ingested (no official copy found; corpus/SOURCES.md, MH-484).",
+            "Text: Službeni glasnik Republike Srpske 69/23, the issue's pages with acts 1702–1707, as posted by the "
+            "Faculty of Orthodox Theology of the University of East Sarajevo (bogoslovski.ues.rs.ba, a public "
+            "university; the gazette's own site needs a login), with a Cyrillic text layer (pdf_text.py); the act is "
+            "cut from its enacting sentence (kept as 'preambula') to its signature line.",
+            "Amended by the Правилник о измјенама и допунама Правилника о условима за избор у научно-наставна, "
+            "умјетничко-наставна, наставна и сарадничка звања (Službeni glasnik Republike Srpske 53/24, 18. 6. 2024; the "
+            "Minister for Scientific-Technological Development and Higher Education, 13 June 2024, број "
+            "19.040/020-1863-7/23, under čl. 87 st. 1 of the law; in force on the eighth day after publication, its "
+            "čl. 5), applied here from the Ministry's own signed copy as posted by the University of East Sarajevo "
+            "(ues.rs.ba, '13.1. Pravilnik o izmjenama izbor u zvanja'; a cover page, then the act and the signature), "
+            "not a gazette page: no gazette page of 53/24 was found, so its text was not checked against the gazette. "
+            "It adds item 5) to čl. 29 and item 4) to čl. 30 st. 1, replaces čl. 34 and čl. 36 st. 3.",
+            "53/24 čl. 1 and 2 add an item 'after item 4)' (čl. 29) and 'after item 3)' (čl. 30 st. 1) with 'додаје се "
+            "запета' and quote the new item without final punctuation; the full stop that closed the list is moved to "
+            "the end of the new item, the comma put in its place. 53/24 čl. 1 says 'у ставу 1.' of čl. 29, which has "
+            "a single unnumbered paragraph: read as that paragraph.",
+            "Amendments: " + RS_TOC_HE + " list the first rulebook (2/22), this rulebook (69/23) and one act amending it "
+            "(53/24), and no later act amending or repealing it (patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR "
+            "U ZVANJ', 'KATEGORIZACIJ.*CASOPIS', 'VISOKOM OBRAZOVANJU'; issues listing no act whose PDF was not "
+            "conclusive are not covered: 2020/113, 2021/003, 2022/116, 2024/074, 104).",
+        ],
+        source="",
+        published={"issue": "69/23", "date": "2023-08-02",
+                   "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org "
+                             "(gazette_toc.py --gazette rs --from 2020 --to 2026, read 2026-12-17, MH-484)"},
+        corrections=[
+            ("умјетничконаставна", "умјетничко-наставна",
+             "čl. 6 st. 2: the compound is broken at a line end, where pdf_text.py drops the hyphen; every other "
+             "occurrence in the act is printed 'умјетничко-наставна'"),
+            ("са нај- мање 240", "са најмање 240",
+             "čl. 17: 'најмање' hyphenated at the foot of a column, which pdf_text.py does not join"),
+        ],
+        amendments=[{"act": "53/24", "file": "53-24.pdf", "url": IZBOR_53_24,
+                     "start": "На основу члана 87. став 1. Закона о високом образовању",
+                     "end": "Број: 19.040/020-1863-7/23"}],
+        post=["izbor_titles", "izbor_validity"],
+    ),
 ]
 
 
@@ -641,6 +702,81 @@ def flat_parts(act: dict) -> None:
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
+def izbor_titles(act: dict) -> None:
+    """The chapter titles of the rulebook on election to academic titles (MH-484) break the compounds 'НАУЧНО-НАСТАВНА',
+    'УМЈЕТНИЧКО-НАСТАВНА' and 'УМЈЕТНИЧКО-САРАДНИЧКА' at a line end after the hyphen; split_articles joins the title's
+    lines with a space. The space after such a hyphen is removed."""
+    base = lb.folder(act)
+    articles = [json.loads(line) for line in (base / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    fixed = set()
+    for a in articles:
+        if "part" in a:
+            new = re.sub(r"(?<=[А-Я]-) (?=[А-Я])", "", a["part"])
+            if new != a["part"]:
+                fixed.add(new.split(" - ")[0])
+                a["part"] = new
+    if not fixed:
+        raise SystemExit(f"{act['slug']}: izbor_titles changed no title")
+    (base / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles),
+                                         encoding="utf8")
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["notes"].append("Chapter titles printed over several lines and broken after the hyphen of a compound "
+                         "('НАУЧНО-' / 'НАСТАВНА'): joined without a space (" + ", ".join(sorted(fixed)) + ").")
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
+def izbor_validity(act: dict) -> None:
+    """meta.json validity and amending_acts.jsonl of the RS rulebook on election to academic titles (MH-484): in force
+    on the eighth day after publication of 69/23 (čl. 41), the provisions 53/24 wrote from the eighth day after its
+    publication (its čl. 5, read in the Ministry's signed copy). The words are copied from the texts, which write some
+    letters of the final articles in Latin."""
+    base = lb.folder(act)
+    articles = {a["article"]: a for a in map(json.loads, (base / "articles.jsonl").read_text(encoding="utf8").splitlines())}
+    final = articles["čl. 41"]["paragraphs"][0]
+    lines = lb.text_lines(act, (base / "raw" / "53-24.pdf").read_bytes())
+    start = next(i for i, line in enumerate(lines) if line == "Члан 5.")
+    final_53 = lines[start + 1]
+    if "осмoг" not in final_53 and "осмог" not in final_53.replace("o", "о"):
+        raise SystemExit(f"53/24 čl. 5 not found: {final_53!r}")
+    toc = ("issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org "
+           "(gazette_toc.py --gazette rs --from 2020 --to 2026, read 2026-12-17, MH-484)")
+    in_force = {"date": "2023-08-10", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 41",
+                "words": final}
+    in_force_53 = {"date": "2024-06-26", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 5",
+                   "words": final_53}
+    applied = "the act names no other day of application: applied from its entry into force"
+    validity = {
+        "in_force": in_force,
+        "applies_from": dict(in_force, rule="from_in_force", note=applied),
+        "ends": {"unrepealed": "the act lists of Službeni glasnik Republike Srpske 2020–2026 (gazette_toc.py --gazette "
+                               "rs, read 2026-12-17, MH-484) list the amending rulebook 53/24 and no act repealing this "
+                               "one (patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR U ZVANJ'; issues 2020/113, "
+                               "2021/003, 2022/116, 2024/074 and 104 not conclusive)"},
+        "provisions": [{
+            "provisions": ["čl. 29", "čl. 30 st. 1", "čl. 34", "čl. 36 st. 3"],
+            "by": "53/24",
+            "published": {"issue": "53/24", "date": "2024-06-18", "source": toc},
+            "in_force": in_force_53,
+            "applies_from": dict(in_force_53, rule="from_in_force", note=applied),
+            "note": "53/24 čl. 1 adds item 5) to čl. 29 (one unnumbered paragraph), čl. 2 adds item 4) to čl. 30 st. 1, "
+                    "čl. 3 replaces čl. 34, čl. 4 replaces čl. 36 st. 3",
+        }],
+        "note": "čl. 138 st. 3 of the Zakon o visokom obrazovanju applies its minimum conditions for election from the "
+                "entry into force of the rulebook of its čl. 87; this rulebook (in force 10. 8. 2023) replaced the first "
+                "one, 2/22 (17. 1. 2022), whose text was not found on an official site (corpus/SOURCES.md, MH-484)",
+        "issue": "MH-484",
+    }
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["validity"] = validity
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    amending = {"act": "53/24", "title": "Правилник о измјенама и допунама Правилника о условима за избор у "
+                "научно-наставна, умјетничко-наставна, наставна и сарадничка звања", "number": "19.040/020-1863-7/23",
+                "article": "čl. 5", "paragraphs": [final_53],
+                "source": "the Ministry's signed copy as posted by the University of East Sarajevo (" + IZBOR_53_24 +
+                          "), text layer (pdf_text.py)", "issue": "MH-484"}
+    (base / "amending_acts.jsonl").write_text(json.dumps(amending, ensure_ascii=False) + "\n", encoding="utf8")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="split the originals in raw/ instead of downloading")
@@ -658,6 +794,8 @@ def main() -> int:
             annex(act, args.offline)
         if act.get("flat_parts"):
             flat_parts(act)
+        for step in act.get("post", []):
+            globals()[step](act)
         (note_mixed_summary if act.get("mixed_summary") else hib.note_mixed_script)(act)
     return 0
 

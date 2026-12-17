@@ -70,6 +70,9 @@ RULES = {"published_plus_8", "from_in_force"}
 # Zakon o ministarstvima 26/04, 42/04, MH-479), the same day.
 # The FBiH texts type 'lj' with the Cyrillic 'ј' in some words ('objavlјivanja'), kept as printed.
 EIGHTH_DAY = re.compile(r"osmog dana (od (dana )?|nakon )(objavl[jј]ivanja|objave)|осмог дана од (дана )?(објављивања|објаве)")
+# Cyrillic text layers that write some letters with their Latin twins ('Oвaj прaвилник ступa нa снaгу oсмoг дaнa', RS
+# rulebook on election to academic titles 69/23 čl. 41, MH-484) are matched again with those letters folded.
+LATIN_TWINS = str.maketrans("aejopcxyAEJOPCXY", "аејорсхуАЕЈОРСХУ")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 WHOLE_ARTICLE = re.compile(r"^čl\. [0-9]+[a-zа-ш]?$")
 # Edits that write a whole article (amend.py): a provisions group may list the article itself.
@@ -175,7 +178,8 @@ def check_bound(act: Act, where: str, bound, published: dt.date | None, in_force
                 problems.append(f"{where}: reckoned from the publication day, but no published date is known")
             elif date != published + dt.timedelta(days=8):
                 problems.append(f"{where}: {date} is not the publication day {published} plus eight")
-            if not EIGHTH_DAY.search(bound.get("words", "")):
+            words = bound.get("words", "")
+            if not (EIGHTH_DAY.search(words) or EIGHTH_DAY.search(words.translate(LATIN_TWINS))):
                 problems.append(f"{where}: rule published_plus_8 but the words do not say 'osmog dana od … objavljivanja'")
         elif rule == "from_in_force":
             if in_force is None or date != in_force:

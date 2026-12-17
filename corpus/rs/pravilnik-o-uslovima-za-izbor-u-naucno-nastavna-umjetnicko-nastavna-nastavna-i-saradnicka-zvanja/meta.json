@@ -1,0 +1,85 @@
+{
+  "title": "Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 69/23, 53/24",
+  "published": {
+    "issue": "69/23",
+    "date": "2023-08-02",
+    "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2020 --to 2026, read 2026-12-17, MH-484)"
+  },
+  "source_urls": [
+    "https://www.bogoslovski.ues.rs.ba/wp-content/uploads/2024/02/Sluzbeni-glasnik-RS-69-23-pravilnik-objasnjenja-za-izbor-u-zvanje.pdf",
+    "https://www.ues.rs.ba/wp-content/uploads/2025/09/13.1.-Pravilnik-o-izmjenama-izbor-u-zvanja.pdf"
+  ],
+  "fetched_at": "2026-12-17T03:42:09Z",
+  "consolidated": false,
+  "articles": 41,
+  "notes": [
+    "Bylaw of the RS Minister for Scientific-Technological Development, Higher Education and Information Society under Zakon o visokom obrazovanju (RS; corpus/rs/zakon-o-visokom-obrazovanju) čl. 87 st. 1 (and čl. 76 st. 2 of the Zakon o republičkoj upravi), 19 July 2023 (број 19.040/020-1863-4/23); in force on the eighth day after publication (čl. 41). Službeni glasnik Republike Srpske 69/23 (2. 8. 2023; the act lists of Službeni glasnik Republike Srpske 2020–2026 (gazette_toc.py --gazette rs, read 2026-12-17, MH-484)), act 1706. It is the rulebook čl. 87 st. 1 of the law requires and from whose entry into force čl. 138 st. 3 of the law applies the law's minimum conditions for election (čl. 81–85). It repealed the first rulebook of the same title, 2/22 (17. 1. 2022), on its entry into force (čl. 40); 2/22 is not ingested (no official copy found; corpus/SOURCES.md, MH-484).",
+    "Text: Službeni glasnik Republike Srpske 69/23, the issue's pages with acts 1702–1707, as posted by the Faculty of Orthodox Theology of the University of East Sarajevo (bogoslovski.ues.rs.ba, a public university; the gazette's own site needs a login), with a Cyrillic text layer (pdf_text.py); the act is cut from its enacting sentence (kept as 'preambula') to its signature line.",
+    "Amended by the Правилник о измјенама и допунама Правилника о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (Službeni glasnik Republike Srpske 53/24, 18. 6. 2024; the Minister for Scientific-Technological Development and Higher Education, 13 June 2024, број 19.040/020-1863-7/23, under čl. 87 st. 1 of the law; in force on the eighth day after publication, its čl. 5), applied here from the Ministry's own signed copy as posted by the University of East Sarajevo (ues.rs.ba, '13.1. Pravilnik o izmjenama izbor u zvanja'; a cover page, then the act and the signature), not a gazette page: no gazette page of 53/24 was found, so its text was not checked against the gazette. It adds item 5) to čl. 29 and item 4) to čl. 30 st. 1, replaces čl. 34 and čl. 36 st. 3.",
+    "53/24 čl. 1 and 2 add an item 'after item 4)' (čl. 29) and 'after item 3)' (čl. 30 st. 1) with 'додаје се запета' and quote the new item without final punctuation; the full stop that closed the list is moved to the end of the new item, the comma put in its place. 53/24 čl. 1 says 'у ставу 1.' of čl. 29, which has a single unnumbered paragraph: read as that paragraph.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2020–2026 (gazette_toc.py --gazette rs, read 2026-12-17, MH-484) list the first rulebook (2/22), this rulebook (69/23) and one act amending it (53/24), and no later act amending or repealing it (patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR U ZVANJ', 'KATEGORIZACIJ.*CASOPIS', 'VISOKOM OBRAZOVANJU'; issues listing no act whose PDF was not conclusive are not covered: 2020/113, 2021/003, 2022/116, 2024/074, 104).",
+    "Lines joined (a paragraph broken in the source): ' одговарајућој области са нај-' + 'мање 240 ЕСТS бодова и најнижо'; 'но и свеобухватно третира неки' + 'проблем, питање или предмет, л'.",
+    "Corrected: 'умјетничконаставна' → 'умјетничко-наставна' (čl. 6 st. 2: the compound is broken at a line end, where pdf_text.py drops the hyphen; every other occurrence in the act is printed 'умјетничко-наставна').",
+    "Corrected: 'са нај- мање 240' → 'са најмање 240' (čl. 17: 'најмање' hyphenated at the foot of a column, which pdf_text.py does not join).",
+    "Amendments applied by scripts/corpus/labour_bylaws.py (amend.py, edits in scripts/corpus/amendments/rs-pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja.json; every inserted text was found in the amending act): 53/24 čl. 1: replace čl. 29; 53/24 čl. 2: replace čl. 30; 53/24 čl. 3: replace_article čl. 34; 53/24 čl. 4: replace_paragraph čl. 36.",
+    "Chapter titles printed over several lines and broken after the hyphen of a compound ('НАУЧНО-' / 'НАСТАВНА'): joined without a space (ГЛАВА II, ГЛАВА IV, ГЛАВА IX).",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 10 'EСТS', čl. 11 'студиja', čl. 16 'ЕСТS', čl. 17 'ЕСТS', čl. 19 'EСТS', čl. 22 'EСТS', čl. 23 'ЕСТS', čl. 25 'ЕСТS', čl. 26 'EСТS', čl. 29 'наставнa', čl. 29 'наставнa', čl. 29 'звањa', čl. 32 'публиковањe', čl. 38 'наставнa', čl. 38 'звањa', čl. 41 'Oвaj', čl. 41 'прaвилник', čl. 41 'ступa', čl. 41 'нa', čl. 41 'снaгу', čl. 41 'oсмoг', čl. 41 'дaнa', čl. 41 'oд', čl. 41 'дaнa', čl. 41 'oбjaвљивaњa', čl. 41 'Службeнoм', čl. 41 'глaснику', čl. 41 'Рeпубликe', čl. 41 'Српскe'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2023-08-10",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 41",
+      "words": "Oвaj прaвилник ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa у “Службeнoм глaснику Рeпубликe Српскe”."
+    },
+    "applies_from": {
+      "date": "2023-08-10",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 41",
+      "words": "Oвaj прaвилник ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa у “Службeнoм глaснику Рeпубликe Српскe”.",
+      "note": "the act names no other day of application: applied from its entry into force"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službeni glasnik Republike Srpske 2020–2026 (gazette_toc.py --gazette rs, read 2026-12-17, MH-484) list the amending rulebook 53/24 and no act repealing this one (patterns 'IZBOR U NAUCNO', 'SARADNICKA ZVANJA', 'IZBOR U ZVANJ'; issues 2020/113, 2021/003, 2022/116, 2024/074 and 104 not conclusive)"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 29",
+          "čl. 30 st. 1",
+          "čl. 34",
+          "čl. 36 st. 3"
+        ],
+        "by": "53/24",
+        "published": {
+          "issue": "53/24",
+          "date": "2024-06-18",
+          "source": "issue list and table of contents of Službeni glasnik Republike Srpske on online.slglasnik.org (gazette_toc.py --gazette rs --from 2020 --to 2026, read 2026-12-17, MH-484)"
+        },
+        "in_force": {
+          "date": "2024-06-26",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 5",
+          "words": "Oвaj прaвилник ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa у „Службeнoм глaснику Рeпубликe Српскe“."
+        },
+        "applies_from": {
+          "date": "2024-06-26",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 5",
+          "words": "Oвaj прaвилник ступa нa снaгу oсмoг дaнa oд дaнa oбjaвљивaњa у „Службeнoм глaснику Рeпубликe Српскe“.",
+          "note": "the act names no other day of application: applied from its entry into force"
+        },
+        "note": "53/24 čl. 1 adds item 5) to čl. 29 (one unnumbered paragraph), čl. 2 adds item 4) to čl. 30 st. 1, čl. 3 replaces čl. 34, čl. 4 replaces čl. 36 st. 3"
+      }
+    ],
+    "note": "čl. 138 st. 3 of the Zakon o visokom obrazovanju applies its minimum conditions for election from the entry into force of the rulebook of its čl. 87; this rulebook (in force 10. 8. 2023) replaced the first one, 2/22 (17. 1. 2022), whose text was not found on an official site (corpus/SOURCES.md, MH-484)",
+    "issue": "MH-484"
+  }
+}
