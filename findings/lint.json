@@ -1134,5 +1134,24 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiZakonOObrazovanjuOdraslih.lint_00072",
   "found_in": "MH-422"
+ },
+ {
+  "id": "LINT-00073",
+  "category": "broken_internal_ref",
+  "act": "rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima",
+  "article": "čl. 41",
+  "quote": "тачке 1. става 1. овог члана",
+  "target": "čl. 41 st. 1 tač. 1",
+  "target_act": "rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima",
+  "target_article": "čl. 41",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima čl. 41 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsPravilnikOPostupanjuUZemljisnoknjiznimStvarima.lint_00073",
+  "found_in": "MH-419"
  }
 ]

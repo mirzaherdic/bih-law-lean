@@ -1607,7 +1607,7 @@ Candidate only, not formalized. Addressee of both: the Health Insurance Fund of 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **47** · reference to a deleted provision: **13** · repeated word: **11**
+Total: broken reference to another act: **1** · broken internal reference: **48** · reference to a deleted provision: **13** · repeated word: **11**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -1733,6 +1733,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00045 (probable, repeated word) čl. 17: “има има”. 'има има' in čl. 17 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsOdlukaOUslovimaIPostupkuIzdavanjaDozvolaOdobrenjaISaglasno.lint_00045`
+
+### corpus/rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima
+
+broken internal reference: 1
+
+- LINT-00073 (probable, broken internal reference) čl. 41: “тачке 1. става 1. овог члана” → čl. 41 st. 1 tač. 1. rs/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima čl. 41 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsPravilnikOPostupanjuUZemljisnoknjiznimStvarima.lint_00073`
 
 ### corpus/rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama
 

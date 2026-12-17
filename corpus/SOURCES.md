@@ -709,6 +709,64 @@ Commission's list (below); Službeni glasnik Brčko distrikta BiH has no free ac
 | brcko | Uputstvo o primjeni Pravilnika o načinu vođenja Registra testamenata … (2018; gazette number not found) | judicial portal, download 78976 | **Ingested** (55 points as articles); forms not in the PDF |
 | fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees in probate 57/17; public tender 17/14; land register procedure 5/03 …; electronic land books 5/03 …; land register clerks 5/03 … | — | **Not found** on a free official source; MH-419 |
 
+## Property and inheritance bylaws, part 2 (MH-419)
+
+The remainder of MH-136 (above), same recipe (`scripts/corpus/property_bylaws.py`). Searched on 2026-12-16. Amendment checks: the
+act lists of Službeni glasnik Republike Srpske 2002–2026 (`gazette_toc.py --gazette rs --from 2002 --to 2026 --match ZEMLJISNO
+--match "ULOZENIH UGOVORA" --match KLASIRANJ --match BONITIRANJ --match "KATASTRA VODOVA" --match TESTAMENAT`; 2 988 issues, the
+inconclusive ones named in the acts' notes) and, for FBiH, MH-136's scan of Službene novine FBiH 2002–2026 (`ZEMLJISNOKNJIZN`).
+
+- **FBiH**: the Cantonal Court in Livno (Kantonalni sud u Livnu) posts the gazette pages of the Pravilnik o postupanju u
+  zemljišnoknjižnim stvarima and of its four amending acts under 'Dokumenti → Zakonska regulativa → Ostali propisi'
+  (`https://ksud-livno.pravosudje.ba/vstvfo/B/10/article/156349`, item of 29. 12. 2023; downloads
+  `https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/153991`–`154000`, the five files posted twice). The file of 5/03
+  holds only the Croatian version, so the act is built in Croatian (80/11 only in Bosnian); pages of 2003–2022 are set in a
+  Latin YU font (`CC-TimesRoman`), decoded glyph by glyph (`property_bylaws.yu_latin_lines`). The judicial portal also holds a
+  typed copy of the Bosnian 5/03 text (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/1990`, 2006; not a gazette page,
+  not used). The Federal Administration for Geodetic and Property Affairs (fgu.com.ba, 'Nacrti izmjena pravilnika') posts only
+  the 2023 drafts of the amendments to this rulebook and to the Pravilnik o elektronskom načinu vođenja zemljišnih knjiga.
+  **Not found on a free official source**: the Pravilnik on the register of wills (23/15) and its Uputstvo (18/16); the
+  Pravilnik on notaries' fees in probate (57/17); the Pravilnik o postupku javnog konkursa … (17/14; many municipal tender
+  notices cite it — Stari Grad Sarajevo, Breza, Doboj Jug, Živinice, Mostar — none posts the text); the Pravilnik o
+  elektronskom načinu vođenja zemljišnih knjiga (5/03, 103/18, 101/23); the Pravilnik o obrazovanju i stručnom ispitu za
+  zemljišnoknjižnog referenta (fmp.gov.ba/zk-referenti cites it without text). Checked: fmp.gov.ba (WordPress media search for
+  testament, notar, pravilnik: exam rulebooks only) and its Wayback Machine captures (CDX of `www.fmp.gov.ba` PDFs, 2 093 rows,
+  none of these; `fmpravde.gov.ba` has no captures); no site of the Notarska komora FBiH (guessed domains do not resolve,
+  notari.ba answers 404); the land register pages of the municipal courts of Sarajevo, Zenica and Tešanj (forms only);
+  zk.pravosudje.ba did not answer.
+- **RS**: rgurs.org 'Propisi → Pravilnici' (MH-136): ingested the land register procedure rulebook (`150_1. …pdf`, 105/03 with
+  23/07, YU Cyrillic font `CirTimes`), the rulebook on the cadastre of utility lines (`139_1. …pdf`: 11/14 with its amending
+  rulebooks 14/21 and 33/26, one rulebook in force, not two) and the rulebook on cadastral classification and grading
+  (`142_1. …pdf`, 74/14). **Not ingested**: the rulebooks on the books of deposited contracts, `146_1. …pdf` (the base text is three
+  scanned pages without a text layer; only the amending rulebook 6/02 has text) and `147_1. …pdf` (60/05:
+  only its first page, čl. 1–7, has a text layer; p. 18 with čl. 8–13 and the forms are scans; the amending rulebook 29/18 has
+  text); filed as a
+  follow-up. The Notary Chamber of RS (`notarrs.com`, WordPress; its media API answers only with a browser User-Agent) posts
+  the Одлука о висини накнаде за вођење Уписника тестамената 68/23 (gazette pages with a text layer, decision 1805/2023)
+  and 35/26 (`wp-content/uploads/2026/05/ODLUKA-UT-2026-22052026125730.pdf`, a scan without a text layer; decision 1036/2026,
+  which repeals 1805/2023 and is made under the Minister of Justice's Pravilnik o vođenju upisnika o sačinjenim, pohranjenim,
+  opozvanim i proglašenim testamentima, 6/26, also a scan on the same site); the act lists show 11/17, 68/23 and 35/26 under
+  that title. Not ingested: the decision in force is a scan (and the Pravilnik 6/26 implements the notaries law, not the
+  inheritance law); filed as a follow-up with the 146/147 rulebooks. The Government's uredbe under the Zakon o stvarnim pravima
+  čl. 348 st. 10 and čl. 348a st. 3: not on rgurs.org's 'Uredbe' list; vladars.net and vladars.rs time out from the runner and
+  the Wayback Machine's CDX answered 503/504 for the queries tried. Not found.
+- **Brčko District**: the zemljišnoknjižni poslovnik (Zakon o registru zemljišta i prava na zemljištu čl. 262 st. 1) is not
+  on the Judicial Commission's lists (all categories of `pkbd.pravosudje.ba`), nor on the Basic Court's land register pages
+  (forms and information only); the portal's download ids are shared by all judicial portals, so neighbouring ids
+  (78950–79010) hold unrelated documents; the gazette site `sg.skupstinabd.ba` needs a login. Not found.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Pravilnik o postupanju u zemljišnoknjižnim stvarima (5/03, 10/07, 80/11, 6/22, 101/23) | Cantonal Court in Livno, gazette pages (downloads 153991–154000) | **Ingested** (Croatian version; 47 articles; 10 edits) |
+| rs | Правилник о поступању у земљишнокњижним стварима (105/03, 23/07) | rgurs.org `150_1. …pdf` | **Ingested** (44 articles; 2 edits) |
+| rs | Правилник о начину оснивања и одржавања катастра водова (11/14, 14/21, 33/26) | rgurs.org `139_1. …pdf` | **Ingested** (49 articles; 21 edits); Прилог 1–11 not ingested |
+| rs | Правилник о катастарском класирању и бонитирању земљишта (74/14) | rgurs.org `142_1. …pdf` | **Ingested** (59 articles) |
+| rs | Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова (with 6/02); Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда … (60/05, 29/18) | rgurs.org `146_1.`, `147_1. …pdf` | **Not ingested**: base texts scanned |
+| rs | Одлука Нотарске коморе о висини накнаде за вођење Уписника тестамената (35/26; 68/23 repealed) | notarrs.com | **Not ingested**: 35/26 is a scan |
+| fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees 57/17; public tender 17/14; electronic land books; land register clerks | — | **Not found** |
+| rs | uredbe under Zakon o stvarnim pravima čl. 348 st. 10, čl. 348a st. 3 | — | **Not found** |
+| brcko | zemljišnoknjižni poslovnik (Zakon o registru zemljišta čl. 262 st. 1) | — | **Not found** |
+
 ## Pension and disability insurance laws (MH-129)
 
 Roadmap phase 4, pensions sweep, stage 1: the laws on pension and disability insurance at every level that has them; the
