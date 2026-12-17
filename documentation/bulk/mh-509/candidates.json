@@ -296,6 +296,30 @@
    "status": "review"
   },
   {
+   "key": "fbih/odluka-o-velikim-izlozenostima|discovery|odvi-fbih-9|čl. 9 st. 1 + čl. 9 st. 3",
+   "source": "discovery",
+   "act": "fbih/odluka-o-velikim-izlozenostima",
+   "schedule": "odvi-fbih-9",
+   "provisions": [
+    "čl. 9 st. 1",
+    "čl. 9 st. 3"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 2,
+    "features": {
+     "trading": true,
+     "exempt": false
+    },
+    "point": [
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Odvi9.settled_c9_1_c9_3",
+   "duplicate_of": [],
+   "status": "settled"
+  },
+  {
    "key": "fbih/zakon-o-bankama|definitions|čl. 2 + čl. 2 tač. u|same_scope",
    "source": "definitions",
    "act": "fbih/zakon-o-bankama",
@@ -378,6 +402,29 @@
    ],
    "related": [],
    "status": "review"
+  },
+  {
+   "key": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju|discovery|fpio-140|čl. 140 st. 2 + čl. 140 st. 3",
+   "source": "discovery",
+   "act": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "schedule": "fpio-140",
+   "provisions": [
+    "čl. 140 st. 2",
+    "čl. 140 st. 3"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {},
+    "point": [
+     3133
+    ]
+   },
+   "lean": "BihLaw.Discovery.Fpio140.genuine_c140_2_c140_3",
+   "duplicate_of": [
+    "BIH-0192 (certified)"
+   ],
+   "status": "duplicate"
   },
   {
    "key": "fbih/zakon-o-radu|discovery|fbih-zor-38|čl. 38 st. 3 + čl. 38 st. 4",
