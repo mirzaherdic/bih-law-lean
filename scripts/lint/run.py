@@ -925,6 +925,22 @@ def main() -> int:
     relinted = {a.rel for a in chosen}
     kept = [e for e in old if e["act"] not in relinted]
     by_key = {key(e): e for e in old}
+    # An entry whose quote changed because its act was moved to another language version (the FBiH Pravilnik o bližim
+    # uvjetima prostora, opreme i kadra from its Croatian to its Bosnian text, MH-524: LINT-00081) keeps its id when it
+    # is the only unmatched entry of that category, provision and target on both sides.
+    matched = {key(h) for h in uniq if key(h) in by_key}
+    loose = lambda e: (e["category"], e["act"], e["article"], e["target"])
+    orphans: dict[tuple, list[dict]] = {}
+    for e in old:
+        if e["act"] in relinted and key(e) not in matched:
+            orphans.setdefault(loose(e), []).append(e)
+    newcomers: dict[tuple, list[dict]] = {}
+    for h in uniq:
+        if key(h) not in by_key:
+            newcomers.setdefault(loose(h), []).append(h)
+    for k, hs in newcomers.items():
+        if len(hs) == 1 and len(orphans.get(k, [])) == 1:
+            by_key[key(hs[0])] = orphans[k][0]
     top = max([int(e["id"].split("-")[1]) for e in old] or [0])
     result = list(kept)
     for h in uniq:

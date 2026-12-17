@@ -1187,10 +1187,26 @@ too narrow for `g4.py`; no 1/26); vladahbz.com (Canton 10 Ministry of Health's r
 web searches for the title, the gazette number and phrases of the new čl. 118a. The act lists of 2026 were read again
 (`gazette_toc.py --gazette fbih --from 2026 --to 2026`, 98 issues): 1/26 is the only act amending 5/20.
 
+**The Bosnian text of 5/20 (MH-524).** Searched on 2026-12-17 for a Bosnian copy with a text layer: web searches for the
+title with '5/20' and 'Član 1.' found only the uip-zzh.com copy (above) and the repealed 26/12; the Sarajevo Canton
+legislation portal propisi.ks.gov.ba lists the rulebook (a search result, page
+`content/pravilnik-o-bližim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene`), but the site did not
+answer the runner (timeout), the page answers 404 to a fetch from elsewhere, and the Wayback Machine has no readable capture
+of it (its one capture answers 404, the Archive was 'Temporarily Offline' for the CDX of the site's files). So the act was
+moved to the **scan on mz.ks.gov.ba** (node 7664; SHA-256 `985b7cb8…d239`, 30 pages = gazette pp. 44–73: the end of the
+Serbian text, the whole Bosnian text from p. 44 to the signature on p. 73, 'MFP Locker @ Kanton Sarajevo', scanned
+5. 2. 2020). Its pages are Konica Minolta mixed raster content: a JPEG background (baseline, quality 30) under a
+2000 × 2700 CCITT mask with most of the text and small CCITT masks for pieces in another shade; part of the list dashes
+are only in the JPEG background. `scripts/corpus/g4.py --place` draws all of it (`scripts/corpus/jpeg_gray.py` decodes the
+background's luminance), and the text was transcribed by hand into
+`scripts/corpus/transcribed/fbih-pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-5-20.txt`, checked by
+`fbih_health_facilities.py` against the Croatian text (structure and numbers) and against the Bosnian text layer of p. 73
+of the uip-zzh copy.
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Bosnian and Serbian texts (pp. 44–72) were not found | **Ingested** (MH-495), the Croatian text, 222 articles |
-| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits): the provisions it writes are in Bosnian, the rest of the act in Croatian; moving the act to the Bosnian text of 5/20 (mz.ks.gov.ba scan) is a follow-up |
+| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | mz.ks.gov.ba `sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf`: gazette pp. 44–73, the **whole Bosnian text**, a scan with no text layer (above). uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Serbian text (ending on p. 44, where the scan begins) is not ingested | **Ingested**, the **Bosnian** text transcribed from the scan (MH-524), 222 articles; until MH-524 the Croatian text (MH-495), now a check of the transcription |
+| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits); with the Bosnian text of 5/20 (MH-524) the act is in one language |
 | fbih | The same title, 26/12 with 23/13, 90/13, 15/14, 82/14, 83/15, 58/18, 89/18 (repealed by 5/20 čl. 221 from 30. 1. 2020) | 26/12 … 89/18 | 26/12: the Federal Ministry of Health (above); the seven amending acts were not looked for | Not ingested (repealed) |
 
 ## Agricultural land law (MH-471)

@@ -12,16 +12,16 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 0 | 30 | 222 | 14 | 0 | 0 | 0 | 2 | 266 |
-| finite_case | 0 | 30 | 223 | 15 | 0 | 0 | 0 | 0 | 268 |
-| threshold_grid | 0 | 30 | 220 | 17 | 0 | 0 | 1 | 0 | 267 |
-| dead_rule | 1 | 30 | 224 | 12 | 0 | 0 | 0 | 1 | 267 |
-| impossible_duty | 1 | 30 | 224 | 12 | 0 | 0 | 0 | 1 | 267 |
-| definition_defect | 0 | 0 | 34 | 0 | 0 | 0 | 2 | 232 | 34 |
-| gap | 0 | 30 | 224 | 14 | 0 | 0 | 0 | 0 | 268 |
-| temporal_scope | 0 | 30 | 227 | 11 | 0 | 0 | 0 | 0 | 268 |
-| joint_compliance | 0 | 30 | 226 | 7 | 0 | 0 | 5 | 0 | 263 |
-| amendment_regression | 0 | 0 | 22 | 0 | 0 | 103 | 116 | 27 | 22 |
+| semantic | 1 | 30 | 222 | 13 | 0 | 0 | 0 | 2 | 266 |
+| finite_case | 1 | 30 | 223 | 14 | 0 | 0 | 0 | 0 | 268 |
+| threshold_grid | 1 | 30 | 220 | 16 | 0 | 0 | 1 | 0 | 267 |
+| dead_rule | 2 | 30 | 224 | 11 | 0 | 0 | 0 | 1 | 267 |
+| impossible_duty | 2 | 30 | 224 | 11 | 0 | 0 | 0 | 1 | 267 |
+| definition_defect | 1 | 0 | 34 | 0 | 0 | 0 | 2 | 231 | 35 |
+| gap | 1 | 30 | 224 | 13 | 0 | 0 | 0 | 0 | 268 |
+| temporal_scope | 1 | 30 | 227 | 10 | 0 | 0 | 0 | 0 | 268 |
+| joint_compliance | 1 | 30 | 226 | 6 | 0 | 0 | 5 | 0 | 263 |
+| amendment_regression | 1 | 0 | 22 | 0 | 0 | 102 | 116 | 27 | 23 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -33,7 +33,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | constitutions | 0 | 24 | 59 | 0 | 0 | 6 | 4 | 7 | 83 |
 | education | 0 | 0 | 346 | 4 | 0 | 11 | 23 | 46 | 350 |
 | elections | 0 | 0 | 8 | 0 | 0 | 1 | 0 | 1 | 8 |
-| health | 0 | 8 | 239 | 24 | 0 | 14 | 14 | 31 | 271 |
+| health | 10 | 8 | 239 | 16 | 0 | 13 | 14 | 30 | 273 |
 | internal-affairs | 0 | 0 | 0 | 21 | 0 | 1 | 7 | 1 | 21 |
 | labour | 2 | 24 | 115 | 8 | 0 | 8 | 7 | 16 | 149 |
 | other | 0 | 24 | 108 | 12 | 0 | 5 | 11 | 20 | 144 |
@@ -51,7 +51,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | canton-posavski | 0 | 0 | 92 | 0 | 0 | 1 | 6 | 1 | 92 |
 | canton-sarajevo | 0 | 0 | 8 | 0 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 93 | 34 | 0 | 6 | 11 | 16 | 127 |
-| fbih | 0 | 112 | 311 | 33 | 0 | 20 | 21 | 53 | 456 |
+| fbih | 10 | 112 | 311 | 25 | 0 | 19 | 21 | 52 | 458 |
 | rs | 0 | 32 | 769 | 29 | 0 | 42 | 49 | 109 | 830 |
 | state | 0 | 48 | 421 | 6 | 0 | 24 | 28 | 63 | 475 |
 
@@ -106,7 +106,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `fbih/odluka-o-velikim-izlozenostima` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
-| `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |

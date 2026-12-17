@@ -19,10 +19,10 @@ def act (S : Type) : Validity S :=
       (.gazette "5/20" "act list of Službene novine FBiH 5/20 on sluzbenilist.ba (gazette_toc.py) and the gazette pages' running headers"),
     inForce := .known (⟨2020, 1, 30⟩ : Date)
       (.reckoned "published_plus_8: the publication day plus eight, the day of publication not counted" "čl. 222"
-        "Ovaj pravilnik stupa na snagu osmog dana od dana objave u \"Službenim novinama Federacije BiH\"."),
+        "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."),
     appliesFrom := .known (⟨2020, 1, 30⟩ : Date)
       (.reckoned "from_in_force: the act names no other day of application, so it is applied from its entry into force" "čl. 222"
-        "Ovaj pravilnik stupa na snagu osmog dana od dana objave u \"Službenim novinama Federacije BiH\"."),
+        "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."),
     ends := .unrepealed
       "the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match 'BLIZIM UVJETIMA PROSTORA' --match 'PROSTORA, OPREME I KADRA', read 2026-12-17, MH-495; issues 2022/004, 005 not conclusive; 2026 read again to 98/26 in MH-516) list the rulebook (5/20), the Pravilnik o izmjenama i dopunama in 1/26 and no act repealing it." }
 
