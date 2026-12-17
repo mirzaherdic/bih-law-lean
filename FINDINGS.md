@@ -3549,7 +3549,7 @@ Formalized and proved in MH-147 on the equal-numbers reading (BihLaw.Findings.Bi
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **49** · reference to a deleted provision: **13** · repeated word: **13**
+Total: broken reference to another act: **1** · broken internal reference: **50** · reference to a deleted provision: **13** · repeated word: **13**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -3615,6 +3615,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00074 (certain, repeated word) čl. 30: “kabineta kabineta”. 'kabineta kabineta' in čl. 30 st. 2, the same word twice in a row. Checked: the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPedagoskiStandardiINormativiZaOsnovnoObrazo.lint_00074`
+
+### corpus/canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice
+
+broken internal reference: 1
+
+- LINT-00077 (probable, broken internal reference) čl. 91: “stava 1. tačka d) ovog člana” → čl. 91 st. 1 tač. d. canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice čl. 91 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOUvjetimaZaRadKantonalneBolnice.lint_00077`
 
 ### corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih
 

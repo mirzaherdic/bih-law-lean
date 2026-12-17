@@ -372,13 +372,13 @@ def reordered(pages: list, numbers: tuple[int, ...], bands: dict | None = None) 
 
 
 def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None,
-                 keep_numbers: bool = False) -> tuple[list[str], list[tuple[str, str]]]:
+                 keep_numbers: bool = False, breaks: tuple[str, ...] = ()) -> tuple[list[str], list[tuple[str, str]]]:
     """Paragraph lines of a gazette PDF (pdf_text.paragraphs with white glyphs dropped and two-letter items) and
     the (before, after) fragments around every hyphen at a line end (kept, see join). raw may also be the PDF's
     pdf_text.page_lines already read. keep_numbers: a bare number in a page's top or bottom margin is a table's
     cell, not a page number (the issue prints its page numbers in the running header, "… Broj 20 - Strana 12"), so
     pdf_text.drop_running keeps it (the primary standards 20/24: 36 counts of the equipment tables, e.g. the CD
-    players '1' and '6' of čl. 6 at the top of page 12)."""
+    players '1' and '6' of čl. 6 at the top of page 12). breaks: lines never joined to the line before (rejoin)."""
     pages = pdf_text.page_lines(raw, skip_white=True) if isinstance(raw, bytes) else raw
     protect = re.compile(PROTECT.pattern + r"|^\d+$") if keep_numbers else PROTECT
     pages = pdf_text.drop_footnotes(pdf_text.drop_running(translated(pages, translate), protect))
@@ -387,7 +387,8 @@ def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None,
     previous = None
     for lines in pages:
         for i, line in enumerate(lines):
-            if previous is not None and pdf_text.joins(previous, line, i > 0, PROTECT, ITEM):
+            if (previous is not None and not (breaks and line.text.startswith(breaks))
+                    and pdf_text.joins(previous, line, i > 0, PROTECT, ITEM)):
                 out[-1] = join(out[-1], line.text, hyphens)
             else:
                 out.append(line.text)
@@ -456,17 +457,21 @@ def broken(a: str, b: str) -> bool:
     return not ITEM.match(b) and not re.search(r"[.:;!?]$", a)   # "na račun Budžeta" / "Unsko-sanskog kantona, …"
 
 
-def rejoin(lines: list[str], hyphens: list[tuple[str, str]], continues: tuple[str, ...] = ()) -> tuple[list[str], list[str], list[str]]:
+def rejoin(lines: list[str], hyphens: list[tuple[str, str]], continues: tuple[str, ...] = (),
+           breaks: tuple[str, ...] = ()) -> tuple[list[str], list[str], list[str]]:
     """Drops the masthead, rejoins lines broken at column and page ends; returns (lines, dropped, joined). A line
     that starts with one of `continues` (read on the page: a full-width line of a justified paragraph, not indented,
-    after a sentence that ends at the column's right edge) continues the line before."""
+    after a sentence that ends at the column's right edge) continues the line before; a line that starts with one of
+    `breaks` (read on the page: a paragraph after a list item or a table row printed without a closing punctuation
+    mark, the hospital rulebook 21/17) never does."""
     dropped = [line for line in lines if MASTHEAD.match(line)]
     merged: list[str] = []
     joined: list[str] = []
     for line in lines:
         if MASTHEAD.match(line):
             continue
-        if merged and (broken(merged[-1], line) or (continues and line.startswith(continues))):
+        if merged and not (breaks and line.startswith(breaks)) and (
+                broken(merged[-1], line) or (continues and line.startswith(continues))):
             joined.append(f"{merged[-1][-25:]!r} / {line[:25]!r}")
             merged[-1] = join(merged[-1], line, hyphens)
         else:
@@ -598,13 +603,19 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     if translate:
         plain = cut(joined_lines(pages)[0], act)
         counts = {c: sum(line.count(c) for line in plain) for c in translate[0]}
-    lines, hyphens = joined_lines(pages, translate, act["issue"].get("keep_numbers", False))
+    lines, hyphens = joined_lines(pages, translate, act["issue"].get("keep_numbers", False),
+                                  tuple(act.get("breaks", ())))
     lines = cut(lines, act)
-    lines, dropped, joined = rejoin(lines, hyphens, tuple(act.get("continues", ())))
+    lines, dropped, joined = rejoin(lines, hyphens, tuple(act.get("continues", ())), tuple(act.get("breaks", ())))
     text = "\n".join(lines)
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
     repeated = sorted({f"{a[9:]}-{b}" for a, b in hyphens if a.startswith("REPEATED ") and f"{a[9:]}-{b}" in text})
-    articles = unmask(split_articles(mask(lines, act.get("numbered_items", False))))
+    # line_paragraphs: the act numbers no paragraph and cites them by position ('stava 1. ovog člana'); each line
+    # that is not a list item is a paragraph, and list_item names further item lines that stay in their paragraph
+    # (the hospital rulebook 21/17, MH-477: a dash item printed without a space, '-spisak medicinsko-tehničke …').
+    articles = unmask(split_articles(mask(lines, act.get("numbered_items", False)),
+                                     line_paragraphs=act.get("line_paragraphs", False),
+                                     list_item=re.compile(act["list_item"]) if act.get("list_item") else None))
     moved = move_titles(articles)
     rows = table_rows(articles, act.get("rows", ()))
     relined = reline(articles, act.get("relines", ()))
@@ -629,7 +640,15 @@ def amending_act_text(raw: bytes, amendment: dict) -> str:
 
 
 def inserted(edit: dict) -> list[str]:
-    """The words an edit writes into the act that were not there: for a replace, what differs from old."""
+    """The words an edit writes into the act that were not there: for a replace, what differs from old. An edit may
+    name them itself ("words": the words the amending article quotes) where the amending act describes a change of
+    punctuation in words ("briše se tačka i dodaju se riječi „ i kabinet za ESWL.“", the hospital rulebook's 24/20
+    čl. 1): the word diff would take the word before the full stop in, which the amending act does not quote. They
+    must then be the end of new."""
+    if "words" in edit:
+        if not " ".join(edit["new"].split()).endswith(" ".join(edit["words"].split())):
+            raise SystemExit(f"edit {edit['by']} {edit['article']}: words {edit['words']!r} do not end the new text")
+        return [edit["words"]]
     if edit["op"] == "replace":
         old, new = edit["old"].split(), edit["new"].split()
         runs = difflib.SequenceMatcher(a=old, b=new, autojunk=False).get_opcodes()
