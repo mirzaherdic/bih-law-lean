@@ -45,7 +45,9 @@ nepokretnosti, entry in rs_cadastre.py): a gazette page in a YU Cyrillic font re
 and an act the gazette prints in Cyrillic and the Assembly adopted in Latin ("cyrillic"): the checked Latin text is written
 in Cyrillic, must give the Latin text back and be the Cyrillic page word for word, untransliterated; the edit list is
 Cyrillic and is applied to the Latin text too, in Latin letters, as a check. MH-433 (RS Zakon o sportu Republike Srpske, entry
-in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json.
+in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json. MH-471 (RS Zakon o
+poljoprivrednom zemljištu, entry in rs_agricultural_land.py): superscript digits on a YU-font gazette page read as '²'
+("superscripts"), and the words of a division title written in Cyrillic whatever "latin_words" holds (cyrillic_part).
 """
 import argparse
 import datetime as dt
@@ -661,6 +663,10 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
         i = text.index(start)
         j = text.index("\n", text.index(end, i) + len(end))
         text = text[:i] + text[j:]
+    # "superscripts": a digit set as a superscript, which pdf_text.py marks with private-use characters ('м\ue0002\ue001'),
+    # read as the superscript sign it prints ('м²'; RS Zakon o poljoprivrednom zemljištu 14/10, MH-471)
+    if page.get("superscripts"):
+        text = re.sub("\ue000([23])\ue001", lambda m: {"2": "²", "3": "³"}[m.group(1)], text)
     # (as extracted, as printed): words the text layer runs together, with the line break before an item lost
     # ("2)рачуновођеможеобављати…", RS 100/25 čl. 61 st. 2, MH-423); each found exactly once, and the repair may only add
     # whitespace (every other character stays as extracted).
@@ -730,11 +736,13 @@ def cyrillic(text: str, keep: frozenset = frozenset()) -> str:
 
 def cyrillic_part(part: str, keep: frozenset = frozenset()) -> str:
     """A division title in Cyrillic, its Roman numeral kept Latin (the gazette sets it in a Latin font) and followed by
-    ' - ', as the gazette prints it ('I - ОСНОВНЕ ОДРЕДБЕ'); each level of 'A / B'."""
+    ' - ', as the gazette prints it ('I - ОСНОВНЕ ОДРЕДБЕ'); each level of 'A / B'. The words after the numeral are all
+    Cyrillic: keep does not apply to them (the conjunction 'I' in 'IX - ПРЕЛАЗНЕ И ЗАВРШНЕ ОДРЕДБЕ' where keep holds the
+    numeral 'I', RS Zakon o poljoprivrednom zemljištu, MH-471)."""
     out = []
     for level in part.split(" / "):
         m = ROMAN.match(level)
-        out.append(f"{m.group(1)} - {cyrillic(level[m.end():], keep)}" if m else cyrillic(level, keep))
+        out.append(f"{m.group(1)} - {cyrillic(level[m.end():])}" if m else cyrillic(level, keep))
     return " / ".join(out)
 
 
