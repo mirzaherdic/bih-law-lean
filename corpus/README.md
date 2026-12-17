@@ -653,6 +653,23 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   cited by the printed number; the Zakon o premjeru i katastru nepokretnosti, which applies only in part, is extracted
   whole like the other two RS laws above. Norms of provisions an amending law worded "од дана ступања на снагу овог
   закона" carry the doubt whether the 2009 law or the amending law is meant.
+- The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the MH-137 conventions and these addressees: `Ministry
+  (Ministarstvo poljoprivrede, šumarstva i vodoprivrede)`, `minister (…)`, `government (Vlada Republike Srpske)`, `municipal
+  assembly (skupština opštine)`, `assembly of the local self-government unit (…)`, `competent authority of the local
+  self-government unit (nadležni organ jedinice lokalne samouprave)`, `local self-government unit (…)`, `owner or user of
+  agricultural land (vlasnik, odnosno korisnik poljoprivrednog zemljišta)`, `investor (investitor)`, `lessor (zakupodavac)`,
+  `lessee (zakupoprimac)`, `maker of the Osnova (nosilac izrade osnove)`, `agricultural inspector (poljoprivredni inspektor)`;
+  penal provisions name `legal person (preduzeće i drugo pravno lice)`, `entrepreneur (preduzetnik)`, `natural person`, and
+  the responsible persons. Lists lettered in Cyrillic have no `tač.` form: duties, powers, exemptions, documents to
+  submit, inspector's powers and offences are one norm per item on the paragraph ("(item а) …"); the content of the
+  programme of use (čl. 54 st. 3) and of the lease contract (čl. 61) is one norm with a `covered` record. Passive
+  provisions name the body that acts with the condition "the text is passive and names no actor". Provisions an
+  amending law replaced or inserted carry "as replaced by" / "inserted by" with its gazette number and day of entry
+  into force (eighth day after publication); čl. 78a and 80a carry the doubt whether "ovog zakona" means the 2006
+  law or the amending law. Value keys besides the MH-137 ones: `multiplier` with `cadastral_class` (or `_min` / `_max`,
+  Roman numerals as strings) for the change-of-purpose fee (čl. 33), `area_ha_min`, `area_m2_max`,
+  `period_economic_years_above`, `count_min_doctors`, `percent_republic` / `percent_municipality` / `percent_local`.
+  čl. 53 (annulled, U-8/19) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md`.
 - Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, Brčko 3, FBiH 1, RS 12) use the MH-137 addressees
   and the bylaw conventions of MH-70 and MH-76. Further addressees: wills registers: `Judicial Commission of Brčko District
   (Pravosudna komisija Brčko distrikta BiH)` (`… keeper of the Register`; its `(authorised person of the Register; ovlaštena
