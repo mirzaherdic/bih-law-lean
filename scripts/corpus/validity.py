@@ -13,6 +13,8 @@ Checked for every meta.json that has `validity`, and for the acts in REQUIRED th
   ('osmog dana od dana objavljivanja' is the publication day plus eight, from a `published` date of the gazette's act
   list; 'from_in_force' repeats the entry into force where the act names no other day of application);
 - published <= in force, applies_from < ends (known dates only);
+- an end set by a later act in corpus/ (`ends.repealed_by`: the act, the repealing article and words, its `published`
+  record) is checked in that act: the words occur there, and the end is reckoned from its publication (MH-447);
 - each provision names articles that exist.
 Application before entry into force (retroactive) is not an error; it is listed for review.
 A whole article ('čl. 46') in a group with `by` is warned about (MH-382) when that amending act's edits in
@@ -182,6 +184,36 @@ def check_bound(act: Act, where: str, bound, published: dt.date | None, in_force
     return date
 
 
+def check_repealed_by(act: Act, where: str, ends: dict, problems: list[str]) -> dt.date | None:
+    """An end set by a later act in corpus/ (MH-447): `repealed_by` names it ("act": "<jurisdiction>/<slug>"), the
+    article and words that repeal this act, and the later act's `published` record; the end's own `article` and
+    `words` (its day, reckoned or quoted) are read in that act, and 'published_plus_8' counts from its publication."""
+    rb = ends["repealed_by"]
+    if not isinstance(rb, dict) or not all(isinstance(rb.get(k), str) and rb[k].strip()
+                                           for k in ("act", "article", "words")):
+        problems.append(f"{where}: repealed_by needs 'act', 'article' and 'words'")
+        return None
+    folder = act.folder.parents[1] / rb["act"]
+    if not (folder / "meta.json").exists() or not (folder / "articles.jsonl").exists():
+        problems.append(f"{where}: repealed_by act {rb['act']!r} is not in corpus/")
+        return None
+    later = Act(folder)
+    text = later.article_text(rb["article"])
+    if text is None:
+        problems.append(f"{where}: repealed_by: no article {rb['article']!r} in {rb['act']}")
+    elif squeeze(rb["words"]) not in text:
+        problems.append(f"{where}: repealed_by: words not in {rb['article']} of {rb['act']}: {rb['words'][:80]!r}")
+    if not isinstance(rb.get("published"), dict):
+        problems.append(f"{where}: repealed_by needs the later act's 'published' record")
+        return None
+    later_published = check_published(f"{where}: repealed_by.published", rb["published"], problems)
+    bound = {k: v for k, v in ends.items() if k != "repealed_by"}
+    if bound.get("rule") == "from_in_force":
+        problems.append(f"{where}: an end set by a later act is its text or reckoned from its publication")
+        return None
+    return check_bound(later, f"{where} (in {rb['act']})", bound, later_published, None, None, problems)
+
+
 def check_published(where: str, record, problems: list[str]) -> dt.date | None:
     if record is None:
         return None
@@ -238,6 +270,8 @@ def check_act(act: Act, warnings: list[str] | None = None) -> tuple[list[str], l
     if isinstance(ends, dict) and "unrepealed" in ends:
         if not isinstance(ends["unrepealed"], str) or not ends["unrepealed"].strip():
             problems.append(f"{name}: ends.unrepealed must say which act lists were read, and when")
+    elif isinstance(ends, dict) and "repealed_by" in ends:
+        end = check_repealed_by(act, f"{name}: ends", ends, problems)
     else:
         end = check_bound(act, f"{name}: ends", ends, published, in_force, None, problems)
         if end is None and isinstance(ends, dict) and "unknown" in ends:

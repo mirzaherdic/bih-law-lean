@@ -324,6 +324,32 @@ def rs_act(slug: str, title: str, gazette: str, law: str, path: str, start: str,
     return act
 
 
+# Službeni glasnik Republike Srpske 49/23, the whole issue as the Fund's old site posted it (files/dokumenti/), a
+# 'Microsoft: Print To PDF' copy whose Cyrillic letters are vector outlines (MH-447): read by outline_text.py.
+REHAB_49_23_URL = ("https://web.archive.org/web/20240513221433id_/https://www.zdravstvo-srpske.org/files/dokumenti/"
+                   "2023-049_Pravilnik-med-reh.pdf")
+REHAB_49_23_DRAFT = ("https://web.archive.org/web/20230505233112id_/https://www.zdravstvo-srpske.org/files/dokumenti/"
+                     "Pravilnik-o-uslov-i-postup-za-obezbjedj-med-rehabilitacije.pdf")
+REHAB_49_23_TABLE = HERE / "outline_glyphs" / "rs-pravilnik-o-medicinskoj-rehabilitaciji-49-23.json"
+REHAB_49_23_START = "На основу члана 43. став 7. и члана 101. тачка 3) Закона о обавезном здравственом осигурању"
+
+
+def rehab_49_23_lines(raw: bytes) -> list[str]:
+    """Pages 1-5 of issue 49/23, read glyph by glyph; on page 5 the list of Прилог 1 begins across both columns under
+    the signature (y < 350), so it is cut off there. The act's text (from its enacting sentence) must hold no glyph the
+    table does not know."""
+    import outline_text
+    report: list[str] = []
+    lines = outline_text.checked_lines(raw, REHAB_49_23_TABLE, range(1, 6), None, report, {5: 350.0})
+    for r in report:
+        print(f"  outline_text: {r}", file=sys.stderr)
+    lines = [" ".join(line.split()) for line in lines]
+    start = next(i for i, line in enumerate(lines) if line.startswith(REHAB_49_23_START))
+    unknown = [line for line in lines[start:] if outline_text.UNKNOWN in line]
+    if unknown:
+        raise SystemExit(f"49/23: shapes missing from {REHAB_49_23_TABLE.name}: {unknown[:3]}")
+    return lines
+
 ACTS = [
     rs_act(
         "pravilnik-o-postupku-ostvarivanja-prava-na-zdravstvenu-zastitu-u-republici-srpskoj",
@@ -487,6 +513,93 @@ ACTS = [
                                  "обезбјеђивање-медицинске-рехабилитације-1.pdf"),
                      "start": "На основу члана 43. став 7. и члана 101. тачка 3)", "end": "Број: 02/002-2163-7/26"}],
     ),
+    {
+        "jurisdiction": "rs",
+        "slug": "pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije-49-23",
+        "title": "Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације",
+        "gazette": "Službeni glasnik Republike Srpske 49/23",
+        "published": {"issue": "49/23", "date": "2023-06-05",
+                      "source": "table of contents of Službeni glasnik Republike Srpske 49/23 on online.slglasnik.org "
+                                "(gazette_toc.py, MH-447: '049/2023 [05. јун 2023.]'); the pages' running header says "
+                                "'5.6.2023.'"},
+        "law": "Zakon o obaveznom zdravstvenom osiguranju (RS) čl. 43 st. 7",
+        "url": REHAB_49_23_URL,
+        "start": REHAB_49_23_START,
+        "end": "Број: 02/002-1883-4/23",
+        "reader": rehab_49_23_lines,
+        "consolidated": True,
+        "corrections": [("стручномедицинских", "стручно-медицинских",
+                         "a compound hyphenated at a line end, which outline_text.py joins as a broken word; the act "
+                         "writes it with the hyphen elsewhere"),
+                        ("и/ или", "и/или", "a line break after the slash, which outline_text.py joins with a space")],
+        "validity": {
+            "in_force": {"date": "2023-06-13", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 21",
+                         "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у “Службеном гласнику "
+                                  "Републике Српске”."},
+            "applies_from": {"date": "2023-06-13", "evidence": "reckoned", "rule": "from_in_force", "article": "čl. 21",
+                             "words": "Овај правилник ступа на снагу"},
+            "ends": {"date": "2024-08-14", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 19",
+                     "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+                     "repealed_by": {
+                         "act": "rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije",
+                         "article": "čl. 18",
+                         "words": "Ступањем на снагу овог правилника престаје да важи Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације (“Службени гласник Републике Српске”, број 49/23).",
+                         "published": {"issue": "69/24", "date": "2024-08-06",
+                                       "source": "table of contents of Službeni glasnik Republike Srpske 69/24 on "
+                                                 "online.slglasnik.org (gazette_toc.py, MH-447: '069/2024 [06. август "
+                                                 "2024.]')"}}},
+            "note": "The rulebook of the same title 69/24 repealed this one on its own entry into force (its čl. 18), the "
+                    "eighth day after 6. 8. 2024 (its čl. 19): 14. 8. 2024 is the first day this rulebook no longer "
+                    "applies. 69/24 keeps it for two kinds of case after that day (a carry-over, not a later end): čl. 16, "
+                    "requests filed with the Fund on proposals issued before 69/24 entered into force are decided under "
+                    "49/23; čl. 17, an insured person who began rehabilitation before that day finishes it under 49/23. "
+                    "53/26 (čl. 5) inserted in 69/24 a čl. 16a on the same proposals, naming 69/24's procedure "
+                    "(BIH-0156).",
+            "issue": "MH-447",
+        },
+        "notes": [
+            "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health "
+            "and Social Protection (broj 11/04-505-59/23, 17 March 2023), under " + LAW_RS + " čl. 43 st. 7 and čl. 101 "
+            "tač. 3 (conditions and procedure for providing medical rehabilitation), adopted at its eighth regular "
+            "session on 27 March 2023; in force on the eighth day after publication (čl. 21). Službeni glasnik Republike "
+            "Srpske 49/23 (5. 6. 2023), pp. 4 ff. It repealed the Правилник о условима и начину остваривања права на "
+            "продужену медицинску рехабилитацију (17/18, 121/18, 12/19, 106/20, 126/20, 9/21; čl. 20) and keeps that "
+            "rulebook for requests on proposals issued before it entered into force (čl. 18) and for rehabilitation "
+            "begun before then (čl. 19).",
+            "**Repealed**: by the rulebook of the same title, 69/24 (corpus/rs/pravilnik-o-uslovima-i-postupku-za-"
+            "obezbjedjivanje-medicinske-rehabilitacije, its čl. 18), from 14. 8. 2024. It still governs the requests "
+            "69/24 čl. 16 sends to it (filed on proposals issued before 69/24 entered into force) and rehabilitation "
+            "begun before that day (69/24 čl. 17): see `validity`. Ingested for BIH-0156 (MH-447).",
+            "Text: the Fund's current site no longer posts this rulebook (its page 'Propisi → Pravilnici', " + FUND_LIST +
+            ", read through the WordPress API on 2026-12-17, lists 69/24 and 53/26; its media library holds no copy). "
+            "The Fund's former site posted issue 49/23 as files/dokumenti/2023-049_Pravilnik-med-reh.pdf; it is read "
+            "from the Wayback Machine capture of 13 May 2024 (source_urls; SHA-256 95642fba…). The PDF is the whole issue "
+            "(15 pages; the act is on gazette pp. 4–8, the PDF's pages 1–5) printed by the Fund with 'Microsoft: Print To "
+            "PDF' (13 June 2023): Latin letters, digits, punctuation and word spaces are text, every Cyrillic letter is a "
+            "vector outline.",
+            "Read glyph by glyph by scripts/corpus/outline_text.py with the table scripts/corpus/outline_glyphs/"
+            "rs-pravilnik-o-medicinskoj-rehabilitaciji-49-23.json: the issue is set in the same font as 71/23, so the "
+            "shapes of the 71/23 table (MH-414) are taken over, and the 11 shapes of the act's pages it lacks (the title "
+            "letters, the large 'Ђ' and 'Х', the bold 'И' of the signature) were labelled from renderings. On the PDF's "
+            "page 5 the list of Прилог 1 starts across both columns under the signature and is cut off (below y = 350). "
+            "Checks: every Cyrillic word of the act occurs elsewhere in corpus/ or in the Fund's draft of March 2023 "
+            "(" + REHAB_49_23_DRAFT + ", a PDF with a text layer, 'ПРИЈЕДЛОГ'); compared word by word with that draft, "
+            "the 258 differences are the changes between draft and adopted text (punctuation of the lists, 'Када' → "
+            "'Уколико', 'проведене' → 'спроведене', 'рјешење' → 'рјешења' and the like, each recurring consistently and "
+            "found in 69/24 too; 'дјечја' checked on a rendering); no reading error was found. The text is not "
+            "machine-checked against a text layer. Word spaces follow the geometry where the text layer disagrees "
+            "(outline_text.py reports each): a space the text layer puts inside 'здравственој' (čl. 6 st. 3, glyphs "
+            "0.12 pt apart) is dropped, and the space it lacks in 'регистровано у' (čl. 8 st. 9, a gap of 4.08 pt) "
+            "is added.",
+            "The annexes (Прилог 1, the list of diseases, conditions and consequences of injury; Прилог 2, the proposal "
+            "form) are not ingested.",
+            "Amendments: the act lists of Službeni glasnik Republike Srpske 2023–2024 (gazette_toc.py --gazette rs --match "
+            "'MEDICINSKE REHABILITAC', read 2026-12-17, MH-447; 229 issues; 2024/074 and 104, after 69/24, list no act "
+            "and were not conclusive) list 49/23 and 69/24 and no act amending 49/23. The act list names "
+            "the Влада Републике Српске as the issuing body; the act's preamble and signature name the Fund's "
+            "Management Board.",
+        ],
+    },
     rs_act(
         "uputstvo-o-sadrzaju-medicinske-i-finansijske-dokumentacije-za-povrat-isplacene-naknade-plate-i-novcane-naknade",
         "Упутство о садржају медицинске и финансијске документације за поврат исплаћене накнаде плате и новчане накнаде",

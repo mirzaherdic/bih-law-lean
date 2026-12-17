@@ -122,7 +122,9 @@ class Fixture(unittest.TestCase):
 class Corpus(unittest.TestCase):
     def test_generated_files_are_current(self):
         files = validity_lean.render()
-        self.assertEqual(len(files) - 1, len(validity.REQUIRED))
+        dated = [m for m in validity.CORPUS.glob("*/*/meta.json") if "validity" in json.loads(m.read_text(encoding="utf8"))]
+        self.assertEqual(len(files) - 1, len(dated))   # the required acts, and others that carry dates (MH-447)
+        self.assertGreaterEqual(len(dated), len(validity.REQUIRED))
         self.assertEqual(validity_lean.stale(files), [], "run python3 scripts/corpus/validity_lean.py")
 
 
