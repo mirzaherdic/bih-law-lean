@@ -37,8 +37,9 @@ The RS refund instruction is divided into points ('1. …'), not articles: point
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
 points I.–XX.: roman_points_as_articles stores point I as čl. I, and PACKAGE_ITEM keeps its items in their paragraphs.
 
-Forms and lists printed after an act's last article (prilozi, obrasci, the list of medical devices) are not ingested;
-each act's notes say so. --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
+Forms and lists printed after an act's last article (prilozi, obrasci) are not ingested; each act's notes say so. The
+exception is Прилог 1 of the RS rulebook on medical devices, the List of devices (MH-456): act["annex"] appends it
+after the build (rs_medical_devices_list.py). --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
 import argparse
 import json
@@ -459,14 +460,19 @@ ACTS = [
             "procedure for providing medical devices), 30 December 2024; in force on the eighth day after publication "
             "(čl. 58); the Fund's page says it applies from 1 March 2025. Službeni glasnik Republike Srpske 14/25 (21. 2. "
             "2025). It repealed the rulebook of the same title, 49/23, 73/23 and 95/23 (čl. 57).",
-            "The annexes (Прилог 1, the list of medical devices financed from compulsory health insurance; Прилог 2, the "
-            "price list; Прилог 3 and 4, the order form and the declaration of a medical device) are not ingested.",
+            "Прилог 1, the List of medical devices financed from compulsory health insurance (Листа медицинских "
+            "средстава која се финансирају из средстава обавезног здравственог осигурања, čl. 6 st. 1), is the entry "
+            "'Prilog 1' after the articles, in the version that 28/26 čl. 1 puts in place of the List of 14/25 "
+            "('замјењује се новим Прилогом 1 … и чини саставни дио овог правилника'; 28/26 pp. 93–128, MH-456). The "
+            "List of 14/25 was not read: under 28/26 čl. 8 it still governs requests on orders issued before 28/26 "
+            "entered into force (11. 4. 2026). The other annexes (Прилог 2, the price list; Прилог 3 and 4, the order "
+            "form and the declaration of a medical device) are not ingested.",
             "The Исправка (Službeni glasnik Republike Srpske 20/25, 6. 3. 2025, p. 46; posted by the Fund) republishes "
             "Прилог 3 (the order form) only, so it changes nothing ingested.",
             "Amended by the Правилник о измјенама Правилника о условима и поступку за обезбјеђивање медицинских средстава "
             "(Službeni glasnik Republike Srpske 28/26, 3. 4. 2026, pp. 92 ff.; posted by the Fund; in force on the eighth "
-            "day after publication, its čl. 9): its čl. 1, 2 (first sentence) and 3 replace Прилог 1–3, which are not "
-            "ingested; the rest is applied here. Its čl. 6 inserts the new tač. 4 of čl. 49 st. 2 as quoted, "
+            "day after publication, its čl. 9): its čl. 1, 2 (first sentence) and 3 replace Прилог 1–3; the new Прилог 1 "
+            "is the entry 'Prilog 1', Прилог 2 and 3 are not ingested; the rest is applied here. Its čl. 6 inserts the new tač. 4 of čl. 49 st. 2 as quoted, "
             "'4) дентална медицинска средства', with no comma; kept so. Its čl. 8 (requests filed on orders issued "
             "before it entered into force are decided under 14/25 and 20/25) is a transitional provision of the "
             "amending rulebook and is not part of this text.",
@@ -483,6 +489,7 @@ ACTS = [
                                  "медицинских-средстава.pdf"),
                      "start": "На основу члана 44. став 12. и члана 101. став 1. тачка 3)",
                      "end": "Број: 02/002-884-4/26"}],
+        annex=lambda act: medical_devices_list(act, "28-26.pdf"),
     ),
     rs_act(
         "pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije",
@@ -1109,6 +1116,41 @@ def note_mixed_script(act: dict) -> None:
     (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
+def medical_devices_list(act: dict, file: str) -> None:
+    """Appends Прилог 1 of the RS rulebook on medical devices, read from the amending act that replaced it (saved to
+    raw/ by labour_bylaws.apply_amendments), as the entry "Prilog 1" (rs_medical_devices_list.py, MH-456)."""
+    import rs_medical_devices_list as devices  # noqa: PLC0415
+    base = lb.folder(act)
+    entry = devices.annex_entry((base / "raw" / file).read_bytes())
+    with (base / "articles.jsonl").open("a", encoding="utf8") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    rows = [p for p in entry["paragraphs"][2:] if " | " in p]
+    titles = [p for p in entry["paragraphs"][2:] if " | " not in p and devices.HEADING.match(p)]
+    notes = len(entry["paragraphs"]) - 2 - len(rows) - len(titles)
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["notes"].append(
+        f"Prilog 1 read by scripts/corpus/rs_medical_devices_list.py from the table rules the gazette PDF draws (each "
+        f"glyph in the cell its rules enclose; layout as its docstring says): two header rows, {len(titles)} group and "
+        f"subgroup titles, {notes} notes printed over the table's width and "
+        f"{len(rows)} device rows of 15 cells joined by ' | ' (Редни бр., Шифра, Назив, the proposer "
+        "('Медицинско средство предлаже'), the three columns of 'Надлежност за прописивање или одобравање мед. "
+        "средства' (Изабр. др породичне мед./педијатар, Доктор специјалиста, Рјешење Фонда), return, assessment of "
+        "functionality, repair, duration/quantity, indications, make, contracted supplier, article of the rulebook). "
+        "Within a cell its lines are joined by a space and line-end hyphens before a lower-case letter undone, but in "
+        "the compounds " + ", ".join(f"'{a}{b}…'" for a, b in devices.COMPOUNDS) + ", whose hyphen is kept. A note's "
+        "lines are joined the same way; the note under 7.2 holds a small table without rules (the set for incontinence: "
+        "'Број и назив: … Шифра: … Количина и рок трајања' and four lines of item, code and quantity), so its cells "
+        "follow each other line by line. Checked "
+        "in MH-456: every letter, digit and sign of the List's pages (hyphens and spaces aside) is in the entry once, "
+        "the header's merged cell repeated as the entry's convention says; the 214 device codes of the pages are all "
+        "in it.")
+    if devices.RESTARTS:
+        meta["notes"].append("Prilog 1, kept as printed: after the note under 1.6 (Инвалидска колица) the rows start again "
+                             "at 1. with no title of their own (" + "; ".join(devices.RESTARTS[:1]) + " …).")
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    print(f"{base.relative_to(lb.ROOT)}: Prilog 1 with {len(rows)} device rows")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="split the originals in raw/ instead of downloading")
@@ -1122,6 +1164,8 @@ def main() -> int:
             print("\n".join(lb.source_lines(act, args.offline)))
             continue
         lb.build(act, args.offline)
+        if act.get("annex"):
+            act["annex"](act)
         note_mixed_script(act)
     return 0
 
