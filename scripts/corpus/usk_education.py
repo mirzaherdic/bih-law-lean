@@ -22,6 +22,11 @@ amending law to 28/26; the issue also draws 'Ž' as 'Ţ': WRONG_CODE_POINTS_4_21
   * Zakon o naučnoistraživačkoj djelatnosti, 4/21;
   * Zakon o priznavanju inostranih obrazovnih kvalifikacija, 4/21.
 
+and the Government's pedagogical standards (bylaws): for primary education, 20/24 (MH-444), and for secondary
+education, 2/23 with the amending acts 23/23 and 28/24 applied by amend.py (MH-452; scripts/corpus/amendments/
+canton-unsko-sanski-pedagoski-standardi-i-normativi-za-srednje-obrazovanje.json; their tables need the page's reading
+order: column_order, banded_order, reline, row_numbers).
+
 Source: the whole issues of Službeni glasnik Unsko-sanskog kantona on www.sluzbeniglasnikusk.com, the gazette
 archive kept by the Government's Ured za zajedničke poslove (vladausk.ba and skupstinausk.ba show only "Web
 stranica je u izradi"). The issues are PDFs with a text layer; this recipe

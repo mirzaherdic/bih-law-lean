@@ -225,6 +225,40 @@ class StandardsTest(unittest.TestCase):
             "(5) PSIHOSOCIJALNI KABINET\na) Psiholog"])
         self.assertEqual(len(rows), 2)
 
+    def test_banded_order_reads_bands_and_late_captions(self):
+        L = self.line
+        # 28/24 page 29: a band of two columns, then a table across the page whose caption the stream draws last,
+        # then two columns again; page 31: the right column drawn before the left one.
+        lines = [L(64, 534, 815, "header"), L(39, 292, 763, "Na osnovu"), L(305, 557, 773, "o izmjenama"),
+                 L(304, 558, 715, "(1) U Pedagoškim"), L(42, 447, 572, "Hardversko"), L(510, 519, 565, "8"),
+                 L(42, 357, 559, "poslova uspostave"), L(225, 522, 214, "UKUPNO: 40"), L(305, 559, 176, "direktor škole"),
+                 L(39, 292, 176, "d) Škola može"), L(39, 323, 635, "„c) Poslovi")]
+        bands = [(800, 650, "cols"), (650, 200, "full"), (200, 0, "cols")]
+        self.assertEqual([x.text for x in usk.banded_order(lines, bands)], [
+            "header", "Na osnovu", "o izmjenama", "(1) U Pedagoškim", "„c) Poslovi", "Hardversko", "8",
+            "poslova uspostave", "UKUPNO: 40", "d) Škola može", "direktor škole"])
+        pages = [(0, 842, lines)]
+        self.assertEqual(usk.reordered(pages, (), {1: bands})[0][2][4].text, "„c) Poslovi")
+
+    def test_reline_and_row_numbers(self):
+        articles = [{"article": "čl. 14", "paragraphs": [
+            "(1) Utvrđuje se:\nNastavni predmet Broj sati 1.\nBosanski jezik 18 2.\nStrani jezik 19"]},
+                    {"article": "čl. 18", "paragraphs": ["(1) OPIS dr.\n5,0 pripreme 5,0"]}]
+        self.assertEqual(usk.row_numbers(articles, (("čl. 14", 1),)), ["čl. 14 st. 1 (2 numbers)"])
+        self.assertEqual(articles[0]["paragraphs"][0],
+                         "(1) Utvrđuje se:\nNastavni predmet Broj sati\n1. Bosanski jezik 18\n2. Strani jezik 19")
+        usk.reline(articles, (("čl. 18", 1, "dr.\n5,0 pripreme", "dr. 5,0 pripreme"),))
+        self.assertEqual(articles[1]["paragraphs"][0], "(1) OPIS dr. 5,0 pripreme 5,0")
+        with self.assertRaises(SystemExit):   # more than whitespace
+            usk.reline(articles, (("čl. 18", 1, "dr. 5,0", "dr. 6,0"),))
+
+    def test_edit_list_of_secondary_standards(self):
+        import json
+        slug = "pedagoski-standardi-i-normativi-za-srednje-obrazovanje"
+        edits = json.loads((HERE / "amendments" / f"canton-unsko-sanski-{slug}.json").read_text(encoding="utf8"))
+        known = {a["number"] for a in usk.ACTS[slug]["amendments"]}
+        self.assertEqual({e["by"].split()[0] for e in edits}, known)
+
 
 if __name__ == "__main__":
     unittest.main()
