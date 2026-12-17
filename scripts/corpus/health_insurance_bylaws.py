@@ -34,8 +34,9 @@ Sources:
     reads their outlines with a glyph table per file (scripts/corpus/outline_glyphs/), and act["outline"] (or the
     amendment's) has every build compare that reading with the transcription word by word (outline_cross_check).
     106/23 (MH-425) is a scan traced to vector paths with no text at all: transcribed the same way from renderings
-    (render_outlines.py), with no "regions", so nothing of it is machine-checked; its paths do repeat letter by
-    letter, but in shapes of their own, so outline_text.py would need a table made for it from scratch (MH-461).
+    (render_outlines.py), with no "regions". Its trace repeats each letter as one fixed path, in shapes of its own, so
+    outline_text.py reads it with a table labelled for it alone (MH-461), and act["outline"] checks every word,
+    digits and punctuation included.
 
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
@@ -321,6 +322,9 @@ def transcribed(act: dict, offline: bool) -> list[str]:
                                                                     if act.get("outline") else
                                                                     "; the Cyrillic letters were read by hand and are "
                                                                     "not machine-checked.") if act.get("regions") else
+                                           " The PDF has no text layer: every word of the transcription, digits and "
+                                           "punctuation included, is checked against a machine reading of the traced "
+                                           "glyphs (below)." if act.get("outline") else
                                            " Nothing of it is machine-checked: the PDF has no text."))
     notes += checked
     if uncertain:
@@ -334,7 +338,8 @@ def outline_cross_check(path: Path, raw: bytes, cfg: dict, start: str, end: str,
     (outline_text.py with the glyph table cfg["table"], made for this file, MH-455), word by word from the enacting
     sentence to the 'Број: …' line (check_transcription.cross_check). cfg: "table", "pages" (first, last; from 1),
     "skip_top" / "skip_below" ({page: y}: the running header, other acts and forms on the act's pages; JSON keys are
-    strings), "accepted" ([machine words, transcription words, reason]: artefacts of the reader)."""
+    strings), "accepted" ([machine words, transcription words, reason]: artefacts of the reader), "made" (how the table
+    was made, for the note; default: from the table of 49/23, MH-455)."""
     import outline_text
     table = HERE / "outline_glyphs" / cfg["table"]
     first, last = cfg["pages"]
@@ -349,8 +354,9 @@ def outline_cross_check(path: Path, raw: bytes, cfg: dict, start: str, end: str,
     accepted = cfg.get("accepted", [])
     note = (f"{issue}: the transcription ({path.name}) is checked on every build, word by word from the enacting "
             f"sentence to the line '{end}', against a machine reading of the PDF's outlined glyphs "
-            f"(scripts/corpus/outline_text.py with the glyph table scripts/corpus/outline_glyphs/{cfg['table']}, made "
-            f"for this file from the table of 49/23, its missing shapes labelled from drawings, MH-455): the {count} "
+            f"(scripts/corpus/outline_text.py with the glyph table scripts/corpus/outline_glyphs/{cfg['table']}, "
+            + cfg.get("made", "made for this file from the table of 49/23, its missing shapes labelled from drawings, "
+                              "MH-455") + f"): the {count} "
             f"words agree" + (" except " + "; ".join(f"'{m}' read for '{t}' ({why})" for m, t, why in accepted)
                               if accepted else "") + ". "
             + cfg.get("note", ""))
@@ -723,7 +729,7 @@ ACTS = [
         # above the form Прилог 1 on page 4
         "outline": {"table": "rs-pravilnik-o-listama-lijekova-44-23.json", "pages": [1, 4], "skip_top": {"1": 430},
                     "skip_below": {"4": 160},
-                    "accepted": [["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"]],
+                    "accepted": [],
                     "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."},
         "transcription_note": "The Fund's PDF (pages 39–43 of the issue) was printed with 'Microsoft: Print To PDF': "
                               "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
@@ -790,8 +796,7 @@ ACTS = [
         # forms below y 440 on page 7); the raised dot of čl. 25 st. 2 is a shape of the table ('·')
         "outline": {"table": "rs-pravilnik-o-svojstvu-osiguranog-lica-48-23.json", "pages": [1, 7],
                     "skip_top": {str(p): 715 for p in range(1, 8)}, "skip_below": {"7": 440},
-                    "accepted": [["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"],
-                                 ["“ebeba”", "“e-beba”", "'“e-' ends a printed line in čl. 8 st. 3 and the reader joins it "
+                    "accepted": [["“ebeba”", "“e-beba”", "'“e-' ends a printed line in čl. 8 st. 3 and the reader joins it "
                                   "to 'beba”' as a hyphenated word; the hyphen is in the text layer, and the "
                                   "transcription keeps it as the name 'e-beba' (the page cannot tell the two "
                                   "apart, and the Fund's draft of March 2023 does not have the sentence)"]],
@@ -820,8 +825,7 @@ ACTS = [
                          "pages": [1, 1], "skip_below": {"1": 470},
                          "accepted": [["11/06- 505-63-3/23,", "11/06-505-63-3/23,",
                                        "the number breaks after a hyphen at a line end and the reader joins the next "
-                                       "line with a space, as it does for any line not going on in lower case"],
-                                      ["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"]],
+                                       "line with a space, as it does for any line not going on in lower case"]],
                          "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."}},
             {"act": "11/24", "file": "11-24.pdf", "url": fund("2025/12/broj_011-22-24.pdf")},
             {"act": "52/25", "file": "52-25.pdf",
@@ -888,6 +892,19 @@ ACTS = [
         "read": transcribed,
         "transcription": "rs-pravilnik-o-postupku-odobravanja-lijecenja-izvan-republike-srpske-106-23.txt",
         # no "regions": the PDF is a scan traced to filled vector paths and has no text layer at all
+        # MH-461: the traced glyphs read glyph by glyph (PDF pages 1-5 counted from 1; the running header above y 712;
+        # Прилог 1, set across both columns under the act's end, below y 255 on page 5)
+        "outline": {"table": "rs-pravilnik-o-lijecenju-izvan-rs-106-23.json", "pages": [1, 5],
+                    "skip_top": {str(p): 712 for p in range(1, 6)}, "skip_below": {"5": 255},
+                    "made": "labelled for this file alone from drawings of its shapes, digits and punctuation "
+                            "included, MH-461",
+                    "accepted": [["и/ или", "и/или", "'и/' ends a printed line in čl. 8 st. 1 and the reader joins "
+                                                     "the next line with a space, as it does after any sign that is "
+                                                     "not a hyphen"],
+                                 ["и/ или", "и/или", "the same line break after 'и/' in čl. 10 st. 2"]],
+                    "note": "The comparison found no letter, digit or punctuation mark read differently: the hand "
+                            "transcription was left unchanged, and the spellings kept as printed (below) are the "
+                            "machine's reading too (MH-461)."},
         "transcription_note": "The Fund's PDF (pages 15–31 of the issue) is a scan traced to filled vector paths: it "
                               "has no text layer and no images, so no text extractor reads it (corpus/SOURCES.md, "
                               "MH-395, MH-416). The text was transcribed by hand from renderings of the pages "
@@ -920,11 +937,11 @@ ACTS = [
             "st. 5 'из ст. 1, 3. и 4.'; čl. 23 st. 2 'Иноообразац' (three о; 'Инообразац' everywhere else) and čl. 23 "
             "st. 3 'инообрасцима' in lower case; the chapter title 'ПРЕЛАЗНА И ЗАВРШНЕ ОДРЕДБЕ'; 'Брчко Дистрикта' in "
             "čl. 5; the signature 'Бањалука'.",
-            "Not cross-checked by machine (MH-455): the transcriptions of 44/23, 48/23 and 72/23 are checked word by word "
-            "against outline_text.py's reading of their outlines, which are the glyphs of the font of 71/23 and 49/23. "
-            "This PDF's traced paths are not that font: on the act's pages, 26 435 fills fall into 280 distinct shapes, "
-            "none of them in the 49/23 glyph table. The letters do recur as fixed shapes, so outline_text.py could read "
-            "the file with a table labelled for it alone. That work is filed as MH-461.",
+            "The trace is not the font of 71/23 and 49/23 that the glyph tables of 44/23, 48/23 and 72/23 come from "
+            "(MH-455): on the act's pages, 26 435 fills fall into 280 distinct shapes, none of them in the 49/23 table. "
+            "But it repeats each letter as one fixed path, so outline_text.py reads the file with a table labelled for "
+            "it alone (MH-461); a page with no text layer takes its word spaces from the gaps between the glyphs "
+            "alone.",
         ],
     },
     {

@@ -608,14 +608,19 @@ copy exists, so the acts were transcribed by hand:
   is printed scaled on a Letter page, so 39 of its letters round to a size one unit off), and every build compares that
   reading with the transcription word by word from the enacting sentence to the 'Број:' line
   (`check_transcription.cross_check`). The comparison found no letter read differently (3 125, 4 791 and 301 words);
-  the only differences are artefacts of the reader, listed with their reasons in each act's notes (the letter-spaced
-  title 'П РАВИЛНИК'; a hyphen at a line end in '11/06-505-63-3/23' and in '“e-beba”', where the page cannot tell a
-  hyphenated word from a hyphen the word has and the transcription keeps 'e-beba').
+  the only differences are artefacts of the reader, listed with their reasons in each act's notes (a hyphen at a line
+  end in '11/06-505-63-3/23' and in '“e-beba”', where the page cannot tell a hyphenated word from a hyphen the word has
+  and the transcription keeps 'e-beba'; the letter-spaced title 'П РАВИЛНИК', which the reader closes up since MH-461).
 - **106/23**: not a bitmap scan but a scan traced to filled vector paths, with a white page background as the first fill;
-  `render_outlines.py` now skips white fills and renders it cleanly. No text at all, so nothing is machine-checked yet.
-  MH-455 found that its paths repeat letter by letter (26 435 fills on the act's pages, 280 distinct shapes), so
-  `outline_text.py` could read it too, but with a glyph table of its own (no shape is shared with the font of 49/23);
-  filed as MH-461.
+  `render_outlines.py` now skips white fills and renders it cleanly. No text at all, but MH-455 found that its paths
+  repeat letter by letter (26 435 fills on the act's pages, 280 distinct shapes, none shared with the font of 49/23).
+  Since MH-461 it is machine-checked: `outline_text.py` reads it with a glyph table of its own
+  (`scripts/corpus/outline_glyphs/rs-pravilnik-o-lijecenju-izvan-rs-106-23.json`, 195 shapes labelled from drawings;
+  digits and punctuation are outlines too, and '(' / ')' and '“' / '”' share a shape, told apart by where the path
+  starts), taking word spaces from the gaps alone on a page with no text layer, and every build compares that reading
+  with the transcription word by word from the enacting sentence to 'Број: 11/06-505-186/23'. All 3 651 words agree,
+  letters, digits, punctuation and case, except two line breaks after 'и/' ('и/ или' read for 'и/или', čl. 8 st. 1 and
+  čl. 10 st. 2), listed as artefacts of the reader: the transcription is unchanged.
   Transcribed in MH-425 from column crops (the gazette pages sit scaled on Letter pages with mirrored margins: columns
   at x 52–266 and 279–493 on odd gazette pages, 65–279 and 292–506 on even ones; rendered at scale 3.5), every column
   proofread a second time at scale 5 and the two printing slips kept ('из ст 1. и 2.', 'Иноообразац') confirmed at
