@@ -350,6 +350,33 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `lux_min` / `lux_max`. Its references to bullet lists by letter or number ('tačke c) i d) člana 22') and to articles
   that name no equipment ('opremom utvrđenom u članu 38.') are quoted as printed with a condition "reference as
   printed: …" giving the reading taken, or saying that the provision meant is not clear.
+- The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u
+  zdravstvenim ustanovama (5/20, Croatian text: 'članak', 'stavak', 'točka'; MH-514, čl. 1–88, `norms_partial`, the rest in
+  MH-515) follows MH-477. Addressees: `health care institution (zdravstvena ustanova)` for the general conditions (čl. 1–17),
+  `health care institution (dom zdravlja)` with the activity, room or centre after a semicolon (`…; djelatnost obiteljske
+  medicine`, `…; zubotehnički laboratorij`, `…; Centar za rani rast i razvoj`), `health care institution (ustanova za
+  palijativnu njegu)`, `health care institution (inpatient; stacionarna ustanova)` (čl. 5 st. 4), `health care institution
+  (bolnica)` (čl. 13 st. 2), and `secondary health care (sekundarna razina zdravstvene zaštite)` for the definitions of čl. 88.
+  General building conditions (čl. 2) have one norm per item; a room list (čl. 19 st. 2, 20, 25 st. 1, 27, 30 st. 1 and 4,
+  35, 38, 42, 45, 54, 57 st. 1, 60 st. 1, 63, 67 st. 1, 72 st. 1, 78 st. 2, 85 st. 1) is one norm on the paragraph naming every
+  item in order, with a `covered` record, and an item that carries its own condition or number (čl. 19 st. 2 tač. g, h; 45
+  tač. a; 67 st. 1 tač. a, g; 85 st. 1 tač. f) has a further norm of its own. An equipment inventory printed in one paragraph
+  is one norm whose `action` names every item in order (in English, the act's misprints noted: 'Ischiara', 'ortoreter'), with
+  the condition 'inventory of equipment (minimum, čl. 1 st. 2)'; inventories lettered by room (čl. 31, 58) have one norm per
+  item. A staffing standard is one norm per paragraph or item (MH-126): `<profession>_count` (`doctor_count`, `nurse_count`,
+  `nurse_higher_education_count`, `nurse_secondary_education_count`, `doctor_specialist_paediatrics_count`, …; `_min` where
+  the text says 'najmanje'; one of each post read, with a condition, where the text lists posts without numbers), and ratios
+  as `beds_per_doctor`, `beds_per_nurse`, `patients_per_doctor`, `patients_per_nurse_team`, `patients_per_physiotherapist`,
+  `hours_per_day`, `nurse_higher_education_percent`. 'U pravilu' is the condition 'as a rule (u pravilu)' on an obligation;
+  'preporučena' oprema (čl. 34 st. 1 tač. a) a `permission` with the condition 'recommended (preporučena), not required'.
+  Lighting is `lux_min` / `lux_max` (`lux` for a single figure; čl. 4 st. 2 prints the unit once, at the end), areas
+  `area_m2_min` / `area_m2_above`, further keys `width_cm_min`, `air_changes_per_hour_min` / `_max`, `probes_count_min`,
+  `instrument_sets_count_min`, `tube_sizes_count_min`, `bathtubs_count_min`, `beds_count_max`, `current_ma_min` / `_max`,
+  `voltage_kv_min` / `_max`, `rectifiers_count_min` / `_max`, `wavelength_nm_min` / `_max`, `analyses_per_hour_min`. Every
+  norm carries the condition that the 5/20 text is extracted as published and the Pravilnik o izmjenama i dopunama 1/26
+  (text not found, MH-495; MH-516) is not applied. References that name another title or no existing paragraph (čl. 52 st. 1
+  'Zakonom o zaštiti od zračenja i radijacijskoj sigurnosti'; čl. 31 'stavak (1)' in an article without paragraphs) are
+  quoted as printed with a condition 'reference as printed: …'.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary
