@@ -1,0 +1,202 @@
+{
+ "issue": "MH-549",
+ "kind": "retrospective",
+ "title": "Retrospective sweep (MH-509): the two reading leads MH-541 deferred reread: state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 15 (dead rule candidate BIH-0538, and BIH-0539 on čl. 15 st. 3 found with it) and FBiH Pravilnik o poreznoj rezidentnosti čl. 4 st. 1–2 (no definition defect)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "88b2eb9f58d0e696173bf85649367a83999295f45a9b4079a50cca6d47ed619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-poreznoj-rezidentnosti",
+   "fingerprint": "84c86ea398d9f5e562f4a2c489f31a8f5883a4d9b45b224f7985269b94cdf42e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza"
+    ],
+    "provisions": [
+     "čl. 13 and 15 st. 1–3 of the rulebook against Zakon o postupku indirektnog oporezivanja čl. 18–23 and 107 and Zakon o postupku prinudne naplate indirektnih poreza čl. 17–21 (the pairs on subsidiary liability only; MH-541 read the whole act)"
+    ],
+    "note": "Rereading of the dead-rule lead MH-541 deferred (MH-549), read pairwise against the laws on subsidiary liability. Čl. 15 st. 2 (procedure as in čl. 13: proposal, 15 days for objections, hearing) fits ZPNIP čl. 18 st. 2 and ZPIO čl. 21 st. 6; point b (decision) fits ZPNIP čl. 20 st. 1. Čl. 15 st. 3 restates ZPIO čl. 21 st. 5 (liability does not extend to sanctions) without its exception 'osim ako nije drugačije propisano zakonom', which ZPIO čl. 23 st. 1 tač. d uses for managers of legal persons that ceased their activity, insolvency receivers and administrators and customs brokers, and puts a participation exception in its place: BIH-0539 (permission_conflict, law_vs_bylaw, low). Not reread here: the rest of the act (MH-541's whole-act reading stands).",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh549.jsonl",
+     "documentation/bulk/mh-509/steps/reading-mh541.jsonl"
+    ],
+    "findings": [
+     "BIH-0539"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "čl. 4 st. 1–2 against Zakon o porezu na dohodak čl. 2 st. 3–5, with every use of 'rezident' and 'nerezident' in the rulebook (čl. 6, 10–15, 20–22, 27, 29, 30)"
+    ],
+    "note": "Rereading of the definition lead MH-541 deferred (MH-549), read pairwise: čl. 4 st. 2 joins the non-resident's conditions with 'ili' where the law's čl. 2 st. 5 joins them ('a koje'), so the bylaw's non-resident is wider than the law's. No rule of the rulebook attaches a consequence to čl. 4 st. 2 (see definition_defect), and for income tax the law's definition governs; no situation in which the bylaw and the law prescribe incompatible conduct. Not reread here: the rest of the act (MH-541's whole-act reading stands).",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh549.jsonl",
+     "documentation/bulk/mh-509/steps/reading-mh541.jsonl"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-538",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not screened in this issue: the tool-backed techniques of the retrospective sweep are MH-531's and MH-538's (dispositioned in documentation/bulk/mh-509/retro/dispositions.json; the remaining counted-unit groups are MH-548's)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-538",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not screened in this issue: the tool-backed techniques of the retrospective sweep are MH-531's and MH-538's (dispositioned in documentation/bulk/mh-509/retro/dispositions.json; the remaining counted-unit groups are MH-548's)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza"
+    ],
+    "provisions": [
+     "čl. 15 st. 1 tač. a and b, st. 2, with čl. 13, 14, 16, 17, 83–88 (all of Poglavlje VI and VII, Odjeljak A) and every reference of the rulebook to its own articles; Zakon o postupku indirektnog oporezivanja čl. 18–23, 43; Zakon o postupku prinudne naplate indirektnih poreza čl. 17–21"
+    ],
+    "note": "Rereading of the lead MH-541 deferred (MH-549). Čl. 15 st. 1 obliges the subsidiarily liable person to pay if (a) insolvency of the principal debtor and the jointly liable person is established 'u skladu sa članom 88. stav (2) ovog Pravilnika' and (b) a decision is issued, joined by 'i'. Čl. 88 st. 2 puts cost documents in the case file and establishes no insolvency; insolvency is declared under čl. 83–84 (head of the enforcement group, čl. 84 st. 1–2). The other 17 internal references of the rulebook all fit their targets, so the slip is isolated; the target paragraph exists, so it is not a lint entry (findings/lint.json has none for the act; docs/method.md 'Mechanical errors'). On the literal reading, the one BIH-0532 was recorded on, point a never holds: BIH-0538 (dead_rule, low; the laws, ZPNIP čl. 20 st. 1 and ZPIO čl. 21 st. 6, give the subsidiary liability without the bylaw, and the corrected or 'not contrary to' reading under which the rule lives is written in the explanation for the certify session).",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh549.jsonl",
+     "documentation/bulk/mh-509/steps/reading-mh541.jsonl"
+    ],
+    "findings": [
+     "BIH-0538"
+    ],
+    "replaces": [
+     "MH-541"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-532",
+    "acts": [
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which rereads only the two leads MH-541 deferred to it (docs/method.md: an entry covers the provisions it names and no more); MH-532 screened these acts for this technique (documentation/screening/mh-532.json)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "issue": "MH-532",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which rereads only the two leads MH-541 deferred to it (docs/method.md: an entry covers the provisions it names and no more); MH-532 screened these acts for this technique (documentation/screening/mh-532.json)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "čl. 2 (pojmovi), 4, 5, 6, 10–15, 20–22, 27, 29, 30 (every use of 'rezident' and 'nerezident' and their forms); Zakon o porezu na dohodak čl. 2 st. 3–5"
+    ],
+    "note": "Rereading of the lead MH-541 deferred (MH-549). definitions.py lists 2 definitions (čl. 16 st. 1 and 3, legal persons), no circle and no pair; it does not take čl. 4 ('smatra se fizičko lice koje'), which was read by hand. Čl. 4 st. 1 (resident: prebivalište, or 183 days, or prebivalište and budget income abroad, 'ili', as the law's čl. 2 st. 3) and st. 2 (non-resident: 'nema prebivalište i stalno boravište … ili' fewer than 183 days, where the law's čl. 2 st. 5 joins the two with 'a koje') overlap: a person with a domicile in the Federation who stays fewer than 183 days meets both. But 'rezident' and 'nerezident' are two terms, each with one definition in the rulebook's scope (with the exception of čl. 6 st. 2, which takes the entrepreneur with an FJIB starting 43 out of both, a carve-out, not a second definition), and each definition rests on facts only, so each term has exactly one meaning: a meaning satisfying all of them exists (no 'unsatisfiable') and it is unique (no 'indeterminate'); an overlap of two terms is not a definition defect under docs/method.md. Nor does an operative rule turn the overlap into a defect or conflict: the certificates go to the 'stvarni rezident' and 'potencijalni rezident' of čl. 12–13 (čl. 20 st. 4) and to the 'stvarni nerezident' of čl. 14 who is a limited taxpayer under the income-tax rules (čl. 29), with their own definitions (čl. 14 st. 2 is conjunctive like the law); status is decided case by case by the Tax Administration under čl. 22 with the tests of čl. 23–25; čl. 11 st. 1 tač. a (tax period on a change of status) and čl. 27 st. 6–8 need a change or an undecided status, not the definition of st. 2. For income tax the law's own definition governs (st. 2 says 'u skladu sa članom 2. stav (5)'). The divergence of st. 2 from the law is a drafting divergence on which nothing in the rulebook depends; not a candidate. Read with it: čl. 5 st. 1–2 (legal persons) list their points without a connector; read as alternatives they overlap in the same way for a company registered in the Federation and managed abroad, equally without an operative rule that uses čl. 5 st. 2 (čl. 30 uses 'stvarni nerezident').",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh549.jsonl",
+     "documentation/bulk/mh-509/steps/reading-mh541.jsonl"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "replaces": [
+     "MH-541"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-532",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which rereads only the two leads MH-541 deferred to it (docs/method.md: an entry covers the provisions it names and no more); MH-532 screened these acts for this technique (documentation/screening/mh-532.json)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-532",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which rereads only the two leads MH-541 deferred to it (docs/method.md: an entry covers the provisions it names and no more); MH-532 screened these acts for this technique (documentation/screening/mh-532.json)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-538",
+    "acts": [
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "fbih/pravilnik-o-poreznoj-rezidentnosti"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not screened in this issue: the tool-backed techniques of the retrospective sweep are MH-531's and MH-538's (dispositioned in documentation/bulk/mh-509/retro/dispositions.json; the remaining counted-unit groups are MH-548's)."
+   }
+  ]
+ }
+}
