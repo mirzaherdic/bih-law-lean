@@ -169,12 +169,14 @@ def locate(arts: dict, cite: str) -> str | None:
     return text
 
 
-KM = re.compile(r"(\d{1,3}(?:\.\d{3})*), ?(\d{2}) KM")  # MH-508: '2.000.000, 00 KM' as printed (a space after the comma)
+# MH-508: '2.000.000, 00 KM' as printed (a space after the comma); MH-531: whole amounts without decimals
+# ('preko 30.000 KM', 'od 200.000 KM do 499.999 KM'), as many acts print them
+KM = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*)(?:, ?(\d{2}))? KM")
 
 
 def km_amounts(text: str) -> list[tuple[int, int]]:
     """Each KM amount in the text: (value in fening, start offset)."""
-    return [(int(m.group(1).replace(".", "")) * 100 + int(m.group(2)), m.start()) for m in KM.finditer(text)]
+    return [(int(m.group(1).replace(".", "")) * 100 + int(m.group(2) or 0), m.start()) for m in KM.finditer(text)]
 
 
 INVERT = {"ge": "lt", "gt": "le", "lt": "ge", "le": "gt", "eq": None}

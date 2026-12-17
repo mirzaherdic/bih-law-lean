@@ -4,6 +4,7 @@ import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.Pkopip18
 import BihLaw.Discovery.Pkopip18s3
+import BihLaw.Discovery.Pppnip24
 import BihLaw.Discovery.Zbanke90
 import BihLaw.Discovery.Zbanke94
 import BihLaw.Discovery.Zjn108
@@ -11,6 +12,7 @@ import BihLaw.Discovery.Zjn14
 import BihLaw.Discovery.Zjn61
 import BihLaw.Discovery.Zjn87
 import BihLaw.Discovery.Zjn93
+import BihLaw.Discovery.Zkonc30j
 
 /-!
 # BihLaw.Discovery

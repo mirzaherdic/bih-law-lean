@@ -1,0 +1,109 @@
+{
+  "act_dir": "rs/zakon-o-koncesijama",
+  "act": "Zakon o koncesijama",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+  "version": "the corpus text of 59/13 with 16/18, 70/20 and 111/21 applied (not an official consolidated text)",
+  "id": "zkonc-rs-30j",
+  "module": "Zkonc30j",
+  "title": "Zakon o koncesijama RS čl. 30j st. 1–2: the correction coefficient of the hunting concession fee for the right granted, by the value of the planned investment",
+  "situation": {
+    "name": "HuntingConcession",
+    "doc": "A concession in hunting (oblast lovstva), by the value of the planned investment in the feasibility study (vrijednost planirane investicije iz studije opravdanosti)."
+  },
+  "measures": [
+    {
+      "field": "investment",
+      "name": "vrijednost planirane investicije",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 30j st. 1",
+        "quote": "prema vrijednosti planirane investicije iz studije opravdanosti, a koja je minimalno 200.000 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Coefficient",
+    "doc": "the correction coefficient st. 2 fixes for the fee for the right granted (st. 1)",
+    "values": [
+      {
+        "ctor": "k005",
+        "label": "0,05"
+      },
+      {
+        "ctor": "k002",
+        "label": "0,02"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "investment",
+        200000
+      ]
+    ],
+    "doc": "every hunting concession, whose planned investment st. 1 requires to be at least 200.000 KM ('a koja je minimalno 200.000 KM'); the fee for the right granted is set by the coefficient for each of them",
+    "evidence": {
+      "article": "čl. 30j st. 1",
+      "quote": "Koncesiona naknada za ustupljeno pravo u oblasti lovstva utvrđuje se na osnovu koeficijenta korekcije prema vrijednosti planirane investicije iz studije opravdanosti, a koja je minimalno 200.000 KM."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 30j st. 2 tač. a",
+      "norm": "rs/zakon-o-koncesijama#cl-30j-2-ta",
+      "when": [
+        [
+          "ge",
+          "investment",
+          200000
+        ],
+        [
+          "le",
+          "investment",
+          499999
+        ]
+      ],
+      "out": "k005",
+      "evidence": "0,05 za vrijednost planirane investicije od 200.000 KM do 499.999 KM"
+    },
+    {
+      "cite": "čl. 30j st. 2 tač. b",
+      "norm": "rs/zakon-o-koncesijama#cl-30j-2-tb",
+      "when": [
+        [
+          "ge",
+          "investment",
+          500000
+        ]
+      ],
+      "out": "k002",
+      "evidence": "0,02 za vrijednosti planirane investicije od 500.000 KM i više"
+    }
+  ],
+  "readings": [
+    "Measure in whole KM, as st. 2 writes its bands (499.999 KM, then 500.000 KM): counted in whole KM the two bands meet. Counted in fening the values strictly between 499.999 KM and 500.000 KM fall in neither band; like the fening holes of ZJN čl. 108 st. 1 (MH-355) that is an artefact of bands written in whole KM, not a reading the text fixes, so no fening variant is searched.",
+    "'od X' inclusive (≥ X), 'do X' inclusive (≤ X), 'od X i više' ≥ X, as the words say.",
+    "The domain is st. 1's own floor ('minimalno 200.000 KM'): a planned investment below it is not one st. 2 has to place; the search does not decide whether such a concession may be granted."
+  ],
+  "outside": [
+    {
+      "article": "čl. 30j st. 1",
+      "quote": "Koncesiona naknada za ustupljeno pravo u oblasti lovstva utvrđuje se na osnovu koeficijenta korekcije prema vrijednosti planirane investicije iz studije opravdanosti",
+      "status": "unsupported",
+      "why": "the fee itself is computed from the coefficient and the investment (a product), a computed outcome; only the coefficient each band fixes is searched"
+    },
+    {
+      "article": "čl. 30j st. 4",
+      "quote": "Godišnja koncesiona naknada iz stava 3. ovog člana iznosi 15% od ukupne vrijednosti divljači planirane za odstrel",
+      "status": "unsupported",
+      "why": "the fee for use is a share of another amount (the value of the game planned for culling) with no threshold condition: a computed outcome, and another fee than the one st. 2 sorts"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -105,6 +105,65 @@
       "known": []
     },
     {
+      "id": "pppnip-24",
+      "title": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: which organisational unit decides a request for deferred payment, by the principal debt",
+      "module": "BihLaw.Discovery.Pppnip24",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 24 st. 2",
+          "status": "unsupported",
+          "why": "another question (whether deferral within the regular period may be granted at all, on the amount deferred), not which unit decides; no other rule of the act answers that question on a threshold, so a grid has nothing to set it against"
+        },
+        {
+          "article": "čl. 24 st. 3",
+          "status": "unsupported",
+          "why": "ceilings on the period of the deferral, counted in years: another measure and another outcome than the competence of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                30000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                3000000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zbanke-fbih-90",
       "title": "Zakon o bankama FBiH čl. 90 st. 1–3: the largest exposure of a bank to one person or group of connected persons, and the largest unsecured loan, as shares of the bank's Tier 1 capital",
       "module": "BihLaw.Discovery.Zbanke90",
@@ -1935,6 +1994,40 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "zkonc-rs-30j",
+      "title": "Zakon o koncesijama RS čl. 30j st. 1–2: the correction coefficient of the hunting concession fee for the right granted, by the value of the planned investment",
+      "module": "BihLaw.Discovery.Zkonc30j",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 30j st. 1",
+          "status": "unsupported",
+          "why": "the fee itself is computed from the coefficient and the investment (a product), a computed outcome; only the coefficient each band fixes is searched"
+        },
+        {
+          "article": "čl. 30j st. 4",
+          "status": "unsupported",
+          "why": "the fee for use is a share of another amount (the value of the game planned for culling) with no threshold condition: a computed outcome, and another fee than the one st. 2 sorts"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     }
   ]
