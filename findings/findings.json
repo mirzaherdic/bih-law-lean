@@ -8963,5 +8963,1262 @@
         "why": "whether an emergency referral abroad was justified is a medical assessment; the law gives no criteria beyond čl. 62 and čl. 68 st. 3. The conflict arises only where the Fund finds the referral justified."
       }
     ]
+  },
+  {
+    "id": "BIH-0187",
+    "title": "Invalidity pension after an injury at work with under 15 years of insurance: determined for 15 years of staž osiguranja (FBiH ZPIO čl. 61) vs for 40 years (čl. 62)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 61",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Osiguraniku koji ima manje od 15 godina staža osiguranja invalidska penzija se određuje za staž osiguranja od 15 godina, koja ne može biti manja od iznosa najniže penzije određene u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 62",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Osiguraniku kod koga je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću invalidska penzija se određuje za staž osiguranja od 40 godina."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 58 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Osiguranik, kod koga je utvrđena I. kategorija invalidnosti stiče pravo na invalidsku penziju: … ako je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću, bez obzira na dužinu penzijskog staža"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the insurer (nosilac osiguranja), which decides on rights and sets their amount (čl. 100 st. 1). What each provision requires: čl. 61 says that for an insured person with less than 15 years of staž osiguranja the invalidity pension 'se određuje za staž osiguranja od 15 godina' (and not below the lowest pension). čl. 62 says that where invalidity was caused by an injury at work or an occupational disease, the invalidity pension 'se određuje za staž osiguranja od 40 godina'. Both fix the staž on which the amount is computed (čl. 60: as an old-age pension; čl. 43 and čl. 44 st. 2: personal coefficient times staž osiguranja, times the value of the point). Neither has 'izuzetno od', 'osim' or a reference to the other. Witness: an employee aged 27 with 6 years of staž osiguranja loses his working capacity (I. kategorija, čl. 48 st. 3) after an accident at work. Under čl. 58 st. 1 tač. a he has the right whatever his staž. čl. 61 governs him (under 15 years) and so does čl. 62 (injury at work). The insurer must compute his personal points on 15 years or on 40 years. One decision cannot do both, and before any floor the two amounts differ by the factor 40/15. A second witness: a person insured only under čl. 17 (for example a student in practical training, tač. c) who usually has little or no staž osiguranja and is disabled by an injury at work. čl. 66 assumes such persons receive an invalidity pension. Priority rules considered: lex specialis does not order the two. čl. 61 covers short staž from any cause and čl. 62 covers work causes with any staž; the classes overlap and neither contains the other. There is no express clause. Lex posterior does not apply inside one act, and both articles are 13/18 text anyway. Doubts a certify session must weigh: (1) The purposive reading is strong. čl. 58 st. 1 tač. a makes staž irrelevant for work injuries and čl. 62 gives them a full 40-year pension. So čl. 61 may be read as meant only for invalidity from a non-work cause (where staž conditions apply, čl. 58 st. 1 tač. b and st. 2), or as a floor ('at least 15 years') that čl. 62 exceeds. On either reading the insurer uses 40 years and nothing collides. The text supports neither restriction: 'se određuje za staž osiguranja od 15 godina' fixes a figure; it does not set a minimum. (2) The minimum invalidity pension (čl. 81 st. 4, at least 90% of the average pension, 6/26) narrows the gap in money for low earners, but not the clash of the two computation rules. (3) The insurer probably applies čl. 62 in practice; if so this is a drafting defect with little practical effect, and severity could be lowered. Severity low (as for the RS pair of the same shape, BIH-0195): the insurer most likely applies čl. 62. Text: čl. 58, 60, 61 and 62 as in 13/18; no amending law changed them (amendment record in meta.json). Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0188",
+    "title": "Wartime defence injuries: deemed injuries at work (FBiH ZPIO čl. 49 st. 1 tač. c, added by 19/22) vs no injury at work where caused solely by a third person or by force majeure (čl. 49 st. 2 tač. c and d)",
+    "kind": "duty_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 49 st. 1 tač. c",
+        "url": "https://fbihvlada.gov.ba/bs/10-zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "povredom na radu, u smislu ovog zakona, smatra se i povreda lica iz člana 36. ovog zakona, odnosno lica iz člana 17. tačka h) ovog zakona, zadobijena u pripremama za odbranu, odnosno u odbrani BiH u periodu od 18. septembra 1991. godine do 23. decembra 1995. godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 49 st. 2 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Povredom na radu u smislu ovog zakona, ne smatra se povreda na radu ukoliko je prouzrokovana: … isključivom odgovornosti trećeg lica"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 49 st. 2 tač. d",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Povredom na radu u smislu ovog zakona, ne smatra se povreda na radu ukoliko je prouzrokovana: … zbog više sile,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 67 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na novčanu naknadu zbog fizičke onesposobljenosti stiče osiguranik čija je fizička onesposobljenost u iznosu od najmanje 30% nastala kao rezultat povrede na radu ili bolesti uzrokovane radom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 58 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Osiguranik, kod koga je utvrđena I. kategorija invalidnosti stiče pravo na invalidsku penziju: … ako je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću, bez obzira na dužinu penzijskog staža"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the insurer, which decides on rights that depend on an injury at work: the physical-disability allowance (čl. 67 st. 2: at least 30% 'nastala kao rezultat povrede na radu ili bolesti uzrokovane radom'), the invalidity pension regardless of staž (čl. 58 st. 1 tač. a), computed for 40 years (čl. 62). What each provision requires: 19/22 čl. 3 added čl. 49 st. 1 tač. c. Under it, the injury of a person under čl. 36 (members of the Armija RBiH, the HVO and the police in the defence of BiH) 'zadobijena u pripremama za odbranu, odnosno u odbrani BiH' between 18 September 1991 and 23 December 1995 'smatra se' an injury at work 'u smislu ovog zakona'. čl. 49 st. 2, unchanged since 13/18, says that 'u smislu ovog zakona' an injury is not an injury at work if it was caused, among other things, 'isključivom odgovornosti trećeg lica' (tač. c) or 'zbog više sile' (tač. d). St. 3 puts the burden of proof in a dispute under st. 2 on the employer. Witness: an insured employee was wounded by an enemy shell on the front line in 1993 while serving in the Armija RBiH. The Institute finds 50% physical disability caused by that wound, and he applies for the allowance. Under st. 1 tač. c the wound is an injury at work, so the allowance is due (čl. 67 st. 2, table in st. 5). Under st. 2 the wound was caused by enemy action, which is the act of a third person alone (tač. c), or by war, a classic case of force majeure (tač. d). It is then not an injury at work, and no allowance is due. The same split decides an invalidity pension. Take a veteran whose invalidity is established in 2024 at age 55, caused by the same wound, with 3 years of staž osiguranja and 8 years of poseban staž (čl. 36: 4 years counted double). Under st. 1 tač. c he has the right whatever his staž. Under st. 2 the general rule applies, čl. 58 st. 1 tač. b, and his 11 years fall short of one third of his working life from age 20 (about 11.7 years). The insurer cannot both grant and refuse. Priority rules considered: both paragraphs use the same words 'povredom na radu u smislu ovog zakona'. St. 2 is written as an exclusion from every injury at work and does not except st. 1 tač. c. Tač. c, added later, says nothing about st. 2 (no 'izuzetno od stava (2)'). Lex specialis does not order them cleanly: the class of tač. c (defence injuries, 1991 to 1995) and the classes of st. 2 tač. c and d (third-party fault, force majeure) overlap, and neither contains the other. Lex posterior does not apply between provisions of one act. Scope 'amendment': st. 2 was drafted for the injuries of st. 1 tač. a and b. 19/22 added a class of injuries most of which fall within its exclusions, and left st. 2 as it was. Doubts a certify session must weigh: (1) The strongest answer is purposive. Tač. c was added for exactly these injuries, and applying st. 2 tač. c or d to enemy action would empty most of it; only accidents in training, transport and the like would remain. A court would likely hold that st. 2 does not reach st. 1 tač. c. St. 1 tač. c is not dead on the other reading, though, so the clash cannot be dismissed as a dead-rule argument. (2) Whether enemy fire is 'isključiva odgovornost trećeg lica' and whether war is 'viša sila' within st. 2 is itself a reading. These are open terms the insurer decides, under court review. (3) St. 2 tač. e ('aktivnosti koje nisu u vezi s obavljanjem radnih aktivnosti') may also catch defence, which is not a work activity. That would widen the clash. (4) St. 3 has no employer to bear the burden of proof for injuries of 1991 to 1995. (5) Tač. c also names the persons of čl. 17 tač. h, possibly by mistake (lead čl. 40–71 no. 4). This does not change the witness. Text: čl. 49 st. 1 tač. c as inserted by 19/22 čl. 3 (url of 19/22). čl. 49 st. 2, čl. 58 st. 1 and čl. 67 st. 2 as in 13/18 (6/26 replaced only čl. 67 st. 4). Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0189",
+    "title": "Compensation for a lower wage after redeployment: exactly the wage difference (FBiH ZPIO čl. 57 st. 3) vs never less than the lowest wage of the general collective agreement (čl. 56 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 57 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Naknada zbog manje plaće pripada od dana rasporeda na drugo radno mjesto i isplaćuje se u visini razlike između osnovice naknade i neto plaće osiguranika na drugom radnom mjestu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 56 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Naknada plaće ne može biti manja od najniže plaće utvrđene Općim kolektivnim ugovorom za teritorij Federacije BiH."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 55 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Osiguranik kome se na osnovu promijenjene radne sposobnosti obezbjeđuje pravo na raspoređivanje na drugo radno mjesto, odnosno pravo na prekvalifikaciju ili dokvalifikaciju ima pravo na: … naknadu plaće zbog manje plaće na drugom radnom mjestu (u daljnjem tekstu: naknada zbog manje plaće), pod uslovom da je promijenjena radna sposobnost nastala po osnovu povrede na radu ili profesionalne bolesti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 52 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Prava iz stava (1) ovog člana osiguraniku obezbjeđuje poslodavac kod koga je radio u vrijeme nastanka invalidnosti."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the employer with whom the insured person worked when invalidity arose. It provides the rights of an insured person with changed working capacity, the cash compensation included (čl. 52 st. 1 tač. c and st. 2). What each provision requires: čl. 55 names three compensations, each a 'naknada plaće': while waiting (tač. a), during retraining (tač. b), and 'zbog manje plaće na drugom radnom mjestu' (tač. c, only where the changed capacity came from an injury at work or an occupational disease). čl. 56 st. 1 sets one base for all three (osnovica naknade: the previous year's average net wage, valorised). St. 3 says 'Naknada plaće ne može biti manja od najniže plaće utvrđene Općim kolektivnim ugovorom'. čl. 57 st. 3 says the lower-wage compensation 'isplaćuje se u visini razlike između osnovice naknade i neto plaće osiguranika na drugom radnom mjestu'. Witness: after an injury at work, a worker whose valorised base is 1,400 KM is redeployed (čl. 53) to a post paying 1,300 KM net. čl. 57 st. 3 requires a monthly compensation of exactly 100 KM. čl. 56 st. 3 requires a compensation not below the lowest wage of the general collective agreement, a sum many times larger than 100 KM. Paying 100 KM breaks čl. 56 st. 3. Paying the lowest wage breaks čl. 57 st. 3 and pays the worker more than his whole loss. No payment honours both. Priority rules considered: neither provision has an express priority clause. Lex specialis points to čl. 57 st. 3 as the rule for this one compensation. But čl. 57 st. 1 and 2 fix the other two compensations just as exactly ('u visini osnovice naknade'), so if specialis always let čl. 57 prevail, čl. 56 st. 3 would govern nothing. That suggests st. 3 is meant to override the amounts of čl. 57, and then it overrides čl. 57 st. 3 too. Lex posterior does not apply; all are 13/18 text. Doubts a certify session must weigh: (1) St. 3 may be read as a floor only for the compensations that replace the whole wage (tač. a and b), since a top-up for a lower wage does not replace a wage. That reading is sensible, but it is not in the text, which says 'naknada plaće', the words čl. 55 uses for all three. (2) St. 3 may instead be read as a floor on the base (osnovica naknade); that also removes the clash. (3) If st. 3 is read as a floor laid over every computed amount, it overrides čl. 57 st. 3 and some conduct complies, but the result is far from the purpose of the compensation. A certify session could reject the pair on any of these readings. (4) The amount of the lowest wage is set outside this act (the general collective agreement); the witness needs only that it exceeds the difference. Text: čl. 52, 55, 56 and 57 as in 13/18; no amending law changed them. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0190",
+    "title": "Invalidity pension start: acquired from the day invalidity arises (FBiH ZPIO čl. 107 st. 1) and paid from the day the conditions are met (čl. 112) vs recognised from the day invalidity is established (čl. 107 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 107 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na invalidsku penziju osiguranik stiče od dana nastanka invalidnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 107 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na invalidsku penziju osiguraniku se priznaje od dana utvrđivanja invalidnosti pod uslovom da je zahtjev za ostvarivanje prava podnio u roku od tri mjeseca od dana ispunjenja uslova za ostvarivanje prava"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 112",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Penzija se isplaćuje od dana ispunjenja uslova propisanih za sticanje penzije, ako je zahtjev podnijet u roku od tri mjeseca od dana ispunjenja uslova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 83",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na starosnu i invalidsku penziju obezbjeđuje se nakon prestanka osiguranja."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the insurer (nosilac osiguranja), which must fix in its decision the day from which an invalidity pension runs (čl. 59, čl. 100 st. 1). Čl. 107 st. 1: the insured person 'stiče' the invalidity pension 'od dana nastanka invalidnosti'. Čl. 107 st. 2: the pension 'se priznaje od dana utvrđivanja invalidnosti' if the request is filed within three months of the day the conditions are met; a later request gives the pension from the request and three months back. Čl. 112 (general rule on payment): the pension is paid 'od dana ispunjenja uslova propisanih za sticanje penzije' if the request is filed within three months of that day. Čl. 83: the invalidity pension 'obezbjeđuje se nakon prestanka osiguranja', so the conditions are complete at the earliest on the day after insurance ends. In this act 'stiče od' marks the day from which the pension runs: čl. 106 st. 1 and 2 and čl. 108 st. 1 and 2 use it for exactly that, including the late-request case. Witness: a craftsman (čl. 12 tač. a) has a stroke on 2 March 2026. He deregisters his trade, and his insurance ends on 31 March 2026. He files on 10 April 2026. On 25 June 2026 the Institut finds category I invalidity (čl. 58, čl. 102) and puts its onset on 2 March 2026. The request is timely under every reading (within three months of 2 March and of 1 April). Čl. 112 with čl. 83 (and čl. 107 st. 1, as far as čl. 83 allows) gives a pension from 1 April 2026. Čl. 107 st. 2 gives it from 25 June 2026, the day invalidity was established. The decision must fix one start date. With 1 April it breaches st. 2, and with 25 June it breaches st. 1 and čl. 112. The arrears for April to June are owed under one rule and not under the other. Priority rules considered: (a) Lex specialis of čl. 107 st. 2 against čl. 112 is plausible, since čl. 107 concerns invalidity pensions only, but it does not settle st. 1 against st. 2. Both paragraphs are in the same article, about the same pension, and neither has an 'izuzetno' or 'osim ako' clause. (b) St. 2 as specialis of st. 1 (narrower: timely requests only) would leave st. 1 no case at all, because every request is either timely (st. 2 first half) or late (st. 2 second half). A reading that empties a whole paragraph is doubtful. (c) Čl. 83 can be reconciled with st. 1 by reading 'stiče' (acquires) apart from 'obezbjeđuje' (provides). This is why the witness uses the day after insurance ends, not the onset day. Doubts a certify session must weigh: (1) 'Dan utvrđivanja invalidnosti' may mean the day on which the Institut finds that invalidity existed, i.e. the onset date in its finding, not the date of the finding. On that reading st. 1 and st. 2 coincide, and nothing conflicts. The different words ('nastanka' / 'utvrđivanja', 'stiče' / 'priznaje') in one article point the other way. (2) On the date-of-finding reading, a late filer gets the pension from three months before the request, which can be before the finding, while a timely filer gets nothing before the finding. This absurd result is an argument for reading (1). (3) Čl. 89 st. 2 (47/24) concerns a beneficiary who is in compulsory insurance, not the start date, and plays no part. Text: not an official consolidated text. Čl. 83, 107 and 112 are as published in 13/18; no amending law (90/21, 19/22, 47/24, 19/25, 6/26) changed them.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0191",
+    "title": "Survivor's pension after a deceased pensioner: from the first day of the month after death (FBiH ZPIO čl. 108 st. 2) vs paid from the day the conditions are met (čl. 112), for a widow who meets them later (čl. 70 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 108 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na porodičnu penziju iza umrlog korisnika prava član porodice stiče od prvog dana narednog mjeseca od dana smrti, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 112",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Penzija se isplaćuje od dana ispunjenja uslova propisanih za sticanje penzije, ako je zahtjev podnijet u roku od tri mjeseca od dana ispunjenja uslova"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 70 st. 6",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Udovica koja do smrti supruga nije navršila 50 ali je imala navršenih 45 godina života ima pravo na porodičnu penziju kad navrši 50 godina života."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the insurer, which fixes in its decision the day from which a survivor's pension runs. Čl. 108 st. 2: after the death of a pension beneficiary ('korisnik prava') the family member 'stiče' the survivor's pension 'od prvog dana narednog mjeseca od dana smrti', provided the request is filed within three months 'od dana ispunjenja uslova'. Čl. 112: a pension is paid 'od dana ispunjenja uslova propisanih za sticanje penzije' if the request is filed within three months of that day. Čl. 70 st. 6 (cited for the witness; the pair is čl. 108 st. 2 / čl. 112): a widow who was at least 45 but under 50 at her husband's death 'ima pravo na porodičnu penziju kad navrši 50 godina života'. Witness: an old-age pensioner dies on 10 May 2023. His widow is 47. She turns 50 on 3 February 2026 and files on 20 March 2026, within three months of that day. Čl. 108 st. 3 (late request) does not apply. Čl. 108 st. 2, whose only condition (a request within three months of meeting the conditions) is met, gives the pension from 1 June 2023. Čl. 112 (and čl. 70 st. 6) gives it from 3 February 2026. The decision must fix one start date, and the arrears from June 2023 to February 2026 are owed under one rule and barred by the other. The same happens for a widow under čl. 70 st. 2, 3 or 7, a widower under čl. 71 st. 2, 3, 6 or 7, and anyone whose conditions are met after the death. Priority rules considered: (a) In the ordinary case, where the conditions are met on the day of death, čl. 108 st. 2 (month after death) and čl. 112 (day of death) also differ. Lex specialis settles that case, with čl. 118 st. 2 (the deceased's pension is paid for the whole month of death), so it is not part of this candidate. (b) In the witness, specialis would favour čl. 108 st. 2 over čl. 112, but then it pays a pension for 32 months in which no condition of čl. 70 held, against čl. 4 st. 2 and čl. 70 st. 6 itself, which is more special still. (c) For the posthumous child (čl. 70 st. 8) the act has an express rule (čl. 110 st. 3), and none for the later-conditions case. Doubts a certify session must weigh: čl. 108 st. 2 may be read as presupposing that the conditions are met at death, so that it does not govern the witness. Against that, the paragraph counts its own deadline from 'dana ispunjenja uslova', which shows the drafter knew that this day can differ from the death, and čl. 108 st. 1 (deceased insured person) starts 'od dana kad su ispunjeni uslovi'. If the presupposition reading is taken, no rule of čl. 108 gives a start date for the witness, and čl. 112 applies alone. Text: not an official consolidated text. Čl. 70, 108 and 112 are as published in 13/18, unchanged by 90/21–6/26.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0192",
+    "title": "Increase of pre-2018 pensions acquired on 31 July 1998: +10% for rights acquired 'do 31.07.1998.' (FBiH ZPIO čl. 140 st. 2) vs +5% for rights acquired 'od 31.07.1998.' (čl. 140 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 140 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili do 31.07.1998. godine, zakonski iznos penzije se povećava za 10%"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 140 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili od 31.07.1998. godine do 31.12.2007. godine, zakonski iznos penzije se povećava za 5%"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the insurer, which determines the statutory amount ('zakonski iznos') of pensions acquired under earlier regulations. The increased amount is then adjusted 'po odredbama ovog zakona', so it carries forward into every later payment. St. 2: for rights acquired 'do 31.07.1998. godine' the statutory amount is increased by 10%. St. 3: for rights acquired 'od 31.07.1998. godine do 31.12.2007. godine' it is increased by 5%. Witness: a pension acquired from 31 July 1998 (for example, under the rule then in force, the first day after insurance ended on 30 July 1998). Both ranges contain that day. 'Do' is read inclusively, as st. 3 itself must read 'do 31.12.2007.' (otherwise 31 December 2007 belongs to no range). The amount can be increased by 10% or by 5%, not both. Applying both cumulatively (15.5%) matches neither. Priority rules considered: neither range contains the other, so there is no specialis. Neither paragraph has an 'izuzetno' or 'osim ako' clause. St. 1 (reached amount) is general to both and decides nothing. Doubts a certify session must weigh: (1) 'do' might be read exclusively ('until', not 'up to and including'). The same reading in st. 3 would leave 31 December 2007 outside both st. 3 and the act's later rules, which argues against it. (2) The boundary probably tracks the entry into force of the earlier law 29/98, which I have not read in corpus, so that law's date cannot settle the reading here. (3) The case is narrow (rights acquired on one day), but every affected pension still carries the difference. Text: not an official consolidated text. Čl. 140 as published in 13/18, unchanged by 90/21–6/26.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0193",
+    "title": "Family pension after an insured person who died past the old-age pension age: amount determined only 'od invalidske penzije koja bi mu pripadala na dan smrti' (RS ZPIO čl. 79 st. 1) vs right granted where he met only the old-age conditions (čl. 69, 111/21), for whom no invalidity pension can belong after the age of čl. 41 (čl. 60 st. 1, 103/15)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 79 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Porodična penzija poslije smrti osiguranika se određuje od invalidske penzije koja bi mu pripadala na dan smrti"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 69",
+        "url": "https://web.archive.org/web/20260119032534id_/http://www.fondpiors.org/wp-content/uploads/2025/08/zakon-o-izmjeni-zakona-o-penzijskom-i-invalidskom-osiguranju.pdf",
+        "quote": "Pravo na porodičnu penziju imaju članovi porodice umrlog osiguranika koji je na dan smrti ispunjavao uslove za starosnu ili invalidsku penziju"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 60 st. 1",
+        "url": "https://web.archive.org/web/20260119030659id_/http://www.fondpiors.org/wp-content/uploads/2025/08/121-zakon-o-izm%D1%98enama-i-dopunama-zakona-o-penzi%D1%98skom-i-invalidskom-osiguranju-sluzbeni-glasnik-republike-srpske-bro%D1%98-10315.pdf",
+        "quote": "Pravo na invalidsku penziju ima osiguranik kod koga je gubitak sposobnosti za rad prouzrokovan povredom van rada ili bolešću, nastao prije ispunjenja uslova za starosnu penziju u pogledu godina života iz člana 41. ovog zakona"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 41",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 79 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Porodična penzija poslije smrti korisnika starosne ili invalidske penzije određuje se od penzije koja je pripadala korisniku na dan smrti"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "A self-employed craftsman (čl. 12 tač. a), aged 67, with 30 years of staž osiguranja, is still insured and has not claimed an old-age pension (čl. 87 st. 2 lets such insured persons take it without ending insurance). He dies of a heart attack. His widow, aged 62, applies for a family pension. She has the right: on the day of death he met the old-age conditions of čl. 41 (čl. 69 as replaced by 111/21; čl. 71 st. 1 tač. a). The Fund must determine the amount under čl. 79 st. 1.",
+      "why_impossible": "čl. 79 st. 1 bases the amount on the invalidity pension 'koja bi mu pripadala na dan smrti'. None would belong to him. His loss of capacity from illness came after the age of 65, and since 103/15 čl. 60 st. 1 gives an invalidity pension only for a loss that arose 'prije ispunjenja uslova za starosnu penziju u pogledu godina života iz člana 41'. St. 2 covers reduced capacity, not loss, and st. 3 covers an injury at work, which this is not. čl. 79 st. 2 applies only to a deceased pensioner. The act gives no other basis for a family pension after an insured person, so no determination by the Fund complies with čl. 79 st. 1."
+    },
+    "explanation": "Candidate only, not formalized. Addressee: the Fund, which decides on family pensions (čl. 122) and must determine their amount. Amendment history: the original čl. 69 (134/11) gave the family pension after a deceased insured person only if he 'je na dan smrti ispunjavao uslove za invalidsku penziju' (read on the gazette page of 134/11, the Ministry's copy listed in meta.json source_urls, and confirmed in the MH-405 transliteration of that page; the old wording is not a provision in corpus/, and the amendment record has the 111/21 replace edit). 111/21 čl. 1 replaced čl. 69 and added 'starosnu ili'. čl. 79 st. 1, unchanged since 134/11, still determines the family pension after a deceased insured person only from the invalidity pension that would have belonged to him. čl. 79 st. 2 covers deceased pensioners only. 103/15 čl. 8 had already narrowed čl. 60 st. 1: the loss of capacity must arise before the age condition of čl. 41 (65), whatever the length of service. Witness: see defect.situation (self-employed craftsman, 67, 30 years of staž osiguranja, dies of illness while insured; widow 62). Under čl. 69 and čl. 71 st. 1 tač. a the widow has the right. Under čl. 79 st. 1 the Fund must determine it from an invalidity pension that, under čl. 60 st. 1, could not belong to him. No conduct of the Fund complies. Before 111/21 the case could not arise, because the widow had no right. So the amendment widened čl. 69 and left čl. 79 st. 1 relying on the old text. Priority rules: none apply. čl. 79 has no exception, and no article sends the case to čl. 79 st. 2. Doubts a certify session must weigh. (1) 'Koja bi mu pripadala' is already counterfactual, because a dead person does not become an invalid. A reader may compute the amount by čl. 61 ('na isti način kao i starosna penzija') and ignore the entitlement conditions of čl. 60. The duty would then be meetable, and the defect only a drafting slip. Against this: 'pripadala' names an entitlement, and čl. 60 st. 1 removes exactly this case. (2) The Fund may apply čl. 79 st. 2 by analogy, using the old-age pension he would have had. Analogy is not a priority rule. (3) It is open whether 'godina života iz člana 41' in čl. 60 st. 1 includes a limit lowered under čl. 43 for increased-duration service. The witness avoids this question. (4) Employees over 65 are rarely still insured (the labour law was not read), so the witness is a self-employed person; čl. 87 st. 2 shows the act expects such persons to stay insured. Severity medium: every family pension after an insured person who died of illness or a non-work injury after 65 without having retired. Text: čl. 69 as replaced by 111/21 čl. 1; čl. 60 st. 1 as amended by 103/15 čl. 8; čl. 41 and čl. 79 as in 134/11 (the amendment record has no edit to them). Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0194",
+    "title": "Insured farmer: every registered holder of a farm (RS ZPIO čl. 10 st. 1 tač. g, 'u daljem tekstu: osiguranik poljoprivrednik') vs only the holder of a commercial farm, aged up to 50 at registration (or able to reach 15 years of service by 65), in general good health and not insured on another basis (čl. 14 and its st. 2, 82/13)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 10 st. 1 tač. g",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguranik u obaveznom osiguranju je: … lice koje obavlja poljoprivrednu djelatnost i koje je upisano u Registar poljoprivrednih gazdinstava kao nosilac poljoprivrednog gazdinstva (u daljem tekstu: osiguranik poljoprivrednik)"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 14",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguranik poljoprivrednik je lice koje obavlja poljoprivrednu proizvodnju i koje je upisano u Registar poljoprivrednih gazdinstava kao nosilac komercijalnog poljoprivrednog gazdinstva, pod uslovom da na dan prijave na osiguranje nije stariji od 50 godina života, da ima opštu zdravstvenu sposobnost i da nije obavezno osiguran po drugom osnovu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 14 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Izuzetno od stava 1. ovog člana, osiguranik poljoprivrednik je i lice starije od 50 godina života, pod uslovom da je na dan prijave na osiguranje navršio ili da do 65 godina života može navršiti najmanje 15 godina staža osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 19",
+        "url": "https://web.archive.org/web/20260119030659id_/http://www.fondpiors.org/wp-content/uploads/2025/08/121-zakon-o-izm%D1%98enama-i-dopunama-zakona-o-penzi%D1%98skom-i-invalidskom-osiguranju-sluzbeni-glasnik-republike-srpske-bro%D1%98-10315.pdf",
+        "quote": "Lice koje nije osiguranik u obaveznom osiguranju može se osigurati na dobrovoljno osiguranje"
+      }
+    ],
+    "defect": {
+      "term": "osiguranik poljoprivrednik",
+      "definition_norms": [
+        1,
+        2,
+        3
+      ],
+      "failure": "unsatisfiable",
+      "why": "Witness A: a holder of a commercial farm entered in the Register, aged 58 on the day of registration, with 3 years of staž osiguranja, so he cannot reach 15 years by 65. čl. 10 st. 1 tač. g makes him an insured person in compulsory insurance and names him 'osiguranik poljoprivrednik' (he farms and is a registered holder). čl. 14 st. 1 excludes him (over 50 on the day of registration), and st. 2 does not take him back in (15 years cannot be reached). Witness B (since 82/13): a registered holder of a farm that is not commercial, aged 40, healthy, not otherwise insured: čl. 10 includes him, čl. 14 st. 1 ('nosilac komercijalnog poljoprivrednog gazdinstva') excludes him. On either witness no meaning of the term satisfies both definitions. The difference has effects: under čl. 10 he is compulsorily insured, so čl. 19 bars him from voluntary insurance; under čl. 14 he is not, so čl. 19 lets him take it (A is under 65; B is under 65 and healthy).",
+      "reading": "Both provisions are read as definitions of the one term in the act's scope. čl. 10 st. 1 confers the status ('Osiguranik u obaveznom osiguranju je:'), so tač. g is at least a sufficient condition, and it names the category 'osiguranik poljoprivrednik'. čl. 14 st. 1 is a full definition ('Osiguranik poljoprivrednik je … pod uslovom da'), and st. 2 is its exception. Its 'Izuzetno od stava 1' would be needless if čl. 10 st. 1 tač. g sufficed. The failure rests on reading tač. g as sufficient. If tač. g is read only as an index of the categories that čl. 11–14 define (necessary conditions), čl. 14's meaning satisfies both definitions and nothing fails."
+    },
+    "explanation": "Candidate only, not formalized. The first paragraph of čl. 14 is printed without a number (82/13 added a numbered '(2)'), so it is cited as 'čl. 14' and called st. 1 in prose. Addressees: farmers and the Fund. The Fund registers insured persons (čl. 16, via the Jedinstveni sistem) and decides on voluntary insurance (čl. 21 st. 4). čl. 10 st. 1 lists the insured persons in compulsory insurance. Its tač. g covers any person who farms and is entered in the Register as 'nosilac poljoprivrednog gazdinstva', and names that person 'osiguranik poljoprivrednik'. čl. 14 defines the same term more narrowly: a holder of a 'komercijalnog' farm (82/13 čl. 1), aged at most 50 on the day of registration, in general good health, and not insured on another basis. St. 2 (82/13) takes in older farmers who can reach 15 years of staž osiguranja by 65. Witnesses and the effect on voluntary insurance (čl. 19): see defect.why. Priority rules considered. (a) Specialis: čl. 14 is the more detailed rule, and a certify session may read the section as an index (čl. 10) followed by definitions (čl. 11–14). Then čl. 14 governs and nothing fails; this is the main doubt. Against this: čl. 11–13 restate their čl. 10 points without new conditions, and only čl. 14 adds them. čl. 10 tač. g states conditions of its own (farming, registration as holder) rather than only naming a category. And 82/13 narrowed čl. 14 to commercial farms but left čl. 10 and čl. 11 tač. g ('kod nosioca poljoprivrednog gazdinstva') unchanged. (b) čl. 10 st. 2 orders several bases of insurance; it does not decide who is a farmer. No express clause links the two. Doubts: the age and health conditions were already in čl. 14 in 134/11 (the 82/13 edit changed only 'nosilac poljoprivrednog' and added st. 2), so the collision predates 82/13 and the scope is intra_act; 82/13 widened it with Witness B. The Register's categories, including what a commercial farm is, are set by agricultural regulations that are not in corpus/. Witness A does not depend on them. The contributions a farmer owes are set by a separate law (čl. 154), not in corpus/. Severity medium: whether many small farmers are compulsorily insured or may insure voluntarily. Text: čl. 14 as amended by 82/13 čl. 1; čl. 19 as replaced by 103/15 čl. 2; čl. 10 as in 134/11. Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0195",
+    "title": "Invalidity pension after an injury at work with less than 15 years of service: determined 'za staž osiguranja od 15 godina' (RS ZPIO čl. 62) vs 'za staž osiguranja od 40 godina' (čl. 63)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 62",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguraniku koji ima manje od 15 godina staža osiguranja invalidska penzija se određuje za staž osiguranja od 15 godina."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 63",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguraniku kod koga je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću invalidska penzija se određuje za staž osiguranja od 40 godina."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 60 st. 3",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguranik kod koga je gubitak sposobnosti za rad prouzrokovan povredom na radu ili profesionalnom bolešću ima pravo na invalidsku penziju bez obzira na dužinu penzijskog staža."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressee: the Fund, which determines the invalidity pension (čl. 122). čl. 62 fixes the service used for the amount at 15 years of staž osiguranja for any insured person with less than 15 years. čl. 63 fixes it at 40 years for any invalidity caused by an injury at work or an occupational disease. Witness: a worker aged 24 with three years of staž osiguranja loses his working capacity through an injury at work (čl. 50 tač. a). He has the right regardless of service (čl. 60 st. 3). čl. 62 requires the pension to be determined for 15 years, and čl. 63 for 40. The Fund must use one figure, so no conduct honours both. Priority rules: the two scopes overlap only in part. čl. 62 also covers non-work causes, and čl. 63 also covers long careers. So neither is strictly narrower, and specialis as the method defines it does not decide. Neither article says 'izuzetno od' or 'osim ako'. Poseban staž does not change the case: penzijski staž is staž osiguranja plus poseban staž (čl. 22), and čl. 45 st. 2 caps it at 40 years. Doubts a certify session must weigh: the layout (čl. 60 st. 1 and 3, then čl. 62 and 63) and the purpose both point to čl. 63 as the rule for work injuries, with čl. 62 as the minimum for short careers in other cases. A court would very likely apply čl. 63, the more favourable rule. If the session treats that reading as the act's own priority, it should reject the pair with that reason. The same question arises for the work-injury part of a mixed-cause pension (čl. 65 st. 1). Severity low, because practice probably applies čl. 63. Text: čl. 60, 62 and 63 as in 134/11; 103/15 čl. 8 changed only čl. 60 st. 1. Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0196",
+    "title": "Old-age pension of self-employed persons, clergy and farmers who stay insured: pension without end of insurance (RS ZPIO čl. 87 st. 2, 103/15) vs start day and filing deadline counted only from the end of insurance (čl. 131 st. 1–2)",
+    "kind": "gap",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 1",
+        "quote": "Ovim zakonom uređuje se obavezno penzijsko i invalidsko osiguranje na osnovu međugeneracijske solidarnosti … kao i prava i obaveze na osnovu tih osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 87 st. 2",
+        "quote": "Na osiguranike iz čl. 12, 13. i 14. ovog zakona u postupku ostvarivanja prava na starosnu penziju ne primjenjuje se stav 1. ovog člana."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 131 st. 1",
+        "quote": "Pravo na starosnu penziju osiguranik ima od prvog narednog dana nakon prestanka osiguranja, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od prestanka osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 131 st. 2",
+        "quote": "Ako je zahtjev za ostvarivanje prava podnesen poslije isteka roka iz stava 1. ovog člana, pravo na starosnu penziju osiguranik ima od dana podnošenja zahtjeva i za tri mjeseca unazad ako su na taj dan ispunjeni uslovi za ostvarivanje prava."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 118 st. 2",
+        "quote": "Zahtjev za ostvarivanje prava na starosnu penziju osiguranik iz člana 11. ovog zakona može da podnese nakon prestanka osiguranja."
+      }
+    ],
+    "defect": {
+      "domain": "the rights that arise from compulsory pension insurance ('prava i obaveze na osnovu tih osiguranja'), among them the day from which the right to an old-age pension belongs to the insured person",
+      "domain_norm": 1,
+      "situation": "A farmer insured under čl. 14 (or a craftsman under čl. 12 tač. a) reaches 65 with 30 years of insurance on 10 February 2025. He keeps the farm (the business) registered, so his insurance continues, and on 2 June 2025 he files for an old-age pension. Čl. 87 st. 2 lets him obtain it without his insurance ending. Čl. 131 st. 1 gives the right 'od prvog narednog dana nakon prestanka osiguranja', on condition of a request within three months 'od prestanka osiguranja'; his insurance has not ended, so neither the day nor the time limit exists. Čl. 131 st. 2 applies only to a request filed 'poslije isteka roka iz stava 1.', and no such time limit has run. No article says from which day he has the right: 10 February, 2 June, three months before 2 June, or the day of the decision.",
+      "searched": [
+        "RS ZPIO čl. 1–15 (scope, insured persons; čl. 10 st. 2 order of bases)",
+        "čl. 40–43 (old-age pension conditions)",
+        "čl. 87 (as replaced by 103/15 čl. 9) and čl. 118 (st. 2 as amended by 103/15 čl. 13)",
+        "čl. 116 (the general administrative procedure applies to the procedure, not to the day a right begins)",
+        "čl. 131–137 (start of each pension and of payment), čl. 142–148 (new amounts, re-application), čl. 156 st. 4 (start after late contributions)",
+        "čl. 172–182 (transitional and final provisions) and the 103/15 edits in scripts/corpus/amendments/rs-zakon-o-penzijskom-i-invalidskom-osiguranju.json: no edit touches čl. 131 and no transitional rule covers the case"
+      ],
+      "not_discretion": "The act fixes the start day of every pension itself (čl. 131 old-age, čl. 132 invalidity, čl. 133 and 135 family pension, čl. 142 st. 3, 143 st. 2, 146 st. 3, 148 st. 2 new amounts) and leaves none to the Fund's discretion. The general administrative procedure (čl. 116 st. 1) governs how a request is decided, not from which day a substantive right belongs. Čl. 137 st. 1 ('Penzija se isplaćuje od dana priznavanja prava') ties payment to the day from which the right is recognised, so it presupposes a start day rather than supplying one. The case is not silence on a matter outside the act: čl. 131 governs exactly this right and was written for a rule (no old-age pension before insurance ends) that 103/15 removed for these insured persons."
+    },
+    "explanation": "Candidate only, not formalized. Addressees: the Fund branch that decides an old-age pension (čl. 122, 126) and the insured persons of čl. 12 (self-employed, including persons paid a contracted fee), čl. 13 (clergy) and čl. 14 (farmers). History: in 134/11, čl. 87 read 'Pravo na starosnu i invalidsku penziju obezbjeđuje se nakon prestanka osiguranja', and čl. 118 st. 2 let any insured person file for an old-age pension after insurance ended. So every old-age pension began after insurance ended, and čl. 131 st. 1 (the day after insurance ends, request within three months) with st. 2 (late request: day of request and three months back) covered every case. 103/15 čl. 9 added čl. 87 st. 2: st. 1 does not apply to the insured persons of čl. 12, 13 and 14 claiming an old-age pension. 103/15 čl. 13 limited čl. 118 st. 2 to čl. 11 insured persons. Čl. 131 was left as it was. Witness: see defect.situation. For a čl. 12–14 insured person whose insurance continues, the act gives no start day and no filing deadline. Not a conflict: no two norms collide; the start-day rule simply has no case for him. Not mechanical: this is no stale reference. The only rule on the start of an old-age pension is built on an event (end of insurance) that the amended čl. 87 st. 2 no longer requires for this group. The group is large: farmers and craftsmen often keep their farm or business while drawing an old-age pension. Doubts a certify session must weigh: (1) The Fund may apply čl. 131 st. 2 by analogy (day of request and three months back) or treat the day of the request as the start. A session may hold that such a reading is the act's own residual rule and reject the gap. (2) If 'dan priznavanja prava' in čl. 137 st. 1 is read as the date of the decision, payment from that date is an outcome and the gap closes. That reading clashes with čl. 131–133 for everyone else, see the notes on the čl. 137 lead. (3) `gap` is candidate only (no proof predicate). (4) The case was weighed against čl. 10 st. 2: a farmer who also has another basis of insurance is insured on the earlier basis, which does not change the result. Text: čl. 87 st. 2 as added and čl. 118 st. 2 as amended by 103/15 (čl. 9, 13); čl. 1 and čl. 131 from 134/11, unchanged. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0197",
+    "title": "Invalidity pension while the insured person is still employed: right only after insurance ends (RS ZPIO čl. 87 st. 1) vs right from the day invalidity arose, fixed at the earliest on the day of the request (čl. 132 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 87 st. 1",
+        "quote": "Pravo na penziju obezbjeđuje se nakon prestanka osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 132 st. 1",
+        "quote": "Pravo na invalidsku penziju osiguranik ima od dana nastanka invalidnosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 132 st. 2",
+        "quote": "Kao dan nastanka invalidnosti, kao osnov za invalidsku penziju, organ vještačenja Fonda može utvrditi najranije dan podnošenja zahtjeva."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+        "article": "čl. 176 tač. 1",
+        "quote": "Radniku prestaje radni odnos nezavisno od njegove volje i volje poslodavca: … ako je na način propisan zakonom utvrđeno da je kod radnika došlo do gubitka radne sposobnosti, danom dostavljanja formalnog obavještenja o gubitku radne sposobnosti poslodavcu od strane nadležnog organa"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the Fund, which decides and pays the invalidity pension, and an insured worker. Čl. 87 st. 1 secures the right to a pension only 'nakon prestanka osiguranja'. In 134/11 it named 'starosnu i invalidsku penziju' expressly. 103/15 čl. 9 widened it to every pension, and its new st. 2 exempts only čl. 12–14 insured persons and only for the old-age pension. So the condition still covers the invalidity pension of an employee. Čl. 132 st. 1 gives the invalidity pension 'od dana nastanka invalidnosti'. Under st. 2 the expert organ may fix that day no earlier than the day of the request. An employee is still insured on that day: insurance follows employment (čl. 10 st. 1 tač. a, čl. 11 tač. a), and under the Zakon o radu RS čl. 176 tač. 1 employment ends only on the day the competent organ formally notifies the employer of the loss of working capacity. That notice can only follow the finding. Witness: a company employee on long sick leave files for an invalidity pension on 3 March 2025. The expert organ finds a loss of working capacity (čl. 49 st. 3) caused by illness and fixes 3 March 2025 as the day invalidity arose. The employer receives the formal notice on 20 May 2025, so employment and insurance end that day. Under čl. 132 st. 1 he has the right from 3 March. Under čl. 87 st. 1 the right is secured only once insurance has ended, that is from 21 May. For 3 March to 20 May the Fund must pay under čl. 132 and may not pay under čl. 87 (rights are exercised only under the conditions of the law, čl. 3 st. 1; amounts paid without a right are recovered, čl. 161 tač. v). Priority rules: neither article has an 'izuzetno' or 'ako ovim zakonom nije drugačije' clause. Čl. 87 stands in the common provisions (section '6. Zajedničke odredbe') and čl. 132 is the specific start rule for invalidity pensions. But specialis does not settle it: čl. 87 st. 1 named the invalidity pension expressly when both articles were enacted together in 134/11. If čl. 132 prevails, čl. 87 st. 1 is empty for invalidity pensions of employees. If čl. 87 prevails, čl. 132 st. 1–2 work as written only for persons whose insurance had already ended, although st. 2 was drafted for invalidity fixed on or after the request, while the person is usually still employed. The situation is common: most invalidity procedures start during sick leave, in employment. Doubts a certify session must weigh: (1) 'Pravo … obezbjeđuje se nakon prestanka osiguranja' may mean only that a right that exists from the invalidity day is paid out after insurance ends, arrears included. On that reading the Fund honours both by paying the March–May amounts after 20 May, and there is no conflict. The parallel čl. 131 st. 1 (old-age pension 'od prvog narednog dana nakon prestanka osiguranja') and čl. 141 (family pension suspended 'za period trajanja osiguranja') suggest the period reading: no pension for months of insurance. The session must choose and say why. (2) The policy reason for čl. 87 (the worker gets wage compensation or sick-leave pay while employed) explains the rule but does not reconcile the texts. (3) Fund practice was not read. Text: čl. 87 st. 1 as worded by 103/15 čl. 9; čl. 132 from 134/11, unchanged; Zakon o radu čl. 176 as in corpus (1/16 with amendments to 59/26). Not an official consolidated text.",
+    "quote_exceptions": [
+      {
+        "norm": 1,
+        "reason": "čl. 87 prints its first paragraph without a number and 103/15 čl. 9 added a numbered '(2)' (meta.json, 'How 82/13 was read'), so the reader cannot resolve 'st. 1'; the quote is in the article's unnumbered first paragraph."
+      }
+    ],
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0198",
+    "title": "Family pension after a pensioner who was insured again at death: from the day the conditions are met, the day of death (RS ZPIO čl. 133 st. 1) vs from the first day of the next month (čl. 133 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 133 st. 1",
+        "quote": "Pravo na porodičnu penziju iza umrlog osiguranika član porodice ima od dana kad su ispunjeni uslovi za ostvarivanje prava, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 133 st. 2",
+        "quote": "Pravo na porodičnu penziju iza korisnika prava član porodice ima od prvog dana narednog mjeseca od dana ispunjenja uslova za ostvarivanje prava pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 142 st. 1",
+        "quote": "Korisniku starosne ili invalidske penzije kome je pravo priznato prema ovom zakonu, koji stekne status osiguranika u obaveznom osiguranju, na njegov zahtjev će se odrediti novi iznos penzije, pod uslovom da je naknadno navršio najmanje godinu dana staža osiguranja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 145 st. 2",
+        "quote": "Penzija za mjesec u kome je nastupila smrt korisnika isplaćuje se članovima porodice umrlog korisnika za cijeli mjesec."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 87 st. 2",
+        "quote": "Na osiguranike iz čl. 12, 13. i 14. ovog zakona u postupku ostvarivanja prava na starosnu penziju ne primjenjuje se stav 1. ovog člana."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the Fund deciding a family pension and the family members. Čl. 133 st. 1: a family pension 'iza umrlog osiguranika' belongs from the day the conditions are met (for a widow, the day of death), if the request is filed within three months. St. 2: a family pension 'iza korisnika prava' belongs from the first day of the month after the conditions are met, under the same time limit. An insured person (osiguranik) is anyone insured in compulsory insurance (čl. 9). The act lets a pensioner be insured at the same time: an old-age or invalidity pensioner 'koji stekne status osiguranika u obaveznom osiguranju' may ask for a new amount (čl. 142 st. 1). Since 103/15 a self-employed person, a cleric or a farmer can draw an old-age pension while his insurance continues (čl. 87 st. 2). Čl. 69 (111/21) and čl. 120 name the two kinds of deceased side by side ('umrlog osiguranika … i … umrlog korisnika'). Neither paragraph of čl. 133 says what applies when the deceased was both. Witness: an old-age pensioner (right recognised under this law in 2020) takes a job in 2023 and is again insured. He dies on 10 March 2025. His widow, 58, files on 2 April 2025. She meets čl. 71 st. 1 tač. a. On 10 March he was an 'umrli osiguranik' and a 'korisnik prava'. Under st. 1 she has the right from 10 March; under st. 2 from 1 April. For 10–31 March the Fund must pay the family pension under st. 1 and has no basis to pay it under st. 2 (čl. 3 st. 1). No conduct honours both. Priority rules: neither paragraph excepts the other. 'Osiguranik' and 'korisnik prava' are not in a general–special relation: they overlap only in this case, so neither paragraph is the more special. Doubts a certify session must weigh: (1) čl. 145 st. 2 pays the deceased's pension for the whole month of death to his family members. This is the evident reason st. 2 starts the family pension a month later, and st. 1 would pay both for the same days. A session may hold, by purpose, that st. 2 governs every deceased pensioner, insured or not, and reject the pair. That reading is not stated in the text. (2) The amount at stake is under one month's family pension, which is why severity is low. (3) The same overlap affects the basis of the family pension in čl. 79 st. 1 (the invalidity pension the insured 'would have had') against st. 2 (the pension he drew). It is not recorded as a separate candidate. (4) The original čl. 141 st. 1 (annulled by U-38/12, 96/13) is not in corpus. Whether it kept insured pensioners from drawing a pension was not read. Text: čl. 133 and 145 from 134/11, unchanged; čl. 142 st. 1 from 134/11 as amended by 103/15 čl. 15; čl. 87 st. 2 added by 103/15 čl. 9. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0199",
+    "title": "Widow whose child was born after the husband's death, late request: family pension from the day of death (RS ZPIO čl. 135 st. 3) vs from the day of the request and three months back (čl. 133 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 135 st. 3",
+        "quote": "Ako ostvaruje pravo u skladu sa članom 71. stav 9. ovog zakona, udovica ima pravo na porodičnu penziju od dana smrti osiguranika, odnosno korisnika penzije."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 133 st. 3",
+        "quote": "Ako je zahtjev za ostvarivanje prava podnesen poslije isteka roka iz st. 1. i 2. ovog člana, pravo na porodičnu penziju član porodice ima od dana podnošenja zahtjeva i za tri mjeseca unazad ako su na taj dan ispunjeni uslovi za ostvarivanje prava."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 133 st. 1",
+        "quote": "Pravo na porodičnu penziju iza umrlog osiguranika član porodice ima od dana kad su ispunjeni uslovi za ostvarivanje prava, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 71 st. 9",
+        "quote": "Udovica ima pravo na porodičnu penziju i kad je dijete osiguranika, odnosno korisnika penzije rođeno nakon njegove smrti."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the Fund deciding a family pension, and a widow entitled under čl. 71 st. 9 (the child of the insured person or pensioner was born after his death). Čl. 133 st. 1–2 give a family pension from the day the conditions are met (st. 2: the first day of the next month), on condition of a request within three months of that day. St. 3: after a late request, the right belongs 'od dana podnošenja zahtjeva i za tri mjeseca unazad'. Čl. 135 st. 3: a widow claiming under čl. 71 st. 9 has the right 'od dana smrti osiguranika, odnosno korisnika penzije'. It sets no time limit and makes no reference to čl. 133. Witness: an insured worker dies on 10 January 2025. His widow, 30, has no other ground of entitlement (čl. 71 st. 1). Their child is born on 20 June 2025, so her conditions under čl. 71 st. 9 are met that day. She files on 15 December 2025, more than three months later. Under čl. 135 st. 3 she has the right from 10 January 2025. Under čl. 133 st. 3 she has it from 15 September 2025. For 10 January – 14 September the Fund must pay under one and may not pay under the other (čl. 3 st. 1). Priority rules: for a timely request, čl. 135 st. 3 is plainly the special rule against čl. 133 st. 1–2 (it moves the start back to the death, before the conditions were met), so that part is settled. For a late request both are special: čl. 135 st. 3 for one class of widow, čl. 133 st. 3 for every late request. Neither contains the other, and neither has an 'izuzetno' clause. Doubts a certify session must weigh: (1) čl. 135 st. 3 may be read as fixing only the start day that replaces 'od dana kad su ispunjeni uslovi' in čl. 133 st. 1, while the three-month condition and the late-request rule of čl. 133 still apply. On that reading the widow gets three months back from 15 December and there is no conflict. The session must choose the reading, and the text does not choose. (2) For a widow of a deceased pensioner, čl. 135 st. 3 and čl. 145 st. 2 together pay the deceased's pension and the family pension for the same days of the month of death. That is an overlap of payments, not a collision. (3) Cases are rare (a posthumous child and a late request), hence low severity. Text: čl. 71, 133 and 135 from 134/11, unchanged. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0200",
+    "title": "Jobs with increased duration of insurance periods: two separate grounds, either sufficient (Zakon o PIO RS čl. 31 st. 1 and st. 2) vs both grounds required together (Pravilnik o postupku 57/13 čl. 2, with čl. 11 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 2",
+        "url": "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+        "quote": "Као радно мјесто, односно посао на којем је рад нарочито тежак, опасан и штетан по здравље, радно мјесто, односно посао са нарочито повећаним ризиком може се утврдити радно мјесто, односно посао ако: … а) на радном мјесту, односно послу у непрекидном току процеса рада постоје штетни утицаји на здравље и радну способност радника и поред тога што су примијењене све опште и посебне мјере заштите и здравља на раду утврђене прописима, као и друге мјере које могу утицати на отклањање и смањивање штетних утицаја и … б) на радном мјесту, односно послу, због природе и тежине посла физиолошке функције организма опадају у тој мјери да радник послије навршених одређених година живота не може успјешно да обавља своју професионалну дјелатност."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 31 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Kao radno mjesto, odnosno posao na kojem je rad naročito težak, opasan i štetan po zdravlje (radno mjesto sa naročito povećanim rizikom) može se utvrditi radno mjesto, odnosno posao na kojem postoje sljedeći uslovi:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 31 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Kao radno mjesto, odnosno posao na kojem osiguranik poslije navršenih određenih godina života ne može uspješno da obavlja svoju profesionalnu djelatnost može se utvrditi radno mjesto, odnosno posao u onim zanimanjima u kojima, zbog prirode i težine posla, fiziološke funkcije organizma opadaju u toj mjeri da onemogućavaju dalje uspješno obavljanje te profesionalne djelatnosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 11 st. 1",
+        "url": "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+        "quote": "Под ревизијом радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем и ревизијом степена увећања стажа осигурања сматра се поновна оцјена постојања услова из члана 2. овог правилника."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the minister of labour, who establishes by decision the jobs on which insurance periods count with increased duration (Zakon čl. 34 st. 1). He decides on a proposal of the Commission (st. 3), which rests on the Analysis and opinion of an authorised organisation (st. 4, 7). The law: two kinds of job 'može se utvrditi'. St. 1 covers a job of particularly increased risk: harmful influences persist despite all protective measures (point a) and the work runs in a continuous process under those influences (point b); both points are required ('sljedeći uslovi'). St. 2 covers a job in an occupation where, because of the nature and weight of the work, physiological functions decline so far that further successful work is impossible. Čl. 30 st. 1 joins the two kinds with 'kao i', so each kind is a ground of its own. The bylaw: čl. 2 names one category ('рад нарочито тежак, опасан и штетан по здравље ... са нарочито повећаним ризиком'). Such a job 'може се утврдити ... ако:' point а) (the two st. 1 conditions, merged) 'и' point б) (the st. 2 condition). Read as written, a job qualifies only if both hold. The bylaw has no separate provision for the st. 2 kind. Its čl. 11 st. 1 makes review a new assessment of 'услова из члана 2.', where Zakon čl. 36 st. 2 says 'uslova iz člana 31.'. Witness: an employer requests establishment of a job in an occupation where physiological functions decline with age so that the work cannot be carried on (the st. 2 kind). The job has no harmful influence in a continuous work process. The Analysis and opinion finds the st. 2 condition met and point а) not met. Under the law the minister may establish the job, because st. 2 suffices. Under the bylaw the conditions of čl. 2 are not met, so the job may not be established. The mirror case is a job with continuous harmful exposure despite all measures (st. 1) where functions do not decline with age so far as to stop the work; there point б) fails. Review splits the same way: a job established on one ground fails a review under čl. 11 st. 1, and counting would stop. In these cases the bylaw forbids what the law permits. Priority rules: neither act has an express exception. A bylaw against its law is a genuine conflict (rank). Zakon čl. 34 st. 8 lets the minister regulate the procedure, the kinds of risk, the documentation and the conditions for authorised organisations. It does not let him change the grounds, which the law sets itself in čl. 31. Doubts a certify session must weigh. (1) The reading of 'и'. The law uses 'i' between its st. 1 points a) and b), which are cumulative. The bylaw's 'и' stands in the same place, after 'ако:', so the cumulative reading is the natural one. But the bylaw also closes a list of alternatives with 'и' (čl. 9: 'а) опасности на раду, б) штетности на раду и в) напори'), so a reader could take а) and б) as two grounds, either of which suffices. On that reading the conflict disappears; only the label of the category would be wrong. (2) The law's 'može se utvrditi' is a discretionary power. A formalization must read the bylaw's 'може се утврдити ... ако' as 'only if' to get a prohibition. That is the usual reading of a list of conditions in a bylaw that governs the decision. (3) The minister writes both the bylaw and the decisions; the bylaw still binds his individual decisions. Text: the bylaw as published in 57/13 (čl. 2 and 11; 45/14 only inserted čl. 12a). The law in corpus is not an official consolidated text; čl. 30, 31 and 36 are base text 134/11, unchanged by later amendments.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0201",
+    "title": "Increased duration after the review time limit: counting stops when the time limit expires without a review (Zakon o PIO RS čl. 36 st. 5, with st. 4) vs may be counted by agreement from that expiry until a new decision (Pravilnik o postupku čl. 12a st. 1 and 2, inserted by 45/14)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 12a st. 1",
+        "url": "https://web.archive.org/web/20180821002540id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf",
+        "quote": "Уколико је на радним мјестима стаж осигурања рачунат са увећаним трајањем по прописима који су важили до 31. децембра 2011. године, а захтјев за ревизију није поднесен, те уколико је рјешењем из члана 6. овог правилника утврђено да се на истим радним мјестима стаж осигурања рачуна са увећаним трајањем, послодавац и Фонд могу закључити споразум о рачунању стажа осигурања са увећаним трајањем на тим радним мјестима."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 12a st. 2",
+        "url": "https://web.archive.org/web/20180821002540id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf",
+        "quote": "Стаж осигурања са увећаним трајањем у смислу става 1. овог члана може се рачунати од истека рока за ревизију до ступања на снагу рјешења из члана 6. овог правилника."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 36 st. 5",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Ukoliko ovlašćeni podnosilac zahtjeva iz člana 34. stav 2. ovog zakona ne pokrene postupak revizije u roku iz stava 4. ovog člana, računanje staža osiguranja sa uvećanim trajanjem prestaje istekom tog roka."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 36 st. 4",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Radna mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem, kao i stepen uvećanja staža osiguranja podliježu reviziji najkasnije u roku od pet godina od dana utvrđivanja."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the Fund, which keeps the records of insured persons whose insurance periods count with increased duration and determines their periods (Zakon čl. 35, 121, 122), and the employer. The law: jobs with increased duration and the degree of increase are subject to review 'najkasnije u roku od pet godina od dana utvrđivanja' (čl. 36 st. 4). If the authorised applicant of čl. 34 st. 2 does not start the review within that time limit, counting with increased duration 'prestaje istekom tog roka' (st. 5). The bylaw's čl. 12 repeats this: a review request may be filed until the time limit of Zakon čl. 36 st. 4 expires. The bylaw: čl. 12a (inserted by 45/14, in force 11 June 2014) covers jobs on which increased duration was counted under regulations in force until 31 December 2011, where no review request was filed and a later čl. 6 decision establishes the same jobs again. The employer and the Fund may then agree to count increased duration (st. 1), 'од истека рока за ревизију до ступања на снагу рјешења из члана 6.' (st. 2), at the degree of the new decision (st. 5). The employer pays the contributions (st. 3). Witness: insurance periods on a job counted 18 for 12 months under a decision of 1 July 2009, made under the regulations before 2012. Read čl. 36 st. 4 as applying to such a job from its establishment: the review time limit expired on 1 July 2014, and nobody requested a review. A čl. 6 decision for the same job, at 16 for 12, came into force on 1 March 2016. A worker held the job full-time throughout. The employer and the Fund sign a čl. 12a agreement. Under čl. 12a st. 2 and 5, the months from 1 July 2014 to 1 March 2016 count 16 for 12. Under čl. 36 st. 5, counting stopped on 1 July 2014, and the new decision counts only from its entry into force. The Fund cannot honour both: it either records those months with increased duration, as the bylaw allows, or it does not, as the law requires. The temporal question. The 2011 law has no transitional provision on jobs established under earlier regulations. Čl. 172–185 were read: čl. 173 keeps periods acquired under earlier regulations; čl. 174 finishes pending procedures under the old rules; čl. 181 orders the new bylaws, and čl. 182 keeps the old bylaws until then 'ako nisu u suprotnosti sa ovim zakonom'. None names a review time limit for such jobs. Three readings are open. (a) Čl. 36 st. 4 runs from the old establishment, as in the witness. (b) It runs from the law's entry into force (1 January 2012), so the time limit expired on 1 January 2017; čl. 12a, which has no end date, then covers the months after that, and the clash is the same. (c) The time limit was one set by the regulations before 2012 (the 2000 law and its bylaws; not in corpus, not read). Under (a) and (b), čl. 12a st. 2 permits counting for exactly the period in which čl. 36 st. 5 says counting has stopped. Under (c), the stop happened under the old rules. For months after 31 December 2011, the 2011 law counts increased duration only on a job established by the minister's decision (čl. 30 st. 1, čl. 34 st. 1), and a lapsed old decision is not one. The clash would then be with čl. 30 and 34 rather than directly with čl. 36 st. 5. Authorisation: čl. 34 st. 8 empowers the minister to regulate the procedure of establishment and review, the kinds of risk, the documentation and the conditions for authorised organisations. Counting insurance periods for a past period by an agreement between employer and Fund, at the degree of a later decision, is none of these. So čl. 12a has no visible basis in čl. 34 st. 8. The base bylaw's preamble cites čl. 34 st. 8; the preamble of 45/14 is not in corpus. Priority rules: the law has no exception to čl. 36 st. 5, and a bylaw cannot make one (rank). Doubts a certify session must weigh: which review time limit applied to jobs established before 2012 (readings a–c), and whether a decision's effect on past periods could be read into čl. 34 st. 1. Neither changes the clash under (a) or (b). Text: law čl. 36 is base text 134/11, unchanged; čl. 34 st. 8 had only its cross-reference changed by 82/13 čl. 2. Bylaw čl. 12a as inserted by 45/14 čl. 1. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0202",
+    "title": "Who starts a disability assessment: the insured person, or his legal representative where he cannot (Zakon o PIO RS čl. 119 st. 1 and 2) vs also the employer (Uredba o medicinskom vještačenju 71/23 čl. 7 st. 2 and 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању",
+        "gazette": "Službeni glasnik Republike Srpske 71/23",
+        "article": "čl. 7 st. 2",
+        "url": "http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf",
+        "quote": "Подносилац захтјева је и послодавац који може да поднесе захтјев за оцјењивање радне способности за запосленог радника."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању",
+        "gazette": "Službeni glasnik Republike Srpske 71/23",
+        "article": "čl. 7 st. 3",
+        "url": "http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf",
+        "quote": "Послодавац може да поднесе захтјев за вјештачење у смислу става 2. овог члана само ако је извјештајем овлашћене здравствене установе медицине рада, након непосредног прегледа радника, утврђено да постоје патолошка стања или оштећења здравља која представљају контраиндикацију за рад."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 119 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Postupak za ostvarivanje prava na osnovu invalidnosti pokreće se na zahtjev osiguranika."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 119 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Ukoliko osiguranik nije u mogućnosti da pokrene zahtjev za ostvarivanje prava na osnovu invalidnosti, zahtjev u njegovo ime pokreće zakonski zastupnik."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the Fund's first-instance deciding organ and its expert organ, the employer and the insured worker. The law: 'Postupak za ostvarivanje prava na osnovu invalidnosti pokreće se na zahtjev osiguranika' (čl. 119 st. 1). Where the insured cannot file, his legal representative files in his name (st. 2). The rights based on invalidity are transfer to another job, retraining, cash benefits for reduced capacity and the invalidity pension (čl. 40 tač. b). Čl. 116 makes the general administrative procedure apply 'ako ovim zakonom nije drugačije uređeno', so čl. 119 is the special rule on who starts the procedure. It names one substitute only. The Uredba: čl. 7 st. 1 calls the person who filed a request for the exercise of rights the 'подносилац захтјева'. St. 2 adds: 'Подносилац захтјева је и послодавац који може да поднесе захтјев за оцјењивање радне способности за запосленог радника'. Under st. 3 the employer may do so where an occupational medicine report finds a contraindication for work. The deciding organ then sends the request to the expert organ (st. 1), whose single expert must give the finding within 30 days (čl. 13). The finding states the date and cause of invalidity (čl. 15 st. 1). The worker and employer are told the result and the rights based on invalidity (čl. 7 st. 4). Witness: at a periodic examination an occupational medicine institution finds a contraindication for a 45-year-old worker. The worker files nothing and is able to file. The employer files a request under čl. 7 st. 2. Under the Uredba the employer is an applicant, and the Fund must process the request and assess the worker's capacity and invalidity. Under the law a procedure on invalidity starts only on the insured's request, or his representative's where he cannot file. The Fund either processes the employer's request, as the Uredba allows, or refuses it, as the law requires. The finding has effects: reduced capacity triggers the rights the employer must provide (Zakon čl. 54), and a finding of lost capacity ends the employment (Zakon o radu RS čl. 176 tač. 1). Priority rules: no express exception in the law. Zakon čl. 124 st. 2 lets the Government regulate 'postupak ocjenjivanja radne sposobnosti'. That could be read to cover who starts it, but the law has already settled who starts the procedure, in čl. 119. A bylaw against its law is a genuine conflict. Doubts a certify session must weigh. (1) Whether the employer's request starts 'postupak za ostvarivanje prava na osnovu invalidnosti' or a separate assessment of work capacity. Against the conflict: čl. 8 st. 1 tač. 4 names 'захтјев за остваривање права по основу инвалидности' and 'захтјеве поднесене у складу са чланом 7. став 2.' apart, and čl. 7 st. 4 only informs about rights. Also, Zakon o radu RS (1/16 …) čl. 15 st. 1 tač. 5 obliges the worker to 'pristupi zdravstvenim pregledima i ocjeni radne sposobnosti na zahtjev poslodavca'. That may be a statutory basis for an assessment started by the employer; the question would then become whether the Fund's organs may make it, since Zakon o PIO čl. 124 st. 1 gives them invalidity 'kao uslova za ostvarivanje prava'. For the conflict: čl. 7 st. 2 makes the employer a 'подносилац захтјева' in the sense of st. 1, a person who requests the exercise of rights. The outcome is a finding of invalidity with its date and cause, the condition of the rights in Zakon čl. 54, which the employer provides (čl. 122 leaves those rights outside the Fund's decisions). (2) If the Zakon o radu provision is read as the basis, the question moves to law_vs_law and the Uredba is not the defective act. Text: Uredba 71/23 as published, no amendment. Law čl. 116, 119 and 124 are base text 134/11, unchanged. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0203",
+    "title": "Effective work for increased duration: only time effectively at work, plus annual leave and paid leave (Zakon o PIO RS čl. 33 st. 1 and 3) vs sick leave from an injury at work or a professional disease kept in the effective duration (Pravilnik o postupku čl. 15 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 15 st. 1",
+        "url": "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+        "quote": "Евиденција о осигураницима који раде на радним мјестима на којима се стаж осигурања рачуна са увећаним трајањем садржи: … д) трајање рада у ефективном трајању, без урачунавања времена проведеног на боловању (уколико није посљедица повреде на раду или професионалне болести) и неплаћеном одсуству."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 33 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguraniku iz čl. 30. i 32. ovog zakona staž osiguranja računa se sa uvećanim trajanjem samo za vrijeme koje je radio puno radno vrijeme, tj. koje je efektivno proveo na radu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 33 st. 3",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Kao vrijeme efektivno provedeno na radu smatra se i vrijeme koje je osiguranik proveo na godišnjem odmoru i plaćenom odsustvu, u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Addressees: the employer and the Fund. Both keep the record of insured persons on jobs with increased duration (Zakon čl. 35 st. 1, Pravilnik čl. 13 st. 2) and agree its data each year by 31 March (Pravilnik čl. 15 st. 2). The Fund counts the insurance periods. The law: increased duration counts 'samo za vrijeme koje je radio puno radno vrijeme, tj. koje je efektivno proveo na radu' (čl. 33 st. 1). St. 3 treats annual leave and paid leave 'u skladu sa zakonom' as time effectively at work. Nothing else is equated. The bylaw: the record states 'трајање рада у ефективном трајању, без урачунавања времена проведеног на боловању (уколико није посљедица повреде на раду или професионалне болести) и неплаћеном одсуству' (čl. 15 st. 1 tač. д). So sick leave caused by an injury at work or a professional disease stays inside the effective duration. RS labour law keeps paid leave ('odsustvo uz naknadu plate', Zakon o radu čl. 89–91) apart from temporary incapacity for work: čl. 79 st. 3 and čl. 83 st. 2 name them side by side. Sick leave is therefore not 'plaćeno odsustvo' in the sense of Zakon o PIO čl. 33 st. 3. Witness: a worker holds a job counted 15 for 12 months. In 2025 he works nine months and is on sick leave for three months after an injury at work. Under the bylaw the employer and the Fund must record twelve months of effective work, which gives 15 months with increased duration. Under the law only the nine months worked count with increased duration; the three months of sick leave count with effective duration only. The record cannot show both twelve and nine months of effective work. Priority rules: no exception in the law. A bylaw against its law is a genuine conflict. Doubts a certify session must weigh. (1) Čl. 15 governs the content of a record, not the counting itself. But the record exists so that the periods can be counted with increased duration (Zakon čl. 35, Pravilnik čl. 1), and 'трајање рада у ефективном трајању' is the very quantity čl. 33 st. 1 limits. (2) 'Plaćeno odsustvo' could be read broadly, to cover sick leave for which the employer pays wage compensation (Zakon o radu čl. 131 st. 1). The labour law's own wording keeps the two apart. (3) Zakon čl. 34 st. 8 gives the minister no power over the records of čl. 35, though Pravilnik čl. 1 regulates them; this supports the clash but is not needed for it. Text: bylaw 57/13 (čl. 15 unchanged by 45/14). Law čl. 33 and 35 are base text 134/11, unchanged. Not an official consolidated text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0204",
+    "title": "Funeral costs: on the death of an insured person or of a pensioner (FBiH ZPIO čl. 39 tač. c) vs only on the death of a pensioner paid in the Federation or Brčko (čl. 147 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 39 tač. c",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Prava iz penzijskog i invalidskog osiguranja u skladu sa ovim zakonom su: … za slučaj smrti osiguranika, odnosno korisnika starosne ili invalidske penzije – porodična penzija i pravo na naknadu pogrebnih troškova u skladu sa ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 147 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+        "quote": "U slučaju smrti korisnika penzije kome je penzija isplaćivana u Federaciji ili Brčko Distriktu Bosne i Hercegovine, fizičkoj osobi koja izmiri troškove sahrane pripada naknada pogrebnih troškova"
+      }
+    ],
+    "explanation": "Lead čl. 1–39 no. 1 of mh-131-pension.md. čl. 39 tač. c lists, 'za slučaj smrti osiguranika, odnosno korisnika starosne ili invalidske penzije', the family pension and the right to funeral costs. čl. 147 st. 1 grants funeral costs, to whoever paid for the funeral, only on the death of a pensioner whose pension was paid in the Federation or the Brčko Distrikt. Situation: an employee dies while insured, before any pension, and his brother pays for the funeral. čl. 39 tač. c names the death of an insured person; čl. 147 gives nothing in that case. The pair does not collide (see rejected_reason). Text: čl. 39 as in 13/18; čl. 147 st. 1 as replaced by 6/26 čl. 12 (url of 6/26). Not an official consolidated text.",
+    "rejected_reason": "Settled by the act's own deferral (not proved; rejected by prose, since a catalogue article with no conditions of its own cannot be encoded as a norm that grants anything). čl. 39 is a catalogue of kinds of rights by risk. It opens 'Prava iz penzijskog i invalidskog osiguranja u skladu sa ovim zakonom su' and says of funeral costs again 'u skladu sa ovim zakonom'. čl. 4 st. 2 adds that rights are acquired and used 'pod uslovima propisanim ovim zakonom'. The words 'smrti osiguranika, odnosno korisnika' describe the risk for the two rights of tač. c together: the family pension does arise on the death of an insured person (čl. 68). They do not grant funeral costs on every such death. The conditions of the right are in čl. 147 alone, and čl. 39 grants nothing beyond them. No situation is left with one provision granting and the other refusing. That an insured person's death gives no funeral costs is a policy choice, not a collision. It is also not a gap: the act's rule on the right gives an outcome.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0205",
+    "title": "Commuting injuries: injury at work 'na redovnom putu od stana do mjesta rada' (FBiH ZPIO čl. 49 st. 1 tač. b) vs excluded 'kao i na redovnom putu od stana do mjesta rada' (čl. 49 st. 2 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 49 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Povredom na radu smatra se: … povreda koju osiguranik pretrpi na redovnom putu od stana do mjesta rada i obratno, odnosno radi obavljanja djelatnosti na osnovu koje je osiguran"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 49 st. 2 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Povredom na radu u smislu ovog zakona, ne smatra se povreda na radu ukoliko je prouzrokovana: … namjerno ili iz krajnje nepažnje osiguranika koji je obavljao radne obaveze, kao i na redovnom putu od stana do mjesta rada i obratno"
+      }
+    ],
+    "explanation": "Lead čl. 40–71 no. 2 of mh-131-pension.md. čl. 49 st. 1 tač. b counts as an injury at work an injury the insured suffers 'na redovnom putu od stana do mjesta rada i obratno'. čl. 49 st. 2 tač. a says an injury is not an injury at work if caused 'namjerno ili iz krajnje nepažnje osiguranika koji je obavljao radne obaveze, kao i na redovnom putu od stana do mjesta rada i obratno'. Read alone, the trailing clause could exclude every commuting injury, which would leave st. 1 tač. b with no case. Text: čl. 49 st. 1 tač. b and st. 2 as in 13/18 (19/22 changed only the full stop of st. 1 tač. b to a comma when it added tač. c). Not an official consolidated text.",
+    "rejected_reason": "No collision on the reading the sentence supports, and an express exclusion would decide it on any reading (not proved; rejected by prose). St. 2 lists causes ('ukoliko je prouzrokovana:'), and tač. a names one cause, intent or gross negligence of the insured. 'kao i na redovnom putu' adds where that cause counts: while performing work duties and also on the commute. A place is not a cause, so the clause cannot stand alone as a cause. So a commuting injury is excluded only where the insured caused it by intent or gross negligence, and st. 1 tač. b keeps every other commuting injury. Even on the literal reading, st. 2 is the act's own exclusion from st. 1 ('Povredom na radu u smislu ovog zakona, ne smatra se'), so it decides the situation, and a rule only an exception empties is not a dead rule (docs/method.md). A drafting clarification would help, but it is not a conflict.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0206",
+    "title": "Commercial-bank account for payments abroad allowed 'izuzetno od člana 125. stav (1)' (FBiH ZPIO čl. 114 st. 4) vs financial operations through the accounts of the Federation budget (čl. 130 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 114 st. 4",
+        "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+        "quote": "Izuzetno od člana 125. stav (1) ovog zakona, nosilac osiguranja može isključivo za isplatu penzija i drugih primanja iz penzijskog osiguranja korisnicima u inostranstvu koristiti račun u poslovnoj banci u Bosni i Hercegovini, otvoren uz saglasnost Federalnog ministarstva finansija-Federalnog ministarstva financija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 130 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije."
+      }
+    ],
+    "explanation": "Lead 2 of mh-131-pension.md, FBiH čl. 110–153. 6/26 čl. 8 added čl. 114 st. 4: the insurer may use an account in a commercial bank in BiH, opened with the consent of the Federal Ministry of Finance, exclusively to pay pensions and other benefits to beneficiaries abroad. It is framed as an exception to čl. 125 st. 1, which (as 6/26 čl. 10 wrote it) lists what the funds are used for (tač. a–f) and says nothing about accounts. The rule on accounts is čl. 130 st. 1 ('Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije'). Read literally, st. 4 permits what čl. 130 st. 1 forbids, and its express exception points at the wrong provision. Witness: monthly pension payments to beneficiaries in Germany through such a commercial-bank account. Text: not an official consolidated text. Čl. 114 st. 4 inserted by 6/26 čl. 8 (applied from 1 January 2026); čl. 130 st. 1 as published in 13/18.",
+    "rejected_reason": "Settled by lex specialis inside the act (not proved; prose only, a later session may encode it as Settled). Čl. 114 st. 4 covers only one class of the insurer's operations, payments to beneficiaries abroad, under an extra condition (the Ministry's consent). It opens with 'Izuzetno', which shows it is meant to override the general rule on accounts. The rule it overrides is čl. 130 st. 1 (or the treasury rules of čl. 124 st. 1). The citation of čl. 125 st. 1 is a mechanical slip in the reference, not a collision. Čl. 124 st. 2 concerns incoming revenues paid into the budget and does not overlap with outgoing payments abroad.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0207",
+    "title": "Insurer's treasury operation: čl. 130 suspended 'najduže od dvije godine … odnosno do sticanja finansijskih i tehničkih uslova' (FBiH ZPIO čl. 150 st. 2) vs budget financing rewritten by 6/26 (čl. 124 st. 1, čl. 130 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "amendment",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 150 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Odredbe člana 130. ovog zakona, neće se primjenjivati u periodu od najduže od dvije godine od dana stupanja na snagu ovog zakona, odnosno do sticanja finansijskih i tehničkih uslova o čemu će odluku donijeti Vlada Federacije. U tom periodu na finansijsko poslovanje nosioca osiguranja primjenjivati će se propisi koji su važili do stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 124 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+        "quote": "Sredstva za ostvarivanje prava iz penzijskog i invalidskog osiguranja i rad nosioca osiguranja osiguravaju se iz budžeta Federacije u skladu sa propisima koji uređuju budžetski sistem i trezorsko poslovanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 130 st. 3",
+        "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+        "quote": "Sredstva za finansiranje rashoda iz člana 125. ovog zakona utvrđuju se finansijskim zahtjevom i finansijskim planom nosioca osiguranja koji čini sastavni dio budžeta Federacije, na razdjelu i glavi nosioca osiguranja u okviru budžeta Federacije."
+      }
+    ],
+    "explanation": "Lead 4 of mh-131-pension.md, FBiH čl. 110–153. Čl. 150 st. 2 (13/18) says čl. 130 'neće se primjenjivati' for 'najduže od dvije godine' from entry into force, 'odnosno do sticanja finansijskih i tehničkih uslova', on which the Government decides. In that period the regulations in force before 13/18 govern the insurer's financial operations. 6/26 rewrote čl. 124 (all funds from the Federation budget under the budget and treasury rules; revenues into the budget's deposit account) and čl. 130 st. 3 (the insurer's financial plan is part of the budget), and deleted čl. 130 st. 4–5, applied from 1 January 2026. It did not touch čl. 150 st. 2. If the Government decision, not the two years, ended the suspension, and no decision was taken, then in 2026 the old regulations would govern the insurer's finances while čl. 124 and 130 (6/26) require budget and treasury operation. Text: not an official consolidated text. Čl. 150 as published in 13/18; čl. 124 replaced by 6/26 čl. 9; čl. 130 st. 3 replaced by 6/26 čl. 11.",
+    "rejected_reason": "No situation is governed by both (prose; not encodable without a reading of 'najduže'). 'Najduže od dvije godine' sets an outer limit. The words 'odnosno do sticanja … uslova' give an earlier end if the Government finds the conditions met sooner; they do not extend the limit, or 'najduže' would mean nothing. The act entered into force on the eighth day after publication in 13/18 (21 February 2018, čl. 153), so the suspension ended in early 2020, years before 6/26. 6/26 itself treats čl. 130 as applicable (it rewrote st. 3 and deleted st. 4–5). Even on the extended reading, čl. 150 st. 2 suspends only čl. 130, not čl. 124, which 6/26 wrote afresh. Doubt left for the record: whether the insurer actually operated through the treasury from 2020 to 2025 is a question of fact (compliance), not of the text.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0208",
+    "title": "Invalidity pension after 58 for reduced capacity 'sa pravom na prekvalifikaciju ili dokvalifikaciju' (RS ZPIO čl. 60 st. 2) vs requalification provided only 'do navršenih 58 godina života' (čl. 56 st. 2): a dead rule?",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 60 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Pravo na invalidsku penziju ima osiguranik kome je poslije 58. godine života utvrđena smanjena radna sposobnost sa pravom na prekvalifikaciju ili dokvalifikaciju pod uslovom da do nastanka invalidnosti ima pet godina staža osiguranja ili deset godina penzijskog staža."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 56 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Prekvalifikacija ili dokvalifikacija se obezbjeđuje osiguraniku do navršenih 58 godina života."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 56 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguranik sa smanjenom radnom sposobnošću ima pravo na prekvalifikaciju ili dokvalifikaciju ukoliko se, s obzirom na njegovu stručnu spremu i smanjenu radnu sposobnost, može osposobiti za rad na drugom radnom mjestu sa punim radnim vremenom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању",
+        "gazette": "Službeni glasnik Republike Srpske 71/23",
+        "article": "čl. 15 st. 3 tač. 5",
+        "url": "http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf",
+        "quote": "Налазом, оцјеном и мишљењем вјештак у првостепеном поступку може да утврди да: … постоји инвалидност - смањена радна способност у смислу члана 49. став 2. Закона, са преквалификацијом или доквалификацијом,"
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "sa pravom na prekvalifikaciju ili dokvalifikaciju",
+      "why_unsatisfiable": "Proposed reading (lead 4 of MH-131, čl. 44–79): after 58 nobody has a right to requalification, because čl. 56 st. 2 provides it only up to 58. So the condition 'poslije 58. godine života … sa pravom na prekvalifikaciju' could never hold."
+    },
+    "explanation": "Lead 4 of documentation/leads/mh-131-pension.md (čl. 44–79). Read literally, čl. 60 st. 2 grants an invalidity pension to an insured person whose reduced capacity 'with a right to requalification' is established after 58. čl. 56 st. 2 provides requalification only up to 58. Witness tried: an insured person aged 60, with 30 years of service, whose reduced capacity could be overcome only by requalification. See rejected_reason. Text: čl. 56 and 60 st. 2 as in 134/11; Uredba 71/23 as published. Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+    "rejected_reason": "The act's own reading saves the condition (not proved; rejected by prose). čl. 56 st. 1 states when the right to requalification exists: the insured person can be trained for full-time work on another job. čl. 56 st. 2 says only until when requalification 'se obezbjeđuje', that is, until when it is provided. It does not make the right's condition fail. čl. 49 st. 2 defines reduced capacity 'sa ili bez prekvalifikacije ili dokvalifikacije'. čl. 89 then withholds the reduced-capacity rights from anyone who meets the conditions for an invalidity pension. So the scheme is coherent: after 58, the pension of čl. 60 st. 2 replaces requalification for this category of reduced capacity. The implementing Uredba (71/23) čl. 15 st. 3 tač. 5 has the assessor find 'смањена радна способност … са преквалификацијом или доквалификацијом', with no age limit, so the category is established in practice for persons over 58. A dead rule needs the conditions to fail as written, on every reading the act suggests. The wording 'sa pravom' is loose, but it is not a dead condition.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0209",
+    "title": "Youth-cooperative work by pupils and students under 26: insured employee with full compulsory insurance (RS ZPIO čl. 11 tač. i) vs insured only for invalidity from an injury at work or an occupational disease (čl. 17 tač. e)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 11 tač. i",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Osiguranik radnik je: … lice do navršenih 26 godina života koje, u skladu sa zakonom, obavlja poslove preko omladinske zadruge, odnosno bez obzira na godine života ako nije na redovnom školovanju."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 17 tač. e",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Lice je obavezno osigurano za slučaj invalidnosti zbog povrede na radu i profesionalne bolesti dok se nalazi u sljedećim okolnostima: … za vrijeme obavljanja privremenih i povremenih poslova preko omladinskih zadruga do navršenih 26 godina života ako se nalazi na redovnom školovanju,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 136",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Lice koje u skladu sa ovim zakonom ispuni uslove za ostvarivanje prava na penziju po više osnova može, po sopstvenom izboru, koristiti samo jedno od tih prava."
+      }
+    ],
+    "explanation": "Lead 1 of documentation/leads/mh-131-pension.md (čl. 1–43). A student aged 20 in regular schooling works through a youth cooperative. čl. 11 tač. i makes him an 'osiguranik radnik' (the under-26 branch has no schooling condition; 'odnosno … ako nije na redovnom školovanju' extends cover to older persons who are not in school). čl. 17 tač. e covers him 'za slučaj invalidnosti zbog povrede na radu i profesionalne bolesti'. He fits both. See rejected_reason. Text: čl. 11, 17 and 136 as in 134/11 (103/15 čl. 1 changed only čl. 11 tač. v). Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+    "rejected_reason": "No conduct is forbidden by one and required by the other (not proved; rejected by prose). čl. 17 adds cover for a risk 'dok se nalazi u sljedećim okolnostima'. It does not limit the insurance of a person insured on another basis: an employee who joins a rescue action (tač. a) keeps his full insurance. No article says a čl. 17 person has only those rights. Full cover under čl. 11 includes the invalidity risk of čl. 17, so treating the student as an insured employee honours both. Where the status changes the result (the floor of čl. 68 for an invalidity pension 'kao osiguranik iz člana 17'), čl. 136 lets the person who meets the conditions on several grounds choose. What remains is the contribution owed for such work, which čl. 154 leaves to a separate law (not in corpus/), and a drafting overlap that makes čl. 17 tač. e redundant.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0210",
+    "title": "Alignment of the Fund's general acts: 90 days from entry into force (RS ZPIO čl. 179) vs 60 days from entry into force (čl. 179a, 103/15)",
+    "kind": "duty_conflict",
+    "scope": "amendment",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 179",
+        "quote": "Fond će svoju organizaciju i opšte akte uskladiti sa odredbama ovog zakona u roku od 90 dana od dana stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 179a",
+        "quote": "Fond će svoje opšte akte uskladiti sa odredbama ovog zakona u roku od 60 dana od dana stupanja na snagu ovog zakona."
+      }
+    ],
+    "explanation": "Lead from MH-131. Both articles oblige the Fund to align its general acts 'u roku od … dana od dana stupanja na snagu ovog zakona': 90 days in čl. 179 (with its organisation), 60 days in čl. 179a. Čl. 179a was inserted by 103/15 čl. 21. Read literally as part of the law of 134/11, both run from 1 January 2012 (čl. 185). Text: čl. 179 from 134/11; čl. 179a inserted by 103/15 čl. 21 (in force 1 January 2016, its čl. 22). Not an official consolidated text.",
+    "rejected_reason": "No conduct problem, so no duty_conflict (not proved; rejected by prose, a later session may encode it as ¬ DutyConflict). Aligning the general acts within 60 days honours both deadlines, because meeting the shorter one also meets the longer one. Read as 103/15 wrote it, 'ovog zakona' in čl. 179a means the amending law (in force 1 January 2016), so the two deadlines run from different days and cover different alignments. Both expired years ago. The self-reference of an inserted transitional article is a drafting point (mechanical), not a conflict.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0211",
+    "title": "Register certificates: issued 'only on personal request' and register data an official secret (RS ZPIO čl. 112 st. 1, čl. 111 st. 3) vs pension-service certificate issued at the employer's request (čl. 112 st. 4, 103/15)",
+    "kind": "permission_conflict",
+    "scope": "amendment",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 112 st. 1",
+        "quote": "Fond je obavezan da osiguraniku izda uvjerenje o njegovim podacima unesenim u matičnu evidenciju samo na lični zahtjev."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/ci/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju-0",
+        "article": "čl. 112 st. 4",
+        "quote": "Fond je obavezan da, na zahtjev poslodavca, izda uvjerenje o penzijskom stažu za zaposlenog radnika radi regulisanja prava iz radnog odnosa."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 111 st. 3",
+        "quote": "Podaci iz matične evidencije koriste se za rješavanje o pravima iz penzijskog i invalidskog osiguranja i smatraju se službenom tajnom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "article": "čl. 171 st. 1 tač. v",
+        "quote": "Novčanom kaznom od 2.000 KM do 10.000 KM kazniće se za prekršaj Fond ako: … postupi suprotno članu 112. ovog zakona,"
+      }
+    ],
+    "explanation": "Lead from MH-131. Čl. 112 st. 1 obliges the Fund to issue the insured person a certificate of his register data 'samo na lični zahtjev'. Čl. 111 st. 3 makes register data an official secret. St. 4, added by 103/15 čl. 12, obliges the Fund to issue a certificate of pension service for an employee at the employer's request. Čl. 171 st. 1 tač. v fines the Fund that acts 'suprotno članu 112.'. Read together, an employer's request seems to be both something st. 1 and čl. 111 st. 3 forbid and something st. 4 requires. Text: čl. 111, 112 st. 1 and 171 from 134/11 (čl. 171 st. 1 tač. b amended by 82/13); čl. 112 st. 4 added by 103/15 čl. 12. Not an official consolidated text.",
+    "rejected_reason": "Settled by lex specialis inside the same article (not proved; rejected by prose, a later session may encode it as Settled). St. 4 is an express duty for a defined case: a certificate of 'penzijski staž' for an employee, issued to his employer, 'radi regulisanja prava iz radnog odnosa'. It was placed in the same article as st. 1 by the same amending law that kept st. 1. 'Samo na lični zahtjev' in st. 1 limits when the Fund must issue the insured person's own certificate (on his request, not of its own motion). It is not a general ban on other certificates. Even read as a ban, st. 4 is the narrower rule and governs its case, and so it does against the general secrecy rule of čl. 111 st. 3. Issuing under st. 4 is conduct in accordance with čl. 112, so čl. 171 st. 1 tač. v is not engaged. No situation is left to both rules.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0212",
+    "title": "Professional disease: diseases arising during insurance and caused by longer direct influence of work (Zakon o PIO RS čl. 53 st. 1) vs also diseases known to possibly result from workplace hazards at a harmful level of exposure (Pravilnik o Listi profesionalnih bolesti 84/18 čl. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о Листи професионалних болести",
+        "gazette": "Službeni glasnik Republike Srpske 84/18",
+        "article": "čl. 2",
+        "url": "https://web.archive.org/web/20220308195827id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik%20o%20listi%20profesionalnih%20bolesti.pdf",
+        "quote": "Професионалне болести у складу са Законом о пензијском и инвалидском осигурању одређене су болести настале у току осигурања, проузроковане дужим непосредним утицајем процеса рада и услова рада на радним мјестима, односно пословима које је осигураник обављао, као и болести за које је познато да могу бити посљедица дјеловања штетности које су у вези са процесом рада или радном средином, а интензитет штетности и дужина трајања изложености тој штетности је на нивоу за који је познато да узрокује оштећење здравља."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 53 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Profesionalne bolesti u smislu ovog zakona su određene bolesti nastale u toku osiguranja, prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada na radnim mjestima, odnosno poslovima koje je osiguranik obavljao."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 53 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Pravilnik o listi profesionalnih bolesti, radna mjesta i poslove na kojima se te bolesti pojavljuju i uslove pod kojima se smatraju profesionalnim utvrđuje ministar, uz prethodno mišljenje ministra nadležnog za zdravstvenu zaštitu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о Листи професионалних болести",
+        "gazette": "Službeni glasnik Republike Srpske 84/18",
+        "article": "čl. 4 st. 1",
+        "url": "https://web.archive.org/web/20220308195827id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik%20o%20listi%20profesionalnih%20bolesti.pdf",
+        "quote": "Професионалне болести из члана 2. овога правилника доказују се у референтној установи медицине рада помоћу прихваћених програма обраде (алгоритама), а дијагностички поступак обухвата: … 1) радну анамнезу и доказивање повезаности болести са изложеношћу штетним утицајима на раду,"
+      }
+    ],
+    "explanation": "Lead 3 of the MH-132 bylaw leads (mh-131-pension.md). The bylaw repeats the law's definition and adds, with 'као и', diseases 'за које је познато да могу бити посљедица дјеловања штетности које су у вези са процесом рада или радном средином', where the exposure is at a level known to damage health. The cause of invalidity matters: invalidity from a professional disease gives a pension regardless of insurance periods, computed for 40 years (Zakon čl. 60 st. 3, čl. 63). The added limb looks wider than the law, but no situation was found where the two give different outcomes (see rejected_reason). Text: bylaw 84/18 as published; its amendment 103/25 is not in corpus and, by the Ministry's draft, changes only the list (Прилог 1) and čl. 6 st. 2. Law čl. 53 is base text 134/11.",
+    "rejected_reason": "Not proved; rejected by prose. (1) Čl. 53 st. 2 expressly leaves to the minister 'uslove pod kojima se smatraju profesionalnim'. A rule that a listed disease counts as professional when the exposure was at a level known to cause it is such a condition. (2) The bylaw does not drop causation: čl. 4 st. 1 tač. 1 requires, for every professional disease 'из члана 2.', proof of the link between the disease and the exposure at work ('доказивање повезаности болести са изложеношћу штетним утицајима на раду'). A disease proved linked to exposure at work at a harmful level is one 'prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada' in the law's sense. (3) The only remaining difference is that the added limb lacks the words 'настале у току осигурања'. A disease caused by exposure at work during insurance arose, in the law's sense, during insurance; the law speaks of the disease arising, not of its diagnosis. A disease with no exposure at work during insurance meets neither limb, because čl. 4 requires the work link. No witness situation is left. A later session that finds a disease meeting the added limb but not the law's words should reopen this.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0213",
+    "title": "Request to establish jobs with increased duration: the employer may file (Zakon o PIO RS čl. 34 st. 2) vs the employer must file where the risk assessment finds an irremovable increased risk (Pravilnik o postupku čl. 3 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+        "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+        "article": "čl. 3 st. 2",
+        "url": "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+        "quote": "Послодавац је обавезан да поднесе захтјев за утврђивање радних мјеста, односно послова на којима се стаж осигурања рачуна са увећаним трајањем, уколико је актом о процјени ризика у смислу прописа у области заштите на раду утврђено да на радном мјесту, односно послу постоји повећани ризик који се не може отклонити и поред предузетих општих и посебних мјера заштите, односно уколико је актом о процјени ризика предложено подношење захтјева за утврђивање радних мјеста, односно послова на којима се стаж осигурања рачуна са увећаним трајањем."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 34 st. 2",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Zahtjev za utvrđivanje radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem može da podnese poslodavac, inspektor rada, sindikat i zainteresovani radnik."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+        "article": "čl. 34 st. 8",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+        "quote": "Postupak utvrđivanja i postupak revizije radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem, vrste rizika kod kojih se može uvećavati staž, neophodnu dokumentaciju za donošenje rješenja iz stava 1. ovog člana i uslove koje moraju ispunjavati ovlašćene organizacije iz stava 7. ovog člana ministar uređuje pravilnikom."
+      }
+    ],
+    "explanation": "Lead 4 of the MH-132 bylaw leads (mh-131-pension.md). The law lists who 'može da podnese' the request (employer, labour inspector, trade union, interested worker). The bylaw obliges the employer to file it where the risk assessment act finds an increased risk that cannot be removed despite all measures, or proposes the request. Its čl. 3 st. 3 lets the others file if the employer does not. The lead asked whether the bylaw goes beyond its authorisation. Text: bylaw 57/13; law čl. 34 st. 2 is base text 134/11, st. 8 has its cross-reference as changed by 82/13 čl. 2.",
+    "rejected_reason": "No conflict; rejected by prose. Čl. 34 st. 2 names who has standing to file; it gives the employer no freedom to refrain that a duty could take away. A duty to file in some cases is compatible with a power to file: filing honours both, so there is neither a duty conflict nor a permission conflict. Who must start the procedure is part of the 'postupak utvrđivanja' that čl. 34 st. 8 leaves to the minister, so the duty has a basis. The bylaw attaches no sanction to it, and the law's penalty clause (čl. 170) does not reach it. 'Competence' in the method's sense is a body acting outside its constitutional competence, which this is not.",
+    "found_in": "MH-133",
+    "found_at": "2026-12-17"
   }
 ]
