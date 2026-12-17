@@ -47,7 +47,8 @@ on a linked paragraph still counts: it settles a list with no `tač.` form that 
 otherwise `ambiguous`.
 
 Deleted provisions ("(brisano)", meta.json `repealed`) and entries that are not numbered articles ("preambula",
-"Aneks I") are left out. Nothing here is verified coverage except `linked` and `reviewed`; the report never fails on
+"Aneks I", "Prilog 1") are left out; norms on an annex (`Prilog 1 tač. 5.2.3`) are not counted as unresolved, as
+check_norms asks for a norm on each row and note of a table annex (MH-462). Nothing here is verified coverage except `linked` and `reviewed`; the report never fails on
 missing coverage (legacy acts first need remediation), only `--check` fails, on an invalid review record.
 
 Review records, one JSON object per line of `corpus/<jurisdiction>/<act>/coverage.jsonl`:
@@ -303,6 +304,8 @@ class ActCoverage:
     # --- linking -------------------------------------------------------------------------------------------
     def link(self, n: dict) -> None:
         nid, article, quote = n.get("id", "?"), n.get("article"), n.get("quote")
+        if isinstance(article, str) and check_norms.ANNEX.fullmatch(article):
+            return   # an annex entry is no unit here; check_norms asks for a norm on each row and note of a table annex
         match = check_norms.ARTICLE.fullmatch(article) if isinstance(article, str) else None
         if not match:
             self.unresolved.append(nid)

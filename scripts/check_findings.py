@@ -293,8 +293,20 @@ def provision_texts(articles: list[dict], article: str) -> tuple[list[str], list
     """The texts the reference `article` names (one per entry of that name: an amending act may repeat a number, as
     check_norms accepts), the texts of the article(s) around them, and why none can be read. A point's text carries
     its paragraph's lead-in ("Sljedeća pitanja su …: … a) Vanjska politika."). An entry not numbered "čl. N"
-    ("Amandman CXXIII", "Prilog 1") is cited by its name, optionally followed by a note in brackets."""
+    ("Amandman CXXIII", "Prilog 1") is cited by its name, optionally followed by a note in brackets; a row or note of
+    a table annex as check_norms reads it ("Prilog 1 tač. 5.2.3", "Prilog 1 napomena 7.2")."""
     match = FINDING_REF.fullmatch(article)
+    annex = check_norms.ANNEX.fullmatch(re.sub(r"\s*\(.*\)$", "", article))
+    if not match and annex and annex["kind"]:   # a row or note of a table annex (MH-462)
+        entries = [a for a in articles if a["article"] == annex["name"]]
+        texts, whole, failure = [], ["\n".join(a["paragraphs"]) for a in entries], None
+        for a in entries:
+            text, _, why = check_norms.annex_provision(a["paragraphs"], annex)
+            if text is None:
+                failure = why
+            else:
+                texts.append(text)
+        return texts, whole, None if texts else failure or f"{annex['name']} is not an entry of the act"
     if not match:
         name = re.sub(r"\s*\(.*\)$", "", article)
         entries = [a for a in articles if a["article"] == article
