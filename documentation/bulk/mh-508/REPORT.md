@@ -11,8 +11,8 @@ resolution (`steps/select.json`); `check` warns when an act has changed since.
 
 | Step | Seconds |
 |---|---:|
-| select | 7.8 |
-| triage | 9.7 |
+| select | 8.3 |
+| triage | 7.6 |
 | discovery | 0.3 |
 | definitions | 0.8 |
 | joint | 0.0 |
@@ -23,14 +23,14 @@ Acts: 11 (11 with extracted norms).
 
 | Technique | Done by the batch | Left |
 |---|---|---|
-| threshold_grid | 9 schedules searched (fresh Lean search) | 60 eligible groups without a schedule (13 a schedule can take now, 47 with counted units run.py does not take yet); 28 provisions unsupported; 0 over budget |
-| finite_case | 7 schedules with features | 132 category leads (reading or a schedule) |
+| threshold_grid | 13 schedules searched (fresh Lean search) | 55 eligible groups without a schedule (55 a schedule can take now, 0 whose units run.py does not take yet); 35 provisions unsupported; 0 over budget |
+| finite_case | 9 schedules with features | 132 category leads (reading or a schedule) |
 | definition_defect | definitions.py over 11 acts: 162 definitions | 10 questions to read |
 | joint_compliance | 1 pilot results | 48 composition leads (experimental; by hand) |
 | dead_rule | 0 bound-order leads | the reading |
 | semantic, impossible_duty, gap, temporal_scope | nothing (no tool) | the reading |
 
-Command: `python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93`.
+Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 pkopip-18-2 pkopip-18-3 rs-zor-61 rs-zpio-85 usk-pson-40 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93`.
 
 ## Acts
 
@@ -39,12 +39,12 @@ Command: `python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 
 | state/zakon-o-javnim-nabavkama | procurement | 5 | 9 | 9 | 43 (3) | — | 8 |
 | fbih/zakon-o-bankama | banking | 2 | 13 | 8 | 50 (2) | — | 3 |
 | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | taxes | 2 | 6 | 1 | 17 (2) | — | 2 |
-| rs/zakon-o-radu | labour | 0 | 0 | 12 | 14 (1) | — | 1 |
-| fbih/zakon-o-radu | labour | 0 | 0 | 6 | 4 (0) | — | 0 |
-| rs/zakon-o-penzijskom-i-invalidskom-osiguranju | pensions | 0 | 0 | 7 | 2 (1) | — | 1 |
+| rs/zakon-o-radu | labour | 1 | 1 | 11 | 14 (1) | — | 1 |
+| fbih/zakon-o-radu | labour | 1 | 3 | 4 | 4 (0) | — | 1 |
+| rs/zakon-o-penzijskom-i-invalidskom-osiguranju | pensions | 1 | 3 | 6 | 2 (1) | — | 1 |
 | canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona | internal-affairs | 0 | 0 | 3 | 6 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona | internal-affairs | 0 | 0 | 2 | 1 (0) | — | 0 |
-| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | education | 0 | 0 | 6 | 11 (0) | — | 0 |
+| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | education | 1 | 0 | 5 | 11 (0) | — | 1 |
 | rs/zakon-o-visokom-obrazovanju | education | 0 | 0 | 1 | 7 (0) | MH-364 | 0 |
 | rs/zakon-o-obaveznom-zdravstvenom-osiguranju | health | 0 | 0 | 5 | 7 (1) | — | 1 |
 
@@ -52,8 +52,12 @@ Command: `python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 
 
 | Schedule | Act | Provisions | Overlaps (text) | Raw collisions |
 |---|---|---|---|---:|
+| `fbih-zor-38` | fbih/zakon-o-radu | čl. 38 st. 3, čl. 38 st. 4 | found | 1 |
 | `pkopip-18-2` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 2 tač. a, čl. 18 st. 2 tač. b, čl. 18 st. 2 tač. c, čl. 18 st. 2 tač. d, čl. 18 st. 2 tač. e, čl. 18 st. 2 tač. f, čl. 18 st. 2 tač. g, čl. 18 st. 2 tač. h | none | 0 |
 | `pkopip-18-3` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 3 tač. a, čl. 18 st. 3 tač. b, čl. 18 st. 3 tač. c | none | 0 |
+| `rs-zor-61` | rs/zakon-o-radu | čl. 61 st. 2, čl. 61 st. 3 | none | 0 |
+| `rs-zpio-85` | rs/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 85 st. 3 tač. a, čl. 85 st. 3 tač. b, čl. 85 st. 3 tač. v, čl. 85 st. 3 tač. g | none | 0 |
+| `usk-pson-40` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 40 st. 5 tač. a, čl. 40 st. 5 tač. b, čl. 40 st. 5 tač. c | found | 1 |
 | `zbanke-fbih-90` | fbih/zakon-o-bankama | čl. 90 st. 1, čl. 90 st. 2, čl. 90 st. 3 | found | 1 |
 | `zbanke-fbih-94` | fbih/zakon-o-bankama | čl. 94 st. 4 clause 1, čl. 94 st. 4 clause 2, čl. 94 st. 5 clause 1, čl. 94 st. 5 clause 2, čl. 94 st. 6 | none | 0 |
 | `zjn-108` | state/zakon-o-javnim-nabavkama | čl. 108 st. 1 tač. a, čl. 108 st. 1 tač. b, čl. 108 st. 1 tač. c, čl. 108 st. 1 tač. d, čl. 108 st. 1 tač. e, čl. 108 st. 1 tač. f, čl. 108 st. 1 tač. g, čl. 108 st. 5 | found | 1 |
@@ -64,13 +68,15 @@ Command: `python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 
 
 ## Leads (`candidates.json`)
 
-duplicate: 2, review: 10, settled: 4
+duplicate: 4, review: 10, settled: 4
 
 | Source | Act | Provisions | Status | What |
 |---|---|---|---|---|
+| discovery | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 40 st. 5 tač. a, čl. 40 st. 5 tač. b | duplicate (BIH-0270 (candidate)) | genuine |
 | definitions | fbih/zakon-o-bankama | čl. 2, čl. 2 tač. u | review | same_scope |
 | definitions | fbih/zakon-o-bankama | čl. 53 st. 2, čl. 65 st. 13 | review | same_scope |
 | discovery | fbih/zakon-o-bankama | čl. 90 st. 1, čl. 90 st. 3 | settled | settled |
+| discovery | fbih/zakon-o-radu | čl. 38 st. 3, čl. 38 st. 4 | duplicate (BIH-0055 (rejected)) | settled |
 | definitions | rs/zakon-o-obaveznom-zdravstvenom-osiguranju | čl. 15 | review | no_meaning? |
 | definitions | rs/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 23 | review | multiple_meanings? |
 | definitions | rs/zakon-o-radu | čl. 7 st. 3 | review | multiple_meanings? |
@@ -87,14 +93,14 @@ duplicate: 2, review: 10, settled: 4
 
 ## Awaiting a schedule (eligible triage groups no schedule covers)
 
-- state/zakon-o-javnim-nabavkama: čl. 7/percent (2); čl. 10c/percent (2); čl. 40/period (4, counted unit); čl. 41/period (3, counted unit); čl. 47/period (2, counted unit); čl. 72/period (2, counted unit); čl. 75/percent (2); čl. 78/percent (2); čl. 79/percent (2)
-- fbih/zakon-o-bankama: čl. 26/percent (2); čl. 31/percent (1); čl. 33/period (2, counted unit); čl. 35/percent (2); čl. 39/percent (2); čl. 48/count (2, counted unit); čl. 51/period (1, counted unit); čl. 200/period (2, counted unit)
-- state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza: čl. 36/period (2, counted unit)
-- rs/zakon-o-radu: čl. 37/period (2, counted unit); čl. 39/period (3, counted unit); čl. 61/count (2, counted unit); čl. 69/count (2, counted unit); čl. 75/period (2, counted unit); čl. 78/count (1, counted unit); čl. 158/period (2, counted unit); čl. 160/count (4, counted unit); čl. 178/period (2, counted unit); čl. 192/period (1, counted unit); čl. 219/percent (2); čl. 264/period (1, counted unit)
-- fbih/zakon-o-radu: čl. 20a/percent (3); čl. 38/age (2, counted unit); čl. 38/period (2, counted unit); čl. 48/period (2, counted unit); čl. 53/period (2, counted unit); čl. 171/age (1, counted unit)
-- rs/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 14/age (2, counted unit); čl. 19/period (1, counted unit); čl. 37/date (2, counted unit); čl. 77/date (1, counted unit); čl. 85/period (3, counted unit); čl. 115/period (2, counted unit); čl. 177/period (1, counted unit)
-- canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona: čl. 46/period (2, counted unit); čl. 102/period (2, counted unit); čl. 125/period (3, counted unit)
-- canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona: čl. 37/count (2, counted unit); čl. 57/count (2, counted unit)
-- canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje: čl. 10/percent (2); čl. 11/count (2, counted unit); čl. 34/period (3, counted unit); čl. 40/count (3, counted unit); čl. 41/period (4, counted unit); čl. 53/period (2, counted unit)
-- rs/zakon-o-visokom-obrazovanju: čl. 140/date (2, counted unit)
-- rs/zakon-o-obaveznom-zdravstvenom-osiguranju: čl. 20/period (2, counted unit); čl. 40/amount (1); čl. 50/period (2, counted unit); čl. 73/period (4, counted unit); čl. 75/count (2, counted unit)
+- state/zakon-o-javnim-nabavkama: čl. 7/percent (2); čl. 10c/percent (2); čl. 40/period (4); čl. 41/period (3); čl. 47/period (2); čl. 72/period (2); čl. 75/percent (2); čl. 78/percent (2); čl. 79/percent (2)
+- fbih/zakon-o-bankama: čl. 26/percent (2); čl. 31/percent (1); čl. 33/period (2); čl. 35/percent (2); čl. 39/percent (2); čl. 48/count (2); čl. 51/period (1); čl. 200/period (2)
+- state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza: čl. 36/period (2)
+- rs/zakon-o-radu: čl. 37/period (2); čl. 39/period (3); čl. 69/count (2); čl. 75/period (2); čl. 78/count (1); čl. 158/period (2); čl. 160/count (4); čl. 178/period (2); čl. 192/period (1); čl. 219/percent (2); čl. 264/period (1)
+- fbih/zakon-o-radu: čl. 20a/percent (3); čl. 48/period (2); čl. 53/period (2); čl. 171/age (1)
+- rs/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 14/age (2); čl. 19/period (1); čl. 37/date (2); čl. 77/date (1); čl. 115/period (2); čl. 177/period (1)
+- canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona: čl. 46/period (2); čl. 102/period (2); čl. 125/period (3)
+- canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona: čl. 37/count (2); čl. 57/count (2)
+- canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje: čl. 10/percent (2); čl. 11/count (2); čl. 34/period (3); čl. 41/period (4); čl. 53/period (2)
+- rs/zakon-o-visokom-obrazovanju: čl. 140/date (2)
+- rs/zakon-o-obaveznom-zdravstvenom-osiguranju: čl. 20/period (2); čl. 40/amount (1); čl. 50/period (2); čl. 73/period (4); čl. 75/count (2)

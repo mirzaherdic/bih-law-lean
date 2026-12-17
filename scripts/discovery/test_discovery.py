@@ -305,6 +305,97 @@ class Evidence(unittest.TestCase):
             self.assertEqual(run.endpoint(words + " "), op, words)
 
 
+class CountedUnits(unittest.TestCase):
+    """MH-525: thresholds counted in whole units (days, hours, years, persons, …) and dates, on fictional quotes and
+    on the counted-unit schedules. Each negative control changes one thing: the unit word, the number word, the
+    endpoint, the kind of day."""
+
+    def atom(self, op, k, unit, quote):
+        return run.check_atom(op, "m", k, {}, quote, {}, "čl. 1", {"m": unit}, False, "fixture")
+
+    def test_counts_in_digits_and_words(self):
+        q = "Rad ne može trajati više od deset časova sedmično, niti duže od četiri časa dnevno, ni 1.000 sati ukupno."
+        self.assertEqual([v for v, _ in run.counted_amounts(q, "sat")], [10, 4, 1000])
+        self.assertEqual([v for v, _ in run.counted_amounts("dvadeset i pet dana, sto dvadeset tri člana", "dan")], [25])
+        self.assertEqual([v for v, _ in run.counted_amounts("sto dvadeset tri člana", "član")], [123])
+        self.assertEqual(run.counted_amounts("do navršene 18. godine", "godina"), [])  # an ordinal is not a count
+        self.assertEqual(run.counted_amounts("1,5 godina", "godina"), [])  # not a whole count
+
+    def test_endpoint_words(self):
+        cases = {"najmanje": "ge", "ne manje od": "ge", "najviše": "le", "ne više od": "le", "najviše do": "le",
+                 "više od": "gt", "duže od": "gt", "stariji od": "gt", "starije od": "gt", "preko": "gt",
+                 "manje od": "lt", "kraće od": "lt", "mlađi od": "lt", "mlađe od": "lt", "nije stariji od": "le",
+                 "nije mlađi od": "ge", "do": "le", "od": "ge", "jednak ili veći od": "ge", "za": None}
+        for words, op in cases.items():
+            self.assertEqual(run.counted_endpoint(words + " "), op, words)
+        q = "za 15 godina staža i više a manje od 20 godina"
+        self.assertEqual([(v, run.endpoint_at(q, p, "godina")) for v, p in run.counted_amounts(q, "godina")],
+                         [(15, "ge"), (20, "lt")])
+
+    def test_fictional_controls(self):
+        q = "Radnik ne može raditi više od deset časova sedmično."
+        self.assertEqual(self.atom("gt", 10, "sat", q), [])
+        self.assertTrue(any("threshold 11 sat" in p for p in self.atom("gt", 11, "sat", q)))  # wrong number word
+        self.assertTrue(any("threshold 10 dan" in p for p in self.atom("gt", 10, "dan", q)))  # wrong unit word
+        self.assertTrue(any("endpoint ge" in p for p in self.atom("ge", 10, "sat", q)))  # wrong endpoint
+        q = "Komisija odlučuje ako su glasala najmanje pet članova."
+        self.assertEqual(self.atom("ge", 5, "član", q), [])
+        self.assertTrue(any("endpoint le" in p for p in self.atom("le", 5, "član", q)))
+        self.assertTrue(any("threshold 4 član" in p for p in self.atom("ge", 4, "član", q)))  # 'pet' is not four
+        q = "Lice koje nije starije od 50 godina života."
+        self.assertEqual(self.atom("le", 50, "godina", q), [])
+        self.assertTrue(any("endpoint gt" in p for p in self.atom("gt", 50, "godina", q)))
+        self.assertTrue(any("threshold 50 mjesec" in p for p in self.atom("le", 50, "mjesec", q)))
+
+    def test_calendar_and_working_days_are_never_one_another(self):
+        self.assertEqual(run.counted_amounts("u roku od osam radnih dana", "dan"), [])
+        self.assertEqual(run.counted_amounts("u roku od osam dana", "radni dan"), [])
+        self.assertEqual([v for v, _ in run.counted_amounts("osam radnih dana", "radni dan")], [8])
+        self.assertEqual([v for v, _ in run.counted_amounts("15 kalendarskih dana", "dan")], [15])
+        self.assertTrue(any("threshold 8 dan" in p for p in self.atom("ge", 8, "dan", "najmanje osam radnih dana")))
+
+    def test_dates_are_days_from_a_stated_epoch(self):
+        unit = "dan od 1.1.2000"
+        q = "za prava stečena do 31.07.1998. i od 1. januara 2011. godine"
+        self.assertEqual([v for v, _ in run.counted_amounts(q, unit)], [4018])  # 1998 is before the epoch
+        self.assertEqual(self.atom("ge", 4018, unit, q), [])
+        self.assertTrue(any("endpoint le" in p for p in self.atom("le", 4018, unit, q)))
+        self.assertTrue(any("threshold 4019" in p for p in self.atom("ge", 4019, unit, q)))  # the day after is not it
+        self.assertEqual([v for v, _ in run.counted_amounts(q, "dan od 1.1.1990")], [3133, 7670])
+
+    def test_unknown_unit_fails(self):
+        self.assertTrue(any("not a known unit" in p for p in self.atom("gt", 10, "minuta", "više od deset minuta")))
+        s = copy.deepcopy(schedule("rs-zor-61"))
+        s["measures"][0]["unit"] = "časova"
+        self.assertTrue(any("unknown unit 'časova'" in p for p in run.validate(s)))
+
+    def test_schedule_controls(self):
+        s = copy.deepcopy(schedule("rs-zor-61"))
+        rule(s, "čl. 61 st. 2")["when"] = [["ge", "hours", 180]]  # 'više od 180 časova' is gt
+        self.assertTrue(any("endpoint ge for 180 sat" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("rs-zor-61"))
+        s["measures"][0]["unit"] = "dan"  # the quotes count hours, not days
+        self.assertTrue(any("threshold 180 dan" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("fbih-zor-38"))
+        rule(s, "čl. 38 st. 3")["or"][1]["when"] = [["le", "childAge", 4]]  # 'do tri godine života'
+        self.assertTrue(any("threshold 4 godina" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("rs-zpio-85"))
+        rule(s, "čl. 85 st. 3 tač. a")["when"][0] = ["gt", "service", 15]  # '15 godina … i više' is ge
+        self.assertTrue(any("endpoint gt for 15 godina" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("usk-pson-40"))
+        rule(s, "čl. 40 st. 5 tač. b")["when"][1] = ["lt", "pupils", 600]  # 'od 400 do 600 učenika' is le
+        self.assertTrue(any("endpoint lt for 600 učenik" in p for p in run.validate(s)))
+        s = copy.deepcopy(schedule("usk-pson-40"))
+        s["canton_name"] = "Sarajevo"
+        self.assertTrue(any("canton_name" in p for p in run.validate(s)))
+
+    def test_canton_jurisdiction(self):
+        s = schedule("usk-pson-40")
+        self.assertEqual(run.findings_jurisdiction(s), "canton:Unsko-sanski")
+        self.assertEqual(run.lean_jurisdiction(s), '.canton "Unsko-sanski"')
+        self.assertEqual(run.lean_jurisdiction(schedule("zjn-93")), ".state")
+
+
 class Answers(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -348,6 +439,24 @@ class Answers(unittest.TestCase):
         self.assertEqual([(c["pair"], c["verdict"]) for c in v["collisions"]], [(["čl. 87 st. 2", "čl. 87 st. 3"], "settled")])
         incl = self.answers["zjn-87"]["text"]["incl"]["c87_3 c87_2"]
         self.assertEqual([r["result"] for r in incl], ["none", "none"])
+
+    def test_counted_unit_schedules(self):
+        """MH-525: the four counted-unit schedules, searched fresh."""
+        self.assertEqual(self.variant("rs-zor-61", "text")["overlaps"], "none")
+        self.assertEqual([(r["pair"], r["witness"]["point"], r["verdict_without"])
+                          for r in self.by_id["rs-zor-61"]["removed_by_exceptions"]],
+                         [(["čl. 61 st. 2", "čl. 61 st. 3"], [181], "genuine")])
+        v = self.variant("fbih-zor-38", "text")
+        self.assertEqual([(c["pair"], c["verdict"], c["more_specific"]) for c in v["collisions"]],
+                         [(["čl. 38 st. 3", "čl. 38 st. 4"], "settled", "čl. 38 st. 4")])
+        self.assertEqual(self.by_id["fbih-zor-38"]["known"][0]["found"], True)
+        v = self.variant("rs-zpio-85", "text")
+        self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
+        v = self.variant("usk-pson-40", "text")
+        self.assertEqual([(c["pair"], c["witness"]["point"], c["verdict"], [d["id"] for d in c["duplicates"]])
+                          for c in v["collisions"]],
+                         [(["čl. 40 st. 5 tač. a", "čl. 40 st. 5 tač. b"], [400], "genuine", ["BIH-0270"])])
+        self.assertEqual(v["gaps"], "none")
 
     def test_no_new_candidates(self):
         self.assertEqual([c["pair"] for c in self.cands if c["new"]], [])

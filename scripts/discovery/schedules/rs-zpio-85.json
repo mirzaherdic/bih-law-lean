@@ -1,0 +1,158 @@
+{
+  "act_dir": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+  "act": "Zakon o penzijskom i invalidskom osiguranju",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+  "version": "the corpus consolidation of 134/11 with the later amendments and Constitutional Court decisions of the gazette list applied (not an official consolidated text); čl. 85 as in force",
+  "id": "rs-zpio-85",
+  "module": "RsZpio85",
+  "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
+  "situation": {
+    "name": "LowestPension",
+    "doc": "The lowest old-age or invalidity pension on the account of the Republic (čl. 85 st. 3), by the pensioner's pension service in completed years."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "dužina penzijskog staža (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 85 st. 3",
+        "quote": "zavisi od dužine penzijskog staža"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Floor",
+    "doc": "the floor of the lowest pension, as a share of the average pension on the account of the Republic paid for December of the previous year",
+    "values": [
+      {
+        "ctor": "p60",
+        "label": "ne može biti niža od 60%"
+      },
+      {
+        "ctor": "p70",
+        "label": "ne može biti niža od 70%"
+      },
+      {
+        "ctor": "p80",
+        "label": "ne može biti niža od 80%"
+      },
+      {
+        "ctor": "prosjek",
+        "label": "ne može biti niža od prosječne penzije"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "service",
+        15
+      ]
+    ],
+    "doc": "every lowest old-age or invalidity pension with 15 or more years of pension service: the bands of st. 3 begin at 15 years (tač. a), and below 15 years only the floor of st. 2 applies",
+    "evidence": {
+      "article": "čl. 85 st. 3",
+      "quote": "Najniža starosna i invalidska penzija na teret Republike zavisi od dužine penzijskog staža i određuje se u procentu od prosječne penzije na teret Republike isplaćene za decembar prethodne godine:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 85 st. 3 tač. a",
+      "norm": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-85-3-ta",
+      "when": [
+        [
+          "ge",
+          "service",
+          15
+        ],
+        [
+          "lt",
+          "service",
+          20
+        ]
+      ],
+      "out": "p60",
+      "evidence": "za 15 godina penzijskog staža i više a manje od 20 godina ne može biti niža od 60%"
+    },
+    {
+      "cite": "čl. 85 st. 3 tač. b",
+      "norm": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-85-3-tb",
+      "when": [
+        [
+          "ge",
+          "service",
+          20
+        ],
+        [
+          "lt",
+          "service",
+          30
+        ]
+      ],
+      "out": "p70",
+      "evidence": "za 20 godina penzijskog staža i više a manje od 30 godina ne može biti niža od 70%"
+    },
+    {
+      "cite": "čl. 85 st. 3 tač. v",
+      "norm": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-85-3-tv",
+      "when": [
+        [
+          "ge",
+          "service",
+          30
+        ],
+        [
+          "lt",
+          "service",
+          40
+        ]
+      ],
+      "out": "p80",
+      "evidence": "za 30 godina penzijskog staža i više a manje od 40 godina ne može biti niža od 80%"
+    },
+    {
+      "cite": "čl. 85 st. 3 tač. g",
+      "norm": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-85-3-tg",
+      "when": [
+        [
+          "ge",
+          "service",
+          40
+        ]
+      ],
+      "out": "prosjek",
+      "evidence": "za 40 godina penzijskog staža i više ne može biti niža od prosječne penzije na teret Republike isplaćene za decembar prethodne godine"
+    }
+  ],
+  "readings": [
+    "Pension service in completed years. Every band edge is a whole number of years with 'i više' (from) and 'manje od' (below), so counting completed years puts each pension in the same band as counting the days would: x years and some months is in [15, 20) exactly when its completed years are 15 to 19.",
+    "'za 15 godina penzijskog staža i više a manje od 20 godina': from 15 (ge, the 'i više' after the count) and below 20 (lt).",
+    "The outcome is the band's floor; two different floors for one pension clash (Outcomes.exact). The floors are lower bounds ('ne može biti niža od'), and two lower bounds of one pension are compatible, so a collision here would be a lead to reread, not a duty conflict by itself."
+  ],
+  "outside": [
+    {
+      "article": "čl. 85 st. 2",
+      "quote": "Najniža penzija ne može biti niža od 50% od prosječne penzije na teret Republike isplaćene za decembar prethodne godine.",
+      "status": "unsupported",
+      "why": "a floor for every lowest pension, below each floor of st. 3: lower bounds of one pension are compatible, so it cannot clash with a band; it is the only floor below 15 years of service, which is why the gap domain starts at 15"
+    },
+    {
+      "article": "čl. 85 st. 1",
+      "quote": "Korisniku kome je penzija određena u manjem iznosu od najnižeg iznosa penzije utvrđenog ovim članom isplaćuje se najniža penzija.",
+      "status": "unsupported",
+      "why": "the duty to pay the lowest pension where the pension determined is lower: a pension amount compared with a computed floor (a share of an average), which the grid does not take"
+    },
+    {
+      "article": "čl. 85 st. 4",
+      "quote": "Vlada donosi akt o određivanju iznosa najniže penzije.",
+      "status": "unsupported",
+      "why": "a competence of the Government to set the amounts by an act; no condition on the length of service"
+    }
+  ],
+  "known": []
+}

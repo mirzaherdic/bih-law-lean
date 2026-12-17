@@ -4,6 +4,29 @@
  "note": "raw leads for a session to reread; none is a finding",
  "candidates": [
   {
+   "key": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje|discovery|usk-pson-40|čl. 40 st. 5 tač. a + čl. 40 st. 5 tač. b",
+   "source": "discovery",
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "schedule": "usk-pson-40",
+   "provisions": [
+    "čl. 40 st. 5 tač. a",
+    "čl. 40 st. 5 tač. b"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {},
+    "point": [
+     400
+    ]
+   },
+   "lean": "BihLaw.Discovery.UskPson40.genuine_c40_5_a_c40_5_b",
+   "duplicate_of": [
+    "BIH-0270 (candidate)"
+   ],
+   "status": "duplicate"
+  },
+  {
    "key": "fbih/zakon-o-bankama|definitions|čl. 2 + čl. 2 tač. u|same_scope",
    "source": "definitions",
    "act": "fbih/zakon-o-bankama",
@@ -56,6 +79,32 @@
    "lean": "BihLaw.Discovery.Zbanke90.settled_c90_1_c90_3",
    "duplicate_of": [],
    "status": "settled"
+  },
+  {
+   "key": "fbih/zakon-o-radu|discovery|fbih-zor-38|čl. 38 st. 3 + čl. 38 st. 4",
+   "source": "discovery",
+   "act": "fbih/zakon-o-radu",
+   "schedule": "fbih-zor-38",
+   "provisions": [
+    "čl. 38 st. 3",
+    "čl. 38 st. 4"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 3,
+    "features": {
+     "category": "trudnica",
+     "consent": true
+    },
+    "point": [
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.FbihZor38.settled_c38_3_c38_4",
+   "duplicate_of": [
+    "BIH-0055 (rejected)"
+   ],
+   "status": "duplicate"
   },
   {
    "key": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju|definitions|čl. 15|no_meaning?",
