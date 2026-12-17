@@ -1,0 +1,180 @@
+{
+  "act_dir": "rs/zakon-o-bankama-republike-srpske",
+  "act": "Zakon o bankama Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+  "version": "the corpus text of 4/17 with 19/18, 54/19, 63/24 and 45/25 applied by scripts/corpus/rs_banking.py (not an official consolidated text; čl. 111 as published in 4/17)",
+  "id": "zbanke-rs-111",
+  "module": "ZbankeRs111",
+  "title": "Zakon o bankama Republike Srpske čl. 111 st. 1–3: the largest participation of a bank in one legal person, as shares of its priznati kapital, with and without the Agency's prior consent",
+  "situation": {
+    "name": "Participation",
+    "doc": "A bank's participation (učešće), direct or indirect, in one legal person (or its subsidiary): whether that person is a person in the financial sector (čl. 2 tač. 7), whether the Agency gave its prior consent (čl. 111 st. 1), and the bank's priznati kapital in fening. The conduct is the amount of the participation, in fening."
+  },
+  "measures": [
+    {
+      "field": "regcap",
+      "name": "priznati kapital banke",
+      "unit": "fening",
+      "share_words": [
+        "priznatog kapitala banke",
+        "njenog priznatog kapitala"
+      ],
+      "evidence": {
+        "article": "čl. 111 st. 1",
+        "quote": "koje prelazi iznos od 5% priznatog kapitala banke"
+      },
+      "also": [
+        {
+          "article": "čl. 111 st. 2",
+          "quote": "može biti najviše do 15% njenog priznatog kapitala"
+        },
+        {
+          "article": "čl. 111 st. 3",
+          "quote": "ne smije preći 10% njenog priznatog kapitala"
+        }
+      ],
+      "defined": {
+        "article": "čl. 109 st. 4",
+        "quote": "Priznati kapital, u smislu ovog zakona, jednak je regulatornom kapitalu banke."
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "financial",
+      "kind": "bool",
+      "name": "lice u finansijskom sektoru",
+      "evidence": {
+        "article": "čl. 2",
+        "quote": "lice u finansijskom sektoru je banka, društvo za izdavanje elektronskog novca, mikrokreditna organizacija"
+      }
+    },
+    {
+      "field": "consent",
+      "kind": "bool",
+      "name": "prethodna saglasnost Agencije",
+      "evidence": {
+        "article": "čl. 111 st. 6",
+        "quote": "Agencija izdaje saglasnost iz stava 1. ovog člana ako su ispunjeni slјedeći kriterijumi"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the bank's participation in the one legal person",
+    "unit": "fening",
+    "rounding": {
+      "reading": "'koje prelazi iznos od 5%' (st. 1: the prohibited participation exceeds the share), 'može biti najviše do 15%' (st. 2) and 'ne smije preći 10%' (st. 3) are ceilings, inclusive: the participation may equal the share. An amount in whole fening is at most p/q of the capital exactly when it is at most that share rounded down to the fening (`Lim.share_exact`), so rounding down is exact and no rounding rule is read into the text.",
+      "evidence": [
+        {
+          "article": "čl. 111 st. 1",
+          "quote": "koje prelazi iznos od 5% priznatog kapitala banke"
+        },
+        {
+          "article": "čl. 111 st. 2",
+          "quote": "može biti najviše do 15% njenog priznatog kapitala"
+        },
+        {
+          "article": "čl. 111 st. 3",
+          "quote": "ne smije preći 10% njenog priznatog kapitala"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "čl. 111 st. 1–3 name no domain of values their rules must cover: they are ceilings, and a participation of 0 is lawful under every rule, so no gap search is run",
+  "readings": [
+    "One measure, the bank's priznati kapital, in whole fening: st. 1 writes 'priznatog kapitala banke', st. 2 and st. 3 'njenog priznatog kapitala'; čl. 109 st. 4 fixes it for the whole law ('Priznati kapital, u smislu ovog zakona, jednak je regulatornom kapitalu banke').",
+    "Stances from the words: st. 1 'Zabranjeno je da banka … bez prethodne saglasnosti Agencije ima: 1) učešće … koje prelazi iznos od 5%' is a prohibition, read as a duty on the participation (at most 5 % without consent); st. 2 'može biti najviše do 15%' sets a maximum, a prohibition's modality (norms.jsonl: prohibition), read as a duty (at most 15 %), not as a permission; st. 3 'ne smije preći 10%' is a prohibition, a duty (at most 10 %).",
+    "St. 1 tač. 1 binds only a participation held without the Agency's prior consent (feature consent false); with the consent (st. 6–7) st. 1 sets no ceiling, and st. 2 or st. 3 still bind. St. 2 binds a participation in a person in the financial sector (čl. 2 tač. 7), st. 3 one in a person that is not; each is read with and without consent alike, since neither names it.",
+    "St. 5 counts the bank's loans to a legal person it has invested in as participation; that changes what is summed into the amount, not the ceilings, so it enters only through the reading of the amount. St. 8 (exceptions to the limit on fixed assets apply here too) points to čl. 112, another measure, and is not read into the grid.",
+    "Only ceilings on the participation in one person, as shares of one measure, are compared. Two ceilings on one amount never clash (both are met under the lower), so the search can only confirm there is no overlap; it does not look at the totals over all participations, which are other amounts."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 111 st. 1",
+      "norm": "rs/zakon-o-bankama-republike-srpske#cl-111-1-t1",
+      "stance": "duty",
+      "stance_words": "Zabranjeno je",
+      "given": [
+        ["consent", false, "bez prethodne saglasnosti Agencije"]
+      ],
+      "when": [],
+      "out": {
+        "hi": {"share": "5%", "of": "regcap"},
+        "words": "Zabranjeno je da banka direktno ili indirektno bez prethodne saglasnosti Agencije ima: 1) učešće u pravnom licu ili u zavisnom društvu tog pravnog lica koje prelazi iznos od 5% priznatog kapitala banke"
+      },
+      "evidence": "Zabranjeno je da banka direktno ili indirektno bez prethodne saglasnosti Agencije ima: 1) učešće u pravnom licu ili u zavisnom društvu tog pravnog lica koje prelazi iznos od 5% priznatog kapitala banke"
+    },
+    {
+      "cite": "čl. 111 st. 2",
+      "norm": "rs/zakon-o-bankama-republike-srpske#cl-111-2",
+      "stance": "duty",
+      "stance_words": "može biti najviše do",
+      "given": [
+        ["financial", true, "u jednom pravnom licu iz finansijskog sektora"]
+      ],
+      "when": [],
+      "out": {
+        "hi": {"share": "15%", "of": "regcap"},
+        "words": "može biti najviše do 15% njenog priznatog kapitala"
+      },
+      "evidence": "Učešće banke u jednom pravnom licu iz finansijskog sektora direktno ili indirektno može biti najviše do 15% njenog priznatog kapitala."
+    },
+    {
+      "cite": "čl. 111 st. 3 clause 1",
+      "norm": "rs/zakon-o-bankama-republike-srpske#cl-111-3",
+      "stance": "duty",
+      "stance_words": "ne smije preći",
+      "given": [
+        ["financial", false, "u licu koje nije lice u finansijskom sektoru"]
+      ],
+      "when": [],
+      "out": {
+        "hi": {"share": "10%", "of": "regcap"},
+        "words": "ne smije preći 10% njenog priznatog kapitala"
+      },
+      "evidence": "Učešće banke u licu koje nije lice u finansijskom sektoru ne smije preći 10% njenog priznatog kapitala"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 111 st. 1",
+      "quote": "ukupnu neto vrijednost svih učešća banke u drugim pravnim licima i zavisnim društvima tih pravnih lica iznad 20% priznatog kapitala banke",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of all participations (tač. 2): another amount than the participation in one person"
+    },
+    {
+      "article": "čl. 111 st. 3",
+      "quote": "niti 49% kapitala tog lica",
+      "status": "unsupported",
+      "why": "a share of another measure, the capital of the person invested in: shares of two measures are not compared"
+    },
+    {
+      "article": "čl. 111 st. 4",
+      "quote": "Ukupno učešće banke u licima koja nisu lica u finansijskom sektoru može biti najviše do 25% priznatog kapitala banke",
+      "status": "unsupported",
+      "why": "ceilings (25 % and 50 %) on the totals over all persons outside and inside the financial sector: other amounts than the participation in one person"
+    },
+    {
+      "article": "čl. 111 st. 5",
+      "quote": "Krediti banke pravnim licima u kojima banka ima investiciona ulaganja smatraju se učešćem",
+      "status": "unsupported",
+      "why": "what counts as participation: it shapes the amount, not a rule on it (see the readings)"
+    },
+    {
+      "article": "čl. 111 st. 6",
+      "quote": "Agencija izdaje saglasnost iz stava 1. ovog člana ako su ispunjeni slјedeći kriterijumi",
+      "status": "unsupported",
+      "why": "the Agency's criteria for consent (and st. 7 abroad): another conduct; consent enters only as the yes/no feature"
+    },
+    {
+      "article": "čl. 111 st. 8",
+      "quote": "Izuzeci od ograničenja ukupnog ulaganja banke u osnovna sredstva uobziruju se i kod ograničenja iz ovog člana.",
+      "status": "unsupported",
+      "why": "a reference to the exceptions of the limit on fixed assets (čl. 112), another measure; which exceptions carry over is not said"
+    }
+  ],
+  "known": []
+}

@@ -342,7 +342,9 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
   citation may name a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
   ', a ' and ', niti ', MH-394). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
-  biti veće od', 'ne može preći' and 'ne može … imati … koji prelazi'. A measure the act writes in several ways
+  biti veće od', 'ne može preći', 'ne može … imati … koji prelazi' and 'Zabranjeno je … ima … učešće … koje prelazi'
+  (MH-538; 'Zabranjeno je' is a prohibition); 'može biti najviše do 15%' sets a maximum and is read as a duty, never a
+  permission (MH-538). A measure the act writes in several ways
   lists them all in `share_words`, each in one of its quotes (`evidence`, `also`), backed by its definition
   (`defined`): 'regulatorni kapital' and 'priznati kapital' are one measure only because the Zakon o bankama
   defines them together (čl. 2 tač. kk). A ceiling on another amount than the one the schedule bounds (the
@@ -358,19 +360,29 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
-  it, is read as the amount; 'preko X' is above X, MH-508; whole amounts without decimals, 'preko 30.000 KM', MH-531). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
+  it, is read as the amount; 'preko X' is above X, MH-508; whole amounts without decimals, 'preko 30.000 KM', MH-531;
+  the currency written out, '800 konvertibilnih maraka', MH-538). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
   'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od
   1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just
   before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
   number shares the unit word), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
-  od' (lt), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
+  od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
   after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
   converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. A
   canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`
   (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
   (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
+- A contrario (MH-538): a provision that states one outcome on one side of a threshold ('podnosi se samo za iznose
+  … veće od 800 konvertibilnih maraka', 'ne može biti manji od 100') may give a second rule for the other side, cited
+  with ' (a contrario)' ('čl. 94 st. 5 (a contrario)') and carrying `contrario` (`of`: the value the words state,
+  `words`: what makes the provision exclusive, 'samo', and the `reading`). `run.py` checks it only for a fixed outcome
+  of two values and one threshold without alternatives, and checks the endpoint inverted (the words' 'veće od' for the
+  rule's `le`). Whether the a contrario argument holds is a legal reading: write it, and where it is doubtful leave the
+  rule out. The grid's priority verdict compares the rules' conditions, so when the measure is the conduct both rules
+  judge (a notice in days, a class size), a special rule that lowers a floor can come out 'genuine' although it is
+  *lex specialis* at the level of the norms' situations (`rs-zor-192`, BIH-0061): reread the verdict.
 - A raw collision is matched against `findings.json` and exported as a draft
   (`documentation/discovery/mh-394-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and

@@ -112,3 +112,40 @@ only on the candidate's reading, and the act itself reads the second definition 
 čl. 91 st. 2 and čl. 170 st. 1 name the developer who builds for an unknown buyer an investor; for BIH-0420, čl. 21
 tač. 8, čl. 25 st. 2 and čl. 130 speak of athletes who do not compete. The twin lead #10 ('Nadzorni organ') was
 weighed there and is not a defect: the act's supervision of construction is always done for the investor.
+
+## MH-538: schedules, counted-unit groups that touch findings, category and composition leads
+
+**Raw collisions of the four new schedules.** `pdv-pravilnik-94`, `zbanke-rs-111` and `usk-zoo-167` have none (the
+PDV schedule's noexc variant shows the one st. 6's exception removes, an annual request of 100 KM). `rs-zor-192` has
+one, a resignation for the employer's breach with 1 to 14 days' notice: čl. 192 st. 2 ('ne može biti kraći od 15
+kalendarskih dana') against čl. 178 st. 3 ('može dostaviti najmanje jedan dan'). It is BIH-0061 (rejected, lex
+specialis). The grid calls it 'genuine' because the notice, the conduct both rules judge, is part of each rule's
+condition, so neither condition contains the other. Read as norms, čl. 178 st. 3 governs a strictly narrower situation
+(resignations for the employer's breach) than čl. 192 st. 2 (every resignation) and lowers its floor: the rejection
+stands. No new candidate.
+
+**Counted-unit groups that touch findings (31).** Each was read in full; `documentation/screening/mh-538.json`
+(`threshold_grid`) records one reason per group, and `retro/dispositions.json` → `findings_reviewed` the reread of each
+finding (none changed). The shapes: a single rule; two rules answering different questions; eligibility floors of
+different persons, or the same floor stated twice; periods counted from events or dates counted back from the end of
+a mandate; computed dates or periods; class-size bounds on a count as the conduct (RS ZOVO čl. 48/99, RS ZSO čl. 55/93,
+not supported by `run.py`); law against bylaw (another act). One lead is left to MH-548: the USK Zakon o predškolskom
+odgoju čl. 5 st. 5–6 define the full-day programme as 6 to 9 hours and the half-day as 4 to 6 hours, so 6 hours meets
+both; the law attaches no rule to either, but the bylaw's staffing table (Pedagoški standardi čl. X) does.
+
+**Category and composition leads (1 217).** `scripts/bulk/category_screen.py` gave each lead a class
+(`steps/category-screen.jsonl`): 38 category and 96 composition leads are `pair` (another deontic provision of the
+article names the same category value with another modality or count, or fixes another count for the same body) and
+were read with their partners. Category pairs: Brčko ZOOSŠ čl. 56 (st. 3 an express exception to st. 2), USK PSiN OO
+čl. 9 and čl. 71 (tables of hours and equipment), USK ZSO čl. 78–81 (enrolment ages: the same 18 and 22 years in čl. 79
+and čl. 80, two permissions; čl. 79 st. 3 an express exception), FBiH Odluka o izračunavanju kapitala čl. 63 (securities
+against financial leases: different items), čl. 129, 131, 148 (calculation procedures), RS ZOVO čl. 29, 35 (conditions
+to open and to continue, express exceptions), čl. 48 st. 5–7 (ceilings for different combined classes), ZJN čl. 40
+(time limits for different procedures and value classes). Composition pairs: every set of counts is jointly
+satisfiable (Brčko Zakon o koncesijama čl. 10: five persons, at most three named by origin; USK ZOO čl. 155: 21 = two
+parents from each of nine grades + three teachers; USK ZVO čl. 20: 7 = 4 + 1 + 1 + 1, čl. 77: 7–11 with 9 and 7; USK ZUP
+čl. 37: quorum five of seven, decisions by four or five; FBiH ZoB čl. 48 and the Odluke čl. 6, 7, 9: at least five, one
+with the language; FBiH ZUP čl. 48: seven, at least two women), or the pair is definitions (RS Zakon o bankama čl. 2
+holdings, FBiH residence criteria). No candidate. The other leads are recorded `unsupported` by class (single,
+delegated, open, sanction) with the class's reason; the screen over-matches and misses, so a later lead reopens a
+provision.

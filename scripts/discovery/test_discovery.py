@@ -305,6 +305,65 @@ class Evidence(unittest.TestCase):
             self.assertEqual(run.endpoint(words + " "), op, words)
 
 
+class Mh538(unittest.TestCase):
+    """MH-538: the currency written out, 'Zabranjeno je … koje prelazi' and 'može biti najviše do' as ceilings of a
+    duty, and rules read a contrario, each with a negative control."""
+
+    def test_currency_written_out(self):
+        self.assertEqual([v for v, _ in run.km_amounts("veće od 800 konvertibilnih maraka, manji od 100 konvertibilnih maraka")],
+                         [80000, 10000])
+        self.assertEqual([v for v, _ in run.km_amounts("1.000,00 konvertibilnih maraka i 5 KM")], [100000, 500])
+        self.assertEqual(run.km_amounts("800 maraka"), [])  # not the currency's name
+        self.assertEqual(run.km_amounts("800 KMX"), [])
+        q = "Zahtjev za povrat PDV podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka."
+        self.assertEqual([run.endpoint_at(q, pos, "KM") for _, pos in run.km_amounts(q)], ["gt"])
+
+    def test_prohibition_and_maximum_ceilings(self):
+        for words in ("Zabranjeno je da banka … ima: 1) učešće u pravnom licu koje prelazi iznos od 5%",
+                      "može biti najviše do 15%"):
+            self.assertTrue(run.CEILING_WORDS.search(words), words)
+        for words in ("Dozvoljeno je da banka ima učešće koje prelazi iznos od 5%", "Zabranjeno je. Učešće koje prelazi 5%"):
+            self.assertFalse(run.CEILING_WORDS.search(words), words)
+        self.assertTrue(run.PROHIBITION_WORDS.search("Zabranjeno je da banka"))
+
+    def test_rs_banking_stances(self):
+        s = schedule("zbanke-rs-111")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        rule(t, "čl. 111 st. 2")["stance"] = "permission"  # 'može biti najviše do' is not a permission
+        self.assertTrue(any("not a maximum" in p for p in run.validate(t)))
+        t = copy.deepcopy(s)
+        rule(t, "čl. 111 st. 1")["out"]["words"] = "učešće u pravnom licu ili u zavisnom društvu tog pravnog lica koje prelazi iznos od 5% priznatog kapitala banke"
+        self.assertTrue(any("no ceiling word" in p for p in run.validate(t)))  # without 'Zabranjeno je'
+        t = copy.deepcopy(s)
+        rule(t, "čl. 111 st. 1")["stance_words"] = "ima"
+        self.assertTrue(any("do not state a duty" in p for p in run.validate(t)))
+
+    def test_nemaju_is_fewer_than(self):
+        self.assertEqual(run.counted_endpoint("koja na dan stupanja na snagu ovog Zakona nemaju "), "lt")
+        self.assertEqual(run.counted_endpoint("koja imaju "), None)
+        t = copy.deepcopy(schedule("usk-zoo-167"))
+        rule(t, "čl. 167 st. 4")["when"][0][0] = "le"
+        self.assertTrue(any("endpoint le for 30" in p for p in run.validate(t)))
+
+    def test_contrario_checked(self):
+        s = schedule("pdv-pravilnik-94")
+        self.assertEqual(run.validate(s), [])
+        self.assertEqual(run.ident("čl. 94 st. 5 (a contrario)"), "c94_5_ac")
+        cases = [
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)")["when"][0].__setitem__(0, "gt"), "endpoint le for 800"),
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)")["contrario"].__setitem__("words", "nikad"), "allow the a contrario"),
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)")["contrario"].pop("reading"), "needs its reading"),
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)").__setitem__("out", "podnosi"), "needs 'of'"),
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)")["when"].append(["gt", "vat", 0]), "exactly one threshold"),
+            (lambda t: rule(t, "čl. 94 st. 5 (a contrario)").__setitem__("cite", "čl. 94 st. 5 sentence 1"), "needs ' (a contrario)'"),
+        ]
+        for change, msg in cases:
+            t = copy.deepcopy(s)
+            change(t)
+            self.assertTrue(any(msg in p for p in run.validate(t)), msg)
+
+
 class CountedUnits(unittest.TestCase):
     """MH-525: thresholds counted in whole units (days, hours, years, persons, …) and dates, on fictional quotes and
     on the counted-unit schedules. Each negative control changes one thing: the unit word, the number word, the
@@ -513,6 +572,22 @@ class Answers(unittest.TestCase):
                          [(["čl. 90 st. 1", "čl. 90 st. 3"], [1], "settled")])
         self.assertEqual(self.variant("zbanke-fbih-94", "text")["collisions"], [])
         self.assertEqual(len(self.answers["zbanke-fbih-94"]["text"]["pairs"]), 10)
+
+    def test_mh538_schedules(self):
+        """MH-538: PDV pravilnik čl. 94 st. 5–6 has no overlap and no gap; without st. 6's exception the two a
+        contrario readings meet at an annual request of 100 KM; RS Zakon o bankama čl. 111 has no collision."""
+        v = self.variant("pdv-pravilnik-94", "text")
+        self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
+        self.assertEqual([(r["pair"], r["witness"]["features"], r["witness"]["point"], r["verdict_without"])
+                          for r in self.by_id["pdv-pravilnik-94"]["removed_by_exceptions"]],
+                         [(["čl. 94 st. 5 (a contrario)", "čl. 94 st. 6 (a contrario)"], {"annual": True}, [10000], "genuine")])
+        self.assertEqual(self.variant("zbanke-rs-111", "text")["collisions"], [])
+        self.assertEqual(len(self.answers["zbanke-rs-111"]["text"]["pairs"]), 3)
+        v = self.variant("usk-zoo-167", "text")
+        self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
+        v = self.variant("rs-zor-192", "text")
+        self.assertEqual([(c["pair"], c["witness"]["point"], [d["id"] for d in c["duplicates"]]) for c in v["collisions"]],
+                         [(["čl. 192 st. 2", "čl. 178 st. 3"], [1], ["BIH-0061"])])
 
     def test_two_shares_in_lean(self):
         s = schedule("zbanke-fbih-90")

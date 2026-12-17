@@ -837,6 +837,31 @@
    "status": "review"
   },
   {
+   "key": "rs/zakon-o-radu|discovery|rs-zor-192|čl. 192 st. 2 + čl. 178 st. 3",
+   "source": "discovery",
+   "act": "rs/zakon-o-radu",
+   "schedule": "rs-zor-192",
+   "provisions": [
+    "čl. 192 st. 2",
+    "čl. 178 st. 3"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 1,
+    "features": {
+     "breach": true
+    },
+    "point": [
+     1
+    ]
+   },
+   "lean": "BihLaw.Discovery.RsZor192.genuine_c192_2_c178_3",
+   "duplicate_of": [
+    "BIH-0061 (rejected)"
+   ],
+   "status": "duplicate"
+  },
+  {
    "key": "rs/zakon-o-sportu-republike-srpske|definitions|čl. 118 st. 1 + čl. 144 st. 1 + čl. 144 st. 2 + čl. 21 1) + čl. 21 1) 10) + čl. 21 1) 11) + čl. 21 1) 12) + čl. 21 1) 13) + čl. 21 1) 14) + čl. 21 1) 16) + čl. 21 1) 17) + čl. 21 1) 19) + čl. 21 1) 20) + čl. 21 1) 21) + čl. 21 1) 22) + čl. 21 1) 23) + čl. 21 1) 24) + čl. 21 1) 3) + čl. 21 1) 4) + čl. 21 1) 5) + čl. 21 1) 6) + čl. 21 1) 7) + čl. 21 1) 8) + čl. 21 1) 9)|multiple_meanings?",
    "source": "definitions",
    "act": "rs/zakon-o-sportu-republike-srpske",

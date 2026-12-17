@@ -1,0 +1,125 @@
+{
+  "act_dir": "rs/zakon-o-radu",
+  "act": "Zakon o radu",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+  "version": "the corpus text of 1/16 with the later amendments and decisions applied (not an official consolidated text; čl. 178 and čl. 192 as the corpus records them)",
+  "id": "rs-zor-192",
+  "module": "RsZor192",
+  "title": "RS Zakon o radu čl. 192 st. 2 and čl. 178 st. 3: the shortest notice of a worker who resigns, in calendar days, and whether the resignation is for the employer's breach of its obligations",
+  "situation": {
+    "name": "Resignation",
+    "doc": "A worker's resignation (otkaz ugovora o radu koji daje radnik, čl. 178 st. 1), by the whole calendar days between its delivery and the leaving day the worker names (the notice), and by whether the worker resigns for the employer's breach of obligations under the law, other regulations, general acts or the contract (čl. 178 st. 3)."
+  },
+  "measures": [
+    {
+      "field": "notice",
+      "name": "otkazni rok (dani od dostavljanja otkaza do dana koji je radnik naveo kao dan prestanka radnog odnosa)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 192 st. 2",
+        "quote": "Otkazni rok ne može biti kraći od 15 kalendarskih dana ako otkaz ugovora o radu daje radnik"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "breach",
+      "kind": "bool",
+      "name": "radnik otkazuje ugovor o radu zbog povrede obaveza od strane poslodavca",
+      "evidence": {
+        "article": "čl. 178 st. 3",
+        "quote": "U slučaju da radnik otkazuje ugovor o radu zbog povrede obaveza od strane poslodavca"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Notice",
+    "doc": "whether a notice of that length is lawful",
+    "values": [
+      {
+        "ctor": "nemoze",
+        "label": "ne može biti kraći od"
+      },
+      {
+        "ctor": "moze",
+        "label": "može dostaviti"
+      }
+    ]
+  },
+  "no_domain_why": "the two provisions name only the shortest notice: neither says that every notice must be judged by them (čl. 178 st. 2 'najmanje 15 dana' gives the same floor as čl. 192 st. 2), so no gap domain is searched",
+  "readings": [
+    "One measure, the notice in whole calendar days: čl. 192 st. 2 writes 'kalendarskih dana'; čl. 178 st. 3 counts 'najmanje jedan dan prije dana koji je radnik naveo kao dan prestanka radnog odnosa', the same interval for the same act (no working days are named).",
+    "Outcomes: a notice shorter than 15 days 'ne može' (čl. 192 st. 2, a prohibition) and a notice of at least one day 'može' (čl. 178 st. 3, a permission) for a resignation for the employer's breach; two different outcomes for one notice is a clash (Outcomes.exact).",
+    "čl. 192 st. 2's own exception, 'osim u slučaju iz člana 171. stav 3.', names the worker deemed to have refused an annex (čl. 171 st. 3: 'Smatra se da je radnik odbio ponudu za zaključivanje aneksa ugovora'), not a resignation for the employer's breach; it is not read as an exception for the breach case (that would be a correction of the text). So no `unless`: the grid shows the collision as written, and the priority verdict decides it.",
+    "The situation is restricted to resignations by the worker: the second clause of čl. 192 st. 2 ('niti kraći od 30 kalendarskih dana ako otkaz ugovora o radu daje poslodavac') bounds the employer's notice and is in `outside`.",
+    "Priority: the grid compares the rules' conditions, and the notice, the conduct both rules judge, is part of them: čl. 178 st. 3 (breach, at least one day) is then not inside čl. 192 st. 2 (fewer than 15 days), so the verdict is 'genuine'. Read as norms, čl. 192 st. 2 governs every resignation and čl. 178 st. 3 only those for the employer's breach, a strictly narrower situation that lowers the floor of the notice: lex specialis decides it, as BIH-0061's rejection says. A floor on the notice as the outcome (not supported: bound outcomes take ceilings in KM) would let the grid see that."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 192 st. 2",
+      "norm": "rs/zakon-o-radu#cl-192-2",
+      "when": [
+        [
+          "lt",
+          "notice",
+          15
+        ]
+      ],
+      "out": "nemoze",
+      "evidence": "Otkazni rok ne može biti kraći od 15 kalendarskih dana ako otkaz ugovora o radu daje radnik"
+    },
+    {
+      "cite": "čl. 178 st. 3",
+      "norm": "rs/zakon-o-radu#cl-178-3",
+      "given": [
+        [
+          "breach",
+          true,
+          "zbog povrede obaveza od strane poslodavca"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "notice",
+          1
+        ]
+      ],
+      "out": "moze",
+      "evidence": "U slučaju da radnik otkazuje ugovor o radu zbog povrede obaveza od strane poslodavca koje proizilaze iz ovog zakona, drugih propisa, opštih akata i ugovora o radu, otkaz se poslodavcu može dostaviti najmanje jedan dan prije dana koji je radnik naveo kao dan prestanka radnog odnosa"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 192 st. 2",
+      "quote": "niti kraći od 30 kalendarskih dana ako otkaz ugovora o radu daje poslodavac",
+      "status": "unsupported",
+      "why": "the employer's notice: another situation than a resignation"
+    },
+    {
+      "article": "čl. 178 st. 2",
+      "quote": "Otkaz ugovora o radu radnik dostavlja poslodavcu u pisanom obliku, najmanje 15 dana prije dana koji je radnik naveo kao dan prestanka radnog odnosa.",
+      "status": "unsupported",
+      "why": "a duty on delivery with the same floor of 15 days as čl. 192 st. 2 and no outcome of its own for shorter notices (the form, 'u pisanom obliku', is another conduct)"
+    },
+    {
+      "article": "čl. 178 st. 4",
+      "quote": "radnik može dati najdalje u roku od 15 dana od dana kada je saznao",
+      "status": "unsupported",
+      "why": "a time limit counted from the day the worker learnt of the breach: a period from an event, another measure"
+    }
+  ],
+  "known": [
+    {
+      "finding": "BIH-0061",
+      "pair": [
+        "čl. 192 st. 2",
+        "čl. 178 st. 3"
+      ],
+      "role": "positive control (rejected by lex specialis at the level of the norms' situations: every resignation against one for the employer's breach; the grid's verdict compares the rules' conditions, the notice included, and finds them incomparable)"
+    }
+  ]
+}
