@@ -14,13 +14,13 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 0 | 30 | 221 | 7 | 0 | 0 | 0 | 1 | 258 |
 | finite_case | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
-| threshold_grid | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
+| threshold_grid | 0 | 30 | 219 | 10 | 0 | 0 | 0 | 0 | 259 |
 | dead_rule | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
 | impossible_duty | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
-| definition_defect | 0 | 0 | 200 | 5 | 0 | 0 | 0 | 54 | 205 |
+| definition_defect | 0 | 0 | 195 | 3 | 0 | 0 | 0 | 61 | 198 |
 | gap | 0 | 30 | 221 | 8 | 0 | 0 | 0 | 0 | 259 |
 | temporal_scope | 0 | 30 | 222 | 7 | 0 | 0 | 0 | 0 | 259 |
-| joint_compliance | 0 | 30 | 222 | 4 | 0 | 0 | 3 | 0 | 256 |
+| joint_compliance | 0 | 30 | 221 | 5 | 0 | 0 | 3 | 0 | 256 |
 | amendment_regression | 0 | 0 | 126 | 0 | 0 | 22 | 110 | 1 | 126 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -28,20 +28,20 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | Domain | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | administrative-procedure | 0 | 8 | 49 | 0 | 0 | 3 | 0 | 0 | 57 |
-| banking | 0 | 0 | 196 | 2 | 0 | 0 | 12 | 0 | 198 |
+| banking | 0 | 0 | 195 | 2 | 0 | 0 | 12 | 1 | 197 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 66 | 0 | 0 | 6 | 4 | 0 | 90 |
-| education | 0 | 0 | 377 | 0 | 0 | 0 | 23 | 0 | 377 |
+| education | 0 | 0 | 374 | 1 | 0 | 0 | 23 | 2 | 375 |
 | elections | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
-| health | 0 | 8 | 253 | 0 | 0 | 1 | 8 | 0 | 261 |
-| internal-affairs | 0 | 0 | 1 | 27 | 0 | 0 | 2 | 0 | 28 |
+| health | 0 | 8 | 252 | 0 | 0 | 1 | 8 | 1 | 260 |
+| internal-affairs | 0 | 0 | 1 | 25 | 0 | 0 | 2 | 2 | 26 |
 | labour | 2 | 24 | 127 | 0 | 0 | 4 | 7 | 16 | 153 |
 | other | 0 | 24 | 137 | 9 | 0 | 0 | 10 | 0 | 170 |
-| pensions | 0 | 0 | 76 | 0 | 0 | 1 | 3 | 0 | 76 |
+| pensions | 0 | 0 | 75 | 0 | 0 | 1 | 3 | 1 | 75 |
 | procurement | 0 | 0 | 216 | 3 | 0 | 1 | 19 | 31 | 219 |
 | property | 0 | 0 | 290 | 15 | 0 | 1 | 13 | 1 | 305 |
 | spatial-planning | 0 | 0 | 21 | 7 | 0 | 0 | 1 | 1 | 28 |
-| taxes | 0 | 112 | 262 | 0 | 0 | 5 | 10 | 11 | 374 |
+| taxes | 0 | 112 | 261 | 1 | 0 | 5 | 10 | 11 | 374 |
 
 ## By legal order
 
@@ -50,10 +50,10 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | brcko | 2 | 48 | 175 | 0 | 0 | 4 | 9 | 2 | 225 |
 | canton-posavski | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
-| canton-unsko-sanski | 0 | 0 | 133 | 18 | 0 | 0 | 9 | 0 | 151 |
-| fbih | 0 | 112 | 389 | 20 | 0 | 6 | 17 | 6 | 521 |
-| rs | 0 | 32 | 908 | 22 | 0 | 4 | 50 | 14 | 962 |
-| state | 0 | 48 | 465 | 3 | 0 | 8 | 28 | 38 | 516 |
+| canton-unsko-sanski | 0 | 0 | 132 | 16 | 0 | 0 | 9 | 3 | 148 |
+| fbih | 0 | 112 | 388 | 20 | 0 | 6 | 17 | 7 | 520 |
+| rs | 0 | 32 | 904 | 23 | 0 | 4 | 50 | 17 | 959 |
+| state | 0 | 48 | 464 | 4 | 0 | 8 | 28 | 38 | 516 |
 
 ## Acts with recorded analysis
 
@@ -61,10 +61,11 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 |---|---|---|---|---|---|---|---|---|---|---|
 | `brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | stale | stale | searched | pending | pending | pending | unsupported |
-| `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | partial | partial | partial | partial | pending |
+| `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
+| `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
-| `fbih/zakon-o-bankama` | pending | partial | partial | pending | pending | pending | pending | pending | pending | pending |
+| `fbih/zakon-o-bankama` | pending | partial | partial | pending | pending | searched | pending | pending | pending | pending |
 | `fbih/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | partial | pending |
 | `fbih/zakon-o-radu` | pending | pending | pending | searched | searched | searched | pending | pending | pending | pending |
@@ -81,9 +82,12 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | `rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
+| `rs/zakon-o-obaveznom-zdravstvenom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
+| `rs/zakon-o-penzijskom-i-invalidskom-osiguranju` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `rs/zakon-o-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
+| `rs/zakon-o-visokom-obrazovanju` | pending | pending | pending | pending | pending | searched | pending | pending | partial | pending |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -93,7 +97,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | `state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
-| `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
+| `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | pending | pending | partial | pending | pending | searched | pending | pending | pending | pending |
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -130,6 +134,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-500.json (MH-500)`
 - `documentation/screening/mh-506.json (MH-506)`
+- `documentation/screening/mh-508.json (MH-508)`
 - `documentation/screening/mh-520.json (MH-520)`
 
 Findings named by `searched` entries (new or related): 44.

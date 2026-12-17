@@ -1,0 +1,19 @@
+{
+  "id": "mh-508",
+  "issue": "MH-508",
+  "title": "Lexifina rollout 3: representative mixed-domain batch (procurement, banking, indirect taxes, labour, pensions, internal affairs, education, health)",
+  "acts": [
+    "state/zakon-o-javnim-nabavkama",
+    "fbih/zakon-o-bankama",
+    "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+    "rs/zakon-o-radu",
+    "fbih/zakon-o-radu",
+    "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+    "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+    "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+    "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+    "rs/zakon-o-visokom-obrazovanju"
+  ],
+  "select": {"technique": "threshold_grid", "domain": ["health"], "limit": 1},
+  "budget": {"max_schedules": 20, "max_assignments": 64, "max_grid_points": 100000}
+}

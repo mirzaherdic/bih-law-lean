@@ -53,6 +53,10 @@ jobs:
           python3 -m unittest discover -s scripts/ledger
       - name: Maintenance delta fixture (MH-510; amendment, dates, overlaps, unknown dates; Lean module current)
         run: python3 -m unittest discover -s scripts/maintenance
+      - name: Bulk batches are current (MH-508; consolidated from stored step outputs, not a fresh search)
+        run: |
+          python3 scripts/bulk/batch.py check --all
+          python3 -m unittest discover -s scripts/bulk
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current

@@ -122,6 +122,17 @@ subset of the record's acts with `acts`, and the issues whose entries it closes 
 runs take their work from `documentation/ledger/outstanding.jsonl` (`ledger.py --outstanding`), not from one issue per
 act or provision.
 
+**Bulk runs (MH-508).** `scripts/bulk/batch.py` runs a batch (`documentation/bulk/<id>/batch.json`: acts listed or
+selected from `outstanding.jsonl`, a budget). It triages the acts (`scripts/bulk/triage.py`: threshold-shaped clauses
+grouped per article and measure kind, categories, sets, exceptions, composition rules, definitions). It searches every
+discovery schedule of the scope fresh (`run.py --search --resume --only …`), runs `definitions.py`, reports the
+joint-compliance pilots, and writes coverage outcomes, one deduplicated list of raw leads and a report. A rerun on
+unchanged input does no work (`state.json` keys each step by its inputs); `batch.py check` (CI) never searches. A
+triage group is a lead, never a search; the batch writes no schedule, finding or record. The session writes schedules
+for the eligible groups, rereads the leads, does the techniques without a tool (`semantic`, `impossible_duty`, `gap`,
+`temporal_scope`, the reading of `dead_rule`) and writes the record (`batch.py record` prints a draft). How the
+runner reaches that step, the limits and the MH-508 batch are in `documentation/bulk/README.md`.
+
 ## Formalizing a candidate
 
 One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
@@ -339,6 +350,11 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   exception is a legal reading: quote it, and if the text does not settle it, the collision stays a candidate.
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
+- Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
+  it, is read as the amount; 'preko X' is above X, MH-508). Counted measures (days, months, years, persons, hours,
+  dates) have no evidence check yet (MH-525): a group of them is not written as a schedule. `--search --only ID…`
+  (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
+  (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
 - A raw collision is matched against `findings.json` and exported as a draft
   (`documentation/discovery/mh-394-candidates.json`); a new one enters `findings.json` as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and

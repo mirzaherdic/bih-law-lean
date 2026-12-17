@@ -1,0 +1,37 @@
+{
+ "steps": {
+  "definitions": {
+   "key": "6802c40b8a318dc8bad6dab669c5c4273f989223d5ae448657bb6d4501624d85",
+   "runtime_s": 0.8
+  },
+  "discovery": {
+   "key": "2ecfa89fc27d818f11c0d0d0ba2049a1591573eb997811c9ce1d2a9beeeed928",
+   "runtime_s": 0.3
+  },
+  "joint": {
+   "key": "cc6f1e8c0a6d942c4ff36a2f1e207fe1e7e8c63cb0a529843ca5868a2b639f41",
+   "runtime_s": 0.0
+  },
+  "select": {
+   "key": "7a75f38f316f82c0d6766a04996042f4ee375d0ad448203dab372c8ca5d68983",
+   "runtime_s": 7.8
+  },
+  "triage": {
+   "key": "59b8757219034b811b7b2e01888e04550e3ed23f3dee41180b1fc3a09ccd1dd9",
+   "runtime_s": 9.7,
+   "acts": {
+    "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": "b01d9cd6858b98ea6d65406b0e626bfde011752992168c377246bb0b48cc367e",
+    "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona": "613af830b95e8f1a58480f9cf1124cb1ac84fe2c3e123c0ae9ce1d8c37400e18",
+    "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona": "724eadee606187b8775d4f27b54d73c2ec62422b3d0ab0707b56c9e48214db65",
+    "fbih/zakon-o-bankama": "367015f044f085786fdf278c04490f55be1e0b5f5947d9f50035ca68c7dd3594",
+    "fbih/zakon-o-radu": "a0796867dd696b24b2720c84a8842698e4f69a9d5a5747e0538822f52a72a75e",
+    "rs/zakon-o-obaveznom-zdravstvenom-osiguranju": "910fdbb0def33e6e89980f61cb2b48679b3636f6e80470aabbf8000bb92be597",
+    "rs/zakon-o-penzijskom-i-invalidskom-osiguranju": "6411e0664ebcc3b2c7632685e8b242207a0eb95e94c4007e86cd10b031567812",
+    "rs/zakon-o-radu": "de8dc3be953ea1c8889b9b8eee6fea3691ce29f036e188eeaf772a01e4ac513c",
+    "rs/zakon-o-visokom-obrazovanju": "9e326de668764ed6519535aceabb99e9aec0152b5ffef4b7db06846978f99bc9",
+    "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza": "6d92a468863619b0d0a7029e5e692c7fc7db44d75560423aaf4f97e6026770cf",
+    "state/zakon-o-javnim-nabavkama": "570af2e49c5c87cc63c3eb51c881efdf4d83be0846004c7fc6a9625ef15dc306"
+   }
+  }
+ }
+}

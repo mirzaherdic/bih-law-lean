@@ -239,3 +239,14 @@ provisions, input fingerprints, evidence and result counts; stale when the act c
 records, the pilot evidence of `documentation/ledger/seed.json` (MH-349, MH-353, MH-366, MH-370, MH-394, each fingerprinted
 at its commit) and the corpus. `outstanding.jsonl` is the work queue of MH-508 to MH-510; `documentation/ledger/README.md`
 gives the states and rules.
+
+## Rollout 3: bulk triage and supported searches (MH-508)
+
+`scripts/bulk/triage.py` finds, per act, the shapes the tools take (threshold-shaped clauses by article and measure
+kind, categories, sets, exceptions, composition rules, definitions) and ranks the open acts of the ledger;
+`scripts/bulk/batch.py` runs a bounded, resumable batch: a fresh Lean search of the scope's schedules
+(`run.py --search --resume --only …`), `definitions.py`, the joint-compliance pilots, and one report of coverage
+outcomes and deduplicated raw leads. Nothing is parsed into a schedule automatically; sessions write schedules from the
+text and reread every lead. The representative batch (11 acts, 8 domains, two new schedules on the state Pravilnik o
+kontroli i ograničenoj provjeri indirektnih poreza čl. 18) found no new candidate; counted measures (days, persons)
+wait for MH-525. `documentation/bulk/README.md`.
