@@ -450,7 +450,7 @@ class Batch:
               "| Technique | Done by the batch | Left |", "|---|---|---|",
               f"| threshold_grid | {sum(len(o['techniques']['threshold_grid']['searched']) for o in tri)} schedules searched "
               f"(fresh Lean search) | {n_groups} eligible groups without a schedule ({n_sched} a schedule can take now, "
-              f"{n_groups - n_sched} with counted units run.py does not take yet); "
+              f"{n_groups - n_sched} whose units run.py does not take yet); "
               f"{sum(len(o['techniques']['threshold_grid']['unsupported']) for o in tri)} provisions unsupported; "
               f"{len(disc.get('over_budget', []))} over budget |",
               f"| finite_case | {sum(len(o['techniques']['finite_case']['searched']) for o in tri)} schedules with features "

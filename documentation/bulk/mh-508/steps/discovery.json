@@ -1,9 +1,87 @@
 {
- "command": "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93",
+ "command": "python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 pkopip-18-2 pkopip-18-3 rs-zor-61 rs-zpio-85 usk-pson-40 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93",
  "searched_this_run": [],
  "not_searched": [],
  "over_budget": [],
  "schedules": [
+  {
+   "id": "fbih-zor-38",
+   "act": "fbih/zakon-o-radu",
+   "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
+   "module": "BihLaw.Discovery.FbihZor38",
+   "input_key": "1482ca1539aadae0a89b782c7ab234772c5f1b55fb05b372af595e5dcef0cd44",
+   "provisions": [
+    "čl. 38 st. 3",
+    "čl. 38 st. 4"
+   ],
+   "features": [
+    "category",
+    "consent"
+   ],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 38 st. 1",
+     "status": "unsupported",
+     "why": "the duty to work overtime on the employer's request under open terms ('više sile', 'neophodne potrebe') and its weekly ceiling ('najviše do osam sati sedmično'): another measure (weekly hours) than the child's age, and a duty whose conditions the grid cannot decide; whether st. 3 is an exception to it is read in BIH-0055's terms, not searched"
+    },
+    {
+     "provision": "čl. 38 st. 2",
+     "status": "unsupported",
+     "why": "a duty to inform the inspectorate after three weeks without a break or ten weeks in a year: another conduct (a notice), counted in weeks, which cannot clash with the allowance or prohibition of overtime"
+    },
+    {
+     "provision": "čl. 38 st. 5",
+     "status": "unsupported",
+     "why": "the inspectorate's duty to forbid overtime introduced against st. 1–4: it follows the outcome of the other paragraphs and adds no condition"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "found",
+     "gaps": "not searched",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [
+    {
+     "finding": "BIH-0055",
+     "found": true
+    }
+   ],
+   "candidates": [
+    {
+     "pair": [
+      "čl. 38 st. 3",
+      "čl. 38 st. 4"
+     ],
+     "verdict": "settled",
+     "witness": {
+      "assignment": 3,
+      "features": {
+       "category": "trudnica",
+       "consent": true
+      },
+      "point": [
+       0
+      ]
+     },
+     "lean": "BihLaw.Discovery.FbihZor38.settled_c38_3_c38_4",
+     "duplicate_of": [
+      {
+       "id": "BIH-0055",
+       "status": "rejected",
+       "kind": "permission_conflict",
+       "scope": "intra_act"
+      }
+     ],
+     "new": false
+    }
+   ]
+  },
   {
    "id": "pkopip-18-2",
    "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
@@ -119,6 +197,149 @@
    ],
    "known": [],
    "candidates": []
+  },
+  {
+   "id": "rs-zor-61",
+   "act": "rs/zakon-o-radu",
+   "title": "RS Zakon o radu čl. 61 st. 2–3: the yearly ceiling on a worker's overtime hours, and the higher maximum a collective agreement may fix",
+   "module": "BihLaw.Discovery.RsZor61",
+   "input_key": "7f8dc8de05388cd7e0fe4af6f1ef84a77041c076c52cc24faf867470e027acc5",
+   "provisions": [
+    "čl. 61 st. 2",
+    "čl. 61 st. 3"
+   ],
+   "features": [
+    "agreement"
+   ],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 61 st. 1",
+     "status": "unsupported",
+     "why": "weekly and daily ceilings: other measures than the yearly hours this schedule sorts. st. 3 lets the collective agreement raise only the yearly maximum, so it neither widens nor collides with st. 1 (both clauses of st. 1 are prohibitions of the same kind, which cannot clash with each other)"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "not searched",
+     "unreachable": [],
+     "collisions": 0
+    },
+    {
+     "name": "noexc",
+     "kind": "reading",
+     "overlaps": "found",
+     "gaps": "not searched",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
+   "id": "rs-zpio-85",
+   "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
+   "module": "BihLaw.Discovery.RsZpio85",
+   "input_key": "2540600fb33bb4f5833b4714b30de318a3413b10618495079b942f14bfb02591",
+   "provisions": [
+    "čl. 85 st. 3 tač. a",
+    "čl. 85 st. 3 tač. b",
+    "čl. 85 st. 3 tač. v",
+    "čl. 85 st. 3 tač. g"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 85 st. 2",
+     "status": "unsupported",
+     "why": "a floor for every lowest pension, below each floor of st. 3: lower bounds of one pension are compatible, so it cannot clash with a band; it is the only floor below 15 years of service, which is why the gap domain starts at 15"
+    },
+    {
+     "provision": "čl. 85 st. 1",
+     "status": "unsupported",
+     "why": "the duty to pay the lowest pension where the pension determined is lower: a pension amount compared with a computed floor (a share of an average), which the grid does not take"
+    },
+    {
+     "provision": "čl. 85 st. 4",
+     "status": "unsupported",
+     "why": "a competence of the Government to set the amounts by an act; no condition on the length of service"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
+   "id": "usk-pson-40",
+   "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 40 st. 5: the primary school director's pay supplement by the number of pupils",
+   "module": "BihLaw.Discovery.UskPson40",
+   "input_key": "1746973ea3f9f6ad73d583ae9961b7b5b1ea829b0120d1e3233f9071e83fd7fb",
+   "provisions": [
+    "čl. 40 st. 5 tač. a",
+    "čl. 40 st. 5 tač. b",
+    "čl. 40 st. 5 tač. c"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "found",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [
+    {
+     "finding": "BIH-0270",
+     "found": true
+    }
+   ],
+   "candidates": [
+    {
+     "pair": [
+      "čl. 40 st. 5 tač. a",
+      "čl. 40 st. 5 tač. b"
+     ],
+     "verdict": "genuine",
+     "witness": {
+      "assignment": 0,
+      "features": {},
+      "point": [
+       400
+      ]
+     },
+     "lean": "BihLaw.Discovery.UskPson40.genuine_c40_5_a_c40_5_b",
+     "duplicate_of": [
+      {
+       "id": "BIH-0270",
+       "status": "candidate",
+       "kind": "duty_conflict",
+       "scope": "intra_act"
+      }
+     ],
+     "new": false
+    }
+   ]
   },
   {
    "id": "zbanke-fbih-90",

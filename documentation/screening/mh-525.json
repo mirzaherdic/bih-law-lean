@@ -1,0 +1,722 @@
+{
+ "issue": "MH-525",
+ "kind": "discovery",
+ "title": "Discovery: counted units in schedules; four counted-unit groups of the MH-508 batch searched (RS ZoR čl. 61, FBiH ZoR čl. 38, RS ZPIO čl. 85, USK Pedagoški standardi OO čl. 40)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "state/zakon-o-javnim-nabavkama",
+   "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-bankama",
+   "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "fingerprint": "beeb294c1e63098c1a5158e0959d85964fc88d6aece7dd891decae6b0b6d6fd4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-radu",
+   "fingerprint": "e983319d3f33c950d4171c71723b02525da13db8f688a277d571223a13623646",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "3081ffa25bffdb2d77f9c1a15a2aefe8d44c59f3d98ac927d98b30be7b58ee80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "fingerprint": "5b9e4c41d1d6f1e717b6c5448c3f1dbfe8b9fb18c0b3f1d502a69034b1d40c1e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e79be180a66d14f1246759877c76e98ae6ea4039f78eb1bfa3c6a7fae81390f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "fingerprint": "855a919398063e0fbfa05a81bf5a251852fc05dbd9d648f2afb957aad324f22c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "provisions": [
+     "RS ZoR čl. 60, čl. 61",
+     "FBiH ZoR čl. 38",
+     "RS ZPIO čl. 85",
+     "USK PSiN OO čl. 40 st. 5"
+    ],
+    "note": "The articles each schedule takes were read in full, pairwise, to write the schedules (conditions, exceptions, the provisions left outside): no pair beyond the schedules' raw collisions (both already recorded, BIH-0055 and BIH-0270). The rest of each act was not read here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-532",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "The ordinary pairwise reading of the rest of the acts was not done in this issue; the retrospective sweep's reading continuations take it (by domain)."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-533",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "The ordinary pairwise reading of the rest of the acts was not done in this issue; the retrospective sweep's reading continuations take it (by domain)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "provisions": [
+     "RS ZoR čl. 61 st. 2",
+     "RS ZoR čl. 61 st. 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zor-61.json",
+     "BihLaw/Discovery/RsZor61.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "note": "One yes/no feature (a collective agreement fixes the maximum of st. 3), one grid per assignment: no overlap in the text (the noexc collision is removed by the express exception; see threshold_grid)."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "provisions": [
+     "FBiH ZoR čl. 38 st. 3",
+     "FBiH ZoR čl. 38 st. 4"
+    ],
+    "related": [
+     "BIH-0055"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zor-38.json",
+     "BihLaw/Discovery/FbihZor38.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "note": "Features: the worker's category (five values) and the written consent; ten assignments. The only collision, st. 3 against st. 4, is settled by lex specialis and is BIH-0055 (rejected)."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "the category leads of documentation/bulk/mh-508/outcomes.jsonl (finite_case) not taken by a schedule here",
+     "the rest of the act"
+    ],
+    "note": "Not screened in this issue; MH-531 (item 3) screens the category leads in bulk."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "provisions": [
+     "RS ZoR čl. 61 st. 2",
+     "RS ZoR čl. 61 st. 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zor-61.json",
+     "BihLaw/Discovery/RsZor61.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "replaces": [
+     "MH-508"
+    ],
+    "note": "Schedule rs-zor-61 (overtime hours of one worker in a calendar year, unit 'sat'; feature: a collective agreement fixes the maximum of st. 3). Text: no overlap for any assignment and value. Without the reading of 'Izuzetno od stava 2. ovog člana' as an exception to st. 2 (noexc), st. 2 forbids and st. 3 allows 181 to 230 hours (first witness 181 hours, agreement): the express exception removes it, so not a candidate. No gap search: the paragraphs only bound overtime from above (no_domain_why)."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "provisions": [
+     "RS ZoR čl. 61 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zor-61.json"
+    ],
+    "note": "Weekly and daily ceilings (deset časova sedmično, četiri časa dnevno): other measures than the yearly hours of rs-zor-61; st. 3 raises only the yearly maximum, and both clauses of st. 1 are prohibitions, which cannot clash with each other. Not searched on a grid (the schedule's outside)."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "provisions": [
+     "FBiH ZoR čl. 38 st. 3",
+     "FBiH ZoR čl. 38 st. 4"
+    ],
+    "related": [
+     "BIH-0055"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zor-38.json",
+     "BihLaw/Discovery/FbihZor38.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "replaces": [
+     "MH-508"
+    ],
+    "note": "Schedule fbih-zor-38 (the child's age in completed years, unit 'godina'; features: the worker's category of st. 3–4 and the written consent of st. 4). One raw collision, st. 3 against st. 4 (a pregnant worker with consent; also a mother of a child up to three and a single parent of a child up to six, with consent): settled by lex specialis, st. 4 strictly narrower for every assignment (settled_c38_3_c38_4). Reread: it is BIH-0055 (rejected for the same reason), the schedule's positive control. No new candidate."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "provisions": [
+     "FBiH ZoR čl. 38 st. 1",
+     "FBiH ZoR čl. 38 st. 2",
+     "FBiH ZoR čl. 38 st. 5"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zor-38.json"
+    ],
+    "note": "st. 1: a duty under open terms ('više sile', 'neophodne potrebe') with a weekly ceiling, another measure; st. 2: a notice to the inspectorate counted in weeks, another conduct; st. 5: the inspectorate's duty following the other paragraphs. The schedule's outside."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "provisions": [
+     "RS ZPIO čl. 85 st. 3 tač. a",
+     "RS ZPIO čl. 85 st. 3 tač. b",
+     "RS ZPIO čl. 85 st. 3 tač. v",
+     "RS ZPIO čl. 85 st. 3 tač. g"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zpio-85.json",
+     "BihLaw/Discovery/RsZpio85.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "replaces": [
+     "MH-508"
+    ],
+    "note": "Schedule rs-zpio-85 (pension service in completed years, unit 'godina'; '15 godina penzijskog staža i više a manje od 20 godina' read as from 15 to below 20). No overlap and no gap over the domain 'pension service of 15 years and more' (the bands of st. 3 start at 15; below it only the st. 2 floor applies): the four bands meet exactly at 20, 30 and 40 years. Completed years decide each band as the days would (every band edge is a whole year)."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "provisions": [
+     "RS ZPIO čl. 85 st. 1",
+     "RS ZPIO čl. 85 st. 2",
+     "RS ZPIO čl. 85 st. 4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zpio-85.json"
+    ],
+    "note": "st. 1 compares a pension with a computed floor (a share of an average pension); st. 2 is a lower bound for every lowest pension, compatible with each band's higher floor; st. 4 is a competence of the Government. The schedule's outside."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "provisions": [
+     "USK PSiN OO čl. 40 st. 5 tač. a",
+     "USK PSiN OO čl. 40 st. 5 tač. b",
+     "USK PSiN OO čl. 40 st. 5 tač. c"
+    ],
+    "related": [
+     "BIH-0270"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/usk-pson-40.json",
+     "BihLaw/Discovery/UskPson40.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "replaces": [
+     "MH-508"
+    ],
+    "note": "Schedule usk-pson-40 (the school's number of pupils, unit 'učenik'). One raw collision: tač. a ('do 400 učenika', 10%) and tač. b ('od 400 do 600 učenika', 15%) at exactly 400 pupils, crossing conditions in one act, GenuineConflictAt proved (genuine_c40_5_a_c40_5_b). Reread: it is BIH-0270 (candidate, found by reading in MH-149), the schedule's positive control; not added again. No other overlap, and no gap over every school (tač. c 'preko 600' starts right after tač. b's 600)."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 40 (period): čl. 40 st. 2 tač. a, čl. 40 st. 2 tač. b, čl. 40 st. 3, čl. 40 st. 4",
+     "čl. 41 (period): čl. 41 st. 1 tač. a, čl. 41 st. 1 tač. b, čl. 41 st. 2 tač. b",
+     "čl. 47 (period): čl. 47 st. 1 tač. c, čl. 47 st. 1 tač. d",
+     "čl. 72 (period): čl. 72 st. 3 tač. a, čl. 72 st. 6",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 33 (period): čl. 33 st. 3, čl. 33 st. 4",
+     "čl. 48 (count): čl. 48 st. 2, čl. 48 st. 5",
+     "čl. 51 (period): čl. 51 st. 2",
+     "čl. 200 (period): čl. 200 st. 6, čl. 200 st. 11",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 36 (period): čl. 36 st. 2, čl. 36 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 219 (percent): čl. 219 st. 1, čl. 219 st. 2"
+    ],
+    "note": "Restated from MH-508 (whose threshold_grid entries for this act the searched entry above replaces): eligible triage groups of KM amounts or percentages with no schedule yet; MH-531 (item 1) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 37 (period): čl. 37 st. 1, čl. 37 st. 2",
+     "čl. 39 (period): čl. 39 st. 3, čl. 39 st. 4 tač. 3, čl. 39 st. 5",
+     "čl. 69 (count): čl. 69 st. 1, čl. 69 st. 2",
+     "čl. 75 (period): čl. 75 st. 1, čl. 75 st. 3",
+     "čl. 78 (count): čl. 78 st. 1",
+     "čl. 158 (period): čl. 158 st. 1, čl. 158 st. 2",
+     "čl. 160 (count): čl. 160 st. 1 tač. 1, čl. 160 st. 1 tač. 2, čl. 160 st. 1 tač. 3, čl. 160 st. 2",
+     "čl. 178 (period): čl. 178 st. 2, čl. 178 st. 3",
+     "čl. 192 (period): čl. 192 st. 2",
+     "čl. 264 (period): čl. 264 st. 1 tač. 22",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 20a (percent): čl. 20a st. 2, čl. 20a st. 3, čl. 20a st. 4"
+    ],
+    "note": "Restated from MH-508 (whose threshold_grid entries for this act the searched entry above replaces): eligible triage groups of KM amounts or percentages with no schedule yet; MH-531 (item 1) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 48 (period): čl. 48 st. 1, čl. 48 st. 2",
+     "čl. 53 (period): čl. 53 st. 1, čl. 53 st. 4",
+     "čl. 171 (age): čl. 171 st. 1",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 14 (age): čl. 14, čl. 14 st. 2",
+     "čl. 19 (period): čl. 19",
+     "čl. 37 (date): čl. 37 st. 1 tač. a, čl. 37 st. 4",
+     "čl. 77 (date): čl. 77",
+     "čl. 115 (period): čl. 115 st. 1, čl. 115 st. 2",
+     "čl. 177 (period): čl. 177",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 46 (period): čl. 46 tač. b, čl. 46 tač. d",
+     "čl. 102 (period): čl. 102 st. 1 tač. e, čl. 102 st. 1",
+     "čl. 125 (period): čl. 125 st. 3, čl. 125 st. 4 tač. b, čl. 125 st. 7",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 37 (count): čl. 37 st. 8, čl. 37 st. 9",
+     "čl. 57 (count): čl. 57 st. 2, čl. 57 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 10 (percent): čl. 10 st. 1, čl. 10 st. 2"
+    ],
+    "note": "Restated from MH-508 (whose threshold_grid entries for this act the searched entry above replaces): eligible triage groups of KM amounts or percentages with no schedule yet; MH-531 (item 1) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 11 (count): čl. 11 st. 5, čl. 11 st. 9",
+     "čl. 34 (period): čl. 34 st. 1, čl. 34 st. 4, čl. 34 st. 7",
+     "čl. 41 (period): čl. 41 st. 4 tač. a, čl. 41 st. 4 tač. b, čl. 41 st. 4 tač. d, čl. 41 st. 4 tač. e",
+     "čl. 53 (period): čl. 53 st. 2, čl. 53 st. 7",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-visokom-obrazovanju"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 140 (date): čl. 140 st. 1, čl. 140 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "čl. 20 (period): čl. 20 st. 1 tač. 2, čl. 20 st. 1 tač. 3",
+     "čl. 50 (period): čl. 50 tač. 1, čl. 50 tač. 2",
+     "čl. 73 (period): čl. 73 st. 1 tač. 1, čl. 73 st. 1 tač. 2, čl. 73 st. 1 tač. 3, čl. 73 st. 1 tač. 4",
+     "čl. 75 (count): čl. 75 st. 5, čl. 75 st. 6",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py VERSION 3, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates. run.py's evidence check takes them since MH-525 (COUNTED_UNITS, dates as days from a stated epoch), but no schedule is written for them yet; MH-531 (retrospective sweep, tool-backed techniques, item 2) writes them. Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-532",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not read in this issue (dead conditions are found by reading; the triage bound-order heuristic gave no lead in these acts at MH-508)."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-533",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not read in this issue (dead conditions are found by reading; the triage bound-order heuristic gave no lead in these acts at MH-508)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-532",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "No tool; not read in this issue."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-533",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "No tool; not read in this issue."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "provisions": [
+     "every definition of each act (31)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-radu corpus/fbih/zakon-o-radu corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "note": "The same 31 definitions and questions as at MH-508 (the acts are unchanged); its two questions on these acts (RS ZoR čl. 7 st. 3, RS ZPIO čl. 23) are answered in documentation/bulk/mh-508/REVIEW.md, none a defect. None of the definitions bears on a measure or feature of the four schedules ('prekovremeni rad' is defined by čl. 60 itself; penzijski staž is not the 'staž osiguranja' of čl. 23)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "provisions": [
+     "RS ZPIO čl. 85 st. 3 tač. a–g (pension service of 15 years and more)",
+     "USK PSiN OO čl. 40 st. 5 tač. a–c (every school)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zpio-85.json",
+     "BihLaw/Discovery/RsZpio85.lean",
+     "scripts/discovery/schedules/usk-pson-40.json",
+     "BihLaw/Discovery/UskPson40.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zor-61 fbih-zor-38 rs-zpio-85 usk-pson-40",
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508"
+    ],
+    "note": "checkGaps on each schedule's stated domain (the domain's quote in the schedule): none, proved for every value (text_complete). The other two schedules have no gap search (no_domain_why: their paragraphs only bound or protect, the rest rests on provisions with open terms)."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-532",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Gaps of the acts' express domains outside the two schedules' domains were not read in this issue."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-533",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Gaps of the acts' express domains outside the two schedules' domains were not read in this issue."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-532",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Dates and transitional provisions not screened in this issue."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-533",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Dates and transitional provisions not screened in this issue."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-531",
+    "provisions": [
+     "the composition leads of documentation/bulk/mh-508/outcomes.jsonl"
+    ],
+    "note": "Not screened in this issue; MH-531 (item 3) screens the composition leads."
+   }
+  ]
+ }
+}
