@@ -9,9 +9,11 @@ treaties precedence over entity laws was read for this note). Article numbers re
 
 Two facts frame every lead:
 
-- The treaty's entry into force is unknown (`meta.json`: čl. 44 st. 2 dates it from the exchange of ratification
-  instruments, and no official text read gives that date). Čl. 40 st. 1, 5, 6 and the windows "od 6. marta 1992. godine
-  do dana stupanja na snagu ovog sporazuma" of čl. 42 st. 1, 5 and čl. 43 st. 1 cannot be dated until it is found.
+- The treaty entered into force on 1 January 2004 (MH-445; `meta.json`, from the Serbian Ministry of Foreign Affairs and
+  the Federalni zavod PIO/MIO; čl. 44 st. 2 dates it from the exchange of ratification instruments, whose day is still in
+  no text read). That dates čl. 40 st. 1, 5, 6 and the windows "od 6. marta 1992. godine do dana stupanja na snagu ovog
+  sporazuma" of čl. 42 st. 1, 5 and čl. 43 st. 1 (`period_until` '2004-01-01'); whether 1 January 2004 itself is in the
+  window ('do dana') is a reading for the candidate.
 - The treaty binds "nosilac" / "nadležni nosilac" (čl. 1 st. 1 items 4 and 5): in RS the Fond za penzijsko i
   invalidsko osiguranje Republike Srpske, in FBiH the Federalni zavod za penzijsko/mirovinsko osiguranje (čl. 30).
 

@@ -1051,6 +1051,26 @@ Council's portal (downloads 18127 and 17285, typed copies posted by courts); act
 | rs | Zakon o vanparničnom postupku (National Assembly) | 36/09, 91/16, 16/23, 27/24 | Assembly ZIPs: 36/09 `Zakon_o_vanparnicnom_postupku_0.zip` (legacy .doc, paragraph and section numbers kept as Word list numbering), 91/16 `Zakon o izmj i dop Zakona o van postupku_la.zip` (.doc; 'lj'/'nj' typed with a Cyrillic 'ј'), 16/23 `Zak o izmj Zakona o vanparnicnom postupku_la.zip` (DOCX), 27/24 `lat_zakon_o_izmj_i_dop_zakona_o_vanparnicnom_postupku_la.zip` (.doc; zero-width non-joiners in 'd‌jeteta'). No gazette page found; the base text was compared with the Ministry of Justice of RS's Cyrillic PDF of the law as adopted (`vladars.net/sr-sp-cyrl/vlada/ministarstva/mpr/Documents/zakon o vanparnicnom postupku.pdf`, Wayback Machine capture of 23 May 2012, the same file through February 2024): the same token for token once its paragraph and section numbers were put back. The courts' typed copies on the judicial portal (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/18127`: 36/09; `…/17285`: with 91/16) are edited (not the text) but agree with the 91/16 edits as applied. The Assembly's pages date 16/23 and 27/24 three to seven days after the act lists (20. 2. 2023, 26. 3. 2024); the act lists' dates are taken | **Ingested** (270 articles, 74 edits; 704 norms, coverage complete) |
 | rs | Constitutional Court decisions on the law | — | Act lists name decisions by number only; a web search and the citations in 91/16, 16/23, 27/24 and the rulebook 6/26 name none | None found (not conclusive) |
 
+## Treaty dates (MH-445)
+
+The entry into force of the Sporazum između BiH i SR Jugoslavije o socijalnom osiguranju (Međunarodni ugovori 16/03,
+čl. 44 st. 2: the first day after the month in which the instruments of ratification were exchanged). BiH publishes no
+notice of it in Međunarodni ugovori (act lists 2001–2026, MH-438, MH-441). Searched on 2026-12-17; the date, 1 January
+2004, and the quotes are in the agreement's `meta.json` notes. The day of the exchange itself was found nowhere.
+
+| Body | Site | Access from the runner | Result |
+|---|---|---|---|
+| Ministry of Foreign Affairs of the Republic of Serbia | https://mfa.gov.rs (`/gradjani/usluge/sporazumi-o-socijalnom-osiguranju`, `/lat/…`, `/en/citizens/services/social-insurance-agreements`) | Yes | **The date**: per state, the agreement, its entry into force and the Serbian gazette (BiH: 1 January 2004; Službeni list SCG – Međunarodni ugovori 7/2003). A good first stop for any treaty Serbia is party to. |
+| Federalni zavod za penzijsko i invalidsko osiguranje (FBiH liaison body, čl. 30) | https://www.fzmiopio.ba (`/rad-u-inostranstvu/`) | Yes, with a full browser user agent (406 to a bare `Mozilla/5.0`); WordPress search API `/wp-json/wp/v2/search?search=…` | **The date** ('stupio na snagu 01.01.2004.godine'), with the entry into force of BiH's other social security agreements and their gazette numbers. |
+| Republički fond za penzijsko i invalidsko osiguranje (Serbia) | https://www.pio.rs (`/sr/medunarodni-ugovori`, `/medunarodni-ugovori/sporazumi/bih`, `/en/international-agreements`) | Yes | The agreement's text in Serbian, Cyrillic (`/sites/default/files/old/images/dokumenta/Sporazumi/bih.pdf`) and Latin (`/sites/default/files/Medjunarodni%20ugovori/ENG%202020/BiH-srp.pdf`, headed '"Službeni list SCG" - Međunarodni ugovori, broj 7/03'); no date. |
+| Zavod za socijalno osiguranje (Serbia; liaison body) | https://www.zso.gov.rs (`/doc/sporazumi/BiH/…`) | **No**: the TLS chain does not verify, and with verification off every page returns the eUprava error page | Not read; search engines list the administrative agreement and the 2010 amendment there. |
+| Republički fond za zdravstveno osiguranje (Serbia) | https://www.rfzo.rs | **No**: connection fails (http redirects to https, which fails) | Not read. |
+| Fond zdravstvenog osiguranja Republike Srpske | https://zdravstvo-srpske.org (`/propisi-i-dokumenti/dokumenti/medjunarodni-sporazumi/`) | Yes | The agreement's text in Serbian, Latin (`/wp-content/uploads/2025/12/YU-Sporazum.pdf`); no date. |
+| Fond za penzijsko i invalidsko osiguranje Republike Srpske | http://www.fondpiors.org (`/?page_id=91`, 'propisi'; https fails) | Yes, over http | The agreement's text as a Word file (`/wp-content/uploads/2025/08/sporazum-o-socijalnom-osiguranju-izmedju-bih-i-srj1.doc`, a CEKOS IN copy); no date. |
+| Ministry of Civil Affairs of BiH; Ministry of Foreign Affairs of BiH | https://www.mcp.gov.ba, https://www.mvp.gov.ba | **No**: connection fails (http and https) | Not read. |
+
+Not official, not used: a Radio Slobodna Evropa report on the 2010 amendment that web search results show giving the same date (not opened), paragraf.rs/.ba.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
