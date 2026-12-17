@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ingests the education laws of Županija Posavska (Posavski kanton; roadmap phase 5, MH-157) from Narodne novine
+"""Ingests the education laws of Županija Posavska (Posavski kanton; roadmap phase 5, MH-157, MH-528) from Narodne novine
 Županije Posavske.
 
   python3 scripts/corpus/zp_education.py [--only SLUG] [--dump]
@@ -11,7 +11,16 @@ The canton's laws on primary, secondary and higher education, each in its curren
   * Zakon o srednjem školstvu, 12/19 – prečišćeni tekst, with the amending laws 18/21, 11/22 and 7/24 applied
     (scripts/corpus/amendments/canton-posavski-zakon-o-srednjem-skolstvu.json);
   * Zakon o visokom obrazovanju, 1/10, with the amending law 4/11 applied
-    (scripts/corpus/amendments/canton-posavski-zakon-o-visokom-obrazovanju.json).
+    (scripts/corpus/amendments/canton-posavski-zakon-o-visokom-obrazovanju.json);
+
+and, since MH-528, its laws on preschool and adult education:
+
+  * Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj, 8/08, with the amending laws 10/16, 11/22 and 6/26
+    applied (scripts/corpus/amendments/canton-posavski-zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj.json);
+    8/08 is in the share only as a Word 97 file ('2000-2009/2008/Broj 8-08.doc'), read with doc_text.doc_paragraphs
+    (Word's list labels written out; doc_lines), its paragraphs numbered '(1)';
+  * Zakon o obrazovanju odraslih, 10/19, with the amending law 4/26 applied
+    (scripts/corpus/amendments/canton-posavski-zakon-o-obrazovanju-odraslih.json).
 
 Source: the whole issues of the gazette, posted by the Government of Županija Posavska: its site
 (www.zupanijaposavska.ba, menu "Vlada" → "Narodne Novine") links a Proton Drive share
@@ -86,6 +95,19 @@ ISSUES = {
              "sha256": "2c4aa1c0adaf48ddc9cb4b4fc10e1b8a619a8183ee969995c635d91cc4ea0a79", "translate": WRONG},
     "7/24": {"file": "nn-zp-2024-07.pdf", "folder": "2024", "name": "Narodne novine ŽP br. 7.pdf",
              "sha256": "5e4e9046a2394c6c43af703d74aef1db15cd2077da6a8a4ec46df02ee9cb1e37", "translate": None},
+    # MH-528: the preschool and adult education laws. 8/08 is in the share as a Word 97 file only.
+    "8/08": {"file": "nn-zp-2008-08.doc", "folder": "2000-2009/2008", "name": "Broj 8-08.doc",
+             "date": "2008-12-04", "masthead": "Godina 13 Broj 8 Orašje, 04. prosinca 2008. godine",
+             "sha256": "3beb02eda7528c1c341206446966ffba2e39b729970c9e32eceb5b256a41c88d", "translate": None},
+    "10/16": {"file": "nn-zp-2016-10.pdf", "folder": "2010-2019/2016", "name": "Narodne novine ŽP broj 10_.pdf",
+              "sha256": "744356a8cf78a408fff7fa29b145a91dc992bba92d4b3787dfd93d5f11355ca5", "translate": WRONG},
+    "10/19": {"file": "nn-zp-2019-10.pdf", "folder": "2010-2019/2019", "name": "Narodne novine ŽP broj 10_.pdf",
+              "date": "2019-10-11", "masthead": "Godina 24 Broj 10 Orašje, 11. listopad 2019. godine",
+              "sha256": "29f310d03c3c2c7587202c635622dab3163aba1bee064719ae3de6601c404c7c", "translate": WRONG},
+    "4/26": {"file": "nn-zp-2026-04.pdf", "folder": "2026", "name": "Narodne novine ŽP br. 4.pdf",
+             "sha256": "8f92bf0119faf3e9f21d819b8399dea4e8b521cfd991d268429efebe0f9415f7", "translate": None},
+    "6/26": {"file": "nn-zp-2026-06.pdf", "folder": "2026", "name": "Narodne novine ŽP br. 6.pdf",
+             "sha256": "da502253e0e0d45465dd1db33b2cbc0c187770b05a8b848e838ecd0c583d2abc", "translate": None},
 }
 
 # Lines never joined to their neighbours: article headings and article titles in parentheses on a line of their own.
@@ -166,6 +188,48 @@ ACTS = {
             {"respace": "(1 ) Status studenta", "new": "(1) Status studenta",
              "reason": "čl. 99: the paragraph number printed with a space before the parenthesis"},
         ],
+    },
+    # MH-528
+    "zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj": {
+        "title": "Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+        "issue": "8/08", "consolidated": False, "doc": True,
+        "start": "o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+        "line_paragraphs": False,
+        "amendments": [
+            {"number": "10/16", "published": "16. 12. 2016", "in_force": "24. 12. 2016",
+             "title": "Zakon o dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+             "start": "o dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj", "adopted": "16. 12. 2016",
+             "articles": "čl. 1 (čl. 66 st. 4 and 5 new), čl. 2 (entry into force, the eighth day)"},
+            {"number": "11/22", "published": "13. 7. 2022", "in_force": "21. 7. 2022",
+             "title": "Zakon o izmjeni Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+             "start": "o izmjeni Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj", "adopted": "12. 7. 2022",
+             "articles": "čl. 1 (čl. 67), čl. 2 (entry into force, the eighth day)"},
+            {"number": "6/26", "published": "16. 5. 2026", "in_force": "17. 5. 2026",
+             "title": "Zakon o izmjenama i dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+             "start": "o izmjenama i dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+             "adopted": "22. 4. 2026",
+             "articles": "čl. 1-20 (čl. 1, 1a new, 2, 4, 5, 8, 10, 15, terms in čl. 16, 17, 20, 21, 23, 26, 44, 60, 76, "
+                         "78, 90; čl. 21, 27, 28, 29, 32, 37, 39, 'Upravni odbor' in čl. 44, 48-50, 55, 57, 61-64, "
+                         "66, 68-71; čl. 44, 48, 52, 62), čl. 21 (the Ministry to prepare a consolidated text within a "
+                         "year; not an amendment of the act's text), čl. 22 (entry into force, the day after "
+                         "publication)"},
+        ],
+        "expected": 97,
+        "splits": [],
+    },
+    "zakon-o-obrazovanju-odraslih": {
+        "title": "Zakon o obrazovanju odraslih",
+        "issue": "10/19", "consolidated": False,
+        "start": "ZAKON", "skip": ["O OBRAZOVANJU ODRASLIH"],
+        "line_paragraphs": False, "unpunctuated": True,
+        "amendments": [
+            {"number": "4/26", "published": "31. 3. 2026", "in_force": "1. 4. 2026",
+             "title": "Zakon o izmjenama i dopunama Zakona o obrazovanju odraslih",
+             "start": "o izmjenama i dopunama Zakona o obrazovanju odraslih", "adopted": "18. 3. 2026",
+             "articles": "čl. 1-6 (čl. 2 tač. s, 7, 8, 9, 11, 30), čl. 7 (entry into force, the day after publication)"},
+        ],
+        "expected": 59,
+        "splits": [],
     },
 }
 
@@ -313,10 +377,23 @@ def amending_text(raw: bytes, amendment: dict) -> str:
     return " ".join(" ".join(lines[start:end]).split())
 
 
+def doc_lines(raw: bytes, start: str) -> list[str]:
+    """The act's paragraphs in a Word 97 issue (8/08), from its title to the signature block: one line per paragraph
+    of the document, Word's automatic list labels ("a)") written out (doc_text.doc_paragraphs), empty ones dropped."""
+    import doc_text
+    pairs = [(label, re.sub(r"\s+", " ", text).strip()) for label, text in doc_text.doc_paragraphs(raw, pairs=True)]
+    i = next(k for k in range(len(pairs) - 1) if pairs[k][1] == "ZAKON" and pairs[k + 1][1] == start)
+    end = next(k for k in range(i, len(pairs)) if pairs[k][1] == SIGNATURE)
+    return [(label + " " + text if label else text) for label, text in pairs[i + 2:end] if text]
+
+
 def act_lines(slug: str) -> tuple[list[str], dict]:
     act = ACTS[slug]
     folder = ROOT / "corpus" / JURISDICTION / slug
     issue = ISSUES[act["issue"]]
+    if act.get("doc"):
+        lines = apply_splits(doc_lines(read_issue(folder, act["issue"]), act["start"]), act["splits"])
+        return lines, {"hyphens": [], "counts": {}, "dotted": []}
     lines, hyphens, counts = paragraph_lines(read_issue(folder, act["issue"]), issue["translate"],
                                              act.get("unpunctuated", False))
     lines = cut(lines, act["start"], act["skip"])
@@ -370,6 +447,7 @@ def build(slug: str, dump: bool) -> int:
                          for n in [act["issue"]] + [a["number"] for a in act["amendments"]]},
         "notes": NOTES[slug] + [
             SOURCE_NOTE,
+            DOC_NOTE if act.get("doc") else
             "Text as extracted (scripts/corpus/zp_education.py): the issue's text layer; lines joined into paragraphs "
             "where a line reaches its column's right edge (the columns are justified, so a line that stops short ends "
             "its paragraph); running headers and page numbers dropped; the enacting clause above the title and the "
@@ -393,7 +471,7 @@ def build(slug: str, dump: bool) -> int:
             "amending article it carries out; every word an edit inserts is checked against the amending law's text): "
             + "; ".join(f"{a['number']} {a['title']} (adopted {a['adopted']}, published {a['published']}, in force "
                         f"{a['in_force']}): {a['articles']}" for a in act["amendments"]) + ".",
-        ] + ([AMENDMENT_CHECK] if act["amendments"] is not None else []) + (
+        ] + ([AMENDMENT_CHECKS.get(slug, AMENDMENT_CHECK)] if act["amendments"] is not None else []) + (
             ["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     folder.mkdir(parents=True, exist_ok=True)
@@ -428,7 +506,61 @@ AMENDMENT_CHECK = (
     "numbers used here. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH "
     "were not searched.")
 
+DOC_NOTE = (
+    "Text as extracted (scripts/corpus/zp_education.py): issue 8/08 is in the share only as a Word 97 file ('Broj "
+    "8-08.doc'), read with scripts/corpus/doc_text.py (doc_paragraphs): one line per paragraph of the document, the "
+    "list labels 'a)', 'b)', … being Word's automatic numbering written out from the document's list tables, not "
+    "characters of the text; paragraphs numbered '(1)' split as printed, a paragraph of the document that is neither "
+    "numbered nor a list item joined to the paragraph above (čl. 28 st. 3, broken after 'imaju'); the enacting clause "
+    "above the title and the signature block below the last article left out. Where the document numbers as list "
+    "items lines that continue the item above (čl. 20 st. 2: 'a) elaborat … na koji je' / 'b) prethodnu suglasnost "
+    "dalo nadležno općinsko vijeće,' and 'f) … za trajno obavljanje' / 'g) predškolskog odgoja …'), the labels are kept "
+    "as the document numbers them.")
+AMENDMENT_CHECKS = {
+    "zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj": (
+        "Amendment check (2026-12-17, MH-528): the chronological registers of the acts published in Narodne novine "
+        "Županije Posavske in the share for 2008, 2009, 2010, 2015 and 2018 to 2025 and, for the years without one "
+        "(2011 to 2014, 2016, 2017, 2026), the text of every issue of Narodne novine of those years (1/26 to 14/26, the "
+        "last in the share on 2026-12-17) were searched for 'predškolsk' and amending laws: they list the amending laws "
+        "10/16, 11/22 and 6/26 only, and no consolidated text (6/26 čl. 21 charges the Ministry with preparing one within "
+        "a year; none was published by 14/26). Bylaws cite the act as '8/08' (4/11, 5/16) and '8/08 i 10/16' (7/17, "
+        "10/17). The Government's work programme for 2026 (2/26) listed the amending law as planned. Decisions of the "
+        "Constitutional Court of the Federation published only in Službene novine FBiH were not searched; its judgment "
+        "of 29. 1. 2026 printed in 4/26 (the term 'županija' in the canton's Zakon o poljoprivrednom zemljištu and in "
+        "all acts of authorities in the Federation is not in conformity with the FBiH Constitution) changes no word of "
+        "this act, whose text is kept as published."),
+    "zakon-o-obrazovanju-odraslih": (
+        "Amendment check (2026-12-17, MH-528): the chronological register for 2019 lists the act as published in 10/19 "
+        "(page 589); the registers for 2020 to 2025 and the text of every issue of Narodne novine of 2026 (1/26 to 14/26, "
+        "the last in the share on 2026-12-17) were searched for 'odraslih' and amending laws: the only amending law is "
+        "4/26, and there is no consolidated text. Bylaws of 2026 cite the act as '10/19' (7/26); the Government's work "
+        "programme for 2026 (2/26) listed the amending law as planned. Decisions of the Constitutional Court of the "
+        "Federation published only in Službene novine FBiH were not searched; its judgment of 29. 1. 2026 printed in 4/26 "
+        "on the term 'županija' changes no word of this act, whose text is kept as published."),
+}
+
 NOTES: dict[str, list[str]] = {
+    "zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj": [
+        "The original act (Narodne novine Županije Posavske 8/08, 4 December 2008; adopted by the Assembly on "
+        "4. 12. 2008; in force on the eighth day after publication, čl. 97) with the amending laws 10/16, 11/22 and 6/26 "
+        "applied by hand (MH-528). No consolidated text was found.",
+        "6/26 čl. 8 lists 'članci: … 26. (1) b)' for 'općinska služba'; čl. 26 st. 1 has no items, and the words are in "
+        "st. 2 tač. b ('rješenje nadležne općinske službe'), where the edit is applied. Its replacements 'u odgovarajućem "
+        "broju i padežu' are written in the case of the words replaced ('općinskoj službi' → 'Općinskoj/Gradskoj "
+        "službi'). 6/26 čl. 16 replaces 'Upravni odbor' by 'Upravno vijeće' 'u odgovarajućem padežu' in the articles it "
+        "lists, their titles in parentheses included (čl. 61 '(Upravni odbor)', čl. 62 to 64).",
+        "6/26 čl. 11 st. 2 prints the new čl. 28 st. 3 with its list labels out of step with the items ('a) temelj za razvoj "
+        "rane pismenosti (jezično-komunikacijska kompetencija na materinskome' / 'b) jeziku)', and 'h) …' / 'i) "
+        "(samoinicijativa i poduzetnička kompetencija)'): kept as printed, so the paragraph lists a) to l) for nine "
+        "competences.",
+    ],
+    "zakon-o-obrazovanju-odraslih": [
+        "The original act (Narodne novine Županije Posavske 10/19, 11 October 2019; adopted by the Assembly on "
+        "2. 10. 2019; in force on the eighth day after publication, čl. 59) with the amending law 4/26 applied by hand "
+        "(MH-528). No consolidated text was found.",
+        "4/26 čl. 6 st. 3 prints the new čl. 30 st. 5 without its number and without a full stop ('… u srednjoj školi "
+        "“.'): it takes the number (4) of the renumbering in st. 4 of that article, and its words are kept as printed.",
+    ],
     "zakon-o-osnovnom-skolstvu": [
         "The official consolidated text ('Prečišćeni tekst', established by the Assembly's Odbor za Ustav, Poslovnik i "
         "zakonodavstvo on 13. 11. 2019; Narodne novine Županije Posavske 12/19, 15 November 2019), consolidating 3/04, "

@@ -1484,7 +1484,8 @@ since MH-157, as the 2011 folder stores 'Ž' decomposed). Searched on 2026-12-17
 | Zakon o osnovnom školstvu | Narodne novine Županije Posavske 12/19 – prečišćeni tekst (of 3/04, 4/04, 8/08, 7/12, 10/13, 10/16), 18/21, 11/22, 14/22, 7/23, 7/24 | **Ingested**, the five amending laws applied |
 | Zakon o srednjem školstvu | 12/19 – prečišćeni tekst (of 3/04, 4/04, 3/08, 8/08, 4/11, 7/12, 10/13, 10/16), 18/21, 11/22, 7/24 | **Ingested**, the three amending laws applied |
 | Zakon o visokom obrazovanju | 1/10, 4/11 | **Ingested**, 4/11 applied |
-| Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj (amended 2022), Zakon o obrazovanju odraslih (2019) | Narodne novine Županije Posavske (the 2019 and 2022 registers) | Not ingested: outside this issue (primary, secondary and higher education); filed as a follow-up |
+| Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj | 8/08 (Word file '2000-2009/2008/Broj 8-08.doc'), 10/16, 11/22, 6/26 | **Ingested** (MH-528), the three amending laws applied; 6/26 (16. 5. 2026) was found by searching the 2026 issues |
+| Zakon o obrazovanju odraslih | 10/19 (not 11/19 or 12/19: the 2019 register gives issue 10, page 589), 4/26 | **Ingested** (MH-528), 4/26 applied |
 
 How the current versions were found: the yearly chronological registers in the share (2010, 2015, 2018–2025) and, for
 the years without one (2011–2014, 2016, 2017, 2026), the text of every issue of Narodne novine of the year, searched for
