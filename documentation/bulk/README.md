@@ -142,3 +142,20 @@ split by domain). The ordinary reading of acts an earlier domain stage searched 
 is not recorded per provision, so `semantic` stays pending there and is reopened only where a lead points to it.
 Unlike the ledger, the retro outputs are not checked in CI: they describe the ledger and findings at their last build.
 A session that continues the sweep runs `retro.py build` before and after its record.
+
+**MH-531 (continuation 1, the KM and percent groups).** All 74 eligible triage groups of KM amounts and percentages
+were read in full and dispositioned (`documentation/screening/mh-531.json`, `retro/dispositions.json`). Most percentage
+groups are not grid material: a share of another quantity (a ratio of two amounts or counts), a computed outcome (a fee
+as a range of rates, an allowance as a share of a salary), a single rule with nothing to set against it, or two rules
+that answer different questions; each is recorded `unsupported` with its reason, never as "no defect". Three became
+schedules: `pppnip-24` (state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24: a gap at a
+principal debt of exactly 30.000 KM, BIH-0421), `zkonc-rs-30j` (RS Zakon o koncesijama čl. 30j: no overlap, no gap) and
+`odvi-fbih-9` (FBiH Odluka o velikim izloženostima čl. 9 with čl. 14 as an exception: one raw collision, settled). With
+MH-525 merged, three counted-unit schedules followed: `fpio-140` (FBiH ZPIO čl. 140, a date measure: BIH-0192 found
+again as positive control), `usk-pson-41` and `usk-pspo-12` (USK pedagogical standards: incumbents with 'preko 25' and
+'manje od 25' years of experience leave exactly 25 years without an outcome; BIH-0422, BIH-0423). Two RS and state groups
+a schedule could take need run.py words first (RS Zakon o bankama čl. 111: 'Zabranjeno je … koje prelazi', 'ne smije
+preći'; PDV pravilnik čl. 94: amounts written 'konvertibilnih maraka'); they, the remaining counted-unit groups and the
+category and composition leads went to MH-538. `run.py` now reads whole KM amounts without decimals ('preko 30.000 KM')
+and Roman article numbers (`čl. XII`). The 17 findings these groups and schedules touch were reread
+(`findings_reviewed`): none changed.

@@ -8,6 +8,8 @@ reading of the leads is in `REVIEW.md`; the batch's own report (tools, leads) is
 
 Corpus at `2946c1249352`: 259 acts, 229 extracted (in the sweep), 30 not extracted (owned by their extraction issue or a recorded reason, below).
 
+Changed since the snapshot (ledger entries stale, act open again): 1: `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama`
+
 | Act not extracted | Owner | Reason |
 |---|---|---|
 | `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine` | MH-75 | Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments) |
@@ -47,31 +49,31 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 
 | Technique | clean | limited/unsupported | open, owned | open, dispositioned | open, unowned |
 |---|---:|---:|---:|---:|---:|
-| semantic | 2 | 0 | 85 | 142 | 0 |
+| semantic | 1 | 0 | 85 | 143 | 0 |
 | finite_case | 0 | 0 | 229 | 0 | 0 |
 | threshold_grid | 1 | 0 | 228 | 0 | 0 |
 | dead_rule | 1 | 0 | 228 | 0 | 0 |
 | impossible_duty | 1 | 0 | 228 | 0 | 0 |
-| definition_defect | 229 | 0 | 0 | 0 | 0 |
+| definition_defect | 228 | 0 | 1 | 0 | 0 |
 | gap | 0 | 0 | 229 | 0 | 0 |
 | temporal_scope | 0 | 0 | 229 | 0 | 0 |
 | joint_compliance | 5 | 0 | 224 | 0 | 0 |
-| amendment_regression | 130 | 99 | 0 | 0 | 0 |
+| amendment_regression | 130 | 98 | 1 | 0 | 0 |
 
 Owners of the open work (`retro/dispositions.json`):
 
-- **MH-531**: threshold_grid, finite_case, joint_compliance (every domain): bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings
+- **MH-538**: threshold_grid, finite_case, joint_compliance (every domain): bulk continuation 4 (the rest of MH-531): counted-unit schedules (MH-525 merged), the RS Zakon o bankama čl. 111 and PDV pravilnik čl. 94 schedules (run.py words first), the 959 category and 261 composition leads, and the threshold rechecks of the findings those touch; MH-531 did the 74 KM and percent groups (documentation/screening/mh-531.json)
 - **MH-532**: semantic, dead_rule, impossible_duty, gap, temporal_scope (procurement, labour, administrative-procedure, taxes, banking, pensions, health): bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains
 - **MH-533**: semantic, dead_rule, impossible_duty, gap, temporal_scope (education, property, internal-affairs, spatial-planning, constitutions, elections, other): bulk continuation 3: the reading techniques, and the temporal rechecks of existing findings, for these domains
 - **MH-238**: amendment_regression (every domain): maintenance (scripts/maintenance/delta.py): amendment lint of acts amendment.py could not take here or that change later
-- **MH-531**: definition_defect (every domain): definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch
+- **MH-538**: definition_defect (every domain): definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch
 - `semantic` on acts an earlier domain stage searched (they have findings): not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead
 - Earlier records that deferred work to MH-509: MH-494 (finite_case); MH-500 (finite_case); MH-506 (gap, joint_compliance, temporal_scope); MH-508 (dead_rule, finite_case, gap, impossible_duty, joint_compliance, semantic, temporal_scope, threshold_grid); MH-520 (dead_rule, gap, impossible_duty, semantic). taken over by MH-531 (finite_case, threshold_grid, joint_compliance) and MH-532/MH-533 (the reading techniques) by domain
 
 ## What the tools did
 
 - `definition_defect`: `definitions.py` over 229 acts, 1725 definitions, 59 questions, every question read (`REVIEW.md`).
-- `threshold_grid`, `finite_case`: 13 discovery schedules in scope, their input keys unchanged since their last fresh search (not searched again: `run.py --resume`); 210 eligible triage groups without a schedule (210 KM or percent, 0 counted units).
+- `threshold_grid`, `finite_case`: 19 discovery schedules in scope, their input keys unchanged since their last fresh search (not searched again: `run.py --resume`); 205 eligible triage groups without a schedule (205 KM or percent, 0 counted units).
 - `amendment_regression`: `amendment.py` over 129 acts the ledger listed pending: linted 30, stopped 99 (`steps/amendment.jsonl`).
 
 Unsupported or blocked reasons: an edit (delete_paragraph) does not record the text it replaced: 13; an edit (delete_title) does not record the text it replaced: 1; an edit (repeal) does not record the text it replaced: 1; an edit (replace_article) does not record the text it replaced: 26; an edit (replace_paragraph) does not record the text it replaced: 35; an edit (set_title) does not record the text it replaced: 1; an edit deletes text without recording where it stood: 12; undoing an edit does not meet the text it expects (a paragraph number or a phrase moved or repeated): 10
@@ -80,18 +82,35 @@ Linted acts with defects only after the amendment: 0. Mechanical errors are neve
 
 ## Existing findings rechecked
 
-420 findings screened (candidate 100, certified 123, rejected 197). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 71, joint_compliance 29, temporal_scope 196, threshold_grid 46 (`retro/findings-screen.jsonl`).
+423 findings screened (candidate 103, certified 123, rejected 197). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 73, joint_compliance 29, temporal_scope 197, threshold_grid 48 (`retro/findings-screen.jsonl`).
 
-Reread this far: 0.
+Reread this far: 17.
 
 | Finding | Status | Checks | Result |
 |---|---|---|---|
+| BIH-0081 | rejected | threshold_grid | unchanged: Pravilnik o postupku direktnog sporazuma čl. 2: two permissions, which never clash (unsupported); the rulebook ceased to apply under ZJN 59/22 čl. 58 tač. b, the rejection's reason, which the grid does not touch |
+| BIH-0074 | certified | threshold_grid | unchanged: ZJN čl. 61 is the schedule zjn-61 (MH-394), searched fresh by MH-508; the finding is the law against the Pravilnik o formi garancije, which a one-act grid does not search |
+| BIH-0086 | rejected | threshold_grid | unchanged: ZJN čl. 75 st. 5–6: the increase against a share of the original value in a condition (unsupported); the lex specialis reading of st. 12 against čl. 32 st. 2 stands |
+| BIH-0089 | rejected | threshold_grid | unchanged: ZJN čl. 75 st. 5 tač. c and st. 6: unsupported (a share of another measure in a condition); reread: st. 6 names st. 5 ('Izmjena ugovora u smislu stava (5)'), the express exception of the rejection |
+| BIH-0108 | certified | threshold_grid | unchanged: Odluka o velikim izloženostima čl. 3 st. 10 tač. d: a ceiling the bank sets, one rule (unsupported); the finding (čl. 3 st. 8–9 against ZoB čl. 2 tač. u) is a definition question no grid touches |
+| BIH-0109 | certified | threshold_grid | unchanged: Odluka o velikim izloženostima čl. 11 Table 1: a ratio measure (the excess as a share of osnovni kapital), unsupported; reread: st. 3 allocates the items progressively ('prema rastućem redoslijedu'), so the table's shared endpoints are no second defect; st. 2 against st. 3 stands |
+| BIH-0110 | rejected | threshold_grid | unchanged: Odluka o upravljanju kreditnim rizikom čl. 21 st. 7–8: ratios and a computed value (unsupported); the rejection (čl. 19 against čl. 21 st. 1, minimum requirements) is unaffected |
+| BIH-0132 | rejected | threshold_grid | unchanged: Odluka o licima u posebnom odnosu čl. 3 tač. d and h: one duty with KM thresholds and two share ceilings (unsupported); the rejection concerns tač. g (a time ban) |
+| BIH-0140 | rejected | threshold_grid | unchanged: ZoB FBiH čl. 90 is the schedule zbanke-fbih-90 (MH-394), searched fresh by MH-508; the rejection (the decision's čl. 16 st. 3 grants no permission) is a law-versus-bylaw reading the grid does not search |
+| BIH-0049 | certified | threshold_grid | unchanged: ZRI BiH čl. 48 st. 2 and st. 4 tač. a: computed outcomes (0,5 % per year of service, capped at 20 %), which no schedule takes (recorded unsupported); the two paragraphs still fix the uplift twice |
+| BIH-0050 | certified | threshold_grid | unchanged: FBiH ZoR čl. 20a st. 2–4: the same 'više od 50% ukupnog kapitala' in all three paragraphs (a ratio, unsupported); the finding turns on the Uredba's exceptions, which no grid touches |
+| BIH-0072 | certified | threshold_grid | unchanged: Uputstvo čl. 17 st. 7: the price against shares of other prices (unsupported); the finding (st. 7–8 against ZJN čl. 66) is unaffected |
+| BIH-0107 | certified | threshold_grid | unchanged: new schedule odvi-fbih-9 (Odluka o velikim izloženostima čl. 9 st. 1, 3 with čl. 14 as an exception): one raw collision, st. 1 against st. 3, settled; the finding is the law's čl. 90 against the decision's čl. 14 and čl. 9 st. 4, a law-versus-bylaw question the grid does not search |
+| BIH-0133 | rejected | threshold_grid | unchanged: ZoB FBiH čl. 35 st. 4–5: ratios and two different duties (unsupported); the rejection turns on the notice periods (15 and 7 days), compatible duties |
+| BIH-0183 | certified | threshold_grid | unchanged: RS ZOZO čl. 40 st. 6: one range on the proposal fee (unsupported: a floor and a ceiling); the finding concerns who may propose a medicine (st. 1–3) |
+| BIH-0192 | certified | threshold_grid | confirmed: new counted-unit schedule fpio-140 (FBiH ZPIO čl. 140 st. 2–3, a date measure): the raw collision at 31.07.1998 found again, genuine (positive control); certified reading confirmed |
+| BIH-0285 | candidate | threshold_grid | unchanged: new counted-unit schedule usk-pson-41 (the bylaw's čl. 41 st. 4): a gap at exactly 25 years; for secretaries the law's čl. 167 st. 4 gives the outcome, so the finding's conflict for more than 25 and less than 30 years stands; the bookkeeper's gap is BIH-0422 |
 
 ## Results
 
-- new candidates: BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor'); BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534
-- duplicates: discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)
-- confirmations: definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading
+- new candidates: BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor'); BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534; BIH-0421 (gap, state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: a principal debt of exactly 30.000 KM, no competent unit; MH-531, schedule pppnip-24); BIH-0422 (gap, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d–e: an incumbent bookkeeper with exactly 25 years; MH-531, schedule usk-pson-41); BIH-0423 (gap, USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8: an incumbent secretary or bookkeeper with exactly 25 years; MH-531, schedule usk-pspo-12); gaps have no proof predicate and stay candidates, so no certify issue
+- duplicates: discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged); threshold_grid (MH-531): BIH-0192 found again by fpio-140 (positive control)
+- confirmations: definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading; threshold_grid (MH-531): the 15 findings the KM and percent groups touch reread against the groups (findings_reviewed): none changed; odvi-fbih-9's only raw collision is settled
 - changed or rejected: none
 
 ## Throughput
@@ -100,9 +119,10 @@ Reread this far: 0.
 - definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over
 - amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)
 - retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)
+- MH-531: the 74 KM and percent groups (43 acts with the counted-unit ones, 158 provisions of the groups) read and dispositioned, six schedules written and searched (three KM or share, three counted units), 17 findings reread, in about 2 hours of session time (about 20 acts and 80 group provisions per hour); a fresh Lean search of a new schedule takes 1–2 s once the library is built (lake build about 3 min on the shared host)
 
 ## Checkpoint
 
 `retro/progress.json` holds, per snapshot act and technique, the ledger status and the owner of what is open. A continuation session writes its record, rebuilds the ledger and runs `retro.py build`; nothing else is kept by hand but `retro/dispositions.json`.
 
-Totals (pairs): clean 381, closed_not_clean 103, open_dispositioned 245, open_owned 1861
+Totals (pairs): clean 379, closed_not_clean 102, open_dispositioned 246, open_owned 1863

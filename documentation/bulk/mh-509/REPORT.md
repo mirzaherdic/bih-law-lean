@@ -12,9 +12,9 @@ resolution (`steps/select.json`); `check` warns when an act has changed since.
 | Step | Seconds |
 |---|---:|
 | select | 0.1 |
-| triage | 59.2 |
+| triage | 60.4 |
 | discovery | 0.3 |
-| definitions | 8.3 |
+| definitions | 7.9 |
 | joint | 0.0 |
 
 ## Coverage by technique
@@ -23,14 +23,14 @@ Acts: 229 (229 with extracted norms).
 
 | Technique | Done by the batch | Left |
 |---|---|---|
-| threshold_grid | 13 schedules searched (fresh Lean search) | 210 eligible groups without a schedule (210 a schedule can take now, 0 whose units run.py does not take yet); 35 provisions unsupported; 0 over budget |
-| finite_case | 9 schedules with features | 959 category leads (reading or a schedule) |
+| threshold_grid | 19 schedules searched (fresh Lean search) | 205 eligible groups without a schedule (205 a schedule can take now, 0 whose units run.py does not take yet); 50 provisions unsupported; 0 over budget |
+| finite_case | 12 schedules with features | 956 category leads (reading or a schedule) |
 | definition_defect | definitions.py over 229 acts: 1725 definitions | 59 questions to read |
 | joint_compliance | 5 pilot results | 261 composition leads (experimental; by hand) |
 | dead_rule | 0 bound-order leads | the reading |
 | semantic, impossible_duty, gap, temporal_scope | nothing (no tool) | the reading |
 
-Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 pkopip-18-2 pkopip-18-3 rs-zor-61 rs-zpio-85 usk-pson-40 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93`.
+Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j`.
 
 ## Acts
 
@@ -56,8 +56,8 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine | health | 0 | 0 | 0 | 0 (0) | — | 0 |
 | canton-posavski/zakon-o-zdravstvenoj-zastiti | health | 0 | 0 | 0 | 6 (0) | — | 0 |
 | canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo | spatial-planning | 0 | 0 | 4 | 64 (1) | — | 1 |
-| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | education | 1 | 0 | 5 | 11 (0) | — | 1 |
-| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje | education | 0 | 0 | 4 | 2 (0) | — | 0 |
+| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | education | 2 | 2 | 4 | 11 (0) | — | 1 |
+| canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje | education | 1 | 0 | 4 | 2 (0) | — | 0 |
 | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje | education | 0 | 0 | 2 | 2 (0) | — | 0 |
 | canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice | health | 0 | 0 | 0 | 0 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti | education | 0 | 0 | 2 | 6 (0) | — | 0 |
@@ -82,7 +82,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti | banking | 0 | 0 | 5 | 3 (0) | — | 0 |
 | fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke | banking | 0 | 0 | 1 | 0 (0) | — | 0 |
 | fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava | health | 0 | 0 | 1 | 1 (0) | — | 0 |
-| fbih/odluka-o-velikim-izlozenostima | banking | 0 | 0 | 4 | 14 (0) | — | 0 |
+| fbih/odluka-o-velikim-izlozenostima | banking | 1 | 7 | 3 | 14 (0) | — | 1 |
 | fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama | health | 0 | 0 | 2 | 17 (0) | — | 0 |
 | fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine | taxes | 0 | 0 | 0 | 1 (0) | — | 0 |
 | fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine | taxes | 0 | 0 | 0 | 0 (0) | — | 0 |
@@ -104,7 +104,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine | other | 0 | 0 | 1 | 2 (0) | — | 0 |
 | fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine | property | 0 | 0 | 0 | 5 (0) | — | 0 |
 | fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine | other | 0 | 0 | 1 | 1 (0) | — | 0 |
-| fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | pensions | 0 | 0 | 4 | 18 (2) | — | 2 |
+| fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | pensions | 1 | 2 | 3 | 18 (2) | — | 3 |
 | fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine | property | 0 | 0 | 0 | 4 (0) | — | 0 |
 | fbih/zakon-o-radu | labour | 1 | 3 | 4 | 4 (0) | — | 1 |
 | fbih/zakon-o-stvarnim-pravima | property | 0 | 0 | 0 | 7 (1) | — | 1 |
@@ -190,7 +190,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | rs/ustav-republike-srpske | constitutions | 0 | 0 | 0 | 0 (0) | MH-364 | 0 |
 | rs/zakon-o-agenciji-za-bankarstvo-republike-srpske | banking | 0 | 0 | 0 | 6 (0) | — | 0 |
 | rs/zakon-o-bankama-republike-srpske | banking | 0 | 0 | 4 | 53 (1) | — | 1 |
-| rs/zakon-o-koncesijama | procurement | 0 | 0 | 10 | 10 (0) | — | 0 |
+| rs/zakon-o-koncesijama | procurement | 1 | 2 | 9 | 10 (0) | — | 0 |
 | rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata | property | 0 | 0 | 0 | 2 (0) | — | 0 |
 | rs/zakon-o-nasljedjivanju | property | 0 | 0 | 0 | 3 (0) | — | 0 |
 | rs/zakon-o-obaveznom-zdravstvenom-osiguranju | health | 0 | 0 | 5 | 7 (1) | — | 1 |
@@ -238,7 +238,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | state/pravilnik-o-pracenju-postupaka-javnih-nabavki | procurement | 0 | 0 | 0 | 1 (0) | — | 0 |
 | state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini | taxes | 0 | 0 | 5 | 13 (0) | — | 0 |
 | state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost | taxes | 0 | 0 | 6 | 14 (0) | — | 0 |
-| state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza | taxes | 0 | 0 | 1 | 6 (0) | — | 0 |
+| state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza | taxes | 1 | 2 | 0 | 6 (0) | — | 0 |
 | state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa | procurement | 0 | 0 | 0 | 0 (0) | — | 0 |
 | state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti | banking | 0 | 0 | 1 | 4 (0) | — | 0 |
 | state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza | taxes | 0 | 0 | 1 | 4 (0) | — | 0 |
@@ -271,11 +271,16 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | Schedule | Act | Provisions | Overlaps (text) | Raw collisions |
 |---|---|---|---|---:|
 | `fbih-zor-38` | fbih/zakon-o-radu | čl. 38 st. 3, čl. 38 st. 4 | found | 1 |
+| `fpio-140` | fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 140 st. 2, čl. 140 st. 3 | found | 1 |
+| `odvi-fbih-9` | fbih/odluka-o-velikim-izlozenostima | čl. 9 st. 1, čl. 9 st. 3 | found | 1 |
 | `pkopip-18-2` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 2 tač. a, čl. 18 st. 2 tač. b, čl. 18 st. 2 tač. c, čl. 18 st. 2 tač. d, čl. 18 st. 2 tač. e, čl. 18 st. 2 tač. f, čl. 18 st. 2 tač. g, čl. 18 st. 2 tač. h | none | 0 |
 | `pkopip-18-3` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 3 tač. a, čl. 18 st. 3 tač. b, čl. 18 st. 3 tač. c | none | 0 |
+| `pppnip-24` | state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza | čl. 24 st. 1 tač. a, čl. 24 st. 1 tač. b | none | 0 |
 | `rs-zor-61` | rs/zakon-o-radu | čl. 61 st. 2, čl. 61 st. 3 | none | 0 |
 | `rs-zpio-85` | rs/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 85 st. 3 tač. a, čl. 85 st. 3 tač. b, čl. 85 st. 3 tač. v, čl. 85 st. 3 tač. g | none | 0 |
 | `usk-pson-40` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 40 st. 5 tač. a, čl. 40 st. 5 tač. b, čl. 40 st. 5 tač. c | found | 1 |
+| `usk-pson-41` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 41 st. 4 tač. a, čl. 41 st. 4 tač. b, čl. 41 st. 4 tač. d, čl. 41 st. 4 tač. e | none | 0 |
+| `usk-pspo-12` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje | čl. XII st. 4, čl. XII st. 5, čl. XII st. 7, čl. XII st. 8 | none | 0 |
 | `zbanke-fbih-90` | fbih/zakon-o-bankama | čl. 90 st. 1, čl. 90 st. 2, čl. 90 st. 3 | found | 1 |
 | `zbanke-fbih-94` | fbih/zakon-o-bankama | čl. 94 st. 4 clause 1, čl. 94 st. 4 clause 2, čl. 94 st. 5 clause 1, čl. 94 st. 5 clause 2, čl. 94 st. 6 | none | 0 |
 | `zjn-108` | state/zakon-o-javnim-nabavkama | čl. 108 st. 1 tač. a, čl. 108 st. 1 tač. b, čl. 108 st. 1 tač. c, čl. 108 st. 1 tač. d, čl. 108 st. 1 tač. e, čl. 108 st. 1 tač. f, čl. 108 st. 1 tač. g, čl. 108 st. 5 | found | 1 |
@@ -283,10 +288,11 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | `zjn-61` | state/zakon-o-javnim-nabavkama | čl. 61 st. 2 sentence 1, čl. 61 st. 2 sentence 2, čl. 61 st. 3 sentence 1, čl. 61 st. 4 sentence 1, čl. 61 st. 4 sentence 2 | found | 2 |
 | `zjn-87` | state/zakon-o-javnim-nabavkama | čl. 87 st. 2, čl. 87 st. 3 | found | 1 |
 | `zjn-93` | state/zakon-o-javnim-nabavkama | čl. 93 st. 7, čl. 93 st. 8 | none | 0 |
+| `zkonc-rs-30j` | rs/zakon-o-koncesijama | čl. 30j st. 2 tač. a, čl. 30j st. 2 tač. b | none | 0 |
 
 ## Leads (`candidates.json`)
 
-duplicate: 4, related: 4, review: 55, settled: 4
+duplicate: 5, related: 4, review: 55, settled: 5
 
 | Source | Act | Provisions | Status | What |
 |---|---|---|---|---|
@@ -309,11 +315,13 @@ duplicate: 4, related: 4, review: 55, settled: 4
 | definitions | fbih/odluka-o-izracunavanju-kapitala-banke | čl. 2 tač. yy, čl. 2 tač. zz | review | multiple_meanings? |
 | definitions | fbih/odluka-o-sistemu-internog-upravljanja-u-banci | čl. 2 st. 1, čl. 2 st. 1 tač. r | review | same_scope |
 | definitions | fbih/odluka-o-sistemu-internog-upravljanja-u-banci | čl. 50 st. 9 | review | multiple_meanings? |
+| discovery | fbih/odluka-o-velikim-izlozenostima | čl. 9 st. 1, čl. 9 st. 3 | settled | settled |
 | definitions | fbih/zakon-o-bankama | čl. 2, čl. 2 tač. u | review | same_scope |
 | definitions | fbih/zakon-o-bankama | čl. 53 st. 2, čl. 65 st. 13 | review | same_scope |
 | discovery | fbih/zakon-o-bankama | čl. 90 st. 1, čl. 90 st. 3 | settled | settled |
 | definitions | fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 10 | related (BIH-0194) | multiple_meanings? |
 | definitions | fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 23 | review | multiple_meanings? |
+| discovery | fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 140 st. 2, čl. 140 st. 3 | duplicate (BIH-0192 (certified)) | genuine |
 | discovery | fbih/zakon-o-radu | čl. 38 st. 3, čl. 38 st. 4 | duplicate (BIH-0055 (rejected)) | settled |
 | definitions | fbih/zakon-o-stvarnim-pravima | čl. 5 st. 1, čl. 5 st. 2 | review | same_scope |
 | definitions | fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine | čl. 4 st. 2 | review | multiple_meanings? |
@@ -368,7 +376,7 @@ duplicate: 4, related: 4, review: 55, settled: 4
 - brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine: čl. 84/percent (2)
 - brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine: čl. 121/period (2)
 - canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo: čl. 2/percent (2); čl. 104/period (2); čl. 109/period (2); čl. 110/period (2)
-- canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje: čl. 10/percent (2); čl. 11/count (2); čl. 34/period (3); čl. 41/period (4); čl. 53/period (2)
+- canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje: čl. 10/percent (2); čl. 11/count (2); čl. 34/period (3); čl. 53/period (2)
 - canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje: čl. V/period (4); čl. VII/period (2); čl. VIII/period (3); čl. XII/period (5)
 - canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje: čl. 13/period (2); čl. 25/percent (2)
 - canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti: čl. 19/count (2); čl. 19/percent (2)
@@ -386,7 +394,7 @@ duplicate: 4, related: 4, review: 55, settled: 4
 - fbih/odluka-o-uslovima-i-postupku-za-izdavanje-i-odbijanje-izdavanja-saglasnosti-za-izbor-odnosno-imenovanje-clanova-nadzornog-odbora-i-uprave-banke-i-ukidanje-izdatih-saglasnosti: čl. 6/count (2); čl. 6/period (2); čl. 7/count (2); čl. 7/period (2); čl. 8/period (1)
 - fbih/odluka-o-uslovima-i-postupku-za-izdavanje-odbijanje-izdavanja-i-ukidanje-dozvole-za-rad-banke: čl. 9/count (2)
 - fbih/odluka-o-utvrdjivanju-osnovnog-paketa-zdravstvenih-prava: čl. XI/age (2)
-- fbih/odluka-o-velikim-izlozenostima: čl. 3/percent (1); čl. 9/percent (3); čl. 11/percent (1); čl. 21/percent (2)
+- fbih/odluka-o-velikim-izlozenostima: čl. 3/percent (1); čl. 11/percent (1); čl. 21/percent (2)
 - fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama: čl. 30/period (2); čl. 145/period (2)
 - fbih/pravilnik-o-misljenjima-porezne-uprave: čl. 21/period (2)
 - fbih/pravilnik-o-poreznoj-rezidentnosti: čl. 16/percent (3)
@@ -398,11 +406,11 @@ duplicate: 4, related: 4, review: 55, settled: 4
 - fbih/zakon-o-bankama: čl. 26/percent (2); čl. 31/percent (1); čl. 33/period (2); čl. 35/percent (2); čl. 39/percent (2); čl. 48/count (2); čl. 51/period (1); čl. 200/period (2)
 - fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine: čl. 8/period (1)
 - fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine: čl. 138/period (1)
-- fbih/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 49/date (1); čl. 81/period (5); čl. 100/date (3); čl. 140/date (2)
+- fbih/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 49/date (1); čl. 81/period (5); čl. 100/date (3)
 - fbih/zakon-o-radu: čl. 20a/percent (3); čl. 48/period (2); čl. 53/period (2); čl. 171/age (1)
 - fbih/zakon-o-upravnom-postupku: čl. 243/period (2)
 - rs/zakon-o-bankama-republike-srpske: čl. 40/percent (2); čl. 45/period (2); čl. 51/percent (3); čl. 111/percent (4)
-- rs/zakon-o-koncesijama: čl. 23/period (1); čl. 30đ/percent (2); čl. 30e/percent (2); čl. 30i/percent (2); čl. 30j/amount (2); čl. 30l/percent (2); čl. 30lj/percent (2); čl. 30m/percent (2); čl. 30nj/percent (2); čl. 30z/amount (2)
+- rs/zakon-o-koncesijama: čl. 23/period (1); čl. 30đ/percent (2); čl. 30e/percent (2); čl. 30i/percent (2); čl. 30l/percent (2); čl. 30lj/percent (2); čl. 30m/percent (2); čl. 30nj/percent (2); čl. 30z/amount (2)
 - rs/zakon-o-obaveznom-zdravstvenom-osiguranju: čl. 20/period (2); čl. 40/amount (1); čl. 50/period (2); čl. 73/period (4); čl. 75/count (2)
 - rs/zakon-o-obrazovanju-odraslih: čl. 26/percent (2)
 - rs/zakon-o-osnovnom-vaspitanju-i-obrazovanju: čl. 29/count (2); čl. 35/count (2); čl. 48/count (6); čl. 70/period (1); čl. 99/count (2); čl. 105/period (5); čl. 123/percent (2); čl. 128/period (2); čl. 134/period (2); čl. 140/period (2)
@@ -422,7 +430,6 @@ duplicate: 4, related: 4, review: 55, settled: 4
 - state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama: čl. 4/period (3)
 - state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini: čl. 9/percent (1); čl. 10/percent (1); čl. 14/period (2); čl. 54/amount (2); čl. 59/amount (2)
 - state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost: čl. 76/percent (2); čl. 91/percent (2); čl. 94/amount (2); čl. 116/amount (2); čl. 132a/date (9); čl. 135/date (3)
-- state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza: čl. 24/amount (3)
 - state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti: čl. 11/amount (2)
 - state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza: čl. 43/amount (2)
 - state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju: čl. 41/date (3)

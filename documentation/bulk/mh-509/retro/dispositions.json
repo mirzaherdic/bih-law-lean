@@ -30,17 +30,154 @@
   ],
   "_note": "taken over by MH-531 (finite_case, threshold_grid, joint_compliance) and MH-532/MH-533 (the reading techniques) by domain"
  },
- "findings_reviewed": {},
+ "findings_reviewed": {
+  "BIH-0049": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZRI BiH čl. 48 st. 2 and st. 4 tač. a: computed outcomes (0,5 % per year of service, capped at 20 %), which no schedule takes (recorded unsupported); the two paragraphs still fix the uplift twice",
+   "result": "unchanged"
+  },
+  "BIH-0050": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "FBiH ZoR čl. 20a st. 2–4: the same 'više od 50% ukupnog kapitala' in all three paragraphs (a ratio, unsupported); the finding turns on the Uredba's exceptions, which no grid touches",
+   "result": "unchanged"
+  },
+  "BIH-0072": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Uputstvo čl. 17 st. 7: the price against shares of other prices (unsupported); the finding (st. 7–8 against ZJN čl. 66) is unaffected",
+   "result": "unchanged"
+  },
+  "BIH-0074": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZJN čl. 61 is the schedule zjn-61 (MH-394), searched fresh by MH-508; the finding is the law against the Pravilnik o formi garancije, which a one-act grid does not search",
+   "result": "unchanged"
+  },
+  "BIH-0081": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Pravilnik o postupku direktnog sporazuma čl. 2: two permissions, which never clash (unsupported); the rulebook ceased to apply under ZJN 59/22 čl. 58 tač. b, the rejection's reason, which the grid does not touch",
+   "result": "unchanged"
+  },
+  "BIH-0086": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZJN čl. 75 st. 5–6: the increase against a share of the original value in a condition (unsupported); the lex specialis reading of st. 12 against čl. 32 st. 2 stands",
+   "result": "unchanged"
+  },
+  "BIH-0089": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZJN čl. 75 st. 5 tač. c and st. 6: unsupported (a share of another measure in a condition); reread: st. 6 names st. 5 ('Izmjena ugovora u smislu stava (5)'), the express exception of the rejection",
+   "result": "unchanged"
+  },
+  "BIH-0107": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "new schedule odvi-fbih-9 (Odluka o velikim izloženostima čl. 9 st. 1, 3 with čl. 14 as an exception): one raw collision, st. 1 against st. 3, settled; the finding is the law's čl. 90 against the decision's čl. 14 and čl. 9 st. 4, a law-versus-bylaw question the grid does not search",
+   "result": "unchanged"
+  },
+  "BIH-0108": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Odluka o velikim izloženostima čl. 3 st. 10 tač. d: a ceiling the bank sets, one rule (unsupported); the finding (čl. 3 st. 8–9 against ZoB čl. 2 tač. u) is a definition question no grid touches",
+   "result": "unchanged"
+  },
+  "BIH-0109": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Odluka o velikim izloženostima čl. 11 Table 1: a ratio measure (the excess as a share of osnovni kapital), unsupported; reread: st. 3 allocates the items progressively ('prema rastućem redoslijedu'), so the table's shared endpoints are no second defect; st. 2 against st. 3 stands",
+   "result": "unchanged"
+  },
+  "BIH-0110": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Odluka o upravljanju kreditnim rizikom čl. 21 st. 7–8: ratios and a computed value (unsupported); the rejection (čl. 19 against čl. 21 st. 1, minimum requirements) is unaffected",
+   "result": "unchanged"
+  },
+  "BIH-0132": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "Odluka o licima u posebnom odnosu čl. 3 tač. d and h: one duty with KM thresholds and two share ceilings (unsupported); the rejection concerns tač. g (a time ban)",
+   "result": "unchanged"
+  },
+  "BIH-0133": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZoB FBiH čl. 35 st. 4–5: ratios and two different duties (unsupported); the rejection turns on the notice periods (15 and 7 days), compatible duties",
+   "result": "unchanged"
+  },
+  "BIH-0140": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "ZoB FBiH čl. 90 is the schedule zbanke-fbih-90 (MH-394), searched fresh by MH-508; the rejection (the decision's čl. 16 st. 3 grants no permission) is a law-versus-bylaw reading the grid does not search",
+   "result": "unchanged"
+  },
+  "BIH-0183": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "RS ZOZO čl. 40 st. 6: one range on the proposal fee (unsupported: a floor and a ceiling); the finding concerns who may propose a medicine (st. 1–3)",
+   "result": "unchanged"
+  },
+  "BIH-0192": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "new counted-unit schedule fpio-140 (FBiH ZPIO čl. 140 st. 2–3, a date measure): the raw collision at 31.07.1998 found again, genuine (positive control); certified reading confirmed",
+   "result": "confirmed"
+  },
+  "BIH-0285": {
+   "by": "MH-531",
+   "checks": [
+    "threshold_grid"
+   ],
+   "note": "new counted-unit schedule usk-pson-41 (the bylaw's čl. 41 st. 4): a gap at exactly 25 years; for secretaries the law's čl. 167 st. 4 gives the outcome, so the finding's conflict for more than 25 and less than 30 years stands; the bookkeeper's gap is BIH-0422",
+   "result": "unchanged"
+  }
+ },
  "owners": [
   {
    "domains": null,
-   "issue": "MH-531",
+   "issue": "MH-538",
    "techniques": [
     "threshold_grid",
     "finite_case",
     "joint_compliance"
    ],
-   "what": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
+   "what": "bulk continuation 4 (the rest of MH-531): counted-unit schedules (MH-525 merged), the RS Zakon o bankama čl. 111 and PDV pravilnik čl. 94 schedules (run.py words first), the 959 category and 261 composition leads, and the threshold rechecks of the findings those touch; MH-531 did the 74 KM and percent groups (documentation/screening/mh-531.json)"
   },
   {
    "domains": [
@@ -92,7 +229,7 @@
   },
   {
    "domains": null,
-   "issue": "MH-531",
+   "issue": "MH-538",
    "techniques": [
     "definition_defect"
    ],
@@ -102,14 +239,19 @@
  "results": {
   "changed_or_rejected": [],
   "confirmations": [
-   "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading"
+   "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading",
+   "threshold_grid (MH-531): the 15 findings the KM and percent groups touch reread against the groups (findings_reviewed): none changed; odvi-fbih-9's only raw collision is settled"
   ],
   "duplicates": [
-   "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)"
+   "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)",
+   "threshold_grid (MH-531): BIH-0192 found again by fpio-140 (positive control)"
   ],
   "new_candidates": [
    "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
-   "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534"
+   "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534",
+   "BIH-0421 (gap, state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: a principal debt of exactly 30.000 KM, no competent unit; MH-531, schedule pppnip-24)",
+   "BIH-0422 (gap, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d–e: an incumbent bookkeeper with exactly 25 years; MH-531, schedule usk-pson-41)",
+   "BIH-0423 (gap, USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8: an incumbent secretary or bookkeeper with exactly 25 years; MH-531, schedule usk-pspo-12); gaps have no proof predicate and stay candidates, so no certify issue"
   ]
  },
  "semantic_prior_stage": "not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead",
@@ -117,7 +259,8 @@
   "batch over 229 acts: select 90 s, triage 67 s, definitions.py 8 s, consolidation under 1 s; a rerun of unchanged input 0.1 s (nothing rewritten)",
   "definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over",
   "amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)",
-  "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)"
+  "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)",
+  "MH-531: the 74 KM and percent groups (43 acts with the counted-unit ones, 158 provisions of the groups) read and dispositioned, six schedules written and searched (three KM or share, three counted units), 17 findings reread, in about 2 hours of session time (about 20 acts and 80 group provisions per hour); a fresh Lean search of a new schedule takes 1–2 s once the library is built (lake build about 3 min on the shared host)"
  ],
  "unextracted": {
   "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine": {
