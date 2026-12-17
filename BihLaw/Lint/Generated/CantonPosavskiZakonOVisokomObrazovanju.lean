@@ -9,8 +9,8 @@ namespace BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00080 (repeated_word, probable): čl. 159: 'u u'. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. -/
-theorem lint_00080 : RepeatedWord
+/-- LINT-00082 (repeated_word, probable): čl. 159: 'u u'. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. -/
+theorem lint_00082 : RepeatedWord
     { act := "canton-posavski/zakon-o-visokom-obrazovanju", article := "čl. 159",
       quote := "u u",
       paragraph := "(1) Podzakonski propisi doneseni prije stupanja na snagu ovog zakona primjenjivat će se i nakon stupanja na snagu ovog Zakona sve do donošenja odgovarajućih propisa prema ovom zakonu, osim ako nisu u u suprotnosti s odredbama ovog Zakona.",

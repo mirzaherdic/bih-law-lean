@@ -31,6 +31,7 @@ import secrets
 import struct
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 import zlib
@@ -501,7 +502,10 @@ class Share:
     def find(self, path: list[str]) -> dict:
         node = self.root_node()
         for part in path:
-            match = [c for c in self.children(node["id"]) if c["name"] == part]
+            # names are compared after NFC normalisation: some folders store them decomposed ('Ž' as 'Z' and a
+            # combining caron: '2010-2019/2011/NN ŽP 4-11.pdf', MH-157)
+            match = [c for c in self.children(node["id"])
+                     if unicodedata.normalize("NFC", c["name"]) == unicodedata.normalize("NFC", part)]
             if not match:
                 raise FileNotFoundError("/".join(path))
             node = match[0]

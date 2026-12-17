@@ -15,12 +15,11 @@ The canton's laws on primary, secondary and higher education, each in its curren
 
 Source: the whole issues of the gazette, posted by the Government of Županija Posavska: its site
 (www.zupanijaposavska.ba, menu "Vlada" → "Narodne Novine") links a Proton Drive share
-(https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx) with one folder per period ("2010-2019" / "2019", "2020" …)
-holding each issue as a PDF with a text layer. The share is an end-to-end encrypted JavaScript application: its files
-cannot be fetched with plain HTTP (the API needs SRP authentication and OpenPGP decryption), so they are downloaded by
-hand or with a headless browser (open the share, open the folder, "Download" on the file's row) into each act's raw/
-folder under the names in ISSUES. This recipe checks each file's SHA-256 against ISSUES and stops on any difference.
-corpus/SOURCES.md (Cantons, Posavski) records the share's layout.
+(https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx) with one folder per period ("2010-2019/2019", "2020" …) holding
+each issue as a PDF with a text layer. A missing issue is downloaded into the act's raw/ folder with
+scripts/corpus/proton_drive.py (MH-159; the share's API, SRP login and OpenPGP decryption) under the folder and name in
+ISSUES; every file's SHA-256 is checked against ISSUES (the files first read in MH-157 were downloaded with a headless
+browser and give the same digests as proton_drive.py).
 
 The issues are laid out in two justified columns. pdf_text.paragraphs joins lines by punctuation, which these acts
 defeat: their paragraphs are not numbered (the acts cite them by position, "stavak 3. ovoga članka"), most are not
@@ -175,8 +174,10 @@ def read_issue(folder: Path, number: str) -> bytes:
     issue = ISSUES[number]
     path = folder / "raw" / issue["file"]
     if not path.exists():
-        raise SystemExit(f"{path}: missing. Download '{issue['name']}' from the folder '{issue['folder']}' of the "
-                         f"Proton Drive share {SHARE} (linked from {SITE}, 'Narodne Novine') to this path.")
+        import proton_drive
+        share = proton_drive.Share(SHARE)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(share.download(share.find(issue["folder"].split("/") + [issue["name"]])))
     raw = path.read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
     if digest != issue["sha256"]:
@@ -413,15 +414,17 @@ def build(slug: str, dump: bool) -> int:
 SOURCE_NOTE = (
     "Source: the whole issues of Narodne novine Županije Posavske posted by the Government of Županija Posavska: "
     "www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as "
-    "a PDF, one folder per period; the share is an encrypted JavaScript application, so the files were downloaded with "
-    "a headless browser on 2026-12-17 and are identified by their names and SHA-256 in source_files. No other "
-    "official copy was found: the Assembly has no site with acts, and the cantonal Ministry of Education's page on "
-    "zupanijaposavska.ba links none.")
+    "a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py "
+    "(or a headless browser, which gives the same files) and identified by their folder, name and SHA-256 in "
+    "source_files. No other official copy was found: the cantonal Ministry of Education's page on zupanijaposavska.ba "
+    "links no regulations.")
 AMENDMENT_CHECK = (
     "Amendment check (2026-12-17): the chronological registers of the acts published in Narodne novine Županije "
-    "Posavske ('Kronološki registar', one per year in the share) for 2019 to 2025 list, for this act, only the "
-    "amending laws applied here; the share holds no register for 2026, so the text of all 14 issues of 2026 (to 14/26, "
-    "1 December 2026) was searched for the act's title: it is cited only as a legal basis of bylaws, with the gazette "
+    "Posavske ('Kronološki registar' in the share) for 2010, 2015 and 2018 to 2025 and, for the years without one (2011 "
+    "to 2014, 2016, 2017, 2026), the text of every issue of Narodne novine of those years were searched for amending laws "
+    "and consolidated texts of the three education laws. They list, besides those applied here, only the amending laws "
+    "the consolidated text 12/19 already includes (7/12, 10/13, 10/16; 4/11 amended the secondary law too) and the "
+    "Assembly's decision to consolidate (2/14); in 2026 the acts are cited only as legal bases of bylaws, with the gazette "
     "numbers used here. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH "
     "were not searched.")
 

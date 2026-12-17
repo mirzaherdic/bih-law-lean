@@ -1417,22 +1417,24 @@ yearly registers 2019–2026 list no citizenship law).
 
 ## Županija Posavska: education laws (MH-157)
 
-Roadmap phase 5, Posavski kanton, education. Recipe: `scripts/corpus/zp_education.py`. Searched on 2026-12-17.
+Roadmap phase 5, Posavski kanton, education. Recipe: `scripts/corpus/zp_education.py`; the issues are read from the
+Government's Proton Drive share with `scripts/corpus/proton_drive.py` (MH-159; names compared after NFC normalisation
+since MH-157, as the 2011 folder stores 'Ž' decomposed). Searched on 2026-12-17.
 
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o osnovnom školstvu | Narodne novine Županije Posavske 12/19 – prečišćeni tekst (of 3/04, 4/04, 8/08, 7/12, 10/13, 10/16), 18/21, 11/22, 14/22, 7/23, 7/24 | **Ingested**, the five amending laws applied |
-| Zakon o srednjem školstvu | 12/19 – prečišćeni tekst, 18/21, 11/22, 7/24 | **Ingested**, the three amending laws applied |
+| Zakon o srednjem školstvu | 12/19 – prečišćeni tekst (of 3/04, 4/04, 3/08, 8/08, 4/11, 7/12, 10/13, 10/16), 18/21, 11/22, 7/24 | **Ingested**, the three amending laws applied |
 | Zakon o visokom obrazovanju | 1/10, 4/11 | **Ingested**, 4/11 applied |
-| Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj, Zakon o obrazovanju odraslih (2019) | Narodne novine Županije Posavske (the 2019 register lists the adult education law; the 2022 register a Zakon o izmjeni of the preschool law) | Not ingested: outside this issue (primary, secondary and higher education); a follow-up issue covers them |
+| Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj (amended 2022), Zakon o obrazovanju odraslih (2019) | Narodne novine Županije Posavske (the 2019 and 2022 registers) | Not ingested: outside this issue (primary, secondary and higher education); filed as a follow-up |
 
-How the current versions were found: the yearly chronological registers in the share for 2019–2025 list the amending
-laws above and no other for these acts; the share has no register for 2026, so the text of the issues 1/26–14/26 was
-searched for the titles (cited only as legal bases of bylaws, with the same gazette numbers: e.g. 1/26 "12/19 -
-prečišćeni tekst, 18/21, 11/22, 7/24" for the secondary law, 7/26 "12/19, 18/21, 11/22, 14/22, 7/23, 7/24" for the
-primary law, 8/26 "1/10 i 4/11" for the higher education law). The registers 2012–2018 were not read; the higher education
-law's amendment history rests on the 2019–2026 registers and issues and on the 2026 citation. Paragraphs of the two school
-laws are not numbered; the recipe reads them from the justified two-column layout (a line that reaches its column's
-right edge continues its paragraph), which agrees with every paragraph number the amending laws give but one (7/24 čl. 1
-on čl. 2 of the primary law counts one paragraph fewer than the layout shows; the edit carries a note).
-
+How the current versions were found: the yearly chronological registers in the share (2010, 2015, 2018–2025) and, for
+the years without one (2011–2014, 2016, 2017, 2026), the text of every issue of Narodne novine of the year, searched for
+amending laws and consolidated texts of the three laws. They show the amending laws above, those the 12/19 consolidated
+texts include, and the Assembly's decision to consolidate the two school laws (2/14); in 2026 the laws are cited only as
+legal bases of bylaws, with the gazette numbers used here (1/26 "12/19 - prečišćeni tekst, 18/21, 11/22, 7/24" for the
+secondary law, 7/26 "12/19, 18/21, 11/22, 14/22, 7/23, 7/24" for the primary law, 8/26 "1/10 i 4/11" for the higher
+education law). Paragraphs of the two school laws are not numbered; the recipe reads them from the justified two-column
+layout (a line that reaches its column's right edge continues its paragraph), which agrees with every paragraph number
+the amending laws give but one (7/24 čl. 1 on čl. 2 of the primary law counts one paragraph fewer than the layout shows;
+the edit carries a note).
