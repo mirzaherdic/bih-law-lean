@@ -43,6 +43,10 @@ jobs:
         run: |
           python3 scripts/discovery/run.py --check
           python3 -m unittest discover -s scripts/discovery
+      - name: Applicable-analysis records (MH-506; complete and evidence-linked, not a fresh search)
+        run: |
+          python3 scripts/screening/check.py --stale
+          python3 -m unittest discover -s scripts/screening
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current
