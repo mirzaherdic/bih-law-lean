@@ -9,6 +9,8 @@ Second formalization, written without reading `BihLaw.Findings.Bih0329` or the f
 
 The claim joins three pairs of provisions; each is proved on its own. `conflict` is the semester pair, the
 broadest (every cycle); `conflict_third_cycle` and `conflict_medicine` are the other two.
+BIH-0329 is certified for the first two only; MH-556 moved the medicine pair to its own candidate, BIH-0540,
+and `conflict_medicine` is kept here as the one proof of that pair so far (on the reading below).
 
 **State law.** Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini (Službeni glasnik BiH 59/07, 59/09):
 
