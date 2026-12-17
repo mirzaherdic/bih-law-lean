@@ -78,6 +78,9 @@ LETTERED = re.compile(r"^([a-zčćđšž]|([a-zčćđšž])\2{1,2})\)\s")
 MASTHEAD = re.compile(r"^Godina [XVIL]+ [–-] Broj \d+$")   # 4/21 prints a hyphen: "Godina XXV - Broj 4"
 SIGNATURE = re.compile(r"^Broj:")
 MASK = " ;\u2060item"   # see mask()
+# A table's total row on a line of its own ("UKUPNO: 40", "U K U P N O: 40" in the primary standards 20/24), which
+# the splitter would read as a division title: masked like a lettered item (mask()).
+TOTAL = re.compile(r"^(UKUPNO|U K U P N O)\b")
 
 # Issues before 2023 (15/21, 25/17) draw 'č', 'Č', 'ž' and 'đ' in some fonts as 'ĉ', 'Ĉ', 'ţ', and 'Ď' or 'Ċ' (both
 # lower-case 'đ': 'ureĎuje', 'provoĊenje'; no upper-case 'Đ' or 'Ž' is so drawn in the acts read here).
@@ -195,6 +198,18 @@ ACTS = {
         "continues": ["Provjeru vjerodostojnosti može izvršiti"],
         "expected": 22,
     },
+    "pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": {
+        "title": "Pedagoški standardi i normativi za osnovno obrazovanje",
+        "rank": "bylaw",
+        "issue": {"number": "20/24", "date": "2024-07-26", "file": "66a38fac27bc2_20.pdf", "id": 658,
+                  "masthead": "Petak, 26. jula 2024."},
+        "number": "904.",
+        "start": "PEDAGOŠKE STANDARDE I",
+        "amendments": [],
+        "monks": [],
+        "hyphens_read": "20/24",
+        "expected": 83,
+    },
 }
 
 
@@ -222,6 +237,47 @@ def translated(pages: list, translate: tuple[str, str] | None) -> list:
     table = str.maketrans(*translate)
     return [(top, bottom, [dataclasses.replace(line, text=line.text.translate(table)) for line in lines])
             for top, bottom, lines in pages]
+
+
+# The columns of a page: the left one ends before x = 289, the right one starts at x = 315.
+GUTTER = 300.0
+
+
+def column_order(lines: list) -> list:
+    """A page's lines in reading order where the issue draws a table after the text that follows it (Pedagoški
+    standardi i normativi za srednje obrazovanje, 2/23, pages 9, 13 and 21: a table that opens a column, or sits in
+    the middle of one, comes last in the page's content stream). The lines are cut into runs, as the stream gives
+    them, that stay in one column and never climb more than 60 pt (a table's cells: a label, then its value printed
+    at the label's middle height); each column's runs are merged top to bottom, a later run's line going before an
+    earlier run's line that lies below it in the same column of text (x ranges that overlap); lines beside each
+    other (a table's label and value columns) keep the stream's order. The running header comes first, then the
+    left column, then the right one. Only for pages listed under "reorder" (read on the page)."""
+    runs: list[tuple[int, list]] = []
+    for line in lines:
+        column = -1 if line.y >= 785 else int(line.x0 >= GUTTER)
+        if runs and runs[-1][0] == column and line.y <= runs[-1][1][-1].y + 60:
+            runs[-1][1].append(line)
+        else:
+            runs.append((column, [line]))
+    columns: dict[int, list] = {}
+    for column, run in runs:
+        seq, out, i, j = columns.get(column, []), [], 0, 0
+        while i < len(seq) and j < len(run):
+            a, b = seq[i], run[j]
+            if a.y >= b.y or a.x1 < b.x0 or b.x1 < a.x0:
+                out.append(a)
+                i += 1
+            else:
+                out.append(b)
+                j += 1
+        columns[column] = out + seq[i:] + run[j:]
+    return [line for column in sorted(columns) for line in columns[column]]
+
+
+def reordered(pages: list, numbers: tuple[int, ...]) -> list:
+    """The pages (1-based numbers of the issue's PDF) read in column order (column_order); the others as drawn."""
+    return [(bottom, top, column_order(lines) if k in numbers else lines)
+            for k, (bottom, top, lines) in enumerate(pages, 1)]
 
 
 def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None) -> tuple[list[str], list[tuple[str, str]]]:
@@ -314,14 +370,24 @@ def rejoin(lines: list[str], hyphens: list[tuple[str, str]], continues: tuple[st
 def move_titles(articles: list[dict]) -> list[str]:
     """A chapter title the splitter left at the end of an article's last paragraph (it does not read 'UČENIKA l
     RODITELJA', with a lower-case 'l' for 'I', as a title) becomes the "part" of the articles after it, up to the
-    next chapter. Returns the titles moved, with the article they followed."""
+    next chapter. A sentence printed under the title before the chapter's first article (Pedagoški standardi i
+    normativi za osnovno obrazovanje, POGLAVLJE IV: 'Broj nastavnika / profesora … kako slijedi:') is not part of
+    the title: it becomes an entry "Poglavlje IV" (text outside any article) before that article. Returns the titles
+    moved, with the article they followed."""
     moved = []
-    for k, a in enumerate(articles):
+    k = 0
+    while k < len(articles):
+        a = articles[k]
         last = a["paragraphs"][-1].split("\n")
         at = next((i for i, line in enumerate(last) if line.startswith("POGLAVLJE ")), None)
         if at is None:
+            k += 1
             continue
-        title = " ".join(last[at:])
+        title_lines = list(last[at:])
+        text = []
+        while len(title_lines) > 1 and not title_lines[-1].isupper():
+            text.insert(0, title_lines.pop())
+        title = " ".join(title_lines)
         a["paragraphs"][-1] = "\n".join(last[:at])
         old = a.get("part")
         for b in articles[k + 1:]:
@@ -329,6 +395,11 @@ def move_titles(articles: list[dict]) -> list[str]:
                 break
             b["part"] = title
         moved.append(f"{title!r} (printed after {a['article']})")
+        if text:
+            number = re.match(r"POGLAVLJE ([IVXLC]+)\.", title)[1]
+            articles.insert(k + 1, {"article": f"Poglavlje {number}", "part": title, "paragraphs": text})
+            moved[-1] += f", with the sentence under it as the entry 'Poglavlje {number}'"
+        k += 1
     return moved
 
 
@@ -336,8 +407,8 @@ def mask(lines: list[str]) -> list[str]:
     """These acts have no lettered section titles (their divisions are POGLAVLJE / GLAVA and, in the University law,
     numbered sections "1. Upravni odbor"): a lettered list item without punctuation ("b) Djelatnost", "h) Nadzor",
     University law čl. 1) is marked so that the splitter does not read the last items before an article heading
-    as section titles; unmask removes the mark."""
-    return [line + MASK if fetch_act.LETTER_TITLE.match(line) else line for line in lines]
+    as section titles, and so is a table's total row ("UKUPNO: 40", TOTAL); unmask removes the mark."""
+    return [line + MASK if fetch_act.LETTER_TITLE.match(line) or TOTAL.match(line) else line for line in lines]
 
 
 def unmask(articles: list[dict]) -> list[dict]:
@@ -350,7 +421,7 @@ def unmask(articles: list[dict]) -> list[dict]:
 
 
 def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
-    pages = pdf_text.page_lines(raw, skip_white=True)
+    pages = reordered(pdf_text.page_lines(raw, skip_white=True), act["issue"].get("reorder", ()))
     translate = act["issue"].get("translate")
     counts = {}
     if translate:
@@ -439,7 +510,7 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
     meta = {
         "title": act["title"],
         "jurisdiction": JURISDICTION,
-        "rank": "law",
+        "rank": act.get("rank", "law"),
         "gazette": f"{GAZETTE_NAME} " + ", ".join([issue["number"] + (" – prečišćeni tekst" if issue.get("consolidated")
                                                                       else "")] + [a["number"] for a in act["amendments"]]),
         "source_urls": [issue_url(issue)] + [issue_url(a) for a in act["amendments"]],
@@ -674,6 +745,7 @@ NOTES: dict[str, list[str]] = {
         "speaks of 'licu koje je izdalo rješenje' (the person the decision was issued to, read so); '200, 00 KM' (čl. "
         "18 st. 2) with a space after the comma; 'Visinu naknade … donosi' (čl. 18 st. 1).",
     ],
+    "pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": ["TODO"],
 }
 
 
