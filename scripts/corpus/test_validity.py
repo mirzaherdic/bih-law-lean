@@ -96,6 +96,35 @@ class Fixture(unittest.TestCase):
         v["in_force"].update(date="2025-12-30", evidence="text")   # before publication (and not reckoned)
         self.assertIn("before published", " ".join(self.check(v)[0]))
 
+    def repealing_act(self):
+        later = Path(self.tmp.name) / "fbih" / "odluka-nova"
+        later.mkdir()
+        (later / "meta.json").write_text("{}", encoding="utf8")
+        rows = [{"article": "čl. 9", "paragraphs": ["Danom stupanja na snagu ove odluke prestaje da važi Odluka 100/25."]},
+                {"article": "čl. 10", "paragraphs": ["Ova odluka stupa na snagu osmog dana od dana objavljivanja."]}]
+        (later / "articles.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+                                              encoding="utf8")
+
+    def repealed(self, date="2026-09-09", words="prestaje da važi Odluka 100/25"):
+        v = good_validity()
+        v["ends"] = bound(date, article="čl. 10", evidence="reckoned", rule="published_plus_8",
+                          words="Ova odluka stupa na snagu osmog dana od dana objavljivanja",
+                          repealed_by={"act": "fbih/odluka-nova", "article": "čl. 9", "words": words,
+                                       "published": {"issue": "70/26", "date": "2026-09-01", "source": TOC}})
+        return v
+
+    def test_repealed_by_later_act(self):   # MH-447
+        self.repealing_act()
+        self.assertEqual(self.check(self.repealed())[0], [])
+        self.assertIn("not the publication day", " ".join(self.check(self.repealed(date="2026-09-08"))[0]))
+        self.assertIn("words not in čl. 9", " ".join(self.check(self.repealed(words="prestaje Uredba"))[0]))
+        v = self.repealed()
+        del v["ends"]["repealed_by"]["published"]
+        self.assertIn("'published' record", " ".join(self.check(v)[0]))
+
+    def test_repealed_by_act_must_exist(self):
+        self.assertIn("is not in corpus/", " ".join(self.check(self.repealed())[0]))
+
     def test_retroactive_is_review(self):
         v = good_validity()
         v["applies_from"] = bound("2025-06-30", words="a primjenjuje se od 30.06.2026. godine")

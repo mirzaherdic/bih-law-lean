@@ -18,6 +18,8 @@ Stale generated files are removed. `--check` fails if any generated file would c
 """
 from __future__ import annotations
 
+import functools
+import hashlib
 import json
 import re
 import sys
@@ -30,10 +32,26 @@ LINT = ROOT / "findings" / "lint.json"
 ASCII = str.maketrans("čćžšđČĆŽŠĐ", "cczsdCCZSD")
 
 
-def module_name(rel: str) -> str:
-    """`rs/zakon-o-radu` -> `RsZakonORadu`; long slugs are cut to 60 characters (stable, readable)."""
+def camel(rel: str) -> str:
     words = re.split(r"[^A-Za-z0-9]+", rel.translate(ASCII))
-    name = "".join(w[:1].upper() + w[1:] for w in words if w)
+    return "".join(w[:1].upper() + w[1:] for w in words if w)
+
+
+@functools.lru_cache(maxsize=1)
+def corpus_acts() -> tuple[str, ...]:
+    return tuple(sorted(str(m.parent.relative_to(ROOT / "corpus")) for m in (ROOT / "corpus").glob("*/*/meta.json")))
+
+
+def module_name(rel: str) -> str:
+    """`rs/zakon-o-radu` -> `RsZakonORadu`; long slugs are cut to 60 characters (stable, readable). Where acts in
+    corpus/ cut to the same name (a repealed act kept beside its successor of the same title, MH-447), the first in
+    sorted order keeps it and each later one ends in 8 hex digits of its path's SHA-1 instead."""
+    name = camel(rel)
+    if len(name) <= 60:
+        return name
+    rivals = [r for r in corpus_acts() if camel(r)[:60] == name[:60]]
+    if rel in rivals and rivals[0] != rel:
+        return name[:52] + hashlib.sha1(rel.encode()).hexdigest()[:8]
     return name[:60]
 
 

@@ -563,6 +563,7 @@ def build(act: dict, offline: bool) -> None:
         "consolidated": act.get("consolidated", False),
         "articles": count_articles(articles),
         "notes": notes,
+        **({"validity": act["validity"]} if act.get("validity") else {}),   # a repealed act's dates (MH-447)
     }
     base = folder(act)
     with (base / "articles.jsonl").open("w", encoding="utf8") as f:

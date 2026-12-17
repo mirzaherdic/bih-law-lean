@@ -23,18 +23,18 @@ gazette's act list is `Evidence.gazette issue source`, an unknown date is `Bound
 
 Python 3 standard library only.
 """
-import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(1, str(Path(__file__).resolve().parents[1] / "lint"))
+import gen_lean  # noqa: E402  (module names, MH-447)
 import validity  # noqa: E402
 
 ROOT = validity.ROOT
 OUT = ROOT / "BihLaw" / "Validity" / "Generated"
 INDEX = ROOT / "BihLaw" / "Validity" / "Generated.lean"
 NAMESPACE = "BihLaw.Validity.Generated"
-ASCII = str.maketrans("čćžšđČĆŽŠĐ", "cczsdCCZSD")
 JURISDICTIONS = {"state", "fbih", "rs", "brcko"}
 RANKS = {"constitution", "law", "bylaw"}
 RULES = {
@@ -53,9 +53,8 @@ class GenerationError(Exception):
 
 def module_name(rel: str) -> str:
     """`fbih/odluka-o-velikim-izlozenostima` -> `FbihOdlukaOVelikimIzlozenostima`, cut to 60 characters as
-    scripts/lint/gen_lean.py cuts its module names."""
-    words = re.split(r"[^A-Za-z0-9]+", rel.translate(ASCII))
-    return "".join(w[:1].upper() + w[1:] for w in words if w)[:60]
+    scripts/lint/gen_lean.py cuts its module names (and told apart the same way where two acts cut alike, MH-447)."""
+    return gen_lean.module_name(rel)
 
 
 def lean_str(s: str) -> str:
@@ -156,6 +155,9 @@ def ends_term(group: Group) -> str:
         return f".unrepealed\n      {lean_str(e['unrepealed'])}"
     if isinstance(e, dict) and "unknown" in e:
         return f".unknown{gap(group, 'ends', e)}"
+    if isinstance(e, dict) and "repealed_by" in e:   # the end's article is the repealing act's (MH-447)
+        rb = e["repealed_by"]
+        e = dict(e, article=f"{e['article']} of {rb['published']['issue']} ({rb['act']})")
     return bound_term(group, "ends", e)
 
 

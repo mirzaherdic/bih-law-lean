@@ -1,0 +1,63 @@
+{
+  "title": "Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 49/23",
+  "published": {
+    "issue": "49/23",
+    "date": "2023-06-05",
+    "source": "table of contents of Službeni glasnik Republike Srpske 49/23 on online.slglasnik.org (gazette_toc.py, MH-447: '049/2023 [05. јун 2023.]'); the pages' running header says '5.6.2023.'"
+  },
+  "source_urls": [
+    "https://web.archive.org/web/20240513221433id_/https://www.zdravstvo-srpske.org/files/dokumenti/2023-049_Pravilnik-med-reh.pdf"
+  ],
+  "fetched_at": "2026-12-17T01:16:06Z",
+  "consolidated": true,
+  "articles": 21,
+  "notes": [
+    "Bylaw of the Management Board of the Health Insurance Fund of RS, with the consent of the Minister of Health and Social Protection (broj 11/04-505-59/23, 17 March 2023), under Zakon o obaveznom zdravstvenom osiguranju (RS; corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju) čl. 43 st. 7 and čl. 101 tač. 3 (conditions and procedure for providing medical rehabilitation), adopted at its eighth regular session on 27 March 2023; in force on the eighth day after publication (čl. 21). Službeni glasnik Republike Srpske 49/23 (5. 6. 2023), pp. 4 ff. It repealed the Правилник о условима и начину остваривања права на продужену медицинску рехабилитацију (17/18, 121/18, 12/19, 106/20, 126/20, 9/21; čl. 20) and keeps that rulebook for requests on proposals issued before it entered into force (čl. 18) and for rehabilitation begun before then (čl. 19).",
+    "**Repealed**: by the rulebook of the same title, 69/24 (corpus/rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije, its čl. 18), from 14. 8. 2024. It still governs the requests 69/24 čl. 16 sends to it (filed on proposals issued before 69/24 entered into force) and rehabilitation begun before that day (69/24 čl. 17): see `validity`. Ingested for BIH-0156 (MH-447).",
+    "Text: the Fund's current site no longer posts this rulebook (its page 'Propisi → Pravilnici', https://zdravstvo-srpske.org/propisi-i-dokumenti/propisi/pravilnici/, read through the WordPress API on 2026-12-17, lists 69/24 and 53/26; its media library holds no copy). The Fund's former site posted issue 49/23 as files/dokumenti/2023-049_Pravilnik-med-reh.pdf; it is read from the Wayback Machine capture of 13 May 2024 (source_urls; SHA-256 95642fba…). The PDF is the whole issue (15 pages; the act is on gazette pp. 4–8, the PDF's pages 1–5) printed by the Fund with 'Microsoft: Print To PDF' (13 June 2023): Latin letters, digits, punctuation and word spaces are text, every Cyrillic letter is a vector outline.",
+    "Read glyph by glyph by scripts/corpus/outline_text.py with the table scripts/corpus/outline_glyphs/rs-pravilnik-o-medicinskoj-rehabilitaciji-49-23.json: the issue is set in the same font as 71/23, so the shapes of the 71/23 table (MH-414) are taken over, and the 11 shapes of the act's pages it lacks (the title letters, the large 'Ђ' and 'Х', the bold 'И' of the signature) were labelled from renderings. On the PDF's page 5 the list of Прилог 1 starts across both columns under the signature and is cut off (below y = 350). Checks: every Cyrillic word of the act occurs elsewhere in corpus/ or in the Fund's draft of March 2023 (https://web.archive.org/web/20230505233112id_/https://www.zdravstvo-srpske.org/files/dokumenti/Pravilnik-o-uslov-i-postup-za-obezbjedj-med-rehabilitacije.pdf, a PDF with a text layer, 'ПРИЈЕДЛОГ'); compared word by word with that draft, the 258 differences are the changes between draft and adopted text (punctuation of the lists, 'Када' → 'Уколико', 'проведене' → 'спроведене', 'рјешење' → 'рјешења' and the like, each recurring consistently and found in 69/24 too; 'дјечја' checked on a rendering); no reading error was found. The text is not machine-checked against a text layer. Word spaces follow the geometry where the text layer disagrees (outline_text.py reports each): a space the text layer puts inside 'здравственој' (čl. 6 st. 3, glyphs 0.12 pt apart) is dropped, and the space it lacks in 'регистровано у' (čl. 8 st. 9, a gap of 4.08 pt) is added.",
+    "The annexes (Прилог 1, the list of diseases, conditions and consequences of injury; Прилог 2, the proposal form) are not ingested.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2023–2024 (gazette_toc.py --gazette rs --match 'MEDICINSKE REHABILITAC', read 2026-12-17, MH-447; 229 issues; 2024/074 and 104, after 69/24, list no act and were not conclusive) list 49/23 and 69/24 and no act amending 49/23. The act list names the Влада Републике Српске as the issuing body; the act's preamble and signature name the Fund's Management Board.",
+    "Corrected: 'стручномедицинских' → 'стручно-медицинских' (a compound hyphenated at a line end, which outline_text.py joins as a broken word; the act writes it with the hyphen elsewhere).",
+    "Corrected: 'и/ или' → 'и/или' (a line break after the slash, which outline_text.py joins with a space).",
+    "Cyrillic words with Latin letters of the same shape in the text layer, kept as published: čl. 19 'Осигуранo', čl. 19 'лицe', čl. 19 'којe', čl. 19 'je'."
+  ],
+  "validity": {
+    "in_force": {
+      "date": "2023-06-13",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 21",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    },
+    "applies_from": {
+      "date": "2023-06-13",
+      "evidence": "reckoned",
+      "rule": "from_in_force",
+      "article": "čl. 21",
+      "words": "Овај правилник ступа на снагу"
+    },
+    "ends": {
+      "date": "2024-08-14",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 19",
+      "words": "Овај правилник ступа на снагу осмог дана од дана објављивања",
+      "repealed_by": {
+        "act": "rs/pravilnik-o-uslovima-i-postupku-za-obezbjedjivanje-medicinske-rehabilitacije",
+        "article": "čl. 18",
+        "words": "Ступањем на снагу овог правилника престаје да важи Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације (“Службени гласник Републике Српске”, број 49/23).",
+        "published": {
+          "issue": "69/24",
+          "date": "2024-08-06",
+          "source": "table of contents of Službeni glasnik Republike Srpske 69/24 on online.slglasnik.org (gazette_toc.py, MH-447: '069/2024 [06. август 2024.]')"
+        }
+      }
+    },
+    "note": "The rulebook of the same title 69/24 repealed this one on its own entry into force (its čl. 18), the eighth day after 6. 8. 2024 (its čl. 19): 14. 8. 2024 is the first day this rulebook no longer applies. 69/24 keeps it for two kinds of case after that day (a carry-over, not a later end): čl. 16, requests filed with the Fund on proposals issued before 69/24 entered into force are decided under 49/23; čl. 17, an insured person who began rehabilitation before that day finishes it under 49/23. 53/26 (čl. 5) inserted in 69/24 a čl. 16a on the same proposals, naming 69/24's procedure (BIH-0156).",
+    "issue": "MH-447"
+  }
+}
