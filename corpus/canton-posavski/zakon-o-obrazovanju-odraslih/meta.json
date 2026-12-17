@@ -1,0 +1,41 @@
+{
+  "title": "Zakon o obrazovanju odraslih",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 10/19, 4/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-17T08:18:25Z",
+  "consolidated": false,
+  "articles": 59,
+  "published": {
+    "issue": "10/19",
+    "date": "2019-10-11",
+    "source": "the issue's masthead ('Godina 24 Broj 10 Orašje, 11. listopad 2019. godine')"
+  },
+  "source_files": {
+    "10/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP broj 10_.pdf",
+      "sha256": "29f310d03c3c2c7587202c635622dab3163aba1bee064719ae3de6601c404c7c"
+    },
+    "4/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 4.pdf",
+      "sha256": "8f92bf0119faf3e9f21d819b8399dea4e8b521cfd991d268429efebe0f9415f7"
+    }
+  },
+  "notes": [
+    "The original act (Narodne novine Županije Posavske 10/19, 11 October 2019; adopted by the Assembly on 2. 10. 2019; in force on the eighth day after publication, čl. 59) with the amending law 4/26 applied by hand (MH-528). No consolidated text was found.",
+    "4/26 čl. 6 st. 3 prints the new čl. 30 st. 5 without its number and without a full stop ('… u srednjoj školi “.'): it takes the number (4) of the renumbering in st. 4 of that article, and its words are kept as printed.",
+    "Source: the whole issues of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py (or a headless browser, which gives the same files) and identified by their folder, name and SHA-256 in source_files. No other official copy was found: the cantonal Ministry of Education's page on zupanijaposavska.ba links no regulations.",
+    "Text as extracted (scripts/corpus/zp_education.py): the issue's text layer; lines joined into paragraphs where a line reaches its column's right edge (the columns are justified, so a line that stops short ends its paragraph); running headers and page numbers dropped; the enacting clause above the title and the signature block below the last article left out.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (950× in the issue), 'Ĉ' to 'Č' (194× in the issue), 'ţ' to 'ž' (467× in the issue), 'Ţ' to 'Ž' (568× in the issue), 'Ċ' to 'đ' (249× in the issue), '' to '–' (32× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ': 'utvrĊuje', 'utvrĎenih'; U+F02D is the list dash of the Symbol font).",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that ends in a hyphen ends in the first part of a compound). Compounds so joined (4): dopisno-konzultativnom, pedagoško-psihološkom, savjetodavno-instruktivnu, znanstveno-istraživačkih.",
+    "Amending laws applied (scripts/corpus/amendments/canton-posavski-zakon-o-obrazovanju-odraslih.json, each edit naming the amending article it carries out; every word an edit inserts is checked against the amending law's text): 4/26 Zakon o izmjenama i dopunama Zakona o obrazovanju odraslih (adopted 18. 3. 2026, published 31. 3. 2026, in force 1. 4. 2026): čl. 1-6 (čl. 2 tač. s, 7, 8, 9, 11, 30), čl. 7 (entry into force, the day after publication).",
+    "Amendment check (2026-12-17, MH-528): the chronological register for 2019 lists the act as published in 10/19 (page 589); the registers for 2020 to 2025 and the text of every issue of Narodne novine of 2026 (1/26 to 14/26, the last in the share on 2026-12-17) were searched for 'odraslih' and amending laws: the only amending law is 4/26, and there is no consolidated text. Bylaws of 2026 cite the act as '10/19' (7/26); the Government's work programme for 2026 (2/26) listed the amending law as planned. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched; its judgment of 29. 1. 2026 printed in 4/26 on the term 'županija' changes no word of this act, whose text is kept as published.",
+    "Edits applied: 4/26 čl. 1: replace čl. 2; 4/26 čl. 2: replace čl. 7; 4/26 čl. 2: replace čl. 11; 4/26 čl. 3: replace čl. 7; 4/26 čl. 3: replace_paragraph čl. 7; 4/26 čl. 4: replace čl. 8; 4/26 čl. 5: replace_paragraph čl. 9; 4/26 čl. 6: delete_paragraph čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace_paragraph čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace čl. 30; 4/26 čl. 6: replace čl. 30."
+  ]
+}

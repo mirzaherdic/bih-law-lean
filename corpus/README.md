@@ -645,6 +645,17 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   / "as replaced by" / "inserted by" with its gazette number and day of entry into force; paragraphs it only renumbered
   carry none. "Ovoga Zakona" in an article an amending law inserted is read as that amending law (a deadline counted
   from its entry into force). Leads noticed while reading: `documentation/leads/mh-157-zp-education.md`.
+  The canton's Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj (8/08, 10/16, 11/22, 6/26) and Zakon o
+  obrazovanju odraslih (10/19, 4/26) (MH-528) number their paragraphs '(1)', so `st. P` is the printed number; they use
+  the MH-418 addressees with the canton's bodies above, `preschool institution (governing board; Upravno vijeće)` (the
+  'Upravni odbor' until 6/26), `local self-government unit (municipal/city administration body for education;
+  Općinska/Gradska služba nadležna za odgoj i obrazovanje)`, `cantonal ministry of health`, `adult education provider
+  (formal; organizator formalnog obrazovanja odraslih)`, `programme deliverer (izvođač programa)`, `Chamber of Commerce
+  (Gospodarska komora Županije Posavske)`, `Tripartite Advisory Council (Tripartitno savjetodavno vijeće)`. List labels
+  printed out of step with the items (8/08 čl. 20 st. 2, Word's numbering; 6/26's čl. 28 st. 3) stay as printed: the
+  first line of a split item carries the item's norm, the next label's line a norm on what it completes. Value keys
+  `age_years_above`, `work_experience_years_above` / `_below` (exclusive bounds), `level_max` (a level of education).
+  Leads: `documentation/leads/mh-528-zp-preschool-adult.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script

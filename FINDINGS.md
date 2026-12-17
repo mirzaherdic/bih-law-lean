@@ -4129,7 +4129,7 @@ Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Le
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **54** · reference to a deleted provision: **14** · repeated word: **14**
+Total: broken reference to another act: **1** · broken internal reference: **55** · reference to a deleted provision: **14** · repeated word: **14**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -4195,6 +4195,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00083 (probable, broken internal reference) čl. 2: “stavka 1., točke 1. ovoga članka” → čl. 2 st. 1 tač. 1. canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena čl. 2 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 2 indents (1, 2). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonPosavskiPravilnikOUvjetimaRadaZdravstvenihDjelatnikaUJ.lint_00083`
+
+### corpus/canton-posavski/zakon-o-obrazovanju-odraslih
+
+broken internal reference: 1
+
+- LINT-00084 (probable, broken internal reference) čl. 55: “članka 22. stavak (2)” → čl. 22 st. 2. canton-posavski/zakon-o-obrazovanju-odraslih čl. 22 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOObrazovanjuOdraslih.lint_00084`
 
 ### corpus/canton-posavski/zakon-o-visokom-obrazovanju
 
