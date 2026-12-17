@@ -1350,13 +1350,34 @@ yearly 'Kronološki registar' of 1998–2009, 2015 and 2018–2025, and for the 
 and Social Policy's page on zupanijaposavska.ba lists no regulations; the site's media library holds only drafts and
 calls for funding. A commercial register (paragraf.ba, not used for text) lists the same amending law 7/26.
 
+**Implementing bylaws (MH-522).** Searched on 2026-12-17 in the same share: the text of every issue of Narodne novine
+from 6/03 to 14/26 (Word files 2003–2009, PDFs with a text layer from 2010; 335 files) for enacting clauses citing the
+Zakon o zdravstvenoj zaštiti of the Županija ('Na temelju / Temeljem … Zakona o zdravstvenoj zaštiti („Narodne novine
+Županije Posavske" …)', not those citing the FBiH law in Službene novine FBiH) and for rulebook, instruction and order
+titles on health. Besides the acts below, the hits are individual acts (appointments of boards and directors, consents
+to statutes, commissions for the conditions of work of named institutions, the founding decision of the Zavod za javno
+zdravstvo 2/04, the consent to its statute 1/10 and the statute itself in 11/22, the exam board's appointment 1/22). No rulebook was found on the liječnički konzilij (čl. 26 st. 5) or on the
+inspector's card and record (čl. 104a st. 3), for which 7/26 čl. 28 gave the minister 90 days from 13. 6. 2026; the
+working hours (čl. 68 st. 9, čl. 127) are set by the Naputak 11/25.
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | canton-posavski | Zakon o zdravstvenoj zaštiti (Assembly, 28.11.2003, Broj 01-02-162/03) | 6/03 | '2000-2009/2003/Broj 6-03.doc' (Word 97; list labels from the document's list tables) | **Ingested** (MH-159), `scripts/corpus/zp_health.py`, with 1/13, 13/19, 7/26 applied |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (31.01.2013) | 1/13 | '2010-2019/2013/Narodne Novine NN Broj 1-13.pdf' | Applied (9 articles) |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (3.12.2019) | 13/19 | '2010-2019/2019/Narodne novine ŽP broj 13_.pdf' | Applied (20 articles) |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (26.05.2026) | 7/26 | '2026/Narodne novine ŽP br. 7.pdf' | Applied (27 articles; čl. 28, the 90 days for the minister's regulations, stays in the amending law) |
-| canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | Not ingested (a bylaw; filed as a follow-up) |
+| canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | **Ingested** (MH-522), `scripts/corpus/zp_health.py`, with Prilog 1 (the register's form) |
+| canton-posavski | Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih djelatnika više i srednje stručne spreme (the minister, under čl. 80, 126) | 3/25 | '2025/Narodne novine ŽP br. 3.pdf' | **Ingested** (MH-522); Prilog 1–7 (plan and programme, forms) not ingested |
+| canton-posavski | Pravilnik o vježbeničkom stažu i stručnom ispitu zdravstvenih djelatnika (the minister, under čl. 80, 126 t. 1, 2), amended by the Pravilnik o izmjenama i dopuni 9/13 and the Pravilnik o dopunama 1/14 | 4/04, 9/13, 1/14 | '2000-2009/2004/Broj 4-04.doc' and the PDFs of 9/13, 1/14 | Not ingested: repealed by 3/25 čl. 28 from 19. 3. 2025 |
+| canton-posavski | Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu (the minister, under čl. 77a) | 9/13 | '2010-2019/2013/Narodne Novine NN Broj 9-13.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Pravilnik o uvjetima rada zdravstvenih djelatnika u javnim zdravstvenim ustanovama izvan punog radnog vremena (the minister, under čl. 126 st. [1 t.] 4 with čl. 70 st. 3) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9) | 11/25 | '2025/Narodne novine ŽP br. 11.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9 and čl. 127) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | Not ingested: repealed by the Naputak 11/25 (čl. 16) |
+| canton-posavski | Odluka o utvrđivanju visine naknade upravnih vijeća zdravstvenih ustanova u Županiji Posavskoj (the minister, under čl. 40 st. 4; a general decision) | 4/23 | '2023/Narodne novine ŽP br. 4_.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Odluka o utvrđivanju visine mjesečne naknade za rad predsjednika i članova Upravnih vijeća ustanova zdravstvene zaštite u Županiji Posavskoj (the minister, under čl. 40 st. 4) | 2/12 | '2010-2019/2012/Narodne Novine NN Broj 2-12.pdf' | Not ingested: repealed by 4/23 (point III) |
+| canton-posavski | Odluka o organizaciji hitne medicinske pomoći za područje općina Orašje i Domaljevac-Šamac (the minister, under čl. 68 st. 9) | 4/14 | '2010-2019/2014/Narodne Novine NN Broj 4-14.pdf' | Not ingested: an organisational decision addressed to two named health centres and the health insurance institute (shared night and weekend duty from 1. 7. 2014), not a rulebook; whether it still applies was not established |
+| canton-posavski | Naredba o određivanju uspostavljanja «Humanitarne ljekarne» (the minister, under čl. 53, 54) | 3/14 | '2010-2019/2014/Narodne Novine NN Broj 3-14.pdf' | Not ingested: a temporary order for the 2014 floods (a provisional branch of the hospital pharmacy), not a bylaw |
+| canton-posavski | Program mjera zdravstvene zaštite o pružanju zdravstvenih usluga iz obveznog zdravstvenog osiguranja (the Ministry, under čl. 17; yearly, e.g. for 2022 in 17/21, for 2023 in 16/22, and for 2024–2027) | 17/21 … | the yearly issues | Not ingested: a yearly plan of health care measures (tables of services and teams), not a rulebook |
 
 ## FBiH law on citizenship of the Federation (MH-517)
 
