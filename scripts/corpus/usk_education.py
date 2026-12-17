@@ -410,7 +410,18 @@ def cut(lines: list[str], act: dict) -> list[str]:
     number = lines.index(act["number"])
     start = next(i for i in range(number, len(lines)) if lines[i] == act["start"])
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
-    return lines[start:end]
+    # Lines of the issue's masthead that the PDF draws inside the act's text (12/17: the title block of the first
+    # page, read after the first column; MH-150), each dropped once and only where the act lists it.
+    drop = list(act.get("drop", ()))
+    kept = []
+    for line in lines[start:end]:
+        if drop and line == drop[0]:
+            drop.pop(0)
+            continue
+        kept.append(line)
+    if drop:
+        raise SystemExit(f"{act['title']}: masthead lines not found: {drop}")
+    return kept
 
 
 def broken(a: str, b: str) -> bool:

@@ -72,6 +72,16 @@ class RecipeTest(unittest.TestCase):
                                  "(1) Osnovna škola je ustanova u kojoj se obavlja obrazovanje."])
         self.assertEqual(len(joined), 1)
 
+    def test_cut_drops_listed_masthead_lines_once(self):
+        """12/17 (MH-150): the first page's title block is read inside čl. 3 st. (2); only the listed lines go."""
+        act = {"title": "T", "number": "460.", "start": "ZAKON", "drop": ["BIHAĆ", "Izdanje na bosanskom jeziku"]}
+        lines = ["459.", "460.", "Na osnovu …", "ZAKON", "Član 3.", "(2) … zakonskim i podzakonskim propisima.",
+                 "BIHAĆ", "Izdanje na bosanskom jeziku", "Član 4.", "BIHAĆ", "Broj: 01-02-1-550/17"]
+        self.assertEqual(usk.cut(lines, act), ["ZAKON", "Član 3.", "(2) … zakonskim i podzakonskim propisima.",
+                                               "Član 4.", "BIHAĆ"])
+        with self.assertRaises(SystemExit):
+            usk.cut(lines, {**act, "drop": ["SLUŽBENI GLASNIK"]})
+
     def test_move_titles(self):
         articles = [
             {"article": "čl. 1", "part": "POGLAVLJE XIV. STRUČNI ORGANI", "paragraphs": [
