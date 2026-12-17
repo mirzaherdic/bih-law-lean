@@ -164,7 +164,7 @@ def act : ActFacts where
     ⟨"čl. 147", 2, false⟩,
     ⟨"čl. 148", 1, false⟩,
     ⟨"čl. 149", 2, false⟩,
-    ⟨"čl. 150", 1, false⟩,
+    ⟨"čl. 150", 22, false⟩,
     ⟨"čl. 151", 5, false⟩,
     ⟨"čl. 152", 1, false⟩,
     ⟨"čl. 153", 5, false⟩,
