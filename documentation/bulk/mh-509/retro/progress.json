@@ -3106,55 +3106,59 @@
   },
   {
    "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
-   "changed_since_snapshot": false,
+   "changed_since_snapshot": true,
    "domain": "health",
    "in_sweep": true,
    "removed": false,
    "techniques": {
     "amendment_regression": {
-     "status": "unsupported"
+     "owner": "MH-238",
+     "status": "stale",
+     "why": "maintenance (scripts/maintenance/delta.py): amendment lint of acts amendment.py could not take here or that change later"
     },
     "dead_rule": {
      "owner": "MH-532",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
     },
     "definition_defect": {
-     "status": "searched"
+     "owner": "MH-531",
+     "status": "stale",
+     "why": "definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch"
     },
     "finite_case": {
      "owner": "MH-531",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
     },
     "gap": {
      "owner": "MH-532",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
     },
     "impossible_duty": {
      "owner": "MH-532",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
     },
     "joint_compliance": {
      "owner": "MH-531",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
     },
     "semantic": {
      "owner": "MH-532",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
     },
     "temporal_scope": {
      "owner": "MH-532",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
     },
     "threshold_grid": {
      "owner": "MH-531",
-     "status": "partial",
+     "status": "stale",
      "why": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
     }
    }
@@ -14316,9 +14320,9 @@
  ],
  "snapshot_commit": "2946c1249352141a2edf7623b22986f5208a2acb",
  "totals": {
-  "clean": 381,
-  "closed_not_clean": 103,
+  "clean": 380,
+  "closed_not_clean": 102,
   "open_dispositioned": 245,
-  "open_owned": 1861
+  "open_owned": 1863
  }
 }

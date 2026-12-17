@@ -27,6 +27,8 @@ text in a Latin one with `yu_font.decode`; the act's notes name the font and its
 copyright in BiH, but commercial consolidated editions and their notes can be: take text from
 official gazettes and parliament or government sites, not from paid databases.
 
+A scan with no text layer is transcribed by hand from renderings (`scripts/corpus/transcribed/`, one file per act, `=== str. N` page markers) and checked by its recipe against what a text layer of the same act gives (another language version, an official page). `scripts/corpus/g4.py` renders CCITT fax pages; `--place` draws a mixed raster page (a JPEG background with CCITT masks over it, as office scanners write them) with each image where the page puts it and the background's dark marks, which can hold list dashes (`jpeg_gray.py`; MH-524).
+
 `articles.jsonl` and `meta.json` are written by `scripts/corpus/fetch_act.py` (see its `--help`;
 sources and URL patterns per legal order are in `SOURCES.md`). `article` is always in Latin
 (`čl. 12`, `čl. 12a`) so ids stay ASCII-friendly, also for Cyrillic texts; `part` (the enclosing

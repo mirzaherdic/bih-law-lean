@@ -8,6 +8,8 @@ reading of the leads is in `REVIEW.md`; the batch's own report (tools, leads) is
 
 Corpus at `2946c1249352`: 259 acts, 229 extracted (in the sweep), 30 not extracted (owned by their extraction issue or a recorded reason, below).
 
+Changed since the snapshot (ledger entries stale, act open again): 1: `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama`
+
 | Act not extracted | Owner | Reason |
 |---|---|---|
 | `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine` | MH-75 | Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments) |
@@ -52,11 +54,11 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 | threshold_grid | 1 | 0 | 228 | 0 | 0 |
 | dead_rule | 1 | 0 | 228 | 0 | 0 |
 | impossible_duty | 1 | 0 | 228 | 0 | 0 |
-| definition_defect | 229 | 0 | 0 | 0 | 0 |
+| definition_defect | 228 | 0 | 1 | 0 | 0 |
 | gap | 0 | 0 | 229 | 0 | 0 |
 | temporal_scope | 0 | 0 | 229 | 0 | 0 |
 | joint_compliance | 5 | 0 | 224 | 0 | 0 |
-| amendment_regression | 130 | 99 | 0 | 0 | 0 |
+| amendment_regression | 130 | 98 | 1 | 0 | 0 |
 
 Owners of the open work (`retro/dispositions.json`):
 
@@ -105,4 +107,4 @@ Reread this far: 0.
 
 `retro/progress.json` holds, per snapshot act and technique, the ledger status and the owner of what is open. A continuation session writes its record, rebuilds the ledger and runs `retro.py build`; nothing else is kept by hand but `retro/dispositions.json`.
 
-Totals (pairs): clean 381, closed_not_clean 103, open_dispositioned 245, open_owned 1861
+Totals (pairs): clean 380, closed_not_clean 102, open_dispositioned 245, open_owned 1863
