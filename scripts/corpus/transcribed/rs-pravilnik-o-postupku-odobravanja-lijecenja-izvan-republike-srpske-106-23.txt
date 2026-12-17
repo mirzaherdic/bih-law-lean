@@ -4,8 +4,11 @@
 # Прилог 3 (the assessment of the insured person's health, p. 31), printed after the act, are left out.
 # Transcribed from renderings of the Fund's PDF (zdravstvo-srpske.org): a scan traced to filled vector paths, with no
 # text layer and no images, page by page with scripts/corpus/render_outlines.py (column crops at --scale 3.5; MH-425).
-# Nothing in this file can be machine-checked. Every column was proofread a second time at --scale 5, and the unusual
-# spots ('из ст 1. и 2.' in čl. 15 st. 3, 'Иноообразац' in čl. 23 st. 2) at --scale 10-12; they are printed so.
+# Every column was proofread a second time at --scale 5, and the unusual spots ('из ст 1. и 2.' in čl. 15 st. 3,
+# 'Иноообразац' in čl. 23 st. 2) at --scale 10-12; they are printed so. Machine-checked since MH-461: every build reads
+# the traced glyphs with scripts/corpus/outline_text.py (glyph table outline_glyphs/rs-pravilnik-o-lijecenju-izvan-rs-
+# 106-23.json) and compares the reading word by word with this file, from the enacting sentence to 'Број: 11/06-505-
+# 186/23'; all 3651 words agree except two line breaks after 'и/' (čl. 8 st. 1, čl. 10 st. 2), artefacts of the reader.
 # One line per paragraph, list item or title, in reading order (left column, then right column); '=== str. N ==='
 # starts gazette page N; '+CONT+ ' marks a line that goes on from the line before (a paragraph broken by the page; a
 # word the page breaks is written whole after the mark); [[x]] would mark a reading the rendering leaves uncertain (none
