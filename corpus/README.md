@@ -340,6 +340,21 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   indications, one per bullet; `refs` the articles of the column 'Члан из Правилника'; the quote is the whole row. The
   column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
   hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
+- The Posavski health bylaws (MH-522; Croatian text: 'članak', 'stavak', 'točka'; the minister's rulebooks 3/25, 9/13, 7/04
+  and 12/26, the Naputak o radnom vremenu 11/25 and the board-fee decision 4/23, whose points I–IV are `čl. I`–`čl. IV`) use
+  the MH-125 addressees in the words of the law's norms (`ministry (Ministarstvo zdravstva i socijalne politike Županije
+  Posavske)`, `minister (…)`, `head of health care institution (ravnatelj …)`, `chamber (nadležna komora)`, `governing board
+  (Upravno vijeće)`) and add `intern (pripravnik)`, `candidate (kandidat)`, `examination board (ispitno povjerenstvo)`,
+  `secretary of the examination board (tajnik povjerenstva)`, `health worker (higher or secondary education; …)`,
+  `private practitioner (nositelj privatne prakse)`, `worker (djelatnik)` and `employer (health care institution)` for the
+  working-hours instruction, `authorised official of the Ministry`. 9/13 numbers no paragraph (`st. P` by position, as the
+  law). Lists printed '1.' or with dashes get one norm per item on the paragraph ("(item N) …"). Value keys besides the
+  MH-125 ones: `period_years_min`, `deadline_days_min` (a resit 'najranije u roku od 30 dana'), `fraction` ("1/3" of full
+  working hours), `break_minutes`, `hours_min`, `period_hours_min`, `days_per_week`, times as strings (`start_time`,
+  `end_time`, `first_shift_start` … `third_shift_end`, `first_turn_start` …, `second_shift_start_two_teams`) and the board
+  fees `amount_km_chair` / `amount_km_member`. A provision that only points to an annex not ingested (3/25 Prilog 1–7)
+  carries the condition "the annex is not ingested"; a reference to the repealed rulebook 4/04 (9/13 čl. 4, 7, 11) carries
+  the repeal by 3/25 čl. 28 as a condition.
 - The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space, equipment and staff of the cantonal hospital)
   numbers no paragraph, so `st. P` is the P-th printed line that is not a list item (`line_paragraphs`), as the act's
   own 'stava 1. ovog člana' counts. Addressees: `health care institution (bolnica: Kantonalna bolnica)`, a department or

@@ -1,0 +1,244 @@
+{
+ "definition_questions_read": true,
+ "earlier_deferrals_to_mh509": {
+  "MH-494": [
+   "finite_case"
+  ],
+  "MH-500": [
+   "finite_case"
+  ],
+  "MH-506": [
+   "gap",
+   "joint_compliance",
+   "temporal_scope"
+  ],
+  "MH-508": [
+   "dead_rule",
+   "finite_case",
+   "gap",
+   "impossible_duty",
+   "joint_compliance",
+   "semantic",
+   "temporal_scope",
+   "threshold_grid"
+  ],
+  "MH-520": [
+   "dead_rule",
+   "gap",
+   "impossible_duty",
+   "semantic"
+  ],
+  "_note": "taken over by MH-531 (finite_case, threshold_grid, joint_compliance) and MH-532/MH-533 (the reading techniques) by domain"
+ },
+ "findings_reviewed": {},
+ "owners": [
+  {
+   "domains": null,
+   "issue": "MH-531",
+   "techniques": [
+    "threshold_grid",
+    "finite_case",
+    "joint_compliance"
+   ],
+   "what": "bulk continuation 1: schedules for the 210 eligible groups (amounts, percentages, counted units since MH-525), category and composition leads, and the threshold rechecks of existing findings"
+  },
+  {
+   "domains": [
+    "procurement",
+    "labour",
+    "administrative-procedure",
+    "taxes",
+    "banking",
+    "pensions",
+    "health"
+   ],
+   "issue": "MH-532",
+   "techniques": [
+    "semantic",
+    "dead_rule",
+    "impossible_duty",
+    "gap",
+    "temporal_scope"
+   ],
+   "what": "bulk continuation 2: the reading techniques, and the temporal rechecks of existing findings, for these domains"
+  },
+  {
+   "domains": [
+    "education",
+    "property",
+    "internal-affairs",
+    "spatial-planning",
+    "constitutions",
+    "elections",
+    "other"
+   ],
+   "issue": "MH-533",
+   "techniques": [
+    "semantic",
+    "dead_rule",
+    "impossible_duty",
+    "gap",
+    "temporal_scope"
+   ],
+   "what": "bulk continuation 3: the reading techniques, and the temporal rechecks of existing findings, for these domains"
+  },
+  {
+   "domains": null,
+   "issue": "MH-238",
+   "techniques": [
+    "amendment_regression"
+   ],
+   "what": "maintenance (scripts/maintenance/delta.py): amendment lint of acts amendment.py could not take here or that change later"
+  },
+  {
+   "domains": null,
+   "issue": "MH-531",
+   "techniques": [
+    "definition_defect"
+   ],
+   "what": "definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch"
+  }
+ ],
+ "results": {
+  "changed_or_rejected": [],
+  "confirmations": [
+   "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading"
+  ],
+  "duplicates": [
+   "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)"
+  ],
+  "new_candidates": [
+   "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
+   "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534"
+  ]
+ },
+ "semantic_prior_stage": "not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead",
+ "throughput": [
+  "batch over 229 acts: select 90 s, triage 67 s, definitions.py 8 s, consolidation under 1 s; a rerun of unchanged input 0.1 s (nothing rewritten)",
+  "definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over",
+  "amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)",
+  "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)"
+ ],
+ "unextracted": {
+  "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "brcko/zakon-o-porezu-na-dobit": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "brcko/zakon-o-porezu-na-dohodak": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine": {
+   "owner": "MH-81",
+   "reason": "Extract norms: company laws (Todo), then its Find candidates stage"
+  },
+  "brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine": {
+   "owner": "MH-81",
+   "reason": "Extract norms: company laws (Todo), then its Find candidates stage"
+  },
+  "brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "ingested as context to certify BIH-0010/0011 (MH-254); no extraction planned"
+  },
+  "fbih/odluka-kojom-se-deblokira-imenovanje-vlade-federacije-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "an instrument mapped into the FBiH Constitution's articles (MH-59); its text is searched there, not extracted on its own"
+  },
+  "fbih/odluka-kojom-se-donose-amandmani-na-ustav-federacije-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "an amending instrument mapped into the FBiH Constitution's articles (MH-59); no articles of its own"
+  },
+  "fbih/odluka-kojom-se-ispravlja-prijevod-zvanicne-odluke-visokog-predstavnika-kojom-se-proglasavaju-izmjene-i-dopune-ustava-federacije-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "a translation correction mapped into the FBiH Constitution (MH-59); no norms of its own"
+  },
+  "fbih/uredba-o-naknadama-koje-nemaju-karakter-place": {
+   "owner": null,
+   "reason": "ingested as a tax context act (MH-296) after the tax-bylaw extraction stage had run; no extraction issue: outside this sweep until one is filed"
+  },
+  "fbih/uredba-o-naknadama-troskova-za-sluzbena-putovanja": {
+   "owner": null,
+   "reason": "ingested as a tax context act (MH-298) after the tax-bylaw extraction stage had run; no extraction issue: outside this sweep until one is filed"
+  },
+  "fbih/zakon-o-drzavljanstvu-federacije-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "ingested as context to decide BIH-0400 (MH-517); no extraction planned"
+  },
+  "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "fbih/zakon-o-porezu-na-dobit": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "fbih/zakon-o-porezu-na-dohodak": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "fbih/zakon-o-posredovanju-u-zaposljavanju-i-socijalnoj-sigurnosti-nezaposlenih-osoba": {
+   "owner": null,
+   "reason": "ingested as context for BIH-0050 (MH-280); no extraction planned"
+  },
+  "fbih/zakon-o-privrednim-drustvima": {
+   "owner": "MH-81",
+   "reason": "Extract norms: company laws (Todo), then its Find candidates stage"
+  },
+  "fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine": {
+   "owner": "MH-81",
+   "reason": "Extract norms: company laws (Todo), then its Find candidates stage"
+  },
+  "fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca": {
+   "owner": null,
+   "reason": "ingested as context for BIH-0050 (MH-280); no extraction planned"
+  },
+  "fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti": {
+   "owner": null,
+   "reason": "ingested as context for BIH-0050 (MH-283); no extraction planned"
+  },
+  "rs/zakon-o-poreskom-postupku-republike-srpske": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "rs/zakon-o-porezu-na-dobit": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "rs/zakon-o-porezu-na-dohodak": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj": {
+   "owner": "MH-81",
+   "reason": "Extract norms: company laws (Todo), then its Find candidates stage"
+  },
+  "state/zakon-o-akcizama-u-bosni-i-hercegovini": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "state/zakon-o-porezu-na-dodatu-vrijednost": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "state/zakon-o-postupku-indirektnog-oporezivanja": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini": {
+   "owner": "MH-75",
+   "reason": "Extract norms: tax laws (Backlog; an earlier session's uncommitted norms are in .worktrees/mh-75, see its comments)"
+  },
+  "state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine": {
+   "owner": null,
+   "reason": "the first fetcher's test act (MH-52); outside the roadmap's domains; no extraction planned"
+  }
+ }
+}
