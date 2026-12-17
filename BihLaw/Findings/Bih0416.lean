@@ -2,7 +2,7 @@ import BihLaw.Core
 import BihLaw.Defeasible
 
 /-!
-# BIH-0413: the Federal Ministry of Internal Affairs takes over a cantonal ministry's federal tasks on its own finding (Zakon o unutrašnjim poslovima FBiH čl. 67) vs a federal body executes a canton's federal tasks only on the Government's decision (Zakon o organizaciji organa uprave čl. 85 st. 3)
+# BIH-0416: the Federal Ministry of Internal Affairs takes over a cantonal ministry's federal tasks on its own finding (Zakon o unutrašnjim poslovima FBiH čl. 67) vs a federal body executes a canton's federal tasks only on the Government's decision (Zakon o organizaciji organa uprave čl. 85 st. 3)
 
 Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine (Službene novine Federacije BiH 81/14) and
 Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 35/05),
@@ -45,7 +45,7 @@ whether the federal body performs the tasks directly. 'teže štetne posljedice'
 alternative.
 -/
 
-namespace BihLaw.Findings.Bih0413
+namespace BihLaw.Findings.Bih0416
 
 /-- A federal law's tasks that a federal law entrusts to a cantonal body, which does not perform them. -/
 structure Case where
@@ -139,7 +139,7 @@ def otherFederalLaw : Case :=
 
 /-- Same legal order and rank, two acts, 81/14 the later one, and the Zakon o organizaciji organa uprave
 not narrower (it also governs `otherFederalLaw`): *lex posterior* settles the collision for 81/14, and
-no rule points back. The rejection of BIH-0413 on reading (ii), proved. -/
+no rule points back. The rejection of BIH-0416 on reading (ii), proved. -/
 theorem settled : Settled directExecution onlyByDecision := by
   refine ⟨⟨.posterior, rfl, rfl, rfl, by decide, by decide, by decide⟩, ?_⟩
   intro β hp
@@ -175,4 +175,4 @@ theorem not_genuine : ∀ s, ¬ GenuineConflictAt directExecution onlyByDecision
 theorem not_genuine_incorporated : ∀ s, ¬ GenuineConflictAt directExecutionIncorporated onlyByDecision s :=
   fun s hg => compatible_incorporated s hg.1
 
-end BihLaw.Findings.Bih0413
+end BihLaw.Findings.Bih0416

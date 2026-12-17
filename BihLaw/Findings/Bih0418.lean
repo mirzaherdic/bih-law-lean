@@ -2,7 +2,7 @@ import BihLaw.Core
 import BihLaw.Defeasible
 
 /-!
-# BIH-0415: the federal minister may order an administration within the ministry to carry out particular tasks (Zakon o organizaciji organa uprave čl. 44 st. 2 tač. 4) vs the minister's supervision of the Federal Police Administration excludes the execution of its operational tasks (Zakon o unutrašnjim poslovima FBiH čl. 64 st. 1)
+# BIH-0418: the federal minister may order an administration within the ministry to carry out particular tasks (Zakon o organizaciji organa uprave čl. 44 st. 2 tač. 4) vs the minister's supervision of the Federal Police Administration excludes the execution of its operational tasks (Zakon o unutrašnjim poslovima FBiH čl. 64 st. 1)
 
 Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 35/05)
 and Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine (Službene novine Federacije BiH 81/14),
@@ -29,7 +29,7 @@ Modelling choices. The situation type is a task within the competence of a feder
 composition of a federal ministry. Conduct: whether the minister orders its execution (and a deadline).
 -/
 
-namespace BihLaw.Findings.Bih0415
+namespace BihLaw.Findings.Bih0418
 
 /-- A task within the competence of a federal administration in the composition of a federal ministry. -/
 structure Case where
@@ -90,7 +90,7 @@ theorem more_specific : MoreSpecific noOperationalOrders ordersTasks :=
   ⟨fun _ _ => trivial, ⟨otherAdministration, trivial, fun h => Bool.noConfusion h.1⟩⟩
 
 /-- Same legal order and rank; 81/14 is the later act and the narrower norm, and nothing points to the
-ZOOU: the collision is settled for 81/14. The rejection of BIH-0415, proved. -/
+ZOOU: the collision is settled for 81/14. The rejection of BIH-0418, proved. -/
 theorem settled : Settled noOperationalOrders ordersTasks := by
   refine ⟨⟨.posterior, rfl, rfl, rfl, by decide, by decide, by decide⟩, ?_⟩
   intro β hp
@@ -117,4 +117,4 @@ theorem prevails_specialis : PrevailsBy .specialis noOperationalOrders ordersTas
 theorem not_genuine : ∀ s, ¬ GenuineConflictAt ordersTasks noOperationalOrders s :=
   fun _ => not_genuine_of_settled (.inr settled)
 
-end BihLaw.Findings.Bih0415
+end BihLaw.Findings.Bih0418

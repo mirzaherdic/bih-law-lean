@@ -2,7 +2,7 @@ import BihLaw.Core
 import BihLaw.Defeasible
 
 /-!
-# BIH-0414: the federal inspection takes over a failing cantonal inspection's federal inspection tasks at once (Zakon o organizaciji organa uprave čl. 134 st. 1) vs a federal body executes a canton's federal tasks only on the Government's decision (čl. 85 st. 3); the cantonal–municipal pair likewise (čl. 136 with čl. 134 st. 1 vs čl. 88 st. 1)
+# BIH-0417: the federal inspection takes over a failing cantonal inspection's federal inspection tasks at once (Zakon o organizaciji organa uprave čl. 134 st. 1) vs a federal body executes a canton's federal tasks only on the Government's decision (čl. 85 st. 3); the cantonal–municipal pair likewise (čl. 136 with čl. 134 st. 1 vs čl. 88 st. 1)
 
 Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 35/05),
 as published (no amending act found, MH-513). Rejected candidate, proved here (MH-523).
@@ -37,7 +37,7 @@ govern and nothing collides. That restriction is in the type, so it applies to b
 whether the higher-level body (its inspection) performs the task itself.
 -/
 
-namespace BihLaw.Findings.Bih0414
+namespace BihLaw.Findings.Bih0417
 
 /-- A task that a federal (cantonal) law entrusts to a body of the lower level, with no decision of the
 Government of the Federation under čl. 85 st. 3 (no order of the cantonal government under čl. 88 st. 1). -/
@@ -135,7 +135,7 @@ theorem more_specific_cantonal : MoreSpecific inspectionTakeoverCanton onlyByOrd
   ⟨fun _ _ => trivial, ⟨otherTask, trivial, fun h => Bool.noConfusion h.1⟩⟩
 
 /-- Same act, rank and legal order, čl. 134 st. 1 strictly narrower, no clause on priority: *lex
-specialis* settles the collision for čl. 134 st. 1. The rejection of BIH-0414, proved. -/
+specialis* settles the collision for čl. 134 st. 1. The rejection of BIH-0417, proved. -/
 theorem settled : Settled inspectionTakeover onlyByDecision :=
   settled_specialis_within_act rfl rfl rfl more_specific (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
@@ -150,4 +150,4 @@ theorem not_genuine : ∀ s, ¬ GenuineConflictAt inspectionTakeover onlyByDecis
 theorem not_genuine_cantonal : ∀ s, ¬ GenuineConflictAt inspectionTakeoverCanton onlyByOrder s :=
   fun _ => not_genuine_of_settled (.inl settled_cantonal)
 
-end BihLaw.Findings.Bih0414
+end BihLaw.Findings.Bih0417
