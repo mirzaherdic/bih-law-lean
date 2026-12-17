@@ -1036,6 +1036,21 @@ law, 79/20, and 73/08, an amending law of the earlier law 4/02) and the act list
 | rs | Zakon o sportu Republike Srpske (79/20; repealed the law 4/02, 66/03, 73/08, 102/08) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-sportu-republike-srpske` (`Pr zakona o sportu RS - lat_la.zip`, DOCX, Word list numbering; the Cyrillic `… - cir_ci.zip` is a legacy .doc). Gazette page of 79/20 (the issue's pages with the act, Cyrillic, text layer): High Judicial and Prosecutorial Council of BiH, `portalfo1.pravosudje.ba/vstvfo-api/vijest/download/88052` ('Zakon o sportu RS-79-2020.pdf'), found by a web search | **Ingested** (MH-433), `scripts/corpus/rs_sport.py`; 44 corrections to the gazette; norms for the athletes' and health-care provisions only (`norms_partial`) |
 | rs | Pravilnik o zdravstvenoj zaštiti sportista (47/21; Ministry of Health and Social Welfare, under the law's čl. 121) | not searched | Not ingested: filed MH-439 |
 
+## Non-contentious procedure law (MH-440)
+
+The RS Zakon o vanparničnom postupku, parent law of the Ministry of Justice's Pravilnik on the register of wills (6/26, čl.
+207 st. 3; found in MH-434) and, through it, of the Notary Chamber's fee decision 35/26. Recipe:
+`scripts/corpus/rs_noncontentious.py` (rs_education.build). Searched on 2026-12-17: the National Assembly of RS's adopted laws
+(`combine=vanparničnom`: five law pages, the law, three amending laws and the 74/05 amendment of the 1989 law); the Ministry of
+Justice of RS's folder `mpr/Documents/` in the Wayback Machine (the CDX list MH-399 made); the High Judicial and Prosecutorial
+Council's portal (downloads 18127 and 17285, typed copies posted by courts); act lists of Službeni glasnik Republike Srpske
+2009–2026 (`gazette_toc.py --gazette rs --from 2009 --to 2026 --match VANPARNI`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Zakon o vanparničnom postupku (National Assembly) | 36/09, 91/16, 16/23, 27/24 | Assembly ZIPs: 36/09 `Zakon_o_vanparnicnom_postupku_0.zip` (legacy .doc, paragraph and section numbers kept as Word list numbering), 91/16 `Zakon o izmj i dop Zakona o van postupku_la.zip` (.doc; 'lj'/'nj' typed with a Cyrillic 'ј'), 16/23 `Zak o izmj Zakona o vanparnicnom postupku_la.zip` (DOCX), 27/24 `lat_zakon_o_izmj_i_dop_zakona_o_vanparnicnom_postupku_la.zip` (.doc; zero-width non-joiners in 'd‌jeteta'). No gazette page found; the base text was compared with the Ministry of Justice of RS's Cyrillic PDF of the law as adopted (`vladars.net/sr-sp-cyrl/vlada/ministarstva/mpr/Documents/zakon o vanparnicnom postupku.pdf`, Wayback Machine capture of 23 May 2012, the same file through February 2024): the same token for token once its paragraph and section numbers were put back. The courts' typed copies on the judicial portal (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/18127`: 36/09; `…/17285`: with 91/16) are edited (not the text) but agree with the 91/16 edits as applied. The Assembly's pages date 16/23 and 27/24 three to seven days after the act lists (20. 2. 2023, 26. 3. 2024); the act lists' dates are taken | **Ingested** (270 articles, 74 edits; 704 norms, coverage complete) |
+| rs | Constitutional Court decisions on the law | — | Act lists name decisions by number only; a web search and the citations in 91/16, 16/23, 27/24 and the rulebook 6/26 name none | None found (not conclusive) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
