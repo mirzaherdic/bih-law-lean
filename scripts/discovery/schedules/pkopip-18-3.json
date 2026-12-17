@@ -1,0 +1,138 @@
+{
+  "act_dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+  "act": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 68/16, 84/24",
+  "version": "the corpus rebuild of 68/16 with 84/24 applied (not an official consolidated text; 84/24 did not change čl. 18)",
+  "id": "pkopip-18-3",
+  "module": "Pkopip18s3",
+  "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 3: increase of the time standard for an excise payer by the amount of excise declared",
+  "situation": {
+    "name": "Control",
+    "doc": "A control of an excise payer, by the amount of excise declared for the periods it covers."
+  },
+  "measures": [
+    {
+      "field": "excise",
+      "name": "iznos prijavljene akcize",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 18 st. 3 tač. a",
+        "quote": "za iznos prijavljene akcize preko 5.000.000,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the increase of the st. 2 standard (at most N working days) the band fixes",
+    "values": [
+      {
+        "ctor": "d7",
+        "label": "do 7 radnih dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "do 5 radnih dana"
+      },
+      {
+        "ctor": "d3",
+        "label": "do 3 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every control of an excise payer: st. 3 increases the standard 'prilikom vršenja kontrole obveznika akcize', for every amount of excise declared (0 included)",
+    "evidence": {
+      "article": "čl. 18 st. 3",
+      "quote": "Vremenski standard iz stavka (2) ovog člana se uvećava prilikom vršenja kontrole obveznika akcize za periode koji su predmet kontrole"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 18 st. 3 tač. a",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-3-ta",
+      "when": [
+        [
+          "gt",
+          "excise",
+          5000000
+        ]
+      ],
+      "out": "d7",
+      "evidence": "za iznos prijavljene akcize preko 5.000.000,00 KM, do 7 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 3 tač. b",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-3-tb",
+      "when": [
+        [
+          "gt",
+          "excise",
+          1000000
+        ],
+        [
+          "le",
+          "excise",
+          5000000
+        ]
+      ],
+      "out": "d5",
+      "evidence": "za iznos prijavljene akcize preko 1.000.000,00 KM do 5.000.000,00 KM, do 5 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 3 tač. c",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-3-tc",
+      "when": [
+        [
+          "le",
+          "excise",
+          1000000
+        ]
+      ],
+      "out": "d3",
+      "evidence": "za iznos prijavljene akcize do 1.000.000,00 KM, do 3 radnih dana"
+    }
+  ],
+  "readings": [
+    "Measure in whole KM, as written; 'preko X' strictly above X, 'do X' inclusive: the three bands meet without overlap or hole.",
+    "'do 3 radnih dana' (tač. c, so printed) is the label of the lowest band.",
+    "Only the increase is searched here; the resulting standard (st. 2 band plus this increase) is a sum, which the grid does not take (pkopip-18-2 lists st. 3 as unsupported for that reason)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 18 st. 4",
+      "quote": "Vremenski standard se računa od datuma stvarnog početka kontrole do datuma stvarnog završetka kontrole",
+      "status": "unsupported",
+      "why": "how the standard is counted (days between two dates): no condition or outcome of the bands"
+    },
+    {
+      "article": "čl. 18 st. 5",
+      "quote": "šef kontrolne grupe može odrediti vrijeme za vršenje kontrole ne pridržavajući se vremenskih standarda propisanih stavovima (2) i (3) ovog člana u slučajevima postojanja saznanja o objektivnim okolnostima",
+      "status": "unsupported",
+      "why": "a permission to depart from every band on an open term ('objektivnim okolnostima'): it applies to all bands alike, so it can neither create nor remove a collision between two of them; not searched"
+    },
+    {
+      "article": "čl. 18 st. 6",
+      "quote": "Izuzetno, vremenski standardi definirani stavom (2) i (3) ovog člana neće se primjenjivati u kontrolama kod poreznih obveznika kod kojih se procjenom utvrdi da je, u određenom vremenskom periodu, potreban stalni nadzor ovlaštenog lica UIO.",
+      "status": "unsupported",
+      "why": "an exception for every band alike (taxpayers under permanent supervision, decided by assessment): the situation type is restricted to controls outside it, for every rule"
+    },
+    {
+      "article": "čl. 18 st. 7",
+      "quote": "Rok za vršenje kontrole u okviru šest mjeseci može se produžiti",
+      "status": "unsupported",
+      "why": "the extension of the control period (six months): another measure, counted in months, which run.py's evidence check does not take"
+    },
+    {
+      "article": "čl. 18 st. 9",
+      "quote": "Vrijeme za vršenje kontrole se određuje u skladu sa vremenskim standardima iz stava (2) i (3).",
+      "status": "unsupported",
+      "why": "the duty that makes the bands binding when the time is set; the bands are its content (the schedule's outcomes)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

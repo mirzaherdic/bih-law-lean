@@ -1,0 +1,113 @@
+# Bulk runs of the supported searches (MH-508)
+
+Lexifina rollout 3. Bulk runs take their acts from the coverage ledger (`documentation/ledger/`, MH-507). For each
+act they triage the material the deterministic tools take and run those tools where an evidence-linked input
+exists. They then write, in one place, what was searched, what was not and why, and the raw leads for a session
+to reread. There is no second legal parser and no new solver. Lean searches only schedules a session wrote from the
+article text, and `scripts/discovery/run.py` validates every schedule against `corpus/` first.
+
+| File | What |
+|---|---|
+| `scripts/bulk/triage.py` | leads per act: threshold-shaped clauses grouped by article and measure kind, categories, permissions next to duties, sets, exceptions, composition rules, definitions, bound-order dead-rule leads; ranked by domain impact |
+| `scripts/bulk/batch.py` | the batch runner: `run`, `check` (CI), `record` (a draft applicable-analysis record) |
+| `documentation/bulk/<id>/batch.json` | a batch's scope and budget, by hand |
+| `documentation/bulk/<id>/steps/` | step outputs (generated) |
+| `documentation/bulk/<id>/outcomes.jsonl`, `candidates.json`, `REPORT.md` | consolidated coverage outcomes, raw leads, the report (generated) |
+| `documentation/bulk/<id>/state.json` | each step's input key and last runtime (generated) |
+| `documentation/bulk/<id>/REVIEW.md` | the session's review of the leads, by hand |
+
+```bash
+python3 scripts/bulk/triage.py --outstanding --summary                      # rank every open act (about 65 s)
+python3 scripts/bulk/triage.py --outstanding --domain labour --technique threshold_grid --limit 5
+"$BIH_BURST_ROOT/bin/lake" build                                            # discovery needs the built library
+python3 scripts/bulk/batch.py run documentation/bulk/<id>                   # only the steps whose inputs changed
+python3 scripts/bulk/batch.py run documentation/bulk/<id> --force           # everything again, every schedule searched
+python3 scripts/bulk/batch.py check --all                                   # CI: never searches
+python3 scripts/bulk/batch.py record documentation/bulk/<id> > draft.json   # then complete it by hand
+```
+
+## A batch
+
+`batch.json` names the acts (`acts`), or how to take them from the ledger (`select`: `technique`, `domain` (a list),
+`jurisdiction`, `limit`; the open acts with norms, ranked by triage priority), and a `budget` (`max_schedules`,
+`max_assignments`, `max_grid_points`). The scope is resolved once and then frozen (`steps/select.json`). A later
+ledger rebuild, such as the one the batch's own record causes, does not move the batch onto other acts.
+`--reselect` resolves the scope again.
+
+| Step | Tool | Output | Skipped when |
+|---|---|---|---|
+| select | the ledger's `outstanding.jsonl` or the listed acts | `steps/select.json` | the spec is unchanged |
+| triage | `triage.py` | `steps/triage.jsonl` | per act: its fingerprint, `triage.py` and the schedules are unchanged |
+| discovery | `run.py --search --resume --only <the scope's schedules>` (Lean) | `steps/discovery.json` | every schedule's input key (its probe file, the Lean library it imports, the toolchain) is unchanged |
+| definitions | `scripts/corpus/definitions.py` on the scope | `steps/definitions.json` | the acts' text and `definitions.py` are unchanged |
+| joint | the joint-compliance pilot modules (`JOINT_PILOTS` in `batch.py`) | `steps/joint.json` | the modules are unchanged |
+| consolidate | `batch.py` (a function of the step outputs alone) | `outcomes.jsonl`, `candidates.json`, `REPORT.md` | — (writes only what changed) |
+
+`run.py` itself is resumable (MH-508): `--only ID…` and `--act DIR…` select schedules for `--search`, and `--resume`
+skips a schedule whose stored input key (`scripts/discovery/answer-inputs.json`) is unchanged.
+
+**Idempotence and deduplication.** Outputs are sorted and carry no clock time. Leads are keyed (act, source,
+provisions, kind) and listed once. A discovery collision is matched against `findings/findings.json`
+(`duplicate_of`) and a definition question against the `definition_defect` findings of its act (`related`). The
+batch writes nothing to `findings.json` or to `documentation/screening/`. A rerun on unchanged input does no work
+and rewrites nothing. `scripts/bulk/test_bulk.py` checks this on a fictional act, and the MH-508 batch showed it
+(below). `check` warns when an act has changed since the scope was resolved: the batch then describes an earlier
+text, like a stale ledger entry, and the next `run` triages that act again.
+
+**Budget and limits.** A schedule over the budget is listed `over_budget` and not searched. Triage enumerates
+nothing: an eligible group is a place to write a schedule, never a search. Its heuristics miss shapes and over-match
+others (the first MH-508 run's only dead-rule lead was a ladder of bands, and the heuristic was tightened), so a
+triage count is not coverage. Groups carry `tool`. `schedule` means KM amounts and percentages, which run.py's
+evidence check takes. `counted_unit` means days, months, years, ages, persons, hours and dates, which it does not
+take yet (MH-525). Lean's grid takes any whole unit; only the schedule format lacks them.
+
+## What still needs a session (agent semantic modelling)
+
+| Technique | Batch does | The session does |
+|---|---|---|
+| `threshold_grid`, `finite_case` | triage groups; a fresh Lean search of every schedule of the scope; unsupported provisions from the schedules' `outside` | writes schedules from the article text for the eligible groups (measures, endpoints, features, exceptions with their readings: `docs/method.md`, "Deterministic discovery"); rereads each raw collision |
+| `definition_defect` | `definitions.py` on the scope; the questions (circles, two definitions in one scope) | reads each question against the whole act, records the answer (a `REVIEW.md`) |
+| `joint_compliance` | reports the pilot results for the scope's acts; composition leads | formalizes composition rules by hand (`BihLaw/Collective.lean`, experimental, no finding kind) |
+| `dead_rule` | bound-order leads | reads every condition ('i' against 'ili'); proves `DeadRule` |
+| `semantic`, `impossible_duty`, `gap`, `temporal_scope` | nothing | the ordinary reading, compliance conditions, the act's express domain, dates and transitional clauses |
+
+**How the unattended runner invokes it.** There is no separate agent step inside `batch.py`. A bulk issue (MH-509,
+MH-525, a domain "Find candidates" stage that chooses to use a batch) is run by the agent runner like any other
+issue, through `.claude/skills/deliver-issue/SKILL.md`. The session:
+
+1. creates or reuses `documentation/bulk/<id>/batch.json` and runs `batch.py run`;
+2. reads `REPORT.md`, writes schedules for eligible groups where the text allows (and records the rest
+   `unsupported` with the reason), and runs `batch.py run` again: only the new schedules go to Lean;
+3. rereads every lead in `candidates.json` and writes `REVIEW.md`; a new candidate enters `findings.json` only
+   after the articles are reread (`docs/method.md`, "Recording a finding"), then goes through the usual certify
+   batch and blind cross-check; a machine draft is never certified alone;
+4. writes the applicable-analysis record (`batch.py record` gives the draft; every `todo` is the session's), rebuilds
+   the ledger (`ledger.py`) and commits the batch directory with them.
+
+A batch that is too big for one session is continued in the same directory: the state and the frozen scope carry
+over, and the next session's `run` does only what is left.
+
+## The MH-508 batch (`mh-508/`)
+
+Eleven acts in eight domains: the state ZJN and the FBiH Zakon o bankama (the earlier schedules), the state
+Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza (two new schedules, čl. 18 st. 2 and st. 3), the RS
+and FBiH Zakon o radu, the RS Zakon o PIO, the USK Zakon o policijskim službenicima and Zakon o unutrašnjim
+poslovima (MH-500's deferral), the USK Pedagoški standardi za osnovno obrazovanje, the RS Zakon o visokom obrazovanju
+(the MH-364 joint pilot), and the RS Zakon o obaveznom zdravstvenom osiguranju (taken by `select` from the ledger:
+the health act with the highest triage priority).
+
+| | Result |
+|---|---|
+| Schedules searched (fresh Lean search) | 9 (7 earlier, 2 new); the earlier answers equal the stored ones; the new ones: no overlap, no gap |
+| Raw collisions | 6: 2 duplicates (BIH-0075, BIH-0084), 4 settled; no new candidate |
+| Unsupported (schedules' `outside`) | 28 provisions |
+| Eligible groups without a schedule | 60 (13 KM or percentage, deferred to MH-509; 47 counted units, deferred to MH-525) |
+| Definitions | 162; 10 questions, all read, none a defect (`mh-508/REVIEW.md`) |
+| Findings added | none |
+| Record | `documentation/screening/mh-508.json` (ledger rebuilt) |
+
+Runtime on the runner host (two build slots shared): triage of all 226 extracted acts 65 s; the batch cold
+(scope, triage of 11 acts, 9 Lean searches, definitions) 53 s, and 46 s with `--force` (29 s of it Lean); a rerun
+of unchanged input 0.1 s, with "outputs: unchanged (nothing to do)" and no file rewritten. After the ledger rebuild
+and after `--force`, the step keys, `answers.json`, `outcomes.jsonl` and `candidates.json` were byte-identical; only
+the runtimes in `state.json` and `REPORT.md` changed.

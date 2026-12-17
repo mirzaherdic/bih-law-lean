@@ -1,0 +1,255 @@
+{
+  "act_dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+  "act": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 68/16, 84/24",
+  "version": "the corpus rebuild of 68/16 with 84/24 applied (not an official consolidated text; 84/24 did not change čl. 18)",
+  "id": "pkopip-18-2",
+  "module": "Pkopip18",
+  "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
+  "situation": {
+    "name": "Control",
+    "doc": "A full control of a taxpayer of indirect taxes, by the total input VAT ('gradivni PDV') of the periods it covers."
+  },
+  "measures": [
+    {
+      "field": "vat",
+      "name": "iznos ukupnog gradivnog PDV za periode koji su predmet kontrole",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 18 st. 2",
+        "quote": "Vremenski standardi neophodni za izvršenje potpunih kontrola uvjetovani su iznosom ukupnog gradivnog PDV za periode koji su predmet kontrole"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Standard",
+    "doc": "the time standard (at most N working days) the band fixes",
+    "values": [
+      {
+        "ctor": "d20",
+        "label": "do 20 radnih dana"
+      },
+      {
+        "ctor": "d15",
+        "label": "do 15 radnih dana"
+      },
+      {
+        "ctor": "d10",
+        "label": "do 10 radnih dana"
+      },
+      {
+        "ctor": "d8",
+        "label": "do 8 radnih dana"
+      },
+      {
+        "ctor": "d7",
+        "label": "do 7 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "do 6 radnih dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "do 5 radnih dana"
+      },
+      {
+        "ctor": "d3",
+        "label": "do 3 radna dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every full control: st. 2 makes the time standard of a full control depend on the amount of input VAT, so every amount (0 included) is in its domain",
+    "evidence": {
+      "article": "čl. 18 st. 2",
+      "quote": "Vremenski standardi neophodni za izvršenje potpunih kontrola uvjetovani su iznosom ukupnog gradivnog PDV za periode koji su predmet kontrole"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 18 st. 2 tač. a",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-ta",
+      "when": [
+        [
+          "gt",
+          "vat",
+          30000000
+        ]
+      ],
+      "out": "d20",
+      "evidence": "za iznos gradivnog PDV preko 30.000.000,00 KM, do 20 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. b",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-tb",
+      "when": [
+        [
+          "gt",
+          "vat",
+          15000000
+        ],
+        [
+          "le",
+          "vat",
+          30000000
+        ]
+      ],
+      "out": "d15",
+      "evidence": "za iznos gradivnog PDV preko 15.000.000,00 KM do 30.000.000,00 KM, do 15 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. c",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-tc",
+      "when": [
+        [
+          "gt",
+          "vat",
+          7000000
+        ],
+        [
+          "le",
+          "vat",
+          15000000
+        ]
+      ],
+      "out": "d10",
+      "evidence": "za iznos gradivnog PDV preko 7.000.000,00 KM do 15.000.000,00 KM, do 10 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. d",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-td",
+      "when": [
+        [
+          "gt",
+          "vat",
+          2000000
+        ],
+        [
+          "le",
+          "vat",
+          7000000
+        ]
+      ],
+      "out": "d8",
+      "evidence": "za iznos gradivnog PDV preko 2.000.000,00 KM do 7.000.000,00 KM, do 8 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. e",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-te",
+      "when": [
+        [
+          "gt",
+          "vat",
+          500000
+        ],
+        [
+          "le",
+          "vat",
+          2000000
+        ]
+      ],
+      "out": "d7",
+      "evidence": "za iznos gradivnog PDV preko 500.000,00 KM do 2.000.000, 00 KM, do 7 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. f",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-tf",
+      "when": [
+        [
+          "gt",
+          "vat",
+          100000
+        ],
+        [
+          "le",
+          "vat",
+          500000
+        ]
+      ],
+      "out": "d6",
+      "evidence": "za iznos gradivnog PDV preko 100.000,00 KM do 500.000, 00 KM, do 6 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. g",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-tg",
+      "when": [
+        [
+          "gt",
+          "vat",
+          30000
+        ],
+        [
+          "le",
+          "vat",
+          100000
+        ]
+      ],
+      "out": "d5",
+      "evidence": "za iznos gradivnog PDV preko 30.000,00 KM do 100.000,00 KM, do 5 radnih dana"
+    },
+    {
+      "cite": "čl. 18 st. 2 tač. h",
+      "norm": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza#cl-18-2-th",
+      "when": [
+        [
+          "le",
+          "vat",
+          30000
+        ]
+      ],
+      "out": "d3",
+      "evidence": "za iznos gradivnog PDV do 30.000,00 KM, do 3 radna dana"
+    }
+  ],
+  "readings": [
+    "Measure in whole KM, as written (every threshold has ,00); 'preko X' is read strictly above X (> X) and 'do X' inclusive (≤ X), so each band's lower end is the previous band's upper end: the bands meet without overlap or hole in whole KM and in fening alike.",
+    "The gazette text prints '2.000.000, 00 KM' (tač. e) and '500.000, 00 KM' (tač. e and f) with a space after the comma; they are read as 2.000.000,00 KM and 500.000,00 KM (run.py's amount pattern takes the space).",
+    "Each band fixes the time standard as 'do N radnih dana' (at most N working days). The outcome is the band's label, one value per band: two bands collide only if one amount falls in both. Whether 'do N' is a ceiling the control group may undershoot does not matter for that question.",
+    "The situation is one full control ('potpune kontrole') of a taxpayer not under permanent supervision (st. 6), whatever its other features; st. 5 (departure on objective circumstances) is outside, for every band alike."
+  ],
+  "outside": [
+    {
+      "article": "čl. 18 st. 3",
+      "quote": "Vremenski standard iz stavka (2) ovog člana se uvećava prilikom vršenja kontrole obveznika akcize",
+      "status": "unsupported",
+      "why": "an increase of the st. 2 standard for excise payers: the resulting standard is a sum (st. 2 band plus st. 3 band), a computed outcome; the st. 3 bands themselves are searched in pkopip-18-3"
+    },
+    {
+      "article": "čl. 18 st. 4",
+      "quote": "Vremenski standard se računa od datuma stvarnog početka kontrole do datuma stvarnog završetka kontrole",
+      "status": "unsupported",
+      "why": "how the standard is counted (days between two dates): no condition or outcome of the bands"
+    },
+    {
+      "article": "čl. 18 st. 5",
+      "quote": "šef kontrolne grupe može odrediti vrijeme za vršenje kontrole ne pridržavajući se vremenskih standarda propisanih stavovima (2) i (3) ovog člana u slučajevima postojanja saznanja o objektivnim okolnostima",
+      "status": "unsupported",
+      "why": "a permission to depart from every band on an open term ('objektivnim okolnostima'): it applies to all bands alike, so it can neither create nor remove a collision between two of them; not searched"
+    },
+    {
+      "article": "čl. 18 st. 6",
+      "quote": "Izuzetno, vremenski standardi definirani stavom (2) i (3) ovog člana neće se primjenjivati u kontrolama kod poreznih obveznika kod kojih se procjenom utvrdi da je, u određenom vremenskom periodu, potreban stalni nadzor ovlaštenog lica UIO.",
+      "status": "unsupported",
+      "why": "an exception for every band alike (taxpayers under permanent supervision, decided by assessment): the situation type is restricted to controls outside it, for every rule"
+    },
+    {
+      "article": "čl. 18 st. 7",
+      "quote": "Rok za vršenje kontrole u okviru šest mjeseci može se produžiti",
+      "status": "unsupported",
+      "why": "the extension of the control period (six months): another measure, counted in months, which run.py's evidence check does not take"
+    },
+    {
+      "article": "čl. 18 st. 9",
+      "quote": "Vrijeme za vršenje kontrole se određuje u skladu sa vremenskim standardima iz stava (2) i (3).",
+      "status": "unsupported",
+      "why": "the duty that makes the bands binding when the time is set; the bands are its content (the schedule's outcomes)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

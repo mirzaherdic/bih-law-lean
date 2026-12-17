@@ -50,6 +50,12 @@ The issue is one stage from `docs/roadmap.md`. For each kind:
   `searched_no_defect`, `not_applicable`, `unsupported` or `deferred` (with the issue that will do it), never
   "no defect" for what was not searched. Reread each tool hit against the articles before adding it. Add
   `candidate` findings with all fields; drop pairs that are only FBiH/RS divergences.
+- **Bulk and retrospective runs** (MH-509, MH-525 and any issue that takes its acts from
+  `documentation/ledger/outstanding.jsonl`): use a batch (`documentation/bulk/README.md`). Write or reuse
+  `documentation/bulk/<id>/batch.json`, run `python3 scripts/bulk/batch.py run documentation/bulk/<id>` (after
+  `lake build`), write schedules for the eligible groups of its `REPORT.md` and run it again (only new schedules go to
+  Lean), reread every lead of `candidates.json` into a `REVIEW.md`, then do the techniques without a tool by reading
+  and write the record (`batch.py record` prints a draft). The batch writes no finding; never one issue per act.
 - **Certify**: for each candidate, formalize and prove it as a `GenuineConflict`
   (`BihLaw/Defeasible.lean`, `docs/method.md`), or set it to `rejected` with the reason (a
   `Settled` theorem where *lex specialis*, *posterior* or an express clause decides it). At most 5 per issue; leave the rest as candidates. A proven

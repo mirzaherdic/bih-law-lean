@@ -2,6 +2,109 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "pkopip-18-2",
+      "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
+      "module": "BihLaw.Discovery.Pkopip18",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 18 st. 3",
+          "status": "unsupported",
+          "why": "an increase of the st. 2 standard for excise payers: the resulting standard is a sum (st. 2 band plus st. 3 band), a computed outcome; the st. 3 bands themselves are searched in pkopip-18-3"
+        },
+        {
+          "article": "čl. 18 st. 4",
+          "status": "unsupported",
+          "why": "how the standard is counted (days between two dates): no condition or outcome of the bands"
+        },
+        {
+          "article": "čl. 18 st. 5",
+          "status": "unsupported",
+          "why": "a permission to depart from every band on an open term ('objektivnim okolnostima'): it applies to all bands alike, so it can neither create nor remove a collision between two of them; not searched"
+        },
+        {
+          "article": "čl. 18 st. 6",
+          "status": "unsupported",
+          "why": "an exception for every band alike (taxpayers under permanent supervision, decided by assessment): the situation type is restricted to controls outside it, for every rule"
+        },
+        {
+          "article": "čl. 18 st. 7",
+          "status": "unsupported",
+          "why": "the extension of the control period (six months): another measure, counted in months, which run.py's evidence check does not take"
+        },
+        {
+          "article": "čl. 18 st. 9",
+          "status": "unsupported",
+          "why": "the duty that makes the bands binding when the time is set; the bands are its content (the schedule's outcomes)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "pkopip-18-3",
+      "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 3: increase of the time standard for an excise payer by the amount of excise declared",
+      "module": "BihLaw.Discovery.Pkopip18s3",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 18 st. 4",
+          "status": "unsupported",
+          "why": "how the standard is counted (days between two dates): no condition or outcome of the bands"
+        },
+        {
+          "article": "čl. 18 st. 5",
+          "status": "unsupported",
+          "why": "a permission to depart from every band on an open term ('objektivnim okolnostima'): it applies to all bands alike, so it can neither create nor remove a collision between two of them; not searched"
+        },
+        {
+          "article": "čl. 18 st. 6",
+          "status": "unsupported",
+          "why": "an exception for every band alike (taxpayers under permanent supervision, decided by assessment): the situation type is restricted to controls outside it, for every rule"
+        },
+        {
+          "article": "čl. 18 st. 7",
+          "status": "unsupported",
+          "why": "the extension of the control period (six months): another measure, counted in months, which run.py's evidence check does not take"
+        },
+        {
+          "article": "čl. 18 st. 9",
+          "status": "unsupported",
+          "why": "the duty that makes the bands binding when the time is set; the bands are its content (the schedule's outcomes)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zbanke-fbih-90",
       "title": "Zakon o bankama FBiH čl. 90 st. 1–3: the largest exposure of a bank to one person or group of connected persons, and the largest unsecured loan, as shares of the bank's Tier 1 capital",
       "module": "BihLaw.Discovery.Zbanke90",

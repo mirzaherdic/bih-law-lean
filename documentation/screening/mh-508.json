@@ -1,0 +1,944 @@
+{
+ "issue": "MH-508",
+ "kind": "discovery",
+ "title": "Lexifina rollout 3: bulk triage and supported searches, representative mixed-domain batch (11 acts)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "state/zakon-o-javnim-nabavkama",
+   "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-bankama",
+   "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "fingerprint": "beeb294c1e63098c1a5158e0959d85964fc88d6aece7dd891decae6b0b6d6fd4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-radu",
+   "fingerprint": "e983319d3f33c950d4171c71723b02525da13db8f688a277d571223a13623646",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "3081ffa25bffdb2d77f9c1a15a2aefe8d44c59f3d98ac927d98b30be7b58ee80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+   "fingerprint": "5b9e4c41d1d6f1e717b6c5448c3f1dbfe8b9fb18c0b3f1d502a69034b1d40c1e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e79be180a66d14f1246759877c76e98ae6ea4039f78eb1bfa3c6a7fae81390f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "fingerprint": "855a919398063e0fbfa05a81bf5a251852fc05dbd9d648f2afb957aad324f22c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "The ordinary pairwise reading was not done in this batch (it has no tool and is never replaced by one); the retrospective sweep reads these acts."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "provisions": [
+     "ZJN čl. 108 st. 1 tač. a",
+     "ZJN čl. 108 st. 1 tač. b",
+     "ZJN čl. 108 st. 1 tač. c",
+     "ZJN čl. 108 st. 1 tač. d",
+     "ZJN čl. 108 st. 1 tač. e",
+     "ZJN čl. 108 st. 1 tač. f",
+     "ZJN čl. 108 st. 1 tač. g",
+     "ZJN čl. 108 st. 5",
+     "ZJN čl. 14 st. 1",
+     "ZJN čl. 14 st. 2",
+     "ZJN čl. 14 st. 3",
+     "ZJN čl. 14 st. 4",
+     "ZJN čl. 87 st. 2",
+     "ZJN čl. 87 st. 3",
+     "ZJN čl. 87 st. 4",
+     "ZJN čl. 87 st. 2",
+     "ZJN čl. 87 st. 3",
+     "ZJN čl. 93 st. 7",
+     "ZJN čl. 93 st. 8"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-87.json",
+     "scripts/discovery/schedules/zjn-93.json",
+     "BihLaw/Discovery/Zjn108.lean",
+     "BihLaw/Discovery/Zjn14.lean",
+     "BihLaw/Discovery/Zjn87.lean",
+     "BihLaw/Discovery/Zjn93.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93"
+    ],
+    "related": [
+     "BIH-0084"
+    ],
+    "note": "Fresh search over every feature assignment of the ZJN schedules with features (zjn-108, zjn-14, zjn-87, zjn-93); čl. 87 st. 2/3 is BIH-0084 (rejected, settled), no new collision."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "provisions": [
+     "ZoB FBiH čl. 90 st. 1",
+     "ZoB FBiH čl. 90 st. 2",
+     "ZoB FBiH čl. 90 st. 3",
+     "ZoB FBiH čl. 94 st. 4 clause 1",
+     "ZoB FBiH čl. 94 st. 4 clause 2",
+     "ZoB FBiH čl. 94 st. 5 clause 1",
+     "ZoB FBiH čl. 94 st. 5 clause 2",
+     "ZoB FBiH čl. 94 st. 6"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zbanke-fbih-90.json",
+     "scripts/discovery/schedules/zbanke-fbih-94.json",
+     "BihLaw/Discovery/Zbanke90.lean",
+     "BihLaw/Discovery/Zbanke94.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93"
+    ],
+    "note": "Fresh search over every assignment of the features of zbanke-fbih-90, zbanke-fbih-94 (exposure or loan, trading book): the one raw collision is settled."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 4 st. 3, čl. 13 st. 4, čl. 14 st. 5, čl. 15 st. 2 tač. d, čl. 15 st. 4 tač. a, čl. 15 st. 5 tač. a, čl. 16 st. 1, čl. 17 st. 2 tač. c, čl. 17 st. 2 tač. e, čl. 18 st. 1 tač. e, čl. 20 st. 2, čl. 40 st. 1, čl. 40 st. 3, čl. 40 st. 4, čl. 42, čl. 48 st. 1, čl. 49 tač. f, čl. 50 tač. f, čl. 53 st. 6, čl. 59 st. 4, čl. 70 st. 3, čl. 70 st. 4, čl. 70 st. 5, čl. 75 st. 3 tač. c, čl. 85 st. 4, čl. 111 st. 8, čl. 113 st. 2",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 8 tač. f, čl. 17 st. 6, čl. 27 st. 1, čl. 27 st. 3, čl. 27 st. 4, čl. 57 st. 2, čl. 57 st. 3, čl. 70 st. 1 tač. a, čl. 72 st. 2, čl. 79, čl. 80 st. 3, čl. 83 st. 3, čl. 84 st. 1, čl. 84 st. 3, čl. 85 st. 1, čl. 158 st. 1 tač. b, čl. 158 st. 1 tač. d, čl. 167 st. 2, čl. 171 st. 3, čl. 174 st. 4, čl. 181 st. 1 tač. c, čl. 181 st. 1 tač. f, čl. 184 st. 3 tač. j, čl. 186 st. 1 tač. a, čl. 187 st. 1 tač. b, čl. 187 st. 1 tač. c, čl. 189 st. 5, čl. 189 st. 8, čl. 196 st. 7, čl. 196 st. 9, čl. 197 st. 2, čl. 198 st. 5, čl. 199 st. 4, čl. 200 st. 12, čl. 202 st. 6, čl. 204 st. 4, čl. 206 st. 1 tač. b, čl. 208 st. 2, čl. 208 st. 3, čl. 211 st. 5, čl. 224 tač. c, čl. 251 st. 2",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 23 st. 2 tač. i, čl. 26 st. 1 tač. c, čl. 35 st. 2 tač. d, čl. 50 st. 2 tač. j",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 15 st. 1 tač. 4, čl. 15 st. 2, čl. 15 st. 3, čl. 44 st. 3 tač. 2, čl. 48 st. 1, čl. 195 st. 1, čl. 202 st. 1",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 20 st. 1, čl. 26 st. 2, čl. 73, čl. 110 st. 2, čl. 111 st. 1, čl. 167 st. 2, čl. 171 st. 1",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 110 tač. 2, čl. 110 tač. 8",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 27 st. 2, čl. 49 st. 3 tač. d, čl. 101 st. 1, čl. 101 st. 6, čl. 108 st. 5, čl. 112 st. 5",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 19 st. 3 tač. b, čl. 57 st. 3, čl. 95 tač. b",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 6 st. 1, čl. 7 st. 3, čl. 9 st. 2, čl. 9 st. 2 tač. e, čl. 9 st. 2 tač. g, čl. 10 st. 2, čl. 11 st. 3, čl. 11 st. 5, čl. 12 st. 3, čl. 15 st. 5, čl. 15 st. 7, čl. 15 st. 9, čl. 32 st. 5 tač. a, čl. 32 st. 5 tač. e, čl. 32 st. 6 tač. a, čl. 34 st. 7, čl. 40 st. 3 tač. g, čl. 50 st. 2, čl. 50 st. 4 tač. b, čl. 54 st. 6, čl. 64, čl. 68 st. 2, čl. 69 st. 1, čl. 71 st. 2, čl. 74 st. 2, čl. 78 st. 2 tač. c",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-visokom-obrazovanju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 13 st. 4, čl. 24 st. 1, čl. 67 st. 2 tač. 1, čl. 80 st. 3, čl. 114 st. 3, čl. 114 st. 6",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "category leads: čl. 27 tač. 5, čl. 36 st. 2",
+     "the rest of the act"
+    ],
+    "note": "Triage found provisions that sort cases by category ('zavisno od', 'kategorij…', 'vrst…') next to a duty or permission; no schedule or Search module for them yet. Not searched."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "provisions": [
+     "ZJN čl. 108 st. 1 tač. a",
+     "ZJN čl. 108 st. 1 tač. b",
+     "ZJN čl. 108 st. 1 tač. c",
+     "ZJN čl. 108 st. 1 tač. d",
+     "ZJN čl. 108 st. 1 tač. e",
+     "ZJN čl. 108 st. 1 tač. f",
+     "ZJN čl. 108 st. 1 tač. g",
+     "ZJN čl. 108 st. 5",
+     "ZJN čl. 14 st. 1",
+     "ZJN čl. 14 st. 2",
+     "ZJN čl. 14 st. 3",
+     "ZJN čl. 14 st. 4",
+     "ZJN čl. 87 st. 2",
+     "ZJN čl. 87 st. 3",
+     "ZJN čl. 87 st. 4",
+     "ZJN čl. 61 st. 2 sentence 1",
+     "ZJN čl. 61 st. 2 sentence 2",
+     "ZJN čl. 61 st. 3 sentence 1",
+     "ZJN čl. 61 st. 4 sentence 1",
+     "ZJN čl. 61 st. 4 sentence 2",
+     "ZJN čl. 87 st. 2",
+     "ZJN čl. 87 st. 3",
+     "ZJN čl. 93 st. 7",
+     "ZJN čl. 93 st. 8"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-61.json",
+     "scripts/discovery/schedules/zjn-87.json",
+     "scripts/discovery/schedules/zjn-93.json",
+     "BihLaw/Discovery/Zjn108.lean",
+     "BihLaw/Discovery/Zjn14.lean",
+     "BihLaw/Discovery/Zjn61.lean",
+     "BihLaw/Discovery/Zjn87.lean",
+     "BihLaw/Discovery/Zjn93.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93"
+    ],
+    "related": [
+     "BIH-0075"
+    ],
+    "note": "Fresh Lean search of the five ZJN schedules in the batch (run.py --search, MH-508): the answers equal the stored MH-394 answers (no line of answers.json changed). čl. 108 st. 1 tač. f/g is the genuine collision of BIH-0075; the other raw collisions (čl. 14 st. 1/čl. 87 st. 3, čl. 61 st. 2–3, čl. 87 st. 2/3) are settled or BIH-0084, as reviewed in documentation/discovery/mh-394.md."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "provisions": [
+     "ZoB FBiH čl. 90 st. 1",
+     "ZoB FBiH čl. 90 st. 2",
+     "ZoB FBiH čl. 90 st. 3",
+     "ZoB FBiH čl. 94 st. 4 clause 1",
+     "ZoB FBiH čl. 94 st. 4 clause 2",
+     "ZoB FBiH čl. 94 st. 5 clause 1",
+     "ZoB FBiH čl. 94 st. 5 clause 2",
+     "ZoB FBiH čl. 94 st. 6"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zbanke-fbih-90.json",
+     "scripts/discovery/schedules/zbanke-fbih-94.json",
+     "BihLaw/Discovery/Zbanke90.lean",
+     "BihLaw/Discovery/Zbanke94.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93"
+    ],
+    "note": "Fresh Lean search of the two schedules (MH-394): no overlap in čl. 94; in čl. 90 one raw collision (st. 1 with st. 3), settled by specialis (st. 3 is the narrower case, proved in BihLaw/Discovery/Zbanke90.lean). Answers equal the stored ones."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza"
+    ],
+    "provisions": [
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. a",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. b",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. c",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. d",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. e",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. f",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. g",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 2 tač. h",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 3 tač. a",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 3 tač. b",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 3 tač. c"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/pkopip-18-2.json",
+     "scripts/discovery/schedules/pkopip-18-3.json",
+     "BihLaw/Discovery/Pkopip18.lean",
+     "BihLaw/Discovery/Pkopip18s3.lean",
+     "documentation/bulk/mh-508/steps/discovery.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/discovery/run.py --search --resume --only pkopip-18-2 pkopip-18-3 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93"
+    ],
+    "note": "New schedules written in MH-508 from the article text (time standards of a full control by the amount of input VAT, st. 2, and their increase by the excise declared, st. 3). Lean: no overlap and no gap over every amount (domain: every control, the lead of each paragraph), each band reachable; the bands meet exactly ('preko X' / 'do X'). Raw collisions: none."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "provisions": [
+     "ZJN čl. 14 st. 1 (the conditions of each procedure (čl. 19 st. 1 'kao izuzetak', čl. 20–24, čl. 30) depend on facts the grid does not have (a failed open procedure, urgency, complexity); the sets of procedures are searched as listed, for every procurement alike)",
+     "ZJN čl. 14 st. 5 (an additional duty about another conduct (publishing an English summary), not about which procedure; it cannot clash with the procedure rules)",
+     "ZJN čl. 14 st. 6 (a competence of the Agency to propose amending the value classes; no rule on a procurement)",
+     "ZJN čl. 61 st. 3 (sentence 2 of st. 3 (and the same sentence 3 of st. 4): a duty of a group of tenderers about who submits the guarantee, another addressee and conduct than the amount the authority requires)",
+     "ZJN čl. 61 st. 5 (a prohibition about another conduct (rejecting a guarantee issued abroad), not about the amount required)",
+     "ZJN čl. 61 st. 6 (a competence of the Agency to define the forms of guarantees by a bylaw; the bylaw is another act and is not in this schedule (one act per schedule))",
+     "ZJN čl. 87 st. 4 (a permission across both paragraphs; this schedule keeps the single-procedure outcome of MH-355/MH-374, and st. 4 is modelled with set-valued outcomes in zjn-14 (MH-383), as a permission and as widening st. 2 and st. 3)",
+     "ZJN čl. 93 st. 8 (chooses between the two branches by the authority's entity seat, a category the schedule could take, but the act does not say which seat goes to which branch, so the schedule treats the branches as one outcome)",
+     "ZJN čl. 108 st. 5 (a computed outcome (the difference between the fee paid and the fee due once the value is established), later in the procedure; the schedule models the fee due when the appeal is lodged)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-61.json",
+     "scripts/discovery/schedules/zjn-87.json",
+     "scripts/discovery/schedules/zjn-93.json"
+    ],
+    "note": "In the schedules' `outside`: not searched, so nothing is said about a defect there."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "provisions": [
+     "ZoB FBiH čl. 90 st. 3 tač. b (a duty to meet an additional capital requirement for the excess: another conduct than the amount held)",
+     "ZoB FBiH čl. 90 st. 3 tač. c (a ceiling on another amount, the exposure in the trading book (st. 1 bounds the whole exposure), under a condition that counts days since the excess (a count of days is not a measure run.py takes): not a share of the amount st. 1 bounds)",
+     "ZoB FBiH čl. 90 st. 3 tač. d (a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount than the exposure to one person or group)",
+     "ZoB FBiH čl. 90 st. 4 (a duty to notify the Agency: another conduct)",
+     "ZoB FBiH čl. 90 st. 5 (a duty to describe the measures it will take: another conduct)",
+     "ZoB FBiH čl. 90 st. 6 (a competence of the Agency)",
+     "ZoB FBiH čl. 90 st. 7 (a competence of the Agency to prescribe the calculation by a bylaw (another act))",
+     "ZoB FBiH čl. 94 st. 1 (a prior approval for a significant ownership interest 'koji prelazi iznos od 5% regulatornog kapitala banke' (tač. a) and for the total net value of all holdings 'iznad 20% regulatornog kapitala banke' (tač. b). Left out as MH-394 directs (a comparison of an amount with a share of a measure). It could also be read as a ceiling on the holding held without the approval (the approval and 'značajan' as features), which the adapter takes; that reading is not taken here)",
+     "ZoB FBiH čl. 94 st. 2 (criteria of the Agency's decision on the approval of st. 1: a competence)",
+     "ZoB FBiH čl. 94 st. 3 (further criteria for cross-border investments: a competence)",
+     "ZoB FBiH čl. 94 st. 4 (clause 3 of st. 4: a ceiling on the holding as a share of the ownership of the non-financial legal person, a proportion of that person's ownership rather than an amount of the bank's investment in fening: another quantity)",
+     "ZoB FBiH čl. 94 st. 8 (an exception to st. 4–6 (investments acquired in exchange for claims, for three years), not modelled: it can only remove collisions of these duties, and there are none)",
+     "ZoB FBiH čl. 95 st. 1 (a permission to exceed st. 4 and 5 whose condition compares the excess with regulatory capital, two amounts: not a threshold the grid takes. It is the express exception to st. 4 and 5; no collision depends on it)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zbanke-fbih-90.json",
+     "scripts/discovery/schedules/zbanke-fbih-94.json"
+    ],
+    "note": "In the schedules' `outside`: not searched, so nothing is said about a defect there."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza"
+    ],
+    "provisions": [
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 3 (an increase of the st. 2 standard for excise payers: the resulting standard is a sum (st. 2 band plus st. 3 band), a computed outcome; the st. 3 bands themselves are searched in pkopip-18-3)",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 4 (how the standard is counted (days between two dates): no condition or outcome of the bands)",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 5 (a permission to depart from every band on an open term ('objektivnim okolnostima'): it applies to all bands alike, so it can neither create nor remove a collision between two of them; not searched)",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 6 (an exception for every band alike (taxpayers under permanent supervision, decided by assessment): the situation type is restricted to controls outside it, for every rule)",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 7 (the extension of the control period (six months): another measure, counted in months, which run.py's evidence check does not take)",
+     "Pravilnik o kontroli i ograničenoj provjeri čl. 18 st. 9 (the duty that makes the bands binding when the time is set; the bands are its content (the schedule's outcomes))"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/pkopip-18-2.json",
+     "scripts/discovery/schedules/pkopip-18-3.json"
+    ],
+    "note": "In the schedules' `outside`: not searched, so nothing is said about a defect there."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 7 (percent): čl. 7 st. 1, čl. 7 st. 2",
+     "čl. 10c (percent): čl. 10c st. 1 tač. b, čl. 10c st. 5 tač. c",
+     "čl. 75 (percent): čl. 75 st. 5 tač. c, čl. 75 st. 6",
+     "čl. 78 (percent): čl. 78 st. 2 tač. a, čl. 78 st. 3 tač. b",
+     "čl. 79 (percent): čl. 79 st. 2 tač. b, čl. 79 st. 4 tač. b"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 40 (period): čl. 40 st. 2 tač. a, čl. 40 st. 2 tač. b, čl. 40 st. 3, čl. 40 st. 4",
+     "čl. 41 (period): čl. 41 st. 1 tač. a, čl. 41 st. 1 tač. b, čl. 41 st. 2 tač. b",
+     "čl. 47 (period): čl. 47 st. 1 tač. c, čl. 47 st. 1 tač. d",
+     "čl. 72 (period): čl. 72 st. 3 tač. a, čl. 72 st. 6",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 26 (percent): čl. 26 st. 1, čl. 26 st. 2",
+     "čl. 31 (percent): čl. 31 st. 1 tač. a",
+     "čl. 35 (percent): čl. 35 st. 4, čl. 35 st. 5",
+     "čl. 39 (percent): čl. 39 st. 1, čl. 39 st. 2"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 33 (period): čl. 33 st. 3, čl. 33 st. 4",
+     "čl. 48 (count): čl. 48 st. 2, čl. 48 st. 5",
+     "čl. 51 (period): čl. 51 st. 2",
+     "čl. 200 (period): čl. 200 st. 6, čl. 200 st. 11",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 36 (period): čl. 36 st. 2, čl. 36 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 219 (percent): čl. 219 st. 1, čl. 219 st. 2"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-radu"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 37 (period): čl. 37 st. 1, čl. 37 st. 2",
+     "čl. 39 (period): čl. 39 st. 3, čl. 39 st. 4 tač. 3, čl. 39 st. 5",
+     "čl. 61 (count): čl. 61 st. 1, čl. 61 st. 2",
+     "čl. 69 (count): čl. 69 st. 1, čl. 69 st. 2",
+     "čl. 75 (period): čl. 75 st. 1, čl. 75 st. 3",
+     "čl. 78 (count): čl. 78 st. 1",
+     "čl. 158 (period): čl. 158 st. 1, čl. 158 st. 2",
+     "čl. 160 (count): čl. 160 st. 1 tač. 1, čl. 160 st. 1 tač. 2, čl. 160 st. 1 tač. 3, čl. 160 st. 2",
+     "čl. 178 (period): čl. 178 st. 2, čl. 178 st. 3",
+     "čl. 192 (period): čl. 192 st. 2",
+     "čl. 264 (period): čl. 264 st. 1 tač. 22",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 20a (percent): čl. 20a st. 2, čl. 20a st. 3, čl. 20a st. 4"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-radu"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 38 (age): čl. 38 st. 3, čl. 38 st. 4",
+     "čl. 38 (period): čl. 38 st. 1, čl. 38 st. 2",
+     "čl. 48 (period): čl. 48 st. 1, čl. 48 st. 2",
+     "čl. 53 (period): čl. 53 st. 1, čl. 53 st. 4",
+     "čl. 171 (age): čl. 171 st. 1",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 14 (age): čl. 14, čl. 14 st. 2",
+     "čl. 19 (period): čl. 19",
+     "čl. 37 (date): čl. 37 st. 1 tač. a, čl. 37 st. 4",
+     "čl. 77 (date): čl. 77",
+     "čl. 85 (period): čl. 85 st. 3 tač. a, čl. 85 st. 3 tač. b, čl. 85 st. 3 tač. v",
+     "čl. 115 (period): čl. 115 st. 1, čl. 115 st. 2",
+     "čl. 177 (period): čl. 177",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 46 (period): čl. 46 tač. b, čl. 46 tač. d",
+     "čl. 102 (period): čl. 102 st. 1 tač. e, čl. 102 st. 1",
+     "čl. 125 (period): čl. 125 st. 3, čl. 125 st. 4 tač. b, čl. 125 st. 7",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 37 (count): čl. 37 st. 8, čl. 37 st. 9",
+     "čl. 57 (count): čl. 57 st. 2, čl. 57 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 10 (percent): čl. 10 st. 1, čl. 10 st. 2"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 11 (count): čl. 11 st. 5, čl. 11 st. 9",
+     "čl. 34 (period): čl. 34 st. 1, čl. 34 st. 4, čl. 34 st. 7",
+     "čl. 40 (count): čl. 40 st. 5 tač. a, čl. 40 st. 5 tač. b, čl. 40 st. 5 tač. c",
+     "čl. 41 (period): čl. 41 st. 4 tač. a, čl. 41 st. 4 tač. b, čl. 41 st. 4 tač. d, čl. 41 st. 4 tač. e",
+     "čl. 53 (period): čl. 53 st. 2, čl. 53 st. 7",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-visokom-obrazovanju"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 140 (date): čl. 140 st. 1, čl. 140 st. 3",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "čl. 40 (amount): čl. 40 st. 6"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups (KM amounts or percentages) with no schedule yet; a schedule can take them, the retrospective sweep writes them from the article text. Not searched here."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-525",
+    "provisions": [
+     "čl. 20 (period): čl. 20 st. 1 tač. 2, čl. 20 st. 1 tač. 3",
+     "čl. 50 (period): čl. 50 tač. 1, čl. 50 tač. 2",
+     "čl. 73 (period): čl. 73 st. 1 tač. 1, čl. 73 st. 1 tač. 2, čl. 73 st. 1 tač. 3, čl. 73 st. 1 tač. 4",
+     "čl. 75 (count): čl. 75 st. 5, čl. 75 st. 6",
+     "the rest of the act (no threshold-shaped condition found by triage, or one provision only)"
+    ],
+    "note": "Triage (scripts/bulk/triage.py, documentation/bulk/mh-508/outcomes.jsonl): eligible triage groups counting days, months, years, ages, persons or dates, which run.py's evidence check does not take yet (MH-525 adds counted units and searches these groups). Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Triage's bound-order heuristic (a lower bound not below an upper bound of one measure in one condition) found no lead in these acts after the MH-508 tightening; the whole-act reading of conditions ('i' against 'ili') is not done here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "No tool; not read in this batch."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama",
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every definition of each act (162)"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-javnim-nabavkama corpus/fbih/zakon-o-bankama corpus/state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza corpus/rs/zakon-o-radu corpus/fbih/zakon-o-radu corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje corpus/rs/zakon-o-visokom-obrazovanju corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "evidence": [
+     "documentation/bulk/mh-508/steps/definitions.json",
+     "documentation/bulk/mh-508/REVIEW.md"
+    ],
+    "note": "definitions.py over the 11 acts in the batch: 162 definitions, 10 questions (circles classed no_meaning?/multiple_meanings?, two definitions of one term in one scope). Each was read (documentation/bulk/mh-508/REVIEW.md): ZJN C3 and the two ZJN pairs, the Pravilnik o kontroli čl. 7 st. 1 and čl. 3 st. 2/čl. 43, and RS ZoR čl. 7 st. 3 as MH-349/MH-370 reviewed them on the same text; ZoB čl. 2 tač. u (one item: a general clause and the cases deemed connected, an inductive chain), ZoB čl. 53 st. 2/čl. 65 st. 13 (the legal effect of withdrawing two different consents, not definitions of one term), RS ZPIO čl. 23 (a genus defined by its two kinds, each defined later) and RS ZOZO čl. 15 (the negated use is 'osiguranik-poljoprivrednik' of the pension law, another act's term). None is a defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama",
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "No express-domain reading in this batch; the new schedules pkopip-18-2 and pkopip-18-3 searched gaps over their quoted domains (none), recorded under threshold_grid."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama",
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Dates and transitional provisions not screened in this batch."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "rs/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "čl. 53 st. 3, 5 (composition of the university senate)"
+    ],
+    "evidence": [
+     "BihLaw/Collective/Composition.lean"
+    ],
+    "command": [
+     "python3 scripts/bulk/batch.py run documentation/bulk/mh-508",
+     "\"$BIH_BURST_ROOT/bin/lake\" build"
+    ],
+    "note": "The MH-364 pilot module (rebuilt by lake build in this session) proves one composition meets all senate rules at once for every situation the texts allow (with the state Okvirni zakon čl. 16); the batch reports it from JOINT_PILOTS. Not a new search."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/zakon-o-javnim-nabavkama",
+     "fbih/zakon-o-bankama",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "rs/zakon-o-radu",
+     "fbih/zakon-o-radu",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+     "rs/zakon-o-visokom-obrazovanju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju"
+    ],
+    "issue": "MH-509",
+    "provisions": [
+     "zakon-o-javnim-nabavkama: composition leads čl. 36 st. 6, čl. 79 st. 2 tač. b, čl. 92 st. 8, čl. 93 st. 2, čl. 93 st. 3, čl. 93 st. 6, čl. 113 st. 1",
+     "zakon-o-bankama: composition leads čl. 43 st. 10, čl. 48 st. 2, čl. 48 st. 5, čl. 57 st. 4, čl. 58 st. 3, čl. 63 st. 3, čl. 64 st. 1",
+     "zakon-o-radu: composition leads čl. 203, čl. 218, čl. 221, čl. 224 st. 1, čl. 243, čl. 246 st. 2 tač. b",
+     "zakon-o-radu: composition leads čl. 123, čl. 124, čl. 125, čl. 128 st. 2, čl. 151 st. 2",
+     "zakon-o-penzijskom-i-invalidskom-osigura: composition leads čl. 101 st. 2",
+     "zakon-o-policijskim-sluzbenicima-unsko-s: composition leads čl. 110 st. 2, čl. 125a st. 3, čl. 129 st. 2",
+     "zakon-o-unutrasnjim-poslovima-unsko-sans: composition leads čl. 29 st. 3, čl. 37 st. 7, čl. 37 st. 8, čl. 37 st. 9, čl. 56 st. 3, čl. 57 st. 2, čl. 57 st. 3, čl. 58 st. 2, čl. 67 st. 1",
+     "pedagoski-standardi-i-normativi-za-osnov: composition leads čl. 21 st. 5",
+     "zakon-o-visokom-obrazovanju: composition leads čl. 10 st. 1, čl. 50 st. 2, čl. 50 st. 3, čl. 53 st. 5, čl. 60 st. 6, čl. 92 st. 3",
+     "zakon-o-obaveznom-zdravstvenom-osiguranj: composition leads čl. 75 st. 5, čl. 75 st. 6, čl. 100 st. 2",
+     "the rest of each act"
+    ],
+    "note": "Triage found composition rules (members, shares of one whole); joint compliance is experimental and formalized by hand (BihLaw/Collective.lean, docs/collective.md). Not searched here."
+   }
+  ]
+ }
+}

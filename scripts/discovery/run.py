@@ -5,6 +5,8 @@
                                                  # the reports from the stored answers, fail on a diff
     python3 scripts/discovery/run.py --search    # also ask Lean for the answers again (needs `lake build`)
     python3 scripts/discovery/run.py --search --time   # and measure the search and each module
+    python3 scripts/discovery/run.py --search --only zjn-87 --resume   # MH-508: search a selection, skipping
+                                                 # schedules whose input key (answer-inputs.json) is unchanged
 
 A schedule (`scripts/discovery/schedules/<id>.json`) is written by hand from the corpus text: measures,
 rules (a conjunction of `[op, measure, threshold]` with `op` in lt/le/gt/ge/eq, and a fixed outcome),
@@ -89,6 +91,7 @@ ANSWERS = ROOT / "scripts/discovery/answers.json"
 RESULTS = ROOT / "documentation/discovery/mh-394-results.json"
 CANDIDATES = ROOT / "documentation/discovery/mh-394-candidates.json"
 COST = ROOT / "documentation/discovery/mh-394-cost.json"
+INPUTS = ROOT / "scripts/discovery/answer-inputs.json"  # MH-508: input key of each schedule's stored answers
 LEAN_DIR = ROOT / "BihLaw/Discovery"
 PROBE_DIR = ROOT / ".lake/discovery"
 ISSUE = "MH-394"
@@ -166,7 +169,7 @@ def locate(arts: dict, cite: str) -> str | None:
     return text
 
 
-KM = re.compile(r"(\d{1,3}(?:\.\d{3})*),(\d{2}) KM")
+KM = re.compile(r"(\d{1,3}(?:\.\d{3})*), ?(\d{2}) KM")  # MH-508: '2.000.000, 00 KM' as printed (a space after the comma)
 
 
 def km_amounts(text: str) -> list[tuple[int, int]]:
@@ -186,7 +189,7 @@ def endpoint(before: str) -> str | None:
         w = stripped
     pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|i više od$"),
             ("le", r"jednaka ili manja od$|jednak ili manji od$"),
-            ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$"),
+            ("gt", r"(veća|veće|većem|veći|više|prelazi)( od)?$|(^|\s)preko$"),  # MH-508: 'preko X' is above X
             ("lt", r"(manja|manje|manjem|manji|niža|ispod)( od)?$"),
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$")]
@@ -1037,6 +1040,42 @@ def run_lean(path: Path, timed: bool = False) -> tuple[str, dict]:
     return proc.stdout, cost
 
 
+def lean_sources(start: str = "BihLaw/Discovery/Core.lean", root: Path = ROOT) -> list[Path]:
+    """The Lean files a probe reads: `start` and every `BihLaw`/`Logic` module it imports, transitively."""
+    seen: dict[str, Path] = {}
+    todo = [root / start]
+    while todo:
+        p = todo.pop()
+        if str(p) in seen or not p.exists():
+            continue
+        seen[str(p)] = p
+        for m in re.findall(r"^import\s+((?:BihLaw|Logic)(?:\.\w+)+)", p.read_text(encoding="utf8"), re.M):
+            rel = Path(*m.split(".")).with_suffix(".lean")
+            todo.append(root / ("vendor/lexifina" if m.startswith("Logic") else "") / rel)
+    return sorted(seen.values())
+
+
+def input_key(sch: dict, root: Path = ROOT) -> str:
+    """MH-508: what a schedule's answers depend on: its probe file, the Lean library it imports and the toolchain.
+    Equal keys mean a fresh search would ask Lean the same questions of the same definitions (`--resume`)."""
+    import hashlib
+    h = hashlib.sha256(probe_text(sch).encode("utf8"))
+    for p in [root / "lean-toolchain", *lean_sources(root=root)]:
+        h.update(b"\0" + str(p.relative_to(root)).encode() + b"\0" + p.read_bytes())
+    return h.hexdigest()
+
+
+def select(schedules: list[dict], only: list[str] | None, acts: list[str] | None) -> list[dict]:
+    """The schedules `--only` (ids) and `--act` (act dirs) name; all when neither is given."""
+    if not only and not acts:
+        return schedules
+    ids = {s["id"] for s in schedules}
+    unknown = sorted(set(only or []) - ids)
+    if unknown:
+        raise SystemExit(f"unknown schedule id(s): {', '.join(unknown)}")
+    return [s for s in schedules if s["id"] in (only or []) or s["act_dir"] in (acts or [])]
+
+
 def search(sch: dict, timed: bool = False) -> tuple[dict, dict]:
     """Ask Lean for every answer of the schedule (overlaps, gaps, reachability, inclusions)."""
     PROBE_DIR.mkdir(parents=True, exist_ok=True)
@@ -1547,6 +1586,10 @@ def main(argv=None) -> int:
     ap.add_argument("--search", action="store_true", help="ask Lean for the answers again (needs lake build)")
     ap.add_argument("--time", action="store_true", help="with --search: measure the probes and the modules")
     ap.add_argument("--check", action="store_true", help="fail if a generated file differs from the stored one")
+    ap.add_argument("--only", nargs="+", metavar="ID", help="with --search: search only these schedules (MH-508)")
+    ap.add_argument("--act", nargs="+", metavar="ACT_DIR", help="with --search: search only the schedules of these acts")
+    ap.add_argument("--resume", action="store_true",
+                    help="with --search: skip a schedule whose stored answers have the same input key (MH-508)")
     args = ap.parse_args(argv)
 
     schedules = load_schedules()
@@ -1557,9 +1600,19 @@ def main(argv=None) -> int:
     answers = json.loads(ANSWERS.read_text(encoding="utf8")) if ANSWERS.exists() else {}
     costs = {}
     if args.search:
-        for s in schedules:
+        keys = json.loads(INPUTS.read_text(encoding="utf8")) if INPUTS.exists() else {}
+        searched, skipped = [], []
+        for s in select(schedules, args.only, args.act):
+            key = input_key(s)
+            if args.resume and keys.get(s["id"]) == key and s["id"] in answers:
+                skipped.append(s["id"])
+                continue
             answers[s["id"]], costs[s["id"]] = search(s, args.time)
+            keys[s["id"]] = key
+            searched.append(s["id"])
         ANSWERS.write_text(dump(answers), encoding="utf8")
+        INPUTS.write_text(dump(dict(sorted(keys.items()))), encoding="utf8")
+        print(f"searched: {', '.join(searched) or 'none'}" + (f"; unchanged, skipped: {', '.join(skipped)}" if skipped else ""))
     missing = [s["id"] for s in schedules if s["id"] not in answers]
     if missing:
         print(f"no stored answers for {', '.join(missing)}: run with --search")
