@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests of usk_education.py (MH-148, MH-422) and of pdf_text's skip_white option, on fixtures (no network)."""
+"""Tests of usk_education.py (MH-148, MH-422, MH-428) and of pdf_text's skip_white option, on fixtures (no network)."""
 import sys
 import unittest
 from pathlib import Path
@@ -125,6 +125,21 @@ class RecipeTest(unittest.TestCase):
                  (0, 800, [line(700, "i provoĊenje.")])]
         lines, _ = usk.joined_lines(pages, usk.WRONG_CODE_POINTS)
         self.assertEqual(lines, ["Član 1.", "(Predmet)", "Zakon uređuje cjeloživotno učenje i provođenje."])
+
+    def test_issue_4_21_masthead_upper_z_and_continuations(self):
+        """4/21 (MH-428): a masthead with a hyphen, 'Ţ' for 'Ž', and a listed line that continues a full-width line."""
+        def line(y, t):
+            return pdf_text.Line(72, 300, y, 12, "F1", "F1", t)
+        pages = [(0, 800, [line(700, "DIO DRUGI. PODRŠKA NAUĈNOISTRAŢIVAĈKOJ"), line(686, "(7) Ţalba ne odlaţe izvršenje.")])]
+        lines, _ = usk.joined_lines(pages, usk.WRONG_CODE_POINTS_4_21)
+        self.assertEqual(lines, ["DIO DRUGI. PODRŠKA NAUČNOISTRAŽIVAČKOJ", "(7) Žalba ne odlaže izvršenje."])
+        merged, dropped, _ = usk.rejoin(["(1) Ovim zakonom se uređuje.", "Godina XXV - Broj 4", "Član 2.",
+                                         "U postupku organ može provjeriti vjerodostojnost.", "Provjeru može izvršiti direktno.",
+                                         "Ukoliko su zahtjevana sredstva, plaća ih podnosilac."], [], ("Provjeru može",))
+        self.assertEqual(dropped, ["Godina XXV - Broj 4"])
+        self.assertEqual(merged, ["(1) Ovim zakonom se uređuje.", "Član 2.",
+                                  "U postupku organ može provjeriti vjerodostojnost. Provjeru može izvršiti direktno.",
+                                  "Ukoliko su zahtjevana sredstva, plaća ih podnosilac."])
 
     def test_edit_list_of_university_law(self):
         import json

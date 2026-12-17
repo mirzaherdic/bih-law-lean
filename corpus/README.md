@@ -472,6 +472,20 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `count_from_founder` and the like (a board's members by who appoints them), `ects_credits_min`, `diameter_mm`,
   `founded_on`, `fraction_min` (a string, "1/3"), `education_level_max`, `grade_min` / `grade_max`, `lessons_min`. Leads:
   `documentation/leads/mh-422-usk-education.md`.
+  The canton's laws on scientific research and on the recognition of foreign educational qualifications (MH-428, both
+  4/21) add `council (Savjet za nauku)` (and `… member`, `… president`), `research institute (naučnoistraživački
+  institut; as an organisational unit or as an institution)` and its organs `research institute (council; vijeće)`,
+  `(director)`, `(acting director)`, `(professional service; stručna služba)` (written `research institute as an
+  institution (…)` where the provision concerns only the institute founded as an institution), `founder (osnivač) of a
+  research institute as an institution`, `registrar commission (komisija matičara)`, `professional commission (stručna
+  komisija)`, `research staff member (naučnoistraživačko osoblje)` with its title in English (`(scientific adviser)`,
+  `(senior research associate)`, `(research associate)`, `(professional adviser)`, `(senior professional associate)`,
+  `(professional associate)`: naučni savjetnik … stručni saradnik), `candidate for <title>`; and `recognition authority
+  (nadležni organ za priznavanje)` (the Ministry or the higher education institution, čl. 9 and 16), `applicant
+  (podnosilac zahtjeva)`, `holder of a foreign educational document`. Further value keys: `percent_min_doctors` /
+  `percent_min_masters` (an institute's staff or council), `share_members` (a string, "1/3"), `count_min_papers`,
+  `period_months_min_exclusive` ('dužem od tri mjeseca'), `consecutive_terms_max`, `deadline_days_comment` (a second
+  time limit in one sentence, for the comment), `applies_until`. Leads: `documentation/leads/mh-428-usk-research-recognition.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,
