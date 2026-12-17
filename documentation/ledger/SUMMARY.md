@@ -12,15 +12,15 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 0 | 30 | 222 | 14 | 0 | 0 | 0 | 2 | 266 |
-| finite_case | 0 | 30 | 223 | 15 | 0 | 0 | 0 | 0 | 268 |
-| threshold_grid | 0 | 30 | 220 | 17 | 0 | 0 | 1 | 0 | 267 |
-| dead_rule | 1 | 30 | 224 | 10 | 0 | 0 | 0 | 3 | 265 |
-| impossible_duty | 1 | 30 | 224 | 10 | 0 | 0 | 0 | 3 | 265 |
-| definition_defect | 0 | 0 | 200 | 5 | 0 | 0 | 2 | 61 | 205 |
-| gap | 0 | 30 | 224 | 14 | 0 | 0 | 0 | 0 | 268 |
-| temporal_scope | 0 | 30 | 227 | 11 | 0 | 0 | 0 | 0 | 268 |
-| joint_compliance | 0 | 30 | 226 | 6 | 0 | 0 | 6 | 0 | 262 |
+| semantic | 1 | 30 | 222 | 13 | 0 | 0 | 0 | 2 | 266 |
+| finite_case | 1 | 30 | 223 | 14 | 0 | 0 | 0 | 0 | 268 |
+| threshold_grid | 1 | 30 | 220 | 16 | 0 | 0 | 1 | 0 | 267 |
+| dead_rule | 2 | 30 | 224 | 9 | 0 | 0 | 0 | 3 | 265 |
+| impossible_duty | 2 | 30 | 224 | 9 | 0 | 0 | 0 | 3 | 265 |
+| definition_defect | 1 | 0 | 200 | 4 | 0 | 0 | 2 | 61 | 205 |
+| gap | 1 | 30 | 224 | 13 | 0 | 0 | 0 | 0 | 268 |
+| temporal_scope | 1 | 30 | 227 | 10 | 0 | 0 | 0 | 0 | 268 |
+| joint_compliance | 1 | 30 | 226 | 5 | 0 | 0 | 6 | 0 | 262 |
 | amendment_regression | 0 | 0 | 129 | 0 | 0 | 22 | 116 | 1 | 129 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | constitutions | 0 | 24 | 66 | 0 | 0 | 6 | 4 | 0 | 90 |
 | education | 0 | 0 | 401 | 4 | 0 | 0 | 23 | 2 | 405 |
 | elections | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
-| health | 0 | 8 | 279 | 27 | 0 | 1 | 14 | 1 | 314 |
+| health | 9 | 8 | 279 | 18 | 0 | 1 | 14 | 1 | 314 |
 | internal-affairs | 0 | 0 | 1 | 21 | 0 | 0 | 7 | 1 | 22 |
 | labour | 2 | 24 | 121 | 6 | 0 | 4 | 7 | 16 | 153 |
 | other | 0 | 24 | 128 | 13 | 0 | 0 | 11 | 4 | 165 |
@@ -51,7 +51,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | canton-posavski | 0 | 0 | 94 | 0 | 0 | 0 | 6 | 0 | 94 |
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-unsko-sanski | 0 | 0 | 111 | 36 | 0 | 0 | 11 | 2 | 147 |
-| fbih | 0 | 112 | 367 | 33 | 0 | 6 | 21 | 11 | 512 |
+| fbih | 9 | 112 | 367 | 24 | 0 | 6 | 21 | 11 | 512 |
 | rs | 0 | 32 | 898 | 29 | 0 | 4 | 50 | 17 | 959 |
 | state | 0 | 48 | 464 | 4 | 0 | 8 | 28 | 38 | 516 |
 
@@ -66,7 +66,7 @@ Acts: 268 (238 with extracted norms). Techniques: 10. Pairs: 2680.
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable |
-| `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama` | partial | partial | partial | partial | partial | partial | partial | partial | partial | pending |
+| `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/zakon-o-bankama` | pending | partial | partial | pending | pending | searched | pending | pending | pending | pending |
 | `fbih/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |

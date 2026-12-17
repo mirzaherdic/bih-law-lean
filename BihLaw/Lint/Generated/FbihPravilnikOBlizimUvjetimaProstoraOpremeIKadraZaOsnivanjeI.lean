@@ -13,7 +13,7 @@ open BihLaw.Lint BihLaw.Lint.Generated
 /-- LINT-00081 (broken_internal_ref, probable): čl. 215 cites čl. 215 st. 1 tač. d. fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama čl. 215 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. -/
 theorem lint_00081 : BrokenRef Facts.FbihPravilnikOBlizimUvjetimaProstoraOpremeIKadraZaOsnivanjeI.act
     { act := "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama", article := "čl. 215",
-      quote := "stavka (1) točka d) ovog članka",
+      quote := "stava (1) tačka d) ovog člana",
       target := .point "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama" "čl. 215" 1 .letter "d" } :=
   checkBroken_sound (by decide +kernel)
 
