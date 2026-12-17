@@ -1,0 +1,56 @@
+{
+  "title": "Zakon o osnovnom školstvu",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-17T06:41:07Z",
+  "consolidated": false,
+  "articles": 100,
+  "paragraphs_by_position": true,
+  "source_files": {
+    "12/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP broj 12_.pdf",
+      "sha256": "2335291a171cba90bb2939f90866d0968f4c18495f3b66e53b5abef9164a94e5"
+    },
+    "18/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 18_ .pdf",
+      "sha256": "8f3386cf461949327d67e95a0a6289bbe03b48a5dc9c75edd1bcdf092d6a4156"
+    },
+    "11/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 11_ .pdf",
+      "sha256": "b495ddb53de4165224bb4348eb4cc5d6a6fdc04f610db1ee1767855106f2dd98"
+    },
+    "14/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 14_ .pdf",
+      "sha256": "24b1c4f7c2802bb07552c18ddc7a9b359e7efae7032a280e7e94f5f82379fece"
+    },
+    "7/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 7_.pdf",
+      "sha256": "2c4aa1c0adaf48ddc9cb4b4fc10e1b8a619a8183ee969995c635d91cc4ea0a79"
+    },
+    "7/24": {
+      "folder": "2024",
+      "name": "Narodne novine ŽP br. 7.pdf",
+      "sha256": "5e4e9046a2394c6c43af703d74aef1db15cd2077da6a8a4ec46df02ee9cb1e37"
+    }
+  },
+  "notes": [
+    "The official consolidated text ('Prečišćeni tekst', established by the Assembly's Odbor za Ustav, Poslovnik i zakonodavstvo on 13. 11. 2019; Narodne novine Županije Posavske 12/19, 15 November 2019), consolidating 3/04, 4/04, 8/08, 7/12, 10/13 and 10/16 (its čl. 97), with the five later amending laws applied by hand (MH-157): not itself an official consolidation, hence consolidated false.",
+    "Source: the whole issues of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py (or a headless browser, which gives the same files) and identified by their folder, name and SHA-256 in source_files. No other official copy was found: the cantonal Ministry of Education's page on zupanijaposavska.ba links no regulations.",
+    "Text as extracted (scripts/corpus/zp_education.py): the issue's text layer; lines joined into paragraphs where a line reaches its column's right edge (the columns are justified, so a line that stops short ends its paragraph); running headers and page numbers dropped; the enacting clause above the title and the signature block below the last article left out.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (1621× in the issue), 'Ĉ' to 'Č' (289× in the issue), 'ţ' to 'ž' (776× in the issue), 'Ţ' to 'Ž' (446× in the issue), 'Ċ' to 'đ' (402× in the issue), '' to '–' (151× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ': 'utvrĊuje', 'utvrĎenih'; U+F02D is the list dash of the Symbol font).",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that ends in a hyphen ends in the first part of a compound). Compounds so joined (2): odgojno-obrazovnim, odgojno-obrazovnog.",
+    "Amending laws applied (scripts/corpus/amendments/canton-posavski-zakon-o-osnovnom-skolstvu.json, each edit naming the amending article it carries out; every word an edit inserts is checked against the amending law's text): 18/21 Zakon o izmjenama Zakona o osnovnom školstvu (adopted 14. 12. 2021, published 23. 12. 2021, in force 31. 12. 2021): čl. 1 (čl. 72 st. 5), čl. 2 (čl. 89), čl. 3 (entry into force, the eighth day); 11/22 Zakon o dopuni i izmjenama Zakona o osnovnom školstvu (adopted 12. 7. 2022, published 13. 7. 2022, in force 21. 7. 2022): čl. 1-3 (čl. 40, 55, 82, 89), čl. 4 (entry into force, the eighth day); 14/22 Zakon o izmjenama i dopunama Zakona o osnovnom školstvu (adopted 1. 9. 2022, published 2. 9. 2022, in force 3. 9. 2022): čl. 1-4 (terms in čl. 5, 7, 8, 9, 12, 16, 17, 28, 40, 41, 42; čl. 7, 74; čl. 95 deleted, čl. 96-98 renumbered 95-97), čl. 5 (entry into force, the day after publication); 7/23 Zakon o izmjenama i dopunama Zakona o osnovnom školstvu (adopted 7. 6. 2023, published 16. 6. 2023, in force 17. 6. 2023): čl. 1-8 (čl. 7, 33a new, 34, 38, 42, 55, 70, 71), čl. 9 (entry into force, the day after publication); 7/24 Zakon o izmjenama i dopunama Zakona o osnovnom školstvu (adopted 21. 5. 2024, published 31. 5. 2024, in force 1. 6. 2024): čl. 1-25 (čl. 2, 3a new, 4, 5, 7a, 13, section 2 of chapter III, 19, 22, 34, 36, 43, 47, 49, 50, 51, 57, 61, 67, 69, 72, 74, 79, 85, 90, 91), čl. 26 (entry into force, the day after publication).",
+    "Amendment check (2026-12-17): the chronological registers of the acts published in Narodne novine Županije Posavske ('Kronološki registar' in the share) for 2010, 2015 and 2018 to 2025 and, for the years without one (2011 to 2014, 2016, 2017, 2026), the text of every issue of Narodne novine of those years were searched for amending laws and consolidated texts of the three education laws. They list, besides those applied here, only the amending laws the consolidated text 12/19 already includes (7/12, 10/13, 10/16; 4/11 amended the secondary law too) and the Assembly's decision to consolidate (2/14); in 2026 the acts are cited only as legal bases of bylaws, with the gazette numbers used here. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched.",
+    "Edits applied: 18/21 čl. 1: replace_paragraph čl. 72; 18/21 čl. 2: replace_article čl. 89; 11/22 čl. 1: insert_paragraph čl. 40; 11/22 čl. 1: replace čl. 55; 11/22 čl. 1: delete_paragraph čl. 55; 11/22 čl. 1: delete_paragraph čl. 55; 11/22 čl. 2: replace čl. 82; 11/22 čl. 3: replace čl. 89; 11/22 čl. 3: replace čl. 89; 14/22 čl. 1: replace čl. 7; 14/22 čl. 1: replace čl. 7; 14/22 čl. 1: replace čl. 8; 14/22 čl. 1: replace čl. 8; 14/22 čl. 1: replace čl. 9; 14/22 čl. 1: replace čl. 9; 14/22 čl. 1: replace čl. 42; 14/22 čl. 1: replace čl. 9; 14/22 čl. 1: replace čl. 12; 14/22 čl. 1: replace čl. 16; 14/22 čl. 1: replace čl. 16; 14/22 čl. 1: replace čl. 16; 14/22 čl. 1: replace čl. 17; 14/22 čl. 1: replace čl. 40; 14/22 čl. 1: replace čl. 40; 14/22 čl. 1: replace čl. 41; 14/22 čl. 1: replace čl. 41; 14/22 čl. 1: replace čl. 5; 14/22 čl. 1: replace čl. 28; 14/22 čl. 1: replace čl. 28; 14/22 čl. 2: replace čl. 7; 14/22 čl. 2: replace čl. 7; 14/22 čl. 2: replace_paragraph čl. 7; 14/22 čl. 3: insert_paragraph čl. 74; 14/22 čl. 4: delete_article čl. 95; 14/22 čl. 4: renumber_article čl. 96; 14/22 čl. 4: renumber_article čl. 97; 14/22 čl. 4: renumber_article čl. 98; 7/23 čl. 1: replace_paragraph čl. 7; 7/23 čl. 1: replace_paragraph čl. 7; 7/23 čl. 2: insert_article čl. 33a; 7/23 čl. 3: insert_paragraph čl. 34; 7/23 čl. 4: insert_paragraph čl. 38; 7/23 čl. 5: replace čl. 42; 7/23 čl. 5: insert_paragraph čl. 42; 7/23 čl. 6: insert_paragraph čl. 55; 7/23 čl. 7: replace čl. 70; 7/23 čl. 7: replace čl. 70; 7/23 čl. 7: replace čl. 70; 7/23 čl. 7: insert_paragraph čl. 70; 7/23 čl. 8: replace čl. 71; 7/24 čl. 1: replace čl. 2; 7/24 čl. 1: replace čl. 2; 7/24 čl. 1: replace čl. 2; 7/24 čl. 2: insert_article čl. 3a; 7/24 čl. 3: replace čl. 4; 7/24 čl. 3: replace čl. 4; 7/24 čl. 4: replace čl. 5; 7/24 čl. 5: replace_paragraph čl. 7a; 7/24 čl. 6: replace čl. 13; 7/24 čl. 6: replace čl. 13; 7/24 čl. 6: replace čl. 13; 7/24 čl. 6: replace čl. 13; 7/24 čl. 6: replace čl. 13; 7/24 čl. 7: replace *; 7/24 čl. 8: replace čl. 19; 7/24 čl. 8: replace čl. 19; 7/24 čl. 8: replace čl. 19; 7/24 čl. 8: replace čl. 19; 7/24 čl. 8: replace čl. 19; 7/24 čl. 8: insert_paragraph čl. 19; 7/24 čl. 9: replace čl. 22; 7/24 čl. 9: replace čl. 22; 7/24 čl. 9: replace čl. 22; 7/24 čl. 9: replace čl. 22; 7/24 čl. 10: replace čl. 34; 7/24 čl. 11: replace čl. 36; 7/24 čl. 12: replace čl. 43; 7/24 čl. 12: replace čl. 43; 7/24 čl. 12: replace čl. 91; 7/24 čl. 13: replace čl. 47; 7/24 čl. 13: replace čl. 47; 7/24 čl. 13: replace čl. 47; 7/24 čl. 14: replace čl. 49; 7/24 čl. 15: replace čl. 49; 7/24 čl. 15: replace čl. 50; 7/24 čl. 15: replace čl. 51; 7/24 čl. 16: replace čl. 57; 7/24 čl. 16: replace čl. 57; 7/24 čl. 16: replace čl. 57; 7/24 čl. 16: insert_paragraph čl. 57; 7/24 čl. 17: replace čl. 61; 7/24 čl. 18: replace čl. 67; 7/24 čl. 18: replace čl. 67; 7/24 čl. 19: delete_paragraph čl. 69; 7/24 čl. 20: replace čl. 72; 7/24 čl. 21: replace čl. 74; 7/24 čl. 21: replace čl. 74; 7/24 čl. 21: replace čl. 74; 7/24 čl. 22: replace čl. 79; 7/24 čl. 23: replace čl. 85; 7/24 čl. 24: replace čl. 90; 7/24 čl. 25: replace čl. 91; 7/24 čl. 25: replace čl. 91."
+  ]
+}

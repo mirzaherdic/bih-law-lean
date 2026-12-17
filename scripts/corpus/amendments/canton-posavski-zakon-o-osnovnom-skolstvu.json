@@ -1,0 +1,1052 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "18/21 čl. 1",
+  "article": "čl. 72",
+  "paragraph": 5,
+  "expect": "Program pripravničkog staža i način polaganja ispita donosi ministar",
+  "text": "Program pripravničkog staža i način polaganja ispita donosi Ministarstvo, a dokumentacija i evidencija o osobi koja je prijavila pripravnički staž i položila stručni ispit sadrži: opće podatke, jedinstveni matični broj te ostale podatke relevantne za obavljanje pripravničkog staža i polaganja stručnog ispita."
+ },
+ {
+  "op": "replace_article",
+  "by": "18/21 čl. 2",
+  "article": "čl. 89",
+  "expect": "Osnovne škole vode pedagošku dokumentaciju i evidenciju o učenicima.",
+  "paragraphs": [
+   "Osnovne škole vode pedagošku dokumentaciju i evidenciju o učenicima.",
+   "Obrasce pedagoške dokumentacije i evidencije (učeničku knjižicu, svjedodžbu o završenom razredu, svjedodžbu o završenoj osnovnoj školi, svjedodžbu prijevodnica, matičnu knjigu, eMaticu, razrednu knjigu i imenik učenika, eDnevnik, ljetopis škole te ostale obrasce dokumentacije i evidencije) propisuje Ministarstvo.",
+   "Svjedodžbe i učenička knjižica su javne isprave.",
+   "Pedagoška dokumentacija i evidencija sadrži: opće podatke o učeniku i roditelju/skrbniku, jedinstven matični broj, državljanstvo, a može sadržavati i narodnost te ostale podatke relevantne za obrazovanje učenika."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "11/22 čl. 1",
+  "article": "čl. 40",
+  "after": 5,
+  "expect": "Za dijete koje do 31. kolovoza tekuće godine",
+  "text": "Postupak utvrđivanja psihofizičkog stanja djece prije upisa u osnovnu školu, razloge zbog koji se može odgoditi upis u toj godini, uvjete za raniji upis te postupak pedagoške opservacije propisuje Ministarstvo Pravilnikom o upisu djece u osnovnu školu.",
+  "note": "11/22 čl. 1 locates čl. 40 'u Poglavlju III. DJELATNOST OSNOVNOG ŠKOLSTVA, u naslovu 2. Nastavni plan i program, te organizacija nastave'; the section title in 12/19 reads '… te organiziranje nastave'. The new paragraph is quoted as printed ('razloge zbog koji se može', sic)."
+ },
+ {
+  "op": "replace",
+  "by": "11/22 čl. 1",
+  "article": "čl. 55",
+  "paragraph": 3,
+  "old": "od VII. do",
+  "new": "od I. do",
+  "expect": "Učenicima od VII. do IX. razreda",
+  "note": "11/22 čl. 1 names the roman numeral 'VII.' in stavak 3 of čl. 55; in the text as built stavak 3 is 'Učenicima od VII. do IX. razreda na kraju nastavne godine izdaje se svjedodžba …', as the act counts."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "11/22 čl. 1",
+  "article": "čl. 55",
+  "paragraph": 1,
+  "expect": "Učeniku se kod upisa u osnovnu školu izdaje učenička knjižica."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "11/22 čl. 1",
+  "article": "čl. 55",
+  "paragraph": 1,
+  "expect": "U učeničkoj knjižici evidentira se uspjeh",
+  "note": "Stavak 2 of čl. 55 as printed, deleted second (it is paragraph 1 once stavak 1 is gone).",
+  "renumber": {
+   "clause": "a dosadašnji stavci ”3.” i ”4.” postaju stavci ”1.” i ”2.”.",
+   "article": "čl. 55",
+   "unit": "paragraph",
+   "from": [
+    3,
+    4
+   ],
+   "to": [
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "11/22 čl. 2",
+  "article": "čl. 82",
+  "paragraph": 2,
+  "old": "ravnatelja, ali najviše za još jedno mandatno razdoblje.",
+  "new": "ravnatelja.",
+  "expect": "Ravnatelj se bira na temelju javnog natječaja"
+ },
+ {
+  "op": "replace",
+  "by": "11/22 čl. 3",
+  "article": "čl. 89",
+  "paragraph": 2,
+  "old": "učeničku knjižicu, ",
+  "new": "",
+  "expect": "Obrasce pedagoške dokumentacije i evidencije"
+ },
+ {
+  "op": "replace",
+  "by": "11/22 čl. 3",
+  "article": "čl. 89",
+  "paragraph": 3,
+  "old": " i učenička knjižica",
+  "new": "",
+  "expect": "Svjedodžbe i učenička knjižica su javne isprave."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "proračunima općina.",
+  "new": "proračunima jedinica lokalne samouprave.",
+  "expect": "Sredstva za ostvarivanje javnih potreba",
+  "note": "Genitive plural of 'jedinica lokalne samouprave', the same form as printed in 14/22. Stavak 3 of čl. 7 begins 'U općinskom proračunu' (the adjective, not the noun 'općina' that 14/22 čl. 1 names): left, and the paragraph is replaced by 14/22 čl. 2."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 4,
+  "old": "Općinama koje",
+  "new": "Jedinicama lokalne samouprave koje",
+  "expect": "Općinama koje vlastitim proračunom",
+  "inflected": true,
+  "note": "Dative plural, capitalised at the start of the paragraph."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "old": "općine",
+  "new": "jedinice lokalne samouprave",
+  "expect": "Sredstva koja se u proračunima općine",
+  "word": true,
+  "count": 2,
+  "inflected": true,
+  "note": "'u proračunima općine' and 'na račun općine' (genitive singular)."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "old": "raspolaže općina.",
+  "new": "raspolaže jedinica lokalne samouprave.",
+  "expect": "Sredstva koja se u proračunima"
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "interese općine",
+  "new": "interese jedinice lokalne samouprave",
+  "expect": "Općinsko vijeće može utvrditi",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "proračunu općine.",
+  "new": "proračunu jedinice lokalne samouprave.",
+  "expect": "Sredstva za provođenje potreba",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 42",
+  "paragraph": 1,
+  "old": "Općina je dužna",
+  "new": "Jedinica lokalne samouprave je dužna",
+  "expect": "Općina je dužna organizirati prijevoz",
+  "added": "lokalne samouprave",
+  "note": "14/22 čl. 1 prints 'jedinica lokalne samouprave' in lower case; here the words open stavak 1, so 'Jedinica' is capitalised (nominative singular, the printed form)."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "Općinsko vijeće",
+  "new": "Općinsko/Gradsko vijeće",
+  "expect": "Općinsko vijeće može utvrditi"
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "općinsko vijeće",
+  "new": "Općinsko/Gradsko vijeće",
+  "expect": "Mrežu osnovnih škola i područnih odjela predlaže",
+  "note": "14/22 čl. 1 prints the new words capitalised, 'Općinsko/Gradsko vijeće', also where they stand inside a sentence; they are written so."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 16",
+  "old": "općinsko vijeće",
+  "new": "Općinsko/Gradsko vijeće",
+  "count": 2,
+  "note": "Stavak 2 ('donosi općinsko vijeće na području kojeg') and stavak 4 ('Ako općinsko vijeće ne donese')."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "općinskog tijela",
+  "new": "Općinskog/Gradskog tijela",
+  "expect": "Akt o ukidanju osnovne škole",
+  "inflected": true,
+  "note": "Genitive: 'na prijedlog općinskog tijela uprave'."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "old": "Općinsko tijelo",
+  "new": "Općinsko/Gradsko tijelo",
+  "expect": "Općinsko tijelo uprave nadležno"
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 17",
+  "old": "općinsko tijelo",
+  "new": "Općinsko/Gradsko tijelo",
+  "count": 2,
+  "note": "Stavak 1 ('Ako općinsko tijelo uprave') and stavak 2 ('ili općinsko tijelo uprave')."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 40",
+  "paragraph": 4,
+  "old": "općinsko tijelo",
+  "new": "Općinsko/Gradsko tijelo",
+  "expect": "Rješenje o odlaganju upisa"
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 40",
+  "paragraph": 5,
+  "old": "općinskom tijelu",
+  "new": "Općinskom/Gradskom tijelu",
+  "expect": "Za dijete koje do 31. kolovoza",
+  "inflected": true,
+  "note": "Dative: 'zamolbu nadležnom općinskom tijelu'."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 41",
+  "old": "općinsko tijelo",
+  "new": "Općinsko/Gradsko tijelo",
+  "count": 2,
+  "note": "Stavak 2 ('rukovodi općinsko tijelo uprave') and stavak 6 ('obavijestiti općinsko tijelo uprave')."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 41",
+  "paragraph": 3,
+  "old": "općinskog tijela",
+  "new": "Općinskog/Gradskog tijela",
+  "expect": "U iznimnim okolnostima",
+  "inflected": true,
+  "note": "Genitive: 'mišljenje nadležnog općinskog tijela uprave'."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 5",
+  "old": "kulture i športa",
+  "new": "kulture i sporta",
+  "count": 2,
+  "inflected": true,
+  "note": "Stavak 1 and stavak 4, both 'Ministarstvo/ministar prosvjete, znanosti, kulture i športa' (genitive)."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "športsko",
+  "new": "sportsko",
+  "expect": "Učenici mogu stjecati osnovno glazbeno",
+  "word": true,
+  "inflected": true,
+  "note": "14/22 čl. 1 names the noun 'šport' in čl. 28; the article has it only in the adjective, 'športsko školovanje' (stavak 1) and 'športskog školovanja' (stavak 2), which the clause can only mean."
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 1",
+  "article": "čl. 28",
+  "paragraph": 2,
+  "old": "športskog",
+  "new": "sportskog",
+  "expect": "Na osnivanje i početak rada posebnih škola",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "old": "nastavna pomagala osnovnih škola.",
+  "new": "nastavna pomagala osnovnih škola,",
+  "expect": "U proračunu Županije osiguravaju se sredstva za:",
+  "words": ","
+ },
+ {
+  "op": "replace",
+  "by": "14/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "old": "nastavna pomagala osnovnih škola,",
+  "new": "nastavna pomagala osnovnih škola,\n– prehranu učenika.",
+  "expect": "U proračunu Županije osiguravaju se sredstva za:",
+  "added": "– prehranu učenika.",
+  "note": "The new alineja 6 of stavak 2; the act quotes it as „ – prehranu učenika.“."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "expect": "U općinskom proračunu osiguravaju se sredstva za:",
+  "text": "U proračunu jedinice lokalne samouprave osiguravaju se sredstva za prijevoz učenika koji stanuju u naseljima udaljenim od škole.",
+  "note": "The replaced stavak 3 had two alineje (prijevoz, prehrana); the second moved to stavak 2 as alineja 6."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "14/22 čl. 3",
+  "article": "čl. 74",
+  "after": 2,
+  "expect": "Učitelji i stručni suradnici mogu napredovati",
+  "text": "Rješenje o napredovanju učitelja i stručnih suradnika, na prijedlog škole,donosi ministar.",
+  "note": "Quoted as printed: 'škole,donosi' has no space after the comma in the act's text layer. 14/22 does not change the references 'stavka 4.' in the renumbered stavci 7 and 8 (formerly 6 and 7), which now point at stavak 5.",
+  "renumber": {
+   "clause": "a dosadašnji stavci: 3., 4., 5., 6., 7. i 8., postaju stavci: 4., 5., 6., 7., 8. i 9..",
+   "article": "čl. 74",
+   "unit": "paragraph",
+   "from": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "to": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "op": "delete_article",
+  "by": "14/22 čl. 4",
+  "article": "čl. 95",
+  "expect": "Vlada Županije Posavske i Ministarstvo nastojat će",
+  "note": "'Članak 95. briše se, a dosadašnji članci: 96.,97. i 98. postaju članci: 95.,96. i 97..'"
+ },
+ {
+  "op": "renumber_article",
+  "by": "14/22 čl. 4",
+  "article": "čl. 96",
+  "to": "čl. 95"
+ },
+ {
+  "op": "renumber_article",
+  "by": "14/22 čl. 4",
+  "article": "čl. 97",
+  "to": "čl. 96"
+ },
+ {
+  "op": "renumber_article",
+  "by": "14/22 čl. 4",
+  "article": "čl. 98",
+  "to": "čl. 97"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/23 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "expect": "U proračunu jedinice lokalne samouprave osiguravaju se sredstva za prijevoz učenika koji",
+  "text": "U proračunu jedinice lokalne samouprave osiguravaju se sredstva za prijevoz učenika osnovne škole koji, sukladno članku 42. ovoga Zakona, ispunjavaju uvjete za organiziran prijevoz."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/23 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 4,
+  "expect": "Jedinicama lokalne samouprave koje vlastitim proračunom",
+  "text": "Iznimno, ako jedinica lokalne samouprave vlastitim proračunom nije u mogućnosti osigurati cjelokupna sredstva iz stavka 3. ovoga članka, razlika sredstava osigurava se u proračunu Županije."
+ },
+ {
+  "op": "insert_article",
+  "by": "7/23 čl. 2",
+  "after": "čl. 33",
+  "article": {
+   "article": "čl. 33a",
+   "paragraphs": [
+    "Osnovne škole mogu organizirati produženi boravak za učenike razredne nastave, sukladno Pedagoškim standardima.",
+    "Produženi boravak u osnovnoj školi je poseban oblik odgojno-obrazovnog rada s učenicima prije i/ili nakon završetka nastave koji podrazumijeva potporu učenicima u ostvarivanju planiranih ishoda učenja obveznih i izbornih predmeta kroz jezično-komunikacijske, matematičko-logičke, socijalno-emocionalne, umjetničke i tjelesno-zdravstvene aktivnosti.",
+    "Uvjete i način organizacije i realizacije produženog boravka u osnovnoj školi propisuje ministar pravilnikom.",
+    "Okvirni program rada produženog boravka u osnovnoj školi kojim se utvrđuju okvirni sadržaji i dužina trajanja pojedinih aktivnosti donosi Ministarstvo.",
+    "Rad u produženom boravku u osnovnoj školi provodi se na temelju Programa rada produženog boravka škole koji sadrži obvezne sadržaje i aktivnosti: potporu učenicima u učenju, slobodne aktivnosti, prehranu, aktivan i pasivan odmor i sastavni je dio Godišnjeg programa rada škole.",
+    "Provedbene propise iz stavaka 3. i 4. ovoga članka, Ministarstvo je dužno donijeti u roku od tri mjeseca od dana stupanja na snagu ovoga Zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/23 čl. 3",
+  "article": "čl. 34",
+  "after": 2,
+  "expect": "Dopunska nastava organizira se",
+  "text": "Za učenike koji se u određenom nastavnom predmetu ističu znanjem i sposobnostima ili pokazuju poseban interes za određeni nastavni predmet, osnovna škola može organizirati dodatnu nastavu u koju se učenik uključuje na temelju osobne odluke."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/23 čl. 4",
+  "article": "čl. 38",
+  "after": 2,
+  "expect": "O postojanju izvanrednih okolnosti",
+  "text": "Ukoliko su izvanredne okolnosti takve da se ne može izvoditi neposredna nastava, ministar može, po zahtjevu osnovne škole, dati suglasnost za izvođenje i drugih oblika, odnosno načina organizacije odgojno-obrazovnog rada kao što su nastava na daljinu ili kombinacija neposredne nastave i nastave na daljinu.",
+  "renumber": {
+   "clause": "Dosadašnji stavci: 3., 4., i 5. postaju stavci: 4., 5., i 6. .",
+   "article": "čl. 38",
+   "unit": "paragraph",
+   "from": [
+    3,
+    4,
+    5
+   ],
+   "to": [
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "7/23 čl. 5",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "old": "osigurava se prijevoz",
+  "new": "osigurava se i organizira prijevoz",
+  "expect": "Za učenike s teškoćama u razvoju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/23 čl. 5",
+  "article": "čl. 42",
+  "after": 3,
+  "expect": "Prijevoz učenika može se organizirati",
+  "text": "Ukoliko iz objektivnih razloga nije moguće organizirati prijevoz učenika u sklopu redovnog javnog ili posebnog organiziranog prijevoza, jedinica lokalne samouprave, dužna je iznaći drugi način organiziranja prijevoza učenika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/23 čl. 6",
+  "article": "čl. 55",
+  "after": 2,
+  "expect": "Svjedodžba IX. razreda je javna isprava",
+  "text": "Učenicima, koji su se školovali prema rješenju nadležnog tijela u kojem se navodi primjereni oblik odgoja i obrazovanja, uz svjedodžbu iz stavka 2., osnovna škola izdaje i dodatak svjedodžbi: Završno izvješće o postignućima i napredovanju učenika.",
+  "note": "After 11/22 čl. 1 the article has two paragraphs (stavak 1 'Učenicima od I. do IX. razreda … izdaje se svjedodžba', stavak 2 'Svjedodžba IX. razreda je javna isprava'); the new stavak 3 refers to 'svjedodžbu iz stavka 2.'."
+ },
+ {
+  "op": "replace",
+  "by": "7/23 čl. 7",
+  "article": "čl. 70",
+  "paragraph": 1,
+  "old": "defektolog, zdravstveni",
+  "new": "defektolog, socijalni pedagog, logoped, surdoaudiolog, edukator-rehabilitator, zdravstveni",
+  "expect": "Stručni suradnici u osnovnoj školi su:"
+ },
+ {
+  "op": "replace",
+  "by": "7/23 čl. 7",
+  "article": "čl. 70",
+  "paragraph": 2,
+  "old": "suradnika može",
+  "new": "suradnika i asistenta u nastavi može",
+  "expect": "Za stručnog suradnika može biti izabrana"
+ },
+ {
+  "op": "replace",
+  "by": "7/23 čl. 7",
+  "article": "čl. 70",
+  "paragraph": 3,
+  "old": "učitelja i stručnih",
+  "new": "učitelja, asistenta u nastavi i stručnih",
+  "expect": "Stupanj i vrstu stručne",
+  "added": ", asistenta u nastavi",
+  "note": "7/23 čl. 7 prints the added words as „ , asistenta u nastavi“ (a space after the opening quote); the comma is attached to 'učitelja'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/23 čl. 7",
+  "article": "čl. 70",
+  "after": 1,
+  "expect": "Stručni suradnici u osnovnoj školi su:",
+  "text": "Osnovna škola može imati asistenta u nastavi, koji pruža tehničku pomoć i pomoć u komunikacijskoj i socijalnoj uključenosti učenicima s posebnim obrazovnim potrebama tijekom realizacije odgojno-obrazovnog procesa.",
+  "note": "7/23 čl. 7 first changes stavci 2 and 3 (edits above, numbered as before the insertion), then inserts the new stavak 2.",
+  "renumber": {
+   "clause": "Dosadašnji stavci: 2. i 3. postaju stavci: 3. i 4. .",
+   "article": "čl. 70",
+   "unit": "paragraph",
+   "from": [
+    2,
+    3
+   ],
+   "to": [
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "7/23 čl. 8",
+  "article": "čl. 71",
+  "paragraph": 1,
+  "old": "Učitelj i stručni",
+  "new": "Učitelj, asistent u nastavi i stručni",
+  "expect": "Učitelj i stručni suradnici",
+  "added": ", asistent u nastavi",
+  "note": "7/23 čl. 8 prints the added words as „ , asistent u nastavi“; the comma is attached to 'Učitelj'."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 4,
+  "old": "europskih integracija,",
+  "new": "europskih integracija.",
+  "expect": "Ciljevi osnovnog školstva su:",
+  "words": ".",
+  "note": "7/24 čl. 1 names 'stavak 3. točka j)'; in the text as printed the list a)–j) is stavak 4 (stavak 3 is 'Globalni cilj odgoja i obrazovanja …', which has no points). Applied to točka j) of stavak 4."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 5,
+  "old": "osnovnog školstva ostvaruju",
+  "new": "osnovnog školstva te ishodi učenja ostvaruju",
+  "expect": "Ciljevi i zadaće osnovnog školstva",
+  "note": "7/24 čl. 1 names 'stavak 4.' of čl. 2 (one count behind, as for točka j)); the words 'školstva' and 'programima' are in stavak 5 'Ciljevi i zadaće osnovnog školstva ostvaruju se … programima.', where they are applied; stavak 4 is the list a)–j), which has neither."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 5,
+  "old": "planovima i programima.",
+  "new": "planovima i programima i/ili nastavnim planovima i kurikulima.",
+  "expect": "Ciljevi i zadaće osnovnog školstva",
+  "added": "i/ili nastavnim planovima i kurikulima"
+ },
+ {
+  "op": "insert_article",
+  "by": "7/24 čl. 2",
+  "after": "čl. 3",
+  "article": {
+   "article": "čl. 3a",
+   "paragraphs": [
+    "U osnovnoj školi nije dozvoljen bilo koji oblik diskriminacije, zastrašivanja, zlostavljanja, fizičkog kažnjavanja, vrijeđanja, ponižavanja ili bilo kojeg drugog oblika ponašanja koje narušava sigurnost, tjelesno i duševno zdravlje učenika i uposlenika škole.",
+    "Pravilnik o prepoznavanju, prevenciji i zaštiti od diskriminacije u osnovnoj školi i Pravilnik o postupanju osnovne škole u slučaju nasilja, Ministarstvo prosvjete, znanosti, kulture i sporta Županije Posavske (u daljnjem tekstu: Ministarstvo) dužno je donijeti u roku od šest mjeseci od dana stupanja na snagu ovoga Zakona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "plana i programa Županije.",
+  "new": "plana i programa i/ili nastavnog plana i kurikula Županije.",
+  "expect": "Osnovno školovanje obavljaju škole"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "old": "Okvirnog zakona.",
+  "new": "Okvirnog zakona o osnovnom i srednjem obrazovanju u Bosni i Hercegovini (u daljnjem tekstu: Okvirni zakon), a nastavni planovi i kurikuli zajedničke jezgre nastavnih planova i programa definirane na ishodima učenja.",
+  "expect": "Nastavni planovi i programi moraju sadržavati",
+  "added": "o osnovnom i srednjem obrazovanju u Bosni i Hercegovini (u daljnjem tekstu: Okvirni zakon), a nastavni planovi i kurikuli zajedničke jezgre nastavnih planova i programa definirane na ishodima učenja"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "old": " prosvjete, znanosti, kulture i sporta (u daljnjem tekstu: Ministarstvo)",
+  "new": "",
+  "expect": "Nadzor nad provođenjem odredbi ovog Zakona",
+  "note": "The words as they read after 14/22 čl. 1 ('športa' → 'sporta'); the new čl. 3a (7/24 čl. 2) now defines 'Ministarstvo'."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/24 čl. 5",
+  "article": "čl. 7a",
+  "paragraph": 1,
+  "expect": "Odluku o razvrstavanju radnih mjesta",
+  "text": "Odluku o plaćama, dodacima i naknadama uposlenika osnovnih škola u Županiji Posavskoj s pripadajućim koeficijentima donosi Vlada Županije."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "predviđenim",
+  "new": "predviđenih",
+  "expect": "Akt o osnivanju osnovne škole",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "– ostvarivanje nastavnog",
+  "new": "– ostvarivanja nastavnog",
+  "expect": "Akt o osnivanju osnovne škole"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "nastavnog plana i programa,",
+  "new": "nastavnog plana i programa i/ili nastavnog plana i kurikula,",
+  "expect": "Akt o osnivanju osnovne škole",
+  "added": "i/ili nastavnog plana i kurikula"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "– osiguravanje odgovarajućih",
+  "new": "– osiguravanja odgovarajućih",
+  "expect": "Akt o osnivanju osnovne škole"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "old": "plana i programa, kada",
+  "new": "plana i programa i/ili nastavnog plana i kurikula, kada",
+  "expect": "Privatna osnovna škola može početi",
+  "added": "i/ili nastavnog plana i kurikula"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 7",
+  "article": "*",
+  "old": "2. Nastavni plan i program, te organiziranje nastave",
+  "new": "2. Nastavni plan i program, nastavni plan i kurikul te organiziranje nastave",
+  "field": "section",
+  "count": 44,
+  "note": "Section 2 of chapter III, čl. 19 to čl. 61 with čl. 33a (7/23 čl. 2). The words are added after 'program,' as the act says, before 'te organiziranje nastave'; the act adds no comma after them."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "i članka 42.",
+  "new": "i člancima 42.",
+  "expect": "Nastavne planove i programe po kojima"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "Okvirnog zakona o osnovnom",
+  "new": "Okvirnog zakona, a nastavne planove i kurikule u skladu sa zajedničkom jezgrom nastavnih planova i programa definiranom na ishodima učenja o osnovnom",
+  "expect": "Nastavne planove i programe po kojima",
+  "added": ", a nastavne planove i kurikule u skladu sa zajedničkom jezgrom nastavnih planova i programa definiranom na ishodima učenja",
+  "note": "7/24 čl. 8 prints the added words as „ , a nastavne planove …“; the comma is attached to 'zakona'. The words after them are deleted by the next edit, as the act states the two changes."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": " o osnovnom i srednjem obrazovanju u BiH",
+  "new": "",
+  "expect": "Nastavne planove i programe po kojima"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "Nastavnim planom utvrđuje se",
+  "new": "Nastavnim planom utvrđuju se",
+  "expect": "Nastavnim planom utvrđuje"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "kurikuluma",
+  "new": "kurikula",
+  "expect": "Nastavnim programom se utvrđuju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/24 čl. 8",
+  "article": "čl. 19",
+  "after": 4,
+  "expect": "Izborni predmeti obvezni su",
+  "text": "Nastavnim planom i kurikulom propisuje se tjedni i godišnji broj nastavnih sati po predmetima i godinama, kurikuli pojedinih nastavnih predmeta kojima se utvrđuju: ciljevi učenja i poučavanja, oblasna/područna struktura, ishodi učenja, ključni sadržaji, preporuke za realizaciju ishoda učenja te preporučeni načini vrjednovanja."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "planovima i programima u",
+  "new": "planovima i programima i/ili Nastavnim planovima i kurikulima u",
+  "expect": "Jezici konstitutivnih naroda"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "nastavnika",
+  "new": "učitelja",
+  "expect": "U školama se ne može vršiti",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "zaposlenog",
+  "new": "uposlenog",
+  "expect": "U školama se ne može vršiti",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "zapošljavanja",
+  "new": "upošljavanja",
+  "expect": "U školama se ne može vršiti",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "programa osnovna",
+  "new": "programa ili ostvarivanju ishoda učenja osnovna",
+  "expect": "Za učenike koji imaju teškoće"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 11",
+  "article": "čl. 36",
+  "paragraph": 6,
+  "old": "sa svim oblicima rada",
+  "new": "nastavom obveznih i izbornih predmeta",
+  "expect": "Učenik razredne nastave može biti opterećen sa svim"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 12",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "old": "prevodnice",
+  "new": "prijevodnice",
+  "expect": "Učenik prelazi iz jedne u drugu",
+  "word": true,
+  "inflected": true,
+  "note": "7/24 čl. 12: 'prevodnica' → 'prijevodnica' u odgovarajućem padežu; genitive here, accusative in stavak 2."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 12",
+  "article": "čl. 43",
+  "paragraph": 2,
+  "old": "prevodnicu",
+  "new": "prijevodnicu",
+  "expect": "Osnovna škola iz koje učenik odlazi",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 12",
+  "article": "čl. 91",
+  "paragraph": 1,
+  "old": "bez prevodnice,",
+  "new": "bez prijevodnice,",
+  "expect": "Novčanom kaznom do 500,00 KM",
+  "inflected": true,
+  "note": "Točka 6. of stavak 1."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 13",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "Standarde učeničkih postignuća ustanovljava Agencija za predškolsko, osnovno i srednje obrazovanje, a donosi ih i provodi Ministarstvo.",
+  "new": "Standarde učeničkih postignuća i zajedničke jezgre nastavnih planova i programa definirane na ishodima učenja preporučuje Agencija za predškolsko, osnovno i srednje obrazovanje, a propisuje Ministarstvo donošenjem nastavnih planova i programa ili nastavnih planova i kurikula.",
+  "expect": "Standarde učeničkih postignuća ustanovljava"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 13",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "brojčano ili opisno",
+  "new": "brojčano i/ili opisno",
+  "expect": "Standarde učeničkih postignuća",
+  "note": "7/24 čl. 13 replaces 'riječ: „ili“' in stavak 1 without saying which: after its own new first sentence the stavak has two, 'programa ili nastavnih planova i kurikula' (just written by the same article) and 'brojčano ili opisno'. Applied to the second, the only one the amendment found in the text."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 13",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "učenikovih postignuća.",
+  "new": "učenikovih postignuća i ostvarenim ishodima učenja.",
+  "expect": "Standarde učeničkih postignuća",
+  "added": "i ostvarenim ishodima učenja"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 14",
+  "article": "čl. 49",
+  "paragraph": 3,
+  "old": "Učenik koji nema negativnih ocjena, postigao je",
+  "new": "Učeniku se utvrđuje",
+  "expect": "Učenik koji nema negativnih ocjena"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 15",
+  "article": "čl. 49",
+  "paragraph": 4,
+  "old": "pozitivnih ocjena",
+  "new": "prolaznih ocjena",
+  "expect": "Srednja ocjena utvrđuje se",
+  "inflected": true,
+  "note": "Genitive plural."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 15",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "pozitivne",
+  "new": "prolazne",
+  "expect": "Učenici koji na kraju školske godine",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 15",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "pozitivne",
+  "new": "prolazne",
+  "expect": "Učenici devetog razreda",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 16",
+  "article": "čl. 57",
+  "paragraph": 1,
+  "old": "s posebnim obrazovnim potrebama",
+  "new": "s teškoćama u razvoju",
+  "expect": "Djeca i mladež s posebnim"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 16",
+  "article": "čl. 57",
+  "paragraph": 3,
+  "old": "ozbiljnim smetnjama i poteškoćama",
+  "new": "većim teškoćama",
+  "expect": "Djeca i mladež s ozbiljnim"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 16",
+  "article": "čl. 57",
+  "paragraph": 4,
+  "old": "odjeljenju",
+  "new": "odjelu",
+  "expect": "Djeca koja ne mogu pohađati",
+  "word": true,
+  "inflected": true,
+  "note": "7/24 čl. 16 names 'riječ: „odjeljenje“' / 'riječju: „odjel“' without 'u odgovarajućem padežu'; stavak 4 has the word only in the locative, 'u posebnom odjeljenju', so the locative 'odjelu' is written."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/24 čl. 16",
+  "article": "čl. 57",
+  "after": 4,
+  "expect": "Djeca koja ne mogu pohađati",
+  "text": "Bliži propis o odgoju i obrazovanju učenika s teškoćama u razvoju koji stječu obrazovanje u redovitim školama ili posebnim odjelima u sastavu redovite škole donosi ministar."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 17",
+  "article": "čl. 61",
+  "paragraph": 2,
+  "old": "drugo odjeljenje",
+  "new": "drugi odjel",
+  "expect": "Zbog neprimjerenog ponašanja"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 18",
+  "article": "čl. 67",
+  "paragraph": 1,
+  "old": "skladu sa nastavnim",
+  "new": "skladu s nastavnim",
+  "expect": "Nastavni rad u osnovnoj školi",
+  "note": "Točka 2. of the article's only paragraph."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 18",
+  "article": "čl. 67",
+  "paragraph": 1,
+  "old": "planovima i programima,",
+  "new": "planovima i programima i/ili nastavnim planovima i kurikulima,",
+  "expect": "Nastavni rad u osnovnoj školi",
+  "added": "i/ili nastavnim planovima i kurikulima"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "7/24 čl. 19",
+  "article": "čl. 69",
+  "paragraph": 4,
+  "expect": "Profil i stručna sprema utvrđuje se"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 20",
+  "article": "čl. 72",
+  "paragraph": 4,
+  "old": "zaposliti",
+  "new": "uposliti",
+  "expect": "Pripravniku koji ne položi",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 21",
+  "article": "čl. 74",
+  "paragraph": 8,
+  "old": "negativno ocjenjena",
+  "new": "ocijenjena ocjenom ne zadovoljava",
+  "expect": "Osobe iz stavka 4.",
+  "note": "Stavak 8 and 9 as renumbered by 14/22 čl. 3 (stavci 7 and 8 of 12/19)."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 21",
+  "article": "čl. 74",
+  "paragraph": 9,
+  "old": "bio negativno ocijenjen",
+  "new": "bio ocijenjen",
+  "expect": "Djelatnik koji bi nakon povratka"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 21",
+  "article": "čl. 74",
+  "paragraph": 9,
+  "old": "ocijenjen, trajno",
+  "new": "ocijenjen ocjenom ne zadovoljava, trajno",
+  "expect": "Djelatnik koji bi nakon povratka",
+  "added": "ocjenom ne zadovoljava"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 22",
+  "article": "čl. 79",
+  "paragraph": 1,
+  "old": "Zavod za zapošljavanje",
+  "new": "Služba za upošljavanje Županije",
+  "expect": "Troškove osnovnog školovanja odraslih"
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 23",
+  "article": "čl. 85",
+  "paragraph": 2,
+  "old": "provedbu nastavnog programa,",
+  "new": "provedbu nastavnog programa ili kurikula,",
+  "expect": "Učiteljsko vijeće, kao stručni organ",
+  "added": "ili kurikula",
+  "note": "Alineja 2 of stavak 2."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 24",
+  "article": "čl. 90",
+  "paragraph": 1,
+  "old": "spomenicu",
+  "new": "ljetopis",
+  "expect": "Osnovna škola trajno čuva",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 25",
+  "article": "čl. 91",
+  "paragraph": 1,
+  "old": "planu i programu koji",
+  "new": "planu i programu ili nastavnom planu i kurikulu koji",
+  "expect": "Novčanom kaznom do 500,00 KM",
+  "note": "Točka 2. of stavak 1."
+ },
+ {
+  "op": "replace",
+  "by": "7/24 čl. 25",
+  "article": "čl. 91",
+  "paragraph": 1,
+  "old": "nostrifikaciji i ekvivalenciji",
+  "new": "priznavanju inozemnih obrazovnih kvalifikacija ili izjednačavanju",
+  "expect": "Novčanom kaznom do 500,00 KM",
+  "note": "Točka 7. of stavak 1; the words after it ('obrazovnih isprava stečenih izvan Bosne i Hercegovine') stay, as the act changes only the two words."
+ }
+]

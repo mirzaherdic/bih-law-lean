@@ -2,7 +2,7 @@
 
 Hand-written, unlike the generated files beside it. The batch `mh-509` covers every act of the snapshot that has
 `norms.jsonl` (229 of 259 acts at 2946c12; `retro/snapshot.json`). Each lead of `candidates.json` was reread against
-the articles in `corpus/` before deciding. **Two leads became candidates**, BIH-0411 and BIH-0412 (definition
+the articles in `corpus/` before deciding. **Two leads became candidates**, BIH-0419 and BIH-0420 (definition
 defects, certify batch MH-534); no other finding was added or changed.
 
 ## Discovery (9 schedules)
@@ -32,8 +32,8 @@ glossary item whose parsed body ran on into the next items (`čl. 2 1)` swallowi
 | 6 | the same, čl. 49 / čl. 49 st. 2 (javno zdravstvo) | same_scope | st. 2 lists what public health covers; content |
 | 7 | KS Zakon o prostornom uređenju čl. 85 st. 3 (Sigurnost) | multiple_meanings? | the self-use is the compound 'sigurnost u slučaju požara', one of the listed properties; harmless |
 | 8 | USK Zakon o obrazovanju odraslih čl. 2 tač. q / čl. 36 | same_scope | as #2 |
-| 9 | USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 (investitor) | same_scope | **candidate BIH-0411**: 'u čije ime se gradi' against 'u čije ime i za čiji račun se gradi', and čl. 91 st. 2 names the developer who builds in its own name for an unknown buyer an investitor; on the literal reading no meaning satisfies both |
-| 10 | the same, čl. 4 tač. tt / čl. 95 (nadzorni organ) | same_scope | Same shape as #9, weaker: čl. 95 st. 1 adds 'u ime investitora'. The other uses of the term are all the investor's supervisor (čl. 90 tač. e, a participant in construction; čl. 121, the investor's notice of the start of works; čl. 124 tač. d, the decision appointing it), so no provision turns on the difference. Not added; MH-534 weighs it with BIH-0411 |
+| 9 | USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 (investitor) | same_scope | **candidate BIH-0419**: 'u čije ime se gradi' against 'u čije ime i za čiji račun se gradi', and čl. 91 st. 2 names the developer who builds in its own name for an unknown buyer an investitor; on the literal reading no meaning satisfies both |
+| 10 | the same, čl. 4 tač. tt / čl. 95 (nadzorni organ) | same_scope | Same shape as #9, weaker: čl. 95 st. 1 adds 'u ime investitora'. The other uses of the term are all the investor's supervisor (čl. 90 tač. e, a participant in construction; čl. 121, the investor's notice of the start of works; čl. 124 tač. d, the decision appointing it), so no provision turns on the difference. Not added; MH-534 weighs it with BIH-0419 |
 | 11 | the same, čl. 55 / st. 2 (uređenje građevinskog zemljišta) | same_scope | st. 2 names its two phases; content |
 | 12 | USK Zakon o srednjem obrazovanju čl. 2 st. 1 tač. a (DKU) | multiple_meanings? | the body repeats the term with its abbreviation ('Društveno korisno učenje (DKU) je …'); no circle |
 | 13 | USK Zakon o visokom obrazovanju čl. 2 tač. dd / čl. 51 st. 10 (nastava na daljinu) | same_scope | st. 10 lists the tools distance teaching covers; content |
@@ -69,7 +69,7 @@ glossary item whose parsed body ran on into the next items (`čl. 2 1)` swallowi
 | 43 | RS Zakon o sportu čl. 21 (24 terms), čl. 118, 144 | multiple_meanings? | positive cross-references (sportista – sportska aktivnost – sportska organizacija), each grounded in a disjunction ('samostalno ili u sportskoj i drugoj organizaciji'); the least meaning is one meaning. The separate question on 'sportista' is #46 |
 | 44 | the same, čl. 21 tač. 20 / čl. 144 st. 1 (školski sport) | same_scope | čl. 144 lists what school sport covers; content |
 | 45 | the same, čl. 21 tač. 21 / čl. 144 st. 2 (univerzitetski sport) | same_scope | as #44 |
-| 46 | the same, čl. 21 tač. 5 / čl. 24 (sportista) | same_scope | **candidate BIH-0412**: anyone who engages in sports activities, recreation included, against only one who prepares for and takes part in competitions; čl. 21 tač. 8 ('sportista takmičar je sportista koji učestvuje …') presupposes the first |
+| 46 | the same, čl. 21 tač. 5 / čl. 24 (sportista) | same_scope | **candidate BIH-0420**: anyone who engages in sports activities, recreation included, against only one who prepares for and takes part in competitions; čl. 21 tač. 8 ('sportista takmičar je sportista koji učestvuje …') presupposes the first |
 | 47 | RS Zakon o stvarnim pravima čl. 5 st. 1 / st. 2 (stvari) | same_scope | as #4 |
 | 48 | RS Zakon o zdravstvenoj zaštiti čl. 2 / st. 2 (zdravstvena zaštita) | same_scope | st. 2 lists what health care covers; content |
 | 49 | Zakon o azilu čl. 2 tač. t (vanbračna zajednica) | no_meaning? | Read below; not added |

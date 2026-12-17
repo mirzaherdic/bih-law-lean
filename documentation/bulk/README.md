@@ -134,8 +134,8 @@ python3 scripts/bulk/retro.py build documentation/bulk/mh-509              # aft
 
 The first session (MH-509) took the techniques a script can carry across all 229 acts. `definition_defect`: every
 definition (1725) and every question (59) read, and the technique is now searched on every extracted act; two
-candidates came out of it (BIH-0411, BIH-0412). `amendment_regression`: every consolidated act amendment.py can rebuild
-was linted, and the rest are `unsupported` (their edits do not record the replaced text). Triage covered every act.
+candidates came out of it (BIH-0419, BIH-0420). `amendment_regression`: every consolidated act amendment.py can rebuild
+was linted (none has a defect only after its amendment), and the rest are `unsupported` (their edits do not record the replaced text). Triage covered every act.
 The rest is owned by three bulk continuations that share the checkpoint: MH-531 (schedules, category and composition
 leads, threshold rechecks of findings), MH-532 and MH-533 (the reading techniques and the temporal rechecks of findings,
 split by domain). The ordinary reading of acts an earlier domain stage searched is not redone wholesale; its reading

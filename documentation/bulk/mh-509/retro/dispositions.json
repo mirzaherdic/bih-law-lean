@@ -108,15 +108,15 @@
    "discovery: BIH-0075 and BIH-0084 found again by the nine schedules (answers of MH-508's fresh search, keys unchanged)"
   ],
   "new_candidates": [
-   "BIH-0411 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
-   "BIH-0412 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534"
+   "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
+   "BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534"
   ]
  },
  "semantic_prior_stage": "not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead",
  "throughput": [
   "batch over 229 acts: select 90 s, triage 67 s, definitions.py 8 s, consolidation under 1 s; a rerun of unchanged input 0.1 s (nothing rewritten)",
   "definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over",
-  "amendment.py over 126 acts: 641 s in all (30 linted at about 21 s each, 96 stopped at once because an edit cannot be undone); corpus loaded once (scripts/bulk/amend_sweep.py)",
+  "amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)",
   "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)"
  ],
  "unextracted": {

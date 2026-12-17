@@ -849,7 +849,14 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   it was read against.
 - Paragraphs are counted as the act numbers them. Where an article's paragraphs are not all numbered, the count is
   the largest any reading of the printed text gives, and the entry is `probable`; so is an entry whose provision
-  our own consolidation (`scripts/corpus/amend.py`) edited.
+  our own consolidation (`scripts/corpus/amend.py`) edited. An act whose `meta.json` sets `paragraphs_by_position` (it numbers no
+  paragraph, cites them by position, and its entries are the paragraphs as the source prints them, `corpus/README.md`)
+  has "stavak N" read as its N-th entry, so the lines "1.", "2.", … inside an entry are its points and are checked
+  (MH-521, Županija Posavska Zakon o zdravstvenoj zaštiti: 8 point references checked that were skipped before).
+- Croatian forms (MH-495, MH-521): "članak", "članka", "članku", "člankom", "članci", "članaka", "člancima"; "stavak",
+  "stavka", "stavku", "stavkom", "stavci", "stavaka", "stavcima"; "točka" … "točkama", "toč."; "ovog(a) članka" is the
+  article's own anchor and "ovog(a) Zakona" (any case) the act's. A keyword must end with its word: "članak 38." is
+  not "člana" + "k 38.", and "stavlja" holds no "stav".
 - Each entry has a Lean certificate: `scripts/lint/gen_lean.py` copies each cited act's article list, paragraph
   counts, list item labels (paragraphs whose items are regularly labelled; the top level of a nested list) and the
   kinds of item labels each paragraph prints (`ItemKinds`, MH-269) into `BihLaw/Lint/Generated/Facts/`, with a theorem

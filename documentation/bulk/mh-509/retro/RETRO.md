@@ -47,15 +47,15 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 
 | Technique | clean | limited/unsupported | open, owned | open, dispositioned | open, unowned |
 |---|---:|---:|---:|---:|---:|
-| semantic | 1 | 0 | 86 | 142 | 0 |
+| semantic | 2 | 0 | 85 | 142 | 0 |
 | finite_case | 0 | 0 | 229 | 0 | 0 |
-| threshold_grid | 0 | 0 | 229 | 0 | 0 |
-| dead_rule | 0 | 0 | 229 | 0 | 0 |
-| impossible_duty | 0 | 0 | 229 | 0 | 0 |
+| threshold_grid | 2 | 0 | 227 | 0 | 0 |
+| dead_rule | 1 | 0 | 228 | 0 | 0 |
+| impossible_duty | 1 | 0 | 228 | 0 | 0 |
 | definition_defect | 229 | 0 | 0 | 0 | 0 |
 | gap | 0 | 0 | 229 | 0 | 0 |
 | temporal_scope | 0 | 0 | 229 | 0 | 0 |
-| joint_compliance | 2 | 0 | 227 | 0 | 0 |
+| joint_compliance | 5 | 0 | 224 | 0 | 0 |
 | amendment_regression | 130 | 99 | 0 | 0 | 0 |
 
 Owners of the open work (`retro/dispositions.json`):
@@ -72,15 +72,15 @@ Owners of the open work (`retro/dispositions.json`):
 
 - `definition_defect`: `definitions.py` over 229 acts, 1725 definitions, 59 questions, every question read (`REVIEW.md`).
 - `threshold_grid`, `finite_case`: 9 discovery schedules in scope, their input keys unchanged since their last fresh search (not searched again: `run.py --resume`); 215 eligible triage groups without a schedule (74 KM or percent, 141 counted units).
-- `amendment_regression`: `amendment.py` over 126 acts the ledger listed pending: linted 30, stopped 96 (`steps/amendment.jsonl`).
+- `amendment_regression`: `amendment.py` over 129 acts the ledger listed pending: linted 30, stopped 99 (`steps/amendment.jsonl`).
 
-Unsupported or blocked reasons: an edit (delete_paragraph) does not record the text it replaced: 12; an edit (delete_title) does not record the text it replaced: 1; an edit (repeal) does not record the text it replaced: 1; an edit (replace_article) does not record the text it replaced: 26; an edit (replace_paragraph) does not record the text it replaced: 33; an edit (set_title) does not record the text it replaced: 1; an edit deletes text without recording where it stood: 12; undoing an edit does not meet the text it expects (a paragraph number or a phrase moved or repeated): 10
+Unsupported or blocked reasons: an edit (delete_paragraph) does not record the text it replaced: 13; an edit (delete_title) does not record the text it replaced: 1; an edit (repeal) does not record the text it replaced: 1; an edit (replace_article) does not record the text it replaced: 26; an edit (replace_paragraph) does not record the text it replaced: 35; an edit (set_title) does not record the text it replaced: 1; an edit deletes text without recording where it stood: 12; undoing an edit does not meet the text it expects (a paragraph number or a phrase moved or repeated): 10
 
 Linted acts with defects only after the amendment: 0. Mechanical errors are never findings (`docs/method.md`, "Mechanical errors").
 
 ## Existing findings rechecked
 
-412 findings screened (candidate 104, certified 114, rejected 194). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 68, joint_compliance 29, temporal_scope 189, threshold_grid 48 (`retro/findings-screen.jsonl`).
+420 findings screened (candidate 104, certified 119, rejected 197). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 71, joint_compliance 29, temporal_scope 196, threshold_grid 48 (`retro/findings-screen.jsonl`).
 
 Reread this far: 0.
 
@@ -89,7 +89,7 @@ Reread this far: 0.
 
 ## Results
 
-- new candidates: BIH-0411 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor'); BIH-0412 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534
+- new candidates: BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor'); BIH-0420 (definition_defect, RS Zakon o sportu čl. 21 st. 1 tač. 5 / čl. 24 st. 1, 'sportista'); both to certify batch MH-534
 - duplicates: discovery: BIH-0075 and BIH-0084 found again by the nine schedules (answers of MH-508's fresh search, keys unchanged)
 - confirmations: definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading
 - changed or rejected: none
@@ -98,11 +98,11 @@ Reread this far: 0.
 
 - batch over 229 acts: select 90 s, triage 67 s, definitions.py 8 s, consolidation under 1 s; a rerun of unchanged input 0.1 s (nothing rewritten)
 - definition questions: 49 new read in about 40 minutes (with scripted context: the definitions and the articles they sit in), 10 carried over
-- amendment.py over 126 acts: 641 s in all (30 linted at about 21 s each, 96 stopped at once because an edit cannot be undone); corpus loaded once (scripts/bulk/amend_sweep.py)
+- amendment.py over the 126 acts pending at the snapshot and 3 Posavski acts added since: 726 s in all (30 linted at about 22 s each, 99 stopped at once because an edit cannot be undone); rerun after the linter changed on main (MH-521), since the input key includes the linting code; same results; corpus loaded once (scripts/bulk/amend_sweep.py)
 - retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)
 
 ## Checkpoint
 
 `retro/progress.json` holds, per snapshot act and technique, the ledger status and the owner of what is open. A continuation session writes its record, rebuilds the ledger and runs `retro.py build`; nothing else is kept by hand but `retro/dispositions.json`.
 
-Totals (pairs): clean 374, closed_not_clean 103, open_dispositioned 245, open_owned 1868
+Totals (pairs): clean 382, closed_not_clean 103, open_dispositioned 245, open_owned 1860

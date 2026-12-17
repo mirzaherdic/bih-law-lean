@@ -2314,7 +2314,7 @@
      "every definition of the act"
     ],
     "findings": [
-     "BIH-0411"
+     "BIH-0419"
     ],
     "command": [
      "python3 scripts/bulk/batch.py run documentation/bulk/mh-509",
@@ -2324,7 +2324,7 @@
      "documentation/bulk/mh-509/steps/definitions.json",
      "documentation/bulk/mh-509/REVIEW.md"
     ],
-    "note": "definitions.py over the act; its questions read (REVIEW.md #9-#11): 'Investitor' in čl. 4 tač. qq and čl. 91 st. 1 is candidate BIH-0411; 'nadzorni organ' (čl. 4 tač. tt, čl. 95) weighed and not added; the rest compatible."
+    "note": "definitions.py over the act; its questions read (REVIEW.md #9-#11): 'Investitor' in čl. 4 tač. qq and čl. 91 st. 1 is candidate BIH-0419; 'nadzorni organ' (čl. 4 tač. tt, čl. 95) weighed and not added; the rest compatible."
    },
    {
     "state": "found",
@@ -2336,7 +2336,7 @@
      "every definition of the act"
     ],
     "findings": [
-     "BIH-0412"
+     "BIH-0420"
     ],
     "command": [
      "python3 scripts/bulk/batch.py run documentation/bulk/mh-509",
@@ -2346,7 +2346,7 @@
      "documentation/bulk/mh-509/steps/definitions.json",
      "documentation/bulk/mh-509/REVIEW.md"
     ],
-    "note": "definitions.py over the act's whole text (its norms are partial, MH-433, but the tool reads articles.jsonl); questions read (REVIEW.md #43-#46): 'sportista' in čl. 21 st. 1 tač. 5 and čl. 24 st. 1 is candidate BIH-0412; the rest compatible."
+    "note": "definitions.py over the act's whole text (its norms are partial, MH-433, but the tool reads articles.jsonl); questions read (REVIEW.md #43-#46): 'sportista' in čl. 21 st. 1 tač. 5 and čl. 24 st. 1 is candidate BIH-0420; the rest compatible."
    },
    {
     "state": "searched_no_defect",

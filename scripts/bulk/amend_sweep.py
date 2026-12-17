@@ -6,7 +6,7 @@
 
 For each act consolidated by scripts/corpus/amend.py it runs amendment.py's look-back form (the text before the
 edits rebuilt by undoing them, both texts linted in one run) and appends one line to OUT: the act, the sha256 of its
-articles.jsonl and of its edit list (the input key), and either the counts (new, stale, persisting, resolved,
+articles.jsonl, of its edit list and of the linting code (the input key), and either the counts (new, stale, persisting, resolved,
 unresolved before and after) or the reason the run stopped (an edit that does not record the text it replaced cannot
 be undone). An act whose input key is already in OUT is skipped, so an interrupted run resumes where it stopped. The
 corpus is loaded once. Mechanical errors are never findings (docs/method.md, "Mechanical errors"); OUT is evidence
@@ -30,10 +30,16 @@ def sha_file(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
 
 
-def key(act: str) -> dict:
+def tool_key() -> str:
+    """The code a run depends on: the linter, amendment.py and amend.py (a parser change can change the defects)."""
+    files = sorted((ROOT / "scripts/lint").glob("*.py")) + [ROOT / "scripts/corpus/amend.py"]
+    return hashlib.sha256("".join(sha_file(p) for p in files if not p.name.startswith("test_")).encode()).hexdigest()
+
+
+def key(act: str, tool: str) -> dict:
     j, slug = act.split("/", 1)
     return {"articles": sha_file(ROOT / "corpus" / act / "articles.jsonl"),
-            "edits": sha_file(ROOT / "scripts/corpus/amendments" / f"{j}-{slug}.json")}
+            "edits": sha_file(ROOT / "scripts/corpus/amendments" / f"{j}-{slug}.json"), "tool": tool}
 
 
 def main(argv=None) -> int:
@@ -56,9 +62,9 @@ def main(argv=None) -> int:
                 done[r["act"]] = r
     import amendment as A  # scripts/lint/amendment.py
     import run as lint     # scripts/lint/run.py
-    corpus = None
+    corpus, tool = None, tool_key()
     for act in sorted(acts):
-        k = key(act)
+        k = key(act, tool)
         if done.get(act, {}).get("key") == k:
             continue
         corpus = corpus if corpus is not None else lint.load_acts()
