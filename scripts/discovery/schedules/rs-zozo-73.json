@@ -1,0 +1,98 @@
+{
+  "act_dir": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+  "act": "Zakon o obaveznom zdravstvenom osiguranju",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+  "version": "the corpus text of 93/22 with 132/22 and 67/26 applied (not an official consolidated text; čl. 73 as 67/26 čl. 32 replaced it)",
+  "id": "rs-zozo-73",
+  "module": "RsZozo73",
+  "title": "RS Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1–2: the longest leave to nurse a sick child, by the child's age",
+  "situation": {
+    "name": "Child",
+    "doc": "A sick child of an insured person whose need of nursing is established, by the child's age in years; the children of tač. 3 (a need of nursing established by a tertiary-level institution for a severe condition) are left out of every rule alike."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "uzrast djeteta",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 73 st. 1 tač. 1",
+        "quote": "za svako dijete mlađe od 15 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Leave",
+    "doc": "the longest leave from work that may be approved in a calendar year to nurse the child",
+    "values": [
+      {
+        "ctor": "d30",
+        "label": "najduže do 30 dana"
+      },
+      {
+        "ctor": "d14",
+        "label": "najduže do 14 dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every child: st. 1 sets the prescribed duration of the leave 'za svako dijete', by age, so each child's leave has a duration",
+    "evidence": {
+      "article": "čl. 73 st. 1",
+      "quote": "odsustvo sa rada se osiguraniku može odobriti neprekidno ili po potrebi sa prekidima u toku kalendarske godine u propisanom trajanju, i to:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 73 st. 1 tač. 1",
+      "norm": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju#cl-73-1-t1",
+      "when": [
+        [
+          "lt",
+          "age",
+          15
+        ]
+      ],
+      "out": "d30",
+      "evidence": "1) za svako dijete mlađe od 15 godina – najduže do 30 dana,"
+    },
+    {
+      "cite": "čl. 73 st. 1 tač. 2",
+      "norm": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju#cl-73-1-t2",
+      "when": [
+        [
+          "gt",
+          "age",
+          15
+        ]
+      ],
+      "out": "d14",
+      "evidence": "2) za svako dijete starije od 15 godina – najduže do 14 dana,"
+    }
+  ],
+  "readings": [
+    "Measure: the child's age in whole years, as both items count it ('15 godina'). 'mlađe od 15 godina' is below 15 and 'starije od 15 godina' above 15, as the words say ('mlađi od' lt, 'stariji od' gt, MH-525); the same paragraph writes 'do navršenih 18 godina' (tač. 3) where it means an inclusive bound. Counted in days the hole is the 15th birthday; counted in completed years it is the child's sixteenth year of life. Either way it is the single value of exactly 15 years that both items leave out.",
+    "The outcome is the prescribed duration of one leave for one child: tač. 1 and 2 answer the same question and only one applies. The search here is for a gap; an overlap is impossible by the endpoints.",
+    "Tač. 3 (a child up to 18 whose need of nursing a tertiary institution established, up to four months) is a special case for other children and is left out of the situation; tač. 4 names spouses and parents, not children."
+  ],
+  "outside": [
+    {
+      "article": "čl. 73 st. 1 tač. 3",
+      "quote": "za svako dijete do navršenih 18 godina kod kojeg je zdravstvena ustanova tercijarnog nivoa zdravstvene zaštite u Republici utvrdila potrebu njege",
+      "status": "unsupported",
+      "why": "another category of child (a severe condition established by a tertiary institution), left out of the situation; the words 'do navršenih 18' put 'navršenih' before the count, which the evidence check does not take"
+    },
+    {
+      "article": "čl. 73 st. 1 tač. 4",
+      "quote": "za bračnog ili vanbračnog supružnika ili roditelja – najduže do sedam dana ukupno",
+      "status": "unsupported",
+      "why": "another person nursed (a spouse or parent): another situation"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

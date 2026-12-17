@@ -207,6 +207,27 @@
    "status": "review"
   },
   {
+   "key": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju|discovery|usk-zso-155|čl. 155 st. 1 tač. b + čl. 155 st. 1 tač. c",
+   "source": "discovery",
+   "act": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+   "schedule": "usk-zso-155",
+   "provisions": [
+    "čl. 155 st. 1 tač. b",
+    "čl. 155 st. 1 tač. c"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {},
+    "point": [
+     200
+    ]
+   },
+   "lean": "BihLaw.Discovery.UskZso155.genuine_c155_1_b_c155_1_c",
+   "duplicate_of": [],
+   "status": "review"
+  },
+  {
    "key": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona|definitions|čl. 2 tač. dd + čl. 51 st. 10|same_scope",
    "source": "definitions",
    "act": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
@@ -318,6 +339,27 @@
    "lean": "BihLaw.Discovery.Odvi9.settled_c9_1_c9_3",
    "duplicate_of": [],
    "status": "settled"
+  },
+  {
+   "key": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama|discovery|fbih-pbu-145|čl. 145 tač. a + čl. 145 tač. b",
+   "source": "discovery",
+   "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+   "schedule": "fbih-pbu-145",
+   "provisions": [
+    "čl. 145 tač. a",
+    "čl. 145 tač. b"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {},
+    "point": [
+     2
+    ]
+   },
+   "lean": "BihLaw.Discovery.FbihPbu145.genuine_c145_a_c145_b",
+   "duplicate_of": [],
+   "status": "review"
   },
   {
    "key": "fbih/zakon-o-bankama|definitions|čl. 2 + čl. 2 tač. u|same_scope",

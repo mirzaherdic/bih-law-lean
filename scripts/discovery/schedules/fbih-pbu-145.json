@@ -1,0 +1,126 @@
+{
+  "act_dir": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+  "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+  "version": "the corpus text of 5/20 with 1/26 applied (not an official consolidated text; čl. 145 as published in 5/20)",
+  "id": "fbih-pbu-145",
+  "module": "FbihPbu145",
+  "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: the floor area per bed in a patient room, by the patient's age",
+  "situation": {
+    "name": "Bed",
+    "doc": "A bed in a patient room (bolesnička soba), by the age in years of the patient it is for; the beds of tač. d–f (adults with infectious diseases, persons of reduced functional ability, intensive care) are left out of every rule alike."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "uzrast pacijenta",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 145",
+        "quote": "b) za djecu od 2 do 6 godina - 4,5 m2"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Area",
+    "doc": "the floor area the paragraph requires for each bed",
+    "values": [
+      {
+        "ctor": "m40",
+        "label": "4,0 m2"
+      },
+      {
+        "ctor": "m45",
+        "label": "4,5 m2"
+      },
+      {
+        "ctor": "m50",
+        "label": "5,0 m2"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every bed in a patient room: the article requires an area 'za svaku bolesničku postelju' and sorts the beds by the patient's age from newborns ('novorođenčad') to adults ('odrasle'), so each bed of tač. a–c's patients has an area",
+    "evidence": {
+      "article": "čl. 145",
+      "quote": "U bolesničkim sobama za svaku bolesničku postelju osigurava se površina:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 145 tač. a",
+      "norm": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama#cl-145-ta",
+      "when": [
+        [
+          "le",
+          "age",
+          2
+        ]
+      ],
+      "out": "m40",
+      "evidence": "a) za novorođenčad i djecu do 2 godine - 4,0 m2"
+    },
+    {
+      "cite": "čl. 145 tač. b",
+      "norm": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama#cl-145-tb",
+      "when": [
+        [
+          "ge",
+          "age",
+          2
+        ],
+        [
+          "le",
+          "age",
+          6
+        ]
+      ],
+      "out": "m45",
+      "evidence": "b) za djecu od 2 do 6 godina - 4,5 m2"
+    },
+    {
+      "cite": "čl. 145 tač. c",
+      "norm": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama#cl-145-tc",
+      "when": [
+        [
+          "gt",
+          "age",
+          7
+        ]
+      ],
+      "out": "m50",
+      "evidence": "c) za odrasle i djecu stariju od 7 godina, odvojeno po spolu - 5,0 m2"
+    }
+  ],
+  "readings": [
+    "Measure: the patient's age in whole years. 'do 2 godine' is at most 2, 'od 2 do 6 godina' 2 to 6 inclusive, 'stariju od 7 godina' above 7 ('stariji od' gt, MH-525; the accusative 'stariju' read like 'stariji', MH-548). Adults are above 7.",
+    "Whatever the unit, tač. b ends at 6 and tač. c begins above 7: counted in completed years the hole is the child of exactly 7 years; read as continuous age, every child older than 6 and not older than 7. Only a reading that takes 'od 2 do 6 godina' in completed years and 'starije od 7 godina' as 'from the seventh birthday' closes it, and the words do not say so.",
+    "The areas are minimum conditions of the rulebook ('bližim uvjetima'): a bed for a child of exactly 2 years meets tač. a and b with 4,5 m2, so their meeting at 2 is no conflict. The gap is the finding the search looks for."
+  ],
+  "outside": [
+    {
+      "article": "čl. 145",
+      "quote": "d) za odrasle oboljele od zaraznih bolesti - 6,0 m2",
+      "status": "unsupported",
+      "why": "another category of patient (adults with infectious diseases), left out of the situation"
+    },
+    {
+      "article": "čl. 145",
+      "quote": "e) za djecu i odrasle smanjenih funkcionalnih sposobnosti - 6,5 m2",
+      "status": "unsupported",
+      "why": "another category of patient (reduced functional ability), left out of the situation"
+    },
+    {
+      "article": "čl. 145",
+      "quote": "f) u jedinici intenzivnog liječenja - 6,5 m2 po postelji",
+      "status": "unsupported",
+      "why": "intensive care beds, left out of the situation; the distances in cm are another measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

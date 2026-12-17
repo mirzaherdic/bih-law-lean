@@ -81,6 +81,9 @@ states ('dan od 1.1.2000'). Its thresholds are counts in digits or number words 
 with the counted endpoint words (`counted_endpoint`: 'najmanje', 'najviše', 'ne više od', 'duže od', 'stariji od', …,
 'nije' inverting; an 'i više' after the count, `endpoint_at`). Units are never converted into each other. KM and
 fening thresholds are checked exactly as before. A canton's schedule names the canton (`canton_name`).
+
+MH-548: the accusative 'stariju od' / 'mlađu od' are counted endpoints like 'stariji od' / 'mlađi od', and a citation
+may name a list item numbered '1)' (`čl. 73 st. 1 tač. 1`).
 """
 import argparse
 import itertools
@@ -130,7 +133,7 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 
 # MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method.md, "Deterministic discovery")
-CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?"
+CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")
 SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
@@ -338,8 +341,8 @@ def counted_endpoint(before: str) -> str | None:
         return endpoint(before)
     pats = [("ge", r"(^|\s)najmanje$"),
             ("le", r"(^|\s)najviše$"),
-            ("gt", r"(^|\s)(duž[iae]|starij[iae]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
-            ("lt", r"(^|\s)(krać[iae]|mlađ[iae]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("gt", r"(^|\s)(duž[iae]|starij[iaeu]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać[iae]|mlađ[iaeu]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$")]

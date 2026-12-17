@@ -1,0 +1,120 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+  "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+  "version": "20/24 as published (no amending act found, BIH-0270)",
+  "id": "usk-pson-11",
+  "module": "UskPson11",
+  "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A primary school, by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 11 st. 5 sentence 3",
+        "quote": "Školi koja ima od 250 do 400 učenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Posts",
+    "doc": "the posts of the pedagogical-psychological service the paragraph recognises to the school",
+    "values": [
+      {
+        "ctor": "ped1",
+        "label": "priznaje se 1 izvršioc, pedagog ili pedagog-psiholog"
+      },
+      {
+        "ctor": "psi05",
+        "label": "priznaje se 0,5 izvršioca psihologa"
+      },
+      {
+        "ctor": "psi1",
+        "label": "priznaje se 1 izvršioc psihologa"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every primary school: st. 5 sorts schools 'ovisno o broju učenika' from 'manje od 250' to 'preko 400', so each school gets one recognition",
+    "evidence": {
+      "article": "čl. 11 st. 5 sentence 1",
+      "quote": "Ovisno o veličini škole, odnosno ovisno o broju učenika"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 11 st. 5 sentence 2",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-11-5.2",
+      "when": [
+        [
+          "lt",
+          "pupils",
+          250
+        ]
+      ],
+      "out": "ped1",
+      "evidence": "školi koja ima manje od 250 učenika, priznaje se 1 izvršioc, pedagog ili pedagog-psiholog"
+    },
+    {
+      "cite": "čl. 11 st. 5 sentence 3",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-11-5.3",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          250
+        ],
+        [
+          "le",
+          "pupils",
+          400
+        ]
+      ],
+      "out": "psi05",
+      "evidence": "Školi koja ima od 250 do 400 učenika, uz 1 izvršioca pedagoga, priznaje se 0,5 izvršioca psihologa"
+    },
+    {
+      "cite": "čl. 11 st. 5 sentence 4",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-11-5.4",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          400
+        ]
+      ],
+      "out": "psi1",
+      "evidence": "Školi koja ima preko 400 učenika, uz 1 izvršioca pedagoga, priznaje se 1 izvršioc psihologa"
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils. 'manje od 250' is below 250, 'od 250 do 400' inclusive at both ends, 'preko 400' above 400 (MH-508).",
+    "The outcome is what the paragraph recognises to the school (one pedagogue or pedagogue-psychologist; with one pedagogue, half or one psychologist): one question for one school."
+  ],
+  "outside": [
+    {
+      "article": "čl. 11 st. 9",
+      "quote": "škola koja ima više od 450 učenika škola može angažirati socijalnog radnika",
+      "status": "unsupported",
+      "why": "the social worker: another post and another question, a single rule"
+    },
+    {
+      "article": "čl. 11 st. 5",
+      "quote": "Direktor ustanove je dužan blagovremeno i adekvatno planirati sredstva u budžetu ustanove",
+      "status": "unsupported",
+      "why": "the director's budgeting duty: no count"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

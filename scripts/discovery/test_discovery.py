@@ -364,6 +364,34 @@ class Mh538(unittest.TestCase):
             self.assertTrue(any(msg in p for p in run.validate(t)), msg)
 
 
+class Mh548(unittest.TestCase):
+    """MH-548: the accusative 'stariju od'/'mlađu od' as counted endpoints, and list items numbered '1)' cited as
+    'tač. 1', each with a negative control."""
+
+    def test_accusative_age_endpoints(self):
+        self.assertEqual(run.counted_endpoint("za odrasle i djecu stariju od "), "gt")
+        self.assertEqual(run.counted_endpoint("za djecu mlađu od "), "lt")
+        self.assertEqual(run.counted_endpoint("za djecu nije stariju od "), "le")
+        self.assertIsNone(run.counted_endpoint("za djecu starosti "))
+
+    def test_numbered_items(self):
+        s = schedule("rs-zozo-73")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        rule(t, "čl. 73 st. 1 tač. 1")["cite"] = "čl. 73 st. 1 tač. 9"  # no item 9)
+        self.assertTrue(any("not found in the corpus" in p for p in run.validate(t)))
+        t = copy.deepcopy(s)
+        rule(t, "čl. 73 st. 1 tač. 2")["when"] = [["ge", "age", 15]]  # 'starije od' is strictly above
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+    def test_new_schedules_validate(self):
+        for sid in ("fpio-81", "usk-pson-11", "usk-zso-155", "fbih-pbu-145"):
+            self.assertEqual(run.validate(schedule(sid)), [], sid)
+        t = copy.deepcopy(schedule("fbih-pbu-145"))
+        rule(t, "čl. 145 tač. c")["when"] = [["gt", "age", 6]]  # the words say 7
+        self.assertTrue(run.validate(t))
+
+
 class CountedUnits(unittest.TestCase):
     """MH-525: thresholds counted in whole units (days, hours, years, persons, …) and dates, on fictional quotes and
     on the counted-unit schedules. Each negative control changes one thing: the unit word, the number word, the
@@ -517,8 +545,16 @@ class Answers(unittest.TestCase):
                          [(["čl. 40 st. 5 tač. a", "čl. 40 st. 5 tač. b"], [400], "genuine", ["BIH-0270"])])
         self.assertEqual(v["gaps"], "none")
 
+    # Raw collisions a session reread and recorded as no candidate (documentation/screening/<issue>.json); any other
+    # new genuine collision fails here until a session rereads it.
+    REVIEWED = {
+        ("fbih-pbu-145", "čl. 145 tač. a", "čl. 145 tač. b"): "MH-548: two minimum areas per bed; 4,5 m2 meets both",
+        ("usk-zso-155", "čl. 155 st. 1 tač. b", "čl. 155 st. 1 tač. c"): "MH-548: two permissions ('može imati')",
+    }
+
     def test_no_new_candidates(self):
-        self.assertEqual([c["pair"] for c in self.cands if c["new"]], [])
+        new = sorted((c["schedule"], *c["pair"]) for c in self.cands if c["new"])
+        self.assertEqual(new, sorted(self.REVIEWED))
 
     def test_permission_against_set_duty_settled(self):
         """čl. 14 st. 1 allows the competitive request, which čl. 87 st. 3 (read with st. 4) does not make lawful;

@@ -185,3 +185,20 @@ findings reread (none changed). `scripts/bulk/category_screen.py` classes the tr
 composition leads (single, delegated, open, sanction, pair; `steps/category-screen.jsonl`); the 134 pair leads were read
 (no candidate), the rest recorded `unsupported` by class. The 103 counted-unit groups that touch no finding went to
 MH-548. Record: `documentation/screening/mh-538.json`.
+
+**MH-548 (continuation 6, the rest of MH-538).** The 103 counted-unit groups that touch no finding (74 periods, 18
+counts, 9 dates, 2 ages in 53 acts) were read in full, each with its article. Five ladders became schedules: `fpio-81`
+(FBiH ZPIO čl. 81 st. 2, the floor of the lowest pension by years of service: no overlap, no gap), `usk-pson-11` (USK
+primary-school standards čl. 11 st. 5, posts by pupils: no overlap, no gap), `usk-zso-155` (USK Zakon o srednjem
+obrazovanju čl. 155, the assistant director by pupils: one raw collision at 200 pupils, two permissions, not a
+candidate), `rs-zozo-73` (RS Zakon o obaveznom zdravstvenom osiguranju čl. 73, nursing leave by the child's age: a gap at
+15 years, BIH-0535) and `fbih-pbu-145` (FBiH Pravilnik o bližim uvjetima prostora čl. 145, floor area per bed by age: a gap
+at 7 years, BIH-0536; the overlap at 2 years is two minimum areas). The other 98 are recorded `unsupported` with their
+reasons, never as no defect: single rules, rules that answer different questions, periods from events, computed dates
+and sums, eligibility floors of different persons, compositions, bounds on a count as the conduct, express exceptions,
+permissions, and age bands whose endpoints the text leaves to ordinary usage. The record's entries name the same
+provisions as MH-538's deferrals, so they supersede them in the ledger. MH-538's 6-hour lead (USK Zakon o predškolskom
+odgoju i obrazovanju čl. 5 st. 5–6) is not a candidate: the bylaw's staffing by 'cjelodnevni'/'poludnevni boravak'
+carries no hours and its rows are jointly satisfiable for a 6-hour group. Reading that bylaw found BIH-0537 (čl. XIV st. 7:
+no number of meals for 9- to 11-hour programmes; the triage does not read counts written '4-satni'). `run.py` now reads
+the accusative 'stariju od'/'mlađu od' and items numbered '1)'. Record: `documentation/screening/mh-548.json`.
