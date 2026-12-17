@@ -1,0 +1,5 @@
+[
+  {"op": "repeal", "by": "19/17 (Ustavni sud FBiH U-1/15)", "article": "čl. 37", "expect": ["1) Obavljanje inspekcijskih poslova Federalne uprave"]},
+  {"op": "delete_paragraph", "by": "19/17 (Ustavni sud FBiH U-1/15)", "article": "čl. 44", "paragraph": 3, "expect": "3) Žalba na rješenje iz stava 2) ovog člana ne odlaže izvršenje rješenja."},
+  {"op": "delete_paragraph", "by": "19/17 (Ustavni sud FBiH U-1/15)", "article": "čl. 44", "paragraph": 1, "expect": "1) O suspenziji glavnog inspektora i inspektora direktor donosi rješenje."}
+]
