@@ -197,4 +197,52 @@ theorem no_collision_without_a_contrario (s : Situation) :
   intro ⟨_, _, h⟩
   exact h ⟨true⟩ ⟨rfl, rfl⟩
 
+/-! ## Added after the comparison with `BihLaw.Findings.Bih0157` (MH-446)
+
+The blind text above names a second branch of the a contrario reading ("Where the person had hospital
+treatment and the commission does not consider a proposal necessary, the bylaw would collide too, but only
+on the commission's determination") and does not prove it. The first module proves exactly that branch and
+does not accept the branch proved above (for a person without hospital treatment it reads the rulebook as
+only narrowing the law). This section, written after the comparison, encodes the rulebook's permission with
+both branches, as the blind reading gives it, and proves the conflict on the branch both modules accept. -/
+
+/-- Pravilnik čl. 16 st. 1: "када сматра да је то потребно". -/
+def considersNecessary : OpenTerm Situation :=
+  { term := "када сматра да је то потребно",
+    source := pravSrc "čl. 16 st. 1",
+    decidedBy := "the first-instance commission for the assessment of temporary incapacity for work",
+    why := "the commission's own judgement; the rulebook gives no criteria" }
+
+/-- Pravilnik čl. 16 st. 1–2 (a contrario), both branches: the commission is bound only "када сматра да
+је то потребно" and only for an insured "код којег је спровођено болничко лијечење и/или стационарна
+медицинска рехабилитација"; where either fails it may refrain from proposing. -/
+def bylawFreedomFull : Norm Situation Conduct :=
+  { source := pravSrc "čl. 16 st. 1 (a contrario); čl. 16 st. 2",
+    scope := fun s => s.uninterruptedIncapacityBeforeSixMonths = true ∧
+      s.assessedByFirstInstanceCommission = true ∧ s.pregnancyRelated = false ∧
+      (s.hospitalOrInpatientRehabilitation = false ∨ ¬ considersNecessary.Holds s),
+    deontic := .permission fun _ c => c.proposesReferral = false }
+
+/-- The first module's witness class: a person who had hospital treatment, not pregnancy-related, assessed
+by the first-instance commission before six months run out. -/
+def witnessJudgement : Situation :=
+  { uninterruptedIncapacityBeforeSixMonths := true, assessedByFirstInstanceCommission := true,
+    pregnancyRelated := false, hospitalOrInpatientRehabilitation := true }
+
+/-- The branch both modules accept: after hospital treatment, the commission does not consider a referral
+necessary (as determined); the rulebook leaves it free not to propose, ZZO čl. 80 binds it to propose. -/
+theorem conflict_judgement (h : ¬ considersNecessary.Holds witnessJudgement) :
+    GenuineConflict bylawFreedomFull lawDuty :=
+  ⟨witnessJudgement,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inr h⟩,
+      Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, ⟨⟨false⟩, rfl, fun h => nomatch h⟩⟩,
+    unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+
+/-- The blind theorem carries over to the full permission: the no-hospital branch needs no determination. -/
+theorem conflict_full : GenuineConflict bylawFreedomFull lawDuty :=
+  ⟨witness,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inl rfl⟩,
+      Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, ⟨⟨false⟩, rfl, fun h => nomatch h⟩⟩,
+    unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+
 end BihLaw.Findings.Bih0157CrossCheck
