@@ -1239,6 +1239,21 @@ uređenju 9/02, 4/04 and the Zakon o građenju 6/05, 22/07 (8/25 čl. 194). The 
 | canton-unsko-sanski | Zakon o socijalnom stanovanju USK (15/23, id 623), Zakon o korištenju, upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (id 664), Zakon o komunalnim djelatnostima (and its amendments, e.g. id 698) | various | Whole issues, text layer | Not ingested: housing and communal services, outside spatial planning and construction |
 | fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH (2/06 … 45/10), which the cantonal law cites (čl. 32 st. (5)) | Službene novine FBiH | — | Not in `corpus/`: filed as MH-501 (blocks MH-155) |
 
+## FBiH framework laws for the cantonal internal affairs laws (MH-499)
+
+Gap found in MH-153: the USK Zakon o unutrašnjim poslovima cites the federal Zakon o unutrašnjim poslovima (čl. 81 st. 1) and
+applies the Zakon o ministarskim, vladinim i drugim imenovanjima 'ukoliko nije drugačije određeno' (čl. 32 st. 5; Zakon o
+policijskim službenicima USK čl. 125 st. 8). Searched on 2026-12-17 in the act lists of Službene novine FBiH 2003–2026
+(`gazette_toc.py --gazette fbih --match 'UNUTRASNJIM POSLOVIMA' --match MINISTARSKIM`; unchecked issues 2012/072, 2018/090,
+2019/059, 061, 2022/004, 005) and in the Government's registers (old register 2002–2018 via `fbih_register.py list`; the
+newer yearly registers 2019–2026, whose 2023, 2025 and 2026 pages did not load, list neither law).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine | 81/14 (3. 10. 2014) | Government register, `/bosanski/zakoni/2014/zakoni/44.htm` (Bosnian; no Croatian page linked) | **Ingested** (MH-499), `scripts/corpus/fbih_interior.py`; no amending act in the act lists |
+| fbih | Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine (earlier laws) | 19/03 with Ispravka 21/03; 49/05 with Zakon o dopunama 75/13 | Government register (`2003/zakoni/3bos.htm`, `2005/zakoni/30bos.htm`, `2013/zakoni/33bos.html`) | Not ingested: repealed by 81/14 čl. 102 (49/05, 75/13); the issue named 49/05, which no longer applies |
+| fbih | Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine | 12/03 (HR's Odluka kojom se donosi Zakon o ministarskim i vladinim imenovanjima FBiH, 28. 3. 2003), 34/03 (Parliament, 25. 7. 2003), 65/13 (Zakon o izmjenama i dopunama, 23. 8. 2013) | Government register, `2003/zakoni/44bos.htm` (34/03; the 2003 register starts with 19/03, so 12/03 was not read) and `2013/zakoni/21bos.html` (65/13); Croatian pages `44hrv.htm`, `21hrv.html` not used | **Ingested** (MH-499): 34/03 with 65/13 applied by `amend.py` (no official consolidated text found) |
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
