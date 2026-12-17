@@ -46,11 +46,12 @@ def read(text: str) -> str:
 
 # Keyword forms (on transliterated text, case-insensitive). Order matters: longer forms first.
 KW = {
-    "art": r"član(?:ovima|ovi|ova|ove|om|a|u)?|čl\.",
+    # Croatian texts (MH-495): "članak", "članka", "članku", "člankom", "članaka", "člancima", "članci"; "točka", "toč.".
+    "art": r"član(?:ovima|ovi|ova|ove|om|a|u)?(?:ka|ku|kom|ak|aka)?|člancima|članci|čl\.",
     # "stav. 4." (FBiH Zakon o radu čl. 171) only before a number; "t." for tačka (RS laws: "stav 1. t. 1) i 2)") only
     # before a label closed by ")", so that "t.j." and other abbreviations are not read as points (MH-270)
     "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?\.(?=[ \t]\d)|stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
-    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|t\.(?=\s*(?:\d+|[a-z]{1,2})\))",
+    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|točk(?:ama|om|a|e|i|u)|toč\.|t\.(?=\s*(?:\d+|[a-z]{1,2})\))",
     "al": r"alinej(?:ama|om|a|e|i|u)|al\.",
 }
 KW_RE = re.compile(r"(?<![\wčćžšđ])(?:(?P<art>%s)|(?P<par>%s)|(?P<pt>%s)|(?P<al>%s))" % (KW["art"], KW["par"], KW["pt"], KW["al"]), re.I)
@@ -359,7 +360,7 @@ class Parser:
             a = ANCHOR_RE.match(lat, i)
             if a:
                 noun = a.group(1).lower()
-                if noun == "člana":
+                if noun in ("člana", "članka"):   # "ovog članka" in Croatian texts (MH-495)
                     anchor = "article"
                 elif noun in self.nouns:
                     anchor = "act"
