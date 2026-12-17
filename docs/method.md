@@ -133,6 +133,13 @@ for the eligible groups, rereads the leads, does the techniques without a tool (
 `temporal_scope`, the reading of `dead_rule`) and writes the record (`batch.py record` prints a draft). How the
 runner reaches that step, the limits and the MH-508 batch are in `documentation/bulk/README.md`.
 
+**Retrospective sweep (MH-509).** The processed corpus is rechecked with these techniques once, as bulk work over a
+frozen snapshot (`documentation/bulk/mh-509/retro/`, `scripts/bulk/retro.py`): an act and technique is done once unless
+its ledger entry is stale; new candidates go to ordinary certify batches; a finding's conclusion changes only on
+evidence from the text. The ordinary reading of acts an earlier domain stage searched is not redone wholesale (it is not
+recorded per provision, so the ledger keeps `semantic` pending there); the enhanced techniques reopen it where they
+find a lead. The work left is owned by three bulk continuations (MH-531 to MH-533), never by one issue per act.
+
 ## Formalizing a candidate
 
 One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace

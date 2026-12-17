@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **114** (cross-checked: **114**) · Candidates: **102** · Rejected: **194**
+Certified: **114** (cross-checked: **114**) · Candidates: **104** · Rejected: **194**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -3546,6 +3546,46 @@ Candidate only, not formalized (MH-520). 84/19 čl. 29 added a new item а) ('п
   > Министар ће у року од шест мјесеци од дана ступања на снагу овог закона донијети: … в) правилник из члана 91. став 8. овог закона,
 - **Republika Srpska**, Закон о уређењу простора и грађењу, čl. 194 st. 8 (Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip)
   > Фонд ће у року од шест мјесеци од дана ступања на снагу овог закона донијети правилник из члана 90а. став 4. овог закона.
+
+### BIH-0411 · USK spatial planning law: 'Investitor' is the person in whose name a building is built (čl. 4 tač. qq) and the person in whose name and for whose account it is built (čl. 91 st. 1), while čl. 91 st. 2 calls the developer who builds in its own name for an unknown buyer an 'investitor'
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in the MH-509 retrospective sweep: definitions.py flagged the two definitions of 'investitor' in one scope (čl. 4 tač. qq, čl. 91); the articles were reread in corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (8/25 consolidated, with 8/26, which changed only čl. 91 st. 5). Who is affected: developers that build for the market, and the bodies that issue permits to them. Witness: a company builds a block of flats for sale in its own name; it is the investitor under čl. 4 tač. qq and čl. 91 st. 2, and not under čl. 91 st. 1, which needs the building to be built for its account. Read literally, no meaning of 'Investitor' satisfies both definitions; on the reading that čl. 91 st. 1 describes only the ordinary case, there is no defect. Candidate only, not formalized: it goes to a certify batch (DefinitionUnsatisfiable, BihLaw/Definitions.lean) and the blind cross-check. The Sarajevo Canton law has the narrower wording only ('u čije ime i za čiji račun', čl. 107); a difference between cantons is no defect.
+
+- Term: Investitor
+- defined in: Zakon o prostornom uređenju i građenju, čl. 4 tač. qq; Zakon o prostornom uređenju i građenju, čl. 91 st. 1
+- Failure: unsatisfiable
+- Why: Witness: a company builds flats for the market, in its own name and for the account of buyers not yet known (the case čl. 91 st. 2 names). čl. 4 tač. qq makes it the investitor: the building is built in its name. čl. 91 st. 1 excludes it: the building is not built for its account. No meaning of the term satisfies both definitions on this case, and čl. 91 st. 2, which addresses 'Investitor koji gradi u svoje ime, a za račun nepoznatog kupca', presupposes the first. The difference matters: the investor's duties (the building permit, prijava građenja, stručni nadzor, tehnički pregled) and st. 2's own rule on independent revision and supervision attach to the investitor.
+- Reading it rests on: Both provisions are read as definitions of one term in the act's whole scope: čl. 4 opens the act's glossary, and čl. 91 st. 1, under the heading '(Investitor)', has the same form ('Investitor je'). On that reading the failure stands. If čl. 91 st. 1 is read as describing the typical investor only (st. 2 then shows the act does not mean it as a full condition), čl. 4 tač. qq alone fixes the meaning and nothing fails; the certify stage weighs that reading.
+
+- **Canton Unsko-sanski**, Zakon o prostornom uređenju i građenju, čl. 4 tač. qq (Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26) [source](https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf)
+  > Investitor je pravna ili fizička osoba u čije ime se gradi građevina i vrše drugi zahvati u prostoru.
+- **Canton Unsko-sanski**, Zakon o prostornom uređenju i građenju, čl. 91 st. 1 (Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26) [source](https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf)
+  > Investitor je pravna ili fizička osoba u čije ime i za čiji račun se gradi građevina i vrše drugi zahvati u prostoru u skladu sa odredbama ovog Zakona.
+- **Canton Unsko-sanski**, Zakon o prostornom uređenju i građenju, čl. 91 st. 2 (Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26) [source](https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf)
+  > Investitor koji gradi u svoje ime, a za račun nepoznatog kupca (stanovi i druge građevine za tržište) može biti projektant i izvođač, dok reviziju glavnog projekta i stručni nadzor mora povjeriti neovisnoj pravnoj osobi registrovanoj za poslove projektovanja i nadzora.
+
+### BIH-0412 · RS Zakon o sportu: 'sportista' is anyone who engages in sports activities, recreation included (čl. 21 st. 1 tač. 5, tač. 1) and only a person who engages in sport, prepares for competitions and takes part in them (čl. 24 st. 1), while čl. 21 tač. 8 defines 'sportista takmičar' as the sportista who competes
+
+Severity: low · Kind: definition defect · Scope: intra act
+
+Found in the MH-509 retrospective sweep: definitions.py flagged the two definitions of 'sportista' (čl. 21 st. 1 tač. 5, čl. 24); the articles were reread in corpus/rs/zakon-o-sportu-republike-srpske (79/20, no amendment; norms extracted for čl. 21, 24, 30, 35, 120-124 and the penal items, MH-433). Who is affected: recreational athletes and the clubs, organisers and other persons that the act's duties towards 'sportista' bind (čl. 30, 35, 120). Witness: a recreational runner who never competes is a sportista under čl. 21 st. 1 tač. 5 and not under čl. 24 st. 1. Read literally, no meaning of 'sportista' satisfies both definitions; on the reading that čl. 24 st. 1 only describes, there is no defect. Candidate only, not formalized: it goes to a certify batch (DefinitionUnsatisfiable, BihLaw/Definitions.lean) and the blind cross-check. Not related to BIH-0151 (health care of athletes outside compulsory insurance), which turns on the rulebook, not on this definition.
+
+- Term: sportista
+- defined in: Zakon o sportu Republike Srpske, čl. 21 st. 1 tač. 5; Zakon o sportu Republike Srpske, čl. 24 st. 1
+- Failure: unsatisfiable
+- Why: Witness: a member of a recreational running club who trains three times a week and never enters a competition. Under čl. 21 st. 1 tač. 5 with tač. 1 (sportska aktivnost includes 'fizičko vježbanje' and 'sportsko-rekreativna aktivnost') the person is a sportista; under čl. 24 st. 1 the person is not, for not preparing for or taking part in competitions. No meaning of the term satisfies both definitions on this case. čl. 21 tač. 8, which defines 'sportista takmičar' as a sportista who competes, presupposes that a sportista need not compete. The difference matters: čl. 35 st. 1 forbids exposing a sportista to activities that endanger health (fined under čl. 165 tač. 1), and čl. 30 st. 1 (fined under čl. 163 st. 1 tač. 1) requires insurance of the sportista.
+- Reading it rests on: Both provisions are read as definitions of one term in the act's scope: čl. 21 st. 1 lists the meanings 'Pojedini pojmovi koji se koriste u ovom zakonu', and čl. 24 st. 1, under the heading 'Sportista', has the same form ('Sportista je'). On that reading the failure stands. If čl. 24 st. 1 is read as describing the sportista the chapter on athletes is about rather than as a condition, čl. 21 alone fixes the meaning and nothing fails; the certify stage weighs that reading.
+
+- **Republika Srpska**, Zakon o sportu Republike Srpske, čl. 21 st. 1 tač. 5 (Službeni glasnik Republike Srpske 79/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip)
+  > sportista je lice koje se bavi sportskim aktivnostima,
+- **Republika Srpska**, Zakon o sportu Republike Srpske, čl. 24 st. 1 (Službeni glasnik Republike Srpske 79/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip)
+  > Sportista je lice koje se bavi sportom, priprema za sportska takmičenja i učestvuje u njima.
+- **Republika Srpska**, Zakon o sportu Republike Srpske, čl. 21 st. 1 tač. 1 (Službeni glasnik Republike Srpske 79/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip)
+  > sportska aktivnost je svaki oblik fizičke aktivnosti koja obuhvata fizičko vježbanje, sportski trening, ostvarivanje rezultata na takmičenju, sportsko-rekreativna aktivnost, sportska manifestacija ili stručno usavršavanje i osposobljavanje građana
+- **Republika Srpska**, Zakon o sportu Republike Srpske, čl. 21 st. 1 tač. 8 (Službeni glasnik Republike Srpske 79/20) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip)
+  > sportista takmičar je sportista koji učestvuje na sportskom takmičenju kao član sportske organizacije ili samostalno, u skladu sa sportskim pravilima,
 
 ## Rejected candidates
 

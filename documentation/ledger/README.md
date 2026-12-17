@@ -53,7 +53,8 @@ reading a record twice adds nothing.
    bylaw, it searches no pair), the generated validity modules (inputs of `temporal_scope`, not results), the
    MH-365 draft bill (a proposal, not an enacted amendment) and the earlier domain "Find candidates" stages: their
    reading is not recorded per act and provision, so `semantic` stays `pending` for those acts rather than being
-   marked searched by inference; `prior_findings` shows which acts they touched. MH-509 decides what to redo.
+   marked searched by inference; `prior_findings` shows which acts they touched. MH-509 decided not to redo that reading wholesale: the retrospective
+   sweep's enhanced techniques reopen it where they find a lead (`documentation/bulk/README.md`, "The retrospective sweep").
 3. **The corpus itself** (entries marked `derived`): an act without `norms.jsonl` is `blocked` for every technique
    that reads norms (all but `definition_defect` and `amendment_regression`, which read the text); units that
    `coverage.py` lists unread or ambiguous (or `norms_partial`) are a `blocked` entry; the part of the act no entry
