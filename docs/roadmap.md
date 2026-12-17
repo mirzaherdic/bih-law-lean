@@ -45,8 +45,11 @@ is the plan those sessions follow.
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
    extraction and the same applicable-analysis record for each candidate search.
-6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-run the
-   affected candidates; mark findings an amendment resolved as `rejected` ("resolved by …").
+6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-ingest them; run
+   `python3 scripts/maintenance/delta.py` on the round (`docs/method.md`, "Maintenance: amendments": validated edits,
+   affected provisions, dates with evidence or explicitly unknown, pre/post lint, findings and ledger entries to
+   recheck, window overlaps) and commit its one consolidated report; re-run only the affected candidates and ledger
+   entries; mark findings an amendment resolved as `rejected` ("resolved by …"). No issue per act or amendment.
 
 ## Keeping the queue alive
 
