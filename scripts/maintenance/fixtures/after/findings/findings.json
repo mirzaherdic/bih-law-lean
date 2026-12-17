@@ -1,0 +1,132 @@
+[
+ {
+  "id": "FIX-0001",
+  "title": "fictional: renumbered paragraph against an amended article",
+  "kind": "duty_conflict",
+  "status": "candidate",
+  "norms": [
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 2 st. 2",
+    "url": "fictional",
+    "quote": "Zahtjev sadrži naziv i sjedište podnosioca."
+   },
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 1",
+    "url": "fictional",
+    "quote": "Na pitanja koja nisu uređena ovim zakonom primjenjuju se odredbe člana 12. ovog zakona."
+   }
+  ]
+ },
+ {
+  "id": "FIX-0002",
+  "title": "fictional: a cited paragraph is deleted",
+  "kind": "duty_conflict",
+  "status": "candidate",
+  "norms": [
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 5",
+    "url": "fictional",
+    "quote": "Izuzetno od člana 4. stav 2. ovog zakona, podaci se daju i sudu."
+   },
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 4 st. 2",
+    "url": "fictional",
+    "quote": "Podaci o vlasniku dostupni su samo nadležnim organima."
+   }
+  ]
+ },
+ {
+  "id": "FIX-0003",
+  "title": "fictional: an article replaced by an amendment of unknown date",
+  "kind": "duty_conflict",
+  "status": "certified",
+  "norms": [
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 6",
+    "url": "fictional",
+    "quote": "Registar vodi nadležni organ."
+   },
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 2 st. 1",
+    "url": "fictional",
+    "quote": "Zahtjev za upis podnosi se u roku od 15 dana od dana osnivanja."
+   }
+  ]
+ },
+ {
+  "id": "FIX-0004",
+  "title": "fictional: a bylaw that ends when the amended article starts to apply",
+  "kind": "duty_conflict",
+  "status": "candidate",
+  "norms": [
+   {
+    "jurisdiction": "fixture",
+    "rank": "bylaw",
+    "act": "Pravilnik o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 2",
+    "url": "fictional",
+    "quote": "Podatke u registar unosi službenik organa."
+   },
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 1",
+    "url": "fictional",
+    "quote": "Na pitanja koja nisu uređena ovim zakonom primjenjuju se odredbe člana 6. ovog zakona."
+   }
+  ]
+ },
+ {
+  "id": "FIX-0005",
+  "title": "fictional: provisions the amendment did not touch (negative control)",
+  "kind": "duty_conflict",
+  "status": "candidate",
+  "norms": [
+   {
+    "jurisdiction": "fixture",
+    "rank": "law",
+    "act": "Zakon o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 7",
+    "url": "fictional",
+    "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja."
+   },
+   {
+    "jurisdiction": "fixture",
+    "rank": "bylaw",
+    "act": "Pravilnik o probnom registru",
+    "gazette": "fictional",
+    "article": "čl. 1",
+    "url": "fictional",
+    "quote": "Ovim pravilnikom uređuje se način vođenja probnog registra."
+   }
+  ]
+ }
+]

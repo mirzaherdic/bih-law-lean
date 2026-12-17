@@ -61,6 +61,9 @@ The issue is one stage from `docs/roadmap.md`. For each kind:
   `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim and the
   articles in the issue body. Then compare the two, record differences in `explanation`, and set
   `lean.cross_check` and `certified`, or send the finding back to `candidate` or `rejected`.
+- **Maintenance**: check the gazettes, apply the amendments, record their dates in `validity`, then run
+  `scripts/maintenance/delta.py` once for the round and do its actions (`docs/method.md`, "Maintenance: amendments";
+  `corpus/MAINTENANCE.md`). One consolidated report; no issue per act.
 - **Bootstrap / tooling / anything else**: do what the issue says, in the smallest change.
 
 If the issue turns out much bigger than one session, finish a coherent part, file the rest

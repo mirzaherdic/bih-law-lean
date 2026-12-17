@@ -97,6 +97,17 @@ SCREENING = (" Read definitions, scope and transitional articles first, then scr
 COVERAGE = (" Link every paragraph and list item to a norm or a review record (`scripts/corpus/coverage.py`, "
             "`corpus/README.md` \"Coverage by paragraph and list item\") and report what is left unread.")
 
+# MH-510 (Lexifina rollout 5): every maintenance round runs the temporal and amendment checks on what it re-ingested.
+MAINTENANCE_CHECKS = (" For each amended act record the amending act's dates and the paragraphs and points it changed in "
+                      "`meta.json` `validity` (known with evidence, or `unknown` with `decided_by`; never guessed), then run "
+                      "`python3 scripts/maintenance/delta.py --issue <this issue> --md documentation/maintenance/<issue>.md "
+                      "--json documentation/maintenance/<issue>.json --lean BihLaw/Maintenance/<Issue>.lean` once for the "
+                      "round (`docs/method.md`, \"Maintenance: amendments\"; `corpus/MAINTENANCE.md`): it validates the "
+                      "edits, lints before and after, maps renumbered citations, compares the applicability windows of the "
+                      "affected findings and lists the ledger entries to recheck. Do its actions (re-extract, re-read, "
+                      "recheck only `recheck` entries in this issue's applicable-analysis record with an "
+                      "`amendment_regression` entry per amended act), rebuild the ledger, and finish with `--strict` "
+                      "passing. One consolidated report; no issue per act. Bills and drafts stay out.")
 
 def plan() -> list[dict]:
     """Planned issues in order: key, title, body, blocked_by (keys or Linear identifiers)."""
@@ -167,7 +178,7 @@ def plan() -> list[dict]:
                 "lists since the version read for amendments. Re-ingest amended acts, re-extract their norms, and "
                 "re-check the findings that cite them: an amendment that resolves a finding makes it `rejected` "
                 "(\"resolved by …\"); one that creates a new conflict becomes a candidate (with this issue's "
-                "applicable-analysis record, `docs/method.md`).")
+                "applicable-analysis record, `docs/method.md`)." + MAINTENANCE_CHECKS)
 
     for canton in CANTONS:
         c = "c-" + canton.lower().replace(" ", "-").replace("č", "c").replace("ž", "z").replace("š", "s")
@@ -186,7 +197,8 @@ def plan() -> list[dict]:
             [f"{c}-{slug}-candidates" for slug, _, _ in CANTON_DOMAINS])
 
     add("maintenance-final", "Maintenance: amendments to ingested acts (after the cantons)",
-        "Phase 6 of `docs/roadmap.md`, as in the earlier maintenance rounds, for all acts in `corpus/INDEX.md`.")
+        "Phase 6 of `docs/roadmap.md`, as in the earlier maintenance rounds, for all acts in `corpus/INDEX.md`."
+        + MAINTENANCE_CHECKS)
     add("plan-next", "Plan: review coverage and file the next backlog",
         "The planned backlog is worked through. Review `corpus/INDEX.md`, `findings/findings.json` and "
         "`docs/progress.md`: which domains and legal orders are thin, which candidate kinds were most often rejected, "

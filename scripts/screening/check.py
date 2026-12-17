@@ -35,7 +35,7 @@ Checks:
   coverage numbers must match, and unread or ambiguous units need a `coverage_note`; a changed fingerprint makes
   the record stale (a warning: the record describes an earlier text);
 - optional entry fields for the coverage ledger (scripts/ledger/ledger.py, MH-507): `whole_act` (a boolean; not on a
-  deferral), `acts` (a subset of the record's acts), `replaces` (issue ids); optional technique `amendment_regression`;
+  deferral), `acts` (a subset of the record's acts), `replaces` (issue ids); optional technique `amendment_regression` (a `scripts/lint/amendment.py` or `scripts/maintenance/delta.py` run);
 - every finding with `found_at` on or after ENFORCED_FROM is listed under `findings` in the record of its
   `found_in` issue: a candidate cannot enter `findings.json` without its issue's record.
 """
@@ -75,7 +75,8 @@ TECHNIQUES: dict[str, dict] = {
 }
 # techniques a record may add (not required): the amendment regression lint of maintenance (MH-353, MH-365, MH-510)
 OPTIONAL_TECHNIQUES: dict[str, dict] = {
-    "amendment_regression": {"kinds": None, "tool": {"command": "scripts/lint/amendment.py"}},
+    "amendment_regression": {"kinds": None,
+                             "tool": {"command": ("scripts/lint/amendment.py", "scripts/maintenance/delta.py")}},
 }
 # `whole_act`: the entry covers every provision of its acts; `acts`: the record's acts it covers (default all);
 # `replaces`: issues whose entries of this technique (for these acts) it replaces. Read by scripts/ledger/ledger.py.
@@ -168,8 +169,9 @@ def check_entry(e, tech: str, rec_issue: str, root: Path, findings: dict, where:
     if state in SEARCHED and tool:
         if "evidence" in tool and not any(re.match(pat, p) for p in evidence if isinstance(p, str) for pat in tool["evidence"]):
             errs.append(f"{where}: a {tech} search cites the artifact it ran on (a discovery schedule or a Lean module)")
-        if "command" in tool and not any(isinstance(c, str) and tool["command"] in c for c in commands):
-            errs.append(f"{where}: a {tech} search lists the `{tool['command']}` command run")
+        names = (tool["command"],) if isinstance(tool.get("command"), str) else tool.get("command", ())
+        if names and not any(isinstance(c, str) and n in c for c in commands for n in names):
+            errs.append(f"{where}: a {tech} search lists the `{'` or `'.join(names)}` command run")
     new, related = e.get("findings", []), e.get("related", [])
     if not isinstance(new, list) or not isinstance(related, list):
         return errs + [f"{where}: `findings` and `related` are lists of BIH ids"]

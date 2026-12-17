@@ -1,0 +1,35 @@
+{
+ "title": "Zakon o probnom registru",
+ "jurisdiction": "fixture",
+ "rank": "law",
+ "gazette": "1/25",
+ "consolidated": false,
+ "published": {
+  "issue": "1/25",
+  "date": "2025-01-15",
+  "source": "fictional fixture (MH-510): no gazette"
+ },
+ "validity": {
+  "in_force": {
+   "date": "2025-01-23",
+   "evidence": "reckoned",
+   "rule": "published_plus_8",
+   "article": "čl. 7",
+   "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+  },
+  "applies_from": {
+   "date": "2025-01-23",
+   "evidence": "reckoned",
+   "rule": "from_in_force",
+   "article": "čl. 7",
+   "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+  },
+  "ends": {
+   "unrepealed": "fictional fixture: no act list read"
+  },
+  "issue": "MH-510"
+ },
+ "notes": [
+  "A fictional act for the maintenance delta (scripts/maintenance/delta.py, MH-510): no legal text."
+ ]
+}
