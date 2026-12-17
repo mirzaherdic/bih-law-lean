@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34h.htm",
+    "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=492",
+    "https://fuzip.gov.ba/wp-content/uploads/2022/11/Zakon_o_inspekcijama_federacije_bih_sl_novine_fbih_broj_73_2014_19_2017_odluka_us.pdf"
+  ],
+  "fetched_at": "2026-12-17T08:13:03Z",
+  "consolidated": false,
+  "articles": 180,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 73/14; in force on the day after publication (čl. 180). On its entry into force the Zakon o inspekcijama u Federaciji BiH 69/05 and the Zakon o tržišnoj inspekciji Federacije BiH 2/95 stopped applying, as did all federal laws in the part that regulates the single procedure and procedural actions of inspection (čl. 178), and the provisions of federal laws on the organisation of the federal inspections in the Federal Administration (čl. 179). It governs inspection within the competence of the federal administrative bodies, the federal inspections, the single inspection procedure in the Federation, the organisation and management of the Federal Administration for Inspection Affairs (Federalna uprava za inspekcijske poslove), inspectors' rights and duties, the rights and duties of supervised persons and the relations between the Federal Administration and the cantonal inspection bodies (čl. 1). Inspections organised otherwise under special laws are outside its organisational rules (čl. 6 st. 1).",
+    "Text: the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm, Bosnian; scripts/corpus/fbih_inspections.py), its copy of the law as published, not a gazette page; the Croatian page (34h.htm) was not used. Not consolidated by an official body: the only change is the judgment U-1/15 (below), applied here.",
+    "Amendments: the act lists of Službene novine FBiH 2014–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match INSPEKCIJAMA, read 2026-12-17, MH-530) list the law (73/14, 10. 9. 2014: 'Ukaz o proglašenju Zakona o inspekcijama Federacije Bosne i Hercegovine') and the law it repealed (69/05), and no amending act; read over 2005–2026, issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. Decisions of the Constitutional Court do not show in these lists under the law's title. The Government's old register (2014–2018, fbih_register.py list) lists only 73/14. The Federal Administration for Inspection Affairs posts the law as 'Sl. Novine FBIH br. 73/2014 i 19/2017 – odluka US' (fuzip.gov.ba, unofficial consolidation, PDF): compared word by word with the register page, it differs only in printing čl. 37 and čl. 44 st. 1 and 3 as '(prestalo da važi)', in its article headings without full stops and in the signatures it leaves out.",
+    "Judgments of the Constitutional Court of FBiH on this law (the Court's decision search, ustavnisudfbih.ba, 'Osporeni akt', read 2026-12-17; their gazette pages were not read): U-1/15 of 13 December 2016 (Službene novine FBiH 19/17), on the request of the President of the Federation: 'Utvrđuje se da član 37. i član 44. st. 1. i 3. Zakona o inspekcijama Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj: 73/14), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.' The Court's Rješenje o neizvršenju (Službene novine FBiH 79/18) finds that judgment not carried out: the Parliament has not amended the law. Under čl. IV.C.12 b) of the FBiH Constitution a provision found unconstitutional 'neće se primjenjivati … osim ukoliko se izmjeni na način koji propiše Sud'; the judgment sets no transitional rule. The annulled text is removed (edits named '19/17 (Ustavni sud FBiH U-1/15)'): čl. 37 (certification of federal inspectors) stays without paragraphs and is recorded in 'repealed'; čl. 44 keeps only its paragraph printed '2)' (appeal against the director's suspension decision under the Zakon o državnoj službi), which is its only paragraph, so norms cite it as 'čl. 44'. U-25/17 of 24 January 2023 (Službene novine FBiH 15/23), on the request of the Mayor of Tuzla, found that čl. 40 does not violate the right to local self-government: no change.",
+    "Paragraphs are numbered '1)', '2)' as published, and so cited by the act ('stava 1) ovog člana'); čl. 92 and 99 number them '(1)'. Items inside a paragraph are '(1)' (čl. 25 st. 1, čl. 62 st. 1 and 2, čl. 117; the act cites them 'stava 1) tačka (2)'), '1)', '1.' (čl. 23) or 'a)'. An article that does not open with '1)' has unnumbered paragraphs, one per line of text that is not an item. The page breaks lines inside sentences (<br>); such lines are joined with a space (133 lines).",
+    "Edits applied (amend.py, scripts/corpus/amendments/fbih-zakon-o-inspekcijama-federacije-bosne-i-hercegovine.json): 19/17 (Ustavni sud FBiH U-1/15): repeal čl. 37; 19/17 (Ustavni sud FBiH U-1/15): delete_paragraph čl. 44; 19/17 (Ustavni sud FBiH U-1/15): delete_paragraph čl. 44."
+  ],
+  "published": {
+    "issue": "73/14",
+    "date": "2014-09-10",
+    "source": "act list of Službene novine FBiH 73/14 on sluzbenilist.ba (gazette_toc.py, MH-530)"
+  },
+  "repealed": {
+    "čl. 37": {
+      "by": "19/17 (Ustavni sud FBiH U-1/15)",
+      "footnote": "Utvrđuje se da član 37. i član 44. st. 1. i 3. Zakona o inspekcijama Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj: 73/14), nisu u skladu sa Ustavom Federacije Bosne i Hercegovine."
+    }
+  }
+}

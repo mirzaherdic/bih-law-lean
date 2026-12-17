@@ -1337,6 +1337,27 @@ load). The Government's site and sluzbenilist.ba each stopped answering for a wh
 | fbih | Zakon o upravi u Federaciji Bosne i Hercegovine | 28/97, 26/02 | — | Not ingested: repealed by 35/05 čl. 155 |
 | fbih | Pravilnik o obliku i sadržaju iskaznice inspektora organa uprave u FBiH (Federal Ministry of Justice) | 73/06, 15/08 | Act lists only | Not ingested: the inspector's identity card, no bearing on federal–cantonal relations |
 
+## FBiH Zakon o inspekcijama (MH-530)
+
+Gap found in MH-523: the Zakon o organizaciji organa uprave čl. 117 applies its inspection articles to inspections organised in
+special inspection administrations 'samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'.
+Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py --gazette fbih --match INSPEKCIJAMA`;
+unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005), in the Government's old register (2005–2018, `fbih_register.py
+list`) and in the decision search of the Constitutional Court of FBiH (ustavnisudfbih.ba: the form at `/bs/odluke/odluke_pretraga.php`
+posts to `/bs/search_results.php`; its full-text and 'Osporeni akt' queries returned nothing from the runner, but a query by decision
+number (`broj_odluke`, the option values of the form) works, and each decision's text is at `/bs/open_page_nw.php?l=bs&pid=<value>`;
+the 'Osporeni akt' list names three challenges to the inspection laws, found by querying every decision of 2014–2017). The gazette
+act lists do not show the Court's judgments under the law's title.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine | 73/14 (10. 9. 2014) | Government register, `/bosanski/zakoni/2014/zakoni/34.htm` (Bosnian HTML; `34h.htm` Croatian, not used) | **Ingested** (MH-530), `scripts/corpus/fbih_inspections.py`; no amending act in the act lists |
+| fbih | Presuda Ustavnog suda FBiH U-1/15 (13. 12. 2016): čl. 37 and čl. 44 st. 1 and 3 not in conformity with the FBiH Constitution | 19/17; Rješenje o neizvršenju 79/18 | ustavnisudfbih.ba, `pid=492` | **Applied** (MH-530): the provisions are removed, čl. 37 recorded in `repealed` |
+| fbih | Presuda Ustavnog suda FBiH U-25/17 (24. 1. 2023): čl. 40 does not violate Tuzla's right to local self-government | 15/23 | ustavnisudfbih.ba, `pid=796` | Read: no change to the text |
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine, consolidated by the Federal Administration for Inspection Affairs ('73/2014 i 19/2017 – odluka US') | — | fuzip.gov.ba, `/wp-content/uploads/2022/11/Zakon_o_inspekcijama_federacije_bih_sl_novine_fbih_broj_73_2014_19_2017_odluka_us.pdf` (WordPress media search 'inspekcijama') | Not a source of text; compared word by word with the register page: agrees except for the annulled provisions |
+| fbih | Zakon o inspekcijama u Federaciji BiH | 69/05 | Government register, `2005/zakoni/40bos-OK.htm` | Not ingested: repealed by 73/14 čl. 178 st. 1 (the Court's 'Osporeni akt' list also names a challenge to 69/05, not read) |
+| fbih | Zakon o tržišnoj inspekciji Federacije BiH | 2/95 | — | Not ingested: repealed by 73/14 čl. 178 st. 2 |
+
 ## Posavski kanton: health care laws (MH-159)
 
 Roadmap phase 5. Health care in the Županija is governed by the FBiH laws (Zakon o zdravstvenoj zaštiti 46/10 and the

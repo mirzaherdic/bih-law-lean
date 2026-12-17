@@ -902,6 +902,23 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   ('ne izvršavaju … ili ih pogrešno, ili nepravilno izvršavaju', 'ako bi odlaganje … moglo izazvati teže štetne posljedice',
   čl. 85) are quoted in `conditions` with the body that decides them. Further value keys: `inhabitants_min`,
   `reports_per_year_min`.
+- The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15, 19/17) uses these addressees where they fit: `inspector
+  (inspektor)`, `federal inspector (federalni inspektor)`, `cantonal inspector (kantonalni inspektor)`, `chief federal inspector
+  (glavni federalni inspektor)`, `chief inspector (glavni inspektor)`, `Federal Administration (Federalna uprava za inspekcijske
+  poslove)`, `director of the Federal Administration (direktor Federalne uprave)`, `head of inspection body (rukovodilac organa
+  nadležnog za obavljanje inspekcijskih poslova)`, `inspection body (inspekcijski organ)`, `federal inspection (federalna
+  inspekcija)`, `cantonal inspection body (kantonalni inspekcijski organ)`, `supervised person (subjekt nadzora)`, `government (Vlada
+  Federacije)`, `cantonal government (vlada kantona)`, `expert institution (stručna institucija)`, `prosecutor (tužilaštvo)`,
+  `court`, `police (policija)`, `legal person`, `responsible person (odgovorno lice u pravnom licu)`, `natural person (fizičko
+  lice)`, `registered natural person (fizičko lice registrirano kod nadležnog organa)`. Its paragraphs are printed '1)', '2)'
+  (čl. 92 and 99: '(1)'), so `st. P` is the P-th paragraph; a single paragraph is cited on the article (čl. 13, printed '1)'; čl.
+  44, printed '2)' after U-1/15 removed st. 1 and 3). Items printed '1)', '(1)' or 'a)' have the `tač.` form, except an item whose
+  label equals its paragraph's ('3)' in paragraph '3)', čl. 90 st. 3; also čl. 22 st. 1, 144 st. 2, 147 st. 1, 157 st. 1, 165 st.
+  1): `check_norms` finds the paragraph's own label first, so that item's norm sits on the paragraph (`.2`), the item named in
+  `action`, its quote copying the item. Lettered items under a numbered item (čl. 2 tač. 4 and 5, čl. 97 tač. 1 and 2) are further
+  norms on the numbered item. Items printed '1.' (čl. 23) or '-' (čl. 121 st. 2, čl. 133) have no `tač.` form. Penal provisions
+  (čl. 165–167): one norm per listed conduct with the paragraph's fine range. Further value keys: `days_per_year_max`,
+  `duration_days`, `experience_years_min`, `count_max`.
 - The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) uses these addressees: `Parliament of
   the FBiH`, `Government of the FBiH`, `ministry (Federal Ministry of Spatial Planning; Ministarstvo)`, `federal minister`,
   `cantonal ministry of spatial planning`, `canton`, `cantonal legislature (zakonodavno tijelo kantona)`, `cantonal assembly`,
