@@ -10,7 +10,7 @@ the reverse. They are not findings. Read each against `articles.jsonl` before yo
 
 ## Who proposes and who prescribes
 
-1. **Dental devices (group 5; BIH-0154).** Čl. 20 st. 2 says an 'овлашћени доктор медицине специјалиста
+1. **Dental devices (group 5; BIH-0154, rejected by MH-458 as settled by row 6050001, which weighed these rows).** Čl. 20 st. 2 says an 'овлашћени доктор медицине специјалиста
    одговарајуће гране медицине' prescribes dental devices. The List names these proposers:
    - 5.1.1 (complete acrylic dentures): 'Доктор стоматологије, Специјалиста протетике'. Its chosen-doctor column
      reads 'ДА (Доктор стоматологије)'. This is the only row where that column is filled in for a dentist.
@@ -25,6 +25,8 @@ the reverse. They are not findings. Read each against `articles.jsonl` before yo
    specialties of dentistry. So the List supports reading čl. 20 st. 2 as a slip for a specialist doctor of
    dentistry, as čl. 33 st. 1 tač. 2 and čl. 6 st. 2 ('доктора медицине или доктора стоматологије') suggest.
    Maxillofacial surgery (5.3.1, 5.4.1–5.4.2) and the konzilijum (5.3.2) do fit 'доктор медицине'.
+   MH-458 rejected BIH-0154 with this reading, as settled by lex specialis for row 6050001. Its explanation also weighs
+   the rows naming dental specialists. Nothing remains open here.
 2. **'Other' devices (group 7) and čl. 22 st. 2 (BIH-0155).** Čl. 22 st. 2 says the doctor in the family medicine
    team prescribes all 'other' devices, on a specialist's proposal. The List agrees for most of group 7: in 7.1, 7.2,
    7.4.1, 7.4.5–7.4.9, 7.5 and 7.6.1–7.6.7 only the column 'Изабр. др породичне мед./педијатар' is 'ДА'. That
