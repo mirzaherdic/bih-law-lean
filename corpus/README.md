@@ -564,6 +564,10 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `health inspector`). A list of contract terms the parties "utvrđuju" is an obligation of both parties, one norm per item;
   the definitions of čl. 21 and the general interest of čl. 108 are one `definition` per item. Value keys as MH-125, plus
   `count_per_year` (examinations a year paid by the Ministry) and `amount_km_min_<case>` (a minimum sum insured per case).
+  Its Правилник о здравственој заштити спортиста (47/21, MH-439) uses the same words, with `health worker (doctor; doktor
+  medicine – specijalista medicine sporta)` for the specialist who assesses and decides; the content of each kind of
+  examination is one `definition` per item ("(item 3) …"), a 'може да садржи' a `permission` of the Zavod, and passive
+  duties ('уписују се', 'доставља се') name the doctor and the Zavod with the condition that the text is passive.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
