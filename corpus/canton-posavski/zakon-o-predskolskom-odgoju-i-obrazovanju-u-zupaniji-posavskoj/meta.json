@@ -1,0 +1,50 @@
+{
+  "title": "Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 8/08, 10/16, 11/22, 6/26",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-17T08:18:21Z",
+  "consolidated": false,
+  "articles": 98,
+  "published": {
+    "issue": "8/08",
+    "date": "2008-12-04",
+    "source": "the issue's masthead ('Godina 13 Broj 8 Orašje, 04. prosinca 2008. godine')"
+  },
+  "source_files": {
+    "8/08": {
+      "folder": "2000-2009/2008",
+      "name": "Broj 8-08.doc",
+      "sha256": "3beb02eda7528c1c341206446966ffba2e39b729970c9e32eceb5b256a41c88d"
+    },
+    "10/16": {
+      "folder": "2010-2019/2016",
+      "name": "Narodne novine ŽP broj 10_.pdf",
+      "sha256": "744356a8cf78a408fff7fa29b145a91dc992bba92d4b3787dfd93d5f11355ca5"
+    },
+    "11/22": {
+      "folder": "2022",
+      "name": "Narodne novine ŽP br. 11_ .pdf",
+      "sha256": "b495ddb53de4165224bb4348eb4cc5d6a6fdc04f610db1ee1767855106f2dd98"
+    },
+    "6/26": {
+      "folder": "2026",
+      "name": "Narodne novine ŽP br. 6.pdf",
+      "sha256": "da502253e0e0d45465dd1db33b2cbc0c187770b05a8b848e838ecd0c583d2abc"
+    }
+  },
+  "notes": [
+    "The original act (Narodne novine Županije Posavske 8/08, 4 December 2008; adopted by the Assembly on 4. 12. 2008; in force on the eighth day after publication, čl. 97) with the amending laws 10/16, 11/22 and 6/26 applied by hand (MH-528). No consolidated text was found.",
+    "6/26 čl. 8 lists 'članci: … 26. (1) b)' for 'općinska služba'; čl. 26 st. 1 has no items, and the words are in st. 2 tač. b ('rješenje nadležne općinske službe'), where the edit is applied. Its replacements 'u odgovarajućem broju i padežu' are written in the case of the words replaced ('općinskoj službi' → 'Općinskoj/Gradskoj službi'). 6/26 čl. 16 replaces 'Upravni odbor' by 'Upravno vijeće' 'u odgovarajućem padežu' in the articles it lists, their titles in parentheses included (čl. 61 '(Upravni odbor)', čl. 62 to 64).",
+    "6/26 čl. 11 st. 2 prints the new čl. 28 st. 3 with its list labels out of step with the items ('a) temelj za razvoj rane pismenosti (jezično-komunikacijska kompetencija na materinskome' / 'b) jeziku)', and 'h) …' / 'i) (samoinicijativa i poduzetnička kompetencija)'): kept as printed, so the paragraph lists a) to l) for nine competences.",
+    "Source: the whole issues of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py (or a headless browser, which gives the same files) and identified by their folder, name and SHA-256 in source_files. No other official copy was found: the cantonal Ministry of Education's page on zupanijaposavska.ba links no regulations.",
+    "Text as extracted (scripts/corpus/zp_education.py): issue 8/08 is in the share only as a Word 97 file ('Broj 8-08.doc'), read with scripts/corpus/doc_text.py (doc_paragraphs): one line per paragraph of the document, the list labels 'a)', 'b)', … being Word's automatic numbering written out from the document's list tables, not characters of the text; paragraphs numbered '(1)' split as printed, a paragraph of the document that is neither numbered nor a list item joined to the paragraph above (čl. 28 st. 3, broken after 'imaju'); the enacting clause above the title and the signature block below the last article left out. Where the document numbers as list items lines that continue the item above (čl. 20 st. 2: 'a) elaborat … na koji je' / 'b) prethodnu suglasnost dalo nadležno općinsko vijeće,' and 'f) … za trajno obavljanje' / 'g) predškolskog odgoja …'), the labels are kept as the document numbers them.",
+    "Amending laws applied (scripts/corpus/amendments/canton-posavski-zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj.json, each edit naming the amending article it carries out; every word an edit inserts is checked against the amending law's text): 10/16 Zakon o dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj (adopted 16. 12. 2016, published 16. 12. 2016, in force 24. 12. 2016): čl. 1 (čl. 66 st. 4 and 5 new), čl. 2 (entry into force, the eighth day); 11/22 Zakon o izmjeni Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj (adopted 12. 7. 2022, published 13. 7. 2022, in force 21. 7. 2022): čl. 1 (čl. 67), čl. 2 (entry into force, the eighth day); 6/26 Zakon o izmjenama i dopunama Zakona o predškolskom odgoju i obrazovanju u Županiji Posavskoj (adopted 22. 4. 2026, published 16. 5. 2026, in force 17. 5. 2026): čl. 1-20 (čl. 1, 1a new, 2, 4, 5, 8, 10, 15, terms in čl. 16, 17, 20, 21, 23, 26, 44, 60, 76, 78, 90; čl. 21, 27, 28, 29, 32, 37, 39, 'Upravni odbor' in čl. 44, 48-50, 55, 57, 61-64, 66, 68-71; čl. 44, 48, 52, 62), čl. 21 (the Ministry to prepare a consolidated text within a year; not an amendment of the act's text), čl. 22 (entry into force, the day after publication).",
+    "Amendment check (2026-12-17, MH-528): the chronological registers of the acts published in Narodne novine Županije Posavske in the share for 2008, 2009, 2010, 2015 and 2018 to 2025 and, for the years without one (2011 to 2014, 2016, 2017, 2026), the text of every issue of Narodne novine of those years (1/26 to 14/26, the last in the share on 2026-12-17) were searched for 'predškolsk' and amending laws: they list the amending laws 10/16, 11/22 and 6/26 only, and no consolidated text (6/26 čl. 21 charges the Ministry with preparing one within a year; none was published by 14/26). Bylaws cite the act as '8/08' (4/11, 5/16) and '8/08 i 10/16' (7/17, 10/17). The Government's work programme for 2026 (2/26) listed the amending law as planned. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched; its judgment of 29. 1. 2026 printed in 4/26 (the term 'županija' in the canton's Zakon o poljoprivrednom zemljištu and in all acts of authorities in the Federation is not in conformity with the FBiH Constitution) changes no word of this act, whose text is kept as published.",
+    "Edits applied: 10/16 čl. 1: insert_paragraph čl. 66; 10/16 čl. 1: insert_paragraph čl. 66; 11/22 čl. 1: replace_article čl. 67; 6/26 čl. 1: replace čl. 1; 6/26 čl. 1: insert_article čl. 1a; 6/26 čl. 2: replace čl. 2; 6/26 čl. 3: replace_paragraph čl. 4; 6/26 čl. 4: replace_article čl. 5; 6/26 čl. 5: replace čl. 8; 6/26 čl. 6: insert_paragraph čl. 10; 6/26 čl. 7: replace čl. 15; 6/26 čl. 7: insert_paragraph čl. 15; 6/26 čl. 7: insert_paragraph čl. 15; 6/26 čl. 7: replace čl. 15; 6/26 čl. 8: replace čl. 16; 6/26 čl. 8: replace čl. 16; 6/26 čl. 8: replace čl. 16; 6/26 čl. 8: replace čl. 17; 6/26 čl. 8: replace čl. 17; 6/26 čl. 8: replace čl. 20; 6/26 čl. 8: replace čl. 20; 6/26 čl. 8: replace čl. 21; 6/26 čl. 8: replace čl. 21; 6/26 čl. 8: replace čl. 23; 6/26 čl. 8: replace čl. 23; 6/26 čl. 8: replace čl. 26; 6/26 čl. 8: replace čl. 44; 6/26 čl. 8: replace čl. 60; 6/26 čl. 8: replace čl. 76; 6/26 čl. 8: replace čl. 76; 6/26 čl. 8: replace čl. 78; 6/26 čl. 8: replace čl. 90; 6/26 čl. 9: replace čl. 21; 6/26 čl. 10: replace čl. 27; 6/26 čl. 11: replace čl. 28; 6/26 čl. 11: replace_paragraph čl. 28; 6/26 čl. 12: insert_paragraph čl. 29; 6/26 čl. 13: replace_paragraph čl. 32; 6/26 čl. 14: replace čl. 37; 6/26 čl. 15: replace čl. 39; 6/26 čl. 16: replace čl. 44; 6/26 čl. 16: replace čl. 48; 6/26 čl. 16: replace čl. 48; 6/26 čl. 16: replace čl. 48; 6/26 čl. 16: replace čl. 49; 6/26 čl. 16: replace čl. 50; 6/26 čl. 16: replace čl. 55; 6/26 čl. 16: replace čl. 55; 6/26 čl. 16: replace čl. 55; 6/26 čl. 16: replace čl. 57; 6/26 čl. 16: replace čl. 61; 6/26 čl. 16: replace čl. 61; 6/26 čl. 16: replace čl. 61; 6/26 čl. 16: replace čl. 62; 6/26 čl. 16: replace čl. 62; 6/26 čl. 16: replace čl. 62; 6/26 čl. 16: replace čl. 63; 6/26 čl. 16: replace čl. 63; 6/26 čl. 16: replace čl. 64; 6/26 čl. 16: replace čl. 66; 6/26 čl. 16: replace čl. 66; 6/26 čl. 16: replace čl. 68; 6/26 čl. 16: replace čl. 69; 6/26 čl. 16: replace čl. 70; 6/26 čl. 16: replace čl. 70; 6/26 čl. 16: replace čl. 71; 6/26 čl. 16: replace čl. 71; 6/26 čl. 16: replace čl. 71; 6/26 čl. 16: replace čl. 61; 6/26 čl. 16: replace čl. 62; 6/26 čl. 16: replace čl. 63; 6/26 čl. 16: replace čl. 64; 6/26 čl. 17: replace čl. 44; 6/26 čl. 17: replace čl. 44; 6/26 čl. 17: replace čl. 44; 6/26 čl. 18: replace čl. 48; 6/26 čl. 19: replace čl. 52; 6/26 čl. 19: replace čl. 52; 6/26 čl. 20: replace čl. 62; 6/26 čl. 20: replace čl. 62."
+  ]
+}

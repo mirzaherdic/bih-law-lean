@@ -1319,5 +1319,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonPosavskiPravilnikOUvjetimaRadaZdravstvenihDjelatnikaUJ.lint_00083",
   "found_in": "MH-522"
+ },
+ {
+  "id": "LINT-00084",
+  "category": "broken_internal_ref",
+  "act": "canton-posavski/zakon-o-obrazovanju-odraslih",
+  "article": "čl. 55",
+  "quote": "članka 22. stavak (2)",
+  "target": "čl. 22 st. 2",
+  "target_act": "canton-posavski/zakon-o-obrazovanju-odraslih",
+  "target_article": "čl. 22",
+  "target_paragraph": 2,
+  "evidence": "canton-posavski/zakon-o-obrazovanju-odraslih čl. 22 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOObrazovanjuOdraslih.lint_00084",
+  "found_in": "MH-528"
  }
 ]
