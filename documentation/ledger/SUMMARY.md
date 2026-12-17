@@ -21,7 +21,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | gap | 0 | 30 | 221 | 8 | 0 | 0 | 0 | 0 | 259 |
 | temporal_scope | 0 | 30 | 222 | 7 | 0 | 0 | 0 | 0 | 259 |
 | joint_compliance | 0 | 30 | 222 | 4 | 0 | 0 | 3 | 0 | 256 |
-| amendment_regression | 0 | 0 | 125 | 0 | 0 | 22 | 111 | 1 | 125 |
+| amendment_regression | 0 | 0 | 126 | 0 | 0 | 22 | 110 | 1 | 126 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -33,7 +33,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | constitutions | 0 | 24 | 66 | 0 | 0 | 6 | 4 | 0 | 90 |
 | education | 0 | 0 | 377 | 0 | 0 | 0 | 23 | 0 | 377 |
 | elections | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
-| health | 0 | 8 | 252 | 0 | 0 | 1 | 9 | 0 | 260 |
+| health | 0 | 8 | 253 | 0 | 0 | 1 | 8 | 0 | 261 |
 | internal-affairs | 0 | 0 | 1 | 27 | 0 | 0 | 2 | 0 | 28 |
 | labour | 2 | 24 | 127 | 0 | 0 | 4 | 7 | 16 | 153 |
 | other | 0 | 24 | 137 | 9 | 0 | 0 | 10 | 0 | 170 |
@@ -51,7 +51,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | canton-posavski | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-unsko-sanski | 0 | 0 | 133 | 18 | 0 | 0 | 9 | 0 | 151 |
-| fbih | 0 | 112 | 388 | 20 | 0 | 6 | 18 | 6 | 520 |
+| fbih | 0 | 112 | 389 | 20 | 0 | 6 | 17 | 6 | 521 |
 | rs | 0 | 32 | 908 | 24 | 0 | 4 | 50 | 12 | 964 |
 | state | 0 | 48 | 465 | 3 | 0 | 8 | 28 | 38 | 516 |
 

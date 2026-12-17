@@ -1,0 +1,262 @@
+[
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 1",
+  "article": "čl. 29",
+  "expect": "Usluge zdravstvene zaštite u ambulanti obiteljske",
+  "paragraphs": [
+   "Usluge zdravstvene zaštite u ambulanti porodične medicine pruža tim porodične medicine: jedan doktor medicine specijalista porodične medicine ili doktor medicine specijalista druge grane medicine sa završenom dodatnom edukacijom iz porodične medicine, jedna medicinska sestra/tehničar SSS sa završenom edukacijom iz porodične medicine (PAT) i 0,33 medicinska sestra/tehničar općeg smjera sa završenim prvim ciklusom VSS, a za poslove promocije zdravlja i prevencije bolesti."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 1",
+  "article": "čl. 29",
+  "field": "heading",
+  "old": "(Tim obiteljske medicine)",
+  "new": "(Tim porodične medicine)"
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 2",
+  "article": "čl. 32",
+  "expect": "Zdravstvenu zaštitu djece pruža",
+  "paragraphs": [
+   "(1) Zdravstvenu zaštitu djece pruža jedan doktor medicine specijalista pedijatrije; jedna medicinska sestra/tehničar sa završenim prvim ciklusom VSS ili VŠS VI stepen i jedna pedijatrijska/medicinska sestra–tehničar SSS.",
+   "(2) Stručni kadar iz stava (1) ovog člana ima, u pravilu, dodatnu edukaciju iz oblasti rane detekcije i intervencije u ranom rastu i razvoju, koja se dokazuje certifikatom izdanim u skladu sa Pravilnikom o dodatnoj edukaciji iz oblasti ranog rasta i razvoja djece (\"Službene novine Federacije BiH\", broj 53/25)."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 3",
+  "article": "čl. 33",
+  "expect": "(1) Centar za imunizaciju",
+  "paragraphs": [
+   "(1) Za djelatnost imunizacije, osigurava se sljedeća oprema: frižider, radni stol, stolice, stol za previjanje novorođenčadi, učila i edukativni materijal.",
+   "(2) U okviru djelatnosti imunizacije zdravstvenu zaštitu pruža tim: jedan doktor medicine specijalista pedijatar ili doktor medicine koji imaju kontinuiranu edukaciju iz oblasti imunizacije definiranu u skladu sa propisima o imunizaciji i jedna medicinska sestra/tehničar sa završenim prvim ciklusom VSS. Sastav tima se prilagođava obimu usluga u domu zdravlja, odnosno potrebama i broju osiguranika tog gravitacijskog područja.",
+   "(3) Ukoliko nije organiziran poseban centar za imunizaciju, ova djelatnost se može organizirati u drugoj službi doma zdravlja (porodična medicina, HES ili druge organizacijske jedinice)."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 3",
+  "article": "čl. 33",
+  "field": "heading",
+  "old": "(Centar za imunizaciju)",
+  "new": "(Djelatnost imunizacije)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/26 čl. 4",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "expect": "(2) U Centru za rani rast i razvoj usluge pruža",
+  "text": "(2) U Centru za rani rast i razvoj usluge pruža multidisciplinarni tim koji čine: medicinska sestra/tehničar sa završenim prvim ciklusom visokog obrazovanja ili viša medicinska sestra, diplomirani psiholog ili magistar psihologije i logoped sa završenim prvim ciklusom visokog obrazovanja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/26 čl. 4",
+  "article": "čl. 34",
+  "paragraph": 3,
+  "expect": "(3) Svi članovi tima",
+  "text": "(3) Svi članovi tima iz stava (2) ovog člana, u pravilu, imaju dodatnu edukaciju iz oblasti rane detekcije i intervencije u ranom rastu i razvoju, a koja se dokazuje certifikatom izdatim u skladu sa Pravilnikom o dodatnoj edukaciji iz oblasti ranog rasta i razvoja djece."
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 5",
+  "article": "čl. 40",
+  "expect": "Djelatnost higijensko-epidemiološke zaštite pruža",
+  "paragraphs": [
+   "(1) Djelatnost higijensko-epidemiološke zaštite pruža najmanje: jedan sanitarni inžinjer ili medicinska sestra/tehničar sa završenim prvim ciklusom visokog obrazovanja i medicinska sestra/tehničar SSS.",
+   "(2) Doktor medicine specijalista epidemiolog ili specijalista higijene i medicinske ekologije, ili specijalista socijalne medicine, organizacije i ekonomike zdravstva angažira se u skladu sa Naredbom o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Federaciji Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 6",
+  "article": "čl. 44",
+  "expect": "Zdravstvenu zaštitu reproduktivnog zdravlja žena",
+  "paragraphs": [
+   "Zdravstvenu zaštitu reproduktivnog zdravlja žena pruža jedan doktor medicine specijalista ginekologije i akušerstva i jedna ginekološko-akušerska sestra/tehničar ili medicinska sestra/tehničar SSS."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 7",
+  "article": "čl. 59",
+  "expect": "Usluge laboratorijske dijagnostike pruža",
+  "paragraphs": [
+   "Usluge laboratorijske dijagnostike pruža radni tim u sljedećem sastavu:\na) jedan specijalista medicinske biohemije i laboratorijske dijagnostike (doktor medicine ili magistar farmacije ili inžinjer medicinske biohemije), ili inžinjer medicinsko-laboratorijske dijagnostike drugi ciklus VSS studija ili inžinjer medicinske biohemije drugi ciklus VSS studija,\nb) jedan inžinjer medicinsko-laboratorijske dijagnostike prvi ciklus VSS studija ili viši laboratorijski tehničar i\nc) jedna medicinska sestra/tehničar - laborant SSS."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 8",
+  "article": "čl. 66",
+  "expect": "(1) U ordinaciji za palijativnu njegu",
+  "paragraphs": [
+   "(1) Patronažnu djelatnost, odnosno zdravstvenu njegu u zajednici, koja obuhvata zdravstvenu njegu u kući i palijativnu njegu, pruža radni tim u sljedećem sastavu:\na) jedna medicinska sestra/tehničar za završenim prvim ciklusom VSS sa dodatnom edukacijom iz zdravstvene njege u zajednici i\nb) jedna medicinska sestra/tehničar za završenim prvim ciklusom VSS sa dodatnom edukacijom iz palijativne njege.",
+   "(2) Prema potrebi, terapiju boli pružaju: jedan liječnik specijalista anesteziologije i reanimatologije ili liječnik odgovarajuće specijalnosti sa završenom edukacijom iz terapije boli i jedna medicinska sestra/tehničar.",
+   "(3) U pružanju usluga palijativne njege sudjeluju i psiholog i/ili socijalni radnik s posebnim obrazovanjem za pristup umirućem pacijentu, te fizioterapeut sa završenim prvim stepenom visokog obrazovanja ili viši fizioterapeut."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 8",
+  "article": "čl. 66",
+  "field": "heading",
+  "old": "(Stručni kadar za palijativnu njegu)",
+  "new": "(Stručni kadar za patronažnu djelatnost/zdravstvenu njegu u zajednici)"
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 9",
+  "article": "čl. 76",
+  "field": "section",
+  "old": "r) Centar za psihofizičke i govorne poteškoće djece i adolescenata u dobi 6-18 godina",
+  "new": "r) Unapređenje mentalnog zdravlja djece i omladine"
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 9",
+  "article": "čl. 76",
+  "field": "heading",
+  "old": "(Centar za psihofizičke i govorne poteškoće djece i adolescenata u dobi 6-18 godina)",
+  "new": "(Unapređenje mentalnog zdravlja djece i omladine)"
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 9",
+  "article": "čl. 76",
+  "expect": "(1) Ukoliko dom zdravlja ima organiziran centar za psihofizičke",
+  "paragraphs": [
+   "(1) Ukoliko dom zdravlja ima organiziran centar za unapređenje mentalnog zdravlja djece i omladine u dobi 6-19 godina dužan je osigurati i posebne prostorije za rad prema sastavu tima i obimu posla, s odgovarajućom opremom,a ovisno od vrste i broja usluga koje sepružaju stanovništvu gravitacijskog područja.",
+   "(2) Tim za pružanje usluga u centru iz stava (1) ovog člana čine:\na) jedan specijalista dječije i adolescentne psihijatrije ili specijalista psihijatar sa posebnom edukacijom iz dječije i adolescentne psihijatrije,\nb) jedan diplomirani psiholog ili magistar psihologije sa posebnom edukacijom iz dječije i adolescentne psihijatrije,\nc) jedan diplomirani psiholog ili magistar psihologije sa edukacijom iz psihoterapije dječije i adolescentne psihijatrije,\nd) jedna medicinska sestra/tehničar VSS sa dodatnom edukacijom iz okupacione terapije u mentalnom zdravlju."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "1/26 čl. 10",
+  "after": "čl. 76",
+  "article": {
+   "article": "čl. 76a",
+   "section": "s) Centar za promociju zdravlja i prevenciju bolesti",
+   "heading": "(Centar za promociju zdravlja i prevenciju bolesti)",
+   "paragraphs": [
+    "(1) Centar za promociju zdravlja i prevenciju bolesti obavlja sljedeće poslove:\na) sudjelovanje u izradi programa promocije zdravlja i prevencije bolesti u saradnji sa nadležnim kantonalnim zavodom za javno zdravstvo;\nb) provođenje programa iz tačke a) ovog stava;\nc) izrada i provođenje specifičnih programa promocije zdravlja i prevencije bolesti shodno zdravstvenom profilu lokalne zajednice;\nd) koordiniranje službama doma zdravlja u pogledu pripreme i provođenja programa iz tač. a) i c) ovog stava;\ne) prikupljanje i obrada podataka, i to:\n- o provođenju programa promocije zdravlja i prevencije bolesti,\n- o provođenju usluga koje se odnose na promotivni i preventivni rad službi doma zdravlja,\n- o primjeni standardiziranog protokola za procjenu rizika, ranog otkrivanja i upravljanja hroničnim masovnim nezaraznim bolestima u lokalnoj zajednici,\n- statističkih podataka na nivou lokalne zajednice, i\n- drugih podataka od značaja za rad Centra.\nf) saradnja sa nadležnim centrom za socijalni rad i drugim institucijama, ustanovama i službama u zajednici;\ng) provođenje aktivnosti zdravstvenog odgoja;\nh) stručno savjetovanje kod određenih slučajeva bolesti, stanja i povreda (pojedinačno i grupno);\ni) promocija Centra i njegovih aktivnosti u lokalnoj zajednici putem saradnje sa medijima;\nj) sudjelovanje u javnozdravstvenim kampanjama na području lokalne zajednice\nk) izrada godišnjeg izvještaja o radu (najkasnije do 30.03. tekuće godine za prethodnu godinu) i\nl) drugi poslovi od značaja za promociju zdravlja i prevenciju bolesti.",
+    "(2) Prostor Centra za promociju zdravlja i prevenciju bolesti sastoji se najmanje od sljedećih prostorija:\na) jedna ordinacija/savjetovalište,\nb) jedna administrativna jedinica (za pripremu programa, koordiniranje radnih zadataka, obradu podataka i izradu izvještaja),\nc) jedna sala/prostor za savjetodavni rad, odnosno zdravstvenu edukaciju;\nd) sanitarni čvor za pacijente i osoblje.",
+    "(3) Izuzetno od stava (2) ovog člana, prostori pod c) i d) mogu biti i zajednički prostori doma zdravlja, s pravom korištenja i za Centar.",
+    "(4) U Centru za promociju zdravlja i prevenciju bolesti osigurava se sljedeća oprema: radni sto i stolice, računari, štampač, ormari za dokumentaciju i pribor sa zaštitnom bravom, ormar za garderobu, TV, flipchart tabla, stojeća zidna vješalica, kanta za otpatke, dodatna oprema potrebna za promotivno-preventivni rad specifična za pojedine populacione grupe (npr. djeca, mladi, trudnice, osobe s invaliditetom i sl.) i dr.",
+    "(5) Tim za pružanje usluga Centra za promociju zdravlja i prevenciju bolesti čine: dvije medicinske sestre/tehničari sa završenim prvim ciklusom visokog obrazovanja općeg smjera ili više medicinske sestre-tehničari.",
+    "(6) Pored članova tima iz stava (5) ovog člana, za rad u Centru mogu biti angažirani i drugi zdravstveni radnici odgovarajućeg profila i zdravstveni saradnici u okviru registrirane djelatnosti zdravstvene ustanove.",
+    "(7) Sastav tima Centra za svaku lokalnu zajednicu se utvrđuje prema broju stanovnika, a na način propisan Naredbom o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Federaciji Bosne i Hercegovine.",
+    "(8) Centar za promociju zdravlja i prevenciju bolesti, putem doma zdravlja, dostavlja svoj godišnji izvještaj o radu iz tačke k) stava (1) ovog člana, uključujući prijedlog mjera i aktivnosti, a u svrhu uvida u rad Centra i stanje zdravlja stanovništva lokalne zajednice:\n- osnivaču doma zdravlja,\n- zdravstvenom savjetu lokalne zajednice,\n- zavodu za javno zdravstvo kantona i\n- zavodu zdravstvenog osiguranja kantona."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "1/26 čl. 11 st. (1)",
+  "article": "čl. 89",
+  "paragraph": 7,
+  "expect": "(7) Specijalistička ordinacija u kojoj se obavljaju minimalni"
+ },
+ {
+  "op": "replace",
+  "by": "1/26 čl. 11 st. (2)",
+  "article": "čl. 89",
+  "paragraph": 7,
+  "old": "(8) Uvjeti prostora",
+  "new": "(7) Uvjeti prostora",
+  "inserts": [],
+  "renumber": {
+   "clause": "Dosadašnji stav (8) postaje stav (7).",
+   "article": "čl. 89",
+   "unit": "paragraph",
+   "from": [
+    8
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "1/26 čl. 12",
+  "after": "čl. 118",
+  "article": {
+   "article": "čl. 118a",
+   "heading": "(Ordinacija za minimalne invazivne i nehirurške zahvate primjene hijaluronskih punila i botulinom toksina tipa A)",
+   "paragraphs": [
+    "(1) Ordinacija za minimalne invazivne i nehirurške zahvate primjene hijaluronskih punila i botulinom toksina tipa A osigurava osnovnu opremu propisanu ovim pravilnikom za liječničku ili stomatološku ordinaciju.",
+    "(2) Zdravstvena ustanova je dužna da osigura da se zahvati iz stava (1) ovog člana obavljaju odgovarajućom vrstom i količinom lijekova i medicinskih sredstava, u ovisnosti od vrste i metode postupka, za koje ima dokaz da su registrirani od strane nadležne Agencije za lijekove i medicinska sredstva Bosne i Hercegovine.",
+    "(3) Ordinacija u kojoj se obavljaju minimalni invazivni i nehirurški zahvati primjene hijaluronskih punila i botulinom toksina tipa A mora imati najmanje:\na) doktora medicine specijalistu plastične, estetske i rekonstruktivne hirurgije ili maksilofacijalne hirurgije ili oftalmologije ili dermatovenerologije ili subspecijalizaciju plastične hirurgije koji su kompetencije za navedene zahvate stekli u okviru specijalističkog ili subspecijalisitčkog usavršavanja ili\nb) doktora medicine ili doktora stomatologije sa završenom dodatnom edukacijom koja osigurava kompetencije za navedene zahvate.",
+    "(4) Dodatna edukacija iz oblasti minimalnih invazivnih i nehirurških zahvata primjene hijaluronskih punila i botulinom toksina tipa A za zdravstvene radnike iz tačke b) stava (3) ovog člana obavlja se po certificiranim programima od strane nadležnih liječničkih i stomatoloških komora ili nadležnih ministarstava zdravstva ili medicinskih/stomatoloških fakulteta u skladu sa stručnim pravilima u ovoj oblasti.\nPriznavanje kompetencija stečenih putem edukacija završenih u inostranstvu, prije stupanja na snagu ovog pravilnika, doktoru medicine, odnosno doktoru stomatologije vrše nadležne liječničke i stomatološke komore, koje su dužne donijeti interni akt o tome na osnovu stručnih pravila u ovoj oblasti i na način da edukacija zadovoljava minimalni uvjet od 120 sati trajanja.",
+    "(5) Zdravstvena ustanova u kojoj se obavljaju zahvati iz tačke (1) ovog člana mora da ima prostoriju za intervencije, koja se stavlja na raspolaganje i ovoj ordinaciji, u slučaju potrebe."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/26 čl. 13",
+  "article": "čl. 155",
+  "after": 2,
+  "text": "(3) Ukoliko opća bolnica pruža minimalne invazivne i nehirurške zahvate primjene hijaluronskih punila i botulinom toksina tipa A, mora da ispunjava uvjete propisane članom 118a. ovog pravilnika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/26 čl. 14",
+  "article": "čl. 157",
+  "after": 2,
+  "text": "(3) Ukoliko specijalna bolnica pruža minimalne invazivne i nehirurške zahvate primjene hijaluronskih punila i botulinom toksina tipa A, mora da ispunjava uvjete propisane članom 118a. ovog pravilnika."
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 15",
+  "article": "čl. 217",
+  "expect": "(1) Na temelju podnijetog",
+  "paragraphs": [
+   "(1) Na osnovu podnesenog dokumentiranog zahtjeva, a po provedenom postupku utvrđenom čl. 215. i 216. ovoga pravilnika, shodno svojim nadležnostima, kantonalni ministar zdravstva ili federalni ministar zdravstva donose rješenje o ispunjavanju uvjeta prostora, opreme i kadra za obavljanje zdravstvene djelatnosti ili rješenje kojim se odbija zahtjev.",
+   "(2) Protiv rješenja kantonalnog ministra zdravstva iz stava (1) ovoga člana može se podnijeti žalba Federalnom ministarstvu zdravstva u roku od 15 dana od dana prijema rješenja, a saglasno članu 224. stav (4) Zakona o upravnom postupku (\"Službene novine Federacije BiH\", br. 2/98, 48/99 i 61/22).",
+   "(3) Rješenje federalnog ministra zdravstva doneseno u smislu stava (1) ovoga člana je konačno u upravnom postupku i protiv istog se može pokrenuti upravni spor saglasno propisima o upravnim sporovima."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "1/26 čl. 16",
+  "article": "čl. 218",
+  "expect": "(1) Ako tijekom obavljanja",
+  "paragraphs": [
+   "(1) Ako tokom obavljanja odobrene zdravstve djelatnosti, nastanu promjene u vezi ispunjavanja uvjeta na osnovu kojih je izdato rješenje o ispunjavanju uvjeta prostora, opreme i kadra za obavljanje zdravstvene djelatnosti, zdravstvena ustanova obavezna je o navedenim promjenama izvijestiti nadležno ministarstvo, i to u roku od 90 dana od dana nastupanja promjene.",
+   "(2) U slučaju iz stava (1) ovoga člana, zdravstvenoj ustanovi koja više ne ispunjava uvjete prostora, opreme i kadra utvrđene ovim pravilnikom, shodno svojim nadležnostima, kantonalni ministar zdravstva ili federalni ministar zdravstva, rješenjem ukida obavljanje zdravstvene djelatnosti.",
+   "(3) Protiv rješenja kantonalnog ministra zdravstva iz stava (2) ovoga člana može se podnijeti žalba Federalnom ministarstvu zdravstva u roku od 15 dana od dana prijema rješenja, a saglasno članu 224. stav (4) Zakona o upravnom postupku (\"Službene novine Federacije BiH\", br. 2/98, 48/99 i 61/22).",
+   "(4) Rješenje federalnog ministra zdravstva doneseno u smislu stava (2) ovoga člana je konačno u upravnom postupku i protiv istoga se može pokrenuti upravni spor saglasno propisima o upravnim sporovima."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "1/26 čl. 17",
+  "after": "čl. 218",
+  "article": {
+   "article": "čl. 218a",
+   "heading": "(Druge specjalističke i subspecijalističke ordinacije, kao i laboratorij za pojedinu specifičnu laboratorijsku dijagnostiku)",
+   "paragraphs": [
+    "(1) Pored navedenih specijalističkih ordinacija, kao i dijagnostičkih laboratorija predviđenih ovim pravilnikom, mogu se organizirati i druge specijalističke i subspecijalističke ordinacije, kao i laboratorij za pojedinu specifičnu laboratorijsku dijagnostiku za koje će nadležno ministarstvo zdravstva pojedinačno cijeniti opravdanost podnesenog zahtjeva.",
+    "(2) U slučaju iz stava (1) ovog člana, ako ministarstvo pozitivno ocijeni pojedinačni zahtjev, a na osnovu procjene uvjeta prostora i medicinsko-tehničke opreme saglasno savremenim dostignućima u konkretnoj oblasti, Ministarstvo će, putem procjene stručne komisije iz člana 216. ovog pravilnika, odobriti obavljanje predmetne djelatnosti za koju se podnosi zahtjev."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "1/26 čl. 18",
+  "after": "čl. 220",
+  "article": {
+   "article": "čl. 220a",
+   "heading": "(Ugovaranje zdravstvene zaštite)",
+   "paragraphs": [
+    "Ugovaranje zdravstvene zaštite vrši se u skladu sa standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja i isti se promatraju odvojeno od uvjeta za osnivanje i obavljanje zdravstvenih djelatnosti u zdravstvenim ustanovama, a koji predstavljaju minimum uvjeta koje mora ispunjavati zdravstvena ustanova."
+   ]
+  }
+ }
+]

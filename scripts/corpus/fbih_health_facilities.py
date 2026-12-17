@@ -9,7 +9,12 @@ The issue MH-495 asked for the rulebook of 26/12 with its amendments (23/13, 90/
 Zakon o uvjetima za rad Kantonalne bolnice 12/17 čl. 6 cites it); the act lists of Službene novine FBiH show two
 further amendments (58/18, 89/18) and a new rulebook of the same title in 5/20 (22. 1. 2020), whose čl. 221 repeals
 26/12 with all eight acts. The act in force is 5/20 as amended by the Pravilnik o izmjenama i dopunama in 1/26
-(9. 1. 2026), whose text was not found: it is not applied (meta.json notes and validity say so).
+(9. 1. 2026), whose text MH-495 did not find. MH-516 found its Bosnian text on the site of the Komora doktora
+stomatologije FBiH (a typed copy with the gazette number, the Ministry's number and the minister's signature, not
+the gazette pages; no other copy was found) and applies it with amend.py (edit list
+scripts/corpus/amendments/fbih-<slug>.json): every text an edit puts in must occur in that copy, and the copy's
+SHA-256 is checked, so a changed upload stops the run. The articles 1/26 writes are in Bosnian, the rest in Croatian
+(meta.json notes).
 
 Source: uip-zzh.com (Uprava za inspekcijske poslove Županije Zapadnohercegovačke, the cantonal inspection
 administration, 'Legislativa → Inspektorat zdravstva i veterinarstva'), which posts the gazette pages 73-102 of
@@ -28,28 +33,59 @@ fetch_act.py's splitter is used in-process after these corrections, all written 
     text layer joins the two ('(Sanitarni čvor) Sanitarni čvor …'): the title is split off (SPLIT_TITLE), as it
     is on its own line in the articles whose paragraphs are numbered.
 
---offline re-splits the original already downloaded to raw/.
+--offline re-splits the originals already downloaded to raw/.
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
+import unicodedata
 import sys
 import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import amend  # noqa: E402
 import fetch_act  # noqa: E402
+import pdf_text  # noqa: E402
 
 ROOT = HERE.parent.parent
 SLUG = "pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama"
 FOLDER = ROOT / "corpus" / "fbih" / SLUG
 TITLE = ("Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti "
          "u zdravstvenim ustanovama")
-GAZETTE = "Službene novine Federacije BiH 5/20"
+GAZETTE = "Službene novine Federacije BiH 5/20, 1/26"
 URL = "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf"
 RAW = "5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf"
+# The amending act 1/26 (MH-516): the Bosnian text posted by the Komora doktora stomatologije FBiH with its notice of
+# 12. 1. 2026 ('Novine u važećim pravilnicima u oblasti stomatologije'), a smallpdf export of a typed copy.
+AMENDMENT = {
+    "act": "1/26",
+    "title": "Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za osnivanje i "
+             "obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+    "number": "02-02-7225-2/25",
+    "url": "https://stomatoloskakomora.ba/wp-content/uploads/2026/01/PRAVILNIK-ustanove-izmjena-2026.pdf",
+    "raw": "1-26-stomatoloskakomora.pdf",
+    "sha256": "1ad52d0ddaf5172ae3f1e3fa008fb2426d5c61f3c1320d06d1d6596cafb0cc7d",
+}
+EDITS = HERE / "amendments" / f"fbih-{SLUG}.json"
+# The final articles of 1/26 (its own provisions, not written into 5/20), for amending_acts.jsonl: each must occur
+# in the copy; validity.py reads the dates' words in them.
+AMENDING_ARTICLES = [
+    ("čl. 20", ["Izuzetno od člana 21. ovog pravilnika, u pogledu početka primjene ovog pravilnika:\n"
+                "a) za ordinacije koje obavljaju minimalne invazivne i nehirurške zahvate primjenom hijaluronskih "
+                "punila i botulinom toksina tipa A, primjena pravilnika počinje stupanjem istog na snagu;\n"
+                "b) za slučaj da dom zdravlja ispuni uvjete u pogledu organizacije centra za promociju zdravlja i "
+                "prevenciju bolesti i uvjete u pogledu timova porodične medicine u skladu s odredbama ovog "
+                "pravilnika, primjena pravilnika može započeti i tokom 2026. godine i\n"
+                "c) za uvjet koji se odnosi na završenu dodatnu edukaciju iz okupacione terapije za medicinsku "
+                "sestru/tehničara VSS, kao člana tima centra za unapređenje mentalnog zdravlja djece i omladine iz "
+                "člana 76. Pravilnika, primjena pravilnika počinje 01.07.2027. godine."]),
+    ("čl. 21", ["Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije "
+                "BiH\", a počet će se primjenjivati 01.01.2027. godine."]),
+]
 START = ("Na temelju članka 55. stavak (4) Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", "
          "br. 46/10 i 75/13), federalni ministar zdravstva donosi")
 # "(Title) Text …" on the line after an article heading: the title of an article without numbered paragraphs.
@@ -112,18 +148,37 @@ NOTES = [
     "the one the USK Zakon o uvjetima za rad Kantonalne bolnice (12/17, čl. 6) cites; its 26/12 gazette pages (all "
     "three versions, pp. 37-104) are on the Federal Ministry of Health's page of the Zakon o zdravstvenoj zaštiti "
     "(fmoh.gov.ba/uploads/files/Pravilnik_uvjetima_za_zdravstvene_ustanove.pdf), not ingested.",
-    "**The Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za osnivanje i "
-    "obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama, Službene novine Federacije BiH 1/26 (9. 1. 2026), is "
-    "not applied: its text was not found on a free official site**, so the articles it changes are not known and this "
-    "text is the 5/20 text as published, not the text in force. The act list of 1/26 names it (after the Naredba o "
-    "izmjenama i dopunama Naredbe o standardima i normativima, before a judgment of the Constitutional Court of the "
-    "Federation); searched on 2026-12-17: sluzbenilist.ba (act texts and issue PDFs need a subscription), fmoh.gov.ba "
-    "(the law's page, the list of regulations of 20. 7. 2023, the Wayback Machine's 2025-2026 captures of the site), "
-    "uip-zzh.com (its legislation page, uploads of November 2025 and later), dztuzla.ba (media library; its scan of the "
-    "Naredba 1/26 holds gazette pp. 106-133 only, MH-411) and web searches.",
-    "Amendments: the act lists of Službene novine FBiH 2020-2026 (to 97/26; gazette_toc.py --match \"BLIZIM UVJETIMA "
+    "**Amended by the Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za "
+    "osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama, Službene novine Federacije BiH 1/26** "
+    "(9. 1. 2026; broj 02-02-7225-2/25 of 6. 1. 2026, Minister Dr. Nediljko Rimac), applied by amend.py (MH-516; edits "
+    "in scripts/corpus/amendments/fbih-" + SLUG + ".json). It replaces čl. 29, 32, 33, 40, 44, 59, 66, 76 (with the "
+    "sub-title 'r)' above it), 217 and 218 and čl. 34 st. (2) and (3), deletes čl. 89 st. (7) (the old st. (8) becomes "
+    "st. (7)), inserts čl. 76a (with the sub-title 's) Centar za promociju zdravlja i prevenciju bolesti'), 118a, 218a "
+    "and 220a, and adds st. (3) to čl. 155 and 157. Its čl. 19 (health institutions align their work within 12 months "
+    "of its entry into force), čl. 20 (exceptions to its day of application) and čl. 21 (in force on the eighth day "
+    "after publication, applied from 1. 1. 2027) are its own provisions, not written into this act: čl. 20 and 21 are "
+    "in amending_acts.jsonl, and validity gives the dates of the provisions it wrote.",
+    "Text of 1/26: only its **Bosnian** text was found, posted by the Komora doktora stomatologije Federacije BiH (the "
+    "dental chamber, a professional body under the Zakon o stomatološkoj djelatnosti) with its notice of 12. 1. 2026 "
+    "(" + AMENDMENT["url"] + ", read 2026-12-17): a typed copy exported with smallpdf (text layer), headed 'Službene "
+    "novine Federacije BiH, broj 1/26', with the Ministry's number, date and the minister's signature ('s. r.'), not "
+    "the gazette pages. No gazette page and no Croatian or Serbian text of 1/26 was found (corpus/SOURCES.md, MH-516), "
+    "so **the provisions 1/26 writes are in Bosnian and the rest of the act in Croatian**: each replaced article, "
+    "paragraph or title is wholly Bosnian (e.g. čl. 29 '(Tim porodične medicine)'), and no paragraph mixes the two. "
+    "Moving the whole act to its Bosnian text needs the Bosnian text of 5/20, which the Ministry of Health of Sarajevo "
+    "Canton posts only as a 30-page scan with no text layer (mz.ks.gov.ba, node 7664, "
+    "'pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf'; follow-up issue). The chamber's notice "
+    "says the two rulebooks were published on 6. 1. 2026 and enter into force on the day of publication; the act lists "
+    "date 1/26 9. 1. 2026, and the copy's čl. 21 says the eighth day after publication: the copy's words are used.",
+    "Printed as in the copy of 1/26 (kept): 'mijenjanju se i glase' (čl. 9, the instruction, not written in), "
+    "'zdravstve djelatnosti' (čl. 218 st. (1), as 5/20 printed it), 'sepružaju' and 'opremom,a' (čl. 76 st. (1)), "
+    "'za završenim prvim ciklusom' (čl. 66 st. (1)), 'subspecijalisitčkog' (čl. 118a st. (3)), 'iz tačke (1) ovog člana' for the paragraph (čl. 118a st. (5)), 'specjalističke' (čl. 218a "
+    "title). Two line breaks inside a sentence are joined ('čl.' / '215. i 216.', čl. 217 st. (1); 'sestra/tehničar' / "
+    "'SSS.', čl. 44); čl. 118a st. (4) has an unnumbered second paragraph ('Priznavanje kompetencija …'), kept in st. (4) "
+    "after a line break; the copy's quotation marks around the new text are left out.",
+    "Amendments: the act lists of Službene novine FBiH 2020-2026 (to 98/26, 2026 read again in MH-516; gazette_toc.py --match \"BLIZIM UVJETIMA "
     "PROSTORA\" and \"PROSTORA, OPREME I KADRA\"; issues 2022/004, 005 not conclusive) list one act amending 5/20, the "
-    "Pravilnik o izmjenama i dopunama in 1/26 (not applied, above). The Federal Ministry of Health's list of regulations "
+    "Pravilnik o izmjenama i dopunama in 1/26 (applied, above). The Federal Ministry of Health's list of regulations "
     "(updated 20. 7. 2023) cites the rulebook as 5/20.",
     "Printed as in the gazette: the heading of čl. 87 is 'Član 87.' (Bosnian) in the Croatian text.",
     "Article titles: each article has a title in parentheses. Where the article's paragraphs are numbered the title is "
@@ -132,6 +187,12 @@ NOTES = [
     "articles.",
 ]
 
+PUBLISHED_1_26 = {"issue": "1/26", "date": "2026-01-09",
+                  "source": "act list of Službene novine FBiH 1/26 on sluzbenilist.ba (gazette_toc.py, read 2026-12-17, "
+                            "MH-495, again in MH-516)"}
+IN_FORCE_1_26 = {"date": "2026-01-17", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 21",
+                 "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama "
+                          "Federacije BiH\""}
 ENTRY = "Ovaj pravilnik stupa na snagu osmog dana od dana objave u \"Službenim novinama Federacije BiH\"."
 VALIDITY = {
     "in_force": {"date": "2020-01-30", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 222",
@@ -141,11 +202,44 @@ VALIDITY = {
                      "note": "the act names no other day of application: applied from its entry into force"},
     "ends": {"unrepealed": "the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match "
                            "'BLIZIM UVJETIMA PROSTORA' --match 'PROSTORA, OPREME I KADRA', read 2026-12-17, MH-495; "
-                           "issues 2022/004, 005 not conclusive) list the rulebook (5/20), the Pravilnik o izmjenama i "
-                           "dopunama in 1/26 and no act repealing it."},
-    "note": "The Pravilnik o izmjenama i dopunama, Službene novine FBiH 1/26 (9. 1. 2026), changes provisions not known "
-            "here (its text was not found, MH-495): their own dates are not recorded.",
-    "issue": "MH-495",
+                           "issues 2022/004, 005 not conclusive; 2026 read again to 98/26 in MH-516) list the rulebook "
+                           "(5/20), the Pravilnik o izmjenama i dopunama in 1/26 and no act repealing it."},
+    "provisions": [
+        {"provisions": ["čl. 29", "čl. 32", "čl. 33", "čl. 34 st. 2", "čl. 34 st. 3", "čl. 40", "čl. 44", "čl. 59",
+                        "čl. 66", "čl. 76 st. 1", "čl. 76 st. 2 tač. a", "čl. 76 st. 2 tač. b", "čl. 76 st. 2 tač. c",
+                        "čl. 76a", "čl. 217", "čl. 218", "čl. 218a", "čl. 220a"],
+         "by": "1/26", "published": PUBLISHED_1_26, "in_force": IN_FORCE_1_26,
+         "applies_from": {"date": "2027-01-01", "evidence": "text", "article": "čl. 21",
+                          "words": "a počet će se primjenjivati 01.01.2027. godine"},
+         "note": "1/26 čl. 1-3, 5-8, 15, 16 replace čl. 29, 32, 33, 40, 44, 59, 66, 217, 218; čl. 4 replaces čl. 34 st. "
+                 "(2) and (3); čl. 9 replaces čl. 76 (and its sub-title); čl. 10, 17, 18 insert čl. 76a, 218a, 220a. "
+                 "čl. 20 b): where a dom zdravlja meets the conditions for the centre for health promotion (čl. 76a) and "
+                 "for family medicine teams (čl. 29), application 'može započeti i tokom 2026. godine', a day the act "
+                 "does not fix: recorded with the general day, 1. 1. 2027. 1/26 čl. 11 deletes čl. 89 st. (7); the old "
+                 "st. (8) became st. (7): renumbering is the only change to it, and it keeps the act's dates."},
+        {"provisions": ["čl. 118a", "čl. 155 st. 3", "čl. 157 st. 3"],
+         "by": "1/26", "published": PUBLISHED_1_26, "in_force": IN_FORCE_1_26,
+         "applies_from": {"date": "2026-01-17", "evidence": "reckoned", "rule": "from_in_force", "article": "čl. 20",
+                          "words": "a) za ordinacije koje obavljaju minimalne invazivne i nehirurške zahvate primjenom "
+                                   "hijaluronskih punila i botulinom toksina tipa A, primjena pravilnika počinje "
+                                   "stupanjem istog na snagu;"},
+         "note": "1/26 čl. 12 inserts čl. 118a (the surgery for minimally invasive procedures with hyaluronic fillers "
+                 "and botulinum toxin type A); čl. 13 and 14 add čl. 155 st. (3) and čl. 157 st. (3), which require a "
+                 "general or special hospital offering those procedures to meet čl. 118a: read as provisions 'for "
+                 "ordinacije koje obavljaju' them, applied from entry into force under čl. 20 a)."},
+        {"provisions": ["čl. 76 st. 2 tač. d"],
+         "by": "1/26", "published": PUBLISHED_1_26, "in_force": IN_FORCE_1_26,
+         "applies_from": {"date": "2027-07-01", "evidence": "text", "article": "čl. 20",
+                          "words": "primjena pravilnika počinje 01.07.2027. godine"},
+         "note": "1/26 čl. 9 writes čl. 76 st. (2) tač. d) (a nurse with the first cycle of higher education and "
+                 "additional training in occupational therapy in mental health); under čl. 20 c) the condition of "
+                 "that training applies from 1. 7. 2027; the rest of the item with the general day of 1/26 is not "
+                 "separable here, so the item is recorded with 1. 7. 2027."},
+    ],
+    "note": "The provisions written by the Pravilnik o izmjenama i dopunama, Službene novine FBiH 1/26 (9. 1. 2026), "
+            "have their own dates (provisions; its čl. 20 and 21 in amending_acts.jsonl, from the dental chamber's "
+            "copy, MH-516). The act's own dates are those of 5/20.",
+    "issue": "MH-516",
 }
 
 
@@ -234,6 +328,51 @@ def rehyphenate(articles: list[dict]) -> list[str]:
     return done
 
 
+def squeeze(text: str) -> str:
+    """Text compared without spaces, quotation marks or case (a copy's line breaks and quotes are not the act's)."""
+    text = unicodedata.normalize("NFC", text)
+    return "".join(c for c in text if not c.isspace() and c not in "„“”\"").casefold()
+
+
+def written(edit: dict) -> list[str]:
+    """The texts an edit writes into the act; each must occur in the amending act's copy."""
+    if edit["op"] == "replace":
+        return edit.get("inserts", [edit["new"]])
+    if edit["op"] in ("replace_paragraph", "insert_paragraph"):
+        return [edit["text"]]
+    if edit["op"] == "replace_article":
+        return edit["paragraphs"]
+    if edit["op"] == "insert_article":
+        a = edit["article"]
+        return [a.get("section", ""), a.get("heading", "")] + a["paragraphs"]
+    return []
+
+
+def apply_1_26(articles: list[dict], offline: bool) -> tuple[list[str], list[dict]]:
+    """Applies 1/26 from its edit list after checking each written text against the copy; returns amend.py's log
+    and the rows of amending_acts.jsonl (1/26 čl. 20 and 21)."""
+    raw = get(AMENDMENT["url"], FOLDER / "raw" / AMENDMENT["raw"], offline)
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest != AMENDMENT["sha256"]:
+        raise SystemExit(f"1/26: the copy changed (SHA-256 {digest}); read it again before applying")
+    copy = squeeze("\n".join(pdf_text.pdf_lines(raw)))
+    edits = json.loads(EDITS.read_text(encoding="utf8"))
+    missing = [f"{e['by']}: {t[:70]!r}" for e in edits for t in written(e) if t and squeeze(t) not in copy]
+    rows = []
+    for article, paragraphs in AMENDING_ARTICLES:
+        missing += [f"1/26 {article}: {t[:70]!r}" for t in paragraphs if squeeze(t) not in copy]
+        rows.append({"act": AMENDMENT["act"], "title": AMENDMENT["title"], "number": AMENDMENT["number"],
+                     "article": article, "paragraphs": paragraphs,
+                     "source": AMENDMENT["url"] + " (the dental chamber's copy, text layer; MH-516)", "issue": "MH-516"})
+    if missing:
+        raise SystemExit("not in the copy of 1/26:\n" + "\n".join(missing))
+    try:
+        log = amend.apply(articles, edits)
+    except amend.EditError as e:
+        raise SystemExit(f"1/26: {e}")
+    return log, rows
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--offline", action="store_true")
@@ -257,6 +396,7 @@ def main() -> None:
             a["section"] = subtitle
         a.update(rest)
     compounds = rehyphenate(articles)
+    applied, amending_rows = apply_1_26(articles, args.offline)
     problems = fetch_act.check_sequence(articles)
     if problems:
         raise SystemExit("irregular article sequence: " + "; ".join(problems))
@@ -270,7 +410,7 @@ def main() -> None:
         "jurisdiction": "fbih",
         "rank": "bylaw",
         "gazette": GAZETTE,
-        "source_urls": [URL],
+        "source_urls": [URL, AMENDMENT["url"]],
         "fetched_at": old.get("fetched_at") if args.offline and old.get("fetched_at")
         else dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
@@ -282,7 +422,8 @@ def main() -> None:
                           "Compounds broken at a line end after their hyphen, the hyphen kept: " + ", ".join(compounds)
                           + "; 'mikromo-' / 'torom' at a column end (čl. 119 st. (1)) is joined as 'mikromotorom'"
                           + "; other words broken at a line end are joined without the hyphen (e.g. 'dijagnostike', "
-                          "'mikrobiološke', 'urokatetere', as the text also prints it inside a line)."] + fix_notes,
+                          "'mikrobiološke', 'urokatetere', as the text also prints it inside a line)."] + fix_notes
+        + [f"1/26 applied: {len(applied)} edits."],
     }
     meta["validity"] = VALIDITY
     for key in ("norms_partial",):
@@ -293,6 +434,9 @@ def main() -> None:
     with (FOLDER / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
             f.write(json.dumps(a, ensure_ascii=False) + "\n")
+    with (FOLDER / "amending_acts.jsonl").open("w", encoding="utf8") as f:
+        for row in amending_rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
     print(f"{FOLDER.relative_to(ROOT)}: {len(articles)} articles")
 
 

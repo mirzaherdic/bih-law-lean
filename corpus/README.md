@@ -371,9 +371,17 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Lighting is `lux_min` / `lux_max` (`lux` for a single figure; čl. 4 st. 2 prints the unit once, at the end), areas
   `area_m2_min` / `area_m2_above`, further keys `width_cm_min`, `air_changes_per_hour_min` / `_max`, `probes_count_min`,
   `instrument_sets_count_min`, `tube_sizes_count_min`, `bathtubs_count_min`, `beds_count_max`, `current_ma_min` / `_max`,
-  `voltage_kv_min` / `_max`, `rectifiers_count_min` / `_max`, `wavelength_nm_min` / `_max`, `analyses_per_hour_min`. Every
-  norm carries the condition that the 5/20 text is extracted as published and the Pravilnik o izmjenama i dopunama 1/26
-  (text not found, MH-495; MH-516) is not applied. References that name another title or no existing paragraph (čl. 52 st. 1
+  `voltage_kv_min` / `_max`, `rectifiers_count_min` / `_max`, `wavelength_nm_min` / `_max`, `analyses_per_hour_min`. The
+  provisions the Pravilnik o izmjenama i dopunama 1/26 wrote (applied in MH-516, its Bosnian text: 'član', 'stav', 'tačka')
+  carry a condition naming the 1/26 article, its entry into force (17 January 2026) and day of application (1 January 2027,
+  `applies_from`; čl. 118a, 155 st. 3 and 157 st. 3 from 17 January 2026, čl. 76 st. 2 tač. d from 1 July 2027) and that the
+  5/20 wording, not in the corpus, applies until then, as the Naredba's 1/26 norms do (MH-411); `health care institution
+  (dom zdravlja; …)` takes the activity as 1/26 names it (`patronažna djelatnost / zdravstvena njega u zajednici`,
+  `djelatnost imunizacije`, `centar za unapređenje mentalnog zdravlja djece i omladine`, `Centar za promociju zdravlja i
+  prevenciju bolesti`), čl. 118a has `health care institution (ordinacija za minimalne invazivne i nehirurške zahvate)` and
+  `chamber (…)`, and čl. 217 and 218 as 1/26 wrote them have `minister (cantonal or federal minister of health, by
+  competence; …)` and the appeal of 15 days as a `permission`; čl. 89 st. 7 (the old st. 8, renumbered by 1/26) keeps its
+  norm with a condition saying so. References that name another title or no existing paragraph (čl. 52 st. 1
   'Zakonom o zaštiti od zračenja i radijacijskoj sigurnosti'; čl. 31 'stavak (1)' in an article without paragraphs) are
   quoted as printed with a condition 'reference as printed: …'.
   Chapters IV–VII (MH-515) add `health care institution (poliklinika)`, `(stomatološka poliklinika)`, `(bolnica)`,

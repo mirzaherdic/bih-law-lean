@@ -2,13 +2,14 @@
   "title": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
   "jurisdiction": "fbih",
   "rank": "bylaw",
-  "gazette": "Službene novine Federacije BiH 5/20",
+  "gazette": "Službene novine Federacije BiH 5/20, 1/26",
   "source_urls": [
-    "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf"
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf",
+    "https://stomatoloskakomora.ba/wp-content/uploads/2026/01/PRAVILNIK-ustanove-izmjena-2026.pdf"
   ],
-  "fetched_at": "2026-12-17T04:51:29Z",
+  "fetched_at": "2026-12-17T06:11:07Z",
   "consolidated": false,
-  "articles": 222,
+  "articles": 226,
   "published": {
     "issue": "5/20",
     "date": "2020-01-22",
@@ -17,8 +18,10 @@
   "notes": [
     "Text: the Croatian version of the gazette pages of Službene novine Federacije BiH 5/20 (22. 1. 2020, pp. 73-102), as posted by uip-zzh.com (Uprava za inspekcijske poslove Županije Zapadnohercegovačke, 'Legislativa', file uploaded 17. 11. 2025): a text layer with proper Unicode. The pages hold the end of the Bosnian text (čl. 219-222 and the signature), the whole Croatian text (its own signature: 'Broj 05-02-5887-1/19, 14. siječnja 2020. godine, Sarajevo, Ministar Doc. dr. Vjekoslav Mandić, v. r.') and the start of a judgment of the Constitutional Court of the Federation; only the Croatian text is ingested. The Bosnian (pp. 44-72) and Serbian texts were not found on an official site (MH-495; see corpus/SOURCES.md). Adopted by the Federal Minister of Health under čl. 55 st. (4) of the Zakon o zdravstvenoj zaštiti (46/10, 75/13); in force on the eighth day after publication (čl. 222), 30. 1. 2020.",
     "Repeal: čl. 221 repeals the Pravilnik of the same title in 26/12 with its amendments 23/13, 90/13, 15/14, 82/14, 83/15, 58/18 and 89/18 (each in the act lists of Službene novine FBiH, gazette_toc.py). That earlier rulebook is the one the USK Zakon o uvjetima za rad Kantonalne bolnice (12/17, čl. 6) cites; its 26/12 gazette pages (all three versions, pp. 37-104) are on the Federal Ministry of Health's page of the Zakon o zdravstvenoj zaštiti (fmoh.gov.ba/uploads/files/Pravilnik_uvjetima_za_zdravstvene_ustanove.pdf), not ingested.",
-    "**The Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama, Službene novine Federacije BiH 1/26 (9. 1. 2026), is not applied: its text was not found on a free official site**, so the articles it changes are not known and this text is the 5/20 text as published, not the text in force. The act list of 1/26 names it (after the Naredba o izmjenama i dopunama Naredbe o standardima i normativima, before a judgment of the Constitutional Court of the Federation); searched on 2026-12-17: sluzbenilist.ba (act texts and issue PDFs need a subscription), fmoh.gov.ba (the law's page, the list of regulations of 20. 7. 2023, the Wayback Machine's 2025-2026 captures of the site), uip-zzh.com (its legislation page, uploads of November 2025 and later), dztuzla.ba (media library; its scan of the Naredba 1/26 holds gazette pp. 106-133 only, MH-411) and web searches.",
-    "Amendments: the act lists of Službene novine FBiH 2020-2026 (to 97/26; gazette_toc.py --match \"BLIZIM UVJETIMA PROSTORA\" and \"PROSTORA, OPREME I KADRA\"; issues 2022/004, 005 not conclusive) list one act amending 5/20, the Pravilnik o izmjenama i dopunama in 1/26 (not applied, above). The Federal Ministry of Health's list of regulations (updated 20. 7. 2023) cites the rulebook as 5/20.",
+    "**Amended by the Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama, Službene novine Federacije BiH 1/26** (9. 1. 2026; broj 02-02-7225-2/25 of 6. 1. 2026, Minister Dr. Nediljko Rimac), applied by amend.py (MH-516; edits in scripts/corpus/amendments/fbih-pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama.json). It replaces čl. 29, 32, 33, 40, 44, 59, 66, 76 (with the sub-title 'r)' above it), 217 and 218 and čl. 34 st. (2) and (3), deletes čl. 89 st. (7) (the old st. (8) becomes st. (7)), inserts čl. 76a (with the sub-title 's) Centar za promociju zdravlja i prevenciju bolesti'), 118a, 218a and 220a, and adds st. (3) to čl. 155 and 157. Its čl. 19 (health institutions align their work within 12 months of its entry into force), čl. 20 (exceptions to its day of application) and čl. 21 (in force on the eighth day after publication, applied from 1. 1. 2027) are its own provisions, not written into this act: čl. 20 and 21 are in amending_acts.jsonl, and validity gives the dates of the provisions it wrote.",
+    "Text of 1/26: only its **Bosnian** text was found, posted by the Komora doktora stomatologije Federacije BiH (the dental chamber, a professional body under the Zakon o stomatološkoj djelatnosti) with its notice of 12. 1. 2026 (https://stomatoloskakomora.ba/wp-content/uploads/2026/01/PRAVILNIK-ustanove-izmjena-2026.pdf, read 2026-12-17): a typed copy exported with smallpdf (text layer), headed 'Službene novine Federacije BiH, broj 1/26', with the Ministry's number, date and the minister's signature ('s. r.'), not the gazette pages. No gazette page and no Croatian or Serbian text of 1/26 was found (corpus/SOURCES.md, MH-516), so **the provisions 1/26 writes are in Bosnian and the rest of the act in Croatian**: each replaced article, paragraph or title is wholly Bosnian (e.g. čl. 29 '(Tim porodične medicine)'), and no paragraph mixes the two. Moving the whole act to its Bosnian text needs the Bosnian text of 5/20, which the Ministry of Health of Sarajevo Canton posts only as a 30-page scan with no text layer (mz.ks.gov.ba, node 7664, 'pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf'; follow-up issue). The chamber's notice says the two rulebooks were published on 6. 1. 2026 and enter into force on the day of publication; the act lists date 1/26 9. 1. 2026, and the copy's čl. 21 says the eighth day after publication: the copy's words are used.",
+    "Printed as in the copy of 1/26 (kept): 'mijenjanju se i glase' (čl. 9, the instruction, not written in), 'zdravstve djelatnosti' (čl. 218 st. (1), as 5/20 printed it), 'sepružaju' and 'opremom,a' (čl. 76 st. (1)), 'za završenim prvim ciklusom' (čl. 66 st. (1)), 'subspecijalisitčkog' (čl. 118a st. (3)), 'iz tačke (1) ovog člana' for the paragraph (čl. 118a st. (5)), 'specjalističke' (čl. 218a title). Two line breaks inside a sentence are joined ('čl.' / '215. i 216.', čl. 217 st. (1); 'sestra/tehničar' / 'SSS.', čl. 44); čl. 118a st. (4) has an unnumbered second paragraph ('Priznavanje kompetencija …'), kept in st. (4) after a line break; the copy's quotation marks around the new text are left out.",
+    "Amendments: the act lists of Službene novine FBiH 2020-2026 (to 98/26, 2026 read again in MH-516; gazette_toc.py --match \"BLIZIM UVJETIMA PROSTORA\" and \"PROSTORA, OPREME I KADRA\"; issues 2022/004, 005 not conclusive) list one act amending 5/20, the Pravilnik o izmjenama i dopunama in 1/26 (applied, above). The Federal Ministry of Health's list of regulations (updated 20. 7. 2023) cites the rulebook as 5/20.",
     "Printed as in the gazette: the heading of čl. 87 is 'Član 87.' (Bosnian) in the Croatian text.",
     "Article titles: each article has a title in parentheses. Where the article's paragraphs are numbered the title is a line of its own; where they are not, the text layer joins it to the first line of the text ('(Sanitarni čvor) Sanitarni čvor za pacijente …'), and scripts/corpus/fbih_health_facilities.py splits it off before splitting the articles.",
     "Titles split off the first line of the text: 107 articles.",
@@ -40,7 +43,8 @@
     "Line break inside a sentence removed: 'cijskoj sali i prostorijama za' / 'reanimaciju i postoperativnu n'.",
     "Line break inside a sentence removed: 'i higijenske uvjete iz čl. 2.-' / '17. ovog pravilnika.'.",
     "Line break inside a sentence removed: 'uvjete za bolnicu iz čl. 136.-' / '148. ovog pravilnika, te dodat'.",
-    "The text is read from the line 'Na temelju članka 55. stavak (4) Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", br. 46/10 i 75/13), federalni ministar zdravstva donosi'; the 12 lines before it (title page, contents) are skipped."
+    "The text is read from the line 'Na temelju članka 55. stavak (4) Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", br. 46/10 i 75/13), federalni ministar zdravstva donosi'; the 12 lines before it (title page, contents) are skipped.",
+    "1/26 applied: 25 edits."
   ],
   "validity": {
     "in_force": {
@@ -59,9 +63,106 @@
       "note": "the act names no other day of application: applied from its entry into force"
     },
     "ends": {
-      "unrepealed": "the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match 'BLIZIM UVJETIMA PROSTORA' --match 'PROSTORA, OPREME I KADRA', read 2026-12-17, MH-495; issues 2022/004, 005 not conclusive) list the rulebook (5/20), the Pravilnik o izmjenama i dopunama in 1/26 and no act repealing it."
+      "unrepealed": "the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih --match 'BLIZIM UVJETIMA PROSTORA' --match 'PROSTORA, OPREME I KADRA', read 2026-12-17, MH-495; issues 2022/004, 005 not conclusive; 2026 read again to 98/26 in MH-516) list the rulebook (5/20), the Pravilnik o izmjenama i dopunama in 1/26 and no act repealing it."
     },
-    "note": "The Pravilnik o izmjenama i dopunama, Službene novine FBiH 1/26 (9. 1. 2026), changes provisions not known here (its text was not found, MH-495): their own dates are not recorded.",
-    "issue": "MH-495"
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 29",
+          "čl. 32",
+          "čl. 33",
+          "čl. 34 st. 2",
+          "čl. 34 st. 3",
+          "čl. 40",
+          "čl. 44",
+          "čl. 59",
+          "čl. 66",
+          "čl. 76 st. 1",
+          "čl. 76 st. 2 tač. a",
+          "čl. 76 st. 2 tač. b",
+          "čl. 76 st. 2 tač. c",
+          "čl. 76a",
+          "čl. 217",
+          "čl. 218",
+          "čl. 218a",
+          "čl. 220a"
+        ],
+        "by": "1/26",
+        "published": {
+          "issue": "1/26",
+          "date": "2026-01-09",
+          "source": "act list of Službene novine FBiH 1/26 on sluzbenilist.ba (gazette_toc.py, read 2026-12-17, MH-495, again in MH-516)"
+        },
+        "in_force": {
+          "date": "2026-01-17",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 21",
+          "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2027-01-01",
+          "evidence": "text",
+          "article": "čl. 21",
+          "words": "a počet će se primjenjivati 01.01.2027. godine"
+        },
+        "note": "1/26 čl. 1-3, 5-8, 15, 16 replace čl. 29, 32, 33, 40, 44, 59, 66, 217, 218; čl. 4 replaces čl. 34 st. (2) and (3); čl. 9 replaces čl. 76 (and its sub-title); čl. 10, 17, 18 insert čl. 76a, 218a, 220a. čl. 20 b): where a dom zdravlja meets the conditions for the centre for health promotion (čl. 76a) and for family medicine teams (čl. 29), application 'može započeti i tokom 2026. godine', a day the act does not fix: recorded with the general day, 1. 1. 2027. 1/26 čl. 11 deletes čl. 89 st. (7); the old st. (8) became st. (7): renumbering is the only change to it, and it keeps the act's dates."
+      },
+      {
+        "provisions": [
+          "čl. 118a",
+          "čl. 155 st. 3",
+          "čl. 157 st. 3"
+        ],
+        "by": "1/26",
+        "published": {
+          "issue": "1/26",
+          "date": "2026-01-09",
+          "source": "act list of Službene novine FBiH 1/26 on sluzbenilist.ba (gazette_toc.py, read 2026-12-17, MH-495, again in MH-516)"
+        },
+        "in_force": {
+          "date": "2026-01-17",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 21",
+          "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2026-01-17",
+          "evidence": "reckoned",
+          "rule": "from_in_force",
+          "article": "čl. 20",
+          "words": "a) za ordinacije koje obavljaju minimalne invazivne i nehirurške zahvate primjenom hijaluronskih punila i botulinom toksina tipa A, primjena pravilnika počinje stupanjem istog na snagu;"
+        },
+        "note": "1/26 čl. 12 inserts čl. 118a (the surgery for minimally invasive procedures with hyaluronic fillers and botulinum toxin type A); čl. 13 and 14 add čl. 155 st. (3) and čl. 157 st. (3), which require a general or special hospital offering those procedures to meet čl. 118a: read as provisions 'for ordinacije koje obavljaju' them, applied from entry into force under čl. 20 a)."
+      },
+      {
+        "provisions": [
+          "čl. 76 st. 2 tač. d"
+        ],
+        "by": "1/26",
+        "published": {
+          "issue": "1/26",
+          "date": "2026-01-09",
+          "source": "act list of Službene novine FBiH 1/26 on sluzbenilist.ba (gazette_toc.py, read 2026-12-17, MH-495, again in MH-516)"
+        },
+        "in_force": {
+          "date": "2026-01-17",
+          "evidence": "reckoned",
+          "rule": "published_plus_8",
+          "article": "čl. 21",
+          "words": "Ovaj pravilnik stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\""
+        },
+        "applies_from": {
+          "date": "2027-07-01",
+          "evidence": "text",
+          "article": "čl. 20",
+          "words": "primjena pravilnika počinje 01.07.2027. godine"
+        },
+        "note": "1/26 čl. 9 writes čl. 76 st. (2) tač. d) (a nurse with the first cycle of higher education and additional training in occupational therapy in mental health); under čl. 20 c) the condition of that training applies from 1. 7. 2027; the rest of the item with the general day of 1/26 is not separable here, so the item is recorded with 1. 7. 2027."
+      }
+    ],
+    "note": "The provisions written by the Pravilnik o izmjenama i dopunama, Službene novine FBiH 1/26 (9. 1. 2026), have their own dates (provisions; its čl. 20 and 21 in amending_acts.jsonl, from the dental chamber's copy, MH-516). The act's own dates are those of 5/20.",
+    "issue": "MH-516"
   }
 }
