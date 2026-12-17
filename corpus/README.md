@@ -511,6 +511,19 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   "class teaching (razredna nastava)", in čl. 67–81 "subject teaching (predmetna nastava)". Oddities of the printed
   text (hours that do not add up in čl. 15 st. 4 and čl. 48, the words out of order in čl. 35 st. 2, the mislabelled
   tables of čl. 30) are conditions of the norms concerned.
+- The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452, 2/23 with 23/23 and 28/24) follow the MH-444
+  forms with `school (secondary; srednja škola)`, `school centre (školski centar)`, `pupils' residence (dom učenika /
+  đački dom)`, the associates `professional associate (pedagogue-psychologist; pedagog-psiholog)`, `(psychologist;
+  psiholog)`, `(librarian; bibliotekar)`, `(teaching aids operator; rukovalac nastavnom tehnikom)` and the class teacher
+  `class teacher (razrednik)`. Class-number tables use `classes_min` / `_opt` / `_max` (and `art_classes_…` for the art
+  schools' 'klase'; a range printed '12-16' is `_min_low` / `_min_high`), group sizes `count_min` / `count_opt` /
+  `count_max` (ranges `count_min_low` / `_high`), a share of a post per class `<post>_count_per_class`, pupil bands
+  `pupils_below` / `pupils_min` / `pupils_max` / `pupils_above`. Provisions an amending act changed carry "inserted by"
+  / "as amended by" / "as replaced by" with the gazette number and the day of entry into force (23/23: 27. 10. 2023, on
+  publication; 28/24: 2. 9. 2024, on adoption); the paragraphs 28/24 adds without a printed number (čl. 15 st. 7, čl. 16
+  st. 4) say so in a condition. Empty table cells (čl. 4 st. 1 tač. a, čl. 10 st. 2), hours that do not add up (čl. 13 st.
+  8 against st. 2 and 9; čl. 19 st. 3 and čl. 20 st. 5 rows without hours) and the crossed phrases of čl. 19 st. 2–3 are
+  conditions of the norms concerned. Leads: `documentation/leads/mh-452-usk-secondary-standards.md`.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,

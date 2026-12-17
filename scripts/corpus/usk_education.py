@@ -22,6 +22,11 @@ amending law to 28/26; the issue also draws 'Ž' as 'Ţ': WRONG_CODE_POINTS_4_21
   * Zakon o naučnoistraživačkoj djelatnosti, 4/21;
   * Zakon o priznavanju inostranih obrazovnih kvalifikacija, 4/21.
 
+and the Government's pedagogical standards (bylaws): for primary education, 20/24 (MH-444), and for secondary
+education, 2/23 with the amending acts 23/23 and 28/24 applied by amend.py (MH-452; scripts/corpus/amendments/
+canton-unsko-sanski-pedagoski-standardi-i-normativi-za-srednje-obrazovanje.json; their tables need the page's reading
+order: column_order, banded_order, reline, row_numbers).
+
 Source: the whole issues of Službeni glasnik Unsko-sanskog kantona on www.sluzbeniglasnikusk.com, the gazette
 archive kept by the Government's Ured za zajedničke poslove (vladausk.ba and skupstinausk.ba show only "Web
 stranica je u izradi"). The issues are PDFs with a text layer; this recipe
@@ -213,6 +218,52 @@ ACTS = {
         "rows": ("(5) Saradnja s uposlenicima Centra i nadležinim ustanovama 2", "(6) Vođenje dokumentacije 2"),
         "expected": 83,
     },
+    "pedagoski-standardi-i-normativi-za-srednje-obrazovanje": {
+        "title": "Pedagoški standardi i normativi za srednje obrazovanje",
+        "rank": "bylaw",
+        "issue": {"number": "2/23", "date": "2023-02-02", "file": "63dbf6d14c2aa_02.pdf", "id": 610,
+                  "masthead": "Četvrtak, 2. februara 2023.", "reorder": (9, 13, 21),
+                  # The issue's fonts give 'Đ' as 'Ð' (U+00D0, eth) in the chapter titles ('ÐAČKOG DOMA').
+                  "translate": ("Ð", "Đ")},
+        "number": "85.",
+        "start": "PEDAGOŠKE STANDARDE I",
+        "amendments": [
+            {"number": "23/23", "date": "2023-10-27", "file": "653dc09babd0a_23.pdf", "id": 631,
+             "title": "Pedagoški standardi o dopuni Pedagoških standarda i normativa za srednje obrazovanje",
+             "item": "1296.", "adopted": "13. 10. 2023", "articles": "čl. 1 (čl. 15 st. 2 tač. b), čl. 2 (entry into force)"},
+            {"number": "28/24", "date": "2024-10-03", "file": "66fe4d3e1b3ca_28.pdf", "id": 666,
+             "title": "Pedagoški standardi i normativi o izmjenama i dopunama Pedagoških standarda i normativa za srednje "
+                      "obrazovanje", "item": "1271.", "adopted": "2. 9. 2024",
+             "articles": "čl. 1 (čl. 15 st. 2 tač. c-e, st. 6, new st. 7), čl. 2 (čl. 16 st. 4), čl. 3 (new čl. 16a), "
+                         "čl. 4-6 (čl. 30, 31, 32 replaced), čl. 7 (entry into force)",
+             # Bare numbers at a page's top or bottom are hours of the tables (page 32: rows 16, 17 and 18).
+             "keep_numbers": True,
+             # Read on the pages: the bands of each page, top to bottom (banded_order).
+             "bands": {29: [(800, 650, "cols"), (650, 200, "full"), (200, 0, "cols")],
+                       30: [(800, 465, "cols"), (465, 245, "full"), (245, 0, "cols")],
+                       31: [(800, 745, "full"), (745, 560, "cols"), (560, 0, "full")],
+                       32: [(800, 600, "full"), (600, 500, "cols"), (500, 0, "full")],
+                       33: [(800, 0, "cols")]}},
+        ],
+        "monks": [],
+        "hyphens_read": "2/23, 23/23 and 28/24",
+        # Read on pages 8-13, 16 and 22 (whitespace only, reline): rows run together, a row's value at the start of the
+        # next row, a dash item run into a table.
+        "relines": (
+            ("čl. 8", 1, "c) Rječnici Rječnik bosanskog", "c) Rječnici\nRječnik bosanskog"),
+            ("čl. 8", 4, "sigurnosna oprema oprema za", "sigurnosna oprema\noprema za"),
+            ("čl. 8", 14, "zvuka i slike slike instrumenata", "zvuka i slike\nslike instrumenata"),
+            ("čl. 10", 2, "20 − Ukoliko NPiP nije", "20\n− Ukoliko NPiP nije"),
+            ("čl. 10", 2, "kako slijedi Praktična nastava", "kako slijedi\nPraktična nastava"),
+            ("čl. 10", 2, "16 − Ukoliko je NPiP-om", "16\n− Ukoliko je NPiP-om"),
+            ("čl. 13", 2, "21 Pripremanje 13", "21\nPripremanje 13"),
+            ("čl. 13", 9, "Standardima.\nPoslovi iz tačke c.", "Standardima. Poslovi iz tačke c."),
+            ("čl. 18", 1, "praznikom i dr.\n5,0 pripreme", "praznikom i dr. 5,0 pripreme"),
+            ("čl. 34", 1, "zemljišta.\n1 Mehaničar", "zemljišta. 1 Mehaničar"),
+        ),
+        "row_numbers": (("čl. 14", 1),),
+        "expected": 36,
+    },
 }
 
 
@@ -246,7 +297,7 @@ def translated(pages: list, translate: tuple[str, str] | None) -> list:
 GUTTER = 300.0
 
 
-def column_order(lines: list) -> list:
+def column_order(lines: list, header: float = 785) -> list:
     """A page's lines in reading order where the issue draws a table after the text that follows it (Pedagoški
     standardi i normativi za srednje obrazovanje, 2/23, pages 9, 13 and 21: a table that opens a column, or sits in
     the middle of one, comes last in the page's content stream). The lines are cut into runs, as the stream gives
@@ -254,10 +305,11 @@ def column_order(lines: list) -> list:
     at the label's middle height); each column's runs are merged top to bottom, a later run's line going before an
     earlier run's line that lies below it in the same column of text (x ranges that overlap); lines beside each
     other (a table's label and value columns) keep the stream's order. The running header comes first, then the
-    left column, then the right one. Only for pages listed under "reorder" (read on the page)."""
+    left column, then the right one (header: the lowest baseline of the running header). Only for pages listed under
+    "reorder" (read on the page)."""
     runs: list[tuple[int, list]] = []
     for line in lines:
-        column = -1 if line.y >= 785 else int(line.x0 >= GUTTER)
+        column = -1 if line.y >= header else int(line.x0 >= GUTTER)
         if runs and runs[-1][0] == column and line.y <= runs[-1][1][-1].y + 60:
             runs[-1][1].append(line)
         else:
@@ -277,10 +329,46 @@ def column_order(lines: list) -> list:
     return [line for column in sorted(columns) for line in columns[column]]
 
 
-def reordered(pages: list, numbers: tuple[int, ...]) -> list:
-    """The pages (1-based numbers of the issue's PDF) read in column order (column_order); the others as drawn."""
-    return [(bottom, top, column_order(lines) if k in numbers else lines)
-            for k, (bottom, top, lines) in enumerate(pages, 1)]
+def banded_order(lines: list, bands: list[tuple[float, float, str]]) -> list:
+    """A page's lines in reading order where the page is cut across into bands (read on the page): each band, top to
+    bottom, holds the lines whose baseline lies in (bottom, top]; a "cols" band is read left column, then right column
+    (column_order); a "full" band (a table across the page) as one column, in the stream's order except that a line
+    drawn after lines below it goes before them (the merge of column_order). The amending act 28/24 of the secondary
+    standards draws a table's caption after the table, its "Član 2." after the next column, and its right column before
+    the left one under a table (pages 29-31). Lines above the first band (the running header) come first."""
+    out = [line for line in lines if line.y > bands[0][0]]
+    for top, bottom, kind in bands:
+        band = [line for line in lines if bottom < line.y <= top]
+        if kind == "cols":
+            out += column_order(band, header=top + 1)
+            continue
+        runs: list[list] = []
+        for line in band:
+            if runs and line.y <= runs[-1][-1].y + 60:
+                runs[-1].append(line)
+            else:
+                runs.append([line])
+        seq: list = []
+        for run in runs:
+            merged, i, j = [], 0, 0
+            while i < len(seq) and j < len(run):
+                if seq[i].y >= run[j].y:
+                    merged.append(seq[i])
+                    i += 1
+                else:
+                    merged.append(run[j])
+                    j += 1
+            seq = merged + seq[i:] + run[j:]
+        out += seq
+    return out
+
+
+def reordered(pages: list, numbers: tuple[int, ...], bands: dict | None = None) -> list:
+    """The pages (1-based numbers of the issue's PDF) read in column order (column_order), or by bands (banded_order,
+    pages listed in bands); the others as drawn."""
+    bands = bands or {}
+    return [(bottom, top, banded_order(lines, bands[k]) if k in bands else column_order(lines) if k in numbers
+             else lines) for k, (bottom, top, lines) in enumerate(pages, 1)]
 
 
 def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None,
@@ -435,6 +523,42 @@ def table_rows(articles: list[dict], rows: tuple[str, ...]) -> list[str]:
     return joined
 
 
+def reline(articles: list[dict], relines: tuple[tuple[str, int, str, str], ...]) -> list[str]:
+    """Line breaks moved where the text layer breaks a table or list otherwise than the page (the secondary standards
+    2/23: a row's value printed at the start of the next row, two rows on one line, a dash item run into a table):
+    each (article, paragraph, old, new) replaces old by new once in that paragraph (1-based); old and new must differ
+    in whitespace only. Returns the places so changed."""
+    done = []
+    for article, n, old, new in relines:
+        a = next(a for a in articles if a["article"] == article)
+        text = a["paragraphs"][n - 1]
+        if old.split() != new.split() or text.count(old) != 1:
+            raise SystemExit(f"reline {article} st. {n}: {old!r} not found once, or not a whitespace change")
+        a["paragraphs"][n - 1] = text.replace(old, new)
+        done.append(f"{article} st. {n}")
+    return done
+
+
+def row_numbers(articles: list[dict], places: tuple[tuple[str, int], ...]) -> list[str]:
+    """A table whose row numbers the text layer gives at the end of the row before (the secondary standards 2/23, čl. 14
+    st. (1): '… Broj sati redovne nastave 1.' / 'Bosanski/Hrvatski/Srpski jezik 18 2.'; on the page each number stands
+    on its row's baseline, left of the subject): in each (article, paragraph), a line that ends in a number 'N.' gives
+    it to the start of the next line. Returns the places and the count of numbers moved."""
+    done = []
+    for article, n in places:
+        a = next(a for a in articles if a["article"] == article)
+        lines = a["paragraphs"][n - 1].split("\n")
+        moved = 0
+        for i in range(len(lines) - 1):
+            m = re.match(r"^(.*\S) (\d+\.)$", lines[i])
+            if m:
+                lines[i], lines[i + 1] = m[1], f"{m[2]} {lines[i + 1]}"
+                moved += 1
+        a["paragraphs"][n - 1] = "\n".join(lines)
+        done.append(f"{article} st. {n} ({moved} numbers)")
+    return done
+
+
 def mask(lines: list[str], numbered: bool = False) -> list[str]:
     """These acts have no lettered section titles (their divisions are POGLAVLJE / GLAVA and, in the University law,
     numbered sections "1. Upravni odbor"): a lettered list item without punctuation ("b) Djelatnost", "h) Nadzor",
@@ -472,17 +596,23 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     articles = unmask(split_articles(mask(lines, act.get("numbered_items", False))))
     moved = move_titles(articles)
     rows = table_rows(articles, act.get("rows", ()))
+    relined = reline(articles, act.get("relines", ()))
+    numbered = row_numbers(articles, act.get("row_numbers", ()))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
     return articles, {"dropped": dropped, "joined": joined, "kept": kept, "moved": moved, "translated": counts,
-                      "repeated": repeated, "rows": rows}
+                      "repeated": repeated, "rows": rows, "relined": relined, "numbered": numbered}
 
 
 def amending_act_text(raw: bytes, amendment: dict) -> str:
-    """The amending act's text in its issue, from its item number to its signature, whitespace collapsed."""
-    lines, _ = joined_lines(raw, amendment.get("translate"))
-    start = lines.index(amendment["item"])
+    """The amending act's text in its issue, from its item number to its signature, whitespace collapsed. Pages listed
+    under "bands" are read in the order of the page (banded_order). The item number may share its line with the title
+    printed beside it ("1271. PEDAGOŠKE STANDARDE I NORMATIVE", 28/24)."""
+    pages = reordered(pdf_text.page_lines(raw, skip_white=True), (), amendment.get("bands"))
+    lines, _ = joined_lines(pages, amendment.get("translate"), amendment.get("keep_numbers", False))
+    start = next(i for i, line in enumerate(lines) if line == amendment["item"]
+                 or line.startswith(amendment["item"] + " "))
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
     return " ".join(" ".join(lines[start:end]).split())
 
@@ -581,8 +711,13 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
             *(["Characters the issue's fonts map to wrong code points were corrected before the lines were joined: "
                + ", ".join(f"'{a}' to '{b}' ({report['translated'][a]}×)" for a, b in zip(*issue["translate"])
                            if report["translated"].get(a)) + " (no other character of these fonts is so mapped in "
-               "the act; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje')."]
+               "the act" + ("; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje'" if "Ď" in issue["translate"][0]
+                            else "") + ")."]
               if report["translated"] else []),
+            *(["Line breaks moved where the text layer breaks a table or list otherwise than the page (whitespace only, "
+               "read on the page): " + "; ".join(report["relined"]) + "."] if report["relined"] else []),
+            *(["Row numbers that the text layer gives at the end of the row before were moved to the start of their "
+               "own row, where the page prints them: " + "; ".join(report["numbered"]) + "."] if report["numbered"] else []),
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     folder.mkdir(parents=True, exist_ok=True)
@@ -815,6 +950,68 @@ NOTES: dict[str, list[str]] = {
         "Ministry to prepare amendments to the earlier ones, and acts in 4/25 (čl. 44–48) and 13/25 cite them. "
         "Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not "
         "searched.",
+    ],
+    "pedagoski-standardi-i-normativi-za-srednje-obrazovanje": [
+        "Not an official consolidated text: none was found, so the text is the original bylaw of the cantonal Government "
+        "(Službeni glasnik USK 2/23, 2 February 2023, item 85; adopted at the Government's '392.' session, as printed, on "
+        "12. 1. 2023, under čl. 16 of the Zakon o Vladi USK and čl. 24 st. (3) of the Zakon o srednjem obrazovanju 17/12, "
+        "12/19, 15/20; in force on publication, čl. 36 st. (2)) with two amending acts applied by hand (MH-452), as "
+        "recorded edit by edit in scripts/corpus/amendments/canton-unsko-sanski-pedagoski-standardi-i-normativi-za-"
+        "srednje-obrazovanje.json and rebuilt by scripts/corpus/usk_education.py: the Pedagoški standardi o dopuni "
+        "Pedagoških standarda i normativa za srednje obrazovanje (23/23, 27 October 2023, item 1296; adopted 13. 10. 2023; "
+        "in force on publication, its čl. 2) and the Pedagoški standardi i normativi o izmjenama i dopunama Pedagoških "
+        "standarda i normativa za srednje obrazovanje (28/24, 3 October 2024, item 1271; adopted 2. 9. 2024; 'stupaju na "
+        "snagu danom donošenja', its čl. 7, so in force on 2. 9. 2024, before publication). Every text an edit inserts was "
+        "checked to appear word for word in the amending act's gazette text. čl. 36 st. (1) repealed the earlier "
+        "standards (14/04, 12/10, 8/11, 17/14, 14/16, 19/16, 21/17, 9/19, 4/21, 20/21, 27/21 and 29/22). The Zakon o "
+        "srednjem obrazovanju 29/25, which repealed the law the standards were adopted under, keeps them in application "
+        "until new standards are adopted (čl. 197 st. 2: '… 2/23, 23/23 i 28/24').",
+        "Divisions: chapters 'POGLAVLJE I.' … 'VII.' (the 'part') over 36 numbered articles and čl. 16a (28/24); each "
+        "article has its title in parentheses (the 'heading'). Pages 9, 13 and 21 draw a table after the text that follows "
+        "it in the content stream (čl. 8 st. 10-11, čl. 14 st. 1, čl. 31 st. 1 c); they were read in column order "
+        "(column_order, read on the pages); on pages 14 and 20 the stream's upward jumps are table cells and its order is "
+        "right. Tables are kept as the text layer gives them, as for the primary standards 20/24: each table's cells in the "
+        "order the PDF draws them (label lines, then the number printed at the label's middle height), rows joined into "
+        "the paragraph's lines. Where a cell is empty the flattened row does not show it: in čl. 4 st. (1) 'a) Muzička 4 8 "
+        "16 12' prints the 12 under the classes' 'Min.' (no 'Opt.' or 'Maks.'), in čl. 10 st. (2) 'individualna nastava 1' "
+        "prints the 1 under 'Optimalno', and 'Nastava informatike – grupa 10 14' has no 'Maksimalno'. Kept as printed: "
+        "'doprinese' (čl. 1 st. 9), 'ovi nastavi predmeti' (čl. 8 st. 6), 'pohađa .' (čl. 20 st. 2), 'grupnim "
+        "konsultacijama i individualnim konzultacijama' (čl. 23 st. 6), 'ECTS) ekonomskog smjera) za ekonoma”.' (čl. 34 "
+        "st. 1 c), 'primjenom <normativa do 600 m² .' and 'odgoju grupu' (čl. 35 st. 13), the units 'm2' and 'm3' of čl. 5 "
+        "st. 2 and čl. 33 st. 1 (raised digits in the text layer, not the characters '²', '³'), and čl. 19 st. (2) and (3) "
+        "as the gazette sets them, with phrases of the two paragraphs crossed ('(2) Bliži uvjeti za formiranje biblioteke, "
+        "odnosno podzakonskim aktima.' / '(3) Bibliotekar u okviru centra za informacije, definirani su Zakonom i 40 - "
+        "satne radne sedmice obavlja …': the lines follow each other so on page 16; the meant text is presumably '… "
+        "biblioteke, odnosno centra za informacije, definirani su Zakonom i podzakonskim aktima' and 'Bibliotekar u okviru "
+        "40-satne radne sedmice …', a reading).",
+        SOURCE_NOTE.replace("lists the law with the gazette numbers used here", "was not consulted for this act")
+        + " Files: 2/23 63dbf6d14c2aa_02.pdf (archive id 610), 23/23 653dc09babd0a_23.pdf (id 631; the archive lists the "
+        "issue under 29. 10. 2023, its masthead reads 27. oktobra 2023.), 28/24 66fe4d3e1b3ca_28.pdf (id 666). "
+        "Amendment check: MH-444 searched the text of every issue of Službeni glasnik USK from 2/23 to 28/26 (29. 11. "
+        "2026, the last in the archive) for 'Pedagošk… standard…' and 'standard… i normativ…'; MH-452 (2026-12-17) read "
+        "the hits again from 28/24 on: no act after 28/24 amends, corrects or annuls these standards; a Ministry decision in "
+        "18/25 (item 913, a gimnazija's conditions) applies them, and the Zakon o srednjem obrazovanju 29/25 cites them "
+        "(čl. 197 st. 2 and others). Decisions of the Constitutional Court of the Federation published only in Službene "
+        "novine FBiH were not searched.",
+        "Applying 23/23: its čl. 1 adds to čl. 15 st. (2), which listed only a) (the profile of the teaching aids operator, "
+        "'rukovalac nastavnom tehnikom-programer'), 'nova tačka „b)“': persons already teaching with reduced working "
+        "capacity may be assigned to these tasks for one school year. Applying 28/24 (it cites the base as '2/23 i 23/23'): "
+        "čl. 1 st. (1) adds tač. c) (the operator's tasks and weekly hours, a table totalling 40), d) and e) after b); st. "
+        "(2) deletes in the table of čl. 15 st. (6) 'Za svako odjeljenje preko 24 odjeljenja/klasa škola ima po' (first "
+        "column) and '0,03 izvršioca' (second column), and with them the line break the text layer had before the "
+        "deleted words, so the row reads 'Pedagog- psiholog (pedagog, psiholog); 1 izvršilac'; st. (3) adds st. (7) "
+        "(pedagogue and psychologist by number of pupils) and st. (4) makes the former st. (7) st. (8); čl. 2 adds čl. 16 "
+        "st. (4) (the pedagogue's qualifications); čl. 3 adds čl. 16a (the psychologist's weekly hours, a table "
+        "totalling 40, and qualifications); čl. 4, 5 and 6 replace čl. 30, 31 and 32 (čl. 31 and 32 with new titles, "
+        "'(Poslovi i radni zadaci sekretara)' and '(Poslovi i radni zadaci knjigovođe )', the space before ')' as printed; "
+        "čl. 30 keeps its title). The new st. (7) of čl. 15 and st. (4) of čl. 16 are printed without their numbers; the "
+        "numbers the amending articles give ('novi stav (7)', 'novi stav (4)') were written before them. The new čl. 16a's "
+        "title is printed on two lines, 'pedagoga' / '-psihologa)', and kept so ('pedagoga -psihologa'), as 2/23's "
+        "'(Sekretar -blagajnik)' was. 28/24's tables are written one row per line, each row's hours at its end. The "
+        "amending act's text was read in the order of the page (banded_order: the issue draws the caption of tač. c)'s "
+        "table after the table, čl. 2 after the column beside it, and on page 31 the right column before the left one), "
+        "and bare numbers at a page's top or bottom were kept (the hours of rows 16, 17 and 18 on page 32). The amending "
+        "acts' last articles are their entry into force.",
     ],
 }
 
