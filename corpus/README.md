@@ -787,6 +787,16 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   paragraphs are printed '1.', items '1.1.' and '(A)' have no `tač.` form (one norm per item on the paragraph, the item named in
   `action`), items 'a)' and '(a)' do. Provisions 65/13 changed carry a condition saying how. Further value keys:
   `times_per_year_min`, `reports_per_month_min`, `consecutive_renewals_max`, `period_months_max`, `count_law_graduates_min`.
+- The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) uses these addressees: `Parliament of
+  the FBiH`, `Government of the FBiH`, `ministry (Federal Ministry of Spatial Planning; Ministarstvo)`, `federal minister`,
+  `cantonal ministry of spatial planning`, `canton`, `cantonal legislature (zakonodavno tijelo kantona)`, `cantonal assembly`,
+  `municipal council (općinsko vijeće)`, `municipal service for spatial planning`, `holder of preparation (nosilac pripreme)`,
+  `plan maker (nosilac izrade)`, `investor (investitor)`, `new investor`, `owner of the building`, `technical inspection
+  commission`, `Commission to Preserve National Monuments (Komisija)`, `federal urban planning inspector`, `federal building
+  inspector`, `legal person`, `responsible person`, `natural person`, `official`, `authorised person (ovlašteno lice)`. Its
+  paragraphs are unnumbered (`st. P` by position) except in the articles 72/24 wrote; lists printed "1." (čl. 32, 48, 49, 84,
+  85) and the unlabelled lists of čl. 22b and 55a have one norm per item on the paragraph (`.2`, `.3`, …). Prison terms are
+  `prison_months_min` / `prison_months_max`.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
