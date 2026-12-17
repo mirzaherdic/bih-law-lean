@@ -1,0 +1,241 @@
+{
+ "issue": "MH-539",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o inspekcijama (73/14, with U-1/15, 19/17) within the act and against the Zakon o organizaciji organa uprave (35/05) čl. 117–136, with the FBiH Zakon o upravnom postupku as the subsidiary act (ZI čl. 81)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+   "fingerprint": "eb3ea7afd5578ea663ac3bdb702b9f8058ab7109d73cd90faa7a551b6de454b2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "2f1a83c7f7e5c4c23a3c6eccd7499b95b53cf05d66af138d3839d2451f9d5ec8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-upravnom-postupku",
+   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZI čl. 1–180 (all; čl. 37 and čl. 44 st. 1, 3 removed by U-1/15)"
+    ],
+    "findings": [
+     "BIH-0454",
+     "BIH-0455"
+    ],
+    "note": "Every article read, definitions and scope first (čl. 1, 2, 6, 8, 16, 81, 168), then the transitional and final provisions (čl. 172–179), then every pair with a common addressee. Two collisions survive the reading, both settled and recorded as rejected with their theorems: appeal deadline for the conclusion on execution for security (BIH-0454, čl. 136 st. 1, 3 vs čl. 155 st. 4, lex specialis) and suspensive effect (BIH-0455, čl. 136 st. 2 vs čl. 121 st. 7, 122 st. 4, 127 st. 4, 155 st. 4, its own clause 'ako ovim … zakonom nije drugačije određeno'). The issue's other leads, read: čl. 44 (its only paragraph, printed '2)', grants an appeal against 'rješenja iz stava 1)', a paragraph U-1/15 annulled; the suspension itself is decided under the Zakon o državnoj službi, čl. 43, 45, which also governs the appeal: a reference to annulled text, a mechanical matter for MH-540's lint of the 'stava 1)' form, no conflict); čl. 136 st. 3 extends 'st. 1), 2) i 3)' including itself (harmless self-reference); čl. 112 st. 2 cites 'člana 110. st. 2) i 3)' where the case meant is the record completed in the office (čl. 111 st. 2): read either way the five-day period is an exception within one sentence to the rule of simultaneous remarks, so no collision, and the conditions of čl. 110 st. 2–3 can hold, so no dead rule; čl. 121 st. 6 charges 'troškove iz stava 4)' where the costs arise under st. 5 (surveillance); whether the ban of st. 4 causes costs is a question of fact, not a formal impossibility, so no dead rule, and the costs of st. 5 have a bearer under the general rules on costs (čl. 147 st. 5 for forced execution; ZUP čl. 81 subsidiary); čl. 121 st. 7 cites 'rješenje iz st. 2) i 3)' though st. 3 orders nothing (read as st. 2, BIH-0455); čl. 57 st. 2 'Ako sukob nadležnosti bude riješen sporazumno … rješavat će Vrhovni sud' where 'ne bude' is meant: read literally the Court decides a conflict the parties settled, which collides with nothing (the Court affirming the agreement honours both paragraphs), and the case of no agreement is covered by the FBiH ZUP čl. 28 tač. 4 (conflicts between federal and cantonal bodies: Vrhovni sud Federacije), which ZI čl. 81 makes subsidiary, so no gap either. Pairs dropped with the reason: čl. 117 tač. (4), (12) (immediate ban and sealing for work without registration or approval) vs čl. 121 st. 3 (the on-the-spot ban 'neće naložiti' where it endangers the public interest, life or health): st. 3 speaks of the measure of st. 2, which is the same measure, so it is read as an exception to it wherever ordered; čl. 107 st. 2 (perishable seized goods 'se prodaje ako drugačije nije predviđeno posebnim propisima') vs čl. 127 st. 1 (goods whose trade is prohibited are destroyed): the regulation prohibiting their trade provides otherwise, so the sale rule does not reach them; čl. 107 st. 2 vs čl. 130 st. 3 (proceeds to the budget's deposit account vs the court's deposit or the budget's transitional account): čl. 107 is the narrower rule (perishables not seized by a misdemeanour order); čl. 136 st. 1 (appeal against a federal inspector's decision on administrative measures) vs čl. 131 st. 2 (no appeal against the decision on the sale of a seized object, an administrative measure by čl. 128's heading): settled by lex specialis, not recorded; čl. 129 st. 7 (custody decision 'nije upravni akt') and čl. 48 st. 2, 49 st. 2 (authorisations of inspectors) are not decisions on measures, so čl. 136 does not reach them; čl. 124 (written decision within three days of an oral measure) vs čl. 125 (within 24 hours for an oral closure): two ceilings, met together; čl. 103 st. 2 (the absent responsible person may comment within five days) vs čl. 112 st. 2, 5 (remarks with the drafting): čl. 103 st. 2 is the narrower rule; čl. 56 st. 1 (Government) vs st. 2 (director, inspections within the Federal Administration): st. 2 narrower; čl. 30 st. 1 vs st. 2–3 ('Izuzetno'); čl. 28 st. 5 (plans secret) vs st. 9 (the special programme public): different documents; čl. 47 st. 3 vs čl. 158 st. 2: a permission and a general power, compatible; čl. 165 st. 1 tač. 15, st. 2–3 vs čl. 166 st. 1–3 (two fine bands for the offence of čl. 151 st. 3): the bands intersect (two floors, one ceiling), no clash between duties, and čl. 166 is the narrower rule anyway."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZOOU čl. 117–136 against ZI čl. 1, 6, 17–18, 20, 25, 28, 31, 33–34, 47, 52, 59, 62, 81–86, 105, 110–111, 117–118, 136–139, 146, 151, 158–163, 168, 178–179"
+    ],
+    "findings": [
+     "BIH-0451",
+     "BIH-0452",
+     "BIH-0453"
+    ],
+    "note": "ZOOU čl. 117 applies its inspection articles only 'u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'; for the federal inspections of the Federal Administration that law is the ZI (čl. 1, 17, 25, 179). The ZI is also the later act (in force 11 September 2014; the ZOOU 28 June 2005) and repeals federal laws 'u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora' (čl. 178 st. 3). Three collisions recorded as rejected with Settled theorems: the appeal body for a cantonal inspector's decision under federal law (BIH-0451, ZOOU čl. 126 st. 2 tač. 2 vs ZI čl. 137 st. 2, čl. 18 tač. 19; posterior, since the law organising a cantonal inspection is cantonal), the inspection on a person's request (BIH-0452, ZOOU čl. 121 st. 2–3 vs ZI čl. 86 st. 1; express, čl. 117) and the identity card's form (BIH-0453, ZOOU čl. 120 st. 2 vs ZI čl. 34 st. 4; express). No collision in the other pairs the issue names: appeal deadline (ZOOU čl. 126 st. 2, eight days 'ako posebnim zakonom nije određen drugi rok'; ZI čl. 136 st. 1, eight days); appeal against a federal inspector (ZOOU čl. 126 st. 2 tač. 1, 'federalnom ministru čiji je inspektor donio rješenje', reaches no inspector of the Federal Administration, which belongs to no ministry; for inspectors in ministries ZI čl. 137 st. 1 names the same ministry); time to decide the appeal (ZOOU čl. 126 st. 3, 15 days; ZI čl. 138 st. 1, 30 days 'ako posebnim propisom nije određen kraći rok'): two ceilings on one duty, met together, and if the ZI's 30 days were read a contrario as a permission the ZOOU would yield under čl. 117 and the posterior rule; takeover of a failing cantonal inspection (ZOOU čl. 134, the federal inspection informs the cantonal government and inspects itself until the canton starts, costs to the canton) vs ZI čl. 158 st. 2 ('sve one mjere kojima se osigurava obavljanje tih poslova'), čl. 160 (written warning, then the Government) and čl. 47 st. 3 (the federal inspection may do a cantonal inspector's work where the canton has no inspector of the area): čl. 158 st. 2 includes the takeover, čl. 47 st. 3 is a permission for another case and čl. 160 a duty to warn that can be met alongside, so no collision on the ordinary reading; read čl. 47 st. 3 a contrario as a prohibition, the ZOOU would yield (čl. 117, posterior); costs: ZI čl. 49 st. 3 (the Federal Administration bears the costs of inspectors it engages at the Government's request with cantonal consent) is another situation than ZOOU čl. 134 st. 2; reports (ZOOU čl. 132, at least yearly to the Government and the Parliament with proposals; ZI čl. 18 tač. 6–7, čl. 28 st. 6, at least twice yearly to the Government): cumulative duties, met together; cooperation and instructions (ZOOU čl. 133; ZI čl. 18 tač. 8–9, čl. 28 st. 12–13, čl. 158): compatible; inspector's qualifications (ZOOU čl. 118 st. 2, three years; ZI čl. 33, three or five years and special conditions) and authorisation of another civil servant (ZOOU čl. 118 st. 4; ZI čl. 52 st. 1): the ZI's conditions are stricter or the same, both can be met, and ZOOU čl. 117 yields anyway; records (ZOOU čl. 131 st. 2, federal ministers prescribe content and manner; ZI čl. 31 st. 3, the director's rulebook on electronic records and their publication): different objects in part, and the ZOOU yields where they meet (not recorded); ex officio start (ZOOU čl. 121 st. 1; ZI čl. 82), programme (ZOOU čl. 119; ZI čl. 28, 83), police help (ZOOU čl. 122 st. 2; ZI čl. 109), record (ZOOU čl. 124; ZI čl. 110–111, the copy 'ukoliko to objektivne okolnosti dozvoljavaju'), measures (ZOOU čl. 125–126 st. 1; ZI čl. 117–118), follow-up (ZOOU čl. 128; ZI čl. 142, 146, 151, 165 tač. 11), seizure of documents (ZOOU čl. 129 may; ZI čl. 105 must), preventive measures (ZOOU čl. 130; ZI čl. 58–59): the same or compatible."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-upravnom-postupku",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZUP čl. 1–3, 22, 27–35, 80–94, 206–208, 216, 220–228, 236, 244, 267–268 against ZI čl. 57, 76, 81, 110, 118, 133–139, 143, 146"
+    ],
+    "note": "ZI čl. 81 makes the ZUP subsidiary ('U svim pitanjima koja nisu propisana ovim ili drugim zakonom'), and the ZUP leaves special procedures to special federal laws (čl. 2–3) and gives way in its own words where the ZI differs: appeal deadline (čl. 227 st. 1, 15 days 'ako zakonom nije drugačije određeno', vs ZI čl. 136 st. 1, eight days), suspensive effect (čl. 228 st. 2, 'ako je to zakonom predviđeno'), conclusions (čl. 220 st. 1, 4), time to decide the appeal (čl. 244 st. 1, 30 days, as ZI čl. 138), executability (čl. 267 st. 4 as ZI čl. 143 st. 1), appeal body (čl. 222 st. 4, 224 st. 4). Delivery: ZI čl. 133–135 (personal or postal delivery; postal delivery deemed made five working days after registered dispatch) is a special rule of the ZI's procedure against ZUP čl. 80–94, which ZI čl. 81 and ZUP čl. 3 make subsidiary. Conflicts of competence: ZI čl. 56–57 and ZUP čl. 28 agree (Government between federal bodies, Vrhovni sud Federacije between federal and cantonal bodies), and ZUP čl. 28 tač. 4 covers the case ZI čl. 57 st. 2 misprints. No collision, so nothing recorded."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-509",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI: the kinds of decision and conclusion that sort appeal admissibility, deadline and suspensive effect (čl. 48–49, 69, 80, 91, 96, 103, 121–122, 127, 129, 131, 136–137, 144, 146, 155–157); the categories of inspector (federal, cantonal; within the Federal Administration or another body, čl. 56, 137, 168)"
+    ],
+    "note": "Read pairwise in this issue (semantic: BIH-0454, BIH-0455 and the dropped pairs); no discovery schedule written, so not searched by a tool here. The finite-case screen of the act belongs to the retrospective sweep."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZOOU čl. 120–121, 126, 131–134 against ZI čl. 31, 34, 47, 86, 137, 158–160"
+    ],
+    "note": "Yes/no features sort these cases (federal or cantonal inspector, federal or cantonal law, own rights, the canton has an inspector), but the pairs are across two acts and a discovery schedule covers one act and version; not searched by a tool. Read pairwise (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 165–167 (fine bands per offender and offence)"
+    ],
+    "note": "The fines are bands with a floor and a ceiling for each category of offender and offence; run.py's bound outcomes take ceilings only (constants or shares), not floors, so the bands are not searched by a tool. Read: the only offence with two bands (čl. 151 st. 3, in čl. 165 st. 1 tač. 15, st. 2–3 and čl. 166 st. 1–3) has intersecting bands, so no clash between duties, and čl. 166 is the narrower rule."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-509",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 28 st. 4 (30.11.), čl. 30 st. 2–4 (12 working days, doubled, half days), čl. 31 st. 3, 169–171 (60 and 120 days), čl. 32 st. 2 (one year), čl. 35 (30 days, 50%), čl. 50 st. 2, 90 st. 4, 6, 125 (24 hours), čl. 54 st. 2, 55, 57 st. 1, 72, 93, 99 st. 4, 100 st. 2, 111 st. 2, 124, 141, 145 st. 3, 147 st. 3, 155 st. 4 (three days), čl. 80 st. 2 (24 hours), čl. 84 st. 2 (15 days), čl. 86 st. 4 (three and six months), čl. 99 st. 2 (three samples), čl. 103 st. 2, 112 st. 2, 135, 146 st. 2 (five days), čl. 107 st. 1 (48 hours), čl. 122 (two offences, 7, 30, 60 days, two years), čl. 136 st. 1 (eight days), čl. 138 (30 days), čl. 143, 147 (15 days), čl. 144 st. 2 (30 days), čl. 161 st. 1 (ten days), čl. 164 st. 2 (15 days)"
+    ],
+    "note": "Read: each time limit governs a different step, and the only pair fixing different values for one case (čl. 136 st. 1, 3 against čl. 155 st. 4) is recorded (BIH-0454). No schedule written, so no tool search: deferred to the retrospective sweep."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 44, 57 st. 2, 112 st. 2, 121 st. 6–7, 136 st. 3, 30 st. 3, 84 st. 3, 122 st. 2–3, 144 st. 2, 145 st. 1, 4"
+    ],
+    "note": "Read for conditions that can never hold together, the misprinted references of the issue first: čl. 57 st. 2 (agreement reached can hold), čl. 112 st. 2 (the cases of čl. 110 st. 2–3 can hold), čl. 121 st. 6 (costs of the ban of st. 4 are a question of fact), čl. 121 st. 7 and čl. 136 st. 3 (their targets exist), čl. 44 (a reference to annulled text: a mechanical matter, MH-540); čl. 144 st. 2 joins three conditions with 'i' that can hold together; čl. 145 st. 1 and 4 have cases. No dead rule."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZOOU čl. 117–136"
+    ],
+    "note": "Read with the pairs above: ZOOU čl. 126 st. 2 tač. 1 ('federalnom ministru čiji je inspektor') reaches no inspector of the Federal Administration but has cases among inspectors in ministries; čl. 134 st. 1 and 135–136 have cases."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 31 st. 3, 169–171 (60 and 120 days from entry into force), čl. 28 st. 4, 50 st. 2, 90 st. 4, 6, 107 st. 1, 124–125, 141 st. 1, 145 st. 3, 146 st. 2, 147 st. 3, 161 st. 1"
+    ],
+    "note": "Read for duties some case in scope cannot meet: the deadlines counted from the entry into force (11 September 2014) were not past at publication; čl. 147 st. 3 (execution to begin within three days of delivery of the conclusion and be done within 15 days of its adoption) can be met since delivery is made in person or deemed made five working days after dispatch (čl. 133–135); čl. 141 st. 1 counts three days from executability, after the period for performance (čl. 143 st. 1); the 24-hour duties name acts within the inspector's power. No impossible duty."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZOOU čl. 121 st. 3, 126 st. 3"
+    ],
+    "note": "15 days to inspect on a request and inform the applicant, 15 days to decide an appeal: can be met; MH-523 read the rest of the ZOOU."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZI čl. 2 (definitions), čl. 17, 21, 122 st. 2, 177"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: 19 definitions, 8 aliases, one circle (C1, needs_interpretation: 'lista provjera' - ček-lista - lista provjera sačinjena na osnovu zakona …, čl. 2 tač. 5 d), no pair of definitions of one term. Answered by reading: C1 restates the term with its alias and then gives its content (made on the basis of the laws, part of the inspection order, defines the subject, legal basis and measures), so one meaning, harmless. čl. 2 tač. 4 d) cites 'člana 62. stav 2) tačka 1)' for premises (residential premises with a court order), which fixes a reference, not a second meaning."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-upravnom-postupku"
+    ],
+    "note": "The ZOOU and ZUP provisions compared define no term (MH-523 ran definitions.py on the ZOOU: one definition, no circle)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 1 (domain), čl. 55–57, 136–139"
+    ],
+    "note": "Domain: čl. 1 ('jedinstveni postupak inspekcijskog nadzora … odnosi između Federalne uprave i kantonalnih inspekcijskih organa …'). Read for cases with no outcome: a federal–cantonal conflict of competence without agreement (čl. 57 st. 2 misprinted): ZUP čl. 28 tač. 4 via ZI čl. 81; the deadline to appeal a cantonal inspector's decision under federal law (ZI čl. 136 st. 1 names only federal inspectors): ZOOU čl. 126 st. 2 (eight days) or, if ZI čl. 178 st. 3 repealed it, ZUP čl. 227 (15 days) via ZI čl. 81: an outcome either way. No gap."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-509",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 1: the rest of the domain (organisation, inspectors' rights and duties, preventive action)"
+    ],
+    "note": "Not screened for gaps beyond the procedural and federal–cantonal provisions above."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZI čl. 172–176, 178–180; ZOOU čl. 155–156"
+    ],
+    "note": "One version of each act (no amending act in the act lists 2005–2026). The ZI (in force 11 September 2014) replaced the Zakon o inspekcijama u FBiH 69/05 and the Zakon o tržišnoj inspekciji 2/95 (čl. 178 st. 1–2, not in corpus) and repealed federal laws in the part on the single inspection procedure (st. 3) and on the organisation of the federal inspections (čl. 179); procedures begun earlier finish under the old rules (čl. 173) and earlier executable decisions are executed under the rule more favourable to the subject (čl. 174). The ZOOU (28 June 2005) is earlier: BIH-0451–0453 are settled by lex posterior or by ZOOU čl. 117, and the repeal clause points the same way; no pair turns on a date."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "The provisions read set no quotas, shares or composition rules on parts of one whole (ZI čl. 23–25 list inspectorates and inspectors, not shares)."
+   }
+  ]
+ }
+}
