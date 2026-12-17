@@ -37,7 +37,7 @@ slips or `mechanical` defects; the norms concerned carry a condition "reference 
   building permit) against the RS Zakon o uređenju prostora i građenju (location conditions, building permit,
   legalisation regulation): not ingested. The legalisation law (cited by čl. 29 st. 3, čl. 32 st. 5, čl. 36 st. 1
   item к) and st. 5 item в)) is not ingested either.
-  **Ingested in MH-490** (norms of čl. 1–85 in MH-502, see below; čl. 86–199 in MH-503): `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` (40/13 with
+  **Ingested in MH-490** (norms of čl. 1–85 in MH-502, čl. 86–199 and the legalisation law in MH-503, see below): `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` (40/13 with
   106/15, 3/16, 84/19; 84/19 deleted its chapter V on legalisation) and
   `corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata/` (62/18 with 93/22; čl. 8 as 93/22 replaced it deems
   buildings built by the end of 1991, and houses on the 2012–2013 orthophoto, legally built, and čl. 8 st. 8 frees their
@@ -172,3 +172,97 @@ Inside ZUPG čl. 1–85 (for a later find-candidates issue of this act):
   намјене" qualifies all three) and čl. 51 st. 2 (106/15: shortened procedure for the Republic's special-purpose
   plans) against čl. 47 st. 2 (public inspection of at least 30 days "за сва документа"): express exception, probably
   settled by the rulebook under čl. 51 st. 1 (not ingested).
+
+## From the norms of ZUPG čl. 86–199 and the Zakon o legalizaciji bespravno izgrađenih objekata (MH-503)
+
+Leads for MH-494 noticed while extracting ZUPG čl. 86–199 and the whole Zakon o legalizaciji bespravno izgrađenih
+objekata (62/18 with 93/22; ZL below). **Not checked as conflicts**: each needs the candidate stage's reading of scope,
+definitions and transitional articles (`docs/method.md`). The ZPZ provisions the MH-491 table left waiting are read here
+against the two texts.
+
+Against ZPZ:
+
+- **ZPZ čl. 36 st. 1 item к) and ZL čl. 8 st. 8 point at each other.** Item к) (106/22, in force 4 November 2022) frees
+  from the change-of-purpose fee the "легализације објеката који се сматрају легално изграђеним у складу са посебним
+  прописом о легализацији"; ZL čl. 8 st. 8 (93/22, in force 29 September 2022) frees the owners of structures of its st. 1
+  and 2 from the "посебне накнаде за претварање пољопривредног земљишта у грађевинско, у складу са условима прописаним
+  Законом о пољопривредном земљишту". Each defers to the other, and both say "free", so no duty collides. Points to weigh:
+  (a) ZL does not call the čl. 8 procedure legalisation. Its čl. 2 st. 1 defines legalisation as the subsequent issue of
+  location conditions and a building permit, while čl. 8 has a "рјешење којим се утврђује легалност објекта" issued on the
+  owner's request (st. 3), which replaces the permits for houses (st. 6). Item к)'s "легализације" has to be read as that
+  procedure. (b) The answer to MH-491's open question ("whether buildings deemed legally built go through a legalisation
+  request at all"): they do not. They go through a request for the decision on legality. So ZPZ čl. 81 st. 1 ("поднијели
+  су захтјев за легализацију") reaches them only if they also filed a legalisation request. (c) ZL čl. 8 st. 7: an extension
+  or addition built illegally after 1991 or after 2013 "подлијеже легализацији", and st. 8 frees only the owners "објеката
+  из ст. 1. и 2.". Whether the fee is owed for the land under the extension is open.
+- **ZPZ čl. 29 st. 3: which deadline?** The previous state is established where the culture and class changed "након
+  рока до којег се објекти сматрају легално изграђеним у складу са посебним прописом о легализацији". ZL čl. 8 has two
+  such dates: the end of 1991 for every structure (st. 1), and 31 December 2013 for houses under 400 m² and their auxiliary
+  structures on the 2012–2013 orthophoto (st. 2). ZPZ names one "рок". This is an open term (`ambiguity`), or the two dates
+  apply by kind of structure. ZPZ čl. 36 st. 5 item в) (proof "да је објекат изграђен у року у којем се објекти сматрају
+  легално изграђеним") has the same plural problem. The ZL čl. 8 decision itself (st. 1, 2, with the data of st. 4) is
+  that proof.
+- **ZPZ čl. 32 st. 5 and čl. 34 st. 4 item б) fit ZL čl. 6.** Both ask, for legalisation without location conditions or
+  urban-technical conditions, for the geodetic survey of the actually built state made by an authorised surveyor. ZL čl. 6
+  st. 3 item 3) asks for the same survey, and čl. 6 st. 6 drops the subsequent location conditions for completed houses
+  under 400 m². These agree. One caveat: ZL čl. 6 st. 6 brings them back "ако је то потребно за легализацију објеката на
+  државном земљишту".
+- **Agricultural consent before the building permit (ZPZ čl. 34 st. 8, st. 3, st. 5), against the permit lists.**
+  (a) ZUPG čl. 128 st. 1 (documents for the building permit) does not list the agricultural consent. 84/19 čl. 20 deleted
+  item ж) ("друге доказе одређене посебним законима"). St. 2 asks only for proof of payment of "других накнада или такси
+  прописаних посебним законима". (b) ZL čl. 6 st. 3 lists the bases of the combined subsequent building and use permit
+  (houses under 400 m²) and has, in item 9), only the "доказа о плаћеним накнадама које су прописане другим законима".
+  (c) ZUPG čl. 133 st. 2 item ж) does ask for the "рјешење о претварању пољопривредног или шумског земљишта у
+  грађевинско", but only for the special permit for preparatory works. Is ZPZ čl. 34 st. 8 a duty the permit authority must
+  check, or only the investor's? Is a subsequent permit under ZL a "грађевинска дозвола" in its sense? If the ZL list is
+  read as exhaustive, the permit may issue without the consent the ZPZ requires before it. ZL (2018) is the special and
+  earlier law; ZPZ čl. 34 was replaced by 58/19 (17 July 2019), so it is later and more general. That makes it a
+  *posterior generalis* pair to weigh, not settled at sight.
+- **ZPZ čl. 81 and ZL čl. 13 (temporary keeping).** ZPZ čl. 81 st. 1 requires those who built and applied for
+  legalisation to pay the fee "за већ промијењену намјену". ZL čl. 13 keeps a structure that cannot be legalised only
+  temporarily: until the land is brought to its planned purpose (st. 1), or until ownership is resolved (st. 2). In the
+  first case the investor must then remove it (čl. 14). The fee of ZL čl. 13 st. 4 (35% of the ZL čl. 11 fees) is a
+  different charge. Whether the ZPZ fee is owed for a purpose change that the ZL treats as temporary is open.
+- **Greenhouses and garden ponds.** ZUPG čl. 125 st. 1 item в) frees "пластеника намијењених искључиво пољопривредној
+  производњи" from the building permit, and item а) the arrangement of an individual house's parcel (garden pools and the
+  like). ZPZ čl. 36 st. 1 item б) and st. 3 exempt agricultural structures from the fee. Greenhouses are probably
+  agricultural use, not a change of purpose. Likely no candidate.
+
+Between ZUPG and ZL (for a find-candidates issue on these two acts):
+
+- **Connection to infrastructure.** ZUPG čl. 124 st. 3: a structure being built or built without a building permit
+  "не може бити прикључен" to communal and other infrastructure (fined by čl. 185, 84/19). ZL čl. 3 st. 2 makes the
+  legalisation request "основ за … прикључивање на објекте комуналне инфраструктуре" until the procedure ends, and ZL
+  čl. 13 st. 6 lets temporarily kept structures be connected. ZL čl. 4 applies ZUPG only to matters ZL does not regulate,
+  so this is *lex specialis* (ZL), likely settled. But 84/19 (later) rewrote čl. 185 and removed its exception for the
+  deleted čl. 153 st. 7. That is a *posterior generalis* pair worth one look.
+- **Removal orders.** ZUPG čl. 171 st. 1 items ђ)–з) give the inspector demolition powers over structures without a
+  permit. ZL čl. 16 suspends enforcement of a removal decision once a legalisation request is filed (except building begun
+  after 18 July 2018). ZL čl. 17 st. 2 orders demolition without delay for building after its entry into force. ZL is the
+  special law; likely settled.
+- **Transitional overlap.** ZL čl. 18: procedures on requests filed by 31 December 2016 end under ZUPG unless ZL is more
+  favourable. 84/19 čl. 21 then deleted ZUPG chapter V. No provision of ZUPG as amended speaks of pending legalisations.
+  84/19's own transitional and final articles are not applied to the act and were not read here. So which text governs
+  such a procedure after 18 October 2019 is open: read 84/19 in full before calling it a `gap`.
+- **Small houses.** ZUPG čl. 128 st. 3 (no location conditions for houses under 400 m²) and ZL čl. 6 st. 2, čl. 8 st. 2
+  and čl. 12 st. 1 use the same 400 m² threshold, and both except complex structures. They are consistent.
+
+Inside ZUPG čl. 86–199 (for a later find-candidates issue of this act; the norms carry "reference as printed" conditions):
+
+- Shifted references after 84/19 čl. 15 renumbered čl. 110: čl. 111 st. 5 ("правно лице из члана 110. став 7.") and
+  čl. 179 st. 1 item е) ("уговор из члана 110. став 7.") mean the legal person and contract now in st. 8. St. 7 still
+  exists, so neither is a `broken_internal_ref`.
+- čl. 172 st. 6 and 7 cite "лица из става 3." for the Chamber's members, who are listed in st. 4.
+- čl. 183 st. 1 cites "члан 119. став 1." where čl. 119 has one unnumbered paragraph. čl. 184 fines the technical
+  inspection "contrary to čl. 140", which is governed by čl. 142–145.
+- čl. 194 st. 1 item г) cites the deleted čl. 165 st. 2 (already **LINT-00080**).
+- čl. 109 st. 4–5: the investor must report the start of works with the building permit and the supervision contract
+  attached, including for works that need neither (st. 3, čl. 125). This may be an impossible duty.
+- čl. 188 item в) fines a natural-person investor for not delivering the "акт о именовању надзорног органа". čl. 178
+  st. 1 item в) and čl. 118 st. 2 speak of the contract.
+- Deadlines in amending text that run "од дана ступања на снагу овог закона": čl. 191a (106/15), čl. 194 st. 1 item а),
+  st. 5 item в), st. 8 and čl. 189 st. 3 (84/19). Each may mean 40/13 or the amending law.
+- čl. 87 st. 3: two years "од усвајања овог закона" (25 April 2013) to remove architectural barriers, a deadline that has
+  run out. čl. 94 st. 1: eight days for the energy-audit report "од дана повјеравања прегледа".
+- Energy certificates: čl. 92 st. 2 (local register) and čl. 90a st. 4 (84/19: the Fund's single register) both stand,
+  and čl. 94 st. 2 (84/19) still sends each certificate to the local authority.
