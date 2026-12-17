@@ -1377,9 +1377,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3139,9 +3137,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "stale",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3194,9 +3190,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3249,9 +3243,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3304,9 +3296,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3414,9 +3404,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3446,7 +3434,9 @@
      "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
     },
     "definition_defect": {
-     "status": "searched"
+     "owner": "MH-549",
+     "status": "partial",
+     "why": "deferred to it by a record (ledger entry)"
     },
     "finite_case": {
      "owner": null,
@@ -3469,9 +3459,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "partial",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3579,9 +3567,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3634,9 +3620,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "partial",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3689,9 +3673,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3744,9 +3726,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -3799,9 +3779,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -4249,9 +4227,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -5634,9 +5610,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -5964,9 +5938,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -6072,9 +6044,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -6671,9 +6641,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -6999,9 +6967,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -7598,9 +7564,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8248,9 +8212,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8356,9 +8318,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8466,9 +8426,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8521,9 +8479,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8576,9 +8532,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -8741,9 +8695,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -9122,9 +9074,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -9503,9 +9453,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -11053,9 +11001,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -11807,9 +11753,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -12027,9 +11971,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -12351,9 +12293,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -12406,9 +12346,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -12433,9 +12371,9 @@
      "status": "not_applicable"
     },
     "dead_rule": {
-     "owner": null,
+     "owner": "MH-549",
      "status": "partial",
-     "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
+     "why": "deferred to it by a record (ledger entry)"
     },
     "definition_defect": {
      "status": "searched"
@@ -12461,9 +12399,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "partial",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -12624,9 +12560,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -13215,9 +13149,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -13708,9 +13640,7 @@
      "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
     },
     "semantic": {
-     "owner": "MH-541",
-     "status": "pending",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "temporal_scope": {
      "owner": null,
@@ -14230,9 +14160,9 @@
  ],
  "snapshot_commit": "2946c1249352141a2edf7623b22986f5208a2acb",
  "totals": {
-  "clean": 423,
+  "clean": 458,
   "closed_not_clean": 104,
-  "open_dispositioned": 1761,
-  "open_owned": 302
+  "open_dispositioned": 1760,
+  "open_owned": 268
  }
 }
