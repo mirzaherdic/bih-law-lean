@@ -13,9 +13,15 @@ transcription starting with '#' or '=== str. ' are skipped, '+CONT+ ' is dropped
 that ends a printed line may be missing from the transcription (a word hyphenated at the line end, joined).
 
 check(...) returns the problems (empty when the two agree); the ingest scripts call it on every build.
+
+cross_check(...) checks the Cyrillic too, where the outlines can be read glyph by glyph (outline_text.py, MH-455):
+it compares a machine reading of the pages with the transcription word by word, from the act's enacting sentence to
+its 'Број: …' line, and returns every difference that is not one of the act's accepted differences (each a known
+artefact of the reader, with its reason), and every accepted difference that no longer occurs.
 Python 3 standard library plus the vendored pypdf wheel (requirements.txt).
 """
 import argparse
+import difflib
 import re
 import sys
 from pathlib import Path
@@ -103,6 +109,54 @@ def check(transcription: Path, pdf: Path, regions: list[str], drawn: str = "") -
     want = want.replace(SOFT, "-")
     return [f"{transcription.name}: differs from the text layer of {pdf.name}: transcription "
             f"…{have[max(0, j - 30):j]}[{have[j:j + 30]}]… against the PDF …{want[max(0, i - 30):i]}[{want[i:i + 30]}]…"]
+
+
+def transcription_lines(path: Path) -> list[str]:
+    """The transcription's lines as the ingest reads them: comments and page marks skipped, '+CONT+ ' lines joined to
+    the line before, [[x]] read as x."""
+    lines: list[str] = []
+    for line in path.read_text(encoding="utf8").split("\n"):
+        if not line.strip() or line.startswith("#") or line.startswith("=== str. "):
+            continue
+        line = line.replace("[[", "").replace("]]", "")
+        if line.startswith("+CONT+ ") and lines:
+            lines[-1] += " " + line[len("+CONT+ "):]
+        else:
+            lines.append(line)
+    return lines
+
+
+def act_words(lines: list[str], start: str, end: str) -> list[str]:
+    """The words from the first occurrence of start to the end of the first occurrence of end after it."""
+    text = " ".join(" ".join(lines).split())
+    i = text.find(start)
+    j = text.find(end, i + 1) if i >= 0 else -1
+    if i < 0 or j < 0:
+        raise ValueError(f"{start[:40]!r} … {end!r} not found")
+    return text[i:j + len(end)].split()
+
+
+def cross_check(transcription: Path, machine: list[str], start: str, end: str,
+                accepted: "list[tuple[str, str, str]]") -> tuple[list[str], int]:
+    """(problems, words compared): the transcription against a machine reading of the same pages (paragraphs of
+    outline_text.py), word by word between start and end. accepted lists (machine words, transcription words, reason)
+    for differences that are artefacts of the reader (a title set letter-spaced, a hyphen at a line end); each must
+    occur exactly as often as it is listed."""
+    have = act_words(transcription_lines(transcription), start, end)
+    want = act_words(machine, start, end)
+    left = [(m, t) for m, t, _ in accepted]
+    problems = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, want, have, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        pair = (" ".join(want[i1:i2]), " ".join(have[j1:j2]))
+        if pair in left:
+            left.remove(pair)
+            continue
+        problems.append(f"{transcription.name}: the outlines read …{' '.join(want[max(0, i1 - 5):i1])} [{pair[0]}]…, "
+                        f"the transcription has [{pair[1]}]")
+    problems += [f"{transcription.name}: accepted difference [{m}] / [{t}] does not occur" for m, t in left]
+    return problems, len(have)
 
 
 def main() -> int:

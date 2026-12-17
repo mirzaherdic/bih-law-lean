@@ -4,7 +4,7 @@
 # Print To PDF': the Cyrillic letters are drawn as vector outlines, digits, Latin letters and punctuation are text).
 # Rendered page by page with scripts/corpus/render_outlines.py --text (MH-416). The digits, Latin letters and
 # punctuation of this file are checked against the PDF's text layer on every build (check_transcription.py); the
-# Cyrillic letters are not machine-checked. One line per paragraph, list item or title, in reading order (left column,
+# Cyrillic letters are checked word by word against outline_text.py's reading of the outlines (MH-455). One line per paragraph, list item or title, in reading order (left column,
 # then right column); '=== str. N ===' starts gazette page N; '+CONT+ ' marks a line that goes on from the line before
 # (a paragraph broken by the page; a word the page breaks is written whole after the mark); [[x]] would mark a reading the rendering leaves uncertain (none here). Words
 # hyphenated at a line end are joined. The issuer's heading above the act and the form Прилог 1 after it are left out;

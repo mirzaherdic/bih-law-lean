@@ -30,8 +30,12 @@ Sources:
     (render_outlines.py --text) into scripts/corpus/transcribed/; act["read"] = transcribed reads them, and
     check_transcription.py compares their digits, Latin letters and punctuation with the PDF's text layer inside
     act["regions"] on every build. A transcribed amending act gives "transcription_file" and "regions" the same way.
+    The Cyrillic letters are checked too (MH-455): the files are set in the font of 71/23 and 49/23, so outline_text.py
+    reads their outlines with a glyph table per file (scripts/corpus/outline_glyphs/), and act["outline"] (or the
+    amendment's) has every build compare that reading with the transcription word by word (outline_cross_check).
     106/23 (MH-425) is a scan traced to vector paths with no text at all: transcribed the same way from renderings
-    (render_outlines.py), with no "regions", so nothing of it is machine-checked.
+    (render_outlines.py), with no "regions", so nothing of it is machine-checked; its paths do repeat letter by
+    letter, but in shapes of their own, so outline_text.py would need a table made for it from scratch (MH-461).
 
 The RS refund instruction is divided into points ('1. …'), not articles: points_as_articles stores point N as čl. N.
 The FBiH Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (21/09; Croatian gazette text, MH-400) is divided into
@@ -274,6 +278,12 @@ def transcribed(act: dict, offline: bool) -> list[str]:
     problems = []
     if act.get("regions"):
         problems += check_transcription.check(path, raw, act["regions"], act.get("drawn", ""))
+    checked = []   # notes on the outline cross-checks (MH-455)
+    if act.get("outline"):
+        found, note = outline_cross_check(path, raw.read_bytes(), act["outline"], act["start"], act["end"],
+                                          act["gazette"].split(",")[0].split()[-1])
+        problems += found
+        checked.append(note)
     for amendment in act.get("amendments", []):   # an amending act transcribed the same way
         if amendment.get("regions"):
             pdf = lb.folder(act) / "raw" / amendment["file"]
@@ -281,6 +291,12 @@ def transcribed(act: dict, offline: bool) -> list[str]:
                 pdf.write_bytes(lb.fetch(amendment["url"]))
             problems += check_transcription.check(HERE / "transcribed" / amendment["transcription_file"], pdf,
                                                   amendment["regions"])
+            if amendment.get("outline"):
+                found, note = outline_cross_check(HERE / "transcribed" / amendment["transcription_file"],
+                                                  pdf.read_bytes(), amendment["outline"], amendment["start"],
+                                                  amendment["end"], amendment["act"])
+                problems += found
+                checked.append(note)
     if problems:
         raise SystemExit("\n".join(problems))
     lines, uncertain, page = [], [], ""
@@ -300,13 +316,45 @@ def transcribed(act: dict, offline: bool) -> list[str]:
     notes.append(act["transcription_note"] + f" (scripts/corpus/transcribed/{act['transcription']}, one line per paragraph, "
                  "list item or title)." + (" The digits, Latin letters and punctuation of the transcription agree, "
                                            "character by character, with the PDF's text layer (check_transcription.py, "
-                                           "run on every build); the Cyrillic letters were read by hand and are not "
-                                           "machine-checked." if act.get("regions") else
+                                           "run on every build)" + ("; the Cyrillic letters are checked against a "
+                                                                    "machine reading of the outlines (below)."
+                                                                    if act.get("outline") else
+                                                                    "; the Cyrillic letters were read by hand and are "
+                                                                    "not machine-checked.") if act.get("regions") else
                                            " Nothing of it is machine-checked: the PDF has no text."))
+    notes += checked
     if uncertain:
         notes.append("Readings the rendering leaves uncertain (each the only reading that fits the sentence): "
                      + "; ".join(uncertain) + ".")
     return lines
+
+
+def outline_cross_check(path: Path, raw: bytes, cfg: dict, start: str, end: str, issue: str) -> tuple[list[str], str]:
+    """(problems, note): the hand transcription at path against a machine reading of the PDF's outlined glyphs
+    (outline_text.py with the glyph table cfg["table"], made for this file, MH-455), word by word from the enacting
+    sentence to the 'Број: …' line (check_transcription.cross_check). cfg: "table", "pages" (first, last; from 1),
+    "skip_top" / "skip_below" ({page: y}: the running header, other acts and forms on the act's pages; JSON keys are
+    strings), "accepted" ([machine words, transcription words, reason]: artefacts of the reader)."""
+    import outline_text
+    table = HERE / "outline_glyphs" / cfg["table"]
+    first, last = cfg["pages"]
+    pages = {int(k): float(v) for k, v in cfg.get("skip_top", {}).items()}
+    below = {int(k): float(v) for k, v in cfg.get("skip_below", {}).items()}
+    machine = outline_text.checked_lines(raw, table, range(first, last + 1), pages, None, below)
+    words = check_transcription.act_words(machine, start, end)
+    unknown = [w for w in words if outline_text.UNKNOWN in w]
+    if unknown:
+        return [f"{issue}: shapes missing from {table.name}: {unknown[:5]}"], ""
+    problems, count = check_transcription.cross_check(path, machine, start, end, cfg.get("accepted", []))
+    accepted = cfg.get("accepted", [])
+    note = (f"{issue}: the transcription ({path.name}) is checked on every build, word by word from the enacting "
+            f"sentence to the line '{end}', against a machine reading of the PDF's outlined glyphs "
+            f"(scripts/corpus/outline_text.py with the glyph table scripts/corpus/outline_glyphs/{cfg['table']}, made "
+            f"for this file from the table of 49/23, its missing shapes labelled from drawings, MH-455): the {count} "
+            f"words agree" + (" except " + "; ".join(f"'{m}' read for '{t}' ({why})" for m, t, why in accepted)
+                              if accepted else "") + ". "
+            + cfg.get("note", ""))
+    return problems, note.strip()
 
 
 def transcription(name: str) -> str:
@@ -671,6 +719,12 @@ ACTS = [
         # the act before it (p. 39) and ends above the form Прилог 1 (p. 42); the running header (y 765) is left out
         "regions": ["0:0,0,303,430", "0:303,0,595,430", "1:0,0,303,760", "1:303,0,595,760", "2:0,0,303,760",
                     "2:303,0,595,760", "3:0,125,303,760", "3:303,160,595,760"],
+        # MH-455: the outlines read glyph by glyph (PDF pages 1-4 counted from 1): below the act before it on page 1,
+        # above the form Прилог 1 on page 4
+        "outline": {"table": "rs-pravilnik-o-listama-lijekova-44-23.json", "pages": [1, 4], "skip_top": {"1": 430},
+                    "skip_below": {"4": 160},
+                    "accepted": [["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"]],
+                    "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."},
         "transcription_note": "The Fund's PDF (pages 39–43 of the issue) was printed with 'Microsoft: Print To PDF': "
                               "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
                               "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
@@ -732,6 +786,16 @@ ACTS = [
                     "3:60,50,300,715", "3:300,50,560,715", "4:60,50,309,715", "4:309,50,560,715", "5:60,50,300,715",
                     "5:300,50,560,715", "6:60,440,309,715", "6:309,450,560,715"],
         "drawn": "·",
+        # MH-455: the outlines read glyph by glyph (PDF pages 1-7 counted from 1; the running header above y 715, the
+        # forms below y 440 on page 7); the raised dot of čl. 25 st. 2 is a shape of the table ('·')
+        "outline": {"table": "rs-pravilnik-o-svojstvu-osiguranog-lica-48-23.json", "pages": [1, 7],
+                    "skip_top": {str(p): 715 for p in range(1, 8)}, "skip_below": {"7": 440},
+                    "accepted": [["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"],
+                                 ["“ebeba”", "“e-beba”", "'“e-' ends a printed line in čl. 8 st. 3 and the reader joins it "
+                                  "to 'beba”' as a hyphenated word; the hyphen is in the text layer, and the "
+                                  "transcription keeps it as the name 'e-beba' (the page cannot tell the two "
+                                  "apart, and the Fund's draft of March 2023 does not have the sentence)"]],
+                    "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."},
         "transcription_note": "The Fund's PDF (pages 20–28 of the issue) was printed with 'Microsoft: Print To PDF': "
                               "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
                               "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
@@ -748,7 +812,17 @@ ACTS = [
                                    "72-23.txt",
              "transcription": transcription("rs-pravilnik-o-izmjenama-pravilnika-o-postupku-utvrdjivanja-svojstva-"
                                             "osiguranog-lica-72-23.txt"),
-             "regions": ["0:40,470,297,760", "0:297,470,570,760"]},
+             "regions": ["0:40,470,297,760", "0:297,470,570,760"],
+             "start": "На основу члана 26. став 5. и члана 101. тачка 3) Закона о обавезном здравственом осигурању",
+             "end": "Број: 02/002-3054-8/23",
+             # MH-455: the outlines read glyph by glyph (PDF page 1, above the form Прилог 1 that starts at y 470)
+             "outline": {"table": "rs-pravilnik-o-izmjenama-pravilnika-o-svojstvu-osiguranog-lica-72-23.json",
+                         "pages": [1, 1], "skip_below": {"1": 470},
+                         "accepted": [["11/06- 505-63-3/23,", "11/06-505-63-3/23,",
+                                       "the number breaks after a hyphen at a line end and the reader joins the next "
+                                       "line with a space, as it does for any line not going on in lower case"],
+                                      ["П РАВИЛНИК", "ПРАВИЛНИК", "the title is set letter-spaced in a larger size, and the gap after its 'П' is wider than a word space of the text"]],
+                         "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."}},
             {"act": "11/24", "file": "11-24.pdf", "url": fund("2025/12/broj_011-22-24.pdf")},
             {"act": "52/25", "file": "52-25.pdf",
              "url": fund("2025/12/Pravilnik_o_dopuni_Pravilnika_o_utvrdjivanju_svojstva_osig._lica__i_EZK.pdf"),
@@ -846,6 +920,11 @@ ACTS = [
             "st. 5 'из ст. 1, 3. и 4.'; čl. 23 st. 2 'Иноообразац' (three о; 'Инообразац' everywhere else) and čl. 23 "
             "st. 3 'инообрасцима' in lower case; the chapter title 'ПРЕЛАЗНА И ЗАВРШНЕ ОДРЕДБЕ'; 'Брчко Дистрикта' in "
             "čl. 5; the signature 'Бањалука'.",
+            "Not cross-checked by machine (MH-455): the transcriptions of 44/23, 48/23 and 72/23 are checked word by word "
+            "against outline_text.py's reading of their outlines, which are the glyphs of the font of 71/23 and 49/23. "
+            "This PDF's traced paths are not that font: on the act's pages, 26 435 fills fall into 280 distinct shapes, "
+            "none of them in the 49/23 glyph table. The letters do recur as fixed shapes, so outline_text.py could read "
+            "the file with a table labelled for it alone. That work is filed as MH-461.",
         ],
     },
     {
