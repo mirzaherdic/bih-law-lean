@@ -13,6 +13,27 @@ year). An issue whose page lists no act is checked in its free PDF; where that P
 is missing (always, for RS), the script prints the issue as UNCHECKED. `--match .` lists every act, which a round
 can dump once (`--cache DIR`) and match offline against every title in `INDEX.md`.
 
+## Each round, after the amendments are applied (MH-510)
+
+Every round runs these steps on the acts it re-ingested; they come with the round, not as separate issues per act:
+
+1. Apply each amending act as `amend.py` edits in `scripts/corpus/amendments/` (or fetch the official consolidation),
+   re-split, and run the linter on the acts (`scripts/lint/run.py --issue`).
+2. Record the dates: in `meta.json` `validity`, one `provisions` group per amending act with the paragraphs and points
+   it changed or inserted, each date known with evidence (`text`, `reckoned`, `gazette`) or `unknown` with
+   `decided_by`; never guessed (corpus/README.md "Validity dates"). Run `scripts/corpus/validity.py` and
+   `scripts/corpus/validity_lean.py`.
+3. Run the delta on the whole round, once:
+   `python3 scripts/maintenance/delta.py --issue MH-n --md documentation/maintenance/mh-n.md --json
+   documentation/maintenance/mh-n.json --lean BihLaw/Maintenance/MhN.lean` (`docs/method.md`, "Maintenance:
+   amendments"). Work through its actions: re-extract the norms it names, re-read the findings it lists (resolved:
+   `rejected`, "resolved by …"; windows with no common day: `not_genuine_of_endsBefore` after reading; unknown dates:
+   no conclusion), and recheck only its `recheck` ledger entries in the round's applicable-analysis record (with an
+   `amendment_regression` entry per amended act, `unsupported` where the delta says so). Rebuild the ledger.
+4. End with `--strict` passing, and summarise the report in this file's entry for the round.
+
+Bills and drafts are not amendments: they stay in `scripts/lint/drafts/` and out of this procedure.
+
 ## Round 2 (MH-116, 2026-12-15)
 
 All 130 acts in `INDEX.md` (121 of them ingested after round 3, on 2026-12-13 to 12-15). The complete free act lists

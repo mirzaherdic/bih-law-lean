@@ -99,6 +99,14 @@ Techniques: the nine of the applicable-analysis records (`semantic`, `finite_cas
 `impossible_duty`, `definition_defect`, `gap`, `temporal_scope`, `joint_compliance`) and `amendment_regression`
 (pre/post amendment lint, `docs/amendment-lint.md`; maintenance, MH-510).
 
+**Maintenance (MH-510).** A round that changes acts makes their entries stale. `scripts/maintenance/delta.py` reads the
+act's entries in `ledger.jsonl` as they were before the round and calls each `recheck` (it covers the whole act or a
+provision the amendment touched) or `untouched`. The round's record rechecks only the first kind; an `untouched` entry
+is restated with the same provisions for the new fingerprint, its note citing the delta report, so it supersedes the
+stale one. Its `amendment_regression` entry per amended act cites the delta run in `command` (`scripts/screening/check.py`
+accepts it, as it accepts `scripts/lint/amendment.py`): `searched_no_defect` with the lint counts in the note (mechanical
+errors are never findings), or `unsupported` where the delta could not compare the texts.
+
 Domains (`SUMMARY.md`) are a grouping derived from the act's directory name (`DOMAIN_RULES` in
 `scripts/ledger/ledger.py`), first match wins; they are not legal metadata.
 

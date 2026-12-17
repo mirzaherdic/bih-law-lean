@@ -1,0 +1,81 @@
+{
+ "title": "Zakon o probnom registru",
+ "jurisdiction": "fixture",
+ "rank": "law",
+ "gazette": "1/25, 2/26, 3/26",
+ "consolidated": false,
+ "published": {
+  "issue": "1/25",
+  "date": "2025-01-15",
+  "source": "fictional fixture (MH-510): no gazette"
+ },
+ "validity": {
+  "in_force": {
+   "date": "2025-01-23",
+   "evidence": "reckoned",
+   "rule": "published_plus_8",
+   "article": "čl. 7",
+   "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+  },
+  "applies_from": {
+   "date": "2025-01-23",
+   "evidence": "reckoned",
+   "rule": "from_in_force",
+   "article": "čl. 7",
+   "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+  },
+  "ends": {
+   "unrepealed": "fictional fixture: no act list read"
+  },
+  "issue": "MH-510",
+  "provisions": [
+   {
+    "provisions": [
+     "čl. 1",
+     "čl. 2 st. 2"
+    ],
+    "by": "2/26",
+    "published": {
+     "issue": "2/26",
+     "date": "2026-02-10",
+     "source": "fictional fixture (MH-510): no gazette"
+    },
+    "in_force": {
+     "date": "2026-02-18",
+     "evidence": "reckoned",
+     "rule": "published_plus_8",
+     "article": "čl. 4",
+     "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja"
+    },
+    "applies_from": {
+     "date": "2026-03-01",
+     "evidence": "text",
+     "article": "čl. 4",
+     "words": "a primjenjuje se od 01.03.2026. godine"
+    },
+    "note": "čl. 2 st. 2 inserted: the former st. 2 and 3 are st. 3 and 4, renumbered only. čl. 4 st. 2 deleted."
+   },
+   {
+    "provisions": [
+     "čl. 6"
+    ],
+    "by": "3/26",
+    "published": {
+     "unknown": "fictional fixture: the publication day of 3/26 is not given",
+     "decided_by": "the gazette issue that publishes the Government's decision (fictional)"
+    },
+    "in_force": {
+     "unknown": "fictional fixture: the day of entry into force of 3/26 is not given",
+     "decided_by": "the gazette issue that publishes the Government's decision (fictional)"
+    },
+    "applies_from": {
+     "unknown": "fictional fixture: the day of application of 3/26 is not given",
+     "decided_by": "the gazette issue that publishes the Government's decision (fictional)"
+    }
+   }
+  ]
+ },
+ "notes": [
+  "A fictional act for the maintenance delta (scripts/maintenance/delta.py, MH-510): no legal text."
+ ]
+}

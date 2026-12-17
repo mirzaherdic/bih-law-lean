@@ -1,0 +1,45 @@
+[
+ {
+  "op": "replace",
+  "by": "2/26 čl. 1",
+  "article": "čl. 1",
+  "old": "člana 12.",
+  "new": "člana 6."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/26 čl. 2",
+  "article": "čl. 2",
+  "after": 1,
+  "expect": "Zahtjev za upis",
+  "text": "Zahtjev se podnosi elektronskim putem.",
+  "renumber": {
+   "clause": "Dosadašnji st. 2. i 3. postaju st. 3. i 4.",
+   "unit": "paragraph",
+   "from": [
+    2,
+    3
+   ],
+   "to": [
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "2/26 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "expect": "Podaci o vlasniku"
+ },
+ {
+  "op": "replace_article",
+  "by": "3/26 čl. 1",
+  "article": "čl. 6",
+  "expect": "Registar vodi",
+  "paragraphs": [
+   "Registar vodi ministarstvo nadležno za privredu."
+  ]
+ }
+]

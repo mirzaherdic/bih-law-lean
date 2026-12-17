@@ -191,6 +191,9 @@ class Findings(Base):
         rec["techniques"]["amendment_regression"] = [{"state": "searched_no_defect", "provisions": ["1/26"],
                                                       "note": "x"}]
         self.fails(rec, "scripts/lint/amendment.py")
+        for command in ("python3 scripts/lint/amendment.py fixture/x", "python3 scripts/maintenance/delta.py --issue MH-1"):
+            rec["techniques"]["amendment_regression"][0]["command"] = [command]
+            self.assertFalse([e for e in self.errors(rec) if "amendment_regression" in e])  # MH-510: either run
 
     def test_record_missing_entirely(self):
         (self.root / RECORD).unlink()

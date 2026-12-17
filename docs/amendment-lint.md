@@ -167,6 +167,13 @@ cites 'stav 1. tačka c)', čl. 3 'stav 2. alineja 2.', čl. 5 'člana 4. stav 3
 - `edits-items-fixed.json` states all three shifts rightly and corrects the three references: nothing new, three
   clauses agree.
 
+## In maintenance (MH-510)
+
+`scripts/maintenance/delta.py` runs this comparison on every act a maintenance round changed, against the act before
+the round taken from git, so the text before needs no undoing (`amend.invert`'s limit does not apply there): only the
+round's new edits are applied, and they must give `corpus/` word for word. It adds the dates, the findings, the norms
+and the ledger entries the amendment touches (`docs/method.md`, "Maintenance: amendments").
+
 ## Limits
 
 - Mechanical only: a reference that resolves can be wrong in meaning; a "resolved" defect is only gone from the
