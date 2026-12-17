@@ -410,7 +410,10 @@ def join(a: str, b: str, hyphens: list[tuple[str, str]]) -> str:
 def cut(lines: list[str], act: dict) -> list[str]:
     number = lines.index(act["number"])
     start = next(i for i in range(number, len(lines)) if lines[i] == act["start"])
-    end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
+    # A consolidated text established by the Assembly's commission prints its chair's title before the number
+    # ("Predsjedavajuća Komisije za ustavna, Broj: …", 27/24; MH-152): "end" names that line's start.
+    end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i])
+               or ("end" in act and lines[i].startswith(act["end"])))
     # Lines of the issue's masthead that the PDF draws inside the act's text (12/17: the title block of the first
     # page, read after the first column; MH-150), each dropped once and only where the act lists it.
     drop = list(act.get("drop", ()))
@@ -633,6 +636,8 @@ def amending_act_text(raw: bytes, amendment: dict) -> str:
     printed beside it ("1271. PEDAGOŠKE STANDARDE I NORMATIVE", 28/24)."""
     pages = reordered(pdf_text.page_lines(raw, skip_white=True), (), amendment.get("bands"))
     lines, _ = joined_lines(pages, amendment.get("translate"), amendment.get("keep_numbers", False))
+    # the masthead line drawn inside the first page's text (8/24: inside the new čl. 27 st. (1); MH-152)
+    lines = [line for line in lines if not MASTHEAD.match(line)]
     start = next(i for i, line in enumerate(lines) if line == amendment["item"]
                  or line.startswith(amendment["item"] + " "))
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
@@ -644,7 +649,10 @@ def inserted(edit: dict) -> list[str]:
     name them itself ("words": the words the amending article quotes) where the amending act describes a change of
     punctuation in words ("briše se tačka i dodaju se riječi „ i kabinet za ESWL.“", the hospital rulebook's 24/20
     čl. 1): the word diff would take the word before the full stop in, which the amending act does not quote. They
-    must then be the end of new."""
+    must then be the end of new. "added" names them where they are not (an item given new words before its closing
+    semicolon: 'radu;' becoming 'radu kao i … radnji;', 8/24 čl. 13; MH-152)."""
+    if "added" in edit:
+        return [edit["added"]]
     if "words" in edit:
         if not " ".join(edit["new"].split()).endswith(" ".join(edit["words"].split())):
             raise SystemExit(f"edit {edit['by']} {edit['article']}: words {edit['words']!r} do not end the new text")
@@ -659,7 +667,7 @@ def inserted(edit: dict) -> list[str]:
         return [re.sub(r"^\(\d+\)\s*", "", text) for text in edit["paragraphs"]]
     if edit["op"] == "insert_article":
         new = edit["article"]
-        return [new["heading"]] * ("heading" in new) + [re.sub(r"^\(\d+\)\s*", "", text) for text in new["paragraphs"]]
+        return ([new["heading"]] if new.get("heading") else []) + [re.sub(r"^\(\d+\)\s*", "", text) for text in new["paragraphs"]]
     return []
 
 
@@ -667,6 +675,11 @@ def check_inserted(edits: list[dict], texts: dict[str, str]) -> None:
     """Every text an edit inserts is found word for word in the amending act it names ("by": "5/26 čl. 6")."""
     for edit in edits:
         act = edit["by"].split()[0]
+        # "inflected": a case form of words the amending act names in one form ("riječi: “policijski komesar“ u
+        # određenom padežu zamjenjuju se riječima: „direktor Uprave policije“ u odgovarajućem padežu", 8/24 čl. 17;
+        # MH-152), which it need not print
+        if edit.get("inflected"):
+            continue
         for words in inserted(edit):
             if " ".join(words.split()) not in texts[act]:
                 raise SystemExit(f"edit {edit['by']} {edit['article']}: {words!r} not in the text of {act}")
@@ -712,7 +725,8 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
                                                                       else "")] + [a["number"] for a in act["amendments"]]),
         "source_urls": [issue_url(issue)] + [issue_url(a) for a in act["amendments"]],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "consolidated": False,
+        # an official consolidated text with no later amendment applied (27/24, MH-152)
+        "consolidated": bool(issue.get("consolidated")) and not act["amendments"],
         "articles": count_articles(articles),
         # A consolidated text (24/17) is not the act's first publication, which is not read here: no "published".
         **({} if issue.get("consolidated") else {"published": {
