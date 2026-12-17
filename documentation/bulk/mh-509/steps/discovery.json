@@ -1,5 +1,5 @@
 {
- "command": "python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j",
+ "command": "python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pdv-pravilnik-94 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-192 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 usk-zoo-167 zbanke-fbih-90 zbanke-fbih-94 zbanke-rs-111 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j",
  "searched_this_run": [],
  "not_searched": [],
  "over_budget": [],
@@ -244,6 +244,65 @@
    ]
   },
   {
+   "id": "pdv-pravilnik-94",
+   "act": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+   "title": "Pravilnik o primjeni Zakona o PDV čl. 94 st. 5–6: whether a foreign taxable person's request for a VAT refund may be lodged, by the VAT amount claimed and whether the request covers one calendar year",
+   "module": "BihLaw.Discovery.PdvPravilnik94",
+   "input_key": "c43563d4922b0e30aa21b0678a9129b4fa0a3a073750cfa46438e6258bec3a77",
+   "provisions": [
+    "čl. 94 st. 5",
+    "čl. 94 st. 5 (a contrario)",
+    "čl. 94 st. 6",
+    "čl. 94 st. 6 (a contrario)"
+   ],
+   "features": [
+    "annual"
+   ],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 94 st. 1",
+     "status": "unsupported",
+     "why": "who lodges the request and on which form: another question than the amount, with no threshold"
+    },
+    {
+     "provision": "čl. 94 st. 2",
+     "status": "unsupported",
+     "why": "documents to attach: another conduct"
+    },
+    {
+     "provision": "čl. 94 st. 3",
+     "status": "unsupported",
+     "why": "bounds on the period a request covers (months, calendar quarters, a calendar year): another measure and outcome; only the yes/no fact that the period is one calendar year enters the schedule (feature annual)"
+    },
+    {
+     "provision": "čl. 94 st. 4",
+     "status": "unsupported",
+     "why": "a time limit counted to a date of the current year (a computed date relative to the year claimed), another measure"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 0
+    },
+    {
+     "name": "noexc",
+     "kind": "reading",
+     "overlaps": "found",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
    "id": "pkopip-18-2",
    "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
    "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
@@ -403,6 +462,82 @@
    ],
    "known": [],
    "candidates": []
+  },
+  {
+   "id": "rs-zor-192",
+   "act": "rs/zakon-o-radu",
+   "title": "RS Zakon o radu čl. 192 st. 2 and čl. 178 st. 3: the shortest notice of a worker who resigns, in calendar days, and whether the resignation is for the employer's breach of its obligations",
+   "module": "BihLaw.Discovery.RsZor192",
+   "input_key": "a54250c002c8f99a031de216942c15c97fd3b99267a61f73f08b8a4b5b8a1608",
+   "provisions": [
+    "čl. 192 st. 2",
+    "čl. 178 st. 3"
+   ],
+   "features": [
+    "breach"
+   ],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 192 st. 2",
+     "status": "unsupported",
+     "why": "the employer's notice: another situation than a resignation"
+    },
+    {
+     "provision": "čl. 178 st. 2",
+     "status": "unsupported",
+     "why": "a duty on delivery with the same floor of 15 days as čl. 192 st. 2 and no outcome of its own for shorter notices (the form, 'u pisanom obliku', is another conduct)"
+    },
+    {
+     "provision": "čl. 178 st. 4",
+     "status": "unsupported",
+     "why": "a time limit counted from the day the worker learnt of the breach: a period from an event, another measure"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "found",
+     "gaps": "not searched",
+     "unreachable": [],
+     "collisions": 1
+    }
+   ],
+   "known": [
+    {
+     "finding": "BIH-0061",
+     "found": true
+    }
+   ],
+   "candidates": [
+    {
+     "pair": [
+      "čl. 192 st. 2",
+      "čl. 178 st. 3"
+     ],
+     "verdict": "genuine",
+     "witness": {
+      "assignment": 1,
+      "features": {
+       "breach": true
+      },
+      "point": [
+       1
+      ]
+     },
+     "lean": "BihLaw.Discovery.RsZor192.genuine_c192_2_c178_3",
+     "duplicate_of": [
+      {
+       "id": "BIH-0061",
+       "status": "rejected",
+       "kind": "permission_conflict",
+       "scope": "intra_act"
+      }
+     ],
+     "new": false
+    }
+   ]
   },
   {
    "id": "rs-zor-61",
@@ -619,6 +754,43 @@
    "candidates": []
   },
   {
+   "id": "usk-zoo-167",
+   "act": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "title": "USK Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 3–4: a school secretary with a IV-level qualification found in the post, by the years of experience on the day the law entered into force",
+   "module": "BihLaw.Discovery.UskZoo167",
+   "input_key": "f7facde2a2e19bafbc721297154ef23ea8ca45dfc764781b81eaa2a9b03cfc0e",
+   "provisions": [
+    "čl. 167 st. 3",
+    "čl. 167 st. 4"
+   ],
+   "features": [],
+   "outcome": "enum",
+   "outside": [
+    {
+     "provision": "čl. 167 st. 2",
+     "status": "unsupported",
+     "why": "other persons (a VI or VII level) and another question (the professional exam), on experience of another kind: nothing in čl. 167 answers it differently"
+    },
+    {
+     "provision": "čl. 167 st. 4",
+     "status": "unsupported",
+     "why": "the five-year period itself: a time limit counted from the entry into force, another measure (read by the impossible_duty and temporal techniques)"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "none",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
    "id": "zbanke-fbih-90",
    "act": "fbih/zakon-o-bankama",
    "title": "Zakon o bankama FBiH čl. 90 st. 1–3: the largest exposure of a bank to one person or group of connected persons, and the largest unsecured loan, as shares of the bank's Tier 1 capital",
@@ -766,6 +938,67 @@
      "provision": "čl. 95 st. 1",
      "status": "unsupported",
      "why": "a permission to exceed st. 4 and 5 whose condition compares the excess with regulatory capital, two amounts: not a threshold the grid takes. It is the express exception to st. 4 and 5; no collision depends on it"
+    }
+   ],
+   "variants": [
+    {
+     "name": "text",
+     "kind": "text",
+     "overlaps": "none",
+     "gaps": "not searched",
+     "unreachable": [],
+     "collisions": 0
+    }
+   ],
+   "known": [],
+   "candidates": []
+  },
+  {
+   "id": "zbanke-rs-111",
+   "act": "rs/zakon-o-bankama-republike-srpske",
+   "title": "Zakon o bankama Republike Srpske čl. 111 st. 1–3: the largest participation of a bank in one legal person, as shares of its priznati kapital, with and without the Agency's prior consent",
+   "module": "BihLaw.Discovery.ZbankeRs111",
+   "input_key": "4887751f77a53f60c7436da94a1fc390b3d7d1ba36b90db997f2787d07ce24fc",
+   "provisions": [
+    "čl. 111 st. 1",
+    "čl. 111 st. 2",
+    "čl. 111 st. 3 clause 1"
+   ],
+   "features": [
+    "financial",
+    "consent"
+   ],
+   "outcome": "bound",
+   "outside": [
+    {
+     "provision": "čl. 111 st. 1",
+     "status": "unsupported",
+     "why": "a ceiling on the sum of all participations (tač. 2): another amount than the participation in one person"
+    },
+    {
+     "provision": "čl. 111 st. 3",
+     "status": "unsupported",
+     "why": "a share of another measure, the capital of the person invested in: shares of two measures are not compared"
+    },
+    {
+     "provision": "čl. 111 st. 4",
+     "status": "unsupported",
+     "why": "ceilings (25 % and 50 %) on the totals over all persons outside and inside the financial sector: other amounts than the participation in one person"
+    },
+    {
+     "provision": "čl. 111 st. 5",
+     "status": "unsupported",
+     "why": "what counts as participation: it shapes the amount, not a rule on it (see the readings)"
+    },
+    {
+     "provision": "čl. 111 st. 6",
+     "status": "unsupported",
+     "why": "the Agency's criteria for consent (and st. 7 abroad): another conduct; consent enters only as the yes/no feature"
+    },
+    {
+     "provision": "čl. 111 st. 8",
+     "status": "unsupported",
+     "why": "a reference to the exceptions of the limit on fixed assets (čl. 112), another measure; which exceptions carry over is not said"
     }
    ],
    "variants": [

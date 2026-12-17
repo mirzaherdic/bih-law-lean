@@ -10,6 +10,7 @@ article text, and `scripts/discovery/run.py` validates every schedule against `c
 |---|---|
 | `scripts/bulk/triage.py` | leads per act: threshold-shaped clauses grouped by article and measure kind, categories, permissions next to duties, sets, exceptions, composition rules, definitions, bound-order dead-rule leads; ranked by domain impact |
 | `scripts/bulk/batch.py` | the batch runner: `run`, `check` (CI), `record` (a draft applicable-analysis record) |
+| `scripts/bulk/category_screen.py` | MH-538: classes the triage's category (`finite_case`) and composition (`joint_compliance`) leads: `single`, `delegated`, `open`, `sanction`, or `pair` (another rule of the article on the same category value or body, to read); leads only |
 | `scripts/bulk/reading_leads.py` | MH-532: per act, the provisions to read for the reading techniques: express domain clauses with the parts and headings (`gap`), transitional and final provisions and dates (`temporal_scope`), time limits counted from an entry into force, marked where an amending act wrote them (`impossible_duty`), exclusive 'i' leads and references into paragraphs an amendment moved (`dead_rule`); leads only |
 | `documentation/bulk/<id>/batch.json` | a batch's scope and budget, by hand |
 | `documentation/bulk/<id>/steps/` | step outputs (generated) |
@@ -171,3 +172,16 @@ preći'; PDV pravilnik čl. 94: amounts written 'konvertibilnih maraka'); they, 
 category and composition leads went to MH-538. `run.py` now reads whole KM amounts without decimals ('preko 30.000 KM')
 and Roman article numbers (`čl. XII`). The 17 findings these groups and schedules touch were reread
 (`findings_reviewed`): none changed.
+
+**MH-538 (continuation 4).** `run.py` now reads the currency written out ('800 konvertibilnih maraka'), 'Zabranjeno je
+… koje prelazi' as the ceiling of a prohibition, 'može biti najviše do' as a duty's maximum, 'nemaju 30 godina' as
+fewer than 30, and rules read a contrario (cited '… (a contrario)', `docs/method.md`). Four schedules: `zbanke-rs-111`
+(RS Zakon o bankama čl. 111 st. 1–3, no overlap) and `pdv-pravilnik-94` (PDV pravilnik čl. 94 st. 5–6, no overlap, no
+gap; st. 6 an exception to st. 5's a contrario part), MH-531's two deferrals; `usk-zoo-167` (no overlap, no gap) and
+`rs-zor-192` (BIH-0061 found again; the grid's verdict is 'genuine' at the level of conditions, the rejection by lex
+specialis stands) among the counted-unit groups. The 31 counted-unit groups that touch existing findings were read and
+recorded (most are not grid material; class-size bounds on a count as the conduct are not supported), and their
+findings reread (none changed). `scripts/bulk/category_screen.py` classes the triage's 956 category and 261
+composition leads (single, delegated, open, sanction, pair; `steps/category-screen.jsonl`); the 134 pair leads were read
+(no candidate), the rest recorded `unsupported` by class. The 103 counted-unit groups that touch no finding went to
+MH-548. Record: `documentation/screening/mh-538.json`.

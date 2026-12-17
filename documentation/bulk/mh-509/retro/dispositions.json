@@ -135,6 +135,14 @@
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0047": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): state ZRI čl. 71 (group čl. 71/period): a single rule with alternatives (65 years and 20 years of insurance, or 40 years), nothing sets another outcome by the counts; the finding rests on the indent on a ban from work.",
+   "result": "unchanged"
+  },
   "BIH-0049": {
    "checks": [
     "threshold_grid"
@@ -159,12 +167,36 @@
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0055": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): fbih-zor-38 (MH-525) covers both groups of čl. 38 (age and period): BIH-0055 found again by the fresh search, settled by lex specialis as rejected (positive control).",
+   "result": "confirmed"
+  },
   "BIH-0057": {
    "checks": [
     "temporal_scope"
    ],
    "issue": "MH-532",
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
+   "result": "confirmed"
+  },
+  "BIH-0060": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): RS ZOR čl. 264 st. 1 tač. 22 (group čl. 264/period): a single sanction rule on an age (younger than 18); the finding turns on tač. 3.",
+   "result": "unchanged"
+  },
+  "BIH-0061": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): new counted-unit schedule rs-zor-192 (čl. 192 st. 2 against čl. 178 st. 3): BIH-0061 found again; the grid's verdict is 'genuine' because it compares the rules' conditions with the notice in them; as norms, čl. 178 st. 3 (resignations for the employer's breach) is strictly narrower than čl. 192 st. 2 (every resignation), so the rejection by lex specialis stands.",
    "result": "confirmed"
   },
   "BIH-0065": {
@@ -272,6 +304,14 @@
    "note": "As BIH-0091: the Zakon o Agenciji (75/17) is later than the ZoB (27/17), which is all the hypothetical lex posterior of the rejection needs; the exact days are not recorded in corpus/ (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0094": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): FBiH ZoB čl. 51 st. 2 (group čl. 51/period): a single rule with two measures (mandate at most four years; the request at least three months before it ends, a date counted back from an event).",
+   "result": "unchanged"
+  },
   "BIH-0096": {
    "checks": [
     "temporal_scope"
@@ -290,11 +330,28 @@
   },
   "BIH-0100": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "Law (22/25, ukaz 25 March 2025, in force on the eighth day after publication) against a bylaw (90/17) both governing now; 'in force April 2025' is consistent with the corpus record (publication day not recorded), and the conflict does not rest on the day (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-538",
+   "note": "Law (22/25, ukaz 25 March 2025, in force on the eighth day after publication) against a bylaw (90/17) both governing now; 'in force April 2025' is consistent with the corpus record (publication day not recorded), and the conflict does not rest on the day (MH-532). threshold_grid (MH-538): Odluka o saglasnostima čl. 6 (groups count and period): the board's size and one member's language and residence (a jointly satisfiable composition), the kinds of experience and the age of documents (other questions).",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
+  },
+  "BIH-0101": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): Odluka o saglasnostima čl. 6 (groups count and period): the board's size and one member's language and residence (a jointly satisfiable composition), the kinds of experience and the age of documents (other questions).",
+   "result": "unchanged"
+  },
+  "BIH-0102": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): Odluka o saglasnostima čl. 8 st. 2 (group čl. 8/period): a single rule (the same risk-experience floors as čl. 7 st. 11).",
+   "result": "unchanged"
   },
   "BIH-0107": {
    "checks": [
@@ -367,6 +424,22 @@
    ],
    "issue": "MH-531",
    "note": "ZoB FBiH čl. 35 st. 4–5: ratios and two different duties (unsupported); the rejection turns on the notice periods (15 and 7 days), compatible duties (MH-531).",
+   "result": "unchanged"
+  },
+  "BIH-0135": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): Odluka o saglasnostima čl. 7 (groups count and period): the management board's size and one member's language (jointly satisfiable), experience floors joined by 'odnosno' as alternatives of one permission.",
+   "result": "unchanged"
+  },
+  "BIH-0136": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): Odluka o saglasnostima čl. 8 st. 2 (group čl. 8/period): a single rule (the same risk-experience floors as čl. 7 st. 11).",
    "result": "unchanged"
   },
   "BIH-0140": {
@@ -483,11 +556,12 @@
   },
   "BIH-0188": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-538",
+   "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532). threshold_grid (MH-538): FBiH ZPIO čl. 49 st. 1 tač. c (group čl. 49/date): a single rule, the date range of defence injuries; st. 2's exclusions are not on dates.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0189": {
    "checks": [
@@ -513,6 +587,14 @@
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
   },
+  "BIH-0194": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): RS ZPIO čl. 14 and čl. 19 (groups age and period): a definition by age with a computed condition (can complete 15 years of insurance by 65), and a single rule with a threshold by reference to čl. 41.",
+   "result": "unchanged"
+  },
   "BIH-0196": {
    "checks": [
     "temporal_scope"
@@ -520,6 +602,14 @@
    "issue": "MH-532",
    "note": "Dates do not decide the result: the reasoning names lex posterior or an amendment only to say it does not order the two norms (one consolidated act, different ranks or different legal orders) or reads the text as amended; no validity window is in question, so BihLaw/Temporal.lean has nothing to add (MH-532).",
    "result": "confirmed"
+  },
+  "BIH-0205": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): FBiH ZPIO čl. 49 st. 1 tač. c (group čl. 49/date): a single rule, the date range of defence injuries; st. 2's exclusions are not on dates.",
+   "result": "unchanged"
   },
   "BIH-0207": {
    "checks": [
@@ -547,11 +637,12 @@
   },
   "BIH-0214": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "The dates are conditions of the rules (periods of service 1973–1992, 1990–1992), not validity windows; unchanged (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-538",
+   "note": "The dates are conditions of the rules (periods of service 1973–1992, 1990–1992), not validity windows; unchanged (MH-532). threshold_grid (MH-538): RS ZPIO čl. 37 and Sporazum BiH–SRJ čl. 41 (date groups): dates bounding periods of service (a computed period) in two acts of different legal orders; within the Sporazum st. 3 and st. 5 share the dates and st. 5 is the special case of the active military person by its own words.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0216": {
    "checks": [
@@ -763,11 +854,12 @@
   },
   "BIH-0262": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): USK Zakon o predškolskom odgoju čl. 65 (group čl. 65/period): the same five-year floor in st. 3 and in the exception of st. 6, which changes the qualification, not the years.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0263": {
    "checks": [
@@ -795,11 +887,12 @@
   },
   "BIH-0266": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): USK Zakon o predškolskom odgoju čl. 5 (group čl. 5/period): definitions (programme types by hours, early age by months) to which the law attaches no rule; the shared 6 hours of st. 5–6 is a lead left to MH-548 (with the bylaw's staffing table); the finding (who adopts the standards) does not turn on it.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0267": {
    "checks": [
@@ -811,11 +904,12 @@
   },
   "BIH-0268": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: The error helps the finding: both provisions are 19/23 text and have governed together since 26 Sep 2023, so posterior has nothing to order even if amendments were dated by the amending act. The conflict stands as written; only the text note is wrong. Checked: USK primary law edit list and meta.json: 20/24 čl. 1 edits only čl. 138 st. 1 (inserts 'VI ili' and 'viša školska sprema'); law in force 26 Sep 2023 (čl. 170), so the Government's six months of čl. 164 ran to 26 Mar 2024.",
-   "result": "corrected"
+   "issue": "MH-533, MH-538",
+   "note": "does not rest on dates: The error helps the finding: both provisions are 19/23 text and have governed together since 26 Sep 2023, so posterior has nothing to order even if amendments were dated by the amending act. The conflict stands as written; only the text note is wrong. Checked: USK primary law edit list and meta.json: 20/24 čl. 1 edits only čl. 138 st. 1 (inserts 'VI ili' and 'viša školska sprema'); law in force 26 Sep 2023 (čl. 170), so the Government's six months of čl. 164 ran to 26 Mar 2024. threshold_grid (MH-538): USK ZOO čl. 138 (group čl. 138/period): the director's experience floor and the acting director's term answer different questions.",
+   "result": "corrected (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0269": {
    "checks": [
@@ -827,19 +921,21 @@
   },
   "BIH-0270": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): usk-pson-40 (MH-525) covers čl. 40/count: BIH-0270 found again at exactly 400 pupils, genuine (positive control).",
+   "result": "confirmed (temporal_scope); confirmed (threshold_grid)"
   },
   "BIH-0271": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: An intra-provision band overlap. Not temporal. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion.",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "does not rest on dates: An intra-provision band overlap. Not temporal. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion. threshold_grid (MH-538): the group čl. 41/period is usk-pson-41's (incumbents' experience, MH-531: no overlap; the gap at 25 years is BIH-0449); BIH-0271 rests on st. 3's pupil bands, which that group does not take.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0272": {
    "checks": [
@@ -923,11 +1019,12 @@
   },
   "BIH-0282": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): USK ZSO čl. 132 (group čl. 132/period): an eligibility floor (3 years) and a duration (at most 180 days) answer different questions; the finding sets six months (čl. 128) against 180 days, units never converted, on the conditions of each engagement.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0283": {
    "checks": [
@@ -949,17 +1046,18 @@
    "checks": [
     "threshold_grid"
    ],
-   "issue": "MH-531",
-   "note": "new counted-unit schedule usk-pson-41 (the bylaw's čl. 41 st. 4): a gap at exactly 25 years; for secretaries the law's čl. 167 st. 4 gives the outcome, so the finding's conflict for more than 25 and less than 30 years stands; the bookkeeper's gap is BIH-0449 (MH-531).",
-   "result": "unchanged"
+   "issue": "MH-531, MH-538",
+   "note": "new counted-unit schedule usk-pson-41 (the bylaw's čl. 41 st. 4): a gap at exactly 25 years; for secretaries the law's čl. 167 st. 4 gives the outcome, so the finding's conflict for more than 25 and less than 30 years stands; the bookkeeper's gap is BIH-0449 (MH-531). threshold_grid (MH-538): new counted-unit schedule usk-zoo-167 (the law's čl. 167 st. 3–4): no overlap, no gap at 30 years; st. 4's outcome for fewer than 30 years (acquire the qualification within five years) is the one BIH-0285 sets against the bylaw.",
+   "result": "unchanged; unchanged (MH-538)"
   },
   "BIH-0286": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "rests on dates: The conflict needs the 2018 standards to govern beside the 2026 law, and they do through čl. 96 st. 2, as stated. The dates are right. Checked: USK preschool law 5/26 meta.json (published 10 Mar 2026; čl. 98 eighth day, so 18 Mar 2026), čl. 65 st. 3, čl. 96 st. 1–2 (old standards 27/18, 31/21, 26/22, 25/25 kept 'do donošenja' new ones); standards meta.json (27/18 of 7 Sep 2018, in force on adoption 28 Aug 2018) and čl. XII st. 1; standards edit list (no edit to the three-year condition).",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "rests on dates: The conflict needs the 2018 standards to govern beside the 2026 law, and they do through čl. 96 st. 2, as stated. The dates are right. Checked: USK preschool law 5/26 meta.json (published 10 Mar 2026; čl. 98 eighth day, so 18 Mar 2026), čl. 65 st. 3, čl. 96 st. 1–2 (old standards 27/18, 31/21, 26/22, 25/25 kept 'do donošenja' new ones); standards meta.json (27/18 of 7 Sep 2018, in force on adoption 28 Aug 2018) and čl. XII st. 1; standards edit list (no edit to the three-year condition). threshold_grid (MH-538): USK PSiN PO čl. XII st. 1 (group čl. XII/period; st. 4–8 are usk-pspo-12's): the bylaw's three years against the law's five (čl. 65 st. 3) is law against bylaw, another act, which a schedule does not take; USK Zakon o predškolskom odgoju čl. 65 (group čl. 65/period): the same five-year floor in st. 3 and in the exception of st. 6, which changes the qualification, not the years.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0287": {
    "checks": [
@@ -1059,19 +1157,21 @@
   },
   "BIH-0299": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): class-size bounds (groups count): bounds on a count as the conduct, which run.py's bound outcome (ceilings in KM) does not take, and a lawful/unlawful classification would put the size into each rule's scope (as rs-zor-192 shows); the finding stands on its own certified modules (RS ZOVO čl. 48 and čl. 99).",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0301": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): class-size bounds (groups count): bounds on a count as the conduct, which run.py's bound outcome (ceilings in KM) does not take, and a lawful/unlawful classification would put the size into each rule's scope (as rs-zor-192 shows); the finding stands on its own certified modules (RS ZSO čl. 55 and čl. 93).",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0302": {
    "checks": [
@@ -1355,19 +1455,21 @@
   },
   "BIH-0344": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): RS Zakon o predškolskom vaspitanju čl. 87 (group čl. 87/period): eligibility floors of different persons (director, assistant director) and a date counted back from the end of the mandate; the finding sets the RS law against the state Okvirni zakon.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0345": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "the reasoning names posterior (or repeal) only to say it does not decide: different legal orders or ranks, or one act (every such sentence screened by script); the conclusion does not rest on dates threshold_grid (MH-538): RS Zakon o predškolskom vaspitanju čl. 87 (group čl. 87/period): eligibility floors of different persons (director, assistant director) and a date counted back from the end of the mandate; the finding sets the RS law against the state Okvirni zakon.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0346": {
    "checks": [
@@ -1441,21 +1543,31 @@
    "note": "does not rest on dates: Rejected because the situations do not overlap. Posterior is only the fallback, and its dates are right. Checked: Auxiliary posterior claim: same dates as BIH-0353 (18/03 in force 1 Jul 2003; 63/08 in force 13 Aug 2008).",
    "result": "confirmed"
   },
+  "BIH-0355": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): class-size bounds (groups count): bounds on a count as the conduct, which run.py's bound outcome (ceilings in KM) does not take, and a lawful/unlawful classification would put the size into each rule's scope (as rs-zor-192 shows); the rejection reads čl. 49 st. 2 and čl. 99 together (RS ZOVO čl. 99).",
+   "result": "unchanged"
+  },
   "BIH-0356": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "Lex specialis and posterior agree (81/22, September 2022, against the RS Zakon o radu 1/16); the express clause decides it anyway; unchanged (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-538",
+   "note": "Lex specialis and posterior agree (81/22, September 2022, against the RS Zakon o radu 1/16); the express clause decides it anyway; unchanged (MH-532). threshold_grid (MH-538): RS ZOR čl. 39 (group čl. 39/period): rules on different measures (a break of less than 30 days, five years before a pension, five working days after expiry), periods counted from events; the finding sets the school law against st. 5.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0357": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-532",
-   "note": "As BIH-0356 (81/22 later and special; the express clause of the Zakon o radu decides); unchanged (MH-532).",
-   "result": "confirmed"
+   "issue": "MH-532, MH-538",
+   "note": "As BIH-0356 (81/22 later and special; the express clause of the Zakon o radu decides); unchanged (MH-532). threshold_grid (MH-538): RS ZOVO čl. 134 (group čl. 134/period): the outcome is a computed date, and st. 4 is an express exception.",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
   },
   "BIH-0358": {
    "checks": [
@@ -1496,6 +1608,14 @@
    "issue": "MH-533",
    "note": "does not rest on dates: Rejected by specialis (an emeritus is a retired full professor). Not temporal. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion.",
    "result": "confirmed"
+  },
+  "BIH-0374": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): RS Zakon o predškolskom vaspitanju čl. 31 st. 7 (group čl. 31/period): a single rule on the norms for the five-to-six age group.",
+   "result": "unchanged"
   },
   "BIH-0375": {
    "checks": [
@@ -1627,11 +1747,20 @@
   },
   "BIH-0399": {
    "checks": [
-    "temporal_scope"
+    "temporal_scope",
+    "threshold_grid"
    ],
-   "issue": "MH-533",
-   "note": "does not rest on dates: Cantonal law against federal law; posterior is expressly not used. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion (65/13 adding čl. 9 st. 3 is a text point, not an ordering).",
-   "result": "confirmed"
+   "issue": "MH-533, MH-538",
+   "note": "does not rest on dates: Cantonal law against federal law; posterior is expressly not used. Checked: explanation and rejected_reason read in findings/findings.json; no date or later-text claim carries the conclusion (65/13 adding čl. 9 st. 3 is a text point, not an ordering). threshold_grid (MH-538): USK ZPS čl. 125 (group čl. 125/period): the same five-year floor stated twice for the same members, and a date counted back from the end of the mandate; FBiH Zakon o ministarskim … imenovanjima čl. 8 (group čl. 8/period): a single rule (applications open at least 14 days from the advertisement).",
+   "result": "confirmed (temporal_scope); unchanged (threshold_grid)"
+  },
+  "BIH-0401": {
+   "checks": [
+    "threshold_grid"
+   ],
+   "issue": "MH-538",
+   "note": "threshold_grid (MH-538): FBiH Zakon o ministarskim … imenovanjima čl. 8 (group čl. 8/period): a single rule (applications open at least 14 days from the advertisement).",
+   "result": "unchanged"
   },
   "BIH-0407": {
    "checks": [
@@ -1681,13 +1810,29 @@
  "owners": [
   {
    "domains": null,
-   "issue": "MH-538",
+   "issue": null,
    "techniques": [
     "threshold_grid",
     "finite_case",
     "joint_compliance"
    ],
-   "what": "bulk continuation 4 (the rest of MH-531): counted-unit schedules (MH-525 merged), the RS Zakon o bankama čl. 111 and PDV pravilnik čl. 94 schedules (run.py words first), the 959 category and 261 composition leads, and the threshold rechecks of the findings those touch; MH-531 did the 74 KM and percent groups (documentation/screening/mh-531.json)"
+   "what": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
+  },
+  {
+   "domains": null,
+   "issue": "MH-548",
+   "techniques": [
+    "threshold_grid"
+   ],
+   "what": "bulk continuation 6 (rest of MH-538): the 103 counted-unit groups that touch no finding (53 acts; the ledger entries deferred to MH-548 name them) and the lead of the USK predškolski čl. 5 st. 5–6 with the bylaw's staffing table; the ledger entries deferred to MH-548 name its acts (retro.py takes deferrals first, so this line documents the owner and the dispositioned rule above covers the rest)"
+  },
+  {
+   "domains": null,
+   "issue": null,
+   "techniques": [
+    "definition_defect"
+   ],
+   "what": "closed: MH-532 reran definitions.py on its acts as they are now and MH-538 on the act MH-524 changed (17 definitions, no question); no snapshot act has definition_defect open"
   },
   {
    "domains": [
@@ -1751,14 +1896,6 @@
     "amendment_regression"
    ],
    "what": "maintenance (scripts/maintenance/delta.py): amendment lint of acts amendment.py could not take here or that change later"
-  },
-  {
-   "domains": null,
-   "issue": "MH-538",
-   "techniques": [
-    "definition_defect"
-   ],
-   "what": "definition entries still open after MH-509 (units coverage.py lists unread, or acts changed since): rerun definitions.py with the batch"
   }
  ],
  "reading_rest_of_act": {
@@ -1789,11 +1926,15 @@
    "definition_defect: every definitions.py question touching an existing finding's terms (ZJN 'ugovorni organ', 'stvari' in the Brčko, FBiH and RS property laws, the RS Zakon o bankama glossary, RS Zakon o radu 'pravilnik o radu') read: none a defect, so the findings they touch keep their reading",
    "MH-532: the 64 findings of these domains whose reasoning turns on dates or a later text rechecked against meta.json validity and the generated modules: none changes (findings_reviewed); BIH-0179 and BIH-0210 read 'ovog zakona' in inserted articles as the amending act, the counter-reading of BIH-0423 and BIH-0426",
    "threshold_grid (MH-531): the 15 findings the KM and percent groups touch reread against the groups (findings_reviewed): none changed; odvi-fbih-9's only raw collision is settled",
-   "temporal_scope: the 137 findings of education, property, internal affairs, spatial planning, constitutions, elections and other whose reasoning mentions posterior, repeal or ceasing to apply rechecked (MH-533): 118 do not rest on dates; the 19 that do (BIH-0029, 0240, 0245, 0247, 0253, 0284, 0286, 0327, 0353, 0360, 0375, 0384, 0391, 0395, 0407, 0409, 0410, 0416, 0418) agree with meta.json, the acts' final articles, the edit lists, the generated validity modules (BIH-0327, 0384) and their Lean enacted dates"
+   "temporal_scope: the 137 findings of education, property, internal affairs, spatial planning, constitutions, elections and other whose reasoning mentions posterior, repeal or ceasing to apply rechecked (MH-533): 118 do not rest on dates; the 19 that do (BIH-0029, 0240, 0245, 0247, 0253, 0284, 0286, 0327, 0353, 0360, 0375, 0384, 0391, 0395, 0407, 0409, 0410, 0416, 0418) agree with meta.json, the acts' final articles, the edit lists, the generated validity modules (BIH-0327, 0384) and their Lean enacted dates",
+   "threshold_grid (MH-538): the 31 findings the counted-unit groups touch reread against the groups and the schedules (findings_reviewed): none changed. Most groups are not grid material: a single rule, two rules that answer different questions, eligibility floors of different persons, periods counted from events or computed dates, class-size bounds on a count as the conduct (run.py takes ceilings in KM only), or law against bylaw; each is recorded unsupported with its reason, never as no defect",
+   "MH-538 schedules: pdv-pravilnik-94 (no overlap, no gap; the noexc variant shows the collision st. 6's exception removes), zbanke-rs-111 (no overlap), usk-zoo-167 (no overlap, no gap)",
+   "finite_case, joint_compliance (MH-538): scripts/bulk/category_screen.py over the 1 217 triage leads (956 category, 261 composition): 134 pair leads read with their partners (express exceptions, tables, calculation procedures, rules on different classes; every composition jointly satisfiable), the rest recorded unsupported by class (single 763 + 149, delegated 94 + 15, open 51, sanction 10 + 1); no candidate"
   ],
   "duplicates": [
    "discovery: BIH-0075, BIH-0084 (MH-508 schedules), BIH-0055 and BIH-0270 (MH-525 schedules) found again by the thirteen schedules of the scope (answers of their fresh searches, keys unchanged)",
-   "threshold_grid (MH-531): BIH-0192 found again by fpio-140 (positive control)"
+   "threshold_grid (MH-531): BIH-0192 found again by fpio-140 (positive control)",
+   "threshold_grid (MH-538): BIH-0061 found again by rs-zor-192 (settled on reading: lex specialis at the level of the norms' situations; the grid's condition-level verdict is genuine)"
   ],
   "new_candidates": [
    "BIH-0419 (definition_defect, USK Zakon o prostornom uređenju i građenju čl. 4 tač. qq / čl. 91 st. 1-2, 'Investitor')",
@@ -1813,7 +1954,8 @@
   "retro.py build: under 5 s (findings screen of 410 findings, progress of 259 acts x 10 techniques)",
   "MH-532 (reading techniques, 7 domains, wall clock 2026-12-17 07:52-08:35 UTC, one session): reading_leads.py over the 128 acts (7 771 articles) 40 s, listing 116 domain clauses, 577 transitional and final provisions, 289 dated provisions, 140 time limits counted from an entry into force (42 in amended text), 42 exclusive-'i' and 104 moved-reference leads; reading the leads, checking each amended time limit against the edit list and the dates, and writing the 12 candidates took about 20 minutes (about 380 acts or 3 000 lead provisions an hour for the scripted screen, not a reading of whole acts); the 64 findings' dates about 5 minutes; 23 small acts (about 250 articles) read whole in about 10 minutes (about 1 500 articles an hour, small bylaws against their law); definitions.py rerun on the 128 acts 4 s; record, ledger and checkpoint generated by script",
   "MH-531: the 74 KM and percent groups (43 acts with the counted-unit ones, 158 provisions of the groups) read and dispositioned, six schedules written and searched (three KM or share, three counted units), 17 findings reread, in about 2 hours of session time (about 20 acts and 80 group provisions per hour); a fresh Lean search of a new schedule takes 1–2 s once the library is built (lake build about 3 min on the shared host)",
-  "MH-533 reading: 98 acts, 8 761 articles; reading_screen.py over the 100 acts 4 s (1 928 leads: 85 domain, 1 190 transitional, 221 deadlines, 217 exclusive, 215 amended references); the leads and the whole text of 23 acts read by six parallel readers in 10–17 minutes each (about 25 minutes wall-clock, i.e. about 230 acts or 4 600 lead provisions per hour), 42 raw candidates, 8 reread and recorded in about 50 minutes; temporal recheck of 137 findings: 63 settled by a script screen, 74 read in 10 minutes by one reader; definitions.py rerun over the 100 acts 4 s"
+  "MH-533 reading: 98 acts, 8 761 articles; reading_screen.py over the 100 acts 4 s (1 928 leads: 85 domain, 1 190 transitional, 221 deadlines, 217 exclusive, 215 amended references); the leads and the whole text of 23 acts read by six parallel readers in 10–17 minutes each (about 25 minutes wall-clock, i.e. about 230 acts or 4 600 lead provisions per hour), 42 raw candidates, 8 reread and recorded in about 50 minutes; temporal recheck of 137 findings: 63 settled by a script screen, 74 read in 10 minutes by one reader; definitions.py rerun over the 100 acts 4 s",
+  "MH-538 (one session, 2026-12-17): run.py extensions with tests and four schedules (validated and searched, about 2 s of Lean each); 31 counted-unit groups read in full and 31 findings reread (about 40 minutes); scripts/bulk/category_screen.py over 1 217 leads in under 3 s, the 134 pair leads read in about 20 minutes; batch run 58 s (triage of 229 acts again because the schedules changed)"
  ],
  "unextracted": {
   "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine": {

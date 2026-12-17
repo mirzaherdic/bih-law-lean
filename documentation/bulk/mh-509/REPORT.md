@@ -12,8 +12,8 @@ resolution (`steps/select.json`); `check` warns when an act has changed since.
 | Step | Seconds |
 |---|---:|
 | select | 0.1 |
-| triage | 82.8 |
-| discovery | 0.6 |
+| triage | 57.1 |
+| discovery | 0.4 |
 | definitions | 10.7 |
 | joint | 0.0 |
 
@@ -23,14 +23,14 @@ Acts: 229 (229 with extracted norms).
 
 | Technique | Done by the batch | Left |
 |---|---|---|
-| threshold_grid | 19 schedules searched (fresh Lean search) | 205 eligible groups without a schedule (205 a schedule can take now, 0 whose units run.py does not take yet); 50 provisions unsupported; 0 over budget |
-| finite_case | 12 schedules with features | 956 category leads (reading or a schedule) |
+| threshold_grid | 23 schedules searched (fresh Lean search) | 200 eligible groups without a schedule (200 a schedule can take now, 0 whose units run.py does not take yet); 65 provisions unsupported; 0 over budget |
+| finite_case | 15 schedules with features | 956 category leads (reading or a schedule) |
 | definition_defect | definitions.py over 229 acts: 1725 definitions | 59 questions to read |
 | joint_compliance | 5 pilot results | 261 composition leads (experimental; by hand) |
 | dead_rule | 0 bound-order leads | the reading |
 | semantic, impossible_duty, gap, temporal_scope | nothing (no tool) | the reading |
 
-Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 zbanke-fbih-90 zbanke-fbih-94 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j`.
+Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 fpio-140 odvi-fbih-9 pdv-pravilnik-94 pkopip-18-2 pkopip-18-3 pppnip-24 rs-zor-192 rs-zor-61 rs-zpio-85 usk-pson-40 usk-pson-41 usk-pspo-12 usk-zoo-167 zbanke-fbih-90 zbanke-fbih-94 zbanke-rs-111 zjn-108 zjn-14 zjn-61 zjn-87 zjn-93 zkonc-rs-30j`.
 
 ## Acts
 
@@ -62,7 +62,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice | health | 0 | 0 | 0 | 0 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti | education | 0 | 0 | 2 | 6 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-obrazovanju-odraslih | education | 0 | 0 | 0 | 32 (1) | — | 1 |
-| canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju | education | 0 | 0 | 3 | 5 (0) | — | 0 |
+| canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju | education | 1 | 2 | 2 | 5 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona | internal-affairs | 0 | 0 | 3 | 6 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju | education | 0 | 0 | 3 | 6 (0) | — | 0 |
 | canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija | education | 0 | 0 | 0 | 12 (0) | — | 0 |
@@ -189,7 +189,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje | education | 0 | 0 | 0 | 1 (0) | — | 0 |
 | rs/ustav-republike-srpske | constitutions | 0 | 0 | 0 | 0 (0) | MH-364 | 0 |
 | rs/zakon-o-agenciji-za-bankarstvo-republike-srpske | banking | 0 | 0 | 0 | 6 (0) | — | 0 |
-| rs/zakon-o-bankama-republike-srpske | banking | 0 | 0 | 4 | 53 (1) | — | 1 |
+| rs/zakon-o-bankama-republike-srpske | banking | 1 | 6 | 3 | 53 (1) | — | 1 |
 | rs/zakon-o-koncesijama | procurement | 1 | 2 | 9 | 10 (0) | — | 0 |
 | rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata | property | 0 | 0 | 0 | 2 (0) | — | 0 |
 | rs/zakon-o-nasljedjivanju | property | 0 | 0 | 0 | 3 (0) | — | 0 |
@@ -203,7 +203,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju | education | 0 | 0 | 6 | 2 (0) | — | 0 |
 | rs/zakon-o-premjeru-i-katastru-nepokretnosti | property | 0 | 0 | 0 | 6 (0) | — | 0 |
 | rs/zakon-o-premjeru-i-katastru-republike-srpske | property | 0 | 0 | 3 | 39 (2) | — | 2 |
-| rs/zakon-o-radu | labour | 1 | 1 | 11 | 14 (1) | — | 1 |
+| rs/zakon-o-radu | labour | 2 | 4 | 9 | 14 (1) | — | 2 |
 | rs/zakon-o-sportu-republike-srpske | other | 0 | 0 | 3 | 36 (4) | — | 4 |
 | rs/zakon-o-srednjem-obrazovanju-i-vaspitanju | education | 0 | 0 | 6 | 23 (0) | — | 0 |
 | rs/zakon-o-stvarnim-pravima | property | 0 | 0 | 0 | 11 (1) | — | 1 |
@@ -237,7 +237,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama | procurement | 0 | 0 | 1 | 0 (0) | — | 0 |
 | state/pravilnik-o-pracenju-postupaka-javnih-nabavki | procurement | 0 | 0 | 0 | 1 (0) | — | 0 |
 | state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini | taxes | 0 | 0 | 5 | 13 (0) | — | 0 |
-| state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost | taxes | 0 | 0 | 6 | 14 (0) | — | 0 |
+| state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost | taxes | 1 | 4 | 5 | 14 (0) | — | 0 |
 | state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza | taxes | 1 | 2 | 0 | 6 (0) | — | 0 |
 | state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa | procurement | 0 | 0 | 0 | 0 (0) | — | 0 |
 | state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti | banking | 0 | 0 | 1 | 4 (0) | — | 0 |
@@ -273,16 +273,20 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 | `fbih-zor-38` | fbih/zakon-o-radu | čl. 38 st. 3, čl. 38 st. 4 | found | 1 |
 | `fpio-140` | fbih/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 140 st. 2, čl. 140 st. 3 | found | 1 |
 | `odvi-fbih-9` | fbih/odluka-o-velikim-izlozenostima | čl. 9 st. 1, čl. 9 st. 3 | found | 1 |
+| `pdv-pravilnik-94` | state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost | čl. 94 st. 5, čl. 94 st. 5 (a contrario), čl. 94 st. 6, čl. 94 st. 6 (a contrario) | none | 0 |
 | `pkopip-18-2` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 2 tač. a, čl. 18 st. 2 tač. b, čl. 18 st. 2 tač. c, čl. 18 st. 2 tač. d, čl. 18 st. 2 tač. e, čl. 18 st. 2 tač. f, čl. 18 st. 2 tač. g, čl. 18 st. 2 tač. h | none | 0 |
 | `pkopip-18-3` | state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza | čl. 18 st. 3 tač. a, čl. 18 st. 3 tač. b, čl. 18 st. 3 tač. c | none | 0 |
 | `pppnip-24` | state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza | čl. 24 st. 1 tač. a, čl. 24 st. 1 tač. b | none | 0 |
+| `rs-zor-192` | rs/zakon-o-radu | čl. 192 st. 2, čl. 178 st. 3 | found | 1 |
 | `rs-zor-61` | rs/zakon-o-radu | čl. 61 st. 2, čl. 61 st. 3 | none | 0 |
 | `rs-zpio-85` | rs/zakon-o-penzijskom-i-invalidskom-osiguranju | čl. 85 st. 3 tač. a, čl. 85 st. 3 tač. b, čl. 85 st. 3 tač. v, čl. 85 st. 3 tač. g | none | 0 |
 | `usk-pson-40` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 40 st. 5 tač. a, čl. 40 st. 5 tač. b, čl. 40 st. 5 tač. c | found | 1 |
 | `usk-pson-41` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje | čl. 41 st. 4 tač. a, čl. 41 st. 4 tač. b, čl. 41 st. 4 tač. d, čl. 41 st. 4 tač. e | none | 0 |
 | `usk-pspo-12` | canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje | čl. XII st. 4, čl. XII st. 5, čl. XII st. 7, čl. XII st. 8 | none | 0 |
+| `usk-zoo-167` | canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju | čl. 167 st. 3, čl. 167 st. 4 | none | 0 |
 | `zbanke-fbih-90` | fbih/zakon-o-bankama | čl. 90 st. 1, čl. 90 st. 2, čl. 90 st. 3 | found | 1 |
 | `zbanke-fbih-94` | fbih/zakon-o-bankama | čl. 94 st. 4 clause 1, čl. 94 st. 4 clause 2, čl. 94 st. 5 clause 1, čl. 94 st. 5 clause 2, čl. 94 st. 6 | none | 0 |
+| `zbanke-rs-111` | rs/zakon-o-bankama-republike-srpske | čl. 111 st. 1, čl. 111 st. 2, čl. 111 st. 3 clause 1 | none | 0 |
 | `zjn-108` | state/zakon-o-javnim-nabavkama | čl. 108 st. 1 tač. a, čl. 108 st. 1 tač. b, čl. 108 st. 1 tač. c, čl. 108 st. 1 tač. d, čl. 108 st. 1 tač. e, čl. 108 st. 1 tač. f, čl. 108 st. 1 tač. g, čl. 108 st. 5 | found | 1 |
 | `zjn-14` | state/zakon-o-javnim-nabavkama | čl. 14 st. 1, čl. 14 st. 2, čl. 14 st. 3, čl. 14 st. 4, čl. 87 st. 2, čl. 87 st. 3, čl. 87 st. 4 | found | 1 |
 | `zjn-61` | state/zakon-o-javnim-nabavkama | čl. 61 st. 2 sentence 1, čl. 61 st. 2 sentence 2, čl. 61 st. 3 sentence 1, čl. 61 st. 4 sentence 1, čl. 61 st. 4 sentence 2 | found | 2 |
@@ -292,7 +296,7 @@ Command: `python3 scripts/discovery/run.py --search --resume --only fbih-zor-38 
 
 ## Leads (`candidates.json`)
 
-duplicate: 5, related: 4, review: 55, settled: 5
+duplicate: 6, related: 4, review: 55, settled: 5
 
 | Source | Act | Provisions | Status | What |
 |---|---|---|---|---|
@@ -348,6 +352,7 @@ duplicate: 5, related: 4, review: 55, settled: 5
 | definitions | rs/zakon-o-premjeru-i-katastru-republike-srpske | čl. 158 st. 1, čl. 2 tač. s | review | same_scope |
 | definitions | rs/zakon-o-premjeru-i-katastru-republike-srpske | čl. 2 tač. f, čl. 23 | review | same_scope |
 | definitions | rs/zakon-o-radu | čl. 7 st. 3 | review | multiple_meanings? |
+| discovery | rs/zakon-o-radu | čl. 192 st. 2, čl. 178 st. 3 | duplicate (BIH-0061 (rejected)) | genuine |
 | definitions | rs/zakon-o-sportu-republike-srpske | čl. 118 st. 1, čl. 144 st. 1, čl. 144 st. 2, čl. 21 1), čl. 21 1) 10), čl. 21 1) 11), čl. 21 1) 12), čl. 21 1) 13), čl. 21 1) 14), čl. 21 1) 16), čl. 21 1) 17), čl. 21 1) 19), čl. 21 1) 20), čl. 21 1) 21), čl. 21 1) 22), čl. 21 1) 23), čl. 21 1) 24), čl. 21 1) 3), čl. 21 1) 4), čl. 21 1) 5), čl. 21 1) 6), čl. 21 1) 7), čl. 21 1) 8), čl. 21 1) 9) | related (BIH-0420) | multiple_meanings? |
 | definitions | rs/zakon-o-sportu-republike-srpske | čl. 144 st. 1, čl. 21 1) 20) | review | same_scope |
 | definitions | rs/zakon-o-sportu-republike-srpske | čl. 144 st. 2, čl. 21 1) 21) | review | same_scope |
@@ -380,7 +385,7 @@ duplicate: 5, related: 4, review: 55, settled: 5
 - canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje: čl. V/period (4); čl. VII/period (2); čl. VIII/period (3); čl. XII/period (5)
 - canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje: čl. 13/period (2); čl. 25/percent (2)
 - canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti: čl. 19/count (2); čl. 19/percent (2)
-- canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju: čl. 138/period (2); čl. 139/period (2); čl. 167/period (2)
+- canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju: čl. 138/period (2); čl. 139/period (2)
 - canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona: čl. 46/period (2); čl. 102/period (2); čl. 125/period (3)
 - canton-unsko-sanski/zakon-o-predskolskom-odgoju-i-obrazovanju: čl. 5/period (3); čl. 65/period (2); čl. 93/period (2)
 - canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju: čl. 120/period (2)
@@ -409,7 +414,7 @@ duplicate: 5, related: 4, review: 55, settled: 5
 - fbih/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 49/date (1); čl. 81/period (5); čl. 100/date (3)
 - fbih/zakon-o-radu: čl. 20a/percent (3); čl. 48/period (2); čl. 53/period (2); čl. 171/age (1)
 - fbih/zakon-o-upravnom-postupku: čl. 243/period (2)
-- rs/zakon-o-bankama-republike-srpske: čl. 40/percent (2); čl. 45/period (2); čl. 51/percent (3); čl. 111/percent (4)
+- rs/zakon-o-bankama-republike-srpske: čl. 40/percent (2); čl. 45/period (2); čl. 51/percent (3)
 - rs/zakon-o-koncesijama: čl. 23/period (1); čl. 30đ/percent (2); čl. 30e/percent (2); čl. 30i/percent (2); čl. 30l/percent (2); čl. 30lj/percent (2); čl. 30m/percent (2); čl. 30nj/percent (2); čl. 30z/amount (2)
 - rs/zakon-o-obaveznom-zdravstvenom-osiguranju: čl. 20/period (2); čl. 40/amount (1); čl. 50/period (2); čl. 73/period (4); čl. 75/count (2)
 - rs/zakon-o-obrazovanju-odraslih: čl. 26/percent (2)
@@ -417,7 +422,7 @@ duplicate: 5, related: 4, review: 55, settled: 5
 - rs/zakon-o-penzijskom-i-invalidskom-osiguranju: čl. 14/age (2); čl. 19/period (1); čl. 37/date (2); čl. 77/date (1); čl. 115/period (2); čl. 177/period (1)
 - rs/zakon-o-predskolskom-vaspitanju-i-obrazovanju: čl. 31/period (1); čl. 43/period (7); čl. 55/period (4); čl. 68/percent (3); čl. 87/period (3); čl. 89/period (1)
 - rs/zakon-o-premjeru-i-katastru-republike-srpske: čl. 15/period (2); čl. 19/period (4); čl. 178/period (2)
-- rs/zakon-o-radu: čl. 37/period (2); čl. 39/period (3); čl. 69/count (2); čl. 75/period (2); čl. 78/count (1); čl. 158/period (2); čl. 160/count (4); čl. 178/period (2); čl. 192/period (1); čl. 219/percent (2); čl. 264/period (1)
+- rs/zakon-o-radu: čl. 37/period (2); čl. 39/period (3); čl. 69/count (2); čl. 75/period (2); čl. 78/count (1); čl. 158/period (2); čl. 160/count (4); čl. 219/percent (2); čl. 264/period (1)
 - rs/zakon-o-sportu-republike-srpske: čl. 32/period (2); čl. 39/period (2); čl. 56/count (2)
 - rs/zakon-o-srednjem-obrazovanju-i-vaspitanju: čl. 55/count (3); čl. 93/count (2); čl. 109/period (2); čl. 112/percent (2); čl. 119a/period (2); čl. 135/period (3)
 - rs/zakon-o-visokom-obrazovanju: čl. 140/date (2)
@@ -429,7 +434,7 @@ duplicate: 5, related: 4, review: 55, settled: 5
 - state/pravilnik-o-postupku-direktnog-sporazuma: čl. 2/amount (2)
 - state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama: čl. 4/period (3)
 - state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini: čl. 9/percent (1); čl. 10/percent (1); čl. 14/period (2); čl. 54/amount (2); čl. 59/amount (2)
-- state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost: čl. 76/percent (2); čl. 91/percent (2); čl. 94/amount (2); čl. 116/amount (2); čl. 132a/date (9); čl. 135/date (3)
+- state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost: čl. 76/percent (2); čl. 91/percent (2); čl. 116/amount (2); čl. 132a/date (9); čl. 135/date (3)
 - state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti: čl. 11/amount (2)
 - state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza: čl. 43/amount (2)
 - state/sporazum-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju: čl. 41/date (3)
