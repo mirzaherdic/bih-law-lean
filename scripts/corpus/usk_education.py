@@ -81,6 +81,7 @@ MASK = " ;\u2060item"   # see mask()
 # A table's total row on a line of its own ("UKUPNO: 40", "U K U P N O: 40" in the primary standards 20/24), which
 # the splitter would read as a division title: masked like a lettered item (mask()).
 TOTAL = re.compile(r"^(UKUPNO|U K U P N O)\b")
+NUMBERED_ITEM = re.compile(r"^\d+\.\s")
 
 # Issues before 2023 (15/21, 25/17) draw 'č', 'Č', 'ž' and 'đ' in some fonts as 'ĉ', 'Ĉ', 'ţ', and 'Ď' or 'Ċ' (both
 # lower-case 'đ': 'ureĎuje', 'provoĊenje'; no upper-case 'Đ' or 'Ž' is so drawn in the acts read here).
@@ -202,12 +203,14 @@ ACTS = {
         "title": "Pedagoški standardi i normativi za osnovno obrazovanje",
         "rank": "bylaw",
         "issue": {"number": "20/24", "date": "2024-07-26", "file": "66a38fac27bc2_20.pdf", "id": 658,
-                  "masthead": "Petak, 26. jula 2024."},
+                  "masthead": "Petak, 26. jula 2024.", "keep_numbers": True},
         "number": "904.",
         "start": "PEDAGOŠKE STANDARDE I",
         "amendments": [],
         "monks": [],
         "hyphens_read": "20/24",
+        "numbered_items": True,
+        "rows": ("(5) Saradnja s uposlenicima Centra i nadležinim ustanovama 2", "(6) Vođenje dokumentacije 2"),
         "expected": 83,
     },
 }
@@ -280,12 +283,17 @@ def reordered(pages: list, numbers: tuple[int, ...]) -> list:
             for k, (bottom, top, lines) in enumerate(pages, 1)]
 
 
-def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None) -> tuple[list[str], list[tuple[str, str]]]:
+def joined_lines(raw: bytes | list, translate: tuple[str, str] | None = None,
+                 keep_numbers: bool = False) -> tuple[list[str], list[tuple[str, str]]]:
     """Paragraph lines of a gazette PDF (pdf_text.paragraphs with white glyphs dropped and two-letter items) and
     the (before, after) fragments around every hyphen at a line end (kept, see join). raw may also be the PDF's
-    pdf_text.page_lines already read."""
+    pdf_text.page_lines already read. keep_numbers: a bare number in a page's top or bottom margin is a table's
+    cell, not a page number (the issue prints its page numbers in the running header, "… Broj 20 - Strana 12"), so
+    pdf_text.drop_running keeps it (the primary standards 20/24: 36 counts of the equipment tables, e.g. the CD
+    players '1' and '6' of čl. 6 at the top of page 12)."""
     pages = pdf_text.page_lines(raw, skip_white=True) if isinstance(raw, bytes) else raw
-    pages = pdf_text.drop_footnotes(pdf_text.drop_running(translated(pages, translate), PROTECT))
+    protect = re.compile(PROTECT.pattern + r"|^\d+$") if keep_numbers else PROTECT
+    pages = pdf_text.drop_footnotes(pdf_text.drop_running(translated(pages, translate), protect))
     out: list[str] = []
     hyphens: list[tuple[str, str]] = []
     previous = None
@@ -385,7 +393,9 @@ def move_titles(articles: list[dict]) -> list[str]:
             continue
         title_lines = list(last[at:])
         text = []
-        while len(title_lines) > 1 and not title_lines[-1].isupper():
+        # a line mostly in lower case is a sentence ('UČENIKA l RODITELJA', with its 'l', is still the title)
+        while len(title_lines) > 1 and (sum(c.islower() for c in title_lines[-1])
+                                        > sum(c.isupper() for c in title_lines[-1])):
             text.insert(0, title_lines.pop())
         title = " ".join(title_lines)
         a["paragraphs"][-1] = "\n".join(last[:at])
@@ -403,12 +413,38 @@ def move_titles(articles: list[dict]) -> list[str]:
     return moved
 
 
-def mask(lines: list[str]) -> list[str]:
+def table_rows(articles: list[dict], rows: tuple[str, ...]) -> list[str]:
+    """Rows of a table the gazette numbers "(5)", "(6)" like paragraphs (the primary standards 20/24, čl. 30: the
+    sensory therapist's weekly hours, whose rows run 1. to 4. and then "(5) Saradnja …", "(6) Vođenje …", read on
+    page 35): a paragraph that starts with one of `rows` goes back into the paragraph before it, as a line of the
+    table, with the lines after it up to the next paragraph's number. Returns the rows so joined."""
+    joined = []
+    for a in articles:
+        paragraphs: list[str] = []
+        for p in a["paragraphs"]:
+            if paragraphs and p.startswith(rows):
+                first, *rest = p.split("\n")
+                at = next((i for i, line in enumerate(rest) if re.match(r"^\(\d+\)", line)), len(rest))
+                paragraphs[-1] += "\n" + "\n".join([first] + rest[:at])
+                if rest[at:]:
+                    paragraphs.append("\n".join(rest[at:]))
+                joined.append(f"{a['article']}: {first!r}")
+            else:
+                paragraphs.append(p)
+        a["paragraphs"] = paragraphs
+    return joined
+
+
+def mask(lines: list[str], numbered: bool = False) -> list[str]:
     """These acts have no lettered section titles (their divisions are POGLAVLJE / GLAVA and, in the University law,
     numbered sections "1. Upravni odbor"): a lettered list item without punctuation ("b) Djelatnost", "h) Nadzor",
     University law čl. 1) is marked so that the splitter does not read the last items before an article heading
-    as section titles, and so is a table's total row ("UKUPNO: 40", TOTAL); unmask removes the mark."""
-    return [line + MASK if fetch_act.LETTER_TITLE.match(line) or TOTAL.match(line) else line for line in lines]
+    as section titles, and so is a table's total row ("UKUPNO: 40", TOTAL). numbered: the act has no numbered
+    section titles, so a numbered list item "3. Sredstva za uklanjanje otrova … komplet 1" or a table row "13. Poslovi
+    po nalogu direktora" (the primary standards 20/24) is masked too; otherwise the splitter takes the items before an
+    article heading for section titles of the articles after it. unmask removes the mark."""
+    return [line + MASK if fetch_act.LETTER_TITLE.match(line) or TOTAL.match(line)
+            or (numbered and NUMBERED_ITEM.match(line)) else line for line in lines]
 
 
 def unmask(articles: list[dict]) -> list[dict]:
@@ -427,19 +463,20 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     if translate:
         plain = cut(joined_lines(pages)[0], act)
         counts = {c: sum(line.count(c) for line in plain) for c in translate[0]}
-    lines, hyphens = joined_lines(pages, translate)
+    lines, hyphens = joined_lines(pages, translate, act["issue"].get("keep_numbers", False))
     lines = cut(lines, act)
     lines, dropped, joined = rejoin(lines, hyphens, tuple(act.get("continues", ())))
     text = "\n".join(lines)
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
     repeated = sorted({f"{a[9:]}-{b}" for a, b in hyphens if a.startswith("REPEATED ") and f"{a[9:]}-{b}" in text})
-    articles = unmask(split_articles(mask(lines)))
+    articles = unmask(split_articles(mask(lines, act.get("numbered_items", False))))
     moved = move_titles(articles)
+    rows = table_rows(articles, act.get("rows", ()))
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
     return articles, {"dropped": dropped, "joined": joined, "kept": kept, "moved": moved, "translated": counts,
-                      "repeated": repeated}
+                      "repeated": repeated, "rows": rows}
 
 
 def amending_act_text(raw: bytes, amendment: dict) -> str:
@@ -745,7 +782,40 @@ NOTES: dict[str, list[str]] = {
         "speaks of 'licu koje je izdalo rješenje' (the person the decision was issued to, read so); '200, 00 KM' (čl. "
         "18 st. 2) with a space after the comma; 'Visinu naknade … donosi' (čl. 18 st. 1).",
     ],
-    "pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": ["TODO"],
+    "pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": [
+        "A bylaw of the cantonal Government: the Pedagoški standardi i normativi za osnovno obrazovanje (Službeni "
+        "glasnik USK 20/24, 26 July 2024, item 904), adopted at the Government's 52nd session on 19. 6. 2024 'u vezi sa "
+        "članom 38. stav (2)' of the Zakon o osnovnom odgoju i obrazovanju 19/23 (MH-444). čl. 83: 'stupaju na snagu "
+        "danom donošenja', so in force on 19. 6. 2024, before publication. čl. 82 repealed the earlier Pedagoški "
+        "standardi za osnovno obrazovanje (12/12, 14/13, 14/16, 19/16, 21/17, 22/19, 20/21). The original text, no "
+        "consolidation needed.",
+        "Divisions: chapters 'POGLAVLJE I.' … 'XVIII.' (the 'part') over 83 numbered articles. The sentence printed under "
+        "the title of chapter IV before čl. 8 ('Broj nastavnika / profesora … utvrđuje se … kako slijedi:', followed by "
+        "no list) is the entry 'Poglavlje IV' (text outside any article; no norm). Table b) of čl. 7 st. (2) (OSNOVNA "
+        "MUZIČKA ŠKOLA – OSNOVNA BALETSKA ŠKOLA) is printed across the page below st. (8), after the two columns that "
+        "carry st. (3) to (8) (page 13): kept where it is printed, at the end of st. (8). In čl. 30 the gazette numbers "
+        "the last two rows of the sensory therapist's weekly hours '(5)' and '(6)' like paragraphs (page 35); they are "
+        "kept as lines of st. (4), so that '(5) PSIHOSOCIJALNI KABINET' stays st. (5).",
+        "Tables are kept as the text layer gives them: each table's cells in the order the PDF draws them (label "
+        "lines, then the number printed at the label's middle height), rows joined into the paragraph's lines; the "
+        "page layout was checked for tables drawn after the text that follows them (none in this act: every upward "
+        "jump of the content stream is inside a full-width table). Bare numbers near a page's top or bottom are a "
+        "table's cells and were kept (pdf_text.drop_running would have dropped 36 of them as page numbers: the issue "
+        "prints its page numbers in the running header). Numbered items ('3. Sredstva za uklanjanje otrova … komplet "
+        "1', '13. Poslovi po nalogu direktora') are not section titles (the act has none) and stay in their "
+        "paragraph; table totals 'UKUPNO: 40' are not chapter titles. Kept as printed: 'do-1848.' (čl. 75), "
+        "'stanadardi' (čl. 82), 'preko18' (čl. 7), the words out of order in čl. 35 st. (2) ('ima za cilj osnaživanje "
+        "Formiranje Stručnog tijela …', one line on page 66).",
+        SOURCE_NOTE.replace("lists the law with the gazette numbers used here", "was not consulted for this act")
+        + " File: 20/24 66a38fac27bc2_20.pdf (archive id 658; the same issue carries the Zakon o dopuni Zakona o "
+        "osnovnom odgoju i obrazovanju, item 886). "
+        + "Amendment check (2026-12-17): the text of every issue of Službeni glasnik USK from 20/24 to 28/26 (29. 11. "
+        "2026, the last in the archive) was searched for 'Pedagošk… standard…' and 'standard… i normativ…': no act "
+        "amends, corrects or annuls these standards; the Government's conclusion in 23/23 (before them) asked the "
+        "Ministry to prepare amendments to the earlier ones, and acts in 4/25 (čl. 44–48) and 13/25 cite them. "
+        "Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not "
+        "searched.",
+    ],
 }
 
 

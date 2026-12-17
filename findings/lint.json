@@ -1153,5 +1153,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsPravilnikOPostupanjuUZemljisnoknjiznimStvarima.lint_00073",
   "found_in": "MH-419"
+ },
+ {
+  "id": "LINT-00074",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+  "article": "čl. 30",
+  "quote": "kabineta kabineta",
+  "target": "'kabineta' twice",
+  "word": "kabineta",
+  "paragraph": 2,
+  "offset": 3284,
+  "evidence": "'kabineta kabineta' in čl. 30 st. 2, the same word twice in a row. Checked: the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPedagoskiStandardiINormativiZaOsnovnoObrazo.lint_00074",
+  "found_in": "MH-444"
  }
 ]

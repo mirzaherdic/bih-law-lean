@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests of usk_education.py (MH-148, MH-422, MH-428) and of pdf_text's skip_white option, on fixtures (no network)."""
+"""Tests of usk_education.py (MH-148, MH-422, MH-428, MH-444) and of pdf_text's skip_white option, on fixtures (no network)."""
 import sys
 import unittest
 from pathlib import Path
@@ -156,6 +156,74 @@ class RecipeTest(unittest.TestCase):
                             "canton-unsko-sanski-zakon-o-osnovnom-odgoju-i-obrazovanju.json").read_text(encoding="utf8"))
         known = {a["number"] for a in usk.ACTS["zakon-o-osnovnom-odgoju-i-obrazovanju"]["amendments"]}
         self.assertEqual({e["by"].split()[0] for e in edits}, known)
+
+
+class StandardsTest(unittest.TestCase):
+    """The Government's pedagogical standards (MH-444): tables, numbered items, a sentence under a chapter title."""
+
+    @staticmethod
+    def line(x0, x1, y, text):
+        return pdf_text.Line(x0, x1, y, 10.0, "F1", "F1", text)
+
+    def test_column_order_places_a_late_table(self):
+        L = self.line
+        # 2/23 page 9: the table of item (10) sits in the left column and the rest of item (11) at the top of the
+        # right column; the stream draws both after all the text of the page.
+        lines = [L(97, 501, 796, "header"), L(57, 134, 308, "(10) Geografija"), L(57, 283, 153, "(11) Filozofija,"),
+                 L(315, 418, 614, "(12) Likovna kultura"), L(315, 398, 485, "(13) Informatika"),
+                 L(321, 465, 459, "prostor, kabinet"), L(321, 465, 347, "umreženi računari"),
+                 L(479, 534, 347, "minimalno"), L(321, 414, 332, "prosječne aktualne"), L(487, 526, 332, "12 kom"),
+                 L(62, 207, 282, "globusi, karte"), L(62, 146, 183, "stručna literatura"),
+                 L(321, 500, 774, "- kabineti po potrebi"), L(321, 489, 644, "stručna literatura za svaki predmet"),
+                 L(321, 517, 588, "radni prostor sa namještajem")]
+        self.assertEqual([x.text for x in usk.column_order(lines)], [
+            "header", "(10) Geografija", "globusi, karte", "stručna literatura", "(11) Filozofija,",
+            "- kabineti po potrebi", "stručna literatura za svaki predmet", "(12) Likovna kultura",
+            "radni prostor sa namještajem", "(13) Informatika", "prostor, kabinet", "umreženi računari",
+            "minimalno", "prosječne aktualne", "12 kom"])
+        pages = [(0, 842, lines), (0, 842, list(lines))]
+        self.assertIs(usk.reordered(pages, (1,))[1][2][1], lines[1])
+        self.assertEqual(usk.reordered(pages, (1,))[0][2][2].text, "globusi, karte")
+
+    def test_bare_numbers_kept_as_table_cells(self):
+        L = self.line
+        page = [L(70, 528, 796, "26. jula 2024. SLUŽBENI GLASNIK US KANTONA Broj 20 - Strana 12"),
+                L(66, 136, 770, "CD - PLAYER"), L(66, 235, 757, "- za svako odjeljenje razredne nastave"),
+                L(471, 480, 757, "1"), L(66, 300, 400, "Multimedijalni projektor 2")]
+        pages = [(0, 842, [L(70, 528, 796, f"26. jula 2024. SLUŽBENI GLASNIK US KANTONA Broj 20 - Strana {n}"),
+                           L(66, 300, 400, "tekst")]) for n in (10, 11)] + [(0, 842, page)]
+        self.assertNotIn("1", usk.joined_lines(pages)[0])
+        self.assertIn("1", usk.joined_lines(pages, keep_numbers=True)[0])
+
+    def test_numbered_items_and_totals_are_not_titles(self):
+        lines = ["Član 1.", "(Hemija)", "(1) Oprema:", "h) ZAŠTITNA OPREMA",
+                 "1. Protivpožarna oprema komplet 1", "3. Sredstva za uklanjanje otrova (dekontaminacija) komplet 1",
+                 "UKUPNO: 40", "Član 2.", "(Biologija)", "(1) Prostor."]
+        articles = usk.unmask(usk.split_articles(usk.mask(lines, numbered=True)))
+        self.assertTrue(articles[0]["paragraphs"][0].endswith("komplet 1\nUKUPNO: 40"))
+        self.assertNotIn("section", articles[1])
+        self.assertNotIn("part", articles[1])
+
+    def test_sentence_under_chapter_title_is_an_entry(self):
+        articles = [
+            {"article": "čl. 7", "part": "POGLAVLJE III. BROJ UČENIKA", "paragraphs": [
+                "(1) Tekst.\nPOGLAVLJE IV. BROJ I STRUKTURA\nODJELJENJU / GRUPI\nBroj nastavnika utvrđuje se kako slijedi:"]},
+            {"article": "čl. 8", "part": "POGLAVLJE III. BROJ UČENIKA", "paragraphs": ["(1) Nastavnik je stručna osoba."]},
+        ]
+        usk.move_titles(articles)
+        self.assertEqual([a["article"] for a in articles], ["čl. 7", "Poglavlje IV", "čl. 8"])
+        self.assertEqual(articles[1]["paragraphs"], ["Broj nastavnika utvrđuje se kako slijedi:"])
+        self.assertEqual(articles[2]["part"], "POGLAVLJE IV. BROJ I STRUKTURA ODJELJENJU / GRUPI")
+
+    def test_table_rows_numbered_like_paragraphs(self):
+        articles = [{"article": "čl. 30", "paragraphs": [
+            "(4) SENZORNI KABINET\n4. Rad 4", "(5) Saradnja s uposlenicima 2",
+            "(6) Vođenje dokumentacije 2\nUKUPNO 40\n(5) PSIHOSOCIJALNI KABINET\na) Psiholog"]}]
+        rows = usk.table_rows(articles, ("(5) Saradnja s uposlenicima 2", "(6) Vođenje dokumentacije 2"))
+        self.assertEqual(articles[0]["paragraphs"], [
+            "(4) SENZORNI KABINET\n4. Rad 4\n(5) Saradnja s uposlenicima 2\n(6) Vođenje dokumentacije 2\nUKUPNO 40",
+            "(5) PSIHOSOCIJALNI KABINET\na) Psiholog"])
+        self.assertEqual(len(rows), 2)
 
 
 if __name__ == "__main__":
