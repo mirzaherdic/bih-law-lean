@@ -682,6 +682,23 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   Roman numerals as strings) for the change-of-purpose fee (čl. 33), `area_ha_min`, `area_m2_max`,
   `period_economic_years_above`, `count_min_doctors`, `percent_republic` / `percent_municipality` / `percent_local`.
   čl. 53 (annulled, U-8/19) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md`.
+- The RS Zakon o uređenju prostora i građenju (MH-502, čl. 1–85; `norms_partial`, the rest in MH-503; Cyrillic) uses the
+  MH-483 conventions and these addressees: `Ministry (Ministarstvo za prostorno uređenje, građevinarstvo i ekologiju)`,
+  `minister (ministar nadležan za poslove prostornog uređenja i građenja)`, `government (Vlada Republike Srpske)`, `National
+  Assembly (…)`, `competent assembly (nadležna skupština)`, `assembly of the local self-government unit (…)`, `bearer of
+  preparation (nosilac pripreme)`, `maker of the document (nosilac izrade)`, `investor (investitor)`, `party (stranka)`, the
+  administrative authorities as the text names them, and the document itself (`spatial planning document (dokument
+  prostornog uređenja)`, `parcellation plan (plan parcelacije)`, …) for what a plan is, contains or must lay down.
+  Lists lettered in Cyrillic: definitions, duties, powers, documents to attach, structures for which the Ministry
+  issues location conditions (čl. 60 st. 2) and licence requirements (čl. 44) are one norm per item and sub-item ("(item
+  г 1) …"); the content of a plan, decision, notice, register or contract (čl. 29–37, 40, 47 st. 4, 54, 63 st. 2,
+  78 st. 4) is one norm with a `covered` record, as are cumulative conditions listed in one norm's `conditions` (čl. 8
+  st. 2, 4, čl. 9 st. 3). Passive provisions name the body the context gives with "the text is passive and names no
+  actor". Provisions 106/15 or 84/19 changed carry "as amended by" / "as replaced by" / "inserted by" with the amending
+  article and day of entry into force (31 December 2015, 18 October 2019). Value keys besides the MH-137 ones:
+  `coefficient_kr` (čl. 80), `percent_increase_max` (rent, čl. 82), `height_m_min` / `height_m_max`, `area_m2_below`,
+  `count_flats_max`, `count_storeys_above_ground_max`, `distance_m_min`, `interval_km_min`, `voltage_kv_min`,
+  `power_kw_max_excepted`. Leads: `documentation/leads/mh-483-agricultural-land.md` (MH-502 section).
 - Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, Brčko 3, FBiH 1, RS 12) use the MH-137 addressees
   and the bylaw conventions of MH-70 and MH-76. Further addressees: wills registers: `Judicial Commission of Brčko District
   (Pravosudna komisija Brčko distrikta BiH)` (`… keeper of the Register`; its `(authorised person of the Register; ovlaštena

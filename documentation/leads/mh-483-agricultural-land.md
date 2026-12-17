@@ -37,7 +37,7 @@ slips or `mechanical` defects; the norms concerned carry a condition "reference 
   building permit) against the RS Zakon o uređenju prostora i građenju (location conditions, building permit,
   legalisation regulation): not ingested. The legalisation law (cited by čl. 29 st. 3, čl. 32 st. 5, čl. 36 st. 1
   item к) and st. 5 item в)) is not ingested either.
-  **Ingested in MH-490** (no norms yet; MH-502, MH-503): `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` (40/13 with
+  **Ingested in MH-490** (norms of čl. 1–85 in MH-502, see below; čl. 86–199 in MH-503): `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` (40/13 with
   106/15, 3/16, 84/19; 84/19 deleted its chapter V on legalisation) and
   `corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata/` (62/18 with 93/22; čl. 8 as 93/22 replaced it deems
   buildings built by the end of 1991, and houses on the 2012–2013 orthophoto, legally built, and čl. 8 st. 8 frees their
@@ -101,3 +101,74 @@ took over under st. 1), and *lex specialis* settles it. If it is not a lease, th
 pairs were skipped and filed as their own find-candidates issue: change of purpose against spatial planning (čl. 27, 30–36,
 34 st. 8) and the legalisation references (čl. 29 st. 3, 32 st. 5, 36 st. 1 item к) and st. 5 item в), 81). Zakon o
 komasaciji (čl. 42, 79) and the Zakon o prometu nepokretnosti (čl. 68 st. 3) are still not ingested.
+
+## From the norms of the RS Zakon o uređenju prostora i građenju, čl. 1–85 (MH-502)
+
+Leads for MH-494 noticed while extracting `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` čl. 1–85 (ZUPG below;
+the agricultural land law is ZPZ). **Not checked as conflicts.** The building permit (ZUPG čl. 86 ff.) and so the
+pair with ZPZ čl. 34 st. 8 (agricultural consent before the building permit) are in part 2 (MH-503).
+
+- **Location conditions with no implementing document.** ZUPG čl. 59 st. 3: where no zoning plan, regulation plan,
+  urban project or parcellation plan has been adopted or is required, location conditions are made on the basis of the
+  valid spatial planning document and a licensed professional opinion, with no limit on the kind of structure; ZUPG čl. 3 st. 2 lets higher-order documents
+  govern building until the urban plan and implementing documents are adopted. ZPZ čl. 27 st. 2 allows changing the
+  purpose of class I–IV land on location conditions in that case only for three kinds of structure (items а–в). So
+  location conditions can exist for a structure whose land may not change purpose. ZPZ restricts the change of purpose,
+  not the conditions, and its consent (ZPZ čl. 31 st. 2 item б, čl. 34 st. 4 item а, st. 8) is the gate: the likely
+  candidate is on the building-permit side (part 2).
+- **Which documents are "implementing".** ZPZ čl. 27 st. 1 ("спроведбени документи просторног уређења") matches the
+  list of ZUPG čl. 25 st. 4 (zoning plan, zoning plan of an area of special purpose, regulation plan, urban project,
+  parcellation plan). But ZUPG čl. 31 st. 5 lets a spatial plan of a local self-government unit contain elements
+  prescribed for implementing documents, and čl. 31 st. 2 item ј sets building conditions for areas with no
+  lower-order document: whether class I–IV land may change purpose under such a plan is open.
+- **Structures whose location conditions the Ministry issues.** ZPZ čl. 27 st. 2 item а refers to the list of ZUPG
+  čl. 60 st. 2 (items а–т and structures spanning two or more local self-government units). The list includes
+  hydro-melioration systems over 50 ha (irrigation) or 300 ha (drainage) (item н) and fishponds of 50 ha and more
+  (item њ), which are also agricultural structures (ZPZ čl. 27 st. 2 item б).
+- **The Ministry of agriculture in plan-making.** ZPZ čl. 27 st. 3 items а–б speak of the "јавна расправа" on the
+  preliminary draft; in ZUPG the preliminary draft goes to a "стручна расправа" (čl. 46 st. 1) and the "јавна
+  расправа" is on the maker's position on the remarks (čl. 48 st. 4). Both invite the bodies of ZUPG čl. 42 st. 3,
+  among them those managing agricultural land (item и), whose opinion counts as positive if not delivered in 30 days
+  (čl. 42 st. 4) and whose proposal counts as accepted if they stay away from the public discussion (čl. 48 st. 7).
+  A naming mismatch; check whether ZPZ makes the agriculture Ministry's opinion binding.
+- **The Osnova and the spatial plans.** ZPZ čl. 6 st. 3 (the Osnove and the spatial, urban and other plans "морају
+  бити међусобно усаглашени") against ZUPG čl. 28 (a lower-order document must agree with the higher-order one, which
+  otherwise applies): the Osnova is not a spatial planning document of ZUPG čl. 25, and neither law says which prevails.
+- **Land designated for building.** ZUPG čl. 2 st. 1 items в and т (urban and other building land fixed by spatial
+  planning documents or by a decision of the local assembly) and čl. 14 st. 1 item б against ZPZ čl. 3 st. 2 (land a
+  planning act gives another purpose stays agricultural land until the change-of-purpose fee is paid) and čl. 5
+  (planned building land stays in agricultural use until brought to its purpose). Likely complementary; ZUPG čl. 20
+  st. 5 (temporary agricultural use of areas reserved for future development) fits ZPZ čl. 5.
+- **Temporary building.** ZUPG čl. 30 st. 5 (temporary structures, weekend houses, shops, inns in zones of a
+  special-purpose spatial plan where rapid development is not expected) against ZPZ čl. 1 st. 2 and čl. 30–34: such
+  building on agricultural land may still need the agricultural consent and fee.
+- **Rent and the change-of-purpose fee.** ZUPG čl. 73 st. 3 reduces the rent for agricultural land a plan designates
+  as building land by the conversion fee paid "у складу са посебним прописом"; ZPZ čl. 32 st. 1, 3 and čl. 34 st. 3
+  charge the investor a one-off fee before the consent. Different charges with an offset on the rent side; probably
+  no conflict. ZUPG čl. 62 st. 3 (location conditions for the whole building parcel) fits ZPZ čl. 32 st. 4.
+- **"Certified" location conditions.** ZPZ čl. 31 st. 2 item б and čl. 34 st. 4 item а ask for location conditions
+  "овјерене од органа управе надлежног за послове уређења простора"; ZUPG čl. 59 st. 1 (106/15) says location
+  conditions "не представљају управни акт" and čl. 61 st. 2 does not list the agricultural consent among the
+  documents for them. Sequence: location conditions, agricultural consent, building permit. A wording point.
+- **Houses on farms.** ZUPG čl. 59 st. 7 and čl. 63 st. 4 (the local authority prepares the expert opinion or
+  urban-technical conditions for individual houses up to 400 m²) overlap ZPZ čl. 27 st. 2 item в; compatible.
+
+Inside ZUPG čl. 1–85 (for a later find-candidates issue of this act):
+
+- čl. 73 st. 4: the investor in linear infrastructure does not pay "накнаду из става 1." (singular) while st. 1 lists
+  the rent and the arrangement fee: whether the rent is waived is unclear (`ambiguity`).
+- References: čl. 61 st. 3 cites "тачке д) овог члана" (the item is in st. 2); čl. 63 st. 8 cites st. 4 for location
+  conditions where st. 4 concerns urban-technical conditions; čl. 78 st. 7 cites "Уговор из става 4." for the contract
+  of st. 3 (st. 4 lists its content). The norms carry "reference as printed" conditions.
+- čl. 26 item а 4 makes a parcellation plan along motorways, main and regional roads mandatory "за подручје
+  Републике", while čl. 38 gives the National Assembly only implementing documents of Republic importance with a
+  declared general interest: who adopts it is unclear. čl. 26 item б 5 (regulation plan "ако је то одређено
+  урбанистичким планом") against čl. 35 st. 1 as 84/19 replaced it (wider areas, higher-order document instead of an
+  urban plan): probably settled by *posterior*.
+- čl. 5б st. 5 (evidence not delivered in time: the procedure goes on "као да је о захтјеву позитивно одлучено")
+  against the RS Zakon o opštem upravnom postupku, which čl. 6 applies unless this law provides otherwise: likely
+  *lex specialis*. čl. 1 still names legalisation among the subjects although 84/19 čl. 21 deleted chapter V.
+- čl. 50 st. 2 ("просторних, урбанистичких и зонинг планова подручја посебне намјене": whether "подручја посебне
+  намјене" qualifies all three) and čl. 51 st. 2 (106/15: shortened procedure for the Republic's special-purpose
+  plans) against čl. 47 st. 2 (public inspection of at least 30 days "за сва документа"): express exception, probably
+  settled by the rulebook under čl. 51 st. 1 (not ingested).
