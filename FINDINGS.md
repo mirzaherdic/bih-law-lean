@@ -3549,7 +3549,7 @@ Formalized and proved in MH-147 on the equal-numbers reading (BihLaw.Findings.Bi
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **50** · reference to a deleted provision: **13** · repeated word: **13**
+Total: broken reference to another act: **1** · broken internal reference: **52** · reference to a deleted provision: **13** · repeated word: **13**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -3627,6 +3627,13 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00072 (certain, broken internal reference) čl. 66: “članu 52. stav (2) ovog zakona” → čl. 52 st. 2. canton-unsko-sanski/zakon-o-obrazovanju-odraslih čl. 52 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOObrazovanjuOdraslih.lint_00072`
+
+### corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona
+
+broken internal reference: 2
+
+- LINT-00078 (probable, broken internal reference) čl. 132: “(član 69. stav (5), član 129. stav (7))” → čl. 129 st. 7. canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona čl. 129 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOPolicijskimSluzbenicimaUnskoSanskogKa.lint_00078`
+- LINT-00079 (probable, broken internal reference) čl. 133: “(član 64. stav (7))” → čl. 64 st. 7. canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona čl. 64 has 6 paragraph(s) (numbered 1 to 6). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOPolicijskimSluzbenicimaUnskoSanskogKa.lint_00079`
 
 ### corpus/canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona
 
