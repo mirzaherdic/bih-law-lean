@@ -116,4 +116,8 @@ theorem compatible (s : School) : ¬ Collide fiveMembers (equalRepresentation .n
   show (∀ x ∈ [2, 1, 1, 1], 1 ≤ x) ∧ ∀ x ∈ [2, 1, 1, 1], ∀ y ∈ [2, 1, 1, 1], x ≤ y + 1
   decide
 
+/-- So, on the near-equal reading, there is no genuine conflict in any situation (MH-489). -/
+theorem no_genuine (s : School) : ¬ GenuineConflictAt fiveMembers (equalRepresentation .nearlyEqual) s :=
+  fun h => compatible s h.1
+
 end BihLaw.Findings.Bih0351

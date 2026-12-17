@@ -1,0 +1,906 @@
+[
+ {
+  "op": "replace",
+  "by": "16/17 čl. 1",
+  "article": "čl. 99",
+  "old": "U roku od 12 mjeseci",
+  "new": "U roku od 16 mjeseci"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "\nl) druge poslove propisane zakonom.",
+  "new": "\nm) druge poslove propisane zakonom.",
+  "renumber": "Dosadašnja tačka l) postaje tačka m)."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "k) inspekcijski nadzor u oblastima iz svoje nadležnosti;",
+  "new": "k) inspekcijski nadzor u oblastima iz svoje nadležnosti;\nl) poslove koji se odnose na oblast prometa i skladištenja eksplozivnih materija i zapaljivih tečnosti i gasova;"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 2",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "k) poslove koji se odnose na oblast proizvodnje, prometa i skladištenja eksplozivnih, zapaljivih i opasnih materija iz nadležnosti Kantona;",
+  "new": "k) poslove koji se odnose na nabavku i upotrebu eksplozivnih materija, kao i poslovi vezani za odobrenje prijevoza eksplozivnih materija i zapaljivih tečnosti i gasova"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "\nf) vrši druga ovlaštenja",
+  "new": "\ng) vrši druga ovlaštenja",
+  "renumber": "Dosadašnja tačka f) postaje tačka g)."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "usvaja plan policijskih poslova Uprave policije;",
+  "new": "usvaja plan policijskih poslova Uprave policije;\nf) traži reviziju po određenim predmetima o čemu će obavijestiti radno tijelo Skupštine Kantona nadležno za sigurnost;"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/24 čl. 4",
+  "article": "čl. 27",
+  "expect": "(1) Ukoliko policijski komesar",
+  "paragraphs": [
+   "(1) U slučaju privremene spriječenosti direktora Uprave policije (godišnji odmor, bolovanje, službena odsustva i slično), koja može trajati do 60 dana u kontinuitetu, zamjenu direktora Uprave policije vršit će policijski službenik zaposlen u Upravi policije koji ispunjava uslove za direktora Uprave policije, a kojeg rješenjem odredi direktor Uprave policije.",
+   "(2) Ukoliko direktor Uprave policije zbog prestanka mandata, smjene, suspenzije ili drugih stvarnih ili pravnih razloga, nije u mogućnosti obavljati svoje poslove duže od 60 dana, zamjenika direktora Uprave policije sa danom nastupanja okolnosti i razrješenja direktora Uprave policije imenuje Vlada Unsko-sanskog kantona iz reda policijskih službenika zaposlenih u Upravi policije koji ispunjavaju uslove za direktora Uprave policije, a na prijedlog ministra.",
+   "(3) Policijski službenik koji mijenja direktora Uprave policije ima sva prava, obaveze i ovlaštenja direktora Uprave policije predviđena u članu 26. ovog Zakona, kao i pravo na naknadu razlike u plaći do nivoa osnovne plaće direktora Uprave policije, ako te poslove vrši duže od 30 dana uzastopno.",
+   "(4) Ukoliko direktoru Uprave policije prestane mandat zbog smjene, prihvatanja ostavke, isteka mandata ili nemogućnosti da ponovo preuzme poslove, Vlada Unsko-sanskog kantona imenuje direktora Uprave policije u skladu sa Zakonom."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 5",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "d) da ima najmanje tri godine radnog iskustva u činu glavnog inspektora ili višem činu;",
+  "new": "d) čin glavnog inspektora ili viši čin;"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 5",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "\nh) da ne ispunjava uslove za penzionisanje, predviđene zakonom u toku mandata;",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 6",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "old": "c) ocjenu rada u posljednje tri godine i",
+  "new": "c) posljednje tri ocjene rada koje posjeduje, ukoliko su pozitivne."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 7",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "old": " sa najmanje dva",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 8",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": " dva predložena",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 8",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "old": " dva kandidata",
+  "new": " kandidata"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/24 čl. 9",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "expect": "(1) Ukoliko Nezavisni odbor",
+  "text": "(1) Ukoliko Nezavisni odbor na osnovu objavljenog konkursa ne može sačiniti listu sa najmanje jednim kandidatom koji ispunjava uvjete, konkurs će se ponoviti u roku od 15 dana od dana okončanja procedure."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "8/24 čl. 9",
+  "article": "čl. 45",
+  "paragraph": 2,
+  "expect": "(2) Ukoliko po ponovljenom konkursu"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 9",
+  "article": "čl. 45",
+  "paragraph": 2,
+  "old": "(3) Ministar će prijedlog iz stava (2) ovog člana",
+  "new": "(2) Ministar će prijedlog iz stava (1) ovog člana",
+  "renumber": "U stavu (3), koji postaje stav (2) … Dosadašnji stav (4) postaje stav (3)."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 9",
+  "article": "čl. 45",
+  "paragraph": 3,
+  "old": "(4) Ukoliko ministar",
+  "new": "(3) Ukoliko ministar"
+ },
+ {
+  "op": "insert_article",
+  "by": "8/24 čl. 10",
+  "after": "čl. 51",
+  "article": {
+   "article": "čl. 51a",
+   "paragraphs": [
+    "Ukoliko iz stvarnih ili pravnih razloga Nezavisni odbor nije u mogućnosti da zasjeda i donosi odluke, ministar je, nakon što se dokaže nastupanje navedenih okolnosti, ovlašten da Vladi Kantona podnese prijedlog za razrješenje direktora Uprave policije, ali samo kada nastupi uvjet iz člana 51. tačka d), f) i g) ovog Zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/24 čl. 11",
+  "article": "čl. 57",
+  "after": 2,
+  "text": "(3) U slučaju kada se u posebnu komisiju iz stava (2) ovog člana iz opravdanih razloga ne može imenovati najmanje jedan član iz reda skupštinskih poslanika sa VII stepenom školske spreme ili visokim obrazovanjem po bolonjskom sistemu studiranja sa ostvarenih 240 ECTS studijskih bodova pravne struke, u komisiju će se u tom slučaju umjesto skupštinskog poslanika imenovati rukovodeći državni službenik iz Ministarstva unutrašnjih poslova sa navedenim kvalifikacijama u pogledu vrste i visine stručne spreme.",
+  "renumber": "Dosadašnji stavovi (3), (4) i (5) postaju stavovi (4), (5) i (6)."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 11",
+  "article": "čl. 57",
+  "paragraph": 4,
+  "old": "(3) Postupak",
+  "new": "(4) Postupak"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 11",
+  "article": "čl. 57",
+  "paragraph": 5,
+  "old": "(4) Protiv",
+  "new": "(5) Protiv"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 11",
+  "article": "čl. 57",
+  "paragraph": 6,
+  "old": "(5) Disciplinski",
+  "new": "(6) Disciplinski"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/24 čl. 12",
+  "article": "čl. 58",
+  "paragraph": 2,
+  "expect": "(2) Drugostepena disciplinska komisija",
+  "text": "(2) Drugostepena disciplinska komisija ima pet članova koji se imenuju iz reda rukovodećih državnih službenika kantonalnih organa uprave, bivših policijskih službenika kojima je radni odnos u policijskom organu prestao zbog navršenih godina života ili staža osiguranja i skupštinskih poslanika, s tim da najmanje dva člana moraju imati VII stepen školske spreme ili visoko obrazovanje po bolonjskom sistemu studiranja sa ostvarenih najmanje 240 ECTS studijskih bodova pravne struke."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 13",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "i) priprema i Skupštini Kantona podnosi godišnji izvještaj o svom radu;",
+  "new": "i) priprema i Skupštini Kantona podnosi godišnji izvještaj o svom radu kao i izvještaj o nepravilnostima koje se utvrde prilikom vršenja nadležnosti, a koje nisu otklonjene niti nakon dodatno poduzetih mjera i radnji;",
+  "added": "kao i izvještaj o nepravilnostima koje se utvrde prilikom vršenja nadležnosti, a koje nisu otklonjene niti nakon dodatno poduzetih mjera i radnji"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 13",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "\nl) obavlja",
+  "new": "\nlj) obavlja",
+  "renumber": "Dosadašnje tačke k) i l) postaju tačke l) i lj)."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 13",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "\nk) donosi poslovnik",
+  "new": "\nl) donosi poslovnik"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 13",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "j) obavještava javnost o svom radu;",
+  "new": "j) obavještava javnost o svom radu;\nk) daje saglasnost na interni premještaj policijskog službenika na radno mjesto načelnika Jedinice za profesionalne standarde, unutrašnju kontrolu i reviziju, kao i njegov interni premještaj na drugo radno mjesto."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 14",
+  "article": "čl. 70",
+  "paragraph": 2,
+  "old": "od 15 dana",
+  "new": "od 30 dana"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 15",
+  "article": "čl. 72",
+  "paragraph": 1,
+  "old": "najmanje deset godina",
+  "new": "najmanje sedam godina"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 15",
+  "article": "čl. 72",
+  "paragraph": 2,
+  "old": " uz saglasnost Komisije za izbor i imenovanja Skupštine Kantona",
+  "new": ""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/24 čl. 16",
+  "article": "čl. 74",
+  "after": 2,
+  "text": "(3) Državni službenik iz stava (1) ovog člana ima iskaznicu i značku kojima dokazuje svoje službeno svojstvo, identitet i ovlaštenja propisana zakonom, a čiji oblik i sadržaj propisuje ministar."
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 6",
+  "paragraph": 5,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 9",
+  "paragraph": 7,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 14",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 14",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 24",
+  "paragraph": 3,
+  "old": "\nd) odlučuje o pravima, obavezama i odgovornostima državnih službenika, namještenika i zaposlenika Ministarstva, osim onih za koje je nadležan policijski komesar",
+  "new": "\nd) odlučuje o pravima, obavezama i odgovornostima državnih službenika, namještenika i zaposlenika Ministarstva, osim onih za koje je nadležan direktor Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "\na) na prijedlog policijskog komesara",
+  "new": "\na) na prijedlog direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "\nb) prati rad policijskog komesara",
+  "new": "\nb) prati rad direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "\nd) daje svoje izjašnjenje na predloženu godišnju ocjenu o radu policijskog komesara",
+  "new": "\nd) daje svoje izjašnjenje na predloženu godišnju ocjenu o radu direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "\ne) na prijedlog policijskog komesara",
+  "new": "\ne) na prijedlog direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 26",
+  "paragraph": 3,
+  "old": "\nu) redovno izvještava ministra o poduzetim aktivnostima Uprave policije, a odmah po događajima i rezultatima poduzetih aktivnosti koje imaju značaj za sigurnost građana i interese Kantona, što će ministar bliže urediti posebnim općim aktom u saradnji sa policijskim komesarom",
+  "new": "\nu) redovno izvještava ministra o poduzetim aktivnostima Uprave policije, a odmah po događajima i rezultatima poduzetih aktivnosti koje imaju značaj za sigurnost građana i interese Kantona, što će ministar bliže urediti posebnim općim aktom u saradnji sa direktorom Uprave policije",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 26",
+  "paragraph": 4,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true,
+  "count": 3
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 28",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\na) raspisuje i provodi Javni konkurs za imenovanje policijskog komesara",
+  "new": "\na) raspisuje i provodi Javni konkurs za imenovanje direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\nb) vrši selekciju i predlaže listu kandidata za izbor policijskog komesara",
+  "new": "\nb) vrši selekciju i predlaže listu kandidata za izbor direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\nc) prati rad policijskog komesara",
+  "new": "\nc) prati rad direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\nd) predlaže razrješenje policijskog komesara",
+  "new": "\nd) predlaže razrješenje direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "\nf) prima, razmatra i postupa po podnesenim žalbama na rad policijskog komesara",
+  "new": "\nf) prima, razmatra i postupa po podnesenim žalbama na rad direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 37",
+  "paragraph": 9,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true,
+  "count": 2
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true,
+  "count": 2
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 40",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 40",
+  "paragraph": 3,
+  "old": "\na) opis poslova radnog mjesta policijskog komesara",
+  "new": "\na) opis poslova radnog mjesta direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 46",
+  "paragraph": 2,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 47",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 48",
+  "paragraph": 2,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 48",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "policijskom komesaru",
+  "new": "direktoru Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 2,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true,
+  "count": 2
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 4,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true,
+  "count": 4
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "\na) na lični zahtjev policijskog komesara",
+  "new": "\na) na lični zahtjev direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "\nd) ukoliko je konačnom odlukom utvrđena disciplinska odgovornost policijskog komesara",
+  "new": "\nd) ukoliko je konačnom odlukom utvrđena disciplinska odgovornost direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 53",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 53",
+  "paragraph": 2,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 53",
+  "paragraph": 5,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 54",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 54",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 55",
+  "paragraph": 1,
+  "old": "Policijski komesar",
+  "new": "Direktor Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 56",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 57",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 60",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 63",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 63",
+  "paragraph": 2,
+  "old": "policijskim komesarom",
+  "new": "direktorom Uprave policije",
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "\nh) dostavlja Nezavisnom odboru žalbe koje se odnose na rad policijskog komesara",
+  "new": "\nh) dostavlja Nezavisnom odboru žalbe koje se odnose na rad direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 69",
+  "paragraph": 2,
+  "old": "policijskom komesaru",
+  "new": "direktoru Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 74",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 78",
+  "paragraph": 2,
+  "old": "policijskoga komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 95",
+  "paragraph": 1,
+  "old": "\nc) Uredbu o disciplinskoj odgovornosti policijskog komesara",
+  "new": "\nc) Uredbu o disciplinskoj odgovornosti direktora Uprave policije"
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 96",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "direktora Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 97",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 98",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "8/24 čl. 17",
+  "article": "čl. 99",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "direktor Uprave policije",
+  "word": true
+ }
+]
