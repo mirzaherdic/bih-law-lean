@@ -117,9 +117,11 @@ def cell_text(pieces):
     return text
 
 
-def page_rows(reader, page, interpreter, top=None, bottom=None):
+def page_rows(reader, page, interpreter, top=None, bottom=None, cell=None):
     """The table rows of a page, top to bottom: each a list of cell texts, left to right. top/bottom: only glyphs below
-    / above these baselines (the first and last page of the List hold other text)."""
+    / above these baselines (the first and last page of the List hold other text). cell: the function that joins a
+    cell's glyphs (cell_text; rs_rehabilitation_annexes.py passes its own)."""
+    cell = cell or cell_text
     vertical, horizontal = rules(reader, page)
     cells: dict = {}
     for p in interpreter.page(page):
@@ -148,7 +150,7 @@ def page_rows(reader, page, interpreter, top=None, bottom=None):
         texts = []
         for a, b in zip(edges, edges[1:]):
             inside = [c for c in found if c[0] >= a - EPS and c[1] <= b + EPS]
-            texts.append(" ".join(cell_text(c[2]) for c in inside))
+            texts.append(" ".join(cell(c[2]) for c in inside))
         out.append(texts)
     return out
 
