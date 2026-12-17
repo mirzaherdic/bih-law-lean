@@ -489,6 +489,26 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `period_months_min_exclusive` ('dužem od tri mjeseca'), `consecutive_terms_max`, `deadline_days_comment` (a second
   time limit in one sentence, for the comment), `applies_until`. Leads: `documentation/leads/mh-428-usk-research-recognition.md`.
 - Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) use the MH-148 and MH-422 addressees and cite chapters as articles (`čl. IX st. 2`, `čl. VIII st. 1 tač. a`; ids `#cl-IX-2`, `#cl-VIII-1-ta`); the unnumbered paragraph 31/21 added after chapter XII st. (9) is cited on `čl. XII` with a condition naming it. Further addressees: `nursery (jaslice)`, `preschool institution (kindergarten; dječji vrtić)`, the institution's posts `preschool institution (coordinator; koordinator)`, `(secretary-cashier; sekretar-blagajnik)`, `(bookkeeper; knjigovođa)`, `preschool institution employee (economist; ekonom)` and the other technical posts, `nurse (medicinska sestra/tehničar)`, `professional associate (pedagogue; pedagog)`, `(psychologist)`, `(social worker)`, `(speech therapist-audiologist; logoped-audiolog)`, `(assistant in the educational process; pomoćnik u odgojno-obrazovnom procesu/asistent)`, `health worker (zdravstveni radnik)`, `body adopting a preschool programme`. A staffing table is one norm per row, each post a value `<post>_count` (a fraction is a share of a post: `paediatrician_count: 0.03`) with the groups or children it serves (`groups`, `groups_min` / `groups_max`, `children`, `area_m2`); a group-size table one norm per row (`count`, `count_min`, `count_max`, and `count_mild_difficulties`, `count_severe_difficulties` with their `_min` / `_max` for a group that includes a child with difficulties); a table of weekly hours one norm on the paragraph, the tasks in `action`, `hours_per_week` and the larger items as `hours_per_week_<task>`, with a condition where the hours listed do not add up to the total printed. Further keys: `area_m2_per_child_indoor_min` / `_outdoor_min`, `age_years_above`, `year_of_life`, `hours_total_min`, `period_school_years_max`, `reduction_count`, `meals` with `programme_hours` (`_min`, `_max`, `_above`), `temperature_c` (`_min`, `_max`), `water_temperature_c`, `air_changes_per_hour`, `air_speed_m_per_s_max`, `fraction` (a string, "2/3"), `education_level`, `work_experience_years_above` / `_below`. Provisions an amending act changed carry "as amended by" / "as replaced by" / "inserted by" with its gazette number and day of entry into force (all three entered into force on adoption).
+- The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444, 20/24) number their articles ("Član 1." …
+  "Član 83.") and are cited so (`čl. 30 st. 4 tač. h`); the sentence printed under chapter IV's title outside any article
+  is the entry `"Poglavlje IV"` (no norm). They use the MH-148 and MH-435 addressees and add `school (primary; osnovna
+  škola)` with its posts `school (secretary-cashier; sekretar-blagajnik)`, `(bookkeeper; knjigovođa)`, `school employee
+  (caretaker; domar)`, `(stoker; ložač)`, `(driver; vozač)`, `(cleaner; radnik na održavanju higijene)`, `teacher
+  (extended stay; nastavnik u produženom boravku)`, `teaching assistant (pomoćnik u nastavi / asistent)`, `coordinator of
+  satellite schools (koordinator područnih škola)`, `centre for the development of inclusive practices (Centar za razvoj
+  inkluzivnih praksi)` with `(head; koordinator / voditelj Centra)` and its therapists (`(speech therapist; logoped)`,
+  `(occupational therapist; radni terapeut)`, `(sensory therapist; senzorni terapeut)`, …), `mobile professional team
+  (mobilni stručni tim)` and `… member`, `expert body (Stručno tijelo za procjenu, praćenje i upućivanje djece s
+  teškoćama ili invaliditetom; …)`. Tables follow MH-435 (staffing one norm per row, `<post>_count`; group sizes
+  `count_min` / `count_opt` / `count_max`; weekly hours one norm on the paragraph with `hours_per_week_<task>` and a
+  condition where the printed hours do not add up to 40); an equipment list is one norm per paragraph or lettered
+  sub-list, the main items in `action` and a single standing-out count in `values` (`computers_count`,
+  `laptops_count`, …), with a `covered` record where the list has no `tač.` form; area tables use
+  `area_m2_per_pupil_min` / `_opt`. Sub-lists numbered "(1)" … again inside a paragraph (čl. 69 st. 2) sit on the
+  article with a condition naming the printed number. Lists of a cabinet's equipment in čl. 57–65 carry the condition
+  "class teaching (razredna nastava)", in čl. 67–81 "subject teaching (predmetna nastava)". Oddities of the printed
+  text (hours that do not add up in čl. 15 st. 4 and čl. 48, the words out of order in čl. 35 st. 2, the mislabelled
+  tables of čl. 30) are conditions of the norms concerned.
 - Property and inheritance laws (MH-137) use these addressees where they fit (the act's own term in parentheses):
   inheritance: `testator` (ostavitelj / ostavilac / zavještalac), `heir` (`heir (statutory)`, `heir (testamentary)`,
   `heir (forced; nužni nasljednik)`), `legatee` (isporukoprimac / legatar), `spouse`, `descendant`, `child`, `parent`,

@@ -66,6 +66,9 @@ GAZETTE_CHECKED = {
     ("rs/zakon-o-zdravstvenoj-zastiti", "čl. 203", "donosi donosi"):
         "the gazette page of Službeni glasnik Republike Srpske 57/22 prints 'уз сагласност министра, доноси доноси Правилник "
         "о поступку акредитације' (Health Insurance Fund of RS, '2022-057_Zakon-o-ZdrZastiti.pdf', read in MH-342)",
+    ("canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje", "čl. 30", "kabineta kabineta"):
+        "the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada "
+        "Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):
@@ -76,6 +79,9 @@ TABLE_CELLS = {
     ("fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti", "čl. 8", "MENINGITIS MENINGITIS"):
         "the Bosnian name 'VIRUSNI MENINGITIS' ends and the Latin name 'MENINGITIS VIROSA' begins with the same word "
         "('73. A 87 VIRUSNI MENINGITIS MENINGITIS VIROSA'; MH-283)",
+    ("canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje", "čl. 34", "Vozilo Vozilo"):
+        "the mobile team's equipment table prints the item's name and its description in two columns on one baseline "
+        "('9. Vozilo Vozilo niže srednje klase / 1', Službeni glasnik USK 20/24, page 64; MH-444)",
 }
 
 
