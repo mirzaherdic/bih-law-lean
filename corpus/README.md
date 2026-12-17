@@ -351,8 +351,7 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   that name no equipment ('opremom utvrđenom u članu 38.') are quoted as printed with a condition "reference as
   printed: …" giving the reading taken, or saying that the provision meant is not clear.
 - The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u
-  zdravstvenim ustanovama (5/20, Croatian text: 'članak', 'stavak', 'točka'; MH-514, čl. 1–88, `norms_partial`, the rest in
-  MH-515) follows MH-477. Addressees: `health care institution (zdravstvena ustanova)` for the general conditions (čl. 1–17),
+  zdravstvenim ustanovama (5/20, Croatian text: 'članak', 'stavak', 'točka'; MH-514 čl. 1–88, MH-515 čl. 89–222) follows MH-477. Addressees: `health care institution (zdravstvena ustanova)` for the general conditions (čl. 1–17),
   `health care institution (dom zdravlja)` with the activity, room or centre after a semicolon (`…; djelatnost obiteljske
   medicine`, `…; zubotehnički laboratorij`, `…; Centar za rani rast i razvoj`), `health care institution (ustanova za
   palijativnu njegu)`, `health care institution (inpatient; stacionarna ustanova)` (čl. 5 st. 4), `health care institution
@@ -377,6 +376,29 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   (text not found, MH-495; MH-516) is not applied. References that name another title or no existing paragraph (čl. 52 st. 1
   'Zakonom o zaštiti od zračenja i radijacijskoj sigurnosti'; čl. 31 'stavak (1)' in an article without paragraphs) are
   quoted as printed with a condition 'reference as printed: …'.
+  Chapters IV–VII (MH-515) add `health care institution (poliklinika)`, `(stomatološka poliklinika)`, `(bolnica)`,
+  `(kantonalna bolnica)`, `(opća bolnica)`, `(specijalna bolnica)`, `(lječilište)`, `(zavod)`, `(Zavod za javno zdravstvo
+  Federacije BiH)`, `(Zavod za transfuzijsku medicinu Federacije BiH)`, `(zavod za javno zdravstvo kantona)`, `(zavod za
+  medicinu rada kantona)`, `(zavod za bolesti ovisnosti kantona)`, `(zavod za sportsku medicinu kantona)`, each with the
+  surgery, laboratory, department or space after a semicolon as the text names it (`(poliklinika; ordinacija interne
+  medicine)`, `(bolnica; operacijski blok)`, `(opća bolnica; odjel pedijatrije)`); the verification procedure (čl. 215–218)
+  has `health care institution (zdravstvena ustanova)`, `competent ministry of health (nadležno ministarstvo zdravstva)`,
+  `minister (competent minister of health; nadležni ministar zdravstva)` and `expert commission (stručno povjerenstvo)`. A
+  definition article ('Bolnica je zdravstvena ustanova koja …') is a `definition` norm on the institution. Hospital numbers
+  are values (MH-496 compares them with the USK rulebook): per-bed areas `area_m2_min` (čl. 145, one norm per item, item f)
+  with `distance_between_beds_cm` / `distance_from_wall_cm`), theatres `count_min` with `beds` / `beds_per_additional_theatre`
+  (čl. 139 st. 3, the USK keys), `beds_count_min` / `beds_count_max`, `beds_per_bathtub`, `icu_beds_count`,
+  `area_m2_per_bed_min`, `area_m2_per_additional_bed_pair`. Staffing lists whose lead-in says 'najmanje' (čl. 155 st. 1, 194,
+  205) give every post as `<profession>_count_min` and ratios as `patients_per_<post>_max` / `beds_per_nurse_max`; čl. 155 st. 1
+  is a `permission` on the lead-in ('može se oformiti … ukoliko glede kadra ima najmanje', as čl. 21) and one `obligation` per
+  item, items f)–q) with the condition that the hospital has that department (čl. 149 requires only five). Dash lists inside
+  lettered items are one norm per dash on the item, named "(item N)"; the documents of a verification request (čl. 215 st. 2)
+  one norm per item and per dash. Temperatures whose degree sign the text layer lost ('+40C' for +4 °C, čl. 121 st. 2) are
+  read with a condition; čl. 191 'hladnjak na 30°C' (no sign) is left unclear. References with no article (čl. 97 'u domu
+  zdravlja', čl. 124, 146 st. 1) give the articles read in `refs` with a condition; 'reference as printed' marks čl. 130 tač. b
+  ('točkom a) stavka 1.' in an article without paragraphs) and čl. 215 st. 3 ('stavka (1) točka d)'; st. (2) tač. d) meant);
+  čl. 202 (headed 'Oprema zavoda za medicinu rada', naming the zavod za javno zdravstvo kantona) is read as the zavod za
+  medicinu rada with a condition 'addressee as printed: …'.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary
