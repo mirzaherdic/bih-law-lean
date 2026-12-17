@@ -620,6 +620,28 @@ copy exists, so the acts were transcribed by hand:
 | rs | Правилник о поступку стављања, промјени статуса или брисању лијекова са листе лијекова и програма лијекова | 44/23, 98/26 | Fund's PDFs; 44/23 (pp. 39–42) transcribed, 98/26 text layer | **Ingested** (22 articles; 98/26 replaces čl. 4); form Прилог 1 not ingested |
 | rs | Правилник о поступку одобравања лијечења изван Републике Српске и начину остваривања здравствене заштите у иностранству | 106/23 | Fund's PDF (traced scan, pp. 15–31); the rulebook pp. 15–19 transcribed (MH-425) | **Ingested** (29 articles); Прилог 1 (list of services, pp. 19–29) and the forms Прилог 2–3 (pp. 30–31) not ingested |
 
+## Health insurance bylaws, repealed rulebook on medical rehabilitation (MH-447)
+
+The RS Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације 49/23, which 69/24 repealed and still
+applies to requests on proposals issued before 69/24 (its čl. 16 and 17; BIH-0156). Searched on 2026-12-17: the Fund's
+page 'Propisi → Pravilnici' (WordPress API, page 25979) and media library (`/wp-json/wp/v2/media?search=…`) hold only 69/24,
+53/26, the forms and an information leaflet ('Pravo-na-rehabilitaciju_2023.pdf', not the act). The Wayback Machine's CDX
+listing of the Fund's old site (`www.zdravstvo-srpske.org/files/*`) holds the March 2023 draft
+(`files/dokumenti/Pravilnik-o-uslov-i-postup-za-obezbjedj-med-rehabilitacije.pdf`, ПРИЈЕДЛОГ, text layer), the gazette pages
+of 69/24 (`images/Pravilnik_o_uslovima_i_postupku_za_obezbjeđivanje_medicinske_rehabilitacije.pdf`), the rulebooks of 2018
+and 2020–2021 it replaced (`files/regulativa/osig/2018_017_pravilnik_rehabilitacija.pdf`, `files/dokumenti/2020-106-pravilnik_rehab.pdf`,
+`2021-9_rehab.pdf`), and **issue 49/23 itself, `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`** (capture of 13 May 2024, the
+whole issue, 15 pages; the live URL answers 404). The Fund printed it with 'Microsoft: Print To PDF' like 44/23 and 48/23
+(MH-416): Cyrillic letters are vector outlines. Being set in the font of 71/23, it is read glyph by glyph by
+`scripts/corpus/outline_text.py` with a table taken from 71/23's (MH-414) plus 11 shapes, not transcribed by hand
+(`health_insurance_bylaws.py`). Other 2023 issues on the same path (`2023-043_Pravilnik-bolovanje.pdf`,
+`2023-049_Pravilnik-med-sredstva_.pdf`, `2023-050_…`) may be read the same way. The act lists of Službeni glasnik Republike
+Srpske 2023–2024 list no act amending 49/23.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Правилник о условима и поступку за обезбјеђивање медицинске рехабилитације | 49/23 (repealed by 69/24 from 14. 8. 2024) | Fund's old site, Wayback capture of `files/dokumenti/2023-049_Pravilnik-med-reh.pdf`; read by `outline_text.py` (PDF pp. 1–5) | **Ingested** (21 articles; MH-447); Прилог 1 (list) and Прилог 2 (proposal form) not ingested |
+
 ## Property and inheritance laws (MH-135)
 
 Roadmap phase 4, inheritance and property sweep, stage 1: the laws on real rights (stvarna prava), inheritance and land

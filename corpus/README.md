@@ -321,7 +321,9 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   `applies_from` where the date differs from the act's (counted as the act says: 'osmog dana od dana objavljivanja' is the
   eighth day after publication). A provision that only points to an annex not in `corpus/` carries the condition "the
   annex is not ingested"; a passive provision that names no body gets the body that acts under the bylaw with a condition
-  saying the text names none.
+  saying the text names none. The repealed RS rulebook on medical rehabilitation 49/23 (MH-447; its slug ends in `-49-23`, as
+  its successor 69/24 has the same title) is extracted like the others; every norm of its čl. 1–17 carries a condition
+  naming its repeal by 69/24 from 14. 8. 2024 and the cases 69/24 čl. 16 and 17 keep under it.
 - Pension and disability insurance laws (MH-131) use these addressees where they fit: `insured person` (osiguranik;
   the category the act names follows: `insured person (employee; osiguranik zaposlenik / osiguranik radnik)`, `insured
   person (self-employed)`, `insured person (farmer)`, `insured person (religious official)`, `insured person (voluntary
@@ -696,7 +698,11 @@ governs on a day; `in_force` is kept for the reader. The banking and AML bylaws 
   `gazette` (an act list gives it, with `source`). `words` are copied verbatim from `article`: of `articles.jsonl`, or, in a
   `provisions` group with `by`, of that amending act's entry in `amending_acts.jsonl`.
 - `ends` is `{"unrepealed": check}` while no repealing act was found (the history as read, not a guarantee), or a date
-  with evidence, or unknown.
+  with evidence, or unknown. Where a later act in `corpus/` repealed the act, `ends` names it in `repealed_by` (`act`, its
+  `<jurisdiction>/<slug>`; the repealing `article` and `words`; its `published` record), and the end's own `article` and
+  `words` are read in that act, a `published_plus_8` end counted from its publication (RS Pravilnik o medicinskoj
+  rehabilitaciji 49/23, repealed by 69/24 from its entry into force, MH-447). A carry-over the later act keeps for some
+  cases ('одлучиће се у складу са Правилником … 49/23') goes in `note`, not in the end.
 - `provisions` lists provisions whose dates differ from the act's: the paragraphs an amending act wrote (`by`, with its
   own `published`, `in_force` and `applies_from`; the current wording of a provision listed under several amending acts is
   the latest one's), or an article with its own day of application. List `čl. N st. M` for each paragraph the amending
