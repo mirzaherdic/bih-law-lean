@@ -1202,6 +1202,24 @@ base of the 27/24 consolidated text). A 'Zakon o plaćama i naknadama policijski
 | canton-unsko-sanski | Zakon o javnom redu i miru (8/02, id 301) | 8/02 | Whole issue, text layer (old font) | Not ingested (public order; amendments not checked) |
 | canton-unsko-sanski | Zakon o slobodi mirnog okupljanja (4/24, id 642) | 4/24 | Whole issue, text layer | Not ingested (public assembly) |
 | canton-unsko-sanski | Uredba o stavljanju van snage Uredbe o uspostavljanju Policijskog odbora za policijske službenike USK (Government, 27/24, item 1254; repeals the Uredba 17/06), and the minister's rulebooks under both laws | various | Whole issues | Not ingested (bylaws) |
+## Spatial planning and legalisation laws (MH-490)
+
+The RS Zakon o uređenju prostora i građenju and the Zakon o legalizaciji bespravno izgrađenih objekata, on which the RS Zakon o
+poljoprivrednom zemljištu makes the change of purpose of agricultural land depend (gap found in MH-483). Recipe:
+`scripts/corpus/rs_spatial_planning.py` (rs_education.build, option "cyrillic"). Searched on 2026-12-17: the National
+Assembly of RS's adopted laws (`combine=uređenju prostora`, `combine=legalizacij`, `combine=bespravno`, Latin and Cyrillic
+law pages); the Ministry for Spatial Planning, Civil Engineering and Ecology's folder `mgr/Documents/` in the Wayback Machine
+(CDX of `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mgr/`; a wider CDX search of vladars.net failed, the Internet Archive
+being offline that afternoon); act lists of Službeni glasnik Republike Srpske 2013–2026 (`gazette_toc.py --gazette rs --from
+2013 --to 2026 --match "UREDJENJU PROSTORA" --match "UREDENJU PROSTORA" --match LEGALIZACIJ --match BESPRAVNO`); every
+decision of the Constitutional Court of RS listed in 2/15 and 104/18 (ustavnisud.org `/database/pdf/U-NN_YY.pdf`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| rs | Zakon o uređenju prostora i građenju (National Assembly) | 40/13, 106/15, 3/16 (ispravka), 84/19 | Assembly: 40/13 `Zakon_o_uredjenju_prostora_i_gradjenju.zip` (legacy .doc, Latin; the section numbers are Word list numbering, not in the text), its Cyrillic page `Zakon_o_uredjenju _prostora_i_gradjenju.zip`; 106/15 `zakon o uredjenju prostora i gradjenju_la.zip` and `Zakon_o_uredjenju_prostora_i_gradjenju_ci.zip` (DOCX); 84/19 `Zak o izmj i dop Zak o uredjenju prostora i gradjenju_la.zip` (DOCX) and `…_ci.zip` (legacy .doc). **Gazette text of 40/13**: the Ministry's `mgr/Documents/Закон о уређењу простора и грађењу_005673978.pdf` (Wayback capture 2015-05-28), 45 pages in the gazette's typesetting with 'с.р.' but without running headers or page numbers; spaces at every hyphenation point (`syllable_spaces`); Latin look-alike letters inside 21 Cyrillic words (page option `lookalikes`). The Ministry's PDFs of 106/15 (`…_599100601.pdf`, 2018) and 84/19 (`…_300077961.pdf`, 2020) are Cyrillic copies of the adopted texts, **not gazette pages**; no gazette page of 106/15 or 84/19 was found. 3/16: the Ministry's PDF of the correction (`Исправка …_334317133.pdf`, 2019). `mgr/PAO/Documents/Zakon_o_uredjenju_prostora_i_gradjenju.pdf` is the Government's draft of 2007 (another law), not used | **Ingested**, consolidated by hand (102 corrections, 121 edits; MH-490), in Cyrillic; chapter V (legalisation) deleted by 84/19 |
+| rs | Constitutional Court of RS, U-82/13 (22 December 2014; čl. 161, 162, 163 st. 1–3 and 5, 164 unconstitutional) and U-3/16 (31 October 2018; čl. 160а) | 2/15, 104/18 | ustavnisud.org `U-82_13.pdf`, `U-3_16.pdf` (text layer); the other decisions listed in 2/15 (U-46/13, 57/13, 60/13, 66/13, 67/13) and 104/18 (U-47/17, 62/17, 69/17, 101/17, 104/17) concern other acts | Applied (the articles were later deleted by 106/15 and 84/19) |
+| rs | Zakon o legalizaciji bespravno izgrađenih objekata (National Assembly) | 62/18, 93/22 | Assembly: 62/18 `Zakon o legal bespravno izgradjenih objekata_la.zip` (legacy .doc, Latin) and `Zak legal izgradjenih objekata_ci.zip`; 93/22 `lat Zakon o izmj i dop Zakona o legalizaciji bespravno izgradjenih objekata_la.zip` (DOCX) and `Zakona o izmj i dop … , hp_ci.zip` (legacy .doc). The Ministry's `mgr/Documents/Закон о легализацији бесправно изграђених објеката_046787303.pdf` (Wayback capture 2022-10-06) is a Cyrillic copy of 62/18 as adopted (no 'с.р.'), used as `base_copy`. **No gazette page of 62/18 or 93/22 was found** | **Ingested** (0 corrections, 7 edits; MH-490), in Cyrillic |
+| rs | Uredba o uslovima, načinu obračuna i plaćanju naknade za legalizaciju objekata (Government) | 97/13, 23/16 | Act lists; the Ministry's `mgr/Documents/uredba o uslovima, nacinu obracuna i placanju naknade za legalizaciju.pdf` (Wayback, 2019) | Not ingested: a bylaw of the 2013 law's chapter V, which 84/19 deleted |
 
 ## Unsko-sanski kanton: spatial planning and construction (MH-154)
 

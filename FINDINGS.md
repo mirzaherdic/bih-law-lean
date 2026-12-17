@@ -3628,7 +3628,7 @@ Candidate only, not formalized. Addressee: the Independent Board, which conducts
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **52** · reference to a deleted provision: **13** · repeated word: **13**
+Total: broken reference to another act: **1** · broken internal reference: **52** · reference to a deleted provision: **14** · repeated word: **13**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -3852,6 +3852,12 @@ broken internal reference: 2
 reference to a deleted provision: 1
 
 - LINT-00065 (probable, reference to a deleted provision) čl. 335: “члана 331. овог закона” → čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(брисано)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065`
+
+### corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju
+
+reference to a deleted provision: 1
+
+- LINT-00080 (probable, reference to a deleted provision) čl. 194: “члана 165. став 2. овог закона” → čl. 165. rs/zakon-o-uredjenju-prostora-i-gradjenju čl. 165 reads only '(брисано)'. Deleted by 84/19 čl. 21 (Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju.lint_00080`
 
 ### corpus/rs/zakon-o-zdravstvenoj-zastiti
 
