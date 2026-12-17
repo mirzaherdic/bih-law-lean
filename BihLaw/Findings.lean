@@ -266,9 +266,14 @@ import BihLaw.Findings.Bih0302CrossCheck
 import BihLaw.Findings.Bih0305
 import BihLaw.Findings.Bih0306
 import BihLaw.Findings.Bih0307
+import BihLaw.Findings.Bih0310
 import BihLaw.Findings.Bih0311
 import BihLaw.Findings.Bih0312
+import BihLaw.Findings.Bih0313
+import BihLaw.Findings.Bih0314
+import BihLaw.Findings.Bih0315
 import BihLaw.Findings.Bih0316
+import BihLaw.Findings.Bih0337
 import BihLaw.Findings.Bih0351
 import BihLaw.Findings.Bih0351CrossCheck
 
