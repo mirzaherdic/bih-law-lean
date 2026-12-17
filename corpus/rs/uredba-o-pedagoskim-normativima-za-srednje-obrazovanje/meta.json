@@ -1,0 +1,19 @@
+{
+  "title": "Уредба о педагошким нормативима за средње образовање",
+  "jurisdiction": "rs",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Republike Srpske 4/11",
+  "source_urls": [
+    "https://web.archive.org/web/20260113121748id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/Documents/%D0%A3%D1%80%D0%B5%D0%B4%D0%B1%D0%B0%20%D0%BE%20%D0%BF%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D1%88%D0%BA%D0%B8%D0%BC%20%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%B8%D0%BC%D0%B0%20%D0%B7%D0%B0%20%D1%81%D1%80%D0%B5%D0%B4%D1%9A%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%B8%20%D0%B2%D0%B0%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5.pdf"
+  ],
+  "fetched_at": "2026-12-16T23:44:22Z",
+  "consolidated": false,
+  "articles": 16,
+  "notes": [
+    "Decree of the Government of Republika Srpska under čl. 14 st. 4 of the Zakon o srednjem obrazovanju i vaspitanju 74/08 and 106/09 (not in corpus/) and čl. 43 st. 2 of the Zakon o Vladi Republike Srpske, adopted at its session of 28 December 2010 (број 04/1-012-2-2714/10); in force on the eighth day after publication (čl. 16). Službeni glasnik Republike Srpske 4/11 (21. 1. 2011), act 47. 'Закон' in it (čl. 3 st. 2) is that law; the 'Уредба о педагошким стандардима' it names (čl. 3 st. 2: the Уредба о педагошким стандардима за средње образовање, 5/10, amended 76/11, 70/13 and 120/14 according to the act lists of 2010–2014, pattern 'PEDAGOSKIM STANDARDIMA') is not ingested. The tables of norms čl. 10 and 11 st. 2 refer to were to be published in a separate publication and are not in the gazette.",
+    "Text: Službeni glasnik Republike Srpske 4/11, pages 1–2, as the Ministry of Education and Culture posts them on its page of secondary-education regulations (https://web.archive.org/web/20260113115252/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/Pages/Srednje_obrazovanje.aspx, the capture of 13 January 2026, which links the PDF as 'Уредба о педагошким нормативима за средње образовање и васпитање'); vladars.rs does not answer from the runner, so the PDF was read from the Wayback Machine snapshot named in source_urls. The title is the gazette's ('… за средње образовање'). The PDF was printed with 'Microsoft: Print To PDF' and draws every glyph as an outline, so it has no text layer; outline_text.py does not read it (its outline blocks hold whole words, not single glyphs).",
+    "Still applied: the current Zakon o srednjem obrazovanju i vaspitanju (RS; corpus/rs/zakon-o-srednjem-obrazovanju-i-vaspitanju) (41/18) requires the Government to adopt a new Уредба о педагошким нормативима за средње образовање и васпитање (čl. 16 st. 2, within a year: čl. 172 st. 1) and until then applies the bylaws adopted under the law 74/08 that are not contrary to it (čl. 175). The act lists of Službeni glasnik Republike Srpske 2010–2026 (gazette_toc.py --gazette rs, pattern 'PEDAGOSKIM NORMATIVIMA', read 2026-12-16, MH-427) list no new decree and no act amending or repealing this one (issues whose page lists no act and whose PDF was not conclusive are not covered: 2010/045, 048, 051, 130, 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104); the Ministry's page of January 2026 still links it. Whether a provision is contrary to the 2018 law is a question for norm extraction, not decided here.",
+    "Transcribed by hand from renderings of the two gazette pages (render_outlines.py, MH-427) (scripts/corpus/transcribed/rs-uredba-o-pedagoskim-normativima-za-srednje-obrazovanje-4-11.txt, one line per paragraph, list item or title). Nothing of it is machine-checked: the PDF has no text.",
+    "Lines joined (a paragraph broken in the source): 'в) умјетничке школе,' + 'утврђени су у табелама које ће'."
+  ]
+}

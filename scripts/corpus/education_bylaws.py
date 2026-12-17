@@ -25,10 +25,21 @@ schools (34/25) and the rulebook on documentation and records in secondary schoo
 58/24 applied by amend.py), and the two state accreditation decisions; what it could not find is in corpus/SOURCES.md
 ("Education bylaws, part 2 (MH-420)").
 
+MH-427 added the RS rulebook on the 40-hour working week in secondary school (82/21, with its amending rulebooks 74/22,
+70/23 and 80/25 applied by amend.py), the rulebook on norms and standards for financing secondary schools (109/23, with
+the Исправка 5/24 applied) and the Government's Уредба о педагошким нормативима за средње образовање (4/11, still applied
+under čl. 175 of the law). The Uredba's PDF is a copy of the gazette pages whose every glyph is drawn as an outline (no
+text layer): it was transcribed by hand from renderings (scripts/corpus/transcribed/, read by
+health_insurance_bylaws.transcribed). The 40-hour rulebook's text layer writes its article headings 'Члaн' with a Latin
+'a': latin_a_lines keeps the three that open a page (pdf_text.py would drop them as running headers), and a correction
+writes them in Cyrillic so that the article splitter reads them.
+
 Forms (prilozi, obrasci) printed after an act's signature are not ingested; each act's notes say so. --offline re-splits
 the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 """
 import argparse
+import contextlib
+import io
 import json
 import re
 import sys
@@ -38,6 +49,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import health_insurance_bylaws as hib  # noqa: E402  (note_mixed_script)
+import pdf_text  # noqa: E402  (latin_a_lines)
 import labour_bylaws as lb  # noqa: E402  (source, cut, joins, corrections, amendments and the build are shared)
 
 WAYBACK = "https://web.archive.org/web/{}id_/{}"
@@ -70,12 +82,45 @@ def mpk(snapshot: str, path: str, host: str = MPK) -> str:
 
 
 def rs_act(slug: str, title: str, gazette: str, law: str, url: str, start: str, end: str, notes: list[str],
-           **extra) -> dict:
+           source: str = RS_SOURCE, **extra) -> dict:
     act = {"jurisdiction": "rs", "slug": slug, "title": title, "gazette": gazette, "law": law, "url": url,
-           "start": start, "end": end, "notes": notes[:1] + [RS_SOURCE] + notes[1:]}
+           "start": start, "end": end, "notes": notes[:1] + [source] * bool(source) + notes[1:]}
     act.update(extra)
     return act
 
+
+LATIN_A_ARTICLE = re.compile(lb.PROTECT.pattern + r"|^Члaн \d+\.$")
+
+
+def latin_a_lines(raw: bytes) -> list[str]:
+    """lb.text_lines for a PDF whose article headings are written 'Члaн' with a Latin 'a' (the 40-hour rulebook 82/21,
+    MH-427): pdf_text.py keeps a line from being dropped as a running header only if it reads as an article heading,
+    so the headings that open a page ('Члaн 12.', 'Члaн 16.', 'Члaн 22.') would be lost."""
+    with contextlib.redirect_stderr(io.StringIO()):
+        lines = pdf_text.pdf_lines(raw, LATIN_A_ARTICLE)
+    return [re.sub(r"\s+", " ", line).strip() for line in lines if line.strip()]
+
+
+def note_mixed_summary(act: dict) -> None:
+    """hib.note_mixed_script for a text layer that writes most words with Latin twins of Cyrillic letters (the 40-hour
+    rulebook, MH-427: a list of every word would run to some 18 000 characters): the number of such words, the articles
+    they occur in and the Latin letters used, so that a reader searching the text knows to fold them."""
+    base = lb.folder(act)
+    count, where, letters = 0, [], set()
+    for line in (base / "articles.jsonl").read_text(encoding="utf8").splitlines():
+        a = json.loads(line)
+        words = [w for p in a["paragraphs"] for w in hib.MIXED.findall(p) + hib.LATIN_TWIN.findall(p)]
+        if words:
+            count += len(words)
+            where.append(a["article"])
+            letters |= {c for w in words for c in w if "a" <= c.lower() <= "z"}
+    if not count:
+        return
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["notes"].append(f"Cyrillic words with Latin letters of the same shape in the text layer, kept as published: "
+                         f"{count} words, in {', '.join(where)}; the Latin letters are {', '.join(sorted(letters))}. A "
+                         f"search of the text should fold them to their Cyrillic twins.")
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
 HEA_DOCS = "https://hea.gov.ba/Content/Read/dokumenti-akreditacije"
@@ -441,6 +486,136 @@ ACTS = [
             ("10.2", "the HEA's copy numbers it '10. 2.'"),
         ],
     ),
+    rs_act(
+        "pravilnik-o-40-casovnoj-radnoj-sedmici-u-srednjoj-skoli",
+        "Правилник о 40-часовној радној седмици у средњој школи",
+        "Službeni glasnik Republike Srpske 82/21, 74/22, 70/23, 80/25", LAW_RS + " čl. 114 st. 4",
+        mpk("20260113123014", "PAO/PublishingImages/Pages/Srednje_obrazovanje/"
+                              "Правилник о 40-часовној радној седмици у средњој школи.pdf"),
+        "Нa oснoву члaнa 114. стaв 4.", "Број: 07.05/020-2640/21",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_RS + " čl. 114 st. 4 (the 40-hour working "
+            "week of teachers and professional associates in secondary school), 1 September 2021 (број "
+            "07.05/020-2640/21); in force on the eighth day after publication (čl. 26). Službeni glasnik Republike Srpske "
+            "82/21 (10. 9. 2021; " + RS_TOC.replace("MH-143", "MH-427") + "). It repealed the Правилник о 40-часовној "
+            "радној недјељи наставника и стручних сарадника у средњој школи, 64/09, 74/09, 75/10, 92/10 and 71/14 (čl. "
+            "25).",
+            "Amended by three rulebooks of the Minister, each the Ministry's own copy as linked on the same page (a "
+            "cover page cut off; no explanatory statement): the Правилник о измјенама и допунама Правилника о "
+            "40-часовној радној седмици у средњој школи of 25 July 2022 (број 07.05/020-1834/22; Službeni glasnik "
+            "Republike Srpske 74/22, 5. 8. 2022), the Правилник о измјенама и допунама … of 27 July 2023 (its enacting "
+            "sentence; 70/23, 8. 8. 2023) and the Правилник о измјени … of 27 August 2025 (број 07.051/020-2421/25; "
+            "80/25, 16. 9. 2025), each in force on the eighth day after publication; all three applied here. The "
+            "number and date of each amending act's issue are those of the act lists, and each signature date (for "
+            "70/23 the date of its enacting sentence) falls one to three weeks before its issue. The Ministry's copy "
+            "of 70/23 is unsigned: its signature line reads 'Број: МИНИСТАР Датум:' with no number and no date, "
+            "the Minister's name below; it was applied all the same (whether its words are those of the gazette could "
+            "not be checked; its čl. 1, which added a paragraph to čl. 12, was itself replaced by 80/25 čl. 1).",
+            "Amendments: " + RS_TOC.replace("2018–2026", "2015–2026").replace("MH-143", "MH-427") + " list the act "
+            "(82/21) and the three amending acts (74/22, 70/23, 80/25) and none repealing it (patterns '40-CASOVN', "
+            "'40 CASOVN'; issues whose page lists no act and whose PDF was not conclusive are not covered: 2016/075, "
+            "099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104); the Ministry's page of January 2026 "
+            "links the same four.",
+            "Kept as published: the text layer writes many Cyrillic words with Latin letters of the same shape "
+            "(counted below); the amending acts' inserted texts are taken as their own text layers write them.",
+        ],
+        source=RS_SOURCE.replace(" and ends, after the signature, with the Ministry's explanatory statement "
+                                 "(Образложење); both are cut off", ", which is cut off, and ends with the signature"),
+        reader=latin_a_lines,
+        mixed_summary=True,
+        append_to_previous=["Закона о републичкој управи"],
+        corrections_all=[("Члaн ", "Члан ", "the article headings are written 'Члaн' with a Latin 'a', which the article "
+                          "splitter does not read as a heading")],
+        amendments=[
+            {"act": "74/22", "file": "74-22.pdf",
+             "url": mpk("20260113122313", "PAO/PublishingImages/Pages/Srednje_obrazovanje/Правилник о измјенама и "
+                                          "допунама Прaвилника o 40-чaсoвнoj рaднoj седмици у срeдњoj шкoли.pdf"),
+             "start": "Нa oснoву члaнa 114. стaв 4.", "end": "Број: 07.05/020-1834/22"},
+            {"act": "70/23", "file": "70-23.pdf",
+             "url": mpk("20260113120500", "PAO/PublishingImages/Pages/Srednje_obrazovanje/Правилник о измјенама и "
+                                          "допунама Правилника о 40-часовној радној седмици у средњој школи.pdf"),
+             "start": "На основу члана 114. став 4.", "end": "Број: МИНИСТАР"},
+            {"act": "80/25", "file": "80-25.pdf",
+             "url": mpk("20260113120634", "PAO/Documents/Правилник о измјени Правилника о 40-часовној радној седмици "
+                                          "у средњој школи.pdf"),
+             "start": "На основу члана 114. став 4.", "end": "Број:07.051/020-2421/25"},
+        ],
+    ),
+    rs_act(
+        "pravilnik-o-normativima-i-standardima-za-finansiranje-srednjih-skola",
+        "Правилник о нормативима и стандардима за финансирање средњих школа",
+        "Službeni glasnik Republike Srpske 109/23, 5/24 (Исправка)", LAW_RS + " čl. 158 st. 7",
+        mpk("20260113123059", "PAO/PublishingImages/Pages/Srednje_obrazovanje/"
+                              "Правилник о нормативима и стандардима за финансирање средњих школа.pdf"),
+        "На основу члана 158. став 7.", "Број: М И Н И С Т А Р",
+        [
+            "Bylaw of the RS Minister of Education and Culture under " + LAW_RS + " čl. 158 st. 7 (norms and standards "
+            "for financing secondary schools), 4 December 2023 (the date of its enacting sentence); published in "
+            "Službeni glasnik Republike Srpske 109/23 (19. 12. 2023; " + RS_TOC.replace("MH-143", "MH-427") + ") and "
+            "in force on 1 January 2024 (čl. 38). It repealed the Правилник о финансирању средњих школа, 116/08, 56/09 "
+            "and 75/10 (čl. 37).",
+            "The Ministry's copy is unsigned: its signature line reads 'Број: М И Н И С Т А Р' and 'Датум: Жељка "
+            "Стојичић', with no number and no date. It is the published text: the Исправка 5/24 (below) states that "
+            "the text published in 109/23 reads '3.' where the original has '2.' in čl. 11 st. 1–3, and this copy reads "
+            "'3.' there. Whether the rest of it is word for word the gazette text could not be checked.",
+            "Corrected by the Исправка Правилника о нормативима и стандардима за финансирање средњих школа (the "
+            "Ministry's secretary, 4 January 2024, број 07.05/020-2514-3/23, under čl. 77 and 78 of the Правила за "
+            "израду закона и других прописа Републике Српске; Službeni glasnik Republike Srpske 5/24, 19. 1. 2024), "
+            "from the Ministry's copy linked on the same page, applied here: in čl. 11 st. 1, 2 and 3 'чланом 9. ст. 3.' "
+            "becomes 'ст. 2.' (the paragraph of čl. 9 that lists the coordinator of practical training).",
+            "Amendments: " + RS_TOC.replace("MH-143", "MH-427") + " list the act (109/23) and the Исправка (5/24) and no "
+            "act amending or repealing it (patterns 'FINANSIRANJE SREDNJIH', 'NORMATIV.*SREDNJ'; issues listing no act "
+            "with no conclusive PDF uncovered, as for the act lists of 2018–2026 above: 2018/055, 110, 2020/113, "
+            "2021/003, 2022/116, 2024/074, 104); the Ministry's page of January 2026 links the same two.",
+            "Kept as published: čl. 2 st. 1 'буџета Републике Српска'; čl. 4 st. 1 tač. 8 closes the quotation after the "
+            "issue number ('„Службени гласник Републике Српске, број 82/22“'); čl. 7 st. 2 tač. 3 and čl. 32 st. 1 tač. 4 "
+            "end without punctuation; čl. 7 st. 8 'ст. 2. т) 5.'; čl. 12 'из ст. 9.' (for 'члана 9.'); čl. 25 st. 1 tač. 6 'дежурство' without a comma; čl. 32 st. 3 "
+            "'критерујимима'; čl. 35 tač. 3 ends with a comma.",
+        ],
+        amendments=[{"act": "5/24", "file": "5-24.pdf",
+                     "url": mpk("20260113120357", "PAO/PublishingImages/Pages/Srednje_obrazovanje/Исправка Правилника о "
+                                                  "нормативима и стандардима за финансирање средњих школа.pdf"),
+                     "start": "Након упоређивања изворног текста", "end": "Број: 07.05/020-2514-3/23"}],
+    ),
+    rs_act(
+        "uredba-o-pedagoskim-normativima-za-srednje-obrazovanje",
+        "Уредба о педагошким нормативима за средње образовање",
+        "Službeni glasnik Republike Srpske 4/11",
+        "Zakon o srednjem obrazovanju i vaspitanju 74/08, 106/09 (repealed) čl. 14 st. 4; applied under " + LAW_RS +
+        " čl. 175 (its čl. 16 st. 2)",
+        mpk("20260113121748", "PAO/Documents/Уредба о педагошким нормативима за средње образовање и васпитање.pdf"),
+        "На основу члана 14. став 4.", "Број: 04/1-012-2-2714/10",
+        [
+            "Decree of the Government of Republika Srpska under čl. 14 st. 4 of the Zakon o srednjem obrazovanju i "
+            "vaspitanju 74/08 and 106/09 (not in corpus/) and čl. 43 st. 2 of the Zakon o Vladi Republike Srpske, adopted "
+            "at its session of 28 December 2010 (број 04/1-012-2-2714/10); in force on the eighth day after publication "
+            "(čl. 16). Službeni glasnik Republike Srpske 4/11 (21. 1. 2011), act 47. 'Закон' in it (čl. 3 st. 2) is that "
+            "law; the 'Уредба о педагошким стандардима' it names (čl. 3 st. 2: the Уредба о педагошким стандардима за средње "
+            "образовање, 5/10, amended 76/11, 70/13 and 120/14 according to the act lists of 2010–2014, pattern "
+            "'PEDAGOSKIM STANDARDIMA') is not ingested. The tables of norms "
+            "čl. 10 and 11 st. 2 refer to were to be published in a separate publication and are not in the gazette.",
+            "Text: Službeni glasnik Republike Srpske 4/11, pages 1–2, as the Ministry of Education and Culture posts "
+            "them on its page of secondary-education regulations (" + MPK_PAGE + ", the capture of 13 January 2026, "
+            "which links the PDF as 'Уредба о педагошким нормативима за средње образовање и васпитање'); vladars.rs "
+            "does not answer from the runner, so the PDF was read from the Wayback Machine snapshot named in "
+            "source_urls. The title is the gazette's ('… за средње образовање'). The PDF was printed with 'Microsoft: "
+            "Print To PDF' and draws every glyph as an outline, so it has no text layer; outline_text.py does not read "
+            "it (its outline blocks hold whole words, not single glyphs).",
+            "Still applied: the current " + LAW_RS + " (41/18) requires the Government to adopt a new Уредба о "
+            "педагошким нормативима за средње образовање и васпитање (čl. 16 st. 2, within a year: čl. 172 st. 1) and "
+            "until then applies the bylaws adopted under the law 74/08 that are not contrary to it (čl. 175). The act "
+            "lists of Službeni glasnik Republike Srpske 2010–2026 (gazette_toc.py --gazette rs, pattern 'PEDAGOSKIM "
+            "NORMATIVIMA', read 2026-12-16, MH-427) list no new decree and no act amending or "
+            "repealing this one (issues whose page lists no act and whose PDF was not conclusive are not covered: 2010/045, "
+            "048, 051, 130, 2012/050, 080, 108, 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, "
+            "2022/116, 2024/074, 104); the Ministry's page of January 2026 still links it. Whether a provision is contrary to "
+            "the 2018 law is a question for norm extraction, not decided here.",
+        ],
+        source="",
+        read=hib.transcribed,
+        transcription="rs-uredba-o-pedagoskim-normativima-za-srednje-obrazovanje-4-11.txt",
+        transcription_note="Transcribed by hand from renderings of the two gazette pages (render_outlines.py, MH-427)",
+    ),
 ]
 
 
@@ -483,7 +658,7 @@ def main() -> int:
             annex(act, args.offline)
         if act.get("flat_parts"):
             flat_parts(act)
-        hib.note_mixed_script(act)
+        (note_mixed_summary if act.get("mixed_summary") else hib.note_mixed_script)(act)
     return 0
 
 
