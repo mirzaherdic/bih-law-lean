@@ -5,7 +5,8 @@ import BihLaw.Defeasible
 # BIH-0329: ECTS per semester, of the third cycle and of medicine: a semester carries 30 ECTS, the third cycle 180, first-cycle medicine up to 360 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1–3) vs at least 30, at least 180, and integrated medicine and dentistry at least 360 (RS Zakon o visokom obrazovanju čl. 16 st. 1, 6, 7)
 
 Formalized in MH-536. Proved for the third cycle and the semester only; the medicine part of the claim is not
-formalized (see the finding's explanation).
+formalized (see the finding's explanation). The heading keeps the claim as filed in MH-146; MH-556 moved the
+medicine pair to its own candidate, BIH-0540, and the finding's title now names the semester and the third cycle only.
 
 Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini (Službeni glasnik BiH 59/07, 59/09; 59/09 changed only
 čl. 6 and čl. 61), čl. 5 st. 1, third indent: 'treći ciklus vodi do akademskog zvanja doktora ili ekvivalenta, traje
