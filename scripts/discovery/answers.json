@@ -16617,5 +16617,563 @@
         ]
       }
     }
+  },
+  "fpio-140": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                3133
+              ],
+              "čl. 140 st. 2",
+              "čl. 140 st. 3"
+            ],
+            [
+              [
+                3133
+              ],
+              "čl. 140 st. 3",
+              "čl. 140 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c140_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c140_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3133
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c140_2 c140_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c140_3 c140_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3134
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "usk-pson-41": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c41_4_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_d": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c41_4_e": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c41_4_a c41_4_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_a c41_4_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_a c41_4_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_b c41_4_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_b c41_4_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_b c41_4_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c41_4_d c41_4_a": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c41_4_d c41_4_b": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c41_4_d c41_4_e": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c41_4_e c41_4_a": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c41_4_e c41_4_b": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c41_4_e c41_4_d": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              25
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "points": [
+            [
+              25
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "usk-pspo-12": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "cXII_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_7": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "cXII_8": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "cXII_4 cXII_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_4 cXII_7": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_4 cXII_8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_5 cXII_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_5 cXII_7": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_5 cXII_8": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "cXII_7 cXII_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "cXII_7 cXII_5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "cXII_7 cXII_8": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "cXII_8 cXII_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "cXII_8 cXII_5": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "cXII_8 cXII_7": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              25
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "points": [
+            [
+              25
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

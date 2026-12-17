@@ -64,6 +64,65 @@
       }
     },
     {
+      "schedule": "fpio-140",
+      "pair": [
+        "čl. 140 st. 2",
+        "čl. 140 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          3133
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.Fpio140",
+        "theorem": "BihLaw.Discovery.Fpio140.genuine_c140_2_c140_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0192",
+          "status": "certified",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: čl. 140 st. 2 and čl. 140 st. 3 both apply at dan ostvarivanja prava = 3133 dan od 1.1.1990",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o penzijskom i invalidskom osiguranju",
+            "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+            "article": "čl. 140 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+            "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili do 31.07.1998. godine, zakonski iznos penzije se povećava za 10%"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o penzijskom i invalidskom osiguranju",
+            "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+            "article": "čl. 140 st. 3",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+            "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili od 31.07.1998. godine do 31.12.2007. godine, zakonski iznos penzije se povećava za 5%"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fpio-140: at dan ostvarivanja prava = 3133 dan od 1.1.1990 both čl. 140 st. 2 and čl. 140 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A date is a measure in days from 1.1.1990 (31.07.1998 is day 3133, 31.12.2007 day 6573), as docs/method.md requires; 'do' and 'od' are read inclusively, as the words say, so 31.07.1998 is in both paragraphs. The two increases are alternative values of one amount (the statutory pension of one beneficiary): 10 % and 5 % cannot both be the increase (Outcomes.exact). The domain starts at the epoch: rights acquired before 1.1.1990 are in st. 2 alike ('do 31.07.1998'), so the grid's lower end does not hide a case of st. 3. Not modelled: čl. 140 st. 1 (keeps the amount reached (a computed value); st. 2–3 add the increases to it); čl. 140 st. 4 (a prohibition to redetermine earlier rights: another conduct).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "odvi-fbih-9",
       "pair": [
         "čl. 9 st. 1",

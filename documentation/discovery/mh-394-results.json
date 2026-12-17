@@ -110,6 +110,87 @@
       ]
     },
     {
+      "id": "fpio-140",
+      "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
+      "module": "BihLaw.Discovery.Fpio140",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 140 st. 1",
+          "status": "unsupported",
+          "why": "keeps the amount reached (a computed value); st. 2–3 add the increases to it"
+        },
+        {
+          "article": "čl. 140 st. 4",
+          "status": "unsupported",
+          "why": "a prohibition to redetermine earlier rights: another conduct"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 140 st. 2",
+                "čl. 140 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3133
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3134
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0192",
+                  "status": "certified",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0192",
+          "role": "positive control (certified duty conflict, MH-208 reading)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "odvi-fbih-9",
       "title": "Odluka o velikim izloženostima FBiH čl. 9 st. 1 and 3 (with čl. 14): the largest exposure of a bank to one person or group of connected persons as a share of its Tier 1 capital, the trading-book permission to exceed it and the exempt exposures",
       "module": "BihLaw.Discovery.Odvi9",
@@ -663,6 +744,121 @@
           "verdict": "genuine"
         }
       ]
+    },
+    {
+      "id": "usk-pson-41",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. a, b, d, e: an incumbent school secretary or bookkeeper with a IV-level qualification, by years of work experience",
+      "module": "BihLaw.Discovery.UskPson41",
+      "rules": 4,
+      "features": [
+        {
+          "field": "post",
+          "kind": "enum",
+          "values": [
+            "sekretar",
+            "knjigovodja"
+          ],
+          "article": "čl. 41 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 41 st. 4 tač. a",
+          "status": "unsupported",
+          "why": "the qualification required for the post: no measure; its incumbents with a lower qualification are what the rules sort"
+        },
+        {
+          "article": "čl. 41 st. 4 tač. c",
+          "status": "unsupported",
+          "why": "the qualification required for the post: no measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "post": "sekretar"
+              },
+              "point": [
+                25
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "post": "knjigovodja"
+              },
+              "point": [
+                25
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-pspo-12",
+      "title": "USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5 and 7–8: an incumbent secretary or bookkeeper with a IV- or VI-level qualification, by years of work experience",
+      "module": "BihLaw.Discovery.UskPspo12",
+      "rules": 4,
+      "features": [
+        {
+          "field": "post",
+          "kind": "enum",
+          "values": [
+            "sekretar",
+            "knjigovodja"
+          ],
+          "article": "čl. XII st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "post": "sekretar"
+              },
+              "point": [
+                25
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "post": "knjigovodja"
+              },
+              "point": [
+                25
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     },
     {
       "id": "zbanke-fbih-90",

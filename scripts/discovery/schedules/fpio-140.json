@@ -1,0 +1,118 @@
+{
+  "act_dir": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+  "act": "Zakon o penzijskom i invalidskom osiguranju",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+  "version": "the corpus text of 13/18 with its amendments applied (not an official consolidated text; čl. 140 st. 2–3 as in 13/18)",
+  "id": "fpio-140",
+  "module": "Fpio140",
+  "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
+  "situation": {
+    "name": "Beneficiary",
+    "doc": "A beneficiary of pension and invalidity insurance who acquired the right under the regulations applied before this law (čl. 140 st. 1), by the date of acquisition."
+  },
+  "measures": [
+    {
+      "field": "acquired",
+      "name": "dan ostvarivanja prava",
+      "unit": "dan od 1.1.1990",
+      "evidence": {
+        "article": "čl. 140 st. 2",
+        "quote": "koji su prava ostvarili do 31.07.1998. godine"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the increase of the statutory pension amount the paragraph fixes",
+    "values": [
+      {
+        "ctor": "p10",
+        "label": "povećava za 10%"
+      },
+      {
+        "ctor": "p5",
+        "label": "povećava za 5%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "le",
+        "acquired",
+        6573
+      ]
+    ],
+    "doc": "every beneficiary who acquired the right by 31.12.2007 (st. 3's last day); st. 1 keeps every right acquired under the earlier regulations, and st. 2–3 increase the statutory amount of those acquired up to that day",
+    "evidence": {
+      "article": "čl. 140 st. 3",
+      "quote": "koji su prava ostvarili od 31.07.1998. godine do 31.12.2007. godine"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 140 st. 2",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-140-2",
+      "when": [
+        [
+          "le",
+          "acquired",
+          3133
+        ]
+      ],
+      "out": "p10",
+      "evidence": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili do 31.07.1998. godine, zakonski iznos penzije se povećava za 10%"
+    },
+    {
+      "cite": "čl. 140 st. 3",
+      "norm": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju#cl-140-3",
+      "when": [
+        [
+          "ge",
+          "acquired",
+          3133
+        ],
+        [
+          "le",
+          "acquired",
+          6573
+        ]
+      ],
+      "out": "p5",
+      "evidence": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili od 31.07.1998. godine do 31.12.2007. godine, zakonski iznos penzije se povećava za 5%"
+    }
+  ],
+  "readings": [
+    "A date is a measure in days from 1.1.1990 (31.07.1998 is day 3133, 31.12.2007 day 6573), as docs/method.md requires; 'do' and 'od' are read inclusively, as the words say, so 31.07.1998 is in both paragraphs.",
+    "The two increases are alternative values of one amount (the statutory pension of one beneficiary): 10 % and 5 % cannot both be the increase (Outcomes.exact).",
+    "The domain starts at the epoch: rights acquired before 1.1.1990 are in st. 2 alike ('do 31.07.1998'), so the grid's lower end does not hide a case of st. 3."
+  ],
+  "outside": [
+    {
+      "article": "čl. 140 st. 1",
+      "quote": "ta prava se obezbjeđuju i dalje, u dostignutom iznosu posljednje isplaćene penzije",
+      "status": "unsupported",
+      "why": "keeps the amount reached (a computed value); st. 2–3 add the increases to it"
+    },
+    {
+      "article": "čl. 140 st. 4",
+      "quote": "neće se ponovo određivati po odredbama ovog zakona",
+      "status": "unsupported",
+      "why": "a prohibition to redetermine earlier rights: another conduct"
+    }
+  ],
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0192",
+      "pair": [
+        "čl. 140 st. 2",
+        "čl. 140 st. 3"
+      ],
+      "role": "positive control (certified duty conflict, MH-208 reading)"
+    }
+  ]
+}

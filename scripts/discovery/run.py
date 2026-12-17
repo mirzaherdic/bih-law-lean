@@ -128,7 +128,8 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
     return out
 
 
-CITE = re.compile(r"^(čl\. [0-9]+[a-z]?)(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?"
+# MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
+CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?$")
 CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")
 SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")

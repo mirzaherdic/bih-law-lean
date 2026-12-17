@@ -1,0 +1,184 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje",
+  "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+  "version": "20/24 as published (no amending act found, BIH-0270)",
+  "id": "usk-pson-41",
+  "module": "UskPson41",
+  "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. a, b, d, e: an incumbent school secretary or bookkeeper with a IV-level qualification, by years of work experience",
+  "situation": {
+    "name": "Incumbent",
+    "doc": "A person found in the post of school secretary or bookkeeper (zatečen na poslovima) with a IV-level qualification, by the post and the years of work experience."
+  },
+  "measures": [
+    {
+      "field": "experience",
+      "name": "radno iskustvo",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 41 st. 4 tač. a",
+        "quote": "sa preko 25 godina radnog iskustva"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "post",
+      "kind": "enum",
+      "type": "Post",
+      "name": "poslovi na kojima je zatečen",
+      "evidence": {
+        "article": "čl. 41 st. 1",
+        "quote": "Sekretar-blagajnik 1 Knjigovođa 0,33-1"
+      },
+      "values": [
+        {
+          "ctor": "sekretar",
+          "label": "Sekretar",
+          "evidence": {
+            "article": "čl. 41 st. 4 tač. a",
+            "quote": "Sekretar zatečen na poslovima i zadacima sekretara škole"
+          }
+        },
+        {
+          "ctor": "knjigovodja",
+          "label": "Knjigovođa",
+          "evidence": {
+            "article": "čl. 41 st. 4 tač. d",
+            "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Incumbent",
+    "doc": "what the bylaw gives an incumbent with a IV-level qualification: the right to keep the post, or the duty to acquire the prescribed qualification within four years",
+    "values": [
+      {
+        "ctor": "zadrzava",
+        "label": "ima pravo zadržati poziciju"
+      },
+      {
+        "ctor": "stjece",
+        "label": "obavezan je u roku od četiri godine steći kvalifikaciju"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every incumbent secretary or bookkeeper with a IV-level qualification: tač. a and d give those 'sa preko 25 godina' the right to keep the post and tač. b and e oblige those 's manje od 25 godina' to requalify, so the paragraph settles the position of each such incumbent",
+    "evidence": {
+      "article": "čl. 41 st. 4 tač. a",
+      "quote": "Sekretar zatečen na poslovima i zadacima sekretara škole sa IV stepenom stručne spreme"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 41 st. 4 tač. a",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-41-4-ta.2",
+      "given": [
+        [
+          "post",
+          "sekretar",
+          "Sekretar zatečen"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "zadrzava",
+      "evidence": "Sekretar zatečen na poslovima i zadacima sekretara škole sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+    },
+    {
+      "cite": "čl. 41 st. 4 tač. b",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-41-4-tb",
+      "given": [
+        [
+          "post",
+          "sekretar",
+          "Sekretar iz prethodnog stava"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "stjece",
+      "evidence": "Sekretar iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+    },
+    {
+      "cite": "čl. 41 st. 4 tač. d",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-41-4-td",
+      "given": [
+        [
+          "post",
+          "knjigovodja",
+          "Knjigovođa zatečen"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "zadrzava",
+      "evidence": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+    },
+    {
+      "cite": "čl. 41 st. 4 tač. e",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje#cl-41-4-te",
+      "given": [
+        [
+          "post",
+          "knjigovodja",
+          "Knjigovođa iz stava 4"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "experience",
+          25
+        ]
+      ],
+      "out": "stjece",
+      "evidence": "Knjigovođa iz stava 4 s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+    }
+  ],
+  "readings": [
+    "Measure: the incumbent's work experience in whole years. 'sa preko 25 godina' is strictly above 25 (MH-508) and 's manje od 25 godina' strictly below, as the words say; the same bylaw writes 'do' and 'od' where it means inclusive bounds (čl. 40 st. 5, čl. 41 st. 3), so neither endpoint is read as inclusive here. Counted in months or days the hole is still the single value of exactly 25 years: both bands use the same number with strict endpoints, so it is not an artefact of the unit.",
+    "Tač. b and e refer back to the incumbents of tač. a and d ('iz prethodnog stava', 'iz stava 4'): the same IV-level incumbents.",
+    "The outcome is the incumbent's position under the bylaw; the right to keep the post (a permission, 'ima pravo') and the duty to requalify within four years answer the same question for the same person, and only one applies. The search here is for a gap; an overlap is impossible by the endpoints.",
+    "The law's own transitional rule for secretaries (Zakon o osnovnom odgoju i obrazovanju čl. 167, BIH-0285) is another act and not searched here."
+  ],
+  "outside": [
+    {
+      "article": "čl. 41 st. 4 tač. a",
+      "quote": "Za obavljanje poslova sekretara škole potreban je VI ili VII stepen stručne spreme (pravni ili ekonomski).",
+      "status": "unsupported",
+      "why": "the qualification required for the post: no measure; its incumbents with a lower qualification are what the rules sort"
+    },
+    {
+      "article": "čl. 41 st. 4 tač. c",
+      "quote": "Za obavljanje poslova knjigovođe potreban je VI ili VII stepen stručne spreme ekonomskog smjera.",
+      "status": "unsupported",
+      "why": "the qualification required for the post: no measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
