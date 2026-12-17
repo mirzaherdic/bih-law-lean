@@ -37,6 +37,12 @@ slips or `mechanical` defects; the norms concerned carry a condition "reference 
   building permit) against the RS Zakon o uređenju prostora i građenju (location conditions, building permit,
   legalisation regulation): not ingested. The legalisation law (cited by čl. 29 st. 3, čl. 32 st. 5, čl. 36 st. 1
   item к) and st. 5 item в)) is not ingested either.
+  **Ingested in MH-490** (no norms yet; MH-502, MH-503): `corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju/` (40/13 with
+  106/15, 3/16, 84/19; 84/19 deleted its chapter V on legalisation) and
+  `corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata/` (62/18 with 93/22; čl. 8 as 93/22 replaced it deems
+  buildings built by the end of 1991, and houses on the 2012–2013 orthophoto, legally built, and čl. 8 st. 8 frees their
+  owners from the fee for converting agricultural land 'u skladu sa uslovima propisanim Zakonom o poljoprivrednom
+  zemljištu'). The Government's Uredba on the legalisation fee (97/13, 23/16), a bylaw of the deleted chapter, is not ingested.
 - **Zakon o komasaciji** (čl. 42; čl. 79 cites the SRBiH law 24/85) and the Zakon o prometu nepokretnosti
   (čl. 68 st. 3) are not ingested.
 

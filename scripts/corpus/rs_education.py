@@ -675,6 +675,13 @@ def gazette_text(act: dict, key: str, offline: bool) -> str:
             raise SystemExit(f"{act['slug']}: gazette layer fix {extracted!r}: found {text.count(extracted)} times, "
                              "or it changes more than whitespace")
         text = text.replace(extracted, printed)
+    # "lookalikes": Latin letters typed for their Cyrillic look-alikes, inside a Cyrillic word ('употребa') or as a
+    # one-letter or two-letter word in lower case between Cyrillic words ('je', 'a', 'o'), read as the Cyrillic letters
+    # (lookalikes(); RS Zakon o uređenju prostora i građenju 40/13, MH-490). Units in Latin letters ('m', 'kg', 'ha') hold
+    # letters that have no look-alike and are not touched.
+    if page.get("lookalikes"):
+        text = lookalikes(text)[0]
+        text = re.sub(r"(?<!\w)[aeojpcxy]{1,2}(?!\w)", lambda m: "".join(LOOKALIKES[c] for c in m.group(0)), text)
     # (as printed, as read): misprinted article headings ("Члана 267.") read as headings; each found exactly once.
     for printed, read in page.get("misprints", []):
         if text.count(printed) != 1:
@@ -773,7 +780,15 @@ def latin_edits(edits: list[dict]) -> list[dict]:
         if isinstance(value, dict):
             return {k: walk(v, k) for k, v in value.items()}
         return value
-    return [walk(e) for e in edits]
+    out = [walk(e) for e in edits]
+    # a division title is written 'V - ЛЕГАЛИЗАЦИЈА' in the Cyrillic text and 'V LEGALIZACIJA' in the Latin one
+    # (cyrillic_part): an edit that names one ('delete_title', RS 84/19, MH-490) names it in each form
+    for e in out:
+        if e.get("field") == "part":
+            for key in ("expect", "text"):
+                if isinstance(e.get(key), str):
+                    e[key] = " / ".join(ROMAN.sub(lambda m: m.group(1) + " ", level, count=1) for level in e[key].split(" / "))
+    return out
 
 
 def cyrillic_tokens(text: str) -> list[str]:
@@ -1171,6 +1186,16 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     if act.get("cyrillic"):
         latin_base = json.loads(json.dumps(articles))
         articles = cyrillic_articles(articles, frozenset(act.get("latin_words", ())))
+        # "script_fixes" (article, as written in Cyrillic, as printed, count): a unit the page prints in the other script
+        # where the conversion cannot tell ('8 m' in Latin letters where the page prints '8 м' elsewhere, 'кW' with a
+        # Cyrillic 'к'; MH-490): found count times in the article, and only the script changes (latin() gives the
+        # same letters), which letter_mismatches checks
+        for ident, old, new, count in act.get("script_fixes", []):
+            a = next(a for a in articles if a["article"] == ident)
+            hits = sum(p.count(old) for p in a["paragraphs"])
+            if hits != count or latin(old) != latin(new):
+                raise SystemExit(f"{act['slug']}: script fix {ident} {old!r}: {hits} hits, not {count}, or not the same letters")
+            a["paragraphs"] = [p.replace(old, new) for p in a["paragraphs"]]
         left = letter_mismatches(articles, latin_base)
         left += cyrillic_differences(printed(articles), act["title"], gazette, title_below=below)
         flat = " ".join(gazette.split())
