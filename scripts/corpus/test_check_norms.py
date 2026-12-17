@@ -143,6 +143,17 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(check_norms.list_item("1. Prvi stav.\n2. Drugi stav.", "1"), None)  # not the first line
         self.assertEqual(check_norms.list_item("1. Prvi stav.\n2. Drugi stav.", "2"), "\n2. Drugi stav.")
 
+    def test_item_labelled_like_its_paragraph(self):
+        """MH-540: in a paragraph printed "3)" (FBiH Zakon o inspekcijama čl. 90 st. 3) item "3)" is the line below,
+        not the paragraph's own label; so is item "(1)" under a paragraph printed "1)" (čl. 62 st. 1). Where no later
+        line has the label, the first line is the item (RS acts whose entries are items)."""
+        text = "3) Nalog sadrži:\n1) naziv;\n2) ime;\n3) naziv subjekta;\n4) predmet."
+        self.assertEqual(check_norms.list_item(text, "3"), "\n3) naziv subjekta;")
+        self.assertEqual(check_norms.list_item(text, "1"), "\n1) naziv;")
+        text = "1) Inspektor je ovlašten:\n(1) utvrditi identitet;\n(2) ući u objekte."
+        self.assertEqual(check_norms.list_item(text, "1"), "\n(1) utvrditi identitet;")
+        self.assertEqual(check_norms.list_item("1) prvo,\n2) drugo.", "1"), "1) prvo,")
+
     def test_constitution_ids_and_partial_coverage(self):
         """Roman article ids, paragraphs printed "7. Title", lettered items; norms_partial skips coverage (MH-63)."""
         articles = [{"article": "čl. I", "paragraphs": ["Uvod bez broja.", "7. Državljanstvo\nPostoji državljanstvo, pod uslovom da:\n"

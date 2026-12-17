@@ -827,6 +827,14 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   "člana N. stav (P) tačka t)". In such a list a bare number is an article ("23." above), read only when another
   article or an anchor follows it; a paragraph after a space is read only up to two digits (no years). "(1)" of an
   article with one unnumbered paragraph is that paragraph, so nothing is reported for it.
+- Paragraphs printed "1)" (MH-540): the FBiH Zakon o inspekcijama numbers its paragraphs "1)", "2)", … and cites them so
+  ("stava 1) ovog člana", "st. 1), 2) i 3) ovog člana", "člana 110. st. 2) i 3) ovog zakona", "stav 2) tačka 1)"), its
+  items "(2)" too ("stava 1) tačka (2) ovog člana"). A paragraph "N)" is read with its ")" only when another label "N)", a
+  point, indent or article keyword, or an anchor follows, so that a ")" closing a parenthesis around the chain ("(član 49.
+  stav 2)") stays outside it. An article whose every paragraph opens "1)", "2)", … in order is numbered, and the first
+  line's "3)" is the paragraph's own number, so items "1)" … "10)" under it are its list, "3)" included (čl. 90 st. 3). A
+  point list stops where its label style changes: in "tačka 1) i (8) tačka 2) Zakona" the "(8)" is a paragraph. Across
+  the corpus this resolved 69 more chains and changed no entry.
 - A keyword repeated after a list separator ("," / "i" / "ili" / "odnosno") starts a new chain (MH-273): "člana 7.2a,
   člana 7.3 stav (1) tačka 3) i 7)" is čl. 7.2a and čl. 7.3 st. 1 t. 3 and 7, not points of both articles (Izborni
   zakon BiH čl. 6.4, 6.6). A repeated article keeps no lower levels; a repeated paragraph or point keeps the levels

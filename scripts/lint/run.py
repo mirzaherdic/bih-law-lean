@@ -72,6 +72,7 @@ class Article:
     repealed: dict | None = None  # meta.json 'repealed' entry (by, footnote) of an article printed without text (MH-271)
     items: list["Items"] = field(default_factory=list)  # the list items of each entry of `paragraphs`
     by_position: bool = False  # unnumbered paragraphs that the act cites by position: the entries (MH-521)
+    closing: bool = False  # the paragraphs are numbered "1)", "2)", … (FBiH Zakon o inspekcijama, MH-540)
 
 
 @dataclass
@@ -173,19 +174,26 @@ def inline_items(tail: str, labels: list[str]) -> list[str]:
     return added
 
 
-def label_kinds(paragraph: str, own_number: bool) -> frozenset:
+def own_styles(closing: bool) -> tuple[str, ...]:
+    """Styles in which a paragraph's first line prints its own number: "(2)", "2.", and "2)" in an article whose
+    paragraphs are numbered so (`closing`, MH-540)."""
+    return ("(num)", "num.", "num)") if closing else ("(num)", "num.")
+
+
+def label_kinds(paragraph: str, own_number: bool, closing: bool = False) -> frozenset:
     """The kinds of item labels a paragraph prints (MH-269): those of its item lines at any level, and those of labels
     like "a)", "(a)", "2)", "(2)" inside its text that are not part of a citation ("tačka d) i e) ovog člana"). The
-    first line's "(2)" / "2." is the paragraph's own number when `own_number`. Capital letters count as letters."""
+    first line's "(2)" / "2." (or "2)", `closing`) is the paragraph's own number when `own_number`. Capital letters
+    count as letters."""
     lines = [ln for ln in paragraph.split("\n") if ln.strip()]
     kinds = set()
     for k, ln in enumerate(lines):
         st = item_style(ln)
-        if st and not (k == 0 and own_number and st[0] in ("(num)", "num.")):
+        if st and not (k == 0 and own_number and st[0] in own_styles(closing)):
             kinds.add(STYLE_KIND[st[0]] or "letter")
     lat = read(paragraph)
     start = 0
-    if own_number and (m := re.match(r"\s*(?:\(\d+\)|\d+\.)\s", lat)):
+    if own_number and (m := re.match(r"\s*(?:\(\d+\)|\d+\.%s)\s" % (r"|\d+\)" if closing else ""), lat)):
         start = m.end()
     spans = [(c.start, c.end) for c in Parser([], set()).chains(lat)]
     for m in INLINE_LABEL.finditer(lat, start):
@@ -194,10 +202,12 @@ def label_kinds(paragraph: str, own_number: bool) -> frozenset:
     return frozenset(kinds)
 
 
-def items_of(paragraph: str, own_number: bool = True) -> Items:
+def items_of(paragraph: str, own_number: bool = True, closing: bool = False) -> Items:
     """The list items of a paragraph, when they are labelled regularly (1, 2, 3, … or a, b, c, … in alphabet order);
-    otherwise none, with the reason. A list with sub-items in other styles is read by its top level (MH-269)."""
-    kinds = label_kinds(paragraph, own_number)
+    otherwise none, with the reason. A list with sub-items in other styles is read by its top level (MH-269). With
+    `closing` the first line's "3)" is the paragraph's number, so items "1)" … "10)" below it are its list, "3)"
+    included (FBiH Zakon o inspekcijama čl. 90 st. 3, MH-540)."""
+    kinds = label_kinds(paragraph, own_number, closing)
     lines = [ln for ln in paragraph.split("\n") if ln.strip()]
     if not lines:
         return Items(None, [], "no items", kinds=kinds)
@@ -205,7 +215,7 @@ def items_of(paragraph: str, own_number: bool = True) -> Items:
     if not found:
         return Items(None, [], "no items", kinds=kinds)
     first = item_style(lines[0])
-    if first and first[0] not in ("(num)", "num."):  # "(2) …" / "2. …" is the paragraph's own number
+    if first and first[0] not in own_styles(closing and own_number):  # "(2) …" / "2. …" is the paragraph's own number
         return Items(None, [], "the paragraph itself is an item", True, kinds=kinds)
     top = found[0][0]
     nested = any(st != top for st, _, _ in found)
@@ -304,7 +314,7 @@ def article_facts(e: dict, by_position: bool = False) -> Article:
     # the first line's "(2)" / "2." is the paragraph's number unless the article's paragraphs are not numbered and
     # its entries are list items themselves
     own = art.numbered or art.count == len(art.paragraphs)
-    art.items = [items_of(p, own) for p in art.paragraphs]
+    art.items = [items_of(p, own, art.closing) for p in art.paragraphs]
     return art
 
 
@@ -318,6 +328,11 @@ def numbering(e: dict, by_position: bool = False) -> Article:
     dots = [re.match(r"(\d+)\.\s", p) for p in paras]
     if len(paras) > 1 and all(dots) and [int(m.group(1)) for m in dots] == list(range(1, len(paras) + 1)):
         return Article(e["article"], paras, len(paras), True, deleted)
+    # "1) …", "2) …", … (FBiH Zakon o inspekcijama, MH-540): every entry opens with its number and a ")", in order, so
+    # the entries are the paragraphs and the lines "1)" … under one are its items ("3) Nalog … sadrži:\n1) …\n3) …")
+    closing = [re.match(r"(\d+)\)\s", p) for p in paras]
+    if len(paras) > 1 and all(closing) and [int(m.group(1)) for m in closing] == list(range(1, len(paras) + 1)):
+        return Article(e["article"], paras, len(paras), True, deleted, closing=True)
     if by_position and len(paras) > 1:
         # meta.json 'paragraphs_by_position' (MH-521): the act numbers no paragraph and cites them by position
         # ("stavak 2. ovog članka"), and its entries were split as the source prints paragraphs (Word paragraphs, not

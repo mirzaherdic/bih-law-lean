@@ -71,6 +71,11 @@ GROUP_GAP = re.compile(r"\s*,?\s*")
 # Anchors after a chain. "zakona" etc. are matched against the act's own kind (see act_nouns).
 ANCHOR_RE = re.compile(r"\s*,?\s*(?:ovog|ovoga|ove)\s+([a-zčćžšđ]+)", re.I)
 PREV_RE = re.compile(r"\s*,?\s*(?:prethodnog|prethodnih|narednog|sljedećeg|slijedećeg|istog|tog|navedenog)\b", re.I)
+# What may follow a paragraph printed "N)" (MH-540): another such label of a list ("st. 1), 2) i 3)", "st. 2) i 3)"), a
+# point or indent keyword, an article keyword ("stava 1) člana 5."), or an anchor ("ovog člana", "ovog zakona").
+PAR_CLOSE_NEXT = (r"[ \t]*,[ \t]*(?:i[ \t]+|ili[ \t]+|odnosno[ \t]+)?\d+\)|[ \t]+(?:i/ili|ili|i|do|odnosno)[ \t]+\d+\)"
+                  r"|[ \t]*(?:do|–|-)[ \t]*\d+\)"
+                  r"|[ \t]+(?:ovog|ovoga|ove|tačk|tač\.|točk|toč\.|t\.|alinej|al\.|član|čl\.)")
 QUOTES = [("„", "“"), ("„", "”"), ("“", "”"), ("\"", "\""), ("«", "»"), ("»", "«"), ("‘", "’")]
 
 
@@ -157,11 +162,16 @@ class Parser:
         if kind == "art":
             return re.compile(r"(%s)\.?\.?" % self.art_num)
         if kind == "par":
-            return re.compile(r"\((\d+)\)\.?|(\d+)(?!\d)\.?")
+            # A paragraph printed "1)" (FBiH Zakon o inspekcijama: "stava 1) ovog člana", "st. 1), 2) i 3)", "stav 2)
+            # tačka 1)", MH-540) only when another label "N)", a lower keyword, "člana" or an anchor follows: a ")" that
+            # closes a parenthesis around the chain ("(član 49. stav 2)") is not the label's.
+            return re.compile(r"\((\d+)\)\.?|(\d+)\)(?=%s)|(\d+)(?!\d)\.?" % PAR_CLOSE_NEXT)
         if kind == "pt":
             # a number in quotation marks: "tačkama 1, 6, 7, 8 i “10” ovog zakona" (Brčko ZUP čl. 231)
             # a doubled letter: "tačka nn) ove odluke" (FBiH capital decision čl. 65; MH-377)
-            return re.compile(r"(\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]|([a-z])(?![\wčćžšđ])\.?")
+            # a number in parentheses: "stava 1) tačka (2) ovog člana" (FBiH Zakon o inspekcijama čl. 62, MH-540)
+            return re.compile(r"\((\d+)\)\.?|(\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]"
+                              r"|([a-z])(?![\wčćžšđ])\.?")
         return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
 
     @staticmethod
@@ -198,7 +208,12 @@ class Parser:
                 break
             # "član 114. stav (5) i 115. ove odluke" (FBiH capital decision čl. 39, MH-322): after a paragraph printed
             # in parentheses, a bare number is not another paragraph of the list (it is an article); the group ends
-            if kind == "par" and m.group(1) and nm.group(2):
+            if kind == "par" and m.group(1) and nm.group(3):
+                break
+            # "tačka 1) i (8) tačka 2) Zakona" (FBiH Pravilnik o primjeni Zakona o porezu na dohodak čl. 74), "tač. od a)
+            # do d) i (4) Zakona": a point "(N)" after one printed otherwise, or the reverse, is a paragraph of another
+            # chain, not the next point of the list (MH-540)
+            if kind == "pt" and bool(m.group(1)) != bool(nm.group(1)):
                 break
             label = self.label(kind, next(g for g in nm.groups() if g))
             if rng:
@@ -337,7 +352,7 @@ class Parser:
                 i = j
                 if kind == "art" and "par" not in subs[-1] and (len(grp.items) == 1 or not grp.ranges):
                     i = self.short_form(lat, i, subs)
-                elif kind == "par" and lat[i - 1] == ")" and "pt" not in subs[-1]:
+                elif kind == "par" and re.search(r"\(\d+\)$", lat[k.end():i]) and "pt" not in subs[-1]:
                     # "stava (1) a), b) ovog člana" (state Zakon o azilu, MH-421): points without "tačka"
                     i = self.bare_points(lat, i, subs[-1])
                     if "pt" in subs[-1]:
