@@ -44,15 +44,19 @@ def read(text: str) -> str:
     return latin(text)
 
 
-# Keyword forms (on transliterated text, case-insensitive). Order matters: longer forms first.
+# Keyword forms (on transliterated text, case-insensitive). A word form must end there ("(?!" + END + ")"): without it
+# "članak 38." was read as "člana" followed by "k 38." and "stavkom 2." as "stavka" followed by "m 2." (MH-521).
+END = r"[^\W\d_]"  # a letter: "člana5." (a missing space) still reads
 KW = {
-    # Croatian texts (MH-495): "članak", "članka", "članku", "člankom", "članaka", "člancima", "članci"; "točka", "toč.".
-    "art": r"član(?:ovima|ovi|ova|ove|om|a|u)?(?:ka|ku|kom|ak|aka)?|člancima|članci|čl\.",
+    # Croatian texts (MH-495, MH-521): "članak", "članka", "članku", "člankom", "članci", "članaka", "člancima".
+    "art": r"(?:član(?:ovima|ovi|ova|ove|om|a|u)?|članak|člank(?:om|a|u)|članaka|člancima|članci)(?!%s)|čl\." % END,
     # "stav. 4." (FBiH Zakon o radu čl. 171) only before a number; "t." for tačka (RS laws: "stav 1. t. 1) i 2)") only
-    # before a label closed by ")", so that "t.j." and other abbreviations are not read as points (MH-270)
-    "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?\.(?=[ \t]\d)|stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?|st\.",
-    "pt": r"tačk(?:ama|om|a|e|i|u)|tač\.|točk(?:ama|om|a|e|i|u)|toč\.|t\.(?=\s*(?:\d+|[a-z]{1,2})\))",
-    "al": r"alinej(?:ama|om|a|e|i|u)|al\.",
+    # before a label closed by ")", so that "t.j." and other abbreviations are not read as points (MH-270).
+    # Croatian: "stavak", "stavka", "stavku", "stavkom", "stavci", "stavaka", "stavcima"; "točka" … "točkama", "toč.".
+    "par": r"stav(?:ovima|ovi|ova|ove|om|ka|ku|ak|a|u)?\.(?=[ \t]\d)"
+           r"|(?:stav(?:ovima|ovi|ova|ove|om|a|u)?|stavak|stavk(?:om|a|u)|stavaka|stavcima|stavci)(?!%s)|st\." % END,
+    "pt": r"(?:tačk(?:ama|om|a|e|i|u)|točk(?:ama|om|a|e|i|u))(?!%s)|tač\.|toč\.|t\.(?=\s*(?:\d+|[a-z]{1,2})\))" % END,
+    "al": r"alinej(?:ama|om|a|e|i|u)(?!%s)|al\." % END,
 }
 KW_RE = re.compile(r"(?<![\wčćžšđ])(?:(?P<art>%s)|(?P<par>%s)|(?P<pt>%s)|(?P<al>%s))" % (KW["art"], KW["par"], KW["pt"], KW["al"]), re.I)
 # Separators inside a group stay on one line: a list item of the citing text ("…(član 74. stav 3.),\n51. …") must

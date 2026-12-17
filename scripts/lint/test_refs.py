@@ -30,6 +30,46 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("sukladno članku 12. stavak (2) ovog pravilnika", title=title)[0][1],
                          [{"art": ["12"], "par": ["2"]}])
 
+    def test_croatian_forms_of_the_zp_health_law(self):
+        # Županija Posavska, Zakon o zdravstvenoj zaštiti (6/03 … 7/26), MH-521: "ovog Zakona" with a capital letter,
+        # "stavak"/"stavka" after "članka", and "članak" (once read as "člana" followed by "k 38.")
+        title = "Zakon o zdravstvenoj zaštiti"
+        z = lambda text: parse(text, title=title)
+        # čl. 20 st. 4
+        self.assertEqual(z("Doktor stomatologije sa svojim suradnicima provodi poslove iz članka 19. stavak 2. točka 9. "
+                           "ovog Zakona, a magistri farmacije sa svojim suradnicima provode poslove iz članka 19. stavka 2. "
+                           "točka 10. ovog Zakona.")[:2],
+                         [("act", [{"art": ["19"], "par": ["2"], "pt": ["9"]}], "članka 19. stavak 2. točka 9. ovog Zakona"),
+                          ("act", [{"art": ["19"], "par": ["2"], "pt": ["10"]}], "članka 19. stavka 2. točka 10. ovog Zakona")])
+        # čl. 37 st. 1
+        self.assertEqual(z("koji su najpovoljniji ponuđači iz članka 36. stavak 2. ovoga Zakona.")[0][:2],
+                         ("act", [{"art": ["36"], "par": ["2"]}]))
+        # čl. 38 st. 2: "2.,3." without a space
+        self.assertEqual([c[:2] for c in z("Rješenje iz stavka 1. ovog članka za zdravstvene ustanove u smislu članka 33. "
+                                           "stavak 2.,3., 4. i 5. ovoga Zakona donosi ministar.")],
+                         [("article", [{"par": ["1"]}]), ("act", [{"art": ["33"], "par": ["2", "3", "4", "5"]}])])
+        # čl. 60 st. 5 and st. 6
+        self.assertEqual(z("koja osim uvjeta iz članka 59. stavak 2. ovoga Zakona, ima posteljne")[0][:2],
+                         ("act", [{"art": ["59"], "par": ["2"]}]))
+        self.assertEqual(z("osim djelatnosti iz članka 59. i članka 60. stavka 2. ovoga Zakona, ima")[0][:2],
+                         ("act", [{"art": ["59"]}, {"art": ["60"], "par": ["2"]}]))
+        # čl. 121 st. 1 t. 5 and čl. 124 st. 1 t. 1: penal provisions cite "(članak N. stavak P.)"
+        self.assertEqual(z("medicinsko-tehničke opreme (članak 38. stavak 2.);")[0][:2], ("paren", [{"art": ["38"], "par": ["2"]}]))
+        self.assertEqual(z("provedbenom propisu (članak 108. stavak 1. točka 2.);")[0][:2],
+                         ("paren", [{"art": ["108"], "par": ["1"], "pt": ["2"]}]))
+        # čl. 121 st. 3
+        self.assertEqual(z("za prekršaj iz stavka 1. točka 1, 2, 3, 4, 5, 7, 8, 10, 12, i 13. ovoga članka")[0][:2],
+                         ("article", [{"par": ["1"], "pt": ["1", "2", "3", "4", "5", "7", "8", "10", "12", "13"]}]))
+
+    def test_keyword_ends_at_the_end_of_the_word(self):
+        # MH-521: a form must not stop inside a longer word ("stavkom" is not "stavka" + "m", "stavlja" holds no "stav")
+        title = "Zakon o zdravstvenoj zaštiti"
+        self.assertEqual(parse("propisanim stavkom 2. ovog članka", title=title)[0][:2], ("article", [{"par": ["2"]}]))
+        self.assertEqual(parse("u člancima 4. i 5. ovog Zakona", title=title)[0][:2], ("act", [{"art": ["4", "5"]}]))
+        self.assertEqual(parse("iz stavaka 1. i 2. te točkama 3. i 4. ovoga članka", title=title)[0][1], [{"par": ["1", "2"]}])
+        self.assertEqual(parse("podatak stavlja se na raspolaganje", title=title), [])
+        self.assertEqual(parse("člana5. ovog zakona")[0][:2], ("act", [{"art": ["5"]}]))
+
     def test_paragraph_of_this_article(self):
         self.assertEqual(parse("iz st. (1), (2) i (4) ovog člana")[0][:2], ("article", [{"par": ["1", "2", "4"]}]))
 
@@ -173,9 +213,10 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("u članu 230, tačkama 1, 6, 7, 8 i “10” ovog zakona")[0][:2],
                          ("act", [{"art": ["230"], "pt": ["1", "6", "7", "8", "10"]}]))
 
-def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None, repealed=None):
+def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None, repealed=None,
+             by_position=False):
     """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection,
-    `repealed` is meta.json 'repealed' (MH-271)."""
+    `repealed` is meta.json 'repealed' (MH-271), `by_position` meta.json 'paragraphs_by_position' (MH-521)."""
     import run
     act = object.__new__(run.Act)
     act.rel, act.dir, act.touched = rel, None, None
@@ -183,7 +224,9 @@ def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank
     if repealed:
         act.meta["repealed"] = repealed
     act.entries = [{"article": a, "paragraphs": ps} for a, ps in articles.items()]
-    act.articles = {e["article"]: run.article_facts(e) for e in act.entries}
+    if by_position:
+        act.meta["paragraphs_by_position"] = True
+    act.articles = {e["article"]: run.article_facts(e, by_position) for e in act.entries}
     run.apply_repealed(act)
     act.sections = dict(sections or {})
     return act
@@ -364,6 +407,22 @@ class ItemsTest(unittest.TestCase):
         hits, _ = lint({"čl. 1": ["(1) U:\n1) x", "(2) Iz stava 3. tačka 9) ovog člana."]})
         self.assertEqual(hits, [("čl. 1", "čl. 1 st. 3", None, "certain")])
 
+
+    def test_paragraphs_by_position(self):
+        # meta.json 'paragraphs_by_position' (MH-521, Županija Posavska Zakon o zdravstvenoj zaštiti): entries are the
+        # paragraphs, and lines "1.", "2.", … inside an entry are its points, not further paragraphs
+        arts = {"čl. 19": ["Primarna zaštita obuhvaća:\n1. a;\n2. b;\n3. c.", "Primarna zaštita naročito provodi:\n1. d;\n2. e."],
+                "čl. 20": ["Poslove iz članka 19. stavak 2. točka 3. ovog Zakona i članka 19. stavka 3. ovog Zakona.",
+                           "Iz članka 19. stavak 2. točka 2. ovog Zakona."]}
+        title = "Zakon o zdravstvenoj zaštiti"
+        hits, linter = lint(arts, title=title)
+        # without the record the lines could be paragraphs: st. 3 is within the count, the points are not checked
+        self.assertEqual(hits, [])
+        self.assertEqual(linter.stats["unresolved: points: paragraphs not all numbered, entries and count differ"], 2)
+        hits, linter = lint(arts, title=title, by_position=True)
+        self.assertEqual(hits, [("čl. 20", "čl. 19 st. 2 tač. 3", {"kind": "number", "label": "3"}, "probable"),
+                                ("čl. 20", "čl. 19 st. 3", None, "probable")])
+        self.assertEqual(linter.stats["points checked"], 2)
 
 # A miniature of the FBiH Constitution's numbering (chapter, section letter, article; numbered subsections).
 FBIH = {"čl. II.B.1": ["(1) Postoje tri ombudsmena."], "čl. IV.A.17a": ["Vitalni interesi su:\n- x;\n- y."],
