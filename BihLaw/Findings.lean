@@ -348,6 +348,10 @@ import BihLaw.Findings.Bih0407
 import BihLaw.Findings.Bih0408
 import BihLaw.Findings.Bih0409
 import BihLaw.Findings.Bih0410
+import BihLaw.Findings.Bih0407CrossCheck
+import BihLaw.Findings.Bih0408CrossCheck
+import BihLaw.Findings.Bih0409CrossCheck
+import BihLaw.Findings.Bih0410CrossCheck
 import BihLaw.Findings.Bih0418
 import BihLaw.Findings.Bih0419
 import BihLaw.Findings.Bih0420
