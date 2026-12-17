@@ -12,15 +12,15 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 0 | 30 | 221 | 7 | 0 | 0 | 0 | 1 | 258 |
-| finite_case | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
-| threshold_grid | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
-| dead_rule | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
-| impossible_duty | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
-| definition_defect | 0 | 0 | 200 | 5 | 0 | 0 | 0 | 54 | 205 |
-| gap | 0 | 30 | 221 | 8 | 0 | 0 | 0 | 0 | 259 |
-| temporal_scope | 0 | 30 | 222 | 7 | 0 | 0 | 0 | 0 | 259 |
-| joint_compliance | 0 | 30 | 222 | 4 | 0 | 0 | 3 | 0 | 256 |
+| semantic | 0 | 30 | 220 | 7 | 0 | 0 | 0 | 2 | 257 |
+| finite_case | 0 | 30 | 219 | 10 | 0 | 0 | 0 | 0 | 259 |
+| threshold_grid | 0 | 30 | 219 | 8 | 0 | 0 | 2 | 0 | 257 |
+| dead_rule | 1 | 30 | 218 | 7 | 0 | 0 | 0 | 3 | 256 |
+| impossible_duty | 1 | 30 | 218 | 7 | 0 | 0 | 0 | 3 | 256 |
+| definition_defect | 0 | 0 | 199 | 3 | 0 | 0 | 2 | 55 | 202 |
+| gap | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
+| temporal_scope | 0 | 30 | 221 | 8 | 0 | 0 | 0 | 0 | 259 |
+| joint_compliance | 0 | 30 | 221 | 2 | 0 | 0 | 6 | 0 | 253 |
 | amendment_regression | 0 | 0 | 126 | 0 | 0 | 22 | 110 | 1 | 126 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,9 +34,9 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | education | 0 | 0 | 377 | 0 | 0 | 0 | 23 | 0 | 377 |
 | elections | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 0 | 8 | 253 | 0 | 0 | 1 | 8 | 0 | 261 |
-| internal-affairs | 0 | 0 | 1 | 27 | 0 | 0 | 2 | 0 | 28 |
+| internal-affairs | 0 | 0 | 1 | 21 | 0 | 0 | 8 | 0 | 22 |
 | labour | 2 | 24 | 127 | 0 | 0 | 4 | 7 | 16 | 153 |
-| other | 0 | 24 | 137 | 9 | 0 | 0 | 10 | 0 | 170 |
+| other | 0 | 24 | 128 | 13 | 0 | 0 | 11 | 4 | 165 |
 | pensions | 0 | 0 | 76 | 0 | 0 | 1 | 3 | 0 | 76 |
 | procurement | 0 | 0 | 216 | 3 | 0 | 1 | 19 | 31 | 219 |
 | property | 0 | 0 | 290 | 15 | 0 | 1 | 13 | 1 | 305 |
@@ -50,8 +50,8 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | brcko | 2 | 48 | 175 | 0 | 0 | 4 | 9 | 2 | 225 |
 | canton-posavski | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
-| canton-unsko-sanski | 0 | 0 | 133 | 18 | 0 | 0 | 9 | 0 | 151 |
-| fbih | 0 | 112 | 389 | 20 | 0 | 6 | 17 | 6 | 521 |
+| canton-unsko-sanski | 0 | 0 | 133 | 15 | 0 | 0 | 12 | 0 | 148 |
+| fbih | 0 | 112 | 380 | 21 | 0 | 6 | 21 | 10 | 513 |
 | rs | 0 | 32 | 908 | 22 | 0 | 4 | 50 | 14 | 962 |
 | state | 0 | 48 | 465 | 3 | 0 | 8 | 28 | 38 | 516 |
 
@@ -62,13 +62,14 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | `brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | pending | pending | pending | stale | stale | searched | pending | pending | pending | unsupported |
 | `canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable |
-| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | partial | partial | partial | partial | pending |
+| `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | unsupported |
 | `fbih/zakon-o-bankama` | pending | partial | partial | pending | pending | pending | pending | pending | pending | pending |
 | `fbih/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | searched |
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | partial | pending |
+| `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-radu` | pending | pending | pending | searched | searched | searched | pending | pending | pending | pending |
-| `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable |
+| `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
@@ -131,5 +132,6 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 - `documentation/screening/mh-500.json (MH-500)`
 - `documentation/screening/mh-506.json (MH-506)`
 - `documentation/screening/mh-520.json (MH-520)`
+- `documentation/screening/mh-523.json (MH-523)`
 
-Findings named by `searched` entries (new or related): 44.
+Findings named by `searched` entries (new or related): 47.
