@@ -34,6 +34,8 @@ Checks:
   its subdivision coverage (`scripts/corpus/coverage.py`) are recorded; while the fingerprint is current, the
   coverage numbers must match, and unread or ambiguous units need a `coverage_note`; a changed fingerprint makes
   the record stale (a warning: the record describes an earlier text);
+- optional entry fields for the coverage ledger (scripts/ledger/ledger.py, MH-507): `whole_act` (a boolean; not on a
+  deferral), `acts` (a subset of the record's acts), `replaces` (issue ids); optional technique `amendment_regression`;
 - every finding with `found_at` on or after ENFORCED_FROM is listed under `findings` in the record of its
   `found_in` issue: a candidate cannot enter `findings.json` without its issue's record.
 """
@@ -71,7 +73,14 @@ TECHNIQUES: dict[str, dict] = {
     "temporal_scope": {"kinds": CONFLICT_KINDS, "tool": None},
     "joint_compliance": {"kinds": None, "tool": {"evidence": [LEAN]}},
 }
-ENTRY_FIELDS = {"state", "provisions", "note", "evidence", "command", "findings", "related", "issue"}
+# techniques a record may add (not required): the amendment regression lint of maintenance (MH-353, MH-365, MH-510)
+OPTIONAL_TECHNIQUES: dict[str, dict] = {
+    "amendment_regression": {"kinds": None, "tool": {"command": "scripts/lint/amendment.py"}},
+}
+# `whole_act`: the entry covers every provision of its acts; `acts`: the record's acts it covers (default all);
+# `replaces`: issues whose entries of this technique (for these acts) it replaces. Read by scripts/ledger/ledger.py.
+ENTRY_FIELDS = {"state", "provisions", "note", "evidence", "command", "findings", "related", "issue",
+                "whole_act", "acts", "replaces"}
 RECORD_FIELDS = {"issue", "kind", "title", "date", "acts", "techniques"}
 ACT_FIELDS = {"dir", "fingerprint", "coverage", "coverage_note"}
 COVERAGE_KEYS = ("paragraphs_unread", "paragraphs_ambiguous", "items_unread", "items_ambiguous")
@@ -118,7 +127,8 @@ def check_act(a, root: Path, where: str, stale: list[str]) -> list[str]:
     return errs
 
 
-def check_entry(e, tech: str, rec_issue: str, root: Path, findings: dict, where: str) -> list[str]:
+def check_entry(e, tech: str, rec_issue: str, root: Path, findings: dict, where: str,
+                rec_acts: frozenset[str] = frozenset()) -> list[str]:
     if not isinstance(e, dict):
         return [f"{where}: an entry is an object"]
     errs = [f"{where}: unknown field `{k}`" for k in e if k not in ENTRY_FIELDS]
@@ -144,7 +154,16 @@ def check_entry(e, tech: str, rec_issue: str, root: Path, findings: dict, where:
         commands = []
     if state == "deferred" and not (isinstance(e.get("issue"), str) and ISSUE_RE.match(e["issue"])):
         errs.append(f"{where}: deferred needs the `issue` (MH-…) that will do it")
-    spec = TECHNIQUES[tech]
+    if "whole_act" in e and not isinstance(e["whole_act"], bool):
+        errs.append(f"{where}: `whole_act` is true or false")
+    if e.get("whole_act") and state == "deferred":
+        errs.append(f"{where}: a deferred entry covers nothing yet: drop `whole_act`")
+    if "acts" in e and not (isinstance(e["acts"], list) and e["acts"] and all(a in rec_acts for a in e["acts"])):
+        errs.append(f"{where}: `acts` lists act dirs of the record's `acts` ({sorted(rec_acts)})")
+    if "replaces" in e and not (isinstance(e["replaces"], list)
+                                and all(isinstance(i, str) and ISSUE_RE.match(i) for i in e["replaces"])):
+        errs.append(f"{where}: `replaces` lists issue ids (MH-…)")
+    spec = TECHNIQUES.get(tech) or OPTIONAL_TECHNIQUES[tech]
     tool = spec["tool"]
     if state in SEARCHED and tool:
         if "evidence" in tool and not any(re.match(pat, p) for p in evidence if isinstance(p, str) for pat in tool["evidence"]):
@@ -204,16 +223,25 @@ def check_record(rec, path: Path, root: Path, findings: dict, stale: list[str]) 
     techs = rec.get("techniques")
     if not isinstance(techs, dict):
         return errs + [f"{where}: `techniques` maps each technique to its entries"]
+    rec_acts = frozenset(a["dir"] for a in acts if isinstance(a, dict) and isinstance(a.get("dir"), str))
     for t in techs:
-        if t not in TECHNIQUES:
+        if t not in TECHNIQUES and t not in OPTIONAL_TECHNIQUES:
             errs.append(f"{where}: unknown technique `{t}`")
+    for t in OPTIONAL_TECHNIQUES:
+        if t in techs:
+            entries = techs[t]
+            if not isinstance(entries, list) or not entries:
+                errs.append(f"{where}: technique `{t}` has no entries (leave it out instead)")
+                continue
+            for i, e in enumerate(entries):
+                errs += check_entry(e, t, issue, root, findings, f"{where} {t}[{i}]", rec_acts)
     for t in TECHNIQUES:
         entries = techs.get(t)
         if not isinstance(entries, list) or not entries:
             errs.append(f"{where}: technique `{t}` is missing (say not_applicable, unsupported or deferred, with why)")
             continue
         for i, e in enumerate(entries):
-            errs += check_entry(e, t, issue, root, findings, f"{where} {t}[{i}]")
+            errs += check_entry(e, t, issue, root, findings, f"{where} {t}[{i}]", rec_acts)
     if t := techs.get("semantic"):
         if isinstance(t, list) and all(isinstance(e, dict) and e.get("state") in {"not_applicable", "unsupported"} for e in t):
             errs.append(f"{where}: the ordinary reading (`semantic`) is always applicable: search it or defer it")

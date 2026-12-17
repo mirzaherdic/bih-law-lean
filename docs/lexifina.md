@@ -231,3 +231,11 @@ record tells `unsupported`, `not_applicable`, `deferred` and `searched_no_defect
 certification and blind cross-check. The replay on the state Zakon o javnim nabavkama is
 `documentation/screening/mh-506.json`. Later rollout issues add the per-act ledger (MH-507), bulk runs (MH-508),
 the retrospective sweep (MH-509) and maintenance (MH-510).
+
+## Rollout 2: the per-act coverage ledger (MH-507)
+
+`scripts/ledger/ledger.py` derives `documentation/ledger/` (one row per corpus act, one status per technique, with
+provisions, input fingerprints, evidence and result counts; stale when the act changes) from the applicable-analysis
+records, the pilot evidence of `documentation/ledger/seed.json` (MH-349, MH-353, MH-366, MH-370, MH-394, each fingerprinted
+at its commit) and the corpus. `outstanding.jsonl` is the work queue of MH-508 to MH-510; `documentation/ledger/README.md`
+gives the states and rules.

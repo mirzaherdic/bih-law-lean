@@ -109,8 +109,18 @@ Partial coverage is written as several entries of one technique (the schedules s
   search was run. The search is the session's work.
 - `documentation/screening/README.md` describes the record and the replay that shows the path end to end
   (`mh-506.json`, the state Zakon o javnim nabavkama); `scripts/screening/fixtures/` holds the fictional fixture
-  and the negative controls (`scripts/screening/test_screening.py`). The per-act coverage ledger of later rollout
-  issues builds on these records.
+  and the negative controls (`scripts/screening/test_screening.py`).
+
+**The coverage ledger (MH-507).** `documentation/ledger/` holds one row per act in `corpus/` and one status per
+technique (the nine above and `amendment_regression`), derived by `python3 scripts/ledger/ledger.py` from the records,
+the pre-rollout pilot evidence in `documentation/ledger/seed.json` and the corpus itself (`documentation/ledger/README.md`).
+Entry states are `pending`, `searched`, `not_applicable`, `unsupported`, `blocked`; each entry carries its provisions,
+issue, date, the act's fingerprint and version, evidence and result counts, and becomes **stale** when the act changes.
+After writing its record, a session rebuilds the ledger and commits it (CI runs `ledger.py --check`); a session that
+changes an act rebuilds it too. Mark an entry `whole_act: true` only when it covers every provision of its acts; name a
+subset of the record's acts with `acts`, and the issues whose entries it closes with `replaces`. Bulk and retrospective
+runs take their work from `documentation/ledger/outstanding.jsonl` (`ledger.py --outstanding`), not from one issue per
+act or provision.
 
 ## Formalizing a candidate
 

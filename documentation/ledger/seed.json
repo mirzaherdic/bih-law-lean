@@ -1,0 +1,549 @@
+{
+ "about": "Analysis done before the ledger (MH-507), traced to a pilot's report and the commit whose corpus it read. Each act carries its fingerprints and version at that commit (scripts/ledger/ledger.py --fingerprint-at). Only pilots with a report naming the acts and provisions are here; nothing is inferred from findings or progress lines. Later analysis goes into documentation/screening/ records, not here.",
+ "entries": [
+  {
+   "issue": "MH-366",
+   "date": "2026-12-16",
+   "commit": "02a789d",
+   "technique": "dead_rule",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Pilot of dead_rule and impossible_duty: each act read in full by one reader pass (definitions, scope and transitional articles first, then every article, norms.jsonl as an index), every flag reread against articles.jsonl with the provisions that could rescue it. The report lists what was found and what was considered and not recorded.",
+   "evidence": [
+    "documentation/defects/mh-366-pilot.md"
+   ],
+   "acts": [
+    {
+     "dir": "state/zakon-o-javnim-nabavkama",
+     "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+     "version": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+     "provisions": [
+      "ZJN, all 135 entries"
+     ],
+     "findings": [
+      "BIH-0145"
+     ]
+    },
+    {
+     "dir": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+     "fingerprint": "0fde12b79d37371c187b3527ac5ccc124212c17be7ab01823d8e7a33370f55b0",
+     "version": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+     "provisions": [
+      "Brčko Zakon o radu, all 184 articles"
+     ]
+    },
+    {
+     "dir": "fbih/zakon-o-radu",
+     "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+     "version": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+     "provisions": [
+      "FBiH Zakon o radu, all 187 articles"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-366",
+   "date": "2026-12-16",
+   "commit": "02a789d",
+   "technique": "impossible_duty",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Pilot of dead_rule and impossible_duty: each act read in full by one reader pass (definitions, scope and transitional articles first, then every article, norms.jsonl as an index), every flag reread against articles.jsonl with the provisions that could rescue it. The report lists what was found and what was considered and not recorded.",
+   "evidence": [
+    "documentation/defects/mh-366-pilot.md"
+   ],
+   "acts": [
+    {
+     "dir": "state/zakon-o-javnim-nabavkama",
+     "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+     "version": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+     "provisions": [
+      "ZJN, all 135 entries"
+     ]
+    },
+    {
+     "dir": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+     "fingerprint": "0fde12b79d37371c187b3527ac5ccc124212c17be7ab01823d8e7a33370f55b0",
+     "version": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+     "provisions": [
+      "Brčko Zakon o radu, all 184 articles"
+     ],
+     "findings": [
+      "BIH-0143",
+      "BIH-0144",
+      "BIH-0146"
+     ]
+    },
+    {
+     "dir": "fbih/zakon-o-radu",
+     "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+     "version": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+     "provisions": [
+      "FBiH Zakon o radu, all 187 articles"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-349",
+   "date": "2026-12-16",
+   "commit": "01fed9e",
+   "technique": "definition_defect",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Procurement and concessions (27 acts): definitions.py run over the domain's acts (every definition keyed by act, article, scope and version, the uses between them, circles and same-term pairs) and every circle and same-scope pair reviewed against the corpus text by a reader, as docs/method.md asks for definition_defect. The tool reads articles.jsonl only, so the entry is tied to the text (text_fingerprint). No circle or pair was recorded as a finding (mh-349-pilot.md). MH-370 changed the tool's recall rules after this run; its procurement snapshot stayed byte-identical.",
+   "evidence": [
+    "documentation/definitions/mh-349-pilot.md",
+    "documentation/definitions/procurement-graph.md"
+   ],
+   "command": [
+    "python3 scripts/corpus/definitions.py --domain procurement"
+   ],
+   "acts": [
+    {
+     "dir": "brcko/zakon-o-koncesijama-u-brcko-distriktu-bosne-i-hercegovine",
+     "text_fingerprint": "f124bb5f078cb23ac5814036fde6d1469a7ca31f4bad1a2bf79a896a603fe86f",
+     "version": "Službeni glasnik Brčko distrikta BiH 39/25"
+    },
+    {
+     "dir": "fbih/zakon-o-koncesijama",
+     "text_fingerprint": "194fb83fad883121717ad1117129e46e71b79324f01d63cf60a9853caf304ca8",
+     "version": "Službene novine Federacije BiH 40/02, 61/06"
+    },
+    {
+     "dir": "rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije",
+     "text_fingerprint": "9fa2c42b087b854b0669f8300a3f8fe8a9c83e3ccf816901850f0e3521e3621d",
+     "version": "Službeni glasnik Republike Srpske 79/18"
+    },
+    {
+     "dir": "rs/pravilnik-o-postupku-ustupanja-ugovora-o-koncesiji-i-promjeni-vlasnicke-strukture-koncesionara",
+     "text_fingerprint": "8e6532e34e6babc76146b510dc3e7a04b7b7b05abe311d8d3fdaf17d42b078c0",
+     "version": "Službeni glasnik Republike Srpske 65/14, 61/17"
+    },
+    {
+     "dir": "rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-ugovora-o-koncesijama",
+     "text_fingerprint": "ba858c21af9ef91650a26ff35f07603935451b158ae7e339ec06b70ce661eb11",
+     "version": "Službeni glasnik Republike Srpske 65/14"
+    },
+    {
+     "dir": "rs/zakon-o-koncesijama",
+     "text_fingerprint": "39321656993ae320bacb94c1cd18fe1c13fb985b2c5328dc5a48dca6ea9a9e49",
+     "version": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21"
+    },
+    {
+     "dir": "state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki",
+     "text_fingerprint": "3d5cc48f4e3a396c3deed1c00e03c6650d5b8d1e9b2a0af72742bfd6f3867c7c",
+     "version": "Službeni glasnik BiH 54/15"
+    },
+    {
+     "dir": "state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama",
+     "text_fingerprint": "3676939253ccc8bc1e13f059af4ba7c03d17eae3450046f6868bcc9268348184",
+     "version": "Službeni glasnik BiH 3/23"
+    },
+    {
+     "dir": "state/odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama",
+     "text_fingerprint": "645f353130d8b67044882860b68a037db61acbc142df268b5e70a2879bea531e",
+     "version": "Službeni glasnik BiH 3/23"
+    },
+    {
+     "dir": "state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki",
+     "text_fingerprint": "e39b03a8b1f344227be8980a45ac751240aee66603a72cfbaf009108586facc9",
+     "version": "Službeni glasnik BiH 30/23"
+    },
+    {
+     "dir": "state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini",
+     "text_fingerprint": "09d45572306ae3487a46bff33f0b8b72d13f08e44ff2621d6f9cc15e6d053154",
+     "version": "Službeni glasnik BiH 65/23"
+    },
+    {
+     "dir": "state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora",
+     "text_fingerprint": "37f489108ef741e3d6bf0b2f83bbca439864014b5dc54918326f7cc4e16c0e5a",
+     "version": "Službeni glasnik BiH 90/14"
+    },
+    {
+     "dir": "state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke",
+     "text_fingerprint": "ca5e00aa7151669ab9f5bd44ca7269faf966dff0acff365357908c21d42b1a75",
+     "version": "Službeni glasnik BiH 8/18, 31/23"
+    },
+    {
+     "dir": "state/pravilnik-o-postupku-direktnog-sporazuma",
+     "text_fingerprint": "10a79a89deaaa5c8f827ab925c095dfa0a1737741ebdbf036b704f1841841d92",
+     "version": "Službeni glasnik BiH 90/14"
+    },
+    {
+     "dir": "state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama",
+     "text_fingerprint": "e67717bb890d6ac2ab67229816cbfe5b5d13854c10d6d034974757cd85aa271e",
+     "version": "Službeni glasnik BiH 2/23"
+    },
+    {
+     "dir": "state/pravilnik-o-pracenju-postupaka-javnih-nabavki",
+     "text_fingerprint": "b8bf62e678e94cbfc7f0728d196f9f705d492500634ab282500c7d0844e6e2fe",
+     "version": "Službeni glasnik BiH 72/16"
+    },
+    {
+     "dir": "state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa",
+     "text_fingerprint": "189f3aebde0d7b8880c3000bea205dc99afaa313c4d3ce8e97bed221e471d224",
+     "version": "Službeni glasnik BiH 29/24"
+    },
+    {
+     "dir": "state/pravilnik-o-registru-ugovora-o-koncesijama",
+     "text_fingerprint": "77be83ecc881f7231a3971b13d42ae62bebcf5dc65f0060d8aa1013e8ad22006",
+     "version": "Službeni glasnik BiH 55/12"
+    },
+    {
+     "dir": "state/pravilnik-o-uslovima-i-nacinu-koristenja-e-aukcije",
+     "text_fingerprint": "7c15aae182ec5380e8db1f04745ed79cb0bfb649c3ec02a4b7079c188b40b05b",
+     "version": "Službeni glasnik BiH 80/23"
+    },
+    {
+     "dir": "state/pravilnik-o-uspostavljanju-i-radu-komisije-za-nabavke",
+     "text_fingerprint": "df4e47340d96ef8c34a35b00a9c86b04e0af7ef0fcae18dd571483647524a2a5",
+     "version": "Službeni glasnik BiH 103/14, 49/23"
+    },
+    {
+     "dir": "state/pravilnik-sa-popisom-ugovornih-organa-po-kategorijama-koji-su-obavezni-primjenjivati-zakon-o-javnim-nabavkama",
+     "text_fingerprint": "f504ec7291b8d623f15da056a744afeb634deb553892dfc28b589b60d8045a74",
+     "version": "Službeni glasnik BiH 21/15"
+    },
+    {
+     "dir": "state/uputstvo-o-nacinu-vodjenja-zapisnika-o-otvaranju-ponuda",
+     "text_fingerprint": "9a99c271fbd551efc17ec929fecdc5c9b8d05d0c37f544e309edc4285f966186",
+     "version": "Službeni glasnik BiH 90/14"
+    },
+    {
+     "dir": "state/uputstvo-o-uslovima-i-nacinu-na-koji-sektorski-ugovorni-organ-dodjeljuje-ugovore-povezanom-preduzecu",
+     "text_fingerprint": "5053ee54609c53d2aae67de91e69368b8c516dd969de33372eb483339151f7a2",
+     "version": "Službeni glasnik BiH 97/14"
+    },
+    {
+     "dir": "state/uputstvo-o-uslovima-i-nacinu-objavljivanja-obavjestenja-i-dostavljanja-izvjestaja-o-postupcima-javnih-nabavki-na-portalu-javnih-nabavki",
+     "text_fingerprint": "ea3fdb87efd3d58e9dc634ea568833f69b7ecaa06f0d0abaaa0acde9f1749716",
+     "version": "Službeni glasnik BiH 80/22"
+    },
+    {
+     "dir": "state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda",
+     "text_fingerprint": "5609e0948ebb274b9d1ab21f3bfbfec7e686a567939119bc3f0c70c4ff3fa171",
+     "version": "Službeni glasnik BiH 90/14, 20/15"
+    },
+    {
+     "dir": "state/zakon-o-javnim-nabavkama",
+     "text_fingerprint": "756b67fd77064af6faeac931fff5173ac3b5b8359b8120d6548b33bf6d53babb",
+     "version": "Službeni glasnik BiH 39/14, 59/22, 50/24"
+    },
+    {
+     "dir": "state/zakon-o-koncesijama-bosne-i-hercegovine",
+     "text_fingerprint": "3902d810e9a64af21d024c4e179326d264edcc11c019d8470f6710a152b32931",
+     "version": "Službeni glasnik BiH 32/02, 56/04"
+    }
+   ]
+  },
+  {
+   "issue": "MH-370",
+   "date": "2026-12-16",
+   "commit": "65b1e2b",
+   "technique": "definition_defect",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Labour (14 acts): definitions.py run over the domain's acts (every definition keyed by act, article, scope and version, the uses between them, circles and same-term pairs) and every circle and same-scope pair reviewed against the corpus text by a reader, as docs/method.md asks for definition_defect. The tool reads articles.jsonl only, so the entry is tied to the text (text_fingerprint). Five circles and one same-term pair, all harmless or controls; no candidate (mh-370-review.md).",
+   "evidence": [
+    "documentation/definitions/mh-370-review.md",
+    "documentation/definitions/labour-graph.md"
+   ],
+   "command": [
+    "python3 scripts/corpus/definitions.py --domain labour"
+   ],
+   "acts": [
+    {
+     "dir": "brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine",
+     "text_fingerprint": "be767eb8007ccd41a80104f1f6fbac0245dc5e6f8da2fed9bf9ac7ee0bec299c",
+     "version": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)"
+    },
+    {
+     "dir": "fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine",
+     "text_fingerprint": "29744a948bb12144826ab8489874742861c7718f47abefc53146da52f85a8dc7",
+     "version": "Službene novine Federacije BiH 13/19, 9/21, 53/21"
+    },
+    {
+     "dir": "fbih/zakon-o-radu",
+     "text_fingerprint": "3955546ec9fde68d08594b25202ea4ec148a3af6fae9327a552f0b7c6ca85a7f",
+     "version": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24"
+    },
+    {
+     "dir": "rs/pravilnik-o-poslovima-na-koje-ne-moze-biti-rasporedjen-mladji-radnik",
+     "text_fingerprint": "bd74131570b95d9476020b4b52f6e0a0baf78158141419151297bf80d7700250",
+     "version": "Službeni glasnik Republike Srpske 86/16"
+    },
+    {
+     "dir": "rs/pravilnik-o-radnoj-knjizici",
+     "text_fingerprint": "d840c841ab5307d1b672b7cadf9c47056909c250016b900c78762f5b72a34071",
+     "version": "Službeni glasnik Republike Srpske 31/16"
+    },
+    {
+     "dir": "rs/pravilnik-o-registraciji-kolektivnih-ugovora",
+     "text_fingerprint": "9049959bf6b88795e4bc9745bfb66db5a4f7eae0fd3e206dc6ca45ff291bfea1",
+     "version": "Službeni glasnik Republike Srpske 40/16"
+    },
+    {
+     "dir": "rs/pravilnik-o-registraciji-ugovora-o-radu-van-prostorija-poslodavca-i-ugovora-o-radu-kucnog-pomocnog-osoblja",
+     "text_fingerprint": "70f03feb852197a1f89b20441e5846c48de353ac747b3175a681aa8dbd291f4a",
+     "version": "Službeni glasnik Republike Srpske 18/16"
+    },
+    {
+     "dir": "rs/pravilnik-o-sadrzaju-pismenog-obracuna-plate",
+     "text_fingerprint": "541abe8099f031ca9bc25887666e0c42c9cac5f0aa7fee828a7577fd5770bb86",
+     "version": "Službeni glasnik Republike Srpske 18/22, 65/22"
+    },
+    {
+     "dir": "rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar",
+     "text_fingerprint": "c6e0dc67d77621f6398f3bcc3781dc3a427073879ae03851f6509d2d72a8acd6",
+     "version": "Službeni glasnik Republike Srpske 31/16"
+    },
+    {
+     "dir": "rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu",
+     "text_fingerprint": "916ebb3dfc2f94f1297dafbca2140cd0e52c93c2262a694b5781c254a067f50a",
+     "version": "Službeni glasnik Republike Srpske 40/16"
+    },
+    {
+     "dir": "rs/zakon-o-radu",
+     "text_fingerprint": "c079f0121c48f980798dfe9cda22c20046d75ac9b3759eaca9ea9a8885b671b9",
+     "version": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26"
+    },
+    {
+     "dir": "state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine",
+     "text_fingerprint": "29d5040ff447d3da3bd60c2688c88b9fbe5d357724e669312c8fa6af9967c0ae",
+     "version": "Službeni glasnik BiH 95/10, 10/13, 44/15, 61/18"
+    },
+    {
+     "dir": "state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine",
+     "text_fingerprint": "a23272764cf54a125ab734bcd91d490fb81ace1ec424e13f51514e604c215b4c",
+     "version": "Službeni glasnik BiH 19/12, 49/13"
+    },
+    {
+     "dir": "state/zakon-o-radu-u-institucijama-bosne-i-hercegovine",
+     "text_fingerprint": "61c6310a1eda537dc8af3d4d3d4711952e1bbca11739dc8829e31f50519492a0",
+     "version": "Službeni glasnik BiH 26/04, 7/05, 48/05, 60/10, 32/13, 93/17, 59/22, 88/23"
+    }
+   ]
+  },
+  {
+   "issue": "MH-370",
+   "date": "2026-12-16",
+   "commit": "65b1e2b",
+   "technique": "definition_defect",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Indirect taxation (11 acts): definitions.py run over the domain's acts (every definition keyed by act, article, scope and version, the uses between them, circles and same-term pairs) and every circle and same-scope pair reviewed against the corpus text by a reader, as docs/method.md asks for definition_defect. The tool reads articles.jsonl only, so the entry is tied to the text (text_fingerprint). Nine circles, three same-scope pairs and nine controls; one candidate, BIH-0147 (ZPDV, 'poreski obveznik').",
+   "evidence": [
+    "documentation/definitions/mh-370-review.md",
+    "documentation/definitions/indirect-tax-graph.md"
+   ],
+   "command": [
+    "python3 scripts/corpus/definitions.py --domain indirect-tax"
+   ],
+   "acts": [
+    {
+     "dir": "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+     "text_fingerprint": "0efa376fc392a32b3d88f0361293c6749bdc7e5785c4c34327930f905145b741",
+     "version": "Službeni glasnik BiH 50/09, 74/14, 85/22"
+    },
+    {
+     "dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "text_fingerprint": "ab341db03236d832fc0f31e80c19fda4ed5b46d6f7a5753a41eee2dcc75d745c",
+     "version": "Službeni glasnik BiH 68/16, 84/24"
+    },
+    {
+     "dir": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+     "text_fingerprint": "f4b03ecfef6e1fecca7e14a01900d23a3d8ccfea379b3f603689151f17d13a05",
+     "version": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22"
+    },
+    {
+     "dir": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+     "text_fingerprint": "e931a704ee6c0b3e2e93c8498053dd65a786577c221b2c141d49119c7e3b828c",
+     "version": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26"
+    },
+    {
+     "dir": "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+     "text_fingerprint": "6786040873eece8859c396afeac4c5a10bb8bf44adc3abf52248f2027cd3bc0d",
+     "version": "Službeni glasnik BiH 35/20"
+    },
+    {
+     "dir": "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+     "text_fingerprint": "4467131729f87f479009379d2c753b4c20d184140b1e147bbcea88bebe6c51e1",
+     "version": "Službeni glasnik BiH 51/12, 68/16"
+    },
+    {
+     "dir": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "text_fingerprint": "93778a965a7ae2ea9995c754eb3020f00ed0f33cb903916395677e1985138f50",
+     "version": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22"
+    },
+    {
+     "dir": "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "text_fingerprint": "006ce8d0448b6e916af4cf0676441bd6ca210c42939743a7c25d96eb6a00f3ab",
+     "version": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+     "findings": [
+      "BIH-0147"
+     ]
+    },
+    {
+     "dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "text_fingerprint": "e04409ef74c1b0ef3a529bedfd14e8750979fa520b61cd2a6f01242c5bca2204",
+     "version": "Službeni glasnik BiH 89/05, 100/13"
+    },
+    {
+     "dir": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "text_fingerprint": "1fad6c136dee2da9236038b4f2e9f56c7b69aef67de4f32a307ce61ee804ef36",
+     "version": "Službeni glasnik BiH 89/05, 62/11"
+    },
+    {
+     "dir": "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini",
+     "text_fingerprint": "1d083cd0f81684fa93d2280d103a88b748df310f52ea1e02d79b673aa85db955",
+     "version": "Službeni glasnik BiH 44/03, 52/04, 34/07, 4/08, 49/09, 32/13, 91/17"
+    }
+   ]
+  },
+  {
+   "issue": "MH-394",
+   "date": "2026-12-16",
+   "commit": "49da0dd",
+   "technique": "threshold_grid",
+   "state": "searched",
+   "note": "Evidence-linked schedules searched by run.py --search (share bounds of Tier 1 and regulatory capital): one raw collision (čl. 90 st. 1 / st. 3 in the trading book), proved Settled by lex specialis; čl. 94 none for every assignment and value. No candidate. BIH-0107 cites čl. 90 against another act (related in the report, not a hit).",
+   "evidence": [
+    "documentation/discovery/mh-394.md",
+    "documentation/discovery/mh-394-results.json",
+    "scripts/discovery/schedules/zbanke-fbih-90.json",
+    "scripts/discovery/schedules/zbanke-fbih-94.json",
+    "BihLaw/Discovery/Zbanke90.lean",
+    "BihLaw/Discovery/Zbanke94.lean"
+   ],
+   "command": [
+    "python3 scripts/discovery/run.py --search"
+   ],
+   "counts": {
+    "raw_collisions": 1,
+    "settled": 1
+   },
+   "acts": [
+    {
+     "dir": "fbih/zakon-o-bankama",
+     "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+     "version": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+     "provisions": [
+      "ZoB čl. 90 st. 1, 2, 3 (with tač. a)",
+      "ZoB čl. 94 st. 4 clauses 1–2, st. 5 clauses 1–2, st. 6"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-394",
+   "date": "2026-12-16",
+   "commit": "49da0dd",
+   "technique": "finite_case",
+   "state": "searched",
+   "note": "Evidence-linked schedules searched by run.py --search (features kind × trading book (čl. 90) and kind × financial person (čl. 94)): one raw collision (čl. 90 st. 1 / st. 3 in the trading book), proved Settled by lex specialis; čl. 94 none for every assignment and value. No candidate. BIH-0107 cites čl. 90 against another act (related in the report, not a hit).",
+   "evidence": [
+    "documentation/discovery/mh-394.md",
+    "documentation/discovery/mh-394-results.json",
+    "scripts/discovery/schedules/zbanke-fbih-90.json",
+    "scripts/discovery/schedules/zbanke-fbih-94.json",
+    "BihLaw/Discovery/Zbanke90.lean",
+    "BihLaw/Discovery/Zbanke94.lean"
+   ],
+   "command": [
+    "python3 scripts/discovery/run.py --search"
+   ],
+   "counts": {
+    "raw_collisions": 1,
+    "settled": 1
+   },
+   "acts": [
+    {
+     "dir": "fbih/zakon-o-bankama",
+     "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+     "version": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+     "provisions": [
+      "ZoB čl. 90 st. 1, 2, 3 (with tač. a)",
+      "ZoB čl. 94 st. 4 clauses 1–2, st. 5 clauses 1–2, st. 6"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-394",
+   "date": "2026-12-16",
+   "commit": "49da0dd",
+   "technique": "threshold_grid",
+   "state": "unsupported",
+   "note": "Left in the schedules' `outside`: a proportion of another person's ownership, not an amount of the bank's investment (čl. 94 st. 4 clause 3); consents at shares of two different measures (čl. 55 tač. z, čl. 91 with čl. 89), a condition on two measures the grid does not take.",
+   "evidence": [
+    "documentation/discovery/mh-394.md"
+   ],
+   "acts": [
+    {
+     "dir": "fbih/zakon-o-bankama",
+     "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+     "version": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+     "provisions": [
+      "ZoB čl. 94 st. 4 clause 3 (49 % of a non-financial person's ownership)",
+      "ZoB čl. 55 tač. z and čl. 91 with čl. 89 (shares of two measures)"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-394",
+   "date": "2026-12-16",
+   "commit": "49da0dd",
+   "technique": "threshold_grid",
+   "state": "pending",
+   "note": "Not searched in the pilot although a schedule could take them: čl. 94 st. 1 (approval above 5 % / 20 % of regulatory capital, left out as the issue directed; readable as a ceiling with features), st. 8 (an exception, not modelled), čl. 95 st. 1 (a permission with a two-amount condition).",
+   "evidence": [
+    "documentation/discovery/mh-394.md"
+   ],
+   "acts": [
+    {
+     "dir": "fbih/zakon-o-bankama",
+     "fingerprint": "26f537fba3d4f33dcb17cf98f13abd6f2949619374ffab0060e189188b9a28f9",
+     "version": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+     "provisions": [
+      "ZoB čl. 94 st. 1",
+      "ZoB čl. 94 st. 8",
+      "ZoB čl. 95 st. 1"
+     ]
+    }
+   ]
+  },
+  {
+   "issue": "MH-353",
+   "date": "2026-12-16",
+   "commit": "1e03098",
+   "technique": "amendment_regression",
+   "state": "searched",
+   "whole_act": true,
+   "note": "Pre/post lint of 40/02 and the Zakon o dopunama 61/06 (the act's only amendment; its 6 edits undo exactly, the rebuilt 40/02 text identical to the Government register's copy): 0 defects before, 0 after, no shifted reference; two unresolved chains in text 61/06 inserted, read by hand as resolving. Re-run with indents and the renumbering clause in MH-365: agrees.",
+   "evidence": [
+    "docs/amendment-lint.md",
+    "scripts/lint/pilots/fbih-zakon-o-koncesijama.json"
+   ],
+   "command": [
+    "python3 scripts/lint/amendment.py fbih/zakon-o-koncesijama --pilot scripts/lint/pilots/fbih-zakon-o-koncesijama.json"
+   ],
+   "counts": {
+    "defects_before": 0,
+    "defects_after": 0
+   },
+   "acts": [
+    {
+     "dir": "fbih/zakon-o-koncesijama",
+     "text_fingerprint": "194fb83fad883121717ad1117129e46e71b79324f01d63cf60a9853caf304ca8",
+     "version": "Službene novine Federacije BiH 40/02, 61/06",
+     "provisions": [
+      "40/02 → 61/06, the whole act"
+     ]
+    }
+   ]
+  }
+ ]
+}

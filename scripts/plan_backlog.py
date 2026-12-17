@@ -91,7 +91,8 @@ SCREENING = (" Read definitions, scope and transitional articles first, then scr
              "compliance) and write `documentation/screening/<issue-id-lower>.json` (`scripts/screening/check.py --new`): "
              "each technique found, searched_no_defect, not_applicable, unsupported or deferred (with the issue that will "
              "do it). Tool hits are reread before they become candidates; candidates go to the certify batches and the "
-             "blind cross-check.")
+             "blind cross-check. Then rebuild the coverage ledger (`python3 scripts/ledger/ledger.py`, "
+             "`documentation/ledger/README.md`) and commit it with the record.")
 # MH-345: extraction links every paragraph and list item to a norm or a review record.
 COVERAGE = (" Link every paragraph and list item to a norm or a review record (`scripts/corpus/coverage.py`, "
             "`corpus/README.md` \"Coverage by paragraph and list item\") and report what is left unread.")
