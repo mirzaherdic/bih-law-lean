@@ -1266,5 +1266,24 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju.lint_00080",
   "found_in": "MH-490"
+ },
+ {
+  "id": "LINT-00081",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+  "article": "čl. 215",
+  "quote": "stavka (1) točka d) ovog članka",
+  "target": "čl. 215 st. 1 tač. d",
+  "target_act": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama",
+  "target_article": "čl. 215",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "d"
+  },
+  "evidence": "fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama čl. 215 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOBlizimUvjetimaProstoraOpremeIKadraZaOsnivanjeI.lint_00081",
+  "found_in": "MH-495"
  }
 ]
