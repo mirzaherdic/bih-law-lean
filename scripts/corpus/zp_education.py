@@ -104,21 +104,21 @@ ACTS = {
         "start": "Zakon o osnovnom školstvu", "skip": ["- Prečišćeni tekst -"],
         "line_paragraphs": True,
         "amendments": [
-            {"number": "18/21", "title": "Zakon o izmjenama Zakona o osnovnom školstvu",
+            {"number": "18/21", "published": "23. 12. 2021", "in_force": "31. 12. 2021", "title": "Zakon o izmjenama Zakona o osnovnom školstvu",
              "start": "o izmjenama Zakona o osnovnom školstvu", "adopted": "14. 12. 2021",
              "articles": "čl. 1 (čl. 72 st. 5), čl. 2 (čl. 89), čl. 3 (entry into force, the eighth day)"},
-            {"number": "11/22", "title": "Zakon o dopuni i izmjenama Zakona o osnovnom školstvu",
+            {"number": "11/22", "published": "13. 7. 2022", "in_force": "21. 7. 2022", "title": "Zakon o dopuni i izmjenama Zakona o osnovnom školstvu",
              "start": "o dopuni i izmjenama Zakona o osnovnom školstvu", "adopted": "12. 7. 2022",
              "articles": "čl. 1-3 (čl. 40, 55, 82, 89), čl. 4 (entry into force, the eighth day)"},
-            {"number": "14/22", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
+            {"number": "14/22", "published": "2. 9. 2022", "in_force": "3. 9. 2022", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
              "start": "o izmjenama i dopunama Zakona o osnovnom školstvu", "adopted": "1. 9. 2022",
              "articles": "čl. 1-4 (terms in čl. 5, 7, 8, 9, 12, 16, 17, 28, 40, 41, 42; čl. 7, 74; čl. 95 deleted, "
                          "čl. 96-98 renumbered 95-97), čl. 5 (entry into force, the day after publication)"},
-            {"number": "7/23", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
+            {"number": "7/23", "published": "16. 6. 2023", "in_force": "17. 6. 2023", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
              "start": "o izmjenama i dopunama Zakona o osnovnom školstvu", "adopted": "7. 6. 2023",
              "articles": "čl. 1-8 (čl. 7, 33a new, 34, 38, 42, 55, 70, 71), čl. 9 (entry into force, the day after "
                          "publication)"},
-            {"number": "7/24", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
+            {"number": "7/24", "published": "31. 5. 2024", "in_force": "1. 6. 2024", "title": "Zakon o izmjenama i dopunama Zakona o osnovnom školstvu",
              "start": "o izmjenama i dopunama Zakona o osnovnom školstvu", "adopted": "21. 5. 2024",
              "articles": "čl. 1-25 (čl. 2, 3a new, 4, 5, 7a, 13, section 2 of chapter III, 19, 22, 34, 36, 43, 47, "
                          "49, 50, 51, 57, 61, 67, 69, 72, 74, 79, 85, 90, 91), čl. 26 (entry into force, the day "
@@ -133,18 +133,24 @@ ACTS = {
         "start": "Zakon o srednjem školstvu", "skip": ["- Prečišćeni tekst -"],
         "line_paragraphs": True,
         "amendments": [
-            {"number": "18/21", "title": "Zakon o izmjenama Zakona o srednjem školstvu",
+            {"number": "18/21", "published": "23. 12. 2021", "in_force": "31. 12. 2021", "title": "Zakon o izmjenama Zakona o srednjem školstvu",
              "start": "o izmjenama Zakona o srednjem školstvu", "adopted": "14. 12. 2021",
              "articles": "čl. 1 (čl. 68), čl. 2 (čl. 77 st. 6), čl. 3 (entry into force, the eighth day)"},
-            {"number": "11/22", "title": "Zakon o izmjeni Zakona o srednjem školstvu",
+            {"number": "11/22", "published": "13. 7. 2022", "in_force": "21. 7. 2022", "title": "Zakon o izmjeni Zakona o srednjem školstvu",
              "start": "o izmjeni Zakona o srednjem školstvu", "adopted": "12. 7. 2022",
              "articles": "čl. 1 (čl. 43 st. 2), čl. 2 (entry into force, the eighth day)"},
-            {"number": "7/24", "title": "Zakon o izmjenama i dopunama Zakona o srednjem školstvu",
+            {"number": "7/24", "published": "31. 5. 2024", "in_force": "1. 6. 2024", "title": "Zakon o izmjenama i dopunama Zakona o srednjem školstvu",
              "start": "o izmjenama i dopunama Zakona o srednjem školstvu", "adopted": "21. 5. 2024",
-             "articles": "see the edit list"},
+             "articles": "čl. 1-29 (čl. 1, 2a, 4, 4a new, 5, 6, 6b, 7, title of chapter II, 9, title of section 3 of "
+                         "chapter II, 10, 11, 14, 17, 19, 20, 22, 25, 31, 56, 58, 62, 63, 65, 67, 68, 71, 72, 74, 77, "
+                         "82, 84a, 86), čl. 30 (entry into force, the day after publication)"},
         ],
-        "expected": None,
-        "splits": [],
+        "expected": 102,
+        "splits": [
+            {"join": "(članak 23. ovog Zakona)",
+             "reason": "čl. 86: the end of item 5, printed on a line of its own under 'ako bez odluke nadležnog organa "
+                       "prekine nastavu'; a line wholly in parentheses is otherwise read as an article title"},
+        ],
     },
     "zakon-o-visokom-obrazovanju": {
         "title": "Zakon o visokom obrazovanju",
@@ -152,12 +158,15 @@ ACTS = {
         "start": "ZAKON", "skip": ["O VISOKOM OBRAZOVANJU"],
         "line_paragraphs": False, "unpunctuated": True,
         "amendments": [
-            {"number": "4/11", "title": "Zakon o izmjenama i dopunama Zakona o visokom obrazovanju",
-             "start": "o izmjenama i dopunama Zakona o visokom obrazovanju", "adopted": "",
-             "articles": "see the edit list"},
+            {"number": "4/11", "published": "28. 6. 2011", "in_force": "6. 7. 2011", "title": "Zakon o izmjenama i dopunama Zakona o visokom obrazovanju",
+             "start": "o izmjenama i dopunama Zakona o visokom obrazovanju", "adopted": "28. 6. 2011",
+             "articles": "čl. 1-7 (čl. 48, 52, 53, 123, 152, 154, 154a new), čl. 8 (entry into force, the eighth day)"},
         ],
-        "expected": 162,
-        "splits": [],
+        "expected": 162,  # before 4/11 inserts čl. 154a
+        "splits": [
+            {"respace": "(1 ) Status studenta", "new": "(1) Status studenta",
+             "reason": "čl. 99: the paragraph number printed with a space before the parenthesis"},
+        ],
     },
 }
 
@@ -237,7 +246,9 @@ def paragraph_lines(raw: bytes, translate, unpunctuated: bool = False) -> tuple[
     previous = previous_edge = None
     for lines, edge in zip(kept, edge_of):
         for line in lines:
-            if previous is not None and joins(previous, line, previous_edge, unpunctuated):
+            # an article title printed over two lines ('(Izvođenje nastave na umjetničko' / 'nastavnim predmetima)')
+            # is joined, and then nothing more is joined to it
+            if previous is not None and not PROTECT.match(out[-1]) and joins(previous, line, previous_edge, unpunctuated):
                 out[-1] = join(out[-1], line.text, hyphens)
             else:
                 out.append(line.text)
@@ -266,9 +277,18 @@ def cut(lines: list[str], start: str, skip: list[str], occurrence: int = 1) -> l
 
 def apply_splits(lines: list[str], splits: list[dict]) -> list[str]:
     """Each split: {"at": words that start a paragraph the layout step joined to the line before, "reason": …};
-    {"join": words that start a line the layout step broke from the line before, …}."""
+    {"join": words that start a line the layout step broke from the line before, …}; {"respace": words, "new": the
+    same words with other whitespace, …}."""
     for s in splits:
-        if "at" in s:
+        if "respace" in s:
+            # a space the source prints inside a paragraph number, '(1 )': whitespace only
+            if re.sub(r"\s", "", s["respace"]) != re.sub(r"\s", "", s["new"]):
+                raise SystemExit(f"respace {s['respace']!r}: more than whitespace differs")
+            hits = [i for i, line in enumerate(lines) if s["respace"] in line]
+            if len(hits) != 1:
+                raise SystemExit(f"respace {s['respace']!r}: found in {len(hits)} lines")
+            lines[hits[0]] = lines[hits[0]].replace(s["respace"], s["new"])
+        elif "at" in s:
             hits = [i for i, line in enumerate(lines) if s["at"] in line and not line.startswith(s["at"])]
             if len(hits) != 1:
                 raise SystemExit(f"split {s['at']!r}: found in {len(hits)} lines")
@@ -354,7 +374,7 @@ def build(slug: str, dump: bool) -> int:
             "its paragraph); running headers and page numbers dropped; the enacting clause above the title and the "
             "signature block below the last article left out.",
             *([f"Paragraph boundaries set by hand where the layout does not show them, each read on the page: "
-               + "; ".join(f"{s.get('at') or s.get('join')!r} ({s['reason']})" for s in act["splits"]) + "."]
+               + "; ".join(f"{s.get('at') or s.get('join') or s.get('respace')!r} ({s['reason']})" for s in act["splits"]) + "."]
               if act["splits"] else []),
             *(["Characters the issue's fonts map to wrong code points were corrected before the lines were joined: "
                + ", ".join(f"'{a}' to '{b}' ({report['counts'][a]}× in the issue)"
@@ -368,6 +388,10 @@ def build(slug: str, dump: bool) -> int:
             *([f"Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that "
                f"ends in a hyphen ends in the first part of a compound). Compounds so joined ({len(report['hyphens'])}): "
                + ", ".join(report["hyphens"]) + "."] if report["hyphens"] else []),
+            "Amending laws applied (scripts/corpus/amendments/" + f"{JURISDICTION}-{slug}.json, each edit naming the "
+            "amending article it carries out; every word an edit inserts is checked against the amending law's text): "
+            + "; ".join(f"{a['number']} {a['title']} (adopted {a['adopted']}, published {a['published']}, in force "
+                        f"{a['in_force']}): {a['articles']}" for a in act["amendments"]) + ".",
         ] + ([AMENDMENT_CHECK] if act["amendments"] is not None else []) + (
             ["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
