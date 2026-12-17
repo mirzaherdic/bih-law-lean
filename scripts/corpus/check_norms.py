@@ -90,11 +90,16 @@ def list_item_match(text: str, t: str) -> re.Match | None:
     """List item "T)", or "(T)" where the act numbers its points so (RS čl. 234, 237); lettered
     items "d)" run to the next lettered item (constitutions, MH-63), also past "z)" ("mm)", "aaa)": Brčko
     and FBiH definition and penalty lists, MH-371); else an item "T." on a line of its own after the first
-    (CBBiH čl. 2 st. 3 "g.", FBiH Constitution čl. V.11 "2.", MH-371)."""
+    (CBBiH čl. 2 st. 3 "g.", FBiH Constitution čl. V.11 "2.", MH-371). An item "T)" on a line after the first wins
+    over the text's own first label, and so does an item "(T)": a paragraph printed "3)" may list items "1)" to "10)"
+    (FBiH Zakon o inspekcijama čl. 90 st. 3, MH-540) or "(1)" to "(17)" (čl. 62 st. 1); the first line is the item only
+    where no later line has the label (RS acts whose entries are items)."""
     nxt = r"[a-z]{1,4}" if t.isalpha() else r"\d+"
-    match = re.search(rf"(?:^|\n){t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
+    match = re.search(rf"\n{t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
     if not match:
         match = re.search(rf"\n\({t}\)(.*?)(?=\n\(\d+\)|\Z)", text, re.S)
+    if not match:
+        match = re.search(rf"^{t}\)(.*?)(?=\n{nxt}\)|\Z)", text, re.S)
     if not match:
         match = re.search(rf"\n{t}\.\s(.*?)(?=\n{nxt}\.\s|\Z)", text, re.S)
     return match

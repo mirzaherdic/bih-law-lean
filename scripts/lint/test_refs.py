@@ -213,6 +213,35 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(parse("u članu 230, tačkama 1, 6, 7, 8 i “10” ovog zakona")[0][:2],
                          ("act", [{"art": ["230"], "pt": ["1", "6", "7", "8", "10"]}]))
 
+    def test_paragraph_printed_with_a_closing_parenthesis(self):
+        # FBiH Zakon o inspekcijama Federacije BiH (73/14), MH-540: paragraphs printed "1)" and cited so
+        z = lambda text: parse(text, title="Zakon o inspekcijama Federacije Bosne i Hercegovine")
+        self.assertEqual(z("iz stava 1) ovog člana postavlja direktor")[0][:2], ("article", [{"par": ["1"]}]))  # čl. 22
+        self.assertEqual(z("u stavu 2) ovog člana.")[0][:2], ("article", [{"par": ["2"]}]))  # čl. 30
+        self.assertEqual(z("Odredbe st. 1), 2) i 3) ovog člana odnose se")[0][:2],  # čl. 136
+                         ("article", [{"par": ["1", "2", "3"]}]))
+        self.assertEqual(z("u slučaju iz člana 110. st. 2) i 3) ovog zakona u roku")[0][:2],  # čl. 112
+                         ("act", [{"art": ["110"], "par": ["2", "3"]}]))
+        self.assertEqual(z("iz stava 1) tačka (2) ovog člana, objekte")[0][:2],  # čl. 62: an item "(2)"
+                         ("article", [{"par": ["1"], "pt": ["2"]}]))
+        self.assertEqual(z("utvrđene članom 117. stav 1) tačka (2) ovog zakona")[0][:2],  # čl. 123
+                         ("act", [{"art": ["117"], "par": ["1"], "pt": ["2"]}]))
+        self.assertEqual(z("u smislu člana 62. stav 2) tačka 1) ovog zakona")[0][:2],
+                         ("act", [{"art": ["62"], "par": ["2"], "pt": ["1"]}]))
+        # a ")" that closes a parenthesis around the chain stays outside it: the parenthesis rule still applies
+        self.assertEqual(parse("kaznit će se (član 49. stav 2) za prekršaj")[0][:2], ("paren", [{"art": ["49"], "par": ["2"]}]))
+        # nothing that ends a chain follows: the label is not read with its ")" (and the chain has no anchor)
+        self.assertEqual(z("rješenje iz stava 1) javno se objavljuje")[0][:2], (None, [{"par": ["1"]}]))  # čl. 120
+
+    def test_point_list_stops_where_the_label_style_changes(self):
+        # FBiH Pravilnik o primjeni Zakona o porezu na dohodak čl. 74: "(8)" after "tačka 1) i" is a paragraph, not a
+        # point (MH-540); likewise "(4)" after "tač. od a) do d) i" (state procurement Uputstvo čl. 9)
+        self.assertEqual(parse("iz člana 20. st. (1) tačka 1) i (8) tačka 2) Zakona")[0][1],
+                         [{"art": ["20"], "par": ["1"], "pt": ["1"]}])
+        self.assertEqual(parse("člana 47. st. (1) tač. od a) do d) i (4) Zakona")[0][1],
+                         [{"art": ["47"], "par": ["1"], "pt": ["a", "d"]}])
+        self.assertEqual(parse("tačke (1) i (2) ovog člana")[0][:2], ("article", [{"pt": ["1", "2"]}]))
+
 def fake_act(articles, title="Zakon o upravnom postupku", rel="test/zakon", rank="law", sections=None, repealed=None,
              by_position=False):
     """An Act built in memory: {"čl. 1": ["(1) …", "(2) …"], …}; `sections` maps articles to their subsection,
@@ -256,6 +285,12 @@ class ItemsTest(unittest.TestCase):
         self.assertEqual(kl(run.items_of("Увод:\nа) x;\nб) y;\nв) z.")), ("letter", ["a", "b", "v"]))
         self.assertEqual(kl(run.items_of("Uvod:\n- x,\n- y.")), ("indent", ["1", "2"]))
         self.assertEqual(run.items_of("(1) Jedna rečenica.").why, "no items")
+        # a paragraph printed "3)" in an article numbered so lists "1)" … under it, "3)" included (MH-540, FBiH Zakon o
+        # inspekcijama čl. 90 st. 3); without `closing` such a first line is read as an item
+        self.assertEqual(kl(run.items_of("3) Nalog sadrži:\n1) naziv;\n2) ime;\n3) naziv subjekta.", True, True)),
+                         ("number", ["1", "2", "3"]))
+        self.assertEqual(run.items_of("3) Nalog sadrži:\n1) naziv;\n2) ime.").why, "the paragraph itself is an item")
+        self.assertEqual(sorted(run.label_kinds("2) Pored ovlasti iz stava 1) ovog člana.", True, True)), [])
         nested = run.items_of("Uvod:\n1) x:\na) y\nb) w\n2) z")  # MH-269: the top level of a nested list
         self.assertEqual((kl(nested), nested.nested, sorted(nested.kinds)), (("number", ["1", "2"]), True, ["letter", "number"]))
         self.assertEqual(kl(run.items_of("Uvod:\na) x:\n- y\n- w\nb) z")), ("letter", ["a", "b"]))
@@ -574,6 +609,28 @@ class UnanchoredTest(unittest.TestCase):
         self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
         hits, linter = lint(arts, title="Zakon o radu")  # in a law, "Ustava" is not this act
         self.assertEqual((hits, linter.stats["resolved by rule: ustava"]), ([], 0))
+
+
+class ClosingParagraphLabels(unittest.TestCase):
+    """Articles whose paragraphs are printed "1)", "2)", … (FBiH Zakon o inspekcijama Federacije BiH, MH-540)."""
+
+    def test_numbering(self):
+        import run
+        art = run.numbering({"article": "čl. 90", "paragraphs": [
+            "1) Nadzor se vrši na osnovu naloga.", "2) Nalog izdaje glavni inspektor.",
+            "3) Nalog sadrži:\n1) naziv;\n2) ime;\n3) naziv subjekta;\n4) predmet."]})
+        self.assertEqual((art.count, art.numbered, art.closing), (3, True, True))   # not 4, the longest run of "N)"
+        art = run.numbering({"article": "čl. 44", "paragraphs": ["2) Protiv rješenja iz stava 1) ovog člana …"]})
+        self.assertEqual((art.count, art.closing), (1, False))   # one paragraph left after U-1/15: not numbered so
+
+    def test_points_and_paragraphs_checked(self):
+        arts = {"čl. 1": ["1) Nalog sadrži:\n1) naziv;\n2) ime;\n3) naziv subjekta.",
+                          "2) Podaci iz stava 1) tačka 3) ovog člana i stava 1) tačka 4) ovog člana.",
+                          "3) Odredbe st. 1), 2) i 4) ovog člana."]}
+        hits, linter = lint(arts)
+        self.assertEqual(hits, [("čl. 1", "čl. 1 st. 1 tač. 4", {"kind": "number", "label": "4"}, "certain"),
+                                ("čl. 1", "čl. 1 st. 4", None, "certain")])
+        self.assertEqual(linter.stats["unresolved"], 0)
 
 
 class DeletedArticles(unittest.TestCase):
