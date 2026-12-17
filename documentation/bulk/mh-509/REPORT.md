@@ -12,9 +12,9 @@ resolution (`steps/select.json`); `check` warns when an act has changed since.
 | Step | Seconds |
 |---|---:|
 | select | 0.1 |
-| triage | 60.4 |
-| discovery | 0.3 |
-| definitions | 7.9 |
+| triage | 82.8 |
+| discovery | 0.6 |
+| definitions | 10.7 |
 | joint | 0.0 |
 
 ## Coverage by technique

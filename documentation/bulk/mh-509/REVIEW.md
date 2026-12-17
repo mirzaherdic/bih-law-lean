@@ -104,3 +104,11 @@ tool or lead touches its provisions. The definition questions touching findings 
 and none is a defect, so the findings they touch keep their reading (confirmations, `retro/RETRO.md`). The threshold
 and temporal rechecks were not done here: MH-531 takes the threshold ones, MH-532 and MH-533 the temporal ones, by
 domain.
+
+## Certify outcome (MH-534)
+
+Both candidates were formalized (`BihLaw/Findings/Bih0419.lean`, `Bih0420.lean`) and **rejected**: the failure holds
+only on the candidate's reading, and the act itself reads the second definition as the ordinary case. For BIH-0419,
+čl. 91 st. 2 and čl. 170 st. 1 name the developer who builds for an unknown buyer an investor; for BIH-0420, čl. 21
+tač. 8, čl. 25 st. 2 and čl. 130 speak of athletes who do not compete. The twin lead #10 ('Nadzorni organ') was
+weighed there and is not a defect: the act's supervision of construction is always done for the investor.
