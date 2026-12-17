@@ -761,11 +761,46 @@ inconclusive ones named in the acts' notes) and, for FBiH, MH-136's scan of Slu�
 | rs | Правилник о поступању у земљишнокњижним стварима (105/03, 23/07) | rgurs.org `150_1. …pdf` | **Ingested** (44 articles; 2 edits) |
 | rs | Правилник о начину оснивања и одржавања катастра водова (11/14, 14/21, 33/26) | rgurs.org `139_1. …pdf` | **Ingested** (49 articles; 21 edits); Прилог 1–11 not ingested |
 | rs | Правилник о катастарском класирању и бонитирању земљишта (74/14) | rgurs.org `142_1. …pdf` | **Ingested** (59 articles) |
-| rs | Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова (with 6/02); Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда … (60/05, 29/18) | rgurs.org `146_1.`, `147_1. …pdf` | **Not ingested**: base texts scanned |
-| rs | Одлука Нотарске коморе о висини накнаде за вођење Уписника тестамената (35/26; 68/23 repealed) | notarrs.com | **Not ingested**: 35/26 is a scan |
+| rs | Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова (45/01, 6/02); Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда … (60/05, 29/18) | rgurs.org `146_1.`, `147_1. …pdf` | Not ingested here (base texts scanned); **ingested in MH-430** (part 3, below) |
+| rs | Одлука Нотарске коморе о висини накнаде за вођење Уписника тестамената (35/26; 68/23 repealed) | notarrs.com | Not ingested here (35/26 is a scan); **ingested in MH-430** (part 3, below) |
 | fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees 57/17; public tender 17/14; electronic land books; land register clerks | — | **Not found** |
 | rs | uredbe under Zakon o stvarnim pravima čl. 348 st. 10, čl. 348a st. 3 | — | **Not found** |
 | brcko | zemljišnoknjižni poslovnik (Zakon o registru zemljišta čl. 262 st. 1) | — | **Not found** |
+
+## Property and inheritance bylaws, part 3 (MH-430)
+
+The three RS acts part 2 (MH-419, above) found only as scans, same recipe (`scripts/corpus/property_bylaws.py`, act option
+`read_scanned`: the PDF pages with a text layer are read from it, act `text_pages`, and the scanned pages from a hand
+transcription in `scripts/corpus/transcribed/`, in the format of MH-416). Read on 2026-12-16. The scans were rendered with
+pdf.js (the JPEG of `147_1.`, the 35 bilevel image strips a page of `146_1.`, the CCITT fax image of the notarrs.com file),
+each column zoomed, transcribed and proofread a second time against the renderings; none had an uncertain reading. Nothing
+transcribed is machine-checked (no text layer to compare with). Amendment checks: MH-419's scan of the act lists of
+Službeni glasnik Republike Srpske 2002–2026 and a new scan of 1996–2002 (`gazette_toc.py --gazette rs --from 1996 --to
+2002 --match "ULOZENIH UGOVORA" --match "UPISNIKA TESTAMENATA"`; 349 issues, 100 of them list no act and their PDFs were not
+conclusive, named in the act's notes), which gives the base rulebook of `146_1.` as 45/01 (18. 9. 2001, also on the scan's
+running header) and an earlier Упутство о вођењу књиге уложених уговора о откупу стамбених зграда и станова (29/97, not
+read; the rulebook neither names nor repeals it).
+
+- **Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда, пословних просторија и гаража**
+  (60/05, 29/18): PDF p. 1 (gazette p. 17, čl. 1–7) from its text layer (YU Cyrillic font, `yu_cyrillic`), p. 2 (gazette p.
+  18, čl. 8–13) transcribed; the forms (Прилог 1–5) not ingested. 29/18 (p. 6, text layer) applied.
+- **Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова** (45/01, 6/02): the base rulebook
+  (gazette p. 942) transcribed; the forms (pp. 943–944) not ingested; 6/02 (p. 4, text layer) applied.
+- **Одлука о висини накнаде за вођење Уписника тестамената** of the Notary Chamber of RS (35/26): transcribed. Its legal
+  basis was checked first, as the issue asked: the Chamber's Statute (83/23) čl. 23 and 50 and the Minister of Justice's
+  Правилник о вођењу уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима (6/26) čl. 15 st. 2. That
+  Pravilnik (a two-page gazette scan on notarrs.com, `wp-content/uploads/2026/01/PRAVILNIK-TESTAMENTI-29012026092928.pdf`;
+  its enacting sentence read) is made under the Zakon o vanparničnom postupku čl. 207 st. 3 and the Zakon o republičkoj
+  upravi čl. 76 st. 2, not under the notaries law as part 2 noted; the register of wills serves the probate procedure, so the
+  decision is taken as an inheritance bylaw. The Pravilnik 6/26 itself (it repeals the rulebook 61/15) and the Zakon o
+  vanparničnom postupku are not in corpus/; the Pravilnik is filed as MH-434.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| rs | Правилник о успостављању и вођењу књиге уложених уговора о продаји пословних зграда, пословних просторија и гаража (60/05, 29/18) | rgurs.org `147_1. …pdf` (p. 17 text layer, p. 18 scan) | **Ingested** (13 articles and čl. 1a; p. 18 transcribed; 4 edits) |
+| rs | Правилник о вођењу књиге уложених уговора о откупу стамбених зграда и станова (45/01, 6/02) | rgurs.org `146_1. …pdf` (45/01 scan, 6/02 text layer) | **Ingested** (11 articles and čl. 10a, 10b; transcribed; 3 edits) |
+| rs | Одлука о висини накнаде за вођење Уписника тестамената (35/26) | notarrs.com `ODLUKA-UT-2026-22052026125730.pdf` (scan) | **Ingested** (6 articles; transcribed) |
+| rs | Правилник о вођењу уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима (6/26) | notarrs.com (scan) | **Not ingested**: outside this issue; MH-434 |
 
 ## Pension and disability insurance laws (MH-129)
 
