@@ -1,0 +1,202 @@
+{
+ "command": "python3 scripts/corpus/definitions.py corpus/state/zakon-o-javnim-nabavkama corpus/fbih/zakon-o-bankama corpus/state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza corpus/rs/zakon-o-radu corpus/fbih/zakon-o-radu corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje corpus/rs/zakon-o-visokom-obrazovanju corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+ "acts": {
+  "state/zakon-o-javnim-nabavkama": {
+   "definitions": 43,
+   "circles": {
+    "harmless_recursion?": 2,
+    "needs_interpretation": 2,
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "Postupak javne nabavke",
+      "Sektorski ugovorni organ",
+      "ugovorni organ"
+     ],
+     "provisions": [
+      "čl. 1 st. 2",
+      "čl. 2 st. 1 tač. b",
+      "čl. 5"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "alternativna ponuda"
+     ],
+     "provisions": [
+      "čl. 2 st. 1 tač. m",
+      "čl. 59"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "ugovorni organ"
+     ],
+     "provisions": [
+      "čl. 2 st. 1 tač. b",
+      "čl. 4 st. 1"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "fbih/zakon-o-bankama": {
+   "definitions": 50,
+   "circles": {
+    "harmless_recursion?": 1,
+    "needs_interpretation": 3
+   },
+   "questions": [
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "povezana lica"
+     ],
+     "provisions": [
+      "čl. 2",
+      "čl. 2 tač. u"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "ukidanje saglasnosti agencije"
+     ],
+     "provisions": [
+      "čl. 53 st. 2",
+      "čl. 65 st. 13"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza": {
+   "definitions": 17,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 2
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Kontrola"
+     ],
+     "provisions": [
+      "čl. 7 st. 1"
+     ],
+     "related": []
+    },
+    {
+     "kind": "same_term_same_scope",
+     "class": "same_scope",
+     "terms": [
+      "kontrolirano lice"
+     ],
+     "provisions": [
+      "čl. 3 st. 2",
+      "čl. 43"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "rs/zakon-o-radu": {
+   "definitions": 14,
+   "circles": {
+    "multiple_meanings?": 1,
+    "needs_interpretation": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "Pravilnikom o radu"
+     ],
+     "provisions": [
+      "čl. 7 st. 3"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "fbih/zakon-o-radu": {
+   "definitions": 4,
+   "circles": {},
+   "questions": []
+  },
+  "rs/zakon-o-penzijskom-i-invalidskom-osiguranju": {
+   "definitions": 2,
+   "circles": {
+    "multiple_meanings?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "multiple_meanings?",
+     "terms": [
+      "stažom osiguranja"
+     ],
+     "provisions": [
+      "čl. 23"
+     ],
+     "related": []
+    }
+   ]
+  },
+  "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona": {
+   "definitions": 6,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona": {
+   "definitions": 1,
+   "circles": {},
+   "questions": []
+  },
+  "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje": {
+   "definitions": 11,
+   "circles": {},
+   "questions": []
+  },
+  "rs/zakon-o-visokom-obrazovanju": {
+   "definitions": 7,
+   "circles": {},
+   "questions": []
+  },
+  "rs/zakon-o-obaveznom-zdravstvenom-osiguranju": {
+   "definitions": 7,
+   "circles": {
+    "no_meaning?": 1
+   },
+   "questions": [
+    {
+     "kind": "circle",
+     "class": "no_meaning?",
+     "terms": [
+      "Osiguranik"
+     ],
+     "provisions": [
+      "čl. 15"
+     ],
+     "related": []
+    }
+   ]
+  }
+ }
+}

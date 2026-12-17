@@ -1,0 +1,306 @@
+{
+ "batch": "mh-508",
+ "issue": "MH-508",
+ "note": "raw leads for a session to reread; none is a finding",
+ "candidates": [
+  {
+   "key": "fbih/zakon-o-bankama|definitions|čl. 2 + čl. 2 tač. u|same_scope",
+   "source": "definitions",
+   "act": "fbih/zakon-o-bankama",
+   "provisions": [
+    "čl. 2",
+    "čl. 2 tač. u"
+   ],
+   "class": "same_scope",
+   "terms": [
+    "povezana lica"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "fbih/zakon-o-bankama|definitions|čl. 53 st. 2 + čl. 65 st. 13|same_scope",
+   "source": "definitions",
+   "act": "fbih/zakon-o-bankama",
+   "provisions": [
+    "čl. 53 st. 2",
+    "čl. 65 st. 13"
+   ],
+   "class": "same_scope",
+   "terms": [
+    "ukidanje saglasnosti agencije"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "fbih/zakon-o-bankama|discovery|zbanke-fbih-90|čl. 90 st. 1 + čl. 90 st. 3",
+   "source": "discovery",
+   "act": "fbih/zakon-o-bankama",
+   "schedule": "zbanke-fbih-90",
+   "provisions": [
+    "čl. 90 st. 1",
+    "čl. 90 st. 3"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 1,
+    "features": {
+     "kind": "izlozenost",
+     "trading": true
+    },
+    "point": [
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zbanke90.settled_c90_1_c90_3",
+   "duplicate_of": [],
+   "status": "settled"
+  },
+  {
+   "key": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju|definitions|čl. 15|no_meaning?",
+   "source": "definitions",
+   "act": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "provisions": [
+    "čl. 15"
+   ],
+   "class": "no_meaning?",
+   "terms": [
+    "Osiguranik"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju|definitions|čl. 23|multiple_meanings?",
+   "source": "definitions",
+   "act": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "provisions": [
+    "čl. 23"
+   ],
+   "class": "multiple_meanings?",
+   "terms": [
+    "stažom osiguranja"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "rs/zakon-o-radu|definitions|čl. 7 st. 3|multiple_meanings?",
+   "source": "definitions",
+   "act": "rs/zakon-o-radu",
+   "provisions": [
+    "čl. 7 st. 3"
+   ],
+   "class": "multiple_meanings?",
+   "terms": [
+    "Pravilnikom o radu"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza|definitions|čl. 3 st. 2 + čl. 43|same_scope",
+   "source": "definitions",
+   "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "provisions": [
+    "čl. 3 st. 2",
+    "čl. 43"
+   ],
+   "class": "same_scope",
+   "terms": [
+    "kontrolirano lice"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza|definitions|čl. 7 st. 1|multiple_meanings?",
+   "source": "definitions",
+   "act": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "provisions": [
+    "čl. 7 st. 1"
+   ],
+   "class": "multiple_meanings?",
+   "terms": [
+    "Kontrola"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|definitions|čl. 1 st. 2 + čl. 2 st. 1 tač. b + čl. 5|no_meaning?",
+   "source": "definitions",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "provisions": [
+    "čl. 1 st. 2",
+    "čl. 2 st. 1 tač. b",
+    "čl. 5"
+   ],
+   "class": "no_meaning?",
+   "terms": [
+    "Postupak javne nabavke",
+    "Sektorski ugovorni organ",
+    "ugovorni organ"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|definitions|čl. 2 st. 1 tač. b + čl. 4 st. 1|same_scope",
+   "source": "definitions",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "provisions": [
+    "čl. 2 st. 1 tač. b",
+    "čl. 4 st. 1"
+   ],
+   "class": "same_scope",
+   "terms": [
+    "ugovorni organ"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|definitions|čl. 2 st. 1 tač. m + čl. 59|same_scope",
+   "source": "definitions",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "provisions": [
+    "čl. 2 st. 1 tač. m",
+    "čl. 59"
+   ],
+   "class": "same_scope",
+   "terms": [
+    "alternativna ponuda"
+   ],
+   "related": [],
+   "status": "review"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|discovery|zjn-108|čl. 108 st. 1 tač. f + čl. 108 st. 1 tač. g",
+   "source": "discovery",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "schedule": "zjn-108",
+   "provisions": [
+    "čl. 108 st. 1 tač. f",
+    "čl. 108 st. 1 tač. g"
+   ],
+   "verdict": "genuine",
+   "witness": {
+    "assignment": 0,
+    "features": {
+     "unknown": false
+    },
+    "point": [
+     9000000
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zjn108.genuine_c108_1_f_c108_1_g",
+   "duplicate_of": [
+    "BIH-0075 (certified)"
+   ],
+   "status": "duplicate"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|discovery|zjn-14|čl. 14 st. 1 + čl. 87 st. 3",
+   "source": "discovery",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "schedule": "zjn-14",
+   "provisions": [
+    "čl. 14 st. 1",
+    "čl. 87 st. 3"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 0,
+    "features": {
+     "subject": "robaIliUsluge",
+     "authority": "tackaAiliC"
+    },
+    "point": [
+     0,
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zjn14.settled_c14_1_c87_3",
+   "duplicate_of": [],
+   "status": "settled"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|discovery|zjn-61|čl. 61 st. 2 sentence 1 + čl. 61 st. 2 sentence 2",
+   "source": "discovery",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "schedule": "zjn-61",
+   "provisions": [
+    "čl. 61 st. 2 sentence 1",
+    "čl. 61 st. 2 sentence 2"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 0,
+    "features": {
+     "kind": "ozbiljnost"
+    },
+    "point": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zjn61.settled_c61_2_s1_c61_2_s2",
+   "duplicate_of": [],
+   "status": "settled"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|discovery|zjn-61|čl. 61 st. 2 sentence 1 + čl. 61 st. 3 sentence 1",
+   "source": "discovery",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "schedule": "zjn-61",
+   "provisions": [
+    "čl. 61 st. 2 sentence 1",
+    "čl. 61 st. 3 sentence 1"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 0,
+    "features": {
+     "kind": "ozbiljnost"
+    },
+    "point": [
+     10000000,
+     0,
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zjn61.settled_c61_2_s1_c61_3_s1",
+   "duplicate_of": [],
+   "status": "settled"
+  },
+  {
+   "key": "state/zakon-o-javnim-nabavkama|discovery|zjn-87|čl. 87 st. 2 + čl. 87 st. 3",
+   "source": "discovery",
+   "act": "state/zakon-o-javnim-nabavkama",
+   "schedule": "zjn-87",
+   "provisions": [
+    "čl. 87 st. 2",
+    "čl. 87 st. 3"
+   ],
+   "verdict": "settled",
+   "witness": {
+    "assignment": 0,
+    "features": {
+     "subject": "robaIliUsluge"
+    },
+    "point": [
+     0,
+     0
+    ]
+   },
+   "lean": "BihLaw.Discovery.Zjn87.settled_c87_2_c87_3",
+   "duplicate_of": [
+    "BIH-0084 (rejected)"
+   ],
+   "status": "duplicate"
+  }
+ ]
+}

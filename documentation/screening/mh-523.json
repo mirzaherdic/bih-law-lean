@@ -107,8 +107,8 @@
     "provisions": [
      "ZOOU čl. 34 st. 2 (50 000 inhabitants), čl. 76 st. 2, 79 (five days), čl. 78 st. 3, 126 st. 2, 141 st. 1 (eight days), čl. 121 st. 3, 126 st. 3 (15 days), čl. 118 st. 2, 138 st. 2 (three years of service), čl. 149–150 (fines), čl. 151–154 (transitional time limits)"
     ],
-    "issue": "MH-508",
-    "note": "Read: each time limit governs a different step and no two fix different values for one case; the fines are bands per offender with no overlap of categories. No schedule written, so no tool search: the bulk triage of supported searches takes it."
+    "issue": "MH-509",
+    "note": "Read: each time limit governs a different step and no two fix different values for one case; the fines are bands per offender with no overlap of categories. No schedule written, so no tool search: the bulk retrospective sweep (batch.py, documentation/bulk/) takes it from the ledger."
    }
   ],
   "dead_rule": [

@@ -1285,5 +1285,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihPravilnikOBlizimUvjetimaProstoraOpremeIKadraZaOsnivanjeI.lint_00081",
   "found_in": "MH-495"
+ },
+ {
+  "id": "LINT-00082",
+  "category": "repeated_word",
+  "act": "canton-posavski/zakon-o-visokom-obrazovanju",
+  "article": "čl. 159",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 198,
+  "evidence": "'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082",
+  "found_in": "MH-157"
  }
 ]
