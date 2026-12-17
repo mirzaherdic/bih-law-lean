@@ -621,7 +621,9 @@ def validity_section(rel: str, a: dict, units: list[dict], new_acts: list[str], 
                                                      f"{', '.join(want) or 'its provisions'} with its dates (known "
                                                      "with evidence, or unknown with decided_by)"})
             continue
-        listed = group.get("provisions", [])
+        # An amending act may have several groups (provisions with different days of application, e.g. FBiH 1/26 on
+        # the rulebook on space, equipment and staff, MH-516): what any of them lists is recorded.
+        listed = [q for g in v.get("provisions", []) if g.get("by") == by for q in g.get("provisions", [])]
         missing = [p for p in want if not any(meets(q, p) for q in listed)]
         dates = {k: (bound(group.get(k))[0] or "unknown") for k in ("published", "in_force", "applies_from")}
         out["groups"][by] = {"recorded": True, "provisions": listed, "missing": missing, "dates": dates}
