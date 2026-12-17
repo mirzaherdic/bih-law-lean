@@ -25143,9 +25143,13 @@
         "quote": "Porez po odbitku koji je porezni obveznik obračunao i platio na svoj teret, a s državom primatelja prihoda ne postoji Ugovor o izbjegavanju dvostrukog oporezivanja, tako obračunat i plaćen porez po odbitku predstavlja porezno priznat rashod."
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: An FBiH company pays a consulting fee (law čl. 38 st. 1 tač. d) to a company resident in a state with which BiH has no double-tax treaty; under the contract the fee is paid net and the FBiH company computes and pays the 10% withholding tax at its own expense and books it as an expense. Why it collides: Law čl. 9 st. 1 tač. e lists such withholding tax among the non-deductible expenses (it must be added back in the tax balance); bylaw čl. 27 st. 4 says the same tax 'predstavlja porezno priznat rashod'. The bylaw allows the deduction the law forbids. The law has no exception for treaty-less states; lex specialis and posterior do not reach across ranks; čl. 8 of the law ('ukoliko nije drugačije propisano ovim zakonom') points to the law, not to the bylaw. Doubts: One could read the law's 'na vlastiti teret isplatioca' narrowly as tax the payer should have withheld but did not (the case of bylaw čl. 27 st. 3); the text of the law is not so limited. Whether 88/16 or a later rulebook wrote čl. 27 st. 4 was not checked (the consolidation drops the amendment footnotes).",
+    "explanation": "Proved in MH-553 on the reading stated here; cross-check pending. Situation: an FBiH company pays a consulting fee (law čl. 38 st. 1 tač. d) to a company resident in a state with which BiH has no double-tax treaty; by contract the fee is paid net, and the FBiH company computes the 10% withholding tax (čl. 38 st. 7) and pays it at its own expense. Why it collides: law čl. 9 st. 1 tač. e lists 'porez po odbitku koji je obračunat i plaćen na vlastiti teret isplatioca' among the non-deductible expenses (to be added back in the tax balance), with no condition about treaties; rulebook čl. 27 st. 4 says the same tax, where there is no treaty, 'predstavlja porezno priznat rashod'. The rulebook allows the deduction the law forbids (permission against duty). Čl. 8 of the law ('ukoliko nije drugačije propisano ovim zakonom') gives way only to the law itself; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: the law's 'na vlastiti teret isplatioca' is read as any withholding tax computed and paid at the payer's expense; the narrower reading, only tax the payer failed to withhold (rulebook čl. 27 st. 3, which the rulebook itself keeps non-deductible), is not followed, since the law's words are not so limited and st. 4 describes tax 'obračunao i platio na svoj teret'. Date: none of the eleven amending rulebooks changed čl. 27 (meta.json lists the edits), so st. 4 is the 88/16 text, and the law's čl. 9 is the 15/16 text (15/20 did not change it): both have governed together since 2016. Controls in the module: no collision where a treaty exists (no_collision_with_treaty) or where the tax was withheld from the recipient (no_collision_if_withheld).",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0466",
+      "theorem": "BihLaw.Findings.Bih0466.conflict"
+    }
   },
   {
     "id": "BIH-0467",
@@ -25956,9 +25960,13 @@
         "quote": "4) plate ili naknade i druga lična primanja u iznosu do 250 KM mjesečno i"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: In enforced collection against a natural person whose net monthly wage is 290 KM, the collection service orders the employer to withhold part of the wage each month. Why it collides: Under law čl. 43 st. 5 the wage of 290 KM is exempt from enforced collection (it does not exceed 300 KM); under the rulebook only 250 KM is exempt and čl. 37 st. 1 tač. 2 makes 50% of the 40 KM above 250 KM (20 KM a month) seizable. The rulebook allows what the law forbids. It even cites 'članu 43. stav 5. Zakona' for its 250 KM, the figure that provision held in 33/02 before 40/10 čl. 19 replaced '250,00 KM' by '300,00 KM'; the rulebook (50/02), amended seven times to 27/25, was never aligned. Law čl. 95 st. 3: bylaws may not contradict the tax laws; lex specialis and lex posterior do not reach across ranks; the general reference of čl. 2 ('na način i pod uslovima propisanim Zakonom ..., ovim Pravilnikom') does not subordinate the specific contrary figure. Doubts: The law's 'plaće u iznosu do 300,00 KM' may mean that the first 300 KM of any wage is exempt rather than that wages not exceeding 300 KM are exempt; either reading collides for wages between 250 and 300 KM (and on the first reading also for all higher wages, and the rulebook's 'u 100% iznosu' above 500 KM may reach the exempt part). Čl. 30 also covers 'naknade i druga lična primanja', wider than the law's 'plaće'; the collision is claimed for wages only. Severity low to medium (amendment drift).",
+    "explanation": "Proved in MH-553 on the reading stated here; cross-check pending. Situation: in 2026 the Tax Administration of FBiH collects an unpaid tax debt from a natural person by seizing the person's wage, which is 290,00 KM net a month. Why it collides: under law čl. 43 st. 5 ('plaće u iznosu do 300,00 KM mjesečno', since 40/10 čl. 19 replaced '250,00 KM') the wage is exempt from enforced collection; rulebook čl. 37 st. 1 tač. 2 lets the Service seize half of the part above 250 KM, 20,00 KM a month (čl. 30 st. 1 tač. 4 and čl. 37 st. 1 tač. 1 protect only 250 KM). The rulebook allows what the law forbids. Its čl. 37 st. 1 tač. 1 even cites 'članu 43. stav 5. Zakona' for its 250 KM: čl. 30 and 37 are the 50/02 text (none of the seven amending rulebooks changed them) and keep the figure the law had before 40/10. Law čl. 95 st. 3 forbids bylaws to contradict the tax laws; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne); the general reference of rulebook čl. 2 does not subordinate the specific contrary figure. Readings: the law's amount is read as the net wage, as the rulebook reads it (it seizes 'iz neto primanja' and gives its 250 KM as the law's figure), and 'do' as inclusive. The law's words also allow the reading that the first 300 KM of any wage is exempt; on both readings nothing may be seized from a wage of at most 300 KM, and only such wages are modelled (on the second reading wages above 300 KM may collide too; not claimed). Rulebook čl. 37 st. 1 tač. 2 is read as a permission (the article sets 'ograničenja' on a seizure the Service may order); read as a duty to seize that half it collides all the same. The collision is claimed for wages ('plaće') only, not for the rulebook's wider 'naknade i druga lična primanja'; the module proves it confined to net wages above 250 and up to 300 KM (only_between_250_and_300). Severity medium (amendment drift, but it reaches every low-wage debtor).",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0487",
+      "theorem": "BihLaw.Findings.Bih0487.conflict"
+    }
   },
   {
     "id": "BIH-0488",
@@ -26174,9 +26182,13 @@
         "quote": "трошкове припремања топлог оброка у властитим ресторанима код послодавца или топлог оброка испорученог послодавцу од лица регистрованог за услуге кетеринга, а највише до 4,5 КМ дневно по запосленом,"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: In 2026 an employer gives each employee a catered hot meal worth 8 KM a day, and 0,75% of the RS average net wage for 2025, as last published by the statistics institute, is above 8 KM (any average net wage above about 1.067 KM a month gives that). Why it collides: Under the law the 8 KM is tax-free, so the employer must not withhold income tax on it. Under the bylaw only 4,5 KM is tax-free and the employer must withhold tax on the other 3,5 KM a day as personal income (law čl. 11, bylaw čl. 3). One payment, two different taxable amounts: no conduct of the payer honours both. 56/22 changed the law after the bylaw's last amendment (17/22), which kept the 4,5 KM figure the old law had. A bylaw cannot keep a cap the law has replaced, and posterior/special priority does not reach across ranks. Doubts: The bylaw may have been amended after 17/22 by an act not in corpus/ (the meta notes say no amendment was found in the Ministry's folders).",
+    "explanation": "Proved in MH-553 on the reading stated here; cross-check pending. Situation: in 2026 an RS employer has a registered caterer deliver a hot meal worth 6,00 KM a day to each employee. Why it collides: law čl. 8 st. 2 tač. 11, as 56/22 worded it, exempts the meal up to 0,75% of the previous year's average net wage in the Republic, as last published by the Republički zavod za statistiku, a day; rulebook čl. 4 st. 2 tač. 11 and čl. 12 exempt only 4,5 KM a day, the figure the law had before 56/22. The payer must report one taxable amount (law čl. 11 counts the meal as employment income): with a 7,50 KM cap under the law none of the 6,00 KM is taxable, under the rulebook 1,50 KM is; no conduct of the payer honours both. The rulebook's last amendment (17/22, February 2022) predates 56/22; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings and data: the statistics institute's figure is not in corpus/. The witness takes 1.000,00 KM for it as an illustration; the module proves the collision for every figure whose 0,75% (rounded down to the fening) is not exactly 4,50 KM, i.e. every average net wage outside 600,00–601,33 KM a month (collide_of_cap_ne: a meal worth the higher of the two caps is taxed differently), and the control that the two would agree only at a cap of exactly 4,50 KM (no_collision_if_cap_eq). Where the law's cap is the higher (any figure above 601,33 KM) the rulebook taxes what the law exempts; were it lower, the rulebook would exempt what the law taxes. Doubts: the Ministry of Finance's archived folders hold no amending rulebook after 17/22, but a later amendment or repeal cannot be excluded (the gazette's act lists are not free).",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0492",
+      "theorem": "BihLaw.Findings.Bih0492.conflict"
+    }
   },
   {
     "id": "BIH-0493",
@@ -26578,9 +26590,13 @@
         "quote": "pravo na povrat PDV-a može da ostvari srazmjerno do iznosa PDV-a koji odgovara površini stana iz stava (3) ovog člana"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: An adult BiH citizen resident in BiH, living alone and never having owned a home, buys a newly built 70 m² flat and pays 17.000 KM of VAT in the price. Why it collides: The law grants a refund of 'PDV' on the purchase, meaning the VAT on the purchase. The bylaw allows only 40/70 of it, about 9.700 KM, and caps it further by the average price × 55 m² (st. 17–18). UIO must decide the amount of the refund, and the bylaw directs it to refuse the remaining 7.300 KM that the law grants. Zakon čl. 54a st. 5 delegates 'bliže' rules on conditions and procedure, not limits on the amount. Doubts: 20/25 čl. 3 obliges the Upravni odbor to adopt the bylaw; its wording beyond what the consolidation shows was not read. Other narrowings in čl. 105a are mandate questions, not claimed here: st. 6 tač. b makes the refund depend on the seller having reported and paid the VAT, and st. 19 sets a preclusive deadline of 30 June of the following year.",
+    "explanation": "Proved in MH-553 on the reading stated here; cross-check pending. Situation: an adult BiH citizen resident in BiH, living alone and never having owned a home, buys in 2026 a newly built 70 m² flat from a seller who reports and pays the VAT, pays the full price, which includes 17.000,00 KM of VAT, and asks UIO for the refund after the rulebook's čl. 105a (45/26, published 30. 6. 2026) came into force. Why it collides: law čl. 54a st. 1 (inserted by 20/25) gives such a buyer 'pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta', with no limit of area, price or amount; rulebook čl. 105a st. 3 and 5 allow the refund only for 40 m² (plus 15 m² per household member claimed for), here 40/70 of the VAT, 9.714,28 KM. UIO decides one amount (st. 12): none honours both. Lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: 'povrat PDV-a prilikom kupovine' is read as the refund of the VAT charged on that purchase, and encoded in its weakest form, a floor (UIO must refund at least that VAT), so the collision does not rest on the law forbidding more. The law's čl. 54a st. 5 lets the Upravni odbor UIO 'bliže regulirati uslovi i način povrata PDV-a': read as working out the conditions st. 1–2 set and the procedure, not as leave to cut down the amount st. 1 grants. This is the decisive reading: if the delegation of 'uslovi' covered limits on the amount, there would be no contradiction. St. 17–18 (maximum price × 55 m²) cap the refund further and are not modelled; other narrowings (st. 6 tač. b, the seller's payment of the VAT; st. 19, a deadline of 30 June of the following year) are mandate questions not claimed here. Control: a flat no larger than the allowed area is outside st. 5 (no_collision_within_area). Not read: 20/25 čl. 3 (it obliges the Upravni odbor to adopt the bylaw) beyond what the consolidation reports, and 45/26 čl. 2 (its entry into force).",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0503",
+      "theorem": "BihLaw.Findings.Bih0503.conflict"
+    }
   },
   {
     "id": "BIH-0504",
@@ -26689,14 +26705,27 @@
         "rank": "law",
         "act": "Zakon o akcizama u Bosni i Hercegovini",
         "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+        "article": "čl. 37 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+        "quote": "putarina iz člana 35. stav (2) ovog zakona bit će obračunata i naplaćena od vlasnika predmetnog sredstva, na količinu koja odgovara zapremini rezervoara uvećanoj za deset puta."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o akcizama u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
         "article": "čl. 35 st. 2 tač. b",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
         "quote": "0,25 KM po litru proizvoda, odnosno kilogramu tečnog naftnog plina za izgradnju autoputeva i za izgradnju i rekonstrukciju drugih puteva"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: UIO finds that a taxpayer put 10.000 l of heating oil EL on the market without the red colour and marker (or finds heating oil in the 60 l tank of a lorry). The UIO must assess the excise and putarina on 10.000 l (or 600 l). Why it collides: The law fixes the excise at 0,45 KM/l (čl. 32 st. 2, 4) and the putarina at the čl. 35 st. 2 amounts, 0,15 KM/l for roads and 0,25 KM/l for motorways and other roads (čl. 37). The bylaw fixes 0,30 KM/l excise and 0,10 KM/l putarina for motorways for the same two cases. An assessment is a single amount: 4.500 KM excise under the law, 3.000 KM under the bylaw; 2.500 KM motorway putarina vs 1.000 KM. No assessment honours both. No priority rule applies: the bylaw is of lower rank, and lex specialis or posterior do not reach across ranks. Čl. 54 was not changed by any of the eight amending rulebooks; 4/18 (čl. 66a) even uses the 0,25 KM rate of 91/17 for stocks, so the bylaw's 0,10 KM is out of date. Doubts: The corpus holds only the consolidated text of the law (to 50/22), so it cannot show whether the 0,45 KM in čl. 32 dates from 49/09 or from a later amendment. The conflict holds for the current texts either way. Čl. 54 st. 2 says nothing about who pays; the law names the owner of the vehicle, and the bylaw names the owner too, so only the amounts differ.",
+    "explanation": "Proved in MH-553 on the reading stated here; cross-check pending. Situation: in 2026 UIO finds that a taxpayer put 10.000 l of heating oil EL on the market without the red colour and marker; or it finds heating oil used as fuel in the 60 l tank of a lorry (base 600 l, ten times the tank). Why it collides: the law fixes the excise at 0,45 KM/l (čl. 32 st. 2 and 4) and the putarina at the čl. 35 st. 2 amounts (čl. 37 st. 1 and 2), 0,15 KM/l for roads and 0,25 KM/l for motorways and other roads; rulebook čl. 54 st. 1 and 2 fix 0,30 KM/l excise and 0,15 + 0,10 KM/l putarina for the same two cases on the same bases. An assessment is a single amount: excise 4.500,00 KM under the law and 3.000,00 KM under the rulebook (conflict); in the lorry case excise 270,00 against 180,00 KM (conflict_motorFuel) and motorway putarina 150,00 against 60,00 KM (conflict_putarina). The rulebook is of lower rank; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings and dates: none of the eight amending rulebooks changed čl. 54, so it is the 50/09 text; rulebook čl. 66a (4/18) itself uses the 0,25 KM of 91/17 for stocks, so the 0,10 KM is out of date. The law's 0,25 KM 'za izgradnju autoputeva i za izgradnju i rekonstrukciju drugih puteva' and the rulebook's 0,10 KM 'za izgradnju autoputeva' are read as the same component (the second part beside the road part). The corpus holds only the consolidated law (to 50/22), so it cannot show whether the 0,45 KM excise in čl. 32 dates from 49/09 or from a later amendment; the conflict is claimed for the texts as they stand in 2026. Čl. 54 st. 1 names the taxpayer as debtor where the law's čl. 32 st. 2 names none; only the amounts are claimed to differ. Control: the two excise rules for uncoloured trade agree only where no oil was traded (collide_uncoloured_iff).",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0505",
+      "theorem": "BihLaw.Findings.Bih0505.conflict"
+    }
   },
   {
     "id": "BIH-0506",
