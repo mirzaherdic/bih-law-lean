@@ -2,7 +2,7 @@
 """Renders the CCITT Group 4 (fax) images of a scanned PDF page to a PNG, so that a person or a model can read and
 transcribe a page with no text layer.
 
-  g4.py FILE.pdf PAGE OUT.png [--crop X0,Y0,X1,Y1]
+  g4.py FILE.pdf PAGE OUT.png [--crop X0,Y0,X1,Y1] [--place]
 
 rgurs.org posts the RS Zakon o održavanju premjera i katastra zemljišta 19/96 as a fax scan: each page is drawn from
 13 image strips 1504 pixels wide (/CCITTFaxDecode, /K -1), and the runner has no Pillow, poppler or OCR (MH-409). This
@@ -10,6 +10,17 @@ decodes the strips (ITU-T T.6, two-dimensional coding; the white and black run-l
 them in the order the page's content stream draws them, top to bottom. PAGE counts from 0; --crop is in image pixels
 (origin top left). It does not recognise text. Only what those pages use is supported: /K -1 without
 /EncodedByteAlign, the image placed full width, one strip under the other.
+
+--place (MH-524) draws each CCITT image where the page's content stream puts it (its 'cm' matrix, unrotated) on a
+canvas of the whole page, at the resolution of the page's largest CCITT image, instead of stacking the strips. The
+Ministry of Health of Sarajevo Canton posts Službene novine FBiH 5/20 as a mixed raster scan (Konica Minolta, MFP
+Locker): each page is a JPEG background, one CCITT image mask with most of the text (about 2000 x 2700 pixels) and a
+few smaller masks for pieces printed in another shade (a 56-pixel-wide strip, a running header 2008 x 56) placed
+over it. The masks are painted black where they paint. The scanner's segmentation leaves some light marks (list
+dashes) in the JPEG background, so a baseline JPEG drawn on the page (/DCTDecode, after /FlateDecode if given) is
+decoded too (jpeg_gray.py, luminance only) and its pixels darker than --dark (default 224 of 255) are painted black;
+the background's faint shadow of the text (lighter) is not. The canvas is also chosen automatically when a page's
+CCITT images differ in width.
 
 Python 3 standard library plus the vendored pypdf wheel (requirements.txt).
 """
@@ -21,6 +32,7 @@ import zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import jpeg_gray  # noqa: E402
 import pdf_text  # noqa: E402,F401  (puts the vendored pypdf on sys.path and checks its version)
 import pypdf  # noqa: E402
 
@@ -137,6 +149,103 @@ def page_rows(reader, index: int) -> list[bytearray]:
     return rows
 
 
+def ctm_draws(content: bytes) -> list[tuple[str, tuple[float, ...]]]:
+    """(XObject name, CTM) for each 'Do' of the content stream, following q / Q / cm."""
+    out = []
+    ctm = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
+    stack = []
+    operands: list[bytes] = []
+    for tok in re.findall(rb"/[^\s/\[\]()<>]+|[^\s/\[\]()<>]+", content):
+        if tok == b"q":
+            stack.append(ctm)
+        elif tok == b"Q":
+            ctm = stack.pop() if stack else ctm
+        elif tok == b"cm":
+            a, b, c, d, e, f = (float(v) for v in operands[-6:])
+            A, B, C, D, E, F = ctm
+            ctm = (a * A + b * C, a * B + b * D, c * A + d * C, c * B + d * D, e * A + f * C + E, e * B + f * D + F)
+        elif tok == b"Do":
+            out.append((operands[-1].decode().lstrip("/"), ctm))
+        if tok.startswith(b"/") or re.fullmatch(rb"[-+]?[\d.]+", tok):
+            operands.append(tok)
+        else:
+            operands = []
+    return out
+
+
+def jpeg_rows(image, dark: int) -> list[bytearray]:
+    """A /DCTDecode image (optionally under /FlateDecode) as rows of 0/1: 1 where its luminance is below dark."""
+    filters = image.get("/Filter")
+    filters = [filters] if isinstance(filters, str) else list(filters)
+    data = image._data
+    for f in filters[:-1]:
+        if f != "/FlateDecode":
+            raise SystemExit(f"unsupported filter before /DCTDecode: {f}")
+        data = zlib.decompress(data)
+    _, _, rows = jpeg_gray.gray(data)
+    return [bytearray(1 if v < dark else 0 for v in row) for row in rows]
+
+
+def page_canvas(reader, index: int, dark: int = 224) -> list[bytearray]:
+    """The page's CCITT images drawn where the content stream places them, on a canvas of the whole page at the
+    resolution (pixels per point) of the largest of them, with the dark pixels of its baseline JPEG images (below
+    dark; 0 leaves them out); 1 is a black pixel."""
+    page = reader.pages[index]
+    xobjects = page["/Resources"].get_object()["/XObject"].get_object()
+    placed = []
+    backgrounds = []
+    for name, (a, b, c, d, e, f) in ctm_draws(page.get_contents().get_data()):
+        image = xobjects["/" + name].get_object()
+        filters = image.get("/Filter")
+        if (image.get("/Subtype") == "/Image" and dark and filters is not None
+                and (filters == "/DCTDecode" or (not isinstance(filters, str) and filters[-1] == "/DCTDecode"))):
+            if b or c or a <= 0 or d <= 0:
+                raise SystemExit(f"{name}: only unrotated images are supported")
+            backgrounds.append((image, (a, d, e, f)))
+            continue
+        if image.get("/Subtype") != "/Image" or image.get("/Filter") != "/CCITTFaxDecode":
+            continue
+        if b or c or a <= 0 or d <= 0:
+            raise SystemExit(f"{name}: only unrotated images are supported")
+        parms = image["/DecodeParms"]
+        if parms.get("/K") != -1 or parms.get("/EncodedByteAlign"):
+            raise SystemExit(f"{name}: only /K -1 without /EncodedByteAlign is supported")
+        values = [float(v) for v in image.get("/Decode", [0, 1])]
+        placed.append((image, (a, d, e, f), values == [1.0, 0.0]))
+    if not placed:
+        return []
+    scale = max(im["/Width"] / a for im, (a, _, _, _), _ in placed)   # pixels per point
+    box = page.mediabox
+    width, height = round(float(box.width) * scale), round(float(box.height) * scale)
+    canvas = [bytearray(width) for _ in range(height)]
+    layers = [(image, box_, pixels(decode(image._data, image["/Width"], image["/Height"]), image["/Width"]), inv)
+              for image, box_, inv in placed]
+    layers += [(image, box_, jpeg_rows(image, dark), False) for image, box_ in backgrounds]
+    for image, (a, d, e, f), rows, inverted in layers:
+        w, h = image["/Width"], image["/Height"]
+        x0, y0 = round((e - float(box.left)) * scale), round((float(box.top) - f - d) * scale)
+        tw, th = max(1, round(a * scale)), max(1, round(d * scale))
+        for ty in range(th):
+            y = y0 + ty
+            if not 0 <= y < height:
+                continue
+            src = rows[min(h - 1, ty * h // th)]
+            line = canvas[y]
+            for tx in range(tw):
+                x = x0 + tx
+                if 0 <= x < width and src[min(w - 1, tx * w // tw)] != inverted:
+                    line[x] = 1
+    return canvas
+
+
+def needs_canvas(reader, index: int) -> bool:
+    """True when the page's CCITT images are not strips of one width."""
+    xobjects = reader.pages[index]["/Resources"].get_object()["/XObject"].get_object()
+    widths = {xobjects[k].get_object()["/Width"] for k in xobjects
+              if xobjects[k].get_object().get("/Filter") == "/CCITTFaxDecode"}
+    return len(widths) > 1
+
+
 def write_png(path: Path, rows: list[bytearray]) -> None:
     height, width = len(rows), len(rows[0])
     raw = bytearray()
@@ -156,8 +265,15 @@ def main() -> int:
     parser.add_argument("page", type=int)
     parser.add_argument("out", type=Path)
     parser.add_argument("--crop", help="X0,Y0,X1,Y1 in image pixels")
+    parser.add_argument("--place", action="store_true", help="draw the images where the page places them")
+    parser.add_argument("--dark", type=int, default=224,
+                        help="with --place, paint JPEG pixels darker than this (0-255; 0: no JPEG)")
     args = parser.parse_args()
-    rows = page_rows(pypdf.PdfReader(str(args.pdf)), args.page)
+    reader = pypdf.PdfReader(str(args.pdf))
+    if args.place or needs_canvas(reader, args.page):
+        rows = page_canvas(reader, args.page, args.dark)
+    else:
+        rows = page_rows(reader, args.page)
     if not rows:
         raise SystemExit("no CCITT images on that page")
     if args.crop:

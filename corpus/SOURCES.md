@@ -1187,10 +1187,26 @@ too narrow for `g4.py`; no 1/26); vladahbz.com (Canton 10 Ministry of Health's r
 web searches for the title, the gazette number and phrases of the new čl. 118a. The act lists of 2026 were read again
 (`gazette_toc.py --gazette fbih --from 2026 --to 2026`, 98 issues): 1/26 is the only act amending 5/20.
 
+**The Bosnian text of 5/20 (MH-524).** Searched on 2026-12-17 for a Bosnian copy with a text layer: web searches for the
+title with '5/20' and 'Član 1.' found only the uip-zzh.com copy (above) and the repealed 26/12; the Sarajevo Canton
+legislation portal propisi.ks.gov.ba lists the rulebook (a search result, page
+`content/pravilnik-o-bližim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene`), but the site did not
+answer the runner (timeout), the page answers 404 to a fetch from elsewhere, and the Wayback Machine has no readable capture
+of it (its one capture answers 404, the Archive was 'Temporarily Offline' for the CDX of the site's files). So the act was
+moved to the **scan on mz.ks.gov.ba** (node 7664; SHA-256 `985b7cb8…d239`, 30 pages = gazette pp. 44–73: the end of the
+Serbian text, the whole Bosnian text from p. 44 to the signature on p. 73, 'MFP Locker @ Kanton Sarajevo', scanned
+5. 2. 2020). Its pages are Konica Minolta mixed raster content: a JPEG background (baseline, quality 30) under a
+2000 × 2700 CCITT mask with most of the text and small CCITT masks for pieces in another shade; part of the list dashes
+are only in the JPEG background. `scripts/corpus/g4.py --place` draws all of it (`scripts/corpus/jpeg_gray.py` decodes the
+background's luminance), and the text was transcribed by hand into
+`scripts/corpus/transcribed/fbih-pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-5-20.txt`, checked by
+`fbih_health_facilities.py` against the Croatian text (structure and numbers) and against the Bosnian text layer of p. 73
+of the uip-zzh copy.
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Bosnian and Serbian texts (pp. 44–72) were not found | **Ingested** (MH-495), the Croatian text, 222 articles |
-| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits): the provisions it writes are in Bosnian, the rest of the act in Croatian; moving the act to the Bosnian text of 5/20 (mz.ks.gov.ba scan) is a follow-up |
+| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | mz.ks.gov.ba `sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf`: gazette pp. 44–73, the **whole Bosnian text**, a scan with no text layer (above). uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Serbian text (ending on p. 44, where the scan begins) is not ingested | **Ingested**, the **Bosnian** text transcribed from the scan (MH-524), 222 articles; until MH-524 the Croatian text (MH-495), now a check of the transcription |
+| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits); with the Bosnian text of 5/20 (MH-524) the act is in one language |
 | fbih | The same title, 26/12 with 23/13, 90/13, 15/14, 82/14, 83/15, 58/18, 89/18 (repealed by 5/20 čl. 221 from 30. 1. 2020) | 26/12 … 89/18 | 26/12: the Federal Ministry of Health (above); the seven amending acts were not looked for | Not ingested (repealed) |
 
 ## Agricultural land law (MH-471)
@@ -1371,13 +1387,34 @@ yearly 'Kronološki registar' of 1998–2009, 2015 and 2018–2025, and for the 
 and Social Policy's page on zupanijaposavska.ba lists no regulations; the site's media library holds only drafts and
 calls for funding. A commercial register (paragraf.ba, not used for text) lists the same amending law 7/26.
 
+**Implementing bylaws (MH-522).** Searched on 2026-12-17 in the same share: the text of every issue of Narodne novine
+from 6/03 to 14/26 (Word files 2003–2009, PDFs with a text layer from 2010; 335 files) for enacting clauses citing the
+Zakon o zdravstvenoj zaštiti of the Županija ('Na temelju / Temeljem … Zakona o zdravstvenoj zaštiti („Narodne novine
+Županije Posavske" …)', not those citing the FBiH law in Službene novine FBiH) and for rulebook, instruction and order
+titles on health. Besides the acts below, the hits are individual acts (appointments of boards and directors, consents
+to statutes, commissions for the conditions of work of named institutions, the founding decision of the Zavod za javno
+zdravstvo 2/04, the consent to its statute 1/10 and the statute itself in 11/22, the exam board's appointment 1/22). No rulebook was found on the liječnički konzilij (čl. 26 st. 5) or on the
+inspector's card and record (čl. 104a st. 3), for which 7/26 čl. 28 gave the minister 90 days from 13. 6. 2026; the
+working hours (čl. 68 st. 9, čl. 127) are set by the Naputak 11/25.
+
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | canton-posavski | Zakon o zdravstvenoj zaštiti (Assembly, 28.11.2003, Broj 01-02-162/03) | 6/03 | '2000-2009/2003/Broj 6-03.doc' (Word 97; list labels from the document's list tables) | **Ingested** (MH-159), `scripts/corpus/zp_health.py`, with 1/13, 13/19, 7/26 applied |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (31.01.2013) | 1/13 | '2010-2019/2013/Narodne Novine NN Broj 1-13.pdf' | Applied (9 articles) |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (3.12.2019) | 13/19 | '2010-2019/2019/Narodne novine ŽP broj 13_.pdf' | Applied (20 articles) |
 | canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (26.05.2026) | 7/26 | '2026/Narodne novine ŽP br. 7.pdf' | Applied (27 articles; čl. 28, the 90 days for the minister's regulations, stays in the amending law) |
-| canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | Not ingested (a bylaw; filed as a follow-up) |
+| canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | **Ingested** (MH-522), `scripts/corpus/zp_health.py`, with Prilog 1 (the register's form) |
+| canton-posavski | Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih djelatnika više i srednje stručne spreme (the minister, under čl. 80, 126) | 3/25 | '2025/Narodne novine ŽP br. 3.pdf' | **Ingested** (MH-522); Prilog 1–7 (plan and programme, forms) not ingested |
+| canton-posavski | Pravilnik o vježbeničkom stažu i stručnom ispitu zdravstvenih djelatnika (the minister, under čl. 80, 126 t. 1, 2), amended by the Pravilnik o izmjenama i dopuni 9/13 and the Pravilnik o dopunama 1/14 | 4/04, 9/13, 1/14 | '2000-2009/2004/Broj 4-04.doc' and the PDFs of 9/13, 1/14 | Not ingested: repealed by 3/25 čl. 28 from 19. 3. 2025 |
+| canton-posavski | Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu (the minister, under čl. 77a) | 9/13 | '2010-2019/2013/Narodne Novine NN Broj 9-13.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Pravilnik o uvjetima rada zdravstvenih djelatnika u javnim zdravstvenim ustanovama izvan punog radnog vremena (the minister, under čl. 126 st. [1 t.] 4 with čl. 70 st. 3) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9) | 11/25 | '2025/Narodne novine ŽP br. 11.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9 and čl. 127) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | Not ingested: repealed by the Naputak 11/25 (čl. 16) |
+| canton-posavski | Odluka o utvrđivanju visine naknade upravnih vijeća zdravstvenih ustanova u Županiji Posavskoj (the minister, under čl. 40 st. 4; a general decision) | 4/23 | '2023/Narodne novine ŽP br. 4_.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Odluka o utvrđivanju visine mjesečne naknade za rad predsjednika i članova Upravnih vijeća ustanova zdravstvene zaštite u Županiji Posavskoj (the minister, under čl. 40 st. 4) | 2/12 | '2010-2019/2012/Narodne Novine NN Broj 2-12.pdf' | Not ingested: repealed by 4/23 (point III) |
+| canton-posavski | Odluka o organizaciji hitne medicinske pomoći za područje općina Orašje i Domaljevac-Šamac (the minister, under čl. 68 st. 9) | 4/14 | '2010-2019/2014/Narodne Novine NN Broj 4-14.pdf' | Not ingested: an organisational decision addressed to two named health centres and the health insurance institute (shared night and weekend duty from 1. 7. 2014), not a rulebook; whether it still applies was not established |
+| canton-posavski | Naredba o određivanju uspostavljanja «Humanitarne ljekarne» (the minister, under čl. 53, 54) | 3/14 | '2010-2019/2014/Narodne Novine NN Broj 3-14.pdf' | Not ingested: a temporary order for the 2014 floods (a provisional branch of the hospital pharmacy), not a bylaw |
+| canton-posavski | Program mjera zdravstvene zaštite o pružanju zdravstvenih usluga iz obveznog zdravstvenog osiguranja (the Ministry, under čl. 17; yearly, e.g. for 2022 in 17/21, for 2023 in 16/22, and for 2024–2027) | 17/21 … | the yearly issues | Not ingested: a yearly plan of health care measures (tables of services and teams), not a rulebook |
 
 ## FBiH law on citizenship of the Federation (MH-517)
 

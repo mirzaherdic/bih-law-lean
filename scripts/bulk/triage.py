@@ -21,9 +21,9 @@ It groups the threshold-shaped units of an article by measure kind (and joins an
 cite when both hold the same kind), and calls a group **eligible** for a schedule when it holds at least two units
 with conditions of that kind, or one unit with a band ('od … do …') and another unit: then two rules of one act
 can be compared on a grid. Groups an existing schedule (`scripts/discovery/schedules/`) already cites are marked
-`covered_by`. Each group says whether a schedule can take it today (`tool`: `schedule` for KM amounts and
-percentages, `counted_unit` for days, months, years, ages, persons and dates, which run.py's evidence check does not
-take yet). Acts are ranked by domain impact and the number of eligible groups.
+`covered_by`. Each group says whether a schedule can take it today (`tool`): since MH-525 every measure kind is
+`schedule` (KM amounts, percentages as shares, and counted units: days, months, years, ages, persons, hours, and dates
+as days from a stated epoch, `run.py` COUNTED_UNITS); `counted_unit` (MH-508) is no longer produced. Acts are ranked by domain impact and the number of eligible groups.
 
 **Nothing here is a schedule or a finding.** The words matched are not parsed into conditions: an eligible group
 is where a session should write a schedule from the article text (`scripts/discovery/run.py` validates it against
@@ -44,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/ledger"))
 sys.path.insert(0, str(ROOT / "scripts/screening"))
 
-VERSION = 2  # bump when the heuristics change: batch steps keyed on it rerun
+VERSION = 3  # bump when the heuristics change: batch steps keyed on it rerun
 
 # Domains first in the roadmap's sweep order and with money, deadlines and rights at stake rank higher.
 DOMAIN_WEIGHT = {"taxes": 5, "procurement": 5, "banking": 5, "labour": 4, "pensions": 4, "health": 4,
@@ -106,12 +106,12 @@ ITEM = re.compile(r"^([a-zčćšđž]{1,2}|\d{1,2})\)\s+")
 SENT = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
 
 
-# What a schedule can take today (scripts/discovery/run.py validates thresholds as KM amounts, and percentages as
-# shares of a measure in bounds, MH-387): `schedule` groups can be written as a schedule now; the counted measures
-# (days, months, years, ages, persons, hours) and calendar dates have no evidence check in run.py yet, so a group of
-# them is `counted_unit` (Lean's grid takes any whole unit; only the schedule format lacks it).
-SCHEDULE_TOOL = {"amount": "schedule", "percent": "schedule", "period": "counted_unit", "age": "counted_unit",
-                 "count": "counted_unit", "date": "counted_unit"}
+# What a schedule can take today. MH-508 marked the counted measures `counted_unit` (run.py checked thresholds only as
+# KM amounts and percentages as shares, MH-387). MH-525 added counted units to run.py's evidence check (COUNTED_UNITS:
+# days, working days, weeks, months, years, hours, workers, members, persons, pupils, votes, …, and dates as days
+# from a stated epoch), which covers every unit word of MEASURES below, so every kind is `schedule` now.
+SCHEDULE_TOOL = {"amount": "schedule", "percent": "schedule", "period": "schedule", "age": "schedule",
+                 "count": "schedule", "date": "schedule"}
 
 
 def read_jsonl(p: Path) -> list[dict]:
