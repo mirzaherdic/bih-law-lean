@@ -4389,7 +4389,7 @@
      "status": "searched"
     },
     "definition_defect": {
-     "status": "searched"
+     "status": "not_applicable"
     },
     "finite_case": {
      "owner": null,
@@ -5059,7 +5059,7 @@
      "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
     },
     "definition_defect": {
-     "status": "searched"
+     "status": "not_applicable"
     },
     "finite_case": {
      "owner": null,
@@ -5077,13 +5077,11 @@
      "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
     },
     "joint_compliance": {
-     "owner": null,
-     "status": "partial",
-     "why": "dispositioned by MH-538: every eligible triage group is covered by a schedule, recorded unsupported with its reason (documentation/screening/mh-531.json, mh-538.json) or deferred to MH-548 (ledger entries); every category and composition lead of the triage (956 and 261) is recorded by scripts/bulk/category_screen.py's class (single, delegated, open, sanction: unsupported with the class's reason; pair: read, no defect, recorded under semantic); provisions outside the triage's groups and leads are not screened one by one, and the ledger keeps them pending (the rest of the act) so a later lead reopens them"
+     "status": "not_applicable"
     },
     "semantic": {
      "owner": null,
-     "status": "pending",
+     "status": "partial",
      "why": "not redone by MH-509: an earlier domain 'Find candidates' stage read these acts (they have findings), but its reading is not recorded per provision, so the ledger keeps semantic pending; the enhanced techniques (MH-531 to MH-533) reopen a provision for the ordinary reading only where they find a lead"
     },
     "temporal_scope": {
@@ -14232,9 +14230,9 @@
  ],
  "snapshot_commit": "2946c1249352141a2edf7623b22986f5208a2acb",
  "totals": {
-  "clean": 422,
+  "clean": 423,
   "closed_not_clean": 104,
-  "open_dispositioned": 1762,
+  "open_dispositioned": 1761,
   "open_owned": 302
  }
 }

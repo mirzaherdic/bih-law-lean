@@ -24252,5 +24252,319 @@
     "explanation": "Candidate only, not formalized (MH-533). 91/16 čl. 11 replaced čl. 155 whole (edit '91/16 čl. 11' in scripts/corpus/amendments/rs-zakon-o-vanparnicnom-postupku.json; the former article began 'Kad na području suda', meta.json), and 91/16 čl. 3 made the court's entrusting of estate proceedings to a notary a duty ('Sud povjerava notaru …', čl. 94 st. 3; in 36/09 it was a power, 'Sud može povjeriti notaru'). The new st. 1 obliges the court to entrust to notaries, under čl. 94 st. 3, the estate cases in which it took no procedural step 'do dana stupanja na snagu ovog zakona', 'u roku od 30 dana od dana stupanja na snagu ovog zakona'. Inside the act 'ovaj zakon' is the Zakon o vanparničnom postupku, in force from 15 May 2009 (36/09 of 7 May 2009, čl. 242: eighth day); the 30 days ran to 14 June 2009. The duty exists only from 5 November 2016 (91/16 of 28 October 2016, eighth day, meta.json). The scope on the literal reading is the cases with no step by 15 May 2009 still with the court in November 2016, a rare but possible situation; on the intended reading (cases untouched by 91/16's entry into force, 30 days from then) the duty is ordinary. 91/16 has 15 articles, the last fixing its entry into force (meta.json); it restates no period of its own. The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json.",
     "found_in": "MH-533",
     "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0451",
+    "title": "Appeal against a cantonal inspector's decision applying a federal law: to the competent federal inspector (Zakon o organizaciji organa uprave čl. 126 st. 2 tač. 2) vs decided by the director of the Federalna uprava za inspekcijske poslove (Zakon o inspekcijama FBiH čl. 137 st. 2, čl. 18 tač. 19): settled for the later Zakon o inspekcijama",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 126 st. 2 tač. 2",
+        "quote": "ako je rješenje donio kantonalni inspektor, a odnosi se na primjenu federalnog zakona žalba se izjavljuje nadležnom federalnom inspektoru"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 137 st. 2",
+        "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 18 tač. 19",
+        "quote": "rješava o žalbama na rješenja kantonalnih inspektora donesenih na osnovu federalnih propisa;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 178 st. 3",
+        "quote": "Danom stupanja na snagu ovog zakona prestaju važiti svi federalni zakoni u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 180",
+        "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+      }
+    ],
+    "explanation": "Compared under MH-539 (the Zakon o inspekcijama Federacije BiH, ZI, against the inspection articles of the Zakon o organizaciji organa uprave, ZOOU, čl. 117–136). Where a cantonal inspector decides under a federal law, the ZOOU sends the appeal to 'nadležnom federalnom inspektoru' (čl. 126 st. 2 tač. 2); the ZI has the director of the Federal Administration for Inspection Affairs decide it (čl. 137 st. 2; the Administration's task list, čl. 18 tač. 19, says the same). Witness: a cantonal market inspector orders a trader to remove defects under a federal law and the trader appeals: one body decides the appeal and the two laws name different ones (collide). Settled: both are laws of the Federation, the ZI is the later act (in force 11 September 2014, the day after its publication in 73/14 of 10 September 2014, čl. 180; the ZOOU on 28 June 2005), so lex posterior decides for it and nothing points back (settled). The ZI's repeal of 'svi federalni zakoni u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora' (čl. 178 st. 3) reaches the ZOOU's appeal rule too and points the same way. The ZOOU's own deference (čl. 117, to 'zakonom o organiziranju tih inspekcija') is not relied on here: the law that organises a cantonal inspection is a cantonal law. The ZI's wider case (decisions under BiH regulations) is left out of the situation type for both norms alike. The FBiH Zakon o upravnom postupku agrees with the ZI's choice of a federal body (čl. 224 st. 4: appeals against cantonal bodies' decisions under federal law go to the competent federal body) and leaves the body to the special law (čl. 222 st. 4). Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0451",
+      "theorem": "BihLaw.Findings.Bih0451.settled"
+    },
+    "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0451.settled (Settled ZI čl. 137 st. 2 over ZOOU čl. 126 st. 2 tač. 2 by lex posterior; nothing points to the ZOOU) and not_genuine. The ZI's repeal clause čl. 178 st. 3 points the same way.",
+    "found_in": "MH-539",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0452",
+    "title": "Inspection on a person's request: the inspector 'je obavezan izvršiti inspekcijski nadzor' on every request (Zakon o organizaciji organa uprave čl. 121 st. 2–3) vs inspects on a request to protect the applicant's rights 'ako ocijeni opravdanim' (Zakon o inspekcijama FBiH čl. 86 st. 1): settled for the Zakon o inspekcijama by ZOOU čl. 117",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 121 st. 3",
+        "quote": "Po zahtjevu, odnosno inicijativi iz stava 2. ovog člana inspektor je obavezan izvršiti inspekcijski nadzor i preduzeti odgovarajuće mjere i o tome pisano obavijestiti podnosioca zahtjeva, odnosno inicijative u roku od 15 dana od dana prijema zahtjeva ili inicijative."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 121 st. 2",
+        "quote": "Svako fizičko i pravno lice ima pravo podnijeti zahtjev, ili inicijativu inspektoru da izvrši određeni inspekcijski nadzor i preduzme upravne mjere za koje je ovlašteno zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 86 st. 1",
+        "quote": "Inspektor, ako ocijeni opravdanim, izvršit će inspekcijski nadzor na pisani ili usmeni zahtjev pravnog i fizičkog lica koje radi zaštite svojih prava ili pravnih interesa traži da se izvrši inspekcijski nadzor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 117",
+        "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 180",
+        "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+      }
+    ],
+    "explanation": "Compared under MH-539. The ZOOU lets every natural and legal person ask an inspector to carry out an inspection (čl. 121 st. 2) and obliges the inspector to do it and to inform the applicant within 15 days of receipt (st. 3). The ZI has the inspector carry out the inspection on the request of a person who seeks it to protect his own rights or legal interests 'ako ocijeni opravdanim' (čl. 86 st. 1); read a contrario it allows him not to inspect where he does not judge the request justified. Its other request articles do not collide: čl. 84 (written requests; the applicant informed within 15 days of the end of the inspection, a second ceiling the ZOOU's 15 days from receipt can be met with) and čl. 85 (repeated petitions taken up only with new facts, a narrower rule that also falls under čl. 117). Witness: a company asks a federal labour inspector of the Federal Administration to inspect a competitor to protect its own interests, and the inspector does not judge the inspection justified: the ZOOU obliges him to inspect, the ZI allows him not to (collide, on the hypothesis that he so judges: 'ako ocijeni opravdanim' is an open term). Settled: the ZOOU's inspection articles apply 'samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena' (čl. 117), and the ZI is the law organising the federal inspections of the Federal Administration (ZI čl. 1, 17, 25), so the ZOOU norm yields (express); the ZI is also the later act and its norm the narrower one (prevails_posterior, prevails_specialis); nothing points back (settled). The ZI's repeal of federal laws in the part on the single inspection procedure (čl. 178 st. 3) points the same way. Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0452",
+      "theorem": "BihLaw.Findings.Bih0452.settled"
+    },
+    "open_terms": [
+      {
+        "term": "ako ocijeni opravdanim",
+        "article": "Zakon o inspekcijama FBiH čl. 86 st. 1",
+        "decided_by": "the inspector to whom the request is made, under review on appeal and in an administrative dispute",
+        "why": "the law gives no criteria for when an inspection on a person's request is justified"
+      }
+    ],
+    "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0452.settled (Settled ZI čl. 86 st. 1, read a contrario, over ZOOU čl. 121 st. 3 by the ZOOU's express deference in čl. 117, with lex posterior and lex specialis pointing the same way, prevails_posterior, prevails_specialis; nothing points to the ZOOU) and not_genuine. The collision itself rests on the open term 'ako ocijeni opravdanim'.",
+    "found_in": "MH-539",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0453",
+    "title": "Inspector's identity card: its form and content prescribed by the Federal Minister of Justice (Zakon o organizaciji organa uprave čl. 120 st. 2) vs by a rulebook of the director of the Federalna uprava za inspekcijske poslove with the Government's consent (Zakon o inspekcijama FBiH čl. 34 st. 4): settled for the Zakon o inspekcijama by ZOOU čl. 117",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 120 st. 2",
+        "quote": "Federalni ministar pravde propisuje oblik i sadržaj iskaznice, a iskaznicu inspektoru izdaje rukovodilac organa uprave u čijoj je nadležnosti pojedina inspekcija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 34 st. 4",
+        "quote": "Oblik i sadržaj iskaznice i značke regulirat će se pravilnikom koji donosi direktor Federalne uprave, uz saglasnost Vlade Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 34 st. 2",
+        "quote": "Glavnim inspektorima i inspektorima iskaznicu i značku izdaje direktor Federalne uprave, odnosno rukovodilac organa nadležnog za obavljanje inspekcijskih poslova."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/05",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+        "article": "čl. 117",
+        "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 180",
+        "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+      }
+    ],
+    "explanation": "Compared under MH-539. The ZOOU has the Federal Minister of Justice prescribe the form and content of every inspector's identity card, issued by the head of the body (čl. 120 st. 2). The ZI gives the inspectors of the Federal Administration a card and a badge whose form and content a rulebook of the director fixes, with the Government's consent (čl. 34 st. 4), issued by the director (st. 2). Witness: the identity card of a federal inspector of the Federal Administration: one form, and two laws naming different bodies to fix it (collide). Who issues the card (head of the body, ZOOU; director, ZI) is the same person for the Federal Administration, whose head is its director (ZI čl. 20). Settled: the ZOOU's inspection articles apply only where 'zakonom o organiziranju tih inspekcija' nothing else is provided (čl. 117), and the ZI is that law for the Federal Administration's inspections (ZI čl. 1, 17, 25), so the ZOOU norm yields (express); the ZI is also the later act (prevails_posterior); nothing points back (settled). For inspectors organised in other federal bodies of administration (ZI čl. 168), the ZI applies to the manner of inspection unless a special law provides otherwise; their identity cards were not modelled. Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0453",
+      "theorem": "BihLaw.Findings.Bih0453.settled"
+    },
+    "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0453.settled (Settled ZI čl. 34 st. 4 over ZOOU čl. 120 st. 2 by the ZOOU's express deference in čl. 117, with lex posterior pointing the same way, prevails_posterior; nothing points to the ZOOU) and not_genuine.",
+    "found_in": "MH-539",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0454",
+    "title": "Appeal against an inspector's conclusion allowing execution for security: eight days under the general rule for appealable conclusions (Zakon o inspekcijama FBiH čl. 136 st. 1 and 3) vs three days (čl. 155 st. 4): settled by lex specialis",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 136 st. 1",
+        "quote": "Na rješenje federalnog inspektora o naloženim upravnim mjerama može se izjaviti žalba u roku osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 136 st. 3",
+        "quote": "Odredbe st. 1), 2) i 3) ovog člana odnose se i na zaključak inspektora protiv kojeg je dopuštena žalba."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 155 st. 4",
+        "quote": "Protiv zaključka o izvršenju upravne mjere radi osiguranja može se izjaviti posebna žalba u roku tri dana od dana uručenja, a izjavljena žalba ne odgađa izvršenje rješenja."
+      }
+    ],
+    "explanation": "Within the Zakon o inspekcijama (MH-539, the issue's lead on appeal deadlines). čl. 136 st. 1 allows an appeal against a federal inspector's decision on administrative measures within eight days of receipt, and st. 3 extends st. 1 to 3 to every 'zaključak inspektora protiv kojeg je dopuštena žalba' (it names its own st. 3 too, a harmless self-reference). čl. 155 st. 4 allows a special appeal against the conclusion allowing execution for security within three days of delivery. Witness: a federal inspector's conclusion allowing execution for security, appealed on the fifth day after delivery: in time under čl. 136 st. 1 and 3, late under čl. 155 st. 4 (collide). Settled: one act, no clause on priority, and čl. 155 st. 4 governs one kind of appealable conclusion while čl. 136 st. 3 governs them all, so lex specialis decides for čl. 155 st. 4 (settled, by settled_specialis_within_act). The other conclusions of the act are either not appealable by a special appeal (čl. 69 st. 3, 80 st. 4, 91 st. 2, 96 st. 3, 103 st. 5, 144 st. 3, 146 st. 6, 156 st. 2, 157 st. 2) or name no deadline of their own; the FBiH Zakon o upravnom postupku (čl. 220 st. 2, the deadline for a decision; čl. 227 st. 1, 15 days 'ako zakonom nije drugačije određeno') gives way to both. The situation type keeps to federal inspectors' conclusions, for both norms alike. Text: the ZI as in corpus (73/14 with U-1/15, 19/17, applied: MH-530).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0454",
+      "theorem": "BihLaw.Findings.Bih0454.settled"
+    },
+    "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0454.settled (Settled čl. 155 st. 4 over čl. 136 st. 1 and 3 by lex specialis within one act, settled_specialis_within_act) and not_genuine.",
+    "found_in": "MH-539",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0455",
+    "title": "Suspensive effect of an appeal against an inspector's decision: 'odgađa izvršenje rješenja' (Zakon o inspekcijama FBiH čl. 136 st. 2) vs 'ne odgađa izvršenje' for the on-the-spot ban, the ban for repeated offences, the seizure of goods and execution for security (čl. 121 st. 7, 122 st. 4, 127 st. 4, 155 st. 4): settled by čl. 136 st. 2's own clause 'ako ovim … zakonom nije drugačije određeno'",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "rejected",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 136 st. 2",
+        "quote": "Žalba na rješenje inspektora o upravnim mjerama odgađa izvršenje rješenja ako ovim ili posebnim federalnim zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 127 st. 4",
+        "quote": "Protiv rješenja o oduzimanju robe ili predmeta prekršaja dozvoljena je posebna žalba koja ne odgađa izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 121 st. 7",
+        "quote": "Žalba na rješenje iz st. 2) i 3) ovog člana ne odgađa izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 122 st. 4",
+        "quote": "Žalba na rješenje iz stava 1) ovog člana ne odgađa izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 155 st. 4",
+        "quote": "Protiv zaključka o izvršenju upravne mjere radi osiguranja može se izjaviti posebna žalba u roku tri dana od dana uručenja, a izjavljena žalba ne odgađa izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "article": "čl. 136 st. 3",
+        "quote": "Odredbe st. 1), 2) i 3) ovog člana odnose se i na zaključak inspektora protiv kojeg je dopuštena žalba."
+      }
+    ],
+    "explanation": "Within the Zakon o inspekcijama (MH-539, the issue's lead on suspensive effect). čl. 136 st. 2 says an appeal against an inspector's decision on administrative measures stays its execution 'ako ovim ili posebnim federalnim zakonom nije drugačije određeno' (st. 3 extends it to appealable conclusions; čl. 137 st. 3 says the same for appeals against cantonal inspectors' decisions). Four articles of the act say an appeal does not stay execution: the on-the-spot ban on work and sealing (čl. 121 st. 7; it cites 'rješenje iz st. 2) i 3)', and st. 3 orders nothing, so it is read as the decision of st. 2), the ban for more than two offences (čl. 122 st. 4), the seizure of goods or objects of an offence (čl. 127 st. 4) and the conclusion allowing execution for security (čl. 155 st. 4). Orally ordered measures are executable at once (čl. 124) and čl. 143 st. 1 states executability where an appeal does not stay execution; these follow the same exception. Witness: an appeal against a decision seizing goods, pending: čl. 136 st. 2 read alone forbids execution, čl. 127 st. 4 allows it (collide). Settled: čl. 136 st. 2 itself yields where 'ovim … zakonom' provides otherwise, and each of the four articles is such a provision (express; each is also narrower, so lex specialis agrees); nothing points back (settled for čl. 127 st. 4; settled_121, settled_122, settled_155 for the others, all by settled_of_exempt). The FBiH Zakon o upravnom postupku čl. 228 (no execution during the appeal, 'iznimno … ako je to zakonom predviđeno') gives way in the same words. Text: the ZI as in corpus (73/14 with U-1/15, 19/17, applied: MH-530).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0455",
+      "theorem": "BihLaw.Findings.Bih0455.settled"
+    },
+    "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0455.settled (Settled čl. 127 st. 4 over čl. 136 st. 2 by the express clause 'ako ovim … zakonom nije drugačije određeno'), settled_121, settled_122, settled_155 for čl. 121 st. 7, 122 st. 4 and 155 st. 4 (settled_of_exempt), and not_genuine.",
+    "found_in": "MH-539",
+    "found_at": "2026-12-17"
   }
 ]
