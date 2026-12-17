@@ -542,6 +542,16 @@ def folder(act: dict) -> Path:
 
 def reader(act: dict):
     """Turns a downloaded page of this act or of its amending acts into lines."""
+    if act.get("dash_hyphens") or act.get("compounds"):
+        read = reader({k: v for k, v in act.items() if k not in ("dash_hyphens", "compounds")})
+
+        def fixed(line: str) -> str:
+            if act.get("dash_hyphens"):   # gazette PDFs that break words with an en dash and a space: "dokume– nata"
+                line = re.sub(r"(?<=[a-zčćžšđ])– (?=[a-zčćžšđ])", "", line)
+            for joined, hyphenated in act.get("compounds", []):   # a compound's hyphen at a line end, read as a
+                line = line.replace(joined, hyphenated)         # word break: "urbanističko-" / "tehničkim" (MH-501)
+            return line
+        return lambda raw: [fixed(line) for line in read(raw)]
     if act.get("reader") == "fbih_register":   # the Government of FBiH's old register: windows-1250 HTML
         # an amending act taken from the Parliament's PDF of the law as adopted is read as a PDF (MH-129)
         return lambda raw: labour_bylaws.text_lines(act, raw) if raw[:4] == b"%PDF" else fbih_register.text_lines(raw)

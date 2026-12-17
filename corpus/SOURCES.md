@@ -1237,7 +1237,26 @@ uređenju 9/02, 4/04 and the Zakon o građenju 6/05, 22/07 (8/25 čl. 194). The 
 | canton-unsko-sanski | Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju (Assembly, 24. 3. 2026; čl. 71, 91, 107; in force 22. 4. 2026) | 8/26 (item 346) | Whole issue, id 718 (`files/69df34104e815_08.pdf`, text layer; the first page's title block is drawn inside the new čl. 71 st. (4) and dropped, `amending_act_text` option `drop`) | **Applied** (MH-154) by `amend.py`; no later amending law, correction or court decision in the issues to 28/26 |
 | canton-unsko-sanski | Zakon o legalizaciji bespravno izgrađenih građevina i zahvata | 19/18 (id 442) | Whole issue, text layer | Not ingested: repealed by the Zakon o stavljanju van snage … 28/19 (id 488; procedures begun under it are finished under it unless the party asks for the Zakon o prostornom uređenju i građenju) |
 | canton-unsko-sanski | Zakon o socijalnom stanovanju USK (15/23, id 623), Zakon o korištenju, upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (id 664), Zakon o komunalnim djelatnostima (and its amendments, e.g. id 698) | various | Whole issues, text layer | Not ingested: housing and communal services, outside spatial planning and construction |
-| fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH (2/06 … 45/10), which the cantonal law cites (čl. 32 st. (5)) | Službene novine FBiH | — | Not in `corpus/`: filed as MH-501 (blocks MH-155) |
+| fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH (2/06 … 72/24), which the cantonal law cites (čl. 32 st. (5)) | Službene novine FBiH | See 'FBiH spatial planning framework law (MH-501)' | **Ingested** (MH-501) |
+
+## FBiH spatial planning framework law (MH-501)
+
+The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, the framework the
+cantonal spatial planning laws work within (USK Zakon o prostornom uređenju i građenju čl. 32 st. (5); needed by MH-155 and
+MH-227). Recipe: `scripts/corpus/fbih_spatial.py` (procurement.build_act; `--compare` diffs the rebuild against the Ministry's
+consolidation). Searched on 2026-12-17: the Government of FBiH's old register of laws 2006–2018 (`fbih_register.py list`) and
+its new registers 2019–2026 (the 2021 register names 85/21 and 92/21 without a page; 2024 links 72/24); the Federal Ministry
+of Spatial Planning's page of laws (`fmpu.gov.ba/legislativa/zakoni/`); act lists of Službene novine FBiH 2006–2026
+(`gazette_toc.py --gazette fbih --from 2006 --to 2026 --match "PROSTORNOM PLANIRANJU" --match "KORI.TENJU ZEMLJI" --match
+"PROSTORNI PLAN"`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine (Parliament) | 2/06 (18. 1. 2006) | Government's old register `bosanski/zakoni/2006/zakoni/5bos.htm` (Bosnian; `5hrv.htm` Croatian), not a gazette page; its title line misprints 'PLANIRANU'. **No free gazette page of 2/06** (sluzbenilist.ba needs a subscription). The Ministry's link to a PDF of '2/06 … 45/10' (`wp-content/uploads/2020/07/Zakon-o-prostornom-planiranju-…-45-10.pdf`) answers 404 | **Ingested** (MH-501) |
+| fbih | Amending laws 72/07, 32/08, 4/10, 13/10, 45/10 (Parliament) | 72/07, 32/08, 4/10, 13/10, 45/10 | Government's old register: `2007/zakoni/17bos.htm`, `2008/zakoni/13bos.htm`, `2010/zakoni/3bos.htm`, `2010/zakoni/20bos.htm`, `2010/zakoni/38bos.html`. 4/10's lists in čl. 22b, 46b, 46c, 55a are printed without labels (Bosnian and Croatian pages alike) | **Applied** (MH-501) |
+| fbih | Zakon o dopunama 85/21, Zakon o dopuni 92/21, Zakon o izmjenama i dopunama 72/24 (Parliament) | 85/21, 92/21, 72/24 | Gazette pages on the Ministry's site (`wp-content/uploads/2021/12/…-85-21.pdf`, `…-92-21.pdf`, `2024/09/Zakon_prostorno_izmjene_i_dopune_72-24.pdf`; text layers). 92/21's page is set in three columns whose text layer interleaves the three versions; its Bosnian text was read from pypdf's layout extraction (transcription in the recipe). 72/24 breaks words with an en dash and a space ('dokume– nata') and three compounds after their hyphen | **Applied** (MH-501) |
+| fbih | Unofficial consolidated text (the Ministry, 13 September 2024, through 72/24) | — | `wp-content/uploads/2024/09/Zakon_prostorno_precisceni_nesluzbeno_sept2024.doc` (legacy Word, `doc_text.py`) | Compared, not used: it rewords the text in places (ekavian 'opštine', 'urediće'; 'regulacionih') and numbers lists the amending law prints without labels |
+| fbih | Constitutional Court of FBiH decisions on the law | — | Not searched | — |
 
 ## FBiH framework laws for the cantonal internal affairs laws (MH-499)
 
