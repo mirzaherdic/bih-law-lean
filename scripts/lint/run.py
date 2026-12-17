@@ -30,6 +30,11 @@ the point after it (MH-421, refs.Parser.short_form: "člana 41. (1) a) ovog zako
 read as "člana N. stav (P) tačka t)". "(1)" of an article with one unnumbered paragraph is that paragraph ("člana 2.
 (1) n)" where čl. 2 lists its points a) to z) without a number), so nothing is reported for it.
 
+Croatian texts cite "članka 19. stavak 2. točka 9. ovog Zakona", "stavka 1. ovoga članka" (refs.KW, MH-495, MH-521).
+An act whose meta.json sets 'paragraphs_by_position' (unnumbered paragraphs cited by position, one entry each) has
+"stavak N" read as its N-th entry and the points of that entry checked (MH-521); otherwise lines printed "1.", "2.", …
+might be paragraphs, so a paragraph is reported only beyond every reading and points of such an article stay unchecked.
+
 Writes findings/lint.json (ids kept for entries already there; new ones numbered after the highest) and then
 regenerates the Lean certificates with gen_lean.py. With ACT_PATH arguments only those acts are re-linted; the
 entries of other acts are kept as they are.
@@ -66,6 +71,7 @@ class Article:
     deleted: str | None  # the deletion note when the whole text is "(brisano)" / "(brisan …)", or the footnote
     repealed: dict | None = None  # meta.json 'repealed' entry (by, footnote) of an article printed without text (MH-271)
     items: list["Items"] = field(default_factory=list)  # the list items of each entry of `paragraphs`
+    by_position: bool = False  # unnumbered paragraphs that the act cites by position: the entries (MH-521)
 
 
 @dataclass
@@ -247,7 +253,7 @@ class Act:
         for e in self.entries:
             if not e["article"].startswith("čl. ") or e["article"] in self.articles:
                 continue
-            self.articles[e["article"]] = article_facts(e)
+            self.articles[e["article"]] = article_facts(e, bool(self.meta.get("paragraphs_by_position")))
         apply_repealed(self)
         self.touched = touched
         self.sections = {e["article"]: e["section"] for e in self.entries if e.get("section")}
@@ -293,8 +299,8 @@ def apply_repealed(act: "Act") -> None:
         art.deleted, art.repealed = rep["footnote"], rep
 
 
-def article_facts(e: dict) -> Article:
-    art = numbering(e)
+def article_facts(e: dict, by_position: bool = False) -> Article:
+    art = numbering(e, by_position)
     # the first line's "(2)" / "2." is the paragraph's number unless the article's paragraphs are not numbered and
     # its entries are list items themselves
     own = art.numbered or art.count == len(art.paragraphs)
@@ -302,7 +308,7 @@ def article_facts(e: dict) -> Article:
     return art
 
 
-def numbering(e: dict) -> Article:
+def numbering(e: dict, by_position: bool = False) -> Article:
     paras = e["paragraphs"]
     text = " ".join(paras).strip()
     deleted = text if len(paras) == 1 and DELETED.match(text) else None
@@ -312,6 +318,12 @@ def numbering(e: dict) -> Article:
     dots = [re.match(r"(\d+)\.\s", p) for p in paras]
     if len(paras) > 1 and all(dots) and [int(m.group(1)) for m in dots] == list(range(1, len(paras) + 1)):
         return Article(e["article"], paras, len(paras), True, deleted)
+    if by_position and len(paras) > 1:
+        # meta.json 'paragraphs_by_position' (MH-521): the act numbers no paragraph and cites them by position
+        # ("stavak 2. ovog članka"), and its entries were split as the source prints paragraphs (Word paragraphs, not
+        # list items: canton-posavski/zakon-o-zdravstvenoj-zastiti), so "stavak N" is the N-th entry. Lines printed "1.",
+        # "2.", … inside an entry are its list items, not further paragraphs.
+        return Article(e["article"], paras, len(paras), False, deleted, by_position=True)
     # Not numbered (or not all): take the largest count any reading of the printed text gives, so that only a
     # reference beyond every reading is reported: entries, "(N)" labels, lines that are not list items, and
     # top-level items printed "N)" or "N." (some acts number paragraphs so, e.g. FBiH Constitution čl. V.7a).
@@ -811,6 +823,9 @@ class Linter:
                 how = "a single paragraph, " + ("numbered (1)" if t.paragraphs[0].startswith("(1)") else "unnumbered")
             elif t.numbered:
                 how = f"numbered 1 to {t.count}"
+            elif t.by_position:
+                how = ("not numbered; the act cites its paragraphs by position and they are the entries of "
+                       "articles.jsonl, meta.json 'paragraphs_by_position'")
             else:
                 how = "not all numbered; the largest count any reading of the printed text gives"
             evidence = f"{target_act.rel} {art} has {t.count} paragraph(s) ({how})."
