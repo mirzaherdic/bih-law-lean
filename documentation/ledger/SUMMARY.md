@@ -17,7 +17,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | threshold_grid | 0 | 30 | 220 | 9 | 0 | 0 | 0 | 0 | 259 |
 | dead_rule | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
 | impossible_duty | 1 | 30 | 219 | 7 | 0 | 0 | 0 | 2 | 257 |
-| definition_defect | 0 | 0 | 200 | 7 | 0 | 0 | 0 | 52 | 207 |
+| definition_defect | 0 | 0 | 200 | 5 | 0 | 0 | 0 | 54 | 205 |
 | gap | 0 | 30 | 221 | 8 | 0 | 0 | 0 | 0 | 259 |
 | temporal_scope | 0 | 30 | 222 | 7 | 0 | 0 | 0 | 0 | 259 |
 | joint_compliance | 0 | 30 | 222 | 4 | 0 | 0 | 3 | 0 | 256 |
@@ -39,8 +39,8 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | other | 0 | 24 | 137 | 9 | 0 | 0 | 10 | 0 | 170 |
 | pensions | 0 | 0 | 76 | 0 | 0 | 1 | 3 | 0 | 76 |
 | procurement | 0 | 0 | 216 | 3 | 0 | 1 | 19 | 31 | 219 |
-| property | 0 | 0 | 290 | 16 | 0 | 1 | 13 | 0 | 306 |
-| spatial-planning | 0 | 0 | 21 | 8 | 0 | 0 | 1 | 0 | 29 |
+| property | 0 | 0 | 290 | 15 | 0 | 1 | 13 | 1 | 305 |
+| spatial-planning | 0 | 0 | 21 | 7 | 0 | 0 | 1 | 1 | 28 |
 | taxes | 0 | 112 | 262 | 0 | 0 | 5 | 10 | 11 | 374 |
 
 ## By legal order
@@ -52,7 +52,7 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | canton-sarajevo | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | canton-unsko-sanski | 0 | 0 | 133 | 18 | 0 | 0 | 9 | 0 | 151 |
 | fbih | 0 | 112 | 389 | 20 | 0 | 6 | 17 | 6 | 521 |
-| rs | 0 | 32 | 908 | 24 | 0 | 4 | 50 | 12 | 964 |
+| rs | 0 | 32 | 908 | 22 | 0 | 4 | 50 | 14 | 962 |
 | state | 0 | 48 | 465 | 3 | 0 | 8 | 28 | 38 | 516 |
 
 ## Acts with recorded analysis
@@ -80,10 +80,10 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 | `rs/pravilnik-o-upisu-sindikalnih-organizacija-i-udruzenja-poslodavaca-u-registar` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/pravilnik-o-vodjenju-evidencija-o-prisustvu-radnika-na-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `rs/zakon-o-koncesijama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
-| `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
 | `rs/zakon-o-poljoprivrednom-zemljistu` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `rs/zakon-o-radu` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
-| `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-porodiljsko-odsustvo-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | pending | pending | searched | pending | pending | pending | pending |
 | `state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama` | pending | pending | pending | pending | pending | searched | pending | pending | pending | not_applicable |
@@ -130,5 +130,6 @@ Acts: 259 (229 with extracted norms). Techniques: 10. Pairs: 2590.
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-500.json (MH-500)`
 - `documentation/screening/mh-506.json (MH-506)`
+- `documentation/screening/mh-520.json (MH-520)`
 
-Findings named by `searched` entries (new or related): 40.
+Findings named by `searched` entries (new or related): 44.
