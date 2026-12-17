@@ -1,0 +1,160 @@
+{
+  "act_dir": "fbih/odluka-o-velikim-izlozenostima",
+  "act": "Odluka o velikim izloženostima",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 98/25",
+  "version": "the text of 98/25 as published by the Banking Agency of the FBiH (no amendments in the corpus)",
+  "id": "odvi-fbih-9",
+  "module": "Odvi9",
+  "title": "Odluka o velikim izloženostima FBiH čl. 9 st. 1 and 3 (with čl. 14): the largest exposure of a bank to one person or group of connected persons as a share of its Tier 1 capital, the trading-book permission to exceed it and the exempt exposures",
+  "situation": {
+    "name": "Exposure",
+    "doc": "The exposure of a bank to one person or group of connected persons after credit risk mitigation (čl. 9 st. 1), whether an excess over the limit arises wholly from the trading book (čl. 9 st. 3 tač. a), whether the exposure is one čl. 14 exempts from čl. 9 st. 1, and the bank's Tier 1 capital (osnovni kapital) in fening. The conduct is the amount of the exposure, in fening."
+  },
+  "measures": [
+    {
+      "field": "tier1",
+      "name": "osnovni kapital banke",
+      "unit": "fening",
+      "share_words": "njenog osnovnog kapitala",
+      "evidence": {
+        "article": "čl. 9 st. 1",
+        "quote": "ne smije prelaziti 25% njenog osnovnog kapitala"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "trading",
+      "kind": "bool",
+      "name": "prekoračenje u potpunosti proizlazi iz knjige trgovanja",
+      "evidence": {
+        "article": "čl. 9 st. 3 tač. a",
+        "quote": "prekoračenje u odnosu na ograničenje iz stava (1) ovog člana proizlazi u potpunosti iz knjige trgovanja"
+      }
+    },
+    {
+      "field": "exempt",
+      "kind": "bool",
+      "name": "izloženost izuzeta od primjene člana 9. stava (1)",
+      "evidence": {
+        "article": "čl. 14",
+        "quote": "Izloženosti koje su izuzete od primjene člana 9. stava (1) ove odluke su:"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "bound",
+    "doc": "the amount of the bank's exposure to the person or group",
+    "unit": "fening",
+    "rounding": {
+      "reading": "'ne smije prelaziti' (st. 1) is a ceiling, inclusive: the exposure may equal the share. An amount in whole fening is at most p/q of the capital exactly when it is at most that share rounded down to the fening (`Lim.share_exact`), so rounding down is exact and no rounding rule is read into the text.",
+      "evidence": [
+        {
+          "article": "čl. 9 st. 1",
+          "quote": "ne smije prelaziti 25% njenog osnovnog kapitala"
+        }
+      ]
+    }
+  },
+  "no_domain_why": "čl. 9 names no domain of values its rules must cover: they are a ceiling and a permission to exceed it, and an exposure of 0 is lawful under every rule, so no gap search is run",
+  "readings": [
+    "One measure, the bank's Tier 1 capital ('osnovni kapital'), in whole fening; st. 1 names it 'njenog osnovnog kapitala'. St. 3 tač. c and d and st. 4 name 'osnovnog kapitala banke' for ceilings on other amounts (outside).",
+    "Stances from the words: st. 1 'ne smije prelaziti' is a prohibition, read as a duty on the amount (at most 25 %); st. 3 'mogu se prekoračiti' is a permission.",
+    "St. 3 is read as a permission on the exposure of st. 1 that names no amount ('Ograničenja iz stava (1) ovog člana mogu se prekoračiti'): its own ceilings (tač. c 500 % of the trading-book exposure, under a condition counting days; tač. d 600 % of the sum of all excesses lasting more than 10 days) bound other amounts and are in `outside`. So the permission is modelled broader than the text (with tač. a only); that can add a collision with st. 1, never hide one. This is the reading zbanke-fbih-90 gives the law's čl. 90 st. 3, which the decision restates.",
+    "Tač. a is taken as one yes/no fact of the case, the feature 'trading', as in zbanke-fbih-90.",
+    "Čl. 14 is an express exception to st. 1 ('izuzete od primjene člana 9. stava (1)'), the feature 'exempt' (`unless`); the noexc variant drops it. Whether the exemption agrees with the law's čl. 90 is the law-versus-bylaw question of BIH-0107 (certified), which a schedule of one act does not search."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 9 st. 1",
+      "norm": "fbih/odluka-o-velikim-izlozenostima#cl-9-1",
+      "stance": "duty",
+      "stance_words": "ne smije prelaziti",
+      "when": [],
+      "out": {
+        "hi": {
+          "share": "25%",
+          "of": "tier1"
+        },
+        "words": "ne smije prelaziti 25% njenog osnovnog kapitala"
+      },
+      "evidence": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika u skladu sa čl. od 13. do 16. ove odluke ne smije prelaziti 25% njenog osnovnog kapitala.",
+      "unless": [
+        {
+          "field": "exempt",
+          "is": true,
+          "cite": "čl. 14",
+          "words": "Izloženosti koje su izuzete od primjene člana 9. stava (1) ove odluke su:",
+          "reading": "čl. 14 names the exposures to which čl. 9 st. 1 does not apply (claims with a 0 % risk weight on governments, central banks and international organisations, exposures secured by cash deposits or deposit certificates with the lending bank, certain undrawn credit lines): an express exception to st. 1 written in another article, taken as one yes/no fact of the exposure (the feature 'exempt'); which exposures fall under tač. a–i is not decided by the grid."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 9 st. 3",
+      "norm": "fbih/odluka-o-velikim-izlozenostima#cl-9-3",
+      "stance": "permission",
+      "stance_words": "mogu se prekoračiti",
+      "given": [
+        [
+          "trading",
+          true,
+          "proizlazi u potpunosti iz knjige trgovanja"
+        ]
+      ],
+      "when": [],
+      "out": {
+        "hi": null,
+        "words": "Ograničenja iz stava (1) ovog člana mogu se prekoračiti"
+      },
+      "evidence": "Ograničenja iz stava (1) ovog člana mogu se prekoračiti samo u izuzetnim slučajevima za izloženosti u knjizi trgovanja banke, ako su ispunjeni svi sljedeći uslovi: a) prekoračenje u odnosu na ograničenje iz stava (1) ovog člana proizlazi u potpunosti iz knjige trgovanja;"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 9 st. 2",
+      "quote": "banka je dužna u svakom trenutku poštovati relevantno ograničenje iz stava (1) ovog člana",
+      "status": "unsupported",
+      "why": "restates the duty of st. 1 ('u skladu sa članom 10.', at every moment): no other amount or outcome"
+    },
+    {
+      "article": "čl. 9 st. 3 tač. b",
+      "quote": "banka je dužna ispuniti dodatni kapitalni zahtjev",
+      "status": "unsupported",
+      "why": "a duty to meet an additional capital requirement for the excess: another conduct than the amount held"
+    },
+    {
+      "article": "čl. 9 st. 3 tač. c",
+      "quote": "izloženost u knjizi trgovanja prema tom licu ili toj grupi povezanih lica ne smije prelaziti 500% osnovnog kapitala banke",
+      "status": "unsupported",
+      "why": "a ceiling on another amount, the exposure in the trading book, under a condition counting days since the excess: not a share of the amount st. 1 bounds"
+    },
+    {
+      "article": "čl. 9 st. 3 tač. d",
+      "quote": "sva prekoračenja koja traju duže od 10 dana zajedno ne prelaze 600% osnovnog kapitala banke",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount"
+    },
+    {
+      "article": "čl. 9 st. 4",
+      "quote": "Zbir izloženosti prema Vijeću ministara BiH, Vladi FBiH, Vladi RS-a i Vladi Brčko Distrikta ne smije prelaziti 300% osnovnog kapitala banke.",
+      "status": "unsupported",
+      "why": "a ceiling on the sum of the exposures to four governments: another amount than the exposure to one person or group"
+    },
+    {
+      "article": "čl. 9 st. 5",
+      "quote": "banka bez odgađanja obavještava Agenciju o iznosu prekoračenja",
+      "status": "unsupported",
+      "why": "a duty to notify the Agency: another conduct"
+    },
+    {
+      "article": "čl. 9 st. 6",
+      "quote": "garancije izdate od strane matičnog društva banke ili bilo kojeg povezanog lica matičnog društva banke ne priznaje se kao nematerijalna kreditna zaštita",
+      "status": "unsupported",
+      "why": "how the exposure is calculated (which credit protection counts): no condition or outcome of the rules"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

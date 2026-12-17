@@ -64,6 +64,61 @@
       }
     },
     {
+      "schedule": "odvi-fbih-9",
+      "pair": [
+        "čl. 9 st. 1",
+        "čl. 9 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "trading": true,
+          "exempt": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.Odvi9",
+        "theorem": "BihLaw.Discovery.Odvi9.settled_c9_1_c9_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Odluka o velikim izloženostima FBiH čl. 9 st. 1 and 3 (with čl. 14): čl. 9 st. 1 and čl. 9 st. 3 both apply at osnovni kapital banke = 0 fening (trading = true, exempt = false)",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Odluka o velikim izloženostima",
+            "gazette": "Službene novine Federacije BiH 98/25",
+            "article": "čl. 9 st. 1",
+            "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+            "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika u skladu sa čl. od 13. do 16. ove odluke ne smije prelaziti 25% njenog osnovnog kapitala."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Odluka o velikim izloženostima",
+            "gazette": "Službene novine Federacije BiH 98/25",
+            "article": "čl. 9 st. 3",
+            "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+            "quote": "Ograničenja iz stava (1) ovog člana mogu se prekoračiti samo u izuzetnim slučajevima za izloženosti u knjizi trgovanja banke, ako su ispunjeni svi sljedeći uslovi: a) prekoračenje u odnosu na ograničenje iz stava (1) ovog člana proizlazi u potpunosti iz knjige trgovanja;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on odvi-fbih-9: at osnovni kapital banke = 0 fening (trading = true, exempt = false) both čl. 9 st. 1 and čl. 9 st. 3 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 9 st. 3 is strictly narrower): not a candidate. Readings taken as input: One measure, the bank's Tier 1 capital ('osnovni kapital'), in whole fening; st. 1 names it 'njenog osnovnog kapitala'. St. 3 tač. c and d and st. 4 name 'osnovnog kapitala banke' for ceilings on other amounts (outside). Stances from the words: st. 1 'ne smije prelaziti' is a prohibition, read as a duty on the amount (at most 25 %); st. 3 'mogu se prekoračiti' is a permission. St. 3 is read as a permission on the exposure of st. 1 that names no amount ('Ograničenja iz stava (1) ovog člana mogu se prekoračiti'): its own ceilings (tač. c 500 % of the trading-book exposure, under a condition counting days; tač. d 600 % of the sum of all excesses lasting more than 10 days) bound other amounts and are in `outside`. So the permission is modelled broader than the text (with tač. a only); that can add a collision with st. 1, never hide one. This is the reading zbanke-fbih-90 gives the law's čl. 90 st. 3, which the decision restates. Tač. a is taken as one yes/no fact of the case, the feature 'trading', as in zbanke-fbih-90. Čl. 14 is an express exception to st. 1 ('izuzete od primjene člana 9. stava (1)'), the feature 'exempt' (`unless`); the noexc variant drops it. Whether the exemption agrees with the law's čl. 90 is the law-versus-bylaw question of BIH-0107 (certified), which a schedule of one act does not search. Exceptions, widenings and limits read: čl. 9 st. 1 unless čl. 14 (čl. 14 names the exposures to which čl. 9 st. 1 does not apply (claims with a 0 % risk weight on governments, central banks and international organisations, exposures secured by cash deposits or deposit certificates with the lending bank, certain undrawn credit lines): an express exception to st. 1 written in another article, taken as one yes/no fact of the exposure (the feature 'exempt'); which exposures fall under tač. a–i is not decided by the grid.). Not modelled: čl. 9 st. 2 (restates the duty of st. 1 ('u skladu sa članom 10.', at every moment): no other amount or outcome); čl. 9 st. 3 tač. b (a duty to meet an additional capital requirement for the excess: another conduct than the amount held); čl. 9 st. 3 tač. c (a ceiling on another amount, the exposure in the trading book, under a condition counting days since the excess: not a share of the amount st. 1 bounds); čl. 9 st. 3 tač. d (a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount); čl. 9 st. 4 (a ceiling on the sum of the exposures to four governments: another amount than the exposure to one person or group); čl. 9 st. 5 (a duty to notify the Agency: another conduct); čl. 9 st. 6 (how the exposure is calculated (which credit protection counts): no condition or outcome of the rules).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-pson-40",
       "pair": [
         "čl. 40 st. 5 tač. a",

@@ -351,7 +351,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
-  it, is read as the amount; 'preko X' is above X, MH-508). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
+  it, is read as the amount; 'preko X' is above X, MH-508; whole amounts without decimals, 'preko 30.000 KM', MH-531). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
   'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od
   1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just

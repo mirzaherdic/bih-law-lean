@@ -110,6 +110,177 @@
       ]
     },
     {
+      "id": "odvi-fbih-9",
+      "title": "Odluka o velikim izloženostima FBiH čl. 9 st. 1 and 3 (with čl. 14): the largest exposure of a bank to one person or group of connected persons as a share of its Tier 1 capital, the trading-book permission to exceed it and the exempt exposures",
+      "module": "BihLaw.Discovery.Odvi9",
+      "rules": 2,
+      "features": [
+        {
+          "field": "trading",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 9 st. 3 tač. a"
+        },
+        {
+          "field": "exempt",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 9 st. 1",
+          "exception": "čl. 14",
+          "when": {
+            "exempt": true
+          },
+          "reading": "čl. 14 names the exposures to which čl. 9 st. 1 does not apply (claims with a 0 % risk weight on governments, central banks and international organisations, exposures secured by cash deposits or deposit certificates with the lending bank, certain undrawn credit lines): an express exception to st. 1 written in another article, taken as one yes/no fact of the exposure (the feature 'exempt'); which exposures fall under tač. a–i is not decided by the grid."
+        }
+      ],
+      "stances": {
+        "čl. 9 st. 1": "duty",
+        "čl. 9 st. 3": "permission"
+      },
+      "bounds": {
+        "čl. 9 st. 1": "at most 25% of osnovni kapital banke (⌊x·1/4⌋ fening)",
+        "čl. 9 st. 3": "any amount (no upper end)"
+      },
+      "limits": [],
+      "outside": [
+        {
+          "article": "čl. 9 st. 2",
+          "status": "unsupported",
+          "why": "restates the duty of st. 1 ('u skladu sa članom 10.', at every moment): no other amount or outcome"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. b",
+          "status": "unsupported",
+          "why": "a duty to meet an additional capital requirement for the excess: another conduct than the amount held"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "a ceiling on another amount, the exposure in the trading book, under a condition counting days since the excess: not a share of the amount st. 1 bounds"
+        },
+        {
+          "article": "čl. 9 st. 3 tač. d",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of all excesses lasting more than 10 days, over all persons and groups: another amount"
+        },
+        {
+          "article": "čl. 9 st. 4",
+          "status": "unsupported",
+          "why": "a ceiling on the sum of the exposures to four governments: another amount than the exposure to one person or group"
+        },
+        {
+          "article": "čl. 9 st. 5",
+          "status": "unsupported",
+          "why": "a duty to notify the Agency: another conduct"
+        },
+        {
+          "article": "čl. 9 st. 6",
+          "status": "unsupported",
+          "why": "how the exposure is calculated (which credit protection counts): no condition or outcome of the rules"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 9 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "trading": true,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "trading": false,
+                  "exempt": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "pkopip-18-2",
       "title": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2: time standard of a full control by the amount of input VAT",
       "module": "BihLaw.Discovery.Pkopip18",
