@@ -1,0 +1,218 @@
+{
+ "issue": "MH-506",
+ "kind": "replay",
+ "title": "Lexifina rollout 1: replay of the applicable-analysis path on the state Zakon o javnim nabavkama",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "state/zakon-o-javnim-nabavkama",
+   "fingerprint": "0ea5c7bc74f5aa421946acd03cbcf202b5085882e37487f8d73088c4ec446b50",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZJN, every article, within the act and against its 19 bylaws"
+    ],
+    "note": "Not repeated in this replay: the procurement candidates stage MH-114 (2026-12-15) read the act and its bylaws pairwise (scope, definitions and transitional articles first); its findings and the later BIH-0148 (MH-398, from the MH-388 search entry) are listed as related.",
+    "related": [
+     "BIH-0070",
+     "BIH-0071",
+     "BIH-0072",
+     "BIH-0073",
+     "BIH-0074",
+     "BIH-0076",
+     "BIH-0077",
+     "BIH-0080",
+     "BIH-0081",
+     "BIH-0082",
+     "BIH-0083",
+     "BIH-0085",
+     "BIH-0086",
+     "BIH-0087",
+     "BIH-0089",
+     "BIH-0148"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZJN čl. 14 st. 1–4 with čl. 87 st. 2–4 (procedure sets by subject and authority category)",
+     "ZJN čl. 61 st. 2–4 (guarantee kind)",
+     "ZJN čl. 87 st. 2–3",
+     "ZJN čl. 93 st. 7 (state or Brčko authority)",
+     "ZJN čl. 108 st. 1 (value unknown)"
+    ],
+    "note": "Run again in this session: every feature assignment of the five ZJN schedules (BihLaw.Discovery.FSchedule) with the threshold grid; answers identical to scripts/discovery/answers.json. The only collision that is not settled, same-condition or a reading's control is BIH-0075 (listed under threshold_grid); the subject feature of čl. 87 gives the rejected BIH-0084 (settled by specialis).",
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-93.json",
+     "scripts/discovery/schedules/zjn-87.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-61.json",
+     "BihLaw/Discovery/Zjn108.lean",
+     "BihLaw/Discovery/Zjn93.lean",
+     "BihLaw/Discovery/Zjn87.lean",
+     "BihLaw/Discovery/Zjn14.lean",
+     "BihLaw/Discovery/Zjn61.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search"
+    ],
+    "related": [
+     "BIH-0084"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZJN čl. 108 st. 1 tač. a–g (appeal fees)",
+     "ZJN čl. 93 st. 7–8",
+     "ZJN čl. 87 st. 2–4 and čl. 14 st. 1–4 (sets of procedures, permission widening)",
+     "ZJN čl. 61 st. 2–4 (guarantee ceilings as shares)"
+    ],
+    "note": "Run again in this session (lake build, then the search; 25 s): overlaps and gaps over every value as stored; čl. 108 st. 1 tač. f/g at 9 000 000 KM is the genuine collision of BIH-0075; every other raw collision on the text is settled or has the same conditions, and the rest come from reading variants (noexc, fening) and controls (documentation/discovery/mh-394.md).",
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-93.json",
+     "scripts/discovery/schedules/zjn-87.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-61.json",
+     "BihLaw/Discovery/Zjn108.lean",
+     "BihLaw/Discovery/Zjn93.lean",
+     "BihLaw/Discovery/Zjn87.lean",
+     "BihLaw/Discovery/Zjn14.lean",
+     "BihLaw/Discovery/Zjn61.lean",
+     "documentation/discovery/mh-394-results.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search"
+    ],
+    "related": [
+     "BIH-0075"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZJN čl. 108 st. 5 (difference of the fee, a computed outcome)",
+     "ZJN čl. 14 st. 1 'uz obavezu ispunjenja propisanih uslova za svaki postupak' (facts the grid does not have)",
+     "ZJN čl. 93 st. 8 (branch by entity seat, the act does not say which)"
+    ],
+    "note": "Recorded in the schedules' `outside` with the reason; not searched, so nothing is said about a defect there.",
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-14.json",
+     "scripts/discovery/schedules/zjn-93.json"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZJN čl. 7, 9, 10, 10c, 10d, 13a, 22, 23, 24, 36, 52, 75, 78, 79, 111, 116 (amounts, percentages, counts)",
+     "ZJN time limits in days throughout the act (čl. 75, 101, 111 and others)"
+    ],
+    "issue": "MH-508",
+    "note": "Other provisions with amounts, percentages, counts or day limits have no schedule yet; the bulk triage of supported searches (Lexifina rollout 3) takes them. Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZJN, all 135 entries"
+    ],
+    "note": "Not repeated in this replay: MH-366 (2026-12-16) read every entry of the same version (39/14, 59/22, 50/24) for conditions that cannot hold together and found BIH-0145 (čl. 100 st. 5).",
+    "evidence": [
+     "documentation/defects/mh-366-pilot.md"
+    ],
+    "related": [
+     "BIH-0145"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZJN, all 135 entries"
+    ],
+    "note": "Not repeated in this replay: MH-366 read every entry for duties a situation in their scope cannot meet; the ZJN items it weighed (čl. 98 st. 4 with čl. 89 st. 3, čl. 85 st. 7, čl. 50 st. 2 and others) are listed there as considered and not recorded.",
+    "evidence": [
+     "documentation/defects/mh-366-pilot.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZJN, 43 definitions, 12 aliases (čl. 1 st. 2, 2, 4, 5, 52 st. 3, 54 st. 5–6, 59, 78, 81, 88)"
+    ],
+    "note": "Run again in this session: 5 circles and 2 same-scope pairs (ugovorni organ čl. 2 st. 1 tač. b / čl. 4 st. 1; alternativna ponuda čl. 2 st. 1 tač. m / čl. 59), the same ZJN circles and pairs the MH-349 review read (its C2–C6); none survives the reading the act suggests, none recorded.",
+    "evidence": [
+     "documentation/definitions/mh-349-pilot.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-javnim-nabavkama"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZJN čl. 108 st. 1 (every value of a procurement, domain from the schedule)",
+     "ZJN čl. 93 st. 7 (every value, domain from the schedule)"
+    ],
+    "note": "checkGaps over every value in this session's search: none on the text; the fening holes of the zjn-108 'fening' reading are a reading's artefact, not candidates (docs/method.md).",
+    "evidence": [
+     "scripts/discovery/schedules/zjn-108.json",
+     "scripts/discovery/schedules/zjn-93.json",
+     "BihLaw/Discovery/Zjn108.lean",
+     "BihLaw/Discovery/Zjn93.lean"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZJN, the domain of čl. 1 outside čl. 93 and 108"
+    ],
+    "issue": "MH-509",
+    "note": "A gap needs the act's express domain and a reading of every provision and subsidiary act that could give an outcome; not done in this replay."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZJN as amended by 59/22 and 50/24, with their transitional provisions"
+    ],
+    "issue": "MH-509",
+    "note": "The text in corpus is one version with the amendments applied (not an official consolidation); whether any candidate pairs a provision with one that governs at another time (procedures started before 50/24) was not screened in this replay."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZJN, duties on parts of one whole or composition rules, if any"
+    ],
+    "issue": "MH-509",
+    "note": "Not screened in this replay; BihLaw/Collective.lean is experimental and has no finding kind."
+   }
+  ]
+ }
+}

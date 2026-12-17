@@ -219,3 +219,15 @@ real: `collide_of_found'`, `gap_of_found'`). `fnorm` is a BiH duty whose excepti
 (`fnorm_applies_iff`, `fcollide_iff`, `apart_of_none`, `fmoreSpecific`). The fictional control is
 `BihLaw/Discovery/FeatureDemo.lean`. Re-run on the three ZJN schedules with čl. 108 st. 5, the authority category of
 čl. 93 st. 7 and works in čl. 87 st. 2: no new candidate (`documentation/discovery/mh-374.md`).
+
+## Rollout 1: applicable analysis in every sweep (MH-506)
+
+The pilots above (MH-343 to MH-355 and their follow-ups MH-357, MH-363, MH-369, MH-374, MH-383, MH-387, MH-394) are
+now part of every candidate search: the session screens its acts for each technique (finite cases; thresholds,
+permissions, sets and shares; dead rules; impossible duties; definitions; gaps; temporal scope; joint compliance)
+next to the ordinary reading, and writes an applicable-analysis record (`documentation/screening/`,
+`docs/method.md` "Applicable analysis in every candidate search", checked by `scripts/screening/check.py`). The
+record tells `unsupported`, `not_applicable`, `deferred` and `searched_no_defect` apart; tool hits enter the usual
+certification and blind cross-check. The replay on the state Zakon o javnim nabavkama is
+`documentation/screening/mh-506.json`. Later rollout issues add the per-act ledger (MH-507), bulk runs (MH-508),
+the retrospective sweep (MH-509) and maintenance (MH-510).

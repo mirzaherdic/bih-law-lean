@@ -1,0 +1,117 @@
+{
+ "issue": "MH-9001",
+ "kind": "sweep",
+ "title": "Find candidates: fictional (fixture)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "fixture/zakon-o-primjeru",
+   "fingerprint": "7e5e80ac6cfbb34786147d30e3b5bec54234f47d44521e27fc7d24625abf6b5a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–2"
+    ],
+    "note": "Read pairwise: two appeal deadlines for the same decisions.",
+    "findings": [
+     "BIH-9101"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "note": "No yes/no feature or category distinguishes the cases."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1 st. 2"
+    ],
+    "note": "One fee, one class: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/primjer.json",
+     "BihLaw/Discovery/Primjer.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 1 st. 1 'od dana prijema rješenja'"
+    ],
+    "note": "A date counted from service is a computed value."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–2"
+    ],
+    "note": "Every condition read; each can hold."
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 2"
+    ],
+    "note": "Re-found an older finding (fixture).",
+    "related": [
+     "BIH-9103"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–2"
+    ],
+    "note": "Each duty can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "note": "The act defines no term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1"
+    ],
+    "issue": "MH-9002",
+    "note": "Domain of the act not yet read."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "note": "One version, both articles with the same dates."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No duties on parts of one whole."
+   }
+  ]
+ }
+}

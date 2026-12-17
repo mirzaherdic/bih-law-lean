@@ -4,6 +4,9 @@ runs out of work.
 
   plan_backlog.py --dry-run     print the plan
   plan_backlog.py               file every planned issue that does not exist yet
+  plan_backlog.py --refresh [--dry-run]
+                                rewrite the body of every planned issue still in Todo to the current template
+                                (MH-506: templates change, queued issues follow; nothing is filed)
 
 Idempotent: an issue whose title already exists (any state, label BiH-Law) is not filed
 again, and its identifier is reused for the blocking relations. Issues are filed in plan
@@ -80,6 +83,19 @@ FOOTER = ("\n\nFollow `.claude/skills/deliver-issue/SKILL.md`, `docs/method.md` 
 CROSS_CHECK = (" Proven findings stay `candidate` with `lean` set; file one \"Cross-check: BIH-…\" issue for them "
                "(`docs/method.md`, \"Cross-check\").")
 
+# MH-506 (Lexifina rollout 1): every candidate search screens for every applicable technique and records it.
+SCREENING = (" Read definitions, scope and transitional articles first, then screen the acts for every technique of "
+             "`docs/method.md` \"Applicable analysis in every candidate search\" (finite cases; thresholds, permissions, "
+             "sets, shares and exceptions, with evidence-linked schedules and `scripts/discovery/run.py --search`; dead "
+             "rules; impossible duties; definitions with `scripts/corpus/definitions.py`; gaps; temporal scope; joint "
+             "compliance) and write `documentation/screening/<issue-id-lower>.json` (`scripts/screening/check.py --new`): "
+             "each technique found, searched_no_defect, not_applicable, unsupported or deferred (with the issue that will "
+             "do it). Tool hits are reread before they become candidates; candidates go to the certify batches and the "
+             "blind cross-check.")
+# MH-345: extraction links every paragraph and list item to a norm or a review record.
+COVERAGE = (" Link every paragraph and list item to a norm or a review record (`scripts/corpus/coverage.py`, "
+            "`corpus/README.md` \"Coverage by paragraph and list item\") and report what is left unread.")
+
 
 def plan() -> list[dict]:
     """Planned issues in order: key, title, body, blocked_by (keys or Linear identifiers)."""
@@ -93,7 +109,7 @@ def plan() -> list[dict]:
         "Statute already in `corpus/`. Look for entity or district provisions that contradict a state provision on a "
         "matter both govern, and for competence conflicts. Extract the norms of the articles you compare into "
         "`norms.jsonl` first. Record competence conflicts as `candidate` with kind `competence` (they cannot be "
-        "certified). Done when every candidate is in `findings/findings.json` and the PR is merged.",
+        "certified). Done when every candidate is in `findings/findings.json` and the PR is merged." + SCREENING,
         ["MH-59"])
     add("admin-certify-1", "Certify: administrative procedure (batch 1)",
         "Phase 4, administrative procedure. Formalize and prove up to 5 `candidate` findings of the administrative "
@@ -105,14 +121,15 @@ def plan() -> list[dict]:
     add("admin-extract-bylaws", "Extract norms: administrative procedure bylaws",
         "Phase 4, administrative procedure, stage 2b. Write `norms.jsonl` for every administrative procedure bylaw "
         "ingested by MH-58, checked by `scripts/corpus/check_norms.py`, and update the Norms column in "
-        "`corpus/INDEX.md`. If MH-58 filed a follow-up for more bylaws, cover only those already in `corpus/`.",
+        "`corpus/INDEX.md`. If MH-58 filed a follow-up for more bylaws, cover only those already in `corpus/`."
+        + COVERAGE,
         ["MH-58"])
     add("admin-candidates-rest", "Find candidates: administrative procedure (RS law and bylaws)",
         "Phase 4, administrative procedure, stage 3, the parts MH-61 left out. Compare the norms of the RS Zakon o "
         "opštem upravnom postupku within the act (norms from MH-60), and each administrative procedure bylaw against "
         "the law it implements and within itself. Add every candidate to `findings/findings.json` with all fields; "
         "record nothing for differences between legal orders. If candidates remain uncertified after the existing "
-        "certify batches, file the next \"Certify: administrative procedure (batch N)\".",
+        "certify batches, file the next \"Certify: administrative procedure (batch N)\"." + SCREENING,
         ["MH-60", "admin-extract-bylaws"])
 
     for n, (slug, name, acts) in enumerate(DOMAINS):
@@ -128,15 +145,16 @@ def plan() -> list[dict]:
             "acts; file the rest as a follow-up issue.", [f"{k}-ingest-laws"])
         add(f"{k}-extract-laws", f"Extract norms: {name} laws",
             f"Phase 4, {name} sweep, stage 2. Write `norms.jsonl` for every {name} law in `corpus/`, checked by "
-            "`scripts/corpus/check_norms.py`. If one session cannot cover all, finish whole acts and file the rest.",
+            "`scripts/corpus/check_norms.py`. If one session cannot cover all, finish whole acts and file the rest."
+            + COVERAGE,
             [f"{k}-ingest-laws"])
         add(f"{k}-extract-bylaws", f"Extract norms: {name} bylaws",
-            f"Phase 4, {name} sweep, stage 2b. Write `norms.jsonl` for every {name} bylaw in `corpus/`.",
+            f"Phase 4, {name} sweep, stage 2b. Write `norms.jsonl` for every {name} bylaw in `corpus/`." + COVERAGE,
             [f"{k}-ingest-bylaws"])
         add(f"{k}-candidates", f"Find candidates: {name}",
             f"Phase 4, {name} sweep, stage 3. Compare the {name} norms: within each act, act vs its bylaws, act vs "
             "its amendments, and entity or district vs state where the state law binds them. Add every candidate to "
-            "`findings/findings.json` with all fields; record nothing for FBiH/RS divergences.",
+            "`findings/findings.json` with all fields; record nothing for FBiH/RS divergences." + SCREENING,
             [f"{k}-extract-laws", f"{k}-extract-bylaws"])
         add(f"{k}-certify-1", f"Certify: {name} (batch 1)",
             f"Phase 4, {name} sweep, stage 4. Formalize and prove up to 5 `candidate` findings of the {name} sweep, "
@@ -147,7 +165,8 @@ def plan() -> list[dict]:
                 "Phase 6 of `docs/roadmap.md`. For every act in `corpus/INDEX.md`, check the official gazette's act "
                 "lists since the version read for amendments. Re-ingest amended acts, re-extract their norms, and "
                 "re-check the findings that cite them: an amendment that resolves a finding makes it `rejected` "
-                "(\"resolved by …\"); one that creates a new conflict becomes a candidate.")
+                "(\"resolved by …\"); one that creates a new conflict becomes a candidate (with this issue's "
+                "applicable-analysis record, `docs/method.md`).")
 
     for canton in CANTONS:
         c = "c-" + canton.lower().replace(" ", "-").replace("č", "c").replace("ž", "z").replace("š", "s")
@@ -155,11 +174,11 @@ def plan() -> list[dict]:
             add(f"{c}-{slug}-ingest", f"{canton}: ingest and extract {name} laws",
                 f"Phase 5 of `docs/roadmap.md`. Ingest {acts} (current version, official source, `corpus/canton-"
                 f"<name>/`) and write their `norms.jsonl`. If the canton has no such law, close as Canceled with "
-                "that reason.")
+                "that reason." + COVERAGE)
             add(f"{c}-{slug}-candidates", f"{canton}: find candidates in {name}",
                 f"Phase 5. Compare the canton's {name} norms within each act and against the FBiH and state laws in "
                 "`corpus/` that bind the canton (ingest a missing FBiH framework law first, or file it). Add the "
-                "candidates to `findings/findings.json`.", [f"{c}-{slug}-ingest"])
+                "candidates to `findings/findings.json`." + SCREENING, [f"{c}-{slug}-ingest"])
         add(f"{c}-certify-1", f"{canton}: certify (batch 1)",
             f"Phase 5. Formalize and prove up to 5 `candidate` findings of {canton}, or reject them. If "
             f"candidates remain, file \"{canton}: certify (batch 2)\"." + CROSS_CHECK,
@@ -204,8 +223,43 @@ def existing() -> dict[str, dict]:
         after = data["pageInfo"]["endCursor"]
 
 
+def refresh(items: list[dict], dry_run: bool) -> int:
+    """Rewrite the body of each planned issue that is still in the ready state to its current template."""
+    by_title = {item["title"].strip().lower(): item for item in items}
+    changed = 0
+    after = None
+    while True:
+        data = gql("""query($team: String!, $label: String!, $state: String!, $after: String) {
+          issues(first: 100, after: $after, filter: { team: { key: { eq: $team } },
+                 labels: { some: { name: { eq: $label } } }, state: { name: { eq: $state } } }) {
+            nodes { id identifier title description } pageInfo { hasNextPage endCursor } } }""",
+                   {"team": TEAM, "label": LABEL, "state": READY, "after": after})["issues"]
+        for node in data["nodes"]:
+            item = by_title.get(node["title"].strip().lower())
+            body = (node["description"] or "").strip()
+            if item is None or body == item["body"].strip():
+                continue
+            # Only a body the template merely grew from (an older template, not edited by hand) is replaced.
+            if not item["body"].replace(FOOTER, "").startswith(body.replace(FOOTER.strip(), "").strip()):
+                print(f"Skipped {node['identifier']} {node['title']}: its body was edited by hand")
+                continue
+            changed += 1
+            print(f"{'Would refresh' if dry_run else 'Refreshed'} {node['identifier']} {node['title']}")
+            if not dry_run:
+                gql("mutation($id: String!, $input: IssueUpdateInput!) { issueUpdate(id: $id, input: $input) { success } }",
+                    {"id": node["id"], "input": {"description": item["body"]}})
+                time.sleep(0.2)
+        if not data["pageInfo"]["hasNextPage"]:
+            break
+        after = data["pageInfo"]["endCursor"]
+    print(f"{changed} planned issue(s) in {READY} {'to refresh' if dry_run else 'refreshed'}.")
+    return 0
+
+
 def main() -> int:
     items = plan()
+    if "--refresh" in sys.argv:
+        return refresh(items, "--dry-run" in sys.argv)
     if "--dry-run" in sys.argv:
         for i, item in enumerate(items, 1):
             print(f"{i:3}. {item['title']}" + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))

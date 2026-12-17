@@ -4,8 +4,11 @@ The pipeline has five stages. Each stage writes files in this repository, so eve
 conclusion can be traced back to the official text.
 
 1. **Corpus**: official texts, split into articles (`corpus/`).
-2. **Norm extraction**: each article's norms in a structured form (`corpus/<…>/norms.jsonl`).
-3. **Candidates**: pairs of norms that may conflict (`findings/findings.json`, status `candidate`).
+2. **Norm extraction**: each article's norms in a structured form (`corpus/<…>/norms.jsonl`), every paragraph
+   and list item linked to a norm or a review record (`scripts/corpus/coverage.py`).
+3. **Candidates**: pairs of norms that may conflict, and defects of single provisions
+   (`findings/findings.json`, status `candidate`), searched with every technique that applies and recorded in
+   the issue's applicable-analysis record (`documentation/screening/`, "Applicable analysis" below).
 4. **Formalization**: a Lean theorem proving the conflict between the formal versions
    (`BihLaw/Findings/<Id>.lean`, the finding stays `candidate` with `lean` set), or a rejection with its reason.
 5. **Cross-check**: a second formalization made independently, in another session that has not seen the
@@ -43,6 +46,71 @@ These are **not** conflicts:
 
 `competence` findings (a body regulating outside its constitutional competence) cannot be
 proved in this framework. Record them as `candidate` with kind `competence`, never `certified`.
+
+## Applicable analysis in every candidate search
+
+Since MH-506 (Lexifina rollout 1) the techniques the Lexifina pilots built (MH-343 to MH-355, MH-357, MH-363,
+MH-369, MH-374, MH-383, MH-387, MH-394) are part of every candidate search, not research tracks. A session that
+searches for candidates (a domain or canton "Find candidates" stage, a candidate follow-up, a discovery run, a
+retrospective sweep) screens its acts for each technique below and writes one **applicable-analysis record**,
+`documentation/screening/<issue-id-lower>.json`; `python3 scripts/screening/check.py --new MH-123 <act dir> …`
+prints the skeleton with the acts' fingerprints and coverage. This applies to issues already in the queue whatever
+their body says.
+
+| Technique | Look for | Tool (supported) | Finding kind |
+|---|---|---|---|
+| `semantic` | the ordinary pairwise reading of "What counts as a conflict": same addressee and action, compatible conditions, definitions, scope and transitional articles first | reading | `duty_conflict`, `permission_conflict`, `competence`, `inverted_rule` |
+| `finite_case` | yes/no features and small categories that sort cases (who, which body, which kind) | `BihLaw/Search.lean`, discovery `features` | conflicts (`gap`, `dead_rule` after reading) |
+| `threshold_grid` | amounts, dates, counts and percentages against constant thresholds; **permissions**, **sets** of conducts, **shares** of a measure, exceptions written elsewhere | `scripts/discovery/run.py` schedules, `BihLaw/Threshold.lean` | conflicts (`gap`, `dead_rule` after reading) |
+| `dead_rule` | conditions joined so they can never hold together ('i' against 'ili', a cross-reference to a paragraph that cannot apply) | reading, `BihLaw/Defects.lean` | `dead_rule` |
+| `impossible_duty` | a duty some situation in its scope cannot meet (a document issued only later, a time limit already past) | reading, `BihLaw/Defects.lean` | `impossible_duty` |
+| `definition_defect` | definitions of one term in one scope that no meaning satisfies or that several do | `scripts/corpus/definitions.py`, then reading | `definition_defect` |
+| `gap` | a situation of the act's **express** domain no norm gives an outcome for | reading, `checkGaps` on a schedule's domain | `gap` (candidate only) |
+| `temporal_scope` | norms that may not govern at the same time: a replaced act, a later date of application, a transitional clause | `BihLaw/Temporal.lean`, generated validity modules | conflicts, or rejections by `not_genuine_of_endsBefore` |
+| `joint_compliance` | several duties on parts of one whole (quotas, shares, composition rules) that can be met in pairs but not all together | `BihLaw/Collective.lean`, `BihLaw/Patterns/Shares.lean` (experimental) | none: report as `docs/collective.md` says |
+
+Each technique gets one or more entries, each with its `provisions` and a `note`, in one of five states:
+
+- `found`: searched, and the search produced candidates: `findings` (added in this issue, `found_in` = the issue)
+  or `related` (already recorded; a duplicate is not added again).
+- `searched_no_defect`: searched, nothing found. For `finite_case`, `threshold_grid` and `joint_compliance` the
+  search is the tool's, on an **evidence-linked representation**: `evidence` cites the schedule
+  (`scripts/discovery/schedules/<id>.json`, every field checked against `corpus/` by `run.py`) or the Lean module
+  the answers are theorems of, and `command` the run (`run.py --search`, not `--check`). For `definition_defect`
+  `command` lists the `definitions.py` run and the note says how its questions were answered. The other techniques
+  are searched by reading; the note says what was read.
+- `not_applicable`: the acts hold no material of that shape (no amounts, no definitions, one version with one set
+  of dates); say why.
+- `unsupported`: the material is there but no tool here takes it (a computed value, a measure against a measure,
+  an open term, shares of two measures, a predicate with no proof shape). Not searched, so it is never reported as
+  "no defect"; formalize it by hand when it matters, or leave it recorded.
+- `deferred`: not done in this issue; `issue` names the issue that will do it (file one if none covers it).
+
+Partial coverage is written as several entries of one technique (the schedules searched; the provisions
+`unsupported`; the rest `deferred`). Rules:
+
+- The ordinary reading is never replaced: `semantic` is searched (or deferred), whatever the tools found. Tools
+  only add searches; a technique without a tool is still screened by reading. Most legal text cannot be put on a
+  grid or a finite type, and a record never claims it can: an entry covers the provisions it names and no more.
+- A tool's raw hit is a lead, not a finding: reread the articles, then add it to `findings.json` as `candidate`
+  (with all fields) or drop it with a reason in the note. Candidates go through the usual certify batch and the
+  blind cross-check ("Cross-check"); kinds without a proof predicate (`gap`, `inverted_rule`, `competence`, a joint
+  conflict) stay candidates and cannot be certified (`scripts/check_findings.py`).
+- Mechanical errors (wrong references, `findings/lint.json`, "Mechanical errors") are not findings and are never
+  listed in a record; a lint run belongs to the ingest stage.
+- Extraction comes first: each act of the record has `norms.jsonl`, and the record carries its subdivision
+  coverage (`coverage.py`); unread or ambiguous units need a `coverage_note` saying what was not searched.
+- `python3 scripts/screening/check.py` (CI) checks every record: every technique present with a known state,
+  provisions, notes, issues for deferrals, evidence that exists, tool artifacts for tool searches, findings that
+  exist with a kind the technique can produce, no lint ids, and coverage numbers that match while the acts'
+  fingerprint is current (a changed act makes the record **stale**, a warning). Every finding found on or after
+  2026-12-19 must be listed under `findings` in the record of its `found_in` issue. The check **never searches**:
+  a green check, like `run.py --check`, says the record and the stored answers are consistent, not that a fresh
+  search was run. The search is the session's work.
+- `documentation/screening/README.md` describes the record and the replay that shows the path end to end
+  (`mh-506.json`, the state Zakon o javnim nabavkama); `scripts/screening/fixtures/` holds the fictional fixture
+  and the negative controls (`scripts/screening/test_screening.py`). The per-act coverage ledger of later rollout
+  issues builds on these records.
 
 ## Formalizing a candidate
 
