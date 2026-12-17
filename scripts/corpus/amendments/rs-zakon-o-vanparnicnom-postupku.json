@@ -1,0 +1,709 @@
+[
+ {
+  "op": "replace",
+  "by": "91/16 čl. 1",
+  "article": "čl. 31",
+  "old": "zemljišno-knjižnu kancelariju mjesno nadležnog suda .",
+  "new": "organ nadležan za vođenje evidencije o stvarnim pravima."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 1",
+  "article": "čl. 42",
+  "old": "zemljišno-knjižnoj kancelariji mjesno nadležnog suda",
+  "new": "organu nadležnom za vođenje evidencije o stvarnim pravima",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 1",
+  "article": "čl. 132",
+  "paragraph": 2,
+  "old": "zemljišno-knjižnoj kancelariji mjesno nadležnog suda",
+  "new": "organu nadležnom za vođenje evidencije o stvarnim pravima",
+  "inflected": true
+ },
+ {
+  "op": "absent",
+  "by": "91/16 čl. 1",
+  "pattern": "(?i)kancelarij",
+  "allow": []
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73",
+  "article": {
+   "article": "čl. 73a",
+   "paragraphs": [
+    "Prijedlog za utvrđivanje vremena i mjesta rođenja sudu može podnijeti:\na) lice koje nije upisano u matičnu knjigu rođenih, a vrijeme i mjesto svog rođenja ne može da dokaže na način predviđen propisima kojima se uređuje vođenje matičnih knjiga,\nb) organ starateljstva i\nv) svako lice koje za to ima neposredni pravni interes."
+   ],
+   "section": "3a. Utvrđivanje vremena i mjesta rođenja"
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73a",
+  "article": {
+   "article": "čl. 73b",
+   "paragraphs": [
+    "Za postupak utvrđivanja vremena i mjesta rođenja, mjesno je nadležan svaki stvarno nadležan sud."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73b",
+  "article": {
+   "article": "čl. 73v",
+   "paragraphs": [
+    "(1) Prijedlog za utvrđivanje vremena i mjesta rođenja sadrži sljedeće podatke o licu čije se rođenje dokazuje:\na) ime i prezime,\nb) pol,\nv) vrijeme i mjesto njegovog rođenja, ako je poznato i\ng) druge činjenice koje mogu olakšati sudu da utvrdi vrijeme i mjesto rođenja.",
+    "(2) Ako je prijedlog iz stava 1. ovog člana za utvrđivanje vremena i mjesta rođenja podnijelo lice iz člana 73a. tačka v) ovog zakona, prijedlog sadrži činjenice iz kojih proizlazi da predlagač ima pravni interes da pokrene postupak za utvrđivanje vremena i mjesta rođenja.",
+    "(3) Uz prijedlog iz stava 1. ovog člana dostavljaju se i dokazi kojima se činjenice iz st. 1. i 2. ovog člana mogu utvrditi ili učiniti vjerovatnim."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73v",
+  "article": {
+   "article": "čl. 73g",
+   "paragraphs": [
+    "(1) Prije zakazivanja ročišta, sud pribavlja izvještaj ministarstva nadležnog za unutrašnje poslove i matičara na čijem području je boravilo lice čije se rođenje dokazuje, o tome da li u njihovim evidencijama postoje podaci o vremenu i mjestu rođenja tog lica.",
+    "(2) Sud može zatražiti izvještaj i potrebna obavještenja i od drugih organa i ustanova koje vode evidencije o fizičkim licima.",
+    "(3) Rok za dostavljanje izvještaja iz st. 1. i 2. ne može biti duži od 30 dana od dana prijema zahtjeva suda.",
+    "(4) Ako izvještaj iz stava 1. ovog člana sudu ne bude dostavljen u ostavljenom roku, smatra se da o licu čije se rođenje dokazuje nema podataka u evidencijama organa od kojih je zatraženo da izvrše provjeru.",
+    "(5) Ako ima nagovještaja da je lice čije se rođenje dokazuje imalo boravište u stranoj državi, sud donosi rješenje o prekidu postupka dok ne pribavi potrebna obavještenja od nadležnih organa strane države u skladu s pravilima o međunarodnoj pravnoj pomoći."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73g",
+  "article": {
+   "article": "čl. 73d",
+   "paragraphs": [
+    "(1) Na ročište za utvrđivanje vremena i mjesta rođenja nekog lica, sud poziva predlagača i lice čije se rođenje dokazuje i izvodi potrebne dokaze.",
+    "(2) Da bi utvrdio vrijeme i mjesto rođenja licu čije se rođenje dokazuje sud mora da sasluša najmanje dva punoljetna svjedoka čiji identitet utvrđuje uvidom u javnu ispravu s fotografijom.",
+    "(3) Sud može odrediti da ljekar odgovarajuće specijalnosti pregleda lice čije se rođenje dokazuje i dâ nalaz i mišljenje o njegovim godinama života."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73d",
+  "article": {
+   "article": "čl. 73đ",
+   "paragraphs": [
+    "Rješenje kojim se utvrđuje vrijeme i mjesto rođenja sadrži sljedeće podatke o licu čije rođenje se dokazuje:\na) ime i prezime,\nb) pol,\nv) dan, mjesec, godinu i čas rođenja,\ng) mjesto rođenja i\nd) podatke o njegovim roditeljima, ako su poznati."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73đ",
+  "article": {
+   "article": "čl. 73e",
+   "paragraphs": [
+    "Ako sud na osnovu izvedenih dokaza ne može sa sigurnošću da utvrdi kada je rođeno lice čije se rođenje dokazuje, smatra se da je ono rođeno 1. januara u 00.01 časova one godine za koju se na osnovu izvedenih dokaza može uzeti da je vjerovatno godina njegovog rođenja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73e",
+  "article": {
+   "article": "čl. 73ž",
+   "paragraphs": [
+    "Ako sud na osnovu izvedenih dokaza ne može sa sigurnošću da utvrdi gde je rođeno lice čije se rođenje dokazuje, kao mjesto rođenja smatra se sjedište grada, odnosno opštine za koju se na osnovu izvedenih dokaza može uzeti da je vjerovatno mjesto rođenja, a ako se mjesto rođenja ne može utvrditi na takav način, smatra se da je lice čije se rođenje dokazuje rođeno u mjestu gde je nađeno, odnosno gdje je imalo boravište u vrijeme podnošenja prijedloga za utvrđivanje vremena i mjesta rođenja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73ž",
+  "article": {
+   "article": "čl. 73z",
+   "paragraphs": [
+    "(1) Rješenje o vremenu i mjestu rođenja sud je dužan da donese u roku od 90 dana od dana podnošenja prijedloga.",
+    "(2) Protiv rješenja iz stava 1. ovog člana može se izjaviti žalba drugostepenom sudu u roku od osam dana od dana prijema rješenja.",
+    "(3) Prvostepeni sud žalbu sa spisima bez odgađanja dostavlja drugostepenom sudu, koji je dužan da donese odluku u roku od 30 dana od dana prijema žalbe."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73z",
+  "article": {
+   "article": "čl. 73i",
+   "paragraphs": [
+    "Troškove postupka za utvrđivanje vremena i mjesta rođenja snosi predlagač."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73i",
+  "article": {
+   "article": "čl. 73j",
+   "paragraphs": [
+    "Pravnosnažno rješenje o vremenu i mjestu rođenja prvostepeni sud dostavlja nadležnom matičaru u roku od osam dana od dana pravosnažnosti rješenja, radi upisa činjenice rođenja u matičnu knjigu rođenih."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 2",
+  "after": "čl. 73j",
+  "article": {
+   "article": "čl. 73k",
+   "paragraphs": [
+    "(1) Ako se naknadno utvrdi da je lice čije se rođenje dokazuje već upisano u matičnu knjigu rođenih, sud koji je donio rješenje o vremenu i mjestu rođenja, po službenoj dužnosti sprovodi postupak stavljanja van snage tog rješenja.",
+    "(2) Pravosnažno rješenje o stavljanju van snage rješenja o vremenu i mjestu rođenja prvostepeni sud u roku od osam dana od dana pravosnažnosti rješenja dostavlja nadležnom matičaru."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 3",
+  "article": "čl. 94",
+  "paragraph": 2,
+  "old": ", a pojedine radnje može preduzimati stručni saradnik",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 3",
+  "article": "čl. 94",
+  "paragraph": 3,
+  "expect": "(3) Sud može povjeriti notaru",
+  "text": "(3) Sud povjerava notaru sprovođenje ostavinskog postupka, u skladu sa odredbama ovog zakona, u roku od osam dana od dana prijema smrtovnice iz člana 102. ovog zakona, osim u slučaju kada neki od nasljednika zahtijeva sprovođenje postupka isključivo pred sudom."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 4",
+  "article": "čl. 123",
+  "paragraph": 3,
+  "old": "dati izjavu da li",
+  "new": "dati izjavu usmeno na ročištu kod suda ili kod notara, u skladu sa Zakonom o notarima da li"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 5",
+  "article": "čl. 126",
+  "paragraph": 2,
+  "expect": "(2) Po zamolnici suda",
+  "text": "(2) Po zamolnici suda ili notara koji sprovodi ostavinski postupak, nasljedničku izjavu uzima stvarno nadležan sud ili notar prema mjestu prebivališta ili boravišta nasljednika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/16 čl. 5",
+  "article": "čl. 126",
+  "after": 2,
+  "text": "(3) Nasljedničku izjavu, nasljednik može dati kod mjesno nadležnog suda ili kog bilo drugog stvarno nadležnog suda, kod notara ili pred konzularnim predstavnikom ili diplomatskim predstavništvom Bosne i Hercegovine koje vrši konzularne poslove."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "91/16 čl. 5",
+  "article": "čl. 126",
+  "paragraph": 5,
+  "expect": "(4) Izjavu o odricanju od nasljeđa"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 5",
+  "article": "čl. 126",
+  "paragraph": 4,
+  "old": "(3) U izjavi",
+  "new": "(4) U izjavi",
+  "renumber": {
+   "clause": "Dosadašnji stav 3. postaje stav 4.",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "91/16 čl. 6",
+  "article": "čl. 145",
+  "expect": "(1) Sud može povjeriti vođenje",
+  "paragraphs": [
+   "(1) Sud rješenjem sprovođenje ostavinskog postupka povjerava notarima koji imaju službeno sjedište na području tog suda.",
+   "(2) U rješenju iz stava 1. ovog člana sud označava službeno sjedište i ime notara, kao i poslovne brojeve ostavinskih predmeta koji mu se povjeravaju.",
+   "(3) Notar je dužan da prihvati povjereno sprovođenje ostavinskog postupka, u skladu sa članom 94. stav 3. ovog zakona.",
+   "(4) U pozivu na ročište, notar će upoznati nasljednike da mogu podnijeti zahtjev za sprovođenje postupka isključivo pred sudom i to najkasnije na prvom ročištu."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 7",
+  "article": "čl. 146",
+  "paragraph": 2,
+  "expect": "(2) Sud će iz opravdanih razloga",
+  "text": "(2) Sud rješenjem oduzima notaru spis predmeta i sprovođenje ostavinskog postupka povjerava drugom notaru, u skladu sa odredbom člana 155. stav 2. ovog zakona, u slučajevima:\na) nemogućnosti notara da zbog bolesti ili nekog drugog razloga obavi povjereni posao,\nb) očitog zanemarivanja zakonskih obaveza od notara ili\nv) drugih razloga koji su važni prema ocjeni suda."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 7",
+  "article": "čl. 146",
+  "paragraph": 3,
+  "expect": "(3) Razlozi iz stava 2.",
+  "text": "(3) U slučaju iz stava 2. ovog člana sud sam sprovodi ostavinski postupak ako na području tog suda službeno sjedište nema više notara."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 7",
+  "article": "čl. 146",
+  "paragraph": 4,
+  "expect": "(4) U slučaju prigovora",
+  "text": "(4) O slučajevima iz st. 2. i 3. ovog člana sud obavještava Notarsku komoru Republike Srpske."
+ },
+ {
+  "op": "replace_article",
+  "by": "91/16 čl. 8",
+  "article": "čl. 148",
+  "expect": "(1) Na notara kao povjerenika suda",
+  "paragraphs": [
+   "(1) Na notara kao povjerenika suda shodno se primjenjuju pravila postupka, pravila o izuzeću, dostavi pismena, pribavljanju podataka i dokumentacije, postupka pružanja pravne pomoći, kao i ostala pravila koja važe za sud u vršenju tih poslova.",
+   "(2) O izuzeću notara odlučuje sud koji mu je povjerio sprovođenje ostavinskog postupka.",
+   "(3) U slučaju izuzeća notara, sud postupa na način propisan u članu 146. stav 2. ovog zakona."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "91/16 čl. 9",
+  "after": "čl. 151",
+  "article": {
+   "article": "čl. 151a",
+   "paragraphs": [
+    "(1) Notar je dužan da ostavinski spis dostavi na dalje postupanje sudu koji mu je povjerio sprovođenje ostavinskog postupka, u slučajevima:\na) pravosnažno okončanog ostavinskog postupka,\nb) uloženog prigovora i\nv) ako su među učesnicima sporne činjenice od kojih zavisi neko njihovo pravo.",
+    "(2) U slučajevima iz stava 1. ovog člana notar je dužan da sačini i zadrži prepis spisa."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "91/16 čl. 10",
+  "article": "čl. 153",
+  "expect": "(1) Notar je dužan provesti",
+  "paragraphs": [
+   "(1) Notar je dužan da sprovede ostavinski postupak u roku koji odredi sud a koji ne može biti duži od 90 dana od dana prijema spisa predmeta.",
+   "(2) Ako notar ne sprovede ostavinski postupak u roku iz stava 1. ovog člana, dužan je da dostavi sudu i Notarskoj komori obavještenje o razlozima zbog kojih nije dovršio postupak.",
+   "(3) U slučaju iz stava 2. ovog člana sud može notaru rješenjem odrediti naknadni rok za sprovođenje postupka ili rješenjem oduzeti notaru predmet i sprovođenje postupka povjeriti drugom notaru, u skladu sa odredbom člana 155. stav 2. ovog zakona, odnosno postupak sam sprovesti ako na području tog suda službeno sjedište nema više notara."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "91/16 čl. 11",
+  "article": "čl. 155",
+  "expect": "Kad na području suda",
+  "paragraphs": [
+   "(1) Sud će ostavinske predmete, u kojima nije preduzeo nijednu procesnu radnju do dana stupanja na snagu ovog zakona, povjeriti na sprovođenje notarima, u skladu sa odredbama člana 94. stav 3. ovog zakona, u roku od 30 dana od dana stupanja na snagu ovog zakona.",
+   "(2) Kada na području suda službeno sjedište ima više notara, predmeti im se dostavljaju u rad ravnomjerno prema rednom broju notara koji utvrđuje Notarska komora Republike Srpske.",
+   "(3) U slučaju prestanka rada ili promjene službenog sjedišta, notar kojem je sud povjerio sprovođenje ostavinskih postupaka, dužan je da povjerene ostavinske predmete vrati sudu koji mu je povjerio te predmete.",
+   "(4) Ako notar nije u mogućnosti da postupi na način propisan u stavu 3. ovog člana, predmete koje je sud povjerio notaru će zapisnički popisati i sudu predati tročlana komisija koju čine predstavnici Ministarstva pravde, Notarske komore Republike Srpske i osnovnog suda koji je povjerio notaru predmete.",
+   "(5) Rješenje o imenovanju komisije iz stava 3. ovog člana donosi ministar pravde.",
+   "(6) Na području osnovnih sudova gdje nisu imenovani notari, ostavinske postupke sprovode nadležni sudovi."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 12",
+  "article": "čl. 156",
+  "paragraph": 1,
+  "old": "Nagrada i naknada",
+  "new": "(1) Nagrada i naknada"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/16 čl. 12",
+  "article": "čl. 156",
+  "after": 1,
+  "text": "(2) Nagrada iz stava 1. ovog člana ne može biti veća od iznosa sudske takse koja bi se naplatila u ostavinskom postupku u skladu sa propisom kojim se uređuju sudske takse."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "91/16 čl. 13",
+  "article": "čl. 196",
+  "paragraph": 1,
+  "expect": "(1) Pri sastavljanju sudskog testamenta",
+  "text": "(1) Svjedoci pri sačinjavanju pisanog testamenta pred svjedocima, sudskog testamenta i testamenta sačinjenog kod notara ne mogu biti, niti testament mogu sačiniti po kazivanju zavještaoca u svojstvu sudije ili notara:\na) potomci zavještaoca,\nb) usvojenici zavještaoca i njihovi potomci,\nv) preci zavještaoca i njegovi usvojioci,\ng) srodnici zavještaoca u pobočnoj liniji do četvrtog stepena zaključno i\nd) supružnici lica iz t. a), b), v) i g) ovog stava i supružnik zavještaoca."
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 14",
+  "article": "čl. 207",
+  "paragraph": 3,
+  "old": "pohranjenim i",
+  "new": "pohranjenim, opozvanim i"
+ },
+ {
+  "op": "replace",
+  "by": "91/16 čl. 14",
+  "article": "čl. 207",
+  "paragraph": 3,
+  "old": "proglašenim notarskim testamentima",
+  "new": "proglašenim testamentima"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/16 čl. 14",
+  "article": "čl. 207",
+  "after": 3,
+  "text": "(4) U upisnik testamenata podatke o testamentima iz stava 3. ovog člana dostavljaju:\na) sudovi,\nb) notari,\nv) advokati i\ng) druga lica koja su sačinila testament."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "91/16 čl. 14",
+  "article": "čl. 207",
+  "after": 4,
+  "text": "(5) Prije smrti zavještaoca podaci iz upisnika testamenata mogu se dati na raspolaganje samo zavještaocu ili licu koje on za to posebno ovlasti."
+ },
+ {
+  "op": "replace",
+  "by": "16/23 čl. 1",
+  "article": "čl. 151a",
+  "paragraph": 1,
+  "old": "(1) Notar je dužan",
+  "new": "Notar je dužan"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "16/23 čl. 1",
+  "article": "čl. 151a",
+  "paragraph": 2,
+  "expect": "(2) U slučajevima iz stava 1."
+ },
+ {
+  "op": "replace_article",
+  "by": "16/23 čl. 2",
+  "article": "čl. 154",
+  "expect": "Ako su među učesnicima",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 1",
+  "article": "čl. 32",
+  "old": "vođenja postupka.",
+  "new": "vođenja postupka, kao i organ starateljstva koji, po potrebi, može ovom licu postaviti privremenog staratelja, čija dužnost traje do postavljanja stalnog staratelja ili do pravosnažnosti rješenja kojim sud utvrđuje da nema mjesta oduzimanju odnosno ograničenju poslovne sposobnosti, u skladu sa Porodičnim zakonom."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "Kad prestanu",
+  "new": "(1) Kad prestanu"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/24 čl. 2",
+  "article": "čl. 39",
+  "after": 1,
+  "text": "(2) Pravosnažnošću rješenja o vraćanju poslovne sposobnosti prestaje starateljstvo nad licem kojem je ta sposobnost bila oduzeta odnosno ograničena."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 3",
+  "article": "čl. 42",
+  "old": "o stvarnim pravima.",
+  "new": "o stvarnim pravima, te nadležnom organu starateljstva."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 4",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "old": "maloljetnog lica.",
+  "new": "maloljetnog lica, a iz opravdanih razloga i na zahtjev štićenika i staratelja, odnosno na zahtjev usvojenika i usvojioca za vrijeme trajanja nepotpunog usvojenja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/24 čl. 5",
+  "article": "čl. 89",
+  "after": 4,
+  "text": "(5) U rješenju o oduzimanju roditeljskog prava sud može odrediti da se dijete smjesti i povjeri na zaštitu i vaspitanje drugom licu ili odgovarajućoj ustanovi, ako je to potrebno radi zaštite najboljeg interesa djeteta, u skladu sa Porodičnim zakonom."
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 6",
+  "after": "čl. 89",
+  "article": {
+   "article": "čl. 89a",
+   "paragraphs": [
+    "Pravosnažno rješenje o oduzimanju ili vraćanju roditeljskog prava dostaviće se nadležnom matičaru i, pod uslovom da dijete ima stvarna prava na nekretninama, organu kod kojeg se vode evidencije o tim pravima."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90",
+  "article": {
+   "article": "čl. 90a",
+   "paragraphs": [
+    "U slučaju zanemarivanja i zlostavljanja djeteta od roditelja, sud može donijeti rješenje o oduzimanju djeteta i povjeravanju tog djeteta drugom roditelju, trećem licu ili odgovarajućoj ustanovi, pod uslovom da ne postoji sudska odluka o povjeravanju djeteta, u skladu sa Porodičnim zakonom."
+   ],
+   "section": "3a. Oduzimanje djeteta"
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90a",
+  "article": {
+   "article": "čl. 90b",
+   "paragraphs": [
+    "Ukoliko postoji neposredna opasnost za život i zdravlje djeteta, koji se mogu zaštiti samo izdvajanjem djeteta iz okruženja u kome živi, sud će na prijedlog organa starateljstva donijeti rješenje o izdvajanju djeteta iz porodice i zbrinjavanju djeteta, kod drugog lica, u hraniteljsku porodicu, ustanovu socijalne zaštite ili drugu ustanovu."
+   ],
+   "section": "3b. Izdvajanje djeteta iz porodice"
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90b",
+  "article": {
+   "article": "čl. 90v",
+   "paragraphs": [
+    "(1) Prije donošenja rješenja iz člana 90b. ovog zakona sud će održati ročište na kome će saslušati roditelje djeteta i predstavnika nadležnog organa starateljstva.",
+    "(2) Ukoliko ocijeni da zbog potpune ili djelimične nesposobnosti za rasuđivanje jedan ili oba roditelja nisu u mogućnosti da se staraju o svojim pravima i obavezama, sud će zatražiti od organa starateljstva da im postavi staratelja koji će štititi njihove interese.",
+    "(3) Prilikom donošenja rješenja iz stava 1. ovog člana, sud će, u zavisnosti od njegovog uzrasta i zrelosti, djetetu omogućiti da izrazi svoje mišljenje o tome gdje želi da bude smješteno, kao i o svim drugim činjenicama bitnim za odluku."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90v",
+  "article": {
+   "article": "čl. 90g",
+   "paragraphs": [
+    "U postupku donošenja rješenja izdvajanja djeteta shodno se primjenjuju odredbe ovog zakona kojima se reguliše oduzimanje roditeljskog prava."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90g",
+  "article": {
+   "article": "čl. 90d",
+   "paragraphs": [
+    "U rješenju kojim usvaja prijedlog za izdvajanje djeteta iz porodice, sud će ovlastiti organ starateljstva da izabere lice, hraniteljsku porodicu, ustanovu socijalne zaštite ili drugu odgovarajuću ustanovu u koju će dijete biti smješteno."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90d",
+  "article": {
+   "article": "čl. 90đ",
+   "paragraphs": [
+    "(1) Na prijedlog organa starateljstva sud će odlučiti da se dijete vrati u porodicu, ukoliko su prestali razlozi zbog kojih je bilo izdvojeno iz porodice.",
+    "(2) Prijedlog za stavljanje van snage rješenja o izdvajanju djeteta iz porodice, pored organa starateljstva, mogu staviti roditelji i usvojioci djeteta."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90đ",
+  "article": {
+   "article": "čl. 90e",
+   "paragraphs": [
+    "Dijete, srodnici i druga lica sa kojima dijete vezuje posebna bliskost mogu podnijeti prijedlog da sud u vanparničnom postupku odluči o održavanju ličnih odnosa sa djetetom."
+   ],
+   "section": "3v. Uređenje održavanja ličnih odnosa sa srodnicima i drugim licima"
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90e",
+  "article": {
+   "article": "čl. 90ž",
+   "paragraphs": [
+    "U cilju utvrđenja da li je održavanje ličnih odnosa sa licima iz člana 90e. ovog zakona u najboljem interesu djeteta, sud će prije donošenja rješenja zakazati ročište na kome će saslušati predlagače, roditelje djeteta i predstavnika nadležnog organa starateljstva."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90ž",
+  "article": {
+   "article": "čl. 90z",
+   "paragraphs": [
+    "(1) Sud će rješenjem odrediti način održavanja ličnih odnosa između djeteta i lica iz člana 90e. ovog zakona.",
+    "(2) Ukoliko utvrdi da održavanje ličnih odnosa sa licima iz člana 90e. ovog zakona nije u najboljem interesu djeteta, sud će rješenjem odbiti prijedlog."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90z",
+  "article": {
+   "article": "čl. 90i",
+   "paragraphs": [
+    "U cilju zaštite imovinskih interesa djeteta, a na prijedlog organa starateljstva, sud može rješenjem odrediti mjere obezbjeđenja na imovini roditelja djeteta i odlučiti da u odnosu na upravljanje imovinom djeteta roditelji imaju položaj staratelja."
+   ],
+   "section": "3g. Zaštita imovinskih prava djeteta"
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90i",
+  "article": {
+   "article": "čl. 90j",
+   "paragraphs": [
+    "(1) Po prijedlogu iz člana 90i. ovog zakona, sud će održati ročište na koje će pozvati predlagača i roditelje djeteta, te ih saslušati na okolnosti cjelishodnosti određivanja mjere obezbjeđenja na imovini roditelja djeteta, odnosno određivanja načina upravljanja imovinom djeteta.",
+    "(2) Ukoliko sud ocijeni da bi roditelji mogli sa imovinom iz stava 1. ovog člana raspolagati na način koji nije u interesu djeteta, odrediće mjeru obezbjeđenja shodnom primjenom odredaba Zakona o parničnom postupku koje propisuju sudske mjere obezbjeđenja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 7",
+  "after": "čl. 90j",
+  "article": {
+   "article": "čl. 90k",
+   "paragraphs": [
+    "Na prijedlog roditelja, uz prethodno pribavljeno mišljenje organa starateljstva, sud može donijeti rješenje kojim se određena mjera obezbjeđenja na pokretnim stvarima ili nepokretnostima stavlja van snage."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "27/24 čl. 8",
+  "article": "čl. 114",
+  "paragraph": 3,
+  "expect": "(3) Zapisnik potpisuje sudija",
+  "text": "(3) Zapisnik potpisuje sudija ili notar, zapisničar i svjedoci. Na proglašeni testament sud ili notar će staviti potvrdu o njegovom proglašenju, sa naznačenjem datuma proglašenja, kao i broj i datum ostalih pronađenih testamenata."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/24 čl. 9",
+  "article": "čl. 115",
+  "after": 3,
+  "text": "(4) Ako se postupak vodi pred notarom, a učesnik tvrdi da postoji usmeni testament, notar je dužan da ostavinski spis dostavi na dalje postupanje sudu koji mu je povjerio sprovođenje ostavinskog postupka."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 10",
+  "article": "čl. 119",
+  "old": "sud će",
+  "new": "sud ili notar će"
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 11",
+  "article": "čl. 120",
+  "old": "sud će",
+  "new": "sud ili notar će"
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 12",
+  "article": "čl. 121",
+  "paragraph": 1,
+  "old": "sud će",
+  "new": "sud ili notar će"
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 12",
+  "article": "čl. 121",
+  "paragraph": 2,
+  "old": "Kad sud odluči",
+  "new": "Kad sud ili notar odluči"
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 12",
+  "article": "čl. 121",
+  "paragraph": 3,
+  "old": "je sud odlučio",
+  "new": "je sud ili notar odlučio"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/24 čl. 13",
+  "article": "čl. 122",
+  "after": 1,
+  "text": "(2) Kada se po zakonu može tražiti izdvajanje zaostavštine od imovine nasljednika notar je dužan da ostavinski spis dostavi na dalje postupanje sudu koji mu je povjerio sprovođenje ostavinskog postupka."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 14",
+  "article": "čl. 132",
+  "paragraph": 2,
+  "old": "o stvarnim pravima.",
+  "new": "o stvarnim pravima i Poreskoj upravi Republike Srpske."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/24 čl. 15",
+  "article": "čl. 145",
+  "after": 4,
+  "text": "(5) Lica koja nisu došla na ročište iz stava 4. ovog člana, a uredno su pozvana, smatraće se da su saglasna da se postupak sprovede pred notarom kao povjerenikom suda."
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 16",
+  "article": "čl. 151a",
+  "old": "b) uloženog prigovora i\n",
+  "new": "b) uloženog prigovora,\n"
+ },
+ {
+  "op": "replace",
+  "by": "27/24 čl. 16",
+  "article": "čl. 151a",
+  "old": "neko njihovo pravo.",
+  "new": "neko njihovo pravo,\ng) u slučaju iz člana 124. ovog zakona."
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 17",
+  "after": "čl. 185",
+  "article": {
+   "article": "čl. 185a",
+   "section": "6a. Sudska odluka kao zamjena za saglasnost bračnog supružnika",
+   "paragraphs": [
+    "Ako jedan bračni supružnik bez opravdanog razloga odbije drugom supružniku da dâ saglasnost za otuđenje ili opterećenje zajedničke imovine koja predstavlja njihov porodični dom ili odbije da dâ saglasnost za otkaz ugovora o zakupu stana, bračni supružnik kome je uskraćena ta saglasnost može sudu podnijeti prijedlog za donošenje rješenja koje će zamijeniti saglasnost drugog bračnog supružnika, u skladu sa Porodičnim zakonom."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "27/24 čl. 17",
+  "after": "čl. 185a",
+  "article": {
+   "article": "čl. 185b",
+   "paragraphs": [
+    "U postupku donošenja rješenja iz člana 185a. ovog zakona sud će prvenstveno voditi računa o imovinskim prilikama i stambenim potrebama oba supružnika, kao i potrebama djece koja sa njima stanuju i drugim okolnostima slučaja."
+   ]
+  }
+ }
+]
