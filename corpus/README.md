@@ -834,6 +834,23 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   paragraphs are printed '1.', items '1.1.' and '(A)' have no `tač.` form (one norm per item on the paragraph, the item named in
   `action`), items 'a)' and '(a)' do. Provisions 65/13 changed carry a condition saying how. Further value keys:
   `times_per_year_min`, `reports_per_month_min`, `consecutive_renewals_max`, `period_months_max`, `count_law_graduates_min`.
+- The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these addressees where they fit: `administrative body (organ
+  uprave)`, `federal administrative body (federalni organ uprave)`, `cantonal administrative body (kantonalni organ uprave)`,
+  `municipal administrative body (općinski organ uprave / općinska služba za upravu)`, `city administrative body (gradski organ
+  uprave / gradska služba za upravu)`, `administrative organisation (upravna organizacija)` with its level, `federal ministry`,
+  `federal minister`, `cantonal ministry`, `cantonal minister`, `head of administrative body (rukovodilac organa uprave)`,
+  `director (direktor)` of an administration or administrative organisation, `government (Vlada Federacije)`, `cantonal
+  government (vlada kantona)`, `municipal mayor (općinski načelnik)`, `city mayor (gradonačelnik)`, `municipal council (općinsko
+  vijeće)`, `city council (gradsko vijeće)`, `Parliament of the Federation`, `cantonal legislature (zakonodavno tijelo kantona)`,
+  `legal person with public powers (pravno lice sa javnim ovlaštenjima)`, `civil servant (državni službenik)`, `managing civil
+  servant (rukovodeći državni službenik)`, `employee (namještenik)`, `inspector (inspektor)`, `federal inspection`, `cantonal
+  inspection`, `federal administrative inspector (federalni upravni inspektor)`, `cantonal administrative inspector`, `ministry
+  (Federalno ministarstvo pravde)`, `ministry (Federalno ministarstvo finansija)`, `ombudsman (ombudsmen)`, `citizen (građanin)`,
+  `canton`, `municipality`, `city`. A passive provision that names no actor ('osnivaju se … zakonom') names the body that acts
+  under it. Paragraphs are not numbered but cited by position, so `st. P` is the P-th paragraph. Words only a body can judge
+  ('ne izvršavaju … ili ih pogrešno, ili nepravilno izvršavaju', 'ako bi odlaganje … moglo izazvati teže štetne posljedice',
+  čl. 85) are quoted in `conditions` with the body that decides them. Further value keys: `inhabitants_min`,
+  `reports_per_year_min`.
 - The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) uses these addressees: `Parliament of
   the FBiH`, `Government of the FBiH`, `ministry (Federal Ministry of Spatial Planning; Ministarstvo)`, `federal minister`,
   `cantonal ministry of spatial planning`, `canton`, `cantonal legislature (zakonodavno tijelo kantona)`, `cantonal assembly`,

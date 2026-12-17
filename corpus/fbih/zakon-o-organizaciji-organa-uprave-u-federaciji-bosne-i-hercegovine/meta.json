@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 35/05",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26hrv.pdf"
+  ],
+  "fetched_at": "2026-12-17T06:10:02Z",
+  "consolidated": false,
+  "articles": 156,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 35/05; in force on the eighth day after publication (čl. 156). On its entry into force the Zakon o upravi u Federaciji Bosne i Hercegovine, Službene novine Federacije BiH 28/97 and 26/02, stopped applying (čl. 155). It governs the organisation and working of the administrative bodies of the Federation, the cantons, cities and municipalities: their tasks, establishment, management, acts, relations among themselves (federal–cantonal relations in čl. 83 to 86) and with the executive and legislative authorities, ombudsmen and legal persons, their funds, inspection and administrative inspection (čl. 1).",
+    "Text: the Government of FBiH's old register of laws, which links the law only as a PDF (fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf, Bosnian; scripts/corpus/fbih_administration.py), its copy of the law as published, not a gazette page; the Croatian PDF (26hrv.pdf) was not used. Not consolidated: no amending act found (corpus/SOURCES.md, MH-513).",
+    "The act lists of Službene novine FBiH 2005–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match 'ORGANIZACIJI ORGANA UPRAVE' --match 'ORGANIZACIJI UPRAVE' --match 'ORGANA UPRAVE U FEDERACIJI' --match 'ZAKON O UPRAVI', read 2026-12-17, MH-513) list the law (35/05, 20. 6. 2005) and two rulebooks of the Federal Ministry of Justice on the inspector's identity card (Pravilnik o obliku i sadržaju iskaznice inspektora organa uprave u FBiH, 73/06 and 15/08), not ingested; no amending act. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The Government's old register (2005–2018, fbih_register.py list) and its newer yearly registers (2019–2022, 2024; the 2023, 2025 and 2026 pages did not load) list no amending act.",
+    "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th paragraph.",
+    "Kept as published: čl. 34 st. 2 'u općini i gradu - općinama sa najmanje 50.000 stanovnika'; čl. 62 st. 3 ends with two full stops ('organizacija..'); čl. 76 st. 1 cites 'stava 1. člana 74.' for the evidence civil servants must obtain ex officio, which čl. 77 st. 1 states (čl. 74 st. 1 does not); čl. 93 st. 3 cites the bodies 'iz tač. od 2. do 4. stav 1. ovog člana', whose list is in st. 2 (st. 1 has no items); čl. 116 and čl. 133 st. 3 end without a full stop; čl. 134 st. 1 'iz stava 2. član 133.'.",
+    "Lines the PDF breaks inside a sentence or a title joined with a space (12×): 'ovine (u daljnjem tekstu:' + 'Federacija) koja obuhvata'; 'ja su predviđena u Ustavu' + 'Federacije Bosne i Herceg'; 'osu na vršenje pitanja iz' + 'javnih ovlaštenja shodno '; 'e nalazi u nadležnosti te' + 'organizacije.'; 'ostali državni službenici' + 'visoke školske spreme, a '; 'ni, odnosno općinski, ili' + 'gradski organ uprave.'; 'd organa iz tač. od 2. do' + '4. stav 1. ovog člana, im'; 'oje podaci da su negirali' + 'ljudsko dostojanstvo, pra'; 'a koja su zakonom Bosne i' + 'Hercegovine data u nadlež'; 'e tri godine radnog staža' + 'nakon završene visoke ško'; 'u organa uprave i upravne' + 'organizacije, a u gradu i'; 'ana uprave i kantonalnih,' + 'općinskih i gradskih orga'."
+  ],
+  "published": {
+    "issue": "35/05",
+    "date": "2005-06-20",
+    "source": "act list of Službene novine FBiH 35/05 on sluzbenilist.ba (gazette_toc.py, MH-513)"
+  }
+}
