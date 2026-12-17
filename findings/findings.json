@@ -22009,5 +22009,212 @@
     "rejected_reason": "No collision. Urgent measures followed by immediate notice (USK čl. 89) honour 81/14 čl. 38 st. 2, which itself speaks of the measures the cantonal ministry took; nothing in the USK law lets its police keep a federal case, and the general words of čl. 8 tač. b are bounded by 'u skladu sa zakonom' and by čl. 89.",
     "found_in": "MH-500",
     "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0407",
+    "title": "Project coordinator appointed by 'правно лице из члана 110. став 7.' (RS Zakon o uređenju prostora i građenju čl. 111 st. 5): since 84/19 čl. 110 st. 7 names no legal person (it gives a natural person the status of associate designer), so st. 5 applies to nothing",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 111 st. 5",
+        "quote": "Ако у изради техничке документације учествује више правних лица, правно лице из члана 110. став 7. овог закона је дужно да именује координатора пројекта."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 110 st. 7",
+        "quote": "Лице које има одговарајућу стручну спрему са високим образовањем … стиче својство пројектанта сарадника."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+        "article": "čl. 110 st. 8",
+        "quote": "Уколико правно лице које врши израду техничке документације нема лиценцу за сваку фазу пројекта, може на основу уговора ангажовати друга правна лица која имају лиценцу за фазе пројекта које нису обухваћене његовом лиценцом."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 179 st. 1",
+        "quote": "не закључи уговор у складу са чланом 108. ст. 2. и 3. овог закона или уговор из члана 110. став 7. овог закона"
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "правно лице из члана 110. став 7. овог закона",
+      "why_unsatisfiable": "čl. 110 st. 7 as renumbered by 84/19 čl. 15 is the rule that a person with higher education, one year of experience and the professional examination 'стиче својство пројектанта сарадника': it names no legal person, so no legal person is one 'из члана 110. став 7.'; the legal person that engages other legal persons by contract for the phases its licence does not cover is in st. 8"
+    },
+    "explanation": "Candidate only, not formalized (MH-520). čl. 111 st. 5 obliges, where several legal persons take part in making the technical documentation, 'правно лице из члана 110. став 7.' to appoint a project coordinator (and čl. 111 st. 6 extends the main designer's responsibility of st. 4 to that coordinator). In 40/13, čl. 110 st. 7 was the rule that a legal person without a licence for every phase may engage other licensed legal persons by contract, so the reference named the lead legal person. 84/19 čl. 15 inserted a new st. 5 into čl. 110 and stated 'Досадашњи ст. 5, 6. и 7. постају ст. 6, 7. и 8.' (read in the Assembly's adopted Cyrillic text of 84/19, the source meta.json names); it did not change čl. 111 st. 5. Since 18 October 2019 (84/19 in force on the eighth day after publication on 10 October 2019) st. 7 is the former st. 6, which names no legal person: it gives a natural person the status of associate designer ('пројектант сарадник'). Read as written, the condition of čl. 111 st. 5 holds in no case and the duty to appoint a coordinator governs nothing; read as the evident intent ('из члана 110. став 8.'), the rule lives. The same shift leaves the second offence of čl. 179 st. 1 item е) ('уговор из члана 110. став 7.') without a contract to refer to; that item is not recorded apart, as its first alternative (the contract of čl. 108 st. 2 and 3) still applies. Same shape as BIH-0145 (a reference left unchanged when an amendment renumbered its target). Lint does not catch it: st. 7 exists. Doubt: a reader may take the reference as a plain misprint for st. 8 and apply it so; the finding records what the text says, as BIH-0145 does. Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). ",
+    "found_in": "MH-520",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0408",
+    "title": "Membership of the Chamber of Engineers: non-citizens 'из става 3.' admitted only on reciprocity, and the membership of a person 'из става 3.' ends with the licence (RS Zakon o uređenju prostora i građenju čl. 172 st. 6–7), but st. 3 ('Чланство у Комори је добровољно') names no persons",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 172 st. 7",
+        "quote": "Уколико се лицу из става 3. овог члана одузме лиценца, престаје му чланство у Комори."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 172 st. 3",
+        "quote": "Чланство у Комори је добровољно."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 172 st. 4",
+        "quote": "Чланови Коморе могу бити инжењери архитектонске, грађевинске, машинске, електротехничке, саобраћајне, технолошке струке и других техничких струка које учествују у уређењу простора и грађењу, као и дипломирани просторни планери којима је издата лиценца у складу са одредбама овог закона, ако су држављани Републике."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 172 st. 6",
+        "quote": "Лица из става 3. овог члана која немају држављанство Републике могу постати чланови Коморе само на основу реципроцитета."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "лицу из става 3. овог члана",
+      "why_unsatisfiable": "čl. 172 st. 3 says only that membership in the Chamber is voluntary and names no person or class of persons, so no person is one 'из става 3.'; the persons who may be members (engineers and planners with a licence, citizens of the Republic) are listed in st. 4"
+    },
+    "explanation": "Candidate only, not formalized (MH-520). čl. 172 st. 7 ends the membership in the Chamber of Engineers of a person 'из става 3.' whose licence is revoked, and st. 6 admits persons 'из става 3.' without citizenship of the Republic only on reciprocity. St. 3 reads in full 'Чланство у Комори је добровољно.' and names no person; the members are listed in st. 4 (licensed engineers and planners who are citizens) and st. 5 (engineers without a licence, under the statute). Read as written, the condition of st. 7 (and of st. 6) holds for no one, so neither paragraph governs any case; read as 'из става 4.', both live. The slip is in 40/13 itself: 106/15 čl. 18 corrected the same reference in čl. 174 st. 2 ('став 3.' to 'став 4.', the professions of čl. 172 st. 4) but left čl. 172 st. 6 and 7 as they were. Recorded on st. 7 (the end of membership); st. 6 (the reciprocity rule) has the same condition and stands or falls with it. Doubt: 'лица из става 3.' could be read loosely as the persons whose membership st. 3 speaks of, i.e. members; then st. 7 has cases (a member who loses the licence), while st. 6 becomes circular ('members without citizenship may become members'). The certify session must choose and state the reading, as BIH-0145 did. Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). ",
+    "found_in": "MH-520",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0409",
+    "title": "Local self-government units to align their decisions on spatial arrangement and building land 'у року од три мјесеца од дана ступања на снагу овог закона' (RS Zakon o uređenju prostora i građenju čl. 191a, inserted by 106/15): read in the act, the period ended on 24 August 2013, before the duty existed (31 December 2015)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_uredjenju_prostora_i_gradjenju_ci.zip",
+        "article": "čl. 191a",
+        "quote": "Јединице локалне самоуправе дужне су да у року од три мјесеца од дана ступања на снагу овог закона ускладе своје одлуке о уређењу простора и грађевинском земљишту са одредбама овог закона."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 199",
+        "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a local self-government unit whose decision on spatial arrangement and building land (čl. 69 st. 1) is not in line with the act as amended by 106/15 when čl. 191a enters into force on 31 December 2015",
+      "why_impossible": "read as a provision of the act it was inserted into, 'ступања на снагу овог закона' is the act's entry into force under čl. 199, the eighth day after its publication in 40/13 on 16 May 2013, i.e. 24 May 2013; the three months ended on 24 August 2013, more than two years before 106/15 inserted the duty (published 23 December 2015, in force 31 December 2015), so no conduct after the duty arises meets its time limit, and alignment with the provisions 106/15 introduced could not have been made before they existed"
+    },
+    "explanation": "Candidate only, not formalized (MH-520). 106/15 čl. 19 inserted čl. 191a into the transitional provisions of the act (chapter IX), worded as the act's own text: local self-government units must align their decisions on spatial arrangement and building land with 'одредбама овог закона' within three months 'од дана ступања на снагу овог закона'. Inside the act, 'овај закон' is the Zakon o uređenju prostora i građenju, whose entry into force čl. 199 fixes (eighth day after publication; 40/13 appeared on 16 May 2013 by the gazette's act list, meta.json), so the period ran from 24 May to 24 August 2013. The duty itself exists only from 31 December 2015 (106/15, published 23 December 2015, in force on the eighth day). On that reading the duty is born with its time limit already past, the 'time limit already past' shape of docs/method.md; for a unit whose decision was not aligned on 31 December 2015 no conduct complies. The alternative reading counts from the entry into force of 106/15 (three months, to 31 March 2016), evidently what the legislature meant; it needs 'овог закона' to name the amending law although the words stand in the amended act (106/15 has no final provision of its own on the period; its last article only fixes its entry into force). The finding rests on the first reading and says so; if the certify session holds the second, it is to be rejected with that reading. The same shape recurs where 84/19 inserted items and a paragraph into čl. 194 (BIH-0410). Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). ",
+    "found_in": "MH-520",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0410",
+    "title": "Government to adopt the regulation on the electronic permit procedure (čl. 5в) 'у року од шест мјесеци од дана ступања на снагу овог закона' (RS Zakon o uređenju prostora i građenju čl. 194 st. 1 item а), inserted by 84/19 into a lead-in of 40/13): the six months ended on 24 November 2013, six years before čl. 5в existed",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+        "article": "čl. 194 st. 1",
+        "quote": "Влада ће у року од шест мјесеци од дана ступања на снагу овог закона донијети: а) пропис из члана 5в. овог закона,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+        "article": "čl. 5v st. 1",
+        "quote": "Влада Републике Српске доноси уредбу о електронском поступку размјене и обраде докумената и података приликом издавања локацијских услова, грађевинске и употребне дозволе."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+        "article": "čl. 199",
+        "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+        "article": "čl. 194 st. 5",
+        "quote": "Министар ће у року од шест мјесеци од дана ступања на снагу овог закона донијети: … в) правилник из члана 91. став 8. овог закона,"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о уређењу простора и грађењу",
+        "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+        "article": "čl. 194 st. 8",
+        "quote": "Фонд ће у року од шест мјесеци од дана ступања на снагу овог закона донијети правилник из члана 90а. став 4. овог закона."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Government of Republika Srpska on 18 October 2019, when 84/19 (inserting čl. 5в and item а) of čl. 194 st. 1) enters into force, with no regulation under čl. 5в adopted",
+      "why_impossible": "the lead-in of čl. 194 st. 1 is the text of 40/13, whose other items (б) to г), formerly а) to в)) have run since that act's entry into force on 24 May 2013 (čl. 199); read so, the six months for item а) ended on 24 November 2013, while the legal basis of the regulation, čl. 5в, was inserted only by 84/19 (in force 18 October 2019), so no regulation 'из члана 5в.' could be adopted within the period"
+    },
+    "explanation": "Candidate only, not formalized (MH-520). 84/19 čl. 29 added a new item а) ('пропис из члана 5в. овог закона') to the list in čl. 194 st. 1 and relettered the existing items; it did not touch the lead-in, which since 40/13 reads 'Влада ће у року од шест мјесеци од дана ступања на снагу овог закона донијети:'. For the items of 40/13 the six months ran from the act's entry into force (čl. 199; 40/13 published 16 May 2013, in force 24 May 2013) to 24 November 2013. One lead-in cannot run from two dates without a word saying so, so read as printed, item а) is due by 24 November 2013. Its legal basis, čl. 5в (the Government 'доноси уредбу' on the electronic procedure), was inserted by 84/19 čl. 1 and is in force from 18 October 2019 (84/19 published 10 October 2019; its čl. 30, read in the Assembly's adopted text, only fixes its entry into force on the eighth day and has no transitional provision of its own). No regulation under čl. 5в could exist before čl. 5в, so the duty is born with its time limit six years past. The same holds for čl. 194 st. 5 item в) (84/19 čl. 29 added it under the 40/13 lead-in 'Министар ће у року од шест мјесеци од дана ступања на снагу овог закона донијети:'; the rulebook of čl. 91 st. 8, also inserted by 84/19 čl. 12) and, on the reading of BIH-0409, for the new čl. 194 st. 8 (the Fund's rulebook of čl. 90а st. 4, inserted by 84/19 čl. 11), whose own sentence names the period; they are listed as norms 4 and 5 and stand or fall with item а). Doubt: the evident intent is six months from 84/19's entry into force (18 April 2020); the finding rests on the reading that the inserted text speaks as the act it was put into. Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). ",
+    "found_in": "MH-520",
+    "found_at": "2026-12-17"
   }
 ]

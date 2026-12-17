@@ -1,0 +1,197 @@
+{
+ "issue": "MH-520",
+ "kind": "sweep",
+ "title": "Find candidates: RS Zakon o uređenju prostora i građenju (40/13 … 84/19) within the act and against the Zakon o legalizaciji bespravno izgrađenih objekata (62/18, 93/22)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-uredjenju-prostora-i-gradjenju",
+   "fingerprint": "b62d10920dbfa32d5b2c4a69ab3b5b69e9755a53c7fbcb1d9806ce82dad5e79b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata",
+   "fingerprint": "b0b78f12b410bf4ea07d6023cabd5ee460c852504714ded0bd939a9c725b8c49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUPG čl. 1–6, 189–199 (scope, definitions čl. 2, relation to the ZUP čl. 6, transitional and final)",
+     "ZUPG čl. 124 st. 3, 171, 178 st. 1 item з), 185, 188 item з) against ZL čl. 3 st. 2, 13 st. 6, 15–17",
+     "ZL čl. 18 and 4 against ZUPG chapter V as deleted by 84/19 čl. 21 (84/19 read in full: čl. 30 is its only final article)",
+     "ZUPG čl. 128 st. 3 against ZL čl. 6 st. 2, 8 st. 2, 12 st. 1",
+     "ZUPG inside the act: čl. 5б st. 5, 26 items а) 4 and б) 5, 35, 38, 47 st. 2, 50 st. 2, 51 st. 2, 61 st. 3, 63 st. 8, 73 st. 4, 75, 78 st. 7, 87 st. 3, 90а, 92, 94, 109 st. 3–5, 125, 126, 128 st. 2, 183, 184, 188 item в), 189 st. 3",
+     "ZL čl. 1–19 (all)"
+    ],
+    "note": "Pairwise reading of every lead the issue names and of the three lead lists of the MH-502/MH-503 extraction (each result in the leads file, 'Weighed in MH-520'), scope, definition and transitional articles first, and of the 84/19 and 106/15 adopted texts for their own final articles. No conflict pair survives: the connection ban and the removal powers are settled for the ZL (lex specialis and posterior both point to it, ZL čl. 4); ZL čl. 18 after 84/19 has an outcome either way (reference to the rules that governed the request; else the ZL itself), so no gap; čl. 109 st. 4–5 against čl. 125 st. 4 is settled by the special rule; the other leads are readings or wording with no collision. The four candidates this issue adds are defects of single provisions and are listed under dead_rule and impossible_duty.",
+    "evidence": [
+     "documentation/leads/mh-483-agricultural-land.md"
+    ],
+    "whole_act": false
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act: pairs and provisions not among the MH-502/MH-503 leads (čl. 7–58, 64–72, 79–108, 113–123, 127, 129–150, 169–188 read only as named in the entries above)"
+    ],
+    "issue": "MH-509",
+    "note": "No systematic pairwise comparison of every ZUPG norm was made beyond the leads, which the MH-502/MH-503 sessions wrote while reading every article. Left to the retrospective sweep; not searched here."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZUPG čl. 124 st. 3, 185 against ZL čl. 3 st. 2, 13 st. 6 (structure with or without a pending request or a temporary-keeping decision)",
+     "ZUPG čl. 128 st. 3 against ZL čl. 6 st. 2, 8 st. 2 (individual house, complex structure)"
+    ],
+    "note": "Yes/no features sort these cases, but each pair joins two acts and a discovery schedule takes one act and version; BihLaw/Search.lean would need a hand-built situation type over both. Read instead (semantic). Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG čl. 60 st. 1–2 (Ministry or local authority issues location conditions, by kind of structure)",
+     "ZUPG čl. 110, 112, 116 (licences by the body that issues the permit; houses up to 400 m² and 200 m²; entrepreneurs)",
+     "ZUPG čl. 125 st. 1 (works without a permit) against čl. 124, 128",
+     "ZL čl. 8, 9, 13 (structures deemed legal, excluded from legalisation, temporarily kept)"
+    ],
+    "issue": "MH-508",
+    "note": "Category-shaped provisions with no schedule yet; the bulk triage of supported searches takes them. Not searched here."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZUPG čl. 128 st. 3 ('мања од 400 m²') against ZL čl. 6 st. 2, 8 st. 2, 12 st. 1 ('мања од 400 m2')",
+     "ZL čl. 16 st. 2, 17 (building begun after 18 July 2018) against ZUPG čl. 171 st. 1"
+    ],
+    "note": "Cross-act numeric pairs; a schedule takes one act. Read instead: the same threshold and endpoint on both sides; the 2018 date is the ZL's own entry into force (published 10 July 2018, eighth day). Not searched by a tool."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act: 400 m² written 'до' (čl. 59 st. 7, 63 st. 4, 110 st. 3), 'мања од' (čl. 101 st. 1, 114, 128 st. 3) and 'веће од' (čl. 97, 101); 200 m² (čl. 113 st. 4, 116 st. 2, 6); 1500 m² and five storeys (čl. 116 st. 5); čl. 60 st. 2 thresholds (kW, kV, ha, m³, persons, m); čl. 75 st. 2 (ten years); čl. 125 st. 1 items г), љ)–н); fines čl. 176–188а",
+     "ZL within the act: čl. 10 st. 1 (two storeys, 10 %), čl. 11 (20 %, 2 %), čl. 12 st. 2 (100 %), čl. 13 st. 4 (35 %)"
+    ],
+    "issue": "MH-508",
+    "note": "No schedule for these acts yet. Noted while reading, not a tool result: the 400 m² endpoints differ ('до' against 'мања од') but fix different outcomes (who may prepare a document, whether location conditions are needed), so a house of exactly 400 m² falls under rules that do not compete. Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUPG čl. 111 st. 5, 179 st. 1 item е) (references to čl. 110 st. 7 after 84/19 čl. 15)",
+     "ZUPG čl. 172 st. 6–7 (references to st. 3)",
+     "every reference into the ZUPG articles whose paragraphs or items 106/15 or 84/19 inserted, deleted or renumbered (čl. 49, 78, 91, 110, 112, 125, 129, 171, 177, 194) and the lead references čl. 61 st. 3, 63 st. 8, 78 st. 7, 183, 184, 188 item в)"
+    ],
+    "findings": [
+     "BIH-0407",
+     "BIH-0408"
+    ],
+    "command": [
+     "python3 scripts/lint/amendment.py rs/zakon-o-uredjenju-prostora-i-gradjenju (stops: edit 117, 84/19 čl. 27, a replace_paragraph that cannot be undone; the references were then followed by hand against the edit list scripts/corpus/amendments/rs-zakon-o-uredjenju-prostora-i-gradjenju.json)"
+    ],
+    "note": "Read for conditions that cannot hold. Two found: čl. 111 st. 5 names 'правно лице из члана 110. став 7.' where st. 7 (since 84/19) names no legal person (BIH-0407; čl. 179 st. 1 item е) has the same reference but keeps its first alternative); čl. 172 st. 6–7 name 'лица из става 3.' where st. 3 names no persons (BIH-0408). The other references checked resolve to provisions with content (leads file)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act: pairs and provisions not among the MH-502/MH-503 leads (čl. 7–58, 64–72, 79–108, 113–123, 127, 129–150, 169–188 read only as named in the entries above)"
+    ],
+    "issue": "MH-509",
+    "note": "Conditions joined so they can never hold together were not searched across the rest of the act. Not searched here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUPG čl. 191a, 194 st. 1 item а), st. 5 item в), st. 8 (periods 'од дана ступања на снагу овог закона' in text inserted by 106/15 and 84/19)",
+     "every time limit of the ZUPG ('у року од', 'најкасније', 'најдуже'): čl. 5а, 5б, 24, 40–43, 46–48, 50, 56, 59, 63–66, 69, 78, 80, 87, 94, 97, 101, 109, 110, 114, 121, 126, 128, 131, 134, 136, 139, 140, 142–145, 147, 149, 189, 191, 191a, 193, 194",
+     "ZUPG čl. 109 st. 4–5 against čl. 125–126",
+     "ZL čl. 5 st. 1, 8, 11 st. 3, 13, 16 st. 2"
+    ],
+    "findings": [
+     "BIH-0409",
+     "BIH-0410"
+    ],
+    "note": "Two found, both on the literal reading of 'овај закон' in text an amending law inserted (the act enters into force on 24 May 2013, čl. 199): čl. 191a (106/15, in force 31 December 2015; period ended 24 August 2013) and čl. 194 st. 1 item а) under a 40/13 lead-in (84/19, in force 18 October 2019; period ended 24 November 2013, before čl. 5в existed), with st. 5 item в) and st. 8 alike. The doubt (the amending law's entry into force was meant) is written in each finding. The other time limits can be met; čl. 109 st. 5 for permit-free works is settled by čl. 125 st. 4 and not provably impossible (leads file)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act: pairs and provisions not among the MH-502/MH-503 leads (čl. 7–58, 64–72, 79–108, 113–123, 127, 129–150, 169–188 read only as named in the entries above)"
+    ],
+    "issue": "MH-509",
+    "note": "Duties not tied to a time limit (documents issued only later and the like) were not searched across the rest of the act. Not searched here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUPG čl. 2, 4 st. 2, 16 st. 2, 17 st. 2, 71 st. 5–6, 77 st. 1, 90 st. 5, 115 st. 2, 140 st. 2",
+     "ZL čl. 2"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju corpus/rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata"
+    ],
+    "whole_act": true,
+    "note": "82 definitions, 3 circles, no pair of one term in one scope. The circles are harmless: 'зграда' is a kind of 'објекат' and 'објекат' lists buildings among its kinds (genus and species, one meaning); 'насељено мјесто' mentions its own area ('подручјем које припада том насељеном мјесту'), not its definition; 'пројектовање'/'исколчавање објекта' is a parse of the list under tač. с)/т) (staking out is a building work that transfers the designed shape, no circle in the text). ZL čl. 2 defines 'легализација' and 'бесправни објекат' 'у смислу овог закона' and takes 'сложени објекат' by reference to the ZUPG: other scopes, not compared."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 1 (domain: 'услови и начин легализације бесправно изграђених објеката … започетих или изграђених до ступања на снагу овог закона'), čl. 4, 18, with 84/19 čl. 21 and 30",
+     "ZUPG čl. 1 (domain: 'припрема, израда и доношење докумената просторног уређења'), čl. 26 item а) 4, 38, 51 st. 2"
+    ],
+    "note": "Read for cases of an express domain with no outcome: legalisation procedures pending under the deleted ZUPG chapter V have one (ZL čl. 18 refers to the rules that governed the request; otherwise the ZL governs, and its čl. 18 already lets it apply where more favourable); parcellation plans along roads are adopted on the National Assembly's decision (čl. 51 st. 2). None found."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUPG within the act: pairs and provisions not among the MH-502/MH-503 leads (čl. 7–58, 64–72, 79–108, 113–123, 127, 129–150, 169–188 read only as named in the entries above)"
+    ],
+    "issue": "MH-509",
+    "note": "Not searched across the rest of the act."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZL čl. 18 (requests filed by 31 December 2016) against 84/19 čl. 21 (in force 18 October 2019)",
+     "ZUPG čl. 124 st. 3 (40/13) and čl. 185 (as amended by 84/19) against ZL čl. 3 st. 2, 13 st. 6 (62/18, in force 18 July 2018)",
+     "ZL čl. 16 st. 2 and 17 (18 July 2018, the ZL's entry into force)",
+     "ZUPG čl. 189 st. 3, 191a, 194 (amending text dated from 'ступања на снагу овог закона')",
+     "ZUPG čl. 196 (procedures begun before 40/13)"
+    ],
+    "note": "Read the dates of provisions that may not govern together. ZL čl. 18 pending procedures after 84/19 have an outcome (gap entry); the connection ban and the ZL permissions govern together from 2018 and are settled for the ZL (the 2019 change of čl. 185 removed a reference to a deleted article and does not make the ban later than the ZL: the ban is čl. 124 st. 3 of 40/13); the ZL dates its own cut-off by its entry into force. The amending-text periods are recorded as impossible duties (BIH-0409, BIH-0410), not as conflicts. Neither act has a validity block in meta.json, so no generated validity module was used."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No several duties on parts of one whole: the technical-inspection commission (ZUPG čl. 142 st. 2–5: at least three members, with exclusions) and the Chamber's bodies (čl. 174) have one rule each, with no shares or quotas to sum; ZL čl. 11–13 fees are percentages of one base, each one rule."
+   }
+  ]
+ }
+}
