@@ -3438,9 +3438,7 @@
      "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
     },
     "definition_defect": {
-     "owner": "MH-549",
-     "status": "partial",
-     "why": "deferred to it by a record (ledger entry)"
+     "status": "searched"
     },
     "finite_case": {
      "owner": null,
@@ -12397,9 +12395,9 @@
      "status": "not_applicable"
     },
     "dead_rule": {
-     "owner": "MH-549",
+     "owner": null,
      "status": "partial",
-     "why": "deferred to it by a record (ledger entry)"
+     "why": "dispositioned by MH-532: searched on the lead lists of scripts/bulk/reading_leads.py over all 128 acts (domain clauses against parts and headings; transitional and final provisions and dates; time limits from an entry into force, checked against the edit lists; exclusive 'i'; references into moved paragraphs), as the issue asked ('use scripts to cut the reading … and read those provisions'); provisions outside the leads are not read one by one, and the ledger keeps them pending (the rest of the act) so a later domain stage can read them"
     },
     "definition_defect": {
      "status": "searched"
@@ -14186,9 +14184,9 @@
  ],
  "snapshot_commit": "2946c1249352141a2edf7623b22986f5208a2acb",
  "totals": {
-  "clean": 443,
+  "clean": 444,
   "closed_not_clean": 106,
-  "open_dispositioned": 1847,
-  "open_owned": 194
+  "open_dispositioned": 1848,
+  "open_owned": 192
  }
 }

@@ -52,9 +52,9 @@ Counts of (act, technique) pairs among the extracted acts of the snapshot, by th
 | semantic | 70 | 0 | 2 | 157 | 0 |
 | finite_case | 0 | 0 | 0 | 229 | 0 |
 | threshold_grid | 1 | 0 | 0 | 228 | 0 |
-| dead_rule | 0 | 0 | 3 | 226 | 0 |
+| dead_rule | 0 | 0 | 2 | 227 | 0 |
 | impossible_duty | 0 | 0 | 2 | 227 | 0 |
-| definition_defect | 228 | 0 | 1 | 0 | 0 |
+| definition_defect | 229 | 0 | 0 | 0 | 0 |
 | gap | 0 | 0 | 2 | 227 | 0 |
 | temporal_scope | 0 | 0 | 2 | 227 | 0 |
 | joint_compliance | 2 | 4 | 0 | 223 | 0 |
@@ -85,7 +85,7 @@ Linted acts with defects only after the amendment: 0. Mechanical errors are neve
 
 ## Existing findings rechecked
 
-530 findings screened (candidate 189, certified 137, rejected 204). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 81, joint_compliance 34, temporal_scope 256, threshold_grid 58 (`retro/findings-screen.jsonl`).
+532 findings screened (candidate 191, certified 137, rejected 204). Enhanced checks whose tool or lead touches a finding's provisions and that have not run on them: finite_case 81, joint_compliance 34, temporal_scope 256, threshold_grid 58 (`retro/findings-screen.jsonl`).
 
 Reread this far: 219.
 
@@ -336,4 +336,4 @@ Reread this far: 219.
 
 `retro/progress.json` holds, per snapshot act and technique, the ledger status and the owner of what is open. A continuation session writes its record, rebuilds the ledger and runs `retro.py build`; nothing else is kept by hand but `retro/dispositions.json`.
 
-Totals (pairs): clean 443, closed_not_clean 106, open_dispositioned 1847, open_owned 194
+Totals (pairs): clean 444, closed_not_clean 106, open_dispositioned 1848, open_owned 192
