@@ -142,6 +142,24 @@ class Operations(unittest.TestCase):
             run([{"op": "insert_article", "by": "x", "after": "čl. 1", "duplicate": True,
                   "article": {"article": "čl. 1a", "paragraphs": ["x"]}}])
 
+    def test_delete_and_renumber_articles(self):
+        base = copy.deepcopy(BASE) + [{"article": "čl. 3", "paragraphs": ["Treći."]}]
+        a, log = run([{"op": "delete_article", "by": "x", "article": "čl. 2", "expect": "Mesna"},
+                      {"op": "renumber_article", "by": "x", "article": "čl. 3", "to": "čl. 2"}], base)
+        self.assertEqual([x["article"] for x in a], ["čl. 1", "čl. 2"])
+        self.assertEqual(a[1]["paragraphs"], ["Treći."])
+        self.assertEqual(log, ["x: delete_article čl. 2", "x: renumber_article čl. 3"])
+        with self.assertRaisesRegex(amend.EditError, "exists already"):
+            run([{"op": "renumber_article", "by": "x", "article": "čl. 2", "to": "čl. 1"}])
+        with self.assertRaisesRegex(amend.EditError, "expected"):
+            run([{"op": "delete_article", "by": "x", "article": "čl. 2", "expect": "Rok"}])
+        # a renumbering is undone; a deletion is not (the text is gone)
+        b = copy.deepcopy(a)
+        amend.invert(b, [{"op": "renumber_article", "by": "x", "article": "čl. 3", "to": "čl. 2"}])
+        self.assertEqual([x["article"] for x in b], ["čl. 1", "čl. 3"])
+        with self.assertRaisesRegex(amend.EditError, "cannot be undone"):
+            amend.invert(copy.deepcopy(a), [{"op": "delete_article", "by": "x", "article": "čl. 2"}])
+
     def test_absent_and_errors_name_the_edit(self):
         with self.assertRaisesRegex(amend.EditError, r"edit 1 \(check, absent\): čl. 1 still has 'državni organi'"):
             run([{"op": "absent", "by": "check", "pattern": r"državn\w* organ\w*"}])

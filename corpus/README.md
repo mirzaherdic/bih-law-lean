@@ -607,6 +607,27 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   st. 4) say so in a condition. Empty table cells (čl. 4 st. 1 tač. a, čl. 10 st. 2), hours that do not add up (čl. 13 st.
   8 against st. 2 and 9; čl. 19 st. 3 and čl. 20 st. 5 rows without hours) and the crossed phrases of čl. 19 st. 2–3 are
   conditions of the norms concerned. Leads: `documentation/leads/mh-452-usk-secondary-standards.md`.
+- Cantonal education laws of Županija Posavska (MH-157: Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/19 –
+  prečišćeni tekst with later amending laws, and Zakon o visokom obrazovanju 1/10, 4/11; Croatian, ijekavian) use the
+  MH-144 and MH-148 addressees with the canton's bodies named: `ministry (Ministarstvo prosvjete, znanosti, kulture i
+  sporta Županije Posavske)` (the older text says "športa"), `minister`, `government (Vlada Županije Posavske)`,
+  `Assembly (Skupština Županije Posavske)`, `canton (Županija Posavska; its budget)`, `pedagogical institute (Zavod za
+  školstvo)`, `local self-government unit (municipal/city council; Općinsko/Gradsko vijeće)`, `local self-government
+  unit (municipal/city administration body for education; Općinsko/Gradsko tijelo uprave)`, `employment service (Služba
+  za upošljavanje Županije)`; school organs in their Croatian names (`school (director; ravnatelj)`, `school (school
+  board; Školski odbor)`, `school (teachers' council; Učiteljsko / Nastavničko vijeće)`, `school (class council;
+  Razredno vijeće)`), `teacher (učitelj)` in primary and `teacher (nastavnik)` in secondary schools, `teaching assistant
+  (asistent u nastavi)`, `pupils' residence (učenički dom)`; in higher education `higher education institution
+  (visokoškolska ustanova)`, `university (sveučilište)`, `college (visoka škola)` and the organs `(governing board;
+  upravni odbor)`, `(senate; senat)`, `(rector, or director of a college; rektor / ravnatelj visoke škole)`,
+  `organisational unit (ustrojbena jedinica)` with its `(council; …vijeće)` and `(dean, or director; dekan /
+  ravnatelj)`, `students' representative body (studentsko predstavničko tijelo)`, `registrar commission (povjerenstvo
+  matičara)`, `expert commission (ekspertno povjerenstvo)`. The school laws number no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, as the acts
+  cite them ("stavak 3. ovoga članka"); `scripts/corpus/zp_education.py` reads the paragraphs from the justified layout.
+  Articles printed "Članak 2.a" have the id `čl. 2a`. Provisions an amending law wrote or changed carry "as amended by"
+  / "as replaced by" / "inserted by" with its gazette number and day of entry into force; paragraphs it only renumbered
+  carry none. "Ovoga Zakona" in an article an amending law inserted is read as that amending law (a deadline counted
+  from its entry into force). Leads noticed while reading: `documentation/leads/mh-157-zp-education.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script

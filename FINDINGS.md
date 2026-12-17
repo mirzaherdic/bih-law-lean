@@ -3748,7 +3748,7 @@ Candidate only, not formalized (MH-520). 84/19 čl. 29 added a new item а) ('п
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **53** · reference to a deleted provision: **14** · repeated word: **13**
+Total: broken reference to another act: **1** · broken internal reference: **53** · reference to a deleted provision: **14** · repeated word: **14**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -3808,6 +3808,12 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00047 (probable, repeated word) čl. 71: “za za”. 'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047`
+
+### corpus/canton-posavski/zakon-o-visokom-obrazovanju
+
+repeated word: 1
+
+- LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
 
 ### corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje
 

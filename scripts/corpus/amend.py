@@ -41,6 +41,14 @@ edits before it), so write them in the order the amending article states its cha
       An amending act deletes a title ("naziv odjeljka: … briše se"): removes the field from every article from
       "article" through "through" (default: that article alone); each must carry exactly the title "expect" (MH-393,
       RS Zakon o penzijskom i invalidskom osiguranju 103/15).
+  {"op": "delete_article", "by": …, "article": "čl. 95", "expect": "Postupci započeti"}
+      An amending act deletes an article and renumbers the ones after it ("Članak 95. briše se, a dosadašnji članci
+      96., 97. i 98. postaju članci 95., 96. i 97.", Županija Posavska Zakon o osnovnom školstvu 14/22, MH-157): the
+      entry is removed, since the next article takes its number (renumber_article). An article deleted without
+      renumbering keeps its entry: use repeal. "expect" (optional) is the start of its first paragraph.
+  {"op": "renumber_article", "by": …, "article": "čl. 96", "to": "čl. 95"}
+      Gives the article the new number of a renumbering clause; titles and text stay. The new number must be free
+      (delete or renumber the article holding it first) and the order of the articles must stay as it was.
   {"op": "absent", "by": …, "pattern": "(?i)\\bdržavn\\w* organ", "allow": ["čl. 1"]}
       A check, not a change: fails if the regular expression matches anywhere outside the allowed articles.
 
@@ -189,6 +197,21 @@ def delete_title(articles: list[dict], edit: dict) -> None:
         del articles[k][edit["field"]]
 
 
+def delete_article(articles: list[dict], edit: dict) -> None:
+    i = find(articles, edit["article"])
+    if edit.get("expect") is not None:
+        paragraph_index(articles[i], {"paragraph": 1, "expect": edit["expect"]})
+    del articles[i]
+
+
+def renumber_article(articles: list[dict], edit: dict) -> None:
+    i = find(articles, edit["article"])
+    new = edit["to"]
+    if any(a["article"] == new for a in articles):
+        raise EditError(f"{new} exists already")
+    articles[i]["article"] = new
+
+
 def absent(articles: list[dict], edit: dict) -> None:
     allowed = set(edit.get("allow", []))
     for a in articles:
@@ -237,6 +260,10 @@ def apply(articles: list[dict], edits: list[dict]) -> list[str]:
                 repeal(articles, edit)
             elif op == "delete_title":
                 delete_title(articles, edit)
+            elif op == "delete_article":
+                delete_article(articles, edit)
+            elif op == "renumber_article":
+                renumber_article(articles, edit)
             elif op == "absent":
                 absent(articles, edit)
             else:
@@ -256,8 +283,8 @@ def invert(articles: list[dict], edits: list[dict]) -> list[str]:
     Only edits that record the text they replaced can be undone: "replace" whose new text is not empty (its new text
     must occur exactly `count` times where the edit ran, so it cannot be confused with older text), "insert_paragraph"
     and "insert_article" (the paragraph or article must still read as inserted), and the check "absent". Others
-    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", "repeal", "delete_title", a "replace" that
-    deletes) raise
+    ("replace_paragraph", "replace_article", "delete_paragraph", "set_title", "repeal", "delete_title", "delete_article",
+    a "replace" that deletes) raise
     EditError: the act's earlier text must then come from its gazette. Run apply on the result to check the round trip."""
     log = []
     for number in range(len(edits), 0, -1):
@@ -283,6 +310,8 @@ def invert(articles: list[dict], edits: list[dict]) -> list[str]:
                         articles[found[0] - 1]["article"] != edit["after"]:
                     raise EditError(f"{ident} does not read as inserted after {edit['after']}")
                 del articles[found[0]]
+            elif op == "renumber_article":
+                renumber_article(articles, {"article": edit["to"], "to": edit["article"]})
             elif op == "absent":
                 pass
             else:
