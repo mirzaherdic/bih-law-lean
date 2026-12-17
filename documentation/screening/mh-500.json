@@ -1,0 +1,198 @@
+{
+ "issue": "MH-500",
+ "kind": "sweep",
+ "title": "Find candidates: USK internal affairs laws vs the FBiH Zakon o unutrašnjim poslovima (81/14) and the Zakon o ministarskim, vladinim i drugim imenovanjima (34/03 with 65/13)",
+ "date": "2026-12-17",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine",
+   "fingerprint": "7d6ea6b5ebc5471a239931f3389c3dd18616658d632e6ed15089a2ba32a8762f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine",
+   "fingerprint": "8eec523fc56d0531467a6784ded704ca8c4b092f1ad8b45f51d024c2438e6d43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK ZUP čl. 1–4, 8–13, 21, 28–46, 67–72, 79–101",
+     "USK ZPS čl. 1–3, 60–61, 124–127, 137–138",
+     "FBiH ZUP 81/14 čl. 1–9, 13–14, 25–26, 31, 37–39, 65–69, 96–102",
+     "Appointments law čl. 1–20 (all)",
+     "Ustav FBiH čl. II.A.5, III.1–III.3, IV.C.10"
+    ],
+    "note": "Pairwise reading where the federal laws bind the canton (entrusted and shared tasks, conflicts of competence, offences in federal competence, appointments by cantonal bodies), scope and definition articles first (appointments law čl. 1 st. 2, čl. 2 tač. 1.5 and 1.6, čl. 9 st. 3, čl. 18; USK ZUP čl. 32 st. 5, ZPS čl. 125 st. 8). Two candidates (BIH-0399 police board union seat without competition; BIH-0400 competence over acquisition of the Federation's citizenship) and six pairs rejected as no collision (BIH-0401 to BIH-0406). Federal/cantonal model divergences (the FBiH and USK police officers' laws, the federal Independent Board) not compared, as the issue says. MH-153's findings on the same USK acts are related and were not re-proposed.",
+    "findings": [
+     "BIH-0399",
+     "BIH-0400",
+     "BIH-0401",
+     "BIH-0402",
+     "BIH-0403",
+     "BIH-0404",
+     "BIH-0405",
+     "BIH-0406"
+    ],
+    "related": [
+     "BIH-0390",
+     "BIH-0391",
+     "BIH-0392",
+     "BIH-0393",
+     "BIH-0394",
+     "BIH-0395",
+     "BIH-0396",
+     "BIH-0397",
+     "BIH-0398"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK ZPS čl. 125 st. 2 (seat kinds: competition, union nomination, director's proposal) against Appointments law čl. 1, 3, 6, 8, 9, 12",
+     "USK ZUP čl. 8, 11 against FBiH ZUP 81/14 čl. 3, 6 (task categories: federal, shared, cantonal)"
+    ],
+    "note": "The categories are there, but the comparison is between a federal and a cantonal law and the discovery schedules and BihLaw/Search.lean take one act (one legal order) at a time; the cross-order pairs were read (semantic) instead. Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "USK ZUP and USK ZPS within each act and against each other (screened by reading in MH-153, before MH-506)",
+     "FBiH ZUP 81/14 and Appointments law within each act"
+    ],
+    "issue": "MH-509",
+    "note": "No schedule exists for these acts; the within-act finite-case screen belongs to the retrospective sweep. Not searched here."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Appointments law čl. 8 st. 2 (application deadline not shorter than 14 days) against USK ZUP čl. 40 st. 2 (15 days from the last publication, director's competition)",
+     "Appointments law čl. 4 (short-term nominations, at most three months) against USK ZUP čl. 32 st. 1–4 and USK ZPS čl. 125 st. 5–7 (four-year mandates, continuation)",
+     "USK ZPS čl. 125 st. 2 (union's seven days)"
+    ],
+    "note": "Cross-order numeric pairs; a schedule takes one act and one legal order, so no grid was run. Read instead: 15 days meets a 14-day floor (and whether the appointments law governs the director's competition at all was not needed), and a continuation in office is no short-term nomination (BIH-0403)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "USK ZUP and USK ZPS within each act and against each other (screened by reading in MH-153, before MH-506)",
+     "FBiH ZUP 81/14 and Appointments law within each act",
+     "USK ZPS pay, severance and disciplinary amounts and periods",
+     "USK ZUP time limits in days (čl. 43–46, 52, 69–70)"
+    ],
+    "issue": "MH-508",
+    "note": "No schedules for these acts yet; the bulk triage of supported searches takes them. Not searched here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZUP čl. 1–4, 8–13, 21, 28–46, 67–72, 79–101",
+     "USK ZPS čl. 1–3, 60–61, 124–127, 137–138",
+     "FBiH ZUP 81/14 čl. 1–9, 13–14, 25–26, 31, 37–39, 65–69, 96–102",
+     "Appointments law čl. 1–20 (all)",
+     "Ustav FBiH čl. II.A.5, III.1–III.3, IV.C.10"
+    ],
+    "note": "Read for conditions that can never hold together: none. Two near misses, not dead rules: USK ZUP čl. 81 st. 1 lets the Federal Ministry entrust tasks 'u skladu sa' 81/14, which has no entrustment clause (it depends on another law, possibly the Zakon o organizaciji organa uprave, MH-513; its own conditions are not contradictory; BIH-0405); appointments law čl. 3 st. 2 still excepts what čl. 4 exempts, though čl. 4 since 65/13 exempts nothing (an exception that removes no case, not a rule that cannot apply)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZUP čl. 1–4, 8–13, 21, 28–46, 67–72, 79–101",
+     "USK ZPS čl. 1–3, 60–61, 124–127, 137–138",
+     "FBiH ZUP 81/14 čl. 1–9, 13–14, 25–26, 31, 37–39, 65–69, 96–102",
+     "Appointments law čl. 1–20 (all)",
+     "Ustav FBiH čl. II.A.5, III.1–III.3, IV.C.10"
+    ],
+    "note": "Read for duties some situation in their scope cannot meet (time limits against prerequisites in the appointment procedures, the federal minister's duty to inform, cantonal reporting duties of 81/14 čl. 38 st. 2 and 66 st. 2): none found. The union-seat collision is between two duties (BIH-0399), not one impossible duty."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the four acts' definitions"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine"
+    ],
+    "note": "14 definitions, two circles: C1 and C2 are 81/14 čl. 4 st. 2 and 4 defining organised crime and drug trafficking by reference to the Criminal Codes (a name repeated in its own definition, resolved by the other act: harmless). No term with two definitions in one scope; 'žalbama iz stava' in USK ZUP čl. 68 st. 2 and 81/14 čl. 78 st. 2 is a control across orders. The tool does not read the appointments law's quoted definitions (čl. 2 tač. 1.1–1.6); read by hand, each term is defined once. The two definitions of a conflict of interest (USK ZUP čl. 31 st. 2, appointments law čl. 2 tač. 1.2) are in different acts and orders: compared as norms (BIH-0402), not as a definition defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Appointments law čl. 1 st. 1 (domain: the open selection procedure for final appointments and re-appointments)",
+     "USK ZUP čl. 1",
+     "FBiH ZUP 81/14 čl. 1"
+    ],
+    "note": "Read against the express domains: no situation of a stated domain without an outcome was found. Dismissal (appointments law čl. 14, deleted by 65/13) and short-term nominations (čl. 4, a definition only) lie outside the appointments law's stated domain; the USK and federal internal affairs laws leave nothing in their domain articles without a body or rule."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZUP čl. 1–4, 8–13, 21, 28–46, 67–72, 79–101",
+     "USK ZPS čl. 1–3, 60–61, 124–127, 137–138",
+     "FBiH ZUP 81/14 čl. 1–9, 13–14, 25–26, 31, 37–39, 65–69, 96–102",
+     "Appointments law čl. 1–20 (all)",
+     "Ustav FBiH čl. II.A.5, III.1–III.3, IV.C.10"
+    ],
+    "note": "All compared provisions govern together since 16. 3. 2024 (USK ZUP 13/16 in force 2016, 8/24 from 16. 3. 2024; ZPS 27/24 consolidating 8/24; 81/14 from October 2014, which repealed 49/05 and 75/13, so the USK law's undated references are read against 81/14; the appointments law with 65/13 since 2013). The only transitional carry-over, USK ZUP čl. 98 st. 1 (members appointed under the earlier law keep their mandate), concerned mandates begun before 2016 and has run out; ZPS čl. 126 concerns the 2006 director. No candidate depends on dates."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK ZUP čl. 29 (seven members, at least one lawyer, national composition by the last census, gender)",
+     "USK ZPS čl. 125 st. 1 (two active officers, one retired officer, two citizens)",
+     "Appointments law čl. 3 tač. D (endeavour to keep the composition of peoples and citizens)"
+    ],
+    "note": "Composition rules are there, but the federal principle is an endeavour ('nastoji', 'po pravilu') with no quota, and the USK mirror of the census is a proportional rule, not floors on parts of one whole that BihLaw/Patterns/Shares.lean takes. Read: no set of these rules that cannot be met together; not a tool search."
+   }
+  ]
+ }
+}
