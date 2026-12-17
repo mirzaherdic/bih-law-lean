@@ -66,9 +66,10 @@ REQUIRED = [
 
 EVIDENCE = {"text", "gazette", "reckoned"}
 RULES = {"published_plus_8", "from_in_force"}
-# 'osmog dana od (dana) objavljivanja / objave', Latin or Cyrillic.
+# 'osmog dana od (dana) objavljivanja / objave', Latin or Cyrillic; also 'osmog dana nakon objavljivanja' (state
+# Zakon o ministarstvima 26/04, 42/04, MH-479), the same day.
 # The FBiH texts type 'lj' with the Cyrillic 'ј' in some words ('objavlјivanja'), kept as printed.
-EIGHTH_DAY = re.compile(r"osmog dana od (dana )?(objavl[jј]ivanja|objave)|осмог дана од (дана )?(објављивања|објаве)")
+EIGHTH_DAY = re.compile(r"osmog dana (od (dana )?|nakon )(objavl[jј]ivanja|objave)|осмог дана од (дана )?(објављивања|објаве)")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 WHOLE_ARTICLE = re.compile(r"^čl\. [0-9]+[a-zа-ш]?$")
 # Edits that write a whole article (amend.py): a provisions group may list the article itself.

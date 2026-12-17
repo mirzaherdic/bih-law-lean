@@ -78,6 +78,11 @@ class Fixture(unittest.TestCase):
         v["in_force"]["words"] = "a primjenjuje se od 30.06.2026. godine"
         self.assertIn("do not say 'osmog dana", " ".join(self.check(v)[0]))
 
+    def test_eighth_day_nakon(self):
+        # 'osmog dana nakon objavljivanja' (state Zakon o ministarstvima 42/04, MH-479) is the same rule.
+        self.assertTrue(validity.EIGHTH_DAY.search("Ovaj zakon stupa na snagu osmog dana nakon objavljivanja u …"))
+        self.assertFalse(validity.EIGHTH_DAY.search("Ovaj zakon stupa na snagu osmog dana nakon potpisivanja"))
+
     def test_words_must_occur(self):
         v = good_validity()
         v["applies_from"]["words"] = "a primjenjuje se od 01.07.2026. godine"
