@@ -1,0 +1,86 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Zakon o osnovnom odgoju i obrazovanju",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+  "version": "the corpus text of 19/23 with 20/24 and 5/26 applied (not an official consolidated text; čl. 167 as published in 19/23)",
+  "id": "usk-zoo-167",
+  "module": "UskZoo167",
+  "title": "USK Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 3–4: a school secretary with a IV-level qualification found in the post, by the years of experience on the day the law entered into force",
+  "situation": {
+    "name": "Incumbent",
+    "doc": "A person found in the post of school secretary with a completed IV-level qualification on the day the law entered into force (čl. 167 st. 3–4), by the whole years of work experience 'na ovim poslovima' on that day."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "godine radnog iskustva na ovim poslovima na dan stupanja na snagu ovog Zakona",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 167 st. 3",
+        "quote": "koja na dan stupanja na snagu ovog Zakona imaju najmanje 30 godina radnog iskustva na ovim poslovima"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Outcome",
+    "doc": "what the paragraph says of the incumbent secretary",
+    "values": [
+      {
+        "ctor": "ostati",
+        "label": "mogu ostati na ovim poslovima"
+      },
+      {
+        "ctor": "steci",
+        "label": "dužna su u roku od 5 godina steći propisanu stručnu spremu"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every person found in the post of school secretary with a IV-level qualification, whatever the years of experience (st. 3 and st. 4 name the same persons)",
+    "evidence": {
+      "article": "čl. 167 st. 4",
+      "quote": "Lica zatečena na poslovima sekretara škole sa završenim IV stepenom propisane stručne spreme"
+    }
+  },
+  "readings": [
+    "One measure, whole years of experience 'na ovim poslovima' on the day the law entered into force, as both paragraphs count it; 'najmanje 30 godina' (st. 3) is at least 30, 'nemaju 30 godina' (st. 4) is fewer than 30.",
+    "Two different outcomes for one incumbent is a clash (Outcomes.exact): keeping the post without the prescribed qualification (st. 3) and the duty to acquire it within five years (st. 4) answer the same question for the same persons.",
+    "St. 2 (secretaries with a VI or VII level and at least 20 years on legal or economic work need not take the professional exam) names other persons and another question; it is in `outside`."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 167 st. 3",
+      "norm": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-167-3",
+      "when": [["ge", "years", 30]],
+      "out": "ostati",
+      "evidence": "Lica zatečena na poslovima sekretara škole sa završenim IV stepenom propisane stručne spreme, koja na dan stupanja na snagu ovog Zakona imaju najmanje 30 godina radnog iskustva na ovim poslovima, mogu ostati na ovim poslovima."
+    },
+    {
+      "cite": "čl. 167 st. 4",
+      "norm": "canton-unsko-sanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-167-4",
+      "when": [["lt", "years", 30]],
+      "out": "steci",
+      "evidence": "Lica zatečena na poslovima sekretara škole sa završenim IV stepenom propisane stručne spreme, koja na dan stupanja na snagu ovog Zakona nemaju 30 godina radnog iskustva na ovim poslovima dužna su u roku od 5 godina steći propisanu stručnu spremu."
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 167 st. 2",
+      "quote": "koja na dan stupanja na snagu ovog Zakona imaju najmanje 20 godina radnog iskustva na pravnim ili ekonomskim poslovima, nisu obavezna polagati stručni ispit",
+      "status": "unsupported",
+      "why": "other persons (a VI or VII level) and another question (the professional exam), on experience of another kind: nothing in čl. 167 answers it differently"
+    },
+    {
+      "article": "čl. 167 st. 4",
+      "quote": "dužna su u roku od 5 godina steći propisanu stručnu spremu",
+      "status": "unsupported",
+      "why": "the five-year period itself: a time limit counted from the entry into force, another measure (read by the impossible_duty and temporal techniques)"
+    }
+  ],
+  "known": []
+}

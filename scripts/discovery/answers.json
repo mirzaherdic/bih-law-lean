@@ -17970,5 +17970,157 @@
         ]
       }
     }
+  },
+  "rs-zor-192": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                1
+              ],
+              "čl. 192 st. 2",
+              "čl. 178 st. 3"
+            ],
+            [
+              [
+                1
+              ],
+              "čl. 178 st. 3",
+              "čl. 192 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c192_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c178_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c192_2 c178_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c178_3 c192_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "usk-zoo-167": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c167_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                30
+              ]
+            ]
+          }
+        ],
+        "c167_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c167_3 c167_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                30
+              ]
+            ]
+          }
+        ],
+        "c167_4 c167_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

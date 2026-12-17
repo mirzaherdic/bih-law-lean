@@ -652,6 +652,108 @@
       "known": []
     },
     {
+      "id": "rs-zor-192",
+      "title": "RS Zakon o radu čl. 192 st. 2 and čl. 178 st. 3: the shortest notice of a worker who resigns, in calendar days, and whether the resignation is for the employer's breach of its obligations",
+      "module": "BihLaw.Discovery.RsZor192",
+      "rules": 2,
+      "features": [
+        {
+          "field": "breach",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 178 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 192 st. 2",
+          "status": "unsupported",
+          "why": "the employer's notice: another situation than a resignation"
+        },
+        {
+          "article": "čl. 178 st. 2",
+          "status": "unsupported",
+          "why": "a duty on delivery with the same floor of 15 days as čl. 192 st. 2 and no outcome of its own for shorter notices (the form, 'u pisanom obliku', is another conduct)"
+        },
+        {
+          "article": "čl. 178 st. 4",
+          "status": "unsupported",
+          "why": "a time limit counted from the day the worker learnt of the breach: a period from an event, another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 192 st. 2",
+                "čl. 178 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "breach": true
+                },
+                "point": [
+                  1
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "breach": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "breach": true
+                },
+                "point": [
+                  15
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0061",
+                  "status": "rejected",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0061",
+          "role": "positive control (rejected by lex specialis at the level of the norms' situations: every resignation against one for the employer's breach; the grid's verdict compares the rules' conditions, the notice included, and finds them incomparable)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "rs-zor-61",
       "title": "RS Zakon o radu čl. 61 st. 2–3: the yearly ceiling on a worker's overtime hours, and the higher maximum a collective agreement may fix",
       "module": "BihLaw.Discovery.RsZor61",
@@ -981,6 +1083,40 @@
               ]
             }
           ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-zoo-167",
+      "title": "USK Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 3–4: a school secretary with a IV-level qualification found in the post, by the years of experience on the day the law entered into force",
+      "module": "BihLaw.Discovery.UskZoo167",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 167 st. 2",
+          "status": "unsupported",
+          "why": "other persons (a VI or VII level) and another question (the professional exam), on experience of another kind: nothing in čl. 167 answers it differently"
+        },
+        {
+          "article": "čl. 167 st. 4",
+          "status": "unsupported",
+          "why": "the five-year period itself: a time limit counted from the entry into force, another measure (read by the impossible_duty and temporal techniques)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
           "unreachable": [],
           "collisions": []
         }

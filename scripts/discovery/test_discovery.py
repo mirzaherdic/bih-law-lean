@@ -339,6 +339,13 @@ class Mh538(unittest.TestCase):
         rule(t, "čl. 111 st. 1")["stance_words"] = "ima"
         self.assertTrue(any("do not state a duty" in p for p in run.validate(t)))
 
+    def test_nemaju_is_fewer_than(self):
+        self.assertEqual(run.counted_endpoint("koja na dan stupanja na snagu ovog Zakona nemaju "), "lt")
+        self.assertEqual(run.counted_endpoint("koja imaju "), None)
+        t = copy.deepcopy(schedule("usk-zoo-167"))
+        rule(t, "čl. 167 st. 4")["when"][0][0] = "le"
+        self.assertTrue(any("endpoint le for 30" in p for p in run.validate(t)))
+
     def test_contrario_checked(self):
         s = schedule("pdv-pravilnik-94")
         self.assertEqual(run.validate(s), [])
@@ -576,6 +583,11 @@ class Answers(unittest.TestCase):
                          [(["čl. 94 st. 5 (a contrario)", "čl. 94 st. 6 (a contrario)"], {"annual": True}, [10000], "genuine")])
         self.assertEqual(self.variant("zbanke-rs-111", "text")["collisions"], [])
         self.assertEqual(len(self.answers["zbanke-rs-111"]["text"]["pairs"]), 3)
+        v = self.variant("usk-zoo-167", "text")
+        self.assertEqual((v["overlaps"], v["gaps"]), ("none", "none"))
+        v = self.variant("rs-zor-192", "text")
+        self.assertEqual([(c["pair"], c["witness"]["point"], [d["id"] for d in c["duplicates"]]) for c in v["collisions"]],
+                         [(["čl. 192 st. 2", "čl. 178 st. 3"], [1], ["BIH-0061"])])
 
     def test_two_shares_in_lean(self):
         s = schedule("zbanke-fbih-90")
