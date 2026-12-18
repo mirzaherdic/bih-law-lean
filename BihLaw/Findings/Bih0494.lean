@@ -16,7 +16,9 @@ Srpske 47/16, the gazette page), adopted under law čl. 35 (st. 1 since 114/25: 
 uređuje primjena pravila o transfernim cijenama iz čl. 31, 32, 33. i 34. ovog zakona.'; čl. 61 tač. 4), in force on the
 eighth day after its publication (čl. 14). No amending act is known: the Ministry's archived folders hold none
 (`meta.json`), and the act lists of Službeni glasnik Republike Srpske 2016–2026 (`scripts/corpus/gazette_toc.py --gazette
-rs`, MH-595) list no act with 'трансферн' in its title after 47/16. Formalized in MH-595.
+rs --match TRANSFERN`, MH-595, 1 330 issues) list no act with 'трансферн' in its title but 47/16 itself; nine
+issues that list no act stay unchecked (2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104).
+Formalized in MH-595.
 
 Law čl. 34 st. 1 (114/25): a taxpayer with transactions with related persons (loans included) 'u ukupnoj vrijednosti
 većoj od 50.000 KM u poreskoj godini' must hold transfer-pricing documentation when it files its return. St. 2 (114/25):
