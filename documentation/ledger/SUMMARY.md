@@ -12,16 +12,16 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 1 | 30 | 107 | 63 | 0 | 0 | 0 | 70 | 201 |
-| finite_case | 2 | 30 | 139 | 100 | 0 | 0 | 0 | 0 | 271 |
-| threshold_grid | 2 | 30 | 161 | 77 | 0 | 0 | 1 | 0 | 270 |
-| dead_rule | 3 | 30 | 13 | 225 | 0 | 0 | 0 | 0 | 271 |
-| impossible_duty | 3 | 30 | 13 | 225 | 0 | 0 | 0 | 0 | 271 |
-| definition_defect | 1 | 0 | 36 | 0 | 0 | 0 | 0 | 234 | 37 |
-| gap | 2 | 30 | 13 | 226 | 0 | 0 | 0 | 0 | 271 |
-| temporal_scope | 2 | 30 | 13 | 226 | 0 | 0 | 0 | 0 | 271 |
-| joint_compliance | 2 | 30 | 156 | 77 | 0 | 4 | 2 | 0 | 265 |
-| amendment_regression | 1 | 0 | 25 | 0 | 0 | 102 | 116 | 27 | 26 |
+| semantic | 2 | 30 | 106 | 63 | 0 | 0 | 0 | 70 | 201 |
+| finite_case | 3 | 30 | 139 | 99 | 0 | 0 | 0 | 0 | 271 |
+| threshold_grid | 3 | 30 | 161 | 76 | 0 | 0 | 1 | 0 | 270 |
+| dead_rule | 4 | 30 | 13 | 224 | 0 | 0 | 0 | 0 | 271 |
+| impossible_duty | 4 | 30 | 13 | 224 | 0 | 0 | 0 | 0 | 271 |
+| definition_defect | 2 | 0 | 36 | 0 | 0 | 0 | 0 | 233 | 38 |
+| gap | 3 | 30 | 13 | 225 | 0 | 0 | 0 | 0 | 271 |
+| temporal_scope | 3 | 30 | 13 | 225 | 0 | 0 | 0 | 0 | 271 |
+| joint_compliance | 3 | 30 | 156 | 76 | 0 | 4 | 2 | 0 | 265 |
+| amendment_regression | 2 | 0 | 25 | 0 | 0 | 102 | 116 | 26 | 27 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,7 +31,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 0 | 0 | 136 | 228 | 0 | 11 | 23 | 52 | 364 |
+| education | 10 | 0 | 135 | 221 | 0 | 11 | 23 | 50 | 366 |
 | elections | 0 | 0 | 1 | 7 | 0 | 1 | 0 | 1 | 8 |
 | health | 8 | 8 | 121 | 131 | 0 | 13 | 14 | 35 | 268 |
 | internal-affairs | 0 | 0 | 0 | 21 | 0 | 3 | 3 | 3 | 21 |
@@ -47,7 +47,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 2 | 48 | 47 | 104 | 0 | 9 | 9 | 21 | 201 |
+| brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-posavski | 0 | 0 | 105 | 6 | 0 | 1 | 6 | 2 | 111 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 12 | 114 | 0 | 7 | 9 | 18 | 126 |
@@ -73,7 +73,7 @@ Acts: 271 (241 with extracted norms). Techniques: 10. Pairs: 2710.
 | `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | partial | partial | partial | partial | searched | partial | partial | partial | searched |
+| `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |

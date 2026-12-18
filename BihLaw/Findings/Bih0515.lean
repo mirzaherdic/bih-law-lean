@@ -94,7 +94,7 @@ def adoptAt (article : String) (a : Amending) (r : Reading) : Norm Situation Dat
 /-- čl. 160b with čl. 128 st. 2, on the reading the finding rests on. -/
 def rulebook128 : Norm Situation Date := adoptAt "čl. 160b" law44 .act
 
-/-- čl. 70a (printed inside čl. 70 in `articles.jsonl`), on the same reading. -/
+/-- čl. 70a, on the same reading. -/
 def licensing : Norm Situation Date := adoptAt "čl. 70a" law44 .act
 
 /-- čl. 160a, on the same reading. -/

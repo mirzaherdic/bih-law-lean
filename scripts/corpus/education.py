@@ -260,7 +260,9 @@ ACTS = [
         "slug": "zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine",
         "title": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
         "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
-        "options": [],
+        # čl. 14a and 70a are headed without the word "Član" (MH-578)
+        "options": ["--replace", "14a (Nadležnosti Pododjeljenja za visoko obrazovanje i nauku)", "Član 14a (Nadležnosti Pododjeljenja za visoko obrazovanje i nauku)",
+                    "--replace", "70a (Licenciranje studijskih programa)", "Član 70a (Licenciranje studijskih programa)"],
         "amendments": [
             {"act": "4/26", "file": "4-26-zakon-o-izmjeni-i-dopunama.pdf",
              "url": bd("Zakon o visokom obrazovanju u Brc--ko distriktu",
@@ -285,7 +287,18 @@ ACTS = [
             "'višom silom': '1 Višom silom se smatraju svi slučajevi, odnosno neočekivani događaji, na koje "
             "učesnici u postupku ne mogu svojim činjenjem ili nečinjenjem imati nikakvog uticaja' (the splitter "
             "keeps no footnotes; it is recorded here verbatim).",
-            "Kept as published: čl. 14 prints its first paragraph without a number, followed by '(2)' and '(3)'.",
+            "Kept as published: čl. 14 prints its only paragraph without a number. The consolidated text heads čl. 14a "
+            "and 70a (70a inserted by 44/22 čl. 11) '14a (Nadležnosti Pododjeljenja za visoko obrazovanje i nauku)' "
+            "and '70a (Licenciranje studijskih programa)', without the word 'Član' of every other heading; the word is "
+            "added to those two lines only so that the splitter starts an article there (MH-578; the text is "
+            "unchanged).",
+            "Amending laws read on the Assembly's prints (MH-543, MH-557; same register folder): 30/09 adopted at the "
+            "7th extraordinary session on 23 September 2009, in force on the eighth day after publication (24 "
+            "October 2009 by čl. 164); 29/18 adopted on 4 July 2018 (Broj: 01-02-416/18; its čl. 18 inserted čl. "
+            "160a, its čl. 19 replaced čl. 161, its čl. 14 added čl. 154 st. 7; in force 17 July 2018 by čl. 164); "
+            "44/22 adopted at the 33rd regular session on 30 November 2022 (Broj: 01-02-5725/22; its čl. 11 inserted "
+            "čl. 70a, čl. 16 replaced čl. 128 st. 2, čl. 17 inserted čl. 160b; in force 20 December 2022 by "
+            "čl. 164).",
         ],
     },
     {
