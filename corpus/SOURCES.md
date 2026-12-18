@@ -1447,6 +1447,23 @@ yearly registers 2019–2026 list no citizenship law).
 | fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine (earlier law) | 43/01, 22/09, 61/09, 65/11 | Government register (`2001/zakoni/23%20bos.htm`, `2009/zakoni/11bos.htm`; 61/09 and 65/11 are not linked under that title) | Not ingested: repealed by 34/16 čl. 50 |
 | fbih | Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana | 85/16, 38/22, 26/25 (Federal Ministry of Internal Affairs, 34/16 čl. 48) | act lists only | Not ingested: not needed for BIH-0400; text not looked for |
 
+## Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580)
+
+Recipe: `scripts/corpus/rs_education_witnesses.py`. Searched on 2026-12-18.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o zapošljavanju stranih državljana i lica bez državljanstva | 24/09, 117/11, 56/22 | National Assembly adopted texts of 24/09 and 56/22 (legacy .doc in ZIPs); 117/11 has no Assembly page and was read from the copy of its gazette page in FAOLEX (faolex.fao.org/docs/pdf/bih205511.pdf, UN FAO, free), the only copy found, which 56/22 confirms | **Ingested** (MH-580), 18 articles, 76 norms |
+| Правилник о врсти стручне спреме наставника и стручних сарадника у средњим техничким и средњим стручним школама | 29/12, 80/14, 83/15 | gazette pages linked from the Ministry of Education and Culture's page 'Средње образовање' (vladars.rs, through the Wayback Machine; the CDX of `…/Ministarstva/mpk/` from both hosts) | **Ingested** (MH-580): articles and Prilog 2–14; Prilog 1 not ingested |
+| Krivični zakonik Republike Srpske | 64/17 … 78/26 | Assembly adopted texts (64/17 and amendments, 92/25 not found); BiH Prosecutor's Office copies (tuzilastvobih.gov.ba) | **Not ingested** here: about 410 articles with ten amending laws and Constitutional Court decisions, too big for this issue; filed as MH-584, which ingested GLAVA XI, XII, XIV, XV, XVI and XXV (see "RS Criminal Code, chapters for BIH-0318 (MH-584)"; 92/25 is the Zakon o prestanku važenja zakona) |
+
+Notes for later sessions:
+
+- vladars.rs and vladars.net do not answer from the runner. The Internet Archive was offline for part of the session (HTTP 503); retrying after a few minutes worked.
+- The 29/12 gazette pages draw the annexes in TrueType subsets whose /ToUnicode tables give glyph names ('/g617') instead of letters. The fonts' /Differences name the glyphs by Times New Roman glyph id: g570–g633 = А–я, g556–g569 = U+0401–U+040E, g634–g648 = U+0451–U+045F. `rs_education_witnesses.glyph_names_fixed` rebuilds the tables, checked on words such as ЗАНИМАЊЕ, ГЕОЛОГИЈА, ЖЕЉЕЗНИЧКОГ. Other RS gazette pages of 2010–2013 may need the same reader.
+- The profiles rulebook that Zakon o srednjem obrazovanju i vaspitanju 41/18 čl. 104 st. 12 calls for, for technical and vocational schools, was not found: not on the Ministry's page (capture of 7 August 2025) and not in the act lists 2017–2026. The rulebook on profiles 'наставника, стручних сарадника и васпитача' (77/09, 86/10, 25/14, 76/15) and those for the gymnasium (34/15, 83/15; 120/20) are other acts.
+- The Assembly's list of adopted laws has no page for some laws: 117/11 of this act, and 92/25 of the Criminal Code. Check the gazette act lists (`gazette_toc.py`) before trusting the list.
+
 ## Gaps (filed as issues or for the owner)
 
 - **PDF text extraction: done for text-layer PDFs (MH-54).** The runner has no `pip` or `pdftotext`;
