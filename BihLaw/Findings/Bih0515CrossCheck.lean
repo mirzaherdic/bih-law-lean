@@ -24,7 +24,7 @@ BiH 21/24 (prečišćeni tekst), 4/26):
 * čl. 70a (inserted by 44/22 čl. 11): "Postupak licenciranja studijskih programa u Brčko distriktu Bosne i
   Hercegovine utvrđuje se podzakonskim aktom koji donosi šef Odjeljenja, u skladu s Preporukama … koje donosi
   Agencija, u roku od šest mjeseci od dana stupanja na snagu ovog zakona." The same time limit for another bylaw of
-  44/22 (in `corpus/` the splitter printed čl. 70a inside čl. 70's last paragraph; the words are as 44/22 prints
+  44/22 (until MH-578 the splitter printed čl. 70a inside čl. 70's last paragraph; the words are as 44/22 prints
   them).
 * čl. 160a (29/18): "Šef Odjeljenja za obrazovanje dužan je donijeti podzakonske akte propisane ovim zakonom u roku
   od šest mjeseci od dana stupanja na snagu ovog zakona." The duty in general, with the same words for the period.
