@@ -1325,6 +1325,227 @@
       "known": []
     },
     {
+      "id": "usk-zpug-161",
+      "title": "USK Zakon o prostornom uređenju i građenju čl. 140 st. 1–2 and čl. 161 st. 1 tač. a: a building used without a use permit, by whether it is a building of čl. 140 st. 1 (built 1974–1991 with a building permit) and whether it has the certificate that it is not unlawfully built (čl. 140 st. 2)",
+      "module": "BihLaw.Discovery.UskZpug161",
+      "rules": 3,
+      "features": [
+        {
+          "field": "clan1401",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 140 st. 1"
+        },
+        {
+          "field": "uvjerenje",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 140 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 161 st. 1 tač. b",
+          "status": "unsupported",
+          "why": "a ground of its own (danger), an open term decided by the inspector, not tied to the use permit; not in the situation type"
+        },
+        {
+          "article": "čl. 129 st. 1",
+          "status": "unsupported",
+          "why": "the general prohibition of use before the use permit, of which čl. 140 st. 1 and 2 are the special cases (read: lex specialis, the same act); its outcome is written in other words than either value here, so it is not a rule of this schedule"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 140 st. 2",
+                "čl. 161 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "clan1401": false,
+                  "uvjerenje": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "clan1401": true,
+                  "uvjerenje": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "clan1401": false,
+                  "uvjerenje": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0548",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "usk-zpug-64",
+      "title": "USK Zakon o prostornom uređenju i građenju čl. 64 st. 3–4: which body receives the request for a location information for a building of significance for the Canton or with a considerable effect on its environment (tač. a, c), and for the part in one municipality of transport, communal or energy infrastructure over two or more municipalities (st. 4)",
+      "module": "BihLaw.Discovery.UskZpug64",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kanton",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 64 st. 3 tač. a"
+        },
+        {
+          "field": "opcine",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 64 st. 3 tač. b"
+        },
+        {
+          "field": "okolis",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 64 st. 3 tač. c"
+        },
+        {
+          "field": "infra",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 64 st. 4"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 64 st. 3 tač. b",
+          "status": "unsupported",
+          "why": "tač. b shares the paragraph and its lead-in with tač. a and c, and a schedule takes one rule per citation, so tač. b is not a rule here; its relation to st. 4 is the express exception 'Iznimno, od odredbi stava (3) tačka b) ovoga člana' and was read: for transport, communal and energy infrastructure over two or more municipalities st. 4 displaces tač. b, so the two never collide"
+        },
+        {
+          "article": "čl. 64 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "the buildings the federal Uredba covers get their location information from the Federal Ministry, outside this act; the feature 'okolis' is read for the other buildings only, as tač. c says"
+        },
+        {
+          "article": "čl. 71 st. 4",
+          "status": "unsupported",
+          "why": "the same structure for the urban planning consent (čl. 71 st. 3 with čl. 64 st. 3, and the exception of st. 4 with the further condition of a separate functional unit) is not in this schedule: čl. 71 st. 3 names the cases only by reference ('definisane članom 64. stav (3)'), so its quote holds no feature words; it was read by hand against the result of this schedule"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 64 st. 3",
+                "čl. 64 st. 4"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "kanton": false,
+                  "opcine": true,
+                  "okolis": true,
+                  "infra": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "kanton": false,
+                  "opcine": false,
+                  "okolis": true,
+                  "infra": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "kanton": false,
+                  "opcine": true,
+                  "okolis": false,
+                  "infra": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0547",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-zso-155",
       "title": "USK Zakon o srednjem obrazovanju čl. 155 st. 1: the share of a full norm at which a public secondary school may have an assistant director, by the number of pupils",
       "module": "BihLaw.Discovery.UskZso155",

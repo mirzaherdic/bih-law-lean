@@ -1,0 +1,145 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+  "version": "the corpus text of the official consolidated text 8/25 with 8/26 applied (čl. 64 is 8/25 text, unchanged by 8/26)",
+  "id": "usk-zpug-64",
+  "module": "UskZpug64",
+  "title": "USK Zakon o prostornom uređenju i građenju čl. 64 st. 3–4: which body receives the request for a location information for a building of significance for the Canton or with a considerable effect on its environment (tač. a, c), and for the part in one municipality of transport, communal or energy infrastructure over two or more municipalities (st. 4)",
+  "situation": {
+    "name": "LocationRequest",
+    "doc": "A request for a location information (lokacijska informacija, čl. 63) for one building or intervention in space in the Canton, by the yes/no features čl. 64 st. 3 and 4 name."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "kanton",
+      "kind": "bool",
+      "name": "građevina ili zahvat od značaja za Kanton",
+      "evidence": {
+        "article": "čl. 64 st. 3 tač. a",
+        "quote": "izgradnju građevina i vršenje drugih zahvata od značaja za Kanton"
+      }
+    },
+    {
+      "field": "opcine",
+      "kind": "bool",
+      "name": "građevina ili zahvat na područjima dvije ili više općina",
+      "evidence": {
+        "article": "čl. 64 st. 3 tač. b",
+        "quote": "izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina"
+      }
+    },
+    {
+      "field": "okolis",
+      "kind": "bool",
+      "name": "građevina ili zahvat koji može u znatnoj mjeri uticati na okoliš Kantona, a nije obuhvaćen federalnom Uredbom",
+      "evidence": {
+        "article": "čl. 64 st. 3 tač. c",
+        "quote": "izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona, a koji nisu obuhvaćeni Uredbom"
+      }
+    },
+    {
+      "field": "infra",
+      "kind": "bool",
+      "name": "građevina saobraćajne, komunalne ili energetske infrastrukture",
+      "evidence": {
+        "article": "čl. 64 st. 4",
+        "quote": "za građevine saobraćajne, komunalne i energetske infrastrukture"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Receiver",
+    "doc": "the body with which the request for the location information is filed (and which issues it)",
+    "values": [
+      {
+        "ctor": "ministarstvo",
+        "label": "podnosi se Ministarstvu"
+      },
+      {
+        "ctor": "opcina",
+        "label": "se podnosi općinskom organu uprave"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 64 st. 1 sends the request to the municipal authority 'odnosno Ministarstvu, zavisno od nivoa nadležnosti' and states no default of its own, so the act gives no express domain against which a case outside st. 3 and 4 would be a gap; the municipal authority's general competence for the other cases is a reading of st. 1, not a rule this schedule could quote",
+  "rules": [
+    {
+      "cite": "čl. 64 st. 3",
+      "norm": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-64-3-ta",
+      "given": [
+        [
+          "kanton",
+          true,
+          "od značaja za Kanton"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstvo",
+      "evidence": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: a) izgradnju građevina i vršenje drugih zahvata od značaja za Kanton, b) izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina, c) izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona",
+      "or": [
+        {
+          "given": [
+            [
+              "okolis",
+              true,
+              "koji mogu u znatnoj mjeri uticati na okoliš Kantona"
+            ]
+          ],
+          "when": [],
+          "evidence": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: a) izgradnju građevina i vršenje drugih zahvata od značaja za Kanton, b) izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina, c) izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 64 st. 4",
+      "norm": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-64-4",
+      "given": [
+        [
+          "opcine",
+          true,
+          "od odredbi stava (3) tačka b)"
+        ],
+        [
+          "infra",
+          true,
+          "za građevine saobraćajne, komunalne i energetske infrastrukture"
+        ]
+      ],
+      "when": [],
+      "out": "opcina",
+      "evidence": "Iznimno, od odredbi stava (3) tačka b) ovoga člana za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje lokacijske informacije se podnosi općinskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine."
+    }
+  ],
+  "readings": [
+    "No measure: the provisions sort requests by yes/no features only. Which buildings are of significance for the Canton or may affect its environment considerably (tač. a, c) the Government determines by a regulation (st. 6); the features take its answer as given.",
+    "st. 3 tač. a and c are one rule with two alternatives (the lead-in 'podnosi se Ministarstvu za:' is common to both); st. 4 is a rule of its own (it states where the request is filed) whose cases are the tač. b cases ('od odredbi stava (3) tačka b)': two or more municipalities) of transport, communal and energy infrastructure. St. 4 names tač. b as what it departs from, not tač. a or c; whether it also reaches a building that falls under tač. a or c as well is what the search asks.",
+    "The outcome is the body the request is filed with and that issues the location information (st. 5, st. 7); the two values exclude each other for one request (Outcomes.exact). St. 4 speaks of 'dio infrastrukture koji se odnosi na područje te općine': the situation is the request for that part, which keeps the features of the whole building."
+  ],
+  "outside": [
+    {
+      "article": "čl. 64 st. 3 tač. b",
+      "quote": "izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina",
+      "status": "unsupported",
+      "why": "tač. b shares the paragraph and its lead-in with tač. a and c, and a schedule takes one rule per citation, so tač. b is not a rule here; its relation to st. 4 is the express exception 'Iznimno, od odredbi stava (3) tačka b) ovoga člana' and was read: for transport, communal and energy infrastructure over two or more municipalities st. 4 displaces tač. b, so the two never collide"
+    },
+    {
+      "article": "čl. 64 st. 3 tač. c",
+      "quote": "a koji nisu obuhvaćeni Uredbom o građevinama i zahvatima od značaja za Federaciju BiH",
+      "status": "unsupported",
+      "why": "the buildings the federal Uredba covers get their location information from the Federal Ministry, outside this act; the feature 'okolis' is read for the other buildings only, as tač. c says"
+    },
+    {
+      "article": "čl. 71 st. 4",
+      "quote": "ako ista čini zasebnu funkcionalnu cjelinu",
+      "status": "unsupported",
+      "why": "the same structure for the urban planning consent (čl. 71 st. 3 with čl. 64 st. 3, and the exception of st. 4 with the further condition of a separate functional unit) is not in this schedule: čl. 71 st. 3 names the cases only by reference ('definisane članom 64. stav (3)'), so its quote holds no feature words; it was read by hand against the result of this schedule"
+    }
+  ],
+  "known": []
+}

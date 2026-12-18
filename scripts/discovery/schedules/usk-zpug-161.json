@@ -1,0 +1,99 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+  "version": "the corpus text of the official consolidated text 8/25 with 8/26 applied (čl. 140 and 161 are 8/25 text, unchanged by 8/26)",
+  "id": "usk-zpug-161",
+  "module": "UskZpug161",
+  "title": "USK Zakon o prostornom uređenju i građenju čl. 140 st. 1–2 and čl. 161 st. 1 tač. a: a building used without a use permit, by whether it is a building of čl. 140 st. 1 (built 1974–1991 with a building permit) and whether it has the certificate that it is not unlawfully built (čl. 140 st. 2)",
+  "situation": {
+    "name": "UseWithoutPermit",
+    "doc": "A building in use for which no use permit (odobrenje za upotrebu) has been obtained, by two yes/no features: whether it is a building of čl. 140 st. 1 and whether it has the certificate of čl. 140 st. 2."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "clan1401",
+      "kind": "bool",
+      "name": "građevina iz člana 140. stav (1): izgrađena poslije 23.05.1974. a do 31.12.1991. godine, s odobrenjem za građenje",
+      "evidence": {
+        "article": "čl. 140 st. 1",
+        "quote": "Za građevine izgrađene poslije 23.05.1974. godine, a do 31.12.1991. godine, uz uslov da posjeduju odobrenje za građenje"
+      }
+    },
+    {
+      "field": "uvjerenje",
+      "kind": "bool",
+      "name": "za građevinu je izdato uvjerenje nadležne službe da se ne smatra bespravno izgrađenom, uz dokaz o pravu građenja",
+      "evidence": {
+        "article": "čl. 140 st. 2",
+        "quote": "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim, uz posjedovanje dokaza o pravu građenja za predmetnu parcelu"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "UseOutcome",
+    "doc": "what the act says of the building's use without a use permit: no use permit is needed, or the inspector orders the use prohibited",
+    "values": [
+      {
+        "ctor": "bezOdobrenja",
+        "label": "niti donositi odobrenje za upotrebu"
+      },
+      {
+        "ctor": "zabrana",
+        "label": "narediti zabranu upotrebe"
+      }
+    ]
+  },
+  "no_domain_why": "the act names no domain of buildings in use without a use permit that it undertakes to govern; čl. 129 st. 1 (no use before the use permit) is the general rule for the other buildings, and a gap search here would only list it",
+  "rules": [
+    {
+      "cite": "čl. 140 st. 1",
+      "norm": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-140-1",
+      "given": [["clan1401", true, "Za građevine izgrađene poslije 23.05.1974. godine, a do 31.12.1991. godine, uz uslov da posjeduju odobrenje za građenje"]],
+      "when": [],
+      "out": "bezOdobrenja",
+      "evidence": "Za građevine izgrađene poslije 23.05.1974. godine, a do 31.12.1991. godine, uz uslov da posjeduju odobrenje za građenje, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+    },
+    {
+      "cite": "čl. 140 st. 2",
+      "norm": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-140-2",
+      "given": [["uvjerenje", true, "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim"]],
+      "when": [],
+      "out": "bezOdobrenja",
+      "evidence": "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim, uz posjedovanje dokaza o pravu građenja za predmetnu parcelu, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+    },
+    {
+      "cite": "čl. 161 st. 1",
+      "norm": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-161-1-ta",
+      "given": [["clan1401", false, "osim za građevine iz člana 140. stav (1) ovog Zakona"]],
+      "when": [],
+      "out": "zabrana",
+      "evidence": "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog dijela u slučaju: a) da nije pribavljeno odobrenje za upotrebu za građevinu ili njen dio, osim za građevine iz člana 140. stav (1) ovog Zakona,"
+    }
+  ],
+  "readings": [
+    "The situation is a building in use with no use permit obtained, the condition of čl. 161 st. 1 tač. a ('da nije pribavljeno odobrenje za upotrebu'), so that condition holds in every situation of the schedule; st. 1 tač. b and c (danger, trial run) are other grounds and are left out (outside).",
+    "čl. 161 st. 1 tač. a names its one exception in its own words ('osim za građevine iz člana 140. stav (1) ovog Zakona'), so it is written as the test clan1401 = false of the rule, not as an exception from another provision. It names no exception for the buildings of čl. 140 st. 2.",
+    "The outcomes exclude each other for one building (Outcomes.exact): čl. 140 says no use permit is to be issued for the building (it may be used without one); čl. 161 st. 1 makes the inspector order its use prohibited because it has none ('ima pravo i dužnost', a duty)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 161 st. 1 tač. b",
+      "quote": "ukoliko je upotreba građevine opasna po život i zdravlje ljudi",
+      "status": "unsupported",
+      "why": "a ground of its own (danger), an open term decided by the inspector, not tied to the use permit; not in the situation type"
+    },
+    {
+      "article": "čl. 129 st. 1",
+      "quote": "Izgrađena građevina može se početi koristiti, odnosno staviti u pogon, te izdati rješenje za obavljanje djelatnosti po posebnom propisu, tek nakon što organ uprave nadležan za poslove građenja izda odobrenje za njenu upotrebu",
+      "status": "unsupported",
+      "why": "the general prohibition of use before the use permit, of which čl. 140 st. 1 and 2 are the special cases (read: lex specialis, the same act); its outcome is written in other words than either value here, so it is not a rule of this schedule"
+    }
+  ],
+  "known": []
+}

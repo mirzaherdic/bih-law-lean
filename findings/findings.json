@@ -29503,5 +29503,327 @@
         "issue": "MH-593"
       }
     }
+  },
+  {
+    "id": "BIH-0545",
+    "title": "Municipality or Canton a party to the urban-planning-consent procedure 'ako ispunjava neki od uslova iz prethodnog stava' (USK Zakon o prostornom uređenju i građenju čl. 71a st. 3): the preceding paragraph, st. 2, reads only 'Briše se.', so it states no condition and the rule applies to nothing",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 3",
+        "quote": "Strankom u postupku smatra se i Općina, odnosno Kanton ako ispunjava neki od uslova iz prethodnog stava."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 2",
+        "quote": "Briše se."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 1",
+        "quote": "Prije izdavanja urbanističke saglasnosti, nadležni organ uprave dužan je strankama u postupku pružiti mogućnost uvida u idejni projekat radi izjašnjenja."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "ako ispunjava neki od uslova iz prethodnog stava",
+      "why_unsatisfiable": "the paragraph before st. 3 is st. 2, whose whole text in the consolidated text 8/25 is 'Briše se.' (an amending law between 12/13 and 1/25 deleted it and the consolidation kept the number); it states no condition, so nothing can meet 'neki od uslova iz prethodnog stava' and the Municipality or the Canton is never made a party by this rule; st. 1, the paragraph before that, states no condition of party status either"
+    },
+    "explanation": "Candidate, not formalized. Found in MH-155 (lead of the MH-154 extraction). Čl. 71a governs the parties to the procedure for an urban planning consent (urbanistička saglasnost, čl. 70-74). St. 3 makes the Municipality or the Canton a party 'if it meets one of the conditions of the preceding paragraph'. The preceding paragraph, st. 2, reads in full 'Briše se.': an amending law deleted it before the 2025 consolidation, which keeps the deleted paragraph's number (meta.json notes; čl. 112, the parties to the building-permit procedure, was deleted the same way). Read as written, the condition of st. 3 holds in no case: a dead rule of the BIH-0441 shape (the same sentence in the FBiH Zakon o prostornom planiranju čl. 56 st. 4, whose reference names a paragraph with no condition). St. 5 and st. 6 of the same article still refer to 'stranke iz stava (2)' (st. 6 is BIH-0546). The scripts/lint checker does not catch it: it reports references to deleted whole articles only. Doubt: the amending law that deleted st. 2 was not read (the amending laws 3/16 to 1/25 are not in corpus/), so what st. 2 listed is unknown; it presumably listed the parties (owners and holders of real rights on the plot and on neighbouring plots, as FBiH čl. 56 st. 3 does), and its deletion may have been meant to leave party status to the Zakon o upravnom postupku, which would make st. 3 superfluous rather than wrong. Either way the rule, as the text stands, never applies; a reader who takes 'prethodni stav' to mean st. 1 finds no condition there either. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
+  },
+  {
+    "id": "BIH-0546",
+    "title": "Public call on inspection of the conceptual design 'ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana' (USK Zakon o prostornom uređenju i građenju čl. 71a st. 6): st. 2 reads only 'Briše se.' and names no parties, so no procedure has more than ten of them",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 6",
+        "quote": "Izuzetno, ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana, organ kod kojeg se vodi postupak izdavanja urbanističke saglasnosti poziva stranke radi uvida u idejni projekat putem javnog poziva."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 2",
+        "quote": "Briše se."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71a st. 4",
+        "quote": "Nadležni organ kod kojeg se vodi postupak izdavanja urbanističke saglasnosti dužan je stranke u postupku pozvati na uvid u idejni projekat javnim pozivom, koji sadrži mjesto i vrijeme uvida u projekat, naziv investitora, te vrstu i lokaciju građevine."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana",
+      "why_unsatisfiable": "čl. 71a st. 2 reads in full 'Briše se.' and names no person or class of persons, so no party is one 'iz stava (2)' and more than ten such parties never take part in a procedure; the condition of st. 6 can never hold"
+    },
+    "explanation": "Candidate, not formalized. Found in MH-155 (lead of the MH-154 extraction). St. 6 lets the authority invite the parties to inspect the conceptual design by a public call, 'exceptionally', where more than ten parties 'iz stava (2)' take part. St. 2 was deleted by an amending law before the consolidated text 8/25 ('Briše se.', see BIH-0545). On the reading the project takes for this formula (BIH-0408: 'lice iz stava N.' is a person the paragraph names or describes), no party is 'iz stava (2)', and the rule's condition never holds. Doubt and practical effect: st. 4 already obliges the authority to invite the parties by a public call in every procedure, and st. 5 adds individual invitations 'strankama iz stava (2)' (an invitation to nobody on the same reading, which leaves the public call of st. 5 intact, so st. 5 is not dead); the loss of st. 6 changes nothing an authority must do. On a loose reading ('stranke iz stava (2)' as the parties st. 2 used to list, i.e. the parties to the procedure) st. 6 has cases (a procedure with eleven parties), and a cross-check should state which reading it takes, as BIH-0408 did. The deleted text was not read (amending laws 3/16 to 1/25 not in corpus/). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
+  },
+  {
+    "id": "BIH-0547",
+    "title": "Location information for the part, in one municipality, of transport, communal or energy infrastructure of significance for the Canton (or with a considerable effect on its environment) that runs through two or more municipalities: the request goes to the Ministry (USK Zakon o prostornom uređenju i građenju čl. 64 st. 3 tač. a, c) and to the municipal authority (čl. 64 st. 4, an exception from tač. b only)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 64 st. 3",
+        "quote": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: a) izgradnju građevina i vršenje drugih zahvata od značaja za Kanton, … c) izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 64 st. 4",
+        "quote": "Iznimno, od odredbi stava (3) tačka b) ovoga člana za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje lokacijske informacije se podnosi općinskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 64 st. 3 tač. b",
+        "quote": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: … izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 64 st. 6",
+        "quote": "Građevine i zahvate iz stava (3) tačke a) i c) ovog člana, utvrdit će Vlada Kantona posebnim propisom u roku od šest mjeseci od dana stupanja na snagu ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 71 st. 4",
+        "quote": "Iznimno, od odredbe člana 64. stav (3) tačka b), za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje urbanističke saglasnosti se podnosi općinskom / gradskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine, ako ista čini zasebnu funkcionalnu cjelinu."
+      }
+    ],
+    "explanation": "Candidate, not formalized. Found in MH-155 by the finite-case schedule scripts/discovery/schedules/usk-zpug-64.json (BihLaw.Discovery.UskZpug64: the raw collision of čl. 64 st. 3 and st. 4 at three of the 16 feature assignments, priority verdict genuine) and reread. Situation: a regional water main (communal infrastructure) that the Government's regulation under čl. 64 st. 6 lists among the buildings of significance for the Canton runs through the municipalities of Bihać and Cazin; the investor asks for the location information for the section in Cazin. Čl. 64 st. 3 tač. a: the request for a building of significance for the Canton 'podnosi se Ministarstvu', and the Ministry issues it (st. 5, st. 7). Čl. 64 st. 4: for transport, communal and energy infrastructure the request for the part in one municipality 'se podnosi općinskom organu uprave' of that municipality. Both fix the one body that receives and decides the one request, as BIH-0461 read two provisions on the body that decides an appeal; they cannot both be followed. St. 4 departs expressly from tač. b only ('Iznimno, od odredbi stava (3) tačka b)'), the case of a building over two or more municipalities; it names no exception from tač. a or c, and tač. a and c name none for st. 4. Same act, so posterior does not apply; the conditions cross (a building of significance for the Canton need not be infrastructure over two municipalities, and such infrastructure need not be of significance for the Canton), so specialis does not decide either (unsettled_within_act_of_incomparable). The same holds with tač. c (an intervention with a considerable effect on the Canton's environment, outside the federal Uredba). Reading and doubt: a reader may take 'Iznimno, od odredbi stava (3) tačka b)' to confine st. 4 to buildings for which the Ministry would be competent only under tač. b, so that tač. a and c keep the request with the Ministry; that reading resolves the collision, but the text does not say it, and st. 4's own conditions (infrastructure, two or more municipalities) are met. Whether a building is 'od značaja za Kanton' or has a considerable effect on the environment is fixed by the Government's regulation (st. 6), not read here (not in corpus/): a formalization should take it as given for the witness or as an open term decided by that regulation. The urban planning consent has the same structure (čl. 71 st. 3 with čl. 64 st. 3, and the exception of čl. 71 st. 4 from tač. b, with the further condition 'ako ista čini zasebnu funkcionalnu cjelinu'); for the building permit čl. 108 st. 2 sends every building of čl. 64 st. 3 to the Ministry with no exception, which does not collide with a municipal location information (different acts). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
+  },
+  {
+    "id": "BIH-0548",
+    "title": "Building with the certificate that it is not unlawfully built: no use permit is to be issued for it (USK Zakon o prostornom uređenju i građenju čl. 140 st. 2), but the inspector must order the use prohibited of every building without a use permit except the buildings of čl. 140 st. 1 (čl. 161 st. 1 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 140 st. 2",
+        "quote": "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim, uz posjedovanje dokaza o pravu građenja za predmetnu parcelu, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 161 st. 1",
+        "quote": "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog dijela u slučaju: … da nije pribavljeno odobrenje za upotrebu za građevinu ili njen dio, osim za građevine iz člana 140. stav (1) ovog Zakona"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 140 st. 1",
+        "quote": "Za građevine izgrađene poslije 23.05.1974. godine, a do 31.12.1991. godine, uz uslov da posjeduju odobrenje za građenje, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 127",
+        "quote": "Građevine izgrađene do 23.05.1974. godine bez odobrenja za građenje ne smatraju se bespravno izgrađenim građevinama."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 129 st. 1",
+        "quote": "Izgrađena građevina može se početi koristiti, odnosno staviti u pogon, te izdati rješenje za obavljanje djelatnosti po posebnom propisu, tek nakon što organ uprave nadležan za poslove građenja izda odobrenje za njenu upotrebu"
+      }
+    ],
+    "explanation": "Candidate, not formalized. Found in MH-155 by the finite-case schedule scripts/discovery/schedules/usk-zpug-161.json (BihLaw.Discovery.UskZpug161: raw collision of čl. 140 st. 2 and čl. 161 st. 1 at the assignment 'certificate, not a building of čl. 140 st. 1', priority verdict genuine) and reread. Situation: a family house in Bihać built in 1965 without a building permit, which čl. 127 says is not unlawfully built; the municipal service has issued the certificate that it is not considered unlawfully built and the owner holds the land-register extract as proof of the right to build; the house is lived in and no use permit was ever issued. Čl. 140 st. 2: for such a building 'nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu', the exception to the general rule of čl. 129 st. 1 that a building may be used only after the use permit: its use without a use permit is allowed. Čl. 161 st. 1 tač. a: the inspector 'ima pravo i dužnost' (a duty) to order by decision the prohibition of the use of a building 'da nije pribavljeno odobrenje za upotrebu …, osim za građevine iz člana 140. stav (1) ovog Zakona'. The house is not a building of st. 1 (not built 1974-1991 with a permit), so the inspector must prohibit the use the act allows. The exception clause names st. 1 and leaves st. 2 out, though both paragraphs give the same exemption in the same words. Same act; the conditions cross (a certificate building may have obtained a use permit; a building without a use permit need not have a certificate), so specialis does not order them. Readings and doubt: (1) the two norms have different addressees (the owner's permitted use, the inspector's duty to prohibit it); a formalization must choose the conduct both judge (the building's use: lawful to continue, or to be prohibited), as the schedule's outcome does; (2) a court may read čl. 161 st. 1 tač. a systematically as reaching only buildings that need a use permit, so that čl. 140 st. 2 counts too; the express 'osim za građevine iz člana 140. stav (1)' speaks against it (a listed exception, not a general proviso). Čl. 140 st. 2 may have been added by one of the amending laws after čl. 161 was written (not read: amending laws 3/16 to 1/25 not in corpus/). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
+  },
+  {
+    "id": "BIH-0549",
+    "title": "Main design of a residential building of more than 200 and up to 300 m² (or a commercial building up to 600 m²): exempt from revision (USK Zakon o prostornom uređenju i građenju čl. 93 st. 2), but every building-permit request must enclose the written report on the revision of the main design (čl. 109 st. 2 tač. e), without the 'kada je ona potrebna' of čl. 142 st. 3 tač. g",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 93 st. 2",
+        "quote": "Reviziji projekta podliježu svi glavni, odnosno izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata, kao i projekti za koje odobrenje za građenje izdaje Ministarstvo, osim stambenih i stambeno poslovnih objekata razvijene bruto površine do 300 m2 i jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2, te privrednih objekata razvijene bruto površine do 600 m2."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 109 st. 2 tač. e",
+        "quote": "Uz zahtjev u papirnoj i/ili elektronskoj formi za izdavanje odobrenja za građenje prilaže se: … pisani izvještaj o obavljenoj reviziji glavnog projekta"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 106 st. 1",
+        "quote": "Građenju i rekonstrukciji građevina i izvođenju drugih zahvata u prostoru može se pristupiti samo na osnovu pravosnažnog odobrenja za građenje (u daljem tekstu: odobrenje za građenje), osim u slučajevima iz člana 107. ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/69df34104e815_08.pdf",
+        "article": "čl. 107 st. 1 tač. a",
+        "quote": "Odobrenje za građenje nije potrebno za: … građenje ili rekonstrukciju individualnog stambenog objekta čija građevinska bruto razvijena površina nije veća od 200 m2"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 142 st. 3 tač. g",
+        "quote": "Uz zahtjev u papirnoj i/ili elektronskoj formi za rekonstrukciju postojeće građevine prilaže se: … pisani izvještaj o obavljenoj reviziji glavnog projekta, kada je ona potrebna"
+      }
+    ],
+    "explanation": "Candidate, not formalized. Found in MH-155 (lead of the MH-154 extraction: čl. 93 st. 2 against čl. 109 st. 2 tač. e). Situation: a natural person wants to build a family house of 250 m² gross developed area; above the 200 m² of čl. 107 st. 1 tač. a (8/26 text), so it needs a building permit (čl. 106 st. 1). Čl. 93 st. 2: the main designs of residential buildings are subject to revision 'osim stambenih … objekata razvijene bruto površine do 300 m2': this design need not be revised, and the house may be built on an unrevised design. Čl. 109 st. 2 tač. e: the request for the building permit must enclose 'pisani izvještaj o obavljenoj reviziji glavnog projekta', in every case; the act knows how to limit such a requirement ('kada je ona potrebna', čl. 142 st. 3 tač. g, and 'u slučajevima kada je potrebna' in čl. 109 st. 2 tač. f itself) and does not here. Without the report the request is incomplete and is refused (čl. 110 st. 4-5), and without the permit the house may not be built (čl. 106 st. 1): what čl. 93 st. 2 allows (building on an unrevised design), čl. 106 st. 1 with čl. 109 st. 2 tač. e forbids. For buildings that need a permit the exemption has effect only if tač. e is read 'where a revision is required': residential buildings of 200-300 m² and commercial buildings up to 600 m² (agricultural buildings up to 400 m² need no permit at all, čl. 107 st. 1 tač. b). The investor can meet both only by having the revision done that the law exempts the design from, which empties the exemption. Priority: same act; the conditions cross (čl. 93 st. 2 also covers designs for works without a permit, čl. 107 st. 3; čl. 109 covers all permits), so the framework's specialis does not decide it. Doubt: by settled principle čl. 93 st. 2 is the special rule on which designs are revised and čl. 109 st. 2 the general list of enclosures, and a court would likely read tač. e with čl. 93 st. 2; the finding stays a candidate for that reason. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
+  },
+  {
+    "id": "BIH-0550",
+    "title": "Professional exam of the engineers who design, revise, build or supervise for the participants in building in Unsko-sanski kanton: required of all (USK Zakon o prostornom uređenju i građenju čl. 96), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in planning and building and persons who passed a professional exam elsewhere in BiH",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 96",
+        "quote": "Stručne osobe raznih specijalnosti koje kod pravnih osoba učesnika u građenju iz člana 90. ovog Zakona obavljaju stručne poslove projektovanja, revizije projektne dokumentacije, građenja, nadzora nad građenjem, moraju imati položen stručni ispit u skladu sa Pravilnikom o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 3",
+        "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 1",
+        "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 2",
+        "quote": "Provedbenim propisom federalnog ministra prostornog uređenja (u daljnjem tekstu: federalni ministar) utvrdit će se uvjeti, način polaganja i program stručnog ispita."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 1 st. 1",
+        "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje, vrsta i sadržaj planskih dokumenata, korištenje zemljišta na nivou Federacije"
+      }
+    ],
+    "explanation": "Candidate, not formalized. Found in MH-155 (comparison of the USK act with the FBiH framework law, MH-501). Situation: an engineer with a doctorate in civil engineering (or one who passed the professional exam in Republika Srpska) is employed by a design firm in Bihać and is to be the responsible designer of a building the municipality permits. FBiH čl. 30 st. 1 requires the professional exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine': they may do that work without the (federal) exam. USK čl. 96 requires every such person at a participant in building to have passed the exam 'u skladu sa Pravilnikom …' (the federal rulebook 9/06, 6/08, adopted under FBiH čl. 30 st. 2) and names no exemption. The engineer may work under the federal law and may not under the cantonal one. Two legal orders; neither yields to the other in the text, so a formalization would use unsettled_of_order_ne (the FBiH law may prevail as the framework law in a shared competence, USK čl. 6 tač. a 'podijeljene zakonodavne nadležnosti', which decides which norm to apply but does not settle the conflict). Doubts, both of which may remove the overlap: (1) the scope of the FBiH law is planning and land use 'na nivou Federacije' (čl. 1 st. 1), and its chapter on building covers only buildings within the Federation's competence (čl. 34 st. 2); čl. 30 is in the chapter on planning documents and speaks generally ('stručne poslove planiranja prostora i građenja'), so whether it reaches professionals who work on cantonal and municipal buildings is a reading; (2) USK čl. 96 refers to the federal rulebook, which may repeat the exemptions of čl. 30 st. 3 and so import them; the rulebook is not in corpus/ and was not read. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501; meta.json).",
+    "found_in": "MH-155",
+    "found_at": "2026-12-18"
   }
 ]
