@@ -251,6 +251,11 @@ NOTES_SREDNJE = [
     "no titles; the chapter titles 'GLAVA …' are recorded as 'part'. Articles whose paragraphs the source does not "
     "number (čl. 1, 3–6, 11, 14, 30, 36, 53, 92, 101, 140, 148, 160, 162, 169, 171a, 173, both 173a, 173b, 173v, "
     "173g, 174, 174a, 175–179) have one paragraph each.",
+    "Adoption days of the amending laws, read on the Assembly's adopted texts (MH-559): 92/20 'Broj: "
+    "02/1-021-576/20 … Datum: 18. jun 2020. godine' (its čl. 26 inserts the first čl. 173a, its čl. 27 only fixes "
+    "its entry into force); 59/26 'Broj: 02/1-021-798/26 … Datum: 17. jun 2026. godine' (seven articles: čl. 1–3 "
+    "change čl. 104 st. 7, čl. 111 st. 2 and 4 and čl. 112 st. 7, 9 and 10, čl. 4–6 insert čl. 171a, the second "
+    "čl. 173a and čl. 176a, čl. 7 only fixes its entry into force).",
 ]
 
 def gazette_corrections(rows: list[tuple]) -> list[dict]:
