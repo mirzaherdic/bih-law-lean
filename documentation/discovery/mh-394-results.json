@@ -3562,6 +3562,74 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "zp-pou-92",
+      "title": "Županija Posavska Zakon o predškolskom odgoju i obrazovanju čl. 92 st. 2–3: what an educator without the prescribed qualification may do after the law's entry into force, by years of service",
+      "module": "BihLaw.Discovery.ZpPou92",
+      "rules": 2,
+      "features": [
+        {
+          "field": "lower",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 92 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 92 st. 1",
+          "status": "unsupported",
+          "why": "the general requirement st. 2 and 3 depart from: no count; its relation to them (exceptions) is read in the record"
+        },
+        {
+          "article": "čl. 92 st. 3",
+          "status": "unsupported",
+          "why": "the six-year period is an outcome value (a deadline counted from entry into force), not a condition"
+        },
+        {
+          "article": "čl. 92 st. 4",
+          "status": "unsupported",
+          "why": "directors' mandates: another question, no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "lower": false
+              },
+              "point": [
+                20
+              ]
+            },
+            {
+              "assignment": 1,
+              "features": {
+                "lower": true
+              },
+              "point": [
+                20
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     }
   ]
 }
