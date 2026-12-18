@@ -524,6 +524,7 @@ import BihLaw.Findings.Bih0542
 import BihLaw.Findings.Bih0542CrossCheck
 import BihLaw.Findings.Bih0543
 import BihLaw.Findings.Bih0543CrossCheck
+import BihLaw.Findings.Bih0544
 
 /-!
 # BihLaw.Findings
