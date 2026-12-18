@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **183** (cross-checked: **183**) · Candidates: **144** · Rejected: **206**
+Certified: **188** (cross-checked: **188**) · Candidates: **139** · Rejected: **206**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
