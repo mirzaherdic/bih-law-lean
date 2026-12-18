@@ -312,10 +312,13 @@ import BihLaw.Findings.Bih0315
 import BihLaw.Findings.Bih0316
 import BihLaw.Findings.Bih0316CrossCheck
 import BihLaw.Findings.Bih0317
+import BihLaw.Findings.Bih0317CrossCheck
 import BihLaw.Findings.Bih0318
+import BihLaw.Findings.Bih0318CrossCheck
 import BihLaw.Findings.Bih0319
 import BihLaw.Findings.Bih0319CrossCheck
 import BihLaw.Findings.Bih0320
+import BihLaw.Findings.Bih0320CrossCheck
 import BihLaw.Findings.Bih0321
 import BihLaw.Findings.Bih0321CrossCheck
 import BihLaw.Findings.Bih0322
