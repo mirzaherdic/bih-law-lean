@@ -500,6 +500,9 @@ import BihLaw.Findings.Bih0539
 import BihLaw.Findings.Bih0539CrossCheck
 import BihLaw.Findings.Bih0540
 import BihLaw.Findings.Bih0540CrossCheck
+import BihLaw.Findings.Bih0541
+import BihLaw.Findings.Bih0542
+import BihLaw.Findings.Bih0543
 
 /-!
 # BihLaw.Findings
