@@ -777,8 +777,10 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
     old = folder / "meta.json"
     if old.exists():
         previous = json.loads(old.read_text(encoding="utf8"))
-        for key in ("norms_partial", "validity"):
-            if key in previous:
+        # kept from the earlier meta.json: what other sessions wrote (the extraction's scope, the dates; the first
+        # publication of a consolidated text, read in its own issue, MH-598)
+        for key in ("norms_partial", "validity", "published"):
+            if key in previous and key not in meta:
                 meta[key] = previous[key]
     old.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(f"{folder.relative_to(ROOT)}: {len(articles)} articles")

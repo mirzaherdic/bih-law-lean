@@ -12,7 +12,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 2 | 30 | 104 | 62 | 0 | 0 | 0 | 76 | 198 |
+| semantic | 2 | 30 | 104 | 60 | 0 | 0 | 0 | 78 | 196 |
 | finite_case | 3 | 30 | 139 | 101 | 0 | 0 | 0 | 1 | 273 |
 | threshold_grid | 3 | 30 | 159 | 75 | 0 | 2 | 4 | 1 | 267 |
 | dead_rule | 4 | 30 | 10 | 224 | 0 | 0 | 0 | 6 | 268 |
@@ -32,13 +32,13 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 103 | 227 | 0 | 12 | 26 | 82 | 340 |
-| elections | 0 | 0 | 1 | 7 | 0 | 1 | 0 | 1 | 8 |
+| elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 8 | 8 | 121 | 131 | 0 | 13 | 14 | 35 | 268 |
 | internal-affairs | 0 | 0 | 0 | 21 | 0 | 3 | 3 | 3 | 21 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 9 | 24 | 52 | 77 | 0 | 6 | 10 | 22 | 162 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
-| procurement | 0 | 0 | 63 | 137 | 0 | 7 | 19 | 44 | 200 |
+| procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
 | spatial-planning | 0 | 0 | 4 | 14 | 0 | 4 | 2 | 6 | 18 |
 | taxes | 0 | 112 | 63 | 146 | 0 | 16 | 10 | 53 | 321 |
@@ -53,7 +53,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | fbih | 17 | 112 | 81 | 250 | 0 | 22 | 18 | 60 | 460 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 0 | 48 | 122 | 282 | 0 | 24 | 28 | 86 | 452 |
+| state | 0 | 48 | 122 | 280 | 0 | 24 | 28 | 88 | 450 |
 
 ## Acts with recorded analysis
 
@@ -243,7 +243,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | `rs/zakon-o-zemljisnim-knjigama-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `state/izborni-zakon-bosne-i-hercegovine` | partial | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/izborni-zakon-bosne-i-hercegovine` | searched | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/odluka-o-koristenju-jedinstvenog-rjecnika-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -263,7 +263,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/pravilnik-o-pracenju-postupaka-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -326,5 +326,6 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 - `documentation/screening/mh-543.json (MH-543)`
 - `documentation/screening/mh-548.json (MH-548)`
 - `documentation/screening/mh-549.json (MH-549)`
+- `documentation/screening/mh-598.json (MH-598)`
 
-Findings named by `searched` entries (new or related): 195.
+Findings named by `searched` entries (new or related): 196.

@@ -258,14 +258,21 @@ def check_act(act: Act, warnings: list[str] | None = None) -> tuple[list[str], l
     for key in ("in_force", "applies_from", "ends"):
         if key not in v:
             problems.append(f"{name}: validity.{key} missing")
-    extra = set(v) - {"in_force", "applies_from", "ends", "provisions", "issue", "note"}
+    extra = set(v) - {"in_force", "applies_from", "ends", "provisions", "issue", "note", "enacted_by"}
     if extra:
         problems.append(f"{name}: unknown validity keys {sorted(extra)}")
+    # A consolidated text that keeps no final article of its own (USK spatial planning 8/25, MH-598): the act's
+    # dates are read in the final article of its first publication, an entry of amending_acts.jsonl.
+    enacted_by = v.get("enacted_by")
+    if enacted_by is not None and not any(a.get("act") == enacted_by for a in act.amending):
+        problems.append(f"{name}: enacted_by {enacted_by!r} has no entry in amending_acts.jsonl")
     published = check_published(f"{name}: published", act.meta.get("published"), problems)
     if published is None:
         unknown.append(f"{name}: published (no record from the gazette's act list)")
-    in_force = check_bound(act, f"{name}: in_force", v.get("in_force", {}), published, None, None, problems)
-    applies = check_bound(act, f"{name}: applies_from", v.get("applies_from", {}), published, in_force, None,
+    elif enacted_by is not None and act.meta.get("published", {}).get("issue") != enacted_by:
+        problems.append(f"{name}: enacted_by {enacted_by!r} is not the published issue")
+    in_force = check_bound(act, f"{name}: in_force", v.get("in_force", {}), published, None, enacted_by, problems)
+    applies = check_bound(act, f"{name}: applies_from", v.get("applies_from", {}), published, in_force, enacted_by,
                           problems)
     for key, date in (("in_force", in_force), ("applies_from", applies)):
         if date is None and isinstance(v.get(key), dict) and "unknown" in v[key]:

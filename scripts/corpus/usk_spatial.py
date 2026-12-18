@@ -74,9 +74,12 @@ NOTES: dict[str, list[str]] = {SLUG: [
     "cite the act) and the amending laws 3/16, 15/20, 10/22, 23/23, 7/24, 13/24 and 1/25; čl. 196 orders its "
     "publication. The consolidated text has no article on its own entry into force: its čl. 194 (the 2011 law's repeal "
     "of the Zakon o prostornom uređenju 9/02, 4/04 and the Zakon o građenju 6/05, 22/07) and the deadlines 'od dana "
-    "stupanja na snagu ovog Zakona' (čl. 25 st. (8), 64 st. (6), 82 st. (3), 126 st. (4), 128, 182–185, 189, 190, 192) "
-    "are those of the 2011 law; the first publication (10/11) and "
-    "the amending laws before 8/25 were not read, so meta.json has no 'published' date.",
+    "stupanja na snagu ovog Zakona' of čl. 64 st. (6), 82 st. (3), 128, 182–185, 189 and 192 are the 2011 law's "
+    "text; čl. 25 (with its st. (8)) and čl. 126 st. (4) are the text of the amending law 3/16 (MH-598). The 2011 law (10/11, 27. 6. 2011, in force 5. 7. 2011) and the amending laws before "
+    "8/25 were read in MH-598 (scripts/corpus/usk_spatial_history.py, amending_acts.jsonl): 'published' is the 2011 "
+    "law's, and 'validity' gives the act's dates and those of the paragraphs each amending law wrote. The 12/13 list "
+    "names a further amending law that 8/25 čl. 195 omits, the Zakon o izmjenama i dopunama 8/13 (20. 5. 2013); the "
+    "edits of every law are in documentation/leads/mh-598-usk-spatial-history.md.",
     "The one later amending law, the Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju (8/26, 14 "
     "April 2026, item 346; adopted by the Assembly at its 36th regular session on 24. 3. 2026 by the shortened "
     "procedure; in force on the eighth day after publication, čl. 5, so on 22. 4. 2026), is applied by hand (MH-154), "

@@ -223,7 +223,9 @@ def groups_of(act: validity.Act) -> list[Group]:
     title, gazette = meta.get("title", act.name), meta.get("gazette", "")
     label = f"{title} ({gazette})"
     act_review = any(r.startswith(f"{act.name}: applied from") for r in review)
-    groups = [Group("act", meta.get("published"), v["in_force"], v["applies_from"], v["ends"], "", label, act_review)]
+    enacted = f" of {v['enacted_by']}" if v.get("enacted_by") else ""
+    groups = [Group("act", meta.get("published"), v["in_force"], v["applies_from"], v["ends"], enacted, label,
+                    act_review)]
     for i, p in enumerate(v.get("provisions", []), 1):
         by = p.get("by")
         g_review = any(r.startswith(f"{act.name}: provisions[{i - 1}] (") for r in review)
@@ -240,7 +242,12 @@ def groups_of(act: validity.Act) -> list[Group]:
 def act_module(act: validity.Act, rel: str) -> str:
     meta = act.meta
     jurisdiction, rank = meta.get("jurisdiction") or rel.split("/")[0], meta.get("rank")
-    if jurisdiction not in JURISDICTIONS:
+    if jurisdiction.startswith("canton-"):
+        # corpus/canton-unsko-sanski -> `.canton "Unsko-sanski"`, as the finding modules write it (MH-598)
+        lean_jurisdiction = "canton " + lean_str(jurisdiction[len("canton-"):].capitalize())
+    elif jurisdiction in JURISDICTIONS:
+        lean_jurisdiction = jurisdiction
+    else:
         raise GenerationError(f"{rel}: jurisdiction {jurisdiction!r} not supported")
     if rank not in RANKS:
         raise GenerationError(f"{rel}: rank {rank!r} not one of {sorted(RANKS)}")
@@ -256,7 +263,7 @@ def act_module(act: validity.Act, rel: str) -> str:
             f"namespace {NAMESPACE}.{name}\n\nopen BihLaw\n\n"
             f"/-- Where the dates are written: an article of the act, or of an amending act ('čl. 5 of 103/26'). -/\n"
             f"def src (article : String) : Source :=\n"
-            f"  {{ jurisdiction := .{jurisdiction}, rank := .{rank}, act := {lean_str(title)},\n"
+            f"  {{ jurisdiction := .{lean_jurisdiction}, rank := .{rank}, act := {lean_str(title)},\n"
             f"    gazette := {lean_str(gazette)}, article }}\n\n"
             f"{body}\nend {NAMESPACE}.{name}\n")
 
