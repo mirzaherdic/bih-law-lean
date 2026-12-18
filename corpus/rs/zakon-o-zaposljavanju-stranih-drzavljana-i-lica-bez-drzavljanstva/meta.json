@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o zapošljavanju stranih državljana i lica bez državljanstva",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 24/09, 117/11, 56/22",
+  "published": {
+    "issue": "24/09",
+    "date": "2009-04-01",
+    "source": "act list of Službeni glasnik Republike Srpske 24/09 ('01. април 2009.', gazette_toc.py)"
+  },
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip",
+    "https://faolex.fao.org/docs/pdf/bih205511.pdf",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakona%20o%20dop%20Zakona%20o%20zaposljavanju%20stranih%20drzavljanja_la.zip"
+  ],
+  "fetched_at": "2026-12-18T19:41:25Z",
+  "consolidated": false,
+  "articles": 18,
+  "notes": [
+    "Not an official consolidated text: the original Zakon o zapošljavanju stranih državljana i lica bez državljanstva (Službeni glasnik Republike Srpske 24/09; adopted 11 March 2009, Broj: 01-398/09; in force on the eighth day after publication, čl. 18; published 1 April 2009) with the Zakon o izmjeni i dopuni (117/11; adopted 3 November 2011, Broj: 01-1711/11, published 25 November 2011, in force on the eighth day after publication, its čl. 3) and the Zakon o dopunama (56/22; adopted 1 June 2022, Broj: 02/1-021-573/22, published 14 June 2022, in force on the eighth day after publication, its čl. 3) applied by scripts/corpus/rs_education_witnesses.py (MH-580). No other amending act: the act lists of Službeni glasnik Republike Srpske 2009-2026 (gazette_toc.py --gazette rs --match 'ZAPOSLJAVANJU STRANIH' --match 'STRANIH DRZAVLJANA', read 2026-12-18) list 24/09, 117/11, 56/22 and, every year, the Government's decision on the annual quota of work permits (čl. 5 st. 3), no other law (issues listing no act and not conclusive from their PDF: 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104); the National Assembly's list of adopted laws (filters 'zapošljavanju stranih', 'stranih', 'bez državljanstva', read 2026-12-18) shows 24/09, 56/22 and the laws of the earlier act (97/04, 96/05, 123/06) that čl. 17 repealed.",
+    "Sources. 24/09: the Assembly's adopted Latin text (law page 'Zakon o zapošljavanju stranih državljana i lica bez državljanstva', gazette 24/09, 'Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip', a legacy Word .doc read by doc_text.py, which loses Word's list numbering: this text types its labels '(1)', 'a)' itself). Not checked against the 24/09 gazette page, which could not be found on an official site (the gazette's own database needs a login). 117/11: the Assembly's list has no page for it; its text is read from a copy of the gazette page (Cyrillic, text layer, with the promulgation decree Ukaz 01-020-3052/11) in FAOLEX, the free legal database of the UN Food and Agriculture Organization (faolex.fao.org/docs/pdf/bih205511.pdf), not a BiH official site; it was used because no official copy was found, and the 56/22 law, whose citation of the act names '24/09 i 117/11' and whose čl. 2 adds words after 'Srpske' in čl. 6 st. 1 tač. d) as 117/11 worded it, agrees with it. Its inserted text is transliterated to Latin (rs_education.as_latin) and so applied. 56/22: the Assembly's adopted Latin text (legacy .doc), not checked against its gazette page.",
+    "Language as published in the adopted text: ijekavian, Latin script; list items are lettered in the Cyrillic order (a, b, v, g, d, đ, e, ž, z, i, j, k, l, lj, m, n, nj, o, p, r). Typing slips of the adopted text are kept ('Repulike' in čl. 10 tač. p).",
+    "Amendments applied by scripts/corpus/rs_education_witnesses.py (amend.py, edits in scripts/corpus/amendments/rs-zakon-o-zaposljavanju-stranih-drzavljana-i-lica-bez-drzavljanstva.json; every inserted text was found in the amending act): 117/11 čl. 1: replace čl. 6; 117/11 čl. 2: insert_paragraph čl. 10; 56/22 čl. 1: insert_paragraph čl. 5; 56/22 čl. 2: replace čl. 6; 56/22 čl. 2: replace čl. 6; 56/22 čl. 2: replace čl. 6; 56/22 čl. 2: replace čl. 6; 56/22 čl. 2: replace čl. 6; 56/22 čl. 2: insert_paragraph čl. 6."
+  ]
+}
