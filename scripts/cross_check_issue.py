@@ -33,6 +33,9 @@ def corpus_dirs() -> dict[tuple, str]:
 def folder(jurisdiction: str, act: str, dirs: dict[tuple, str], gazette: str = "") -> str:
     # norms may add a note in parentheses after the title: "… (international treaty)"
     plain = re.sub(r"\s*\([^()]*\)\s*$", "", act)
+    # findings write a canton "canton:Posavski", its meta.json "canton-posavski"
+    if jurisdiction.startswith("canton:"):
+        jurisdiction = "canton-" + jurisdiction[len("canton:"):].strip().lower().replace(" ", "-")
     found = (dirs.get((jurisdiction, act, gazette)) or dirs.get((jurisdiction, plain, gazette))
              or dirs.get((jurisdiction, act)) or dirs.get((jurisdiction, plain)))
     return f"`{found}/articles.jsonl`" if found else "not found by title: look it up in `corpus/INDEX.md`"
