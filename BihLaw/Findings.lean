@@ -442,12 +442,15 @@ import BihLaw.Findings.Bih0453
 import BihLaw.Findings.Bih0454
 import BihLaw.Findings.Bih0455
 import BihLaw.Findings.Bih0465
+import BihLaw.Findings.Bih0465CrossCheck
 import BihLaw.Findings.Bih0466
 import BihLaw.Findings.Bih0466CrossCheck
 import BihLaw.Findings.Bih0467
+import BihLaw.Findings.Bih0467CrossCheck
 import BihLaw.Findings.Bih0469
 import BihLaw.Findings.Bih0469CrossCheck
 import BihLaw.Findings.Bih0470
+import BihLaw.Findings.Bih0470CrossCheck
 import BihLaw.Findings.Bih0474
 import BihLaw.Findings.Bih0474CrossCheck
 import BihLaw.Findings.Bih0475
@@ -455,6 +458,7 @@ import BihLaw.Findings.Bih0475CrossCheck
 import BihLaw.Findings.Bih0478
 import BihLaw.Findings.Bih0478CrossCheck
 import BihLaw.Findings.Bih0481
+import BihLaw.Findings.Bih0481CrossCheck
 import BihLaw.Findings.Bih0482
 import BihLaw.Findings.Bih0482CrossCheck
 import BihLaw.Findings.Bih0487
@@ -466,6 +470,7 @@ import BihLaw.Findings.Bih0503CrossCheck
 import BihLaw.Findings.Bih0505
 import BihLaw.Findings.Bih0505CrossCheck
 import BihLaw.Findings.Bih0506
+import BihLaw.Findings.Bih0506CrossCheck
 import BihLaw.Findings.Bih0519
 import BihLaw.Findings.Bih0519CrossCheck
 import BihLaw.Findings.Bih0520
