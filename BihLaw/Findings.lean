@@ -445,10 +445,15 @@ import BihLaw.Findings.Bih0503CrossCheck
 import BihLaw.Findings.Bih0505
 import BihLaw.Findings.Bih0505CrossCheck
 import BihLaw.Findings.Bih0519
+import BihLaw.Findings.Bih0519CrossCheck
 import BihLaw.Findings.Bih0520
+import BihLaw.Findings.Bih0520CrossCheck
 import BihLaw.Findings.Bih0521
+import BihLaw.Findings.Bih0521CrossCheck
 import BihLaw.Findings.Bih0522
+import BihLaw.Findings.Bih0522CrossCheck
 import BihLaw.Findings.Bih0523
+import BihLaw.Findings.Bih0523CrossCheck
 import BihLaw.Findings.Bih0524
 import BihLaw.Findings.Bih0525
 import BihLaw.Findings.Bih0526
