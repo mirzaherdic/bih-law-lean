@@ -17,6 +17,9 @@ Second formalization, written without reading `BihLaw.Findings.Bih0500` or the f
 * čl. 32 st. 7 (general condition of every deduction): "Pravo na odbitak ulaznog poreza obveznik može ostvariti
   samo ako posjeduje: 1. fakturu izdatu od strane drugog obveznika na kojoj je iskazan PDV …; 2. dokument koji se
   odnosi na uvoz dobara …". Encoded as a condition of the law's permission.
+* čl. 81: "Član 37. ovog zakona ne primjenjuje se na dobra na zalihama, koja su nabavljena prije 1.1.2006.
+  godine." An exception (added after the comparison with the first module, which found it; it does not touch the
+  witness).
 
 *Reading.* The right covers all goods in stock on the day before first registration; the law sets no limit on
 when they were acquired.
@@ -57,6 +60,8 @@ structure Situation where
   fromRegisteredOrImported : Bool
   /-- whole months between the supply or import and the registration -/
   monthsBeforeRegistration : Nat
+  /-- the goods were acquired before 1.1.2006 (Zakon čl. 81) -/
+  acquiredBefore2006 : Bool
   deriving Repr, DecidableEq
 
 /-- Whether the person deducts (proportionally) the input tax on those goods. -/
@@ -71,12 +76,19 @@ def pravilnik (article : String) : Source :=
     gazette := "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
     article }
 
+/-- Zakon čl. 81: "Član 37. ovog zakona ne primjenjuje se na dobra na zalihama, koja su nabavljena prije
+1.1.2006. godine." -/
+def before2006 : Exception Situation :=
+  { source := zakon "čl. 81", holds := fun s => s.acquiredBefore2006 = true }
+
 /-- Zakon čl. 37 st. 1 (with čl. 32 st. 7): "Svako lice koje se registrira kao PDV obveznik ima pravo na
 proporcionalni odbitak ulaznog poreza na dobra koja ima na zalihama na dan prije nego što se prvi put registrira".
-Conditions: first registration, goods in stock the day before, invoice or import document. Permission: deduct. -/
+Conditions: first registration, goods in stock the day before, invoice or import document. Exception: čl. 81.
+Permission: deduct. -/
 def lawRight : Norm Situation Conduct :=
   { source := zakon "čl. 37 st. 1",
     scope := fun s => s.registersFirstTime = true ∧ s.inStockDayBefore = true ∧ s.hasInvoiceOrImportDoc = true,
+    exceptions := [before2006],
     deontic := .permission fun _ c => c = true }
 
 /-- Pravilnik čl. 77 st. 4 with st. 7: the deduction only "pod uslovom da su dobra na zalihi: (a) … (b) bila
@@ -92,10 +104,14 @@ def bylawLimit : Norm Situation Conduct :=
 stock. -/
 def witness : Situation :=
   { registersFirstTime := true, inStockDayBefore := true, hasInvoiceOrImportDoc := true,
-    fromRegisteredOrImported := true, monthsBeforeRegistration := 24 }
+    fromRegisteredOrImported := true, monthsBeforeRegistration := 24, acquiredBefore2006 := false }
 
-theorem law_applies : lawRight.applies witness :=
-  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩
+theorem law_applies : lawRight.applies witness := by
+  refine ⟨⟨rfl, rfl, rfl⟩, ?_⟩
+  intro e he
+  simp only [lawRight, List.mem_singleton] at he
+  subst he
+  simp [before2006, witness]
 
 theorem bylaw_applies : bylawLimit.applies witness :=
   Norm.applies_of_no_exceptions rfl (by simp [bylawLimit, witness])
@@ -121,5 +137,10 @@ theorem no_collision_within_year :
     ¬ Collide lawRight bylawLimit { witness with monthsBeforeRegistration := 12 } := by
   intro ⟨_, ⟨h, _⟩, _⟩
   exact h.2.2 ⟨rfl, by decide⟩
+
+/-- Goods acquired before 1.1.2006 are outside čl. 37 (čl. 81): no collision. -/
+theorem no_collision_before_2006 :
+    ¬ Collide lawRight bylawLimit { witness with acquiredBefore2006 := true } :=
+  fun ⟨⟨_, hall⟩, _⟩ => hall before2006 (List.mem_singleton.mpr rfl) rfl
 
 end BihLaw.Findings.Bih0500CrossCheck
