@@ -76,8 +76,6 @@ structure Situation where
   areaTeacherIndefinite : Bool
   /-- a primary teacher of the local self-government unit for whose work the need ceased -/
   primaryTeacher : Bool
-  /-- that primary teacher has a contract of indefinite duration with their school -/
-  primaryTeacherIndefinite : Bool
   /-- the teacher concerned agrees to the assignment (law čl. 107 st. 3) -/
   teacherAgrees : Bool
   /-- the hours are needed because of a sudden absence that cannot wait (law čl. 109 st. 1) -/
@@ -107,11 +105,14 @@ def suddenAbsenceException : Exception Situation :=
   { source := zsov "čl. 109 st. 1", holds := fun s => s.suddenAbsence = true }
 
 /-- Some teacher the law lets the director assign before the competition: of čl. 107 st. 1 t. 1 or t. 2 (st. 4)
-or of st. 5, each with a contract of indefinite duration (st. 2). -/
+with a contract of indefinite duration (st. 2, which speaks of "radnika iz stava 1."), or a primary teacher of
+st. 5, for whom the law states no contract condition. (The blind version also required the primary teacher's
+contract to be of indefinite duration; corrected after the comparison with `BihLaw.Findings.Bih0308`, whose
+reading follows the text. The witness has no primary teacher, so the proof is unchanged.) -/
 def lawAssignable (s : Situation) : Prop :=
   (s.schoolTeacherWithoutNorm = true ∧ s.schoolTeacherIndefinite = true) ∨
     (s.areaTeacher = true ∧ s.areaTeacherIndefinite = true) ∨
-    (s.primaryTeacher = true ∧ s.primaryTeacherIndefinite = true)
+    s.primaryTeacher = true
 
 /-- Law čl. 106 st. 1 with čl. 107 st. 1, 2, 4, 5: a vacant post of a teacher in a secondary school, with no
 teacher assignable under čl. 107, is filled by a public competition. Exception: čl. 109 st. 1. -/
@@ -139,7 +140,7 @@ full norm on a fixed-term contract, who agrees; no sudden absence. -/
 def witness : Situation :=
   { secondarySchool := true, surplusHours := true, schoolTeacherWithoutNorm := true,
     schoolTeacherIndefinite := false, areaTeacher := false, areaTeacherIndefinite := false,
-    primaryTeacher := false, primaryTeacherIndefinite := false, teacherAgrees := true,
+    primaryTeacher := false, teacherAgrees := true,
     suddenAbsence := false }
 
 theorem law_applies (s : Situation) (h : lawCompetition.scope s) (ha : s.suddenAbsence = false) :
