@@ -33,8 +33,8 @@ of employment (counted from the day of employment).
 
 **Situation.** An educator (or stručni saradnik) with higher education and six months' experience outside a
 preschool institution, without the examination, employed in an RS preschool institution for the first
-time, who does direct educational work from the day of employment without interruption (so months of
-direct educational work and months since employment are the same).
+time, who did no direct educational work before and does it from the day of employment without
+interruption (so months of direct educational work and months since employment are the same).
 
 **Reading.** "Nakon jedne godine, a prije isteka druge godine" is read as a period: the examination is
 passed after the first year of direct educational work and before the end of the second, not earlier. A
@@ -44,6 +44,14 @@ there would be no conflict: this is the reading the proof depends on. "U roku od
 at most ten months after employment. The person is one who "prvi put zasniva radni odnos u predškolskoj
 ustanovi": the six months' experience of RS čl. 69 st. 1 was gained outside such an institution. Neither
 law yields to the other.
+
+**Changed after the comparison.** The blind version's witness had worked six months in a primary school,
+and `directWorkFromStart` only said direct work runs from the day of employment. Work in a school may be
+"neposredni odgojno-obrazovni rad"; if earlier direct educational work counts towards the framework year,
+it shifts the period and can leave a time of passing that honours both (the first module's
+`no_collision_with_prior_work`). The condition now says the person did no direct educational work before
+this employment, and the witness worked six months in a centre for social work, which is not educational
+work.
 -/
 
 namespace BihLaw.Findings.Bih0348CrossCheck
@@ -66,7 +74,8 @@ structure Situation where
   sixMonthsOutside : Bool
   /-- the person had not passed the professional examination when employed -/
   noExamYet : Bool
-  /-- direct educational work runs from the day of employment without interruption -/
+  /-- no direct educational work before this employment; direct educational work runs from the day of
+  employment without interruption (so months since employment are months of direct educational work) -/
   directWorkFromStart : Bool
   deriving Repr, DecidableEq
 
@@ -105,8 +114,8 @@ def rsTenMonths : Norm Situation Conduct :=
       s.sixMonthsOutside = true ∧ s.noExamYet = true,
     deontic := .duty fun _ c => c.passed = true ∧ c.months ≤ 10 }
 
-/-- The witness: in 2026 a graduate pedagogue who worked six months in a primary school, without the
-examination, is employed as stručni saradnik in an RS kindergarten (registered for preschool education),
+/-- The witness: in 2026 a graduate pedagogue who worked six months in a centre for social work (no
+educational work), without the examination, is employed as stručni saradnik in an RS kindergarten (registered for preschool education),
 the first employment in a preschool institution, working directly with children from the first day. -/
 def witness : Situation :=
   { registeredPreschool := true, rsPreschool := true, educationalStaff := true,

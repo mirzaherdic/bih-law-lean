@@ -37,9 +37,16 @@ BiH 18/03):
 **Reading.** Brčko čl. 61 names no level of education, so it covers primary education; within the Brčko
 law it is the special rule for foreign and stateless pupils against the general čl. 8 st. 3 (one act, so
 specialis, not posterior, orders them), and the District may charge them. A reading of čl. 61 as limited
-to secondary education, in order to agree with čl. 8 st. 3, would remove the conflict; it is not taken,
-because čl. 61 sits among provisions on enrolment from the entities and abroad that cover both levels (čl.
-60) and its words are general. The state rule's "svoj djeci" with čl. 16 st. 6 covers every person under
+to secondary education, in order to agree with čl. 8 st. 3, would remove the conflict. The blind version
+did not take it, giving as reason that čl. 61 sits among provisions on enrolment from the entities and
+abroad that cover both levels (čl. 60), and that its words are general.
+
+**Corrected after the comparison.** That reason was wrong: čl. 60 concerns enrolment in secondary school
+only (st. 1: pupils from the entities "upisuju se u srednju školu"; st. 2: pupils who finished primary
+school abroad), and čl. 58 to 63 all sit in DIO ČETVRTI, GLAVA II "UPIS UČENIKA U SREDNJU ŠKOLU". With that
+placement and čl. 8 st. 3 of the same act, the secondary-only reading is at least as strong as the general
+one, and on it there is no collision (the first module's `no_collision_secondaryOnly`). This module proves
+the conflict on the general reading only; the finding is not certified on it (`findings/findings.json`). The state rule's "svoj djeci" with čl. 16 st. 6 covers every person under
 18, whatever the citizenship. Neither law yields to the other; the Brčko treaty clause does not refer to
 the Okvirni zakon.
 -/

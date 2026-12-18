@@ -52,9 +52,13 @@ educator under the state law (čl. 54 st. 1 needs higher education), not one of 
 st. 2, without higher education, so čl. 30 admits the person only as an assistant or volunteer. The
 conflict depends on reading čl. 29 st. 2 as closed (who carries out programmes) and on reading "drugo
 lice" as reaching persons without higher education (the RS text names no level; persons with higher
-education of the other two groups are listed separately). "Osposobljeno za rad u vaspitno-obrazovnom
-procesu" is a fact about the person's training, checked through the minister's prior consent; encoded as a
-fact, the consent as a condition. Neither law yields to the other.
+education of the other two groups are listed separately). Neither law yields to the other.
+
+**Changed after the comparison.** The blind version encoded "osposobljeno za rad u vaspitno-obrazovnom
+procesu" as a plain fact (`trained : Bool`). The law names no level or kind of training, and the minister
+judges it when giving the prior consent: a condition only a body can decide, so an `OpenTerm`
+(docs/method.md, "Open terms"), as the first module has it. `conflict` now takes `qualified.Holds witness`
+as a hypothesis; nothing else changed.
 -/
 
 namespace BihLaw.Findings.Bih0346CrossCheck
@@ -82,8 +86,6 @@ structure Situation where
   noEducatorAvailable : Bool
   /-- the person meets the conditions for a stručni saradnik or is a class teacher (RS čl. 30 st. 5) -/
   saradnikOrClassTeacher : Bool
-  /-- the person is trained for work in the educational process (RS čl. 30 st. 5) -/
-  trained : Bool
   /-- the minister gave prior consent (RS čl. 30 st. 5) -/
   ministerConsent : Bool
   /-- fit for work and without the convictions of RS čl. 30 st. 4 -/
@@ -126,13 +128,20 @@ def stateWho : Norm Situation Conduct :=
     deontic := .duty fun s c =>
       c.carriesOut = true → (s.educator = true ∨ s.listedSpecialist = true) ∧ s.higherEducation = true }
 
+/-- RS čl. 30 st. 5: "drugo lice osposobljeno za rad u vaspitno-obrazovnom procesu". -/
+def qualified : OpenTerm Situation :=
+  { term := "drugo lice osposobljeno za rad u vaspitno-obrazovnom procesu",
+    source := zpvo "čl. 30 st. 5",
+    decidedBy := "the RS minister, when giving the prior consent st. 5 requires",
+    why := "the law names no level or kind of training for 'drugo lice'" }
+
 /-- RS čl. 30 st. 5: where no educator can be engaged, the programme "može da realizuje … uz prethodnu
 saglasnost ministra i drugo lice osposobljeno za rad u vaspitno-obrazovnom procesu koje ispunjava uslove u
 vezi sa radnim sposobnostima iz stava 4". Conditions: the programme of st. 1, no educator available,
-trained, the minister's prior consent, fit and without convictions. -/
+trained (open term), the minister's prior consent, fit and without convictions. -/
 def rsOtherPerson : Norm Situation Conduct :=
   { source := zpvo "čl. 30 st. 5",
-    scope := fun s => s.rsProgramme = true ∧ s.noEducatorAvailable = true ∧ s.trained = true ∧
+    scope := fun s => s.rsProgramme = true ∧ s.noEducatorAvailable = true ∧ qualified.Holds s ∧
       s.ministerConsent = true ∧ s.fitAndClean = true,
     deontic := .permission fun _ c => c.carriesOut = true }
 
@@ -144,7 +153,7 @@ employed in 2007. -/
 def witness : Situation :=
   { registeredPreschool := true, rsProgramme := true, educator := false, listedSpecialist := false,
     higherEducation := false, longService := false, employedAtEntryIntoForce := false,
-    noEducatorAvailable := true, saradnikOrClassTeacher := false, trained := true,
+    noEducatorAvailable := true, saradnikOrClassTeacher := false,
     ministerConsent := true, fitAndClean := true }
 
 theorem state_applies : stateWho.applies witness := by
@@ -153,14 +162,14 @@ theorem state_applies : stateWho.applies witness := by
   simp only [stateWho, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at he
   rcases he with rfl | rfl <;> simp [longServiceEx, transitionalEx, witness]
 
-theorem rs_applies : rsOtherPerson.applies witness :=
-  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl, rfl⟩
+theorem rs_applies (h : qualified.Holds witness) : rsOtherPerson.applies witness :=
+  Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, h, rfl, rfl⟩
 
 /-- A person without higher education, neither educator nor listed specialist, carrying out the programme
 for children before school with the minister's consent: allowed by RS čl. 30 st. 5, excluded by Okvirni
-zakon čl. 29 st. 2 and čl. 30. Genuine. -/
-theorem conflict : GenuineConflict stateWho rsOtherPerson :=
-  ⟨witness, ⟨state_applies, rs_applies, ⟨⟨true⟩, rfl, by decide⟩⟩,
+zakon čl. 29 st. 2 and čl. 30, once the minister has judged the person trained. Genuine. -/
+theorem conflict (h : qualified.Holds witness) : GenuineConflict stateWho rsOtherPerson :=
+  ⟨witness, ⟨state_applies, rs_applies h, ⟨⟨true⟩, rfl, by decide⟩⟩,
     unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
 
 end BihLaw.Findings.Bih0346CrossCheck
