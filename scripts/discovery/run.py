@@ -1586,8 +1586,10 @@ def situation_text(sch: dict) -> list[str]:
         lines.append(f"  {m['field']} : Nat")
     lines += ["  deriving DecidableEq, Repr", ""]
     read = " else ".join(f"if i = {i} then s.{f}" for i, f in enumerate(fields[:-1]))
-    read = (read + f" else s.{fields[-1]}") if n > 1 else f"s.{fields[0]}"
-    if n == 1:
+    read = (read + f" else s.{fields[-1]}") if n > 1 else f"s.{fields[0]}" if n == 1 else "0"
+    if n == 0:  # MH-155: a schedule of features only; the grid has the one empty point
+        proof = ["    simp [Text.measures] at hi"]
+    elif n == 1:
         proof = ["    have : i = 0 := by simp [Text.measures] at hi; omega", "    subst this; rfl"]
     else:
         alts = " ∨ ".join(f"i = {i}" for i in range(n))

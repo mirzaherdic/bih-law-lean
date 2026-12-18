@@ -20,6 +20,8 @@ import BihLaw.Discovery.UskPson40
 import BihLaw.Discovery.UskPson41
 import BihLaw.Discovery.UskPspo12
 import BihLaw.Discovery.UskZoo167
+import BihLaw.Discovery.UskZpug161
+import BihLaw.Discovery.UskZpug64
 import BihLaw.Discovery.UskZso155
 import BihLaw.Discovery.Zbanke90
 import BihLaw.Discovery.Zbanke94

@@ -350,6 +350,128 @@
       }
     },
     {
+      "schedule": "usk-zpug-161",
+      "pair": [
+        "čl. 140 st. 2",
+        "čl. 161 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "clan1401": false,
+          "uvjerenje": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskZpug161",
+        "theorem": "BihLaw.Discovery.UskZpug161.genuine_c140_2_c161_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0548",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "USK Zakon o prostornom uređenju i građenju čl. 140 st. 1–2 and čl. 161 st. 1 tač. a: čl. 140 st. 2 and čl. 161 st. 1 both apply at  (clan1401 = false, uvjerenje = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+            "article": "čl. 140 st. 2",
+            "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+            "quote": "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim, uz posjedovanje dokaza o pravu građenja za predmetnu parcelu, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+            "article": "čl. 161 st. 1",
+            "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+            "quote": "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog dijela u slučaju: a) da nije pribavljeno odobrenje za upotrebu za građevinu ili njen dio, osim za građevine iz člana 140. stav (1) ovog Zakona,"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-zpug-161: at  (clan1401 = false, uvjerenje = true) both čl. 140 st. 2 and čl. 161 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation is a building in use with no use permit obtained, the condition of čl. 161 st. 1 tač. a ('da nije pribavljeno odobrenje za upotrebu'), so that condition holds in every situation of the schedule; st. 1 tač. b and c (danger, trial run) are other grounds and are left out (outside). čl. 161 st. 1 tač. a names its one exception in its own words ('osim za građevine iz člana 140. stav (1) ovog Zakona'), so it is written as the test clan1401 = false of the rule, not as an exception from another provision. It names no exception for the buildings of čl. 140 st. 2. The outcomes exclude each other for one building (Outcomes.exact): čl. 140 says no use permit is to be issued for the building (it may be used without one); čl. 161 st. 1 makes the inspector order its use prohibited because it has none ('ima pravo i dužnost', a duty). Not modelled: čl. 161 st. 1 tač. b (a ground of its own (danger), an open term decided by the inspector, not tied to the use permit; not in the situation type); čl. 129 st. 1 (the general prohibition of use before the use permit, of which čl. 140 st. 1 and 2 are the special cases (read: lex specialis, the same act); its outcome is written in other words than either value here, so it is not a rule of this schedule).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-zpug-64",
+      "pair": [
+        "čl. 64 st. 3",
+        "čl. 64 st. 4"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "kanton": false,
+          "opcine": true,
+          "okolis": true,
+          "infra": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskZpug64",
+        "theorem": "BihLaw.Discovery.UskZpug64.genuine_c64_3_c64_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0547",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "USK Zakon o prostornom uređenju i građenju čl. 64 st. 3–4: čl. 64 st. 3 and čl. 64 st. 4 both apply at  (kanton = false, opcine = true, okolis = true, infra = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+            "article": "čl. 64 st. 3",
+            "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+            "quote": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: a) izgradnju građevina i vršenje drugih zahvata od značaja za Kanton, b) izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina, c) izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona"
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+            "article": "čl. 64 st. 4",
+            "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+            "quote": "Iznimno, od odredbi stava (3) tačka b) ovoga člana za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje lokacijske informacije se podnosi općinskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-zpug-64: at  (kanton = false, opcine = true, okolis = true, infra = true) both čl. 64 st. 3 and čl. 64 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: No measure: the provisions sort requests by yes/no features only. Which buildings are of significance for the Canton or may affect its environment considerably (tač. a, c) the Government determines by a regulation (st. 6); the features take its answer as given. st. 3 tač. a and c are one rule with two alternatives (the lead-in 'podnosi se Ministarstvu za:' is common to both); st. 4 is a rule of its own (it states where the request is filed) whose cases are the tač. b cases ('od odredbi stava (3) tačka b)': two or more municipalities) of transport, communal and energy infrastructure. St. 4 names tač. b as what it departs from, not tač. a or c; whether it also reaches a building that falls under tač. a or c as well is what the search asks. The outcome is the body the request is filed with and that issues the location information (st. 5, st. 7); the two values exclude each other for one request (Outcomes.exact). St. 4 speaks of 'dio infrastrukture koji se odnosi na područje te općine': the situation is the request for that part, which keeps the features of the whole building. Not modelled: čl. 64 st. 3 tač. b (tač. b shares the paragraph and its lead-in with tač. a and c, and a schedule takes one rule per citation, so tač. b is not a rule here; its relation to st. 4 is the express exception 'Iznimno, od odredbi stava (3) tačka b) ovoga člana' and was read: for transport, communal and energy infrastructure over two or more municipalities st. 4 displaces tač. b, so the two never collide); čl. 64 st. 3 tač. c (the buildings the federal Uredba covers get their location information from the Federal Ministry, outside this act; the feature 'okolis' is read for the other buildings only, as tač. c says); čl. 71 st. 4 (the same structure for the urban planning consent (čl. 71 st. 3 with čl. 64 st. 3, and the exception of st. 4 with the further condition of a separate functional unit) is not in this schedule: čl. 71 st. 3 names the cases only by reference ('definisane članom 64. stav (3)'), so its quote holds no feature words; it was read by hand against the result of this schedule).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-zso-155",
       "pair": [
         "čl. 155 st. 1 tač. b",
