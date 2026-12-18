@@ -50,9 +50,11 @@ later (`dutyStart ≤ alignDay`).
 **Reading.** čl. 223a is an article *of the act*: 59/26 inserts it into the Zakon o zdravstvenoj zaštiti
 among its transitional provisions, so "stupanja na snagu ovog zakona" is the act's entry into force under
 its čl. 229, as "sa odredbama ovog zakona" in the same sentence is the act's provisions. Read as the entry
-into force of 59/26, the duty is meetable (`amending_law_reading_meetable`); st. 1 of the same article (on
-internships begun before "stupanja na snagu ovog zakona", which makes sense only for 59/26's shorter
-internships) shows the legislator meant that. The finding rests on the text as written.
+into force of 59/26, the duty is meetable (`amending_law_reading_meetable`), and st. 1 of the same article
+(internship procedures begun before "stupanja na snagu ovog zakona" end under the earlier rules) reads most
+naturally of 59/26's shorter internships: the legislator very likely meant that. On the literal reading st. 1
+still has a meaning (it keeps the pre-2022 rules for procedures begun before 24 June 2022), so it does not
+force the other reading. The finding rests on the text as written.
 -/
 
 namespace BihLaw.Findings.Bih0424CrossCheck
