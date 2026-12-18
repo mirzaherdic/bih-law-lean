@@ -605,5 +605,22 @@ class SecondaryActTest(unittest.TestCase):
             self.assertIn(gazette, text)
 
 
+class ExcerptSequenceTest(unittest.TestCase):
+    """rs_education.excerpt_sequence (MH-584): an excerpt numbers each kept chapter without a gap from its first article."""
+
+    @staticmethod
+    def arts(*ids):
+        return [{"article": f"čl. {i}", "paragraphs": ["…"]} for i in ids]
+
+    def test_gaps_between_chapters_are_allowed(self):
+        self.assertEqual(rs_education.excerpt_sequence(self.arts(123, 124, 125, 165, 166, 166, "166a"),
+                                                       {"čl. 123", "čl. 165"}),
+                         ["čl. 166 follows čl. 166"])
+        self.assertEqual(rs_education.excerpt_sequence(self.arts(123, 124, "124a", 165, 166), {"čl. 123", "čl. 165"}), [])
+
+    def test_gap_inside_a_chapter_is_reported(self):
+        self.assertEqual(rs_education.excerpt_sequence(self.arts(165, 166, 168), {"čl. 165"}), ["čl. 168 follows čl. 166"])
+
+
 if __name__ == "__main__":
     unittest.main()
