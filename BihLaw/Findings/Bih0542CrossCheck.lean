@@ -49,6 +49,12 @@ employees in an entity's transitional period (an `Exception`; the witness is not
 names no other qualification for the leader of such a group (vaspitači are qualified under čl. 53 st. 1, but
 st. 3 does not require one). So a trained person with a secondary qualification may lead the group.
 
+*After the comparison (MH-585).* This module first encoded "obučena" as a plain `Bool` the witness set to true.
+The law names no training, level or certificate, so whether a person is trained is for the institution that
+engages the person to judge (st. 2, "što se određuje na osnovu konkretnih potreba"): an open term. Encoding it as a
+fact hid that determination (docs/method.md, "Open terms"); the first module's reading is right and is taken here
+(`trained`, an `OpenTerm`; `conflict` takes `trained.Holds witness` as a hypothesis). Nothing else was changed.
+
 **Conduct.** The person who leads the group in the programme (who carries it out, not an assistant).
 -/
 
@@ -90,8 +96,6 @@ structure Person where
   listedSpecialist : Bool
   /-- visoka stručna sprema -/
   higherEducation : Bool
-  /-- trained ("obučeno") for the programme (RS čl. 28 st. 3) -/
-  trained : Bool
   /-- no conviction and not in the register of RS čl. 28 st. 4 -/
   cleanRecord : Bool
   deriving Repr, DecidableEq
@@ -109,6 +113,13 @@ def ozpo (article : String) : Source :=
 def zpvoRS (article : String) : Source :=
   { jurisdiction := .rs, rank := .law, act := "Zakon o predškolskom vaspitanju i obrazovanju",
     gazette := "Službeni glasnik Republike Srpske 100/25, 59/26", article }
+
+/-- RS čl. 28 st. 3: "obučena fizička lica". -/
+def trained : OpenTerm Person :=
+  { term := "obučena fizička lica"
+    source := zpvoRS "čl. 28 st. 3"
+    decidedBy := "the institution that engages the person (čl. 28 st. 2: 'određuje se na osnovu konkretnih potreba')"
+    why := "the law names no training, level of education or certificate for the persons who lead the groups" }
 
 /-- Okvirni zakon čl. 54 st. 3: the entity's transitional period for employees with an inadequate
 qualification. -/
@@ -129,11 +140,12 @@ def stateWho : Norm Situation Conduct :=
 
 /-- RS čl. 28 st. 3 (with st. 1 and 4): "Specijalizovani razvojni programi mogu biti programi za vaspitne grupe
 koje vode obučena fizička lica …". Conditions: a specialised development programme in an RS institution.
-Permission: the group is led by a trained natural person without the convictions of st. 4. -/
+Permission: the group is led by a natural person the institution judges trained (open term) and without the
+convictions of st. 4. -/
 def rsTrained : Norm Situation Conduct :=
   { source := zpvoRS "čl. 28 st. 3",
     scope := fun s => s.rsInstitution = true ∧ s.programme = .specialised,
-    deontic := .permission fun _ c => c.leader.trained = true ∧ c.leader.cleanRecord = true }
+    deontic := .permission fun _ c => trained.Holds c.leader ∧ c.leader.cleanRecord = true }
 
 /-- An RS preschool institution runs a specialised development programme (a music programme, say). -/
 def witness : Situation :=
@@ -142,8 +154,7 @@ def witness : Situation :=
 
 /-- A trained instructor with a secondary qualification only, not an educator nor a listed specialist. -/
 def instructor : Person :=
-  { educator := false, listedSpecialist := false, higherEducation := false, trained := true,
-    cleanRecord := true }
+  { educator := false, listedSpecialist := false, higherEducation := false, cleanRecord := true }
 
 theorem state_applies : stateWho.applies witness := by
   refine ⟨⟨rfl, rfl⟩, ?_⟩
@@ -155,25 +166,28 @@ theorem state_applies : stateWho.applies witness := by
 theorem rs_applies : rsTrained.applies witness :=
   Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩
 
-theorem clash : Deontic.Clash rsTrained.deontic stateWho.deontic witness :=
-  ⟨⟨instructor⟩, by decide, by decide⟩
+/-- Once the institution judges the instructor trained, the RS law allows the instructor to lead the group and
+the state act does not. -/
+theorem clash (h : trained.Holds instructor) : Deontic.Clash rsTrained.deontic stateWho.deontic witness :=
+  ⟨⟨instructor⟩, ⟨h, rfl⟩, by decide⟩
 
 /-- A state law and an RS law, neither yielding: no reconciling rule. -/
 theorem unsettled : ¬ Settled rsTrained stateWho ∧ ¬ Settled stateWho rsTrained :=
   unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)
 
 /-- The witness: an RS preschool institution runs a specialised development programme for a group led by a
-trained instructor with a secondary qualification and a clean record. RS čl. 28 st. 3 allows it; Okvirni zakon
+instructor with a secondary qualification and a clean record, whom the institution judges trained (the open
+term, taken as a hypothesis). RS čl. 28 st. 3 allows it; Okvirni zakon
 čl. 29 st. 2 with čl. 30 lets such a person only assist, the programme being carried out by an educator or a
 listed specialist with higher education. Different legal orders, neither yielding: genuine. -/
-theorem conflict : GenuineConflict rsTrained stateWho :=
-  ⟨witness, ⟨rs_applies, state_applies, clash⟩, unsettled⟩
+theorem conflict (h : trained.Holds instructor) : GenuineConflict rsTrained stateWho :=
+  ⟨witness, ⟨rs_applies, state_applies, clash h⟩, unsettled⟩
 
-/-- Control: a trained psychologist with higher education leading the group honours both norms. -/
-theorem psychologist_honours_both :
+/-- Control: a psychologist with higher education leading the group complies with the state act, so whatever
+the RS law allows for that leader is no clash. -/
+theorem psychologist_complies :
     let p : Person := { instructor with listedSpecialist := true, higherEducation := true }
-    (p.trained = true ∧ p.cleanRecord = true) ∧
-      (p.educator = true ∨ (p.listedSpecialist = true ∧ p.higherEducation = true)) := by
+    p.educator = true ∨ (p.listedSpecialist = true ∧ p.higherEducation = true) := by
   decide
 
 /-- Control: in another programme than a specialised one the RS permission does not apply. -/
