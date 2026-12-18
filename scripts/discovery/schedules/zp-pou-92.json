@@ -1,0 +1,123 @@
+{
+  "act_dir": "canton-posavski/zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj",
+  "act": "Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 8/08, 10/16, 11/22, 6/26",
+  "version": "the corpus text of 8/08 with 10/16, 11/22 and 6/26 applied (čl. 92 is the original 8/08 text, not amended)",
+  "id": "zp-pou-92",
+  "module": "ZpPou92",
+  "title": "Županija Posavska Zakon o predškolskom odgoju i obrazovanju čl. 92 st. 2–3: what an educator without the prescribed qualification may do after the law's entry into force, by years of service",
+  "situation": {
+    "name": "Educator",
+    "doc": "An educator (odgojitelj) working with children when the law entered into force who does not have the higher education in preschool education st. 1 requires, by years of service and by whether the qualification held is post-secondary or secondary."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 92 st. 2",
+        "quote": "Odgojitelji koji imaju više od 20 godina staža"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "lower",
+      "kind": "bool",
+      "name": "odgojitelj ima višu ili srednju stručnu spremu",
+      "evidence": {
+        "article": "čl. 92 st. 2",
+        "quote": "sa višom i srednjom stručnom spremom"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Transition",
+    "doc": "what the transitional paragraph allows the educator",
+    "values": [
+      {
+        "ctor": "stay",
+        "label": "mogu ostati u odgojno-obrazovnom procesu do odlaska u mirovinu"
+      },
+      {
+        "ctor": "qualify",
+        "label": "mogu nastaviti obavljanje poslova odgojitelja"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every educator working when the law entered into force who lacks the prescribed type and level of qualification: st. 3 names them ('nemaju potrebnu vrstu i stupanj stručne spreme'), st. 2 a part of them (post-secondary or secondary qualification); the domain is read from st. 3, the paragraph that speaks of all of them",
+    "evidence": {
+      "article": "čl. 92 st. 3",
+      "quote": "Odgojitelji koji nemaju potrebnu vrstu i stupanj stručne spreme"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 92 st. 2",
+      "norm": "canton-posavski/zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj#cl-92-2",
+      "given": [
+        [
+          "lower",
+          true,
+          "sa višom i srednjom stručnom spremom"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "service",
+          20
+        ]
+      ],
+      "out": "stay",
+      "evidence": "Odgojitelji koji imaju više od 20 godina staža sa višom i srednjom stručnom spremom, mogu ostati u odgojno-obrazovnom procesu do odlaska u mirovinu."
+    },
+    {
+      "cite": "čl. 92 st. 3",
+      "norm": "canton-posavski/zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj#cl-92-3",
+      "when": [
+        [
+          "lt",
+          "service",
+          20
+        ]
+      ],
+      "out": "qualify",
+      "evidence": "Odgojitelji koji nemaju potrebnu vrstu i stupanj stručne spreme, a imaju manje od 20 godina radnog staža, mogu nastaviti obavljanje poslova odgojitelja"
+    }
+  ],
+  "readings": [
+    "Measure: years of service in whole years. 'više od 20 godina' is above 20 (gt), 'manje od 20 godina' below 20 (lt), as the words say. st. 2 says 'staža', st. 3 'radnog staža'; they are read as one measure (the educator's years of service), as the state Okvirni zakon čl. 54 st. 2 also says 'staža'.",
+    "The flag 'lower' is 'sa višom i srednjom stručnom spremom' of st. 2, read as 'post-secondary or secondary' (the conjunction joins two kinds of qualification no one holds at once). An educator of the domain without it holds a university degree of another field (the wrong 'vrsta').",
+    "The outcome is what each transitional paragraph allows the same educator; two paragraphs that met at one educator would give two different transitions, and an educator of the domain whom neither reaches falls back on st. 1 ('moraju imati visoku stručnu spremu u području predškolskog odgoja'), which allows no transition. The search is for an overlap or a gap; a gap is a case for st. 1, read in the record, not a defect by itself."
+  ],
+  "outside": [
+    {
+      "article": "čl. 92 st. 1",
+      "quote": "odgojitelji koji rade s djecom u odgojno- obrazovnom procesu moraju imati visoku stručnu spremu u području predškolskog odgoja",
+      "status": "unsupported",
+      "why": "the general requirement st. 2 and 3 depart from: no count; its relation to them (exceptions) is read in the record"
+    },
+    {
+      "article": "čl. 92 st. 3",
+      "quote": "steći visoku stručnu spremu u roku od šest (6) godina",
+      "status": "unsupported",
+      "why": "the six-year period is an outcome value (a deadline counted from entry into force), not a condition"
+    },
+    {
+      "article": "čl. 92 st. 4",
+      "quote": "Ravnateljima izabranim prije stupanja na snagu ovoga Zakona mandat traje do njegova isteka",
+      "status": "unsupported",
+      "why": "directors' mandates: another question, no count"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

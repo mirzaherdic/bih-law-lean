@@ -32,6 +32,7 @@ import BihLaw.Discovery.Zjn61
 import BihLaw.Discovery.Zjn87
 import BihLaw.Discovery.Zjn93
 import BihLaw.Discovery.Zkonc30j
+import BihLaw.Discovery.ZpPou92
 
 /-!
 # BihLaw.Discovery

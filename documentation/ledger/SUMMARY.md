@@ -12,15 +12,15 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 2 | 30 | 109 | 62 | 0 | 0 | 0 | 71 | 203 |
-| finite_case | 3 | 30 | 142 | 99 | 0 | 0 | 0 | 0 | 274 |
-| threshold_grid | 3 | 30 | 164 | 75 | 0 | 1 | 1 | 0 | 272 |
-| dead_rule | 4 | 30 | 15 | 224 | 0 | 0 | 0 | 1 | 273 |
-| impossible_duty | 4 | 30 | 15 | 225 | 0 | 0 | 0 | 0 | 274 |
-| definition_defect | 2 | 0 | 39 | 0 | 0 | 0 | 0 | 233 | 41 |
-| gap | 3 | 30 | 15 | 225 | 0 | 0 | 0 | 1 | 273 |
-| temporal_scope | 3 | 30 | 15 | 226 | 0 | 0 | 0 | 0 | 274 |
-| joint_compliance | 3 | 30 | 159 | 75 | 0 | 4 | 3 | 0 | 267 |
+| semantic | 2 | 30 | 104 | 62 | 0 | 0 | 0 | 76 | 198 |
+| finite_case | 3 | 30 | 139 | 101 | 0 | 0 | 0 | 1 | 273 |
+| threshold_grid | 3 | 30 | 159 | 75 | 0 | 2 | 4 | 1 | 267 |
+| dead_rule | 4 | 30 | 10 | 224 | 0 | 0 | 0 | 6 | 268 |
+| impossible_duty | 4 | 30 | 10 | 225 | 0 | 0 | 0 | 5 | 269 |
+| definition_defect | 2 | 0 | 34 | 0 | 0 | 0 | 0 | 238 | 36 |
+| gap | 3 | 30 | 10 | 225 | 0 | 0 | 0 | 6 | 268 |
+| temporal_scope | 3 | 30 | 10 | 226 | 0 | 0 | 0 | 5 | 269 |
+| joint_compliance | 3 | 30 | 155 | 79 | 0 | 4 | 3 | 0 | 267 |
 | amendment_regression | 2 | 0 | 28 | 0 | 0 | 102 | 116 | 26 | 30 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 145 | 221 | 0 | 11 | 23 | 50 | 376 |
+| education | 10 | 0 | 103 | 227 | 0 | 12 | 26 | 82 | 340 |
 | elections | 0 | 0 | 1 | 7 | 0 | 1 | 0 | 1 | 8 |
 | health | 8 | 8 | 121 | 131 | 0 | 13 | 14 | 35 | 268 |
 | internal-affairs | 0 | 0 | 0 | 21 | 0 | 3 | 3 | 3 | 21 |
@@ -48,7 +48,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-posavski | 0 | 0 | 105 | 6 | 0 | 1 | 6 | 2 | 111 |
+| canton-posavski | 0 | 0 | 63 | 12 | 0 | 2 | 9 | 34 | 75 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | fbih | 17 | 112 | 81 | 250 | 0 | 22 | 18 | 60 | 460 |
@@ -77,6 +77,11 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
+| `canton-posavski/zakon-o-obrazovanju-odraslih` | searched | partial | not_applicable | searched | searched | searched | searched | searched | pending | pending |
+| `canton-posavski/zakon-o-osnovnom-skolstvu` | searched | pending | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-posavski/zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj` | searched | searched | searched | searched | searched | searched | searched | searched | partial | pending |
+| `canton-posavski/zakon-o-srednjem-skolstvu` | searched | pending | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-posavski/zakon-o-visokom-obrazovanju` | searched | partial | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | partial | partial | partial | pending | pending | searched | pending | pending | partial | unsupported |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
@@ -302,6 +307,7 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 - `documentation/ledger/seed.json (MH-370)`
 - `documentation/ledger/seed.json (MH-394)`
 - `documentation/screening/mh-155.json (MH-155)`
+- `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -321,4 +327,4 @@ Acts: 274 (244 with extracted norms). Techniques: 10. Pairs: 2740.
 - `documentation/screening/mh-548.json (MH-548)`
 - `documentation/screening/mh-549.json (MH-549)`
 
-Findings named by `searched` entries (new or related): 178.
+Findings named by `searched` entries (new or related): 195.
