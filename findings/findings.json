@@ -26253,6 +26253,15 @@
       },
       {
         "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 39 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Naznačene uplate određenog poreza izvršavaju se po sljedećem redoslijedu:"
+      },
+      {
+        "jurisdiction": "fbih",
         "rank": "bylaw",
         "act": "Pravilnik o procedurama prinudne naplate poreznih obaveza",
         "gazette": "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
@@ -26279,9 +26288,13 @@
         "quote": "4) iznos duga kojeg dužnik duguje."
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: A debtor in enforced collection owes a principal of 10.000 KM, default interest of 3.000 KM and collection costs of 500 KM; collection from his bank account under law čl. 52 yields 8.000 KM. Why it collides: Under the law the 8.000 KM settle the 500 KM costs and 7.500 KM of principal, leaving 2.500 KM principal and 3.000 KM interest; under čl. 91 st. 2 they settle the costs, all 3.000 KM interest and 4.500 KM principal, leaving 5.500 KM principal, on which default interest keeps running (law čl. 68). The PU must book the amount one way; no booking honours both. The rulebook's order is the law's order before 7/13 (čl. 63 st. 2 read 'kamate na osnovni dug i konačno, za izmirenje poreznih obaveza'), which 7/13 čl. 2 replaced; čl. 91 (50/02) was never amended. Law čl. 95 st. 3; no lex specialis or posterior across ranks; no express clause subordinating čl. 91. Doubts: The rulebook's own čl. 52 st. 5 tač. 2 sends instalments under a deferral agreement to law čl. 39, so the old order survives only in čl. 91; the general reference of čl. 2 to the law could be read as making the law's order prevail. The law itself orders penalties differently in čl. 39 st. 2 (costs after principal) and čl. 63 st. 2 (costs first), but both put the principal before interest, which is the point of the collision.",
+    "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: in 2026 a company in enforced collection of one tax obligation owes a principal of 10.000 KM, default interest of 3.000 KM (law čl. 68) and 500 KM of enforcement costs; the Tax Administration collects 8.000 KM from its bank account by rješenje (law čl. 52). Why it collides: rulebook čl. 91 st. 2 books it costs, interest, penalties, debt: 500 KM costs, 3.000 KM interest, 4.500 KM principal, leaving 5.500 KM principal on which interest keeps running. Law čl. 63 st. 2 (since 7/13) books it costs, then 'osnovnog duga – glavnice, kazne i kamate': 500 KM costs and 7.500 KM principal. Law čl. 39 st. 4 with st. 2 (since 7/13), for payments the Tax Administration makes under čl. 50, 52 or 54, books it principal, costs, penalties, interest: 8.000 KM principal. One booking is made: none honours the rulebook and either law provision (theorems conflict, conflict_art39). Law čl. 95 st. 3: bylaws 'ne mogu biti u suprotnosti sa poreznim zakonima'. No lex specialis or posterior across ranks (unsettled_of_rank_ne); the rulebook's general čl. 2 reference to the law is not a clause subordinating čl. 91. Readings: each provision fixes one order and so one booking (each part takes what is left, up to what is owed). Law čl. 63 st. 2 governs one tax obligation (st. 3 governs several). The rulebook's order is the law's order before 7/13 (čl. 63 st. 2 read 'kamate na osnovni dug i konačno, za izmirenje poreznih obaveza'), which 7/13 čl. 2 replaced; čl. 91 (50/02) was never amended. Controls (module): no collision when the amount covers everything owed, or without interest and penalties, or for an instalment under a deferral agreement (rulebook čl. 52 st. 5 tač. 2 sends those to law čl. 39: an Exception of čl. 91). Doubts: the law itself puts the costs first in čl. 63 st. 2 (and čl. 54, proceeds of a sale 'najprije … troškov[i] pljenidbe') but after the principal in čl. 39 st. 2, which st. 4 applies to the same collections; both put the principal before penalties and interest, which the rulebook reverses, so the claim does not depend on the costs question (an intra-act question of the law, not part of this finding). The general reference of rulebook čl. 2 to the law could be read as making the law's order prevail; that is lex superior, which names the rule to apply but does not remove the defect. Dates: 7/13 (read on the Government's register page) entered into force the day after publication (its čl. 3); no later act touches čl. 39 or 63; so both texts govern together from 2013.",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0488",
+      "theorem": "BihLaw.Findings.Bih0488.conflict"
+    }
   },
   {
     "id": "BIH-0489",
@@ -26559,9 +26572,13 @@
         "quote": "izvršiti obračun PDV na razliku vrijednosti ukupne donacije koja prelazi iznos od 3% isporuka dobara i pruženih usluga (bez PDV) izvršenih za prethodnu godinu"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: A registered retailer had supplies of 1.000.000 KM (without VAT) last year. This year it donates food worth 50.000 KM, near its expiry date, to a non-profit food bank registered to collect and distribute food aid. Why it collides: Under the law the whole donation is 'ne smatra se prometom dobara uz naknadu', so no VAT is due on any of it. Under the bylaw only 30.000 KM (3%) is a recognised untaxed donation; the 20.000 KM excess falls back under the deemed supply of Zakon čl. 5 st. 1, and VAT must be charged on it (st. 6 says so expressly for the excess). The bylaw thus requires VAT that the law excludes. Zakon čl. 5 has no exception clause and no delegation for a cap. Lex specialis and lex posterior do not reach across ranks. Doubts: St. 6 is worded only for donors who 'nije poslovao u prethodnoj godini', yet computes the excess over the previous year's supplies. For other donors the tax on the excess follows from st. 5 together with Zakon čl. 5 st. 1, not from an express sentence. St. 2, which requires at most five days or 5% of the shelf life to remain, narrows the law's purpose clause in the same direction.",
+    "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: a supermarket company registered for VAT opened in January 2025 (it did not trade in 2024). Its 2025 supplies were 1.000.000 KM without VAT. During 2025 it gave food worth 50.000 KM, each time with at most five days to the 'upotrijebiti do' date, to a non-profit public kitchen registered for collecting and distributing food aid. Why it collides: under law čl. 5 st. 2 tač. 3 (46/23) a food donation 'isključivo posrednicima u doniranju hrane registriranim za prikupljanje i pružanje humanitarne pomoći' 'ne smatra se prometom dobara uz naknadu', without limit, so no VAT is due on any of it. Rulebook čl. 11a st. 6 (62/23) obliges a donor that 'nije poslovao u prethodnoj godini' to compute VAT, in its March 2026 return at the latest, 'na razliku vrijednosti ukupne donacije koja prelazi iznos od 3% isporuka': here on 20.000 KM. The rulebook forbids what the law allows. The law's delegation (46/23 čl. 2: a bylaw 'za njegovo provođenje'; čl. 70 st. 2) does not authorise a cap. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: law čl. 5 st. 2 tač. 3 is a permission (reporting no VAT base on the donation is lawful); its purposes are a fact of the donation, and the witness meets the rulebook's own objective test of them (st. 2). Rulebook st. 6 is a duty (VAT base = the excess). 'Za prethodnu godinu' in st. 6 is read as the donation year (the year before the March return); on the other reading (the year before the donation year) the 3% is of nothing and the whole donation is taxed, so the witness collides on both (collide_other_reading). 3% is computed in whole fening. Controls (module): no collision for donations within 3%, for a donor that traded the year before (st. 6 does not reach it), or for food given to an unregistered recipient. Doubts: for donors that traded the year before, st. 5 recognises only 3% of the previous year's supplies as 'porezno priznati rashod', and the excess would fall back under law čl. 5 st. 1 as a deemed supply; no sentence of the rulebook says so for them, so that case is a reading and is not formalized. St. 2 (at most five days or 5% of the shelf life left) narrows the law's purpose clause in the same direction and is a further candidate question, not part of this proof. Dates: 46/23 (30.6.2023) entered into force on the eighth day but 'primjenjuje se od dana stupanja na snagu podzakonskog akta'; 62/23 (8.9.2023), the implementing rulebook that inserted čl. 11a, entered into force on the eighth day, 16.9.2023. Both read in MH-583 on sluzbenilist.ba; both govern together from 16.9.2023; later amendments do not touch them.",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0495",
+      "theorem": "BihLaw.Findings.Bih0495.conflict"
+    }
   },
   {
     "id": "BIH-0496",
@@ -26628,7 +26645,7 @@
   {
     "id": "BIH-0498",
     "title": "Later transfers of an unfinished building: Zakon o PDV čl. 25 tač. 2 exempts every transfer of real property except the first transfer of newly built property, while Pravilnik o primjeni Zakona o PDV čl. 33 st. 2 (with čl. 8 st. 1 tač. a) denies the exemption to every transfer of an unfinished building.",
-    "kind": "duty_conflict",
+    "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
     "status": "candidate",
     "severity": "medium",
@@ -26661,9 +26678,13 @@
         "quote": "nedovršen građevinski objekat i/ili ekonomski djeljiva cjelina u sklopu objekata u bilo kojoj fazi izgradnje"
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: Developer A sells an unfinished building shell to registered developer B, which is the first transfer. B resells the still-unfinished shell to registered company C. Why it collides: B's sale to C is not the first transfer, so under the law it is exempt. The bylaw says the exemption does not apply to any transfer of an unfinished building, so B must charge VAT. A taxable and an exempt supply are opposite outcomes; B cannot both charge and not charge VAT, and the right to deduct input VAT follows the choice. Zakon čl. 31 lets UIO set conditions for exemptions, not remove an exemption the law grants. Doubts: 'Neovisno od eventualne upotrebe' suggests the drafter had in mind the two-year use test of čl. 8 st. 1 tač. b for first transfers. The sentence itself, however, covers every transfer of an unfinished building.",
+    "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541 (recorded as a duty conflict; formalized as a permission conflict, see Readings). Situation: in 2026 developer A, registered for VAT, sells the unfinished shell of an apartment building to developer B, which is the first transfer. B does no work on it and resells the still unfinished shell to company C. Why it collides: B's sale is a supply of real property that is not the first transfer of newly built property, so law čl. 25 tač. 2 exempts it and B may invoice it without VAT. Rulebook čl. 33 st. 2 (47/22) says the exemption 'ne odnosi se na promet objekta … iz člana 8. stav (1) tačka a)' (an unfinished building in any phase of construction) 'neovisno od eventualne upotrebe', so B must charge VAT. The rulebook forbids what the law allows. Law čl. 31 lets UIO set 'uslove za primjenu oslobađanja' and čl. 70 st. 2 'kriterije u vezi s oslobađanjima', not remove an exemption the law grants for a class of supplies. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: law čl. 25 tač. 2 is read as a permission (an exempt supply may be invoiced without VAT); whether the law also forbids charging VAT on it is left open, so the finding's kind is permission_conflict rather than duty_conflict. The law does not define 'novoizgrađena'; the law's exception is read with rulebook čl. 8 st. 1 tač. a (an unfinished building is newly built), which widens the law's exception and works against the conflict; on the reading that an unfinished building is not 'novoizgrađena' the law exempts even its first transfer, and the witness collides on both (collide_either_reading). Controls (module): no collision for the first transfer of a newly built (also unfinished) building, taxable under both, or for a finished building, which st. 2 does not reach. Doubts: 'neovisno od eventualne upotrebe' suggests the drafter had in mind the two-year use test of čl. 8 st. 1 tač. b for first transfers; the sentence itself covers every transfer of an unfinished building. If B completed works before reselling, the resale could be argued to be a first transfer of a new object; the witness excludes that. Dates: rulebook čl. 8 st. 1 and čl. 33 st. 1–2 are the text of 47/22 (19.7.2022), in force on the eighth day, 27.7.2022 (read in MH-583 in the issue's PDF on sluzbenilist.ba); later amendments leave them (25/25 replaced only čl. 33 st. 3). Law čl. 25 is read in the current consolidation; both govern together from 27.7.2022.",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0498",
+      "theorem": "BihLaw.Findings.Bih0498.conflict"
+    }
   },
   {
     "id": "BIH-0499",
@@ -27187,6 +27208,15 @@
       },
       {
         "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 23 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "Plaćanje duga tokom redovnog ili perioda prinudne naplate, po zahtjevu dužnika, može se odgoditi ili platiti u ratama, uz ispunjenje propisanih uvjeta."
+      },
+      {
+        "jurisdiction": "state",
         "rank": "law",
         "act": "Zakon o postupku indirektnog oporezivanja",
         "gazette": "Službeni glasnik BiH 89/05, 100/13",
@@ -27195,9 +27225,13 @@
         "quote": "UIO će odbiti u pisanoj formi bilo koji zahtjev za odgođeno plaćanje koji podnese obveznik indirektnog poreza u periodu prinudne naplate kada je rješenje o oduzimanju imovine uručeno dužniku."
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: UIO seizes a debtor's vehicle and serves the written statement of seizure on 1 March; the debtor asks for payment in instalments on 10 March, before any sale order. Why it collides: The law requires the UIO to reject in writing a request lodged in the enforcement period after the taking of property has been served. The bylaw treats requests in the enforcement period as timely until the sale order, so this request is admissible and may be granted (čl. 24, 28 st. 1). Granting it, or even deciding it on the merits, is allowed by the bylaw and excluded by the law. The bylaw is of lower rank; no clause in it defers to ZPIO čl. 35 st. 5. Doubts: ZPIO speaks of 'rješenje o oduzimanju imovine', while enforcement uses 'pisana izjava o zapljeni/pljenidbi'. The bylaw itself calls seized property 'oduzeta imovina' (čl. 65 st. 1, čl. 66 st. 2), which supports reading the two as the same act. It is unclear whether a garnishment of a bank account (čl. 49) counts.",
+    "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: in 2026 a company owes 3.000 KM of VAT (principal) in enforced collection. On 2 March the UIO seizes its delivery van, takes it to the UIO's premises and serves the written statement of seizure (rulebook čl. 45 st. 7, čl. 65). On 10 March, before any sale order, it lodges a complete request to pay in twelve monthly instalments; with a principal under 5.000 KM it owes no security (rulebook čl. 27). Why it collides: rulebook čl. 25 st. 1 tač. b makes a request in the enforcement period timely 'najkasnije do izdavanja naloga za prodaju zaplijenjene imovine', and čl. 23 st. 1 and čl. 28 st. 1 let the UIO grant it ('može se odgoditi ili platiti u ratama, uz ispunjenje propisanih uvjeta'). Law čl. 35 st. 5 says the UIO 'će odbiti u pisanoj formi bilo koji zahtjev' lodged in the enforcement period 'kada je rješenje o oduzimanju imovine uručeno dužniku'. The rulebook allows the grant the law forbids. The law leaves deferral to bylaws (čl. 35 st. 1 'u skladu s odredbama propisanim podzakonskim aktima'), but not the cut-off of st. 5. The rulebook is of lower rank; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne); its general čl. 5 (the procedure follows the ZPIO, the ZPNIP and the rulebook) is not a clause subordinating čl. 25. Readings: 'rješenje o oduzimanju imovine' names no act of the enforcement laws; the ZPNIP (89/05, adopted with the ZPIO) and the rulebook take property by the written statement of seizure ('pisana izjava o zapljeni', ZPNIP čl. 14; 'o pljenidbi', rulebook čl. 45 st. 7), after which movables are deposited as 'oduzeta imovina' (rulebook čl. 65 st. 1). The law's condition is read as met once a statement of seizure of property taken from the debtor is served; the witness is a vehicle taken away. Law čl. 35 st. 5 is a duty to refuse; rulebook čl. 25 st. 1 tač. b with čl. 23 st. 1 a permission to grant, with its conditions (complete request, security or the čl. 27 exemption) encoded. Controls (module): the rules collide exactly for a complete request lodged after the taking was served and before the sale order (collide_iff); no collision before the taking or after the sale order. Doubts: whether a garnishment of a bank account or wages (rulebook čl. 49, 54), where nothing is taken away, also counts as 'oduzimanje' is left open; the witness does not need it. If 'rješenje o oduzimanju imovine' were read as an act that does not exist in enforcement, law čl. 35 st. 5 would govern nothing and the collision would disappear; that reading leaves the law's sentence without effect. Dates: ZPIO čl. 35 is the 89/05 text (100/13 changed only čl. 10, 11, 52); the rulebook 35/20 (19.6.2020) is in force from 27.6.2020 (čl. 95) and unamended, so both govern together from then.",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0510",
+      "theorem": "BihLaw.Findings.Bih0510.conflict"
+    }
   },
   {
     "id": "BIH-0511",
@@ -27244,9 +27278,13 @@
         "quote": "Protiv naloga za prinudnu naplatu, pisane izjave o zapljeni i odluke o prodaji ne može se uložiti žalba."
       }
     ],
-    "explanation": "Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left). Situation: UIO seizes machinery at the debtor's premises. A leasing company claims ownership (ZPNIP čl. 8). The head of the Grupa za prinudnu naplatu rejects the claim by rješenje, and the company appeals within 15 days. Why it collides: ZPIO čl. 136 gives an appeal against every first-instance UIO rješenje 'osim ako ovim ili bilo kojim drugim zakonom … nije drugačije propisano'. ZPNIP čl. 22 makes ZPIO apply to enforcement acts and takes away the appeal only for the enforcement order, the seizure statement and the sale decision, not for the decision on a third-party claim. Only a law can exclude the appeal. The bylaw excludes it, so the appeal the law allows is forbidden by the bylaw. No rule settles it across ranks. Doubts: ZPNIP čl. 2 st. 3 applies ZPIO principles 'kada se smatra potrebnim', so one can argue that ZPIO čl. 136 does not reach enforcement. Against that, čl. 22 st. 1 applies ZPIO to all enforcement acts with only the listed exceptions. A third-party ownership claim is in substance civil, which explains the civil action but does not create a statutory exception.",
+    "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: in 2026 the UIO, collecting a company's unpaid excise by enforcement, seizes a machine at its premises. A leasing company claims to own it (ZPNIP čl. 8 st. 1, rulebook čl. 39). The head of the Grupa za prinudnu naplatu rejects the claim by rješenje (rulebook čl. 40 st. 1), and the leasing company wants to appeal within 15 days. Why it collides: ZPIO čl. 136 allows an appeal 'protiv svakog prvostepenog rješenja koje donese UIO', except the razrez made instead of a missing return, 'osim ako ovim ili bilo kojim drugim zakonom koji se odnosi na indirektne poreze nije drugačije propisano'. ZPNIP čl. 22 st. 1 applies the ZPIO to administrative acts in enforcement 's ograničenjima i izuzecima koji su propisani ovim zakonom', and st. 2 removes the appeal only against the enforcement order, the statement of seizure and the decision on sale (st. 6 even allows it against decisions rejecting objections). No law removes the appeal against the decision on a third-party claim. Rulebook čl. 40 st. 2 ('nije dozvoljena žalba, ali se može pokrenuti parnični postupak pred Sudom Bosne i Hercegovine') and čl. 6 st. 2 forbid it. The rulebook forbids what the law allows; it is of lower rank, and specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: ZPIO čl. 136 is a permission; ZPNIP čl. 22 st. 2 is an Exception to it (a law on indirect taxes providing otherwise). ZPIO čl. 136 reaches enforcement through ZPNIP čl. 22 st. 1, the ZPNIP's specific rule on the review of administrative acts. The third party is the person the rješenje decides on, so čl. 136, which names no restriction to the debtor, lets it appeal. The civil action the rulebook names instead is not modelled. Controls (module): collision exactly for a first-instance rješenje in enforcement on a third-party claim that is neither a razrez instead of a return nor an act of ZPNIP čl. 22 st. 2 (collide_iff); no collision for other enforcement decisions or for the listed acts. Doubts: ZPNIP čl. 2 st. 3 applies the ZPIO's 'principi i rješenja' to enforcement 'kada se smatra potrebnim i saglasno ovom zakonu'; read as letting the UIO choose which ZPIO remedies apply, the law's permission would not reach the witness and there would be no conflict. It is not read so here because čl. 22 st. 1–2, 6 regulate remedies in enforcement specifically and list the exclusions. A third-party ownership claim is civil in substance, which explains the civil action but is not a statutory exclusion. Dates: ZPIO čl. 136 (89/05), ZPNIP čl. 22 (89/05, 62/11; no later amendment) and the rulebook 35/20 (in force 27.6.2020, unamended) govern together from 27.6.2020.",
     "found_in": "MH-541",
-    "found_at": "2026-12-17"
+    "found_at": "2026-12-17",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0511",
+      "theorem": "BihLaw.Findings.Bih0511.conflict"
+    }
   },
   {
     "id": "BIH-0512",
