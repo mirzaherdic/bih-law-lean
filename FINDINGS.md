@@ -4168,7 +4168,7 @@ Candidate only, not formalized (MH-541, ordinary reading of the acts MH-532 left
 - **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 137 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
   > O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave.
 
-### BIH-0488 · Pravilnik o procedurama prinudne naplate poreznih obaveza čl. 91 st. 2 applies amounts collected or paid during enforced collection, after costs, first to interest, then to penalties and only last to the principal debt, while Zakon o Poreznoj upravi FBiH čl. 63 st. 2 (as replaced by 7/13 čl. 2) and čl. 39 st. 4 with st. 2 (7/13 čl. 1) apply them, after costs, first to the principal, then to penalties and last to interest.
+### BIH-0488 · Pravilnik o procedurama prinudne naplate poreznih obaveza čl. 91 st. 2 applies amounts collected or paid during enforced collection, after costs, first to interest, then to penalties and only last to the principal debt, while Zakon o Poreznoj upravi FBiH čl. 63 st. 2 (as replaced by 7/13 čl. 2) and čl. 39 st. 4 with st. 2 (7/13 čl. 1) apply them first to the principal (čl. 63 st. 2 after the costs, čl. 39 st. 2 before them), then to penalties and last to interest.
 
 Severity: medium · Kind: duty conflict · Scope: law vs bylaw · Proven once: `BihLaw.Findings.Bih0488.conflict`, awaiting its cross-check
 
