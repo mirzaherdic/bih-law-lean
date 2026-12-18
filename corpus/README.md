@@ -962,6 +962,13 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
+- Excerpts (MH-584): where only some chapters of a long act are ingested (RS Krivični zakonik: GLAVA XI, XII, XIV, XV,
+  XVI, XXV), `meta.json` carries `excerpt`: `{"chapters": [the 'part' of each kept chapter], "left_out": [[1, 122], [139,
+  164], …], "note": …}`, the article numbers not ingested as ranges (a lettered article after one of them, '156a', is left
+  out too). The whole text is still compared with its source; the edit list holds only the edits on the kept chapters,
+  and the notes name the amending acts whose edits all fall outside them. `scripts/lint` does not report a reference to an
+  article left out (`run.left_out`), but still one to a number the act does not have. Built by `rs_education.build`
+  with `"chapters"`.
 
 ## Coverage by paragraph and list item (MH-345)
 

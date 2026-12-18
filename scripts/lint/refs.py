@@ -86,7 +86,7 @@ def act_nouns(title: str) -> set[str]:
     for start, noun in (("zakon", "zakona"), ("okvirni zakon", "zakona"), ("izborni zakon", "zakona"), ("statut", "statuta"),
                         ("ustav", "ustava"), ("pravilnik", "pravilnika"), ("uredba", "uredbe"), ("odluka", "odluke"),
                         ("uputstvo", "uputstva"), ("upustvo", "uputstva"), ("drugi fakultativni protokol", "protokola"),
-                        ("protokol", "protokola")):
+                        ("protokol", "protokola"), ("krivični zakonik", "zakonika")):
         if t.startswith(start) or latin(t).startswith(start):
             nouns.add(noun)
     if t.startswith("okvirni zakon"):

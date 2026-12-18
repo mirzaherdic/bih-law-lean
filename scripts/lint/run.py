@@ -14,6 +14,9 @@ Reports cross-references that cannot be right, read from the text alone:
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
 
+A reference to an article that an excerpt leaves out (meta.json 'excerpt', MH-584: RS Krivični zakonik) is counted as
+unresolved and not reported.
+
 In the same pass, scripts/lint/text.py (MH-259) reports impossible_date, expired_at_publication and repeated_word,
 and lists future_break candidates for review (--show future; not recorded).
 
@@ -295,6 +298,14 @@ class Act:
     @property
     def amended_by_us(self) -> bool:
         return self.touched is not None
+
+
+def left_out(act: "Act", ident: str) -> bool:
+    """Whether the article is one that the act's excerpt leaves out: meta.json 'excerpt' 'left_out' lists ranges of
+    article numbers [from, to] (an article lettered after one of them, '156a', is left out too; MH-584)."""
+    m = re.fullmatch(r"čl\. (\d+)[a-zđž]*", ident)
+    ranges = (act.meta.get("excerpt") or {}).get("left_out", [])
+    return bool(m) and any(lo <= int(m.group(1)) <= hi for lo, hi in ranges)
 
 
 def apply_repealed(act: "Act") -> None:
@@ -628,7 +639,11 @@ class Linter:
                     self.stats["subsection-qualified ids"] += 1
                     self.section_log.append(f"{act.rel} {citing}: {para[ch.start:quote_end]!r}: {read_as}")
                 t = target_act.articles.get(ident)
-                if t is None:
+                if t is None and left_out(target_act, ident):
+                    # an article of a chapter that an excerpt leaves out (meta.json 'excerpt', RS Krivični zakonik,
+                    # MH-584): not ingested, so it cannot be checked
+                    self.skip(act, citing, para, ch, "article left out of an excerpt")
+                elif t is None:
                     hits.append(self.entry(act, citing, quote, category, target_act, ident, None, anchor, note=read_as))
                 elif t.deleted:
                     hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, anchor,

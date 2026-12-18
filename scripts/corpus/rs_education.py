@@ -48,6 +48,8 @@ Cyrillic and is applied to the Latin text too, in Latin letters, as a check. MH-
 in rs_sport.py): an act extracted only in part, its "norms_partial" note written to meta.json. MH-471 (RS Zakon o
 poljoprivrednom zemljištu, entry in rs_agricultural_land.py): superscript digits on a YU-font gazette page read as '²'
 ("superscripts"), and the words of a division title written in Cyrillic whatever "latin_words" holds (cyrillic_part).
+MH-584 (RS Krivični zakonik, entry in rs_criminal_code.py): an excerpt, only the chapters named in "chapters" kept after the
+whole text was compared, recorded in meta.json 'excerpt' (corpus/README.md "Excerpts").
 """
 import argparse
 import datetime as dt
@@ -1109,6 +1111,22 @@ def apply_text_fixes(lines: list[str], fixes: list[tuple[str, str, str]], slug: 
     return done
 
 
+def excerpt_sequence(articles: list[dict], starts: set[str]) -> list[str]:
+    """check_sequence for an excerpt ("chapters"): each kept chapter, from its first article (starts), must number its
+    articles without a gap, as check_sequence asks of a whole act from čl. 1."""
+    problems, group = [], []
+    for a in articles + [None]:
+        if (a is None or a["article"] in starts) and group:
+            base = int(re.match(r"čl\. (\d+)", group[0]["article"]).group(1)) - 1
+            shifted = [dict(g, article=re.sub(r"\d+", lambda m: str(int(m.group()) - base), g["article"], count=1))
+                       for g in group]
+            problems += [re.sub(r"čl\. (\d+)", lambda m: f"čl. {int(m.group(1)) + base}", p) for p in check_sequence(shifted)]
+            group = []
+        if a is not None:
+            group.append(a)
+    return problems
+
+
 def build(act: dict, offline: bool, compare: bool) -> None:
     base = folder(act)
     raw = fetch(act, act["base"], offline)
@@ -1181,6 +1199,38 @@ def build(act: dict, offline: bool, compare: bool) -> None:
                          + "\n  ".join(left))
 
     fixed += act["fix_after"](act, articles) if act.get("fix_after") else []
+
+    # "chapters": only the articles of these chapters ("GLAVA XII", as the division titles in 'part' print them) are kept,
+    # an excerpt of a long code (RS Krivični zakonik, MH-584). The whole text was compared above; the edit list holds
+    # the amendments of the kept articles only. meta.json 'excerpt' names the chapters and the article numbers left out,
+    # which scripts/lint reads as not ingested (a reference to one is not reported), and the sequence check below allows
+    # the gap before the first article of each kept chapter.
+    excerpt, chapter_starts = None, set()
+    if act.get("chapters"):
+        def chapter(a: dict) -> str:
+            found = [m.group(0) for level in a.get("part", "").split(" / ") for m in [re.match(r"GLAVA [IVXLC]+\b", level)] if m]
+            return found[-1] if found else ""
+        missing = set(act["chapters"]) - {chapter(a) for a in articles}
+        if missing:
+            raise SystemExit(f"{act['slug']}: chapters not found: {sorted(missing)}")
+        kept = [a for a in articles if chapter(a) in act["chapters"]]
+        left_out, titles = [], []
+        for a in articles:
+            m = re.match(r"čl\. (\d+)$", a["article"])
+            keep = chapter(a) in act["chapters"]
+            if keep and (not titles or titles[-1] != a["part"]):
+                titles.append(a["part"])
+                chapter_starts.add(a["article"])
+            if m and not keep:
+                n = int(m.group(1))
+                if left_out and left_out[-1][1] == n - 1:
+                    left_out[-1][1] = n
+                else:
+                    left_out.append([n, n])
+        excerpt = {"chapters": titles, "left_out": left_out,
+                   "note": act.get("excerpt_note", "Only these chapters are ingested; the articles numbered in "
+                                   "'left_out' (from, to; with any lettered article inserted after them) are not.")}
+        articles[:] = kept
 
     # "cyrillic": the gazette prints the act in Cyrillic (a YU Cyrillic font, "decode": "yu_cyrillic"), the adopted text is
     # Latin. The checked text is written in Cyrillic (cyrillic_articles), must give the Latin text back letter for letter,
@@ -1306,7 +1356,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
     for ident in annulled:
         if [a for a in articles if a["article"] == ident and not a["paragraphs"]] == []:
             raise SystemExit(f"{act['slug']}: annulled {ident} is missing or still has text")
-    sequence = [p for p in check_sequence(articles) if p.removesuffix(" has no text") not in annulled]
+    sequence = [p for p in (excerpt_sequence(articles, chapter_starts) if excerpt else check_sequence(articles))
+                if p.removesuffix(" has no text") not in annulled]
     if sequence:
         raise SystemExit(f"{act['slug']}: irregular article sequence after the amendments: {sequence}")
 
@@ -1363,6 +1414,8 @@ def build(act: dict, offline: bool, compare: bool) -> None:
         meta["published"] = act["published"]
     if act.get("norms_partial"):   # only some provisions extracted (corpus/README.md "Partial extraction"; MH-433)
         meta["norms_partial"] = act["norms_partial"]
+    if excerpt:
+        meta["excerpt"] = excerpt
     if annulled:
         meta["repealed"] ={ident: {"by": a["by"], "footnote": a["footnote"]} for ident, a in annulled.items()}
     base.mkdir(parents=True, exist_ok=True)
