@@ -199,3 +199,4 @@ file and a row here.
 | Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
 | Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
+| Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
