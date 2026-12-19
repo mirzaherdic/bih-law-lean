@@ -959,6 +959,30 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   paragraphs are unnumbered (`st. P` by position) except in the articles 72/24 wrote; lists printed "1." (čl. 32, 48, 49, 84,
   85) and the unlabelled lists of čl. 22b and 55a have one norm per item on the paragraph (`.2`, `.3`, …). Prison terms are
   `prison_months_min` / `prison_months_max`.
+- The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses these addressees where they fit: `this Law`,
+  `legal person (pravno lice)` (a group the article singles out follows: `legal person (micro; mikro pravno lice)`, `legal person
+  (subject of public interest; subjekt od javnog interesa)`, `legal person (parent; matično pravno lice)`, `legal person (in
+  bankruptcy or liquidation)`, `legal person (audited; pravno lice kod kojeg se obavlja revizija)`), `entrepreneur (poduzetnik)`,
+  `responsible person (odgovorno lice u pravnom licu)`, `qualified person (kvalificirano lice)`, `authorised valuer (ovlašteni
+  procjenitelj)`, `inventory commission (komisija za popis)`, `audit firm (društvo za reviziju)` (`… or any member of its network
+  (član mreže)` in čl. 71), `founder of an audit firm (osnivač)`, `certified auditor (ovlašteni revizor)`, `licensed auditor
+  (licencirani ovlašteni revizor)`, `audit committee (odbor za reviziju)`, `internal auditor (interni revizor)`, `Ministry
+  (Federalno ministarstvo finansija)`, `minister (federalni ministar finansija)`, `Audit Chamber (Revizorska komora)` (its organ
+  after a semicolon: `Audit Chamber (Assembly; Skupština Komore)`, `(Management Council; Upravno vijeće)`, `(Supervision
+  Commission; Komisija za nadzor)`), `Public Oversight Board (Odbor za javni nadzor)`, `member of the Public Oversight Board`,
+  `Accounting Council (Savjet za računovodstvo)`, `Commission for Accounting and Auditing of BiH (Komisija za računovodstvo i
+  reviziju BiH)` ('Komisija', čl. 2 tač. i), `FIA (Finansijsko-informatička agencija)`, `tax authority (Porezna uprava FBiH)`,
+  `professional body (profesionalno tijelo)`, `Government of the FBiH`, `natural person (fizičko lice)`, `any person`. Passive
+  provisions name the body that acts, with a condition saying the text names none. Lettered items printed '(a)' (čl. 71 st. 1)
+  have the `tač.` form; sub-items printed '1)' under a lettered item (čl. 24 st. 1 tač. c, čl. 71 st. 1 tač. a, g, k, čl. 74 tač.
+  c) are further norms on that item, named in `action`. Čl. 127 prints its third paragraph '(2)' again (`coverage.py` key `čl. 127
+  ¶3`): its norm sits on `čl. 127` with a quote from that paragraph and the condition "the third paragraph, printed '(2)' again".
+  Penal provisions (čl. 127–132): one norm per listed conduct with the paragraph's fine range; the responsible person's range is
+  a further norm. References the text misprints (čl. 8 st. 4 'stava (2)', čl. 41 st. 5 'stava (1)', čl. 101 st. 2 'čl. 90. i
+  98.', čl. 125 and 134 'člana 2. stav (1) tačka …' in an article of one paragraph, čl. 131 tač. a 'ovog člana') are quoted as
+  printed with a "reference as printed" condition. Further value keys: `count_per_year`, `count_per_year_min`,
+  `audited_entities_count_min` / `audited_entities_count_max` (čl. 58 st. 5), `terms_count_max`, `period_months_min`,
+  `deadline_months_max`.
 - Partial extraction: where only some provisions are extracted (the four constitutions, MH-63: the provisions
   compared for candidates), `meta.json` carries `norms_partial` with the reason; the checker then skips the
   coverage rule and checks everything else. `fetch_act.py` keeps the note when an act is re-fetched.
