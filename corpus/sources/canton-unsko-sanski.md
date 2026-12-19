@@ -62,3 +62,35 @@ uređenju 9/02, 4/04 and the Zakon o građenju 6/05, 22/07 (8/25 čl. 194). The 
 | canton-unsko-sanski | Zakon o prostornom uređenju i građenju 10/11 (Assembly, 15. 6. 2011; in force 5. 7. 2011) and the laws amending it before 8/25: 13/11, 19/11, 8/13 (named only by the consolidated text 12/13, not by 8/25 čl. 195), 3/16, 15/20, 10/22, 23/23, 7/24, 13/24, 1/25; the consolidated text 12/13 | 10/11 … 1/25 | Whole issues, ids 124, 127, 133, 64, 68, 10, 509, 574, 631, 645, 651, 680 (text layer; 2011–2016 files under `files/sl_glasnik_<year>/`) | **Read** (MH-598): mastheads and final articles checked and written to the act's amending_acts.jsonl by `scripts/corpus/usk_spatial_history.py`, the dates in meta.json `validity` (`enacted_by` 10/11), the edits law by law in documentation/leads/mh-598-usk-spatial-history.md; not ingested as acts (their text is in 8/25) |
 | canton-unsko-sanski | Zakon o legalizaciji bespravno izgrađenih građevina i zahvata | 19/18 (id 442) | Whole issue, text layer | Not ingested: repealed by the Zakon o stavljanju van snage … 28/19 (id 488; procedures begun under it are finished under it unless the party asks for the Zakon o prostornom uređenju i građenju) |
 | canton-unsko-sanski | Zakon o socijalnom stanovanju USK (15/23, id 623), Zakon o korištenju, upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (id 664), Zakon o komunalnim djelatnostima (and its amendments, e.g. id 698) | various | Whole issues, text layer | Not ingested: housing and communal services, outside spatial planning and construction |
+
+## Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676)
+
+Follow-up of MH-667 (BIH-0275). The Zakon o osnovnom odgoju i obrazovanju (19/23, 20/24, 5/26) says in čl. 136 st. 8
+'Ministar donosi Pravilnik o radu školskih odbora.' and adds to the Government's grounds for dismissing board members
+in čl. 137 st. 4 tač. d 'u slučajevima utvrđenim Pravilnikom iz stava (8) člana 136. ovog Zakona'; the Zakon o
+srednjem obrazovanju (29/25) has the same rulebook (čl. 143 st. 8; its list of bylaws to adopt names it as 'oo)
+Pravilnik o radu školskih odbora iz člana 143. stav (8) ovog propisa'). **No such rulebook was found.** Searched on
+2026-12-19:
+
+- Službeni glasnik USK: the text of every issue with a text layer in the archive www.sluzbeniglasnikusk.com, ids 1–738
+  of `do.php?form=download&id=N` (1995 to 28/26 of 27. 11. 2026; as downloaded and turned to text for MH-150, whose
+  copies were reused; ids 739–830, 900 and 1000 still redirect to an empty `files/` on 2026-12-19, so 28/26 is the last
+  issue), whitespace joined across lines, for 'pravilnik… o (načinu) radu školsk…', any 'pravilnik… o/za … školsk… odbor'
+  (also in capitals and with any letter for 'š', for the older fonts), 'P R A V I L N I K' followed by 'o radu',
+  'o izboru', 'o načinu', 'o imenovanju' and 'odbor', and for every rulebook adopted 'Na osnovu člana … Zakona o
+  osnovnom odgoju i obrazovanju'. Hits: only the law's own čl. 136 (19/23, id 627), the secondary law's čl. 143 and its
+  list of bylaws (29/25, id 708), and, in 23/12 (id 105), a 2012 decision forming a commission to draft for the
+  secondary schools, among others, a 'Pravilnik o radu Školskog odbora i Nadzornog odbora', which no later issue
+  publishes. The minister's rulebooks under the 19/23 law that the gazette does publish (e.g. Pravilnik o ocjenjivanju,
+  napredovanju i sticanju stručnih zvanja …, id 697; Pravilnik o izboru učenika generacije u osnovnoj školi, id 698)
+  show that such rulebooks are published there. Not searchable, as for MH-150: the scans of 1995–2000, 1/01, 16/05,
+  the 1995 Službeni list nos. 1–4 uploaded again as ids 669–672 (no text layer), and 8/10 (404); all of them years before the
+  2023 law.
+- The Ministry of Education's register `monksusk.ba/propisi.php?sviPropisi&stranica=1…3` (pages 4–6 list no
+  act): 29 rulebook entries and the laws, none on school boards.
+- The Pedagoški zavod's 'Zakoni i pravilnici' (`pzusk.ba/index.php/zakoni-i-pravilnici`): none on school boards.
+- A web search for the title found rulebooks on school boards of Kanton Sarajevo and Srednjobosanski kanton only.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-unsko-sanski | Pravilnik o radu školskih odbora (minister; Zakon o osnovnom odgoju i obrazovanju čl. 136 st. 8, Zakon o srednjem obrazovanju čl. 143 st. 8) | none found to 28/26 | — | **Not found** (MH-676): a gap, recorded here and in BIH-0275's `explanation`; look again in later issues before relying on its absence |
