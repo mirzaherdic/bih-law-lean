@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-674 · Extracted 127 norms of the FBiH Zakon o doprinosima (32 articles, 64 paragraphs and 10 items all linked; čl. 10 maximum rates as rate_percent_max, čl. 10a/10b rates, bases as coefficients of the average salary; stale references kept in refs as printed); INDEX norm count and notes
 - 2026-12-19 · MH-672 · Cross-checked BIH-0587 (Rule 5 of the state Pravilnik o medicinskim sredstvima, čl. 13 tač. a 2 Klasa I vs tač. b 2 Klasa IIa): Bih0587CrossCheck proves the collision on every reading, but it is genuine on only 2 of 4 readings (reach of čl. 8 st. 7; nostrils within the nasal cavity, where specialis settles it for Klasa I); left a candidate
 - 2026-12-19 · MH-668 · Applied 71/12 čl. 18's repeal of 4/10 čl. 29–33, 75–84 (amend.py repeal, meta.json repealed; 109 norms and 1 coverage record removed; linter no longer reports a repealing clause citing what it repeals); 71/12 validity (19. 9. 2012); BIH-0579 restated on 71/12 čl. 13 st. 2, čl. 14 st. 1 with a dated module, 4/10 modules removed, back to candidate; cross-check MH-677
 - 2026-12-19 · MH-669 · Rechecked BIH-0581 against the materiovigilance rulebook 58/12: rejected (from 7. 8. 2012 the agreed device periodic report of 58/12 čl. 4 tač. 11, čl. 8 is a form of the čl. 121 st. 1 duty, so tač. c's device branch has a case); Bih0581.lean gains the rulebook reading with live_rulebook (¬ DeadRule) and the control dead_rulebook_unagreed
