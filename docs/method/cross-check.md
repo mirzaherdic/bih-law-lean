@@ -6,7 +6,7 @@ cross-check issue, before anything else of the finding.
 ## Procedure: cross-check
 
 Do **not** open the first module (`BihLaw/Findings/<Id>.lean`), the finding's `explanation`, its `FINDINGS.md` entry
-or the certifying PR until your own `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim
+or findings-website card, or the certifying PR until your own `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim
 and the articles in the issue body (`python3 scripts/show.py finding <Id> --blind`,
 `python3 scripts/show.py article <act dir> "<citation>" --whole`). Then compare the two, record differences in
 `explanation`, and set `lean.cross_check` and `certified`, or send the finding back to `candidate` or `rejected`
@@ -29,7 +29,7 @@ formalizations made independently** both prove it.
    nothing of the first formalization.
 2. **Cross-check session** (a fresh session, on that issue): sees the articles' text in `corpus/` and
    the claim, and **not** the first Lean module, the finding's `explanation`/`explanation_bs`, its
-   `FINDINGS.md` entry, or the PR and `docs/progress.md` line of the session that proved it. It writes
+   `FINDINGS.md` entry or findings-website card, or the PR and `docs/progress.md` line of the session that proved it. It writes
    its own module `BihLaw/Findings/<Id>CrossCheck.lean` (namespace `BihLaw.Findings.<Id>CrossCheck`,
    imported from `BihLaw/Findings.lean`), following "Formalizing a candidate" (`formalizing.md`), and commits it
    **before** opening the first module.

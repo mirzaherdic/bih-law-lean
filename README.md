@@ -6,7 +6,7 @@ Republika Srpska, Brčko District, cantons) and proves each one with a Lean 4 th
 It runs unattended: the [agent runner](https://github.com/Mirza-Herdic/agent-runner) works one
 Linear issue at a time (team MH, label `BiH-Law`), and every issue files the next one.
 
-- **Results:** [FINDINGS.md](FINDINGS.md)
+- **Results:** [searchable website](https://mirzaherdic.github.io/bih-law-lean/) (GitHub Pages, rebuilt on every push to `main` by `scripts/site/build.py`) · [FINDINGS.md](FINDINGS.md)
 - **How it works:** [docs/method.md](docs/method.md) (modules: [docs/method/](docs/method/README.md)) · proof templates: [docs/patterns.md](docs/patterns.md) · joint compliance: [docs/collective.md](docs/collective.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)
 - **Progress log:** [docs/progress.md](docs/progress.md)
 - **Releases:** [v0.1.0](https://github.com/mirzaherdic/bih-law-lean/releases/tag/v0.1.0), a dated research snapshot (notes: [docs/releases/v0.1.0.md](docs/releases/v0.1.0.md))
