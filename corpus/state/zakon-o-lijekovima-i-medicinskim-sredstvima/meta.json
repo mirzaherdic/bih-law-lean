@@ -1,0 +1,23 @@
+{
+  "title": "Zakon o lijekovima i medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 58/08",
+  "source_urls": [
+    "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf"
+  ],
+  "fetched_at": "2026-12-19T08:36:24Z",
+  "consolidated": false,
+  "articles": 142,
+  "published": {
+    "issue": "58/08",
+    "date": "2008-07-21",
+    "source": "running header of the gazette pages (https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf)"
+  },
+  "notes": [
+    "Text: the gazette pages of Službeni glasnik BiH 58/08 (Ponedjeljak, 21. 7. 2008, pages 8-33), Bosnian edition, as the Agency for Medicinal Products and Medical Devices of BiH (almbih.gov.ba), which the law establishes, posts them ('zakon_o_lijekovima_bih_bo.pdf'). The pages are set in the old Latin YU font CC-TimesRoman (yu_fonts.py: latin-yu), decoded with yu_font.decode. sluzbenilist.ba gives no free text of 58/08 (act pages start about 2009/2010). (MH-636)",
+    "Amendments: the act lists of Službeni glasnik BiH 2008-2026 (gazette_toc.py --gazette bih --from 2008 --to 2026 --match \"ZAKON.*LIJEKOVIMA\", run 2026-12-19; issues listing no act whose free PDF was not conclusive are unchecked: 2013/016, 2014/091, 2015/015, 047, 049, 064, 066, 2016/027, 050, 073, 2017/031, 061, 063, 065, 2018/073, 2019/018, 031, 047, 049, 051, 057, 058, 067, 071, 2020/003, 005, 009, 011, 019, 037, 042, 050, 2021/037, 055, 072, 2022/002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088, 2023/033, 067, 069, 073, 089, 2024/001, 030, 045, 076, 2025/019, 027, 055, 061, 080, 2026/001, 005) list the law in 58/08 (21. 7. 2008) and no act amending it (72/09 is the Ministry of Finance's order on the payment account for the fees under the law). Read as in force as published in 58/08.",
+    "Paragraphs and list items were rebuilt from the line positions (scripts/corpus/state_medicines.py, paragraph_lines): the gazette sets paragraphs '(1)' and items 'a)' with a hanging indent, so a line starts a new paragraph at a label, after a line that ends short of the column edge, or at the first-line indent after a sentence end; article headings in parentheses wrapped over two lines and chapter titles wrapped over two lines were joined. The page headers were dropped.",
+    "Words the typesetter letter-spaced, which the text layer gives in pieces, were joined (only the spaces inside the word removed; pieces as extracted): 'far ma ceu t' (48×), 'far ma ceut' (9×), 'farma ceu t' (2×), 'far maceu t' (4×), 'radiofar ma ceu t' (1×), 'Radiofar ma ceu t' (1×), 'far ma ko lo ško' (13×), 'tok si ko loš' (2×), 'tok si ko lo š' (8×), 'tok si kolo š' (2×), 'toksi ko lo š' (1×), 'vi tro' (7×), 'al ter na tive' (1×), 'ca rina' (1×), 'dava nje' (1×), 'kaz nit' (1×), 'lit er a ture' (1×), 'med i cine' (4×), 'min i mum' (1×), 'min imum' (1×), 'pe riod' (3×), 'prin cipe' (1×), 'trans port' (3×), 'Pro gram' (1×), 'medicin skog' (1×), 'od nosno' (1×), 'stu pa' (1×), 'hemij sko' (2×), 'mikro biološki' (1×), 'Of fi cial Med i cine Con trol Lab o ra tories' (1×)."
+  ]
+}

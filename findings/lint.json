@@ -1334,5 +1334,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOObrazovanjuOdraslih.lint_00084",
   "found_in": "MH-528"
+ },
+ {
+  "id": "LINT-00085",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06",
+  "article": "čl. 27",
+  "quote": "prostornom prostornom",
+  "target": "'prostornom' twice",
+  "word": "prostornom",
+  "paragraph": 4,
+  "offset": 778,
+  "evidence": "'prostornom prostornom' in čl. 27 st. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOPolaganjuStrucnihIspitaIzOblastiArhitebdcdd2db.lint_00085",
+  "found_in": "MH-636"
  }
 ]
