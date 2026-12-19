@@ -1,0 +1,325 @@
+{
+ "ref": "v0.1.0",
+ "commit": "bb3fd472f5f9d29bee234cfadaa6ec138742eaac",
+ "commit_date": "2026-12-19T12:05:17+01:00",
+ "corpus": {
+  "acts": 281,
+  "acts_by_order": {
+   "state": 61,
+   "fbih": 59,
+   "rs": 106,
+   "brcko": 24,
+   "canton-unsko-sanski": 16,
+   "canton-posavski": 14,
+   "canton-sarajevo": 1
+  },
+  "article_entries": 20982,
+  "acts_with_norms": 251,
+  "acts_norms_partial": 9,
+  "norms": 81795,
+  "paragraphs": {
+   "total": 53219,
+   "linked": 50912,
+   "reviewed": 28,
+   "unread": 2269,
+   "ambiguous": 10
+  },
+  "items": {
+   "total": 28629,
+   "linked": 23589,
+   "reviewed": 4276,
+   "unread": 747,
+   "ambiguous": 17
+  }
+ },
+ "findings": {
+  "total": 579,
+  "ids": [
+   "BIH-0001",
+   "BIH-0586"
+  ],
+  "by_status": {
+   "certified": 302,
+   "proven_once": 16,
+   "candidate": 43,
+   "rejected": 218
+  },
+  "by_kind": {
+   "permission_conflict": {
+    "certified": 142,
+    "proven_once": 9,
+    "candidate": 8,
+    "rejected": 94
+   },
+   "duty_conflict": {
+    "certified": 103,
+    "proven_once": 5,
+    "candidate": 15,
+    "rejected": 111
+   },
+   "impossible_duty": {
+    "certified": 44,
+    "proven_once": 1,
+    "candidate": 1,
+    "rejected": 0
+   },
+   "dead_rule": {
+    "certified": 12,
+    "proven_once": 1,
+    "candidate": 1,
+    "rejected": 4
+   },
+   "gap": {
+    "certified": 0,
+    "proven_once": 0,
+    "candidate": 11,
+    "rejected": 0
+   },
+   "competence": {
+    "certified": 0,
+    "proven_once": 0,
+    "candidate": 6,
+    "rejected": 4
+   },
+   "definition_defect": {
+    "certified": 1,
+    "proven_once": 0,
+    "candidate": 1,
+    "rejected": 3
+   },
+   "other": {
+    "certified": 0,
+    "proven_once": 0,
+    "candidate": 0,
+    "rejected": 2
+   }
+  },
+  "by_scope": {
+   "intra_act": {
+    "certified": 64,
+    "proven_once": 8,
+    "candidate": 18,
+    "rejected": 117
+   },
+   "law_vs_bylaw": {
+    "certified": 121,
+    "proven_once": 4,
+    "candidate": 4,
+    "rejected": 41
+   },
+   "entity_vs_state": {
+    "certified": 52,
+    "proven_once": 2,
+    "candidate": 9,
+    "rejected": 15
+   },
+   "amendment": {
+    "certified": 53,
+    "proven_once": 1,
+    "candidate": 2,
+    "rejected": 19
+   },
+   "law_vs_law": {
+    "certified": 3,
+    "proven_once": 0,
+    "candidate": 5,
+    "rejected": 18
+   },
+   "cross_jurisdiction": {
+    "certified": 9,
+    "proven_once": 1,
+    "candidate": 5,
+    "rejected": 8
+   }
+  },
+  "by_severity": {
+   "high": {
+    "certified": 14,
+    "proven_once": 1,
+    "candidate": 0,
+    "rejected": 0
+   },
+   "medium": {
+    "certified": 137,
+    "proven_once": 8,
+    "candidate": 17,
+    "rejected": 55
+   },
+   "low": {
+    "certified": 151,
+    "proven_once": 7,
+    "candidate": 26,
+    "rejected": 163
+   }
+  },
+  "certified_conflicts": 245,
+  "certified_single_provision": 57,
+  "certified_with_cross_check": 302,
+  "certified_with_open_terms": 32,
+  "certified_with_quote_exceptions": 4,
+  "certified_jurisdictions": {
+   "rs": 96,
+   "fbih": 56,
+   "state": 44,
+   "rs + state": 25,
+   "canton:Unsko-sanski": 18,
+   "brcko": 13,
+   "canton:Posavski": 12,
+   "brcko + state": 9,
+   "canton:Unsko-sanski + state": 9,
+   "canton:Posavski + state": 9,
+   "canton:Posavski + fbih": 7,
+   "fbih + rs + state": 2,
+   "canton:Unsko-sanski + fbih": 2
+  },
+  "rejected_with_lean_theorem": 91,
+  "rejected_prose_only": 127,
+  "legal_review_set": 0,
+  "found_at": [
+   "2026-12-14",
+   "2026-12-19"
+  ]
+ },
+ "lean": {
+  "lean_files": 932,
+  "lean_lines": 149006,
+  "finding_modules_first": 409,
+  "finding_modules_cross_check": 313,
+  "finding_modules_lines": 112575,
+  "toolchain": "leanprover/lean4:v4.15.0"
+ },
+ "process": {
+  "progress_lines": 483,
+  "progress_dates": [
+   "2026-12-13",
+   "2026-12-19"
+  ],
+  "progress_cross_check_lines": 88,
+  "progress_certify_lines": 82,
+  "lint_entries": 85,
+  "lint_by_category": {
+   "broken_internal_ref": 55,
+   "repeated_word": 15,
+   "ref_to_deleted": 14,
+   "broken_external_ref": 1
+  },
+  "screening_records": 25
+ },
+ "ledger": {
+  "acts": 281,
+  "techniques": 10,
+  "pairs": 2810,
+  "by_technique": {
+   "semantic": {
+    "stale": 2,
+    "blocked": 30,
+    "pending": 100,
+    "partial": 60,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 89,
+    "open": 192
+   },
+   "finite_case": {
+    "stale": 3,
+    "blocked": 30,
+    "pending": 138,
+    "partial": 103,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 6,
+    "searched": 1,
+    "open": 274
+   },
+   "threshold_grid": {
+    "stale": 3,
+    "blocked": 30,
+    "pending": 154,
+    "partial": 76,
+    "limited": 0,
+    "unsupported": 5,
+    "not_applicable": 12,
+    "searched": 1,
+    "open": 263
+   },
+   "dead_rule": {
+    "stale": 4,
+    "blocked": 30,
+    "pending": 6,
+    "partial": 223,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 18,
+    "open": 263
+   },
+   "impossible_duty": {
+    "stale": 4,
+    "blocked": 30,
+    "pending": 6,
+    "partial": 224,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 17,
+    "open": 264
+   },
+   "definition_defect": {
+    "stale": 2,
+    "blocked": 0,
+    "pending": 30,
+    "partial": 1,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 248,
+    "open": 33
+   },
+   "gap": {
+    "stale": 3,
+    "blocked": 30,
+    "pending": 6,
+    "partial": 224,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 18,
+    "open": 263
+   },
+   "temporal_scope": {
+    "stale": 3,
+    "blocked": 30,
+    "pending": 6,
+    "partial": 230,
+    "limited": 0,
+    "unsupported": 0,
+    "not_applicable": 0,
+    "searched": 12,
+    "open": 269
+   },
+   "joint_compliance": {
+    "stale": 3,
+    "blocked": 30,
+    "pending": 153,
+    "partial": 79,
+    "limited": 0,
+    "unsupported": 4,
+    "not_applicable": 12,
+    "searched": 0,
+    "open": 265
+   },
+   "amendment_regression": {
+    "stale": 2,
+    "blocked": 0,
+    "pending": 31,
+    "partial": 0,
+    "limited": 0,
+    "unsupported": 102,
+    "not_applicable": 120,
+    "searched": 26,
+    "open": 33
+   }
+  }
+ }
+}
