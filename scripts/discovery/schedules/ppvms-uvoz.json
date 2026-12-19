@@ -1,0 +1,221 @@
+{
+  "act_dir": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+  "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+  "version": "71/12 with the Ispravka 64/13 applied (no amending act found by MH-653)",
+  "id": "ppvms-uvoz",
+  "module": "PpvmsUvoz",
+  "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: who approves the import of a medical device, by its entry in the register and the purpose of the import",
+  "situation": {
+    "name": "Import",
+    "doc": "One import of a medical device into BiH, by six yes/no facts: the device is entered in the Registar medicinskih sredstava (čl. 13 st. 1); it is urgently needed for the work of a hospital, clinic, clinical centre or institute (čl. 14 st. 1 tač. a); it is urgently needed for individual treatment on a health institution's proposal (tač. b); it is intended for scientific research (tač. c, first branch); it comes from humanitarian aid (čl. 14 st. 2); it is for a clinical trial (čl. 14 st. 2, and the exception in tač. c). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "registrovano",
+      "kind": "bool",
+      "name": "sredstvo je upisano u Registar medicinskih sredstava (čl. 13 st. 1)",
+      "evidence": {
+        "article": "čl. 13 st. 1",
+        "quote": "za koja je izdato rješenje o upisu u Registar medicinskih sredstava"
+      }
+    },
+    {
+      "field": "bolnica",
+      "kind": "bool",
+      "name": "hitno potreban uvoz neophodan za rad bolnice, klinike, kliničkog centra ili instituta (čl. 14 st. 1 tač. a)",
+      "evidence": {
+        "article": "čl. 14 st. 1 tač. a",
+        "quote": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za rad bolnice, klinike, kliničkog centra ili instituta"
+      }
+    },
+    {
+      "field": "pojedinacno",
+      "kind": "bool",
+      "name": "hitno potreban uvoz neophodan za pojedinačno liječenje, na prijedlog zdravstvene ustanove (tač. b)",
+      "evidence": {
+        "article": "čl. 14 st. 1 tač. b",
+        "quote": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za pojedinačno liječenje, na prijedlog zdravstvene ustanove"
+      }
+    },
+    {
+      "field": "naucno",
+      "kind": "bool",
+      "name": "sredstva su namijenjena za naučno-istraživački rad (tač. c)",
+      "evidence": {
+        "article": "čl. 14 st. 1 tač. c",
+        "quote": "ako su namijenjena za naučno-istraživački rad"
+      }
+    },
+    {
+      "field": "humanitarno",
+      "kind": "bool",
+      "name": "uvoz medicinskih sredstava iz humanitarne pomoći (čl. 14 st. 2)",
+      "evidence": {
+        "article": "čl. 14 st. 2",
+        "quote": "Uvoz medicinskih sredstava iz humanitarne pomoći"
+      }
+    },
+    {
+      "field": "klinicko",
+      "kind": "bool",
+      "name": "uvoz za potrebe kliničkog ispitivanja (čl. 14 st. 2)",
+      "evidence": {
+        "article": "čl. 14 st. 2",
+        "quote": "za potrebe kliničkog ispitivanja"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Odobrava",
+    "doc": "who consents to or approves the import",
+    "values": [
+      {
+        "ctor": "bez",
+        "label": "bez posebne saglasnosti Agencije"
+      },
+      {
+        "ctor": "agencija",
+        "label": "Agencija"
+      },
+      {
+        "ctor": "ministarstva",
+        "label": "nadležna entitetska ministarstva zdravlja"
+      }
+    ]
+  },
+  "no_domain_why": "the rulebook names when an import needs no consent (čl. 13 st. 1) and the cases in which an unregistered device may be imported with a consent or approval (čl. 13 st. 2 and 7, čl. 14); an import of an unregistered device outside them is not approved by anyone, which is the rule (čl. 13 st. 2: 'samo uz saglasnost Agencije'), not a gap",
+  "rules": [
+    {
+      "cite": "čl. 13 st. 1",
+      "norm": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava#cl-13-1",
+      "given": [
+        [
+          "registrovano",
+          true,
+          "za koja je izdato rješenje o upisu u Registar medicinskih sredstava"
+        ]
+      ],
+      "when": [],
+      "out": "bez",
+      "evidence": "Medicinska sredstva za koja je izdato rješenje o upisu u Registar medicinskih sredstava, uvoze se bez posebne saglasnosti Agencije."
+    },
+    {
+      "cite": "čl. 14 st. 1 tač. a",
+      "norm": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava#cl-14-1-ta",
+      "given": [
+        [
+          "registrovano",
+          false,
+          "koja nisu upisana u Registar medicinskih sredstava",
+          "lead-in"
+        ],
+        [
+          "bolnica",
+          true,
+          "neophodnih za rad bolnice, klinike, kliničkog centra ili instituta"
+        ]
+      ],
+      "when": [],
+      "out": "agencija",
+      "evidence": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za rad bolnice, klinike, kliničkog centra ili instituta;"
+    },
+    {
+      "cite": "čl. 14 st. 1 tač. b",
+      "norm": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava#cl-14-1-tb",
+      "given": [
+        [
+          "registrovano",
+          false,
+          "koja nisu upisana u Registar medicinskih sredstava",
+          "lead-in"
+        ],
+        [
+          "pojedinacno",
+          true,
+          "neophodnih za pojedinačno liječenje, na prijedlog zdravstvene ustanove"
+        ]
+      ],
+      "when": [],
+      "out": "agencija",
+      "evidence": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za pojedinačno liječenje, na prijedlog zdravstvene ustanove;"
+    },
+    {
+      "cite": "čl. 14 st. 1 tač. c",
+      "norm": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava#cl-14-1-tc",
+      "given": [
+        [
+          "registrovano",
+          false,
+          "koja nisu upisana u Registar medicinskih sredstava",
+          "lead-in"
+        ],
+        [
+          "naucno",
+          true,
+          "ako su namijenjena za naučno-istraživački rad"
+        ],
+        [
+          "klinicko",
+          false,
+          "izuzev kliničkih ispitivanja"
+        ]
+      ],
+      "when": [],
+      "out": "agencija",
+      "evidence": "ako su namijenjena za naučno-istraživački rad, izuzev kliničkih ispitivanja"
+    },
+    {
+      "cite": "čl. 14 st. 2",
+      "norm": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava#cl-14-2",
+      "given": [
+        [
+          "humanitarno",
+          true,
+          "Uvoz medicinskih sredstava iz humanitarne pomoći"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstva",
+      "evidence": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta.",
+      "or": [
+        {
+          "given": [
+            [
+              "klinicko",
+              true,
+              "za potrebe kliničkog ispitivanja"
+            ]
+          ],
+          "when": [],
+          "evidence": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The outcome is who consents to or approves one import, read as exclusive values (Outcomes.exact), as in zlms-66: 'izdaje saglasnost' (čl. 14 st. 1) and 'odobravaju' (st. 2) are read as giving the decision on the import to one body; 'uvoze se bez posebne saglasnosti Agencije' (čl. 13 st. 1) as no consent of the Agency being needed. Read as cumulative approvals (an import needing both the Agency's consent and the ministries' approval), no pair would clash; each raw collision is reread against both readings.",
+    "čl. 14 st. 1 is read with čl. 13 st. 2 ('Medicinska sredstva koja nisu upisana u Registar medicinskih sredstava mogu se uvoziti samo uz saglasnost Agencije'): its cases are those of unregistered devices, as its lead-in says ('koja nisu upisana u Registar medicinskih sredstava').",
+    "The second branch of tač. c ('te ako su neophodna za rad većih privrednih sistema u državi') is left out (outside), as is čl. 13 st. 7 (Class I devices, the Agency's assessment)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13 st. 7",
+      "quote": "po odobrenju direktora Agencije",
+      "status": "unsupported",
+      "why": "the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670"
+    },
+    {
+      "article": "čl. 14 st. 1 tač. c",
+      "quote": "te ako su neophodna za rad većih privrednih sistema u državi",
+      "status": "unsupported",
+      "why": "'većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
