@@ -221,20 +221,20 @@ directories existing.
 
 ## `corpus/SOURCES.md` split (MH-642)
 
-Ingest sessions must read their legal order's sources (deliver skill, step 2), but `corpus/SOURCES.md` (307,054
-characters, 321,654 bytes, 1,553 lines; about 128k tokens at 2.4 characters per token) did not fit one Read call, so
-sessions grepped it. Its first 92 lines and the section "Gaps" are the general part; the other 49 sections, one per
+Ingest sessions must read their legal order's sources (deliver skill, step 2), but `corpus/SOURCES.md` (309,044
+characters, 323,669 bytes, 1,555 lines; about 129k tokens at 2.4 characters per token) did not fit one Read call, so
+sessions grepped it. Its first 94 lines and the section "Gaps" are the general part; the other 49 sections, one per
 ingest or follow-up issue ("Tax bylaws (MH-74)", …), record the sources of particular acts. MH-642 split the file into
-641 blocks (headings, paragraphs, top-level list items, table headers and single table rows) and moved them unchanged:
+643 blocks (headings, paragraphs, top-level list items, table headers and single table rows) and moved them unchanged:
 
 | File | Holds | Characters |
 |---|---|---|
-| `corpus/SOURCES.md` | The general part, every block where it was: opening, licence position, one section per legal order (State, Federation of BiH, Republika Srpska, Brčko District, Cantons), "Gaps"; an index of the moved sections and their files | 50,914 (read in one call by MH-642) |
+| `corpus/SOURCES.md` | The general part, every block where it was: opening, licence position, one section per legal order (State, Federation of BiH, Republika Srpska, Brčko District, Cantons), "Gaps"; an index of the moved sections and their files | 52,904 (read in one call by MH-642) |
 | `corpus/sources/<jurisdiction>.md` (6 files: `state`, `fbih`, `rs`, `brcko`, `canton-unsko-sanski`, `canton-posavski`) | The records of one legal order's acts: each section under its old heading, with its rows (by the table's "Legal order" cell) and the paragraphs on that legal order's acts | 10,565 (`canton-unsko-sanski`) to 111,758 (`rs`); 244,093 in all |
 | `corpus/sources/several.md` | The blocks of a sweep that concern several legal orders at once (a sweep's lead: what was searched, where, with which recipe; one row "state, brcko"), under the sweep's heading | 28,009 |
 
-Required reading, before and after: an ingest session grepped parts of 307,054 characters it could not read whole; it
-now reads `corpus/SOURCES.md` whole (50,914) and, by section, the records of its legal order and domain
+Required reading, before and after: an ingest session grepped parts of 309,044 characters it could not read whole; it
+now reads `corpus/SOURCES.md` whole (52,904) and, by section, the records of its legal order and domain
 (`grep -n '^## ' corpus/sources/<jurisdiction>.md`, then the section; the sweep leads in `several.md`).
 
 Choices: the per-act records went to a new `corpus/sources/` rather than to `corpus/notes/<jurisdiction>.md`, because

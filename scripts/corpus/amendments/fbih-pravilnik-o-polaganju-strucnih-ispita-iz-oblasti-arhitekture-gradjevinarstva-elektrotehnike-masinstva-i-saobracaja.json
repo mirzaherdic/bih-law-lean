@@ -1,0 +1,13 @@
+[
+ {"op": "replace", "by": "77/19 čl. 1", "article": "čl. 2", "paragraph": 1,
+  "old": "smjer regionalno i prostorno planiranje sa najmanje", "new": "smjer regionalno i prostorno planiranje magistri/diplomirani inžinjeri geotehnike sa najmanje"},
+ {"op": "insert_paragraph", "by": "77/19 čl. 1", "article": "čl. 2", "after": 1,
+  "text": "Izuzetno, stručni ispit mogu polagati i lica koja se prema mišljenju nadležne komisije za polaganje stručnih ispita mogu svrstati po svojim stručnim kvalifikacijama u jednu od pripadajućih oblasti odnosno smjer iz ovog pravilnika."},
+ {"op": "replace", "by": "1/22 čl. 1", "article": "čl. 2", "paragraph": 1,
+  "old": "inžinjeri geotehnike sa najmanje", "new": "inžinjeri geotehnike, hortikulture i pejzažne arhitekture sa najmanje"},
+ {"op": "replace", "by": "1/22 čl. 2", "article": "čl. 26", "paragraph": 3,
+  "old": "\nf) Regionalno i prostorno planiranje.\n", "new": "\nf) Regionalno i prostorno planiranje.\ng) hortilkultura i pejzažna arhitektura.\n"},
+ {"op": "replace_paragraph", "by": "76/22 čl. 1", "article": "čl. 29", "paragraph": 3,
+  "expect": "(3) Kandidat koji je položio stručni ispit iz određene oblasti pred drugim organima",
+  "text": "(3) Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini i koji podnese zahtjev ovom federalnom ministarstvu za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti polaže opći dio ispita samo u dijelu koji se odnosi na odredbe zakona iz nadležnosti ministarstva koji se odnose na oblast prostornog uređenja i građenja."}
+]

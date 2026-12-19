@@ -4,7 +4,7 @@ blocks of a sweep that concern several legal orders in corpus/sources/several.md
 
   python3 -m unittest discover -s scripts/telemetry
 
-`corpus_sources_blocks.json` has one entry per block of corpus/SOURCES.md before the split (origin/main 3282afe0):
+`corpus_sources_blocks.json` has one entry per block of corpus/SOURCES.md before the split (origin/main ecbb4b02):
 its kind (`heading`, `para`: a paragraph, top-level list item or code fence, `thead`: a table's header and separator
 lines, `row`: one table row), its opening words, the SHA-256 of its text and the files of `corpus/` that hold it now.
 A paragraph or row is in exactly one file, word for word; a heading or table header of a section split by legal order
@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS = ROOT / "corpus"
 FIXTURE = json.loads((Path(__file__).parent / "corpus_sources_blocks.json").read_text(encoding="utf8"))
-SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 50.8k-character file in one call)
+SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call)
 INDEX_HEADING = "## Source records of particular acts (index)"
 RECORDS = ("para", "row")
 
