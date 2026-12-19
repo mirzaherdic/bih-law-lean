@@ -3890,6 +3890,60 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "zp-rizv-2",
+      "title": "Županija Posavska Pravilnik o radu izvan punog radnog vremena (7/04) čl. 2 st. 1–2: which specialists may work in their profession in public health institutions outside full working time, by years of experience as a specialist and by a master's or doctoral degree",
+      "module": "BihLaw.Discovery.ZpRizv2",
+      "rules": 2,
+      "features": [
+        {
+          "field": "degree",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 2 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 2 st. 1",
+          "status": "unsupported",
+          "why": "the one-third ceiling is a share of a measure that bounds the conduct (how long the specialist may work), not a condition on the case"
+        },
+        {
+          "article": "čl. 4",
+          "status": "unsupported",
+          "why": "the director's conditions are open terms (limited capacity, no effect on the organisation of work), not counts"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "degree": false
+              },
+              "point": [
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     }
   ]
 }

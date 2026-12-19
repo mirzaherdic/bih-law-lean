@@ -1,0 +1,124 @@
+{
+  "act_dir": "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena",
+  "act": "Pravilnik o uvjetima rada zdravstvenih djelatnika u javnim zdravstvenim ustanovama izvan punog radnog vremena",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Županije Posavske 7/04",
+  "version": "the corpus text of the original 7/04 (no amending act to 14/26)",
+  "id": "zp-rizv-2",
+  "module": "ZpRizv2",
+  "title": "Županija Posavska Pravilnik o radu izvan punog radnog vremena (7/04) čl. 2 st. 1–2: which specialists may work in their profession in public health institutions outside full working time, by years of experience as a specialist and by a master's or doctoral degree",
+  "situation": {
+    "name": "Specialist",
+    "doc": "A health worker who is a specialist (zdravstveni djelatnik - specijalist) and asks to work in his or her profession in a public health institution outside full working time, by years of work experience as a specialist and by whether he or she holds a master's or doctoral degree in medical sciences."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radno iskustvo u zvanju specijaliste",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 2 st. 1",
+        "quote": "zdravstveni djelatnici - specijalisti koji imaju najmanje 10 godina radnog iskustva u zvanju specijaliste"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "degree",
+      "kind": "bool",
+      "name": "specijalist ima magisterij ili doktorat medicinskih znanosti",
+      "evidence": {
+        "article": "čl. 2 st. 1",
+        "quote": "zdravstveni djelatnici - specijalisti sa magisterijem ili doktoratom medicinskih znanosti"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Allowed",
+    "doc": "what čl. 2 says of the specialist's work outside full working time",
+    "values": [
+      {
+        "ctor": "may",
+        "label": "mogu obavljati"
+      },
+      {
+        "ctor": "mayNot",
+        "label": "ne ispunjava uvjete iz članka 2."
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every specialist who would work in his or her profession in a public health institution outside full working time: čl. 1 says the rulebook sets the conditions such health workers must meet ('uvjeti koje moraju ispunjavati zdravstveni djelatnici'); čl. 2 names specialists only",
+    "evidence": {
+      "article": "čl. 1",
+      "quote": "utvrđuju se uvjeti koje moraju ispunjavati zdravstveni djelatnici kako bi mogli obavljati poslove u svojoj struci u javnim zdravstvenim ustanovama izvan punog radnog vremena"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 2 st. 1",
+      "norm": "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena#cl-2-1.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ]
+      ],
+      "out": "may",
+      "evidence": "Poslove u svojoj struci izvan punog radnog vremena, ali ne dulje od jedne trećine punog radnog vremena mogu obavljati: - zdravstveni djelatnici - specijalisti koji imaju najmanje 10 godina radnog iskustva u zvanju specijaliste",
+      "or": [
+        {
+          "given": [
+            [
+              "degree",
+              true,
+              "sa magisterijem ili doktoratom medicinskih znanosti"
+            ]
+          ],
+          "when": [],
+          "evidence": "Poslove u svojoj struci izvan punog radnog vremena, ali ne dulje od jedne trećine punog radnog vremena mogu obavljati: - zdravstveni djelatnici - specijalisti koji imaju najmanje 10 godina radnog iskustva u zvanju specijaliste, - zdravstveni djelatnici - specijalisti sa magisterijem ili doktoratom medicinskih znanosti, bez posjedovanja deset godina radnog iskustva u zvanju specijaliste."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 2 st. 2",
+      "norm": "canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena#cl-2-2",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ]
+      ],
+      "out": "may",
+      "evidence": "poslove u svojoj struci izvan punog radnog vremena mogu obavljati i specijalisti sa najmanje 5 godina radnog iskustva u zvanju specijaliste"
+    }
+  ],
+  "readings": [
+    "Measure: whole years of work experience as a specialist; 'najmanje 10 godina' and 'najmanje 5 godina' are at least (ge), as the words say.",
+    "The two dashes of st. 1 are two alternatives of one permission ('mogu obavljati:' followed by a list of who may), joined as one rule with `or`; the second dash needs no years ('bez posjedovanja deset godina radnog iskustva').",
+    "st. 2 ('Iznimno od odredbi iz stavka 1., točke 1.') is a further permission for specialists with at least five years; its reference to čl. 4 adds the director's conditions, which apply to every case of čl. 2 alike (čl. 4 first dash) and are left out of the grid.",
+    "All rules are permissions with one outcome ('may'); two permissions never collide. The value 'mayNot' is no rule's outcome: a specialist no rule reaches does not meet the conditions čl. 1 says must be met, so a gap of this grid is a case where the rulebook gives no permission, read in the record, not a defect by itself."
+  ],
+  "outside": [
+    {
+      "article": "čl. 2 st. 1",
+      "quote": "ali ne dulje od jedne trećine punog radnog vremena",
+      "status": "unsupported",
+      "why": "the one-third ceiling is a share of a measure that bounds the conduct (how long the specialist may work), not a condition on the case"
+    },
+    {
+      "article": "čl. 4",
+      "quote": "Ravnatelj zdravstvene ustanove izdaje odobrenje za rad izvan punog radnog vremena zdravstvenim djelatnicima iz članka 2. ovog Pravilnika nakon što utvrdi da su ispunjeni slijedeći uvjeti",
+      "status": "unsupported",
+      "why": "the director's conditions are open terms (limited capacity, no effect on the organisation of work), not counts"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
