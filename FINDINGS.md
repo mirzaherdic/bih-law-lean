@@ -6692,7 +6692,7 @@ The FBiH payment rulebook sends cantonal profit tax (kinds 711211 and 711212) to
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **65** · reference to a deleted provision: **14** · repeated word: **19**
+Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **14** · repeated word: **20**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -6783,6 +6783,19 @@ broken internal reference: 4 · repeated word: 4
 repeated word: 1
 
 - LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
+
+### corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju
+
+broken internal reference: 1
+
+- LINT-00100 (probable, broken internal reference) čl. 150: “члана 14. став (4) тачка б) овог закона” → čl. 14 st. 4 tač. b. canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 14 st. 4 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOOsnovnomOdgojuIObrazovanju.lint_00100`
+
+### corpus/canton-tuzlanski/zakon-o-visokom-obrazovanju
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00101 (probable, broken internal reference) čl. 153: “člana 21. stav (5) ovog zakona” → čl. 21 st. 5. canton-tuzlanski/zakon-o-visokom-obrazovanju čl. 21 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00101`
+- LINT-00102 (probable, repeated word) čl. 83: “člana člana”. 'člana člana' in čl. 83 st. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00102`
 
 ### corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje
 
