@@ -95,7 +95,7 @@ DOMAIN_RULES: list[tuple[str, str]] = [
     ("education", r"obrazovanj|skol|ucenik|matursk|nastavnik|univerzitet|akreditacij|visokoskolsk|naucnoistrazivack|"
                   r"kvalifikacij|pedagosk|zvanja|casovnoj"),
     ("spatial-planning", r"prostorn|gradjenj"),
-    ("internal-affairs", r"unutrasnjim-poslovima|policijsk"),
+    ("internal-affairs", r"unutrasnjim-poslovima|unutarnjim-poslovima|policijsk"),
     ("elections", r"izborni"),
 ]
 

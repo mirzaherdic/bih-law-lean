@@ -665,6 +665,9 @@ class Answers(unittest.TestCase):
         ("fbih-zpd-37-2", "čl. 37 st. 4 clause 2", "čl. 37 st. 7"): "MH-685: st. 4 governs the tax paid under čl. 32 (advances, final withholdings), st. 7 the annual tax on several sources",
         ("fbih-zpd-37-2", "čl. 37 st. 5", "čl. 37 st. 7"): "MH-685: capital income is taxed finally (čl. 33 st. 3) and never enters the annual tax of st. 7",
         ("fbih-zpd-37-2", "čl. 37 st. 6 clause 2", "čl. 37 st. 7"): "MH-685: winnings are taxed finally (čl. 34 st. 2) and never enter the annual tax of st. 7",
+        ("zp-zps-108", "čl. 108 st. 2 tač. b", "čl. 108 st. 2 tač. c"): "MH-162: the boundary question of BIH-0601 (tač. a/b at 5 years), at 10 years; recorded in its explanation, not one by one",
+        ("zp-zps-108", "čl. 108 st. 2 tač. c", "čl. 108 st. 2 tač. d"): "MH-162: the boundary question of BIH-0601 (tač. a/b at 5 years), at 15 years; recorded in its explanation, not one by one",
+        ("zp-zps-108", "čl. 108 st. 2 tač. d", "čl. 108 st. 2 tač. e"): "MH-162: the boundary question of BIH-0601 (tač. a/b at 5 years), at 20 years; recorded in its explanation, not one by one",
     }
 
     def test_no_new_candidates(self):
