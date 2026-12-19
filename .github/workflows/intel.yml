@@ -1,0 +1,65 @@
+name: Competitive intelligence
+# Daily deterministic monitor of Lexifina, Lean Law Map and GitHub (MH-661,
+# documentation/intel/README.md). No agent session: one Python script, a state file on the
+# branch intel-state, and a comment on the tracking issue (label intel) only when something
+# meaningful changed.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: intel
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the state branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin intel-state >/dev/null; then
+            git fetch --depth=1 origin intel-state
+            git worktree add -B intel-state state FETCH_HEAD
+          else
+            git worktree add --orphan -b intel-state state
+          fi
+      - name: Run the monitor
+        id: run
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          report="state/reports/$(date -u +%Y-%m-%d-%H%M).md"
+          python3 -I scripts/intel/monitor.py --state state/state.json --report "$report" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -f "$report" ]; then
+            cat "$report" >> "$GITHUB_STEP_SUMMARY"
+            echo "report=$report" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the state
+        run: |
+          cd state
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -q -m "intel: state $(date -u +%Y-%m-%d)"
+            git push -q origin HEAD:intel-state
+          fi
+      - name: Post the report to the tracking issue
+        if: steps.run.outputs.report != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ steps.run.outputs.report }}
+        run: |
+          n=$(gh issue list --label intel --state open --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            gh label create intel --color 5319e7 --description "Daily competitive-intelligence reports (MH-661)" || true
+            url=$(gh issue create --label intel --title "Competitive intelligence: legal formalization (daily)" \
+              --body "Daily reports of the deterministic monitor \`scripts/intel/monitor.py\` (MH-661): new Lexifina repositories and commits in watched ones, new and changed Lean Law Map entries, new legal repositories on GitHub, with BiH first. One comment per run, only when something meaningful changed. How it works and how to tune it: \`documentation/intel/README.md\`. State and every report: branch \`intel-state\`.")
+            n="${url##*/}"
+          fi
+          head -c 60000 "$REPORT" > comment.md
+          gh issue comment "$n" --body-file comment.md

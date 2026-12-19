@@ -67,6 +67,8 @@ jobs:
           python3 -m unittest discover -s scripts/legal_review
       - name: Lexifina comparison tests (MH-659)
         run: python3 -m unittest discover -s scripts/lexifina
+      - name: Competitive-intelligence monitor tests (MH-661; fictional data, no network)
+        run: python3 -m unittest discover -s scripts/intel
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current
