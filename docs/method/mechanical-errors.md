@@ -109,6 +109,9 @@ typo (MH-259), modelled on the DVNS Law project. `python3 scripts/lint/run.py` r
   paragraph, cites them by position, and its entries are the paragraphs as the source prints them, `corpus/README.md`)
   has "stavak N" read as its N-th entry, so the lines "1.", "2.", … inside an entry are its points and are checked
   (MH-521, Županija Posavska Zakon o zdravstvenoj zaštiti: 8 point references checked that were skipped before).
+- An article another act repealed (`meta.json` `repealed` with `"kind": "act"`, `corpus/README.md`) is deleted, so a
+  reference to it is `ref_to_deleted`; the repealing clause's own citation of it, where that act is in `corpus/` too, is
+  not (its words are the record's `footnote`; 71/12 čl. 18 on the Pravilnik o medicinskim sredstvima 4/10, MH-668).
 - Croatian forms (MH-495, MH-521): "članak", "članka", "članku", "člankom", "članci", "članaka", "člancima"; "stavak",
   "stavka", "stavku", "stavkom", "stavci", "stavaka", "stavcima"; "točka" … "točkama", "toč."; "ovog(a) članka" is the
   article's own anchor and "ovog(a) Zakona" (any case) the act's. A keyword must end with its word: "članak 38." is

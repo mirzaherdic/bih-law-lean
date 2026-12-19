@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the state Pravilnik o medicinskim sredstvima (Službeni glasnik BiH 4/10, 21/22; MH-636).
+"""Ingests the state Pravilnik o medicinskim sredstvima (Službeni glasnik BiH 4/10, 21/22; MH-636; čl. 29–33 and 75–84
+repealed by 71/12, MH-668).
 
   python3 scripts/corpus/state_medical_devices.py [--offline]
 
@@ -18,7 +19,10 @@ edition, see NOTES), then these corrections, each read on the printed page:
   - čl. 23: the bold title '(PRAVILO 15 - Posebna medicinska sredstva za dezinfekciju, čišćenje i ispiranje', printed
     without its closing parenthesis, becomes the heading (the splitter read it as a paragraph);
   - čl. 37: st. (4) 'U skladu s postojećim propisima, …', which the gazette starts on a new line, is split from st. (3);
-then the 21/22 edits in scripts/corpus/amendments/state-pravilnik-o-medicinskim-sredstvima.json by amend.py.
+then the edits in scripts/corpus/amendments/state-pravilnik-o-medicinskim-sredstvima.json by amend.py: first the repeal
+of čl. 29–33 and 75–84 by the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava 71/12, čl. 18 (in
+force 19. 9. 2012; amend.py 'repeal', MH-668: the articles keep their titles and lose their text, and meta.json
+'repealed' records each with the words of 71/12 čl. 18, checked against that act in corpus/), then those of 21/22.
 
 --offline re-splits the originals already in raw/.
 """
@@ -43,6 +47,14 @@ URL = "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88="
 URL_AMENDMENT = "https://www.sluzbenilist.ba/page/akt/SsZTAWNu42U="
 RAW = "pravilnik-4-10.html"
 RAW_AMENDMENT = "pravilnik-izmjene-21-22.html"
+# Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava 71/12, čl. 18, as in corpus/ (MH-653, MH-668).
+REPEALING = ROOT / "corpus" / "state" / "pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava"
+REPEAL_WORDS = ("Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se "
+                "stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim "
+                "sredstvima (\"Službeni glasnik BiH\", broj 4/10).")
+REPEALED = [f"čl. {n}" for n in [*range(29, 34), *range(75, 85)]]
+REPEAL_BY = ("71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH "
+             "71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)")
 
 DASH_ITEMS = ["kinetičke energije", "toplinske energije", "kao i povezi", "električne energije (visokofrekventni",
               "koherentne svjetlosti", "ultrazvuka (litotriptori)", "jonizirajućeg zračenja (radioaktivni",
@@ -96,6 +108,18 @@ NOTES = [
     "The annexes are forms printed as scanned images after the Bosnian edition (pp. 313-329, no text layer; p. 313 is "
     "'Prilog 1', 'ZAHTJEV ZA UPIS MEDICINSKOG SREDSTVA KLASE I U REGISTAR MEDICINSKIH SREDSTAVA'); they are not "
     "transcribed here. 21/22 čl. 4 replaced the forms of Prilog 1 and 3 with new ones (not read).",
+    "Repealed articles (MH-668): the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik "
+    "BiH 71/12 (11. 9. 2012; corrected by 64/13, which does not touch čl. 18; corpus/state/pravilnik-o-proizvodnji-i-"
+    "prometu-na-veliko-medicinskih-sredstava), čl. 18: 'Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja "
+    "u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. "
+    "Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).' So čl. 29–33 (Dio peti, production) "
+    "and čl. 75–84 (Dio deseti, wholesale trade, import and export) ceased to have effect on 19. 9. 2012; 71/12 "
+    "regulates the same matters (its Dio prvi and Dio drugi). They are kept with their titles and no text (amend.py "
+    "'repeal', edits '71/12 čl. 18', applied before 21/22, which does not touch them), and meta.json 'repealed' records "
+    "each with the words of 71/12 čl. 18 in 'footnote' (the repealing article's words, not a footnote of the source; "
+    "\"kind\": \"act\"); state_medical_devices.py checks them against 71/12 čl. 18 in corpus/. Their text as "
+    "printed in 4/10 is in the git history of articles.jsonl (before MH-668). The rest of 4/10 (classification, "
+    "essential requirements, the register of devices, clinical trials, advertising, vigilance) is not repealed by 71/12.",
     "Printed as in the gazette (not corrected): 'a) a) medicinska sredstva koja sadrže krvne pripravke' (čl. 3 st. (7)), "
     "'Medicinska srestva' (čl. 44), 'USLOVI ZA ZA UPIS' (the title of Dio deveti), 'Europske umje' and 'U slučaju daje' "
     "in the text 21/22 wrote (čl. 69 st. (1) tač. c), čl. 8 st. (2)), the list of čl. 72 lettered a), c), d), e), f) (no "
@@ -130,6 +154,20 @@ def correct(articles: list[dict]) -> None:
         by_id[art]["paragraphs"][n - 1] = text.replace(old, new)
 
 
+def check_repeal(articles: list[dict]) -> None:
+    """The articles emptied are those 71/12 čl. 18 repeals, and its words are in that act as in corpus/."""
+    empty = [a["article"] for a in articles if not a["paragraphs"]]
+    if empty != REPEALED:
+        raise SystemExit(f"articles without text {empty}, expected {REPEALED}")
+    for line in (REPEALING / "articles.jsonl").read_text(encoding="utf8").splitlines():
+        a = json.loads(line)
+        if a["article"] == "čl. 18":
+            if " ".join(REPEAL_WORDS.split()) not in " ".join(" ".join(a["paragraphs"]).split()):
+                raise SystemExit("71/12 čl. 18 in corpus/ does not hold the words recorded")
+            return
+    raise SystemExit("71/12 čl. 18 not found in corpus/")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="use the originals in raw/")
@@ -151,6 +189,7 @@ def main() -> int:
         raise SystemExit(f"unexpected articles: {ids}")
     correct(articles)
     log = amend.apply(articles, json.loads(EDITS.read_text(encoding="utf8")))
+    check_repeal(articles)
 
     old = json.loads((FOLDER / "meta.json").read_text(encoding="utf8")) if (FOLDER / "meta.json").exists() else {}
     meta = {
@@ -166,6 +205,7 @@ def main() -> int:
         "published": {"issue": "4/10", "date": "2010-01-19",
                       "source": "the masthead of the issue's PDF ('Utorak, 19.1.2010.', Službeni glasnik BiH broj 4)"},
         "notes": NOTES + [AMENDMENT_CHECK, "Edits applied: " + "; ".join(log) + "."],
+        "repealed": {a: {"by": REPEAL_BY, "footnote": REPEAL_WORDS, "kind": "act"} for a in REPEALED},
     }
     for key in ("norms_partial", "validity"):
         if old.get(key):
@@ -190,7 +230,9 @@ AMENDMENT_CHECK = (
     "93/42/EEC and 98/79/EC; not amendments, not ingested). No replacing rulebook was found. Other Agency rulebooks on "
     "the same matters were not checked for derogations, e.g. the Pravilnik o proizvodnji i prometu na veliko "
     "medicinskih sredstava (71/12, correction 64/13), the Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih "
-    "sredstava (75/18) and the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12).")
+    "sredstava (75/18) and the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12). MH-653 "
+    "ingested and read those three: 71/12 čl. 18 repeals čl. 29–33 and 75–84 of this rulebook (applied here, MH-668); "
+    "58/12 and 75/18 repeal or amend none of its articles.")
 
 if __name__ == "__main__":
     sys.exit(main())

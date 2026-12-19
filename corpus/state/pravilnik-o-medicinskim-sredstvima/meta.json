@@ -7,7 +7,7 @@
     "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
     "https://www.sluzbenilist.ba/page/akt/SsZTAWNu42U="
   ],
-  "fetched_at": "2026-12-19T08:39:28Z",
+  "fetched_at": "2026-12-19T15:25:50Z",
   "consolidated": false,
   "articles": 91,
   "published": {
@@ -21,8 +21,86 @@
     "Corrected from the printed Bosnian edition: čl. 17 st. (2) tač. b), the eight items from 'kinetičke energije (plućni ventilatori);' to 'aktivnih medicinskih sredstava …' are printed with a leading dash '– ', which the page leaves out; čl. 18 st. (1) tač. b) 1) reads 'terapeutsku intervención radiologiju' as printed (the page: 'intervencin'); čl. 23, the bold title '(PRAVILO 15 - Posebna medicinska sredstva za dezinfekciju, čišćenje i ispiranje', printed without its closing parenthesis, is the article's heading, as the other rules' titles; čl. 37 st. (4) 'U skladu s postojećim propisima, …', which the gazette starts on a line of its own, is a paragraph of its own (the page joins it to st. (3)).",
     "čl. 45 is not printed in the Bosnian edition (p. 303-304: 'Član 44.' is followed by 'Član 46.') nor in the Croatian one (p. 337: 'Članak 44.', then 'Članak 46.'), and the page has none: the gap is kept as printed (articles 1-44, 46-92). The Serbian edition (sluzbenilist.ba Serbian view of the same page) prints it, under the title '(Хемијска, физичка и биолошка својства медицинских средстава)': 'Медицинска средства у погледу хемијских, физичких и биолошких својстава морају бити: a) ефикасна и безбједна за корисника и терапеута; b) компатибилна са биолошким ткивима, станицама и тјелесним текућинама са којима долазе у контакт; c) нетоксична или прихватљиво токсична у односу на циљ и сврху употребе; д) незапаљива и примјењива према намјени; e) формулисана, произведена и пакована тако да их је могуће безбједно употребљавати у односу на материјале и гасове са којима долазе у контакт током употребе; f) усклађена са прописима о лијековима, ако садрже лијек у свом саставу; g) формулисана, израђена и пакована тако да се ризик смањи на најмању могућу мјеру, ако би лијек испаравао (одлазио) из медицинског средства; h) формулисана и израђена тако да ризик по корисника и околину, који би могао наступити при ненамјерном уласку материје у медицинско средство, нестане или се смањи на најмању могућу мјеру.' It is the 'posebni zahtjevi … u odnosu na kemijska, fizička i biološka svojstva' that čl. 44 tač. a) lists. Not added to the Bosnian text; a finding that needs it cites the Serbian edition.",
     "Annexes: čl. 91 'Sastavni dio ovog Pravilnika su i doprinosi od 1. do 5.' ('doprinosi' as printed, for 'prilozi'). The annexes are forms printed as scanned images after the Bosnian edition (pp. 313-329, no text layer; p. 313 is 'Prilog 1', 'ZAHTJEV ZA UPIS MEDICINSKOG SREDSTVA KLASE I U REGISTAR MEDICINSKIH SREDSTAVA'); they are not transcribed here. 21/22 čl. 4 replaced the forms of Prilog 1 and 3 with new ones (not read).",
+    "Repealed articles (MH-668): the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 (11. 9. 2012; corrected by 64/13, which does not touch čl. 18; corpus/state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava), čl. 18: 'Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).' So čl. 29–33 (Dio peti, production) and čl. 75–84 (Dio deseti, wholesale trade, import and export) ceased to have effect on 19. 9. 2012; 71/12 regulates the same matters (its Dio prvi and Dio drugi). They are kept with their titles and no text (amend.py 'repeal', edits '71/12 čl. 18', applied before 21/22, which does not touch them), and meta.json 'repealed' records each with the words of 71/12 čl. 18 in 'footnote' (the repealing article's words, not a footnote of the source; \"kind\": \"act\"); state_medical_devices.py checks them against 71/12 čl. 18 in corpus/. Their text as printed in 4/10 is in the git history of articles.jsonl (before MH-668). The rest of 4/10 (classification, essential requirements, the register of devices, clinical trials, advertising, vigilance) is not repealed by 71/12.",
     "Printed as in the gazette (not corrected): 'a) a) medicinska sredstva koja sadrže krvne pripravke' (čl. 3 st. (7)), 'Medicinska srestva' (čl. 44), 'USLOVI ZA ZA UPIS' (the title of Dio deveti), 'Europske umje' and 'U slučaju daje' in the text 21/22 wrote (čl. 69 st. (1) tač. c), čl. 8 st. (2)), the list of čl. 72 lettered a), c), d), e), f) (no b)), the items 'a)' printed on the line of the lead-in in čl. 79 st. (1) and čl. 85 st. (2), and the other slips of the print.",
-    "Amendment check (2026-12-19, MH-636): the act lists of Službeni glasnik BiH 2010-2026 (gazette_toc.py --gazette bih --match 'PRAVILNIKA O MEDICINSKIM|PRAVILNIK O MEDICINSKIM|MEDICINSKIM SREDSTVIMA'; 1,603 issues read, 2026 to its 88th issue; issues listing no act whose PDF was not conclusive: 2013/016, 2014/091, 2015/015 047 049 064 066, 2016/027 050 073, 2017/031 061 063 065, 2018/073, 2019/018 031 047 049 051 057 058 067 071, 2020/003 005 009 011 019 037 042 050, 2021/037 055 072, 2022/002 007 009 020 032 034 036 048 052 058 061 063 088, 2023/033 067 069 073 089, 2024/001 030 045 076, 2025/019 027 055 061 080, 2026/001 005) list the rulebook (4/10), the Pravilnik o izmjenama i dopunama (21/22) and, in 7/17, two lists of BiH standards 'uz Pravilnik o medicinskim sredstvima' published by the Ministry of Foreign Trade and Economic Relations (presumption of conformity with Directives 93/42/EEC and 98/79/EC; not amendments, not ingested). No replacing rulebook was found. Other Agency rulebooks on the same matters were not checked for derogations, e.g. the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, correction 64/13), the Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (75/18) and the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12).",
-    "Edits applied: 21/22 čl. 1: insert_paragraph čl. 5; 21/22 čl. 2: replace_article čl. 8; 21/22 čl. 3: replace čl. 69."
-  ]
+    "Amendment check (2026-12-19, MH-636): the act lists of Službeni glasnik BiH 2010-2026 (gazette_toc.py --gazette bih --match 'PRAVILNIKA O MEDICINSKIM|PRAVILNIK O MEDICINSKIM|MEDICINSKIM SREDSTVIMA'; 1,603 issues read, 2026 to its 88th issue; issues listing no act whose PDF was not conclusive: 2013/016, 2014/091, 2015/015 047 049 064 066, 2016/027 050 073, 2017/031 061 063 065, 2018/073, 2019/018 031 047 049 051 057 058 067 071, 2020/003 005 009 011 019 037 042 050, 2021/037 055 072, 2022/002 007 009 020 032 034 036 048 052 058 061 063 088, 2023/033 067 069 073 089, 2024/001 030 045 076, 2025/019 027 055 061 080, 2026/001 005) list the rulebook (4/10), the Pravilnik o izmjenama i dopunama (21/22) and, in 7/17, two lists of BiH standards 'uz Pravilnik o medicinskim sredstvima' published by the Ministry of Foreign Trade and Economic Relations (presumption of conformity with Directives 93/42/EEC and 98/79/EC; not amendments, not ingested). No replacing rulebook was found. Other Agency rulebooks on the same matters were not checked for derogations, e.g. the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, correction 64/13), the Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (75/18) and the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12). MH-653 ingested and read those three: 71/12 čl. 18 repeals čl. 29–33 and 75–84 of this rulebook (applied here, MH-668); 58/12 and 75/18 repeal or amend none of its articles.",
+    "Edits applied: 71/12 čl. 18: repeal čl. 29; 71/12 čl. 18: repeal čl. 75; 21/22 čl. 1: insert_paragraph čl. 5; 21/22 čl. 2: replace_article čl. 8; 21/22 čl. 3: replace čl. 69."
+  ],
+  "repealed": {
+    "čl. 29": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 30": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 31": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 32": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 33": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 75": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 76": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 77": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 78": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 79": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 80": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 81": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 82": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 83": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    },
+    "čl. 84": {
+      "by": "71/12 čl. 18 (Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava, Službeni glasnik BiH 71/12 of 11. 9. 2012, in force on the eighth day after publication: 19. 9. 2012)",
+      "footnote": "Ovaj Pravilnik stupa na snagu osmog dana od dana objavljivanja u \" Službenom glasniku BiH\" i istim se stavljaju van snage odredbe od člana 29. do 33. i od člana 75. do 84. Pravilnika o medicinskim sredstvima (\"Službeni glasnik BiH\", broj 4/10).",
+      "kind": "act"
+    }
+  }
 }

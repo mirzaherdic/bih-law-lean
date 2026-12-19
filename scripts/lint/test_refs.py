@@ -504,6 +504,21 @@ class RepealedTest(unittest.TestCase):
         self.assertIn("was repealed by Zakon X 2/12, čl. 90, which reads 'Stavljaju se van snage članovi …'", evidence)
         self.assertNotIn("footnote", evidence)
 
+    def test_the_repealing_clause_itself_is_not_reported(self):
+        # MH-668: 71/12 čl. 18 repeals čl. 29–33 and 75–84 of the Pravilnik o medicinskim sredstvima 4/10 and is in
+        # corpus/ too; its own citation of them is not an error, another provision's citation still is.
+        import run
+        clause = ("Ovaj Pravilnik stupa na snagu osmog dana i istim se stavljaju van snage odredbe člana 29. "
+                  "Pravilnika o medicinskim sredstvima.")
+        target = fake_act({"čl. 28": ["a"], "čl. 29": []}, title="Pravilnik o medicinskim sredstvima", rel="test/a",
+                          rank="bylaw", repealed={"čl. 29": {"by": "71/12 čl. 18", "footnote": clause, "kind": "act"}})
+        later = fake_act({"čl. 17": ["U skladu sa članom 29. Pravilnika o medicinskim sredstvima."], "čl. 18": [clause]},
+                         title="Pravilnik B", rel="test/b", rank="bylaw")
+        linter = run.Linter([target, later])
+        hits = [(h["article"], h["category"], h["target"]) for h in linter.lint_act(later)]
+        self.assertEqual(hits, [("čl. 17", "ref_to_deleted", "čl. 29")])
+        self.assertEqual(linter.stats["references by the clause that repeals them"], 1)
+
     def test_without_the_record_a_paragraph_stays_unresolved(self):
         hits, linter = self.run_lint(None)
         self.assertEqual(hits, [])

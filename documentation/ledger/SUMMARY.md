@@ -12,15 +12,15 @@ Acts: 285 (254 with extracted norms). Techniques: 10. Pairs: 2850.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 2 | 31 | 103 | 60 | 0 | 0 | 0 | 89 | 196 |
-| finite_case | 3 | 31 | 138 | 106 | 0 | 0 | 6 | 1 | 278 |
-| threshold_grid | 3 | 31 | 157 | 76 | 0 | 5 | 12 | 1 | 267 |
-| dead_rule | 4 | 31 | 9 | 223 | 0 | 0 | 0 | 18 | 267 |
-| impossible_duty | 4 | 31 | 9 | 224 | 0 | 0 | 0 | 17 | 268 |
-| definition_defect | 2 | 0 | 34 | 1 | 0 | 0 | 0 | 248 | 37 |
-| gap | 3 | 31 | 9 | 224 | 0 | 0 | 0 | 18 | 267 |
-| temporal_scope | 3 | 31 | 9 | 230 | 0 | 0 | 0 | 12 | 273 |
-| joint_compliance | 3 | 31 | 154 | 81 | 0 | 4 | 12 | 0 | 269 |
+| semantic | 3 | 31 | 103 | 60 | 0 | 0 | 0 | 88 | 197 |
+| finite_case | 4 | 31 | 138 | 105 | 0 | 0 | 6 | 1 | 278 |
+| threshold_grid | 4 | 31 | 157 | 76 | 0 | 4 | 12 | 1 | 268 |
+| dead_rule | 5 | 31 | 9 | 223 | 0 | 0 | 0 | 17 | 268 |
+| impossible_duty | 5 | 31 | 9 | 224 | 0 | 0 | 0 | 16 | 269 |
+| definition_defect | 3 | 0 | 34 | 1 | 0 | 0 | 0 | 247 | 38 |
+| gap | 4 | 31 | 9 | 224 | 0 | 0 | 0 | 17 | 268 |
+| temporal_scope | 4 | 31 | 9 | 229 | 0 | 0 | 0 | 12 | 273 |
+| joint_compliance | 4 | 31 | 154 | 81 | 0 | 4 | 11 | 0 | 270 |
 | amendment_regression | 2 | 0 | 33 | 0 | 0 | 102 | 122 | 26 | 35 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 285 (254 with extracted norms). Techniques: 10. Pairs: 2850.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 103 | 227 | 0 | 12 | 26 | 82 | 340 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 8 | 8 | 95 | 133 | 0 | 15 | 36 | 85 | 244 |
+| health | 17 | 8 | 95 | 131 | 0 | 14 | 35 | 80 | 251 |
 | internal-affairs | 0 | 0 | 9 | 21 | 0 | 3 | 4 | 3 | 30 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 9 | 32 | 65 | 84 | 0 | 7 | 16 | 37 | 190 |
@@ -53,7 +53,7 @@ Acts: 285 (254 with extracted norms). Techniques: 10. Pairs: 2850.
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | fbih | 17 | 120 | 85 | 258 | 0 | 23 | 23 | 74 | 480 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 0 | 48 | 151 | 285 | 0 | 26 | 32 | 98 | 484 |
+| state | 9 | 48 | 151 | 283 | 0 | 25 | 31 | 93 | 491 |
 
 ## Acts with recorded analysis
 
@@ -269,7 +269,7 @@ Acts: 285 (254 with extracted norms). Techniques: 10. Pairs: 2850.
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `state/pravilnik-o-medicinskim-sredstvima` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
+| `state/pravilnik-o-medicinskim-sredstvima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
