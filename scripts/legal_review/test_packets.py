@@ -68,6 +68,31 @@ class Rendering(unittest.TestCase):
         self.assertNotIn("unsettled_within_act", block)
 
 
+class Consolidation(unittest.TestCase):
+    META = {"title": "Zakon", "gazette": "Službeni glasnik BiH 29/02, 12/04", "consolidated": True,
+            "consolidation": {"status": "unofficial", "by": "Parliamentary Assembly of BiH",
+                              "by_bs": "Parlamentarna skupština BiH", "label": "Neslužbeni prečišćeni tekst",
+                              "evidence": "internal use"}}
+
+    def test_unofficial_is_not_called_official(self):
+        line = packets.temporal_lines(self.META, [])[1]
+        self.assertIn("not an official consolidated text", line)
+        self.assertIn("nije službeni prečišćeni tekst", line)
+        self.assertIn("Neslužbeni prečišćeni tekst", line)
+
+    def test_official(self):
+        meta = copy.deepcopy(self.META)
+        meta["consolidation"].update(status="official", label="")
+        self.assertIn("an official consolidated text, established by the Parliamentary Assembly of BiH",
+                      packets.temporal_lines(meta, [])[1])
+
+    def test_consolidated_without_record_fails(self):
+        meta = copy.deepcopy(self.META)
+        del meta["consolidation"]
+        with self.assertRaises(ValueError):
+            packets.temporal_lines(meta, [])
+
+
 class RealSelection(unittest.TestCase):
     def test_selection_builds_without_problems(self):
         files, problems = packets.build(packets.load_selection(), packets.load_findings())

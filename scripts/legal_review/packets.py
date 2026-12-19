@@ -250,10 +250,34 @@ def rel(path: Path) -> str:
     return path.relative_to(ROOT).as_posix()
 
 
+def consolidation_line(meta: dict) -> str:
+    """The packet line on a text the corpus takes as consolidated by its source, from `meta.json` `consolidation`
+    (MH-673): official only where the act's notes show that the competent body established it."""
+    c = meta.get("consolidation") or {}
+    by, by_bs, status = c.get("by", "?"), c.get("by_bs", "?"), c.get("status")
+    label = f" ('{c['label']}')" if c.get("label") else ""
+    if status == "official":
+        return (f"- Text / Tekst: an official consolidated text, established by the {by} / službeni prečišćeni tekst, "
+                f"utvrdilo ga je nadležno tijelo: {by_bs}")
+    if status == "unofficial":
+        return (f"- Text / Tekst: a consolidated text published by the {by}{label}, not an official consolidated text "
+                f"(see the act's notes) / prečišćeni tekst, izvor: {by_bs}{label}; nije službeni prečišćeni "
+                "tekst (vidjeti napomene uz akt)")
+    if status == "as_published":
+        return (f"- Text / Tekst: as published ({by}); the corpus records no amendment / kako je objavljen "
+                f"({by_bs}); korpus ne bilježi izmjene")
+    if status == "not_stated":
+        return (f"- Text / Tekst: a consolidated text published by the {by}{label}; the corpus does not record whether "
+                "it is official (see the act's notes; question 1) / prečišćeni tekst, izvor: "
+                f"{by_bs}{label}; korpus ne bilježi da li je službeni (vidjeti napomene uz akt; pitanje 1)")
+    raise ValueError(f"{meta.get('title')}: consolidated act without a valid 'consolidation' record "
+                     "(scripts/corpus/test_consolidation.py)")
+
+
 def temporal_lines(meta: dict, article_names: list[str]) -> list[str]:
     lines = [f"- Version read / Pročitana verzija: {meta.get('gazette', '?')}"]
     if meta.get("consolidated"):
-        lines.append("- Text / Tekst: an official consolidated text / službeni prečišćeni tekst")
+        lines.append(consolidation_line(meta))
     elif "," not in str(meta.get("gazette", "")):
         lines.append("- Text / Tekst: as published; the corpus records no amendment / kako je objavljen; korpus ne "
                      "bilježi izmjene")

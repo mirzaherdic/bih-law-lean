@@ -42,8 +42,9 @@ project cannot decide, and the packets ask it.
    selected.
 2. Every article the finding cites, whole and verbatim from `corpus/`, with the quotes the finding rests on and the
    official source of each act.
-3. Temporal applicability: the gazette numbers of the version read, whether the text is an official consolidation or
-   the project's own, publication, entry into force, application and end where the corpus records them, and the day
+3. Temporal applicability: the gazette numbers of the version read, whether the text is an official consolidation, a
+   consolidation another body published that is not official (named, with the source's own label; `meta.json`
+   `consolidation`, MH-673) or the project's own, publication, entry into force, application and end where the corpus records them, and the day
    the text was fetched. Where the corpus records no dates, the packet says so and the reviewer is asked.
 4. The priority analysis each proof uses (lex specialis, lex posterior, lex superior, express clauses), in words.
 5. Links to both Lean modules at commit `ea759cc3b85ac26aece45eccf9f022d923482e00`, and the issues that proved and
