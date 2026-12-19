@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-686 · Cross-checked BIH-0596 (GenuineConflict), BIH-0597 and BIH-0598 (ImpossibleDuty) blind; all three certified (Bih0596CrossCheck, Bih0597CrossCheck, Bih0598CrossCheck); differences recorded in explanations
 - 2026-12-19 · MH-684 · Proved BIH-0596 (čl. 39 st. 4 vs čl. 63 st. 2 Zakon o Poreznoj upravi FBiH, GenuineConflict, end-of-procedure reading of čl. 63 st. 2), BIH-0597 and BIH-0598 (40/10's 60-day bylaw duties in čl. 55 st. 2 and čl. 96 st. 2, ImpossibleDuty on the literal reading; 54/03 counted and not timely); cross-check filed as MH-686
 - 2026-12-19 · MH-683 · Find candidates in the FBiH Zakon o porezu na dohodak and Zakon o Poreznoj upravi (within each, against each other, the Pravilnik o primjeni and the Zakon o doprinosima): record mh-683, schedule fbih-zpd-23 (prize-game tax, no overlap or gap), candidates BIH-0596 (ZPU čl. 39/63 order of application) and BIH-0597, BIH-0598 (40/10 bylaw periods); finite-case schedules deferred to MH-685, certify MH-684
 - 2026-12-19 · MH-681 · Cross-checked BIH-0588 to BIH-0592 blind (BihLaw/Findings/Bih0588CrossCheck.lean to Bih0592CrossCheck.lean): all five prove GenuineConflict on the same readings, witness classes and priority as the first modules; certified (318 certified, all cross-checked). Agency's assessment (0588) and items 2 and 4 of 58/12 čl. 10 st. 1 tač. e (0590) moved from Bool to OpenTerm after the comparison.
