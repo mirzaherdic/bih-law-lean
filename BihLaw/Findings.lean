@@ -580,6 +580,11 @@ import BihLaw.Findings.Bih0557
 import BihLaw.Findings.Bih0558
 import BihLaw.Findings.Bih0564
 import BihLaw.Findings.Bih0565
+import BihLaw.Findings.Bih0471
+import BihLaw.Findings.Bih0472
+import BihLaw.Findings.Bih0496
+import BihLaw.Findings.Bih0497
+import BihLaw.Findings.Bih0507
 
 /-!
 # BihLaw.Findings
