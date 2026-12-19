@@ -5028,5 +5028,39 @@
    "confidence": "high",
    "note": ""
   }
- ]
+ ],
+ "after_comparison": {
+  "note": "Added after docs/paper/paper.md section 6 was opened (MH-671 step 3). The rows above are the blind classification as committed in 8d9d75d5 and are unchanged; these entries refine them. Each is explained in docs/paper/cross-check-classification-v0.1.0.md.",
+  "fix_kind_refined": {
+   "BIH-0148": "other: a narrowing of the law's scope written into the first module (guaranteeExtended required for every tender), corrected in that module's doc comment only; the collision is decided by rank, so it could not have made either norm look lex specialis"
+  },
+  "first_formalization_fixed_outside_its_module": [
+   "BIH-0147 (the first Lean module is unchanged since MH-370; the unstated reading was written into the finding's defect.reading and the fallback witness is proved in the cross-check module)"
+  ],
+  "cross_check_left_candidate_later_certified": [
+   "BIH-0471 (MH-609 left it a candidate on the first module's own open point, the FBiH accounting law, which was not in corpus/; MH-611 ingested that law and certified it with neither module changed)"
+  ],
+  "outcome_reversed_against_first_formalization": [
+   "BIH-0022",
+   "BIH-0029",
+   "BIH-0111"
+  ],
+  "deciding_doubt_named_by_first_session": [
+   "BIH-0041",
+   "BIH-0054",
+   "BIH-0066",
+   "BIH-0112",
+   "BIH-0351",
+   "BIH-0352",
+   "BIH-0468",
+   "BIH-0572"
+  ],
+  "second_session_missed_a_point_the_first_had_module_unchanged": [
+   "BIH-0229",
+   "BIH-0352",
+   "BIH-0497",
+   "BIH-0563",
+   "BIH-0571"
+  ]
+ }
 }

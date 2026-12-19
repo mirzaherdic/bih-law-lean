@@ -31,10 +31,11 @@ Release v0.1.0 covers 281 acts with 20,982 article entries and 81,795 extracted 
 - 43 unproven candidates;
 - 218 rejections, 91 of them with a Lean theorem that a priority rule settles the collision.
 
-The blind cross-check examined 313 findings. Seven of them would have been reported wrongly had the first
-formalization stood alone, and it fixed errors in thirteen more first modules without changing their outcome. The
-first formalizations were not alone in erring: in at least 23 cases the blind second module made errors that the
-comparison with the first module then corrected.
+The blind cross-check examined 313 findings. For three of them it reversed the result of the first formalization. For
+eight more it settled, against the conflict, or kept open a doubt the first session had named but left to it. It fixed
+errors in fourteen more first formalizations without changing their outcome. The first formalizations were not alone in
+erring: in 19 cases the blind second module was itself corrected toward the first after the comparison, and in five more
+the second session had missed a provision or reading that the first module had.
 
 We report what this shows and what it does not. Both formalizations come from the same model. Coverage of the
 legislation is partial and recorded per act and technique. And no finding has yet been reviewed by a lawyer.
@@ -417,46 +418,74 @@ found by reading, not by the search.
 We classified the outcome of every finding examined by a cross-check session up to v0.1.0. The sources were the
 progress-log lines of the 88 cross-check sessions, the 313 cross-check modules, and the cross-check sections of the
 findings' explanations. The counts of modules and statuses below were recomputed from the tagged tree. The finer
-classification of differences comes from reading the session summaries (method and caveats at the end of this
-section).
+classification of differences was done twice, the second time blind to the first, and the two readings were reconciled
+against the record (method and caveats at the end of this section). Table 4 classifies each finding by its status at
+the tag; the per-finding rows, with their evidence, are in `docs/paper/cross-check-classification-v0.1.0.json`.
 
 **Table 4. Outcomes of 313 blind cross-checks.**
 
 | Outcome | Findings |
 |---|---:|
-| Certified; the comparison recorded encoding differences only, or omissions that did not change the result | 288 |
-| Certified after a fix to the first module: a condition or exception was missing, but no witness depended on it | 7 |
-| Certified after a fix to the first module: a modelling restriction written into one norm only would have made it look *lex specialis* | 4 |
-| Certified after a fix to the first module: the witness relied on an unstated reading, so a new witness was added | 2 |
-| Certified with a corrected citation or priority datum in the module comments or explanation | 3 |
-| Certified with the claim narrowed or split into a new candidate | 3 |
-| Not certified: kept or sent back as candidate (one, BIH-0471, was certified later, once the act that decides it was ingested) | 11 |
-| Rejected | 1 |
+| Certified; the comparison recorded encoding differences only, or omissions that did not change the result | 280 |
+| Certified after a fix to the first formalization: a condition or exception was missing, but the collision did not depend on it | 7 |
+| Certified after a fix to the first formalization: a modelling restriction written into one norm only would have made it look *lex specialis* | 4 |
+| Certified after a fix to the first formalization: the witness relied on an unstated reading, so the reading was stated and a witness added | 2 |
+| Certified after a fix to the first formalization: a narrowing of one norm's scope, corrected in the module's documentation | 1 |
+| Certified with a corrected citation or priority datum in the module comments or explanation | 4 |
+| Certified with the claim narrowed or split into a new candidate | 4 |
+| Not certified: kept or sent back as candidate | 9 |
+| Rejected | 2 |
 | **Total** | **313** |
 
-**Outcome-changing errors.** For 7 of 313 findings (2.2%), the first formalization would have produced a wrong report.
-For BIH-0022, BIH-0029, BIH-0111 and BIH-0112, the second formalization found a reading or priority clause that settles
-the pair: a yields clause, *lex specialis*, or a condition inside a defined term. For BIH-0351, BIH-0352 and BIH-0572,
-the act itself points to the reading without a collision. BIH-0112 and BIH-0351 ended rejected; the others are
-candidates.
+The certified rows add up to the 302 certified findings, and the last two to the 11 findings that have a cross-check
+module but are not certified. One certified finding, BIH-0471, was first left a candidate by its cross-check: both
+modules proved the collision, but it turned on an accounting law that was not yet in the corpus. A later session ingested that
+law and certified the finding with neither module changed, so it is counted in the first row.
 
-Two of the seven, BIH-0022 and BIH-0029, had been certified on a single formalization, before the cross-check rule
+**Outcome-changing errors.** For 3 of 313 findings (1.0%), the first formalization would have produced a wrong report.
+For BIH-0022 the second formalization read a yields clause as settling the pair, and for BIH-0029 it showed that
+*lex specialis* settles the collisions inside one consolidated act. For BIH-0111 it read 'uslovi za otvaranje stečajnog
+postupka' in full, which puts the restructuring duty inside the liquidation duty, so that *lex specialis* settles it.
+The first module had considered that reading but said it "only widens the overlap". All three are candidates.
+
+Two of the three, BIH-0022 and BIH-0029, had been certified on a single formalization, before the cross-check rule
 existed. They went back to candidate when the rule was applied retroactively to the twelve findings certified that way.
 Part of that change is due to the priority rules introduced at the same time.
 
-**Disputes left open.** For three more findings (BIH-0054, BIH-0066, BIH-0468), both modules prove the collision but
-depend on a reading the text leaves open: an unwritten priority for the protection of pregnancy, or an express priority
-against a later law. Following the method, they stay candidates with both readings described.
+**Doubts the first session had named.** For eight more findings, the first session had named, and usually formalized as
+a theorem, the reading or priority question on which the finding turns. It had left that question to the cross-check.
+The cross-check settled it against the conflict or confirmed that the text leaves it open:
 
-**Errors that did not change the outcome.** Thirteen first modules were corrected without a change of outcome: the 7, 4
-and 2 rows of Table 4. Three more had a wrong citation or priority datum. The four "one-sided restriction" cases
-(BIH-0001 to BIH-0003, BIH-0035) are worth noting because they pointed against the conflict. A restriction added to one
-norm only to keep the model small can make that norm strictly narrower, and *lex specialis* would then settle a genuine
-conflict. The method now warns about this.
+- BIH-0112 was rejected. The second module compared the provision with the narrower rule for a special administrator,
+  and *lex specialis* settles the collision. That rule was the first module's own doubt, there stated only in prose.
+- BIH-0572 went back to candidate. The cross-check found that the act points to the reading without a collision, but
+  not clearly enough to reject the finding.
+- BIH-0041, BIH-0054, BIH-0066, BIH-0352 and BIH-0468 stay candidates. The modules prove the collision on one
+  reading, at least one of them proves it absent on another, and the text does not decide between them. The open
+  questions are a reading of 'ne može utvrditi', an unwritten priority for the protection of pregnancy (two findings),
+  the chapter in which an article sits, and an express priority clause in another law.
+- BIH-0351 was left a candidate on the same ground, the meaning of 'ravnopravna zastupljenost'. It was rejected later,
+  in a separate decision on the six findings that rest on those words.
 
-**Errors made by the second formalization.** The second, blind formalization erred too. In at least 23 cases it was
-corrected toward the first module, for example by missing a limb of the claim or adding a condition the text lacks. A
-single formalization is therefore fallible in both directions, which is the reason for the protocol.
+In none of these eight did the first session claim more than a collision on its stated reading; each had flagged the
+question. Following the method, a finding that rests on an open reading stays a candidate with both readings
+described.
+
+**Errors that did not change the outcome.** Fourteen first formalizations were corrected without a change of outcome:
+the 7, 4, 2 and 1 rows of Table 4. In thirteen of them the cross-check session changed the first Lean module. For
+BIH-0147 the module stayed as it was: the unstated reading was written into the finding's record, and the cross-check
+module proves the fallback witness. Four more had a wrong citation or priority datum. The four "one-sided restriction"
+cases (BIH-0001 to BIH-0003, BIH-0035) are worth noting because they pointed against the conflict. A restriction added
+to one norm only to keep the model small can make that norm strictly narrower, and *lex specialis* would then settle a
+genuine conflict. The method now warns about this. The fifth restriction of this kind (BIH-0148) narrowed the higher
+norm in a conflict that rank decides, so it could not have had that effect.
+
+**Errors made by the second formalization.** The second, blind formalization erred too. In 19 cases the blind module
+itself was corrected toward the first module after the comparison, for example to add an exception it had missed or to
+make a condition an open term. In five more (BIH-0229, BIH-0352, BIH-0497, BIH-0563, BIH-0571), the second session had
+not considered a provision or reading that the first module had; it weighed the point after the comparison, and its
+module needed no change. A single formalization is therefore fallible in both directions, which is the reason for the
+protocol.
 
 **Recurring differences without effect.** Most impossible-duty findings (39 of 44, by a keyword count) were encoded by
 the two sessions with different compliance floors, such as the adoption against the entry into force of an amending
@@ -471,9 +500,12 @@ comparison always resolved it as an open term.
 
 **Method and caveats.** The 313 modules, the 302 certified findings with `lean.cross_check`, and the 11 findings that
 name a cross-check module but are not certified are computed from the tagged tree. The finer rows of Table 4 and the
-"at least" counts come from session summaries written by the same agents. A fix not mentioned in a summary would be
-missed. The classification is one careful reading, not an independent audit. A second classification by another reader
-is listed as future work (§8).
+counts of second-module errors come from the explanations and session summaries written by the same agents. A fix not
+mentioned there would be missed. The first classification read the session summaries. A second one (MH-671) read every
+finding's cross-check section, without having seen the first. It was committed before the two were compared, and each
+disagreement was settled against the record and the repository history
+(`docs/paper/cross-check-classification-v0.1.0.md`). The two classifications were made by agent sessions, so they are
+not independent of each other in the sense of §7. A classification by a human reader is still future work (§8).
 
 ## 7. Limitations and threats to validity
 
@@ -482,8 +514,8 @@ that the statements say what the articles say. The cross-check lowers that risk 
 
 **Correlated formalizers.** Both formalizations of a finding come from sessions of the same model, with the same method
 documents. They are blind to each other's output but not independent in the statistical sense, so a misreading the
-model makes systematically would pass both. The 2.2% rate of outcome-changing errors is a lower bound on the error rate
-of a single formalization. It says nothing about errors that both formalizations share. Human review (§9) or
+model makes systematically would pass both. The 1.0% rate of outcome-changing errors (3 of 313) is a lower bound on the error
+rate of a single formalization. It says nothing about errors that both formalizations share. Human review (§9) or
 formalizers of a different kind would address this.
 
 **Unmodelled law.** The priority layer has four rules. Unwritten principles, interpretation by courts, constitutional
@@ -517,7 +549,7 @@ analysis depends on them.
 1. **Independent legal review** of the 20 prepared packets, then of a random sample of certified findings and of
    rejections, so that false negatives are measured as well as false positives.
 2. **A different second formalizer**: another model, or a human formalizer for a sample, to test the correlation noted
-   in §7. Also an inter-annotator study of the error classification in §6 by a second reader.
+   in §7. Also a study of the error classification in §6 by a human reader, against the two agent classifications.
 3. **A machine comparison of the two formalizations.** Where both modules share a situation type, prove that their
    `applies` predicates are equivalent, or find a distinguishing situation automatically, in the spirit of Vernie and
    Grabmair (2026).
@@ -559,8 +591,9 @@ states that they are not legal advice and not reviewed.
 
 A conflict between legal provisions can be stated as a small, inspectable theorem. With a fixed set of priority rules,
 a proof assistant can separate collisions the legal order settles from genuine ones. An unattended agent process
-produced 302 such theorems for BiH legislation in a week, each formalized twice. Its blind second formalization changed
-the outcome for about one finding in fifty and corrected about one first module in twenty-five. That is evidence that
+produced 302 such theorems for BiH legislation in a week, each formalized twice. Its blind second formalization reversed the first one's result for
+about one finding in a hundred, settled or kept open the deciding doubt for eight more, and corrected about one first
+formalization in twenty-two. That is evidence that
 double formalization catches real errors. It is not evidence that the remaining findings are right in law. Answering
 that question needs lawyers, and the project has prepared the material for them but has not yet received their answers.
 
@@ -643,4 +676,5 @@ The cross-check module (`Bih0075CrossCheck.lean`, MH-314) was written without th
       findings is much stronger.
 - [ ] If the paper is pinned to a later release, run `python3 scripts/paper/stats.py --ref <tag> --write` and update
       §5, §6 and the abstract from the new tables.
-- [ ] Have a second reader redo the classification of §6 from the session summaries.
+- [ ] Have a human reader redo the classification of §6. A second agent classification, made blind to the first, is in
+  `docs/paper/cross-check-classification-v0.1.0.{json,md}` (MH-671).
