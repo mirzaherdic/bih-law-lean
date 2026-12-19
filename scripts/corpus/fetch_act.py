@@ -874,6 +874,8 @@ def main() -> int:
             meta["published"] = old["published"]
         if old.get("validity"):   # structured validity dates, checked by validity.py (MH-358)
             meta["validity"] = old["validity"]
+        if old.get("consolidation") and meta.get("consolidated"):   # who consolidated it, officially or not (MH-673)
+            meta["consolidation"] = old["consolidation"]
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:
