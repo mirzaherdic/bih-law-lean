@@ -264,11 +264,29 @@ Acts: `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-
   printed before the first point is the first paragraph. Tables of kinds of revenue are one norm per row (`čl. 3.3 st. 2`,
   `revenue_code`); the payment order (tač. 10.2) is one norm on the paragraph with further norms for the fields read
   (6, 9, 14). Account numbers (12.1) are as consolidated and not quoted.
-- Extracted in MH-688 (`norms_partial`): tač. 1, 3.3, 6.1.6, 10, 12.1.2, 12.2, 13; the rest is MH-691. Read with the Zakon o
+- Extracted in MH-688: tač. 1, 3.3, 6.1.6, 10, 12.1.2, 12.2, 13; the rest in MH-691 (next bullet). Read with the Zakon o
   porezu na dohodak čl. 37 (`documentation/screening/mh-688.json`): income tax goes to the cantonal budget account with the
   code of the municipality of domicile or residence, and for persons domiciled outside the Federation with the payer's
   municipality code (tač. 3.3.10); the codes (12.2) are the 79 municipalities of the Federation. Candidates BIH-0608,
   BIH-0609 (čl. 37 st. 1, 7) and BIH-0610 (tač. 10.4.5, inserted by 36/24, counts six months from 'ovog pravilnika').
+- Extracted in MH-691 (the rest; `norms_partial` removed): 628 norms. Each row of a table of kinds is a norm
+  (`revenue_code`, `count` = the row number printed, so `čl. 7.2 st. 2` has rows 3 and 4); each point that says where a
+  kind is paid or who distributes it is a norm with the payer (`any person paying the revenue (uplatilac)`, passive
+  'uplaćuju se') or the distributor (`cantonal treasury (kantonalni trezor)`, `bank`) as addressee and the shares as
+  `percent_*` values; a table of cantonal laws is one norm on its paragraph naming each canton's law; an account table
+  (tables in 2.1, 2.2, 5.5, 5.9 and every table of 12.1) and the organisational codes (12.3) are one norm per table,
+  numbers not quoted, with a `covered` record for the rows. Where the text layer prints a table away from its point
+  (5.5.3, 5.5.4.3, 5.5.6 after 5.5.7; 5.5.7's after 5.6.1; 12.1.3 rows 68-80 inside 12.1.4), the norms on both
+  paragraphs say so (meta.json notes). Leads for the candidate search (MH-692), each stated in the norm's
+  `conditions`, not checked against the gazette: tač. 3.1.5 gives insurance (65.1) the code 711912 of microcredit
+  organisations, and no activity 711913; tač. 5.13.7 cites 'tačke 5.4.1. rbr. 7.' for the bilateral transport permits
+  of 5.13.1 rbr. 7; tač. 5.8.6 splits the state forest charge 1% + 1% + 5%; tač. 4.4.5.1, 6.1.7, 6.1.8 and 6.3.5 give
+  seven-digit budget organisations (1701001, 5102001) where 12.3 prints eight-digit codes (17010001, 51020001; 11.12 and
+  11.13 use 16030001, as 12.3); tač. 5.2.3 and 5.6.4 distribute to the Agencija za vodno područje Jadranskog mora, for
+  which 12.1.11 prints no account; tač. 5.9.7 names no account for 5.9.1 rbr. 8; no point says where 5.3.2, 5.14.1 rbr.
+  1 and 4, 8.1.1 rbr. 6 and 7 or the kinds of 9.2-9.10 are paid; tač. 2.3.5 cites the Zakon o pripadnosti javnih
+  prihoda by 26/96 … 37/03, tač. 2.1.3 and 3.1.5 by 22/06 … 94/15; tač. 9.1.4 sends rbr. 10 (deposit interest) to the
+  Zakon o investiranju javnih sredstava; tač. 8.1.6 asks for the court's municipality code for 8.1.4-8.1.5.
 
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
