@@ -1,0 +1,347 @@
+{
+ "issue": "MH-688",
+ "kind": "sweep",
+ "title": "Ingest of the FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (54/20 … 84/26; tač. 1, 3.3, 6.1.6, 10, 12.1.2, 12.2, 13 extracted) and screening of Zakon o porezu na dohodak čl. 37 st. 1 and 7 for taxpayers domiciled outside the Federation: candidates BIH-0608, BIH-0609, and BIH-0610 (the rulebook's tač. 10.4.5)",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-porezu-na-dohodak",
+   "fingerprint": "27fe13f99103fabfd126e5fcb6e0d035fbd60de03eddd80ceaf829270bb0de01",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "3df43c20c15ede6e04b860665608c9948b3d4ceb2a4b690047249649afd86ac3",
+   "coverage": {
+    "paragraphs_unread": 238,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 5,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "norms_partial: only tač. 1, 3.3, 6.1.6, 10, 12.1.2, 12.2 and 13 are extracted (no unread or ambiguous unit there); the other 238 paragraphs and 5 items (chapters 2-9, 11, 12.1 except 12.1.2, 12.3) are unread and were not searched; their extraction is MH-691 and their search MH-692."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 1 and 7 (with čl. 2 st. 3 and 4, čl. 35 st. 6, čl. 36 st. 1 and 3)",
+     "Pravilnik o načinu uplate tač. 3.3.2, 3.3.9, 3.3.10, 3.3.11, 3.3.12, 10.2 (fields 6, 12-14), 12.1.2, 12.2; and, read only, the Pravilnik o primjeni Zakona o porezu na dohodak čl. 28 st. 3 and 4"
+    ],
+    "note": "Read pairwise (law_vs_bylaw). For a taxpayer domiciled in the Federation the law's place (domicile) and the bylaw's (the code of the municipality of domicile or residence, 'prebivalištu/boravištu', on the cantonal budget account) are met by one payment order with the code of the domicile, so no duty_conflict. For a taxpayer domiciled outside the Federation the law's place has no account or code and the bylaws name another place (tač. 3.3.10 second sentence: 'šifra općine isplatioca'; Pravilnik o primjeni čl. 28 st. 4: 'prema sjedištu poslodavca'): that clash is an impossible duty of čl. 37 st. 1 and 7 and is recorded once as such (docs/method/defects.md: not as duty_conflicts with the bylaws), BIH-0608 and BIH-0609 under impossible_duty. Tač. 3.3.12 (the tax period in fields 12 and 13) agrees with tač. 10.2; tač. 3.3.11 (distribution by the cantonal treasury) has no counterpart in čl. 37. Related, not repeated: BIH-0599 (čl. 37 st. 1 against st. 2, MH-685)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)"
+    ],
+    "note": "Every extracted point read against the others: the subject and definitions (tač. 1) fit the payment order (tač. 10.1-10.3) and the code lists (12.1.2, 12.2); the contributions point 6.1.6 (70% to accounts in the Republika Srpska and Brčko for employees domiciled there) concerns another revenue than 3.3 and does not collide with it; tač. 13.2 repeals the 33/16 rulebook, tač. 13.1 dates the field 10 mark 4. No two extracted norms govern one situation with incompatible outcomes. The time limit of tač. 10.4.5 is recorded under impossible_duty (BIH-0610)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-685",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 1-7 (schedules fbih-zpd-37-1, fbih-zpd-37-2)"
+    ],
+    "note": "Not searched again: MH-685 ran the finite-case search over čl. 37 (documentation/screening/mh-685.json, BIH-0599). This issue's question (a place outside the Federation) is not a collision of the paragraphs but whether the place can be paid at, screened under impossible_duty."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)",
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not searched with the tool in this issue. Tač. 3.3.10 sorts payments by one feature (domicile outside the Federation or not), first sentence and its exception, read under semantic and impossible_duty; a schedule over the whole rulebook (kinds of revenue by account and code rule) belongs to its candidate search, MH-692."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)",
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "The extracted points hold dates (3.3.12 from 01.01.2025, 13.1 from 01.01.2021), shares (6.1.6: 70%/30%) and a six-month period (10.4.5, under impossible_duty); no schedule was written in this issue. The rulebook's shares and percentages (2.1.3, 2.1.7, 5.x, 6.1.4) are for MH-692."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)"
+    ],
+    "note": "Read: every extracted point can apply (3.3.10's exception for persons domiciled outside the Federation has cases: čl. 2 st. 3 tač. 2 and st. 4 residents of the Zakon o porezu na dohodak); no conditions joined so that they cannot hold together."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-685"
+    ],
+    "findings": [
+     "BIH-0608",
+     "BIH-0609"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 1 and 7 for taxpayers domiciled outside the Federation (a čl. 2 st. 3 tač. 2 resident by 183 days' stay; a čl. 2 st. 4 resident domiciled in the Republika Srpska or Brčko)",
+     "Pravilnik o načinu uplate tač. 1.2, 1.4, 3.3.2, 3.3.9, 3.3.10, 10.2 (fields 6, 14), 12.1.2, 12.2, 6.1.6 (comparison); Pravilnik o primjeni Zakona o porezu na dohodak čl. 28 st. 3 and 4 (read)"
+    ],
+    "note": "The question MH-685 deferred. A payment of FBiH income tax goes to the account of a cantonal budget with the code of a municipality (tač. 3.3.10), a payment order carries only the rulebook's accounts and codes (tač. 10.2 fields 6 and 14, tač. 1.2, 1.4), and the codes are those of the 79 municipalities of the ten cantons (tač. 12.2): no account or code belongs to a place outside the Federation, and the rulebook sends no income tax to accounts in the Republika Srpska or Brčko (as it does for one contribution, tač. 6.1.6). For persons domiciled outside the Federation it names the payer's municipality instead (tač. 3.3.10, second sentence), and the Pravilnik o primjeni čl. 28 st. 4 the employer's seat. So a taxpayer within čl. 37 st. 1 (a BiH citizen domiciled abroad, resident by 183 days' stay, outside BIH-0599) or st. 7 (a čl. 2 st. 4 resident domiciled in the Republika Srpska with the annual tax of čl. 35, 36 st. 3) cannot pay 'prema mjestu prebivališta': candidates BIH-0608 (low) and BIH-0609 (medium), with the doubts (the place rule read as a rule on which budget the revenue belongs to, making it a bylaw departing from the law) in their explanations. Not recorded separately: the bylaw's fallback 'šifra općine isplatioca' names no single place for the annual tax (no single payer), an indeterminacy written into BIH-0609. Leads left to MH-692: čl. 35 st. 8 (refund by the canton of domicile) and čl. 36 st. 1 (return filed by the place of payment)."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-0610"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)"
+    ],
+    "note": "Every extracted duty read for a situation in which it cannot be met. Tač. 10.4.5, inserted by 36/24 (in force 18. 5. 2024), gives the duties of tač. 10.4-10.4.4 'najduže šest (6) mjeseci od dana stupanja na snagu ovog pravilnika', which names the rulebook 54/20 (in force 8. 8. 2020, tač. 13.3): a time limit that ended in February 2021: candidate BIH-0610 (low; doubts: the drafter meant 36/24's entry into force; a grace period that has run out only applies the duties at once). The other duties (3.3.1, 3.3.10, 3.3.12, 10.1, 10.2, 10.4-10.4.4, 1.3, 3.3.11, 6.1.6) can be met in every situation of their scope, apart from 3.3.10 as read with čl. 37 above."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for its other duties (documentation/screening/mh-683.json)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 1.2 ('javni prihodi', 'korisnici javnih prihoda'), tač. 1.1 ('Federacija'), tač. 11.1 ('Ministarstvo'), tač. 11.4 ('Porezna uprava')"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py run on the rulebook: 1 definition (D001 'Javnim prihodima', tač. 1.2), 3 aliases, one circle C1 'needs_interpretation?' (D001 mentions 'javnih prihoda'). Answered by reading: the mention is the label 'korisnici javnih prihoda' (the users the revenues are paid for), while the meaning is fixed without it (revenues paid under laws to the deposit accounts this rulebook prescribes), so the circle is harmless. Read: tač. 1.2 defines public revenues by the accounts this rulebook prescribes and names their users once; the short forms of 1.1, 11.1 and 11.4 are abbreviations ('u daljem tekstu'), each defined once; no circle, no second definition of a term in the same scope."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 ran definitions.py on the law (documentation/screening/mh-683.json)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 1.1 (its express domain: the kinds of public revenues, deposit accounts, the manner of paying, assigning and distributing public revenues) as far as income tax goes: tač. 3.3"
+    ],
+    "note": "Read for income tax: every kind (3.3.2 no. 1-7) has an account rule and a municipality-code rule (3.3.10, both sentences, cover domicile in and outside the Federation) and a distribution rule (3.3.11), so no income-tax payment is left without an outcome; that the fallback for the annual tax names no single payer is an indeterminacy, written into BIH-0609, not a gap. The other revenues are MH-692's."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 13.2, 13.3 and the dates of the amending acts for the extracted points (80/24: 3.3.12, applied from 01.11.2024 and to payments from 01.01.2025; 36/24: 10.4-10.4.5; 57/24: 10.2 field 10)",
+     "Zakon o porezu na dohodak čl. 37 (7/13)"
+    ],
+    "note": "Read: the rulebook replaced the 33/16 rulebook on its entry into force (13.2), so only it governs income-tax payments from 8. 8. 2020; the extracted points carry no other date of application except 3.3.12 (from 01.01.2025) and 13.1 (from 01.01.2021); čl. 37 st. 1, 2 and 7 have their 7/13 wording since 2013, so they and tač. 3.3.10 govern at the same time. The past time limit of 10.4.5 is under impossible_duty (BIH-0610)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2), 12.2 (čl. 12.2), 13.1-13.3 (čl. 13)"
+    ],
+    "note": "The extracted points set no duties on parts of one whole that must hold together (the 70%/30% split of 6.1.6 is one payer's single duty, met by two orders); no quota or composition rule."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the rest of the rulebook: chapters 2-9 (except 3.3 and 6.1.6), 11, 12.1 (except 12.1.2) and 12.3, not extracted"
+    ],
+    "note": "Not extracted in this issue (norms_partial; extraction MH-691), so not searched; the candidate search on the whole rulebook is MH-692."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched again in this issue, which screens only čl. 37 st. 1 and 7 with the payment rules for impossible_duty and their pairs with the rulebook (an entry covers the provisions it names and no more); MH-683 screened the law for this technique (documentation/screening/mh-683.json)."
+   }
+  ]
+ }
+}

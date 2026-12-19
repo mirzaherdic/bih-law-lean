@@ -82,6 +82,10 @@ TABLE_CELLS = {
     ("canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje", "čl. 34", "Vozilo Vozilo"):
         "the mobile team's equipment table prints the item's name and its description in two columns on one baseline "
         "('9. Vozilo Vozilo niže srednje klase / 1', Službeni glasnik USK 20/24, page 64; MH-444)",
+    ("fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine", "čl. 12.1",
+     "NAZIV NAZIV"):
+        "the header row of each account table prints the columns 'NAZIV' (the holder) and 'NAZIV BANKE' ('NAZIV NAZIV "
+        "BANKE BROJ RAČUNA', tač. 12.1.4 to 12.1.11; MH-688)",
 }
 
 

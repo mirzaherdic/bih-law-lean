@@ -1,0 +1,37 @@
+{
+  "title": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "source_urls": [
+    "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+    "https://pufbih.ba/api/regulations/public/all"
+  ],
+  "fetched_at": "2026-12-19T21:10:54Z",
+  "consolidated": true,
+  "consolidation": {
+    "status": "unofficial",
+    "by": "Tax Administration of FBiH",
+    "by_bs": "Porezna uprava Federacije BiH",
+    "label": "neslužbena prečišćena verzija",
+    "evidence": "the Tax Administration of FBiH's unofficial consolidation to 84/26, headed '- neslužbena prečišćena verzija-'"
+  },
+  "articles": 58,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Bylaw of the Federal Ministry of Finance (Federalno ministarstvo finansija/financija), Službene novine Federacije BiH 54/20 of 7. 8. 2020, in force on the day after publication (tač. 13.3). It sets the kinds of public revenues, the deposit accounts at banks and the manner of paying, assigning and distributing public revenues in the Federation (tač. 1.1). On its entry into force the Pravilnik o načinu uplate javnih prihoda budžeta i vanbudžetskih fondova na teritoriji Federacije Bosne i Hercegovine (33/16, 89/16, 9/17, 33/17, 67/17, 9/18, 27/18, 55/18, 105/18, 18/19, 41/19 i 98/19) ceased to apply (tač. 13.2); that rulebook was not ingested.",
+    "Text: the Tax Administration of FBiH's unofficial consolidation to 84/26, headed '- neslužbena prečišćena verzija-' (pufbih.ba regulations API, entry 'JP - Javni prihodi', read 2026-12-19), not a gazette page; split by scripts/corpus/fbih_public_revenues.py. Its footnotes 1-11 give the publication and entry into force of 23/24 to 84/26 (e.g. 80/24: published 11.10.2024, in force 12.10.2024, applied from 01.11.2024); they are left out of the text. The signature (Broj 05-02-2-4155/20, Juli 2020. godine, Ministrica Jelka Milićević) is left out.",
+    "Structure: no articles; numbered chapters, sections and points, cited as points ('tačke 3.3.2. ovog pravilnika'). A chapter without sections is the entry 'čl. N' (1, 10, 11, 13), each section of the other chapters the entry 'čl. N.M'; 'part' is the chapter's title, 'heading' the section's. The entry's paragraphs are its points in order (paragraphs_by_position), so 'čl. 3.3 st. 10' is tačka 3.3.10; points of a further level (2.1.7.1, 10.4.1-10.4.5, 11.2.1-11.2.4) are lines of the point above them. Where a section prints text before its first point (the tables of 12.2 Šifre općina and 12.3 Organizacioni kodovi), that text is the entry's first paragraph, so there 'st. P' is not point P (entries whose paragraph P is not point P: čl. 12.2 ¶1: 'Šifre općina\\nOpćina Šifra općine\\nUNSKO-S'; čl. 12.3 ¶1: 'Red.br. Naziv budžetskog korisnika Oznak').",
+    "Corrected in the consolidation: '8.5.3. Prilikom uplate prihoda iz tačke  …' printed for '8.3.3. Prilikom uplate prihoda iz tačke  …' (57/24 tač. 2 adds tač. 8.3.3 after 8.3.2 with these words; the consolidation prints the point 57/24 tač. 3 adds after 8.5.2 a second time in its place).",
+    "Tables (kinds of revenue with their codes, accounts with bank and number, municipality codes, organisational codes) are kept as the text layer reads them, one row per line where it gives one; rows the layer wraps over two or three lines ('3. BOSANSKI' / 'PETROVAC' / bank, number) and two rows it puts on one line ('Breza 016 Kakanj 043', 'Čapljina 021 Čitluk 023' in 12.2) are kept so. Two section titles the layer draws inside the table above them were moved before their own table (layout only): '12.1.2. Računi budžeta kantona' and '12.1.3. Računi budžeta jedinica lokalne samouprave'. The account tables of 12.1 (changed by most amending acts) and the organisational codes of 12.3 were not compared with the amending acts and are not extracted: do not quote an account number from them without reading the amending act that last changed it.",
+    "Compared with the original 54/20 (the Tax Administration's Bosnian copy, read the same way; fbih_public_revenues.py --compare, MH-688): tač. 1.1-1.4, 3.3.1-3.3.11, 10.1, 12.2 (the municipality codes) and 13.1-13.3 are word for word 54/20; tač. 3.3.12 is word for word the point 80/24 tač. 1 adds after 3.3.11 (applied from 01.11.2024, 80/24 tač. 5); tač. 10.2 differs from 54/20 only in the field 10 item 3, where 57/24 tač. 4 replaces '11.10.2.' by '11.11.' (the consolidation prints '11.11.'), and tač. 10.4-10.4.5 are the points 36/24 adds after 10.3. No amending act names tač. 1.1-1.4, 3.3.1-3.3.11, 12.2 or 13 (each of the 25 amending acts read on the Tax Administration's copy; most change only account numbers in 12.1). The rest of the text is as consolidated.",
+    "Amending acts: the Tax Administration lists 54/20 with 55/20-ispravka and 25 amending rulebooks to 84/26 (regulations API, read 2026-12-19), and links copies of the 25 (not of the correction 55/20). The act lists of Službene novine FBiH 2020-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match 'NACINU UPLATE' --match 'UPLATE, PRIPADNOSTI' --match 'JAVNIH PRIHODA', read 2026-12-19, MH-688) list 54/20 (7.8.2020) and 23 of the amending rulebooks, the last 84/26 (23.10.2026); they list neither 46/25 (the Tax Administration's copy is the gazette page 'Broj 46 - Strana 2 … Petak, 20. 6. 2025.') nor the correction in 55/20, whose list names no act of the Ministry (a list can be incomplete); issues 2022/004 and 005 list no act and were not checked. No later amending act or repeal was found."
+  ],
+  "norms_partial": "MH-688 extracted only the provisions on the payment of income tax by place and the payment order: tač. 1.1-1.4 (čl. 1), 3.3.1-3.3.12 (čl. 3.3), 6.1.6 (čl. 6.1 st. 6, the contributions rule for employees domiciled in the Republika Srpska and Brčko, as a comparison), 10.1-10.4.5 (čl. 10), 12.1.2 (čl. 12.1 st. 2, the cantonal budget accounts) and 12.2 (the municipality codes) and 13.1-13.3 (čl. 13). The kinds of revenue, accounts and distribution rules of the other sections (chapters 2-9, 11, 12.1 except 12.1.2, 12.3) are not extracted (left to MH-691).",
+  "published": {
+    "issue": "54/20",
+    "date": "2020-08-07",
+    "source": "act list of Službene novine FBiH 54/20 [7.8.2020.] on sluzbenilist.ba (gazette_toc.py --gazette fbih, MH-688): 'PRAVILNIK O NAČINU UPLATE, PRIPADNOSTI I RASPODJELE JAVNIH PRIHODA U FEDERACIJI BOSNE I HERCEGOVINE', Federalno ministarstvo finansija/financija"
+  }
+}
