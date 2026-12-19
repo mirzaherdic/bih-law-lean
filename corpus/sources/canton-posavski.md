@@ -87,3 +87,27 @@ replaced by the law of 14/21; the police officials law of 2007 (8/07, amended 2/
 | Zakon o unutarnjim poslovima Županije Posavske (1996) and Zakon o policijskim službenicima Županije Posavske (2007), with their amending laws | 4/96 … 14/20; 8/07 … 11/20 | the share | Not ingested: repealed (14/21 čl. 86, 17/25 čl. 139) |
 | Zakon o oružju i streljivu (2018), Zakon o prekršajima protiv javnog reda i mira (2000, amended 2021), Zakon o sigurnosti prometa na cestama u Županiji Posavskoj (2020) | various | the share | Not ingested: weapons, public order and road safety, outside 'internal affairs and police officials' (as for Unsko-sanski, MH-152) |
 | Bylaws of the Government, the minister and the police director under both laws (14/21 čl. 83, 84; 17/25 čl. 136–138) | various | the share | Not ingested (bylaws) |
+
+## Županija Posavska: spatial planning and construction (MH-163)
+
+Roadmap phase 5, Posavski kanton, spatial planning and construction. Recipe: `scripts/corpus/zp_spatial.py` (the layout
+functions of `zp_education.py`); the issues are read from the Government's Proton Drive share with
+`scripts/corpus/proton_drive.py`. Searched on 2026-12-19: the chronological registers in the share (1998–2009, 2015,
+2018–2025) for law titles naming 'prostorn', 'građen', 'gradnj', 'građevinsk', 'urbanis', 'legalizac', and the text of
+every issue of Narodne novine of 2010 to 2026 (1/26 to 15/26, the last in the share on 2026-12-19; the letters the
+2016–2023 fonts draw wrong mapped back before searching) for law titles in capitals with those words, for amending laws,
+consolidated texts and corrections of the act ('Zakon o izmjenama … Zakona o prostornom uređenju i građenju', 'ispravka')
+and for the gazette numbers later acts cite. One law covers both fields: the Zakon o prostornom uređenju i građenju
+Županije Posavske 6/16, which repealed the Zakon o prostornom uređenju 5/99 and the Zakon o građenju Županije Posavske
+5/99, 7/00, 5/01 (6/16 čl. 204; the 1999 and 2000 registers list 5/99 and the amending laws 7/00, the 2001 register 5/01).
+It was amended by 10/19 and 9/24 and is cited as '6/16, 10/19, 9/24' to 2/26. The Government's work programme for 2025
+(2/25) plans a further amending law for the second quarter of 2025; none was published by 15/26.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o prostornom uređenju i građenju Županije Posavske (Assembly, 18. 7. 2016, Broj: 01-02-59/16; in force 26. 7. 2016) | 6/16 | '2010-2019/2016/Narodne novine ŽP broj 6_.pdf' (text layer; the 2016 fonts draw č, ž, đ as 'ĉ', 'ţ', 'Ċ'/'Ď'; three article titles printed without parentheses; five paragraph numbers printed run in; words divided at a line end without a hyphen) | **Ingested** (MH-163), `scripts/corpus/zp_spatial.py` |
+| Zakon o izmjenama Zakona o prostornom uređenju i građenju Županije Posavske (Assembly, 2. 10. 2019, Broj: 01-02-85/19; in force 19. 10. 2019) | 10/19 | '2010-2019/2019/Narodne novine ŽP broj 10_.pdf' | **Applied** (čl. 195 st. 1 and 3, čl. 196) |
+| Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju Županije Posavske (Assembly, 10. 7. 2024; in force on publication, 10. 7. 2024) | 9/24 | '2024/Narodne novine ŽP br. 9.pdf' (text layer) | **Applied**: čl. 1 (čl. 9 st. 2 tač. i, j), čl. 2 (čl. 121 st. 4), čl. 3 ('grad/' before 'općina' in about a hundred provisions, 239 edits each read in its sentence, and ten word changes) |
+| Zakon o prostornom uređenju (5/99, 7/00) and Zakon o građenju Županije Posavske (5/99, 7/00, 5/01) | 5/99 … 5/01 | the share ('1996-1999/1999', '2000-2009/2000', '2000-2009/2001', Word files) | Not ingested: repealed by 6/16 čl. 204 |
+| Zakon o komunalnom gospodarstvu (3/17; a Zakon o stavljanju izvan snage in 11/25) and the Zakon o komunalnom gospodarstvu Županije Posavske (6/26), Zakon o poljoprivrednom zemljištu (14/23, amended 9/26), Zakon o održavanju zajedničkih dijelova zgrade u kojoj su stanovi otkupljeni (4/00, 4/03, 10/09) | various | the share | Not ingested: communal services, agricultural land and housing, outside spatial planning and construction (as for Unsko-sanski, MH-154) |
+| Bylaws of the Ministry, the Government and the Assembly under 6/16 (rulebooks on the Commissions, decisions on plans and on Commissions, e.g. 3/17, 8/17) | various | the share | Not ingested (bylaws and individual acts) |

@@ -70,6 +70,18 @@ ACT = {
         {"join": "Povjerenstva, kojeg imenuje općinsko vijeće",
          "reason": "čl. 72 st. 1: a short line inside the sentence ('stručne ocjene' / 'Povjerenstva'), the next line "
                    "at the hanging indent"},
+        # words the gazette divides at a line end without a hyphen (the first part ends one line, the rest starts the
+        # next; the join put a space between them): whitespace only
+        *({"respace": old, "new": new, "reason": f"{where}: a word divided at a line end without a hyphen"}
+          for where, old, new in (
+              ("čl. 2 tač. 32 f", "iznad p osljednje", "iznad posljednje"),
+              ("čl. 2 tač. 32 g", "krovnim ravni ma donjeg", "krovnim ravnima donjeg"),
+              ("čl. 2 tač. 32 g", "stupnjeva i k rovnim", "stupnjeva i krovnim"),
+              ("čl. 2 tač. 32 h", "isključiv o koristi", "isključivo koristi"),
+              ("čl. 2 tač. 32 h", "funkciji osno vne", "funkciji osnovne"),
+              ("čl. 88 st. 2", "arhitekton sko-urbanističkih", "arhitektonsko-urbanističkih"),
+              ("čl. 88 st. 2", "(\"Služben e novine", "(\"Službene novine"),
+              ("čl. 121 st. 5", "invesitor i i zvođač", "invesitor i izvođač"))),
         {"join": "Posavske)", "reason": "čl. 31: the article title printed over two lines"},
         {"join": "(1) ovog Zakona izdaje se rješenje o završetku građevine.",
          "reason": "čl. 140 st. 2: a reference to 'člankom 121.' / '(1) ovog Zakona' broken at the line end and read as "
@@ -237,7 +249,8 @@ def build(dump: bool) -> int:
             "numbered paragraph stay in it, on lines of their own); running headers and page numbers dropped; the "
             "enacting clause above the title and the signature block below the last article left out.",
             "Paragraph boundaries set by hand where the layout does not show them, each read on the page geometry: "
-            + "; ".join(f"{s.get('at') or s.get('join')!r} ({s['reason']})" for s in ACT["splits"]) + ".",
+            + "; ".join(f"{s.get('at') or s.get('join') or s.get('respace')!r} ({s['reason']})" for s in ACT["splits"])
+            + ".",
             "Paragraph numbers the gazette prints run in, inside the line of the paragraph before, stay in that "
             "paragraph as printed; the act's own numbering goes on as if they were not there, so the next paragraph "
             "repeats the number: čl. 35 st. 6 ('… odredbe zoning plana. (7) Na područjima …', then '(7) Zoning plan …'), "
@@ -303,6 +316,33 @@ NOTES: list[str] = [
     "The original act (Narodne novine Županije Posavske 6/16, 18 July 2016; adopted by the Assembly on 18. 7. 2016, "
     "Broj: 01-02-59/16; in force on the eighth day after publication, čl. 205, i.e. 26. 7. 2016). It repealed the Zakon "
     "o prostornom uređenju 5/99 and the Zakon o građenju Županije Posavske 5/99, 7/00, 5/01 (čl. 204).",
+    "Kept as printed (the text layer of 6/16; norm quotes copy them): 'o pćinskoj' (čl. 101 st. 4, a space glyph "
+    "inside the word on the line, so 9/24 adds no 'grad/' there); the "
+    "marks '' after 'Potkrovlje', 'Mansarda', 'Mezanin' (čl. 2 tač. 32); misprints such as 'načieće' (čl. 2 tač. 24), "
+    "'zavrpne', 'kji' (tač. 29), 'u dalem tekstu' (čl. 21 st. 1), '71//08' (čl. 22 st. 3), 'posebnih posebnih' (čl. 69 "
+    "st. 5), 'invesitor' (čl. 121 st. 5), 'struke struke' (čl. 122 st. 3), 'se izdaje se' (čl. 145 st. 1), 'slobodan "
+    "slobodan', 'povjeri povjeri' (čl. 180 st. 1, čl. 177 st. 1). čl. 2 numbers its definitions '1.' to '51.' in its "
+    "paragraph (1); čl. 52 st. 1, čl. 56 st. 1 and čl. 149 st. 1 print '(1) (1)'; čl. 50 st. 3 begins '56. ovog Zakona' "
+    "(a reference 'iz članka' / '56.' broken at the page's paragraph number); čl. 67 st. 4 begins 'se izdaje' (one "
+    "sentence printed across '(3)' and '(4)'); čl. 98 st. 7 prints a list labelled '(7)', '1.', '2.'; čl. 105 and čl. 163 "
+    "st. 1 print a dash before lines that continue the item above; čl. 169 st. 1 ends with a second '(1) Inspektor ima "
+    "pravo …' inside it; čl. 187 st. 1 prints its first offence over two indents, so the 'alineja 5. do 10.' of st. 4 count "
+    "the printed indents.",
+    "Cross-references as printed that do not point where the context leads (read in MH-163, not corrected): čl. 46 st. 3 "
+    "to 5 cite 'stavka (3)' for the expert debate of st. 2; čl. 75 st. 4 cites 'roku iz stavka (2)' for the 8 days of "
+    "st. 3; čl. 97 st. 6 cites itself; čl. 117 st. 1 cites 'članka 104. do članka 115.' (104–107 are the Engineering "
+    "Chamber); čl. 132 st. 10 cites 'članku 42. stavak 2.'; čl. 147 st. 3 cites čl. 140 to 146 where čl. 149 st. 1 cites "
+    "140 to 145; čl. 180 st. 1 cites 'članak 92. stavak 8', 'članak 10' and 'članak 91.stavak 12' for duties of čl. 96 "
+    "st. 8, 10, 12; čl. 183 st. 1 cites čl. 92 st. 3, 5, 7 for duties of designers (čl. 97); čl. 2 tač. 9 cites 'uvjet iz "
+    "prethodnog stavka'.",
+    "9/24 čl. 3 st. 1 read in the sentence of each word: 'grad/' (nominative, accusative singular), 'grada/' (genitive "
+    "singular, also after 'dvije'), 'gradu/', 'gradom/', 'gradovi/' (nominative plural: 'Gradovi/Općine su dužne'), "
+    "'gradove/' (accusative plural, 'od značaja za gradove/općine'), 'gradova/' (genitive plural: 'sporazumne odluke "
+    "gradova/općina', 'dvije ili više gradova/općina'), 'gradovima/', and 'gradsk-' with the ending of 'općinsk-'; the "
+    "inserted word takes the capital of a word at the start of a sentence, the word after the slash keeps its own. "
+    "Literal results kept: 'dva grada/općine' (čl. 29, with st. 3), 'dvije grada/općine' (čl. 41 st. 2), 'te "
+    "gradovi/općine utvrdile' (čl. 29 st. 2). 9/24 čl. 3 st. 7 adds 'gradonačelnika, odnosno' before 'općinskog' in čl. 142 "
+    "st. 10, where st. 1 had already made it 'gradskog/općinskog načelnika': the words are put before 'gradskog/'.",
 ]
 
 
