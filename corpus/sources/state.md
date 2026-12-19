@@ -224,3 +224,21 @@ Not official, not used: a Radio Slobodna Evropa report on the 2010 amendment tha
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | state | Constitutional Court of BiH, U-8/19 (6 February 2020): čl. 53 of the law not in conformity with the BiH Constitution, annulled | Službeni glasnik BiH (issue not identified) | ustavnisud.ba `uploads/odluke/_bs/U-8-19-1212620.pdf` (text layer); found by a web search | Applied (čl. 53 kept without text, meta.json `repealed`) |
+
+## Medical devices rulebooks of the Agency (MH-653)
+
+Recipe: `scripts/corpus/state_medical_devices_rulebooks.py` (`--offline` re-splits `raw/`). Act pages found from the
+issue pages of the act lists (`gazette_toc.py --gazette bih --from 2012 --to 2026 --match 'NEZELJENIH POJAVA' --match
+'MEDICINSKIH SREDSTAVA' --match 'MEDICINSKIM SREDSTVIMA' --match 'DISTRIBUTIVNOJ PRAKSI'`, 1,389 issues read on
+2026-12-19; the unchecked issues are those MH-636 listed for the Pravilnik o medicinskim sredstvima). Each act page says
+'Ovaj akt nije unešen na bosanskom jeziku' and still carries the Bosnian edition; each was compared, whitespace removed,
+with the Bosnian edition of the free whole-issue PDF (`/page/PdfDownload?BrojIzdanja=N&NivoIzdavanja_FK=1&GodinaIzdanja=Y`,
+text layer, `pdf_text.py`); the words corrected from the print are in each act's `meta.json` notes. The 58/12 act page
+is about 27 MB (the forms of the annexes embedded as images).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava) (Expert Council of the Agency; Zakon o lijekovima i medicinskim sredstvima čl. 121) | 58/12 | act page `/page/akt/s1DybcHMdvw=`; issue PDF 58/2012 (Croatian, Serbian, Bosnian editions in that order) | **Ingested** (37 articles, 227 norms); Prilozi 1–5 (forms) not transcribed |
+| state | Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (Minister of Civil Affairs; čl. 106 st. 5, čl. 112 st. 3 of the law) | 71/12, ispravka 64/13 | act pages `/page/akt/ZsE9t4VT7us=` (71/12) and `/page/akt/cKwKJEAyn3Y=` (64/13); issue PDFs 71/2012 and 64/2013 | **Ingested** (18 articles, 123 norms), the Ispravka applied by amend.py (4 edits); its čl. 18 repeals čl. 29–33 and 75–84 of the Pravilnik o medicinskim sredstvima 4/10 (not yet applied there: MH-668) |
+| state | Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (Expert Council of the Agency; čl. 16 st. 1 tač. e, f of the law) | 75/18 | act page `/page/akt/VgKdE3QOlbk=`; issue PDF 75/2018 | **Ingested** (38 articles, 239 norms) |
+| state | Uputstvo o postupanju u procedurama za uvoz lijekova i medicinskih sredstava humanitarnog karaktera … (Council of Ministers) | 54/14 | act list only | Not read (humanitarian imports; not needed for BIH-0579, whose import consent cases exclude humanitarian aid, 71/12 čl. 14 st. 2) |

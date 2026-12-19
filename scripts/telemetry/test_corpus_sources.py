@@ -9,6 +9,11 @@ its kind (`heading`, `para`: a paragraph, top-level list item or code fence, `th
 lines, `row`: one table row), its opening words, the SHA-256 of its text and the files of `corpus/` that hold it now.
 A paragraph or row is in exactly one file, word for word; a heading or table header of a section split by legal order
 is repeated in each file that holds part of the section.
+
+Sessions after the split add the source records of their acts as new sections ("## <title> (MH-…)") at the end of
+corpus/sources/<jurisdiction>.md and name them in the index (corpus/README.md, docs/method/corpus-work.md, MH-653):
+a section whose heading the fixture does not hold is new, its blocks are not checked against the fixture, and its
+index row must name exactly the files that hold it.
 """
 import hashlib
 import json
@@ -122,7 +127,16 @@ class CorpusSourcesSplit(unittest.TestCase):
                 self.assertEqual(us[0][0], "heading", name)
                 self.assertEqual(us[1][0], "para", name)   # the file's opening: what it holds and where to look
                 us = us[2:]
+            moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
+            in_new_section = False
             for kind, text in us:
+                if kind == "heading" and text.startswith("## "):
+                    in_new_section = sha(text) not in moved
+                    if in_new_section:
+                        self.assertNotEqual(name, "SOURCES.md", f"new section above the index: {text}")
+                        continue
+                if in_new_section:
+                    continue
                 self.assertIn((kind, sha(text)), allowed.get(name, set()), f"{name}: {text[:80]}")
 
     def test_index_names_every_moved_section_and_its_files(self):
@@ -134,7 +148,17 @@ class CorpusSourcesSplit(unittest.TestCase):
             if m:
                 rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z-]+)`", m.group(2)))
         sections = moved_sections()
-        self.assertEqual(set(rows), set(sections))
+        for heading in set(rows) - set(sections):   # sections added after the split
+            self.assertEqual(len(rows[heading]), 1, heading)
+            holders = {name for name, us in self.units.items() if ("heading", "## " + heading) in us}
+            self.assertEqual({f"sources/{f}.md" for f in rows[heading][0]}, holders, heading)
+        self.assertLessEqual(set(sections), set(rows))
+        moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
+        for name, us in self.units.items():
+            if name != "SOURCES.md":
+                for kind, text in us[2:]:
+                    if kind == "heading" and text.startswith("## ") and sha(text) not in moved:
+                        self.assertIn(text[3:], rows, f"{name}: section not in the index: {text}")
         for heading, files in sections.items():
             self.assertEqual(len(rows[heading]), 1, heading)
             self.assertEqual({f"sources/{f}.md" for f in rows[heading][0]}, set(files), heading)
