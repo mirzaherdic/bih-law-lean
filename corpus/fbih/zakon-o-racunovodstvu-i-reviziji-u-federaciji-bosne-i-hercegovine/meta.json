@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 15/21",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+    "http://80.65.161.138/bosanski/zakoni/2021/Zakoni/8-8.htm",
+    "https://fbihvlada.gov.ba/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2021-godini",
+    "https://www.pufbih.ba/v1/public/upload/zakoni/4ffff-zak-o-racunovodstvu-i-reviziji-u-fbih-bos..pdf"
+  ],
+  "fetched_at": "2026-12-19T02:20:11Z",
+  "consolidated": false,
+  "articles": 140,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 15/21 of 24. 2. 2021; in force on the eighth day after publication (čl. 140). It repealed the Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine 83/09 (čl. 139, not ingested); bylaws made under 83/09 apply until the minister makes the new ones (čl. 138). It governs bookkeeping, accounting, financial statements and their audit, the Audit Chamber, quality control and public oversight of auditors, and the accounting and audit professions (čl. 1).",
+    "Text: the Government of FBiH's register copy of the law as published (fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm, Bosnian; the register links it under the old server 80.65.161.138, which does not answer from the runner, 2026-12-19), not a gazette page; split by scripts/corpus/fbih_accounting.py. The Croatian page (8-8h.htm) was not used. The signatures of the two Speakers after čl. 140 are left out.",
+    "Checked word by word (fbih_accounting.py --compare, MH-611) against the Tax Administration of FBiH's PDF of the law (pufbih.ba, 'Ostali propisi', '15/21'): the two agree except where the PDF prints 'brokerskodilerska', 'Finansijskoinformatičkoj' and 'građanskopravna' (a line-end hyphen lost in the PDF text layer; the page prints 'brokersko-dilerska', 'Finansijsko-informatičkoj', 'građansko-pravna') and adds 's. r.' to the signatures.",
+    "Amendments: the Tax Administration lists 15/21 with no amending act (pufbih.ba regulations API, read 2026-12-19). The act lists of Službene novine FBiH 2021–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match RACUNOVODSTV --match POPIS --match USAGLAS, read 2026-12-19, MH-611) list the law (15/21, 24. 2. 2021: 'Ukaz o proglašenju Zakona o računovodstvu i reviziji u Federaciji Bosne i Hercegovine') and no amending act; issues whose page lists no act and whose PDF was not conclusive are not covered: 2022/004, 005. Of the Federal Ministry of Finance's acts under it they list only the Pravilnik o sadržaju i načinu vođenja registra kvalificiranih lica i registara pravnih lica i poduzetnika koji pružaju knjigovodstvene i računovodstvene usluge (28/21, amended 102/22) and the Pravilnik o dodatnom računovodstvenom izvještaju za privredna društva - Aneksu (92/22, 99/23); no act on the inventory or the reconciliation of receivables (the 'popis' entries are authorities' decisions appointing their own inventory commissions).",
+    "Čl. 127 prints its third paragraph '(2)' again ('(2) Za radnje iz st. (1) i (2) ovog člana …', the fine for the responsible person), on the page and in the Tax Administration's PDF alike; kept as published.",
+    "Bylaws: the law leaves the procedure of the inventory and of reconciling the book and the actual state to each legal person's internal general act and its decision on the inventory (čl. 22 st. 1); it delegates no bylaw on the inventory or on the reconciliation of receivables and liabilities (čl. 23). The bylaws it delegates to the minister (čl. 17 st. 8, 26 st. 3, 35 st. 1, 39 st. 3, 41 st. 9, 59 st. 6, 62 st. 7; listed in čl. 137) are the chart of accounts, the guidance on IFRS for SMEs, the registers, the content and form of financial statements, consolidation and audit licences; none was ingested.",
+    "Lines the page breaks inside a sentence, joined (whitespace only): 'aktivnostima pravnih lica' / 'radi provjere da li se ak'."
+  ],
+  "published": {
+    "issue": "15/21",
+    "date": "2021-02-24",
+    "source": "Government of FBiH, 'Hronološki registar zakona objavljenih u Službenim novinama Federacije BiH u 2021. godini': '«Službene novine Federacije BiH», broj 15/21 /24.2.2021./' (MH-611)"
+  }
+}
