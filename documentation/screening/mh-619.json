@@ -1,0 +1,203 @@
+{
+ "issue": "MH-619",
+ "kind": "sweep",
+ "title": "Candidate follow-up: FBiH Pravilnik o primjeni Zakona o porezu na dobit čl. 6 st. 2 (business unit of a non-resident taxed only on profit from operations in the Federation) against Zakon o porezu na dobit čl. 3 st. 3 and čl. 7 st. 3: candidate BIH-0570 (law_vs_bylaw), related to BIH-0480",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
+   "fingerprint": "652e12fc5ff4f60e71e7751458994c0b82dc9b13807c2df6742b23d84b70f0fa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "rulebook čl. 6 st. 2 against law čl. 3 st. 2–3 and čl. 7 st. 3",
+     "read with law čl. 2, 3, 5, 6, 7, 8, 9 st. 2, 10–25, 31–35, 38 st. 1–2, 60 st. 1 and 61–62; rulebook čl. 1–14, 20, 25, 45, 54–55, 104, 117 and 123–126"
+    ],
+    "note": "Pairwise reading of the law-vs-bylaw pair MH-616 noted in BIH-0480 (MH-619). Law čl. 3 st. 3 makes the unit of a non-resident legal person, operating through a permanent establishment in the Federation 'i koja je rezident Federacije', a taxpayer without the territorial limit čl. 3 st. 2 gives the RS or Brčko branch ('za dobit koju ostvari poslovanjem u Federaciji'); čl. 7 st. 3 puts every revenue of a taxpayer into its base 'osim stavki koje se, u skladu sa ovim zakonom, ne uključuju'. Poglavlje III (čl. 7–25) was read whole: no exclusion is territorial (čl. 16 st. 2, 21, 22 st. 2, 23 st. 1 exclude other items), and čl. 3 st. 1, 25 st. 4 and 32 st. 2 and 4 presuppose revenue from outside the Federation in a resident's base; čl. 35 (treaties) does not reach revenue earned in Republika Srpska. Rulebook čl. 6 st. 2 makes the unit managed in the Federation a taxpayer 'samo za dobit koju je ona ostvarila poslovanjem na teritoriju Federacije'. On the territorial reading of those words (heading 'Ograničeni porezni obveznik', čl. 4 tač. e–f, st. 1), the rulebook allows the unit to leave out revenue of its own job in Banja Luka that the law includes: BIH-0570 (permission_conflict, law_vs_bylaw, low). Residence (issue step 2): 'koja je rezident' agrees with 'poslovna jedinica', so residence is the unit's own under law čl. 5 st. 1 tač. 2, which the rulebook's condition repeats; on the other reading (the legal person's management as a whole, rulebook čl. 14 st. 1) the collision is not shown, which the finding states. Related: BIH-0480 (čl. 6 st. 2 against čl. 45 st. 1 of the rulebook), not a duplicate (another pair and scope). Law čl. 60 st. 1 delegates the determination of the base, not exclusions of revenue the law includes.",
+    "findings": [
+     "BIH-0570"
+    ],
+    "related": [
+     "BIH-0480"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not screened in this issue (one pair, read by hand; its conditions, a unit managed in the Federation and revenue earned outside it, are two yes/no features, and the collision needs no search to show). MH-77 (Find candidates: tax) runs the tool-backed techniques over the tax acts, the law after its extraction (MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not screened in this issue (one pair, read by hand; its conditions, a unit managed in the Federation and revenue earned outside it, are two yes/no features, and the collision needs no search to show). MH-77 (Find candidates: tax) runs the tool-backed techniques over the tax acts, the law after its extraction (MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 6 st. 2; law čl. 3 st. 3 with čl. 2 st. 2 tač. c, čl. 5 and čl. 6"
+    ],
+    "note": "Read for conditions that can never hold together. Rulebook čl. 6 st. 2: a unit under law čl. 6 whose place of effective management is in the Federation: the witness branch of BIH-0570 meets both. Law čl. 3 st. 3: the unit must be 'rezident Federacije', and čl. 5 st. 1 defines a resident as a 'pravno lice'; read so, a unit that is not a legal person could never be one, but the residence test is applied to the unit itself (feminine 'koja'), as the rulebook's condition does, and the law's own 'pravno lice' (čl. 2 st. 2 tač. c: 'bilo koji oblik organizacione cjeline koji ima zakonska prava i obaveze … uz upisivanje u odgovarajući registar') is wide; the rule has cases on that reading. No dead rule."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 3 st. 3 and čl. 7 st. 3; rulebook čl. 6 st. 2"
+    ],
+    "note": "Read for a duty some situation in its scope cannot meet: čl. 7 st. 3 (include every revenue) can always be met; čl. 3 st. 3 and rulebook čl. 6 st. 2 say who is a taxpayer and impose no conduct by themselves. The two together are a permission against a duty (BIH-0570), not an impossible duty."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 2 st. 2, čl. 5 (rezident, nerezident), čl. 6 st. 1–2 (poslovna jedinica, stalno mjesto poslovanja); rulebook čl. 4, 13, 14"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-porezu-na-dobit corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "note": "definitions.py lists 27 definitions (12 in the law, 15 in the rulebook), no pair of one term in one scope, and one circle, D005 'dobit' (law čl. 2 st. 2 tač. i, 'iskazana ukupna dobit prije poreza na dobit'), needs_interpretation: the second 'dobit' is the accounting profit shown in the statements, not the defined term, so the circle is harmless. The tool does not take law čl. 5 or rulebook čl. 13–14 ('smatra se', 'jeste', 'znači' after a heading), read by hand: law čl. 5 st. 1 (resident: seat registered or management in the Federation, 'jedan od sljedećih uvjeta') and st. 2 (non-resident: seat 'i/ili' management outside BiH) overlap for a company with its seat abroad and management in the Federation, but they define two terms, each with one meaning from facts, so neither is unsatisfiable nor indeterminate (as MH-549 read the income-tax pair); rulebook čl. 13 restates the law's residence for 'privredna društva i druge osobe'. Whose place of management čl. 3 st. 3 means is a reading of the operative rule, recorded in BIH-0570, not a definition defect."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 3 st. 3 and rulebook čl. 6 st. 2 (units of non-residents and their base)"
+    ],
+    "note": "Read for a case of the express domain (law čl. 1: 'obveznik poreza na dobit, metodologija utvrđivanja porezne osnovice …') with no outcome: a unit resident only by registration (law čl. 5 st. 1 tač. 1) and managed abroad falls outside rulebook čl. 6 st. 2 but is governed by law čl. 3 st. 3 and čl. 7 st. 3 directly; a unit that is not resident is taxed by withholding (law čl. 38 st. 2). No gap."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "rulebook čl. 6 and 126; law čl. 3, 7, 61 and 62"
+    ],
+    "evidence": [
+     "corpus/fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit/meta.json",
+     "corpus/fbih/zakon-o-porezu-na-dobit/meta.json"
+    ],
+    "note": "Read for norms that may not govern at the same time: rulebook čl. 6 is in the text of 88/16 and none of the eleven amending rulebooks changed it (meta.json, amendments applied and compared, MH-297); law čl. 3 and 7 are in 15/16, and 15/20 changed only čl. 16, 18, 19 and 49 (meta.json, MH-293). The rulebook entered into force on the eighth day after publication (čl. 126), and the law applies from the 2016 tax period (čl. 61 st. 1–2, čl. 62), so both govern together from 2016; no transitional clause separates them. Neither act has meta.json validity, so no generated module."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "law čl. 3, 5–7; rulebook čl. 6"
+    ],
+    "note": "The pair holds no duties on parts of one whole (no quotas, shares or composition rules). The rest of the acts is left to MH-77."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-77",
+    "acts": [
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "the whole act, outside the provisions named in this technique's other entries"
+    ],
+    "note": "Not searched in this issue, which rereads one pair (MH-619: rulebook čl. 6 st. 2 against law čl. 3 st. 3 and čl. 7 st. 3); MH-77 (Find candidates: tax) screens the tax acts for every technique (the law after its extraction, MH-75). An entry covers the provisions it names and no more (docs/method.md). The law (Zakon o porezu na dobit, 15/16, 15/20) is not an act of this record: it has no norms.jsonl yet (MH-75), so it is blocked in the ledger for every technique; čl. 1–25, 31–35, 38 st. 1–2, 52–53 and 60–62 were read by hand for this pair only."
+   }
+  ]
+ }
+}
