@@ -8,6 +8,11 @@ import BihLaw.Discovery.FbihPsi906
 import BihLaw.Discovery.FbihZod8
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.FbihZpd23
+import BihLaw.Discovery.FbihZpd364
+import BihLaw.Discovery.FbihZpd365
+import BihLaw.Discovery.FbihZpd371
+import BihLaw.Discovery.FbihZpd372
+import BihLaw.Discovery.FbihZpu17
 import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81

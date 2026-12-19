@@ -1,0 +1,139 @@
+{
+  "act_dir": "fbih/zakon-o-porezu-na-dohodak",
+  "act": "Zakon o porezu na dohodak",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+  "version": "the corpus text (the Tax Administration's unofficial consolidation compared with and corrected to the Government register's texts of 10/08 … 65/13, MH-291; not an official consolidated text)",
+  "id": "fbih-zpd-37-1",
+  "module": "FbihZpd371",
+  "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 1, 2 and 7: where income tax on salary is paid, by the taxpayer's residence category (čl. 2 st. 3, čl. 2 st. 4), foreign nationality and income from several different sources",
+  "situation": {
+    "name": "SalaryTax",
+    "doc": "The income tax on one taxpayer's income from employment (nesamostalna djelatnost, čl. 4 tač. 1) for one tax period, by four yes/no facts: the taxpayer is a resident under čl. 2 st. 3, a resident under čl. 2 st. 4, a foreign national (čl. 37 st. 2), and the tax stems from income from several different sources (čl. 37 st. 7). Restricted to income from employment, for every rule alike; the other kinds are in fbih-zpd-37-2. Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "rez23",
+      "kind": "bool",
+      "name": "rezident Federacije iz čl. 2 st. 3",
+      "evidence": {
+        "article": "čl. 2 st. 3",
+        "quote": "Rezidentom Federacije, u smislu ovog Zakona, smatra se fizičko lice koje"
+      }
+    },
+    {
+      "field": "rez24",
+      "kind": "bool",
+      "name": "rezident Federacije iz čl. 2 st. 4",
+      "evidence": {
+        "article": "čl. 2 st. 4",
+        "quote": "Izuzetno, rezidentima Federacije smatraju se i"
+      }
+    },
+    {
+      "field": "stranac",
+      "kind": "bool",
+      "name": "strani državljanin",
+      "evidence": {
+        "article": "čl. 37 st. 2",
+        "quote": "strani državljani"
+      }
+    },
+    {
+      "field": "vise",
+      "kind": "bool",
+      "name": "porez potiče od prihoda ostvarenih iz više različitih izvora",
+      "evidence": {
+        "article": "čl. 37 st. 7",
+        "quote": "prihoda ostvarenih iz više različitih izvora"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Mjesto",
+    "doc": "the place by which the income tax on the salary is paid (čl. 37)",
+    "values": [
+      {
+        "ctor": "prebivaliste",
+        "label": "prema mjestu prebivališta",
+        "spellings": [
+          "prebivališta poreznog obveznika",
+          "prema prebivalištu"
+        ]
+      },
+      {
+        "ctor": "sjediste",
+        "label": "sjedište poslodavca"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 37 does not say it gives a place for every tax (čl. 36 st. 1 refers to 'mjestu plaćanja poreza na dohodak utvrđenom u članu 37.'); a non-resident who is not a foreign national (a citizen of Bosnia and Herzegovina resident in the RS or Brčko working for an employer seated outside the Federation, čl. 2 st. 1 tač. 3) is named by none of st. 1 and 2 and is read by hand in the record",
+  "rules": [
+    {
+      "cite": "čl. 37 st. 1",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-37-1",
+      "given": [
+        [
+          "rez23",
+          true,
+          "rezidenti iz člana 2. stav (3)"
+        ]
+      ],
+      "when": [],
+      "out": "prebivaliste",
+      "evidence": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti iz člana 2. stav (3) ovoga Zakona, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu prebivališta poreznog obveznika."
+    },
+    {
+      "cite": "čl. 37 st. 2",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-37-2",
+      "given": [
+        [
+          "rez24",
+          true,
+          "rezidenti Federacije iz člana 2. stav (4)"
+        ]
+      ],
+      "when": [],
+      "out": "sjediste",
+      "evidence": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu gdje se nalazi sjedište poslodavca, odnosno isplatioca naknade za rad.",
+      "or": [
+        {
+          "given": [
+            [
+              "stranac",
+              true,
+              "strani državljani"
+            ]
+          ],
+          "when": [],
+          "evidence": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu gdje se nalazi sjedište poslodavca, odnosno isplatioca naknade za rad."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 37 st. 7",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-37-7",
+      "given": [
+        [
+          "vise",
+          true,
+          "prihoda ostvarenih iz više različitih izvora"
+        ]
+      ],
+      "when": [],
+      "out": "prebivaliste",
+      "evidence": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+    }
+  ],
+  "readings": [
+    "The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different.",
+    "St. 2's 'rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani' are two groups, each on its own (written as `or`); 'sjedište poslodavca, odnosno isplatioca naknade za rad' is one place (the employer's, or for pay not from an employer the payer's seat).",
+    "The categories are yes/no features, not one category, because the question is whether st. 1 and st. 2 reach one taxpayer twice: a foreign national resident under čl. 2 st. 3 (183 days' stay), and a person resident in the RS or Brčko working for a Federation employer who also stays 183 days in the Federation (čl. 2 st. 3 tač. 2 and st. 4). Each such collision is reread with čl. 2 st. 4 ('Izuzetno … i') and the Pravilnik o primjeni čl. 28 st. 4 ('Ukoliko porezni obveznik nema prebivalište u Federaciji, uplata akontacije … vrši se prema sjedištu poslodavca').",
+    "St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision."
+  ],
+  "outside": [],
+  "known": []
+}

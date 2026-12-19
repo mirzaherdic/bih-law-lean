@@ -1,0 +1,261 @@
+{
+ "issue": "MH-685",
+ "kind": "sweep",
+ "title": "Finite-case searches MH-683 deferred: FBiH Zakon o porezu na dohodak čl. 36 st. 3–5 (who files the annual return, two schedules) and čl. 37 st. 1–7 (place of payment, two schedules), Zakon o Poreznoj upravi FBiH čl. 17 st. 1–6 (office of registration, one schedule): candidate BIH-0599",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-porezu-na-dohodak",
+   "fingerprint": "27fe13f99103fabfd126e5fcb6e0d035fbd60de03eddd80ceaf829270bb0de01",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine",
+   "fingerprint": "38d8c31a73cdb987a49828e71f087a9b967367c1820d270c05cc1a9bd835c51f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "replaces": [
+     "MH-683"
+    ],
+    "findings": [
+     "BIH-0599"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 1, 2 and 7 (place of payment of the tax on salary, by residence under čl. 2 st. 3, residence under čl. 2 st. 4, foreign nationality and income from several sources; schedule fbih-zpd-37-1, 16 assignments)",
+     "čl. 2 st. 3 and 4 (the categories the paragraphs name)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpd-37-1.json",
+     "BihLaw/Discovery/FbihZpd371.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-36-4 fbih-zpd-36-5 fbih-zpd-37-1 fbih-zpd-37-2 fbih-zpu-17"
+    ],
+    "note": "Fresh Lean search over every feature assignment (restricted to income from employment, for every rule alike). Two raw collisions, reread against the articles: (1) čl. 37 st. 1 against st. 2 (witness rez23 = stranac = true; the pair also meets at rez23 = rez24 = true): st. 1 sends the tax on salary of čl. 2 st. 3 residents to the place of residence, st. 2 that of čl. 2 st. 4 residents and foreign nationals to the employer's seat; čl. 2 st. 3 does not leave out foreign nationals and st. 2's 'strani državljani' is not limited to non-residents, both were written by 7/13 čl. 11 and neither scope lies inside the other: added as candidate BIH-0599 (low), with the doubts the citizenship and residence laws (not in corpus/) and the Pravilnik o primjeni čl. 28 st. 3–4 raise written in its explanation. (2) čl. 37 st. 2 against st. 7 (witness stranac = vise = true, also rez24): dropped. St. 2 governs the tax on salary 'utvrđen u skladu sa članom 27.' (the advance the employer withholds on each payment, from one source), st. 7 the tax 'koji potiče od prihoda ostvarenih iz više različitih izvora', which is the annual tax on the income of several sources assessed in the return (čl. 35, 36 st. 1 and 3); one situation is never governed by both. The question MH-683 left open stays: for a čl. 2 st. 4 resident (residence in the RS or Brčko) with several sources st. 7 names a place outside the Federation, and the return is filed 'nadležnoj jedinici … prema mjestu plaćanja' (čl. 36 st. 1; the Pravilnik čl. 75 st. 5 also lets it go to the Tax Administration or electronically). Whether the payment can be made there depends on the FBiH rules on public-revenue accounts, not in corpus/: impossible_duty deferred to MH-688. St. 1 and st. 7 give the same place and never clash. A non-resident citizen of Bosnia and Herzegovina working for an employer seated outside the Federation (čl. 2 st. 1 tač. 3) is named by neither st. 1 nor st. 2; čl. 37 states no domain, so no gap is searched (defects.md: a gap needs an express domain)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "replaces": [
+     "MH-683"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 36 st. 3 and 4 (who files the annual return: several kinds of income, two or more employers, direct foreign income, the Tax Administration's request for more tax on salary; the release of an employee of one employer that withheld on every payment; schedule fbih-zpd-36-4, 64 assignments)",
+     "čl. 36 st. 3 and 5 (the same branches and income with a prescribed return, against the release of a taxpayer whose every income was taxed finally by withholding; schedule fbih-zpd-36-5, 64 assignments)",
+     "čl. 27 st. 6, 7 and 10, 30 st. 1, 32 st. 2–4, 33 st. 3, 34 st. 2, 35 st. 1 (read for each collision)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpd-36-4.json",
+     "BihLaw/Discovery/FbihZpd364.lean",
+     "scripts/discovery/schedules/fbih-zpd-36-5.json",
+     "BihLaw/Discovery/FbihZpd365.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-36-4 fbih-zpd-36-5 fbih-zpd-37-1 fbih-zpd-37-2 fbih-zpu-17"
+    ],
+    "note": "Fresh Lean search over every feature assignment of both schedules (one schedule would need 128 assignments, more than the kernel's probe takes; st. 4 and st. 5 give the same outcome and never clash, so the split loses no pair). Outcome dužan / nije dužan, exclusive. Each raw collision reread: fbih-zpd-36-4, st. 3 (direct foreign income) against st. 4 at one employer, no other kind, an employer that withheld on every payment: dropped. Income received directly from abroad is either income from another source than the one employer, which st. 4's 'nije ostvario dohotke iz drugih izvora' excludes, or the one employer's salary paid from abroad, on which the employee computes and pays the advance himself (čl. 27 st. 10: 'dužan je na taj dohodak sam obračunati akontaciju'), so st. 4's 'poslodavac … obračunao, obustavio i uplatio porez po odbitku' is not met; no situation meets both. Variant noexc of both schedules: st. 3's branch 'kada Porezna uprava zatraži … da naknadno plati porez na osnovu nesamostalne djelatnosti' against st. 4 and against st. 5; removed by the exception reading written in the schedules (the branch has effect almost only for taxpayers st. 4 or 5 would release, and a request for more tax on salary means the withholding was not the whole tax both releases presuppose; the Pravilnik o primjeni čl. 74 st. 1 makes withholding final only 'Ako je poslodavac … porez po odbitku pravilno obračunavao'); the modules prove each pair apart with the exception. fbih-zpd-36-5, st. 3 against st. 5 at 'only finally taxed income' (witness: income with a prescribed return; the pair also meets with several kinds, two employers and direct foreign income): dropped for each branch. Income for which the act prescribes a return is computed after the period (čl. 35 st. 1) and is never among the incomes taxed finally by withholding (čl. 27 st. 7, 30 st. 1, 32 st. 2–4, 33 st. 3, 34 st. 2), so it cannot meet 'samo one dohotke … konačnom poreznom obavezom'; the same for income received directly from abroad (an advance the taxpayer pays himself, čl. 27 st. 10, not a final withholding). Several kinds all taxed finally (capital income and winnings, say): each finality article says the income 'ne unosi u godišnju poreznu prijavu', so read with them 'oporezive dohotke iz više izvora' in st. 3 counts the incomes assessed in the return and st. 5 is the act's rule for this case (the Pravilnik čl. 74 st. 4 reads it so); no candidate. Two short-work jobs at once (čl. 27 st. 6) turn on whether the short-work tax is final, the reading MH-664 recorded (corpus/notes/fbih.md: the scope of čl. 36 st. 5 read one way or the other; the Pravilnik čl. 74 st. 1 tač. a 2 and st. 3 tač. a make it not final for more than one employer); no candidate. A taxpayer neither st. 3, 4 nor 5 reaches (one employer that did not withhold on every payment, no other income) gets no outcome from these paragraphs; no provision states that they govern every taxpayer's filing (st. 1 sets the deadline and office of the return), so it is no gap (defects.md), and čl. 36 st. 7 and the Zakon o Poreznoj upravi let the Tax Administration assess the tax."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "replaces": [
+     "MH-683"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 3–7 (place of payment of the tax on self-employment, immovable and movable property, capital and winnings, by the kind of income, residence in the Federation, a registered self-employment and income from several sources; schedule fbih-zpd-37-2, 40 assignments)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpd-37-2.json",
+     "BihLaw/Discovery/FbihZpd372.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-36-4 fbih-zpd-36-5 fbih-zpd-37-1 fbih-zpd-37-2 fbih-zpu-17"
+    ],
+    "note": "Fresh Lean search over every feature assignment (restricted to the kinds other than employment). Raw collisions, each reread: st. 7 against st. 3, st. 4 (both clauses of the movable-property branch and the immovable one), st. 5 and st. 6 clause 2, all at 'several sources': dropped, as for st. 2 in fbih-zpd-37-1. St. 3 names the tax 'utvrđen u skladu sa čl. 29., 30. i 31.' (the monthly advance, the final withholding on non-residents' occasional work and the lump sum), st. 4 the tax paid 'u skladu sa članom 32.' (advances and final withholdings on property), st. 5 and st. 6 taxes withheld finally (čl. 33 st. 3, 34 st. 2: the income 'ne unosi u godišnju poreznu prijavu'); st. 7 the annual tax on the income of several sources, which takes none of the finally taxed income in; no situation is governed by both. Variant noexc: st. 6 clause 1 against clause 2 for a winner without a residence in the Federation, removed by the clause's own 'a kada se radi o fizičkom licu koje nema prebivalište na teritoriji Federacije' (settled also by the narrower condition). The movable-property branch of st. 4 is read as the place of a registered self-employment and otherwise the place of residence ('odnosno', schedule readings); on the other reading (either place) the two rules would allow a choice and still collide with nothing. No domain: čl. 37 does not say it gives a place for every tax."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-683"
+    ],
+    "provisions": [
+     "Zakon o Poreznoj upravi FBiH čl. 17 st. 1–6 (the tax office of registration, by the kind of taxpayer, a seat in the Federation and a place where most of an entrepreneur's business is carried on; schedule fbih-zpu-17, 20 assignments)",
+     "čl. 16 st. 1 (the domain: 'Porezni obveznici dužni su registrirati se kod Porezne uprave u mjestu, u roku i na način utvrđen u ovom poglavlju.')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpu-17.json",
+     "BihLaw/Discovery/FbihZpu17.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-36-4 fbih-zpd-36-5 fbih-zpd-37-1 fbih-zpd-37-2 fbih-zpu-17"
+    ],
+    "note": "Fresh Lean search over every feature assignment: no overlap, and no gap on the domain of čl. 16 st. 1 restricted to the kinds čl. 17 names (every kind and both values of each feature get one office). The paragraphs are disjoint by the kind of registrant, so the search confirms the reading rather than testing a close pair. Read by hand: a separate unit of a legal person seated outside the Federation registers 'kod poreznog ureda u okviru čije nadležnosti se nalazi lokacija sjedišta' (st. 4), and st. 3's second sentence puts that seat in the Central Office's competence, so st. 3 and 4 agree; natural persons who are not entrepreneurs are named by no paragraph of čl. 17, but the Pravilnik o dodjeljivanju identifikacionih brojeva čl. 12 st. 3 registers citizens of Bosnia and Herzegovina automatically on their return or payment (a subsidiary rule, so no gap, defects.md); business units in the Federation of legal persons seated in the RS or Brčko (that Pravilnik's čl. 4 tač. b) fit st. 3's 'Pravno lice ili organizacija iz Federacije čije se sjedište nalazi izvan Federacije' only on a broad reading of 'iz Federacije', and the Pravilnik registers them; no candidate."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-683"
+    ],
+    "provisions": [
+     "Zakon o Poreznoj upravi FBiH čl. 17 st. 7 and 8 (notice of a change of seat, place of business, ownership or legal status)"
+    ],
+    "note": "Not on the schedule: events after registration, not the office of registration (schedule outside). Read by hand: st. 8 is the narrower case of st. 7 (a move into another office's area) and asks a notice to both offices, which also meets st. 7; no collision."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "issue": "MH-688",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 37 st. 1 and 7 for taxpayers without a residence in the Federation (a čl. 2 st. 4 resident with several sources; a čl. 2 st. 3 tač. 2 resident by 183 days' stay)"
+    ],
+    "note": "The place these paragraphs name ('prema mjestu prebivališta') lies outside the Federation for these taxpayers; whether a payment can be made by it depends on the FBiH rules on public-revenue accounts, which are not in corpus/ (never cited unread). Left to MH-688, which ingests them and screens these paragraphs."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-683",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "both acts, as recorded in documentation/screening/mh-683.json"
+    ],
+    "note": "Not searched in this issue, which does only the finite-case searches MH-683 deferred to it (ZPD čl. 36 st. 3–5, čl. 37 st. 1–7, ZPU čl. 17 st. 1–6; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-683 screened both acts for this technique (documentation/screening/mh-683.json)."
+   }
+  ]
+ }
+}

@@ -657,6 +657,14 @@ class Answers(unittest.TestCase):
         ("ppvms-uvoz", "čl. 14 st. 1 tač. b", "čl. 14 st. 2"): "MH-670: st. 2 gives humanitarian and clinical-trial imports to the ministries whatever the need",
         ("ppvms-uvoz", "čl. 14 st. 1 tač. a", "čl. 14 st. 2"): "MH-670: st. 2 gives humanitarian and clinical-trial imports to the ministries whatever the need",
         ("ppvms-uvoz", "čl. 13 st. 1", "čl. 14 st. 2"): "MH-670: st. 1 releases only from the Agency's consent; the ministries' approval does not contradict it",
+        ("fbih-zpd-36-4", "čl. 36 st. 3", "čl. 36 st. 4"): "MH-685: direct foreign income is another source, or the one employer's salary on which the employee pays the advance himself (čl. 27 st. 10)",
+        ("fbih-zpd-36-5", "čl. 36 st. 3", "čl. 36 st. 5"): "MH-685: income with a return or from abroad is never final; final income is not entered in the return, so st. 5 is the rule for it",
+        ("fbih-zpd-37-1", "čl. 37 st. 2", "čl. 37 st. 7"): "MH-685: st. 2 governs the tax withheld under čl. 27, st. 7 the annual tax on several sources; st. 7 outside the Federation left to MH-688",
+        ("fbih-zpd-37-2", "čl. 37 st. 3", "čl. 37 st. 7"): "MH-685: st. 3 governs the advance and lump sum (čl. 29–31), st. 7 the annual tax on several sources",
+        ("fbih-zpd-37-2", "čl. 37 st. 4 clause 1", "čl. 37 st. 7"): "MH-685: st. 4 governs the tax paid under čl. 32 (advances, final withholdings), st. 7 the annual tax on several sources",
+        ("fbih-zpd-37-2", "čl. 37 st. 4 clause 2", "čl. 37 st. 7"): "MH-685: st. 4 governs the tax paid under čl. 32 (advances, final withholdings), st. 7 the annual tax on several sources",
+        ("fbih-zpd-37-2", "čl. 37 st. 5", "čl. 37 st. 7"): "MH-685: capital income is taxed finally (čl. 33 st. 3) and never enters the annual tax of st. 7",
+        ("fbih-zpd-37-2", "čl. 37 st. 6 clause 2", "čl. 37 st. 7"): "MH-685: winnings are taxed finally (čl. 34 st. 2) and never enter the annual tax of st. 7",
     }
 
     def test_no_new_candidates(self):

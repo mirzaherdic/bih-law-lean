@@ -1136,6 +1136,1165 @@
       "known": []
     },
     {
+      "id": "fbih-zpd-36-4",
+      "title": "FBiH Zakon o porezu na dohodak čl. 36 st. 3 and st. 4: whether a taxpayer must file the annual income tax return, by its income from several kinds or several employers, direct foreign income, the Tax Administration's request for more tax on salary, and the release of an employee of one employer that withheld on every payment",
+      "module": "BihLaw.Discovery.FbihZpd364",
+      "rules": 2,
+      "features": [
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "dva",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "inozemstvo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "naknadno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "placa",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 4"
+        },
+        {
+          "field": "pravilno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 4"
+        }
+      ],
+      "assignments": 64,
+      "exceptions": [
+        {
+          "rule": "čl. 36 st. 4",
+          "exception": "čl. 36 st. 3",
+          "when": {
+            "naknadno": true
+          },
+          "reading": "the last branch of čl. 36 st. 3 ('ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti') is read as an exception to the releases of st. 4 and st. 5: it is triggered only by the Tax Administration's request for more tax on salary, it would have effect almost only for taxpayers whom st. 4 or st. 5 otherwise release (every other taxpayer it reaches files under the other branches anyway), and a request for more tax on salary means the tax withheld was not the whole tax that st. 4's condition ('obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3)') and st. 5's ('konačnom poreznom obavezom') take as settled"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 36 st. 3",
+          "status": "unsupported",
+          "why": "the branch 'dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave' is left out of this schedule (a seventh feature makes the probe too deep for the kernel) and searched against st. 5 in fbih-zpd-36-5; read by hand against st. 4: such income (self-employment on business books, čl. 29 and 35 st. 1) is income from another source than the one employer's salary, which st. 4's 'nije ostvario dohotke iz drugih izvora' excludes, so it never meets st. 4"
+        },
+        {
+          "article": "čl. 36 st. 5",
+          "status": "unsupported",
+          "why": "searched against st. 3 in fbih-zpd-36-5; st. 4 and st. 5 give the same outcome and never clash"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 36 st. 3",
+                "čl. 36 st. 4"
+              ],
+              "witness": {
+                "assignment": 11,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": true,
+                  "naknadno": false,
+                  "placa": true,
+                  "pravilno": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "naknadno": true,
+                  "placa": false,
+                  "pravilno": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "naknadno": false,
+                  "placa": true,
+                  "pravilno": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 36 st. 3",
+                "čl. 36 st. 4"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "naknadno": true,
+                  "placa": true,
+                  "pravilno": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "naknadno": true,
+                  "placa": false,
+                  "pravilno": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "naknadno": false,
+                  "placa": true,
+                  "pravilno": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zpd-36-5",
+      "title": "FBiH Zakon o porezu na dohodak čl. 36 st. 3 and st. 5: whether a taxpayer must file the annual income tax return, by its income from several kinds or several employers, direct foreign income, income with a prescribed return, the Tax Administration's request for more tax on salary, and the release of a taxpayer whose every income was taxed finally by withholding",
+      "module": "BihLaw.Discovery.FbihZpd365",
+      "rules": 2,
+      "features": [
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "dva",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "inozemstvo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "propisana",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "naknadno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 3"
+        },
+        {
+          "field": "konacni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 36 st. 5"
+        }
+      ],
+      "assignments": 64,
+      "exceptions": [
+        {
+          "rule": "čl. 36 st. 5",
+          "exception": "čl. 36 st. 3",
+          "when": {
+            "naknadno": true
+          },
+          "reading": "the last branch of čl. 36 st. 3 ('ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti') is read as an exception to the releases of st. 4 and st. 5: it is triggered only by the Tax Administration's request for more tax on salary, it would have effect almost only for taxpayers whom st. 4 or st. 5 otherwise release (every other taxpayer it reaches files under the other branches anyway), and a request for more tax on salary means the tax withheld was not the whole tax that st. 4's condition ('obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3)') and st. 5's ('konačnom poreznom obavezom') take as settled"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 36 st. 4",
+          "status": "unsupported",
+          "why": "searched against st. 3 in fbih-zpd-36-4; st. 4 and st. 5 give the same outcome and never clash"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 36 st. 3",
+                "čl. 36 st. 5"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": true,
+                  "naknadno": false,
+                  "konacni": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": false,
+                  "naknadno": true,
+                  "konacni": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": false,
+                  "naknadno": false,
+                  "konacni": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 36 st. 3",
+                "čl. 36 st. 5"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": false,
+                  "naknadno": true,
+                  "konacni": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": false,
+                  "naknadno": true,
+                  "konacni": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vise": false,
+                  "dva": false,
+                  "inozemstvo": false,
+                  "propisana": false,
+                  "naknadno": false,
+                  "konacni": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zpd-37-1",
+      "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 1, 2 and 7: where income tax on salary is paid, by the taxpayer's residence category (čl. 2 st. 3, čl. 2 st. 4), foreign nationality and income from several different sources",
+      "module": "BihLaw.Discovery.FbihZpd371",
+      "rules": 3,
+      "features": [
+        {
+          "field": "rez23",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 2 st. 3"
+        },
+        {
+          "field": "rez24",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 2 st. 4"
+        },
+        {
+          "field": "stranac",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 2"
+        },
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 7"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 37 st. 2",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "rez23": false,
+                  "rez24": false,
+                  "stranac": true,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "rez23": false,
+                  "rez24": false,
+                  "stranac": true,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "rez23": false,
+                  "rez24": false,
+                  "stranac": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 1",
+                "čl. 37 st. 2"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "rez23": true,
+                  "rez24": false,
+                  "stranac": true,
+                  "vise": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "rez23": true,
+                  "rez24": false,
+                  "stranac": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "rez23": false,
+                  "rez24": false,
+                  "stranac": true,
+                  "vise": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0599",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zpd-37-2",
+      "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: where income tax on self-employment, property, capital and winnings is paid, by the kind of income, residence in the Federation, a registered self-employment and income from several different sources",
+      "module": "BihLaw.Discovery.FbihZpd372",
+      "rules": 8,
+      "features": [
+        {
+          "field": "vrsta",
+          "kind": "enum",
+          "values": [
+            "samostalna",
+            "nepokretna",
+            "pokretna",
+            "kapital",
+            "igre"
+          ],
+          "article": "čl. 4"
+        },
+        {
+          "field": "prebivaliste",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 6"
+        },
+        {
+          "field": "registracija",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 4"
+        },
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 37 st. 7"
+        }
+      ],
+      "assignments": 40,
+      "exceptions": [
+        {
+          "rule": "čl. 37 st. 6 clause 1",
+          "exception": "čl. 37 st. 6 clause 2",
+          "when": {
+            "prebivaliste": false
+          },
+          "reading": "the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 37 st. 3",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 4 clause 1",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 4 clause 2",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 19,
+                "features": {
+                  "vrsta": "pokretna",
+                  "prebivaliste": false,
+                  "registracija": true,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 18,
+                "features": {
+                  "vrsta": "pokretna",
+                  "prebivaliste": false,
+                  "registracija": true,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 5",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 25,
+                "features": {
+                  "vrsta": "kapital",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 24,
+                "features": {
+                  "vrsta": "kapital",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 6 clause 2",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 33,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 37 st. 3",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 4 clause 1",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "vrsta": "nepokretna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 4 clause 2",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 19,
+                "features": {
+                  "vrsta": "pokretna",
+                  "prebivaliste": false,
+                  "registracija": true,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 18,
+                "features": {
+                  "vrsta": "pokretna",
+                  "prebivaliste": false,
+                  "registracija": true,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 5",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 25,
+                "features": {
+                  "vrsta": "kapital",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 24,
+                "features": {
+                  "vrsta": "kapital",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 6 clause 1",
+                "čl. 37 st. 6 clause 2"
+              ],
+              "witness": {
+                "assignment": 32,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 37 st. 6 clause 2",
+              "x_not_y": {
+                "assignment": 36,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": true,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 37 st. 6 clause 2",
+                "čl. 37 st. 7"
+              ],
+              "witness": {
+                "assignment": 33,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "vrsta": "igre",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vrsta": "samostalna",
+                  "prebivaliste": false,
+                  "registracija": false,
+                  "vise": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 37 st. 6 clause 1",
+            "čl. 37 st. 6 clause 2"
+          ],
+          "witness": {
+            "assignment": 32,
+            "features": {
+              "vrsta": "igre",
+              "prebivaliste": false,
+              "registracija": false,
+              "vise": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-zpu-17",
+      "title": "FBiH Zakon o Poreznoj upravi čl. 17 st. 1–6: the tax office a taxpayer registers with, by the kind of taxpayer (legal person or organisation, entrepreneur, separate organisational unit, representative office of a foreign legal person, investment fund unit), a seat in the Federation and a place where most business is carried on",
+      "module": "BihLaw.Discovery.FbihZpu17",
+      "rules": 7,
+      "features": [
+        {
+          "field": "vrsta",
+          "kind": "enum",
+          "values": [
+            "pravno",
+            "poduzetnik",
+            "jedinica",
+            "predstavnistvo",
+            "fond"
+          ],
+          "article": "čl. 16 st. 1"
+        },
+        {
+          "field": "sjediste",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 17 st. 1"
+        },
+        {
+          "field": "vecina",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 17 st. 2"
+        }
+      ],
+      "assignments": 20,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 17 st. 7",
+          "status": "unsupported",
+          "why": "the notice of a change (seat, place of business, ownership, legal status), an event after registration, not the office of registration; read by hand with st. 8 in the record"
+        },
+        {
+          "article": "čl. 17 st. 8",
+          "status": "unsupported",
+          "why": "the notice of a move to another office's area, a second event of st. 7's kind; read by hand: st. 8 is the narrower case of st. 7 (a change of seat or place to another office's area) and asks one more notice, which meets st. 7 too"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zrr-57",
       "title": "FBiH Zakon o računovodstvu i reviziji čl. 57 st. 2 and st. 7: mandatory audit of medium and large legal persons, and the micro and small legal persons' own decision on an audit, by the classes of čl. 5 a legal person falls in",
       "module": "BihLaw.Discovery.FbihZrr57",

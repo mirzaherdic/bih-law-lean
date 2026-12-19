@@ -1,0 +1,192 @@
+{
+  "act_dir": "fbih/zakon-o-porezu-na-dohodak",
+  "act": "Zakon o porezu na dohodak",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+  "version": "the corpus text (the Tax Administration's unofficial consolidation compared with and corrected to the Government register's texts of 10/08 … 65/13, MH-291; not an official consolidated text)",
+  "id": "fbih-zpd-36-5",
+  "module": "FbihZpd365",
+  "title": "FBiH Zakon o porezu na dohodak čl. 36 st. 3 and st. 5: whether a taxpayer must file the annual income tax return, by its income from several kinds or several employers, direct foreign income, income with a prescribed return, the Tax Administration's request for more tax on salary, and the release of a taxpayer whose every income was taxed finally by withholding",
+  "situation": {
+    "name": "Taxpayer",
+    "doc": "One income taxpayer (čl. 2) for one tax period, by six yes/no facts: income of several kinds of čl. 4, salary from two or more sources at once, income directly from abroad without a resident employer, income for which the act prescribes an annual return, the Tax Administration's request to pay more tax on salary (all čl. 36 st. 3), and only income on which the tax was withheld and is final by the act (st. 5). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "vise",
+      "kind": "bool",
+      "name": "ostvario oporezive dohotke iz više izvora iz čl. 4 (više vrsta dohotka)",
+      "evidence": {
+        "article": "čl. 36 st. 3",
+        "quote": "ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona"
+      }
+    },
+    {
+      "field": "dva",
+      "kind": "bool",
+      "name": "dohodak od nesamostalne djelatnosti istovremeno iz dva ili više izvora",
+      "evidence": {
+        "article": "čl. 36 st. 3",
+        "quote": "ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora"
+      }
+    },
+    {
+      "field": "inozemstvo",
+      "kind": "bool",
+      "name": "dohodak ostvaren direktno iz inozemstva, bez posredovanja rezidentnog poslodavca",
+      "evidence": {
+        "article": "čl. 36 st. 3",
+        "quote": "dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca)"
+      }
+    },
+    {
+      "field": "propisana",
+      "kind": "bool",
+      "name": "ostvario dohodak za koji je ovim zakonom propisana obaveza podnošenja godišnje porezne prijave",
+      "evidence": {
+        "article": "čl. 36 st. 3",
+        "quote": "ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave"
+      }
+    },
+    {
+      "field": "naknadno",
+      "kind": "bool",
+      "name": "Porezna uprava je zatražila da naknadno plati porez na osnovu nesamostalne djelatnosti",
+      "evidence": {
+        "article": "čl. 36 st. 3",
+        "quote": "kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti"
+      }
+    },
+    {
+      "field": "konacni",
+      "kind": "bool",
+      "name": "ostvario samo dohotke na koje je porez po odbitku konačna porezna obaveza",
+      "evidence": {
+        "article": "čl. 36 st. 5",
+        "quote": "ostvarili samo one dohotke za koje je obračunat, obustavljen i uplaćen porez po odbitku, a za koji je ovim Zakonom utvrđeno da se taj porez smatra konačnom poreznom obavezom"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Prijava",
+    "doc": "whether the taxpayer must file the annual income tax return (godišnja porezna prijava) for the tax period",
+    "values": [
+      {
+        "ctor": "duzan",
+        "label": "dužan je"
+      },
+      {
+        "ctor": "nije",
+        "label": "nije dužan",
+        "spellings": [
+          "nisu dužni"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "as in fbih-zpd-36-4: no paragraph of the act says it gives every taxpayer's filing an outcome; a taxpayer neither st. 3 nor st. 5 reaches is read by hand in the record",
+  "rules": [
+    {
+      "cite": "čl. 36 st. 3",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-36-3",
+      "given": [
+        [
+          "vise",
+          true,
+          "ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona"
+        ]
+      ],
+      "when": [],
+      "out": "duzan",
+      "evidence": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti.",
+      "or": [
+        {
+          "given": [
+            [
+              "dva",
+              true,
+              "ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora"
+            ]
+          ],
+          "when": [],
+          "evidence": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+        },
+        {
+          "given": [
+            [
+              "inozemstvo",
+              true,
+              "dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca)"
+            ]
+          ],
+          "when": [],
+          "evidence": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+        },
+        {
+          "given": [
+            [
+              "propisana",
+              true,
+              "ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave"
+            ]
+          ],
+          "when": [],
+          "evidence": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+        },
+        {
+          "given": [
+            [
+              "naknadno",
+              true,
+              "kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti"
+            ]
+          ],
+          "when": [],
+          "evidence": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 36 st. 5",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-36-5",
+      "given": [
+        [
+          "konacni",
+          true,
+          "ostvarili samo one dohotke za koje je obračunat, obustavljen i uplaćen porez po odbitku, a za koji je ovim Zakonom utvrđeno da se taj porez smatra konačnom poreznom obavezom"
+        ]
+      ],
+      "when": [],
+      "out": "nije",
+      "evidence": "Godišnju poreznu prijavu nisu dužni podnijeti porezni obveznici koji su u poreznom periodu ostvarili samo one dohotke za koje je obračunat, obustavljen i uplaćen porez po odbitku, a za koji je ovim Zakonom utvrđeno da se taj porez smatra konačnom poreznom obavezom",
+      "unless": [
+        {
+          "field": "naknadno",
+          "is": true,
+          "cite": "čl. 36 st. 3",
+          "words": "kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti",
+          "reading": "the last branch of čl. 36 st. 3 ('ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti') is read as an exception to the releases of st. 4 and st. 5: it is triggered only by the Tax Administration's request for more tax on salary, it would have effect almost only for taxpayers whom st. 4 or st. 5 otherwise release (every other taxpayer it reaches files under the other branches anyway), and a request for more tax on salary means the tax withheld was not the whole tax that st. 4's condition ('obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3)') and st. 5's ('konačnom poreznom obavezom') take as settled"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The two outcomes exclude each other (Outcomes.exact): st. 3 is a duty to file ('dužan je podnijeti'); st. 4 ('nije dužan podnijeti') and st. 5 ('nisu dužni podnijeti') release from it, so a release meeting the duty is a permission conflict where both govern; two releases never clash, so st. 4 and st. 5, which give the same outcome, are not searched against each other.",
+    "The branches of st. 3, joined by 'odnosno', 'te onaj koji', 'kao i onaj koji' and 'ili kada', are alternatives, each sufficient (written as `or`); 'iz više izvora utvrđenih u članu 4.' is read as income of several of the five kinds of čl. 4, and 'iz dva ili više izvora' of salary as two or more employers or payers at once (the Pravilnik čl. 74 st. 3 tač. a: 'iz više radnih odnosa … kod više poslodavaca').",
+    "St. 5's list names 'član 27. stav (6)' (since 7/13 the short-work rule), as MH-664 read it (corpus/notes/fbih.md, 'Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13'): which short-work tax is final is the scope of st. 5 read one way or the other, and is not a feature here; the feature 'konacni' says only that every income of the period is one the law makes final.",
+    "St. 5 is not written as an exception to st. 3: its pairs with the branches of st. 3 are searched raw and each collision is reread against the finality articles (čl. 27 st. 7, 30 st. 1, 32 st. 2–4, 33 st. 3, 34 st. 2: the finally taxed income 'ne unosi se u godišnju poreznu prijavu').",
+    "The features are independent in the search; which combinations occur is read by hand for each raw collision (direct foreign income from an employer that does not withhold in the Federation, income with a prescribed return that is never taxed finally by withholding)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 36 st. 4",
+      "quote": "Zaposlenik koji je u poreznom periodu ostvario dohodak od nesamostalne djelatnosti samo kod jednog poslodavca i koji u istom poreznom periodu nije ostvario dohotke iz drugih izvora, nije dužan podnijeti godišnju poreznu prijavu, ako je poslodavac na sve plaće i oporezive naknade koje mu je isplatio u tom poreznom periodu obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3) ovog Zakona.",
+      "status": "unsupported",
+      "why": "searched against st. 3 in fbih-zpd-36-4; st. 4 and st. 5 give the same outcome and never clash"
+    }
+  ],
+  "known": []
+}
