@@ -532,7 +532,7 @@ def apply_amendments(act: dict, offline: bool) -> None:
 
 def set_published(act: dict) -> None:
     """The first issue's publication day (read from the gazette page, never guessed) for the deadline checks of
-    scripts/lint (docs/method.md, "Mechanical errors")."""
+    scripts/lint (docs/method/mechanical-errors.md, "Mechanical errors")."""
     path = folder(act) / "meta.json"
     meta = json.loads(path.read_text(encoding="utf8"))
     meta["published"] = act["published"]

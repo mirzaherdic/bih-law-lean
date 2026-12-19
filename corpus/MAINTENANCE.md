@@ -25,7 +25,7 @@ Every round runs these steps on the acts it re-ingested; they come with the roun
    `scripts/corpus/validity_lean.py`.
 3. Run the delta on the whole round, once:
    `python3 scripts/maintenance/delta.py --issue MH-n --md documentation/maintenance/mh-n.md --json
-   documentation/maintenance/mh-n.json --lean BihLaw/Maintenance/MhN.lean` (`docs/method.md`, "Maintenance:
+   documentation/maintenance/mh-n.json --lean BihLaw/Maintenance/MhN.lean` (`docs/method/maintenance.md`, "Maintenance:
    amendments"). Work through its actions: re-extract the norms it names, re-read the findings it lists (resolved:
    `rejected`, "resolved by …"; windows with no common day: `not_genuine_of_endsBefore` after reading; unknown dates:
    no conclusion), and recheck only its `recheck` ledger entries in the round's applicable-analysis record (with an

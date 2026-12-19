@@ -1,0 +1,109 @@
+# Method: defects other than conflicts
+
+Part of the method (`docs/method.md`). Read when a candidate search screens for `dead_rule`, `impossible_duty`,
+`definition_defect` or `gap`, and when an issue records, certifies or cross-checks a finding of a defect kind.
+
+## Defects other than conflicts
+
+Besides conflicts between norms, a provision can be defective on its own or by what it leaves out (MH-346,
+after Lexifina's defect shapes). Five kinds are recorded, each with a narrow mathematical and legal meaning. In
+the formulas `n` is a `Norm` read with every condition of its article and the definitions and scope articles it
+relies on, `S` the situations the act's own definitions admit.
+
+| Kind | Meaning | Not this kind |
+|---|---|---|
+| `gap` | The act **expressly** names a domain it governs (`D`, quoted: "ovim zakonom uređuje se upis, promjena i brisanje …"), and in a situation of that domain no norm of the act, of the acts it refers to, or of the general act that applies subsidiarily gives an outcome: `∃ s, D s ∧ ∀ n ∈ N, ¬ n.applies s`. | Silence on a matter the act never says it governs; a matter left to a body's discretion or decision (a power to decide is an outcome); a matter a residual or subsidiary rule covers (ZUP, a general clause); a bylaw the law calls for and nobody adopted (a failure to implement, not a defect of the text). |
+| `dead_rule` | A rule's conditions, as written, can never hold together: `∀ s : S, ¬ n.scope s`. | A condition nobody meets today in fact; a rule an exception removes in some cases; a rule whose only cases are rare. |
+| `impossible_duty` | A duty's scope is non-empty and in a relevant situation within it no conduct complies: `∃ s, n.applies s ∧ ∀ c, ¬ compliant s c` (a duty to enclose a certificate issued only after the act it is enclosed for). | A duty that is costly, slow or hard; a situation outside the duty's scope; two duties that cannot both be met (that is `duty_conflict`). |
+| `definition_defect` | The definitions of one term in one scope fail: `unsatisfiable` (no meaning satisfies them all) or `indeterminate` (several meanings do, and nothing in the act picks one). | A cycle alone: recursion that fixes one meaning is harmless (MH-349 sorts the cases); two definitions in different scopes ("u smislu ovog člana", another act). |
+| `inverted_rule` | An **express** purpose provision of the act ("cilj ovog zakona je …", quoted) and a rule of the same act that, in a situation within its scope, produces the outcome that purpose is against, where not applying it would serve the purpose. | A purpose inferred from the title, the materials or policy; a rule that serves the purpose less well than another would. |
+
+How they are recorded (`scripts/check_findings.py` enforces it):
+
+- `norms`: one or more cited provisions (a conflict needs two). Each has `quote`, `gazette` and `url` as usual.
+- `defect`: the claim, with exactly the fields of its kind; `*_norm` fields are 1-based numbers into `norms`, and
+  the words marked verbatim must be copied from that norm's quote.
+
+| Kind | `defect` fields |
+|---|---|
+| `gap` | `domain` (what the act says it governs), `domain_norm` (where it says so), `situation` (a case of the domain with no outcome), `searched` (every provision and act read for an outcome, the subsidiary ones included), `not_discretion` (why it is neither silence, a discretion nor covered by a residual rule) |
+| `dead_rule` | `rule_norm`, `condition` (verbatim in its quote), `why_unsatisfiable` |
+| `impossible_duty` | `duty_norm`, `situation` (a case in its scope: the scope is not empty), `why_impossible` |
+| `definition_defect` | `term` (verbatim in one of the definitions' quotes), `definition_norms` (a list), `failure` (`unsatisfiable` or `indeterminate`), `why`, `reading` (the reading the failure rests on: which definition each ambiguous use takes, and for `indeterminate` why the act does not pick one meaning, the least included) |
+| `inverted_rule` | `purpose_norm`, `purpose` (verbatim in its quote), `rule_norm`, `situation`, `why_inverted` |
+
+- **Proof predicates (MH-357, MH-363).** `dead_rule`, `impossible_duty` and `definition_defect` can be proved and
+  certified like conflicts; `gap` and `inverted_rule` are still **candidate only** (no `lean`, never `certified`, and
+  `scripts/cross_check_issue.py` refuses them). A kind becomes certifiable only when (1) its predicate is defined in
+  `BihLaw/` with fictional positive and repaired controls, (2) "Cross-check" (`cross-check.md`) describes what the second session
+  formalizes blind and what must agree, and (3) it is added to `PROOF_PREDICATE` in `scripts/check_findings.py`.
+  There is no catch-all: a defect that fits none of the kinds is not recorded as one. `competence` and `other` (kept
+  for old findings; do not use it for new ones) are candidate only too.
+- **Formalizing a dead rule or an impossible duty** (`BihLaw/Defects.lean`): one module per finding as for a
+  conflict (`BihLaw/Findings/<Id>.lean`), the norm written as a `Norm` following "Formalizing a candidate" (`formalizing.md`) (every
+  condition of the article and the definitions and scope articles it relies on, quoted in a doc comment), and a
+  theorem `defect : DeadRule n` or `defect : ImpossibleDuty n`; `check_findings.py` requires the theorem (and
+  the cross-check's) to conclude the kind's predicate, and only a rejected finding's to conclude its negation.
+  - `DeadRule n := ∀ s, ¬ n.scope s`, on the article's **own** conditions. Exceptions do not count: a rule that
+    only exceptions empty out is not a dead rule (`deadRule_exceptions`). Read whether the conditions are joined
+    ('i', 'koje', a relative clause) or listed as alternatives ('ili', a list of points one of which suffices)
+    before encoding them: that reading decides the finding. An open term in `scope` can never be what kills the
+    rule (`Holds` cannot be refuted): the proof must come from the formal conditions alone (`deadRule_of_formal`),
+    and a rule that is dead only if a body determines a term one way stays a candidate.
+  - `ImpossibleDuty n := ∃ s, ImpossibleDutyAt n s`: the duty **governs** `s` (`n.applies`, exceptions included:
+    a situation an exception removes is no witness) and no conduct meets its `compliant s c`. `compliant` must
+    say what the duty asks **and** what the legal order makes possible in `s` (a certificate can be enclosed only
+    if it exists, and the article that issues it says when), each from a provision read and quoted; a compliance
+    condition that is false by fiat proves nothing. An open term in `scope` stays a hypothesis, as in
+    `GenuineConflict` (`impossibleDuty_of_determined`, `Determined [t] w`, listed in `open_terms`); an open term
+    in the compliance condition ('u razumnom roku') cannot be refuted, so such a candidate stays a candidate. A
+    permission is never an impossible duty, and a duty that is merely costly or slow is not one.
+  - An impossible duty clashes with every other duty governing the same situation (`ImpossibleDutyAt.clash`):
+    record it once, as `impossible_duty` of that norm, not as `duty_conflict`s with arbitrary partners.
+  - Reject a candidate with a theorem where you can: `¬ DeadRule n` (`not_deadRule_of_scope`, a situation that
+    meets the conditions) or `¬ ImpossibleDuty n` (`not_impossibleDuty_of_meetable`).
+  - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
+    only after the entry it must be enclosed for) and their repaired versions not defective;
+    `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
+- **Formalizing a definition defect** (`BihLaw/Definitions.lean`, MH-363): one module per finding
+  (`BihLaw/Findings/<Id>.lean`). Write the definitions of the term **in its scope**, and of every term they use that
+  is defined in the same scope, as a `DefinitionSet`: one `Definition` per definition (its `Source`, the scope
+  words and its own words verbatim, and its `meaning` given the meanings of all terms), several for one term where
+  the act defines it more than once in that scope. Words the set does not define (facts, terms of another act or
+  scope) are fields of the thing type, never terms (`defined`). Then prove `defect : DefinitionUnsatisfiable D`
+  (`failure: unsatisfiable`, Lexifina's `Logic.Paradox`: no meaning satisfies the definitions; `unsatisfiable_of`,
+  usually on one thing, the witness) or `defect : DefinitionIndeterminate D` (`failure: indeterminate`,
+  `Logic.Circular`: two meanings satisfy them and differ; `indeterminate_of`, two meanings and the thing they differ
+  on); `check_findings.py` requires the theorem to conclude the predicate of the finding's `failure`.
+  - **The reading.** Every choice the text leaves to the reader goes into the set's `readings` (`Reading`: the words
+    verbatim, their source, the reading taken, why) and the finding's `defect.reading`, as an open term goes into
+    `open_terms`. Where the text allows more than one reading (which definition "ugovorni organ u smislu ovog
+    zakona" takes in čl. 5 st. 2), write the set as a function of an inductive type with one constructor per reading
+    and let the theorem name the one it rests on (`DefinitionUnsatisfiable (sector .whole)`). Prove the other
+    reading's result too where it helps (`Determined`, as the pilot's repaired reading): the reader sees what the
+    finding depends on.
+  - **Indeterminate needs more than a circle.** A chain built step by step ("supervised by a public body") is
+    satisfied by many meanings, and its **least** meaning (`LeastMeaning`) is the usual, inductive reading: such a
+    circle is harmless unless `reading` says why the act cannot mean the least one (it would leave the term empty
+    where the act plainly applies it, as in fixture BIH-9004). Where no least meaning exists (`NoLeastMeaning`,
+    mutual exclusion), say so and prove it.
+  - Definitions that rest on an open term cannot be written here (meanings are `Bool`, and an open term may not
+    be decided); such a candidate stays a candidate. Reject a candidate with a theorem where you can:
+    `¬ DefinitionUnsatisfiable D` (`not_unsatisfiable_of_satisfied`, a meaning that satisfies them) or
+    `¬ DefinitionIndeterminate D` (`not_indeterminate_of_determined`).
+  - `BihLaw/DefinitionsDemo.lean` proves fixture BIH-9004 (household and family member, indeterminate), two
+    definitions of one term in one scope (unsatisfiable), the MH-349 circle through a negation on the reading that
+    makes it a paradox, and the supervision circle with its least meaning; the repaired sets and the other reading
+    are proved not to fail, and `scripts/audit/test_audit.py` shows the failure proofs do not compile on them.
+- `scripts/schema/fixtures/defect_kinds.json` has one fictional finding of each kind;
+  `scripts/schema/test_findings_schema.py` shows each passes and that a missing scope or evidence field fails.
+- **Definition circles** (MH-349): `python3 scripts/corpus/definitions.py [ACT_DIR …]` lists a domain's definitions
+  keyed by legal order, act, article, scope and version, which definition uses which (never across legal orders),
+  the circles, and pairs of definitions of one term (same scope: a candidate; a narrower scope, a bylaw's own scope,
+  another act or legal order: controls, never compared). Its classes (`no_meaning?`, `multiple_meanings?`,
+  `harmless_recursion?`, `needs_interpretation`) are questions for a reader: a circle is a `definition_defect` only
+  after reading the whole act, and most are harmless (a tenderer submits a tender, a tender is what a tenderer
+  submits). Record one only when the failure survives the reading the act itself suggests, and say which reading
+  it rests on. The pilot and its review: `documentation/definitions/mh-349-pilot.md`; the labour and indirect-tax run
+  (`--domain labour`, `--domain indirect-tax`) and its review, which found BIH-0147: `documentation/definitions/mh-370-review.md`;
+  the proof shape: "Formalizing a definition defect" above.

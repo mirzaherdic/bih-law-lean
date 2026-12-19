@@ -9,7 +9,7 @@ edits rebuilt by undoing them, both texts linted in one run) and appends one lin
 articles.jsonl, of its edit list and of the linting code (the input key), and either the counts (new, stale, persisting, resolved,
 unresolved before and after) or the reason the run stopped (an edit that does not record the text it replaced cannot
 be undone). An act whose input key is already in OUT is skipped, so an interrupted run resumes where it stopped. The
-corpus is loaded once. Mechanical errors are never findings (docs/method.md, "Mechanical errors"); OUT is evidence
+corpus is loaded once. Mechanical errors are never findings (docs/method/mechanical-errors.md, "Mechanical errors"); OUT is evidence
 for the ledger's `amendment_regression` entries, written into an applicable-analysis record by the session.
 """
 from __future__ import annotations

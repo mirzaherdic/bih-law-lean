@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Checks findings/findings.json and the Lean sources. Exit 1 with one line per problem.
 
-- every finding has the fields docs/method.md requires, with allowed values;
+- every finding has the fields docs/method/findings.md requires, with allowed values;
 - ids are unique (BIH-0001, BIH-0002, ...);
 - a certified finding names a theorem that exists in its module, and that module is
   imported by BihLaw/Findings.lean; so does any candidate with `lean` set (proven once);
 - a certified finding has `lean.cross_check` (module, theorem, issue): a second module written
-  blind (docs/method.md "Cross-check"), other than `lean.module`;
+  blind (docs/method/cross-check.md "Cross-check"), other than `lean.module`;
 - a finding whose Lean module uses `OpenTerm` (BihLaw/Defeasible.lean, MH-261) lists each open term in
   `open_terms` (term, article, decided_by, why): its theorem rests on a human determination;
 - kinds without a Lean proof predicate (`competence`, `other` and the defect kinds `gap`, `inverted_rule` of
@@ -15,7 +15,7 @@
   (`DefinitionUnsatisfiable` or `DefinitionIndeterminate` in BihLaw/Definitions.lean, as `defect.failure` says,
   MH-363); their theorem's statement (and the cross-check's) must conclude it; each defect kind states its claim in `defect`, with the fields its kind needs (the
   intended domain of a gap, the condition of a dead rule, ...), norm indices into `norms` and sub-quotes
-  verbatim in the cited norm's quote (docs/method.md "Defects other than conflicts");
+  verbatim in the cited norm's quote (docs/method/defects.md "Defects other than conflicts");
 - each norm's quote is verbatim in the provision it cites, in the act of corpus/<jurisdiction>/ whose meta.json has
   the norm's `act` as title (MH-371; scripts/corpus/check_norms.py reads the provision and compares); a norm whose act
   is not in corpus/ or whose provision cannot be read needs a `quote_exceptions` entry (norm number, reason);
@@ -31,7 +31,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method.md)
+# kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method/defects.md)
 PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict",
                    "dead_rule": "DeadRule", "impossible_duty": "ImpossibleDuty",  # MH-357
                    "definition_defect": "DefinitionUnsatisfiable or DefinitionIndeterminate"}  # MH-363, by failure
@@ -122,7 +122,7 @@ def check_theorem(label: str, what: str, ref: dict, imports: set[str], problems:
     elif predicate:
         goal = conclusion(theorem_statement(text, short) or "")
         if not re.search(rf"\b{predicate}\b", goal):
-            problems.append(f"{label}: {what}.theorem {short} must prove {predicate} (docs/method.md)")
+            problems.append(f"{label}: {what}.theorem {short} must prove {predicate} (docs/method/defects.md)")
         elif goal.startswith("¬") and not negated:
             problems.append(f"{label}: {what}.theorem {short} proves ¬ {predicate}: that rejects the finding")
 
@@ -149,7 +149,7 @@ def check_open_terms(label: str, f: dict, problems: list[str]) -> None:
             continue
         code = re.sub(r"--.*", "", re.sub(r"/-.*?-/", "", path.read_text(encoding="utf8"), flags=re.S))
         if re.search(r"\bOpenTerm\b", code) and not terms:
-            problems.append(f"{label}: {module} uses OpenTerm, so the finding needs open_terms (docs/method.md)")
+            problems.append(f"{label}: {module} uses OpenTerm, so the finding needs open_terms (docs/method/formalizing.md)")
 
 
 LINT_REQUIRED = ["id", "category", "act", "article", "quote", "target", "evidence", "certainty", "lean", "found_in"]
@@ -215,7 +215,7 @@ def check_lint(problems: list[str]) -> int:
 
 
 def check_defect(label: str, f: dict, problems: list[str]) -> None:
-    """A defect kind states its claim in `defect`: the scope and evidence its kind needs (docs/method.md)."""
+    """A defect kind states its claim in `defect`: the scope and evidence its kind needs (docs/method/defects.md)."""
     spec = DEFECT_KINDS[f["kind"]]
     norms = f.get("norms") or []
     defect = f.get("defect")
@@ -332,7 +332,7 @@ def provision_texts(articles: list[dict], article: str) -> tuple[list[str], list
 
 
 def check_quotes(label: str, f: dict, corpus: Corpus, problems: list[str]) -> None:
-    """Each norm's quote is verbatim in the provision it cites (docs/method.md: "copied exactly from the official
+    """Each norm's quote is verbatim in the provision it cites (docs/method/findings.md: "copied exactly from the official
     text"; whitespace may differ and " … " joins pieces in order, as check_norms reads norms.jsonl). A norm whose act
     is not in corpus/ or whose provision cannot be read is a problem, unless `quote_exceptions` lists it with a
     reason; then its quote must still be in the cited article where that can be read, and an exception the check no
@@ -411,8 +411,8 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
             problems.append(f"{label}: a {kind} finding needs at least one norm")
         check_defect(label, f, problems)
         if f.get("lean") and kind not in PROOF_PREDICATE:
-            problems.append(f"{label}: {kind} has no Lean proof predicate yet, so no lean (docs/method.md "
-                            "\"Defects other than conflicts\"); it stays a candidate")
+            problems.append(f"{label}: {kind} has no Lean proof predicate yet, so no lean (docs/method/defects.md "
+                            "\"Proof predicates\"); it stays a candidate")
     else:
         if len(norms) < 2:
             problems.append(f"{label}: a conflict needs at least two norms")
@@ -449,7 +449,7 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
         if not re.fullmatch(r"MH-\d+", str(cross.get("issue", ""))):
             problems.append(f"{label}: lean.cross_check.issue must name the cross-check issue (MH-123)")
     elif f.get("status") == "certified":
-        problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method.md \"Cross-check\"); "
+        problems.append(f"{label}: a certified finding needs lean.cross_check (docs/method/cross-check.md \"Cross-check\"); "
                         "leave it a candidate with lean set until a second session cross-checks it")
 
 

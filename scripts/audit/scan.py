@@ -17,7 +17,7 @@
 - `set_option debug.…` (`debug.skipKernelTC` turns the kernel check off) and `set_option
   allowUnsafeReducibility`;
 - `opaque` outside `OPAQUE_FILES`: an opaque constant is no assumption (nothing about it can be proved),
-  but each one is a deliberate choice, like `OpenTerm.Holds` (`docs/method.md`, "Open terms").
+  but each one is a deliberate choice, like `OpenTerm.Holds` (`docs/method/formalizing.md`, "Open terms").
 
 The Lean environment audit (`run.py`) checks the built declarations themselves; this scan catches the
 same shortcuts in the text, with a line number, and before anything is built.

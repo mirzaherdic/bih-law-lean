@@ -28,7 +28,7 @@ python3 scripts/ledger/ledger.py --fingerprint-at <commit> fbih/zakon-o-bankama 
 The ledger is derived, never edited by hand: a rebuild of unchanged sources writes the same bytes (idempotent), and
 reading a record twice adds nothing.
 
-1. **Applicable-analysis records**, `documentation/screening/*.json` (MH-506, `docs/method.md` "Applicable analysis
+1. **Applicable-analysis records**, `documentation/screening/*.json` (MH-506, `docs/method/candidates.md` "Applicable analysis
    in every candidate search"). Every candidate search writes one; the ledger maps its states: `found` and
    `searched_no_defect` → `searched` (with the `findings` and `related` ids and their counts), `not_applicable`,
    `unsupported`, `deferred` → `pending` (with `deferred_to`, the issue that will do it). Each entry carries the

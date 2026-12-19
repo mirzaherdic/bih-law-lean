@@ -81,11 +81,11 @@ FOOTER = ("\n\nFollow `.claude/skills/deliver-issue/SKILL.md`, `docs/method.md` 
 
 # MH-260: a certify batch proves; a separate blind session cross-checks before `certified`.
 CROSS_CHECK = (" Proven findings stay `candidate` with `lean` set; file one \"Cross-check: BIH-…\" issue for them "
-               "(`docs/method.md`, \"Cross-check\").")
+               "(`docs/method/cross-check.md`, \"Cross-check\").")
 
 # MH-506 (Lexifina rollout 1): every candidate search screens for every applicable technique and records it.
 SCREENING = (" Read definitions, scope and transitional articles first, then screen the acts for every technique of "
-             "`docs/method.md` \"Applicable analysis in every candidate search\" (finite cases; thresholds, permissions, "
+             "`docs/method/candidates.md` \"Applicable analysis in every candidate search\" (finite cases; thresholds, permissions, "
              "sets, shares and exceptions, with evidence-linked schedules and `scripts/discovery/run.py --search`; dead "
              "rules; impossible duties; definitions with `scripts/corpus/definitions.py`; gaps; temporal scope; joint "
              "compliance) and write `documentation/screening/<issue-id-lower>.json` (`scripts/screening/check.py --new`): "
@@ -102,7 +102,7 @@ MAINTENANCE_CHECKS = (" For each amended act record the amending act's dates and
                       "`meta.json` `validity` (known with evidence, or `unknown` with `decided_by`; never guessed), then run "
                       "`python3 scripts/maintenance/delta.py --issue <this issue> --md documentation/maintenance/<issue>.md "
                       "--json documentation/maintenance/<issue>.json --lean BihLaw/Maintenance/<Issue>.lean` once for the "
-                      "round (`docs/method.md`, \"Maintenance: amendments\"; `corpus/MAINTENANCE.md`): it validates the "
+                      "round (`docs/method/maintenance.md`, \"Maintenance: amendments\"; `corpus/MAINTENANCE.md`): it validates the "
                       "edits, lints before and after, maps renumbered citations, compares the applicability windows of the "
                       "affected findings and lists the ledger entries to recheck. Do its actions (re-extract, re-read, "
                       "recheck only `recheck` entries in this issue's applicable-analysis record with an "

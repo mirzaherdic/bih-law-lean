@@ -64,7 +64,7 @@ How the code is taken:
   `docs/patterns.md`), which were adapted from them and are stated over `BihLaw.Norm`, agree with them
   (the same values covered by closed and strict splits; colliding class rules give upstream's
   `Figures` contradiction).
-- The proof integrity audit (MH-344, `docs/method.md` "Proof integrity") covers the vendored code:
+- The proof integrity audit (MH-344, `docs/method/formalizing.md` "Proof integrity") covers the vendored code:
   the source scan (`scripts/audit/scan.py`, from `run.py` and `check_findings.py`) reads `vendor/` as
   well as `BihLaw/`, and the environment audit checks every declaration of the `Logic` and
   `LexifinaCompat` modules too (`AUDITED_MODULES` in `scripts/audit/run.py`): standard axioms only.
@@ -114,7 +114,7 @@ the pin and every row.
 (and `Prevails` for the law), a specialis collision proved settled, an exception that leaves the search
 empty over all situations, a sample that skips a situation (no collision found, a live norm listed as
 unreachable), uncovered situations on an explicit domain, and an unreachable norm. No corpus-wide search
-and no finding uses the search yet; `docs/method.md` "Finite-case search" gives the rules.
+and no finding uses the search yet; `docs/method/search-tools.md` "Finite-case search" gives the rules.
 
 ## Adapted ideas (not vendored)
 
@@ -147,7 +147,7 @@ sourced, quoted definitions (several per term allowed) turned into one `Logic.De
 `DefinitionUnsatisfiable` (a `Logic.Paradox`), `DefinitionIndeterminate` (a `Logic.Circular`), the reading each
 result rests on (`Reading`), and the inductive reading (`LeastMeaning`, `NoLeastMeaning`), which upstream does not
 model. `BihLaw/DefinitionsDemo.lean` (fictional) holds the controls, with `Defs.Determined` for each repaired set or
-other reading (`docs/method.md` "Defects other than conflicts").
+other reading (`docs/method/defects.md` "Defects other than conflicts").
 
 ## Joint compliance (MH-352)
 
@@ -177,7 +177,7 @@ compared with constant thresholds, over any number of measures:
   `Stance × Out` with `PermOutcomes.clashS` proved to be `Deontic.Clash` (`clashS_iff`), and
   `MixedThresholdNorm.collide_iff`, `noCollision`, `collide_of_found`, `not_collide_of_permissions`.
 
-`BihLaw/ThresholdDemo.lean` holds the fictional controls; `docs/method.md` "Threshold-grid search" the rules.
+`BihLaw/ThresholdDemo.lean` holds the fictional controls; `docs/method/search-tools.md` "Threshold-grid search" the rules.
 
 ## Reproduce
 
@@ -226,7 +226,7 @@ The pilots above (MH-343 to MH-355 and their follow-ups MH-357, MH-363, MH-369, 
 now part of every candidate search: the session screens its acts for each technique (finite cases; thresholds,
 permissions, sets and shares; dead rules; impossible duties; definitions; gaps; temporal scope; joint compliance)
 next to the ordinary reading, and writes an applicable-analysis record (`documentation/screening/`,
-`docs/method.md` "Applicable analysis in every candidate search", checked by `scripts/screening/check.py`). The
+`docs/method/candidates.md` "Applicable analysis in every candidate search", checked by `scripts/screening/check.py`). The
 record tells `unsupported`, `not_applicable`, `deferred` and `searched_no_defect` apart; tool hits enter the usual
 certification and blind cross-check. The replay on the state Zakon o javnim nabavkama is
 `documentation/screening/mh-506.json`. Later rollout issues add the per-act ledger (MH-507), bulk runs (MH-508),

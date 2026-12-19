@@ -56,7 +56,7 @@ absent date is printed as unknown and nothing is assumed about it (BihLaw/Tempor
 term). The report says which text applied when, only as far as the known dates say.
 
 This is mechanical: a reference that resolves can still be wrong in meaning, and a defect the amendment "resolves" is
-only gone from the text. No legal conclusion follows from the report alone (docs/method.md, "Mechanical errors").
+only gone from the text. No legal conclusion follows from the report alone (docs/method/mechanical-errors.md, "Mechanical errors").
 Python 3 standard library only.
 """
 from __future__ import annotations
@@ -468,7 +468,7 @@ def report(rel: str, log: list[str], edits: list[dict], texts: tuple, before: tu
                       + (" Differences here come from the parser or the corpus, not from the amendment."
                          if only_now or only_recorded else "")]
         lines += [f"  only now: {show(d)}" for d in only_now] + [f"  only recorded: {r['id']} {show(r)}" for r in only_recorded]
-    lines += ["", "Mechanical comparison only: no legal conclusion follows from it (docs/method.md, 'Mechanical errors')."]
+    lines += ["", "Mechanical comparison only: no legal conclusion follows from it (docs/method/mechanical-errors.md, 'Mechanical errors')."]
     return "\n".join(lines) + "\n", data
 
 

@@ -28,26 +28,26 @@ is the plan those sessions follow.
    A sweep covers the domain's main law at every level (state, FBiH, RS, Brčko) and its main
    implementing bylaws, and runs as these issues:
    1. *Ingest <domain>*: acts into `corpus/`, `corpus/INDEX.md` updated, and the cross-reference linter run on
-      them (`python3 scripts/lint/run.py`, `docs/method.md` "Mechanical errors"), its new entries committed.
+      them (`python3 scripts/lint/run.py`, `docs/method/mechanical-errors.md` "Mechanical errors"), its new entries committed.
    2. *Extract norms <domain>*: `norms.jsonl` per act, every paragraph and list item linked to a norm or a review
       record (`python3 scripts/corpus/coverage.py`, `corpus/README.md` "Coverage by paragraph and list item").
    3. *Find candidates <domain>*: within each act, act vs its bylaws, act vs its
       amendments, entity vs state where the state law binds, by reading and with every technique that
       applies (finite cases; thresholds, permissions, sets and shares; dead rules; impossible duties;
       definitions; gaps; temporal scope; joint compliance), recorded in `documentation/screening/<issue>.json`
-      (`docs/method.md`, "Applicable analysis in every candidate search"), then the coverage ledger rebuilt
+      (`docs/method/candidates.md`, "Applicable analysis in every candidate search"), then the coverage ledger rebuilt
       (`python3 scripts/ledger/ledger.py`, `documentation/ledger/`). Candidates into `findings.json`. A stage may
       run its supported searches as a bulk batch (`scripts/bulk/batch.py`, `documentation/bulk/README.md`).
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
       `candidate` with `lean` set), or rejected.
    5. *Cross-check: BIH-xxxx, …*: filed by each certify batch for the findings it proved (at most 5
       per issue, medium priority). A fresh session formalizes them again without opening the first
-      modules, compares the two, and only then marks them `certified` (`docs/method.md`, "Cross-check").
+      modules, compares the two, and only then marks them `certified` (`docs/method/cross-check.md`, "Cross-check").
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
    extraction and the same applicable-analysis record for each candidate search.
 6. **Maintenance.** Monthly: check the gazettes for amendments to ingested acts; re-ingest them; run
-   `python3 scripts/maintenance/delta.py` on the round (`docs/method.md`, "Maintenance: amendments": validated edits,
+   `python3 scripts/maintenance/delta.py` on the round (`docs/method/maintenance.md`, "Maintenance: amendments": validated edits,
    affected provisions, dates with evidence or explicitly unknown, pre/post lint, findings and ledger entries to
    recheck, window overlaps) and commit its one consolidated report; re-run only the affected candidates and ledger
    entries; mark findings an amendment resolved as `rejected` ("resolved by …"). No issue per act or amendment.
@@ -67,7 +67,7 @@ before the planned backlog):
   `python3 scripts/cross_check_issue.py BIH-xxxx …`), not blocked by anything;
 - the remainder of an issue that was too big for one session;
 - a gap the issue revealed (a missing framework law, an act that needs hand consolidation).
-- a technique a candidate search recorded as `deferred` (`docs/method.md`, "Applicable analysis in every candidate
+- a technique a candidate search recorded as `deferred` (`docs/method/candidates.md`, "Applicable analysis in every candidate
   search"), unless an open issue already takes it (the Lexifina rollout issues take the bulk and retrospective
   searches: MH-508 to MH-510, and the retrospective sweep's continuations MH-531 to MH-533, which take their work from the
   coverage ledger `documentation/ledger/outstanding.jsonl` and the checkpoint `documentation/bulk/mh-509/retro/`);

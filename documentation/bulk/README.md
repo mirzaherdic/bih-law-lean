@@ -61,13 +61,13 @@ nothing: an eligible group is a place to write a schedule, never a search. Its h
 others (the first MH-508 run's only dead-rule lead was a ladder of bands, and the heuristic was tightened), so a
 triage count is not coverage. Groups carry `tool`. MH-508 marked days, months, years, ages, persons, hours and dates
 `counted_unit`, which run.py's evidence check did not take; since MH-525 it takes them (`COUNTED_UNITS`, dates as days
-from a stated epoch: `docs/method.md`, "Deterministic discovery"), so every group is `schedule` (triage VERSION 3).
+from a stated epoch: `docs/method/discovery.md`, "Deterministic discovery"), so every group is `schedule` (triage VERSION 3).
 
 ## What still needs a session (agent semantic modelling)
 
 | Technique | Batch does | The session does |
 |---|---|---|
-| `threshold_grid`, `finite_case` | triage groups; a fresh Lean search of every schedule of the scope; unsupported provisions from the schedules' `outside` | writes schedules from the article text for the eligible groups (measures, endpoints, features, exceptions with their readings: `docs/method.md`, "Deterministic discovery"); rereads each raw collision |
+| `threshold_grid`, `finite_case` | triage groups; a fresh Lean search of every schedule of the scope; unsupported provisions from the schedules' `outside` | writes schedules from the article text for the eligible groups (measures, endpoints, features, exceptions with their readings: `docs/method/discovery.md`, "Deterministic discovery"); rereads each raw collision |
 | `definition_defect` | `definitions.py` on the scope; the questions (circles, two definitions in one scope) | reads each question against the whole act, records the answer (a `REVIEW.md`) |
 | `joint_compliance` | reports the pilot results for the scope's acts; composition leads | formalizes composition rules by hand (`BihLaw/Collective.lean`, experimental, no finding kind) |
 | `dead_rule` | bound-order leads | reads every condition ('i' against 'ili'); proves `DeadRule` |
@@ -82,7 +82,7 @@ issue, through `.claude/skills/deliver-issue/SKILL.md`. The session:
 2. reads `REPORT.md`, writes schedules for eligible groups where the text allows (and records the rest
    `unsupported` with the reason), and runs `batch.py run` again: only the new schedules go to Lean;
 3. rereads every lead in `candidates.json` and writes `REVIEW.md`; a new candidate enters `findings.json` only
-   after the articles are reread (`docs/method.md`, "Recording a finding"), then goes through the usual certify
+   after the articles are reread (`docs/method/findings.md`, "Recording a finding"), then goes through the usual certify
    batch and blind cross-check; a machine draft is never certified alone;
 4. writes the applicable-analysis record (`batch.py record` gives the draft; every `todo` is the session's), rebuilds
    the ledger (`ledger.py`) and commits the batch directory with them.
@@ -175,7 +175,7 @@ and Roman article numbers (`čl. XII`). The 17 findings these groups and schedul
 
 **MH-538 (continuation 4).** `run.py` now reads the currency written out ('800 konvertibilnih maraka'), 'Zabranjeno je
 … koje prelazi' as the ceiling of a prohibition, 'može biti najviše do' as a duty's maximum, 'nemaju 30 godina' as
-fewer than 30, and rules read a contrario (cited '… (a contrario)', `docs/method.md`). Four schedules: `zbanke-rs-111`
+fewer than 30, and rules read a contrario (cited '… (a contrario)', `docs/method/discovery.md`). Four schedules: `zbanke-rs-111`
 (RS Zakon o bankama čl. 111 st. 1–3, no overlap) and `pdv-pravilnik-94` (PDV pravilnik čl. 94 st. 5–6, no overlap, no
 gap; st. 6 an exception to st. 5's a contrario part), MH-531's two deferrals; `usk-zoo-167` (no overlap, no gap) and
 `rs-zor-192` (BIH-0061 found again; the grid's verdict is 'genuine' at the level of conditions, the rejection by lex
