@@ -55,7 +55,13 @@ build logs.
 - `python3 scripts/show.py finding BIH-0123 [--fields …] [--blind]`: one finding (`--blind` leaves out everything a
   cross-check session may not see before its module is committed).
 - `python3 scripts/show.py article <act dir> "čl. 12 st. 1"`: one provision (`--norms` adds its norms).
-- `python3 scripts/show.py findings --act <act dir>` / `--status candidate`: ids and titles only.
+- `python3 scripts/show.py articles <act dir> 12 13 "Prilog 1"` or `--from 12 --to 40` (all entries without
+  either): whole entries, in pages under the CLI's inline limit, each page ending with the command for the next;
+  `show.py toc <act dir>`: names, sizes and headings; `show.py search "<regex>" <act dir> …`: matching paragraphs.
+  Use them instead of ad-hoc `articles.jsonl` scripts; an output over about 30,000 characters is saved to a file
+  and has to be read a second time.
+- `python3 scripts/show.py findings --act <act dir>` / `--status candidate`: ids and titles only;
+  `show.py finding BIH-0123 BIH-0124 --fields status,lean`: several findings at once.
 - `python3 scripts/check_all.py`: the deliver skill's check list, one line per passing step and the full output of
   a failing one.
 - `python3 scripts/progress.py add MH-123 "…"`: adds the session's line to `docs/progress.md` without opening it.

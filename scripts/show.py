@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Targeted reads of the large files (MH-637): one finding, one provision, a list of findings.
+"""Targeted reads of the large files (MH-637, MH-639): findings, provisions, articles, an act's contents.
 
 `findings/findings.json` is about 4 MB and an act's `articles.jsonl` can be hundreds of kilobytes; reading
 them whole costs a session most of its context. This prints only what was asked for.
 
-  show.py finding BIH-0123                       the whole finding, as JSON
+  show.py finding BIH-0123 [BIH-0124 …]          the whole finding, as JSON (several ids: a JSON list)
   show.py finding BIH-0123 --fields title,norms  some fields
   show.py finding BIH-0123 --blind               only what a cross-check session may see before its own
                                                  module is committed (docs/method/cross-check.md): id, title,
@@ -18,9 +18,23 @@ them whole costs a session most of its context. This prints only what was asked 
                                                  of the article
   show.py article corpus/fbih/zakon-o-radu "čl. 12" --whole
                                                  the whole article, every paragraph
+  show.py articles corpus/fbih/zakon-o-radu 12 13 "Prilog 1"
+                                                 whole entries ("12" means "čl. 12"), in the order given
+  show.py articles corpus/fbih/zakon-o-radu [--from 12] [--to 40]
+                                                 whole entries in file order (all of them without --from/--to)
+  show.py toc corpus/fbih/zakon-o-radu           one line per entry: name, paragraphs, characters, part, heading
+  show.py search "otkaz|otkaže" corpus/fbih/zakon-o-radu [more act dirs] [--case] [--width 400]
+                                                 the paragraphs matching a regular expression (case-insensitive
+                                                 unless --case), each with its act, entry and paragraph number
+
+`articles` and `search` print at most --max-chars characters (default 24,000: the CLI saves a tool result
+over about 30,000 characters to a file and shows a 2,000-character preview, which then has to be read
+again). When more is left they end with the command that prints the next page; nothing is cut inside an
+entry, so an entry longer than the page is printed whole on a page of its own.
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -59,18 +73,22 @@ def article_name(citation: str) -> str:
 
 
 def cmd_finding(args) -> int:
-    found = [f for f in load_findings() if f.get("id") == args.id]
-    if not found:
-        print(f"{args.id}: no such finding", file=sys.stderr)
+    wanted = [x.strip() for x in args.fields.split(",") if x.strip()] if args.fields else None
+    if wanted and args.blind and any(w not in BLIND_FIELDS + ("norms",) for w in wanted):
+        print("--blind shows only: " + ", ".join(BLIND_FIELDS + ("norms",)), file=sys.stderr)
+        return 2
+    by_id = {f.get("id"): f for f in load_findings()}
+    missing = [i for i in args.id if i not in by_id]
+    if missing:
+        print(f"{', '.join(missing)}: no such finding", file=sys.stderr)
         return 1
-    f = blind(found[0]) if args.blind else found[0]
-    if args.fields:
-        wanted = [x.strip() for x in args.fields.split(",") if x.strip()]
-        if args.blind and any(w not in BLIND_FIELDS + ("norms",) for w in wanted):
-            print("--blind shows only: " + ", ".join(BLIND_FIELDS + ("norms",)), file=sys.stderr)
-            return 2
-        f = {k: f[k] for k in wanted if k in f}
-    print(json.dumps(f, ensure_ascii=False, indent=1))
+    out = []
+    for i in args.id:
+        f = blind(by_id[i]) if args.blind else by_id[i]
+        if wanted:
+            f = {k: f[k] for k in ["id"] + wanted if k in f}
+        out.append(f)
+    print(json.dumps(out[0] if len(out) == 1 else out, ensure_ascii=False, indent=1))
     return 0
 
 
@@ -133,13 +151,135 @@ def cmd_article(args) -> int:
     return 0
 
 
+PAGE_CHARS = 24000
+
+
+def load_articles(act: Path) -> list[dict]:
+    return [json.loads(line) for line in (act / "articles.jsonl").read_text(encoding="utf8").splitlines()
+            if line.strip()]
+
+
+def entry_name(arg: str) -> str:
+    """"12" and "12a" mean "čl. 12" and "čl. 12a"; a citation names its article; other names as given."""
+    arg = arg.strip()
+    if arg[:1].isdigit():
+        return "čl. " + arg
+    return article_name(arg)
+
+
+def render_entry(a: dict) -> str:
+    head = " · ".join(x for x in (a.get("part"), a.get("heading")) if x)
+    lines = [f"== {a['article']}" + (f"  ({head})" if head else "")]
+    lines += [f"[{i}] {p}" for i, p in enumerate(a.get("paragraphs", []), 1)]
+    return "\n".join(lines) + "\n"
+
+
+def shell_quote(arg: str) -> str:
+    return arg if all(c.isalnum() or c in "/._-" for c in arg) else "'" + arg.replace("'", "'\\''") + "'"
+
+
+def print_paged(blocks: list[tuple[str, str]], max_chars: int, next_cmd) -> None:
+    """Print blocks until the next would pass max_chars (the first is always printed); then the next command."""
+    used = 0
+    for i, (key, text) in enumerate(blocks):
+        if i and used + len(text) > max_chars:
+            print(f"… {len(blocks) - i} more; next page: {next_cmd(key)}")
+            return
+        sys.stdout.write(text)
+        used += len(text)
+
+
+def rel(act: Path) -> str:
+    try:
+        return str(act.relative_to(ROOT))
+    except ValueError:
+        return str(act)
+
+
+def cmd_articles(args) -> int:
+    act = act_dir(args.act)
+    articles = load_articles(act)
+    names = [a["article"] for a in articles]
+    if args.entries and (args.start or args.end):
+        print("give entries or --from/--to, not both", file=sys.stderr)
+        return 2
+    if args.entries:
+        chosen = []
+        for e in args.entries:
+            name = entry_name(e)
+            hits = [a for a in articles if a["article"] == name]
+            if not hits:
+                print(f"{name}: not an entry of {rel(act)}", file=sys.stderr)
+                return 1
+            chosen += hits
+    else:
+        lo, hi = 0, len(articles) - 1
+        for flag, value in (("--from", args.start), ("--to", args.end)):
+            if value and entry_name(value) not in names:
+                print(f"{flag} {entry_name(value)}: not an entry of {rel(act)}", file=sys.stderr)
+                return 1
+        if args.start:
+            lo = names.index(entry_name(args.start))
+        if args.end:
+            hi = len(names) - 1 - names[::-1].index(entry_name(args.end))
+        chosen = articles[lo:hi + 1]
+    blocks = [(a["article"], render_entry(a)) for a in chosen]
+
+    def next_cmd(key):
+        base = f"python3 scripts/show.py articles {rel(act)} "
+        if args.entries:
+            rest = [shell_quote(e) for e in args.entries[[entry_name(e) for e in args.entries].index(key):]]
+            return base + " ".join(rest)
+        return base + f"--from {shell_quote(key)}" + (f" --to {shell_quote(entry_name(args.end))}" if args.end else "")
+    print_paged(blocks, args.max_chars, next_cmd)
+    return 0
+
+
+def cmd_toc(args) -> int:
+    act = act_dir(args.act)
+    for a in load_articles(act):
+        paras = a.get("paragraphs", [])
+        head = " · ".join(x for x in (a.get("part"), a.get("heading")) if x)
+        print(f"{a['article']:12} {len(paras):>3} ¶ {sum(map(len, paras)):>6} ch  {head}")
+    return 0
+
+
+def cmd_search(args) -> int:
+    try:
+        rx = re.compile(args.pattern, 0 if args.case else re.IGNORECASE)
+    except re.error as e:
+        print(f"bad pattern: {e}", file=sys.stderr)
+        return 2
+    blocks = []
+    for arg in args.acts:
+        act = act_dir(arg)
+        for a in load_articles(act):
+            for i, p in enumerate(a.get("paragraphs", []), 1):
+                m = rx.search(p)
+                if not m:
+                    continue
+                text = p
+                if len(p) > args.width:
+                    lo = max(0, min(m.start() - args.width // 3, len(p) - args.width))
+                    text = ("…" if lo else "") + p[lo:lo + args.width] + ("…" if lo + args.width < len(p) else "")
+                blocks.append((len(blocks), f"{rel(act)} {a['article']} [{i}] {text}\n"))
+    if not blocks:
+        print("(no match)", file=sys.stderr)
+        return 1
+
+    def next_cmd(key):
+        return f"(narrow the pattern or the acts; {len(blocks) - key} of {len(blocks)} matches not shown)"
+    print_paged(blocks, args.max_chars, next_cmd)
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0],
                                  formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("finding", help="one finding by id")
-    p.add_argument("id")
-    p.add_argument("--fields", help="comma-separated top-level fields")
+    p.add_argument("id", nargs="+")
+    p.add_argument("--fields", help="comma-separated top-level fields (id is always shown)")
     p.add_argument("--blind", action="store_true", help="only what a cross-check may see before its module")
     p.set_defaults(run=cmd_finding)
     p = sub.add_parser("findings", help="list findings: id, status, kind, title")
@@ -153,6 +293,23 @@ def main(argv=None) -> int:
     p.add_argument("--whole", action="store_true", help="the whole article")
     p.add_argument("--norms", action="store_true", help="also the article's norms")
     p.set_defaults(run=cmd_article)
+    p = sub.add_parser("articles", help="whole entries of an act, paged")
+    p.add_argument("act", help="corpus/<jurisdiction>/<slug>")
+    p.add_argument("entries", nargs="*", help='"12" (= "čl. 12"), "čl. 12a", "Prilog 1", …')
+    p.add_argument("--from", dest="start", help="first entry, in file order")
+    p.add_argument("--to", dest="end", help="last entry, in file order")
+    p.add_argument("--max-chars", type=int, default=PAGE_CHARS)
+    p.set_defaults(run=cmd_articles)
+    p = sub.add_parser("toc", help="an act's entries: name, paragraphs, characters, part and heading")
+    p.add_argument("act", help="corpus/<jurisdiction>/<slug>")
+    p.set_defaults(run=cmd_toc)
+    p = sub.add_parser("search", help="paragraphs matching a regular expression")
+    p.add_argument("pattern")
+    p.add_argument("acts", nargs="+", help="corpus/<jurisdiction>/<slug> …")
+    p.add_argument("--case", action="store_true", help="case-sensitive")
+    p.add_argument("--width", type=int, default=400, help="characters of each paragraph shown around the match")
+    p.add_argument("--max-chars", type=int, default=PAGE_CHARS)
+    p.set_defaults(run=cmd_search)
     args = ap.parse_args(argv)
     return args.run(args)
 

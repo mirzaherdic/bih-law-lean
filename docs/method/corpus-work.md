@@ -23,3 +23,7 @@ Read `corpus/README.md`, the conventions file of the acts' kind and the notes on
 write `norms.jsonl`. Quotes are verbatim. Link every paragraph and list item to a norm or a review
 record and run `python3 scripts/corpus/coverage.py --summary <act dirs>` (`corpus/README.md`, "Coverage by paragraph
 and list item"); say in the PR what is left unread and why.
+
+Read the act page by page with `python3 scripts/show.py articles <act dir>` (each page ends with the command for
+the next; `show.py toc <act dir>` shows its size first) rather than with an ad-hoc script whose output is saved to a
+file and read again.
