@@ -81,6 +81,17 @@ change, naming the amending provision; checked on every run), and `meta.json` sa
 how each amendment was read (MH-57: `scripts/corpus/rs_zoup.py` rebuilds the RS Zakon o opštem upravnom postupku). Text
 inserted by an amendment keeps the amendment's wording, so an amended article can mix ekavian and ijekavian forms.
 
+`"consolidated": true` says only that the project did not apply the amendments itself. Such an act also carries
+`consolidation` (MH-673), which says what the text is: `status` `official` (the body empowered to do so established
+the consolidated text, e.g. a gazette's 'prečišćeni tekst' by an Assembly's commission), `unofficial` (a text the
+source marks 'neslužbeni', for internal use or 'tehnički', or a consolidation by a body that cannot make an official
+one: a tax administration, an inspectorate, a municipality), `not_stated` (the notes do not show which) or
+`as_published` (one gazette issue, no amendment); `by` and `by_bs`, who established or published it, in English and
+Bosnian; `label`, the source's own title words where it labels itself, and `evidence`, the words of the notes that show
+the status, both verbatim from `notes`. `scripts/corpus/test_consolidation.py` checks it on every act, and the
+lawyer-review packets print it (`scripts/legal_review/packets.py`): never call a consolidation official unless
+`status` says so.
+
 `norms.jsonl` lines:
 
 ```json

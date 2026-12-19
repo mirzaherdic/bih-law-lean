@@ -22,7 +22,9 @@ import BihLaw.Discovery.Odvi9
 import BihLaw.Discovery.PdvPravilnik94
 import BihLaw.Discovery.Pkopip18
 import BihLaw.Discovery.Pkopip18s3
+import BihLaw.Discovery.PnpMsPrijava
 import BihLaw.Discovery.Pppnip24
+import BihLaw.Discovery.PpvmsUvoz
 import BihLaw.Discovery.RsZor192
 import BihLaw.Discovery.RsZor61
 import BihLaw.Discovery.RsZozo73

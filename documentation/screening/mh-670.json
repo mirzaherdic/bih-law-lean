@@ -1,0 +1,282 @@
+{
+ "issue": "MH-670",
+ "kind": "sweep",
+ "title": "Find candidates: state medical devices rulebooks 58/12 (materiovigilance), 71/12 with ispravka 64/13 (production and wholesale) and 75/18 (GDP), within each act, against each other, against the Zakon o lijekovima i medicinskim sredstvima (58/08) and against the Pravilnik o medicinskim sredstvima (4/10, after the repeal of its čl. 29–33 and 75–84 by 71/12 čl. 18): candidates BIH-0588 to BIH-0592; two finite-case schedules (pnp-ms-prijava, ppvms-uvoz)",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+   "fingerprint": "c02ae26cc43d282eb9993ea18ecdee57bc1d8128ee291f610530c75c2136e3e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+   "fingerprint": "391c26ebb847f9f241be16a7d30f20f65637e02fa0d16eaa9cf50898b2ed76ae",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava",
+   "fingerprint": "b3338f7d3a63e9c5475a5f56285058ff899f6517727f698056fbd60f5139520f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+   "fingerprint": "7e488baecc4dc53a29b38930e37120b7a678b5395bacf7256984d1e00a4abeca",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-medicinskim-sredstvima",
+   "fingerprint": "f1e7a3fa698f6678aa844d0f785fe9f9b6824586d48118e3abe9d2191a315049",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "58/12 čl. 1–37",
+     "71/12 čl. 1–18 (ispravka 64/13 applied)",
+     "75/18 čl. 1–38"
+    ],
+    "note": "Read every article of the three rulebooks, definitions, scope and final provisions first (58/12 čl. 1–4, 34–37; 71/12 čl. 1, 6 st. 1, 16–18; 75/18 čl. 1–3, 38), and compared norms whose situations can overlap within each act and between the three (who may trade, import and sell, the responsible persons, registration and notification of changes, reporting of adverse events and recalls, premises, storage and transport, returns). Added within one act: BIH-0589 (71/12 čl. 12 tač. b with čl. 4 st. 6 against čl. 13 st. 1 and 6: registered devices made abroad may be imported, but no device of a manufacturer outside the BiH-only manufacturers' register may be traded) and BIH-0591 (58/12 čl. 12 st. 1 against čl. 13, the finite-case lead, reread); between two rulebooks: BIH-0592 (71/12 čl. 11 st. 1 tač. a allows sale to end users such as health institutions; 75/18 čl. 27 st. 1 allows sale only to holders of a trade authorisation; different authors, no hierarchy, lex posterior generalis against lex prior specialis). Leads read and dropped: 71/12 čl. 6 st. 2 and čl. 12 tač. a (no trade in unregistered devices) against čl. 13 st. 2 and 7 and čl. 14 (their import with the Agency's consent): the import of unregistered devices is a part of the trade in them (čl. 6 st. 1), so čl. 13 st. 2 and 7 are the narrower rules of the same act and settle the pair by specialis (the issue's lead; the law's side is BIH-0579 and BIH-0588); the onward supply of such a device to the end user named in the import (čl. 15 tač. c) is read as part of the consented import, since the consent would otherwise have no effect. 71/12 čl. 3 st. 5 (changes of staff and premises to the entity ministry within 15 days) against čl. 3 st. 4 (changes of the production process to the Agency within 15 days) and čl. 5 st. 3 (every change or error that may cast doubt on quality, to the Agency without delay): different addressees and objects, and a change caught by two of them is reported to both, the shorter time meeting both; no conduct is forbidden by one and required by another. 71/12 čl. 5 st. 1 (registration 'prije ili najkasnije u roku 15 dana poslije početka rada') against čl. 2 st. 1 tač. c (no production without the decision on entry): two duties, both met by registering before production starts; the deadline states no permission to produce unregistered ('rad' may also be read as the legal person's operation, not production), so no conflict. 71/12 čl. 7 st. 1 tač. d (adverse-effects officer, at least half time, VI level of medical, pharmaceutical, dental or other health education) and 75/18 čl. 19 st. 2 against 58/12 čl. 6 st. 1 (VI level for the manufacturer's vigilance officer): duties on qualifications, jointly met by one person of VI level in medicine; none permits a lesser qualification than another requires. 71/12 čl. 7 st. 1 tač. e (full-time responsible person, indefinite term) against 75/18 čl. 18 st. 1 (full time): the stricter is met. 71/12 čl. 8 st. 1 tač. b and čl. 11 st. 1 (manufacturers may wholesale and sell their own devices) against 75/18 čl. 3 st. 1 (wholesale 'isključivo' by legal persons in the wholesalers' register): 75/18 itself treats manufacturers as suppliers (čl. 2 tač. c, čl. 24 st. 1 'ili koji su ovlašteni za proizvodnju predmetnog medicinskog sredstva', čl. 29 st. 1 'između veleprometnika/proizvođača i kupca'), so čl. 3 st. 1 is read as not reaching a manufacturer's sale of its own devices; dropped with that reading. 71/12 čl. 9 st. 1 (rooms of a Class-I-only wholesaler) against čl. 8 st. 4 (rooms of every wholesaler): the narrower case of the same act; and against 75/18 čl. 11 st. 8 (reception separated from dispatch and storage): the stricter is met, 71/12 permits no merging. 75/18 čl. 11 st. 13 (st. 2–5 not applied to wholesalers of only flammable or explosive devices) against 71/12 čl. 8 st. 5: the exemption covers only 75/18's own paragraphs. 58/12 čl. 33 st. 1 (traders: within 24 hours) against čl. 15 st. 1 (manufacturers: 2, 10, 30 days) and 75/18 čl. 31 st. 2 and 11 ('bez odgađanja', 'odmah'): upper bounds on time, the shortest meets all. 58/12 čl. 22 st. 3 (vigilance information confidential) against čl. 22 st. 1 tač. c, st. 4 and čl. 29 st. 3 (dissemination, reports to other authorities, information to the public): the narrower rules of the same article and act. 58/12 čl. 28 st. 1 against st. 2: an express exception. 75/18 čl. 3 st. 2 ('odnosno koja posjeduju odgovaraće odobrenje') read as allowing trade in unregistered devices with an approval is the permission of BIH-0579 (related, not added again).",
+    "findings": [
+     "BIH-0589",
+     "BIH-0591",
+     "BIH-0592"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava",
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "provisions": [
+     "71/12 čl. 1–15 against law čl. 2 tač. rr and jjj, čl. 104–113 and 132",
+     "58/12 čl. 3–33 against law čl. 72, 121, 133 and against 4/10 čl. 65 st. 10, 86",
+     "75/18 čl. 3, 18–19, 24, 27, 31 against law čl. 108–109, 111, 124",
+     "71/12 and 75/18 against 4/10 čl. 1–3, 27–28, 38, 53, 57, 64–74, 85–88 (the parts 71/12 left in force)"
+    ],
+    "note": "Compared the three rulebooks with the law they implement and with the rest of 4/10. Added: BIH-0588 (71/12 čl. 13 st. 7: unregistered Class I devices imported by any legal or natural person on the director's approval, against law čl. 108 st. 2 with čl. 107; the lead MH-668 left to this search, a permission whose cases lie outside BIH-0579's) and BIH-0590 (58/12 čl. 10 st. 1 tač. e: expected and foreseeable adverse events need not be reported, against law čl. 72 st. 1 applied by čl. 121 st. 1, the same shape as BIH-0580). Related, not added again: BIH-0579 (71/12 čl. 13 st. 2 and čl. 14 st. 1 against law čl. 108; 75/18 čl. 3 st. 2 rests on the same permission), BIH-0580 (4/10 čl. 53 st. 5; 71/12 čl. 11 st. 2 and 75/18 čl. 27 st. 2 presuppose its exemption and add no new conflict), BIH-0581 (law čl. 133 st. 1 tač. c, a rejected dead rule of the law, not a conflict). Leads read and dropped: 58/12 deadlines (čl. 15, 33) against law čl. 72 and 121, which set no deadline; 71/12 čl. 7 st. 1 tač. d (VI level of medical, pharmaceutical, dental or other health education) against law čl. 109 tač. c (VI level 'medicinskog smjera') and 58/12 čl. 6 st. 1 (VI level for every class) against law čl. 104 st. 1 tač. c (VII level for class III): duties on qualifications, met together by the person the law requires; neither rulebook permits employing a person the law excludes. 71/12 čl. 2 st. 2, čl. 3 st. 5 against law čl. 104 st. 2 (entities set the conditions on premises, equipment and staff of production): consistent. 75/18 čl. 4 (GDP certificate in pharmaceutical inspection, revoked by the Agency's inspectorate) against law čl. 124 st. 1 and 4 (inspection within the Agency; retail left to the entities): wholesale only, consistent. 71/12 čl. 14 st. 2 (import for clinical trials approved by the entity ministries) against law čl. 117 (clinical trials of devices reported to the Agency): the import approval and the report of the trial are different acts, both can be done.",
+    "findings": [
+     "BIH-0588",
+     "BIH-0590"
+    ],
+    "related": [
+     "BIH-0579",
+     "BIH-0580"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva"
+    ],
+    "provisions": [
+     "58/12 čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13, 33 st. 1 (whether an adverse event is reported)"
+    ],
+    "note": "Fresh Lean search over all 64 assignments of six features (schedule pnp-ms-prijava; outcome 'prijaviti' or 'nije potrebno prijavljivati', a duty against a release, which clash exactly where both govern). Raw collisions in the text variant, each reread: čl. 12 st. 1 against čl. 13 (misuse with a serious outcome that is also unusual use): kept, BIH-0591 (the definitions čl. 4 tač. 3 and 15 overlap; neither rule is inside the other; no clause orders them). čl. 10 st. 1 against čl. 12 st. 1: dropped; the items of čl. 10 that a serious misuse could meet exclude it on their words (tač. d: no serious outcome; tač. e 2: expected when used as intended; tač. f second sentence brings the duty back after a death; tač. c: the expiry as the only cause, which a misuse that contributed is not; tač. a and b: defects detectable before use, the patient's condition as root cause). čl. 10 st. 1, 12 st. 3 and 13 against čl. 33 st. 1 (traders): dropped; the releases stand in Chapter II on the manufacturer's role and čl. 33 in Chapter VI 'ULOGA OSTALIH SUDIONIKA U PROMETU', the participants other than the manufacturer, so a release of the manufacturer does not reach a trader's duty. čl. 5 st. 2 against čl. 12 st. 3: dropped; čl. 12 is the act's own rule on misuse, and st. 3 would have no effect unless it releases a non-serious misuse that meets the criteria of čl. 5. The noexc variant shows the pairs čl. 5 st. 2 / čl. 10 st. 1 and čl. 5 st. 2 / čl. 13 that the exception reading removes. Not taken by the grid and read by hand (the schedule's outside): čl. 15 st. 1 (time limits in days), čl. 12 st. 2 and čl. 11 st. 2 (trends). The manufacturer's own duty čl. 6 st. 3 tač. b (a repeat of čl. 5 st. 2) is left out: a seventh feature made the probe too deep for the kernel ('deep recursion detected').",
+    "evidence": [
+     "scripts/discovery/schedules/pnp-ms-prijava.json",
+     "BihLaw/Discovery/PnpMsPrijava.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only pnp-ms-prijava"
+    ],
+    "findings": [
+     "BIH-0591"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "71/12 čl. 13 st. 1 and čl. 14 st. 1 tač. a–c (first branch of c), st. 2 (who consents to or approves an import)"
+    ],
+    "note": "Fresh Lean search over all 64 assignments of six features (schedule ppvms-uvoz; outcome no Agency consent, the Agency, or the entity ministries). Raw collisions, each reread: čl. 13 st. 1 against čl. 14 st. 2 (a registered device as humanitarian aid or for a clinical trial): st. 1 says only that no consent 'Agencije' is needed, which the ministries' approval does not contradict; dropped. čl. 14 st. 1 tač. a, b and c against st. 2 (an unregistered device needed by a hospital, for individual treatment or for research that comes as humanitarian aid or is for a clinical trial): read as the article's own order: st. 2 names imports by their origin or purpose and gives them to the entity ministries whatever the need, as tač. c's 'izuzev kliničkih ispitivanja' shows for the trials and as the law does for humanitarian medicines (čl. 66 st. 3 tač. c); on the cumulative reading (both the Agency's consent and the ministries' approval) no conduct clashes either; dropped, the doubt recorded here. Not taken by the grid (the schedule's outside): čl. 13 st. 7 (the Agency's assessment, an open term; against the law it is BIH-0588) and the second branch of čl. 14 st. 1 tač. c ('većih privrednih sistema').",
+    "evidence": [
+     "scripts/discovery/schedules/ppvms-uvoz.json",
+     "BihLaw/Discovery/PpvmsUvoz.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ppvms-uvoz"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "58/12 čl. 15 st. 1 tač. a–c (time limits by kind of event)",
+     "75/18 čl. 27 st. 12 tač. a–c (longest temporary storage by kind of device)",
+     "75/18 čl. 15 st. 4, čl. 22 st. 5 (5 or 10 years by implantable or not)"
+    ],
+    "note": "Categories that sort cases, but the outcomes are upper bounds in days, hours or years, which the tool's bound outcomes (KM only) do not take; an exact encoding would report compatible bounds as clashes. Read by hand: 58/12 čl. 15 st. 1: an event in two items (a serious threat that also caused a death) is under the shorter bound, which meets both; 75/18 čl. 27 st. 12: tač. c (special storage conditions) against tač. a and b (none) exclude each other, and b ('ostala … uključujući medicinska sredstva Klase Im i Is') is the residue of a (Class I, not sterile, no measuring function), so every device has one limit; čl. 15 st. 4 and čl. 22 st. 5 give the same periods. No defect found by reading; not searched with the tool."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "71/12 čl. 8 st. 1, čl. 11 st. 1–3 (who may wholesale and to whom devices may be sold)",
+     "75/18 čl. 3 st. 1, čl. 24 st. 1, čl. 27 st. 1 (from whom wholesalers buy and to whom they sell)"
+    ],
+    "note": "Permissions and limits over sets of buyers and sellers in two acts; a schedule takes one act and version, and the buyers are not named as a list the acts close ('i sl.', 'zavodima'). Read by hand in the semantic entries: 71/12 čl. 11 st. 1 tač. a against 75/18 čl. 27 st. 1 is BIH-0592; the manufacturers' own sales were dropped with the reading given there."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "note": "No two rules of one act sort the same measure against constant thresholds with different outcomes. The numbers of the three rulebooks are outcomes (time limits: 58/12 čl. 15, 18 st. 3, 20 st. 5, 33 st. 1; 71/12 čl. 3 st. 4–5, 4 st. 3, 5–6, 5 st. 1, 7 st. 2, 10 st. 7–8, 16; 75/18 čl. 4 st. 4, 15 st. 4, 22 st. 5, 25 st. 8, 27 st. 10 and 12, 29 st. 2, 31 st. 7), minimum standards (75/18 čl. 11 st. 6, at least 300 lux; 71/12 čl. 7 st. 1 tač. d, at least half time) or one condition with one outcome and no other rule on its measure (75/18 čl. 31 st. 5 tač. c, returned within 10 days), so there is nothing for a grid to compare; the bounds in days by category are recorded under finite_case (unsupported)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "58/12 čl. 1–37",
+     "71/12 čl. 1–18",
+     "75/18 čl. 1–38"
+    ],
+    "note": "Read every condition of the three rulebooks for conditions that can never hold together ('i' against 'ili', references that cannot apply). 75/18 čl. 31 st. 5 (conditions a–f joined): satisfiable (a pharmacy returning an unopened device within 10 days); that returns from a wholesale buyer can never meet tač. c is a choice of the rule, not a dead rule. 75/18 čl. 27 st. 12 tač. b ('Klase Im i Is', subclasses the 4/10 classification does not name) is illustrative ('uključujući'). 71/12 čl. 9 ('isključivo medicinskim sredstvima Klase I'), čl. 13 st. 7, čl. 14 and 58/12 čl. 10 st. 1 tač. e (four joined conditions) and tač. f: satisfiable. Wrong references (71/12 čl. 13 st. 7 'člana 15. stav (1) tačka c)'; 58/12 čl. 5 st. 2 'prethodne tačke' and čl. 20 st. 4 'ove tačke' for paragraphs) are mechanical errors for the linter, not dead rules."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "58/12 čl. 1–37",
+     "71/12 čl. 1–18",
+     "75/18 čl. 1–38"
+    ],
+    "note": "Read every duty for a situation in its scope where no conduct complies. 71/12 čl. 5 st. 1 (registered at latest 15 days after starting work) against the Agency's 60 days (čl. 4 st. 5): met by registering before starting. 71/12 čl. 16 and 4/10-style alignment in 60 days: costly, not impossible. 58/12 čl. 15 st. 1 tač. b–c ('ODMAH nakon što proizvođač ustanovi povezanost …, ali ne kasnije od deset/trideset kalendarskih dana od dana saznanja'): a report by the outer limit is always possible, and čl. 15 st. 2 requires the report while the link is uncertain. 58/12 čl. 33 st. 1 (24 hours on the form of Prilog 5), čl. 18 st. 3, čl. 20 st. 5; 75/18 čl. 13 st. 2 (mapping before use), čl. 16 st. 2, čl. 27 st. 12, čl. 31 st. 7–8: each can be met in every situation of its scope."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "58/12 čl. 4 tač. 1–16",
+     "71/12 čl. 1 st. 2, čl. 6 st. 1",
+     "75/18 čl. 2 tač. a–l, čl. 22 st. 1"
+    ],
+    "note": "definitions.py over the three acts: 29 definitions, one circle (C1, 75/18 čl. 2 tač. h 'Kvalifikacija' and tač. l 'Validacija', each pointing to the other with 'vidi takođe' and 'ponekad je proširen'), no term defined twice in one scope. Answered by reading: C1 is a cross-reference, each definition stands on its own words (harmless_recursion). Read by hand what the tool does not detect as a definition: 58/12 čl. 4 tač. 5 'Sigurna korektivna radnja' (an action the manufacturer takes to reduce the risk) and čl. 20 st. 1 ('Pod sigurnosnim korektivnim radnjama se podrazumijeva' a list of kinds): read together as the purpose and the forms of one action, which some meaning satisfies (a recall the manufacturer starts to reduce the risk), and the act's own use of 'sigurnosna' throughout (čl. 6, 9, 20, 28) picks that meaning; not a defect. The definitions of the same term in 71/12, 75/18 and the law (wholesale trade, manufacturer) are in different acts and scopes: controls, not compared.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva corpus/state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava corpus/state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "provisions": [
+     "58/12 čl. 1 (express domain)",
+     "75/18 čl. 1 st. 1 (express domain)",
+     "71/12 (no domain article; its parts on production and wholesale read against their headings)"
+    ],
+    "note": "58/12 čl. 1 names its domain ('sistem otkrivanja, sakupljanja, izvješćivanja i procjene neželjenih pojava i reagiranja na njih'): reporting has an outcome for every participant (čl. 5 st. 2 for all, Chapters II–VI by role, the releases of čl. 10, 12 st. 3 and 13), the Agency's handling and the investigation are given (čl. 17, 22–30); a participant's report without a form (health workers) still has čl. 5 st. 2 ('putem pošte, faksa ili e-maila'). 75/18 čl. 1 st. 1 ('uslovi koje moraju ispunjavati veleprometnici … i uslovi za izdavanje certifikata'): the certificate's condition is given (čl. 4 st. 1, an implemented GDP quality system found in inspection), its issuer is implied by st. 2 (the Agency's inspectorate); no situation of the domain lacks an outcome. 71/12 states no domain, so no gap can be claimed; an import of an unregistered device outside čl. 13–14 is forbidden (čl. 13 st. 2 'samo uz saglasnost'), which is an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava",
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "provisions": [
+     "58/12 čl. 37",
+     "71/12 čl. 16, 18 (repeal of 4/10 čl. 29–33, 75–84)",
+     "75/18 čl. 38",
+     "4/10 čl. 88, 92"
+    ],
+    "note": "Each rulebook has one version (71/12 with the Ispravka 64/13, which does not touch its dates) and none is amended or repealed (meta.json; 71/12's validity records the check of the gazette lists). 58/12 in force 7. 8. 2012, 71/12 19. 9. 2012, 75/18 from 3. 11. 2018; 75/18 repeals nothing expressly. So from 3. 11. 2018 the three govern together with the law (58/08, unamended) and the rest of 4/10 (in force 'do usvajanja propisa o preuzimanju odgovarajućih direktiva Evropske unije', čl. 92, no such act in corpus/); the pairs of BIH-0588 to BIH-0592 are in force on the same days, and the 71/12 repeal of 4/10 čl. 29–33 and 75–84 is applied in corpus/ (MH-668), so no pair here rests on repealed text. 71/12 čl. 16 (60 days to align) is a transitional period for existing businesses, not a carry-over of an earlier rule. No candidate is rejected or added on dates."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+     "state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava",
+     "state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava"
+    ],
+    "note": "No quotas, shares or composition rules: the rulebooks set no body's composition (the Commission of 58/12 čl. 22 st. 2 and čl. 31 st. 2 is composed under 4/10 čl. 28 st. 4, searched in MH-647) and no shares of a whole; the staff duties of 71/12 čl. 7 st. 1 tač. d–e and 75/18 čl. 18–19 are separate positions that no rule requires one person to fill, so they are not parts of one whole."
+   }
+  ]
+ }
+}

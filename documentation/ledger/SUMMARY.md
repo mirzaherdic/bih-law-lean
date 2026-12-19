@@ -12,15 +12,15 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 30 | 102 | 61 | 0 | 0 | 0 | 89 | 196 |
-| finite_case | 4 | 30 | 138 | 106 | 0 | 0 | 6 | 1 | 278 |
-| threshold_grid | 4 | 30 | 157 | 77 | 0 | 4 | 12 | 1 | 268 |
-| dead_rule | 5 | 30 | 9 | 223 | 0 | 0 | 0 | 18 | 267 |
-| impossible_duty | 5 | 30 | 9 | 224 | 0 | 0 | 0 | 17 | 268 |
-| definition_defect | 3 | 0 | 33 | 1 | 0 | 0 | 0 | 248 | 37 |
-| gap | 4 | 30 | 9 | 224 | 0 | 0 | 0 | 18 | 267 |
-| temporal_scope | 4 | 30 | 9 | 230 | 0 | 0 | 0 | 12 | 273 |
-| joint_compliance | 4 | 30 | 154 | 81 | 0 | 4 | 12 | 0 | 269 |
+| semantic | 3 | 30 | 99 | 61 | 0 | 0 | 0 | 92 | 193 |
+| finite_case | 4 | 30 | 135 | 109 | 0 | 0 | 6 | 1 | 278 |
+| threshold_grid | 4 | 30 | 154 | 77 | 0 | 4 | 15 | 1 | 265 |
+| dead_rule | 5 | 30 | 6 | 223 | 0 | 0 | 0 | 21 | 264 |
+| impossible_duty | 5 | 30 | 6 | 224 | 0 | 0 | 0 | 20 | 265 |
+| definition_defect | 3 | 0 | 30 | 1 | 0 | 0 | 0 | 251 | 34 |
+| gap | 4 | 30 | 6 | 227 | 0 | 0 | 0 | 18 | 267 |
+| temporal_scope | 4 | 30 | 6 | 233 | 0 | 0 | 0 | 12 | 273 |
+| joint_compliance | 4 | 30 | 151 | 81 | 0 | 4 | 15 | 0 | 266 |
 | amendment_regression | 2 | 0 | 33 | 0 | 0 | 102 | 122 | 26 | 35 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 103 | 227 | 0 | 12 | 26 | 82 | 340 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 94 | 132 | 0 | 14 | 35 | 80 | 251 |
+| health | 17 | 8 | 67 | 141 | 0 | 14 | 41 | 92 | 233 |
 | internal-affairs | 0 | 0 | 9 | 21 | 0 | 3 | 4 | 3 | 30 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 9 | 24 | 64 | 87 | 0 | 7 | 17 | 42 | 184 |
@@ -53,7 +53,7 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | fbih | 17 | 112 | 83 | 262 | 0 | 23 | 24 | 79 | 474 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 9 | 48 | 151 | 283 | 0 | 25 | 31 | 93 | 491 |
+| state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
 
 ## Acts with recorded analysis
 
@@ -266,6 +266,7 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 | `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | partial | searched |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-finansiranju-istrazivanja-razvoja-i-unapredjenja-sistema-javnih-nabavki-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -275,9 +276,11 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-postupku-dodjele-ugovora-o-uslugama-iz-aneksa-ii-zakona-o-javnim-nabavkama` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-postupaka-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -344,6 +347,7 @@ Acts: 285 (255 with extracted norms). Techniques: 10. Pairs: 2850.
 - `documentation/screening/mh-619.json (MH-619)`
 - `documentation/screening/mh-644.json (MH-644)`
 - `documentation/screening/mh-647.json (MH-647)`
+- `documentation/screening/mh-670.json (MH-670)`
 - `documentation/screening/mh-675.json (MH-675)`
 
-Findings named by `searched` entries (new or related): 217.
+Findings named by `searched` entries (new or related): 222.

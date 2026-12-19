@@ -4544,6 +4544,839 @@
       "known": []
     },
     {
+      "id": "pnp-ms-prijava",
+      "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: whether an adverse event with a medical device must be reported to the Agency, by who knows of it and what kind of event it is",
+      "module": "BihLaw.Discovery.PnpMsPrijava",
+      "rules": 6,
+      "features": [
+        {
+          "field": "kriteriji",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 st. 2"
+        },
+        {
+          "field": "promet",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 33 st. 1"
+        },
+        {
+          "field": "cl10",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 10 st. 1"
+        },
+        {
+          "field": "pogresno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 1"
+        },
+        {
+          "field": "ozbiljno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 1"
+        },
+        {
+          "field": "neuobicajena",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13"
+        }
+      ],
+      "assignments": 64,
+      "exceptions": [
+        {
+          "rule": "čl. 5 st. 2",
+          "exception": "čl. 10 st. 1",
+          "when": {
+            "cl10": true
+          },
+          "reading": "čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1"
+        },
+        {
+          "rule": "čl. 5 st. 2",
+          "exception": "čl. 13",
+          "when": {
+            "neuobicajena": true
+          },
+          "reading": "čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 15 st. 1",
+          "status": "unsupported",
+          "why": "time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other"
+        },
+        {
+          "article": "čl. 12 st. 2",
+          "status": "unsupported",
+          "why": "a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case"
+        },
+        {
+          "article": "čl. 11 st. 2",
+          "status": "unsupported",
+          "why": "a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1",
+                "čl. 13"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0591",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 12 st. 1"
+              ],
+              "witness": {
+                "assignment": 14,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 6,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 13",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 3",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 20,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 24,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 st. 2",
+                "čl. 12 st. 3"
+              ],
+              "witness": {
+                "assignment": 36,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1",
+                "čl. 13"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0591",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 12 st. 1"
+              ],
+              "witness": {
+                "assignment": 14,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 6,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": true,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 13",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 3",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 20,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 st. 1",
+                "čl. 33 st. 1"
+              ],
+              "witness": {
+                "assignment": 24,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "kriteriji": false,
+                  "promet": true,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 st. 2",
+                "čl. 13"
+              ],
+              "witness": {
+                "assignment": 33,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 st. 2",
+                "čl. 12 st. 3"
+              ],
+              "witness": {
+                "assignment": 36,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": true,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 st. 2",
+                "čl. 10 st. 1"
+              ],
+              "witness": {
+                "assignment": 40,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "kriteriji": true,
+                  "promet": false,
+                  "cl10": false,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "kriteriji": false,
+                  "promet": false,
+                  "cl10": true,
+                  "pogresno": false,
+                  "ozbiljno": false,
+                  "neuobicajena": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 5 st. 2",
+            "čl. 13"
+          ],
+          "witness": {
+            "assignment": 33,
+            "features": {
+              "kriteriji": true,
+              "promet": false,
+              "cl10": false,
+              "pogresno": false,
+              "ozbiljno": false,
+              "neuobicajena": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 5 st. 2",
+            "čl. 10 st. 1"
+          ],
+          "witness": {
+            "assignment": 40,
+            "features": {
+              "kriteriji": true,
+              "promet": false,
+              "cl10": true,
+              "pogresno": false,
+              "ozbiljno": false,
+              "neuobicajena": false
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "pppnip-24",
       "title": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1: which organisational unit decides a request for deferred payment, by the principal debt",
       "module": "BihLaw.Discovery.Pppnip24",
@@ -4597,6 +5430,284 @@
           ],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ppvms-uvoz",
+      "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: who approves the import of a medical device, by its entry in the register and the purpose of the import",
+      "module": "BihLaw.Discovery.PpvmsUvoz",
+      "rules": 5,
+      "features": [
+        {
+          "field": "registrovano",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13 st. 1"
+        },
+        {
+          "field": "bolnica",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 1 tač. a"
+        },
+        {
+          "field": "pojedinacno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 1 tač. b"
+        },
+        {
+          "field": "naucno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 1 tač. c"
+        },
+        {
+          "field": "humanitarno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 2"
+        },
+        {
+          "field": "klinicko",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 14 st. 2"
+        }
+      ],
+      "assignments": 64,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 13 st. 7",
+          "status": "unsupported",
+          "why": "the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670"
+        },
+        {
+          "article": "čl. 14 st. 1 tač. c",
+          "status": "unsupported",
+          "why": "'većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 14 st. 1 tač. c",
+                "čl. 14 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": true,
+                  "humanitarno": true,
+                  "klinicko": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": true,
+                  "humanitarno": false,
+                  "klinicko": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 14 st. 1 tač. b",
+                "čl. 14 st. 2"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": true,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": true,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 14 st. 1 tač. a",
+                "čl. 14 st. 2"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": true,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": true,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 13 st. 1",
+                "čl. 14 st. 2"
+              ],
+              "witness": {
+                "assignment": 33,
+                "features": {
+                  "registrovano": true,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "registrovano": true,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "registrovano": false,
+                  "bolnica": false,
+                  "pojedinacno": false,
+                  "naucno": false,
+                  "humanitarno": false,
+                  "klinicko": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],
