@@ -190,6 +190,126 @@
       ]
     },
     {
+      "id": "fbih-zrr-57",
+      "title": "FBiH Zakon o računovodstvu i reviziji čl. 57 st. 2 and st. 7: mandatory audit of medium and large legal persons, and the micro and small legal persons' own decision on an audit, by the classes of čl. 5 a legal person falls in",
+      "module": "BihLaw.Discovery.FbihZrr57",
+      "rules": 2,
+      "features": [
+        {
+          "field": "mikro",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 st. 3"
+        },
+        {
+          "field": "malo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 st. 4"
+        },
+        {
+          "field": "srednje",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 st. 6"
+        },
+        {
+          "field": "veliko",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 st. 7"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 57 st. 3",
+          "status": "unsupported",
+          "why": "public-interest entities (čl. 2 tač. d) are a feature of their own, not a class of čl. 5; a micro or small public-interest entity is audited by st. 3, the special rule ('Ukoliko nisu obuhvaćeni stavom (2)') that takes it out of st. 7; read by hand"
+        },
+        {
+          "article": "čl. 57 st. 4",
+          "status": "unsupported",
+          "why": "public institutions not in the annual plan of the Audit Office: a feature outside čl. 5; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 57 st. 2",
+                "čl. 57 st. 7"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "mikro": false,
+                  "malo": true,
+                  "srednje": false,
+                  "veliko": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "mikro": false,
+                  "malo": false,
+                  "srednje": false,
+                  "veliko": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "mikro": false,
+                  "malo": true,
+                  "srednje": false,
+                  "veliko": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0572",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fpio-140",
       "title": "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 140 st. 2–3: the increase of the statutory pension of earlier beneficiaries, by the date on which they acquired the right",
       "module": "BihLaw.Discovery.Fpio140",

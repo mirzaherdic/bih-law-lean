@@ -1,0 +1,199 @@
+{
+ "issue": "MH-618",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine (15/21) within the act and against the Zakon o porezu na dobit (15/16, 15/20) and the Pravilnik o primjeni Zakona o porezu na dobit (88/16 … 39/26) that refer to it",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "6e192be01566c8c1d6117135be9f5e68e7e5af5feb5522dc0269a1f4b0d0b024",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit",
+   "fingerprint": "652e12fc5ff4f60e71e7751458994c0b82dc9b13807c2df6742b23d84b70f0fa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Only čl. 16, 38, 101, 120 and 121, the articles that refer to the accounting regulations or fix the return deadline, were read here against the accounting law (semantic entry, acts limited); MH-541 read the whole rulebook."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the whole act, čl. 1–140: subject and scope (čl. 1, 3), definitions (čl. 2), classification (čl. 5, 6) and the transitional and final articles (čl. 133–140) read first; then every article pairwise for norms with the same addressee and action and compatible conditions",
+     "every lead MH-615 noted while extracting (MH-618 issue body): čl. 44 st. 1 / st. 7; čl. 58 st. 5 tač. a–c; čl. 5 st. 5–7; čl. 62 st. 1 tač. c / čl. 58 st. 4; čl. 116 / čl. 119; the misprinted references"
+    ],
+    "findings": [
+     "BIH-0572"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zrr-57.json"
+    ],
+    "note": "One candidate within the act: čl. 5 st. 6 puts in the medium class every legal person that exceeds one large-class limit without taking it out of the micro and small classes, so čl. 57 st. 2 (mandatory audit) and st. 7 (micro and small persons decide on an audit) collide for an asset-heavy company with low revenue and few employees (BIH-0572; confirmed by the finite-case search, see finite_case). The MH-615 leads, reread against the articles: (1) čl. 44 st. 1 (statements to FIA by the last day of February) against st. 7 (120 days, no recipient): st. 7 is the rule for the legal persons 'koje sastavlja finansijske izvještaje, u skladu sa članom 36' (status change, liquidation, bankruptcy, and the business year different from the calendar year of čl. 36 st. 3: 'za ostale poslovne godine'); even where both reach one person they are two upper limits on one delivery, both met by delivering by the end of February, so no duty conflict and no permission (st. 7 says 'dužno je … dostaviti u roku'); dropped. The reading matters for the profit tax return deadline, below. (2) čl. 58 st. 5: the count 20 of larger clients falls in no item where the firm also audits 20 or more smaller persons: BIH-0573 (gap, see gap). (3) čl. 5 st. 7 tač. a–c without 'do' or 'preko': st. 7 classes in the large class those that 'prelaze granične vrijednosti' of its items, so the bare figures are limits to exceed; st. 5 (medium) takes 'do' the same figures; the two are complementary at the boundary (20.000.000,00 KM exactly is medium), no gap and no overlap between st. 5 and st. 7; the overlap that exists is st. 6 against st. 3 and 4 (BIH-0572). (4) čl. 62 st. 1 tač. c ('da nije pravosnažno osuđivan … ili protiv kojeg se ne vodi krivični postupak'): read literally the 'ili' lets a convicted person without pending proceedings meet the condition; čl. 58 st. 4 (founders, owners and management of an audit firm) has another addressee, so no pair; within the licence regime čl. 120 st. 1 tač. b makes the minister withdraw the licence of a person punished for a criminal offence or under criminal proceedings, so issuing and withdrawing follow each other and no situation needs conduct both forbid; a drafting slip ('i' meant), not a dead rule (the condition can hold) nor a kind of the method; dropped. (5) Conditional withdrawal of a licence, 6 months to 3 years for an audit firm on the Public Oversight Board's proposal (čl. 116 st. 1) and 6 months to 2 years for a licensed auditor set by the Ministry (čl. 119 st. 1): different addressees and measures, no situation governed by both; a difference, not a conflict; dropped. (6) The misprinted references (čl. 8 st. 4, 41 st. 5, 78 st. 2–3, 101 st. 2, 125 st. 5 tač. f and st. 6, 131 tač. a, 134) are mechanical (lint run: 0 new entries; see dead_rule for whether one empties a rule). Other pairs read and not recorded: čl. 4 (all legal persons apply MRS and MSFI) against čl. 26 st. 1 (micro, small and medium may apply MSFI za MSP): the narrower permission, same act, settles it; čl. 25 (large, parents, public-interest entities apply MSFI 'nezavisno od veličine') against čl. 26 st. 1: the express clause settles it; čl. 41 st. 5, 6 and 8 (exemptions from consolidation): two exemptions with their own limits, no duty against a permission; čl. 70 (non-audit services allowed 'osim ako posebnim propisom nije drugačije uređeno') against čl. 71 and 74: čl. 70 yields expressly, and čl. 74 bars the audit, not the service; čl. 71 st. 3 (a public-interest entity's auditor may provide tax services of st. 1 tač. a podtač. 1 and 4–6 with no or insignificant effect on the statements) against čl. 74 st. 1 tač. c podtač. 9 (no audit after services that 'mogle … utjecati na mjerenje pozicija'): an open term, and čl. 71 st. 3 is the narrower rule for public-interest entities, settled by speciality on the act's reading; čl. 115 tač. b (licence withdrawn when čl. 58 is no longer met) against tač. c (withdrawn when the number of auditors is not restored within three months): tač. c is the special rule for the number of auditors; čl. 44 st. 2 and 6 against čl. 42 st. 3 and 46 st. 1 (business report due 30 June, audit report up to 30 September, the three to be published together): delivering the business report by 30 June and again with the audit report meets both; čl. 49 st. 7 and čl. 66 st. 2 repeat one rule (five years); čl. 32 st. 3 and 8, see impossible_duty. Yes/no and category pairs read by hand, not by a schedule (so not a finite_case search): čl. 5 st. 8, 25 and 26 (financial organisations, public-interest entities, parents, and the standards they apply), čl. 32 st. 2, 4 and 8, čl. 41 st. 5–8, čl. 44 st. 1, 3 and 5–8 with čl. 57 st. 6, and čl. 79 st. 1–7 (public-interest entity or not; another auditor): each pair is settled by an express clause ('nezavisno od veličine', 'neovisno od kriterija', 'ne primjenjuju', 'Izuzetno') or has compatible outcomes."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "Zakon o porezu na dobit čl. 8, 17 st. 1–3, 47 st. 1, 49 st. 1, 50, 57 st. 1 against the accounting law (čl. 2 tač. s, 4, 23, 25, 26, 36, 44)",
+     "Pravilnik o primjeni Zakona o porezu na dobit čl. 16 st. 1–3, 38 st. 1 and 5, 101 st. 1, 120, 121 against the accounting law and the profit tax law"
+    ],
+    "findings": [
+     "BIH-0571"
+    ],
+    "related": [
+     "BIH-0471"
+    ],
+    "note": "The two tax acts that refer to the accounting law (issue body: Zakon o porezu na dobit čl. 17 st. 1 'u skladu sa računovodstvenim propisima'; Pravilnik čl. 38 'u skladu sa propisima o računovodstvu i reviziji Federacije'), read against it; the state Zakon o računovodstvu i reviziji BiH is not in corpus/ and was not compared. One candidate: the law's return deadline is 30 days after the end of the period for the annual financial statements (law čl. 49 st. 1), which the accounting law ends on the last day of February (čl. 44 st. 1), so the law's 30 days end on 30 March; the rulebook allows 31 March (čl. 101 st. 1): BIH-0571 (law_vs_bylaw; MH-541 had left this pair open because the accounting law was not in corpus/). The rest: law čl. 17 st. 1 and rulebook čl. 38 st. 1 and 5 take the reconciled balance (IOS) the accounting law requires before the financial statements (čl. 23 st. 1–4); the rulebook's added IOS condition against the law is BIH-0471 (already recorded, not reopened); the accounting law adds nothing that collides with it (čl. 23 st. 3 gives the debtor eight days to reply; a debtor who does not reply leaves the creditor without the deduction, a condition of a benefit, not a duty). Law čl. 8 and 57 and rulebook čl. 120 and 121 take the books and statements kept under the accounting regulations: consistent. Rulebook čl. 16 st. 2 and 3 form the business result 'saglasno … MRS/MSFI' and make items shown 'suprotno MRS/MSFI' non-deductible, while the accounting law lets micro, small and medium persons apply MSFI za MSP (čl. 26 st. 1, listed apart from MSFI in čl. 2 tač. s) and law čl. 8 recognises the amounts in the books 'u skladu sa računovodstvenim propisima': whether an amount booked under MSFI za MSP is one 'suprotno MRS/MSFI' turns on what the standards themselves say, and neither MSFI nor MSFI za MSP is in corpus/, so no witness can be read; not recorded (honesty rule), a lead for a session that has the standards. The Zakon o porezu na dobit is not a record act: it has no norms.jsonl yet (its extraction is outside this issue); its čl. 8, 17, 47, 49, 50 and 57 were read in corpus/ as the provisions these pairs need."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 57 st. 2 and st. 7 by the classes of čl. 5 st. 3, 4, 5–6 and 7 (schedule fbih-zrr-57, 16 feature assignments)"
+    ],
+    "findings": [
+     "BIH-0572"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zrr-57.json",
+     "BihLaw/Discovery/FbihZrr57.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zrr-57"
+    ],
+    "note": "Fresh Lean search over every assignment of the four class features. Raw collisions of čl. 57 st. 2 (mandatory audit) and st. 7 (decision on an audit) wherever a micro or small feature and a medium or large feature are both true; verdict genuine (one act, crossing conditions). Reread against čl. 5: micro or small together with large cannot happen (a large person exceeds two large limits, so two small and two micro limits; financial organisations are large 'neovisno od kriterija', st. 8), so the reported first hit (small and large) is dropped; micro or small together with medium happens through st. 6, which adds to the medium class every person over one large limit: BIH-0572. No gap search (no_domain_why in the schedule)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 5 st. 3–7 and čl. 6 st. 2–4 (classes by 'najmanje dva od' three criteria: assets and revenue in KM, average employees written 'do devet', 'do 49', 'do 249', '249')",
+     "čl. 41 st. 5 ('polovinu kriterija za malo pravno lice')",
+     "čl. 58 st. 5 tač. a–c (minimum licensed auditors by the count of audited legal persons and their revenue up to or above 10.000.000,00 KM) and st. 7–8 (minimum insurance sums 50.000,00 and 500.000,00 KM)",
+     "čl. 72 st. 3 (non-audit fees up to 70% of the average audit fees)",
+     "čl. 79 st. 1–7 (seven consecutive years, 'još tri godine nakon isteka roka', four and one years' break)"
+    ],
+    "note": "Material the grid does not take: a two-of-three vote over three measures, one of them a count written with no unit word after the number (čl. 5, 6), would need a category for the count and dozens of alternatives per rule; a limit computed as half of another article's limits (čl. 41 st. 5); counts of 'pravnih lica' and 'subjekata' are not counted units of run.py, and minimum staff and minimum insurance sums are floors, which a bound outcome does not take (čl. 58); a share of a measure averaged over three years against a sum of fees (čl. 72 st. 3, one rule, nothing to compare); a ceiling computed as 7 + 3 years and break periods counted on another measure (čl. 79). Read by hand instead: čl. 5 gives BIH-0572 (st. 6 against st. 3 and 4) and no gap (st. 4, 5 and 7 cover every combination of the criteria); čl. 6 classes groups consistently (small; not small and not over two medium limits; over two medium limits); čl. 58 st. 5 gives the gap BIH-0573 (the count 20 in no item; recorded under gap) and st. 7–8 two floors met by the higher; čl. 79 st. 2 and 5 are express exceptions with their own condition (another auditor), and st. 7 binds the auditor to the same seven years. Not searched by a tool, so nothing beyond these readings is claimed."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "Apart from the provisions above, no two rules of the act sort cases on one measure against constant thresholds: retention periods (čl. 49) and procedural periods (čl. 12 st. 8, 15 st. 3, 22 st. 5, 23 st. 3, 33 st. 2, 34 st. 2, 44, 45 st. 3, 58 st. 10, 59 st. 4, 63, 78, 82, 83, 87 st. 4, 95 st. 4, 99 st. 8, 103, 108 st. 1, 109, 110 st. 1, 113, 114 st. 2, 115 tač. c, 116, 119, 133–137) are outcomes, not conditions; the experience and break periods of čl. 62 st. 1 tač. a, čl. 80, čl. 98 st. 4 and 6 and čl. 106 st. 1 and 3 are each the single condition of one rule, on different measures (managerial, audit or revision experience; years since leaving); čl. 32 st. 7 (20 statements of persons above 8.000.000,00 KM) and čl. 114 st. 1 tač. c (more than four breaches in two years) are single rules; the fines of čl. 127–132 are ranges with a floor."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every condition joined by 'i' / 'ili' or by a relative clause, čl. 1–140",
+     "the misprinted or loose references: čl. 8 st. 4, 41 st. 5, 50 st. 3, 78 st. 2–3, 101 st. 2, 125 st. 5 tač. f and st. 6, 131 tač. a, 134, 136 st. 1"
+    ],
+    "note": "Read for conditions that can never hold together. None: čl. 62 st. 1 tač. c joins its two bars with 'ili', which widens the condition (it can hold), see semantic; čl. 32 st. 2 tač. a ('registrovano isključivo za pružanje knjigovodstvenih i računovodstvenih usluga') can hold, although the firms of čl. 34 st. 2 registered also for tax advice do not meet it (a narrower permission, not a dead rule); čl. 26 st. 2, 41 st. 7, 44 st. 8, 47, 57 st. 3 and 121 st. 4 have satisfiable conditions. The misprinted references do not empty a rule: čl. 41 st. 5 ('Izuzetno od stava (1)') names its subject in words (the parent 'nije obavezno da sastavlja, dostavlja i objelodanjuje'), čl. 78 st. 2–3 ('člana 58. st. (4) i (5)') still find their number in st. 5, čl. 8 st. 4 ('Lice iz stava (2)') reads the responsible person of st. 3 or the legal person of st. 2 with the same duty, čl. 131 tač. a ('člana 67. stav (1) ovog člana') names the duty in words; the others name an existing provision. Mechanical, not findings."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "time limits: čl. 12 st. 8, 15 st. 3, 18 st. 4, 21 st. 1–2 and 7, 22 st. 3 and 5, 23 st. 1–4, 33 st. 2, 34 st. 2, 41 st. 2–3, 44 st. 1–8, 45 st. 3, 57 st. 6, 58 st. 10, 63 st. 1–4, 78, 81 st. 1, 82, 83, 87 st. 4, 99 st. 8, 103, 108, 110, 113, 114 st. 2, 115 tač. c, 133–137",
+     "documents and staff required: čl. 29 st. 2, 32 st. 3, 5 and 8, 44 st. 4, 59 st. 2–3, 61 st. 7, 62 st. 1, 84 st. 2, 86 st. 2, 98 st. 4–6, 106 st. 1"
+    ],
+    "note": "Read for a duty some situation in its scope cannot meet. None recorded. The inventory 'sa stanjem na dan' the year ends and done 'najkasnije do kraja tekuće poslovne godine' (čl. 21 st. 1–2) is met by an inventory before 31 December brought forward to it (čl. 22 st. 3). The audit firm chosen by 30 September (čl. 63 st. 1) by a person who learns only later that it is audited has its own 60 days (same paragraph). The business report due 30 June (čl. 44 st. 2) and published together with an audit report due later (čl. 42 st. 3, 44 st. 6, 46 st. 1) can be delivered twice. Considered and not recorded: čl. 32 st. 3 read literally ('Lica koja sačinjavaju finansijske izvještaje obavezno su kvalificirana lica koja su zaposlena u pravnom licu iz stava (2) tačka a) …, odnosno … kod poduzetnika iz stava (2) tačka b)') would bar a legal person's own staff from preparing its statements, and with st. 8 ('Stav (2) ovog člana ne primjenjuju banke …') a bank could then meet it by no conduct; but the impossibility rests on two contested readings at once (st. 3 governing in-house preparers, which čl. 38, 44 st. 4 and 121 st. 4 contradict by assuming licensed in-house accountants who sign the statements; and st. 8 as a ban on outsourcing rather than a release from st. 2's conditions), so the act's own reading (st. 3 governs the outsourced case of st. 2) leaves no impossible duty. Čl. 61 st. 7 and 121 st. 6 take the hours of continuing education from the state Zakon o računovodstvu i reviziji BiH, which is not in corpus/; that the hours can be met was not checked. Čl. 86 st. 2 requires a licensed internal auditor ('ovlaštenog internog revizora, sa važećom licencom'), a title the act names (čl. 121 st. 7 tač. b) but licenses nowhere; whether another act licenses internal auditors was not checked (not in corpus/), so it is not recorded."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 2 tač. a–t, čl. 5 st. 3–8, čl. 6 st. 2–4, čl. 10 st. 1–2, čl. 13 st. 4, čl. 27 st. 1, čl. 32 st. 5, čl. 40 st. 1, čl. 57 st. 5, čl. 61 st. 1, čl. 121 st. 1 and 7"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "22 definitions, 2 circles, no pair of one term in one scope found by the tool. Circles: 'Knjigovodstvena isprava' (čl. 10 st. 1) mentions the control of the document in its own words, and 'Finansijski izvještaji' (čl. 57 st. 5, 'u smislu ovog člana') extends the term to shorter periods: harmless. Read by hand: 'Ovlašteni revizor' is defined twice in the act's scope, čl. 2 tač. m (a person holding a certificate of the professional body) and čl. 61 st. 1 (a person who acquired the certificate 'za zvanje ovlaštenog revizora'); čl. 2 tač. k, l and m give three titles the same words. Read with čl. 2 tač. j ('Certifikat … kojim se dokazuje da je lice … steklo odgovarajuće stručno zvanje'), the certificate of each item is the one for its title, which čl. 61 st. 1 and čl. 121 st. 1–2 confirm, so the definitions are satisfiable together and pick one meaning (the reading the act suggests). The classes of čl. 5 (micro, small, medium, large) each have satisfiable definitions; their overlap through st. 6 is recorded as the conflict of its consequences (BIH-0572), not as a definition defect; 'velika pravna lica' of st. 7 and st. 8 are joined by st. 8's express 'neovisno od kriterija'. čl. 6 st. 1 (groups measured on the last day of the preceding business year) and st. 2–3 ('na dan sačinjavanja finansijskih izvještaja matičnog društva') name the day of the parent's statements for that preceding year, as čl. 5 st. 9 does for single persons: one date. No defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "domain čl. 58 st. 5 (the minimum licensed auditors of every audit firm), with čl. 59 st. 2, 60, 78, 87, 115, 134",
+     "domain čl. 5 st. 1 (every legal person classed micro, small, medium or large) and čl. 6 st. 1 (groups)",
+     "čl. 44 (which statements go where and when), čl. 57 (which statements are audited), čl. 21 and 23 (inventory and reconciliation)"
+    ],
+    "findings": [
+     "BIH-0573"
+    ],
+    "note": "Read for a case of an express domain no norm gives an outcome for. One: čl. 58 st. 5 gives no minimum staff to a firm that audits exactly 20 public-interest entities or legal persons with revenue above 10.000.000,00 KM and 20 or more smaller legal persons (BIH-0573). The classes of čl. 5 and 6 leave no legal person or group without a class (they overlap, BIH-0572). Every legal person's statements have a recipient and a deadline (čl. 44 st. 1, 3, 5–8; st. 7 for the persons of čl. 36) and an audit outcome (čl. 57 st. 2–4, 7). Inventory and reconciliation are left to the internal general act and the decision on the inventory (čl. 22 st. 1), an outcome by delegation, not a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit"
+    ],
+    "provisions": [
+     "accounting law čl. 133–140 (micro classes applied one year after entry into force, alignment periods, old bylaws applied until new ones, repeal of 83/09, entry into force on the eighth day after 24. 2. 2021)",
+     "BIH-0571: law čl. 49 st. 1 (15/16 as amended by 15/20) and rulebook čl. 101 st. 1 (88/16, unchanged in the consolidation to 39/26) against accounting law čl. 44 st. 1 (15/21)"
+    ],
+    "note": "Read for norms that may not govern at the same time. The accounting law is one version (no amending act found, MH-611); its transitional clauses (čl. 133 st. 2: micro persons counted as small until the micro class applies) do not touch BIH-0572 or BIH-0573, whose witnesses are in 2026, after the one year of čl. 133 st. 1. BIH-0571 sets three provisions in force together from 2021 (the accounting law from its entry into force; the tax law and rulebook earlier and still in force): its witness return is for 2027, filed in 2028. The repealed Zakon o računovodstvu i reviziji 83/09 is not in corpus/, so what deadline the rulebook's 31 March matched under it was not read. No meta.json of the three acts carries a validity block, so no generated validity module was used."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole: the composition articles (čl. 56 st. 1–2, Accounting Council of nine members from listed groups with no quota per group; čl. 84 st. 2, at least one audit committee member a certified auditor; čl. 98 st. 1 and 4–6, Public Oversight Board of a chair and four members, at least one a certified auditor with five years of audits, none professionally engaged in audits; čl. 106 st. 1 and 3, supervision commission) have one rule each with floors of one member and no shares or quotas to sum. Read: čl. 98 st. 6 and st. 5 are met together by a certified auditor who no longer conducts audits (st. 4 tač. b and c allow such a person), and čl. 84 st. 2 and čl. 80 bind different persons."
+   }
+  ]
+ }
+}

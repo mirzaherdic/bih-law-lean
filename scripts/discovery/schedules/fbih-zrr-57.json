@@ -1,0 +1,122 @@
+{
+  "act_dir": "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 15/21",
+  "version": "15/21 as published (no amending act found, MH-611)",
+  "id": "fbih-zrr-57",
+  "module": "FbihZrr57",
+  "title": "FBiH Zakon o računovodstvu i reviziji čl. 57 st. 2 and st. 7: mandatory audit of medium and large legal persons, and the micro and small legal persons' own decision on an audit, by the classes of čl. 5 a legal person falls in",
+  "situation": {
+    "name": "LegalPerson",
+    "doc": "A legal person under the act (čl. 3) for one business year, by four yes/no features: whether it falls in the micro (čl. 5 st. 3), small (st. 4), medium (st. 5 and 6) and large (st. 7) class. The features are independent here; which combinations čl. 5 admits is read by hand (readings)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "mikro",
+      "kind": "bool",
+      "name": "pravno lice razvrstano u mikro pravna lica (čl. 5 st. 3)",
+      "evidence": {
+        "article": "čl. 5 st. 3",
+        "quote": "U mikro pravna lica razvrstavaju se ona pravna lica koja na dan sačinjavanja finansijskih izvještaja ne prelaze granične vrijednosti najmanje dva od sljedećih kriterija"
+      }
+    },
+    {
+      "field": "malo",
+      "kind": "bool",
+      "name": "pravno lice razvrstano u mala pravna lica (čl. 5 st. 4)",
+      "evidence": {
+        "article": "čl. 5 st. 4",
+        "quote": "U mala pravna lica razvrstavaju se ona pravna lica koja na dan sačinjavanja finansijskih izvještaja ne prelaze granične vrijednosti najmanje dva od sljedećih kriterija"
+      }
+    },
+    {
+      "field": "srednje",
+      "kind": "bool",
+      "name": "pravno lice razvrstano u srednja pravna lica (čl. 5 st. 5, i st. 6)",
+      "evidence": {
+        "article": "čl. 5 st. 6",
+        "quote": "U srednja pravna lica razvrstavaju se i ona koja prelaze graničnu vrijednost jednog od kriterija iz stava (7) ovog člana."
+      }
+    },
+    {
+      "field": "veliko",
+      "kind": "bool",
+      "name": "pravno lice razvrstano u velika pravna lica (čl. 5 st. 7)",
+      "evidence": {
+        "article": "čl. 5 st. 7",
+        "quote": "U velika pravna lica razvrstavaju se ona pravna lica koja na dan sastavljanja finansijskih izvještaja prelaze granične vrijednosti najmanje dva od sljedećih kriterija"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "AuditOutcome",
+    "doc": "what čl. 57 says of the audit of the legal person's financial statements: they are subject to mandatory audit, or the legal person may decide whether they are audited",
+    "values": [
+      {
+        "ctor": "obavezna",
+        "label": "Obaveznoj reviziji podliježu"
+      },
+      {
+        "ctor": "poOdluci",
+        "label": "mogu odlučiti"
+      }
+    ]
+  },
+  "no_domain_why": "the act gives an audit outcome to every legal person through its class, and the classes cover every combination of the three criteria (čl. 5 st. 4, 5 and 7, read by hand, see the record); an assignment with no class true is not a situation of the act, so a gap search here would only list it",
+  "rules": [
+    {
+      "cite": "čl. 57 st. 2",
+      "norm": "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine#cl-57-2",
+      "given": [["srednje", true, "srednja pravna lica"]],
+      "when": [],
+      "out": "obavezna",
+      "evidence": "Obaveznoj reviziji podliježu finansijski izvještaji i konsolidovani finansijski izvještaji pravnih lica razvrstanih u velika i srednja pravna lica.",
+      "or": [
+        {
+          "given": [["veliko", true, "razvrstanih u velika"]],
+          "when": [],
+          "evidence": "Obaveznoj reviziji podliježu finansijski izvještaji i konsolidovani finansijski izvještaji pravnih lica razvrstanih u velika i srednja pravna lica."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 57 st. 7",
+      "norm": "fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine#cl-57-7",
+      "given": [["mikro", true, "u mikro"]],
+      "when": [],
+      "out": "poOdluci",
+      "evidence": "Pravna lica koja se razvrstavaju, u skladu sa članom 5. ovog zakona u mikro i mala, mogu odlučiti da se revizija njihovih finansijskih izvještaja vrši u skladu sa odredbama ovog zakona.",
+      "or": [
+        {
+          "given": [["malo", true, "mikro i mala"]],
+          "when": [],
+          "evidence": "Pravna lica koja se razvrstavaju, u skladu sa članom 5. ovog zakona u mikro i mala, mogu odlučiti da se revizija njihovih finansijskih izvještaja vrši u skladu sa odredbama ovog zakona."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The four classes are yes/no features, not one category, because the question is whether čl. 5 puts one legal person in two classes. Read by hand (record mh-618): st. 3 and st. 4 overlap (a micro person does not exceed the small limits either), which čl. 133 st. 2 resolves for micro persons ('smatraju se malim pravnim licima' only until st. 3 applies) and the narrower st. 3 settles; st. 6 adds to the medium class every person that exceeds one large-class limit, with no condition that it is not micro or small, so a person with average business assets above 20.000.000,00 KM, total revenue up to 700.000,00 KM and up to nine employees is micro (st. 3), small (st. 4) and medium (st. 6); a person in the large class (st. 7) exceeds two large limits and so two small and two micro limits, so it is neither micro nor small by st. 3 and 4 (a financial organisation of st. 8 is large 'neovisno od kriterija iz st. (3), (4), (5), (6) i (7)', an express priority).",
+    "The outcomes exclude each other for one legal person's financial statements (Outcomes.exact): st. 2 subjects them to mandatory audit; st. 7 leaves to the micro or small legal person the decision whether they are audited ('mogu odlučiti da se revizija … vrši'), a permission not to have them audited.",
+    "Each rule's two classes are alternatives ('velika i srednja', 'mikro i mala': each class on its own), written as `or`."
+  ],
+  "outside": [
+    {
+      "article": "čl. 57 st. 3",
+      "quote": "Ukoliko nisu obuhvaćeni stavom (2) ovog člana, obaveznoj reviziji podliježu i finansijski izvještaji subjekata od javnog interesa",
+      "status": "unsupported",
+      "why": "public-interest entities (čl. 2 tač. d) are a feature of their own, not a class of čl. 5; a micro or small public-interest entity is audited by st. 3, the special rule ('Ukoliko nisu obuhvaćeni stavom (2)') that takes it out of st. 7; read by hand"
+    },
+    {
+      "article": "čl. 57 st. 4",
+      "quote": "Obaveznoj reviziji podliježu i organizacije, javne institucije i javne ustanove koje nisu obuhvaćene godišnjim planom revizije Ureda za reviziju institucija FBiH.",
+      "status": "unsupported",
+      "why": "public institutions not in the annual plan of the Audit Office: a feature outside čl. 5; read by hand"
+    }
+  ],
+  "known": []
+}

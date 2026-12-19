@@ -116,6 +116,68 @@
       }
     },
     {
+      "schedule": "fbih-zrr-57",
+      "pair": [
+        "čl. 57 st. 2",
+        "čl. 57 st. 7"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "mikro": false,
+          "malo": true,
+          "srednje": false,
+          "veliko": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZrr57",
+        "theorem": "BihLaw.Discovery.FbihZrr57.genuine_c57_2_c57_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0572",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o računovodstvu i reviziji čl. 57 st. 2 and st. 7: čl. 57 st. 2 and čl. 57 st. 7 both apply at  (mikro = false, malo = true, srednje = false, veliko = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 15/21",
+            "article": "čl. 57 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+            "quote": "Obaveznoj reviziji podliježu finansijski izvještaji i konsolidovani finansijski izvještaji pravnih lica razvrstanih u velika i srednja pravna lica."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 15/21",
+            "article": "čl. 57 st. 7",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+            "quote": "Pravna lica koja se razvrstavaju, u skladu sa članom 5. ovog zakona u mikro i mala, mogu odlučiti da se revizija njihovih finansijskih izvještaja vrši u skladu sa odredbama ovog zakona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zrr-57: at  (mikro = false, malo = true, srednje = false, veliko = true) both čl. 57 st. 2 and čl. 57 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The four classes are yes/no features, not one category, because the question is whether čl. 5 puts one legal person in two classes. Read by hand (record mh-618): st. 3 and st. 4 overlap (a micro person does not exceed the small limits either), which čl. 133 st. 2 resolves for micro persons ('smatraju se malim pravnim licima' only until st. 3 applies) and the narrower st. 3 settles; st. 6 adds to the medium class every person that exceeds one large-class limit, with no condition that it is not micro or small, so a person with average business assets above 20.000.000,00 KM, total revenue up to 700.000,00 KM and up to nine employees is micro (st. 3), small (st. 4) and medium (st. 6); a person in the large class (st. 7) exceeds two large limits and so two small and two micro limits, so it is neither micro nor small by st. 3 and 4 (a financial organisation of st. 8 is large 'neovisno od kriterija iz st. (3), (4), (5), (6) i (7)', an express priority). The outcomes exclude each other for one legal person's financial statements (Outcomes.exact): st. 2 subjects them to mandatory audit; st. 7 leaves to the micro or small legal person the decision whether they are audited ('mogu odlučiti da se revizija … vrši'), a permission not to have them audited. Each rule's two classes are alternatives ('velika i srednja', 'mikro i mala': each class on its own), written as `or`. Not modelled: čl. 57 st. 3 (public-interest entities (čl. 2 tač. d) are a feature of their own, not a class of čl. 5; a micro or small public-interest entity is audited by st. 3, the special rule ('Ukoliko nisu obuhvaćeni stavom (2)') that takes it out of st. 7; read by hand); čl. 57 st. 4 (public institutions not in the annual plan of the Audit Office: a feature outside čl. 5; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fpio-140",
       "pair": [
         "čl. 140 st. 2",
