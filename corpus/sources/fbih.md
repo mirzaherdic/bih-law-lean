@@ -1,0 +1,368 @@
+# Sources: Federation of BiH
+
+Records of the sources of particular acts of the Federation of BiH (`fbih`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+
+## Administrative procedure bylaws (MH-58)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| FBiH ZUP čl. 17a st. 4 (61/22) | Pravilnik o jedinstvenom upravnom mjestu (Federal Ministry of Justice) | Službene novine FBiH 23/24 (27. 3. 2024) | **Not freely available**: act texts and issue PDFs of Službene novine FBiH need a subscription; not on fmp.gov.ba (WordPress media and search, 2026-12-14), the old fmp.gov.ba in the Wayback Machine, or fbihvlada.gov.ba (Government acts only) |
+| FBiH ZUP čl. 295 st. 1 | Reporting instruction for federal bodies (federal minister of justice); for cantonal and municipal bodies, the head of each cantonal general-administration body | 6/10: 'Uputstvo o načinu iskazivanja podataka u godišnjim izvještajima o rješavanju upravnih stvari u upravnom postupku kantonalnih općinskih organa uprave', listed under 'Potpredsjednik Federacije BiH'; no federal one found 2008–2026 | **Not freely available** (subscription); the cantonal instructions belong to the cantonal sweeps |
+| FBiH ZUP čl. 295 st. 2–3 | Forms (obrasci) for federal bodies (federal minister) and cantonal bodies (cantonal heads), "po potrebi" | None from the Federal Ministry of Justice in the act lists 2008–2026 | Not found; may predate 2008 |
+
+## Labour bylaws (MH-68, MH-257)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| FBiH Zakon o radu čl. 20a st. 3 | Uredba o postupku prijema u radni odnos u javnom sektoru u FBiH (Government of FBiH) | Službene novine FBiH 13/19, 9/21, 53/21 | **Ingested** from the Federal Administration for Inspection Affairs' consolidation (fuzip.gov.ba PDF, text layer). Gazette pages need a subscription; the Ministry of Labour's copies (fmrsp.gov.ba) are scanned PDFs with no text layer (OCR out of scope) |
+| FBiH Zakon o radu čl. 42 st. 5 | Pravilnik on which activities count as industry for night work of minors (Federal Minister of Labour) | Not on the Ministry's list of labour bylaws, and no act of that title in the act lists of Službene novine FBiH that could be read, 2016–2026 (MH-257; no title about night work) | **Not found**. It may never have been adopted |
+| FBiH Zakon o radu čl. 43 st. 5 | Pravilnik o sadržaju i načinu vođenja evidencije o radnicima i drugim licima angažovanim na radu (Federal Minister of Labour) | Službene novine FBiH 92/16 (18. 11. 2016); Ministry file `f032b7de-3ff0-47db-8a60-8059265a0727` | **Not ingestible**: re-downloaded 2026-12-14 from `api.fmrsp.gov.ba/files/…`; the PDF has no text layer (OCR out of scope). Gazette pages need a subscription. No amending act of this title in the act lists that could be read, 2016–2026 |
+| FBiH Zakon o radu čl. 78 st. 3 | Uredba o metodologiji izračuna i usklađivanja najniže plaće (Government of FBiH, on a proposal of the Federal Ministry of Finance) | Službene novine FBiH 106/21 (31. 12. 2021), in the act list of that issue. The Government's 2021 register of uredbe lists the title in both languages and attaches no document and no gazette number; the 106/21 line on that page is a different uredba (prekogranični uticaj na okoliš). The Government's yearly amount decisions cite this uredba as 106/21 | **Not freely available**. No text with a text layer on fbihvlada.gov.ba or fmrsp.gov.ba; gazette pages need a subscription. Commercial copies were not used. No amending uredba of this title in the act lists that could be read, 2016–2026. The yearly amount decisions (3/22, 2/23, 101/23, 104/24, 100/25) are left out (recurring administrative acts) |
+| FBiH Zakon o radu čl. 145 st. 2 | Pravilnik o postupku dostavljanja i vođenju evidencije kolektivnih ugovora (Federal Minister of Labour) | Službene novine FBiH 76/16 (28. 9. 2016); Ministry file `1496f596-b1d4-49a6-9121-ec9676692399` | **Not ingestible**: re-downloaded 2026-12-14; scanned PDF, no text layer. Gazette pages need a subscription. No amending act of this title in the act lists that could be read, 2016–2026 |
+
+## Tax laws (MH-73)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| FBiH | Zakon o porezu na dohodak (10/08, 9/10, 44/11, 7/13, 65/13) | Tax Administration of FBiH (pufbih.ba) unofficial consolidated text, from its API (below); Bosnian texts of all five acts on the Government's old register (fbihvlada.gov.ba/bosanski/zakoni/YYYY/) | **Ingested** (MH-288); compared with all five acts and corrected (MH-291); čl. 51b deleted by 44/11 čl. 3 |
+| FBiH | Zakon o porezu na dobit (15/16, 15/20) | pufbih.ba consolidated text (PDF on its media store ik.imagekit.io) | **Ingested** (MH-288); compared with the Bosnian texts of 15/16 and 15/20 on the Government's registers (old register 2016, `2h.html` is the Bosnian page; 2020 register, `/bosanski/zakoni/2020/Zakoni/2.htm`) and corrected in 13 places (MH-293); the Parliament's adopted text of 15/20 (`Usvojeni materijali_2020`) and Croatian adopted text of 15/16 (`usvojeni_p_14_18`) used to settle slips of the register page |
+| FBiH | Zakon o Poreznoj upravi Federacije Bosne i Hercegovine (33/02 … 44/22) | Government's old register (33/02, 28/04, 57/09, 40/10, 27/12, 7/13, Bosnian); Tax Administration's copies of 71/14, 91/15, 44/22 | **Ingested** (MH-288 from the pufbih.ba consolidation; rebuilt in MH-291 from 33/02 with the eight amending acts applied, as the consolidation rewords 33/02 and 40/10) |
+
+The **Tax Administration of FBiH** (Porezna uprava FBiH, https://pufbih.ba; MH-288) runs a JavaScript app whose HTML has no
+links; its script calls a JSON API on the same host. `https://pufbih.ba/api/regulations/public/all` lists the regulations
+it applies, one entry per law ("Z1 - Zakon o Poreznoj upravi Federacije BiH", "Z2 - Porez na dobit", "Z3 - Porez na
+dohodak", "Z4 - Doprinosi", "Z5 - Jedinstveni sistem registracije, kontrole i naplate doprinosa", "Z6 - Fiskalni sistemi",
+"Z7 - Igre na sreću", cantonal tax laws, …), each with `zakoni[].main` (its unofficial consolidated text, 'prečišćena
+neslužbena verzija'), `zakoni[].prociscena` (despite the name, the original law) and `zakoni[].dopune` (the amending acts),
+each with `name`, `sn` (gazette numbers) and `bosnianDocument` (a PDF under `https://www.pufbih.ba/v1/public/upload/zakoni/`
+or on its media store `https://ik.imagekit.io/9qcwbg8wl/`). The PDFs have text layers except some older amending acts
+(44/11 income tax: a scan); some are the Croatian (7/13 income tax) or Serbian (40/10 Tax Administration) edition. The
+consolidations are not reliable word for word: the income tax text misapplies a dozen words of the amending acts and of
+10/08, the profit tax text one word of 15/20, and the Tax Administration law's consolidation rewords 33/02, 40/10, 27/12 and
+71/14 in over a hundred places (MH-291: the income tax law corrected, the Tax Administration law rebuilt from 33/02; the
+Bosnian texts of all the FBiH acts are on the Government's old register, see 'Government of FBiH, laws register'). The
+endpoint `/api/regulations/{id}` and others (`/api/obrasci`, `/api/public/vodici-uputstva`) are in the same script.
+
+## Tax bylaws (MH-74)
+
+| Legal order | Bylaw (law it implements) | Source | Status |
+|---|---|---|---|
+| FBiH | Pravilnik o primjeni Zakona o porezu na dohodak, 48/21 … 62/26 (18 acts) | Tax Administration's copies of 48/21 and of each amending rulebook (pufbih.ba API, field `prociscena` = the original, `dopune` = amending acts; all with a text layer). The Federal Ministry of Finance (fmf.gov.ba, `Content/Read/propisi`, `…/zakoni`) posts no tax rulebook; the Government's register holds only laws | **Ingested**, rebuilt from 48/21 with the 17 amending rulebooks (MH-295); the Tax Administration's consolidation (4 Dec 2026) was wrong in many places |
+| FBiH | Pravilnik o primjeni Zakona o porezu na dobit, 88/16 … 39/26 (12 acts) | Tax Administration's consolidation (3 Jun 2026) and its copies of 88/16 and the amending rulebooks (API `prociscena`, `dopune`). Its 88/16 is the **Croatian edition** under both the 'Bosnian' and 'Croatian' links (no Bosnian copy found); 11/17 is a scan without a text layer (read as page images); the API links 96/17 to the file of 11/17, but the Tax Administration still serves its own 96/17 as `71c74-izmjena-dobit-96-17.pdf` (also `7c6c8-…`, `b395f-…`; found through the Wayback CDX of `pufbih.ba/v1/public/upload/zakoni/`) | **Ingested**; compared provision by provision (MH-297), the consolidation corrected in eight places |
+| FBiH | Pravilnik o transfernim cijenama, 67/16, 92/24 | Tax Administration's consolidation, checked against its copies of 67/16 and 92/24 | **Ingested**; two chapter sub-titles corrected from the 67/16 copy; compared provision by provision (MH-295), three words corrected to 67/16; formulas not compared |
+| FBiH | Pravilnik o poreznoj rezidentnosti, 33/22, 89/22, 21/24 | Tax Administration's copies of 33/22, 89/22 and 21/24 | **Ingested**, rebuilt from 33/22 with 89/22 and 21/24 (MH-295; the consolidation was wrong in čl. 1, 20, 22); the heading 'Član 7.', missing from every copy, inserted |
+| FBiH | Pravilnik o poreznim prijavama, 36/24 | Tax Administration's copy of 36/24 | **Ingested**; a page-break duplicate of čl. 22 dropped |
+| FBiH | Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika (69/17 … 35/26; the Tax Administration lists the last act as 36/26); Government: Uredba o naknadama koje nemaju karakter plaće (29/25, 48/25) | Tax Administration's API: its consolidation of the ID rulebook (15 May 2026); its copies of the Uredba 29/25 and 48/25. The Government's 2025 register of uredbe (fbihvlada.gov.ba) lists the Uredba's title with no text | **Ingested** (MH-296): the ID rulebook as consolidated (not compared with the amending rulebooks); the Uredba rebuilt from 29/25 with 48/25 |
+| FBiH | Pravilnik o procedurama prinudne naplate poreznih obaveza (50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25) | Tax Administration's consolidation (`5c793-…-preciscen-27.pdf`) and its copies of 50/02 and the seven amending rulebooks (API entry Z1, `prociscena`, `dopune`; all with a text layer). Its 50/02 and 54/03 are the **Croatian edition** | **Ingested** (MH-298): the consolidation, not a rebuild (Croatian base); čl. 3–4 moved back after čl. 2, the last sentence of čl. 89 moved to čl. 90 (as 50/02 prints it), broken paragraphs joined, 7 edits checked against the original and amending acts |
+| FBiH | Pravilnik o mišljenjima Porezne uprave (32/24, 67/24); Pravilnik o postupku povrata preplaćenih javnih prihoda i obračunu zatezne kamate u postupcima povrata (68/26); Pravilnik o izdavanju uvjerenja o činjenicama iz službenih evidencija Porezne uprave FBiH (68/26, 79/26); Government: Uredba o naknadama troškova za službena putovanja (44/16, 50/16, 31/23, 100/25) | Tax Administration's API (entry Z1 `pravilnici`; Z3 `uredbe`): copies of each original and amending act, text layers. The Uredba's 'Bosnian' and 'Croatian' links open one file, worded partly in Croatian | **Ingested** (MH-298): 32/24 (67/24 only replaces a form); 68/26; 68/26 + 79/26 and 44/16 + three amending decrees by `amend.py` (the Uredba's consolidation changes words no amending act changed) |
+
+## Company laws (MH-79)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o registraciji poslovnih subjekata u FBiH (27/05, 68/05, 43/09, 63/14, 85/21) | Government of FBiH, old register: 27/05 as PDF (`2005/zakoni/16bos.pdf`), 68/05, 43/09, 63/14 as HTML (`2005/zakoni/37bos.htm`, `2009/zakoni/29bos.htm`, `2014/zakoni/26.htm`). 85/21 is not on the Government's 2021 register; the FBiH Parliament has it as adopted (`/v2/userfiles/file/Usvojeni materijali_2021/Zak_o izmj_ i dop_ Zak_ o reg_ poslovnih_sub_ bos.pdf`, also `.doc`) | **Ingested**, amending acts applied |
+| fbih | Zakon o privrednim društvima (81/15, 75/21) | Text: Government of FBiH, old register `2015/zakoni/12.html` (Bosnian; its HTML lists (`<ol>`) carry no paragraph or point numbers, and some points are not nested under their paragraph, čl. 5 st. 2). Labels: the FBiH Securities Commission (komvp.gov.ba, Legislativa › Zakoni › Zakon o privrednim društvima) posts a Bosnian copy of 81/15 with them (`/dokument/132`, retyped PDF with a text layer), the 75/21 gazette page (`/dokument/131`, three columns, text layer not readable in order) and an unofficial consolidated text (`/dokument/130`, used only as a check). Every article's lines correspond one to one with the register's (`company.py restore_labels`). Also tried (MH-301, 2026-12-15): Bosnian or Serbian variants of the Croatian file name in the House of Peoples folder `/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/` (404; the folder lists only `Zakon_o_gospodarskim_drustvima_hr.pdf`, used to check the labels); registry courts not needed. 75/21 (five articles): Parliament `/v2/userfiles/file/Usvojeni materijali_2021/Zakon o izmj i dop Zakona o privrednim drustvima-bos.pdf`; the register links it on the old server 80.65.161.138, which does not answer | **Ingested** (MH-301), 75/21 applied |
+
+## Public procurement laws (MH-110)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o koncesijama (40/02, 61/06) | Government of FBiH, old register: `2002/zakoni/37_bos.htm`, `2006/zakoni/41bos.htm` (Bosnian; Croatian `37_hrv.htm`, `41hrv.htm`) | **Ingested** (MH-305): 40/02 with 61/06 applied (6 edits); act lists 2002–2026: no other amending law |
+
+## Concession bylaws (MH-307)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravila o postupku dodjele koncesija (Komisija za koncesije FBiH; the Government's consent 17/06, 68/06), Pravila o utvrđivanju naknada za koncesije (Commission; Odluka o dopuni 34/17, consent 27/17) | Službene novine FBiH 17/06, 68/06, 34/17 (the act lists name the consents and the 2017 addition; the rules themselves are not listed apart) | The act lists 2002–2026 (`--match KONCESIJ`; 2012/072, 2018/090, 2019/059, 2019/061, 2022/004–005 unchecked) name only the consents and the 2017 addition; sluzbenilist.ba issue pages of Službene novine FBiH link no act text (subscription; checked on 34/17). Also listed: Uredba o sadržaju ugovora o koncesiji za istraživanje i eksploataciju nafte i plina (Government, 70/14; a petroleum-law act) and the agricultural-land rulebook (78/09, 31/24; agricultural land law) | Not ingested: no free official text (MH-308) |
+
+## Concession bylaws (MH-308)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravila o postupku dodjele koncesija; Pravila o utvrđivanju naknada za koncesije (Komisija za koncesije FBiH) | Službene novine FBiH 17/06, 68/06 (consents; web pages found by search cite the procedure rules as '68/06' and the fee rules as '67/06', not checked), 34/17 | No free text: the Commission's domain does not resolve from the runner, the Government's register (`fbihvlada.gov.ba/bosanski/zakoni/2005/odluke/dodatak 309.pdf` holds the Commission's policy document, not the rules) and web searches (2026-12-15) give no copy | Not ingested: no free official text |
+
+## Banking and AML laws (MH-117)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o bankama (27/17, 22/25, dopuna 2026) | Government of FBiH, old register `2017/zakoni/12b.html` (Bosnian; 'lj'/'nj' often typed with the Cyrillic 'ј'; section titles 'Odjelјak' so typed, read by `fetch_act.py` since MH-117); 22/25 and the Zakon o dopuni of 2026 on the new register (`/bs/18-zakon-o-izmjenma-i-dopunama-zakona-o-bankama`, `/bs/19-zakon-o-dopuni-zakona-o-bankama`; UTF-8 pages that declare their charset late, read by `fbih_register.decode` since MH-117). 27/17 repealed the earlier law 39/98 … 66/13 (čl. 253) | **Ingested**, 22/25 and 2026 applied (46 edits) |
+| fbih | Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine (75/17) | Government of FBiH, old register `2017/zakoni/18.html`; repealed the law 9/96 … 77/12 (čl. 53) | **Ingested** |
+
+## Banking and AML bylaws (MH-118)
+
+- **FBiH**: the Agencija za bankarstvo FBiH posts its decisions on fba.ba ('Podzakonski akti - Banke', `/bs/podzakonski-akti-banke`,
+  one page per act linking a PDF under `/upload/docs/` or `/images/…`): the text adopted by its Upravni odbor, mostly with a text
+  layer, some as scans. Not the gazette page (Službene novine FBiH has no free act text). The site sends its certificate without the
+  intermediate; `banking_bylaws.fetch` adds the intermediate named in the certificate (Sectigo DV R36, from crt.sectigo.com), so
+  verification stays on; `curl` needs `--http1.1` there (HTTP/2 requests got no answer).
+
+| Legal order | Act | Gazette | Status |
+|---|---|---|---|
+| fbih | Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke | 90/17 | **Ingested** (18) |
+| fbih | Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije | 89/24 | **Ingested** (8); replaced 81/17 |
+| fbih | Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti | 79/24 | **Ingested** (48, MH-321): the Agency's 25-page scan transcribed by hand (`scripts/corpus/transcribed/`); its čl. 47 st. 2 repeals the decision of the same title 10/24 |
+| fbih | Odluka o sistemu internog upravljanja u banci | 39/21, 35/25 | **Ingested** (90, MH-321); 35/25 applied (10 edits); replaced six decisions of 2017 (81/17, 90/17) from 31. 12. 2021 |
+| fbih | Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka | 100/25 | **Ingested** (37, MH-321); applied from 30. 6. 2026, replacing 44/19, 37/20, 35/25; tables and formulas written a row or formula per line; Prilog 1 not ingested |
+| fbih | Odluka o superviziji banaka i postupcima Agencije za bankarstvo FBiH | 90/17, 94/21, 35/25 | **Ingested** (26, MH-321); 94/21 and 35/25 applied (15 edits) |
+| fbih | Odluka o izračunavanju kapitala banke | 98/23, Ispravka 13/24 | **Ingested** (150 + Prilog I–II, MH-322): the Agency's 99-page PDF (text layer); its 22 tables and the formulas set in a symbol font, which the text layer scatters or (čl. 41 st. 11, čl. 132 st. 3) leaves out as pictures, were each read on a pdf.js rendering and written a row or formula per line (`scripts/corpus/fbih_capital.py`); the Ispravka (Director of the Agency, 13. 2. 2024; text layer) applied to čl. 149 st. 6; Prilog III and IV (lists of exchanges and third countries) not ingested |
+| fbih | Odluka o velikim izloženostima | 98/25 | **Ingested** (27, MH-322); replaced 81/17, 35/25 |
+| fbih | Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti | 90/17 | **Ingested** (12, MH-324): found missing by MH-120 (cited by 39/21 čl. 77 and 82 and by the licence decision 90/17 čl. 9); the Agency's PDF (text layer, /images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf); two articles printed 'Član 10.' kept as published; Prilog 1 (Upitnik) not ingested; replaced the Uputstvo za licenciranje i druge saglasnosti 37/15 |
+
+Part 3 (MH-322, 2026-12-15): the FBiH capital decision 98/23 (with its Ispravka 13/24) and large exposures decision 98/25, same recipe; act lists re-read with `gazette_toc.py --gazette fbih --from 2023 --to 2026 --match "IZRACUNAVANJU KAPITALA" --match "VELIKIM IZLOZENOSTIMA" --match Ispravka` (no amendment of either). New hooks in `banking_bylaws.py`: `subtitles` (unnumbered sub-titles in capitals under a numbered part, into `section`), `split_before` (list items the text layer runs into the line above), `annexes` (annexes after the signature kept as entries, `Prilog I`), and `replace_lines` with `after` (the replaced lines start after an anchor line, for formulas whose first line is a stray glyph) and `at_count`; the tables and formulas of the capital decision are in `scripts/corpus/fbih_capital.py`. Renderings: pdf.js 4 in node with `@napi-rs/canvas` (no browser), `standardFontDataUrl` given as a file path, not a URL, or the PDF's non-embedded Times glyphs are dropped.
+
+Part 5 (MH-324, 2026-12-16): the FBiH decision on consents for supervisory and management board members (90/17), same recipe (`fbih-board-consents`). Act lists re-read with `gazette_toc.py --gazette fbih --from 2017 --to 2026 --match "SAGLASNOSTI ZA IZBOR" --match "CLANOVA NADZORNOG ODBORA I UPRAVE" --match "AGENCIJ\w* ZA BANKARSTVO"` (issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive): 90/17 and no amendment; the Agency's page lists the same. Tooling: `numbered_twice` (an article number printed twice, kept as published; the rest of the sequence still checked) and `merged_titles` keys 'čl. 10#2' (the second article of that number). On the runner, /tmp is a tmpfs with a per-user quota that earlier sessions' caches had filled; the gazette cache went to ~/.cache instead.
+
+## Health insurance laws (MH-123)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o zdravstvenom osiguranju (30/97, 7/02, 70/08, 48/11, 36/18, 61/22) | Federal Ministry of Health, `/zakoni/4/zakon-o-zdravstvenom-osiguranju`: PDFs of the law and each amending act under `/uploads/files/`. 30/97 (`Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf`) is the gazette pages 653–667 in the old YU font (`^lan`, `[`, `~`, and `‘` for ž, which `yu_font.py` does not map; Bosnian text, then Croatian from 'Članak 1.'); 7/02 and 70/08 are retyped (70/08 in its Croatian version, 'Ď' for đ); 48/11 and 61/22 are whole gazette pages with other acts (48/11 in the YU font); the text layer of 36/18 is broken (Cyrillic in fragments). **Amending acts taken from the Government's registers** (Bosnian): old register `2002/zakoni/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20zdravstvenom%20osiguranju_bos.htm` (7/02), `2008/zakoni/27bos.htm` (70/08), `2011/zakoni/15bos.html` (48/11), `2018/zakoni/10.htm` (36/18); new register `/bs/34-zakon-o-izmjeni-i-dopunama-zakona-o-zdravstvenom-osiguranju` (61/22, register 2022). The Ministry's 7/02 agrees with the register on the clauses compared. No official consolidated text found; act lists 1997–2026 show these five amending acts only (issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 unchecked) | **Ingested** (MH-340), consolidated by hand with `scripts/corpus/fbih_health_insurance.py` (61 edits) |
+| fbih | Zakon o zdravstvenoj zaštiti (46/10, 75/13) | Federal Ministry of Health, `/zakoni/3/zakon-o-zdravstvenoj-zastiti`: `zakon_o_zdravstvenoj_zastiti_46-10 (1).pdf` (retyped, text layer; fonts map č, Č, ž, Ž, đ to 'ĉ', 'Ĉ', 'ţ', 'Ţ', 'Ċ' and the bullet to U+F0B7, as the Ministry's copy of the infectious diseases law, MH-283; the footnote 'Zakon objavljen 02.08.2010.godine' is drawn inside čl. 3), `ZZZ_75_13.pdf` (gazette pages 3–4 of 75/13: Serbian, Bosnian and Croatian versions one after another). The act lists 2010–2026 show 46/10 and 75/13 only (hits for the Zakon o zdravstvenom osiguranju: 48/11, 36/18, 61/22, as on the Ministry's page; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 unchecked) | **Ingested**, 75/13 applied (1 edit) |
+
+## Health insurance bylaws (MH-124)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (Parliament, 21/09); Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja (Federal Ministry; dopuna 20/19; the base act is not in the act lists 2008–2026, so older); Naredba o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja (82/14, 107/14, 58/18, 1/26); Pravilnik o obimu prava na biomedicinski potpomognutu oplodnju na teret sredstava obaveznog zdravstvenog osiguranja (50/20, 21/22, 78/22); Sporazum o načinu i postupku korištenja zdravstvene zaštite van područja kantonalnog zavoda (Institute; amendments 14/17, 88/18, 27/22, 94/24, 2/26); Odluka o listi lijekova obaveznog zdravstvenog osiguranja (Government, 91/26 the latest) | Službene novine FBiH (act lists) | **No free official text found**: the gazette texts need a subscription; the Federal Ministry's list of acts names only the law, and its infertility page posts the rulebook financed from the Federation budget (a different act); zzofbih.ba posts the Institute's own decisions (co-financing, reimbursement of medicines, tariff) and the contribution-registration rulebook, not these | MH-395 below: 31/02 with 20/19 ingested; 21/09 and the Naredba found (MH-400, MH-401); 21/09 ingested (MH-400); the Naredba ingested with 107/14 and 58/18 (MH-401), moved to its Bosnian text and 1/26 applied (MH-411) |
+
+## Health insurance bylaws, part 2 (MH-395)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja (Federal Minister; čl. 35 st. 4, čl. 122) | 31/02, 20/19 | uip-zzh.com: 31/02 gazette pages (Bosnian only; old YU font, decoded by `yu_font.decode`; the text layer splits words, e.g. 'med i cine', corrected and listed in `meta.json`) and the 20/19 page (Serbian, Bosnian, Croatian; Unicode) | **Ingested** (42 + čl. 38a), 20/19 applied (1 edit) |
+| fbih | Odluka o utvrđivanju osnovnog paketa zdravstvenih prava (Parliament; čl. 35 st. 2 of the law) | 21/09 | uip-zzh.com: the gazette pages, **Croatian version only** (13 pages, YU font; the text layer splits many words: 'provo - đenje', 'aktiv nosti', 'pro gram', 'rehab ilitacija'); mz.ks.gov.ba: a retyped Bosnian copy (Word, 20 pages, the Ministry's file `Odluka o utvrdjivanju Osnovnog paketa slnFBiH21-09.pdf`) that is not a gazette page. The decision is divided into points I.–XX. with annexes (the list of orthopaedic aids, the cost estimate) | **Ingested** (MH-400): the Croatian gazette text, 20 points stored as `čl. I`–`čl. XX`, 87 corrections of words the text layer splits or joins (each listed in `meta.json`) and checked against the Bosnian copy, which differs in language only; pp. 6–13 of the PDF are the annexes as scanned images (Prilog 1, the list of orthopaedic and other aids; Prilog 2, the cost estimate), not ingested; the act lists 2009–2026 show no amending act (six issues not conclusive, listed in `meta.json`) |
+| fbih | Naredba o standardima i normativima zdravstvene zaštite iz obaveznog zdravstvenog osiguranja u Federaciji BiH (Federal Minister; čl. 35 st. 4) | 82/14, 107/14, 58/18, 1/26 | uip-zzh.com: 82/14 (pp. 36–52: the end of the Bosnian annex, the whole **Croatian** text with Prilog 1, the Serbian text to point IX) and 107/14 (p. 73, Croatian and Serbian, Unicode); its '58/18' file is one page of another act (a decision of the Federal Ministry of Agriculture on the veterinary medicines commission). **mz.ks.gov.ba** (Sarajevo Canton Ministry of Health, 'Propisi ministarstva'): 82/14 gazette pp. 20–36 with the whole **Bosnian** text (`files/2023-08/naredba_plava_knjiga.pdf`, text layer), 107/14 (`nomenklatura.pdf`) and 58/18 (`microsoft_word_-_broj058_stand_i_normat.pdf`), no 1/26. zzjzfbih.ba (FBiH Institute of Public Health): all of 107/14 (pp. 73–74 in three languages and Prilog 2). fmoh.gov.ba: 58/18 (`images/federalno_ministarstvo_zdravstva/novosti/dokumenti/Naredba_standardi_58_18.pdf`, pp. 21–37, three languages and the new Prilog 1). **1/26** (9. 1. 2026): found by MH-411 on **dztuzla.ba** (JZU Dom zdravlja Tuzla, a public health centre; news page 'Novi standardi i normativi u Federaciji Bosne i Hercegovine', `wp-content/uploads/2026/02/Standardi-i-normativi-iz-obaveznog-zdravstvenog-osiguranja-FBIH.pdf`): gazette pp. 106–133 as a **scan with no text layer** (Canon compact PDF: CCITT text masks over a JPEG background), holding the end of the Serbian text, the whole Bosnian text (pp. 106–107) and the new Prilog 1 and 2, not the Croatian text. Searched without result for 1/26 (MH-401 and MH-411): uip-zzh.com; fmoh.gov.ba (the news posts of December 2025 to May 2026, the list of acts, the law's page; in MH-401 also the Wayback Machine's captures of its `uploads/` and `images/` folders; the Wayback Machine was offline on 2026-12-16 during MH-411); mz.ks.gov.ba; zzjzfbih.ba; the cantonal health insurance institutes zzotk.ba (Tuzla: 'Pravni propisi', contracting and planning 2026, WordPress media search), zzofbih.ba (FBiH Institute for Health Insurance and Reinsurance: 'Dokumenti zavoda', 'Ostali dokumenti', media search), zzousk.ba (Una-Sana), zzobpk.ba (Bosnian-Podrinje), zzo.ba (Herzegovina-Neretva) and zzohbz.ba (Canton 10); the institutes of Zenica-Doboj, Central Bosnia, Posavina, West Herzegovina and Sarajevo Canton have no site found by web search or DNS (zzoks.ba does not resolve); web searches | **Ingested** (MH-401, Croatian; moved to the **Bosnian** text by MH-411): points I.–XVII. as `čl. 1`–`čl. 17`, with 107/14, 58/18 and 1/26 applied (16 edits; 1/26 transcribed from the scan, applies from 1. 1. 2027); Prilog 1 and 2 not ingested |
+| fbih | Sporazum o načinu i postupku korištenja zdravstvene zaštite van područja kantonalnog zavoda (amendments 14/17, 88/18, 27/22, 94/24, 2/26) | Službene novine FBiH | Not on uip-zzh.com, mz.ks.gov.ba or the cantonal institutes' sites found by web search; 31/02 čl. 5 cites the agreement of the cantonal institutes as 41/01 | **No free official text found** |
+
+## Property and inheritance laws (MH-135)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o stvarnim pravima (66/13, 100/13) | Government register, `/bosanski/zakoni/2013/zakoni/26bos.html` (Bosnian) and `40bos.html` (100/13). The Bosnian page prints 31 sub-titles as HTML lists (`<ol start="2" type="1">`) whose numbers and letters are not text, some lists with no number at all; the Croatian page (`26hrv.html`) prints them as text, and its labels are used (`property.py`, `FBIH_PROPERTY_LABELS`). The page breaks lines inside sentences (`<br>`). The act lists show no other amending act; a 2016 Government working body to analyse the law (48/16) | **Ingested**, 100/13 applied (3 edits) |
+| fbih | Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine (80/14) | Government register, `/bosanski/zakoni/2014/zakoni/43.htm` (Croatian: `43h.htm`). Titles above 'Član N.'; the nesting DIO › 'II.' › 'A.' › '1. CAPITALS' › 'a)' is repaired in `property.py` (`fbih_inheritance`). Bylaws for MH-136 in the act lists: Pravilnik o načinu vođenja registra testamenata i drugih nasljednopravnih poslova u FBiH (Federal Ministry of Justice, 23/15) and an instruction on it (18/16) | **Ingested** (no amending act) |
+| fbih | Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine (19/03, 54/04, 61/22) | Government register, `/bosanski/zakoni/2003/zakoni/11bos.htm` and `2004/zakoni/37bos.htm` (54/04); 61/22 from the newer register, item 33 of 2022 (`/bs/33-zakon-o-dopuni-zakona-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine`; the yearly page lists it as item 34 with no link). The High Representative's decision imposing the law (58/02) is in the act lists; the Parliament's law 19/03 replaced it. The page keeps the gazette's line-end hyphens with a space ('zemljišno- knjižni'), kept | **Ingested**, 54/04 and 61/22 applied (3 edits) |
+
+## Property and inheritance bylaws (MH-136)
+
+- **FBiH**: the laws call for the Pravilnik on the register of wills (Zakon o nasljeđivanju čl. 124 st. 2, čl. 271 st. 1;
+  Federal Minister of Justice) and the one on notaries' fees in probate (čl. 267 st. 2, čl. 268 st. 1), the rulebook on the
+  public tender for disposing of real property owned by the Federation, cantons and municipalities (Zakon o stvarnim pravima
+  čl. 363 st. 2) and a Government regulation on the costs of registering condominium ownership (čl. 349 st. 7), and the
+  land register bylaws (Zakon o zemljišnim knjigama čl. 14 st. 2 and čl. 91–92: education and examination of land register
+  clerks; čl. 34: instruction on receiving requests; čl. 81 st. 2: electronic land books). **No free official text found**:
+  the Federal Ministry of Justice (fmp.gov.ba, WordPress; `/wp-json/wp/v2/media?search=…` lists only the bar exam and civil
+  service exam rulebooks; its page 'zk-referenti' cites the Pravilnik o obrazovanju i stručnom ispitu za zemljišnoknjižnog
+  referenta, Službene novine FBiH 5/03, 53/06, 72/07, 22/13, without its text); the Government's registers hold laws only;
+  Službene novine FBiH texts need a subscription; no site of the Notarska komora FBiH was found. Gazette numbers, from the act lists: Pravilnik o načinu vođenja registra testamenata … 23/15 and the Uputstvo o primjeni … 18/16; Pravilnik o visini nagrade i
+  naknade troškova notara kao povjerenika suda u ostavinskom postupku 57/17 (it replaced 23/15, 59/15, 59/16); Pravilnik o
+  postupku javnog konkursa … 17/14; Pravilnik o postupanju u zemljišnoknjižnim stvarima 5/03, 10/07, 80/11, 6/22, 101/23;
+  Pravilnik o elektronskom načinu vođenja zemljišnih knjiga 5/03, 103/18, 101/23; Pravilnik o obrazovanju i stručnom ispitu za
+  zemljišnoknjižnog referenta 5/03, 53/06, 22/13 (the Ministry's page also names 72/07, which the act lists do not show under
+  that title); no regulation under ZSP čl. 349 st. 7 found in them. Filed as MH-419.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees in probate 57/17; public tender 17/14; land register procedure 5/03 …; electronic land books 5/03 …; land register clerks 5/03 … | — | **Not found** on a free official source; MH-419 |
+
+## Property and inheritance bylaws, part 2 (MH-419)
+
+- **FBiH**: the Cantonal Court in Livno (Kantonalni sud u Livnu) posts the gazette pages of the Pravilnik o postupanju u
+  zemljišnoknjižnim stvarima and of its four amending acts under 'Dokumenti → Zakonska regulativa → Ostali propisi'
+  (`https://ksud-livno.pravosudje.ba/vstvfo/B/10/article/156349`, item of 29. 12. 2023; downloads
+  `https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/153991`–`154000`, the five files posted twice). The file of 5/03
+  holds only the Croatian version, so the act is built in Croatian (80/11 only in Bosnian); pages of 2003–2022 are set in a
+  Latin YU font (`CC-TimesRoman`), decoded glyph by glyph (`property_bylaws.yu_latin_lines`). The judicial portal also holds a
+  typed copy of the Bosnian 5/03 text (`portalfo1.pravosudje.ba/vstvfo-api/vijest/download/1990`, 2006; not a gazette page,
+  not used). The Federal Administration for Geodetic and Property Affairs (fgu.com.ba, 'Nacrti izmjena pravilnika') posts only
+  the 2023 drafts of the amendments to this rulebook and to the Pravilnik o elektronskom načinu vođenja zemljišnih knjiga.
+  **Not found on a free official source**: the Pravilnik on the register of wills (23/15) and its Uputstvo (18/16); the
+  Pravilnik on notaries' fees in probate (57/17); the Pravilnik o postupku javnog konkursa … (17/14; many municipal tender
+  notices cite it — Stari Grad Sarajevo, Breza, Doboj Jug, Živinice, Mostar — none posts the text); the Pravilnik o
+  elektronskom načinu vođenja zemljišnih knjiga (5/03, 103/18, 101/23); the Pravilnik o obrazovanju i stručnom ispitu za
+  zemljišnoknjižnog referenta (fmp.gov.ba/zk-referenti cites it without text). Checked: fmp.gov.ba (WordPress media search for
+  testament, notar, pravilnik: exam rulebooks only) and its Wayback Machine captures (CDX of `www.fmp.gov.ba` PDFs, 2 093 rows,
+  none of these; `fmpravde.gov.ba` has no captures); no site of the Notarska komora FBiH (guessed domains do not resolve,
+  notari.ba answers 404); the land register pages of the municipal courts of Sarajevo, Zenica and Tešanj (forms only);
+  zk.pravosudje.ba did not answer.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Pravilnik o postupanju u zemljišnoknjižnim stvarima (5/03, 10/07, 80/11, 6/22, 101/23) | Cantonal Court in Livno, gazette pages (downloads 153991–154000) | **Ingested** (Croatian version; 47 articles; 10 edits) |
+| fbih | register of wills 23/15 + uputstvo 18/16; notaries' fees 57/17; public tender 17/14; electronic land books; land register clerks | — | **Not found** |
+
+## Pension and disability insurance laws (MH-129)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| fbih | Zakon o penzijskom i invalidskom osiguranju (13/18, 90/21, 19/22, 47/24, 19/25, 6/26) | Government of FBiH, old register `2018/zakoni/7.htm` (Bosnian; Croatian `7h.htm`), the text as published; 90/21 from the Parliament's PDF of the law as adopted (`/v2/userfiles/file/Usvojeni materijali_2021/Zakon-izm- PIO_bos.pdf`; the Government's 2021 register lists it without a page); 19/22, 47/24, 19/25, 6/26 from the new register (`/bs/10-zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/zakon-o-izmjeni-i-dopuni-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/12-zakon-o-izmjenama-zakona-o-penzijskom-i-invalidskom-osiguranju`, `/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju`). The 6/26 page writes one 'č' decomposed (c + combining caron); `labour_bylaws.squeeze` now compares NFC. No official consolidated text found; act lists 2017–2026 show these five amending laws only, besides two special laws on pensions under the state Zakon o službi u Oružanim snagama BiH (25/22, 81/23), which do not amend it (issues 2018/090, 2019/059, 061, 2022/004, 005 unchecked) | **Ingested**, consolidated by hand with `scripts/corpus/pension.py` (41 edits) |
+
+## Pension and disability insurance bylaws (MH-130)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravilnik o radnim mjestima na kojima se staž osiguranja računa sa uvećanim trajanjem, postupku utvrđivanja i postupku revizije radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem (Federal Ministry; čl. 33 st. 1, čl. 149) | 26/19 (it repealed 64/12), amended 13/20 ('o izmjenama i dopunama') and 63/25 ('o dopuni') | 26/19: the Ministry's download `fmrsp.gov.ba/?wpdmpro=pravilnik-o-radnim-mjestima-…&wpdmdl=5132` (Wayback 2021-05-17, 2022-07-05, 2024-08-29): the gazette pages 14–17 of issue 26/19 (19. 4. 2019), **a scan** (JPEG background with the text in CCITT layers; read in MH-130, legible). 63/25: the copy on the Sarajevo Canton Ministry of Interior's site (`mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2025-08/Pravilnik o dopuni pravilnika o radnim mjestima …pdf`) answers 404 (2026-12-16, again in MH-414), and the Wayback Machine has no capture of it (CDX of `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/`, MH-414). 13/20: not found (web searches for the title, MH-130 and MH-414) | **Not ingested**: a transcription of 26/19 without 13/20 and 63/25 would not be the text in force |
+| fbih | Pravilnik o listi profesionalnih bolesti (Federal Ministry; čl. 51) | 45/19, dopuna 92/20; a new rulebook of the same title 91/26 (18. 11. 2026) | Not on the Ministry's captured downloads; web searches (MH-130, MH-414) found only the RS rulebook, a Croatian law and a 2020 news item on the dopuna (COVID-19) | **No free official text found** |
+| fbih | Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja (Institut za medicinsko vještačenje zdravstvenog stanja; čl. 102 st. 2) and Uputstvo o provođenju postupka za ostvarivanje prava po osnovu invalidnosti i fizičke onesposobljenosti i provođenju postupka medicinskog vještačenja zdravstvenog stanja | 63/21; 46/18 | The Institute's site was not identified; web searches (MH-130, MH-414) found only a court decision that cites the Institute's 2010 rulebook | **No free official text found** |
+| fbih | The Federal Pension Institute's rulebooks: Pravilnik o naknadi troškova sahrane (pogrebnih troškova) u slučaju smrti korisnika penzije (Government consent 47/18; amendments 48/22, 2/25, 21/26), Pravilnik o postupku i potrebnoj dokumentaciji za ostvarivanje prava na isplatu razlike penzije … do iznosa najniže penzije iz člana 81. (52/22, 31/25, 25/26); Pravilnik o postupku utvrđivanja i postupku revizije radnih mjesta … (96/18, 98/18, before the Ministry's 26/19) | Službene novine FBiH (act lists) | `mio.ba` does not resolve and has no captures | **No free official text found** |
+| fbih | Odluke o usklađivanju penzija and o usklađivanju vrijednosti općeg boda (Institute, with the Government's consent; čl. 78, 79) | yearly | — | Not ingested: yearly amounts |
+
+## Education bylaws (MH-143)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | — | — | Education is a cantonal competence (MH-142) | No FBiH education bylaws |
+
+## FBiH rulebook on space, equipment and staff of health institutions (MH-495)
+
+The Federal Minister of Health's Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene
+djelatnosti u zdravstvenim ustanovama (Zakon o zdravstvenoj zaštiti čl. 55 st. (4)), which the USK Zakon o uvjetima za rad
+Kantonalne bolnice (12/17) čl. 6 and 7 apply to the Cantonal Hospital, citing it as 26/12, 23/13, 90/13, 15/14, 82/14 and
+83/15. Recipe: `scripts/corpus/fbih_health_facilities.py`. Searched on 2026-12-17: the act lists of Službene novine FBiH
+2012–2026 (`gazette_toc.py --gazette fbih --from 2012 --to 2026 --match "PROSTORA, OPREME I KADRA" --match "BLIZIM UVJETIMA
+PROSTORA" --match "BLIZIM USLOVIMA PROSTORA"`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive): the
+rulebook in 26/12 (23. 3. 2012), its amendments 23/13 (Pravilnik o izmjeni), 90/13 (o dopuni), 15/14 and 82/14 (o izmjenama i
+dopunama), 83/15 (o izmjeni), **58/18** (o izmjenama i dopunama) and **89/18** (o izmjenama), which the USK law does not
+cite, and **a new rulebook of the same title in 5/20** (22. 1. 2020), whose čl. 221 repeals 26/12 with all eight acts, and
+**a Pravilnik o izmjenama i dopunama of 5/20 in 1/26** (9. 1. 2026; after the Naredba o izmjenama i dopunama Naredbe o
+standardima i normativima in the same issue), the only act amending it to 97/26. The Federal Ministry of Health's page of the Zakon o zdravstvenoj zaštiti (`fmoh.gov.ba/zakoni/3/…`)
+posts only the repealed 26/12 (`uploads/files/Pravilnik_uvjetima_za_zdravstvene_ustanove.pdf`: gazette pp. 37–104, the
+Croatian, Serbian and Bosnian texts, text layer); its list of regulations ('LISTA PROPISA - za WEB -azurirana 20072023.pdf')
+cites the rulebook as 5/20. Web searches found 5/20 on uip-zzh.com only (the Uprava za inspekcijske poslove of Županija
+Zapadnohercegovačka, an official cantonal body, already a source for MH-395), not on mz.ks.gov.ba, zzjzfbih.ba or the
+Ministry's site.
+
+**1/26 searched again on 2026-12-17 (MH-516).** Found on the site of the **Komora doktora stomatologije Federacije BiH**
+(stomatoloskakomora.ba; the dental chamber, a professional body under the Zakon o stomatološkoj djelatnosti; WordPress, it
+answers 406 to a bare `Mozilla/5.0` User-Agent and serves the PDF to the corpus User-Agent): its notice 'Novine u važećim
+pravilnicima u oblasti stomatologije' of 12. 1. 2026 attaches `wp-content/uploads/2026/01/PRAVILNIK-ustanove-izmjena-2026.pdf`
+(the Bosnian text, 11 pages, smallpdf export of a typed copy with a text layer, headed 'Službene novine Federacije BiH, broj
+1/26', with the Ministry's number 02-02-7225-2/25 of 6. 1. 2026 and the minister's signature, not the gazette pages; SHA-256
+`1ad52d0d…cc7d`) and the Pravilnik o dopuni Pravilnika o uvjetima za obavljanje privatne prakse of the same issue
+(`…/Pravilnik-privatna-praksa-izmjena-2026-3.pdf`, not read). The notice says both were published on 6. 1. 2026 and enter
+into force on publication; the act lists date 1/26 9. 1. 2026 and the copy's čl. 21 says the eighth day. Searched without
+another copy: fmoh.gov.ba (the Wayback Machine's CDX of `fmoh.gov.ba/uploads/*` from 2025: every PDF and document
+captured from 2025 on: the 46 hashed `file_manager` PDFs and documents by their text layer, the two scans captured in
+2026 by their first page (a decision on funds of 31. 12. 2025 and a job notice), the other scans and two truncated files
+by capture or creation date before 2026; the named `files/` uploads by title, the newest rulebook among them the
+amendment of the immunisation rulebook, 53/25); uip-zzh.com (its four legislation pages
+`zakoni-detaljno?id=1…6`: health uploads stop at November 2025; the CDX of `Datoteke/Legislativa/` holds only 5/20);
+mzrss-zzh.com (the West Herzegovina Canton Ministry of Health: cantonal pharmacy rulebooks only); mz.ks.gov.ba (its page of
+5/20, node 7664: **a 30-page scan of 5/20 with no text layer**, by its file name the gazette pages of 5/20,
+`sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf`, CCITT strips
+too narrow for `g4.py`; no 1/26); vladahbz.com (Canton 10 Ministry of Health's regulations page: 26/12 and 15/14 only);
+web searches for the title, the gazette number and phrases of the new čl. 118a. The act lists of 2026 were read again
+(`gazette_toc.py --gazette fbih --from 2026 --to 2026`, 98 issues): 1/26 is the only act amending 5/20.
+
+**The Bosnian text of 5/20 (MH-524).** Searched on 2026-12-17 for a Bosnian copy with a text layer: web searches for the
+title with '5/20' and 'Član 1.' found only the uip-zzh.com copy (above) and the repealed 26/12; the Sarajevo Canton
+legislation portal propisi.ks.gov.ba lists the rulebook (a search result, page
+`content/pravilnik-o-bližim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene`), but the site did not
+answer the runner (timeout), the page answers 404 to a fetch from elsewhere, and the Wayback Machine has no readable capture
+of it (its one capture answers 404, the Archive was 'Temporarily Offline' for the CDX of the site's files). So the act was
+moved to the **scan on mz.ks.gov.ba** (node 7664; SHA-256 `985b7cb8…d239`, 30 pages = gazette pp. 44–73: the end of the
+Serbian text, the whole Bosnian text from p. 44 to the signature on p. 73, 'MFP Locker @ Kanton Sarajevo', scanned
+5. 2. 2020). Its pages are Konica Minolta mixed raster content: a JPEG background (baseline, quality 30) under a
+2000 × 2700 CCITT mask with most of the text and small CCITT masks for pieces in another shade; part of the list dashes
+are only in the JPEG background. `scripts/corpus/g4.py --place` draws all of it (`scripts/corpus/jpeg_gray.py` decodes the
+background's luminance), and the text was transcribed by hand into
+`scripts/corpus/transcribed/fbih-pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-5-20.txt`, checked by
+`fbih_health_facilities.py` against the Croatian text (structure and numbers) and against the Bosnian text layer of p. 73
+of the uip-zzh copy.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (Federal Minister of Health) | 5/20 (22. 1. 2020; in force 30. 1. 2020) | mz.ks.gov.ba `sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf`: gazette pp. 44–73, the **whole Bosnian text**, a scan with no text layer (above). uip-zzh.com `Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf`: gazette pp. 73–102, the end of the Bosnian text (čl. 219–222), the **whole Croatian text** and the start of a judgment of the Constitutional Court of the Federation; text layer with proper Unicode. The Serbian text (ending on p. 44, where the scan begins) is not ingested | **Ingested**, the **Bosnian** text transcribed from the scan (MH-524), 222 articles; until MH-524 the Croatian text (MH-495), now a check of the transcription |
+| fbih | Pravilnik o izmjenama i dopunama Pravilnika o bližim uvjetima prostora, opreme i kadra … (Federal Minister of Health) | 1/26 (9. 1. 2026; in force 17. 1. 2026, applied from 1. 1. 2027 with the exceptions of its čl. 20) | The **Bosnian** text only: the dental chamber's typed copy (above; not the gazette pages). Not found on sluzbenilist.ba (subscription), fmoh.gov.ba, uip-zzh.com, mzrss-zzh.com, mz.ks.gov.ba, vladahbz.com, dztuzla.ba (MH-411) or in web searches (MH-495, MH-516) | **Applied** to 5/20 (MH-516; 25 edits); with the Bosnian text of 5/20 (MH-524) the act is in one language |
+| fbih | The same title, 26/12 with 23/13, 90/13, 15/14, 82/14, 83/15, 58/18, 89/18 (repealed by 5/20 čl. 221 from 30. 1. 2020) | 26/12 … 89/18 | 26/12: the Federal Ministry of Health (above); the seven amending acts were not looked for | Not ingested (repealed) |
+
+## Unsko-sanski kanton: spatial planning and construction (MH-154)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH (2/06 … 72/24), which the cantonal law cites (čl. 32 st. (5)) | Službene novine FBiH | See 'FBiH spatial planning framework law (MH-501)' | **Ingested** (MH-501) |
+
+## FBiH spatial planning framework law (MH-501)
+
+The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, the framework the
+cantonal spatial planning laws work within (USK Zakon o prostornom uređenju i građenju čl. 32 st. (5); needed by MH-155 and
+MH-227). Recipe: `scripts/corpus/fbih_spatial.py` (procurement.build_act; `--compare` diffs the rebuild against the Ministry's
+consolidation). Searched on 2026-12-17: the Government of FBiH's old register of laws 2006–2018 (`fbih_register.py list`) and
+its new registers 2019–2026 (the 2021 register names 85/21 and 92/21 without a page; 2024 links 72/24); the Federal Ministry
+of Spatial Planning's page of laws (`fmpu.gov.ba/legislativa/zakoni/`); act lists of Službene novine FBiH 2006–2026
+(`gazette_toc.py --gazette fbih --from 2006 --to 2026 --match "PROSTORNOM PLANIRANJU" --match "KORI.TENJU ZEMLJI" --match
+"PROSTORNI PLAN"`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine (Parliament) | 2/06 (18. 1. 2006) | Government's old register `bosanski/zakoni/2006/zakoni/5bos.htm` (Bosnian; `5hrv.htm` Croatian), not a gazette page; its title line misprints 'PLANIRANU'. **No free gazette page of 2/06** (sluzbenilist.ba needs a subscription). The Ministry's link to a PDF of '2/06 … 45/10' (`wp-content/uploads/2020/07/Zakon-o-prostornom-planiranju-…-45-10.pdf`) answers 404 | **Ingested** (MH-501) |
+| fbih | Amending laws 72/07, 32/08, 4/10, 13/10, 45/10 (Parliament) | 72/07, 32/08, 4/10, 13/10, 45/10 | Government's old register: `2007/zakoni/17bos.htm`, `2008/zakoni/13bos.htm`, `2010/zakoni/3bos.htm`, `2010/zakoni/20bos.htm`, `2010/zakoni/38bos.html`. 4/10's lists in čl. 22b, 46b, 46c, 55a are printed without labels (Bosnian and Croatian pages alike) | **Applied** (MH-501) |
+| fbih | Zakon o dopunama 85/21, Zakon o dopuni 92/21, Zakon o izmjenama i dopunama 72/24 (Parliament) | 85/21, 92/21, 72/24 | Gazette pages on the Ministry's site (`wp-content/uploads/2021/12/…-85-21.pdf`, `…-92-21.pdf`, `2024/09/Zakon_prostorno_izmjene_i_dopune_72-24.pdf`; text layers). 92/21's page is set in three columns whose text layer interleaves the three versions; its Bosnian text was read from pypdf's layout extraction (transcription in the recipe). 72/24 breaks words with an en dash and a space ('dokume– nata') and three compounds after their hyphen | **Applied** (MH-501) |
+| fbih | Unofficial consolidated text (the Ministry, 13 September 2024, through 72/24) | — | `wp-content/uploads/2024/09/Zakon_prostorno_precisceni_nesluzbeno_sept2024.doc` (legacy Word, `doc_text.py`) | Compared, not used: it rewords the text in places (ekavian 'opštine', 'urediće'; 'regulacionih') and numbers lists the amending law prints without labels |
+| fbih | Constitutional Court of FBiH decisions on the law | — | Not searched | — |
+
+## FBiH framework laws for the cantonal internal affairs laws (MH-499)
+
+Gap found in MH-153: the USK Zakon o unutrašnjim poslovima cites the federal Zakon o unutrašnjim poslovima (čl. 81 st. 1) and
+applies the Zakon o ministarskim, vladinim i drugim imenovanjima 'ukoliko nije drugačije određeno' (čl. 32 st. 5; Zakon o
+policijskim službenicima USK čl. 125 st. 8). Searched on 2026-12-17 in the act lists of Službene novine FBiH 2003–2026
+(`gazette_toc.py --gazette fbih --match 'UNUTRASNJIM POSLOVIMA' --match MINISTARSKIM`; unchecked issues 2012/072, 2018/090,
+2019/059, 061, 2022/004, 005) and in the Government's registers (old register 2002–2018 via `fbih_register.py list`; the
+newer yearly registers 2019–2026, whose 2023, 2025 and 2026 pages did not load, list neither law).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine | 81/14 (3. 10. 2014) | Government register, `/bosanski/zakoni/2014/zakoni/44.htm` (Bosnian; no Croatian page linked) | **Ingested** (MH-499), `scripts/corpus/fbih_interior.py`; no amending act in the act lists |
+| fbih | Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine (earlier laws) | 19/03 with Ispravka 21/03; 49/05 with Zakon o dopunama 75/13 | Government register (`2003/zakoni/3bos.htm`, `2005/zakoni/30bos.htm`, `2013/zakoni/33bos.html`) | Not ingested: repealed by 81/14 čl. 102 (49/05, 75/13); the issue named 49/05, which no longer applies |
+| fbih | Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine | 12/03 (HR's Odluka kojom se donosi Zakon o ministarskim i vladinim imenovanjima FBiH, 28. 3. 2003), 34/03 (Parliament, 25. 7. 2003), 65/13 (Zakon o izmjenama i dopunama, 23. 8. 2013) | Government register, `2003/zakoni/44bos.htm` (34/03; the 2003 register starts with 19/03, so 12/03 was not read) and `2013/zakoni/21bos.html` (65/13); Croatian pages `44hrv.htm`, `21hrv.html` not used | **Ingested** (MH-499): 34/03 with 65/13 applied by `amend.py` (no official consolidated text found) |
+
+## FBiH Zakon o organizaciji organa uprave (MH-513)
+
+Gap found in MH-499: the Zakon o unutrašnjim poslovima FBiH 81/14 bases federal–cantonal relations on 'čl. od 83. do 86.
+Zakona o organizaciji organa uprave u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH, br. 35/05)' (čl. 65) and
+lets the federal bodies perform a canton's tasks directly 'u skladu sa čl. 85. i 86.' (čl. 67); the USK Zakon o unutrašnjim
+poslovima cites it too (čl. 22). Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py
+--gazette fbih --match 'ORGANIZACIJI ORGANA UPRAVE' --match 'ORGANIZACIJI UPRAVE' --match 'ORGANA UPRAVE U FEDERACIJI' --match
+'ZAKON O UPRAVI'`; unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005) and in the Government's registers (old
+register 2005–2018 via `fbih_register.py list`; newer yearly registers 2019–2022 and 2024, the 2023, 2025 and 2026 pages did not
+load). The Government's site and sluzbenilist.ba each stopped answering for a while during the session and came back.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine | 35/05 (20. 6. 2005) | Government register, `/bosanski/zakoni/2005/zakoni/26bos.pdf` (Bosnian PDF with a text layer; `26hrv.pdf` Croatian, not used) | **Ingested** (MH-513), `scripts/corpus/fbih_administration.py`; no amending act in the act lists |
+| fbih | Zakon o upravi u Federaciji Bosne i Hercegovine | 28/97, 26/02 | — | Not ingested: repealed by 35/05 čl. 155 |
+| fbih | Pravilnik o obliku i sadržaju iskaznice inspektora organa uprave u FBiH (Federal Ministry of Justice) | 73/06, 15/08 | Act lists only | Not ingested: the inspector's identity card, no bearing on federal–cantonal relations |
+
+## FBiH Zakon o inspekcijama (MH-530)
+
+Gap found in MH-523: the Zakon o organizaciji organa uprave čl. 117 applies its inspection articles to inspections organised in
+special inspection administrations 'samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena'.
+Searched on 2026-12-17 in the act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py --gazette fbih --match INSPEKCIJAMA`;
+unchecked issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005), in the Government's old register (2005–2018, `fbih_register.py
+list`) and in the decision search of the Constitutional Court of FBiH (ustavnisudfbih.ba: the form at `/bs/odluke/odluke_pretraga.php`
+posts to `/bs/search_results.php`; its full-text and 'Osporeni akt' queries returned nothing from the runner, but a query by decision
+number (`broj_odluke`, the option values of the form) works, and each decision's text is at `/bs/open_page_nw.php?l=bs&pid=<value>`;
+the 'Osporeni akt' list names three challenges to the inspection laws, found by querying every decision of 2014–2017). The gazette
+act lists do not show the Court's judgments under the law's title.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine | 73/14 (10. 9. 2014) | Government register, `/bosanski/zakoni/2014/zakoni/34.htm` (Bosnian HTML; `34h.htm` Croatian, not used) | **Ingested** (MH-530), `scripts/corpus/fbih_inspections.py`; no amending act in the act lists |
+| fbih | Presuda Ustavnog suda FBiH U-1/15 (13. 12. 2016): čl. 37 and čl. 44 st. 1 and 3 not in conformity with the FBiH Constitution | 19/17; Rješenje o neizvršenju 79/18 | ustavnisudfbih.ba, `pid=492` | **Applied** (MH-530): the provisions are removed, čl. 37 recorded in `repealed` |
+| fbih | Presuda Ustavnog suda FBiH U-25/17 (24. 1. 2023): čl. 40 does not violate Tuzla's right to local self-government | 15/23 | ustavnisudfbih.ba, `pid=796` | Read: no change to the text |
+| fbih | Zakon o inspekcijama Federacije Bosne i Hercegovine, consolidated by the Federal Administration for Inspection Affairs ('73/2014 i 19/2017 – odluka US') | — | fuzip.gov.ba, `/wp-content/uploads/2022/11/Zakon_o_inspekcijama_federacije_bih_sl_novine_fbih_broj_73_2014_19_2017_odluka_us.pdf` (WordPress media search 'inspekcijama') | Not a source of text; compared word by word with the register page: agrees except for the annulled provisions |
+| fbih | Zakon o inspekcijama u Federaciji BiH | 69/05 | Government register, `2005/zakoni/40bos-OK.htm` | Not ingested: repealed by 73/14 čl. 178 st. 1 (the Court's 'Osporeni akt' list also names a challenge to 69/05, not read) |
+| fbih | Zakon o tržišnoj inspekciji Federacije BiH | 2/95 | — | Not ingested: repealed by 73/14 čl. 178 st. 2 |
+
+## FBiH law on citizenship of the Federation (MH-517)
+
+Follow-up of MH-500 (BIH-0400): which tasks a cantonal ministry of internal affairs performs on acquisition of the
+Federation's citizenship is set by the federal citizenship law. Searched on 2026-12-17 in the act lists of Službene novine
+FBiH 2016–2026 (`gazette_toc.py --gazette fbih --match DRZAVLJANSTV`; unchecked issues 2018/090, 2019/059, 061, 2022/004,
+005) and in the Government's registers (old register 2001–2018 via `fbih_register.py list --match državljanstv`; the newer
+yearly registers 2019–2026 list no citizenship law).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine | 34/16 (4. 5. 2016) | Government register, `/bosanski/zakoni/2016/zakoni/10.html` (Bosnian; Croatian `10h.html` not used) | **Ingested** (MH-517), `scripts/corpus/fbih_citizenship.py`; no amending act in the act lists |
+| fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine (earlier law) | 43/01, 22/09, 61/09, 65/11 | Government register (`2001/zakoni/23%20bos.htm`, `2009/zakoni/11bos.htm`; 61/09 and 65/11 are not linked under that title) | Not ingested: repealed by 34/16 čl. 50 |
+| fbih | Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana | 85/16, 38/22, 26/25 (Federal Ministry of Internal Affairs, 34/16 čl. 48) | act lists only | Not ingested: not needed for BIH-0400; text not looked for |

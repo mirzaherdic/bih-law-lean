@@ -1,0 +1,155 @@
+# Sources: Brčko District
+
+Records of the sources of particular acts of Brčko District (`brcko`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+
+## Administrative procedure bylaws (MH-58)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| Brčko ZUP čl. 210a st. 5 | Poslovnik o radu Apelacione komisije (Mayor, on the Commission president's proposal) | Not found | **Not available**: the Assembly register (skupstinabd.ba) holds laws and Assembly decisions only, the Government's site (bdcentral.net, which publishes Službeni glasnik Brčko distrikta) is unreachable, and its archived pages (Wayback, 2011–2012 'Apelaciona komisija' page) link no Poslovnik |
+| Brčko ZUP čl. 278 st. 1–2 | Reporting decision (Mayor) and forms (head of the Department for professional and administrative affairs) | Not found | **Not available**, as above |
+
+## Labour bylaws (MH-68, MH-257)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| Brčko Zakon o radu čl. 81 st. 4 (and čl. 83 st. 6) | Podzakonski akt on half-time work with a child who needs extra care (Government of Brčko District, on a proposal of the Department of Health) | Not found | **Not available** (MH-257): the Assembly register (skupstinabd.ba) holds laws and Assembly session decisions, not this government bylaw; bdcentral.net, which publishes Službeni glasnik Brčko distrikta, does not answer from the runner. No official text found |
+| Brčko Zakon o radu čl. 165 st. 3 | Propis o radnoj knjižici (head of the Department for the public register) | A non-official index cites Službeni glasnik Brčko distrikta 7/11 (13 May 2011) and 38/13 for a Pravilnik o radnoj knjižici adopted by the Mayor under an earlier labour law. euprava.bdcentral.net names that pravilnik as the basis for issuing work booklets and does not publish it | **Not available**: the index was not used as a text. The gazette site does not answer, and the Assembly's decision register does not hold this departmental pravilnik |
+
+## Tax laws (MH-73)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| Brčko | Zakon o Poreznoj upravi (11/20) | Assembly register | **Ingested** |
+| Brčko | Zakon o porezu na dobit (17/22 prečišćeni tekst, 38/22) | Assembly register | **Ingested**, 38/22 applied |
+| Brčko | Zakon o porezu na dohodak (60/10 … 5/25) | Assembly register: unofficial consolidated version to 24/20, amending acts 21/22, 45/22, 5/25 | **Ingested**, three acts applied |
+
+## Tax bylaws (MH-74)
+
+| Legal order | Bylaw (law it implements) | Source | Status |
+|---|---|---|---|
+| Brčko | Pravilnik o primjeni Zakona o porezu na dobit and its amendments; an amendment of the income tax rulebook (Department of Finance, 2014) | bdcentral.net (does not answer); Wayback captures of 2015 (`direkcija-za-finansije-pravilnici/doc_download/558-…`, `1280-…`, `4725-…`, `3899-…`) | **Not yet**: the captures predate the 2020–2025 amendments of both laws, so whether they are still in force is not known; the Assembly register holds laws only (follow-up); MH-298, 2026-12-15: bdcentral.net still does not answer (no DNS answer from the runner), a web search found no official copy (only paid databases, which hold the laws), so nothing was ingested |
+
+## Company laws (MH-79)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o preduzećima Brčko distrikta BiH (49/11 consolidated, 11/20) | Assembly register, folder 'Zakon o preduzec-ima Brc--ko Distrikta BiH': the official consolidated text 49/11 and every amending act since 11/01 | **Ingested**, 11/20 applied |
+| brcko | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH (11/20) | Assembly register, folder 'Zakon o registraciji poslovnih subjekata' | **Ingested** |
+
+## Public procurement laws (MH-110)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine (39/25) | Assembly register, folder 'Zakon o koncesijama' (`brcko_page('Zakon o koncesijama')`): it holds only the new law adopted on 29. 10. 2025 (file '01B39-25 …', PDF with a text layer), which repeals the Zakon o koncesijama Brčko distrikta BiH 41/06, 19/07, 02/08 (čl. 66 st. 2); the old law is not in the register (an unofficial integral text exists on a law firm's site, not used) | **Ingested** (MH-306): 39/25 as adopted; no amending act |
+
+## Concession bylaws (MH-307)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Pravilnik under čl. 5 st. 4 (Government) and Pravilnik o registru ugovora o koncesijama (Direkcija za finansije, čl. 59 st. 8) | Službeni glasnik Brčko distrikta (if adopted; due by spring 2026) | The Assembly register holds laws only; bdcentral.net, which publishes the gazette, did not answer from the runner (2026-12-15) | Not ingested: no source reachable (MH-307, MH-308) |
+
+## Concession bylaws (MH-308)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Pravilnik (Government, čl. 5 st. 4, 65 st. 2) and Pravilnik o registru ugovora o koncesijama (Direkcija za finansije, čl. 59 st. 8) of the Zakon o koncesijama 39/25 | Službeni glasnik Brčko distrikta (if adopted) | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-15); the Assembly's register holds laws only; no copy found by web search | Not ingested: no source reachable |
+
+## Banking and AML laws (MH-117)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o bankama u Brčko distriktu Bosne i Hercegovine (5/03, 19/07, 3/22) | Assembly register, folder 'Zakon o bankama Brc--ko Distrikta BiH': PDFs of 5/03, 19/07 and 3/22 (text layer); 5/03 repealed the Zakon o bankama Brčko distrikta of 2000 (also in Službeni glasnik BiH 28/00) | **Ingested**, 19/07 and 3/22 applied (11 edits) |
+| brcko | Zakon o sprečavanju pranja novca u Brčko distriktu Bosne i Hercegovine (14/03) | Assembly register, folder 'Zakon o sprec--avanju pranja novca': one PDF, '000 14-03 Zakon o sprec--avanju pranja novca.pdf' (adopted 10 July 2003, broj 0-02-022-212/03), printed with **Win2PDF**: its č, ć, đ, š, ž, Č are drawn as outlines, so the text layer drops them. `scripts/corpus/win2pdf.py` reads it since MH-320 (bold š, ž, Ć, the bold č drawn like a regular Č, and the en dash added); all 31 articles read with no unread glyph outside the Assembly's stamp. **Repealed**: the state Zakon o sprečavanju pranja novca (Službeni glasnik BiH 29/04, published 28. 6. 2004 per its act list; in force six months after publication, čl. 42) čl. 43: 'Danom stupanja na snagu ovog zakona prestaje važiti Zakon o sprečavanju pranja novca u Federaciji Bosne i Hercegovine ("Službene novine Federacije BiH", broj 8/00), Zakon o sprečavanju pranja novca u Republici Srpskoj ("Službeni glasnik Republike Srpske", broj 52/01) i Zakon o sprečavanju pranja novca ("Službeni glasnik Distrikta Brčko Bosne i Hercegovine", broj 14/03).' Read in the Bosnian edition posted by the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, `/files/docs/zakoni/zakon_o_sprecavanju_pranja_novca_29_04_-_bos.pdf`; the English edition `…_29_04_-_eng.pdf` cites the Brčko law as 'No. 13/03'); Službeni glasnik BiH of 2004 has no free act text. The later state laws (47/14, now 13/24) bind the whole country. Nothing else read ends it: the Assembly's 'Odluke' register 2006–2024 (2025 and 2026 list no file) holds no decision on it, no Brčko law in `corpus/` names it, and the register still lists the folder | **Not ingested** (MH-320): no longer in force since the end of 2004 (repealed acts are not ingested); the text can be read with `win2pdf.py` if it is ever needed |
+
+## Banking and AML bylaws (MH-118)
+
+- **Brčko**: none. The Brčko Zakon o bankama leaves licensing and supervision to the entity banking agencies (čl. 2, 9) and the
+  Central Bank (čl. 7, 11); no Brčko banking or AML bylaw was found.
+
+## Health insurance laws (MH-123)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine (19/20 prečišćeni tekst, 14/24) | Assembly register, folder 'Zakon o zdravstvenom osiguranju Brc--ko Distrikta BiH': the official consolidated text 19/20 ('precisceni tekst 07B19-20 …', of the 2002 law, cited there as '01/03', and 7/02, 19/07, 2/08, 34/08, 34/19) and 14/24 ('08B14 -24 …'), text layer with proper Unicode | **Ingested**, 14/24 applied (4 edits) |
+| brcko | Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine (5/23 prečišćeni tekst, 7/23, 31/24, 38/26) | Assembly register, folder 'Zakon o zdravstvenoj zas--titi Brc--ko Distrikta BiH': the official consolidated text 5/23 (of 38/11 … 16/20) and 7/23, 31/24, 38/26 (adopted 2 December 2026); also the earlier consolidated text 52/18 and 50/18, 34/19, 16/20, which 5/23 includes. Some article titles are on the line of the first paragraph in the text layer ('(Izjava) Direktor …') | **Ingested**, 7/23, 31/24, 38/26 applied (16 edits) |
+
+## Health insurance bylaws (MH-124)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Bylaws of the Zakon o zdravstvenom osiguranju Brčko distrikta (Government and Fund) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16, as in MH-257, MH-308); the Assembly register holds laws; no site of the Brčko Health Insurance Fund resolves (`fzobd.ba`, `fzo-bd.ba`) | Not available |
+
+## Health insurance bylaws, part 2 (MH-395)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Bylaws of the Zakon o zdravstvenom osiguranju Brčko distrikta | Službeni glasnik Brčko distrikta | bdcentral.net timed out again (https) and gave 'no route to host' (http), 2026-12-16 | Not available |
+
+## Property and inheritance laws (MH-135)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o vlasništvu i drugim stvarnim pravima (8/24 prečišćeni tekst) | Assembly register, folder 'Zakon o vlasnis--tvu i dr.stvarnim pravima': the official consolidated text 8/24 ('003 8-24 …', of 11/01, 8/03, 40/04, 19/07, 26/21, 44/22; established 7 February 2024), and the base law and five amending acts; clean text layer | **Ingested** (official consolidated text, nothing later in the folder) |
+| brcko | Zakon o nasljeđivanju Brčko distrikta BiH (36/17) | Assembly register, folder 'Zakon o nasljedjivanju Brc--ko distrikta BiH' ('001 36-17 …'); clean text layer, the Assembly's letterhead repeated on page 2, four article titles on the line of the text | **Ingested** (no amending act in the folder) |
+| brcko | Zakon o registru zemljišta i prava na zemljištu (11/01, 1/03, 14/03, 19/07, 2/08) | Assembly register, folder 'Zakon o registru zemljis--ta i prava na zemljis--tu' ('000 11-01 …', '000 1-03 …', '000 14-03 …', '000 19-07 …', '000 2-08 …'; the folder's Croatian and Serbian pages hold the same five acts). No consolidated text. 11/01 and 14/03 are **Win2PDF** files: 14/03 in the font `win2pdf.py` already read, 11/01 in **Courier**, whose caron and acute accent have the same point counts (told apart by the accent's shape; second table in `win2pdf.py`, MH-392). 1/03 (Distiller), 19/07 and 2/08 (wPDF, 'clicktoconvert' watermark) have text layers; 19/07 and 2/08 print no number, date or signature, and 14/03 has no article on entry into force | **Ingested** (MH-392): 11/01 with the four acts applied (29 edits); čl. 161–224 emptied as repealed by 2/12 čl. 90 (`meta.json` `repealed`) |
+| brcko | Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH (2/12, 31/13, 37/15, 48/18, 19/23; Appellate Court judgment 7/24 on 19/23 čl. 1) | Assembly register, folder 'Zakon o premjeru i katastru nekretnina u Brc--ko distriktu BiH'; text layers | **Not ingested** (MH-392): it governs geodetic work, the cadastre and licensed surveyors (čl. 1), not the registration of rights; its čl. 90 repeals čl. 161–224 of the land register law from 1. 7. 2012 (čl. 91), which is applied there. Belongs to a cadastre or spatial-planning sweep if one is planned |
+| brcko | Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta BiH (26/04) | Assembly register, folder 'Zakon o upisu stvarnih prava' ('000 26-04 …'); text layer | **Ingested** (MH-392); no amending act in the folder |
+
+## Property and inheritance bylaws (MH-136)
+
+- **Brčko District**: the Judicial Commission of Brčko District (Pravosudna komisija) lists its bylaws on the judicial portal
+  (`https://pkbd.pravosudje.ba/vstvfo/B/683/kategorije-vijesti/117642/117827/117828`; the page is a Next.js app whose data is in
+  the `__NEXT_DATA__` script: 30 entries in December 2026). The three acts under the Inheritance Act (čl. 128 st. 2, čl. 272
+  st. 1, čl. 275) are not on that list but are downloads of the same portal (`https://portalfo1.pravosudje.ba/vstvfo-api/
+  vijest/download/78974`–`78976` Latin, `78980`–`78982` Cyrillic), the texts as adopted and signed, not gazette pages. The
+  Zakon o vlasništvu i drugim stvarnim pravima calls for no bylaw; the zemljišnoknjižni poslovnik of the Zakon o registru
+  zemljišta i prava na zemljištu (čl. 262 st. 1) was not found (filed as MH-419). Službeni glasnik Brčko distrikta BiH has
+  no free act lists, and bdcentral.net does not answer from the runner.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Pravilnik o načinu vođenja Registra testamenata i drugih nasljednopravnih poslova u Brčko distriktu BiH (13/18) | judicial portal, download 78974 | **Ingested** (38 articles) |
+| brcko | Pravilnik o visini nagrade i naknade troškova notara kao povjerenika suda u ostavinskom postupku (2018; gazette number not found) | judicial portal, download 78975 | **Ingested** (13 articles) |
+| brcko | Uputstvo o primjeni Pravilnika o načinu vođenja Registra testamenata … (2018; gazette number not found) | judicial portal, download 78976 | **Ingested** (55 points as articles); forms not in the PDF |
+
+## Property and inheritance bylaws, part 2 (MH-419)
+
+- **Brčko District**: the zemljišnoknjižni poslovnik (Zakon o registru zemljišta i prava na zemljištu čl. 262 st. 1) is not
+  on the Judicial Commission's lists (all categories of `pkbd.pravosudje.ba`), nor on the Basic Court's land register pages
+  (forms and information only); the portal's download ids are shared by all judicial portals, so neighbouring ids
+  (78950–79010) hold unrelated documents; the gazette site `sg.skupstinabd.ba` needs a login. Not found.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | zemljišnoknjižni poslovnik (Zakon o registru zemljišta čl. 262 st. 1) | — | **Not found** |
+
+## Pension and disability insurance laws (MH-129)
+
+**Brčko District has no pension and disability insurance law**: the Assembly's register lists none (folders matching
+'penz', 'invalid', 'mirov', 'osigur': health insurance, insurance business, disabled persons' employment, veterans' rights
+only). The entity laws name Brčko District in some provisions (FBiH čl. 82 st. 2–3 and čl. 147 st. 1 as amended by 6/26; RS
+čl. 19 as replaced by 103/15 čl. 2, voluntary insurance of residents of the Republic or of Brčko District).
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | — | — | No pension and disability insurance law (see above) |
+
+## Education bylaws (MH-143)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Bylaws of the Zakon o obrazovanju u osnovnim i srednjim školama and of the Zakon o visokom obrazovanju (Government, Odjeljenje za obrazovanje) | Službeni glasnik Brčko distrikta | bdcentral.net, which publishes the gazette, does not answer from the runner (2026-12-16); the Assembly's register holds laws only; web searches found no copy on an official site | **Not available** |
+
+## Preschool and adult education laws (MH-418)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| brcko | Zakon o obrazovanju odraslih u Brčko distriktu Bosne i Hercegovine (50/18) | Assembly register, folder 'Zakon o obrazovanju odraslih' (`001 50-18 Zakon o obrazovanju odraslih B.pdf`), the only file | **Ingested** (MH-418) |
+| brcko | Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine (13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25) | Assembly register, folder 'Zakon o preds--kolskom odgoju i obrazovanju': the original 13/07, each amending act, and an unofficial consolidated version of 2022 ('Neslužbena prečišćena verzija', to 13/21; footnote numbers and quotation marks of amended text run into the text, some paragraph numbers skip: čl. 18, 24, 31) | **Ingested** (MH-424) as a hand consolidation: 13/07 with all ten amending acts applied (`scripts/corpus/education.py`, every inserted text checked against its amending act; 13/22 čl. 1 as one edit per occurrence). The unofficial version is a re-edited Serbian-variant text and was read only for comparison. No gazette page checked: bdcentral.net does not answer from the runner |
+
+## Education bylaws, part 2 (MH-420)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| brcko | Education bylaws | — | bdcentral.net retried 2026-12-16: connection timed out (https and http) | **Not available** |

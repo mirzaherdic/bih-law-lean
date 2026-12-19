@@ -57,7 +57,7 @@ NOTES = [
     "PDFs (static/uploads/documents/secure/2009/serbian/broj_NNN.pdf) answer 401 in every capture and whose list of "
     "55/09 (capture of 13 October 2010) names 'Исправка Закона о насљеђивању' and no more; the Wayback captures of "
     "esrpska.com, ustavnisud.org and vrhovnisud-rs.org; the RS laws the courts post on pravosudje.ba; web searches; "
-    "corpus/SOURCES.md, the RS inheritance row, lists the places). So where 55/09 corrected the text of 1/09, this text "
+    "corpus/sources/rs.md, the RS inheritance row, lists the places). So where 55/09 corrected the text of 1/09, this text "
     "keeps the uncorrected wording. A free unofficial consolidated copy (a law office's website, not a source of this "
     "corpus and not used for the text) differs from the adopted text in about 80 words, mostly spelling ('trnutku', "
     "'nasljuđuju', 'zaostavštvine', 'žiota', 'boraište', 'tesatamentom'), and in čl. 12 st. 3, where the adopted text "

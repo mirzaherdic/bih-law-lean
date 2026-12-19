@@ -6,7 +6,7 @@ stage 1b; MH-136).
 
 Scope: the main bylaws of the laws on real rights, inheritance and the cadastre in corpus/ (MH-135, MH-389–MH-392)
 that are freely available from an official source. The survey of the four legal orders, with what could not be read
-and why, is in corpus/SOURCES.md ("Property and inheritance bylaws (MH-136)").
+and why, is in corpus/sources/ ("Property and inheritance bylaws (MH-136)").
 
 Sources:
   - RS: the gazette pages of Službeni glasnik Republike Srpske that the Republic Administration for Geodetic and

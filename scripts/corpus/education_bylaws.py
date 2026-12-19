@@ -5,7 +5,7 @@
 
 Scope: the main bylaws of the education laws in corpus/ (MH-142, MH-240-MH-249) that are freely available from an
 official source, at most about twelve acts. The survey of the four legal orders, with what could not be read and why,
-is in corpus/SOURCES.md ("Education bylaws (MH-143)").
+is in corpus/sources/ ("Education bylaws (MH-143)").
 
 Sources:
   - RS: the rulebooks of the Minister of Education and Culture under the Zakon o srednjem obrazovanju i vaspitanju,
@@ -22,7 +22,7 @@ Sources:
 
 MH-420 added the RS rulebooks on the final and matura examinations of vocational and technical schools and of music
 schools (34/25) and the rulebook on documentation and records in secondary school (71/19, with the amending rulebook
-58/24 applied by amend.py), and the two state accreditation decisions; what it could not find is in corpus/SOURCES.md
+58/24 applied by amend.py), and the two state accreditation decisions; what it could not find is in corpus/sources/
 ("Education bylaws, part 2 (MH-420)").
 
 MH-427 added the RS rulebook on the 40-hour working week in secondary school (82/21, with its amending rulebooks 74/22,
@@ -155,7 +155,7 @@ def state_criteria(slug: str, title: str, gazette: str, page: str, end: str, not
             "newlines.",
             "The criteria were compared word for word with the Agency's own PDF of the decision (" + HEA_DOCS +
             ", read 2026-12-16): the same criteria in the same order. MH-143 had found the page printing them out of "
-            "order (corpus/SOURCES.md, 'Education bylaws (MH-143)'); the page as read on 2026-12-16 (MH-420) prints "
+            "order (corpus/sources/state.md, 'Education bylaws (MH-143)'); the page as read on 2026-12-16 (MH-420) prints "
             "them in order, both in its HTML and in its text. Differences between the page (kept) and the PDF: " +
             "; ".join(f"{where}: {what}" for where, what in differences) + ".",
             "Amendments: the act lists of Službeni glasnik BiH 2011–2026 (gazette_toc.py --gazette bih, patterns "
@@ -639,7 +639,7 @@ ACTS = [
             "Srpske 69/23 (2. 8. 2023; " + RS_TOC_HE + "), act 1706. It is the rulebook čl. 87 st. 1 of the law requires "
             "and from whose entry into force čl. 138 st. 3 of the law applies the law's minimum conditions for election "
             "(čl. 81–85). It repealed the first rulebook of the same title, 2/22 (17. 1. 2022), on its entry into force "
-            "(čl. 40); 2/22 is not ingested (no official copy found; corpus/SOURCES.md, MH-484).",
+            "(čl. 40); 2/22 is not ingested (no official copy found; corpus/sources/rs.md, MH-484).",
             "Text: Službeni glasnik Republike Srpske 69/23, the issue's pages with acts 1702–1707, as posted by the "
             "Faculty of Orthodox Theology of the University of East Sarajevo (bogoslovski.ues.rs.ba, a public "
             "university; the gazette's own site needs a login), with a Cyrillic text layer (pdf_text.py); the act is "
@@ -763,7 +763,7 @@ def izbor_validity(act: dict) -> None:
         }],
         "note": "čl. 138 st. 3 of the Zakon o visokom obrazovanju applies its minimum conditions for election from the "
                 "entry into force of the rulebook of its čl. 87; this rulebook (in force 10. 8. 2023) replaced the first "
-                "one, 2/22 (17. 1. 2022), whose text was not found on an official site (corpus/SOURCES.md, MH-484)",
+                "one, 2/22 (17. 1. 2022), whose text was not found on an official site (corpus/sources/rs.md, MH-484)",
         "issue": "MH-484",
     }
     meta = json.loads((base / "meta.json").read_text(encoding="utf8"))

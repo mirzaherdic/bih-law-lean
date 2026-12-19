@@ -13,7 +13,7 @@
                    (fmoh.gov.ba), with the Zakon o dopuni Zakona o zdravstvenoj zaštiti 75/13 (gazette pages posted
                    by the same Ministry) applied by amend.py.
 
-Not ingested here (corpus/SOURCES.md, 'Health insurance laws (MH-123)', and the follow-up issues): the FBiH Zakon o
+Not ingested here (corpus/sources/, 'Health insurance laws (MH-123)', and the follow-up issues): the FBiH Zakon o
 zdravstvenom osiguranju 30/97 (gazette pages in the old YU font, five amending acts; built by fbih_health_insurance.py,
 MH-340), the RS Zakon o obaveznom zdravstvenom osiguranju 93/22 (with 132/22 and 67/26; built by rs_health_insurance.py, MH-341) and the RS Zakon o
 zdravstvenoj zaštiti 57/22 (with 62/25 and 59/26): each needs a consolidation by hand of its own (MH-340, MH-341, MH-342). The state has no
@@ -238,7 +238,7 @@ FBIH_CARE_NOTES = [
     "Law of the Parliament of FBiH (House of Representatives 25 May 2010, House of Peoples 22 June 2010; ukaz of 30 July "
     "2010), Službene novine Federacije BiH 46/10 (2 August 2010). It governs the principles, measures, organisation and "
     "provision of health care in the Federation and the rights and duties of persons using it (čl. 1); the rights from "
-    "health insurance are set by the Zakon o zdravstvenom osiguranju (čl. 3), not ingested yet (see corpus/SOURCES.md).",
+    "health insurance are set by the Zakon o zdravstvenom osiguranju (čl. 3), not ingested yet (see corpus/sources/fbih.md).",
     "Text: the Federal Ministry of Health (fmoh.gov.ba, 'Zakoni i strategije' → /zakoni/3/zakon-o-zdravstvenoj-zastiti), "
     "PDF 'zakon_o_zdravstvenoj_zastiti_46-10 (1).pdf', retyped (not gazette pages), headed '(„Službene novine Federacije "
     "BiH“, broj 46/10)'.",

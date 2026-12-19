@@ -4,7 +4,7 @@
   python3 scripts/corpus/labour_bylaws.py [--offline] [--only SLUG] [--list]
 
 Scope: the bylaws the four labour laws in corpus/ call for ("propisuje", "pravilnikom će propisati", "donijet će
-propis", "podzakonski akt koji donosi"). The full list, with what could not be read and why, is in corpus/SOURCES.md
+propis", "podzakonski akt koji donosi"). The full list, with what could not be read and why, is in corpus/sources/
 ("Labour bylaws (MH-68)"); this file records, per ingested bylaw, its source, how the act is cut out of its source
 and every correction, so the ingest can be repeated when a bylaw is amended (roadmap phase 6).
 

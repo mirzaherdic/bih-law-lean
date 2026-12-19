@@ -18,7 +18,7 @@ MH-418 added the laws on preschool and adult education that have a clean officia
 preschool education (a page of Službeni glasnik BiH 88/07), the RS Zakon o obrazovanju odraslih (111/21, the
 Assembly's DOCX with Word's list numbers) and the Brčko Zakon o obrazovanju odraslih (50/18). The state has no adult
 education law. The RS Zakon o predškolskom vaspitanju i obrazovanju (100/25, 59/26) and the Brčko Zakon o predškolskom
-vaspitanju i obrazovanju (13/07 and ten amending acts) need work of their own (corpus/SOURCES.md, filed as issues).
+vaspitanju i obrazovanju (13/07 and ten amending acts) need work of their own (corpus/sources/, filed as issues).
 MH-424 added the Brčko law: 13/07 with the ten amending acts applied by hand (amend.py), as no official consolidated
 text exists.
 """

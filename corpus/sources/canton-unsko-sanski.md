@@ -1,0 +1,64 @@
+# Sources: Unsko-sanski kanton
+
+Records of the sources of particular acts of Unsko-sanski kanton (`canton-unsko-sanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+
+## Unsko-sanski kanton: health care laws (MH-150)
+
+Roadmap phase 5. Health care in the canton is governed by the FBiH laws (Zakon o zdravstvenoj zaštiti 46/10 and the
+others); the canton acts on it mostly by Government and Assembly decisions (founding and keeping the health institutions,
+lists of medicines, the insurance of uninsured persons), which are not laws. Searched on 2026-12-17: the archive's issue
+lists now need a subscriber's login (`/kategorija/N` redirects to `/kategorija/login`; the yearly 'Hronološki registar'
+PDFs it links on vladausk.ba answer with the 'Nova web stranica je u izradi' page), but every issue still downloads without
+one through `do.php?form=download&id=N`, which redirects to the file. Ids 1–780 were requested (698 issues, 1995 to 28/26,
+the last id 738; some issues were uploaded twice under other ids, e.g. 2000 nos. 1–9 and Službeni list nos. 1–4) and the text layer of
+each issue searched for law titles in capitals and in the tables of contents ('Zakon o …' with 'zdravstv', 'bolnic',
+'apotek', 'ljekarn', 'lijek', 'pacijent', 'zarazn', 'medicin', 'lječilišt') and for citations of cantonal laws ('Zakona o …
+(„Službeni glasnik Unsko-sanskog kantona" / „Sl. glasnik USK" …)'). Not searchable: the issues of 1995–1999, 2000 nos.
+1–9, 2001 no. 1 and 2005 no. 16 are scans without a text layer (no OCR on the runner); 8/10 answers 404; 5/98 is a damaged
+file. No later issue cites a cantonal health law from those years; the Government's work programmes of 2014–2017 list the
+hospital law as still to be drafted and a 'Zakon o bolničkoj djelatnosti' as planned (no such law found to 28/26).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-unsko-sanski | Zakon o uvjetima za rad Kantonalne bolnice (Assembly, 19. 6. 2017; 'u vezi sa članom 100. Zakona o zdravstvenoj zaštiti' of the FBiH) | 12/17 (item 460) | Whole issue, id 391 (`files/599ab34ca13f8_12.pdf`, text layer; the first page's title block is read after its left column and dropped: `usk_education.cut`, `drop`) | **Ingested** (MH-150), `scripts/corpus/usk_health.py`; no amending law to 28/26 |
+| canton-unsko-sanski | Pravilnik o uvjetima za rad Kantonalne bolnice (cantonal Minister of Health, Labour and Social Policy; the law's čl. 5 st. (1) and čl. 9) | 21/17 (item 935, pp. 1285–1307, 96 articles), Pravilnik o dopunama **24/20** (25. 9. 2020, item 875; first listed here as 20/20, which is id 515 of 21. 8. 2020 and does not contain it) | Whole issues, ids 404 (`files/5a2500c1e42c7_21.pdf`) and 519 (`files/5f6dab7252751_24.pdf`), text layer; bullets are the Symbol font's private-use U+F0B7 (read as '•'); paragraphs are not numbered and not indented, so one per printed line (`usk_education` options `line_paragraphs`, `breaks`, `continues`, `list_item`, read on the pages); 24/20 draws č, ž, đ as 'ĉ', 'ţ', 'Ċ' | **Ingested** (MH-477), `scripts/corpus/usk_health.py`, 24/20 applied by `amend.py`; the issues 22/17–28/26 (ids 405–738, all with a text layer) searched for further amending acts: none |
+| canton-unsko-sanski | Odluka o zadržavanju prava i obaveza osnivača prema zdravstvenoj ustanovi Kantonalna bolnica "Dr. Irfan Ljubijankić" Bihać (Assembly) | 9/98, 18/12 | 9/98 is a scan without a text layer | Not ingested (a founding decision, not a law) |
+
+## Unsko-sanski kanton: internal affairs laws (MH-152)
+
+Roadmap phase 5. Searched on 2026-12-17 in the text of every issue of the gazette archive that MH-150 mapped (ids 1–738 of
+`do.php?form=download&id=N`, 1995 to 28/26; ids 739 and later are still empty), for law titles in capitals that name
+'unutrašnjim poslovima', 'policijskim službenicima' or 'plaćama i naknadama policijskih' (also spaced, 'Z A K O N'), and for
+citations of cantonal laws ('Zakona o unutrašnjim poslovima / policijskim službenicima … („Službeni glasnik …", broj: …)'),
+whose gazette lists give the amendments: the latest issues cite '13/16, 16/17 i 8/24' and '27/24' (or '27/24 – prečišćeni
+tekst'). The scans of 1995–2000 were not searched (no text layer); the acts in force replaced those of that time (the 13/16
+law repealed the Zakon o unutrašnjim poslovima 1/97, 1/02, 6/02, 8/02, 11/03; the police officials law of 14/06 is the
+base of the 27/24 consolidated text). A 'Zakon o plaćama i naknadama policijskih službenika' is listed in the Government's
+2013 work programme only; no such law was found to 28/26.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-unsko-sanski | Zakon o unutrašnjim poslovima Unsko-sanskog kantona (Assembly, 25. 8. 2016) | 13/16 (item 643), Zakon o izmjeni 16/17 (item 660), Zakon o izmjenama i dopunama 8/24 (item 313) | Whole issues, ids 20 (`files/sl_glasnik_2016/Sl.gl.13-16.pdf`), 398 (`files/59db1e3d1bb48_16.pdf`), 646 (`files/65eb246986bf0_08.pdf`), text layer | **Ingested** (MH-152), `scripts/corpus/usk_internal_affairs.py`; amendments applied by hand (no consolidated text found) |
+| canton-unsko-sanski | Zakon o policijskim službenicima Unsko-sanskog kantona – prečišćeni tekst (Assembly commission, 30. 5. 2024; of 14/06, 5/08, 3/14, 31/18, 8/24) | 27/24 (item 1253) | Whole issue, id 665 (`files/66f2b262cba9d_27.pdf`, text layer; the act ends at the commission chair's signature line, which starts 'Predsjedavajuća Komisije za ustavna, Broj:': `usk_education.cut`, `end`) | **Ingested** (MH-152); 8/24 (item 314) read to check the consolidation |
+| canton-unsko-sanski | Zakon o oružju i municiji Unsko-sanskog kantona (15/21, id 542), Zakon o izmjenama i dopuni 16/22 (id 580); earlier Zakon o oružju i municiji 11/07 (id 209) | 15/21, 16/22 | Whole issues, text layer | Not ingested: weapons law of the Ministry's field, outside 'internal affairs and police officials' (the issue's scope) |
+| canton-unsko-sanski | Zakon o javnom redu i miru (8/02, id 301) | 8/02 | Whole issue, text layer (old font) | Not ingested (public order; amendments not checked) |
+| canton-unsko-sanski | Zakon o slobodi mirnog okupljanja (4/24, id 642) | 4/24 | Whole issue, text layer | Not ingested (public assembly) |
+| canton-unsko-sanski | Uredba o stavljanju van snage Uredbe o uspostavljanju Policijskog odbora za policijske službenike USK (Government, 27/24, item 1254; repeals the Uredba 17/06), and the minister's rulebooks under both laws | various | Whole issues | Not ingested (bylaws) |
+
+## Unsko-sanski kanton: spatial planning and construction (MH-154)
+
+Roadmap phase 5. Searched on 2026-12-17 in the text of every issue of the gazette archive that MH-150 mapped (ids 1–738 of
+`do.php?form=download&id=N`, 1995 to 28/26; ids 739–750 still redirect to an empty `files/`), for law titles in capitals
+that name 'prostornom uređenju', 'građenju', 'gradnji', 'građevinsk…', 'urbanis…', 'zemljišt…', 'legalizacij…' (also
+spaced, 'Z A K O N'), and for citations of the law ('Zakon(a) o prostornom uređenju i građenju … („Službeni glasnik …",
+broj: …)'), whose gazette lists give its history: 10/11, 13/11, 19/11; prečišćeni tekst 12/13; 3/16, 15/20, 10/22, 23/23,
+7/24, 13/24, 1/25; Novi prečišćeni tekst 8/25; 8/26. One law covers both fields; it repealed the Zakon o prostornom
+uređenju 9/02, 4/04 and the Zakon o građenju 6/05, 22/07 (8/25 čl. 194). The scans of 1995–2000 were not searched.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-unsko-sanski | Zakon o prostornom uređenju i građenju – Novi prečišćeni tekst (Assembly's legislative commission, 6. 3. 2025; of 12/13 – prečišćeni tekst, 3/16, 15/20, 10/22, 23/23, 7/24, 13/24, 1/25) | 8/25 (item 435, pp. 1–57) | Whole issue, id 687 (`files/67ef839783d9a_08.pdf`, text layer; the act ends at the commission chair's line, `end`; čl. 187's two-line title and čl. 195's two-line indent rejoined, `continues`, `relines`) | **Ingested** (MH-154), `scripts/corpus/usk_spatial.py` |
+| canton-unsko-sanski | Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju (Assembly, 24. 3. 2026; čl. 71, 91, 107; in force 22. 4. 2026) | 8/26 (item 346) | Whole issue, id 718 (`files/69df34104e815_08.pdf`, text layer; the first page's title block is drawn inside the new čl. 71 st. (4) and dropped, `amending_act_text` option `drop`) | **Applied** (MH-154) by `amend.py`; no later amending law, correction or court decision in the issues to 28/26 |
+| canton-unsko-sanski | Zakon o prostornom uređenju i građenju 10/11 (Assembly, 15. 6. 2011; in force 5. 7. 2011) and the laws amending it before 8/25: 13/11, 19/11, 8/13 (named only by the consolidated text 12/13, not by 8/25 čl. 195), 3/16, 15/20, 10/22, 23/23, 7/24, 13/24, 1/25; the consolidated text 12/13 | 10/11 … 1/25 | Whole issues, ids 124, 127, 133, 64, 68, 10, 509, 574, 631, 645, 651, 680 (text layer; 2011–2016 files under `files/sl_glasnik_<year>/`) | **Read** (MH-598): mastheads and final articles checked and written to the act's amending_acts.jsonl by `scripts/corpus/usk_spatial_history.py`, the dates in meta.json `validity` (`enacted_by` 10/11), the edits law by law in documentation/leads/mh-598-usk-spatial-history.md; not ingested as acts (their text is in 8/25) |
+| canton-unsko-sanski | Zakon o legalizaciji bespravno izgrađenih građevina i zahvata | 19/18 (id 442) | Whole issue, text layer | Not ingested: repealed by the Zakon o stavljanju van snage … 28/19 (id 488; procedures begun under it are finished under it unless the party asks for the Zakon o prostornom uređenju i građenju) |
+| canton-unsko-sanski | Zakon o socijalnom stanovanju USK (15/23, id 623), Zakon o korištenju, upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (id 664), Zakon o komunalnim djelatnostima (and its amendments, e.g. id 698) | various | Whole issues, text layer | Not ingested: housing and communal services, outside spatial planning and construction |

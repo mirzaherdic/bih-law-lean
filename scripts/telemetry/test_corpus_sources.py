@@ -1,0 +1,170 @@
+"""corpus/SOURCES.md holds the general part (licence, the sections per legal order, gaps); the records of the sources
+of particular acts (the sections per ingest issue) moved, unchanged, to corpus/sources/<jurisdiction>.md, with the
+blocks of a sweep that concern several legal orders in corpus/sources/several.md (MH-642).
+
+  python3 -m unittest discover -s scripts/telemetry
+
+`corpus_sources_blocks.json` has one entry per block of corpus/SOURCES.md before the split (origin/main ecbb4b02):
+its kind (`heading`, `para`: a paragraph, top-level list item or code fence, `thead`: a table's header and separator
+lines, `row`: one table row), its opening words, the SHA-256 of its text and the files of `corpus/` that hold it now.
+A paragraph or row is in exactly one file, word for word; a heading or table header of a section split by legal order
+is repeated in each file that holds part of the section.
+"""
+import hashlib
+import json
+import re
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+CORPUS = ROOT / "corpus"
+FIXTURE = json.loads((Path(__file__).parent / "corpus_sources_blocks.json").read_text(encoding="utf8"))
+SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call)
+INDEX_HEADING = "## Source records of particular acts (index)"
+RECORDS = ("para", "row")
+
+
+def units(text: str) -> list[tuple[str, str]]:
+    """(kind, text) for each heading, paragraph, top-level list item, code fence, table header and table row."""
+    out, cur, fence = [], [], False
+    lines = text.split("\n")
+
+    def flush():
+        if cur:
+            out.append(("para", "\n".join(cur).rstrip()))
+        cur.clear()
+
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if fence:
+            cur.append(line)
+            fence = not line.startswith("```")
+            if not fence:
+                flush()
+        elif line.startswith("|"):
+            flush()
+            if i + 1 < len(lines) and lines[i + 1].startswith("|--") and (i == 0 or not lines[i - 1].startswith("|")):
+                out.append(("thead", line.rstrip() + "\n" + lines[i + 1].rstrip()))
+                i += 1
+            else:
+                out.append(("row", line.rstrip()))
+        else:
+            if not line.strip() or line.startswith(("- ", "#", "```")):
+                flush()
+            if line.startswith("#"):
+                out.append(("heading", line.rstrip()))
+            elif line.strip():
+                cur.append(line)
+                fence = line.startswith("```")
+        i += 1
+    flush()
+    return out
+
+
+def sha(text: str) -> str:
+    return hashlib.sha256(text.encode("utf8")).hexdigest()
+
+
+def new_files() -> dict[str, str]:
+    paths = [CORPUS / "SOURCES.md", *sorted((CORPUS / "sources").glob("*.md"))]
+    return {str(p.relative_to(CORPUS)): p.read_text(encoding="utf8") for p in paths}
+
+
+def moved_sections() -> dict[str, list[str]]:
+    """Heading text of each moved section -> the files that hold it (from the fixture)."""
+    return {e["lead"][3:]: e["files"] for e in FIXTURE
+            if e["kind"] == "heading" and e["lead"].startswith("## ") and e["files"] != ["SOURCES.md"]}
+
+
+class CorpusSourcesSplit(unittest.TestCase):
+    def setUp(self):
+        self.files = new_files()
+        self.units = {name: units(text) for name, text in self.files.items()}
+        self.where = {}   # (kind, sha) -> files, once per occurrence
+        for name, us in self.units.items():
+            for kind, text in us:
+                self.where.setdefault((kind, sha(text)), []).append(name)
+
+    def test_every_old_record_is_in_its_file_word_for_word_and_only_there(self):
+        for entry in FIXTURE:
+            if entry["kind"] in RECORDS:
+                self.assertEqual(self.where.get((entry["kind"], entry["sha256"]), []), entry["files"], entry["lead"])
+
+    def test_headings_and_table_headers_are_in_each_file_of_their_section(self):
+        for entry in FIXTURE:
+            if entry["kind"] not in RECORDS:
+                holders = self.where.get((entry["kind"], entry["sha256"]), [])
+                self.assertTrue(entry["files"], entry["lead"])
+                for name in entry["files"]:
+                    self.assertIn(name, holders, entry["lead"])
+
+    def test_sources_holds_the_general_part_only_and_fits_one_read(self):
+        text = self.files["SOURCES.md"]
+        self.assertLessEqual(len(text), SOURCES_MAX_CHARS)
+        here = {(k, sha(t)) for k, t in self.units["SOURCES.md"]}
+        for entry in FIXTURE:
+            if entry["files"] == ["SOURCES.md"]:
+                self.assertIn((entry["kind"], entry["sha256"]), here, entry["lead"])
+            elif entry["kind"] in RECORDS or entry["kind"] == "heading":
+                self.assertNotIn((entry["kind"], entry["sha256"]), here, entry["lead"])
+
+    def test_nothing_but_moved_blocks_in_the_new_files(self):
+        allowed = {}
+        for entry in FIXTURE:
+            for name in entry["files"]:
+                allowed.setdefault(name, set()).add((entry["kind"], entry["sha256"]))
+        for name, us in self.units.items():
+            if name == "SOURCES.md":
+                us = us[:next(i for i, (k, t) in enumerate(us) if t == INDEX_HEADING)]
+            else:
+                self.assertEqual(us[0][0], "heading", name)
+                self.assertEqual(us[1][0], "para", name)   # the file's opening: what it holds and where to look
+                us = us[2:]
+            for kind, text in us:
+                self.assertIn((kind, sha(text)), allowed.get(name, set()), f"{name}: {text[:80]}")
+
+    def test_index_names_every_moved_section_and_its_files(self):
+        text = self.files["SOURCES.md"]
+        index = text[text.index(INDEX_HEADING):]
+        rows = {}
+        for line in index.splitlines():
+            m = re.match(r"\| (.+?) \| ((?:`[a-z-]+`(?:, )?)+) \|$", line)
+            if m:
+                rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z-]+)`", m.group(2)))
+        sections = moved_sections()
+        self.assertEqual(set(rows), set(sections))
+        for heading, files in sections.items():
+            self.assertEqual(len(rows[heading]), 1, heading)
+            self.assertEqual({f"sources/{f}.md" for f in rows[heading][0]}, set(files), heading)
+        listed = {f for found in rows.values() for f in found[0]}
+        self.assertEqual({f"sources/{f}.md" for f in listed}, {n for n in self.files if n.startswith("sources/")})
+
+    def test_sources_files_are_named_by_legal_order(self):
+        for name in self.files:
+            if name.startswith("sources/") and name != "sources/several.md":
+                self.assertTrue((CORPUS / Path(name).stem).is_dir(), name)
+
+    def test_references_name_existing_files_and_no_moved_section_is_cited_in_sources_md(self):
+        tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+        sections = moved_sections()
+        cite = re.compile(r"(?<![\w/])(?:corpus/)?SOURCES\.md`?[,;]?\s*(?:\(|\")?['\"]([^'\"\n]{8,120})['\"]")
+        for rel in tracked:
+            if rel.startswith(("findings/", "FINDINGS.md", "docs/progress.md", "BihLaw/", "documentation/ledger/")):
+                continue   # records of earlier sessions, left as written
+            if not rel.endswith((".md", ".py", ".json")) or rel.endswith("corpus_sources_blocks.json"):
+                continue
+            path = ROOT / rel
+            if not path.exists():
+                continue
+            text = path.read_text(encoding="utf8")
+            for name in re.findall(r"corpus/(sources/[A-Za-z-]+\.md)", text):
+                self.assertTrue((CORPUS / name).exists(), f"{rel}: corpus/{name}")
+            for m in cite.finditer(text):
+                name = m.group(1).split(" (")[0]   # a section is cited with or without its issue numbers
+                self.assertFalse(any(h.split(" (")[0] == name for h in sections), f"{rel}: {m.group(0)}")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -5,7 +5,9 @@ themselves are in `corpus/README.md` (layout, text rules, the `norms.jsonl` conv
 list item", "Validity dates"; read it whole); the norm conventions for each kind of act (the addressees and value keys
 of a domain's laws and bylaws) in `corpus/conventions/<domain>.md`; notes on single acts in
 `corpus/notes/<jurisdiction>.md` (MH-638; the README's last section lists every block and its file); sources per legal
-order in `corpus/SOURCES.md`; the linter run after ingesting in `mechanical-errors.md`.
+order in `corpus/SOURCES.md` (licence, sites, URL patterns, access limits, gaps; read it whole) and the records of
+the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the blocks of a sweep over several legal orders in
+`corpus/sources/several.md` (MH-642; the last section of `SOURCES.md` lists every section and its files); the linter run after ingesting in `mechanical-errors.md`.
 
 ## Procedure: sources and ingest
 
@@ -13,7 +15,10 @@ Fetch from official sites only (gazettes, parliaments, governments). Write reusa
 (Python 3 standard library, or `pip install --user` a small dependency and list it in
 `scripts/corpus/requirements.txt`). Put text in `corpus/` as `corpus/README.md` says and update `corpus/INDEX.md`. If a
 site blocks automated access or needs an account, record that in `corpus/SOURCES.md` and use another official source;
-never use paid databases. Then run the linter on the acts (`python3 scripts/lint/run.py --issue <ISSUE-ID>
+never use paid databases. Record where each act's text came from (URLs, file names, quirks of the source) under a heading
+naming the issue in `corpus/sources/<jurisdiction>.md` (a sweep's lead that covers several legal orders in
+`corpus/sources/several.md`), and add the heading and its files to the index at the end of `corpus/SOURCES.md`; what
+applies to a whole site or gazette goes to that legal order's section of `corpus/SOURCES.md`. Then run the linter on the acts (`python3 scripts/lint/run.py --issue <ISSUE-ID>
 <jurisdiction>/<act-slug> …`), read each new entry against `articles.jsonl`, and commit the new entries with their
 generated Lean files (`mechanical-errors.md`).
 

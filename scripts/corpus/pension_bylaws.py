@@ -6,7 +6,7 @@ MH-130).
 
 Scope: the main bylaws of the laws ingested by MH-129 and MH-393 (the FBiH and the RS Zakon o penzijskom i invalidskom
 osiguranju; the state and Brčko District have no such law) that are freely available from an official source. The
-survey of the legal orders, with what could not be read and why, is in corpus/SOURCES.md ("Pension and disability
+survey of the legal orders, with what could not be read and why, is in corpus/sources/ ("Pension and disability
 insurance bylaws (MH-130)").
 
 Source (RS): the gazette pages of Službeni glasnik Republike Srpske that the RS Ministry of Labour and Veterans' and
@@ -17,7 +17,7 @@ off (labour_bylaws.cut: from the enacting sentence, kept as the entry "preambula
 `drop` for annex rows the two-column layout puts among the articles). The 45/14 amendment is applied by amend.py
 (scripts/corpus/amendments/rs-<slug>.json), its text checked against its gazette page.
 
-Not ingested here, and why (corpus/SOURCES.md): the RS Уредба о медицинском вјештачењу у пензијском и инвалидском
+Not ingested here, and why (corpus/sources/rs.md): the RS Уредба о медицинском вјештачењу у пензијском и инвалидском
 осигурању of 71/23 (it presumably replaces 2/13; the only copies, the Ministry's and the Pension Fund's, are 'Print to
 PDF' files whose Cyrillic is drawn as outlines, and the Wayback Machine holds them cut at 1 and 5 MiB), the 103/25
 amendments of the two lists (not found), and the FBiH bylaws (scans, or not found).

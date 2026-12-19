@@ -6,7 +6,7 @@
 The Komisija za koncesije Republike Srpske posts its rulebooks as PDFs written by Word with Calibri and Cambria
 embedded as CID fonts (Identity-H, glyph ids as codes). Their /ToUnicode tables were written as ranges that assume
 consecutive glyph ids, but Calibri has glyphs between some Cyrillic letters, so the tables put 'п' on the glyphs of
-both 'о' and 'п' and 'о' on the glyph of 'њ' (corpus/SOURCES.md, MH-307). The embedded TrueType fonts still carry
+both 'о' and 'п' and 'о' on the glyph of 'њ' (corpus/sources/rs.md, MH-307). The embedded TrueType fonts still carry
 their 'cmap' table, the font's own map from Unicode to glyph id, which agrees with the glyphs drawn: in Calibri
 glyph 0x327 is 'њ', 0x328 'о', 0x32A 'п'. This module takes each glyph's text from that table (inverted) and keeps
 the /ToUnicode text for glyphs the table does not map (none is guessed). A glyph that the cmap maps to several code
