@@ -16,8 +16,9 @@ and the articles in the issue body (`python3 scripts/show.py finding <Id> --blin
 
 A single formalization is the weakest point of the pipeline: two careful formalizations of the same
 provision often differ, sometimes because the provision is disputed, often because one of them dropped
-or merged a condition (a 2026 study, arXiv 2605.25186, found about half of nine models' formalizations
-of the same ten EU provisions not logically equivalent). So a conflict is `certified` only when **two
+or merged a condition (a 2026 study, Vernie and Grabmair, arXiv 2605.25186, §5.2, compared pairs of nine models'
+formalizations of the same ten EU provisions: among the pairs covering more of the provisions' cases, only about half
+were logically equivalent). So a conflict is `certified` only when **two
 formalizations made independently** both prove it.
 
 1. **Formalizing session** (a "Certify" issue): formalizes and proves the conflict (`formalizing.md`), sets
