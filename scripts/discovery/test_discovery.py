@@ -647,6 +647,15 @@ class Answers(unittest.TestCase):
         ("msr-klase-sastav", "čl. 21", "čl. 25 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
         ("zlms-66", "čl. 66 st. 3", "čl. 66 st. 8"): "MH-647: st. 8 is the Agency's own authorisation testing, the narrower case",
         ("zlms-79", "čl. 79 st. 1 tač. e", "čl. 79 st. 2"): "MH-647: st. 2 names only tač. c; tač. e its narrower case for high-risk batches",
+        ("pnp-ms-prijava", "čl. 10 st. 1", "čl. 12 st. 1"): "MH-670: the čl. 10 items a serious misuse could meet exclude it on their words (tač. c only cause, d, e 2, f)",
+        ("pnp-ms-prijava", "čl. 13", "čl. 33 st. 1"): "MH-670: releases of Chapter II (manufacturer) do not reach Chapter VI ('ostalih sudionika')",
+        ("pnp-ms-prijava", "čl. 12 st. 3", "čl. 33 st. 1"): "MH-670: releases of Chapter II (manufacturer) do not reach Chapter VI ('ostalih sudionika')",
+        ("pnp-ms-prijava", "čl. 10 st. 1", "čl. 33 st. 1"): "MH-670: releases of Chapter II (manufacturer) do not reach Chapter VI ('ostalih sudionika')",
+        ("pnp-ms-prijava", "čl. 5 st. 2", "čl. 12 st. 3"): "MH-670: čl. 12 is the act's rule on misuse; st. 3 would have no effect otherwise",
+        ("ppvms-uvoz", "čl. 14 st. 1 tač. c", "čl. 14 st. 2"): "MH-670: st. 2 gives humanitarian and clinical-trial imports to the ministries whatever the need",
+        ("ppvms-uvoz", "čl. 14 st. 1 tač. b", "čl. 14 st. 2"): "MH-670: st. 2 gives humanitarian and clinical-trial imports to the ministries whatever the need",
+        ("ppvms-uvoz", "čl. 14 st. 1 tač. a", "čl. 14 st. 2"): "MH-670: st. 2 gives humanitarian and clinical-trial imports to the ministries whatever the need",
+        ("ppvms-uvoz", "čl. 13 st. 1", "čl. 14 st. 2"): "MH-670: st. 1 releases only from the Agency's consent; the ministries' approval does not contradict it",
     }
 
     def test_no_new_candidates(self):
