@@ -91,6 +91,7 @@ from fractions import Fraction
 import json
 import os
 import re
+from collections import Counter
 import subprocess
 import sys
 import time
@@ -1443,8 +1444,11 @@ def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict,
     out = []
     for f in findings:
         same = [n["act"] == sch["act"] and n["jurisdiction"] == findings_jurisdiction(sch) for n in f["norms"]]
-        arts = {n["article"] for n, ok in zip(f["norms"], same) if ok}
-        if all(c in arts for c in pair):
+        arts = [n["article"] for n, ok in zip(f["norms"], same) if ok]
+        # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair is matched by its
+        # paragraph, and two sentences of one paragraph need that paragraph cited once for each.
+        want = Counter(re.sub(r" (?:sentence|clause) [0-9]+", "", c) for c in pair)
+        if all(Counter(arts)[c] >= k for c, k in want.items()):
             out.append(({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, all(same)))
     return out
 

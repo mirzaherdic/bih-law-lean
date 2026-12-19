@@ -350,6 +350,124 @@
       }
     },
     {
+      "schedule": "usk-pson-41-knj",
+      "pair": [
+        "čl. 41 st. 3 sentence 1",
+        "čl. 41 st. 3 sentence 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          300
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskPson41Knj",
+        "theorem": "BihLaw.Discovery.UskPson41Knj.genuine_c41_3_s1_c41_3_s2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0271",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 3: čl. 41 st. 3 sentence 1 and čl. 41 st. 3 sentence 2 both apply at broj učenika škole = 300 učenik",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+            "article": "čl. 41 st. 3 sentence 1",
+            "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+            "quote": "Škola koja ima do 300 učenika, priznaje joj se 0,33 izvršioca."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+            "article": "čl. 41 st. 3 sentence 2",
+            "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+            "quote": "Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-pson-41-knj: at broj učenika škole = 300 učenik both čl. 41 st. 3 sentence 1 and čl. 41 st. 3 sentence 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the school's number of pupils, a whole count. 'do 300 učenika' and 'od 300 do 600 učenika' are read inclusively ('do', 'od'), 'više od 600 učenika' strictly; the primary standards write 'manje od 250' where they mean below (čl. 11 st. 5), so 'do' is not read as 'manje od'. The outcome is the base share recognised under st. 3; st. 2 says the number is determined by the pupil count, so two different shares for one school clash (Outcomes.exact). The shares čl. 42 st. 2–5 add (classes above the optimum, an inclusion centre, extended stay, adult education) are separate and not on this grid. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "usk-psso-30",
+      "pair": [
+        "čl. 30 st. 3 sentence 1",
+        "čl. 30 st. 3 sentence 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          300
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.UskPsso30",
+        "theorem": "BihLaw.Discovery.UskPsso30.genuine_c30_3_s1_c30_3_s2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0272",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "USK Pedagoški standardi i normativi za srednje obrazovanje čl. 30 st. 3: čl. 30 st. 3 sentence 1 and čl. 30 st. 3 sentence 2 both apply at broj učenika škole = 300 učenik",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+            "article": "čl. 30 st. 3 sentence 1",
+            "url": "https://www.sluzbeniglasnikusk.com/files/63dbf6d14c2aa_02.pdf",
+            "quote": "Škola koja ima do 300 učenika priznaje joj se 0,33 izvršioca."
+          },
+          {
+            "jurisdiction": "canton:Unsko-sanski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+            "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+            "article": "čl. 30 st. 3 sentence 2",
+            "url": "https://www.sluzbeniglasnikusk.com/files/63dbf6d14c2aa_02.pdf",
+            "quote": "Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on usk-psso-30: at broj učenika škole = 300 učenik both čl. 30 st. 3 sentence 1 and čl. 30 st. 3 sentence 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the school's number of pupils, a whole count. 'do 300 učenika' and 'od 300 do 600 učenika' are read inclusively ('do', 'od'), 'više od 600 učenika' strictly; the primary standards write 'manje od 250' where they mean below (čl. 11 st. 5), so 'do' is not read as 'manje od'. The outcome is the base share recognised under st. 3; st. 2 says the number is determined by the pupil count, so two different shares for one school clash (Outcomes.exact). The share st. 4 adds for each class above the optimum is separate and not on this grid. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-zpug-161",
       "pair": [
         "čl. 140 st. 2",
