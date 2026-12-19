@@ -133,7 +133,7 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 
 
 # MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
-# MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method.md, "Deterministic discovery")
+# MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
 CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")

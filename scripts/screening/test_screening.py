@@ -53,9 +53,9 @@ class Passing(Base):
         self.assertEqual(self.errors(), [])
 
     def test_every_technique_in_method_is_checked(self):
-        method = (check.ROOT / "docs/method.md").read_text(encoding="utf8")
+        method = (check.ROOT / "docs/method/candidates.md").read_text(encoding="utf8")
         for t in check.TECHNIQUES:
-            self.assertTrue(f"`{t}`" in method, f"docs/method.md does not name technique `{t}`")
+            self.assertTrue(f"`{t}`" in method, f"docs/method/candidates.md does not name technique `{t}`")
 
     def test_skeleton_must_be_filled(self):
         sk = check.skeleton("MH-9001", ["fixture/zakon-o-primjeru"], root=self.root)

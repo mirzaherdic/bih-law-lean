@@ -124,7 +124,7 @@ impossible was not examined in MH-352; MH-364 did it ("Corpus pilot" below): non
 **Recording.** The finding schema has no aggregate kind and no cross-check contract for a list of norms.
 A joint conflict found in the corpus is not recorded as a finding until (1) a kind is added (for example
 `joint_conflict`, with `norms` of three or more and the proof predicate `GenuineJointConflictAt`), (2)
-`docs/method.md` describes what the second session formalizes blind (the same list of provisions; its
+`docs/method/cross-check.md` describes what the second session formalizes blind (the same list of provisions; its
 own situation, conduct and whole), and (3) `scripts/check_findings.py` accepts it. Until then a pilot
 reports joint conflicts in its PR and `docs/progress.md` only, with no `BIH-` id.
 

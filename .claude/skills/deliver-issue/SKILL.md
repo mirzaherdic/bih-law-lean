@@ -5,10 +5,13 @@ description: Deliver one Linear issue of the BiH law project unattended, from wo
 
 # Deliver an issue (unattended)
 
-No person watches this session and nobody reviews the PR. You plan, do, check, merge and
-report alone. The quality bar is in `docs/method.md`; the plan is in `docs/roadmap.md`;
-lessons from earlier sessions are in `documentation/agent-guidance/README.md`. Read all three
-before you start.
+No person watches this session and nobody reviews the PR. You plan, do, check, merge and report alone.
+
+Every issue reads `docs/method.md` (the core: honesty, proofs, blind review, reading large files by query, the
+module map) and `documentation/agent-guidance/README.md`. Then it reads the modules of `docs/method/` its type
+needs (step 2), in full, and any other module before doing the work it covers. `docs/roadmap.md` is read whole only
+by planning issues; a planned stage reads its item under "Phases" (`sed -n '/^## Phases/,/^## Keeping/p'
+docs/roadmap.md`), and step 4 reads the queue section.
 
 ## 1. Start
 
@@ -28,49 +31,21 @@ then continue from the first unfinished step. If its PR is already merged, go to
 
 ## 2. Do the work
 
-The issue is one stage from `docs/roadmap.md`. For each kind:
+The issue is one stage of `docs/roadmap.md`. Find its type by title; an issue whose work spans types reads the
+modules of each. Modules are in `docs/method/`; the first one listed holds the type's procedure ("Procedure: …"),
+and every rule in the modules applies as written. Read them in full before starting.
 
-- **Sources / ingest**: fetch from official sites only (gazettes, parliaments, governments).
-  Write reusable fetchers in `scripts/corpus/` (Python 3 standard library, or `pip install --user`
-  a small dependency and list it in `scripts/corpus/requirements.txt`). Put text in `corpus/`
-  as `corpus/README.md` says and update `corpus/INDEX.md`. If a site blocks automated access or
-  needs an account, record that in `corpus/SOURCES.md` and use another official source; never
-  use paid databases.
-- **Extract norms**: read every article; write `norms.jsonl`. Quotes are verbatim. Link every paragraph and
-  list item to a norm or a review record and run `python3 scripts/corpus/coverage.py --summary <act dirs>`
-  (`corpus/README.md`, "Coverage by paragraph and list item"); say in the PR what is left unread and why.
-- **Find candidates** (any issue that searches for candidates, also a canton or follow-up one, whatever its
-  body says): compare norms whose situations can overlap (same addressee and action, compatible conditions).
-  Read definitions, scope and transitional articles first. Then screen the acts for every technique of
-  `docs/method.md` "Applicable analysis in every candidate search": finite cases; thresholds, permissions, sets,
-  shares and exceptions (write evidence-linked schedules and run `python3 scripts/discovery/run.py --search`);
-  dead rules; impossible duties; definitions (`scripts/corpus/definitions.py`); gaps; temporal scope; joint
-  compliance. Write the record `documentation/screening/<issue-id-lower>.json`
-  (`python3 scripts/screening/check.py --new <ISSUE-ID> <act dirs>`), each technique `found`,
-  `searched_no_defect`, `not_applicable`, `unsupported` or `deferred` (with the issue that will do it), never
-  "no defect" for what was not searched. Reread each tool hit against the articles before adding it. Add
-  `candidate` findings with all fields; drop pairs that are only FBiH/RS divergences.
-- **Bulk and retrospective runs** (MH-509, MH-525 and any issue that takes its acts from
-  `documentation/ledger/outstanding.jsonl`): use a batch (`documentation/bulk/README.md`). Write or reuse
-  `documentation/bulk/<id>/batch.json`, run `python3 scripts/bulk/batch.py run documentation/bulk/<id>` (after
-  `lake build`), write schedules for the eligible groups of its `REPORT.md` and run it again (only new schedules go to
-  Lean), reread every lead of `candidates.json` into a `REVIEW.md`, then do the techniques without a tool by reading
-  and write the record (`batch.py record` prints a draft). The batch writes no finding; never one issue per act.
-- **Certify**: for each candidate, formalize and prove it as a `GenuineConflict`
-  (`BihLaw/Defeasible.lean`, `docs/method.md`), or set it to `rejected` with the reason (a
-  `Settled` theorem where *lex specialis*, *posterior* or an express clause decides it). At most 5 per issue; leave the rest as candidates. A proven
-  finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …" issue for the
-  findings you proved (`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `docs/method.md`
-  "Cross-check"). Never set `certified` yourself.
-- **Cross-check**: do **not** open the first module (`BihLaw/Findings/<Id>.lean`), the finding's
-  `explanation`, its `FINDINGS.md` entry or the certifying PR until your own
-  `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim and the
-  articles in the issue body. Then compare the two, record differences in `explanation`, and set
-  `lean.cross_check` and `certified`, or send the finding back to `candidate` or `rejected`.
-- **Maintenance**: check the gazettes, apply the amendments, record their dates in `validity`, then run
-  `scripts/maintenance/delta.py` once for the round and do its actions (`docs/method.md`, "Maintenance: amendments";
-  `corpus/MAINTENANCE.md`). One consolidated report; no issue per act.
-- **Bootstrap / tooling / anything else**: do what the issue says, in the smallest change.
+| Type | Read |
+|---|---|
+| Sources / ingest | `corpus-work.md`, `mechanical-errors.md`; `corpus/README.md` (opening, and the parts on your legal order and source: grep it), `corpus/SOURCES.md` for your legal order |
+| Extract norms | `corpus-work.md`; `corpus/README.md` (opening; "Coverage by paragraph and list item") |
+| Find candidates (any issue that searches for candidates, also a canton or follow-up one, whatever its body says) | `candidates.md`, `conflicts.md`, `findings.md`, `defects.md`; `search-tools.md` and `discovery.md` before writing a schedule; `temporal.md` when acts have several versions or dates |
+| Bulk and retrospective runs (MH-509, MH-525, any issue that takes its acts from `documentation/ledger/outstanding.jsonl`) | `candidates.md` ("Procedure: bulk …"), `conflicts.md`, `documentation/bulk/README.md`, `discovery.md`; `findings.md` and `defects.md` before adding a candidate |
+| Certify (batch N) | `formalizing.md`, `conflicts.md`, `findings.md`, `cross-check.md`; `defects.md` for a defect kind; `temporal.md` or `search-tools.md` when the norms need them |
+| Cross-check: BIH-… | `cross-check.md` **first** (what you may not open before your module is committed), `formalizing.md`, `conflicts.md`; `defects.md` for a defect kind |
+| Maintenance | `maintenance.md`, `temporal.md`, `mechanical-errors.md`, `corpus/MAINTENANCE.md` ("Each round") |
+| Plan (review coverage, file the next backlog) | `docs/roadmap.md` |
+| Bootstrap / tooling / anything else | the modules of what you change (`docs/method.md`, "Modules"); do what the issue says, in the smallest change |
 
 If the issue turns out much bigger than one session, finish a coherent part, file the rest
 as new issues (step 4) and say so in the report.
@@ -80,17 +55,14 @@ as new issues (step 4) and say so in the report.
 Run in the worktree, and fix until all pass:
 
 ```bash
-export PATH="$HOME/.elan/bin:$PATH"
-lake build
-python3 scripts/audit/run.py
-python3 scripts/check_findings.py
-python3 scripts/screening/check.py
-python3 scripts/render_report.py && python3 scripts/render_report.py --check
-python3 scripts/ledger/ledger.py && python3 scripts/ledger/ledger.py --check
+python3 scripts/check_all.py
 ```
 
-The ledger rebuild (`documentation/ledger/`, MH-507) picks up your applicable-analysis record and any act you changed;
-commit its files with your work.
+It runs `lake build` (through `$BIH_BURST_ROOT/bin/lake` when set), `scripts/audit/run.py`,
+`scripts/check_findings.py`, `scripts/screening/check.py`, `scripts/render_report.py` then `--check`, and
+`scripts/ledger/ledger.py` then `--check`; one line per passing step, the whole output of a failing one
+(`--ci` adds the rest of CI). The ledger rebuild (`documentation/ledger/`) picks up your applicable-analysis record
+and any act you changed; commit its files with your work.
 
 `scripts/screening/check.py` checks the records are complete and their evidence exists; it does not search
 again, so a green check never stands in for running the tools.
@@ -104,9 +76,11 @@ gazette, quote, and that `applies` encodes all of the article's conditions.
 
 ## 4. Keep the queue alive
 
-Follow "Keeping the queue alive" in `docs/roadmap.md` (`python3 scripts/queue.py list`, then
-`add` as needed), and add one line to `docs/progress.md` in your PR. Do this every time, also
-when the issue is closed without changes; it is how the project keeps running without its owner.
+Follow "Keeping the queue alive" (`sed -n '/^## Keeping the queue alive/,$p' docs/roadmap.md`;
+`python3 scripts/queue.py list`, then `add` as needed), and add one line to `docs/progress.md` in your PR with
+`python3 scripts/progress.py add <ISSUE-ID> "<what changed>"` (do not open the file: it is large, and a cross-check
+may not read the certifying session's line). Do this every time, also when the issue is closed without changes; it
+is how the project keeps running without its owner.
 
 ## 5. Merge
 

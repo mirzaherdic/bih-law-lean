@@ -324,7 +324,7 @@ class Idempotent(Base):
 
 class Repository(unittest.TestCase):
     def test_every_technique_is_documented(self):
-        method = (ledger.ROOT / "docs/method.md").read_text(encoding="utf8")
+        method = (ledger.ROOT / "docs/method/candidates.md").read_text(encoding="utf8")
         readme = (ledger.ROOT / ledger.OUT / "README.md").read_text(encoding="utf8")
         for t in ledger.TECHNIQUES:
             self.assertIn(f"`{t}`", method + readme, t)

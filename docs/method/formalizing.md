@@ -1,0 +1,115 @@
+# Method: formalizing a finding in Lean
+
+Part of the method (`docs/method.md`). Read for every certify and cross-check issue, and before writing any
+module in `BihLaw/Findings/`. Defect kinds add `defects.md`; validity windows add `temporal.md`; tools, `search-tools.md`.
+
+## Procedure: certify
+
+For each candidate of the issue, formalize and prove it as a `GenuineConflict` (`BihLaw/Defeasible.lean`, below; a
+defect kind's predicate, `defects.md`), or set it to `rejected` with the reason (a `Settled` theorem where *lex
+specialis*, *posterior* or an express clause decides it). At most 5 per issue; leave the rest as candidates. A proven
+finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …" issue for the findings you proved
+(`scripts/cross_check_issue.py`, then `scripts/queue.py add`; `cross-check.md`). Never set `certified` yourself.
+
+## Formalizing a candidate
+
+One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
+`BihLaw.Findings.Bih0007`, imported from `BihLaw/Findings.lean`.
+
+1. Choose the smallest situation type `S` and conduct type `C` that captures both norms.
+   Use `structure`s with `Bool`/`Nat` fields named after the articles' own terms.
+2. Write each norm as a `Norm` (`BihLaw/Defeasible.lean`), or as a `Duty` or `Permission` turned
+   into one with `.toNorm`, with its `Source` (exact act title, gazette numbers of the
+   consolidated version you read, article and paragraph) and its priority data (below).
+3. `scope` (`applies` of a `Duty`/`Permission`) must encode **every** condition of the article,
+   including scope and definitions it relies on. Leaving a condition out is the most common way
+   to invent a conflict. Write a doc comment above each norm quoting the conditions you encoded.
+4. Prove the theorem `conflict : GenuineConflict a b` (new formalizations from MH-261 on): a
+   witness situation, the collision in it, and that no reconciling rule decides it (usually one of
+   `unsettled_within_act`, `unsettled_within_act_of_incomparable` for one act's norms whose
+   conditions cross, `unsettled_of_rank_ne`, `unsettled_of_order_ne`,
+   `unsettled_specialis_posterior`). Prove the collision with `fixes_conflict`, or by hand
+   (`omega`, `decide`, `simp`); `dutyConflict_iff` and `permissionConflict_iff` turn a
+   `DutyConflict`/`PermissionConflict` into it. No `sorry`, no `axiom`.
+   For amounts, deadlines, rates and thresholds use the templates of `BihLaw/Patterns/Numeric.lean`
+   (`docs/patterns.md`, MH-350): quantities in exact units (fening, calendar or working days), class
+   bands worded as the article words them, and the lemmas that tell a floor above a ceiling (a clash)
+   from two ceilings or two floors (never a clash between duties).
+5. Above the theorem, a doc comment in English: the witness situation in words, and why it
+   falls under both articles.
+
+## Exceptions, priority rules and open terms
+
+`BihLaw/Defeasible.lean` (MH-261) lets Lean, not prose, separate a collision the legal order
+settles from a genuine conflict. Cross-check modules prove `GenuineConflict` too. A first module
+written before MH-261 keeps its `DutyConflict`/`PermissionConflict` theorem; the cross-check session
+adds a `genuine` theorem to it after the comparison, as BIH-0007 and BIH-0022 show (the norms turned
+into `Norm`s with `.toNorm`, unchanged, and the original theorem reused).
+
+**Exceptions.** Write the article's own conditions in `scope` and each exception written
+elsewhere ('osim ako', 'izuzetno', 'ne primjenjuje se na', a later article carving cases out) as
+an `Exception` in `exceptions`, with its `Source`. A norm an exception defeats in `s` collides with
+nothing in `s` (`not_genuine_of_defeated`). Do not fold an exception into `scope`: kept apart,
+it shows which article removes the case.
+
+**Priority data.** Each `Norm` carries what the four rules need:
+
+| Rule | Prevails | Data |
+|---|---|---|
+| `specialis` | the norm whose `scope` is strictly narrower, same legal order and rank | `scope` |
+| `posterior` | the norm of the later act, same legal order and rank, different acts | `enacted` (`YYYYMMDD` the act entered into force) |
+| `superior` | the higher rank in one legal order; the BiH Constitution over entity and cantonal law (čl. III st. 3 tač. b, built in); a norm a constitution gives priority across orders | `source.rank`, `outranks` (e.g. the Convention and its protocols, čl. II st. 2) |
+| `express` | the norm the other `yields` to ('ako zakonom nije drugačije određeno'), or that `overrides` a norm of its own order and rank ('bez obzira na') | `yields`, `overrides` |
+
+- `Settled a b`: `a` prevails by `specialis`, `posterior` or `express` and no rule points to `b`.
+  That collision is **no defect**: reject the candidate with the theorem.
+- `superior` decides which norm to apply (`Prevails`) but does **not** settle: a bylaw against its
+  law, or an entity norm against the BiH Constitution, is a genuine conflict and a finding (the
+  lower norm is unlawful where it collides). Prove `Prevails` too when it helps the reader.
+- Rules that point opposite ways leave the conflict genuine: an earlier special law against a
+  later general one (`unsettled_specialis_posterior`); a special or later bylaw against a law
+  (`unsettled_of_rank_ne`: specialis and posterior do not reach across ranks).
+- Provisions of one act, amendments included once consolidated, are never ordered by
+  `posterior`; give two norms of one act the same `source.act`.
+- `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
+  keep the model small (a case left unmodelled) can make it look special. Put such restrictions in
+  the situation type, or in both norms alike.
+- Set `yields`/`overrides`/`outranks` only from a clause you read and quote in the norm's doc
+  comment; leave them at their defaults otherwise.
+
+**Open terms.** A condition only a body can decide ('opravdani razlozi', 'javni interes', 'u
+razumnom roku', 'teška povreda') is an `OpenTerm` (the words verbatim, `source`, `decidedBy`, `why`),
+used in `scope` as `t.Holds s`. `Holds` is opaque: nothing about it can be proved, so a theorem
+that needs it takes `Determined [t] witness` (or `t.Holds witness`) as a hypothesis. Such a finding
+is a conflict **if** the body determines the term so, and it says so: list each term in the
+finding's `open_terms` (`term`, `article`, `decided_by`, `why`); `scripts/check_findings.py`
+requires it when the module uses `OpenTerm`, and `FINDINGS.md` prints it. Never encode an open term
+as a plain `Bool` the witness sets to `true`: that hides the determination.
+`BihLaw/Demo.lean` shows each of these on a fictional law.
+
+## Proof integrity
+
+`lake build` checks every proof, but Lean also accepts proofs that are not checked: `sorry` (a warning
+only), a new `axiom`, `native_decide` (the compiler's word, not the kernel's), and metaprograms or options
+that bypass the kernel. `python3 scripts/audit/run.py` (in CI after `lake build`, MH-344) rejects them:
+
+1. A source scan (`scripts/audit/scan.py`, also run by `check_findings.py`) of every `BihLaw/**/*.lean`,
+   ignoring comments and strings: no `sorry`/`admit`, `native_decide`/`+native`, `axiom`, `unsafe`,
+   `implemented_by`/`extern`, `#eval`/`run_cmd`/`elab`/`macro`/`syntax`/`initialize`, `#exit`,
+   `set_option debug.…`; `opaque` only in `BihLaw/Defeasible.lean`.
+2. An audit of the built environment (`scripts/audit/Check.lean.tmpl`): every declaration of a `BihLaw`
+   module depends on no axiom but Lean's standard three (`propext`, `Quot.sound`, `Classical.choice`);
+   none is an axiom or unsafe (the compiler's own auxiliaries aside); opaque constants only from
+   `ALLOWED_OPAQUE` in `run.py`; and every theorem `findings.json` and `lint.json` name exists as a theorem.
+
+**Axioms and open terms differ.** An axiom asserts a proposition without proof; every theorem may use it,
+and it shows only in `#print axioms`. `OpenTerm.Holds` is an opaque *constant*: it asserts nothing, so
+nothing about it can be proved, and a theorem that needs it to hold takes `Determined [t] s` as a
+hypothesis in its own statement, where the reader sees it and the finding lists it in `open_terms`. A new
+opaque constant needs the same reasoning and an entry in `ALLOWED_OPAQUE`; a new axiom is never allowed.
+
+The negative controls (`scripts/audit/test_audit.py`, fictional fixtures in `scripts/audit/fixtures/`) show
+the check works: a fictional conflict and its repaired version (with a proof of no conflict) pass; the
+conflict's proof, unchanged, fails to compile on the repaired norms; and `sorry`, an axiom, `native_decide`
+or `#exit` standing in for that proof is rejected. A passing audit says only that the theorems are proved
+from their statements; whether the statements say what the articles say is the cross-check's job.

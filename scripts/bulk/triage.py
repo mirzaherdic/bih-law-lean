@@ -6,7 +6,7 @@
     python3 scripts/bulk/triage.py --summary ACT_DIR …             # a ranked table instead of JSON
 
 It reads `corpus/<act>/articles.jsonl` (the text) and `norms.jsonl` (each provision's modality) and finds, in each
-paragraph and list item, the **shapes** the tools of `docs/method.md` "Applicable analysis" take:
+paragraph and list item, the **shapes** the tools of `docs/method/candidates.md` "Applicable analysis" take:
 
 - threshold-shaped clauses: an amount in KM, a percentage, a count, a period (days, months, years; an age), or a
   calendar date, with an endpoint word just before it ('do', 'od', 'manje od', 'najmanje', 'preko', …); a deadline

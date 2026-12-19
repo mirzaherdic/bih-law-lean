@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the body of a "Cross-check: BIH-…" issue (docs/method.md "Cross-check") to stdout.
+"""Writes the body of a "Cross-check: BIH-…" issue (docs/method/cross-check.md "Cross-check") to stdout.
 
   cross_check_issue.py BIH-0007 BIH-0008 … > /tmp/body.md
   queue.py add --title "Cross-check: BIH-0007, BIH-0008" --body-file /tmp/body.md
@@ -63,7 +63,7 @@ def body(ids: list[str], findings: dict | None = None) -> str:
     if findings is None:
         findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
     dirs = corpus_dirs()
-    out = ["Second, independent formalization of the findings below (`docs/method.md`, \"Cross-check\"). "
+    out = ["Second, independent formalization of the findings below (`docs/method/cross-check.md`). "
            "A finding is `certified` only when two formalizations made independently both prove it (the conflict, "
            "or for a dead rule, an impossible duty or a definition defect the defect).", "",
            "**Do not open the first formalization before your own builds**: not `BihLaw/Findings/<Id>.lean`, not "
@@ -86,12 +86,12 @@ def body(ids: list[str], findings: dict | None = None) -> str:
     out += ["### Steps", "",
             "1. For each finding, write `BihLaw/Findings/<Id>CrossCheck.lean` (namespace "
             "`BihLaw.Findings.<Id>CrossCheck`, imported from `BihLaw/Findings.lean`) following \"Formalizing a "
-            "candidate\" in `docs/method.md` (for a dead rule, an impossible duty or a definition defect also "
-            "\"Defects other than conflicts\"), and prove what each finding's \"Prove\" line says. Commit it before step 2.",
+            "candidate\" in `docs/method/formalizing.md` (for a dead rule, an impossible duty or a definition defect also "
+            "\"Defects other than conflicts\" in `docs/method/defects.md`), and prove what each finding's \"Prove\" line says. Commit it before step 2.",
             "2. Only then open the first module and the explanation, and compare: both must prove it, and their "
             "`applies` must cover the same legal conditions (for an impossible duty also the same compliance "
             "condition and witness situation class; for a definition defect the same definitions, scope and "
-            "reading, and the same failure; `docs/method.md` \"Cross-check\"). Write every difference in the "
+            "reading, and the same failure; `docs/method/cross-check.md`). Write every difference in the "
             "finding's `explanation`.",
             "3. If both prove it and no condition one of them leaves out removes it: set "
             "`lean.cross_check` (`module`, `theorem`, `issue`) and status `certified`. Otherwise set it back to "
@@ -117,7 +117,7 @@ def main() -> int:
             print(f"{i}: no such finding", file=sys.stderr)
         for i in unprovable:
             print(f"{i}: kind {findings[i]['kind']} has no Lean proof predicate and cross-check contract yet "
-                  "(docs/method.md \"Defects other than conflicts\")", file=sys.stderr)
+                  "(docs/method/defects.md \"Defects other than conflicts\")", file=sys.stderr)
         return 2
     sys.stdout.write(body(ids))
     return 0

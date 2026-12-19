@@ -1,7 +1,7 @@
 # Applicable-analysis records (MH-506)
 
 One JSON file per issue that searches for candidates, `<issue-id-lower>.json`, saying for every technique of
-`docs/method.md` "Applicable analysis in every candidate search" what was done on which provisions: `found`,
+`docs/method/candidates.md` "Applicable analysis in every candidate search" what was done on which provisions: `found`,
 `searched_no_defect`, `not_applicable`, `unsupported` or `deferred`. `scripts/screening/check.py` validates the
 records in CI; it never searches.
 

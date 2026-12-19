@@ -320,7 +320,7 @@ def report(directory: Path, root: Path, snap: dict, prog: dict, screen: list[dic
         new = [r for r in amend if r["status"] == "linted" and r["counts"]["new"]]
         L += [f"Linted acts with defects only after the amendment: {len(new)}"
               + ("" if not new else " (" + ", ".join(f"`{r['act']}` {r['counts']['new']}" for r in new) + ")")
-              + ". Mechanical errors are never findings (`docs/method.md`, \"Mechanical errors\").", ""]
+              + ". Mechanical errors are never findings (`docs/method/mechanical-errors.md`, \"Mechanical errors\").", ""]
     # findings
     by = Counter(); flag = Counter()
     for r in screen:

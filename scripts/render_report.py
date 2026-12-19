@@ -33,7 +33,7 @@ def norm_ref(f: dict, i: int) -> str:
 
 
 def defect_lines(f: dict) -> list[str]:
-    """The claim of a defect kind (docs/method.md "Defects other than conflicts"), field by field."""
+    """The claim of a defect kind (docs/method/defects.md "Defects other than conflicts"), field by field."""
     defect = f.get("defect")
     if not defect or f["kind"] not in DEFECT_LABELS:
         return []
@@ -75,7 +75,7 @@ def render(findings: list[dict]) -> str:
            "**Certified** means a Lean theorem proves the conflict (or the defect) on the formal versions of the cited "
            "articles. "
            "**Cross-checked** means a second formalization, written in a separate session without seeing the first, "
-           "proves it too (`docs/method.md`, \"Cross-check\"); every certified finding is cross-checked. "
+           "proves it too (`docs/method/cross-check.md`, \"Cross-check\"); every certified finding is cross-checked. "
            "It is not legal advice: check each citation and quote against the official gazette.", "",
            "Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead "
            "rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven "

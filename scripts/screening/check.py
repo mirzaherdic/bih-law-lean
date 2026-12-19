@@ -7,7 +7,7 @@
 
 Every issue that searches for candidates (a domain or canton "Find candidates" stage, a discovery run, a
 retrospective sweep) writes one record, `documentation/screening/<issue-id-lower>.json`, that says for each
-technique of `docs/method.md` "Applicable analysis" what was done on which provisions:
+technique of `docs/method/candidates.md` "Applicable analysis" what was done on which provisions:
 
   found               searched, and the search produced candidates (`findings` new in this issue, `related`
                       ones already recorded)
@@ -270,7 +270,7 @@ def check_all(root: Path = ROOT, stale: list[str] | None = None) -> list[str]:
     for fid, f in findings.items():
         if f.get("found_at", "") >= ENFORCED_FROM and fid not in listed.get(f.get("found_in"), set()):
             errs.append(f"{fid}: found in {f.get('found_in')} on {f.get('found_at')} but not listed under `findings` in "
-                        f"{RECORDS}/{str(f.get('found_in')).lower()}.json (docs/method.md \"Applicable analysis\")")
+                        f"{RECORDS}/{str(f.get('found_in')).lower()}.json (docs/method/candidates.md \"Applicable analysis\")")
     return errs
 
 

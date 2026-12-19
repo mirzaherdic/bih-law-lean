@@ -81,7 +81,7 @@ JOINT_PILOTS = {
         "result": "jointly compliable for every situation the texts allow (one witness composition per body)",
     },
 }
-# Techniques with no tool here: the session does them by reading (docs/method.md, "Applicable analysis").
+# Techniques with no tool here: the session does them by reading (docs/method/candidates.md, "Applicable analysis").
 AGENT_TECHNIQUES = {
     "semantic": "the ordinary pairwise reading; never replaced by a tool",
     "impossible_duty": "reading: what complying means and which provision makes it impossible (BihLaw/Defects.lean)",
