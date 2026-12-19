@@ -1,0 +1,217 @@
+{
+ "issue": "MH-675",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o doprinosima (35/98 … 33/25) within the act and against the Zakon o porezu na dohodak and its Pravilnik o primjeni, the Zakon o Poreznoj upravi FBiH, the Zakon o penzijskom i invalidskom osiguranju and the Zakon o zdravstvenom osiguranju: candidates BIH-0593 to BIH-0595",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-doprinosima",
+   "fingerprint": "15ebae706c892dc28a95c2598385515e14bcd2e35d0ae2a77427f2125d3f83cd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
+   "fingerprint": "aedec85cc44fc974d6cc2670d1e8b8b9ca97c911b15253e3349f0017770a5ef6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read here only against the Zakon o doprinosima: every provision that mentions contributions, the specification or an annual or monthly report (čl. 1, 10 st. 5, 17 st. 6, 21, 22, 29, 31–35, 39 st. 3–4, 52, 53, 55, 57, 75, 83) and its deadlines; the rest of the rulebook was not searched in this issue."
+  },
+  {
+   "dir": "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "33e5e6f88cb8373b1223c7bed75bbeb4aa36738b83d0497f467de10f10868494",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read here only against the Zakon o doprinosima: the provisions on the insured, increased service and contributions (čl. 2 tač. e, 11, 23, 30–35, 41, 42, 126, 127); the rest of the act was not searched in this issue."
+  },
+  {
+   "dir": "fbih/zakon-o-zdravstvenom-osiguranju",
+   "fingerprint": "e375fd3e9b1de40a8c5516735f3e236493def0c738d52972a6aa09c263c2d30f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read here only against the Zakon o doprinosima: the chapter on funds (čl. 80–87), the insured posted abroad (čl. 19 tač. 2, 23, 41, 56) and the penal provisions on contributions (čl. 111–115); the rest of the act was not searched in this issue."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-doprinosima",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o doprinosima čl. 11 st. 3 (annual data on contributions, tax and income to each payer and the Tax Administration by the end of January) against Pravilnik o primjeni Zakona o porezu na dohodak čl. 33 st. 1, 2, 5, 6 (GIP-1022 to the employee by the end of February) and čl. 35 (annual overview of other self-employment fees with the health and pension contributions to the recipient by the end of February), with Zakon o porezu na dohodak čl. 12 st. 4 and čl. 28 st. 2–3"
+    ],
+    "findings": [
+     "BIH-0593",
+     "BIH-0594"
+    ],
+    "note": "(The Zakon o porezu na dohodak, not extracted, is read here as a partner only.) The law's annual statement (čl. 11 st. 3) and the rulebook's two annual reports carry the same data to the same persons for the same year, the rulebook a month later. Added as low-severity candidates with the doubt written in each: read as separate duties (the data in any document by the end of January, the form by the end of February) nothing collides, as in BIH-0088; the collision needs the form to be how the data reach the payer and the rulebook's 'najkasnije do kraja februara' to be a permission (the reading of BIH-0571). Zakon o porezu na dohodak čl. 28 st. 3 (the law's own end-of-February certificate) covers salaries and tax deductions only, not contributions. The monthly reports (law čl. 28 st. 2, rulebook čl. 31 MIP-1023 'do 15. u mjesecu za protekli mjesec') and the per-payment specification of Zakon o doprinosima čl. 11a ('istog, a najkasnije narednog dana od dana isplate') are different documents with different periods, each meetable: no candidate."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the Zakon o doprinosima within itself, every article (čl. 1–23 with 6a, 10a, 10b, 11a, 11b, 14a–14c, 17a, 20a)"
+    ],
+    "note": "Read in full (33 entries, 127 norms), definitions and scope first (čl. 1, 4, 5 st. 5–7, 6a). Pairs read and dropped: čl. 16 st. 1 tač. 2 (a natural person who does not pay by the 10th, 'član 11. st. 1.b) i c)', 1.000–5.000 KM) against čl. 16 st. 2 (a contributor-insured person 'koji sam za sebe plaća doprinose' who does not pay in time, 'član 11. tačka b)', 500–2.000 KM): both describe one conduct in one article, but st. 2 is strictly narrower (every person in it is a natural person paying under čl. 11 st. 1 tač. b; tač. 2 also reaches the employee of a non-resident whose employer pays for him under tač. c, who does not pay for himself), so lex specialis gives st. 2 for self-payers and tač. 2 keeps the tač. c cases; no candidate (unlike BIH-0096, whose scopes crossed). Čl. 11 st. 4 (contributions at the čl. 10 rates due with the salary) against st. 1 tač. b (the employee of a non-resident pays by the 10th of the next month): tač. b is the narrower rule for self-paying employees; and paying by the earlier day honours both. Čl. 11 st. 5–6 (unpaid salary: calculate and pay by the last day of the month the salary fell due) against st. 4: different situations (salary not paid / paid). Čl. 10 tač. 2 (employer's maximum rates on the base 'član 8.') against čl. 10b (19,50 %, 14,50 %, 2,00 % on the base of čl. 8 st. 2): čl. 10b opens 'Izuzetno', an express exception; the totals agree (36 %). Čl. 10a (rates on the base of čl. 6 tač. 11) against čl. 10: čl. 10 names tač. 1–10 and 12 only. Čl. 8 st. 3 (the base of the payer of other self-employment receipts: 'primanja koja se isplaćuju') against čl. 10a tač. 2 (the payer's 6 % on the base of čl. 6 tač. 11, the receipt reduced by the tax-recognised expense): čl. 10a, which opens 'Izuzetno' and names only the receipts of čl. 6 tač. 11, is the narrower rule; čl. 8 st. 3 also reaches occasional employment. Čl. 7 st. 1 (floor: minimum wage), st. 2 ('Izuzetno', part time up to four hours: 50 %) and st. 3 (posted workers: the average salary): floors, all met by the highest, and st. 2 is an express exception. Čl. 6 tač. 10 and čl. 7 st. 1: čl. 7 st. 1 covers tač. 1–9 only. Čl. 9 st. 2 against čl. 6a st. 1: consistent (both follow the income tax treatment). Čl. 1 st. 2 (cantons may not introduce kinds or new rates) and st. 3 (competent bodies set rates up to the maximum): read together. References as printed (mechanical errors recorded at ingest, not listed here): čl. 10 tač. 4 and čl. 20 st. 3 cite čl. 7 st. 4, which 33/25 renumbered as st. 3 (posted workers): read so, the Government's power under tač. 4 keeps its subject, and čl. 20 st. 3 is a 2008 publication duty that is spent; čl. 9 st. 3 'stavom 1.' (since 33/25 the general sentence on the insurance period): on either reading st. 3 only sends the contributions from other sources of certain insured to the insurance regulations, as čl. 5 st. 4 and čl. 8 st. 5 do, so no norm collides; čl. 11b and 14c cite 'člana 1. stav 1. tač. b) i c)' (meant: čl. 11 st. 1 tač. b and c), routing and records, no collision; čl. 15 st. 1 tač. 3 and čl. 16 st. 1 tač. 2 cite čl. 11 st. 1 tač. b and c correctly (tač. c is a permission of the non-resident employer, the fine is on the natural person); čl. 7 st. 3 'člana 4. tačka 1.' (meant čl. 4 st. 2 tač. 1). Čl. 5 st. 1 al. 4 ('ako nije obavezno osigurano … ili ako međunarodnim ugovorom nije drugačije određeno') is read as two exceptions, each excluding, as in Zakon o penzijskom i invalidskom osiguranju čl. 11 tač. g; čl. 9 st. 1 ties the obligation to the insurance period."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima",
+     "fbih/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "fbih/zakon-o-zdravstvenom-osiguranju",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o zdravstvenom osiguranju čl. 80, 83–87, 111–114 against Zakon o doprinosima čl. 1, 4, 5, 6–11, 15–16, 21",
+     "Zakon o penzijskom i invalidskom osiguranju čl. 2 tač. e, 11 tač. g, 30–35, 126, 127 against Zakon o doprinosima čl. 4 st. 1 tač. 1.2, 5 st. 1, 10 tač. 3",
+     "Zakon o Poreznoj upravi FBiH čl. 1, 3, 20, 27, 36, 41, 43–48, 68, 84, 88 against Zakon o doprinosima čl. 11a, 13, 14, 14a, 16 st. 1 tač. 4",
+     "Zakon o porezu na dohodak čl. 11, 12, 28 st. 2, 29 st. 4, 30, 31 and Pravilnik o primjeni čl. 21, 22, 29, 31, 39 st. 3–4, 52, 53, 57 against Zakon o doprinosima čl. 5, 6, 6a, 8 st. 2–3, 9 st. 2, 10a, 11"
+    ],
+    "note": "The Zakon o porezu na dohodak and the Zakon o Poreznoj upravi FBiH have no norms.jsonl yet, so they are not acts of this record; the provisions of theirs named here were read in articles.jsonl as partners of the Zakon o doprinosima only, and a search of those acts themselves waits for their extraction. Health insurance law: čl. 87 st. 2 (health care of a contributor who has not paid is suspended, except emergencies) against Zakon o doprinosima čl. 11 st. 8 (rights may not be reduced when the obligor has not paid 'ukoliko posebnim zakonom nije drugačije uređeno'): the yielding clause settles it in favour of the special law; and st. 8 concerns payers of st. 4 and 5 (mostly employers paying for the insured). ZZO čl. 84 and 85 (the canton's legislature sets base, manner and rates, also of the 'dodatni doprinos za korišćenje zdravstvene zaštite u inozemstvu', čl. 80 tač. 8) against Zakon o doprinosima čl. 10 tač. 4 (the Government sets the special health contribution for health care abroad): same rank, different acts; čl. 10 tač. 4 (written by 14/08, read on čl. 10's rewriting recorded in meta.json) is later than ZZO čl. 84–85 (30/97, never amended) and no broader, so lex posterior settles it. ZZO čl. 83 ('propisi o porezima građana' for base and payment of salary contributions) is a 1997 rule whose application Zakon o doprinosima čl. 21 ends ('prestaje primjena propisa kojima je … bilo uređeno obračunavanje i plaćanje doprinosa'), and the later law governs. The kinds of ZZO čl. 80 tač. 6, 7 and 9 (events, author's rights, farm land rent) fall under Zakon o doprinosima čl. 4 st. 2 tač. 3 and čl. 5 st. 4, 8 st. 5 (other sources under the insurance regulations), introduced by a federal law, not by a canton: čl. 1 st. 2 is not breached. Fines: ZZO čl. 111 tač. 1–2 (500–2.000 KM, not calculating or paying the health contribution from salaries), čl. 113 tač. 1, čl. 114 tač. 1 (250–400 KM, a farmer not paying his health contribution) against Zakon o doprinosima čl. 15 st. 1 tač. 1, 16 st. 1 tač. 1–2 and st. 2: different offences (the health contribution alone and with no day, against all contributions by a fixed day), so one conduct may be both offences and the general misdemeanour law (not in corpus/, not read) decides how concurrent offences are punished; no court is asked by these texts to keep one fine within two ranges for one offence (as BIH-0018, different conduct). Pension law: čl. 126 sends contributions to a special law; čl. 127 ('Stopa doprinosa … uvećava se aktuarski neutralno, a što će se urediti posebnim zakonom') is a mandate for a future law, and whether 2–6 % (Zakon o doprinosima čl. 10 tač. 3) is actuarially neutral is an open term no text decides: no candidate. Tax Administration law: čl. 43 st. 2–3 (compulsory collection only after a payment order is served and unpaid) against Zakon o doprinosima čl. 14a (on non-payment in time the Tax Administration 'će donijeti rješenje o prinudnoj naplati'; st. 2 may collect on it): čl. 14a sets no day and does not exclude the payment order, so the order and then the decision honour both; ZPU čl. 1 and 36 st. 3 make it the procedure for contributions. Interest: Zakon o doprinosima čl. 13 and ZPU čl. 68 both send to the law on the rate of default interest on public revenue, from the due day: consistent. ZPU čl. 84 and 88 (tax returns and documents 'propisanim poreznim zakonima') against Zakon o doprinosima čl. 16 st. 1 tač. 4 (the specification): ZPU čl. 1 names the tax laws and the contribution laws apart, and čl. 16 st. 1 tač. 4 is the narrower offence for the contribution specification. Income tax: Zakon o doprinosima čl. 9 st. 2 and čl. 6a st. 1 follow the income tax treatment of receipts; the rulebook's net-to-gross coefficient (čl. 22) uses the employee rates, which 33/25 did not change; rulebook čl. 39 st. 4 and 57 cite čl. 10 tač. 2 and čl. 10a tač. 1 correctly; the self-employed's income tax advance by the 15th (law čl. 29 st. 4, rulebook čl. 53 st. 3) and contributions by the 10th (Zakon o doprinosima čl. 11 st. 1 tač. b) are different payments, each meetable."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o doprinosima čl. 8 st. 2 tač. a–g by the kind of activity, the way income is determined for income tax and the low-accumulation traditional craft or taxi feature of tač. d (schedule fbih-zod-8, 24 feature assignments)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zod-8.json",
+     "BihLaw/Discovery/FbihZod8.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zod-8"
+    ],
+    "note": "Fresh Lean search over every assignment. With tač. d as an exception to tač. c ('izuzetno'): no overlap; the noexc variant shows the one collision the exception removes (tač. c against d for a traditional craft or taxi on a lump sum, settled: d is narrower). Raw gaps on the domain 'Osnovica za obračun doprinosa poduzetnika je:' reread and dropped: a free profession with the 'trad' feature (tač. d is for crafts only; not a situation of the act); a craft, a free profession or a sole trader paying no income tax (only farmers may be outside income tax, Zakon o porezu na dohodak čl. 12 st. 5; no other exemption found in the law or the rulebook); a sole trader on a lump sum: the rulebook grants the lump sum only to taxpayers carrying on 'samostalne djelatnosti obrta i djelatnosti srodnih obrtničkim', retail outside a shop among them (Pravilnik o primjeni čl. 52 st. 1 tač. d), so such a trader determines income as a craft and tač. c gives his coefficient (0,55); tač. g covers sole traders on books. The doubt left (whether 'djelatnosti srodnih obrtničkim' is 'samostalne djelatnosti obrta' in tač. c) is a reading, not a gap the text fixes, so no candidate."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "provisions": [
+     "čl. 10 st. 1 tač. 3 tač. a–c (months credited for 12 months of effective work: 'kao 14', 'kao 15', 'preko 15 mjeseci staža')",
+     "čl. 6 tač. 10 and čl. 20a (wage up to 85 % / 60 % of the average net wage)",
+     "čl. 7 st. 1–3 (floors of the base: the minimum wage, 50 % of it for part time up to four hours, the average salary)",
+     "čl. 10, 10a, 10b (percentages of the base)",
+     "čl. 11 st. 1 tač. b–c, st. 4–7, čl. 11a, 14b (days counted from the salary payment or the month)",
+     "čl. 15–17 (fine ranges)"
+    ],
+    "note": "Material the grid does not take: an exact count with no endpoint word ('kao 14 mjeseci'; run.py's endpoint check knows no word for eq, so a schedule written for čl. 10 tač. 3 failed validation and was dropped); a wage against a share of another measure (čl. 6 tač. 10, 20a); floors as shares of another measure (čl. 7: a bound outcome takes ceilings only); rates as computed values; deadlines computed from another date; fine ranges as outcomes with no measure in the conditions. Read by hand instead (semantic entries): čl. 10 tač. 3 gives three disjoint degrees (14, 15, more than 15) one rate each, no overlap, and degrees of 13 months or fractions have no rate, but the degrees are set outside the act (Zakon o penzijskom i invalidskom osiguranju čl. 33–34), so no gap the text fixes; čl. 20a ended on 31.12.2022; čl. 7 floors are all met by the highest; the fine ranges of čl. 16 st. 1 tač. 2 and st. 2 are settled by specialis."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every provision of the Zakon o doprinosima, in particular čl. 5, 8 st. 2, 9 st. 3, 10 tač. 4, 11 st. 1, 11b, 14c, 15, 16, 20, 20a"
+    ],
+    "note": "Read for conditions that can never hold together. Čl. 10 tač. 4 cites a paragraph čl. 7 no longer has (33/25 renumbered st. 4 as st. 3): a reference error recorded at ingest; read with the renumbering, the power has its subject (posted workers), and a power is not a rule with conditions; čl. 20 st. 3 was meetable in 2008 and is spent, not dead; čl. 20a ended on 31.12.2022; čl. 11b, 14c cite points čl. 1 lacks (routing and records, read as čl. 11 st. 1 tač. b and c); čl. 8 st. 2 tač. d joins 'samostalno obavljaju … za nisko akumulacijske djelatnosti … i taksi djelatnosti' with 'samostalne djelatnosti obrta … paušalno': satisfiable together (a traditional craft or taxi service on a lump sum). No candidate."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 20 st. 1 (rewritten by 14/08) with čl. 23",
+     "the deadlines of čl. 11 st. 1–7, 11a, 14b, 20 st. 2–3"
+    ],
+    "findings": [
+     "BIH-0595"
+    ],
+    "note": "Čl. 20 st. 1, as 14/08 rewrote it (a rulebook within 60 days, where 35/98 asked for an instruction within ten days), counts its period 'od dana stupanja na snagu ovog Zakona': read in the act, from 11 September 1998, so the period ended on 10 November 1998, ten years before the duty in this wording existed (the pattern of BIH-0429, BIH-0447, BIH-0514): BIH-0595. The other deadlines are meetable: čl. 11 st. 1 tač. b–c and st. 4–7 run from the month or the salary payment, čl. 11a ('istog, a najkasnije narednog dana od dana isplate') from the payment the payer makes, čl. 11 st. 3 to the end of January for the year before, čl. 14b eight days from the payment, čl. 20 st. 2 each year by 31 December, čl. 20 st. 3 by 31 December 2008, after 14/08 entered into force."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 5 st. 5–7 (rezident Federacije), čl. 6a st. 1 (plaća), čl. 6a st. 2 (prosječna plaća), čl. 4 st. 1 (obavezni doprinosi)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-doprinosima"
+    ],
+    "note": "The tool found one definition (čl. 5 st. 5, 'Rezidentom Federacije … smatra se'), no circle, no pair. Read by hand: st. 6 and 7 add persons to the resident status ('Status rezidenta ima i'), an extension the three paragraphs give together, satisfiable and determinate; 'Plaća iz čl. 6., 7. i 8.' (čl. 6a st. 1) and 'Prosječna plaća' (st. 2) are each defined once, without circles; 'obavezni doprinosi' (čl. 4 st. 1) once. No candidate."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 st. 1 (the system of compulsory contributions), čl. 4–11 (kinds, payers, bases, rates, payment)"
+    ],
+    "note": "Express domain: čl. 1 st. 1 ('Ovim zakonom uređuje se sistem obaveznih doprinosa …'). Read for payers without a base or rate and bases without a rate: čl. 5 payers map to bases in čl. 6–8 (čl. 6 tač. 12 and čl. 8 st. 5 are residual rules sending to the insurance regulations) and rates in čl. 10, 10a, 10b; the entrepreneur's base is searched by the grid (finite_case entry; no gap kept); the additional contribution's degrees are set outside the act (threshold_grid entry). No candidate."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-doprinosima",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o doprinosima čl. 20 st. 3, 20a, 21, 22, 23, the 33/25 changes (čl. 7, 8 st. 3, 9, 10 tač. 2, 10b, 15) applied from 1. 7. 2025, the 14/08 changes applied from 1. 1. 2009",
+     "Pravilnik o primjeni čl. 10 st. 5, 17 st. 6, 22, 31 st. 3, 39 st. 3–4, 57, which cite the law in its version to 4/21"
+    ],
+    "note": "Read for norms that may not govern at the same time. The corpus holds the version in force since 1. 7. 2025; earlier versions are not in corpus/ and were not compared with each other. Čl. 20a ended on 31.12.2022, before 6/23 rewrote čl. 6 tač. 10, so the two never govern one day in their current words; čl. 20 st. 3 governed only the bases for 2009; čl. 22 (contributions are calculated under the rules in force when the obligation arises) decides the version for each payment. The rulebook cites the law by its gazette list up to 4/21; the provisions it cites (čl. 4, 5 st. 3, 10 tač. 2, 10a tač. 1, 11 st. 2) were not renumbered by 6/23 or 33/25, and its net-to-gross coefficient depends on the employee rates, which 33/25 left unchanged. BIH-0595's dates come from meta.json and the register pages. No meta.json of these acts carries a validity block, so no generated validity module was used."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-doprinosima"
+    ],
+    "note": "No several duties on parts of one whole: the rates are maxima or fixed rates of separate contributions on one base each, and no quota or composition rule divides one measure among several duties (the totals of čl. 10 tač. 1–2 and čl. 10b agree, 36 %)."
+   }
+  ]
+ }
+}
