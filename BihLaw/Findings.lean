@@ -746,6 +746,11 @@ import BihLaw.Findings.Bih0589
 import BihLaw.Findings.Bih0590
 import BihLaw.Findings.Bih0591
 import BihLaw.Findings.Bih0592
+import BihLaw.Findings.Bih0588CrossCheck
+import BihLaw.Findings.Bih0589CrossCheck
+import BihLaw.Findings.Bih0590CrossCheck
+import BihLaw.Findings.Bih0591CrossCheck
+import BihLaw.Findings.Bih0592CrossCheck
 import BihLaw.Findings.Bih0593
 import BihLaw.Findings.Bih0594
 import BihLaw.Findings.Bih0595
