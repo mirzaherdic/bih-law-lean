@@ -151,6 +151,46 @@ def sentences(text: str) -> list[str]:
     return SENTENCE_END.split(text.strip())
 
 
+LETTER_ITEM = re.compile(r"^[a-zčćšđž]\)")
+NUMBER_ITEM = re.compile(r"^[0-9]+\)")
+
+
+def item_text(lines: list[str], item: str) -> str | None:
+    """A list item's text (MH-647): its line and the lines after it up to the next item of its kind (for a lettered
+    item, the next lettered one; for a numbered item, the next numbered or lettered one), so an item whose case is
+    printed on the lines below its class ('a) Klasu I;' / 'Ako se upotrebljavaju …') is read whole, with its
+    sub-items."""
+    start = next((i for i, ln in enumerate(lines) if ln.startswith(f"{item})")), None)
+    if start is None:
+        return None
+    stops = (LETTER_ITEM,) if LETTER_ITEM.match(lines[start]) else (LETTER_ITEM, NUMBER_ITEM)
+    out = [lines[start]]
+    for ln in lines[start + 1:]:
+        if any(p.match(ln) for p in stops):
+            break
+        out.append(ln)
+    return " ".join(out)
+
+
+def lead_in(arts: dict, cite: str) -> str | None:
+    """The lead-in of the list a cited item belongs to (MH-647): the text of its paragraph (or article) before the
+    first lettered item ('Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju
+    se u:'), whose words apply to each item. None for a citation that names no item."""
+    m = CITE.match(cite)
+    if not m or not m.group(3) or m.group(4) or m.group(5):
+        return None
+    whole = locate(arts, cite.split(" tač. ")[0])
+    if whole is None:
+        return None
+    lines = whole.split("\n")
+    head = []
+    for ln in lines:
+        if LETTER_ITEM.match(ln.strip()):
+            break
+        head.append(ln.strip())
+    return " ".join(head) if len(head) < len(lines) else None
+
+
 def locate(arts: dict, cite: str) -> str | None:
     """The text of an article, paragraph (`st.`) or list item (`tač.`), or None if it does not exist."""
     m = CITE.match(cite)
@@ -158,20 +198,30 @@ def locate(arts: dict, cite: str) -> str | None:
         return None
     paras = arts[m.group(1)]
     if not m.group(2):
-        return " ".join(paras)
-    start = next((i for i, p in enumerate(paras) if p.startswith(f"({m.group(2)})")), None)
-    if start is None:
-        return None
-    block = [paras[start]]
-    for p in paras[start + 1:]:
-        if re.match(r"^\(\d+\)", p):
-            break
-        block.append(p)
+        if not m.group(3):
+            return " ".join(paras)
+        block = paras  # MH-647: an item of an article without numbered paragraphs ('čl. 12 tač. a')
+    elif not any(re.match(r"^\(\d+\)", p) for p in paras):
+        # MH-647: an article whose paragraphs carry no numbers ('(1)'): 'st. 2' is its second paragraph, as norms.jsonl
+        # and coverage.py count them (the FBiH professional exam rulebook 9/06)
+        n = int(m.group(2))
+        if not 1 <= n <= len(paras):
+            return None
+        block = [paras[n - 1]]
+    else:
+        start = next((i for i, p in enumerate(paras) if p.startswith(f"({m.group(2)})")), None)
+        if start is None:
+            return None
+        block = [paras[start]]
+        for p in paras[start + 1:]:
+            if re.match(r"^\(\d+\)", p):
+                break
+            block.append(p)
     if not m.group(3):
         text = " ".join(block)
     else:
         lines = [ln.strip() for p in block for ln in p.split("\n")]
-        text = next((ln for ln in lines if ln.startswith(f"{m.group(3)})")), None)
+        text = item_text(lines, m.group(3))
     if m.group(4) and text is not None:
         ss = sentences(text)
         n = int(m.group(4))
@@ -758,7 +808,13 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
             problems += lp
             if lp:
                 continue
-            if len(lit) > 3:  # the words are in a provision a threshold of this alternative refers to
+            if len(lit) > 3 and lit[3] == "lead-in":  # MH-647: the words of the lead-in of the item's list
+                li = lead_in(arts, rule["cite"])
+                if li is None:
+                    problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} cite the lead-in, but {rule['cite']} names no item of a list with one")
+                elif norm_ws(lit[2]) not in norm_ws(li):
+                    problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} ('{lit[2]}') are not in the lead-in of {rule['cite']}")
+            elif len(lit) > 3:  # the words are in a provision a threshold of this alternative refers to
                 lt = locate(arts, lit[3]) if lit[3] in refs else None
                 if lt is None:
                     problems.append(f"{label}: the words for {lit[0]} = {lit[1]!r} cite {lit[3]}, which no threshold of the alternative refers to")
@@ -809,10 +865,18 @@ def check_rule(rule: dict, arts: dict, units: dict, outcome: dict, label: str, f
         pass  # check_contrario: the outcome the words state is the other value's
     else:
         labels = {v["ctor"]: v["label"] for v in outcome["values"]}
+        # MH-647: a value the act prints in several ways ('Klasu IIb', 'Klasu IIB', 'Klasu II b') lists the others in
+        # `spellings`; each is matched as a whole word, so 'Klasu I' is not found in 'Klasu IIa'
+        spell = {v["ctor"]: v.get("spellings", []) for v in outcome["values"]}
+        # MH-647: an item's outcome may be named in the lead-in of its list ('Kontrola kvaliteta lijekova koju obavlja
+        # Kontrolna laboratorija Agencije je: … c) …')
+        ql = q + " " + norm_ws(lead_in(arts, rule["cite"]) or "")
         if rule["out"] not in labels:
             problems.append(f"{label}: outcome {rule['out']} is not a declared value")
-        elif labels[rule["out"]] not in q:
-            problems.append(f"{label}: outcome label '{labels[rule['out']]}' is not in the quote")
+        elif spell[rule["out"]] and not any(re.search(re.escape(w) + r"(?![A-Za-z])", ql) for w in [labels[rule["out"]]] + spell[rule["out"]]):
+            problems.append(f"{label}: no spelling of outcome '{labels[rule['out']]}' is in the quote or its lead-in")
+        elif not spell[rule["out"]] and labels[rule["out"]] not in ql:
+            problems.append(f"{label}: outcome label '{labels[rule['out']]}' is not in the quote or its lead-in")
     return problems
 
 

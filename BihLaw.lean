@@ -17,6 +17,7 @@ import BihLaw.Maintenance
 import BihLaw.Collective
 import BihLaw.CollectiveDemo
 import BihLaw.Collective.Composition
+import BihLaw.Collective.Medicines
 import BihLaw.Threshold
 import BihLaw.ThresholdDemo
 import BihLaw.Benchmark

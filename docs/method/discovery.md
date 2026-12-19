@@ -57,6 +57,14 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   schedule with exceptions also runs without them (variant `noexc`): the report lists each collision an exception
   reading removes, and the module proves the pair never collides with it (`apart_…`). Whether a clause is an
   exception is a legal reading: quote it, and if the text does not settle it, the collision stays a candidate.
+- Lists (MH-647): an item's text runs from its line to the next item of its kind, sub-items included (the medical devices
+  rulebook prints 'a) Klasu I;' and its case on the line below); a `given` literal whose fourth element is `"lead-in"` quotes
+  the words of the list's lead-in ('Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju
+  se u:'), which apply to every item, and an item's outcome label may stand in that lead-in too; an outcome value the act
+  prints in several ways lists them in `spellings`, each matched as a whole word ('Klasu I' is not found in 'Klasu IIa');
+  'st. N' of an article whose paragraphs carry no numbers is its N-th paragraph, as `norms.jsonl` counts them. An express
+  priority rule that orders outcomes, not conditions (the medical devices rulebook čl. 8 st. 7: the strictest rule, the
+  higher class), is not taken by the grid: name it in the readings and reread each raw collision against it.
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print

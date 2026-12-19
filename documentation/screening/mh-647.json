@@ -1,0 +1,324 @@
+{
+ "issue": "MH-647",
+ "kind": "sweep",
+ "title": "Finite-case and joint-compliance searches MH-644 deferred: state Pravilnik o medicinskim sredstvima (4/10, 21/22) classification rules čl. 5 st. 4 and 8–26 (eight schedules), state Zakon o lijekovima i medicinskim sredstvima (58/08) čl. 66 and 79 (two schedules) and its composition rules čl. 15, 23–26, the repealed FBiH Pravilnik o polaganju stručnih ispita 9/06 čl. 4 and 28 (one schedule) and the 41/18 commission čl. 10–11: candidate BIH-0587",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+   "fingerprint": "7e488baecc4dc53a29b38930e37120b7a678b5395bacf7256984d1e00a4abeca",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-medicinskim-sredstvima",
+   "fingerprint": "e90fdcc8fa3a6ee6d297caabf97e75d734ae76a2a0fe3411cc6fd169165f91eb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+   "fingerprint": "f5522ff329122410d7a77907df51d618669460edabada4c0c7de9f6a0c190f10",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06",
+   "fingerprint": "df7a01ec9714c5e2448f314efd2d5b5523f325e46f036ea6a6ecfb8ddfba765f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "čl. 9, 10 st. 1 and 3, 11 st. 1–2, 12 tač. a–d (Pravila 1–4)",
+     "čl. 13 tač. a–c (Pravilo 5)",
+     "čl. 14 st. 2 tač. a–b, 15 tač. a, 16 st. 2 tač. a–b (Pravila 6–8)",
+     "čl. 17 st. 2 tač. a–b, 18 st. 1 tač. a 1 and b, 19 tač. a–b (Pravila 9–11)",
+     "čl. 21, 22 tač. a, 25 tač. a–b, 26 st. 1 (Pravila 13, 14, 17, 18)",
+     "čl. 8 st. 7 (the priority rule each collision was reread against)"
+    ],
+    "note": "Fresh Lean search over every feature assignment of seven schedules (12 to 64 assignments each; outcome the class I, IIa, IIb or III, exclusive). Raw collisions, each reread against the articles and čl. 8 st. 7 (21/22: where several rules apply to one device 'primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu'), which the grid does not take because it orders outcomes, not conditions. Between two of the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26) every collision is settled by čl. 8 st. 7 for the higher class: msr-klase-sastav čl. 21 against 22 tač. a and 25 tač. a, 22 tač. a against 25 tač. a and b (the blood bag of čl. 26 st. 1 is held out of the earlier rules by its 'Bez obzira na odredbe ranijih pravila razvrstavanja', variant noexc); msr-klase-ni-tekucine čl. 9 against 10 st. 1, 11 st. 1 and 2, čl. 10 st. 1 and st. 3 against 11 st. 1 and 2; msr-klase-ni-rane čl. 9 against 12 tač. b, c, d; msr-klase-aktivna-dijagnostika and -davanje čl. 17 st. 2 tač. a and b against 18 st. 1 tač. a and b and against 19 tač. a and b; msr-klase-kirurska čl. 14 st. 2 tač. a and b against 15 tač. a and 16 st. 2 tač. a and b (and read with Rule 6's heading, 'za prolaznu-privremenu upotrebu', the instruments of čl. 14 do not reach short- or long-term devices at all). Within one rule the items are read together first: settled by the narrower item (the grid's 'settled') for čl. 10 st. 1 and 3, 17 st. 2 tač. a and b, 19 tač. a and b, 25 tač. a and b, 16 st. 2 tač. a and b; read as narrower cases in substance (the riskier case the rule singles out) for čl. 11 st. 2 against st. 1 (filtration, centrifugation and heat exchange of blood are means of changing it: Rule 3 of Directive 93/42/EEC makes them its exception), 12 tač. c against a and b (wounds that heal only by secondary intention), 18 st. 1 tač. b against tač. a (vital functions whose change could endanger the patient), 13 tač. a 1 against tač. b 3 (transient use) and 13 tač. c against tač. b 3 (long-term use; tač. b 3 repeats the rule's whole subject with an inverted exception), and 13 tač. a 2 and b 2 against tač. c for an oral, ear or nasal device used long-term (the place items read as reliefs narrower in substance than the duration item, as Rule 5 of Directive 93/42/EEC has them, which leads back to tač. a 2 against b 2); 12 tač. d against tač. a–c is also decided by čl. 21 and 25 tač. b (III) under čl. 8 st. 7. One pair has the same conditions, so no narrower item decides it: čl. 13 tač. a 2 (I) and tač. b 2 (IIa) name the same places (the oral cavity as far as the pharynx, the ear canal up to the eardrum, the nasal cavity) with no duration: BIH-0587 (settled only if čl. 8 st. 7 also orders the items of one rule, a reading that would also empty čl. 16 st. 2 tač. a, 10 st. 3 and 25 tač. a; written in the finding). Not on the grids (items sorted by purposes named with examples, outcomes the grid cannot take): the entry below.",
+    "evidence": [
+     "scripts/discovery/schedules/msr-klase-sastav.json",
+     "BihLaw/Discovery/MsrKlaseSastav.lean",
+     "scripts/discovery/schedules/msr-klase-otvori.json",
+     "BihLaw/Discovery/MsrKlaseOtvori.lean",
+     "scripts/discovery/schedules/msr-klase-ni-tekucine.json",
+     "BihLaw/Discovery/MsrKlaseNiTekucine.lean",
+     "scripts/discovery/schedules/msr-klase-ni-rane.json",
+     "BihLaw/Discovery/MsrKlaseNiRane.lean",
+     "scripts/discovery/schedules/msr-klase-aktivna-dijagnostika.json",
+     "BihLaw/Discovery/MsrKlaseAktivnaDijagnostika.lean",
+     "scripts/discovery/schedules/msr-klase-aktivna-davanje.json",
+     "BihLaw/Discovery/MsrKlaseAktivnaDavanje.lean",
+     "scripts/discovery/schedules/msr-klase-kirurska.json",
+     "BihLaw/Discovery/MsrKlaseKirurska.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only msr-klase-sastav msr-klase-otvori msr-klase-ni-tekucine msr-klase-ni-rane msr-klase-aktivna-dijagnostika msr-klase-aktivna-davanje msr-klase-kirurska"
+    ],
+    "findings": [
+     "BIH-0587"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "čl. 5 st. 4 tač. a, c, d 1 (class C branch), e, f, g (21/22: Pravila 1 and 3–7 of the in vitro classes A–D)"
+    ],
+    "note": "Fresh Lean search over 64 assignments (schedule msr-klase-ivd; outcome class A, B, C or D). Nine raw collisions, all between two rules (Pravilo 1 against 3, 4, 5 and 7; 3 and 4 against 5 and 7; 5 against 7), every one with one class above the other. Reread: čl. 8 st. 7 (21/22, inserted with the in vitro rules st. 2, 5, 6 and 9) gives the higher class; the act states no order of A–D, which is read as rising from A to D (čl. 5 st. 4 lists 'A, B, C i D'; Pravilo 4 gives the lower-risk self-tests B as its exception to C and Pravilo 2 the critical blood-group systems D as its exception to C; čl. 69 st. 1 tač. c exempts 'Klase A' from the certificate; 21/22 čl. 5 takes over Annex VIII of Regulation (EU) 2017/746, meta.json), so each collision is settled for the higher class (an HIV self-test: D by Pravilo 1, C by Pravilo 4, D). Without that order čl. 8 st. 7 would decide none of them; the reading is written in the schedule. Real overlaps found on rereading: Pravilo 3 tač. c 1 (sexually transmitted agents) and c 3 against Pravilo 1 tač. a 2 for HIV and hepatitis tests; Pravilo 1 against Pravilo 4 for self-tests of such agents. No candidate.",
+    "evidence": [
+     "scripts/discovery/schedules/msr-klase-ivd.json",
+     "BihLaw/Discovery/MsrKlaseIvd.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only msr-klase-ivd"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "čl. 10 st. 2 ('svrstavaju u višu klasu')",
+     "čl. 14 st. 2 tač. c–d, 15 tač. b–c, 16 st. 2 tač. c (purposes and contacts named with examples)",
+     "čl. 18 st. 1 tač. a 2–3",
+     "čl. 20 (Pravilo 12, residual)",
+     "čl. 22 tač. b (contraceptives only by the heading)",
+     "čl. 23, 24 (Pravila 15 and 16)",
+     "čl. 26 st. 2",
+     "čl. 5 st. 4 tač. b (Pravilo 2, two outcomes in one item) and tač. d (the class B branch; near-patient tests)"
+    ],
+    "note": "Not searched with the tool: an outcome that is not a class ('višu klasu', 'razvrstavaju se odvojeno'), two outcomes under one citation (čl. 5 st. 4 tač. b and d 1), a condition only in a heading (čl. 14, čl. 22 tač. b), a residual rule that by its words collides with no earlier rule (čl. 20), or items sorted by purposes worded differently in each rule and named with examples (Rules 6–8 tač. c–d, Rules 15 and 16, čl. 18 st. 1 tač. a 2–3). Read by hand (each schedule's `outside` says what for which): within each rule these items are the exceptions or narrower cases of its general item, and between rules čl. 8 st. 7 orders them; čl. 15 tač. c 1 names as an exception to tač. a ('osim dalje nabrojanih izuzetaka') the very devices tač. a gives as its examples (infusion cannulas, clips, suturing aids: III against IIa), so tač. a's own exception decides for III and its examples have no effect: a drafting slip, not a conflict. Never reported as no defect."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "čl. 66 st. 3 tač. a–d, st. 7, st. 8 (who approves the import of an unauthorised medicine)",
+     "čl. 79 st. 1 tač. c and e, st. 2 (which laboratory controls a batch)"
+    ],
+    "note": "Fresh Lean search (zlms-66: 64 assignments; zlms-79: 4). zlms-66: one raw collision, čl. 66 st. 3 tač. d (import for scientific research, the entity ministries or the Brčko department) against st. 8 (quantities for testing in the marketing authorisation procedure, the Agency): reread, st. 8 is the Agency's own procedure and its testing is not 'naučnoistraživački rad'; read as the narrower case it decides for the Agency. st. 3 against st. 7 (emergency, the Agency) is removed by st. 7's 'Izuzetno od propisanog odredbom stava (3)' (variant noexc). zlms-79: one raw collision, st. 1 tač. e (special control of every batch of a high-risk medicine, the Agency's laboratory) against st. 2 (an authorised laboratory may carry out the control 'iz stava (1) tačka c)'): st. 2 names only tač. c, and for a high-risk medicine the batch control is the special control of tač. e, its narrower case; st. 1 tač. c against st. 2 is removed by st. 2's 'Izuzetno od stava (1)' (noexc). The schedules read 'mogu odobriti', 'može odobriti' and 'odobrava' as giving the decision to one body; as permissions, they would not collide at all. MH-644 found nothing here by reading; the tool finds no candidate either.",
+    "evidence": [
+     "scripts/discovery/schedules/zlms-66.json",
+     "BihLaw/Discovery/Zlms66.lean",
+     "scripts/discovery/schedules/zlms-79.json",
+     "BihLaw/Discovery/Zlms79.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zlms-66 zlms-79"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "čl. 40 st. 3 tač. a–f against čl. 80 st. 3 tač. a–c (revocation against the lesser measures after a quality control)"
+    ],
+    "note": "Not searched with the tool. A set outcome with stances would take čl. 80 st. 3 ('Agencija može ukinuti …, zabraniti promet određene serije lijeka ili zatražiti uvođenje izmjena') as a permission to choose one of three exclusive measures against the duty of čl. 40 st. 3 ('Agencija ukida'), but the measures are not exclusive (the Agency may ban a batch and revoke), and the tool's duty words do not take the indicative 'ukida'. Read by hand (as MH-644): the permission to take a lesser measure does not allow omitting the revocation čl. 40 st. 3 requires where its cases hold (a harmful medicine, tač. b and čl. 80 st. 3 tač. a; a composition that does not match, tač. d and tač. b), and revoking honours both. Never reported as no defect."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "9/06 čl. 4 st. 1 and čl. 28 st. 1–2 (the act's unnumbered paragraphs, counted in order)"
+    ],
+    "note": "Fresh Lean search over all 8 assignments of three features (schedule fbih-psi-9-06-28, the approach of fbih-psi-29). Raw collisions: čl. 4 st. 1 (the whole examination) against each of čl. 28 st. 1 and 2 (only the special part): settled, each relief is narrower. čl. 28 st. 1 and 2 give the same outcome. The 9/06 version has no counterpart of 41/18 čl. 29 st. 3, so the pair behind BIH-0585 does not arise. run.py now reads 'st. N' of an article without numbered paragraphs as its N-th paragraph, as norms.jsonl counts them (the reason MH-644 left this schedule).",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-psi-9-06-28.json",
+     "BihLaw/Discovery/FbihPsi906.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-psi-9-06-28"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-644",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched in this issue, which does only the tool searches MH-644 deferred to it (finite_case and joint_compliance; docs/method/candidates.md: an entry covers the provisions it names and no more); MH-644 screened these acts for this technique (documentation/screening/mh-644.json)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja"
+    ],
+    "replaces": [
+     "MH-644"
+    ],
+    "provisions": [
+     "law čl. 15 st. 1–3 and 6 (Expert Council: seven members, three from each entity and one from Brčko; quorum five, four votes, among them one member from each entity and from each constituent people)",
+     "law čl. 23 st. 3, 24 st. 2, 25 st. 3, 26 st. 2 (commissions)",
+     "41/18 čl. 10 st. 2, čl. 11 st. 1 (examination commission)"
+    ],
+    "note": "Joint compliance proved with BihLaw/Collective.lean (BihLaw/Collective/Medicines.lean, the pattern of the composition pilot): every body has one composition meeting all its rules. Expert Council (council_compliable): a Bosniak, a Croat and a member of the Others from the Federation, three Serbs from the RS, a Bosniak from Brčko, all present, the decision carried by the Federation's Bosniak and Croat and two RS Serbs; council_needs_each_people shows that a council with no member of one constituent people can take no decision, a fact of the appointments, which no rule of the law fixes, not a conflict between its rules. Commissions: 15 = 7 + 7 + 1, 7 = 3 + 3 + 1, 9 = 4 + 4 + 1, and 7 = 1 + 1 + 1 + 2 + 2 for the pharmacopoeia on the reading of one member from the pharmacy faculties of each entity; on the reading of one member from each faculty, the rules of čl. 26 st. 2 can be met together exactly when the entities have two pharmacy faculties in all (pharmacopoeia_perFaculty_iff, a beyond-pairwise shape that depends on a fact outside the corpus; not recorded). Examination commission (41/18): a chairman and three members, three engineers of the field and a lawyer (exam_compliable). No joint conflict; nothing is recorded as a finding (docs/collective.md, 'Recording').",
+    "evidence": [
+     "BihLaw/Collective/Medicines.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Collective.Medicines"
+    ]
+   }
+  ]
+ }
+}

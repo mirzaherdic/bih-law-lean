@@ -1,0 +1,231 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-aktivna-dijagnostika",
+  "module": "MsrKlaseAktivnaDijagnostika",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 17 st. 2 and čl. 18 st. 1 (Pravila 9 and 10): the class of an active device for supplying or exchanging energy and of an active diagnostic device",
+  "situation": {
+    "name": "Device",
+    "doc": "An active medical device, by six yes/no facts: whether it is intended to supply or exchange energy (čl. 17 st. 2); whether its use is risky for patients (čl. 17 st. 2 tač. b); whether it belongs to ultrasound diagnostics, the monitoring of physiological signals, or therapeutic and diagnostic radiology (čl. 18 st. 1); whether it is intended to supply energy the body is to absorb (čl. 18 st. 1 tač. a 1); whether it is intended to emit ionising radiation for diagnostic or therapeutic radiology (tač. b 1); whether it is intended to monitor vital functions whose changes could endanger the patient (tač. b 2). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "energija",
+      "kind": "bool",
+      "name": "aktivno sredstvo namijenjeno za dovod ili izmjenu energije (čl. 17 st. 2)",
+      "evidence": {
+        "article": "čl. 17 st. 2",
+        "quote": "Sva aktivna medicinska sredstva koja su namijenjena za dovod ili izmjenu energije"
+      }
+    },
+    {
+      "field": "rizicno",
+      "kind": "bool",
+      "name": "upotreba sredstva je za bolesnike rizična (čl. 17 st. 2 tač. b)",
+      "evidence": {
+        "article": "čl. 17 st. 2 tač. b",
+        "quote": "Medicinska sredstva čija je upotreba za bolesnike rizična"
+      }
+    },
+    {
+      "field": "dijagnostika",
+      "kind": "bool",
+      "name": "aktivno sredstvo spada u područje ultrazvučne dijagnostike, praćenja fizioloških signala ili terapeutske i dijagnostičke radiologije (čl. 18 st. 1)",
+      "evidence": {
+        "article": "čl. 18 st. 1",
+        "quote": "koja spadaju u područje ultrazvučne dijagnostike, praćenje fizioloških signala, u području terapeutske i dijagnostičke radiologije"
+      }
+    },
+    {
+      "field": "apsorpcija",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za dovođenje energije koju ljudsko tijelo treba apsorbirati (čl. 18 st. 1 tač. a 1)",
+      "evidence": {
+        "article": "čl. 18 st. 1 tač. a",
+        "quote": "ako su namijenjena za dovođenje energije koju ljudsko tijelo treba apsorbirati"
+      }
+    },
+    {
+      "field": "zracenje",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za davanje jonizirajućeg zračenja (čl. 18 st. 1 tač. b 1)",
+      "evidence": {
+        "article": "čl. 18 st. 1 tač. b",
+        "quote": "ako su namijenjena za davanje jonizirajućeg zračenja"
+      }
+    },
+    {
+      "field": "vitalno",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za nadzor značajnih životnih funkcija (čl. 18 st. 1 tač. b 2)",
+      "evidence": {
+        "article": "čl. 18 st. 1 tač. b",
+        "quote": "ako su namijenjena za nadzor značajnih životnih funkcija"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Klasa",
+    "doc": "the class of risk the device is classified in (čl. 4 st. 1: Klasa I, IIa, IIb, III)",
+    "values": [
+      {
+        "ctor": "klasaI",
+        "label": "Klasu I",
+        "spellings": [
+          "Klasa I"
+        ]
+      },
+      {
+        "ctor": "klasaIIa",
+        "label": "Klasu IIa",
+        "spellings": [
+          "klasu IIa",
+          "Klasa IIa"
+        ]
+      },
+      {
+        "ctor": "klasaIIb",
+        "label": "Klasu IIb",
+        "spellings": [
+          "Klasu IIB",
+          "Klasu II b",
+          "Klasa IIb",
+          "Klasa IIB"
+        ]
+      },
+      {
+        "ctor": "klasaIII",
+        "label": "Klasu III",
+        "spellings": [
+          "Klasa III"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "a part of the classification rules; an active device none of these rules covers is classified by Rule 12 (čl. 20, class I: every active device not covered by the earlier rules), so the act has no gap here",
+  "rules": [
+    {
+      "cite": "čl. 17 st. 2 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-17-2-ta",
+      "given": [
+        [
+          "energija",
+          true,
+          "namijenjena za dovod ili izmjenu energije",
+          "lead-in"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "a) Klasu IIa, 1) stimulatori rada mišića"
+    },
+    {
+      "cite": "čl. 17 st. 2 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-17-2-tb",
+      "given": [
+        [
+          "energija",
+          true,
+          "namijenjena za dovod ili izmjenu energije",
+          "lead-in"
+        ],
+        [
+          "rizicno",
+          true,
+          "čija je upotreba za bolesnike rizična"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "b) Klasu IIb, Medicinska sredstva čija je upotreba za bolesnike rizična, a djeluju na bazi:"
+    },
+    {
+      "cite": "čl. 18 st. 1 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-18-1-ta",
+      "given": [
+        [
+          "dijagnostika",
+          true,
+          "koja spadaju u područje ultrazvučne dijagnostike, praćenje fizioloških signala, u području terapeutske i dijagnostičke radiologije",
+          "lead-in"
+        ],
+        [
+          "apsorpcija",
+          true,
+          "za dovođenje energije koju ljudsko tijelo treba apsorbirati"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "a) Klasu IIa: 1) ako su namijenjena za dovođenje energije koju ljudsko tijelo treba apsorbirati"
+    },
+    {
+      "cite": "čl. 18 st. 1 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-18-1-tb",
+      "given": [
+        [
+          "dijagnostika",
+          true,
+          "koja spadaju u područje ultrazvučne dijagnostike, praćenje fizioloških signala, u području terapeutske i dijagnostičke radiologije",
+          "lead-in"
+        ],
+        [
+          "zracenje",
+          true,
+          "za davanje jonizirajućeg zračenja"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "b) Klasu IIB: 1) ako su namijenjena za davanje jonizirajućeg zračenja",
+      "or": [
+        {
+          "given": [
+            [
+              "dijagnostika",
+              true,
+              "koja spadaju u područje ultrazvučne dijagnostike, praćenje fizioloških signala, u području terapeutske i dijagnostičke radiologije",
+              "lead-in"
+            ],
+            [
+              "vitalno",
+              true,
+              "za nadzor značajnih životnih funkcija"
+            ]
+          ],
+          "when": [],
+          "evidence": "2) ako su namijenjena za nadzor značajnih životnih funkcija, kod kojih je priroda promjena takva da bi mogla ugroziti bolesnika"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The outcome is the class of risk of čl. 4 st. 1 ('Medicinska se sredstva prema stupnju rizika za korisnika klasificiraju na: a) Klasu I … d) Klasu III'), read as exclusive values (Outcomes.exact): a device is in one class, which decides the documents of its entry in the register (čl. 59–68); the manufacturer classifies it (čl. 8 st. 8: 'Proizvođač uzima u obzir sva pravila razvrstavanja').",
+    "čl. 8 st. 7 (21/22) is an express priority rule the grid does not take, because it orders outcomes, not conditions: 'U slučaju da za isto medicinsko sredstva vrijedi više pravila s obzirom na namjenu i način djelovanja koje navodi proizvođač primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu' (and st. 4 for a device not meant for one part of the body). The classes rise from I to III (čl. 4 st. 1, by degree of risk). Every raw collision is reread against it: the grid's verdict ('genuine' for crossing conditions, 'settled' for a strictly narrower one) is the verdict without čl. 8 st. 7. Read here: 'više pravila' are the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26), so st. 7 orders a collision between two rules and the items of one rule are read together first (their own 'osim', 'u svim drugim slučajevima' and the narrower item); the wider reading, that every item is a rule for st. 7, is weighed for each collision within one rule.",
+    "The situation type is the active device (čl. 4 st. 2 tač. c; the headings of Rules 9–12, čl. 17–20, each 'Aktivna medicinska sredstva …'); the restriction applies to every rule alike.",
+    "čl. 17 st. 2 tač. a lists five kinds of device by the energy they work with (stimulators, phototherapy, heating pads and cryosurgery, motor dermatomes and dental drills, hearing devices) without 'kao što su'; they are read as the kinds of the lead-in's devices, so tač. a covers every active device for supplying or exchanging energy, and tač. b (those whose use is risky for patients) is its narrower case, as Rule 9 of Directive 93/42/EEC has it ('unless … potentially hazardous'). On the reading that tač. a covers only its five kinds, the collisions of tač. a with other rules shrink to those kinds.",
+    "čl. 18 st. 1 tač. b 2 adds 'kod kojih je priroda promjena takva da bi mogla ugroziti bolesnika' to the vital functions; it is read as describing which functions are vital, part of the one fact."
+  ],
+  "outside": [
+    {
+      "article": "čl. 20",
+      "quote": "sva aktivna medicinska sredstva koja nisu obuhvaćena u ranijim pravilima",
+      "status": "unsupported",
+      "why": "Rule 12 classifies the active devices no earlier rule covers (class I); by its words it cannot collide with an earlier rule, and its items are examples. Not on the grid (it would need every earlier rule's features as false)"
+    },
+    {
+      "article": "čl. 18 st. 1 tač. a",
+      "quote": "ako su namijenjena za in vivo prikaz izgleda radiofarmaka",
+      "status": "unsupported",
+      "why": "the second and third alternatives of tač. a (in vivo imaging of radiopharmaceuticals; direct diagnosis or monitoring, 'ako omogućuju istovremeno dijagnozu') are not on the grid, to keep it to six features; read by hand: each gives IIa within the diagnostic area, the class tač. a 1 gives, so their collisions are those of tač. a 1 (with tač. b, decided within the rule by tač. b as the riskier case, and with Rule 9 tač. b by čl. 8 st. 7)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -196,3 +196,17 @@ the floors easier to meet, so the disjoint witnesses suffice.
 impossibility needs a fixed size together with floors, and no listed body has both. The joint-compliance
 predicates decided each case briefly but found nothing a pairwise check would miss, so the
 `joint_conflict` finding kind stays unbuilt until a corpus case needs it.
+
+## Medicines Agency and examination commission (MH-647)
+
+`BihLaw/Collective/Medicines.lean` runs the same test on the composition rules MH-644 deferred: the Expert Council of
+the Agency for Medicinal Products and Medical Devices (state Zakon o lijekovima i medicinskim sredstvima čl. 15 st. 1–3
+and 6: seven members, three from each entity and one from Brčko; quorum five, four votes including one member from
+each entity and from each constituent people), its four commissions (čl. 23 st. 3, 24 st. 2, 25 st. 3, 26 st. 2) and
+the FBiH examination commission (Pravilnik o polaganju stručnih ispita 41/18 čl. 10 st. 2, čl. 11 st. 1). Every body
+is jointly compliable (`council_compliable`, `medicines_compliable`, `trials_compliable`, `devices_compliable`,
+`pharmacopoeia_compliable`, `exam_compliable`). Two shapes worth keeping: a council with no member of one constituent
+people can take no decision (`council_needs_each_people`), a fact of the appointments that no rule fixes; and if
+'Farmaceutski fakulteti entiteta predlažu po jednog člana' (čl. 26 st. 2) is read as one member from each faculty, the
+pharmacopoeia commission's rules can be met together exactly when the entities have two pharmacy faculties in all
+(`pharmacopoeia_perFaculty_iff`), a beyond-pairwise shape that turns on a fact outside the corpus. Nothing recorded.

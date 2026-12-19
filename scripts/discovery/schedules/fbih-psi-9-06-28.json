@@ -1,0 +1,120 @@
+{
+  "act_dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06",
+  "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 9/06, 6/08, 4/10, 42/11, 65/11, 14/17",
+  "version": "9/06 with 6/08, 4/10, 42/11, 65/11 and 14/17 applied, as it stood when 41/18 replaced it (in force to 30. 5. 2018); not an official consolidated text",
+  "id": "fbih-psi-9-06-28",
+  "module": "FbihPsi906",
+  "title": "Repealed FBiH Pravilnik o polaganju stručnih ispita (9/06) čl. 4 st. 1 and čl. 28 st. 1–2: which parts of the professional examination a candidate sat, by the examinations already passed and the degree acquired since",
+  "situation": {
+    "name": "Candidate",
+    "doc": "A candidate who applied to sit the professional examination under the 9/06 rulebook (to 30. 5. 2018), by three yes/no facts: whether, after passing the examination, the candidate acquired a higher degree (čl. 28 st. 1); whether the candidate passed the professional examination in a field (čl. 28 st. 2); whether the application is for another field or another direction (smjer) of the same field (čl. 28 st. 2). The act numbers no paragraph: 'st. 1' and 'st. 2' are its first and second paragraphs, as norms.jsonl counts them. The features are independent here; which combinations occur is read by hand. Copied from the approach of fbih-psi-29 (41/18 čl. 29); the 9/06 version has no counterpart of 41/18 čl. 29 st. 3."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "visaSprema",
+      "kind": "bool",
+      "name": "kandidat je poslije položenog ispita stekao viši stepen stručne spreme (čl. 28 st. 1)",
+      "evidence": {
+        "article": "čl. 28 st. 1",
+        "quote": "Kandidat koji je poslije položenog ispita stekao viši stepen stručne spreme"
+      }
+    },
+    {
+      "field": "polozioOblast",
+      "kind": "bool",
+      "name": "kandidat je položio stručni ispit iz određene oblasti (čl. 28 st. 2)",
+      "evidence": {
+        "article": "čl. 28 st. 2",
+        "quote": "Kandidat koji je položio stručni ispit iz određene oblasti"
+      }
+    },
+    {
+      "field": "drugaOblast",
+      "kind": "bool",
+      "name": "zahtjev je za polaganje stručnog ispita iz druge oblasti ili drugog smjera iste oblasti (čl. 28 st. 2)",
+      "evidence": {
+        "article": "čl. 28 st. 2",
+        "quote": "koji podnese zahjev za polaganje stručnog ispita iz druge oblasti ili drugog smjera iste oblasti"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "ExamScope",
+    "doc": "which parts of the professional examination the candidate sits on this application",
+    "values": [
+      {
+        "ctor": "cijeli",
+        "label": "pismenog i usmenog dijela"
+      },
+      {
+        "ctor": "samoPosebni",
+        "label": "samo posebni dio"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 4 st. 1 gives every candidate the whole examination (a written and an oral part, the oral part special and general, čl. 5 st. 1), so every assignment has an outcome and a gap search would find none",
+  "rules": [
+    {
+      "cite": "čl. 4 st. 1",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06#cl-4-1",
+      "given": [],
+      "when": [],
+      "out": "cijeli",
+      "evidence": "Ispit se sastoji od pismenog i usmenog dijela."
+    },
+    {
+      "cite": "čl. 28 st. 1",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06#cl-28-1",
+      "given": [
+        [
+          "visaSprema",
+          true,
+          "poslije položenog ispita stekao viši stepen stručne spreme"
+        ]
+      ],
+      "when": [],
+      "out": "samoPosebni",
+      "evidence": "Kandidat koji je poslije položenog ispita stekao viši stepen stručne spreme da bi mogao obavljati poslove uslovljene tim stepenom stručne spreme, polaže samo posebni dio ispita."
+    },
+    {
+      "cite": "čl. 28 st. 2",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06#cl-28-2",
+      "given": [
+        [
+          "polozioOblast",
+          true,
+          "položio stručni ispit iz određene oblasti"
+        ],
+        [
+          "drugaOblast",
+          true,
+          "iz druge oblasti ili drugog smjera iste oblasti"
+        ]
+      ],
+      "when": [],
+      "out": "samoPosebni",
+      "evidence": "Kandidat koji je položio stručni ispit iz određene oblasti i koji podnese zahjev za polaganje stručnog ispita iz druge oblasti ili drugog smjera iste oblasti, polaže samo posebni dio stručnog ispita."
+    }
+  ],
+  "readings": [
+    "The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general), or only the special part (čl. 28: 'polaže samo posebni dio', which čl. 27 odjeljak 5 A calls the defence of the written paper, so no general part).",
+    "'polaže' in čl. 28 is read as fixing what the candidate sits (the extraction calls both paragraphs permissions; the words are the indicative 'polaže', without 'može'), as in fbih-psi-29.",
+    "The act numbers no paragraph; the citations 'st. 1' and 'st. 2' name its paragraphs in order, as norms.jsonl and coverage.py count them (run.py reads 'st. N' of an article without numbered paragraphs as its N-th paragraph, MH-647).",
+    "visaSprema is one fact; the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition."
+  ],
+  "outside": [
+    {
+      "article": "čl. 4 st. 2",
+      "quote": "Pismeni dio ispita sastoji se od izrade pismenog rada",
+      "status": "unsupported",
+      "why": "what the written part consists of (a written paper by the kind and degree of schooling), not a scope of the examination by the candidate's facts"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

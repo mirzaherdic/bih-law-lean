@@ -1,0 +1,246 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-sastav",
+  "module": "MsrKlaseSastav",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 21, 22 tač. a, 25 and 26 st. 1: the rules that classify a device by what it contains or is for (a medicine, non-living animal tissue, contraception, a blood bag), across the kinds of device",
+  "situation": {
+    "name": "Device",
+    "doc": "A medical device (not an in vitro diagnostic device) of any kind, by five yes/no facts the rules of čl. 21, 22 tač. a, 25 and 26 st. 1 test: whether it contains a medicine or medicinal substance (čl. 21); whether it contains, is made of or contains derivatives of non-living animal tissue (čl. 25); whether it is in contact only with intact skin (čl. 25 tač. a); whether it is for contraception or for preventing the spread of sexually transmitted diseases (čl. 22 tač. a); whether it is a blood bag, including one with a blood-preserving solution (čl. 26 st. 1). The features are independent here; which combinations occur is read by hand (readings). The rules on the kinds of device (čl. 9–20, 23, 24) are other schedules (msr-klase-*)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "lijek",
+      "kind": "bool",
+      "name": "sredstvo u svom sastavu ima lijek ili ljekovite tvari (čl. 21)",
+      "evidence": {
+        "article": "čl. 21",
+        "quote": "Medicinska sredstva koja u svom sastavu imaju lijek ili ljekovite tvari"
+      }
+    },
+    {
+      "field": "tkivo",
+      "kind": "bool",
+      "name": "sredstvo sadržava neživa životinjska tkiva, kreirano je od njih ili sadrži njihove derivate (čl. 25)",
+      "evidence": {
+        "article": "čl. 25",
+        "quote": "koja sadržavaju neživa životinjska tkiva ili su kreirana od njih ili sadrže derivate takvih tkiva"
+      }
+    },
+    {
+      "field": "netaknutaKoza",
+      "kind": "bool",
+      "name": "sredstvo je u kontaktu samo s neoštećenom kožom (čl. 25 tač. a)",
+      "evidence": {
+        "article": "čl. 25 tač. a",
+        "quote": "koja su u kontaktu samo s neoštećenom kožom"
+      }
+    },
+    {
+      "field": "kontracepcija",
+      "kind": "bool",
+      "name": "sredstvo je za sprječavanje trudnoće ili širenja zaraznih spolnih bolesti (čl. 22 tač. a)",
+      "evidence": {
+        "article": "čl. 22 tač. a",
+        "quote": "Medicinska sredstva za sprječavanje trudnoće (kontracepciju) ili sprječavanje širenja zaraznih spolnih bolesti"
+      }
+    },
+    {
+      "field": "vrecica",
+      "kind": "bool",
+      "name": "sredstvo je vrećica za krv, uključujući vrećicu s otopinom za čuvanje krvi (čl. 26 st. 1)",
+      "evidence": {
+        "article": "čl. 26 st. 1",
+        "quote": "ovo pravilo obuhvaća samo vrećicu za krv, uključujući vrećice koje sadrže otopinu za čuvanje krvi"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Klasa",
+    "doc": "the class of risk the device is classified in (čl. 4 st. 1: Klasa I, IIa, IIb, III)",
+    "values": [
+      {
+        "ctor": "klasaI",
+        "label": "Klasu I",
+        "spellings": [
+          "Klasa I"
+        ]
+      },
+      {
+        "ctor": "klasaIIa",
+        "label": "Klasu IIa",
+        "spellings": [
+          "klasu IIa",
+          "Klasa IIa"
+        ]
+      },
+      {
+        "ctor": "klasaIIb",
+        "label": "Klasu IIb",
+        "spellings": [
+          "Klasu IIB",
+          "Klasu II b",
+          "Klasa IIb",
+          "Klasa IIB"
+        ]
+      },
+      {
+        "ctor": "klasaIII",
+        "label": "Klasu III",
+        "spellings": [
+          "Klasa III"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "the rules of this schedule are a part of the classification rules (čl. 9–26); a device none of them covers is classified by the others (other schedules and the rules outside), so a gap on this grid is not a gap of the act",
+  "rules": [
+    {
+      "cite": "čl. 21",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-21",
+      "given": [
+        [
+          "lijek",
+          true,
+          "u svom sastavu imaju lijek ili ljekovite tvari"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIII",
+      "evidence": "Medicinska sredstva koja u svom sastavu imaju lijek ili ljekovite tvari svrstavaju se u: a) Klasu III",
+      "unless": [
+        {
+          "field": "vrecica",
+          "is": true,
+          "cite": "čl. 26 st. 1",
+          "words": "Bez obzira na odredbe ranijih pravila razvrstavanja",
+          "reading": "čl. 26 st. 1 sets the class of a blood bag 'Bez obzira na odredbe ranijih pravila razvrstavanja', so the earlier rules (here čl. 21, 22 and 25) give way for a bag it covers; st. 2 lets other rules apply to a bag whose role goes beyond storing blood (outside)"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 22 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-22-ta",
+      "given": [
+        [
+          "kontracepcija",
+          true,
+          "za sprječavanje trudnoće (kontracepciju) ili sprječavanje širenja zaraznih spolnih bolesti"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "a) Klasu IIB: Medicinska sredstva za sprječavanje trudnoće (kontracepciju) ili sprječavanje širenja zaraznih spolnih bolesti",
+      "unless": [
+        {
+          "field": "vrecica",
+          "is": true,
+          "cite": "čl. 26 st. 1",
+          "words": "Bez obzira na odredbe ranijih pravila razvrstavanja",
+          "reading": "čl. 26 st. 1 sets the class of a blood bag 'Bez obzira na odredbe ranijih pravila razvrstavanja', so the earlier rules (here čl. 21, 22 and 25) give way for a bag it covers; st. 2 lets other rules apply to a bag whose role goes beyond storing blood (outside)"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 25 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-25-ta",
+      "given": [
+        [
+          "tkivo",
+          true,
+          "kreirana iz neživog životinjskog tkiva"
+        ],
+        [
+          "netaknutaKoza",
+          true,
+          "koja su u kontaktu samo s neoštećenom kožom"
+        ]
+      ],
+      "when": [],
+      "out": "klasaI",
+      "evidence": "a) Klasu I: Medicinska sredstva kreirana iz neživog životinjskog tkiva koja su u kontaktu samo s neoštećenom kožom",
+      "unless": [
+        {
+          "field": "vrecica",
+          "is": true,
+          "cite": "čl. 26 st. 1",
+          "words": "Bez obzira na odredbe ranijih pravila razvrstavanja",
+          "reading": "čl. 26 st. 1 sets the class of a blood bag 'Bez obzira na odredbe ranijih pravila razvrstavanja', so the earlier rules (here čl. 21, 22 and 25) give way for a bag it covers; st. 2 lets other rules apply to a bag whose role goes beyond storing blood (outside)"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 25 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-25-tb",
+      "given": [
+        [
+          "tkivo",
+          true,
+          "koja sadržavaju neživa životinjska tkiva ili su kreirana od njih ili sadrže derivate takvih tkiva",
+          "lead-in"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIII",
+      "evidence": "b) Klasu III: Biološki srčani ventili, povezi sa svinjskim heterotransplantatima, ketgut konci, implantati i povezi od kolagenih vlakana i slično.",
+      "unless": [
+        {
+          "field": "vrecica",
+          "is": true,
+          "cite": "čl. 26 st. 1",
+          "words": "Bez obzira na odredbe ranijih pravila razvrstavanja",
+          "reading": "čl. 26 st. 1 sets the class of a blood bag 'Bez obzira na odredbe ranijih pravila razvrstavanja', so the earlier rules (here čl. 21, 22 and 25) give way for a bag it covers; st. 2 lets other rules apply to a bag whose role goes beyond storing blood (outside)"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 26 st. 1",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-26-1",
+      "given": [
+        [
+          "vrecica",
+          true,
+          "samo vrećicu za krv"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "Bez obzira na odredbe ranijih pravila razvrstavanja, ovo pravilo obuhvaća samo vrećicu za krv, uključujući vrećice koje sadrže otopinu za čuvanje krvi, i svrstavaju se u Klasu II b."
+    }
+  ],
+  "readings": [
+    "The outcome is the class of risk of čl. 4 st. 1 ('Medicinska se sredstva prema stupnju rizika za korisnika klasificiraju na: a) Klasu I … d) Klasu III'), read as exclusive values (Outcomes.exact): a device is in one class, which decides the documents of its entry in the register (čl. 59–68); the manufacturer classifies it (čl. 8 st. 8: 'Proizvođač uzima u obzir sva pravila razvrstavanja').",
+    "čl. 8 st. 7 (21/22) is an express priority rule the grid does not take, because it orders outcomes, not conditions: 'U slučaju da za isto medicinsko sredstva vrijedi više pravila s obzirom na namjenu i način djelovanja koje navodi proizvođač primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu' (and st. 4 for a device not meant for one part of the body). The classes rise from I to III (čl. 4 st. 1, by degree of risk). Every raw collision is reread against it: the grid's verdict ('genuine' for crossing conditions, 'settled' for a strictly narrower one) is the verdict without čl. 8 st. 7. Read here: 'više pravila' are the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26), so st. 7 orders a collision between two rules and the items of one rule are read together first (their own 'osim', 'u svim drugim slučajevima' and the narrower item); the wider reading, that every item is a rule for st. 7, is weighed for each collision within one rule.",
+    "čl. 25 tač. b names its cases only by examples ('Biološki srčani ventili, povezi sa svinjskim heterotransplantatima, …'); it is read with the lead-in of čl. 25 ('Sva medicinska sredstva, koja sadržavaju neživa životinjska tkiva …, razvrstavaju se u:') as every tissue device, and tač. a (tissue devices in contact only with intact skin) as its narrower case, as Rule 17 of Directive 93/42/EEC has it.",
+    "čl. 26 st. 1 sets the class of a blood bag 'Bez obzira na odredbe ranijih pravila razvrstavanja', so the earlier rules (here čl. 21, 22 and 25) give way for a bag it covers; st. 2 lets other rules apply to a bag whose role goes beyond storing blood (outside).",
+    "čl. 21 is encoded by its second sentence, which classifies ('Medicinska sredstva koja u svom sastavu imaju lijek ili ljekovite tvari svrstavaju se u: a) Klasu III'); the first ('kombinirana medicinska sredstva koja kao sastavni dio sadrže lijek za dodatno djelovanje') describes the rule's scope with the same fact."
+  ],
+  "outside": [
+    {
+      "article": "čl. 22 tač. b",
+      "quote": "Implantabilna medicinska sredstva ili invazivna medicinska sredstva za dugotrajnu upotrebu",
+      "status": "unsupported",
+      "why": "its words name every implantable or long-term invasive device; only the heading of čl. 22 ('PRAVILO 14 - Medicinska sredstva koja se upotrebljavaju za kontracepciju …'), which no citation of the tool reaches, limits it to contraceptives. Read by hand: an implantable or long-term invasive contraceptive (the example 'intrauterini ulošci') falls under tač. a (IIb) and tač. b (III); tač. b is the narrower case of the same rule, and čl. 8 st. 7 gives III too"
+    },
+    {
+      "article": "čl. 26 st. 2",
+      "quote": "mogu se upotrebljavati druga pravila, naprimjer Pravilo 13.",
+      "status": "unsupported",
+      "why": "a blood bag whose role goes beyond storing blood: other rules 'mogu se upotrebljavati', an open permission with an example; read by hand: for such a bag čl. 26 st. 1 does not hold the other rules back and čl. 8 st. 7 orders them"
+    },
+    {
+      "article": "čl. 12 tač. d",
+      "quote": "Sva neinvazivna medicinska sredstva koja sadrže lijekove ili životinjska neživa tkiva.",
+      "status": "unsupported",
+      "why": "an item of Rule 4 (non-invasive devices in contact with damaged skin), on the schedule msr-klase-ni-rane; its class III is the class of čl. 21 and čl. 25 tač. b"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

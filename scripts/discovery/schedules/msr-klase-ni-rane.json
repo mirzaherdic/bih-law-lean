@@ -1,0 +1,217 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-ni-rane",
+  "module": "MsrKlaseNiRane",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 12 (Pravilo 4) with čl. 9 (Pravilo 1): the class of a non-invasive device in contact with damaged skin, by its use as a mechanical barrier, for wounds that heal only by secondary intention, and by containing a medicine or animal tissue",
+  "situation": {
+    "name": "Device",
+    "doc": "A non-invasive medical device that is not active, by five yes/no facts: whether one of the kinds of čl. 9 tač. 1–4 applies (Pravilo 1); whether it comes into contact with damaged skin (čl. 12, lead-in); whether it is used as a mechanical barrier, for compression or for absorbing exudate from wounds (čl. 12 tač. a); whether it is used for wounds with a breached skin layer that can heal only by secondary intention (čl. 12 tač. c); whether it contains medicines or non-living animal tissue (čl. 12 tač. d). Independent here; which combinations occur is read by hand. Contact with damaged skin is a fact of its own here, on the reading of BIH-0582 that 'neinvazivna' means 'not invasive'; on the literal reading of čl. 4 st. 2 tač. a (BIH-0582) no non-invasive device has it and Rule 4 never applies."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "pravilo1",
+      "kind": "bool",
+      "name": "na neinvazivno sredstvo odnosi se neko od pravila navedenih u čl. 9 tač. 1–4 (uzimanje tekućine iz tijela, imobilizacija, vanjska pomoć bolesniku, naočale i slično)",
+      "evidence": {
+        "article": "čl. 9",
+        "quote": "ako se na njih odnosi bilo koje od dolje navedenih pravila"
+      }
+    },
+    {
+      "field": "ostecenaKoza",
+      "kind": "bool",
+      "name": "sredstvo dolazi u kontakt s oštećenom kožom (čl. 12)",
+      "evidence": {
+        "article": "čl. 12",
+        "quote": "Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom"
+      }
+    },
+    {
+      "field": "prepreka",
+      "kind": "bool",
+      "name": "sredstvo se upotrebljava kao mehanička prepreka za kompresiju ili upijanje tekućine iz rana (čl. 12 tač. a)",
+      "evidence": {
+        "article": "čl. 12 tač. a",
+        "quote": "Ako se upotrebljavaju kao mehanička prepreka za kompresiju ili upijanje tekućine iz rana"
+      }
+    },
+    {
+      "field": "sekundarno",
+      "kind": "bool",
+      "name": "sredstvo se koristi za rane sa oštećenim kožnim slojem gdje je moguće samo sekundarno zacjeljivanje (čl. 12 tač. c)",
+      "evidence": {
+        "article": "čl. 12 tač. c",
+        "quote": "Ako se koriste za rane sa oštećenim kožnim slojem gdje je moguće samo sekundarno zacjeljivanje rana"
+      }
+    },
+    {
+      "field": "lijekTkivo",
+      "kind": "bool",
+      "name": "sredstvo sadrži lijekove ili životinjska neživa tkiva (čl. 12 tač. d)",
+      "evidence": {
+        "article": "čl. 12 tač. d",
+        "quote": "Sva neinvazivna medicinska sredstva koja sadrže lijekove ili životinjska neživa tkiva."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Klasa",
+    "doc": "the class of risk the device is classified in (čl. 4 st. 1: Klasa I, IIa, IIb, III)",
+    "values": [
+      {
+        "ctor": "klasaI",
+        "label": "Klasu I",
+        "spellings": [
+          "Klasa I"
+        ]
+      },
+      {
+        "ctor": "klasaIIa",
+        "label": "Klasu IIa",
+        "spellings": [
+          "klasu IIa",
+          "Klasa IIa"
+        ]
+      },
+      {
+        "ctor": "klasaIIb",
+        "label": "Klasu IIb",
+        "spellings": [
+          "Klasu IIB",
+          "Klasu II b",
+          "Klasa IIb",
+          "Klasa IIB"
+        ]
+      },
+      {
+        "ctor": "klasaIII",
+        "label": "Klasu III",
+        "spellings": [
+          "Klasa III"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "a part of the classification rules; a device none of these rules covers is classified by the others (other schedules, the rules outside), so a gap on this grid is not a gap of the act",
+  "rules": [
+    {
+      "cite": "čl. 9",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-9",
+      "given": [
+        [
+          "pravilo1",
+          true,
+          "ako se na njih odnosi bilo koje od dolje navedenih pravila"
+        ]
+      ],
+      "when": [],
+      "out": "klasaI",
+      "evidence": "Neinvazivna medicinska sredstva, ako se na njih odnosi bilo koje od dolje navedenih pravila, razvrstavaju se u: Klasu I, kao što su:"
+    },
+    {
+      "cite": "čl. 12 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-12-ta",
+      "given": [
+        [
+          "ostecenaKoza",
+          true,
+          "koja dolaze u kontakt s oštećenom kožom",
+          "lead-in"
+        ],
+        [
+          "prepreka",
+          true,
+          "kao mehanička prepreka za kompresiju ili upijanje tekućine iz rana"
+        ]
+      ],
+      "when": [],
+      "out": "klasaI",
+      "evidence": "a) Klasu I; Ako se upotrebljavaju kao mehanička prepreka za kompresiju ili upijanje tekućine iz rana"
+    },
+    {
+      "cite": "čl. 12 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-12-tb",
+      "given": [
+        [
+          "ostecenaKoza",
+          true,
+          "koja dolaze u kontakt s oštećenom kožom",
+          "lead-in"
+        ],
+        [
+          "prepreka",
+          false,
+          "U svim drugim slučajevima"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "b) klasu IIa; U svim drugim slučajevima, uključujući medicinska sredstva koja su zajedno s fizičkim sredstvima namijenjena za iscjeljivanje rana"
+    },
+    {
+      "cite": "čl. 12 tač. c",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-12-tc",
+      "given": [
+        [
+          "ostecenaKoza",
+          true,
+          "koja dolaze u kontakt s oštećenom kožom",
+          "lead-in"
+        ],
+        [
+          "sekundarno",
+          true,
+          "gdje je moguće samo sekundarno zacjeljivanje rana"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "c) Klasu IIb, Ako se koriste za rane sa oštećenim kožnim slojem gdje je moguće samo sekundarno zacjeljivanje rana"
+    },
+    {
+      "cite": "čl. 12 tač. d",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-12-td",
+      "given": [
+        [
+          "ostecenaKoza",
+          true,
+          "koja dolaze u kontakt s oštećenom kožom",
+          "lead-in"
+        ],
+        [
+          "lijekTkivo",
+          true,
+          "koja sadrže lijekove ili životinjska neživa tkiva"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIII",
+      "evidence": "d) Klasu III, Sva neinvazivna medicinska sredstva koja sadrže lijekove ili životinjska neživa tkiva."
+    }
+  ],
+  "readings": [
+    "The outcome is the class of risk of čl. 4 st. 1 ('Medicinska se sredstva prema stupnju rizika za korisnika klasificiraju na: a) Klasu I … d) Klasu III'), read as exclusive values (Outcomes.exact): a device is in one class, which decides the documents of its entry in the register (čl. 59–68); the manufacturer classifies it (čl. 8 st. 8: 'Proizvođač uzima u obzir sva pravila razvrstavanja').",
+    "čl. 8 st. 7 (21/22) is an express priority rule the grid does not take, because it orders outcomes, not conditions: 'U slučaju da za isto medicinsko sredstva vrijedi više pravila s obzirom na namjenu i način djelovanja koje navodi proizvođač primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu' (and st. 4 for a device not meant for one part of the body). The classes rise from I to III (čl. 4 st. 1, by degree of risk). Every raw collision is reread against it: the grid's verdict ('genuine' for crossing conditions, 'settled' for a strictly narrower one) is the verdict without čl. 8 st. 7. Read here: 'više pravila' are the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26), so st. 7 orders a collision between two rules and the items of one rule are read together first (their own 'osim', 'u svim drugim slučajevima' and the narrower item); the wider reading, that every item is a rule for st. 7, is weighed for each collision within one rule.",
+    "The situation type is the non-invasive device (the headings of Rules 1–4, čl. 9 'Neinvazivna medicinska sredstva', čl. 11 st. 1 and čl. 12 'Sva neinvazivna medicinska sredstva'), not active (Rules 9–12); the restriction applies to every rule alike.",
+    "čl. 9 (Pravilo 1) classifies non-invasive devices 'ako se na njih odnosi bilo koje od dolje navedenih pravila' in class I; the 'pravila' below are read as its items 1–4 (devices for taking fluid from the body, for immobilising parts of the body, for external patient support, and glasses, stethoscopes, drapes, gels, electrodes, image software), one fact here. Read as 'the rules below' (čl. 10–26), Pravilo 1 would give class I to every device another rule classifies, a collision with each of them that čl. 8 st. 7 decides for the other rule; Directive 93/42/EEC has 'unless one of the rules set out hereinafter applies' (MH-644 read the same words as a dead-rule lead and dropped them).",
+    "'U svim drugim slučajevima' of čl. 12 tač. b follows tač. a and is read as every case of the lead-in other than tač. a; whether it also leaves out the cases of tač. c and d, which follow it, the words do not say. On the narrower reading the collisions of tač. b with tač. c and d disappear.",
+    "čl. 12 tač. d is an item of the list whose lead-in names devices in contact with damaged skin, so it is read with that condition; its own words ('Sva neinvazivna medicinska sredstva koja sadrže …') could be read without it, and either way čl. 21 and čl. 25 tač. b give class III to the same devices (msr-klase-sastav)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 12 tač. b",
+      "quote": "i koji imaju posebna svojstva s obzirom na reguliranje vlage i, temperature",
+      "status": "unsupported",
+      "why": "an example of tač. b's cases ('uključujući …'), not a condition: tač. b covers every case other than tač. a"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

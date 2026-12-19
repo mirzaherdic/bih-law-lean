@@ -1,0 +1,233 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-kirurska",
+  "module": "MsrKlaseKirurska",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 14 st. 2 tač. a–b, čl. 15 tač. a and čl. 16 st. 2 tač. a–b (Pravila 6–8): the class of a surgically invasive device by its duration, whether it is a surgical instrument for single or repeated use, and whether it is implanted in the teeth",
+  "situation": {
+    "name": "Device",
+    "doc": "A surgically invasive medical device (Rules 6–8, čl. 14–16), by four facts: the duration class of its use (čl. 4 st. 3); whether it is a surgical instrument (čl. 14 st. 1 tač. b, st. 2); whether it is meant for single use (čl. 14 st. 2 tač. b; for repeated use, tač. a); whether it is meant to be implanted in the teeth (čl. 16 st. 2 tač. a). Independent here; which combinations occur is read by hand. The items of these rules that sort devices by purpose (energy as ionising radiation, bioactive or resorbable devices, drug delivery, chemical change in the body, contact with the heart, the central circulation or the central nervous system) are outside."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "trajanje",
+      "kind": "enum",
+      "type": "Trajanje",
+      "name": "dužina trajanja primjene u ili na ljudskom organizmu (čl. 4 st. 3)",
+      "evidence": {
+        "article": "čl. 4 st. 3",
+        "quote": "Medicinska se sredstva prema dužini trajanja primjene u ili na ljudskom organizmu razvrstavaju na"
+      },
+      "values": [
+        {
+          "ctor": "prolazno",
+          "label": "prolazna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. a",
+            "quote": "tranzitorna / prolazna - kontinuirane primjene za period kraći od 60 minuta"
+          }
+        },
+        {
+          "ctor": "kratkotrajno",
+          "label": "kratkotrajna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. b",
+            "quote": "kratkotrajna - neprekidno se primjenjuju do 30 dana"
+          }
+        },
+        {
+          "ctor": "dugotrajno",
+          "label": "dugotrajna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. c",
+            "quote": "dugotrajna - neprekidno se primjenjuju dulje od 30 dana"
+          }
+        }
+      ]
+    },
+    {
+      "field": "instrument",
+      "kind": "bool",
+      "name": "sredstvo je kirurški instrument (čl. 14 st. 2)",
+      "evidence": {
+        "article": "čl. 14 st. 2",
+        "quote": "Svi kirurški instrumenti se razvrstavaju u"
+      }
+    },
+    {
+      "field": "jednokratno",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za jednokratnu upotrebu (čl. 14 st. 2 tač. b)",
+      "evidence": {
+        "article": "čl. 14 st. 2 tač. b",
+        "quote": "Kirurški instrumenti namijenjeni za jednokratnu upotrebu"
+      }
+    },
+    {
+      "field": "zubi",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za ugradnju u zube (čl. 16 st. 2 tač. a)",
+      "evidence": {
+        "article": "čl. 16 st. 2 tač. a",
+        "quote": "Ako su namijenjena za ugradnju u zube"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Klasa",
+    "doc": "the class of risk the device is classified in (čl. 4 st. 1: Klasa I, IIa, IIb, III)",
+    "values": [
+      {
+        "ctor": "klasaI",
+        "label": "Klasu I",
+        "spellings": [
+          "Klasa I"
+        ]
+      },
+      {
+        "ctor": "klasaIIa",
+        "label": "Klasu IIa",
+        "spellings": [
+          "klasu IIa",
+          "Klasa IIa"
+        ]
+      },
+      {
+        "ctor": "klasaIIb",
+        "label": "Klasu IIb",
+        "spellings": [
+          "Klasu IIB",
+          "Klasu II b",
+          "Klasa IIb",
+          "Klasa IIB"
+        ]
+      },
+      {
+        "ctor": "klasaIII",
+        "label": "Klasu III",
+        "spellings": [
+          "Klasa III"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "a part of the classification rules; a device none of these rules covers is classified by the items outside or by other rules, so a gap on this grid is not a gap of the act",
+  "rules": [
+    {
+      "cite": "čl. 14 st. 2 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-14-2-ta",
+      "given": [
+        [
+          "instrument",
+          true,
+          "Kirurški instrumenti"
+        ],
+        [
+          "jednokratno",
+          false,
+          "za višekratnu ili ponovnu upotrebu"
+        ]
+      ],
+      "when": [],
+      "out": "klasaI",
+      "evidence": "a) Klasu I: Kirurški instrumenti za višekratnu ili ponovnu upotrebu"
+    },
+    {
+      "cite": "čl. 14 st. 2 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-14-2-tb",
+      "given": [
+        [
+          "instrument",
+          true,
+          "Kirurški instrumenti"
+        ],
+        [
+          "jednokratno",
+          true,
+          "namijenjeni za jednokratnu upotrebu"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "b) Klasu IIa: Kirurški instrumenti namijenjeni za jednokratnu upotrebu"
+    },
+    {
+      "cite": "čl. 15 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-15-ta",
+      "given": [
+        [
+          "trajanje",
+          "kratkotrajno",
+          "namjenjeni za kratkotrajnu uporabu"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "a) Klasa IIa, Svi hiruški invazivni proizvodi koji su namjenjeni za kratkotrajnu uporabu-spojke, infuzijske kanile, proizvodi za šivanje rana, osim dalje nabrojanih izuzetaka."
+    },
+    {
+      "cite": "čl. 16 st. 2 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-16-2-ta",
+      "given": [
+        [
+          "trajanje",
+          "dugotrajno",
+          "koja se upotrebljavaju dugotrajno",
+          "lead-in"
+        ],
+        [
+          "zubi",
+          true,
+          "namijenjena za ugradnju u zube"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "a) Klasu IIa, Ako su namijenjena za ugradnju u zube"
+    },
+    {
+      "cite": "čl. 16 st. 2 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-16-2-tb",
+      "given": [
+        [
+          "trajanje",
+          "dugotrajno",
+          "koji se upotrebljavaju dugotrajno"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "b) Klasu IIb, Kirurška invazivna medicinska sredstva za ugrađivanje i invazivni proizvodi u kiruršku koji se upotrebljavaju dugotrajno"
+    }
+  ],
+  "readings": [
+    "The outcome is the class of risk of čl. 4 st. 1 ('Medicinska se sredstva prema stupnju rizika za korisnika klasificiraju na: a) Klasu I … d) Klasu III'), read as exclusive values (Outcomes.exact): a device is in one class, which decides the documents of its entry in the register (čl. 59–68); the manufacturer classifies it (čl. 8 st. 8: 'Proizvođač uzima u obzir sva pravila razvrstavanja').",
+    "čl. 8 st. 7 (21/22) is an express priority rule the grid does not take, because it orders outcomes, not conditions: 'U slučaju da za isto medicinsko sredstva vrijedi više pravila s obzirom na namjenu i način djelovanja koje navodi proizvođač primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu' (and st. 4 for a device not meant for one part of the body). The classes rise from I to III (čl. 4 st. 1, by degree of risk). Every raw collision is reread against it: the grid's verdict ('genuine' for crossing conditions, 'settled' for a strictly narrower one) is the verdict without čl. 8 st. 7. Read here: 'više pravila' are the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26), so st. 7 orders a collision between two rules and the items of one rule are read together first (their own 'osim', 'u svim drugim slučajevima' and the narrower item); the wider reading, that every item is a rule for st. 7, is weighed for each collision within one rule.",
+    "The duration classes of čl. 4 st. 3 are one feature with three exclusive values, as the rules use them (a transient device is not counted as short-term): 'do 30 dana' has no lower bound, so read literally every transient use is also short-term (MH-644, threshold_grid); on that reading the collisions between a rule for transient use and one for short-term use would be added, and čl. 8 st. 7 would decide those between two rules.",
+    "čl. 14 (Pravilo 6) sorts surgical instruments without a duration in its paragraphs; only its heading ('Kirurška invazivna sredstva za prolaznu-privremenu upotrebu') limits it to transient use, and no citation of the tool reaches a heading. The rule is encoded by its paragraphs' words, so its collisions with Rules 7 and 8 for instruments used short-term or long-term are reread against the heading.",
+    "čl. 15 tač. a ('Svi hiruški invazivni proizvodi koji su namjenjeni za kratkotrajnu uporabu …, osim dalje nabrojanih izuzetaka') is the general rule of Rule 7; its exceptions are the items of tač. b and c, which sort by purpose and are outside, so on this grid tač. a has no exception (a device of tač. b or c is not on the grid).",
+    "čl. 16 st. 2 tač. b names every long-term surgically invasive implant; tač. a (implants in the teeth) is its narrower case."
+  ],
+  "outside": [
+    {
+      "article": "čl. 14 st. 2 tač. c",
+      "quote": "medicinska sredstva namijenjena za dovođenje energije u obliku jonizirajućeg zračenja",
+      "status": "unsupported",
+      "why": "the IIb and III items of Rules 6–8 (čl. 14 st. 2 tač. c–d, čl. 15 tač. b–c, čl. 16 st. 2 tač. c) sort devices by purposes and contacts named with examples (ionising energy, bioactive or resorbable devices, drug delivery, chemical change, the heart, the central circulation, the central nervous system), each worded differently in each rule; read by hand: within each rule they are exceptions to its general item (čl. 15 tač. a 'osim dalje nabrojanih izuzetaka') or narrower cases of it, and čl. 15 tač. c 1 ('spone, infuzione kanile, pomoćna sredstva za šivanje rana', III) names as an exception the very devices tač. a gives as its examples ('spojke, infuzijske kanile, proizvodi za šivanje rana', IIa): tač. a's own exception decides for III, which leaves its examples without effect, a drafting slip and not a conflict"
+    },
+    {
+      "article": "čl. 14 st. 1",
+      "quote": "U kirurška invazivna sredstva spadaju tri glavne grupe medicinskih sredstava",
+      "status": "unsupported",
+      "why": "names the groups of surgically invasive devices (passages through the skin, instruments, catheters); no class"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

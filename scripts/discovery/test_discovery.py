@@ -392,6 +392,62 @@ class Mh548(unittest.TestCase):
         self.assertTrue(run.validate(t))
 
 
+class Mh647(unittest.TestCase):
+    """MH-647: an item's text runs to the next item, `given` words and an item's outcome may come from the lead-in of
+    its list, outcome spellings are matched as whole words, and 'st. N' of an article without numbered paragraphs is
+    its N-th paragraph; each with a negative control."""
+
+    MSR = "state/pravilnik-o-medicinskim-sredstvima"
+    PSI = "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+
+    def test_item_runs_to_next_item(self):
+        arts = run.articles(self.MSR)
+        self.assertEqual(run.locate(arts, "čl. 12 tač. a"), "a) Klasu I; Ako se upotrebljavaju kao mehanička prepreka "
+                         "za kompresiju ili upijanje tekućine iz rana, kao što su: povezi za rane, zavoji za rane i slično.")
+        self.assertTrue(run.locate(arts, "čl. 13 tač. a").endswith("ili u nosnim otvorima."))  # with its sub-items
+        self.assertNotIn("Klasu IIa", run.locate(arts, "čl. 13 tač. a"))  # stops at the next lettered item
+        self.assertIsNone(run.locate(arts, "čl. 12 tač. e"))
+
+    def test_lead_in(self):
+        arts = run.articles(self.MSR)
+        self.assertEqual(run.lead_in(arts, "čl. 12 tač. b"),
+                         "Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju se u:")
+        self.assertIsNone(run.lead_in(arts, "čl. 12"))  # names no item
+        s = schedule("msr-klase-ni-rane")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        rule(t, "čl. 12 tač. a")["given"][0][2] = "koja sadrže lijekove"  # words of tač. d, not of the lead-in
+        self.assertTrue(any("are not in the lead-in" in p for p in run.validate(t)))
+        t = copy.deepcopy(s)
+        rule(t, "čl. 9")["given"][0] = ["pravilo1", True, "Neinvazivna", "lead-in"]  # čl. 9 names no item
+        self.assertTrue(any("names no item" in p for p in run.validate(t)))
+
+    def test_outcome_in_lead_in(self):
+        s = schedule("zlms-79")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        rule(t, "čl. 79 st. 1 tač. e")["out"] = "ovlastena"  # 'laboratorija ovlaštena' is neither in tač. e nor its lead-in
+        self.assertTrue(any("not in the quote or its lead-in" in p for p in run.validate(t)))
+
+    def test_spellings_whole_word(self):
+        s = schedule("msr-klase-otvori")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        rule(t, "čl. 13 tač. b")["out"] = "klasaI"  # 'Klasu I' is only a prefix of 'Klasu IIa'
+        self.assertTrue(any("no spelling of outcome 'Klasu I'" in p for p in run.validate(t)))
+
+    def test_unnumbered_paragraphs(self):
+        arts = run.articles(self.PSI)
+        self.assertTrue(run.locate(arts, "čl. 28 st. 2").startswith("Kandidat koji je položio stručni ispit"))
+        self.assertIsNone(run.locate(arts, "čl. 28 st. 3"))
+        self.assertEqual(run.validate(schedule("fbih-psi-9-06-28")), [])
+
+    def test_new_schedules_validate(self):
+        for sid in ("msr-klase-sastav", "msr-klase-ni-tekucine", "msr-klase-aktivna-dijagnostika",
+                    "msr-klase-aktivna-davanje", "msr-klase-ivd", "zlms-66"):
+            self.assertEqual(run.validate(schedule(sid)), [], sid)
+
+
 class CountedUnits(unittest.TestCase):
     """MH-525: thresholds counted in whole units (days, hours, years, persons, …) and dates, on fictional quotes and
     on the counted-unit schedules. Each negative control changes one thing: the unit word, the number word, the
@@ -550,6 +606,47 @@ class Answers(unittest.TestCase):
     REVIEWED = {
         ("fbih-pbu-145", "čl. 145 tač. a", "čl. 145 tač. b"): "MH-548: two minimum areas per bed; 4,5 m2 meets both",
         ("usk-zso-155", "čl. 155 st. 1 tač. b", "čl. 155 st. 1 tač. c"): "MH-548: two permissions ('može imati')",
+        ("msr-klase-aktivna-davanje", "čl. 17 st. 2 tač. a", "čl. 19 tač. b"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-aktivna-davanje", "čl. 17 st. 2 tač. b", "čl. 19 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-aktivna-dijagnostika", "čl. 18 st. 1 tač. a", "čl. 18 st. 1 tač. b"): "MH-647: tač. b the riskier case Rule 10 singles out",
+        ("msr-klase-aktivna-dijagnostika", "čl. 17 st. 2 tač. a", "čl. 18 st. 1 tač. b"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-aktivna-dijagnostika", "čl. 17 st. 2 tač. b", "čl. 18 st. 1 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. e", "čl. 5 st. 4 tač. g"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. d", "čl. 5 st. 4 tač. g"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. d", "čl. 5 st. 4 tač. e"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. c", "čl. 5 st. 4 tač. g"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. c", "čl. 5 st. 4 tač. e"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. a", "čl. 5 st. 4 tač. g"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. a", "čl. 5 st. 4 tač. e"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. a", "čl. 5 st. 4 tač. d"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-ivd", "čl. 5 st. 4 tač. a", "čl. 5 st. 4 tač. c"): "MH-647: two rules; čl. 8 st. 7, the classes read as rising from A to D",
+        ("msr-klase-kirurska", "čl. 14 st. 2 tač. a", "čl. 15 tač. a"): "MH-647: two rules; Rule 6's heading (transient use) and čl. 8 st. 7",
+        ("msr-klase-kirurska", "čl. 14 st. 2 tač. a", "čl. 16 st. 2 tač. b"): "MH-647: two rules; Rule 6's heading (transient use) and čl. 8 st. 7",
+        ("msr-klase-kirurska", "čl. 14 st. 2 tač. a", "čl. 16 st. 2 tač. a"): "MH-647: two rules; Rule 6's heading (transient use) and čl. 8 st. 7",
+        ("msr-klase-kirurska", "čl. 14 st. 2 tač. b", "čl. 16 st. 2 tač. b"): "MH-647: two rules; Rule 6's heading (transient use) and čl. 8 st. 7",
+        ("msr-klase-ni-rane", "čl. 12 tač. b", "čl. 12 tač. d"): "MH-647: tač. d with čl. 21 and 25 tač. b (III) under čl. 8 st. 7",
+        ("msr-klase-ni-rane", "čl. 12 tač. b", "čl. 12 tač. c"): "MH-647: tač. c the riskier case Rule 4 singles out",
+        ("msr-klase-ni-rane", "čl. 12 tač. c", "čl. 12 tač. d"): "MH-647: tač. d with čl. 21 and 25 tač. b (III) under čl. 8 st. 7",
+        ("msr-klase-ni-rane", "čl. 12 tač. a", "čl. 12 tač. d"): "MH-647: tač. d with čl. 21 and 25 tač. b (III) under čl. 8 st. 7",
+        ("msr-klase-ni-rane", "čl. 12 tač. a", "čl. 12 tač. c"): "MH-647: tač. c the riskier case Rule 4 singles out",
+        ("msr-klase-ni-rane", "čl. 9", "čl. 12 tač. b"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-rane", "čl. 9", "čl. 12 tač. d"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-rane", "čl. 9", "čl. 12 tač. c"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 11 st. 1", "čl. 11 st. 2"): "MH-647: st. 2 read as the narrower case of st. 1 (means of changing blood)",
+        ("msr-klase-ni-tekucine", "čl. 10 st. 3", "čl. 11 st. 2"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 10 st. 1", "čl. 11 st. 1"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 10 st. 3", "čl. 11 st. 1"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 9", "čl. 11 st. 2"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 9", "čl. 11 st. 1"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-ni-tekucine", "čl. 9", "čl. 10 st. 1"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-otvori", "čl. 13 tač. b", "čl. 13 tač. c"): "MH-647: tač. c (long-term) narrower than tač. b 3, which repeats the rule's subject",
+        ("msr-klase-otvori", "čl. 13 tač. a", "čl. 13 tač. c"): "MH-647: the place items read as reliefs narrower than tač. c; leads back to BIH-0587",
+        ("msr-klase-sastav", "čl. 22 tač. a", "čl. 25 tač. b"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-sastav", "čl. 22 tač. a", "čl. 25 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-sastav", "čl. 21", "čl. 22 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("msr-klase-sastav", "čl. 21", "čl. 25 tač. a"): "MH-647: two numbered rules; čl. 8 st. 7 gives the higher class",
+        ("zlms-66", "čl. 66 st. 3", "čl. 66 st. 8"): "MH-647: st. 8 is the Agency's own authorisation testing, the narrower case",
+        ("zlms-79", "čl. 79 st. 1 tač. e", "čl. 79 st. 2"): "MH-647: st. 2 names only tač. c; tač. e its narrower case for high-risk batches",
     }
 
     def test_no_new_candidates(self):
