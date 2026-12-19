@@ -46,10 +46,19 @@ Readings the proof rests on.
   (`Reading.furtherCondition`). The law's own documentation condition (čl. 7 st. 5: documented, properly shown in the
   financial statements) is met by the impairment's accounting record; a debtor's refusal to sign the balance does not
   make the expense undocumented. The FBiH accounting law, to which both the law (čl. 2 st. 2 tač. g, čl. 17 st. 1) and
-  the rulebook ('u skladu sa propisima o računovodstvu i reviziji Federacije') refer, is not in `corpus/`. If it made a
-  confirmed balance a condition of showing the impairment properly, the law itself (čl. 7 st. 5) would deny the
-  expense without the IOS, and nothing would collide (`Reading.accountingRequiresIOS`, `no_collision_if_accounting_requires_IOS`).
-  The module proves the conflict on `Reading.furtherCondition`; that reading of the accounting law is not verified.
+  the rulebook ('u skladu sa propisima o računovodstvu i reviziji Federacije') refer, was not in `corpus/` in MH-604.
+  If it made a confirmed balance a condition of showing the impairment properly, the law itself (čl. 7 st. 5) would
+  deny the expense without the IOS, and nothing would collide (`Reading.accountingRequiresIOS`,
+  `no_collision_if_accounting_requires_IOS`). The module proves the conflict on `Reading.furtherCondition`.
+  Checked in MH-611 against the Zakon o računovodstvu i reviziji u FBiH (Službene novine Federacije BiH 15/21, now in
+  `corpus/`): čl. 23 st. 1 makes reconciling mutual receivables and liabilities a duty before the financial statements
+  are drawn up ('Pravna lica su dužna da prije sastavljanja finansijskih izvještaja usaglase međusobna potraživanja i
+  obaveze (konfirmacija salda)'), with the IOS form as proof of a balance, st. 2 a duty of the creditor to send the
+  debtor the unpaid items and st. 3 a duty of the debtor to answer within eight days (fined under čl. 127 st. 1
+  tač. f). No article makes a balance confirmed by the debtor a condition of recognising or showing an impairment:
+  recognition and measurement follow MRS/MSFI (čl. 4, 25, 26, 27 st. 2), all impairments are recognised
+  (čl. 24 st. 1 tač. c podtač. 2), and doubtful and disputed receivables are explained in the notes (čl. 23 st. 5).
+  So `Reading.accountingRequiresIOS` is not the act's reading.
 * Law čl. 17 st. 1 grants recognition ('priznaju se … pod uvjetima'): a permission to treat the impairment as a
   recognised expense where the conditions hold. Rulebook čl. 38 st. 1 read *a contrario* (with st. 2) forbids it
   without an IOS and without a tač. b measure.
