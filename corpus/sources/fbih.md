@@ -380,3 +380,28 @@ Nothing is ingested and no text changes; the results are in the acts' `meta.json
 | fbih | HR Decisions No. 149/02 (Amendments XXVII–LIV) and 161/02 (LVI–LXIII) | 16/02, 22/02 | ohr.int, `…/FBH/HR%20DECISION%20AMENDING%20THE%20CONSTITUTION%20OF%20THE%20FBH%20149-02.pdf`, `…161-02.pdf` | Read for the missing numeral LV: 149/02 ends with LIV, 161/02 begins with LVI; act lists 2002–2003 (`gazette_toc.py --gazette fbih --from 2002 --to 2003 --match USTAV`, 68 and 67 issues) show no other amending act |
 | fbih | Amendments CVI–CVIII (71/05) and HR Decision No. 387/05 (72/05) | 71/05, 72/05 | ohr.int, `…/FBH/FBH%20Amendments%20CVI-CVIII%20to%20the%20FBH%20Constitution%2071-05.pdf`, `…387-05.pdf` | Read to trace čl. IV.B.7 a): CVII strikes "officers of the military" from item (I); nothing re-enacts item (II) |
 | fbih | Zakon o porezu na dohodak, čl. 27 in the original and in the amending law | 10/08, 7/13 | Government register, `/bosanski/zakoni/2008/zakoni/4bos.htm`, `/bosanski/zakoni/2013/zakoni/2.html` (Bosnian); pufbih.ba, `788f3-10_08-bs.pdf` (Croatian text), `528e6-zakon_7_13-hr_.pdf` | Read: 7/13 čl. 9 renumbers čl. 27 st. 5–9 without changing references; text kept as printed (`corpus/notes/fbih.md`) |
+
+## FBiH Zakon o doprinosima (MH-665)
+
+Gap found by the Lexifina comparison (MH-659, `documentation/lexifina/mh-659.md`): contributions sit next to the FBiH income
+tax laws, and Lexifina's tax-code-search reported a dangling reference in čl. 10. Recipe: `scripts/corpus/tax.py --only
+fbih-contributions`. Searched on 2026-12-19 in the Tax Administration's API (`https://pufbih.ba/api/regulations/public/all`, entry
+'Z4 - Doprinosi': its consolidation, the original and the thirteen amending acts, each in Bosnian and mostly in Croatian), the
+Government's old register (`fbih_register.py list YEAR --match '(?i)doprinos'`, 1998–2018) and its yearly registers 2019–2026, and
+the act lists of Službene novine FBiH 1998–2026 (`gazette_toc.py --gazette fbih --match DOPRINOS`: the law, 35/98 of 3. 9. 1998, and
+exactly the thirteen amending acts below, 14/08 in the issue of 24. 3. 2008; 71/11 and 5/14, which Lexifina's index lists with
+'doprinos' in the title, are decisions appointing a commission to draft a new law and a working group on amendments for the
+textile, footwear and leather wages, not amendments; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 unchecked). No official consolidated
+text was found; the Parliament's 'Usvojeni materijali' folders hold the adopted texts of 99/19, 6/23 and 33/25 and bills (not
+needed).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o doprinosima (consolidated, unofficial) | 35/98 … 33/25 | Tax Administration, `2dcc6-zakon-o-doprinosima-precisceni-tekst-25.pdf` (text layer; footnote: 33/25 published 7. 5. 2025, in force 8. 5. 2025, applies from 1. 7. 2025) | **Ingested** (MH-665) as the text, corrected in 21 places (`scripts/corpus/amendments/fbih-zakon-o-doprinosima.json`; `meta.json` notes) |
+| fbih | Zakon o doprinosima | 35/98 | Government register `1998/zakoni/45%20b%20zakon.htm` (Bosnian; `45%20h%20zakon.htm` Croatian); Tax Administration `57298-zakon_o_doprinosima-35_98-bs.pdf` | Compared, diacritics ignored: both copies are the same retyped text without č, ć, ž, š, đ, dashes or paragraph breaks |
+| fbih | Odluka Visokog predstavnika o Zakonu o izmjenama i dopunama Zakona o doprinosima | 54/00 | Tax Administration `14105-zakon-54-00-bs.pdf` (the register of 2000 has no page) | Compared; its čl. 1–8 were replaced again by 37/01 |
+| fbih | Zakon o izmjenama i dopunama Zakona o doprinosima | 16/01, 37/01, 1/02, 17/06 | Tax Administration's Bosnian copies (`b9abd-…16_01-bs.pdf`, `4cf81-37-01-bs.pdf`, `66852-1-02-bs.pdf`, `113b8-17-06-bs.pdf`); register `2001/zakoni/2%20bih.htm`, `2001/zakoni/16%20bos.htm` (no diacritics), `2002/zakoni/o%20izmjenama%20i%20dopunama%20zakona%20o%20doprinosima_bos.htm`, `2006/zakoni/12bos.htm` | Compared |
+| fbih | Zakon o izmjenama i dopunama Zakona o doprinosima | 14/08, 91/15 | Register `2008/zakoni/5bos.htm`, `2015/zakoni/20.html`; the Tax Administration's copy of 14/08 is headed 'broj 19/08' | Compared |
+| fbih | Zakon o izmjeni Zakona o doprinosima | 104/16, 34/18, 4/21, 6/23 | Register `2016/zakoni/30.html`, `2018/zakoni/8.htm`, `2021/Zakoni/4-4.htm` (on fbihvlada.gov.ba; the 2021 register links it on 80.65.161.138), new register `/bs/4-zakon-o-izmjeni-zakona-o-doprinosima-15658` (6/23). The Tax Administration's 4/21 (`ik.imagekit.io/…/4-21-izmjena-zak-o-doprinosima_….pdf`) is the Croatian edition | Compared |
+| fbih | Zakon o izmjenama Zakona o doprinosima | 99/19 | Tax Administration `a85e0-…-99-19.pdf`; the register's 2019 link (`/zakoni20192019/ZAKON%2022. …-bos..htm`) leads to the home page | Compared |
+| fbih | Zakon o izmjenama i dopunama Zakona o doprinosima | 33/25 | New register `/bs/19-zakon-o-izmjenama-i-dopunama-zakona-o-doprinosima`; Tax Administration `50ea7-…-33-25.pdf` | Compared; its čl. 1 leaves čl. 10 tač. 4 and čl. 20 st. 3 citing čl. 7 st. 4 (`findings/lint.json`) |

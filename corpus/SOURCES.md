@@ -194,3 +194,4 @@ file and a row here.
 | Medical devices rulebooks of the Agency (MH-653) | `state` |
 | Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih` |
 | Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
+| FBiH Zakon o doprinosima (MH-665) | `fbih` |

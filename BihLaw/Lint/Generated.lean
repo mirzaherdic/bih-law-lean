@@ -20,6 +20,7 @@ import BihLaw.Lint.Generated.FbihPravilnikOPolaganjuStrucnihIspitaIzOblastiArhit
 import BihLaw.Lint.Generated.FbihPravilnikOPoreznimPrijavama
 import BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine
 import BihLaw.Lint.Generated.FbihZakonOBankama
+import BihLaw.Lint.Generated.FbihZakonODoprinosima
 import BihLaw.Lint.Generated.FbihZakonOZastitiISpasavanjuLjudiIMaterijalnihDobaraOdPrirod
 import BihLaw.Lint.Generated.FbihZakonOZdravstvenomOsiguranju
 import BihLaw.Lint.Generated.RsOdlukaOIzracunavanjuKapitalaBanaka

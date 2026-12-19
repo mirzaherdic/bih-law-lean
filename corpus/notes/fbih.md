@@ -184,6 +184,18 @@ Acts: `fbih/zakon-o-porezu-na-dohodak`
   st. 5), and that is the scope of one exception, čl. 36 st. 5, read one way or the other: a question of interpretation. An extraction of čl. 27 and čl. 36 encodes the text as printed (st. 7's
   `refs` is "čl. 27 st. 5"); a candidate that rests on either reading says so, with this note, in `explanation`.
 
+## Zakon o doprinosima (MH-665)
+
+Acts: `fbih/zakon-o-doprinosima`
+
+- The FBiH Zakon o doprinosima (MH-665; 35/98 … 33/25) is the Tax Administration's consolidation corrected to the official
+  texts; `meta.json` notes list the 21 corrections and the readings (17/06's 'radnik' in čl. 6, 14/08 čl. 21 applied to both
+  'stupanja na snagu', quoted punctuation kept). Paragraphs are unnumbered and cited by position; čl. 4 st. 1 has sub-items
+  '1.1.', '1.2.' under tač. 1, čl. 10 st. 1 indents under tač. 1 and 2 and lettered sub-items under tač. 3. Čl. 3 is
+  '(brisano)' (99/19). As printed: čl. 10 tač. 4 and čl. 20 st. 3 cite čl. 7 st. 4, gone since 33/25 renumbered čl. 7
+  (LINT-00086, LINT-00091); čl. 9 st. 3 'stavom 1.' was written for today's st. 2; čl. 11b and 14c cite 'člana 1. stav 1.
+  tač. b) i c)', and čl. 1 lists no points (LINT-00087 to 00090).
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
