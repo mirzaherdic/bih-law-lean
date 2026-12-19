@@ -13,7 +13,7 @@ Acts: 285 (257 with extracted norms). Techniques: 10. Pairs: 2850.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 3 | 28 | 99 | 61 | 0 | 0 | 0 | 94 | 191 |
-| finite_case | 4 | 28 | 136 | 110 | 0 | 0 | 6 | 1 | 278 |
+| finite_case | 4 | 28 | 135 | 111 | 0 | 0 | 6 | 1 | 278 |
 | threshold_grid | 4 | 28 | 154 | 79 | 0 | 4 | 15 | 1 | 265 |
 | dead_rule | 5 | 28 | 6 | 223 | 0 | 0 | 0 | 23 | 262 |
 | impossible_duty | 5 | 28 | 7 | 224 | 0 | 0 | 0 | 21 | 264 |
@@ -41,7 +41,7 @@ Acts: 285 (257 with extracted norms). Techniques: 10. Pairs: 2850.
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
 | spatial-planning | 0 | 0 | 4 | 14 | 0 | 4 | 2 | 6 | 18 |
-| taxes | 0 | 96 | 63 | 152 | 0 | 16 | 12 | 61 | 311 |
+| taxes | 0 | 96 | 62 | 153 | 0 | 16 | 12 | 61 | 311 |
 
 ## By legal order
 
@@ -51,7 +51,7 @@ Acts: 285 (257 with extracted norms). Techniques: 10. Pairs: 2850.
 | canton-posavski | 0 | 0 | 26 | 9 | 0 | 2 | 29 | 74 | 35 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 17 | 96 | 83 | 267 | 0 | 23 | 26 | 88 | 463 |
+| fbih | 17 | 96 | 82 | 268 | 0 | 23 | 26 | 88 | 463 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
 
@@ -143,7 +143,7 @@ Acts: 285 (257 with extracted norms). Techniques: 10. Pairs: 2850.
 | `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | pending | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | pending | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -352,5 +352,6 @@ Acts: 285 (257 with extracted norms). Techniques: 10. Pairs: 2850.
 - `documentation/screening/mh-670.json (MH-670)`
 - `documentation/screening/mh-675.json (MH-675)`
 - `documentation/screening/mh-683.json (MH-683)`
+- `documentation/screening/mh-685.json (MH-685)`
 
-Findings named by `searched` entries (new or related): 225.
+Findings named by `searched` entries (new or related): 226.

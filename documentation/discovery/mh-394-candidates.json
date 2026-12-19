@@ -513,6 +513,512 @@
       }
     },
     {
+      "schedule": "fbih-zpd-36-4",
+      "pair": [
+        "čl. 36 st. 3",
+        "čl. 36 st. 4"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "vise": false,
+          "dva": false,
+          "inozemstvo": true,
+          "naknadno": false,
+          "placa": true,
+          "pravilno": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd364",
+        "theorem": "BihLaw.Discovery.FbihZpd364.genuine_c36_3_c36_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 36 st. 3 and st. 4: čl. 36 st. 3 and čl. 36 st. 4 both apply at  (vise = false, dva = false, inozemstvo = true, naknadno = false, placa = true, pravilno = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 36 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 36 st. 4",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Zaposlenik koji je u poreznom periodu ostvario dohodak od nesamostalne djelatnosti samo kod jednog poslodavca i koji u istom poreznom periodu nije ostvario dohotke iz drugih izvora, nije dužan podnijeti godišnju poreznu prijavu, ako je poslodavac na sve plaće i oporezive naknade koje mu je isplatio u tom poreznom periodu obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3) ovog Zakona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-36-4: at  (vise = false, dva = false, inozemstvo = true, naknadno = false, placa = true, pravilno = true) both čl. 36 st. 3 and čl. 36 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The two outcomes exclude each other (Outcomes.exact): st. 3 is a duty to file ('dužan je podnijeti'); st. 4 ('nije dužan podnijeti') and st. 5 ('nisu dužni podnijeti') release from it, so a release meeting the duty is a permission conflict where both govern; two releases never clash, so st. 4 and st. 5, which give the same outcome, are not searched against each other. The branches of st. 3, joined by 'odnosno', 'te onaj koji', 'kao i onaj koji' and 'ili kada', are alternatives, each sufficient (written as `or`); 'iz više izvora utvrđenih u članu 4.' is read as income of several of the five kinds of čl. 4, and 'iz dva ili više izvora' of salary as two or more employers or payers at once (the Pravilnik čl. 74 st. 3 tač. a: 'iz više radnih odnosa … kod više poslodavaca'). St. 4's 'samo kod jednog poslodavca' is written as salary from two or more sources being false, and 'nije ostvario dohotke iz drugih izvora' as income of several kinds being false; direct foreign income is not written into st. 4 (the words 'iz drugih izvora' cover it only where the foreign income is not the one employer's salary), so its collisions with st. 3 are reread. The features are independent in the search; which combinations occur is read by hand for each raw collision (direct foreign income from an employer that does not withhold in the Federation, income with a prescribed return that is never taxed finally by withholding). Exceptions read: čl. 36 st. 4 unless čl. 36 st. 3 (the last branch of čl. 36 st. 3 ('ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti') is read as an exception to the releases of st. 4 and st. 5: it is triggered only by the Tax Administration's request for more tax on salary, it would have effect almost only for taxpayers whom st. 4 or st. 5 otherwise release (every other taxpayer it reaches files under the other branches anyway), and a request for more tax on salary means the tax withheld was not the whole tax that st. 4's condition ('obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3)') and st. 5's ('konačnom poreznom obavezom') take as settled). Not modelled: čl. 36 st. 3 (the branch 'dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave' is left out of this schedule (a seventh feature makes the probe too deep for the kernel) and searched against st. 5 in fbih-zpd-36-5; read by hand against st. 4: such income (self-employment on business books, čl. 29 and 35 st. 1) is income from another source than the one employer's salary, which st. 4's 'nije ostvario dohotke iz drugih izvora' excludes, so it never meets st. 4); čl. 36 st. 5 (searched against st. 3 in fbih-zpd-36-5; st. 4 and st. 5 give the same outcome and never clash).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-36-5",
+      "pair": [
+        "čl. 36 st. 3",
+        "čl. 36 st. 5"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "vise": false,
+          "dva": false,
+          "inozemstvo": false,
+          "propisana": true,
+          "naknadno": false,
+          "konacni": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd365",
+        "theorem": "BihLaw.Discovery.FbihZpd365.genuine_c36_3_c36_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 36 st. 3 and st. 5: čl. 36 st. 3 and čl. 36 st. 5 both apply at  (vise = false, dva = false, inozemstvo = false, propisana = true, naknadno = false, konacni = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 36 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Godišnju poreznu prijavu porezni obveznik dužan je podnijeti Poreznoj upravi ako je u poreznom periodu ostvario oporezive dohotke iz više izvora utvrđenih u članu 4. ovog Zakona, odnosno koji je ostvario dohodak na osnovu nesamostalne djelatnosti istovremeno iz dva ili više izvora, te onaj koji je dohodak ostvario direktno iz inozemstva (bez posredovanja rezidentnog poslodavca), kao i onaj koji je ostvario dohodak za koji je, prema ovom Zakonu, propisana obaveza podnošenja godišnje porezne prijave ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 36 st. 5",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Godišnju poreznu prijavu nisu dužni podnijeti porezni obveznici koji su u poreznom periodu ostvarili samo one dohotke za koje je obračunat, obustavljen i uplaćen porez po odbitku, a za koji je ovim Zakonom utvrđeno da se taj porez smatra konačnom poreznom obavezom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-36-5: at  (vise = false, dva = false, inozemstvo = false, propisana = true, naknadno = false, konacni = true) both čl. 36 st. 3 and čl. 36 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The two outcomes exclude each other (Outcomes.exact): st. 3 is a duty to file ('dužan je podnijeti'); st. 4 ('nije dužan podnijeti') and st. 5 ('nisu dužni podnijeti') release from it, so a release meeting the duty is a permission conflict where both govern; two releases never clash, so st. 4 and st. 5, which give the same outcome, are not searched against each other. The branches of st. 3, joined by 'odnosno', 'te onaj koji', 'kao i onaj koji' and 'ili kada', are alternatives, each sufficient (written as `or`); 'iz više izvora utvrđenih u članu 4.' is read as income of several of the five kinds of čl. 4, and 'iz dva ili više izvora' of salary as two or more employers or payers at once (the Pravilnik čl. 74 st. 3 tač. a: 'iz više radnih odnosa … kod više poslodavaca'). St. 5's list names 'član 27. stav (6)' (since 7/13 the short-work rule), as MH-664 read it (corpus/notes/fbih.md, 'Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13'): which short-work tax is final is the scope of st. 5 read one way or the other, and is not a feature here; the feature 'konacni' says only that every income of the period is one the law makes final. St. 5 is not written as an exception to st. 3: its pairs with the branches of st. 3 are searched raw and each collision is reread against the finality articles (čl. 27 st. 7, 30 st. 1, 32 st. 2–4, 33 st. 3, 34 st. 2: the finally taxed income 'ne unosi se u godišnju poreznu prijavu'). The features are independent in the search; which combinations occur is read by hand for each raw collision (direct foreign income from an employer that does not withhold in the Federation, income with a prescribed return that is never taxed finally by withholding). Exceptions read: čl. 36 st. 5 unless čl. 36 st. 3 (the last branch of čl. 36 st. 3 ('ili kada Porezna uprava zatraži od poreznog obveznika da naknadno plati porez na osnovu nesamostalne djelatnosti') is read as an exception to the releases of st. 4 and st. 5: it is triggered only by the Tax Administration's request for more tax on salary, it would have effect almost only for taxpayers whom st. 4 or st. 5 otherwise release (every other taxpayer it reaches files under the other branches anyway), and a request for more tax on salary means the tax withheld was not the whole tax that st. 4's condition ('obračunao, obustavio i uplatio porez po odbitku, odnosno postupio u skladu sa čl. 27. i 28. stav (3)') and st. 5's ('konačnom poreznom obavezom') take as settled). Not modelled: čl. 36 st. 4 (searched against st. 3 in fbih-zpd-36-4; st. 4 and st. 5 give the same outcome and never clash).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-1",
+      "pair": [
+        "čl. 37 st. 2",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "rez23": false,
+          "rez24": false,
+          "stranac": true,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd371",
+        "theorem": "BihLaw.Discovery.FbihZpd371.genuine_c37_2_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 1, 2 and 7: čl. 37 st. 2 and čl. 37 st. 7 both apply at  (rez23 = false, rez24 = false, stranac = true, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu gdje se nalazi sjedište poslodavca, odnosno isplatioca naknade za rad."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-1: at  (rez23 = false, rez24 = false, stranac = true, vise = true) both čl. 37 st. 2 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 2's 'rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani' are two groups, each on its own (written as `or`); 'sjedište poslodavca, odnosno isplatioca naknade za rad' is one place (the employer's, or for pay not from an employer the payer's seat). The categories are yes/no features, not one category, because the question is whether st. 1 and st. 2 reach one taxpayer twice: a foreign national resident under čl. 2 st. 3 (183 days' stay), and a person resident in the RS or Brčko working for a Federation employer who also stays 183 days in the Federation (čl. 2 st. 3 tač. 2 and st. 4). Each such collision is reread with čl. 2 st. 4 ('Izuzetno … i') and the Pravilnik o primjeni čl. 28 st. 4 ('Ukoliko porezni obveznik nema prebivalište u Federaciji, uplata akontacije … vrši se prema sjedištu poslodavca'). St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-1",
+      "pair": [
+        "čl. 37 st. 1",
+        "čl. 37 st. 2"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "rez23": true,
+          "rez24": false,
+          "stranac": true,
+          "vise": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd371",
+        "theorem": "BihLaw.Discovery.FbihZpd371.genuine_c37_1_c37_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0599",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 1, 2 and 7: čl. 37 st. 1 and čl. 37 st. 2 both apply at  (rez23 = true, rez24 = false, stranac = true, vise = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti iz člana 2. stav (3) ovoga Zakona, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu prebivališta poreznog obveznika."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu gdje se nalazi sjedište poslodavca, odnosno isplatioca naknade za rad."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-1: at  (rez23 = true, rez24 = false, stranac = true, vise = false) both čl. 37 st. 1 and čl. 37 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 2's 'rezidenti Federacije iz člana 2. stav (4) ovoga Zakona i strani državljani' are two groups, each on its own (written as `or`); 'sjedište poslodavca, odnosno isplatioca naknade za rad' is one place (the employer's, or for pay not from an employer the payer's seat). The categories are yes/no features, not one category, because the question is whether st. 1 and st. 2 reach one taxpayer twice: a foreign national resident under čl. 2 st. 3 (183 days' stay), and a person resident in the RS or Brčko working for a Federation employer who also stays 183 days in the Federation (čl. 2 st. 3 tač. 2 and st. 4). Each such collision is reread with čl. 2 st. 4 ('Izuzetno … i') and the Pravilnik o primjeni čl. 28 st. 4 ('Ukoliko porezni obveznik nema prebivalište u Federaciji, uplata akontacije … vrši se prema sjedištu poslodavca'). St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-2",
+      "pair": [
+        "čl. 37 st. 3",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "vrsta": "samostalna",
+          "prebivaliste": false,
+          "registracija": false,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd372",
+        "theorem": "BihLaw.Discovery.FbihZpd372.genuine_c37_3_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: čl. 37 st. 3 and čl. 37 st. 7 both apply at  (vrsta = samostalna, prebivaliste = false, registracija = false, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 3",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od samostalne djelatnosti, koji je utvrđen u skladu sa čl. 29., 30. i 31. ovog Zakona, plaća se prema mjestu registracije djelatnosti."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-2: at  (vrsta = samostalna, prebivaliste = false, registracija = false, vise = true) both čl. 37 st. 3 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 4's second clause ('za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti, odnosno prebivališta poreznog obveznika') is read as two rules: the place where the taxpayer's self-employment is registered where there is one, otherwise the place of residence ('odnosno' as the fallback, since a taxpayer without a registered self-employment has no place of registration). The first is cited by the clause, the second by the paragraph (a schedule cites each provision once). The kinds are one category (one tax on one kind of income); 'nepokretna' and 'pokretna' are the two branches of st. 4's income from property and property rights. St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Exceptions read: čl. 37 st. 6 clause 1 unless čl. 37 st. 6 clause 2 (the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-2",
+      "pair": [
+        "čl. 37 st. 4 clause 1",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "vrsta": "nepokretna",
+          "prebivaliste": false,
+          "registracija": false,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd372",
+        "theorem": "BihLaw.Discovery.FbihZpd372.genuine_c37_4_k1_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: čl. 37 st. 4 clause 1 and čl. 37 st. 7 both apply at  (vrsta = nepokretna, prebivaliste = false, registracija = false, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 4 clause 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od imovine i imovinskih prava plaća se u skladu sa članom 32. ovog Zakona prema mjestu gdje se nepokretna imovina nalazi"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-2: at  (vrsta = nepokretna, prebivaliste = false, registracija = false, vise = true) both čl. 37 st. 4 clause 1 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 4's second clause ('za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti, odnosno prebivališta poreznog obveznika') is read as two rules: the place where the taxpayer's self-employment is registered where there is one, otherwise the place of residence ('odnosno' as the fallback, since a taxpayer without a registered self-employment has no place of registration). The first is cited by the clause, the second by the paragraph (a schedule cites each provision once). The kinds are one category (one tax on one kind of income); 'nepokretna' and 'pokretna' are the two branches of st. 4's income from property and property rights. St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Exceptions read: čl. 37 st. 6 clause 1 unless čl. 37 st. 6 clause 2 (the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-2",
+      "pair": [
+        "čl. 37 st. 4 clause 2",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 19,
+        "features": {
+          "vrsta": "pokretna",
+          "prebivaliste": false,
+          "registracija": true,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd372",
+        "theorem": "BihLaw.Discovery.FbihZpd372.genuine_c37_4_k2_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: čl. 37 st. 4 clause 2 and čl. 37 st. 7 both apply at  (vrsta = pokretna, prebivaliste = false, registracija = true, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 4 clause 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-2: at  (vrsta = pokretna, prebivaliste = false, registracija = true, vise = true) both čl. 37 st. 4 clause 2 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 4's second clause ('za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti, odnosno prebivališta poreznog obveznika') is read as two rules: the place where the taxpayer's self-employment is registered where there is one, otherwise the place of residence ('odnosno' as the fallback, since a taxpayer without a registered self-employment has no place of registration). The first is cited by the clause, the second by the paragraph (a schedule cites each provision once). The kinds are one category (one tax on one kind of income); 'nepokretna' and 'pokretna' are the two branches of st. 4's income from property and property rights. St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Exceptions read: čl. 37 st. 6 clause 1 unless čl. 37 st. 6 clause 2 (the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-2",
+      "pair": [
+        "čl. 37 st. 5",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 25,
+        "features": {
+          "vrsta": "kapital",
+          "prebivaliste": false,
+          "registracija": false,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd372",
+        "theorem": "BihLaw.Discovery.FbihZpd372.genuine_c37_5_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: čl. 37 st. 5 and čl. 37 st. 7 both apply at  (vrsta = kapital, prebivaliste = false, registracija = false, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 5",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak od ulaganja kapitala plaća se prema mjestu gdje je takav prihod ostvaren."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-2: at  (vrsta = kapital, prebivaliste = false, registracija = false, vise = true) both čl. 37 st. 5 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 4's second clause ('za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti, odnosno prebivališta poreznog obveznika') is read as two rules: the place where the taxpayer's self-employment is registered where there is one, otherwise the place of residence ('odnosno' as the fallback, since a taxpayer without a registered self-employment has no place of registration). The first is cited by the clause, the second by the paragraph (a schedule cites each provision once). The kinds are one category (one tax on one kind of income); 'nepokretna' and 'pokretna' are the two branches of st. 4's income from property and property rights. St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Exceptions read: čl. 37 st. 6 clause 1 unless čl. 37 st. 6 clause 2 (the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zpd-37-2",
+      "pair": [
+        "čl. 37 st. 6 clause 2",
+        "čl. 37 st. 7"
+      ],
+      "witness": {
+        "assignment": 33,
+        "features": {
+          "vrsta": "igre",
+          "prebivaliste": false,
+          "registracija": false,
+          "vise": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZpd372",
+        "theorem": "BihLaw.Discovery.FbihZpd372.genuine_c37_6_k2_c37_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o porezu na dohodak čl. 37 st. 3–7: čl. 37 st. 6 clause 2 and čl. 37 st. 7 both apply at  (vrsta = igre, prebivaliste = false, registracija = false, vise = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 6 clause 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "kada se radi o fizičkom licu koje nema prebivalište na teritoriji Federacije obračunati i obustavljeni porez na ostvareni dobitak plaća se prema sjedištu isplatioca"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o porezu na dohodak",
+            "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+            "article": "čl. 37 st. 7",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+            "quote": "Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora plaća se prema mjestu prebivališta poreznog obveznika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zpd-37-2: at  (vrsta = igre, prebivaliste = false, registracija = false, vise = true) both čl. 37 st. 6 clause 2 and čl. 37 st. 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcomes are places of payment, read as exclusive (Outcomes.exact): one tax is paid at one place. The place names are kept apart as the text writes them, so two names that point to the same office in a given case (the place of residence and the employer's seat in one municipality) still count as different. St. 4's second clause ('za pokretnu imovinu mjesto plaćanja je prema mjestu registracije samostalne djelatnosti, odnosno prebivališta poreznog obveznika') is read as two rules: the place where the taxpayer's self-employment is registered where there is one, otherwise the place of residence ('odnosno' as the fallback, since a taxpayer without a registered self-employment has no place of registration). The first is cited by the clause, the second by the paragraph (a schedule cites each provision once). The kinds are one category (one tax on one kind of income); 'nepokretna' and 'pokretna' are the two branches of st. 4's income from property and property rights. St. 7 ('Porez na dohodak koji potiče od prihoda ostvarenih iz više različitih izvora') is written as one rule on the feature 'vise' with no other condition; whether it governs the tax the other paragraphs name (the tax 'utvrđen u skladu sa članom 27.' or 'sa čl. 29., 30. i 31.', withheld or paid in advance during the period) or only the tax on the income of several sources assessed in the annual return (čl. 35, 36) is read by hand for each raw collision. Exceptions read: čl. 37 st. 6 clause 1 unless čl. 37 st. 6 clause 2 (the second clause of st. 6, joined by ', a kada se radi o', takes the winner without a residence in the Federation out of the first clause's place of residence and gives the payer's seat; read as the exception to the first clause, as its words say). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zrr-57",
       "pair": [
         "čl. 57 st. 2",

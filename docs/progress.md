@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-685 · Finite-case search of FBiH ZPD čl. 36 st. 3–5, čl. 37 and ZPU čl. 17 (five schedules, deferred by MH-683): candidate BIH-0599 (čl. 37 st. 1 vs st. 2); follow-ups MH-687 (certify), MH-688 (public-revenue account rules, čl. 37 st. 1/7)
 - 2026-12-19 · MH-686 · Cross-checked BIH-0596 (GenuineConflict), BIH-0597 and BIH-0598 (ImpossibleDuty) blind; all three certified (Bih0596CrossCheck, Bih0597CrossCheck, Bih0598CrossCheck); differences recorded in explanations
 - 2026-12-19 · MH-684 · Proved BIH-0596 (čl. 39 st. 4 vs čl. 63 st. 2 Zakon o Poreznoj upravi FBiH, GenuineConflict, end-of-procedure reading of čl. 63 st. 2), BIH-0597 and BIH-0598 (40/10's 60-day bylaw duties in čl. 55 st. 2 and čl. 96 st. 2, ImpossibleDuty on the literal reading; 54/03 counted and not timely); cross-check filed as MH-686
 - 2026-12-19 · MH-683 · Find candidates in the FBiH Zakon o porezu na dohodak and Zakon o Poreznoj upravi (within each, against each other, the Pravilnik o primjeni and the Zakon o doprinosima): record mh-683, schedule fbih-zpd-23 (prize-game tax, no overlap or gap), candidates BIH-0596 (ZPU čl. 39/63 order of application) and BIH-0597, BIH-0598 (40/10 bylaw periods); finite-case schedules deferred to MH-685, certify MH-684

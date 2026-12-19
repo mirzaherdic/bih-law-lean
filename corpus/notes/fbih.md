@@ -245,6 +245,13 @@ Acts: `fbih/zakon-o-porezu-na-dohodak`, `fbih/zakon-o-poreznoj-upravi-federacije
   collide (each read there). Candidates from the search: BIH-0596 (ZPU čl. 39 st. 4 with st. 2 against čl. 63 st. 2, both 7/13),
   BIH-0597 and BIH-0598 (ZPU čl. 55 st. 2 and čl. 96 st. 2, written by 40/10 with 60 days from the act's entry into force).
   ZPD čl. 51a–51c were inserted by 9/10 (register page 2010/zakoni/17bos.htm), 51b deleted by 44/11.
+- Finite-case schedules (MH-685, `documentation/screening/mh-685.json`): ZPD čl. 36 st. 3–5 (`fbih-zpd-36-4`, `fbih-zpd-36-5`),
+  čl. 37 (`fbih-zpd-37-1`, `fbih-zpd-37-2`), ZPU čl. 17 (`fbih-zpu-17`). Readings taken there: čl. 37 st. 7 governs the annual
+  tax on income of several sources, st. 1–6 the tax withheld or paid in advance per kind (so they never govern one tax
+  together); čl. 36 st. 3's branch on the Tax Administration's request for more tax on salary is an exception to st. 4 and 5.
+  Candidate BIH-0599 (čl. 37 st. 1 against st. 2: a čl. 2 st. 3 resident who is also a foreign national or a čl. 2 st. 4
+  resident). Where čl. 37 st. 1 or 7 names a residence outside the Federation, the public-revenue account rules decide
+  whether payment is possible; not in corpus/, left to MH-688.
 
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
