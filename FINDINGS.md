@@ -6204,7 +6204,7 @@ Candidate only (a gap has no proof predicate). Found in MH-618 from a lead MH-61
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **55** · reference to a deleted provision: **14** · repeated word: **15**
+Total: broken reference to another act: **1** · broken internal reference: **61** · reference to a deleted provision: **14** · repeated word: **15**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -6353,6 +6353,17 @@ broken internal reference: 1 · reference to a deleted provision: 2
 broken internal reference: 1
 
 - LINT-00058 (probable, broken internal reference) čl. 190: “članom 55. stav (2) tačka bb) i članom 67. stav (1) tačka i) ovog zakona” → čl. 55 st. 2. fbih/zakon-o-bankama čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOBankama.lint_00058`
+
+### corpus/fbih/zakon-o-doprinosima
+
+broken internal reference: 6
+
+- LINT-00086 (probable, broken internal reference) čl. 10: “člana 7. stav 4. ovog Zakona” → čl. 7 st. 4. fbih/zakon-o-doprinosima čl. 7 has 3 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00086`
+- LINT-00087 (probable, broken internal reference) čl. 11b: “člana 1. stav 1. tač. b) i c) ovoga zakona” → čl. 1 st. 1 tač. b. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00087`
+- LINT-00088 (probable, broken internal reference) čl. 11b: “člana 1. stav 1. tač. b) i c) ovoga zakona” → čl. 1 st. 1 tač. c. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00088`
+- LINT-00089 (probable, broken internal reference) čl. 14c: “člana 1. stav 1. tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. b. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00089`
+- LINT-00090 (probable, broken internal reference) čl. 14c: “člana 1. stav 1. tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. c. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00090`
+- LINT-00091 (probable, broken internal reference) čl. 20: “člana 6. tačka 10., člana 8. stav 2. i člana 7. st. 2., 3. i 4. ovog Zakona” → čl. 7 st. 4. fbih/zakon-o-doprinosima čl. 7 has 3 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00091`
 
 ### corpus/fbih/zakon-o-zastiti-i-spasavanju-ljudi-i-materijalnih-dobara-od-prirodnih-i-drugih-nesreca
 

@@ -21,6 +21,8 @@
                   on the Government of FBiH's register of laws (MH-291).
   fbih-profit     Zakon o porezu na dobit: the Tax Administration's consolidated text (15/16, 15/20), corrected by
                   amend.py to the Bosnian texts of both acts on the Government of FBiH's register of laws (MH-293).
+  fbih-contributions Zakon o doprinosima: the Tax Administration's consolidated text (35/98 … 33/25), corrected by amend.py
+                  to the Bosnian texts of the law and its thirteen amending acts (MH-665).
   fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: 33/02 from the Government of FBiH's register of
                   laws with 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 and 44/22 applied by amend.py (MH-291).
 
@@ -483,6 +485,83 @@ FBIH_ADMIN_NOTES = [
     "'Čl. 90. do 93. brišu se', 44/22) are entries '(brisano)'. The signatures after čl. 99 are left out.",
 ]
 
+FBIH_CONTRIBUTIONS_NOTES = [
+    "Text (MH-665): Tax Administration of FBiH (Porezna uprava Federacije BiH, pufbih.ba), 'Zakon o doprinosima - "
+    "prečišćena neslužbena verzija' ('Službene novine Federacije BiH' broj: 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, "
+    "14/08, 91/15, 104/16, 34/18, 99/19, 4/21, 06/23 i 33/25), PDF with a text layer, listed by the site's API (" +
+    PUFBIH_API + ", entry 'Z4 - Doprinosi') with the original law and the thirteen amending acts. Not gazette pages; "
+    "the consolidation is unofficial, and no official consolidated text was found. Its title lines, its footnote on "
+    "33/25 ('Objavljen … 07.05.2025. … primjenjuje se od 01.07.2025. godine') and the signatures after čl. 23 are "
+    "left out.",
+    "Compared (MH-665) line by line with the Bosnian text of the act that last wrote each provision, every amending "
+    "instruction checked against the text it produces: 35/98 with the Government of FBiH's register page (" +
+    FBIH_REGISTER + "1998/zakoni/45%20b%20zakon.htm) and the Tax Administration's copy (57298-…-35_98-bs.pdf), "
+    "which hold the same text: both are retyped without č, ć, ž, š, đ and dashes and print each article as one "
+    "paragraph (and 'kantonizupanije', 'Federalni ministar finansija Federalni ministar financija', the two "
+    "language forms run together). So the words of 35/98 that no act changed (čl. 1 st. 1 and 3, čl. 2, čl. 4 st. 2, "
+    "most of čl. 5, čl. 6 tač. 2-9 and 12, čl. 7 st. 3, čl. 8 st. 1 and 5, čl. 9 st. 3, čl. 18, 19, 21, 23 and the "
+    "chapter titles) were compared with diacritics, dashes and case ignored, and all agree; their diacritics and "
+    "the division of the articles into paragraphs are the consolidation's, which agree with how the amending acts "
+    "count paragraphs (1/02 on čl. 7 st. 2 and 3, 14/08 on čl. 7 st. 5 and čl. 8, 17/06 on čl. 1 st. 2, 33/25 on čl. "
+    "7 and 9) but are not checked against the gazette page of 35/98, which is not free. 54/00 (the High "
+    "Representative's decision; the register of 2000 has no page for it), 16/01, 37/01, 1/02 and 17/06: the Tax "
+    "Administration's Bosnian copies (with diacritics), checked against the register's pages of 16/01, 37/01 "
+    "(2001, without diacritics), 1/02 and 17/06; 14/08, 91/15, 104/16, 34/18 and 4/21: the register's Bosnian pages "
+    "(the Tax Administration's 4/21 is the Croatian edition, '31. prosinca 2022.'); 99/19: the Tax Administration's "
+    "copy (the register's 2019 link leads to the home page); 6/23 and 33/25: the Government's new register.",
+    "Corrected (edits in scripts/corpus/amendments/fbih-zakon-o-doprinosima.json): čl. 11 st. 1 begins with the "
+    "sentence 14/08 čl. 11 adds ('Doprinosi se obračunavaju pri obračunu plaće.'), which the consolidation leaves "
+    "out; čl. 11 st. 1 'fizičko lice koje samostalno' (91/15 čl. 3 deletes '- rezident Federacije'; consolidation "
+    "'fizičko lice - koje') and 'obveznici doprinosa i to:' (37/01, no comma); čl. 13 'obaveznog penzijskog i "
+    "invalidskog osiguranja, zdravstvenog osiguranja i osiguranja od nezaposlenosti' (16/01 čl. 5; the "
+    "consolidation has the Croatian 'mirovinskog', 'neuposlenosti'); čl. 20a 'u periodu do 31.12.2022. godine.' (4/21 "
+    "čl. 1, Bosnian; consolidation 'do 31. decembra 2022.'); čl. 10 tač. 2 '- 2,50% …', '- 2,00% …' and čl. 10b "
+    "'- 19,50% …', '- 14,50% …' as 33/25 čl. 4 and 5 print them (consolidation '2.50 %', '19.50 %'), and čl. 10 tač. 2 "
+    "ending '(… član 8.):' (14/08 čl. 9; consolidation ');'); čl. 8 st. 4 'Doprinosi iz st. 1., 2. i 3.' (14/08 čl. 7; "
+    "consolidation 'stava'); čl. 7 st. 3 'zaposlenih u Federaciji u skladu sa članom 6.a' (no comma, 14/08 čl. 5 "
+    "replacing 35/98's 'po posljednjem objavljenom podatku'); čl. 7 st. 1 and čl. 8 st. 1 'radnika', as 35/98 "
+    "prints them (no act replaces them; consolidation 'zaposlenika'); čl. 17a 'izreči', as both Bosnian copies of "
+    "14/08 print it (Croatian 'izreći'); čl. 21 'Danom početka primjene' (see readings); and the final punctuation "
+    "listed below.",
+    "Readings: 17/06 čl. 3 replaces 'radnik' in čl. 6 tač. 1, 3, 4, 7, 10 and 11; tač. 4 holds no such word and tač. 5 "
+    "is not named, so tač. 5 keeps 'radnika' (the consolidation replaces it). 17/06 čl. 2 replaces 'radnik' 'u drugom "
+    "redu' of čl. 5 st. 3 al. 1, which prints 'radnike' twice ('zapošljava radnike, za radnike'): both are "
+    "'zaposlenike', as in the consolidation (which one the gazette's second line holds is unchecked). 14/08 čl. 5 "
+    "replaces 'prema posljednjem objavljenom podatku Federalnog zavoda za statistiku' in čl. 7 st. 2, 3 and 4; st. 4 "
+    "(now st. 3) reads 'po posljednjem objavljenom podatku' (35/98), and those words are replaced. 14/08 čl. 13 "
+    "replaces 'iz plaće' in čl. 11b, which reads 'iz plaća' (37/01): applied to it. 14/08 čl. 21 replaces 'stupanja "
+    "na snagu' in čl. 21, which holds it twice: both are replaced (the consolidation replaces only the second). 14/08 "
+    "čl. 11 adds 'ili' after 'zanimanje' in čl. 11 st. 1 tač. b), where a comma follows: 'zanimanje ili, koje se "
+    "bavi', as written (the consolidation drops the comma); it deletes 'Obračun i' at the start of the sentence, "
+    "and 'Uplatu' is capitalised, as in the consolidation. Text an amending act inserts ends as it is quoted: čl. 5 "
+    "st. 1 al. 6 without ';' (14/08 čl. 2), čl. 6 tač. 10 '0,30.' (6/23 čl. 1), tač. 11 'djelatnost.' (14/08 čl. 3); "
+    "čl. 5 st. 3 al. 2 and čl. 8 st. 2 tač. f) keep the full stop that ended them before 14/08 čl. 2 and 91/15 čl. 2 "
+    "added items after them (the consolidation puts ';' in all five). 17/06 čl. 1 and 14/08 čl. 20 print the full "
+    "stop after the closing quotation mark (čl. 1 st. 2, čl. 20 st. 3): kept at the end, as in the consolidation. "
+    "33/25 čl. 4 and 5 quote the rates they replace as '6,00%', where 14/08 printed '6,00 %': applied. 37/01: the "
+    "register's page reads 'zaposlen u nerezidenta, Federacije' (čl. 11 st. 1 tač. c) and 'stava 1.' (čl. 11b), the "
+    "Tax Administration's copy 'zaposlen kod nerezidenta Federacije' and 'stav 1.', kept (so 54/00 and the "
+    "consolidation). 91/15: the register's page reads 'stav 2. I koeficijenta' (čl. 8 st. 2 tač. g), the Tax "
+    "Administration's copy 'i', kept.",
+    "Kept as published: čl. 6 tač. 10 'lzuzetno' (6/23, a lower-case L, on the register's page and the Tax "
+    "Administration's copy); '6.a' and '6a.' as each amending act prints them. Layout: paragraphs are not numbered "
+    "(cited by position, 'stav 2. ovog člana'): each line that is not a list item is a paragraph. The headings "
+    "'Član 6.a', 'Član 10.a', 'Član 10.b' (14/08) are čl. 6a, 10a, 10b. Čl. 3, deleted by 99/19 čl. 1 ('član 3. "
+    "briše se'), is an entry '(brisano)'. The Tax Administration's copy of 14/08 is headed 'broj 19/08'; the "
+    "register lists the act in 14/08, and every later act cites 14/08.",
+    "References as printed (MH-665): čl. 10 tač. 4 cites 'člana 7. stav 4.' and čl. 20 st. 3 'člana 7. st. 2., 3. i 4.', "
+    "both written by 14/08 when čl. 7 had four paragraphs; 33/25 čl. 1 deleted st. 3 of čl. 7 and renumbered st. 4 "
+    "as st. 3 without changing either citation, so čl. 7 has three paragraphs (findings/lint.json). Čl. 9 st. 3 "
+    "'obuhvaćene stavom 1. ovog člana' was written for the paragraph that is st. 2 since 33/25 čl. 3 inserted a new "
+    "st. 1. Čl. 11b and 14c cite 'člana 1. stav 1. tač. b) i c)' (54/00, 37/01), and čl. 1 lists no points.",
+    "The act lists of Službene novine FBiH 1998–2026 (gazette_toc.py --match DOPRINOS, checked 2026-12-19) show the law (35/98 "
+    "of 3. 9. 1998) and exactly the thirteen amending acts named here, 14/08 in the issue of 24. 3. 2008; the other acts with "
+    "'Zakona o doprinosima' in their titles are a Ministry of Finance decision appointing a commission to draft a new law "
+    "(71/11) and a Government decision appointing a working group on amendments for the textile, footwear and leather "
+    "wages (5/14), neither of which amends it. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no "
+    "act and stay unchecked.",
+]
+
 FBIH_ACTS = {
     "fbih-income": {
         "url": PUFBIH + "d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
@@ -645,6 +724,60 @@ FBIH_ACTS = {
             "the next line, joined.",
             FBIH_CHECKED,
         ],
+    },
+    "fbih-contributions": {
+        "url": PUFBIH + "2dcc6-zakon-o-doprinosima-precisceni-tekst-25.pdf",
+        "page": PUFBIH_API,
+        "amendment_urls": [FBIH_REGISTER + "1998/zakoni/45%20b%20zakon.htm", PUFBIH + "57298-zakon_o_doprinosima-35_98-bs.pdf",
+                           PUFBIH + "14105-zakon-54-00-bs.pdf", PUFBIH + "b9abd-zakon-16_01-bs.pdf",
+                           PUFBIH + "4cf81-37-01-bs.pdf", PUFBIH + "66852-1-02-bs.pdf", PUFBIH + "113b8-17-06-bs.pdf",
+                           FBIH_REGISTER + "2001/zakoni/2%20bih.htm", FBIH_REGISTER + "2001/zakoni/16%20bos.htm",
+                           FBIH_REGISTER + "2002/zakoni/o%20izmjenama%20i%20dopunama%20zakona%20o%20doprinosima_bos.htm",
+                           FBIH_REGISTER + "2006/zakoni/12bos.htm", FBIH_REGISTER + "2008/zakoni/5bos.htm",
+                           FBIH_REGISTER + "2015/zakoni/20.html", PUFBIH + "944b2-izmjena-zakona-o-doprinosima-91-15.pdf",
+                           FBIH_REGISTER + "2016/zakoni/30.html", FBIH_REGISTER + "2018/zakoni/8.htm",
+                           PUFBIH + "a85e0-zakon-o-izmjenama-zakona-o-doprionosima-99-19.pdf",
+                           FBIH_REGISTER + "2021/Zakoni/4-4.htm",
+                           "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjeni-zakona-o-doprinosima-15658",
+                           "https://fbihvlada.gov.ba/bs/19-zakon-o-izmjenama-i-dopunama-zakona-o-doprinosima"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-doprinosima",
+        "title": "Zakon o doprinosima",
+        "gazette": ("Službene novine Federacije BiH 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, 14/08, 91/15, 104/16, 34/18, "
+                    "99/19, 4/21, 6/23, 33/25"),
+        "consolidated": True,
+        # list items of one paragraph the splitter would read as paragraphs: čl. 4 st. 1 tač. 1.1 and 1.2 (sub-items of
+        # tač. 1) and čl. 10 tač. 4 ('4. Poseban doprinos …', opening with a capital as 14/08 prints it)
+        "layout": {"line_paragraphs": True,
+                   "list_item": re.compile(r"^(1\.[12]\. d|4\. Poseban doprinos za zdravstveno osiguranje)")},
+        "translate": None,
+        # sentences the PDF breaks across lines (the line starting so is joined to the next)
+        "join": [
+            "Status rezidenta ima i fizičko lice koje je kao šef",
+            "11. svako pojedinačno primanje od članstva",
+            "Za obveznika koji je u radnom odnosu sa poslodavcem",
+            "Isplatioci plaća, drugih ličnih primanja i fizička lica iz člana 11.",
+            "Poslodavac - isplatilac plaće i drugih ličnih primanja",
+            "Doprinosi se uplaćuju po vrsti na propisane uplatne račune",
+            "Federalni ministar finansija do 31. decembra tekuće godine",
+        ],
+        "replace": [
+            ("Član 3. - briše se", "Član 3.\n(brisano)"),
+            # 14/08 prints the headings 'Član 6.a', 'Član 10.a', 'Član 10.b' (the consolidation 'Član 6.a', 'Član10a.',
+            # 'Član 10.b'); the splitter reads a letter after the number only without a dot between them
+            ("Član 6.a", "Član 6a."),
+            ("Član10a.", "Član 10a."),
+            ("Član 10.b", "Član 10b."),
+            ('1 Objavljen u "Službenim novinama Federacije BiH" 07.05.2025. godine – stupio na snagu 08.05.2025. godine '
+             "a primjenjuje se od 01.07.2025. godine", ""),
+            ("Predsjedavajući Doma naroda Parlamenta Federacije BiH Mariofil Ljubić, s. r.", ""),
+            ("Predsjedavajući Predstavničkog doma Parlamenta Federacije BiH Enver Kreso, s. r.", ""),
+        ],
+        # list items and paragraphs the PDF prints on one line (14/08 prints each on its own line)
+        "split": [("1.1. doprinosi za penzijsko i invalidsko osiguranje,", "1.2. dodatni doprinos"),
+                  ("Federalni ministar finansija do 31. decembra tekuće godine", "Izuzetno, od odredbe stava 2.")],
+        "edits": "fbih-zakon-o-doprinosima.json",
+        "notes": FBIH_CONTRIBUTIONS_NOTES,
     },
     "fbih-admin": {
         "url": FBIH_REGISTER + "2002/zakoni/33_bos.htm",
