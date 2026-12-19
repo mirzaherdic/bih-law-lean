@@ -1,0 +1,36 @@
+{
+  "title": "Zakon o unutarnjim poslovima Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 14/21",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-19T08:01:59Z",
+  "consolidated": false,
+  "articles": 87,
+  "published": {
+    "issue": "14/21",
+    "date": "2021-10-05",
+    "source": "the issue's masthead ('Godina 26 Broj 14 Orašje, 5. listopada 2021. godine')"
+  },
+  "source_files": {
+    "14/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 14_ .pdf",
+      "sha256": "da6d237c383be990462167deb15619b3701d723ab89113eeb3ce1807b3345633"
+    }
+  },
+  "notes": [
+    "The original act (Narodne novine Županije Posavske 14/21, 5 October 2021; adopted by the Assembly on 1. 10. 2021, Broj: 01-02-79/21; in force on the eighth day after publication, čl. 87, i.e. 13. 10. 2021). It repealed the Zakon o unutarnjim poslovima Županije Posavske 4/96, 2/02, 4/02, 5/02, 8/02, 2/07, 2/13, 4/13 and 14/20 (čl. 86 st. 1). Not amended (MH-161).",
+    "Words the gazette prints without the space between them are kept as printed (the glyphs abut on the page, and the text layer holds neither a space nor a gap), among them: 'Hercegovinite' (čl. 1), 'osobeobvezni' (čl. 5), 'poslovinužni' (čl. 10 tač. i1), 'policijeistekao', 'policijebude', 'policijenije', 'policijeosobe', 'policijeduže' (čl. 25), 'imanajmanje', 'društvenihili' (čl. 28), 'odboraiz', 'odbornastavlja', 'najdulješest' (čl. 30), 'Skupštinaće' (čl. 32), 'policijekandidat' (čl. 36), 'policijetraje', 'policijekoja' (čl. 41), 'policijena', 'izstavka' (čl. 42), 'policijepropisom' (čl. 52), 'policijeiz' (čl. 83), 'policijedonijeti', 'članka69', 'članka17' (čl. 84). Norm quotes copy them as printed.",
+    "čl. 10 lists items after 'z)' as 'a1)' to 'i1)' (no tač. form). The act cites its own provisions also in the compact form 'članka 22.(1)b)', 'članka 34.(1)h)', where čl. 22 and čl. 34 have no numbered paragraphs (the items of the article are meant); kept as printed.",
+    "Source: the whole issue of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py and identified by their folder, name and SHA-256 in source_files. No other official copy was found.",
+    "Text as extracted (scripts/corpus/zp_internal_affairs.py, with the layout functions of zp_education.py): the issue's text layer; lines joined into paragraphs where a line reaches its column's right edge (the columns are justified, so a line that stops short ends its paragraph); running headers and page numbers dropped; the enacting clause above the title and the signature block below the last article left out.",
+    "Paragraph boundaries set by hand where the layout does not show them, each read on the page: 'Uprave policije i policijskih službenika)' (čl. 5: an article title printed over two lines, the second read as text); 'Upravom policije)' (čl. 24: an article title printed over two lines, the second read as text); 'Bosni i Hercegovini)' (čl. 73: an article title printed over two lines, the second read as text).",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (1816× in the issue), 'Ĉ' to 'Č' (139× in the issue), 'ţ' to 'ž' (1423× in the issue), 'Ţ' to 'Ž' (683× in the issue), 'Ċ' to 'đ' (446× in the issue), '' to '–' (46× in the issue) ('Ċ' and 'Ď' both stand for a lower-case 'đ'; U+F02D is the list dash of the Symbol font).",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that ends in a hyphen ends in the first part of a compound or of an abbreviation's case ending). Compounds so joined (2): administrativno-tehničku, policijsko-sigurnosnim.",
+    "Amendment check (2026-12-19, MH-161): the chronological registers in the share for 2021 to 2025 and the text of every issue of Narodne novine of 2021 to 2026 (1/26 to 15/26, the last in the share on 2026-12-19) were searched for 'unutarnjim poslovima': no amending law, consolidated text or correction of the act; issues of 2026 cite it as '14/21' (2/26, 3/26, 4/26, 6/26, 10/26, 13/26, 15/26). Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched; its judgment of 29. 1. 2026 printed in 4/26 (the term 'županija' in the canton's Zakon o poljoprivrednom zemljištu and in all acts of authorities in the Federation is not in conformity with the FBiH Constitution) changes no word of this act, whose text is kept as published."
+  ]
+}
