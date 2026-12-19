@@ -597,10 +597,15 @@ import BihLaw.Findings.Bih0564CrossCheck
 import BihLaw.Findings.Bih0565
 import BihLaw.Findings.Bih0565CrossCheck
 import BihLaw.Findings.Bih0471
+import BihLaw.Findings.Bih0471CrossCheck
 import BihLaw.Findings.Bih0472
+import BihLaw.Findings.Bih0472CrossCheck
 import BihLaw.Findings.Bih0496
+import BihLaw.Findings.Bih0496CrossCheck
 import BihLaw.Findings.Bih0497
+import BihLaw.Findings.Bih0497CrossCheck
 import BihLaw.Findings.Bih0507
+import BihLaw.Findings.Bih0507CrossCheck
 
 /-!
 # BihLaw.Findings
