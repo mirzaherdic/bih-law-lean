@@ -9,17 +9,27 @@ place ("Rule map" below; `scripts/telemetry/test_instructions.py` keeps it so).
 
 ## Tools
 
-- `python3 scripts/telemetry/sessions.py [--since DATE] [--issue MH-…] [--by-kind] [--tools] [--jsonl]`: one row per
+- `python3 scripts/telemetry/sessions.py [--since DATE|TIME] [--issue MH-…] [--by-kind] [--tools] [--routing] [--jsonl]`: one row per
   runner session attempt from the runner's own logs (`~/.local/state/agent-runner/bih-law/logs/<ISSUE>-<ts>-claude.jsonl`;
   `--logs` or `AGENT_RUNNER_LOGS` elsewhere): raw API tokens (input, cache creation, cache read, output), turns,
   minutes, status (success, error, or incomplete when the log has no result line), attempt number (retries and
   resumes are 2, 3, …), issue type from the title, the first call's context, and the characters of instruction files
   and of all tool results read. It prints numbers, tool names and file names only: no prompt, legal text or tool
   input is copied. The runner already logs everything needed, so no new logging was added to sessions.
+  MH-639 added: `--since` takes a time (`2026-12-19T08:02Z`, or with an offset), so a count can start at a merge;
+  `--tools` ends with the outputs the CLI saved to a file (over about 30,000 characters; the session sees a
+  2,000-character preview), grouped by the command or file that produced them, with how often and how much of the
+  saved file was read back; `--routing` shows, per session, how much of each module of its type's row it read
+  (`full`, `part NN%`, `-`) and, for cross-check sessions, file-name reads of the first module `Bih<NNNN>.lean`
+  before the session committed its own `Bih<NNNN>CrossCheck.lean`, plus leads for a reader (commands on
+  FINDINGS.md, findings.json or `show.py finding` without `--blind` naming that finding or none).
 - `python3 scripts/telemetry/context_size.py [--markdown]`: the instruction context each issue type must load
   before (whole method, roadmap, guidance, skill, CLAUDE.md) and after (core plus the modules of the type's row in the
   skill's step 2 table, read from the skill itself).
-- `python3 scripts/show.py`: one finding (`--blind` for cross-checks), a list of findings, one provision of an act.
+- `python3 scripts/show.py`: one or several findings (`--blind` for cross-checks), a list of findings, one provision
+  of an act; since MH-639 also `articles` (whole entries by name or range, paged under the inline limit, each page
+  ending with the command for the next), `toc` (an act's entries with sizes and headings) and `search` (matching
+  paragraphs across acts).
 - `python3 scripts/check_all.py [--ci]`: the skill's checks, one line per passing step, the whole output of a
   failing one.
 
@@ -132,13 +142,51 @@ Older files (findings' explanations, Lean comments, records, `docs/progress.md`)
 pointers in scripts and documentation were updated to the modules; Lean comments were left as they are (editing them
 would rebuild the library for no change in meaning).
 
+## Oversized outputs (MH-639)
+
+MH-639 was to measure the split after 30 sessions on it. When it ran (2026-12-19, about 09:40 CET) only 3 attempts
+had started after the merge (dfcf5107, 2026-12-19 08:02 UTC; `sessions.py --since 2026-12-19T08:02Z`), none of them
+finished, so there is nothing to compare yet. It did the part that needs no new sessions, finding the oversized
+outputs and adding helpers for them, and filed the measurement (and the routing check on new sessions) as MH-643,
+blocked by MH-167 so that about 30 sessions run first.
+
+`sessions.py --since 2026-12-16 --tools`, last table: 364 attempts (the baseline period and the first 3 after the
+merge). 888 outputs passed the inline limit (40.7 MB); sessions read 15.1M characters of the saved files back
+(41k per attempt). By what produced them:
+
+| Command or file | Saved | Sessions | KB saved | Read back | Chars read back | Now |
+|---|---|---|---|---|---|---|
+| instruction files (`cat docs/method.md`, …) | 240 | 198 | 12,466 | 108 | 4,153,675 | MH-637: the method is split; every module and the core fit in one read |
+| ad-hoc scripts on `articles.jsonl` | 195 | 79 | 8,344 | 176 | 4,980,916 | `show.py articles` / `toc` / `search` (this PR) |
+| `corpus/README.md` | 79 | 33 | 3,499 | 60 | 1,984,703 | MH-638 (merged while this ran): general rules apart from per-act notes |
+| source texts (pdf, html, txt while ingesting) | 106 | 70 | 4,410 | 31 | 806,636 | not changed: one-off per source; read in slices |
+| ad-hoc scripts on `findings.json` | 52 | 45 | 2,174 | 22 | 784,767 | MH-637 `show.py finding`; now several ids and `--fields` (this PR) |
+| other ad-hoc `python3` (own helper scripts in `$TMPDIR`, mostly over acts) | 43 | 23 | 1,744 | 37 | 831,464 | `show.py articles` (this PR) |
+| `corpus/SOURCES.md` | 29 | 26 | 1,219 | 5 | 83,449 | MH-642: split per legal order |
+| `docs/progress.md` | 28 | 27 | 1,109 | 2 | 38,487 | MH-637 `scripts/progress.py add` |
+| ad-hoc scripts on `norms.jsonl` | 19 | 11 | 714 | 5 | 145,197 | `show.py article … --norms` (MH-637) |
+
+No repository check script is among them. The two saved outputs filed under `scripts/ledger/ledger.py` and
+`scripts/screening/check.py` (341 and 331 KB, one session, not read back) came from the same compound commands'
+`git diff` of `documentation/ledger/*.jsonl`, whose lines are long; `check_all.py` (MH-637) already prints one line
+per passing step and the whole output of a failing one, so nothing was cut there.
+Ad-hoc scripts on `articles.jsonl` were also the largest source of output that stayed under the limit: 2,924 calls in
+327 attempts returned 19.9M characters (61k per attempt), mostly whole articles by number (`art.py 16 39 40`),
+article ranges, tables of contents and text searches, which are what the three new subcommands print.
+`docs/method.md` ("Reading the repository economically") and `docs/method/corpus-work.md` ("Procedure: extract
+norms") point to them. They read the same text as the ad-hoc scripts: nothing is shortened inside an entry.
+
+**Blind order in cross-check sessions before the split** (`sessions.py --since 2026-12-16 --routing`): in 76
+cross-check sessions (271 findings) no session read the first module `Bih<NNNN>.lean` before committing its own,
+by file name. 93 findings have leads (a command on `findings.json` or `FINDINGS.md`, naming the finding or no finding,
+before the commit); the ones sampled were ad-hoc `findings.json` scripts written before `show.py finding --blind`
+existed, some printing whole findings. They were not read one by one here. MH-643 reads the leads of the sessions after the split.
+
 ## Not done here (follow-ups)
 
 - `corpus/README.md` (133k characters, mostly per-act notes): split by MH-638 (below). `corpus/SOURCES.md` (319k) is
   still whole (follow-up MH-642).
-- Oversized outputs: the scripts whose output is saved to a file and re-read (41k characters per session) should be
-  found per command and given short default output, with full output on failure.
-- After-measurement once about 30 sessions have run on the merged instructions.
+- After-measurement once about 30 sessions have run on the merged instructions: MH-643 (blocked by MH-167).
 - The runner prompt (agent-runner repository, `src/prompts.ts`) carries a visual self-check and screenshot clause that
   this project never uses; it is small (about 100 tokens) and outside this repository.
 - Batch sizes were not changed: there is no quality or throughput evidence for another size yet.
