@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-687 · Proved BIH-0599 (FBiH ZPD čl. 37 st. 1 vs st. 2: place of payment of the tax on salary of a čl. 2 st. 3 resident who is also a čl. 2 st. 4 resident or a foreign national) as a GenuineConflict in BihLaw/Findings/Bih0599.lean; stays candidate with lean set; cross-check filed as MH-689.
 - 2026-12-19 · MH-162 · Posavski internal affairs candidate search (ZUP 14/21, ZPS 17/25, against FBiH 81/14, the appointments, administrative procedure and pension laws): every article read, schedules zp-zps-108 (overlaps at 5/10/15/20 years) and zp-zup-21 (none) searched; candidates BIH-0600 to BIH-0607 (7 provable, 1 gap); record documentation/screening/mh-162.json, leads documentation/leads/mh-162-zp-internal-affairs.md
 - 2026-12-19 · MH-685 · Finite-case search of FBiH ZPD čl. 36 st. 3–5, čl. 37 and ZPU čl. 17 (five schedules, deferred by MH-683): candidate BIH-0599 (čl. 37 st. 1 vs st. 2); follow-ups MH-687 (certify), MH-688 (public-revenue account rules, čl. 37 st. 1/7)
 - 2026-12-19 · MH-686 · Cross-checked BIH-0596 (GenuineConflict), BIH-0597 and BIH-0598 (ImpossibleDuty) blind; all three certified (Bih0596CrossCheck, Bih0597CrossCheck, Bih0598CrossCheck); differences recorded in explanations
