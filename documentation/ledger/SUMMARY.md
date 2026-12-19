@@ -12,15 +12,15 @@ Acts: 286 (258 with extracted norms). Techniques: 10. Pairs: 2860.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 97 | 62 | 0 | 0 | 0 | 96 | 190 |
-| finite_case | 4 | 28 | 134 | 111 | 0 | 0 | 8 | 1 | 277 |
-| threshold_grid | 4 | 28 | 153 | 79 | 2 | 4 | 15 | 1 | 264 |
-| dead_rule | 5 | 28 | 4 | 224 | 0 | 0 | 0 | 25 | 261 |
-| impossible_duty | 5 | 28 | 4 | 226 | 0 | 0 | 0 | 23 | 263 |
-| definition_defect | 3 | 0 | 26 | 2 | 0 | 0 | 0 | 255 | 31 |
-| gap | 4 | 28 | 4 | 228 | 0 | 0 | 0 | 22 | 264 |
-| temporal_scope | 4 | 28 | 4 | 236 | 0 | 0 | 0 | 14 | 272 |
-| joint_compliance | 4 | 28 | 149 | 82 | 0 | 6 | 17 | 0 | 263 |
+| semantic | 4 | 28 | 97 | 61 | 0 | 0 | 0 | 96 | 190 |
+| finite_case | 5 | 28 | 133 | 111 | 0 | 0 | 8 | 1 | 277 |
+| threshold_grid | 5 | 28 | 152 | 79 | 2 | 4 | 15 | 1 | 264 |
+| dead_rule | 6 | 28 | 4 | 223 | 0 | 0 | 0 | 25 | 261 |
+| impossible_duty | 6 | 28 | 4 | 225 | 0 | 0 | 0 | 23 | 263 |
+| definition_defect | 4 | 0 | 26 | 1 | 0 | 0 | 0 | 255 | 31 |
+| gap | 5 | 28 | 4 | 227 | 0 | 0 | 0 | 22 | 264 |
+| temporal_scope | 5 | 28 | 4 | 235 | 0 | 0 | 0 | 14 | 272 |
+| joint_compliance | 5 | 28 | 149 | 81 | 0 | 6 | 17 | 0 | 263 |
 | amendment_regression | 2 | 0 | 33 | 0 | 0 | 103 | 122 | 26 | 35 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 286 (258 with extracted norms). Techniques: 10. Pairs: 2860.
 | health | 17 | 8 | 67 | 141 | 0 | 14 | 41 | 92 | 233 |
 | internal-affairs | 0 | 0 | 0 | 21 | 2 | 5 | 7 | 15 | 21 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 9 | 24 | 57 | 94 | 0 | 8 | 16 | 42 | 184 |
+| other | 18 | 24 | 55 | 87 | 0 | 8 | 16 | 42 | 184 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
@@ -51,7 +51,7 @@ Acts: 286 (258 with extracted norms). Techniques: 10. Pairs: 2860.
 | canton-posavski | 0 | 0 | 8 | 9 | 2 | 4 | 31 | 86 | 17 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 17 | 96 | 83 | 276 | 0 | 24 | 26 | 88 | 472 |
+| fbih | 26 | 96 | 81 | 269 | 0 | 24 | 26 | 88 | 472 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
 
@@ -124,7 +124,7 @@ Acts: 286 (258 with extracted norms). Techniques: 10. Pairs: 2860.
 | `fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine` | searched | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
-| `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | pending | pending | partial | partial | partial | partial | partial | partial | unsupported |
+| `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | unsupported |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | partial | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/pravilnik-o-poreznim-prijavama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |

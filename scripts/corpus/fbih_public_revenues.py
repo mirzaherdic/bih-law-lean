@@ -101,8 +101,8 @@ NOTES = [
     "021 Čitluk 023' in 12.2) are kept so. Two section titles the layer draws inside the table above them were moved "
     "before their own table (layout only): '12.1.2. Računi budžeta kantona' and '12.1.3. Računi budžeta jedinica lokalne "
     "samouprave'. The account tables of 12.1 (changed by most amending acts) and the organisational codes of 12.3 were "
-    "not compared with the amending acts and are not extracted: do not quote an account number from them without reading "
-    "the amending act that last changed it.",
+    "not compared with the amending acts and are extracted only as one norm per table (MH-691), no number quoted: do not "
+    "quote an account number from them without reading the amending act that last changed it.",
     "Compared with the original 54/20 (the Tax Administration's Bosnian copy, read the same way; fbih_public_revenues.py "
     "--compare, MH-688): tač. 1.1-1.4, 3.3.1-3.3.11, 10.1, 12.2 (the municipality codes) and 13.1-13.3 are word for word "
     "54/20; tač. 3.3.12 is word for word the point 80/24 tač. 1 adds after 3.3.11 (applied from 01.11.2024, 80/24 tač. 5); "
@@ -111,6 +111,12 @@ NOTES = [
     "tač. 1.1-1.4, 3.3.1-3.3.11, 12.2 or 13 (each of the 25 amending acts read on the Tax Administration's copy; most "
     "change only account numbers in 12.1). The rest of the text is as consolidated.",
     "Amending acts: AMENDMENT_CHECK",
+    "Layout of the text layer found while extracting (MH-691; the text is kept as read, the norms say where each "
+    "piece belongs): the account tables of tač. 5.5.3, 5.5.4.3 and 5.5.6 are printed after tač. 5.5.7 (čl. 5.5 st. 7) "
+    "and that of tač. 5.5.7 after the cantonal concession laws of tač. 5.6.1 (čl. 5.6 st. 1), assigned by order; rows "
+    "68-80 of the local self-government accounts of tač. 12.1.3 and then the Kanton Sarajevo and Kanton 10 rows of "
+    "the health insurance institutes are printed inside tač. 12.1.4 (čl. 12.1 st. 4); row 4 of tač. 2.3.2 wraps onto "
+    "a line starting '4. Zakona'; the dash lines in tač. 4.2.3 are '– prečišćeni tekst' of two law titles.",
 ]
 AMENDMENT_CHECK = (
     "the Tax Administration lists 54/20 with 55/20-ispravka and 25 amending rulebooks to 84/26 (regulations API, read "
