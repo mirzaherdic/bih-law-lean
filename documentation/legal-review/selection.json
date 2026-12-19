@@ -1,0 +1,176 @@
+{
+  "issue": "MH-658",
+  "prepared": "2026-12-19",
+  "source_commit": "ea759cc3b85ac26aece45eccf9f022d923482e00",
+  "criteria": [
+    "status certified: proved twice, the second time blind (lean.cross_check set)",
+    "kind duty_conflict or permission_conflict: a conflict between norms, not a single-provision defect",
+    "scope not amendment: no drafting slips left by an amending act",
+    "severity high or medium (the agent's own estimate)",
+    "no open_terms: the proof does not rest on a term a body or court decides",
+    "no quote_exceptions: every quote is checked verbatim against the cited provision",
+    "by hand: one finding per family of near-identical findings, spread over domains and legal orders, preferring conflicts whose texts are clear over ones that rest on a contested reading"
+  ],
+  "findings": [
+    {
+      "id": "BIH-0001",
+      "domain": "administrative procedure",
+      "reason": "One paragraph of the state ZUP fixes two first days for the same 15-day period; the FBiH (BIH-0002) and Brčko (BIH-0003) laws repeat it and the RS law (BIH-0035) has the same pattern counted from service, so one review answers a question for four laws.",
+      "claim_bs": "Za rješenje kojim nije određen rok za izvršenje, čl. 259 st. 5 Zakona o upravnom postupku BiH računa isti rok od 15 dana jednom od dana donošenja rješenja (rečenica 2), a jednom od dana kada je rješenje postalo izvršno (rečenica 3).",
+      "question_en": "Is sentence 2 of čl. 259 st. 5 ('od dana donošenja rješenja') applied in practice as its own start day for the 15 days, or read as subordinate to sentence 3 (from the day the decision becomes enforceable)? Do you know case law or an authentic interpretation on it?",
+      "question_bs": "Da li se rečenica 2 člana 259. stav 5. ('od dana donošenja rješenja') u praksi primjenjuje kao poseban početak roka od 15 dana, ili se tumači kao podređena rečenici 3 (od dana kada je rješenje postalo izvršno)? Da li Vam je poznata sudska praksa ili autentično tumačenje o tom pitanju?"
+    },
+    {
+      "id": "BIH-0050",
+      "domain": "labour",
+      "reason": "High severity: public-sector hiring without public advertisement, which the law requires without exception; affects every federal public employer.",
+      "claim_bs": "Zakon o radu FBiH (čl. 20a st. 2) dozvoljava prijem u radni odnos kod poslodavaca u javnom sektoru samo nakon provedene procedure obaveznog javnog oglašavanja, bez izuzetka, dok Uredba o postupku prijema u radni odnos u javnom sektoru (čl. 5 tač. b–e) propisuje prijem bez javnog oglasa u više slučajeva (npr. rad na određeno vrijeme do šest mjeseci).",
+      "question_en": "Does the mandate of čl. 20a st. 3 to prescribe the procedure ('postupak') let the Government exempt cases from public advertisement, or does čl. 5 of the Uredba go beyond its legal basis? Has the Constitutional Court of the Federation or a court ruled on it?",
+      "question_bs": "Da li ovlaštenje iz člana 20a. stav 3. da se propiše postupak dozvoljava Vladi da određene slučajeve izuzme od javnog oglašavanja, ili član 5. Uredbe prelazi okvir zakonskog ovlaštenja? Da li je o tome odlučivao Ustavni sud Federacije ili neki sud?"
+    },
+    {
+      "id": "BIH-0057",
+      "domain": "labour",
+      "reason": "High severity: a severance floor and a ceiling in one article that no amount meets for long-serving workers; turns on two clear numbers.",
+      "claim_bs": "Prema članu 194. Zakona o radu RS otpremnina iznosi najmanje jednu trećinu prosječne neto plate za svaku navršenu godinu rada kod poslodavca (st. 2), a ne može biti veća od šest prosječnih plata (st. 3); za radnika sa više od 18 navršenih godina rada nijedan iznos ne ispunjava oba pravila.",
+      "question_en": "Is st. 3 applied in practice as a cap that limits st. 2 (the minimum giving way to the cap), and does 'plata' in st. 3 mean net or gross pay? Do you know judgments on severance for workers with more than 18 years of service?",
+      "question_bs": "Da li se stav 3. u praksi primjenjuje kao gornja granica koja ograničava stav 2. (tako da najniži iznos ustupa pred gornjom granicom), i da li se 'plata' u stavu 3. odnosi na neto ili bruto platu? Da li su Vam poznate presude o otpremnini radnika sa više od 18 godina rada kod poslodavca?"
+    },
+    {
+      "id": "BIH-0070",
+      "domain": "public procurement",
+      "reason": "High severity: the start of an appeal deadline differs between the law (after 50/24) and the Agency's Uputstvo, so the same appeal is timely under one and late under the other.",
+      "claim_bs": "Zakon o javnim nabavkama (čl. 101 st. 1 tač. a–b, nakon izmjena 59/22 i 50/24) računa rok od deset dana za žalbu na tendersku dokumentaciju od dana njene objave na portalu, a Uputstvo o uslovima i načinu objavljivanja obavještenja (čl. 9 st. 2) od prvog preuzimanja dokumentacije od strane korisnika.",
+      "question_en": "After 50/24, do the Ured za razmatranje žalbi and the Court of BiH count the deadline from publication (the law) or from the first download (the Uputstvo)? Is čl. 9 st. 2 of the Uputstvo still in force in this wording?",
+      "question_bs": "Da li nakon izmjena 50/24 Ured za razmatranje žalbi i Sud BiH računaju rok od objave (zakon) ili od prvog preuzimanja (Uputstvo)? Da li je član 9. stav 2. Uputstva još na snazi u ovom tekstu?"
+    },
+    {
+      "id": "BIH-0079",
+      "domain": "concessions",
+      "reason": "Two paragraphs of one article of the 2025 Brčko law, one binding the tenderer and one letting it withdraw, over the same days.",
+      "claim_bs": "Zakon o koncesijama u Brčko distriktu BiH čini ponudu obavezujućom za ponuđača do isteka roka iz stava 2, tj. roka za dostavu ponuda (čl. 21 st. 4), a istovremeno dozvoljava ponuđaču da u roku za dostavu ponude odustane od ponude (čl. 21 st. 6).",
+      "question_en": "Is 'roka iz stava 2' in čl. 21 st. 4 the deadline for tenders, or is it read as the tender's validity period (čl. 16 st. 2 tač. e), in which case the two paragraphs no longer overlap?",
+      "question_bs": "Da li je 'roka iz stava 2' u članu 21. stav 4. rok za dostavu ponuda, ili se tumači kao rok važenja ponude (član 16. stav 2. tačka e), u kojem slučaju se dva stava više ne preklapaju?"
+    },
+    {
+      "id": "BIH-0091",
+      "domain": "banking",
+      "reason": "The only law-against-law finding in the set: an earlier special law and a later general law of one legal order point in opposite directions (lex posterior generalis against lex prior specialis).",
+      "claim_bs": "Zakon o Agenciji za bankarstvo FBiH (čl. 39 st. 1–2) zabranjuje otkrivanje povjerljivih informacija iz supervizije osim u zbirnom ili sažetom obliku iz kojeg se ne mogu utvrditi pojedine banke, dok Zakon o bankama (čl. 165 st. 2) obavezuje Agenciju da za skupštinu koju sama saziva sačini izvještaj o poslovanju banke na osnovu obavljenog nadzora i učini ga dostupnim dioničarima.",
+      "question_en": "Is Zakon o bankama čl. 165 st. 2 read as an implied exception to the confidentiality of Zakon o Agenciji čl. 39 (lex specialis), although the Zakon o Agenciji is the later law? Is there a settled answer in BiH doctrine or practice to an earlier special law against a later general one?",
+      "question_bs": "Da li se član 165. stav 2. Zakona o bankama tumači kao prešutni izuzetak od povjerljivosti iz člana 39. Zakona o Agenciji (lex specialis), iako je Zakon o Agenciji kasniji zakon? Postoji li u domaćoj doktrini ili praksi ustaljen odgovor za odnos ranijeg posebnog i kasnijeg općeg zakona?"
+    },
+    {
+      "id": "BIH-0098",
+      "domain": "banking",
+      "reason": "A clear deadline and suspensive-effect difference (eight days without suspension in the law, 15 days with suspension in the Agency's decision) for the same appeal.",
+      "claim_bs": "Zakon o Agenciji za bankarstvo FBiH (čl. 12 st. 3–4) propisuje rok od osam dana za žalbu na akt o razrješenju članova uprave i nadzornog odbora banke i isključuje odgodno dejstvo žalbe, dok Odluka o superviziji banaka (čl. 21 st. 2, 3, 5) za taj akt ostavlja opći rok od 15 dana i odgodno dejstvo žalbe.",
+      "question_en": "Is the Agency's act under čl. 19 st. 5 of the Odluka (withdrawal of consent and a demand for dismissal) an act of 'razrješenja članova uprave i nadzornog odbora' within čl. 12 st. 3 of the Zakon o Agenciji?",
+      "question_bs": "Da li je akt Agencije iz člana 19. stav 5. Odluke (povlačenje saglasnosti i zahtjev za razrješenje) akt o razrješenju u smislu riječi 'razrješenja članova uprave i nadzornog odbora' iz člana 12. stav 3. Zakona o Agenciji?"
+    },
+    {
+      "id": "BIH-0106",
+      "domain": "banking",
+      "reason": "Dividends: a statutory ban against the Agency's restriction regime (maximum distributable amount); the same pattern in RS is BIH-0113, so one review informs both.",
+      "claim_bs": "Zakon o bankama FBiH (čl. 28 st. 1 tač. b, st. 2) zabranjuje isplatu dividende na obične dionice dok banka ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije, a Odluka o izračunavanju kapitala banke (čl. 45 st. 9, čl. 46) dopušta raspodjelu do najvećeg iznosa za raspodjelu (NRI) kada banka ne ispunjava kombinovani zahtjev za zaštitne slojeve kapitala.",
+      "question_en": "Is 'ne ispunjava stope kapitala i zaštitne slojeve kapitala' read as failing either the ratios or the buffers (the finding's reading) or only failing both? Do čl. 27 and čl. 28 st. 5 of the law let the Agency replace the statutory ban with a restriction regime?",
+      "question_bs": "Da li se 'ne ispunjava stope kapitala i zaštitne slojeve kapitala' tumači kao neispunjavanje stopa ili zaštitnih slojeva (tumačenje nalaza), ili samo kao neispunjavanje oboje? Da li član 27. i član 28. stav 5. Zakona ovlašćuju Agenciju da zakonsku zabranu zamijeni režimom ograničenja raspodjele?"
+    },
+    {
+      "id": "BIH-0158",
+      "domain": "health insurance",
+      "reason": "A rulebook exempts pregnancy and family care from the statutory 45-day referral rule, which has no such exception; affects every family doctor in RS.",
+      "claim_bs": "Zakon o obaveznom zdravstvenom osiguranju RS (čl. 74 st. 4) obavezuje izabranog doktora da osiguranika koji je u prethodnih šest mjeseci imao ukupno 45 ili više dana privremene spriječenosti za rad bez odlaganja uputi prvostepenoj ljekarskoj komisiji, bez izuzetka za trudnoću i njegu člana porodice, a Pravilnik o postupku utvrđivanja privremene spriječenosti za rad (čl. 6 st. 3) te slučajeve izuzima, pa doktor sam utvrđuje spriječenost.",
+      "question_en": "Is the Pravilnik still applied after 67/26 replaced čl. 74 of the law, and has it been brought into line? Does the 45-day referral apply in practice to incapacity caused by pregnancy and to care of a sick family member?",
+      "question_bs": "Da li se Pravilnik i dalje primjenjuje nakon što je izmjenom 67/26 zamijenjen član 74. Zakona, i da li je usklađen? Da li se u praksi upućivanje nakon 45 dana primjenjuje i na spriječenost zbog trudnoće i na njegu oboljelog člana porodice?"
+    },
+    {
+      "id": "BIH-0180",
+      "domain": "health insurance",
+      "reason": "Who pays for the first electronic health card: the law says the insured person at actual cost, the rulebook says the Fund for everyone.",
+      "claim_bs": "Prema Zakonu o obaveznom zdravstvenom osiguranju RS (čl. 26 st. 3–4) troškovi izdavanja elektronske zdravstvene kartice naplaćuju se u visini stvarnih troškova izrade i snosi ih osiguranik, a prema Pravilniku o postupku utvrđivanja svojstva osiguranog lica (…) i upotrebe elektronske zdravstvene kartice (čl. 26 st. 1) troškove izdavanja prve kartice za sva osigurana lica snosi Fond.",
+      "question_en": "Can 'snosi osiguranik' be read as leaving the Fund free to waive the charge (so that the rulebook only grants a benefit), or does the law make the charge mandatory?",
+      "question_bs": "Može li se 'snosi osiguranik' tumačiti tako da Fond može odustati od naplate (pa Pravilnik samo daje pogodnost), ili zakon naplatu čini obaveznom?"
+    },
+    {
+      "id": "BIH-0190",
+      "domain": "pensions",
+      "reason": "High severity: two paragraphs of one article give two different start days for the invalidity pension; the result rests on one reading, which a lawyer can confirm or reject.",
+      "claim_bs": "Prema članu 107. Zakona o penzijskom i invalidskom osiguranju FBiH osiguranik stiče pravo na invalidsku penziju danom nastanka invalidnosti (st. 1, uz čl. 83), a pravo se priznaje od dana utvrđivanja invalidnosti (st. 2); za isti blagovremeni zahtjev to su dva različita dana.",
+      "question_en": "Does 'od dana utvrđivanja invalidnosti' in st. 2 mean the day the Institut issues its finding (the finding's reading) or the day of onset that the finding fixes? From which day does the Federal pension institute pay the invalidity pension in practice?",
+      "question_bs": "Da li 'od dana utvrđivanja invalidnosti' u stavu 2. znači dan kada Institut donese nalaz (tumačenje nalaza) ili dan nastanka invalidnosti koji taj nalaz utvrdi? Od kojeg dana Federalni zavod PIO/MIO u praksi isplaćuje invalidsku penziju?"
+    },
+    {
+      "id": "BIH-0200",
+      "domain": "pensions",
+      "reason": "High severity: the law gives two alternative grounds for jobs with increased insurance periods, the rulebook requires both; the result rests on reading 'и' as cumulative.",
+      "claim_bs": "Zakon o penzijskom i invalidskom osiguranju RS (čl. 31 st. 1 i st. 2) propisuje dva odvojena osnova za utvrđivanje radnih mjesta na kojima se staž osiguranja računa s uvećanim trajanjem, od kojih je svaki dovoljan, dok Pravilnik o postupku utvrđivanja radnih mjesta (čl. 2, uz čl. 11 st. 1) traži da oba osnova budu ispunjena zajedno.",
+      "question_en": "Is 'и' in čl. 2 of the Pravilnik ('ако: а) … и б)') cumulative, and does the Ministry in practice establish such jobs only where both grounds are met?",
+      "question_bs": "Da li je 'и' u članu 2. Pravilnika ('ако: а) … и б)') kumulativno, i da li Ministarstvo u praksi utvrđuje takva radna mjesta samo kada su ispunjena oba osnova?"
+    },
+    {
+      "id": "BIH-0219",
+      "domain": "land registers",
+      "reason": "Which rights are entered when a land register folio is established: the law admits every right proved by a public or certified private deed, the rulebook only deeds stemming from or acknowledged by the owner.",
+      "claim_bs": "Prema Zakonu o zemljišnim knjigama FBiH (čl. 69 st. 2) pri osnivanju zemljišnoknjižnog uloška upisuju se sva prijavljena prava dokazana javnom ili ovjerenom privatnom ispravom, a prema Pravilniku o postupanju u zemljišnoknjižnim stvarima (čl. 17 st. 2) samo prava dokazana javnim ispravama čiji sadržaj potiče od vlasnika ili koje vlasnik priznaje.",
+      "question_en": "When a folio is established, may a right proved by a final administrative decision (for example a servitude established in expropriation) be entered although the owner neither issued nor acknowledged it, as the rulebook requires?",
+      "question_bs": "Da li se pri osnivanju zemljišnoknjižnog uloška može upisati pravo dokazano konačnim upravnim aktom (npr. služnost ustanovljena u postupku eksproprijacije) iako ga vlasnik nije izdao niti priznao, kako to traži Pravilnik?"
+    },
+    {
+      "id": "BIH-0232",
+      "domain": "property",
+      "reason": "Brčko unit ownership: unanimity for repairs against the manager's duty to follow the majority in regular administration; a common situation in every apartment building.",
+      "claim_bs": "Prema Zakonu o vlasništvu i drugim stvarnim pravima Brčko distrikta BiH popravke zajedničkih dijelova zgrade u etažnom vlasništvu dopuštene su samo uz saglasnost svih etažnih vlasnika (čl. 100 st. 1), a upravitelj je dužan postupati po uputama većine u poslovima redovne uprave, koji obuhvataju redovno održavanje zajedničkih dijelova (čl. 112 st. 4, čl. 106).",
+      "question_en": "Is 'popravke' in čl. 100 st. 1 read as every repair of a common part, or only as extraordinary repairs, leaving ordinary maintenance to the majority under čl. 106 (in which case the conflict would narrow or disappear)?",
+      "question_bs": "Da li se 'popravke' u članu 100. stav 1. tumače kao svaka popravka zajedničkog dijela, ili samo kao vanredne popravke, dok redovno održavanje ostaje većini prema članu 106. (u kojem slučaju bi se sukob suzio ili nestao)?"
+    },
+    {
+      "id": "BIH-0274",
+      "domain": "adult education (Unsko-sanski canton)",
+      "reason": "The only cantonal finding in the set: one offence described in identical words in two articles with different fine ranges and protective measures.",
+      "claim_bs": "Zakon o obrazovanju odraslih Unsko-sanskog kantona za isti prekršaj, kada organizator obrazovanja odraslih ne obavlja djelatnost u skladu s programom obrazovanja (čl. 32), propisuje novčanu kaznu od 2.000 do 10.000 KM uz obaveznu trajnu zabranu izvođenja programa i brisanje iz Registra (čl. 65 st. 1 tač. b, st. 3) i novčanu kaznu od 1.000 do 5.000 KM uz mogućnost zabrane od jedne do tri godine (čl. 66 st. 1 tač. c, st. 3).",
+      "question_en": "How would a misdemeanour court choose between čl. 65 and čl. 66 for the same conduct (for example the more lenient provision)? Would that rule settle the collision in practice, or does the law remain defective?",
+      "question_bs": "Kako bi prekršajni sud za isto ponašanje izabrao između člana 65. i člana 66. (npr. blažu odredbu)? Da li bi to pravilo u praksi riješilo sukob, ili zakon ostaje manjkav?"
+    },
+    {
+      "id": "BIH-0289",
+      "domain": "primary education (state framework law against RS)",
+      "reason": "High severity: school-starting age, with a fine for parents; also puts the question whether the state framework laws bind the entities, which the project cannot decide and a lawyer can.",
+      "claim_bs": "Okvirni zakon o osnovnom i srednjem obrazovanju u BiH (čl. 16 st. 2, 4) određuje da obavezno obrazovanje počinje u kalendarskoj godini u kojoj dijete do 1. aprila navršava šest godina, a godinu ranije samo na inicijativu ili uz saglasnost roditelja, dok Zakon o osnovnom vaspitanju i obrazovanju RS (čl. 68 st. 6, čl. 67 st. 2, čl. 196) upisuje svako dijete koje do 31. avgusta navrši šest godina i kažnjava roditelja koji ga ne upiše.",
+      "question_en": "Does the state Framework Law bind the RS legislator in this matter (Constitution of BiH čl. III), and if so, does čl. 16 st. 2 fix 1 April as a cut-off, so that a child turning six between 2 April and 31 August may not be enrolled without the parents' initiative or consent?",
+      "question_bs": "Da li državni Okvirni zakon u ovoj materiji obavezuje zakonodavca RS (član III Ustava BiH), i ako da, da li član 16. stav 2. određuje 1. april kao graničan datum, tako da se dijete koje navrši šest godina između 2. aprila i 31. avgusta ne može upisati bez inicijative ili saglasnosti roditelja?"
+    },
+    {
+      "id": "BIH-0292",
+      "domain": "primary education (state framework law against RS)",
+      "reason": "High severity: who appoints a school director; stands for its siblings BIH-0293 (RS secondary schools), BIH-0294 (Brčko) and BIH-0553, and shares the framework-law competence question with BIH-0289.",
+      "claim_bs": "Okvirni zakon o osnovnom i srednjem obrazovanju u BiH (čl. 52 st. 1) daje školskom odboru nadležnost da imenuje direktora javne škole, dok prema Zakonu o osnovnom vaspitanju i obrazovanju RS (čl. 150 st. 4, čl. 149 st. 1 tač. 8) direktora imenuje Vlada RS na prijedlog ministra, a školski odbor samo provodi konkurs i utvrđuje listu kandidata.",
+      "question_en": "Apart from the competence question of BIH-0289: does the reference to the procedure in čl. 52 st. 1 of the Framework Law leave the entity free to give the appointment itself to the Government after the board's selection?",
+      "question_bs": "Pored pitanja nadležnosti iz BIH-0289: da li upućivanje na proceduru u članu 52. stav 1. Okvirnog zakona ostavlja entitetu slobodu da samo imenovanje, nakon izbora koji provede školski odbor, povjeri Vladi?"
+    },
+    {
+      "id": "BIH-0487",
+      "domain": "tax enforcement",
+      "reason": "A plain number: the rulebook still protects 250 KM of a wage from seizure where the law, since 40/10, protects 300 KM.",
+      "claim_bs": "Zakon o Poreznoj upravi FBiH (čl. 43 st. 5, iznos povećan izmjenom 40/10) izuzima od prinudne naplate plaće do 300,00 KM mjesečno, a Pravilnik o procedurama prinudne naplate poreznih obaveza (čl. 30 st. 1 tač. 4, čl. 37 st. 1 tač. 1–2) štiti samo 250 KM i dopušta zapljenu polovine iznosa iznad 250 KM.",
+      "question_en": "Does the Porezna uprava FBiH apply 250 or 300 KM in practice, and has the Pravilnik been amended or replaced by a text that is not in this project's corpus?",
+      "question_bs": "Da li Porezna uprava FBiH u praksi primjenjuje 250 ili 300 KM, i da li je Pravilnik izmijenjen ili zamijenjen tekstom koji nije u korpusu ovog projekta?"
+    },
+    {
+      "id": "BIH-0503",
+      "domain": "VAT",
+      "reason": "High severity: a 2025 statutory right to a VAT refund on the first home, cut down by the 2026 rulebook; the result rests on the scope of the law's delegation.",
+      "claim_bs": "Zakon o porezu na dodatu vrijednost (čl. 54a st. 1–2) daje kupcu prvog novoizgrađenog stambenog objekta pravo na povrat PDV-a bez ograničenja površine, cijene ili iznosa, a Pravilnik o primjeni Zakona o PDV-u (čl. 105a st. 3, 5, 17 i 18) ograničava povrat na 40 m² (uz 15 m² po članu domaćinstva) te na najvišu cijenu i iznos.",
+      "question_en": "Does the delegation of čl. 54a st. 5 of the law ('bliže regulirati uslovi i način povrata PDV-a') authorise the Upravni odbor UIO to limit the area, price or amount of the refund?",
+      "question_bs": "Da li ovlaštenje iz člana 54a. stav 5. Zakona ('bliže regulirati uslovi i način povrata PDV-a') dozvoljava Upravnom odboru UIO da ograniči površinu, cijenu ili iznos povrata?"
+    },
+    {
+      "id": "BIH-0505",
+      "domain": "excise",
+      "reason": "Plain numbers: the rulebook's excise and road-toll amounts for misused heating oil are lower than the law's.",
+      "claim_bs": "Zakon o akcizama u BiH propisuje za lož-ulje koje je stavljeno u promet bez propisanog bojenja i markiranja ili je korišteno kao pogonsko gorivo akcizu od 0,45 KM/l (čl. 32 st. 2 i 4) i putarinu od 0,15 + 0,25 KM/l (čl. 37 st. 1 i 2, uz čl. 35 st. 2), a Pravilnik o primjeni Zakona o akcizama (čl. 54 st. 1 i 2) za iste slučajeve akcizu od 0,30 KM/l i putarinu od 0,15 + 0,10 KM/l.",
+      "question_en": "Does the UIO assess these cases at the law's amounts or at the rulebook's (čl. 54, text of 50/09)? Has čl. 54 been amended or replaced by a text that is not in this project's corpus?",
+      "question_bs": "Da li UIO u ovim slučajevima obračunava iznose iz Zakona ili iz Pravilnika (član 54., tekst iz 50/09)? Da li je član 54. izmijenjen ili zamijenjen tekstom koji nije u korpusu ovog projekta?"
+    }
+  ]
+}

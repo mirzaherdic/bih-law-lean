@@ -45,6 +45,8 @@ CI_STEPS = [
     ("bulk", "python3 scripts/bulk/batch.py check --all && python3 -m unittest discover -s scripts/bulk"),
     ("telemetry tests", "python3 -m unittest discover -s scripts/telemetry"),
     ("site tests", "python3 -m unittest discover -s scripts/site"),
+    ("legal review", "python3 scripts/legal_review/packets.py --check && "
+                     "python3 -m unittest discover -s scripts/legal_review"),
 ]
 
 
