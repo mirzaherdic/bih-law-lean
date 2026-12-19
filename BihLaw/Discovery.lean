@@ -5,6 +5,7 @@ import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihPsi29
 import BihLaw.Discovery.FbihPsi906
+import BihLaw.Discovery.FbihZod8
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
