@@ -1,0 +1,79 @@
+# Norm conventions: health insurance and health care
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
+MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
+`corpus/notes/` (index at the end of `corpus/README.md`).
+
+- Health insurance and health care laws (MH-125) use these addressees where they fit: `insured person` (osiguranik /
+  osigurano lice, the act's own term follows), `family member of the insured person` (član porodice osiguranika),
+  `contribution payer` (obveznik uplate / plaćanja doprinosa; the act's term follows), `employer` (poslodavac),
+  `health insurance fund` with its name (Zavod zdravstvenog osiguranja i reosiguranja Federacije BiH, `cantonal health
+  insurance institute` (kantonalni zavod zdravstvenog osiguranja), Fond zdravstvenog osiguranja Republike Srpske, Fond
+  zdravstvenog osiguranja Brčko distrikta), `health care institution` (zdravstvena ustanova; its kind follows where the
+  text names one: dom zdravlja, bolnica, klinički centar, apoteka, zavod za javno zdravstvo), `private practice`
+  (privatna praksa), `health care provider` (davalac zdravstvenih usluga / zdravstvena ustanova i privatna praksa,
+  where the text names both), `health worker` (zdravstveni radnik; `health worker (doctor)` and the like where the
+  text names a profession), `health associate` (zdravstveni saradnik), `chosen doctor` (izabrani doktor / izabrani
+  ljekar / porodični doktor), `patient` (pacijent), `head of health care institution` (direktor), `governing board`
+  (upravni odbor), `supervisory board` (nadzorni odbor), `expert council` (stručni savjet / stručni kolegij), `ethics
+  committee` (etički komitet), `chamber` (komora, with its name), `medical commission` (ljekarska komisija / komisija
+  for assessing incapacity), `institute of public health` (Zavod za javno zdravstvo FBiH, Institut za javno zdravstvo
+  RS, the cantonal institutes), `accreditation agency` (AKAZ, Agencija za sertifikaciju, akreditaciju i unapređenje
+  kvaliteta zdravstvene zaštite RS), `health inspector` (zdravstveni / sanitarni inspektor), `ministry` with its name
+  (Federalno ministarstvo zdravstva, `cantonal ministry of health`, Ministarstvo zdravlja i socijalne zaštite RS),
+  `Department of Health` (Odjeljenje za zdravstvo i ostale usluge Brčko distrikta), `minister`, `government`
+  (Vlada FBiH / RS / Brčko distrikta), `canton`, `Assembly` (Parlament FBiH, Narodna skupština RS, Skupština Brčko
+  distrikta), `Mayor` (gradonačelnik), `municipality` / `local self-government unit` (jedinica lokalne samouprave),
+  `founder` (osnivač of an institution), `court`, `responsible person`, `any person`; a group the article singles out
+  follows the word: `insured person (pensioner)`, `insured person (unemployed)`, `patient (minor)`.
+  Value keys besides deadlines and fines: `rate_percent` (a contribution rate), `percent` / `percent_min` /
+  `percent_max` (a share of a base, a sick-pay compensation, a co-payment), `copayment_km` / `copayment_km_max`,
+  `amount_km` / `amount_km_min` / `amount_km_max`, `age_years` / `age_years_min` / `age_years_max`, `period_days` /
+  `period_days_max` (e.g. days of sick leave paid by the employer), `period_months`, `period_years` /
+  `period_years_max` (a term of office), `count` / `count_min` / `count_max` (e.g. board members, population per team),
+  `work_experience_years_min`, `retention_years_min`, `hours_per_week`, `applies_from` (an ISO date), `deadline_date`.
+  A provision an amending act inserted or changed from a later date carries `applies_from`; a provision that applies
+  only during a transitional period carries the period as a condition. Penal provisions: one norm per listed conduct
+  (modality `prohibition`) with the legal person's range in `fine_min_km` / `fine_max_km`; the responsible person's,
+  private practitioner's or natural person's range is a further norm on the paragraph that names it.
+  Lists printed with bullets ('•'), dashes or '1.' (no `tač.` form) get one norm per item on the paragraph, the item named in
+  `action` ("(item 3) …"); the contents of a statute, plan or study are one norm and a `covered` record. A reference an
+  amending act left pointing at a renumbered or missing provision is quoted as printed, cited in `refs` as printed, with a
+  condition "reference as printed: … (the provision meant is …)"; "ovog zakona" in an article an amending act inserted is
+  read as the amending act where it dates a deadline, and the condition says so. Articles printed "Član 24 brisan Zakonom o
+  izmjenama …" (Brčko Zakon o zdravstvenom osiguranju 19/20) are deleted articles like "Član brisan …" (`check_norms.REPEALED`).
+
+- Health insurance bylaws (MH-126) use the MH-125 addressees and the bylaw conventions of MH-70, MH-76 and MH-113. The
+  fund's or ministry's organ follows the word: `health insurance fund (director; direktor Fonda)`, `health insurance fund
+  (head of branch office)`, `health insurance fund (Commission …)`, `medical commission (first-instance; …)` / `(second-
+  instance; …)`; they add `supplier of medical devices (isporučilac)`, `producer of the medical device`, `controller
+  (kontrolor Fonda)` and `Expert Commission (Stručno povjerenstvo)`. A staffing standard (a team's composition) is one
+  norm per paragraph or item, each post a value `<profession>_count` (a fraction is the share of one full-time post:
+  `nurse_higher_education_count: 0.5`), with the population or caseload it serves in `count` / `count_min` /
+  `count_max`, `visits_per_insured_person_per_year`, `visit_duration_minutes`, `cases_per_1000_insured_persons`,
+  `per_mille`, `beds_count_min` / `beds_count_max`, `population_min` / `population_max`; a co-payment schedule is one norm
+  per rate (`copayment_km`, `percent`). Further keys: `document_age_months_max` (findings no older than),
+  `quantity_multiplier`, `weight_kg_min`, `code` (a string: the code of a device in the List), `count_per_year` /
+  `count_per_year_min`, `period_hours`, `day_of_month`, `start_date` and `period_from` (a date in words: "1 January of the
+  following year"). Points of a decision, order or instruction stored as `čl. N` / `čl. I` (FBiH Odluka o osnovnom paketu,
+  Naredba, RS Uputstvo) are cited so. A provision an amending bylaw inserted or changed carries a condition naming it and
+  `applies_from` where the date differs from the act's (counted as the act says: 'osmog dana od dana objavljivanja' is the
+  eighth day after publication). A provision that only points to an annex not in `corpus/` carries the condition "the
+  annex is not ingested"; a passive provision that names no body gets the body that acts under the bylaw with a condition
+  saying the text names none. The repealed RS rulebook on medical rehabilitation 49/23 (MH-447; its slug ends in `-49-23`, as
+  its successor 69/24 has the same title) is extracted like the others; every norm of its čl. 1–17 carries a condition
+  naming its repeal by 69/24 from 14. 8. 2024 and the cases 69/24 čl. 16 and 17 keep under it.
+  The List of medical devices (Prilog 1 of the RS Pravilnik o uslovima i postupku za obezbjeđivanje medicinskih sredstava,
+  MH-462) is written by `scripts/corpus/rs_medical_devices_norms.py` from `rs_medical_devices_norms.json` (English keyed by
+  the cell text as printed): one `competence` norm per device row, the addressee the proposer ('Медицинско средство
+  предлаже'); `action` names the device, the prescribing columns, the duration or quantity and the contracted supplier;
+  `values` carry `code`, `chosen_doctor`, `doctor_specialist`, `fund_decision`, `return_required`,
+  `functionality_assessment`, `repair_possible` ("yes" / "no" for 'ДА' / 'НЕ' or an empty cell; `chosen_doctor` "yes
+  (doctor of dentistry)" as row 5.1.1 prints it) and the numbers of the duration or quantity (`duration_months`,
+  `duration_months_age_under_18`, `duration_months_age_18_to_65`, `duration_months_age_over_65`, `duration_months_age_over_18`,
+  `duration_months_age_from_18` and other age bands named so, `duration_years`, `count_per_day` / `_month` / `_year`,
+  `count_per_year_group_N` for the numbered patient groups of the diabetes rows, `order_period_months` /
+  `order_period_months_max` (the period one order covers), `prescription_period_days_max`); `conditions` are the medical
+  indications, one per bullet; `refs` the articles of the column 'Члан из Правилника'; the quote is the whole row. The
+  column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
+  hand in the data file; a passive note that names no body gets the Fund with a condition saying so.

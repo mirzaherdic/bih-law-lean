@@ -1,8 +1,11 @@
 # Method: ingesting acts and extracting norms
 
 Part of the method (`docs/method.md`). Read for every ingest and every norm-extraction issue. The rules for the texts
-themselves are in `corpus/README.md` (layout, text rules, "Coverage by paragraph and list item", "Validity dates");
-sources per legal order in `corpus/SOURCES.md`; the linter run after ingesting in `mechanical-errors.md`.
+themselves are in `corpus/README.md` (layout, text rules, the `norms.jsonl` conventions, "Coverage by paragraph and
+list item", "Validity dates"; read it whole); the norm conventions for each kind of act (the addressees and value keys
+of a domain's laws and bylaws) in `corpus/conventions/<domain>.md`; notes on single acts in
+`corpus/notes/<jurisdiction>.md` (MH-638; the README's last section lists every block and its file); sources per legal
+order in `corpus/SOURCES.md`; the linter run after ingesting in `mechanical-errors.md`.
 
 ## Procedure: sources and ingest
 
@@ -16,6 +19,7 @@ generated Lean files (`mechanical-errors.md`).
 
 ## Procedure: extract norms
 
-Read every article; write `norms.jsonl`. Quotes are verbatim. Link every paragraph and list item to a norm or a review
+Read `corpus/README.md`, the conventions file of the acts' kind and the notes on the acts first. Read every article;
+write `norms.jsonl`. Quotes are verbatim. Link every paragraph and list item to a norm or a review
 record and run `python3 scripts/corpus/coverage.py --summary <act dirs>` (`corpus/README.md`, "Coverage by paragraph
 and list item"); say in the PR what is left unread and why.

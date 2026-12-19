@@ -1,0 +1,217 @@
+# Norm conventions: education
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
+MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
+`corpus/notes/` (index at the end of `corpus/README.md`).
+
+- Education laws (MH-144) use these addressees where they fit: `school` (škola; the kind follows where the text names
+  one: `school (primary; osnovna škola)`, `school (secondary)`, `school (vocational; stručna škola)`, `school (music)`,
+  `school (private)`), `school (its organ)` where the text names the organ that acts: `school (director; direktor)`,
+  `school (school board; školski odbor)`, `school (teachers' council; nastavničko vijeće)`, `school (class council;
+  odjeljensko vijeće)`, `school (parents' council; savjet roditelja)`, `school (pupils' council; savjet / vijeće učenika)`,
+  `school (secretary)`; `institution` (ustanova / obrazovna ustanova where the text does not say school), `teacher`
+  (the act's term follows: nastavnik, učitelj, profesor; `teacher (class teacher; odjeljenski starješina / razrednik)`),
+  `professional associate` (stručni saradnik: pedagog, psiholog, bibliotekar), `school employee` (zaposleni / radnik
+  škole), `pupil` (učenik; a group the article singles out follows: `pupil (with special educational needs)`, `pupil
+  (adult; vanredni učenik)`), `parent` (roditelj, also staratelj / hranitelj / usvojitelj where the text names them),
+  `founder` (osnivač); higher education: `higher education institution` (visokoškolska ustanova; `university`
+  (univerzitet), `college (visoka škola)`, `faculty (fakultet)`, `academy (akademija)` where the text names one), its organs
+  `higher education institution (rector)`, `(senate)`, `(governing board; upravni odbor)`, `(dean)`, `(teaching and
+  research council; nastavno-naučno vijeće)`, `(students' parliament; studentski parlament)`, `(ethics committee)`;
+  `academic staff member` (akademsko osoblje; the title follows: `academic staff member (full professor; redovni
+  profesor)`, `(associate)`), `student` (`student (first cycle)`, `student (part-time; vanredni student)`), `candidate for
+  enrolment` (kandidat za upis), `candidate for appointment` (kandidat for an academic title or a post), `selection
+  committee` (komisija za izbor / konkursna komisija), `accreditation agency` with its name (Agencija za razvoj visokog
+  obrazovanja i osiguranje kvaliteta, HEA; Agencija za akreditaciju visokoškolskih ustanova Republike Srpske),
+  `recognition centre` (Centar za informisanje i priznavanje dokumenata iz oblasti visokog obrazovanja, CIP),
+  `Rectors' Conference` (Rektorska konferencija), `Agency for Pre-primary, Primary and Secondary Education` (APOSO),
+  `pedagogical institute` (Republički pedagoški zavod RS; Pedagoška institucija Brčko distrikta), `council` with its name
+  (Savjet za razvoj visokog obrazovanja, Savjet za razvoj predškolskog …, Savjet za visoko obrazovanje), `Conference of
+  Ministers of Education`, `competent education authority` (nadležne obrazovne vlasti of the framework laws: the entity,
+  cantonal and Brčko bodies competent for education), `ministry` with its name (Ministarstvo civilnih poslova BiH,
+  Ministarstvo prosvjete i kulture RS, Ministarstvo za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo
+  RS), `Department of Education` (Odjeljenje za obrazovanje Vlade Brčko distrikta), `minister`, `government` (Vijeće
+  ministara BiH, Vlada RS / Brčko distrikta), `Assembly` (Parlamentarna skupština BiH, Narodna skupština RS, Skupština
+  Brčko distrikta), `Mayor` (gradonačelnik), `local self-government unit` (jedinica lokalne samouprave), `educational
+  inspector` (prosvjetni inspektor), `employer`, `court`, `responsible person`, `any person`. Value keys besides deadlines
+  and fines: `age_years` / `age_years_min` / `age_years_max` (school age, enrolment), `count` / `count_min` / `count_max`
+  (pupils per class, board members, members of a commission), `period_years` / `period_years_max` (a term of office, a
+  title's duration), `period_months`, `period_days`, `hours_per_week` / `hours_per_week_max` (working hours),
+  `lessons_per_week` / `lessons_per_week_max` (nastavni časovi), `lesson_minutes`, `work_experience_years_min`,
+  `teaching_days_min` / `teaching_days_max` (nastavni dani in a school year), `ects_credits` / `ects_credits_min` /
+  `ects_credits_max`, `study_years` / `study_years_min` / `study_years_max`, `grade_min` / `grade_max` (ocjena), `percent` /
+  `percent_min` / `percent_max`, `amount_km` / `amount_km_min` / `amount_km_max`, `deadline_date`, `applies_from` /
+  `applies_until` (ISO dates), `count_per_year` / `count_per_year_max` (e.g. examination periods); also used:
+  `grade` with `average_min` / `average_max` (a final grade and the average that gives it), `grade_average_min` (a
+  candidate's average), `reelections_max`, `papers_min` / `monographs_min` / `mentorships_min` (selection conditions),
+  `teaching_weeks`, `lessons_per_day_max`, `retention` (`"permanent"`). Penal provisions
+  follow MH-119 (one norm per listed conduct, the legal person's range in `fine_min_km` / `fine_max_km`, the responsible
+  person's a further norm). A provision applying only during a transitional period carries the period as a condition.
+  Lists printed "1.", with dashes or bullets, get one norm per item on the paragraph, the item named at the start of
+  `action` ("(item 3) …"), except the contents of a statute, plan, programme, register or certificate, which are one norm
+  and a `covered` record. Preschool and adult education laws (MH-418) add `preschool institution` (predškolska ustanova;
+  `(public)`, `(private)` and its organs as for schools: `preschool institution (governing board; upravni odbor)`, `(director)`,
+  `(professional council; stručno vijeće)`, `(professional team; stručni aktiv)`, `(parents' council; vijeće roditelja)`),
+  `educator (odgajatelj)`, `child`, `user of services (korisnik usluga; parent)`, `adult education provider (organizator
+  obrazovanja odraslih)` (`(formal)`, `(non-formal)` where the text says so), `adult learner (polaznik)`, `adult (odrasli)`,
+  `adult education institute (Zavod za obrazovanje odraslih)` (RS; its `Examination Centre (Ispitni centar …)`), `expert
+  commission (ekspertna komisija)`, `examination committee (ispitna komisija)`, `andragogical staff member (andragoški
+  radnik)`, `head of the Department (šef Odjeljenja za obrazovanje)` (Brčko), `employment service` (Zavod za zapošljavanje);
+  value keys `age_months_min`, `age_months_min_creche` / `age_years_max_creche` / `age_years_min_kindergarten`,
+  `multiplier` (a fee as a multiple of the lowest net salary), `area_m2_per_learner_min`, `computers_per_learner_min`.
+  The Brčko preschool law (MH-424) adds `preschool institution (assistant director; pomoćnik direktora)`, `appointing body
+  (čl. 35 st. 2 and 3)` where a passive provision names none, `preschool employee (zaposlenik predškolske ustanove)`,
+  `contractor (lice angažovano ugovorom o privremenim i povremenim poslovima)`; value keys `hours_min` / `hours_per_day_max`
+  (the compulsory programme), `hours_per_week_direct_work`, `service_years_min` / `service_years_below` (staž of retained staff).
+  The RS Zakon o predškolskom vaspitanju i obrazovanju (MH-423) defines "ustanove" (čl. 3 st. 3) as preschool institutions,
+  primary schools, schools for children with developmental disabilities, centres for social work and social protection
+  institutions: its norms say `institution (ustanova)` where the text says "ustanova" and `preschool institution` only for
+  "predškolska ustanova"; further addressees are the act's own bodies (`educational staff member (vaspitno-obrazovni
+  radnik)`, `assistant to the educator (saradnik za vaspitača)`, `extended stay leader (voditelj produženog boravka)`,
+  `resource centre for inclusive education`, `playroom (igraonica)`, `Public Child Protection Fund (…)`); value keys
+  with `_above` are exclusive lower bounds ('više od': `work_experience_years_above`, `hours_per_day_above`,
+  `absence_days_above`, `groups_above`), `priority_rank` and `level` order the items of a ranked list.
+  In the RS Zakon o srednjem obrazovanju i vaspitanju, the second `čl. 173a` (92/20) has ids
+  `#cl-173a.2`, `#cl-173a.3`, … with `article` `čl. 173a`, and a condition naming it ("second čl. 173a, inserted by
+  92/20"); the first (59/26) keeps `#cl-173a`. The state framework laws' lists of principles and aims are one norm per item.
+
+- Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) use the
+  MH-144 addressees, with the cantonal bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta USK)`,
+  `government (Vlada USK)`, `Assembly (Skupština USK)`, `pedagogical institute (Pedagoški zavod USK)`, `council (Savjet za
+  visoko obrazovanje)`, `educational inspector`, `canton` (the cantonal budget); further school organs follow the MH-144
+  form (`school (assistant director; pomoćnik direktora)`, `school (secretary)`, `school (acting director)`), the school's
+  kind `school (primary; osnovna škola)`, `school (secondary; srednja škola)`, `school (public)`, `school (private)`;
+  `trainee teacher (pripravnik)`, `teaching assistant` (asistent u nastavi), `subject-teachers' group (stručni aktiv)`,
+  `pupils' residence (dom učenika)`, `centre for pupils with developmental difficulties (centar)`; in higher education the
+  organs `higher education institution (council of the organisational unit; vijeće organizacione jedinice)`, `(rector, or
+  director of a college)`, `(dean, or director of the organisational unit)`, and `academic staff member (<title>)`
+  (`academic staff member (docent)`, `(associate; asistent)`). Further value keys: `distance_km` (free transport),
+  `duration_years` / `duration_weeks`, `period_years_min` / `period_months_max`, `reelection_count_max`,
+  `election_periods_min`, `count_min_publications`, `count_min_books` and the like (selection conditions),
+  `grade_average_min_alt` (an average on the other grading scale, "8,0 ili 3,5"), `prison_months_min` /
+  `prison_months_max` (a conviction that bars employment), `lessons_per_day_max`, `lessons_per_week_max`. Lists that mix
+  one- and two- or three-letter labels ("a)" … "z)", "aa)" … "hh)", "aaa)" … "hhh)") cite the one-letter items `tač. a` …
+  `tač. z` (also "q)", "w)", "x)", "y)", which the primary law uses); the longer labels have no `tač.` form
+  (check_norms): each such item is a further norm on the paragraph, the item named at the start of `action` ("(tač. aa)
+  …") and its `quote` copied from the item's own words, so that `coverage.py` links it. The secondary law's čl. 164
+  prints its paragraphs (1)–(4) and then (1)–(3) again: the second run is cited on `čl. 164` with a condition naming the
+  printed paragraph. "Ovaj propis" in the secondary law means the law itself. Leads noticed while reading:
+  `documentation/leads/mh-148-usk-education.md`. The canton's preschool, adult education and University laws (MH-422) follow the same forms: `preschool
+  institution` (predškolska ustanova; `(public)`, `(private)`, and its organs `preschool institution (director; direktor)`,
+  `(governing board; upravni odbor)`, `(supervisory board; nadzorni odbor)`, `(professional council; stručno vijeće)`,
+  `(professional group; stručni aktiv)`, `(parents' council; vijeće roditelja)`, `(secretary)`), `preschool institution
+  employee (zaposlenik)`, `educator (odgajatelj)`, `playroom (igraonica)`, `child (<group>)`; `adult education provider
+  (organizator obrazovanja odraslih)`, `adult learner (polaznik)`, `expert commission (ekspertna komisija)`, `Adult
+  Education Council (Vijeće za obrazovanje odraslih)`; `University (Univerzitet u Bihaću)` and its organs `University
+  (governing board; Upravni odbor)`, `(senate; Senat)`, `(rector; rektor)`, `(vice-rector; prorektor)`, `organisational
+  unit (council; vijeće)`, `organisational unit (dean, or director; dekan/direktor)`, `founder (Skupština USK)`. Provisions
+  of the University law that 25/17 or 19/25 changed carry a condition "as amended by" / "as replaced by" / "inserted by"
+  the amending law with its entry into force. Further value keys: `year_of_life` (`_min`, `_max`), `age_months_min`,
+  `hours_total`, `hours_per_day_min` / `_max`, `first_half_from` … `second_half_until` (the pedagogical year's halves),
+  `count_from_founder` and the like (a board's members by who appoints them), `ects_credits_min`, `diameter_mm`,
+  `founded_on`, `fraction_min` (a string, "1/3"), `education_level_max`, `grade_min` / `grade_max`, `lessons_min`. Leads:
+  `documentation/leads/mh-422-usk-education.md`.
+  The canton's laws on scientific research and on the recognition of foreign educational qualifications (MH-428, both
+  4/21) add `council (Savjet za nauku)` (and `… member`, `… president`), `research institute (naučnoistraživački
+  institut; as an organisational unit or as an institution)` and its organs `research institute (council; vijeće)`,
+  `(director)`, `(acting director)`, `(professional service; stručna služba)` (written `research institute as an
+  institution (…)` where the provision concerns only the institute founded as an institution), `founder (osnivač) of a
+  research institute as an institution`, `registrar commission (komisija matičara)`, `professional commission (stručna
+  komisija)`, `research staff member (naučnoistraživačko osoblje)` with its title in English (`(scientific adviser)`,
+  `(senior research associate)`, `(research associate)`, `(professional adviser)`, `(senior professional associate)`,
+  `(professional associate)`: naučni savjetnik … stručni saradnik), `candidate for <title>`; and `recognition authority
+  (nadležni organ za priznavanje)` (the Ministry or the higher education institution, čl. 9 and 16), `applicant
+  (podnosilac zahtjeva)`, `holder of a foreign educational document`. Further value keys: `percent_min_doctors` /
+  `percent_min_masters` (an institute's staff or council), `share_members` (a string, "1/3"), `count_min_papers`,
+  `period_months_min_exclusive` ('dužem od tri mjeseca'), `consecutive_terms_max`, `deadline_days_comment` (a second
+  time limit in one sentence, for the comment), `applies_until`. Leads: `documentation/leads/mh-428-usk-research-recognition.md`.
+
+- Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) use the MH-148 and MH-422 addressees and cite chapters as articles (`čl. IX st. 2`, `čl. VIII st. 1 tač. a`; ids `#cl-IX-2`, `#cl-VIII-1-ta`); the unnumbered paragraph 31/21 added after chapter XII st. (9) is cited on `čl. XII` with a condition naming it. Further addressees: `nursery (jaslice)`, `preschool institution (kindergarten; dječji vrtić)`, the institution's posts `preschool institution (coordinator; koordinator)`, `(secretary-cashier; sekretar-blagajnik)`, `(bookkeeper; knjigovođa)`, `preschool institution employee (economist; ekonom)` and the other technical posts, `nurse (medicinska sestra/tehničar)`, `professional associate (pedagogue; pedagog)`, `(psychologist)`, `(social worker)`, `(speech therapist-audiologist; logoped-audiolog)`, `(assistant in the educational process; pomoćnik u odgojno-obrazovnom procesu/asistent)`, `health worker (zdravstveni radnik)`, `body adopting a preschool programme`. A staffing table is one norm per row, each post a value `<post>_count` (a fraction is a share of a post: `paediatrician_count: 0.03`) with the groups or children it serves (`groups`, `groups_min` / `groups_max`, `children`, `area_m2`); a group-size table one norm per row (`count`, `count_min`, `count_max`, and `count_mild_difficulties`, `count_severe_difficulties` with their `_min` / `_max` for a group that includes a child with difficulties); a table of weekly hours one norm on the paragraph, the tasks in `action`, `hours_per_week` and the larger items as `hours_per_week_<task>`, with a condition where the hours listed do not add up to the total printed. Further keys: `area_m2_per_child_indoor_min` / `_outdoor_min`, `age_years_above`, `year_of_life`, `hours_total_min`, `period_school_years_max`, `reduction_count`, `meals` with `programme_hours` (`_min`, `_max`, `_above`), `temperature_c` (`_min`, `_max`), `water_temperature_c`, `air_changes_per_hour`, `air_speed_m_per_s_max`, `fraction` (a string, "2/3"), `education_level`, `work_experience_years_above` / `_below`. Provisions an amending act changed carry "as amended by" / "as replaced by" / "inserted by" with its gazette number and day of entry into force (all three entered into force on adoption).
+
+- Cantonal education laws of Županija Posavska (MH-157: Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/19 –
+  prečišćeni tekst with later amending laws, and Zakon o visokom obrazovanju 1/10, 4/11; Croatian, ijekavian) use the
+  MH-144 and MH-148 addressees with the canton's bodies named: `ministry (Ministarstvo prosvjete, znanosti, kulture i
+  sporta Županije Posavske)` (the older text says "športa"), `minister`, `government (Vlada Županije Posavske)`,
+  `Assembly (Skupština Županije Posavske)`, `canton (Županija Posavska; its budget)`, `pedagogical institute (Zavod za
+  školstvo)`, `local self-government unit (municipal/city council; Općinsko/Gradsko vijeće)`, `local self-government
+  unit (municipal/city administration body for education; Općinsko/Gradsko tijelo uprave)`, `employment service (Služba
+  za upošljavanje Županije)`; school organs in their Croatian names (`school (director; ravnatelj)`, `school (school
+  board; Školski odbor)`, `school (teachers' council; Učiteljsko / Nastavničko vijeće)`, `school (class council;
+  Razredno vijeće)`), `teacher (učitelj)` in primary and `teacher (nastavnik)` in secondary schools, `teaching assistant
+  (asistent u nastavi)`, `pupils' residence (učenički dom)`; in higher education `higher education institution
+  (visokoškolska ustanova)`, `university (sveučilište)`, `college (visoka škola)` and the organs `(governing board;
+  upravni odbor)`, `(senate; senat)`, `(rector, or director of a college; rektor / ravnatelj visoke škole)`,
+  `organisational unit (ustrojbena jedinica)` with its `(council; …vijeće)` and `(dean, or director; dekan /
+  ravnatelj)`, `students' representative body (studentsko predstavničko tijelo)`, `registrar commission (povjerenstvo
+  matičara)`, `expert commission (ekspertno povjerenstvo)`. The school laws number no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, as the acts
+  cite them ("stavak 3. ovoga članka"); `scripts/corpus/zp_education.py` reads the paragraphs from the justified layout.
+  Articles printed "Članak 2.a" have the id `čl. 2a`. Provisions an amending law wrote or changed carry "as amended by"
+  / "as replaced by" / "inserted by" with its gazette number and day of entry into force; paragraphs it only renumbered
+  carry none. "Ovoga Zakona" in an article an amending law inserted is read as that amending law (a deadline counted
+  from its entry into force). Leads noticed while reading: `documentation/leads/mh-157-zp-education.md`.
+  The canton's Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj (8/08, 10/16, 11/22, 6/26) and Zakon o
+  obrazovanju odraslih (10/19, 4/26) (MH-528) number their paragraphs '(1)', so `st. P` is the printed number; they use
+  the MH-418 addressees with the canton's bodies above, `preschool institution (governing board; Upravno vijeće)` (the
+  'Upravni odbor' until 6/26), `local self-government unit (municipal/city administration body for education;
+  Općinska/Gradska služba nadležna za odgoj i obrazovanje)`, `cantonal ministry of health`, `adult education provider
+  (formal; organizator formalnog obrazovanja odraslih)`, `programme deliverer (izvođač programa)`, `Chamber of Commerce
+  (Gospodarska komora Županije Posavske)`, `Tripartite Advisory Council (Tripartitno savjetodavno vijeće)`. List labels
+  printed out of step with the items (8/08 čl. 20 st. 2, Word's numbering; 6/26's čl. 28 st. 3) stay as printed: the
+  first line of a split item carries the item's norm, the next label's line a norm on what it completes. Value keys
+  `age_years_above`, `work_experience_years_above` / `_below` (exclusive bounds), `level_max` (a level of education).
+  Leads: `documentation/leads/mh-528-zp-preschool-adult.md`.
+
+- Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
+  acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
+  conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
+  because several texts mix in Latin look-alike letters; terms in parentheses transliterated; passive provisions name the
+  body that acts, with a condition that the text names none; the contents of a form, register, record, contract or
+  diploma one norm on the paragraph with a `covered` record where its items have no `tač.` form; duties, powers,
+  prohibitions, documents to submit and alternative cases one norm per item). Examinations: `examination board (ispitni
+  odbor)` (the final and matura examinations) with `(president; predsjednik ispitnog odbora)`, `(secretary; sekretar
+  ispitnog odbora)`, `examination board member`; `examination committee (ispitna komisija / komisija za polaganje ispita)`
+  with `(president)`, `(examiner; ispitivač)`, `(permanent member; stalni član)`, `examination committee member`; `teacher
+  (on duty; dežurni nastavnik)`, `teacher (mentor; nastavnik-mentor)`, `teacher (subject teacher; predmetni nastavnik)`,
+  `pupil (regular; redovan učenik)`, `pupil (final grade)`, `pupil (music performer; muzički izvođač)`, `pupil (music
+  associate – theorist; muzički saradnik – teoretičar)`; the parts of an examination as addressees of definitions
+  (`matura examination (maturski ispit)`, `matura work`, `oral examination`, `examination slip (listić)`). Staff and work:
+  `teacher (<kind of school or post>)` (`teacher (gimnazija; nastavnik)`, `teacher (practical teaching; master craftsman or
+  specialist)`, `teacher (head of a subject teachers' group; rukovodilac stručnog aktiva)`, `teacher (mentor to a trainee;
+  mentor pripravniku)`), `professional associate (coordinator of practical training; koordinator praktične nastave)`,
+  `(social worker; socijalni radnik)`, `(special educator and rehabilitator; defektolog / specijalni edukator i
+  rehabilitator)`, `school employee (worker outside teaching; radnik van nastave)`, `school (satellite class; područno
+  odjeljenje)`, `work standards (standardi rada)`, `pedagogical norms (pedagoški normativi)`, `professional-pedagogical
+  supervision (stručno-pedagoški nadzor)`. Hiring and dual education: `selection committee (komisija za prijem radnika)`
+  and `selection committee member`, `job applicant (kandidat)`, `issuer of the certificate of service`, `mentor (mentor)`,
+  `pupil (in the dual system or practical training at an employer)`, `employer (poslodavac)`, `Chamber of Commerce
+  (Privredna komora Republike Srpske)`, `Union of Employers (Unija poslodavaca Republike Srpske)`, `Chamber of Crafts and
+  Entrepreneurship (Zanatsko-preduzetnička komora Republike Srpske)`; documentation: `form (Obrazac broj N)` for a form's
+  printed specification (modality `definition`), `Register (Registar)`, `accreditation agency (authorised person;
+  ovlaštena osoba)`, `religious community (nadležna vjerska zajednica)`. Further value keys: `points` / `points_min` /
+  `points_max` (a scored hiring criterion, per `period_months` of service where the text says so), `priority_rank` (tie-break
+  orders), `absence_hours_min` / `_max` / `_above` (unexcused lessons for a conduct grade), `percent_above`, `grade`,
+  `grade_completed`, `decimals`, `fraction_min` ("2/3", a quorum), `duration_lessons`, `duration_minutes_max`,
+  `period_weeks_min` / `period_days_min` (an examination period's earliest start after teaching ends), `period_school_years`,
+  `deadline_date_august`, `count_above_pupils` / `count_above_candidates` (slips printed beyond the number of pupils),
+  `count_per_day_max`, `count_per_week_max`, `pupils_per_day_max`, `preparation_hours_per_lesson` (40-hour week rulebook čl. 5),
+  `hours_per_week_per_school_max`, `hours_per_year_teaching_weeks_min`, `lessons_per_week_increase_max`, `hours_per_week_options`
+  (a string, "20 or 40"), `accounting_classes` / `accounting_classes_min` (obračunska odjeljenja of the financing rulebook) and
+  staffing as `<post>_count` (`cleaner_count`, `staff_count_per_accounting_class`), `work_time_percent` (a post's share of full
+  time), `pupils_per_post`, `<item>_count` for equipment (Uredba čl. 9: `computers_count`, `video_projectors_count`, …),
+  `format_mm` (a string, "250 x 353"), `page_count`, `paper_weight_g_per_m2`, `emblem_diameter_mm`. The work standards of
+  teachers and professional associates (75/23 čl. 5–11) are one `definition` norm per key task (sub-items "1." of each `tač.`,
+  further norms on the item), not obligations: čl. 4 st. 2 calls them a generic framework that does not cover all specific
+  duties; their competences are in Prilog 1, not ingested. The state Agency's accreditation criteria, printed after the
+  signature as the entry `Kriteriji` (no id form), are one norm per criterion point on `čl. 1 st. 2`, the paragraph that
+  makes them part of the decision (`#cl-1-2.2` …, in criteria order): the quote is that paragraph's sentence, the only text
+  `check_norms.py` accepts there, and the point's own words are kept verbatim in a condition "Kriteriji, criterion N
+  (<title as printed>), point M, verbatim: '…'" (copied by script and checked against the entry). Every norm of the RS Uredba o
+  pedagoškim normativima (4/11, adopted under the 74/08 law) carries the condition that it applies under the 2018 law's čl. 175
+  only so far as it is not contrary to that law, and a second condition naming the 2018 article it was compared with and the
+  result ("not contrary", "possibly contrary …", or no provision found); only čl. 12 item а (religious communities set the
+  norms of religious schools, against the 2018 law's čl. 16 st. 2) was found possibly contrary. Cyrillic lettered items (а),
+  б), …) have no `tač.` form and are further norms on the article. Provisions an amending rulebook inserted or changed (58/24,
+  74/22, 70/23, 80/25) carry "inserted by" / "as amended by" / "as replaced by" with the gazette number and the day of entry
+  into force, counted as each act says (the eighth day after publication); čl. 11 of the financing rulebook is read as
+  corrected by the Ispravka 5/24. References printed wrongly are quoted as printed with a condition naming the provision
+  meant (vocational matura rulebook čl. 26 → čl. 21, LINT-00071). Leads: `documentation/leads/mh-145-education-bylaws.md`.

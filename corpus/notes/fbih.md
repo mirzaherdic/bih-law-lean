@@ -1,0 +1,164 @@
+# Notes on single acts: Federation of BiH
+
+Notes on single acts (or a few acts) of this legal order, moved here unchanged from `corpus/README.md` by
+MH-638. The general rules are in `corpus/README.md`; the conventions for kinds of act in `corpus/conventions/`.
+Each section names its acts' directories under `corpus/`.
+
+## Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515)
+
+Acts: `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama`
+
+- The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u
+  zdravstvenim ustanovama (5/20, Croatian text: 'članak', 'stavak', 'točka'; MH-514 čl. 1–88, MH-515 čl. 89–222) follows MH-477. Addressees: `health care institution (zdravstvena ustanova)` for the general conditions (čl. 1–17),
+  `health care institution (dom zdravlja)` with the activity, room or centre after a semicolon (`…; djelatnost obiteljske
+  medicine`, `…; zubotehnički laboratorij`, `…; Centar za rani rast i razvoj`), `health care institution (ustanova za
+  palijativnu njegu)`, `health care institution (inpatient; stacionarna ustanova)` (čl. 5 st. 4), `health care institution
+  (bolnica)` (čl. 13 st. 2), and `secondary health care (sekundarna razina zdravstvene zaštite)` for the definitions of čl. 88.
+  General building conditions (čl. 2) have one norm per item; a room list (čl. 19 st. 2, 20, 25 st. 1, 27, 30 st. 1 and 4,
+  35, 38, 42, 45, 54, 57 st. 1, 60 st. 1, 63, 67 st. 1, 72 st. 1, 78 st. 2, 85 st. 1) is one norm on the paragraph naming every
+  item in order, with a `covered` record, and an item that carries its own condition or number (čl. 19 st. 2 tač. g, h; 45
+  tač. a; 67 st. 1 tač. a, g; 85 st. 1 tač. f) has a further norm of its own. An equipment inventory printed in one paragraph
+  is one norm whose `action` names every item in order (in English, the act's misprints noted: 'Ischiara', 'ortoreter'), with
+  the condition 'inventory of equipment (minimum, čl. 1 st. 2)'; inventories lettered by room (čl. 31, 58) have one norm per
+  item. A staffing standard is one norm per paragraph or item (MH-126): `<profession>_count` (`doctor_count`, `nurse_count`,
+  `nurse_higher_education_count`, `nurse_secondary_education_count`, `doctor_specialist_paediatrics_count`, …; `_min` where
+  the text says 'najmanje'; one of each post read, with a condition, where the text lists posts without numbers), and ratios
+  as `beds_per_doctor`, `beds_per_nurse`, `patients_per_doctor`, `patients_per_nurse_team`, `patients_per_physiotherapist`,
+  `hours_per_day`, `nurse_higher_education_percent`. 'U pravilu' is the condition 'as a rule (u pravilu)' on an obligation;
+  'preporučena' oprema (čl. 34 st. 1 tač. a) a `permission` with the condition 'recommended (preporučena), not required'.
+  Lighting is `lux_min` / `lux_max` (`lux` for a single figure; čl. 4 st. 2 prints the unit once, at the end), areas
+  `area_m2_min` / `area_m2_above`, further keys `width_cm_min`, `air_changes_per_hour_min` / `_max`, `probes_count_min`,
+  `instrument_sets_count_min`, `tube_sizes_count_min`, `bathtubs_count_min`, `beds_count_max`, `current_ma_min` / `_max`,
+  `voltage_kv_min` / `_max`, `rectifiers_count_min` / `_max`, `wavelength_nm_min` / `_max`, `analyses_per_hour_min`. The
+  provisions the Pravilnik o izmjenama i dopunama 1/26 wrote (applied in MH-516, its Bosnian text: 'član', 'stav', 'tačka')
+  carry a condition naming the 1/26 article, its entry into force (17 January 2026) and day of application (1 January 2027,
+  `applies_from`; čl. 118a, 155 st. 3 and 157 st. 3 from 17 January 2026, čl. 76 st. 2 tač. d from 1 July 2027) and that the
+  5/20 wording, not in the corpus, applies until then, as the Naredba's 1/26 norms do (MH-411); `health care institution
+  (dom zdravlja; …)` takes the activity as 1/26 names it (`patronažna djelatnost / zdravstvena njega u zajednici`,
+  `djelatnost imunizacije`, `centar za unapređenje mentalnog zdravlja djece i omladine`, `Centar za promociju zdravlja i
+  prevenciju bolesti`), čl. 118a has `health care institution (ordinacija za minimalne invazivne i nehirurške zahvate)` and
+  `chamber (…)`, and čl. 217 and 218 as 1/26 wrote them have `minister (cantonal or federal minister of health, by
+  competence; …)` and the appeal of 15 days as a `permission`; čl. 89 st. 7 (the old st. 8, renumbered by 1/26) keeps its
+  norm with a condition saying so. References that name another title or no existing paragraph (čl. 52 st. 1
+  'Zakonom o zaštiti od zračenja i radijacijskoj sigurnosti'; čl. 31 'stavak (1)' in an article without paragraphs) are
+  quoted as printed with a condition 'reference as printed: …'.
+  Chapters IV–VII (MH-515) add `health care institution (poliklinika)`, `(stomatološka poliklinika)`, `(bolnica)`,
+  `(kantonalna bolnica)`, `(opća bolnica)`, `(specijalna bolnica)`, `(lječilište)`, `(zavod)`, `(Zavod za javno zdravstvo
+  Federacije BiH)`, `(Zavod za transfuzijsku medicinu Federacije BiH)`, `(zavod za javno zdravstvo kantona)`, `(zavod za
+  medicinu rada kantona)`, `(zavod za bolesti ovisnosti kantona)`, `(zavod za sportsku medicinu kantona)`, each with the
+  surgery, laboratory, department or space after a semicolon as the text names it (`(poliklinika; ordinacija interne
+  medicine)`, `(bolnica; operacijski blok)`, `(opća bolnica; odjel pedijatrije)`); the verification procedure (čl. 215–218)
+  has `health care institution (zdravstvena ustanova)`, `competent ministry of health (nadležno ministarstvo zdravstva)`,
+  `minister (competent minister of health; nadležni ministar zdravstva)` and `expert commission (stručno povjerenstvo)`. A
+  definition article ('Bolnica je zdravstvena ustanova koja …') is a `definition` norm on the institution. Hospital numbers
+  are values (MH-496 compares them with the USK rulebook): per-bed areas `area_m2_min` (čl. 145, one norm per item, item f)
+  with `distance_between_beds_cm` / `distance_from_wall_cm`), theatres `count_min` with `beds` / `beds_per_additional_theatre`
+  (čl. 139 st. 3, the USK keys), `beds_count_min` / `beds_count_max`, `beds_per_bathtub`, `icu_beds_count`,
+  `area_m2_per_bed_min`, `area_m2_per_additional_bed_pair`. Staffing lists whose lead-in says 'najmanje' (čl. 155 st. 1, 194,
+  205) give every post as `<profession>_count_min` and ratios as `patients_per_<post>_max` / `beds_per_nurse_max`; čl. 155 st. 1
+  is a `permission` on the lead-in ('može se oformiti … ukoliko glede kadra ima najmanje', as čl. 21) and one `obligation` per
+  item, items f)–q) with the condition that the hospital has that department (čl. 149 requires only five). Dash lists inside
+  lettered items are one norm per dash on the item, named "(item N)"; the documents of a verification request (čl. 215 st. 2)
+  one norm per item and per dash. Temperatures whose degree sign the text layer lost ('+40C' for +4 °C, čl. 121 st. 2) are
+  read with a condition; čl. 191 'hladnjak na 30°C' (no sign) is left unclear. References with no article (čl. 97 'u domu
+  zdravlja', čl. 124, 146 st. 1) give the articles read in `refs` with a condition; 'reference as printed' marks čl. 130 tač. b
+  ('točkom a) stavka 1.' in an article without paragraphs) and čl. 215 st. 3 ('stavka (1) točka d)'; st. (2) tač. d) meant);
+  čl. 202 (headed 'Oprema zavoda za medicinu rada', naming the zavod za javno zdravstvo kantona) is read as the zavod za
+  medicinu rada with a condition 'addressee as printed: …'.
+
+## Zakon o organizaciji organa uprave u FBiH (MH-513)
+
+Acts: `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine`
+
+- The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these addressees where they fit: `administrative body (organ
+  uprave)`, `federal administrative body (federalni organ uprave)`, `cantonal administrative body (kantonalni organ uprave)`,
+  `municipal administrative body (općinski organ uprave / općinska služba za upravu)`, `city administrative body (gradski organ
+  uprave / gradska služba za upravu)`, `administrative organisation (upravna organizacija)` with its level, `federal ministry`,
+  `federal minister`, `cantonal ministry`, `cantonal minister`, `head of administrative body (rukovodilac organa uprave)`,
+  `director (direktor)` of an administration or administrative organisation, `government (Vlada Federacije)`, `cantonal
+  government (vlada kantona)`, `municipal mayor (općinski načelnik)`, `city mayor (gradonačelnik)`, `municipal council (općinsko
+  vijeće)`, `city council (gradsko vijeće)`, `Parliament of the Federation`, `cantonal legislature (zakonodavno tijelo kantona)`,
+  `legal person with public powers (pravno lice sa javnim ovlaštenjima)`, `civil servant (državni službenik)`, `managing civil
+  servant (rukovodeći državni službenik)`, `employee (namještenik)`, `inspector (inspektor)`, `federal inspection`, `cantonal
+  inspection`, `federal administrative inspector (federalni upravni inspektor)`, `cantonal administrative inspector`, `ministry
+  (Federalno ministarstvo pravde)`, `ministry (Federalno ministarstvo finansija)`, `ombudsman (ombudsmen)`, `citizen (građanin)`,
+  `canton`, `municipality`, `city`. A passive provision that names no actor ('osnivaju se … zakonom') names the body that acts
+  under it. Paragraphs are not numbered but cited by position, so `st. P` is the P-th paragraph. Words only a body can judge
+  ('ne izvršavaju … ili ih pogrešno, ili nepravilno izvršavaju', 'ako bi odlaganje … moglo izazvati teže štetne posljedice',
+  čl. 85) are quoted in `conditions` with the body that decides them. Further value keys: `inhabitants_min`,
+  `reports_per_year_min`.
+
+## Zakon o inspekcijama FBiH (MH-530)
+
+Acts: `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine`
+
+- The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15, 19/17) uses these addressees where they fit: `inspector
+  (inspektor)`, `federal inspector (federalni inspektor)`, `cantonal inspector (kantonalni inspektor)`, `chief federal inspector
+  (glavni federalni inspektor)`, `chief inspector (glavni inspektor)`, `Federal Administration (Federalna uprava za inspekcijske
+  poslove)`, `director of the Federal Administration (direktor Federalne uprave)`, `head of inspection body (rukovodilac organa
+  nadležnog za obavljanje inspekcijskih poslova)`, `inspection body (inspekcijski organ)`, `federal inspection (federalna
+  inspekcija)`, `cantonal inspection body (kantonalni inspekcijski organ)`, `supervised person (subjekt nadzora)`, `government (Vlada
+  Federacije)`, `cantonal government (vlada kantona)`, `expert institution (stručna institucija)`, `prosecutor (tužilaštvo)`,
+  `court`, `police (policija)`, `legal person`, `responsible person (odgovorno lice u pravnom licu)`, `natural person (fizičko
+  lice)`, `registered natural person (fizičko lice registrirano kod nadležnog organa)`. Its paragraphs are printed '1)', '2)'
+  (čl. 92 and 99: '(1)'), so `st. P` is the P-th paragraph; a single paragraph is cited on the article (čl. 13, printed '1)'; čl.
+  44, printed '2)' after U-1/15 removed st. 1 and 3). Items printed '1)', '(1)' or 'a)' have the `tač.` form, also an item whose
+  label equals its paragraph's ('3)' in paragraph '3)', čl. 90 st. 3 tač. 3; also čl. 22 st. 1, 144 st. 2, 147 st. 1, 157 st. 1,
+  165 st. 1; MH-540: `check_norms` reads an item on a later line before the paragraph's own label). The linter reads the act's
+  'stava 1)' citations (MH-540); čl. 44's 'iz stava 1) ovog člana' names the paragraph U-1/15 annulled, but with that paragraph
+  removed the article has one, so the reference reads as that one and no entry is recorded (the linter knows deleted
+  articles, not deleted paragraphs). Lettered items under a numbered item (čl. 2 tač. 4 and 5, čl. 97 tač. 1 and 2) are further
+  norms on the numbered item. Items printed '1.' (čl. 23) or '-' (čl. 121 st. 2, čl. 133) have no `tač.` form. Penal provisions
+  (čl. 165–167): one norm per listed conduct with the paragraph's fine range. Further value keys: `days_per_year_max`,
+  `duration_days`, `experience_years_min`, `count_max`.
+
+## Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501)
+
+Acts: `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine`
+
+- The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) uses these addressees: `Parliament of
+  the FBiH`, `Government of the FBiH`, `ministry (Federal Ministry of Spatial Planning; Ministarstvo)`, `federal minister`,
+  `cantonal ministry of spatial planning`, `canton`, `cantonal legislature (zakonodavno tijelo kantona)`, `cantonal assembly`,
+  `municipal council (općinsko vijeće)`, `municipal service for spatial planning`, `holder of preparation (nosilac pripreme)`,
+  `plan maker (nosilac izrade)`, `investor (investitor)`, `new investor`, `owner of the building`, `technical inspection
+  commission`, `Commission to Preserve National Monuments (Komisija)`, `federal urban planning inspector`, `federal building
+  inspector`, `legal person`, `responsible person`, `natural person`, `official`, `authorised person (ovlašteno lice)`. Its
+  paragraphs are unnumbered (`st. P` by position) except in the articles 72/24 wrote; lists printed "1." (čl. 32, 48, 49, 84,
+  85) and the unlabelled lists of čl. 22b and 55a have one norm per item on the paragraph (`.2`, `.3`, …). Prison terms are
+  `prison_months_min` / `prison_months_max`.
+
+## Zakon o računovodstvu i reviziji u FBiH (MH-615)
+
+Acts: `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine`
+
+- The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses these addressees where they fit: `this Law`,
+  `legal person (pravno lice)` (a group the article singles out follows: `legal person (micro; mikro pravno lice)`, `legal person
+  (subject of public interest; subjekt od javnog interesa)`, `legal person (parent; matično pravno lice)`, `legal person (in
+  bankruptcy or liquidation)`, `legal person (audited; pravno lice kod kojeg se obavlja revizija)`), `entrepreneur (poduzetnik)`,
+  `responsible person (odgovorno lice u pravnom licu)`, `qualified person (kvalificirano lice)`, `authorised valuer (ovlašteni
+  procjenitelj)`, `inventory commission (komisija za popis)`, `audit firm (društvo za reviziju)` (`… or any member of its network
+  (član mreže)` in čl. 71), `founder of an audit firm (osnivač)`, `certified auditor (ovlašteni revizor)`, `licensed auditor
+  (licencirani ovlašteni revizor)`, `audit committee (odbor za reviziju)`, `internal auditor (interni revizor)`, `Ministry
+  (Federalno ministarstvo finansija)`, `minister (federalni ministar finansija)`, `Audit Chamber (Revizorska komora)` (its organ
+  after a semicolon: `Audit Chamber (Assembly; Skupština Komore)`, `(Management Council; Upravno vijeće)`, `(Supervision
+  Commission; Komisija za nadzor)`), `Public Oversight Board (Odbor za javni nadzor)`, `member of the Public Oversight Board`,
+  `Accounting Council (Savjet za računovodstvo)`, `Commission for Accounting and Auditing of BiH (Komisija za računovodstvo i
+  reviziju BiH)` ('Komisija', čl. 2 tač. i), `FIA (Finansijsko-informatička agencija)`, `tax authority (Porezna uprava FBiH)`,
+  `professional body (profesionalno tijelo)`, `Government of the FBiH`, `natural person (fizičko lice)`, `any person`. Passive
+  provisions name the body that acts, with a condition saying the text names none. Lettered items printed '(a)' (čl. 71 st. 1)
+  have the `tač.` form; sub-items printed '1)' under a lettered item (čl. 24 st. 1 tač. c, čl. 71 st. 1 tač. a, g, k, čl. 74 tač.
+  c) are further norms on that item, named in `action`. Čl. 127 prints its third paragraph '(2)' again (`coverage.py` key `čl. 127
+  ¶3`): its norm sits on `čl. 127` with a quote from that paragraph and the condition "the third paragraph, printed '(2)' again".
+  Penal provisions (čl. 127–132): one norm per listed conduct with the paragraph's fine range; the responsible person's range is
+  a further norm. References the text misprints (čl. 8 st. 4 'stava (2)', čl. 41 st. 5 'stava (1)', čl. 101 st. 2 'čl. 90. i
+  98.', čl. 125 and 134 'člana 2. stav (1) tačka …' in an article of one paragraph, čl. 131 tač. a 'ovog člana') are quoted as
+  printed with a "reference as printed" condition. Further value keys: `count_per_year`, `count_per_year_min`,
+  `audited_entities_count_min` / `audited_entities_count_max` (čl. 58 st. 5), `terms_count_max`, `period_months_min`,
+  `deadline_months_max`.
+
+## Dates that stay unknown (MH-358): replaced banking decisions
+
+Dates that stay unknown (MH-358):
+
+- The replaced decisions named in the final articles (e.g. FBiH 44/19, 37/20, 35/25 on credit risk) are not in `corpus/`;
+  their dates are unknown and are not recorded here.

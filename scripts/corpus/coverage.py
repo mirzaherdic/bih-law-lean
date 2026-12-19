@@ -20,7 +20,8 @@ down. Each numbered article of an act is split into provision units, keyed as no
   paragraph's list (scripts/lint/run.py items_of: regularly labelled, nested lists by their top level), only when
   every top-level item is printed "1)", "a)", "(1)" or "(a)" with a Latin letter or a number and
   check_norms.list_item finds it at that line. Lists printed "1.", with dashes, in Cyrillic letters, with irregular
-  labels or two-letter labels have no `tač.` form (corpus/README.md): their paragraph is the smallest unit.
+  labels or two-letter labels have no `tač.` form (corpus/README.md; two-letter labels: corpus/conventions/banking.md):
+  their paragraph is the smallest unit.
   A line that starts with "(N)" and continues a sentence (the line before ends without ":", ";" or "." and N is
   neither 1 nor the next "(N)" label: "u roku od trideset\\n(30) dana") is no item; a number printed with no space
   before its word ("18.trudnici") is an item "18." (MH-360).

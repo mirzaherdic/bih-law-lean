@@ -1,0 +1,63 @@
+# Notes on single acts: Unsko-sanski kanton
+
+Notes on single acts (or a few acts) of this legal order, moved here unchanged from `corpus/README.md` by
+MH-638. The general rules are in `corpus/README.md`; the conventions for kinds of act in `corpus/conventions/`.
+Each section names its acts' directories under `corpus/`.
+
+## Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477)
+
+Acts: `canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice`
+
+- The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space, equipment and staff of the cantonal hospital)
+  numbers no paragraph, so `st. P` is the P-th printed line that is not a list item (`line_paragraphs`), as the act's
+  own 'stava 1. ovog člana' counts. Addressees: `health care institution (bolnica: Kantonalna bolnica)`, a department or
+  service after a semicolon (`…; Odjel za urologiju`), `minister (cantonal minister of health; ministar)`, `expert
+  commission (stručna komisija)`. Its general building and space conditions (čl. 4, 20, 22, 23, 37, 44, 51) have one norm
+  per bullet, as do čl. 61 and 89; a department's inventory of rooms or equipment (čl. 3, 34, 35, 40, 41, 46, 49, 50, 52–55, 69–88) is one norm
+  on the paragraph whose `action` names every item in order, with a `covered` record. Areas are `area_m2_min`, lighting
+  `lux_min` / `lux_max`. Its references to bullet lists by letter or number ('tačke c) i d) člana 22') and to articles
+  that name no equipment ('opremom utvrđenom u članu 38.') are quoted as printed with a condition "reference as
+  printed: …" giving the reading taken, or saying that the provision meant is not clear.
+
+## Pedagoški standardi i normativi za osnovno obrazovanje (MH-444)
+
+Acts: `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje`
+
+- The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444, 20/24) number their articles ("Član 1." …
+  "Član 83.") and are cited so (`čl. 30 st. 4 tač. h`); the sentence printed under chapter IV's title outside any article
+  is the entry `"Poglavlje IV"` (no norm). They use the MH-148 and MH-435 addressees and add `school (primary; osnovna
+  škola)` with its posts `school (secretary-cashier; sekretar-blagajnik)`, `(bookkeeper; knjigovođa)`, `school employee
+  (caretaker; domar)`, `(stoker; ložač)`, `(driver; vozač)`, `(cleaner; radnik na održavanju higijene)`, `teacher
+  (extended stay; nastavnik u produženom boravku)`, `teaching assistant (pomoćnik u nastavi / asistent)`, `coordinator of
+  satellite schools (koordinator područnih škola)`, `centre for the development of inclusive practices (Centar za razvoj
+  inkluzivnih praksi)` with `(head; koordinator / voditelj Centra)` and its therapists (`(speech therapist; logoped)`,
+  `(occupational therapist; radni terapeut)`, `(sensory therapist; senzorni terapeut)`, …), `mobile professional team
+  (mobilni stručni tim)` and `… member`, `expert body (Stručno tijelo za procjenu, praćenje i upućivanje djece s
+  teškoćama ili invaliditetom; …)`. Tables follow MH-435 (staffing one norm per row, `<post>_count`; group sizes
+  `count_min` / `count_opt` / `count_max`; weekly hours one norm on the paragraph with `hours_per_week_<task>` and a
+  condition where the printed hours do not add up to 40); an equipment list is one norm per paragraph or lettered
+  sub-list, the main items in `action` and a single standing-out count in `values` (`computers_count`,
+  `laptops_count`, …), with a `covered` record where the list has no `tač.` form; area tables use
+  `area_m2_per_pupil_min` / `_opt`. Sub-lists numbered "(1)" … again inside a paragraph (čl. 69 st. 2) sit on the
+  article with a condition naming the printed number. Lists of a cabinet's equipment in čl. 57–65 carry the condition
+  "class teaching (razredna nastava)", in čl. 67–81 "subject teaching (predmetna nastava)". Oddities of the printed
+  text (hours that do not add up in čl. 15 st. 4 and čl. 48, the words out of order in čl. 35 st. 2, the mislabelled
+  tables of čl. 30) are conditions of the norms concerned.
+
+## Pedagoški standardi i normativi za srednje obrazovanje (MH-452)
+
+Acts: `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje`
+
+- The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452, 2/23 with 23/23 and 28/24) follow the MH-444
+  forms with `school (secondary; srednja škola)`, `school centre (školski centar)`, `pupils' residence (dom učenika /
+  đački dom)`, the associates `professional associate (pedagogue-psychologist; pedagog-psiholog)`, `(psychologist;
+  psiholog)`, `(librarian; bibliotekar)`, `(teaching aids operator; rukovalac nastavnom tehnikom)` and the class teacher
+  `class teacher (razrednik)`. Class-number tables use `classes_min` / `_opt` / `_max` (and `art_classes_…` for the art
+  schools' 'klase'; a range printed '12-16' is `_min_low` / `_min_high`), group sizes `count_min` / `count_opt` /
+  `count_max` (ranges `count_min_low` / `_high`), a share of a post per class `<post>_count_per_class`, pupil bands
+  `pupils_below` / `pupils_min` / `pupils_max` / `pupils_above`. Provisions an amending act changed carry "inserted by"
+  / "as amended by" / "as replaced by" with the gazette number and the day of entry into force (23/23: 27. 10. 2023, on
+  publication; 28/24: 2. 9. 2024, on adoption); the paragraphs 28/24 adds without a printed number (čl. 15 st. 7, čl. 16
+  st. 4) say so in a condition. Empty table cells (čl. 4 st. 1 tač. a, čl. 10 st. 2), hours that do not add up (čl. 13 st.
+  8 against st. 2 and 9; čl. 19 st. 3 and čl. 20 st. 5 rows without hours) and the crossed phrases of čl. 19 st. 2–3 are
+  conditions of the norms concerned. Leads: `documentation/leads/mh-452-usk-secondary-standards.md`.
