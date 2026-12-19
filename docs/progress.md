@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-666 · Cross-checked BIH-0261 (USK preschool board 2-2-1 vs state framework parity) and BIH-0391 (USK police officers by the 1991 census vs all MUP employees by the last census): both certified; blind modules Bih0261CrossCheck, Bih0391CrossCheck; differences in explanation
 - 2026-12-19 · MH-663 · Bosnian explanation_bs for the 20 lawyer-review findings (MH-658), drafted from the cited articles; packets regenerated with the Bosnian text under the English in section 6. Slips found while translating (BIH-0190 čl. 89 st. 2, BIH-0180 gazettes, BIH-0505 0,20 KM split, 'official' label on unofficial consolidations) filed as MH-673.
 - 2026-12-19 · MH-662 · Certify BIH-0587 (state Pravilnik o medicinskim sredstvima čl. 13 tač. a 2 Klasa I vs tač. b 2 Klasa IIa): proved GenuineConflict in BihLaw/Findings/Bih0587.lean on the reading that čl. 8 st. 7 orders the numbered rules only, with a control theorem that the items reading settles it for IIa; finding stays candidate with lean set; cross-check filed.
 - 2026-12-19 · MH-661 · Daily competitive-intelligence monitor: scripts/intel/monitor.py (Lexifina repos and watched commits, Lean Law Map entries and techniques, GitHub search; deduplicated, changes only), run by .github/workflows/intel.yml with state on branch intel-state and reports as comments on the issue labelled intel (documentation/intel/README.md).
