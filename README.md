@@ -10,6 +10,7 @@ Linear issue at a time (team MH, label `BiH-Law`), and every issue files the nex
 - **How it works:** [docs/method.md](docs/method.md) (modules: [docs/method/](docs/method/README.md)) · proof templates: [docs/patterns.md](docs/patterns.md) · joint compliance: [docs/collective.md](docs/collective.md) · plan: [docs/roadmap.md](docs/roadmap.md) · ops: [docs/operations.md](docs/operations.md)
 - **Progress log:** [docs/progress.md](docs/progress.md)
 - **Releases:** [v0.1.0](https://github.com/mirzaherdic/bih-law-lean/releases/tag/v0.1.0), a dated research snapshot (notes: [docs/releases/v0.1.0.md](docs/releases/v0.1.0.md))
+- **Paper (draft, not submitted):** [docs/paper/paper.md](docs/paper/paper.md), numbers pinned to v0.1.0 ([results](docs/paper/results-v0.1.0.md), `python3 scripts/paper/stats.py --check`)
 
 A *certified* finding means Lean proves the conflict between the formal versions of the cited
 articles, in two formalizations written independently (the second without seeing the first; see
