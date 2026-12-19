@@ -21,6 +21,10 @@ nastavnici razredne nastave") may carry it out. 'Provodit će ga … ili …' na
 second alternative is read as a permission for the case it names. Its conditions: the predškola programme, run at
 a primary school, carried out by a class teacher who is specially trained.
 
+*Changed after the comparison (MH-608).* Written blind, 'posebno educirani' was a `Bool` the witness set to true.
+The act does not say what training that is, so it is a condition only the body engaging the teacher can determine:
+it is now an `OpenTerm` (as in the first module), and `conflict` takes its determination as a hypothesis.
+
 **State law.** Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini (Službeni glasnik BiH
 88/07):
 
@@ -69,8 +73,6 @@ inductive Profile where
 structure Situation where
   /-- the programme is run at a primary school (cantonal čl. 14, čl. 37 st. 2) -/
   atPrimarySchool : Bool
-  /-- the class teacher has had the special training ("posebno educirani") -/
-  speciallyTrained : Bool
   deriving Repr, DecidableEq
 
 structure Conduct where
@@ -88,12 +90,20 @@ def okvirni (article : String) : Source :=
     act := "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
     gazette := "Službeni glasnik BiH 88/07", article }
 
+/-- Cantonal čl. 14: "posebno educirani nastavnici razredne nastave" (changed after the comparison: an open
+term, not a `Bool`). -/
+def specialTraining : OpenTerm Situation :=
+  { term := "posebno educirani",
+    source := zakon "čl. 14",
+    decidedBy := "the primary school that engages the class teacher for the predškola, under the cantonal Ministry",
+    why := "the law does not say what training makes a class teacher 'posebno educiran'" }
+
 /-- Cantonal čl. 14: the predškola "provodit će ga nastavnici predškolskog odgoja, ili posebno educirani nastavnici
 razredne nastave ukoliko se isti realizira pri osnovnoj školi". Conditions: the programme runs at a primary school
-and the class teacher is specially trained. Permission: a class teacher carries it out. -/
+and the class teacher is specially trained (open term). Permission: a class teacher carries it out. -/
 def cantonClassTeacher : Norm Situation Conduct :=
   { source := zakon "čl. 14",
-    scope := fun s => s.atPrimarySchool = true ∧ s.speciallyTrained = true,
+    scope := fun s => s.atPrimarySchool = true ∧ specialTraining.Holds s,
     deontic := .permission fun _ c => c.carriedOutBy = .classTeacher }
 
 /-- State čl. 29 st. 2 (with čl. 30, čl. 54 st. 1): programmes of preschool education "realiziraju odgajatelji,
@@ -105,8 +115,8 @@ def stateProfiles : Norm Situation Conduct :=
     scope := fun _ => True,
     deontic := .duty fun _ c => c.carriedOutBy = .preschoolEducator ∨ c.carriedOutBy = .listedSpecialist }
 
-/-- The predškola run at a primary school, with a specially trained class teacher available. -/
-def witness : Situation := { atPrimarySchool := true, speciallyTrained := true }
+/-- The predškola run at a primary school. -/
+def witness : Situation := { atPrimarySchool := true }
 
 theorem clash : Deontic.Clash cantonClassTeacher.deontic stateProfiles.deontic witness := by
   refine ⟨⟨.classTeacher⟩, rfl, ?_⟩
@@ -118,19 +128,20 @@ theorem unsettled :
   unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)
 
 /-- The witness: a primary school in Županija Posavska runs the compulsory year-before-school programme, and a
-class teacher who has had the special training carries it out. Cantonal čl. 14 allows that; state čl. 29 st. 2
+class teacher whom the school determines to be specially trained carries it out. Cantonal čl. 14 allows that; state čl. 29 st. 2
 has preschool programmes carried out by educators (higher education in preschool education, čl. 54 st. 1) and the
 listed specialists, others taking part only as assistants (čl. 30). Different legal orders, no yielding clause:
 genuine. -/
-theorem conflict : GenuineConflict cantonClassTeacher stateProfiles :=
+theorem conflict (h : Determined [specialTraining] witness) :
+    GenuineConflict cantonClassTeacher stateProfiles :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl trivial, clash⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, h _ (List.mem_singleton.mpr rfl)⟩, Norm.applies_of_no_exceptions rfl trivial, clash⟩,
     unsettled⟩
 
 /-- Control: at a preschool institution the cantonal permission for class teachers does not apply; no collision. -/
 theorem no_collision_at_institution :
     ¬ Collide cantonClassTeacher stateProfiles { witness with atPrimarySchool := false } := by
   intro ⟨⟨⟨h, _⟩, _⟩, _⟩
-  exact absurd h (by decide)
+  exact Bool.noConfusion (h : false = true)
 
 end BihLaw.Findings.Bih0562CrossCheck

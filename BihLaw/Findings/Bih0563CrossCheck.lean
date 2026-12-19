@@ -42,6 +42,11 @@ governing board appoints, after a public competition, with the founder's prior c
 the founder: čl. 61 st. 1 has the founder appoint it, and čl. 63 st. 1 composes it of representatives of the
 founder, the parents' council and the staff.
 
+*Added after the comparison (MH-608).* Cantonal čl. 18 st. 1 tač. d has the founding act contain provisions "o
+imenovanju ravnatelja, odnosno vršitelja dužnosti ravnatelja ustanove". It was not read when this module was written;
+it asks the founding act to provide for the appointment, within the law, and does not set čl. 66 aside, so it is no
+exception (the first module reads it the same way).
+
 **Priority.** A cantonal and a state law: different legal orders; neither text yields to the other.
 
 **Conduct.** Which body makes the appointment, whether a public competition preceded it, and whether the founder
