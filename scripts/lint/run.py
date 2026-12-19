@@ -11,6 +11,7 @@ Reports cross-references that cannot be right, read from the text alone:
 - ref_to_deleted: a reference to an article whose whole text is "(brisano)" / "(brisan …)" / "Član brisan …", or that is printed without
   text and whose repeal a footnote of the source states, recorded in meta.json 'repealed' (MH-271: FBiH Constitution),
   or that another act repealed (meta.json 'repealed' with "kind": "act", MH-392: Brčko Zakon o registru zemljišta);
+  the repealing clause itself, where its act is in corpus/ and cites the articles it repeals, is not reported (MH-668);
 - broken_external_ref: "člana 12. Zakona o …" where that act is in corpus/ (same legal order, title matched
   exactly) and has no čl. 12.
 
@@ -306,6 +307,13 @@ def left_out(act: "Act", ident: str) -> bool:
     m = re.fullmatch(r"čl\. (\d+)[a-zđž]*", ident)
     ranges = (act.meta.get("excerpt") or {}).get("left_out", [])
     return bool(m) and any(lo <= int(m.group(1)) <= hi for lo, hi in ranges)
+
+
+def repealing_clause(t, para: str) -> bool:
+    """`para` is the clause another act repealed article `t` by: meta.json 'repealed' (with "kind": "act") keeps that
+    clause's words as its 'footnote' (MH-392), and they are all in `para` (MH-668)."""
+    rep = t.repealed or {}
+    return rep.get("kind") == "act" and " ".join(rep["footnote"].split()) in " ".join(para.split())
 
 
 def apply_repealed(act: "Act") -> None:
@@ -645,6 +653,10 @@ class Linter:
                     self.skip(act, citing, para, ch, "article left out of an excerpt")
                 elif t is None:
                     hits.append(self.entry(act, citing, quote, category, target_act, ident, None, anchor, note=read_as))
+                elif t.deleted and repealing_clause(t, para):
+                    # the clause that repeals the article, citing it (71/12 čl. 18 on the Pravilnik o medicinskim
+                    # sredstvima 4/10, MH-668): the article had its text when the clause was enacted
+                    self.stats["references by the clause that repeals them"] += 1
                 elif t.deleted:
                     hits.append(self.entry(act, citing, quote, "ref_to_deleted", target_act, ident, None, anchor,
                                            note=read_as))

@@ -256,3 +256,12 @@ Agency (1,812 issues read; unchecked issues as for MH-636).
 | state | Odluka of the Agency's Expert Council under čl. 140 st. 8 (session of 8. 4. 2013, Broj 10-07.56-3981/13): data exclusivity of čl. 34 st. 1 tač. c postponed 5 more years from 29. 7. 2013 | 57/13 (22. 7. 2013) | sluzbenilist.ba act page `/page/akt/CBjsDQ7rqgY=` and the free whole-issue PDF (`/page/PdfDownload?BrojIzdanja=57&NivoIzdavanja_FK=1&GodinaIzdanja=2013`, Bosnian edition); also on almbih.gov.ba (`/wp-content/uploads/2023/09/odluka057-13.pdf`, not read) | Read; recorded in `meta.json` notes, not ingested |
 | state | Odluka of the Agency's Expert Council under čl. 140 st. 8 (14. 5. 2018, Broj 10-02.3-2498/18): postponed 3 more years, 29. 7. 2018 to 29. 7. 2021 | 75/18 (26. 10. 2018) | sluzbenilist.ba act page `/page/akt/uuxmCjEkGsQ=` and the whole-issue PDF (`BrojIzdanja=75`, `GodinaIzdanja=2018`, Bosnian edition); also on almbih.gov.ba (`/wp-content/uploads/2023/09/Odluka-SG_75_18.pdf`, not read) | Read; recorded in `meta.json` notes, not ingested |
 | state | The Agency's notice of 30. 7. 2021: the period ended on 29. 7. 2021, čl. 34 st. 1 tač. c applied from 30. 7. 2021 | — (not a gazette act) | almbih.gov.ba, `/obavjestenje-za-podnosioce-zahtjeva-za-davanje-dozvole-za-stavljanje-lijeka-u-promet/` (text in the post's excerpt, WordPress API `/wp-json/wp/v2/posts?slug=…`) | Read; the issuing body's own statement of when it began applying the provision |
+
+## Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668)
+
+- Pravilnik o medicinskim sredstvima (4/10, 21/22): re-fetched from the same act pages
+  (https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=, https://www.sluzbenilist.ba/page/akt/SsZTAWNu42U=) by
+  `scripts/corpus/state_medical_devices.py`; the text came back identical. Its čl. 29–33 and 75–84 are now kept without
+  text, repealed by the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava 71/12, čl. 18 (already in
+  `corpus/`, MH-653), whose words the recipe checks against that act and records in `meta.json` `repealed`. No new
+  source was read.

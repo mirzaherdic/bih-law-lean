@@ -195,3 +195,4 @@ file and a row here.
 | Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih` |
 | Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
 | FBiH Zakon o doprinosima (MH-665) | `fbih` |
+| Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
