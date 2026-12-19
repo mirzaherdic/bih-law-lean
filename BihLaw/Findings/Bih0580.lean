@@ -24,7 +24,7 @@ medicinska sredstva kojim rukuje stručno osoblje."
 
 Modelling choices.
 * Situation: a medical device on the market in BiH; its risk class (law čl. 99 st. 1; rulebook čl. 4 st. 1); whether
-  it can be used safely without instructions; whether only professional staff handle it; whether it is meant for a
+  it can be used safely without instructions (an open term, `safeUse`); whether only professional staff handle it; whether it is meant for a
   clinical trial or custom-made. Conduct: whether instructions for use are attached.
 * Within the rulebook st. 5 is an exception to st. 1 ('Iznimno'); against the law it is a permission not to attach
   the instructions the law requires. The two sentences of st. 5 are alternatives; both are encoded.
@@ -43,8 +43,6 @@ structure Device where
   /-- The device is on the market in BiH ("koje je u prometu u BiH"). -/
   onMarket : Bool
   riskClass : RiskClass
-  /-- It can be used safely without instructions (rulebook čl. 53 st. 5 first sentence). -/
-  safeWithoutInstructions : Bool
   /-- Professional staff handle it (rulebook čl. 53 st. 5 second sentence). -/
   professionalStaff : Bool
   /-- It is meant for a clinical trial (law čl. 103 tač. a). -/
@@ -71,6 +69,14 @@ po narudžbi za pojedinačnog pacijenta ili korisnika." Taken as an exception to
 def trialOrCustom : Exception Device :=
   { source := lawSrc "čl. 103", holds := fun d => d.clinicalTrial = true ∨ d.customMade = true }
 
+/-- Rulebook čl. 53 st. 5, first sentence: "ako je iste moguće sigurno upotrijebljavati bez upute". A judgement, not a
+fact the model can set: an open term (corrected in the MH-652 cross-check, which found it written as a plain `Bool`). -/
+def safeUse : OpenTerm Device :=
+  { term := "ako je iste moguće sigurno upotrijebljavati bez upute"
+    source := rulebookSrc "čl. 53 st. 5"
+    decidedBy := "the manufacturer in the conformity assessment, and the Agency when it registers the device"
+    why := "whether a device can be used safely without instructions is a technical and medical judgement" }
+
 /-- Law čl. 113 st. 1 (quoted in the module header).
 
 Conditions encoded: a medical device on the market in BiH. Exception: trial and custom-made devices (čl. 103, safe
@@ -88,13 +94,13 @@ and usable safely without instructions, or that professional staff handle. Allow
 def mayOmit : Norm Device Conduct :=
   { source := rulebookSrc "čl. 53 st. 5"
     scope := fun d => d.onMarket = true ∧
-      (((d.riskClass = .I ∨ d.riskClass = .IIa) ∧ d.safeWithoutInstructions = true) ∨ d.professionalStaff = true)
+      (((d.riskClass = .I ∨ d.riskClass = .IIa) ∧ safeUse.Holds d) ∨ d.professionalStaff = true)
     deontic := .permission fun _ c => c.instructionsAttached = false }
 
 /-- Witness: a class IIb infusion pump for hospitals, which only professional staff handle, placed on the market in
 BiH; not meant for a clinical trial, not custom-made. -/
 def witness : Device :=
-  { onMarket := true, riskClass := .IIb, safeWithoutInstructions := false, professionalStaff := true,
+  { onMarket := true, riskClass := .IIb, professionalStaff := true,
     clinicalTrial := false, customMade := false }
 
 theorem law_applies : mustAttach.applies witness := by
@@ -116,13 +122,13 @@ theorem conflict : GenuineConflict mayOmit mustAttach :=
   ⟨witness, collide, unsettled_of_rank_ne (fun h => Rank.noConfusion h) (fun h => h) (fun h => h)⟩
 
 /-- A second witness, under the first sentence of st. 5: walking aids, class I under Rule 1 (rulebook čl. 9 tač. 3
-"pomagala za hodanje"), usable safely without instructions. -/
+"pomagala za hodanje"), usable safely without instructions if the competent body so determines (`Determined [safeUse] crutches`, a hypothesis). -/
 def crutches : Device :=
-  { onMarket := true, riskClass := .I, safeWithoutInstructions := true, professionalStaff := false,
+  { onMarket := true, riskClass := .I, professionalStaff := false,
     clinicalTrial := false, customMade := false }
 
-theorem collide_first_sentence : Collide mayOmit mustAttach crutches := by
-  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, .inl ⟨.inl rfl, rfl⟩⟩, ⟨rfl, ?_⟩,
+theorem collide_first_sentence (hdet : Determined [safeUse] crutches) : Collide mayOmit mustAttach crutches := by
+  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, .inl ⟨.inl rfl, hdet _ (List.mem_singleton.2 rfl)⟩⟩, ⟨rfl, ?_⟩,
     ⟨⟨false⟩, rfl, fun h => Bool.noConfusion h⟩⟩
   intro e he
   simp only [mustAttach, List.mem_cons, List.not_mem_nil, or_false] at he
