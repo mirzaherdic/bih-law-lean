@@ -133,8 +133,9 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 
 
 # MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
+# MH-692: or by its section (čl. 9.6), as the FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda is
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
-CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
+CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
@@ -1146,9 +1147,9 @@ def opens(sch: dict) -> list[str]:
 
 
 def ident(cite: str) -> str:
-    """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'."""
+    """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'; a section 'čl. 9.6 st. 4' -> 'c9d6_4'."""
     m = CITE.match(cite)
-    parts = [m.group(1)[4:]] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
+    parts = [m.group(1)[4:].replace(".", "d")] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
         ([f"k{m.group(5)}"] if m.group(5) else []) + (["ac"] if m.group(6) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
     return "c" + "_".join(p.translate(tr) for p in parts)

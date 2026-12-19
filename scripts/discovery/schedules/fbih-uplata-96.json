@@ -1,0 +1,116 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/; tač. 9.6 as consolidated, not compared with the amending act that inserted 9.6.4 and 9.6.5)",
+  "id": "fbih-uplata-96",
+  "module": "FbihUplata96",
+  "title": "FBiH Pravilnik o načinu uplate tač. 9.6.4 and 9.6.5: the kind of revenue an own public revenue of tač. 9.6.3 is paid on, by the day of payment",
+  "situation": {
+    "name": "OwnRevenuePayment",
+    "doc": "A payment of an own public revenue (vlastiti javni prihod) of tač. 9.6.3 to a public revenue account of the budget of the Federation, a canton, a local self-government unit or an extra-budgetary fund, by the day of payment."
+  },
+  "measures": [
+    {
+      "field": "paid",
+      "name": "dan uplate",
+      "unit": "dan od 1.1.2020",
+      "evidence": {
+        "article": "čl. 9.6 st. 4",
+        "quote": "Uplata prihoda iz tačke 9.6.3. ovog pravilnika vršit će se do 31.12.2023. godine"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "RevenueKind",
+    "doc": "the kind of revenue (field 11 of the payment order, tač. 10.2) the payment is made on: the single kind 722631 or the thirteen kinds 722641-722659 of tač. 9.6.2",
+    "values": [
+      {
+        "ctor": "rbr14",
+        "label": "rbr. 14."
+      },
+      {
+        "ctor": "rbr1do13",
+        "label": "rbr. 1. do 13."
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a revenue of tač. 9.6.3, whatever its day: tač. 9.6.4 and 9.6.5 sort the payments of these revenues by the day of payment",
+    "evidence": {
+      "article": "čl. 9.6 st. 3",
+      "quote": "Prihodi iz tačke 9.6.2. ovog pravilnika utvrđuju se u skladu sa Pravilnikom o vrstama vlastitih javnih prihoda u Federaciji Bosne i Hercegovine"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 9.6 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-9.6-4",
+      "when": [
+        [
+          "le",
+          "paid",
+          1460
+        ]
+      ],
+      "out": "rbr14",
+      "evidence": "Uplata prihoda iz tačke 9.6.3. ovog pravilnika vršit će se do 31.12.2023. godine na vrstu prihoda iz tač. 9.6.2. rbr. 14. ovog pravilnika"
+    },
+    {
+      "cite": "čl. 9.6 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-9.6-5",
+      "when": [
+        [
+          "ge",
+          "paid",
+          1461
+        ]
+      ],
+      "out": "rbr1do13",
+      "evidence": "Uplata prihoda iz tačke 9.6.3. ovog pravilnika vršit će se od 01.01.2024. godine na vrste prihoda iz tač. 9.6.2. rbr. 1. do 13. ovog pravilnika"
+    }
+  ],
+  "readings": [
+    "A date is a measure in days from 1.1.2020 (31.12.2023 is day 1460, 01.01.2024 day 1461), as docs/method/search-tools.md requires; 'do' and 'od' are read inclusively, as the words say.",
+    "The two kinds are alternative values of one field of one payment order (field 11, tač. 10.2: 'Vrsta javnih prihoda propisana ovim pravilnikom'): a payment is made on kind 722631 or on one of the kinds 722641-722659, not both (Outcomes.exact).",
+    "Both points name the same accounts ('na račune javnih prihoda budžeta Federacije, kantona, jedinica lokalne samouprave i vanbudžetskih fondova'); only the kind of revenue depends on the day."
+  ],
+  "outside": [
+    {
+      "article": "čl. 9.6 st. 6",
+      "quote": "obavezno se u platni nalog u polje 15 (Budžetska organizacija) unosi oznaka organizacione klasifikacije budžetskog korisnika",
+      "status": "unsupported",
+      "why": "a duty on another field (field 15) with no threshold; read under semantic"
+    },
+    {
+      "article": "čl. 3.3 st. 12",
+      "quote": "počevši od 01.01.2025. godine, obveznik je dužan navesti tačan porezni period",
+      "status": "unsupported",
+      "why": "a one-sided date of application of a duty on another field (fields 12 and 13); no rule of the rulebook gives another outcome before that day, so the grid has no pair to compare (read under temporal_scope)"
+    },
+    {
+      "article": "čl. 6.1 st. 9",
+      "quote": "počevši od 01.01.2025. godine, obveznik je dužan navesti tačan porezni period",
+      "status": "unsupported",
+      "why": "as čl. 3.3 st. 12, for contributions"
+    },
+    {
+      "article": "čl. 6.1 st. 7",
+      "quote": "od 01.01.2021. godine u platni nalog se obavezno unosi budžetska organizacija",
+      "status": "unsupported",
+      "why": "a one-sided date of application of a duty on field 15 (read under temporal_scope)"
+    },
+    {
+      "article": "čl. 13 st. 1",
+      "quote": "primjenjivat će se od 01.01.2021. godine",
+      "status": "unsupported",
+      "why": "a one-sided date of application of mark 4 of field 10 (read under temporal_scope)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

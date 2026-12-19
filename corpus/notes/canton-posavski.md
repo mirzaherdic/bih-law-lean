@@ -23,3 +23,32 @@ Acts: `canton-posavski/naputak-o-radnom-vremenu-u-zdravstvenim-ustanovama-zupani
   fees `amount_km_chair` / `amount_km_member`. A provision that only points to an annex not ingested (3/25 Prilog 1–7)
   carries the condition "the annex is not ingested"; a reference to the repealed rulebook 4/04 (9/13 čl. 4, 7, 11) carries
   the repeal by 3/25 čl. 28 as a condition.
+
+## Zakon o prostornom uređenju i građenju Županije Posavske (MH-163)
+
+Acts: `canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske`
+
+- The Posavski Zakon o prostornom uređenju i građenju Županije Posavske (MH-163; 6/16 with 10/19 and 9/24 applied; Croatian
+  text: 'članak', 'stavak', 'točka', 'alineja') numbers its paragraphs '(1)' and its items 'a)' or with dashes; norms cite
+  them as usual, and lists with dashes or '1.' labels get one norm per item on the paragraph. čl. 2 holds its 51 definitions,
+  numbered '1.' to '51.', in its paragraph (1): one definition norm each on `čl. 2 st. 1` (`#cl-2-1`, `.2`, …). Paragraph
+  numbers printed run in (čl. 35 st. 6, 36 st. 2, 50 st. 4, 98 st. 6, 149 st. 1) stay in the paragraph they are printed in,
+  with norms of their own on it. Addressees: `Assembly of the Županija (Skupština Županije Posavske)`, `Government of the
+  Županija (Vlada Županije Posavske)`, `Ministry (županijsko ministarstvo nadležno za poslove prostornog uređenja;
+  Ministarstvo)`, `city/municipal council (gradsko/općinsko vijeće)`, `mayor or municipal head (gradonačelnik, odnosno
+  općinski načelnik)`, `competent city/municipal service (nadležna gradska/općinska služba)`, `city/municipality
+  (grad/općina)` (the words 9/24 čl. 3 put in about a hundred provisions; a provision 9/24 did not reach keeps 'općina',
+  e.g. `city/municipal inspector (općinski inspektor)`), `holder of preparation (nositelj pripreme)`, `maker of the plan
+  (nositelj izrade)`, `Commission (Povjerenstvo)` with its task, `investor (investitor)`, `designer (projektant)`,
+  `auditor of the design (revident)`, `leading auditor (vodeći revident)`, `contractor (izvođač)`, `supervising engineer
+  (nadzorni inženjer)`, `Engineering Chamber (Inženjerska komora; Komora)`, `inspector (urbanističko-građevinski
+  inspektor)`, `cantonal inspector (županijski inspektor)`, `inspection (inspekcija)`, `technical inspection commission
+  (povjerenstvo za tehnički pregled)`, `owner of the building (vlasnik građevine)`, `holders of public powers (nositelji
+  javnih ovlasti)`, the fined persons of the penal provisions (`legal person`, `responsible person in the legal person
+  (odgovorna osoba u pravnoj osobi)`, `natural person`, `investor (investitor), legal person` …), `any person` for
+  passive duties that name no actor, and the document or term itself for what a plan, permit or definition is or contains
+  (`planning document (planski dokument)`, `zoning plan`, `main design (glavni projekat)`, `building permit (odobrenje
+  za građenje)`, `urban-technical conditions (urbanističko-tehnički uvjeti)`, …). Value keys besides the usual ones:
+  `area_max_m2`, `usable_area_max_m2`, `height_max_m`, `knee_wall_max_m`, `power_max_kw`, `volume_max_m3`,
+  `experience_min_years`, `period_years_min` / `_max`, `period_days_min` / `_max`, `term_years`, `deadline_date` (a
+  string: '31 January of the current year'), cut-off dates as strings (`built_before` "1974-05-23", čl. 151).

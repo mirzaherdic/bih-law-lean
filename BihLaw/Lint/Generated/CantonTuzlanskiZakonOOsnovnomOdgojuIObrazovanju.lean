@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.CantonTuzlanskiZakonOOsnovnomOdgojuIObrazovanju
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00092 (broken_internal_ref, probable): čl. 150 cites čl. 14 st. 4 tač. b. canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 14 st. 4 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00092 : BrokenRef Facts.CantonTuzlanskiZakonOOsnovnomOdgojuIObrazovanju.act
+/-- LINT-00100 (broken_internal_ref, probable): čl. 150 cites čl. 14 st. 4 tač. b. canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 14 st. 4 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00100 : BrokenRef Facts.CantonTuzlanskiZakonOOsnovnomOdgojuIObrazovanju.act
     { act := "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju", article := "čl. 150",
       quote := "члана 14. став (4) тачка б) овог закона",
       target := .point "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju" "čl. 14" 4 .letter "b" } :=
