@@ -4,7 +4,7 @@
   python3 scripts/corpus/usk_internal_affairs.py [--offline] [--only SLUG]
 
 The canton's laws on internal affairs and police officials, found by searching the text of every issue of the
-gazette in the archive (MH-150, MH-152; see corpus/SOURCES.md, "Unsko-sanski kanton: internal affairs laws"):
+gazette in the archive (MH-150, MH-152; see corpus/sources/canton-unsko-sanski.md, "Unsko-sanski kanton: internal affairs laws"):
 
   * Zakon o unutrašnjim poslovima Unsko-sanskog kantona, 13/16, with the amending laws 16/17 and 8/24 applied by
     amend.py (scripts/corpus/amendments/canton-unsko-sanski-zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona.json);

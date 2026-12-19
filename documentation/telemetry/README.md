@@ -184,8 +184,8 @@ existed, some printing whole findings. They were not read one by one here. MH-64
 
 ## Not done here (follow-ups)
 
-- `corpus/README.md` (133k characters, mostly per-act notes): split by MH-638 (below). `corpus/SOURCES.md` (319k) is
-  still whole (follow-up MH-642).
+- `corpus/README.md` (133k characters, mostly per-act notes): split by MH-638 (below). `corpus/SOURCES.md` (319k) split by
+  MH-642 (below).
 - After-measurement once about 30 sessions have run on the merged instructions: MH-643 (blocked by MH-167).
 - The runner prompt (agent-runner repository, `src/prompts.ts`) carries a visual self-check and screenshot clause that
   this project never uses; it is small (about 100 tokens) and outside this repository.
@@ -219,3 +219,42 @@ says where the conventions, notes and unknown dates went; no other word changed.
 word in its file and nowhere else, the README under 50,000 characters, the index complete, and the notes' act
 directories existing.
 
+## `corpus/SOURCES.md` split (MH-642)
+
+Ingest sessions must read their legal order's sources (deliver skill, step 2), but `corpus/SOURCES.md` (307,054
+characters, 321,654 bytes, 1,553 lines; about 128k tokens at 2.4 characters per token) did not fit one Read call, so
+sessions grepped it. Its first 92 lines and the section "Gaps" are the general part; the other 49 sections, one per
+ingest or follow-up issue ("Tax bylaws (MH-74)", …), record the sources of particular acts. MH-642 split the file into
+641 blocks (headings, paragraphs, top-level list items, table headers and single table rows) and moved them unchanged:
+
+| File | Holds | Characters |
+|---|---|---|
+| `corpus/SOURCES.md` | The general part, every block where it was: opening, licence position, one section per legal order (State, Federation of BiH, Republika Srpska, Brčko District, Cantons), "Gaps"; an index of the moved sections and their files | 50,914 (read in one call by MH-642) |
+| `corpus/sources/<jurisdiction>.md` (6 files: `state`, `fbih`, `rs`, `brcko`, `canton-unsko-sanski`, `canton-posavski`) | The records of one legal order's acts: each section under its old heading, with its rows (by the table's "Legal order" cell) and the paragraphs on that legal order's acts | 10,565 (`canton-unsko-sanski`) to 111,758 (`rs`); 244,093 in all |
+| `corpus/sources/several.md` | The blocks of a sweep that concern several legal orders at once (a sweep's lead: what was searched, where, with which recipe; one row "state, brcko"), under the sweep's heading | 28,009 |
+
+Required reading, before and after: an ingest session grepped parts of 307,054 characters it could not read whole; it
+now reads `corpus/SOURCES.md` whole (50,914) and, by section, the records of its legal order and domain
+(`grep -n '^## ' corpus/sources/<jurisdiction>.md`, then the section; the sweep leads in `several.md`).
+
+Choices: the per-act records went to a new `corpus/sources/` rather than to `corpus/notes/<jurisdiction>.md`, because
+the notes are read by every extraction session for its acts' text and norms, while the source records serve ingest and
+maintenance; merged, `corpus/notes/rs.md` would grow from 11k to 123k characters. "Gaps" stayed in `SOURCES.md`: the
+opening cites it ('scanned PDFs need OCR, see "Gaps"') and its items are open access limits of whole sites and
+gazettes (no OCR, unreachable sites, laws before 2019 or 2003 not on official registers), with a few per-act gaps among
+them; together 5,494 characters. A section that covered several legal orders was split by legal order under its own
+heading, repeated in each file (23 of the 49 sections are in more than one file), and its table header repeated before
+the rows of each legal order; table rows went by their "Legal order" cell, the two tables without one ("Law,
+provision": by the first word of the row) and the sections about one legal order whole. Blocks whose text concerns
+several legal orders (mostly the sweep leads, the pension bylaws' list of places searched, notes on agencies or tools of
+the whole sweep) went to `several.md`, not to one legal order chosen at random; a lead of a one-legal-order section that
+mentions another (the USK health section names the FBiH framework laws) stays with its section's legal order. Words in
+the moved text such as "above", "below" or "the RS table" are not changed; each file's opening and the index say where
+to look. References that cite a moved section now name its file (`corpus/sources/rs.md, MH-395`; `corpus/sources/`
+where the section is in several files): the skill, `docs/method/corpus-work.md`, `docs/roadmap.md`, the corpus README's
+layout, `corpus/INDEX.md`, 45 docstrings and notes in 25 recipes of `scripts/corpus/` and the same notes in 17 acts' `meta.json`
+(their `articles.jsonl` is unchanged). References to the general part (gazettes with no free act lists, subscriptions,
+the Cantons table) stay. `scripts/telemetry/test_corpus_sources.py` checks every old block by SHA-256
+(`corpus_sources_blocks.json`) word for word in its file and nowhere else (headings and table headers in each file of
+their section), nothing else in the new files but their opening, `SOURCES.md` under 55,000 characters, the index
+complete, and no remaining reference that cites a moved section in `SOURCES.md`.

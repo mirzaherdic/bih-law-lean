@@ -5,7 +5,7 @@ Službeni glasnik USK.
   python3 scripts/corpus/usk_spatial.py [--offline]
 
 The canton has one law on spatial planning and construction, found by searching the text of every issue of the
-gazette in the archive (MH-154; see corpus/SOURCES.md, "Unsko-sanski kanton: spatial planning and construction"):
+gazette in the archive (MH-154; see corpus/sources/canton-unsko-sanski.md, "Unsko-sanski kanton: spatial planning and construction"):
 
   * Zakon o prostornom uređenju i građenju – Novi prečišćeni tekst, 8/25 (the official consolidated text of 12/13 –
     prečišćeni tekst, 3/16, 15/20, 10/22, 23/23, 7/24, 13/24 and 1/25, established by the Assembly's legislative

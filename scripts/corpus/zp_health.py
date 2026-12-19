@@ -4,7 +4,7 @@
 
   python3 scripts/corpus/zp_health.py [--offline] [--only SLUG]
 
-The canton's one law in the field of health care (corpus/SOURCES.md, "Posavski kanton: health care laws"):
+The canton's one law in the field of health care (corpus/sources/canton-posavski.md, "Posavski kanton: health care laws"):
 
   * Zakon o zdravstvenoj zaštiti, 6/03 (3 December 2003), amended by the Zakon o izmjenama i dopunama Zakona o
     zdravstvenoj zaštiti 1/13, 13/19 and 7/26 (the citation of 7/26 čl. 1: "6/03,1/13,13/19"). No consolidated text
@@ -20,7 +20,7 @@ above them. The amending laws (1/13, 13/19, 7/26) are PDFs with a text layer; 1/
 đ in some fonts as 'ţ', 'Ţ', 'ĉ', 'Ĉ' and 'Ď' / 'Ċ' (read as the letters they print). Every text an edit inserts
 is checked against the amending act's text so read (whitespace and quotation marks aside).
 
-The bylaws (MH-522; corpus/SOURCES.md, "Posavski kanton: health care laws") are the acts of the cantonal minister of
+The bylaws (MH-522; corpus/sources/canton-posavski.md, "Posavski kanton: health care laws") are the acts of the cantonal minister of
 health adopted under the law and still in force, found by searching the text of every issue from 6/03 to 14/26 (BYLAWS
 below). Each is cut from its issue: from the act's title to the signature block ('Bosna i Hercegovina Federacija
 Bosne i Hercegovine'); the PDFs are read as the USK recipes read theirs (usk_education.joined_lines: glyphs filled in

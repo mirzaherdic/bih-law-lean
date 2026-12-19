@@ -286,7 +286,7 @@ NOTES = [
     "law, the Zakon o održavanju premjera i katastra zemljišta (19/96, 15/10) and the Zakon o premjeru i katastru "
     "nepokretnosti (34/06, 110/08, 15/10) 'osim odredaba tih zakona koje se odnose na korišćenje i održavanje evidencija iz "
     "člana 189. ovog zakona', and čl. 187 ends each older register where the cadastre of real property begins to apply. "
-    "Those three laws still apply in part and are not ingested here (corpus/SOURCES.md; filed as MH-402 and MH-403).",
+    "Those three laws still apply in part and are not ingested here (corpus/sources/rs.md; filed as MH-402 and MH-403).",
     "Language as published: ijekavian. Part titles are recorded as 'part' ('I OSNOVNE ODREDBE'; the gazette prints 'I - "
     "OSNOVNE ODREDBE'), the numbered section titles of Glava II, V, VI and VII as 'section'; the articles have no titles. "
     "Kept as published: 'obavješatava' (čl. 85b st. 2), 'određuju lokacija' (čl. 24 st. 1), 'nisu izdati odobrenje' (čl. 91 "

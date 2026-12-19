@@ -10,7 +10,7 @@ contract and changing the concessionaire's ownership (čl. 42, čl. 59 st. 1 ta�
 the rulebooks on the concession fee and guarantees (čl. 30n, čl. 31). Until they are adopted the bylaws in force when
 the law took effect apply, so far as they do not contradict it (čl. 68 st. 4).
 
-Sources (corpus/SOURCES.md "Concession bylaws (MH-308)"):
+Sources (corpus/sources/rs.md "Concession bylaws (MH-308)"):
   - the Commission's own copies on koncesije-rs.org ('Zakoni i pravilnici'), retyped by the Commission, not gazette
     pages; the gazette numbers are those the Commission's 'Pravni okvir' page (Bosnian version) gives for each act.
     Its PDFs carry wrong /ToUnicode tables and are read through the embedded fonts' cmap tables (font_cmap.py);
@@ -200,7 +200,7 @@ ACTS = [
             "'последњим Правилником' and its public calls cite 79/18 alone. Službeni glasnik Republike Srpske has no "
             "free act lists, so a later amendment cannot be excluded. The other ministries' fee rulebooks (101/14 for "
             "agricultural land and public water property, 102/19 for trade, tourism and hospitality, the others not "
-            "found) have no free official text (MH-309; corpus/SOURCES.md).",
+            "found) have no free official text (MH-309; corpus/sources/rs.md).",
         ],
     },
 ]

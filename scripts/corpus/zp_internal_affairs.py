@@ -4,7 +4,7 @@
 
   python3 scripts/corpus/zp_internal_affairs.py [--only SLUG] [--dump]
 
-The canton's laws on internal affairs and police officials, each in its current version (corpus/SOURCES.md,
+The canton's laws on internal affairs and police officials, each in its current version (corpus/sources/canton-posavski.md,
 "Županija Posavska: internal affairs laws (MH-161)"):
 
   * Zakon o unutarnjim poslovima Županije Posavske, 14/21 (adopted 1. 10. 2021; repealed the law of 4/96 … 14/20);

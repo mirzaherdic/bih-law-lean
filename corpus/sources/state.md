@@ -1,0 +1,226 @@
+# Sources: Bosnia and Herzegovina (state)
+
+Records of the sources of particular acts of the state, Bosnia and Herzegovina (`state`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+
+## Administrative procedure bylaws (MH-58)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| state ZUP čl. 285 st. 3 (and čl. 286) | Uputstvo o načinu iskazivanja podataka u godišnjim izvještajima u organima uprave BiH o rješavanju upravnih stvari u upravnom postupku (Minister of Justice) | Službeni glasnik BiH 96/13 (replaced 34/05), amended 71/18 | **Ingested** from the free act pages of sluzbenilist.ba; its forms 1–5 are not on the act pages (čl. 2 st. 7: on the Ministry's site, mpr.gov.ba, unreachable) |
+| state ZUP čl. 286 | Uputstvo o obrascima u upravnom postupku (Ministry of Justice, "within 60 days" of the 2002 law) | None in the act lists 2002–2026 (searched 'OBRAZAC', 'OBRASC', 'UPRAVN… POSTUP'; 2007 issues 17 and 25 unchecked); the only Ministry of Justice acts on administrative procedure are the reporting instructions 34/05 and 96/13 (both cite čl. 286 with čl. 285) | Not adopted as a separate act, as far as the act lists show |
+| state ZUP čl. 88 st. 8 | Decision of the Council of Ministers on the form and manner of electronic delivery | None in the act lists 2009–2026 (searched 'ELEKTRONSK', 'DOSTAV') | Not adopted, as far as the act lists show |
+
+## Labour bylaws (MH-68, MH-257)
+
+| Law, provision | Bylaw (issuing body) | Found | Status |
+|---|---|---|---|
+| state Zakon o radu u institucijama BiH čl. 9 st. 2 | Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama BiH (Council of Ministers) | Službeni glasnik BiH 19/12 | **Ingested** from the free act page of sluzbenilist.ba |
+| state Zakon o radu u institucijama BiH čl. 54 st. 1 | Odluka o uslovima i načinu prijema pripravnika VII stepena stručne spreme u radni odnos u institucije BiH (Council of Ministers) | Službeni glasnik BiH 52/05, 102/09, 9/15 | **Not freely available as a full text** (MH-257). 9/15 is free HTML (sluzbenilist.ba `akt/aP2mJe2XriE=`) and only amends 52/05 and 102/09. The 102/09 issue page lists the title and has no act link. 52/05 predates the free act pages. No other amendment of this title in the act lists that could be read, 2010–2026 (9/15 only). The amendment was not ingested on its own |
+| state Zakon o radu u institucijama BiH čl. 104 st. 2 | Odluka o načinu i postupku ostvarivanja prava na naknadu za porodiljsko odsustvo u institucijama BiH (Council of Ministers) | Službeni glasnik BiH 95/10, 10/13, 44/15, 61/18 (an earlier decision of the same title is 58/09) | **Ingested** from the free act pages (not an official consolidation): 95/10 with 10/13, 44/15 and 61/18 applied by `labour_bylaws.py` (8 edits). 95/10 is the decision that cites čl. 104 st. 2; the later amendments name it. 58/09 (17 June 2009) cites the salary law and čl. 50 st. 1 and not čl. 104; its issue page has no act link. The text was read from the Ministry of Finance and Treasury's copy (mft.gov.ba attachment, Wayback snapshot of 24 July 2022, old YU font) and is not the text taken. 95/10 does not say it repeals 58/09. No later amendment in the act lists that could be read, 2010–2026 (61/18 is the last) |
+
+## Tax laws (MH-73)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o porezu na dodatu vrijednost (9/05 … 20/25) | parlament.ba unofficial consolidated text, april 2025 (`lawId=1228`; earlier versions 1213, 1162) | **Ingested**; compared with 46/23, 80/23, 20/25 and corrected in čl. 5, 57, 67 (`meta.json` notes) |
+| state | Zakon o akcizama u Bosni i Hercegovini (49/09 … 50/22) | parlament.ba, august 2022 (`lawId=1186`; earlier 1163) | **Ingested** |
+| state | Zakon o postupku prinudne naplate indirektnih poreza (89/05, 62/11) | parlament.ba, oktobar 2016 (`lawId=1120`) | **Ingested** |
+| state | Zakon o postupku indirektnog oporezivanja (89/05, 100/13) | Indirect Taxation Authority (UIO) | **Ingested**, 100/13 applied |
+| state | Zakon o sistemu indirektnog oporezivanja u Bosni i Hercegovini (44/03, 52/04, 34/07, 4/08, 49/09, 32/13, 91/17) | UIO folder `1_UIO/1_Zakon_o_sistemu_indirektnog_oporezivanja_u_BiH`, Bosnian edition; 32/13 and 91/17 also on their sluzbenilist.ba act pages. No parlament.ba consolidation | **Ingested** (MH-290): 44/03 with the six amending acts applied by `amend.py` (12 edits). 91/17 taken from the act page (the UIO PDF text layer is corrupt). Act lists 2009–2026: no later amending law (issues with no act list not opened). The Upravni odbor poslovnik (14/09, 65/10, 24/12, 52/16) is a bylaw, left to MH-74 |
+
+The **Indirect Taxation Authority of BiH** (UIO, https://www.uino.gov.ba/portal/bs/propisi/porezi/ and the other pages under
+`/portal/bs/propisi/`) posts its laws and bylaws as PDFs under `/portal/wp-content/uploads/PROPISI/`, one folder per law
+(`1_UIO/…` for the laws on the system and procedure of indirect taxation, `2_Porezi/1_PDV`, `2_Porezi/2_Akciza`,
+`5_Prinudna_naplata`, …) and edition (`B` Bosnian, `H` Croatian, `S` Serbian). Some are Službeni glasnik BiH pages (the
+VAT amending acts 46/23, 80/23, 20/25, with all three language editions), some typeset copies (89/05), some in the old
+YU font (49/09, `~` č, `` ` `` ž, `{` š, `}` ć, `|` đ) and some scans with no text layer (49/14, 60/14). The pages under
+`/portal/bs/propisi/` do not list the laws in `1_UIO`; the WordPress media search (`/portal/wp-json/wp/v2/media?search=…`)
+finds them. Other tax laws other acts cite and not ingested: Zakon o uplatama na jedinstveni račun i raspodjeli prihoda
+(55/04 … 91/17, on the UIO page 'Uplata indirektnih poreza'), Zakon o carinskoj politici.
+
+## Tax bylaws (MH-74)
+
+| Legal order | Bylaw (law it implements) | Source | Status |
+|---|---|---|---|
+| state | Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, 35/20 (Zakon o postupku prinudne naplate indirektnih poreza čl. 23 st. 3) | sluzbenilist.ba act page `akt/9BsmhtZT82Y=` | **Ingested**. The UIO PDF (`PROPISI/5_Prinudna_naplata/2_Pravilnik/B/…`) is an OCR'd scan ('Članl.', 'dužnrka') and is not used |
+| state | Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza, 68/16 (Zakon o sistemu indirektnog oporezivanja čl. 14; Zakon o postupku indirektnog oporezivanja čl. 88–91) | sluzbenilist.ba act page `akt/05gg8I2EKnc=` | **Ingested** (UIO PDF OCR'd, not used) |
+| state | Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, 93/05 and thirteen amending rulebooks: 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26 (Zakon o PDV čl. 70) | 93/05 and 2006–2010: UIO folder `2_Porezi/1_PDV/2_Pravilnici/B/` (Bosnian edition, text layer; 100/07 only in `H/` and `S/`). From 2017: the free PDF of the whole gazette issue, `sluzbenilist.ba/page/PdfDownload?BrojIzdanja=<n>&NivoIzdavanja_FK=1&GodinaIzdanja=<yyyy>` (Bosnian text cut out by `gazette_issue()`; 2010 issues print in the YU font, issues before 2009 are not free) | **Ingested** (MH-294): hand consolidation, 176 `amend.py` edits. The UIO's file names are shifted (its '6006' file repeats 21/06, '0607' is 60/06, '10007' is 6/07); the Normativ, the Uputstvo za popunjavanje PDV prijave, Aneks 1 (leasing) and the forms are not ingested |
+| state | Pravilnik o primjeni Zakona o akcizama u BiH, 50/09 and eight amending rulebooks: 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22 (Zakon o akcizama čl. 43) | 50/09: UIO folder `2_Porezi/2_Akciza/2_Pravilnici/B/` (Bosnian edition, text layer). Amending acts: act pages on sluzbenilist.ba (free HTML from 2011; issue pages link them as `/page/akt/…`), 48/12 from the free issue PDF | **Ingested** (MH-296): hand consolidation, 72 `amend.py` edits. The UIO's copy of 74/14 is a scan without text; its 62/21 file is the trilingual gazette page. The 2012 and 2014 issue PDFs have a clean text layer and agree with the act pages |
+| state | Pravilnik o akciznim markicama za duhanske prerađevine, alkoholna pića, voćnu prirodnu rakiju, kahvu i vino, 50/09, 74/14, 85/22 (Zakon o akcizama čl. 25 st. 3) | 50/09: UIO folder `2_Porezi/2_Akciza/2_Pravilnici/B/`; 74/14 and 85/22: act pages on sluzbenilist.ba | **Ingested** (MH-296), 11 edits |
+| state | Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza, 51/12, 68/16 | act pages on sluzbenilist.ba (51/12, 68/16); the 2016 issue PDF read where the act page has a slip ('iješenje') | **Ingested** (MH-296), 77 edits; the act lists 2012–2026 show no other amending act (54/10 amended the earlier rulebook of 28/07) |
+
+## Company laws (MH-79)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini (42/04) | Službeni glasnik BiH 42/04 has no free act text (before 2009). The Foreign Investment Promotion Agency of BiH (FIPA, fipa.gov.ba, read from the Wayback Machine: `/publikacije_materijali/zakoni/04.08.2016.Okvirni Zakon o registraciji privrednih subjekata BiH.pdf`) posts a retyped copy whose text layer prints 'ć' as 'd' ('OPDE', 'domadih') and mixes 'Član' and 'Članak'; the Ministry of Justice (mpr.gov.ba) and the Ministry of Foreign Trade (mvteo.gov.ba) archives hold no copy | **Not ingested**: filed as MH-304 |
+
+## Public procurement laws (MH-110)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o javnim nabavkama (39/14, 59/22, 50/24) | sluzbenilist.ba act pages of 39/14 (`/page/akt/J6bozIhqbMs=`), 59/22 (`WSYn8ifsOUI=`) and 50/24 (`AdO1PKmvmUk=`). The Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (juli 2024.)' (lawId=1216; an older one of novembar 2022., lawId=1189) marks each amending act by its type face; its PDF text layer still holds text 59/22 deleted (presumably struck through), so it serves only as a cross-check | **Ingested**, rebuilt by amend.py (168 edits); annexes (tables) not ingested |
+| state | Zakon o koncesijama Bosne i Hercegovine (32/02, 56/04) | Službeni glasnik BiH 2002/2004 has no free act text, and the issue PDFs of 32/02 and 56/04 are not free (`PdfDownload` returns an HTML page). The **Komisija za koncesije BiH** (koncesijebih.ba; not a gov.ba domain, the state body the law establishes) posts retyped PDFs of 32/02 and 56/04 on its 'Pravni okvir' page (`/pravni-okvir-bs/`, `/wp-content/uploads/2024/12/ZAKON-o-koncesijama-BIH.pdf`, `…/ZAKON-o-izmjeni-zakona-o-koncesijama-BIH.pdf`; the Wayback captures of these PDFs are bot-challenge pages); its 2007 Joomla site (`www.koncesijebih.ba/home/index.php?option=com_content&task=view&id=17` and `id=19`, Wayback 2007-09-04) has the same texts as HTML, 32/02 with the gazette's page header. The Commission's 2024 report and its legal page list only 32/02 and 56/04; parlament.ba lists a 2006 amending bill as rejected (lawId=1060) and its 'zakoni na snazi' search was down (2026-12-15); mvteo.gov.ba (Wayback) holds no copy. Law-firm and FAOLEX copies exist but were not used | **Ingested** (MH-305): the 2007 HTML (word for word as the 2024 PDF but for two typing slips of the PDF) with 56/04 applied (1 edit) |
+
+## Public procurement bylaws (MH-111)
+
+Roadmap phase 4, public procurement sweep, stage 1b. Recipe: `scripts/corpus/procurement_bylaws.py`. The state Zakon o
+javnim nabavkama is the one procurement law for every level, so its bylaws (of the Council of Ministers and of the
+Agencija za javne nabavke BiH) are state acts that bind FBiH, RS and Brčko too; the entities and Brčko District have no
+procurement bylaws of their own. Listed from the act lists of Službeni glasnik BiH 2014–2026 (`gazette_toc.py --match
+NABAV --match AUKCIJ --match DIREKTN --match TENDERSK --match PONUDJAC --match UGOVORN`, read 2026-12-15, cache of
+MH-110), and from the cached issue pages by issuing body (Agencija za javne nabavke, Ured za razmatranje žalbi) and by
+the words PREFERENCIJAL, GARANCIJ, ZAPISNIK, ANEKS. Texts: the free act pages on sluzbenilist.ba; the Uputstvo za
+pripremu modela tenderske dokumentacije i ponuda (90/14) from the free PDF of issue 90/14, as its act page holds no text.
+The Agency's own site (javnenabavke.gov.ba, 'Legislativa') is an Angular app whose document list loads from an API
+(`api.javnenabavke.gov.ba/Api/Documents/GetList`) that returned 404 to a direct request and nothing to a headless
+browser; Wayback captures of its old folders (`/legislativa/podzakonskaakta/pravilnici/`, `…/upustva/`, `…/odluke/`,
+2015–2024) hold PDFs of the older bylaws only. Not used.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o postupku direktnog sporazuma (Agency) | 90/14 | **Ingested** (9 articles); not adapted to 59/22 (čl. 2, 4, 7 against the law's čl. 87 st. 3, 18 st. 3, 90 st. 5; see meta.json) |
+| Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora (Agency) | 90/14 | **Ingested** (8); forms not ingested |
+| Uputstvo o načinu vođenja zapisnika o otvaranju ponuda (Agency) | 90/14 | **Ingested** (3); form not ingested |
+| Uputstvo za pripremu modela tenderske dokumentacije i ponuda (Agency) | 90/14, 20/15 | **Ingested** (22) from the issue PDF; 20/15 changes only annexes; annexes not ingested |
+| Uputstvo o uslovima i načinu objavljivanja obavještenja i dostavljanja izvještaja o postupcima javnih nabavki na Portalu javnih nabavki (Agency) | 80/22 | **Ingested** (15); replaced the e-Nabavke instruction 90/14, 53/15 |
+| Uputstvo o uslovima i načinu na koji sektorski ugovorni organ dodjeljuje ugovore povezanom preduzeću, … (Council of Ministers) | 97/14 | **Ingested** (9) |
+| Pravilnik o uspostavljanju i radu komisije za nabavke (CoM) | 103/14, 49/23 | **Ingested** (10), 49/23 applied |
+| Pravilnik o postupku dodjele ugovora o uslugama iz Aneksa II. Zakona o javnim nabavkama (CoM) | 2/23 | **Ingested** (10); replaced 66/16 (which replaced 104/14) |
+| Pravilnik o uslovima i načinu korištenja e-aukcije (CoM) | 80/23 | **Ingested** (14); replaced 66/16 |
+| Pravilnik o praćenju postupaka javnih nabavki (CoM) | 72/16 | **Ingested** (19) |
+| Pravilnik o obuci službenika za javne nabavke (CoM) | 8/18, 31/23 | **Ingested** (14), 31/23 applied; programme and annexes not ingested |
+| Pravilnik o provođenju zajedničke nabavke, centralizovane nabavke i uspostavljanju centralnog nabavnog organa (CoM) | 29/24 | **Ingested** (11); replaced 55/15 |
+| Pravilnik sa popisom ugovornih organa po kategorijama koji su obavezni primjenjivati Zakon o javnim nabavkama (Agency) | 21/15 | **Ingested** (7; MH-307): act page `/page/akt/tXePZOSOei4=` |
+| Odluka o korištenju Jedinstvenog rječnika javnih nabavki (CoM) | 54/15 | **Ingested** (4; MH-307): act page `/page/akt/MwIfqiKVohz4nh78h77A4=`; the vocabulary (CPV table, about 9 500 lines after the signature) not ingested |
+| Pravila o postupku registracije korisnika na Portalu javnih nabavki (Agency) | 30/23 | **Ingested** (5; MH-307): `/page/akt/PDBHxMohz4nh78h77ed1Q=` |
+| Pravilnik o finansiranju istraživanja, razvoja i unapređenja sistema javnih nabavki u BiH (CoM) | 65/23 | **Ingested** (6; MH-307): `/page/akt/AXXK0ohz4nh78h77CGvdA=` |
+| Odluka o obliku izjave o ispunjenosti uslova iz člana 50. stav (1) …; … iz člana 51. stav (1) … (CoM, two decisions) | 3/23 | **Ingested** (8 articles each; MH-307): `/page/akt/XLoJKSFIpqE=`, `/page/akt/ZJkLqohz4nh78h77m53so=`; the forms (images) not ingested |
+| Odluka o obaveznoj primjeni preferencijalnog tretmana domaćeg (CoM) | 103/14, 83/16, 54/19, 34/20 | Not ingested: the last decision (34/20) ceased to apply on 1. 6. 2021 (its čl. 2; adopted for the COVID-19 period); no later one in the act lists |
+| Uputstvo … u informacionom sistemu 'E-nabavke'; Pravilnik … Aneksa II. Dio B; Pravilnik o uslovima i načinu korištenja e-Aukcije; Pravilnik o provođenju postupka zajedničke nabavke i osnivanje CNO | 90/14, 53/15; 104/14, 66/16; 66/16; 55/15 | Repealed by the acts above; not ingested |
+| Pravilnik o uslovima nabavke i načinu korištenja službenih vozila u institucijama BiH (CoM) | 26/14 … 34/23, 84/23 | Not a bylaw of the procurement law (vehicles of state institutions); not ingested |
+| Odluke o izuzeću od primjene odredbi Zakona o javnim nabavkama; Strategija javnih nabavki 2024–2028 | 90/17, 91/17, 48/19; 29/24 | Individual decisions and a policy document; not ingested |
+
+No act of the Ured za razmatranje žalbi appears in the act lists 2014–2026. MH-307 re-read the act lists 2014–2026 for
+the six bylaws it ingested (`--match "POPISOM UGOVORNIH" --match RJECNIKA --match "REGISTRACIJE KORISNIKA" --match
+"FINANSIRANJU ISTRAZIVANJA" --match "OBLIKU IZJAVE"`): none is amended or repealed. Implementing acts of the concession
+laws: next section.
+
+## Concession bylaws (MH-307)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o registru ugovora o koncesijama (Komisija za koncesije BiH, with the consent of the Council of Ministers) | Službeni glasnik BiH 55/12 | sluzbenilist.ba act page `/page/akt/ZbiFHETNSgM=` (found from the issue page of 55/12) | **Ingested** (10); forms not ingested; no amending act in the act lists 2012–2026 |
+| state | Poslovnik o radu Komisije za koncesije Bosne i Hercegovine | 75/06 | The act list of 75/06 names it, but sluzbenilist.ba has no free act text before 2009 (the issue page links no act) and the issue PDF is not free | Not ingested: no free official text (the Commission's own act; a rule of procedure of the body) |
+| state | Dokument o politici dodjele koncesija u Bosni i Hercegovini (Parliamentary Assembly) | 82/06 | As above: listed, no free text | Not ingested: no free official text; a policy document, cited by the 55/12 rulebook |
+| state | Odluke o kriterijima za imenovanje članova Komisije za koncesije BiH (CoM) | 53/13, 33/21, 16/24, 8/26 (18/16 amended one) | act lists | Not ingested: appointment criteria for the Commission's members, not concession rules |
+
+## Banking and AML laws (MH-117)
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti (13/24) | sluzbenilist.ba act page `/page/akt/2ekHY3XoeXY=` (free HTML); repealed 47/14, 46/16 (čl. 104) | **Ingested** |
+| state | Zakon o Centralnoj banci Bosne i Hercegovine (1/97, 29/02, 8/03, 13/03, ispravka 14/03, 9/05, 76/06, 32/07) | Službeni glasnik BiH before 2009 has no free act text (its PDF editions, `/page/PdfDownload?…`, need a subscription). The Central Bank (cbbh.ba, 'Zakonska regulativa', `/Content/Read/14?lang=bs`; files `/content/DownloadAttachment/?id=<guid>&langTag=bs`, guids in `banking.py`; a request with no browser-like User-Agent was refused in MH-117, the project's User-Agent works) posts the law in ten chapter PDFs plus an index ('OBJAVLJEN: Službeni glasnik BiH 1/97'): **the original 1/97 text**, no amendment worked in (checked against each amending act, MH-319); and the amending acts 29/02, 8/03, 13/03, 14/03, 9/05 and 76/06 as PDFs (text layer; 76/06 is the proposal's wording with its 'Obrazloženje'). 32/07 (the Parliamentary Assembly's 'Zakon o usvajanju' of the HR's 8/03 law, act list of 30. 4. 2007) is in the act lists only; no free official copy found (a web search finds other 32/07 adoption laws on tuzilastvobih.gov.ba, not this one) | **Ingested** (MH-319): 1/97 with the six amending acts applied (43 edits), `banking.py --only state-cbbh`; 32/07 not read |
+
+## Banking and AML bylaws (MH-118)
+
+- **State**: the free act pages of Službeni glasnik BiH on sluzbenilist.ba. AML is a state matter (Zakon o sprečavanju pranja novca
+  13/24 čl. 5); the entities and Brčko have no AML bylaws of their own, but the AML law names the banking agencies as supervisors
+  (čl. 93), and they adopt AML decisions for the entities they supervise (below).
+
+| Legal order | Act | Gazette | Status |
+|---|---|---|---|
+| state | Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti (CoM) | 8/26 (`/page/akt/dqohz4nh78h771NRZTYCg=`) | **Ingested** (48); replaced 41/15, 24/23 |
+| state | Uputstvo o primjeni ciljanih i proporcionalnih mjera prema rizičnim neprofitnim organizacijama … (CoM) | 35/26 (`/page/akt/d3LQnldnmaU=`) | **Ingested** (27) |
+| state | Decisions of the Central Bank on buying and selling KM and foreign cash with banks | 64/18, 22/21 | Not ingested: operational decisions of the Central Bank, not bylaws of the banking or AML laws listed in the roadmap |
+
+## Health insurance bylaws (MH-124)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o načinu ostvarivanja zdravstvenog osiguranja osoba kojima je priznata međunarodna zaštita u BiH (Ministry for Human Rights and Refugees; Zakon o azilu čl. 78, 81) | Službeni glasnik BiH 16/17, Pravilnik o dopuni 17/26 (it repealed 54/10) | sluzbenilist.ba act pages | **Ingested** (14 articles), 17/26 applied (1 edit) |
+
+## Property and inheritance bylaws (MH-136)
+
+- **State**: no property or inheritance law (MH-135), so no bylaws.
+
+## Pension and disability insurance laws (MH-129)
+
+**The state has no pension and disability insurance law**: the act lists of Službeni glasnik BiH 2009–2026 (`--match PENZIJ --match MIROVIN`) list none; the hits are customs and licence 'suspenzije', the Council of Ministers' Odluka o načinu i postupku ostvarivanja prava na otpremninu prilikom odlaska u penziju u institucijama Bosne i Hercegovine (58/09, a severance payment, not insurance) and an appointment in the Ministry of Civil Affairs' sector for pensions (40/24). Issues whose page lists no act and whose PDF was not conclusive (0–13 a year; 2022: 13) are not covered.
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | — | — | No pension and disability insurance law (see above) |
+
+## Education bylaws (MH-143)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o vođenju Državnog registra akreditiranih visokoškolskih ustanova u Bosni i Hercegovini (HEA director; Okvirni zakon o visokom obrazovanju čl. 49 al. 8) | 87/24 (it repealed 91/11), amended 36/26 | sluzbenilist.ba act pages (also HEA's PDF of 87/24) | **Ingested** (15), 36/26 applied (1 edit); annexes and forms not ingested |
+| state | Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini (96/16); Odluka o kriterijima za akreditaciju studijskih programa prvog i drugog ciklusa studija (47/17) | 96/16, 47/17 | sluzbenilist.ba act pages: three articles and an annex of criteria, which the page prints **out of order** (the points of one criterion under the heading of another, the criteria in reverse); HEA posts PDFs | Not ingested; the annex needs the HEA PDF or a gazette page |
+| state | Odluka o normama kojima se određuju minimalni standardi u području visokog obrazovanja u Bosni i Hercegovini (100/11, with an amending decision) | 100/11 | sluzbenilist.ba: points I–III and the 'Pravila' annex in prose (recommendations, 'treba') | Not ingested (no articles; an annex of guidance) |
+| state | The Agency's other acts (criteria and procedure for selecting experts, instructions, recommendations) and APOSO's | — | HEA's page | Not ingested: internal procedure and recommendations |
+
+## Asylum law (MH-415)
+
+The state Zakon o azilu, parent law of the health insurance Pravilnik for persons under international protection (MH-124,
+MH-126). Recipe: `scripts/corpus/state_asylum.py`. Searched on 2026-12-16: the act lists of Službeni glasnik BiH 2016–2026
+(`gazette_toc.py --gazette bih --match AZIL --match 'MEĐUNARODN.*ZAŠTIT'`, 972 issues; 57 issues list no act and their PDFs
+were not conclusive, listed in the act's notes).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o azilu (Parliamentary Assembly) | Službeni glasnik BiH 11/16, Ispravka 16/16 (no amending act found) | sluzbenilist.ba act pages `/page/akt/inCqYohz4nh78h77PG4gI=` (11/16) and `/page/akt/c2pUXEz6Nok=` (16/16), free HTML | **Ingested** (83 articles), the Ispravka applied (3 edits); 440 norms |
+| state | Pravilnik o azilu (Ministry of Security; čl. 81 st. 1), Pravilnik o dopunama Pravilnika o azilu | 69/16, 75/21 | act lists only (not opened) | Not ingested: outside this issue (procedure, forms, documents) |
+| state | Pravilnik o standardima funkcioniranja i drugim pitanjima značajnim za rad centra za prihvat i smještaj tražilaca azila (Council of Ministers; čl. 81 st. 4) | 85/22 | act list only (not opened) | Not ingested: outside this issue |
+| state | Zakon o kretanju i boravku stranaca i azilu, Chapter VII (36/08, 87/12) | — | — | Not ingested: ended by čl. 82 st. 1; applies only to cases pending on 27. 2. 2016 (čl. 82 st. 3) |
+
+## Preschool and adult education laws (MH-418)
+
+**The state has no law on adult education**: the act lists of Službeni glasnik BiH 2007–2026 (`--match ODRASLIH`) list
+none, and APOSO, which posts the state framework laws, lists none. The hits are two decisions of the Council of Ministers,
+not laws: Odluka o usvajanju Principa i standarda u oblasti obrazovanja odraslih u BiH (39/14) and Odluka o usvajanju
+Strateške platforme razvoja obrazovanja odraslih u kontekstu cjeloživotnog učenja u BiH (96/14); not ingested. For preschool
+the act lists show only the framework law and the Zakon o Agenciji za predškolsko, osnovno i srednje obrazovanje (both 88/07),
+no amending act (issues listing no act: 2007/017, 025 and a few a year from 2013 unchecked, as `gazette_toc.py` prints).
+
+| Legal order | Act | Source | Status |
+|---|---|---|---|
+| state | Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini (88/07) | APOSO, `/sadrzaj/uploads/Okvirni-zakon-o-predškolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf`: a page of Službeni glasnik BiH 88/07 (20. 11. 2007), text layer with two YU-font letters in titles | **Ingested** (MH-418); no amending law in the act lists |
+
+## Education bylaws, part 2 (MH-420)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Odluka o kriterijima za akreditaciju visokoškolskih ustanova u Bosni i Hercegovini | 96/16 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
+| state | Odluka o kriterijima za akreditaciju studijskih programa prvog i drugog ciklusa studija u Bosni i Hercegovini | 47/17 | sluzbenilist.ba act page; HEA's PDF compared | **Ingested** (3 + Kriteriji) |
+
+MH-143 noted that sluzbenilist.ba prints the annexes of 96/16 and 47/17 out of order. On 2026-12-16 both pages print the
+criteria in order, in their HTML and in their text, and agree word for word with the HEA's PDFs except for punctuation,
+the signature block and two spellings (listed in each act's notes); the page text is the one ingested.
+
+## Treaty dates (MH-445)
+
+The entry into force of the Sporazum između BiH i SR Jugoslavije o socijalnom osiguranju (Međunarodni ugovori 16/03,
+čl. 44 st. 2: the first day after the month in which the instruments of ratification were exchanged). BiH publishes no
+notice of it in Međunarodni ugovori (act lists 2001–2026, MH-438, MH-441). Searched on 2026-12-17; the date, 1 January
+2004, and the quotes are in the agreement's `meta.json` notes. The day of the exchange itself was found nowhere.
+
+| Body | Site | Access from the runner | Result |
+|---|---|---|---|
+| Ministry of Foreign Affairs of the Republic of Serbia | https://mfa.gov.rs (`/gradjani/usluge/sporazumi-o-socijalnom-osiguranju`, `/lat/…`, `/en/citizens/services/social-insurance-agreements`) | Yes | **The date**: per state, the agreement, its entry into force and the Serbian gazette (BiH: 1 January 2004; Službeni list SCG – Međunarodni ugovori 7/2003). A good first stop for any treaty Serbia is party to. |
+| Federalni zavod za penzijsko i invalidsko osiguranje (FBiH liaison body, čl. 30) | https://www.fzmiopio.ba (`/rad-u-inostranstvu/`) | Yes, with a full browser user agent (406 to a bare `Mozilla/5.0`); WordPress search API `/wp-json/wp/v2/search?search=…` | **The date** ('stupio na snagu 01.01.2004.godine'), with the entry into force of BiH's other social security agreements and their gazette numbers. |
+| Republički fond za penzijsko i invalidsko osiguranje (Serbia) | https://www.pio.rs (`/sr/medunarodni-ugovori`, `/medunarodni-ugovori/sporazumi/bih`, `/en/international-agreements`) | Yes | The agreement's text in Serbian, Cyrillic (`/sites/default/files/old/images/dokumenta/Sporazumi/bih.pdf`) and Latin (`/sites/default/files/Medjunarodni%20ugovori/ENG%202020/BiH-srp.pdf`, headed '"Službeni list SCG" - Međunarodni ugovori, broj 7/03'); no date. |
+| Zavod za socijalno osiguranje (Serbia; liaison body) | https://www.zso.gov.rs (`/doc/sporazumi/BiH/…`) | **No**: the TLS chain does not verify, and with verification off every page returns the eUprava error page | Not read; search engines list the administrative agreement and the 2010 amendment there. |
+| Republički fond za zdravstveno osiguranje (Serbia) | https://www.rfzo.rs | **No**: connection fails (http redirects to https, which fails) | Not read. |
+| Fond zdravstvenog osiguranja Republike Srpske | https://zdravstvo-srpske.org (`/propisi-i-dokumenti/dokumenti/medjunarodni-sporazumi/`) | Yes | The agreement's text in Serbian, Latin (`/wp-content/uploads/2025/12/YU-Sporazum.pdf`); no date. |
+| Fond za penzijsko i invalidsko osiguranje Republike Srpske | http://www.fondpiors.org (`/?page_id=91`, 'propisi'; https fails) | Yes, over http | The agreement's text as a Word file (`/wp-content/uploads/2025/08/sporazum-o-socijalnom-osiguranju-izmedju-bih-i-srj1.doc`, a CEKOS IN copy); no date. |
+| Ministry of Civil Affairs of BiH; Ministry of Foreign Affairs of BiH | https://www.mcp.gov.ba, https://www.mvp.gov.ba | **No**: connection fails (http and https) | Not read. |
+
+Not official, not used: a Radio Slobodna Evropa report on the 2010 amendment that web search results show giving the same date (not opened), paragraf.rs/.ba.
+
+## Agricultural land law (MH-471)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Constitutional Court of BiH, U-8/19 (6 February 2020): čl. 53 of the law not in conformity with the BiH Constitution, annulled | Službeni glasnik BiH (issue not identified) | ustavnisud.ba `uploads/odluke/_bs/U-8-19-1212620.pdf` (text layer); found by a web search | Applied (čl. 53 kept without text, meta.json `repealed`) |

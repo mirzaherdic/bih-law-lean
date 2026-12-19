@@ -5,6 +5,7 @@ Official texts of BiH legislation, split into articles.
 ```
 corpus/
   SOURCES.md                      where each legal order's texts come from
+  sources/<jurisdiction>.md       where single acts' texts came from, one section per ingest issue (MH-642)
   INDEX.md                        one row per ingested act: code, title, gazette, version date, status
   MAINTENANCE.md                  amendment checks of the ingested acts, one section per maintenance round
   <jurisdiction>/<act-slug>/

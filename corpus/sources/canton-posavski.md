@@ -1,0 +1,89 @@
+# Sources: Posavski kanton (Županija Posavska)
+
+Records of the sources of particular acts of Posavski kanton (`canton-posavski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts, moved unchanged from `corpus/SOURCES.md` by MH-642. A section that covered several legal orders is split by legal order under the same heading, with its table header repeated; its blocks that concern several legal orders (a sweep's lead paragraph) are in `corpus/sources/several.md`. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+
+## Posavski kanton: health care laws (MH-159)
+
+Roadmap phase 5. Health care in the Županija is governed by the FBiH laws (Zakon o zdravstvenoj zaštiti 46/10 and the
+others) and by one cantonal law, the **Zakon o zdravstvenoj zaštiti** (6/03, amended by 1/13, 13/19, 7/26); the
+Županija acts otherwise by Government and Assembly decisions (founding and funding health institutions, lists of
+medicines, programmes of health care measures) and ministerial rulebooks, which are not laws. Searched on 2026-12-17 in
+the gazette archive the Government links (Proton Drive share, `scripts/corpus/proton_drive.py`, 1/96 to 14/26): the
+yearly 'Kronološki registar' of 1998–2009, 2015 and 2018–2025, and for the years without one (1996, 1997, 2010–2014,
+2016, 2017, 2026) the text of every issue of Narodne novine, for law titles ('Zakon o …' with 'zdravstv', 'ljekarn',
+'apotek', 'bolnic', 'lijekov', 'pacijent', 'zarazn', 'medicin', 'lječilišt') and amending laws. The Ministry of Health
+and Social Policy's page on zupanijaposavska.ba lists no regulations; the site's media library holds only drafts and
+calls for funding. A commercial register (paragraf.ba, not used for text) lists the same amending law 7/26.
+
+**Implementing bylaws (MH-522).** Searched on 2026-12-17 in the same share: the text of every issue of Narodne novine
+from 6/03 to 14/26 (Word files 2003–2009, PDFs with a text layer from 2010; 335 files) for enacting clauses citing the
+Zakon o zdravstvenoj zaštiti of the Županija ('Na temelju / Temeljem … Zakona o zdravstvenoj zaštiti („Narodne novine
+Županije Posavske" …)', not those citing the FBiH law in Službene novine FBiH) and for rulebook, instruction and order
+titles on health. Besides the acts below, the hits are individual acts (appointments of boards and directors, consents
+to statutes, commissions for the conditions of work of named institutions, the founding decision of the Zavod za javno
+zdravstvo 2/04, the consent to its statute 1/10 and the statute itself in 11/22, the exam board's appointment 1/22). No rulebook was found on the liječnički konzilij (čl. 26 st. 5) or on the
+inspector's card and record (čl. 104a st. 3), for which 7/26 čl. 28 gave the minister 90 days from 13. 6. 2026; the
+working hours (čl. 68 st. 9, čl. 127) are set by the Naputak 11/25.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-posavski | Zakon o zdravstvenoj zaštiti (Assembly, 28.11.2003, Broj 01-02-162/03) | 6/03 | '2000-2009/2003/Broj 6-03.doc' (Word 97; list labels from the document's list tables) | **Ingested** (MH-159), `scripts/corpus/zp_health.py`, with 1/13, 13/19, 7/26 applied |
+| canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (31.01.2013) | 1/13 | '2010-2019/2013/Narodne Novine NN Broj 1-13.pdf' | Applied (9 articles) |
+| canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (3.12.2019) | 13/19 | '2010-2019/2019/Narodne novine ŽP broj 13_.pdf' | Applied (20 articles) |
+| canton-posavski | Zakon o izmjenama i dopunama Zakona o zdravstvenoj zaštiti (26.05.2026) | 7/26 | '2026/Narodne novine ŽP br. 7.pdf' | Applied (27 articles; čl. 28, the 90 days for the minister's regulations, stays in the amending law) |
+| canton-posavski | Pravilnik [o] izgledu, sadržaju i načinu vođenja Registra zdravstvenih ustanova i privatne prakse u zdravstvu na području Županije Posavske (the minister, under čl. 39a; the title printed without "o") | 12/26 | '2026/Narodne novine ŽP br. 12.pdf' | **Ingested** (MH-522), `scripts/corpus/zp_health.py`, with Prilog 1 (the register's form) |
+| canton-posavski | Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih djelatnika više i srednje stručne spreme (the minister, under čl. 80, 126) | 3/25 | '2025/Narodne novine ŽP br. 3.pdf' | **Ingested** (MH-522); Prilog 1–7 (plan and programme, forms) not ingested |
+| canton-posavski | Pravilnik o vježbeničkom stažu i stručnom ispitu zdravstvenih djelatnika (the minister, under čl. 80, 126 t. 1, 2), amended by the Pravilnik o izmjenama i dopuni 9/13 and the Pravilnik o dopunama 1/14 | 4/04, 9/13, 1/14 | '2000-2009/2004/Broj 4-04.doc' and the PDFs of 9/13, 1/14 | Not ingested: repealed by 3/25 čl. 28 from 19. 3. 2025 |
+| canton-posavski | Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu (the minister, under čl. 77a) | 9/13 | '2010-2019/2013/Narodne Novine NN Broj 9-13.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Pravilnik o uvjetima rada zdravstvenih djelatnika u javnim zdravstvenim ustanovama izvan punog radnog vremena (the minister, under čl. 126 st. [1 t.] 4 with čl. 70 st. 3) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9) | 11/25 | '2025/Narodne novine ŽP br. 11.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske (the minister, under čl. 68 st. 9 and čl. 127) | 7/04 | '2000-2009/2004/Broj 7-04.doc' | Not ingested: repealed by the Naputak 11/25 (čl. 16) |
+| canton-posavski | Odluka o utvrđivanju visine naknade upravnih vijeća zdravstvenih ustanova u Županiji Posavskoj (the minister, under čl. 40 st. 4; a general decision) | 4/23 | '2023/Narodne novine ŽP br. 4_.pdf' | **Ingested** (MH-522) |
+| canton-posavski | Odluka o utvrđivanju visine mjesečne naknade za rad predsjednika i članova Upravnih vijeća ustanova zdravstvene zaštite u Županiji Posavskoj (the minister, under čl. 40 st. 4) | 2/12 | '2010-2019/2012/Narodne Novine NN Broj 2-12.pdf' | Not ingested: repealed by 4/23 (point III) |
+| canton-posavski | Odluka o organizaciji hitne medicinske pomoći za područje općina Orašje i Domaljevac-Šamac (the minister, under čl. 68 st. 9) | 4/14 | '2010-2019/2014/Narodne Novine NN Broj 4-14.pdf' | Not ingested: an organisational decision addressed to two named health centres and the health insurance institute (shared night and weekend duty from 1. 7. 2014), not a rulebook; whether it still applies was not established |
+| canton-posavski | Naredba o određivanju uspostavljanja «Humanitarne ljekarne» (the minister, under čl. 53, 54) | 3/14 | '2010-2019/2014/Narodne Novine NN Broj 3-14.pdf' | Not ingested: a temporary order for the 2014 floods (a provisional branch of the hospital pharmacy), not a bylaw |
+| canton-posavski | Program mjera zdravstvene zaštite o pružanju zdravstvenih usluga iz obveznog zdravstvenog osiguranja (the Ministry, under čl. 17; yearly, e.g. for 2022 in 17/21, for 2023 in 16/22, and for 2024–2027) | 17/21 … | the yearly issues | Not ingested: a yearly plan of health care measures (tables of services and teams), not a rulebook |
+
+## Županija Posavska: education laws (MH-157)
+
+Roadmap phase 5, Posavski kanton, education. Recipe: `scripts/corpus/zp_education.py`; the issues are read from the
+Government's Proton Drive share with `scripts/corpus/proton_drive.py` (MH-159; names compared after NFC normalisation
+since MH-157, as the 2011 folder stores 'Ž' decomposed). Searched on 2026-12-17.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o osnovnom školstvu | Narodne novine Županije Posavske 12/19 – prečišćeni tekst (of 3/04, 4/04, 8/08, 7/12, 10/13, 10/16), 18/21, 11/22, 14/22, 7/23, 7/24 | **Ingested**, the five amending laws applied |
+| Zakon o srednjem školstvu | 12/19 – prečišćeni tekst (of 3/04, 4/04, 3/08, 8/08, 4/11, 7/12, 10/13, 10/16), 18/21, 11/22, 7/24 | **Ingested**, the three amending laws applied |
+| Zakon o visokom obrazovanju | 1/10, 4/11 | **Ingested**, 4/11 applied |
+| Zakon o predškolskom odgoju i obrazovanju u Županiji Posavskoj | 8/08 (Word file '2000-2009/2008/Broj 8-08.doc'), 10/16, 11/22, 6/26 | **Ingested** (MH-528), the three amending laws applied; 6/26 (16. 5. 2026) was found by searching the 2026 issues |
+| Zakon o obrazovanju odraslih | 10/19 (not 11/19 or 12/19: the 2019 register gives issue 10, page 589), 4/26 | **Ingested** (MH-528), 4/26 applied |
+
+How the current versions were found: the yearly chronological registers in the share (2010, 2015, 2018–2025) and, for
+the years without one (2011–2014, 2016, 2017, 2026), the text of every issue of Narodne novine of the year, searched for
+amending laws and consolidated texts of the three laws. They show the amending laws above, those the 12/19 consolidated
+texts include, and the Assembly's decision to consolidate the two school laws (2/14); in 2026 the laws are cited only as
+legal bases of bylaws, with the gazette numbers used here (1/26 "12/19 - prečišćeni tekst, 18/21, 11/22, 7/24" for the
+secondary law, 7/26 "12/19, 18/21, 11/22, 14/22, 7/23, 7/24" for the primary law, 8/26 "1/10 i 4/11" for the higher
+education law). Paragraphs of the two school laws are not numbered; the recipe reads them from the justified two-column
+layout (a line that reaches its column's right edge continues its paragraph), which agrees with every paragraph number
+the amending laws give but one (7/24 čl. 1 on čl. 2 of the primary law counts one paragraph fewer than the layout shows;
+the edit carries a note).
+
+## Županija Posavska: internal affairs laws (MH-161)
+
+Roadmap phase 5, Posavski kanton, internal affairs. Recipe: `scripts/corpus/zp_internal_affairs.py` (the layout functions
+of `zp_education.py`); the issues are read from the Government's Proton Drive share with `scripts/corpus/proton_drive.py`.
+Searched on 2026-12-19: the chronological registers in the share (1998–2009, 2015, 2018–2025) for law titles naming
+'unutarnj'/'unutraš' or 'polic', and the text of every issue of Narodne novine of 2007, 2008 and 2018 to 2026 (1/26 to
+15/26, the last in the share) for those titles, for amending laws and corrections of the two acts and for the gazette
+numbers later acts cite. The interior law of 1996 (4/96, amended 2/02, 4/02, 5/02, 8/02, 2/07, 2/13, 4/13, 14/20) was
+replaced by the law of 14/21; the police officials law of 2007 (8/07, amended 2/08, 1/12, 2/13, 3/18, 11/20) by the law of
+17/25. In 2026 the acts are cited only as '14/21' and '17/25' (legal bases of bylaws and appointments).
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o unutarnjim poslovima Županije Posavske (Assembly, 1. 10. 2021, Broj: 01-02-79/21) | 14/21 | '2021/Narodne novine ŽP br. 14_ .pdf' (text layer; the 2021 fonts draw č, ž, đ as 'ĉ', 'ţ', 'Ċ') | **Ingested** (MH-161), no amendment |
+| Zakon o policijskim službenicima Županije Posavske (Assembly, 17. 12. 2025, Broj: 01-02-93/25) | 17/25 | '2025/Narodne novine ŽP br. 17.pdf' (text layer) | **Ingested** (MH-161), no amendment |
+| Zakon o unutarnjim poslovima Županije Posavske (1996) and Zakon o policijskim službenicima Županije Posavske (2007), with their amending laws | 4/96 … 14/20; 8/07 … 11/20 | the share | Not ingested: repealed (14/21 čl. 86, 17/25 čl. 139) |
+| Zakon o oružju i streljivu (2018), Zakon o prekršajima protiv javnog reda i mira (2000, amended 2021), Zakon o sigurnosti prometa na cestama u Županiji Posavskoj (2020) | various | the share | Not ingested: weapons, public order and road safety, outside 'internal affairs and police officials' (as for Unsko-sanski, MH-152) |
+| Bylaws of the Government, the minister and the police director under both laws (14/21 čl. 83, 84; 17/25 čl. 136–138) | various | the share | Not ingested (bylaws) |

@@ -4,7 +4,7 @@
   python3 scripts/corpus/tax_bylaws.py [--offline] [--only SLUG] [--list]
 
 Scope: the main rulebooks of the tax laws in corpus/ whose text is freely available from an official source as text
-(not a scan). The full list of bylaws looked at, with what could not be read and why, is in corpus/SOURCES.md
+(not a scan). The full list of bylaws looked at, with what could not be read and why, is in corpus/sources/
 ("Tax bylaws (MH-74)"); this file records, per ingested bylaw, its source, how the act is cut out of its source and
 every correction, so the ingest can be repeated when a bylaw is amended (roadmap phase 6).
 
@@ -1152,7 +1152,7 @@ RS_INVENTORY_LOSS_ACT = rs_act(
         "by shrinkage, scattering, spoilage and breakage, 'кало, растур, квар и лом', allowed as a tax-deductible expense up "
         "to a norm), 30 May 2016 (Broj 06.05/020-1335/16); in force on the eighth day after publication (čl. 3). Službeni "
         "glasnik Republike Srpske 45/16 (7. 6. 2016) pp. 8–9. The law's čl. 61 tač. 1 names it first among the rulebooks "
-        "the Minister was to adopt. Not in the list of corpus/SOURCES.md; found in the Ministry's folder during MH-300.",
+        "the Minister was to adopt. Not in the list of corpus/sources/rs.md; found in the Ministry's folder during MH-300.",
         "Not ingested: the Прилог (čl. 2), the table of norms in per cent by kind of goods (production; retail; wholesale "
         "at 50% of the retail norm). It carries the act's substance but is a table, which the PDF's text layer gives with "
         "rows and columns run together; read it in the source PDF.",
