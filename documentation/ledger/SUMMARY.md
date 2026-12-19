@@ -17,7 +17,7 @@ Acts: 275 (245 with extracted norms). Techniques: 10. Pairs: 2750.
 | threshold_grid | 3 | 30 | 160 | 75 | 0 | 2 | 4 | 1 | 268 |
 | dead_rule | 4 | 30 | 11 | 224 | 0 | 0 | 0 | 6 | 269 |
 | impossible_duty | 4 | 30 | 11 | 225 | 0 | 0 | 0 | 5 | 270 |
-| definition_defect | 2 | 0 | 35 | 0 | 0 | 0 | 0 | 238 | 37 |
+| definition_defect | 2 | 0 | 35 | 1 | 0 | 0 | 0 | 237 | 38 |
 | gap | 3 | 30 | 11 | 225 | 0 | 0 | 0 | 6 | 269 |
 | temporal_scope | 3 | 30 | 11 | 226 | 0 | 0 | 0 | 5 | 270 |
 | joint_compliance | 3 | 30 | 156 | 79 | 0 | 4 | 3 | 0 | 268 |
@@ -41,7 +41,7 @@ Acts: 275 (245 with extracted norms). Techniques: 10. Pairs: 2750.
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
 | spatial-planning | 0 | 0 | 4 | 14 | 0 | 4 | 2 | 6 | 18 |
-| taxes | 0 | 112 | 63 | 146 | 0 | 16 | 10 | 53 | 321 |
+| taxes | 0 | 112 | 63 | 147 | 0 | 16 | 10 | 52 | 322 |
 
 ## By legal order
 
@@ -51,7 +51,7 @@ Acts: 275 (245 with extracted norms). Techniques: 10. Pairs: 2750.
 | canton-posavski | 0 | 0 | 63 | 12 | 0 | 2 | 9 | 34 | 75 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 17 | 112 | 90 | 250 | 0 | 22 | 19 | 60 | 469 |
+| fbih | 17 | 112 | 90 | 251 | 0 | 22 | 19 | 59 | 470 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 0 | 48 | 122 | 280 | 0 | 24 | 28 | 88 | 450 |
 
@@ -120,7 +120,7 @@ Acts: 275 (245 with extracted norms). Techniques: 10. Pairs: 2750.
 | `fbih/pravilnik-o-poreznoj-rezidentnosti` | searched | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/pravilnik-o-postupku-povrata-preplacenih-javnih-prihoda-i-obracunu-zatezne-kamate-u-postupcima-povrata` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dobit` | partial | partial | partial | partial | partial | partial | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-procedurama-prinudne-naplate-poreznih-obaveza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/pravilnik-o-transfernim-cijenama` | searched | partial | pending | partial | partial | searched | partial | partial | partial | searched |
@@ -327,5 +327,6 @@ Acts: 275 (245 with extracted norms). Techniques: 10. Pairs: 2750.
 - `documentation/screening/mh-548.json (MH-548)`
 - `documentation/screening/mh-549.json (MH-549)`
 - `documentation/screening/mh-598.json (MH-598)`
+- `documentation/screening/mh-619.json (MH-619)`
 
-Findings named by `searched` entries (new or related): 196.
+Findings named by `searched` entries (new or related): 197.
