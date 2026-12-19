@@ -405,3 +405,25 @@ needed).
 | fbih | Zakon o izmjeni Zakona o doprinosima | 104/16, 34/18, 4/21, 6/23 | Register `2016/zakoni/30.html`, `2018/zakoni/8.htm`, `2021/Zakoni/4-4.htm` (on fbihvlada.gov.ba; the 2021 register links it on 80.65.161.138), new register `/bs/4-zakon-o-izmjeni-zakona-o-doprinosima-15658` (6/23). The Tax Administration's 4/21 (`ik.imagekit.io/…/4-21-izmjena-zak-o-doprinosima_….pdf`) is the Croatian edition | Compared |
 | fbih | Zakon o izmjenama Zakona o doprinosima | 99/19 | Tax Administration `a85e0-…-99-19.pdf`; the register's 2019 link (`/zakoni20192019/ZAKON%2022. …-bos..htm`) leads to the home page | Compared |
 | fbih | Zakon o izmjenama i dopunama Zakona o doprinosima | 33/25 | New register `/bs/19-zakon-o-izmjenama-i-dopunama-zakona-o-doprinosima`; Tax Administration `50ea7-…-33-25.pdf` | Compared; its čl. 1 leaves čl. 10 tač. 4 and čl. 20 st. 3 citing čl. 7 st. 4 (`findings/lint.json`) |
+
+## FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688)
+
+Needed to read the FBiH Zakon o porezu na dohodak čl. 37 st. 1 and 7 ('prema mjestu prebivališta') for taxpayers domiciled
+outside the Federation (MH-685, `documentation/screening/mh-685.json`). The issue named the Pravilnik o načinu uplate javnih
+prihoda budžeta i vanbudžetskih fondova na teritoriji Federacije Bosne i Hercegovine (33/16, 89/16, 9/17, 33/17, 67/17, 9/18,
+27/18, 55/18, 105/18, 18/19, 41/19 i 98/19); it ceased to apply when this rulebook (54/20) entered into force (54/20 tač. 13.2),
+so it was not ingested (the Tax Administration still lists it with its consolidation and copies, entry 'JP - Javni prihodi',
+`pravilnici[1]`). Recipe: `scripts/corpus/fbih_public_revenues.py` (`--compare` lists the points that differ from 54/20).
+Searched on 2026-12-19: the Tax Administration's API (`https://pufbih.ba/api/regulations/public/all`, entry 'JP - Javni prihodi',
+`pravilnici[0]`: its consolidation to 84/26, the original 54/20 in Bosnian and Croatian, and the 25 amending rulebooks, 55/20 -
+ispravka listed in `sn` but not linked); the act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --gazette fbih
+--match "NACINU UPLATE" --match "UPLATE, PRIPADNOSTI" --match "JAVNIH PRIHODA"`: 54/20 of 7. 8. 2020 and 23 amending rulebooks to
+84/26 of 23. 10. 2026; not 46/25, whose copy is the gazette page of 20. 6. 2025, nor a correction in 55/20; issues 2022/004,
+005 list no act). The Federal Ministry of Finance (fmf.gov.ba) was not needed. Also in the same API entry, not ingested: the
+Zakon o pripadnosti javnih prihoda u Federaciji BiH (22/06 … 17/22) and the Pravilnik o vrstama vlastitih javnih prihoda (104/22).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine (consolidated, unofficial) | 54/20 … 84/26 | Tax Administration, `https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf` (66 pages, text layer; headed '- neslužbena prečišćena verzija-'; footnotes 1–11 give the publication and entry into force of 23/24 to 84/26) | **Ingested** (MH-688) as the text; one slip corrected (the consolidation prints the point 8.5.3 a second time where 57/24 tač. 2 adds 8.3.3); two section titles the text layer draws inside the table above them moved (12.1.2, 12.1.3) |
+| fbih | Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine | 54/20 | Tax Administration `a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf` (Bosnian; `897b8-…` Croatian), retyped, 61 pages | Compared point by point (`--compare`): tač. 1, 3.3.1–3.3.11, 10.1, 10.3, 12.2, 13 word for word |
+| fbih | Pravilnik o izmjenama (i dopunama) Pravilnika o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH | 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26 | Tax Administration's copies (API `dopune`, Bosnian where given; e.g. `c9502-izmjena-80.pdf` 80/24, `22c28-izmjena-57.pdf` 57/24, `a737d-izmena-36-24.pdf` 36/24); most retyped with a heading '(„Službene novine Federacije BiH“, broj: …)', 46/25 a gazette page | Read for the points they name: only 80/24 tač. 1 (adds 3.3.12, applied from 1. 11. 2024), 57/24 tač. 4 (10.2 field 10, '11.10.2.' → '11.11.') and 36/24 (adds 10.4–10.4.5) touch the points extracted; most change account numbers in 12.1 |

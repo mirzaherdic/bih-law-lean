@@ -253,6 +253,23 @@ Acts: `fbih/zakon-o-porezu-na-dohodak`, `fbih/zakon-o-poreznoj-upravi-federacije
   resident). Where čl. 37 st. 1 or 7 names a residence outside the Federation, the public-revenue account rules decide
   whether payment is possible; not in corpus/, left to MH-688.
 
+## Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688)
+
+Acts: `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine`
+
+- No articles: chapters ('3. PRIHODI OD DIREKTNIH POREZA'), sections ('3.3. Porez na dohodak') and points ('3.3.10.'), cited
+  as points ('tačke 3.3.2. ovog pravilnika'). Entries: `čl. N` for a chapter without sections (1, 10, 11, 13), `čl. N.M` for
+  each section of the others; paragraphs are the points by position, so `čl. 3.3 st. 10` is tačka 3.3.10 and a norm or a
+  finding cites it so; deeper points (10.4.1, 11.2.1) are lines of the point above. In `čl. 12.2` and `čl. 12.3` the table
+  printed before the first point is the first paragraph. Tables of kinds of revenue are one norm per row (`čl. 3.3 st. 2`,
+  `revenue_code`); the payment order (tač. 10.2) is one norm on the paragraph with further norms for the fields read
+  (6, 9, 14). Account numbers (12.1) are as consolidated and not quoted.
+- Extracted in MH-688 (`norms_partial`): tač. 1, 3.3, 6.1.6, 10, 12.1.2, 12.2, 13; the rest is MH-691. Read with the Zakon o
+  porezu na dohodak čl. 37 (`documentation/screening/mh-688.json`): income tax goes to the cantonal budget account with the
+  code of the municipality of domicile or residence, and for persons domiciled outside the Federation with the payer's
+  municipality code (tač. 3.3.10); the codes (12.2) are the 79 municipalities of the Federation. Candidates BIH-0608,
+  BIH-0609 (čl. 37 st. 1, 7) and BIH-0610 (tač. 10.4.5, inserted by 36/24, counts six months from 'ovog pravilnika').
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
