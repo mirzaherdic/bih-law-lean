@@ -184,6 +184,35 @@ class Fixture(unittest.TestCase):
     def test_amending_act_must_be_recorded(self):
         self.assertIn("no entry in amending_acts.jsonl", " ".join(self.check(self.amended(by="6/26"))[0]))
 
+    def enacted(self):   # MH-598: a consolidated text without its own final article
+        v = good_validity()
+        v["enacted_by"] = "100/25"
+        v["in_force"] = bound("2026-01-08", article="čl. 9", evidence="reckoned", rule="published_plus_8",
+                              words="Ova odluka stupa na snagu osmog dana od dana objave.")
+        v["applies_from"] = bound("2026-01-08", article="čl. 9", evidence="reckoned", rule="from_in_force",
+                                  words="Ova odluka stupa na snagu osmog dana od dana objave.")
+        with (self.folder / "amending_acts.jsonl").open("a", encoding="utf8") as f:
+            f.write(json.dumps({"act": "100/25", "role": "enactment", "article": "čl. 9",
+                                "paragraphs": ["Ova odluka stupa na snagu osmog dana od dana objave."]},
+                               ensure_ascii=False) + "\n")
+        return v
+
+    def test_enacted_by_reads_the_first_publication(self):
+        self.assertEqual(self.check(self.enacted()), ([], [], []))
+
+    def test_enacted_by_must_be_recorded_and_published(self):
+        v = self.enacted()
+        v["enacted_by"] = "7/26"
+        problems = " ".join(self.check(v)[0])
+        self.assertIn("enacted_by '7/26' has no entry", problems)
+        self.assertIn("is not the published issue", problems)
+        self.assertIn("no article 'čl. 9' in amending_acts.jsonl (7/26)", problems)
+
+    def test_without_enacted_by_words_are_the_acts(self):
+        v = self.enacted()
+        del v["enacted_by"]
+        self.assertIn("no article 'čl. 9' in articles.jsonl", " ".join(self.check(v)[0]))
+
     def test_provision_must_exist(self):
         self.assertIn("no article for 'čl. 9'", " ".join(self.check(self.amended(provisions=["čl. 9"]))[0]))
 

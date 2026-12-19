@@ -1050,6 +1050,9 @@ governs on a day; `in_force` is kept for the reader. The banking and AML bylaws 
   the act's dates. A day in an article's conditions ('izloženosti
   restrukturirane nakon 01.01.2018.') is scope, not validity, and a deadline to align ('dužna je uskladiti … do') is not a
   day of application.
+- `enacted_by` (MH-598): a consolidated text that keeps no final article of its own (USK Zakon o prostornom uređenju i
+  građenju 8/25) reads the act's `in_force` and `applies_from` words in the final article of its first publication, an
+  entry of `amending_acts.jsonl` (`"role": "enactment"`) named by `enacted_by`, which must be the `published` issue.
 - `amending_acts.jsonl`: one line per amending act, `{"act": "70/26", "title", "number", "article": "čl. 11",
   "paragraphs": […], "source", "issue"}`, its final article as printed (from a transcription in
   `scripts/corpus/banking_bylaws.py` or the Agency's PDF text layer, named in `source`).

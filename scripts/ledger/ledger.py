@@ -28,7 +28,9 @@ coverage is always explicit. An entry is **stale** when the act's fingerprint (s
 norms.jsonl, coverage.jsonl, as `scripts/screening/check.py`; for text-only techniques with a `text_fingerprint`,
 articles.jsonl alone) or its version (meta.json `gazette`) differs from the one the entry was made on. A later
 entry that is not pending and not stale supersedes an earlier one of the same act and technique when it covers the
-whole act, names the same provisions, or lists the earlier issue in `replaces`.
+whole act, names the same provisions, or lists the earlier issue in `replaces`. A deferral (pending, with the issue it
+is deferred to) is superseded by that issue's own entry, earlier or later, when it is done, not stale, and covers the
+whole act or the same provisions.
 
 Status of an act's technique (rollup, most urgent first): `stale` (an entry is stale), `blocked` (every entry
 blocked), `pending` (nothing done), `partial` (some done, some pending or blocked), `limited` (done where a tool
@@ -370,6 +372,12 @@ def is_stale(e: dict, act: dict) -> bool:
 
 
 def supersedes(later: dict, earlier: dict) -> bool:
+    if (earlier["state"] == "pending" and earlier.get("deferred_to") and later.get("issue") == earlier["deferred_to"]
+            and later["state"] != "pending" and not stale(later)
+            and (later["whole_act"] or later["provisions"] == earlier["provisions"])):
+        # a deferral to an issue whose own entry already did that work, whether that entry came before or after the
+        # deferral (MH-598: the techniques MH-155 searched, left to it by its follow-up's record)
+        return True
     if later["state"] == "pending" or stale(later) or _order(later) <= _order(earlier):
         return False
     return (later["whole_act"] or later["provisions"] == earlier["provisions"]

@@ -234,6 +234,22 @@ class Stale(Base):
         self.assertEqual([(e["state"], e.get("issue")) for e in t["entries"]],
                          [("searched", "MH-9003"), ("pending", None)])
 
+    def test_deferral_resolved_by_the_issue_it_names(self):   # MH-598
+        # MH-9001 defers gap on "čl. 1" to MH-9002; an earlier record of MH-9002 searched it already
+        for issue, closes in (("MH-9004", False), ("MH-9002", True)):
+            earlier = json.loads(json.dumps(self.rec))
+            earlier["issue"], earlier["date"] = issue, "2026-12-01"
+            earlier["techniques"] = {"gap": [{"state": "searched_no_defect", "provisions": ["čl. 1"], "note": "fixture"}]}
+            self.write_record(earlier, f"documentation/screening/{issue.lower()}.json")
+            t = self.tech("gap")
+            states = [(e["state"], e.get("issue")) for e in t["entries"] if not e.get("derived")]
+            if closes:
+                self.assertNotIn(("pending", "MH-9001"), states)
+                self.assertIn("MH-9001 (documentation/screening/mh-9001.json)", t["superseded"])
+            else:
+                self.assertIn(("pending", "MH-9001"), states)
+            (self.root / f"documentation/screening/{issue.lower()}.json").unlink()
+
     def test_text_fingerprint_ignores_norm_changes(self):
         act = ledger.corpus_acts(self.root)[ACT]
         self.write_seed([self.seed_entry(technique="definition_defect", command=["definitions.py"],

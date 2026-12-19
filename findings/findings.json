@@ -30760,5 +30760,50 @@
       "module": "BihLaw.Findings.Bih0568",
       "theorem": "BihLaw.Findings.Bih0568.conflict"
     }
+  },
+  {
+    "id": "BIH-0569",
+    "title": "Municipalities and the city to regulate by decision the legalisation of unlawfully built buildings 'u roku od 6 mjeseci od dana stupanja na snagu ovog Zakona' (USK Zakon o prostornom uređenju i građenju čl. 126 st. 4, written by 3/16): read in the act, the period ended on 5 January 2012, four years before the duty existed (18 February 2016)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 126 st. 4",
+        "quote": "Do donošenja propisa iz stava (3) ovog člana općine/grad će svojom odlukom, u skladu sa ovim Zakonom, regulisati postupak, uslove i način izdavanja naknadne lokacijske informacije, odnosno urbanističke saglasnosti, odobrenja za građenje i odobrenja za upotrebu, odnosno legalizacije bespravno izgrađenih građevina u roku od 6 mjeseci od dana stupanja na snagu ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 126 st. 3",
+        "quote": "Skupština Unsko-sanskog kantona može, na prijedlog Vlade Kantona, donijeti poseban propis kojim će se regulisati bespravna gradnja građevina na području Unsko-sanskog kantona."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 126 st. 5",
+        "quote": "Odluke općina/gradova iz stava (4) ovog člana ostaju na snazi do donošenja posebnog propisa kojim će se regulisati bespravna gradnja građevina na području Unsko-sanskog kantona iz stava (3) ovog člana."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a municipality of the canton on 18 February 2016, the day 3/16 enters into force, with no cantonal regulation under st. 3 adopted, whose decision on subsequent building acts and legalisation is not in line with the act as 3/16 amended it (for instance one that fixes the last day for requests as 8/13 wrote it, 31 December 2016, or as 10/11 wrote it, six months from the decision, where 3/16's st. 5 fixed 31 December 2019), or that has no such decision",
+      "why_impossible": "read as a provision of the act it was written into, 'stupanja na snagu ovog Zakona' is the act's entry into force under the 2011 law's čl. 195, the eighth day after its publication in Službeni glasnik USK 10/11 on 27 June 2011, i.e. 5 July 2011; the six months ended on 5 January 2012, while 3/16, which replaced st. 3 to 5 and wrote this duty, was adopted on 25 January 2016 and entered into force on 18 February 2016, so no decision adopted after the duty arises meets its time limit, and no decision could have been brought into line in 2011 with provisions 3/16 wrote in 2016"
+    },
+    "explanation": "Candidate, not formalized. Found in MH-598 by reading the laws that the consolidated text 8/25 consolidates (documentation/leads/mh-598-usk-spatial-history.md). 3/16 (Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju, Službeni glasnik USK 3/16, item 84, adopted 25. 1. 2016, published 10. 2. 2016, in force on the eighth day, its čl. 19: 18. 2. 2016) čl. 16 replaced čl. 126 st. (3), (4) and (5) of the act (then the consolidated text 12/13): st. (3) lets the Assembly adopt a special regulation on unlawful building; st. (4), the norm here, obliges the municipalities and the city, until that regulation is adopted, to regulate by decision 'u skladu sa ovim Zakonom' the procedure, conditions and manner of subsequent location information, urban planning consent, building and use permits, or legalisation, 'u roku od 6 mjeseci od dana stupanja na snagu ovog Zakona'; st. (5) then fixed the last day for requests (31. 12. 2019; extended by 15/20, 10/22 and 7/24, and replaced by 1/25 with the rule that the decisions 'iz stava (4)' stay in force until the special regulation). The 2011 law (10/11, in force 5. 7. 2011) had a similar six-month duty in its own st. (3), and 8/13 had set the last day for requests at 31. 12. 2016; 3/16 replaced that text, so the period of st. (4) as it stands is 3/16's text in the act. Inside the act, 'ovaj Zakon' is the Zakon o prostornom uređenju i građenju: the consolidated texts 12/13 and 8/25 keep no final article of their own, and the act's entry into force is 10/11 čl. 195 ('Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja …', amending_acts.jsonl entry 10/11, meta.json validity, enacted_by), 5. 7. 2011; six months, counted to the day of the same number, end on 5. 1. 2012. 3/16 has no transitional article of its own on the period (read in 3/16: its articles that are not edits of the act are čl. 5, which strikes 'član 5.' of the bill, and čl. 19, entry into force). Same shape as BIH-0409 (RS 106/15 inserting čl. 191a) and BIH-0440 (FBiH 4/10 inserting čl. 116a). The duty governs the situation: on 18. 2. 2016 no cantonal regulation under st. (3) existed (the only cantonal legalisation law found in the archive is the Zakon o legalizaciji bespravno izgrađenih građevina i zahvata 19/18, repealed by 28/19, corpus/SOURCES.md, MH-154; the Government's work programme in 15/20 still lists such a law as planned). The literal reading is the one the finding rests on; the alternative (the period counts from 3/16's entry into force, to 18. 8. 2016, and can be met) is what the legislature evidently meant, but it needs 'ovaj Zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 and BIH-0440 would be. For the formalization: the compliance condition is a municipal decision in line with st. (3)–(5) as 3/16 wrote them, adopted on a day no later than 5. 1. 2012 and not before the provisions it is aligned with existed (3/16 adopted 25. 1. 2016; any later floor only makes compliance harder); dates from meta.json validity (BihLaw.Validity.Generated.CantonUnskoSanskiZakonOProstornomUredjenjuIGradjenju: act, published 27. 6. 2011, in force 5. 7. 2011; group3, 3/16, published 10. 2. 2016, in force 18. 2. 2016). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (8/25 with 8/26 applied).",
+    "found_in": "MH-598",
+    "found_at": "2026-12-18"
   }
 ]

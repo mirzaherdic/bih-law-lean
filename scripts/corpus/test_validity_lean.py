@@ -108,6 +108,20 @@ class Fixture(unittest.TestCase):
             self.assertIn(f"theorem {theorem} ", text)
         self.assertIn("and 1 provision group(s)", text)
 
+    def test_canton_and_enacted_by(self):   # MH-598
+        v = good_validity()
+        v["enacted_by"] = "100/25"
+        words = "Ova odluka stupa na snagu osmog dana od dana objave."
+        v["in_force"] = {"date": "2026-01-08", "evidence": "reckoned", "rule": "published_plus_8", "article": "čl. 9",
+                         "words": words}
+        v["applies_from"] = {"date": "2026-01-08", "evidence": "reckoned", "rule": "from_in_force", "article": "čl. 9",
+                             "words": words}
+        with (self.folder / "amending_acts.jsonl").open("a", encoding="utf8") as f:
+            f.write(json.dumps({"act": "100/25", "article": "čl. 9", "paragraphs": [words]}, ensure_ascii=False) + "\n")
+        text = self.module(v, jurisdiction="canton-unsko-sanski", rank="law")
+        self.assertIn('jurisdiction := .canton "Unsko-sanski"', text)
+        self.assertIn('"čl. 9 of 100/25"', text)
+
     def test_refuses_on_problems(self):
         v = good_validity()
         v["applies_from"]["words"] = "words not in the article"

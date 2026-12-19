@@ -1,0 +1,152 @@
+{
+  "issue": "MH-598",
+  "kind": "sweep",
+  "title": "USK Zakon o prostornom uređenju i građenju: the 2011 law and the amending laws 13/11 to 1/25 dated, the periods counted from the act's entry into force checked (impossible_duty, temporal_scope; MH-155's deferrals)",
+  "date": "2026-12-18",
+  "acts": [
+    {
+      "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+      "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "the whole act, čl. 1–196 (scope čl. 1–3, definitions čl. 4 and transitional and final provisions čl. 182–196 read first), every MH-154 lead (issue comment on MH-155) weighed",
+          "USK čl. 96 against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 30 st. 1–3",
+          "USK čl. 28–34, 37, 46, 50, 51, 64, 71, 108 against FBiH čl. 1–30, 34, 38–46a, 116a (planning documents, their periods, opinions and consents, ban on building, public debate, competences of the Federal Ministry)",
+          "USK čl. 162 against FBiH Zakon o inspekcijama čl. 136–139 and FBiH Zakon o upravnom postupku čl. 222"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "čl. 64 st. 3 tač. a, c and st. 4 (who receives the request for a location information; schedule usk-zpug-64, 16 feature assignments)",
+          "čl. 140 st. 1–2 and čl. 161 st. 1 tač. a (a building used without a use permit; schedule usk-zpug-161, 4 assignments)"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      },
+      {
+        "state": "deferred",
+        "provisions": [
+          "čl. 71 st. 3–4 (urban planning consent) and čl. 108 st. 1–2 (building permit): the cases named only by reference ('definisane članom 64. stav (3)')",
+          "čl. 152 st. 1–2 (competences of the cantonal and municipal inspectors)",
+          "čl. 125 st. 3–4 (temporary connection: 'stambeni i vikend objekti' / 'individualno-stambenog ili vikend objekta')"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "areas, heights and volumes: čl. 4 tač. gg–hh (400 m²), čl. 93 st. 2 (300, 400, 600 m²), čl. 94 st. 2 (800, 400 m²), čl. 107 st. 1 tač. a–d, h, j, m and st. 9 tač. c, d, f (8/26: 200, 100, 400, 25, 50, 20, 12 m²; 3, 4, 1,0 m; 10,0 m³; 1,5 and 3 m²)",
+          "fine ranges 'od … do … KM' of čl. 164–181"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      },
+      {
+        "state": "deferred",
+        "provisions": [
+          "the act (MH-155's search)"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "every cross-reference of the act, and the references to the deleted čl. 71a st. 2 and čl. 112 ('Briše se.'): čl. 71a st. 3, 5, 6; čl. 144 st. 4",
+          "every condition joined by 'i' / 'ili' or by a relative clause, read for conditions that cannot hold together"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "found",
+        "provisions": [
+          "periods counted 'od dana stupanja na snagu ovog Zakona': čl. 25 st. 8, 64 st. 6, 82 st. 3, 126 st. 4–5, 128, 182–185, 189, 190, 192, and any provision an amending law inserted"
+        ],
+        "findings": [
+          "BIH-0569"
+        ],
+        "evidence": [
+          "documentation/leads/mh-598-usk-spatial-history.md",
+          "corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju/amending_acts.jsonl"
+        ],
+        "note": "Read the 2011 law (10/11, in force 5. 7. 2011) and every amending law (13/11, 19/11, 8/13, 3/16, 15/20, 10/22, 23/23, 7/24, 13/24, 1/25; 8/13 is named only by the consolidated text 12/13, not by 8/25 čl. 195) in their gazette issues, recorded which paragraphs each wrote (the leads table), and decided each period counted 'od dana stupanja na snagu ovog Zakona' on the literal reading (the act's entry into force, 5. 7. 2011). Found: čl. 126 st. 4, 3/16's text (in force 18. 2. 2016), six months to 5. 1. 2012 (BIH-0569). Dropped with reasons: čl. 64 st. 6, 82 st. 3, 128, 182, 183, 185, 189 are 2011 text whose periods ran while it was in force; čl. 184 got 13/11's words with 5 months and 3 days of its period left; čl. 190 counts from the regulation, not the act; čl. 25 st. 8 (8/13, 3/16), 126 st. 5 (1/25), 130 st. 3 (8/13) and 192 set no duty with a time limit. No other provision the amending laws wrote has a period counted from the act's entry into force."
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "čl. 4 tač. a–xx, čl. 9 st. 3, 5, čl. 38, 41, 52 st. 2, 55, 57 st. 1, 63, 70, 85 st. 2, 91, 95"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "gap": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "domain čl. 1 tač. a–b (planning documents; design, building, use and maintenance; the procedures for the location information, urban planning consent, building permit and use permit; inspection)",
+          "čl. 108 st. 1 and čl. 144 st. 1 (removal of a building no permit was issued for)",
+          "čl. 125 st. 3–4",
+          "čl. 129–140 (use permit)"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "the dates of the 2011 law (10/11) and of each amending law 3/16 to 1/25, and the provisions each inserted"
+        ],
+        "evidence": [
+          "documentation/leads/mh-598-usk-spatial-history.md",
+          "corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju/meta.json",
+          "BihLaw/Validity/Generated/CantonUnskoSanskiZakonOProstornomUredjenjuIGradjenju.lean"
+        ],
+        "command": [
+          "python3 scripts/corpus/usk_spatial_history.py",
+          "python3 scripts/corpus/validity.py",
+          "python3 scripts/corpus/validity_lean.py"
+        ],
+        "note": "Dates read in each law's issue (masthead and final article) and recorded as meta.json validity (enacted_by 10/11: published 27. 6. 2011, in force 5. 7. 2011; one group per amending law whose wording a paragraph still has: 13/11, 8/13, 3/16, 10/22, 7/24, 13/24, 1/25, 8/26; 19/11, 15/20 and 23/23 have no paragraph left in their wording), with the generated validity module. Read for norms that may not govern at the same time: every provision of the text in corpus/ governs together from 22. 4. 2026 (8/26), so the MH-155 candidates BIH-0545 to BIH-0550 share that window and none is rejected by not_genuine_of_endsBefore; 8/26 čl. 4 keeps the earlier rules only for procedures begun before. The periods with no last day for legalisation requests between the lapsed days of čl. 126 st. 5 and their extensions (2020, 2022, 2024, 2025) and the 'ovog Zakona' readings of čl. 25 st. 8 and 130 st. 3 set no two norms against each other. The impossible duty that the dating shows is recorded under impossible_duty (BIH-0569)."
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "deferred",
+        "provisions": [
+          "the act (MH-155's search)"
+        ],
+        "issue": "MH-155",
+        "note": "Not searched in this issue, which takes only the two techniques MH-155 deferred to it (impossible_duty for the periods counted from the act's entry into force, temporal_scope); MH-155 searched this technique for the act (documentation/screening/mh-155.json). docs/method.md: an entry covers the provisions it names and no more."
+      }
+    ]
+  }
+}
