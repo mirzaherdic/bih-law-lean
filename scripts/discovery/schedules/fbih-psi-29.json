@@ -1,0 +1,159 @@
+{
+  "act_dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+  "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+  "version": "41/18 with 77/19, 1/22 and 76/22 applied (čl. 29 st. 3 as replaced by 76/22); not an official consolidated text",
+  "id": "fbih-psi-29",
+  "module": "FbihPsi29",
+  "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: which parts of the professional examination a candidate sits, by the examinations already passed and the degree acquired since",
+  "situation": {
+    "name": "Candidate",
+    "doc": "A candidate who applies to the Federal Ministry of Physical Planning to sit the professional examination (čl. 6), by four yes/no facts: whether, after passing the professional examination, the candidate acquired a higher degree (čl. 29 st. 1); whether the candidate passed the professional examination in a field (čl. 29 st. 2); whether the application is for another field or another department of the same field (čl. 29 st. 2); and whether the candidate passed the stručni upravni ispit, the ispit općeg znanja or a professional examination before other bodies in BiH (čl. 29 st. 3). The features are independent here; which combinations occur is read by hand (readings)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "visaSprema",
+      "kind": "bool",
+      "name": "kandidat je poslije položenog stručnog ispita stekao viši stepen stručne spreme (čl. 29 st. 1)",
+      "evidence": {
+        "article": "čl. 29 st. 1",
+        "quote": "Kandidat koji je poslije položenog stručnog ispita stekao viši stepen stručne spreme"
+      }
+    },
+    {
+      "field": "polozioOblast",
+      "kind": "bool",
+      "name": "kandidat je položio stručni ispit iz određene oblasti (čl. 29 st. 2)",
+      "evidence": {
+        "article": "čl. 29 st. 2",
+        "quote": "Kandidat koji je položio stručni ispit iz određene oblasti"
+      }
+    },
+    {
+      "field": "drugaOblast",
+      "kind": "bool",
+      "name": "zahtjev je za polaganje stručnog ispita iz druge oblasti ili drugog odsjeka iste oblasti (čl. 29 st. 2)",
+      "evidence": {
+        "article": "čl. 29 st. 2",
+        "quote": "koji podnese zahtjev za polaganje stručnog ispita iz druge oblasti ili drugog odsjeka iste oblasti"
+      }
+    },
+    {
+      "field": "drugiOrgani",
+      "kind": "bool",
+      "name": "kandidat je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini (čl. 29 st. 3)",
+      "evidence": {
+        "article": "čl. 29 st. 3",
+        "quote": "Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "ExamScope",
+    "doc": "which parts of the professional examination the candidate sits on this application",
+    "values": [
+      {
+        "ctor": "cijeli",
+        "label": "pismenog i usmenog dijela"
+      },
+      {
+        "ctor": "samoPosebni",
+        "label": "samo posebni dio"
+      },
+      {
+        "ctor": "dioOpceg",
+        "label": "opći dio ispita samo u dijelu"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 4 st. 1 gives every candidate the whole examination (a written and an oral part, the oral part special and general, čl. 5 st. 1), so every assignment has an outcome and a gap search would find none",
+  "rules": [
+    {
+      "cite": "čl. 4 st. 1",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja#cl-4-1",
+      "given": [],
+      "when": [],
+      "out": "cijeli",
+      "evidence": "Ispit se sastoji od pismenog i usmenog dijela."
+    },
+    {
+      "cite": "čl. 29 st. 1",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja#cl-29-1",
+      "given": [
+        [
+          "visaSprema",
+          true,
+          "poslije položenog stručnog ispita stekao viši stepen stručne spreme"
+        ]
+      ],
+      "when": [],
+      "out": "samoPosebni",
+      "evidence": "Kandidat koji je poslije položenog stručnog ispita stekao viši stepen stručne spreme da bi mogao obavljati poslove uslovljene tim stepenom stručne spreme, polaže samo posebni dio ispita."
+    },
+    {
+      "cite": "čl. 29 st. 2",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja#cl-29-2",
+      "given": [
+        [
+          "polozioOblast",
+          true,
+          "položio stručni ispit iz određene oblasti"
+        ],
+        [
+          "drugaOblast",
+          true,
+          "iz druge oblasti ili drugog odsjeka iste oblasti"
+        ]
+      ],
+      "when": [],
+      "out": "samoPosebni",
+      "evidence": "Kandidat koji je položio stručni ispit iz određene oblasti i koji podnese zahtjev za polaganje stručnog ispita iz druge oblasti ili drugog odsjeka iste oblasti, polaže samo posebni dio stručnog ispita."
+    },
+    {
+      "cite": "čl. 29 st. 3",
+      "norm": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja#cl-29-3",
+      "given": [
+        [
+          "drugiOrgani",
+          true,
+          "stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini"
+        ]
+      ],
+      "when": [],
+      "out": "dioOpceg",
+      "evidence": "Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini i koji podnese zahtjev ovom federalnom ministarstvu za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti polaže opći dio ispita samo u dijelu koji se odnosi na odredbe zakona iz nadležnosti ministarstva koji se odnose na oblast prostornog uređenja i građenja."
+    }
+  ],
+  "readings": [
+    "The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other.",
+    "'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding.",
+    "čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike.",
+    "visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test."
+  ],
+  "outside": [
+    {
+      "article": "čl. 27 st. 1",
+      "quote": "Od polaganja stručnog ispita oslobađaju se doktori nauka i magistri nauka u oblasti planiranja prostora i građenja",
+      "status": "unsupported",
+      "why": "an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)"
+    },
+    {
+      "article": "čl. 2",
+      "quote": "sa najmanje jednom godinom radnog iskustva na poslovima i zadacima iz struke",
+      "status": "unsupported",
+      "why": "who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand"
+    },
+    {
+      "article": "čl. 21",
+      "quote": "ima pravo polagati popravni ispit iz općeg dijela ispita u narednom ispitnom roku",
+      "status": "unsupported",
+      "why": "the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
