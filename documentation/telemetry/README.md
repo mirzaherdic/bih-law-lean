@@ -161,7 +161,7 @@ README, its domain's conventions file (2,287 to 26,983) and the notes on its act
 most for a USK education act), against 131,014 that could not be read whole.
 
 Choices: notes are per legal order (`corpus/notes/<jurisdiction>.md`), not per act directory, because several notes
-cover more than one act (the seven Posavski health bylaws, the two RS banking decisions with unknown dates) and would
+cover more than one act (the six Posavski health bylaws, the two RS banking decisions with unknown dates) and would
 otherwise be split or copied; one file per legal order stays small enough to read whole. The conventions for kinds of
 act were rules (group (a) of the issue), but together 75k characters, so keeping them in the README would have left it
 unreadable in one go; one file per domain is read only by that domain's extraction. Two general rules that name an act
