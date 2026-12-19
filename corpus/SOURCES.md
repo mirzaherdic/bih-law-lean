@@ -196,3 +196,4 @@ file and a row here.
 | Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
 | FBiH Zakon o doprinosima (MH-665) | `fbih` |
 | Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
+| Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
