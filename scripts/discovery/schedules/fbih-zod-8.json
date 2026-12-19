@@ -1,0 +1,348 @@
+{
+  "act_dir": "fbih/zakon-o-doprinosima",
+  "act": "Zakon o doprinosima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 35/98, 54/00, 16/01, 37/01, 1/02, 17/06, 14/08, 91/15, 104/16, 34/18, 99/19, 4/21, 6/23, 33/25",
+  "version": "the corpus text (the Tax Administration's unofficial consolidation corrected to the official texts of 35/98 … 33/25, MH-665; not an official consolidated text)",
+  "id": "fbih-zod-8",
+  "module": "FbihZod8",
+  "title": "FBiH Zakon o doprinosima čl. 8 st. 2 tač. a–g: the coefficient of the entrepreneur's contribution base, by the kind of self-employed activity, how its income is determined for income tax, and whether it is a low-accumulation traditional craft or taxi service",
+  "situation": {
+    "name": "Entrepreneur",
+    "doc": "An entrepreneur (poduzetnik) whose contribution base is set by čl. 8 st. 2, by the kind of activity it carries on (free profession, craft, agriculture and forestry, sole trader), how it determines the income from that activity for income tax (business books, a lump sum, no income tax) and whether the activity is a low-accumulation traditional craft or taxi service of tač. d."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "activity",
+      "kind": "enum",
+      "type": "Activity",
+      "name": "vrsta samostalne djelatnosti poduzetnika",
+      "evidence": {
+        "article": "čl. 8 st. 2",
+        "quote": "Osnovica za obračun doprinosa poduzetnika je:"
+      },
+      "values": [
+        {
+          "ctor": "slobodno",
+          "label": "samostalne djelatnosti slobodnog zanimanja",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. a",
+            "quote": "samostalne djelatnosti slobodnog zanimanja"
+          }
+        },
+        {
+          "ctor": "obrt",
+          "label": "samostalne djelatnosti obrta",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. b",
+            "quote": "samostalne djelatnosti obrta"
+          }
+        },
+        {
+          "ctor": "poljo",
+          "label": "djelatnosti poljoprivrede i šumarstva",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. e",
+            "quote": "djelatnosti poljoprivrede i šumarstva"
+          }
+        },
+        {
+          "ctor": "trgovac",
+          "label": "djelatnosti trgovca pojedinca",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. g",
+            "quote": "djelatnosti trgovca pojedinca"
+          }
+        }
+      ]
+    },
+    {
+      "field": "method",
+      "kind": "enum",
+      "type": "Method",
+      "name": "način utvrđivanja dohotka za porez na dohodak",
+      "evidence": {
+        "article": "čl. 8 st. 2 tač. b",
+        "quote": "dohodak utvrđuje na osnovu poslovnih knjiga"
+      },
+      "values": [
+        {
+          "ctor": "knjige",
+          "label": "na osnovu poslovnih knjiga",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. b",
+            "quote": "dohodak utvrđuje na osnovu poslovnih knjiga"
+          }
+        },
+        {
+          "ctor": "pausal",
+          "label": "prema paušalno utvrđenom dohotku",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. c",
+            "quote": "plaća prema paušalno utvrđenom dohotku"
+          }
+        },
+        {
+          "ctor": "bezPoreza",
+          "label": "ne plaća porez na dohodak",
+          "evidence": {
+            "article": "čl. 8 st. 2 tač. e",
+            "quote": "ne plaća porez na dohodak"
+          }
+        }
+      ]
+    },
+    {
+      "field": "trad",
+      "kind": "bool",
+      "name": "nisko akumulacijska djelatnost tradicionalnog esnafskog zanata ili taksi djelatnost",
+      "evidence": {
+        "article": "čl. 8 st. 2 tač. d",
+        "quote": "za nisko akumulacijske djelatnosti tradicionalnih esnafskih zanata utvrđene posebnim propisom i taksi djelatnosti"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Coefficient",
+    "doc": "the coefficient by which the average salary of čl. 6a st. 2 is multiplied to give the entrepreneur's monthly contribution base",
+    "values": [
+      {
+        "ctor": "k110",
+        "label": "koeficijenta 1,1"
+      },
+      {
+        "ctor": "k065",
+        "label": "koeficijenta 0,65"
+      },
+      {
+        "ctor": "k055",
+        "label": "koeficijenta 0,55"
+      },
+      {
+        "ctor": "k025",
+        "label": "koeficijenta 0,25"
+      },
+      {
+        "ctor": "k029",
+        "label": "koeficijenta 0,29"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every entrepreneur: st. 2 gives the contribution base of the entrepreneur ('Osnovica za obračun doprinosa poduzetnika je:'), and čl. 5 st. 3 al. 2–5 make the self-employed, farmers and sole traders payers of the contributions on that base",
+    "evidence": {
+      "article": "čl. 8 st. 2",
+      "quote": "Osnovica za obračun doprinosa poduzetnika je:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 8 st. 2 tač. a",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-ta",
+      "given": [
+        [
+          "activity",
+          "slobodno",
+          "samostalne djelatnosti slobodnog zanimanja"
+        ],
+        [
+          "method",
+          "knjige",
+          "utvrđuje na osnovu poslovnih knjiga"
+        ]
+      ],
+      "when": [],
+      "out": "k110",
+      "evidence": "a) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 1,1 ukoliko poduzetnik na osnovu obavljanja samostalne djelatnosti slobodnog zanimanja, prema propisima o porezu na dohodak, dohodak sa tog osnova utvrđuje na osnovu poslovnih knjiga, u skladu sa propisima o porezu na dohodak;"
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. b",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-tb",
+      "given": [
+        [
+          "activity",
+          "obrt",
+          "samostalne djelatnosti obrta"
+        ],
+        [
+          "method",
+          "knjige",
+          "dohodak utvrđuje na osnovu poslovnih knjiga"
+        ]
+      ],
+      "when": [],
+      "out": "k065",
+      "evidence": "b) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,65 ukoliko poduzetnik na osnovu obavljanja samostalne djelatnosti obrta, u skladu sa propisima o porezu na dohodak, dohodak utvrđuje na osnovu poslovnih knjiga;"
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. c",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-tc",
+      "given": [
+        [
+          "activity",
+          "obrt",
+          "samostalne djelatnosti obrta"
+        ],
+        [
+          "method",
+          "pausal",
+          "plaća prema paušalno utvrđenom dohotku"
+        ]
+      ],
+      "when": [],
+      "out": "k055",
+      "evidence": "c) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,55 ukoliko osiguranik na osnovu obavljanja samostalne djelatnosti obrta ili samostalne djelatnosti slobodnog zanimanja, u skladu sa propisima o porezu na dohodak, dohodak sa tog osnova plaća prema paušalno utvrđenom dohotku;",
+      "or": [
+        {
+          "given": [
+            [
+              "activity",
+              "slobodno",
+              "samostalne djelatnosti slobodnog zanimanja"
+            ],
+            [
+              "method",
+              "pausal",
+              "plaća prema paušalno utvrđenom dohotku"
+            ]
+          ],
+          "when": [],
+          "evidence": "c) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,55 ukoliko osiguranik na osnovu obavljanja samostalne djelatnosti obrta ili samostalne djelatnosti slobodnog zanimanja, u skladu sa propisima o porezu na dohodak, dohodak sa tog osnova plaća prema paušalno utvrđenom dohotku;"
+        }
+      ],
+      "unless": [
+        {
+          "field": "trad",
+          "is": true,
+          "cite": "čl. 8 st. 2 tač. d",
+          "words": "izuzetno, množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,25 za poduzetnike koji samostalno obavljaju privrednu, profesionalnu ili drugu djelatnost kao osnovno zanimanje, za nisko akumulacijske djelatnosti tradicionalnih esnafskih zanata utvrđene posebnim propisom i taksi djelatnosti",
+          "reading": "tač. d opens 'izuzetno' and gives the craftsman who pays income tax on a lump sum (the case of tač. c) the coefficient 0,25 where the craft is a low-accumulation traditional craft or a taxi service: an exception to tač. c written in the next point, so tač. c is read for the other crafts only. The feature 'trad' says nothing of a free profession; a free profession with 'trad' true is not a situation the act describes (readings)."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. d",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-td",
+      "given": [
+        [
+          "activity",
+          "obrt",
+          "samostalne djelatnosti obrta"
+        ],
+        [
+          "method",
+          "pausal",
+          "plaća prema paušalno utvrđenom dohotku"
+        ],
+        [
+          "trad",
+          true,
+          "nisko akumulacijske djelatnosti tradicionalnih esnafskih zanata utvrđene posebnim propisom i taksi djelatnosti"
+        ]
+      ],
+      "when": [],
+      "out": "k025",
+      "evidence": "d) izuzetno, množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,25 za poduzetnike koji samostalno obavljaju privrednu, profesionalnu ili drugu djelatnost kao osnovno zanimanje, za nisko akumulacijske djelatnosti tradicionalnih esnafskih zanata utvrđene posebnim propisom i taksi djelatnosti, ukoliko osiguranik na osnovu obavljanja samostalne djelatnosti obrta, u skladu sa propisima o porezu na dohodak, dohodak sa tog osnova plaća prema paušalno utvrđenom dohotku;"
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. e",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-te",
+      "given": [
+        [
+          "activity",
+          "poljo",
+          "djelatnosti poljoprivrede i šumarstva"
+        ],
+        [
+          "method",
+          "bezPoreza",
+          "ne plaća porez na dohodak"
+        ]
+      ],
+      "when": [],
+      "out": "k025",
+      "evidence": "e) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,25 ukoliko poduzetnik na osnovu obavljanja djelatnosti poljoprivrede i šumarstva ne plaća porez na dohodak ili ukoliko porez na dohodak plaća prema paušalno utvrđenom dohotku;",
+      "or": [
+        {
+          "given": [
+            [
+              "activity",
+              "poljo",
+              "djelatnosti poljoprivrede i šumarstva"
+            ],
+            [
+              "method",
+              "pausal",
+              "plaća prema paušalno utvrđenom dohotku"
+            ]
+          ],
+          "when": [],
+          "evidence": "e) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,25 ukoliko poduzetnik na osnovu obavljanja djelatnosti poljoprivrede i šumarstva ne plaća porez na dohodak ili ukoliko porez na dohodak plaća prema paušalno utvrđenom dohotku;"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. f",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-tf",
+      "given": [
+        [
+          "activity",
+          "poljo",
+          "djelatnosti poljoprivrede i šumarstva"
+        ],
+        [
+          "method",
+          "knjige",
+          "utvrđuje na osnovu poslovnih knjiga"
+        ]
+      ],
+      "when": [],
+      "out": "k029",
+      "evidence": "f) množenik prosječne plaće iz člana 6.a stav 2. i koeficijenta 0,29 ukoliko poduzetnik na osnovu obavljanja djelatnosti poljoprivrede i šumarstva porez na dohodak, dohodak sa tog osnova utvrđuje na osnovu poslovnih knjiga, u skladu sa propisima o porezu na dohodak."
+    },
+    {
+      "cite": "čl. 8 st. 2 tač. g",
+      "norm": "fbih/zakon-o-doprinosima#cl-8-2-tg",
+      "given": [
+        [
+          "activity",
+          "trgovac",
+          "djelatnosti trgovca pojedinca"
+        ],
+        [
+          "method",
+          "knjige",
+          "utvrđuje na osnovu poslovnih knjiga"
+        ]
+      ],
+      "when": [],
+      "out": "k029",
+      "evidence": "g) množenik prosječne plaće iz člana 6a. stav 2. i koeficijenta 0,29, ukoliko poduzetnik na osnovu obavljanja djelatnosti trgovca pojedinca koji je upisan u odgovarajući registar i dohodak sa tog osnova utvrđuje na osnovu poslovnih knjiga, u skladu sa propisima o porezu na dohodak."
+    }
+  ],
+  "readings": [
+    "The seven points give one value, the coefficient of one entrepreneur's base; two different coefficients for one entrepreneur clash (Outcomes.exact). Tač. d and e both give 0,25, tač. f and g both 0,29: the same value, no clash.",
+    "The kind of activity and the way income is determined are read from each point's words: tač. a 'samostalne djelatnosti slobodnog zanimanja … na osnovu poslovnih knjiga'; tač. b 'samostalne djelatnosti obrta … na osnovu poslovnih knjiga'; tač. c 'samostalne djelatnosti obrta ili samostalne djelatnosti slobodnog zanimanja … prema paušalno utvrđenom dohotku' (two alternatives, `or`); tač. d a craft on a lump sum that is a low-accumulation traditional craft or a taxi service; tač. e agriculture and forestry with no income tax ('ne plaća porez na dohodak') or on a lump sum ('ili … paušalno', `or`); tač. f agriculture and forestry on books; tač. g a sole trader registered and on books.",
+    "Tač. d names 'nisko akumulacijske djelatnosti tradicionalnih esnafskih zanata … i taksi djelatnosti' and requires 'samostalne djelatnosti obrta': it is read as a craft (activity obrt) with the feature 'trad'. The feature is independent of the activity in the grid; combinations the act does not describe (a free profession, a farm or a sole trader with 'trad' true) are read by hand in the record mh-675.",
+    "The enum of methods is the three the points name. Which combinations the income tax rules admit (a craft or a free profession always pays income tax, Zakon o porezu na dohodak čl. 12 and 31; a farmer only when a VAT payer, čl. 12 st. 5; a lump sum for sole traders retailing outside a shop, Pravilnik o primjeni čl. 52 st. 1 tač. d) is read by hand, not encoded: the grid lists every combination, and each gap is reread in the record."
+  ],
+  "outside": [
+    {
+      "article": "čl. 8 st. 1",
+      "quote": "Osnovicu doprinosa iz člana 4. stav 2. tačka 2. ovog zakona čini plaća i druga lična primanja radnika",
+      "status": "unsupported",
+      "why": "the base of the employer's contributions for employees: another situation (employees, not the entrepreneur's own base)"
+    },
+    {
+      "article": "čl. 8 st. 3",
+      "quote": "Osnovica doprinosa za obveznike iz člana 5. stav 3. alineja 6. su primanja",
+      "status": "unsupported",
+      "why": "the base of payers of other self-employment receipts: the receipts themselves (a computed value), another situation"
+    }
+  ],
+  "known": []
+}

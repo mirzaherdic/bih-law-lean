@@ -469,6 +469,292 @@
       "known": []
     },
     {
+      "id": "fbih-zod-8",
+      "title": "FBiH Zakon o doprinosima čl. 8 st. 2 tač. a–g: the coefficient of the entrepreneur's contribution base, by the kind of self-employed activity, how its income is determined for income tax, and whether it is a low-accumulation traditional craft or taxi service",
+      "module": "BihLaw.Discovery.FbihZod8",
+      "rules": 7,
+      "features": [
+        {
+          "field": "activity",
+          "kind": "enum",
+          "values": [
+            "slobodno",
+            "obrt",
+            "poljo",
+            "trgovac"
+          ],
+          "article": "čl. 8 st. 2"
+        },
+        {
+          "field": "method",
+          "kind": "enum",
+          "values": [
+            "knjige",
+            "pausal",
+            "bezPoreza"
+          ],
+          "article": "čl. 8 st. 2 tač. b"
+        },
+        {
+          "field": "trad",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 2 tač. d"
+        }
+      ],
+      "assignments": 24,
+      "exceptions": [
+        {
+          "rule": "čl. 8 st. 2 tač. c",
+          "exception": "čl. 8 st. 2 tač. d",
+          "when": {
+            "trad": true
+          },
+          "reading": "tač. d opens 'izuzetno' and gives the craftsman who pays income tax on a lump sum (the case of tač. c) the coefficient 0,25 where the craft is a low-accumulation traditional craft or a taxi service: an exception to tač. c written in the next point, so tač. c is read for the other crafts only. The feature 'trad' says nothing of a free profession; a free profession with 'trad' true is not a situation the act describes (readings)."
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 8 st. 1",
+          "status": "unsupported",
+          "why": "the base of the employer's contributions for employees: another situation (employees, not the entrepreneur's own base)"
+        },
+        {
+          "article": "čl. 8 st. 3",
+          "status": "unsupported",
+          "why": "the base of payers of other self-employment receipts: the receipts themselves (a computed value), another situation"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 3,
+              "features": {
+                "activity": "slobodno",
+                "method": "pausal",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 4,
+              "features": {
+                "activity": "slobodno",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 5,
+              "features": {
+                "activity": "slobodno",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 10,
+              "features": {
+                "activity": "obrt",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 11,
+              "features": {
+                "activity": "obrt",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 20,
+              "features": {
+                "activity": "trgovac",
+                "method": "pausal",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 21,
+              "features": {
+                "activity": "trgovac",
+                "method": "pausal",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 22,
+              "features": {
+                "activity": "trgovac",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 23,
+              "features": {
+                "activity": "trgovac",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 4,
+              "features": {
+                "activity": "slobodno",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 5,
+              "features": {
+                "activity": "slobodno",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 10,
+              "features": {
+                "activity": "obrt",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 11,
+              "features": {
+                "activity": "obrt",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 20,
+              "features": {
+                "activity": "trgovac",
+                "method": "pausal",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 21,
+              "features": {
+                "activity": "trgovac",
+                "method": "pausal",
+                "trad": true
+              },
+              "point": []
+            },
+            {
+              "assignment": 22,
+              "features": {
+                "activity": "trgovac",
+                "method": "bezPoreza",
+                "trad": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 23,
+              "features": {
+                "activity": "trgovac",
+                "method": "bezPoreza",
+                "trad": true
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 2 tač. c",
+                "čl. 8 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "activity": "obrt",
+                  "method": "pausal",
+                  "trad": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 2 tač. d",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "activity": "slobodno",
+                  "method": "pausal",
+                  "trad": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 8 st. 2 tač. c",
+            "čl. 8 st. 2 tač. d"
+          ],
+          "witness": {
+            "assignment": 9,
+            "features": {
+              "activity": "obrt",
+              "method": "pausal",
+              "trad": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-zor-38",
       "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
       "module": "BihLaw.Discovery.FbihZor38",
