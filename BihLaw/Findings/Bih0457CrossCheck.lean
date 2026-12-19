@@ -93,17 +93,24 @@ def pravilnik (article : String) : Source :=
     act := "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
     gazette := "Službene novine Federacije BiH 5/20, 1/26", article }
 
+/-- 'izuzetno' in čl. 37: when a trained SSS nurse may provide the patronage protection. Added after the comparison
+with the first module (MH-616): the blind version allowed the SSS limb without it; the witness never used that limb. -/
+def izuzetno : OpenTerm Situation :=
+  { term := "izuzetno", source := pravilnik "čl. 37",
+    decidedBy := "the dom zdravlja staffing the service, subject to the minister of health deciding whether it meets the staffing conditions",
+    why := "the article names no case in which the exception applies" }
+
 /-- čl. 37: "Polivalentnu patronažnu zaštitu pruža medicinska sestra-tehničar sa završenim prvim ciklusom visokog
 obrazovanja ili viša medicinska sestra-tehničar ili, izuzetno, medicinska sestra-tehničar SSS sa dodatnom edukacijom
 za polivalentne patronažne sestre …".
 
 Conditions encoded: a dom zdravlja providing the patronage activity. Permission (reading 2): it is provided by a
-nurse of one of the three qualifications. No exception; no clause on priority. -/
+first-cycle or viša nurse, or, where 'izuzetno' is met, a trained SSS nurse. No exception; no clause on priority. -/
 def art37 : Norm Situation Conduct :=
   { source := pravilnik "čl. 37",
     scope := fun s => s.domZdravlja = true ∧ s.patronage = true,
-    deontic := .permission fun _ c =>
-      c.nurse = .firstCycle ∨ c.nurse = .visa ∨ c.nurse = .sssTrained }
+    deontic := .permission fun s c =>
+      c.nurse = .firstCycle ∨ c.nurse = .visa ∨ (c.nurse = .sssTrained ∧ izuzetno.Holds s) }
 
 /-- čl. 66 st. 1 (1/26): "Patronažnu djelatnost, odnosno zdravstvenu njegu u zajednici, … pruža radni tim u
 sljedećem sastavu: a) jedna medicinska sestra/tehničar za završenim prvim ciklusom VSS sa dodatnom edukacijom iz
