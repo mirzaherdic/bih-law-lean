@@ -93,4 +93,4 @@ Pravilnik o radu školskih odbora iz člana 143. stav (8) ovog propisa'). **No s
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| canton-unsko-sanski | Pravilnik o radu školskih odbora (minister; Zakon o osnovnom odgoju i obrazovanju čl. 136 st. 8, Zakon o srednjem obrazovanju čl. 143 st. 8) | none found to 28/26 | — | **Not found** (MH-676): recorded in `corpus/SOURCES.md` ('Gaps') and in BIH-0275's `explanation` |
+| canton-unsko-sanski | Pravilnik o radu školskih odbora (minister; Zakon o osnovnom odgoju i obrazovanju čl. 136 st. 8, Zakon o srednjem obrazovanju čl. 143 st. 8) | none found to 28/26 | — | **Not found** (MH-676): a gap, recorded here and in BIH-0275's `explanation`; look again in later issues before relying on its absence |
