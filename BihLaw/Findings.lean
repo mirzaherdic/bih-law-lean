@@ -648,6 +648,10 @@ import BihLaw.Findings.Bih0268
 import BihLaw.Findings.Bih0265
 import BihLaw.Findings.Bih0392
 import BihLaw.Findings.Bih0569
+import BihLaw.Findings.Bih0545
+import BihLaw.Findings.Bih0546
+import BihLaw.Findings.Bih0547
+import BihLaw.Findings.Bih0273
 import BihLaw.Findings.Bih0270
 import BihLaw.Findings.Bih0271
 import BihLaw.Findings.Bih0272
