@@ -366,3 +366,17 @@ yearly registers 2019–2026 list no citizenship law).
 | fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine | 34/16 (4. 5. 2016) | Government register, `/bosanski/zakoni/2016/zakoni/10.html` (Bosnian; Croatian `10h.html` not used) | **Ingested** (MH-517), `scripts/corpus/fbih_citizenship.py`; no amending act in the act lists |
 | fbih | Zakon o državljanstvu Federacije Bosne i Hercegovine (earlier law) | 43/01, 22/09, 61/09, 65/11 | Government register (`2001/zakoni/23%20bos.htm`, `2009/zakoni/11bos.htm`; 61/09 and 65/11 are not linked under that title) | Not ingested: repealed by 34/16 čl. 50 |
 | fbih | Pravilnik o postupku, dokaznim sredstvima i načinu upisa državljanstva Federacije Bosne i Hercegovine u matičnu knjigu rođenih i matičnu knjigu državljana | 85/16, 38/22, 26/25 (Federal Ministry of Internal Affairs, 34/16 čl. 48) | act lists only | Not ingested: not needed for BIH-0400; text not looked for |
+
+## Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664)
+
+Two leads of the Lexifina comparison (MH-659, `documentation/lexifina/mh-659.md`), read on official texts on 2026-12-19.
+Nothing is ingested and no text changes; the results are in the acts' `meta.json` notes and, for the tax law, in
+`corpus/notes/fbih.md`.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | High Representative's Decision No. 134/03 amending the FBiH Constitution (2. 4. 2003): Amendment LXXXVIII, čl. IV.B.3.7 (a)(ii) | 18/03 (9. 5. 2003; act 3 of the issue's list on sluzbenilist.ba) | ohr.int, Legal Department, `/ohr-dept/legal/laws-of-bih/pdf/001%20-%20Constitutions/FBH/HR%20DECISION%20AMENDING%20THE%20CONSTITUTION%20OF%20THE%20FBH%20134-03.pdf` (English original; linked from `/laws-of-bih/constitutions-2/`) | Read: not applied, because Amendment XC deleted the item it wrote; not ingested as its own act (it no longer governs) |
+| fbih | Amendments LXXXIX–XCIV (Parliament of the Federation, in force 3. 12. 2003): XC deletes čl. IV.B.3.7.a) (II) "amended by Amendments XIII, LVI, LXXII, and LXXXVIII" | 63/03 | ohr.int, `…/FBH/FBH%20AMENDMENTS%20LXXXIX-XCIV%20TO%20THE%20CONSTITUTION%20OF%20THE%20FBH%2063-03.pdf` (English) | Already in the text (House of Representatives' consolidation) |
+| fbih | HR Decisions No. 149/02 (Amendments XXVII–LIV) and 161/02 (LVI–LXIII) | 16/02, 22/02 | ohr.int, `…/FBH/HR%20DECISION%20AMENDING%20THE%20CONSTITUTION%20OF%20THE%20FBH%20149-02.pdf`, `…161-02.pdf` | Read for the missing numeral LV: 149/02 ends with LIV, 161/02 begins with LVI; act lists 2002–2003 (`gazette_toc.py --gazette fbih --from 2002 --to 2003 --match USTAV`, 68 and 67 issues) show no other amending act |
+| fbih | Amendments CVI–CVIII (71/05) and HR Decision No. 387/05 (72/05) | 71/05, 72/05 | ohr.int, `…/FBH/FBH%20Amendments%20CVI-CVIII%20to%20the%20FBH%20Constitution%2071-05.pdf`, `…387-05.pdf` | Read to trace čl. IV.B.7 a): CVII strikes "officers of the military" from item (I); nothing re-enacts item (II) |
+| fbih | Zakon o porezu na dohodak, čl. 27 in the original and in the amending law | 10/08, 7/13 | Government register, `/bosanski/zakoni/2008/zakoni/4bos.htm`, `/bosanski/zakoni/2013/zakoni/2.html` (Bosnian); pufbih.ba, `788f3-10_08-bs.pdf` (Croatian text), `528e6-zakon_7_13-hr_.pdf` | Read: 7/13 čl. 9 renumbers čl. 27 st. 5–9 without changing references; text kept as printed (`corpus/notes/fbih.md`) |

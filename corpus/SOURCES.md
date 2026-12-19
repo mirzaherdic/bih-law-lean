@@ -192,3 +192,5 @@ file and a row here.
 | Županija Posavska: education laws (MH-157) | `canton-posavski` |
 | Županija Posavska: internal affairs laws (MH-161) | `canton-posavski` |
 | Medical devices rulebooks of the Agency (MH-653) | `state` |
+| Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih` |
+| Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |

@@ -63,6 +63,14 @@ class Parsing(unittest.TestCase):
         self.assertTrue(gazette_toc.pattern("prijema u radni").search(title))
         self.assertTrue(gazette_toc.pattern("NAJNIŽ").search(gazette_toc.fold("UREDBU O NAJNIŽOJ PLAĆI")))
 
+    def test_body_filter(self):
+        match, agency = [gazette_toc.pattern("^ODLUK")], [gazette_toc.pattern("AGENCIJA ZA LIJEKOVE")]
+        self.assertTrue(gazette_toc.selected("AGENCIJA ZA LIJEKOVE I MEDICINSKA SREDSTVA BOSNE I HERCEGOVINE", "ODLUKU",
+                                             match, agency))
+        self.assertFalse(gazette_toc.selected("VIJEĆE MINISTARA BOSNE I HERCEGOVINE", "ODLUKU", match, agency))
+        self.assertTrue(gazette_toc.selected("VIJEĆE MINISTARA BOSNE I HERCEGOVINE", "ODLUKU", match, []))
+        self.assertFalse(gazette_toc.selected("AGENCIJA ZA LIJEKOVE", "PRAVILNIK O GDP", match, agency))
+
 
 RS_YEAR = """{"data":[{"id":877,"title":"Регистар 2016","slug":"-2016-2016","date":"31. decembar 2016."},
 {"id":760,"title":"002","slug":"002-2016","date":"18. januar 2016."},
