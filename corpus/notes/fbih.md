@@ -195,6 +195,14 @@ Acts: `fbih/zakon-o-doprinosima`
   '(brisano)' (99/19). As printed: čl. 10 tač. 4 and čl. 20 st. 3 cite čl. 7 st. 4, gone since 33/25 renumbered čl. 7
   (LINT-00086, LINT-00091); čl. 9 st. 3 'stavom 1.' was written for today's st. 2; čl. 11b and 14c cite 'člana 1. stav 1.
   tač. b) i c)', and čl. 1 lists no points (LINT-00087 to 00090).
+- Norms (MH-674, 127): čl. 10 sets maximum rates ('Najviše stope'), recorded as `rate_percent_max`, one norm per rate
+  (the additional contribution of tač. 3 with `months_effective` / `months_credited`); čl. 10a and 10b set the rates
+  themselves (`rate_percent`). The bases of čl. 6 tač. 10, čl. 8 st. 2 and čl. 20a are the average salary of čl. 6a st. 2
+  times a `coefficient`. Items printed '1.', indents and the rates of čl. 10 are further norms on their paragraph
+  (`#cl-6.2` …, `#cl-10.10` for tač. 4), the action naming the item; čl. 8 st. 2 and čl. 11 st. 1 have `tač.` norms.
+  Floors of the base (čl. 7) are prohibitions on the employer, as čl. 15 tač. 2 fines calculating contrary to čl. 7.
+  The references named above stay in `refs` as printed (`čl. 7 st. 4`, `čl. 9 st. 1`, `čl. 1 st. 1 tač. b`, `čl. 11
+  tač. b`), the action saying '(as printed)'.
 
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
