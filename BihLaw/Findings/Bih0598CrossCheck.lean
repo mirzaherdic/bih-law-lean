@@ -24,10 +24,9 @@ Second formalization, written without reading `BihLaw.Findings.Bih0598` or the f
   roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona."
 * čl. 99: "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH'', a
   njegova primjena počinje po isteku trideset dana od dana stupanja na snagu ovog zakona."
-* čl. 3 tač. (13) names "Federalnog ministarstva finansija - Federalnog ministarstva financija (u daljem
-  tekstu: Ministarstvo)"; čl. 95 st. 1: "Ministarstvo izdaje … podzakonske akte za provedbu ovog ili drugih poreznih
-  zakona." "ministar" in čl. 96 st. 2 is read as the minister heading the Ministarstvo, the Federal Minister of
-  Finance (the act defines no other minister).
+* čl. 4 st. 2: "… na prijedlog federalnog ministra finansija (u daljnjem tekstu: ministar) …": "ministar" in čl. 96
+  st. 2 is the Federal Minister of Finance. (Corrected after the comparison: the blind version read "ministar" from
+  čl. 3 tač. (13), "Ministarstvo", and čl. 95 st. 1; the definition is in čl. 4 st. 2, with the same result.)
 * 40/10 čl. 46: "Član 96. mijenja se i glasi:" st. 1 and 2 in the words above; its čl. 48: "Ovaj zakon stupa na
   snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH“." Its čl. 47 asks for a consolidated
   text of the act. Before 40/10, čl. 96 began "Porezna uprava može izdavati" (the amendment file's `expect`): st. 1's
@@ -86,7 +85,7 @@ theorem inForce40_10_eq : inForce40_10 = ⟨2010, 7, 22⟩ := by decide +kernel
 
 /-- The minister on the day the rewritten čl. 96 st. 2 starts to govern. -/
 structure Situation where
-  /-- "ministar": the Federal Minister of Finance, who heads the Ministarstvo (čl. 3 tač. (13)) -/
+  /-- "ministar": "federalnog ministra finansija (u daljnjem tekstu: ministar)" (čl. 4 st. 2) -/
   minister : Bool
   /-- a bylaw on "način i postupak davanja mišljenja iz prethodnog stava" already adopted under the rewritten st. 2
   on that day -/
