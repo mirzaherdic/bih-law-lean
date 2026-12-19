@@ -1,0 +1,437 @@
+[
+ {
+  "lead": "# Corpus",
+  "sha256": "9785937f24ade333ce6e135956d1641dcb7aa7931beab42131b07a7499d6415a",
+  "file": "README.md"
+ },
+ {
+  "lead": "Official texts of BiH legislation, split into articles.",
+  "sha256": "e539bbde6c12958999a9b8a88381f1354367c520027ba7d0fe72e332f34f0797",
+  "file": "README.md"
+ },
+ {
+  "lead": "```",
+  "sha256": "6551a509ee2fca2be7bdcd9529aefdd6a95fa6934ceae0fb6ec5fc3e9f1e2a30",
+  "file": "README.md"
+ },
+ {
+  "lead": "`<jurisdiction>` is `state`, `fbih`, `rs`, `brcko` or `canton-<name>`;…",
+  "sha256": "baa16562be9627e67c90f1f745969385444c28c0b678efa0cd5dc370a08e3975",
+  "file": "README.md"
+ },
+ {
+  "lead": "Text stays in its original language and script (Latin or Cyrillic) exa…",
+  "sha256": "01f37a063ce0024161d45ca64c97944e1ee2ebc4cba4caff02bce2071d77842d",
+  "file": "README.md"
+ },
+ {
+  "lead": "A scan with no text layer is transcribed by hand from renderings (`scr…",
+  "sha256": "d1822dd0bee9f19231253be5595839e29303de0b9f6314d5c1709a92f1449af5",
+  "file": "README.md"
+ },
+ {
+  "lead": "`articles.jsonl` and `meta.json` are written by `scripts/corpus/fetch_…",
+  "sha256": "59e7dc612eeeefa4ad177da1b4d4413b030d770fc681033f2c7d4c8bf6037731",
+  "file": "README.md"
+ },
+ {
+  "lead": "The Izborni zakon BiH numbers its articles per chapter and is cited so…",
+  "sha256": "3327bbda7ed21180fcbd1d98c2a0663ff8c9735b78fa6e8f052274e4c381a0ca",
+  "file": "notes/state.md"
+ },
+ {
+  "lead": "Constitutions add a few entries and id forms (MH-55): the preamble is…",
+  "sha256": "0a299bbe99f51d25e5d05e6a054d87c962d14a7bd7817de84de4fd980d751151",
+  "file": "README.md"
+ },
+ {
+  "lead": "An act with no articles that is divided into numbered chapters, each w…",
+  "sha256": "d361e20b1aed7e9c1c5777a70480697425aa56e7246989f1a15494ab79c1227c",
+  "file": "README.md"
+ },
+ {
+  "lead": "Annexes of a bylaw printed after its signature that are short and norm…",
+  "sha256": "745ca483e2a78088be018508fce635928fb6549536981da1ae3ea8ba5bbbd777",
+  "file": "README.md"
+ },
+ {
+  "lead": "Annexes printed as tables (MH-462). An annex entry whose paragraphs ar…",
+  "sha256": "d12f9c7a4f66bd9b446a2b3b1e6c22a544a684e25958e935fdf3a8b31472547d",
+  "file": "README.md"
+ },
+ {
+  "lead": "International treaties (MH-244) go under the legal order that ratified…",
+  "sha256": "ccf8207484e9162ad2fc112528d0f0a1cc311dde1f8da2251711ee7329b4ef2b",
+  "file": "README.md"
+ },
+ {
+  "lead": "Where no official consolidated text exists, the act is the original ga…",
+  "sha256": "d98ef827086d9fb81a47281ff2024da699de268b115d6b943ea207b0c8c5a01c",
+  "file": "README.md"
+ },
+ {
+  "lead": "`norms.jsonl` lines:",
+  "sha256": "f18636fbf6442de6c29d8a013e8fe5897120bd4e299bdec34f4aa03b52b9e130",
+  "file": "README.md"
+ },
+ {
+  "lead": "```json",
+  "sha256": "089bfda5999caa0003b966cf7d6cd9db3e61799825666ff1602d852a93110f35",
+  "file": "README.md"
+ },
+ {
+  "lead": "Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py…",
+  "sha256": "48bcce8ebeb5ea86fb9b6e14b7dea0d12b350da1bfcce68feab219d1f45d4668",
+  "file": "README.md"
+ },
+ {
+  "lead": "One line per norm, in the act's article order; every article has at le…",
+  "sha256": "f80ddc9d378fb705e3b82bc10c342ef04fc0d35cec70352ced8438de8b6b93ec",
+  "file": "README.md"
+ },
+ {
+  "lead": "`article`: `čl. N`, `čl. N st. P` (paragraph \"(P)\"), `čl. N st. P tač.…",
+  "sha256": "28c800211b744ebc38a0541317141bdb0e7a24a58d474d6ffaba2fb57c8d4dfa",
+  "file": "README.md"
+ },
+ {
+  "lead": "`id`: `<jurisdiction>/<act-slug>#cl-N[-P][-tT]`, built from `article`…",
+  "sha256": "34e48fd59d0488138d02c78073c96c9a5e2eceea77ecfcc9b09068335978657d",
+  "file": "README.md"
+ },
+ {
+  "lead": "`modality`: `obligation` (must / shall, including \"rješenje se donosi\"…",
+  "sha256": "45e7b639f38871a42a719efc53450320be5a2bcfc4ed6834e8a1093277999625",
+  "file": "README.md"
+ },
+ {
+  "lead": "`addressee`, `action`, `conditions`: plain English so that norms of ac…",
+  "sha256": "ddeddd7cbf3950caec4af025c74c51564921e6ff95a9e0bde86f165530e996eb",
+  "file": "README.md"
+ },
+ {
+  "lead": "`values`: numbers that later stages compare: `deadline_days`, `deadlin…",
+  "sha256": "2aa80e97ac46e670c82c56672703f9658eea02edf64c7f9a17a16461eea35c04",
+  "file": "README.md"
+ },
+ {
+  "lead": "`refs`: articles of the same act it cites (`čl. 33 st. 1`), or other a…",
+  "sha256": "9cd4c6a38400a1550c32593bb20002e446663e590f13437023483fe368c2b302",
+  "file": "README.md"
+ },
+ {
+  "lead": "`quote`: the operative words, copied verbatim from the provision named…",
+  "sha256": "7a49c55760bfe5c2a1e101d8921402f9c5ddae8f1240794aec708b8e8eaefc85",
+  "file": "README.md"
+ },
+ {
+  "lead": "Constitutions (MH-63): `article` uses the act's ids (`čl. I st. 7 tač.…",
+  "sha256": "f9a85e181f417a54547a9e507c0352be4bed3a5405397f242c673fcab75cae1d",
+  "file": "README.md"
+ },
+ {
+  "lead": "Labour laws (MH-69): addressees `employer` (poslodavac), `worker` (the…",
+  "sha256": "545c5c5022a5286487cc1a8bb969b4fec67e52d8b7cd438988fe140f8bc43de9",
+  "file": "conventions/labour.md"
+ },
+ {
+  "lead": "Labour bylaws (MH-70) use the labour addressees and add `selection com…",
+  "sha256": "fb82b28d1282edc1d7bf084b96ada1ab4972786a39a47f6d2e6f290c2d52dada",
+  "file": "conventions/labour.md"
+ },
+ {
+  "lead": "Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for t…",
+  "sha256": "3daa3da0194bd0bf69522a577e20857edf50a60cbc7e1195b877185d70cc7976",
+  "file": "conventions/tax.md"
+ },
+ {
+  "lead": "Public procurement and concession laws (MH-112) use these addressees w…",
+  "sha256": "ffb2dece2078abb06cdcefd8320c84802406d36d80883be0310f651c76e69f7c",
+  "file": "conventions/public-procurement.md"
+ },
+ {
+  "lead": "Public procurement bylaws (MH-113) use the procurement addressees and…",
+  "sha256": "5fe0e38cdbcdee9af89ae67365e97cbd181af9750cd8bcd288ceefda18b52668",
+  "file": "conventions/public-procurement.md"
+ },
+ {
+  "lead": "Banking and AML laws (MH-119) use these addressees where they fit: `ba…",
+  "sha256": "23bd467d6edbb32da355aa2d2dcf88bfad9f504b9de6b4f7c654e78854fce182",
+  "file": "conventions/banking.md"
+ },
+ {
+  "lead": "Banking and AML bylaws (MH-120) use the banking and AML addressees of…",
+  "sha256": "78749502619e0b7567b6df75893bf8a807fef7697db2f5de6426ab1de25375b9",
+  "file": "conventions/banking.md"
+ },
+ {
+  "lead": "Health insurance and health care laws (MH-125) use these addressees wh…",
+  "sha256": "dcaec61ce83653ed298caacf5227f039de7371d2bac83227633348a337b0834d",
+  "file": "conventions/health.md"
+ },
+ {
+  "lead": "Health insurance bylaws (MH-126) use the MH-125 addressees and the byl…",
+  "sha256": "ec3e2467a5018ec214cf981a47c33bf7619cd1dcae5ebca8f4409b47a08bd303",
+  "file": "conventions/health.md"
+ },
+ {
+  "lead": "The Posavski health bylaws (MH-522; Croatian text: 'članak', 'stavak',…",
+  "sha256": "0b992b75c9a121c60941fb3e88d0f74d73917a43c249a004ad3f9075b8912e49",
+  "file": "notes/canton-posavski.md"
+ },
+ {
+  "lead": "The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space,…",
+  "sha256": "49c9b3eb715b5c499d0122a1f8bab766c67a0bab84d640e6fa37c1f134965943",
+  "file": "notes/canton-unsko-sanski.md"
+ },
+ {
+  "lead": "The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv…",
+  "sha256": "9739d09b84fd51e92127f295ef5807c82a6451ae34565ab960d5c8f9e45740fc",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "Pension and disability insurance laws (MH-131) use these addressees wh…",
+  "sha256": "9ecc299efc6be5fc5e1078a5f1bf9832cbfbf7b1fb9ff51a4d171a158d2a6b0f",
+  "file": "conventions/pensions.md"
+ },
+ {
+  "lead": "Pension and disability insurance bylaws (MH-132: the four RS bylaws in…",
+  "sha256": "ceece141773d553152cbbdb43e06968bf937e5fbfa8216dae065f351a25ad29e",
+  "file": "conventions/pensions.md"
+ },
+ {
+  "lead": "Education laws (MH-144) use these addressees where they fit: `school`…",
+  "sha256": "27de101915914a99857f0e9d855820c16b00e209e733899c10f85dc8756af138",
+  "file": "conventions/education.md"
+ },
+ {
+  "lead": "Cantonal education laws (MH-148, the Unsko-sanski kanton laws on prima…",
+  "sha256": "d9cb88248fa360437c0a5d460aabf6c3dcb2d18a3d297ab59b8c107622845012",
+  "file": "conventions/education.md"
+ },
+ {
+  "lead": "Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i…",
+  "sha256": "51f6d0cf6ce779faa342bd0959cafbee4f944397a349be208c9fd938407275c5",
+  "file": "conventions/education.md"
+ },
+ {
+  "lead": "The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444…",
+  "sha256": "ba0740c7c79d75f39c97e647dee8a4dcc90e01aac10432aaf02a8f4b55f7643b",
+  "file": "notes/canton-unsko-sanski.md"
+ },
+ {
+  "lead": "The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452…",
+  "sha256": "876e76b50cbcbd261a5187ed49e6587eb39ab08f8a98f04e853f2eadab10ff34",
+  "file": "notes/canton-unsko-sanski.md"
+ },
+ {
+  "lead": "Cantonal education laws of Županija Posavska (MH-157: Zakon o osnovnom…",
+  "sha256": "0b2c8c294107373c4521090c2dd580aeb8665c7cf7b216242fd98d074d2c1553",
+  "file": "conventions/education.md"
+ },
+ {
+  "lead": "Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre…",
+  "sha256": "0d65f58522d5dd690e45e122e03d64caa53c9ed897bc69b442a44e106490f841",
+  "file": "conventions/education.md"
+ },
+ {
+  "lead": "The RS Правилник о условима за избор у научно-наставна, умјетничко-нас…",
+  "sha256": "2c6cddb23726f423aa4d2453c48ac9bfaaf82d448b2177a15d34344ed38fd1c3",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "Property and inheritance laws (MH-137) use these addressees where they…",
+  "sha256": "2c3df6f737a14384eee987791f1460053c82e46975d703206bf79f65108484c9",
+  "file": "conventions/property.md"
+ },
+ {
+  "lead": "The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M…",
+  "sha256": "d2fe2fc12ca2ffe0be5ee25561571844ea756bd669772d4e211c8d63e1df5cce",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č…",
+  "sha256": "5b4bb5ef790edf30776a1b37e818462ba2f2de5574b32273cee9e66d1249427c",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "The RS Zakon o legalizaciji bespravno izgrađenih objekata (MH-503, Cyr…",
+  "sha256": "fb1e67c3f93362ab576e3e8b347dcf7dc9a57068bdae48fb72ed44b2fe8a4f17",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B…",
+  "sha256": "70623d2cbdc0fc1947889abde225b6983c64c681bdcc11477d5c3c76908b7dad",
+  "file": "conventions/property.md"
+ },
+ {
+  "lead": "Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Minis…",
+  "sha256": "12fba67843562bed5bc8ecf1c7addaac6fa85f3e5d7efa835c1386ad4b72bc80",
+  "file": "conventions/asylum.md"
+ },
+ {
+  "lead": "The RS Zakon o sportu Republike Srpske (MH-433, extracted in part for…",
+  "sha256": "515c8ee56b1e7b3ae728e94d6e23326c4df5f86dcde7188178ac519d71152b00",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,…",
+  "sha256": "45143dda03a550e575076345148bf0cfd35ecd730b4d49b9f4362642100c362c",
+  "file": "notes/state.md"
+ },
+ {
+  "lead": "Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim po…",
+  "sha256": "7f487ab0dc6239f6264fac14b2add9d6f98ea2d0ece74755337208e0c2664333",
+  "file": "conventions/internal-affairs.md"
+ },
+ {
+  "lead": "Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnji…",
+  "sha256": "1948ff5228ae33c52dda3c4dcfbefcc56065e6fd7cb71b9fc2658d0a1942bcbe",
+  "file": "conventions/internal-affairs.md"
+ },
+ {
+  "lead": "FBiH internal affairs and appointments laws (MH-499, the Zakon o unutr…",
+  "sha256": "05491dd45d464b9dd7786337535c48feafeafad477116ec026b00061a642dcca",
+  "file": "conventions/internal-affairs.md"
+ },
+ {
+  "lead": "The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these…",
+  "sha256": "5664f5fc79aff788eb7649b55a087e760a35e7b598bc2830ce4e4a20d418fe19",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15,…",
+  "sha256": "ab561736b7eefc41ed448d526f60dacdbf79a44ef4bc7081e263b39d6dbc6535",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou…",
+  "sha256": "8fb0428f182385e91f6ce713674665f5e741a1cb27f9e20a96a8a0b19a949616",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses…",
+  "sha256": "5fcd2a974bbce42c1c7bf1d66bd3caed04c59e629056b8b754abcc87c684f94f",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "Partial extraction: where only some provisions are extracted (the four…",
+  "sha256": "b9d0c47d16b750514eb7e0c29dcd7442ac30457cc5b6a3e826c6727925c67c25",
+  "file": "README.md"
+ },
+ {
+  "lead": "Excerpts (MH-584): where only some chapters of a long act are ingested…",
+  "sha256": "17d1a4453abced14460146533c72bd79dca7c029c3e02f15ca7a15999becbe35",
+  "file": "README.md"
+ },
+ {
+  "lead": "## Coverage by paragraph and list item (MH-345)",
+  "sha256": "70fed03e2d4aa9b5b0abbed719d16dcd04b7cefafd9202b51bf8d21ccb3081ed",
+  "file": "README.md"
+ },
+ {
+  "lead": "One norm per article does not show that the article's other paragraphs…",
+  "sha256": "313ed2695887c30e91a74d35da76c112c8553904c36c35f4b2ad466cf2830b28",
+  "file": "README.md"
+ },
+ {
+  "lead": "Review records go in `coverage.jsonl` next to `norms.jsonl`, one per l…",
+  "sha256": "7ec835e53ab029472dc579da8c847924780f2f87f38f350915c32b58e199c1a5",
+  "file": "README.md"
+ },
+ {
+  "lead": "```json",
+  "sha256": "12cc7b6c080b1cdcc51f86fb784b5144c32e26c0bb32e288c53e9b86427d8ddd",
+  "file": "README.md"
+ },
+ {
+  "lead": "`covered`: the named norms (ids in this act's norms.jsonl, on the same…",
+  "sha256": "625b7f6aa17c37f95e4cde5562892913e2c95c35ef15a4cdd3ef15e059b431a7",
+  "file": "README.md"
+ },
+ {
+  "lead": "`no_norm`: the unit states nothing to extract (a lead-in \"… sadrži:\" w…",
+  "sha256": "0294995fca359b8458f1ce6b1c33ad727d8f96be330b3b6ba9a37f303ffc5df3",
+  "file": "README.md"
+ },
+ {
+  "lead": "`provision` is a key the report prints; after re-ingesting an act, run…",
+  "sha256": "32f6478220c1ddfd19a0a408e6ada168ff561c8dad269586a979f93013c4a802",
+  "file": "README.md"
+ },
+ {
+  "lead": "A session that extracts norms runs the report on its acts and leaves n…",
+  "sha256": "68e032026918545b01f6a1440384027872b31ce7ce585af66374e181d4b41bea",
+  "file": "README.md"
+ },
+ {
+  "lead": "## Validity dates (MH-358)",
+  "sha256": "3b1918fa729c37525896faefbcf1a4c58d79bf1e6f796bbcdbe862b7417d000a",
+  "file": "README.md"
+ },
+ {
+  "lead": "`meta.json` `validity` says when an act governs, in the four dates of…",
+  "sha256": "a41e3aba4bdfddea9b3d940d7758fed92a51b12234b8f52a60cfc99e9f8db7fc",
+  "file": "README.md"
+ },
+ {
+  "lead": "```json",
+  "sha256": "7de4da7eb20c851f4f13b821a853d6cda5faaea6a9676ab7c386a71811fab543",
+  "file": "README.md"
+ },
+ {
+  "lead": "A date is known, `{date, evidence, article, words}`, or unknown, `{\"un…",
+  "sha256": "437a8761bda6b4a3666caccbc5f1069a72e604db2e1a8132e71a17d9304a1b6a",
+  "file": "README.md"
+ },
+ {
+  "lead": "`ends` is `{\"unrepealed\": check}` while no repealing act was found (th…",
+  "sha256": "a427c2e5981ebc601c421409743fd1fe673c3bf1ee49682b81e859b7cbe8e489",
+  "file": "README.md"
+ },
+ {
+  "lead": "`provisions` lists provisions whose dates differ from the act's: the p…",
+  "sha256": "77150ce2a3cb1508506dab8be15e930c6866e304f87cca02fd7184f4bfdd9930",
+  "file": "README.md"
+ },
+ {
+  "lead": "`enacted_by` (MH-598): a consolidated text that keeps no final article…",
+  "sha256": "4e2f0380287db1a15d39b42e8dc7db226245a28adaa50f801bfb6d968cb4adc3",
+  "file": "README.md"
+ },
+ {
+  "lead": "`amending_acts.jsonl`: one line per amending act, `{\"act\": \"70/26\", \"t…",
+  "sha256": "b429df129c739dac21b52dc2eb966387ac7b30d041147879acab6e03622042e1",
+  "file": "README.md"
+ },
+ {
+  "lead": "`python3 scripts/corpus/validity.py` (run by CI; `--list` prints the d…",
+  "sha256": "65b58d433cba6b9bf1d789f969af4c8473e24499d75075070b1274d4d878aff0",
+  "file": "README.md"
+ },
+ {
+  "lead": "`python3 scripts/corpus/validity_lean.py` (MH-368) turns each act's `v…",
+  "sha256": "85bd78d59006db67a96cfa8cb0afcd5c01c1688a3a3642bfc6cc368504e91536",
+  "file": "README.md"
+ },
+ {
+  "lead": "Dates that stay unknown (MH-358):",
+  "sha256": "681d2c8c0a3a69bdc1407ca32cc456e9e476b5fdc4fc24ed4596be6cc3c31d43",
+  "file": "notes/fbih.md"
+ },
+ {
+  "lead": "RS Одлука о израчунавању капитала банака (6/24) `applies_from`: čl. 14…",
+  "sha256": "e5d2fe13a66657cbacdcef554967d10898e95b08be889b173c635381aa15cef0",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "RS Одлука о великим изложеностима (106/25) `applies_from`: čl. 22 st.…",
+  "sha256": "80666ebae614b4c7a63ef2ffa7f647f00881c869be2c27da9a5ef884f75e98ed",
+  "file": "notes/rs.md"
+ },
+ {
+  "lead": "The replaced decisions named in the final articles (e.g. FBiH 44/19, 3…",
+  "sha256": "d2c576b6ee328d14acea2ae3cf8071656d2f816b6602fcd085649ac24d4f7fa4",
+  "file": "notes/fbih.md"
+ }
+]

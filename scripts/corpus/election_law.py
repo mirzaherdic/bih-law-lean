@@ -18,7 +18,7 @@ recipe:
      and the consolidation leaves out, e.g. čl. 4.8);
   5. writes corpus/state/izborni-zakon-bosne-i-hercegovine/{meta.json,articles.jsonl}.
 
-Ids keep the act's own numbers: "čl. 1.5", "čl. 1.2b", "čl. 20.9a"; norms ids are "#cl-1.5-6" (corpus/README.md).
+Ids keep the act's own numbers: "čl. 1.5", "čl. 1.2b", "čl. 20.9a"; norms ids are "#cl-1.5-6" (corpus/notes/state.md).
 """
 import argparse
 import contextlib

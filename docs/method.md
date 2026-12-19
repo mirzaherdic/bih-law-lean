@@ -67,7 +67,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 
 | Module | Holds |
 |---|---|
-| `docs/method/corpus-work.md` | Procedures for ingest and norm extraction (rules for texts: `corpus/README.md`) |
+| `docs/method/corpus-work.md` | Procedures for ingest and norm extraction (rules for texts: `corpus/README.md`; conventions per kind of act: `corpus/conventions/`; notes on single acts: `corpus/notes/`) |
 | `docs/method/conflicts.md` | What counts as a conflict (scopes, non-conflicts, `competence`) |
 | `docs/method/candidates.md` | Applicable analysis in every candidate search; the coverage ledger; bulk runs; the retrospective sweep |
 | `docs/method/search-tools.md` | Finite-case search; joint compliance; threshold-grid search |

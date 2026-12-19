@@ -1,0 +1,65 @@
+# Norm conventions: banking and AML
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
+MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
+`corpus/notes/` (index at the end of `corpus/README.md`).
+
+- Banking and AML laws (MH-119) use these addressees where they fit: `bank` (banka), `bank (with its organ)` where the
+  text names the organ that acts: `supervisory board` (nadzorni odbor), `management board` (uprava), `audit committee`
+  (odbor za reviziju), `internal audit` (interna revizija), `compliance function` (funkcija kontrole usklađenosti),
+  `risk management function`; `member of a bank's organ` (član nadzornog odbora / uprave), `founder` (osnivač),
+  `shareholder`, `qualifying holder` (lice sa kvalifikovanim učešćem / vlasnik kvalifikovanog učešća), `acquirer` (sticalac),
+  `branch of a foreign bank` (filijala strane banke), `foreign bank`, `representative office` (predstavništvo), `banking group`,
+  `parent entity`, `client` (klijent / korisnik bankarskih usluga, the act's own term follows), `depositor` (deponent),
+  `guarantor`, `external auditor` (društvo za reviziju / eksterni revizor), `banking agency` with its name (Agencija za
+  bankarstvo FBiH, Agencija za bankarstvo RS; also `banking agency (FBiH or RS)` where a Brčko or state text names either),
+  `Agency's management board` (Upravni odbor Agencije), `Agency's director` (direktor), `Agency employee`, `temporary
+  administrator` (privremeni upravnik / privremeni upravnik banke), `special administrator`, `liquidator` (likvidacioni
+  upravnik), `bankruptcy administrator` (stečajni upravnik), `Deposit Insurance Agency` (Agencija za osiguranje depozita BiH),
+  `Central Bank of BiH` (Centralna banka BiH), `Governing Board` (Upravno vijeće Centralne banke), `Governor` (guverner),
+  `Council of Ministers`, `Presidency of BiH`, `Parliamentary Assembly of BiH`, `Parliament of the FBiH`, `National Assembly
+  of RS`, `government` (Vlada FBiH / RS / Brčko distrikta), `ministry (…)`, `court`, `ombudsman for banking` (ombudsmen za
+  bankarski sistem); AML: `obliged entity` (obveznik), `obliged entity (bank)` and the like where the text names a category,
+  `AML officer` (ovlašteno lice) and `deputy AML officer`, `FIU` (Finansijsko-obavještajno odjeljenje, FOO, of SIPA),
+  `supervisory body` (nadzorni organ: the banking agencies, securities commissions, insurance agencies, tax authorities and
+  the others the act lists; the body's name follows where the text names one), `customer` (stranka), `beneficial owner`
+  (stvarni vlasnik), `politically exposed person`, `lawyer`, `notary`, `auditor`, `prosecutor`, `competent authority`,
+  `responsible person`, `any person`. Value keys besides deadlines and fines: `capital_km_min` (a minimum capital),
+  `amount_km` / `amount_km_min` / `amount_km_max`, `amount_eur` / `amount_eur_min`, `threshold_km` / `threshold_eur` (e.g. a
+  cash transaction reported or a customer identified from that sum), `percent` / `percent_min` / `percent_max` (capital
+  ratios, holding shares, exposure limits), `ratio_min`, `count` / `count_min` / `count_max` (e.g. board members),
+  `period_years` / `period_years_min` / `period_years_max` (a term of office), `period_months`, `period_days`,
+  `retention_years_min` / `retention_years` (records kept), `deadline_date`, `applies_from` (an ISO date), `age_years_min`,
+  `work_experience_years_min` and `ects_credits_min` (a board member's or ombudsman's qualifications), `count_per_year_min` /
+  `reports_per_year_min`, `notice_days_min` / `notice_months_max` and the like, `extension_months_max`, `fine_multiplier` (a
+  repeated offence). List items labelled with two letters ("aa)", "fff)") or with đ, ž, lj have no `tač.` form: they are
+  further norms on the paragraph (or article), the item named at the start of `action` ("(tač. aa) …").
+  Penal provisions: one norm per listed conduct (modality `prohibition`), with the fine range of the legal person in
+  `fine_min_km` / `fine_max_km`; the responsible person's (or natural person's) range is a further norm on the paragraph
+  that names it. A provision that applies only during a transitional period carries that period as a condition.
+
+- Banking and AML bylaws (MH-120) use the banking and AML addressees of MH-119 and the bylaw conventions of MH-70, MH-76
+  and MH-113. A bank's organ, committee or function follows the word: `bank (risk committee)`, `bank (head of internal
+  audit)`, `bank (general meeting; skupština)`, `bank employee (compliance function)`; likewise `obliged entity (senior
+  management; najviše rukovodstvo)`, `member of a bank's organ (nomination committee)`. They add `Agency's director`,
+  `Agency employee (ovlašteno lice)`, `applicant (podnosilac zahtjeva)`, `founder (applicant)`, `procurator (prokurista)`,
+  `independent valuer` (procjenitelj), `issuer of covered bonds`, and for the NPO Uputstvo `non-profit organisation
+  (neprofitna organizacija)`, `Standing Coordination Body (Stalni koordinacioni organ)`, `registration authority`, `ministry
+  (Ministarstvo pravde BiH)`; scope and entry-into-force articles may name `this Decision` / `this Pravilnik`. A table that
+  maps classes to numbers (risk weights by credit quality step, haircuts, conversion factors, minimum loss rates by days
+  past due, the large-exposure charge factors) is one norm on the paragraph that carries it (or one per row group), the
+  mapping written out in `action` and each number in `values` with the class last; formulas are one norm saying in words
+  what is computed. Value keys besides MH-119's: `risk_weight_percent` (`_min`, `_cqs_1` … `_cqs_6`, and other classes),
+  `conversion_factor_percent_<low|medium_low|medium|high>_risk`, `haircut_percent_…` (`haircut_percent_min_<collateral>` for
+  the credit-risk floors), `ecl_percent` (`_min`, `_max`, `_min_stage_1`, `_min_dpd_<from>_<to>`), `factor_percent_excess_<from>_<to>`,
+  `capital_charge_percent_days_<from>_<to>`, `pfe_factor_percent_…`, `specific_risk_percent_…`, `weight_percent_…` and
+  `assumed_rate_change_percent_…` (market risk bands and zones), `ratio_percent_min`, `multiplier`, `days_past_due_min` /
+  `days_past_due_max`, `count_per_year`, `count_per_month_min`, `count_per_year_max`, `period_days_max`, `period_months_max`,
+  `recovery_period_months`. A provision an amending decision inserts or changes from a later date (RS 70/26 and 103/26 from
+  31. 12. 2026) carries `applies_from` and a condition saying what applies until then; a changed number is the new one, the
+  old one under `<key>_until_2026_12_30`. A reference that names no existing provision is quoted and cited as printed, with a condition
+  "reference as printed: … (no such provision)". Paragraphs printed twice with one number (FBiH Odluka o superviziji čl. 24,
+  Uputstvo čl. 19) are cited on the article, with a condition naming the printed paragraph. Two articles printed with one number (FBiH
+  Odluka o … saglasnosti za izbor … članova nadzornog odbora i uprave banke 90/17: "Član 10." twice, MH-324) are two entries with that
+  id, as the RS Zakon o srednjem obrazovanju does with čl. 173a; norms of the one without numbered paragraphs sit on `čl. N` with a
+  condition naming it.

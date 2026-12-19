@@ -37,8 +37,8 @@ and every rule in the modules applies as written. Read them in full before start
 
 | Type | Read |
 |---|---|
-| Sources / ingest | `corpus-work.md`, `mechanical-errors.md`; `corpus/README.md` (opening, and the parts on your legal order and source: grep it), `corpus/SOURCES.md` for your legal order |
-| Extract norms | `corpus-work.md`; `corpus/README.md` (opening; "Coverage by paragraph and list item") |
+| Sources / ingest | `corpus-work.md`, `mechanical-errors.md`; `corpus/README.md` (whole: the general rules), the notes on your legal order's acts (`corpus/notes/<jurisdiction>.md`), `corpus/SOURCES.md` for your legal order |
+| Extract norms | `corpus-work.md`; `corpus/README.md` (whole: the general rules, "Coverage by paragraph and list item"), the conventions of your acts' kind (`corpus/conventions/<domain>.md`, index at the end of the README), the notes on your acts (`corpus/notes/<jurisdiction>.md`) |
 | Find candidates (any issue that searches for candidates, also a canton or follow-up one, whatever its body says) | `candidates.md`, `conflicts.md`, `findings.md`, `defects.md`; `search-tools.md` and `discovery.md` before writing a schedule; `temporal.md` when acts have several versions or dates |
 | Bulk and retrospective runs (MH-509, MH-525, any issue that takes its acts from `documentation/ledger/outstanding.jsonl`) | `candidates.md` ("Procedure: bulk …"), `conflicts.md`, `documentation/bulk/README.md`, `discovery.md`; `findings.md` and `defects.md` before adding a candidate |
 | Certify (batch N) | `formalizing.md`, `conflicts.md`, `findings.md`, `cross-check.md`; `defects.md` for a defect kind; `temporal.md` or `search-tools.md` when the norms need them |

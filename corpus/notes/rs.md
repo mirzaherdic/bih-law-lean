@@ -1,0 +1,122 @@
+# Notes on single acts: Republika Srpska
+
+Notes on single acts (or a few acts) of this legal order, moved here unchanged from `corpus/README.md` by
+MH-638. The general rules are in `corpus/README.md`; the conventions for kinds of act in `corpus/conventions/`.
+Each section names its acts' directories under `corpus/`.
+
+## Правилник о условима за избор у научно-наставна … звања (MH-484)
+
+Acts: `rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-nastavna-i-saradnicka-zvanja`
+
+- The RS Правилник о условима за избор у научно-наставна, умјетничко-наставна, наставна и сарадничка звања (MH-484, 69/23
+  with 53/24) uses the MH-144 and MH-145 words. Each article of minimum conditions (čl. 7–26) is one `permission` of the
+  `candidate for appointment (kandidat)` on the article, every item a condition '(item N) …' (sub-items printed '1.' inside
+  it), quoted from the lead-in and the first line of each item, its law article in `refs` (Zakon o visokom obrazovanju čl.
+  81–85). Lists of what a supplementary condition, an artistic reference or a category of journal comprises (čl. 27, 39 st. 2)
+  are one `definition` per item; definitions of journals, meetings, textbooks and monographs (čl. 29–37) take the defined thing
+  as addressee. Value keys besides MH-144's: `election_periods_min`, `papers_international_min`,
+  `papers_prominent_international_min`, `supplementary_conditions_min`, `references_min`, `categories_min`,
+  `artistic_achievements_min`, `heterocitations_min`, `reviewers_min`, `reviewers_external_min`, `pages_per_author_min`,
+  `characters_per_page`, `self_citations_per_author_min`, `percent_max`. Provisions 53/24 wrote carry 'as replaced by' /
+  'inserted by' with its entry into force (26. 6. 2024) and what the 69/23 wording said. Leads:
+  `documentation/leads/mh-484-rs-election-rulebook.md`.
+
+## Zakon o poljoprivrednom zemljištu (MH-483)
+
+Acts: `rs/zakon-o-poljoprivrednom-zemljistu`
+
+- The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the MH-137 conventions and these addressees: `Ministry
+  (Ministarstvo poljoprivrede, šumarstva i vodoprivrede)`, `minister (…)`, `government (Vlada Republike Srpske)`, `municipal
+  assembly (skupština opštine)`, `assembly of the local self-government unit (…)`, `competent authority of the local
+  self-government unit (nadležni organ jedinice lokalne samouprave)`, `local self-government unit (…)`, `owner or user of
+  agricultural land (vlasnik, odnosno korisnik poljoprivrednog zemljišta)`, `investor (investitor)`, `lessor (zakupodavac)`,
+  `lessee (zakupoprimac)`, `maker of the Osnova (nosilac izrade osnove)`, `agricultural inspector (poljoprivredni inspektor)`;
+  penal provisions name `legal person (preduzeće i drugo pravno lice)`, `entrepreneur (preduzetnik)`, `natural person`, and
+  the responsible persons. Lists lettered in Cyrillic have no `tač.` form: duties, powers, exemptions, documents to
+  submit, inspector's powers and offences are one norm per item on the paragraph ("(item а) …"); the content of the
+  programme of use (čl. 54 st. 3) and of the lease contract (čl. 61) is one norm with a `covered` record. Passive
+  provisions name the body that acts with the condition "the text is passive and names no actor". Provisions an
+  amending law replaced or inserted carry "as replaced by" / "inserted by" with its gazette number and day of entry
+  into force (eighth day after publication); čl. 78a and 80a carry the doubt whether "ovog zakona" means the 2006
+  law or the amending law. Value keys besides the MH-137 ones: `multiplier` with `cadastral_class` (or `_min` / `_max`,
+  Roman numerals as strings) for the change-of-purpose fee (čl. 33), `area_ha_min`, `area_m2_max`,
+  `period_economic_years_above`, `count_min_doctors`, `percent_republic` / `percent_municipality` / `percent_local`.
+  čl. 53 (annulled, U-8/19) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md`.
+
+## Zakon o uređenju prostora i građenju (MH-502, MH-503)
+
+Acts: `rs/zakon-o-uredjenju-prostora-i-gradjenju`
+
+- The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 čl. 86–199; Cyrillic) uses the
+  MH-483 conventions and these addressees: `Ministry (Ministarstvo za prostorno uređenje, građevinarstvo i ekologiju)`,
+  `minister (ministar nadležan za poslove prostornog uređenja i građenja)`, `government (Vlada Republike Srpske)`, `National
+  Assembly (…)`, `competent assembly (nadležna skupština)`, `assembly of the local self-government unit (…)`, `bearer of
+  preparation (nosilac pripreme)`, `maker of the document (nosilac izrade)`, `investor (investitor)`, `party (stranka)`, the
+  administrative authorities as the text names them, and the document itself (`spatial planning document (dokument
+  prostornog uređenja)`, `parcellation plan (plan parcelacije)`, …) for what a plan is, contains or must lay down.
+  Lists lettered in Cyrillic: definitions, duties, powers, documents to attach, structures for which the Ministry
+  issues location conditions (čl. 60 st. 2) and licence requirements (čl. 44) are one norm per item and sub-item ("(item
+  г 1) …"); the content of a plan, decision, notice, register or contract (čl. 29–37, 40, 47 st. 4, 54, 63 st. 2,
+  78 st. 4) is one norm with a `covered` record, as are cumulative conditions listed in one norm's `conditions` (čl. 8
+  st. 2, 4, čl. 9 st. 3). Passive provisions name the body the context gives with "the text is passive and names no
+  actor". Provisions 106/15 or 84/19 changed carry "as amended by" / "as replaced by" / "inserted by" with the amending
+  article and day of entry into force (31 December 2015, 18 October 2019). Value keys besides the MH-137 ones:
+  `coefficient_kr` (čl. 80), `percent_increase_max` (rent, čl. 82), `height_m_min` / `height_m_max`, `area_m2_below`,
+  `count_flats_max`, `count_storeys_above_ground_max`, `distance_m_min`, `interval_km_min`, `voltage_kv_min`,
+  `power_kw_max_excepted`. Part 2 (MH-503) adds the participants in building as the text names them: `contractor
+  (izvođač)`, `designer (projektant)`, `reviser (revident)`, `supervisory body (nadzorni organ)`, `Fund (Fond za zaštitu
+  životne sredine i energetsku efikasnost Republike Srpske)`, `Chamber of Engineers (Komora)`, `commission for the technical
+  inspection (komisija za tehnički pregled)`, `competent urban-planning and construction inspector (nadležni
+  urbanističko-građevinski inspektor)`. The content of a design or permit (čl. 99, 105, 123 st. 2, 132, 149 st. 4) is one
+  norm with a `covered` record; the inspector's powers (čl. 171 st. 1), the contractor's and supervisor's duties (čl. 117,
+  119), licence requirements and offences are one norm per item. Penal provisions (čl. 176–188а) follow MH-119: one
+  `prohibition` per listed conduct with `fine_min_km` / `fine_max_km`, the responsible person's range a further norm on its
+  paragraph, and the protective measure (ban on the licensed activity up to six months) a `permission` of `court
+  (misdemeanour court)`. čl. 195 (SFRY technical regulations applied until the rulebooks are adopted) is one norm per
+  listed regulation. Further value keys: `validity_years`, `update_interval_years`, `interval_years`, `experience_years_min`,
+  `ects_credits`, `area_m2_max_excepted`, `count_storeys_max`, `count_storeys_above`, `height_m_above`, `power_kw_above`,
+  `percent_energy_below`, `weight_kg_max`, `capacity_l_max`, `volume_m3_max`. Chapter V (čl. 151–168, deleted by 84/19 čl.
+  21) has no norm. Leads: `documentation/leads/mh-483-agricultural-land.md` (MH-502 and MH-503 sections).
+
+## Zakon o legalizaciji bespravno izgrađenih objekata (MH-503)
+
+Acts: `rs/zakon-o-legalizaciji-bespravno-izgradjenih-objekata`
+
+- The RS Zakon o legalizaciji bespravno izgrađenih objekata (MH-503, Cyrillic) uses the addressees of the Zakon o uređenju
+  prostora i građenju and `investor or owner of the illegal structure (investitor, odnosno vlasnik bespravnog objekta)`,
+  `authority of the local self-government unit competent for legalisation (…)`, `Republic Administration for Geodetic and
+  Property Affairs (…)`. Items are printed "1)" and have the `tač.` form (`čl. 6 st. 3 tač. 4`). The content of the as-built
+  design (čl. 6 st. 5) is one norm quoting every item. čl. 8 as 93/22 čl. 2 replaced it and čl. 1а, 12 st. 2, 16 st. 1–2 carry
+  "as replaced by" / "inserted by" 93/22 (in force 29 September 2022); dates the act fixes are in `cutoff_date`
+  (1991-12-31, 2013-12-31, 2016-12-31, 2018-07-18, its entry into force).
+
+## Zakon o sportu Republike Srpske (MH-433)
+
+Acts: `rs/zakon-o-sportu-republike-srpske`
+
+- The RS Zakon o sportu Republike Srpske (MH-433, extracted in part for the health care of athletes) uses these addressees
+  where they fit: `athlete (sportista)`, `amateur athlete (sportista-amater)`, `competing athlete (sportista takmičar)`,
+  `sports organisation (sportska organizacija)` (`… or other legal person` where a penal provision says so), `republic sports
+  federation (republički sportski savez)`, `sports professional (sportski stručnjak)`, `professional in sport (stručnjak u sportu)`,
+  `ministry (Ministarstvo porodice, omladine i sporta)`, `minister (…)` with the ministry, and the health insurance words of MH-125
+  for the health side (`health care institution (Zavod za medicinu rada i sporta Republike Srpske)`, `health worker (doctor; …)`,
+  `health inspector`). A list of contract terms the parties "utvrđuju" is an obligation of both parties, one norm per item;
+  the definitions of čl. 21 and the general interest of čl. 108 are one `definition` per item. Value keys as MH-125, plus
+  `count_per_year` (examinations a year paid by the Ministry) and `amount_km_min_<case>` (a minimum sum insured per case).
+  Its Правилник о здравственој заштити спортиста (47/21, MH-439) uses the same words, with `health worker (doctor; doktor
+  medicine – specijalista medicine sporta)` for the specialist who assesses and decides; the content of each kind of
+  examination is one `definition` per item ("(item 3) …"), a 'може да садржи' a `permission` of the Zavod, and passive
+  duties ('уписују се', 'доставља се') name the doctor and the Zavod with the condition that the text is passive.
+
+## Dates that stay unknown (MH-358): Одлука о израчунавању капитала банака, Одлука о великим изложеностима
+
+Acts: `rs/odluka-o-izracunavanju-kapitala-banaka`, `rs/odluka-o-velikim-izlozenostima`
+
+Dates that stay unknown (MH-358):
+
+- RS Одлука о израчунавању капитала банака (6/24) `applies_from`: čl. 149 names no day of application, though st. 3 and
+  st. 5 speak of its start and st. 2 and st. 4 point to 30.06.2024 (the FBiH decision 98/23 says 30.06.2024 expressly).
+
+- RS Одлука о великим изложеностима (106/25) `applies_from`: čl. 22 st. 1 ties application to 'примјена члана 292а.
+  Закона о банкама Републике Српске', which sets a nine-month alignment period from the amending law 45/25's entry into
+  force, not a day; the publication day of 45/25 is not on record from the act list.

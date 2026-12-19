@@ -1,0 +1,30 @@
+# Norm conventions: labour
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"), moved here unchanged by
+MH-638. Read it, after the README, to extract norms from acts of this kind; notes on single acts are in
+`corpus/notes/` (index at the end of `corpus/README.md`).
+
+- Labour laws (MH-69): addressees `employer` (poslodavac), `worker` (the act's own term follows: radnik,
+  zaposlenik, uposlenik), `job applicant` (kandidat), `trade union` (sindikat), `representative trade union`,
+  `works council` (vijeće zaposlenika / savjet radnika), `employers' association`, `labour inspector` (inspektor
+  rada), `minister`, `ministry`, `government`, `court`, `head of institution` (rukovodilac institucije, state law);
+  a worker group the article singles out follows the word: `worker (under 18)`, `worker (pregnant)`. Value keys
+  besides deadlines and fines: `hours_per_week`, `hours_per_week_max`, `hours_per_day`, `hours_per_year_max`,
+  `leave_days`, `leave_days_min`, `leave_weeks`, `notice_days`, `notice_days_min`, `notice_days_max`,
+  `age_years`, `age_years_min`, `age_years_max`, `percent`, `percent_min`, `percent_max`, `months_min` /
+  `months_max` (a period of service or probation), `hours_per_day_max`, `hours_per_week_min`,
+  `hours_per_month_min`, `leave_days_max`, `fine_multiplier` (the text doubles the fine), `fine_min_km` /
+  `fine_max_km` per addressee (a second norm for the responsible person). FBiH čl. 122–136 and čl. 150–155 are
+  extracted from the text that stands, and every norm from them carries a condition that the article ceased to
+  apply (Zakon o reprezentativnosti sindikata i udruženja poslodavaca, 103/21, čl. 34, and Zakon o mirnom
+  rješavanju radnih sporova, 49/21, čl. 32).
+
+- Labour bylaws (MH-70) use the labour addressees and add `selection committee (komisija)`, `selection committee
+  member`, `public employment service`, `competent authority (organ uprave)` for the local self-government body that
+  issues work booklets or keeps a register, and `ministry (…)` with the ministry's name. In acts printed in Cyrillic the
+  quote stays Cyrillic and the terms in parentheses are transliterated to Latin ("worker (under 18; mlađi radnik)"), so
+  they compare with the laws. Passive provisions with no named actor ("радна књижица штампа се …") name the body that
+  performs the act under the bylaw. Lists of the content of a form, register sheet or notice are one norm on the
+  paragraph, the items summarised in `action`; a list of alternative cases (exceptions, grounds, fines) gets one norm per
+  item. Further value keys: `period_months` (a reference period, e.g. the twelve months an allowance is averaged over),
+  `retention_years_min`, `applies_from` (an ISO date), `count_max`.
