@@ -1,0 +1,115 @@
+{
+  "act_dir": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje",
+  "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+  "version": "2/23 with 23/23 and 28/24 applied (čl. 30 as replaced by 28/24 čl. 4)",
+  "id": "usk-psso-30",
+  "module": "UskPsso30",
+  "title": "USK Pedagoški standardi i normativi za srednje obrazovanje čl. 30 st. 3: the bookkeeper's share of a post by the number of pupils",
+  "situation": {
+    "name": "School",
+    "doc": "A school whose bookkeeper posts are recognised under čl. 30 st. 3, by its number of pupils."
+  },
+  "measures": [
+    {
+      "field": "pupils",
+      "name": "broj učenika škole",
+      "unit": "učenik",
+      "evidence": {
+        "article": "čl. 30 st. 3",
+        "quote": "Škola koja ima do 300 učenika priznaje joj se 0,33 izvršioca."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Share",
+    "doc": "the bookkeeper's share of a post recognised to the school (izvršilaca knjigovođa)",
+    "values": [
+      {
+        "ctor": "k33",
+        "label": "0,33 izvršioca"
+      },
+      {
+        "ctor": "k66",
+        "label": "0,66 izvršioca"
+      },
+      {
+        "ctor": "k100",
+        "label": "1 izvršilac"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every school: st. 2 fixes the number of bookkeeper posts of every school by its number of pupils ('Ovisno o veličini škole, odnosno o broju učenika, broj izvršilaca knjigovođa se utvrđuje')",
+    "evidence": {
+      "article": "čl. 30 st. 2",
+      "quote": "Ovisno o veličini škole, odnosno o broju učenika, broj izvršilaca knjigovođa se utvrđuje u rasponu od 0,33 do 1 izvršioca."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 30 st. 3 sentence 1",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-30-3",
+      "when": [
+        [
+          "le",
+          "pupils",
+          300
+        ]
+      ],
+      "out": "k33",
+      "evidence": "Škola koja ima do 300 učenika priznaje joj se 0,33 izvršioca."
+    },
+    {
+      "cite": "čl. 30 st. 3 sentence 2",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-30-3.2",
+      "when": [
+        [
+          "ge",
+          "pupils",
+          300
+        ],
+        [
+          "le",
+          "pupils",
+          600
+        ]
+      ],
+      "out": "k66",
+      "evidence": "Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca."
+    },
+    {
+      "cite": "čl. 30 st. 3 sentence 3",
+      "norm": "canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje#cl-30-3.3",
+      "when": [
+        [
+          "gt",
+          "pupils",
+          600
+        ]
+      ],
+      "out": "k100",
+      "evidence": "Škola koja ima više od 600 učenika, priznaje joj se 1 izvršilac."
+    }
+  ],
+  "readings": [
+    "Measure: the school's number of pupils, a whole count. 'do 300 učenika' and 'od 300 do 600 učenika' are read inclusively ('do', 'od'), 'više od 600 učenika' strictly; the primary standards write 'manje od 250' where they mean below (čl. 11 st. 5), so 'do' is not read as 'manje od'.",
+    "The outcome is the base share recognised under st. 3; st. 2 says the number is determined by the pupil count, so two different shares for one school clash (Outcomes.exact). The share st. 4 adds for each class above the optimum is separate and not on this grid."
+  ],
+  "outside": [],
+  "known": [
+    {
+      "finding": "BIH-0272",
+      "pair": [
+        "čl. 30 st. 3 sentence 1",
+        "čl. 30 st. 3 sentence 2"
+      ],
+      "role": "positive control (found by reading, MH-149)"
+    }
+  ]
+}

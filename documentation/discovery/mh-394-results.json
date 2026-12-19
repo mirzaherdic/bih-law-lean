@@ -1176,6 +1176,76 @@
       ]
     },
     {
+      "id": "usk-pson-41-knj",
+      "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 3: the bookkeeper's share of a post by the number of pupils",
+      "module": "BihLaw.Discovery.UskPson41Knj",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 41 st. 3 sentence 1",
+                "čl. 41 st. 3 sentence 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  300
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  301
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0271",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0271",
+          "role": "positive control (found by reading, MH-149)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "usk-pson-41",
       "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. a, b, d, e: an incumbent school secretary or bookkeeper with a IV-level qualification, by years of work experience",
       "module": "BihLaw.Discovery.UskPson41",
@@ -1289,6 +1359,76 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "usk-psso-30",
+      "title": "USK Pedagoški standardi i normativi za srednje obrazovanje čl. 30 st. 3: the bookkeeper's share of a post by the number of pupils",
+      "module": "BihLaw.Discovery.UskPsso30",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 30 st. 3 sentence 1",
+                "čl. 30 st. 3 sentence 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  300
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  301
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0272",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0272",
+          "role": "positive control (found by reading, MH-149)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
     },
     {
       "id": "usk-zoo-167",

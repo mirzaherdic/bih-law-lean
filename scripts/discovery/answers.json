@@ -19594,5 +19594,253 @@
         }
       ]
     }
+  },
+  "usk-pson-41-knj": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                300
+              ],
+              "čl. 41 st. 3 sentence 1",
+              "čl. 41 st. 3 sentence 2"
+            ],
+            [
+              [
+                300
+              ],
+              "čl. 41 st. 3 sentence 2",
+              "čl. 41 st. 3 sentence 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c41_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c41_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                300
+              ]
+            ]
+          }
+        ],
+        "c41_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c41_3_s1 c41_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c41_3_s1 c41_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c41_3_s2 c41_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                301
+              ]
+            ]
+          }
+        ],
+        "c41_3_s2 c41_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                300
+              ]
+            ]
+          }
+        ],
+        "c41_3_s3 c41_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ],
+        "c41_3_s3 c41_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "usk-psso-30": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                300
+              ],
+              "čl. 30 st. 3 sentence 1",
+              "čl. 30 st. 3 sentence 2"
+            ],
+            [
+              [
+                300
+              ],
+              "čl. 30 st. 3 sentence 2",
+              "čl. 30 st. 3 sentence 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c30_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c30_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                300
+              ]
+            ]
+          }
+        ],
+        "c30_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c30_3_s1 c30_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c30_3_s1 c30_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c30_3_s2 c30_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                301
+              ]
+            ]
+          }
+        ],
+        "c30_3_s2 c30_3_s3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                300
+              ]
+            ]
+          }
+        ],
+        "c30_3_s3 c30_3_s1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ],
+        "c30_3_s3 c30_3_s2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                601
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

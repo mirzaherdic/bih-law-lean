@@ -17,8 +17,10 @@ import BihLaw.Discovery.RsZozo73
 import BihLaw.Discovery.RsZpio85
 import BihLaw.Discovery.UskPson11
 import BihLaw.Discovery.UskPson40
+import BihLaw.Discovery.UskPson41Knj
 import BihLaw.Discovery.UskPson41
 import BihLaw.Discovery.UskPspo12
+import BihLaw.Discovery.UskPsso30
 import BihLaw.Discovery.UskZoo167
 import BihLaw.Discovery.UskZpug161
 import BihLaw.Discovery.UskZpug64
