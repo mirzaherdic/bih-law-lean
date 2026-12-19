@@ -734,6 +734,9 @@ import BihLaw.Findings.Bih0583CrossCheck
 import BihLaw.Findings.Bih0395
 import BihLaw.Findings.Bih0261
 import BihLaw.Findings.Bih0391
+import BihLaw.Findings.Bih0584CrossCheck
+import BihLaw.Findings.Bih0585CrossCheck
+import BihLaw.Findings.Bih0586CrossCheck
 
 /-!
 # BihLaw.Findings
@@ -741,6 +744,3 @@ import BihLaw.Findings.Bih0391
 Imports every finding module. A certified finding in `findings/findings.json` must name a
 theorem in a module imported here; `scripts/check_findings.py` enforces it.
 -/
-import BihLaw.Findings.Bih0584CrossCheck
-import BihLaw.Findings.Bih0585CrossCheck
-import BihLaw.Findings.Bih0586CrossCheck
