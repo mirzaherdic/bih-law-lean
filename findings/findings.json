@@ -33689,5 +33689,522 @@
     "explanation": "Found by the finite-case search of MH-685 (schedule fbih-zpd-37-1, module BihLaw.Discovery.FbihZpd371: raw collision of čl. 37 st. 1 and st. 2 at rez23 = true, stranac = true, GenuineConflictAt at that point). Who is affected: the employer that withholds and pays the advance of income tax on salary (čl. 27; čl. 37 says by which place it is paid, which decides the account and so the canton and municipality whose revenue it is), and the Tax Administration. What each paragraph says (both as 7/13 čl. 11 wrote čl. 37): st. 1 sends the tax on salary 'koji ostvare rezidenti iz člana 2. stav (3)' to the taxpayer's place of residence (prebivalište); st. 2 sends the tax on salary 'koji ostvare rezidenti Federacije iz člana 2. stav (4) … i strani državljani' to the seat of the employer or payer. Neither group is defined so as to leave out the other: čl. 2 st. 3 makes a resident of every natural person with a residence in the Federation (tač. 1), with 183 days' stay in a tax period (tač. 2) or paid from the Federation's or the State's budget for work outside the Federation (tač. 3), whatever the citizenship; 'strani državljani' in st. 2 is not limited to non-residents. Situation (witness): a person who holds a foreign citizenship and has a residence in Mostar, employed by an employer seated in Sarajevo, is a resident under čl. 2 st. 3 tač. 1 and a foreign national; st. 1 has the tax paid by Mostar, st. 2 by Sarajevo; one payment is made, so no conduct honours both where the two places differ. The same two paragraphs meet for a person resident in the Republika Srpska or Brčko who works for an employer seated in the Federation (čl. 2 st. 4) and stays 183 days or more in the Federation (čl. 2 st. 3 tač. 2), and for a foreign national resident by 183 days' stay: there st. 1's place of residence lies outside the Federation. Why no priority rule decides it: one paragraph of one article, written by one amending act (7/13), so neither is later or of higher rank; neither scope lies inside the other (st. 1 also governs citizens resident in the Federation, st. 2 also non-resident foreign nationals and čl. 2 st. 4 residents who stay under 183 days), and neither says it yields. Doubts, for the certify session: (1) whether a person who also holds Bosnian citizenship counts as 'strani državljanin', and whether a foreign national can have a prebivalište in the Federation at all, are questions of the citizenship and residence laws, which are not in corpus/; if neither can, the only overlap left is the 183-day resident without a residence in the Federation, where st. 1 names a place outside the Federation (or none), which is rather the impossible-duty shape of the čl. 37 st. 7 question MH-683 left open (docs/method/defects.md: record such a case once, as impossible_duty) and needs the rules on the accounts of public revenues, also not in corpus/. (2) The Pravilnik o primjeni Zakona o porezu na dohodak čl. 28 st. 3 and 4 sorts the advance by residence alone ('prema općini prebivališta poreznog obveznika'; 'Ukoliko porezni obveznik nema prebivalište u Federaciji, … prema sjedištu poslodavca'), which reads st. 1 for everyone with a residence in the Federation, foreign nationals included; a bylaw does not settle the law's two paragraphs, but it shows the reading the Tax Administration takes. (3) According to the corpus record (meta.json notes), 7/13 čl. 11 replaced words of st. 2 that it quotes as 'nerezidenti Federacije BiH'; read that way, st. 2 was written for persons without a residence in the Federation, and a certify session may find st. 2 to be the special rule for them, which would leave the dual-citizen witness to st. 1. Text: the corpus text (the Tax Administration's consolidation corrected to the Government register's texts of 10/08 … 65/13, MH-291); read on 2026-12-19.",
     "found_in": "MH-685",
     "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0600",
+    "title": "Director of the Posavski Police Administration who obstructs a disciplinary procedure (čl. 47 tač. h) with serious consequences for security: written warning for that breach (ZP Zakon o unutarnjim poslovima čl. 51 st. 2) vs termination where the breaches caused serious consequences and termination is the only adequate sanction (čl. 51 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 51 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+        "quote": "Pismena opomena se izriče za povredu iz članka 47. (1) h) ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 51 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+        "quote": "Disciplinska sankcija prestanak radnog odnosa izriče se u slučaju kada se ocjeni da su izvršene povrede službene dužnosti izazvale teže posljedice za sigurnost u Županiji i da je prestanak radnog odnosa jedina odgovarajuća disciplinska sankcija za nastale posljedice."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 47 tač. h",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+        "quote": "Ravnatelj policije disciplinski odgovara za sljedeće povrede službenih dužnosti: … h) sprječavanje, izbjegavanje, ometanje ili na drugi način odgađanje provođenja disciplinskog postupka protiv policijskog službenika, državnog službenika i namještenika;"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 51 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+        "quote": "Za povrede službene dužnosti iz članka 47. ovog Zakona mogu se izreći sljedeće disciplinske sankcije:"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o unutarnjim poslovima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 14/21",
+        "article": "čl. 49 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+        "quote": "Neovisni odbor vodi prvostupanjski disciplinski postupak i donosi rješenje o izricanju disciplinske sankcije."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). The Posavski counterpart of BIH-0394 (USK ZUP čl. 59 st. 2–3, certified); the Posavski text is the USK model in Croatian. Addressee: the Independent Board (Neovisni odbor), which conducts the first-instance disciplinary procedure against the police director and imposes the sanction (čl. 49 st. 1; where the Board itself initiated the procedure, the special commission of čl. 49 st. 2, under the same sanctions). Čl. 51 st. 1 lists three sanctions for the breaches of čl. 47 (written warning, fine, termination); st. 2 says the written warning 'se izriče' for the breach of čl. 47 tač. h (obstructing, avoiding, hindering or delaying a disciplinary procedure against a police officer, civil servant or employee); st. 3 says termination 'izriče se' where the breaches caused serious consequences for security in the Županija and termination is the only adequate sanction. Witness: the director delays the disciplinary procedure against a police officer suspected of a severe breach until it is time-barred, and the officer, kept on duty, commits a serious offence; the Board finds that the breach caused serious consequences for security and that termination is the only adequate sanction. St. 2 requires a written warning, st. 3 termination; one sanction is imposed for the breach, so no decision honours both. Priority: one act and date; the conditions cross (st. 2 covers every tač. h breach, with or without consequences; st. 3 every breach with serious consequences, of whatever point), so specialis does not order them; no clause says which prevails. The words 'teže posljedice za sigurnost' and 'jedina odgovarajuća disciplinska sankcija' are open terms the Board decides (as in BIH-0394). Reading: 'članka 47. (1) h)' cites a paragraph čl. 47 does not number; its only list is meant (the act cites its own unnumbered articles so elsewhere too, e.g. 'članka 22.(1)b)', noted in the act's meta.json). Doubt: st. 2 may be read as the drafter's choice of the mildest sanction for tač. h in ordinary cases, with st. 3 as the rule for grave cases; the text gives no such hierarchy. Severity low, as BIH-0394: one office, a rare case.",
+    "open_terms": [
+      {
+        "term": "teže posljedice za sigurnost u Županiji",
+        "article": "čl. 51 st. 3",
+        "decided_by": "the Independent Board (or the special commission of čl. 49 st. 2) imposing the sanction, on appeal the second-instance commission of čl. 50 and the competent court",
+        "why": "the act gives no criteria"
+      },
+      {
+        "term": "jedina odgovarajuća disciplinska sankcija",
+        "article": "čl. 51 st. 3",
+        "decided_by": "the same bodies",
+        "why": "the act gives no criteria"
+      }
+    ],
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0601",
+    "title": "Annual leave of a Posavski police officer with exactly five years of insurance service: increased by 2 working days 'od 3 do 5 godina' (ZP Zakon o policijskim službenicima čl. 108 st. 2 tač. a) vs by 4 working days 'od 5 do 10 godina' (tač. b); the bands also share 10, 15 and 20 years",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 108 st. 2 tač. a",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Polazni temelj godišnjeg odmora policijskog službenika iz stavka (1) ovog članka, uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem i ostalim uvjetima na slijedeći način: a) od 3 do 5 godina = 2 radna dana;"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 108 st. 2 tač. b",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Polazni temelj godišnjeg odmora policijskog službenika iz stavka (1) ovog članka, uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem i ostalim uvjetima na slijedeći način: … b) od 5 do 10 godina = 4 radna dana;"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 108 st. 5",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Trajanje i raspored godišnjih odmora za tekuću godinu utvrđuju se rješenjem koje donosi ravnatelj policije na početku tekuće godine za svakog policijskog službenika."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Raw collision of the discovery schedule scripts/discovery/schedules/zp-zps-108.json (fresh Lean search in MH-162, BihLaw/Discovery/ZpZps108.lean: overlaps at 5, 10, 15 and 20 years, each with the verdict GenuineConflictAt; no gap from 3 years up), reread against the article. Addressee: the police director, who fixes each officer's leave for the year by rješenje (čl. 108 st. 5). St. 2 increases the base leave of st. 1 by the officer's insurance service of effective duration in bands: tač. a 'od 3 do 5 godina = 2 radna dana', tač. b 'od 5 do 10 godina = 4 radna dana', tač. c 'od 10 do 15' 5 days, tač. d 'od 15 do 20' 6 days, tač. e 'od 20 do 25' 8 days, tač. f 'više od 25' 10 days. Witness: an officer with exactly five years of effective insurance service at the start of the year. Read 'od … do' as both ends inclusive (the method's reading of 'od' and 'do'), tač. a gives an increase of two working days and tač. b of four; the bands are alternatives (each says by how much the leave 'uvećava se' for that service), and the rješenje fixes one duration, so no decision honours both. Priority: one act and date; neither band contains the other; no clause decides (the ZPS has no more-favourable-rule clause such as USK ZPS čl. 97 st. 2, which settled BIH-0392). The same holds at 10 (tač. b 4 vs tač. c 5 days), 15 (5 vs 6) and 20 years (6 vs 8); they are not recorded one by one. Doubt: 'do 5 godina' may be read as exclusive where the next band begins with the same number ('od 5'), which removes every collision; the text does not say which. Severity low: two days of leave at four points of a career.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0602",
+    "title": "Fine for a severe breach of duty of a Posavski police officer whose points, with a fifth of the points of the past five years added, fall between two rows of the table (e.g. 9,2): the table gives fines for 'od 5 do 9' and 'od 10 do 14' points only (ZP Zakon o policijskim službenicima čl. 119 st. 3, 6, 7)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 119 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Novčane kazne za teže povrede službene dužnosti izriču se prema slijedećoj tablici:"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 119 st. 6",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Prilikom odlučivanja o stegovnoj kazni bodovi izrečeni za svaku povredu službene dužnosti policijskom službeniku u proteklih pet godina se zbrajaju, množe sa faktorom 0,2 i dodaju se bodovima propisanim za povredu službene dužnosti po kojoj se postupa."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 119 st. 7",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Za svaku lakšu povredu službene dužnosti izriče se i jedan bod koji se dodjeljuje za razdoblje od dvije godine od dana izricanja stegovne kazne i primjenjuje za buduće povrede službene dužnosti u tom roku."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 114 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Teže povrede službene dužnosti iz stavka (1) ovog članka boduju se na slijedeći način: a) povrede iz točki od a) do c) - 5 bodova;"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 119 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Za teže povrede službene dužnosti iz članka 114. stavak (1) ovog Zakona mogu se izreći slijedeće stegovne kazne: a) novčana kazna;"
+      }
+    ],
+    "defect": {
+      "domain": "fines for severe breaches of duty, which 'izriču se prema slijedećoj tablici' by the points of the breach: rows 'od 5 do 9', 'od 10 do 14', 'od 15 do 19', 'od 20 do 24' and 'od 25 ili više' points, each with a lowest and a highest fine",
+      "domain_norm": 1,
+      "situation": "A police officer commits a severe breach of čl. 114 st. 1 tač. a (5 points, čl. 114 st. 2 tač. a). In the past five years he was sanctioned for a breach of tač. l (20 points) and, within the last two years, for a minor breach (1 point, čl. 119 st. 7). Under čl. 119 st. 6 the past points (21) are multiplied by 0,2 and added: 5 + 4,2 = 9,2 points. The Disciplinary Commission decides to impose a fine (st. 2 tač. a). The table has no row for 9,2 points (it ends a row at 9 and begins the next at 10), so it gives neither a lowest nor a highest fine. The same holds between 14 and 15, 19 and 20, 24 and 25 points; fractions arise only from minor points (severe breaches carry multiples of five).",
+      "searched": [
+        "ZPS čl. 112–125 (disciplinary liability: breaches and their points, čl. 113, 114 st. 2; sanctions čl. 119 st. 1–11; procedure čl. 115–118, 120)",
+        "čl. 119 st. 4, 5, 8, 9, 10 and 11 (further sanctions by points or offences: none gives the amount of a fine)",
+        "the Zakon o unutarnjim poslovima čl. 68 st. 2 (police officers answer under the ZPS and its bylaws)",
+        "the bylaw on the disciplinary procedure (čl. 112 st. 4) is not in corpus/ and was not read"
+      ],
+      "not_discretion": "The table fixes the range of the fine by points ('izriču se prema slijedećoj tablici') and the law gives no rounding rule; the Commission's choice is within a row, not of the row. Its power to impose another sanction of st. 2 (suspension of promotion, termination) is no outcome for the fine it has chosen, and no residual rule gives the amount of a fine."
+    },
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Read in čl. 119: st. 3 sorts fines for severe breaches by points in whole-number rows; st. 6 adds a fifth of the points of the past five years to the points of the breach; st. 7 gives every minor breach one point valid for two years. A total with a fraction between two rows (9,2 to 9,8; 14,2 to 14,8; 19,2 to 19,8; 24,2 to 24,8) has no row. The grid did not take it: the total is a computed value (points times 0,2), recorded as unsupported in the threshold_grid entry of the MH-162 record. Doubt: the Commission may round the total to whole points, or the bylaw of čl. 112 st. 4 (not ingested) may say how; a reader may also take the rows as 'from 5 to below 10'. On the text as written, no fine range applies. Severity low: an officer with past minor points near a row boundary.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0603",
+    "title": "Firearm against a vessel that does not stop after a signal in a pursuit on water: 'ima pravo uporabiti vatreno oružje' (ZP Zakon o policijskim službenicima čl. 33 st. 2) vs firearms may not be used only to prevent a person's escape unless it is the only defence against a direct attack or danger (čl. 30 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 33 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "U tijeku obavljanja policijskih zadataka na vodenim površinama policijski službenik ima pravo uporabiti vatreno oružje ako se plovilo za kojim se obavlja potjera ne zaustavi nakon što mu je upućen vidljiv ili čujan signal da se zaustavi i to sa udaljenosti sa koje je nedvojbeno moguće primiti i razumjeti takav signal."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 30 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Vatreno i specijalno oružje ne može se koristiti samo iz razloga da bi se spriječio bijeg osobe, osim ukoliko je to jedini način obrane od izravnog napada ili opasnosti."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 31 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijski službenik može uporabiti vatreno oružje ako nema drugog načina da: a) zaštiti sebe ili druge od izravno prijeteće smrtne opasnosti ili ozbiljne ozljede; b) spriječi počinjenje kaznenog djela koje predstavlja ozbiljnu prijetnju životu ili integritetu osobe, liši slobode osobu koja predstavlja takvu opasnost i pruža otpor policijskim službenicima."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 33 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijski službenik ne smije uporabiti vatreno oružje prema vozilu u pokretu, osim ako se to vozilo koristi kao sredstvo izravnog napada za nanošenje ozljeda policijskim službenicima ili drugim osobama, ili ako je to nužno za sprečavanje nanošenja ozbiljnih ili smrtonosnih ozljeda pucanjem iz vozila na policijske službenike ili na druge osobe."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Addressee: a police officer of the Posavski Police Administration in a pursuit on water (the Sava). Čl. 33 st. 2 gives the officer the right to use a firearm if the pursued vessel does not stop after a visible or audible signal from a distance at which it can be received; it sets no other condition. Čl. 30 st. 2 forbids using firearms only to prevent a person's escape, unless it is the only way of defence against a direct attack or danger. Witness: a boat whose crew is suspected of smuggling goods (no violence, no weapons, no attack) is ordered by loudspeaker to stop at 50 metres and speeds away towards the border; the officer fires at the boat to stop it. Čl. 33 st. 2 allows it (signal given, vessel did not stop); čl. 30 st. 2 forbids it (the only purpose is to prevent the crew's escape, and there is no attack or danger). Priority: one act and date; the conditions cross (čl. 33 st. 2 covers vessels that do not stop whatever the danger, čl. 30 st. 2 every escape on land or water), so specialis does not formally order them, and no clause says which prevails. Čl. 29 st. 2 (the list of force for 'sprečavanje bijega', 'Ukoliko nije drugačije određeno ovim Zakonom') yields to both and decides nothing; čl. 31 st. 2 lists the cases where a firearm may be used, none of which is a fleeing vessel without danger, which makes čl. 33 st. 2 read as an exception to it as well. Doubt: čl. 33 st. 1 (vehicles: firearms forbidden unless the vehicle is used for an attack) stands next to st. 2, so st. 2 may be meant as a special rule for vessels that overrides čl. 30 st. 2 by settled principle, or firing 'at a vessel' to stop it may be read as not a use 'to prevent a person's escape'; the certify session decides whether either reading is settled enough to reject. The USK Zakon o policijskim službenicima čl. 31 st. 2 has the same words (not recorded; outside this issue). Severity medium: lethal force against persons who pose no danger.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0604",
+    "title": "Personal coefficient of a Posavski police officer for the pension: from the five most favourable annual salaries as a police officer (ZP Zakon o policijskim službenicima čl. 131 st. 2) vs the sum of all annual personal coefficients divided by the period they cover (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 45 st. 1, čl. 46 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 131 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijskom službeniku iz stavka (1) ovog članka osobni koeficijent za ostvarivanje prava na mirovinu utvrdit će se na temelju pet godišnjih plaća ostvarenih u statusu policijskog službenika, koje su za policijskog službenika najpovoljnije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 45 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Lični koeficijent osiguranika utvrđuje se tako što se zbir godišnjih ličnih koeficijenata podijeli sa periodom za koji su obračunati."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 46 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Godišnji lični koeficijent utvrđuje se tako što se ukupan iznos plaća, odnosno osnovica osiguranja osiguranika, počev od 1. januara 1970. godine"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 131 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijski službenik je osoba definirana u članku 2. Zakona o MIO i pravo na mirovinu ostvaruje pod uvjetima propisanim navedenim Zakonom i ovim Zakonom pod uvjetom da je:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Policijski službenik, u smislu ovog zakona, je lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja"
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Addressee: the Federal Institute for Pension and Invalidity Insurance (nosilac osiguranja), which determines the old-age pension of a police officer of the Posavski Police Administration. ZPS čl. 131 st. 1 refers the officer's pension to the Zakon o MIO (the FBiH Zakon o penzijskom i invalidskom osiguranju 13/18 with amendments, which the ZPS cites as 19/18, 90/21, 19/22 and 47/24) and to the ZPS; st. 2 says the personal coefficient 'utvrdit će se' from the five annual salaries earned as a police officer that are most favourable to him. The federal law computes the pension from personal points, the personal coefficient times the insurance service (čl. 43, 44 st. 2), and the personal coefficient as the sum of the annual personal coefficients divided by the period for which they were computed (čl. 45 st. 1), each annual coefficient being the year's salary divided by the average annual salary, for every year from 1 January 1970 (čl. 46 st. 1). Witness: an officer retires at 60 with 40 years of insurance service (čl. 40), 25 of them as a police officer; his salaries were highest in his last five years. The five-year coefficient of the ZPS is higher than the average over all years of the federal law; the Institute fixes one coefficient, so no decision honours both. Priority: different legal orders (a cantonal and a federal law), so specialis and posterior do not order them; the federal law lets cantonal laws set only the posts with increased duration of service (čl. 34; ZPS čl. 111 uses that), not the personal coefficient, and it has no clause yielding to a special law on the computation. Čl. 2 tač. k of the federal law recognises police officers 'definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja'; whether that admits a cantonal law's rule on the computation is the doubt. The collision is decided, if at all, by lex superior, which leaves it genuine (subordinate illegality). Not verified: whether a federal law outside corpus/ (the FBiH Zakon o policijskim službenicima, a special federal pension rule for police officers) authorises the five-year rule; none is ingested. Severity medium: pension amounts of every Posavski police officer who meets čl. 131 st. 1.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0605",
+    "title": "Special service of the 1991–1995 defence in double duration: counted in the insurance service of a Posavski police officer with his written consent (ZP Zakon o policijskim službenicima čl. 132 st. 1) vs special service is not insurance service and counts only in pension service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 37, 38 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 132 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Poseban staž iz Zakona o MIO u dvostrukom trajanju uračunava se u staž osiguranja za policijskog službenika iz članka 131. ovog Zakona samo uz pismenu suglasnost osobe na koju se ta suglasnost odnosi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 37",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Poseban staž iz člana 36. ovog zakona, ne čini staž osiguranja, bez obzira na to da li je unesen u matičnu evidenciju nosioca osiguranja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 38 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Poseban staž iz člana 36. stav (1) ovog zakona uračunat će se u penzijski staž samo uz pismenu saglasnost lica na koga se taj staž odnosi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 36 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "u penzijski staž, kao poseban staž u dvostrukom trajanju, računa se vrijeme koje su proveli u pripremama za odbranu odnosno u odbrani BiH u periodu od 18. septembra 1991. godine do 23. decembra 1995. godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 40",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Addressee: the Federal Institute for Pension and Invalidity Insurance, which determines whether a Posavski police officer has the insurance service a right requires. The federal law counts the time of the defence of BiH (18 September 1991 to 23 December 1995) in pension service as special service in double duration (čl. 36 st. 1), with the person's written consent (čl. 38 st. 1), and says special service 'ne čini staž osiguranja' (čl. 37). ZPS čl. 132 st. 1 says the special service of the Zakon o MIO in double duration 'uračunava se u staž osiguranja' of the police officer of čl. 131, with his written consent. Witness: an officer aged 55 with 34 years of insurance service and four years in the defence of BiH (eight in double duration) consents and applies for an old-age pension under čl. 40 ('kada navrši 40 godina staža osiguranja bez obzira na godine života'). Under ZPS čl. 132 st. 1 his insurance service is 42 years and he qualifies; under federal čl. 37 it is 34 and he does not. The Institute decides one way, so no decision honours both. Priority: different legal orders; no clause of the federal law lets a cantonal law count special service as insurance service (čl. 34 allows only the posts with increased duration); the collision is decided, if at all, by lex superior and stays genuine. Doubt: ZPS čl. 132 st. 1 may be a loose restatement of federal čl. 38 st. 1 ('u penzijski staž') with 'staž osiguranja' written for 'penzijski staž'; read so, nothing collides, but the words are 'staž osiguranja', which the federal law defines apart from special service (čl. 2 tač. d). St. 2 ('Iznimno od stavka (1) ovog članka poseban staž osiguranja za koji su uplaćeni doprinosi uračunava se u staž osiguranja uz pismenu suglasnost') adds to the doubt. The same question touches ZPS čl. 129 st. 1 tač. e (employment ends at 40 years of insurance service 'sukladno Zakonu o MIO'). Severity medium: the right to an old-age pension and the end of employment.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0606",
+    "title": "Appeal of a Posavski police officer against the decision suspending him: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (ZP Zakon o policijskim službenicima čl. 121 st. 8)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 121 st. 8",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijski službenik koji je zaprimio rješenje iz stavka (3) ovog članka može izjaviti žalbu Policijskom odboru u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 121 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Ravnatelj policije o suspenziji iz stavka (1) i (2) ovog članka odlučuje rješenjem."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). The Posavski counterpart of BIH-0396 (USK ZPS čl. 114 st. 7) and of the question of BIH-0381; read BIH-0396's explanation for the priority question, which is the same here. Addressee: the Police Board (Policijski odbor, appointed by the Government, ZPS čl. 133 st. 1), deciding an appeal against the police director's rješenje on suspension (čl. 121 st. 3; mandatory under detention, st. 1, optional in the cases of st. 2). ZPS čl. 121 st. 8: the officer may appeal to the Board 'u roku od osam dana od dana prijema rješenja'. FBiH ZUP čl. 227 st. 1: 15 days, 'ako zakonom nije drugačije određeno'; čl. 1 st. 1 binds the administrative bodies of the cantons deciding on rights and obligations, and the Police Administration is part of the cantonal Ministry (ZUP ŽP čl. 1, 2 st. 1). Witness: a suspension decision is delivered on day 0 and the officer appeals on day 10: late under the ZPS (the Board rejects it), timely under the federal ZUP (the Board decides it on the merits). Priority: different legal orders; whether a cantonal law is a 'zakon' that may set another period is open (against: čl. 2, 'posebnim federalnim zakonom', and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; a certify session that decides BIH-0381 decides this one too. The ZPS sets eight days for the other appeals to the Board as well (čl. 63 st. 1 list of candidates, 70 st. 3 probation, 71 st. 2 internal transfer, 76 st. 2 assignment, 77 st. 6 surplus, 90 st. 2 evaluation, 127 st. 2 damages), 15 days for the disciplinary appeal (čl. 120 st. 3) and three days for the appeal against the list of candidates who do not meet the conditions (čl. 61 st. 4); they are not recorded one by one. Doubt beyond the precedence question: whether a decision on a police officer's employment status is an 'upravna stvar'; the ZPS treats it as one (a 'rješenje', a second instance, judicial review of the Board's final decisions, čl. 133 st. 4). Severity medium: a suspended officer, on 70% of his basic salary (čl. 122 st. 1), loses the appeal on days 9–15.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0607",
+    "title": "Members of the Posavski Police Board: appointed by the Government from the candidates the Ministry proposes (ZP Zakon o policijskim službenicima čl. 134 st. 4–5) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 134 st. 5",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Od predloženih kandidata Vlada imenuje članove Policijskog odbora na mandat od četiri godine, sa mogućnošću drugog uzastopnog mandata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 134 st. 4",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Ministarstvo predlaže Vladi kandidate za Policijski odbor i to dva državna službenika Ministarstva te na prijedlog Uprave policije četiri policijska službenika."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 17/25",
+        "article": "čl. 133 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+        "quote": "Policijski odbor je tijelo koje imenuje Vlada."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      }
+    ],
+    "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Related to BIH-0399 (the USK police board's union seat), on the same federal provisions and the same open override (čl. 9 st. 3). Addressee: the Government of Županija Posavska, which appoints the Police Board (ZPS čl. 133 st. 1) and so is the responsible public official (appointments law čl. 2 st. 1 tač. 1.6). ZPS čl. 134: the Board has two police officers of the rank of samostalni or glavni inspektor and one civil servant of the Ministry (st. 1); the Ministry proposes two civil servants and, on the Police Administration's proposal, four police officers (st. 4); 'Od predloženih kandidata' the Government appoints the members for four years (st. 5). No vacancy notice or competition is provided. The appointments law applies at all levels of government, cantons included (čl. 1), to final appointments to a regulated body by an open selection procedure; the Police Board is one on BIH-0399's reading (the Government has a legal interest in it and the right to appoint, and the civil service law does not cover the body, čl. 2 st. 1 tač. 1.5). A final appointment may not be made unless the principles of čl. 3 are respected (st. 1), the official must ensure none is made without applying the law (čl. 6 st. 1), the vacancy 'obavezno mora' be advertised (čl. 8 st. 1), and the first-ranked candidate is appointed (čl. 12 st. 3). Witness: a police officer of the rank of glavni inspektor who is not among the four the Police Administration proposed applies to an advertised vacancy and is ranked first. The appointments law requires the Government to appoint him; ZPS čl. 134 st. 5 lets the Government appoint only from the proposed candidates. Without an advertisement the Government breaks the appointments law; with it, the first-ranked candidate need not be among the proposed. No conduct of the Government honours both in that case. Priority: different legal orders. Appointments law čl. 9 st. 3: if the law on whose basis the body was established prescribes 'posebni postupak izbora', that law is followed; whether the ZPS's proposal procedure is such a special procedure, and whether čl. 9 st. 3 (in the article on the selection commission) dispenses with the competition, is the question BIH-0399 left open; a certify session decides both. Doubt: the Ministry could itself select its proposals by an open competition, and a Government that appoints the first-ranked of such a list honours both; the collision rests on the witness above. Severity low: the composition of an internal appeal body.",
+    "found_in": "MH-162",
+    "found_at": "2026-12-19"
   }
 ]

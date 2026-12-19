@@ -10653,6 +10653,215 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "zp-zps-108",
+      "title": "Županija Posavska Zakon o policijskim službenicima (17/25) čl. 108 st. 2 tač. a–f: the increase of a police officer's annual leave by years of insurance service of effective duration",
+      "module": "BihLaw.Discovery.ZpZps108",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 108 st. 2 tač. g",
+          "status": "unsupported",
+          "why": "an increase for a status (war invalid, labour invalid, participant in the Homeland War), not for service; it adds to the band of tač. a–f, so it cannot clash with one; whether the sum stays within st. 1 is a computed value"
+        },
+        {
+          "article": "čl. 108 st. 2 tač. h",
+          "status": "unsupported",
+          "why": "an increase for health, not for service, adding to the band; a computed sum against st. 1"
+        },
+        {
+          "article": "čl. 108 st. 2 tač. i",
+          "status": "unsupported",
+          "why": "an increase for parents of a child up to seven, measured by another measure (the child's age), adding to the band"
+        },
+        {
+          "article": "čl. 108 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the total leave, which is a computed sum (base plus the increases of tač. a–i); the grid does not take a computed value. Read: 20 + 10 + 3 + 3 + 3 = 39 exceeds 36 for an officer with more than 25 years who is in all three groups of tač. g–i; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis), so the pair is not recorded"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 108 st. 2 tač. a",
+                "čl. 108 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0601",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 108 st. 2 tač. b",
+                "čl. 108 st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 108 st. 2 tač. c",
+                "čl. 108 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 108 st. 2 tač. d",
+                "čl. 108 st. 2 tač. e"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zp-zup-21",
+      "title": "Županija Posavska Zakon o unutarnjim poslovima (14/21) čl. 21: who performs the duty of the minister when the minister is prevented, by the length of the absence",
+      "module": "BihLaw.Discovery.ZpZup21",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 21 st. 1",
+          "status": "unsupported",
+          "why": "the secretary's attendance at Government sessions without a vote: another conduct, with no threshold of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     }
   ]
 }

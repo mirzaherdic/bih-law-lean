@@ -58,6 +58,8 @@ import BihLaw.Discovery.Zlms66
 import BihLaw.Discovery.Zlms79
 import BihLaw.Discovery.ZpPou92
 import BihLaw.Discovery.ZpRizv2
+import BihLaw.Discovery.ZpZps108
+import BihLaw.Discovery.ZpZup21
 
 /-!
 # BihLaw.Discovery

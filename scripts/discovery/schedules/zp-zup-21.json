@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+  "act": "Zakon o unutarnjim poslovima Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 14/21",
+  "version": "the corpus text of the original 14/21 (no amending act to 15/26)",
+  "id": "zp-zup-21",
+  "module": "ZpZup21",
+  "title": "Županija Posavska Zakon o unutarnjim poslovima (14/21) čl. 21: who performs the duty of the minister when the minister is prevented, by the length of the absence",
+  "situation": {
+    "name": "MinisterAbsence",
+    "doc": "The minister of internal affairs of Županija Posavska cannot perform the duty, by the length of the absence in calendar days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje spriječenosti ministra (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 21 st. 1",
+        "quote": "U slučaju privremene spriječenosti ministra do 30 dana"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Substitute",
+    "doc": "who performs the duty of the minister",
+    "values": [
+      {
+        "ctor": "tajnik",
+        "label": "dužnost ministra vrši tajnik Ministarstva"
+      },
+      {
+        "ctor": "imenovaniVlada",
+        "label": "dužnost ministra vrši osoba koju imenuje Vlada"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every absence of the minister: čl. 21 is titled 'Zamjena ministra' and its two paragraphs together speak of the minister prevented for up to 30 days and for longer than 30 days",
+    "evidence": {
+      "article": "čl. 21 st. 2",
+      "quote": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršiti svoju dužnost duže od 30 dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 21 st. 1",
+      "norm": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske#cl-21-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "tajnik",
+      "evidence": "U slučaju privremene spriječenosti ministra do 30 dana, dužnost ministra vrši tajnik Ministarstva"
+    },
+    {
+      "cite": "čl. 21 st. 2",
+      "norm": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske#cl-21-2",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "imenovaniVlada",
+      "evidence": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršiti svoju dužnost duže od 30 dana, dužnost ministra vrši osoba koju imenuje Vlada"
+    }
+  ],
+  "readings": [
+    "The absence in calendar days ('30 dana'). 'do 30 dana' is up to and including 30 (le); 'duže od 30 dana' is above 30 (gt). St. 1 speaks of a temporary prevention, st. 2 of absence or other factual or legal reasons; both are read as the minister's inability to perform the duty, so the measure is the same.",
+    "The outcome is the person who performs the duty; two different persons clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 21 st. 1",
+      "quote": "a kada se razmatraju materijali iz nadležnosti Ministarstva sjednicama Vlade prisustvuje tajnik bez prava glasa",
+      "status": "unsupported",
+      "why": "the secretary's attendance at Government sessions without a vote: another conduct, with no threshold of its own"
+    }
+  ],
+  "known": []
+}
