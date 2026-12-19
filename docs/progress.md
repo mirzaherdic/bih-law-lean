@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-683 · Find candidates in the FBiH Zakon o porezu na dohodak and Zakon o Poreznoj upravi (within each, against each other, the Pravilnik o primjeni and the Zakon o doprinosima): record mh-683, schedule fbih-zpd-23 (prize-game tax, no overlap or gap), candidates BIH-0596 (ZPU čl. 39/63 order of application) and BIH-0597, BIH-0598 (40/10 bylaw periods); finite-case schedules deferred to MH-685, certify MH-684
 - 2026-12-19 · MH-681 · Cross-checked BIH-0588 to BIH-0592 blind (BihLaw/Findings/Bih0588CrossCheck.lean to Bih0592CrossCheck.lean): all five prove GenuineConflict on the same readings, witness classes and priority as the first modules; certified (318 certified, all cross-checked). Agency's assessment (0588) and items 2 and 4 of 58/12 čl. 10 st. 1 tač. e (0590) moved from Bool to OpenTerm after the comparison.
 - 2026-12-19 · MH-682 · Cross-check BIH-0595 (FBiH Zakon o doprinosima čl. 20 st. 1, impossible duty): second module Bih0595CrossCheck proves it on the act reading (60 days to 10 Nov 1998, duty from 1 Apr 2008); certified
 - 2026-12-19 · MH-680 · Extracted 341 norms of the FBiH Zakon o porezu na dohodak and 506 of the Zakon o Poreznoj upravi FBiH (every paragraph and item linked; 9 review records); notes in corpus/notes/fbih.md; candidate search filed as MH-683

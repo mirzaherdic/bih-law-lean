@@ -136,13 +136,16 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
 CITE = re.compile(r"^(čl\. (?:[0-9]+[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
-CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti)\s+")
+# MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
+# the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
+CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti|odnosno)\s+")
 SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
 
 
 def clauses(text: str) -> list[str]:
     """A sentence's clauses (MH-394): split at ', a ' and ', niti ', which join two rules in one sentence
-    ('… ne smije …, a … ne može preći …')."""
+    ('… ne smije …, a … ne može preći …'), and (MH-683) at ', odnosno '. Citing a clause is a reading the schedule
+    states; a sentence no rule cites by clause is never split."""
     return CLAUSE_SPLIT.split(text.strip())
 
 
@@ -175,7 +178,8 @@ def item_text(lines: list[str], item: str) -> str | None:
 def lead_in(arts: dict, cite: str) -> str | None:
     """The lead-in of the list a cited item belongs to (MH-647): the text of its paragraph (or article) before the
     first lettered item ('Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju
-    se u:'), whose words apply to each item. None for a citation that names no item."""
+    se u:'), whose words apply to each item; for a list with no lettered item, before the first numbered one (MH-683).
+    None for a citation that names no item."""
     m = CITE.match(cite)
     if not m or not m.group(3) or m.group(4) or m.group(5):
         return None
@@ -183,12 +187,17 @@ def lead_in(arts: dict, cite: str) -> str | None:
     if whole is None:
         return None
     lines = whole.split("\n")
-    head = []
-    for ln in lines:
-        if LETTER_ITEM.match(ln.strip()):
-            break
-        head.append(ln.strip())
-    return " ".join(head) if len(head) < len(lines) else None
+    # MH-683: a list numbered '1)', '2)', … with no lettered item has its lead-in before the first numbered item
+    # ('Porez na dohodak ne plaća se na:', FBiH Zakon o porezu na dohodak čl. 6)
+    for item in (LETTER_ITEM, NUMBER_ITEM):
+        head = []
+        for ln in lines:
+            if item.match(ln.strip()):
+                break
+            head.append(ln.strip())
+        if len(head) < len(lines):
+            return " ".join(head)
+    return None
 
 
 def locate(arts: dict, cite: str) -> str | None:
@@ -251,7 +260,8 @@ def endpoint(before: str) -> str | None:
     """The endpoint the words just before an amount give, or None if they give none we know."""
     w = norm_ws(before.lower())
     w = re.sub(r"\b(u iznosu|iznosa|iznosu) (većem|veći|veća|manjem|manji|manja) od$", r"\2 od", w)
-    stripped = re.sub(r"\s*\b(u )?(iznosa|iznosu) od$", "", w)
+    # MH-683: also the nominative 'iznos od' ('ne prelazi iznos od 100,00 KM', FBiH Zakon o porezu na dohodak čl. 23 st. 1)
+    stripped = re.sub(r"\s*\b(u )?(iznos|iznosa|iznosu) od$", "", w)
     if stripped != w and re.search(r"(veća|veće|većem|veći|više|prelazi|manja|manje|manjem|manji|niža|ispod)( od)?$", stripped):
         w = stripped
     pats = [("ge", r"jednaka ili veća od$|jednak ili veći od$|i više od$"),
@@ -264,6 +274,8 @@ def endpoint(before: str) -> str | None:
         m = re.search(pat, w)
         if m:
             negated = re.search(r"\bnije( jednaka ili)?( jednak ili)? ?$", w[:m.start()].strip() + " ") is not None
+            # MH-683: 'ne prelazi' (does not exceed) is at most: 'dobitaka čija pojedinačna vrijednost ne prelazi iznos od'
+            negated = negated or (op == "gt" and re.search(r"\bne prelazi( od)?$", w) is not None)
             return INVERT[op] if negated else op
     return None
 

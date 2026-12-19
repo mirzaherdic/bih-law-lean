@@ -33492,5 +33492,135 @@
         "issue": "MH-682"
       }
     }
+  },
+  {
+    "id": "BIH-0596",
+    "title": "Amounts the Tax Administration collects from a taxpayer's bank account in enforced collection: applied first to the principal and only then to the enforcement costs (Zakon o Poreznoj upravi FBiH čl. 39 st. 4 with st. 2, as 7/13 wrote them) or first to the enforcement costs and then to the principal (čl. 63 st. 2, as 7/13 wrote it)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 39 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/3.html",
+        "quote": "Ako porezni obveznik ne naznači za koji porez ili kaznu vrši plaćanje, ili ako plaćanje vrši Porezna uprava prema čl. 50., 52. ili 54. ovog zakona, onda će se plaćanje vršiti u skladu sa stavom 2. ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 39 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/3.html",
+        "quote": "Naznačene uplate određenog poreza izvršavaju se po sljedećem redoslijedu: … osnovni dug - glavnica, … troškovi prekršajnog postupka i prinudne naplate, … kazne i … kamate."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 63 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/3.html",
+        "quote": "Iznos koji je naplaćen koristi se prvo za izmirenje troškova postupka prinudne naplate, a potom za izmirenje osnovnog duga – glavnice, kazne i kamate na osnovni dug."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 52 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Naplata porezne obaveze iz novčanih sredstava poreznog obveznika se definira kao prijenos sredstava sa računa poreznog obveznika otvorenog u OOPP i prijenos tih sredstava na odgovarajuće račune prema rješenju o naplati porezne obaveze iz novčanih sredstava."
+      }
+    ],
+    "explanation": "Who is affected: the Tax Administration of FBiH, which books the money it collects in enforced collection, and the taxpayer, whose remaining principal keeps bearing default interest (čl. 68). What each provision says: čl. 39 st. 4, as 7/13 čl. 1 replaced it, applies the order of st. 2 'ako plaćanje vrši Porezna uprava prema čl. 50., 52. ili 54. ovog zakona'; st. 2 (7/13 čl. 1) puts the principal first, then the costs of the misdemeanour procedure and of enforced collection, then penalties, then interest. Čl. 63 st. 2, as 7/13 čl. 2 amended it, uses 'Iznos koji je naplaćen' first for the costs of enforced collection and then for the principal, penalties and interest. Situation: in enforced collection of one tax obligation (st. 3 of čl. 63 governs several), a taxpayer owes a principal of 1.000,00 KM, enforcement costs of 100,00 KM (čl. 45: 5%, not less than 100,00 KM) and 50,00 KM of default interest; the Tax Administration collects 600,00 KM from the taxpayer's bank account by a rješenje under čl. 52. Čl. 39 st. 4 with st. 2 books all 600,00 KM to the principal (400,00 KM principal left, the costs unpaid); čl. 63 st. 2 books 100,00 KM to the costs and 500,00 KM to the principal (500,00 KM principal left). One booking is made, so no conduct honours both whenever the amount collected is less than the principal and the costs together and the costs are not nil; a full payment gives the same booking under both. Why no priority rule decides it: both provisions were written by one amending act, 7/13 (čl. 1 and čl. 2, read on the Government's register page of 7/13; it entered into force the day after its publication, its čl. 3), so neither is later; they are of one rank; and neither scope lies inside the other: čl. 39 st. 4 also governs a taxpayer's own payment that names no tax ('Ako porezni obveznik ne naznači …'), and čl. 63 st. 2 also governs amounts collected from securities (čl. 53) or paid to the Tax Administration during enforcement (čl. 49 st. 2); both govern a collection from a bank account under čl. 52, which čl. 39 st. 4 names, and neither says it yields to the other. Before 7/13 the two orders were further apart (čl. 63 st. 2 read 'kamate na osnovni dug i konačno, za izmirenje poreznih obaveza', meta.json edit list and the 7/13 page), and 7/13 rewrote both at once, the costs ending up first in one and second in the other. Doubts, written for the certify session: (1) čl. 63 st. 2 sits in an article that opens 'Kada je postupak prinudne naplate okončan', and may be read as the final accounting of a closed procedure while čl. 39 st. 4 books each payment as it comes in; but both book the same money, and a final accounting that re-books what was booked under čl. 39 contradicts it, so the reading does not remove the collision unless čl. 63 st. 2 is read as governing only amounts not yet booked. (2) For proceeds of a sale of seized property čl. 54 st. 14 gives its own order (seizure costs first, then 'porezne obaveze, kazne i kamate … u skladu sa članom 39.'), which agrees with čl. 63 st. 2 on the costs; the witness is therefore a collection from a bank account (čl. 52), not a sale. (3) Čl. 39 st. 2 speaks of 'Naznačene uplate' (designated payments), and st. 4 extends its order to the Tax Administration's collections expressly. Related: BIH-0488 (the enforcement rulebook čl. 91 st. 2 against both provisions, certified), whose explanation leaves this intra-act question open ('an intra-act question of the law, not part of this finding'). Text: the corpus text (33/02 with the eight amending acts applied, MH-291); 7/13 read again in MH-683 on the Government's register page.",
+    "found_in": "MH-683",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0597",
+    "title": "Government of FBiH to prescribe how seized property is handed over to the Federation 'u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona' (Zakon o Poreznoj upravi FBiH čl. 55 st. 2, inserted by 40/10): read in the act, the 60 days ran from its entry into force on 27 July 2002 and ended on 25 September 2002, eight years before 40/10 wrote the duty",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 55 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+        "quote": "Način i postupak davanja i preuzimanja zaplijenjene imovine iz stava 1. ovog člana propisat će Vlada Federacije podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 99",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Government of the Federation on 22 July 2010, the day 40/10 entered into force, with no bylaw yet adopted under čl. 55 st. 2 on the manner and procedure of handing over and taking over seized property given to the Federation",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 99, the eighth day after its publication in Službene novine FBiH 33/02 (19 July 2002, the gazette's act list), i.e. 27 July 2002; the 60 days ended on 25 September 2002. The duty exists only from 40/10 (čl. 27 inserts st. 2 into čl. 55), an issue of 14 July 2010 (the gazette's act list) that entered into force on the eighth day, 22 July 2010 (its čl. 48), so no conduct after the duty arose meets its time limit"
+    },
+    "explanation": "40/10 čl. 27, read on the Government's register page of 40/10 (2010/zakoni/26bos.html, a source of meta.json): 'U članu 55. iza stava 1. dodaje se novi stav 2. koji glasi: „ Način i postupak davanja i preuzimanja zaplijenjene imovine iz stava 1. ovog člana propisat će Vlada Federacije podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona.'' Dosadašnji stav 2. postaje stav 3.' The paragraph is new: 33/02 had no such duty (edit '40/10 čl. 27' in scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json). 40/10 has 48 articles; čl. 47 asks for a consolidated text and čl. 48 reads 'Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH“.'; it restates no period of its own. Dates: 33/02 appeared on 19 July 2002 and 40/10 on 14 July 2010 (gazette_toc.py, act lists of Službene novine FBiH 2002 and 2010, read in MH-683); the act entered into force on 27 July 2002 (čl. 99: eighth day, the day of publication not counted), so the 60 days ended on 25 September 2002; 40/10 entered into force on 22 July 2010. The finding rests on the literal reading on which BIH-0409, BIH-0429, BIH-0447 and BIH-0514 were certified: words an amending act writes into the act as its own text speak of the act, so 'ovog zakona' in čl. 55 st. 2 (next to 'iz stava 1. ovog člana') is the Zakon o Poreznoj upravi and its entry into force the act's. The alternative (the 60 days run from 40/10's entry into force, to 20 September 2010) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it. Whether the Government adopted such a bylaw, before or after 40/10, is not verified (no such bylaw is in corpus/); the scope is not empty whenever none was adopted on the day the duty arose, and a later bylaw does not meet a period that ended in 2002. Čl. 97 ('Podzakonski akti iz ovog zakona donijet će se u roku od 30 dana od dana stupanja na snagu ovog zakona.', 33/02) is original text and not affected. Same pattern in this act: BIH-0598 (čl. 96 st. 2, also written by 40/10). Found in MH-683.",
+    "found_in": "MH-683",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0598",
+    "title": "Federal Minister of Finance to prescribe the manner and procedure of the Tax Administration's opinions 'u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona' (Zakon o Poreznoj upravi FBiH čl. 96 st. 2, as 40/10 rewrote čl. 96): read in the act, the 60 days ended on 25 September 2002, eight years before 40/10 wrote the duty",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 96 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+        "quote": "Način i postupak davanja mišljenja iz prethodnog stava propisat će ministar podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 99",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 96 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+        "quote": "Porezna uprava dužna je, na zahtjev poreznih obveznika, davati mišljenja i odgovore na pitanja u vezi sa primjenom propisa kojima se reguliraju porezi, doprinosi i takse, a za čiju naplatu i kontrolu je nadležna."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Federal Minister of Finance on 22 July 2010, the day 40/10 entered into force, with no bylaw adopted under the rewritten čl. 96 st. 2 on the manner and procedure of giving the opinions st. 1 now makes a duty",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 99, the eighth day after its publication in Službene novine FBiH 33/02 (19 July 2002, the gazette's act list), i.e. 27 July 2002; the 60 days ended on 25 September 2002. The duty exists only from 40/10 (čl. 46 replaces čl. 96), an issue of 14 July 2010 that entered into force on the eighth day, 22 July 2010 (its čl. 48), so no conduct after the duty arose meets its time limit"
+    },
+    "explanation": "40/10 čl. 46, read on the Government's register page of 40/10 (2010/zakoni/26bos.html, a source of meta.json): 'Član 96. mijenja se i glasi:' followed by st. 1 (the Tax Administration 'dužna je … davati mišljenja i odgovore') and st. 2 as quoted. The 33/02 article it replaced began 'Porezna uprava može izdavati' (the 'expect' words of edit '40/10 čl. 46' in scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json): 40/10 made giving opinions a duty and wrote the Minister's bylaw duty with its 60 days, so the lead is not of the weak kind whose period words are original text. 40/10 restates no period of its own (čl. 47 consolidated text, čl. 48 entry into force on the eighth day). Dates: 33/02 of 19 July 2002, in force 27 July 2002 (čl. 99), so the 60 days ended on 25 September 2002; 40/10 of 14 July 2010, in force 22 July 2010 (gazette_toc.py act lists, read in MH-683). Reading: as in BIH-0597, BIH-0429, BIH-0447 and BIH-0595, 'ovog zakona' in a paragraph the amending act writes into the act is the act; the alternative (60 days from 40/10's entry into force) is what the legislature evidently meant, and if the certify session holds it, the finding is to be rejected with it. A rulebook on opinions existed before 40/10: the Pravilnik o mišljenjima Porezne uprave (32/24) čl. 35 repeals the 'Pravilnik o uslovima, postupku i naknadama za mišljenja Porezne uprave (\"Službene novine Federacije BiH\", broj 54/03)'. That rulebook is not in corpus/ and was not read; it was adopted in 2003, after the period of 2002 had ended and under the earlier permission, so on the literal reading it does not meet the period either; whether the certify session counts a rulebook already in force as compliance with a duty to prescribe is a reading to state. The current rulebook (32/24, in corpus/) came in 2024. Related: BIH-0486 (that rulebook against čl. 96 st. 1, certified); BIH-0597 (čl. 55 st. 2, the same pattern from 40/10). Found in MH-683.",
+    "found_in": "MH-683",
+    "found_at": "2026-12-19"
   }
 ]

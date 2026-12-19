@@ -241,6 +241,10 @@ Acts: `fbih/zakon-o-porezu-na-dohodak`, `fbih/zakon-o-poreznoj-upravi-federacije
   4.' (st. 4 sets no other deadline); 'član 3. (stav 1.) tačka (12)' (čl. 43 st. 3, 46 st. 2, 47 st. 3) is `čl. 3 st. 12`.
   Čl. 47 st. 2 ('Postoje:' with '1)', '2.', '3)') is three norms on the paragraph. These are leads for the act's candidate
   search, not lint entries or findings.
+- Searched in MH-683 (`documentation/screening/mh-683.json`): none of these references is a defect kind or makes two norms
+  collide (each read there). Candidates from the search: BIH-0596 (ZPU čl. 39 st. 4 with st. 2 against čl. 63 st. 2, both 7/13),
+  BIH-0597 and BIH-0598 (ZPU čl. 55 st. 2 and čl. 96 st. 2, written by 40/10 with 60 days from the act's entry into force).
+  ZPD čl. 51a–51c were inserted by 9/10 (register page 2010/zakoni/17bos.htm), 51b deleted by 44/11.
 
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
