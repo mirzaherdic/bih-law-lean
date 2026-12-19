@@ -300,7 +300,8 @@ class Evidence(unittest.TestCase):
     def test_endpoint_words(self):
         cases = {"do": "le", "od": "ge", "manja od iznosa od": "lt", "jednaka ili manja od iznosa od": "le",
                  "u iznosu većem od": "gt", "jednaka ili veća od": "ge", "nije jednaka ili veća od": "lt",
-                 "nije veća od": "le", "prelazi": "gt", "manje od": "lt", "za": None}
+                 "nije veća od": "le", "prelazi": "gt", "manje od": "lt", "za": None,
+                 "ne prelazi iznos od": "le", "prelazi iznos od": "gt"}  # MH-683
         for words, op in cases.items():
             self.assertEqual(run.endpoint(words + " "), op, words)
 

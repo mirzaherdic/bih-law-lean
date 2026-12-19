@@ -1,0 +1,215 @@
+{
+  "act_dir": "fbih/zakon-o-porezu-na-dohodak",
+  "act": "Zakon o porezu na dohodak",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+  "version": "the corpus text (the Tax Administration's unofficial consolidation compared with and corrected to the Government register's texts of 10/08 … 65/13, MH-291; not an official consolidated text)",
+  "id": "fbih-zpd-23",
+  "module": "FbihZpd23",
+  "title": "FBiH Zakon o porezu na dohodak čl. 23 st. 1–2 with čl. 5 tač. 10 and čl. 6 tač. 14: whether a winning from a prize game or a game of chance is taxed, by its value and whether it is a quiz prize for knowledge or a winning of a company's advertising prize game in its own products",
+  "situation": {
+    "name": "Winning",
+    "doc": "A single prize or winning from taking part in a prize game or a game of chance paid to a natural person (čl. 23 st. 1), by its value in fening (the market value for things, services and rights, čl. 23 st. 3), whether it is a prize for knowledge shown in a quiz or a similar competition (čl. 5 tač. 10) and whether it is won in a prize game a company organises for advertising that relates exclusively to its own products (čl. 6 tač. 14)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "pojedinačna vrijednost dobitka",
+      "unit": "fening",
+      "evidence": {
+        "article": "čl. 23 st. 2",
+        "quote": "čini svaki pojedinačno ostvareni dobitak čija je vrijednost veća od 100,00 KM"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "kviz",
+      "kind": "bool",
+      "name": "nagrada za pokazano znanje u kvizovima i drugim sličnim takmičenjima (čl. 5 tač. 10)",
+      "evidence": {
+        "article": "čl. 5 tač. 10",
+        "quote": "osvojene, odnosno dobijene nagrade u novcu, stvarima i/ili pravima za pokazano znanje u kvizovima i drugim sličnim takmičenjima"
+      }
+    },
+    {
+      "field": "promo",
+      "kind": "bool",
+      "name": "dobitak u nagradnoj igri koju privredno društvo organizuje u propagandne svrhe, isključivo u proizvodima iz vlastitog asortimana (čl. 6 tač. 14)",
+      "evidence": {
+        "article": "čl. 6 tač. 14",
+        "quote": "dobici ostvareni učešćem u nagradnim igrama koje organizuju privredna društva u propagandne svrhe, a koji se isključivo odnose na proizvod ili paket proizvoda iz vlastitog proizvodnog asortimana"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PrizeTax",
+    "doc": "whether the winning is taxed as income from prize games and games of chance (enters the base of čl. 23 st. 2) or not (not income, or income on which no tax is paid)",
+    "values": [
+      {
+        "ctor": "osnovica",
+        "label": "Osnovicu"
+      },
+      {
+        "ctor": "neOporezuje",
+        "label": "ne plaća se",
+        "spellings": [
+          "ne smatraju dohotkom",
+          "osim"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every single prize or winning from taking part in prize games and games of chance paid to the winner, whatever its value (čl. 23 st. 1 defines the income of this kind by them)",
+    "evidence": {
+      "article": "čl. 23 st. 1",
+      "quote": "Dohodak od nagradnih igara i igara na sreću čini vrijednost svake pojedinačne nagrade ili dobitka ostvarenog učešćem u nagradnim igrama i igrama na sreću"
+    }
+  },
+  "readings": [
+    "One measure, the single value of the winning, in whole fening (prizes are paid in KM and fening; the thresholds 100,00 and 1.000,00 KM are 10.000 and 100.000 fening exactly). For things, services and rights it is their market value when the winning is obtained (čl. 23 st. 3); how that value is assessed is not a question of this schedule.",
+    "The outcome is whether the winning is taxed (it is part of the base of čl. 23 st. 2, taxed at 10% by withholding under čl. 34 st. 1) or not. Three provisions say 'not': čl. 23 st. 1 leaves winnings of at most 100,00 KM out of this income ('osim … dobitaka čija pojedinačna vrijednost ne prelazi iznos od 100,00 KM'), čl. 5 tač. 10 says quiz prizes for knowledge are not income ('ne smatraju dohotkom'), čl. 6 tač. 14 says no tax is paid on advertising prize-game winnings in own products up to 1.000,00 KM ('ne plaća se'). They are one value: the act levies no tax on the winning in each case (not income, or income on which no tax is paid). 'ne prelazi iznos od' is at most (le); 'nije veća od' is at most (le); 'veća od' is above (gt).",
+    "čl. 23 st. 1 removes from the income of this kind 'nagrada i dobitaka iz člana 5. stav (1) tačka 10) i člana 6. stav (1) tačka 14)', and st. 2 bases only 'dobitke iz stava (1) ovog člana'; so the first branch of st. 2 (every winning above 100,00 KM) is read without quiz prizes and without the advertising prize-game winnings, and its second branch, after 'odnosno', is the base of the advertising prize-game winnings (above 1.000,00 KM), again without quiz prizes. These are the `unless` exceptions. Read with them, a winning above 1.000,00 KM in an advertising prize game is based by the second branch only. The noexc variant drops them and shows the collisions they remove.",
+    "čl. 5 tač. 10 names no amount: every quiz prize for knowledge is not income, whatever its value (the rule has no threshold).",
+    "Whether a winning is both a quiz prize and an advertising prize-game winning is left open by the act; both features are searched in every combination.",
+    "čl. 23 st. 2 is one sentence of two rules joined by ', odnosno ': its first clause (every winning above 100,00 KM, cited 'čl. 23 st. 2 clause 1') and the whole paragraph for the second rule (an advertising prize-game winning above 1.000,00 KM, cited 'čl. 23 st. 2', whose words 'Osnovicu za obračun poreza' stand in the first clause and govern both)."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 23 st. 1",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-23-1",
+      "when": [
+        [
+          "le",
+          "value",
+          10000
+        ]
+      ],
+      "out": "neOporezuje",
+      "evidence": "osim nagrada i dobitaka iz člana 5. stav (1) tačka 10) i člana 6. stav (1) tačka 14) ovog zakona i dobitaka čija pojedinačna vrijednost ne prelazi iznos od 100,00 KM."
+    },
+    {
+      "cite": "čl. 5 tač. 10",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-5-t10",
+      "given": [
+        [
+          "kviz",
+          true,
+          "za pokazano znanje u kvizovima i drugim sličnim takmičenjima"
+        ]
+      ],
+      "when": [],
+      "out": "neOporezuje",
+      "evidence": "osvojene, odnosno dobijene nagrade u novcu, stvarima i/ili pravima za pokazano znanje u kvizovima i drugim sličnim takmičenjima"
+    },
+    {
+      "cite": "čl. 6 tač. 14",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-6-t14",
+      "given": [
+        [
+          "promo",
+          true,
+          "nagradnim igrama koje organizuju privredna društva u propagandne svrhe"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "value",
+          100000
+        ]
+      ],
+      "out": "neOporezuje",
+      "evidence": "dobici ostvareni učešćem u nagradnim igrama koje organizuju privredna društva u propagandne svrhe, a koji se isključivo odnose na proizvod ili paket proizvoda iz vlastitog proizvodnog asortimana, ukoliko tržišna vrijednost takvog dobitka nije veća od 1.000,00 KM."
+    },
+    {
+      "cite": "čl. 23 st. 2 clause 1",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-23-2",
+      "when": [
+        [
+          "gt",
+          "value",
+          10000
+        ]
+      ],
+      "out": "osnovica",
+      "evidence": "Osnovicu za obračun poreza na dobitke iz stava (1) ovog člana, čini svaki pojedinačno ostvareni dobitak čija je vrijednost veća od 100,00 KM",
+      "unless": [
+        {
+          "field": "kviz",
+          "is": true,
+          "cite": "čl. 23 st. 1",
+          "words": "osim nagrada i dobitaka iz člana 5. stav (1) tačka 10)",
+          "reading": "st. 2 bases 'dobitke iz stava (1)', and st. 1 leaves the quiz prizes of čl. 5 tač. 10 out of that income: the base of st. 2 is read without them"
+        },
+        {
+          "field": "promo",
+          "is": true,
+          "cite": "čl. 23 st. 1",
+          "words": "i člana 6. stav (1) tačka 14) ovog zakona",
+          "reading": "st. 1 leaves the advertising prize-game winnings of čl. 6 tač. 14 out of the income st. 2 bases, and st. 2 itself gives such winnings their own base after 'odnosno' (above 1.000,00 KM): its first branch is read for the winnings of other games"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 23 st. 2",
+      "norm": "fbih/zakon-o-porezu-na-dohodak#cl-23-2.2",
+      "given": [
+        [
+          "promo",
+          true,
+          "u skladu sa članom 6. stav (1) tačka 14) ovog zakona"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "value",
+          100000
+        ]
+      ],
+      "out": "osnovica",
+      "evidence": "Osnovicu za obračun poreza na dobitke iz stava (1) ovog člana, čini svaki pojedinačno ostvareni dobitak čija je vrijednost veća od 100,00 KM, odnosno dobitak ostvaren učešćem u nagradnim igrama u skladu sa članom 6. stav (1) tačka 14) ovog zakona, čija je pojedinačna vrijednost veća od 1.000,00 KM.",
+      "unless": [
+        {
+          "field": "kviz",
+          "is": true,
+          "cite": "čl. 23 st. 1",
+          "words": "osim nagrada i dobitaka iz člana 5. stav (1) tačka 10)",
+          "reading": "st. 2 bases 'dobitke iz stava (1)', and st. 1 leaves the quiz prizes of čl. 5 tač. 10 out of that income, also where they are won in an advertising prize game"
+        }
+      ]
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 23 st. 3",
+      "quote": "Ako se dobici sastoje od stvari, usluga i/ili prava, osnovicu poreza čini tržišna vrijednost stvari, usluga i/ili prava u momentu ostvarenja dobitka.",
+      "status": "unsupported",
+      "why": "how the value of a winning in kind is measured (its market value): it defines the measure, not an outcome by threshold"
+    },
+    {
+      "article": "čl. 23 st. 4",
+      "quote": "Kod utvrđivanja dohotka iz stava (1) ovog člana, rashodi se ne odbijaju.",
+      "status": "unsupported",
+      "why": "no deduction of expenses: another question than whether the winning is taxed"
+    },
+    {
+      "article": "čl. 34 st. 1",
+      "quote": "plaća se po odbitku primjenom stope 10%, bez prava na umanjenje osnovice za lične odbitke iz člana 24. ovog zakona",
+      "status": "unsupported",
+      "why": "the rate and the withholding of the tax on the base: a computed amount (10% of the value), not a threshold outcome"
+    },
+    {
+      "article": "čl. 34 st. 3",
+      "quote": "a obustavljeni porez su dužni uplatiti do 15. odnosno posljednjeg dana u mjesecu u kojem je porez obustavljen",
+      "status": "unsupported",
+      "why": "the day by which the withheld tax is paid: a date counted in the month of withholding, another measure and outcome (read by hand in the MH-683 record)"
+    }
+  ],
+  "known": []
+}

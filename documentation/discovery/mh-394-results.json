@@ -863,6 +863,279 @@
       ]
     },
     {
+      "id": "fbih-zpd-23",
+      "title": "FBiH Zakon o porezu na dohodak čl. 23 st. 1–2 with čl. 5 tač. 10 and čl. 6 tač. 14: whether a winning from a prize game or a game of chance is taxed, by its value and whether it is a quiz prize for knowledge or a winning of a company's advertising prize game in its own products",
+      "module": "BihLaw.Discovery.FbihZpd23",
+      "rules": 5,
+      "features": [
+        {
+          "field": "kviz",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 tač. 10"
+        },
+        {
+          "field": "promo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 6 tač. 14"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 23 st. 2 clause 1",
+          "exception": "čl. 23 st. 1",
+          "when": {
+            "kviz": true
+          },
+          "reading": "st. 2 bases 'dobitke iz stava (1)', and st. 1 leaves the quiz prizes of čl. 5 tač. 10 out of that income: the base of st. 2 is read without them"
+        },
+        {
+          "rule": "čl. 23 st. 2 clause 1",
+          "exception": "čl. 23 st. 1",
+          "when": {
+            "promo": true
+          },
+          "reading": "st. 1 leaves the advertising prize-game winnings of čl. 6 tač. 14 out of the income st. 2 bases, and st. 2 itself gives such winnings their own base after 'odnosno' (above 1.000,00 KM): its first branch is read for the winnings of other games"
+        },
+        {
+          "rule": "čl. 23 st. 2",
+          "exception": "čl. 23 st. 1",
+          "when": {
+            "kviz": true
+          },
+          "reading": "st. 2 bases 'dobitke iz stava (1)', and st. 1 leaves the quiz prizes of čl. 5 tač. 10 out of that income, also where they are won in an advertising prize game"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 23 st. 3",
+          "status": "unsupported",
+          "why": "how the value of a winning in kind is measured (its market value): it defines the measure, not an outcome by threshold"
+        },
+        {
+          "article": "čl. 23 st. 4",
+          "status": "unsupported",
+          "why": "no deduction of expenses: another question than whether the winning is taxed"
+        },
+        {
+          "article": "čl. 34 st. 1",
+          "status": "unsupported",
+          "why": "the rate and the withholding of the tax on the base: a computed amount (10% of the value), not a threshold outcome"
+        },
+        {
+          "article": "čl. 34 st. 3",
+          "status": "unsupported",
+          "why": "the day by which the withheld tax is paid: a date counted in the month of withholding, another measure and outcome (read by hand in the MH-683 record)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 6 tač. 14",
+                "čl. 23 st. 2 clause 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "kviz": false,
+                  "promo": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "kviz": false,
+                  "promo": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "kviz": false,
+                  "promo": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 tač. 10",
+                "čl. 23 st. 2 clause 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "kviz": true,
+                  "promo": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "kviz": true,
+                  "promo": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "kviz": false,
+                  "promo": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 tač. 10",
+                "čl. 23 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "kviz": true,
+                  "promo": true
+                },
+                "point": [
+                  100001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "kviz": true,
+                  "promo": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "kviz": false,
+                  "promo": true
+                },
+                "point": [
+                  100001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 6 tač. 14",
+            "čl. 23 st. 2 clause 1"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "kviz": false,
+              "promo": true
+            },
+            "point": [
+              10001
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 5 tač. 10",
+            "čl. 23 st. 2 clause 1"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "kviz": true,
+              "promo": false
+            },
+            "point": [
+              10001
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 5 tač. 10",
+            "čl. 23 st. 2"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "kviz": true,
+              "promo": true
+            },
+            "point": [
+              100001
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-zrr-57",
       "title": "FBiH Zakon o računovodstvu i reviziji čl. 57 st. 2 and st. 7: mandatory audit of medium and large legal persons, and the micro and small legal persons' own decision on an audit, by the classes of čl. 5 a legal person falls in",
       "module": "BihLaw.Discovery.FbihZrr57",

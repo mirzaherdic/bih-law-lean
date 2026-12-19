@@ -41,7 +41,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   iznosu većem od 10%') are read together (`limited_by`, with its reading): read apart they collide and no
   priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
   citation may name an item numbered '1)' (`čl. 73 st. 1 tač. 1`, MH-548), a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
-  ', a ' and ', niti ', MH-394). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
+  ', a ' and ', niti ', MH-394, and ', odnosno ', MH-683). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
   biti veće od', 'ne može preći', 'ne može … imati … koji prelazi' and 'Zabranjeno je … ima … učešće … koje prelazi'
   (MH-538; 'Zabranjeno je' is a prohibition); 'može biti najviše do 15%' sets a maximum and is read as a duty, never a
   permission (MH-538). A measure the act writes in several ways
@@ -62,13 +62,14 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   the words of the list's lead-in ('Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju
   se u:'), which apply to every item, and an item's outcome label may stand in that lead-in too; an outcome value the act
   prints in several ways lists them in `spellings`, each matched as a whole word ('Klasu I' is not found in 'Klasu IIa');
-  'st. N' of an article whose paragraphs carry no numbers is its N-th paragraph, as `norms.jsonl` counts them. An express
+  'st. N' of an article whose paragraphs carry no numbers is its N-th paragraph, as `norms.jsonl` counts them. A list numbered
+  '1)', '2)', … with no lettered item has its lead-in before the first numbered item ('Porez na dohodak ne plaća se na:', MH-683). An express
   priority rule that orders outcomes, not conditions (the medical devices rulebook čl. 8 st. 7: the strictest rule, the
   higher class), is not taken by the grid: name it in the readings and reread each raw collision against it.
 - One act and version per schedule, one legal order; restrictions of the situation type (a category left out)
   apply to every rule alike.
 - Thresholds are checked as KM amounts (a space after the decimal comma, '2.000.000, 00 KM', as some gazettes print
-  it, is read as the amount; 'preko X' is above X, MH-508; whole amounts without decimals, 'preko 30.000 KM', MH-531;
+  it, is read as the amount; 'preko X' is above X, MH-508; 'ne prelazi iznos od X' is at most X, MH-683; whole amounts without decimals, 'preko 30.000 KM', MH-531;
   the currency written out, '800 konvertibilnih maraka', MH-538). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
   'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od

@@ -1,0 +1,302 @@
+{
+ "issue": "MH-683",
+ "kind": "sweep",
+ "title": "Find candidates: FBiH Zakon o porezu na dohodak and Zakon o Poreznoj upravi FBiH, each within itself and against the Pravilnik o primjeni Zakona o porezu na dohodak and the Zakon o doprinosima (and the two laws against each other): candidates BIH-0596 to BIH-0598",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-porezu-na-dohodak",
+   "fingerprint": "27fe13f99103fabfd126e5fcb6e0d035fbd60de03eddd80ceaf829270bb0de01",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine",
+   "fingerprint": "38d8c31a73cdb987a49828e71f087a9b967367c1820d270c05cc1a9bd835c51f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak",
+   "fingerprint": "aedec85cc44fc974d6cc2670d1e8b8b9ca97c911b15253e3349f0017770a5ef6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read here only against the two laws: its taxpayer articles (čl. 4, 5), the provisions on the tax card and personal deductions (čl. 21, 23–28, 65–70), the annual return and the joint activity (čl. 62, 75, 77, 78), prize games (čl. 64), the withholding and payment rules (čl. 28 st. 4, 31, 33, 35, 73, 74) and its references to čl. 37 of the law (searched: none). The rest of the rulebook was not searched in this issue (it was searched against the Zakon o doprinosima in MH-675)."
+  },
+  {
+   "dir": "fbih/zakon-o-doprinosima",
+   "fingerprint": "15ebae706c892dc28a95c2598385515e14bcd2e35d0ae2a77427f2125d3f83cd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read here only as a partner of the two laws: čl. 1, 4–6a, 8, 9, 11, 11a, 13–16, 21–22 (bases, the definition of salary, deadlines for contributions, enforced collection, interest and fines). The act itself was searched in MH-675."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o Poreznoj upravi čl. 39 st. 2 and 4 (7/13) against čl. 63 st. 2 (7/13), with čl. 45, 49, 52, 53, 54 st. 14, 63 st. 3, 68"
+    ],
+    "findings": [
+     "BIH-0596"
+    ],
+    "related": [
+     "BIH-0488"
+    ],
+    "note": "The order in which money the Tax Administration collects in enforced collection is applied: čl. 39 st. 4 sends its collections under čl. 50, 52 or 54 to the order of st. 2 (principal, costs of the misdemeanour procedure and of enforced collection, penalties, interest); čl. 63 st. 2 applies 'Iznos koji je naplaćen' to enforcement costs first, then principal, penalties and interest. Both written by 7/13 (one act, read again on the register page), one rank, scopes crossing (čl. 39 st. 4 also takes a taxpayer's undesignated payment; čl. 63 st. 2 also collections from securities, čl. 53, and payments in enforcement, čl. 49 st. 2): a collection from a bank account under čl. 52 short of principal plus costs is booked differently. Added as candidate BIH-0596 with the doubts written (čl. 63 as a final accounting; čl. 54 st. 14 gives sales its own order). BIH-0488 (the rulebook against both) left the question open. Čl. 63 st. 3 (several obligations) is its own case and not compared."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the Zakon o porezu na dohodak within itself, every article (čl. 1–53 with 51a–51c)"
+    ],
+    "note": "Read in full (56 entries, 341 norms), scope, definitions and transitional articles first (čl. 1, 2, 7, 8, 46–53). Pairs read and dropped: čl. 2 st. 4 (residents of the RS or Brčko employed by an employer seated in the Federation, 'Izuzetno') against st. 5 (non-resident: no residence or permanent abode and under 183 days): the express exception settles it. Čl. 2 st. 3 and st. 5 leave out a person with a permanent abode ('stalno boravište') but no residence in the Federation who stays under 183 days; čl. 27 st. 2 ('Obveznik poreza na dohodak je zaposlenik') covers such a person's salary; for other income the closed list of čl. 2 st. 1 gives the outcome (no liability), so it is neither a gap nor a definition defect of one term (the kinds of docs/method/defects.md; no catch-all). Čl. 5 tač. 11 and čl. 10 st. 2 tač. 1: complementary (receipts up to and above the rulebook's amounts). Čl. 23 with čl. 5 tač. 10 and čl. 6 tač. 14: searched by the grid (threshold_grid). Čl. 27 st. 5 (7/13, 'Izuzetno', personal deductions for čl. 2 st. 4 employees) against st. 4 and čl. 28 st. 1 (deductions on the tax card): express exception, and st. 5 does not exclude the tax card. Čl. 27 st. 6 (short work, no personal deductions) against st. 3 and 9 (st. 9: diplomatic-mission employees compute 'prema odredbama st. od (1) do (5)'): st. 6 is the narrower rule for short work; the ranges of st. 8–10 are as 10/08 wrote them before 7/13 inserted st. 5 (MH-664 note), and no pair of norms collides on either reading. Čl. 27 st. 7 citing st. 5 and čl. 36 st. 5 citing čl. 27 st. 6: as decided in MH-664 (corpus/notes/fbih.md), no defect kind and no collision. Čl. 24 st. 9 'Lični odbitak iz st. (8) i/ili (9)' cites itself (the increases are st. 7 and 8): a reference left by the renumbering; with 'i/ili' the rule governs st. 8, and st. 7's increase is recognised in the annual return by the rulebook (čl. 75 st. 4 tač. c); not a dead rule, no collision. Čl. 30 st. 1 (non-resident occasional self-employment, final 10% on the whole fee) against st. 2 (advance on other self-employment of čl. 12 st. 4 tač. 2–3): st. 1 is the narrower rule for non-residents. Čl. 31 st. 1 (lump sum only for non-VAT payers) and čl. 12 st. 5: consistent. Čl. 34 st. 3 'do 15. odnosno posljednjeg dana u mjesecu u kojem je porez obustavljen': two days without saying which applies to whom; payment by the 15th is meetable for tax withheld by then and the last day for any; which day governs is a reading the text does not fix, so no impossible duty is proved (an open compliance condition stays unrefuted). Čl. 36 st. 3 (a return for income from several sources) against st. 4 and 5 (no return for one employer, or only finally taxed income): st. 4 and 5 are narrower and say so; a taxpayer with salary and finally taxed income files a return without the final income (čl. 32–34). Čl. 36 st. 1 (holder of a joint activity by the end of February) and čl. 17 st. 5 ('u zakonom propisanom roku'): consistent. Čl. 37 st. 7 (several sources: place of residence) against st. 2 (čl. 2 st. 4 residents: employer's seat): for a čl. 2 st. 4 resident with several sources st. 7 names a place outside the Federation; read with Zakon o Poreznoj upravi čl. 20 st. 9 and Pravilnik čl. 75 st. 5 (return to the Tax Administration or electronically) and čl. 28 st. 4 (advance by the employer's seat), a conduct exists, and whether two employers or salary plus other income are 'više različitih izvora' is a reading: no candidate; its finite-case search is deferred (MH-685). Čl. 38 (start of self-employment reported in eight days) and Zakon o Poreznoj upravi čl. 17 st. 2 (registration in five working days of the entrepreneur's registration): different events, both meetable by the earlier day. Čl. 48–50, 51a, 51c: periods counted from 10/08 or its amendments (9/10, before 30 April 2010), meetable when written. Čl. 51 (this law prevails over other laws of the field 'osim Zakona o Poreznoj upravi') and čl. 44 (collection, interest, refund, appeal and limitation under the Zakon o Poreznoj upravi): read with the pairs below."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the Zakon o Poreznoj upravi FBiH within itself, every article (čl. 1–99 with 12a, 15a, 74a, 94a, 94b), except the pair of the found entry"
+    ],
+    "note": "Read in full (106 entries, 506 norms), čl. 1–3 and 97–99 first. Pairs read and dropped: čl. 43 st. 5 (property exempt from enforced collection, wages up to 300 KM) against čl. 54 st. 3 (all property may be seized 'osim za imovinu iz stava 4. član 43.', where st. 4 lists no property): čl. 43 st. 5 is the special exemption, and čl. 50 st. 1 cites it correctly ('imovine izuzete u članu 43. stav 5.'); the reference of čl. 54 st. 3 is a printing or renumbering slip (the target exists, so no lint entry), no genuine conflict. Čl. 54 st. 13 (a sale before 'roka od deset (10) dana iz stava 8.', where st. 8 sets fifteen days to advertise) and st. 1 (seizure after ten working days): the permission keeps its conditions (perishable goods, urgency); a reference error, not a dead rule. Čl. 46 st. 3 'kako je predviđeno u stavu 3.' (delivery is st. 2), čl. 52 st. 3 'Osim ako je drugačije propisano stavom 4.' (st. 4 sets no other time), čl. 72 'prema stavu 1.' (one paragraph), čl. 47 st. 2 ('Postoje:' with '1)', '2.', '3)'): references as printed (MH-680 note), no norm collides. Čl. 76 st. 5 (an appeal suspends; additional assessment and the return the Tax Administration filed) against čl. 79 st. 2 (appeals against other rješenja do not): the return filed on the taxpayer's behalf is not a rješenje of čl. 79; different situations. Čl. 80 st. 3 (one fine per offence) against čl. 85 st. 2 ('pored kazne iz stava 1.') and čl. 84 st. 4 (a fine for each return the Tax Administration must prepare): čl. 85 st. 2 is the special rule (and čl. 80 st. 8 yields to other rules); čl. 84 st. 1/3 and st. 4 overlap (2.000–20.000 or 300–3.000 KM against 500–50.000 KM), so one fine within both ranges is possible. Čl. 97 (bylaws in 30 days) against čl. 55 st. 2 and 96 st. 2 (60 days): the special periods prevail; both are the impossible duties of BIH-0597 and BIH-0598. Čl. 21 (filing on the taxpayer's behalf after 15 days), čl. 22 st. 5 (amending a return within 15 days of the filing deadline), čl. 64 st. 7 (additional obligation by rješenje after an inspection) and čl. 73 (assessment in five years): different instruments with their own periods. Čl. 42 st. 1 (ten days to pay a payment order), čl. 43 st. 2–3, čl. 44 st. 1 and čl. 45 (enforcement begins the day after; the rješenje is served before measures): consistent. Working days ('radnih dana', čl. 3 tač. 5) and calendar days (čl. 17 st. 7–8, 42, 54 st. 8, 76) each fix their own period; čl. 3 st. 11 moves a last day that is not a working day. Čl. 98–99: the old law ends on the day this one applies."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 29 st. 5, 35 st. 6–8, 36 st. 1, 6, 7, 43, 44, 45, 51 against Zakon o Poreznoj upravi čl. 2, 3 st. 4 and 11, 20, 21, 22, 36 st. 2, 68–76, 80–94b"
+    ],
+    "note": "Express priority: Zakon o Poreznoj upravi čl. 2 st. 1 gives it priority, where other laws regulate them differently, on filing returns and payment, assessment and collection, enforced collection, interest, refunds, limitation, appeals and fines for tax offences; Zakon o porezu na dohodak čl. 51 claims priority over other laws of its field 'osim Zakona o Poreznoj upravi' and čl. 44 sends collection, interest, refund, appeal and limitation to it. Any collision of the two acts in these fields is settled by both acts' own clauses; read pair by pair none was found anyway: refund of overpaid income tax in 90 days of the filing deadline by a rješenje paid by the canton's ministry (čl. 35 st. 7–8) against the refund in 20 working days of a request (ZPU čl. 72, 'osim ako nije drugačije propisano poreznim zakonima', and čl. 69 st. 1 interest from 30 days after the request): the yielding clause; filing by 31 March (čl. 36 st. 1) against ZPU čl. 20 st. 8 ('u roku utvrđenom poreznim zakonima'); filing on the taxpayer's behalf (čl. 36 st. 7, 'u skladu sa Zakonom o Poreznoj upravi') and ZPU čl. 21; čl. 36 st. 6 (the tax office determines the tax where data are wrong) and ZPU čl. 22 st. 5, 64, 73; čl. 43 (data to courts except tax secrets) and ZPU čl. 3 st. 4; čl. 29 st. 5 (new advances under the ZPU 33/02, 28/04). Čl. 45 sends breaches to the fines of ZPU čl. 80–94, of which 44/22 deleted čl. 90–93 (fines for not transferring payments, 28/04): the remaining articles still fine the breaches they name, and a breach no remaining article fines is not fined (ZPU čl. 80 st. 2); no defect kind (no catch-all) and no collision."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/pravilnik-o-primjeni-zakona-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 2, 23, 24, 27, 28, 34, 36, 37 against Pravilnik o primjeni čl. 4, 5, 21, 23–28, 33, 35, 62, 64–70, 73–78"
+    ],
+    "note": "The pairs already recorded are not re-added: BIH-0481 (čl. 64 st. 2 against čl. 34 st. 3), BIH-0482, BIH-0483, BIH-0484, BIH-0485, BIH-0593, BIH-0594. Pravilnik čl. 4–5 (taxpayers with residence or abode outside BiH) read with law čl. 2: they describe the law's categories, and čl. 5 st. 4 repeats čl. 2 st. 4; the abode-without-residence case of the law is not treated in the rulebook either (semantic entry above). Pravilnik čl. 62 st. 2 (holder of joint property files 'u roku od dva mjeseca') and čl. 75 st. 3 (end of February) against law čl. 36 st. 1 (holder of a joint activity, end of February) and čl. 18: the same day; čl. 75 st. 1 (31 March) agrees with čl. 36 st. 1. Pravilnik čl. 28 st. 4 (advance of a taxpayer without residence in the Federation paid by the employer's seat) and law čl. 37 st. 1–2: consistent (st. 2 names the čl. 2 st. 4 residents and foreign nationals). Pravilnik čl. 75 st. 4 tač. c reads law čl. 24 st. 7 and 8 as the increases that st. 9 recognises in the annual return (the self-reference of st. 9 read so). Law čl. 34 st. 3 has no rule in the rulebook on which day applies to whom (čl. 64 st. 5: the PDN-1033 at each payment)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-doprinosima"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 10, 11, 15 st. 5 tač. 4, 27 st. 1, 28 st. 2–3, 29 st. 4, 30 against Zakon o doprinosima čl. 4–6a, 8, 9, 11, 11a",
+     "Zakon o Poreznoj upravi čl. 1, 2, 27, 36 st. 3, 39, 43, 68, 73–74, 84, 87, 88 against Zakon o doprinosima čl. 11, 13, 14, 14a, 15, 16"
+    ],
+    "note": "Bases and definitions: Zakon o doprinosima čl. 6a st. 1 defines salary as what is 'oporeziv prema propisima o porezu na dohodak' and čl. 9 st. 2 exempts what income tax exempts, so the two acts share one set of receipts (income tax čl. 10, 5, 6); contributions from salary are the expense of income tax čl. 11. Deadlines: contributions due with the salary (čl. 11 st. 1 tač. a, st. 4) and the income tax advance paid the same day or the first day after (income tax čl. 27 st. 1): different payments, each meetable; contributions on a salary due and unpaid by the last day of the month (čl. 11 st. 5–6) while income tax follows the cash principle (čl. 7 st. 3): different obligations; the self-employed's contributions by the 10th (čl. 11 st. 1 tač. b) and income tax advance by the 15th (čl. 29 st. 4): different payments. Annual data: Zakon o doprinosima čl. 11 st. 3 (end of January) against income tax čl. 28 st. 3 (the employer's certificate by the end of February): two duties of two laws, both met by delivering in January, as BIH-0088 and the rejection of BIH-0593. Monthly report by the 15th (income tax čl. 28 st. 2) and the specification at each payment (čl. 11a): different documents. Tax Administration law: čl. 1 and 36 st. 3 make it the procedure for contributions and send their payment to the Zakon o doprinosima; Zakon o doprinosima čl. 14a (on non-payment the Tax Administration 'će donijeti rješenje o prinudnoj naplati') against ZPU čl. 43 st. 2–3 (enforcement only after a payment order is served): čl. 14a sets no day and does not exclude the order (as MH-675 read it); interest (čl. 13, ZPU čl. 68): both send to the law on default interest on public revenue; fines for the specification (čl. 16 st. 1 tač. 4) against ZPU čl. 84, 87, 88: ZPU čl. 2 st. 1 gives the Zakon o Poreznoj upravi priority on fines for tax offences, and the specification is a document of the Zakon o doprinosima; no genuine conflict."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 23 st. 1–2 with čl. 5 tač. 10 and čl. 6 tač. 14, by the yes/no features quiz prize for knowledge and advertising prize-game winning in own products (schedule fbih-zpd-23, 4 feature assignments)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpd-23.json",
+     "BihLaw/Discovery/FbihZpd23.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-23"
+    ],
+    "note": "Fresh Lean search over every feature assignment and value (with the threshold grid of the threshold_grid entry): no overlap and no gap on the domain of čl. 23 st. 1 (every single prize or winning). The noexc variant shows the three collisions the exceptions of čl. 23 st. 1 remove (čl. 6 tač. 14 and čl. 5 tač. 10 against the first clause of čl. 23 st. 2 at 100,01 KM, čl. 5 tač. 10 against the second branch at 1.000,01 KM), each read away by st. 1's words 'osim nagrada i dobitaka iz člana 5. stav (1) tačka 10) i člana 6. stav (1) tačka 14)'."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 36 st. 3–5 (who files an annual return, by yes/no features)",
+     "Zakon o porezu na dohodak čl. 37 st. 1–7 (place of payment, by kind of income and taxpayer category)",
+     "Zakon o Poreznoj upravi čl. 17 st. 1–6 (office of registration, by kind of taxpayer)"
+    ],
+    "issue": "MH-685",
+    "note": "Finite-case material read by hand in the semantic entries (no candidate); its tool search (features schedules) is left to MH-685."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "Zakon o porezu na dohodak čl. 23 st. 1 (winnings up to 100,00 KM not income), čl. 23 st. 2 (base: every winning above 100,00 KM, odnosno an advertising prize-game winning above 1.000,00 KM), čl. 6 tač. 14 (no tax on advertising prize-game winnings up to 1.000,00 KM), čl. 5 tač. 10 (quiz prizes not income)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zpd-23.json",
+     "BihLaw/Discovery/FbihZpd23.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-zpd-23"
+    ],
+    "note": "One measure (the winning's value in fening, thresholds 10.000 and 100.000), the two features of the finite_case entry: overlaps none, gaps none, for every value and assignment. Needed three small reader extensions in run.py (MH-683, with tests): 'ne prelazi iznos od' read as at most, ', odnosno ' as a clause boundary for a clause citation, and the lead-in of a numbered list ('Porez na dohodak ne plaća se na:') for an item's outcome label."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak"
+    ],
+    "provisions": [
+     "čl. 27 st. 6 (work of at most 10 days, odnosno 80 hours, in a month, and pay of at most 250,00 KM)",
+     "čl. 6 tač. 7–9, čl. 10 st. 4 tač. 5 (shares or multiples of the average salary)",
+     "čl. 15 st. 6–8, čl. 20 st. 8, čl. 21 st. 5 (expenses as shares of income)",
+     "čl. 16 st. 2 (assets under 1.000,00 KM written off at once)",
+     "čl. 24 st. 1–3 (personal deductions and the dependant's income up to the basic deduction)",
+     "čl. 20 st. 9 (sale after three years from acquisition)",
+     "čl. 35 st. 3 (disability over 50%, ten months, 10% per person up to 50% of the tax)"
+    ],
+    "note": "Material the grid does not take, or takes with nothing to compare: čl. 27 st. 6 caps one duration in two units joined by 'odnosno' (10 days or 80 hours; units are never converted) and is the only rule with thresholds among the advance rules (st. 3–5 have none), so its relation to them is the specialis read in the semantic entry; čl. 6 tač. 7–9 and čl. 10 st. 4 tač. 5 compare a receipt with a share of another measure (the published average salary); expense shares and the tax reduction of čl. 35 st. 3 are computed outcomes; čl. 16 st. 2, čl. 20 st. 9 and čl. 24 are single rules on their measure with no second rule on the same measure in the act (the rulebook's alimony rule of čl. 21 against čl. 24 st. 3 is BIH-0483). Read by hand in the semantic entries."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 43 st. 5 (exempt property up to 2.500,00 KM, 1.000,00 KM, wages up to 300,00 KM)",
+     "čl. 45 (5% of the obligation, not less than 100,00 KM)",
+     "čl. 58 st. 4 (simplified insolvency for debts under 5.000,00 KM)",
+     "čl. 81–94b (fine ranges)",
+     "čl. 85 (declared obligation under 50% of the actual one)",
+     "čl. 82 (information more than 30 days late)",
+     "the deadlines in working or calendar days (čl. 8, 14, 17, 18, 21, 22, 38, 42, 50–54, 64–66, 70, 72, 76, 78)"
+    ],
+    "note": "Material the grid does not take: values assessed by the Tax Administration ('vrijednost procjenjuje Porezna uprava', čl. 43 st. 5) with no second rule on the same measure but the reference of čl. 54 st. 3 (a reading, semantic entry); a computed outcome with a floor (čl. 45); a measure against a share of another measure (čl. 85); fine ranges as outcomes with no measure in the conditions; periods computed from another date (service, discovery, a request). Read by hand in the semantic entries."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every provision of both laws, in particular ZPD čl. 24 st. 9, 27 st. 7–10, 36 st. 5, 51b; ZPU čl. 46 st. 3, 52 st. 3, 54 st. 3 and 13, 72, 77, 90–93"
+    ],
+    "note": "Read for conditions that can never hold together. ZPD čl. 24 st. 9 ('iz st. (8) i/ili (9)') governs st. 8 with 'i/ili'; čl. 27 st. 7 as printed applies to the st. 5 withholding (MH-664); the ranges of čl. 27 st. 8–10 have cases; ZPU čl. 54 st. 3 and 13, 46 st. 3, 52 st. 3 and 72 carry wrong references but no joined conditions that exclude each other (an empty exception, a period that does not exist, a self-reference, none of which empties the rule); čl. 51b, 77, 90–93 are deleted ('(brisano)'). ZPD čl. 2 st. 3 tač. 3 (residence in the Federation and pay from the federal or state budget for work outside the Federation) is satisfiable. No candidate."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZPU čl. 55 st. 2 (inserted by 40/10) and čl. 96 st. 2 (40/10) with čl. 99",
+     "ZPU čl. 97 and the other periods of the act; ZPD čl. 27 st. 1 and 10, 28 st. 2–3, 29 st. 4, 34 st. 3, 35 st. 7, 36 st. 1, 38, 48–50, 51a, 51c"
+    ],
+    "findings": [
+     "BIH-0597",
+     "BIH-0598"
+    ],
+    "note": "Čl. 55 st. 2 (a Government bylaw on handing seized property to the Federation) and čl. 96 st. 2 (the Minister's bylaw on opinions) were written by 40/10 (čl. 27 and 46, read on the register page) with 60 days 'od dana stupanja na snagu ovog zakona': read in the act, from 27 July 2002 (33/02 of 19 July 2002, čl. 99), the period ended on 25 September 2002, eight years before 40/10 (14 July 2010, in force 22 July 2010) wrote the duties (the pattern of BIH-0429, BIH-0447, BIH-0595): BIH-0597, BIH-0598. 40/10 restates no period of its own. Čl. 97 (30 days) is 33/02's own text and was meetable. Income tax law: the periods of čl. 48–50 are 10/08's own, čl. 51a and 51c 9/10's (the 2009 return by 30 April 2010, written before that day); the monthly and annual deadlines run from payments or periods the taxpayer controls; čl. 34 st. 3 is a reading (semantic entry), not proved impossible."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZPD čl. 2 st. 3–6 (rezident, nerezident, stalno mjesto poslovanja), 8 st. 1, 12 st. 3–4, 14 st. 3, 19 st. 5, 20 st. 2, 3, 9, 24 st. 3, 5",
+     "ZPU čl. 3 (definitions 1–14), 20 st. 1, 23 st. 1, 24 st. 1, 27 st. 1, 36 st. 1, 40 st. 1, 41 st. 1, 43 st. 1, 64 st. 1, 66 st. 7, 80 st. 1"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-porezu-na-dohodak corpus/fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The tool found 11 definitions (2 in the income tax law, 9 in the Tax Administration law), no circle and no pair of one term. Read by hand, also the definitions the tool does not parse ('smatra se', 'je'): each term is defined once in its scope; čl. 20 st. 3 ('Izuzetno … smatra se i') extends 'otuđenje' of st. 2 for transfers without payment, satisfiable together; ZPU 'porezni obveznik' (čl. 3 tač. 2) and the income tax law's taxpayer (čl. 2) are different acts' terms (controls). Resident and non-resident (čl. 2 st. 3–5) are two terms, not two definitions of one; they leave out the abode-without-residence case and overlap with st. 4 only under its 'Izuzetno' (semantic entry). No candidate."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZPD čl. 1 st. 1 (the manner of determining and paying income tax), čl. 2, 4, 27–37",
+     "ZPU čl. 1 (the basis for applying the tax laws; certain tax offences and their sanctions), čl. 2, 20, 36, 39, 43–63, 70–76"
+    ],
+    "note": "Express domains: ZPD čl. 1 st. 1 ('Ovim Zakonom propisuje se način utvrđivanja i plaćanja poreza na dohodak fizičkih lica'), ZPU čl. 1. Read for kinds of income without a payment rule (each kind of čl. 4 has its advance or withholding rule in čl. 27–34 and its place in čl. 37) and for procedures without an outcome (registration, returns, payment, enforcement, refunds and appeals each have one, with ZUP subsidiary under ZPU čl. 8 st. 11 and 15a st. 2). The abode-without-residence person (closed list of čl. 2 st. 1: no liability) and the breaches the deleted ZPU čl. 90–93 fined (ZPU čl. 1 defines 'određena' offences; čl. 80 st. 2) have an outcome. No candidate."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "ZPD čl. 46–53 with the amendments 9/10, 44/11, 7/13, 65/13; ZPU čl. 97–99 with 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+     "ZPD čl. 29 st. 5 (cites the ZPU as 33/02, 28/04) and čl. 45 (ZPU čl. 80–94 before 44/22)"
+    ],
+    "note": "Read for norms that may not govern at the same time. Each act is one consolidated version in corpus/; earlier versions are not in corpus/ and were not compared. The two candidates of BIH-0596 were both written by 7/13 and govern together from the day after its publication; BIH-0597 and BIH-0598 rest on the dates of 33/02 and 40/10 (gazette act lists, read in MH-683). ZPD čl. 46 (obligations arising before the act under the earlier rules), čl. 51a and 51c (2009 only), čl. 52 (the earlier wage tax law ends on 1 January 2009) and ZPU čl. 98–99 (the 1996 law ends on the day this one applies) are handovers with no overlap. The income tax law cites the Tax Administration law by its 2002/2004 gazettes (čl. 29 st. 5) and its penal range before 44/22 (čl. 45): read in the semantic entries. No meta.json of these acts carries a validity block, so no generated validity module was used."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole: the income tax rates and personal deductions are fixed per taxpayer, the expense shares of čl. 15 st. 6 are separate ceilings on separate kinds of expense, and the orders of application of ZPU čl. 39 and 63 rank claims on one amount rather than set floors on its parts (their clash is BIH-0596)."
+   }
+  ]
+ }
+}
