@@ -12,15 +12,15 @@ Acts: 287 (259 with extracted norms). Techniques: 10. Pairs: 2870.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 4 | 28 | 98 | 61 | 0 | 0 | 0 | 96 | 191 |
+| semantic | 3 | 28 | 98 | 62 | 0 | 0 | 0 | 96 | 191 |
 | finite_case | 5 | 28 | 134 | 111 | 0 | 0 | 8 | 1 | 278 |
 | threshold_grid | 5 | 28 | 153 | 79 | 2 | 4 | 15 | 1 | 265 |
-| dead_rule | 6 | 28 | 5 | 223 | 0 | 0 | 0 | 25 | 262 |
-| impossible_duty | 6 | 28 | 5 | 225 | 0 | 0 | 0 | 23 | 264 |
-| definition_defect | 4 | 0 | 27 | 1 | 0 | 0 | 0 | 255 | 32 |
+| dead_rule | 5 | 28 | 5 | 223 | 0 | 0 | 0 | 26 | 261 |
+| impossible_duty | 5 | 28 | 5 | 226 | 0 | 0 | 0 | 23 | 264 |
+| definition_defect | 3 | 0 | 27 | 1 | 0 | 0 | 0 | 256 | 31 |
 | gap | 5 | 28 | 5 | 227 | 0 | 0 | 0 | 22 | 265 |
-| temporal_scope | 5 | 28 | 5 | 235 | 0 | 0 | 0 | 14 | 273 |
-| joint_compliance | 5 | 28 | 150 | 81 | 0 | 6 | 17 | 0 | 264 |
+| temporal_scope | 4 | 28 | 5 | 236 | 0 | 0 | 0 | 14 | 273 |
+| joint_compliance | 4 | 28 | 150 | 82 | 0 | 6 | 17 | 0 | 264 |
 | amendment_regression | 2 | 0 | 34 | 0 | 0 | 103 | 122 | 26 | 36 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 287 (259 with extracted norms). Techniques: 10. Pairs: 2870.
 | health | 17 | 8 | 67 | 141 | 0 | 14 | 41 | 92 | 233 |
 | internal-affairs | 0 | 0 | 0 | 21 | 2 | 5 | 7 | 15 | 21 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 18 | 24 | 55 | 87 | 0 | 8 | 16 | 42 | 184 |
+| other | 12 | 24 | 55 | 91 | 0 | 8 | 16 | 44 | 182 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
@@ -51,7 +51,7 @@ Acts: 287 (259 with extracted norms). Techniques: 10. Pairs: 2870.
 | canton-posavski | 0 | 0 | 18 | 9 | 2 | 4 | 31 | 86 | 27 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 26 | 96 | 81 | 269 | 0 | 24 | 26 | 88 | 472 |
+| fbih | 20 | 96 | 81 | 273 | 0 | 24 | 26 | 90 | 470 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
 
@@ -124,7 +124,7 @@ Acts: 287 (259 with extracted norms). Techniques: 10. Pairs: 2870.
 | `fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine` | searched | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
-| `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | unsupported |
+| `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | stale | stale | searched | partial | searched | stale | partial | partial | unsupported |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
 | `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | partial | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/pravilnik-o-poreznim-prijavama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -358,5 +358,6 @@ Acts: 287 (259 with extracted norms). Techniques: 10. Pairs: 2870.
 - `documentation/screening/mh-683.json (MH-683)`
 - `documentation/screening/mh-685.json (MH-685)`
 - `documentation/screening/mh-688.json (MH-688)`
+- `documentation/screening/mh-692.json (MH-692)`
 
-Findings named by `searched` entries (new or related): 238.
+Findings named by `searched` entries (new or related): 243.
