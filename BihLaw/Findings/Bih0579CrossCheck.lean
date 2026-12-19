@@ -235,6 +235,23 @@ theorem conflict : GenuineConflict rulebookPermission lawProhibition :=
   ⟨witness, collide,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
+/-- Added after the comparison with the first module (MH-677): its witness class, an import on the
+Agency's consent in the case of čl. 14 st. 1 tač. a (urgently needed for a clinical centre's work), by a
+registered wholesaler, collides here too. That case does not depend on how tač. c is read; the urgency
+is the Agency's assessment, made when it consents. -/
+def witnessUrgent : Situation := { witness with date := 20261219, case := .urgentForHospital }
+
+theorem collide_urgent : Collide rulebookPermission lawProhibition witnessUrgent := by
+  refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨⟨true⟩, rfl, ?_⟩⟩
+  · exact ⟨by decide, rfl, rfl, rfl, trivial, trivial, rfl, rfl⟩
+  · intro e he; cases he
+  · exact ⟨by decide, rfl, rfl⟩
+  · intro e he
+    simp [lawProhibition] at he
+    subst he
+    simp [witnessUrgent, witness]
+  · simp [lawProhibition]
+
 /-- The law's exception is not what the conflict rests on: for a humanitarian device the law's
 prohibition does not apply (and the rulebook leaves it to the entity ministries). -/
 theorem humanitarian_not_forbidden (s : Situation) (h : s.humanitarian = true) :
