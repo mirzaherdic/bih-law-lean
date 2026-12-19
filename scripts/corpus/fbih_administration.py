@@ -11,7 +11,7 @@ lines broken inside a sentence and one section title printed on two lines ("JOIN
 split. Paragraphs are not numbered ("line_paragraphs": each line that is not a list item "1)", "a)" is a paragraph).
 
 The build is procurement.py's (build_act): the lines are cut between "start" and "end_line", split into articles and
-written with meta.json. No amending act was found (corpus/SOURCES.md, MH-513). Python 3 standard library only.
+written with meta.json. No amending act was found (corpus/sources/fbih.md, MH-513). Python 3 standard library only.
 """
 import argparse
 import sys
@@ -50,7 +50,7 @@ NOTES = [
     "Text: the Government of FBiH's old register of laws, which links the law only as a PDF "
     "(fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf, Bosnian; scripts/corpus/fbih_administration.py), its copy "
     "of the law as published, not a gazette page; the Croatian PDF (26hrv.pdf) was not used. Not consolidated: no "
-    "amending act found (corpus/SOURCES.md, MH-513).",
+    "amending act found (corpus/sources/fbih.md, MH-513).",
     "The act lists of Službene novine FBiH 2005–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match "
     "'ORGANIZACIJI ORGANA UPRAVE' --match 'ORGANIZACIJI UPRAVE' --match 'ORGANA UPRAVE U FEDERACIJI' --match 'ZAKON O "
     "UPRAVI', read 2026-12-17, MH-513) list the law (35/05, 20. 6. 2005) and two rulebooks of the Federal Ministry of "

@@ -13,7 +13,7 @@ page.
 The gazette pages are read from the Wayback Machine's copies of the PDFs the Ministry for European Integration and
 International Cooperation (vladars.net, folder mper/PAO/Documents) and the Ministry of Finance (mf/Documents,
 mf/PAO/PublishingImages) posted; vladars.net itself is unreachable from the runner. The Tax Administration of RS (poreskaupravars.org) posts gazette copies of these laws too, but as scans with
-no text layer (JBIG2 images), which this recipe cannot read; they are listed in corpus/SOURCES.md.
+no text layer (JBIG2 images), which this recipe cannot read; they are listed in corpus/sources/rs.md.
 
   zakon-o-poreskom-postupku-republike-srpske  Zakon o poreskom postupku Republike Srpske 78/20, 37/22.
   zakon-o-porezu-na-dobit                     Zakon o porezu na dobit 94/15, 1/17, 58/19, 48/24, 114/25.

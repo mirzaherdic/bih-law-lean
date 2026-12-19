@@ -119,7 +119,7 @@ def category(name, inp):
     cmd = re.sub(r"^(?:\s*(?:cd|export|source|set)\b[^;&|]*(?:&&|;)\s*)+", "", inp.get("command") or "")
     for pattern, label in [
             (INSTRUCTION_RE.pattern, "instruction files"), (r"corpus/README\.md", "corpus/README.md"),
-            (r"SOURCES\.md", "corpus/SOURCES.md"), (r"FINDINGS\.md", "FINDINGS.md"),
+            (r"SOURCES\.md", "corpus/SOURCES.md"), (r"corpus/sources/", "corpus/sources/"), (r"FINDINGS\.md", "FINDINGS.md"),
             (r"docs/progress\.md", "docs/progress.md"), (r"\bscripts/[\w/]+\.py", None),
             (r"findings\.json", "ad-hoc: findings.json"), (r"articles\.jsonl", "ad-hoc: articles.jsonl"),
             (r"norms\.jsonl", "ad-hoc: norms.jsonl"), (r"lint\.json", "ad-hoc: lint.json"),

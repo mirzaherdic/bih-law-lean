@@ -10,7 +10,7 @@ after checking that every inserted text appears word for word in the amending ac
 sluzbenilist.ba). --offline re-splits the originals already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 
 Scope (MH-58): the bylaws the four administrative procedure laws in corpus/ call for ("propisuje", "propisat će",
-"donijet će"). The list, with the bylaws that are not freely available, is in corpus/INDEX.md and corpus/SOURCES.md.
+"donijet će"). The list, with the bylaws that are not freely available, is in corpus/INDEX.md and corpus/sources/.
 """
 import argparse
 import json

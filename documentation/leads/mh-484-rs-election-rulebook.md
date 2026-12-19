@@ -22,7 +22,7 @@ two rulebooks under čl. 87: the first, 2/22 (17. 1. 2022), and the one ingested
 - Likely, not certain: they apply from **25. 1. 2022**, the eighth day after 2/22 was published, if 2/22's final article
   reads as the only copy found (a consolidation in the style of a commercial database on the site of the private University
   of Bijeljina, ubn.rs.ba: čl. 9 'ступа на снагу осмог дана од дана објављивања'). That copy is not an official source; 2/22
-  is not in `corpus/` (corpus/SOURCES.md, MH-484). A gazette page or the Ministry's signed copy of 2/22 would settle it.
+  is not in `corpus/` (corpus/sources/rs.md, MH-484). A gazette page or the Ministry's signed copy of 2/22 would settle it.
 - The RS norms BIH-0327 cites (čl. 81 st. 1 tač. 2 and 3) were further changed by 107/24 (in force on the eighth day after
   12. 12. 2024): a dating of the finding needs both dates.
 - Law čl. 147 tač. 4 required the rulebook within one year of the law's entry into force (the law 67/20 was published on

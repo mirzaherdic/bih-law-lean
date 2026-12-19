@@ -18,7 +18,7 @@
   fbih-land-register Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine (19/03), Government register, with 54/04 and
                      61/22 (the newer register) applied by amend.py.
 
-Not ingested here (corpus/SOURCES.md, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389,
+Not ingested here (corpus/sources/, 'Property and inheritance laws (MH-135)'): the RS Zakon o stvarnim pravima (MH-389,
 scripts/corpus/rs_property.py), the RS Zakon o nasljeđivanju (MH-390,
 scripts/corpus/rs_inheritance.py) and the older RS land register laws (MH-391: the RS
 Zakon o premjeru i katastru Republike Srpske is built by rs_cadastre.py; the Zakon o zemljišnim knjigama Republike Srpske by

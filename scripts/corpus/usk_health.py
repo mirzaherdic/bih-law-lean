@@ -5,7 +5,7 @@ Službeni glasnik USK.
   python3 scripts/corpus/usk_health.py [--offline] [--only SLUG]
 
 The canton has one law in the field of health care, found by searching the text of every issue of the gazette in
-the archive (MH-150; see corpus/SOURCES.md, "Unsko-sanski kanton: health care laws"):
+the archive (MH-150; see corpus/sources/canton-unsko-sanski.md, "Unsko-sanski kanton: health care laws"):
 
   * Zakon o uvjetima za rad Kantonalne bolnice, 12/17 (5 July 2017, item 460; no amending law to 28/26);
 

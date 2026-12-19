@@ -5,7 +5,7 @@ MH-395, MH-400, MH-401, MH-411, MH-416, MH-425).
   python3 scripts/corpus/health_insurance_bylaws.py [--offline] [--only SLUG] [--list]
 
 Scope: the main bylaws (rulebooks) of the laws ingested by MH-123/MH-340/MH-341 that are freely available from an
-official source. The survey of the four legal orders, with what could not be read and why, is in corpus/SOURCES.md
+official source. The survey of the four legal orders, with what could not be read and why, is in corpus/sources/
 ("Health insurance bylaws (MH-124)", "Health insurance bylaws, part 2 (MH-395)" and "… part 3 (MH-416)").
 
 Sources:
@@ -755,7 +755,7 @@ ACTS = [
                     "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."},
         "transcription_note": "The Fund's PDF (pages 39–43 of the issue) was printed with 'Microsoft: Print To PDF': "
                               "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
-                              "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
+                              "extractor reads them (corpus/sources/rs.md, MH-395). The text was transcribed by hand from "
                               "renderings of the pages (scripts/corpus/render_outlines.py --text, which draws the "
                               "outlines and the glyphs of the text layer, MH-416)",
         "start": "На основу члана 39. став 4. и члана 101. тачка 3) Закона о обавезном здравственом осигурању",
@@ -777,7 +777,7 @@ ACTS = [
             "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
             "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
             "API on 2026-12-16). No other copy was found: the Fund's old folder holds only the March 2023 draft "
-            "(corpus/SOURCES.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
+            "(corpus/sources/rs.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
             "rulebooks.",
             "Not ingested: the form Прилог 1 (ПРИЈЕДЛОГ ЗА СТАВЉАЊЕ ЛИЈЕКА НА ЛИСТУ ЛИЈЕКОВА ИЛИ ПРОГРАМ ЛИЈЕКОВА, pp. "
             "42–43), which čl. 4 st. 1 names; 98/26 prints a new one after its čl. 2 (pp. 18–19, also not ingested).",
@@ -825,7 +825,7 @@ ACTS = [
                     "note": "The comparison found no letter read differently: the hand transcription was left unchanged (MH-455)."},
         "transcription_note": "The Fund's PDF (pages 20–28 of the issue) was printed with 'Microsoft: Print To PDF': "
                               "the Cyrillic letters are drawn as vector outlines and are not text, so no text "
-                              "extractor reads them (corpus/SOURCES.md, MH-395). The text was transcribed by hand from "
+                              "extractor reads them (corpus/sources/rs.md, MH-395). The text was transcribed by hand from "
                               "renderings of the pages (scripts/corpus/render_outlines.py --text, which draws the "
                               "outlines and the glyphs of the text layer, MH-416). The sign between '85,6 mm' and "
                               "'53,98 mm' in čl. 25 st. 2 is drawn as an outline too (a small raised dot, transcribed "
@@ -868,7 +868,7 @@ ACTS = [
             "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
             "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
             "API on 2026-12-16). No other copy was found: the Fund's old folder holds only the March 2023 draft "
-            "(corpus/SOURCES.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
+            "(corpus/sources/rs.md, MH-395), and the National Assembly and the Government do not publish the Fund's "
             "rulebooks.",
             "Not ingested: the forms Прилог 1 (application for compulsory health insurance, образац ПР-1, čl. 8 st. 2), "
             "Прилог 2 (request for issuing or replacing the card, čl. 27 st. 1), Прилог 3 (confirmation of receipt of "
@@ -928,7 +928,7 @@ ACTS = [
                             "transcription was left unchanged, and the spellings kept as printed (below) are the "
                             "machine's reading too (MH-461)."},
         "transcription_note": "The Fund's PDF (pages 15–31 of the issue) is a scan traced to filled vector paths: it "
-                              "has no text layer and no images, so no text extractor reads it (corpus/SOURCES.md, "
+                              "has no text layer and no images, so no text extractor reads it (corpus/sources/rs.md, "
                               "MH-395, MH-416). The text was transcribed by hand from renderings of the pages "
                               "(scripts/corpus/render_outlines.py, which skips the white page background; column crops "
                               "at scale 3.5, every column proofread a second time at scale 5; MH-425)",
@@ -944,7 +944,7 @@ ACTS = [
             "it entered into force are completed (čl. 27).",
             "Text: the gazette pages as posted by the Health Insurance Fund of RS (Fond zdravstvenog osiguranja "
             "Republike Srpske) on its page 'Propisi → Pravilnici' (" + FUND_LIST + ", read through the site's WordPress "
-            "API on 2026-12-16). No other copy was found (corpus/SOURCES.md, MH-395, MH-416, MH-425): the Fund's old "
+            "API on 2026-12-16). No other copy was found (corpus/sources/rs.md, MH-395, MH-416, MH-425): the Fund's old "
             "folder holds the 2017 amending rulebook (58/17), which shares no sentence with this text, and forms; no "
             "copy of 51/23 was found; the National Assembly and the Government do not publish the Ministry's "
             "rulebooks.",
@@ -1005,7 +1005,7 @@ ACTS = [
             "prints it in Serbian (Cyrillic), Bosnian and Croatian; the Bosnian text is taken.",
             "Amendments: the act lists of Službene novine FBiH 2002–2007 (gazette_toc.py --gazette fbih --match "
             "'OSTVARIVANJA PRAVA IZ OBAVEZNOG', read 2026-12-16, MH-395) list only 31/02 itself, and those of 2008–2026 "
-            "(read in MH-124, corpus/SOURCES.md 'Health insurance bylaws (MH-124)') list 20/19 as the only act "
+            "(read in MH-124, corpus/sources/several.md 'Health insurance bylaws (MH-124)') list 20/19 as the only act "
             "amending it.",
         ],
         "append_to_previous": ["30/97 i 7/02), federalni ministar zdravstva", "Federalni zavod osiguranja i reosiguranja) "
@@ -1189,7 +1189,7 @@ ACTS = [
             "BiH and Zakon o upravi, 10 February 2017; in force on the eighth day after publication (čl. 14 st. 1). "
             "Službeni glasnik BiH 16/17 (7. 3. 2017). It repealed the Pravilnik o načinu ostvarivanja zdravstvenog "
             "osiguranja i zdravstvene zaštite osoba kojima je priznata međunarodna zaštita u Bosni i Hercegovini (54/10; "
-            "čl. 14 st. 2). The state has no health insurance law (corpus/SOURCES.md, 'Health insurance laws (MH-123)'): "
+            "čl. 14 st. 2). The state has no health insurance law (corpus/sources/several.md, 'Health insurance laws (MH-123)'): "
             "this rulebook makes the Ministry the payer of contributions for refugees and persons under subsidiary "
             "protection to the health insurance funds of RS, FBiH (cantonal institutes) and Brčko District, whose laws "
             "then govern their rights (čl. 5, 6).",

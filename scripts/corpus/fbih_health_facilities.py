@@ -203,7 +203,7 @@ NOTES = [
     "dental chamber, a professional body under the Zakon o stomatološkoj djelatnosti) with its notice of 12. 1. 2026 "
     "(" + AMENDMENT["url"] + ", read 2026-12-17): a typed copy exported with smallpdf (text layer), headed 'Službene "
     "novine Federacije BiH, broj 1/26', with the Ministry's number, date and the minister's signature ('s. r.'), not "
-    "the gazette pages (corpus/SOURCES.md, MH-516). With the Bosnian text of 5/20 (MH-524) the whole act is in one "
+    "the gazette pages (corpus/sources/fbih.md, MH-516). With the Bosnian text of 5/20 (MH-524) the whole act is in one "
     "language. The chamber's notice says the two rulebooks were published on 6. 1. 2026 and enter into force on the day "
     "of publication; the act lists date 1/26 9. 1. 2026, and the copy's čl. 21 says the eighth day after publication: "
     "the copy's words are used.",

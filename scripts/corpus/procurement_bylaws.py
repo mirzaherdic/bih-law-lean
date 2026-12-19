@@ -8,11 +8,11 @@ Scope: BiH has one public procurement law for every level, the state Zakon o jav
 corpus/state/zakon-o-javnim-nabavkama), so its bylaws are state acts that bind the contracting authorities of FBiH, RS
 and Brčko District too; the entities and Brčko have no procurement law of their own and so no procurement bylaws.
 The bylaws were listed from the act lists of Službeni glasnik BiH 2014–2026 (gazette_toc.py, MH-111; see
-corpus/SOURCES.md "Public procurement bylaws (MH-111)", which also lists those not ingested and why). This file
+corpus/sources/state.md "Public procurement bylaws (MH-111)", which also lists those not ingested and why). This file
 records, per ingested bylaw, its source, how the act is cut out of it and every correction, so the ingest can be
 repeated when a bylaw is amended (roadmap phase 6). MH-307 added the rest of the procurement bylaws and the one
 concession bylaw with a free official text, the state Pravilnik o registru ugovora o koncesijama (55/12; the
-survey of the concession bylaws of the four legal orders is in corpus/SOURCES.md "Concession bylaws (MH-307)").
+survey of the concession bylaws of the four legal orders is in corpus/sources/ "Concession bylaws (MH-307)").
 
 Sources: the act pages of Službeni glasnik BiH on sluzbenilist.ba (free HTML), as for the state tax bylaws
 (tax_bylaws.py). The act page of the Uputstvo za pripremu modela tenderske dokumentacije i ponuda (90/14) holds no

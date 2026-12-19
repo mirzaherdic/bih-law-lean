@@ -45,7 +45,7 @@
                       imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti (90/17); two
                       articles printed "Član 10." kept as published.
 
-Scope and choice: corpus/SOURCES.md, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
+Scope and choice: corpus/sources/, 'Banking and AML bylaws (MH-118)', lists the bylaws found in the act lists of the
 three gazettes and which were left for MH-321. Brčko District has no banking or AML bylaws of its own: its
 Zakon o bankama leaves licensing and supervision to the two entity banking agencies (čl. 2, 9), whose decisions apply to
 the banks they licensed, and AML is a state matter.
