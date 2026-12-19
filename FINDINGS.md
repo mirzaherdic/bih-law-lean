@@ -6571,7 +6571,7 @@ Found in MH-162 (Posavski internal affairs candidate search). Related to BIH-039
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **61** · reference to a deleted provision: **14** · repeated word: **15**
+Total: broken reference to another act: **1** · broken internal reference: **65** · reference to a deleted provision: **14** · repeated word: **19**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -6643,6 +6643,19 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00084 (probable, broken internal reference) čl. 55: “članka 22. stavak (2)” → čl. 22 st. 2. canton-posavski/zakon-o-obrazovanju-odraslih čl. 22 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOObrazovanjuOdraslih.lint_00084`
+
+### corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske
+
+broken internal reference: 4 · repeated word: 4
+
+- LINT-00092 (probable, broken internal reference) čl. 180: “ članak 92. stavak 8)” → čl. 92 st. 8. canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske čl. 92 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00092`
+- LINT-00093 (probable, broken internal reference) čl. 180: “ članak 91.stavak 12)” → čl. 91 st. 12. canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske čl. 91 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00093`
+- LINT-00094 (probable, broken internal reference) čl. 183: “ članak 92. stavak 3), 5), i 7)” → čl. 92 st. 5. canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske čl. 92 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00094`
+- LINT-00095 (probable, broken internal reference) čl. 183: “ članak 92. stavak 3), 5), i 7)” → čl. 92 st. 7. canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske čl. 92 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00095`
+- LINT-00096 (probable, repeated word) čl. 69: “posebnih posebnih”. 'posebnih posebnih' in čl. 69 st. 5, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00096`
+- LINT-00097 (probable, repeated word) čl. 122: “struke struke”. 'struke struke' in čl. 122 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00097`
+- LINT-00098 (probable, repeated word) čl. 177: “povjeri povjeri”. 'povjeri povjeri' in čl. 177, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00098`
+- LINT-00099 (probable, repeated word) čl. 180: “slobodan slobodan”. 'slobodan slobodan' in čl. 180, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00099`
 
 ### corpus/canton-posavski/zakon-o-visokom-obrazovanju
 
