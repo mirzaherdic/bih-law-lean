@@ -4,6 +4,7 @@ import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihZor38
+import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
 import BihLaw.Discovery.Odvi9
