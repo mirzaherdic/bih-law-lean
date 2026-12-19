@@ -48,13 +48,19 @@ reacting and the organisation of the system, not which events need not be report
 
 **Conditions of tač. e, as encoded.** An adverse event in the sense of čl. 4 tač. 2 (an undesired action
 of the device, or an inaccuracy in labelling or instructions, that could cause or caused death or a
-serious deterioration of health); expected and foreseeable; and all four of 1) to 4), read as cumulative
+serious deterioration of health); expected and foreseeable, which "ako su" spells out as items 1) to 4);
+and all four of 1) to 4), read as cumulative
 (the list has no 'ili', and "ako su" introduces conditions of one exemption; the cumulative reading is the
 narrower one, and the witness meets all four, so the alternative reading only widens the exemption).
 Addressee: the manufacturer. čl. 10 sits in part II, "ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE", and
 its st. 2 speaks to the manufacturer; whether it also frees other participants (health workers, traders,
 whom čl. 33 st. 1 orders to report any adverse event within 24 hours) is left open: the witness is a
-manufacturer, which the law's "svako pravno … lice" reaches. The clinical expert of st. 2 is a step of the
+manufacturer, which the law's "svako pravno … lice" reaches. Items 1) and 3) are facts (the labelling,
+the technical file); items 2) and 4) are clinical judgements, `OpenTerm`s, and the conflict theorem takes
+them as determined. (The blind version, commit d405d4bf, wrote the lead-in "očekivane i predvidljive" and
+all four items as `Bool` fields the witness set to `true`; after the comparison with the first module,
+items 2) and 4) were made open terms, as `formalizing.md` requires, and the lead-in is read through the
+items. Nothing else changed.) The clinical expert of st. 2 is a step of the
 manufacturer's decision, not a condition of the exemption; the witness may meet it. On or after the
 rulebook's entry into force (čl. 37: the eighth day after publication on 30. 7. 2012, i.e. 7. 8. 2012).
 
@@ -106,16 +112,10 @@ structure Situation where
   discoveredOrSuspected : Bool
   /-- in the course of the person's work (law čl. 72 st. 1 "pri svom radu") -/
   inWork : Bool
-  /-- expected and foreseeable (rulebook čl. 10 st. 1 tač. e) -/
-  expectedForeseeable : Bool
   /-- 1) clearly stated in the product's labelling -/
   statedInLabelling : Bool
-  /-- 2) clinically well known as expected, with qualitative and quantitative predictability -/
-  clinicallyWellKnown : Bool
   /-- 3) documented in the technical documentation with a risk assessment -/
   documentedInTechFile : Bool
-  /-- 4) clinically acceptable in terms of benefit to the individual patient -/
-  clinicallyAcceptable : Bool
 
 /-- What is done: the event is reported to the Agency or not. -/
 structure Conduct where
@@ -129,6 +129,20 @@ def pravilnik (article : String) : Source :=
   { jurisdiction := .state, rank := .bylaw,
     act := "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
     gazette := "Službeni glasnik BiH 58/12", article }
+
+/-- Rulebook čl. 10 st. 1 tač. e item 2. -/
+def clinicallyWellKnown : OpenTerm Situation :=
+  { term := "klinički dobro poznate kao očekivane uz određenu kvalitativnu i kvantitativnu predvidljivost kad se proizvod koristi i radi kako je predviđeno"
+    source := pravilnik "čl. 10 st. 1 tač. e"
+    decidedBy := "the manufacturer with a clinical expert (čl. 10 st. 2), under the Agency's supervision"
+    why := "whether an event is clinically well known as expected, with some predictability, is a clinical judgement" }
+
+/-- Rulebook čl. 10 st. 1 tač. e item 4. -/
+def clinicallyAcceptable : OpenTerm Situation :=
+  { term := "klinički prihvatljivi u smislu koristi za pojedinačnog pacijenta"
+    source := pravilnik "čl. 10 st. 1 tač. e"
+    decidedBy := "the manufacturer with a clinical expert (čl. 10 st. 2), under the Agency's supervision"
+    why := "whether an event is clinically acceptable against the benefit to the patient is a clinical judgement" }
 
 /-- Law čl. 72 st. 1 with čl. 121 st. 1: "… svako pravno i fizičko lice koje pri svom radu otkrije
 neželjene efekte lijeka ili na njih posumnja, dužno je o tome izvijestiti Agenciju …", applied "na
@@ -145,40 +159,41 @@ def lawDuty : Norm Situation Conduct :=
 /-- Rulebook čl. 10 st. 1 tač. e with čl. 4 tač. 2: "Neželjene pojave koje nije potrebno prijavljivati su:
 … e) očekivane i predvidljive neželjene pojave, ako su: 1) …; 2) …; 3) …; 4) …". Conditions: an adverse
 event of čl. 4 tač. 2 (undesired action or labelling inaccuracy, with the potential for death or serious
-deterioration), expected and foreseeable, meeting 1) to 4), the manufacturer, on or after 7. 8. 2012.
+deterioration), meeting 1) to 4) (2 and 4 open terms), the manufacturer, on or after 7. 8. 2012.
 Allowed: not reporting. -/
 def rulebookExemption : Norm Situation Conduct :=
   { source := pravilnik "čl. 10 st. 1 tač. e (with čl. 4 tač. 2)"
     enacted := 20120807
     scope := fun s => 20120807 ≤ s.date ∧ s.medicalDevice = true ∧
       (s.undesiredEffect = true ∨ s.labellingInaccuracy = true) ∧ s.seriousPotential = true ∧
-      s.person = .manufacturer ∧ s.expectedForeseeable = true ∧ s.statedInLabelling = true ∧
-      s.clinicallyWellKnown = true ∧ s.documentedInTechFile = true ∧ s.clinicallyAcceptable = true
+      s.person = .manufacturer ∧ s.statedInLabelling = true ∧ clinicallyWellKnown.Holds s ∧
+      s.documentedInTechFile = true ∧ clinicallyAcceptable.Holds s
     deontic := .permission fun _ c => c.reports = false }
 
 /-- The witness: on 1. 6. 2015 a manufacturer learns, in its work, that its device caused in a patient a
-serious deterioration of health that is a known side effect of the device: expected and foreseeable,
-clearly stated in the labelling, clinically well known with its rate, documented with a risk assessment
-in the technical file, and clinically acceptable for the benefit to the patient. The rulebook frees the
+serious deterioration of health that is a known side effect of the device: clearly stated in the
+labelling and documented with a risk assessment in the technical file; if it is clinically well known as
+expected and clinically acceptable for the patient (items 2 and 4, open terms taken as a hypothesis), the rulebook frees the
 manufacturer from reporting it (čl. 10 st. 1 tač. e); the law obliges every legal person that discovers an
 undesired effect of a device in its work to report it (čl. 72 st. 1 with čl. 121 st. 1). -/
 def witness : Situation :=
   { date := 20150601, medicalDevice := true, undesiredEffect := true, labellingInaccuracy := false,
     seriousPotential := true, person := .manufacturer, discoveredOrSuspected := true, inWork := true,
-    expectedForeseeable := true, statedInLabelling := true, clinicallyWellKnown := true,
-    documentedInTechFile := true, clinicallyAcceptable := true }
+    statedInLabelling := true, documentedInTechFile := true }
 
-theorem collide : Collide rulebookExemption lawDuty witness := by
+theorem collide (hdet : Determined [clinicallyWellKnown, clinicallyAcceptable] witness) :
+    Collide rulebookExemption lawDuty witness := by
   refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨⟨false⟩, rfl, ?_⟩⟩
-  · exact ⟨by decide, rfl, Or.inl rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
+  · exact ⟨by decide, rfl, Or.inl rfl, rfl, rfl, rfl, hdet _ (by simp), rfl, hdet _ (by simp)⟩
   · intro e he; cases he
   · exact ⟨by decide, rfl, rfl, rfl, rfl⟩
   · intro e he; cases he
   · simp [lawDuty]
 
 /-- A bylaw against its law, neither yielding: no reconciling rule decides it. -/
-theorem conflict : GenuineConflict rulebookExemption lawDuty :=
-  ⟨witness, collide, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+theorem conflict (hdet : Determined [clinicallyWellKnown, clinicallyAcceptable] witness) :
+    GenuineConflict rulebookExemption lawDuty :=
+  ⟨witness, collide hdet, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Wherever the exemption frees a manufacturer from reporting an undesired action of the device that it
 discovered in its work, the law obliges it to report. -/

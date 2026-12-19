@@ -54,9 +54,11 @@ Agencije"); the Agency's expert assessment that the import is justified made ("u
 procijeni da je navedeni uvoz opravdan"); not humanitarian aid and not for a clinical investigation
 (čl. 14 st. 2); on or after the rulebook's entry into force (čl. 18: the eighth day after publication on
 11. 9. 2012, i.e. 19. 9. 2012). The importer may be any legal or natural person. The assessment is the
-Agency's own act, made when it approves the import, like the consent of st. 2; the witness posits that it
-was made, and no one but the Agency is asked to decide what is "opravdan". It is therefore a fact of the
-situation (`agencyAssessedJustified`), not an `OpenTerm` the proof would determine. The reference to
+Agency's expert judgement, for which the rulebook gives no criteria: an `OpenTerm` (`justified`), and the
+conflict theorem takes `Determined [justified] witness` as a hypothesis. (The blind version, commit
+d405d4bf, wrote it as a `Bool` field the witness set to `true`, reasoning that the assessment is the Agency's
+own act; after the comparison with the first module it was changed to an open term, as `formalizing.md`
+requires for a condition only a body can decide. Nothing else changed.) The reference to
 "člana 15. stav (1) tačka c)" (čl. 15 has no paragraphs: its tač. c, the end user's statement of
 justification) only lifts a condition; nothing turns on it.
 
@@ -103,8 +105,6 @@ structure Situation where
   importer : Importer
   /-- the director of the Agency has approved the import (rulebook čl. 13 st. 7) -/
   directorApproval : Bool
-  /-- the Agency has assessed the import as justified, its own expert act (rulebook čl. 13 st. 7) -/
-  agencyAssessedJustified : Bool
 
 /-- What is done: the device is imported or not. -/
 structure Conduct where
@@ -118,6 +118,13 @@ def pravilnik (article : String) : Source :=
   { jurisdiction := .state, rank := .bylaw,
     act := "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
     gazette := "Službeni glasnik BiH 71/12, ispravka 64/13", article }
+
+/-- Rulebook čl. 13 st. 7: "ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan". -/
+def justified : OpenTerm Situation :=
+  { term := "ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan"
+    source := pravilnik "čl. 13 st. 7"
+    decidedBy := "the Agency for Medicinal Products and Medical Devices of BiH, before its director approves the import"
+    why := "whether an import is justified is an expert judgement for which the rulebook gives no criteria" }
 
 /-- Law čl. 108 st. 2 with čl. 107 and čl. 108 st. 1: "Zabranjen je … promet medicinskih sredstava koja
 nisu upisana u registar medicinskih sredstava koji vodi Agencija", where promet includes "uvoz".
@@ -141,24 +148,25 @@ def rulebookPermission : Norm Situation Conduct :=
   { source := pravilnik "čl. 13 st. 7"
     enacted := 20120919
     scope := fun s => 20120919 ≤ s.date ∧ s.medicalDevice = true ∧ s.registered = false ∧
-      s.classI = true ∧ s.directorApproval = true ∧ s.agencyAssessedJustified = true ∧
+      s.classI = true ∧ s.directorApproval = true ∧ justified.Holds s ∧
       s.humanitarian = false ∧ s.clinicalInvestigation = false
     deontic := .permission fun _ c => c.imports = true }
 
 /-- The witness: on 1. 3. 2014 a trading company that is neither a registered wholesaler nor a health
 institution imports a Class I medical device not entered in the Agency's register (not humanitarian aid,
-not for a clinical investigation), after the Agency assessed the import as justified and its director
-approved it. Čl. 13 st. 7 of the rulebook allows the import; čl. 108 st. 2 of the law, with čl. 107 and
+not for a clinical investigation), after the Agency assessed the import as justified (the open term, taken as
+a hypothesis) and its director approved it. Čl. 13 st. 7 of the rulebook allows the import; čl. 108 st. 2 of the law, with čl. 107 and
 čl. 108 st. 1, forbids the trade, import included, in any unregistered device, and its only exception
 (čl. 87 st. 2, humanitarian origin) does not hold. -/
 def witness : Situation :=
   { date := 20140301, medicalDevice := true, registered := false, classI := true,
     humanitarian := false, clinicalInvestigation := false, importer := .otherLegalPerson,
-    directorApproval := true, agencyAssessedJustified := true }
+    directorApproval := true }
 
-theorem collide : Collide rulebookPermission lawProhibition witness := by
+theorem collide (hdet : Determined [justified] witness) :
+    Collide rulebookPermission lawProhibition witness := by
   refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨⟨true⟩, rfl, ?_⟩⟩
-  · exact ⟨by decide, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
+  · exact ⟨by decide, rfl, rfl, rfl, rfl, hdet _ (List.mem_singleton.2 rfl), rfl, rfl⟩
   · intro e he; cases he
   · exact ⟨by decide, rfl, rfl⟩
   · intro e he
@@ -169,14 +177,16 @@ theorem collide : Collide rulebookPermission lawProhibition witness := by
 
 /-- A bylaw against its law, neither yielding: no reconciling rule decides it. The law prevails
 (superior), and the rulebook is unlawful where it allows the import. -/
-theorem conflict : GenuineConflict rulebookPermission lawProhibition :=
-  ⟨witness, collide, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+theorem conflict (hdet : Determined [justified] witness) :
+    GenuineConflict rulebookPermission lawProhibition :=
+  ⟨witness, collide hdet, unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- The importer does not matter: a natural person importing under st. 7 collides too. -/
-theorem collide_naturalPerson :
+theorem collide_naturalPerson
+    (hdet : Determined [justified] { witness with importer := .naturalPerson }) :
     Collide rulebookPermission lawProhibition { witness with importer := .naturalPerson } := by
   refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩, ⟨⟨true⟩, rfl, ?_⟩⟩
-  · exact ⟨by decide, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
+  · exact ⟨by decide, rfl, rfl, rfl, rfl, hdet _ (List.mem_singleton.2 rfl), rfl, rfl⟩
   · intro e he; cases he
   · exact ⟨by decide, rfl, rfl⟩
   · intro e he
