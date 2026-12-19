@@ -250,3 +250,11 @@ outcomes and deduplicated raw leads. Nothing is parsed into a schedule automatic
 text and reread every lead. The representative batch (11 acts, 8 domains, two new schedules on the state Pravilnik o
 kontroli i ograničenoj provjeri indirektnih poreza čl. 18) found no new candidate; counted measures (days, persons)
 wait for MH-525. `documentation/bulk/README.md`.
+
+## The BiH law repositories (MH-659)
+
+Lexifina also publishes BiH law as git histories (`lexifina/bosnia-and-herzegovina-law`, `bosnia-federation-law`,
+`bosnia-republika-srpska-law`, `bosnia-brcko-law` and five cantons). `documentation/lexifina/mh-659.md` compares them
+with this corpus, its findings and methods, and covers their licences. `scripts/lexifina/compare_bih.py` repeats the
+comparison from local clones: overlap of acts, amending acts in Lexifina's gazette indexes that our `meta.json` does
+not name, and laws we lack. No text and no code is taken from them.
