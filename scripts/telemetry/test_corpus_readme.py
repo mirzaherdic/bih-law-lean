@@ -4,8 +4,8 @@ unchanged, to corpus/conventions/ and corpus/notes/ (MH-638).
   python3 -m unittest discover -s scripts/telemetry
 
 `corpus_readme_blocks.json` has one entry per block (paragraph, top-level list item, heading, code fence) of
-corpus/README.md before the split (origin/main dfcf5107): its opening words, the SHA-256 of its text and the file of
-`corpus/` that holds it now. The test finds every block, word for word, in that file and nowhere else.
+corpus/README.md before the split (origin/main dfcf5107, with the block MH-161 added in 8095e792): its opening words,
+the SHA-256 of its text and the file of `corpus/` that holds it now. The test finds every block, word for word, in that file and nowhere else.
 """
 import hashlib
 import json

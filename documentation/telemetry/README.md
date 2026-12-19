@@ -145,25 +145,25 @@ would rebuild the library for no change in meaning).
 
 ## `corpus/README.md` split (MH-638)
 
-Ingest and extraction sessions must read the corpus rules, but `corpus/README.md` (131,014 characters, 1,107 lines,
-about 55k tokens at 2.4 characters per token) did not fit one Read call, so sessions grepped it. MH-638 sorted its 86
+Ingest and extraction sessions must read the corpus rules, but `corpus/README.md` (132,337 characters, 1,118 lines,
+about 55k tokens at 2.4 characters per token) did not fit one Read call, so sessions grepped it. MH-638 sorted its 87
 blocks (paragraphs, top-level list items, headings, code fences) and moved them unchanged:
 
 | File | Holds | Characters |
 |---|---|---|
-| `corpus/README.md` | General rules: layout, text rules, `articles.jsonl` forms for kinds of act (constitutions, chapters, annexes, tables, treaties, hand consolidation), the `norms.jsonl` schema and the MH-56 conventions, constitutions, partial extraction, excerpts, "Coverage by paragraph and list item", "Validity dates"; an index of every moved block | 30,919 (about 12.9k tokens) |
-| `corpus/conventions/<domain>.md` (10 files) | Norm conventions for a kind of act (a block whose lead names a domain's laws or bylaws: "Labour laws (MH-69)", "Cantonal education laws (MH-148)", …) | 2,287 to 26,983 (education); 75,183 in all |
+| `corpus/README.md` | General rules: layout, text rules, `articles.jsonl` forms for kinds of act (constitutions, chapters, annexes, tables, treaties, hand consolidation), the `norms.jsonl` schema and the MH-56 conventions, constitutions, partial extraction, excerpts, "Coverage by paragraph and list item", "Validity dates"; an index of every moved block | 31,031 (about 12.9k tokens) |
+| `corpus/conventions/<domain>.md` (10 files) | Norm conventions for a kind of act (a block whose lead names a domain's laws or bylaws: "Labour laws (MH-69)", "Cantonal education laws (MH-148)", …) | 2,287 to 26,983 (education); 76,507 in all |
 | `corpus/notes/<jurisdiction>.md` (5 files) | Notes on one act or a few acts of one legal order (a block whose lead names the act: "The RS Zakon o …", the Izborni zakon, the unknown validity dates), one section per act with an "Acts:" line of act directories | 1,612 to 16,823; 38,053 in all |
 
-Required reading of the corpus rules, before and after: an ingest session read (by grep) parts of 131,014 characters and
-now reads the README whole (30,919) and its legal order's notes (at most 16,823); an extraction session now reads the
+Required reading of the corpus rules, before and after: an ingest session read (by grep) parts of 132,337 characters and
+now reads the README whole (31,031) and its legal order's notes (at most 16,823); an extraction session now reads the
 README, its domain's conventions file (2,287 to 26,983) and the notes on its acts: about 33k to 64k characters (the
-most for a USK education act), against 131,014 that could not be read whole.
+most for a USK education act), against 132,337 that could not be read whole.
 
 Choices: notes are per legal order (`corpus/notes/<jurisdiction>.md`), not per act directory, because several notes
 cover more than one act (the six Posavski health bylaws, the two RS banking decisions with unknown dates) and would
 otherwise be split or copied; one file per legal order stays small enough to read whole. The conventions for kinds of
-act were rules (group (a) of the issue), but together 75k characters, so keeping them in the README would have left it
+act were rules (group (a) of the issue), but together 77k characters, so keeping them in the README would have left it
 unreadable in one go; one file per domain is read only by that domain's extraction. Two general rules that name an act
 as their example got a pointer to the act's new file (`; its notes: …`, `; its norm conventions: …`), and the README
 says where the conventions, notes and unknown dates went; no other word changed.

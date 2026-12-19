@@ -280,6 +280,7 @@ file is in exactly one place.
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |
 | Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Minis… | `conventions/asylum.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim po… | `conventions/internal-affairs.md` |
+| Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnji… | `conventions/internal-affairs.md` |
 | FBiH internal affairs and appointments laws (MH-499, the Zakon o unutr… | `conventions/internal-affairs.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |

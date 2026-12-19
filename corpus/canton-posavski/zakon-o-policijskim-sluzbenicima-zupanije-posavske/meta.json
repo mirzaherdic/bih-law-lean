@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o policijskim službenicima Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 17/25",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-19T08:02:05Z",
+  "consolidated": false,
+  "articles": 140,
+  "published": {
+    "issue": "17/25",
+    "date": "2025-12-20",
+    "source": "the issue's masthead ('Godina 30 Broj 17 Orašje, 20. prosinca 2025. godine')"
+  },
+  "source_files": {
+    "17/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 17.pdf",
+      "sha256": "10edb8a441c964db33a3349ff578f184fb297322331fa5ffe701fadd6aa9edac"
+    }
+  },
+  "notes": [
+    "The original act (Narodne novine Županije Posavske 17/25, 20 December 2025; adopted by the Assembly on 17. 12. 2025; in force on the eighth day after publication, čl. 140, i.e. 28. 12. 2025). It repealed the Zakon o policijskim službenicima Županije Posavske 8/07, 2/08, 1/12, 2/13, 3/18 and 11/20 (čl. 139 st. 1). Not amended (MH-161).",
+    "Kept as printed: čl. 38 prints the two items of its st. 1 ('ako bi moglo doći do:') as paragraphs '(2) ugrožavanja …' and '(3) b)ugrožavanja …', so its later paragraphs are numbered (4) to (6); čl. 124 prints its first paragraph '(1) (1)Pokretanje …'; čl. 119 st. 3 is a table of fines (a header and five rows, one line each, the cells separated by spaces as the page sets them); lists of čl. 41 st. 1 and čl. 114 st. 1 go on after 'z)' with 'a1)', 'b1)', … (no tač. form).",
+    "Source: the whole issue of Narodne novine Županije Posavske posted by the Government of Županija Posavska: www.zupanijaposavska.ba ('Vlada' → 'Narodne Novine') links a Proton Drive share (source_urls) holding each issue as a PDF, one folder per period; the share is end-to-end encrypted, its files read with scripts/corpus/proton_drive.py and identified by their folder, name and SHA-256 in source_files. No other official copy was found.",
+    "Text as extracted (scripts/corpus/zp_internal_affairs.py, with the layout functions of zp_education.py): the issue's text layer; lines joined into paragraphs where a line reaches its column's right edge (the columns are justified, so a line that stops short ends its paragraph); running headers and page numbers dropped; the enacting clause above the title and the signature block below the last article left out.",
+    "Paragraph boundaries set by hand where the layout does not show them, each read on the page: 'Najniža kazna utemeljena' (čl. 119 st. 3: the table's header, 'Bodovi' and the two cells of two lines each, on one line); 'od 5 do 9 Kazna' (čl. 119 st. 3: a row of the table); 'od 10 do 14 Kazna' (čl. 119 st. 3: a row of the table); 'od 15 do 19 Kazna' (čl. 119 st. 3: a row of the table); 'od 20 do 24 Kazna' (čl. 119 st. 3: a row of the table); 'od 25 ili više Kazna' (čl. 119 st. 3: a row of the table); '(4) Za 20 i više bodova' (čl. 119: st. 4, printed below the table); 'Policijskog odbora)' (čl. 135: an article title printed over two lines, the second read as text).",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (every line of the act that ends in a hyphen ends in the first part of a compound or of an abbreviation's case ending). Compounds so joined (4): JPS-a, kemijsko-biološko-radiološko-nuklearni, rad-esej,, video-analitičkim.",
+    "Amendment check (2026-12-19, MH-161): the text of every issue of Narodne novine of 2026 (1/26 to 15/26, the last in the share on 2026-12-19) was searched for 'policijskim službenicima': no amending law, consolidated text or correction of the act; issues of 2026 cite it as '17/25' (2/26, 6/26, 8/26, 10/26, 13/26). The judgment of the Constitutional Court of the Federation of 29. 1. 2026 printed in 4/26 on the term 'županija' changes no word of this act, whose text is kept as published."
+  ]
+}

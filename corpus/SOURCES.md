@@ -1532,3 +1532,22 @@ education law). Paragraphs of the two school laws are not numbered; the recipe r
 layout (a line that reaches its column's right edge continues its paragraph), which agrees with every paragraph number
 the amending laws give but one (7/24 čl. 1 on čl. 2 of the primary law counts one paragraph fewer than the layout shows;
 the edit carries a note).
+
+## Županija Posavska: internal affairs laws (MH-161)
+
+Roadmap phase 5, Posavski kanton, internal affairs. Recipe: `scripts/corpus/zp_internal_affairs.py` (the layout functions
+of `zp_education.py`); the issues are read from the Government's Proton Drive share with `scripts/corpus/proton_drive.py`.
+Searched on 2026-12-19: the chronological registers in the share (1998–2009, 2015, 2018–2025) for law titles naming
+'unutarnj'/'unutraš' or 'polic', and the text of every issue of Narodne novine of 2007, 2008 and 2018 to 2026 (1/26 to
+15/26, the last in the share) for those titles, for amending laws and corrections of the two acts and for the gazette
+numbers later acts cite. The interior law of 1996 (4/96, amended 2/02, 4/02, 5/02, 8/02, 2/07, 2/13, 4/13, 14/20) was
+replaced by the law of 14/21; the police officials law of 2007 (8/07, amended 2/08, 1/12, 2/13, 3/18, 11/20) by the law of
+17/25. In 2026 the acts are cited only as '14/21' and '17/25' (legal bases of bylaws and appointments).
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o unutarnjim poslovima Županije Posavske (Assembly, 1. 10. 2021, Broj: 01-02-79/21) | 14/21 | '2021/Narodne novine ŽP br. 14_ .pdf' (text layer; the 2021 fonts draw č, ž, đ as 'ĉ', 'ţ', 'Ċ') | **Ingested** (MH-161), no amendment |
+| Zakon o policijskim službenicima Županije Posavske (Assembly, 17. 12. 2025, Broj: 01-02-93/25) | 17/25 | '2025/Narodne novine ŽP br. 17.pdf' (text layer) | **Ingested** (MH-161), no amendment |
+| Zakon o unutarnjim poslovima Županije Posavske (1996) and Zakon o policijskim službenicima Županije Posavske (2007), with their amending laws | 4/96 … 14/20; 8/07 … 11/20 | the share | Not ingested: repealed (14/21 čl. 86, 17/25 čl. 139) |
+| Zakon o oružju i streljivu (2018), Zakon o prekršajima protiv javnog reda i mira (2000, amended 2021), Zakon o sigurnosti prometa na cestama u Županiji Posavskoj (2020) | various | the share | Not ingested: weapons, public order and road safety, outside 'internal affairs and police officials' (as for Unsko-sanski, MH-152) |
+| Bylaws of the Government, the minister and the police director under both laws (14/21 čl. 83, 84; 17/25 čl. 136–138) | various | the share | Not ingested (bylaws) |
