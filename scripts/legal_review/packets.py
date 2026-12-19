@@ -381,10 +381,11 @@ def render(f: dict, sel: dict, corpus: cf.Corpus, commit: str, number: int) -> s
             "the formal versions say what the articles say. That is what this review asks. / Dokaz pokazuje da sukob "
             "slijedi iz formalnih verzija odredbi; ne pokazuje da formalne verzije kažu ono što kažu članovi. To je "
             "predmet ove ocjene.", "",
-            "## 6. The project's explanation (agent-written, English) / Obrazloženje projekta (napisao agent, na "
-            "engleskom)", "", f['explanation'], ""]
+            "## 6. The project's explanation (agent-written, English" + (" and Bosnian" if f.get("explanation_bs") else "")
+            + ") / Obrazloženje projekta (napisao agent, na engleskom"
+            + (" i bosanskom" if f.get("explanation_bs") else "") + ")", "", f['explanation'], ""]
     if f.get("explanation_bs"):
-        out += [f["explanation_bs"], ""]
+        out += ["*Na bosanskom / In Bosnian:*", "", f["explanation_bs"], ""]
     out += ["## 7. Questions / Pitanja", ""]
     for n, (en_t, bs_t, en, bs) in enumerate(GENERAL_QUESTIONS, 1):
         out += [f"**Q{n}. {en_t} / {bs_t}.** {en}", "", f"*{bs}*", ""]

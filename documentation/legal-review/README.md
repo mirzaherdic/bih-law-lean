@@ -49,7 +49,7 @@ project cannot decide, and the packets ask it.
 5. Links to both Lean modules at commit `ea759cc3b85ac26aece45eccf9f022d923482e00`, and the issues that proved and
    cross-checked the finding.
 6. The finding's explanation as the agent wrote it (English; it gives the example situation, the readings taken and
-   the doubts weighed).
+   the doubts weighed), followed by its Bosnian rendering (`explanation_bs`, MH-663).
 7. Seven general questions and one question for that finding, in English and Bosnian.
 8. A response form whose verdict (`agrees`, `disagrees`, `unsure`) and note map onto the finding's `legal_review`.
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-19 · MH-663 · Bosnian explanation_bs for the 20 lawyer-review findings (MH-658), drafted from the cited articles; packets regenerated with the Bosnian text under the English in section 6. Slips found while translating (BIH-0190 čl. 89 st. 2, BIH-0180 gazettes, BIH-0505 0,20 KM split, 'official' label on unofficial consolidations) filed as MH-673.
 - 2026-12-19 · MH-662 · Certify BIH-0587 (state Pravilnik o medicinskim sredstvima čl. 13 tač. a 2 Klasa I vs tač. b 2 Klasa IIa): proved GenuineConflict in BihLaw/Findings/Bih0587.lean on the reading that čl. 8 st. 7 orders the numbered rules only, with a control theorem that the items reading settles it for IIa; finding stays candidate with lean set; cross-check filed.
 - 2026-12-19 · MH-661 · Daily competitive-intelligence monitor: scripts/intel/monitor.py (Lexifina repos and watched commits, Lean Law Map entries and techniques, GitHub search; deduplicated, changes only), run by .github/workflows/intel.yml with state on branch intel-state and reports as comments on the issue labelled intel (documentation/intel/README.md).
 - 2026-12-19 · MH-653 · Ingested the state medical devices rulebooks 58/12 (materiovigilance), 71/12 with ispravka 64/13 and 75/18 (GDP): 93 articles, 589 norms, every paragraph and item linked, lint 0 entries; 71/12 čl. 18 repeals 4/10 čl. 29–33, 75–84 (BIH-0579's bylaw norms): notes on BIH-0579, 0580, 0581; filed MH-668, MH-669, MH-670
