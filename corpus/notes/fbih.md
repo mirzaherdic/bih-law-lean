@@ -204,6 +204,44 @@ Acts: `fbih/zakon-o-doprinosima`
   The references named above stay in `refs` as printed (`čl. 7 st. 4`, `čl. 9 st. 1`, `čl. 1 st. 1 tač. b`, `čl. 11
   tač. b`), the action saying '(as printed)'.
 
+## Zakon o porezu na dohodak and Zakon o Poreznoj upravi FBiH: norms (MH-680)
+
+Acts: `fbih/zakon-o-porezu-na-dohodak`, `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine`
+
+- Zakon o porezu na dohodak (MH-680, 341 norms): the tax addressees of `corpus/conventions/tax.md`, with `taxpayer (porezni
+  obveznik)`, `taxpayer (resident; rezident)` / `(non-resident; nerezident)` / `(employee; zaposlenik)` where the article
+  singles them out, `withholding agent (isplatilac prihoda)`, `employer (poslodavac)`, `organiser of prize games or of games of
+  chance (organizator nagradnih igara, priređivač igara na sreću)`, `holder of a joint activity (nosilac zajedničke
+  djelatnosti)`, `ministry of finance of the canton (ministarstvo finansija kantona)`. The exempt receipts and non-income items
+  (čl. 3, 5, 6, 10 st. 4) are `definition` norms, one per item. Further value keys: `coefficient` (the personal deductions of
+  čl. 24 st. 2; čl. 49's 1.52555, the consolidation's formula, unchecked), `fraction` ('1/12'), `deadline_day_of_month`,
+  `deadline_date`, `days_max` / `hours_max` (čl. 27 st. 6), `disability_percent_above`, `cutoff_date`; `count_max` in čl. 6
+  tač. 8 and 9 counts average monthly salaries. As printed, each with a condition saying so: čl. 27 st. 7 (`refs` "čl. 27
+  st. 5") and čl. 36 st. 5 ("član 27. stav (6)"), as the MH-664 note above reads them, and the ranges of čl. 27 st. 8 to 10;
+  čl. 24 st. 9 'Lični odbitak iz st. (8) i/ili (9)' cites itself (the increases are st. 7 and 8, so most probably written
+  before 7/13 or 9/10 renumbered); čl. 34 st. 3 'do 15. odnosno posljednjeg dana u mjesecu' does not say which day applies to
+  whom; čl. 45 cites čl. 80 to 94 of the Zakon o Poreznoj upravi, whose čl. 90 to 93 44/22 deleted. Čl. 32 st. 4's second
+  line, printed without a number, sits on st. 4 with a condition.
+- Zakon o Poreznoj upravi FBiH (MH-680, 506 norms): paragraphs are unnumbered and cited by position (`st. P` is the P-th
+  entry); čl. 3 keys its definitions '(P)' as `st. P`, and its four unnumbered paragraphs (`¶1`, `¶6`, `¶9`, `¶15`) are norms
+  on `čl. 3`. Indents and the '•' list of čl. 3 st. 1 have no `tač.` form: one norm per indent on the paragraph, the action
+  naming it (čl. 7 st. 1: 30 norms). Addressees: `tax authority (Porezna uprava FBiH)` (`… and its employees` in čl. 7; `porezni
+  organ(i)` as printed), `competent tax office (nadležni porezni ured)`, `head of the competent tax office (rukovodilac
+  nadležnog poreznog ureda)`, `central office of the Tax Administration (Središnji ured Porezne uprave)`, `director (direktor
+  Porezne uprave)`, `tax inspector`, `authorised tax officer (ovlašteni porezni radnik)`, `official`, `bank (OOPP, organizacija
+  ovlaštena za vršenje platnog prometa)`, `Ministry (Federalno ministarstvo finansija)`, `first-instance authority`, `legal
+  person (pravno lice)`, `natural person (fizičko lice)`, `responsible person (odgovorno lice u pravnom licu)` (the penal
+  provisions, one norm per conduct and range), `third party (treća strana)`. Bylaws 'utvrdit će se podzakonskim aktima' with
+  no body named go to the Ministry (čl. 95 st. 1, in `refs`), with a condition saying the text names none. Working-day
+  deadlines ('radnih dana') are `deadline_days` / `deadline_days_min` / `deadline_days_max`, the action saying 'working days';
+  further keys `fine_percent`, `threshold_percent` (čl. 85), `document_age_days_max`, `retention_years_min`. References as
+  printed, each with a note in `action` or `conditions`: čl. 46 st. 3 'stavu 3.' (its own paragraph; delivery is st. 2); čl.
+  54 st. 3 'stava 4. član 43.' (the exempt property is čl. 43 st. 5); čl. 54 st. 13 'roka od deset (10) dana iz stava 8.'
+  (st. 8 sets fifteen days); čl. 72 'prema stavu 1.' in an article of one paragraph; čl. 52 st. 3 'drugačije propisano stavom
+  4.' (st. 4 sets no other deadline); 'član 3. (stav 1.) tačka (12)' (čl. 43 st. 3, 46 st. 2, 47 st. 3) is `čl. 3 st. 12`.
+  Čl. 47 st. 2 ('Postoje:' with '1)', '2.', '3)') is three norms on the paragraph. These are leads for the act's candidate
+  search, not lint entries or findings.
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
