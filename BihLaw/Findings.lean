@@ -618,3 +618,8 @@ import BihLaw.Findings.Bih0507CrossCheck
 Imports every finding module. A certified finding in `findings/findings.json` must name a
 theorem in a module imported here; `scripts/check_findings.py` enforces it.
 -/
+import BihLaw.Findings.Bih0473CrossCheck
+import BihLaw.Findings.Bih0486CrossCheck
+import BihLaw.Findings.Bih0489CrossCheck
+import BihLaw.Findings.Bih0504CrossCheck
+import BihLaw.Findings.Bih0513CrossCheck
