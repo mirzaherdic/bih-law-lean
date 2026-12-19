@@ -469,6 +469,55 @@
       "known": []
     },
     {
+      "id": "fbih-uplata-96",
+      "title": "FBiH Pravilnik o načinu uplate tač. 9.6.4 and 9.6.5: the kind of revenue an own public revenue of tač. 9.6.3 is paid on, by the day of payment",
+      "module": "BihLaw.Discovery.FbihUplata96",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 9.6 st. 6",
+          "status": "unsupported",
+          "why": "a duty on another field (field 15) with no threshold; read under semantic"
+        },
+        {
+          "article": "čl. 3.3 st. 12",
+          "status": "unsupported",
+          "why": "a one-sided date of application of a duty on another field (fields 12 and 13); no rule of the rulebook gives another outcome before that day, so the grid has no pair to compare (read under temporal_scope)"
+        },
+        {
+          "article": "čl. 6.1 st. 9",
+          "status": "unsupported",
+          "why": "as čl. 3.3 st. 12, for contributions"
+        },
+        {
+          "article": "čl. 6.1 st. 7",
+          "status": "unsupported",
+          "why": "a one-sided date of application of a duty on field 15 (read under temporal_scope)"
+        },
+        {
+          "article": "čl. 13 st. 1",
+          "status": "unsupported",
+          "why": "a one-sided date of application of mark 4 of field 10 (read under temporal_scope)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zod-8",
       "title": "FBiH Zakon o doprinosima čl. 8 st. 2 tač. a–g: the coefficient of the entrepreneur's contribution base, by the kind of self-employed activity, how its income is determined for income tax, and whether it is a low-accumulation traditional craft or taxi service",
       "module": "BihLaw.Discovery.FbihZod8",

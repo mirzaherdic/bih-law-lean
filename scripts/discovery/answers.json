@@ -128644,5 +128644,63 @@
         }
       ]
     }
+  },
+  "fbih-uplata-96": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c9d6_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c9d6_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c9d6_4 c9d6_5": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c9d6_5 c9d6_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1461
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }
