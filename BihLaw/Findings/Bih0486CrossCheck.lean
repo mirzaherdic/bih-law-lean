@@ -132,7 +132,9 @@ theorem conflict : GenuineConflict lawAnswer bylawSpecificBar :=
     unsettled⟩
 
 /-- The same for an advance opinion on an intended transaction that is the subject of a started inspection
-(bylaw čl. 17 st. 1 tač. b). -/
+(bylaw čl. 17 st. 1 tač. b). This one rests on the reading that čl. 17 st. 1 tač. b bars any answer: on such a
+question a specific opinion is also a form of answer, and čl. 24 st. 3 tač. b bars it too, so in substance it is the
+law against both bars together (noted at the comparison, MH-612; the finding is certified on `conflict`). -/
 theorem conflict_advance : GenuineConflict lawAnswer bylawAdvanceBar :=
   ⟨{ witness with futureTransaction := true },
     ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
