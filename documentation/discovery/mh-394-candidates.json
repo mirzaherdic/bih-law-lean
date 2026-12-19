@@ -3270,6 +3270,583 @@
       }
     },
     {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 12 st. 1",
+        "čl. 13"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "kriteriji": false,
+          "promet": false,
+          "cl10": false,
+          "pogresno": true,
+          "ozbiljno": true,
+          "neuobicajena": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c12_1_c13"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0591",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 12 st. 1 and čl. 13 both apply at  (kriteriji = false, promet = false, cl10 = false, pogresno = true, ozbiljno = true, neuobicajena = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Proizvođač treba prijaviti Agenciji pogrešno korištenje medicinskog sredstva koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 13",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = false, promet = false, cl10 = false, pogresno = true, ozbiljno = true, neuobicajena = true) both čl. 12 st. 1 and čl. 13 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 12 st. 1"
+      ],
+      "witness": {
+        "assignment": 14,
+        "features": {
+          "kriteriji": false,
+          "promet": false,
+          "cl10": true,
+          "pogresno": true,
+          "ozbiljno": true,
+          "neuobicajena": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c10_1_c12_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 10 st. 1 and čl. 12 st. 1 both apply at  (kriteriji = false, promet = false, cl10 = true, pogresno = true, ozbiljno = true, neuobicajena = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 10 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Neželjene pojave koje nije potrebno prijavljivati su"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 12 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Proizvođač treba prijaviti Agenciji pogrešno korištenje medicinskog sredstva koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = false, promet = false, cl10 = true, pogresno = true, ozbiljno = true, neuobicajena = false) both čl. 10 st. 1 and čl. 12 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 13",
+        "čl. 33 st. 1"
+      ],
+      "witness": {
+        "assignment": 17,
+        "features": {
+          "kriteriji": false,
+          "promet": true,
+          "cl10": false,
+          "pogresno": false,
+          "ozbiljno": false,
+          "neuobicajena": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c13_c33_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 13 and čl. 33 st. 1 both apply at  (kriteriji = false, promet = true, cl10 = false, pogresno = false, ozbiljno = false, neuobicajena = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 13",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 33 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima moraju odmah, u roku od 24 sata od kada su upoznati s neželjenom pojavom u vezi s medicinskim sredstvom, o tome izvijestiti Agenciji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = false, promet = true, cl10 = false, pogresno = false, ozbiljno = false, neuobicajena = true) both čl. 13 and čl. 33 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 12 st. 3",
+        "čl. 33 st. 1"
+      ],
+      "witness": {
+        "assignment": 20,
+        "features": {
+          "kriteriji": false,
+          "promet": true,
+          "cl10": false,
+          "pogresno": true,
+          "ozbiljno": false,
+          "neuobicajena": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c12_3_c33_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 12 st. 3 and čl. 33 st. 1 both apply at  (kriteriji = false, promet = true, cl10 = false, pogresno = true, ozbiljno = false, neuobicajena = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 12 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Pogrešno korištenje medicinskih sredstava koje nije dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja, niti do ozbiljne prijetnje javnom zdravlju, nije potrebno prijavljivati."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 33 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima moraju odmah, u roku od 24 sata od kada su upoznati s neželjenom pojavom u vezi s medicinskim sredstvom, o tome izvijestiti Agenciji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = false, promet = true, cl10 = false, pogresno = true, ozbiljno = false, neuobicajena = false) both čl. 12 st. 3 and čl. 33 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 10 st. 1",
+        "čl. 33 st. 1"
+      ],
+      "witness": {
+        "assignment": 24,
+        "features": {
+          "kriteriji": false,
+          "promet": true,
+          "cl10": true,
+          "pogresno": false,
+          "ozbiljno": false,
+          "neuobicajena": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c10_1_c33_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 10 st. 1 and čl. 33 st. 1 both apply at  (kriteriji = false, promet = true, cl10 = true, pogresno = false, ozbiljno = false, neuobicajena = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 10 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Neželjene pojave koje nije potrebno prijavljivati su"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 33 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima moraju odmah, u roku od 24 sata od kada su upoznati s neželjenom pojavom u vezi s medicinskim sredstvom, o tome izvijestiti Agenciji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = false, promet = true, cl10 = true, pogresno = false, ozbiljno = false, neuobicajena = false) both čl. 10 st. 1 and čl. 33 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "pnp-ms-prijava",
+      "pair": [
+        "čl. 5 st. 2",
+        "čl. 12 st. 3"
+      ],
+      "witness": {
+        "assignment": 36,
+        "features": {
+          "kriteriji": true,
+          "promet": false,
+          "cl10": false,
+          "pogresno": true,
+          "ozbiljno": false,
+          "neuobicajena": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PnpMsPrijava",
+        "theorem": "BihLaw.Discovery.PnpMsPrijava.genuine_c5_2_c12_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: čl. 5 st. 2 and čl. 12 st. 3 both apply at  (kriteriji = true, promet = false, cl10 = false, pogresno = true, ozbiljno = false, neuobicajena = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 5 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Kada su ispunjeni kriteriji iz prethodne tačke, sudionici u sistemu vigilanse medicinskih sredstava su dužni prijaviti Agenciji tu neželjenu pojavu putem pošte, faksa ili e-maila."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+            "gazette": "Službeni glasnik BiH 58/12",
+            "article": "čl. 12 st. 3",
+            "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+            "quote": "Pogrešno korištenje medicinskih sredstava koje nije dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja, niti do ozbiljne prijetnje javnom zdravlju, nije potrebno prijavljivati."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on pnp-ms-prijava: at  (kriteriji = true, promet = false, cl10 = false, pogresno = true, ozbiljno = false, neuobicajena = false) both čl. 5 st. 2 and čl. 12 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash. čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand. čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse). The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer. The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them. Exceptions read: čl. 5 st. 2 unless čl. 10 st. 1 (čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1); čl. 5 st. 2 unless čl. 13 (čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5). Not modelled: čl. 15 st. 1 (time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other); čl. 12 st. 2 (a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case); čl. 11 st. 2 (a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ppvms-uvoz",
+      "pair": [
+        "čl. 14 st. 1 tač. c",
+        "čl. 14 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "registrovano": false,
+          "bolnica": false,
+          "pojedinacno": false,
+          "naucno": true,
+          "humanitarno": true,
+          "klinicko": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PpvmsUvoz",
+        "theorem": "BihLaw.Discovery.PpvmsUvoz.genuine_c14_1_c_c14_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: čl. 14 st. 1 tač. c and čl. 14 st. 2 both apply at  (registrovano = false, bolnica = false, pojedinacno = false, naucno = true, humanitarno = true, klinicko = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 1 tač. c",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "ako su namijenjena za naučno-istraživački rad, izuzev kliničkih ispitivanja"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ppvms-uvoz: at  (registrovano = false, bolnica = false, pojedinacno = false, naucno = true, humanitarno = true, klinicko = false) both čl. 14 st. 1 tač. c and čl. 14 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is who consents to or approves one import, read as exclusive values (Outcomes.exact), as in zlms-66: 'izdaje saglasnost' (čl. 14 st. 1) and 'odobravaju' (st. 2) are read as giving the decision on the import to one body; 'uvoze se bez posebne saglasnosti Agencije' (čl. 13 st. 1) as no consent of the Agency being needed. Read as cumulative approvals (an import needing both the Agency's consent and the ministries' approval), no pair would clash; each raw collision is reread against both readings. čl. 14 st. 1 is read with čl. 13 st. 2 ('Medicinska sredstva koja nisu upisana u Registar medicinskih sredstava mogu se uvoziti samo uz saglasnost Agencije'): its cases are those of unregistered devices, as its lead-in says ('koja nisu upisana u Registar medicinskih sredstava'). The second branch of tač. c ('te ako su neophodna za rad većih privrednih sistema u državi') is left out (outside), as is čl. 13 st. 7 (Class I devices, the Agency's assessment). Not modelled: čl. 13 st. 7 (the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670); čl. 14 st. 1 tač. c ('većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ppvms-uvoz",
+      "pair": [
+        "čl. 14 st. 1 tač. b",
+        "čl. 14 st. 2"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "registrovano": false,
+          "bolnica": false,
+          "pojedinacno": true,
+          "naucno": false,
+          "humanitarno": false,
+          "klinicko": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PpvmsUvoz",
+        "theorem": "BihLaw.Discovery.PpvmsUvoz.genuine_c14_1_b_c14_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: čl. 14 st. 1 tač. b and čl. 14 st. 2 both apply at  (registrovano = false, bolnica = false, pojedinacno = true, naucno = false, humanitarno = false, klinicko = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 1 tač. b",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za pojedinačno liječenje, na prijedlog zdravstvene ustanove;"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ppvms-uvoz: at  (registrovano = false, bolnica = false, pojedinacno = true, naucno = false, humanitarno = false, klinicko = true) both čl. 14 st. 1 tač. b and čl. 14 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is who consents to or approves one import, read as exclusive values (Outcomes.exact), as in zlms-66: 'izdaje saglasnost' (čl. 14 st. 1) and 'odobravaju' (st. 2) are read as giving the decision on the import to one body; 'uvoze se bez posebne saglasnosti Agencije' (čl. 13 st. 1) as no consent of the Agency being needed. Read as cumulative approvals (an import needing both the Agency's consent and the ministries' approval), no pair would clash; each raw collision is reread against both readings. čl. 14 st. 1 is read with čl. 13 st. 2 ('Medicinska sredstva koja nisu upisana u Registar medicinskih sredstava mogu se uvoziti samo uz saglasnost Agencije'): its cases are those of unregistered devices, as its lead-in says ('koja nisu upisana u Registar medicinskih sredstava'). The second branch of tač. c ('te ako su neophodna za rad većih privrednih sistema u državi') is left out (outside), as is čl. 13 st. 7 (Class I devices, the Agency's assessment). Not modelled: čl. 13 st. 7 (the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670); čl. 14 st. 1 tač. c ('većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ppvms-uvoz",
+      "pair": [
+        "čl. 14 st. 1 tač. a",
+        "čl. 14 st. 2"
+      ],
+      "witness": {
+        "assignment": 17,
+        "features": {
+          "registrovano": false,
+          "bolnica": true,
+          "pojedinacno": false,
+          "naucno": false,
+          "humanitarno": false,
+          "klinicko": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PpvmsUvoz",
+        "theorem": "BihLaw.Discovery.PpvmsUvoz.genuine_c14_1_a_c14_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: čl. 14 st. 1 tač. a and čl. 14 st. 2 both apply at  (registrovano = false, bolnica = true, pojedinacno = false, naucno = false, humanitarno = false, klinicko = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 1 tač. a",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "ako je hitno potreban uvoz medicinskih sredstava neophodnih za rad bolnice, klinike, kliničkog centra ili instituta;"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ppvms-uvoz: at  (registrovano = false, bolnica = true, pojedinacno = false, naucno = false, humanitarno = false, klinicko = true) both čl. 14 st. 1 tač. a and čl. 14 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is who consents to or approves one import, read as exclusive values (Outcomes.exact), as in zlms-66: 'izdaje saglasnost' (čl. 14 st. 1) and 'odobravaju' (st. 2) are read as giving the decision on the import to one body; 'uvoze se bez posebne saglasnosti Agencije' (čl. 13 st. 1) as no consent of the Agency being needed. Read as cumulative approvals (an import needing both the Agency's consent and the ministries' approval), no pair would clash; each raw collision is reread against both readings. čl. 14 st. 1 is read with čl. 13 st. 2 ('Medicinska sredstva koja nisu upisana u Registar medicinskih sredstava mogu se uvoziti samo uz saglasnost Agencije'): its cases are those of unregistered devices, as its lead-in says ('koja nisu upisana u Registar medicinskih sredstava'). The second branch of tač. c ('te ako su neophodna za rad većih privrednih sistema u državi') is left out (outside), as is čl. 13 st. 7 (Class I devices, the Agency's assessment). Not modelled: čl. 13 st. 7 (the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670); čl. 14 st. 1 tač. c ('većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ppvms-uvoz",
+      "pair": [
+        "čl. 13 st. 1",
+        "čl. 14 st. 2"
+      ],
+      "witness": {
+        "assignment": 33,
+        "features": {
+          "registrovano": true,
+          "bolnica": false,
+          "pojedinacno": false,
+          "naucno": false,
+          "humanitarno": false,
+          "klinicko": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.PpvmsUvoz",
+        "theorem": "BihLaw.Discovery.PpvmsUvoz.genuine_c13_1_c14_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "State Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, 64/13) čl. 13 st. 1 and čl. 14 st. 1–2: čl. 13 st. 1 and čl. 14 st. 2 both apply at  (registrovano = true, bolnica = false, pojedinacno = false, naucno = false, humanitarno = false, klinicko = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 13 st. 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "Medicinska sredstva za koja je izdato rješenje o upisu u Registar medicinskih sredstava, uvoze se bez posebne saglasnosti Agencije."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+            "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+            "article": "čl. 14 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+            "quote": "Uvoz medicinskih sredstava iz humanitarne pomoći i za potrebe kliničkog ispitivanja odobravaju nadležna entitetska ministarstva zdravlja i Odjel za zdravstvo Brčko Distrikta."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ppvms-uvoz: at  (registrovano = true, bolnica = false, pojedinacno = false, naucno = false, humanitarno = false, klinicko = true) both čl. 13 st. 1 and čl. 14 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is who consents to or approves one import, read as exclusive values (Outcomes.exact), as in zlms-66: 'izdaje saglasnost' (čl. 14 st. 1) and 'odobravaju' (st. 2) are read as giving the decision on the import to one body; 'uvoze se bez posebne saglasnosti Agencije' (čl. 13 st. 1) as no consent of the Agency being needed. Read as cumulative approvals (an import needing both the Agency's consent and the ministries' approval), no pair would clash; each raw collision is reread against both readings. čl. 14 st. 1 is read with čl. 13 st. 2 ('Medicinska sredstva koja nisu upisana u Registar medicinskih sredstava mogu se uvoziti samo uz saglasnost Agencije'): its cases are those of unregistered devices, as its lead-in says ('koja nisu upisana u Registar medicinskih sredstava'). The second branch of tač. c ('te ako su neophodna za rad većih privrednih sistema u državi') is left out (outside), as is čl. 13 st. 7 (Class I devices, the Agency's assessment). Not modelled: čl. 13 st. 7 (the condition 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment), which the finite grid cannot decide; read by hand: the director approves for the Agency, so st. 7 gives the same body as čl. 14 st. 1; against the law's prohibition (čl. 108 st. 2) it is a new candidate of MH-670); čl. 14 st. 1 tač. c ('većih privrednih sistema' names no class the act defines; read by hand: it gives the Agency as tač. a–c do, and meets st. 2 only where the devices are humanitarian aid or for a clinical trial, read as in the reread of tač. a).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-zor-192",
       "pair": [
         "čl. 192 st. 2",

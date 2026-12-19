@@ -1,0 +1,232 @@
+{
+  "act_dir": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva",
+  "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 58/12",
+  "version": "58/12 as published (no amending act found by MH-653)",
+  "id": "pnp-ms-prijava",
+  "module": "PnpMsPrijava",
+  "title": "State Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (58/12) čl. 5 st. 2, 10 st. 1, 12 st. 1 and 3, 13 and 33 st. 1: whether an adverse event with a medical device must be reported to the Agency, by who knows of it and what kind of event it is",
+  "situation": {
+    "name": "Event",
+    "doc": "One adverse event with a medical device (čl. 4 tač. 2) known to one participant in the vigilance system (čl. 3), by six yes/no facts: the reporting criteria of čl. 5 st. 1 are met; the participant imports or trades in devices (čl. 33 st. 1); the event is of a kind čl. 10 st. 1 lists (items a–f, taken together); the event is a misuse of the device (čl. 12, čl. 4 tač. 15); the misuse led to death, serious deterioration of health or a serious threat to public health (čl. 12 st. 1); the event arose from unusual use (čl. 13, čl. 4 tač. 3). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "kriteriji",
+      "kind": "bool",
+      "name": "ispunjeni su kriteriji za prijavljivanje iz čl. 5 st. 1 (čl. 5 st. 2)",
+      "evidence": {
+        "article": "čl. 5 st. 2",
+        "quote": "Kada su ispunjeni kriteriji iz prethodne tačke"
+      }
+    },
+    {
+      "field": "promet",
+      "kind": "bool",
+      "name": "sudionik vrši uvoz, promet na veliko ili malo medicinskim sredstvima (čl. 33 st. 1)",
+      "evidence": {
+        "article": "čl. 33 st. 1",
+        "quote": "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima"
+      }
+    },
+    {
+      "field": "cl10",
+      "kind": "bool",
+      "name": "pojava je od vrste koju navodi čl. 10 st. 1 tač. a–f",
+      "evidence": {
+        "article": "čl. 10 st. 1",
+        "quote": "Neželjene pojave koje nije potrebno prijavljivati su"
+      }
+    },
+    {
+      "field": "pogresno",
+      "kind": "bool",
+      "name": "pojava je pogrešno korištenje medicinskog sredstva (čl. 12, čl. 4 tač. 15)",
+      "evidence": {
+        "article": "čl. 12 st. 1",
+        "quote": "pogrešno korištenje medicinskog sredstva"
+      }
+    },
+    {
+      "field": "ozbiljno",
+      "kind": "bool",
+      "name": "pogrešno korištenje dovelo je do smrti, ozbiljnog pogoršanja zdravstvenog stanja ili ozbiljne prijetnje javnom zdravlju (čl. 12 st. 1)",
+      "evidence": {
+        "article": "čl. 12 st. 1",
+        "quote": "koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju"
+      }
+    },
+    {
+      "field": "neuobicajena",
+      "kind": "bool",
+      "name": "pojava je proizašla iz neuobičajene upotrebe medicinskog sredstva (čl. 13, čl. 4 tač. 3)",
+      "evidence": {
+        "article": "čl. 13",
+        "quote": "proizašle iz neuobičajene upotrebe medicinskog sredstva"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Prijava",
+    "doc": "whether the participant reports the event to the Agency",
+    "values": [
+      {
+        "ctor": "prijava",
+        "label": "prijaviti",
+        "spellings": [
+          "izvijestiti"
+        ]
+      },
+      {
+        "ctor": "bez",
+        "label": "nije potrebno prijavljivati"
+      }
+    ]
+  },
+  "no_domain_why": "the act names when an event is reported (čl. 5 st. 2 and the duties of čl. 6, 12, 33) and when it need not be (čl. 10, 12 st. 3, 13); an event none of them reaches carries no duty to report under this act, which is the rule, not a gap",
+  "rules": [
+    {
+      "cite": "čl. 5 st. 2",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-5-2",
+      "given": [
+        [
+          "kriteriji",
+          true,
+          "Kada su ispunjeni kriteriji iz prethodne tačke"
+        ]
+      ],
+      "when": [],
+      "out": "prijava",
+      "evidence": "Kada su ispunjeni kriteriji iz prethodne tačke, sudionici u sistemu vigilanse medicinskih sredstava su dužni prijaviti Agenciji tu neželjenu pojavu putem pošte, faksa ili e-maila.",
+      "unless": [
+        {
+          "field": "cl10",
+          "is": true,
+          "cite": "čl. 10 st. 1",
+          "words": "Neželjene pojave koje nije potrebno prijavljivati su",
+          "reading": "čl. 10 st. 1 lists the adverse events 'koje nije potrebno prijavljivati' (items a–f); read as the exception to the duty to report an event that meets the criteria of čl. 5 (čl. 5 st. 2, čl. 6 st. 3 tač. b), as its place after those duties and its words say; it would have no effect otherwise, since every event it lists that is reportable at all meets čl. 5 st. 1"
+        },
+        {
+          "field": "neuobicajena",
+          "is": true,
+          "cite": "čl. 13",
+          "words": "Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji.",
+          "reading": "čl. 13 releases adverse events arising from unusual use (čl. 4 tač. 3) from reporting; read as the exception to the duty to report events meeting the criteria of čl. 5"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 10 st. 1",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-10-1",
+      "given": [
+        [
+          "cl10",
+          true,
+          "Neželjene pojave koje nije potrebno prijavljivati su"
+        ]
+      ],
+      "when": [],
+      "out": "bez",
+      "evidence": "Neželjene pojave koje nije potrebno prijavljivati su"
+    },
+    {
+      "cite": "čl. 12 st. 1",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-12-1",
+      "given": [
+        [
+          "pogresno",
+          true,
+          "pogrešno korištenje medicinskog sredstva"
+        ],
+        [
+          "ozbiljno",
+          true,
+          "koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju"
+        ]
+      ],
+      "when": [],
+      "out": "prijava",
+      "evidence": "Proizvođač treba prijaviti Agenciji pogrešno korištenje medicinskog sredstva koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju."
+    },
+    {
+      "cite": "čl. 12 st. 3",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-12-3",
+      "given": [
+        [
+          "pogresno",
+          true,
+          "Pogrešno korištenje medicinskih sredstava"
+        ],
+        [
+          "ozbiljno",
+          false,
+          "koje nije dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja, niti do ozbiljne prijetnje javnom zdravlju"
+        ]
+      ],
+      "when": [],
+      "out": "bez",
+      "evidence": "Pogrešno korištenje medicinskih sredstava koje nije dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja, niti do ozbiljne prijetnje javnom zdravlju, nije potrebno prijavljivati."
+    },
+    {
+      "cite": "čl. 13",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-13",
+      "given": [
+        [
+          "neuobicajena",
+          true,
+          "proizašle iz neuobičajene upotrebe medicinskog sredstva"
+        ]
+      ],
+      "when": [],
+      "out": "bez",
+      "evidence": "Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji."
+    },
+    {
+      "cite": "čl. 33 st. 1",
+      "norm": "state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva#cl-33-1",
+      "given": [
+        [
+          "promet",
+          true,
+          "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima"
+        ]
+      ],
+      "when": [],
+      "out": "prijava",
+      "evidence": "Pravne i fizičke osobe koje vrše uvoz, promet na veliko ili malo medicinskim sredstvima moraju odmah, u roku od 24 sata od kada su upoznati s neželjenom pojavom u vezi s medicinskim sredstvom, o tome izvijestiti Agenciji"
+    }
+  ],
+  "readings": [
+    "The outcome is whether the participant reports the event: 'dužni prijaviti' (čl. 5 st. 2, čl. 6 st. 3), 'treba prijaviti' (čl. 12 st. 1) and 'moraju … izvijestiti' (čl. 33 st. 1) are duties to report; 'nije potrebno prijavljivati' (čl. 10 st. 1, 12 st. 3, 13) releases from reporting. The two values are read as exclusive (Outcomes.exact): a duty to report and a release clash exactly where both govern, which is a permission conflict (the release allows not reporting, the duty forbids it); two releases or two duties never clash.",
+    "čl. 10 st. 1 items a–f are one rule (the lead-in 'Neželjene pojave koje nije potrebno prijavljivati su'): they share the outcome, and their differences (detectable defects, the patient's condition, expiry, protective design, expected events, negligible risk; tač. f's second sentence, which brings back the duty after a death) are read by hand.",
+    "čl. 10 st. 1 and čl. 13 are read as exceptions to the duty of čl. 5 st. 2 (unless); čl. 12 st. 3 is not written as an exception, since the tool's exception tests one feature and the release covers only misuse that was not serious: its pair with čl. 5 st. 2 is reread (st. 3 is the narrower case of misuse and, read with st. 1, the act's own rule for misuse).",
+    "The manufacturer's own duty to report (čl. 6 st. 3 tač. b, 'prijaviti Agenciji neželjenu pojavu kada je udovoljeno kriterijima prijavljivanja shodno članu 5.') repeats čl. 5 st. 2 for manufacturers and registration holders and is left out (a seventh feature, the participant being the manufacturer, makes the probe too deep for the kernel); čl. 12 st. 1 ('Proizvođač treba prijaviti …') is written without its addressee, which is read by hand: every collision of čl. 12 st. 1 is reread for a manufacturer.",
+    "The releases of čl. 10, 12 st. 3 and 13 stand in Chapter II ('ULOGA PROIZVOĐAČA U SISTEMU MATERIOVIGILANSE') and čl. 33 in Chapter VI ('ULOGA OSTALIH SUDIONIKA U PROMETU'); the headings are not citable to the tool, so the rules are written without them and each collision between a release and čl. 33 is reread against them."
+  ],
+  "outside": [
+    {
+      "article": "čl. 15 st. 1",
+      "quote": "Rokovi za prijavljivanje neželjenih pojava:",
+      "status": "unsupported",
+      "why": "time limits (two, ten and thirty calendar days, 'ODMAH') are upper bounds on when the report is made, in days, which the tool's bound outcomes (KM only) do not take; read by hand: an event in two items (a serious threat to public health that also caused a death, tač. a and b) is under two bounds of which the shorter meets both, so no conduct is forbidden by one and required by the other"
+    },
+    {
+      "article": "čl. 12 st. 2",
+      "quote": "Pogrešno korištenje treba prijaviti Agenciji i u slučaju kada proizvođač:",
+      "status": "unsupported",
+      "why": "a trend or a corrective action started by the manufacturer, facts about the manufacturer's conduct over many events, not about one event; read by hand: these duties widen st. 1 and do not meet st. 3's release except where a trend of non-serious misuse is observed, where st. 2 tač. a is the narrower case"
+    },
+    {
+      "article": "čl. 11 st. 2",
+      "quote": "Izvješće o trendu potrebno je dostaviti Agenciji kada dođe do značajnog povećanja učestalosti:",
+      "status": "unsupported",
+      "why": "a trend report about many events, not the report of one event; read by hand: it reaches the events of čl. 10 (tač. b) only as a trend, which čl. 10 st. 1 tač. f also names, and so does not meet the release of one event"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
