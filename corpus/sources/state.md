@@ -242,3 +242,17 @@ is about 27 MB (the forms of the annexes embedded as images).
 | state | Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (Minister of Civil Affairs; čl. 106 st. 5, čl. 112 st. 3 of the law) | 71/12, ispravka 64/13 | act pages `/page/akt/ZsE9t4VT7us=` (71/12) and `/page/akt/cKwKJEAyn3Y=` (64/13); issue PDFs 71/2012 and 64/2013 | **Ingested** (18 articles, 123 norms), the Ispravka applied by amend.py (4 edits); its čl. 18 repeals čl. 29–33 and 75–84 of the Pravilnik o medicinskim sredstvima 4/10 (not yet applied there: MH-668) |
 | state | Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (Expert Council of the Agency; čl. 16 st. 1 tač. e, f of the law) | 75/18 | act page `/page/akt/VgKdE3QOlbk=`; issue PDF 75/2018 | **Ingested** (38 articles, 239 norms) |
 | state | Uputstvo o postupanju u procedurama za uvoz lijekova i medicinskih sredstava humanitarnog karaktera … (Council of Ministers) | 54/14 | act list only | Not read (humanitarian imports; not needed for BIH-0579, whose import consent cases exclude humanitarian aid, 71/12 čl. 14 st. 2) |
+
+## Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664)
+
+A lead of the Lexifina comparison (MH-659, `documentation/lexifina/mh-659.md`), read on 2026-12-19. Nothing is
+ingested; the dates are in the act's `meta.json` notes. The decisions' titles in the act lists are a bare "ODLUKU", so
+`gazette_toc.py` got `--body` (issuing body) for this search: `--gazette bih --from 2008 --to 2026 --match '^ODLUK'
+--body 'AGENCIJ\w* ZA LIJEKOVE'`, and `--match . --body LIJEKOV --body 'STRUCN\w* (VIJEC|SAVJET)'` for every act of the
+Agency (1,812 issues read; unchecked issues as for MH-636).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Odluka of the Agency's Expert Council under čl. 140 st. 8 (session of 8. 4. 2013, Broj 10-07.56-3981/13): data exclusivity of čl. 34 st. 1 tač. c postponed 5 more years from 29. 7. 2013 | 57/13 (22. 7. 2013) | sluzbenilist.ba act page `/page/akt/CBjsDQ7rqgY=` and the free whole-issue PDF (`/page/PdfDownload?BrojIzdanja=57&NivoIzdavanja_FK=1&GodinaIzdanja=2013`, Bosnian edition); also on almbih.gov.ba (`/wp-content/uploads/2023/09/odluka057-13.pdf`, not read) | Read; recorded in `meta.json` notes, not ingested |
+| state | Odluka of the Agency's Expert Council under čl. 140 st. 8 (14. 5. 2018, Broj 10-02.3-2498/18): postponed 3 more years, 29. 7. 2018 to 29. 7. 2021 | 75/18 (26. 10. 2018) | sluzbenilist.ba act page `/page/akt/uuxmCjEkGsQ=` and the whole-issue PDF (`BrojIzdanja=75`, `GodinaIzdanja=2018`, Bosnian edition); also on almbih.gov.ba (`/wp-content/uploads/2023/09/Odluka-SG_75_18.pdf`, not read) | Read; recorded in `meta.json` notes, not ingested |
+| state | The Agency's notice of 30. 7. 2021: the period ended on 29. 7. 2021, čl. 34 st. 1 tač. c applied from 30. 7. 2021 | — (not a gazette act) | almbih.gov.ba, `/obavjestenje-za-podnosioce-zahtjeva-za-davanje-dozvole-za-stavljanje-lijeka-u-promet/` (text in the post's excerpt, WordPress API `/wp-json/wp/v2/posts?slug=…`) | Read; the issuing body's own statement of when it began applying the provision |

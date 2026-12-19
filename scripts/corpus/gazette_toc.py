@@ -5,13 +5,15 @@ Used by the maintenance rounds (docs/roadmap.md, phase 6) to find amendments to 
 the act lists of every issue are free, even where the act texts need a subscription.
 
   gazette_toc.py --gazette fbih --from 2022 --to 2026 --match "UPRAVNOM POSTUPKU" --match "USTAV"
+  gazette_toc.py --gazette bih --from 2008 --to 2026 --match "^ODLUK" --body "AGENCIJA ZA LIJEKOVE"
 
 Prints one line per matching act: gazette, issue number, issue date, issuing body, title; then
 the number of issues read per year, so a reader can see the scan was complete. An issue whose page
 lists no act is checked in its free PDF edition: when the PDF says it has no official part
 ("ne sadrži službeni dio"), it is counted as such; otherwise it is reported as unchecked. Matching is
-case-insensitive and ignores diacritics (č, ć, đ, š, ž). Issue pages are cached in --cache
-(default: a temporary directory) so a second run with other patterns reads nothing again.
+case-insensitive and ignores diacritics (č, ć, đ, š, ž). --body (MH-664) keeps only acts whose issuing body matches
+too: the act lists name many bodies' decisions by a bare "ODLUKU", so their subject is not in the title. Issue pages
+are cached in --cache (default: a temporary directory) so a second run with other patterns reads nothing again.
 
 Gazettes: bih (Službeni glasnik BiH, level 1), fbih (Službene novine Federacije BiH, level 2),
 ks (Službene novine Kantona Sarajevo, level 5; level 3 lists nothing, checked MH-226), mu (Službeni glasnik BiH –
@@ -147,17 +149,25 @@ def acts(path: str, cache: Path) -> tuple[str, list[tuple[str, str]]]:
     return (f"{heading.group(1)} [{heading.group(2)}]" if heading else path), [(clean(b), clean(t)) for b, t in found]
 
 
+def selected(body: str, title: str, patterns: list[re.Pattern], bodies: list[re.Pattern]) -> bool:
+    """An act is printed when a --match pattern finds its title and, if --body was given, a --body pattern its body."""
+    return any(p.search(fold(title)) for p in patterns) and (not bodies or any(b.search(fold(body)) for b in bodies))
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--gazette", choices=sorted(NAMES), required=True)
     parser.add_argument("--from", dest="start", type=int, required=True, help="first year")
     parser.add_argument("--to", dest="end", type=int, required=True, help="last year")
     parser.add_argument("--match", action="append", required=True, help="regular expression on the act title")
+    parser.add_argument("--body", action="append", default=[],
+                        help="regular expression on the issuing body (any of them must match too)")
     parser.add_argument("--cache", type=Path)
     args = parser.parse_args()
     cache = args.cache or Path(tempfile.mkdtemp(prefix="gazette_toc_"))
     cache.mkdir(parents=True, exist_ok=True)
     patterns = [pattern(m) for m in args.match]
+    bodies = [pattern(b) for b in args.body]
     counts = []
     for year in range(args.start, args.end + 1):
         listed = issues(args.gazette, year, cache)
@@ -170,7 +180,7 @@ def main() -> int:
                 else:
                     unchecked.append(label)
             for body, title in entries:
-                if any(p.search(fold(title)) for p in patterns):
+                if selected(body, title, patterns, bodies):
                     print(f"{NAMES[args.gazette]}\t{heading}\t{body}\t{title}")
         counts.append(f"{year}: {len(listed)} issues" + (f", {empty} without official part" if empty else "")
                       + (f", UNCHECKED (no act listed, PDF not conclusive): {' '.join(unchecked)}" if unchecked else ""))

@@ -156,6 +156,34 @@ Acts: `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine`
   `audited_entities_count_min` / `audited_entities_count_max` (čl. 58 st. 5), `terms_count_max`, `period_months_min`,
   `deadline_months_max`.
 
+## Zakon o porezu na dohodak: čl. 27 st. 7 after 7/13 (MH-664)
+
+Acts: `fbih/zakon-o-porezu-na-dohodak`
+
+- Čl. 27 st. 7 ("Obustavljeni, odnosno odbijeni i uplaćeni porez iz stava (5) ovog člana smatra se konačno utvrđenim
+  porezom …") is printed as 7/13 left it, and the reference is most probably one 7/13 forgot to renumber. Read on the
+  Government's register copies of 10/08 (`/bosanski/zakoni/2008/zakoni/4bos.htm`) and 7/13 (`/bosanski/zakoni/2013/zakoni/2.html`), and in the Croatian editions on pufbih.ba (`788f3-10_08-bs.pdf`, which
+  holds the Croatian text despite its name, and `528e6-zakon_7_13-hr_.pdf`), which agree:
+  in 10/08, st. 5 is the short-work rule (work of at most 10 days or 80 hours in a month, at most 250,00 KM, taxed at
+  10% "bez primjene ličnih odbitaka") and st. 6 makes "porez iz stava (5)" final, letting the taxpayer who "želi da ostvari
+  pravo na lični odbitak" enter that income in the annual return. 7/13 čl. 9 inserts a new st. 5 (employees resident
+  under čl. 2 st. 4, from the RS or Brčko, working for an employer seated in the Federation; base reduced by the personal
+  deductions of čl. 24 st. 1 and 2) and says only "Dosadašnji st. (5) do (9) postaju st. (6) do (10)"; it changes no
+  reference. So the finality rule now names the new st. 5, whose base already carries the personal deductions, while
+  its second sentence fits the short-work tax, now st. 6. The same renumbering left čl. 36 st. 5 citing "član 27. stav (6)"
+  (in 10/08 the finality paragraph, now the short-work rule) and moved the ranges of čl. 27 st. 8 to 10 ("st. od (1) do
+  (6)", "(1) do (5)"). The Pravilnik 48/21 reads the new numbering: čl. 73 st. 1 tač. b takes st. 6 as the short-work
+  rule, čl. 8 st. 2 cites st. (7) as a final tax.
+- **Not recorded as a defect or a lint entry** (decided MH-664, agreeing with Lexifina's second check that withdrew
+  FCES-BA-1): the target exists, so it is no `broken_internal_ref`; as printed, st. 7 is a rule that can apply and be
+  complied with (final tax on the st. 5 withholding, with a filing option), so it is none of the kinds of
+  `docs/method/defects.md`, which has no catch-all; and it makes no two norms collide: a short-work earner with one
+  employer and no other income is relieved of the annual return by čl. 36 st. 4, and one who also earns pay elsewhere
+  must file under čl. 36 st. 3, on either reading. Only where short-work income meets other income taxed finally (čl.
+  32, 33) does the outcome turn on whether the short-work tax is final (čl. 36 st. 5's list naming st. 6, or st. 7 naming
+  st. 5), and that is the scope of one exception, čl. 36 st. 5, read one way or the other: a question of interpretation. An extraction of čl. 27 and čl. 36 encodes the text as printed (st. 7's
+  `refs` is "čl. 27 st. 5"); a candidate that rests on either reading says so, with this note, in `explanation`.
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
