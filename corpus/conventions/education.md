@@ -215,3 +215,30 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   into force, counted as each act says (the eighth day after publication); čl. 11 of the financing rulebook is read as
   corrected by the Ispravka 5/24. References printed wrongly are quoted as printed with a condition naming the provision
   meant (vocational matura rulebook čl. 26 → čl. 21, LINT-00071). Leads: `documentation/leads/mh-145-education-bylaws.md`.
+
+- Cantonal education laws of Tuzlanski kanton (MH-166: Zakon o osnovnom odgoju i obrazovanju and Zakon o srednjem
+  obrazovanju i odgoju, 10/20 – prečišćeni tekst, Serbian edition in Cyrillic, and Zakon o visokom obrazovanju, 21/21 –
+  prečišćeni tekst, Bosnian, each with its later amending laws applied; amending laws printed in another edition put
+  Latin Bosnian or Croatian words into Cyrillic articles and Cyrillic into Latin ones, as `meta.json` says) use the
+  MH-144 and MH-148 addressees with the canton's bodies named in English and, in parentheses, in Latin letters:
+  `ministry (Ministarstvo obrazovanja i nauke TK)`, `minister`, `government (Vlada Kantona)`, `Assembly (Skupština
+  Kantona)`, `canton (Kanton; its budget)`, `pedagogical institute (Pedagoški zavod TK)`, `council (Savjet za visoko
+  obrazovanje)` and the other councils by name, `Council of National Minorities (Vijeće nacionalnih manjina TK)`,
+  `educational inspector (kantonalni prosvjetni inspektor)`, `local self-government unit`; school organs as in MH-148
+  (`school (director; direktor)`, `school (school board; školski odbor)`, `school (temporary school board; privremeni
+  školski odbor)`, `school (teachers' council; nastavničko vijeće)`, `school (class council; odjeljensko vijeće)`,
+  `school (parents' council; vijeće roditelja)`, `school (pupils' council; vijeće učenika)`, `school (acting director;
+  vršilac dužnosti direktora)`), `teacher`, `professional associate (stručni saradnik)`, `associate (saradnik)` (an
+  assistant for pupils' inclusion), `non-teaching staff (vannastavno osoblje)`, `school employee (zaposlenik)`, `pupil`,
+  `adult learner (polaznik)`, `parent`, `founder (osnivač)`, `selection committee (komisija)`, `employer` (practical
+  training); in higher education the MH-148 forms (`higher education institution`, `university`, `faculty`, `academy`,
+  their organs `(governing board; upravni odbor)`, `(senate)`, `(rector)`, `(dean)`, `(teaching and research council;
+  nastavno-naučno vijeće)`, `organisational unit (council; vijeće)`), `academic staff member (<title>)`, `student`,
+  `students' representative body (predstavnički organ studenata)`, `accreditation agency` (HEA), `registrar commission
+  (komisija matičara)`. `addressee`, `action` and `conditions` are written in English; terms in parentheses in Latin
+  letters (transliterated from Cyrillic); `quote` is copied verbatim from `articles.jsonl` in the script printed there.
+  Lists lettered in Cyrillic ('а)', 'б)', 'ц)' …) have no `tač.` form: each item is a further norm on the paragraph,
+  the item named at the start of `action` ("(item б) …"), its quote copied from the item; lists lettered in Latin
+  ('a)', 'b)' …, also those a Latin amending law put into a Cyrillic article) are cited `tač. a`. Provisions an amending
+  law wrote, changed or inserted carry a condition "as amended by" / "as replaced by" / "inserted by" with its gazette
+  number (e.g. "inserted by 5/25"); provisions applying only in a transitional period carry the period as a condition.
