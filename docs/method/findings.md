@@ -74,3 +74,5 @@ A finding is described along four axes that do not imply each other:
    `note`), set only by a lawyer who has read the finding, never by an agent session. Certified means proved twice
    from formal versions of the text; it does not mean reviewed, and compiling proves nothing about whether a
    formal version says what the article says.
+   Review packets for 20 certified conflicts, and how a lawyer's response is recorded, are in
+   `documentation/legal-review/` (MH-658); no finding may be described as reviewed before its response is received.

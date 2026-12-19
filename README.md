@@ -14,7 +14,8 @@ Linear issue at a time (team MH, label `BiH-Law`), and every issue files the nex
 A *certified* finding means Lean proves the conflict between the formal versions of the cited
 articles, in two formalizations written independently (the second without seeing the first; see
 "Cross-check" in the method). Each finding quotes the original text so a lawyer can check the formalization. It is
-not legal advice.
+not legal advice. No finding has been reviewed by a lawyer yet; review packets for 20 certified conflicts are prepared in
+[documentation/legal-review/](documentation/legal-review/README.md).
 
 ```bash
 lake build                          # checks every proof
