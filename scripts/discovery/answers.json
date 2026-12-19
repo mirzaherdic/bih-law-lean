@@ -20298,5 +20298,99 @@
         ]
       }
     }
+  },
+  "zp-rizv-2": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c2_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c2_1 c2_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c2_2 c2_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

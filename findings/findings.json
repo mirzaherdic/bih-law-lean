@@ -31499,5 +31499,255 @@
     "explanation": "Candidate only (a gap has no proof predicate). Found in MH-618 from a lead MH-615 noted while extracting ('exactly 20 falls in no item'). The count of larger clients (public-interest entities or legal persons with revenue above 10.000.000 KM) has a hole at exactly 20: tač. b takes 'manje od 20', tač. c 'više od 20'. Where the firm audits fewer than 20 smaller persons, tač. a still applies and gives one auditor, so the firm with 20 larger clients needs one auditor where 19 need two and 21 need three (an odd dip, not a gap); only when it also audits 20 or more smaller persons is no item left. Readings to weigh: (1) tač. b read literally ('manje od 20', zero included) applies to every firm with fewer than 20 larger clients, so tač. a would never decide (two is above one); read as meaning a firm that audits at least one larger client, it leaves also the firm with 20 or more smaller clients and no larger client without a number. The situation above has no item on either reading. (2) A count of 'subjekti' or 'pravna lica' is the number audited under contracts at the time the minimum is tested (the act names no date); the revenue test uses each client's last financial statements before the audit contract. (3) The licence bylaws (čl. 59 st. 6, čl. 62 st. 7) are not in corpus/ and may fix a number; not checked. Not searched by a tool: counts of 'pravnih lica' and 'subjekata' are not counted units of scripts/discovery/run.py, and the outcomes are minimums (floors), which a bound outcome does not take (record mh-618, threshold_grid).",
     "found_in": "MH-618",
     "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0574",
+    "title": "Where a health worker of higher or secondary education does the internship: 'Pripravnički staž obavlja se u zdravstvenim ustanovama' and only 'Dio pripravničkog staža' with a private practitioner of at least five years (ZP Zakon o zdravstvenoj zaštiti čl. 81 st. 3 and 5) vs 'Pripravnički staž ili njegov dio' with such a practitioner (Pravilnik 3/25 čl. 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 81 st. 3",
+        "quote": "Pripravnički staž obavlja se u zdravstvenim ustanovama."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 81 st. 5",
+        "quote": "Dio pripravničkog staža zdravstveni djelatnici mogu obavljati kod zdravstvenog djelatnika visoke stručne spreme koji obavlja privatnu praksu, najmanje pet godina."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih djelatnika više i srednje stručne spreme",
+        "gazette": "Narodne novine Županije Posavske 3/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 3.pdf)",
+        "article": "čl. 6",
+        "quote": "Pripravnički staž ili njegov dio, pripravnici mogu obavljati kod zdravstvenog djelatnika visoke stručne spreme koji obavlja privatnu praksu (u daljnjem tekstu:nositelj privatne prakse ) najmanje pet godina , a koji ispunjava uvjete iz članka 5. ovog Pravilnika."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Pravilnik o pripravničkom stažu i stručnom ispitu zdravstvenih djelatnika više i srednje stručne spreme",
+        "gazette": "Narodne novine Županije Posavske 3/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 3.pdf)",
+        "article": "čl. 4",
+        "quote": "obavljaju pripravnički staž u trajanju od šest mjeseci u zdravstvenim ustanovama, kod nositelja privatne prakse u Županiji Posavskoj, odnosno drugim zdravstvenim ustanovama"
+      }
+    ],
+    "explanation": "Found in MH-160 (Posavski health care candidate search). Situation: a nurse who finished a secondary nursing school in 2026 does the whole six-month internship (pripravnički staž, law čl. 76 st. 1, rulebook čl. 2 st. 2) with a doctor who has run a private practice in the Županija for seven years and meets the conditions of rulebook čl. 5. Why it collides: the law says the internship is done in health institutions ('Pripravnički staž obavlja se u zdravstvenim ustanovama', čl. 81 st. 3) and lets only a part of it be done with a private practitioner of at least five years ('Dio pripravničkog staža … mogu obavljati kod zdravstvenog djelatnika visoke stručne spreme koji obavlja privatnu praksu, najmanje pet godina', st. 5). The Pravilnik 3/25, adopted under čl. 80 and 126 to regulate how the internship is done and where, lets 'Pripravnički staž ili njegov dio' be done with such a practitioner (čl. 6), and for the holders of the old post-secondary titles names the private practitioner as a place for the whole six months (čl. 4). The bylaw allows the whole internship outside the institutions where the law allows only a part; *lex specialis* and *posterior* do not reach across ranks (unsettled_of_rank_ne), so the law prevails and the bylaw is unlawful in that case. Readings: st. 5 is read as the only exception to st. 3 ('Dio' against the rulebook's 'ili njegov dio'). Note: the rulebook's words follow the FBiH Zakon o zdravstvenoj zaštiti 46/10 čl. 143 st. 4 ('Pripravnički staž ili njegov dio zdravstveni radnici mogu obavljati kod zdravstvenog radnika visoke stručne spreme koji obavlja privatnu praksu najmanje pet godina') and čl. 144 ('u zdravstvenim ustanovama i privatnoj praksi'); the cantonal law, read in full, is stricter. Whether the federal rule displaces the cantonal law's restriction (a matter of the shared competence over health care) is not decided here; on either answer the bylaw departs from the law that empowers it. Doubts: the internship plan (Prilog 1) is not ingested; nothing in the ingested text narrows čl. 6.",
+    "found_in": "MH-160",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0575",
+    "title": "Health worker on especially hard jobs (microbiology laboratory, radiology, TB dispensary, hygiene-epidemiology) whose working time has expired and whose replacement has not come: may not leave the post (ZP Zakon o zdravstvenoj zaštiti čl. 68 st. 7; Naputak 11/25 čl. 14 st. 1) vs 'ne smije na takvim poslovima raditi prekovremeno' (Naputak 11/25 čl. 5 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 68 st. 7",
+        "quote": "Zdravstveni djelatnici ne mogu napustiti radno mjesto dok ne dobiju zamjenu, iako je njihovo radno vrijeme proteklo, ako bi time bila dovedena u pitanje sigurnost pružanja zdravstvene zaštite građanima."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 5 st. 2",
+        "quote": "Djelatnik koji radi na poslovima iz stavka (1) ovog članka ne smije na takvim poslovima raditi prekovremeno niti se smije na takvim poslovima uposliti kod drugog poslodavca."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 5 st. 1",
+        "quote": "Pod poslovima i radnim zadacima sa posebno otežanim uvjetima rada smatraju se: … poslovi u mikrobiološkom laboratoriju;"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 14 st. 1",
+        "quote": "Djelatnik uposlen u javnoj zdravstvenoj ustanovi ne može napustiti radno mjesto dok ne dobije zamjenu, iako je njegovo radno vrijeme isteklo, ako bi time bilo dovedeno u pitanje osiguranje kontinuirane zdravstvene zaštite."
+      }
+    ],
+    "explanation": "Found in MH-160. Situation: a laboratory technician of the microbiology laboratory of a public hospital of the Županija finishes the shift; the technician of the next shift does not come, and leaving the laboratory would put at risk the safety of the care given to patients (pending urgent analyses). Why it collides: the law forbids leaving the post until the replacement comes although working time has expired ('ne mogu napustiti radno mjesto dok ne dobiju zamjenu, iako je njihovo radno vrijeme proteklo', čl. 68 st. 7; leaving is a serious breach, st. 8; the institution is fined if it lets them leave, čl. 121 st. 1 tač. 7), and the Naputak repeats the duty for every worker of a public health institution (čl. 14 st. 1). The Naputak, issued under čl. 68 st. 9, also says that a worker on the jobs it lists as especially hard, among them 'poslovi u mikrobiološkom laboratoriju', 'ne smije na takvim poslovima raditi prekovremeno' (čl. 5 st. 2). Staying at the post after full working time is work beyond full working time, which the FBiH Zakon o radu calls overtime ('radi duže od punog radnog vremena (prekovremeni rad)', čl. 38 st. 1). The worker can neither leave (law, čl. 14) nor stay (čl. 5 st. 2): no conduct honours both. Law against bylaw: the law prevails (*lex superior*) without settling, so the bylaw is unlawful in that case; within the Naputak, čl. 14 st. 1 and čl. 5 st. 2 cross (one narrower in its situation, the other in its workers), so neither is the special rule. Readings: 'ne može napustiti radno mjesto' is read as staying at work on the post, not as mere presence; 'prekovremeno' as work beyond full working time as the Zakon o radu defines it. Doubts: a reader might hold that the replacement duty is meant to be met by the institution's scheduling, but the situation arises exactly when the replacement fails to come; the Naputak names no exception to čl. 5 st. 2.",
+    "found_in": "MH-160",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0576",
+    "title": "Compensatory day for work on the weekly rest day: within a period agreed by employer and worker 'koji ne može biti duži od dvije sedmice' (FBiH Zakon o radu čl. 46 st. 1) vs used 'naknadno prema odluci voditelja organizacijske jedinice' with no time limit when it cannot be used in the following week (Naputak 11/25 čl. 10 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 46 st. 1",
+        "quote": "Radnik ima pravo na sedmični odmor u trajanju od najmanje 24 sata neprekidno, a ako je neophodno da radi na dan svog sedmičnog odmora, osigurava mu se jedan dan u periodu određenom prema dogovoru poslodavca i radnika koji ne može biti duži od dvije sedmice."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 10 st. 4",
+        "quote": "Ako djelatnik radi potrebe posla ne može koristiti tjedni odmor na način iz stavka (3) ovoga članka, može ga koristiti naknadno prema odluci voditelja organizacijske jedinice u kojoj radi."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 10 st. 3",
+        "quote": "Ako je prijeko potrebno da djelatnik radi na dan (dane) tjednog odmora, osigurava mu se korištenje tjednog odmora tijekom sljedećeg tjedna."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 11/25",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+        "article": "čl. 10 st. 5",
+        "quote": "Djelatniku se, u svakom slučaju, mora osigurati korištenje tjednog odmora nakon 14 dana neprekidnog rada."
+      }
+    ],
+    "explanation": "Found in MH-160. Situation: a nurse of a public dom zdravlja of the Županija works on Sunday, her day of weekly rest (Naputak čl. 10 st. 2: 'u pravilu, su subota i nedjelja'), because the work cannot wait; in the following week the unit cannot spare her, and the head of the unit decides that she takes the day four weeks later; in between she has her ordinary weekends off, so she never works 14 days without a break. Why it collides: the FBiH Zakon o radu, which governs the employment of every worker in the Federation and to which the Naputak itself refers for weekly rest ('sukladno odredbama važećeg Federalnog Zakona o radu', čl. 10 st. 1), gives a worker who must work on the weekly rest day 'jedan dan u periodu određenom prema dogovoru poslodavca i radnika koji ne može biti duži od dvije sedmice' (čl. 46 st. 1) and forbids taking the weekly rest away (st. 3). The Naputak first gives the day in the following week (čl. 10 st. 3, within the two weeks), but where that is not possible lets it be used 'naknadno prema odluci voditelja organizacijske jedinice' (st. 4): later, with no limit, and by the head's decision rather than an agreement. Its only bound, 'nakon 14 dana neprekidnog rada' (st. 5), applies to continuous work and does not reach this case. The Naputak allows a compensatory day after the two weeks the federal law sets as the longest period: permission against duty. The cantonal minister's instruction (issued under the cantonal Zakon o zdravstvenoj zaštiti čl. 68 st. 9, which lets the ministry set the start, end and schedule of working time) is below the federal law; no priority rule of one legal order and rank settles it. Readings: 'naknadno' is read as not bounded by two weeks (the paragraph exists for the case where the following week is not possible, and st. 5 would be needless if st. 4 were bounded); the two weeks of čl. 46 st. 1 are counted from the rest day worked. Doubts: whether the FBiH Zakon o radu prevails over a cantonal health bylaw on working time is read here from its general scope; a reader who reads 'naknadno' within the two weeks finds no conflict.",
+    "found_in": "MH-160",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0577",
+    "title": "Recognition of a vježbenički staž done abroad whose programme does not substantially depart from the Posavski one: the minister 'može … priznati u cijelosti' (ZP Zakon o zdravstvenoj zaštiti čl. 77a st. 1) vs the worker 'u obavezi je obnoviti samo opći dio staža' (Pravilnik 9/13 čl. 7 st. 3), so the whole staž is never recognised",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 77a st. 1",
+        "quote": "Županijski ministar zdravstva može vježbenički staž obavljen u inozemstvu priznati u cijelosti ili djelomice, ako program vježbeničkog staža proveden u inozemstvu bitno ne odstupa od programa koji je važeći na teritoriju Županije Posavske."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu",
+        "gazette": "Narodne novine Županije Posavske 9/13",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2013/Narodne Novine NN Broj 9-13.pdf)",
+        "article": "čl. 7 st. 3",
+        "quote": "Zdravstveni djelatnik koji je vježbenički staž obavio u inozemstvu, a plan i program obavljenog vježbeničkog staža bitno ne odstupa od plana i programa iz člana 4. Pravilnika, u obavezi je obnoviti samo opći dio staža"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 77a st. 3",
+        "quote": "Nakon izdanog rješenja iz stavka 2. ovoga članka, županijski ministar zdravstva, na zahtjev kandidata, može priznati i položen stručni ispit u inozemstvu, izuzev osnova ustavnoga sustava Bosne i Hercegovine i Federacije, kao i organizacije zdravstvene zaštite i zdravstvenoga osiguranja u Federaciji, ukoliko bitno ne odstupa od programa polaganja stručnog ispita u Županiji Posavskoj."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "bylaw",
+        "act": "Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu",
+        "gazette": "Narodne novine Županije Posavske 9/13",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2013/Narodne Novine NN Broj 9-13.pdf)",
+        "article": "čl. 7 st. 1",
+        "quote": "Zdravstvenom djelatniku može biti priznat cijeli, odnosno dio vježbeničkog staža iz stručnog dijela obavljenog u inozemstvu"
+      }
+    ],
+    "explanation": "Found in MH-160. Situation: a nurse with a recognised Croatian secondary-school certificate did the internship in Croatia under a programme that does not substantially depart from the one in force in the Županija, and asks the minister to recognise it. Why it collides: the law lets the minister recognise such a staž 'u cijelosti ili djelomice' when its programme 'bitno ne odstupa' from the Posavski one (čl. 77a st. 1); recognised in full, nothing of the staž is left to do. The Pravilnik 9/13, adopted under čl. 77a st. 5, lets only the professional part be recognised ('cijeli, odnosno dio vježbeničkog staža iz stručnog dijela', čl. 7 st. 1) and obliges exactly that worker, whose programme does not substantially depart, to renew the general part ('u obavezi je obnoviti samo opći dio staža koji se odnosi na \"Osnove ustavnog sustava …\"', čl. 7 st. 3). The full recognition the law allows is thus never available: the bylaw forbids what the law permits. The law knows how to carve the constitutional and organisational subjects out: it does so for the professional exam (čl. 77a st. 3, 'izuzev osnova ustavnoga sustava …') but not for the staž (st. 1). Law against bylaw: the law prevails without settling (unsettled_of_rank_ne). Readings: 'u cijelosti' in st. 1 is read as the whole staž, general part included, against st. 3's express carve-out for the exam only. Doubts: the Posavski internship programme (Pravilnik 3/25 Prilog 1) is not ingested, so whether its plan has a general part is taken from 9/13 čl. 7 st. 3 itself; rulebook čl. 4 still measures the programme against the Pravilnik 4/04 that 3/25 čl. 28 repealed. Related: BIH-0465 (the appeal against the same recognition).",
+    "found_in": "MH-160",
+    "found_at": "2026-12-19"
+  },
+  {
+    "id": "BIH-0578",
+    "title": "Offence of a health institution that 'prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona' (ZP Zakon o zdravstvenoj zaštiti čl. 121 st. 1 tač. 6): čl. 47 of the federal Zakon o zdravstvenoj zaštiti 46/10 governs alternative medicine and says nothing on ceasing an activity",
+    "kind": "dead_rule",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 121 st. 1 tač. 6",
+        "quote": "Novčanom kaznom u iznosu od 500 do 2.000 KM, kaznit će se za prekršaj zdravstvena ustanova ako: … prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 47",
+        "quote": "Dozvoljene su samo one metode i postupci alternativne medicine koji:"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+        "article": "čl. 85",
+        "quote": "Strani državljani mogu specijalizirati pod uvjetima utvrđenim ugovorom između Županije Posavske i strane zemlje, sukladno članku 159. Federalnog zakona o zdravstvenoj zaštiti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "article": "čl. 60",
+        "quote": "Zdravstvena ustanova prestaje sa radom ako:"
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona",
+      "why_unsatisfiable": "read with the federal Zakon o zdravstvenoj zaštiti in force (46/10, as the cantonal legislature read 'Federalni zakon o zdravstvenoj zaštiti' when 13/19 čl. 14 changed the reference of čl. 85 from '114.' to '159.', the 46/10 article on foreign specialists), čl. 47 only says which methods of alternative medicine are allowed, who may perform them, the federal rulebook, supervision and licences; it has no rule on when or how a health institution may cease an activity, so no cessation is 'suprotno odredbi članka 47.' and neither the institution nor its responsible person (st. 2) can commit the offence; the federal rule on cessation is čl. 60"
+    },
+    "explanation": "Found in MH-160 (reading of the whole law for single-provision defects, documentation/leads/mh-160-zp-health-law.md). The act never defines 'Federalni zakon'. Read with the federal law in force, the reference of tač. 6 points to 46/10 čl. 47, on alternative medicine, which no cessation of a health activity can contravene; the offence and the responsible person's fine of st. 2 for it apply to nothing. Doubt to record: tač. 6 is original 2003 text, written when the federal law was the Zakon o zdravstvenoj zaštiti 29/97, which 46/10 čl. 248 ended ('prestaje primjena Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", broj 29/97)'); 29/97 is not in corpus/ and its čl. 47 has not been read, so no claim is made about it. On a static reading (the 1997 law) the reference names a provision that no longer applies, and whether that keeps the old rule alive inside the cantonal offence is a further reading. The finding rests on the dynamic reading, which the 2019 amendment of čl. 85 itself adopted; a certifying session must decide whether that reading holds, as BIH-0145 and BIH-0431 did for internal references. Severity low: other offences (čl. 121 st. 1 tač. 5 and 7) and the federal law's own rules still reach most unlawful closures.",
+    "found_in": "MH-160",
+    "found_at": "2026-12-19"
   }
 ]
