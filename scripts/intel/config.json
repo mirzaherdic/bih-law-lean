@@ -1,0 +1,160 @@
+{
+  "self_repos": [
+    "mirzaherdic/bih-law-lean"
+  ],
+  "bih_pattern": "(?i)bosni|herzegovin|hercegovin|\\bbih\\b|bih-law|srpska|br[cč]ko|sarajev|\\bfbih\\b|\\bba-",
+  "lexifina": {
+    "org": "lexifina",
+    "low_interest_suffixes": [
+      "-ocr-queue"
+    ],
+    "watch": [
+      {
+        "repo": "lexifina/lean-us-law",
+        "path": "Logic",
+        "why": "methodology: the Logic library vendored here (docs/lexifina.md, pinned at 07d1dc15)"
+      },
+      {
+        "repo": "lexifina/lean-tax-models",
+        "path": "global/europe/ba",
+        "why": "BiH: tax parameters for FBiH and the state",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/tax-code-search",
+        "why": "methodology: drafting-fault search in tax law, BiH included"
+      },
+      {
+        "repo": "lexifina/bosnia-and-herzegovina-law",
+        "why": "BiH: state law",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-federation-law",
+        "why": "BiH: FBiH law",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-republika-srpska-law",
+        "why": "BiH: RS law",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-brcko-law",
+        "why": "BiH: Brčko law",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-tuzla-canton-law",
+        "why": "BiH: Tuzla Canton",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-zenica-doboj-canton-law",
+        "why": "BiH: Zenica-Doboj Canton",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-bosnian-podrinje-canton-law",
+        "why": "BiH: Bosnian-Podrinje Canton",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-central-bosnia-canton-law",
+        "why": "BiH: Central Bosnia Canton",
+        "bih": true
+      },
+      {
+        "repo": "lexifina/bosnia-canton-10-law",
+        "why": "BiH: Canton 10",
+        "bih": true
+      }
+    ]
+  },
+  "lean_law_map": {
+    "repo": "lszoszk/lean-law-map",
+    "log_url": "https://raw.githubusercontent.com/lszoszk/lean-law-map/main/log.json",
+    "spotted_url": "https://raw.githubusercontent.com/lszoszk/lean-law-map/main/spotted.json",
+    "site": "https://lszoszk.github.io/lean-law-map/",
+    "follow_pattern": "(?i)^lexifina",
+    "ignore_fields": [
+      "first_seen",
+      "last_checked",
+      "todo",
+      "geo",
+      "short"
+    ],
+    "keep_subfields": {
+      "repo": [
+        "url",
+        "licence"
+      ],
+      "posts": [
+        "url",
+        "author",
+        "date"
+      ],
+      "replication": [
+        "ci"
+      ],
+      "audit": [
+        "units",
+        "unit",
+        "refs_checked",
+        "faults_proved",
+        "confirmed",
+        "faults_read",
+        "mostly_artefacts",
+        "fault_types"
+      ],
+      "corpus": [
+        "description",
+        "size",
+        "official_source"
+      ],
+      "approach": [
+        "route",
+        "bommarito_level"
+      ]
+    },
+    "numbers": [
+      "audit.units",
+      "audit.faults_proved",
+      "audit.confirmed",
+      "audit.faults_read",
+      "audit.refs_checked",
+      "corpus.size",
+      "approach.route",
+      "approach.bommarito_level",
+      "replication.ci"
+    ]
+  },
+  "github_search": {
+    "window_days": 3,
+    "baseline_window_days": 30,
+    "max_listed": 20,
+    "bih_queries": [
+      "bosnia law",
+      "bosnia legal",
+      "herzegovina law",
+      "\"republika srpska\" law",
+      "brcko law",
+      "bih law",
+      "bih zakon",
+      "zakoni",
+      "zakon lean",
+      "bosnia lean",
+      "herzegovina lean"
+    ],
+    "lean_queries": [
+      "law language:Lean fork:false",
+      "legal language:Lean fork:false",
+      "legislation language:Lean fork:false",
+      "statute language:Lean fork:false",
+      "deontic language:Lean fork:false",
+      "catala law fork:false"
+    ],
+    "legal_pattern": "(?i)legal|legislat|statut|constitution|jurisdiction|civil[- ]code|criminal|penal|fiscal|\\btax|court|ordinance|by-?laws?\\b|regulation|decree|gazette|lawyer|jurist|normative|deontic|parliament|contract|[a-z]-law\\b|\\blaw-|\\bact\\b|\\bacts\\b|code civil|gesetz|\\bloi\\b|\\bley\\b|\\blei\\b|zakon|propis|pravn|\\bpravo\\b|službeni|sluzbeni|advokat|avdokat|catala",
+    "bih_legal_pattern": "(?i)\\blaws?\\b|legal|legislat|statut|constitution|jurisdiction|civil[- ]code|criminal|penal|fiscal|\\btax|court|ordinance|by-?laws?\\b|regulation|decree|gazette|lawyer|jurist|normative|deontic|parliament|contract|[a-z]-law\\b|\\blaw-|\\bact\\b|\\bacts\\b|code civil|gesetz|\\bloi\\b|\\bley\\b|\\blei\\b|zakon|propis|pravn|\\bpravo\\b|službeni|sluzbeni|advokat|avdokat|catala"
+  }
+}
