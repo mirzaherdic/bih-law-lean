@@ -1,0 +1,126 @@
+{
+  "act_dir": "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+  "act": "Zakon o lijekovima i medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 58/08",
+  "version": "58/08 as published (no amending act found by MH-636)",
+  "id": "zlms-79",
+  "module": "Zlms79",
+  "title": "State Zakon o lijekovima i medicinskim sredstvima (58/08) čl. 79 st. 1 tač. c and e and st. 2: which laboratory controls a batch of a medicine, by whether the medicine is high-risk and whether a laboratory is authorised",
+  "situation": {
+    "name": "Batch",
+    "doc": "One batch of a medicine produced or imported, whose quality is controlled before it is placed on the market, by two yes/no facts: whether it is a high-risk or other specific category of medicine (čl. 79 st. 1 tač. e); whether a laboratory authorised or recognised by the Agency for such controls carries out the control (st. 2). Every batch is a batch of st. 1 tač. c ('svake serije proizvedenog, odnosno uvezenog lijeka'), so that fact is the situation type, not a feature."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "rizicni",
+      "kind": "bool",
+      "name": "serija rizičnog ili druge specifične kategorije lijeka (čl. 79 st. 1 tač. e)",
+      "evidence": {
+        "article": "čl. 79 st. 1 tač. e",
+        "quote": "kontrola kvaliteta svake serije rizičnih i drugih specifičnih kategorija lijekova"
+      }
+    },
+    {
+      "field": "ovlastena",
+      "kind": "bool",
+      "name": "kontrolu provodi laboratorija ovlaštena, odnosno priznata za takve kontrole od Agencije (čl. 79 st. 2)",
+      "evidence": {
+        "article": "čl. 79 st. 2",
+        "quote": "laboratorija ovlaštena, odnosno priznata za takve kontrole od Agencije"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Lab",
+    "doc": "the laboratory that controls the batch",
+    "values": [
+      {
+        "ctor": "agencijska",
+        "label": "Kontrolna laboratorija Agencije"
+      },
+      {
+        "ctor": "ovlastena",
+        "label": "laboratorija ovlaštena"
+      }
+    ]
+  },
+  "no_domain_why": "st. 1 tač. c gives every batch a control by the Agency's laboratory unless st. 2 applies, so every assignment has an outcome",
+  "rules": [
+    {
+      "cite": "čl. 79 st. 1 tač. c",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-79-1-tc",
+      "given": [
+        [
+          "rizicni",
+          false,
+          "svake serije proizvedenog, odnosno uvezenog lijeka i supstance"
+        ]
+      ],
+      "when": [],
+      "out": "agencijska",
+      "evidence": "c) Kontrola kvaliteta svake serije proizvedenog, odnosno uvezenog lijeka i supstance;",
+      "unless": [
+        {
+          "field": "ovlastena",
+          "is": true,
+          "cite": "čl. 79 st. 2",
+          "words": "Izuzetno od stava (1) ovog člana",
+          "reading": "st. 2 lets an authorised or recognised laboratory carry out the control of st. 1 tač. c 'Izuzetno od stava (1)': where one does, the Agency's laboratory does not"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 79 st. 1 tač. e",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-79-1-te",
+      "given": [
+        [
+          "rizicni",
+          true,
+          "svake serije rizičnih i drugih specifičnih kategorija lijekova"
+        ]
+      ],
+      "when": [],
+      "out": "agencijska",
+      "evidence": "e) Posebna kontrola kvaliteta, odnosno kontrola kvaliteta svake serije rizičnih i drugih specifičnih kategorija lijekova."
+    },
+    {
+      "cite": "čl. 79 st. 2",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-79-2",
+      "given": [
+        [
+          "ovlastena",
+          true,
+          "laboratorija ovlaštena, odnosno priznata za takve kontrole od Agencije"
+        ]
+      ],
+      "when": [],
+      "out": "ovlastena",
+      "evidence": "Izuzetno od stava (1) ovog člana, kontrolu kvaliteta lijeka iz stava (1) tačka c) ovog člana može provesti laboratorija ovlaštena, odnosno priznata za takve kontrole od Agencije."
+    }
+  ],
+  "readings": [
+    "The outcome is the laboratory that carries out the control of one batch, read as exclusive values; the lead-in of st. 1 ('Kontrola kvaliteta lijekova koju obavlja Kontrolna laboratorija Agencije je:') gives every control of its list to the Agency's laboratory (the label 'Kontrolna laboratorija Agencije' is in that lead-in, which run.py reads for an item's outcome; the evidence of each item names the control).",
+    "tač. c (every batch) is encoded for batches that are not high-risk, and tač. e (the special control of every batch of high-risk and other specific medicines) for high-risk ones: read as the same control of a batch, tač. e is the narrower case of tač. c for those medicines ('Posebna kontrola kvaliteta, odnosno kontrola kvaliteta svake serije …'). Read as two controls of one batch (both carried out), there is no collision at all.",
+    "st. 2 names only the control of st. 1 tač. c, so for a high-risk batch it gives a laboratory where tač. e gives the Agency's: that is the one collision the grid can show."
+  ],
+  "outside": [
+    {
+      "article": "čl. 79 st. 1 tač. a",
+      "quote": "Redovna kontrola kvaliteta svih lijekova koji su u prometu u BiH",
+      "status": "unsupported",
+      "why": "the regular, first-batch and extraordinary controls (tač. a, b, d) are other controls than a batch's control before it is placed on the market, all by the Agency's laboratory with no exception; read by hand: no rule gives them another laboratory"
+    },
+    {
+      "article": "čl. 80 st. 1",
+      "quote": "Kontrolu kvaliteta lijekova obavlja Kontrolna laboratorija Agencije ili ovlaštena laboratorija",
+      "status": "unsupported",
+      "why": "names both laboratories as those who carry out controls on a proposal, without saying which control each may do; read with čl. 79 st. 2, which it does not change"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

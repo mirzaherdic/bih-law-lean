@@ -1,0 +1,192 @@
+{
+  "act_dir": "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+  "act": "Zakon o lijekovima i medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 58/08",
+  "version": "58/08 as published (no amending act found by MH-636)",
+  "id": "zlms-66",
+  "module": "Zlms66",
+  "title": "State Zakon o lijekovima i medicinskim sredstvima (58/08) čl. 66 st. 3, 7 and 8: which body approves the import of a medicine without a marketing authorisation, by the purpose of the import and a state of emergency",
+  "situation": {
+    "name": "Import",
+    "doc": "One import of a medicine that has no marketing authorisation in BiH, by six yes/no facts: urgent import for individual treatment on a health institution's proposal (st. 3 tač. a); urgently needed import of limited quantities necessary to protect the population's health, on a health institution's proposal (tač. b); urgent import of medicines of humanitarian origin (tač. c); import of medicines needed for scientific research (tač. d); a state of emergency declared by the Council of Ministers, the medicines being necessary to prevent or remedy its consequences (st. 7); import of quantities needed for testing in the procedure for a marketing authorisation (st. 8). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "pojedinacno",
+      "kind": "bool",
+      "name": "hitan uvoz za potrebe pojedinačnog liječenja (čl. 66 st. 3 tač. a)",
+      "evidence": {
+        "article": "čl. 66 st. 3 tač. a",
+        "quote": "hitnog uvoza za potrebe pojedinačnog liječenja"
+      }
+    },
+    {
+      "field": "ogranicene",
+      "kind": "bool",
+      "name": "hitno potreban uvoz ograničenih količina neophodnih za zaštitu zdravlja stanovništva (tač. b)",
+      "evidence": {
+        "article": "čl. 66 st. 3 tač. b",
+        "quote": "hitno potrebnog uvoza ograničenih količina lijekova koji nemaju dozvolu za stavljanje u promet, a neophodni su za zaštitu zdravlja stanovništva"
+      }
+    },
+    {
+      "field": "humanitarno",
+      "kind": "bool",
+      "name": "hitan uvoz lijekova humanitarnog porijekla (tač. c)",
+      "evidence": {
+        "article": "čl. 66 st. 3 tač. c",
+        "quote": "hitnog uvoza lijekova humanitarnog porijekla"
+      }
+    },
+    {
+      "field": "naucno",
+      "kind": "bool",
+      "name": "uvoz lijekova potrebnih za naučnoistraživački rad (tač. d)",
+      "evidence": {
+        "article": "čl. 66 st. 3 tač. d",
+        "quote": "uvoza lijekova potrebnih za naučnoistraživački rad"
+      }
+    },
+    {
+      "field": "vanredno",
+      "kind": "bool",
+      "name": "Vijeće ministara BiH proglasilo je vanredno stanje, a lijekovi su neophodni za prevenciju ili otklanjanje njegovih posljedica (čl. 66 st. 7)",
+      "evidence": {
+        "article": "čl. 66 st. 7",
+        "quote": "ukoliko Vijeće ministara BiH proglasi vanredno stanje"
+      }
+    },
+    {
+      "field": "ispitivanje",
+      "kind": "bool",
+      "name": "uvoz u količinama neophodnim za ispitivanje u postupku za davanje dozvole za stavljanje lijeka u promet (čl. 66 st. 8)",
+      "evidence": {
+        "article": "čl. 66 st. 8",
+        "quote": "Uvoz lijeka u količinama neophodnim za ispitivanje u postupku za davanje dozvole za stavljanje lijeka u promet"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Approver",
+    "doc": "the body that approves the import",
+    "values": [
+      {
+        "ctor": "ministarstva",
+        "label": "Nadležna entitetska ministarstva i Odjel za zdravstvo Brčko Distrikta"
+      },
+      {
+        "ctor": "agencija",
+        "label": "Agencija"
+      }
+    ]
+  },
+  "no_domain_why": "the law names the cases in which an unauthorised medicine may be imported (st. 3, 7, 8); an import outside them is not approved by anyone (čl. 66 st. 1–2 cover authorised medicines), which is the rule, not a gap",
+  "rules": [
+    {
+      "cite": "čl. 66 st. 3",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-66-3-ta",
+      "given": [
+        [
+          "pojedinacno",
+          true,
+          "hitnog uvoza za potrebe pojedinačnog liječenja"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstva",
+      "evidence": "Nadležna entitetska ministarstva i Odjel za zdravstvo Brčko Distrikta mogu odobriti uvoz lijekova koji nisu dobili dozvolu za stavljanje lijeka u promet u slučajevima: a) hitnog uvoza za potrebe pojedinačnog liječenja",
+      "or": [
+        {
+          "given": [
+            [
+              "ogranicene",
+              true,
+              "hitno potrebnog uvoza ograničenih količina lijekova"
+            ]
+          ],
+          "when": [],
+          "evidence": "b) hitno potrebnog uvoza ograničenih količina lijekova koji nemaju dozvolu za stavljanje u promet, a neophodni su za zaštitu zdravlja stanovništva"
+        },
+        {
+          "given": [
+            [
+              "humanitarno",
+              true,
+              "hitnog uvoza lijekova humanitarnog porijekla"
+            ]
+          ],
+          "when": [],
+          "evidence": "c) hitnog uvoza lijekova humanitarnog porijekla"
+        },
+        {
+          "given": [
+            [
+              "naucno",
+              true,
+              "uvoza lijekova potrebnih za naučnoistraživački rad"
+            ]
+          ],
+          "when": [],
+          "evidence": "d) uvoza lijekova potrebnih za naučnoistraživački rad"
+        }
+      ],
+      "unless": [
+        {
+          "field": "vanredno",
+          "is": true,
+          "cite": "čl. 66 st. 7",
+          "words": "Izuzetno od propisanog odredbom stava (3) ovog člana",
+          "reading": "čl. 66 st. 7 opens with 'Izuzetno od propisanog odredbom stava (3) ovog člana': when the Council of Ministers has declared a state of emergency, the import of unauthorised medicines needed for it is approved by the Agency, not under st. 3"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 66 st. 7",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-66-7",
+      "given": [
+        [
+          "vanredno",
+          true,
+          "ukoliko Vijeće ministara BiH proglasi vanredno stanje"
+        ]
+      ],
+      "when": [],
+      "out": "agencija",
+      "evidence": "ukoliko Vijeće ministara BiH proglasi vanredno stanje, na zajednički prijedlog entitetskih ministarstava zdravstva i Odjela za zdravstvo Brčko Distrikta, Agencija može odobriti uvoz lijekova koji nisu dobili dozvolu za stavljanje u promet ukoliko su ti lijekovi neophodni za prevenciju, odnosno otklanjanje posljedica takvog stanja."
+    },
+    {
+      "cite": "čl. 66 st. 8",
+      "norm": "state/zakon-o-lijekovima-i-medicinskim-sredstvima#cl-66-8",
+      "given": [
+        [
+          "ispitivanje",
+          true,
+          "u količinama neophodnim za ispitivanje u postupku za davanje dozvole"
+        ]
+      ],
+      "when": [],
+      "out": "agencija",
+      "evidence": "Uvoz lijeka u količinama neophodnim za ispitivanje u postupku za davanje dozvole za stavljanje lijeka u promet odobrava Agencija."
+    }
+  ],
+  "readings": [
+    "The outcome is the body that approves one import, read as exclusive values (Outcomes.exact): 'mogu odobriti' (st. 3), 'može odobriti' (st. 7) and 'odobrava' (st. 8) are read as giving the competence to decide on the approval to one body; read as permissions, the competences of st. 3 and st. 7 would never collide (two permissions do not clash), and only st. 8 ('odobrava') could collide with st. 3.",
+    "čl. 66 st. 7 opens with 'Izuzetno od propisanog odredbom stava (3) ovog člana': when the Council of Ministers has declared a state of emergency, the import of unauthorised medicines needed for it is approved by the Agency, not under st. 3.",
+    "st. 7's further conditions (the joint proposal of the entity ministries of health and the Brčko health department; the medicines being necessary for the emergency) are read with the declared emergency as one fact; an import in an emergency of a medicine not needed for it stays under st. 3.",
+    "The four cases of st. 3 are one rule with alternatives (`or`), the items a) to d)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 66 st. 2",
+      "quote": "uvoznik lijeka dužan je od Agencije pribaviti dozvolu za uvoz rizičnih lijekova",
+      "status": "unsupported",
+      "why": "the import of authorised high-risk medicines (an exception to st. 1, for medicines with a marketing authorisation), not an unauthorised medicine; read by hand: a high-risk medicine without an authorisation is approved under st. 3, 7 or 8, and st. 9 leaves the list and the procedures to the minister"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

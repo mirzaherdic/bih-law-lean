@@ -13,14 +13,14 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 2 | 30 | 100 | 60 | 0 | 0 | 0 | 89 | 192 |
-| finite_case | 3 | 30 | 138 | 103 | 0 | 0 | 6 | 1 | 274 |
+| finite_case | 3 | 30 | 135 | 106 | 0 | 0 | 6 | 1 | 274 |
 | threshold_grid | 3 | 30 | 154 | 76 | 0 | 5 | 12 | 1 | 263 |
 | dead_rule | 4 | 30 | 6 | 223 | 0 | 0 | 0 | 18 | 263 |
 | impossible_duty | 4 | 30 | 6 | 224 | 0 | 0 | 0 | 17 | 264 |
 | definition_defect | 2 | 0 | 30 | 1 | 0 | 0 | 0 | 248 | 33 |
 | gap | 3 | 30 | 6 | 224 | 0 | 0 | 0 | 18 | 263 |
 | temporal_scope | 3 | 30 | 6 | 230 | 0 | 0 | 0 | 12 | 269 |
-| joint_compliance | 3 | 30 | 153 | 79 | 0 | 4 | 12 | 0 | 265 |
+| joint_compliance | 3 | 30 | 151 | 81 | 0 | 4 | 12 | 0 | 265 |
 | amendment_regression | 2 | 0 | 31 | 0 | 0 | 102 | 120 | 26 | 33 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,10 +33,10 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 103 | 227 | 0 | 12 | 26 | 82 | 340 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 8 | 8 | 70 | 130 | 0 | 15 | 34 | 85 | 216 |
+| health | 8 | 8 | 67 | 133 | 0 | 15 | 34 | 85 | 216 |
 | internal-affairs | 0 | 0 | 9 | 21 | 0 | 3 | 4 | 3 | 30 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 9 | 24 | 65 | 82 | 0 | 7 | 16 | 37 | 180 |
+| other | 9 | 24 | 63 | 84 | 0 | 7 | 16 | 37 | 180 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
@@ -51,9 +51,9 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | canton-posavski | 0 | 0 | 26 | 9 | 0 | 2 | 29 | 74 | 35 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 17 | 112 | 85 | 256 | 0 | 23 | 23 | 74 | 470 |
+| fbih | 17 | 112 | 83 | 258 | 0 | 23 | 23 | 74 | 470 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
-| state | 0 | 48 | 126 | 282 | 0 | 26 | 30 | 98 | 456 |
+| state | 0 | 48 | 123 | 285 | 0 | 26 | 30 | 98 | 456 |
 
 ## Acts with recorded analysis
 
@@ -122,8 +122,8 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | `fbih/pravilnik-o-izdavanju-uvjerenja-o-cinjenicama-iz-sluzbenih-evidencija-porezne-uprave-federacije-bosne-i-hercegovine` | searched | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/pravilnik-o-misljenjima-porezne-uprave` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-nacinu-ostvarivanja-prava-iz-obaveznog-zdravstvenog-osiguranja` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
-| `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | pending | pending |
-| `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | pending | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
+| `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja` | searched | partial | not_applicable | searched | searched | searched | searched | partial | partial | pending |
+| `fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06` | searched | partial | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/pravilnik-o-poreznim-prijavama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `fbih/pravilnik-o-poreznoj-rezidentnosti` | searched | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/pravilnik-o-postupanju-u-zemljisnoknjiznim-stvarima` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -269,7 +269,7 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `state/pravilnik-o-medicinskim-sredstvima` | searched | pending | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
+| `state/pravilnik-o-medicinskim-sredstvima` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `state/pravilnik-o-nacinu-ostvarivanja-zdravstvenog-osiguranja-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `state/pravilnik-o-obuci-sluzbenika-za-javne-nabavke` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-postupku-direktnog-sporazuma` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -301,7 +301,7 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-javnim-nabavkama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/zakon-o-koncesijama-bosne-i-hercegovine` | searched | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
-| `state/zakon-o-lijekovima-i-medicinskim-sredstvima` | searched | pending | unsupported | searched | searched | searched | searched | partial | pending | not_applicable |
+| `state/zakon-o-lijekovima-i-medicinskim-sredstvima` | searched | partial | unsupported | searched | searched | searched | searched | partial | partial | not_applicable |
 | `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-porezu-na-dodatu-vrijednost` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
 | `state/zakon-o-postupku-indirektnog-oporezivanja` | blocked | blocked | blocked | blocked | blocked | searched | blocked | blocked | blocked | pending |
@@ -342,5 +342,6 @@ Acts: 281 (251 with extracted norms). Techniques: 10. Pairs: 2810.
 - `documentation/screening/mh-618.json (MH-618)`
 - `documentation/screening/mh-619.json (MH-619)`
 - `documentation/screening/mh-644.json (MH-644)`
+- `documentation/screening/mh-647.json (MH-647)`
 
-Findings named by `searched` entries (new or related): 213.
+Findings named by `searched` entries (new or related): 214.

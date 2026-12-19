@@ -4,10 +4,19 @@ import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihPsi29
+import BihLaw.Discovery.FbihPsi906
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
+import BihLaw.Discovery.MsrKlaseAktivnaDavanje
+import BihLaw.Discovery.MsrKlaseAktivnaDijagnostika
+import BihLaw.Discovery.MsrKlaseIvd
+import BihLaw.Discovery.MsrKlaseKirurska
+import BihLaw.Discovery.MsrKlaseNiRane
+import BihLaw.Discovery.MsrKlaseNiTekucine
+import BihLaw.Discovery.MsrKlaseOtvori
+import BihLaw.Discovery.MsrKlaseSastav
 import BihLaw.Discovery.Odvi9
 import BihLaw.Discovery.PdvPravilnik94
 import BihLaw.Discovery.Pkopip18
@@ -36,6 +45,8 @@ import BihLaw.Discovery.Zjn61
 import BihLaw.Discovery.Zjn87
 import BihLaw.Discovery.Zjn93
 import BihLaw.Discovery.Zkonc30j
+import BihLaw.Discovery.Zlms66
+import BihLaw.Discovery.Zlms79
 import BihLaw.Discovery.ZpPou92
 import BihLaw.Discovery.ZpRizv2
 

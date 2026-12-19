@@ -1,0 +1,211 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-otvori",
+  "module": "MsrKlaseOtvori",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 13 (Pravilo 5): the class of an invasive device used in body orifices, by its duration, the oral cavity, ear canal or nasal cavity, and its connection to an active device",
+  "situation": {
+    "name": "Device",
+    "doc": "An invasive device used in natural body orifices or in openings made by surgery on the body surface, other than a surgically invasive device not intended for connection to an active device (the lead-in of čl. 13, which restricts the situation type for every rule alike), by three facts: the duration class of its use (čl. 4 st. 3); whether it is used in the oral cavity as far as the pharynx, in the ear canal up to the eardrum or in the nasal cavity (čl. 13 tač. a 2 and b 2); whether it is a surgically invasive device intended for connection to an active device of class IIa or higher (čl. 13 tač. b 3)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "trajanje",
+      "kind": "enum",
+      "type": "Trajanje",
+      "name": "dužina trajanja primjene u ili na ljudskom organizmu (čl. 4 st. 3)",
+      "evidence": {
+        "article": "čl. 4 st. 3",
+        "quote": "Medicinska se sredstva prema dužini trajanja primjene u ili na ljudskom organizmu razvrstavaju na"
+      },
+      "values": [
+        {
+          "ctor": "prolazno",
+          "label": "prolazna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. a",
+            "quote": "tranzitorna / prolazna - kontinuirane primjene za period kraći od 60 minuta"
+          }
+        },
+        {
+          "ctor": "kratkotrajno",
+          "label": "kratkotrajna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. b",
+            "quote": "kratkotrajna - neprekidno se primjenjuju do 30 dana"
+          }
+        },
+        {
+          "ctor": "dugotrajno",
+          "label": "dugotrajna",
+          "evidence": {
+            "article": "čl. 4 st. 3 tač. c",
+            "quote": "dugotrajna - neprekidno se primjenjuju dulje od 30 dana"
+          }
+        }
+      ]
+    },
+    {
+      "field": "usna",
+      "kind": "bool",
+      "name": "sredstvo se koristi u usnoj šupljini do ždrijela, u ušnom kanalu do bubnjića ili u nosnoj šupljini (čl. 13 tač. a 2, b 2)",
+      "evidence": {
+        "article": "čl. 13 tač. a",
+        "quote": "u usnoj šupljini do ždrijela, u ušnom kanalu do bubnjića, ili u nosnim otvorima"
+      }
+    },
+    {
+      "field": "kirurskoAktivno",
+      "kind": "bool",
+      "name": "kirurško invazivno sredstvo namijenjeno za povezivanje s aktivnim medicinskim sredstvom iz klase IIa ili više (čl. 13 tač. b 3)",
+      "evidence": {
+        "article": "čl. 13 tač. b",
+        "quote": "kirurških invazivnih medicinskih pomagala koja su namijenjena za povezivanje s aktivnim medicinskim sredstvom iz klase IIa ili iz više klase"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Klasa",
+    "doc": "the class of risk the device is classified in (čl. 4 st. 1: Klasa I, IIa, IIb, III)",
+    "values": [
+      {
+        "ctor": "klasaI",
+        "label": "Klasu I",
+        "spellings": [
+          "Klasa I"
+        ]
+      },
+      {
+        "ctor": "klasaIIa",
+        "label": "Klasu IIa",
+        "spellings": [
+          "klasu IIa",
+          "Klasa IIa"
+        ]
+      },
+      {
+        "ctor": "klasaIIb",
+        "label": "Klasu IIb",
+        "spellings": [
+          "Klasu IIB",
+          "Klasu II b",
+          "Klasa IIb",
+          "Klasa IIB"
+        ]
+      },
+      {
+        "ctor": "klasaIII",
+        "label": "Klasu III",
+        "spellings": [
+          "Klasa III"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "every device of the situation type gets a class from tač. b 3 unless it is a surgically invasive device for connection to an active device of class IIa or higher, and such a device gets one from tač. a 1, b 1 or c by its duration: no assignment is without a rule (the grid shows it: every assignment has a reachable rule), so a gap search finds none",
+  "rules": [
+    {
+      "cite": "čl. 13 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-13-ta",
+      "given": [
+        [
+          "trajanje",
+          "prolazno",
+          "prolaznoj uporabi"
+        ]
+      ],
+      "when": [],
+      "out": "klasaI",
+      "evidence": "a) Klasu I: 1) ako su namijenjena prolaznoj uporabi",
+      "or": [
+        {
+          "given": [
+            [
+              "usna",
+              true,
+              "u usnoj šupljini do ždrijela"
+            ]
+          ],
+          "when": [],
+          "evidence": "2) ako se koriste u usnoj šupljini do ždrijela, u ušnom kanalu do bubnjića, ili u nosnim otvorima."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 13 tač. b",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-13-tb",
+      "given": [
+        [
+          "trajanje",
+          "kratkotrajno",
+          "kratkotrajnoj uporabi"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIa",
+      "evidence": "b) Klasu IIa: 1) ako su namijenjeni kratkotrajnoj uporabi",
+      "or": [
+        {
+          "given": [
+            [
+              "usna",
+              true,
+              "u usnoj šupljini do ždrijela"
+            ]
+          ],
+          "when": [],
+          "evidence": "2) ako se upotrebljavaju u usnoj šupljini do ždrijela, u uhu do bubnjića ili u nosnoj šupljini"
+        },
+        {
+          "given": [
+            [
+              "kirurskoAktivno",
+              false,
+              "osim kirurških invazivnih medicinskih pomagala koja su namijenjena za povezivanje s aktivnim medicinskim sredstvom iz klase IIa ili iz više klase"
+            ]
+          ],
+          "when": [],
+          "evidence": "3) invazivna medicinska sredstva koja se koriste u tjelesnim otvorima, osim kirurških invazivnih medicinskih pomagala koja su namijenjena za povezivanje s aktivnim medicinskim sredstvom iz klase IIa ili iz više klase"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 13 tač. c",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-13-tc",
+      "given": [
+        [
+          "trajanje",
+          "dugotrajno",
+          "dugotrajnu upotrebu"
+        ]
+      ],
+      "when": [],
+      "out": "klasaIIb",
+      "evidence": "c) Klasa IIb: Ako su namijenjeni za dugotrajnu upotrebu"
+    }
+  ],
+  "readings": [
+    "The outcome is the class of risk of čl. 4 st. 1 ('Medicinska se sredstva prema stupnju rizika za korisnika klasificiraju na: a) Klasu I … d) Klasu III'), read as exclusive values (Outcomes.exact): a device is in one class, which decides the documents of its entry in the register (čl. 59–68); the manufacturer classifies it (čl. 8 st. 8: 'Proizvođač uzima u obzir sva pravila razvrstavanja').",
+    "čl. 8 st. 7 (21/22) is an express priority rule the grid does not take, because it orders outcomes, not conditions: 'U slučaju da za isto medicinsko sredstva vrijedi više pravila s obzirom na namjenu i način djelovanja koje navodi proizvođač primjenjuju se najstroža pravila koja imaju za posljedicu razvrstavanje u višu klasu' (and st. 4 for a device not meant for one part of the body). The classes rise from I to III (čl. 4 st. 1, by degree of risk). Every raw collision is reread against it: the grid's verdict ('genuine' for crossing conditions, 'settled' for a strictly narrower one) is the verdict without čl. 8 st. 7. Read here: 'više pravila' are the act's numbered rules ('PRAVILO 1' … 'PRAVILO 18', the headings of čl. 9–26), so st. 7 orders a collision between two rules and the items of one rule are read together first (their own 'osim', 'u svim drugim slučajevima' and the narrower item); the wider reading, that every item is a rule for st. 7, is weighed for each collision within one rule.",
+    "The duration classes of čl. 4 st. 3 are one feature with three exclusive values, as the rules use them (a transient device is not counted as short-term): 'do 30 dana' has no lower bound, so read literally every transient use is also short-term (MH-644, threshold_grid); on that reading the collisions between a rule for transient use and one for short-term use would be added, and čl. 8 st. 7 would decide those between two rules.",
+    "The places of tač. a 2 ('u usnoj šupljini do ždrijela, u ušnom kanalu do bubnjića, ili u nosnim otvorima') and tač. b 2 ('u usnoj šupljini do ždrijela, u uhu do bubnjića ili u nosnoj šupljini') are read as one fact: the words differ only in 'ušni kanal'/'uho' and 'nosni otvori'/'nosna šupljina', both bounded by the same 'do bubnjića', and neither item adds a duration. Read as two facts, the oral cavity alone would still be in both items.",
+    "Each item is one rule with its numbered alternatives (`or`): tač. a 1 or 2, tač. b 1, 2 or 3. The examples after 'kao što su' are not conditions.",
+    "tač. b 3 repeats the lead-in's subject ('invazivna medicinska sredstva koja se koriste u tjelesnim otvorima') with its own exception, so within the situation type its only condition is that the device is not a surgically invasive device intended for connection to an active device of class IIa or higher; the lead-in already left out the surgically invasive devices not intended for connection to an active device."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13",
+      "quote": "osim kirurških invazivnih medicinskih sredstava koja nisu namijenjena za povezivanje s aktivnim medicinskim sredstvom",
+      "status": "unsupported",
+      "why": "the lead-in's exception restricts the situation type (those devices are classified by Rules 6–8, čl. 14–16); not a rule of the grid"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

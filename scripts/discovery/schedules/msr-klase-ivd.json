@@ -1,0 +1,231 @@
+{
+  "act_dir": "state/pravilnik-o-medicinskim-sredstvima",
+  "act": "Pravilnik o medicinskim sredstvima",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 4/10, 21/22",
+  "version": "4/10 with 21/22 applied (čl. 5 st. 4 inserted and čl. 8 replaced by 21/22); not an official consolidated text",
+  "id": "msr-klase-ivd",
+  "module": "MsrKlaseIvd",
+  "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 5 st. 4 (21/22, Pravila 1 and 3–7): the class A, B, C or D of an in vitro diagnostic device by its purpose, self-testing, general laboratory use and controls without assigned values",
+  "situation": {
+    "name": "Device",
+    "doc": "An in vitro diagnostic device that is not for blood grouping or tissue typing (Pravilo 2 is outside: it restricts the situation type for every rule alike), by six yes/no facts: whether it is intended for one of the purposes of Pravilo 1 (tač. a 1–3: transmissible agents in blood, cells, tissues or organs for transfusion or transplantation; a transmissible agent causing a life-threatening disease with a high risk of spreading; the infectious load of a life-threatening disease); for one of the purposes of Pravilo 3 (tač. c 1–13); whether it is for self-testing (tač. d 1); whether it is one of the self-tests named in the exception of tač. d 1 (pregnancy, fertility, cholesterol, glucose, erythrocytes, leucocytes and bacteria in urine); whether it is one of the devices of Pravilo 5 (tač. e 1–3: general laboratory products, instruments for in vitro procedures, specimen receptacles); whether it is a control without a quantitative or qualitative assigned value (tač. g). Independent here; which combinations occur is read by hand."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "svrhaD",
+      "kind": "bool",
+      "name": "sredstvo je predviđeno za neku od svrha Pravila 1 (čl. 5 st. 4 tač. a 1–3)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. a",
+        "quote": "Sredstva predviđena za upotrebu u slijedeće svrhe, svrstavaju se u klasu D"
+      }
+    },
+    {
+      "field": "svrhaC",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za neku od svrha Pravila 3 (čl. 5 st. 4 tač. c 1–13)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. c",
+        "quote": "Sredstva se svrstavaju u klasu C ako su namijenjena"
+      }
+    },
+    {
+      "field": "samotest",
+      "kind": "bool",
+      "name": "sredstvo je namijenjeno za samotestiranje (čl. 5 st. 4 tač. d 1)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. d",
+        "quote": "Sredstva namijenjena za samotestiranje"
+      }
+    },
+    {
+      "field": "samotestB",
+      "kind": "bool",
+      "name": "sredstvo je za otkrivanje trudnoće, testiranje plodnosti, utvrđivanje nivoa holesterola ili otkrivanje glukoze, eritrocita, leukocita i bakterija u urinu (čl. 5 st. 4 tač. d 1, izuzetak)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. d",
+        "quote": "osim sredstava za otkrivanje trudnoće, testiranje plodnosti i utvrđivanje nivoa holesterola te sredstava za otkrivanje glukoze, eritrocita, leukocita i bakterija u urinu"
+      }
+    },
+    {
+      "field": "opceA",
+      "kind": "bool",
+      "name": "sredstvo je jedno od sredstava Pravila 5 (čl. 5 st. 4 tač. e 1–3)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. e",
+        "quote": "Slijedeća sredstva svrstavaju se u klasu A"
+      }
+    },
+    {
+      "field": "kontrola",
+      "kind": "bool",
+      "name": "sredstvo predstavlja kontrolu bez kvantitativne ili kvalitativne pripisane vrijednosti (čl. 5 st. 4 tač. g)",
+      "evidence": {
+        "article": "čl. 5 st. 4 tač. g",
+        "quote": "kontrole bez kvantitativne ili kvalitativne pripisane vrijednosti"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "IvdKlasa",
+    "doc": "the class of an in vitro diagnostic device under čl. 5 st. 4 (Klase A, B, C i D)",
+    "values": [
+      {
+        "ctor": "klasaA",
+        "label": "klasu A"
+      },
+      {
+        "ctor": "klasaB",
+        "label": "klasu B"
+      },
+      {
+        "ctor": "klasaC",
+        "label": "klasu C"
+      },
+      {
+        "ctor": "klasaD",
+        "label": "klasu D"
+      }
+    ]
+  },
+  "no_domain_why": "Pravilo 6 (tač. f) classifies every device the rules above it do not cover, so only the self-tests of the exception of tač. d 1 (whose class B is outside) are without a rule on the grid, and they have one in the act",
+  "rules": [
+    {
+      "cite": "čl. 5 st. 4 tač. a",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-ta",
+      "given": [
+        [
+          "svrhaD",
+          true,
+          "predviđena za upotrebu u slijedeće svrhe"
+        ]
+      ],
+      "when": [],
+      "out": "klasaD",
+      "evidence": "Sredstva predviđena za upotrebu u slijedeće svrhe, svrstavaju se u klasu D:"
+    },
+    {
+      "cite": "čl. 5 st. 4 tač. c",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-tc",
+      "given": [
+        [
+          "svrhaC",
+          true,
+          "ako su namijenjena"
+        ]
+      ],
+      "when": [],
+      "out": "klasaC",
+      "evidence": "Sredstva se svrstavaju u klasu C ako su namijenjena:"
+    },
+    {
+      "cite": "čl. 5 st. 4 tač. d",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-td",
+      "given": [
+        [
+          "samotest",
+          true,
+          "Sredstva namijenjena za samotestiranje"
+        ],
+        [
+          "samotestB",
+          false,
+          "osim sredstava za otkrivanje trudnoće"
+        ]
+      ],
+      "when": [],
+      "out": "klasaC",
+      "evidence": "1) Sredstva namijenjena za samotestiranje razvrstavaju se u klasu C, osim sredstava za otkrivanje trudnoće, testiranje plodnosti i utvrđivanje nivoa holesterola te sredstava za otkrivanje glukoze, eritrocita, leukocita i bakterija u urinu, koji su razvrstani u klasu B."
+    },
+    {
+      "cite": "čl. 5 st. 4 tač. e",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-te",
+      "given": [
+        [
+          "opceA",
+          true,
+          "Slijedeća sredstva"
+        ]
+      ],
+      "when": [],
+      "out": "klasaA",
+      "evidence": "Slijedeća sredstva svrstavaju se u klasu A:"
+    },
+    {
+      "cite": "čl. 5 st. 4 tač. f",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-tf",
+      "given": [
+        [
+          "svrhaD",
+          false,
+          "koji nisu obuhvaćena gore navedenim pravilima razvrstavanja"
+        ],
+        [
+          "svrhaC",
+          false,
+          "koji nisu obuhvaćena gore navedenim pravilima razvrstavanja"
+        ],
+        [
+          "samotest",
+          false,
+          "koji nisu obuhvaćena gore navedenim pravilima razvrstavanja"
+        ],
+        [
+          "opceA",
+          false,
+          "koji nisu obuhvaćena gore navedenim pravilima razvrstavanja"
+        ]
+      ],
+      "when": [],
+      "out": "klasaB",
+      "evidence": "Sredstva koji nisu obuhvaćena gore navedenim pravilima razvrstavanja svrstavaju se u klasu B."
+    },
+    {
+      "cite": "čl. 5 st. 4 tač. g",
+      "norm": "state/pravilnik-o-medicinskim-sredstvima#cl-5-4-tg",
+      "given": [
+        [
+          "kontrola",
+          true,
+          "kontrole bez kvantitativne ili kvalitativne pripisane vrijednosti"
+        ]
+      ],
+      "when": [],
+      "out": "klasaB",
+      "evidence": "Sredstva koja predstavljaju kontrole bez kvantitativne ili kvalitativne pripisane vrijednosti svrstavaju se u klasu B."
+    }
+  ],
+  "readings": [
+    "The outcome is the class of čl. 5 st. 4 ('Za razvrstavanje in vitro medicinskih sredstava u Klase A, B, C i D'), read as exclusive values (Outcomes.exact).",
+    "čl. 8 st. 7 (21/22, with the in vitro rules st. 2 second sentence, 5, 6 and 9 inserted by the same amendment) orders collisions between rules by 'razvrstavanje u višu klasu', which the grid does not take. The act states no order of A–D (čl. 4 st. 1 orders only I–III by risk). Read here as rising from A to D: čl. 5 st. 4 lists them 'A, B, C i D'; Pravilo 4 gives the self-tests of lower risk B as the exception to C, and Pravilo 2 gives the critical blood-group systems (ABO, Rhesus, Kell, Kidd, Duffy) D as the exception to C; čl. 69 st. 1 tač. c exempts 'Klase A' from the certificate of conformity; and 21/22 čl. 5 says it takes over Annex VIII of Regulation (EU) 2017/746, whose classes rise from A to D (meta.json). Without that order, čl. 8 st. 7 would not decide a collision between two of these rules.",
+    "Each of Pravila 1, 3 and 5 is one feature (its purposes or devices, items 1–3, 1–13 and 1–3); the items are not tested one by one. Read by hand: Pravilo 3 tač. c 2 ('bez visokog rizika širenja') is written to exclude Pravilo 1 tač. a 2 ('s visokim rizikom širenja'), but tač. c 1 (a sexually transmitted agent) and tač. c 3 (an agent where a wrong result could cause death) meet tač. a 2 for HIV or hepatitis B and C tests.",
+    "Pravilo 6 (tač. f, 'koji nisu obuhvaćena gore navedenim pravilima') is the residual rule for the devices Pravila 1–5 do not cover; Pravilo 7, after it, is not among the rules 'gore navedenim'. A self-test of the exception of tač. d 1 is covered by Pravilo 4 (its class B is outside).",
+    "The exception of tač. d 1 ('osim sredstava za otkrivanje trudnoće …, koji su razvrstani u klasu B') is a condition of the class C branch; its class B branch has the same citation and is outside."
+  ],
+  "outside": [
+    {
+      "article": "čl. 5 st. 4 tač. b",
+      "quote": "Sredstva predviđena za određivanje krvne grupe ili tipizaciju tkiva radi obezbjeđenja imunološke kompatibilnosti krvi",
+      "status": "unsupported",
+      "why": "Pravilo 2 has two outcomes in one item (C, and D for the systems ABO, Rhesus, Kell, Kidd and Duffy, 'u tom slučaju svrstavaju se u klasu D'), which one citation cannot carry as two rules; left out of the situation type. Read by hand: its branches exclude each other by 'osim kada'; its purpose (compatibility for transfusion or transplantation) is none of Pravila 1, 3 or 4's (Pravilo 1 tač. a 1 screens for transmissible agents, not blood groups); with the instruments and receptacles of Pravilo 5 (A) and controls without values of Pravilo 7 (B) it collides as Pravila 1 and 3 do, and čl. 8 st. 7 decides for C or D on the reading of the order of A–D"
+    },
+    {
+      "article": "čl. 5 st. 4 tač. d",
+      "quote": "koji su razvrstani u klasu B",
+      "status": "unsupported",
+      "why": "the class B branch of Pravilo 4 tač. d 1 (the self-tests of its exception), the second outcome of the item's citation; read by hand: against Pravilo 3 only where a cholesterol or glucose self-test is meant to monitor a level whose wrong result could lead to a life-threatening decision (tač. c 10), decided by čl. 8 st. 7 for C; against Pravilo 5 and 7 as the C branch"
+    },
+    {
+      "article": "čl. 5 st. 4 tač. d",
+      "quote": "Sredstva namijenjena za testiranje u blizini pacijenta razvrstavaju se odvojeno.",
+      "status": "unsupported",
+      "why": "near-patient tests 'razvrstavaju se odvojeno': no class, an instruction to classify them on their own by the other rules"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
