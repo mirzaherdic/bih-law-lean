@@ -1,0 +1,37 @@
+name: Findings website
+# Builds the public findings website from findings/findings.json (scripts/site/build.py, MH-656) and deploys it to
+# GitHub Pages on every push to main (the snapshot is that commit).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the site
+        run: python3 -m unittest discover -s scripts/site
+      - name: Build the site (snapshot = this commit)
+        run: python3 scripts/site/build.py --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

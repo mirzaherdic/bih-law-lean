@@ -36,7 +36,7 @@ module, a finding, a lint entry) reads its module first, whatever the issue type
   theorems follow from their statements, not that the statements say what the articles say.
 - **Blind review.** A finding is `certified` only when two independent formalizations prove it; only a cross-check
   session sets `certified`, never the session that proved it. A cross-check session does not open the first
-  module, the finding's `explanation`/`explanation_bs`, its `FINDINGS.md` entry, or the certifying PR and
+  module, the finding's `explanation`/`explanation_bs`, its `FINDINGS.md` entry or findings-website card, or the certifying PR and
   `docs/progress.md` line until its own module builds and is committed (`docs/method/cross-check.md`). Before that
   it reads findings only through `python3 scripts/cross_check_issue.py` or `python3 scripts/show.py finding --blind`.
 - **Searches.** A tool's hit is a lead, never a finding; a technique not searched is never reported as "no

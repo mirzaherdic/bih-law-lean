@@ -59,6 +59,8 @@ jobs:
           python3 -m unittest discover -s scripts/bulk
       - name: Instructions split and routed; blind view; telemetry (MH-637)
         run: python3 -m unittest discover -s scripts/telemetry
+      - name: Findings website (MH-656; every finding printed once, nothing added; every act has a domain)
+        run: python3 -m unittest discover -s scripts/site
       - name: Check findings
         run: python3 scripts/check_findings.py
       - name: Report is current
