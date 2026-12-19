@@ -82,6 +82,275 @@
       "known": []
     },
     {
+      "id": "fbih-psi-29",
+      "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: which parts of the professional examination a candidate sits, by the examinations already passed and the degree acquired since",
+      "module": "BihLaw.Discovery.FbihPsi29",
+      "rules": 4,
+      "features": [
+        {
+          "field": "visaSprema",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 29 st. 1"
+        },
+        {
+          "field": "polozioOblast",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 29 st. 2"
+        },
+        {
+          "field": "drugaOblast",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 29 st. 2"
+        },
+        {
+          "field": "drugiOrgani",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 29 st. 3"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 27 st. 1",
+          "status": "unsupported",
+          "why": "an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)"
+        },
+        {
+          "article": "čl. 2",
+          "status": "unsupported",
+          "why": "who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand"
+        },
+        {
+          "article": "čl. 21",
+          "status": "unsupported",
+          "why": "the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 4 st. 1",
+                "čl. 29 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 29 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 1",
+                "čl. 29 st. 2"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": true,
+                  "drugaOblast": true,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 29 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 29 st. 2",
+                "čl. 29 st. 3"
+              ],
+              "witness": {
+                "assignment": 7,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": true,
+                  "drugaOblast": true,
+                  "drugiOrgani": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 6,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": true,
+                  "drugaOblast": true,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0585",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 1",
+                "čl. 29 st. 1"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "visaSprema": true,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 29 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 29 st. 1",
+                "čl. 29 st. 3"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "visaSprema": true,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "visaSprema": true,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "visaSprema": false,
+                  "polozioOblast": false,
+                  "drugaOblast": false,
+                  "drugiOrgani": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0585",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zor-38",
       "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
       "module": "BihLaw.Discovery.FbihZor38",

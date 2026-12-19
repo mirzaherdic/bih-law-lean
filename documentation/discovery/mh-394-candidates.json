@@ -54,6 +54,295 @@
       }
     },
     {
+      "schedule": "fbih-psi-29",
+      "pair": [
+        "čl. 4 st. 1",
+        "čl. 29 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "visaSprema": false,
+          "polozioOblast": false,
+          "drugaOblast": false,
+          "drugiOrgani": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPsi29",
+        "theorem": "BihLaw.Discovery.FbihPsi29.settled_c4_1_c29_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: čl. 4 st. 1 and čl. 29 st. 3 both apply at  (visaSprema = false, polozioOblast = false, drugaOblast = false, drugiOrgani = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 4 st. 1",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Ispit se sastoji od pismenog i usmenog dijela."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 3",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini i koji podnese zahtjev ovom federalnom ministarstvu za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti polaže opći dio ispita samo u dijelu koji se odnosi na odredbe zakona iz nadležnosti ministarstva koji se odnose na oblast prostornog uređenja i građenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-29: at  (visaSprema = false, polozioOblast = false, drugaOblast = false, drugiOrgani = true) both čl. 4 st. 1 and čl. 29 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 29 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other. 'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding. čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike. visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test. Not modelled: čl. 27 st. 1 (an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)); čl. 2 (who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand); čl. 21 (the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-psi-29",
+      "pair": [
+        "čl. 4 st. 1",
+        "čl. 29 st. 2"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "visaSprema": false,
+          "polozioOblast": true,
+          "drugaOblast": true,
+          "drugiOrgani": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPsi29",
+        "theorem": "BihLaw.Discovery.FbihPsi29.settled_c4_1_c29_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: čl. 4 st. 1 and čl. 29 st. 2 both apply at  (visaSprema = false, polozioOblast = true, drugaOblast = true, drugiOrgani = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 4 st. 1",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Ispit se sastoji od pismenog i usmenog dijela."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 2",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je položio stručni ispit iz određene oblasti i koji podnese zahtjev za polaganje stručnog ispita iz druge oblasti ili drugog odsjeka iste oblasti, polaže samo posebni dio stručnog ispita."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-29: at  (visaSprema = false, polozioOblast = true, drugaOblast = true, drugiOrgani = false) both čl. 4 st. 1 and čl. 29 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 29 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other. 'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding. čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike. visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test. Not modelled: čl. 27 st. 1 (an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)); čl. 2 (who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand); čl. 21 (the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-psi-29",
+      "pair": [
+        "čl. 29 st. 2",
+        "čl. 29 st. 3"
+      ],
+      "witness": {
+        "assignment": 7,
+        "features": {
+          "visaSprema": false,
+          "polozioOblast": true,
+          "drugaOblast": true,
+          "drugiOrgani": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPsi29",
+        "theorem": "BihLaw.Discovery.FbihPsi29.genuine_c29_2_c29_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0585",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: čl. 29 st. 2 and čl. 29 st. 3 both apply at  (visaSprema = false, polozioOblast = true, drugaOblast = true, drugiOrgani = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 2",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je položio stručni ispit iz određene oblasti i koji podnese zahtjev za polaganje stručnog ispita iz druge oblasti ili drugog odsjeka iste oblasti, polaže samo posebni dio stručnog ispita."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 3",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini i koji podnese zahtjev ovom federalnom ministarstvu za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti polaže opći dio ispita samo u dijelu koji se odnosi na odredbe zakona iz nadležnosti ministarstva koji se odnose na oblast prostornog uređenja i građenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-29: at  (visaSprema = false, polozioOblast = true, drugaOblast = true, drugiOrgani = true) both čl. 29 st. 2 and čl. 29 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other. 'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding. čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike. visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test. Not modelled: čl. 27 st. 1 (an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)); čl. 2 (who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand); čl. 21 (the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-psi-29",
+      "pair": [
+        "čl. 4 st. 1",
+        "čl. 29 st. 1"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "visaSprema": true,
+          "polozioOblast": false,
+          "drugaOblast": false,
+          "drugiOrgani": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPsi29",
+        "theorem": "BihLaw.Discovery.FbihPsi29.settled_c4_1_c29_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: čl. 4 st. 1 and čl. 29 st. 1 both apply at  (visaSprema = true, polozioOblast = false, drugaOblast = false, drugiOrgani = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 4 st. 1",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Ispit se sastoji od pismenog i usmenog dijela."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 1",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je poslije položenog stručnog ispita stekao viši stepen stručne spreme da bi mogao obavljati poslove uslovljene tim stepenom stručne spreme, polaže samo posebni dio ispita."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-29: at  (visaSprema = true, polozioOblast = false, drugaOblast = false, drugiOrgani = false) both čl. 4 st. 1 and čl. 29 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 29 st. 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other. 'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding. čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike. visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test. Not modelled: čl. 27 st. 1 (an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)); čl. 2 (who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand); čl. 21 (the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-psi-29",
+      "pair": [
+        "čl. 29 st. 1",
+        "čl. 29 st. 3"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "visaSprema": true,
+          "polozioOblast": false,
+          "drugaOblast": false,
+          "drugiOrgani": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPsi29",
+        "theorem": "BihLaw.Discovery.FbihPsi29.genuine_c29_1_c29_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0585",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: čl. 29 st. 1 and čl. 29 st. 3 both apply at  (visaSprema = true, polozioOblast = false, drugaOblast = false, drugiOrgani = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 1",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je poslije položenog stručnog ispita stekao viši stepen stručne spreme da bi mogao obavljati poslove uslovljene tim stepenom stručne spreme, polaže samo posebni dio ispita."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+            "gazette": "Službene novine Federacije BiH 41/18, 77/19, 1/22, 76/22",
+            "article": "čl. 29 st. 3",
+            "url": "https://fmpu.gov.ba/wp-content/uploads/2022/04/Pravilnik-o-polaganju-strucnih-ispita.pdf",
+            "quote": "Kandidat koji je položio stručni upravni ispit, ispit općeg znanja ili stručni ispit pred drugim organima u Bosni i Hercegovini i koji podnese zahtjev ovom federalnom ministarstvu za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti polaže opći dio ispita samo u dijelu koji se odnosi na odredbe zakona iz nadležnosti ministarstva koji se odnose na oblast prostornog uređenja i građenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-29: at  (visaSprema = true, polozioOblast = false, drugaOblast = false, drugiOrgani = true) both čl. 29 st. 1 and čl. 29 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general); only the special part (čl. 29 st. 1 and 2: 'polaže samo posebni dio', which čl. 26 odjeljak 3 A calls the defence of the written paper, so no general part at all); and the examination with the general part limited to the laws on spatial planning and building (čl. 29 st. 3: 'polaže opći dio ispita samo u dijelu …', which reduces only the general part and so leaves the written paper and its defence to be sat). Sitting no general part and sitting part of it exclude each other. 'polaže' in čl. 29 st. 1–3 is read as fixing what the candidate sits (the extraction calls st. 1 and 2 permissions and st. 3 an obligation; the words are the same indicative 'polaže' in all three, without 'može'), so the schedule uses fixed outcomes, not stances. Read as three reliefs a candidate may claim cumulatively, the collisions of st. 3 with st. 1 and 2 would disappear; that reading is not in the text and is written in the finding. čl. 29 st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so it does not need the feature drugaOblast: it applies to a first application and to one for another department alike. visaSprema is one fact ('poslije položenog stručnog ispita stekao viši stepen stručne spreme'); the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition the grid could test. Not modelled: čl. 27 st. 1 (an exemption from the whole examination decided by the Ministry on request (čl. 27 st. 2, čl. 28): a candidate exempted does not apply under čl. 6, so it is not a scope of an application; read by hand, and against the law's čl. 30 st. 3 in the record (another act)); čl. 2 (who may sit the examination at all (degrees and one year of experience; st. 2 the commission's opinion): an admission condition, not a scope of the examination; one rule with one threshold and no other rule on the measure, read by hand); čl. 21 (the resit of the general part after a failed one, in the next examination term: a scope of a later sitting, conditioned on the result of the first, not of the application the features describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zor-38",
       "pair": [
         "čl. 38 st. 3",

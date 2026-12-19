@@ -1,0 +1,267 @@
+{
+ "issue": "MH-644",
+ "kind": "sweep",
+ "title": "Find candidates: state Zakon o lijekovima i medicinskim sredstvima (58/08) within the act and against the Pravilnik o medicinskim sredstvima (4/10, 21/22); FBiH Pravilnik o polaganju stručnih ispita (41/18, and the repealed 9/06 version) within each act and against the Zakon o prostornom planiranju i korištenju zemljišta čl. 30: candidates BIH-0579 to BIH-0586",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+   "fingerprint": "7e488baecc4dc53a29b38930e37120b7a678b5395bacf7256984d1e00a4abeca",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-medicinskim-sredstvima",
+   "fingerprint": "e90fdcc8fa3a6ee6d297caabf97e75d734ae76a2a0fe3411cc6fd169165f91eb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+   "fingerprint": "f5522ff329122410d7a77907df51d618669460edabada4c0c7de9f6a0c190f10",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06",
+   "fingerprint": "df7a01ec9714c5e2448f314efd2d5b5523f325e46f036ea6a6ecfb8ddfba765f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the law's device chapter čl. 96–123 with čl. 1–2, 8, 87, 127, 132–133, 139–141 against the whole rulebook (čl. 1–92), in particular the register and conformity rules (law čl. 101, 102, 108, 111, 112; rulebook čl. 38, 59, 61, 65, 68–70, 75, 80) and the transitional periods (law čl. 140; rulebook čl. 88)",
+     "the law within itself (čl. 1–142)"
+    ],
+    "note": "Read in full in this session: the law's 142 articles (čl. 1–95, 124–131 and 134–138 by a helper session of MH-644 whose every lead was reread here against the articles; čl. 96–123, 127, 132, 133, 139–142 and the device definitions of čl. 2 directly), the rulebook's 91 articles (čl. 1–58 by the helper, reread for each lead; čl. 59–92 directly), both professional exam rulebooks, and the FBiH Zakon o prostornom planiranju čl. 1 and 30. Law against rulebook: two candidates. Import of unregistered devices: rulebook čl. 81 st. 2 and čl. 82 st. 1 allow it on the Agency's consent, law čl. 108 st. 2 (with čl. 107 and 108 st. 1, import is trade) forbids trade in unregistered devices, and the law's only device exception is humanitarian import (čl. 87 st. 2): BIH-0579. Instructions for use: rulebook čl. 53 st. 5 dispenses with them for class I and IIa devices usable safely without them and for devices handled by professional staff, law čl. 113 st. 1 requires them for every device on the market (čl. 113 st. 4 authorises only their content): BIH-0580. Read and dropped: rulebook čl. 3 st. 3 ('Pomoćno sredstvo … po definiciji nije medicinsko sredstvo') against law čl. 98 tač. a (accessories are devices): a definitional divergence, but no rulebook norm attaches to it a conduct the law forbids (law čl. 108 st. 2 still governs accessories directly); rulebook čl. 3 st. 1 and čl. 8 st. 3 (standalone software) against law čl. 96 st. 1 ('softver potreban za pravilnu upotrebu'): a classification rule, the law's 'sami ili u kombinaciji' may cover it, no conduct conflict; rulebook čl. 4 st. 4 and 5 st. 4 (lists C, D; classes A–D added by 21/22) against law čl. 99 st. 4: names for the law's groups and a finer scheme under čl. 99 st. 7, and čl. 69 st. 1 tač. c exempts 'liste D i Klase A' from the certificate, which the law (čl. 101 st. 2 speaks only of classes I–III) does not regulate for in vitro devices; rulebook čl. 59 st. 2, 61, 68 st. 1 tač. c, g, h, n against law čl. 101 st. 2 tač. a (class I sterile and measuring devices treated as higher classes): consistent; rulebook čl. 70 (five-year registration), 77 st. 1 tač. b (manufacturers' own wholesale), 79, 80 against law čl. 108–112: details within the law's frame, no incompatible conduct; rulebook čl. 82 st. 2 (humanitarian import by the entity ministries) matches law čl. 85 and 87 st. 2; rulebook čl. 88 st. 2 (applications filed before the rulebook's entry into force decided under it) against law čl. 140 st. 6 (procedures begun before the law's entry into force decided under entity rules): the law's case is an application to an entity body before 2008, the rulebook's an application for entry in the Agency's register, which only the law created, so the situations do not overlap (a handed-over entity application under čl. 140 st. 7 is not an application for entry in the Agency's register); rulebook čl. 88 st. 1 (60 days) and law čl. 140 st. 1–2 (6 and 12 months from 2008) run from different acts' entry into force and both had run by different dates. Within the law (no candidate): čl. 47 st. 2 and 56 st. 4 give the rules on clinical-trial sites to the Expert Council and to the minister on its proposal (two bodies may both comply; a competence overlap within one act, not a duty conflict); čl. 40 st. 3 ('Agencija ukida … po službenoj dužnosti') against čl. 80 st. 3 ('može ukinuti …, zabraniti promet određene serije … ili zatražiti uvođenje izmjena'): the permission to take a lesser measure does not allow omitting the revocation čl. 40 st. 3 requires, and both are met by revoking; čl. 138 (first commission members on the Expert Council's proposal) against čl. 20 st. 2 and 23–26 (entity ministries propose, council consents): compliable together, 'u skladu sa Zakonom'; čl. 70 st. 2 (retail only of authorised medicines) against čl. 31 st. 2–3 (magistral and galenic products need no authorisation): čl. 31 is the special rule; čl. 85 st. 1–2 (humanitarian medicines imported with consent, 'ne mogu biti predmet prometa'): st. 2 read as sale, st. 1 special; čl. 54 st. 3–4, 74 st. 4–6, 59 st. 2–3, 63 st. 1 and 3, 9 and 79 st. 2, 38 and 66 st. 7: settled by the paragraph's own exception or compliable together.",
+    "findings": [
+     "BIH-0579",
+     "BIH-0580"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "both rulebooks in full (41/18 čl. 1–31; 9/06 čl. 1–30) against the Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije čl. 30 st. 1–5 (with čl. 1)"
+    ],
+    "note": "Pairwise reading of the leads of the issue body. (1) Law čl. 30 st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine'; rulebook 41/18 čl. 27 st. 1 exempts, on request decided by the Ministry (čl. 28), doctors and masters of science 'čiji sadržaj magistarskog odnosno doktorskog rada pripada oblasti planiranja i građenja', and names no exemption for an exam passed elsewhere in BiH; čl. 29 st. 3 (76/22) makes a candidate who passed a professional exam before other bodies in BiH and applies to the Ministry sit the general part on the planning and building laws. No rulebook norm forbids an exempted person to do the work or obliges such a person to apply: the law's exemption works by force of law ('oslobađaju se'), čl. 27 does not say 'samo', and čl. 29 st. 3 governs what a candidate who applies sits, not who must apply. The narrower list is a failure to implement st. 3 in full, not a permission against a duty; 'magistri nauka' and the thesis condition read 'magistri u oblasti …' within the range of its words. Not filed; the doubt is that the Ministry, deciding on a request for exemption from a holder of a BiH exam, has only the rulebook's procedure. (2) Law čl. 30 st. 5: the act appointing the commission 'određuje … broj članova, vrijeme na koje se komisija imenuje i način finansiranja'; rulebook čl. 10 st. 2 fixes a chairman and three members and čl. 11 st. 2 two years: the minister appoints by an act that states those numbers and complies with both (no permission to choose another number is written). (3) Law čl. 30 st. 1 fields (regionalno i prostorno planiranje, urbanizam, arhitektura, građevinarstvo, mašinstvo, elektrotehnika, saobraćaj, and since 92/21 hortikultura i pejzažna arhitektura) against rulebook čl. 2 (who may sit) and čl. 26 (fields): urbanism has no field of its own but falls under 'arhitektonsko-urbanistički', regional planners are admitted since 41/18 (bachelors and masters of geography), horticulture since 1/22 (masters only), and čl. 2 st. 2 (77/19) admits anyone the commission places in a field; the repealed 9/06 admitted only architecture, civil, electrical, mechanical and traffic engineers, so from 2006 to 2018 a regional planner the law obliged to pass the exam could not sit it under the rulebook, but could meet the law through the exemption of st. 3 (an exam passed elsewhere in BiH): not an impossible duty, and the rulebook forbids nothing the law allows. Related, not repeated: BIH-0550 (USK čl. 96 against FBiH čl. 30 st. 3), whose explanation carries MH-636's reading of both rulebooks."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja"
+    ],
+    "provisions": [
+     "41/18 čl. 4 st. 1 and čl. 29 st. 1–3 (the parts of the exam a candidate sits)"
+    ],
+    "note": "Fresh Lean search over all 16 assignments of four features (schedule fbih-psi-29). Raw collisions: čl. 4 st. 1 against each of čl. 29 st. 1–3 (settled: each relief is narrower), čl. 29 st. 2 against st. 3 and čl. 29 st. 1 against st. 3 (genuine: one act, crossing conditions). Reread: st. 3 (76/22) covers an application 'za polaganje stručnog ispita ili stručnog ispita drugog odsjeka iste oblasti', so a candidate who passed the federal exam and the stručni upravni ispit and applies for another department sits no general part under st. 2 and part of it under st. 3: BIH-0585 (the st. 1 pair is in its explanation and norms). Not on the grid: čl. 2 (admission), čl. 21 (resit), čl. 27 (exemption), in the schedule's outside.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-psi-29.json",
+     "BihLaw/Discovery/FbihPsi29.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-psi-29"
+    ],
+    "findings": [
+     "BIH-0585"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-647",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "rulebook 4/10 čl. 5 st. 4 and čl. 8–26 (classification rules)",
+     "law čl. 40, 66, 79, 80 (who approves, controls, revokes)",
+     "9/06 čl. 4 and 28"
+    ],
+    "note": "Not searched with the tool in this issue. The rulebook's classification rules overlap in many places (helper reading: čl. 10 st. 1 and 3, 11, 13, 15 tač. a and c, 23, the in vitro rules of čl. 5 st. 4), most settled by the express rule čl. 8 st. 7 (the strictest rule, higher class), which ranks classes I–III but not A–D; a schedule with features and the class outcome is MH-647's. The 9/06 version's čl. 28 has two reliefs with the same outcome and no counterpart of 41/18 čl. 29 st. 3 (a schedule was tried and left to MH-647 because the act numbers no paragraph). An entry covers the provisions it names and no more."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima"
+    ],
+    "provisions": [
+     "law čl. 99 st. 3 and rulebook čl. 4 st. 3 (duration classes: 'kraće od 60 minuta', 'do 30 dana', 'duže/dulje od 30 dana')",
+     "rulebook čl. 2 st. 1 tač. d ('bar 30 dana')"
+    ],
+    "note": "One measure (the duration of continuous use) with thresholds in two units (minutes and days), which the grid does not convert ('Units are never converted'); read by hand: 'do 30 dana' has no lower bound, so every transient use is also short-term (the same overlap is in the law, and the rules use both classes under čl. 8 st. 7); exactly 30 days is short-term and not long-term, while an implant staying 'bar 30 dana' may stay exactly 30 days; no gap for continuous use. No rule of either act attaches incompatible outcomes to one duration that čl. 8 st. 7 does not order."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "note": "Apart from the durations above, no two rules sort cases on one measure against constant thresholds: in the law the thresholds are single conditions with no second rule on the same measure (čl. 17 st. 5 and 125 st. 1 experience, čl. 34 st. 1 years of use and validity, čl. 40 st. 3 tač. f three years, čl. 41 st. 1 six months before expiry with čl. 42 st. 2, whose case is defined as the failure to file in time, čl. 87 st. 1 tač. c one year of shelf life) and the other numbers are outcomes (procedural periods čl. 37, 41, 44, 53, 54, 58, 64, 66, 79, 83, 118, 128, 136–141; fines čl. 131–135 as ranges); in the rulebook periods and terms are outcomes (čl. 32, 65 st. 9, 70, 74, 78 st. 7–8, 88); in the exam rulebooks one admission condition (čl. 2: one year of experience) and outcomes (čl. 6 st. 1, 15 st. 2, 24, 22)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every condition and internal cross-reference of the law (čl. 1–142), the rulebook (čl. 1–92) and both exam rulebooks"
+    ],
+    "note": "Read in full in this session: the law's 142 articles (čl. 1–95, 124–131 and 134–138 by a helper session of MH-644 whose every lead was reread here against the articles; čl. 96–123, 127, 132, 133, 139–142 and the device definitions of čl. 2 directly), the rulebook's 91 articles (čl. 1–58 by the helper, reread for each lead; čl. 59–92 directly), both professional exam rulebooks, and the FBiH Zakon o prostornom planiranju čl. 1 and 30. Three candidates. Law čl. 133 st. 1 tač. c fines the failure to submit a periodic safety report on a device '(član 121. stav (1))', but čl. 121 st. 1 applies only čl. 72 st. 1 (adverse-effect reports) to devices and no provision of the law requires periodic reports on devices: BIH-0581 (the lead of the issue body). Rulebook čl. 12 (Rule 4) classifies non-invasive devices in contact with damaged skin, while čl. 4 st. 2 tač. a describes non-invasive devices as not in contact with the user or only with intact skin: BIH-0582 (dead on the reading that the bracket defines the term). Repealed rulebook 9/06 čl. 23 st. 5 (42/11): 'u roku određenom u stavu 3.', and st. 3 fixes no period after the insertion: BIH-0584 (the lead of the issue body; 41/18 čl. 22 has it right). Read and dropped: law čl. 34 st. 1 tač. c (a BiH authorisation 'važeća najmanje osam godina' while authorisations run five years, čl. 37 st. 3): a renewed authorisation continues the same one, and the EU and other-state branches live; law čl. 80 st. 3 ('te' joining points a–c), čl. 131 st. 1 tač. e, čl. 70 st. 1: conjunctive readings that can hold; rulebook čl. 10 st. 3 ('iz prethodnog stava'), čl. 9 (Rule 1 'ako se na njih odnosi bilo koje od dolje navedenih pravila'): the rule's examples give it cases, and čl. 8 st. 7 orders the overlaps (a rule that loses to the priority rule is not a dead rule). Wrong cross-references that do not empty a rule (mechanical errors, not listed in the record) are named in the PR for a lint run.",
+    "findings": [
+     "BIH-0581",
+     "BIH-0582",
+     "BIH-0584"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "41/18 čl. 1–31"
+    ],
+    "note": "Read for conditions that cannot hold together and for references to paragraphs that cannot apply: čl. 5 st. 3, 12 st. 1, 20 st. 2, 22 st. 4 ('u roku određenom u stavu 3.', st. 3 now fixes the period), 24 st. 2 and 26 refer to their targets correctly; čl. 2 st. 1 joins degrees and experience in a way that can hold."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every duty with a time limit or a document of the four acts, in particular the law's transitional provisions čl. 136–141"
+    ],
+    "note": "Read in full in this session: the law's 142 articles (čl. 1–95, 124–131 and 134–138 by a helper session of MH-644 whose every lead was reread here against the articles; čl. 96–123, 127, 132, 133, 139–142 and the device definitions of čl. 2 directly), the rulebook's 91 articles (čl. 1–58 by the helper, reread for each lead; čl. 59–92 directly), both professional exam rulebooks, and the FBiH Zakon o prostornom planiranju čl. 1 and 30. One candidate: law čl. 137, the Expert Council gives its opinion on the director's draft staffing rulebook within 30 days of its constituent session, while the director has 30 days from his own appointment (within 60 days of entry into force, čl. 136 st. 1) to draw it up: BIH-0583. Read and dropped: law čl. 43 (notice six months before stopping production): the manufacturer may stop at expiry, outside the duty; čl. 94 st. 2 (waste handled under the manufacturer's instruction approved with the authorisation): read as applying where such an instruction exists, st. 1 and 3 cover the rest; čl. 58 st. 6 and 64 st. 7 (a rješenje of an entity ministry for a Brčko applicant): the first sentence names the Brčko Department too; čl. 83 st. 1, 136 st. 1: depend on another body's consent or proposal, not impossible; rulebook čl. 31 st. 1 (documents from which it follows that the device 'proizvedeno' before production is allowed, čl. 33 st. 1): 'proizvedeno' read as the manufacturer's capability (ISO certificate, process description, čl. 31 st. 2–3), wording taken from law čl. 106 st. 1; rulebook čl. 46 st. 1 (every device sterile and made of animal tissue): read 'where applicable' as tač. f and čl. 54 tač. e show non-sterile devices exist; a duty that a reading in the act itself narrows is not recorded.",
+    "findings": [
+     "BIH-0583"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "law čl. 2 (64 definitions) and the definitions elsewhere (čl. 57 st. 2, 63 st. 1, 73 st. 1, 93 st. 2, 96 st. 1, 97, 98, 108 st. 1, 110, 114 st. 1); rulebook čl. 2–5 and their uses; exam rulebooks čl. 4–5"
+    ],
+    "note": "definitions.py lists 81 definitions (64 law, 11 rulebook, 3 in each exam rulebook), four circles and one same-term pair across the law and the rulebook (kliničko ispitivanje: the bylaw's own scope, a control). Circles: 'Uobičajeni naziv' (čl. 2 tač. d), 'Kvalitet lijeka' (tač. n), 'Homeopatski lijek' (tač. g) and 'Neželjena reakcija na lijek' (tač. vv) use the term in their own words in its ordinary sense or as the genus narrowed by a condition: harmless. Read by hand (the tool does not take čl. 96 st. 1): 'medicinska sredstva u smislu ovog Zakona' is defined in čl. 2 tač. iii without a purpose and in čl. 96 st. 1 only for the purposes a)–d): BIH-0586 (unsatisfiable on the reading that each is a full definition). Dropped: čl. 2 tač. z (blood products not medicines) and v (medicines from blood): z itself makes them the raw material of v; tač. rr and čl. 57 st. 2 (manufacturer 'ovlašteno i odgovorno' and 'odgovorno'), rr and jjj (manufacturer/supplier of a device including an importer): two terms or a narrower and a wider one the context of each article decides, no failure that survives the reading; tač. uu ('nosilac dozvole za promet' as a wholesale-permit holder) used in čl. 72 st. 2 for authorisation holders: a drafting slip noted in BIH-0581, one definition; rulebook čl. 2 tač. f and čl. 4 st. 2 tač. c (two descriptions of 'aktivna'): čl. 2 st. 1 'ako nije drukčije određeno' lets čl. 4 st. 2 govern its own sorting, so not one scope; rulebook čl. 2 tač. i, čl. 41 st. 1, čl. 57 st. 1 (izjava o usklađenosti/sukladnosti): compatible statements of one declaration.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-lijekovima-i-medicinskim-sredstvima corpus/state/pravilnik-o-medicinskim-sredstvima corpus/fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja corpus/fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "findings": [
+     "BIH-0586"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the express domains: law čl. 1 st. 1; rulebook čl. 1; exam rulebooks čl. 1"
+    ],
+    "note": "Read for a case of the express domain with no outcome. Law čl. 120 st. 4–5 (and čl. 56 st. 2–3 for medicines): costs of a trial an authority requires are borne by the proposer 'samo' if compliance is proven and by the manufacturer if non-compliance is proven; an inconclusive trial falls under neither, but the general rule čl. 120 st. 2 (the applicant bears the costs) gives an outcome; agency inaction is covered by čl. 3 st. 3 and čl. 129 (administrative procedure); advertising of hospital-only medicines (čl. 28 st. 1 tač. c, 75, 76) is silence on a matter, not a domain the act names with no outcome. Rulebook: under the literal reading of BIH-0582 a wound dressing has no class (neither non-invasive nor invasive); that consequence is recorded with BIH-0582, not as a separate gap; the exemptions of čl. 3 st. 7 (devices with blood products, transplants, personal protective equipment) are the bylaw leaving matters to other rules, a failure to implement at most. Exam rulebooks: every applicant has an exam scope (čl. 4 st. 1; schedule fbih-psi-29)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "provisions": [
+     "law čl. 136–142; rulebook čl. 88–92 and the 21/22 changes (čl. 5 st. 4, 8, 69 st. 1 tač. c); 41/18 čl. 30–31 and 77/19, 1/22, 76/22; 9/06 čl. 29–30 and 6/08 … 14/17; FBiH Zakon o prostornom planiranju čl. 30 (92/21)"
+    ],
+    "note": "Read for norms that may not govern at the same time (corpus/…/meta.json of each act). The law (58/08, in force on the eighth day after 21. 7. 2008, čl. 142) has no amending act; the rulebook entered into force on the eighth day after 19. 1. 2010 and applies 'do usvajanja propisa o preuzimanju odgovarajućih direktiva Evropske unije' (čl. 92, no such act found by MH-636); BIH-0579 and BIH-0580 rest on rulebook provisions of 4/10 that 21/22 did not change, so law and bylaw govern together from 2010. Law čl. 140 st. 6 against rulebook čl. 88 st. 2: no common case (see semantic). The 9/06 rulebook applied until 30. 5. 2018 and 41/18 from 31. 5. 2018 (its čl. 30–31, no carry-over clause): no pair across the two versions is compared; BIH-0584 is dated within 9/06 (42/11 to 30. 5. 2018). The 76/22 text of 41/18 čl. 29 st. 3 (BIH-0585) applies from the day after 23. 9. 2022. Law čl. 30 st. 1 added horticulture by 92/21 and the rulebook admitted horticulture masters by 1/22: between the two a horticulture expert had no field to sit, but could meet the law through the exemption of st. 3; not recorded."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-647",
+    "acts": [
+     "state/zakon-o-lijekovima-i-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja"
+    ],
+    "provisions": [
+     "law čl. 15 st. 1–3 and 6 (Expert Council: three members from each entity and one from Brčko; decisions need the votes of one member from each entity and each constituent people), čl. 23 st. 3, 24 st. 2, 25 st. 3, 26 st. 2 (commission composition); 41/18 čl. 10 st. 2, 11 st. 1 (examination commission)"
+    ],
+    "note": "Composition rules on parts of one body; not run through BihLaw/Collective.lean in this issue. Read by hand, the sums agree (7 = 3 + 3 + 1; 15 = 7 + 7 + 1; 7 = 3 + 3 + 1; 9 = 4 + 4 + 1) and nothing makes the constituent-people vote of čl. 15 st. 6 unreachable for a council appointed with members of each people; the tool search is MH-647's."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/pravilnik-o-medicinskim-sredstvima",
+     "fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06"
+    ],
+    "note": "The medical devices rulebook's commission (čl. 28 st. 4: 4 + 4 + 1) restates the law's čl. 25 st. 3, deferred above with it; the 9/06 rulebook's commission (čl. 10 st. 2: a chairman and three members, 65/11) has no parts from different sources."
+   }
+  ]
+ }
+}
