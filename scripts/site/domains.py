@@ -48,7 +48,7 @@ DOMAINS = [
                                      r"revizij"]),
     ("Labour", [r"\bradu\b", r"radn\w* odnos", r"radnoj knjizic", r"prisustvu radnika", r"kolektivn",
                 r"porodiljsk", r"premjestaj", r"zaposlenik", r"zaposljavanj"]),
-    ("Police and internal affairs", [r"unutrasnj\w* poslov", r"policij"]),
+    ("Police and internal affairs", [r"unutrasnj\w* poslov", r"unutarnj\w* poslov", r"policij"]),
     ("Administrative procedure", [r"upravn\w* postup"]),
     ("Civil and non-contentious procedure", [r"parnic", r"izvrsn\w* postup"]),
     ("Public administration, citizenship and asylum", [r"organa uprave", r"ministarstv", r"inspekcij",

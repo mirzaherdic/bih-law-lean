@@ -1,0 +1,209 @@
+{
+  "act_dir": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske",
+  "act": "Zakon o policijskim službenicima Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 17/25",
+  "version": "the corpus text of the original 17/25 (no amending act to 15/26)",
+  "id": "zp-zps-108",
+  "module": "ZpZps108",
+  "title": "Županija Posavska Zakon o policijskim službenicima (17/25) čl. 108 st. 2 tač. a–f: the increase of a police officer's annual leave by years of insurance service of effective duration",
+  "situation": {
+    "name": "LeaveIncrease",
+    "doc": "A police officer's annual leave for a year (čl. 108 st. 1), by the officer's insurance service of effective duration (staž osiguranja sa efektivnim trajanjem) in completed years, for the increase for service of st. 2 tač. a–f."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "staž osiguranja sa efektivnim trajanjem (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 108 st. 2",
+        "quote": "uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the number of working days by which st. 2 tač. a–f increase the base annual leave for service",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "2 radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "4 radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "5 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "6 radnih dana"
+      },
+      {
+        "ctor": "d8",
+        "label": "8 radnih dana"
+      },
+      {
+        "ctor": "d10",
+        "label": "10 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of insurance service of effective duration: st. 2 increases the leave 'ovisno o dužini staža osiguranja', and its bands begin at 3 years (tač. a); below 3 years st. 2 gives no increase for service, which is an outcome (the base of st. 1), not a gap",
+    "evidence": {
+      "article": "čl. 108 st. 2",
+      "quote": "Polazni temelj godišnjeg odmora policijskog službenika iz stavka (1) ovog članka, uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem i ostalim uvjetima na slijedeći način:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 108 st. 2 tač. a",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-ta",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "od 3 do 5 godina = 2 radna dana"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. b",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-tb",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d4",
+      "evidence": "od 5 do 10 godina = 4 radna dana"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. c",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-tc",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d5",
+      "evidence": "od 10 do 15 godina = 5 radnih dana"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. d",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-td",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d6",
+      "evidence": "od 15 do 20 godina = 6 radnih dana"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. e",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-te",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d8",
+      "evidence": "od 20 do 25 godina = 8 radnih dana"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. f",
+      "norm": "canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske#cl-108-2-tf",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d10",
+      "evidence": "više od 25 godina = 10 radnih dana"
+    }
+  ],
+  "readings": [
+    "Insurance service of effective duration in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 10, 15, 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means.",
+    "tač. f 'više od 25 godina' is above 25 (gt); tač. e ends at 25 inclusive, so 25 years falls in tač. e only.",
+    "The outcome is the increase in working days; two different increases for one officer and year clash (Outcomes.exact): the bands are alternatives (an officer is in one band of service), not increases that add up, and each says how much 'uvećava se'."
+  ],
+  "outside": [
+    {
+      "article": "čl. 108 st. 2 tač. g",
+      "quote": "3 radna dana za ratne vojne invalide, invalide rada i sudionike domovinskog rata",
+      "status": "unsupported",
+      "why": "an increase for a status (war invalid, labour invalid, participant in the Homeland War), not for service; it adds to the band of tač. a–f, so it cannot clash with one; whether the sum stays within st. 1 is a computed value"
+    },
+    {
+      "article": "čl. 108 st. 2 tač. h",
+      "quote": "3 radna dana za loše zdravstveno stanje i fizičku iscrpljenost",
+      "status": "unsupported",
+      "why": "an increase for health, not for service, adding to the band; a computed sum against st. 1"
+    },
+    {
+      "article": "čl. 108 st. 2 tač. i",
+      "quote": "3 radna dana za roditelje djece do sedam godina starosti",
+      "status": "unsupported",
+      "why": "an increase for parents of a child up to seven, measured by another measure (the child's age), adding to the band"
+    },
+    {
+      "article": "čl. 108 st. 1",
+      "quote": "Policijski službenici imaju pravo na korištenje najmanje 20, a najviše 36 dana plaćenog godišnjeg odmora",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the total leave, which is a computed sum (base plus the increases of tač. a–i); the grid does not take a computed value. Read: 20 + 10 + 3 + 3 + 3 = 39 exceeds 36 for an officer with more than 25 years who is in all three groups of tač. g–i; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis), so the pair is not recorded"
+    }
+  ],
+  "known": []
+}
