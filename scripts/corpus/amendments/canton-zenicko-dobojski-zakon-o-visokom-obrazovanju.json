@@ -1,0 +1,445 @@
+[
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1 st. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "a) akademsko osoblje čine lica koja su izabrana u akademska (naučno-nastavna, nastavna, umjetnička, naučna i istraživačka zvanja) zvanja i angažovana su na licenciranoj i akreditovanoj visokoškolskoj ustanovi;",
+  "new": "a) akademsko osoblje čine lica koja su izabrana u akademska zvanja koja mogu biti nastavna, naučnonastavna ili umjetnička i angažovana su na licenciranoj i akreditovanoj visokoškolskoj ustanovi.",
+  "note": "'mijenja se i glasi': the item as the amending law quotes it, ending in a full stop where the other items end in a semicolon"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1 st. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "predsjedavajućeg naučno-nastavnog vijeća, šef katedre",
+  "new": "predsjedavajućeg naučno-nastavnog vijeća, predsjedavajući i zamjenik predsjedavajućeg vijeća doktorskog studija, šef centra, voditelj laboratorije, šef katedre"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 2",
+  "article": "čl. 49",
+  "paragraph": 4,
+  "expect": "(4) Osoba angažovana na visokoškolskoj ustanovi",
+  "text": "(4) Osoba angažovana na javnoj visokoškolskoj ustanovi može obavljati najviše jednu rukovodnu funkciju, osim ako nije drugačije propisano osnivačkim aktom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 3 st. 1",
+  "article": "čl. 52",
+  "paragraph": 4,
+  "expect": "(4) Mandat članova upravnog odbora je četiri godine.",
+  "text": "(4) Senat je obavezan u roku od 15 dana od dana imenovanja članova upravnog iz stava (3) ovog člana dostaviti Ministarstvu akt o imenovanju članova upravnog odbora."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 3 st. 3",
+  "article": "čl. 52",
+  "paragraph": 5,
+  "old": "(5) Članovima upravnog odbora",
+  "new": "(7) Članovima upravnog odbora"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 3 st. 3",
+  "article": "čl. 52",
+  "paragraph": 6,
+  "old": "(6) Rektor, prorektori",
+  "new": "(8) Rektor, prorektori"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 3 st. 2",
+  "article": "čl. 52",
+  "after": 4,
+  "text": "(5) Mandat članova upravnog odbora koje imenuje osnivač je četiri godine, a mandat članova upravnog odbora koje imenuje senat je vezan za mandat članova upravnog odbora koje imenuje osnivač."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 3 st. 2",
+  "article": "čl. 52",
+  "after": 5,
+  "text": "(6) Postupak izbora novih članova upravnog odbora pokreće se tri mjeseca prije isteka mandata imenovanim članovima upravnog odbora."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 4",
+  "article": "čl. 53",
+  "after": 3,
+  "text": "(4) Mandat člana upravnog odbora koji je imenovan na mjesto razriješenog člana upravnog odbora iz stavova (2) i (3) ovog člana, traje do isteka mandata aktuelnog upravnog odbora."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5 st. 1",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "b) donosi akt kojim",
+  "new": "b) na prijedlog rektora donosi akt kojim"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5 st. 1",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "sistematizaciji radnih mjesta, kao i druge",
+  "new": "sistematizaciji radnih mjesta, pravilnik o radu, kao i druge"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5 st. 2",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "f) donosi finansijski plan i usvaja godišnji obračun;",
+  "new": "f) na prijedlog rektora donosi finansijski plan i usvaja godišnji obračun i usvaja izvještaj o izvršenju finansijskog plana iz člana 59. stav (1) tačka l) ovog Zakona;"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5 st. 3, 4",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "l) donosi konačnu odluku o izboru i razrješenju direktora studentskog centra;\nm) obavlja i druge poslove",
+  "new": "l) donosi konačnu odluku o izboru i razrješenju direktora studentskog centra;\nm) razrješava rektora univerziteta i direktora visoke škole, ako ga ne razriješi senat\nn) obavlja i druge poslove",
+  "added": "m) razrješava rektora univerziteta i direktora visoke škole, ako ga ne razriješi senat",
+  "note": "new item m) as quoted, with no closing punctuation; the former m) becomes n)"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 6 st. 1",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "old": "d) donosi opće akte u skladu sa ovim zakonom i statutom visokoškolske ustanove;",
+  "new": "d) donosi opće akte u skladu sa ovim zakonom i statutom visokoškolske ustanove iz domena akademskih pitanja;",
+  "added": "iz domena akademskih pitanja"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 6 st. 2",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "old": "m) odobrava razvojne",
+  "new": "m) predlaže razvojne"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 6 st. 3",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "old": "p) utvrđuje upisnu politiku;",
+  "new": "p) predlaže upisnu politiku;"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 7 st. 1",
+  "article": "čl. 58",
+  "paragraph": 3,
+  "old": "kvaliteta, otvorenosti i transparentnosti.",
+  "new": "kvaliteta i tajnosti.",
+  "added": "i tajnosti"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 7 st. 2",
+  "article": "čl. 58",
+  "paragraph": 4,
+  "old": "Postupak izbora i razrješenja, uslovi i kriteriji za izbor i razlozi razrješenja rektora",
+  "new": "Postupak izbora, uslovi i kriteriji za izbor rektora"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 8 st. 2",
+  "article": "čl. 60",
+  "paragraph": 2,
+  "old": "(2) Prorektor pomaže",
+  "new": "(3) Prorektor pomaže"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 8 st. 2",
+  "article": "čl. 60",
+  "paragraph": 3,
+  "old": "(3) Prorektor može",
+  "new": "(4) Prorektor može"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 8 st. 2",
+  "article": "čl. 60",
+  "paragraph": 4,
+  "old": "(4) Broj prorektora",
+  "new": "(5) Broj prorektora"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 8 st. 1",
+  "article": "čl. 60",
+  "after": 1,
+  "text": "(2) Postupak izbora prorektora javnog univerziteta osigurava poštovanje principa zakonitosti, kvaliteta i tajnosti."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 1",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "old": "d) izborom na neku drugu funkciju nespojivu sa funkcijom koju obavlja.",
+  "new": "d) izborom na neku drugu funkciju nespojivu sa funkcijom koju obavlja.\ne) danom pravosnažnosti sudske presude kojom je osuđen za krivično djelo.",
+  "note": "item e) added after d); d) keeps its full stop, as the amending law does not change it"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 2, 3",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "a) ako bude pravosnažno osuđen za krivično djelo;\nb) ako ne izvršava zadatke predviđene zakonom i statutom ili ih izvršava protivno njima;\nc) prekorači ovlaštenja i time nanese štetu ugledu visokoškolske ustanove;\nd) zbog neopravdane odsutnosti ili spriječenosti da u neprekidnom periodu dužem od tri mjeseca obavlja dužnost;\ne) ako svojim ponašanjem povrijedi ugled institucije i funkcije koju obavlja.",
+  "new": "a) ako ne izvršava zadatke predviđene zakonom i statutom ili ih izvršava protivno njima;\nb) prekorači ovlaštenja i time nanese štetu ugledu visokoškolske ustanove;\nc) zbog neopravdane odsutnosti ili spriječenosti da u neprekidnom periodu dužem od tri mjeseca obavlja dužnost;\nd) ako svojim ponašanjem povrijedi ugled institucije i funkcije koju obavlja.",
+  "note": "item a) deleted, items b) to e) relettered a) to d)"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 4",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "d) ako svojim ponašanjem povrijedi ugled institucije i funkcije koju obavlja.",
+  "new": "d) ako svojim ponašanjem povrijedi ugled institucije i funkcije koju obavlja.\ne) ako ne izvršava odluke senata u skladu sa obavezom iz člana 59. stav (1) tačka i) ovog Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 6",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "old": " u ime osnivača visokoškolske ustanove kao javne ustanove,",
+  "new": ",",
+  "note": "'U stavu (3)': the paragraph (3) before the renumbering of čl. 9 st. 8 (the proposers of a dismissal), which alone holds these words"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 7",
+  "article": "čl. 62",
+  "paragraph": 5,
+  "old": "Postupak razrješenja rektora, prorektora i direktora visoke škole uređuje se",
+  "new": "Postupak razrješenja prorektora i uređuje se",
+  "note": "'U stavu (5) brišu se riječi: „rektora,” i „direktora visoke škole”': applied as written; the 'i' before the deleted words stays, so the paragraph reads 'razrješenja prorektora i uređuje se'"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 8",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "old": "(3) Obrazložen prijedlog",
+  "new": "(6) Obrazložen prijedlog"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 8",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "old": "(4) Obrazložen prijedlog",
+  "new": "(7) Obrazložen prijedlog"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 9 st. 8",
+  "article": "čl. 62",
+  "paragraph": 5,
+  "old": "(5) Postupak razrješenja",
+  "new": "(8) Postupak razrješenja"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 9 st. 5",
+  "article": "čl. 62",
+  "after": 2,
+  "text": "(3) Senat na prijedlog upravnog odbora donosi odluku o razrješenju rektora javnog univerziteta i direktora visoke škole i prije isteka perioda na koji je izabran odnosno imenovan u sljedećim slučajevima:\na) ako ne izvršava odluke upravnog odbora u skladu sa obavezom iz člana 59. stav (1) tačka i) ovog Zakona, ukoliko se odluke odnose na finansijsko poslovanje.\nb) ako odlučuje o korištenju sredstava preko iznosa utvrđenog statutom visokoškolske ustanove protivno odredbi člana 59. stav (1) tačka j) ovog Zakona.\nc) ako upravni odbor ne usvoji izvještaj o izvršenju finansijskog plana iz člana 59. stav (1) tačka l) ovog Zakona.\nd) ako Skupština Kantona ne usvoji izvještaj o poslovanju i rezultatima rada visokoškolske ustanove."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 9 st. 5",
+  "article": "čl. 62",
+  "after": 3,
+  "text": "(4) Ako senat ne razriješi rektora i direktora visoke škole zbog razloga navedenih u stavu (3) ovog člana u roku od 15 dana od prijema prijedloga za razrješenje, upravni odbor razrješava rektora javnog univerziteta i direktora javne visoke škole."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 9 st. 5",
+  "article": "čl. 62",
+  "after": 4,
+  "text": "(5) U slučaju prijevremenog razrješenja rektora univerziteta ili direktora visoke škole, senat je obavezan u roku od dva dana od dana prijevremenog razrješenja rektora univerziteta ili direktora visoke škole imenovati vršioca dužnosti rektora ili direktora visoke škole."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 9 st. 9",
+  "article": "čl. 62",
+  "after": 8,
+  "text": "(9) Lice koje je razriješeno prije isteka mandata ne može ponovo obavljati istu funkciju, odnosno ne može biti ponovo imenovano na istu funkciju."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/25 čl. 10",
+  "article": "čl. 80",
+  "expect": "(1) Nastavnik ne može biti biran",
+  "paragraphs": [
+   "(1) Član akademskog osoblja u zvanju asistenta ili višeg asistenta ima pravo biti izabran u više zvanje i prije isteka perioda na koji je biran ukoliko je ispunio sve uvjete propisane ovim Zakonom i statutom.",
+   "(2) Član akademskog osoblja koji je izabran u isto naučno-nastavno, odnosno umjetničko-nastavno zvanje (izbor u isto zvanje) i član akademskog osoblja u saradničkom zvanju kojem je produžen izborni period, kada ispune uslove za izbor u više zvanje, mogu podnijeti inicijativu za pokretanje postupka za izbor u više zvanje i prije isteka roka iz člana 78. ovog zakona, odnosno isteka roka predviđenog odlukom o produženju izbornog perioda, pri čemu se uzimaju u obzir ostvareni uslovi za napredovanje i ispunjeni uslovi od posljednjeg izbora.",
+   "(3) Prijedlog za pokretanje postupka za izbor u više ili isto zvanje, prema senatu visokoškolske ustanove podnosi naučno-nastavno vijeće fakulteta, odnosno akademije, na osnovu zahtjeva katedre koja pokreće zahtjev prema naučno-nastavnom vijeću fakulteta, odnosno akademije, na osnovu pismenog zahtjeva nastavnika ili saradnika.",
+   "(4) Komisija za pripremanje prijedloga za izbor koja se u skladu sa odredbama statuta imenuje nakon raspisanog konkursa iz člana 79. ovog Zakona, dužna je naučno-nastavnom vijeću fakulteta, odnosno umjetničko-nastavnom vijeću akademije, dostaviti prijedlog iz stava (3) ovog člana u roku od 30 dana od imenovanja.",
+   "(5) Na osnovu prijedloga komisije naučno-nastavno vijeće utvrđuje prijedlog za izbor u daljem roku od 15 dana i dostavlja ga senatu.",
+   "(6) Senat donosi odluku o izboru u roku od 30 dana od dana dostavljanja prijedloga."
+  ],
+  "note": "'Član 80. mijenja se i glasi': the new article keeps the heading '(Prava i obaveze po pitanju akademskog izbora)', which the amending law prints unchanged"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 11",
+  "article": "čl. 92",
+  "field": "heading",
+  "old": "(Mirovanje prava za izbor u naučna zvanja)",
+  "new": "(Mirovanje prava za izbor u akademska zvanja)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 12 st. 1",
+  "article": "čl. 119",
+  "paragraph": 4,
+  "expect": "(4) Kriteriji i postupak izbora profesora emeritusa",
+  "text": "(4) Inicijativu za dodjelu titule profesor emeritus pokreće matična katedra i trebaju je podržati najmanje dva naučno-nastavna vijeća."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 12 st. 2",
+  "article": "čl. 119",
+  "after": 4,
+  "text": "(5) Kriteriji za dodjelu titule profesor emeritus su:\na) posebno isticanje u naučnom i umjetničkom radu;\nb) međunarodna reputacija u akademskim krugovima;\nc) period od najmanje 15 godina proveden u nastavi;\nd) najmanje 20 objavljenih članaka, najmanje pet objavljenih knjiga i najmanje dva projekta od značaja za struku i nauku, vodeći računa da neko od djela mora biti publicirano u periodu ne dužem od sedam godina od dana podnošenja zahtjeva za dodjelu počasnog zvanja profesora emeritusa, odnosno veći broj javno predstavljenih umjetničkih radova od značaja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 12 st. 2",
+  "article": "čl. 119",
+  "after": 5,
+  "text": "(6) Ostali kriteriji i postupak izbora profesora emeritusa bliže se utvrđuju statutom visokoškolske ustanove."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 13",
+  "article": "čl. 121",
+  "after": 4,
+  "text": "(5) Zahtjev za uvođenje studijskog programa iz stava (3) ovog člana podnosi se najkasnije do 31.12. tekuće godine, za studijski program koji se pokreće u idućoj akademskoj godini."
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 1",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "m) razrješava rektora univerziteta i direktora visoke škole, ako ga ne razriješi senat\n",
+  "new": "m) utvrđuje nepravilnosti u finansijskom poslovanju, odlučuje o odgovornosti i izriče mjere, uključujući razrješenje rektora univerziteta i direktora visoke škole, u slučajevima i po postupku propisanim ovim Zakonom;\n",
+  "note": "'u članu 54. stav (1) tačka m)': čl. 54 has one unnumbered paragraph; item m) as 5/25 inserted it"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/26 čl. 2 st. 1",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "expect": "(3) Senat na prijedlog upravnog odbora"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/26 čl. 2 st. 1",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "expect": "(4) Ako senat ne razriješi"
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 2 st. 2",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "old": "(5) U slučaju prijevremenog",
+  "new": "(3) U slučaju prijevremenog"
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 2 st. 2",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "old": "(6) Obrazložen prijedlog za razrješenje rektora",
+  "new": "(4) Obrazložen prijedlog za razrješenje rektora"
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 2 st. 2",
+  "article": "čl. 62",
+  "paragraph": 5,
+  "old": "(7) Obrazložen prijedlog za razrješenje prorektora",
+  "new": "(5) Obrazložen prijedlog za razrješenje prorektora"
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 2 st. 2",
+  "article": "čl. 62",
+  "paragraph": 6,
+  "old": "(8) Postupak razrješenja",
+  "new": "(6) Postupak razrješenja"
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 2 st. 2",
+  "article": "čl. 62",
+  "paragraph": 7,
+  "old": "(9) Lice koje je razriješeno",
+  "new": "(7) Lice koje je razriješeno"
+ },
+ {
+  "op": "insert_article",
+  "by": "12/26 čl. 3",
+  "after": "čl. 62",
+  "article": {
+   "article": "čl. 62a",
+   "heading": "(Odgovornost i razrješenje rektora i direktora)",
+   "paragraphs": [
+    "(1) Rektor univerziteta, odnosno direktor visoke škole odgovoran je za zakonitost i pravilnost finansijskog poslovanja u okviru svojih nadležnosti u skladu sa zakonom.",
+    "(2) Nepravilnosti u finansijskom poslovanju dijele se na lakše nepravilnosti i teže povrede, u zavisnosti od njihove prirode, težine i posljedica.",
+    "(3) Lakšim nepravilnostima smatraju se propusti koji nemaju značajne posljedice po finansijsko poslovanje i koji se mogu otkloniti, a naročito:\na) administrativne i tehničke greške u vođenju evidencija,\nb) manja odstupanja u izvršenju finansijskog plana,\nc) kašnjenja u izvršavanju pojedinih obaveza bez nastupanja štetnih posljedica,\nd) druge nepravilnosti koje nisu prouzrokovale značajnu štetu.",
+    "(4) Za lakše nepravilnosti izriču se mjere:\na) pisano upozorenje,\nb) opomena sa nalogom za otklanjanje nepravilnosti u određenom roku.",
+    "(5) Težim povredama smatraju se naročito:\na) teška ili ponovljena povreda zakona i propisa u finansijskom poslovanju,\nb) nenamjensko trošenje sredstava koje je prouzrokovalo ili moglo prouzrokovati značajnu štetu,\nc) korištenje sredstava preko iznosa utvrđenog statutom visokoškolske ustanove ili visoke škole, bez odgovarajućeg ovlaštenja ili suprotno propisanim procedurama, ako je takvo postupanje ponovljeno, ako lice nije postupilo po prethodno izrečenim mjerama, ili ako je takvim postupanjem prouzrokovana ili je mogla biti prouzrokovana značajna finansijska šteta koja po svom iznosu ili posljedicama značajno utiče na finansijsko poslovanje, zakonitost ili stabilnost univerziteta,\nd) neusvajanje izvještaja o izvršenju finansijskog plana od strane upravnog odbora, ukoliko je u provedenom postupku nesporno utvrđeno da izvještaj sadrži nepravilnosti koje predstavljaju povredu zakona ili su prouzrokovale ili su mogle prouzrokovati značajnu finansijsku štetu,\ne) neusvajanje izvještaja o poslovanju i rezultatima rada visokoškolske ustanove od strane Skupštine Kantona, ukoliko je, u postupku provedenom u skladu sa ovim Zakonom, utvrđeno da izvještaj sadrži nepravilnosti koje predstavljaju povredu zakona, odnosno postupanje ili propuštanje koje predstavlja očigledno ili kršenje zakona ili propisa, ili koje je prouzrokovalo ili je moglo prouzrokovati značajnu finansijsku štetu, ili koje značajno ugrožava zakonitost, finansijsko poslovanje ili rad visokoškolske ustanove,\nf) kršenje propisa o javnim nabavkama,\ng) neblagovremeno ili neopravdano nepredlaganje, odnosno nepripremanje akata iz nadležnosti upravnog odbora koji se odnose na opće akte visokoškolske ustanove ili visoke škole, finansijsko i materijalno poslovanje visokoškolske ustanove ili visoke škole, uključujući finansijski plan, godišnji obračun i izvještaj o izvršenju finansijskog plana, ukoliko je takvo postupanje ponovljeno ili je onemogućilo ili otežalo zakonito i pravovremeno odlučivanje upravnog odbora,\nh) neizvršavanje akata upravnog odbora, ukoliko je takvo postupanje ponovljeno ili je prouzrokovalo ili je moglo prouzrokovati značajnu finansijsku štetu ili radnju protivnu zakonu,\ni) postupanje suprotno mjerama, smjernicama ili zaključcima upravnog odbora donesenim u okviru njegove nadležnosti usmjeravanja, kontrole i ocjene rada rektora, odnosno direktora u oblasti finansijskog i materijalnog poslovanja, ukoliko je takvo postupanje ponovljeno ili je prouzrokovalo ili je moglo prouzrokovati značajnu finansijsku štetu ili ugroziti zakonitost poslovanja visokoškolske ustanove ili visoke škole,\nj) prikrivanje, netačno ili nepotpuno prikazivanje finansijskih podataka,\nk) druge nepravilnosti koje po svojoj prirodi i posljedicama, a na osnovu utvrđenih činjenica u provedenom postupku, predstavljaju težu povredu zakona ili značajno ugrožavaju zakonitost, transparentnost ili finansijsku stabilnost univerziteta.",
+    "(6) Izuzetno, za teže povrede iz stava (5) ovog člana mogu se izreći i mjere propisane za lakše nepravilnosti, ukoliko se, uzimajući u obzir prirodu, težinu i posljedice povrede, ocijeni da izricanje mjere razrješenja ne bi bilo proporcionalno konkretnom slučaju.",
+    "(7) Upravni odbor razrješenje rektora, odnosno direktora, može izvršiti prije isteka mandata, samo:\na) u slučaju težih povreda iz stava (5) ovog člana, ili\nb) ako lice ne postupi po mjerama iz stava (4) i (6) ovog člana u ostavljenom roku.",
+    "(8) U slučaju utvrđenih nepravilnosti, upravni odbor je dužan utvrditi prirodu, težinu i posljedice povrede, uzimajući u obzir sve okolnosti konkretnog slučaja.",
+    "(9) Postupak utvrđivanja nepravilnosti obavezno obuhvata:\na) pokretanje postupka uz obrazloženje i\nb) utvrđivanje činjenica i izvođenje dokaza odnosno pribavljanje pisanog nalaza ili mišljenja drugog nadležnog organa.",
+    "(10) Prije donošenja odluke o razrješenju, upravni odbor dužan je provesti postupak u kojem se utvrđuju činjenice i okolnosti slučaja, te omogućiti rektoru, odnosno direktoru, da se izjasni o navodima koji mu se stavljaju na teret, u roku koji ne može biti kraći od osam dana.",
+    "(11) Odluka o razrješenju mora biti obrazložena i zasnovana na utvrđenim činjenicama i dokazima.",
+    "(12) Protiv odluke upravnog odbora o razrješenju može se pokrenuti tužba pred nadležnim sudom."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "12/26 čl. 4",
+  "article": "čl. 63",
+  "expect": [
+   "(1) Rektor univerziteta, odnosno direktor visoke škole obustavlja"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/26 čl. 5",
+  "article": "čl. 147",
+  "paragraph": 1,
+  "old": "\nc) rektor ili direktor ne obustavi od izvršenja opći akt koji nije u saglasnosti sa ustavom ili je u suprotnosti sa zakonom, kao i pojedinačni akt kojim se nanosi šteta visokoškolskoj ustanovi ili društvenoj zajednici, i o tome ne obavijesti Ministarstvo, što je u suprotnosti sa odredbama člana 63. ovog zakona.",
+  "new": "",
+  "note": "item c) deleted; b) keeps its semicolon"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "19/26 čl. 1 st. 1",
+  "article": "čl. 60",
+  "paragraph": 4,
+  "expect": "(4) Prorektor može učestvovati"
+ },
+ {
+  "op": "replace",
+  "by": "19/26 čl. 1 st. 2",
+  "article": "čl. 60",
+  "paragraph": 4,
+  "old": "(5) Broj prorektora",
+  "new": "(4) Broj prorektora"
+ }
+]

@@ -7868,7 +7868,7 @@ Found in MH-171 (Tuzlanski kanton internal affairs candidate search), by reading
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **15** · repeated word: **21**
+Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **15** · repeated word: **22**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -8010,6 +8010,12 @@ repeated word: 2
 
 - LINT-00067 (probable, repeated word) čl. 96: “godine godine”. 'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067`
 - LINT-00068 (probable, repeated word) čl. 115: “i i”. 'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068`
+
+### corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli
+
+repeated word: 1
+
+- LINT-00105 (probable, repeated word) čl. 7: “i i”. 'i i' in čl. 7 st. 6, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOSrednjojSkoli.lint_00105`
 
 ### corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-osnivanje-i-obavljanje-zdravstvene-djelatnosti-u-zdravstvenim-ustanovama
 

@@ -161,6 +161,39 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `age_years_above`, `work_experience_years_above` / `_below` (exclusive bounds), `level_max` (a level of education).
   Leads: `documentation/leads/mh-528-zp-preschool-adult.md`.
 
+- Cantonal education laws of Zeničko-dobojski kanton (MH-175: Zakon o osnovnoj školi 3/18 and Zakon o srednjoj školi
+  9/17, each as published, and Zakon o visokom obrazovanju 12/22 with the authentic interpretation 15/24 and the
+  amending laws 5/25, 12/26 and 19/26 applied; Bosnian, Latin) use the MH-144 and MH-148 addressees with the canton's
+  bodies named: `ministry (Ministarstvo za obrazovanje, nauku, kulturu i sport ZDK)`, `minister`, `government (Vlada
+  Kantona)`, `Assembly (Skupština Kantona)`, `canton (Kanton; its budget)`, `pedagogical institute (Pedagoški zavod)`,
+  `local self-government unit (općina/grad)` and its `(municipal/city council; općinsko/gradsko vijeće)`, `educational
+  inspector (kantonalni prosvjetni inspektor)` or `inspection (nadležna inspekcija)` as the text says; school organs
+  `school (director; direktor)`, `school (acting director; vršilac dužnosti direktora)`, `school (school board; školski
+  odbor)`, `school (teachers' council; nastavničko vijeće)`, `school (class council; odjeljensko vijeće)`, `school
+  (subject-teachers' group; stručni aktiv)`, `school (parents' council; vijeće roditelja)`, `school (pupils' council;
+  vijeće učenika)`, `school (secretary)`, the kind `school (primary; osnovna škola)`, `school (secondary; srednja
+  škola)`, `school (public)`, `school (private)`; `teacher (nastavnik)`, `teacher (class teacher; razrednik)`,
+  `professional associate (stručni saradnik)`, `associate (saradnik)`, `trainee teacher (pripravnik)`, `volunteer
+  (volonter)`, `mentor`, `school employee (radnik škole)`, `pupil`, `pupil (with special educational needs)`, `adult
+  learner (polaznik)`, `parent` (roditelj-staratelj-usvojitelj), `founder (osnivač)`, `pupils' residence (dom učenika)`,
+  `employer` (practical training); in higher education the MH-148 forms: `higher education institution
+  (visokoškolska ustanova)`, `higher education institution (public)`, `(private)`, `university`, `college (visoka
+  škola)`, `faculty`, `academy`, the organs `(governing board; upravni odbor)`, `(senate; senat)`, `(rector; rektor)`,
+  `(director of a college; direktor visoke škole)`, `(vice-rector; prorektor)`, `(dean; dekan)`, `organisational unit
+  (teaching and research council; naučno-nastavno vijeće)`, `organisational unit (chair; katedra)`, `academic staff
+  member (<title>)` (`(full professor; redovni profesor)`, `(associate professor; vanredni profesor)`, `(docent)`,
+  `(senior assistant; viši asistent)`, `(assistant; asistent)`, `(lector; lektor)`), `student`, `student (first
+  cycle)`, `student (part-time; vanredni student)`, `students' representative body (studentski parlament/predstavničko
+  tijelo)`, `candidate for enrolment`, `candidate for appointment`, `selection committee (komisija za izbor)`,
+  `accreditation agency (HEA)`, `Rectors' Conference`, `student centre (studentski centar)`. Lists lettered "a)" … "z)"
+  are cited `tač. a`; a list that goes on with two-letter labels ("aa)", "ab)" … "am)", primary law čl. 3) has no `tač.`
+  form: every item is a further norm on the paragraph, the item named at the start of `action` ("(item ab) …"), its
+  quote copied from the item. Lists printed "a.", "b." (secondary law) or with dashes have no `tač.` form either and get
+  one norm per item the same way. 12/22 prints some paragraphs with no number among numbered ones (čl. 57 ¶3) or in
+  articles of unnumbered paragraphs (čl. 138: `st. 1`, `st. 2` by position). Provisions an amending law wrote, changed or
+  inserted carry a condition "as amended by 5/25" / "as replaced by 5/25" / "inserted by 12/26" (entry into force: 5/25
+  on 2025-04-15, 12/26 on 2026-06-06, 19/26 on 2026-09-12); paragraphs only renumbered carry none. Penal provisions
+  follow MH-119; a transitional provision carries its period as a condition.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
