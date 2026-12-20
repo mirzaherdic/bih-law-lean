@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-207 · Hercegovačko-neretvanski kanton internal affairs candidate search (Zakon o unutrašnjim poslovima alone): BIH-0780 (čl. 8 vs FBiH Zakon o unutrašnjim poslovima čl. 6), record mh-207, leads file; police officials law pair MH-791, FBiH civil service laws MH-792, certify MH-793; detention vs FBiH ZKP left to MH-96
 - 2026-12-20 · MH-206 · Hercegovačko-neretvanski kanton: ingested the Zakon o unutrašnjim poslovima HNK (the Ministry's unofficial consolidation to 6/08 with 5/22 and 12/25 transcribed from scans and applied, 21 edits; 98 articles) and extracted 345 norms (coverage 100%); article suffixes 'ee', 'gg' accepted by fetch_act and check_norms; police officials law filed as MH-784 (ingest) and MH-785 (norms)
 - 2026-12-20 · MH-208 · Ingested and extracted the HNK Zakon o gradnji (Narodne novine HNŽ 4/13 with the Zakon o dopuni 16/25; 91 articles, 554 norms, every paragraph and list item linked; recipe scripts/corpus/hnk_spatial.py). The canton's Zakon o prostornom uređenju (4/04, 4/14, 16/25) is posted only as an upside-down scan of 4/04: filed as MH-786 (transcribe and ingest) and MH-787 (extract).
 - 2026-12-20 · MH-203 · Hercegovačko-neretvanski kanton education candidate search (Zakon o visokom obrazovanju 4/12 vs the state Okvirni zakon): BIH-0773 to BIH-0776, no schedule (triage: no eligible group), record mh-203; certify batch MH-783
