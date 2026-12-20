@@ -2,6 +2,8 @@ import BihLaw.Discovery.Core
 import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
+import BihLaw.Discovery.BpkZps112
+import BihLaw.Discovery.BpkZup34
 import BihLaw.Discovery.FbihIgreOdobrenje
 import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145

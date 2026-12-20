@@ -1,0 +1,165 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+  "act": "Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/15",
+  "version": "the corpus text of 6/15 (not amended)",
+  "id": "bpk-zup-34",
+  "module": "BpkZup34",
+  "title": "BPK Zakon o unutrašnjim poslovima čl. 34 st. 3–4: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+  "situation": {
+    "name": "BoardDecision",
+    "doc": "One decision put to the vote of the Independent Board of Bosansko-podrinjski kanton Goražde (seven members, čl. 25 st. 1), with the number of members who voted for it and whether it is a decision on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 34 st. 4)."
+  },
+  "measures": [
+    {
+      "field": "votes",
+      "name": "broj članova koji su glasali za odluku",
+      "unit": "član",
+      "evidence": {
+        "article": "čl. 34 st. 3",
+        "quote": "za koje su glasala najmanje četiri člana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "commissioner",
+      "kind": "bool",
+      "name": "the decision is one on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 34 st. 4)",
+      "evidence": {
+        "article": "čl. 34 st. 4",
+        "quote": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Adoption",
+    "doc": "whether the decision is adopted",
+    "values": [
+      {
+        "ctor": "donesena",
+        "label": "donosi"
+      },
+      {
+        "ctor": "nijeDonesena",
+        "label": "ne donosi odluku"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the Independent Board put to the vote: st. 3 speaks of the decisions of regular sessions in general, st. 4 of the decisions on four matters concerning the police commissioner",
+    "evidence": {
+      "article": "čl. 34 st. 3",
+      "quote": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 34 st. 3",
+      "norm": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde#cl-34-3",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "votes",
+          4
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana.",
+      "unless": [
+        {
+          "field": "commissioner",
+          "is": true,
+          "cite": "čl. 34 st. 4",
+          "words": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara",
+          "reading": "st. 4 names the decisions on four matters concerning the police commissioner and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 3 governs the other decisions only"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 34 st. 3 (a contrario)",
+      "norm": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde#cl-34-3",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "votes",
+          4
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana.",
+      "contrario": {
+        "of": "donesena",
+        "words": "za koje su glasala najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision for which fewer than four members voted is not adopted"
+      }
+    },
+    {
+      "cite": "čl. 34 st. 4",
+      "norm": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde#cl-34-4",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "votes",
+          5
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara Nezavisni odbor donosi, ako je za nju glasalo najmanje pet članova."
+    },
+    {
+      "cite": "čl. 34 st. 4 (a contrario)",
+      "norm": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde#cl-34-4",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "votes",
+          5
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara Nezavisni odbor donosi, ako je za nju glasalo najmanje pet članova.",
+      "contrario": {
+        "of": "donesena",
+        "words": "ako je za nju glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision on the commissioner for which fewer than five members voted is not adopted"
+      }
+    }
+  ],
+  "readings": [
+    "The measure is the number of members who voted for the decision ('glasala najmanje četiri člana', 'glasalo najmanje pet članova'), a whole count; 'najmanje' is at least (ge). The Board has seven members (čl. 25 st. 1); counts above seven do not occur, and the grid's answers hold for every count.",
+    "Both paragraphs are read as stating the condition of adoption (a contrario rules): below the majority the decision is not adopted. Two different outcomes clash (Outcomes.exact).",
+    "St. 4 is read as an exception to st. 3 for the decisions it names (the unless of the st. 3 rule); the noexc variant drops that reading. St. 3 says 'Na redovnim sjednicama'; a decision on the commissioner may be taken at a regular session, so the two are not kept apart by the kind of session alone."
+  ],
+  "outside": [
+    {
+      "article": "čl. 34 st. 2",
+      "quote": "Nezavisni odbor ima kvorum ukoliko je pet od sedam članova prisutno na sjednici.",
+      "status": "unsupported",
+      "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
