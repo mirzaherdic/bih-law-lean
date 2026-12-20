@@ -153,7 +153,9 @@ SIGNATURE = re.compile(r"^(Broj|Број|Брoj):")
 
 def cut(lines: list[str], act: dict) -> list[str]:
     """The act from its title (the first title line after its item number) to the line before its signature."""
-    item = lines.index(act["item"])
+    # the item number is a line of its own, or the layout step joined it to the enacting clause after it ('327 Na osnovu
+    # poglavlja IV, …')
+    item = next(i for i, line in enumerate(lines) if line == act["item"] or line.startswith(act["item"] + " Na osnovu"))
     start = next(i for i in range(item, len(lines)) if lines[i] in TITLES)
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
     return lines[start:end]
@@ -204,18 +206,28 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
             raise SystemExit(f"{act['title']}: no line break {a_end!r} / {b_start!r} in {article}")
         a["paragraphs"][found[0]] = a["paragraphs"][found[0]].replace(f"{a_end}\n{b_start}", f"{a_end} {b_start}")
         joined.append(f"{article}: {a_end!r} / {b_start!r}")
-    # rows of a table that the layout step joined into one line (13/19 čl. 124 st. (2), the table of fines: one row
-    # per printed line, read on the page)
-    for article, rows in act.get("row_breaks", {}).items():
+    # lines the layout step joined to the line before, each read on the page as a line of its own: the rows of a table
+    # (13/19 čl. 124 st. (2), the table of fines) and list items with a label it does not know as one ('ž)', 'š)',
+    # 'nj)': 6/15 čl. 8, 22, 49)
+    for article, rows in act.get("line_breaks", {}).items():
         a = next(a for a in articles if a["article"] == article)
         for row in rows:
             found = [k for k, p in enumerate(a["paragraphs"]) if p.count(" " + row) == 1]
             if len(found) != 1:
                 raise SystemExit(f"{act['title']}: the row {row!r} not found once in {article}")
             a["paragraphs"][found[0]] = a["paragraphs"][found[0]].replace(" " + row, "\n" + row)
-            joined.append(f"{article}: a table row starts at {row!r}")
+            joined.append(f"{article}: a line of its own starts at {row!r}")
     unnumbered = zed.split_unnumbered(articles) if act.get("split_unnumbered") else []
     check_words(lines, articles, act)
+    # a word divided at a line end whose second part the layout step left on a line of its own (13/19 čl. 36 st. (1)
+    # tač. b), 'EU-' / 'ROPOL;'): joined after the word check (which reads the divided word as two)
+    for article, broken, whole in act.get("divided_lines", ()):
+        a = next(a for a in articles if a["article"] == article)
+        found = [k for k, p in enumerate(a["paragraphs"]) if p.count(broken) == 1]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: {broken!r} not found once in {article}")
+        a["paragraphs"][found[0]] = a["paragraphs"][found[0]].replace(broken, whole)
+        joined.append(f"{article}: {broken!r} read as {whole!r}")
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
@@ -247,7 +259,9 @@ def amending_texts(act: dict, folder: Path, offline: bool) -> dict:
 ACTS = {
     "zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde": {
         "title": "Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde",
-        "issue": "6/15", "item": "326", "expected": 86, "bare_headings": ("81.",),
+        "issue": "6/15", "item": "327", "expected": 86, "bare_headings": ("81.",),
+        "line_breaks": {"čl. 8": ("ž) upravni i drugi",), "čl. 22": ("š) podnosi informacije",),
+                        "čl. 49": ("nj) diskriminacija pri",)},
         # a hyphen printed inside a line (the title of POGLAVLJE IX, 'ORGANIMA UP-RAVE U BIH)'), read as the word
         "fixes": (("UP-RAVE", "UPRAVE"),),
         "compounds": ("Bonn-Petersburgu", "Bosansko-podrinjskog"),
@@ -291,8 +305,10 @@ ACTS = {
         "issue": "13/19", "item": "607", "expected": 148,
         "open_headings": {"čl. 40": "(Evidencije", "čl. 42": "(Dužnost zaprimanja prijava"},
         # layout breaks inside a paragraph (article, end of the line, start of the next; read on the page)
-        "rejoin": (("čl. 112", "od a) do", "o) stava 2."),),
-        "row_breaks": {"čl. 124": ("10 do 14 kazna", "15 do 19 kazna", "20 do 24 kazna", "25 ili više od")},
+        "rejoin": (("čl. 59", "tačke a), b), c), f),", "i) ovog Zakona"), ("čl. 75", "tačke a) i", "b) ovog člana"),
+                   ("čl. 112", "od a) do", "o) stava 2.")),
+        "line_breaks": {"čl. 124": ("10 do 14 kazna", "15 do 19 kazna", "20 do 24 kazna", "25 ili više od")},
+        "divided_lines": (("čl. 36", "EU-\nROPOL;", "EUROPOL;"),),
         "compounds": ("Bosansko-podrinjskog",),
         "divided": ("ak-tima", "akci-jama", "aktiv-nost", "ang-ažovanja", "be-splatni", "blagda-nima", "bo-duje",
                     "br-ani", "bri-sanja", "bri-sati", "brisa-nju", "cer-tifikacije", "dani-ma",
@@ -376,7 +392,7 @@ _CHECK = (
     "(both before or not about this law). Not checked: issues after 15/26.")
 CHECKS = {
     "interior": _CHECK.format(found=(
-        "No act amends, corrects or interprets the law: no heading names it after 6/15 (item 326), and bylaws and "
+        "No act amends, corrects or interprets the law: no heading names it after 6/15 (item 327, promulgated by the Ukaz of item 326), and bylaws and "
         "decisions cite it as 'broj: 6/15' alone through 2016–2026 (e.g. 2/16, 11/17, 6/23, 2/24, 11/24 and, in "
         "Cyrillic, 3/26). Its čl. 85 repealed the earlier Zakon o unutrašnjim poslovima BPK 9/10, which had replaced "
         "the law of 2002 (2/02, 8/02, 10/02 i 3/03).")),

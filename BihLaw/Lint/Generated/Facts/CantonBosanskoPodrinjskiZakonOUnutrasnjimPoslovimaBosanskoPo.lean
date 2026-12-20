@@ -61,7 +61,7 @@ def act : ActFacts where
     ⟨"čl. 46", 2, false⟩,
     ⟨"čl. 47", 5, false⟩,
     ⟨"čl. 48", 3, false⟩,
-    ⟨"čl. 49", 1, false⟩,
+    ⟨"čl. 49", 2, false⟩,
     ⟨"čl. 50", 3, false⟩,
     ⟨"čl. 51", 5, false⟩,
     ⟨"čl. 52", 3, false⟩,

@@ -117,3 +117,52 @@ Quirks:
   2016.') head every page. All are dropped and never joined to the line before.
 - **Printing slips kept** are listed in each act's `meta.json` notes (e.g. the primary law's Serbian edition numbers a
   paragraph '(5)' inside the word 'домаће' in čl. 11; the secondary law prints the label 'и)' inside 'полицијска' in čl. 57).
+
+## Bosansko-podrinjski kanton Goražde: internal affairs laws (MH-188)
+
+Roadmap phase 5, Bosansko-podrinjski kanton Goražde, internal affairs. Recipe: `scripts/corpus/bpk_internal_affairs.py` (the
+layout functions of `zdk_education.py` and `usk_education.py`); edit list
+`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde.json`.
+Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona Goražde (Assembly, 5th regular session, 24. 6. 2015) | 6/15 (item 327, Bosnian, pp. 1019–1046) | **Ingested**; no amending act; 413 norms |
+| Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde (Assembly, 7th regular session, 31. 10. 2019) | 13/19 (item 607, Bosnian, pp. 1785–1841), Ispravka štamparske greške 7/20 (Bosnian, Secretary of the Assembly, 15. 6. 2020), Ispravka štamparske greške 2/21 (Cyrillic, 26. 2. 2021), Zakon o izmjenama i dopunama 11/21 (item 869, Cyrillic, 21st regular session, 15. 11. 2021) | **Ingested**, 7/20 and 11/21 applied (85 edits); 900 norms |
+| Zakon o unutrašnjim poslovima BPK 9/10 and the law of 2002 (2/02, 8/02, 10/02, 3/03) | various | Not ingested: repealed by 6/15 čl. 85 (9/10) and by 9/10 |
+| Zakon o policijskim službenicima Kantona 12/06, 13/07, 8/08, 17/08, 7/09, 10/18 | various | Not ingested: repealed by 13/19 čl. 146 (the Ministry's page still links 12/06 … 7/09 as the law) |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije (10/17, 13/19, 16/23; a draft of a new law, June 2026), Zakon o javnom okupljanju (5/03, 11/15) | various | Not ingested: weapons and public assembly, outside 'internal affairs and police officials' (as for Unsko-sanski, Posavski, Tuzlanski and Zeničko-dobojski) |
+| The Government's and the minister's bylaws under both laws (the Government's plan of bylaws, 2/20; Uredba o dodjeljivanju i oduzimanju činova 4/23, amended 15/23; Pravilnik o disciplinskom postupku 12/20; Poslovnik o radu Policijskog odbora, corrected 7/20) | various | Not ingested (bylaws) |
+
+Files: the issues as the Government's archive links them (`https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/`):
+`https://www.bpkg.gov.ba/media/images/2011/07/novine-06-151.pdf` (6/15), `…/novine-13-19.pdf` (13/19), `…/novine-07-20.pdf`
+(7/20, the correction on page 222 of the file), `…/novine-02-21-1.pdf` (2/21, page 302) and `…/novine-11-21.pdf` (11/21). The
+Assembly's list of laws (`https://bpkg.gov.ba/skupstina/3145/zakoni/`) links the interior law as
+`/media/images/2011/05/Zakon-o-unutrašnjim-poslovima-BPK-Službene-novine-06-15.pdf` and no police officials law; the Ministry
+of Internal Affairs' 'Zakoni i propisi' (`https://mup.bpkg.gov.ba/ministarstvo/819/zakoni-i-propisi`) links 6/15
+(`/media/images/2011/07/novine-06-151.pdf`) and, as the police officials law, only the issues of the repealed law of 2006
+(12/06, 13/07, 8/08, 7/09).
+
+How the current versions were found: the text of every issue in the archive (downloaded for MH-186; the issues of 2005–2026 to
+15/26) searched for every citation of the two laws with their gazette numbers (Latin and Cyrillic) and for law headings and
+corrections ('ISPRAVK', 'ИСПРАВК'). The interior law is cited as '6/15' alone in every later act (the last in Cyrillic in
+3/26); the police officials law as '13/19, 7/20, 2/21 i 11/21' from 2022 (the last in 4/26). The chronological law headings of
+2019–2026 show no other act on either law; 7/20 and 2/21 are corrections printed under 'ISPRAVKE' with no item number, found by
+the citations and then read in the issue.
+
+Quirks:
+- The issues of 2015–2021 print each act once, in one language: 6/15, 13/19 and 7/20 in Bosnian, 2/21 and 11/21 in Cyrillic
+  (2/21 sets Latin look-alike letters inside Cyrillic words, 'Зaкoну'). The words 11/21 inserts or substitutes are kept in
+  Cyrillic as printed; item labels are written in the list's Latin letters (`meta.json` notes).
+- Two columns per page; the running header ('Broj 13 – strana 1786' and the date) is printed on one or two lines, and the
+  first page's masthead block (issue number, date, 'GORAŽDE', the subscription price) is read after the first column's text:
+  both dropped by the recipe.
+- The gazette divides words at a line end irregularly ('Up-rave', 'kant-ona', 'policijsk-im'): 638 hyphens dropped in the
+  interior law and 1 295 in the police law (most because the act prints the joined word inside a line, the others read and
+  listed), compounds kept ('Bosansko-podrinjskog', 'Bonn-Petersburgu'). One hyphen is printed inside a line (the title of
+  POGLAVLJE IX, 'UP-RAVE'); 'EU-' / 'ROPOL' (13/19 čl. 36) is joined after the word check.
+- Items labelled with a letter with a diacritic or a digraph ('ž)', 'š)', 'nj)': 6/15 čl. 8, 22, 49) and the rows of the
+  table of fines (13/19 čl. 124 st. (2)) are joined to the line before by the layout step and are put back on lines of their
+  own; three line breaks inside citations are rejoined (13/19 čl. 59, 75, 112).
+- 6/15 prints the heading of čl. 81 as '81.' (no 'Član'); 13/19 prints the titles of čl. 40 and 42 without a closing
+  parenthesis, and cuts čl. 46 st. (1) tač. d) and čl. 57 st. (1) tač. b) off mid-word (what 2/21 and 7/20 correct).
