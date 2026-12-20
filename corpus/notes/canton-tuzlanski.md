@@ -51,3 +51,54 @@ Acts: `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona`
   `period_hours_max` (burial, autopsy, čl. 193, 195); `working_days_above` (čl. 159); `prison_months_above` (čl. 161);
   `period_from` (a validity counted from an event, čl. 119); `deadline_date_annual` (a yearly date in words, "31 December
   of the year before", čl. 179).
+
+## Zakon o prostornom uređenju i građenju (MH-172)
+
+Acts: `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`
+
+- The TK Zakon o prostornom uređenju i građenju (MH-172; 6/11, Croatian edition, with 4/13, 15/13, 3/15, 2/16, 4/17, 22/22,
+  20/23 and 7/26 applied) mixes Croatian ('članak', 'stavak', 'točka', 'alineja'), Bosnian text of 15/13, 22/22 and 20/23
+  ('član', 'stav', 'tačka', 'saglasnost', 'uslov') and Serbian Cyrillic text of 7/26 (čl. 62 st. (2), čl. 65 st. (1),
+  čl. 123 st. (3), (4)); `quote` copies each provision in the script it is in. It numbers paragraphs '(1)' and lists items
+  'a)' (čl. 1, 8, 26, 27: `tač. a` …), with dashes (most lists), with '1.' (čl. 2, whose 43 definitions are lines '1.' to
+  '43.' of its one paragraph, and čl. 150 st. (5)) or 'A)', 'B)', 'C)' (group titles in čl. 25 st. (1)). Lists with dashes
+  or '1.' have no `tač.` form: one norm per item on the paragraph (`#cl-2-1`, `#cl-2-1.2`, … for čl. 2, cited `čl. 2`
+  since it numbers no paragraph), the item named at the start of `action` ("(indent 3) …", "(definition 12) …"); a
+  list of what a document contains, a request must enclose or a body may decide, read whole, can instead be one norm
+  whose `action` names every item, with a `covered` record in `coverage.jsonl`. An unnumbered line after a numbered
+  paragraph (čl. 46 st. (6), čl. 61 st. (5), čl. 106 st. (3), čl. 105 st. (4), čl. 46 st. (11)) is a line of that paragraph
+  and is cited there. čl. 114's first paragraph is unnumbered, its others (2)–(5): the first is `čl. 114 st. 1`. čl. 180
+  is deleted (15/13; no norm).
+- Addressees: `Assembly (Skupština Kantona)`, `government (Vlada Kantona)`, `Ministry (Ministarstvo)` (the cantonal ministry
+  for spatial planning, čl. 22), `Federal Ministry (Federalno ministarstvo)`, `Institute for Spatial Planning and Urbanism
+  (Zavod za prostorno planiranje i urbanizam)`, `municipality/city (općina/grad)`, `municipal/city council (općinsko/gradsko
+  vijeće)`, `mayor or municipal head (općinski/gradski načelnik)`, `competent municipal/city service (nadležna
+  općinska/gradska služba)` (the plain 'općina' forms where 20/23 did not add '/grad', e.g. `municipality (općina)`),
+  `Ministry or competent municipal/city service` where the text names both ('Ministarstvo, odnosno nadležna općinska
+  služba'), `competent authority (nadležni organ)`, `holder of preparation (nosilac pripreme)`, `maker of the plan
+  (nosilac izrade)`, `plan council (savjet plana)`, `investor (investitor)`, `designer (projektant)`, `lead designer
+  (projektant voditelj)`, `auditor of the design (revident)`, `contractor (izvođač)`, `site manager (voditelj
+  građenja)`, `supervising engineer (nadzorni inženjer)`, `supervisor (legal person) (pravna osoba koja obavlja nadzor)`,
+  `technical inspection commission (komisija za tehnički pregled)`, `inspector (urbanističko-građevinski inspektor)`,
+  `inspection (inspekcija)`, `owner of the building (vlasnik građevine)`, `user of the building (korisnik građevine)`,
+  `party (stranka u postupku)`, `interested person (zainteresirana osoba)`, `public enterprises and other competent
+  institutions (javna poduzeća i druge nadležne institucije)`, `cadastre authority (organ nadležan za katastar)`,
+  `Cantonal Administration for Inspection Affairs (Kantonalna uprava za inspekcijske poslove)`, the fined persons of
+  the penal provisions (`investor, legal person`, `investor, natural person`, `responsible person in the legal person
+  (odgovorna osoba u pravnoj osobi)`, `contractor, legal person` …, `site manager (voditelj građenja)`), `any person`
+  for passive duties that name no actor, and the document or term itself for what a plan, permit or definition is or
+  contains (`spatial plan of the Canton (prostorni plan Kantona)`, `zoning plan`, `location information (lokacijska
+  informacija)`, `urban planning consent (urbanistička suglasnost)`, `building permit (odobrenje za građenje)`, `use
+  permit (odobrenje za upotrebu)`, `main design (glavni projekt)`, `conceptual solution (idejno rješenje)`, …).
+  `addressee`, `action` and `conditions` are in English.
+- Penal provisions (čl. 163–178): one `prohibition` norm per conduct (each dash item) on the paragraph that lists it, the
+  item named in `action`, the legal person's range in `fine_min_km` / `fine_max_km`, `refs` the article the item cites;
+  the natural person's and the responsible person's ranges are further norms on the paragraph that sets them (the
+  conduct named by reference: "the offences of st. (1)"). Value keys besides the usual ones (`deadline_days`,
+  `deadline_years`, `count_min`, …): `area_max_m2`, `height_max_m`, `volume_max_m3`, `power_min_mw` / `power_max_mw`,
+  `experience_min_years`, `period_years_min` / `_max`, `term_years`, `deadline_date` (a date in digits, "2017-12-31"),
+  `percent_min`.
+- Validity: 6/11 entered into force on 8. 5. 2011 (čl. 185, the eighth day after 30. 4. 2011); provisions an amending
+  law wrote carry the condition "as amended by 15/13 (in force 26. 11. 2013)" (or "as inserted by", "as replaced by"):
+  4/13 in force 7. 5. 2013, 15/13 26. 11. 2013, 3/15 8. 4. 2015, 2/16 20. 2. 2016, 4/17 14. 3. 2017, 22/22 7. 1. 2023,
+  20/23 29. 12. 2023, 7/26 15. 5. 2026 (each the eighth day after publication, the day of publication not counted).
