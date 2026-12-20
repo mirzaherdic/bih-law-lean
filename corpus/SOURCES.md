@@ -214,3 +214,4 @@ file and a row here.
 | Zeničko-dobojski kanton: health care laws (MH-177) | `canton-zenicko-dobojski` |
 | Zeničko-dobojski kanton: spatial planning and construction (MH-181) | `canton-zenicko-dobojski` |
 | Zeničko-dobojski kanton: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
+| Bosansko-podrinjski kanton Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
