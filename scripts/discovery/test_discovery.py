@@ -767,6 +767,7 @@ class Answers(unittest.TestCase):
         ("fbih-pripadnost-naknade", "čl. 4 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
         ("fbih-pripadnost-naknade", "čl. 10 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
         ("fbih-vet-naknade-8", "čl. 8 tač. 2", "čl. 8 tač. 3"): "MH-714: the end-point question of BIH-0634 at 10 t; recorded in its explanation, not one by one",
+        ("zdk-zpug-127", "čl. 114 st. 2", "čl. 127 st. 1"): "MH-182: the consent of čl. 114 st. 2 'važi kao odobrenje za građenje' and carries the term and removal duty of čl. 80 st. 1–2 that čl. 127 st. 2 asks of the permit for temporary buildings; one act honours both",
         ("fbih-vet-naknade-13", "čl. 13 tač. 2", "čl. 13 tač. 3"): "MH-714: the end-point question of BIH-0638 at 2 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-14", "čl. 14 tač. 2", "čl. 14 tač. 3"): "MH-714: the end-point question of BIH-0639 at 3 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-16", "čl. 16 tač. 2", "čl. 16 tač. 3"): "MH-714: the end-point question of BIH-0640 at 50 t; recorded in its explanation, not one by one",
