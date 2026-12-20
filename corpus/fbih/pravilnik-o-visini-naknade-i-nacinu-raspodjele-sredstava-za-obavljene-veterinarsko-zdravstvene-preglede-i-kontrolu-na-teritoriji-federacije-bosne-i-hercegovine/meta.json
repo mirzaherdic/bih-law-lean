@@ -1,0 +1,60 @@
+{
+  "title": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "source_urls": [
+    "https://fmpvs.gov.ba/veterinarstvo-pravilnici/",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512a.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav516a.pdf",
+    "https://fmpvs.gov.ba/wp-content/uploads/2021/08/vet-prav6221.pdf"
+  ],
+  "fetched_at": "2026-12-20T03:47:07Z",
+  "consolidated": false,
+  "articles": 34,
+  "notes": [
+    "Rulebook of the Federal Minister of Agriculture, Water Management and Forestry under čl. 118 st. 1 tač. 2 of the Zakon o veterinarstvu (Službene novine Federacije BiH 46/00) and čl. 27 st. 2-3 and čl. 30 st. 2 of the state Odluka o veterinarskoj svjedodžbi (33/03, 14/04, 35/05), Službene novine Federacije BiH 51/11 (10. 8. 2011), in force on the day after publication (čl. 34); it replaced the rulebook 18/09, 57/09, 66/09, 5/10, 28/10 (čl. 33). It sets the charges for the obligatory veterinary-health examinations and controls in the Federation (čl. 5-19), who carries them out (čl. 26: the cantonal veterinary inspectors and the veterinarians of veterinary organisations), and where the charges go: 80% canton and 20% Federation when the cantonal inspectors carry them out (čl. 20), the veterinary organisation's own revenue, paid to its account, when its veterinarians do (čl. 22 as 55/12 worded it). The payment rulebook's tač. 5.12.5 names it as '51/11, 55/12 i 5/16'.",
+    "Text (MH-707): the Bosnian text of the gazette pages, from the Federal Ministry of Agriculture, Water Management and Forestry's PDFs linked on its page 'Veterinarstvo pravilnici' (https://fmpvs.gov.ba/veterinarstvo-pravilnici/): 51/11 (vet-prav5111.pdf, gazette pp. 22-, Latin YU font), with the amending rulebooks 55/12 (vet-prav5512a.pdf, no. 1212), 5/16 (vet-prav516a.pdf, no. 107, p. 121) and 62/21 (vet-prav6221.pdf, p. 2) applied by amend.py; the Croatian and Serbian texts on the same pages were read to check the Bosnian where the text layer runs words together and for the wording of the amendments. No official consolidated text was found. Paragraphs are not numbered: 'stav N' is the N-th paragraph as the gazette prints them (one per line that is not a list item), as the act counts them ('stav 1. tač. 1., 2., 3., 8. i 9.' of čl. 5, 'st. 1., 2., 3. i 4.' of čl. 7).",
+    "Amending rulebooks (MH-707): 55/12 (27. 6. 2012) replaces čl. 21 st. 1 and čl. 22, deletes čl. 23 (without renumbering; the entry is kept empty, meta.json 'repealed'), deletes ' i 22.' in čl. 24 st. 1 and 2, ends čl. 25 after '(PDV)' and deletes words of čl. 28; its čl. 7 and 8 change the forms (Obrazac 1-3), not ingested, and are not applied. It names the act '… na području Federacije Bosne i Hercegovine', the act's title says 'na teritoriji'. 5/16 (22. 1. 2016) replaces čl. 3 alineja 2 and čl. 24 st. 2 and adds čl. 24 st. 3. 62/21 (6. 8. 2021) deletes čl. 27 alineja 2 and replaces čl. 28; its čl. 3 and 4 change Obrazac 3 and 4 (not applied); its title and čl. 1 name the act 'Pravilnik o visini i načinu raspodjele sredstava …' (without 'naknade'), as the gazette's act list does too. The payment rulebook cites the act as '51/11, 55/12 i 5/16', without 62/21, which changes no provision on payment. The replacement texts are copied as the amending rulebooks print them, with their own spelling ('Kad veterinarsko - zdravstveni', '- Pravilnikom' with a hyphen where the act's list uses '–', 'člana 20. ovog Pravilnika'), and 55/12's new čl. 21 st. 1 names the 'Pravilnik o načinu naplate javnih prihoda', as all three language versions do.",
+    "Gazette and end (MH-707): the act lists of Službene novine Federacije BiH 2009-2026 (gazette_toc.py --gazette fbih --match 'ZDRAVSTVENE PREGLEDE' --match SVJEDO --match 'STANJU ZIVOTINJA' --match 'VISINI NAKNAD' --match VETERINARSTV; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and stay unchecked; MH-707) show 51/11 (10. 8. 2011), 55/12 (27. 6. 2012), 5/16 (22. 1. 2016) and 62/21 (6. 8. 2021), the rulebook it replaced with its amendments (18/09, 57/09, 66/09, 5/10, 28/10), and no later amending or repealing act. The Ministry's site also posts a draft new rulebook on the charges ('4-NOVI-PRAVILNIK-O-VISINI-NAKNADE-11-02-2019', Propisi u pripremi), not adopted as far as the act lists show.",
+    "Not ingested: the forms annexed to the act (Obrazac 1-5, čl. 32), which hold no provision.",
+    "Latin YU font decoded (yu_font.decode): '~' 422×, '`' 405×, '{' 267×, '}' 239×, '|' 70×, 'w' 188×, 'q' 119×, 'x' 16×, '^' 108×, '@' 5×, '[' 14×, ']' 11×, '\\' 1×, 'W' 1×, 'Q' 1× (counted over the whole PDF, the Croatian text and the other acts on its pages included).",
+    "'veterinarsko-zdravstven…' printed with its hyphen at a line end, which pdf_text takes for a word break and drops ('veterinarskozdravstveni'), restored (4×).",
+    "Line break inside a sentence removed: ' 10 t po kg primljene sirovine' / '0,005 KM'.",
+    "Line break inside a sentence removed: ' 50 t po kg primljene sirovine' / '0,003 KM'.",
+    "Line break inside a sentence removed: '100 t po kg primljene sirovine' / '0,002 KM'.",
+    "Line break inside a sentence removed: '100 t po kg primljene sirovine' / '0,0015 KM'.",
+    "Line break inside a sentence removed: 'anizacija naknade iz čl. 5. do' / '18. ovog pravilnika uplaćuju s'.",
+    "Line break inside a sentence removed: 'reglede i kontrole i primjerke' / 'izdatih potvrda o zdravstvenom'.",
+    "Line break inside a sentence removed: 'eralnom Budžetu, najkasnije do' / '10. u mjesecu za protekli mjes'.",
+    "Line break inside a sentence removed: 'dravstvene preglede i kontrolu' / '(\"Službene novine Federacije B'.",
+    "Extracted line '– veterinarsko-zdravstveni pregled i kontrola konzumnih jaja i meda: podrazumijeva pregled jaja i meda prilikom otpreme u odobreni objekt, prilikom prispijeća u odobreni objekt te tokom tehnološkog' replaced by '– veterinarsko-zdravstveni pregled i kontrola konzumnih jaja i meda: podrazumijeva pregled jaja i meda prilikom otpreme u odobreni objekt, prilikom prispijeća u odobreni objekt te tokom tehnološkog procesa, pregled propisane dokumentacije, vođenje propisanih evidencija, ovjera, izdavanje i evidentiranje propisane dokumentacije;' (1×).",
+    "Extracted line 'procesa, pregled propisane dokumentacije, vođenje propisanih evidencija, ovjera, izdavanje i evidentiranje propisane dokumentacije;' removed (1×).",
+    "Extracted line '5. - perad (ako se dnevno kolje do 2000 komada ) 0,04 KM -perad (ako se dnevno kolje od 2001 do uključujući 10 000 komada)' replaced by '5. - perad (ako se dnevno kolje do 2000 komada ) 0,04 KM' / '-perad (ako se dnevno kolje od 2001 do uključujući 10 000 komada) 0,03 KM' (1×).",
+    "Extracted line '0,03 KM' removed (1×).",
+    "Extracted line '- divlji papkari iznad 12 kg do uključujući 18 kg žive težine' replaced by '- divlji papkari iznad 12 kg do uključujući 18 kg žive težine 6,00 KM' (1×).",
+    "Extracted line '6,00 KM' removed (1×).",
+    "Extracted line 'I -OPŠTE ODREDBE' replaced by 'I - OPŠTE ODREDBE' (1×).",
+    "Extracted line '2. od3do10tona 8,00 KM' replaced by '2. od 3 do 10 tona 8,00 KM' (1×).",
+    "Extracted line 'a) od 10 do 25 t 12,00 KM b)od5do10t 10,00 KM' replaced by 'a) od 10 do 25 t 12,00 KM' / 'b) od 5 do 10 t 10,00 KM' (1×).",
+    "Extracted line '1 Medvjed 50,00 KM 2 Divlja svinja 20,00 KM 3 Srna 10,00 KM 4 Jelen 16,00 KM 5 Muflon, divokoza 10,00 KM 6Maladivljač 1,00 KM' replaced by '1 Medvjed 50,00 KM' / '2 Divlja svinja 20,00 KM' / '3 Srna 10,00 KM' / '4 Jelen 16,00 KM' / '5 Muflon, divokoza 10,00 KM' / '6 Mala divljač 1,00 KM' (1×).",
+    "Extracted line '3. svježe morske bijele ribe i slatkovodne ribe (po ulovu ili izlovu), rakova i ulov glavonožaca' replaced by '3. svježe morske bijele ribe i slatkovodne ribe (po ulovu ili izlovu), rakova i ulov glavonožaca 0,05 KM' (1×).",
+    "Extracted line '0,05 KM' removed (1×).",
+    "Extracted line '2. od5do10t 50,00 KM' replaced by '2. od 5 do 10 t 50,00 KM' (1×).",
+    "Extracted line '2. od5do10t 60,00 KM' replaced by '2. od 5 do 10 t 60,00 KM' (1×).",
+    "Extracted line '2. od5do10t 15,00 KM' replaced by '2. od 5 do 10 t 15,00 KM' (1×).",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine.json): 55/12 čl. 1: replace_paragraph čl. 21; 55/12 čl. 2: replace_article čl. 22; 55/12 čl. 3: repeal čl. 23; 55/12 čl. 4: replace čl. 24; 55/12 čl. 4: replace čl. 24; 55/12 čl. 5: replace čl. 25; 55/12 čl. 6: replace čl. 28; 5/16 čl. 1: replace čl. 3; 5/16 čl. 2: replace_paragraph čl. 24; 5/16 čl. 2: insert_paragraph čl. 24; 62/21 čl. 1: replace čl. 27; 62/21 čl. 2: replace_article čl. 28."
+  ],
+  "published": {
+    "issue": "51/11",
+    "date": "2011-08-10",
+    "source": "the gazette page head of 51/11 ('Srijeda, 10.8.2011') in the Ministry's PDF (vet-prav5111.pdf), MH-707"
+  },
+  "repealed": {
+    "čl. 23": {
+      "by": "55/12 čl. 3",
+      "footnote": "Član 23. briše se."
+    }
+  }
+}
