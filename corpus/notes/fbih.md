@@ -408,3 +408,22 @@ Acts: `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-
   'sukladno točki 13. ove Uredbe' (the Uredba has no points; point 13 of the Naputak is the base, 14 the payment; the linter counts it
   unresolved, 'Uredbe' not being the act's own kind); point 9 cites 'članku 30. stavak 4.' without an act. The Naputak was issued under
   the Uredba and no act ending it was found; whether it ended with the Uredba (six months after 34/11) is not settled here.
+
+## Veterinary charge rulebooks (MH-707)
+
+Acts: `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine`
+(51/11 with 55/12, 5/16 and 62/21 applied), `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` (55/12)
+
+- Paragraphs are unnumbered and cited by position, as both acts count them; tables of amounts are rows of their paragraph ('1. - goveda …
+  4,00 KM', '1 Medvjed 50,00 KM'), and only lettered top-level lists (51/11 čl. 19, 55/12 čl. 4, 5, 6) have a `tač.` form. 51/11 čl. 23 was
+  deleted by 55/12 without renumbering (empty entry, `repealed`). The annexed forms are not ingested; the amendments to them (55/12 čl. 7-8,
+  62/21 čl. 3-4) are not applied (`meta.json` notes).
+- Norms (MH-707, full): each rate of a tariff is one norm (`amount_km`, the row quoted), payer the owner or user of the registered
+  establishment (51/11) or the owner of the animals (55/12, čl. 13) where the article names none; shares `percent_canton`,
+  `percent_federation`; `deadline_day_of_month` for 'najkasnije do 10. u mjesecu za protekli mjesec'.
+- Who examines: 51/11 čl. 26, the cantonal veterinary inspectors and the veterinarians of veterinary organisations; 55/12 čl. 5 and 10, the
+  cantonal inspectors for imported animals in slaughterhouses and quarantine, the veterinary organisations in all other cases. No federal
+  inspector examines under either; the charges are public revenue (20% Federation, 80% canton) only for the cantonal inspectors'
+  examinations (51/11 čl. 20, 55/12 čl. 8 st. 2-3), otherwise the veterinary organisation's own (51/11 čl. 22 as 55/12 worded it, 55/12
+  čl. 8 st. 1). This settles the raw gaps of `fbih-uplata-512` (`documentation/screening/mh-707.json`). Leads for MH-714: 51/11 čl. 22
+  reaches čl. 5-18, not čl. 19 (imported consignments); weight bands with a hole (čl. 10 eggs 3.000-5.000 kg) or a shared end point.

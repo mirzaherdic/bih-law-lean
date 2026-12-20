@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 55/12",
+  "source_urls": [
+    "https://fmpvs.gov.ba/veterinarstvo-pravilnici/",
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf"
+  ],
+  "fetched_at": "2026-12-20T03:47:07Z",
+  "consolidated": false,
+  "articles": 17,
+  "notes": [
+    "Rulebook of the Federal Minister of Agriculture, Water Management and Forestry under čl. 118 st. 1 tač. 2 of the Zakon o veterinarstvu (46/00), the state Zakon o veterinarstvu u BiH (34/02) and čl. 27 st. 2-3 and čl. 30 st. 2 of the state Odluka o veterinarskoj svjedodžbi (33/03, 14/04, 35/05), Službene novine Federacije BiH 55/12 (27. 6. 2012), no. 1213, in force on the day after publication (čl. 17); it replaced the rulebook 18/09, 57/09 (čl. 16). It sets the charges for the animal health certificate (čl. 3), the examination of imported animals by the cantonal veterinary inspection (čl. 5), the examination at loading (čl. 6) and the certificate for subsidies (čl. 7), who carries out the examinations (čl. 10: the cantonal inspectors for imported animals in slaughterhouses and quarantine, the veterinary organisations in all other cases) and where the charges go (čl. 8: those of čl. 3, 6 and 7 to the veterinary organisation, those of čl. 5 to the budgets, 20% Federation and 80% canton). The payment rulebook's tač. 5.12.2 names it as '55/12'.",
+    "Text (MH-707): the Bosnian text of the gazette pages, from the Federal Ministry of Agriculture, Water Management and Forestry's PDF linked on its page 'Veterinarstvo pravilnici' (https://fmpvs.gov.ba/veterinarstvo-pravilnici/), vet-prav5512.pdf (pp. 76-, the Bosnian, Croatian and Serbian texts; the Bosnian text agrees line for line with the copy in vet-prav5512a.pdf). Paragraphs are not numbered: 'stav N' is the N-th paragraph as the gazette prints them, as the act counts them ('stava 1.' of čl. 3, 'člana 3. stav 1. tač. 9. i 10.' in čl. 4). Kept as printed: '1..' (čl. 5, 6), '3. od 2,5 do t 17 KM' (čl. 5 st. 1 b, the '5' missing; čl. 6 prints 'od 2,5 do 5 t'), the labels of čl. 3 numbered 1-11 and then 15, and the mixed 'Proračuna Federacije' and 'budžeta kantona' of čl. 8.",
+    "Gazette and end (MH-707): the act lists of Službene novine Federacije BiH 2009-2026 (gazette_toc.py --gazette fbih --match 'ZDRAVSTVENE PREGLEDE' --match SVJEDO --match 'STANJU ZIVOTINJA' --match 'VISINI NAKNAD' --match VETERINARSTV; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and stay unchecked; MH-707) show 55/12 (27. 6. 2012) and the rulebook it replaced (18/09), and no amending or repealing act.",
+    "Not ingested: the forms annexed to the act (Obrazac 3, the certificate for subsidies and the report on issued certificates), which hold no provision.",
+    "'veterinarsko-zdravstven…' printed with its hyphen at a line end, which pdf_text drops, restored (1×).",
+    "Čl. 3: the table of amounts set back to its rows, a label and its amount on one baseline as the page prints them (pdf_text gives each group's labels and then its amounts on one line); the column header 'Visina naknade' (two lines) and the unit 'KM' printed beside it are joined to the row '1. Kopitari', the 'KM' beside the bees' first amount to that row; the labels' numbering 1-11, 15 is as printed."
+  ],
+  "published": {
+    "issue": "55/12",
+    "date": "2012-06-27",
+    "source": "the gazette page head of 55/12 ('Srijeda, 27. 6. 2012.') in the Ministry's PDF (vet-prav5512.pdf), MH-707"
+  }
+}
