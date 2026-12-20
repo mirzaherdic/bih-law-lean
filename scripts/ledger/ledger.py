@@ -159,7 +159,7 @@ def corpus_acts(root: Path) -> dict[str, dict]:
 def prior_findings(root: Path, acts: dict[str, dict]) -> dict[str, list[str]]:
     """Findings whose norms cite an act (matched by title and legal order); informational, never a coverage state."""
     def jur_key(j: str) -> str:
-        return j.lower().replace("canton:", "canton-").replace(" ", "-")
+        return j.lower().replace("canton:", "canton-").replace(" ", "-").translate(str.maketrans("čćšžđ", "ccszd"))  # MH-176: corpus/canton-zenicko-dobojski
     by_title: dict[tuple[str, str], str] = {}
     for rel, a in acts.items():
         by_title[(jur_key(a["jurisdiction"]), a["title"].strip().lower())] = rel

@@ -337,6 +337,10 @@ COUNTED_UNITS = {
     "kg": r"kg|kilogram(?:a|i|u|ima)?",
     "tona": r"ton(?:a|e|u|i|ama)?|t",
     "litra": r"lit(?:ar|ra|re|ri|ru|ara|rima)",
+    # MH-176: failing grades as the ZDK primary law counts them ('jednu ili dvije nedovoljne ocjene', 'ocjena
+    # nedovoljan (1)', 'tri i više nedovoljnih ocjena', 'dvije nedovoljne zaključne brojčane ocjene')
+    "nedovoljna ocjena": r"ocjen(?:a|e|u|i|ama)\s+nedovoljan|nedovoljn(?:a|e|ih|u|im|ima)\s+"
+                         r"(?:(?:zaključn|brojčan)\w*\s+){0,2}ocjen(?:a|e|u|i|ama)",
 }
 EPOCH_UNIT = re.compile(r"^dan od (\d{1,2})\.(\d{1,2})\.(\d{4})$")  # a date: days counted from the stated epoch
 NUM_ONES = {"jedan": 1, "jedna": 1, "jedno": 1, "jednog": 1, "jednu": 1, "jedne": 1, "jednoj": 1, "jednom": 1,
@@ -406,16 +410,19 @@ def counted_amounts(text: str, unit: str) -> list[tuple[int, int]]:
 
 _NUM = rf"({NUMBER_DIGITS}|{NUMBER_WORDS})"
 _QUAL = r"(?:(?:navršen|pun)\w*\s+)?"
+# MH-176: an 'i više' / 'ili više' between the count and its unit word ('tri i više nedovoljnih ocjena', 'jednu ili
+# više ocjena nedovoljan'); the endpoint it gives is read by `endpoint_at`
+_INFIX = r"(?:(?:i|ili)\s+(više|manje)\s+)?"
 
 
 def count_re(unit: str) -> re.Pattern:
     """A count of a counted unit: a number, then (after 'navršenih'/'punih') a word naming the unit."""
-    return re.compile(rf"(?<![\w.,]){_NUM}\s+{_QUAL}(?:{COUNTED_UNITS[unit]})\b", re.I)
+    return re.compile(rf"(?<![\w.,]){_NUM}\s+{_INFIX}{_QUAL}(?:{COUNTED_UNITS[unit]})\b", re.I)
 
 
 def range_re(unit: str) -> re.Pattern:
     """A range whose unit word follows only its second number: group 1 is the first number."""
-    return re.compile(rf"(?<![\w.,]){_NUM}(?:\s*[-–]\s*|\s+(?:do|i)\s+)(?=(?:{NUMBER_DIGITS}|{NUMBER_WORDS})\s+{_QUAL}"
+    return re.compile(rf"(?<![\w.,]){_NUM}(?:\s*[-–]\s*|\s+(?:do|i|ili)\s+)(?=(?:{NUMBER_DIGITS}|{NUMBER_WORDS})\s+{_QUAL}"
                       rf"(?:{COUNTED_UNITS[unit]})\b)", re.I)
 
 
@@ -470,8 +477,15 @@ def endpoint_at(text: str, pos: int, unit: str) -> str | None:
     if got is None and not EPOCH_UNIT.match(unit):
         m = count_re(unit).match(text, pos)
         post = POSTFIX_ENDPOINT.match(text, m.end()) if m else None
-        if post:
+        if m and m.group(2):  # MH-176: 'tri i više nedovoljnih ocjena', 'jednu ili više ocjena …'
+            got = "le" if m.group(2).lower() == "manje" else "ge"
+        elif post:
             got = "le" if re.match(r"manje|kraće|mlađ", post.group(1), re.I) else "ge"
+        elif m is None and re.match(rf"{_NUM}\s+ili\s+(?:{NUMBER_DIGITS}|{NUMBER_WORDS})\s+{_QUAL}"
+                                    rf"(?:{COUNTED_UNITS[unit]})\b", text[pos:], re.I):
+            got = "ge"  # MH-176: the lower end of a whole-count alternative 'jednu ili dvije ocjene' (1 to 2)
+        elif re.search(rf"(?<![\w.,]){_NUM}\s+ili\s+$", text[:pos], re.I):
+            got = "le"  # … and its upper end
     return got
 
 
@@ -1067,7 +1081,9 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
             problems.append(f"{sch['id']}: {key} '{sch[key]}' differs from meta.json '{want}'")
     if sch["jurisdiction"].startswith("canton-"):
         name = sch.get("canton_name") or ""
-        if "canton-" + name.lower().replace(" ", "-") != sch["jurisdiction"]:
+        # MH-176: the directory name drops the diacritics ('Zeničko-dobojski' is canton-zenicko-dobojski)
+        folded = name.lower().replace(" ", "-").translate(str.maketrans("čćšžđ", "ccszd"))
+        if "canton-" + folded != sch["jurisdiction"]:
             problems.append(f"{sch['id']}: a canton's schedule needs canton_name matching {sch['jurisdiction']}")
     norms = norms_index(sch["act_dir"], root)
     evid = [e for m in sch["measures"] for e in measure_quotes(m)] + [o for o in sch.get("outside", [])]

@@ -11343,6 +11343,187 @@
       "known": []
     },
     {
+      "id": "zdk-os-53",
+      "title": "ZDK Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7: whether a pupil of grades II–IX moves up, repeats or completes elsewhere, by grade and number of failing grades at the end of the second half-year",
+      "module": "BihLaw.Discovery.ZdkOs53",
+      "rules": 5,
+      "features": [
+        {
+          "field": "grade",
+          "kind": "enum",
+          "values": [
+            "g23",
+            "g45",
+            "g68",
+            "g9"
+          ],
+          "article": "čl. 50 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 53 st. 1",
+          "status": "unsupported",
+          "why": "the make-up exam is a step before the decision, not a decision of the outcome type; a pupil who fails it is sent to repeat by st. 5 second limb (outside too), or by st. 6 for grade IX"
+        },
+        {
+          "article": "čl. 53 st. 4",
+          "status": "unsupported",
+          "why": "an ordinal ('po treći put'), how many times the pupil has met the condition of st. 2 or 3, not a count of failing grades; read: it takes the third-time pupil out of st. 2 and 3 and sends it to repeat, the outcome st. 5 also gives, so it removes no collision for a pupil who meets the condition for the first time"
+        },
+        {
+          "article": "čl. 53 st. 5",
+          "status": "unsupported",
+          "why": "the result of the make-up exam is not a count; the second limb of st. 5"
+        },
+        {
+          "article": "čl. 53 st. 8",
+          "status": "unsupported",
+          "why": "parallel music schools: a failing grade in one named subject, not a count; another kind of school"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 53 st. 2",
+                "čl. 53 st. 5"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "grade": "g23"
+                },
+                "point": [
+                  3
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "grade": "g23"
+                },
+                "point": [
+                  1
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "grade": "g45"
+                },
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0698",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 53 st. 5",
+                "čl. 53 st. 7"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "grade": "g9"
+                },
+                "point": [
+                  3
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 53 st. 7",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "grade": "g23"
+                },
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0698",
+          "role": "positive control (found by reading, MH-176)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
+      "id": "zdk-ss-97",
+      "title": "ZDK Zakon o srednjoj školi čl. 97 st. 1 and 3: make-up exam or repeating the grade, by the number of failing grades at the end of the second half-year",
+      "module": "BihLaw.Discovery.ZdkSs97",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 97 st. 2",
+          "status": "unsupported",
+          "why": "the result of the make-up exam is not a count; it follows st. 1"
+        },
+        {
+          "article": "čl. 97 st. 4",
+          "status": "unsupported",
+          "why": "how many grades a pupil has repeated, another measure (an ordinal limit on repeating), read in the record"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zjn-108",
       "title": "ZJN čl. 108 st. 1 and 5: appeal fee by the estimated value of the procurement, or when that value is unknown or not published",
       "module": "BihLaw.Discovery.Zjn108",

@@ -1,0 +1,194 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+  "act": "Zakon o osnovnoj školi",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+  "version": "3/18 as published (never amended, meta.json)",
+  "id": "zdk-os-53",
+  "module": "ZdkOs53",
+  "title": "ZDK Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7: whether a pupil of grades II–IX moves up, repeats or completes elsewhere, by grade and number of failing grades at the end of the second half-year",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A pupil of a regular primary school in grades II to IX (numerical grading, čl. 50 st. 2 and 4) at the end of the teaching year, i.e. of the second half-year (čl. 30), by the band of grades the paragraphs of čl. 53 name and the number of failing grades ('nedovoljan (1)')."
+  },
+  "measures": [
+    {
+      "field": "fails",
+      "name": "broj nedovoljnih ocjena na kraju drugog polugodišta",
+      "unit": "nedovoljna ocjena",
+      "evidence": {
+        "article": "čl. 53 st. 5",
+        "quote": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "grade",
+      "kind": "enum",
+      "type": "Grade",
+      "name": "razred koji učenik pohađa (II–IX)",
+      "evidence": {
+        "article": "čl. 50 st. 4",
+        "quote": "Ocjenjivanje od II do IX razreda je brojčano."
+      },
+      "values": [
+        {
+          "ctor": "g23",
+          "label": "II i III razreda",
+          "evidence": {
+            "article": "čl. 53 st. 2",
+            "quote": "učenici II i III razreda"
+          }
+        },
+        {
+          "ctor": "g45",
+          "label": "IV i V razreda",
+          "evidence": {
+            "article": "čl. 53 st. 3",
+            "quote": "Učenik IV i V razreda"
+          }
+        },
+        {
+          "ctor": "g68",
+          "label": "od VI do VIII razreda",
+          "evidence": {
+            "article": "čl. 53 st. 1",
+            "quote": "Učenik od VI do VIII razreda"
+          }
+        },
+        {
+          "ctor": "g9",
+          "label": "devetog razreda",
+          "evidence": {
+            "article": "čl. 53 st. 6",
+            "quote": "Učenik devetog razreda"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Decision",
+    "doc": "what happens to the pupil at the end of the second half-year: moves up, repeats the grade, or does not repeat and completes the education begun by exams under the Zakon o obrazovanju odraslih",
+    "values": [
+      {
+        "ctor": "prevodi",
+        "label": "u naredni razred"
+      },
+      {
+        "ctor": "ponavlja",
+        "label": "upućuje se da ponovi razred"
+      },
+      {
+        "ctor": "zavrsava",
+        "label": "završava započeto obrazovanje"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 53 states no domain of its own; a gap search would list the pupils of grades VI–IX with one or two failing grades, whom st. 1 sends to the make-up exam (a step before the decision, outside the grid; st. 5 second limb then decides), and pupils with no failing grade, whose moving up čl. 53 does not address; neither is a defect of the article",
+  "rules": [
+    {
+      "cite": "čl. 53 st. 2",
+      "norm": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli#cl-53-2",
+      "given": [
+        ["grade", "g23", "učenici II i III razreda"]
+      ],
+      "when": [
+        ["ge", "fails", 1]
+      ],
+      "out": "prevodi",
+      "evidence": "učenici II i III razreda koji na kraju nastavne godine imaju jednu ili više ocjena nedovoljan (1) prevode se u naredni razred."
+    },
+    {
+      "cite": "čl. 53 st. 3",
+      "norm": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli#cl-53-3",
+      "given": [
+        ["grade", "g45", "Učenik IV i V razreda"]
+      ],
+      "when": [
+        ["ge", "fails", 1],
+        ["le", "fails", 2]
+      ],
+      "out": "prevodi",
+      "evidence": "Učenik IV i V razreda koji na kraju drugog polugodišta ima jednu ili dvije ocjene nedovoljan (1) prevodi se u naredni razred."
+    },
+    {
+      "cite": "čl. 53 st. 5",
+      "norm": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli#cl-53-5",
+      "when": [
+        ["ge", "fails", 3]
+      ],
+      "out": "ponavlja",
+      "evidence": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena i učenik koji ne položi popravni ispit upućuje se da ponovi razred."
+    },
+    {
+      "cite": "čl. 53 st. 6",
+      "norm": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli#cl-53-6",
+      "given": [
+        ["grade", "g9", "Učenik devetog razreda"]
+      ],
+      "when": [
+        ["ge", "fails", 1],
+        ["le", "fails", 2]
+      ],
+      "out": "zavrsava",
+      "evidence": "Učenik devetog razreda koji ima jednu ili dvije nedovoljne zaključne brojčane ocjene ili ne položi popravni ispit, odnosno ne pristupi popravnom ispitu, ne ponavlja razred već završava započeto obrazovanje u istoj školi"
+    },
+    {
+      "cite": "čl. 53 st. 7",
+      "norm": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli#cl-53-7",
+      "given": [
+        ["grade", "g9", "Učenik devetog razreda"]
+      ],
+      "when": [
+        ["gt", "fails", 2]
+      ],
+      "out": "zavrsava",
+      "evidence": "Učenik devetog razreda koji ima više od dvije nedovoljne zaključne brojčane ocjene ne ponavlja razred, već završava započeto obrazovanje u istoj školi"
+    }
+  ],
+  "readings": [
+    "Measure: the number of failing grades ('nedovoljan (1)', 'nedovoljne ocjene', 'nedovoljne zaključne brojčane ocjene': the final numerical grades of the year, čl. 50 st. 2) at the end of the teaching year, a whole count. 'jednu ili više' is at least one (ge 1), 'jednu ili dvije' one to two (ge 1, le 2: a whole count that is one or two), 'tri i više' at least three (ge 3), 'više od dvije' above two (gt 2).",
+    "'Na kraju nastavne godine' (st. 2) and 'na kraju drugog polugodišta' (st. 3, 5) are one moment: the teaching year ends with the second half-year (čl. 30). St. 6 and 7 name no moment; they speak of the final grades of grade IX, read at the same moment.",
+    "Grade bands: the feature takes the bands the paragraphs name (II–III, IV–V, VI–VIII, IX). Grade I is left out of the situation for every rule alike: its assessment is descriptive and it has no numerical failing grades (čl. 50 st. 3), so st. 5 cannot reach it and st. 2 reaches it by another condition ('postignuća … nisu zadovoljavajuća').",
+    "The outcome is the decision at the end of the year: moving up (st. 2, 3), repeating (st. 5), or not repeating and completing by exams under the Zakon o obrazovanju odraslih (st. 6, 7). Two different decisions for one pupil clash (Outcomes.exact). St. 6 and 7 are read as special rules for grade IX with an express negation of repeating ('ne ponavlja razred'); whether such a collision with st. 5 is settled is the grid's priority verdict (a strictly narrower condition)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 53 st. 1",
+      "quote": "upućuje se na popravni ispit u augustovskom ispitnom roku",
+      "status": "unsupported",
+      "why": "the make-up exam is a step before the decision, not a decision of the outcome type; a pupil who fails it is sent to repeat by st. 5 second limb (outside too), or by st. 6 for grade IX"
+    },
+    {
+      "article": "čl. 53 st. 4",
+      "quote": "koji po treći put stekne uslov za prevođenje u naredni razred ponavlja razred koji je posljednji pohađao",
+      "status": "unsupported",
+      "why": "an ordinal ('po treći put'), how many times the pupil has met the condition of st. 2 or 3, not a count of failing grades; read: it takes the third-time pupil out of st. 2 and 3 and sends it to repeat, the outcome st. 5 also gives, so it removes no collision for a pupil who meets the condition for the first time"
+    },
+    {
+      "article": "čl. 53 st. 5",
+      "quote": "učenik koji ne položi popravni ispit upućuje se da ponovi razred",
+      "status": "unsupported",
+      "why": "the result of the make-up exam is not a count; the second limb of st. 5"
+    },
+    {
+      "article": "čl. 53 st. 8",
+      "quote": "imaju nedovoljnu ocjenu iz glavnog predmeta (instrumenta) ne mogu nastaviti dalje školovanje u školi",
+      "status": "unsupported",
+      "why": "parallel music schools: a failing grade in one named subject, not a count; another kind of school"
+    }
+  ],
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0698",
+      "pair": ["čl. 53 st. 2", "čl. 53 st. 5"],
+      "role": "positive control (found by reading, MH-176)"
+    }
+  ]
+}
