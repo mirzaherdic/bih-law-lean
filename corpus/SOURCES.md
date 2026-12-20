@@ -213,3 +213,4 @@ file and a row here.
 | Zeničko-dobojski kanton: education laws (MH-175) | `canton-zenicko-dobojski` |
 | Zeničko-dobojski kanton: health care laws (MH-177) | `canton-zenicko-dobojski` |
 | Zeničko-dobojski kanton: spatial planning and construction (MH-181) | `canton-zenicko-dobojski` |
+| Zeničko-dobojski kanton: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
