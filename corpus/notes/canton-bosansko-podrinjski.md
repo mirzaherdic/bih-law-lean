@@ -7,3 +7,96 @@ MH-188). Each section names its acts' directories under `corpus/`.
 ## Internal affairs laws (MH-188)
 
 The BPK Zakon o unutrašnjim poslovima (MH-188; 6/15, `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde`) and Zakon o policijskim službenicima (13/19 with 7/20 and 11/21, `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde`), read for the candidate search: the words 11/21 wrote are in Cyrillic (the amending law is printed only in Cyrillic), so a search for a Latin word misses the provisions it changed (čl. 57 st. (1), 62, 63, 66 st. (2), 82, 86, 89 st. (5), 112 st. (8), 119 st. (1) tač. e), 120 st. (5), 122, 123, 136, 138, 139). 11/21 relettered čl. 119 st. (1) (items m) to gg) became n) to hh), a new item m) split off the former l)) but left the provisions that count by those letters as they were: čl. 119 st. (2) gives 25 points for 'l) do r)' and 30 for 's) do gg)', and čl. 125 st. (1) allows termination of employment for 'tačke od l) do gg)', so item hh) (the former gg)) is in neither and item s) (the former r)) changed group; items m) and z) both name the use of means of coercion contrary to the Law. Also 11/21: čl. 112 st. (8) now reads 'koji су troškovi za putovanje' (the 'nisu' replaced by 'су'), čl. 139 st. (2) 'u roku od 30 дана dana', čl. 87 st. (1) tač. c) and d) lost 'najmanje' before '180 ECTS' but not before '240 ECTS', and čl. 89 st. (5) still scores 'po kriterijma … iz člana 85. stav (2)' (the general test; the criteria are in čl. 86 st. (2)). As printed and worth a reader's eye: police law čl. 54 st. (5) cites 'opći uvjeti iz člana 54.' (its own article; st. (1) meant); čl. 75 st. (5) 'Raspolaganje iz stava (2)' (st. (3) places the officer at disposal), st. (6) 'u vremenu iz stava (4)' (the period is in st. (5)), st. (9) gives an appeal against the decision 'iz stava (7)', which has its own appeal clause, and st. (10) repeats st. (7); čl. 112 st. (7) and (8) cite 'stava (4)' and '(7)' for the schedule of st. (6) and the change of st. (7) (already off before 11/21 deleted st. (3)); čl. 146 lists the repealed law with 10/18 in its first, unnumbered paragraph and without it in st. (1). Interior law: čl. 6 st. (3) 'iz stava (1) ovog Zakona' (čl. 6 st. (1) meant); čl. 28 st. (3) limits to two consecutive terms the members 'iz stava (2)' (the paragraph on the term; st. (1) appoints them); čl. 38 st. (3) cites 'člana 36. Stav (3) tačka c)' (st. (4) tač. c) meant; LINT entry); čl. 44 st. (5) allows an objection to the decision 'iz stava (3)' (the assessment is decided under st. (4)); čl. 58 st. (2) cites 'članom 26. stav (1) tačke a), c), d), …' where čl. 26 numbers no paragraph; čl. 81 tač. e) names a decree on the Public Complaints Board under 'član 62. stav (2)', a one-paragraph article (LINT entry); čl. 22 st. (3) letters its items without 'd)'.
+
+## Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju`
+
+- The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,
+  8/22, 11/24 and 7/26 applied) numbers paragraphs '(1)' and lists items with dashes (most lists: no `tač.` form, the
+  paragraph is the unit), 'a)' (`tač. a` …: čl. 1 st. (1), čl. 109 st. (1) and (5), čl. 118a st. (2) and a few more) or
+  '1.' (čl. 2 st. (1) and a few lists of documents: no `tač.` form). Čl. 2 st. (1) holds the lead-in and the 50
+  definitions printed '1.' to '50.': one norm per definition on `čl. 2 st. 1` (ids `#cl-2-1`, `#cl-2-1.2`, …), the
+  definition's number named in `action` ("(definition 12) building land is …"). A dash or '1.' list gets one norm per
+  item on its paragraph, the item named in `action` ("(indent 3) …", "(item 4) …"), unless the items are a list of
+  what a document contains, a request must enclose or a body decides, read whole: then one norm whose `action` names
+  every item, with a `covered` record in `coverage.jsonl`. An unnumbered line after a numbered paragraph is a line of
+  that paragraph and is cited there (as for the ZDK and TK laws, MH-181, MH-172).
+- Addressees (the ZDK words of MH-181 in the forms of this law): `Assembly (Skupština Kantona)`, `government (Vlada
+  Kantona)`, `Ministry (Ministarstvo)` (the Ministarstvo za urbanizam, prostorno uređenje i zaštitu okoline), `minister
+  (ministar)`, `Federal Ministry (Federalno ministarstvo prostornog uređenja)`, `Canton (Kanton)`, `local
+  self-government unit (jedinica lokalne samouprave)` (also for 'općina', 'grad'), `municipal council (općinsko vijeće,
+  predstavnički organ jedinice lokalne samouprave)`, `municipal head (načelnik)`, `competent local service (nadležna
+  služba jedinice lokalne samouprave, služba uprave za prostorno uređenje)`, `competent authority (nadležni organ)`,
+  `holder of preparation (nosilac pripreme)`, `maker of the plan (nosilac izrade)`, `plan council (savjet plana)`,
+  `professional commission (stručna komisija)`, `investor (investitor)`, `designer (projektant)`, `auditor of the design
+  (revident)`, `contractor (izvođač)`, `site manager (voditelj građenja)`, `supervising engineer (nadzorni inžinjer)`,
+  `technical inspection commission (komisija za tehnički pregled)`, `engineering chamber (inžinjerska komora)`,
+  `urban-planning and building inspector (urbanističko-građevinski inspektor)` (`cantonal …` or `municipal …` where the
+  text says so; `inspector (inspektor)` where it names no kind), `distribution system operator (Operator distributivnog
+  sistema)` (čl. 118a), `owner of the building (vlasnik građevine)`, `user of the building (korisnik građevine)`,
+  `party (stranka)`, `interested person (zainteresovano lice)`, `interested party (zainteresovana strana)`, the fined or
+  punished persons of the penal provisions (`legal person (pravno lice)`, `enterprise or other legal person (preduzeće
+  ili drugo pravno lice)`, `responsible person in the legal person (odgovorno lice u pravnom licu)`, `natural person
+  (fizičko lice)`, `individual entrepreneur (samostalni privrednik)`, …), `any person` for passive duties that name no
+  actor, and the document or term itself for what a plan, permit or definition is or contains (`spatial plan of the
+  Canton (Prostorni plan Kantona)`, `location information (lokacijska informacija)`, `urban planning consent
+  (urbanistička saglasnost)`, `building permit (odobrenje za građenje)`, `use permit (odobrenje za upotrebu)`, `main
+  design (glavni projekat)`, …). `addressee`, `action` and `conditions` are in English; `quote` is copied verbatim from
+  `articles.jsonl`.
+- Penal provisions (čl. 164–182): one `prohibition` norm per conduct (each dash item of the paragraph, or the paragraph
+  where it lists none), the range of the person the paragraph fines in `fine_min_km` / `fine_max_km`, `refs` the
+  article the conduct cites; the further persons fined for the same offences ("Za prekršaj iz prethodnog stava kaznit
+  će se i odgovorno lice …") are norms on the paragraph that names them. Čl. 164 (criminal offences, 'krivična djela')
+  refers to the criminal law and sets no penalty of its own.
+- Value keys as for the ZDK law (MH-181): `deadline_days`, `deadline_months`, `deadline_years`, `deadline_date` (a date
+  in digits, "2027-12-31"), `deadline_from`, `fine_min_km`, `fine_max_km`, `area_max_m2`, `height_max_m`,
+  `volume_max_m3`, `distance_min_m`, `period_years`, `term_years`, `count_min`, `count_max`, `percent_min` / `_max`,
+  `experience_min_years`, `population_min`, and others in the same form where one provision needs them.
+- Validity: the law 15/09 entered into force on 6. 1. 2010 (its čl. 194, the eighth day after 29. 12. 2009); the
+  consolidated text's čl. 194 ('danom objavljivanja') is the consolidated text's own (7/13, 30. 5. 2013). Deadlines
+  counted from the law's entry into force (čl. 183–192) carry `deadline_from` "entry into force of the law (6. 1. 2010,
+  15/09 čl. 194)". A provision an amending law wrote carries the condition "as inserted by 16/13 (in force 8. 1.
+  2014)" (čl. 118a; čl. 180 st. (3)), "as amended by 6/15 (in force 3. 7. 2015)" (the last sentence of čl. 115 st. (7);
+  the first indent of čl. 156 st. (1); the first two indents of čl. 157 st. (1); čl. 188 st. (2)), "as replaced by 7/26
+  (in force 12. 6. 2026)" (čl. 109) and, for the deadline of čl. 188 st. (1) ('do 31. 12. 2027. godine'), "as amended by
+  7/26 (in force 12. 6. 2026)".
+- Further value keys used where one provision needs them: `urban_core_population_min`, `damage_percent_min`,
+  `storeys_above_ground_max`, `storeys_max`, `area_min_ha`, `area_max_ha`, `capacity_max_mw`, `budget_share_percent`,
+  `deadline_annual` with `count_per_year` (čl. 52–54), `deadline_days_min`, `deadline_days_max`, `land_class_min` /
+  `_max`, `experience_min_years_engineer`, `adaptable_flats_per_ten_min`, `dwelling_units_more_than`, the size limits
+  of čl. 109 (`canopy_area_max_m2`, `cistern_volume_max_m3`, `retaining_wall_height_max_m`, `hearth_area_max_m2`, …),
+  `built_after_year`, `built_before_year`, `inspection_period_days`, `extension_months`, `extension_years`,
+  `count_copies`, `deadline_event` (a string: čl. 129a st. (2)), `cutoff_date_gorazde`, `cutoff_date_foca_ustikolina`,
+  `cutoff_date_pale_praca` (čl. 135 st. (1)), `duration_max_months`, `extension_max_months`, `duration_max_years`,
+  `count_min_per_type_of_works`. Deadlines the text counts from the law's adoption ('od dana donošenja / usvajanja ovog
+  Zakona': čl. 86 st. (3), čl. 183 st. (3), čl. 192 st. (3)) carry `deadline_from` "adoption of the law …", not its
+  entry into force. Paragraphs that fine a legal and a natural person for the same items (čl. 169 st. (1), 176, 177,
+  181, 182) have one norm per item with the legal person's range and one norm on the paragraph with the natural
+  person's range.
+- Read in MH-190 and kept as printed (cross-references that do not point where the context leads, not corrected):
+  čl. 20 st. (1) 'osim ako nosilac izrade planskog dokumenta nije stručno-upravna organizacija' (the negation reads
+  reversed; the norm states the evident sense and says so); čl. 41 st. (2) 'Zavod iz prethodnog člana' for the
+  institute of st. (1); čl. 48 st. (2) cites čl. 53 for the programme of measures of čl. 54 and speaks of a two-yearly
+  analysis where čl. 53 and 54 are annual; čl. 22 st. (3) a four-year report where čl. 53 st. (1) asks for an annual
+  one; čl. 30 st. (5) 'Savjet', a body the law does not set up; čl. 70 st. (1) 'člana 69. tačke (5) i (8)' for
+  paragraphs; čl. 73 st. (1) and čl. 118 st. (1) cite čl. 69 st. (8) for the neighbours' rights of čl. 69 st. (9);
+  čl. 101 st. (3) cites 'član 20. stav 2.' for an exemption that paragraph does not hold; čl. 123 st. (4) cites čl. 76
+  st. (4), a duty of the authority, for the investor's duty of čl. 76 st. (2); čl. 129b st. (3) names the rulebook on
+  energy certification (SN FBiH 28/10) for persons who test building parts; čl. 126 st. (3) 'zakon o obaveznim
+  odnosima'; čl. 160 st. (4) cites čl. 156 st. 3 for the regulation of čl. 156 st. (4); čl. 174 cites čl. 98 st. (2)
+  and (5), of which only st. (5) concerns a natural person; čl. 185 st. (1) cites čl. 27 st. (2) for a transfer of
+  competence; 6/15's sentence in čl. 115 st. (7) cites the indents 5 and 8 of čl. 109 st. (1), which since 7/26 has
+  items a) and b) (the norm's `refs` name `čl. 109 st. 1 tač. a` and `tač. b` and its conditions say so). Gaps and
+  misprints: čl. 140 runs (1), (2), (4) (no (3) printed); čl. 163 st. (2) starts 'poduzimanju mjera' (a first word, such as
+  'O', seems missing); čl. 171 st. (1) third indent '… tehničkih svojstava građevine, projekat ili zbog neusklađenosti
+  pojedinih projekata' (words missing) and its first indent opens a parenthesis it does not close; čl. 2 st. (1)
+  definition 24 lists three kinds of protection, the last ending in ';'; 'zaštitini' (čl. 14 st. (4)), 'jednice' (čl. 21
+  st. (4)), 'ekspolatacije' (čl. 29 st. (2)), 'područima' (čl. 33 st. (8)), 'nosica pripreme' (čl. 43 st. (1), (16)),
+  'janura', 'jedninice' (čl. 52 st. (1)), 'upustvo' (čl. 67 st. (7)), 'organičenim' (čl. 76 st. (1)), 'destruktrivnog'
+  (čl. 89 st. (1)), 'eleboratom' (čl. 99 st. (1)), 'nedostakte' (čl. 100 st. (4)), 'Komora ja' (čl. 104 st. (2)),
+  'nostrifkaciji' (čl. 107), 'dokumantacije' (čl. 110, 111), 'fotkopija' (čl. 113 st. (2)), 'uređanja' (čl. 127 st.
+  (2)), 'učestovavala' (čl. 132 st. (5)), 'prosrornog' (čl. 153), 'novačnom' (čl. 165 st. (2), čl. 180 st. (1)), 'kazni
+  će se' (čl. 174). The law also says 'građevinska dozvola' and 'upotrebna dozvola' in places (čl. 2 st. (1) def. 16,
+  čl. 6 st. (5), čl. 55 st. (5), čl. 110, 115, 117, 118a, 132, 140) for its 'odobrenje za građenje' and 'odobrenje za
+  upotrebu'.

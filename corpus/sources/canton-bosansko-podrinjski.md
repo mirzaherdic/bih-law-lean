@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## Bosansko-podrinjski kanton Goražde: health care laws (MH-186)
+## BPK Goražde: health care laws (MH-186)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, health. **No act ingested: the canton has no health care law.**
 The issue was closed as Canceled. Searched on 2026-12-20.
@@ -51,7 +51,7 @@ Bosnian, Croatian and Serbian (Cyrillic) one after another. The issues of 2005�
 2014 nos. 5 and 15, 2015 no. 3, 2019 no. 3, 2021 no. 12 and 2022 no. 1 `pdf_text.py` stops in its footnote step
 (StopIteration) and `--raw` reads them.
 
-## Bosansko-podrinjski kanton Goražde: education laws (MH-184)
+## BPK Goražde: education laws (MH-184)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, education. Recipe: `scripts/corpus/bpk_education.py`; edit lists
 `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-osnovnom-odgoju-i-obrazovanju.json` (15 edits) and
@@ -118,7 +118,7 @@ Quirks:
 - **Printing slips kept** are listed in each act's `meta.json` notes (e.g. the primary law's Serbian edition numbers a
   paragraph '(5)' inside the word 'домаће' in čl. 11; the secondary law prints the label 'и)' inside 'полицијска' in čl. 57).
 
-## Bosansko-podrinjski kanton Goražde: internal affairs laws (MH-188)
+## BPK Goražde: internal affairs laws (MH-188)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, internal affairs. Recipe: `scripts/corpus/bpk_internal_affairs.py` (the
 layout functions of `zdk_education.py` and `usk_education.py`); edit list
@@ -166,3 +166,45 @@ Quirks:
   own; three line breaks inside citations are rejoined (13/19 čl. 59, 75, 112).
 - 6/15 prints the heading of čl. 81 as '81.' (no 'Član'); 13/19 prints the titles of čl. 40 and 42 without a closing
   parenthesis, and cuts čl. 46 st. (1) tač. d) and čl. 57 st. (1) tač. b) off mid-word (what 2/21 and 7/20 correct).
+## BPK Goražde: spatial planning and construction (MH-190)
+
+Roadmap phase 5, Bosansko-podrinjski kanton Goražde, spatial planning and construction. Recipe:
+`scripts/corpus/bpk_spatial.py` (reads the issues with `zdk_education.py`); edit list
+`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-prostornom-uredjenju-i-gradjenju.json` (12 edits). Searched
+on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde | Prečišćeni tekst 7/13 (items 521 and 521a; established by the Assembly's Ustavna i zakonodavno-pravna komisija on 28. 5. 2013 from 15/09 and 4/13), Zakon o izmjenama i dopunama 16/13 (item 1035: new čl. 118a, čl. 180 st. (3)), Zakon o izmjenama i dopunama 6/15 (item 325: čl. 115 st. (7), 156, 157, 188), Zakon o izmjeni 7/17 (item 432, Cyrillic only: čl. 188 st. (1)), Zakon o izmjeni 8/22 (item 716, Cyrillic only: čl. 188 st. (1)), Zakon o izmjeni i dopuni 11/24 (item 1298: čl. 109 st. (5), čl. 188 st. (1)), Zakon o izmjenama 7/26 (item 630: čl. 109 replaced, čl. 188 st. (1)) | **Ingested**, the six amending laws applied; 198 articles. One law for both fields; the law 15/09 (čl. 193) repealed the Zakon o prostornom uređenju 8/04 and the Zakon o građenju |
+| Zakon o prostornom uređenju i građenju (15/09), Zakon o izmjenama i dopunama (4/13) | 15/09 item 1331 (Assembly, 31st session, 24. 12. 2009; published 29. 12. 2009), 4/13 item 259 | Not ingested separately: both are in the consolidated text 7/13, which is the base |
+| Judgment of the Constitutional Court of the FBiH U-55/23 (13. 12. 2024) | 1/25, item 1 | Read: čl. 149 and 151 do not violate the City of Goražde's right to local self-government; no text changed |
+
+Files: the whole issues from the Government's archive (`https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/`):
+7/13 `media/images/2011/07/novine-07-13.pdf` (SHA-256 `aa07f836be0a63b4689deec2eb01d85d39ef5e6e883151d75813ff9ac1b9508e`),
+16/13 `novine-16-13.pdf` (`7a6455ad00da32b32bb7d06e87543ea78696816edb30c3ee53b9b1d2c68c6828`), 6/15 `novine-06-151.pdf`
+(`6bf1e418dc1d07fdeb76863211d0de685eae22c2f2dcc76d2f12e04ed5ec2324`), 7/17 `novine-7-17.pdf`
+(`01c5065852e2126b8f831e15e865702c105d7df94c13b0945ecfb3517b36c493`), 8/22 `media/images/2022/10/novine-08-22.pdf`
+(`e6a670ee0c59223e58ca54b06c6c3b6f887a1c8314c4d2fa7bd2e46708b0cac6`), 11/24 `media/images/2024/12/Broj-11-2.pdf`
+(`d6386c81ed2770b0a25be40b259ec77d633180644b6f35725211331f1d69512a`), 7/26 `media/images/2026/06/novine-7-26.pdf`
+(`a66666cc5a2e6128edd65b8466a8ade07c1cab8cf5e51f09322514e17f6e48a6`). The Assembly's list of laws
+(`https://bpkg.gov.ba/skupstina/3145/zakoni/`) posts the consolidated text as its own file
+(`media/images/2011/05/Zakon-o-prostornom-uređenju-i-građenju-BPK-Goražde-Prečišćeni-tekst-Sl-novine-BPK-7_13.pdf`, 75 pages)
+and the amending laws 16/13, 6/15, 7/17 and 8/22 as page extracts of the issues; it does not list 11/24 or 7/26.
+
+How the current version was found: the text of every issue in the archive from 2009 to 15/26 (257 files) searched for
+'prostorn… uređenj…' with 'zakon' nearby, for the titles of amending laws ('Zakon o izmjen…/dopun… … prostornom uređenju')
+in Latin and Cyrillic, and for the edits of čl. 188; the issues' tables of contents list each amending law. Each amending
+law cites those before it (7/26 čl. 1: '7/13 - prečišćeni tekst, 16/13 i 6/15, 7/17, 8/22 i 11/24'). Also found: the
+Assembly's decisions on amendments to the drafts (5/13, 1/14, 7/15), the drafts in the work programmes (Cyrillic 6/12, 4/14,
+5/17), and the judgment above. No other amending law or authentic interpretation. Not read: the issues after 15/26.
+
+Quirks: the Assembly's copy of the consolidated text is not the gazette text: its enacting clause leaves the session's
+date blank and its wording differs in some hundred places (a language edit: 'okoliš'/'okolina', 'nasljeđe'/'naslijeđe',
+'Sl. novine'/'Službene novine', word order); it prints the chapter title 'VII. GRADILIŠTE' over čl. 125, which the gazette
+leaves out. The gazette 7/13 divides about 500 words at line ends that it prints nowhere else inside a line, sometimes
+repeating the hyphen at the start of the next line ('do-' / '-kumenta'); the recipe decides those from the Assembly's
+copy, which breaks its lines elsewhere (joined word inside a line: a division; hyphenated: a compound), and lists the
+rest (read on the page). The running header can share a line with a column's first line ('… čiji Broj 7 – strana 1194',
+čl. 188): cut off. The consolidated text ends with its čl. 194 and no signature: the act is cut at the next item number
+(522). The issues 7/17 and 8/22 print the Assembly's acts in Cyrillic only; 6/15 and 11/24 run over the issue's first page,
+whose masthead lines are dropped.

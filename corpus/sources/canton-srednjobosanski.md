@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Srednjobosanski kanton / Kanton Središnja Bosna (`canton-srednjobosanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## Srednjobosanski kanton: education laws (MH-193)
+## SBK: education laws (MH-193)
 
 Roadmap phase 5, Srednjobosanski kanton, education. Recipe: `scripts/corpus/sbk_education.py`. Searched on 2026-12-20.
 
