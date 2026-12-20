@@ -5931,6 +5931,130 @@
       }
     },
     {
+      "schedule": "tk-zpug-106",
+      "pair": [
+        "čl. 93 st. 7",
+        "čl. 106 st. 4"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "ministarstvo": true,
+          "pomocni": true,
+          "stambeni300": false,
+          "poljoprivredni400": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpug106",
+        "theorem": "BihLaw.Discovery.TkZpug106.genuine_c93_7_c106_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0694",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "amendment"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o prostornom uređenju i građenju čl. 93 st. 7 and čl. 106 st. 4: čl. 93 st. 7 and čl. 106 st. 4 both apply at  (ministarstvo = true, pomocni = true, stambeni300 = false, poljoprivredni400 = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+            "article": "čl. 93 st. 7",
+            "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+            "quote": "Reviziji projekta podliježu svi glavni i izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata, kao i projekti za koje odobrenje za građenje izdaje Ministarstvo, izuzev stambenih objekata razvijene bruto površine do 300m2 i jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2"
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+            "article": "čl. 106 st. 4",
+            "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+            "quote": "Revizija glavnog, odnosno izvedbenog projekta nije potrebna ako se radi o građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona, kao i za stambene objekte razvijene bruto površine do 300 m2, pomoćne objekte i jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpug-106: at  (ministarstvo = true, pomocni = true, stambeni300 = false, poljoprivredni400 = false) both čl. 93 st. 7 and čl. 106 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is the main or execution design of a building for which a building permit is to be issued (the subject of both paragraphs: 'glavni i izvedbeni projekti', 'Revizija glavnog, odnosno izvedbenog projekta'); designs of the works of čl. 109 st. 1, which need no building permit, are outside the situation type (see outside). Whether the Ministry issues the permit is a yes/no feature: the Ministry issues it where it set the preconditions (čl. 112 with čl. 62 st. 2), otherwise the city or municipal service does. 'Pomoćni objekt' is read with the definition the same 20/23 inserted (čl. 2 tač. 43: 'Pomoćni objekti (garaže, ljetne kuhinje, ostave i slično) su građevine koje posredno služe određenoj djelatnosti ili namjeni'); nothing in čl. 106 st. 4 limits it by area or by the authority that issues the permit. The areas are yes/no features: m2 is not a unit the grid takes, and both paragraphs name the same two bounds (300 m2 residential, 400 m2 simple agricultural), so no unit is converted and the bounds enter as the words of each paragraph. The features are independent: an auxiliary building may be one whose permit the Ministry issues (for instance in the road belt of a main road outside the urban area, čl. 62 st. 2 indent 4, or one the Government finances in full, the last indent), and the residential and agricultural features are false for it unless it is one of those buildings itself. The outcomes exclude each other for one design (Outcomes.exact): čl. 93 st. 7 makes the design subject to audit ('podliježu', a duty); čl. 106 st. 4 says the audit is not needed ('nije potrebna', a permission to proceed without it, on which čl. 113 st. 2 fourth indent and čl. 115 st. 4 rely). Neither paragraph names the other: čl. 93 st. 7 lists its own exceptions ('izuzev …') and 20/23 added 'pomoćne objekte' only to čl. 106 st. 4; čl. 106 st. 4 does not say 'izuzetno od člana 93.'. Both are provisions of one act, which posterior does not order (docs/method/formalizing.md). Not modelled: čl. 93 st. 7 (whether an auxiliary building that serves a business or production building (a storage of a factory) is itself a 'poslovni ili privredni objekat' is a reading the text does not settle; only the Ministry branch, which names the permit authority and not the kind of building, is put on the grid); čl. 106 st. 4 (the works of čl. 109 st. 1 need no building permit (čl. 108 st. 1), so no design of theirs is one 'za koje odobrenje za građenje izdaje Ministarstvo'; they are outside the situation type).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zpug-122",
+      "pair": [
+        "čl. 109 st. 1",
+        "čl. 122 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "privremena": true,
+          "do12": true
+        },
+        "point": [
+          91
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpug122",
+        "theorem": "BihLaw.Discovery.TkZpug122.genuine_c109_1_c122_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0693",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o prostornom uređenju i građenju čl. 109 st. 1 and čl. 122 st. 1: čl. 109 st. 1 and čl. 122 st. 1 both apply at dani korištenja od postavljanja = 91 dan (privremena = true, do12 = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+            "article": "čl. 109 st. 1",
+            "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+            "quote": "Odobrenje za građenje nije potrebno za: - pomoćne građevine namijenjene redovnoj upotrebi individualnog stambenog objekta, koje se grade na parceli za koju je izdato odobrenje za građenje, što podrazumijeva: individualne garaže, spremišta, drvarnice, bruto površine do 18 m2 i visine sljemena do 3 m, dogradnju ulaznog stepeništa u objekat, nadstrešnice, bunare za vodu, cisterne za vodu zapremine do 10 m3, septičke jame zapremine do 10 m3; - staklenik za bilje bruto površine do 30 m2 i visine vijenca do 4 m od nivoa okolnog terena; - montažne objekte i kioske površine do 12 m2"
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+            "article": "čl. 122 st. 1",
+            "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+            "quote": "Građevine za potrebe sajmova i javnih manifestacija, te privremene građevine koje će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpug-122: at dani korištenja od postavljanja = 91 dan (privremena = true, do12 = true) both čl. 109 st. 1 and čl. 122 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object or kiosk (the subject of čl. 109 st. 1 third indent), so that is the situation type, not a feature. Whether it is a temporary building is a feature: čl. 2 tač. 31 defines 'privremena građevina' as a building of montage-demontage construction placed temporarily on a location, naming kiosks among its examples ('za druge potrebe sukladno planu (kiosci, telefonske govornice, ljetne bašte, reklamni panoi i sl.)'), so a kiosk or montage object may be temporary or not. The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 109 st. 1 names an area, one bound ('površine do 12 m2', read as covering both montage objects and kiosks, after both nouns). No unit is converted. The situation type is restricted to objects for which the conditions of čl. 109 st. 2 are met ('mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi i dobivena lokacijska informacija, odnosno urbanistička saglasnost'): without them čl. 109 st. 1 allows nothing. The restriction applies to every rule alike. The days are whole calendar days of intended use counted from the placing ('koje će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 122 st. 1 names; čl. 109 st. 1 names no duration, so it reaches objects of any intended use. The outcomes exclude each other for one object (Outcomes.exact): čl. 109 st. 1 says the building permit is not needed (the object may be placed without one); čl. 122 st. 1 says temporary buildings used over 90 days may be placed only on the basis of a building permit for temporary buildings ('samo', a prohibition of placing them without one). Neither rule names the other as its exception: čl. 108 st. 1 excepts the cases of čl. 109 from the duty to have a building permit ('osim u slučajevima iz članka 109. ovog zakona'), but čl. 122 names no exception, and čl. 109 st. 1 names no exception for temporary objects. Not modelled: čl. 122 st. 1 (buildings for fairs and public events are another subject than montage objects and kiosks (not in the situation type)); čl. 108 st. 1 (the general duty to have a building permit, with čl. 109 as its express exception; its outcome is a building permit, not the permit for temporary buildings of čl. 122, so it is not a value of this schedule); čl. 109 st. 1 (advertising panels are not montage objects or kiosks (another subject); čl. 2 tač. 31 names them among temporary buildings too, so the same pair arises for a panel of up to 12 m2 used over 90 days: read by hand and named in the finding, not put on this grid).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-pson-40",
       "pair": [
         "čl. 40 st. 5 tač. a",

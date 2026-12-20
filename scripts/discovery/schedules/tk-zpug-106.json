@@ -1,0 +1,158 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+  "version": "the corpus text of 6/11 with the eight amending laws applied (not an official consolidated text; čl. 93 st. 7 is 6/11 text; čl. 106 st. 4 with 'pomoćne objekte' as 20/23 čl. 12 inserted it, in force 29. 12. 2023)",
+  "id": "tk-zpug-106",
+  "module": "TkZpug106",
+  "title": "TK Zakon o prostornom uređenju i građenju čl. 93 st. 7 and čl. 106 st. 4: whether the main design of a building must be audited, by whether the Ministry issues its building permit, whether it is an auxiliary building, a residential building up to 300 m2 or a simple agricultural building up to 400 m2",
+  "situation": {
+    "name": "Design",
+    "doc": "The main (or execution) design of a building for which a building permit is to be issued, by whether the Ministry issues the permit (čl. 62 st. 2, čl. 112), whether the building is an auxiliary building (pomoćni objekt, čl. 2 tač. 43), whether it is a residential building of developed gross area up to 300 m2, and whether it is a simple agricultural building of developed gross area up to 400 m2."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "ministarstvo",
+      "kind": "bool",
+      "name": "odobrenje za građenje izdaje Ministarstvo",
+      "evidence": {
+        "article": "čl. 93 st. 7",
+        "quote": "projekti za koje odobrenje za građenje izdaje Ministarstvo"
+      }
+    },
+    {
+      "field": "pomocni",
+      "kind": "bool",
+      "name": "pomoćni objekt",
+      "evidence": {
+        "article": "čl. 106 st. 4",
+        "quote": "pomoćne objekte"
+      }
+    },
+    {
+      "field": "stambeni300",
+      "kind": "bool",
+      "name": "stambeni objekt razvijene bruto površine do 300 m2",
+      "evidence": {
+        "article": "čl. 106 st. 4",
+        "quote": "stambene objekte razvijene bruto površine do 300 m2"
+      }
+    },
+    {
+      "field": "poljoprivredni400",
+      "kind": "bool",
+      "name": "jednostavni poljoprivredni objekt razvijene bruto površine do 400 m2",
+      "evidence": {
+        "article": "čl. 106 st. 4",
+        "quote": "jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "AuditNeed",
+    "doc": "whether the main design is subject to audit (revizija) or the audit is not needed",
+    "values": [
+      {
+        "ctor": "revizija",
+        "label": "podliježu"
+      },
+      {
+        "ctor": "bezRevizije",
+        "label": "nije potrebna"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 93 st. 7 and čl. 106 st. 4 each list some designs; neither names a domain of designs it undertakes to decide in full (a design of a kind čl. 93 st. 7 does not list and čl. 106 st. 4 does not exempt is simply not named), so a gap search would only list designs neither provision mentions",
+  "rules": [
+    {
+      "cite": "čl. 93 st. 7",
+      "norm": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-93-7",
+      "given": [
+        [
+          "ministarstvo",
+          true,
+          "projekti za koje odobrenje za građenje izdaje Ministarstvo"
+        ],
+        [
+          "stambeni300",
+          false,
+          "izuzev stambenih objekata razvijene bruto površine do 300m2"
+        ],
+        [
+          "poljoprivredni400",
+          false,
+          "jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2"
+        ]
+      ],
+      "when": [],
+      "out": "revizija",
+      "evidence": "Reviziji projekta podliježu svi glavni i izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata, kao i projekti za koje odobrenje za građenje izdaje Ministarstvo, izuzev stambenih objekata razvijene bruto površine do 300m2 i jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2"
+    },
+    {
+      "cite": "čl. 106 st. 4",
+      "norm": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-106-4",
+      "given": [
+        [
+          "pomocni",
+          true,
+          "pomoćne objekte"
+        ]
+      ],
+      "when": [],
+      "out": "bezRevizije",
+      "evidence": "Revizija glavnog, odnosno izvedbenog projekta nije potrebna ako se radi o građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona, kao i za stambene objekte razvijene bruto površine do 300 m2, pomoćne objekte i jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2.",
+      "or": [
+        {
+          "given": [
+            [
+              "stambeni300",
+              true,
+              "stambene objekte razvijene bruto površine do 300 m2"
+            ]
+          ],
+          "when": [],
+          "evidence": "Revizija glavnog, odnosno izvedbenog projekta nije potrebna ako se radi o građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona, kao i za stambene objekte razvijene bruto površine do 300 m2, pomoćne objekte i jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2."
+        },
+        {
+          "given": [
+            [
+              "poljoprivredni400",
+              true,
+              "jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2"
+            ]
+          ],
+          "when": [],
+          "evidence": "Revizija glavnog, odnosno izvedbenog projekta nije potrebna ako se radi o građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona, kao i za stambene objekte razvijene bruto površine do 300 m2, pomoćne objekte i jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Every situation is the main or execution design of a building for which a building permit is to be issued (the subject of both paragraphs: 'glavni i izvedbeni projekti', 'Revizija glavnog, odnosno izvedbenog projekta'); designs of the works of čl. 109 st. 1, which need no building permit, are outside the situation type (see outside).",
+    "Whether the Ministry issues the permit is a yes/no feature: the Ministry issues it where it set the preconditions (čl. 112 with čl. 62 st. 2), otherwise the city or municipal service does.",
+    "'Pomoćni objekt' is read with the definition the same 20/23 inserted (čl. 2 tač. 43: 'Pomoćni objekti (garaže, ljetne kuhinje, ostave i slično) su građevine koje posredno služe određenoj djelatnosti ili namjeni'); nothing in čl. 106 st. 4 limits it by area or by the authority that issues the permit. The areas are yes/no features: m2 is not a unit the grid takes, and both paragraphs name the same two bounds (300 m2 residential, 400 m2 simple agricultural), so no unit is converted and the bounds enter as the words of each paragraph.",
+    "The features are independent: an auxiliary building may be one whose permit the Ministry issues (for instance in the road belt of a main road outside the urban area, čl. 62 st. 2 indent 4, or one the Government finances in full, the last indent), and the residential and agricultural features are false for it unless it is one of those buildings itself.",
+    "The outcomes exclude each other for one design (Outcomes.exact): čl. 93 st. 7 makes the design subject to audit ('podliježu', a duty); čl. 106 st. 4 says the audit is not needed ('nije potrebna', a permission to proceed without it, on which čl. 113 st. 2 fourth indent and čl. 115 st. 4 rely).",
+    "Neither paragraph names the other: čl. 93 st. 7 lists its own exceptions ('izuzev …') and 20/23 added 'pomoćne objekte' only to čl. 106 st. 4; čl. 106 st. 4 does not say 'izuzetno od člana 93.'. Both are provisions of one act, which posterior does not order (docs/method/formalizing.md)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 93 st. 7",
+      "quote": "svi glavni i izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata",
+      "status": "unsupported",
+      "why": "whether an auxiliary building that serves a business or production building (a storage of a factory) is itself a 'poslovni ili privredni objekat' is a reading the text does not settle; only the Ministry branch, which names the permit authority and not the kind of building, is put on the grid"
+    },
+    {
+      "article": "čl. 106 st. 4",
+      "quote": "građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona",
+      "status": "unsupported",
+      "why": "the works of čl. 109 st. 1 need no building permit (čl. 108 st. 1), so no design of theirs is one 'za koje odobrenje za građenje izdaje Ministarstvo'; they are outside the situation type"
+    }
+  ],
+  "known": []
+}

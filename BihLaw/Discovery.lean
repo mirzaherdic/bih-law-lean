@@ -73,6 +73,8 @@ import BihLaw.Discovery.RsZor61
 import BihLaw.Discovery.RsZozo73
 import BihLaw.Discovery.RsZpio85
 import BihLaw.Discovery.TkPou57a
+import BihLaw.Discovery.TkZpug106
+import BihLaw.Discovery.TkZpug122
 import BihLaw.Discovery.TkZup32
 import BihLaw.Discovery.UskPson11
 import BihLaw.Discovery.UskPson40

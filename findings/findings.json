@@ -38948,5 +38948,264 @@
     "status": "candidate",
     "found_in": "MH-171",
     "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0693",
+    "title": "Montage object or kiosk of up to 12 m2 placed temporarily and used for more than 90 days: no building permit needed (TK Zakon o prostornom uređenju i građenju čl. 109 st. 1, as 15/13 replaced it) vs placed only on the basis of a building permit for temporary buildings (čl. 122 st. 1), a kiosk being a temporary building by čl. 2 tač. 31",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 109 st. 1",
+        "url": "https://web.archive.org/web/20240809054959/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2013/Sluzbene%20novine%20TK%20br.%2015%20-%202013.pdf",
+        "quote": "Odobrenje za građenje nije potrebno za: … montažne objekte i kioske površine do 12 m2"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 122 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Građevine za potrebe sajmova i javnih manifestacija, te privremene građevine koje će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 2 tač. 31",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Privremena građevina je građevina montažno-demontažne izvedbe postavljena privremeno na određenoj lokaciji za potrebe gradilišta, za primjenu odgovarajuće tehnologije građenja, za organiziranje sajmova, javnih manifestacija, te za druge potrebe sukladno planu (kiosci, telefonske govornice, ljetne bašte, reklamni panoi i sl.)."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 109 st. 2",
+        "url": "https://web.archive.org/web/20240809054959/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2013/Sluzbene%20novine%20TK%20br.%2015%20-%202013.pdf",
+        "quote": "Radovi iz stava (1) ovog člana mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi i dobivena lokacijska informacija, odnosno urbanistička saglasnost."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 108 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Investitor može pristupiti građenju građevine samo na temelju odobrenja za građenje, osim u slučajevima iz članka 109. ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-173 by the discovery schedule tk-zpug-122 (fresh Lean search; BihLaw/Discovery/TkZpug122.lean, a genuine collision of čl. 109 st. 1 and čl. 122 st. 1 at a temporary object of up to 12 m2 used 91 days) and reread; the twin of BIH-0653 (Posavski). Addressee: the investor who places a kiosk or montage object, and the city/municipal service and the inspector who judge it. čl. 109 st. 1 (third indent, as 15/13 čl. 18 replaced the article): 'Odobrenje za građenje nije potrebno za: … montažne objekte i kioske površine do 12 m2', on the conditions of st. 2 (property relations settled, location information or urban planning consent obtained) and with the technical inspection and completion decision of st. 3. čl. 122 st. 1 (6/11): 'privremene građevine koje će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine' (a permit that fixes a removal deadline of at most one year, st. 2). The definition makes the overlap closer than in the Posavski act: a 'privremena građevina' is one 'montažno-demontažne izvedbe postavljena privremeno na određenoj lokaciji … za druge potrebe sukladno planu (kiosci, telefonske govornice, ljetne bašte, reklamni panoi i sl.)' (čl. 2 tač. 31), so kiosks are named among temporary buildings. Witness: an investor who meets the conditions of čl. 109 st. 2 places a kiosk of 10 m2 on a plot for a season of six months. Under čl. 109 st. 1 it needs no building permit; under čl. 122 st. 1 it may be placed only with a permit for temporary buildings. The same holds for an advertising panel of up to 12 m2 (čl. 109 st. 1 sixth indent, 'reklamne panoe površine do 12 m2'), also named in čl. 2 tač. 31; it was read by hand and is not on the schedule's grid. Neither provision names the other as its exception: čl. 108 st. 1 excepts the cases of čl. 109 from the general permit duty ('osim u slučajevima iz članka 109.'), but čl. 122 names no exception, and čl. 109 st. 1 does not say it reaches only permanent objects. Priority: one act; čl. 109 st. 1 is 15/13 text and čl. 122 st. 1 is 6/11 text, both governing since 15/13 entered into force (26. 11. 2013), and provisions of one act are not ordered by posterior; the conditions cross (čl. 109 takes small objects of any intended use, čl. 122 temporary buildings of any size used over 90 days), so neither is the more special (the module proves GenuineConflictAt). Doubt: whether 'montažne objekte i kioske' in čl. 109 st. 1 means objects placed for good, so that temporary ones fall to čl. 122 alone; the text gives no such limit, and čl. 2 tač. 31 counts kiosks as temporary. The area words 'površine do 12 m2' are read as qualifying both montage objects and kiosks. Severity medium: kiosks and container objects are commonly used for more than 90 days, and the inspector may treat one placed under čl. 109 as placed without a permit (čl. 156 st. 1 last indent orders removal of temporary buildings of čl. 122 not removed). Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json).",
+    "found_in": "MH-173",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0694",
+    "title": "Main design of an auxiliary building whose building permit the Ministry issues: subject to audit (TK Zakon o prostornom uređenju i građenju čl. 93 st. 7, 6/11) vs audit not needed for auxiliary buildings (čl. 106 st. 4, as 20/23 amended it without touching čl. 93 st. 7)",
+    "kind": "permission_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 93 st. 7",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Reviziji projekta podliježu svi glavni i izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata, kao i projekti za koje odobrenje za građenje izdaje Ministarstvo, izuzev stambenih objekata razvijene bruto površine do 300m2 i jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 106 st. 4",
+        "url": "https://web.archive.org/web/20240808015227/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.20-20223.pdf",
+        "quote": "Revizija glavnog, odnosno izvedbenog projekta nije potrebna ako se radi o građevinama i zahvatima u prostoru koji su definirani člankom 109. stavak (1) ovog zakona, kao i za stambene objekte razvijene bruto površine do 300 m2, pomoćne objekte i jednostavne poljoprivredne objekte razvijene bruto površine do 400 m2."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 2 tač. 43",
+        "url": "https://web.archive.org/web/20240808015227/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.20-20223.pdf",
+        "quote": "Pomoćni objekti (garaže, ljetne kuhinje, ostave i slično) su građevine koje posredno služe određenoj djelatnosti ili namjeni, osiguravanjem uslova za funkciju glavnih objekata."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 62 st. 2",
+        "url": "https://web.archive.org/web/20260818141733/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_7-2026.pdf",
+        "quote": "Изузетно од става (1) овог члана, Министарство, на основу претходно прибављеног мишљења надлежне општинске/градске службе, утврђује предуслове за одобравање планиране промјене у простору у случајевима изградње и вршења захвата: … грађевина у цестовном и заштитном појасу магистралних и регионалних цеста изван урбаних подручја које су дефинисане законом, … грађевина и захвата које у цијелости финансира Влада Кантона."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 112",
+        "url": "https://web.archive.org/web/20240808015227/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.20-20223.pdf",
+        "quote": "Odobrenje za građenje izdaje Ministarstvo, odnosno nadležna općinska/gradska služba, koja je izdala lokacijsku informaciju, odnosno urbanističku suglasnost."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 113 st. 2",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "pisano izvješće o obavljenoj reviziji glavnog projekta, osim u slučajevima iz članka 106, stavak 4."
+      }
+    ],
+    "explanation": "Found in MH-173 by the discovery schedule tk-zpug-106 (fresh Lean search; BihLaw/Discovery/TkZpug106.lean, a genuine collision of čl. 93 st. 7 and čl. 106 st. 4 for the design of an auxiliary building whose permit the Ministry issues, not a residential building up to 300 m2 nor a simple agricultural building up to 400 m2) and reread. The amendment shape: 20/23 čl. 12 added 'pomoćne objekte' to the exemptions from audit of čl. 106 st. 4 ('do 300 m2 i jednostavne' became 'do 300 m2, pomoćne objekte i jednostavne'; scripts/corpus/amendments, MH-172) and, with čl. 1, the definition čl. 2 tač. 43, but left čl. 93 st. 7, which lists the designs subject to audit with its own two exceptions, as 6/11 printed it. Addressee: the investor, and the Ministry that issues the permit. čl. 93 st. 7: the main and execution designs of residential, residential-commercial, public, business and commercial buildings 'kao i projekti za koje odobrenje za građenje izdaje Ministarstvo' are subject to audit ('podliježu'), 'izuzev stambenih objekata … do 300m2 i jednostavnih poljoprivrednih objekata … do 400 m2'. čl. 106 st. 4: the audit 'nije potrebna' for, among others, 'pomoćne objekte', with no bound of area or authority; čl. 113 st. 2 fourth indent and čl. 115 st. 4 then let the permit be sought and issued without an audit report 'u slučajevima iz članka 106, stavak 4'. Witness: an investor builds a garage and storage building (a 'pomoćni objekt', čl. 2 tač. 43) for a roadside service building, both standing in the road belt of a main road outside an urban area; the Ministry sets the preconditions (čl. 62 st. 2, the indent on buildings 'u cestovnom i zaštitnom pojasu magistralnih i regionalnih cesta izvan urbanih područja', as 7/26 replaced the paragraph) and so issues the permit (čl. 112). Under čl. 93 st. 7 its main design is subject to audit (a Ministry-permitted project, neither exception applies); under čl. 106 st. 4 the audit is not needed and the investor may file without it. A design the Government finances in full (the paragraph's last indent) gives the same witness. Priority: one act, which posterior does not order even though čl. 106 st. 4 was amended in 2023 (docs/method/formalizing.md: provisions of one act, amendments included, are never ordered by posterior); the conditions cross (čl. 93 st. 7 takes Ministry-permitted projects of any kind, čl. 106 st. 4 auxiliary buildings of any authority), so neither is the more special (the module proves GenuineConflictAt). Doubts: (1) the legislator plainly meant to widen the exemption, and a reader may take čl. 106 st. 4 as the later, special list that čl. 113 and čl. 115 follow; the text itself does not say 'izuzetno od člana 93.'; (2) whether an auxiliary building that serves a business or production building is itself a 'poslovni ili privredni objekat' of čl. 93 st. 7 (a reading the text does not settle; the witness rests on the Ministry branch, which names the authority, not the kind of building). Not in the record as a defect of čl. 105 st. 4 ('Uz projekt treba biti priloženo zbirno izvješće o reviziji projekta' with no exception): read with čl. 106 st. 4 and čl. 113 as the special rules for exempt designs. Severity low: an audit can always be ordered, so no one is prevented from building; the defect is which rule an investor or official may rely on. Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json).",
+    "found_in": "MH-173",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0695",
+    "title": "Maker of a detailed planning document the investor finances: chosen by the investor (TK Zakon o prostornom uređenju i građenju čl. 44 st. 3, repeated in čl. 21 st. 3) vs chosen by the holder of preparation under the public procurement law (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 26 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 44 st. 3",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Izbor nosioca izrade detaljnog planskog dokumenta financiranog od strane investitora koji želi da gradi u granicama obuhvata planirane prostorne cjeline izvršit će investitor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 26 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Izbor nosioca izrade planskog dokumenta izvršit će nosilac pripreme za izradu planskog dokumenta u skladu sa Zakonom o javnim nabavkama Bosne i Hercegovine («Službeni glasnik BiH», br. 9/04)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 24 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Nosilac pripreme za izradu planskog dokumenta za čije je donošenje nadležan kanton ili općina utvrđuje se kantonalnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 23 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Odluku o pristupanju izradi planskog dokumenta donosi Parlament, zakonodavno tijelo kantona ili općinsko vijeće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 116a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 42 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Nosilac pripreme za izradu planskih dokumenata (u daljem tekstu: nosilac pripreme) za čije donošenje je nadležna Skupština Kantona je Ministarstvo, a za planske dokumente za čije donošenje je nadležno općinsko/gradsko vijeće, nosilac pripreme je općinska/gradska služba za poslove prostornog uređenja."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 21 st. 3",
+        "url": "https://web.archive.org/web/20240808015227/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.20-20223.pdf",
+        "quote": "Izbor nosioca izrade detaljnog planskog dokumenta finansiranog od strane investitora koje želi da gradi u granicama obuhvata planirane prostorne cjeline, izvršit će investitor."
+      }
+    ],
+    "explanation": "Found in MH-173 (comparison of the TK act with the FBiH framework law); the twin of BIH-0655 (Posavski). Situation: an investor who wants to build in Gračanica offers to finance a regulation plan (a detailed planning document, čl. 25 st. 1 B) for the area and to bear its cost (čl. 38 st. 4, čl. 60 st. 1); the municipal council decides to draw it up (čl. 41 st. 1). TK čl. 44 st. 3, and in the same words čl. 21 st. 3 (as 20/23 čl. 2 left it, with 'općinske/gradske'): the investor chooses the maker of the plan ('izvršit će investitor'). FBiH čl. 26 st. 2: the holder of preparation chooses the maker, under the public procurement law; for a municipal plan the holder is the body the cantonal law names (FBiH čl. 24 st. 4), in the TK act the city/municipal service for spatial planning (čl. 42 st. 1). Chapter III of the FBiH law ('Izrada planskih dokumenata') reaches cantonal and municipal plans: čl. 23 st. 1 names the cantonal legislature and the municipal council, čl. 24 st. 3–4 the holders of preparation of cantonal and municipal plans, and čl. 116a obliges the cantonal assemblies to harmonise their laws. Only one body can make the choice: the investor's choice is not the holder's, and a procurement by the holder is not the investor's choice (the 'who decides' shape of the certified BIH-0460). Priority: two legal orders; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Within the TK act, čl. 44 st. 3 (and čl. 21 st. 3) against čl. 44 st. 2 and čl. 21 st. 2 (the holder chooses under the procurement law) is settled by lex specialis (st. 3 names the investor-financed detailed plan) and is not recorded. Doubts, as in BIH-0655: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550, though chapter III names cantonal and municipal plans expressly; (2) whether čl. 26 st. 2 means only a making paid from public funds (the procurement law it cites binds contracting authorities; čl. 26 st. 1 'može se povjeriti'), so that a plan the investor pays for falls outside it; the text draws no such line. Severity low: it decides who contracts the planner, not what the plan may contain (čl. 38 st. 4: the investor finances it 'bez prava nametanja zahtjeva i rješenja koja nisu sukladna urbanističkom, odnosno prostornom planu'; adoption stays with the council). Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-173",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0696",
+    "title": "Professional exam for engineers who design, audit, build, supervise and maintain buildings in Tuzlanski kanton: every one 'mora imati položen stručni ispit sukladno propisima' and each design binds in proof of the designers' passed exam (TK Zakon o prostornom uređenju i građenju čl. 97, čl. 105 st. 4) vs doctors and masters of science in the field and persons who passed a professional exam elsewhere in BiH are exempt (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 30 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 97",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Inženjeri iz oblasti urbanizma, arhitekture, građevinarstva, elektrotehnike, mašinstva i prometa koji obavljaju poslove projektiranja, revizije projekta, građenja, nadzora nad građenjem i održavanju građevine, moraju imati položen stručni ispit sukladno propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 30 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 105 st. 4",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "U svaki projekt mora biti uvezan akt o registraciji pravne osobe koja je izradila projekt, dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata pojedinih faza projekta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 1 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje, vrsta i sadržaj planskih dokumenata, korištenje zemljišta na nivou Federacije"
+      }
+    ],
+    "explanation": "Found in MH-173 (comparison of the TK act with the FBiH framework law); the twin of BIH-0550 (USK) and BIH-0656 (Posavski). Situation: an engineer with a doctorate in civil engineering (or one who passed the professional exam in Republika Srpska) is employed by a design firm in Tuzla and is to be the responsible designer of a building the city permits. FBiH čl. 30 st. 1 requires the professional exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine': they may do that work without the (federal) exam. TK čl. 97 requires every engineer in urbanism, architecture, civil, electrical, mechanical engineering and transport who designs, audits, builds, supervises or maintains a building to have passed the exam 'sukladno propisima', and names no exemption; čl. 105 st. 4 requires every design to bind in 'dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata', which an exempt engineer cannot supply, and čl. 92 st. 2–3, 93 st. 2, 5, 94 st. 7, 95 st. 1 and 131 st. 4 ask the same of designers, auditors, site managers, supervisors and commission members. The engineer may work under the federal law and may not under the cantonal one. Two legal orders; neither yields to the other in the text, so a formalization would use unsettled_of_order_ne. Doubts, each of which may remove the overlap: (1) the reach of FBiH čl. 30, the open doubt of BIH-0550: the act's subject is planning 'na nivou Federacije' (čl. 1 st. 1) and its building is that within the Federation's competence (čl. 34 st. 2), while čl. 30 st. 1 speaks of planning and building work generally and čl. 116a binds the cantons to harmonise; (2) 'sukladno propisima' in TK čl. 97 may import the regulations on the exam, the federal law among them, and with it the exemptions; but it qualifies the exam that must have been passed, and čl. 105 st. 4 asks for proof of a passed exam in every case (BIH-0550 found that the federal rulebook 41/18 in force exempts only doctors and masters of science whose thesis is in the field, on request, and no one who passed an exam elsewhere in BiH); (3) FBiH čl. 30 st. 3 'oslobađaju se' may be only an exemption from the federal duty of st. 1, not a permission to work that a cantonal law must respect. Severity low: few engineers are affected and the exam can be taken. Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-173",
+    "found_at": "2026-12-20"
   }
 ]
