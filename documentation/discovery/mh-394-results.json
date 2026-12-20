@@ -9973,6 +9973,119 @@
       "known": []
     },
     {
+      "id": "tk-zup-32",
+      "title": "Tuzlanski kanton Zakon o unutarnjim poslovima čl. 32 st. 2–3: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the director of the Police Administration",
+      "module": "BihLaw.Discovery.TkZup32",
+      "rules": 4,
+      "features": [
+        {
+          "field": "director",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 32 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 32 st. 2",
+          "exception": "čl. 32 st. 3",
+          "when": {
+            "director": true
+          },
+          "reading": "st. 3 names three kinds of the Board's decisions and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 2 governs the other decisions only"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 32 st. 1",
+          "status": "unsupported",
+          "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; it was read: a session with a quorum of five can reach both majorities"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 32 st. 2",
+                "čl. 32 st. 3 (a contrario)"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "director": true
+                },
+                "point": [
+                  4
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "director": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "director": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 32 st. 2",
+            "čl. 32 st. 3 (a contrario)"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "director": true
+            },
+            "point": [
+              4
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "usk-pson-11",
       "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
       "module": "BihLaw.Discovery.UskPson11",

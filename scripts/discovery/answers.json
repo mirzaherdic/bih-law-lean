@@ -163979,5 +163979,538 @@
         }
       ]
     }
+  },
+  "tk-zup-32": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c32_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c32_2_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c32_2 c32_2_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_2 c32_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_2 c32_3_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_3_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c32_3 c32_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c32_3 c32_2_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3 c32_3_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_2_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    },
+    "noexc": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                4
+              ],
+              "čl. 32 st. 2",
+              "čl. 32 st. 3 (a contrario)"
+            ],
+            [
+              [
+                4
+              ],
+              "čl. 32 st. 3 (a contrario)",
+              "čl. 32 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c32_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c32_2 c32_2_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_2 c32_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_2 c32_3_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_2_ac c32_3_ac": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c32_3 c32_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c32_3 c32_2_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3 c32_3_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_2_ac": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c32_3_ac c32_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

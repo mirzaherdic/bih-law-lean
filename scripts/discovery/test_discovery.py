@@ -365,6 +365,21 @@ class Mh538(unittest.TestCase):
             self.assertTrue(any(msg in p for p in run.validate(t)), msg)
 
 
+class Mh171(unittest.TestCase):
+    """MH-171: the value an a contrario rule names may be printed in one of its `spellings` ('su donesene' for the
+    label 'donesena'), with a negative control."""
+
+    def test_contrario_spellings(self):
+        s = schedule("tk-zup-32")
+        self.assertEqual(run.validate(s), [])
+        t = copy.deepcopy(s)
+        t["outcome"]["values"][0].pop("spellings")
+        self.assertTrue(any("of the value read a contrario is not in the quote" in p for p in run.validate(t)))
+        t = copy.deepcopy(s)
+        t["outcome"]["values"][0]["spellings"] = ["donesen"]  # a whole word only: 'donesen' is not 'donesene'
+        self.assertTrue(any("of the value read a contrario is not in the quote" in p for p in run.validate(t)))
+
+
 class Mh548(unittest.TestCase):
     """MH-548: the accusative 'stariju od'/'mlađu od' as counted endpoints, and list items numbered '1)' cited as
     'tač. 1', each with a negative control."""
