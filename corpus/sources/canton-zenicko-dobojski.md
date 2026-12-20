@@ -51,3 +51,37 @@ Quirks:
 - The registers and the 2026 bylaws also show other education laws of the canton (preschool 7/10 with 8/12; adult
   education with an amending law 13/18; Zakon o naučnoistraživačkoj djelatnosti 11/17; the University of Zenica law,
   amended 9/17): not ingested here.
+
+## Zeničko-dobojski kanton: spatial planning and construction (MH-181)
+
+Roadmap phase 5, Zeničko-dobojski kanton, spatial planning and construction. Recipe: `scripts/corpus/zdk_spatial.py`
+(reads the issues with `zdk_education.py`); edit list
+`scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-prostornom-uredjenju-i-gradjenju.json` (1 edit). Searched on
+2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o prostornom uređenju i građenju | Službene novine ZDK 17/23 (item 592; Assembly, 14th session, 7. 11. 2023), 12/26 (item 474, Zakon o dopuni: čl. 9 st. (2) new tač. h), solar power plants on agricultural land) | **Ingested**, the amending law applied; 194 articles, 1 497 norms. One law for both fields; čl. 193 repeals the law of 1/14 and 4/16 |
+| Zakon o prostornom uređenju i građenju | 1/14, 4/16 (register 2016, item 8: 'ZAKON o izmjenama i dopuni …') | Not ingested: repealed by 17/23 čl. 193; its bylaws apply until replaced where they do not contradict 17/23 (čl. 191 st. (2)) |
+| Zakon o prostornom uređenju (2/04, 2/08), Zakon o građenju (1/05, 2/08, 15/09, 13/11) | registers 2008, 2009, 2011 | Not ingested: repealed by the law of 1/14 (its čl. 190, read in issue 1/14, fileId 7341) |
+| Odluka o legalizaciji bespravno izgrađenih građevina i bespravnih zahvata (18/19, amended 1/22) | registers 2019, 2022 | Not ingested: an Assembly decision, not a law; 17/23 čl. 190 st. (2) keeps it for legalisation requests filed by 15. 10. 2022. An earlier Odluka o legalizaciji (register 2007) |
+
+Files: the Bosnian edition of each whole issue on zdk.ba (as for MH-175): 17/23 fileId 7715 (`slzdk-17-2023-bs`, 1.9 MB,
+SHA-256 `697bef3d331e1a6f19f2385ad9f58eef6c1ca8a078501b60bae89ed7fa08bc7f`), 12/26 fileId 7856 (`slzdk-12-2026-bs`,
+SHA-256 `eccc05e563486678abd6718f572f12739154233badf9cc51c62035f9f095f85f`).
+
+How the current version was found: the yearly chronological registers on zdk.ba (1997–2025; those of 1997–2005, 2013 and
+2014 have no text layer, 2006 is not posted) searched for law titles with 'prostorn', 'građen', 'gradnj', 'građevin',
+'urbanis', 'legaliz' and 'izgrađen' (and the forms with the wrong code points 'Ċ', 'ĉ'): the 2023 register lists the law
+(Assembly item 11, 17/23 page 1201), the registers 2024 and 2025 no act amending it. The text of every issue of 2023–2026
+(1/23 to 29/26, 100 issues) searched for 'prostornom uređenju i građenju': 17/23, the amending law 12/26, and acts made
+under the law or citing it as 'broj: 17/23' (12/24 item 514, 26/24, 24/25, 12/26 item 475, 26/26); also the Government's
+work programme 3/23 (the law as a planned item) and an emergency plan in 18/25 that still cites the old law '1/14 i 4/16'.
+No other amending law, authentic interpretation or judgment. Not read: the issues after 29/26.
+
+Quirks: some paragraph numbers ('(1)' to '(11)'; čl. 94, 112, 142, 172 and others) are set in a Symbol font whose text
+layer gives Private Use Area code points (U+F028 '(', U+F029 ')', U+F030–U+F039 digits): translated before the lines are
+joined. The penal provisions (čl. 168–186) print no article titles, so their first paragraph '(1) …' is not read as a
+heading. The gazette divides two words at a line end ('dokume-nata', 'posto-jećih', each also printed joined) and breaks
+twenty compounds after their hyphen (kept; fifteen listed in the recipe, read on the page, five also printed inside a
+line). The citation 'član 73. stavovi' / '(1) i (3)).' in čl. 168 st. (1) is broken before the paragraph number and rejoined.
