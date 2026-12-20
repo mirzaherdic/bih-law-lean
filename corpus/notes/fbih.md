@@ -312,6 +312,33 @@ Acts: `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine`
   linter counts it unresolved); čl. 12 st. 4 and čl. 24 st. 2 print nested bands ('manje od 20%' … 'manje od 80%'), read as the
   band of the lowest bound reached; čl. 26 applies the act from January 2006, before its publication.
 
+## Zakon o igrama na sreću (MH-703)
+
+Acts: `fbih/zakon-o-igrama-na-srecu`
+
+- 48/15 from the Government's register with the correction 60/15 applied (`meta.json` notes). 60/15 fixes the cross-references
+  the renumbering before publication left (the fees 'iz člana 92.' are čl. 91, '(čl. 110. do 120.)' are čl. 109 to 119); it is
+  applied as the numbers and words it names, the text's punctuation kept where its quotes differ. No amending act to 2026.
+- Paragraphs are unnumbered and cited by position; the register's paragraphs give the correction's numbering ('čl. 89 stav 3.
+  tačka 3)', 'čl. 116 u stavu 4. u tački 10)'). Čl. 76 has one paragraph, yet the act cites 'člana 76. stav 1. tačka 2.': norms
+  cite it `čl. 76 tač. 2` and keep `čl. 76 st. 1 tač. 2` in `refs` as printed. Čl. 78 st. 4 is st. 5's opening words printed a
+  second time (a `no_norm` record). Titles stand over groups of articles ('Srećka' over čl. 41).
+- Norms (MH-703, 728): addressees `Lutrija BiH`, `organiser` (priređivač: the companies of čl. 54 st. 1 tač. 2, 76 tač. 2, 94 st. 1
+  tač. 2, 109 st. 2), `sports clubs and associations` (tombola-bingo, čl. 48-52), `Ministry`, `minister`, `government`, `tax
+  authority`, the organs of Lutrija BiH; every list item has its own norm; fines `fine_min_km`, `fine_max_km`; added value keys
+  `area_m2_min`, `distance_m_min`, `hotel_stars_min`, `hour_from`, `hour_to`, `day_of_month`, `period_months_min/max`.
+- Who may organise (BIH-0617): Lutrija BiH (čl. 8 st. 2, 19; its 'ostale prateće djelatnosti' by the Supervisory Board's
+  decision, čl. 19 st. 4) and companies seated in the Federation entered in the court register for the activity (čl. 54, 76,
+  94; internet betting only for holders of a betting approval, čl. 109 st. 2). No provision makes it their only activity; a casino
+  has a catering part (čl. 59 st. 3) and may be in a hotel (čl. 59 st. 4). The only activity denied to organisers is the technical
+  inspection of slot machines (čl. 100 st. 4).
+- Read as printed, noted by the extraction: čl. 57 st. 4 'iz stava 2.' for the kinds of games of st. 1; čl. 74 st. 4 'iz stava
+  4.' for the base of st. 5; čl. 40 st. 3 'štamparije iz stava 1.' (st. 2); čl. 119 st. 3 'naknade iz stava 1.' for the 5% fee of
+  st. 2, and no payment day for that fee while čl. 131 tač. 2 fines its late payment; čl. 104 st. 1 tač. 5 'naknade iz člana 105.
+  i 106.' (čl. 105 is the share capital); čl. 107 st. 6 'odobrenja iz člana 104.' (the approval is čl. 103); čl. 132 st. 1 'čl. 4.,
+  51. i 109.' (čl. 51 is the frequency of tombola sessions); čl. 71, 93 and 118: st. 3 'prestaje s radom' as soon as the security
+  falls, st. 4 thirty days to top it up. Leads for a candidate search, not findings.
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
