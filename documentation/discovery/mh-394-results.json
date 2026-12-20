@@ -5488,6 +5488,107 @@
       "known": []
     },
     {
+      "id": "hnk-zg-17",
+      "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: who may carry out the professional supervision of the building of a small residential building that an engineer builds for his or her own needs, by the engineer's years of experience in the profession",
+      "module": "BihLaw.Discovery.HnkZg17",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "stances": {
+        "čl. 17 st. 2": "duty",
+        "čl. 17 st. 4": "permission",
+        "čl. 20 st. 4": "permission"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 82 st. 3",
+          "status": "unsupported",
+          "why": "a penal provision (the natural-person investor who does not entrust the supervision is fined, except in the cases of čl. 17 st. 4); its outcome is a fine, not who supervises, so it is not on the grid; read with the collision of čl. 17 st. 2 and čl. 20 st. 4 (leads file)"
+        },
+        {
+          "article": "čl. 17 st. 4",
+          "status": "unsupported",
+          "why": "the areas in m2 (300, 600) and the storeys (P+2) are not units the grid takes; the type is restricted to the residential building both permissions describe"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 17 st. 2",
+                "čl. 20 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0778",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 17 st. 2",
+                "čl. 17 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 17 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0778",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "msr-klase-aktivna-davanje",
       "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 17 st. 2 and čl. 19 (Pravila 9 and 11): the class of an active device for supplying or exchanging energy and of one for administering medicines or other substances to the body or removing them",
       "module": "BihLaw.Discovery.MsrKlaseAktivnaDavanje",

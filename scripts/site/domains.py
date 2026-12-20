@@ -42,7 +42,7 @@ DOMAINS = [
     ("Public procurement and concessions", [r"javn\w* nabav", r"e-aukcij", r"direktnog sporazuma",
                                             r"ozbiljnost ponude", r"tendersk", r"koncesi"]),
     ("Inheritance", [r"nasljed", r"testamen", r"ostavinsk"]),
-    ("Spatial planning and construction", [r"prostorn", r"uredjenju prostora", r"gradjenj", r"gradjevinar"]),
+    ("Spatial planning and construction", [r"prostorn", r"uredjenju prostora", r"gradjenj", r"\bgradnj", r"gradjevinar"]),
     ("Property, land registers and cadastre", [r"stvarn\w* prav", r"vlasnistv", r"zemljisn", r"zemljist",
                                                r"katast", r"premjer", r"nepokretnost"]),
     ("Company law and accounting", [r"privredn\w* drustv", r"gospodarsk\w* drustv", r"racunovodstv",

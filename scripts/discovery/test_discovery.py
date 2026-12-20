@@ -421,6 +421,25 @@ class Mh167(unittest.TestCase):
         self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")],
                          [(3, "gt"), (3, "lt")])
 
+class Mh209(unittest.TestCase):
+    """MH-209: a count in digits restated in words in brackets ('najmanje 3 (tri) godine iskustva', HNK Zakon o gradnji
+    čl. 17 st. 4), with negative controls (the words alone in brackets, another unit word)."""
+
+    def test_restated_count(self):
+        q = "ako je diplomirani inženjer ili inženjer odgovarajuće struke, ima najmanje 3 (tri) godine iskustva u struci"
+        self.assertEqual([(v, run.endpoint_at(q, p, "godina")) for v, p in run.counted_amounts(q, "godina")],
+                         [(3, "ge")])
+        self.assertEqual([v for v, _ in run.counted_amounts("u roku od 2 (dvije) godine od dana", "godina")], [2])
+        self.assertEqual(run.counted_amounts("ima (tri) godine iskustva", "godina"), [])
+        self.assertEqual(run.counted_amounts("najmanje 3 (tri) mjeseca", "godina"), [])
+
+    def test_mora_states_a_duty(self):
+        self.assertIsNotNone(run.DUTY_WORDS.search("investitor mora povjeriti"))
+        self.assertIsNotNone(run.DUTY_WORDS.search("građevine moraju biti projektirane"))
+        self.assertIsNone(run.DUTY_WORDS.search("izvedbeni projekt ne mora raditi projektant"))
+        self.assertIsNone(run.DUTY_WORDS.search("investitor smije povjeriti"))
+
+
 class Mh176(unittest.TestCase):
     """MH-176: failing grades counted ('jednu ili više ocjena nedovoljan (1)', 'jednu ili dvije nedovoljne ocjene', 'tri
     i više nedovoljnih ocjena', 'više od dvije nedovoljne zaključne brojčane ocjene'), and a canton name with diacritics
