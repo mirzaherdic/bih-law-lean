@@ -44,6 +44,7 @@ CI_STEPS = [
     ("maintenance tests", "python3 -m unittest discover -s scripts/maintenance"),
     ("lexifina tests", "python3 -m unittest discover -s scripts/lexifina"),
     ("intel tests", "python3 -m unittest discover -s scripts/intel"),
+    ("queue policy tests", "python3 -m unittest discover -s scripts/backlog"),
     ("bulk", "python3 scripts/bulk/batch.py check --all && python3 -m unittest discover -s scripts/bulk"),
     ("telemetry tests", "python3 -m unittest discover -s scripts/telemetry"),
     ("site tests", "python3 -m unittest discover -s scripts/site"),

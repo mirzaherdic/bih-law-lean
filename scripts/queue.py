@@ -5,7 +5,10 @@
   queue.py add --title T --body-file F [--blocked-by MH-12]
                                       files one issue in Todo with the label, in the project
 
-Reads LINEAR_API_KEY from the environment. Follow-ups are filed at medium priority, so they run before the low-priority planned backlog.
+Reads LINEAR_API_KEY from the environment. The priority follows the queue policy (MH-727,
+scripts/backlog/queue_policy.py): ingestion, source acquisition and norm extraction (also their follow-up
+splits and missing framework acts) and a canton's candidate search are filed at P2 (High); everything else,
+certify batches and cross-checks included, at P3 (Medium), so it still runs before the P4 planned backlog.
 """
 import argparse
 import json
@@ -13,6 +16,9 @@ import os
 import sys
 import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "backlog"))
+from queue_policy import FOLLOW_UP_DEFAULT, priority  # noqa: E402
 
 CONTRACT = json.loads((Path(__file__).resolve().parent.parent / ".agent/runner.json").read_text(encoding="utf8"))
 TEAM = CONTRACT["linear"]["teamKey"]
@@ -76,10 +82,11 @@ def main() -> int:
         print("Not added: an open issue has the same title.")
         return 0
     i = ids()
-    # Medium priority: a follow-up (a split, the next certify batch) runs before the planned
-    # backlog, which is filed at low priority.
+    # The queue policy (MH-727): breadth work at P2, other follow-ups (the next certify batch, a
+    # cross-check) at P3; both run before the planned backlog, which is filed at P4.
     payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"]], "title": args.title,
-               "description": Path(args.body_file).read_text(encoding="utf8"), "priority": 3}
+               "description": Path(args.body_file).read_text(encoding="utf8"),
+               "priority": priority(args.title, FOLLOW_UP_DEFAULT)}
     if i["project"]:
         payload["projectId"] = i["project"]
     created = gql("""mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier url } } }""",
@@ -88,7 +95,7 @@ def main() -> int:
         blocker = gql("query($id: String!) { issue(id: $id) { id } }", {"id": args.blocked_by})["issue"]["id"]
         gql("""mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }""",
             {"input": {"issueId": blocker, "relatedIssueId": created["id"], "type": "blocks"}})
-    print(f"Added {created['identifier']} {created['url']}")
+    print(f"Added {created['identifier']} at priority {payload['priority']} {created['url']}")
     return 0
 
 
