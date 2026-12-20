@@ -12,15 +12,15 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 100 | 69 | 0 | 0 | 0 | 116 | 200 |
+| semantic | 3 | 28 | 97 | 69 | 0 | 0 | 0 | 119 | 197 |
 | finite_case | 4 | 28 | 137 | 115 | 0 | 2 | 24 | 6 | 284 |
 | threshold_grid | 4 | 28 | 156 | 80 | 11 | 15 | 19 | 3 | 268 |
-| dead_rule | 5 | 28 | 7 | 231 | 0 | 0 | 0 | 45 | 271 |
-| impossible_duty | 5 | 28 | 7 | 233 | 0 | 0 | 0 | 43 | 273 |
-| definition_defect | 3 | 0 | 29 | 6 | 0 | 0 | 1 | 277 | 38 |
-| gap | 5 | 28 | 7 | 234 | 0 | 0 | 0 | 42 | 274 |
-| temporal_scope | 4 | 28 | 7 | 244 | 0 | 0 | 0 | 33 | 283 |
-| joint_compliance | 4 | 28 | 152 | 98 | 0 | 10 | 24 | 0 | 282 |
+| dead_rule | 5 | 28 | 4 | 234 | 0 | 0 | 0 | 45 | 271 |
+| impossible_duty | 5 | 28 | 4 | 236 | 0 | 0 | 0 | 43 | 273 |
+| definition_defect | 3 | 0 | 26 | 9 | 0 | 0 | 1 | 277 | 38 |
+| gap | 5 | 28 | 4 | 237 | 0 | 0 | 0 | 42 | 274 |
+| temporal_scope | 4 | 28 | 4 | 247 | 0 | 0 | 0 | 33 | 283 |
+| joint_compliance | 4 | 28 | 149 | 101 | 0 | 10 | 24 | 0 | 282 |
 | amendment_regression | 2 | 0 | 57 | 0 | 0 | 103 | 128 | 26 | 59 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 0 | 0 | 1 | 0 | 49 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 140 | 238 | 1 | 16 | 41 | 144 | 388 |
+| education | 10 | 0 | 119 | 256 | 1 | 16 | 41 | 147 | 385 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 71 | 143 | 1 | 17 | 46 | 117 | 239 |
 | internal-affairs | 0 | 0 | 4 | 45 | 6 | 9 | 11 | 15 | 49 |
@@ -48,7 +48,7 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-bosansko-podrinjski | 0 | 0 | 29 | 0 | 0 | 0 | 1 | 0 | 29 |
+| canton-bosansko-podrinjski | 0 | 0 | 8 | 18 | 0 | 0 | 1 | 3 | 26 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-tuzlanski | 0 | 0 | 13 | 26 | 3 | 5 | 13 | 50 | 39 |
@@ -80,6 +80,9 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
+| `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | not_applicable |
 | `canton-posavski/naputak-o-radnom-vremenu-u-zdravstvenim-ustanovama-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/odluka-o-utvrdivanju-visine-naknade-upravnih-vijeca-zdravstvenih-ustanova-u-zupaniji-posavskoj` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/pravilnik-izgledu-sadrzaju-i-nacinu-vodenja-registra-zdravstvenih-ustanova-i-privatne-prakse-u-zdravstvu-na-podrucju-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -369,6 +372,7 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 - `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-182.json (MH-182)`
+- `documentation/screening/mh-185.json (MH-185)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -408,4 +412,4 @@ Acts: 316 (288 with extracted norms). Techniques: 10. Pairs: 3160.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 352.
+Findings named by `searched` entries (new or related): 368.
