@@ -1,0 +1,150 @@
+{
+  "act_dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+  "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "version": "51/11 with 55/12, 5/16 and 62/21 applied (corpus/, MH-707); none of the amendments touches čl. 5-19",
+  "id": "fbih-vet-naknade-10-1",
+  "module": "FbihVetNaknade10_1",
+  "title": "FBiH Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11 …) čl. 10 tač. 1: the daily charge for eggs at the place of production, by the day's kilograms",
+  "situation": {
+    "name": "Day",
+    "doc": "A day of examination and control of eggs at the place of production (čl. 10 tač. 1), by the kilograms of eggs of the day."
+  },
+  "measures": [
+    {
+      "field": "kilos",
+      "name": "kilogrami jaja u danu",
+      "unit": "kg",
+      "evidence": {
+        "article": "čl. 10 tač. 1 b",
+        "quote": "b) od 1.001 kg do 1.500 kg 15,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Charge",
+    "doc": "the charge the rule fixes for the case",
+    "values": [
+      {
+        "ctor": "k10_00",
+        "label": "10,00 KM"
+      },
+      {
+        "ctor": "k15_00",
+        "label": "15,00 KM"
+      },
+      {
+        "ctor": "k20_00",
+        "label": "20,00 KM"
+      },
+      {
+        "ctor": "k30_00",
+        "label": "30,00 KM"
+      },
+      {
+        "ctor": "k0_005",
+        "label": "0,005 KM"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every day of examination of eggs at the place of production: the charge is paid daily for eggs ('plaća se dnevno naknada za: 1. Jaja:'), whatever the quantity",
+    "evidence": {
+      "article": "čl. 10",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za: 1. Jaja:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 10 tač. 1 a",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10",
+      "when": [
+        [
+          "le",
+          "kilos",
+          1000
+        ]
+      ],
+      "out": "k10_00",
+      "evidence": "a) do 1.000 kg 10,00 KM"
+    },
+    {
+      "cite": "čl. 10 tač. 1 b",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.2",
+      "when": [
+        [
+          "ge",
+          "kilos",
+          1001
+        ],
+        [
+          "le",
+          "kilos",
+          1500
+        ]
+      ],
+      "out": "k15_00",
+      "evidence": "b) od 1.001 kg do 1.500 kg 15,00 KM"
+    },
+    {
+      "cite": "čl. 10 tač. 1 c",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.3",
+      "when": [
+        [
+          "ge",
+          "kilos",
+          1501
+        ],
+        [
+          "le",
+          "kilos",
+          3000
+        ]
+      ],
+      "out": "k20_00",
+      "evidence": "c) od 1.501 kg do 3.000 kg 20,00 KM"
+    },
+    {
+      "cite": "čl. 10 tač. 1 d",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.4",
+      "when": [
+        [
+          "gt",
+          "kilos",
+          5000
+        ],
+        [
+          "le",
+          "kilos",
+          10000
+        ]
+      ],
+      "out": "k30_00",
+      "evidence": "d) iznad 5.000 kg do 10.000 kg 30,00 KM"
+    },
+    {
+      "cite": "čl. 10 tač. 1 e",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.5",
+      "when": [
+        [
+          "gt",
+          "kilos",
+          10000
+        ]
+      ],
+      "out": "k0_005",
+      "evidence": "e) za svaki započeti kg iznad 10.000 kg 0,005 KM"
+    }
+  ],
+  "readings": [
+    "Measure: the kilograms of eggs of one day, counted in whole started kilograms, as the point itself counts them ('od 1.001 kg', 'za svaki započeti kg'); the holes a fractional kilogram would leave between 'do 1.000 kg' and 'od 1.001 kg' are not read as gaps (the bands are written in whole kilograms).",
+    "Endpoints as written: 'do' inclusive, 'od' inclusive, 'iznad' strictly above. The gazette prints d) as 'iznad 5.000 kg do 10.000 kg' after c) 'od 1.501 kg do 3.000 kg' in all three language texts of 51/11 (vet-prav5111.pdf, read in MH-714); no point names 3.001-5.000 kg.",
+    "The outcome is the rate the point fixes for the case; one charge carries one rate, so two different rates clash (Outcomes.exact). Tač. e is read as the rate for a day above 10.000 kg (per started kilogram)."
+  ],
+  "outside": [],
+  "known": []
+}

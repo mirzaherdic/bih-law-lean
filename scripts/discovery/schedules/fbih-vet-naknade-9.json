@@ -1,0 +1,106 @@
+{
+  "act_dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+  "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "version": "51/11 with 55/12, 5/16 and 62/21 applied (corpus/, MH-707); none of the amendments touches čl. 5-19",
+  "id": "fbih-vet-naknade-9",
+  "module": "FbihVetNaknade9",
+  "title": "FBiH Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11 …) čl. 9: the monthly charge for meat processing in craft establishments, by the month's tonnage",
+  "situation": {
+    "name": "Month",
+    "doc": "A month of meat processing in a craft establishment of čl. 9, by the tonnes of the month."
+  },
+  "measures": [
+    {
+      "field": "tonnes",
+      "name": "tone mjesečno",
+      "unit": "tona",
+      "evidence": {
+        "article": "čl. 9 tač. 2",
+        "quote": "2. od 5 do 10 tona 175,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Charge",
+    "doc": "the charge the rule fixes for the case",
+    "values": [
+      {
+        "ctor": "k125_00",
+        "label": "125,00 KM"
+      },
+      {
+        "ctor": "k175_00",
+        "label": "175,00 KM"
+      },
+      {
+        "ctor": "k15_00",
+        "label": "15,00 KM"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every month of meat processing in such an establishment: the charge is paid monthly ('plaća se mjesečno naknada')",
+    "evidence": {
+      "article": "čl. 9",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu prerade mesa u objektima manjeg kapaciteta (obrtnički-zanatski objekti) gdje se meso obrađuje, prerađuje ili dorađuje plaća se mjesečno naknada u visini:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 9 tač. 1",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-9",
+      "when": [
+        [
+          "le",
+          "tonnes",
+          5
+        ]
+      ],
+      "out": "k125_00",
+      "evidence": "1. do 5 tona 125,00 KM"
+    },
+    {
+      "cite": "čl. 9 tač. 2",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-9.2",
+      "when": [
+        [
+          "ge",
+          "tonnes",
+          5
+        ],
+        [
+          "le",
+          "tonnes",
+          10
+        ]
+      ],
+      "out": "k175_00",
+      "evidence": "2. od 5 do 10 tona 175,00 KM"
+    },
+    {
+      "cite": "čl. 9 tač. 3",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-9.3",
+      "when": [
+        [
+          "gt",
+          "tonnes",
+          10
+        ]
+      ],
+      "out": "k15_00",
+      "evidence": "3. za svaku započetu tonu iznad 10 tona 15,00 KM"
+    }
+  ],
+  "readings": [
+    "Measure: the tonnes processed in one month, counted in whole started tonnes as tač. 3 counts them ('za svaku započetu tonu'); a tonnage that is not whole is outside this grid.",
+    "'do N' and 'od N' are read inclusively, as the method reads 'do' and 'od' (BIH-0270, BIH-0601), 'iznad'/'preko' strictly; where one band ends 'do N' and the next begins 'od N' both include N, and whether the drafter meant the lower band to stop below N is a reading the text does not settle.",
+    "The outcome is the rate the point fixes for the case; one charge carries one rate, so two different rates clash (Outcomes.exact)."
+  ],
+  "outside": [],
+  "known": []
+}

@@ -393,6 +393,48 @@ class Mh548(unittest.TestCase):
         self.assertTrue(run.validate(t))
 
 
+class Mh714(unittest.TestCase):
+    """MH-714: mass and volume counted in their own units (kg, tona, litra), items numbered '1.' and their lettered
+    sub-items ('čl. 10 tač. 1 c'), and the upper end of a range 'od 50 - 100 t'; each with a negative control."""
+
+    def test_mass_and_volume_units(self):
+        self.assertEqual([v for v, _ in run.counted_amounts("b) od 1.001 kg do 1.500 kg 15,00 KM", "kg")], [1001, 1500])
+        self.assertEqual([v for v, _ in run.counted_amounts("2. od 3 do 10 tona 8,00 KM", "tona")], [3, 10])
+        self.assertEqual([v for v, _ in run.counted_amounts("2. od 10.000 do 50.000 litara 0,0015 KM", "litra")],
+                         [10000, 50000])
+        self.assertEqual(run.counted_amounts("c) od 2,5 do 5 t 7,00 KM", "tona")[0][0], 5)  # '2,5' is not a count
+        self.assertEqual(run.counted_amounts("2. od 3 do 10 tona 8,00 KM", "kg"), [])  # a tonne is not a kilogram
+
+    def test_range_upper_end(self):
+        self.assertEqual(run.counted_endpoint("mjesečnog ulaska od 50 - "), "le")
+        self.assertEqual(run.counted_endpoint("mjesečnog ulaska od "), "ge")
+        self.assertIsNone(run.counted_endpoint("mjesečnog ulaska "))
+
+    def test_dot_items_and_sub_items(self):
+        lines = ["Lead-in:", "1. Jaja:", "a) do 1.000 kg 10,00 KM", "b) od 1.001 kg 15,00 KM", "2. Proizvodi od jaja",
+                 "a) do 3 t 10,00 KM"]
+        self.assertEqual(run.item_text(lines, "1 b"), "b) od 1.001 kg 15,00 KM")
+        self.assertEqual(run.item_text(lines, "2 a"), "a) do 3 t 10,00 KM")
+        self.assertTrue(run.item_text(lines, "1").startswith("1. Jaja: a)"))
+        self.assertIsNone(run.item_text(lines, "1 c"))
+        self.assertEqual(run.ident("čl. 10 tač. 1 c"), "c10_1c")
+
+    def test_new_schedules_validate(self):
+        for sid in ("fbih-vet-naknade-8", "fbih-vet-naknade-9", "fbih-vet-naknade-10-1", "fbih-vet-naknade-11",
+                    "fbih-vet-naknade-13", "fbih-vet-naknade-14", "fbih-vet-naknade-16", "fbih-vet-naknade-18",
+                    "fbih-vet-naknade-20", "fbih-vet-naknade-10-3"):
+            self.assertEqual(run.validate(schedule(sid)), [], sid)
+        t = copy.deepcopy(schedule("fbih-vet-naknade-10-1"))
+        rule(t, "čl. 10 tač. 1 d")["when"] = [["ge", "kilos", 3001], ["le", "kilos", 10000]]  # invents the missing band
+        self.assertTrue(any("not an amount of the quote" in p for p in run.validate(t)))
+        t = copy.deepcopy(schedule("fbih-vet-naknade-8"))
+        rule(t, "čl. 8 tač. 2")["when"] = [["gt", "tonnes", 3], ["le", "tonnes", 10]]  # 'od 3' includes 3
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+        t = copy.deepcopy(schedule("fbih-vet-naknade-8"))
+        t["measures"][0]["unit"] = "kg"  # the article counts tonnes
+        self.assertTrue(run.validate(t))
+
+
 class Mh647(unittest.TestCase):
     """MH-647: an item's text runs to the next item, `given` words and an item's outcome may come from the lead-in of
     its list, outcome spellings are matched as whole words, and 'st. N' of an article without numbered paragraphs is
@@ -670,6 +712,12 @@ class Answers(unittest.TestCase):
         ("zp-zps-108", "čl. 108 st. 2 tač. d", "čl. 108 st. 2 tač. e"): "MH-162: the boundary question of BIH-0601 (tač. a/b at 5 years), at 20 years; recorded in its explanation, not one by one",
         ("fbih-pripadnost-naknade", "čl. 4 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
         ("fbih-pripadnost-naknade", "čl. 10 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
+        ("fbih-vet-naknade-8", "čl. 8 tač. 2", "čl. 8 tač. 3"): "MH-714: the end-point question of BIH-0634 at 10 t; recorded in its explanation, not one by one",
+        ("fbih-vet-naknade-13", "čl. 13 tač. 2", "čl. 13 tač. 3"): "MH-714: the end-point question of BIH-0638 at 2 t; recorded in its explanation, not one by one",
+        ("fbih-vet-naknade-14", "čl. 14 tač. 2", "čl. 14 tač. 3"): "MH-714: the end-point question of BIH-0639 at 3 t; recorded in its explanation, not one by one",
+        ("fbih-vet-naknade-16", "čl. 16 tač. 2", "čl. 16 tač. 3"): "MH-714: the end-point question of BIH-0640 at 50 t; recorded in its explanation, not one by one",
+        ("fbih-vet-naknade-16", "čl. 16 tač. 3", "čl. 16 tač. 4"): "MH-714: the end-point question of BIH-0640 at 100 t; recorded in its explanation, not one by one",
+        ("fbih-vet-naknade-18", "čl. 18 tač. 2", "čl. 18 tač. 3"): "MH-714: the end-point question of BIH-0641 at 25 t; recorded in its explanation, not one by one",
     }
 
     def test_no_new_candidates(self):

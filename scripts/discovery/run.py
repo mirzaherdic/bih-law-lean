@@ -135,7 +135,8 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 # MH-531: an article may be numbered in Roman numerals (čl. XII), as some cantonal bylaws are
 # MH-692: or by its section (čl. 9.6), as the FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda is
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
-CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+))?(?: sentence ([0-9]+))?"
+# MH-714: a lettered sub-item of a numbered item ('čl. 10 tač. 1 c': item '1.', its sub-item 'c)')
+CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
@@ -159,21 +160,42 @@ LETTER_ITEM = re.compile(r"^[a-zčćšđž]\)")
 NUMBER_ITEM = re.compile(r"^[0-9]+\)")
 
 
-def item_text(lines: list[str], item: str) -> str | None:
-    """A list item's text (MH-647): its line and the lines after it up to the next item of its kind (for a lettered
+DOT_ITEM = re.compile(r"^[0-9]+\.\s")  # MH-714: an item numbered '1.' ('1. do 3 tone 10,00 KM')
+
+
+def item_lines(lines: list[str], item: str) -> list[str] | None:
+    """A list item's lines (MH-647): its line and the lines after it up to the next item of its kind (for a lettered
     item, the next lettered one; for a numbered item, the next numbered or lettered one), so an item whose case is
     printed on the lines below its class ('a) Klasu I;' / 'Ako se upotrebljavaju …') is read whole, with its
-    sub-items."""
+    sub-items. MH-714: where no line starts '1)', an item numbered '1.' (the FBiH veterinary charges rulebook 51/11
+    prints its tariffs so) runs to the next item numbered so, its lettered sub-items included ('1. Jaja:' / 'a) do
+    1.000 kg …'); this reads only citations that found no item before."""
     start = next((i for i, ln in enumerate(lines) if ln.startswith(f"{item})")), None)
+    stops: tuple = ()
+    if start is None and item.isdigit():
+        start = next((i for i, ln in enumerate(lines) if ln.startswith(f"{item}. ")), None)
+        stops = (DOT_ITEM,)
     if start is None:
         return None
-    stops = (LETTER_ITEM,) if LETTER_ITEM.match(lines[start]) else (LETTER_ITEM, NUMBER_ITEM)
+    if not stops:
+        stops = (LETTER_ITEM,) if LETTER_ITEM.match(lines[start]) else (LETTER_ITEM, NUMBER_ITEM)
     out = [lines[start]]
     for ln in lines[start + 1:]:
         if any(p.match(ln) for p in stops):
             break
         out.append(ln)
-    return " ".join(out)
+    return out
+
+
+def item_text(lines: list[str], item: str) -> str | None:
+    """A list item's text (`item_lines` joined); 'N x' is the sub-item 'x)' of the item numbered N (MH-714)."""
+    if " " in item:
+        num, sub = item.split(" ")
+        outer = item_lines(lines, num)
+        got = item_lines(outer[1:], sub) if outer else None
+    else:
+        got = item_lines(lines, item)
+    return " ".join(got) if got is not None else None
 
 
 def lead_in(arts: dict, cite: str) -> str | None:
@@ -310,6 +332,11 @@ COUNTED_UNITS = {
     "mjesto": r"mjest(?:o|a|ima)",
     "krevet": r"krevet(?:a|i|e)?",
     "bod": r"bod(?:a|ova|ovi)?",
+    # MH-714: mass and volume as the FBiH veterinary charges rulebooks count them, each in its own unit (a tonne is
+    # never 1.000 kg here); whole counts only, so a band written '2,5 t' is not read
+    "kg": r"kg|kilogram(?:a|i|u|ima)?",
+    "tona": r"ton(?:a|e|u|i|ama)?|t",
+    "litra": r"lit(?:ar|ra|re|ri|ru|ara|rima)",
 }
 EPOCH_UNIT = re.compile(r"^dan od (\d{1,2})\.(\d{1,2})\.(\d{4})$")  # a date: days counted from the stated epoch
 NUM_ONES = {"jedan": 1, "jedna": 1, "jedno": 1, "jednog": 1, "jednu": 1, "jedne": 1, "jednoj": 1, "jednom": 1,
@@ -409,7 +436,8 @@ def counted_endpoint(before: str) -> str | None:
             ("lt", r"(^|\s)(krać[iae]|mlađ[iaeu]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             ("ge", r"(^|\s)od$"),
-            ("le", r"(^|\s)do$")]
+            ("le", r"(^|\s)do$"),
+            ("le", r"(^|\s)od \d[\d.]*\s*[-–]$")]  # MH-714: the upper end of 'od 50 - 100 t'
     for op, pat in pats:
         m = re.search(pat, w)
         if m:
@@ -1152,7 +1180,7 @@ def ident(cite: str) -> str:
     parts = [m.group(1)[4:].replace(".", "d")] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
         ([f"k{m.group(5)}"] if m.group(5) else []) + (["ac"] if m.group(6) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
-    return "c" + "_".join(p.translate(tr) for p in parts)
+    return "c" + "_".join(p.replace(" ", "").translate(tr) for p in parts)
 
 
 NOEXC = "noexc"
