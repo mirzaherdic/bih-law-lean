@@ -1,0 +1,720 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 4,
+  "expect": "(4) Дјеца са лакшим сметњ",
+  "text": "(4) Djeca sa lakšim smetnjma i poteškoćama u razvoju upisuju se u predškolsku ustanovu na temelju nalaza i mišljenja komisije koju imenuje Ministarstvo"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 1",
+  "article": "čl. 18",
+  "after": 4,
+  "expect": "(4) Djeca sa lakšim",
+  "text": "(5) Komisiju iz stavka (4) ovog članka čine pedijatar koga predlažu organi i institucije nadležne za oblast zdravstva na području Kantona, pedagog-psiholog ili socijalni radnik, edukator-rehabilitator i odgajatelj koje predlaže Javna ustanova Zavod za odgoj i naobrazbu osoba sa smetnjma u psihičkom i tjelesnom razvoju Tuzla."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 7,
+  "expect": "(6) Лакше и теже сметње и",
+  "old": "(6) ",
+  "new": "(7) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (5) i (6) postaju stavci (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 6,
+  "expect": "(5) Дјеца са тежим сметња",
+  "old": "(5) ",
+  "new": "(6) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (5) i (6) postaju stavci (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 2",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "expect": "(1) Предшколски одгој и о",
+  "text": "(1) Predškolski odgoj i naobrazba realizira se isključivo u javnim i privatnim predškolskim ustanovama."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 3",
+  "article": "čl. 27",
+  "after": 2,
+  "expect": "(2) Предшколска установа ",
+  "text": "(3) Bliži propis o postupku utvrđivanja uvjeta za upis u Registar, troškovima postupka, sadržaju i načinu vođenja Registra i brisanju iz Registra, donosi ministar naobrazbe i znanosti Tuzlanskog kantona (u daljem tekstu: ministar)."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 4",
+  "article": "čl. 37",
+  "paragraph": 2,
+  "expect": "(2) Цјеловити развојни пр",
+  "old": "б) за дјецу од три до пет година старости.",
+  "new": "b) za djecu od tri godine starosti do polaska u osnovnu školu",
+  "note": "5/22 replaces item б) with a Latin item 'b)', without a final full stop, as printed."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 5",
+  "article": "čl. 42",
+  "after": 4,
+  "expect": "(4) Постојање објективних",
+  "text": "(5) Ministarstvo može donijeti odluku o prekidu ili nerealiziranju obveznog programa predškolskog odgoja i naobrazbe pred polazak u osnovnu školu zbog vremenskih prilika, epidemije ili drugih opravdanih razloga."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 6",
+  "article": "čl. 50",
+  "old": "Педагошким стандардима",
+  "new": "Standardima i normativima",
+  "note": "5/22 quotes the words it replaces in Croatian ('Pedagoškim standardima'); the Cyrillic words were replaced."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 7",
+  "article": "čl. 51",
+  "old": "број: 26/16)",
+  "new": "број: 26/16, 89/18 i 23/20)",
+  "words": "89/18 i 23/20)",
+  "note": "5/22 adds the numbers '89/18 i 23/20)' after '26/16' at the end of the text; its closing parenthesis takes the place of the one printed after 26/16, and a comma, which it does not give, is put after '26/16'."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "expect": "(1) Предшколска установа ",
+  "old": "здравствени преглед",
+  "new": "здравствени/sanitarni преглед",
+  "added": "/sanitarni",
+  "note": "5/22 adds the word '/sanitarni' after 'zdravstveni' (the Cyrillic 'здравствени')."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 2,
+  "expect": "(2) Запосленици предшколс",
+  "old": "здравствени преглед",
+  "new": "здравствени/sanitarni преглед",
+  "added": "/sanitarni",
+  "note": "5/22 adds the word '/sanitarni' after 'zdravstveni' (the Cyrillic 'здравствени')."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "after": 2,
+  "expect": "(2) Запосленици предшколс",
+  "text": "(3) Predškolska ustanova je obvezna osigurati da zaposlenici predškolske ustanove izvrše sistematski pregled najmanje jednom u četiri godine."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 7,
+  "expect": "(6) Трошкови здравственог",
+  "old": "(6) ",
+  "new": "(7) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3), (4), (5) i (6) postaju stavci (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 6,
+  "expect": "(5) Ако се у току трајања",
+  "old": "(5) ",
+  "new": "(6) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3), (4), (5) i (6) postaju stavci (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 5,
+  "expect": "(4) Предшколска установа ",
+  "old": "(4) ",
+  "new": "(5) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3), (4), (5) i (6) postaju stavci (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 4,
+  "expect": "(3) Уколико постоје разло",
+  "old": "(3) ",
+  "new": "(4) ",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3), (4), (5) i (6) postaju stavci (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 52",
+  "paragraph": 7,
+  "expect": "(7) Трошкови здравственог",
+  "old": "здравственог",
+  "new": "zdravstvenog/sanitarnog i sistematskog",
+  "note": "5/22 replaces the word 'zdravstvenog' (the Cyrillic 'здравственог') in the former st. (6), now (7)."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 9",
+  "article": "čl. 53",
+  "field": "heading",
+  "old": "(Избор запосленика у јавној предшколској установи)",
+  "new": "(Prijem zaposlenika u radni odnos u javnoj predškolskoj ustanovi)",
+  "note": "5/22 čl. 9 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 9",
+  "article": "čl. 53",
+  "expect": "(1) Одгајатељи и стручни ",
+  "paragraphs": [
+   "(1) Odgajatelji i stručni suradnici primaju se u radni odnos, u javnoj predškolskoj ustanovi, na temelju javnog natječaja.",
+   "(2) Ostali zaposlenici javne predškolske ustanove primaju se u radni odnos na temelju javnog oglasa.",
+   "(3) Iznimno, osobe iz stavaka (1) i (2) ovog članka, mogu se primiti u radni odnos na određeno vrijeme bez provođenja procedure obveznog javnog oglašavanja sukladno odredbama Zakona o radu i sukladno odredbama Zakona o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba („Službene novine Federacije Bosne i Hercegovine“, br. 55/00, 41/01, 22/05 i 9/08) ukoliko se prima zaposlenik po programima zapošljavanja javnih službi za zapošljavanje.",
+   "(4) Javni natječaj/oglas raspisuje upravni odbor i objavljuje ga u dnevnom listu, a sprovodi ga natječajna komisija.",
+   "(5) Odluku o izboru zaposlenika iz stavaka (1) i (2) ovog članka, na temelju prijedloga natječajne komisije, donosi ravnatelj predškolske ustanove.",
+   "(6) Kandidat nezadovoljan odlukom ravnatelja predškolske ustanove može uložiti žalbu upravnom odboru predškolske ustanove, u roku od osam dana od dana prijema obavijesti o odluci ravnatelja iz stavka (5) ovog članka.",
+   "(7) Odluka upravnog odbora predškolske ustanove je konačna."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 10",
+  "article": "čl. 55",
+  "old": "регулише се правилима",
+  "new": "регулише се Standardima i normativima, правилима",
+  "note": "5/22 adds 'Standardima i normativima,' after 'regulira se' (the Cyrillic 'регулише се')."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 11",
+  "article": "čl. 57",
+  "paragraph": 2,
+  "expect": "(2) Министар доноси пропи",
+  "text": "(2) Pravilnikom o radu predškolske ustanove utvrđuju se vrste prijestupa ili povreda radnih dužnosti, odgovornost za materijalnu štetu, organi vođenja postupka, pravila postupka i mjere."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 12",
+  "after": "čl. 57",
+  "article": {
+   "article": "čl. 57a",
+   "heading": "(Podobnost za rad sa djecom)",
+   "paragraphs": [
+    "(1) Za rad sa djecom nepodobna je osoba koja je pravomoćnom presudom osuđena na kaznu zatvora za kazneno djelo protiv ustavnog poretka, protiv čovječnosti i međunarodnog prava, protiv života i tijela, protiv spolne slobode i morala, protiv braka i obitelji, protiv zdravlja ljudi, protiv javnog reda i pravnog prometa, podmićivanja ili protiv službene ili druge odgovorne funkcije osim ako je nastupila rehabilitacija po posebnom zakonu.",
+    "(2) Zaposleniku predškolske ustanove koji je pravomoćnom presudom osuđen na izdržavanje kazne zatvora u trajanju dužem od tri mjeseca, danom pravomoćnosti presude otkazat će se ugovor o radu bez obveze poštovanja propisanog ili ugovorenog otkaznog roka.",
+    "(3) Ako je zaposlenik predškolske ustanove pravomoćnom presudom osuđen na izdržavanje kazne zatvora u trajanju kraćem od tri mjeseca, u tom slučaju, za period izdržavanja kazne zatvora i period od najduže 15 dana nakon izdržane kazne zatvora, ravnatelj predškolske ustanove donijet će odluku o suspenziji zaposlenika sa poslova i radnih zadataka. Nakon izdržane kazne zatvora zaposlenik je dužan u roku od 15 dana od dana izdržane kazne javiti se na posao, a u protivnom ravnatelj predškolske ustanove će tom zaposleniku neodložno otkazati ugovor o radu, bez obveze poštovanja propisanog ili ugovorenog otkaznog roka.",
+    "(4) Ako je prilikom zasnivanja radnog odnosa sa predškolskom ustanovom zaposlenik predškolske ustanove prikrio tražene informacije, a naknadno se sukladno stavku (1) ovog članka utvrdi nepodobnost te osobe za rad sa djecom, ravnatelj predškolske ustanove će zaposleniku predškolske ustanove neodložno otkazati ugovor o radu, bez obveze poštovanja propisanog ili ugovorenog otkaznog roka.",
+    "(5) Odredbe ovog članka shodno se primjenjuju i na ravnatelja predškolske ustanove, u kojem slučaju će upravni odbor donijeti odluku o prijevremenom razrješenju ravnatelja predškolske ustanove."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 12",
+  "after": "čl. 57a",
+  "article": {
+   "article": "čl. 57b",
+   "heading": "(Privremena suspenzija zaposlenika predškolske ustanove)",
+   "paragraphs": [
+    "(1) U slučaju kada je protiv zaposlenika predškolske ustanove potvrđena optužnica za kaznena djela podmićivanja i protiv službene i druge odgovorne dužnosti, kaznena djela protiv spolne slobode i morala ili za druga kaznena djela za koja se može izreći kazna zatvora veća od pet godina, ravnatelj predškolske ustanove obvezan je donijeti odluku o suspenziji tog zaposlenika, kao i za kaznena djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u obitelji, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zlouporabom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i posebni slučajevi krivotvorenja isprave, ravnatelj predškolske ustanove dužan je donijeti odluku o suspenziji zaposlenika predškolske ustanove, bez obzira na visinu zaprijećene kazne.",
+    "(2) Iznimno od stavka (1) ovog članka, ako se radi o kaznenom djelu protiv čovječnosti i međunarodnog prava, protiv zdravlja ljudi, protiv života i tijela ili protiv spolne slobode i morala, zaposlenik predškolske ustanove, može se suspendirati sa poslova i radnih zadataka i nakon donošenja naredbe o sprovođenju istrage, što se od strane ravnatelja predškolske ustanove cijeni u svakom konkretnom slučaju.",
+    "(3) Suspenzija iz stavka (1) ovog članka traje do pravomoćnog okončanja kaznenog postupka, a u slučaju iz stavka (2) ovog članka do okončanja istrage ili pravomoćnog okončanja kaznenog postupka.",
+    "(4) Ako je zaposleniku predškolske ustanove od strane suda određen pritvor isti se suspendira sa poslova i radnih zadataka odmah po određivanju pritvora, a suspenzija po ovom osnovu traje za vrijeme trajanja istog. Nakon puštanja na slobodu na zaposlenika predškolske ustanove shodno se primjenjuju ostale odredbe ovog zakona kojim se uređuje suspenzija zaposlenika.",
+    "(5) Zaposlenik predškolske ustanove može se suspendirati i u slučaju kada je protiv njega pokrenut disciplinski postupak za težu povredu radne dužnosti. Suspenzija u ovom slučaju traje do pravomoćnog okončanja disciplinskog postupka.",
+    "(6) Odluku o suspenziji zaposlenika, sukladno ovom zakonu, donosi ravnatelj predškolske ustanove.",
+    "(7) Ako se radi o zaposleniku predškolske ustanove koji je zaključio ugovor o radu na određeno vrijeme, suspenzija traje najduže do isteka perioda na koji je ugovor o radu zaključen, nakon čega takvom zaposleniku, ako još uvijek nije okončana istraga ili pravomoćno okončan krivični ili disciplinski postupak, prestaje radni odnos.",
+    "(8) Tijekom trajanja suspenzije zaposlenik predškolske ustanove ima pravo na naknadu plaće u iznosu od 70% svoje osnovne plaće.",
+    "(9) Zaposlenik predškolske ustanove ima pravo na naknadu do punog iznosa plaće koju bi ostvario da je radio, ako se u kaznenom postupku pravomoćno utvrdi da nije kriv za neko od kaznenih djela iz stavka (1) ovog članka, ako se protiv istog obustavi istraga ili pravomoćno utvrdi da nije kriv za neko od kaznenih djela iz stavka (2) ovog članka, odnosno, ako se u disciplinskom postupku utvrdi da ne postoji odgovornost za težu povredu radne dužnosti.",
+    "(10) Protiv odluke o suspenziji iz stavaka (1), (2), (4) i (5) ovog članka, u roku od osam dana od dana zaprimanja iste, zaposlenik predškolske ustanove može podnijeti prigovor upravnom odboru.",
+    "(11) Prigovor izjavljen protiv odluke o suspenziji iz stavaka (1), (2) i (4) ovog članka ne odlaže njeno izvršenje."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 13",
+  "article": "čl. 66",
+  "paragraph": 3,
+  "expect": "(3) Управни одбор распису",
+  "old": "на подручју Кантона.",
+  "new": "на подручју Кантона najkasnije tri mjeseca prije isteka mandata ravnatelja.",
+  "added": "najkasnije tri mjeseca prije isteka mandata ravnatelja",
+  "note": "5/22 adds the words after 'Kantona' (the Cyrillic 'Кантона')."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 14",
+  "article": "čl. 67",
+  "paragraph": 1,
+  "expect": "(1) За директора предшкол",
+  "old": "трогодишњем трајању који се вреднује са 180 ЕЦТС бодова",
+  "new": "četverogodišnjem trajanju koji se vrednuje sa 240 ECTS bodova",
+  "note": "5/22 quotes the words it replaces in Croatian; the Cyrillic words were replaced."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "5/22 čl. 14",
+  "article": "čl. 67",
+  "paragraph": 2,
+  "expect": "(2) Уколико се на поновље"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 15",
+  "article": "čl. 68",
+  "paragraph": 2,
+  "expect": "(2) За директора предшкол",
+  "text": "(2) Za ravnatelja predškolske ustanove ne može biti imenovana osoba:\na) koja je, sukladno članku 57a. ovog zakona, nepodobna za rad s djecom,\nb) na koju se odnosi članak IX 1. Ustava Bosne i Hercegovine,\nc) koja je član izvršnih organa političkih stranaka,\nd) koja ima izravan financijski ili drugi osobni interes u predškolskoj ustanovi u kojoj se kandidira koji bi mogao dovesti do sukoba interesa sa njezinom dužnošću ravnatelja,\ne) kojoj je u posljednje tri godine prije dana objavljivanja natječaja bio otkazan ugovor o radu zbog disciplinske odgovornosti ili kojoj je u istom periodu izrečena disciplinska mjera otpusta iz državne službe,\nf) koja je pravomoćno osuđena za neko od kaznenih djela iz članka 57a. stavak (1) ovog zakona, koja je kažnjavana iz oblasti privrednog prijestupa, kojoj je izrečena zaštitna mjera zabrane vršenja poslova ravnatelja, odgajatelja ili stručnog suradnika predškolske ustanove ili koja u mandatnom periodu stječe uvjete za odlazak u mirovinu shodno odredbama Zakona o radu."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 16",
+  "article": "čl. 69",
+  "field": "heading",
+  "old": "(Вршилац дужности директора)",
+  "new": "(Vršitelj dužnosti ravnatelja predškolske ustanove)",
+  "note": "5/22 čl. 16 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 16",
+  "article": "čl. 69",
+  "expect": "(1) Ако се на расписани к",
+  "paragraphs": [
+   "(1) Ukoliko procedura imenovanja ravnatelja nije okončana prije isteka perioda na koji je imenovan ravnatelj u mandatu, upravni odbor će, bez natječaja, imenovati vršitelja dužnosti ravnatelja predškolske ustanove.",
+   "(2) Vršitelj dužnosti ravnatelja predškolske ustanove mora ispunjavati uvjete iz članka 67. i članka 68. stavak (2) ovog zakona.",
+   "(3) Vršitelj dužnosti ravnatelja predškolske ustanove ima sva prava i dužnosti ravnatelja.",
+   "(4) Vršitelj dužnosti ravnatelja predškolske ustanove može rukovoditi predškolskom ustanovom do imenovanja ravnatelja, a najduže šest mjeseci od dana njegovog imenovanja.",
+   "(5) Ista osoba ne može biti ponovno imenovana za vršitelja dužnosti ravnatelja predškolske ustanove, nakon isteka roka iz stavka (4) ovog članka."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 17",
+  "article": "čl. 72",
+  "old": "дати оснивач и",
+  "new": "дати оснивач, nadležna inspekcija za naobrazbu и",
+  "added": "nadležna inspekcija za naobrazbu",
+  "note": "5/22 adds the words 'nadležna inspekcija za naobrazbu' after 'osnivač' (the Cyrillic 'оснивач') and gives no punctuation; a comma is put after 'оснивач'."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 18",
+  "after": "čl. 72",
+  "article": {
+   "article": "čl. 72a",
+   "heading": "(Suspenzija ravnatelja predškolske ustanove)",
+   "paragraphs": [
+    "(1) U slučaju kada je protiv ravnatelja predškolske ustanove potvrđena optužnica za kaznena djela podmićivanja i protiv službene i druge odgovorne dužnosti, kaznena djela protiv spolne slobode i morala ili za druga kaznena djela za koja se može izreći kazna zatvora veća od pet godina, upravni odbor obvezan je donijeti odluku o suspenziji ravnatelja predškolske ustanove, kao i za kaznena djela Izazivanje nacionalne, rasne i vjerske mržnje, razdora ili netrpeljivosti, Čedomorstvo, Teška tjelesna povreda, Iskorištavanje djeteta ili maloljetnika radi pornografije, Upoznavanje djeteta s pornografijom, Vanbračna zajednica sa mlađim maloljetnikom, Oduzimanje djeteta ili maloljetnika, Zapuštanje ili zlostavljanje djeteta ili maloljetnika, Napuštanje djeteta, Nasilje u obitelji, Posjedovanje i omogućavanje uživanja opojnih droga, Spolni odnošaj zlouporabom položaja, Prinuda na spolni odnošaj, Bludne radnje, Zadovoljenje pohote pred djetetom ili maloljetnikom, Navođenje na prostituciju, Krivotvorenje isprave i Posebni slučajevi krivotvorenja isprave, upravni odbor dužan je donijeti odluku o suspenziji ravnatelja bez obzira na visinu zaprijećene kazne.",
+    "(2) Iznimno od stavka (1) ovog članka, ako se radi o kaznenom djelu protiv čovječnosti i međunarodnog prava, protiv zdravlja ljudi, protiv života i tijela ili protiv spolne slobode i morala, ravnatelj predškolske ustanove može se suspendirati sa poslova i radnih zadataka i nakon donošenja naredbe o sprovođenju istrage, što se od strane upravnog odbora cijeni u svakom konkretnom slučaju.",
+    "(3) Suspenzija iz stavka (1) ovog članka traje do pravomoćnog okončanja kaznenog postupka, a u slučaju iz stavka (2) ovog članka do okončanja istrage ili pravomoćnog okončanja kaznenog postupka.",
+    "(4) Ako je ravnatelju predškolske ustanove od strane suda određen pritvor isti se suspendira sa poslova i radnih zadataka odmah po određivanju pritvora, a suspenzija po ovom temelju traje za vrijeme trajanja istog. Nakon puštanja na slobodu, na ravnatelja predškolske ustanove shodno se primjenjuju ostale odredbe ovog zakona kojim se uređuje suspenzija ravnatelja.",
+    "(5) Tijekom trajanja suspenzije ravnatelj predškolske ustanove ima pravo na naknadu plaće u iznosu od 70% svoje osnovne plaće.",
+    "(6) Odluku o suspenziji ravnatelja predškolske ustanove donosi upravni odbor.",
+    "(7) Suspenzija ravnatelja predškolske ustanove može trajati najduže do isteka mandata na koji je imenovan, nakon čega mu, ako još uvijek nije okončana istraga ili pravomoćno okončan kazneni postupak, prestaje mandat ravnatelja, a odluka o suspenziji na odgovarajući način stavlja se van snage.",
+    "(8) Ravnatelj predškolske ustanove ima pravo na naknadu do punog iznosa plaće koju bi ostvario da je radio, ako se u kaznenom postupku pravomoćno utvrdi da nije kriv za neko od kaznenih djela iz stavka (1) ovog članka, odnosno, obustavi istraga ili pravomoćno utvrdi da nije kriv za neko od kaznenih djela iz stavka (2) ovog članka.",
+    "(9) Protiv odluke o suspenziji iz stavaka (1), (2) i (4) ovog članka, ravnatelj predškolske ustanove, u roku od osam dana od dana zaprimanja odluke, može podnijeti zahtjev upravnom odboru za preispitivanje iste.",
+    "(10) Zahtjev za preispitivanje odluke iz stavka (9) ovog članka ne odlaže njeno izvršenje.",
+    "(11) Ako je za neko od kaznenih djela iz stavka (1) ovog članka potvrđena optužnica, određen pritvor ili donesena naredba o sprovođenju istrage protiv vršitelja dužnosti ravnatelja, upravni odbor dužan je istog prvog narednog dana razriješiti sa funkcije vršitelja dužnosti ravnatelja i na tu funkciju imenovati drugu osobu. Nakon njegovog razrješavanja sa funkcije vršitelja dužnosti ravnatelja, na istu osobu se shodno primjenjuju odredbe članka 57a. stavak (1) ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 18",
+  "after": "čl. 72a",
+  "article": {
+   "article": "čl. 72b",
+   "heading": "(Obveze osobe razriješene ili suspendirane sa dužnosti ravnatelja javne predškolske ustanove)",
+   "paragraphs": [
+    "(1) U slučaju kada je osoba razriješena sa dužnosti ravnatelja javne predškolske ustanove po isteku mandata, kada je razriješena sa dužnosti ravnatelja prije isteka vremena na koje je imenovana ili kada bude suspendirana sa dužnosti, obvezna je pečate predškolske ustanove koji se nalaze kod nje, odmah i bez odlaganja predati sekretaru predškolske ustanove ili osobi koju odredi upravni odbor predškolske ustanove, ukoliko ista nema sekretara.",
+    "(2) O primopredaji pečata u smislu stavka (1) ovog članka sačinjava se zapisnik."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 19",
+  "article": "čl. 73",
+  "field": "heading",
+  "old": "(Мировање права и обавеза из радног односа)",
+  "new": "(Mirovanje prava i obveza iz radnog odnosa)",
+  "note": "5/22 čl. 19 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 19",
+  "article": "čl. 73",
+  "expect": "Запосленику јавне предшко",
+  "paragraphs": [
+   "Zaposleniku javne predškolske ustanove koji je zaposlen na neodređeno vrijeme, a koji je imenovan za ravnatelja iste ili druge predškolske ustanove, ravnatelja javne ustanove ili javnog preduzeća na području Kantona, izabran ili imenovan na neku od javnih dužnosti u organe institucija Bosne i Hercegovine, Federacije Bosne i Hercegovine, Kantona, grada ili općine na području Kantona, odnosno izabran ili imenovan na profesionalnu funkciju u sindikatu, prava i obveze iz radnog odnosa, na njegov pisani zahtjev miruju, a najduže četiri godine od dana izbora ili imenovanja."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 20",
+  "after": "čl. 74",
+  "article": {
+   "article": "čl. 74a",
+   "heading": "(Aktiv ravnatelja)",
+   "paragraphs": [
+    "(1) U gradu ili općini na području Kantona formira se aktiv ravnatelja predškolskih ustanova (u daljem tekstu: aktiv ravnatelja).",
+    "(2) Aktiv ravnatelja može se formirati za područje jednog grada, dva grada ili više gradova i jedne ili više općina, odnosno za područje jedne ili više općina, u kojem slučaju isti čine ravnatelji predškolskih ustanova sa područja tog grada, gradova ili općine odnosno općina.",
+    "(3) Aktom o formiranju aktiva ravnatelja bliže se uređuju način organiziranja, djelokrug rada i ostali poslovi aktiva ravnatelja.",
+    "(4) Akt iz stavka (3) ovog članka donosi ministar.",
+    "(5) Aktiv ravnatelja donosi poslovnik o radu, kojim se uređuje način rada.",
+    "(6) Aktivi ravnatelja mogu formirati aktiv ravnatelja predškolskih ustanova Kantona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 21",
+  "article": "čl. 83",
+  "old": "провођење прегледа дјеце",
+  "new": "провођење besplatnog прегледа дјеце",
+  "note": "5/22 adds the word 'besplatnog' after 'provođenje' (the Cyrillic 'провођење') in item д)."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 22",
+  "after": "čl. 90",
+  "article": {
+   "article": "čl. 90a",
+   "paragraphs": [
+    "(1) Pravna ili fizička osoba će se kazniti novčanom kaznom od 2.000 do 10.000 KM za prekršaj ako obavlja djelatnost predškolskog odgoja i naobrazbe suprotno odredbama članka 19. ovog zakona.",
+    "(2) Za prekršaj iz stavka (1) ovog članka, kaznit će se i odgovorna osoba u pravnoj osobi novčanom kaznom od 600 do 3.000 KM.",
+    "(3) Za prekršaj propisan ovim člankom, uz novčanu kaznu, može se izreći i zaštitna mjera zabrana obavljanja djelatnosti pravnoj osobi, odnosno dužnosti odgovornoj osobi u pravnoj osobi."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 23",
+  "article": "čl. 92",
+  "paragraph": 1,
+  "expect": "(1) Предшколска установа ",
+  "old": "члана 52. став (4)",
+  "new": "члана 52. stavak (5)",
+  "note": "5/22 replaces 'stavak (4)' with 'stavak (5)' in item b) (the Cyrillic 'став (4)')."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 1",
+  "article": "čl. 2",
+  "after": 2,
+  "expect": "(2) Предшколски одгој и о",
+  "text": "(3) Svaki vid okupljanja grupe djece (više od dvoje djece) predškolske dobi, koji podrazumijeva osiguran boravak, ishranu kao i organizirane aktivnosti s djecom, izuzev okupljanja djece predškolske dobi pod nadzorom roditelja/ staratelja u igraonicama u sklopu trgovačkih i ugostiteljskih objekata te okupljanja djece predškolske dobi u objektima vjerskih zajednica i crkava u svrhu vjerske pouke, smatra se predškolskim odgojem i naobrazbom u smislu ovog zakona i realizira se u predškolskim ustanovama."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 4,
+  "expect": "(3) Предшколски одгој и о",
+  "old": "(3) ",
+  "new": "(4) ",
+  "renumber": {
+   "clause": "Dosadašnji stavak (3) postaje stavak (4).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 4,
+  "expect": "(4) Предшколски",
+  "old": "посебног интереса",
+  "new": "посебног društvenog интереса",
+  "note": "5/25 adds the word 'društvenog' after 'posebnog' (the Cyrillic 'посебног') in the former st. (3)."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(1) Предшколске установе ",
+  "old": "Предшколске установе обављају дјелатност одгоја и образовања",
+  "new": "Djelatnost predškolskog odgoja i naobrazbe obavlja se",
+  "note": "5/25 quotes the words it replaces in Croatian; the Cyrillic words were replaced."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 3",
+  "article": "čl. 49",
+  "paragraph": 4,
+  "expect": "(4) Приправнички стаж за ",
+  "old": "осам",
+  "new": "12",
+  "note": "5/25 replaces the word 'osam' (the Cyrillic 'осам') with the number '12'."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 4",
+  "article": "čl. 50",
+  "old": "асистента, могу",
+  "new": "асистента u odgojnoj grupi, могу",
+  "added": "u odgojnoj grupi",
+  "note": "5/25 adds the words 'u odgojnoj grupi' after 'asistenta' (the Cyrillic 'асистента'), before the comma."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 3,
+  "expect": "(3) Iznimno, osobe iz stavaka",
+  "text": "(3) Iznimno, javna predškolska ustanova može vršiti prijem uposlenika u radni odnos na određeno vrijeme bez provođenja javnog natječaja/javnog oglasa, i to:\na) ukoliko se po okončanju konkursne procedure ne bude mogao izabrati kandidat koji ispunjava uvjete natječaja za radna mjesta iz stavka (1) ovog članka, javna predškolska ustanova može primiti osobu odgovarajućeg profila i stručne spreme, na određeni period, ne dulji od 180 dana;\nb) radi zamjene odsutnog uposlenika, može se primiti osoba odgovarajućeg profila i stručne spreme, koja ispunjava uvjete predviđene ovim zakonom, na određeni period, ne dulji od 180 dana;\nc) radi izvršavanja neophodnih poslova, ne više od jedanput u toku godine, uz suglasnost osnivača, može se primiti osoba odgovarajućeg profila i stručne spreme, na period ne dulji od 180 dana od dana zaključenja ugovora, unutar kojeg perioda je predškolska ustanova dužna raspisati javni natječaj/javni oglas, u slučaju da i dalje postoji potreba za takvim radnim angažmanom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "after": 3,
+  "expect": "(3) Iznimno, javna predškolska",
+  "text": "(4) Ukoliko se po okončanju natječaja ne bude mogao izabrati kandidat, sukladno stavku (3) ovog članka, predškolska ustanova može angažirati uposlenika bez zasnivanja radnog odnosa u cilju realizacije obveznog programa predškolskog odgoja i naobrazbe, koji je u radnom odnosu kod drugog poslodavca ili kojem je ranije prestao radni odnos sukladno odredbama Zakona o radu („Službene novine Federacije Bosne i Hercegovine“, br. 26/16, 89/18, 23/20, 44/22 i 39/24) (u daljnjem tekstu: Zakon o radu), usljed navršavanja godina života odnosno godina staža osiguranja sukladno propisima o mirovinskom i invalidskom osiguranju."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 8,
+  "expect": "(7) Odluka upravnog",
+  "old": "(7) ",
+  "new": "(8) ",
+  "renumber": {
+   "clause": "Dasadašnji stavci (4), (5), (6) i (7) postaju stavci (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    7
+   ],
+   "to": [
+    8
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 7,
+  "expect": "(6) Kandidat nezadovoljan",
+  "old": "(6) ",
+  "new": "(7) ",
+  "renumber": {
+   "clause": "Dasadašnji stavci (4), (5), (6) i (7) postaju stavci (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 6,
+  "expect": "(5) Odluku o izboru",
+  "old": "(5) ",
+  "new": "(6) ",
+  "renumber": {
+   "clause": "Dasadašnji stavci (4), (5), (6) i (7) postaju stavci (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 5,
+  "expect": "(4) Javni natječaj",
+  "old": "(4) ",
+  "new": "(5) ",
+  "renumber": {
+   "clause": "Dasadašnji stavci (4), (5), (6) i (7) postaju stavci (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/25 čl. 6",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "expect": "(2) Уколико запосленици и",
+  "text": "(2) Ukoliko uposlenici iz stavka (1) ovog članka koriste godišnji odmor u dijelovima, prvi dio koriste bez prekida u trajanju od najmanje 12 radnih dana u toku kalendarske godine, a drugi dio najkasnije do 30. lipnja naredne godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 6",
+  "article": "čl. 56",
+  "after": 2,
+  "expect": "(2) Ukoliko uposlenici",
+  "text": "(3) Uposlenik iz stavka (1) ovog članka koji ne iskoristi prvi dio godišnjeg odmora, u smislu stavka (2) ovog članka, nema pravo prenošenja godišnjeg odmora u narednu godinu."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 6",
+  "article": "čl. 56",
+  "paragraph": 4,
+  "expect": "(3) Остали запосленици пр",
+  "old": "(3) ",
+  "new": "(4) ",
+  "renumber": {
+   "clause": "Dosadašnji stavak (3) postaje stavak (4).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 7",
+  "article": "čl. 66",
+  "after": 7,
+  "text": "(8) Stupanjem na dužnost ravnatelj predškolske ustanove s predškolskom ustanovom zaključuje ugovor o obavljanju poslova ravnatelja predškolske ustanove na puno radno vrijeme, koji u ime predškolske ustanove potpisuje predsjednik upravnog odbora ili druga osoba koju ovlasti upravni odbor."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 7",
+  "article": "čl. 66",
+  "after": 8,
+  "text": "(9) O pravima, obvezama, odgovornostima i drugim pravnim interesima ravnatelja predškolske ustanove, ako ovim zakonom nije drugačije propisano, odlučuje upravni odbor."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 7",
+  "article": "čl. 66",
+  "after": 9,
+  "text": "(10) Protiv odluke iz stavka (9) ovog članka ravnatelj predškolske ustanove može upravnom odboru podnijeti zahtjev za njeno preispitivanje, kao i pokrenuti parnični postupak. Podneseni zahtjev za preispitivanje odluke ne odlaže njeno izvršenje."
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 8",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "expect": "Министарство предшколским",
+  "old": "дјелатности установе,",
+  "new": "дјелатности установе, sukladno mogućnostima",
+  "note": "5/25 adds the words 'sukladno mogućnostima' after the text 'ustanove,' (the Cyrillic 'установе,') in item ф); the item then ends without a comma, as written."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/25 čl. 9",
+  "after": "čl. 91",
+  "article": {
+   "article": "čl. 91a",
+   "heading": "(Kaznene odredbe)",
+   "paragraphs": [
+    "(1) Pravna osoba koja bude zatečena u realiziranju djelatnosti predškolskog odgoja iz članka 2. stavak (3) ovog zakona, a pri tome nije registrirana kao predškolska ustanova, kaznit će se novčanom kaznom od 10.000 KM do 20.000 KM.",
+    "(2) Fizička osoba u svojstvu obrtnika koja bude zatečena u realiziranju djelatnosti predškolskog odgoja iz članka 2. stavak (3) ovog zakona, a pri tome nije registrirana kao predškolska ustanova, kaznit će se novčanom kaznom od 5.000 KM do 10.000 KM.",
+    "(3) Za prekršaj iz stavka (1) ovog članka kaznit će se i odgovorna osoba u pravnoj osobi novčanom kaznom od 1.000 KM do 5.000 KM.",
+    "(4) Za prekršaj iz stavka (1) ovog članka pored novčane kazne može se izreći i zaštitna mjera zabrana obavljanja djelatnosti."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "18/25 čl. 1",
+  "after": "čl. 85",
+  "article": {
+   "article": "čl. 85a",
+   "heading": "(Subvencioniranje boravka djece u predškolskim ustanovama)",
+   "paragraphs": [
+    "Iz Budžeta Kantona može se subvencionirati boravak djece u predškolskim ustanovama na području Kantona, u skladu sa planiranim sredstvima u Budžetu Kantona i po posebnom programu koji donosi Vlada Kantona."
+   ]
+  }
+ }
+]

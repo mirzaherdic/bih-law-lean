@@ -200,3 +200,4 @@ file and a row here.
 | Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
 | Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
+| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |

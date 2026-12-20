@@ -88,6 +88,10 @@ usk.broken = broken
 
 # Each issue: its file on the Assembly's site, its date and the masthead line that gives date and edition.
 ISSUES = {
+    "9/15": ("2015/SluzbeneNovineTK BR 9 2015.pdf",
+             "ГОДИНА 22 • ТУЗЛА, УТОРАК , 18. АУГУСТ 2015. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 9"),
+    "14/17": ("2017/Sluzbene novine TK br. 14 - 2017.pdf",
+              "GODINA 24 • TUZLA, PONEDJELJAK, 9. OKTOBAR 2017. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 14"),
     "10/20": ("2020/SluzbenenoviniTKr10juni2020.pdf",
               "ГОДИНА 27 • ТУЗЛА, ЧЕТВРТАК, 25. ЈУНИ 2020. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 10"),
     "11/20": ("2020/SluzbenenovinetKBR11020.pdf",
@@ -118,10 +122,15 @@ ISSUES = {
              "GODINA 32 • TUZLA, PETAK, 21. OŽUJKA 2025. GODINE • IZDANJE NA HRVATSKOM JEZIKU • BROJ 5"),
     "14/25": ("2025/Sluzbene_novine_TK_BR_14-2025.pdf",
               "GODINA 31 • TUZLA, PETAK, 17. OKTOBAR 2025. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 14"),
+    "3/24": ("2024/SluzbenenovineTKBR.3-2024.pdf",
+             "GODINA 31 • TUZLA, PONEDJELJAK, 26. VELJAČE 2024. GODINE • IZDANJE NA HRVATSKOM JEZIKU • BROJ 3"),
+    "2/25": ("2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+             "GODINA 32 • TUZLA, SRIJEDA, 29. SIJEČNJA 2025. GODINE • IZDANJE NA HRVATSKOM JEZIKU • BROJ 2"),
     "18/25": ("2025/Sluzbene_novine_TK_BR_18-2025.pdf",
               "GODINA 32 • TUZLA, UTORAK, 30. DECEMBAR 2025. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 18"),
 }
-DATES = {"10/20": "2020-06-25", "11/20": "2020-07-28", "8/21": "2021-05-11", "11/21": "2021-06-29",
+DATES = {"9/15": "2015-08-18", "14/17": "2017-10-09", "3/24": "2024-02-26", "2/25": "2025-01-29",
+         "10/20": "2020-06-25", "11/20": "2020-07-28", "8/21": "2021-05-11", "11/21": "2021-06-29",
          "21/21": "2021-12-03", "22/21": "2021-12-28", "5/22": "2022-03-31", "6/22": "2022-04-12",
          "10/22": "2022-05-20", "11/22": "2022-06-16", "16/22": "2022-09-08", "9/23": "2023-06-12",
          "12/23": "2023-08-02", "5/25": "2025-03-21", "14/25": "2025-10-17", "18/25": "2025-12-30"}
@@ -158,9 +167,126 @@ ACTS = {
         "amendments": [("22/21", "AUTENTIČNO TUMAČENJE"), ("5/22", "VISOKOJ"), ("11/22", "VISOKOM"),
                        ("16/22", "VISOKOM"), ("5/25", "VISOKOJ"), ("14/25", "VISOKOM")],
     },
+    # MH-697: the canton's other education laws
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": {
+        "title": "Закон о предшколском одгоју и образовању",
+        "issue": "10/20", "item": "659", "next": "660", "expected": 102,
+        "drop": ("Број: 01-02-342-2/20 Тузла, 11.6.2020. године Предсједник Законодавно-правне комисије Скупштине "
+                 "Тузланског кантона Муамер Зукић, с.р.",),
+        "amendments": [("5/22", "PREDŠKOLSKOM"), ("5/25", "PREDŠKOLSKOM"), ("18/25", "PREDŠKOLSKOM")],
+        "check": "preschool",
+    },
+    "zakon-o-obrazovanju-odraslih": {
+        "title": "Закон о образовању одраслих",
+        "issue": "9/15", "item": "484", "end": "Б о с н а и Х е р ц е г о в и н а", "expected": 62,
+        "titles": ("ЗАКОН",), "consolidated_base": False,
+        "syllable_breaks": ("вре-менски", "испу-њености", "ко-мисија,", "научно-истраживачких", "обра-зовања",
+                            "одго-варајући", "оспо-собљавања", "тржи-шним"),
+        # a line the gazette justified by spacing its letters: the layout step reads a space after every letter; the
+        # word spaces are the space glyphs drawn between the words (čl. 6 item д))
+        "respaced": (("к о н т и н у и р а н о г с т р у ч н о г у с а в р ш а в а њ а и т о к о м ц и ј е л о г",
+                      "континуираног стручног усавршавања и током цијелог"),),
+        "repealed": {"čl. 38": {"by": "5/22 čl. 17", "footnote": "Članak 38. briše se."}},
+        "amendments": [("5/22", "ODRASLIH")],
+        "check": "adult",
+    },
+    "zakon-o-naucnoistrazivackom-radu": {
+        "title": "Zakon o naučnoistraživačkom radu",
+        "issue": "14/17", "item": "549", "item_prefix": True, "end": "B o s n a i H e r c e g o v i n a",
+        "expected": 113, "consolidated_base": False,
+        "syllable_breaks": ("istra-živačkorazvojnog", "istraživačko-razvojnom", "naučno-istraživački,",
+                            "naučno-istraživačkog", "orga-nizacija,"),
+        "rejoin": (("u stavu (1) tačke a), b),", "d) i e) ovog člana"),),
+        "repealed": {
+            "čl. 21": {"by": "8/21 čl. 5", "footnote": "Члан 21. брише се."},
+            "čl. 23": {"by": "8/21 čl. 7", "footnote": "Члан 23. брише се."},
+            "čl. 24": {"by": "8/21 čl. 8", "footnote": "Члан 24. брише се."}},
+        "amending_fixes": (
+            ("8/21", "развоја; ТУЗЛАНСКОГ КАНТОНА ф)", "развоја; ф)"),   # the masthead of the next page
+            ("8/21", "научноистра-живачког", "научноистраживачког")),   # 8/21 čl. 6 (items ц), д)): divided words
+        "amendments": [("8/21", "ISTRAŽIVAČK"), ("16/22", "ISTRAŽIVAČK"), ("9/23", "ISTRAŽIVAČK"),
+                       ("3/24", "ISTRAŽIVAČK"), ("2/25", "ISTRAŽIVAČK"), ("18/25", "ISTRAŽIVAČK")],
+        "check": "research",
+    },
 }
 
 TITLE = ("З А К О Н", "Z A K O N")
+
+# 9/15 (the adult education law) draws its text in Type0 fonts (Identity-H) with no ToUnicode map, so a reader takes
+# each glyph id for a character: Cyrillic letters come out shifted ('ɁȺɄɈɇ' for 'ЗАКОН') and digits, parentheses
+# and full stops as control characters, which pdf_text drops. The fonts (subsets of TimesNewRomanPSMT,
+# TimesNewRomanPS-BoldMT, Arial-BoldMT) keep the TrueType glyph order: glyph id + 29 is the ASCII character (space
+# 3 … '~' 97: the widths in /W are those of '(' ')' at 11, 12, ',' '-' '.' '/' at 15–18 and the digits at 19–28),
+# glyph id + 0x1D6 the Cyrillic letters А–я, and the other glyphs the act uses are read from their words and widths
+# (GLYPHS). Any other glyph stops the run (glyph_text).
+GLYPH_ISSUES = {"9/15"}
+GLYPHS = {
+    135: "•",        # masthead separator, width 350
+    177: "–",        # en dash, width 500 ('ниво образовања – висока стручна спрема', čl. 34)
+    179: "“",        # width 444: closes a citation ('Тузланског кантона“.'); also opens one, as printed
+    180: "”",        # width 444 ('кантона”, бр. 7/97')
+    196: "„",        # width 444 ('у „Службеним новинама')
+    237: "−",        # width 564, the width of the minus sign; printed as a dash in čl. 34 ('образовања − висока')
+    563: "Ј", 564: "Љ", 565: "Њ", 566: "Ћ",
+    635: "ђ", 641: "ј", 642: "љ", 643: "њ", 644: "ћ", 647: "џ",
+}
+
+
+def glyph_char(gid: int) -> str:
+    if 3 <= gid <= 97:
+        return chr(gid + 29)
+    if 0x410 <= gid + 0x1D6 <= 0x44F:
+        return chr(gid + 0x1D6)
+    return GLYPHS.get(gid, "\ufffd")
+
+
+class _GlyphFont:
+    """A pypdf Font whose characters are read from glyph ids (glyph_char)."""
+
+    def __init__(self, font):
+        self._font = font
+
+    def __getattr__(self, name):
+        return getattr(self._font, name)
+
+    def get_unicode_characters(self, codes):
+        return [glyph_char(ord(c) if isinstance(c, str) else c) for c in codes]
+
+
+class GlyphReader(usk.pdf_text.PageReader):
+    """pdf_text.PageReader that reads Type0 fonts without a ToUnicode map by glyph id."""
+
+    def font(self, resources, name):
+        got = super().font(resources, name)
+        if got is None or isinstance(got[1], _GlyphFont):
+            return got
+        fonts = resources.get("/Font").get_object()
+        resource = fonts[name].get_object()
+        if resource.get("/Subtype") == "/Type0" and "/ToUnicode" not in resource:
+            ref = fonts.raw_get(name)
+            got = (got[0] + "#glyph", _GlyphFont(got[1]))
+            self.fonts[(ref.idnum, ref.generation) if hasattr(ref, "idnum") else id(ref)] = got
+        return got
+
+
+def glyph_pages(raw: bytes) -> list:
+    """pdf_text.page_lines for an issue in GLYPH_ISSUES."""
+    import io
+    pdf_text = usk.pdf_text
+    reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
+    # skip_white off: 9/15 fills its text in a Separation colour space at tint 1 ('/Cs8 cs 1 scn'), full ink, which
+    # PageReader's white test (every value 1.0) would take for white
+    interpreter = GlyphReader(reader, None, False)
+    pages = []
+    for page in reader.pages:
+        box = page.mediabox
+        pages.append((float(box.bottom), float(box.top), pdf_text.to_lines(interpreter.page(page))))
+    return pages
+
+
+def issue_lines(raw: bytes, number: str):
+    """usk_education.joined_lines of the issue, read by glyph id where GLYPH_ISSUES says so."""
+    return usk.joined_lines(glyph_pages(raw) if number in GLYPH_ISSUES else raw)
 
 
 def raw_name(number: str) -> str:
@@ -176,11 +302,11 @@ def fetch(number: str, folder: Path, offline: bool) -> bytes:
     return usk.fetch(issue_url(number), folder / "raw" / raw_name(number), offline)
 
 
-def amending_text(raw: bytes, key: str) -> str:
+def amending_text(raw: bytes, key: str, number: str = "") -> str:
     """The amending law (or the Assembly's authentic interpretation) in its issue, from the line above its title to its
     signature ('Број:' / 'Broj:'), whitespace collapsed: the first act whose title (the four lines from 'З А К О Н',
     'Z A K O N', 'ZAKON O IZMJEN…', 'AUTENTIČNO TUMAČENJE', transliterated, in capitals) holds the key words."""
-    lines, hyphens = usk.joined_lines(raw)
+    lines, hyphens = issue_lines(raw, number)
     upper = [latin(line).upper() for line in lines]
     start = next(i for i, line in enumerate(lines) if (line in TITLE or upper[i].startswith(("ZAKON O IZMJEN",
                  "ZAKON O DOPUN", "AUTENTIČNO TUMAČENJE"))) and key in " ".join(upper[i:i + 4]))
@@ -201,9 +327,12 @@ def latin_ids(articles: list[dict]) -> list[str]:
 
 
 def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
-    lines, hyphens = usk.joined_lines(raw)
-    item = lines.index(act["item"])
-    start = next(i for i in range(item, len(lines)) if lines[i] in TITLE)
+    lines, hyphens = issue_lines(raw, act["issue"])
+    if act.get("item_prefix"):   # the item number joined to its enacting clause ("549 Na osnovu člana 24. …")
+        item = next(i for i, line in enumerate(lines) if line.startswith(act["item"] + " "))
+    else:
+        item = lines.index(act["item"])
+    start = next(i for i in range(item, len(lines)) if lines[i] in act.get("titles", TITLE))
     # the next item: its number on a line of its own, or its enacting clause where the layout joined the number
     # to the line before (cut off there, "end_number")
     end = next(i for i in range(start, len(lines)) if lines[i] == act.get("next") or lines[i].startswith(act.get("end", "\0")))
@@ -212,14 +341,44 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
             raise SystemExit(f"{act['title']}: no item number {act['end_number']!r} at the end of {lines[end - 1][-40:]!r}")
         lines[end - 1] = lines[end - 1][:-len(act["end_number"]) - 1]
     lines, dropped, joined = usk.rejoin(lines[start:end], hyphens)
+    # Breaks the layout step left inside a sentence that rejoin does not take for one: (end of the line, start of
+    # the next), joined by a space ("tačke a), b)," / "d) i e) ovog člana", 14/17 čl. 39 st. (2))
+    for a_end, b_start in act.get("rejoin", ()):
+        k = next((k for k in range(len(lines) - 1) if lines[k].endswith(a_end) and lines[k + 1].startswith(b_start)),
+                 None)
+        if k is None:
+            raise SystemExit(f"{act['title']}: no line break {a_end!r} / {b_start!r}")
+        joined.append(f"{lines[k][-25:]!r} / {lines[k + 1][:25]!r}".replace('"', "'"))
+        lines[k:k + 2] = [lines[k] + " " + lines[k + 1]]
+    # Lines the layout reads into the act's text that are not part of it, each dropped once where the act lists it
+    # (10/20, preschool law: the Commission's signature, printed in the column beside čl. 5, read after its item ц))
+    for line in act.get("drop", ()):
+        if line not in lines:
+            raise SystemExit(f"{act['title']}: no line {line[:60]!r} to drop")
+        lines.remove(line)
+    for printed, read in act.get("respaced", ()):
+        if sum(line.count(printed) for line in lines) != 1:
+            raise SystemExit(f"{act['title']}: letter-spaced words {printed!r} not found once")
+        lines = [line.replace(printed, read) for line in lines]
+    # Issues that do divide words at a line end (9/15, 14/17): the hyphen of each division listed is dropped
+    # ("обра-" / "зовања" is "образовања"); every other hyphen at a line end is a compound's and stays.
+    divided = []
+    for word in act.get("syllable_breaks", ()):
+        a, b = word.split("-", 1)
+        if (a, b) not in hyphens or not any(word in line for line in lines):
+            raise SystemExit(f"{act['title']}: no line-end hyphen {word!r}")
+        lines = [line.replace(word, a + b) for line in lines]
+        divided.append(word)
     text = "\n".join(lines)
+    if "\ufffd" in text:
+        raise SystemExit(f"{act['title']}: a glyph not in GLYPHS: {text[max(0, text.index(chr(0xfffd)) - 60):][:120]!r}")
     kept = sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
     articles = usk.unmask(split_articles(usk.mask(lines)))
     suffixed = latin_ids(articles)
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
-    return articles, {"dropped": dropped, "joined": joined, "kept": kept, "suffixed": suffixed}
+    return articles, {"dropped": dropped, "joined": joined, "kept": kept, "suffixed": suffixed, "divided": divided}
 
 
 def build(slug: str, offline: bool) -> int:
@@ -238,8 +397,14 @@ def build(slug: str, offline: bool) -> int:
         if amendment[1]:
             key = hashlib.sha256(raw_amendment).hexdigest() + " " + amendment[1]
             if key not in cache:
-                cache[key] = amending_text(raw_amendment, amendment[1])
+                cache[key] = amending_text(raw_amendment, amendment[1], amendment[0])
             texts[amendment[0]] = cache[key]
+    # Layout faults of an amending text, corrected before its inserted words are checked (act "amending_fixes":
+    # issue, words as read, words as printed): a masthead line read inside an article, a word divided at a line end
+    for number, wrong, right in act.get("amending_fixes", ()):
+        if wrong not in texts[number]:
+            raise SystemExit(f"{slug}: {wrong!r} not in the text of {number}")
+        texts[number] = texts[number].replace(wrong, right)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf8")
     log = []
     edits_path = HERE / "amendments" / f"{JURISDICTION}-{slug}.json"
@@ -250,7 +415,8 @@ def build(slug: str, offline: bool) -> int:
         latin_ids(articles)
     print(f"{slug}: {count_articles(articles)} articles; joined {len(report['joined'])}; suffixed {report['suffixed']}; "
           f"{len(log)} edits")
-    numbers = [act["issue"] + " – prečišćeni tekst"] + [
+    consolidated_base = act.get("consolidated_base", True)
+    numbers = [act["issue"] + (" – prečišćeni tekst" if consolidated_base else "")] + [
         a[0] + (f" – presuda Ustavnog suda FBiH {a[2]}" if not a[1] else
                 " – autentično tumačenje" if a[1].startswith("AUTENTIČNO") else "") for a in act["amendments"]]
     meta = {
@@ -264,22 +430,35 @@ def build(slug: str, offline: bool) -> int:
         "consolidated": False,
         "articles": count_articles(articles),
         "notes": [
-            f"Not an official consolidated text as a whole: the base is the consolidated text the Legislative Commission "
-            f"(Zakonodavno-pravna komisija) of the Assembly of Tuzlanski kanton established and published in "
-            f"{act['issue']} ({ISSUES[act['issue']][1]}), item {act['item']}; the later amending acts were applied by "
-            f"scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked "
-            "against the amending act's text in its issue (every inserted text found word for word).",
-            SOURCE_NOTE,
+            (f"Not an official consolidated text as a whole: the base is the consolidated text the Legislative Commission "
+             f"(Zakonodavno-pravna komisija) of the Assembly of Tuzlanski kanton established and published in "
+             f"{act['issue']} ({ISSUES[act['issue']][1]}), item {act['item']}; the later amending acts were applied by "
+             f"scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked "
+             "against the amending act's text in its issue (every inserted text found word for word)."
+             if consolidated_base else
+             f"No consolidated text: the base is the law as the Assembly of Tuzlanski kanton adopted it and published "
+             f"it in {act['issue']} ({ISSUES[act['issue']][1]}), item {act['item']}; the later amending acts were "
+             f"applied by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit "
+             "checked against the amending act's text in its issue (every inserted text found word for word)."),
+            SOURCE_NOTES.get(slug, SOURCE_NOTE),
             EDITIONS_NOTE,
         ] + NOTES[slug] + [
             "Text as extracted (scripts/corpus/tk_education.py): the issue's text layer; running headers and page "
-            "numbers dropped; the Commission's enacting clause and signature above the title are left out.",
+            "numbers dropped; " + ("the Commission's enacting clause and signature above the title are left out."
+                                   if consolidated_base else
+                                   "the enacting clause above the title and the signature after the last article are "
+                                   "left out."),
             f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])}): "
             + "; ".join(report["joined"]) + ".",
             "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 10/20 and 21/21 "
             "every line that ends in a hyphen ends in the first part of a compound, 'одгојно-' / 'образовни'), so the "
-            f"hyphen is the compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".",
-            AMENDMENT_CHECK,
+            f"hyphen is the compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + "."
+            if not report["divided"] else
+            f"Hyphens at line ends: {act['issue']} divides words at a line end, so a hyphen there is kept only where "
+            f"it joins two words of a compound ({len(report['kept'])}: "
+            + ", ".join(report["kept"]) + f"); dropped where it divides a word ({len(report['divided'])}: "
+            + ", ".join(report["divided"]) + ")." + DIVIDED_NOTES.get(slug, ""),
+            CHECKS.get(act.get("check"), AMENDMENT_CHECK),
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     if act.get("repealed"):
@@ -321,7 +500,155 @@ AMENDMENT_CHECK = (
     "'10/20, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25 i 18/25', 3/26; higher: '21/21, 22/21, "
     "5/22, 11/22, 16/22, 5/25 i 14/25', 1/26). Not checked: issues after 14/26.")
 
+SOURCE_NOTES = {
+    "zakon-o-obrazovanju-odraslih": (
+        "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, "
+        "'Službene novine TK', files under /Dokumenti/sl_novine/<year>/; also linked from vladatk.gov.ba). The cantonal "
+        "Ministry of Education and Science (montk.gov.ba, 'Obrazovanje odraslih – propisi') posts the law as a copy of "
+        "the same gazette pages ('zakon-o-obrazovanju-odraslih-sa-izmjenama.pdf', 9/15 and 5/22), not as a text of its "
+        "own. 9/15 draws the law in fonts without a ToUnicode map: its text layer, read as printed, shifts every "
+        "Cyrillic letter ('ɁȺɄɈɇ' for 'ЗАКОН') and loses every digit, parenthesis and full stop; the recipe reads "
+        "each glyph by its id in the font (tk_education.GLYPHS: glyph id + 29 for ASCII, + 0x1D6 for А–я, and ten "
+        "further glyphs read from their words and widths: Ј Љ Њ Ћ ђ ј љ њ ћ џ, the quotation marks „ “ ”, an en "
+        "dash and a minus sign)."),
+    "zakon-o-naucnoistrazivackom-radu": (
+        "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, "
+        "'Službene novine TK', files under /Dokumenti/sl_novine/<year>/; also linked from vladatk.gov.ba). The cantonal "
+        "Ministry of Education and Science (montk.gov.ba, 'Nauka – propisi') posts the law as copies of the gazette "
+        "pages of the amending laws ('zakon-NIR.pdf', its link naming '14/17, 8/21, 16/22, 9/23, 3/24, 1/25 i 18/25'; "
+        "the register of 2025 and the bylaws of 2026 give 2/25), not as a text of its own."),
+}
+DIVIDED_NOTES = {
+    "zakon-o-obrazovanju-odraslih": (
+        " 'научно-' / 'истраживачких' (čl. 46 st. (2)) is read as a division: the canton's laws write the word as one "
+        "('научноистраживачки', the title of its law of 14/17); 'педагошко-психолошко-методичко-дидактичким' is printed so inside a line "
+        "too (čl. 35)."),
+    "zakon-o-naucnoistrazivackom-radu": (
+        " The law writes 'naučnoistraživački' (about 200 times) and 'istraživačkorazvojni' (10 times) as one word "
+        "inside a line, but 'naučno-tehnološki' and 'poslovno-tehnološki' with a hyphen."),
+}
+_CHECK = (
+    "Amendment check (2026-12-20): the Assembly's chronological registers of Službene novine TK (Hronološki registar, "
+    "listing every act of each issue; on the site for 1994–2025 except 2014) were searched for every act on {what} "
+    "('{terms}', in Latin and Cyrillic); the text of every issue of 2026 on the site (1/26 to 14/26; 15/26 and later "
+    "return 404 on 2026-12-20) was searched for the law's title. {found} Not checked: issues after 14/26.")
+CHECKS = {
+    "preschool": _CHECK.format(
+        what="preschool education", terms="predškol', 'предшкол",
+        found="The acts found are the consolidated text 10/20 and the amending laws 5/22, 5/25 and 18/25 applied here "
+              "(the laws the consolidated text names, 12/09, 8/11, 10/13 and 8/18, are in it, čl. 101); a bylaw of 2026 "
+              "cites the law as '10/20, 5/22, 5/25 i 18/25' (3/26)."),
+    "adult": _CHECK.format(
+        what="adult education", terms="odrasl', 'одрасл', 'naobrazb",
+        found="The acts found are 9/15 and the amending law 5/22 applied here; no bylaw of 2026 cites the law with its "
+              "gazette numbers. The Government's work programmes for 2025 (5/25) and 2026 (2/26) plan a further "
+              "'Zakon o izmjenama i dopunama Zakona o naobrazbi odraslih' (draft and proposal in 2026), not adopted in "
+              "the issues read."),
+    "research": _CHECK.format(
+        what="scientific research", terms="istraživačk', 'истраживачк', 'znanstven",
+        found="The acts found are 14/17 and the amending laws 8/21, 16/22, 9/23, 3/24, 2/25 and 18/25 applied here; "
+              "bylaws of 2026 cite the law as '14/17, 8/21, 16/22, 9/23, 3/24, 2/25 i 18/25' (3/26, 6/26, 14/26). 18/25 "
+              "čl. 3 authorises the Legislative Commission to establish a consolidated text; none is in 1/26–14/26."),
+}
+
 NOTES = {
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": [
+        "The consolidated text 10/20 (Serbian) covers 12/09, 8/11, 10/13 and 8/18 (its čl. 101).",
+        "Applying 5/22 (Croatian, in force on the eighth day after 31. 3. 2022): čl. 1 (čl. 18: st. (4) replaced, new "
+        "st. (5), st. (5), (6) become (6), (7)), čl. 2 (čl. 19 st. (1) replaced), čl. 3 (čl. 27: new st. (3)), čl. 4 "
+        "(čl. 37 st. (2): item б) replaced by a Latin item b)), čl. 5 (čl. 42: new st. (5)), čl. 6 (čl. 50: words "
+        "replaced), čl. 7 (čl. 51: gazette numbers added after '26/16'; it gives '89/18 i 23/20)' with no comma, so a "
+        "comma was put after '26/16' and its parenthesis closes the citation), čl. 8 (čl. 52: '/sanitarni' added in "
+        "st. (1) and (2), new st. (3), st. (3)–(6) become (4)–(7), a word replaced in the new st. (7)), čl. 9 (čl. 53 "
+        "replaced, with its title), čl. 10 (čl. 55: words added), čl. 11 (čl. 57 st. (2) replaced), čl. 12 (new čl. 57a "
+        "and 57b), čl. 13 (čl. 66 st. (3): words added at the end), čl. 14 (čl. 67: words replaced in st. (1), st. (2) "
+        "deleted), čl. 15 (čl. 68 st. (2) replaced, items a)–f)), čl. 16 (čl. 69 replaced, with its title), čl. 17 "
+        "(čl. 72: words added after 'osnivač'; no punctuation given, a comma put after 'оснивач'), čl. 18 (new čl. 72a "
+        "and 72b), čl. 19 (čl. 73 replaced, with its title), čl. 20 (new čl. 74a), čl. 21 (čl. 83 item д): a word "
+        "added), čl. 22 (new čl. 90a), čl. 23 (čl. 92 st. (1) item б): 'stavak (4)' becomes 'stavak (5)'); čl. 24–27 "
+        "are its own transitional and final provisions, not applied.",
+        "Applying 5/25 (Croatian, in force on the day after 21. 3. 2025): čl. 1 (čl. 2: new st. (3), st. (3) becomes (4), "
+        "a word added in it), čl. 2 (čl. 16 st. (1): words replaced), čl. 3 (čl. 49 st. (4): 'osam' becomes '12'), čl. 4 "
+        "(čl. 50: words added after 'asistenta', before the comma), čl. 5 (čl. 53: st. (3) replaced, items a)–c), new "
+        "st. (4), st. (4)–(7) become (5)–(8); it prints 'Dasadašnji' for 'Dosadašnji'), čl. 6 (čl. 56: st. (2) replaced, "
+        "new st. (3), st. (3) becomes (4)), čl. 7 (čl. 66: new st. (8)–(10)), čl. 8 (čl. 81 st. (1) item ф): words added "
+        "after 'ustanove,', so the item ends without a comma), čl. 9 (new čl. 91a, with its title); čl. 10–13 not "
+        "applied. 5/25 čl. 11 defers the application of čl. 91a to 1. 9. 2025 ('Primjena odredbe članka 91a. počet će "
+        "od 01.09.2025. godine.').",
+        "Applying 18/25 (Bosnian, in force on the day after 30. 12. 2025): čl. 1 (new čl. 85a); čl. 2 not applied.",
+        "Where 5/22 or 5/25 quote the words they replace or add to in Croatian ('Pedagoškim standardima', "
+        "'zdravstveni', 'osnivač', 'stavak (4)', 'ustanove,'), the corresponding Cyrillic words of the base were "
+        "edited; the new words are in Latin letters, as the amending laws print them.",
+        "Kept as printed: čl. 18 st. (4) and čl. 37 st. (2) item b) end without a full stop and čl. 18 st. (4), (5) "
+        "print 'smetnjma' (5/22); čl. 53 st. (1), (5)–(8) and čl. 69 as 5/22 restated them (Croatian 'ravnatelj', "
+        "'natječaj'), while čl. 66–68, 70–72 still say 'директор' and 'конкурс'; čl. 92 st. (1) item ц) still cites "
+        "'члана 53. ставови (1), (2), (3), (4) и (5)', the paragraphs as numbered before 5/25.",
+    ],
+    "zakon-o-obrazovanju-odraslih": [
+        "Applying 5/22 (Croatian; 'Zakon o izmjenama i dopunama Zakona o naobrazbi odraslih', item 292): čl. 1 (čl. 2 "
+        "item к) replaced by the item 'k)'; the law names 'stavak (1)' of čl. 2, which prints its only paragraph without "
+        "a number), čl. 2 (čl. 7: a word of st. (1) item ц), words of st. (2)), čl. 3 (new čl. 10a), čl. 4 (čl. 11 "
+        "replaced, with its title), čl. 5 (čl. 13: title, st. (1) replaced, new st. (6)), čl. 6 (čl. 15: st. (6) "
+        "replaced, new st. (7), (8)), čl. 7 (čl. 17 replaced, with its title), čl. 8 (čl. 18 replaced, with its title), "
+        "čl. 9 (čl. 25 st. (1): words added), čl. 10 (čl. 26: words added in st. (1), st. (4) replaced, new st. (7)), "
+        "čl. 11 (čl. 28 replaced, with its title), čl. 12 (čl. 29 replaced, with its title; it prints '(1)Prilikom', "
+        "whitespace normalised), čl. 13 (čl. 30: new st. (2), st. (2)–(6) become (3)–(7), the former st. (5) and (6) "
+        "replaced, new st. (8)), čl. 14 (čl. 32: words in st. (1), new st. (6)), čl. 15 (čl. 36: new st. (2)), čl. 16 "
+        "(čl. 37 st. (2): words), čl. 17 (čl. 38 deleted: 'Članak 38. briše se.'; kept with its title and emptied, "
+        "meta.json 'repealed', as the law does not renumber), čl. 18 (čl. 39 st. (1): a gazette citation added), čl. 19 "
+        "(new chapter 'IVa. - ORGANI UPRAVLJANJA I RUKOVOĐENJA U CENTRU' with čl. 39a, 39b and 39c), čl. 20 (čl. 40 "
+        "st. (1) replaced), čl. 21 (čl. 41 st. (1) replaced), čl. 22 (čl. 56 st. (2) replaced), čl. 23 (čl. 57: new "
+        "st. (3), st. (3), (4) become (4), (5), a gazette citation added in the new st. (5)), čl. 24 (čl. 58 replaced, "
+        "with its title), čl. 25 (new čl. 58a); čl. 26–28 are its own transitional and final provisions, not applied. "
+        "Where 5/22 quotes words of the Serbian text in Croatian ('naobrazba', 'Ministarstva naobrazbe, znanosti, kulture "
+        "i športa', 'naobrazbe', 'dopisno-konzultativnom nastavom,', 'šest mjeseci', 'jednom godišnje', 'djelatnostima', "
+        "'Kantona'), the corresponding Serbian words were replaced or the words added after them (each edit's note). "
+        "5/22 čl. 10 adds 'online nastavom' after 'dopisno-konzultativnom nastavom,' without a comma after it, so čl. 26 "
+        "st. (1) reads 'online nastavom кроз практичан рад'.",
+        "Kept as printed: two chapters numbered 'IX' ('IX - ФИНАНСИРАЊЕ ОБРАЗОВАЊА ОДРАСЛИХ', čl. 53–56, and 'IX - "
+        "НАДЗОР', čl. 57); Latin letters the gazette sets inside Cyrillic words ('коморa' in čl. 16, 'самопоштовањe' "
+        "in čl. 46, 'лицa' in čl. 55, 'провјерe' in čl. 56; glyphs of the Latin alphabet, read by their ids); a minus sign "
+        "for the dash in čl. 35 st. (2) and (3) (glyph 237, width 564), an en dash in st. (1); 'Тузланског кантона' "
+        "closed by '“' and opened by '„' in čl. 14 st. (2) and čl. 62 as the font draws them; new paragraphs numbered "
+        "'(2)' after an unnumbered first paragraph (čl. 36), as 5/22 prints them; čl. 41 st. (1) item j) ending ' i' "
+        "before item k).",
+        "Read from the glyphs: čl. 6 item д) is set with its letters spaced to justify the line ('к о н т и н у и р а н "
+        "о г …'); its words are read with the space glyphs the line draws between them ('континуираног стручног "
+        "усавршавања и током цијелог', tk_education ACTS 'respaced').",
+    ],
+    "zakon-o-naucnoistrazivackom-radu": [
+        "Applying 8/21 (Serbian, Cyrillic): čl. 1 (čl. 7 st. (2): 'obrazovanja, nauke, kulture i sporta' becomes "
+        "'образовања и науке'; the law quotes the replaced words in Cyrillic, the Latin words of the text were "
+        "replaced), čl. 2 (čl. 13: the same), čl. 3 (čl. 19: 'Владе Кантона' added after 'tijelo'), čl. 4 (čl. 20 "
+        "replaced, with its title), čl. 5 (čl. 21 deleted), čl. 6 (čl. 22 replaced, with its title; 'научноистраживачког' "
+        "in items ц) and д) is printed divided at a line end, and the masthead line 'ТУЗЛАНСКОГ КАНТОНА' of the next "
+        "page is read between items е) and ф): both corrected in the amending text before the check, ACTS "
+        "'amending_fixes'), čl. 7 and 8 (čl. 23 and 24 deleted), čl. 9 (čl. 110 st. (3): '20. stav (9),' deleted); "
+        "čl. 10–11 not applied. čl. 21, 23 and 24 are deleted without renumbering: kept with their titles and emptied "
+        "(meta.json 'repealed').",
+        "Applying 16/22 (Bosnian): čl. 1 (čl. 16: '(u daljem tekstu: ANU BiH)' added in st. (1) b), st. (3) replaced, "
+        "new st. (4)), čl. 2 (čl. 17 st. (1): 'Akademija nauka i umjetnosti Bosne i Hercegovine' becomes 'ANU BiH'), "
+        "čl. 3 (čl. 39 st. (2): 'četiri' becomes 'dva' and 'dva' becomes 'jednog'; the second change was made first, "
+        "where 'dva' stands, so that the 'dva' written for 'četiri' is not taken), čl. 4 (čl. 99 st. (2), (3) replaced), "
+        "čl. 5 (čl. 103 st. (1): words added after 'konkurs'; the law prints them after a space and a comma, ' , sa "
+        "izuzetkom', written here 'konkurs, sa izuzetkom'); čl. 6–7 not applied.",
+        "Applying 9/23 (Serbian, Cyrillic): čl. 1 (čl. 16 st. (3) and (4): 'и (2)' added after 'stava (1)', in "
+        "Cyrillic); čl. 2 not applied.",
+        "Applying 3/24 (Croatian): čl. 1 (čl. 33 st. (3) replaced, words in st. (4)), čl. 2 (čl. 42 st. (2) replaced, "
+        "'članovi' becomes 'član' in st. (7), 'članova' becomes 'člana' in st. (9)), čl. 3 (čl. 46: 'ili u nastavnom' "
+        "deleted in st. (3), new st. (4), st. (4) becomes (5), new st. (6)), čl. 4 (čl. 48 st. (4), (5) deleted); čl. 5 "
+        "not applied.",
+        "Applying 2/25 (Croatian): čl. 1 (čl. 27: new st. (4)), čl. 2 (čl. 33 st. (1) replaced); čl. 3 not applied.",
+        "Applying 18/25 (Bosnian): čl. 1 (čl. 16: new item o) in st. (1), 'finansirati ili' added in st. (3)), čl. 2 "
+        "(čl. 17: new st. (3)); čl. 3 (authorising a consolidated text) and čl. 4 not applied.",
+        "Kept as printed: in čl. 16 st. (1) item m) still ends '… saradnje i' and item n) '… razvoja.' before the new "
+        "item o) (18/25 changes neither); article titles 'Oblasti obavljanja naučnostraživačkog rada' (čl. 7) and "
+        "'Kantonalni savjet za nauku i tenologiju' (čl. 19); čl. 2 st. (1) letters its definitions '… v), z), x)', "
+        "in that order; čl. 22, as 8/21 left it, and čl. 20 in Cyrillic, čl. 33, 42, 46 partly in Croatian "
+        "('znanstvenoistraživačka', 'članka'), as the amending laws print them. Rejoined: the line break "
+        "'u stavu (1) tačke a), b),' / 'd) i e) ovog člana' in čl. 39 st. (2) (ACTS 'rejoin'), which the layout step "
+        "had read as a list item d).",
+    ],
     "zakon-o-osnovnom-odgoju-i-obrazovanju": [
         "Applying 8/21 (Serbian): čl. 1 (čl. 14: st. (4) replaced, new st. (5)), čl. 2 (čl. 21 st. (4) replaced), čl. 3 "
         "(čl. 40: new st. (3)), čl. 4 (čl. 51 st. (2): words added at the end), čl. 5 (čl. 82: new st. (12)–(14)), čl. 6 "

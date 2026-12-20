@@ -242,3 +242,37 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   ('a)', 'b)' …, also those a Latin amending law put into a Cyrillic article) are cited `tač. a`. Provisions an amending
   law wrote, changed or inserted carry a condition "as amended by" / "as replaced by" / "inserted by" with its gazette
   number (e.g. "inserted by 5/25"); provisions applying only in a transitional period carry the period as a condition.
+  The canton's preschool, adult education and research laws (MH-697: Zakon o predškolskom odgoju i obrazovanju, 10/20 –
+  prečišćeni tekst, Serbian Cyrillic, with 5/22, 5/25 and 18/25; Zakon o obrazovanju odraslih, 9/15, Serbian Cyrillic,
+  with 5/22; Zakon o naučnoistraživačkom radu, 14/17, Bosnian, with 8/21, 16/22, 9/23, 3/24, 2/25 and 18/25) follow the
+  same forms with the MH-418/MH-422 preschool and adult education addressees and the MH-428 research ones. Preschool:
+  `preschool institution` with `(public)`, `(private)`, `(director; direktor/ravnatelj)` (5/22 restates čl. 53, 69, 73
+  with 'ravnatelj'), `(acting director; vršitelj dužnosti ravnatelja)`, `(governing board; upravni odbor)`, `(temporary
+  governing board; privremeni upravni odbor)`, `(professional council; stručno vijeće)`, `(professional group; stručni
+  aktiv)`, `(parents' council; vijeće roditelja)`, `preschool institution employee (zaposlenik)`, `educator (odgajatelj)`,
+  `trainee (pripravnik)`, `assistant (asistent)`, `nurse (njegovateljica djece)`, `user of services (korisnik usluga;
+  parent)`, `local self-government unit (city or municipal council; gradsko/općinsko vijeće)`, `directors' group (aktiv
+  ravnatelja)`, `any person (legal person)`, `any person (natural person as a craftsman; obrtnik)`; keys `count_above`,
+  `prison_months_above` / `_below`, `period_days_max` (fixed-term hiring), `applies_from` (čl. 91a, deferred to 2025-09-01 by
+  5/25 čl. 11). Adult education: `adult education provider (organizator obrazovanja odraslih)` with `(formal; …)`,
+  `(non-formal; …)`, `adult education centre (Centar za obrazovanje odraslih)` with `(private institution)` and
+  `(director; ravnatelj)`, `adult (odrasli)`, `adult learner (polaznik)`, `teacher (nastavnik)`, `programme deliverer
+  (izvođač programa)`, `commission (komisija) appointed by the minister` (accreditation), `chambers and employers'
+  associations (Privredna komora, Obrtnička komora, udruženja poslodavaca TK)`, `employment service (Služba za
+  zapošljavanje TK)`, `educational inspector (inspekcija za obrazovanje)`, and `court` for a protective measure stated in
+  the passive (with a condition that the text names no body); keys `period_months_grades_1_5` / `_6_9`,
+  `count_appointed_on_competition` / `count_from_employees`, `deadline_months_min`, `hours_min` / `hours_max`,
+  `period_days_min`. Research: `council (Kantonalni savjet za nauku i tehnologiju)`, `research organisation
+  (naučnoistraživačka organizacija)`, `public research organisation`, `research institute (naučnoistraživački /
+  istraživačkorazvojni institut)` with `(governing board; upravni odbor)`, `(scientific council; naučno vijeće)`,
+  `(director)`, `(acting director)`, `virtual research institute (virtuelni institut)`, `research centre`, `scientific
+  association`, the technology bodies by name (`business-technology incubator`, `science and technology park`, `technology
+  transfer centre`, …), `researcher (istraživač)`, `research staff member (<title>)`, `distinguished scientist (zaslužni
+  naučnik)`, `evaluation commission (komisija za ocjenu rada)`, `media (mediji)`, `inspection (Kantonalna uprava za
+  inspekcijske poslove TK)`; keys `count_min_scientific_title`, `count_min_research_associate_or_higher`,
+  `count_min_external`, `fraction_max_employed`, `appointments_max`, `percent_min` (a budget share), `period_years_options`
+  (a string, "3 or 10"), `sick_leave_months_above`. In the research law's čl. 2 st. 1, lettered past z) with 'x)', 'y)', and
+  in the adult education law's čl. 2, a Cyrillic list with one Latin item 'k)' that 5/22 inserted, the lists have no `tač.`
+  form: each item is a further norm on the paragraph. Contents of a founding decision, plan, programme, competition notice,
+  contract or documentation list are one norm and a `covered` record. Leads: `documentation/leads/mh-697-tk-preschool.md`,
+  `mh-697-tk-adult.md`, `mh-697-tk-research.md`.

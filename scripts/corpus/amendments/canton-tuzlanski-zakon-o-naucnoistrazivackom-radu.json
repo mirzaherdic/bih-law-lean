@@ -1,0 +1,345 @@
+[
+ {
+  "op": "replace",
+  "by": "8/21 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Bližim propisom",
+  "old": "obrazovanja, nauke, kulture i sporta",
+  "new": "образовања и науке",
+  "note": "8/21 (Serbian) quotes the words in Cyrillic („образовања, науке, културе и спорта“); the Latin words of the text were replaced by its Cyrillic words."
+ },
+ {
+  "op": "replace",
+  "by": "8/21 čl. 2",
+  "article": "čl. 13",
+  "old": "obrazovanja, nauke, kulture i sporta",
+  "new": "образовања и науке",
+  "note": "8/21 (Serbian) quotes the words in Cyrillic; the Latin words of the text were replaced by its Cyrillic words."
+ },
+ {
+  "op": "replace",
+  "by": "8/21 čl. 3",
+  "article": "čl. 19",
+  "old": "savjetodavno tijelo u sistemu",
+  "new": "savjetodavno tijelo Владе Кантона u sistemu",
+  "note": "8/21 adds „Владе Кантона“ after „тијело“ (Latin 'tijelo' in the text)."
+ },
+ {
+  "op": "replace",
+  "by": "8/21 čl. 4",
+  "article": "čl. 20",
+  "field": "heading",
+  "old": "(Struktura Kantonalnog savjeta)",
+  "new": "(Именовање, структура, рад и пријевремено разрјешење Кантоналног савјета)",
+  "note": "8/21 čl. 4 replaces the article with its title, in Serbian."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/21 čl. 4",
+  "article": "čl. 20",
+  "expect": "(1) Kantonalni savjet ima 11 članova",
+  "paragraphs": [
+   "(1) Кантонални савјет, водећи рачуна о научним областима из члана 7. став (1) овог закона, на приједлог министра, именује Влада Кантона.",
+   "(2) Кантонални савјет броји девет чланова (предсједник и осам чланова) и именује се на мандат од четири године.",
+   "(3) Кантонални савјет чини:\nа) осам истакнутих научних радника запослених у научноистраживачкој организацији или акредитованој високошколској установи, регистрованој на подручју Кантона и\nб) један представник привреде.",
+   "(4) Члан Кантоналног савјета из става (3) тачка а) овог члана може бити и лице у почасном научном звању заслужног научника или почасном звању професора емеритуса.",
+   "(5) Рад Кантоналног савјета ближе се уређује пословником о раду, који доноси Кантонални савјет уз сагласност министра.",
+   "(6) Кантонални савјет о свом раду и стању у области научноистраживачког рада на подручју Кантона, најмање једном годишње, подноси извјештај Влади Кантона.",
+   "(7) Влада Кантона или Министарство могу од Кантоналног савјета затражити доставу одређених информација, ставова или приједлога мјера за унапређење стања у области научноистраживачког рада.",
+   "(8) Влада Кантона, на приједлог министра, може разријешити члана Кантоналног савјета и прије истека мандата, ако утврди да је рад истог неуспјешан у реализацији послова из члана 22. овог закона.",
+   "(9) Чланови Кантоналног савјета за свој рад остварују право на накнаду чија висина се утврђује актом о именовању, у складу са актом Владе Кантона о утврђивању накнада за рад предсједника и чланова управних и надзорних одбора.",
+   "(10) Средства за рад Кантоналног савјета обезбјеђују се у Буџету Кантона, на буџетској позицији „Наука“ у надлежности Министарства.",
+   "(11) Административне послове за Кантонални савјет обавља Министарство."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "8/21 čl. 5",
+  "article": "čl. 21",
+  "expect": [
+   "(1) Imenovani član Kantonalnog savjeta"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/21 čl. 6",
+  "article": "čl. 22",
+  "field": "heading",
+  "old": "(Nadležnosti Kantonalnog savjeta)",
+  "new": "(Надлежност Кантоналног савјета)",
+  "note": "8/21 čl. 6 replaces the article with its title, in Serbian."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/21 čl. 6",
+  "article": "čl. 22",
+  "expect": "Kantonalni savjet:",
+  "paragraphs": [
+   "Кантонални савјет обавља сљедеће послове:\nа) прати стање и развој научноистраживачког рада и технолошког развоја у Кантону и предлаже мјере за њихово унапређивање;\nб) даје препоруке с циљем развоја научноистраживачке инфраструктуре и обуке нове генерације научника;\nц) предлаже мјере за афирмацију и напредовање научноистраживачког кадра, односно научноистраживачког рада;\nд) предлаже начин финансирања научноистраживачког рада;\nе) предлаже научноистраживачке пројекте од интереса за Кантон, као и пројекте за јачање капацитета и побољшања услова истраживања и развоја;\nф) даје мишљење на текст нацрта Стратегије и разматра ефекте реализације Стратегије;\nг) даје претходно мишљење на подзаконске прописе и опште акте у вези са научноистраживачком дјелатношћу и технолошким развојем које доноси министар;\nх) обавља друге послове у складу са законом или по налогу Владе Кантона."
+  ],
+  "note": "'научноистраживачког' in items ц) and д) is printed divided at a line end ('научноистра-' / 'живачког'); the masthead line 'ТУЗЛАНСКОГ КАНТОНА' of the next page, read between items е) and ф), is not part of the text (ACTS 'amending_fixes')."
+ },
+ {
+  "op": "repeal",
+  "by": "8/21 čl. 7",
+  "article": "čl. 23",
+  "expect": [
+   "(1) Kantonalni savjet donosi poslovnik"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "8/21 čl. 8",
+  "article": "čl. 24",
+  "expect": [
+   "Članovi Kantonalnog savjeta za svoj rad"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/21 čl. 9",
+  "article": "čl. 110",
+  "paragraph": 3,
+  "expect": "(3) Ministar će",
+  "old": "16. stav (3), 20. stav (9), 58.",
+  "new": "16. stav (3), 58.",
+  "note": "8/21 quotes „20. став (9),“ in Cyrillic; the Latin words were deleted."
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(1) Opći interes",
+  "old": "umjetnosti Bosne i Hercegovine,",
+  "new": "umjetnosti Bosne i Hercegovine (u daljem tekstu: ANU BiH),",
+  "added": "(u daljem tekstu: ANU BiH)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/22 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "expect": "(3) Propisom koji donosi ministar",
+  "text": "(3) Za svaku budžetsku godinu Ministarstvo donošenjem posebne odluke, uz prethodnu saglasnost Vlade Kantona, određuje programe iz stava (1) ovog člana koji će se sufinansirati iz budžeta Kantona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "16/22 čl. 1",
+  "article": "čl. 16",
+  "after": 3,
+  "expect": "(3) Za svaku budžetsku godinu",
+  "text": "(4) Za ostvarivanje programa iz stava (1) ovog člana, uz prethodnu saglasnost Vlade Kantona, ministar bliže utvrđuje uslove, kriterije i postupak dodjele sredstava iz budžeta Kantona za svaki pojedini program."
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 2",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "expect": "(1) Programe iz člana 16.",
+  "old": "ostvarivati: Akademija nauka i umjetnosti Bosne i Hercegovine,",
+  "new": "ostvarivati: ANU BiH,"
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 3",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "expect": "(2) Naučnoistraživački institut u oblasti",
+  "old": "od kojih najmanje dva istraživača",
+  "new": "od kojih najmanje jednog istraživača",
+  "note": "16/22 čl. 3 replaces „četiri“ by „dva“ and „dva“ by „jednog“ in st. (2); 'dva' is replaced first, where it stands ('najmanje dva istraživača'), so that the 'dva' written for 'četiri' is not taken."
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 3",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "expect": "(2) Naučnoistraživački institut u oblasti",
+  "old": "ima najmanje četiri naučna radnika",
+  "new": "ima najmanje dva naučna radnika"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/22 čl. 4",
+  "article": "čl. 99",
+  "paragraph": 2,
+  "expect": "(2) Sredstva za ostvarivanje programa",
+  "text": "(2) Sredstva za ostvarivanje programa iz člana 16. ovog zakona osiguravaju se u budžetu Kantona u minimalnom iznosu od 0,05% prihoda budžeta Kantona, koji ne uključuje primitke od finansijske imovine i zaduživanja kao ni vlastite i namjenske prihode budžetskih korisnika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/22 čl. 4",
+  "article": "čl. 99",
+  "paragraph": 3,
+  "expect": "(3) Sredstvima iz stava (2)",
+  "text": "(3) Iz sredstava iz stava (2) ovog člana isplaćuju se i naknade predsjednika i članova Kantonalnog savjeta."
+ },
+ {
+  "op": "replace",
+  "by": "16/22 čl. 5",
+  "article": "čl. 103",
+  "paragraph": 1,
+  "expect": "(1) Za ostvarivanje programa",
+  "old": "raspisuje konkurs.",
+  "new": "raspisuje konkurs, sa izuzetkom programa koji se odnose na naučnoistraživački rad ANU BiH čiji programi se sufinansiraju iz budžeta Kantona bez raspisivanja konkursa, u skladu sa posebnom odlukom koju donosi Vlada Kantona, a kojom se utvrđuju uslovi, kriteriji i postupak dodjele sredstava iz budžeta Kantona na ime sufinansiranja programa naučnoistraživačkog rada ANU BiH.",
+  "added": "sa izuzetkom programa koji se odnose na naučnoistraživački rad ANU BiH čiji programi se sufinansiraju iz budžeta Kantona bez raspisivanja konkursa, u skladu sa posebnom odlukom koju donosi Vlada Kantona, a kojom se utvrđuju uslovi, kriteriji i postupak dodjele sredstava iz budžeta Kantona na ime sufinansiranja programa naučnoistraživačkog rada ANU BiH",
+  "note": "16/22 čl. 5 adds „ , sa izuzetkom … ANU BiH“ after „konkurs“ (a space before the comma, as printed in the amending law); written without that space, before the paragraph's full stop."
+ },
+ {
+  "op": "replace",
+  "by": "9/23 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "expect": "(3) Za svaku budžetsku godinu",
+  "old": "iz stava (1) ovog člana",
+  "new": "iz stava (1) и (2) ovog člana",
+  "note": "9/23 (Serbian) adds the text „и (2)“ after „става (1)“ (Latin 'stava (1)'); the words keep its Cyrillic."
+ },
+ {
+  "op": "replace",
+  "by": "9/23 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 4,
+  "expect": "(4) Za ostvarivanje programa",
+  "old": "iz stava (1) ovog člana",
+  "new": "iz stava (1) и (2) ovog člana"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/24 čl. 1",
+  "article": "čl. 33",
+  "paragraph": 3,
+  "expect": "(3) Vlada Kantona, na osnovu pozitivnog",
+  "text": "(3) Vlada Kantona, na prijedlog Ministarstva, a prije utvrđivanja prijedloga akta o osnivanju, odnosno prestanku rada javne znanstvenoistraživačke organizacije, čiji je osnivač ili suosnivač Skupština Kantona, utvrđuje elaborat o opravdanosti njegovog osnivanja, odnosno prestanka rada i isti dostavlja Skupštini Kantona na usvajanje."
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 1",
+  "article": "čl. 33",
+  "paragraph": 4,
+  "expect": "(4) Ministarstvo je, prije",
+  "old": "davanja mišljenja",
+  "new": "dostavljanja prijedloga"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/24 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "expect": "(2) Upravni odbor ima pet članova",
+  "text": "(2) Upravni odbor ima tri člana koje imenuje Vlada Kantona, od kojih su dva predstavnici osnivača i jedan član kojeg predlaže znanstveno vijeće iz članka 46. ovog zakona, iz reda istraživača uposlenih u institutu sa izborom u znanstveno zvanje."
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 7,
+  "expect": "(7) Predsjednik, zamjenik",
+  "old": "i članovi upravnog",
+  "new": "i član upravnog"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 9,
+  "expect": "(9) Akt o razrješenju",
+  "old": "i članova upravnog",
+  "new": "i člana upravnog"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 3",
+  "article": "čl. 46",
+  "paragraph": 3,
+  "expect": "(3) Naučno vijeće mora",
+  "old": " ili u nastavnom zvanju",
+  "new": " zvanju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "3/24 čl. 3",
+  "article": "čl. 46",
+  "after": 3,
+  "expect": "(3) Naučno vijeće mora",
+  "text": "(4) Iznimno od odredbe stavka (3) ovog članka znanstveno vijeće znanstvenoistraživačkog instituta iz oblasti društvenih i humanističkih znanosti mora imati najmanje tri znanstvena radnika u znanstvenom zvanju.",
+  "renumber": "Dosadašnji stavak (4) postaje stavak (5)."
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 3",
+  "article": "čl. 46",
+  "paragraph": 5,
+  "expect": "(4) Statutom",
+  "old": "(4) Statutom",
+  "new": "(5) Statutom"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "3/24 čl. 3",
+  "article": "čl. 46",
+  "after": 5,
+  "expect": "(5) Statutom",
+  "text": "(6) Znanstveno vijeće može se obrazovati kao zajedničko znanstveno vijeće za više srodnih znanstvenoistraživačkih i istraživačkorazvojnih instituta, istraživačkih centara i sveučilišta, o čemu se zaključuje sporazum o obrazovanju zajedničkog znanstvenog vijeća, kojim se utvrđuje broj članova i sastav tog vijeća, način izbora i trajanje mandata članova znanstvenog vijeća."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "3/24 čl. 4",
+  "article": "čl. 48",
+  "paragraph": 4,
+  "expect": "(4) Radi obavljanja poslova"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "3/24 čl. 4",
+  "article": "čl. 48",
+  "paragraph": 4,
+  "expect": "(5) Sporazumom o obrazovanju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/25 čl. 1",
+  "article": "čl. 27",
+  "after": 3,
+  "expect": "(3) Javnu naučnoistraživačku",
+  "text": "(4) Javnu znanstvenoistraživačku organizaciju mogu osnovati Skupština Kantona ili jedinica lokalne samouprave i u svojstvu suosnivača s drugim osnivačima iz stavka (1) ovog članka."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/25 čl. 2",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "expect": "(1) Naučnoistraživačka organizacija čiji",
+  "text": "(1) Znanstvenoistraživačka organizacija, čiji je osnivač ili suosnivač Skupština Kantona ili jedinica lokalne samouprave, osniva se kao javna znanstvenoistraživačka organizacija."
+ },
+ {
+  "op": "replace",
+  "by": "18/25 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "(1) Opći interes",
+  "old": "djelatnosti i tehnološkog razvoja.",
+  "new": "djelatnosti i tehnološkog razvoja.\no) podrške istraživačima iz dijaspore Bosne i Hercegovine, a koji se naučnoistraživačkim radom bave u inostranstvu.",
+  "added": "o) podrške istraživačima iz dijaspore Bosne i Hercegovine, a koji se naučnoistraživačkim radom bave u inostranstvu.",
+  "note": "18/25 adds item o) after item n); the punctuation of m) ('… saradnje i') and n) ('… razvoja.') stays as printed, the law does not change it."
+ },
+ {
+  "op": "replace",
+  "by": "18/25 čl. 1",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "expect": "(3) Za svaku budžetsku godinu",
+  "old": "će se sufinansirati",
+  "new": "će se finansirati ili sufinansirati"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "18/25 čl. 2",
+  "article": "čl. 17",
+  "after": 2,
+  "expect": "(2) Programe iz člana 16. stav (2)",
+  "text": "(3) Program iz člana 16. stav (1) tačka k) mogu ostvarivati i mediji, na način i pod uslovima utvrđenim ovim zakonom."
+ }
+]
