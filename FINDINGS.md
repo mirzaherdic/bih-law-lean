@@ -8159,7 +8159,7 @@ Public colleges of the canton and their student representative bodies. Čl. 55 s
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **15** · repeated word: **22**
+Total: broken reference to another act: **1** · broken internal reference: **68** · reference to a deleted provision: **15** · repeated word: **23**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -8301,6 +8301,13 @@ repeated word: 2
 
 - LINT-00067 (probable, repeated word) čl. 96: “godine godine”. 'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067`
 - LINT-00068 (probable, repeated word) čl. 115: “i i”. 'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068`
+
+### corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00106 (probable, broken internal reference) čl. 142: “članu 2. stav (1) tačka 24) ovog zakona” → čl. 2 st. 1 tač. 24. canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju čl. 2 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 24. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOProstornomUredjenjuIGradjenju.lint_00106`
+- LINT-00107 (probable, repeated word) čl. 152: “struke struke”. 'struke struke' in čl. 152 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOProstornomUredjenjuIGradjenju.lint_00107`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli
 
