@@ -356,7 +356,7 @@ def compare_windows(left: list[dict], right: list[dict]) -> dict:
 # ---------------------------------------------------------------- findings
 
 def jur_key(j: str) -> str:
-    return j.lower().replace("canton:", "canton-").replace(" ", "-")
+    return j.lower().replace("canton:", "canton-").replace(" ", "-").translate(str.maketrans("čćšžđ", "ccszd"))  # MH-176: corpus/canton-zenicko-dobojski
 
 
 def renumbering_map(before: list[dict], after: list[dict], arts: set[str]) -> dict:

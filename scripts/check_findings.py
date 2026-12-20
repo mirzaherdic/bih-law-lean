@@ -273,7 +273,7 @@ class Corpus:
     def act(self, norm: dict) -> tuple[Path | None, str | None]:
         """The act a norm cites: same jurisdiction ("canton:Sarajevo" is corpus/canton-sarajevo) and title; where
         two share both, also the same gazette. Else None and why."""
-        where = re.sub(r"\s+", "-", str(norm.get("jurisdiction", "")).replace(":", "-").strip()).lower()
+        where = re.sub(r"\s+", "-", str(norm.get("jurisdiction", "")).replace(":", "-").strip()).lower().translate(str.maketrans("čćšžđ", "ccszd"))  # MH-176: Zeničko → zenicko
         found = self.acts.get((where, norm.get("act", "")), [])
         if len(found) > 1:
             found = [a for a in found if a[1].get("gazette") == norm.get("gazette")]

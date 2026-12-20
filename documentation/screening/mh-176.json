@@ -1,0 +1,326 @@
+{
+ "issue": "MH-176",
+ "kind": "sweep",
+ "title": "Zeničko-dobojski kanton: find candidates in education: the three education laws of the canton (Zakon o osnovnoj školi 3/18, Zakon o srednjoj školi 9/17, Zakon o visokom obrazovanju 12/22, 15/24, 5/25, 12/26, 19/26) within each act, against each other and against the state framework laws on primary and secondary (18/03), secondary VET (63/08) and higher education (59/07, 59/09)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+   "fingerprint": "7606ab0c3ce43444cd64aa318fa7c95b541e0aae61558d8fd635b5eba089a68c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+   "fingerprint": "2b5b0d50850b630a6a4addd4750373d5e21e54b0096c5cc0e51539e628bf22bf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "e6ddc486b6a2bd8cc59e3d7dca83aece2d8f2355331830c3a1aa8c25c149c2b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o osnovnoj školi čl. 1–121 (all)",
+     "Zakon o srednjoj školi čl. 1–177 (all)",
+     "Zakon o visokom obrazovanju čl. 1–159 with the lettered articles (all; čl. 63 deleted by 12/26)"
+    ],
+    "findings": [
+     "BIH-0697",
+     "BIH-0698",
+     "BIH-0699",
+     "BIH-0700",
+     "BIH-0701",
+     "BIH-0702",
+     "BIH-0703",
+     "BIH-0704",
+     "BIH-0705",
+     "BIH-0706",
+     "BIH-0708"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md",
+     "documentation/leads/mh-175-zdk-education.md"
+    ],
+    "note": "Every entry of the three acts read in full, one reader per act, definitions, scope and the transitional and final articles first (the higher education law with the edit list of 5/25, 12/26 and 19/26). Each act compared within itself, with the other ZDK education laws where they meet (hiring and transfers, prison terms, enrolment after primary school) and with the state framework law that binds the canton: 18/03 for the primary and secondary laws, 63/08 for vocational schools, 59/07 with 59/09 for higher education (and the state accreditation decision where the act meets it); the FBiH Zakon o radu where the acts cite it. No FBiH framework law on education exists (cantonal competence), so none was missing. Every lead of documentation/leads/mh-175-zdk-education.md dispositioned in the MH-176 leads files. The session reread every proposed pair against the articles and recorded 11 conflicts; dropped on reading: primary čl. 118 st. 3 as a dead rule (read with 'odnosno' as alternatives, as the secondary twin čl. 174 st. 2, a branch has cases; spent since 2024), primary čl. 19 st. 12 'zahtjevima iz prethodnog stava' (a wrong reference: mechanical, not a finding), secondary 'pripravnik' čl. 3 st. 1 tač. l / čl. 126 st. 1 (and its primary twin čl. 3 tač. k / čl. 82 st. 1) as a definition defect (the act's own use supports the union reading that saved BIH-0420 and BIH-0194), the higher education remedy periods čl. 26 st. 2 / čl. 35 st. 2 (different procedures on the narrow reading), the rector's dismissal after 12/26 (čl. 62a is the later and more special rule). Mechanical slips are listed in the leads files, not recorded."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7 (grade band × failing grades)"
+    ],
+    "findings": [
+     "BIH-0698"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-os-53.json",
+     "BihLaw/Discovery/ZdkOs53.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zdk-os-53"
+    ],
+    "note": "The grade bands (II–III, IV–V, VI–VIII, IX) as an enum feature of the discovery schedule zdk-os-53, searched for every band and every count of failing grades: one genuine collision, st. 2 × st. 5 at grade II–III with three failing grades (genuine_c53_2_c53_5), the reading pair BIH-0698; st. 5 × st. 7 at grade IX settled by the narrower condition (settled_c53_5_c53_7); no overlap in the other bands (text_overlaps_1, text_overlaps_2)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other closed lists of the three acts: school types, disciplinary measures, grounds ending or requiring the dismissal of a director or rector, ineligibility, fine items, titles, election periods, minimum conditions, accreditation outcomes, student status, grades"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "Triage leads read (finite: primary 26, secondary 21, higher 2). The readers enumerated the closed lists by hand: each case has one outcome, or the lists name rights, powers and contents rather than categories two norms map to different values; where a ZDK list departs from the framework's it is recorded under semantic (BIH-0703, BIH-0704). No other features schedule was written, so this part is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7 ('jednu ili više', 'jednu ili dvije', 'tri i više', 'više od dvije' failing grades)"
+    ],
+    "findings": [
+     "BIH-0698"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-os-53.json",
+     "BihLaw/Discovery/ZdkOs53.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zdk-os-53"
+    ],
+    "note": "Fresh Lean search over the number of failing grades (a new counted unit 'nedovoljna ocjena'; run.py now reads 'jednu ili dvije', 'tri i više' and 'jednu ili više' before the unit, test Mh176) and the grade bands: the st. 2 × st. 5 collision is BIH-0698 (found by reading first, positive control); st. 5 × st. 7 settled. St. 1 (make-up exam), st. 4 (an ordinal) and st. 8 (parallel music schools) are outside the grid, read in the leads file. Gaps not searched: čl. 53 states no domain (no_domain_why)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli"
+    ],
+    "provisions": [
+     "Zakon o srednjoj školi čl. 97 st. 1, 3 ('jednu ili dvije' / 'tri i više nedovoljnih ocjena')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-ss-97.json",
+     "BihLaw/Discovery/ZdkSs97.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zdk-ss-97"
+    ],
+    "note": "Fresh Lean search over the number of failing grades: no overlap (text_overlaps_0); a gap at 0 only (text_gaps_0), which is the pupil who has finished the grade (čl. 96 st. 4: no failing grade), not a defect. St. 2 (failed make-up exam) and st. 4 (one repetition) are outside the grid."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "Zakon o osnovnoj školi čl. 12 st. 3–4 (pupil transport 'većoj od 5 (pet) kilometara' / 'manjoj od 5 (pet) kilometara')",
+     "Zakon o osnovnoj školi čl. 60 st. 3 / čl. 65 st. 5 (objection periods of 7 and 8 days from different events)",
+     "Zakon o osnovnoj školi čl. 5 st. 3–4, čl. 3 st. 1 tač. c with framework čl. 16 st. 2 (school-starting age; two legal orders)",
+     "Zakon o visokom obrazovanju čl. 58 st. 1–2, čl. 79 st. 5, čl. 78 st. 1, čl. 92 st. 2, čl. 52 st. 5, čl. 53 st. 4 with framework čl. 18 st. 5, 33 st. 1, 15 st. 2 (mandates, re-elections, months in a title, board terms; two legal orders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "Grid-shaped, but no schedule here takes them: kilometres are no counted unit of run.py; the objection periods are outcomes counted from two different events (receipt, imposition), a computed date; the remaining groups pair a canton act with a state framework law, and one schedule holds one act and version of one legal order, while the measure is the conduct the rule fixes (a term, a number of mandates) rather than a condition sorting cases. Read by hand instead: transport at exactly 5 km has no duty, and the absence of a duty is an outcome (no gap); the objection periods are BIH-0699; the starting age BIH-0697; mandates, re-elections, board terms and extensions BIH-0701, BIH-0702, BIH-0703, BIH-0705 (recorded under semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other provisions with amounts, counts, periods, ages and percentages of the three acts (listed in the leads files, section 5)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "The other groups hold one rule per measure, fine ranges for different addressees (not thresholds on a situation), periods and counts that are outcomes, bands that partition the cases (primary čl. 31 st. 5, čl. 49 st. 1–2) or ordered lists of floors read as the highest band reached (primary čl. 52 st. 2, secondary čl. 96 st. 2; decimals too), contiguous exceptions (secondary čl. 31 st. 1, 4), equal bounds (secondary čl. 3 st. 1 tač. d, čl. 80 st. 4; čl. 140 st. 4, čl. 146 st. 2, 4) or values that coincide with the framework (higher čl. 118 ECTS, čl. 55 st. 3 15 %, čl. 52 st. 1 board size). Triage's eligible groups (primary čl. 97/103 acting director six months, secondary čl. 31, čl. 80) are among these. Nothing for a grid."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "conjunctions and cross-references of every article of the three acts; in particular primary čl. 19 st. 12, 22 st. 9, 53 st. 4, 9–10, 94 st. 5, 96 st. 6, 102 st. 7–8, 118 st. 3; secondary čl. 145 st. 6–7, 159 st. 2–3, 174 st. 2; higher čl. 14 st. 3, 62 st. 5, 92 st. 1"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-osnovnoj-skoli corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli corpus/canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "Read for conditions that can never hold together. Primary čl. 118 st. 3 ('Nastavnici iz stava (1) i (2) … koji imaju manje radnog staža od 35 odnosno 25 godina', where st. 1 and 2 describe teachers with 35 or more and more than 25 years) is empty only if 'odnosno' pairs 35 with st. 1 and 25 with st. 2; read as alternatives, as the secondary twin čl. 174 st. 2 must be read, a teacher of st. 2 with 26 to 34 years meets it; spent since 10 March 2024, not recorded. Primary čl. 19 st. 12 ('zahtjevima iz prethodnog stava', the request being in st. 10) and higher čl. 62 st. 5 are wrong references (mechanical, not findings). The rest can hold. No dead rule."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "event deadlines and transitional periods of the three acts (leads files, section 5); higher čl. 55 st. 3 with čl. 14 st. 2, 4, čl. 49 st. 2, čl. 109 st. 3"
+    ],
+    "findings": [
+     "BIH-0707"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-osnovnoj-skoli corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli corpus/canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "The primary and secondary laws were never amended and their periods count from their own entry into force or from events, so the BIH-0556 pattern cannot occur; the event deadlines read are meetable (primary čl. 35 st. 3–4 and secondary čl. 44 st. 3–4 depend on the Pedagoški zavod's consent, contingent, not impossible). In the higher education law the insertions of 5/25, 12/26 and 19/26 count from events or calendar dates, none 'od dana stupanja na snagu ovog zakona'; the amending laws' own transitional articles are not in corpus. Found: čl. 55 st. 3 requires student senate members 'predstavnici sva tri studijska ciklusa', which a public college, accredited for the first cycle, cannot meet (BIH-0707, on the literal words)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "71 definitions (definitions.py): primary čl. 3 st. 1 tač. a–am, čl. 4, 5 st. 2, 82, 88; secondary čl. 3 st. 1 tač. a–ak, čl. 126, 149, 153; higher čl. 2 tač. a–p (read by hand), čl. 4, 14 st. 2–4, 30, 32, 65, 82, 139"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-osnovnoj-skoli corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli corpus/canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "definitions.py: 71 definitions, five circles, four same-scope pairs. Circles: 'Pedagoško-stručni nadzor' / 'Nadzor' (primary čl. 3 tač. af, čl. 88 st. 1) harmless, a genus and one of its kinds; the four self-mentions (nastavničko vijeće, stručni aktiv, razredno vijeće) harmless. Same-scope pairs: 'osnovna škola' (primary čl. 3 tač. a, čl. 4) the same words; 'nastavničko vijeće' (secondary čl. 3 tač. n, čl. 149) agree; 'pripravnik' (primary čl. 3 tač. k / čl. 82 st. 1; secondary čl. 3 st. 1 tač. l / čl. 126 st. 1) differ, but each act uses the term for the wider class (čl. 128 st. 1 interns among saradnici) and the narrower definition reads as a sufficient description, the union reading that saved BIH-0420 and BIH-0194: satisfiable and determinate, not recorded. Higher čl. 2's lettered list (the tool does not parse it) read by hand: one definition per term in its scope. 'Školski obveznik' (primary čl. 3 tač. c, čl. 5 st. 5) read: st. 5 a looser description of the nine-year band, not a second definition fixing another start. No definition defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "primary čl. 1 (express domain), secondary čl. 1 st. 1, higher čl. 1, against their provisions and the subsidiary laws they apply (FBiH Zakon o radu, ZUP, the framework law and the Zakon o ustanovama, higher čl. 155)"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-osnovnoj-skoli corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli corpus/canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "Each act's express domain read against its provisions. Searched and none claimed: transport at exactly 5 km (primary čl. 12 st. 3–4; no duty is an outcome); a prison term between the bands of the staff provisions (the FBiH Zakon o radu čl. 96 st. 1 tač. b gives the employer a power to dismiss a worker unable to work, an outcome, as MH-167); the body deciding a teacher's loss of the right to teach (the school board, primary čl. 94 st. 2 tač. d, secondary čl. 137 st. 2 tač. d); who imposes reprimands; acting directors after six months (a new appointment); the board members' mandate in the secondary law (delegated to the FBiH appointments law and the Pravilnik); who adopts the enrolment policy and the senate's procedure for dismissing a rector after 5/25 (left to the statute, higher čl. 48, 54, 55 st. 2, or the senate's general competence, čl. 56 st. 1); the Zakon o ustanovama is not in corpus, so no gap is claimed where it would apply. None is a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "primary čl. 117–121, secondary čl. 172–177, higher čl. 150–159 and the amendment edit list (5/25, 12/26, 19/26; 15/24 authentic interpretation)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "The primary (3/18, in force 10 March 2018) and secondary (9/17, in force 15 August 2017) laws are one version each, never amended; all their provisions govern together; their transitional duties are spent (primary čl. 117 st. 1–2, 118 st. 3; secondary čl. 173 st. 1, 174 st. 2). The higher education law is read in one version, 12/22 with 5/25, 12/26 and 19/26 applied (days of entry into force of the amending laws not in corpus); BIH-0702 rests on 5/25's wording of čl. 52 st. 5 and čl. 53 st. 4 and governs from its entry into force; the rector's dismissal rules of 5/25 were replaced by čl. 62a (12/26) with no pair claimed across the versions. The framework laws are earlier and of another legal order, so no posterior rule orders them against the canton's laws."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-osnovnoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+     "canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "school boards primary čl. 93 st. 1–3, 7, 8, 11, secondary čl. 136 st. 1–3, 7, 8, 11 and čl. 158 st. 2–3 (pupils' home); commissions primary čl. 43 st. 1, 98 st. 2, secondary čl. 81 st. 1, 141 st. 2; higher education board čl. 52 st. 1, 3, 8, senate čl. 55, councils čl. 70, 72, Ministry commissions čl. 19, 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-176-zdk-primary.md",
+     "documentation/leads/mh-176-zdk-secondary.md",
+     "documentation/leads/mh-176-zdk-higher.md"
+    ],
+    "note": "Composition rules read. No Collective/Shares module was written for them, so the tool did not search them. Read: fixed totals that add up (boards 1+1+1+2, 4+2+1 within the framework's 7–11 with at least a third for the founder; commissions 2+1+1+1) and floors with free totals (senate 15 % students); against framework čl. 51 st. 3 the boards meet 'ravnopravna zastupljenost' on the reading of BIH-0259. The national-structure and gender rules ('u pravilu') rest on open terms no tool takes. The college senate's 'sva tri studijska ciklusa' fails on its own, recorded as BIH-0707 (impossible_duty). Nothing to report as a joint conflict."
+   }
+  ]
+ }
+}

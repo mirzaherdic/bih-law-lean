@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-srednjoj-skoli",
+  "act": "Zakon o srednjoj školi",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+  "version": "9/17 as published (never amended, meta.json)",
+  "id": "zdk-ss-97",
+  "module": "ZdkSs97",
+  "title": "ZDK Zakon o srednjoj školi čl. 97 st. 1 and 3: make-up exam or repeating the grade, by the number of failing grades at the end of the second half-year",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A secondary-school pupil at the end of the second half-year (or of the education), by the number of failing grades."
+  },
+  "measures": [
+    {
+      "field": "fails",
+      "name": "broj nedovoljnih ocjena na kraju drugog polugodišta",
+      "unit": "nedovoljna ocjena",
+      "evidence": {
+        "article": "čl. 97 st. 3",
+        "quote": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Decision",
+    "doc": "what the end of the second half-year leads to for a pupil with failing grades",
+    "values": [
+      {
+        "ctor": "popravni",
+        "label": "upućuje se na popravni ispit"
+      },
+      {
+        "ctor": "ponavlja",
+        "label": "upućuje se da ponovi razred"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every pupil at the end of the second half-year; a pupil with no failing grade has finished the grade (čl. 96 st. 4), so a gap at 0 is read, not a defect",
+    "evidence": {
+      "article": "čl. 97 st. 1",
+      "quote": "Učenik koji na kraju drugog polugodišta, odnosno obrazovanja ima"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 97 st. 1",
+      "norm": "canton-zenicko-dobojski/zakon-o-srednjoj-skoli#cl-97-1",
+      "when": [
+        ["ge", "fails", 1],
+        ["le", "fails", 2]
+      ],
+      "out": "popravni",
+      "evidence": "Učenik koji na kraju drugog polugodišta, odnosno obrazovanja ima jednu ili dvije nedovoljne ocjene upućuje se na popravni ispit u avgustovskom ispitnom roku."
+    },
+    {
+      "cite": "čl. 97 st. 3",
+      "norm": "canton-zenicko-dobojski/zakon-o-srednjoj-skoli#cl-97-3",
+      "when": [
+        ["ge", "fails", 3]
+      ],
+      "out": "ponavlja",
+      "evidence": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena upućuje se da ponovi razred."
+    }
+  ],
+  "readings": [
+    "Measure: the number of failing grades at the end of the second half-year, a whole count. 'jednu ili dvije' is one to two (ge 1, le 2: a whole count that is one or two), 'tri i više' at least three (ge 3).",
+    "The outcome is what the year's end leads to: the make-up exam in August (st. 1) or repeating the grade (st. 3); the two clash for one pupil (Outcomes.exact). A pupil with no failing grade has finished the grade (čl. 96 st. 4), so the gap search's point 0 is that case, not a defect."
+  ],
+  "outside": [
+    {
+      "article": "čl. 97 st. 2",
+      "quote": "Učenik koji ne položi popravni ispit upućuje se da ponovi razred.",
+      "status": "unsupported",
+      "why": "the result of the make-up exam is not a count; it follows st. 1"
+    },
+    {
+      "article": "čl. 97 st. 4",
+      "quote": "Učenik srednje škole može u toku obrazovanja ponoviti samo jedan razred.",
+      "status": "unsupported",
+      "why": "how many grades a pupil has repeated, another measure (an ordinal limit on repeating), read in the record"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

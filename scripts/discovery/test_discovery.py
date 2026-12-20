@@ -421,6 +421,32 @@ class Mh167(unittest.TestCase):
         self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")],
                          [(3, "gt"), (3, "lt")])
 
+class Mh176(unittest.TestCase):
+    """MH-176: failing grades counted ('jednu ili više ocjena nedovoljan (1)', 'jednu ili dvije nedovoljne ocjene', 'tri
+    i više nedovoljnih ocjena', 'više od dvije nedovoljne zaključne brojčane ocjene'), and a canton name with diacritics
+    ('Zeničko-dobojski' for canton-zenicko-dobojski); each with a negative control."""
+
+    def test_failing_grade_counts(self):
+        unit = "nedovoljna ocjena"
+        def got(q):
+            return [(v, run.endpoint_at(q, p, unit)) for v, p in run.counted_amounts(q, unit)]
+        self.assertEqual(got("imaju jednu ili više ocjena nedovoljan (1) prevode se"), [(1, "ge")])
+        self.assertEqual(got("ima jednu ili dvije ocjene nedovoljan (1) prevodi se"), [(1, "ge"), (2, "le")])
+        self.assertEqual(got("ima tri i više nedovoljnih ocjena i učenik"), [(3, "ge")])
+        self.assertEqual(got("ima više od dvije nedovoljne zaključne brojčane ocjene ne ponavlja"), [(2, "gt")])
+        self.assertEqual(got("ima tri ocjene odličan"), [])  # not failing grades
+        self.assertEqual(run.validate(schedule("zdk-os-53")), [])
+        t = copy.deepcopy(schedule("zdk-os-53"))
+        rule(t, "čl. 53 st. 5")["when"] = [["gt", "fails", 3]]  # the words say 'tri i više' (ge)
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+    def test_canton_name_with_diacritics(self):
+        t = copy.deepcopy(schedule("zdk-os-53"))
+        self.assertFalse(any("canton_name" in p for p in run.validate(t)))
+        t["canton_name"] = "Zenički"
+        self.assertTrue(any("canton_name" in p for p in run.validate(t)))
+
+
 class Mh714(unittest.TestCase):
     """MH-714: mass and volume counted in their own units (kg, tona, litra), items numbered '1.' and their lettered
     sub-items ('čl. 10 tač. 1 c'), and the upper end of a range 'od 50 - 100 t'; each with a negative control."""

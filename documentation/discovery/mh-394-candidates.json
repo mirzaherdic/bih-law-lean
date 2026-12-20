@@ -6461,6 +6461,121 @@
       }
     },
     {
+      "schedule": "zdk-os-53",
+      "pair": [
+        "čl. 53 st. 2",
+        "čl. 53 st. 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "grade": "g23"
+        },
+        "point": [
+          3
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkOs53",
+        "theorem": "BihLaw.Discovery.ZdkOs53.genuine_c53_2_c53_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0698",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7: čl. 53 st. 2 and čl. 53 st. 5 both apply at broj nedovoljnih ocjena na kraju drugog polugodišta = 3 nedovoljna ocjena (grade = g23)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o osnovnoj školi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+            "article": "čl. 53 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+            "quote": "učenici II i III razreda koji na kraju nastavne godine imaju jednu ili više ocjena nedovoljan (1) prevode se u naredni razred."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o osnovnoj školi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+            "article": "čl. 53 st. 5",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+            "quote": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena i učenik koji ne položi popravni ispit upućuje se da ponovi razred."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-os-53: at broj nedovoljnih ocjena na kraju drugog polugodišta = 3 nedovoljna ocjena (grade = g23) both čl. 53 st. 2 and čl. 53 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the number of failing grades ('nedovoljan (1)', 'nedovoljne ocjene', 'nedovoljne zaključne brojčane ocjene': the final numerical grades of the year, čl. 50 st. 2) at the end of the teaching year, a whole count. 'jednu ili više' is at least one (ge 1), 'jednu ili dvije' one to two (ge 1, le 2: a whole count that is one or two), 'tri i više' at least three (ge 3), 'više od dvije' above two (gt 2). 'Na kraju nastavne godine' (st. 2) and 'na kraju drugog polugodišta' (st. 3, 5) are one moment: the teaching year ends with the second half-year (čl. 30). St. 6 and 7 name no moment; they speak of the final grades of grade IX, read at the same moment. Grade bands: the feature takes the bands the paragraphs name (II–III, IV–V, VI–VIII, IX). Grade I is left out of the situation for every rule alike: its assessment is descriptive and it has no numerical failing grades (čl. 50 st. 3), so st. 5 cannot reach it and st. 2 reaches it by another condition ('postignuća … nisu zadovoljavajuća'). The outcome is the decision at the end of the year: moving up (st. 2, 3), repeating (st. 5), or not repeating and completing by exams under the Zakon o obrazovanju odraslih (st. 6, 7). Two different decisions for one pupil clash (Outcomes.exact). St. 6 and 7 are read as special rules for grade IX with an express negation of repeating ('ne ponavlja razred'); whether such a collision with st. 5 is settled is the grid's priority verdict (a strictly narrower condition). Not modelled: čl. 53 st. 1 (the make-up exam is a step before the decision, not a decision of the outcome type; a pupil who fails it is sent to repeat by st. 5 second limb (outside too), or by st. 6 for grade IX); čl. 53 st. 4 (an ordinal ('po treći put'), how many times the pupil has met the condition of st. 2 or 3, not a count of failing grades; read: it takes the third-time pupil out of st. 2 and 3 and sends it to repeat, the outcome st. 5 also gives, so it removes no collision for a pupil who meets the condition for the first time); čl. 53 st. 5 (the result of the make-up exam is not a count; the second limb of st. 5); čl. 53 st. 8 (parallel music schools: a failing grade in one named subject, not a count; another kind of school).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-os-53",
+      "pair": [
+        "čl. 53 st. 5",
+        "čl. 53 st. 7"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "grade": "g9"
+        },
+        "point": [
+          3
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkOs53",
+        "theorem": "BihLaw.Discovery.ZdkOs53.settled_c53_5_c53_7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK Zakon o osnovnoj školi čl. 53 st. 2, 3, 5, 6, 7: čl. 53 st. 5 and čl. 53 st. 7 both apply at broj nedovoljnih ocjena na kraju drugog polugodišta = 3 nedovoljna ocjena (grade = g9)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o osnovnoj školi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+            "article": "čl. 53 st. 5",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+            "quote": "Učenik koji na kraju drugog polugodišta ima tri i više nedovoljnih ocjena i učenik koji ne položi popravni ispit upućuje se da ponovi razred."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o osnovnoj školi",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 3/18",
+            "article": "čl. 53 st. 7",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7453",
+            "quote": "Učenik devetog razreda koji ima više od dvije nedovoljne zaključne brojčane ocjene ne ponavlja razred, već završava započeto obrazovanje u istoj školi"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-os-53: at broj nedovoljnih ocjena na kraju drugog polugodišta = 3 nedovoljna ocjena (grade = g9) both čl. 53 st. 5 and čl. 53 st. 7 apply and fix different outcomes. Priority: settled by lex specialis (čl. 53 st. 7 is strictly narrower): not a candidate. Readings taken as input: Measure: the number of failing grades ('nedovoljan (1)', 'nedovoljne ocjene', 'nedovoljne zaključne brojčane ocjene': the final numerical grades of the year, čl. 50 st. 2) at the end of the teaching year, a whole count. 'jednu ili više' is at least one (ge 1), 'jednu ili dvije' one to two (ge 1, le 2: a whole count that is one or two), 'tri i više' at least three (ge 3), 'više od dvije' above two (gt 2). 'Na kraju nastavne godine' (st. 2) and 'na kraju drugog polugodišta' (st. 3, 5) are one moment: the teaching year ends with the second half-year (čl. 30). St. 6 and 7 name no moment; they speak of the final grades of grade IX, read at the same moment. Grade bands: the feature takes the bands the paragraphs name (II–III, IV–V, VI–VIII, IX). Grade I is left out of the situation for every rule alike: its assessment is descriptive and it has no numerical failing grades (čl. 50 st. 3), so st. 5 cannot reach it and st. 2 reaches it by another condition ('postignuća … nisu zadovoljavajuća'). The outcome is the decision at the end of the year: moving up (st. 2, 3), repeating (st. 5), or not repeating and completing by exams under the Zakon o obrazovanju odraslih (st. 6, 7). Two different decisions for one pupil clash (Outcomes.exact). St. 6 and 7 are read as special rules for grade IX with an express negation of repeating ('ne ponavlja razred'); whether such a collision with st. 5 is settled is the grid's priority verdict (a strictly narrower condition). Not modelled: čl. 53 st. 1 (the make-up exam is a step before the decision, not a decision of the outcome type; a pupil who fails it is sent to repeat by st. 5 second limb (outside too), or by st. 6 for grade IX); čl. 53 st. 4 (an ordinal ('po treći put'), how many times the pupil has met the condition of st. 2 or 3, not a count of failing grades; read: it takes the third-time pupil out of st. 2 and 3 and sends it to repeat, the outcome st. 5 also gives, so it removes no collision for a pupil who meets the condition for the first time); čl. 53 st. 5 (the result of the make-up exam is not a count; the second limb of st. 5); čl. 53 st. 8 (parallel music schools: a failing grade in one named subject, not a count; another kind of school).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zjn-108",
       "pair": [
         "čl. 108 st. 1 tač. f",
