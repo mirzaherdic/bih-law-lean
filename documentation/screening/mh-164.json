@@ -1,0 +1,190 @@
+{
+ "issue": "MH-164",
+ "kind": "sweep",
+ "title": "Find candidates: Posavski Zakon o prostornom uređenju i građenju Županije Posavske (6/16, 10/19, 9/24) within the act and against the FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24), Zakon o upravnom postupku and Zakon o inspekcijama",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act, čl. 1–205 (scope čl. 1, definitions čl. 2, principles čl. 3–4 and transitional and final provisions čl. 194–205 read first)",
+     "čl. 70 st. 3–5 and čl. 78 st. 1–4 against FBiH Zakon o upravnom postupku čl. 1, 2, 11, 222",
+     "čl. 5–63 (planning documents, preparation, adoption, information system, building land) against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 3–33, 40, 116a",
+     "čl. 96–103 against FBiH čl. 30",
+     "čl. 175 against FBiH Zakon o inspekcijama čl. 1–5, 136–139 and ZUP čl. 222–228"
+    ],
+    "findings": [
+     "BIH-0651",
+     "BIH-0652",
+     "BIH-0655",
+     "BIH-0656",
+     "BIH-0657"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Every article read pairwise for norms whose situations overlap, and against the federal provisions that bind the canton. Five candidates by reading: the third instance for the location information and the urban planning consent against ZUP čl. 11 st. 4 (BIH-0652, BIH-0651), who chooses the maker of an investor-financed plan (čl. 22 st. 2 vs FBiH čl. 26 st. 2, BIH-0655), the professional exam without the FBiH exemptions (čl. 103 vs FBiH čl. 30 st. 3, BIH-0656, twin of BIH-0550), and removal of small dwellings by craftsmen (čl. 99 st. 2 with čl. 2 st. 1 tač. 14 vs čl. 153 st. 6, BIH-0657). BIH-0653 and BIH-0654 were found by the schedules (finite_case, threshold_grid) and reread. The leads weighed and dropped (lex specialis, compatible outcomes, mechanical references) are in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 175 st. 4 (second rule) and st. 5, čl. 157 st. 3: the appeal route against an inspector's decision, by whether the cantonal inspector made it and whether it orders removal for dilapidation (schedule zp-zpug-175, 4 feature assignments)"
+    ],
+    "findings": [
+     "BIH-0654"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zp-zpug-175.json",
+     "BihLaw/Discovery/ZpZpug175.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zp-zpug-175 zp-zpug-134"
+    ],
+    "note": "Fresh Lean search over every assignment. čl. 175 st. 4 and st. 5 collide on every decision of the cantonal inspector with the same conditions (no priority rule orders them): reread, BIH-0654 with the systematic reading as its doubt. čl. 175 st. 5 and čl. 157 st. 3 collide on a removal decision of the cantonal inspector (verdict genuine): reread, čl. 157 st. 3 is the special route for removal decisions (urgent procedure, st. 2) and on the systematic reading st. 5 does not reach it; named in BIH-0654, not recorded apart. The first rule of st. 4 (city/municipal inspector to the cantonal inspector) cannot be cited beside the second (one sentence without a comma) and was read by hand against čl. 157 st. 3: lex specialis."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 65 st. 1–2 tač. a–l (which cases need the Ministry's opinion)",
+     "čl. 64 st. 2, 68, 71 st. 1, 3 (which instrument, location information or urban planning consent, applies)",
+     "čl. 121 st. 1, 4 and čl. 151 st. 1–2, 171 st. 1 (which buildings need a permit, a use permit or neither)",
+     "čl. 163, 168–173 (competences and measures of the cantonal and city/municipal inspectors)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "note": "Category-shaped but not taken by a schedule: čl. 65 st. 2 adds an opinion and keeps the municipal service competent in every case (one outcome); čl. 64 st. 2 and čl. 71 sort by the existence of an implementing plan, an open term of the plans' content; čl. 121 st. 1 has eleven items with m2, m3 and kW bounds; inspection powers fix no single value. Read instead (leads file): no collision and no gap. Not searched by a tool, so nothing is said here about a defect."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 121 st. 1 fourth indent and čl. 134 st. 1: montage objects and kiosks by days of intended use (threshold 'duže od 90 dana'), with temporariness and the area 'do 12 m2' as yes/no features (schedule zp-zpug-134)"
+    ],
+    "findings": [
+     "BIH-0653"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zp-zpug-134.json",
+     "BihLaw/Discovery/ZpZpug134.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zp-zpug-175 zp-zpug-134"
+    ],
+    "note": "Fresh Lean search: the two rules collide at a temporary object of up to 12 m2 used 91 days (verdict genuine, crossing conditions); reread, neither names the other as exception: BIH-0653. No gap domain."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "areas, volumes, heights and power: čl. 2 st. 1 tač. 30–32 (300 m2, 1,5 m, 0,60 m), čl. 65 st. 2 tač. d (4000 m2), čl. 96 st. 6, 98 st. 8, 99 st. 2, 100 st. 4, 101 st. 5, 147 st. 3 (300 and 1000 m2), čl. 121 st. 1 and 4 (30, 12, 20, 1,5 m2; 5, 4, 0,8, 3 m; 10 m3; 23 kW)",
+     "fine ranges 'od … do … KM' of čl. 176–193"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "note": "m2, m, m3 and kW are not units run.py takes and units are never converted; a fine 'od X do Y KM' is a range with a floor, while a bound outcome takes only a ceiling. Read by hand: the 300 m2 rules (čl. 96 st. 6, 98 st. 8, 99 st. 2, 100 st. 4, 101 st. 5) are exemptions of one class with compatible outcomes (BIH-0657 rests on čl. 99 st. 2 but was found by reading); čl. 121 st. 4's two photovoltaic items split at 23 kW (up to / greater than) without overlap; no offence and a narrower one of the same addressee carry clashing ranges. Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Apart from the provisions above, no two rules sort cases on one measure against constant thresholds: counts and dates appear as the single condition of one rule (čl. 2 st. 1 tač. 9, 30.000 and 10.000 inhabitants, a definition quoting the FBiH law; čl. 70 st. 2, one year; čl. 96 st. 11, more than three months; čl. 151 st. 1–2, 23. 5. 1974 and 19. 4. 1992, disjoint ranges with different consequences), as experience floors in permissions (čl. 96 st. 6, 97 st. 1, 98 st. 2, 4, 100 st. 3–4, 101 st. 1, 5, 143 st. 3), or as deadlines and durations that are outcomes, not conditions (čl. 45 st. 3, 5, 9, 12, 46 st. 1, 4, 47 st. 1, 3, 64 st. 4, 70 st. 4, 71 st. 6, 75, 78 st. 2, 127, 134 st. 2, 141–149, 175 st. 2, 5, 195–203)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every cross-reference of the act, those MH-163 recorded as printed (čl. 46 st. 3–5, 75 st. 4, 97 st. 6, 117 st. 1, 127 st. 5, 132 st. 10, 147 st. 3, 157 st. 3, 169 st. 2) and the penal references (čl. 176, 180, 183, 187 st. 4, 188–193)",
+     "every condition joined by 'i' / 'ili' or by a relative clause"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Read for conditions that can never hold together and references that leave a rule without a case. None: each wrong reference still names its object or duty in words (the penal offences of čl. 180 and 183 name the duties of čl. 96, 97, 98 and 138 they mean; LINT-00092 to LINT-00095), so every rule keeps its cases; the self-reference of čl. 97 st. 6 and the 'stavka (3)' of čl. 46 st. 3–5 are mechanical. No conditions joined so that they exclude each other."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "time limits of procedures: čl. 45–48, 64 st. 4, 70, 71 st. 6, 75, 78, 96 st. 8, 10–12, 127 st. 3–4, 7, 134 st. 2, 141–149, 151, 154, 155, 172 st. 3, 174 st. 2, 175, 195–203",
+     "documents to be enclosed or kept: čl. 67, 74, 117, 126, 139, 142, 153 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Read for duties some situation in their scope cannot meet. None found: the renewed public debate within 30 days (čl. 47 st. 1) can be arranged and announced in time ('organizirati' does not fix the start of the inspection); the environmental permit with the consent request (čl. 74 tač. e, čl. 67 st. 3–4) can complete the request in the procedure; the staking study of čl. 139 st. 1 is made under the cadastre service's entrustment (čl. 137 st. 2); the technical-inspection timetable (8 days to form the commission, notice 8 days ahead, inspection in 30 or 20 days, minutes in 8, permit in 7) can be met; the 10/19 periods of čl. 195–196 had not run out when written (not the BIH-0440 shape)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2 st. 1 tač. 1–51, čl. 6 st. 3, 5, čl. 35, 68, 71, 91 st. 2, 96, 98 st. 2, 99 st. 1, 109–113, 119"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "whole_act": true,
+    "note": "61 definitions, 10 aliases, 2 circles, 1 same-scope pair. Circles: 'građenje' / 'pripremni radovi' / 'rehabilitacija' is genus and species with descriptive mentions; 'naseljeno mjesto' mentions itself only in its description: harmless. Pair 'investitor' (čl. 2 st. 1 tač. 45, čl. 96 st. 1) says the same twice; the investor for an unknown buyer (čl. 96 st. 4) is the BIH-0419 reading. Aliases weighed against čl. 2: 'izvođač' (tač. 47 legal person vs čl. 99 st. 1 legal and natural persons), 'projektant' (tač. 46 vs čl. 97 st. 3), 'revident' (tač. 49 vs čl. 98 st. 2): read as the act applies them, čl. 2 describes the ordinary participant (a sufficient condition) and chapter III says who may act, as in the rejected BIH-0194 and BIH-0419: satisfiable and determined. No defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "domain čl. 1 st. 1 tač. a–b (planning documents and their procedure; location information, urban planning consent; design, building, use and maintenance; building and use permits; inspection)",
+     "čl. 120–134 (building permit), čl. 140–151 (use permit, completion decision, older buildings), čl. 153–157 (removal), čl. 175 (appeals)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Read for a case of the express domain no norm gives an outcome for. None: only the city/municipal service issues building permits (čl. 124, 127 st. 2), so a body exists for every use permit; every decision has an appeal route under the act or ZUP čl. 223 st. 3; the day 23. 5. 1974 between čl. 151 st. 1 ('prije') and st. 2 ('poslije') is a hole of no express domain; the first-instance decisions of the cantonal inspector have an appeal route on either reading of čl. 175 (BIH-0654)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "10/19 (in force 19. 10. 2019: čl. 195, 196) and 9/24 (in force 10. 7. 2024: čl. 9 st. 2, 121 st. 4, 'grad/' in about a hundred provisions) against the provisions they changed",
+     "čl. 194, 198, 199 (plans and procedures under the earlier acts), čl. 204 (the repealed Zakon o prostornom uređenju 5/99 and Zakon o građenju 5/99, 7/00, 5/01)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-164-zp-spatial-planning.md"
+    ],
+    "note": "Read for norms that may not govern at the same time. The pairs of the findings are 6/16 text governing together since 26. 7. 2016 (BIH-0653, 0654, 0657) or 6/16 text against the FBiH laws in force (ZUP 2/98, 48/99, 61/22; the FBiH planning law with 72/24): no date of application separates them, and no transitional clause keeps an older rule for them. The amending laws carry no transitional clause. The act has no validity block in meta.json, so no generated validity module was used.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No several duties on parts of one whole: the commissions of čl. 65 st. 3, 72 st. 1 and 200 st. 3 (five members with experience in the listed fields), the technical-inspection commission (čl. 143, 147 st. 2: one member per kind of works) and the Engineering Chamber's bodies (čl. 104–107) have one rule each with no shares or quotas to sum."
+   }
+  ]
+ }
+}

@@ -12,15 +12,15 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 105 | 64 | 0 | 0 | 0 | 101 | 200 |
-| finite_case | 4 | 28 | 141 | 112 | 0 | 0 | 11 | 5 | 285 |
-| threshold_grid | 4 | 28 | 160 | 80 | 3 | 9 | 16 | 1 | 272 |
-| dead_rule | 5 | 28 | 12 | 225 | 0 | 0 | 0 | 31 | 270 |
-| impossible_duty | 5 | 28 | 12 | 227 | 0 | 0 | 0 | 29 | 272 |
-| definition_defect | 3 | 0 | 34 | 2 | 0 | 0 | 1 | 261 | 39 |
-| gap | 5 | 28 | 12 | 228 | 0 | 0 | 0 | 28 | 273 |
-| temporal_scope | 4 | 28 | 12 | 238 | 0 | 0 | 0 | 19 | 282 |
-| joint_compliance | 4 | 28 | 157 | 85 | 0 | 6 | 21 | 0 | 274 |
+| semantic | 3 | 28 | 104 | 64 | 0 | 0 | 0 | 102 | 199 |
+| finite_case | 4 | 28 | 140 | 113 | 0 | 0 | 11 | 5 | 285 |
+| threshold_grid | 4 | 28 | 159 | 80 | 4 | 9 | 16 | 1 | 271 |
+| dead_rule | 5 | 28 | 11 | 225 | 0 | 0 | 0 | 32 | 269 |
+| impossible_duty | 5 | 28 | 11 | 227 | 0 | 0 | 0 | 30 | 271 |
+| definition_defect | 3 | 0 | 33 | 2 | 0 | 0 | 1 | 262 | 38 |
+| gap | 5 | 28 | 11 | 228 | 0 | 0 | 0 | 29 | 272 |
+| temporal_scope | 4 | 28 | 11 | 238 | 0 | 0 | 0 | 20 | 281 |
+| joint_compliance | 4 | 28 | 156 | 85 | 0 | 6 | 22 | 0 | 273 |
 | amendment_regression | 2 | 0 | 46 | 0 | 0 | 103 | 124 | 26 | 48 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -40,7 +40,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
-| spatial-planning | 0 | 0 | 14 | 14 | 0 | 4 | 2 | 6 | 28 |
+| spatial-planning | 0 | 0 | 5 | 15 | 1 | 4 | 3 | 12 | 20 |
 | taxes | 0 | 96 | 61 | 154 | 0 | 16 | 12 | 61 | 311 |
 
 ## By legal order
@@ -48,7 +48,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-posavski | 0 | 0 | 18 | 9 | 2 | 4 | 31 | 86 | 27 |
+| canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-tuzlanski | 0 | 0 | 70 | 0 | 0 | 0 | 0 | 0 | 70 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
@@ -88,6 +88,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | `canton-posavski/zakon-o-osnovnom-skolstvu` | searched | pending | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-posavski/zakon-o-policijskim-sluzbenicima-zupanije-posavske` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-posavski/zakon-o-predskolskom-odgoju-i-obrazovanju-u-zupaniji-posavskoj` | searched | searched | searched | searched | searched | searched | searched | searched | partial | pending |
+| `canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske` | searched | partial | limited | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-posavski/zakon-o-srednjem-skolstvu` | searched | pending | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-posavski/zakon-o-visokom-obrazovanju` | searched | partial | unsupported | searched | searched | searched | searched | searched | partial | pending |
@@ -338,6 +339,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
 - `documentation/screening/mh-162.json (MH-162)`
+- `documentation/screening/mh-164.json (MH-164)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -377,4 +379,4 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 277.
+Findings named by `searched` entries (new or related): 284.

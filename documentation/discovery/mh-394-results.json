@@ -13324,6 +13324,242 @@
       "known": []
     },
     {
+      "id": "zp-zpug-134",
+      "title": "Posavski Zakon o prostornom uređenju i građenju čl. 121 st. 1 and čl. 134 st. 1: whether a montage object needs a building permit, by whether it is temporary, whether its area is up to 12 m2, and the days it is to be used from its placing",
+      "module": "BihLaw.Discovery.ZpZpug134",
+      "rules": 2,
+      "features": [
+        {
+          "field": "privremeni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 134 st. 1"
+        },
+        {
+          "field": "do12",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 121 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 134 st. 1",
+          "status": "unsupported",
+          "why": "buildings for fairs and public events are another subject than montage objects (not in the situation type)"
+        },
+        {
+          "article": "čl. 120 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to have a building permit, with čl. 121 as its express exception ('osim u slučajevima iz članka 121. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 134, so it is not a value of this schedule"
+        },
+        {
+          "article": "čl. 121 st. 1",
+          "status": "unsupported",
+          "why": "advertising panels are not montage objects; čl. 134 st. 3 leaves their placing to the municipalities' decisions"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 121 st. 1",
+                "čl. 134 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "privremeni": true,
+                  "do12": true
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "privremeni": false,
+                  "do12": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "privremeni": true,
+                  "do12": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0653",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zp-zpug-175",
+      "title": "Posavski Zakon o prostornom uređenju i građenju čl. 175 st. 4 (second rule) and st. 5 and čl. 157 st. 3: where an appeal against an urban planning and building inspector's decision goes, by whether a cantonal or a city/municipal inspector made it and whether it is a decision on removing a building for dilapidation or damage (čl. 157 st. 1)",
+      "module": "BihLaw.Discovery.ZpZpug175",
+      "rules": 3,
+      "features": [
+        {
+          "field": "zupanijski",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 175 st. 2"
+        },
+        {
+          "field": "uklanjanje",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 157 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 175 st. 4",
+          "status": "unsupported",
+          "why": "the first of the two rules of st. 4's one sentence (joined by ' a ' without a comma, so it cannot be cited as a clause, and a schedule takes one rule per citation); the second, for the cantonal inspector's decisions, is the rule cited. Read by hand: for a removal decision of a city/municipal inspector it names the cantonal inspector where čl. 157 st. 3 names the Ministry, a pair the record rereads (čl. 157 st. 3 is the special route for removal decisions)."
+        },
+        {
+          "article": "čl. 175 st. 5",
+          "status": "unsupported",
+          "why": "the second subject, decisions of the Ministry (on appeal), is not an inspector's first decision; only the cantonal inspector's part is a rule of this schedule"
+        },
+        {
+          "article": "čl. 175 st. 2",
+          "status": "unsupported",
+          "why": "allows an appeal against every decision of either inspector without naming the body; it is the source of the situation type (the cantonal inspector's part of it is weighed against st. 5 in the candidate), not a value of the outcome"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 175 st. 4",
+                "čl. 175 st. 5"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "zupanijski": true,
+                  "uklanjanje": false
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0654",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 175 st. 5",
+                "čl. 157 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "zupanijski": true,
+                  "uklanjanje": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "zupanijski": true,
+                  "uklanjanje": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "zupanijski": false,
+                  "uklanjanje": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0654",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zp-zup-21",
       "title": "Županija Posavska Zakon o unutarnjim poslovima (14/21) čl. 21: who performs the duty of the minister when the minister is prevented, by the length of the absence",
       "module": "BihLaw.Discovery.ZpZup21",

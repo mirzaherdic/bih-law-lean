@@ -1,0 +1,126 @@
+{
+  "act_dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+  "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+  "version": "the corpus text of 6/16 with 10/19 and 9/24 applied (not an official consolidated text; čl. 157 and čl. 175 are 6/16 text with the words 9/24 čl. 3 st. 1 inserted)",
+  "id": "zp-zpug-175",
+  "module": "ZpZpug175",
+  "title": "Posavski Zakon o prostornom uređenju i građenju čl. 175 st. 4 (second rule) and st. 5 and čl. 157 st. 3: where an appeal against an urban planning and building inspector's decision goes, by whether a cantonal or a city/municipal inspector made it and whether it is a decision on removing a building for dilapidation or damage (čl. 157 st. 1)",
+  "situation": {
+    "name": "InspectorDecision",
+    "doc": "A decision (rješenje) of an urban planning and building inspector, cantonal or city/municipal (čl. 175 st. 2), by two yes/no features: whether the cantonal inspector made it, and whether it orders the removal of a building or part of one for dilapidation, natural disaster, war damage or major damage (čl. 157 st. 1)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "zupanijski",
+      "kind": "bool",
+      "name": "rješenje je donio županijski inspektor (false: gradski/općinski inspektor)",
+      "evidence": {
+        "article": "čl. 175 st. 2",
+        "quote": "Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba"
+      }
+    },
+    {
+      "field": "uklanjanje",
+      "kind": "bool",
+      "name": "rješenje o uklanjanju građevine zbog fizičke dotrajalosti, elementarnih nepogoda ili ratnih dejstava i većih oštećenja (čl. 157 st. 1)",
+      "evidence": {
+        "article": "čl. 157 st. 1",
+        "quote": "rješenjem određuje uklanjanje građevine ili dijela građevine za koje se utvrdi da zbog fizičke dotrajalosti, elementarnih nepogoda ili ratnih dejstava i većih oštećenja ne može dalje služiti svojoj namjeni"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "AppealRoute",
+    "doc": "where the appeal against the decision lies: to the Ministry, or no appeal (only an administrative dispute); the cantonal inspector as appeal body (st. 4 first rule) is outside",
+    "values": [
+      {
+        "ctor": "ministarstvo",
+        "label": "Ministarstvu"
+      },
+      {
+        "ctor": "bezZalbe",
+        "label": "ne može se uložiti žalba"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 175 st. 2 allows an appeal against every decision of a cantonal or city/municipal inspector, and čl. 175 st. 4 names a body for each of the two; the act names no further domain of decisions whose appeal body it undertakes to fix, so a gap search would only repeat st. 4",
+  "rules": [
+    {
+      "cite": "čl. 175 st. 4",
+      "norm": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske#cl-175-4.2",
+      "given": [
+        [
+          "zupanijski",
+          true,
+          "ako je rješenje donio županijski inspektor"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstvo",
+      "evidence": "a ako je rješenje donio županijski inspektor, žalba se podnosi nadležnom Ministarstvu"
+    },
+    {
+      "cite": "čl. 175 st. 5",
+      "norm": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske#cl-175-5",
+      "given": [
+        [
+          "zupanijski",
+          true,
+          "Na rješenje koje je donio županijski inspektor"
+        ]
+      ],
+      "when": [],
+      "out": "bezZalbe",
+      "evidence": "Na rješenje koje je donio županijski inspektor, odnosno Ministarstvo, ne može se uložiti žalba"
+    },
+    {
+      "cite": "čl. 157 st. 3",
+      "norm": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske#cl-157-3.2",
+      "given": [
+        [
+          "uklanjanje",
+          true,
+          "Žalba protiv rješenja iz prethodnog stavka"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstvo",
+      "evidence": "Žalba protiv rješenja iz prethodnog stavka ne odlaže izvršenje rješenja. Žalbu Ministarstvu podnosi vlasnik ili drugi zakoniti korisnik građevine."
+    }
+  ],
+  "readings": [
+    "The situation is a first decision of an inspector, the decision čl. 175 st. 2 allows an appeal against ('Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba'); the Ministry's own decisions, which st. 5 also names, are not in the situation type (outside).",
+    "čl. 175 st. 4 is one sentence with two rules joined by ' a ' without a comma, so it is cited once, for its second rule (the cantonal inspector's decisions go to the Ministry, norm #cl-175-4.2); the first rule (a city/municipal inspector's decisions go to the cantonal inspector) is in `outside` and read by hand.",
+    "čl. 175 st. 5 is read as written: 'Na rješenje koje je donio županijski inspektor' names every decision of the cantonal inspector, with no 'u drugom stupnju' (the USK twin, USK čl. 162 st. 6, has 'doneseno u drugom stepenu'). The other reading, that st. 5 means the cantonal inspector's decisions on appeal from a city/municipal inspector (st. 4 first clause), is not written into the schedule: it would add words the paragraph lacks. The collision it would remove is recorded as a candidate with both readings.",
+    "čl. 157 st. 3's 'rješenja iz prethodnog stavka' is read as the removal decision of st. 1 (st. 2 holds no decision, only the procedure; the reference is printed as in the gazette). 'Nadležni urbanističko-građevinski inspektor' (st. 1) is cantonal or city/municipal, so the rule tests only whether the decision is one of removal.",
+    "The outcomes exclude each other for one decision (Outcomes.exact): an appeal to one body, to another, or none.",
+    "Priority: the grid compares the rules' conditions. Where čl. 157 st. 3 meets čl. 175 st. 5 (a removal decision of the cantonal inspector) neither condition is inside the other, so the verdict is 'genuine'; the record rereads it with the st. 4 / st. 5 candidate. The first rule of st. 4 (outside) against čl. 157 st. 3 is read by hand: čl. 175 gives the general appeal route for every decision taken 'u postupku inspekcijskog nadzora' (st. 1) and čl. 157 a route of its own for one kind of decision in an urgent procedure ('Ovaj postupak ima karakter hitnosti', st. 2), lex specialis at the level of the decisions they govern."
+  ],
+  "outside": [
+    {
+      "article": "čl. 175 st. 4",
+      "quote": "Žalba se podnosi županijskom inspektoru, ako je rješenje donio općinski odnosno gradski inspektor",
+      "status": "unsupported",
+      "why": "the first of the two rules of st. 4's one sentence (joined by ' a ' without a comma, so it cannot be cited as a clause, and a schedule takes one rule per citation); the second, for the cantonal inspector's decisions, is the rule cited. Read by hand: for a removal decision of a city/municipal inspector it names the cantonal inspector where čl. 157 st. 3 names the Ministry, a pair the record rereads (čl. 157 st. 3 is the special route for removal decisions)."
+    },
+    {
+      "article": "čl. 175 st. 5",
+      "quote": "Na rješenje koje je donio županijski inspektor, odnosno Ministarstvo, ne može se uložiti žalba",
+      "status": "unsupported",
+      "why": "the second subject, decisions of the Ministry (on appeal), is not an inspector's first decision; only the cantonal inspector's part is a rule of this schedule"
+    },
+    {
+      "article": "čl. 175 st. 2",
+      "quote": "Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba u roku od 15 dana od prijema rješenja.",
+      "status": "unsupported",
+      "why": "allows an appeal against every decision of either inspector without naming the body; it is the source of the situation type (the cantonal inspector's part of it is weighed against st. 5 in the candidate), not a value of the outcome"
+    }
+  ],
+  "known": []
+}
