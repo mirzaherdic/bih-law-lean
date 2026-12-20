@@ -276,3 +276,20 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   form: each item is a further norm on the paragraph. Contents of a founding decision, plan, programme, competition notice,
   contract or documentation list are one norm and a `covered` record. Leads: `documentation/leads/mh-697-tk-preschool.md`,
   `mh-697-tk-adult.md`, `mh-697-tk-research.md`.
+  The canton's University law (MH-701: Zakon o Univerzitetu u Tuzli, 9/08, Bosnian, with 8/10 and 7/11, Serbian
+  Cyrillic, and 13/24) follows the MH-422 University forms with the canton's bodies: `University (Univerzitet u Tuzli)`
+  and its organs `University (governing board; upravni odbor)`, `(senate; senat)`, `(rector; rektor)`, `(vice-rector;
+  prorektor)`, `(supervisory board; nadzorni odbor)` (abolished, čl. 42), `organisational unit (organizaciona jedinica)`,
+  `organisational unit (teaching and research council, or arts and teaching council; naučno-nastavno / umjetničko-nastavno
+  vijeće)`, `(dean; dekan)`, `(vice-dean; prodekan)`, `(institute; institut)`, `Student Centre (director; direktor
+  Studentskog centra)`, `founder (Skupština Tuzlanskog kantona)`, `government (Vlada Kantona)`, `ministry (Ministarstvo
+  obrazovanja, nauke, kulture i sporta TK; 'Ministarstvo')` (the name the law prints), `candidate for rector` / `vice-rector`
+  / `dean` / `member of the governing board` for eligibility rules; a dismissal the text puts in the passive is the
+  permission of the electing body with the condition 'the text names no body' and the article that names it (čl. 25, 34,
+  35b). The list of activities (čl. 8 st. 1, items 1)–28)) and of organisational units (čl. 12 st. 4) get one `definition`
+  per item; čl. 18 st. (1), lettered a) in Latin and б)–л) in Cyrillic since 8/10, and čl. 35a st. (1), lettered in
+  Cyrillic, have no `tač.` form: each item is a further norm on the paragraph. Keys `diameter_mm` (seals),
+  `fraction_min` ('2/3'), `count_from_founder` / `count_from_senate`, `count_min_councils`, `fraction_above_board` ('1/2',
+  'nadpolovična većina'), `reelections_max`, `period_months_min_exclusive`, `in_force_days_after_publication`. Provisions
+  of 8/10, 7/11 and 13/24 carry 'inserted by' / 'as replaced by' / 'numbered … by' with the law's entry into force; the
+  transitional čl. 42–44 carry the transitional period. Leads: `documentation/leads/mh-701-tk-university.md`.
