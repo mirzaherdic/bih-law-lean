@@ -137,7 +137,7 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Source records of particular acts (index)
 
-Per-issue source records (URLs, quirks): `corpus/sources/<legal order>.md` (MH-642); a section on several legal orders is split by legal order, blocks on several at once in `corpus/sources/several.md`. "Below" in a table above means one of these. A new ingest issue adds its section there and a row here.
+Per-issue records: `corpus/sources/<legal order>.md` (MH-642): a section on several legal orders is split, shared blocks go to `corpus/sources/several.md`. "Below" in a table above means these; a new ingest issue adds a section there and a row here.
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
@@ -221,3 +221,4 @@ Per-issue source records (URLs, quirks): `corpus/sources/<legal order>.md` (MH-6
 | SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |
 | SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
 | HNK: education laws (MH-202) | `canton-hercegovacko-neretvanski` |
+| HNK: health care laws (MH-204) | `canton-hercegovacko-neretvanski` |
