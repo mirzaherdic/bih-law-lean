@@ -1,0 +1,214 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-54",
+  "module": "FbihUplata54",
+  "title": "FBiH Pravilnik o načinu uplate tač. 5.4.2-5.4.7: the account each kind of water transport charge of tač. 5.4.1 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 5.4.1."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 5.4.1.",
+      "evidence": {
+        "article": "čl. 5.4 st. 1",
+        "quote": "5.4.1. Vrste javnih prihoda od naknada iz oblasti vodenog prijevoza su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Naknada za sigurnost plovidbe koju plaćaju inostrana plovila i naknada za odobrenje za plovidbu inostranih plovila u teritorijalnim vodama Bosne i Hercegovine 722519",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "1. Naknada za sigurnost plovidbe koju plaćaju inostrana plovila i naknada za odobrenje za plovidbu inostranih plovila u teritorijalnim vodama Bosne i Hercegovine 722519"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Naknada za korištenje objekata sigurnosti u unutrašnjim i teritorijalnim vodama Bosne i Hercegovine 722562",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "2. Naknada za korištenje objekata sigurnosti u unutrašnjim i teritorijalnim vodama Bosne i Hercegovine 722562"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Naknada domaćih i inostranih brodova za prijevoz putnika preko morskog akvatorija Neum-Klek 722563",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "3. Naknada domaćih i inostranih brodova za prijevoz putnika preko morskog akvatorija Neum-Klek 722563"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Naknade za obrasce koje izdaju kapetanije 722594",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "4. Naknade za obrasce koje izdaju kapetanije 722594"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Naknade za baždarenje čamaca 722595",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "5. Naknade za baždarenje čamaca 722595"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Naknade za pregled čamaca 722596",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "6. Naknade za pregled čamaca 722596"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Naknada za korištenje objekata sigurnosti plovidbe na unutrašnjim i pomorskim plovnim putevima 722491",
+          "evidence": {
+            "article": "čl. 5.4 st. 1",
+            "quote": "7. Naknada za korištenje objekata sigurnosti plovidbe na unutrašnjim i pomorskim plovnim putevima 722491"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "računa budžeta Federacije",
+        "spellings": [
+          "račun Budžeta Federacije"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 5.4.1.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 5.4 st. 1",
+      "quote": "5.4.1. Vrste javnih prihoda od naknada iz oblasti vodenog prijevoza su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 5.4 st. 2",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-2",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. 1."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.2. Prihodi iz tačke 5.4.1. rbr. 1. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Odlukom o visini naknade za sigurnost plovidbe, koju plaćaju inostrana plovila u teritorijalnim vodama Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 44/07)."
+    },
+    {
+      "cite": "čl. 5.4 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-3",
+      "given": [
+        [
+          "kind",
+          "r2",
+          "rbr. 2."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.3. Prihodi iz tačke 5.4.1. rbr. 2. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Odlukom o visini naknade koju plaćaju brodovi za usluge korištenja objekata sigurnosti plovidbe u unutrašnjim i teritorijalnim vodama BiH (\"Službene novine Federacije BiH\", broj 82/09)."
+    },
+    {
+      "cite": "čl. 5.4 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-4",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "rbr. 3."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.4. Prihodi iz tačke 5.4.1. rbr. 3. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Odlukom o visini naknade domaćih i stranih brodova za prijevoz putnika preko morskog akvatorija Neum-Klek (\"Službene novine Federacije BiH\", broj 82/09)."
+    },
+    {
+      "cite": "čl. 5.4 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-5",
+      "given": [
+        [
+          "kind",
+          "r4",
+          "rbr. 4. i 5."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.5. Prihodi iz tačke 5.4.1. rbr. 4. i 5. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Pravilnikom o načinu baždarenja čamaca, visini naknade za baždarenje i obrascima kapetanije (\"Službene novine Federacije BiH\", broj 13/07).",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r5",
+              "rbr. 4. i 5."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.4.5. Prihodi iz tačke 5.4.1. rbr. 4. i 5. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Pravilnikom o načinu baždarenja čamaca, visini naknade za baždarenje i obrascima kapetanije (\"Službene novine Federacije BiH\", broj 13/07)."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.4 st. 6",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-6",
+      "given": [
+        [
+          "kind",
+          "r6",
+          "rbr. 6."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.6. Prihodi iz tačke 5.4.1. rbr. 6. ovog pravilnika uplaćuju se u korist računa budžeta Federacije, u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Pravilnikom o visini naknade za utvrđivanje sposobnosti čamaca za plovidbu (\"Službene novine Federacije BiH\", broj 13/07)."
+    },
+    {
+      "cite": "čl. 5.4 st. 7",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.4-7",
+      "given": [
+        [
+          "kind",
+          "r7",
+          "rbr. 7."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.4.7. Prihodi iz tačke 5.4.1. rbr. 7. ovog pravilnika uplaćuju se u skladu sa Zakonom o unutrašnjoj i pomorskoj plovidbi (\"Službene novine Federacije BiH\", broj 73/05) i Pravilnikom o naknadi za korištenje objekata za sigurnost plovidbe na plovnom putu (\"Službene novine Federacije BiH\", broj 44/07) na račun Budžeta Federacije."
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

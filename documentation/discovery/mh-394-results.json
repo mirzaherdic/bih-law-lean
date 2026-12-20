@@ -82,6 +82,393 @@
       "known": []
     },
     {
+      "id": "fbih-pripadnost-dobit",
+      "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. b and čl. 10 tač. a: which level the profit tax of each kind of taxpayer belongs to",
+      "module": "BihLaw.Discovery.FbihPripadnostDobit",
+      "rules": 2,
+      "features": [
+        {
+          "field": "djelatnost",
+          "kind": "enum",
+          "values": [
+            "banke",
+            "osiguranje",
+            "elektro",
+            "posta",
+            "igre",
+            "ostala"
+          ],
+          "article": "čl. 4 tač. b"
+        },
+        {
+          "field": "jedina",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 tač. b"
+        }
+      ],
+      "assignments": 12,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 13 st. 3",
+          "status": "unsupported",
+          "why": "a canton's power to cede part of its profit tax to local units by its own regulation: a power, not a level the law fixes; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-pripadnost-naknade",
+      "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. c, čl. 10 tač. c, čl. 13 st. 1 tač. b and c: which level charges and fees belong to",
+      "module": "BihLaw.Discovery.FbihPripadnostNaknade",
+      "rules": 4,
+      "features": [
+        {
+          "field": "nivo",
+          "kind": "enum",
+          "values": [
+            "fed",
+            "kant",
+            "jls"
+          ],
+          "article": "čl. 3 st. 1"
+        },
+        {
+          "field": "zemljiste",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 13 st. 1 tač. b"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 13 st. 4",
+          "status": "unsupported",
+          "why": "a competence to set the amount of the land charges, not a level a revenue belongs to; it is read with every raw collision of čl. 13 st. 1 tač. b"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 4 tač. c",
+                "čl. 13 st. 1 tač. b"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "nivo": "fed",
+                  "zemljiste": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "nivo": "fed",
+                  "zemljiste": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "nivo": "kant",
+                  "zemljiste": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 tač. c",
+                "čl. 13 st. 1 tač. b"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "nivo": "kant",
+                  "zemljiste": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "nivo": "kant",
+                  "zemljiste": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "nivo": "fed",
+                  "zemljiste": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-pripadnost-ostalo",
+      "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: which level fines, natural resources, property revenue, donations and other revenue belong to",
+      "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+      "rules": 15,
+      "features": [
+        {
+          "field": "vrsta",
+          "kind": "enum",
+          "values": [
+            "kazne",
+            "dobra",
+            "imovina",
+            "donacije",
+            "drugi"
+          ],
+          "article": "čl. 4"
+        },
+        {
+          "field": "nivo",
+          "kind": "enum",
+          "values": [
+            "fed",
+            "kant",
+            "jls"
+          ],
+          "article": "čl. 3 st. 1"
+        }
+      ],
+      "assignments": 15,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 10 tač. b",
+          "status": "unsupported",
+          "why": "a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)"
+        },
+        {
+          "article": "čl. 13 st. 1 tač. a",
+          "status": "unsupported",
+          "why": "a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)"
+        },
+        {
+          "article": "čl. 4 tač. a",
+          "status": "unsupported",
+          "why": "a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)"
+        },
+        {
+          "article": "čl. 13 st. 2",
+          "status": "unsupported",
+          "why": "a canton's power over a share; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 4 tač. g",
+                "čl. 10 tač. g"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "donacije",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 tač. g",
+                "čl. 13 st. 1 tač. g"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "donacije",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 tač. g",
+                "čl. 13 st. 1 tač. g"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "vrsta": "donacije",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "same_conditions",
+              "more_specific": null,
+              "x_not_y": null,
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 tač. h",
+                "čl. 10 tač. h"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 4 tač. h",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 13,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "kant"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 tač. h",
+                "čl. 13 st. 1 tač. h"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 4 tač. h",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 13,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "kant"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 10 tač. h",
+                "čl. 13 st. 1 tač. h"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "fed"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 10 tač. h",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 14,
+                "features": {
+                  "vrsta": "drugi",
+                  "nivo": "jls"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-psi-29",
       "title": "FBiH Pravilnik o polaganju stručnih ispita (41/18) čl. 4 st. 1 and čl. 29 st. 1–3: which parts of the professional examination a candidate sits, by the examinations already passed and the degree acquired since",
       "module": "BihLaw.Discovery.FbihPsi29",
@@ -469,6 +856,53 @@
       "known": []
     },
     {
+      "id": "fbih-uplata-23",
+      "title": "FBiH Pravilnik o načinu uplate tač. 2.3.3 and 2.3.5: the account each kind of arrears of sales tax of tač. 2.3.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata23",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10"
+          ],
+          "article": "čl. 2.3 st. 2"
+        }
+      ],
+      "assignments": 10,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 2.3 st. 4",
+          "status": "unsupported",
+          "why": "a distribution rule (the cantonal treasury's split by cantonal regulations), not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-uplata-31",
       "title": "FBiH Pravilnik o načinu uplate tač. 3.1.3 and 3.1.4: the account each kind of profit-tax revenue of tač. 3.1.2 is paid to",
       "module": "BihLaw.Discovery.FbihUplata31",
@@ -514,6 +948,280 @@
           "overlaps": "none",
           "gaps": "none",
           "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-41",
+      "title": "FBiH Pravilnik o načinu uplate tač. 4.1.2-4.1.4: the account each kind of administrative fee of tač. 4.1.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata41",
+      "rules": 3,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8"
+          ],
+          "article": "čl. 4.1 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-42",
+      "title": "FBiH Pravilnik o načinu uplate tač. 4.2.2-4.2.4: the account each kind of court fee of tač. 4.2.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata42",
+      "rules": 3,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "article": "čl. 4.2 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-43",
+      "title": "FBiH Pravilnik o načinu uplate tač. 4.3.2 and 4.3.3: the account each kind of communal fee of tač. 4.3.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata43",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5"
+          ],
+          "article": "čl. 4.3 st. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-44",
+      "title": "FBiH Pravilnik o načinu uplate tač. 4.4.2-4.4.5: the account each kind of other fee of tač. 4.4.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata44",
+      "rules": 4,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "article": "čl. 4.4 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 4.4 st. 5",
+          "status": "unsupported",
+          "why": "the transfer to a sub-account of the Treasury after payment, not where a kind is paid; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-510",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.10.2 and 5.10.3: the account each kind of civil protection charge of tač. 5.10.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata510",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6"
+          ],
+          "article": "čl. 5.10 st. 1"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.10 st. 2",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic (MH-695: agrees with the Zakon o zaštiti i spašavanju čl. 180)"
+        },
+        {
+          "article": "čl. 5.10 st. 3",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        },
+        {
+          "article": "čl. 5.10 st. 3",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-512",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.12.2-5.12.7: the account each kind of veterinary and agricultural charge of tač. 5.12.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata512",
+      "rules": 6,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "article": "čl. 5.12 st. 1"
+        },
+        {
+          "field": "kantonalna",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5.12 st. 2"
+        }
+      ],
+      "assignments": 14,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.12 st. 2",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "kind": "r1",
+                "kantonalna": false
+              },
+              "point": []
+            },
+            {
+              "assignment": 6,
+              "features": {
+                "kind": "r4",
+                "kantonalna": false
+              },
+              "point": []
+            }
+          ],
           "unreachable": [],
           "collisions": []
         }
@@ -638,6 +1346,379 @@
       "known": []
     },
     {
+      "id": "fbih-uplata-54",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.4.2-5.4.7: the account each kind of water transport charge of tač. 5.4.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata54",
+      "rules": 6,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "article": "čl. 5.4 st. 1"
+        }
+      ],
+      "assignments": 7,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-55",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.5.2-5.5.7: the account each kind of road charge of tač. 5.5.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata55",
+      "rules": 5,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "r12",
+            "r13"
+          ],
+          "article": "čl. 5.5 st. 1"
+        }
+      ],
+      "assignments": 13,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.5 st. 2",
+          "status": "unsupported",
+          "why": "splits the same kinds (rbr. 1-7) by the category of road a part of the charge concerns; the road category is not a feature of the table and no other rule of the section reaches these kinds, so the grid takes the rule by its first clause; read under semantic"
+        },
+        {
+          "article": "čl. 5.5 st. 4",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        },
+        {
+          "article": "čl. 5.5 st. 4",
+          "status": "unsupported",
+          "why": "a temporary destination of the 60% part of the same kinds (rbr. 8 and 9) until cantonal road bodies are formed: a time condition the table does not carry, and no other rule reaches these kinds; read under semantic (MH-695)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-56",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.6.3-5.6.10: the account each kind of concession charge of tač. 5.6.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata56",
+      "rules": 8,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8"
+          ],
+          "article": "čl. 5.6 st. 2"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.6 st. 4",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        },
+        {
+          "article": "čl. 5.6 st. 6",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-58",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.8.3-5.8.8: the account each kind of arrears of forest charges of tač. 5.8.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata58",
+      "rules": 6,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "r12",
+            "r13",
+            "r14",
+            "r15"
+          ],
+          "article": "čl. 5.8 st. 2"
+        }
+      ],
+      "assignments": 15,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-59",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.9.3-5.9.7 and 5.9.9: the account each kind of environmental charge of tač. 5.9.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata59",
+      "rules": 6,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8"
+          ],
+          "article": "čl. 5.9 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.9 st. 2",
+          "status": "unsupported",
+          "why": "says by whose seat or residence a payment is made (the municipality code), not to which account; read under semantic"
+        },
+        {
+          "article": "čl. 5.9 st. 8",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-61",
+      "title": "FBiH Pravilnik o načinu uplate tač. 6.1.3-6.1.6 and 6.1.8: the account each kind of compulsory insurance contribution of tač. 6.1.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata61",
+      "rules": 5,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "r12",
+            "r13",
+            "r14",
+            "r15"
+          ],
+          "article": "čl. 6.1 st. 2"
+        }
+      ],
+      "assignments": 15,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 6.1 st. 4",
+          "status": "unsupported",
+          "why": "an exception within 6.1.4 for employees resident in the RS or the Brčko District (where their 89,8% part goes), on the same kinds; residence is not a feature of the table and no other rule reaches these kinds; read under semantic"
+        },
+        {
+          "article": "čl. 6.1 st. 6",
+          "status": "unsupported",
+          "why": "the same exception within 6.1.6; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-63",
+      "title": "FBiH Pravilnik o načinu uplate tač. 6.3.3 and 6.3.4: the account each kind of voluntary insurance contribution of tač. 6.3.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata63",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2"
+          ],
+          "article": "čl. 6.3 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-72",
+      "title": "FBiH Pravilnik o načinu uplate tač. 7.2.3 and 7.2.4: the account each kind of arrears of tourist membership fees and sojourn tax of tač. 7.2.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata72",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r3",
+            "r4"
+          ],
+          "article": "čl. 7.2 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 7.2 st. 4",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-uplata-81",
       "title": "FBiH Pravilnik o načinu uplate tač. 8.1.2-8.1.5: the account each kind of fines under federal regulations of tač. 8.1.1 is paid to",
       "module": "BihLaw.Discovery.FbihUplata81",
@@ -691,6 +1772,105 @@
           ],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-91",
+      "title": "FBiH Pravilnik o načinu uplate tač. 9.1.2-9.1.4: where each kind of revenue from financial and intangible property of tač. 9.1.1 is paid",
+      "module": "BihLaw.Discovery.FbihUplata91",
+      "rules": 3,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "r12",
+            "r13",
+            "r14",
+            "r15"
+          ],
+          "article": "čl. 9.1 st. 1"
+        }
+      ],
+      "assignments": 15,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9.1 st. 2",
+                "čl. 9.1 st. 3"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "kind": "r7"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9.1 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "r1"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 9.1 st. 2",
+                "čl. 9.1 st. 4"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "kind": "r10"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 9.1 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "kind": "r1"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],

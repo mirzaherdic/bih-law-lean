@@ -1,0 +1,272 @@
+{
+ "issue": "MH-700",
+ "kind": "sweep",
+ "title": "Finite-case schedules for the FBiH payment rulebook's tač. 2.3-9.1 (16 sections) and the Zakon o pripadnosti javnih prihoda čl. 4, 10, 13 (3 schedules): no candidate",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "fb2ac7ca76c68efa25450359929964496a0a7732c2ad10b1311dbd4496024ec3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "b3b90ce754fed207ad235452268c901528f4944b17e4834df8226355019b6b64",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-695"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-uplata-23.json",
+     "scripts/discovery/schedules/fbih-uplata-41.json",
+     "scripts/discovery/schedules/fbih-uplata-42.json",
+     "scripts/discovery/schedules/fbih-uplata-43.json",
+     "scripts/discovery/schedules/fbih-uplata-44.json",
+     "scripts/discovery/schedules/fbih-uplata-54.json",
+     "scripts/discovery/schedules/fbih-uplata-55.json",
+     "scripts/discovery/schedules/fbih-uplata-56.json",
+     "scripts/discovery/schedules/fbih-uplata-58.json",
+     "scripts/discovery/schedules/fbih-uplata-59.json",
+     "scripts/discovery/schedules/fbih-uplata-510.json",
+     "scripts/discovery/schedules/fbih-uplata-512.json",
+     "scripts/discovery/schedules/fbih-uplata-61.json",
+     "scripts/discovery/schedules/fbih-uplata-63.json",
+     "scripts/discovery/schedules/fbih-uplata-72.json",
+     "scripts/discovery/schedules/fbih-uplata-91.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-23",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-41",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-42",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-43",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-44",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-54",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-55",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-56",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-58",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-59",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-510",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-512",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-61",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-63",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-72",
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-91",
+     "python3 scripts/discovery/run.py"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 2.3 (payment points; schedule fbih-uplata-23)",
+     "Pravilnik o načinu uplate tač. 4.1 (payment points; schedule fbih-uplata-41)",
+     "Pravilnik o načinu uplate tač. 4.2 (payment points; schedule fbih-uplata-42)",
+     "Pravilnik o načinu uplate tač. 4.3 (payment points; schedule fbih-uplata-43)",
+     "Pravilnik o načinu uplate tač. 4.4 (payment points; schedule fbih-uplata-44)",
+     "Pravilnik o načinu uplate tač. 5.4 (payment points; schedule fbih-uplata-54)",
+     "Pravilnik o načinu uplate tač. 5.5 (payment points; schedule fbih-uplata-55)",
+     "Pravilnik o načinu uplate tač. 5.6 (payment points; schedule fbih-uplata-56)",
+     "Pravilnik o načinu uplate tač. 5.8 (payment points; schedule fbih-uplata-58)",
+     "Pravilnik o načinu uplate tač. 5.9 (payment points; schedule fbih-uplata-59)",
+     "Pravilnik o načinu uplate tač. 5.10 (payment points; schedule fbih-uplata-510)",
+     "Pravilnik o načinu uplate tač. 5.12 (payment points; schedule fbih-uplata-512)",
+     "Pravilnik o načinu uplate tač. 6.1 (payment points; schedule fbih-uplata-61)",
+     "Pravilnik o načinu uplate tač. 6.3 (payment points; schedule fbih-uplata-63)",
+     "Pravilnik o načinu uplate tač. 7.2 (payment points; schedule fbih-uplata-72)",
+     "Pravilnik o načinu uplate tač. 9.1 (payment points; schedule fbih-uplata-91)"
+    ],
+    "note": "One enum feature per section (the kinds of its table, each quoted from its row), one rule per payment point ('Prihodi iz tačke X rbr. … uplaćuju se …') with the kinds it names, outcome the account or act it names; 5.12 adds a bool feature (the examination is the cantonal veterinary inspection's: 5.12.2 'koje obavlja', 5.12.5 'kada … obavljaju'). Distribution rules, the RS/BD exceptions of 6.1.4 and 6.1.6, the second clause of 5.5.2 (parts for regional and local roads) and 5.5.4.2 (until cantonal road bodies are formed) are in each schedule's outside, not searched. Lean, every assignment: overlaps none and gaps none in 2.3, 4.1, 4.2, 4.3, 4.4, 5.4, 5.5, 5.6, 5.8, 5.9, 5.10, 6.1, 6.3 and 7.2 (every kind reached by exactly one payment point; in 5.9 every kind also by 5.9.9, with the same destination, the Fund). 9.1: two raw collisions, 9.1.2 (every kind, 'u zavisnosti za koji su nivo vlasti namijenjeni') with 9.1.3 (rbr. 7, 8, per čl. 13 of the Zakon o vraćanju, dodjeli i prodaji stanova) and with 9.1.4 (rbr. 10, per the Zakon o investiranju javnih sredstava): settled by lex specialis (each names kinds of 9.1.2's table, proved strictly narrower in BihLaw/Discovery/FbihUplata91.lean), and read together the cited act says which level the revenue is meant for, so the outcomes do not exclude each other; no candidate. 5.12: raw gaps rbr. 1 and rbr. 4 when the examination is not the cantonal inspection's (the rulebook names an account only for the cantonal case). Reread: both kinds are 'Federalna naknada', set by federal Pravilnici that 5.12.2 and 5.12.5 cite for their amount and distribution (Službene novine FBiH 55/12; 51/11, 55/12, 5/16), which are not in corpus/, and the Zakon o pripadnosti javnih prihoda čl. 4 tač. c gives the Federation 'naknade i takse u skladu sa federalnim propisima', so the revenue has an owner; a gap would need those Pravilnici read (an act the provision refers to may give the outcome), so no candidate is recorded; MH-707 ingests those Pravilnici and settles both (gap, deferred to it)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-695"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 6.2 (payment rule)"
+    ],
+    "note": "The table of 6.2.1 has one kind (rbr. 1, 712124) and 6.2.2 is its one payment point: no second kind to sort and no second rule, so there is nothing a finite-case search could find (an enum feature needs two values); read under semantic."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-695"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-pripadnost-dobit.json",
+     "scripts/discovery/schedules/fbih-pripadnost-naknade.json",
+     "scripts/discovery/schedules/fbih-pripadnost-ostalo.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-pripadnost-dobit",
+     "python3 scripts/discovery/run.py --search --only fbih-pripadnost-naknade",
+     "python3 scripts/discovery/run.py --search --only fbih-pripadnost-ostalo",
+     "python3 scripts/discovery/run.py"
+    ],
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 4 tač. b and čl. 10 tač. a (schedule fbih-pripadnost-dobit)",
+     "čl. 4 tač. c, čl. 10 tač. c, čl. 13 st. 1 tač. b and c (fbih-pripadnost-naknade)",
+     "čl. 4 tač. d-h, čl. 10 tač. d-h, čl. 13 st. 1 tač. d-h (fbih-pripadnost-ostalo)"
+    ],
+    "note": "Profit tax: kind of taxpayer as čl. 4 tač. b lists it (and 'sva preduzeća koja nisu navedena', čl. 10 tač. a) and whether gambling is the only activity; overlaps none, gaps none, on the readings in the schedule (MH-695's: 'preduzeća' qualified by the list; 'kojima je to jedina djelatnost' on the gambling item only; BIH-0617 is the rulebook's deviation from it). Charges and fees: level of the regulation and whether it is a land charge; raw collisions čl. 13 st. 1 tač. b (100% of land charges to the local units) with čl. 4 tač. c and čl. 10 tač. c for a land charge under a federal or cantonal regulation (grid verdict genuine: crossing conditions). Reread: tač. b names one charge of the kind tač. c covers in general, in the same law, so it is the special rule, and čl. 13 st. 4 gives the municipal councils the power to set those charges; not a candidate. Other kinds (fines, natural resources, property, donations, other revenue) by level of regulation or owner: no gaps; raw collisions on donations (tač. g of all three articles, same conditions: no item names a level) and on other revenue (tač. h, which names the regulations 'Federacije', 'Federacije i kantona', 'Federacije, kantona i jedinica lokalne samouprave'). Reread: each list says what belongs to its level; a donation belongs to the one it is given to, and tač. h gives each level the other revenue a law or regulation provides for it, so the regulation decides and no revenue is given to two levels by these items (the grid's 'settled' verdict on tač. h is not relied on); no candidate. Fines, natural resources and property: every level reached by exactly one item."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-695"
+    ],
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 4 tač. a, čl. 10 tač. b, čl. 13 st. 1 tač. a, čl. 13 st. 2, 3 and 4"
+    ],
+    "note": "Shares of one measure (the single-account share of čl. 4 tač. a fixed by čl. 6; the income tax split 'najviše 65,54%' / 'najmanje 34,46%') and the cantons' and municipal councils' powers over shares and land charges: not a level a kind belongs to, so outside the schedules (listed in their outside); read under semantic and gap by MH-695 (BIH-0616)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-707",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.12.2 and 5.12.5 (rbr. 1 and 4 of 5.12.1 when the examination is not the cantonal veterinary inspection's)"
+    ],
+    "note": "The raw gaps of schedule fbih-uplata-512 (see finite_case): the federal Pravilnici both points cite for these charges (55/12; 51/11, 55/12, 5/16) are not in corpus/ and may give the outcome; MH-707 ingests them and decides whether a gap candidate stands."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts. The raw gaps of the schedules (5.12 rbr. 1 and 4, federal inspection) are reread under finite_case."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-695",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the provisions MH-695 (documentation/screening/mh-695.json) and, for the rulebook, MH-692 (mh-692.json) recorded for this technique"
+    ],
+    "note": "Not searched again in this issue, which writes the finite-case schedules MH-695 deferred to it (an entry covers the provisions it names and no more); MH-695 and MH-692 recorded this technique for these acts."
+   }
+  ]
+ }
+}

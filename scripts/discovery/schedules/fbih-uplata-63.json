@@ -1,0 +1,106 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-63",
+  "module": "FbihUplata63",
+  "title": "FBiH Pravilnik o načinu uplate tač. 6.3.3 and 6.3.4: the account each kind of voluntary insurance contribution of tač. 6.3.2 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 6.3.2."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 6.3.2.",
+      "evidence": {
+        "article": "čl. 6.3 st. 2",
+        "quote": "6.3.2. Vrste javnih prihoda od doprinosa na dobrovoljno osiguranje su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Doprinos za dobrovoljno penzijsko i invalidsko osiguranje 712194",
+          "evidence": {
+            "article": "čl. 6.3 st. 2",
+            "quote": "1. Doprinos za dobrovoljno penzijsko i invalidsko osiguranje 712194"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Doprinos za zdravstveno osiguranje ličnim sredstvima (dobrovoljno osiguranje) 712193",
+          "evidence": {
+            "article": "čl. 6.3 st. 2",
+            "quote": "2. Doprinos za zdravstveno osiguranje ličnim sredstvima (dobrovoljno osiguranje) 712193"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "računa javnih prihoda budžeta Federacije"
+      },
+      {
+        "ctor": "zdr",
+        "label": "89,8% iznosa u korist računa javnih prihoda kantonalnih zavoda za zdravstveno osiguranje"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 6.3.2.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 6.3 st. 2",
+      "quote": "6.3.2. Vrste javnih prihoda od doprinosa na dobrovoljno osiguranje su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 6.3 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.3-3",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr 1."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "6.3.3. Prihod iz tačke 6.3.2. rbr 1. ovog pravilnika uplaćuje se u korist računa javnih prihoda budžeta Federacije."
+    },
+    {
+      "cite": "čl. 6.3 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.3-4",
+      "given": [
+        [
+          "kind",
+          "r2",
+          "rbr 2."
+        ]
+      ],
+      "when": [],
+      "out": "zdr",
+      "evidence": "6.3.4. Prihod iz tačke 6.3.2. rbr 2. ovog pravilnika uplaćuje se: 89,8% iznosa u korist računa javnih prihoda kantonalnih zavoda za zdravstveno osiguranje, i 10,2% iznosa u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine - izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj 90/19)."
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

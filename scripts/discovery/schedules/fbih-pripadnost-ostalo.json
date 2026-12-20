@@ -1,0 +1,491 @@
+{
+  "act_dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+  "version": "22/06 with 22/09, 35/14, 94/15 and 17/22 applied (corpus/; 43/08 not applied, meta.json notes)",
+  "measures": [],
+  "variants": [],
+  "known": [],
+  "id": "fbih-pripadnost-ostalo",
+  "module": "FbihPripadnostOstalo",
+  "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: which level fines, natural resources, property revenue, donations and other revenue belong to",
+  "situation": {
+    "name": "Revenue",
+    "doc": "One public revenue of the kinds čl. 4, 10 and 13 list as tač. d-h, with the level of government whose regulation establishes it or who owns the resource or property."
+  },
+  "features": [
+    {
+      "field": "vrsta",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "kind of revenue as čl. 4 tač. d-h list them",
+      "evidence": {
+        "article": "čl. 4",
+        "quote": "Federaciji pripadaju prihodi, kako slijedi:"
+      },
+      "values": [
+        {
+          "ctor": "kazne",
+          "label": "novčane i druge kazne",
+          "evidence": {
+            "article": "čl. 4 tač. d",
+            "quote": "novčane i druge kazne"
+          }
+        },
+        {
+          "ctor": "dobra",
+          "label": "prihodi od prirodnih dobara",
+          "evidence": {
+            "article": "čl. 4 tač. e",
+            "quote": "prihodi od prirodnih dobara"
+          }
+        },
+        {
+          "ctor": "imovina",
+          "label": "prihodi od korištenja ili prodaje",
+          "evidence": {
+            "article": "čl. 4 tač. f",
+            "quote": "prihodi od korištenja ili prodaje"
+          }
+        },
+        {
+          "ctor": "donacije",
+          "label": "donacije",
+          "evidence": {
+            "article": "čl. 4 tač. g",
+            "quote": "donacije"
+          }
+        },
+        {
+          "ctor": "drugi",
+          "label": "drugi prihodi",
+          "evidence": {
+            "article": "čl. 4 tač. h",
+            "quote": "drugi prihodi"
+          }
+        }
+      ]
+    },
+    {
+      "field": "nivo",
+      "kind": "enum",
+      "type": "Level",
+      "name": "level of government whose regulation establishes the revenue, or who owns the resource or property",
+      "evidence": {
+        "article": "čl. 3 st. 1",
+        "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+      },
+      "values": [
+        {
+          "ctor": "fed",
+          "label": "Federacije",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        },
+        {
+          "ctor": "kant",
+          "label": "kantona",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        },
+        {
+          "ctor": "jls",
+          "label": "jedinica lokalne samouprave",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Owner",
+    "doc": "the level the revenue belongs to (the list's lead-in)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "Federaciji"
+      },
+      {
+        "ctor": "kant",
+        "label": "Kantonima"
+      },
+      {
+        "ctor": "jls",
+        "label": "jedinicama lokalne samouprave"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every revenue of these kinds established in the Federation (čl. 1), with one of the three levels among which čl. 3 st. 1 distributes public revenues",
+    "evidence": {
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije Bosne i Hercegovine"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4 tač. d",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "vrsta",
+          "kazne",
+          "novčane i druge kazne"
+        ],
+        [
+          "nivo",
+          "fed",
+          "u skladu sa federalnim propisima"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "d) novčane i druge kazne u skladu sa federalnim propisima;"
+    },
+    {
+      "cite": "čl. 4 tač. e",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "vrsta",
+          "dobra",
+          "prihodi od prirodnih dobara"
+        ],
+        [
+          "nivo",
+          "fed",
+          "u vlasništvu Federacije"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "e) prihodi od prirodnih dobara u vlasništvu Federacije;"
+    },
+    {
+      "cite": "čl. 4 tač. f",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "vrsta",
+          "imovina",
+          "prihodi od korištenja ili prodaje"
+        ],
+        [
+          "nivo",
+          "fed",
+          "federalne imovine"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "f) prihodi od korištenja ili prodaje federalne imovine;"
+    },
+    {
+      "cite": "čl. 4 tač. g",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "vrsta",
+          "donacije",
+          "donacije"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "g) donacije; i"
+    },
+    {
+      "cite": "čl. 4 tač. h",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "vrsta",
+          "drugi",
+          "drugi prihodi"
+        ],
+        [
+          "nivo",
+          "fed",
+          "propisima Federacije"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije."
+    },
+    {
+      "cite": "čl. 10 tač. d",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "vrsta",
+          "kazne",
+          "novčane i druge kazne"
+        ],
+        [
+          "nivo",
+          "kant",
+          "u skladu sa kantonalnim propisima"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "d) novčane i druge kazne u skladu sa kantonalnim propisima;"
+    },
+    {
+      "cite": "čl. 10 tač. e",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "vrsta",
+          "dobra",
+          "prihodi od prirodnih dobara"
+        ],
+        [
+          "nivo",
+          "kant",
+          "u vlasništvu kantona"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "e) prihodi od prirodnih dobara u vlasništvu kantona;"
+    },
+    {
+      "cite": "čl. 10 tač. f",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "vrsta",
+          "imovina",
+          "prihodi od korištenja ili prodaje"
+        ],
+        [
+          "nivo",
+          "kant",
+          "kantonalne imovine"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "f) prihodi od korištenja ili prodaje kantonalne imovine;"
+    },
+    {
+      "cite": "čl. 10 tač. g",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "vrsta",
+          "donacije",
+          "donacije"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "g) donacije i namjenske dotacije;"
+    },
+    {
+      "cite": "čl. 10 tač. h",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "vrsta",
+          "drugi",
+          "drugi prihodi"
+        ],
+        [
+          "nivo",
+          "fed",
+          "propisima Federacije i kantona"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije i kantona.",
+      "or": [
+        {
+          "given": [
+            [
+              "vrsta",
+              "drugi",
+              "drugi prihodi"
+            ],
+            [
+              "nivo",
+              "kant",
+              "propisima Federacije i kantona"
+            ]
+          ],
+          "when": [],
+          "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije i kantona."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. d",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-td",
+      "given": [
+        [
+          "vrsta",
+          "kazne",
+          "novčane i druge kazne"
+        ],
+        [
+          "nivo",
+          "jls",
+          "u skladu sa propisima jedinica lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "d) novčane i druge kazne u skladu sa propisima jedinica lokalne samouprave;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. e",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-te",
+      "given": [
+        [
+          "vrsta",
+          "dobra",
+          "prihodi od prirodnih dobara"
+        ],
+        [
+          "nivo",
+          "jls",
+          "u vlasništvu jedinica lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "e) prihodi od prirodnih dobara u vlasništvu jedinica lokalne samouprave;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. f",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-tf",
+      "given": [
+        [
+          "vrsta",
+          "imovina",
+          "prihodi od korištenja ili prodaje"
+        ],
+        [
+          "nivo",
+          "jls",
+          "imovine jedinica lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "f) prihodi od korištenja ili prodaje imovine jedinica lokalne samouprave;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. g",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-tg",
+      "given": [
+        [
+          "vrsta",
+          "donacije",
+          "donacije"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "g) donacije i namjenske dotacije;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. h",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-th",
+      "given": [
+        [
+          "vrsta",
+          "drugi",
+          "drugi prihodi"
+        ],
+        [
+          "nivo",
+          "fed",
+          "propisima Federacije, kantona i jedinica lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije, kantona i jedinica lokalne samouprave..",
+      "or": [
+        {
+          "given": [
+            [
+              "vrsta",
+              "drugi",
+              "drugi prihodi"
+            ],
+            [
+              "nivo",
+              "kant",
+              "propisima Federacije, kantona i jedinica lokalne samouprave"
+            ]
+          ],
+          "when": [],
+          "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije, kantona i jedinica lokalne samouprave.."
+        },
+        {
+          "given": [
+            [
+              "vrsta",
+              "drugi",
+              "drugi prihodi"
+            ],
+            [
+              "nivo",
+              "jls",
+              "propisima Federacije, kantona i jedinica lokalne samouprave"
+            ]
+          ],
+          "when": [],
+          "evidence": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije, kantona i jedinica lokalne samouprave.."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level.",
+    "Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule.",
+    "Contributions are outside the law (čl. 3 st. 3) and so outside the schedule.",
+    "Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade."
+  ],
+  "outside": [
+    {
+      "article": "čl. 10 tač. b",
+      "quote": "b) najviše 65,54% od poreza na dohodak uplaćenog u svakom kantonu",
+      "status": "unsupported",
+      "why": "a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)"
+    },
+    {
+      "article": "čl. 13 st. 1 tač. a",
+      "quote": "a) najmanje 34,46% od poreza na dohodak uplaćenog u svakoj jedinici lokalne samouprave",
+      "status": "unsupported",
+      "why": "a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)"
+    },
+    {
+      "article": "čl. 4 tač. a",
+      "quote": "a) udio prihoda sa jedinstvenog računa",
+      "status": "unsupported",
+      "why": "a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)"
+    },
+    {
+      "article": "čl. 13 st. 2",
+      "quote": "Kantoni mogu donijeti propise kojima se jedinicama lokalne samouprave povećava udio u raspodjeli prihoda po osnovu poreza na dohodak.",
+      "status": "unsupported",
+      "why": "a canton's power over a share; read under semantic"
+    }
+  ]
+}

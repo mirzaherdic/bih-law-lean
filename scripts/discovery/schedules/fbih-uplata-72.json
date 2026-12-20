@@ -1,0 +1,114 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-72",
+  "module": "FbihUplata72",
+  "title": "FBiH Pravilnik o načinu uplate tač. 7.2.3 and 7.2.4: the account each kind of arrears of tourist membership fees and sojourn tax of tač. 7.2.2 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 7.2.2."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 7.2.2.",
+      "evidence": {
+        "article": "čl. 7.2 st. 2",
+        "quote": "7.2.2. Zaostale uplate javnih prihoda od turističkih članarina i boravišne takse su:"
+      },
+      "values": [
+        {
+          "ctor": "r3",
+          "label": "3. Članarine turističkih zajednica 722592",
+          "evidence": {
+            "article": "čl. 7.2 st. 2",
+            "quote": "3. Članarine turističkih zajednica 722592"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Boravišna taksa 722593",
+          "evidence": {
+            "article": "čl. 7.2 st. 2",
+            "quote": "4. Boravišna taksa 722593"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "s8020",
+        "label": "u korist računa javnih prihoda kantonalnih turističkih zajednica, odnosno budžeta kantona u omjeru 80% i u korist računa javnih prihoda Budžeta Federacije u omjeru 20%"
+      },
+      {
+        "ctor": "tz",
+        "label": "u korist računa javnih prihoda kantonalnih turističkih zajednica, odnosno budžeta kantona,"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 7.2.2.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 7.2 st. 2",
+      "quote": "7.2.2. Zaostale uplate javnih prihoda od turističkih članarina i boravišne takse su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 7.2 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-7.2-3",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "rbr. 3."
+        ]
+      ],
+      "when": [],
+      "out": "s8020",
+      "evidence": "7.2.3. Prihodi iz tačke 7.2.2. rbr. 3. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnih turističkih zajednica, odnosno budžeta kantona u omjeru 80% i u korist računa javnih prihoda Budžeta Federacije u omjeru 20%."
+    },
+    {
+      "cite": "čl. 7.2 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-7.2-4",
+      "given": [
+        [
+          "kind",
+          "r4",
+          "rbr. 4."
+        ]
+      ],
+      "when": [],
+      "out": "tz",
+      "evidence": "7.2.4. Prihodi iz tačke 7.2.2. rbr. 4. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnih turističkih zajednica, odnosno budžeta kantona,"
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "The table of 7.2.2 is numbered 3 and 4 (as printed); the kinds are those two rows."
+  ],
+  "outside": [
+    {
+      "article": "čl. 7.2 st. 4",
+      "quote": "koji od ukupno prikupljenih sredstava raspoređuje 20% na račun javnih prihoda Budžeta Federacije",
+      "status": "unsupported",
+      "why": "a distribution rule, not a payment rule; read under semantic"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,358 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-55",
+  "module": "FbihUplata55",
+  "title": "FBiH Pravilnik o načinu uplate tač. 5.5.2-5.5.7: the account each kind of road charge of tač. 5.5.1 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 5.5.1."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 5.5.1.",
+      "evidence": {
+        "article": "čl. 5.5 st. 1",
+        "quote": "5.5.1. Vrste javnih prihoda od cestovnih naknada su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Naknada za vanrednu upotrebu inostranih motornih i priključnih vozila 722534",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "1. Naknada za vanrednu upotrebu inostranih motornih i priključnih vozila 722534"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Posebna naknada za službu \"Pomoć – informacije na cestama\" 722535",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "2. Posebna naknada za službu \"Pomoć – informacije na cestama\" 722535"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Naknada za vanrednu upotrebu motornih i priključnih vozila u zemlji 722536",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "3. Naknada za vanrednu upotrebu motornih i priključnih vozila u zemlji 722536"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Naknade za ceste što se plaćaju za vanrednu upotrebu javnih cesta zbog opterećenja i učestalosti vozila (vanredni prijevoz) 722537",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "4. Naknade za ceste što se plaćaju za vanrednu upotrebu javnih cesta zbog opterećenja i učestalosti vozila (vanredni prijevoz) 722537"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Naknada za korištenje cestovnog zemljišta 722538",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "5. Naknada za korištenje cestovnog zemljišta 722538"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Naknada za postavljanje reklamnih panoa 722539",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "6. Naknada za postavljanje reklamnih panoa 722539"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Ostale naknade za ceste po posebnim propisima 722565",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "7. Ostale naknade za ceste po posebnim propisima 722565"
+          }
+        },
+        {
+          "ctor": "r8",
+          "label": "8. Naknada za upotrebu cesta za vozila pravnih lica 722531",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "8. Naknada za upotrebu cesta za vozila pravnih lica 722531"
+          }
+        },
+        {
+          "ctor": "r9",
+          "label": "9. Naknada za upotrebu cesta za vozila građana 722532",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "9. Naknada za upotrebu cesta za vozila građana 722532"
+          }
+        },
+        {
+          "ctor": "r10",
+          "label": "10. Naknada za tehnički pregled vozila koja pripada budžetu Federacije 722416",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "10. Naknada za tehnički pregled vozila koja pripada budžetu Federacije 722416"
+          }
+        },
+        {
+          "ctor": "r11",
+          "label": "11. Naknada za tehnički pregled vozila koja pripada kantonima 722424",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "11. Naknada za tehnički pregled vozila koja pripada kantonima 722424"
+          }
+        },
+        {
+          "ctor": "r12",
+          "label": "12. Federalna taksa za korištenje autocesta (cestarina) 722114",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "12. Federalna taksa za korištenje autocesta (cestarina) 722114"
+          }
+        },
+        {
+          "ctor": "r13",
+          "label": "13. Naknada za korištenje cestovnog zemljišta i obavljanje pratećih djelatnosti uz autoceste i brze ceste u Federaciji BiH 722417",
+          "evidence": {
+            "article": "čl. 5.5 st. 1",
+            "quote": "13. Naknada za korištenje cestovnog zemljišta i obavljanje pratećih djelatnosti uz autoceste i brze ceste u Federaciji BiH 722417"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "jpceste",
+        "label": "računa JP Ceste Federacije Bosne i Hercegovine"
+      },
+      {
+        "ctor": "split4060",
+        "label": "40% iznosa na račun JP Ceste Federacije Bosne i Hercegovine i 60% iznosa na račun kantonalnih organa za ceste"
+      },
+      {
+        "ctor": "tp",
+        "label": "u skladu sa Pravilnikom o naknadama za tehnički pregled vozila"
+      },
+      {
+        "ctor": "autoceste",
+        "label": "na račun JP Autoceste Federacije Bosne i Hercegovine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 5.5.1.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 5.5 st. 1",
+      "quote": "5.5.1. Vrste javnih prihoda od cestovnih naknada su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 5.5 st. 2",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.5-2",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. 1. do 7."
+        ]
+      ],
+      "when": [],
+      "out": "jpceste",
+      "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r2",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r3",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r4",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r5",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r6",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r7",
+              "rbr. 1. do 7."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.2. Prihodi iz tačke 5.5.1. rbr. 1. do 7. ovog pravilnika uplaćuju se u korist računa JP Ceste Federacije Bosne i Hercegovine, u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13)"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.5 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.5-4",
+      "given": [
+        [
+          "kind",
+          "r8",
+          "rbr. 8. i 9."
+        ]
+      ],
+      "when": [],
+      "out": "split4060",
+      "evidence": "5.5.4. Prihodi iz tačke 5.5.1. rbr. 8. i 9. ovog pravilnika uplaćuju se u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13), i to: 40% iznosa na račun JP Ceste Federacije Bosne i Hercegovine i 60% iznosa na račun kantonalnih organa za ceste.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r9",
+              "rbr. 8. i 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.4. Prihodi iz tačke 5.5.1. rbr. 8. i 9. ovog pravilnika uplaćuju se u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13), i to: 40% iznosa na račun JP Ceste Federacije Bosne i Hercegovine i 60% iznosa na račun kantonalnih organa za ceste."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.5 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.5-5",
+      "given": [
+        [
+          "kind",
+          "r10",
+          "rbr. 10 i 11."
+        ]
+      ],
+      "when": [],
+      "out": "tp",
+      "evidence": "5.5.5. Prihodi iz tačke 5.5.1. rbr. 10 i 11. ovog pravilnika uplaćuju se u skladu sa Pravilnikom o naknadama za tehnički pregled vozila i drugim poslovima koji se obavljaju u stanicama za tehnički pregled (\"Službene novine Federacije BiH\", br. 51/06, 26/07 i 4/10).",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r11",
+              "rbr. 10 i 11."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.5.5. Prihodi iz tačke 5.5.1. rbr. 10 i 11. ovog pravilnika uplaćuju se u skladu sa Pravilnikom o naknadama za tehnički pregled vozila i drugim poslovima koji se obavljaju u stanicama za tehnički pregled (\"Službene novine Federacije BiH\", br. 51/06, 26/07 i 4/10)."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.5 st. 6",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.5-6",
+      "given": [
+        [
+          "kind",
+          "r12",
+          "rbr. 12."
+        ]
+      ],
+      "when": [],
+      "out": "autoceste",
+      "evidence": "5.5.6. Prihodi iz tačke 5.5.1. rbr. 12. ovog pravilnika uplaćuju se u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13) na račun JP Autoceste Federacije Bosne i Hercegovine i to:"
+    },
+    {
+      "cite": "čl. 5.5 st. 7",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.5-7",
+      "given": [
+        [
+          "kind",
+          "r13",
+          "rbr. 13."
+        ]
+      ],
+      "when": [],
+      "out": "autoceste",
+      "evidence": "5.5.7. Prihodi iz tačke 5.5.1. rbr. 13. ovog pravilnika uplaćuju se u skladu sa Zakonom o cestama Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 12/10, 16/10, i 66/13) na račun JP Autoceste Federacije Bosne i Hercegovine i to:"
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "Tač. 5.5.2 is taken by its first clause (the account of JP Ceste); its second clause, which gives the parts concerning regional and local roads to the cantonal and municipal road bodies, is outside."
+  ],
+  "outside": [
+    {
+      "article": "čl. 5.5 st. 2",
+      "quote": "a pripadaju kantonalnim organima za ceste u dijelu koji se odnosi na regionalne ceste, općinskom, odnosno gradskom organu u dijelu koji se odnosi na lokalne ceste i ulice u gradovima i uplaćuju na račune nadležnih kantonalnih organa za ceste, i račune nadležnog općinskog odnosno gradskog organa",
+      "status": "unsupported",
+      "why": "splits the same kinds (rbr. 1-7) by the category of road a part of the charge concerns; the road category is not a feature of the table and no other rule of the section reaches these kinds, so the grid takes the rule by its first clause; read under semantic"
+    },
+    {
+      "article": "čl. 5.5 st. 4",
+      "quote": "5.5.4.1. Kantonalni organi za ceste usmjeravaju 42% iznosa na račun općinskih organa",
+      "status": "unsupported",
+      "why": "a distribution rule, not a payment rule; read under semantic"
+    },
+    {
+      "article": "čl. 5.5 st. 4",
+      "quote": "5.5.4.2. Do formiranja nadležnih kantonalnih organa za ceste, 60% ukupne obaveze uplaćuje se na račun javnih prihoda kantonalnog budžeta",
+      "status": "unsupported",
+      "why": "a temporary destination of the 60% part of the same kinds (rbr. 8 and 9) until cantonal road bodies are formed: a time condition the table does not carry, and no other rule reaches these kinds; read under semantic (MH-695)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
