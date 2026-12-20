@@ -473,6 +473,17 @@ class Mh714(unittest.TestCase):
         self.assertIsNone(run.item_text(lines, "1 c"))
         self.assertEqual(run.ident("čl. 10 tač. 1 c"), "c10_1c")
 
+    def test_numbered_sub_items_of_lettered_items(self):
+        """MH-198: 'čl. 101 st. 2 tač. b 3' cites the sub-item '3)' of item 'b)' (the SBK leave bands); the sub-item
+        of another item and a missing one are not taken (negative controls)."""
+        lines = ["(2) Lead-in:", "a) na osnovi stručne spreme:", "1) VSS – 4 radna dana,", "2) SSS – 3 radna dana;",
+                 "b) na osnovi radnog staža:", "1) od 3 do 5 godina – 2 radna dana,", "2) od 5 do 7 godina – 4 radna dana,"]
+        self.assertEqual(run.item_text(lines, "b 2"), "2) od 5 do 7 godina – 4 radna dana,")
+        self.assertEqual(run.item_text(lines, "a 2"), "2) SSS – 3 radna dana;")
+        self.assertIsNone(run.item_text(lines, "b 3"))
+        self.assertEqual(run.ident("čl. 101 st. 2 tač. b 3"), "c101_2_b3")
+        self.assertEqual(run.cite_parts("čl. 101 st. 2 tač. b 3"), ("čl. 101", "2"))
+
     def test_new_schedules_validate(self):
         for sid in ("fbih-vet-naknade-8", "fbih-vet-naknade-9", "fbih-vet-naknade-10-1", "fbih-vet-naknade-11",
                     "fbih-vet-naknade-13", "fbih-vet-naknade-14", "fbih-vet-naknade-16", "fbih-vet-naknade-18",
@@ -774,6 +785,11 @@ class Answers(unittest.TestCase):
         ("bpk-zps-112", "čl. 112 st. 2 tač. h", "čl. 112 st. 2 tač. i"): "MH-189: the boundary question of BIH-0742 (tač. e/f at 5 years), at 12 years; recorded in its explanation, not one by one",
         ("bpk-zps-112", "čl. 112 st. 2 tač. i", "čl. 112 st. 2 tač. j"): "MH-189: the boundary question of BIH-0742 (tač. e/f at 5 years), at 15 years; recorded in its explanation, not one by one",
         ("bpk-zps-112", "čl. 112 st. 2 tač. j", "čl. 112 st. 2 tač. k"): "MH-189: the boundary question of BIH-0742 (tač. e/f at 5 years), at 20 years; recorded in its explanation, not one by one",
+        ("sbk-zps-101", "čl. 101 st. 2 tač. b 2", "čl. 101 st. 2 tač. b 3"): "MH-198: the boundary question of BIH-0759 (podtač. 1/2 at 5 years), at 7 years; recorded in its explanation, not one by one",
+        ("sbk-zps-101", "čl. 101 st. 2 tač. b 3", "čl. 101 st. 2 tač. b 4"): "MH-198: the boundary question of BIH-0759 (podtač. 1/2 at 5 years), at 10 years; recorded in its explanation, not one by one",
+        ("sbk-zps-101", "čl. 101 st. 2 tač. b 4", "čl. 101 st. 2 tač. b 5"): "MH-198: the boundary question of BIH-0759 (podtač. 1/2 at 5 years), at 12 years; recorded in its explanation, not one by one",
+        ("sbk-zps-101", "čl. 101 st. 2 tač. b 5", "čl. 101 st. 2 tač. b 6"): "MH-198: the boundary question of BIH-0759 (podtač. 1/2 at 5 years), at 15 years; recorded in its explanation, not one by one",
+        ("sbk-zps-101", "čl. 101 st. 2 tač. b 6", "čl. 101 st. 2 tač. b 7"): "MH-198: the boundary question of BIH-0759 (podtač. 1/2 at 5 years), at 20 years; recorded in its explanation, not one by one",
         ("fbih-pripadnost-naknade", "čl. 4 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
         ("fbih-pripadnost-naknade", "čl. 10 tač. c", "čl. 13 st. 1 tač. b"): "MH-700: tač. b names one charge of the kind tač. c covers in general, in the same law (specialis), and čl. 13 st. 4 has the municipal councils set it",
         ("fbih-vet-naknade-8", "čl. 8 tač. 2", "čl. 8 tač. 3"): "MH-714: the end-point question of BIH-0634 at 10 t; recorded in its explanation, not one by one",

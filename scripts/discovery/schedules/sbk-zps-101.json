@@ -1,0 +1,247 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+  "act": "Zakon o policijskim službenicima Kantona Središnja Bosna",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24",
+  "version": "the corpus text (the Ministry's text of 12/06 with 1/08 and 12/09, the amending laws 9/18 and 7/24 applied); čl. 101 as replaced by 7/24 čl. 28 (in force 15. 6. 2024)",
+  "id": "sbk-zps-101",
+  "module": "SbkZps101",
+  "title": "SBK Zakon o policijskim službenicima čl. 101 st. 2 tač. b: the increase of a police officer's annual leave by years of service (radni staž)",
+  "situation": {
+    "name": "LeaveIncrease",
+    "doc": "A police officer's annual leave for a year (čl. 101 st. 1), by the officer's service (ostvareni radni staž) in completed years, for the increase for service of st. 2 tač. b."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "ostvareni radni staž (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 101 st. 2 tač. b 1",
+        "quote": "za ostvareni radni staž od 3 do 5 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the number of working days by which st. 2 tač. b increases the base (the minimum of 18 working days of st. 1) for service",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "2 radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "4 radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "5 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "6 radnih dana"
+      },
+      {
+        "ctor": "d7",
+        "label": "7 radnih dana"
+      },
+      {
+        "ctor": "d9",
+        "label": "9 radnih dana"
+      },
+      {
+        "ctor": "d11",
+        "label": "11 radnih dana"
+      },
+      {
+        "ctor": "d12",
+        "label": "12 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of service: st. 2 increases the base 'prema sljedećim osnovama i kriterijima', and its bands for service begin at 3 years (tač. b podtač. 1); below 3 years st. 2 gives no increase for service, which is an outcome (the base), not a gap",
+    "evidence": {
+      "article": "čl. 101 st. 2",
+      "quote": "uvećava se prema sljedećim osnovama i kriterijima:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 101 st. 2 tač. b 1",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "za ostvareni radni staž od 3 do 5 godina – 2 radna dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 2",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d4",
+      "evidence": "za ostvareni radni staž od 5 do 7 godina – 4 radna dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 3",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d5",
+      "evidence": "za ostvareni radni staž od 7 do 10 godina – 5 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 4",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d6",
+      "evidence": "za ostvareni radni staž od 10 do 12 godina – 6 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 5",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d7",
+      "evidence": "za ostvareni radni staž od 12 do 15 godina – 7 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 6",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d9",
+      "evidence": "za ostvareni radni staž od 15 do 20 godina – 9 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 7",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d11",
+      "evidence": "za ostvareni radni staž od 20 do 25 godina – 11 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b 8",
+      "norm": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna#cl-101-2-tb.8",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d12",
+      "evidence": "za ostvareni radni staž preko 25 godina – 12 radnih dana"
+    }
+  ],
+  "readings": [
+    "Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the BPK 13/19, ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0742, BIH-0710, BIH-0601, BIH-0685).",
+    "podtač. 8 'preko 25 godina' is above 25 (gt, MH-508); podtač. 7 ends at 25 inclusive, so 25 years falls in podtač. 7 only.",
+    "The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'."
+  ],
+  "outside": [
+    {
+      "article": "čl. 101 st. 2 tač. a",
+      "quote": "policijskom službeniku na radnom mjestu s predviđenom SSS – 3 radna dana",
+      "status": "unsupported",
+      "why": "increases for the education the post requires (tač. a: VSS/VŠS or a first cycle of 180 or 240 ECTS, 4 days; SSS, 3 days), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: every police post requires at least the IV degree (SSS, čl. 42 st. 1, 46 tač. c), so the two items cover every post"
+    },
+    {
+      "article": "čl. 101 st. 2 tač. c",
+      "quote": "zaposlenom invalidu (invalidu rada ili ratnom vojnom invalidu) – 3 radna dana",
+      "status": "unsupported",
+      "why": "increases for health and social circumstances (tač. c: a day per child up to seven, a disabled child, a single parent, an invalid), yes/no features and a count of children that add to the band"
+    },
+    {
+      "article": "čl. 101 st. 1",
+      "quote": "Policijski službenici imaju pravo na najmanje 18, a najviše 30 radnih dana plaćenoga godišnjeg odmora.",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 18 + 4 + 12 + 2 + 2 + 3 (and a day per child) exceeds 30; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis), zdk-zps-101 and bpk-zps-112, so the pair is not recorded"
+    }
+  ],
+  "known": []
+}
