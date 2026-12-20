@@ -2,7 +2,12 @@
 
 Records of the sources of particular acts of Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija (`canton-hercegovacko-neretvanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## HNK: education laws (MH-202)
+## HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208)
+
+One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (MH-206, MH-768); each issue's
+record is a subsection.
+
+### HNK: education laws (MH-202)
 
 Roadmap phase 5, Hercegovačko-neretvanski kanton, education. Recipe: `scripts/corpus/hnk_education.py`. Searched on 2026-12-20.
 
@@ -91,7 +96,7 @@ Not used: a lawyer's site that posts consolidated texts of the canton's laws (ad
 neither an official source; the first was read only for the list of gazette numbers it gives (it lists the primary law
 as '5/2000, 4/2004, 5/2004, 1/2014, 7/2016 i 7/2022'), which the Assembly's lists confirm.
 
-## HNK: health care laws (MH-204)
+### HNK: health care laws (MH-204)
 
 Roadmap phase 5, Hercegovačko-neretvanski kanton, health. **No act ingested: the canton has no law on health care or
 health institutions.** Health care there is governed by the FBiH laws, the cantonal Ministry's rulebooks and the
@@ -146,3 +151,119 @@ How it was searched:
 
 Not searchable: the gazette itself (no free archive) and the acts of 1996–1997. A law of those years still in force
 would be on the Ministry's list and among the legal bases of its rulebooks; it is in neither.
+
+### HNK: internal affairs laws (MH-206)
+
+Roadmap phase 5, Hercegovačko-neretvanski kanton, internal affairs. Recipe: `scripts/corpus/hnk_internal_affairs.py`; edit
+list `scripts/corpus/amendments/canton-hercegovacko-neretvanski-zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona.json`;
+transcriptions `scripts/corpus/transcribed/canton-hercegovacko-neretvanski-zakon-o-izmjenama-i-dopunama-zakona-o-unutarnjim-poslovima-5-22.txt`
+and `…-12-25.txt`. Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona / Zakon o unutarnjim poslovima Hercegovačko-neretvanske županije-kantona | 2/98 (item 19), 4/01 (item 131), 2/02 (HR decision, item 176), 3/02 (correction, item 198), 4/02 (HR decision, item 226), 1/03 (items 246, 247), 2/06 (item 26), 5/08 (item 88), 6/08 (correction), 5/22 (item 288, 24. 6. 2022), 12/25 (item 545, 6. 8. 2025) | **Ingested**: the Ministry's unofficial consolidated text to 6/08 (Bosnian, Word) with 5/22 and 12/25 applied (21 edits, Croatian edition, transcribed from scans); 345 norms |
+| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23 (the Assembly's 2023 list prints its item 206 under the heading 'SLUŽBENE NOVINE BROJ 5/24'), 12/25 | **Not ingested**: the base is the gazette pages of 9/07 (and 9/12) with an OCR text layer too poor to use as it stands ('cl)' for '(1)', 'sena', 'poli "js.ki_ komesar'), and the six amending laws are scans without a text layer; needs a proofread of about 28 gazette pages and the transcription of about nine; filed as MH-784 (ingest) and MH-785 (norms) |
+| Zakon o oružju i municiji u HNK (5/17, 5/20), Zakon o javnom redu i miru (9/09), Zakon o javnom okupljanju (4/00, 13/08), Zakon o zaštiti od požara i vatrogastvu (3/23), Zakon o zapaljivim tečnostima i gasovima (3/05), Zakon o eksplozivnim materijama za privrednu upotrebu (3/05, 5/09), Zakon o sprječavanju nereda na sportskim takmičenjima (3/05, 5/09) | on the Ministry's 'Zakoni' table | Not ingested: weapons, public order, assembly, fire, explosives and sports events, outside 'internal affairs and police officials' (as for the other cantons) |
+
+**Where the texts are.** The Ministry of Internal Affairs (`https://mup.hnzk.ba`, on the Government's Next.js CMS; the old
+domain `muphnk.ba` redirects there) has a page 'Legislativa' (`/bs/legislative`) with tables 'Zakoni', 'Uredbe', 'Pravilnici'
+and others. The tables are rendered client-side; their rows come from the CMS's JSON endpoint
+`https://mup.hnzk.ba/api/table/<slug>?domain=https%3A%2F%2Fmup.hnzk.ba&searchTerm=&page=1&pageSize=50`, the slug printed in the
+page's HTML (`org_cmnfsvlee00ec012soqo06q84_639113348808261824` for 'Zakoni', 12 rows on 2026-12-20; 'Uredbe'
+`…_639113349734582657`, 'Pravilnici' `…_639114015873720736`). Each row names the law with its gazette numbers in four languages
+and links its files on `https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`.
+
+**Files of the interior law** (SHA-256 checked in the recipe):
+
+- `…/20260409_11_24-asset-639113306992108698.docx`, 'Zakon-o-unutrasnjim-poslovima-nesluzbeni-precisceni-tekst-Bos.docx' (56 586
+  bytes, SHA-256 `1983066c88ab62afca1651102f84254d126477442a82ed361e812d5214f122c0`): the consolidated text, typed, headed
+  'Narodne novine HNK” br. 2/98, 4/01, 3/02, 1/03, 2/06, 5/08 i 6/08'; 90 article headings, some irregular ('Članak 19. a',
+  'Član 19. ee', 'Član. 33 .', 'Člana41.'); the indents of čl. 19f and the numbers of the old čl. 19i are Word list numbering; the
+  'Etički kodeks za profesionalne policajce' follows čl. 80.
+- `…/20260409_11_24-asset-639113306992107073.pdf`, 'Zakon-o-izmjenama-i-dopunama-Zakona-o-unutarnjim-poslovima-HNZ.pdf' (SHA-256
+  `868139a80d5e51a2f3b662665b6aa2e6456f0654ffd4947be61daf38393b012c`): Narodne novine HNŽ 5/22 of 24. 6. 2022, pp. 1–2, item 288,
+  two JPEG pages (1700 × 2200), no text layer.
+- `…/20260409_11_24-asset-639113306992103854.pdf`, 'Zakon-o-izmjenama-i-dopunama-zakona-o-unutrasnjim-poslovima-HNK-SN-12-25.pdf'
+  (SHA-256 `95ca0156700bbc85ba15fc3557b5ec3841307b9585e367988999f6e0b16ec176`): Narodne novine HNŽ 12/25 of 6. 8. 2025, pp. 1–2,
+  two JPEG pages (1654 × 2338), no text layer; item 545 between item 544 (Zakon o izmjeni Zakona o materijalnoj potpori
+  obiteljima s djecom) and item 546 (the police officials law's amending law).
+
+Both scans are the Croatian edition; the Bosnian edition of 5/22 and 12/25 was not found. They were transcribed from the JPEG
+pages, decoded with `scripts/corpus/jpeg_gray.py` and read column by column at full resolution.
+
+**Amendment check.** The Assembly's yearly lists of adopted acts 1998–2024 (`skupstina-hnz-k.ba`, page 'Popis usvojenih akata';
+MH-202 above) give the items in the table; the 2002 entries are the High Representative's decisions of 23. 5. 2002 ('Odluka …
+o Zakonu o izmjenama i dopunama Zakona o unutrašnjim poslovima HNK broj: 193/02') and 6. 12. 2002 ('kojom se donosi Zakon o
+izmjenama i dopunama Zakona o unutrašnjim poslovima HNK-a broj 86/02') and a correction. The Assembly's posts
+(`/wp-json/wp/v2/posts?search=…`, 2022–2026) report the adoption of 5/22 (session of 15. 6. 2022, post of 16. 6. 2022) and 12/25
+(31. 7. 2025), and its call of 5. 6. 2026 for members of the Neovisno povjerenstvo za odabir i reviziju cites the law as
+'(„Narodne novine HNŽ/K“, broj: 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22 i 12/25)'. The consolidation and
+5/22, 12/25 themselves omit 2/02 and 4/02 from the list; which provisions the HR's decisions wrote, and whether the Word file
+has them as published, was not verified (the OHR posts the decisions; not read).
+
+**Files of the police officials law** (not ingested; for the follow-up): `…/20260409_11_28-asset-639113308870528646.pdf`
+('Zakon-o-policijskim-sluzbenicima-HNZ.pdf', 25.8 MB, Croatian edition) and `…/20260409_11_51-asset-639113322951583755.pdf`
+('Zakon-o-policijskim-sluzbenicima-HNK.pdf', 26.3 MB, SHA-256 `eaa842a1…ba7ab2f1`, Bosnian edition): scans of Službene novine HNK
+9/07 of 14. 11. 2007 (item 247, pp. 1–28; Assembly, 30. 10. 2007) followed by 9/12 of 31. 10. 2012 (Zakon o izmjenama i
+dopunama, Broj: 02-01-XVIII-368/12, 10. 10. 2012), with an OCR text layer; the amending laws as scans without text: '…-HNZ-K-7-19.pdf',
+'…-HNZ-K-5-22.pdf', '…-HNZ_0.pdf', 'Zakon-o-izmjeni-Zakona-o-policijskim-sluzbenicima-HNZ-K.pdf' (5/23 or 12/22) and
+'…-HNK-SN-12-25.pdf' (12/25, item 546, three pages); and a separate copy of 9/12 ('…-HNZ-K-9-12.pdf').
+
+### HNK: spatial planning and construction (MH-208)
+
+Roadmap phase 5, Hercegovačko-neretvanski kanton, spatial planning and construction. Recipe: `scripts/corpus/hnk_spatial.py`.
+Searched on 2026-12-20. **The canton has two laws** where most cantons have one:
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o gradnji | Narodne novine HNŽ 4/13 of 7. 5. 2013 (item 157, pp. 1–21; Assembly, 13. 3. 2013, Broj: 02-01-XXII-078/13), Zakon o dopuni Zakona o gradnji 16/25 of 5. 11. 2025 (item 730; Assembly, 28. 10. 2025, Broj: 01-02-892/25) | **Ingested**, the Croatian edition, 16/25 applied by `amend.py` (2 edits); 554 norms |
+| Zakon o prostornom uređenju | Narodne novine HNŽ 4/04 of 8. 6. 2004 (item 386, pp. 19–38), Zakon o izmjeni 4/14 of 28. 4. 2014 (item 132, p. 24: 'u članku 45. stavak 3. briše se'), Zakon o dopuni 16/25 (p. 1, after item 730; the text layer gives it no item number: a new čl. 50 st. (3), roof solar panels, charging points, low-voltage and utility connections) | Not ingested: 4/04 is posted only as a scan (see below); filed as MH-786 (transcribe and ingest) and MH-787 (extract) |
+
+**Where the texts are.** The **Ministry of Construction and Spatial Planning** (Ministarstvo graditeljstva i prostornog uređenja
+HNŽ/K; `mgpu.hnzk.ba` redirects to `https://www.mgpu-hnk.gov.ba/hr/`, WordPress) has a page 'Propisi' (`/hr/propisi-hr/`,
+server-rendered HTML, 12 entries on 2026-12-20) that lists the laws and bylaws of its sector with links to the gazette pages
+under `/wp-content/uploads/2026/04/` (and `/2026/02/`, `/2026/03/`): 'ZAKON O PROSTORNOM UREĐENJU (Narodne novine HNŽ/K,
+broj: 4/04, 4/14 i 16/25)', 'ZAKON O GRADNJI (… 4/13 i 16/25)', 'ZAKON O ODOBRAVANJU GRADNJE IZVAN GRANICA NACIONALNIH
+SPOMENIKA ODNOSNO IZVAN PRIVREMENIH GRANICA I PROVOĐENJU MJERA ZAŠTITE (… 5/08)', the Zakon o komunalnoj djelatnosti (4/16),
+the Zakon o upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (1/06), the Uredba o građevinama, odnosno
+zahvatima u prostoru od značaja za Županiju/Kanton (4/05, a scan), the Odluka o … statusa građevina … izgrađenih bez
+pravomoćnog odobrenja za gradnju (9/15), two rulebooks (8/14, 8/15) and FBiH laws (the Zakon o stvarnim pravima 66/13,
+100/13; the Zakon o preuzimanju Zakona o stambenim odnosima 11/98, 38/98, 19/99). All files are the Croatian edition
+(Narodne novine HNŽ); no Bosnian copy (Službene novine HNK) was found. The Assembly's yearly lists of adopted acts
+(`skupstina-hnz-k.ba`, see MH-202 above) give the gazette numbers.
+
+**Zakon o gradnji.** Files (both checked by SHA-256 in the recipe):
+`https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf` (4/13, the issue's pages 1–21,
+280 511 bytes, SHA-256 `075da0ac208717e5712468b5f4e46e6cc15a5811cfb0666d1f5f392dee38d70d`; despite the file name, the pages
+print 'Broj 4 strana 1' … '21') and `…/2026/04/2025-broj-16-Narodne-novine-3.pdf` (16/25 page 1, holding both amending laws
+of 28. 10. 2025, 248 243 bytes, SHA-256 `f937ed03321e6d9273ac3d4d411a0999f988b8de125ab4b4fdd890c7f53972eb`). Word-made, two
+columns, a text layer with ToUnicode (Times New Roman; the running header's 'Hercegovačko-neretvanske županije' in CGTimes;
+16/25 draws its bullets in Calibri). The issue prints each article's title as a plain centred line (no parentheses, no
+other font) under 'Članak N.'; it misprints one heading ('Čanak 71.') and two paragraph numbers ('( 2)', '( 3)'), prints one
+item with no space ('a)mehanička', čl. 4), numbers the only paragraphs of čl. 89 and 90 '(2)' and '(3)', and divides no word
+at a line end (its one line-end hyphen joins 'građevno-instalaterske'). The recipe lists these; the act's `meta.json` notes
+give each. Čl. 30 numbers none of its paragraphs, and 16/25 adds a '(3)' after 'stavka (2)' and makes the former third
+paragraph '(4)'. Amendment check: the Ministry lists the law as '4/13 i 16/25'; the Assembly's lists 1998–2024 show no
+amending act (they lack issue 4/13 itself, going from 5/13 to 3/13 in the 2013 list); 16/25 cites the base law as '4/13'
+alone. Čl. 90 ends the application of the earlier law, which it cites as 'Zakona o gradnji (“Narodne novine HNŽ”, br.
+5/04)' (the Assembly's 2004 list: 'Zakon o građenju', item 417, p. 4 of 5/04).
+
+**Zakon o prostornom uređenju: why it was not ingested.** The Ministry's file of the base text,
+`…/2026/04/2004-broj-4-Narodne-novine-19-38.pdf` (4 858 596 bytes, SHA-256
+`0b4a482717ed7f5d61088471bddee3578742ba67bf7310f0353ffd5bc6dba8ad`), is a scan of the gazette pages 19–38 of 4/04 (masthead
+'utorak, 8. lipnja 2004. … Broj 4 - Strana 19'): 20 pages, each one JPEG 1240 × 1752 pixels (/FlateDecode over /DCTDecode,
+quality 60, about 150 dpi), **scanned upside down**, no text layer. The text (two columns, small type) is legible on the
+rendered pages but would have to be transcribed by hand (`corpus/README.md`: `scripts/corpus/transcribed/`), with no other
+copy to check the transcription against: searched the Ministry's site, the Assembly's site and media library
+(`/wp-json/wp/v2/media?search=prostorn`: only the 2021 Prostorni plan HNK and its parts), the Government's site, the
+Wayback Machine for `mgpu-hnk.gov.ba`, `vlada-hnz-k.ba`, `skupstina-hnz-k.ba` and `mgpu.hnzk.ba`, and a web search. The
+amending laws have a text layer: 4/14 (`…/2026/04/2014-broj-4-Narodne-novine-26.pdf`, SHA-256
+`75f30731548a1bec32414c0fa5a12d5a2f10ae9dfb03ac13fcad22365b342842`; čl. 1 'U Zakonu o prostornom uređenju („Narodne novine
+HNŽ“, broj: 4/04), u članku 45. stavak 3. briše se.') and 16/25 (the file above; čl. 1 adds to čl. 50 after 'stavka (2)'
+a new stavak (3), 'Odredbe ovog Zakona ne primjenjuju se na:' roof solar panels for own needs, dismountable AC/DC charging
+points for at most two vehicles, and cable and overhead connections to the low-voltage and PTT network and connections of an
+existing building to the utilities). The Assembly's lists show no other amending act 1998–2024. Filed as MH-786 and MH-787.
+
+Not ingested either (outside the issue's two laws, or bylaws): the Zakon o odobravanju gradnje izvan granica nacionalnih
+spomenika … (5/08, text layer, `…/2026/04/2008-broj-5-Narodne-novine-4.pdf`), the Government's Uredba 4/05 (a scan) and the
+Odluka 9/15 on the status of buildings built without a permit.

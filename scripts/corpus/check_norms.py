@@ -41,8 +41,9 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 # Arabic article numbers (laws, RS Constitution, Brčko Statute), numbers per chapter ("čl. 1.5", "čl. 9.12a":
 # Izborni zakon BiH, MH-243) or constitution ids: "čl. IV" (BiH), "čl. IV.B.7", "čl. IX.11f" (FBiH); list items
 # "1)" or lettered "d)" (MH-63); suffix letters follow the RS alphabet order of inserted articles ("čl. 271đ", MH-256),
-# digraphs and letters with diacritics included ("čl. 30ž", "čl. 30lj", "čl. 30nj": RS Zakon o koncesijama, MH-112).
-ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
+# digraphs and letters with diacritics included ("čl. 30ž", "čl. 30lj", "čl. 30nj": RS Zakon o koncesijama, MH-112),
+# and doubled letters ("čl. 19ee", "čl. 19gg": HNK Zakon o unutrašnjim poslovima, MH-206).
+ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P=dbl)|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2".
 ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+))(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")

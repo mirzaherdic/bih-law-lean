@@ -657,7 +657,9 @@ def is_division(line: str) -> bool:
 
 
 # The letter after an article number ("12a", "271đ"); RS laws also use the Latin digraphs ("30lj", "30nj", MH-306).
-SUFFIX = r"(?:lj|nj|dž|[a-zа-яđžšćč])?"
+# a doubled letter after the number ("Član 19. ee", "Član 19. gg": HNK Zakon o unutrašnjim poslovima, MH-206)
+DOUBLED = "|".join(c * 2 for c in "abcdefghijklmnoprstuvz")
+SUFFIX = r"(?:lj|nj|dž|" + DOUBLED + r"|[a-zа-яđžšćč])?"
 
 
 def count_articles(articles: list[dict]) -> int:

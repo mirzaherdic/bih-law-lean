@@ -31,6 +31,14 @@ class Repealed(unittest.TestCase):
         self.assertFalse(check_norms.REPEALED.match("Član 5 brisanjem iz registra prestaje članstvo."))
 
 
+class ArticleIds(unittest.TestCase):
+    def test_doubled_letter_suffix(self):   # MH-206: HNK Zakon o unutrašnjim poslovima čl. 19ee, 19gg
+        m = check_norms.ARTICLE.fullmatch("čl. 19gg st. 3")
+        self.assertEqual((m.group("art"), m.group("st")), ("19gg", "3"))
+        self.assertIsNone(check_norms.ARTICLE.fullmatch("čl. 19ab"))
+        self.assertEqual(check_norms.ARTICLE.fullmatch("čl. 30lj").group("art"), "30lj")
+
+
 class CheckNorms(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(dir=check_norms.CORPUS))

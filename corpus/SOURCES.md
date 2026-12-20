@@ -137,7 +137,7 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Source records of particular acts (index)
 
-Per-issue records: `corpus/sources/<legal order>.md` (MH-642): a section on several legal orders is split, shared blocks go to `corpus/sources/several.md`. "Below" in a table above means these; a new ingest issue adds a section there and a row here.
+Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in `several.md` ("below" above). Each ingest issue adds a section there and a row here.
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
@@ -220,6 +220,5 @@ Per-issue records: `corpus/sources/<legal order>.md` (MH-642): a section on seve
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
 | SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |
 | SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
-| HNK: education laws (MH-202) | `canton-hercegovacko-neretvanski` |
-| HNK: health care laws (MH-204) | `canton-hercegovacko-neretvanski` |
+| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education laws (MH-211) | `canton-zapadnohercegovacki` |
