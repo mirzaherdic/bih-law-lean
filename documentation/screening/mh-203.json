@@ -1,0 +1,198 @@
+{
+ "issue": "MH-203",
+ "kind": "sweep",
+ "title": "Hercegovačko-neretvanski kanton: find candidates in education: the canton's Zakon o visokom obrazovanju (4/12), the only education act of the canton in corpus, within itself and against the state Okvirni zakon o visokom obrazovanju (59/07, 59/09)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu",
+   "fingerprint": "aca87706992341cbb55dfc340f13b9d12725847f36564f08ebd4805342ebbe54",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o visokom obrazovanju u HNK čl. 1–141 (all), against the state Okvirni zakon o visokom obrazovanju čl. 1–66 (all)"
+    ],
+    "findings": [
+     "BIH-0773",
+     "BIH-0774",
+     "BIH-0775"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md",
+     "documentation/leads/mh-202-hnk-education.md"
+    ],
+    "note": "Every article of the act read in full, the subject and scope articles (čl. 1, 2, 9, 136) and the transitional and final articles (čl. 128–141) first (no definitions article; inline definitions read where they stand); compared within itself and with the state framework law that binds the canton (framework čl. 63). No other HNK education law is in corpus (school laws MH-778, MH-779; adult, preschool, recognition and inspection laws MH-780) and no FBiH framework law on higher education exists in corpus. Found: čl. 103 st. 3 other studies exempted from the cycle structure vs framework čl. 5 st. 1, 3 (BIH-0773, shape of BIH-0667); čl. 18 st. 1–2 Government vs čl. 129 st. 1 tač. b Ministry for the same Standards and norms (BIH-0774, shape of the certified BIH-0267); čl. 45 st. 2 founder dismisses any board member vs framework čl. 15 st. 1–2 (BIH-0775). Every MH-202 lead dispositioned in the leads file (section 2); pairs considered and not recorded, decided as the earlier canton stages decided the same pairs (statute consents, omitted minimum condition, pauses of election periods, retirement, State bodies' rulebooks, spent transitional periods, grading floors): section 3."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "provisions": [
+     "closed lists: kinds of institution (čl. 9), titles (čl. 62), periods of election (čl. 64), minimum conditions (čl. 68–71), grounds for ending an institution (čl. 23 st. 1), dismissal of a board member (čl. 45 st. 2) and of a rector (čl. 52 st. 1), end of a mandate (čl. 51), student status (čl. 85, 93), public documents (čl. 34 st. 2), enrolment categories (čl. 80 st. 3), triage finite leads čl. 86 st. 1 tač. a, čl. 89 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "Read by hand: each list gives one outcome per case or lists rights, powers and contents rather than categories two norms of the act map to different values; triage found no eligible group and no features schedule was written, so this is reading, not a tool search. The lists that copy the framework (titles, periods, minimum conditions) were compared with it under semantic (one legal order per schedule)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "provisions": [
+     "čl. 21 st. 2 / čl. 29 st. 2 (remedy period at least / at most six months)",
+     "čl. 112 st. 2–3 (pre-exam at least 50 %, pass at 55 %)",
+     "čl. 53 st. 3 (students at least 15 % of the senate)",
+     "čl. 44 st. 1–2 (seven to eleven members, at least a third rounded up)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "Grid-shaped, but no schedule here takes them: remedy periods are bounds on an outcome in months (bound outcomes in KM only), a percentage is no measure of run.py, and the board counts are a composition rule (joint_compliance). Not searched by the tool; read by hand (leads file sections 3, 4): exactly six months meets both remedy bounds and the two are different procedures; the grading floors are one rule each; triage's four groups (čl. 44/count, 53/percent, 77/period, 112/percent) are each 'one provision … nothing in the act to compare on a grid'."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "provisions": [
+     "the other provisions with counts, periods and amounts (čl. 14 st. 6–7, 17 st. 1, 3, 23 st. 2, 27 st. 3–4, 31 st. 3, 49 st. 3, 52 st. 1 tač. e, 64, 65 st. 2, 72 st. 2, 75, 76, 77, 78 st. 2, 90 st. 3, 92 st. 2, 102 st. 1, 103, 119 st. 2, 125–127 fine ceilings)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "One rule per measure, nothing in the act to compare on a grid; the cycle values of čl. 103 are compared with the framework (another legal order) under semantic; fine ceilings for different offences are not thresholds on one situation."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "conjunctions and cross-references of every article; in particular čl. 9 st. 2–3, 36 st. 1, 64 st. 1 tač. b, 72 st. 2, 78 st. 2, 103 st. 1 tač. b, 125 st. 1 tač. b, 126 st. 1 tač. a–b, 128 st. 3"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "Read for conditions that can never hold together. The loose cross-references (čl. 125 st. 1 tač. b, 126 st. 1 tač. a, 128 st. 3) leave each rule's own words live: the penal items state their offences, čl. 128 st. 3 reads as 'unless the officer meets the retirement conditions' (čl. 78 st. 1, čl. 51 st. 1 tač. b). čl. 103 st. 1 tač. b '180 odnosno 240' with '60 odnosno 120 … u zbiru … 300' is satisfiable (180+120, 240+60). None found."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "event deadlines čl. 14 st. 7, 17 st. 1, 23 st. 2, 49 st. 3, 90 st. 3; transitional periods čl. 128 st. 2, 4, 129, 130 st. 2, 131 st. 3, 134 st. 1–2, 137 st. 2–3, 138 st. 2"
+    ],
+    "findings": [
+     "BIH-0776"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "The act was never amended, so periods 'od dana stupanja na snagu ovog Zakona' count from its own entry into force (21 April 2012) and were meetable when written (no BIH-0556/0719 pattern); the founding chain's limits are maxima for a body acting in time. Found: čl. 49 st. 3, the notice of an annulment 'u roku od sedam (7) dana od dana donošenja odluke', read from the annulled decision, cannot be given where the decision is annulled after its seventh day (BIH-0776; the reading from the annulment makes it meetable, and the finding says so)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 2, 9 st. 2–3, 21 st. 5, 24, 26 st. 1, 34 st. 2, 43, 56, 67 st. 1, 105 st. 2, 107 st. 1, 114 st. 2–3, 121 st. 1, 135"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "definitions.py: 6 definitions (čl. 2, 26, 43, 67 st. 1, 121, 135), no circle, no same-scope pair. The inline definitions the tool does not list were read by hand: 'Univerzitet' and 'Visoka škola' (čl. 9 st. 2–3, as framework čl. 10, each with 'akreditovana', while a licensed institution may start before accreditation, čl. 24: the same as the framework, the terms name the accredited kinds; no meaning fails), 'Agencija' (čl. 21 st. 5, first use there), 'licenca' (čl. 19, 24: one alias), 'Akreditacija' (čl. 26 st. 1, a procedure resulting in the decision; one definition), 'Javne isprave' (čl. 34 st. 2), the units (čl. 56: 'Škola' a unit, distinct from 'Visoka škola' an institution), 'Studijski program' (čl. 105 st. 2) and the joint-diploma programme as its kind (čl. 107 st. 1), 'Nastavni plan'/'Nastavni program' (čl. 114 st. 2–3). No term is defined twice in one scope. None found."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 (express domain) against the act's provisions and the rules it applies: the statute and general acts it delegates to (čl. 40, 42, 45 st. 3, 48 st. 2, 61 st. 3, 110 and others), the ZUP (čl. 94), the Zakon o radu (čl. 79), the framework law"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "Searched and none claimed: the supervisory board (čl. 41 st. 3; its composition and powers delegated to the statute by čl. 42); dismissal of senate-appointed board members (the founder, čl. 45 st. 2: a conflict with the framework, BIH-0775, not a gap); students' objections to the dean (čl. 60 st. 2 tač. e) and judicial protection (čl. 91); the regulations of čl. 129 whose adoption is not in corpus (a failure to implement is not a gap)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 128–141; framework čl. 56–66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "One version in corpus (4/12, never amended; in force 21 April 2012, čl. 141), so all its provisions govern together; BIH-0774 and BIH-0776 are intra-act in that version (BIH-0774's twelve months ended in April 2013; the clash is over which body adopts the act, as in the certified BIH-0267). The Zakon o univerzitetu and the Zakon o Sveučilištu cease to apply in the canton on that day (čl. 139 st. 1; not in corpus); elections begun earlier end under the old rules (čl. 132). Against the framework (59/07, 59/09) posterior does not cross legal orders; the framework's transitional periods (čl. 58, 60, 61: six months, one year, four years from 2007) had run before the HNK act, so the HNK periods (statutes, integration, temporary accreditation, from 2012) never ran at the same time as a framework period (leads file section 3); BIH-0773 and BIH-0775 rest on permanent articles."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu"
+    ],
+    "provisions": [
+     "čl. 44 st. 1–2, 4 (governing board), čl. 53 st. 2–3 (senate), čl. 14 st. 6, 9 and čl. 17 st. 3 (commissions), čl. 65 st. 2 (expert committee)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-203-hnk-higher.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written for them, so no tool searched them. Read: the floors can be met together (a board of 7 with 3 founder members; a senate of rector, four prorectors, ten deans and three students, 3/18 ≥ 15 %; five-member commissions of 3 + 1 + 1; an expert committee of three with a majority from the field); they match framework čl. 15 st. 1 and 16 st. 4."
+   }
+  ]
+ }
+}
