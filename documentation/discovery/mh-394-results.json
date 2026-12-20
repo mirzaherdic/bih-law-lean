@@ -2,6 +2,358 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "bpk-zps-112",
+      "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: the increase of a police officer's annual leave by years of service (radni staž)",
+      "module": "BihLaw.Discovery.BpkZps112",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 112 st. 2 tač. a",
+          "status": "unsupported",
+          "why": "increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each"
+        },
+        {
+          "article": "čl. 112 st. 2 tač. m",
+          "status": "unsupported",
+          "why": "increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band"
+        },
+        {
+          "article": "čl. 112 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. e",
+                "čl. 112 st. 2 tač. f"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0742",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. f",
+                "čl. 112 st. 2 tač. g"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. g",
+                "čl. 112 st. 2 tač. h"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. h",
+                "čl. 112 st. 2 tač. i"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. i",
+                "čl. 112 st. 2 tač. j"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 112 st. 2 tač. j",
+                "čl. 112 st. 2 tač. k"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zup-34",
+      "title": "BPK Zakon o unutrašnjim poslovima čl. 34 st. 3–4: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+      "module": "BihLaw.Discovery.BpkZup34",
+      "rules": 4,
+      "features": [
+        {
+          "field": "commissioner",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 34 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 34 st. 3",
+          "exception": "čl. 34 st. 4",
+          "when": {
+            "commissioner": true
+          },
+          "reading": "st. 4 names the decisions on four matters concerning the police commissioner and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 3 governs the other decisions only"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 34 st. 2",
+          "status": "unsupported",
+          "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 34 st. 3",
+                "čl. 34 st. 4 (a contrario)"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  4
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "commissioner": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 34 st. 3",
+            "čl. 34 st. 4 (a contrario)"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "commissioner": true
+            },
+            "point": [
+              4
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "fbih-igre-odobrenje",
       "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
       "module": "BihLaw.Discovery.FbihIgreOdobrenje",

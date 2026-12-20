@@ -2,6 +2,325 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. e",
+        "čl. 112 st. 2 tač. f"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_e_c112_2_f"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0742",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. e and čl. 112 st. 2 tač. f both apply at ostvareni radni staž (godina) = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. e",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 3 do 5 godina 2 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. f",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 5 do 7 godina 4 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 5 godina both čl. 112 st. 2 tač. e and čl. 112 st. 2 tač. f apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. f",
+        "čl. 112 st. 2 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_f_c112_2_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. f and čl. 112 st. 2 tač. g both apply at ostvareni radni staž (godina) = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. f",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 5 do 7 godina 4 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. g",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 7 do 10 godina 5 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 7 godina both čl. 112 st. 2 tač. f and čl. 112 st. 2 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. g",
+        "čl. 112 st. 2 tač. h"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_g_c112_2_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. g and čl. 112 st. 2 tač. h both apply at ostvareni radni staž (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. g",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 7 do 10 godina 5 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. h",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 10 do 12 godina 6 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 10 godina both čl. 112 st. 2 tač. g and čl. 112 st. 2 tač. h apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. h",
+        "čl. 112 st. 2 tač. i"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_h_c112_2_i"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. h and čl. 112 st. 2 tač. i both apply at ostvareni radni staž (godina) = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. h",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 10 do 12 godina 6 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. i",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 12 do 15 godina 7 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 12 godina both čl. 112 st. 2 tač. h and čl. 112 st. 2 tač. i apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. i",
+        "čl. 112 st. 2 tač. j"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_i_c112_2_j"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. i and čl. 112 st. 2 tač. j both apply at ostvareni radni staž (godina) = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. i",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 12 do 15 godina 7 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. j",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 15 do 20 godina 9 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 15 godina both čl. 112 st. 2 tač. i and čl. 112 st. 2 tač. j apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zps-112",
+      "pair": [
+        "čl. 112 st. 2 tač. j",
+        "čl. 112 st. 2 tač. k"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZps112",
+        "theorem": "BihLaw.Discovery.BpkZps112.genuine_c112_2_j_c112_2_k"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: čl. 112 st. 2 tač. j and čl. 112 st. 2 tač. k both apply at ostvareni radni staž (godina) = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. j",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 15 do 20 godina 9 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21",
+            "article": "čl. 112 st. 2 tač. k",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-13-19.pdf",
+            "quote": "za ostvareni radni staž od 20 do 25 godina 11 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zps-112: at ostvareni radni staž (godina) = 20 godina both čl. 112 st. 2 tač. j and čl. 112 st. 2 tač. k apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (the ZDK 16/25, Posavski 17/25 and Tuzlanski 10/26 laws write the bands so, BIH-0710, BIH-0601, BIH-0685). tač. l 'preko 25 godina' is above 25 (gt, MH-508); tač. k ends at 25 inclusive, so 25 years falls in tač. k only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava'. Not modelled: čl. 112 st. 2 tač. a (increases for education (tač. a–d), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: tač. a–d sort VSS, VŠS and VKV, SSS and KV, and 'ostale spreme' (the rest), one increase each); čl. 112 st. 2 tač. m (increases for war and labour invalids, the highest war decorations and mothers of a child up to seven (tač. m–o), yes/no features that add to the band); čl. 112 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 4 + 12 + 3 + 3 + 3 = 45 exceeds 36; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and zdk-zps-101, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-igre-odobrenje",
       "pair": [
         "čl. 8 st. 2",
