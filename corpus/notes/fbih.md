@@ -360,9 +360,19 @@ Acts: `fbih/zakon-o-sumama`, `fbih/uredba-o-sumama`
   renumbered čl. 6 st. 3-7 and left st. 7 citing 'stava 4.' (lead for MH-706).
 - End of application: the law six months after the Constitutional Court's judgment U-26/08 (36/09 of 27. 5. 2009), the Uredba six months
   after U-28/10 (34/11 of 6. 6. 2011); both days are reckoned, not printed, so no `validity` block was written.
-- Norms (MH-699, `norms_partial`): the charges and their distribution only. Shares are `percent_federation`, `percent_canton`, the base rates
-  `rate_percent`, and the Uredba's čl. 47 st. 1 tač. a-c `percent_of_revenue` (points of the base, not shares of the charge: 1,0 + 1,0 +
-  5,0 = the 7% of čl. 33); `conditions` say where 29/03 or 26/10 wrote the words.
+- Norms (MH-699 the charges and their distribution; MH-706 the rest, `norms_partial` removed): shares are `percent_federation`,
+  `percent_canton`, the base rates `rate_percent`, and the Uredba's čl. 47 st. 1 tač. a-c `percent_of_revenue` (points of the base, not
+  shares of the charge: 1,0 + 1,0 + 5,0 = the 7% of čl. 33); `conditions` say where 29/03, 26/10, 38/10 or 60/11 wrote the words.
+  Penalties are `prohibition` norms with `fine_min_km`/`fine_max_km`; the items of the penalty articles printed '1.', '2.' (Uredba
+  čl. 53-56) are further norms on the article. The law's čl. 69 is split by the source's line breaks: the tail
+  of item 11 and item 12 are its second paragraph, items 13-19 its third, the responsible person's fine its fourth; the norms cite
+  them as printed. The law's čl. 71 st. 1 prints item 26 as '26.' (a further norm on the paragraph).
+- MH-706 screened both whole acts (`documentation/screening/mh-706.json`): BIH-0621 ('privatne šume', law čl. 44 st. 1 and 3),
+  BIH-0622 (law čl. 67 st. 4), BIH-0623 (law čl. 19 st. 8 and 60 st. 1 tač. c, the funds 29/03 replaced), BIH-0624 to BIH-0626 (Uredba
+  čl. 6 st. 7, 53 tač. 6, 56 tač. 3: references 26/10's renumbering of čl. 6 left behind), BIH-0627 (Uredba čl. 4 st. 2 as replaced by
+  60/11 and čl. 55 tač. 1, which still names the cantonal administration). The 83/09 text of čl. 4 st. 2 and čl. 6 was read in the
+  Ministry's PDF of the gazette pages (the amend.py edits of 60/11 do not record the replaced text). Finite-case schedule:
+  `scripts/discovery/schedules/fbih-uredba-sume-4.json`.
 - Screened against the payment rulebook's tač. 5.8 (`documentation/screening/mh-699.json`): BIH-0619 (tač. 5.8.6 pays 1% + 1% + 5% of
   the amount of the state forest charge), BIH-0620 (tač. 5.8.3 pays the 80% of the generally beneficial functions charge to the canton of
   the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (ingested in MH-705, next section) pays the
@@ -398,3 +408,22 @@ Acts: `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-
   'sukladno točki 13. ove Uredbe' (the Uredba has no points; point 13 of the Naputak is the base, 14 the payment; the linter counts it
   unresolved, 'Uredbe' not being the act's own kind); point 9 cites 'članku 30. stavak 4.' without an act. The Naputak was issued under
   the Uredba and no act ending it was found; whether it ended with the Uredba (six months after 34/11) is not settled here.
+
+## Veterinary charge rulebooks (MH-707)
+
+Acts: `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine`
+(51/11 with 55/12, 5/16 and 62/21 applied), `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` (55/12)
+
+- Paragraphs are unnumbered and cited by position, as both acts count them; tables of amounts are rows of their paragraph ('1. - goveda …
+  4,00 KM', '1 Medvjed 50,00 KM'), and only lettered top-level lists (51/11 čl. 19, 55/12 čl. 4, 5, 6) have a `tač.` form. 51/11 čl. 23 was
+  deleted by 55/12 without renumbering (empty entry, `repealed`). The annexed forms are not ingested; the amendments to them (55/12 čl. 7-8,
+  62/21 čl. 3-4) are not applied (`meta.json` notes).
+- Norms (MH-707, full): each rate of a tariff is one norm (`amount_km`, the row quoted), payer the owner or user of the registered
+  establishment (51/11) or the owner of the animals (55/12, čl. 13) where the article names none; shares `percent_canton`,
+  `percent_federation`; `deadline_day_of_month` for 'najkasnije do 10. u mjesecu za protekli mjesec'.
+- Who examines: 51/11 čl. 26, the cantonal veterinary inspectors and the veterinarians of veterinary organisations; 55/12 čl. 5 and 10, the
+  cantonal inspectors for imported animals in slaughterhouses and quarantine, the veterinary organisations in all other cases. No federal
+  inspector examines under either; the charges are public revenue (20% Federation, 80% canton) only for the cantonal inspectors'
+  examinations (51/11 čl. 20, 55/12 čl. 8 st. 2-3), otherwise the veterinary organisation's own (51/11 čl. 22 as 55/12 worded it, 55/12
+  čl. 8 st. 1). This settles the raw gaps of `fbih-uplata-512` (`documentation/screening/mh-707.json`). Leads for MH-714: 51/11 čl. 22
+  reaches čl. 5-18, not čl. 19 (imported consignments); weight bands with a hole (čl. 10 eggs 3.000-5.000 kg) or a shared end point.
