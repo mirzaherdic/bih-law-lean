@@ -151,3 +151,57 @@ the titles of čl. 104 and 134 on the line of their text; 'Članak16.'; čl. 130
 lj), nj), š) of čl. 107 st. (1) joined to the line before by the layout step; the old tables of čl. 101, 102 and 112 (replaced by
 7/24) printed as runs of text. Five edits of 7/24 quote words the Ministry's text prints otherwise (čl. 64 st. (4), 70 st. (2), 72
 st. (1), 101 st. (1), 112 st. (6)): either the Ministry's text or 7/24's quotation differs from 12/06; applied as the change named.
+## SBK: spatial planning and construction (MH-199)
+
+Roadmap phase 5, Srednjobosanski kanton, spatial planning and construction. Recipe: `scripts/corpus/sbk_spatial.py`
+(reads the issues as `usk_education.py` does); edit lists
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-prostornom-uredjenju.json` (2 edits) and
+`…-zakon-o-gradjenju.json` (12 edits). Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o prostornom uređenju | Službene novine Srednjobosanskog kantona 11/14 (item 408; Assembly, XXXVI session, 16. 7. 2014, Broj: 01-02-328/14; Ukaz of 17. 7. 2014, item 407), Zakon o izmjeni i dopuni 1/25 (item 8; Assembly, XVII session, 18. 12. 2024, Broj: 01-02-1505/24: čl. 60 st. (4) added, čl. 116 replaced) | **Ingested**, the amending law applied; 120 articles; 645 norms. Čl. 118 repeals the Zakon o prostornom uređenju 11/05 |
+| Zakon o građenju (Croatian edition: Zakon o gradnji) | 10/14 (Assembly, XXXVI session, 16. 7. 2014, Broj: 01-02-330/14), Zakon o dopunama 1/25 (item 6; Broj: 01-02-1503/24: solar panels on the roof of an existing building, čl. 31, 50, 51, 54, 81) | **Ingested**, the amending law applied; 84 articles; 584 norms. Čl. 83 repeals the Zakon o građenju 11/05 |
+
+The canton has two laws, one on spatial planning and one on construction, both adopted at the same session; there is no
+single law on spatial planning and construction as in the other cantons.
+
+Files: the whole issues on the Government's site, linked from 'Dokumenti' (`https://www.sbk-ksb.gov.ba/index.php/dokumenti`):
+10/14 `/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf` (1 241 049 bytes, SHA-256
+`111311ccbe4d51be67c3948f03ac953d7d1f7c99b624f83ba1a54a13d45fa176`), 11/14 `…/bosanski_jezik_sluzbene_novine_11_2014.pdf`
+(2 467 923 bytes, `b6198d2299945a5b65d66311d1b69afb00c96821e321ee15383393a4b7e75b44`), 1/25 `/media/documents/novine%202025-1.pdf`
+(6 850 950 bytes, `26c2fc860781d50acf8167c91b2883587d6d879f4fcfde9a0a17ea4e704318c1`; the amending laws are on pages 192–194,
+the Bosnian edition); the SHA-256 values are checked by the recipe.
+
+How the current versions were found:
+
+- The yearly chronological registers posted on the site (2016, 2020, 2021, 2022, 2023, 2024 and 2025) searched for
+  'prostorn', 'građenj', 'gradnj', 'građevin': the only laws are the two amending laws in 1/25 (2025 register, issue 1,
+  pages 432 and 433); the Government's Uredba o građevinama i zahvatima u prostoru značajnim za Srednjobosanski kanton
+  (11/21, 12/25) is a bylaw under the spatial planning law.
+- The text of all 225 issue files linked from the page (2013: 1, 2, 4, 5; 2014–2023; the files posted for 2024–2026, the
+  latest 13/26), read with `pdf_text.py`, searched for the titles of amending laws in Bosnian and Croatian ('Zakon o
+  izmjen…/dopun… Zakona o prostornom uređenju / o građenju / o gradnji') and for every citation of the two laws: 1/25 is
+  the only amending act; acts cite the spatial planning law as '11/14' (2015–2024) and '11/14 i 1/25' (2025: the Uredba
+  in 12/25 and others), the construction law as '10/14' ('Zakon o gradnji … 10/14' in the Croatian edition). No
+  authentic interpretation, correction or judgment. The 2017 files 2/17 parts II and III have no text layer and were
+  not read. Decisions of the Constitutional Court of the FBiH published only in Službene novine FBiH were not searched.
+
+Quirks:
+
+- **The file of 10/14 is no gazette page.** It is a Word-made PDF (made 6. 4. 2018, title 'ZAKON O ORUŽJU I MUNICIJI')
+  with no masthead, no Ukaz and no item numbers; it holds three laws adopted on 16. 7. 2014: the Zakon o nabavci,
+  držanju i nošenju oružja i municije (01-02-326/14), a text of the Zakon o prostornom uređenju (01-02-328/14) and the
+  Zakon o građenju (01-02-330/14). Its text of the spatial planning law differs from 11/14 in many sentences (a language
+  edit); 11/14 prints the law with its Ukaz and item number, and 1/25 cites '11/14', so 11/14 is read. The construction
+  law is printed only in the 10/14 file, which is read; its issue date is not given (`published` left out).
+- **11/14** is a Word-made PDF (same day) with the issue's masthead ('Broj 11', 'septembra 2014.', no day:
+  `published` left out). It prints 'Član10.' with no space (read as 'Član 10.'), two question marks before '(3)' at the
+  top of page 12 (čl. 38; left out, so st. (3) is its own paragraph), and the title of čl. 108 over two lines (split off).
+  Items 'lj)' and 'nj)' of čl. 2 start their own lines on the page (x = 93.6, like the other items), which the layout step
+  joined to the line before: read as lines.
+- The files divide no word at a line end; the line-end hyphens join compounds ('prostorno-funkcionalnu',
+  'prostorno-planskim', 'zoning-plana', 'tehničko-tehnološku'), kept.
+- The construction law prints a blank citation '(član __stav __ ovoga zakona)' (čl. 78 st. (1) tač. e)) and the item
+  '(c)' (čl. 73 st. (1)); kept as printed. Other slips and cross-references read in the extraction:
+  `corpus/notes/canton-srednjobosanski.md`.

@@ -1,0 +1,113 @@
+[
+ {
+  "op": "replace",
+  "by": "1/25 čl. 1",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "expect": "(1) Izuzetno od odredbi člana 30.",
+  "old": "člana 2. ovoga zakona.",
+  "new": "člana 2. ovoga zakona;\nn) za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova.",
+  "words": "n) za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova.",
+  "note": "1/25 čl. 1: the full stop after item m) is replaced by a semicolon and item n) is added."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/25 čl. 1",
+  "article": "čl. 31",
+  "after": 2,
+  "text": "(3) Za građevine iz tačke n) stava (1) ovog člana investitor je obavezan, uz zahtjev za urbanističku saglasnost, dostaviti glavni projekat i odobrenje za upotrebu postojećeg objekta na koji se postavljaju paneli."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/25 čl. 1",
+  "article": "čl. 31",
+  "after": 3,
+  "text": "(4) Urbanistička saglasnost za građevine iz tačke n) stava (1) ovog člana ima važenje odobrenja za građenje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/25 čl. 2",
+  "article": "čl. 50",
+  "after": 1,
+  "text": "(2) Izuzetno od stava (1) ovog člana, za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, odobrenje za upotrebu se izdaje nakon izdate urbanističke saglasnosti.",
+  "renumber": "Dosadašnji stav (2) postaje stav (3)."
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 2",
+  "article": "čl. 50",
+  "paragraph": 3,
+  "expect": "(2) Upotrebna dozvola",
+  "old": "(2) Upotrebna",
+  "new": "(3) Upotrebna",
+  "added": "(3)"
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 3",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "expect": "(1) Zahtjev za izdavanje upotrebne dozvole",
+  "old": "odobrenje za građenje građevine.",
+  "new": "odobrenje za građenje građevine, a za građevine – postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, uz zahtjev se podnosi urbanistička saglasnost.",
+  "words": "a za građevine – postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, uz zahtjev se podnosi urbanistička saglasnost.",
+  "note": "1/25 čl. 3: the full stop after 'građevine' is replaced by a comma and the words are added."
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 3",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "expect": "(2) Zahtjev iz stava (1)",
+  "old": "s klauzulom pravosnažnosti;",
+  "new": "s klauzulom pravosnažnosti odnosno urbanistička saglasnost za građevine – postavljanje solarnih panela na krovu postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova;",
+  "words": "odnosno urbanistička saglasnost za građevine – postavljanje solarnih panela na krovu postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova;",
+  "note": "1/25 čl. 3: in item a), the semicolon after 'pravosnažnosti' is deleted and the words, ending in a semicolon, are added."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/25 čl. 4",
+  "article": "čl. 54",
+  "after": 2,
+  "text": "(3) Zahtjev za izdavanje upotrebne dozvole za građevine – postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, odbiće se:\na) ako za građevinu nije izdata urbanistička saglasnost;\nb) ako su tokom građenja obavljene izmjene i dopune na građevini za koje nije pribavljena izmjena ili dopuna urbanističke saglasnosti;\nc) ako se u ostavljenom roku nisu otklonili nedostaci koji bitno utiču na pouzdanost i sigurnost građevine;\nd) ako je donesen zaključak kojim se dopušta obnova postupka izdavanja urbanističke saglasnosti ili da je u postupku poništenje urbanističke saglasnosti;\ne) ako je u toku postupak građevinske inspekcije koji se odnosi na obustavu građenja ili uklanjanja građevine.",
+  "renumber": "Dosadašnji stavovi (3), (4) i (5) postaju stavovi (4), (5) i (6)."
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 4",
+  "article": "čl. 54",
+  "paragraph": 4,
+  "expect": "(3) Ako su tehničkim pregledom",
+  "old": "(3) Ako su",
+  "new": "(4) Ako su",
+  "added": "(4)"
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 4",
+  "article": "čl. 54",
+  "paragraph": 5,
+  "expect": "(4) Upotrebna dozvola",
+  "old": "(4) Upotrebna",
+  "new": "(5) Upotrebna",
+  "added": "(5)"
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 4",
+  "article": "čl. 54",
+  "paragraph": 6,
+  "expect": "(5) Izuzetno, upotrebna",
+  "old": "(5) Izuzetno",
+  "new": "(6) Izuzetno",
+  "added": "(6)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/25 čl. 5",
+  "article": "čl. 81",
+  "after": 1,
+  "text": "(2) Ako je postupak izdavanja urbanističke saglasnosti za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, završen prije stupanja na snagu ovog Zakona, može se izdati odobrenje za upotrebu prema odredbama ovog Zakona ako se izmijeni urbanistička saglasnost.",
+  "note": "1/25 čl. 5 adds 'stav (2)' after 'stav (1)' of čl. 81, which printed its one paragraph without a number; the first paragraph stays unnumbered."
+ }
+]
