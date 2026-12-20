@@ -11524,6 +11524,279 @@
       "known": []
     },
     {
+      "id": "zdk-zpug-114",
+      "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2 and čl. 114 st. 8 tač. b and c: whether a fence or retaining wall toward neighbours needs an urban planning consent, by whether it is one of the auxiliary works of st. 1 tač. c (height above 1,0 m up to 3,0 m, on a family house's permitted parcel), whether its height is up to 1,6 m, whether it is the yard of a permitted family residential building and whether the parcel is privately owned",
+      "module": "BihLaw.Discovery.ZdkZpug114",
+      "rules": 3,
+      "features": [
+        {
+          "field": "pomocna",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 1 tač. c"
+        },
+        {
+          "field": "do16",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 8 tač. c"
+        },
+        {
+          "field": "okucnica",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 8 tač. b"
+        },
+        {
+          "field": "privatno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 8 tač. c"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 114 st. 1 tač. c",
+          "status": "unsupported",
+          "why": "other auxiliary buildings than fences and retaining walls (another subject); their bounds are m2 and m, not units the grid takes"
+        },
+        {
+          "article": "čl. 114 st. 8 tač. b",
+          "status": "unsupported",
+          "why": "other yard works than fences and retaining walls (another subject); no rule of st. 1 names them"
+        },
+        {
+          "article": "čl. 144 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to build on a building permit, with čl. 114 as its exception (čl. 113 st. 2); its outcome is a building permit, not a value of this schedule"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 114 st. 2",
+                "čl. 114 st. 8 tač. c"
+              ],
+              "witness": {
+                "assignment": 13,
+                "features": {
+                  "pomocna": true,
+                  "do16": true,
+                  "okucnica": false,
+                  "privatno": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "pomocna": true,
+                  "do16": false,
+                  "okucnica": false,
+                  "privatno": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "pomocna": false,
+                  "do16": true,
+                  "okucnica": false,
+                  "privatno": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0720",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 114 st. 2",
+                "čl. 114 st. 8 tač. b"
+              ],
+              "witness": {
+                "assignment": 14,
+                "features": {
+                  "pomocna": true,
+                  "do16": true,
+                  "okucnica": true,
+                  "privatno": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "pomocna": true,
+                  "do16": false,
+                  "okucnica": false,
+                  "privatno": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 6,
+                "features": {
+                  "pomocna": false,
+                  "do16": true,
+                  "okucnica": true,
+                  "privatno": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0720",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zdk-zpug-127",
+      "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. d with st. 2 and čl. 127 st. 1: on which act a montage object or kiosk is placed, by whether it is a temporary montage object, whether its gross area is up to 20 m2, and the days it is to be used from its placing",
+      "module": "BihLaw.Discovery.ZdkZpug127",
+      "rules": 2,
+      "features": [
+        {
+          "field": "privremeni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 127 st. 1"
+        },
+        {
+          "field": "do20",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 114 st. 1 tač. d"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 127 st. 1",
+          "status": "unsupported",
+          "why": "buildings for fairs and public events are another subject than montage objects and kiosks (not in the situation type)"
+        },
+        {
+          "article": "čl. 114 st. 1 tač. g",
+          "status": "unsupported",
+          "why": "advertising panels are not montage objects (another subject); čl. 2 st. 35 names 'slobodnostojeće reklame' among temporary buildings, but čl. 127 st. 1 speaks of temporary montage objects; read by hand"
+        },
+        {
+          "article": "čl. 114 st. 1 tač. m",
+          "status": "unsupported",
+          "why": "charging stations are another subject; čl. 2 st. 35 names them among temporary buildings and tač. m calls them of montage-demontage type, so the same pair arises and was read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 114 st. 2",
+                "čl. 127 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "privremeni": true,
+                  "do20": true
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "privremeni": false,
+                  "do20": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "privremeni": true,
+                  "do20": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zjn-108",
       "title": "ZJN čl. 108 st. 1 and 5: appeal fee by the estimated value of the procurement, or when that value is unknown or not published",
       "module": "BihLaw.Discovery.Zjn108",

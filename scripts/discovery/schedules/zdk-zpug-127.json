@@ -1,0 +1,126 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+  "version": "the corpus text of 17/23 with the Zakon o dopuni 12/26 applied (not an official consolidated text; 12/26 changed only čl. 9, so čl. 114 and čl. 127 are 17/23 text)",
+  "id": "zdk-zpug-127",
+  "module": "ZdkZpug127",
+  "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. d with st. 2 and čl. 127 st. 1: on which act a montage object or kiosk is placed, by whether it is a temporary montage object, whether its gross area is up to 20 m2, and the days it is to be used from its placing",
+  "situation": {
+    "name": "MontageObject",
+    "doc": "A montage object or kiosk (montažni objekat, kiosk) to be placed on a parcel, by whether it is a temporary montage object (čl. 127 st. 1; čl. 2 st. 35 names 'montažni objekti tipa ”kiosk” u kojima se privremeno obavlja poslovna djelatnost' among temporary buildings), whether its gross area is up to 20 m2 (čl. 114 st. 1 tač. d), and the whole days it is to be used from its placing."
+  },
+  "measures": [
+    {
+      "field": "dani",
+      "name": "dani korištenja od postavljanja",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 127 st. 1",
+        "quote": "privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "privremeni",
+      "kind": "bool",
+      "name": "privremeni montažni objekat",
+      "evidence": {
+        "article": "čl. 127 st. 1",
+        "quote": "privremeni montažni objekti"
+      }
+    },
+    {
+      "field": "do20",
+      "kind": "bool",
+      "name": "montažni objekat ili kiosk bruto površine do 20 m2",
+      "evidence": {
+        "article": "čl. 114 st. 1 tač. d",
+        "quote": "montažne objekte i kioske bruto površine do 20 m2"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PlacingAct",
+    "doc": "the act on which the object is placed: the urban planning consent valid as a building permit (čl. 114 st. 2), or a building permit for temporary buildings (čl. 127 st. 1)",
+    "values": [
+      {
+        "ctor": "saglasnost",
+        "label": "urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje"
+      },
+      {
+        "ctor": "odobrenjePrivremene",
+        "label": "samo na osnovu odobrenja za građenje za privremene građevine"
+      }
+    ]
+  },
+  "no_domain_why": "neither čl. 114 nor čl. 127 names a domain of montage objects it undertakes to decide in full; the general rule is čl. 113 st. 2 (outside), so a gap search would only list the objects it governs",
+  "rules": [
+    {
+      "cite": "čl. 114 st. 2",
+      "norm": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-114-2",
+      "given": [
+        [
+          "do20",
+          true,
+          "Za radove iz stava (1) ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "saglasnost",
+      "evidence": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+    },
+    {
+      "cite": "čl. 127 st. 1",
+      "norm": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-127-1",
+      "given": [
+        [
+          "privremeni",
+          true,
+          "privremeni montažni objekti"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "dani",
+          90
+        ]
+      ],
+      "out": "odobrenjePrivremene",
+      "evidence": "Građevine za potrebe sajmova i javnih manifestacija, te privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na osnovu odobrenja za građenje za privremene građevine."
+    }
+  ],
+  "readings": [
+    "Every situation is a montage object or kiosk, so that is the situation type. Whether it is temporary is a feature: čl. 2 st. 35 defines the temporary building as one of montage-demontage construction placed temporarily, and counts kiosks in which a business is temporarily carried on among them, so a montage object or kiosk may be temporary or not.",
+    "The area is a yes/no feature with the words of čl. 114 st. 1 tač. d ('bruto površine do 20 m2', read as covering both montage objects and kiosks, after both nouns): m2 is not a unit the grid takes. St. 2 attaches its outcome to 'radove iz stava (1)', every item of st. 1, tač. d among them.",
+    "The days are whole calendar days of intended use counted from the placing ('koje će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 127 st. 1 names; čl. 114 names no duration.",
+    "The outcomes are taken as the words name them: an urban planning consent valid as a building permit (čl. 114 st. 2) and a building permit for temporary buildings (čl. 127 st. 1, 'samo', a prohibition of placing the object on anything else). Whether the first can serve as the second (čl. 114 st. 2 'važi kao odobrenje za građenje'; čl. 80 gives the consent for temporary buildings a limited term and the removal duty that čl. 127 st. 2 asks of the permit) is a reading the grid does not make; each raw collision is reread against it."
+  ],
+  "outside": [
+    {
+      "article": "čl. 127 st. 1",
+      "quote": "Građevine za potrebe sajmova i javnih manifestacija",
+      "status": "unsupported",
+      "why": "buildings for fairs and public events are another subject than montage objects and kiosks (not in the situation type)"
+    },
+    {
+      "article": "čl. 114 st. 1 tač. g",
+      "quote": "reklamne panoe površine do 12 m2",
+      "status": "unsupported",
+      "why": "advertising panels are not montage objects (another subject); čl. 2 st. 35 names 'slobodnostojeće reklame' among temporary buildings, but čl. 127 st. 1 speaks of temporary montage objects; read by hand"
+    },
+    {
+      "article": "čl. 114 st. 1 tač. m",
+      "quote": "AC ili AC/DC punionice montažno-demontažnog tipa za maksimalno dva električna putnička vozila",
+      "status": "unsupported",
+      "why": "charging stations are another subject; čl. 2 st. 35 names them among temporary buildings and tač. m calls them of montage-demontage type, so the same pair arises and was read by hand"
+    }
+  ],
+  "known": []
+}

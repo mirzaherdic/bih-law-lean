@@ -6576,6 +6576,185 @@
       }
     },
     {
+      "schedule": "zdk-zpug-114",
+      "pair": [
+        "čl. 114 st. 2",
+        "čl. 114 st. 8 tač. c"
+      ],
+      "witness": {
+        "assignment": 13,
+        "features": {
+          "pomocna": true,
+          "do16": true,
+          "okucnica": false,
+          "privatno": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZpug114",
+        "theorem": "BihLaw.Discovery.ZdkZpug114.genuine_c114_2_c114_8_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0720",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2 and čl. 114 st. 8 tač. b and c: čl. 114 st. 2 and čl. 114 st. 8 tač. c both apply at  (pomocna = true, do16 = true, okucnica = false, privatno = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 114 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 114 st. 8 tač. c",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "ograda prema susjedima visine do 1,6 m od nivoa tla na parcelama koje se nalaze u privatnom vlasništvu"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zpug-114: at  (pomocna = true, do16 = true, okucnica = false, privatno = true) both čl. 114 st. 2 and čl. 114 st. 8 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a fence or retaining wall toward the neighbours at a family house, so that is the situation type. The height is not a measure: metres are not a unit the grid takes, and units are never converted. The two height bands enter as yes/no features with each paragraph's own words: 'visine iznad 1,0 m do 3,0 m od nivoa tla' (st. 1 tač. c, together with its other conditions: a parcel with a building permit or an urban planning consent valid as one, the regular use of the family house) and 'visine do 1,6 m od nivoa tla' (st. 8 tač. b and c). Both hold of one fence exactly when its height is above 1,0 m and up to 1,6 m; the grid treats the features as independent, and every assignment it reports with both true is such a fence. St. 2 attaches its outcome to 'radove iz stava (1)', every item of st. 1, so to the fences and retaining walls of st. 1 tač. c: for them an urban planning consent is issued which is valid as the building permit. Read with čl. 113 st. 2 ('Investitor i izvođač može pristupiti građenju građevine na osnovu odobrenja za građenje, osim u slučajevima iz člana 114. ovog zakona, kada se građenje građevine može vršiti na osnovu izdate urbanističke saglasnosti koja važi kao odobrenje za građenje'), čl. 144 st. 1 ('Građenje građevine bez odobrenja za građenje nije dozvoljeno') and the offence of čl. 172 st. 1 tač. d ('pristupi građenju bez … urbanističke saglasnosti, (član 114. stav (2))'), such a fence may be built only on that consent. St. 8 says that neither a building permit nor an urban planning consent nor a location information is needed for the works it lists ('Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate:'): tač. b names fences toward the neighbours and retaining walls up to 1,6 m in the yard of a family residential building with a building permit, tač. c fences toward the neighbours up to 1,6 m on privately owned parcels. The outcomes exclude each other for one fence (Outcomes.exact): built only on a consent, or built without any act. Neither paragraph names the other as its exception; st. 8 begins with no 'izuzetno', and the bands overlap without either containing the other. Not modelled: čl. 114 st. 1 tač. c (other auxiliary buildings than fences and retaining walls (another subject); their bounds are m2 and m, not units the grid takes); čl. 114 st. 8 tač. b (other yard works than fences and retaining walls (another subject); no rule of st. 1 names them); čl. 144 st. 1 (the general duty to build on a building permit, with čl. 114 as its exception (čl. 113 st. 2); its outcome is a building permit, not a value of this schedule).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zpug-114",
+      "pair": [
+        "čl. 114 st. 2",
+        "čl. 114 st. 8 tač. b"
+      ],
+      "witness": {
+        "assignment": 14,
+        "features": {
+          "pomocna": true,
+          "do16": true,
+          "okucnica": true,
+          "privatno": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZpug114",
+        "theorem": "BihLaw.Discovery.ZdkZpug114.genuine_c114_2_c114_8_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0720",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2 and čl. 114 st. 8 tač. b and c: čl. 114 st. 2 and čl. 114 st. 8 tač. b both apply at  (pomocna = true, do16 = true, okucnica = true, privatno = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 114 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 114 st. 8 tač. b",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje, što podrazumijeva građenje: ograda prema susjedima i potpornih zidova visine do 1,6 m od nivoa tla"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zpug-114: at  (pomocna = true, do16 = true, okucnica = true, privatno = false) both čl. 114 st. 2 and čl. 114 st. 8 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a fence or retaining wall toward the neighbours at a family house, so that is the situation type. The height is not a measure: metres are not a unit the grid takes, and units are never converted. The two height bands enter as yes/no features with each paragraph's own words: 'visine iznad 1,0 m do 3,0 m od nivoa tla' (st. 1 tač. c, together with its other conditions: a parcel with a building permit or an urban planning consent valid as one, the regular use of the family house) and 'visine do 1,6 m od nivoa tla' (st. 8 tač. b and c). Both hold of one fence exactly when its height is above 1,0 m and up to 1,6 m; the grid treats the features as independent, and every assignment it reports with both true is such a fence. St. 2 attaches its outcome to 'radove iz stava (1)', every item of st. 1, so to the fences and retaining walls of st. 1 tač. c: for them an urban planning consent is issued which is valid as the building permit. Read with čl. 113 st. 2 ('Investitor i izvođač može pristupiti građenju građevine na osnovu odobrenja za građenje, osim u slučajevima iz člana 114. ovog zakona, kada se građenje građevine može vršiti na osnovu izdate urbanističke saglasnosti koja važi kao odobrenje za građenje'), čl. 144 st. 1 ('Građenje građevine bez odobrenja za građenje nije dozvoljeno') and the offence of čl. 172 st. 1 tač. d ('pristupi građenju bez … urbanističke saglasnosti, (član 114. stav (2))'), such a fence may be built only on that consent. St. 8 says that neither a building permit nor an urban planning consent nor a location information is needed for the works it lists ('Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate:'): tač. b names fences toward the neighbours and retaining walls up to 1,6 m in the yard of a family residential building with a building permit, tač. c fences toward the neighbours up to 1,6 m on privately owned parcels. The outcomes exclude each other for one fence (Outcomes.exact): built only on a consent, or built without any act. Neither paragraph names the other as its exception; st. 8 begins with no 'izuzetno', and the bands overlap without either containing the other. Not modelled: čl. 114 st. 1 tač. c (other auxiliary buildings than fences and retaining walls (another subject); their bounds are m2 and m, not units the grid takes); čl. 114 st. 8 tač. b (other yard works than fences and retaining walls (another subject); no rule of st. 1 names them); čl. 144 st. 1 (the general duty to build on a building permit, with čl. 114 as its exception (čl. 113 st. 2); its outcome is a building permit, not a value of this schedule).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zpug-127",
+      "pair": [
+        "čl. 114 st. 2",
+        "čl. 127 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "privremeni": true,
+          "do20": true
+        },
+        "point": [
+          91
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZpug127",
+        "theorem": "BihLaw.Discovery.ZdkZpug127.genuine_c114_2_c127_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. d with st. 2 and čl. 127 st. 1: čl. 114 st. 2 and čl. 127 st. 1 both apply at dani korištenja od postavljanja = 91 dan (privremeni = true, do20 = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 114 st. 2",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+            "article": "čl. 127 st. 1",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+            "quote": "Građevine za potrebe sajmova i javnih manifestacija, te privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na osnovu odobrenja za građenje za privremene građevine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zpug-127: at dani korištenja od postavljanja = 91 dan (privremeni = true, do20 = true) both čl. 114 st. 2 and čl. 127 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object or kiosk, so that is the situation type. Whether it is temporary is a feature: čl. 2 st. 35 defines the temporary building as one of montage-demontage construction placed temporarily, and counts kiosks in which a business is temporarily carried on among them, so a montage object or kiosk may be temporary or not. The area is a yes/no feature with the words of čl. 114 st. 1 tač. d ('bruto površine do 20 m2', read as covering both montage objects and kiosks, after both nouns): m2 is not a unit the grid takes. St. 2 attaches its outcome to 'radove iz stava (1)', every item of st. 1, tač. d among them. The days are whole calendar days of intended use counted from the placing ('koje će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 127 st. 1 names; čl. 114 names no duration. The outcomes are taken as the words name them: an urban planning consent valid as a building permit (čl. 114 st. 2) and a building permit for temporary buildings (čl. 127 st. 1, 'samo', a prohibition of placing the object on anything else). Whether the first can serve as the second (čl. 114 st. 2 'važi kao odobrenje za građenje'; čl. 80 gives the consent for temporary buildings a limited term and the removal duty that čl. 127 st. 2 asks of the permit) is a reading the grid does not make; each raw collision is reread against it. Not modelled: čl. 127 st. 1 (buildings for fairs and public events are another subject than montage objects and kiosks (not in the situation type)); čl. 114 st. 1 tač. g (advertising panels are not montage objects (another subject); čl. 2 st. 35 names 'slobodnostojeće reklame' among temporary buildings, but čl. 127 st. 1 speaks of temporary montage objects; read by hand); čl. 114 st. 1 tač. m (charging stations are another subject; čl. 2 st. 35 names them among temporary buildings and tač. m calls them of montage-demontage type, so the same pair arises and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zjn-108",
       "pair": [
         "čl. 108 st. 1 tač. f",
