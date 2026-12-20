@@ -1,0 +1,118 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-514",
+  "module": "FbihUplata514",
+  "title": "FBiH Pravilnik o načinu uplate tač. 5.14.2 and 5.14.3: the account each kind of 'ostale naknade po kantonalnim propisima' of tač. 5.14.1 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 5.14.1 (other charges under cantonal regulations)."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 5.14.1.",
+      "evidence": {
+        "article": "čl. 5.14 st. 1",
+        "quote": "5.14.1. Vrste javnih prihoda od ostalih naknada po kantonalnim propisima su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Kantonalne naknade 722421",
+          "evidence": {
+            "article": "čl. 5.14 st. 1",
+            "quote": "1. Kantonalne naknade 722421"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Naknada za troškove smještaja korisnika u ustanove socijalne zaštite",
+          "evidence": {
+            "article": "čl. 5.14 st. 1",
+            "quote": "2. Naknada za troškove smještaja korisnika u ustanove socijalne zaštite"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Naknada za parkirališta 722427",
+          "evidence": {
+            "article": "čl. 5.14 st. 1",
+            "quote": "3. Naknada za parkirališta 722427"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Ostale kantonalne naknade 722429",
+          "evidence": {
+            "article": "čl. 5.14 st. 1",
+            "quote": "4. Ostale kantonalne naknade 722429"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "kant",
+        "label": "račune javnih prihoda budžeta kantona"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 5.14.1.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 5.14 st. 1",
+      "quote": "5.14.1. Vrste javnih prihoda od ostalih naknada po kantonalnim propisima su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 5.14 st. 2",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.14-2",
+      "given": [
+        [
+          "kind",
+          "r2",
+          "5.14.1. rbr. 2."
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "5.14.2. Prihodi iz tačke 5.14.1. rbr. 2. ovog pravilnika uplaćuju se na račune javnih prihoda budžeta kantona u skladu sa kantonalnim propisima u kojim su isti doneseni i to:"
+    },
+    {
+      "cite": "čl. 5.14 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.14-3",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "5.14.1. rbr. 3."
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "5.14.3. Prihodi iz tačke 5.14.1. rbr. 3. ovog pravilnika uplaćuju se na račune javnih prihoda budžeta kantona u skladu sa kantonalnim propisima u kojim su isti doneseni i to:"
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "The tables of cantonal acts printed after 5.14.2 and 5.14.3 name the cantons whose acts set the charge; they do not change the account."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}
