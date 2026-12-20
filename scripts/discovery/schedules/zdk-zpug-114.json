@@ -1,0 +1,152 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+  "version": "the corpus text of 17/23 with the Zakon o dopuni 12/26 applied (not an official consolidated text; 12/26 changed only čl. 9, so čl. 114 and čl. 127 are 17/23 text)",
+  "id": "zdk-zpug-114",
+  "module": "ZdkZpug114",
+  "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2 and čl. 114 st. 8 tač. b and c: whether a fence or retaining wall toward neighbours needs an urban planning consent, by whether it is one of the auxiliary works of st. 1 tač. c (height above 1,0 m up to 3,0 m, on a family house's permitted parcel), whether its height is up to 1,6 m, whether it is the yard of a permitted family residential building and whether the parcel is privately owned",
+  "situation": {
+    "name": "NeighbourFence",
+    "doc": "A fence or retaining wall toward the neighbours (ograda, potporni zid prema susjedima) to be built at a family house, by whether it is one of the auxiliary works of čl. 114 st. 1 tač. c (a fence or retaining wall of a height above 1,0 m up to 3,0 m from the ground, on a parcel with a building permit or an urban planning consent valid as one, for the regular use of the family house), whether its height is up to 1,6 m from the ground, whether it is part of the yard of a family residential building for which a building permit was issued (čl. 114 st. 8 tač. b) and whether the parcel is privately owned (čl. 114 st. 8 tač. c)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "pomocna",
+      "kind": "bool",
+      "name": "ograda ili potporni zid prema susjedima iz čl. 114 st. 1 tač. c (visine iznad 1,0 m do 3,0 m)",
+      "evidence": {
+        "article": "čl. 114 st. 1 tač. c",
+        "quote": "ograda i potpornih zidova prema susjedima visine iznad 1,0 m do 3,0 m od nivoa tla"
+      }
+    },
+    {
+      "field": "do16",
+      "kind": "bool",
+      "name": "visina do 1,6 m od nivoa tla",
+      "evidence": {
+        "article": "čl. 114 st. 8 tač. c",
+        "quote": "ograda prema susjedima visine do 1,6 m od nivoa tla"
+      }
+    },
+    {
+      "field": "okucnica",
+      "kind": "bool",
+      "name": "okućnica porodičnog stambenog objekta za koji je izdato odobrenje za građenje",
+      "evidence": {
+        "article": "čl. 114 st. 8 tač. b",
+        "quote": "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje"
+      }
+    },
+    {
+      "field": "privatno",
+      "kind": "bool",
+      "name": "parcela u privatnom vlasništvu",
+      "evidence": {
+        "article": "čl. 114 st. 8 tač. c",
+        "quote": "na parcelama koje se nalaze u privatnom vlasništvu"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "ConsentNeed",
+    "doc": "whether the fence may be built only on an urban planning consent (valid as a building permit), or without a building permit, an urban planning consent or a location information",
+    "values": [
+      {
+        "ctor": "saglasnost",
+        "label": "izdaje se urbanistička saglasnost"
+      },
+      {
+        "ctor": "nistaNePotrebno",
+        "label": "nisu potrebni"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 114 lists works by kind; it names no domain of fences it undertakes to decide in full (fences outside st. 1 tač. c and st. 8 fall under the general rule of čl. 113 st. 2 and čl. 144 st. 1, outside), so a gap search would only list fences the general rule governs",
+  "rules": [
+    {
+      "cite": "čl. 114 st. 2",
+      "norm": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-114-2",
+      "given": [
+        [
+          "pomocna",
+          true,
+          "Za radove iz stava (1) ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "saglasnost",
+      "evidence": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+    },
+    {
+      "cite": "čl. 114 st. 8 tač. b",
+      "norm": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-114-8-tb",
+      "given": [
+        [
+          "okucnica",
+          true,
+          "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje"
+        ],
+        [
+          "do16",
+          true,
+          "visine do 1,6 m od nivoa tla"
+        ]
+      ],
+      "when": [],
+      "out": "nistaNePotrebno",
+      "evidence": "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje, što podrazumijeva građenje: ograda prema susjedima i potpornih zidova visine do 1,6 m od nivoa tla"
+    },
+    {
+      "cite": "čl. 114 st. 8 tač. c",
+      "norm": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-114-8-tc",
+      "given": [
+        [
+          "do16",
+          true,
+          "visine do 1,6 m od nivoa tla"
+        ],
+        [
+          "privatno",
+          true,
+          "na parcelama koje se nalaze u privatnom vlasništvu"
+        ]
+      ],
+      "when": [],
+      "out": "nistaNePotrebno",
+      "evidence": "ograda prema susjedima visine do 1,6 m od nivoa tla na parcelama koje se nalaze u privatnom vlasništvu"
+    }
+  ],
+  "readings": [
+    "Every situation is a fence or retaining wall toward the neighbours at a family house, so that is the situation type. The height is not a measure: metres are not a unit the grid takes, and units are never converted. The two height bands enter as yes/no features with each paragraph's own words: 'visine iznad 1,0 m do 3,0 m od nivoa tla' (st. 1 tač. c, together with its other conditions: a parcel with a building permit or an urban planning consent valid as one, the regular use of the family house) and 'visine do 1,6 m od nivoa tla' (st. 8 tač. b and c). Both hold of one fence exactly when its height is above 1,0 m and up to 1,6 m; the grid treats the features as independent, and every assignment it reports with both true is such a fence.",
+    "St. 2 attaches its outcome to 'radove iz stava (1)', every item of st. 1, so to the fences and retaining walls of st. 1 tač. c: for them an urban planning consent is issued which is valid as the building permit. Read with čl. 113 st. 2 ('Investitor i izvođač može pristupiti građenju građevine na osnovu odobrenja za građenje, osim u slučajevima iz člana 114. ovog zakona, kada se građenje građevine može vršiti na osnovu izdate urbanističke saglasnosti koja važi kao odobrenje za građenje'), čl. 144 st. 1 ('Građenje građevine bez odobrenja za građenje nije dozvoljeno') and the offence of čl. 172 st. 1 tač. d ('pristupi građenju bez … urbanističke saglasnosti, (član 114. stav (2))'), such a fence may be built only on that consent.",
+    "St. 8 says that neither a building permit nor an urban planning consent nor a location information is needed for the works it lists ('Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate:'): tač. b names fences toward the neighbours and retaining walls up to 1,6 m in the yard of a family residential building with a building permit, tač. c fences toward the neighbours up to 1,6 m on privately owned parcels.",
+    "The outcomes exclude each other for one fence (Outcomes.exact): built only on a consent, or built without any act. Neither paragraph names the other as its exception; st. 8 begins with no 'izuzetno', and the bands overlap without either containing the other."
+  ],
+  "outside": [
+    {
+      "article": "čl. 114 st. 1 tač. c",
+      "quote": "garaže za osobna vozila, spremišta, drvarnice i nadstrešnice bruto površine do 25 m2 i visine do 3m",
+      "status": "unsupported",
+      "why": "other auxiliary buildings than fences and retaining walls (another subject); their bounds are m2 and m, not units the grid takes"
+    },
+    {
+      "article": "čl. 114 st. 8 tač. b",
+      "quote": "staza ili platoa, vrtnog bazena ili ribnjaka površine do 20 m2, vrtnog ognjišta površine do 3,0 m2 i visine do 3 m",
+      "status": "unsupported",
+      "why": "other yard works than fences and retaining walls (another subject); no rule of st. 1 names them"
+    },
+    {
+      "article": "čl. 144 st. 1",
+      "quote": "Građenje građevine bez odobrenja za građenje nije dozvoljeno.",
+      "status": "unsupported",
+      "why": "the general duty to build on a building permit, with čl. 114 as its exception (čl. 113 st. 2); its outcome is a building permit, not a value of this schedule"
+    }
+  ],
+  "known": []
+}
