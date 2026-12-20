@@ -67,6 +67,9 @@ ACT = {
     # space after its number ('1.Upravni odbor', over čl. 43; the next ones are '2. Rektor i dekan/direktor',
     # '3. Senat'): the space added so that the splitter reads it as a title
     "fixes": [("Člana 78.", "Član 78."), ("Člana 90.", "Član 90."), ("1.Upravni odbor", "1. Upravni odbor")],
+    # a paragraph number printed with a space inside its parentheses (čl. 113: '(2 ) Studijski program drugog
+    # ciklusa …'), which the splitter would not read as a paragraph: the space taken out
+    "spacing": [("(2 ) Studijski program drugog ciklusa", "(2) Studijski program drugog ciklusa")],
     # an article title the reader joins to the sub-title printed after it (čl. 62: 'A) Univerzitet')
     "headings": ["( Naučno-nastavna, umjetničko-nastavna i nastavna zvanja )"],
     # lines that are paragraphs of their own, not lines of the paragraph before: čl. 34 '3) Propis …' (printed '3)'
@@ -78,7 +81,7 @@ COPY = {
     "title": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskoj županiji (Croatian edition)",
     "file": "nn-hnz-04-2012.pdf",
     "start": "ZAKON", "end": "Bosna i Hercegovina Federacija Bosne i Hercegovine",
-    "fixes": [], "headings": [], "own_paragraph": [],
+    "fixes": [], "spacing": [], "headings": [], "own_paragraph": [],
 }
 
 # a number in parentheses that a line break of the source put at a line's start, inside a sentence ('u roku od
@@ -119,6 +122,11 @@ def articles_of(raw: bytes, act: dict, allow_irregular: bool = False) -> tuple[l
         if len(found) != 1:
             raise SystemExit(f"{act['title']}: {old!r} found {len(found)} times")
         lines[found[0]] = new
+    for old, new in act["spacing"]:
+        found = [i for i, line in enumerate(lines) if line.startswith(old)]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: {old!r} found {len(found)} times")
+        lines[found[0]] = new + lines[found[0]][len(old):]
     start = lines.index(act["start"])
     end = next(i for i in range(start, len(lines)) if lines[i].startswith(act["end"]))
     lines, joined = rejoin(lines[start:end], hyphens)
@@ -219,7 +227,8 @@ def build(offline: bool, show_compare: bool) -> int:
             "Hyphens at line ends: the issue divides no word at a line end; its line-end hyphens join compounds and "
             "are kept: " + ", ".join(report["kept"]) + ".",
             "Printing slips, read on the pages: the headings of čl. 78 and čl. 90 are printed 'Člana 78.', 'Člana "
-            "90.' (written 'Član'); the section title over čl. 43 is printed '1.Upravni odbor' (a space added). "
+            "90.' (written 'Član'); the section title over čl. 43 is printed '1.Upravni odbor' (a space added); čl. 113 "
+            "numbers its second paragraph '(2 )' (the space taken out, so that it is st. (2)). "
             "Kept as printed: čl. 34 numbers its third paragraph '3)' (the Croatian edition '(3)'), kept as a "
             "paragraph of its own; čl. 62 prints the sub-titles 'A) Univerzitet' over st. (1) and 'B) Visoka škola' "
             "over st. (2), each kept as an unnumbered paragraph; article titles keep the spaces the issue prints "
