@@ -8353,7 +8353,7 @@ Found in MH-180 (Zeničko-dobojski kanton internal affairs candidate search); th
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **68** · reference to a deleted provision: **15** · repeated word: **23**
+Total: broken reference to another act: **1** · broken internal reference: **70** · reference to a deleted provision: **16** · repeated word: **23**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -8413,6 +8413,24 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00047 (probable, repeated word) čl. 71: “za za”. 'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047`
+
+### corpus/canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju
+
+broken internal reference: 1
+
+- LINT-00108 (probable, broken internal reference) čl. 105: “(члан 29. став 4.)” → čl. 29 st. 4. canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 29 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOOsnovnomOdgojuIObrazovanju.lint_00108`
+
+### corpus/canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju
+
+reference to a deleted provision: 1
+
+- LINT-00109 (probable, reference to a deleted provision) čl. 171: “члана 70. став 2.” → čl. 70. canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju čl. 70 is printed with its heading and no text; the source's footnote on it reads 'Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише.' (repealed by 5/16 čl. 6; meta.json 'repealed', read in https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOSrednjemObrazovanjuIOdgoju.lint_00109`
+
+### corpus/canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju
+
+broken internal reference: 1
+
+- LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
