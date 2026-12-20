@@ -52,6 +52,50 @@ Quirks:
   education with an amending law 13/18; Zakon o naučnoistraživačkoj djelatnosti 11/17; the University of Zenica law,
   amended 9/17): not ingested here.
 
+## Zeničko-dobojski kanton: health care laws (MH-177)
+
+Roadmap phase 5, Zeničko-dobojski kanton, health. Recipe: `scripts/corpus/zdk_health.py` (reads the issues with
+`usk_education.py`'s functions); edit list
+`scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica.json`
+(15 edits). Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o uvjetima koje treba ispunjavati kantonalna bolnica | Službene novine ZDK 7/20 (item 162, pp. 478–; Assembly, 10. 4. 2020, Broj: 01-02-5376/20; 'u vezi' čl. 100 of the FBiH Zakon o zdravstvenoj zaštiti) | **Ingested**; no amending law; 54 articles, 124 norms |
+| Zakon o osnivanju javne ustanove Institut za zdravlje i sigurnost hrane Zenica | 5/15 (item 196, p. 489; Assembly, 16. 7. 2015, Broj: 01-02-14476/15), 10/18 (item 205, p. 913; Zakon o izmjenama i dopunama, 28. 6. 2018, Broj: 01-02-10664/18) | **Ingested**, 10/18 applied (čl. 2 st. (3), čl. 8, čl. 9 st. (3) and (4), čl. 13); 46 articles, 229 norms. The Institute is the cantonal institute of public health (successor of the Zavod za javno zdravstvo ZDK, čl. 3) and the cantonal veterinary and plant health institute |
+| Zakon o uvjetima koje treba ispunjavati kantonalna bolnica | 4/17 (item 118, p. 385) | Not ingested: repealed by 7/20 čl. 53 |
+| Zakon o Javnoj ustanovi Kantonalna bolnica; Zakon o Javnoj ustanovi Kantonalni zavod za javno zdravstvo | 11/97, 2/98 (both) | Not ingested: repealed by the Zakoni o prestanku važenja 11/12 (items 262, 263; read); the Assembly then took over the founder's rights by decisions (11/12, items 264 and following), and the institute's decision was repealed by 5/15 čl. 45 |
+| Zakon o osnivanju javne ustanove Kantonalni zavod za zdravstveno osiguranje | 11/97, 2/98, 11/98 (as later acts cite it) | Not ingested: health insurance, not health care (as MH-168 left the TK insurance institute's law); filed as a follow-up. 1997–1998 issues are scans, not read |
+
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`, the gazette archive at
+https://zdk.ba/preuzimanja/sluzbene-novine, which lists every file with its id): 7/20 Bosnian edition fileId 7555
+('slzdk-07-2020-bs'), 5/15 fileId 7369 ('slzdk-05-2015-bs'), 10/18 fileId 7469 ('slzdk-10-2018-bs'); each issue is also
+posted in the Croatian edition ('…-hr', the next lower id). The PDFs have a text layer whose fonts map č, Č, ž, Ž and đ to
+'ĉ', 'Ĉ', 'ţ', 'Ţ' and 'Ď' or 'Ċ' (corrected by the recipe). 5/15 and 10/18 divide words at a line end ('zako-' / 'nom');
+7/20 does not: the recipe drops the hyphen of each division and keeps that of each compound, read from the issue itself
+or listed in the recipe (`zdk_health.dehyphenate`).
+
+How the current versions were found: the archive's yearly chronological registers ('slzdk-hronoloski-registar-YYYY',
+1997–2025, no register for 2006) searched for law titles (also printed 'Z A K O N') with 'zdravstv', 'zdravlj', 'bolnic',
+'apotek', 'ljekarn', 'lijek', 'pacijent', 'zarazn', 'medicin', 'klini', 'ovisn', 'institut', 'zavod', 'preuzim',
+'osniva'; the registers of 1997–2005, 2013 and 2014 are scans without a text layer (JBIG2 images, no OCR on the runner),
+so for 2013 and 2014 the text of every issue (1/13–15/13, 1/14–9/14) was searched instead. The text of every issue of
+2012–2026 in the archive (Bosnian edition, to 29/26; all with a text layer) was searched for law titles in the tables of
+contents and for citations of cantonal laws ('Zakon o … („Službene novine Zeničko-dobojskog kantona" …') with the same
+words: the only cantonal health laws cited are the two ingested, the two repealed in 2012 and the insurance institute's
+law. Not searchable: the issues of 2006 except 10/06 and the registers of 1997–2005 (scans); a law of those years still
+in force would be cited by later acts, and none is. Health care in the canton is otherwise governed by the FBiH laws
+(the hospital law is adopted under čl. 100 of the Zakon o zdravstvenoj zaštiti 46/10, 75/13) and by Assembly and
+Government decisions (founder's rights of the health institutions, lists of medicines), not laws.
+
+The site as a whole (read 2026-12-20; the general row for the canton in `corpus/SOURCES.md` is kept as MH-52 wrote it):
+the archive page lists every file of Službene novine ZDK with its id and name, the Bosnian and the Croatian edition of
+each issue from 1996 to 29/26, and the chronological register of each year 1997–2025 (none for 2006). The issues of
+2012–2026 read here have a text layer; the issues of 2006 (but 10/06) and the registers of 1997–2005, 2013 and 2014 are
+scans (JBIG2 images) that `pdf_text.py` cannot read; the issues of 2007–2011 were not opened (their registers have a
+text layer and were read). The Ministry of Health's download page (`/downloads/category/59-zdravstvo`, sub-category
+'Pravilnici') holds bylaws only (the Ministry's rulebook on its health council and federal rulebooks); the 'Propisi'
+list (`/preuzimanja/propisi/category/2-zakoni-i-drugi-propisi`) holds no health law.
 ## Zeničko-dobojski kanton: spatial planning and construction (MH-181)
 
 Roadmap phase 5, Zeničko-dobojski kanton, spatial planning and construction. Recipe: `scripts/corpus/zdk_spatial.py`

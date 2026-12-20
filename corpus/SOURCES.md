@@ -211,4 +211,5 @@ file and a row here.
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | Zeničko-dobojski kanton: education laws (MH-175) | `canton-zenicko-dobojski` |
+| Zeničko-dobojski kanton: health care laws (MH-177) | `canton-zenicko-dobojski` |
 | Zeničko-dobojski kanton: spatial planning and construction (MH-181) | `canton-zenicko-dobojski` |
