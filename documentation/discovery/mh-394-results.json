@@ -2,6 +2,173 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "fbih-igre-odobrenje",
+      "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
+      "module": "BihLaw.Discovery.FbihIgreOdobrenje",
+      "rules": 7,
+      "features": [
+        {
+          "field": "organiser",
+          "kind": "enum",
+          "values": [
+            "lutrija",
+            "other"
+          ],
+          "article": "čl. 1 st. 2"
+        },
+        {
+          "field": "game",
+          "kind": "enum",
+          "values": [
+            "classic",
+            "tombola",
+            "special"
+          ],
+          "article": "čl. 4 st. 1"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 10 st. 1 tač. 1",
+          "status": "unsupported",
+          "why": "restates čl. 8 st. 2 for special games by reference; the outcome is not in its words"
+        },
+        {
+          "article": "čl. 109 st. 2",
+          "status": "unsupported",
+          "why": "a second, separate approval for internet betting on top of the betting approval: another conduct (internet games), not a kind of game of čl. 4"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 8 st. 2",
+                "čl. 9"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "organiser": "lutrija",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 8 st. 2",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "organiser": "other",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 19 st. 3",
+                "čl. 9"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "organiser": "lutrija",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 19 st. 3",
+              "x_not_y": null,
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "organiser": "other",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 9",
+                "čl. 14"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "organiser": "other",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 14",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "organiser": "lutrija",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 9",
+                "čl. 48 st. 1"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "organiser": "other",
+                  "game": "tombola"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 48 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "organiser": "lutrija",
+                  "game": "classic"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-pbu-145",
       "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: the floor area per bed in a patient room, by the patient's age",
       "module": "BihLaw.Discovery.FbihPbu145",
