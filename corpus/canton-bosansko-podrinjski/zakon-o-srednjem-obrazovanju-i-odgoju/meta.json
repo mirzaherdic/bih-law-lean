@@ -1,0 +1,32 @@
+{
+  "title": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-9-20-1.pdf",
+    "https://bpkg.gov.ba/media/images/2011/07/Broj-4.pdf",
+    "https://bpkg.gov.ba/media/images/2025/06/Broj-6.pdf"
+  ],
+  "fetched_at": "2026-12-20T14:59:07Z",
+  "consolidated": false,
+  "articles": 187,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in 10/11 (Година XIV – Брoj 10, 04.јул/српањ 2011), item 431; the later amending acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-srednjem-obrazovanju-i-odgoju.json, each edit checked against the amending act's text in its issue (every inserted text found word for word, hyphens and spaces aside).",
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue, 2005–2026). The cantonal Ministry for Education, Youth, Science, Culture and Sport (mo.bpkg.gov.ba, 'Zakoni i propisi') posts Word-made copies in Latin (the secondary law 10/11 'Osnovni tekst', the primary law 5/16, a draft of 4/24), not gazette pages; they were not used.",
+    "Language and script: the gazette prints each act in one or more of the canton's official languages, marked in its table of contents ('(српски језик)', '(босански језик)'). The Serbian edition, in Cyrillic, is read: it is the only edition of 10/11, 9/20, 8/23, 4/24 and 3/26, and 5/16 prints it first. 6/25 prints its laws in Croatian only, in Latin: the articles it adds keep its words. Article ids are Latin ('Члан 26а.' is čl. 26a); list items keep their printed letters.",
+    "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers and the masthead dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list labels (45 letters in the issue; bpk_education.look_alikes).",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (80).",
+    "Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it joins the two words of a compound (9: Босанско-подрињског, образовно-одгојни, образовно-одгојног, образовно-одгојном, одгојно-образовни, одгојно-образовног, одгојно-образовном, педагошко-психолошком, стручно-теоријску) and dropped where it divides a word (1648).",
+    "",
+    "Edits applied: 5/16 čl. 1: replace čl. 4; 5/16 čl. 2: replace čl. 41; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 4: replace_paragraph čl. 44; 5/16 čl. 4: replace_paragraph čl. 44; 5/16 čl. 5: replace_paragraph čl. 50; 5/16 čl. 5: replace_paragraph čl. 50; 5/16 čl. 6: repeal čl. 70; 5/16 čl. 7: replace čl. 81; 5/16 čl. 8: replace_paragraph čl. 85; 5/16 čl. 9: replace čl. 96; 5/16 čl. 10: replace čl. 100; 5/16 čl. 10: replace čl. 100; 5/16 čl. 11: replace čl. 110; 5/16 čl. 12: replace_paragraph čl. 114; 5/16 čl. 12: insert_paragraph čl. 114; 5/16 čl. 13: insert_paragraph čl. 118; 5/16 čl. 13: replace čl. 118; 5/16 čl. 13: replace čl. 118; 5/16 čl. 14: replace čl. 121; 5/16 čl. 15: set_title čl. 122; 5/16 čl. 15: replace_article čl. 122; 5/16 čl. 16: replace čl. 123; 5/16 čl. 16: replace_paragraph čl. 123; 5/16 čl. 16: insert_paragraph čl. 123; 5/16 čl. 17: replace čl. 124; 5/16 čl. 18: replace čl. 126; 5/16 čl. 19: replace čl. 127; 5/16 čl. 20: replace čl. 128; 5/16 čl. 21: replace čl. 133; 5/16 čl. 22: insert_paragraph čl. 152; 5/16 čl. 23: replace čl. 175; 5/16 čl. 23: replace čl. 175; 9/20 čl. 1: replace_paragraph čl. 44; 9/20 čl. 1: insert_paragraph čl. 44; 9/20 čl. 2: replace_article čl. 48; 4/24 čl. 1: replace_paragraph čl. 58; 4/24 čl. 1: insert_paragraph čl. 58; 4/24 čl. 1: insert_paragraph čl. 58; 4/24 čl. 2: replace_article čl. 66; 4/24 čl. 3: set_title čl. 67; 4/24 čl. 3: replace_article čl. 67; 4/24 čl. 4: replace_paragraph čl. 97; 4/24 čl. 4: delete_paragraph čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 5: set_title čl. 108; 4/24 čl. 5: replace_article čl. 108; 4/24 čl. 6: insert_article čl. 108a; 4/24 čl. 7: insert_article čl. 117a; 4/24 čl. 8: insert_article čl. 129a; 6/25 čl. 1: insert_article čl. 41a."
+  ],
+  "published": {
+    "issue": "10/11",
+    "date": "2011-07-04",
+    "source": "the issue's masthead and date line ('Година XIV – Брoj 10, 04.јул/српањ 2011')"
+  }
+}

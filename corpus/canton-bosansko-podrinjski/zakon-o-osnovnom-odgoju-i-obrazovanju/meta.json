@@ -1,0 +1,31 @@
+{
+  "title": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-9-20-1.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/Broj-8.pdf",
+    "https://bpkg.gov.ba/media/images/2025/06/Broj-6.pdf"
+  ],
+  "fetched_at": "2026-12-20T15:01:27Z",
+  "consolidated": false,
+  "articles": 115,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in 5/16 (Година XIX– Брoj 5, 28. април/травањ 2016.), item 270; the later amending acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-osnovnom-odgoju-i-obrazovanju.json, each edit checked against the amending act's text in its issue (every inserted text found word for word, hyphens and spaces aside).",
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue, 2005–2026). The cantonal Ministry for Education, Youth, Science, Culture and Sport (mo.bpkg.gov.ba, 'Zakoni i propisi') posts Word-made copies in Latin (the secondary law 10/11 'Osnovni tekst', the primary law 5/16, a draft of 4/24), not gazette pages; they were not used.",
+    "Language and script: the gazette prints each act in one or more of the canton's official languages, marked in its table of contents ('(српски језик)', '(босански језик)'). The Serbian edition, in Cyrillic, is read: it is the only edition of 10/11, 9/20, 8/23, 4/24 and 3/26, and 5/16 prints it first. 6/25 prints its laws in Croatian only, in Latin: the articles it adds keep its words. Article ids are Latin ('Члан 26а.' is čl. 26a); list items keep their printed letters.",
+    "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers and the masthead dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list labels (72 letters in the issue; bpk_education.look_alikes).",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (32).",
+    "Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it joins the two words of a compound (4: Босанско-подрињског, Босанско-подрињском, одгојно-образовни, одгојно-образовног) and dropped where it divides a word (1123).",
+    "",
+    "Edits applied: 9/20 čl. 1: insert_paragraph čl. 28; 9/20 čl. 2: replace_article čl. 30; 9/20 čl. 3: replace_article čl. 31; 8/23 čl. 1: set_title čl. 68; 8/23 čl. 1: replace_article čl. 68; 8/23 čl. 2: insert_article čl. 68a; 8/23 čl. 3: replace_article čl. 88; 8/23 čl. 4: replace čl. 89; 8/23 čl. 5: set_title čl. 90; 8/23 čl. 5: replace_article čl. 90; 8/23 čl. 6: replace čl. 92; 8/23 čl. 7: replace čl. 94; 8/23 čl. 7: replace čl. 94; 8/23 čl. 8: replace čl. 95; 6/25 čl. 1: insert_article čl. 26a."
+  ],
+  "published": {
+    "issue": "5/16",
+    "date": "2016-04-28",
+    "source": "the issue's masthead and date line ('Година XIX– Брoj 5, 28. април/травањ 2016.')"
+  }
+}
