@@ -136,7 +136,8 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 # MH-692: or by its section (čl. 9.6), as the FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda is
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
 # MH-714: a lettered sub-item of a numbered item ('čl. 10 tač. 1 c': item '1.', its sub-item 'c)')
-CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
+# MH-198: a numbered sub-item of a lettered item ('čl. 101 st. 2 tač. b 3': item 'b)', its sub-item '3)')
+CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+(?: [0-9]+)?|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
@@ -188,7 +189,8 @@ def item_lines(lines: list[str], item: str) -> list[str] | None:
 
 
 def item_text(lines: list[str], item: str) -> str | None:
-    """A list item's text (`item_lines` joined); 'N x' is the sub-item 'x)' of the item numbered N (MH-714)."""
+    """A list item's text (`item_lines` joined); 'N x' is the sub-item 'x)' of the item numbered N (MH-714), 'x N' the
+    sub-item 'N)' of the lettered item 'x)' (MH-198)."""
     if " " in item:
         num, sub = item.split(" ")
         outer = item_lines(lines, num)
@@ -1569,7 +1571,10 @@ def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict,
     out = []
     for f in findings:
         same = [n["act"] == sch["act"] and n["jurisdiction"] == findings_jurisdiction(sch) for n in f["norms"]]
-        arts = [n["article"] for n, ok in zip(f["norms"], same) if ok]
+        # MH-198: a finding cites a numbered sub-item of a lettered item as 'tač. b podtač. 1' (check_findings.py), a
+        # schedule as 'tač. b 1'
+        arts = [re.sub(r"(tač\. [a-zčćšđž]+) podtač\. ([0-9]+)$", r"\1 \2", n["article"])
+                for n, ok in zip(f["norms"], same) if ok]
         # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair is matched by its
         # paragraph, and two sentences of one paragraph need that paragraph cited once for each.
         want = Counter(re.sub(r" (?:sentence|clause) [0-9]+", "", c) for c in pair)

@@ -10390,6 +10390,245 @@
       "known": []
     },
     {
+      "id": "sbk-zps-101",
+      "title": "SBK Zakon o policijskim službenicima čl. 101 st. 2 tač. b: the increase of a police officer's annual leave by years of service (radni staž)",
+      "module": "BihLaw.Discovery.SbkZps101",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 101 st. 2 tač. a",
+          "status": "unsupported",
+          "why": "increases for the education the post requires (tač. a: VSS/VŠS or a first cycle of 180 or 240 ECTS, 4 days; SSS, 3 days), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value. Read: every police post requires at least the IV degree (SSS, čl. 42 st. 1, 46 tač. c), so the two items cover every post"
+        },
+        {
+          "article": "čl. 101 st. 2 tač. c",
+          "status": "unsupported",
+          "why": "increases for health and social circumstances (tač. c: a day per child up to seven, a disabled child, a single parent, an invalid), yes/no features and a count of children that add to the band"
+        },
+        {
+          "article": "čl. 101 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 18 + 4 + 12 + 2 + 2 + 3 (and a day per child) exceeds 30; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis), zdk-zps-101 and bpk-zps-112, so the pair is not recorded"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 1",
+                "čl. 101 st. 2 tač. b 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0759",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 2",
+                "čl. 101 st. 2 tač. b 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 3",
+                "čl. 101 st. 2 tač. b 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 4",
+                "čl. 101 st. 2 tač. b 5"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 5",
+                "čl. 101 st. 2 tač. b 6"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b 6",
+                "čl. 101 st. 2 tač. b 7"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zvo-131",
       "title": "SBK Zakon o visokom obrazovanju čl. 131 st. 2 and 3: the national grade an ECTS grade (A to F, FX) is converted to, in the grading system from 1 to 5 and in the one from 5 to 10",
       "module": "BihLaw.Discovery.SbkZvo131",
