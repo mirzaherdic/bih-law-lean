@@ -5,8 +5,8 @@ import BihLaw.Defects
 
 The Federal Ministry of Finance's Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji
 Bosne i Hercegovine (Službene novine Federacije BiH 54/20 … 84/26, the Tax Administration's unofficial consolidation
-to 84/26 in `corpus/`, MH-688, MH-691; tač. 1, 3.1 and 12.2 are word for word 54/20, and no amending act names them,
-`meta.json`), read with the Zakon o porezu na dobit (Službene novine Federacije BiH 15/16, 15/20; in `corpus/` as
+to 84/26 in `corpus/`, MH-688, MH-691; tač. 1, 3.1 and 12.2 are word for word 54/20: tač. 1 and 12.2 by `meta.json`,
+tač. 3.1 as read on the Tax Administration's copy of 54/20 in MH-694, `meta.json` not listing it, MH-696), read with the Zakon o porezu na dobit (Službene novine Federacije BiH 15/16, 15/20; in `corpus/` as
 articles, without norms) and the Pravilnik o primjeni Zakona o porezu na dobit (88/16 … 39/26). The rulebook's
 entries are its points: `čl. 3.1 st. 4` is tačka 3.1.4. Formalized in MH-694.
 
