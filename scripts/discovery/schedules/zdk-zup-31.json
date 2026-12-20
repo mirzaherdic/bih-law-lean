@@ -1,0 +1,165 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+  "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+  "version": "the corpus text of 13/18 with the five amending laws to 8/23 applied (čl. 31 unchanged since 13/18)",
+  "id": "zdk-zup-31",
+  "module": "ZdkZup31",
+  "title": "ZDK Zakon o unutrašnjim poslovima čl. 31 st. 5–6: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+  "situation": {
+    "name": "BoardDecision",
+    "doc": "One decision put to the vote of the Independent Board of Zeničko-dobojski kanton (seven members, čl. 25 st. 1), with the number of members who voted for it and whether it is taken at a session deciding on the selection, the proposal for dismissal or the annual evaluation of the police commissioner."
+  },
+  "measures": [
+    {
+      "field": "votes",
+      "name": "broj članova koji su glasali za odluku",
+      "unit": "član",
+      "evidence": {
+        "article": "čl. 31 st. 5",
+        "quote": "za koje su glasala najmanje četiri člana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "commissioner",
+      "kind": "bool",
+      "name": "the decision is taken at a session deciding on the selection, the proposal for dismissal or the annual evaluation of the police commissioner (čl. 31 st. 6)",
+      "evidence": {
+        "article": "čl. 31 st. 6",
+        "quote": "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Adoption",
+    "doc": "whether the decision is adopted",
+    "values": [
+      {
+        "ctor": "donesena",
+        "label": "donosi odluke"
+      },
+      {
+        "ctor": "nijeDonesena",
+        "label": "ne donosi odluku"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the Independent Board put to the vote: st. 5 speaks of the decisions of regular sessions in general, st. 6 of the sessions deciding on three matters concerning the police commissioner",
+    "evidence": {
+      "article": "čl. 31 st. 5",
+      "quote": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 31 st. 5",
+      "norm": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona#cl-31-5",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "votes",
+          4
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana.",
+      "unless": [
+        {
+          "field": "commissioner",
+          "is": true,
+          "cite": "čl. 31 st. 6",
+          "words": "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara",
+          "reading": "st. 6 names the sessions on three matters concerning the police commissioner and sets their decisions a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 5 governs the other decisions only"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 31 st. 5 (a contrario)",
+      "norm": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona#cl-31-5",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "votes",
+          4
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje su glasala najmanje četiri člana.",
+      "contrario": {
+        "of": "donesena",
+        "words": "za koje su glasala najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision for which fewer than four members voted is not adopted"
+      }
+    },
+    {
+      "cite": "čl. 31 st. 6",
+      "norm": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona#cl-31-6",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "votes",
+          5
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara, Nezavisni odbor donosi odluke za koje je glasalo najmanje pet članova."
+    },
+    {
+      "cite": "čl. 31 st. 6 (a contrario)",
+      "norm": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona#cl-31-6",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "votes",
+          5
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Na sjednicama na kojima se odlučuje o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada policijskog komesara, Nezavisni odbor donosi odluke za koje je glasalo najmanje pet članova.",
+      "contrario": {
+        "of": "donesena",
+        "words": "za koje je glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision on the commissioner for which fewer than five members voted is not adopted"
+      }
+    }
+  ],
+  "readings": [
+    "The measure is the number of members who voted for the decision ('glasala najmanje četiri člana', 'glasalo najmanje pet članova'), a whole count; 'najmanje' is at least (ge). The Board has seven members (čl. 25 st. 1); counts above seven do not occur, and the grid's answers hold for every count.",
+    "Both paragraphs are read as stating the condition of adoption (a contrario rules): below the majority the decision is not adopted. Two different outcomes clash (Outcomes.exact).",
+    "St. 6 is read as an exception to st. 5 for the decisions it names (the unless of the st. 5 rule); the noexc variant drops that reading. St. 5 says 'Na redovnim sjednicama'; a session deciding on the commissioner may itself be a regular session, so the two are not kept apart by the kind of session alone."
+  ],
+  "outside": [
+    {
+      "article": "čl. 31 st. 4",
+      "quote": "Nezavisni odbor može zasjedati ukoliko je prisutno pet od sedam članova.",
+      "status": "unsupported",
+      "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

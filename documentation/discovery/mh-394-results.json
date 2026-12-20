@@ -11524,6 +11524,250 @@
       "known": []
     },
     {
+      "id": "zdk-zps-101",
+      "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): the increase of a police officer's annual leave by years of service (radni staž)",
+      "module": "BihLaw.Discovery.ZdkZps101",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 101 st. 2 tač. i",
+          "status": "unsupported",
+          "why": "increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value"
+        },
+        {
+          "article": "čl. 101 st. 2 tač. m",
+          "status": "unsupported",
+          "why": "increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart"
+        },
+        {
+          "article": "čl. 101 st. 2 tač. p",
+          "status": "unsupported",
+          "why": "an increase for mothers of a child up to seven, measured by the child's age, adding to the band"
+        },
+        {
+          "article": "čl. 101 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. a",
+                "čl. 101 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0710",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. b",
+                "čl. 101 st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. c",
+                "čl. 101 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. d",
+                "čl. 101 st. 2 tač. e"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. e",
+                "čl. 101 st. 2 tač. f"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 101 st. 2 tač. f",
+                "čl. 101 st. 2 tač. g"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zdk-zpug-114",
       "title": "ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2 and čl. 114 st. 8 tač. b and c: whether a fence or retaining wall toward neighbours needs an urban planning consent, by whether it is one of the auxiliary works of st. 1 tač. c (height above 1,0 m up to 3,0 m, on a family house's permitted parcel), whether its height is up to 1,6 m, whether it is the yard of a permitted family residential building and whether the parcel is privately owned",
       "module": "BihLaw.Discovery.ZdkZpug114",
@@ -11794,6 +12038,119 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zdk-zup-31",
+      "title": "ZDK Zakon o unutrašnjim poslovima čl. 31 st. 5–6: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+      "module": "BihLaw.Discovery.ZdkZup31",
+      "rules": 4,
+      "features": [
+        {
+          "field": "commissioner",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 31 st. 6"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 31 st. 5",
+          "exception": "čl. 31 st. 6",
+          "when": {
+            "commissioner": true
+          },
+          "reading": "st. 6 names the sessions on three matters concerning the police commissioner and sets their decisions a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 5 governs the other decisions only"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 31 st. 4",
+          "status": "unsupported",
+          "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 31 st. 5",
+                "čl. 31 st. 6 (a contrario)"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  4
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "commissioner": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 31 st. 5",
+            "čl. 31 st. 6 (a contrario)"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "commissioner": true
+            },
+            "point": [
+              4
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
       "known": []
     },
     {

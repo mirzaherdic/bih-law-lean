@@ -6576,6 +6576,325 @@
       }
     },
     {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. a",
+        "čl. 101 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_a_c101_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0710",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. a and čl. 101 st. 2 tač. b both apply at ostvareni radni staž (godina) = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. a",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 3 do 5 godina - 2 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. b",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 5 do 7 godina - 4 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 5 godina both čl. 101 st. 2 tač. a and čl. 101 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. b",
+        "čl. 101 st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_b_c101_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. b and čl. 101 st. 2 tač. c both apply at ostvareni radni staž (godina) = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. b",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 5 do 7 godina - 4 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. c",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 7 do 10 godina - 5 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 7 godina both čl. 101 st. 2 tač. b and čl. 101 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. c",
+        "čl. 101 st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_c_c101_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. c and čl. 101 st. 2 tač. d both apply at ostvareni radni staž (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. c",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 7 do 10 godina - 5 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. d",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 10 do 12 godina - 6 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 10 godina both čl. 101 st. 2 tač. c and čl. 101 st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. d",
+        "čl. 101 st. 2 tač. e"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_d_c101_2_e"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. d and čl. 101 st. 2 tač. e both apply at ostvareni radni staž (godina) = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. d",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 10 do 12 godina - 6 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. e",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 12 do 15 godina - 7 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 12 godina both čl. 101 st. 2 tač. d and čl. 101 st. 2 tač. e apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. e",
+        "čl. 101 st. 2 tač. f"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_e_c101_2_f"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. e and čl. 101 st. 2 tač. f both apply at ostvareni radni staž (godina) = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. e",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 12 do 15 godina - 7 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. f",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 15 do 20 godina - 9 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 15 godina both čl. 101 st. 2 tač. e and čl. 101 st. 2 tač. f apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zdk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 tač. f",
+        "čl. 101 st. 2 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZdkZps101",
+        "theorem": "BihLaw.Discovery.ZdkZps101.genuine_c101_2_f_c101_2_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): čl. 101 st. 2 tač. f and čl. 101 st. 2 tač. g both apply at ostvareni radni staž (godina) = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. f",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 15 do 20 godina - 9 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Zeničko-dobojski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+            "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+            "article": "čl. 101 st. 2 tač. g",
+            "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7347",
+            "quote": "za ostvareni radni staž od 20 do 25 godina - 11 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zdk-zps-101: at ostvareni radni staž (godina) = 20 godina both čl. 101 st. 2 tač. f and čl. 101 st. 2 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685). tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only. The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'. Not modelled: čl. 101 st. 2 tač. i (increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value); čl. 101 st. 2 tač. m (increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart); čl. 101 st. 2 tač. p (an increase for mothers of a child up to seven, measured by the child's age, adding to the band); čl. 101 st. 1 (a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zdk-zpug-114",
       "pair": [
         "čl. 114 st. 2",
