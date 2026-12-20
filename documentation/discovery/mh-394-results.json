@@ -10390,6 +10390,111 @@
       "known": []
     },
     {
+      "id": "sbk-zg-59",
+      "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
+      "module": "BihLaw.Discovery.SbkZg59",
+      "rules": 3,
+      "features": [
+        {
+          "field": "odobrenje",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 59 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 59 st. 5",
+          "status": "unsupported",
+          "why": "a procedure for buildings that departed from their permit, not an outcome on the entry; the departure is a fact the schedule does not model"
+        },
+        {
+          "article": "čl. 59 st. 6",
+          "status": "unsupported",
+          "why": "the procedure and proofs for the document of st. 3, not a rule on the entry"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 59 st. 2",
+                "čl. 59 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "odobrenje": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 59 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "odobrenje": false
+                },
+                "point": [
+                  27171
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 59 st. 2",
+                "čl. 59 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "odobrenje": true
+                },
+                "point": [
+                  27171
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 59 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "odobrenje": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zps-101",
       "title": "SBK Zakon o policijskim službenicima čl. 101 st. 2 tač. b: the increase of a police officer's annual leave by years of service (radni staž)",
       "module": "BihLaw.Discovery.SbkZps101",
