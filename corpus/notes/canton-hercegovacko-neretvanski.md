@@ -1,7 +1,8 @@
 # Notes on single acts: Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija
 
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
-for kinds of act in `corpus/conventions/` (the canton's higher education law: `corpus/conventions/education.md`, MH-202).
+for kinds of act in `corpus/conventions/` (the canton's higher education law: `corpus/conventions/education.md`, MH-202; its internal affairs law:
+`corpus/conventions/internal-affairs.md`, MH-206).
 Each section names its acts' directories under `corpus/`.
 
 ## Zakon o gradnji (MH-208)
@@ -65,3 +66,38 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-gradnji`
   dnevnik' (čl. 19 st. (3) tač. f)), 'znanstvenui' (čl. 22 st. (2)), 'Uredbu' (čl. 32 st. (2)), 'gradlištu' (čl. 58
   tač. a)), 'građevinog' (čl. 67 st. (1) tač. b), čl. 75 st. (5)), 'pet godine' (čl. 69 st. (3)), 'oštećnja' (čl. 75
   st. (1) tač. d)).
+
+## Internal affairs law (MH-206)
+
+The HNK Zakon o unutrašnjim poslovima (`canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona`;
+the Ministry's unofficial consolidated text to 6/08 with 5/22 and 12/25 applied), read for the candidate search. Its base is
+not a gazette text: before a finding rests on a provision the consolidation alone gives (anything but čl. 17 item 10, 19, 19a
+second paragraph, 19b item 4, 19c fourth paragraph, 19f, 19g, 19gg, 19i, 19j, 19k and 61 third paragraph, which the
+transcribed amending laws wrote), say so in the finding, as the issues 2/98 … 6/08 were not read. As printed and worth a
+reader's eye:
+
+- čl. 75 first paragraph sets the number of attendees, duration and curriculum of 'kurseva za policajce iz člana 73.'; the
+  course is in čl. 74 (čl. 73 is the minister's training plan). čl. 3 second and third paragraphs cite 'članom 2. stav 1. tačke
+  1. do 5.' and 'tačka 6.' where čl. 2 has one paragraph. 19j third paragraph cites 'članka 19.b) stavak 3. točka 4.' (19b, third
+  paragraph, item 4).
+- The police commissioner's retirement: 12/25 deleted the first indent of 19gg third paragraph (relief at 65 years of age or 40
+  years of insurance) and added čl. 61 third paragraph (čl. 61 first paragraph item 1, employment ends at 65 years or 40 years of
+  pensionable service, does not apply to the commissioner and the deputy), and 19f now limits the Board's proposal of dismissal
+  to čl. 61 items 2 to 6; 19c fifth paragraph still bars appointing a person who at the start of the term meets the conditions
+  for retirement.
+- Vacancy: 19j second paragraph has the deputy take over when the commissioner cannot act 'zbog isteka mandata, razrješenja …';
+  12/25 deleted 'isteka mandata' from 19k first and second paragraphs (the head of the uniformed police, then an acting
+  commissioner, when both the commissioner and the deputy cannot act), so the expiry of both terms is no longer a case of 19k.
+  19k fourth and fifth paragraphs require the acting commissioner to hold the rank of chief inspector, or independent inspector
+  with three years in that rank; 19c fourth paragraph (12/25) requires of a candidate for commissioner or deputy three years in
+  managing positions ('inspektor ili viša') and the rank of chief inspector, and 19i fourth paragraph applies the
+  commissioner's rules on selection and dismissal to the deputy.
+- 19g (5/22) lets the Board propose 'jednog ili više kandidata' and repeats the procedure if the government accepts none; 19gg
+  second paragraph (5/22) ends the dismissal procedure if the government disagrees with the proposal. 19d, 19e and 19h still
+  speak of EUPM (consultation, an advisory member, approval of nominations), and 19c second paragraph of its non-cooperation
+  reports; 12/25 deleted only the EUPM ground for dismissal in 19f.
+- Detention: čl. 32 second paragraph (release after 24 hours if not brought before a judge) and čl. 33 item 1 (the form states
+  a period 'ne duži od 24 sata'); čl. 35 (family informed within 24 hours, extendable by the investigating judge).
+- čl. 56 second paragraph lets the minister employ without a public advertisement; čl. 63 raises the salary funds by 30%,
+  applied from a day the government sets (čl. 79a); čl. 63a counts 12 months of operational service as 16 months of
+  insurance; čl. 79 sets deadlines of 15 days and two months from the law's entry into force (1998).
