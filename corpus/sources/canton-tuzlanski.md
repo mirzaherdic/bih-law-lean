@@ -130,3 +130,40 @@ Quirks:
   'od 2) do 27)' that 7/11 prints in Cyrillic.
 - vladatk.gov.ba/zakoni-tk links 8/10 and 7/11 only; montk.gov.ba ('Visokoškolsko obrazovanje – propisi', read 2026-12-20) lists the law
   as '9/08, 8/10 i 7/11', without 13/24.
+
+## Tuzlanski kanton: health care laws (MH-168)
+
+Roadmap phase 5, Tuzlanski kanton, health. Recipe: `scripts/corpus/tk_health.py` (reads the issues with
+`tk_education.py`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona.json`
+(3 edits). Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o zdravstvenoj zaštiti Tuzlanskog kantona | Službene novine TK 12/25 (item 689, pp. 1433–, Serbian edition, Cyrillic; Assembly, 29. 7. 2025, Broj: 01-02-174-17/25), 2/26 (item 135, Croatian; Zakon o izmjenama i dopuni, 29. 1. 2026, Broj: 01-02-56-4/26) | **Ingested**, 2/26 applied (čl. 80 st. (4) replaced, st. (5) deleted; 'članak 140. stavak (2),' inserted into čl. 220); 223 articles, 1 111 norms |
+| Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla (later 'Univerzitetski klinički centar Tuzla') | register 1997 (entry 15; the register's page column reads 7/161), amending laws in the registers of 1998 (entry 5) and 2002 (item 89) | Not ingested: filed as a follow-up. Whether it still applies is open: 12/25 čl. 221 st. (2), (3) keeps the UKC's status 'until the founding rights are taken over' and names no law it repeals; the Assembly repealed its *decision* on taking over the founding rights in 9/23 (item 597). 1997–2002 issues are old scans or YU-font pages, not read |
+| Zakon o preuzimanju prava osnivača prema RO Zavod za zdravstvenu zaštitu | register 1997 (entry 6) | Not ingested: repealed by the Zakon o prestanku važenja … 2/14 (item 116) |
+| Zakon o preuzimanju dijela osnivačkih prava i obaveza nad Centrom za rehabilitaciju ovisnika o psihoaktivnim supstancama Smoluća | register 2012 (item 571) | Not ingested: filed as a follow-up with the UKC law (a founder's law on an institution; whether the centre is a health institution was not read) |
+| Zakon o Zavodu zdravstvenog osiguranja (Tuzlanskog kantona) | register 1999 (item 304), amended 7/15 (item 384), 14/16 (item 979) | Not ingested: health insurance, not health care; filed as a follow-up |
+
+Files (`https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`): 2025/Sluzbene_novine_TK_BR_12-2025.pdf (12/25),
+2026/Sluzbene_novine_TK_BR_2-2026.pdf (2/26); both with a text layer and ToUnicode maps (`pdf_text.py` reads them as
+printed).
+
+How the current version was found: the Assembly's chronological registers 1994–2025 (all linked on the page now,
+2014 included) searched for law titles with 'zdravstv', 'bolnic', 'apotek', 'ljekarn', 'lijek', 'pacijent', 'zarazn',
+'medicin', 'klini', 'lječilišt' and their Cyrillic forms, and for 'preuzimanj', 'prestanku važenja', 'osnivačkih prava'
+(founder laws of health institutions); the text of the issues 12/25–18/25 and 1/26–14/26 (15/26 and later return 404 on
+2026-12-20) searched for 'zdravstvenoj zaštiti' / 'здравственој заштити'. The register of 2025 lists the law ('Zakon o
+zdravstvenoj zaštiti Tuzlanskog kantona 12/1433'); 2/26 is the only act that amends it; the bylaws of 2026 cite it as
+'12/25' (1/26, 3/26, 8/26). Health care in the canton is otherwise governed by the FBiH laws (12/25 cites the Zakon o
+zdravstvenoj zaštiti Federacije BiH, čl. 57, 58) and by Government and Assembly decisions and ministerial rulebooks, not
+laws (e.g. the Pravilnik o zdravstvenom savjetu Ministarstva zdravstva TK, amended in 12/23; decisions on co-payments, on networks,
+on the founding rights of the Opšta bolnica Gračanica 7/15, 8/21).
+
+Quirks: 12/25 does not divide words at a line end; every line-end hyphen joins a compound ('здравствено-' /
+'статистичке'), so all are kept (22). The layout step leaves the first division title 'I ОСНОВНЕ ОДРЕДБЕ' under the act's
+title (Cyrillic capitals with no full stop, which `fetch_act.split_articles` does not take for a title there) and the
+three sentence-case section titles of division VIII at the end of the article before; `tk_health.py` corrects both. Three
+penal items whose reference the layout broke before an article number are rejoined (`rejoin`). Kept as printed: the
+repeated paragraph numbers of čl. 201 and 207, the lists that skip a letter (čl. 158, 161), Latin look-alike letters
+inside Cyrillic words ('лицa', 'oвисности') and the slips listed in `meta.json`.

@@ -1,0 +1,11 @@
+[
+  {"op": "replace_paragraph", "by": "2/26 čl. 1", "article": "čl. 80", "paragraph": 4,
+   "expect": "(4) Успостављање војних амбуланти",
+   "text": "(4) Iznimno, ambulante koje su uspostavljene za potrebe Oružanih snaga Bosne i Hercegovine - locirane na području Tuzlanskog kantona, kao i ambulante na lokaciji JP Međunarodnog aerodroma Tuzla, dužne su ispunjavati uvjete za obavljanje zdravstvene djelatnosti, o čemu ministar zdravstva donosi rješenje sukladno Pravilniku o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama („Službene novine Federacije BiH”, br. 5/20 i 1/26)."},
+  {"op": "delete_paragraph", "by": "2/26 čl. 1", "article": "čl. 80", "paragraph": 5,
+   "expect": "(5) Успостављање амбуланте на локацији"},
+  {"op": "replace", "by": "2/26 čl. 2", "article": "čl. 220", "paragraph": 1,
+   "old": "члана 131. став (1) и став (2), члана 142.", "new": "члана 131. став (1) и став (2), članak 140. stavak (2), члана 142.",
+   "count": 1,
+   "note": "'u četvrtom redu iza riječi „i stavak (2),”': the fourth printed line of čl. 220 in 12/25 is '(5), члана 129. став (3), члана 131. став (1) и став (2), члана'; the Croatian amending law quotes the Serbian 'и став (2),' in its own words"}
+]
