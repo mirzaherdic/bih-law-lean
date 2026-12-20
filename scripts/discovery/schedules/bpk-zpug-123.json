@@ -1,0 +1,128 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+  "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+  "version": "the corpus text of the official consolidated text 7/13 with 16/13, 6/15, 7/17, 8/22, 11/24 and 7/26 applied (čl. 109 as 7/26 replaced it, in force 12. 6. 2026; čl. 123 st. 1 is 7/13 text, no amending law touched it)",
+  "id": "bpk-zpug-123",
+  "module": "BpkZpug123",
+  "title": "BPK Zakon o prostornom uređenju i građenju čl. 109 st. 1 tač. b and čl. 123 st. 1: whether a montage object needs a building permit, by whether it is temporary, whether its area is up to 12 m2, and the days it is to be used from its placing",
+  "situation": {
+    "name": "MontageObject",
+    "doc": "A montage object (montažni objekat, a kiosk of finished construction among them) to be placed on a parcel for which the conditions of čl. 109 st. 2 are met (property relations settled, location information or urban planning consent obtained, a design with the staking study, staking done by the authorised body), by whether it is a temporary montage object, whether its area is up to 12 m2, and the whole days it is to be used from its placing."
+  },
+  "measures": [
+    {
+      "field": "dani",
+      "name": "dani korištenja od postavljanja",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 123 st. 1",
+        "quote": "privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "privremeni",
+      "kind": "bool",
+      "name": "privremeni montažni objekat",
+      "evidence": {
+        "article": "čl. 123 st. 1",
+        "quote": "privremeni montažni objekti"
+      }
+    },
+    {
+      "field": "do12",
+      "kind": "bool",
+      "name": "montažni objekat ili kiosk gotove konstrukcije površine do 12 m2",
+      "evidence": {
+        "article": "čl. 109 st. 1 tač. b",
+        "quote": "postavljanje montažnih objekata i kioska gotove konstrukcije površine do 12 m2"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PermitNeed",
+    "doc": "whether the object may be placed without a building permit, or only on the basis of a building permit for temporary buildings",
+    "values": [
+      {
+        "ctor": "bezOdobrenja",
+        "label": "nije potrebno"
+      },
+      {
+        "ctor": "odobrenjePrivremene",
+        "label": "samo na osnovu odobrenja za građenje za privremene građevine"
+      }
+    ]
+  },
+  "no_domain_why": "the general rule for building without a permit is čl. 108 st. 1 (outside); neither čl. 109 nor čl. 123 names a domain of montage objects it undertakes to decide in full, so a gap search here would only list the objects čl. 108 st. 1 governs",
+  "rules": [
+    {
+      "cite": "čl. 109 st. 1 tač. b",
+      "norm": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-109-1-tb",
+      "given": [
+        [
+          "do12",
+          true,
+          "postavljanje montažnih objekata i kioska gotove konstrukcije površine do 12 m2"
+        ]
+      ],
+      "when": [],
+      "out": "bezOdobrenja",
+      "evidence": "b) postavljanje montažnih objekata i kioska gotove konstrukcije površine do 12 m2."
+    },
+    {
+      "cite": "čl. 123 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju#cl-123-1",
+      "given": [
+        [
+          "privremeni",
+          true,
+          "privremeni montažni objekti"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "dani",
+          90
+        ]
+      ],
+      "out": "odobrenjePrivremene",
+      "evidence": "Građevine za potrebe sajmova i javnih manifestacija, te privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na osnovu odobrenja za građenje za privremene građevine."
+    }
+  ],
+  "readings": [
+    "Every situation is a montage object (the subject both rules share: 'montažnih objekata i kioska gotove konstrukcije', 'privremeni montažni objekti'), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 109 st. 1 tač. b names them together.",
+    "The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 109 st. 1 tač. b names an area, one bound ('gotove konstrukcije površine do 12 m2', read as covering both montage objects and kiosks). No unit is converted.",
+    "The situation type is restricted to objects for which the conditions of čl. 109 st. 2 are met ('Radovi iz prethodnog stava mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi …'): without them čl. 109 st. 1 allows nothing. The restriction applies to every rule alike.",
+    "The days are whole calendar days of intended use counted from the placing ('koji će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 123 st. 1 names; čl. 109 st. 1 tač. b names no duration, so it reaches objects of any intended use.",
+    "The outcomes exclude each other for one object (Outcomes.exact): čl. 109 st. 1 tač. b says the building permit is not needed (the object may be placed without one); čl. 123 st. 1 says the object may be placed only on the basis of a building permit for temporary buildings ('samo', a prohibition of placing it without one).",
+    "Neither rule names the other as its exception: čl. 108 st. 1 excepts the cases of čl. 109 from the duty to have a building permit for 'Građenju nove i rekonstrukciji postojeće građevine', but čl. 123 st. 1 names no exception, and čl. 109 st. 1 tač. b names no exception for temporary objects. The urban planning consent čl. 109 st. 2 requires is not said to be valid as a building permit (unlike ZDK čl. 114 st. 2, schedule zdk-zpug-127)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 123 st. 1",
+      "quote": "Građevine za potrebe sajmova i javnih manifestacija",
+      "status": "unsupported",
+      "why": "buildings for fairs and public events are another subject than montage objects (not in the situation type); read by hand against čl. 109 st. 5 tač. e (up to 90 days, no permit), see the MH-191 leads file"
+    },
+    {
+      "article": "čl. 108 st. 1",
+      "quote": "Građenju nove i rekonstrukciji postojeće građevine može se pristupiti samo na osnovu pravosnažnog odobrenja za građenje",
+      "status": "unsupported",
+      "why": "the general duty to have a building permit, with čl. 109 as its express exception ('osim u slučajevima iz člana 109. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 123, so it is not a value of this schedule"
+    },
+    {
+      "article": "čl. 109 st. 5 tač. j",
+      "quote": "reklamnog panoa površine do 12 m2",
+      "status": "unsupported",
+      "why": "advertising panels are not montage objects; čl. 123 st. 3 leaves the approval of 'postavljanje reklamnih panoa' to the local self-government units' decisions"
+    }
+  ],
+  "known": []
+}

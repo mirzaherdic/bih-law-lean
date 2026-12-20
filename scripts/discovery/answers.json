@@ -168998,5 +168998,134 @@
         }
       ]
     }
+  },
+  "bpk-zpug-123": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                91
+              ],
+              "čl. 109 st. 1 tač. b",
+              "čl. 123 st. 1"
+            ],
+            [
+              [
+                91
+              ],
+              "čl. 123 st. 1",
+              "čl. 109 st. 1 tač. b"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c109_1_b": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c123_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c109_1_b c123_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c123_1 c109_1_b": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                91
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
   }
 }
