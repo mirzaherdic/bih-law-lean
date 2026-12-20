@@ -1,0 +1,189 @@
+{
+ "issue": "MH-207",
+ "kind": "sweep",
+ "title": "Find candidates: Hercegovačko-neretvanski kanton internal affairs law (Zakon o unutrašnjim poslovima, the Ministry's consolidation to 6/08 with 5/22 and 12/25), within the act and against the FBiH laws and the FBiH Constitution that bind the canton; the canton's Zakon o policijskim službenicima is not in corpus/ (MH-784, MH-785; search MH-791)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "e2d23abb2b7c15cd53802f283751d3b47b47471f3f6bcf0022decdd972b97cc3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUP čl. 1–80 (all, with 19a–19k, 19ee, 19gg, 60a, 63a, 68a, 79a; 79b repealed) and the Dodatak (Etički kodeks)",
+     "FBiH Zakon o unutrašnjim poslovima čl. 1, 3, 6, 14, 38, 65–69, 96",
+     "FBiH Zakon o upravnom postupku čl. 27–35",
+     "FBiH Zakon o organizaciji organa uprave čl. 1, 2, 51, 52, 83–86",
+     "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 2, 33–35, 39–41, 48",
+     "FBiH Zakon o radu čl. 1, 20a; Uredba o postupku prijema u radni odnos u javnom sektoru čl. 1, 5",
+     "FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1–3, 12",
+     "Ustav FBiH čl. IV.C.10 st. 1–2, V.1, IX.7, IX.11a"
+    ],
+    "findings": [
+     "BIH-0780"
+    ],
+    "related": [
+     "BIH-0404",
+     "BIH-0405",
+     "BIH-0406",
+     "BIH-0390",
+     "BIH-0748",
+     "BIH-0401",
+     "BIH-0403",
+     "BIH-0050",
+     "BIH-0761"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Every entry read in order, scope, aliases, definitions and transitional articles first; the act compared within itself and with the federal provisions and the FBiH Constitution that bind the canton (listed), the USK, ZDK, BPK and SBK interior-law findings read as controls. Candidate: BIH-0780 (čl. 8, the federal minister's interim decision applies 'do odluke Vlade Federacije', vs FBiH Zakon o unutrašnjim poslovima čl. 6 st. 1–2, until the Constitutional Court's decision; rests on the consolidation's text). Read and dropped with reasons in the leads file: čl. 17 st. 3 tač. 10 (12/25 deleted the exception for the commissioner's staff) vs 19b st. 3 tač. 3–4, 11 st. 4, 62 st. 1, 69 st. 2 (specialis for the commissioner's rules), čl. 61 tač. 2–6 vs 19f/19gg (specialis), 19gg st. 2 vs st. 3 (both can be honoured), čl. 40 st. 4 vs st. 1–2 (the article's own ordering clause), 41 st. 3 vs 40 st. 3 (specialis), 19j/19k after 12/25 (residual 'pravnog razloga'), 63a (FBiH ZPIO čl. 34 allows it), 61 st. 1 tač. 1 vs ZPIO čl. 40, 56 st. 2 vs Zakon o radu čl. 20a (ministries not listed), čl. 16 st. 1 (1991 census as the Constitution says), čl. 7, 8, 14, 45, 52 as BIH-0404–0406, 19d–19e as BIH-0401/0403."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUP čl. 16, 19a–19k, 26 st. 9, 59–61, 67–69, 77, 78 against the HNK Zakon o policijskim službenicima (9/07 … 12/25)",
+     "ZUP čl. 2 tač. 6, čl. 12 tač. 17 against the state laws on aliens, identity cards, residence and border control (not in corpus/)"
+    ],
+    "issue": "MH-791",
+    "note": "The canton's police officials law is not in corpus/ (MH-784 ingests it, MH-785 extracts it), so the pair (commissioner and deputy, ranks, end of employment, suspension, discipline, probation, 19c st. 4 'pozicija inspektora' against the ranks) was not compared; nor were the state laws behind čl. 2 tač. 6 and 12 tač. 17 (a competence question, candidate only, cf. BIH-0400). MH-791 (blocked by MH-785) does both, ingesting or filing the state laws."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUP čl. 55, 56, 57, 58, 59, 60a, 61, 67, 68, 69, 70 against the FBiH Zakon o državnoj službi and Zakon o namještenicima u organima državne službe (not in corpus/)"
+    ],
+    "issue": "MH-792",
+    "note": "čl. 55 leaves the staff's employment to the laws on civil servants and employees of cantonal bodies; the FBiH civil service laws that bind cantonal bodies are not in corpus/. MH-792 ingests them and compares these articles (or files the comparison)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZUP čl. 31 st. 2, 32 st. 1–2, 33, 35 against the FBiH Zakon o krivičnom postupku (not in corpus/; MH-92)"
+    ],
+    "issue": "MH-96",
+    "note": "The detention articles (24 hours, the form, appeal to the court, notice to the family extendable by the investigating judge) need the FBiH ZKP, which MH-92 ingests; MH-96, the criminal procedure candidate search, was asked by a comment to read them against it."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 2, 12, 17 st. 3, 19b st. 3, 39 st. 1, 68, 78 (lists)",
+     "ZUP čl. 19f st. 2 (eighth indent), 19gg st. 1–3, 61 st. 1–3",
+     "ZUP čl. 19j st. 2, 19k st. 1–2, 4–5",
+     "ZUP čl. 40 st. 3–4, 41 st. 3",
+     "ZUP čl. 62 st. 1, 69 st. 2, 11 st. 4, 17 st. 3 tač. 10, 19b st. 3 tač. 3–4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Read for categories that two norms map to values. The lists (competences, the minister's and commissioner's tasks, means of force, severe breaches, bylaws) sort nothing. The category-shaped provisions: the grounds for the commissioner's removal (19f, 19gg, 61: the Board's route is a strict subset of čl. 61's situations, specialis; 19gg st. 2 and st. 3 can both be honoured), who leads the Police Administration (19j–19k: one outcome per combination of who cannot act, the residual 'pravnog razloga' closing the list), the acting commissioner's rank (19k st. 4–5: eligibility permissions, which never collide), firearms (40 st. 3–4 ordered by st. 1's own clause, 41 st. 3 specialis), and the minister's against the commissioner's personnel decisions (specialis for the commissioner). No category gets two outcomes from two norms that no priority rule orders, so there is nothing for a finite-case search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 16 st. 3, 19a st. 2, 19c st. 4–5, 19e st. 1–2, 19g st. 1, 19gg st. 1, 3, 19k st. 1, 4–6, 8, 32 st. 2, 33, 34 st. 2, 4, 35, 42 st. 2–3, 61 st. 1 tač. 1, 63, 63a, 64 st. 2, 74 st. 1, 77 st. 2, 4, 79 st. 1–2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "No group: each measure is named by one provision, or the numbers are outcomes (time limits, terms of office, durations, the 24 hours of detention, percentages of pay), not conditions sorting cases. The one comparison of a measure with a threshold that sorts (19gg st. 3: a prison sentence of '6 mjeseci ili stroža') stands alone; 19k st. 5 (three years in the rank) is one eligibility permission; 61 st. 1 tač. 1 (65 years or 40 years of pension service) one rule, whose only other provision (61 st. 3) names persons, not a band. The time limits of 19g, 19gg, 19k st. 6 and 42 st. 2–3 run on separate stretches that can all be met. Nothing for a schedule."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1–80 (all, with 19a–19k, 19ee, 19gg, 60a, 63a, 68a, 79a; 79b repealed) and the Dodatak (Etički kodeks)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Every joined condition and in-text reference read. 19gg st. 3 (sixth indent, 'invalid I. kategorije') matches FBiH ZPIO čl. 48 st. 3 and can hold; the EUPM provisions (19c st. 2, 19d st. 2, 19e st. 1, 19h) could hold during its mandate (spent, not dead); 61 st. 3 and 19j–19k can apply. The references čl. 3 st. 2–3 ('član 2. stav 1. tačke 1. do 5.', čl. 2 has one paragraph), 75 st. 1 ('iz člana 73.' for the course of čl. 74) and 19j st. 3 are slips for the lint, not findings. No rule whose own conditions can never hold."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 16 st. 3, 19g st. 1, 19gg st. 1, 19j st. 4, 19k st. 6, 32 st. 2, 33, 35, 42 st. 2–3, 77 st. 4, 79 st. 1–2, 79a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Every time limit dated to the act that wrote it. čl. 79 st. 1–2 (15 days and two months from the law's entry into force in 1998) could be met; 5/22 and 12/25 added no item under čl. 78 and no bylaw with a period, so the BIH-0517/0718 pattern does not arise; the seven days of 19g and 19gg run from the Board's proposal, the three days of 19k st. 6 from the prevention of all three officers; the detention form (čl. 33) and the 24 hours (čl. 32, 35) can be met; 42 st. 2–3 run from each person's own knowledge. The EUPM consultation (19d st. 2) is limited to its mandate. No duty that a situation in its scope cannot meet."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona"
+    ],
+    "note": "definitions.py: 0 definitions (3 aliases), no circle, no pair. Read by hand: čl. 24 st. 1 ('policajac'), 26 st. 1–3 ('ovlaštena službena lica', the rulebook naming who they are), 40 st. 2 ('smrtonosna sila'), 19c st. 4 ('rukovodna pozicija u policiji' as 'poziciju inspektora ili višu', used for 'rukovodnim pozicijama' in the same paragraph): one definition per term in one scope, each with a meaning; whether 'inspektor' names a post or a rank is read against the police officials law in MH-791. No unsatisfiable or indeterminate definition."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1, 19j–19k, 19f–19gg, 61, 69, 79 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Express domain (čl. 1: internal affairs, the Ministry's organisation, its management, the police, authorised officials, cooperation, employment, discipline, training) read against the provisions. Who leads the Police Administration has an outcome in every combination (19j, 19k st. 1–2, with 'drugog stvarnog ili pravnog razloga' covering the expiry of terms 12/25 struck out); a rejected candidate list (19g st. 2) and a refused dismissal (19gg st. 2) have outcomes; čl. 79 st. 4 sends matters the law does not regulate to the federal and cantonal laws. No situation of the express domain without an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1–80 (all, with 19a–19k, 19ee, 19gg, 60a, 63a, 68a, 79a; 79b repealed) and the Dodatak (Etički kodeks)",
+     "FBiH Zakon o unutrašnjim poslovima čl. 102, 103"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "One act in three layers: the consolidation to 6/08 (base 2/98, in force on publication, čl. 80; dates of 4/01 … 6/08 not read), 5/22 (in force 2. 7. 2022) and 12/25 (in force 14. 8. 2025); čl. 79b repealed by 5/22. The intra-act pairs read are of one act and govern together today (the 12/25 changes of čl. 17, 19f, 61 and 19k read on the current text). BIH-0780: HNK čl. 8 (base text, untouched by 5/22 and 12/25) and FBiH 81/14 čl. 6 (in force on the eighth day after publication, čl. 103; it replaced 49/05 and 75/13, čl. 102) govern together since 81/14 took effect. The EUPM provisions are spent by their own terms (19d st. 2, 19e st. 1, 19h). No pair that cannot govern at the same time."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZUP čl. 16 st. 1, 19 (Kolegij), 19e st. 1, 19i st. 2, 19d st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: the Board's seven members are two Ministry and five civil-society representatives (2 + 5 = 7), the persons of 19c st. 2–3 excluded; the commissioner and deputy from different constituent peoples; the Kolegij by office; the 1991-census rule is one proportional target. Each body's rules can be met together."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 1–80 (all, with 19a–19k, 19ee, 19gg, 60a, 63a, 68a, 79a; 79b repealed) and the Dodatak (Etički kodeks)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-207-hnk-internal-affairs.md"
+    ],
+    "note": "Read in full: apart from the composition rules, the act lays no several duties on parts of one whole (čl. 63's 30% is one increase of one fund; čl. 64 st. 2 and 65 are single entitlements)."
+   }
+  ]
+ }
+}
