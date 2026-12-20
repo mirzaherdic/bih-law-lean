@@ -1,0 +1,1016 @@
+[
+ {
+  "op": "replace_article",
+  "by": "5/11 čl. 1",
+  "article": "čl. 86",
+  "expect": "(1) U roku od tri mjeseca",
+  "paragraphs": [
+   "(1) Vlada Kantona imenuje Komisiju za pripremu Odluke o diobnom bilansu opreme i sitnog inventara između Ministarstva i Uprave policije.",
+   "(2) Uputstvo o načinu provođenja diobnog bilansa donosi Vlada Kantona.",
+   "(3) Odluku o diobnom bilansu iz stavka (1) ovog članka donosi Vlada Kantona."
+  ],
+  "note": "5/11 čl. 1: 'članak 86. mijenja se i glasi' with three paragraphs and no title; the title '(Raspodjela sredstava)' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "5/11 čl. 2",
+  "article": "čl. 88",
+  "old": "proračunske 2011. godine",
+  "new": "proračunske 2012. godine"
+ },
+ {
+  "op": "replace",
+  "by": "14/11 čl. 1",
+  "article": "čl. 88",
+  "old": "proračunske 2012. godine",
+  "new": "proračunske 2013. godine"
+ },
+ {
+  "op": "replace",
+  "by": "2/12 čl. 1",
+  "article": "čl. 33",
+  "old": "d) da ima najmanje tri godine radnog iskustva u činu glavnog inspektora ili višem činu;",
+  "new": "d) da ima čin glavnog inspektora",
+  "note": "2/12 čl. 1: 'točka d) mijenja se i glasi: “d) da ima čin glavnog inspektora”.' The new item ends without a semicolon, as printed. The article has no numbered paragraph; 2/12 calls its text 'stavak (1)'."
+ },
+ {
+  "op": "replace",
+  "by": "2/12 čl. 2",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "expect": "(2) Članovi su:",
+  "old": "državni službenik iz Uprave policije",
+  "new": "policijski službenik koji ima čin višeg inspektora ili viši čin"
+ },
+ {
+  "op": "replace",
+  "by": "2/12 čl. 3",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "expect": "(1) Članovi Odbora",
+  "old": "Članovi Odbora moraju",
+  "new": "Članovi Odbora iz reda građana moraju",
+  "note": "2/12 čl. 3: 'iza riječi “Odbora” dodaju se riječi “iz reda građana”'."
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 1",
+  "article": "čl. 88",
+  "old": "proračunske 2013. godine",
+  "new": "прорачунске 2014. године",
+  "note": "8/13 (Serbian edition) quotes the words in Cyrillic: 'ријечи “прорачунске 2013. године”, замјењују се ријечима “прорачунске 2014. године.”'; the full stop inside its closing quotation mark is the article's own, which stays; the new words are in Cyrillic as printed."
+ },
+ {
+  "op": "replace",
+  "by": "10/14 čl. 1",
+  "article": "čl. 88",
+  "old": "прорачунске 2014. године",
+  "new": "прорачунске 2015. године"
+ },
+ {
+  "op": "replace",
+  "by": "9/15 čl. 1",
+  "article": "čl. 88",
+  "old": "прорачунске 2015. године",
+  "new": "буџетске 2017. године",
+  "note": "9/15 (Serbian edition) replaces 'буџетске 2015. године' by 'буџетске 2017. године'; the article read 'прорачунске 2015. године' (10/14), the same words in the other term for budget, which are replaced."
+ },
+ {
+  "op": "insert_article",
+  "by": "13/16 čl. 1",
+  "after": "čl. 18",
+  "article": {
+   "article": "čl. 18a",
+   "heading": "(Specijalna kasa)",
+   "paragraphs": [
+    "(1) Za izvršenje određenih poslova iz člana 18. stav 1. tačka b) ovog zakona formira se specijalna kasa.",
+    "(2) Iznos finansijskih sredstava potrebnih za korištenje specijalne kase utvrđuje Vlada Kantona.",
+    "(3) Finansijska sredstva za specijalnu kasu, na prijedlog policijskog komesara, osiguravaju se na budžetskoj poziciji Ministarstva, dok se ne steknu uslovi za implementaciju člana 6. ovog zakona.",
+    "(4) Na prijedlog policijskog komesara, ministar propisuje uslove, način i postupak korištenja odobrenih finansijskih sredstava, kao i druga pitanja koja su od značaja za funkcionisanje specijalne kase."
+   ]
+  },
+  "note": "13/16 čl. 1 prints the new article's heading 'Član 18 a.' (with a space); its id is čl. 18a."
+ },
+ {
+  "op": "replace",
+  "by": "13/16 čl. 2",
+  "article": "čl. 55",
+  "paragraph": 1,
+  "expect": "(1) Odbor prima",
+  "old": "sve žalbe",
+  "new": "žalbe građana i pravnih lica"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/16 čl. 2",
+  "article": "čl. 55",
+  "paragraph": 4,
+  "expect": "(4) Odbor će biti obaviješten"
+ },
+ {
+  "op": "replace",
+  "by": "13/16 čl. 3",
+  "article": "čl. 88",
+  "old": "буџетске 2017. године",
+  "new": "budžetske 2018. godine",
+  "note": "13/16 (Bosnian edition) quotes 'budžetske 2017. godine' in Latin; the article read the same words in Cyrillic (9/15)."
+ },
+ {
+  "op": "replace",
+  "by": "14/17 čl. 1",
+  "article": "čl. 88",
+  "old": "budžetske 2018. godine",
+  "new": "budžetske 2019. godine"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "Ovim zakonom se utvrđuju ",
+  "inflected": true,
+  "note": "11/18 čl. 1 (Serbian edition): in the provisions it lists, 'ријечи “полицијски комесар”, у одређеном падежу, замјењују се ријечима “директор Управе полиције”, у одговарајућем падежу': the case forms of the Croatian base ('policijskog komesara', 'policijskom komesaru'; 'Policijski komesar' at a sentence's start) are replaced by the Cyrillic words in the same case, which 11/18 does not print (inflected)."
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Zahtjev za proračunsk"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Kada ocijeni da se pr",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Način i obim pružanja",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Dio Pravilnika o unut",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Osnovne organizacione",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Ukoliko ne postoje od",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 18a",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Finansijska sredstva ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 18a",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Na prijedlog policijs",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Prema osnovnim organi"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 19",
+  "paragraph": 5,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 3,
+  "word": true,
+  "expect": "(5) Prema Upravi policije",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 19",
+  "paragraph": 5,
+  "old": "policijskom komesaru",
+  "new": "директору Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Policijski komesar ru",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Policijski komesar od",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 3,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) U rukovođenju Upravom"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 4,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Policijski komesar mo",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 3,
+  "word": true,
+  "expect": "(1) Ukoliko policijski ko"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 3,
+  "word": true,
+  "expect": "(2) Za vrijeme dok mijenj",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 3,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Ukoliko je i načelnik"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Ukoliko policijskom k",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 4,
+  "old": "policijskom komesaru",
+  "new": "директору Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "POLICIJSKOG KOMESARA",
+  "new": "ДИРЕКТОРА УПРАВЕ ПОЛИЦИЈЕ",
+  "count": 31,
+  "inflected": true,
+  "note": "11/18 čl. 1: 'у називу Поглавља V' and 'у називу Поглавља VI': the chapter titles, printed in capitals ('… I SMJENA POLICIJSKOG KOMESARA', 'DISCIPLINSKA ODGOVORNOST POLICIJSKOG KOMESARA'), carried by the 25 articles of Poglavlje V and the 6 of Poglavlje VI."
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Nezavisni odbor je ti",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 32",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Odluka o izboru, prij",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "Odjeljak B. - Postupak izbora i imenovanja policijskog komesara",
+  "new": "Odjeljak B. - Postupak izbora i imenovanja директора Управе полиције",
+  "count": 9,
+  "inflected": true,
+  "note": "11/18 čl. 1: 'у називу Одјељка Б., … Ц., … Д.': the section titles of Poglavlje V."
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 33",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "Za radno mjesto policijsk",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Izbor policijskog kom",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 2,
+  "word": true,
+  "expect": "(2) Postupak odabira poli",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 35",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 35",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Konkurs za radno mjes",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 35",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Konkurs sadrži:\na) op",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Ukoliko ministar ne u",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 41",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) U roku od 30 dana, od",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Policijski komesar da",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "Odjeljak C. - Praćenje rada policijskog komesara",
+  "new": "Odjeljak C. - Praćenje rada директора Управе полиције",
+  "count": 4,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 42",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 42",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "Mandat policijskog komesa",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 43",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 43",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Nezavisni odbor sačin",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Nezavisni odbor predl",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "policijskom komesaru",
+  "new": "директору Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "2) Ministar predlaže godi",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "old": "policijskom komesaru",
+  "new": "директору Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Na temelju prijedloga",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 44",
+  "paragraph": 4,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Policijski komesar mo",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 4,
+  "word": true,
+  "expect": "(1) U svrhu pripreme prij",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "Odjeljak D. - Postupak smjene policijskog komesara",
+  "new": "Odjeljak D. - Postupak smjene директора Управе полиције",
+  "count": 2,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 46",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Nezavisni odbor i/ili",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 47",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Ukoliko postoji jedan",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Kad Vlada Kantona pri",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 48",
+  "field": "heading",
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 48",
+  "paragraph": 1,
+  "old": "Policijski komesar",
+  "new": "Директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "Policijski komesar je dis",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 48",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Organi disciplinskog ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) Nezavisni odbor prima",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Ukoliko Odbor za žalb",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 51",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Ukoliko Nezavisni odb",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 51",
+  "paragraph": 5,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(5) Ukoliko Nezavisni odb",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 53",
+  "paragraph": 3,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(3) Disciplinski tužitelj",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 53",
+  "paragraph": 4,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(4) Prvostepeni i drugost",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 63",
+  "paragraph": 2,
+  "old": "policijski komesar",
+  "new": "директор Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Odluku o visini dodat"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 68",
+  "paragraph": 2,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(2) Priznanja, pohvale i ",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 1",
+  "article": "čl. 84",
+  "paragraph": 1,
+  "old": "policijskog komesara",
+  "new": "директора Управе полиције",
+  "count": 1,
+  "word": true,
+  "expect": "(1) U roku od tri mjeseca",
+  "inflected": true
+ },
+ {
+  "op": "absent",
+  "by": "11/18 čl. 1",
+  "pattern": "(?i)policijsk\\w* komesar",
+  "allow": [
+   "čl. 21"
+  ],
+  "note": "After 11/18 čl. 1 the words remain only in the title of čl. 21 ('(Ovlaštenja policijskog komesara u rukovođenju Upravom policije)'), which 11/18 does not list (it names only st. (1)–(4) of čl. 21)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/18 čl. 2",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "expect": "(1) Uprava policije ima status",
+  "text": "(1) Управа полиције има статус буџетског корисника, унутар буџетског раздjела Министарства и самостално користи средства за:\nа) плате, додатке на плату, накнаде и доприносе,\nб) путне трошкове и друге припадајуће трошкове из надлежности Управе полиције,\nц) набавку материјала и ситног инвентара,\nд) издатке за услуге превоза и горива,\nе) издатке за текуће одржавање,\nф) унајмљивање имовине, опреме и нематеријалне имовине,\nг) издатке осигурања,\nх) уговорене и друге посебне услуге,\nи) текуће трансфере и друге текуће расходе,\nј) издатке за комуникацијске, комуналне услуге и енергију објеката Управе полиције,\nк) капиталне издатке и\nл) друге припадајуће трошкове који произилазе из надлежности Управе полиције.",
+  "note": "11/18 čl. 2: st. (1) replaced, in Cyrillic as printed ('раздjела' with a Latin 'j', as printed)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/18 čl. 3",
+  "article": "čl. 62",
+  "paragraph": 3,
+  "expect": "(3) Državni službenici",
+  "text": "(3) Државни службеници и намјештеници су запосленици Министарства и Управе полиције, чији је радно-правни статус прописан Законом о државној служби у Тузланском кантону (“Службене новине Тузланског кантона”, бр. 7/17, 10/17 и 10/18)."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "11/18 čl. 3",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "expect": "(4) Namještenici"
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 3",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "expect": "(5) Radna mjesta",
+  "old": "(5) Radna",
+  "new": "(4) Radna",
+  "renumber": "Досадашњи став (5) постаје став (4)."
+ },
+ {
+  "op": "replace",
+  "by": "11/18 čl. 4",
+  "article": "čl. 88",
+  "old": "od budžetske 2019. godine",
+  "new": "од дана усвајања Буџета Тузланског кантона за 2019. годину",
+  "note": "11/18 čl. 4 quotes the words it replaces in Cyrillic ('од буџетске 2019. године'); the article read them in Latin (14/17)."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "14/18 čl. 1",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "expect": "(3) Poslove informatike"
+ },
+ {
+  "op": "replace_article",
+  "by": "14/18 čl. 2",
+  "article": "čl. 17",
+  "expect": "(1) Osnovne organizacione jedinice Uprave policije",
+  "paragraphs": [
+   "(1) Osnovne organizacione jedinice Uprave policije su:\na) Ured direktora Uprave policije;\nb) Sektor uniformisane policije;\nc) Sektor kriminalističke policije;\nd) Sektor za upravno - pravne i kadrovske poslove;\ne) Sektor za materijalno - finansijske i opće poslove;\nf) Jedinica za profesionalne standarde i\ng) Policijske uprave.",
+   "(2) Ukoliko je neophodno i adekvatnije prirodi određenih poslova, pored osnovnih organizacionih jedinica iz stava (1) ovog člana, ministar može, na prijedlog direktora Uprave policije, u Pravilniku o unutrašnjoj organizaciji Ministarstva utvrditi i druge osnovne organizacione jedinice u Upravi policije, koje će na odgovarajući način osigurati vršenje poslova i zadataka, u skladu sa članom 53. stav 2. Zakona o organizaciji organa uprave u Federaciji Bosne i Hercegovine.",
+   "(3) Unutar osnovnih organizacionih jedinica, Pravilnikom o unutrašnjoj organizaciji mogu se utvrditi unutrašnje organizacione jedinice, kako bi se na adekvatan i efikasan način osiguralo vršenje poslova iz nadležnosti osnovnih organizacionih jedinica Uprave policije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "14/18 čl. 2",
+  "article": "čl. 17",
+  "field": "heading",
+  "old": "(Unutarnja organizacija Uprave policije)",
+  "new": "(Unutrašnja organizacija Uprave policije)",
+  "note": "14/18 čl. 2 replaces the article with its title, '(Unutrašnja organizacija Uprave policije)' (Bosnian)."
+ },
+ {
+  "op": "replace_article",
+  "by": "14/18 čl. 3",
+  "article": "čl. 20",
+  "expect": "(1) Ukoliko ministar",
+  "paragraphs": [
+   "U slučaju odsutnosti ili spriječenosti za rad ministra, zamjenjuje ga sekretar ili drugi državni službenik koga ministar ovlasti."
+  ],
+  "note": "14/18 čl. 3 replaces the article with one unnumbered paragraph and the same title '(Zamjena ministra)'."
+ }
+]
