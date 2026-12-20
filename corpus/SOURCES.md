@@ -209,3 +209,4 @@ file and a row here.
 | Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
+| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
