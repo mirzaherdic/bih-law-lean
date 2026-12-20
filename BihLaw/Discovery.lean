@@ -92,6 +92,8 @@ import BihLaw.Discovery.ZbankeRs111
 import BihLaw.Discovery.ZdkOs53
 import BihLaw.Discovery.ZdkSs97
 import BihLaw.Discovery.ZdkZps101
+import BihLaw.Discovery.ZdkZpug114
+import BihLaw.Discovery.ZdkZpug127
 import BihLaw.Discovery.ZdkZup31
 import BihLaw.Discovery.Zjn108
 import BihLaw.Discovery.Zjn14

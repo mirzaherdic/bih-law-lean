@@ -40592,5 +40592,461 @@
     "explanation": "Found in MH-180 (Zeničko-dobojski kanton internal affairs candidate search); the ZDK counterpart of BIH-0517 (USK) and the shape of BIH-0410 (an item added under a lead-in whose period ran from the original act). The ZPS in corpus/ is the consolidated text 4/14 (Legislative Commission, under 14/13 čl. 52) of 8/06, 20/07, 9/09 (two laws) and 14/13, which does not mark which law wrote which provision. MH-180 read 14/13 in the gazette (Službene novine ZDK 14/13, item 501, the issue cited in meta.json; masthead 'Godina XVIII - Broj 14 ZENICA, ponedjeljak, 30.12.2013.'; adopted 17 December 2013; its čl. 51: in force on the eighth day, 7 January 2014): čl. 15 'Iza člana 36. dodaje se novi član 36a.' (the medical examinations, with st. (4), the minister's rulebook) and čl. 49 'U članu 133. stav (1) … tačke i) i k) mijenjaju se i glase: „i) uslovima i roku trajanja policijske uniforme (član 5. stav (4));“ k) etičkom kodeksu za policijske službenike (član 36. stav (7)); a iza tačke p) dodaje se nova tačka r) koja glasi: „r) zdravstvenim pregledima policijskih službenika (član 36a. stav (4)).“'; čl. 50 added čl. 134 tač. c) ('načinu vršenja policijskih dužnosti i ovlasti (član 10. stav (2))'). The provisions those items point to were written by 14/13 too: čl. 5 st. 4 (čl. 2), čl. 36 st. 7 (čl. 14), čl. 10 st. 2 (čl. 3). The lead-ins of čl. 133 and 134 are 8/06 text, which 14/13 did not touch. 8/06 itself (issue 8/06 on zdk.ba) is a scan without a text layer and was not read; its entry into force is bounded from the corpus alone: čl. 126 st. 5 shows the act in force before 1 January 2007, so three months from it ended before 1 April 2007 (the BIH-0517 bound 'defect_of_before2007'). Witness: the minister on 7 January 2014 without the rulebook; compliance means adopting it on čl. 36a st. 4 as legal basis (which exists only from 14/13) on a day before 1 April 2007; none does. Norms 5 to 7 (items i, k and čl. 134 tač. c, rewritten or added by 14/13 for provisions 14/13 inserted) stand or fall with item r) and are recorded in this finding, not apart. The finding rests on the literal reading on which BIH-0409, BIH-0410 and BIH-0517 were certified: words an amending act writes into the act speak as the act, so 'ovog Zakona' in the lead-in is the act and its entry into force is the act's. The alternative (the period counts from 14/13's entry into force) is what the legislature evidently meant; the consolidation itself kept 14/13's own 'ovog zakona' in čl. 130a and 'ovog Zakona o izmjenama' in čl. 135 st. 3, a sign that amending wording was copied without re-reading. If the certify session holds the alternative, the finding is rejected with it. Not verified: whether 20/07 or 9/09 (not read) touched čl. 133 before 14/13 (14/13 replaced items i and k and added r, so the items as they stand are 14/13's); whether the rulebooks were missing on 7 January 2014 (no bylaw of this act is in corpus/). Severity low: implementing rulebooks.",
     "found_in": "MH-180",
     "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0720",
+    "title": "Fence or retaining wall toward the neighbours higher than 1,0 m and up to 1,6 m at a permitted family house: built only on an urban planning consent valid as the building permit (ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2) vs needs neither a building permit nor an urban planning consent (čl. 114 st. 8 tač. b and c)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 114 st. 1 tač. c",
+        "quote": "Odobrenje za građenje nije potrebno za: … pomoćne građevine koje se grade na parceli za koju je izdato odobrenje za građenje ili urbanistička saglasnost koja vrijedi kao odobrenje za građenje, a namijenjene su redovnoj upotrebi porodične kuće i objekata iz tačke a), što podrazumijeva: … ograda i potpornih zidova prema susjedima visine iznad 1,0 m do 3,0 m od nivoa tla"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 114 st. 2",
+        "quote": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 114 st. 8 tač. c",
+        "quote": "Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate: … ograda prema susjedima visine do 1,6 m od nivoa tla na parcelama koje se nalaze u privatnom vlasništvu"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 114 st. 8 tač. b",
+        "quote": "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje, što podrazumijeva građenje: ograda prema susjedima i potpornih zidova visine do 1,6 m od nivoa tla"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 144 st. 1",
+        "quote": "Građenje građevine bez odobrenja za građenje nije dozvoljeno."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 113 st. 2",
+        "quote": "Investitor i izvođač može pristupiti građenju građevine na osnovu odobrenja za građenje, osim u slučajevima iz člana 114. ovog zakona, kada se građenje građevine može vršiti na osnovu izdate urbanističke saglasnosti koja važi kao odobrenje za građenje."
+      }
+    ],
+    "explanation": "Found in MH-182 by schedule zdk-zpug-114 (BihLaw/Discovery/ZdkZpug114.lean: GenuineConflictAt for both pairs, crossing conditions) and reread. Situation: the owner of a family house in Zenica built on a building permit, on a privately owned parcel, wants to put up a 1,3 m fence toward the neighbour. ZDK čl. 114 st. 1 tač. c lists among the works that need no building permit the auxiliary works of a family house on a parcel with a building permit, among them 'ograda i potpornih zidova prema susjedima visine iznad 1,0 m do 3,0 m od nivoa tla'; st. 2 says that for the works of st. 1 an urban planning consent is issued which is valid as the building permit. Read with čl. 113 st. 2 (building on the consent in the cases of čl. 114), čl. 144 st. 1 (no building without a building permit) and čl. 172 st. 1 tač. d (the investor fined who 'pristupi građenju bez … urbanističke saglasnosti, (član 114. stav (2))'), the fence may be built only on that consent. čl. 114 st. 8 says that neither a building permit nor an urban planning consent nor a location information is needed for fences toward the neighbours up to 1,6 m on privately owned parcels (tač. c) and for fences and retaining walls up to 1,6 m in the yard of a family residential building with a building permit (tač. b). For a fence or wall above 1,0 m and up to 1,6 m both apply: st. 8 allows building it without any act, st. 1 tač. c with st. 2 allows it only on the consent. Priority: one act, one date (17/23, untouched by 12/26); neither paragraph names the other as its exception (st. 8 has no 'izuzetno'), and neither is narrower: st. 1 tač. c covers heights 1,0 to 3,0 m and walls on any permitted family-house parcel, st. 8 tač. c heights up to 1,6 m on any private parcel, st. 8 tač. b heights up to 1,6 m in the yard of a permitted family residential building. Doubt: the bands look as if one was meant to start where the other ends (1,6 m); a reader may take st. 8 as the rule for the low fences and read st. 1 tač. c as from 1,6 m, which the text does not say. Severity medium: fences of that height are common and building without the consent is an offence (čl. 172 st. 1 tač. d, 3.000 to 15.000 KM for a legal person). Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json).",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0721",
+    "title": "Professional exam of the engineers who design, audit, build, supervise or maintain buildings in Zeničko-dobojski kanton: required of all, with proof bound into every design (ZDK Zakon o prostornom uređenju i građenju čl. 102 and čl. 110 st. 2 tač. e), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in planning and building",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 102",
+        "quote": "Inžinjeri koji obavljaju poslove projektovanja, revizije projekta, građenja, nadzora nad građenjem i održavanju građevine, moraju imati položen stručni ispit u skladu sa važećim propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 3",
+        "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 1",
+        "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 110 st. 2 tač. e",
+        "quote": "dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata pojedinih dijelova projekta"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 97 st. 2",
+        "quote": "Projektovanjem građevina i drugih zahvata u prostoru može se baviti pravno lice, registrovano za tu djelatnost ako pored općih uslova ispunjava i uslov da u radnom odnosu ima najmanje po jednog diplomiranog inžinjera VSS, VII stepen stručne spreme, odnosno osobu visokog obrazovanja najmanje 240 ECTS bodova prvog ciklusa Bolonjskog sistema studiranja, sa položenim stručnim ispitom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 1 st. 1",
+        "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-182 (comparison of the ZDK act with the FBiH framework law); the twin of BIH-0550 (USK), BIH-0656 (Posavski) and BIH-0696 (TK). Situation: an engineer with a doctorate in civil engineering, who has not taken the professional exam, is employed by a design firm in Zenica and is to be the responsible designer of a building. FBiH čl. 30 st. 1 requires the professional exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine'. ZDK čl. 102 requires every engineer who designs, audits, builds, supervises or maintains a building to have passed the exam 'u skladu sa važećim propisima' and names no exemption (no 'doktor', 'magist' or 'oslobađ' in the act); čl. 110 st. 2 tač. e requires the general part of every design to contain 'dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata', which an exempt engineer cannot supply; čl. 97 st. 2–3, 98 st. 2, 6, 99 st. 2, 8, 9, 100 st. 1–2, 112 st. 2–3 and 136 st. 4 ask the same of designers, auditors, contractors' staff and site managers, supervisors, nostrification staff and commission members. The engineer may do the work under the federal law and may not under the cantonal one. Two legal orders; neither yields to the other in the text, so a formalization would use unsettled_of_order_ne. Doubts, as in BIH-0696, each of which may remove the overlap: (1) the reach of FBiH čl. 30: the act's subject is planning 'na nivou Federacije' (čl. 1 st. 1), while čl. 30 st. 1 speaks of planning and building work generally and čl. 116a binds the cantons to harmonise; (2) 'u skladu sa važećim propisima' in ZDK čl. 102 may import the federal law with its exemptions, but it qualifies the exam that must have been passed, and čl. 110 st. 2 tač. e asks for proof of a passed exam in every design (BIH-0550 found that the federal rulebook 41/18 exempts only doctors and masters whose thesis is in the field, on request); (3) FBiH čl. 30 st. 3 'oslobađaju se' may be only an exemption from the federal duty of st. 1. The second limb of st. 3 (an exam passed elsewhere in BiH) raises no conflict here, since ZDK čl. 102 asks only for a passed exam. Severity low: few engineers are affected and the exam can be taken. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0722",
+    "title": "Amendment of a cantonal or municipal planning document that does not change its basic concept: allowed by a shortened procedure, the proposal going straight to the Assembly or council (ZDK Zakon o prostornom uređenju i građenju čl. 42 st. 6, čl. 50 st. 2–3) vs an amendment is made by the procedure for making and adopting that document (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 5, with the public debate of every document after its draft, čl. 29 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 42 st. 6",
+        "quote": "Izuzetno od stava (5) ovog člana, izmjena planskog dokumenta može se vršiti po skraćenom postupku, ako se izmjenom planskog dokumenta bitno ne mijenja osnovna koncepcija prostornog uređenja i izgradnje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 5",
+        "quote": "Izmjena planskog dokumenta vrši se po postupku i na način predviđen za izradu i donošenje tog dokumenta."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 50 st. 2",
+        "quote": "Izuzetno od odredbe stava (1) ovog člana, izmjena i/ili dopuna planskog dokumenta može se vršiti po skraćenom postupku, ako se tom izmjenom i/ili dopunom bitno ne mijenja osnovna koncepcija tog planskog dokumenta, a na osnovu odluke donesene shodno članu 42. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 50 st. 3",
+        "quote": "Nosilac pripreme planskog dokumenta, u smislu stava (2) ovog člana, podnosi Skupštini Kantona, odnosno gradskom/općinskom vijeću, prijedlog izmjene i/ili dopune planskog dokumenta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 1",
+        "quote": "Odluku o pristupanju izradi planskog dokumenta donosi Parlament, zakonodavno tijelo kantona ili općinsko vijeće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 29 st. 3",
+        "quote": "Nakon usvajanja nacrta svaki dokument prostornog uređenja stavlja se na javnu raspravu pod uvjetima i u trajanju utvrđenom u odluci o pristupanju izradi dokumenta prostornog uređenja a najduže u trajanju od tri mjeseca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 29 st. 2",
+        "quote": "Postupak donošenja planskog dokumenta iz nadležnosti kantona utvrdit će kanton svojim propisom."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 42 st. 5",
+        "quote": "Postupak izmjene planskog dokumenta vrši se po postupku i na način predviđen za izradu i donošenje tog planskog dokumenta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-182 (comparison of the ZDK act with the FBiH framework law). Situation: a municipal council in the canton decides to amend its regulation plan for one block without changing the plan's basic concept. ZDK čl. 42 st. 5 and čl. 50 st. 1 repeat the federal rule that an amendment follows the procedure for making and adopting the document (for which čl. 46–48 provide the pre-draft, the draft, the public inspection and debate of čl. 47 and the proposal), but čl. 42 st. 6 and čl. 50 st. 2 allow, 'izuzetno', a shortened procedure where the amendment does not essentially change the basic concept, and čl. 42 st. 7 and čl. 50 st. 3 have the holder of preparation submit the proposal of the amendment directly to the Assembly or council (for a narrower area, after the Ministry's opinion), so without a draft and the public debate that follows it. FBiH čl. 23 st. 5 says, without exception, that an amendment is made by the procedure and in the way provided for making and adopting that document; čl. 29 st. 3 puts every planning document on public debate after its draft is adopted. Chapter III of the FBiH law reaches cantonal and municipal plans (čl. 23 st. 1 names the cantonal legislature and the municipal council), and čl. 116a obliges the cantons to harmonise their laws. The council may, under the cantonal law, adopt the amendment by the shortened procedure; under the federal law it may not. Priority: two legal orders; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550 and BIH-0695, though čl. 23 names cantonal and municipal bodies; (2) FBiH čl. 29 st. 2 leaves the adoption procedure of cantonal plans to the canton's own regulation, which may be read as allowing the canton to shape the amendment procedure too; but čl. 23 st. 5 ties an amendment to the procedure for making the document, whatever the canton set, and čl. 29 st. 3 requires the debate of every document; (3) the act does not say in words what the shortened procedure leaves out; čl. 50 st. 1 applies the procedure for adopting laws, whose shortened procedure merges the draft and the proposal, and čl. 50 st. 3 has the proposal submitted directly. The other cantonal acts already in corpus/ were not compared here (a twin, if any, is for their own searches). Severity medium: it decides whether the public is heard on an amendment of a plan. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0723",
+    "title": "Building of čl. 114 st. 1 (a house up to 200 m2 built on an urban planning consent) with its completion decision: no use permit is issued for it, the completion decision taking its place (ZDK Zakon o prostornom uređenju i građenju čl. 133 st. 2), but the inspector must order the use of every building stopped for which no use permit or trial-operation permit was obtained (čl. 159 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 133 st. 2",
+        "quote": "Izuzetno od prethodnog stava, za građevine i zahvate u prostoru utvrđene članom 114. stav (1) ovog zakona izdaje se rješenje o završetku građevine nakon izvršenog pregleda izvedenih radova od strane nadležne gradske/općinske službe."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 159 st. 3",
+        "quote": "U provođenju inspekcijskog nadzora inspektor ima pravo i dužnost da rješenjem naredi obustavu upotrebe građevine, ukoliko za nju nije pribavljeno odobrenje za upotrebu, odnosno odobrenje za probni rad, ili je istekao rok odobrenja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 133 st. 1",
+        "quote": "Svaka izgrađena građevina za koju se izdaje odobrenje za građenje može se početi koristiti odnosno staviti u pogon nakon što nadležni organ izda odobrenje za upotrebu te građevine u papirnoj i/ili elektronskoj formi na osnovu prethodno izvršenog tehničkog pregleda građevine."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 162 st. 1 tač. a",
+        "quote": "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog dijela u slučaju: a) da nije pribavljeno odobrenje za upotrebu za građevinu ili njen dio, odnosno rješenje o završetku građevine"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 114 st. 1 tač. a",
+        "quote": "kuće za odmor, stambene i stambeno-poslovne objekte čija građevinska bruto razvijena površina nije veća od 200 m2"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 140",
+        "quote": "Rješenje o završetku građevine ili zahvata u prostoru za koje nije potrebno izdavanje odobrenja za građenje prema članu 114. stav (1) ovog zakona, izdaje se"
+      }
+    ],
+    "explanation": "Found in MH-182 (reading of the use and inspection provisions); the shape of the certified BIH-0548 (USK). Situation: a family house of 180 m2 in Visoko was built on the urban planning consent of čl. 114 st. 1 tač. a and st. 2; the city service inspected the works and issued the completion decision (čl. 114 st. 7, čl. 133 st. 2, čl. 140); the family lives in it. čl. 133 st. 1 lets a building for which a building permit is issued be used after the use permit; st. 2, 'izuzetno od prethodnog stava', provides for the buildings of čl. 114 st. 1 a completion decision instead: no use permit is issued for them, and they may be used on the completion decision. čl. 162 st. 1 tač. a confirms it (the ban on use where neither the use permit 'odnosno rješenje o završetku građevine' was obtained), and the offence of using a building without a use permit (čl. 172 st. 1 tač. f) cites čl. 133 st. 1 only. čl. 159 st. 3 gives the inspector the right and duty to order by decision that the use of a building be stopped 'ukoliko za nju nije pribavljeno odobrenje za upotrebu, odnosno odobrenje za probni rad', and names no completion decision and no exception. For the house above the inspector must order its use stopped, while the act lets the owners use it. Priority: one act, one date; čl. 159 st. 3 and čl. 133 st. 2 do not name each other; čl. 159 st. 3 is not narrower than čl. 133 st. 2 nor the reverse (one is about measures in inspection, the other about the act that closes building under čl. 114). Doubts: (1) the 'odobrenje za upotrebu' of čl. 159 st. 3 may be read as covering the completion decision, which takes its place (čl. 133 st. 5 treats the two procedures together, 'odobrenja za upotrebu, odnosno uvjerenja o završetku građevine'), and čl. 162 st. 1 tač. a, the parallel ban, names it; the act has, however, no clause that makes the completion decision count as a use permit, as čl. 114 st. 2 does for the consent and the building permit; (2) the permission to use the building is read from čl. 133 st. 2 as an exception to st. 1, not stated in words. Severity medium: every building of čl. 114 st. 1 (houses and holiday houses up to 200 m2, agricultural buildings up to 400 m2) has no use permit. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json).",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0724",
+    "title": "Narrower planning document that departs from a wider one implemented by another ministry (the Prostorni plan Federacije) without changing its basic concept, with the prior opinion of the cantonal Ministry only: applied (ZDK Zakon o prostornom uređenju i građenju čl. 27 st. 4) vs the wider document applied, the narrower one only with the prior opinion of the ministry competent for implementing the wider one (čl. 38 st. 1–2, as FBiH čl. 28 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 27 st. 4",
+        "quote": "Izuzetno od stava (3) ovog člana, planski dokumenti užeg područja primjenjivat će se ako se tim planom ne mijenja osnovna koncepcija prostornog uređenja šireg područja, te uz prethodno pribavljeno mišljenje Ministarstva o usklađenosti sa planskim dokumentom šireg područja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 38 st. 2",
+        "quote": "Izuzetno od stava (1) ovog člana, planski dokument užeg područja primjenjuje se ukoliko se njime ne mijenja osnovna koncepcija planskog uređenja prostora utvrđena planskim dokumentom šireg područja, uz prethodno pribavljeno mišljenje Ministarstva nadležnog za provođenje planskog dokumenta šireg područja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 38 st. 1",
+        "quote": "Planski dokument užeg područja usaglašava se sa planskim dokumentom šireg područja, a u slučaju njihove neusaglašenosti primjenjuje se planski dokument šireg područja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 27 st. 3",
+        "quote": "Planski dokumenti užeg područja moraju biti u skladu sa planskim dokumentima šireg područja, a ako to nije slučaj, primjenjuju se planski dokumenti šireg područja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 20 st. 2",
+        "quote": "Stručnu osnovanost dokumenata iz stava (1) ovog člana osigurava Ministarstvo za prostorno uređenje, promet i komunikacije i zaštitu okoline Zeničko-dobojskog kantona (u daljem tekstu: Ministarstvo)"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 28 st. 1",
+        "quote": "Prostorni plan Kantona preuzima, prilagođava, razrađuje i dopunjava planska opredjeljenja iz Prostornog plana Federacije, koja se odnose na prostor Kantona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 28 st. 2",
+        "quote": "Izuzetno od stava 1. ovog člana, planski dokument užeg područja primjenjuje se ukoliko se njime ne mijenja osnovna koncepcija planskog uređenja prostora utvrđena planskim dokumentom šireg područja, uz prethodno pribavljeno mišljenje ministarstva nadležnog za provođenje planskog dokumenta šireg područja."
+      }
+    ],
+    "explanation": "Found in MH-182 (reading of the planning provisions). Situation: the Prostorni plan Kantona (čl. 28 st. 1: it takes over and elaborates the directions of the Prostorni plan Federacije) or a municipal plan departs in one area from a plan of the Federation without changing its basic concept; the cantonal Ministry has given its opinion that the departure is in line with the wider plan, the Federal Ministry, which implements the federal plan, has given none. An authority (the city service issuing an urban planning consent, the Ministry issuing a location information) must decide which plan to apply. čl. 27 st. 3–4: the narrower plan is applied, by way of exception from the rule that the wider one prevails, where it does not change the basic concept of the wider area and 'uz prethodno pribavljeno mišljenje Ministarstva', the cantonal Ministry as čl. 20 st. 2 defines it. čl. 38 st. 1–2 states the same exception with another condition: the opinion 'Ministarstva nadležnog za provođenje planskog dokumenta šireg područja', which for a federal plan is the Federal Ministry; without it, the wider plan is applied. The authority must apply the narrower plan under čl. 27 and the wider one under čl. 38; it cannot do both. Where the wider plan is the canton's own, the two conditions name the same ministry and agree; they part only for wider plans another ministry implements. Priority: one act, one date; neither article names the other, and neither condition is narrower (each asks for a different ministry's opinion). FBiH čl. 28 st. 1–2 is worded as čl. 38 and would favour it, which names the norm to prefer but is no clause of the cantonal act ordering its two articles. Doubts: (1) čl. 27 st. 4 may have been written for the canton's own plans only (the Ministry implements the Prostorni plan Kantona); its words, and čl. 27 st. 3 'planskim dokumentima šireg područja', are general; (2) a reader may require both opinions, reading čl. 27 st. 4 and čl. 38 st. 2 as cumulative conditions of one exception, which is not what either article says. Whether a federal plan that a cantonal or municipal plan could depart from is in force is a fact outside corpus/ (not read). Severity low: it arises only where a plan another ministry implements is the wider one. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0725",
+    "title": "Maker of a detailed planning document or parcellation plan: the holder of preparation may entrust it, without a public procurement, to another legal person charged by law or by its founding act with making planning documents (ZDK Zakon o prostornom uređenju i građenju čl. 45 st. 2–3, repeated in čl. 21 st. 2–3) vs the holder of preparation chooses the maker under the public procurement law (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 26 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 45 st. 2",
+        "quote": "Izuzetno od odredbe stava (1) ovog člana, nosilac pripreme može izradu detaljnog planskog dokumenta (zoning plana, regulacionog plana, urbanističkog projekta i plana parcelacije) povjeriti i drugim pravnim licima kojima su zakonom ili odlukom o osnivanju povjereni poslovi izrade planskih dokumenata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 26 st. 2",
+        "quote": "Izbor nosioca izrade planskog dokumenta izvršit će nosilac pripreme za izradu planskog dokumenta u skladu sa Zakonom o javnim nabavkama Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 45 st. 3",
+        "quote": "Ukoliko nisu ispunjeni uslovi iz stava (1) i (2) ovog člana, izbor nosioca izrade planskog dokumenta, nosilac pripreme može izvršiti u skladu sa propisima koji regulišu javne nabavke, iz reda pravnih lica koja su registrovana za djelatnost izrade planskih dokumenata."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 21 st. 2",
+        "quote": "Izuzetno od stava (1) ovog člana stručne poslove izrade detaljnih planskih dokumenata (zoning plan, regulacioni plan, urbanistički projekat) i plana parcelacije, nadležne gradske/općinske službe mogu povjeriti i drugim pravnim lica kojima su zakonom ili odlukom o osnivanju povjereni poslovi izrade planskih dokumenata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 24 st. 4",
+        "quote": "Nosilac pripreme za izradu planskog dokumenta za čije je donošenje nadležan kanton ili općina utvrđuje se kantonalnim zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o javnim nabavkama",
+        "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+        "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+        "article": "čl. 10c st. 1",
+        "quote": "Ovaj zakon ne primjenjuje se na ugovor o javnoj nabavci koji ugovorni organ dodjeljuje drugom pravnom licu ako: a) nad tim pravnim licem ugovorni organ obavlja nadzor sličan onom koji provodi nad svojim poslovnim jedinicama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-182 (comparison of the ZDK act with the FBiH framework law); related to BIH-0655 and BIH-0695, where the cantonal law let the investor choose. Situation: the mayor of a municipality in the canton, holder of preparation of a regulation plan (ZDK čl. 43 st. 1), entrusts its making to a public enterprise for urbanism founded by another city, whose founding act charges it with making planning documents, without a procurement procedure. ZDK čl. 45 st. 1 has the holder of preparation entrust the making primarily to the Kantonalni zavod za urbanizam i prostorno uređenje; st. 2, 'izuzetno', allows it to entrust a detailed planning document (zoning plan, regulation plan, urban project, parcellation plan) to other legal persons 'kojima su zakonom ili odlukom o osnivanju povjereni poslovi izrade planskih dokumenata'; only where st. 1 and 2 are not met does st. 3 send the choice to public procurement. čl. 21 st. 2–3 say the same for the city/municipal services. FBiH čl. 26 st. 2: the holder of preparation chooses the maker of a planning document under the public procurement law; FBiH čl. 24 st. 4 leaves the holder of cantonal and municipal plans to the cantonal law, and čl. 116a binds the cantons to harmonise. The procurement law now in force (Zakon o javnim nabavkama 39/14, which replaced the 9/04 law čl. 26 st. 2 names) excludes contracts with a legal person the contracting authority controls as its own units, which does more than 80% of its activity for it and has no private capital (čl. 10c st. 1), and certain contracts between contracting authorities (čl. 10c st. 5). Where the legal person of ZDK čl. 45 st. 2 meets none of those exceptions (it is founded and controlled by another city or by the Canton, or it works mostly for others), the cantonal law allows the holder to entrust the plan without procurement and the federal law requires the choice to be made under the procurement law. Priority: two legal orders; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0695, though chapter III names cantonal and municipal plans; (2) whether entrusting a plan to a legal person charged with it by law is a public contract at all (paid services) is for the procurement law; the ZDK act names no payment; (3) FBiH čl. 26 st. 1 ('može se povjeriti pravnom licu registriranom') may be read as not covering a legal person charged by law, so that čl. 26 st. 2 reaches only a registered firm; the text draws no such line. Severity low: it decides how the planner is chosen, not what the plan contains. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-182",
+    "found_at": "2026-12-20"
   }
 ]
