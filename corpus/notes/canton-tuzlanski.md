@@ -67,7 +67,7 @@ Acts: `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`
   list of what a document contains, a request must enclose or a body may decide, read whole, can instead be one norm
   whose `action` names every item, with a `covered` record in `coverage.jsonl`. An unnumbered line after a numbered
   paragraph (čl. 46 st. (6), čl. 61 st. (5), čl. 106 st. (3), čl. 105 st. (4), čl. 46 st. (11)) is a line of that paragraph
-  and is cited there. čl. 114's first paragraph is unnumbered, its others (2)–(5): the first is `čl. 114 st. 1`. čl. 180
+  and is cited there. čl. 114's first paragraph is unnumbered, its others (2)–(5): the first is cited `čl. 114` (id `#cl-114`; coverage unit `čl. 114 ¶1`), as check_norms reads 'st. 1' only where the act prints '(1)'. čl. 180
   is deleted (15/13; no norm).
 - Addressees: `Assembly (Skupština Kantona)`, `government (Vlada Kantona)`, `Ministry (Ministarstvo)` (the cantonal ministry
   for spatial planning, čl. 22), `Federal Ministry (Federalno ministarstvo)`, `Institute for Spatial Planning and Urbanism
@@ -97,7 +97,25 @@ Acts: `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`
   conduct named by reference: "the offences of st. (1)"). Value keys besides the usual ones (`deadline_days`,
   `deadline_years`, `count_min`, …): `area_max_m2`, `height_max_m`, `volume_max_m3`, `power_min_mw` / `power_max_mw`,
   `experience_min_years`, `period_years_min` / `_max`, `term_years`, `deadline_date` (a date in digits, "2017-12-31"),
-  `percent_min`.
+  `percent_min`; and, each where one provision needs it, `area_min_ha`, `area_min_m2_production` (čl. 62 st. (2), 'преко
+  4000 m2'), `area_max_m2_agricultural`, `area_max_m2_auxiliary`, `knee_wall_max_m`, `height_m`, `distance_min_m`,
+  `percent_max`, `period_years`, `period_days_min` / `_max` (with `period_days_max_detailed`, the public debate on detailed
+  plans, čl. 46 st. (5)), `period_months_above`, `period_months_max`, `extension_months_max`, `deadline_months`,
+  `deadline_days_max`, `deadline_days_alt` (čl. 130 st. (4): 30 days from the complete request, or 20 from the commission's
+  appointment), `deadline_date_annual` (a yearly date in words), `count_per_year`, `count_per_year_min`,
+  `count_parking_per_flat`, `count_min_engineers`, `count_min_workers`, `experience_min_years_engineer`, `ects_min`
+  (240, 20/23), `scale_min` (a string, "1:100").
+- Validity conditions (MH-172): a provision an amending law wrote, replaced or changed in substance carries the
+  condition naming it (above); a provision whose only change is the '/grad' or '/gradski' of 20/23 čl. 2 carries none.
+- Read in MH-172 and kept as printed (cross-references that do not point where the context leads, not corrected): čl. 71
+  st. (4) 'roku iz stavka (2)' (the 8 days are in st. (3) since 15/13); čl. 107 st. (10) cites 'stavka (1)' for the
+  certification, where st. (1) defines nostrification; čl. 110 st. (7) 'odobrenjem za građenje' for the repair permit of
+  st. (6); čl. 143 st. (3) 'odobrenje za građenje' in the article on removal permits; čl. 161 st. (2) 'inspektora iz
+  stavka (1)', where st. (1) only applies the administrative procedure law; čl. 32 st. (5) gives the Kanton the duty
+  that čl. 29 st. (5) gives the Ministry. Misprints: čl. 110 st. (2) 'pribavati'; čl. 120 st. (11) 'o izvršenoj o
+  nostrifikaciji'; čl. 32 st. (4) 'Prostorni plan posebnih obilježja'; čl. 46 st. (5) 'Javna rasprava … mogu trajati'.
+  The penal provisions cite čl. 94 'stavak 5' and 'stavci 6, 7, 8' (čl. 171, 172), which fits the numbering 15/13 gave
+  čl. 94; in 6/11 as published they pointed one paragraph past the contractor's duties (then st. (4)).
 - Validity: 6/11 entered into force on 8. 5. 2011 (čl. 185, the eighth day after 30. 4. 2011); provisions an amending
   law wrote carry the condition "as amended by 15/13 (in force 26. 11. 2013)" (or "as inserted by", "as replaced by"):
   4/13 in force 7. 5. 2013, 15/13 26. 11. 2013, 3/15 8. 4. 2015, 2/16 20. 2. 2016, 4/17 14. 3. 2017, 22/22 7. 1. 2023,

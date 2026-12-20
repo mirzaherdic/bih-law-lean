@@ -167,3 +167,51 @@ three sentence-case section titles of division VIII at the end of the article be
 penal items whose reference the layout broke before an article number are rejoined (`rejoin`). Kept as printed: the
 repeated paragraph numbers of čl. 201 and 207, the lists that skip a letter (čl. 158, 161), Latin look-alike letters
 inside Cyrillic words ('лицa', 'oвисности') and the slips listed in `meta.json`.
+
+## Tuzlanski kanton: spatial planning and construction (MH-172)
+
+Roadmap phase 5, Tuzlanski kanton, spatial planning and construction. Recipe: `scripts/corpus/tk_spatial.py` (reads the
+issues with `tk_education.py`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-prostornom-uredjenju-i-gradjenju.json`
+(319 edits). Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o prostornom uređenju i građenju | Službene novine TK 6/11 (item 126, Croatian; Assembly, 28. 4. 2011, Broj: 01-02-249-30/10), 4/13 (item 271, Croatian), 15/13 (item 517, Bosnian), 3/15 (item 225, Croatian), 2/16 (item 205, Croatian), 4/17 (item 169, Croatian), 22/22 (item 1167, Bosnian), 20/23 (item 1127, Bosnian), 7/26 (item 511, Serbian, Cyrillic) | **Ingested**, the eight amending laws applied; 186 articles (čl. 50a inserted by 20/23; čl. 180 deleted by 15/13), 908 norms. One law for both fields: 6/11 čl. 184 repealed the Zakon o prostornom uređenju 3/05 and the Zakon o građenju 3/05 |
+| Zakon o prostornom uređenju, Zakon o gradnji | 3/05 (register 2005, items 90, 89) | Not ingested: repealed by 6/11 čl. 184. An earlier Zakon o prostornom uređenju (register 2000, item 581, 16/00) and a law amending it are in the older registers; not read |
+| Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina | register 2006 (item 59), amended in 2008 (item 200), 2011 (item 242), 2017 (7/589), 2018 (11/923), 2020 (8/822), 2021 (10/1163), 2022 (16/1699), 2023 (17/2618), 2025 (5/321); prečišćeni tekst in 3/26 (Legislative Commission, 13. 2. 2026) | Not ingested: legalisation of buildings built without a permit, a law of its own; filed as a follow-up (3/26 čl. 26 refers to the spatial law for what it does not regulate) |
+| Zakon o nadziđivanju zgrada, izgradnji potkrovnih stanova, … (2000, items 119; 2001, item 232) | registers 2000, 2001 | Not ingested: repealed (register 2005, item 309, Zakon o prestanku važenja) |
+| Zakon o promjeni namjene poljoprivrednog zemljišta | vladatk.gov.ba 'zakoni-tk' (file '10_Zakon o promjeni namjene poljoprivrednog zemljista.pdf') | Not ingested: agricultural land, outside spatial planning and construction (as for Unsko-sanski, MH-154, and Posavski, MH-163) |
+
+Files (each the Wayback Machine's capture of `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`, fetched as
+`https://web.archive.org/web/<time>id_/<url>`): 2011/Sluzbene_TK_broj_6.pdf (20240808005054), 2013/SluzbeneNovineTK BR.4-2013.pdf
+(20240808053103), 2013/Sluzbene novine TK br. 15 - 2013.pdf (20240809054959), 2015/SluzbeneNovineTK BR.3-2015.pdf
+(20240808010746), 2016/SluzbeneNovineTK BR.2-2016.pdf (20240808033553), 2017/Sluzbene novine TK br. 4 - 2017.pdf
+(20240808060728), 2022/SlubenenovineTKBR222022.pdf (20240809040607), 2023/SlužbenenovineTKBR.20-20223.pdf (20240808015227),
+2026/Sluzbene_novine_TK_BR_7-2026.pdf (20260818141733). SHA-256 of the files read: 6/11 `bad3e287e0484a5a3d8c746fb2dd4a753e8381a80d1b9c8c1dac2f58e52e4f59`, 4/13 `30df2c82b6be1df7d0ba7475387ef762b7f5ef23fc956958d766b5ece943690b`, 15/13 `a5abe63a6f94102df1a71294c096b3c5197aa23edaf78cbd40aa1ec749722a1c`, 3/15 `080cf149075db8c1301a2e8b2e7a7eea9d2756bbcb80688add39f76294ef56c8`, 2/16 `e10d31d7a8c4ef3f2aecf0535aa40349cb990008f792b5f4ab8bcd53f65c1d35`, 4/17 `a8b07df95c9e149a8a20332ee6c6960914e02e27bc368117c909e00fcdbd28de`, 22/22 `989da917ba5b3ad0d2079236eacd91ddee1c8bb5d7217f798e8480d26db3ea93`, 20/23 `d4b7e8a2868686fdcc0156ae3656f18bc40a21e009b40bfb4a06a54be6f8edd5`, 7/26 `c2938abe6f0d6599fbb076fa61559346e884102adb339fed1f8aadbdef0840bd`. The Wayback Machine also holds 2026/Sluzbene_novine_TK_BR_1-2026.pdf to 8-2026.pdf,
+read for the amendment check; its capture of 2/26 is cut at 5 MiB and does not open.
+
+Why not the Assembly's site: on 2026-12-20 (after MH-168 read it the same day) skupstinatk.gov.ba answers every page with
+'Security Check Required', an ALTCHA proof-of-work challenge (`/altcha.php`), and resets requests for the gazette files
+(TLS 'unexpected eof'); mpuzotk.gov.ba (the cantonal Ministry of Spatial Planning and Environmental Protection) answers
+with the same page. The check was not bypassed. vladatk.gov.ba ('Zakoni i uredbe', `/zakoni-tk`) answers, but its list
+holds laws of 2009–2011 only and its link to the law ('/media/dokumenti/zakoni/6_Zakon o prostornom uredjenju i
+gradjenju.pdf') returns 404.
+
+How the current version was found: the Assembly's chronological registers 1994–2025 (copies MH-168 downloaded from the
+site on 2026-12-20, read in `$TMPDIR`) searched for law titles with 'prostorn', 'građen', 'gradnj', 'građevin', 'urbanis',
+'legalizac', 'izgrađen' and their Cyrillic forms (the 2006–2008 registers set č, ž, đ … in a Latin YU font: 'ure|enju',
+'izgra|enih'); 'prečišćen' in the registers of 2023–2025 (no consolidated text of the law); the text of the issues 1/26 to
+8/26 searched for 'prostornom uređenju i građenju' / 'просторном уређењу и грађењу': 7/26 amends the law, and 3/26 (čl. 26
+of the legalisation law's consolidated text) and 7/26 cite it as '6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22 i 20/23'.
+Not read: 2/26 as a whole (cut capture; 3/26 and 7/26 cite no amending law of 2026 before 7/26) and the issues after
+8/26 (9/26–14/26 were on the Assembly's site for MH-168 but are not captured).
+
+Quirks: 2/16 draws its text by glyph id without a usable ToUnicode map, as 9/15 does: glyph id + 29 is the ASCII
+character and the amending law's Croatian letters and quotation marks are read from their words (`GLYPHS_216`); its other
+fonts (the issue's long strategy document) are not read. 15/13 prints the new čl. 109 with each indent's dash drawn after
+the indent's first line and the '2' of 'm2' raised on the dash's line (`amending_fixes`, read from the dashes' positions on
+the page). 4/17 holds its text layer twice (each line read in two breaks), which does not change the words checked. 6/11
+justifies one line of čl. 54 st. (3) by letter spacing (`respaced`), divides no word at a line end (every line-end hyphen
+is a compound's: 'urbanističko-' / 'tehnički'), and prints the division labels '1. dio' … '7. dio' on lines of their own
+above the part titles (`PARTS`). 3/15 and 2/16 print 'Broj:' inside the signature line, so the amending text is cut after
+the Assembly president's signature.

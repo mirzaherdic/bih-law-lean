@@ -127,6 +127,10 @@ ACT = {
     # čl. 25 st. (1): the group titles 'B) …' and 'C) …', which the layout joins to the last indent of the group
     # before ('- urbanistički plan B) Detaljni planski dokumenti:'); each starts a line, as 'A) Razvojni planovi:' does
     "item_breaks": ("B) Detaljni planski dokumenti:", "C) Drugi planski dokumenti:"),
+    # čl. 54 st. (3): the end of a line justified by spacing its letters, which the layout step reads with a space
+    # after every letter
+    "respaced": (("a n a j k a s n i j e d o t e h n i č k o g p r i j e m a z a v r š e n e g r a đ e v i n e .",
+                  "a najkasnije do tehničkog prijema završene građevine."),),
     # Faults of the amending texts as read, corrected before the words the edits insert are checked against them
     # (issue, as read, as printed). 15/13 čl. 18 (the new čl. 109): the issue draws each indent's dash after the first
     # line of the indent, at the column's indent (x = 85 and 326 pt), and the '2' of 'm2' raised on the dash's line, so
@@ -354,7 +358,9 @@ NOTES: list[str] = [
     "('<label> <TITLE> / <chapter>'); čl. 25 st. (1): the group titles 'B) Detaljni planski dokumenti:' and 'C) Drugi "
     "planski dokumenti:' put on lines of their own, as 'A) Razvojni planovi:' is printed (the layout joins each to the "
     "last indent of the group before); references the layout broke before an article number rejoined (čl. 152, 164, 166, "
-    "169, 171, 172) and čl. 26 item f) rejoined before its dash.",
+    "169, 171, 172) and čl. 26 item f) rejoined before its dash; čl. 54 st. (3): the words 'a najkasnije do tehničkog "
+    "prijema završene građevine.', justified by letter spacing, which the text layer reads with a space after each "
+    "letter, read as words.",
 ]
 
 

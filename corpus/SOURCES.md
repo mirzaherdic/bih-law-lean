@@ -208,3 +208,4 @@ file and a row here.
 | Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
 | Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
+| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
