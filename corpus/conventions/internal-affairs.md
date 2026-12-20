@@ -94,3 +94,21 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   11/21 changed carry 'as amended by' / 'inserted by' / 'replaced by' / 'relettered by' / 'renumbered by' 11/21 with its day
   of entry into force (27. 11. 2021). Further value keys: `times_per_year`, `consecutive_terms_max`, `period_months_min`,
   `period_years_max`, `reports_per_month_min`.
+
+- Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o policijskim službenicima Kantona
+  Središnja Bosna 12/06, 1/08, 12/09 with 9/18 and 7/24; Croatian edition) uses the MH-152 addressees with the act's terms:
+  `ministry (Ministarstvo unutarnjih poslova Kantona Središnja Bosna)`, `minister (ministar unutarnjih poslova)`, `police body
+  (policijsko tijelo: Uprava policije)`, `police commissioner (policijski komesar)` (never renamed director), `government (Vlada
+  Kantona)`, `Police Board (policijski odbor)`, `selection commission (Povjerenstvo za izbor)`, `promotion commission
+  (povjerenstvo za promicanje)`, `disciplinary commission (stegovno povjerenstvo)`, `disciplinary prosecutor (stegovni
+  tužitelj)`, `internal control unit (ustrojstvena jedinica mjerodavna za unutarnju kontrolu)`, `HR unit (ustrojstvena jedinica
+  zadužena za kadrovska pitanja)`, `immediate superior (izravno nadređeni)`, `police officer (policijski službenik)` with the
+  MH-152 groups (`(suspended)`, `(on probation)`, `(declared surplus)`, the act's word since 7/24 'prekobrojan'), `cadet
+  (kadet)`, `candidate (kandidat)`, `candidate for police commissioner`, `any person`. Lists whose labels have a digraph or a
+  diacritic ('č)', 'lj)', 'nj)', 'š)': čl. 107 st. (1)) or run into two letters ('aa)' … 'kk)': čl. 34 st. (1)) give the
+  single-letter items their `tač.` norms where coverage reads the list so, and the other items one norm each on the paragraph,
+  the item named in `action` ('(tač. lj) …'). The table of fines (čl. 112 st. (3)) is one norm per row with the MH-152 value
+  keys; the table of annual leave (čl. 101 st. (2), points a) to c) with sub-items 1), 2), …) one norm per sub-item on its
+  point (`leave_days_added`, `service_years_min` / `service_years_max`). Provisions 9/18 or 7/24 wrote carry a condition
+  'inserted by 9/18 (in force 21. 8. 2018)', 'inserted by 7/24 (in force 15. 6. 2024)', 'replaced by 7/24 (…)' or 'as
+  amended by 7/24 (…)'. Further value keys: `paid_leave_days_max`, `distance_km_min`, `ects_credits_min`, `points`.

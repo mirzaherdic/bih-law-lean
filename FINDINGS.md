@@ -9106,7 +9106,7 @@ Candidate only, not formalized. Addressees: founders of higher education institu
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **72** · reference to a deleted provision: **16** · repeated word: **24**
+Total: broken reference to another act: **1** · broken internal reference: **73** · reference to a deleted provision: **16** · repeated word: **24**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -9228,6 +9228,12 @@ broken internal reference: 4 · repeated word: 4
 repeated word: 1
 
 - LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
+
+### corpus/canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna
+
+broken internal reference: 1
+
+- LINT-00114 (probable, broken internal reference) čl. 132: “članak 68., stavak (6) ovoga zakona” → čl. 68 st. 6. canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna čl. 68 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPolicijskimSluzbenicimaKantonaSre.lint_00114`
 
 ### corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih
 
