@@ -112,3 +112,26 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   point (`leave_days_added`, `service_years_min` / `service_years_max`). Provisions 9/18 or 7/24 wrote carry a condition
   'inserted by 9/18 (in force 21. 8. 2018)', 'inserted by 7/24 (in force 15. 6. 2024)', 'replaced by 7/24 (…)' or 'as
   amended by 7/24 (…)'. Further value keys: `paid_leave_days_max`, `distance_km_min`, `ects_credits_min`, `points`.
+
+- Hercegovačko-neretvanski kanton internal affairs law (MH-206, the Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog
+  kantona: the Ministry's unofficial consolidated text to 6/08, Bosnian, with 5/22 and 12/25 applied in their Croatian wording)
+  uses the MH-152 addressees with the act's terms: `ministry (Ministarstvo unutrašnjih poslova Hercegovačko-neretvanskog
+  kantona)`, `minister`, `police commissioner (policijski komesar / komesar policije)` (never renamed director), `deputy police
+  commissioner (zamjenik policijskog komesara)` (5/22), `acting police commissioner (vršitelj dužnosti komesara policije)`,
+  `head of the uniformed police (načelnik uniformirane policije)`, `head of the police administration (načelnik policijske
+  uprave)`, `Police Administration (Uprava policije)`, `police (policija)`, `police officer (policajac)`, `authorized official
+  (ovlašteno službeno lice)` (the act's word for the officers with police powers), `civil servant (službenik) and employee
+  (namještenik) of the ministry`, `Independent Board (Nezavisni odbor)` (in 19g, as 5/22 words it, `Independent Board (Neovisno
+  povjerenstvo, in the wording of 5/22)`), `member of the Independent Board`, `candidate for police commissioner`, `government
+  (Vlada Kantona)`, `Assembly (Skupština Kantona)`, `Federal Ministry (Federalno ministarstvo unutrašnjih poslova)`, `Public
+  Complaints Office (Ured za žalbe javnosti)`. The act numbers no paragraph and cites them by position
+  (`paragraphs_by_position`): `čl. N st. P` is the P-th paragraph; an article of one paragraph is cited `čl. N`. In čl. 19c and
+  čl. 61, where 12/25 printed one paragraph '(4)' or '(3)' among unnumbered ones, the unnumbered paragraphs are cited on the
+  article with a quote (coverage links their `¶` units) and the numbered one as `st. 4` / `st. 3`. Lists printed '1.' (čl. 2, 12,
+  17, 19b, 33, 40, 61, 68) and indents (čl. 15, 19f, 19gg, 78) have no `tač.` form: one norm per item on the paragraph, the item
+  named in `action` ('(item 4) …', '(indent 2) …'); the lead-in has a norm of its own where it says more than 'the following'.
+  Provisions 5/22 or 12/25 wrote carry 'replaced by' / 'inserted by' / 'as amended by' 5/22 (in force 2. 7. 2022) or 12/25 (in
+  force 14. 8. 2025). Passive provisions name the body that acts with the condition "the text names no actor". The annexed
+  Etički kodeks (entry `Dodatak`) is not a numbered article and has no norms. Further value keys: `consecutive_renewals_max`,
+  `members_ministry`, `members_civil_society`, `imprisonment_months_min`, `increase_percent`, `months_worked` /
+  `months_counted`, `age_years`, `service_years`, `salary_months`, `duration_months_min` / `_max`, `duration_months`.

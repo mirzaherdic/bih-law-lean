@@ -228,6 +228,13 @@ class ConstitutionTest(unittest.TestCase):
         self.assertEqual(fetch_act.count_articles(articles), 6)
         self.assertEqual(fetch_act.check_sequence(articles), [])
 
+    def test_doubled_letter_suffix(self):
+        """'Član 19. ee', 'Član 19. gg' (HNK Zakon o unutrašnjim poslovima, MH-206): counted and in sequence."""
+        articles = [{"article": a, "paragraphs": ["x"]} for a in ("čl. 1", "čl. 1e", "čl. 1ee", "čl. 1gg", "čl. 2")]
+        self.assertEqual(fetch_act.count_articles(articles), 5)
+        self.assertEqual(fetch_act.check_sequence(articles), [])
+        self.assertEqual(fetch_act.count_articles([{"article": "čl. 19ab", "paragraphs": ["x"]}]), 0)
+
     def test_repealed_only_for_articles_without_text(self):
         """--repealed (MH-271): recorded for an article printed without text; refused for one with text or missing."""
         articles = [{"article": "čl. IV.B.6", "paragraphs": []}, {"article": "čl. IV.B.7", "paragraphs": ["(1) Tekst."]}]
