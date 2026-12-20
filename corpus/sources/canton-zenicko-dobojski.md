@@ -24,7 +24,9 @@ How the current versions were found: the yearly chronological registers ('Hronol
 same listing) for 2007–2025 were read as text (those of 2004, 2005, 2013 and 2014 have no text layer; 2006 is not posted)
 and searched for every act whose title names primary, secondary or higher education, also with the words run together
 (the registers print titles in narrow columns, 'ZAKON O SREDNJOJ' / 'ŠKOLI 9 1303'); the text of every issue of 2026
-(1/26–29/26) was searched for the laws' titles. The registers 2017–2025 list the new primary law (3/18, which repeals
+(1/26–29/26) was searched for the laws' titles, and the text of every issue of 2017–2025 (195 issues) for amending laws,
+authentic interpretations and judgments naming them (found: only the acts applied here, amendments of the replaced laws,
+and work-programme items in 4/19, 10/19, 4/20 and 4/25). The registers 2017–2025 list the new primary law (3/18, which repeals
 '5/04, 20/07, 9/11 i 4/14'), the secondary law (9/17) and the higher education law (12/22, which repeals '6/09, 9/13,
 13/13, 4/15, 5/18, 04/19, 19/20 i 15/21'), the interpretation 15/24 and the amending law 5/25; 12/26 and 19/26 are in the
 2026 issues. The bylaws of 2026 cite the primary law as 'broj: 3/18', the secondary as 'broj: 9/17' and the higher

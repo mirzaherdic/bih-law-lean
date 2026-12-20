@@ -172,8 +172,10 @@ _CHECK = (
     "('Hronološki registar', on zdk.ba for 2004–2025; those of 2004, 2005, 2013 and 2014 have no text layer) were "
     "searched for every act on primary, secondary and higher education ('osnovn… škol', 'srednj… škol', 'visok… "
     "obrazovanj', 'odgoj', 'obrazovanj', also with the words run together across line breaks), and the text of every "
-    "issue of 2026 on the site (1/26 to 29/26, mid-December 2026) for the laws' titles. {found} Not checked: "
-    "issues after 29/26.")
+    "issue of 2026 on the site (1/26 to 29/26, mid-December 2026) for the laws' titles; the text of every issue of "
+    "2017–2025 (195 issues) was searched for amending laws, authentic interpretations and judgments naming the three "
+    "laws, which found only the acts applied here, amendments of the laws these replaced, and items of the "
+    "Government's and Assembly's work programmes (4/19, 10/19, 4/20, 4/25). {found} Not checked: issues after 29/26.")
 CHECKS = {
     "primary": _CHECK.format(found=(
         "The registers list this law (3/18, item 30, 'Z A K O N O OSNOVNOJ ŠKOLI') and no act amending it; the "
