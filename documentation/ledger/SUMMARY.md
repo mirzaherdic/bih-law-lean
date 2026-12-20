@@ -372,8 +372,9 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 - `documentation/screening/mh-700.json (MH-700)`
 - `documentation/screening/mh-706.json (MH-706)`
 - `documentation/screening/mh-707.json (MH-707)`
+- `documentation/screening/mh-709.json (MH-709)`
 - `documentation/screening/mh-710.json (MH-710)`
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 276.
+Findings named by `searched` entries (new or related): 277.
