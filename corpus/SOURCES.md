@@ -137,9 +137,7 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Source records of particular acts (index)
 
-The sections per ingest issue (URLs, file names and source quirks of single acts) moved unchanged to one file per legal order, `corpus/sources/<file>.md` (MH-642). A section that covered several legal orders is split by legal order under the same heading; its blocks that concern several legal orders at once are in `corpus/sources/several.md`. Read the file of your legal order, or `grep -n '^## ' corpus/sources/<file>.md` and then the section. Where a
-table above names a section "below", it is one of these. A new ingest issue adds its section to the legal order's
-file and a row here.
+The sections per ingest issue (URLs, file names and source quirks of single acts) are in one file per legal order, `corpus/sources/<file>.md` (MH-642); a section that covered several legal orders is split by legal order under the same heading, its blocks on several legal orders at once in `corpus/sources/several.md`. Read your legal order's file (`grep -n '^## '` lists its sections). A section a table above calls "below" is one of these. A new ingest issue adds its section to its legal order's file and a row here.
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
@@ -216,4 +214,5 @@ file and a row here.
 | Zeničko-dobojski kanton: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
 | Bosansko-podrinjski kanton Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
 | Bosansko-podrinjski kanton Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
+| Bosansko-podrinjski kanton Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
 | Srednjobosanski kanton: education laws (MH-193) | `canton-srednjobosanski` |

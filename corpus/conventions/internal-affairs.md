@@ -74,3 +74,23 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   provisions čl. 90 of the interior law holds back to 1. 1. 2022 carry that day as a condition. Further value keys:
   `period_from` / `period_to`, `meetings_per_month_min`, `quorum_min`, `votes_min`, `experience_years_min`, `leave_days_base`,
   `war_service_months_min` / `_max`, `severance_months`, `absolute_deadline_years`.
+
+- Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona
+  Goražde 6/15 and the Zakon o policijskim službenicima 13/19 with 7/20, 11/21; Bosnian, with the words 11/21 wrote in Cyrillic)
+  use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo za unutrašnje poslove Kantona)`, `minister`, `Police
+  Administration (Uprava policije)`, `police commissioner (policijski komesar)` (never renamed director), `government (Vlada
+  Kantona)`, `Assembly (Skupština Kantona)`, `Commission for Election and Appointments (Komisija za izbor i imenovanja)`,
+  `Independent Board (Nezavisni odbor)` and `member of the Independent Board`, `Public Complaints Board (Odbor za žalbe javnosti)`,
+  `Professional Standards and Education Unit (Jedinica za profesionalne standarde i edukaciju)`, `selection commission (komisija za
+  izbor)`, `promotion commission (komisija za unapređenje)`, `disciplinary commission (disciplinska komisija)`, `disciplinary
+  prosecutor (disciplinski tužilac)`, `Police Board (policijski odbor)`, `police officer (policijski službenik)` with the MH-152
+  groups, `cadet (kadet)`, `candidate (kandidat)`, `candidate for police commissioner`, `civil servant (državni službenik)`,
+  `employee (namještenik)`. Quotes of the provisions 11/21 changed copy its Cyrillic words as `articles.jsonl` prints them, mixed
+  with the Latin text. Lists whose labels run into two letters (13/19 čl. 119 st. (1), a) … z), aa) … hh)) give the single
+  letters `tač.` norms and the two-letter items one norm each on the paragraph, the item named in `action`; lists with a label
+  'ž)', 'š)' or 'nj)' (6/15 čl. 8, 22, 49) or a gap in the letters (6/15 čl. 22 st. (3), no 'd)') have no `tač.` form there.
+  The table of fines (13/19 čl. 124 st. (2)) is one norm per row on the paragraph with the MH-152 value keys. Unnumbered
+  paragraphs (13/19 čl. 66 and 146, the first paragraph) are cited on the article with a quote from the paragraph. Provisions
+  11/21 changed carry 'as amended by' / 'inserted by' / 'replaced by' / 'relettered by' / 'renumbered by' 11/21 with its day
+  of entry into force (27. 11. 2021). Further value keys: `times_per_year`, `consecutive_terms_max`, `period_months_min`,
+  `period_years_max`, `reports_per_month_min`.
