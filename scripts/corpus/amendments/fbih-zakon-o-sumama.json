@@ -1,0 +1,23 @@
+[
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 4", "paragraph": 9, "old": "namjenskog fonda za unapređenje šumarstva Federacije (u daljem tekstu: namjenski fond Federacije)", "new": "budžeta Federacije"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 4", "paragraph": 9, "old": "namjenskog fonda za unapređenje šumarstva kantona (u daljem tekstu: namjenski fond kantona)", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 26", "paragraph": 3, "old": "namjenskog fonda kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 26", "paragraph": 4, "old": "namjenskog fonda kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 28", "paragraph": 3, "old": "namjenskog fonda Federacije i namjenskih fondova kantona", "new": "budžeta Federacije i budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 30", "paragraph": 4, "old": "namjenskih fondova kantona i namjenskog fonda Federacije", "new": "budžeta kantona i budžeta Federacije"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 36", "paragraph": 2, "old": "namjenskih fondova kantona i Federacije", "new": "budžeta kantona i Federacije"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 42", "paragraph": 2, "old": "namjenskog fonda kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 43", "paragraph": 5, "old": "namjenskog fonda Federacije i namjenskih fondova kantona", "new": "budžeta Federacije i budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 45", "paragraph": 3, "old": "namjenskog fonda Federacije 40% i namjenskog fonda kantona 60%", "new": "budžeta Federacije 40% i budžeta kantona 60%"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 47", "paragraph": 1, "old": "namjenskih fondova kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 59", "paragraph": 2, "old": "namjenskih fondova kantona", "new": "budžeta kantona", "count": 2},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 59", "paragraph": 2, "old": "namjenskog fonda Federacije", "new": "budžeta Federacije"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 60", "paragraph": 1, "old": "namjenskog fonda Federacije i namjenskih fondova kantona", "new": "budžeta Federacije i budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 60", "paragraph": 4, "old": "namjenskog fonda Federacije", "new": "budžeta Federacije"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 60", "paragraph": 4, "old": "namjenskog fonda kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 62", "paragraph": 1, "old": "namjenskog fonda kantona", "new": "budžeta kantona"},
+  {"op": "replace", "by": "29/03 čl. 1", "article": "čl. 71", "paragraph": 1, "old": "u namjenski fond Federacije (član 45 stav 3.)", "new": "u budžet Federacije (član 45 stav 3.)"},
+  {"op": "insert_paragraph", "by": "29/03 čl. 2", "article": "čl. 60", "after": 5, "text": "Odredbe st. 2. i 4. ovog člana neće se primjenjivati u slučaju kada u budžetu Federacije odnosno budžetima kantona budu predviđena i izdvojena sredstva za općekorisne funkcije u šumarstvu.", "renumber": {"clause": "Dosadašnji st. 6. i 7. postaju novi st. 7. i 8.", "unit": "paragraph", "from": [6, 7], "to": [7, 8]}},
+  {"op": "replace_paragraph", "by": "37/04 čl. 1", "article": "čl. 49", "paragraph": 9, "expect": "Za direktora kantonalnog šumsko privrednog društva može se postaviti", "text": "Za direktora kantonalnog šumskog privrednog društva može se imenovati lice sa završenim VII/1 stepenom stručne spreme i najmanje pet godina radnog iskustva na rukovodećim poslovima, a za rukovodioca niže organizacione jedinice lice sa završenim VII/1 stepenom stručne spreme šumarskog smjera i najmanje tri godine radnog iskustva u struci."},
+  {"op": "absent", "by": "29/03 čl. 1", "pattern": "namjensk\\w* fond\\w* (Federacije|kantona)", "allow": ["čl. 17", "čl. 19", "čl. 57", "čl. 59", "čl. 61"]}
+]

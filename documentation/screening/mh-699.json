@@ -1,0 +1,315 @@
+{
+ "issue": "MH-699",
+ "kind": "sweep",
+ "title": "Ingest of the old FBiH Zakon o šumama (20/02, 29/03, 37/04) and the Uredba o šumama (83/09, 26/10, 38/10, 60/11), both extracted in part, and screening of the payment rulebook's tač. 5.8 (arrears of forest charges) against them (the entries MH-692 and MH-695 deferred): candidates BIH-0619, BIH-0620",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-sumama",
+   "fingerprint": "7d8b9ec23eb486c81c5c6ea0091e41d1db40e38690d8e54414f9143349ad8f50",
+   "coverage": {
+    "paragraphs_unread": 297,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 258,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "norms_partial (MH-699): only the scope (čl. 1), the charges and their distribution (čl. 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62), čl. 78 and čl. 81 are extracted and searched; the other articles are not searched here (deferred to MH-706)."
+  },
+  {
+   "dir": "fbih/uredba-o-sumama",
+   "fingerprint": "dc00713a66367d57137c905f8d2c3b05cb806e4926d8664c3e647c8d12b06bf4",
+   "coverage": {
+    "paragraphs_unread": 157,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 72,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "norms_partial (MH-699): only the scope (čl. 1), the charges and their distribution (čl. 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46-48, 51) and čl. 60-62 are extracted and searched; the other articles are not searched here (deferred to MH-706)."
+  },
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "fb2ac7ca76c68efa25450359929964496a0a7732c2ad10b1311dbd4496024ec3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "replaces": [
+     "MH-692",
+     "MH-695"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of forest charges, kinds rbr. 1-15)",
+     "Uredba o šumama čl. 1, 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46, 47, 48, 51, 60, 61, 62",
+     "Zakon o šumama čl. 1, 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62, 78, 81"
+    ],
+    "findings": [
+     "BIH-0619",
+     "BIH-0620"
+    ],
+    "note": "Definitions, scope and transitional articles first: tač. 5.8.1 (arrears 'koje su se obračunavale u skladu sa' the law and the Uredba), the law's čl. 1 and the Uredba's čl. 1, 60, 61 (the Uredba governs from the law's end; the Constitutional Court's judgments U-26/08, 36/09, and U-28/10, 34/11, end each six months after publication; meta.json notes). Kinds matched by name: rbr. 1-9 are the Uredba's charges (1 čl. 48, 2 čl. 30 st. 2, 3 čl. 37 st. 3, 4 čl. 33/47, 5 čl. 38 st. 6 with 40 st. 4 and 41 st. 4, 6 čl. 41 st. 3, 7 čl. 40 st. 3, 8 expropriated state forest land, 9 čl. 46 st. 2 tač. h), rbr. 10-15 the law's (10 čl. 60 st. 1 tač. a, 11 tač. b and čl. 27, 12 čl. 4 st. 9, 13 čl. 19 st. 8, 14 čl. 26 st. 2-4, 15 čl. 45 st. 3). Found: tač. 5.8.6 pays 1% + 1% + 5% of the amount where the Uredba pays 1,0 + 1,0 + 5,0 points of the 7% charge's base (čl. 33, 47 st. 1), BIH-0619; tač. 5.8.3 pays the 80% to the canton of the payer's seat where the Uredba pays the canton where the revenue was earned (čl. 48 st. 2), BIH-0620. Read and not recorded: tač. 5.8.3's 20/80 agrees with čl. 48 st. 2; tač. 5.8.5 (rbr. 3, 5: 40/60) agrees with čl. 37 st. 3, 38 st. 6, 40 st. 4, 41 st. 4, which name no canton, so the canton 'prema sjedištu obveznika' meets no other rule; tač. 5.8.4 (rbr. 2, 9: the canton) agrees with čl. 30 st. 2 (the work is contracted to the cantonal administration) and čl. 46 st. 3; tač. 5.8.7 (rbr. 6, 7: the Federation) agrees with čl. 40 st. 3, 41 st. 3, and rbr. 8 (expropriated state forest land) goes to the owner, the Federation, under no contrary rule; tač. 5.8.8 sends rbr. 10-15 'prema Zakonu o šumama', which gives each an account (čl. 60 st. 4: 20/80 to the canton of registration; čl. 4 st. 9, 45 st. 3: 40/60; čl. 26 st. 3-4: the company's account or the cantonal budget; čl. 19 st. 8 with čl. 60 st. 1 tač. c: the canton). The Uredba's čl. 46 st. 3 (all charges to the Federation and cantonal budgets) against čl. 47 st. 1 tač. c (5% to the municipality): the special rule of the same act governs its charge, not a conflict. The law's čl. 19 st. 8 keeps 'u namjenski fond kantona' after 29/03 (a lead for MH-706, not a conflict with the rulebook, which pays the charge 'prema Zakonu')."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Uredba o šumama čl. 1, 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46, 47, 48, 51, 60, 61, 62",
+     "Zakon o šumama čl. 1, 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62, 78, 81"
+    ],
+    "note": "The extracted provisions set one charge per article or paragraph, each with its own payer and accounts; no yes/no feature or small category sorts cases among them. The rulebook's tač. 5.8 (several payment points per table) is not searched again here: MH-700 searched it with the schedule scripts/discovery/schedules/fbih-uplata-58.json (documentation/screening/mh-700.json); read meanwhile, the rbr. lists of tač. 5.8.3-5.8.8 (1; 2, 9; 3, 5; 4; 6, 7, 8; 10-15) take every kind of tač. 5.8.2 exactly once."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.3-5.8.6 (shares)",
+     "Uredba o šumama čl. 30 st. 4 (at most 10%), 33 (7%), 37 st. 3, 38 st. 6, 40 st. 4, 41 st. 4 (40/60), 47 st. 1 (1,0/1,0/5,0), 48 (0,07%, 20/80)",
+     "Zakon o šumama čl. 4 st. 9, 45 st. 3 (40/60), 26 st. 2 and 4 (15%), 27 and 60 st. 3 (3%), 60 st. 2 (0,1%), 60 st. 4 (20/80), 62 st. 1 (2%)"
+    ],
+    "note": "Rates of a base and splits of one payment into shares are computed outcomes, not conditions against a threshold; no tool here takes them. The sums were checked by reading: every split adds to 100% except tač. 5.8.6 (7% of the amount; BIH-0619 under semantic) and the Uredba's čl. 47 st. 1, whose 1,0 + 1,0 + 5,0 are points of the base and add to the 7% of čl. 33."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of forest charges, kinds rbr. 1-15)",
+     "Uredba o šumama čl. 1, 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46, 47, 48, 51, 60, 61, 62",
+     "Zakon o šumama čl. 1, 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62, 78, 81"
+    ],
+    "note": "Read: each point's and article's conditions can hold together (a payer of the kind, a charge assessed under the act; the exceptions of the Zakon čl. 19 st. 8, 60 st. 2 and 6 and the Uredba čl. 48 st. 3 remove some cases, which is not a dead rule)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of forest charges, kinds rbr. 1-15)",
+     "Uredba o šumama čl. 1, 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46, 47, 48, 51, 60, 61, 62",
+     "Zakon o šumama čl. 1, 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62, 78, 81"
+    ],
+    "note": "Read the codes 'prema sjedištu obveznika' of tač. 5.8.3-5.8.6 with the Uredba's payers: a part of a legal person seated outside the Federation (čl. 48 st. 1) may have no seat in a canton, and a private forest owner (rbr. 2, a natural person) has a domicile rather than a seat; neither recorded as an impossible duty: a part registered in the Federation has its own seat, and 'sjedište' of a natural person is read as the place of the forest's owner, open to reading; the first is written as doubt (2) of BIH-0620. The Uredba's and the law's duties to pay (čl. 33, 47, 48; čl. 26 st. 4, 60 st. 2-4) can be met."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama čl. 2, 3 (22 definitions) and the extracted provisions; Uredba o šumama, the extracted provisions"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-sumama corpus/fbih/uredba-o-sumama"
+    ],
+    "note": "definitions.py: 22 definitions in the law (čl. 2, 3, 44), none detected in the Uredba (its čl. 2 and 30 st. 1 define 'šuma' and 'privatne šume' 'u smislu ove Uredbe', read), no circles, no pair of one term in one scope reported. The charges the extracted provisions use are named, not defined, and each is set by its own article. The law's čl. 44 st. 1 ('vlasništvu fizičkih lica (u daljem tekstu: privatne šume)') against st. 3 ('fizičko ili pravno lice … dokaže da je vlasnik') is a lead outside the extracted provisions, deferred to MH-706."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama čl. 44 st. 1 and 3 ('privatne šume')"
+    ],
+    "note": "Two meanings of 'privatne šume' in one scope (natural persons only, or natural and legal persons); not extracted in MH-699, so read with the rest of the act in MH-706."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "replaces": [
+     "MH-692",
+     "MH-695"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of forest charges, kinds rbr. 1-15)",
+     "Uredba o šumama čl. 1, 30, 33, 37 st. 3, 38 st. 6, 40 st. 3-4, 41 st. 3-4, 46, 47, 48, 51, 60, 61, 62",
+     "Zakon o šumama čl. 1, 4 st. 9, 19 st. 8-9, 25, 26, 27, 45 st. 3, 60, 62, 78, 81"
+    ],
+    "note": "The rulebook's domain (tač. 1.1: 'način uplate, pripadnosti i raspodjele javnih prihoda') for the arrears of forest charges, with the acts tač. 5.8.1 and 5.8.8 refer to: every kind rbr. 1-15 has a payment point (tač. 5.8.3-5.8.8), and the kinds 5.8.8 sends 'prema Zakonu o šumama' get their accounts from the law (čl. 4 st. 9, 19 st. 8 with 60 st. 1 tač. c, 26 st. 3-4, 45 st. 3, 60 st. 4). The 93% of each payment of rbr. 4 that tač. 5.8.6 leaves without an account has an outcome in the Uredba (čl. 47), against the rulebook's: recorded as the conflict BIH-0619 under semantic, whose doubt (2) states the gap the rulebook alone leaves if the Uredba is held not to govern; no separate gap finding. The Zakon o pripadnosti javnih prihoda sets no share for forest charges (čl. 4, 10, 13; MH-695)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of forest charges, kinds rbr. 1-15)",
+     "Uredba o šumama čl. 60, 61 (83/09, 26/10 čl. 10, 38/10 čl. 1), 62",
+     "Zakon o šumama čl. 78, 81"
+    ],
+    "note": "Read: the law applied from 30. 5. 2002 until six months after judgment U-26/08 (36/09 of 27. 5. 2009); the Uredba from 31. 12. 2009 (čl. 61: at most 90 days, then to 30. 6. 2010 by 26/10, then with no end by 38/10) until six months after judgment U-28/10 (34/11 of 6. 6. 2011); the Uredba's čl. 60 splits procedures at the law's end. The rulebook (54/20 …) pays their arrears now (tač. 5.8.1). Whether the Uredba's payment rules still govern such a payment is the temporal doubt written in BIH-0619 and BIH-0620 (each to be rejected on temporal scope if it decides against); no further pair of norms that may not govern together. No validity modules for these acts."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/uredba-o-sumama",
+     "fbih/zakon-o-sumama"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.3-5.8.6",
+     "Uredba o šumama čl. 47 st. 1, 48 st. 2",
+     "Zakon o šumama čl. 4 st. 9, 45 st. 3, 60 st. 4"
+    ],
+    "note": "Splits of one payment into shares (Federation, canton, municipality): the shares pattern (BihLaw/Patterns/Shares.lean) is experimental and was not run; the sums were read (threshold_grid note)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-706",
+    "acts": [
+     "fbih/zakon-o-sumama",
+     "fbih/uredba-o-sumama"
+    ],
+    "provisions": [
+     "Zakon o šumama and Uredba o šumama: every article not extracted in MH-699 (norms_partial)"
+    ],
+    "note": "Not extracted, so not searched here; MH-706 extracts and screens the rest of both acts."
+   }
+  ]
+ }
+}

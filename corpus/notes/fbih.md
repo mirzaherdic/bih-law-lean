@@ -318,3 +318,25 @@ Dates that stay unknown (MH-358):
 
 - The replaced decisions named in the final articles (e.g. FBiH 44/19, 37/20, 35/25 on credit risk) are not in `corpus/`;
   their dates are unknown and are not recorded here.
+
+## Zakon o šumama and Uredba o šumama (MH-699)
+
+Acts: `fbih/zakon-o-sumama`, `fbih/uredba-o-sumama`
+
+- Zakon o šumama: 20/02 with 29/03 and 37/04 applied (`meta.json` notes). Paragraphs are unnumbered and cited by position, as 29/03
+  counts them; the definitions of čl. 3 ('1.' to '20.', with sub-items 'a)') are list items of its one paragraph; the titles in three
+  levels are `part` (the chapter) and `section` ('2.2. … / 2.2.1. …'). 29/03 čl. 1 replaced 'namjenski fond Federacije / kantona' by the
+  budgets in fourteen listed paragraphs, case form by case form; the unlisted paragraphs (čl. 17 st. 3, 19 st. 8, 57 st. 1, 59 st. 1,
+  61, 71 st. 1 tač. 25) keep the funds, and čl. 4 st. 9, which defined them, no longer does (lead for MH-706).
+- Uredba o šumama: 83/09 with 26/10, 38/10 and 60/11 applied; 33/10, an untitled correction in the act list, is not read. Paragraphs
+  '(1)', '(2)'; new paragraphs the amending decrees quote without a number get the number they state (`meta.json` notes). 26/10 čl. 2
+  renumbered čl. 6 st. 3-7 and left st. 7 citing 'stava 4.' (lead for MH-706).
+- End of application: the law six months after the Constitutional Court's judgment U-26/08 (36/09 of 27. 5. 2009), the Uredba six months
+  after U-28/10 (34/11 of 6. 6. 2011); both days are reckoned, not printed, so no `validity` block was written.
+- Norms (MH-699, `norms_partial`): the charges and their distribution only. Shares are `percent_federation`, `percent_canton`, the base rates
+  `rate_percent`, and the Uredba's čl. 47 st. 1 tač. a-c `percent_of_revenue` (points of the base, not shares of the charge: 1,0 + 1,0 +
+  5,0 = the 7% of čl. 33); `conditions` say where 29/03 or 26/10 wrote the words.
+- Screened against the payment rulebook's tač. 5.8 (`documentation/screening/mh-699.json`): BIH-0619 (tač. 5.8.6 pays 1% + 1% + 5% of
+  the amount of the state forest charge), BIH-0620 (tač. 5.8.3 pays the 80% of the generally beneficial functions charge to the canton of
+  the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (not ingested, MH-705) pays the
+  state forest charge '1,0 % od osnovice', etc.

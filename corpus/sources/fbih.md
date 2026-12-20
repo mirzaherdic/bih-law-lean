@@ -453,3 +453,31 @@ not ingested (filed as a follow-up issue, see the MH-695 record).
 | fbih | Zakon o izmjenama i dopuni Zakona o pripadnosti javnih prihoda u FBiH | 94/15 (9. 12. 2015) | Register `2015/zakoni/25.html`; Tax Administration `9902a-…-94-15.pdf` | Applied (čl. 6 tač. b and e, čl. 9 st. 2) |
 | fbih | Zakon o izmjeni Zakona o pripadnosti javnih prihoda u FBiH | 17/22 (4. 3. 2022) | New register `https://fbihvlada.gov.ba/bs/3-zakon-o-izmjeni-zakona-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine`; Tax Administration `2d699-…-17-22.pdf` | Applied (čl. 9 st. 2) |
 | fbih | Zakon o pripadnosti javnih prihoda u FBiH (consolidated, unofficial) | 22/06 … 17/22 | Tax Administration `https://pufbih.ba/v1/public/upload/zakoni/8afcc-zakon-o-pripadnosti-jp-u-bih-precisceni.pdf` | Read, **not followed**: keeps 43/08's čl. 6 with 94/15 applied to it (two items e), 101,78% in all) |
+
+## FBiH Zakon o šumama and Uredba o šumama (MH-699)
+
+The acts the payment rulebook's tač. 5.8.1 and 5.8.8 name for the arrears of forest charges (MH-692 and MH-695 deferred tač. 5.8,
+`documentation/screening/mh-692.json`, `mh-695.json`). Recipe: `scripts/corpus/fbih_forests.py` (edits
+`scripts/corpus/amendments/fbih-zakon-o-sumama.json`, `fbih-uredba-o-sumama.json`). Searched on 2026-12-20: the Government's old register
+(`fbih_register.py list YEAR --match '(?i)šum|sum'`, 2002-2014: the law 20/02 and its two amending acts; no other forest law); the act lists of
+Službene novine FBiH 2002-2013 (`gazette_toc.py --gazette fbih --match SUMAMA --match SUMSK --match "^ISPRAVK"`; 2012/072 unchecked; the lists
+from 2014 were not read, the Uredba having ended in 2011); the Federal Ministry of Agriculture, Water Management and Forestry
+(fmpvs.gov.ba: WordPress media search `/wp-json/wp/v2/media?search=uredb`, which lists its forestry decrees under
+`/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/`; the page 'Šumarstvo uredbe' itself, `/sumarstvo-uredbe/`, shows no links
+through the API); the Constitutional Court of FBiH (ustavnisudfbih.ba, judgments U-26/08 and U-28/10 with its decisions on their execution,
+read as published on its pages). The Government's `/bs/propisi` lists were not needed. The Ministry's server sends no intermediate
+certificate (curl: 'unable to get local issuer certificate'); its files are read without checking the chain (`fbih_forests.py` `fetch`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o šumama | 20/02 (29. 5. 2002) | Government register `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm` (Bosnian; `13%20hrv_zakon%20o%20sumama.htm` Croatian, not used) | **Ingested** (MH-699) as the base text; repeated word 'da u u roku' (čl. 77) as on the page (LINT-00104) |
+| fbih | Zakon o izmjenama i dopunama Zakona o šumama | 29/03 (30. 6. 2003) | Register `2003/zakoni/30bos.htm` | Applied (čl. 4 st. 9, 26 st. 3-4, 28 st. 3, 30 st. 4, 36 st. 2, 42 st. 2, 43 st. 5, 45 st. 3, 47 st. 1, 59 st. 2, 60 st. 1 and 4, 62 st. 1, 71 st. 1: the earmarked funds become the budgets; čl. 60 st. 6 inserted) |
+| fbih | Zakon o izmjeni Zakona o šumama | 37/04 (10. 7. 2004) | Register `2004/zakoni/23bos.htm` | Applied (čl. 49 st. 9) |
+| fbih | Presuda Ustavnog suda FBiH U-26/08 (14. 4. 2009) | 36/09 (27. 5. 2009) | `https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=97` (with the decision of 22. 2. 2011 that it was not executed) | Read: the law may apply six months from publication (point 2); recorded in `meta.json` notes |
+| fbih | Uredba o šumama | 83/09 (30. 12. 2009) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf` (gazette pages, Latin YU font, `yu_fonts.py`: CCTimesRoman latin-yu) | **Ingested** (MH-699) as the base text |
+| fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 26/10 (5. 5. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-o-izmjenama-i-dopunama-Uredbe.pdf` (retyped, headed with the gazette number) | Applied (čl. 3 st. 6, 6 st. 3 with renumbering, 30 st. 4, 39 st. 4, 40 st. 5, 45 st. 7, 46 st. 5, 52 st. 6-8, 59 st. 2, 61) |
+| fbih | (correction, untitled 'ISPRAVKU') | 33/10 (7. 6. 2010) | Act list only (text needs a subscription); the Constitutional Court cites the Uredba as '83/09, 26/10, 33/10 i 38/10' | **Not read, not applied** |
+| fbih | Uredba o izmjenama Uredbe o šumama | 38/10 (30. 6. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-sum-38-10.pdf` (gazette page, Latin YU font) | Applied (čl. 61) |
+| fbih | Uputstvo (Naputak) o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unapređenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (Croatian text) | Read as a lead, **not ingested** (MH-705); point 14 pays the state forest charge '1,0 % od osnovice' etc. |
+| fbih | Presuda Ustavnog suda FBiH U-28/10 (23. 3. 2011) | 34/11 (6. 6. 2011) | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=190` (with the decision of 6. 3. 2012 that it was not executed) | Read: the Uredba may apply six months from publication (point 2); recorded in `meta.json` notes |
+| fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 60/11 (adopted 5. 9. 2011) | Ministry `…/sumarstvo-uredbe/uredba-sum-60-11.pdf` (retyped, headed '60/11'); the act list of 60/11 (14. 9. 2011) does not list it | Applied (čl. 4 st. 2-3, 31 st. 1) |
