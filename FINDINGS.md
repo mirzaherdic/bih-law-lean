@@ -6751,7 +6751,7 @@ Severity: low · Kind: impossible duty · Scope: amendment · Proven once: `BihL
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **14** · repeated word: **20**
+Total: broken reference to another act: **1** · broken internal reference: **67** · reference to a deleted provision: **15** · repeated word: **20**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -6842,6 +6842,12 @@ broken internal reference: 4 · repeated word: 4
 repeated word: 1
 
 - LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
+
+### corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih
+
+reference to a deleted provision: 1
+
+- LINT-00103 (probable, reference to a deleted provision) čl. 59: “члана 21. став (3), члана 25. став (6), члана 31. став (2), члана 38. став (2), члана 40. став (2), члана 41. став (2), члана 52. и члана 56. став (2) овог закона” → čl. 38. canton-tuzlanski/zakon-o-obrazovanju-odraslih čl. 38 is printed with its heading and no text; the source's footnote on it reads 'Članak 38. briše se.' (repealed by 5/22 čl. 17; meta.json 'repealed', read in https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%209%202015.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOObrazovanjuOdraslih.lint_00103`
 
 ### corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju
 

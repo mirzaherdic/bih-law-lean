@@ -1,0 +1,572 @@
+[
+ {
+  "op": "replace",
+  "by": "5/22 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "expect": "Поједини изрази",
+  "old": "к) цјеложивотно учење подразумијева интеграцију формалног, неформалног и информалног учења како би се стекле могућности за стално унапређење квалитета живљења;",
+  "new": "k) cjeloživotno učenje je sveukupna aktivnost učenja tijekom života, a s ciljem unapređenja znanja, vještina i kompetencija unutar osobne i građanske, te društvene perspektive i/ili perspektive zaposlenja, obuhvata učenje u svim životnim razdobljima (od rane mladosti do starosti) i u svim oblicima u kojima se ostvaruje (formalno, neformalno i informalno), pri čemu se učenje shvata kao kontinuirani proces u kojem su rezultati i motiviranost pojedinca u određenom životnom razdoblju uvjetovani znanjem, navikama i iskustvima učenja stečenim u mlađoj dobi;",
+  "note": "5/22 čl. 1 names 'stavak (1)' of čl. 2, which prints its only paragraph without a number; item к) of the Cyrillic list is replaced by the item 'k)' in Croatian."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "(1) Образовање одраслих одвија",
+  "old": "ц) информално образовање,",
+  "new": "ц) информално učenje,",
+  "note": "5/22 čl. 2 replaces the word 'naobrazba' (Croatian) in item c); the item prints 'образовање' (Serbian), which is replaced."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 2",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Формално образовање",
+  "old": "Министарства образовања, науке, културе и спорта",
+  "new": "Ministarstva naobrazbe i znanosti",
+  "note": "5/22 čl. 2 quotes the words in Croatian, 'Ministarstva naobrazbe, znanosti, kulture i športa'; st. (2) prints them in Serbian, which are replaced."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 3",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "heading": "(Odluka o osnivanju Centra)",
+   "paragraphs": [
+    "Odluka o osnivanju Centra sadrži:\na) naziv osnivača;\nb) naziv i sjedište organizatora naobrazbe odraslih;\nc) vrstu programa za koje se osniva (formalna, neformalna);\nd) iznos sredstava za osnivanje i početak rada i način njihova osiguravanja;\ne) broj osoblja u nastavnom procesu koje je kvalificirano da provodi naobrazbu;\nf) prostorni kapaciteti koji će biti korišteni;\ng) osoba koja će predstavljati i zastupati Centar i njegova ovlaštenja i odgovornosti;\nh) rok za donošenje pravila, imenovanje organa upravljanja i rukovođenja;\ni) druga pitanja značajna za rad organizatora naobrazbe odraslih."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 4",
+  "article": "čl. 11",
+  "field": "heading",
+  "old": "(Услови за оснивање Центра и осталих организатора образовања одраслих)",
+  "new": "(Uvjeti za osnivanje i akreditaciju Centra i ostalih organizatora naobrazbe odraslih)",
+  "note": "5/22 čl. 4 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 4",
+  "article": "čl. 11",
+  "expect": "(1) Центар се може основати",
+  "paragraphs": [
+   "(1) Centar se može osnovati ako:\na) postoji potreba za njegovim osnivanjem;\nb) su osigurana sredstva za financiranje, odnosno sufinanciranje programa za naobrazbu odraslih;\nc) je osiguran adekvatan prostor koji ispunjava higijensko-tehničke uvjete sukladno Standardima i normativima, ima potreban broj predavača, stručnih suradnika i ostalih zaposlenih;\nd) su osigurana sredstva za rad od strane osnivača.",
+   "(2) Osnivač Centra je dužan da, uz zahtjev za izdavanje rješenja o akreditaciji Centra, Ministarstvu dostavi:\na) osnivački akt;\nb) elaborat o opravdanosti osnivanja;\nc) podatke o osobi ovlaštenoj za zastupanje;\nd) dokaz o osiguranim sredstvima za financiranje, odnosno sufinanciranje programa za naobrazbu odraslih (bankarska garancija u iznosu od minimalno 2.000 KM);\ne) dokaz o izvršenoj uplati naknade za izdavanje rješenja o akreditaciji.",
+   "(3) Ostali organizatori naobrazbe odraslih koji provode formalnu i javno važeću neformalnu naobrazbu odraslih podnose zahtjev za izdavanje rješenja o akreditaciji sukladno stavcima (1) i (2) ovog članka.",
+   "(4) Postupak akreditacije organizatora naobrazbe odraslih provodi komisija koju imenuje ministar naobrazbe i znanosti (u daljem tekstu: ministar).",
+   "(5) Po okončanju postupka akreditacije organizatora naobrazbe odraslih, Ministarstvo donosi rješenje koje je konačan upravni akt.",
+   "(6) Rješenje o akreditaciji organizatora naobrazbe odraslih izdaje se na period od pet godina.",
+   "(7) Troškove postupka akreditacije organizatora naobrazbe odraslih snosi organizator naobrazbe odraslih.",
+   "(8) Postupak akreditacije organizatora naobrazbe odraslih propisuje se pravilnikom koji donosi Ministarstvo.",
+   "(9) Institucija, ustanova, privredno društvo, organizacija i sl. koja u okviru registrirane djelatnosti vrši stručno usavršavanje odraslih po nekom drugom propisu, ne podliježe postupku akreditacije u smislu odredbi ovog zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 5",
+  "article": "čl. 13",
+  "field": "heading",
+  "old": "(Провјера испуњености услова за рад)",
+  "new": "(Akreditacija)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 5",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "expect": "(1) Министарство врши провјеру",
+  "text": "(1) Ministarstvo vrši akreditaciju organizatora naobrazbe odraslih svakih pet godina."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 5",
+  "article": "čl. 13",
+  "after": 5,
+  "expect": "(5) Рјешење о забрани",
+  "text": "(6) Organizator naobrazbe odraslih koji je brisan iz Registra ima pravo podnošenja ponovnog zahtjeva za akreditaciju po isteku pet godina od dana brisanja iz Registra."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 6",
+  "article": "čl. 15",
+  "paragraph": 6,
+  "expect": "(6) Програме из става (3)",
+  "text": "(6) Programe iz stavka (3) ovog članka, kao javno važeće, donosi Ministarstvo na prijedlog Pedagoškog zavoda."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 6",
+  "article": "čl. 15",
+  "after": 6,
+  "expect": "(6) Programe iz stavka (3)",
+  "text": "(7) Programe iz stavka (3) ovog članka, koji nisu javno važeći, donosi organizator naobrazbe odraslih."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 6",
+  "article": "čl. 15",
+  "after": 7,
+  "expect": "(7) Programe iz stavka (3)",
+  "text": "(8) Za programe iz stavka (3) ovog članka, koji nisu javno važeći, organizator naobrazbe odraslih nije obvezan voditi andragošku dokumentaciju i evidenciju."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 7",
+  "article": "čl. 17",
+  "field": "heading",
+  "old": "(Годишњи програм рада)",
+  "new": "(Godišnji program rada)",
+  "note": "5/22 čl. 7 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 7",
+  "article": "čl. 17",
+  "expect": "На основу Плана",
+  "paragraphs": [
+   "(1) Na temelju Plana naobrazbe odraslih iz članka 16. ovog zakona, organizatori naobrazbe odraslih donose godišnji program rada za svaku školsku godinu.",
+   "(2) Godišnji program rada iz stavka (1) ovog članka, organizator naobrazbe odraslih, koji provodi formalnu naobrazbu, obvezan je dostaviti Ministarstvu i Pedagoškom zavodu najkasnije do 1. listopada za tekuću školsku godinu.",
+   "(3) Godišnji program rada iz stavka (1) ovog članka izrađuje se prema metodologiji izrade godišnjeg programa rada koju donosi Pedagoški zavod."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 8",
+  "article": "čl. 18",
+  "field": "heading",
+  "old": "(Верификација информално стеченог знања и вјештина)",
+  "new": "(Validacija)",
+  "note": "5/22 čl. 8 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 8",
+  "article": "čl. 18",
+  "expect": "Знања и вјештине стечене",
+  "paragraphs": [
+   "(1) Odrasli mogu dokazati znanja, vještine i sposobnosti, neovisno o načinu na koji su stečena, polaganjem ispita.",
+   "(2) Znanja i vještine stečene putem informalnog učenja potvrđuju se kroz postupak validacije sukladno ovom zakonu polaganjem ispita u javnoj ustanovi koju određuje Ministarstvo na prijedlog Pedagoškog zavoda.",
+   "(3) Bliži propis o provođenju postupka validacije prethodno stečenog znanja i vještina iz stavka (2) ovog članka donosi Ministarstvo."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 9",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "expect": "(1) Захтјев за одобравање",
+  "old": "формалног образовања подноси",
+  "new": "формалног образовања i javno važeće neformalne naobrazbe подноси",
+  "note": "5/22 čl. 9 adds the words after 'naobrazbe' (Croatian); st. (1) prints 'образовања' (Serbian), after which they are added."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 10",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "expect": "(1) Програм се може изводити",
+  "old": "дописно-консултативном наставом, кроз",
+  "new": "дописно-консултативном наставом, online nastavom кроз",
+  "note": "5/22 čl. 10 adds 'online nastavom' after the words 'dopisno-konzultativnom nastavom,' (quoted in Croatian; st. (1) prints them in Serbian) and gives no comma after them: none is added."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 10",
+  "article": "čl. 26",
+  "paragraph": 4,
+  "expect": "(4) За полазнике образовања",
+  "text": "(4) Za polaznike naobrazbe odraslih koji nisu u mogućnosti svakodnevno prisustvovati redovnoj nastavi, zbog bolesti, posla i sl., organizira se konzultativno-instruktivna nastava, koja u programima za stjecanje osnovne i srednje naobrazbe, odnosno prekvalifikacije i dokvalifikacije može biti zastupljena sa najviše 30% od ukupno predviđenog trajanja nastave."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 10",
+  "article": "čl. 26",
+  "after": 6,
+  "expect": "(6) Практичан рад",
+  "text": "(7) Organizator naobrazbe odraslih dužan je voditi evidenciju o izvođenju nastave iz stavka (1) ovog članka."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 11",
+  "article": "čl. 28",
+  "field": "heading",
+  "old": "(Упис полазника)",
+  "new": "(Natječaj i upis polaznika)",
+  "note": "5/22 čl. 11 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 11",
+  "article": "čl. 28",
+  "expect": "(1) Статус полазника",
+  "paragraphs": [
+   "(1) Status polaznika stječe se upisom u odgovarajući program naobrazbe.",
+   "(2) Upis polaznika u programe formalne naobrazbe iz članka 15. stavak (2) točke a), b) i d) ovog zakona, vrši se na temelju natječaja koji objavljuje organizator naobrazbe odraslih najmanje mjesec dana prije početka školske godine.",
+   "(3) Upis polaznika u programe formalne naobrazbe iz članka 15. stavak (2) točke e), f) i g) ovog zakona, vrši se na temelju natječaja koji objavljuje organizator naobrazbe odraslih najmanje dva puta u tijeku školske godine.",
+   "(4) Školska godina traje od 1. rujna tekuće do 31. kolovoza naredne godine.",
+   "(5) Natječaj iz stavaka (2) i (3) ovog članka sadrži:\na) opće i posebne uvjete za upis propisane programom;\nb) broj slobodnih mjesta za upis i programe;\nc) broj rješenja o odobravanju izvođenja programa;\nd) način izvođenja programa, trajanje i uvjete za njegovo završavanje;\ne) naziv javne isprave koja se izdaje i zvanja koje se stječe po završetku programa;\nf) visinu školarine po jednom polazniku, ukoliko naobrazba nije financirana ili sufinancirana iz proračuna, javnih prihoda i dr.;\ng) napomenu da će se prilikom izbora kandidata uzeti u obzir stupanj ispunjenosti uvjeta u pogledu prethodne naobrazbe i iskustva;\nh) popis potrebne dokumentacije za upis;\ni) rok za predaju prijava;\nj) rok za objavu rezultata.",
+   "(6) Uvjete upisa u neformalne programe određuje organizator naobrazbe sukladno programu.",
+   "(7) Upis polaznika u programe formalne naobrazbe može se izvršiti i bez natječaja, a na temelju izravnog sporazuma institucije sa zainteresiranim poslodavcima, u slučaju odgovora na hitne potrebe tržišta rada.",
+   "(8) Status polaznika prestaje završetkom programa, ispisivanjem iz programa ili iz drugih razloga predviđenih ugovorom o naobrazbi ili drugim aktima."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 12",
+  "article": "čl. 29",
+  "field": "heading",
+  "old": "(Уговор о образовању)",
+  "new": "(Ugovor o naobrazbi)",
+  "note": "5/22 čl. 12 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 12",
+  "article": "čl. 29",
+  "expect": "Приликом уписа",
+  "paragraphs": [
+   "(1) Prilikom upisa u formalni ili javno važeći neformalni program naobrazbe odraslih, organizator naobrazbe i polaznik zaključuju ugovor o naobrazbi kojim uređuju međusobna prava i obveze.",
+   "(2) U ugovoru iz stavka (1) ovog članka su obvezno sadržane odredbe o:\na) nazivu, vremenu trajanja i načinu završetka programa, kao i vrsti isprave koja se polazniku izdaje po uspješnom završetku programa;\nb) oblicima i mjestu realizacije nastave;\nc) visini školarine i opisu troškova naobrazbe koji su uključeni u školarinu;\nd) pravima i obvezama polaznika za vrijeme naobrazbe, kao i načinu prestanka statusa polaznika;\ne) pravima i obvezama organizatora naobrazbe odraslih u pogledu realizacije nastave, kao i u slučaju prestanka rada;\nf) uvjetima raskida ugovora."
+  ],
+  "note": "5/22 prints '(1)Prilikom' without a space; whitespace normalised."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "after": 1,
+  "expect": "(1) Оцјењивање полазника",
+  "text": "(2) Ministarstvo će posebnim pravilnikom propisati način formiranja i rad ispitnih komisija, i provođenje dopunskih, razrednih, maturskih i završnih ispita."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "paragraph": 3,
+  "expect": "(2) Полазнику програма основног",
+  "old": "(2) Полазнику програма основног",
+  "new": "(3) Полазнику програма основног",
+  "renumber": {
+   "clause": "Dosadašnji stavci (2), (3), (4), (5) i (6) postaju stavci (3), (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "paragraph": 4,
+  "expect": "(3) Полазнику програма средњег",
+  "old": "(3) Полазнику програма средњег",
+  "new": "(4) Полазнику програма средњег",
+  "renumber": {
+   "clause": "Dosadašnji stavci (2), (3), (4), (5) i (6) postaju stavci (3), (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "paragraph": 5,
+  "expect": "(4) Полазнику програма преквалификације",
+  "old": "(4) Полазнику програма преквалификације",
+  "new": "(5) Полазнику програма преквалификације",
+  "renumber": {
+   "clause": "Dosadašnji stavci (2), (3), (4), (5) i (6) postaju stavci (3), (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "paragraph": 6,
+  "expect": "(5) Полазнику који заврши програм оспособљавања",
+  "text": "(6) Polazniku koji završi javno važeći program osposobljavanja ili usavršavanja izdaje se javno važeće uvjerenje o završenom programu osposobljavanja ili usavršavanja.",
+  "renumber": {
+   "clause": "Dosadašnji stavci (2), (3), (4), (5) i (6) postaju stavci (3), (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  },
+  "note": "The former st. (5), now (6), is replaced (5/22 čl. 13)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "paragraph": 7,
+  "expect": "(6) Полазнику који заврши програм усавршавања",
+  "text": "(7) Polazniku koji završi program neformalne naobrazbe, koji nije javno važeći, izdaje se uvjerenje, potvrda, certifikat ili druga isprava koja nema status javne isprave.",
+  "renumber": {
+   "clause": "Dosadašnji stavci (2), (3), (4), (5) i (6) postaju stavci (3), (4), (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  },
+  "note": "The former st. (6), now (7), is replaced (5/22 čl. 13)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 13",
+  "article": "čl. 30",
+  "after": 7,
+  "expect": "(7) Polazniku koji završi",
+  "text": "(8) Iznimno, za javno važeće programe usavršavanja nastavnika, stručnih suradnika i drugih andragoških zaposlenika koje provodi Pedagoški zavod izdaje se javno važeće uvjerenje o usavršavanju koje ima status javne isprave."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 14",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "expect": "(1) Извођење програма за стицање основног",
+  "old": "шест мјесеци",
+  "new": "četiri mjeseca",
+  "note": "5/22 čl. 14 quotes the words in Croatian, 'šest mjeseci'; st. (1) prints them in Serbian, which are replaced."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 14",
+  "article": "čl. 32",
+  "after": 5,
+  "expect": "(5) Извођење програма усавршавања",
+  "text": "(6) Ministarstvo će posebnim pravilnikom propisati način organiziranja, provođenja, dužinu trajanja, potrebni fond sati za stjecanje srednje stručne spreme, programa prekvalifikacije, programa osposobljavanja i programa brze obuke za potrebe poslodavca."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 15",
+  "article": "čl. 36",
+  "after": 1,
+  "expect": "Запосленици у јавним установама",
+  "text": "(2) Iznimno, organizator naobrazbe odraslih može angažirati osobu koja je u radnom odnosu kod drugog poslodavca za realizaciju programa za koje nije moguće osigurati stručan kadar na drugačiji način.",
+  "note": "čl. 36 prints its first paragraph without a number; the new paragraph is numbered '(2)' as 5/22 prints it."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 16",
+  "article": "čl. 37",
+  "paragraph": 2,
+  "expect": "(2) Организатор образовања одраслих дужан",
+  "old": "једном годишње",
+  "new": "najmanje jednom u dvije godine",
+  "note": "5/22 čl. 16 quotes the words in Croatian, 'jednom godišnje'; st. (2) prints them in Serbian, which are replaced."
+ },
+ {
+  "op": "repeal",
+  "by": "5/22 čl. 17",
+  "article": "čl. 38",
+  "expect": [
+   "(1) Полагањем испита одрасли"
+  ],
+  "note": "'Članak 38. briše se.': deleted without renumbering; the entry is kept with its title and emptied."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 18",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "expect": "(1) Полагање помоћничких",
+  "old": "сродним дјелатностима.",
+  "new": "сродним дјелатностима („Službene novine Federacije Bosne i Hercegovine“, broj: 75/21).",
+  "added": "(„Službene novine Federacije Bosne i Hercegovine“, broj: 75/21)",
+  "note": "5/22 čl. 18 adds the citation after 'djelatnostima' (Croatian); st. (1) prints 'дјелатностима' (Serbian)."
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 19",
+  "after": "čl. 39",
+  "article": {
+   "article": "čl. 39a",
+   "heading": "(Organ upravljanja u Centru)",
+   "paragraphs": [
+    "(1) Organ upravljanja u Centru je školski odbor.",
+    "(2) Imenovanje, sastav i nadležnosti školskog odbora reguliraju se Zakonom o srednjoj naobrazbi i odgoju – prečišćeni tekst (“Službene novine Tuzlanskog kantona”, br. 10/20, 11/20, 8/21 i 11/21) (u daljem tekstu: Zakon o srednjoj naobrazbi i odgoju).",
+    "(3) Iznimno, za Centre kao privatne ustanove školski odbor se sastoji od pet članova, i to tri člana školskog odbora imenuju se ispred osnivača, lokalne zajednice i tržišta rada na temelju natječaja i dva člana iz reda zaposlenika tog Centra."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 19",
+  "after": "čl. 39a",
+  "article": {
+   "article": "čl. 39b",
+   "heading": "(Organ rukovođenja u Centru)",
+   "paragraphs": [
+    "(1) Centrom rukovodi ravnatelj.",
+    "(2) Uvjete i smetnje za imenovanje ravnatelja, postupak imenovanja i razrješenja ravnatelja, mandat, mirovanje prava i dužnosti ravnatelja, nadležnosti ravnatelja, ocjena rada ravnatelja i suspenzija ravnatelja reguliraju se Zakonom o srednjoj naobrazbi i odgoju."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 19",
+  "after": "čl. 39b",
+  "article": {
+   "article": "čl. 39c",
+   "heading": "(Opći akti Centra)",
+   "paragraphs": [
+    "(1) Temeljni opći akt Centra su Pravila.",
+    "(2) Centar ima i druge opće akte sukladno zakonu i Pravilima.",
+    "(3) Sadržaj Pravila iz stavka (1) ovog članka regulira se Zakonom o srednjoj naobrazbi i odgoju i drugim zakonima."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "5/22 čl. 19",
+  "article": "čl. 39a",
+  "through": "čl. 39c",
+  "field": "part",
+  "text": "IVa. - ORGANI UPRAVLJANJA I RUKOVOĐENJA U CENTRU",
+  "note": "5/22 čl. 19 adds the chapter 'IVa. - ORGANI UPRAVLJANJA I RUKOVOĐENJA U CENTRU' before the new articles."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 20",
+  "article": "čl. 40",
+  "paragraph": 1,
+  "expect": "(1) Организатори образовања одраслих воде",
+  "text": "(1) Organizatori naobrazbe odraslih dužni su voditi sljedeću dokumentaciju:\na) matične knjige,\nb) registre uz matičnu knjigu,\nc) knjige zapisnika stručnih organa,\nd) knjige zapisnika organa upravljanja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 21",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "expect": "(1) У области образовањa",
+  "text": "(1) Organizatori naobrazbe odraslih dužni su voditi sljedeću evidenciju:\na) razredna knjiga za redovnu nastavu,\nb) dnevnik rada konzultativno-instruktivne nastave,\nc) dnevnik rada online nastave,\nd) dnevnik rada praktične nastave,\ne) akt o razlici i dodatnim ispitima kod prekvalifikacije i dokvalifikacije,\nf) plan izvođenja nastave i polaganje ispita,\ng) prijava i zapisnik za polaganje ispita,\nh) prijava i zapisnik za polaganje završnog ispita,\ni) tabelarni pregled uspjeha na ispitima,\nj) prijava i zapisnik za polaganje maturskog ispita i\nk) prijava i zapisnik za polaganje ispita osposobljavanja i usavršavanja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/22 čl. 22",
+  "article": "čl. 56",
+  "paragraph": 2,
+  "expect": "(2) Акт из става (1)",
+  "text": "(2) Suglasnost na akt iz stavka (1) ovog članka za organizatore naobrazbe odraslih čiji je osnivač Kanton daje Ministarstvo."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/22 čl. 23",
+  "article": "čl. 57",
+  "after": 2,
+  "expect": "(2) Стручни надзор",
+  "text": "(3) Bliži propis o vršenju stručnog nadzora iz stavka (2) ovog članka donosi Vlada Kantona."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 23",
+  "article": "čl. 57",
+  "paragraph": 4,
+  "expect": "(3) Инспекцијски надзор",
+  "old": "(3) Инспекцијски надзор",
+  "new": "(4) Инспекцијски надзор",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3) i (4) postaju stavci (4) i (5).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 23",
+  "article": "čl. 57",
+  "paragraph": 5,
+  "expect": "(4) У вршењу",
+  "old": "(4) У вршењу",
+  "new": "(5) У вршењу",
+  "renumber": {
+   "clause": "Dosadašnji stavci (3) i (4) postaju stavci (4) i (5).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 23",
+  "article": "čl. 57",
+  "paragraph": 5,
+  "expect": "(5) У вршењу",
+  "old": "Тузланског кантона.",
+  "new": "Тузланског кантона („Službene novine Tuzlanskog kantona“, br. 12/20 i 1/22).",
+  "added": "(„Službene novine Tuzlanskog kantona“, br. 12/20 i 1/22)",
+  "note": "5/22 čl. 23 adds the citation after 'Kantona' (Croatian); the paragraph prints 'кантона' (Serbian), the end of the law's title."
+ },
+ {
+  "op": "replace",
+  "by": "5/22 čl. 24",
+  "article": "čl. 58",
+  "field": "heading",
+  "old": "(Прекршаји и новчане казне)",
+  "new": "(Prekršaji i novčane kazne od 2.000 do 10.000 KM)",
+  "note": "5/22 čl. 24 restates the article with its title, in Croatian: the title is replaced with the text."
+ },
+ {
+  "op": "replace_article",
+  "by": "5/22 čl. 24",
+  "article": "čl. 58",
+  "expect": "(1) Новчаном казном у износу од 1.000 до 3.000",
+  "paragraphs": [
+   "(1) Novčanom kaznom u iznosu od 2.000 do 10.000 KM kaznit će se za prekršaj organizator naobrazbe odraslih, ako:\na) počne obavljati djelatnost naobrazbe odraslih prije donošenja rješenja o akreditaciji (članak 11. stavak (5));\nb) ne obavlja djelatnost sukladno programu naobrazbe (članak 15.);\nc) počne da realizira nove programe naobrazbe prije donošenja rješenja o ispunjenosti uvjeta za realizaciju novih programa naobrazbe (članak 25.);\nd) je izdao javnu ispravu o završenoj formalnoj ili javno važećoj neformalnoj naobrazbi odraslih suprotno člancima 30. i 31.;\ne) realizira programe u trajanju kraćem od propisanog člankom 32.",
+   "(2) Za prekršaje iz stavka (1) ovog članka kaznit će se i odgovorna osoba u organizatoru naobrazbe odraslih novčanom kaznom od 2.000 do 5.000 KM.",
+   "(3) Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera trajne zabrane izvođenja programa naobrazbe odraslih i briše se iz Registra organizatora naobrazbe odraslih."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "5/22 čl. 25",
+  "after": "čl. 58",
+  "article": {
+   "article": "čl. 58a",
+   "heading": "(Prekršaji i novčane kazne od 1.000 do 5.000 KM)",
+   "paragraphs": [
+    "(1) Novčanom kaznom u iznosu od 1.000 do 5.000 KM kaznit će se za prekršaj organizator naobrazbe odraslih, ako:\na) postupi suprotno odredbama članka 17. stavak (2);\nb) postupi suprotno odredbama članka 26. stavci (4), (5), (6) i (7);\nc) upiše polaznika suprotno odredbama članka 28.;\nd) ne zaključi ugovor sa polaznikom prilikom upisa iz članka 29.;\ne) programe izvode osobe koje ne ispunjavaju uvjete propisane odredbama članaka 34. i 35.;\nf) ne vodi dokumentaciju i evidenciju sukladno člancima 40. i 41.;\ng) javna sredstva troši nenamjenski;\nh) od polaznika naplati troškove koji se financiraju javnim sredstvima.",
+    "(2) Za prekršaje iz stavka (1) ovog članka kaznit će se i odgovorna osoba u organizatoru naobrazbe odraslih novčanom kaznom od 1.000 do 3.000 KM.",
+    "(3) Za prekršaje iz stavka (1) ovog članka organizatoru naobrazbe odraslih izriče se zaštitna mjera zabrane izvođenja programa naobrazbe odraslih u trajanju od jedne do tri godine."
+   ]
+  }
+ }
+]

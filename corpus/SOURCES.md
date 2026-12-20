@@ -201,3 +201,4 @@ file and a row here.
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
 | FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
 | Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
+| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |

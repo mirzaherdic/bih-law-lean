@@ -1,0 +1,49 @@
+{
+  "title": "Zakon o naučnoistraživačkom radu",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+  "source_urls": [
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/Sluzbene%20novine%20TK%20BR.%208-2021.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/SluzbenenovineTKBR9-2023.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.3-2024.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_18-2025.pdf"
+  ],
+  "fetched_at": "2026-12-20T00:28:12Z",
+  "consolidated": false,
+  "articles": 113,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Tuzlanski kanton adopted it and published it in 14/17 (GODINA 24 • TUZLA, PONEDJELJAK, 9. OKTOBAR 2017. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 14), item 549; the later amending acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-tuzlanski-zakon-o-naucnoistrazivackom-radu.json, each edit checked against the amending act's text in its issue (every inserted text found word for word).",
+    "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK', files under /Dokumenti/sl_novine/<year>/; also linked from vladatk.gov.ba). The cantonal Ministry of Education and Science (montk.gov.ba, 'Nauka – propisi') posts the law as copies of the gazette pages of the amending laws ('zakon-NIR.pdf', its link naming '14/17, 8/21, 16/22, 9/23, 3/24, 1/25 i 18/25'; the register of 2025 and the bylaws of 2026 give 2/25), not as a text of its own.",
+    "Language and script: Službene novine Tuzlanskog kantona prints each issue in one of the canton's three official languages in turn (the masthead: 'Izdanje na bosanskom / hrvatskom / srpskom jeziku'). Each text here is in the language and script of the issue that published it, so an article an amending law of another edition changed mixes the two: Latin Bosnian or Croatian words inside a Cyrillic article, or Cyrillic inside a Latin one, as the amending law printed them (corpus/README.md: inserted text keeps the amendment's wording). Where an amending law in another edition quotes the words it replaces in its own language, the edit replaces the corresponding words of the base text (its 'note' says so). Article ids are Latin ('Члан 14а.' is čl. 14a); list items keep their printed letters, Cyrillic or Latin.",
+    "Applying 8/21 (Serbian, Cyrillic): čl. 1 (čl. 7 st. (2): 'obrazovanja, nauke, kulture i sporta' becomes 'образовања и науке'; the law quotes the replaced words in Cyrillic, the Latin words of the text were replaced), čl. 2 (čl. 13: the same), čl. 3 (čl. 19: 'Владе Кантона' added after 'tijelo'), čl. 4 (čl. 20 replaced, with its title), čl. 5 (čl. 21 deleted), čl. 6 (čl. 22 replaced, with its title; 'научноистраживачког' in items ц) and д) is printed divided at a line end, and the masthead line 'ТУЗЛАНСКОГ КАНТОНА' of the next page is read between items е) and ф): both corrected in the amending text before the check, ACTS 'amending_fixes'), čl. 7 and 8 (čl. 23 and 24 deleted), čl. 9 (čl. 110 st. (3): '20. stav (9),' deleted); čl. 10–11 not applied. čl. 21, 23 and 24 are deleted without renumbering: kept with their titles and emptied (meta.json 'repealed').",
+    "Applying 16/22 (Bosnian): čl. 1 (čl. 16: '(u daljem tekstu: ANU BiH)' added in st. (1) b), st. (3) replaced, new st. (4)), čl. 2 (čl. 17 st. (1): 'Akademija nauka i umjetnosti Bosne i Hercegovine' becomes 'ANU BiH'), čl. 3 (čl. 39 st. (2): 'četiri' becomes 'dva' and 'dva' becomes 'jednog'; the second change was made first, where 'dva' stands, so that the 'dva' written for 'četiri' is not taken), čl. 4 (čl. 99 st. (2), (3) replaced), čl. 5 (čl. 103 st. (1): words added after 'konkurs'; the law prints them after a space and a comma, ' , sa izuzetkom', written here 'konkurs, sa izuzetkom'); čl. 6–7 not applied.",
+    "Applying 9/23 (Serbian, Cyrillic): čl. 1 (čl. 16 st. (3) and (4): 'и (2)' added after 'stava (1)', in Cyrillic); čl. 2 not applied.",
+    "Applying 3/24 (Croatian): čl. 1 (čl. 33 st. (3) replaced, words in st. (4)), čl. 2 (čl. 42 st. (2) replaced, 'članovi' becomes 'član' in st. (7), 'članova' becomes 'člana' in st. (9)), čl. 3 (čl. 46: 'ili u nastavnom' deleted in st. (3), new st. (4), st. (4) becomes (5), new st. (6)), čl. 4 (čl. 48 st. (4), (5) deleted); čl. 5 not applied.",
+    "Applying 2/25 (Croatian): čl. 1 (čl. 27: new st. (4)), čl. 2 (čl. 33 st. (1) replaced); čl. 3 not applied.",
+    "Applying 18/25 (Bosnian): čl. 1 (čl. 16: new item o) in st. (1), 'finansirati ili' added in st. (3)), čl. 2 (čl. 17: new st. (3)); čl. 3 (authorising a consolidated text) and čl. 4 not applied.",
+    "Kept as printed: in čl. 16 st. (1) item m) still ends '… saradnje i' and item n) '… razvoja.' before the new item o) (18/25 changes neither); article titles 'Oblasti obavljanja naučnostraživačkog rada' (čl. 7) and 'Kantonalni savjet za nauku i tenologiju' (čl. 19); čl. 2 st. (1) letters its definitions '… v), z), x)', in that order; čl. 22, as 8/21 left it, and čl. 20 in Cyrillic, čl. 33, 42, 46 partly in Croatian ('znanstvenoistraživačka', 'članka'), as the amending laws print them. Rejoined: the line break 'u stavu (1) tačke a), b),' / 'd) i e) ovog člana' in čl. 39 st. (2) (ACTS 'rejoin'), which the layout step had read as a list item d).",
+    "Text as extracted (scripts/corpus/tk_education.py): the issue's text layer; running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (5): ' s ciljem podizanja općeg' / 'civilizacijskog nivoa dru'; 'ih tehnoloških postupaka,' / 'sistema i usluga,'; 'vno uticao na rad matične' / 'naučnoistraživačke organi'; ', a prema usvojenom planu' / 'naučnoistraživačkog rada '; 'u stavu (1) tačke a), b),' / 'd) i e) ovog člana, ima n'.",
+    "Hyphens at line ends: 14/17 divides words at a line end, so a hyphen there is kept only where it joins two words of a compound (2: naučno-tehnološkog, poslovno-tehnološkog); dropped where it divides a word (5: istra-živačkorazvojnog, istraživačko-razvojnom, naučno-istraživački,, naučno-istraživačkog, orga-nizacija,). The law writes 'naučnoistraživački' (about 200 times) and 'istraživačkorazvojni' (10 times) as one word inside a line, but 'naučno-tehnološki' and 'poslovno-tehnološki' with a hyphen.",
+    "Amendment check (2026-12-20): the Assembly's chronological registers of Službene novine TK (Hronološki registar, listing every act of each issue; on the site for 1994–2025 except 2014) were searched for every act on scientific research ('istraživačk', 'истраживачк', 'znanstven', in Latin and Cyrillic); the text of every issue of 2026 on the site (1/26 to 14/26; 15/26 and later return 404 on 2026-12-20) was searched for the law's title. The acts found are 14/17 and the amending laws 8/21, 16/22, 9/23, 3/24, 2/25 and 18/25 applied here; bylaws of 2026 cite the law as '14/17, 8/21, 16/22, 9/23, 3/24, 2/25 i 18/25' (3/26, 6/26, 14/26). 18/25 čl. 3 authorises the Legislative Commission to establish a consolidated text; none is in 1/26–14/26. Not checked: issues after 14/26.",
+    "Edits applied: 8/21 čl. 1: replace čl. 7; 8/21 čl. 2: replace čl. 13; 8/21 čl. 3: replace čl. 19; 8/21 čl. 4: replace čl. 20; 8/21 čl. 4: replace_article čl. 20; 8/21 čl. 5: repeal čl. 21; 8/21 čl. 6: replace čl. 22; 8/21 čl. 6: replace_article čl. 22; 8/21 čl. 7: repeal čl. 23; 8/21 čl. 8: repeal čl. 24; 8/21 čl. 9: replace čl. 110; 16/22 čl. 1: replace čl. 16; 16/22 čl. 1: replace_paragraph čl. 16; 16/22 čl. 1: insert_paragraph čl. 16; 16/22 čl. 2: replace čl. 17; 16/22 čl. 3: replace čl. 39; 16/22 čl. 3: replace čl. 39; 16/22 čl. 4: replace_paragraph čl. 99; 16/22 čl. 4: replace_paragraph čl. 99; 16/22 čl. 5: replace čl. 103; 9/23 čl. 1: replace čl. 16; 9/23 čl. 1: replace čl. 16; 3/24 čl. 1: replace_paragraph čl. 33; 3/24 čl. 1: replace čl. 33; 3/24 čl. 2: replace_paragraph čl. 42; 3/24 čl. 2: replace čl. 42; 3/24 čl. 2: replace čl. 42; 3/24 čl. 3: replace čl. 46; 3/24 čl. 3: insert_paragraph čl. 46; 3/24 čl. 3: replace čl. 46; 3/24 čl. 3: insert_paragraph čl. 46; 3/24 čl. 4: delete_paragraph čl. 48; 3/24 čl. 4: delete_paragraph čl. 48; 2/25 čl. 1: insert_paragraph čl. 27; 2/25 čl. 2: replace_paragraph čl. 33; 18/25 čl. 1: replace čl. 16; 18/25 čl. 1: replace čl. 16; 18/25 čl. 2: insert_paragraph čl. 17."
+  ],
+  "repealed": {
+    "čl. 21": {
+      "by": "8/21 čl. 5",
+      "footnote": "Члан 21. брише се."
+    },
+    "čl. 23": {
+      "by": "8/21 čl. 7",
+      "footnote": "Члан 23. брише се."
+    },
+    "čl. 24": {
+      "by": "8/21 čl. 8",
+      "footnote": "Члан 24. брише се."
+    }
+  }
+}
