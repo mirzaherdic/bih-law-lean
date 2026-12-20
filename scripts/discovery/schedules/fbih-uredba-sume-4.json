@@ -1,0 +1,119 @@
+{
+  "act_dir": "fbih/uredba-o-sumama",
+  "act": "Uredba o šumama",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+  "version": "83/09 with 26/10, 38/10 and 60/11 applied by amend.py (corpus/; 60/11 čl. 1 replaced čl. 4 st. 2)",
+  "id": "fbih-uredba-sume-4",
+  "module": "FbihUredbaSume4",
+  "title": "FBiH Uredba o šumama čl. 4 st. 2 and čl. 58 st. 2: the body that consents to a state forest user's annual management plan, by whether the user has a valid forest management plan",
+  "situation": {
+    "name": "AnnualPlan",
+    "doc": "The annual forest management plan a user of state forests (korisnik šuma) submits for the next year."
+  },
+  "features": [
+    {
+      "field": "validPlan",
+      "kind": "bool",
+      "name": "the forest user has a valid forest management plan (važeća šumskoprivredna osnova)",
+      "evidence": {
+        "article": "čl. 4 st. 2",
+        "quote": "za šumskoprivredna društva koja imaju važeću šumskoprivrednu osnovu"
+      }
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "ConsentBody",
+    "doc": "the body that gives consent to the annual management plan",
+    "values": [
+      {
+        "ctor": "fedUprava",
+        "label": "Federalna uprava za šumarstvo"
+      },
+      {
+        "ctor": "fedMinistarstvo",
+        "label": "Federalno ministarstvo",
+        "spellings": [
+          "Federalno ministarstvo",
+          "Federalnom ministarstvu"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every annual management plan a state forest user must submit: čl. 4 st. 2 makes the user submit it by 30.11. for the next year and names the consenting body for users with and without a valid forest management plan",
+    "evidence": {
+      "article": "čl. 4 st. 2",
+      "quote": "Saglasnost, na godišnji plan gospodarenja šumama, koji je korisnik šuma dužan dostaviti nakasnije do 30.11. tekuće za narednu godinu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4 st. 2 sentence 1",
+      "norm": "fbih/uredba-o-sumama#cl-4-2.2",
+      "given": [
+        [
+          "validPlan",
+          true,
+          "koja imaju važeću šumskoprivrednu osnovu"
+        ]
+      ],
+      "when": [],
+      "out": "fedUprava",
+      "evidence": "daje Federalna uprava za šumarstvo u roku od 30 dana od dana prijema plana za šumskoprivredna društva koja imaju važeću šumskoprivrednu osnovu"
+    },
+    {
+      "cite": "čl. 4 st. 2 sentence 2",
+      "norm": "fbih/uredba-o-sumama#cl-4-2.3",
+      "given": [
+        [
+          "validPlan",
+          false,
+          "koja nemaju važeću šumskoprivrednu osnovu"
+        ]
+      ],
+      "when": [],
+      "out": "fedMinistarstvo",
+      "evidence": "Za preduzeća koja nemaju važeću šumskoprivrednu osnovu saglasnost daje Federalno ministarstvo poljoprivrede, vodoprivrede i šumarstva"
+    },
+    {
+      "cite": "čl. 58 st. 2",
+      "norm": "fbih/uredba-o-sumama#cl-58-2",
+      "given": [
+        [
+          "validPlan",
+          false,
+          "Do donošenja šumsko privrednih osnova iz stava 1. ovog člana"
+        ]
+      ],
+      "when": [],
+      "out": "fedMinistarstvo",
+      "evidence": "Do donošenja šumsko privrednih osnova iz stava 1. ovog člana državnim šumama u granicama ovih šumsko privrednih područja gospodarit će se na osnovu godišnjeg plana gospodarenja šumama. Korisnik šuma je dužan godišnji plan gospodarenja šumama za narednu godinu dostaviti Federalnom ministarstvu najkasnije do 30. novembra tekuće godine u svrhu izdavanja saglasnosti."
+    }
+  ],
+  "readings": [
+    "One plan has one consenting body: two different bodies for one plan clash (Outcomes.exact).",
+    "čl. 58 st. 2 governs state forests in areas for which no forest management plan exists until the cantonal ministry adopts one (st. 1); such a user has no valid plan, so the rule is read with validPlan = false. It sends the plan to the Federal Ministry 'u svrhu izdavanja saglasnosti', read as the Ministry's consent.",
+    "Sentence 2 of čl. 4 st. 2 (60/11) speaks of 'preduzeća', sentence 1 of 'šumskoprivredna društva'; both are read as the forest users of the paragraph's first words ('korisnik šuma')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 4 st. 2",
+      "quote": "uz prethodno pribavljenu saglasnost Federalne uprave za šumarstvo",
+      "status": "unsupported",
+      "why": "the Federal Administration's prior consent to the Ministry's consent: a step before the outcome, not a second consenting body for the plan"
+    },
+    {
+      "article": "čl. 58 st. 4",
+      "quote": "kantonalna uprava izrađuje godišnje planove sječa i dostavlja ih do 30. novembra tekuće godine za narednu godinu kantonalnom ministarstvu u svrhu izdavanja saglasnosti",
+      "status": "unsupported",
+      "why": "annual felling plans for private forests made by the cantonal administration: another plan and another author, outside the situation (a state forest user's annual management plan)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

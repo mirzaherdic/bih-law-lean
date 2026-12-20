@@ -360,9 +360,19 @@ Acts: `fbih/zakon-o-sumama`, `fbih/uredba-o-sumama`
   renumbered čl. 6 st. 3-7 and left st. 7 citing 'stava 4.' (lead for MH-706).
 - End of application: the law six months after the Constitutional Court's judgment U-26/08 (36/09 of 27. 5. 2009), the Uredba six months
   after U-28/10 (34/11 of 6. 6. 2011); both days are reckoned, not printed, so no `validity` block was written.
-- Norms (MH-699, `norms_partial`): the charges and their distribution only. Shares are `percent_federation`, `percent_canton`, the base rates
-  `rate_percent`, and the Uredba's čl. 47 st. 1 tač. a-c `percent_of_revenue` (points of the base, not shares of the charge: 1,0 + 1,0 +
-  5,0 = the 7% of čl. 33); `conditions` say where 29/03 or 26/10 wrote the words.
+- Norms (MH-699 the charges and their distribution; MH-706 the rest, `norms_partial` removed): shares are `percent_federation`,
+  `percent_canton`, the base rates `rate_percent`, and the Uredba's čl. 47 st. 1 tač. a-c `percent_of_revenue` (points of the base, not
+  shares of the charge: 1,0 + 1,0 + 5,0 = the 7% of čl. 33); `conditions` say where 29/03, 26/10, 38/10 or 60/11 wrote the words.
+  Penalties are `prohibition` norms with `fine_min_km`/`fine_max_km`; the items of the penalty articles printed '1.', '2.' (Uredba
+  čl. 53-56) are further norms on the article. The law's čl. 69 is split by the source's line breaks: the tail
+  of item 11 and item 12 are its second paragraph, items 13-19 its third, the responsible person's fine its fourth; the norms cite
+  them as printed. The law's čl. 71 st. 1 prints item 26 as '26.' (a further norm on the paragraph).
+- MH-706 screened both whole acts (`documentation/screening/mh-706.json`): BIH-0621 ('privatne šume', law čl. 44 st. 1 and 3),
+  BIH-0622 (law čl. 67 st. 4), BIH-0623 (law čl. 19 st. 8 and 60 st. 1 tač. c, the funds 29/03 replaced), BIH-0624 to BIH-0626 (Uredba
+  čl. 6 st. 7, 53 tač. 6, 56 tač. 3: references 26/10's renumbering of čl. 6 left behind), BIH-0627 (Uredba čl. 4 st. 2 as replaced by
+  60/11 and čl. 55 tač. 1, which still names the cantonal administration). The 83/09 text of čl. 4 st. 2 and čl. 6 was read in the
+  Ministry's PDF of the gazette pages (the amend.py edits of 60/11 do not record the replaced text). Finite-case schedule:
+  `scripts/discovery/schedules/fbih-uredba-sume-4.json`.
 - Screened against the payment rulebook's tač. 5.8 (`documentation/screening/mh-699.json`): BIH-0619 (tač. 5.8.6 pays 1% + 1% + 5% of
   the amount of the state forest charge), BIH-0620 (tač. 5.8.3 pays the 80% of the generally beneficial functions charge to the canton of
   the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (ingested in MH-705, next section) pays the

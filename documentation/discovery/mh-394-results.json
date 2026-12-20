@@ -1926,6 +1926,50 @@
       "known": []
     },
     {
+      "id": "fbih-uredba-sume-4",
+      "title": "FBiH Uredba o šumama čl. 4 st. 2 and čl. 58 st. 2: the body that consents to a state forest user's annual management plan, by whether the user has a valid forest management plan",
+      "module": "BihLaw.Discovery.FbihUredbaSume4",
+      "rules": 3,
+      "features": [
+        {
+          "field": "validPlan",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 4 st. 2",
+          "status": "unsupported",
+          "why": "the Federal Administration's prior consent to the Ministry's consent: a step before the outcome, not a second consenting body for the plan"
+        },
+        {
+          "article": "čl. 58 st. 4",
+          "status": "unsupported",
+          "why": "annual felling plans for private forests made by the cantonal administration: another plan and another author, outside the situation (a state forest user's annual management plan)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zod-8",
       "title": "FBiH Zakon o doprinosima čl. 8 st. 2 tač. a–g: the coefficient of the entrepreneur's contribution base, by the kind of self-employed activity, how its income is determined for income tax, and whether it is a low-accumulation traditional craft or taxi service",
       "module": "BihLaw.Discovery.FbihZod8",
