@@ -161829,5 +161829,1751 @@
         ]
       }
     }
+  },
+  "fbih-vet-naknade-10-1": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c10_1a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_1b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ],
+        "c10_1c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1501
+              ]
+            ]
+          }
+        ],
+        "c10_1d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c10_1e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c10_1a c10_1b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_1a c10_1c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_1a c10_1d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_1a c10_1e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_1b c10_1a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ],
+        "c10_1b c10_1c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ],
+        "c10_1b c10_1d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ],
+        "c10_1b c10_1e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ],
+        "c10_1c c10_1a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1501
+              ]
+            ]
+          }
+        ],
+        "c10_1c c10_1b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1501
+              ]
+            ]
+          }
+        ],
+        "c10_1c c10_1d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1501
+              ]
+            ]
+          }
+        ],
+        "c10_1c c10_1e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1501
+              ]
+            ]
+          }
+        ],
+        "c10_1d c10_1a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c10_1d c10_1b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c10_1d c10_1c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c10_1d c10_1e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c10_1e c10_1a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c10_1e c10_1b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c10_1e c10_1c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c10_1e c10_1d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              3001
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-11": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                10000
+              ],
+              "čl. 11 st. 1 tač. 1",
+              "čl. 11 st. 1 tač. 2"
+            ],
+            [
+              [
+                10000
+              ],
+              "čl. 11 st. 1 tač. 2",
+              "čl. 11 st. 1 tač. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c11_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c11_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000
+              ]
+            ]
+          }
+        ],
+        "c11_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c11_1_1 c11_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c11_1_1 c11_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c11_1_2 c11_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c11_1_2 c11_1_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10000
+              ]
+            ]
+          }
+        ],
+        "c11_1_3 c11_1_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ],
+        "c11_1_3 c11_1_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-13": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                1
+              ],
+              "čl. 13 tač. 1",
+              "čl. 13 tač. 2"
+            ],
+            [
+              [
+                1
+              ],
+              "čl. 13 tač. 2",
+              "čl. 13 tač. 1"
+            ],
+            [
+              [
+                2
+              ],
+              "čl. 13 tač. 2",
+              "čl. 13 tač. 3"
+            ],
+            [
+              [
+                2
+              ],
+              "čl. 13 tač. 3",
+              "čl. 13 tač. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c13_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c13_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c13_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c13_1 c13_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_1 c13_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_1 c13_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c13_2 c13_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c13_2 c13_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c13_2 c13_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c13_3 c13_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c13_3 c13_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c13_3 c13_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c13_4 c13_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c13_4 c13_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c13_4 c13_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-14": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                1
+              ],
+              "čl. 14 tač. 1",
+              "čl. 14 tač. 2"
+            ],
+            [
+              [
+                1
+              ],
+              "čl. 14 tač. 2",
+              "čl. 14 tač. 1"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 14 tač. 2",
+              "čl. 14 tač. 3"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 14 tač. 3",
+              "čl. 14 tač. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c14_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c14_1 c14_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_1 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_1 c14_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c14_2 c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c14_2 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c14_2 c14_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "c14_3 c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c14_3 c14_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c14_3 c14_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c14_4 c14_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c14_4 c14_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c14_4 c14_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-16": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                10
+              ],
+              "čl. 16 tač. 1",
+              "čl. 16 tač. 2"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 16 tač. 2",
+              "čl. 16 tač. 1"
+            ],
+            [
+              [
+                50
+              ],
+              "čl. 16 tač. 2",
+              "čl. 16 tač. 3"
+            ],
+            [
+              [
+                50
+              ],
+              "čl. 16 tač. 3",
+              "čl. 16 tač. 2"
+            ],
+            [
+              [
+                100
+              ],
+              "čl. 16 tač. 3",
+              "čl. 16 tač. 4"
+            ],
+            [
+              [
+                100
+              ],
+              "čl. 16 tač. 4",
+              "čl. 16 tač. 3"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c16_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50
+              ]
+            ]
+          }
+        ],
+        "c16_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c16_1 c16_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_1 c16_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_1 c16_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_2 c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c16_2 c16_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c16_2 c16_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c16_3 c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50
+              ]
+            ]
+          }
+        ],
+        "c16_3 c16_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                51
+              ]
+            ]
+          }
+        ],
+        "c16_3 c16_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                50
+              ]
+            ]
+          }
+        ],
+        "c16_4 c16_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100
+              ]
+            ]
+          }
+        ],
+        "c16_4 c16_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100
+              ]
+            ]
+          }
+        ],
+        "c16_4 c16_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                101
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-18": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                10
+              ],
+              "čl. 18 tač. 1",
+              "čl. 18 tač. 2"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 18 tač. 2",
+              "čl. 18 tač. 1"
+            ],
+            [
+              [
+                25
+              ],
+              "čl. 18 tač. 2",
+              "čl. 18 tač. 3"
+            ],
+            [
+              [
+                25
+              ],
+              "čl. 18 tač. 3",
+              "čl. 18 tač. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c18_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                25
+              ]
+            ]
+          }
+        ],
+        "c18_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                51
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c18_1 c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c18_1 c18_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c18_1 c18_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c18_2 c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c18_2 c18_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c18_2 c18_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c18_3 c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                25
+              ]
+            ]
+          }
+        ],
+        "c18_3 c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                26
+              ]
+            ]
+          }
+        ],
+        "c18_3 c18_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                25
+              ]
+            ]
+          }
+        ],
+        "c18_4 c18_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                51
+              ]
+            ]
+          }
+        ],
+        "c18_4 c18_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                51
+              ]
+            ]
+          }
+        ],
+        "c18_4 c18_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                51
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-8": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                3
+              ],
+              "čl. 8 tač. 1",
+              "čl. 8 tač. 2"
+            ],
+            [
+              [
+                3
+              ],
+              "čl. 8 tač. 2",
+              "čl. 8 tač. 1"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 8 tač. 2",
+              "čl. 8 tač. 3"
+            ],
+            [
+              [
+                10
+              ],
+              "čl. 8 tač. 3",
+              "čl. 8 tač. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c8_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c8_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c8_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c8_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c8_1 c8_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c8_1 c8_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c8_1 c8_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c8_2 c8_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c8_2 c8_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c8_2 c8_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ],
+        "c8_3 c8_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c8_3 c8_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c8_3 c8_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                10
+              ]
+            ]
+          }
+        ],
+        "c8_4 c8_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c8_4 c8_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c8_4 c8_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-9": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                5
+              ],
+              "čl. 9 tač. 1",
+              "čl. 9 tač. 2"
+            ],
+            [
+              [
+                5
+              ],
+              "čl. 9 tač. 2",
+              "čl. 9 tač. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c9_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c9_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c9_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c9_1 c9_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c9_1 c9_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c9_2 c9_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c9_2 c9_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                5
+              ]
+            ]
+          }
+        ],
+        "c9_3 c9_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c9_3 c9_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-20": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c20": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "incl": {
+        "c20 c22": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c22 c20": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "points": [
+            []
+          ]
+        }
+      ]
+    }
+  },
+  "fbih-vet-naknade-10-3": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c10_3a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_3b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c10_3a c10_3b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c10_3b c10_3a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

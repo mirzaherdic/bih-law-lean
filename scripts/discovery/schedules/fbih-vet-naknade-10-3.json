@@ -1,0 +1,84 @@
+{
+  "act_dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+  "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "version": "51/11 with 55/12, 5/16 and 62/21 applied (corpus/, MH-707); none of the amendments touches čl. 5-19",
+  "id": "fbih-vet-naknade-10-3",
+  "module": "FbihVetNaknade10_3",
+  "title": "FBiH Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11 …) čl. 10 tač. 3: the daily charge per tonne for milk products (ice cream) at the place of production, by the day's tonnage",
+  "situation": {
+    "name": "Day",
+    "doc": "A day of examination and control of milk products (ice cream) at the place of production (čl. 10 tač. 3), by the tonnes of the day."
+  },
+  "measures": [
+    {
+      "field": "tonnes",
+      "name": "tone proizvoda od mlijeka u danu",
+      "unit": "tona",
+      "evidence": {
+        "article": "čl. 10 tač. 3 a",
+        "quote": "a) do 3 t 10,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Charge",
+    "doc": "the charge the rule fixes for the case",
+    "values": [
+      {
+        "ctor": "k10_00",
+        "label": "10,00 KM"
+      },
+      {
+        "ctor": "k6_00",
+        "label": "6,00 KM"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every day of examination of milk products at the place of production ('3. Proizvodi od mlijeka (sladoled) po toni:')",
+    "evidence": {
+      "article": "čl. 10",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 10 tač. 3 a",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.7",
+      "when": [
+        [
+          "le",
+          "tonnes",
+          3
+        ]
+      ],
+      "out": "k10_00",
+      "evidence": "a) do 3 t 10,00 KM"
+    },
+    {
+      "cite": "čl. 10 tač. 3 b",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-10.8",
+      "when": [
+        [
+          "gt",
+          "tonnes",
+          3
+        ]
+      ],
+      "out": "k6_00",
+      "evidence": "b) preko 3 t 6,00 KM"
+    }
+  ],
+  "readings": [
+    "Measure: the tonnes of milk products of one day in whole tonnes (the rate is 'po toni'); 'do 3 t' and 'preko 3 t' meet at 3 t, so a tonnage that is not whole adds no case.",
+    "'do N' and 'od N' are read inclusively, as the method reads 'do' and 'od' (BIH-0270, BIH-0601), 'iznad'/'preko' strictly; where one band ends 'do N' and the next begins 'od N' both include N, and whether the drafter meant the lower band to stop below N is a reading the text does not settle.",
+    "The outcome is the rate the point fixes for the case; one charge carries one rate, so two different rates clash (Outcomes.exact)."
+  ],
+  "outside": [],
+  "known": []
+}

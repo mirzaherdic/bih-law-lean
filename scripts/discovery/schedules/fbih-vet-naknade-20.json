@@ -1,0 +1,153 @@
+{
+  "act_dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+  "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "version": "51/11 with 55/12, 5/16 and 62/21 applied (corpus/, MH-707); čl. 22 as 55/12 worded it",
+  "id": "fbih-vet-naknade-20",
+  "module": "FbihVetNaknade20",
+  "title": "FBiH Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11 …) čl. 20 and 22: whose revenue a charge of čl. 5-19 is, by who examined and which article charges it",
+  "situation": {
+    "name": "Charge",
+    "doc": "A charge of čl. 5-19 for an examination and control carried out under the rulebook."
+  },
+  "features": [
+    {
+      "field": "examiner",
+      "kind": "enum",
+      "type": "Examiner",
+      "name": "who carries out the examination and control (čl. 26)",
+      "evidence": {
+        "article": "čl. 26",
+        "quote": "veterinarsko-zdravstveni pregled i kontrolu obavljaju kantonalni veterinarski inspektori i veterinari iz veterinarskih organizacija"
+      },
+      "values": [
+        {
+          "ctor": "inspektor",
+          "label": "kantonalni veterinarski inspektori",
+          "evidence": {
+            "article": "čl. 26",
+            "quote": "obavljaju kantonalni veterinarski inspektori"
+          }
+        },
+        {
+          "ctor": "organizacija",
+          "label": "veterinari iz veterinarskih organizacija",
+          "evidence": {
+            "article": "čl. 26",
+            "quote": "veterinari iz veterinarskih organizacija"
+          }
+        }
+      ]
+    },
+    {
+      "field": "charge",
+      "kind": "enum",
+      "type": "ChargeArticle",
+      "name": "the article that sets the charge",
+      "evidence": {
+        "article": "čl. 20",
+        "quote": "naknade iz čl. 5. do 19. ovog pravilnika"
+      },
+      "values": [
+        {
+          "ctor": "c5do18",
+          "label": "naknade iz čl. 5. do 18.",
+          "evidence": {
+            "article": "čl. 22",
+            "quote": "naknade iz čl. 5. do 18. ovog pravilnika"
+          }
+        },
+        {
+          "ctor": "c19",
+          "label": "pošiljki iz uvoza",
+          "evidence": {
+            "article": "čl. 19",
+            "quote": "Za obavljene veterinarsko-zdravstvene preglede i kontrolu pošiljki iz uvoza"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Revenue",
+    "doc": "whose revenue the charge is",
+    "values": [
+      {
+        "ctor": "budzeti",
+        "label": "u iznosu od 80% su prihod budžeta kantona, a 20% prihodi Budžeta Federacije"
+      },
+      {
+        "ctor": "organizacija",
+        "label": "prihod veterinarske organizacije"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every charge of čl. 5-19: čl. 20 and 22 distribute them ('NAČIN RASPODJELE'), and čl. 26 names who examines",
+    "evidence": {
+      "article": "čl. 20",
+      "quote": "naknade iz čl. 5. do 19. ovog pravilnika"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 20",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-20",
+      "given": [
+        [
+          "examiner",
+          "inspektor",
+          "obavljaju nadležni kantonalni veterinarski inspektori"
+        ]
+      ],
+      "when": [],
+      "out": "budzeti",
+      "evidence": "Kad veterinarsko-zdravstveni pregled i kontrolu obavljaju nadležni kantonalni veterinarski inspektori, naknade iz čl. 5. do 19. ovog pravilnika u iznosu od 80% su prihod budžeta kantona, a 20% prihodi Budžeta Federacije."
+    },
+    {
+      "cite": "čl. 22",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-22",
+      "given": [
+        [
+          "examiner",
+          "organizacija",
+          "obavljaju veterinari iz veterinarskih organizacija"
+        ],
+        [
+          "charge",
+          "c5do18",
+          "naknade iz čl. 5. do 18. ovog pravilnika"
+        ]
+      ],
+      "when": [],
+      "out": "organizacija",
+      "evidence": "Kad veterinarsko - zdravstveni pregled i kontrolu obavljaju veterinari iz veterinarskih organizacija naknade iz čl. 5. do 18. ovog pravilnika su prihod veterinarske organizacije koja je izvršila pregled i kontrolu i uplaćuje se na račun veterinarske organizacije."
+    }
+  ],
+  "readings": [
+    "One charge has one owner: two different owners clash (Outcomes.exact).",
+    "čl. 20 names all charges of čl. 5-19 ('naknade iz čl. 5. do 19.'), so it tests only the examiner; čl. 22 (55/12) names those of čl. 5-18 only.",
+    "čl. 26 names the only two examiners; the feature has no third value."
+  ],
+  "outside": [
+    {
+      "article": "čl. 21 st. 1",
+      "quote": "Naknade iz čl. 5. do 19. ovog pravilnika uplaćuju se prema odredbama važećeg Pravilnika o načinu naplate javnih prihoda",
+      "status": "unsupported",
+      "why": "how a charge is paid (to the accounts the payment rulebook names, on the inspector's order), not whose revenue it is; read against čl. 22 by hand (semantic): čl. 22 is the special rule for the veterinary organisations' charges"
+    },
+    {
+      "article": "čl. 21 st. 2",
+      "quote": "umanjuju se za 90%",
+      "status": "unsupported",
+      "why": "a reduction of the amount, not its owner"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

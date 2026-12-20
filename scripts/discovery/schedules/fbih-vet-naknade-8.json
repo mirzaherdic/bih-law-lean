@@ -1,0 +1,128 @@
+{
+  "act_dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+  "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+  "version": "51/11 with 55/12, 5/16 and 62/21 applied (corpus/, MH-707); none of the amendments touches čl. 5-19",
+  "id": "fbih-vet-naknade-8",
+  "module": "FbihVetNaknade8",
+  "title": "FBiH Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11 …) čl. 8: the daily charge per tonne for meat processing, by the day's tonnage",
+  "situation": {
+    "name": "Day",
+    "doc": "A day of meat processing in an establishment of čl. 8, by the tonnes of product of the day."
+  },
+  "measures": [
+    {
+      "field": "tonnes",
+      "name": "tone proizvoda u danu",
+      "unit": "tona",
+      "evidence": {
+        "article": "čl. 8 tač. 2",
+        "quote": "2. od 3 do 10 tona 8,00 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Charge",
+    "doc": "the charge the rule fixes for the case",
+    "values": [
+      {
+        "ctor": "k10_00",
+        "label": "10,00 KM"
+      },
+      {
+        "ctor": "k8_00",
+        "label": "8,00 KM"
+      },
+      {
+        "ctor": "k6_00",
+        "label": "6,00 KM"
+      },
+      {
+        "ctor": "k4_00",
+        "label": "4,00 KM"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every day of meat processing in such an establishment: the charge is paid daily ('plaća se dnevno naknada po toni proizvoda')",
+    "evidence": {
+      "article": "čl. 8",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu prerade mesa u objektima, gdje se meso obrađuje, prerađuje i dorađuje plaća se dnevno naknada po toni proizvoda u visini:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 8 tač. 1",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-8",
+      "when": [
+        [
+          "le",
+          "tonnes",
+          3
+        ]
+      ],
+      "out": "k10_00",
+      "evidence": "1. do 3 tone 10,00 KM"
+    },
+    {
+      "cite": "čl. 8 tač. 2",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-8.2",
+      "when": [
+        [
+          "ge",
+          "tonnes",
+          3
+        ],
+        [
+          "le",
+          "tonnes",
+          10
+        ]
+      ],
+      "out": "k8_00",
+      "evidence": "2. od 3 do 10 tona 8,00 KM"
+    },
+    {
+      "cite": "čl. 8 tač. 3",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-8.3",
+      "when": [
+        [
+          "ge",
+          "tonnes",
+          10
+        ],
+        [
+          "le",
+          "tonnes",
+          15
+        ]
+      ],
+      "out": "k6_00",
+      "evidence": "3. od 10 do 15 tona 6,00 KM"
+    },
+    {
+      "cite": "čl. 8 tač. 4",
+      "norm": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine#cl-8.4",
+      "when": [
+        [
+          "gt",
+          "tonnes",
+          15
+        ]
+      ],
+      "out": "k4_00",
+      "evidence": "4. za svaku započetu tonu iznad 15 tona 4,00 KM"
+    }
+  ],
+  "readings": [
+    "Measure: the tonnes of product of one day, counted in whole started tonnes as tač. 4 counts them ('za svaku započetu tonu'); a day's tonnage that is not whole is outside this grid.",
+    "'do N' and 'od N' are read inclusively, as the method reads 'do' and 'od' (BIH-0270, BIH-0601), 'iznad'/'preko' strictly; where one band ends 'do N' and the next begins 'od N' both include N, and whether the drafter meant the lower band to stop below N is a reading the text does not settle.",
+    "The outcome is the rate the point fixes for the case; one charge carries one rate, so two different rates clash (Outcomes.exact). Tač. 4 is read as the rate for a day above 15 t (per started tonne); whether the first 15 t of such a day are charged at the rates of tač. 1-3 does not change which point applies."
+  ],
+  "outside": [],
+  "known": []
+}

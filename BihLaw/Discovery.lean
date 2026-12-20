@@ -32,6 +32,16 @@ import BihLaw.Discovery.FbihUplata81
 import BihLaw.Discovery.FbihUplata91
 import BihLaw.Discovery.FbihUplata96
 import BihLaw.Discovery.FbihUredbaSume4
+import BihLaw.Discovery.FbihVetNaknade10_1
+import BihLaw.Discovery.FbihVetNaknade10_3
+import BihLaw.Discovery.FbihVetNaknade11
+import BihLaw.Discovery.FbihVetNaknade13
+import BihLaw.Discovery.FbihVetNaknade14
+import BihLaw.Discovery.FbihVetNaknade16
+import BihLaw.Discovery.FbihVetNaknade18
+import BihLaw.Discovery.FbihVetNaknade20
+import BihLaw.Discovery.FbihVetNaknade8
+import BihLaw.Discovery.FbihVetNaknade9
 import BihLaw.Discovery.FbihZod8
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.FbihZpd23

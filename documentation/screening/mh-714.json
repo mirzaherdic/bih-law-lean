@@ -1,0 +1,353 @@
+{
+ "issue": "MH-714",
+ "kind": "sweep",
+ "title": "Candidate search of the FBiH Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu (51/11, 55/12, 5/16, 62/21) and the Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja (55/12), whole acts, and against the payment rulebook's tač. 5.12 (replaces the MH-707 deferrals): candidates BIH-0634 to BIH-0650",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+   "fingerprint": "504b44678747e95d89f9dd657ff881c61f906b99d5d8ff5e8ca3084fa639e63b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja",
+   "fingerprint": "7fbb45ba603ddf4d0b32d3d4f2028a70147300e0449ea0239a1e050c28874f5c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "fb2ac7ca76c68efa25450359929964496a0a7732c2ad10b1311dbd4496024ec3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Searched here for tač. 5.12 only (5.12.1-5.12.7, against the two veterinary charge rulebooks); the other points are not searched again (MH-692, MH-695, MH-700)."
+  },
+  {
+   "dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "b3b90ce754fed207ad235452268c901528f4944b17e4834df8226355019b6b64",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Read for čl. 4 tač. c only (the residual owner of federal charges), as MH-700 and MH-707 did; not searched."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "findings": [
+     "BIH-0636",
+     "BIH-0642",
+     "BIH-0643",
+     "BIH-0644"
+    ],
+    "note": "Read in full (both acts are fully extracted, coverage 0/0/0/0). Definitions, scope and distribution articles first (51/11 čl. 1-3, 20-26; 55/12 čl. 1-2, 4, 8, 10). Every pair of charges that can reach one examination compared, within each act and across the two. Found by reading (the band lists with ends at 2,5 or 1,5 t, which the grid does not take): BIH-0636 (51/11 čl. 10 tač. 5, raw milk, bands sharing 10, 5 and 2,5 t), BIH-0642 (čl. 19 tač. a-c, imported consignments, 10, 5, 2,5 t), BIH-0643 and BIH-0644 (55/12 čl. 5 and 6, 10, 5, 2,5 t); the whole-number band lists are under threshold_grid, the missing bands under gap. Leads of the issue body: lead 1 is under threshold_grid and gap; lead 2 (whose revenue the čl. 19 charge is when a veterinary organisation examines) under finite_case and gap: dropped; lead 3 (čl. 21 st. 2 reduces the charges of čl. 5-11 and 13 by 90% for export establishments with HACCP or ISO and leaves out čl. 12): dropped, the list is the rulebook's choice and čl. 12 is the charge for shot game (pregled odstrijeljene divljači, per carcass), no establishment's charge; čl. 14-19 are left out too; a reduction not given is an outcome (no reduction), not a gap or a conflict, and the act states no purpose it would invert; lead 4 (55/12 čl. 8 st. 2-3 against the payment rulebook's tač. 5.12.2): dropped, see the second entry. Read and not recorded: (1) 51/11 čl. 21 st. 1 (all charges of čl. 5-19 paid under the payment rulebook on the inspector's order) against čl. 22 (55/12: the charges of čl. 5-18 are the veterinary organisation's revenue, paid to its account, when its veterinarians examine): both worded by 55/12 on one day; čl. 22 is the special rule for examinations by veterinary organisations (the payment rulebook governs only public revenue, and čl. 2 gives the organisation's veterinarian his own form, the račun-priznanica), so lex specialis decides. (2) čl. 7 st. 2 (3,00 KM per started tonne where cutting is done in an establishment with the slaughterhouse's veterinary control number) against st. 4 (a small cutting plant 'u sklopu klaonice': 10,00 KM for the first tonne of the week and st. 1's 6,00 KM for each further one): st. 3 and 4 are the small-capacity variants of st. 1 and 2, so st. 4 is the special rule for small plants within a slaughterhouse; that it refers to st. 1's rate rather than st. 2's is a choice of amount, not a clash. St. 3 against st. 4: st. 4 is narrower (lex specialis). (3) 55/12 čl. 3 st. 1: 'tele' against 'govedo', 'prase do 2 mjeseca starosti' against 'svinja', 'janje i jare do 2 mjeseca' against 'ovca i koza', 'ždrijebe do 3 mjeseca' against 'konj': the young animal is the special case; 'perad do 10 dana starosti' against 'brojler' read the same way (the list prices the young stage apart in every group); tač. 15 'druge kućne životinje, izuzev pasa i mačaka' against tač. 6 (kunići): tač. 15 is the residual class for household animals the list does not price elsewhere, as its express exclusion of dogs and cats (tač. 4, 5) shows, so a pet rabbit takes tač. 6. (4) 51/11 čl. 5 (per animal slaughtered, examination on arrival at the lairage included, čl. 2) and 55/12 čl. 5 (imported animals examined on unloading at the slaughterhouse): two charges for one imported animal can both be paid, so cumulative charges are no conflict; 51/11 čl. 25 (charges without VAT) and 55/12 čl. 9 (čl. 3, 6, 7 with VAT) speak of different charges. (5) 51/11 čl. 10 tač. 4 ('Puževi, žabe i mekušci po kg 0,05 KM') and čl. 15 tač. 1 ('školjke na kg 0,05 KM'): the same rate. 51/11 čl. 5 st. 4 (craft slaughterhouses: 25,00 KM for the first animal) and st. 5 (trichinella), čl. 11 st. 2 and čl. 17 st. 2: special rules of their articles. (6) 51/11 čl. 12 (shot game) and čl. 5 st. 1 tač. 7-9 (wild animals slaughtered): different examinations (after shooting, before slaughter); čl. 18 (internal trade) and čl. 19 (imports): disjoint. (7) 51/11 čl. 29 and 55/12 čl. 13 (15 days to pay), čl. 27/28 and 55/12 čl. 11/12 (reports by the 10th): the same values. Mechanical slips seen (not findings): 51/11 čl. 5 st. 1 tač. 5 'više od 10 000 do komada' (no upper number; read 'više od 10 000 komada'); 55/12 čl. 5 tač. b point 3 'od 2,5 do t' (the Croatian text prints '5 t'); 55/12 čl. 3 numbers its points 1-11 then 15.",
+    "replaces": [
+     "MH-707"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.12.1-5.12.7",
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 20-22, 24, 26",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 5, 8, 10"
+    ],
+    "note": "The payment rulebook's tač. 5.12 against both rulebooks (MH-707 searched tač. 5.12.2 and 5.12.5; read again whole). Tač. 5.12.2 (rbr. 1, 722511: paid to the cantonal budget account for examinations by the cantonal inspection, distributed 20% Federation, 80% canton by the cantonal treasury) against 55/12 čl. 8 st. 2-3 (lead 4): the same split; čl. 8 st. 2 sends the payment to 'važećeg Pravilnika o načinu uplate javnih prihoda', so the payment rulebook fixes the account and the rulebook only the shares and their earmarking (čl. 8 st. 3: the federal 20% for the Federal Ministry's programmes), which the treasury's distribution to the federal budget account does not contradict. Tač. 5.12.5 (rbr. 4, 722514) against 51/11 čl. 20, 21 st. 1 and 24: the same split for the cantonal inspectors' examinations; the veterinary organisations' charges (čl. 22) are no public revenue of tač. 5.12.1. Tač. 5.12.3, 5.12.4, 5.12.6 and 5.12.7 concern other charges (plants, sanitary examinations in transit, quality, foodstuffs, fertilisers) that neither rulebook sets. No pair that cannot both be followed.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 20, 22 (with čl. 19, 26): schedule fbih-vet-naknade-20"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-vet-naknade-20.json",
+     "BihLaw/Discovery/FbihVetNaknade20.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-vet-naknade-20"
+    ],
+    "note": "Whose revenue a charge is, by the examiner (čl. 26: cantonal inspectors or the veterinarians of veterinary organisations) and the article charging it (čl. 5-18 or čl. 19): overlaps none; one raw gap, a veterinary organisation's examination charged under čl. 19 (lead 2). Reread and dropped: (1) čl. 22, as 55/12 reworded it, stops at čl. 18, which is read as the drafter's view that the examination of imported consignments on unloading (čl. 19) is the cantonal inspection's (as 55/12 čl. 5 and 10 give the examination of imported animals to the cantonal inspection, and čl. 21 st. 1 has the inspector issue the order for every charge of čl. 5-19); (2) where a federal charge is collected and no federal regulation divides it, the Zakon o pripadnosti javnih prihoda čl. 4 tač. c ('naknade i takse u skladu sa federalnim propisima') gives it to the Federation, a residual rule (docs/method/defects.md: not a gap). The same reading as MH-707's gap entry.",
+    "replaces": [
+     "MH-707"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.12.2-5.12.7 (schedule fbih-uplata-512)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-uplata-512.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-512"
+    ],
+    "note": "Run again in MH-714 after lake build: overlaps none, raw gaps at kind r1 and r4 with 'kantonalna' false, as MH-700 and MH-707 found; settled by MH-707's reading against the rulebooks (no charge of rbr. 1 or 4 arises outside the cantonal inspection's examinations; finite_case entry above for the veterinary organisations). Unchanged."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 5 st. 1 (species), čl. 12 (game), čl. 15, 17, 19 tač. a-d (kinds of consignment), čl. 26-29",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 3, 4, 8 st. 1-2, 10"
+    ],
+    "note": "The other provisions that sort cases by a small category (species, kind of consignment, kind of establishment, who examines) give each category one value in one point; where two categories can meet (young animal and species, pet and species, the examiner of 55/12 čl. 10 and the owner of the revenue of čl. 8) they were compared by reading under semantic. 55/12 čl. 8 sorts by article only (čl. 3, 6, 7 the organisation's; čl. 5 the budgets'), and čl. 10 gives the čl. 5 examinations to the inspectors alone, so there is nothing for a schedule to compare."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 8, 9, 10 tač. 1, 10 tač. 3, 11 st. 1, 13, 14, 16, 18 (schedules fbih-vet-naknade-8, fbih-vet-naknade-9, fbih-vet-naknade-10-1, fbih-vet-naknade-10-3, fbih-vet-naknade-11, fbih-vet-naknade-13, fbih-vet-naknade-14, fbih-vet-naknade-16, fbih-vet-naknade-18)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-vet-naknade-8.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-9.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-10-1.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-10-3.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-11.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-13.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-14.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-16.json",
+     "scripts/discovery/schedules/fbih-vet-naknade-18.json",
+     "BihLaw/Discovery/FbihVetNaknade8.lean",
+     "BihLaw/Discovery/FbihVetNaknade9.lean",
+     "BihLaw/Discovery/FbihVetNaknade10_1.lean",
+     "BihLaw/Discovery/FbihVetNaknade10_3.lean",
+     "BihLaw/Discovery/FbihVetNaknade11.lean",
+     "BihLaw/Discovery/FbihVetNaknade13.lean",
+     "BihLaw/Discovery/FbihVetNaknade14.lean",
+     "BihLaw/Discovery/FbihVetNaknade16.lean",
+     "BihLaw/Discovery/FbihVetNaknade18.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only fbih-vet-naknade-8 fbih-vet-naknade-9 fbih-vet-naknade-10-1 fbih-vet-naknade-10-3 fbih-vet-naknade-11 fbih-vet-naknade-13 fbih-vet-naknade-14 fbih-vet-naknade-16 fbih-vet-naknade-18"
+    ],
+    "findings": [
+     "BIH-0634",
+     "BIH-0635",
+     "BIH-0637",
+     "BIH-0638",
+     "BIH-0639",
+     "BIH-0640",
+     "BIH-0641",
+     "BIH-0645"
+    ],
+    "note": "Every band list of whole numbers written as a schedule (MH-714 adds the counted units 'kg', 'tona', 'litra' to run.py, items numbered '1.' and their lettered sub-items, and the upper end of 'od 50 - 100 t'; units never converted). Fresh Lean search: čl. 8 overlaps at 3 and 10 t (BIH-0634); čl. 9 at 5 t (BIH-0635); čl. 11 st. 1 at 10.000 litres (BIH-0637); čl. 13 at 1 and 2 t (BIH-0638); čl. 14 at 1 and 3 t (BIH-0639); čl. 16 at 10, 50 and 100 t (BIH-0640); čl. 18 at 10 and 25 t (BIH-0641): every collision a shared end point ('do N' and 'od N'), verdict GenuineConflictAt, each recorded once per article as BIH-0601 does; čl. 10 tač. 1 (eggs): no overlap, gap from 3.001 to 5.000 kg (text_gaps_0 found 3001; BIH-0645, also under gap); čl. 10 tač. 3: overlaps none, gaps none. No other gaps on these grids (each domain: every day or month of the establishment, from the article's lead-in).",
+    "replaces": [
+     "MH-707"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 10 tač. 5, čl. 19 tač. a-c (band ends at 2,5 and 1,5 t)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 5 tač. a-b, čl. 6 st. 1 tač. a-b (band ends at 2,5 t)",
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 5 st. 1 tač. 1, 4, 6-9 (live weight 'do uključujući N kg' / 'iznad N kg'), čl. 5 st. 1 tač. 5 (poultry 'do 2000 komada', 'od 2001 do uključujući 10 000 komada', 'više od 10 000 do komada'), čl. 2 (craft establishment: 'do 10 životinja dnevno', 'do 1000 komada peradi na sat', 'do 1000 litara dnevno')",
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 4 st. 1 (+30%), čl. 21 st. 2 (-90%), čl. 20 and 24 (80/20)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 3 (ages 'do 3 mjeseca', 'do 2 mjeseca', 'do 10 dana'), čl. 8 st. 3 (20/80)"
+    ],
+    "note": "Not taken by run.py: a threshold that is not a whole count (2,5 t, 1,5 t), the endpoint 'do uključujući' (an inserted word the endpoint reader does not know), thousands written with a space ('10 000'), a band without its upper number, percentages applied to a charge (computed outcomes), and one-sided age or capacity limits with no second rule on the measure. Not searched by the tool, so not reported as 'no defect' by it. Read instead: the tonne lists share their end points 10, 5 and 2,5 t (duty_conflict candidates BIH-0636, BIH-0642, BIH-0643, BIH-0644, semantic) and leave cases without an amount (gap candidates BIH-0646 to BIH-0650, gap); the live-weight pairs of čl. 5 st. 1 ('do uključujući 250 kg' / 'iznad 250 kg', 18, 2/5, 25, 12/18 kg) and the poultry counts meet without overlap or hole (the third poultry band read 'više od 10 000 komada'); the percentages each apply to one charge; the ages of 55/12 čl. 3 mark the young animal's special rate (semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1, 3, 6, 7, 12, 15, 17, 20, 22-34",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1, 2, 4, 7, 9-17"
+    ],
+    "note": "No measure sorted against thresholds: flat rates per kg, per tonne, per animal, per carcass or per month (51/11 čl. 6, 7, 12, 15, 17; 55/12 čl. 7), distribution and procedure articles, and time limits of one value (15 days, the 10th of the month) that no second rule sets differently."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "note": "Read every condition and cross-reference of both acts. Alive: 51/11 čl. 5 st. 3 (st. 1 tač. 1, 2, 3, 8, 9), st. 4-5 (craft slaughterhouses), čl. 7 st. 3-5, čl. 11 st. 2 ('iz stava 1.'), čl. 21 st. 2 (čl. 5-11 and 13, export establishments with HACCP or ISO), čl. 22 (čl. 5-18), čl. 24 st. 1-2 ('Prihodi iz čl. 20.' after 55/12 deleted ' i 22.'), st. 3 ('iz stava 2.'), čl. 27-29 (the forms 1-4, kept by 62/21's form changes), čl. 30 (forms of the state Odluka); 55/12 čl. 3 st. 2 (tač. 7 a) and 8), čl. 4 ('člana 3. stav 1. tač. 9. i 10.'), čl. 8 st. 1-2 (čl. 3, 5, 6, 7), čl. 10. 51/11 čl. 21 st. 1 and 55/12 čl. 8 st. 2 name the payment rulebook by an older title ('važećeg Pravilnika o načinu naplate/uplate javnih prihoda …'): read as a reference to the rulebook in force, today the Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda, whose tač. 5.12.2 and 5.12.5 cite both rulebooks. No condition that can never hold.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "note": "Read every duty of both acts for a case in its scope where no conduct complies: the duties to pay (51/11 čl. 5-19, 29 st. 1; 55/12 čl. 3, 5-7, 13), to report (51/11 čl. 27, 28; 55/12 čl. 11, 12), to print and distribute forms (51/11 čl. 30; 55/12 čl. 14), to write data on certificates (55/12 čl. 6 st. 2), to adopt a spending programme (51/11 čl. 24 st. 3). Considered and not recorded: 51/11 čl. 27 and 55/12 čl. 11 (the inspector sends 'dokaz o uplati sredstava … najkasnije do 10. u mjesecu za protekli mjesec') while the payer may lawfully pay up to 15 days after receiving the invoice (čl. 29 st. 1, 55/12 čl. 13): read as proof of the payments made, with the monthly calculation of the amounts due (an unpaid charge is handled by čl. 29 st. 2), which is always meetable; read as proof that every charge of the month was paid it would fail whenever a payer lawfully pays after the 10th, a reading the words ('dokaz o uplati') do not force. A missing amount (the gaps under gap) is recorded as gap, not as an impossible duty to pay.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 2",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 4"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine corpus/fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "note": "definitions.py finds one definition in 51/11 (čl. 2 'obrtnička'; its patterns miss the dash list 'izraz: podrazumijeva …') and none in 55/12, no circles, no pair. Read by hand: the sixteen definitions of 51/11 čl. 2 and the game lists of 55/12 čl. 4. One definition per term, in one scope; 'pošiljka', 'denčana pošiljka' and 'težina pošiljke' fit together (net weight, one means of transport); 'ovlašteni veterinar' and 'registrovani objekat' are used as defined. 'obrtnička - zanatski objekat' ('objekat u kojem se zakolje do 10 životinja dnevno odnosno do 1000 komada peradi na sat ili se zaprimi sirovog mlijeka do 1000 litara dnevno') gives criteria only for slaughter and milk intake while čl. 7 st. 3-4 and čl. 9 apply 'manjeg kapaciteta (obrtnički-zanatski)' to cutting and meat-processing plants: one definition with one meaning (by its slaughter or milk intake), not a set no meaning satisfies or several do; how it sorts a pure processing plant is an application question, noted here, not a definition_defect. 55/12 čl. 4 places 'mrki medvjed' with the carnivores and 'divlja svinja' with the cloven-hoofed game, consistent with čl. 3 tač. 9-10.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-vet-naknade-10-1.json",
+     "BihLaw/Discovery/FbihVetNaknade10_1.lean",
+     "scripts/discovery/schedules/fbih-vet-naknade-20.json"
+    ],
+    "findings": [
+     "BIH-0645",
+     "BIH-0646",
+     "BIH-0647",
+     "BIH-0648",
+     "BIH-0649",
+     "BIH-0650"
+    ],
+    "note": "Express domains: 51/11 čl. 1 ('Ovim pravilnikom određuju se visine naknada za obavezne veterinarsko-zdravstvene preglede i kontrolu …', the way they are computed, collected, distributed and used) and 55/12 čl. 1 (the certificate charges, the charge for the examination on loading, the certificates on health). Situations without an outcome: eggs examined at the place of production, 3.001-5.000 kg a day (BIH-0645; grid gap of fbih-vet-naknade-10-1, the gazette pages checked); an imported meat consignment below 1,5 t (BIH-0646); imported consignments above 25 t (BIH-0647); raw milk above 25 t a day (BIH-0648); 55/12 imported animals above 25 t (BIH-0649) and animals loaded above 25 t (BIH-0650). Checked and with an outcome: the bands of the other lists (threshold_grid); a veterinary organisation's examination under čl. 19 (lead 2; finite_case raw gap, dropped: čl. 19 read as the inspection's, and the residual rule of the Zakon o pripadnosti javnih prihoda čl. 4 tač. c); charges not reduced under čl. 21 st. 2 (an outcome: the full charge); examinations by federal inspectors (none under either rulebook, MH-707). The laws the rulebooks implement (Zakon o veterinarstvu 46/00; the state Zakon o veterinarstvu u BiH 34/02 and Odluka o veterinarskoj svjedodžbi) are not in corpus/ and were not read; each gap candidate says so.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "note": "Read the versions and dates: 51/11 in force on 11. 8. 2011 (čl. 34), amended by 55/12 (čl. 21 st. 1, 22, 23, 24, 25, 28; from 28. 6. 2012), 5/16 (čl. 3, 24) and 62/21 (čl. 27, 28); čl. 5-19, the provisions of every candidate, are unchanged since 2011, so each candidate's norms govern together from 11. 8. 2011 (55/12's candidates from 28. 6. 2012). The certificate rulebook 55/12 replaced 18/09, 57/09 (čl. 16), the charges rulebook 51/11 replaced 18/09 … 28/10 (čl. 33); the replaced acts are not in corpus/. The act lists 2009-2026 show no later amending or repealing act of either (meta.json, MH-707). The payment rulebook (54/20 … 84/26) is later than both and cites them as in force. No two versions govern the same examination; no transitional clause carries an old rule over.",
+    "replaces": [
+     "MH-707"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.12"
+    ],
+    "note": "The payment rulebook (54/20 … 84/26, the Tax Administration's consolidation) is later than both veterinary rulebooks and cites them as in force (tač. 5.12.2: 55/12; tač. 5.12.5: '51/11, 55/12 i 5/16'); 62/21 changes no provision on payment. No two versions govern the same payment."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine",
+     "fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Pravilnik o visini naknade … veterinarsko-zdravstvene preglede (51/11, 55/12, 5/16, 62/21) čl. 1-34 (every article; čl. 23 repealed by 55/12)",
+     "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu (55/12) čl. 1-17 (every article)"
+    ],
+    "note": "The only parts of a whole are the splits of one charge into two shares (51/11 čl. 20 and 24: 80% canton, 20% Federation; 55/12 čl. 8 st. 3: 20% and 80%), which add to 100%; no set of duties on parts of one whole that could be met in pairs but not together.",
+    "replaces": [
+     "MH-707"
+    ]
+   }
+  ]
+ }
+}

@@ -79,7 +79,10 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
   od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' read like 'stariji od'/'mlađi od' (MH-548), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
   after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
-  converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. A
+  converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. Mass and
+  volume (MH-714) count in 'kg', 'tona' (tona/tone/t) and 'litra', each its own unit (a tonne is never 1.000 kg), in whole counts
+  only: a band end written '2,5 t' is not read, so such a list stays `unsupported`; 'od 50 - 100 t' gives 100 the endpoint `le`. An item
+  numbered '1.' (where no line starts '1)') runs to the next item numbered so, and 'čl. 10 tač. 1 c' cites its lettered sub-item 'c)'. A
   canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`
   (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
   (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
