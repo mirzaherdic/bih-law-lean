@@ -1,0 +1,24 @@
+{
+  "title": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 44/10",
+  "source_urls": [
+    "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf"
+  ],
+  "fetched_at": "2026-12-20T02:52:08Z",
+  "consolidated": false,
+  "articles": 54,
+  "notes": [
+    "Instruction (Naputak; the gazette's act list names it in Bosnian, 'UPUTSTVO O NAČINU OBRAČUNAVANJA, ROKOVIMA I POSTUPKU PLAĆANJA NAKNADA ZA ZAŠTITU I UNAPREĐENJE ŠUMA') of the federal minister of agriculture, water management and forestry, issued under čl. 46 st. 5 of the Uredba o šumama ('83/09, 26/10 i 38/10'), Službene novine Federacije BiH 44/10, signed 14. 7. 2010 (broj 10-02-533-1/10, ministar Damir Ljubić), in force on the day after publication (point 54). It sets, charge by charge, the payer, the place where the obligation arises, the time limit, the base, the amount and the accounts of the Uredba's charges (chapter III, sections A-I), the payment order and the form ONŠ (IV), control (V) and the arrears unpaid at its entry into force (point 52). Point 14 pays the charge for the use of state forests '7 % od osnovice' as '1,0 % od osnovice' to the Federation budget, '1,0 % od osnovice' to the canton and '5,0 % od osnovice' to the municipalities where the revenue was earned; point 44 the generally beneficial functions charge, 0,07 % of total revenue, 20 % Federation and 80 % canton, the place of the obligation being the municipality where the revenue was earned (point 41).",
+    "Text (MH-705): the Federal Ministry of Agriculture, Water Management and Forestry's PDF (https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf), headed 'Službene novine Federacije BiH, broj 44/10', a retyped copy with a text layer (Segoe UI; PDF metadata of 25. 9. 2015), not the gazette page. Its text is Croatian ('Temeljem članka', 'proračun', 'točka', 'srpnja'); no Bosnian copy was found (the Ministry's WordPress media search for 'naputak', 'uputstvo', 'naknad', '4410' and the folder Sumarstvo-pravilnici lists only this file), and the gazette's texts need a subscription. The form Obrazac ONŠ (point 53: 'Sastavni dio ovog Naputka') is page 5 of the PDF, a JPEG image between points 48 and 49, with no text layer: a table of the two charges of sections B and H with the columns 'Stopa (%)' (1%, 1%, 5%; 20%, 80%), 'Osnovica (KM)' and the payments per quarter. It is not ingested (a form, no provision of its own).",
+    "Layout (MH-705): the act has no articles. Its points 1.-54. are numbered once through the chapters I.-VI. and the sections A.-I. of chapter III, and the act cites them by number ('Naknade iz članka 4. ovog Naputka', point 52; 'sukladno točki 13. ove Uredbe', point 15), so each point is an entry 'čl. N' with its number taken out of the text, as an article heading is; 'part' is the chapter title, 'section' the section title (the titles of D and G, printed on two lines, joined). Items 'a)' are lines of their point; a line with no number after the items or the first sentence (points 14 and 24) is a second paragraph. The masthead line, the title and the signature are left out; the enacting sentence is 'preambula'.",
+    "Quirks kept as printed: point 1 and point 48 end without a full stop; point 4 tač. c names the 'šumsko privrednog područja' and point 4 tač. i cites 'članka 46. stavak 2. točka h).' without naming the Uredba; point 9 cites 'članku 30. stavak 4.' (of the Uredba, unnamed); point 15 pays the charge 'sukladno točki 13. ove Uredbe', where point 13 of this Naputak is the base and point 14 the payment (the Uredba has no points); point 50 writes 'Poreske uprave' beside 'Porezna uprava' (51); point 46 cites the Pravilnik o načinu uplate javnih prihoda proračuna i vanproračunskih fondova '41/09, 46/09, 56/09, 63/09, 77/09, 2/10, 10/10 i 25/10', a rulebook not in corpus/.",
+    "Gazette and amendments (MH-705): the act lists of Službene novine Federacije BiH 2010-2026 (gazette_toc.py --gazette fbih --match 'NAKNADA ZA ZASTITU' --match NAPUTAK --match 'UPUTSTV.*SUM' --match 'NACINU OBRACUNAVANJA, ROKOVIMA') show 44/10 (28. 7. 2010) and no act amending or repealing it (issues 2012/072, 2018/090, 2019/059, 061 and 2022/004, 005 list no act and stay unchecked). The instruction was issued under the Uredba o šumama, which applied until six months after the Constitutional Court's judgment U-28/10 (34/11 of 6. 6. 2011; corpus/fbih/uredba-o-sumama meta.json notes); no act ending the instruction itself was found, so no 'validity' end is recorded."
+  ],
+  "published": {
+    "issue": "44/10",
+    "date": "2010-07-28",
+    "source": "the act list of Službene novine Federacije BiH 44/10 [28.7.2010.] on sluzbenilist.ba (gazette_toc.py, MH-705)"
+  }
+}

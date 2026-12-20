@@ -365,5 +365,36 @@ Acts: `fbih/zakon-o-sumama`, `fbih/uredba-o-sumama`
   5,0 = the 7% of čl. 33); `conditions` say where 29/03 or 26/10 wrote the words.
 - Screened against the payment rulebook's tač. 5.8 (`documentation/screening/mh-699.json`): BIH-0619 (tač. 5.8.6 pays 1% + 1% + 5% of
   the amount of the state forest charge), BIH-0620 (tač. 5.8.3 pays the 80% of the generally beneficial functions charge to the canton of
-  the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (not ingested, MH-705) pays the
+  the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (ingested in MH-705, next section) pays the
   state forest charge '1,0 % od osnovice', etc.
+
+## Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705)
+
+Acts: `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma`
+
+- 44/10, the federal minister's instruction under the Uredba o šumama čl. 46 st. 5, Croatian text (the Ministry's retyped copy; the act list
+  titles it in Bosnian 'Uputstvo … unapređenje šuma'). No articles: points 1.-54., numbered once through chapters I.-VI. and the sections
+  A.-I. of chapter III, cited by number ('članka 4. ovog Naputka', point 52). Each point is an entry `čl. N` with its number taken out of the
+  text (`part` the chapter, `section` the section of III), not the payment rulebook's layout (its points are numbered per section, 3.3.10)
+  nor an entry per chapter (paragraph positions there would not match the point numbers). Items 'a)' are `tač.`; the unnumbered second
+  paragraphs of points 14 and 24 are `st. 2`. The form Obrazac ONŠ (point 53) is an image in the source and is not in corpus/.
+- Norms (MH-705, 77, every point): the payer of each charge is an `obligation` on the payer the point names (`payer of the charge
+  (obveznik uplate naknade)` where the point says only 'obveznik'); the place where the obligation arises, the base and the amount are
+  `definition` norms; who sets an amount is `competence`. Shares: `percent_federation`, `percent_canton` (100 where all goes to one budget),
+  rates `rate_percent` / `rate_percent_max`, and point 14 st. 1 tač. a-c `percent_of_base` (1,0 + 1,0 + 5,0 of the base of point 13, the
+  revenue: the 7% of st. 1, as the Uredba's čl. 47 st. 1); point 47 `day_of_month`.
+- BIH-0619 and BIH-0620 (MH-699) were rejected on temporal scope in MH-704 before this ingest, so their `explanation`s are not changed. What
+  the Naputak says on them, read here: point 14 st. 1 pays the state forest charge 'ukupno 7 % od osnovice' as '1,0 % od osnovice' to the
+  Federation, '1,0 % od osnovice' to the canton and '5,0 % od osnovice' to the municipalities where the revenue was earned, the base being
+  the revenue from wood and non-wood products (point 13): so in the Ministry's own instruction the 1 + 1 + 5 are points of the revenue, not
+  shares of the charge (for MH-709, which asks whether the payment rulebook's tač. 5.8.6 '1% iznosa' can be read as the base); point 44 pays
+  the generally beneficial functions charge 20% Federation and 80% 'proračuna kantona', the canton unnamed, the place of the obligation being
+  the municipality where the revenue was earned (point 41) and the payment following that place (point 46), as the Uredba's čl. 48 st. 2.
+- Leads, not searched (MH-711): point 40 makes 'sve osobe koje obavljaju samostalnu gospodarsku, profesionalnu i
+  drugu djelatnost' pay the generally beneficial functions charge, where the Uredba's čl. 48 st. 1 names legal persons and their parts only
+  and čl. 46 st. 5 empowers the Ministry to set the calculation, time limits and procedure; point 47 has such natural persons pay monthly
+  by the tenth, the Uredba's čl. 48 st. 2 quarterly; point 14 st. 2 splits the municipalities' 5% by the revenue 'na području općina na
+  kojima je izvršena sječa', the Uredba's čl. 47 st. 1 tač. c pays the municipality 'na čijoj teritoriji se ostvaruje prihod'; point 15 pays
+  'sukladno točki 13. ove Uredbe' (the Uredba has no points; point 13 of the Naputak is the base, 14 the payment; the linter counts it
+  unresolved, 'Uredbe' not being the act's own kind); point 9 cites 'članku 30. stavak 4.' without an act. The Naputak was issued under
+  the Uredba and no act ending it was found; whether it ended with the Uredba (six months after 34/11) is not settled here.

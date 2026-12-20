@@ -478,7 +478,7 @@ certificate (curl: 'unable to get local issuer certificate'); its files are read
 | fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 26/10 (5. 5. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-o-izmjenama-i-dopunama-Uredbe.pdf` (retyped, headed with the gazette number) | Applied (čl. 3 st. 6, 6 st. 3 with renumbering, 30 st. 4, 39 st. 4, 40 st. 5, 45 st. 7, 46 st. 5, 52 st. 6-8, 59 st. 2, 61) |
 | fbih | (correction, untitled 'ISPRAVKU') | 33/10 (7. 6. 2010) | Act list only (text needs a subscription); the Constitutional Court cites the Uredba as '83/09, 26/10, 33/10 i 38/10' | **Not read, not applied** |
 | fbih | Uredba o izmjenama Uredbe o šumama | 38/10 (30. 6. 2010) | Ministry `…/sumarstvo-uredbe/Uredba-sum-38-10.pdf` (gazette page, Latin YU font) | Applied (čl. 61) |
-| fbih | Uputstvo (Naputak) o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unapređenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (Croatian text) | Read as a lead, **not ingested** (MH-705); point 14 pays the state forest charge '1,0 % od osnovice' etc. |
+| fbih | Uputstvo (Naputak) o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unapređenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (Croatian text) | Read as a lead; **ingested** in MH-705 (section below); point 14 pays the state forest charge '1,0 % od osnovice' etc. |
 | fbih | Presuda Ustavnog suda FBiH U-28/10 (23. 3. 2011) | 34/11 (6. 6. 2011) | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=190` (with the decision of 6. 3. 2012 that it was not executed) | Read: the Uredba may apply six months from publication (point 2); recorded in `meta.json` notes |
 | fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 60/11 (adopted 5. 9. 2011) | Ministry `…/sumarstvo-uredbe/uredba-sum-60-11.pdf` (retyped, headed '60/11'); the act list of 60/11 (14. 9. 2011) does not list it | Applied (čl. 4 st. 2-3, 31 st. 1) |
 
@@ -504,3 +504,19 @@ is UTF-8, not windows-1250 as the older pages; `fbih_register.text_lines` reads 
 | fbih | Zakon o igrama na sreću | 48/15 | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/09644-zakon-o-igrama-na-srecu-2015.pdf` (retyped, headed 'Službene novine Federacije BiH, broj 48/15', text layer) | Compared word by word: about sixty differences of case, spacing, hyphens and slips of one copy (`meta.json` notes); splits some paragraphs after a sentence where the register (and the correction's paragraph numbers) do not |
 | fbih | Ispravka Zakona o igrama na sreću (objavljenog na bosanskom jeziku) | 60/15 (5. 8. 2015) | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/61d96-zakon-o-igrama-nasrecu-60_15.pdf` (text layer) | Applied (52 edits: čl. 3 tač. 10 'trente', 'holdem' and the cross-references of čl. 7 … 132, numbers only where its quotes differ in punctuation) |
 | fbih | Zakon o igrama na sreću (consolidated, unofficial) | 48/15, 60/15 | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/026e6-zakon-o-igrama-na-srecu-preciscen-ispravan-tekst.pdf` | Read, **not followed**: agrees with every corrected reference, but omits čl. 7 st. 2 tač. 6 'promoviranje kulture' |
+
+## FBiH Naputak 44/10 on the forest charges (MH-705)
+
+The instruction the Uredba o šumama's čl. 46 st. 5 (26/10) calls for: payer, place, time limit, base, amount and accounts of each of the
+Uredba's charges (MH-699 read it as a lead for BIH-0619 and BIH-0620; MH-704 rejected both on temporal scope before this ingest). Recipe:
+`scripts/corpus/fbih_forests.py --only instruction`; act `corpus/fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma`. Searched on 2026-12-20: the Ministry's WordPress media API
+(`https://fmpvs.gov.ba/wp-json/wp/v2/media?search=…`: 'naputak', 'uputstvo', 'naknad', 'obracun', '4410', '44-10', 'sumarstvo-pravilnici';
+only the Croatian copy below, no Bosnian one); the act lists of Službene novine FBiH 2010-2026 (`gazette_toc.py --gazette fbih --match
+"NAKNADA ZA ZASTITU" --match NAPUTAK --match "UPUTSTV.*SUM" --match "NACINU OBRACUNAVANJA, ROKOVIMA"`: 44/10 of 28. 7. 2010 under the
+Bosnian title 'UPUTSTVO O NAČINU OBRAČUNAVANJA, ROKOVIMA I POSTUPKU PLAĆANJA NAKNADA ZA ZAŠTITU I UNAPREĐENJE ŠUMA', no amending or
+repealing act; the other matches are unrelated veterinary, plant health, railway and medical instructions; issues 2012/072, 2018/090,
+2019/059, 061, 2022/004, 005 list no act and stay unchecked). The gazette's own text on sluzbenilist.ba needs a subscription.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (6 pages, Croatian, text layer in Segoe UI, PDF dated 25. 9. 2015; headed 'Službene novine Federacije BiH, broj 44/10'; a retyped copy, not the gazette page) | **Ingested** (MH-705) as the text, points 1-54 as entries `čl. 1` … `čl. 54`; the form Obrazac ONŠ (page 5, a JPEG image, no text layer) read and not ingested |
