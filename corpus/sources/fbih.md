@@ -427,3 +427,29 @@ Zakon o pripadnosti javnih prihoda u Federaciji BiH (22/06 … 17/22) and the Pr
 | fbih | Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine (consolidated, unofficial) | 54/20 … 84/26 | Tax Administration, `https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf` (66 pages, text layer; headed '- neslužbena prečišćena verzija-'; footnotes 1–11 give the publication and entry into force of 23/24 to 84/26) | **Ingested** (MH-688) as the text; one slip corrected (the consolidation prints the point 8.5.3 a second time where 57/24 tač. 2 adds 8.3.3); two section titles the text layer draws inside the table above them moved (12.1.2, 12.1.3) |
 | fbih | Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine | 54/20 | Tax Administration `a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf` (Bosnian; `897b8-…` Croatian), retyped, 61 pages | Compared point by point (`--compare`): tač. 1, 3.3.1–3.3.11, 10.1, 10.3, 12.2, 13 word for word |
 | fbih | Pravilnik o izmjenama (i dopunama) Pravilnika o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH | 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26 | Tax Administration's copies (API `dopune`, Bosnian where given; e.g. `c9502-izmjena-80.pdf` 80/24, `22c28-izmjena-57.pdf` 57/24, `a737d-izmena-36-24.pdf` 36/24); most retyped with a heading '(„Službene novine Federacije BiH“, broj: …)', 46/25 a gazette page | Read for the points they name: only 80/24 tač. 1 (adds 3.3.12, applied from 1. 11. 2024), 57/24 tač. 4 (10.2 field 10, '11.10.2.' → '11.11.') and 36/24 (adds 10.4–10.4.5) touch the points extracted; most change account numbers in 12.1 |
+
+## FBiH Zakon o pripadnosti javnih prihoda (MH-695)
+
+The law the payment rulebook implements (čl. 19 st. 2; rulebook tač. 2.1.3, 3.1.5, 3.3.11), needed to screen the rulebook's
+shares and kinds of revenue (MH-692 deferred them, `documentation/screening/mh-692.json`). Recipe: `scripts/corpus/tax.py --only
+fbih-revenues` (edits `scripts/corpus/amendments/fbih-zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine.json`).
+Searched on 2026-12-19: the Government's old register (`fbih_register.py list YEAR --match '(?i)pripadnost'`, 2006, 2008, 2009,
+2014, 2015) and its 2022 register (`/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2022-godini`);
+the Tax Administration's API (`https://pufbih.ba/api/regulations/public/all`, entry 'JP - Javni prihodi', `zakoni[0]`: its
+consolidation '22/06, 43/08, 22/09, 35/14, 94/15 i 17/22', the original 22/06 and the five amending acts, Bosnian and Croatian);
+the act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --gazette fbih --match "PRIPADNOSTI JAVNIH PRIHODA" --match
+"PRIPADNOSTI PRIHODA"`: the law and the five amending acts below; a Government decision on the distribution of the 3,05% of 43/08
+in 16/09 and two decisions on a working group for a new law, 83/11 and 55/12, not read; issues 2012/072, 2018/090, 2019/059, 061,
+2022/004, 005 list no act). The old FBiH Zakon o šumama (20/02, 29/03, 37/04), which the rulebook's tač. 5.8.1 and 5.8.8 name,
+is on the same register (`2002/zakoni/13%20boszakon%20o%20sumama.htm`, `2003/zakoni/30bos.htm`, `2004/zakoni/23bos.htm`); it was
+not ingested (filed as a follow-up issue, see the MH-695 record).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine | 22/06 (8. 5. 2006) | Government register `https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm` (Bosnian; `19hrv.htm` Croatian, not used); Tax Administration `7c3fd-zakon-o-pripadnosti-javnih-prihoda-22-06.pdf` (retyped) | **Ingested** (MH-695) as the base text; the Tax Administration's copy read and agrees in substance |
+| fbih | Zakon o izmjenama i dopunama Zakona o pripadnosti javnih prihoda u FBiH | 43/08 (14. 7. 2008) | Register `2008/zakoni/18bos.htm` (prints the items of čl. 6 without letters); Tax Administration `a886b-…-43-08.pdf` (adds a) to e)) | Read, **not applied**: its čl. 3 limits it to 31. 12. 2008, and 35/14 and 94/15 amend the 22/06 wording of čl. 6 (`meta.json` notes) |
+| fbih | Zakon o izmjenama Zakona o pripadnosti javnih prihoda u FBiH | 22/09 (6. 4. 2009) | Register `2009/zakoni/13bos.htm`; Tax Administration `60a2e-…-22-09.pdf` (titled 'o izmjenama i dopunama') | Applied (čl. 5, 10 tač. b, 13 st. 1 tač. a, 24 st. 2) |
+| fbih | Zakon o izmjenama i dopunama Zakona o pripadnosti javnih prihoda u FBiH | 35/14 (9. 5. 2014) | Register `2014/zakoni/11.html`; Tax Administration `b80ef-…-35-14.pdf` | Applied (čl. 2, 3, 6, 9, 12, 12a, 13, 19, 21–24) |
+| fbih | Zakon o izmjenama i dopuni Zakona o pripadnosti javnih prihoda u FBiH | 94/15 (9. 12. 2015) | Register `2015/zakoni/25.html`; Tax Administration `9902a-…-94-15.pdf` | Applied (čl. 6 tač. b and e, čl. 9 st. 2) |
+| fbih | Zakon o izmjeni Zakona o pripadnosti javnih prihoda u FBiH | 17/22 (4. 3. 2022) | New register `https://fbihvlada.gov.ba/bs/3-zakon-o-izmjeni-zakona-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine`; Tax Administration `2d699-…-17-22.pdf` | Applied (čl. 9 st. 2) |
+| fbih | Zakon o pripadnosti javnih prihoda u FBiH (consolidated, unofficial) | 22/06 … 17/22 | Tax Administration `https://pufbih.ba/v1/public/upload/zakoni/8afcc-zakon-o-pripadnosti-jp-u-bih-precisceni.pdf` | Read, **not followed**: keeps 43/08's čl. 6 with 94/15 applied to it (two items e), 101,78% in all) |

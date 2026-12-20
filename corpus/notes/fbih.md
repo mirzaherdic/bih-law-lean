@@ -288,6 +288,30 @@ Acts: `fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-
   prihoda by 26/96 … 37/03, tač. 2.1.3 and 3.1.5 by 22/06 … 94/15; tač. 9.1.4 sends rbr. 10 (deposit interest) to the
   Zakon o investiranju javnih sredstava; tač. 8.1.6 asks for the court's municipality code for 8.1.4-8.1.5.
 
+## Zakon o pripadnosti javnih prihoda u FBiH (MH-695)
+
+Acts: `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine`
+
+- 22/06 with 22/09, 35/14, 94/15 and 17/22 applied (`meta.json` notes). 43/08 replaced čl. 6 for 2008 only (its čl. 3: 'do
+  31.12.2008.') and is not applied: 35/14 čl. 3 ('u tački d) riječi: "Direkcija za ceste"') and 94/15 čl. 1 ('tačka b) …
+  finansiranje funkcija kantona 51,23%', e) 'Iza tačke d)') amend the 22/06 items, which 43/08 does not have. So čl. 6 gives
+  36,2 / 51,23 / 8,42 / 3,9 / 0,25%, as the payment rulebook's tač. 2.1.3. The Tax Administration's consolidation prints 43/08's
+  čl. 6 with 94/15 put into it (101,78%); do not quote it. A Government decision on distributing 43/08's 3,05% (16/09) is in the
+  act lists and was not read.
+- Paragraphs are unnumbered and cited by position (the amending acts do so); lists 'a)', '1.' (čl. 11, 15), 'a.' (čl. 12 st. 4)
+  and dashes stay in their paragraph. Titles printed under the article heading without parentheses are `heading`. Čl. 12a
+  (35/14) keeps its formula and legend as lines of st. 1.
+- Norms (MH-695, 125): the belonging of revenues ('pripadaju') and the shares are `definition` norms with addressee `any person`
+  and `percent`, `percent_max` (čl. 10 tač. b), `percent_min` (čl. 13 st. 1 tač. a); coefficients `coefficient`; the bylaw duties
+  (čl. 7, 12a st. 2, 14 st. 2-3, 19 st. 2, 20, 22) are on `Ministry (Federalno ministarstvo finansija)` or the federal minister.
+  Items printed '1.', 'a.' and dashes are further norms on their paragraph, the action naming the item.
+- Leads read in MH-695 (`documentation/screening/mh-695.json`): Kanton Sarajevo's income tax (čl. 10 tač. b 'najviše 65,54%',
+  čl. 24 st. 4 '1,79%': 32,67% with no recipient; BIH-0616); čl. 22, rewritten by 35/14 with 'u roku tri mjeseca od dana
+  stupanja na snagu ovog zakona' (BIH-0618); čl. 4 tač. b 'kojima je to jedina djelatnost' against the rulebook's tač. 3.1.5
+  (BIH-0617); čl. 17 cites 'člana 14. tačka 17.' for the commodity reserves of čl. 15 st. 1 item 17 (čl. 14 has no points; the
+  linter counts it unresolved); čl. 12 st. 4 and čl. 24 st. 2 print nested bands ('manje od 20%' … 'manje od 80%'), read as the
+  band of the lowest bound reached; čl. 26 applies the act from January 2006, before its publication.
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):

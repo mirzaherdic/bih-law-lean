@@ -469,6 +469,234 @@
       "known": []
     },
     {
+      "id": "fbih-uplata-31",
+      "title": "FBiH Pravilnik o načinu uplate tač. 3.1.3 and 3.1.4: the account each kind of profit-tax revenue of tač. 3.1.2 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata31",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11"
+          ],
+          "article": "čl. 3.1 st. 2"
+        }
+      ],
+      "assignments": 11,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 3.1 st. 5",
+          "status": "unsupported",
+          "why": "says which legal persons pay the kinds of 3.1.3 by their activity class, not where a kind is paid; read under semantic (BIH-0611; with the Zakon o pripadnosti javnih prihoda čl. 4 tač. b, BIH-0617)"
+        },
+        {
+          "article": "čl. 3.1 st. 6",
+          "status": "unsupported",
+          "why": "a distribution rule, not a payment rule; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-513",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.13.2-5.13.12: the account each kind of 'ostale naknade po federalnim propisima' of tač. 5.13.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata513",
+      "rules": 10,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "r12",
+            "r13",
+            "r14"
+          ],
+          "article": "čl. 5.13 st. 1"
+        }
+      ],
+      "assignments": 14,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 5.13 st. 7",
+          "status": "unsupported",
+          "why": "names a kind of another table (5.4.1 rbr. 7, which 5.4.7 also sends to the Federation budget), not a kind of 5.13.1; read as written it is no rule of this schedule, and whether it was meant for 5.13.1 rbr. 7 (the bilateral transport permits its Pravilnik concerns) is a reading, under gap"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 6,
+              "features": {
+                "kind": "r7"
+              },
+              "point": []
+            },
+            {
+              "assignment": 13,
+              "features": {
+                "kind": "r14"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-514",
+      "title": "FBiH Pravilnik o načinu uplate tač. 5.14.2 and 5.14.3: the account each kind of 'ostale naknade po kantonalnim propisima' of tač. 5.14.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata514",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4"
+          ],
+          "article": "čl. 5.14 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "kind": "r1"
+              },
+              "point": []
+            },
+            {
+              "assignment": 3,
+              "features": {
+                "kind": "r4"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-uplata-81",
+      "title": "FBiH Pravilnik o načinu uplate tač. 8.1.2-8.1.5: the account each kind of fines under federal regulations of tač. 8.1.1 is paid to",
+      "module": "BihLaw.Discovery.FbihUplata81",
+      "rules": 4,
+      "features": [
+        {
+          "field": "kind",
+          "kind": "enum",
+          "values": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+          ],
+          "article": "čl. 8.1 st. 1"
+        }
+      ],
+      "assignments": 7,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 8.1 st. 6",
+          "status": "unsupported",
+          "why": "a rule on field 14 (the municipality code), not on the account; read under semantic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 5,
+              "features": {
+                "kind": "r6"
+              },
+              "point": []
+            },
+            {
+              "assignment": 6,
+              "features": {
+                "kind": "r7"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-uplata-96",
       "title": "FBiH Pravilnik o načinu uplate tač. 9.6.4 and 9.6.5: the kind of revenue an own public revenue of tač. 9.6.3 is paid on, by the day of payment",
       "module": "BihLaw.Discovery.FbihUplata96",
