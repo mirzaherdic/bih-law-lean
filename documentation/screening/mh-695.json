@@ -1,0 +1,321 @@
+{
+ "issue": "MH-695",
+ "kind": "sweep",
+ "title": "Ingest of the FBiH Zakon o pripadnosti javnih prihoda (22/06 … 17/22) and screening of the payment rulebook's shares and kinds without a payment rule against it (the entries MH-692 deferred): candidates BIH-0616 to BIH-0618",
+ "date": "2026-12-19",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "b3b90ce754fed207ad235452268c901528f4944b17e4834df8226355019b6b64",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "fb2ac7ca76c68efa25450359929964496a0a7732c2ad10b1311dbd4496024ec3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole Zakon o pripadnosti javnih prihoda: čl. 1-26 with čl. 12a (čl. 21 and 23 '(brisano)'), every paragraph and item",
+     "Pravilnik o načinu uplate tač. 2.1.3, 2.1.5-2.1.7.2, 2.2.3-2.2.4.2, 3.1.2-3.1.6, 3.3.10-3.3.11, 3.7.4-3.7.5, 5.1.8-5.1.9, 5.2.3, 5.5.4-5.5.4.2, 5.6.4, 5.6.9, 5.8.3-5.8.7, 5.9.8, 5.10.2, 5.10.3.1-5.10.3.2, 5.12.2, 5.12.5, 6.1.4, 6.1.6, 6.3.4, 7.2.3-7.2.4 and every other point that distributes a revenue among levels of government, against the Zakon o pripadnosti javnih prihoda"
+    ],
+    "whole_act": false,
+    "replaces": [
+     "MH-692"
+    ],
+    "findings": [
+     "BIH-0617"
+    ],
+    "related": [
+     "BIH-0611"
+    ],
+    "note": "The law read article by article, definitions (čl. 2) and scope (čl. 1, 3) and the transitional and final articles (čl. 20-26) first, then against the rulebook's points named. Shares of the single-account revenue: the law's čl. 6 st. 1 (22/06 with 35/14 čl. 3 and 94/15 čl. 1; 43/08 applied only to 31.12.2008, meta.json notes) gives 36,2 / 51,23 / 8,42 / 3,9 / 0,25%, the rulebook's tač. 2.1.3 and 2.1.5 the same five shares to the same five users: no difference (the Tax Administration's consolidation of the law would differ; it is not followed). Profit tax: tač. 3.1.3 and 3.1.5 against čl. 4 tač. b and čl. 10 tač. a: the class 92.0 sends to the Federation the profit tax of gambling legal persons for which that is not the only activity, which the law gives to the cantons: BIH-0617; the withholding tax 711918 of the listed legal persons to the Federation is read with čl. 10 tač. a ('poreza na dobit koji su uplatila'), which gives the cantons only what the unlisted companies paid, so a contrario what the listed ones paid stays federal (not recorded); holdings, trusts, pension funds and fund managers (64.2, 64.3, 65.3, 66.11, 66.30) read as 'druge finansijske organizacije'; BIH-0611 concerns the code of 65.1. Income tax: tač. 3.3.10-3.3.11 pay it to the cantonal budget and leave the split to the law and cantonal regulations; within the law, čl. 13 st. 1 tač. a (each unit at least 34,46%) and čl. 24 st. 4 (Kanton Sarajevo's units 1,79%) are settled by lex specialis (čl. 24 names those units), but čl. 10 tač. b caps every canton at 65,54%, so 32,67% of Kanton Sarajevo's income tax has no owner (recorded under gap, BIH-0616). Roads: the law fixes the road managers' 3,9% (čl. 6 tač. d, defined in čl. 3 st. 1) and has the Ministry's regulation set the cantonal institutions' shares (čl. 12a st. 2); it sets no split among JP Ceste, cantonal and municipal bodies and nothing for a canton without a cantonal road institution, so 2.1.7 (40/60, 42% of the 60% to municipal bodies) and 2.1.7.2 (to the cantonal budget until such bodies are formed) fill what it leaves open; doubt written: a cantonal budget is not one of the road managers čl. 3 st. 1 names, unless the cantonal road body is a user of that budget (not recorded). The toll of 2.2 (0,25 KM per litre) is not the single-account share of čl. 6 (not compared). Charges, fees, fines and arrears (3.7.4-3.7.5, 5.x, 6.x, 7.2.3-7.2.4): the law gives each level 'naknade i takse' and 'kazne' 'u skladu sa' its regulations and 'drugi prihodi predviđeni zakonom' (čl. 4 tač. c, d, h; čl. 10 tač. c, d, h; čl. 13 st. 1 tač. c, d, h) and sets no share for them, so their splits come from the acts that establish the charges, not from this law: 5.10.2 (15/25/60%) agrees with the Zakon o zaštiti i spašavanju ljudi i materijalnih dobara čl. 180 (corpus/); the acts of 3.7.5 (the old special tax on salary), 5.10.3.1-2 (Zakon o zaštiti od požara 64/09), 7.2.3-4 (Uredbe 18/09) and the others are not in corpus/ and these splits were compared with this law only; contributions are outside it (čl. 3 st. 3). Read and not recorded within the law: čl. 4 tač. b 'preduzeća' read as qualified by the list (else čl. 10 tač. a would be empty); čl. 12 st. 4 and čl. 24 st. 2 print nested bands, read as the band of the lowest bound reached (the narrower condition is the special one); čl. 9 st. 2's yearly reduction (17/22) names no first year; the bylaw duties (čl. 7, 12a st. 2, 19 st. 2, 22) are carried out by the rulebook and the regulations it cites (tač. 2.1.6, 11.9)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-692"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-uplata-31.json",
+     "scripts/discovery/schedules/fbih-uplata-513.json",
+     "scripts/discovery/schedules/fbih-uplata-514.json",
+     "scripts/discovery/schedules/fbih-uplata-81.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-31 fbih-uplata-513 fbih-uplata-514 fbih-uplata-81"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 3.1.2-3.1.4 (schedule fbih-uplata-31)",
+     "tač. 5.13.1-5.13.12 (fbih-uplata-513)",
+     "tač. 5.14.1-5.14.3 (fbih-uplata-514)",
+     "tač. 8.1.1-8.1.5 (fbih-uplata-81)"
+    ],
+    "note": "One enum feature per section (the kinds of its table, each quoted from its row), one rule per payment point with the kinds it names, outcome the account or act it names; overlaps and gaps searched over every kind. Overlaps: none in all four. Gaps: none in 3.1 (rbr. 1-9 federal, 10-11 cantonal); raw gaps 5.13.1 rbr. 7 and 14, 5.14.1 rbr. 1 and 4, 8.1.1 rbr. 6 and 7. Reread under gap: each has an outcome from the law the rulebook implements, and 5.13.1 rbr. 7 is the kind tač. 5.13.7 evidently means ('Prihodi iz tačke 5.4.1. rbr. 7.' with the Pravilnik on bilateral transport permits; 5.4.1 rbr. 7 is paid to the same budget by 5.4.7); no candidate."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 5.1, 5.2, 5.7, 5.11, 5.15, 7.1, 7.3, 8.2, 8.3, 8.4, 8.5, 8.6 (payment rules)"
+    ],
+    "note": "One payment point takes the whole table of the section ('Prihodi iz tačke X. ovog pravilnika uplaćuju se …', no rbr.), so no feature sorts the kinds and there is nothing to search for overlaps or gaps; distribution splits are under semantic."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-700",
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 2.3, 4.1-4.4, 5.4, 5.5, 5.6, 5.8, 5.9, 5.10, 5.12, 6.1-6.3, 7.2, 9.1 (several payment points per table)",
+     "Zakon o pripadnosti javnih prihoda čl. 4, 10, 13 (the level each kind belongs to)"
+    ],
+    "note": "Not scheduled in this issue (the four sections the deferred gap leads concern, and 3.1 for the profit tax, were); the rest go to MH-700. Read under semantic and gap meanwhile."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 9.2-9.5, 9.7-9.10"
+    ],
+    "note": "These sections list kinds with no payment point at all: no rule to search; the kinds are read under gap."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 6 st. 1, 9 st. 1-3, 10 tač. b, 12 st. 1-4, 13 st. 1 tač. a, 24 st. 1-4 (shares, weights, coefficients, bands); čl. 12 st. 2 ('prelazi 60.000')"
+    ],
+    "note": "The shares and weights are computed outcomes (a split of one revenue), not conditions against thresholds; the bands of čl. 12 st. 4 and čl. 24 st. 2 compare a municipality's revenue per inhabitant with the federal average, a measure against a measure (and a percentage, not a counted unit); čl. 12 st. 2 is one threshold with one rule and no other outcome on either side. Not searched with the grid; the sums and bands were read (semantic)."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the whole Zakon o pripadnosti javnih prihoda: čl. 1-26 with čl. 12a (čl. 21 and 23 '(brisano)'), every paragraph and item"
+    ],
+    "note": "Read for conditions that can never hold together: none. Čl. 9 st. 3 and 24 st. 3 name existing cantons and municipalities; the bands of čl. 12 st. 4 have cases; čl. 13 st. 3 (a share of the profit tax of čl. 10 tač. a) has a base; čl. 14 st. 2 ('U slučaju prijenosa nadležnosti') has cases."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the whole Zakon o pripadnosti javnih prihoda: čl. 1-26 with čl. 12a (čl. 21 and 23 '(brisano)'), every paragraph and item"
+    ],
+    "findings": [
+     "BIH-0618"
+    ],
+    "note": "Every duty read for a situation of its scope where no conduct complies. Found: čl. 22, which 35/14 čl. 10 rewrote with 'u roku tri mjeseca od dana stupanja na snagu ovog zakona': read in the act, the period ended on 9.8.2006, the duty exists from 17.5.2014 (BIH-0618, as BIH-0597). Read and not recorded: čl. 7 (30 days from the act's entry into force, original 22/06 text: meetable in 2006); čl. 12a st. 2, 14 st. 2-3, 19 st. 2 and 20 set no time limit; čl. 3 st. 2 (budgets show the distribution) can be met."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 2 st. 1-6, čl. 3 st. 1 ('Upravitelji cesta'), čl. 3 st. 2 ('Budžet Federacije'), čl. 14 st. 1 ('Ustav Federacije'), čl. 14 st. 2 ('Parlament Federacije'), čl. 1 ('Federacija')"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: 0 definitions, 5 aliases, no circle (it does not read 'X su …' or 'smatraju se' in čl. 2 as definitions). Read by hand: čl. 2 st. 1 ('Javnim prihodima … smatraju se' the kinds listed) and st. 2 ('Javni prihodi su prihodi ostvareni obaveznim plaćanjima poreznih obveznika; prihodi korisnika budžetskih sredstava i sredstava vanbudžetskih fondova') define one term in one scope; read together (st. 1 the kinds, st. 2 whose revenues they are), every revenue the act distributes meets both, so neither unsatisfiable nor indeterminate for the act's uses; st. 3-6 define four further terms once each, 'Upravitelji cesta' once (čl. 3 st. 1, 35/14); the aliases ('u daljnjem tekstu') name one thing each."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the whole Zakon o pripadnosti javnih prihoda: čl. 1-26 with čl. 12a (čl. 21 and 23 '(brisano)'), every paragraph and item"
+    ],
+    "findings": [
+     "BIH-0616"
+    ],
+    "note": "The express domain: 'pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije' (čl. 1). Found: the income tax paid in Kanton Sarajevo beyond the canton's cap (čl. 10 tač. b) and its units' 1,79% (čl. 24 st. 4), BIH-0616. Read: profit tax is covered both ways (čl. 4 tač. b, čl. 10 tač. a 'sva preduzeća koja nisu navedena'); charges, fines, property revenue, donations and other revenues are given to each level by its own regulations or ownership (čl. 4, 10, 13 tač. c-h); contributions are outside (čl. 3 st. 3)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-692"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.13.1 rbr. 7 and 14, 5.14.1 rbr. 1 and 4, 8.1.1 rbr. 6 and 7, the kinds of 9.2-9.5 and 9.7-9.10, with tač. 1.1, 1.2, 9.1.2, 12.1 and the Zakon o pripadnosti javnih prihoda čl. 4, 10, 13"
+    ],
+    "note": "The rulebook's domain (tač. 1.1: 'način uplate, pripadnosti i raspodjele javnih prihoda'). For each kind listed with no payment point the law the rulebook implements gives the owner: 5.13.1 rbr. 14 ('Federalna naknada …') the Federation (čl. 4 tač. c); 5.14.1 rbr. 1 and 4 (cantonal charges) the canton whose regulation sets them (čl. 10 tač. c); 8.1.1 rbr. 6 and 7 (sale of goods seized under federal regulations, a section of fines under federal regulations) the Federation (čl. 4 tač. d, f); 9.2 (renting), 9.3 (interest on loans), 9.4 (guarantee premiums), 9.5 (privatisation) the level that owns the property, lent or guaranteed (čl. 4, 10, 13 tač. e, f, h); 9.7-9.8 (transfers) the recipient; 9.9 (donations) the recipient (čl. 4 tač. g, 10 tač. g, 13 st. 1 tač. g); 9.10 (refunds, unplanned payments) the budget that paid or is owed. The payment goes to that budget's public revenue account (tač. 1.2, the accounts of tač. 12.1), as tač. 9.1.2 says for 9.1 ('u zavisnosti za koji su nivo vlasti namijenjeni'). So each situation has an outcome through the law; not gaps. 5.13.1 rbr. 7: tač. 5.13.7 cites 5.4.1 rbr. 7, evidently for 5.13.1 rbr. 7 (its Pravilnik concerns the bilateral transport permits); either way the Federation budget (and čl. 4 tač. c). Doubt written: the rulebook itself names no account for these kinds; a payer reads it from the law, 1.2 and 12.1."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-699",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1-5.8.8 (arrears of the forest charges: the 1% + 1% + 5% of 5.8.6, the kinds of 5.8.8 'prema Zakonu o šumama')"
+    ],
+    "note": "Needs the old FBiH Zakon o šumama (20/02, 29/03, 37/04) and the Uredba o šumama (83/09 … 60/11), found on the Government's register in MH-695 but not ingested; the Zakon o pripadnosti javnih prihoda sets no share for forest charges (čl. 4, 10, 13 tač. c, e). MH-699 ingests them and screens tač. 5.8."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 6 (22/06; 43/08 for 2008; 35/14, 94/15), čl. 9 st. 2 (22/06, 94/15, 17/22), čl. 10 tač. b, 13 st. 1 tač. a, 24 (22/06, 22/09, 35/14), čl. 26; Pravilnik o načinu uplate tač. 2.1.3"
+    ],
+    "note": "Read the versions: 43/08 replaced čl. 6 for 2008 only (its čl. 3), so from 1.1.2009 the 22/06 čl. 6 governs, as 35/14 and 94/15 amend it; the rulebook (54/20 …) cites '22/06, 43/08, 22/09, 35/14 i 94/15' and gives the current shares, so the two agree for every day since 2020. 22/09 applies from 1.1.2009 though published on 6.4.2009, and 22/06 from January 2006 though published on 8.5.2006 (retroactive application, not a conflict of norms in force together). 17/22 lowers the Kanton Sarajevo coefficient yearly from 1,5 to 1,3; the year it starts from is not stated (read under semantic). The rulebook's own dates were searched in MH-692. Doubt written: the Government's decision on distributing the 3,05% of 43/08 (16/09, March 2009) was not read."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "replaces": [
+     "MH-692"
+    ],
+    "provisions": [
+     "Zakon o pripadnosti javnih prihoda čl. 6 st. 1 with Pravilnik o načinu uplate tač. 2.1.3, 2.1.5; Zakon čl. 10 tač. b, 13 st. 1 tač. a, 24 st. 4 with Pravilnik tač. 3.3.10-3.3.11"
+    ],
+    "note": "The shares of one revenue the law and the rulebook split: the single-account revenue (five fixed shares in both, equal, summing to 100%) and income tax (a ceiling for the canton, a floor for each unit, a fixed share for Kanton Sarajevo's units, and no rule stating that the whole is divided). BihLaw/Patterns/Shares.lean decides floors on the parts of one whole; fixed shares, a mixed ceiling and floor, and a whole that must be used up are not templates there (docs/collective.md, 'Decisions'), so not searched with the tool. Read: the fixed shares agree; the income-tax case for Kanton Sarajevo is recorded as a gap (BIH-0616), since no provision says the canton's and units' shares exhaust the tax."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-692",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate: the provisions MH-692 searched for this technique (documentation/screening/mh-692.json), except the provisions this record names"
+    ],
+    "note": "Not searched again in this issue, which screens the rulebook's points MH-692 deferred against the Zakon o pripadnosti javnih prihoda (an entry covers the provisions it names and no more); MH-692 recorded this technique for the rulebook."
+   }
+  ]
+ }
+}

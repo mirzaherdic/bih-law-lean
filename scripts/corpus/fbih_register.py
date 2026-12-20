@@ -70,17 +70,19 @@ def text_lines(raw: bytes) -> list[str]:
 ITEM = re.compile(r"^(\d{1,2}\)|[a-z]{1,3}\)|-|–|•)\s")   # "aa) …", "bbb) …": FBiH Zakon o bankama čl. 2 (MH-117)
 
 
-def unwrap(lines: list[str], numbers: bool = True) -> tuple[list[str], list[str]]:
+def unwrap(lines: list[str], numbers: bool = True, keep: tuple[str, ...] = ()) -> tuple[list[str], list[str]]:
     """Joins the lines a page breaks inside a sentence (<br> where the gazette wraps a line): a line that starts
     with a small letter, or with a number ("41. ovog zakona", "2.500,00 KM") after a line that ends with no
     punctuation (after "…nedopustiv," a line "4. u drugim slučajevima" is the next item). Not a line that starts as a
     list item ("1) ", "a) ", a dash or bullet). numbers=False joins only lines that start with a small letter: in a
     list numbered "1." whose items end "… i" (Zakon o koncesijama 40/02, čl. 3, 6, 29) a number starts the next item.
+    keep: lines that start so are never joined to the line before (a section title "1. Pripadnost …" under a part
+    title, items "a. Općine …"; FBiH Zakon o pripadnosti javnih prihoda, MH-695).
     Returns the lines and the joins made, for meta.json notes."""
     out: list[str] = []
     joins = []
     for line in lines:
-        if out and not ITEM.match(line) and (re.match(r"[a-zčćžšđ]", line) or (
+        if out and not ITEM.match(line) and not line.startswith(keep) and (re.match(r"[a-zčćžšđ]", line) or (
                 numbers and re.match(r"\d", line) and not re.search(r"[.:;!?,]$", out[-1]))):
             joins.append(f"{out[-1][-25:]!r} / {line[:25]!r}")
             out[-1] = out[-1] + " " + line

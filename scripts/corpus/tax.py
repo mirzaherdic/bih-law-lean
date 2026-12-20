@@ -25,6 +25,9 @@
                   to the Bosnian texts of the law and its thirteen amending acts (MH-665).
   fbih-admin      Zakon o Poreznoj upravi Federacije Bosne i Hercegovine: 33/02 from the Government of FBiH's register of
                   laws with 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15 and 44/22 applied by amend.py (MH-291).
+  fbih-revenues   Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine: 22/06 from the Government of FBiH's
+                  register of laws with 22/09, 35/14, 94/15 (same register) and 17/22 (new register) applied by amend.py;
+                  43/08, applied only until 31. 12. 2008 (its čl. 3), is not applied (MH-695).
 
 The Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/YYYY/, scripts/corpus/fbih_register.py)
 has the Bosnian text of each law as published, 2002–2018; fbih-admin is built from it and fbih-income checked against it.
@@ -438,6 +441,60 @@ FBIH_CHECKED = ("The act lists of Službene novine FBiH 2002–2026 (gazette_toc
 
 FBIH_PARLIAMENT = "https://parlamentfbih.gov.ba/v2/userfiles/file/"   # adopted texts (Usvojeni materijali_YYYY)
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"   # the Government of FBiH's old register (fbih_register.py)
+FBIH_NEW_REGISTER = "https://fbihvlada.gov.ba/bs/"   # the Government of FBiH's register from 2019 (/bs/zakoni)
+FBIH_REVENUES_NOTES = [   # MH-695
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 22/06 (8. 5. 2006), in force on the day "
+    "after publication and applied from January 2006 (čl. 26). It sets which public revenues belong to the Federation, "
+    "the cantons and the local self-government units (čl. 1), the shares of the revenue from the single account of the "
+    "Indirect Taxation Authority (čl. 6), of income tax (čl. 10, 13, 24) and of profit tax (čl. 4, 10), and the formulas "
+    "for the cantons' and municipalities' single-account shares (čl. 9, 12, 12a). The Pravilnik o načinu uplate, "
+    "pripadnosti i raspodjele javnih prihoda u FBiH (54/20 …) is its bylaw (čl. 19 st. 2).",
+    "Text (MH-695): the law as published, 22/06, from the Government of FBiH's register of laws (" + FBIH_REGISTER +
+    "2006/zakoni/19bos.htm, Bosnian; scripts/corpus/fbih_register.py), with 22/09 (2009/zakoni/13bos.htm), 35/14 "
+    "(2014/zakoni/11.html), 94/15 (2015/zakoni/25.html) from the same register and 17/22 from the Government's new "
+    "register (/bs/3-zakon-o-izmjeni-zakona-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine) applied by "
+    "amend.py. These are the Government's copies of the texts as published, not gazette pages. The Tax Administration's "
+    "Bosnian copies of the six acts (pufbih.ba API, entry 'JP - Javni prihodi') agree with them in substance; they "
+    "were read, not used as the text.",
+    "43/08 (14. 7. 2008) replaced čl. 6 ('Prihodi sa jedinstvenog računa koji pripadaju Federaciji, raspoređuju se, "
+    "i to:' 3,05% for the demobilised soldiers' benefits, Federacija 34,93%, kantoni 49,7%, jedinice lokalne samouprave "
+    "8,42%, Direkcija cesta 3,9%; the register prints the items without letters), and its čl. 3 says 'Rješenja iz ovog "
+    "Zakona primjenjivat će se do 31.12.2008.godine.' It is not applied: from 1. 1. 2009 čl. 6 of 22/06 governs again. "
+    "Read so because the later acts amend the 22/06 wording of čl. 6, which 43/08 does not have: 35/14 čl. 3 replaces "
+    "'Direkcija za ceste' in 'tački d)' (22/06: 'd) Direkcija za ceste 3,9%'; 43/08: 'Direkcija cesta', fifth item) and "
+    "94/15 čl. 1 rewrites 'tačka b)' as the cantons' share, 51,23% (22/06: 'b) finansiranje funkcija kantona 51,48%'; "
+    "43/08's second item is the Federation's 34,93%) and adds e) 'Iza tačke d)'. So read, the shares are 36,2 + 51,23 + "
+    "8,42 + 3,9 + 0,25 = 100%, as the payment rulebook prints them (tač. 2.1.3).",
+    "The Tax Administration's unofficial consolidation (8afcc-zakon-o-pripadnosti-jp-u-bih-precisceni.pdf, '22/06, "
+    "43/08, 22/09, 35/14, 94/15 i 17/22') is not followed: it keeps 43/08's čl. 6 and applies 94/15 to it, printing "
+    "'a) … 3,05%', 'b) finansiranje funkcija Federacije 34,93%', 'c) finansiranje funkcija kantona 51,23%', 'd) … "
+    "8,42%', 'e) finansiranje funkcija Grada Sarajeva 0,25%' and a second 'e) Upravitelji cesta 3,9%' (101,78% in "
+    "all); it also keeps 22/06's heading 'Raspodjela prihoda Kantona Sarajevo' over čl. 24, as amend.py does here.",
+    "Amendments as printed: 22/09 čl. 2 and 3 and 94/15 čl. 1 rewrite list items with no closing punctuation (čl. 10 "
+    "tač. b, čl. 13 st. 1 tač. a, čl. 6 tač. b and e: 'b) finansiranje funkcija kantona 51,23%'), kept so; 22/09 čl. 4 "
+    "replaced čl. 24 st. 2, and 35/14 čl. 12 then replaced the whole čl. 24. 17/22 čl. 1 ('broj \"1,9658\" zamijeniti "
+    "brojem \"1,5\", brisati tačku i dodati tekst') gives čl. 9 st. 2 '… iznosi 1,5 te će se …' (a space where the "
+    "full stop was; the Tax Administration's consolidation prints '1,5, te'). 35/14 čl. 6 inserts čl. 12a with its "
+    "formula and legend as lines of st. 1, since st. 2 cites 'formule iz stava 1.'. Čl. 21 and 23 are '(brisano)' "
+    "(35/14 čl. 9, 11).",
+    "Kept as published (22/06): čl. 4 tač. a '(Službeni glasnik BiH\", broj 55/04)' without an opening quotation mark; "
+    "čl. 10 tač. a ends 'ovog Zakona.;'; čl. 13 st. 1 tač. h ends 'samouprave..'; čl. 15 st. 1 prints its last item "
+    "'17 robne rezerve.' without a full stop after the number; čl. 17 cites 'robne rezerve Federacije iz člana 14. "
+    "tačka 17.', which are čl. 15 st. 1 tač. 17 (čl. 14 has no points); čl. 11 prints 'druge potrebe utvrđene "
+    "planovima rashoda …' on its own line after '5. socijalna problematika; i,' (joined to it here as the end of the "
+    "sentence); čl. 26 'primjenjuje se od januara 2006. godine' (published 8. 5. 2006).",
+    "The act lists of Službene novine FBiH 2006–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match "
+    "'PRIPADNOSTI JAVNIH PRIHODA' --match 'PRIPADNOSTI PRIHODA', read 2026-12-19, MH-695) list the law (22/06, 8. 5. 2006) "
+    "and exactly the five amending acts applied or read here: 43/08 (14. 7. 2008), 22/09 (6. 4. 2009), 35/14 (9. 5. "
+    "2014), 94/15 (9. 12. 2015), 17/22 (4. 3. 2022); besides them a Government decision 'ODLUKU O RASPODJELI SREDSTAVA OD "
+    "3,05% IZ ČLANA 1. STAV 1. TAČKA A) ZAKONA O IZMJENAMA O DOPUNAMA ZAKONA O PRIPADNOSTI JAVNIH PRIHODA' (16/09, 18. 3. "
+    "2009; not read: it may distribute the 3,05% collected in 2008, or show that the Government applied 43/08 after "
+    "31. 12. 2008) and two Government decisions appointing a working group for a new law (83/11, 55/12). Issues "
+    "2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not checked. No repeal was found.",
+    "Paragraphs are not numbered; the amending acts cite them by position ('u članu 9. u stavu 3.', 'u članu 12. u "
+    "stavu 4.', 'u članu 13. u stavu 2.'), so 'st. P' is the P-th paragraph. Lists 'a)' to 'h)', '1.' to '17.', "
+    "'a.' to 'd.' and dashes stay in their paragraph.",
+]
 FBIH_ADMIN_CONSOLIDATED = ("https://pufbih.ba/v1/public/upload/zakoni/"
                            "Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf")
 FBIH_ADMIN_NOTES = [
@@ -806,6 +863,40 @@ FBIH_ACTS = {
         "edits": "fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json",
         "notes": FBIH_ADMIN_NOTES + [FBIH_CHECKED],
     },
+    "fbih-revenues": {
+        "url": FBIH_REGISTER + "2006/zakoni/19bos.htm",
+        "page": FBIH_REGISTER + "2006/zakoni%20registar%202006.htm",
+        "amendment_urls": [FBIH_REGISTER + "2008/zakoni/18bos.htm", FBIH_REGISTER + "2009/zakoni/13bos.htm",
+                           FBIH_REGISTER + "2014/zakoni/11.html", FBIH_REGISTER + "2015/zakoni/25.html",
+                           FBIH_NEW_REGISTER + "3-zakon-o-izmjeni-zakona-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-"
+                           "hercegovine", PUFBIH_API,
+                           "https://pufbih.ba/v1/public/upload/zakoni/8afcc-zakon-o-pripadnosti-jp-u-bih-precisceni.pdf",
+                           "https://pufbih.ba/v1/public/upload/zakoni/7c3fd-zakon-o-pripadnosti-javnih-prihoda-22-06.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+        "title": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "consolidated": False,
+        "reader": "fbih_register",
+        # items printed "1. Parlament …" (capital) and "a. Općine …", and "17 robne rezerve." (no full stop), stay in
+        # their paragraph
+        "layout": {"line_paragraphs": True, "list_item": re.compile(r"^(\d{1,2}\.?\s+\S|[a-d]\.\s)")},
+        "unwrap_keep": ["1. Pripadnost javnih prihoda Federaciji", "a. Općine", "b. Općine", "c. Općine", "d. Općine"],
+        "titles": ["Definicija javnih prihoda", "Raspodjela javnih prihoda",
+                   "Učešće kantona u raspodjeli prihoda sa jedinstvenog računa",
+                   "Učešće kantona u ostalim javnim prihodima",
+                   "Učešće jedinica lokalne samouprave u raspodjeli prihoda sa jedinstvenog računa",
+                   "Učešće jedinica lokalne samouprave u ostalim javnim prihodima", "Finansiranje iz Budžeta Federacije",
+                   "Izrada formula", "Raspodjela prihoda Kantona Sarajevo"],
+        "translate": None,
+        # čl. 15 tač. 15 is broken before a capital ('koje osniva' / 'Federacija,'), which unwrap() does not join
+        "join": ["15. ustanove za izvršenje krivičnih i prekršajnih sankcija koje osniva"],
+        "replace": [(line, "") for line in ["Predsjedavajući Predsjedavajući", "Doma naroda Predstavničkog doma",
+                                            "Parlamenta Federacije BiH Parlamenta Federacije BiH",
+                                            "Slavko Matić Muhamed Ibrahimović"]],
+        "edits": "fbih-zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine.json",
+        "notes": FBIH_REVENUES_NOTES,
+    },
 }
 ACTS.update(FBIH_ACTS)
 
@@ -858,7 +949,7 @@ def build(key: str, offline: bool) -> None:
         lines = lines_of(raw, name, content_type)
     lines, notes = prepare(lines, translate=act.get("translate"), replace=act["replace"], join=act["join"])
     if act.get("reader") == "fbih_register":
-        lines, joins = fbih_register.unwrap(lines)
+        lines, joins = fbih_register.unwrap(lines, keep=tuple(act.get("unwrap_keep", ())))
         if joins:
             notes.append(f"Lines the page breaks inside a sentence joined ({len(joins)}×): " + "; ".join(joins) + ".")
     lines, splits = split_lines(lines, act.get("split", []))
@@ -873,6 +964,16 @@ def build(key: str, offline: bool) -> None:
     problems = check_sequence(articles)
     if problems:
         raise SystemExit(f"{key}: irregular article sequence: {problems}")
+    moved = []
+    for title in act.get("titles", []):   # an article title printed without parentheses on the line under the heading
+        hits = [a for a in articles if not a.get("heading") and len(a["paragraphs"]) > 1 and a["paragraphs"][0] == title]
+        if len(hits) != 1:
+            raise SystemExit(f"{key}: title {title!r} opens {len(hits)} articles, expected 1")
+        hits[0]["heading"] = hits[0]["paragraphs"].pop(0)
+        moved.append(f"{hits[0]['article']} {title!r}")
+    if moved:
+        notes.append("Article titles printed on their own line under the heading, without parentheses, kept as the "
+                     "article's title: " + "; ".join(moved) + ".")
     if act.get("edits"):
         edits_path = ROOT / "scripts" / "corpus" / "amendments" / act["edits"]
         log = amend.apply(articles, json.loads(edits_path.read_text(encoding="utf8")))
