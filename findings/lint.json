@@ -1639,5 +1639,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonTuzlanskiZakonOObrazovanjuOdraslih.lint_00103",
   "found_in": "MH-697"
+ },
+ {
+  "id": "LINT-00104",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-sumama",
+  "article": "čl. 77",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 20,
+  "evidence": "'u u' in čl. 77, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOSumama.lint_00104",
+  "found_in": "MH-699"
  }
 ]

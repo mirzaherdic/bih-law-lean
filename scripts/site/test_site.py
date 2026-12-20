@@ -109,6 +109,7 @@ class Domains(unittest.TestCase):
             "Zakon o Centralnoj banci Bosne i Hercegovine": "Banking and anti-money laundering",
             "Ustav Republike Srpske": "Constitutional law and elections",
             "Zakon o upravnom postupku": "Administrative procedure",
+            "Uredba o šumama": "Forests",
         }
         for title, domain in cases.items():
             self.assertEqual(domain_of(title), domain, title)
