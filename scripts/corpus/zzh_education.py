@@ -90,7 +90,7 @@ ACTS = {
     "zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli": {
         "title": "Zakon o odgoju i obrazovanju u srednjoj školi",
         "file": "nn-zzh-20-2017-srednja-skola.pdf",
-        "issue": "20/17", "item": "460", "pages": "746–767",
+        "issue": "20/17", "item": "460", "pages": "746–768",
         "date": "2017-11-16", "masthead": "STRANICA 746 - BROJ 20 … ČETVRTAK 16. STUDENOG 2017.",
         "title_lines": ("ZAKON", "O ODGOJU I OBRAZOVANJU", "U SREDNJOJ ŠKOLI"),
         "amendments": [{"issue": "11/24", "item": "368", "file": "nn-zzh-11-2024-srednja-skola.pdf",
