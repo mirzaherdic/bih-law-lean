@@ -1,0 +1,214 @@
+{
+ "issue": "MH-194",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in education: the canton's Zakon o visokom obrazovanju (4/13), the only education act of the canton in corpus, within itself and against the state Okvirni zakon o visokom obrazovanju (59/07, 59/09)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "3a1c6188de453ba553e75ceb0c94d4bae4c8ef64855138ab1b7d14cb594ba0b6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o visokom obrazovanju čl. 1–163 (all), against the state Okvirni zakon o visokom obrazovanju čl. 1–66 (all) and, for čl. 96–97, the FBiH Zakon o radu čl. 94"
+    ],
+    "findings": [
+     "BIH-0756",
+     "BIH-0757",
+     "BIH-0758"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md",
+     "documentation/leads/mh-193-sbk-education.md"
+    ],
+    "note": "Every entry of the act read in full, definitions (čl. 2), scope (čl. 1, 158) and the transitional and final articles (čl. 152–163) first; compared within itself and with the state framework law that binds the canton (čl. 3 st. 1, 162 of the act; framework čl. 63), and with the FBiH Zakon o radu where the act applies it. No other SBK education law is in corpus (school laws scans only, MH-765, MH-766; preschool, adult and recognition laws MH-767) and no FBiH framework law on higher education is in corpus. Found: čl. 11 st. 3 arts university vs framework čl. 10 st. 2 (BIH-0756, shape of BIH-0706); čl. 67 st. 5 institute as legal person vs framework čl. 20 (BIH-0757, shape of BIH-0566); čl. 132 st. 2 vs st. 3 (BIH-0758, shape of the certified BIH-0565). Every MH-193 lead dispositioned in the leads file (section 2): wrong cross-references are mechanical; čl. 28 st. 2 vs čl. 39 st. 2 (at least / at most six months) both met by six months; the elaborate chain (čl. 18–21) read as successive steps; čl. 78 st. 2 / 79 st. 2 settled as in BIH-0366. Considered and not recorded (section 3): the dean's permission for police entry (čl. 8 st. 2, an a contrario permission, the branch BIH-0333 left unformalized); medical first cycle 360 vs framework 'do 360'; old-rule doctorates (čl. 155 st. 4–6, framework čl. 59 not exclusive); retirement at 75 (FBiH Zakon o radu čl. 94 tač. c allows agreement)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "čl. 131 st. 2 tač. a–e, st. 3 tač. a–f (grading system × ECTS grade → national grade)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/sbk-zvo-131.json",
+     "BihLaw/Discovery/SbkZvo131.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only sbk-zvo-131"
+    ],
+    "note": "Discovery schedule sbk-zvo-131: the grading system (1–5 of st. 2, 5–10 of st. 3; lead-in literals) and the ECTS grade (A, B, C, D, E, FX, F) as enum features, the national grade as an exact outcome. Fresh Lean search over all 14 assignments: no overlap (text_overlaps_0 … 13, text_consistent) and no gap in the domain of čl. 131 st. 1 (text_gaps_0 … 13, text_complete); every rule reachable. The 'i obrnuto' reverse direction and the lists of passing grades are read in the schedule's readings and outside."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other closed lists: kinds of institution (čl. 11, 14, 15), titles (čl. 75), election periods (čl. 78), minimum conditions (čl. 84–87), accreditation outcomes (čl. 37 st. 3), grounds for dismissal (čl. 54, 60), student status (čl. 110), fine items (čl. 149–151), triage finite leads čl. 69 st. 1, čl. 103 st. 1 tač. a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "Read by hand: each list gives one outcome per case or lists rights, powers and contents rather than categories two norms map to different values; the lists that copy the framework (titles, periods, conditions) were compared with it under semantic. No other features schedule written, so this part is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "čl. 132 st. 2–6 (points and percentages of a subject)",
+     "čl. 81 st. 1–2 (committee size)",
+     "čl. 28 st. 2 / čl. 39 st. 2 (remedy period at least / at most six months)",
+     "čl. 16 st. 1, 21 st. 1, 24 st. 5 (31 March, 31 July, six months before the academic year)",
+     "čl. 122, 53 st. 1, 63 st. 2, 78, 57 st. 1 with framework čl. 5, 15, 16, 33, 18 (two legal orders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "Triage's two eligible groups (čl. 81/count, čl. 132/percent) and the related provisions are grid-shaped but no schedule here takes them: a percentage is no measure of run.py (only a share bound in KM), committee sizes and remedy periods are bounds on an outcome (bound outcomes in KM only), the founding dates are days of 'tekuće godine' with no year and periods counted from events (computed), and a schedule holds one legal order. Not searched by the tool; read by hand (leads file sections 2, 3, 5): pass/fail at 55 % partitions the points; ≥5 meets ≥3; six months meets both remedy bounds; the framework values coincide. BIH-0758 (čl. 132 st. 2 vs 3) is a permission against a duty on the conduct value itself, found by reading."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other provisions with counts, periods and percentages (čl. 18, 19, 93, 95, 107 st. 3, 117 st. 1, 130 st. 2, 141 st. 3, 149–151 fine ceilings)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "One rule per measure, nothing to compare on a grid (triage: 'one provision … nothing in the act to compare'); fine ceilings for different addressees are not thresholds on a situation."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "conjunctions and cross-references of every article; in particular čl. 20 st. 7, 21 st. 4, 48 st. 1, 99 st. 2, 108, 117 st. 2, 122 st. 1, 149 st. 1 tač. a–b, 150 st. 1 tač. a, g, 151 st. 1"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "Read for conditions that can never hold together. The wrong cross-references (čl. 20 st. 7, 48 st. 1, 99 st. 2, 149 st. 1 tač. a, 150 st. 1 tač. a) leave each rule's own words live: the penal items state their offences, čl. 48 st. 1 its condition (no licence). čl. 117 st. 2 refers to conditions the act does not prescribe: vacuous, met by every student. čl. 122 st. 1 '180 odnosno 240' with '60 odnosno 120 … u zbiru 300' is satisfiable as the framework reads it (180+120, 240+60). None found."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "event deadlines čl. 16 st. 5–7, 18 st. 4, 20 st. 3–4, 21 st. 1, 24 st. 5–6, 28 st. 2, 37 st. 1, 39 st. 2, 107 st. 3, 130 st. 2; transitional periods čl. 6 st. 2, 11 st. 5, 152 st. 2–4, 153, 154 st. 1, 155 st. 2, 4, 6, 159 st. 3"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "The act was never amended, so periods 'od dana stupanja na snagu ovoga zakona' count from its own entry into force and were meetable when written (no BIH-0556 pattern); the fixed date 30 September 2014 (čl. 152 st. 3) lies after it. The founding chain's limits are maxima counted from different events (a body acting sooner meets them); the decision on conditions issued in the current academic year serves the next one, which is the year a founder plans under čl. 16 st. 1; the čl. 24 st. 5 documents can be filed early. None found."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 2 tač. a–o, čl. 35 st. 1, 36 st. 1, 67 st. 1–3, 83 st. 1, 112 st. 2, 143 st. 1, 157"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "definitions.py: 21 definitions, two circles, one same-scope pair. C1 'Nastavni plan i program' / 'Studijski program': genus and kind, satisfiable, least meaning the one used: harmless. C2 'Akreditacija' self-mention ('kriterija za akreditaciju'): harmless. Same-scope pair 'Akreditacija' čl. 2 tač. b (formal confirmation, rješenje) and čl. 36 st. 1 (procedure whose result is the rješenje): one word for a procedure and its decision, tied by čl. 36 st. 1 itself, each use taking its sense from its words ('postupak akreditacije'; 'Akreditacija … izdaje se'); a failure only on a literal reading of a figure of speech the act's own reading does not leave. Not recorded."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 (express domain) against the act's provisions and the subsidiary acts it applies: the framework law (čl. 162), the law on institutions (čl. 33, not in corpus), the Zakon o radu (čl. 97), the ZUP (čl. 111)"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "Searched and none claimed: the body appointing the senate-proposed board members (čl. 53 st. 1; the statute, čl. 50 tač. c, and framework čl. 15 st. 1: the senate); judicial protection of students beyond čl. 108 (administrative acts under the ZUP, čl. 111, open to the general dispute); matters left to the statute (election and dismissal of the rector, vice-rectors, deans; student rules, čl. 57 st. 3, 58 st. 4, 73 st. 2, 128): discretion, not gaps. Where the law on institutions would apply (čl. 33) no gap is claimed, as it is not in corpus."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 152–163; framework čl. 56–66"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "One version in corpus (4/13, never amended; in force on the eighth day after publication, čl. 163; the issue's day is not printed, meta.json), so all its provisions govern together; BIH-0758 is intra-act in that one version. The earlier Zakon o univerzitetu and Zakon o Sveučilištu stop applying on that day (čl. 160) and are not in corpus. Its transitional periods are spent (čl. 152 st. 3–4, 153, 154, 155 st. 4, 6, 159 st. 3). Against the framework (59/07, 59/09) posterior does not cross legal orders; framework čl. 20 st. 2's one-year period ended before 2013, so BIH-0757 governs from the SBK law's entry into force; framework čl. 61's transitional accreditation and the canton's čl. 159 do not collide."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "čl. 53 st. 1, 4 (governing board), čl. 63 st. 2 (senate), čl. 18 st. 2, 19 st. 4, 24 st. 2 (commissions), čl. 81 (selection committees)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-194-sbk-higher.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written for them, so no tool searched them. Read: the floors can be met together (a board of 7 with 3 founder members, a senate with at least 15 % students including one per cycle, commissions whose totals exceed the named members); they match framework čl. 15 st. 1 and 16 st. 4."
+   }
+  ]
+ }
+}

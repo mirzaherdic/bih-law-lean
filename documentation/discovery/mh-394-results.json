@@ -10390,6 +10390,69 @@
       "known": []
     },
     {
+      "id": "sbk-zvo-131",
+      "title": "SBK Zakon o visokom obrazovanju čl. 131 st. 2 and 3: the national grade an ECTS grade (A to F, FX) is converted to, in the grading system from 1 to 5 and in the one from 5 to 10",
+      "module": "BihLaw.Discovery.SbkZvo131",
+      "rules": 11,
+      "features": [
+        {
+          "field": "sistem",
+          "kind": "enum",
+          "values": [
+            "s15",
+            "s510"
+          ],
+          "article": "čl. 131 st. 5"
+        },
+        {
+          "field": "ects",
+          "kind": "enum",
+          "values": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "fx",
+            "f"
+          ],
+          "article": "čl. 131 st. 1"
+        }
+      ],
+      "assignments": 14,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 131 st. 2",
+          "status": "unsupported",
+          "why": "a list of the passing grades of the system, not a rule from the two facts to a grade; read: it agrees with tač. a–e (1 is the only failing grade)"
+        },
+        {
+          "article": "čl. 131 st. 3",
+          "status": "unsupported",
+          "why": "as for st. 2: agrees with tač. a–f (5 is the only failing grade)"
+        },
+        {
+          "article": "čl. 132 st. 5",
+          "status": "unsupported",
+          "why": "a percentage of accepted knowledge, which run.py takes as no measure (only as a share bound in KM); the law gives no band from percentage to grade, read by hand in the leads file"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-pou-57a",
       "title": "TK Zakon o predškolskom odgoju i obrazovanju čl. 57a st. 2–3: an employee of a preschool institution finally sentenced to serve a prison term, by the length of the term",
       "module": "BihLaw.Discovery.TkPou57a",
