@@ -7,3 +7,84 @@ MH-197). Each section names its acts' directories under `corpus/`.
 ## Police officials law (MH-197)
 
 The SBK Zakon o policijskim službenicima Kantona Središnja Bosna (MH-197; Croatian edition, 12/06, 1/08, 12/09 with 9/18 and 7/24, `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna`) is built from the Ministry of Internal Affairs' text (mupsbk-ksb.gov.ba, not gazette pages), which works in 1/08 and 12/09; the issues 12/06, 1/08 and 12/09 are on no free official site, so the base wording is unchecked against the gazette. 9/18 (čl. 104a, 104b, POGLAVLJE Xa) and 7/24 (37 amending articles; in force 15. 6. 2024) are applied from the Croatian edition of their issues by `scripts/corpus/sbk_internal_affairs.py`. Five edits of 7/24 quote words the Ministry's text prints differently (čl. 64 st. (4), 70 st. (2), 72 st. (1), 101 st. (1), 112 st. (6)); each is applied as the change it names (`meta.json` notes). Since 7/24 rewrote čl. 68 with five paragraphs, čl. 132 tač. d) cites a st. (6) that no longer exists (LINT-00114). Since 7/24 deleted čl. 46 tač. g) (the ICTY condition) and wrote it into čl. 135 st. (4), the exemption there from 'točke b) članka 46.' (the age limit) reads as printed, the ICTY condition now a condition of the exemption. The unofficial chapter and section titles ('Odjeljak 1 - …') are kept in `part`. The interior law (Zakon o unutarnjim poslovima, 3/97 … 4/05) is not ingested: the Ministry posts it as scanned gazette pages only (follow-up issue).
+
+## Zakon o prostornom uređenju and Zakon o građenju (MH-199)
+
+Acts: `canton-srednjobosanski/zakon-o-prostornom-uredjenju`, `canton-srednjobosanski/zakon-o-gradjenju`
+
+- The canton has two laws where most cantons have one: the Zakon o prostornom uređenju (11/14, with the Zakon o
+  izmjeni i dopuni 1/25 applied: čl. 60 st. (4), čl. 116 replaced) and the Zakon o građenju (10/14, with the Zakon o
+  dopunama 1/25 applied: čl. 31 st. (1) tač. n), st. (3), (4); čl. 50 st. (2); čl. 51 st. (1), st. (2) tač. a); čl. 54
+  st. (3); čl. 81 st. (2)). Both number paragraphs '(1)' and list items 'a)' (`tač. a` …); some items hold sub-items
+  '1)' (spatial planning law čl. 16, 59, 65 st. (1) tač. d)), which have no `tač.` form: one norm per lettered item
+  whose `action` names every sub-item.
+- Spatial planning law čl. 2 is one paragraph whose 24 definitions run a) … l), lj), m), n), nj), o), p), r), s), š),
+  t), u), v): the letters are irregular for the coverage report (no č, ć, dž, đ), so the article is one unit and each
+  definition is a norm on `čl. 2` (ids `#cl-2` … `#cl-2.24`), its letter named in `action` ("(definition lj) …"). The
+  construction law's čl. 2 prints its lead-in unnumbered (unit `čl. 2 ¶1`, a `no_norm` record) and its 27 definitions
+  as paragraphs '(1)' … '(27)'.
+- Construction law čl. 81 had one unnumbered paragraph; 1/25 adds 'stav (2)' after 'stav (1)', so its first paragraph
+  is unnumbered (unit `čl. 81 ¶1`, cited `čl. 81` with a quote from it). An unnumbered line after a numbered paragraph
+  is a line of that paragraph and is cited there (spatial planning law čl. 41 st. (5) and (6), čl. 44 st. (2);
+  construction law čl. 65 st. (4), čl. 70 st. (2)).
+- Addressees (the ZDK words of MH-181 in the forms of these laws): `Assembly (Skupština Kantona)`, `government (Vlada
+  Kantona)`, `Ministry (Ministarstvo)` (the Ministarstvo prostornog uređenja, građenja, zaštite okoliša, povratka i
+  stambenih poslova), `Federal Ministry (Federalno ministarstvo)`, `Cantonal Institute (Kantonalni zavod)` (the
+  Kantonalni zavod za urbanizam, prostorno planiranje i zaštitu kulturno-historijskog naslijeđa), `municipality
+  (općina)`, `municipal council (općinsko vijeće)`, `municipal head (općinski načelnik)`, `municipal service (općinska
+  služba)`, `Ministry or municipal service` where the text names both, `competent authority (nadležni organ)` or
+  `competent authority (organ uprave nadležan za poslove građevinarstva)`, `holder of preparation (nosilac pripreme)`,
+  `maker of the plan (nosilac izrade)`, `investor (investitor)`, `designer (projektant)`, `auditor of the design
+  (revident)`, `authorised legal person (ovlašteno pravno lice)` (nostrification), `contractor (izvođač radova)`, `site
+  manager (voditelj građenja)`, `supervising engineer (nadzorni inžinjer)`, `supervisor (nadzorni organ)`, `technical
+  inspection commission (komisija za tehnički pregled)`, the cantonal and municipal urban-planning and building
+  inspectors (`inspector (inspektor)` where the text names no kind), `owner of the building (vlasnik građevine)`,
+  `party (stranka)`, `applicant (podnosilac zahtjeva)`, the fined or punished persons of the penal provisions, `any
+  person` for passive duties that name no actor, and the document or term itself for what a plan, permit or definition
+  is or contains.
+- Penal provisions (spatial planning law čl. 107–111, construction law čl. 74–80): one `prohibition` norm per conduct,
+  the range of the person the paragraph fines in `fine_min_km` / `fine_max_km`, `refs` the provision the conduct cites;
+  the further persons fined for the same offences are norms on the paragraph that names them. Spatial planning law čl.
+  108 (a criminal offence of an official) has `prison_months_min` 3, `prison_months_max` 36.
+- Value keys besides the usual ones: `deadline_date`, `deadline_annual`, `duration_min_days` / `duration_max_days`,
+  `duration_max_years`, `duration_days_detailed`, `period_years_min` / `_max`, `period_min_months`, `period_max_years`,
+  `extension_years`, `extension_max_months`, `duration_max_months`, `population_min`, `urban_core_population_min`,
+  `capacity_min_mw`, `voltage_min_kv`, `power_max_kw` (spatial planning law čl. 60 st. (4) tač. a), 'do i uključivo
+  23 kW'), `power_more_than_kw` (the construction law's 'preko 23 kW'), `land_class`, `land_class_max`, `area_min_ha`,
+  `fishpond_area_min_ha`, `volume_min_m3`, `volume_max_m3`, `area_max_m2`, `retaining_wall_height_max_m`,
+  `billboard_area_more_than_m2`, `panel_area_more_than_m2`, `width_min_m`, `count_per_year_min`, `count_copies`,
+  `experience_min_years_alt`, `age_max_months`, `damage_percent_more_than`, `built_after_date`, `built_before_date`,
+  `tape_width_cm`, `letter_height_cm`, `in_force_day_after_publication`.
+- Validity: neither base issue gives a day (11/14's masthead prints 'septembra 2014.', the file of 10/14 has no
+  masthead); both laws enter into force on the eighth day after publication (spatial planning law čl. 120, construction
+  law čl. 84), and deadlines counted from it carry `deadline_from` "entry into force of the law (the eighth day after its
+  publication in Službene novine SBK 11/14)" (or "… 10/14"). The amending laws 1/25 were published on 6. 1. 2025 and
+  entered into force on 14. 1. 2025; the provisions they wrote carry "as inserted by 1/25 (in force 14. 1. 2025)", "as
+  amended by …" or "as replaced by …". The replaced čl. 116 of the spatial planning law speaks of the entry into force
+  of 'ovog Zakona', which may mean 1/25 or 11/14; the norm says so.
+- Read in MH-199 and kept as printed (the norm states the evident sense and says the doubt):
+  - spatial planning law: čl. 26 st. (2) cites čl. 22 for the adoption procedure of čl. 23; čl. 27 st. (1) cites
+    'alinejama 5. i 6. tačke a) člana 16.' for the sub-items 5) and 6); čl. 53 and čl. 56 st. (1) cite čl. 48 (protective
+    zones) for 'zaštićena područja'; čl. 65 st. (3) 'stava (1) člana 64. ovoga člana'; čl. 76 st. (3) 'Urbanistička
+    saglasnost iz stava (1)', where st. (1) defines the temporary building; čl. 80 st. (1) sends the request to the
+    Ministry 'i' the municipal service; čl. 92 st. (2) gives the municipal service the programme that čl. 89 st. (2)
+    gives the municipal council; čl. 104 st. (1) 'stava (1) člana 100.' (čl. 100 has one paragraph); čl. 106 st. (4)
+    an 'ovjereni izvještaj' that st. (1) and (3) do not name; čl. 109 st. (2) 'prijestup' and 'kaznit će i'; slips
+    'uređenjima' (čl. 5), 'obilježjja' (čl. 19 st. (4)), 'pet godine' (čl. 99 st. (3)), 'o dana prijema' (čl. 103
+    st. (4)), '110 KV' (čl. 59 tač. b));
+  - construction law: čl. 2 st. (20) tač. a), čl. 54 st. (4), čl. 68 st. (1) tač. e) and čl. 79 st. (1) tač. d) cite
+    'poglavlje II' for the technical properties (POGLAVLJE I), čl. 79 st. (1) tač. e) 'poglavlje III' for building
+    products (POGLAVLJE II), čl. 80 st. (1) tač. a) 'poglavljem 1. dijela poglavlja I.'; čl. 24 st. (8) 'Mišljenje iz
+    stava (1)' for the opinion of st. (7); čl. 31 st. (1) tač. m) excludes the works of čl. 2 st. (13)–(17), which define
+    other terms; čl. 39 st. (2) 'Izuzetno od … stava (2) člana 30.'; čl. 53 'građevine iz stava (2) člana 35.' (a list of
+    attachments); čl. 54 st. (5) (st. (4) before 1/25) 'iz stava (2)', not updated by 1/25's renumbering; čl. 67 st. (3)
+    cites čl. 58 for the trial operation of čl. 56; čl. 68 st. (1) tač. d) 'stava (1) člana 66.' (one paragraph); čl. 71
+    st. (7) 'člana 64. do člana 80.'; čl. 72 st. (3) 'iz stava (2)'; čl. 74 st. (1) tač. m) cites čl. 54 st. (2); čl.
+    76 st. (1) tač. c), d) cite čl. 20 st. (3), tač. e) čl. 21 st. (6) tač. b), tač. l) the point f) of čl. 21 st. (6),
+    which lists a) to e) (lint entry LINT-00115); čl. 45 st. (2) permits connecting unpermitted buildings to the
+    networks (a negation may have been meant); čl. 63 st. (5) 'Odredba o uklanjanju građevine i stava (1)'; čl. 73
+    st. (1) prints its third item '(c)' (no unit; its norm is on the paragraph); čl. 78 st. (1) tač. e) prints the cited
+    provision blank, '(član __stav __ ovoga zakona)'; čl. 79 st. (3) prints the labels 'c.)' and 'n )'; slips
+    'projektili' (čl. 19 st. (5)), 'a staklenik' (čl. 31 st. (1) tač. f)), 'urbanistička saglasnost s ili' (čl. 35
+    st. (2) tač. a)), 'sruke' (čl. 52 st. (6)), 'maja1974' (čl. 59 st. (4)), 'Zakona prostornom uređenju' (čl. 65
+    st. (6)), 'Zakon o građenu' (čl. 83).
