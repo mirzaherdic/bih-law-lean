@@ -408,6 +408,11 @@ Acts: `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-
   'sukladno točki 13. ove Uredbe' (the Uredba has no points; point 13 of the Naputak is the base, 14 the payment; the linter counts it
   unresolved, 'Uredbe' not being the act's own kind); point 9 cites 'članku 30. stavak 4.' without an act. The Naputak was issued under
   the Uredba and no act ending it was found; whether it ended with the Uredba (six months after 34/11) is not settled here.
+- MH-711 searched the leads and the whole Naputak against the Uredba (`documentation/screening/mh-711.json`): BIH-0631 (point 40's second
+  sentence and point 47, `competence`: an instruction under čl. 46 st. 5 adding payers to čl. 48 st. 1), BIH-0632 (point 22, a year from the decision,
+  against čl. 38 st. 6 'prije započinjanja radova'), BIH-0633 (point 14 st. 2, the felling municipalities' key, against čl. 47 st. 1 tač. c). Point 47
+  against point 42 is the special rule (schedule `fbih-naputak-sume-47`). Points 9 and 15's references stay mechanical; point 37's 'godinu zakupa'
+  (easements) is read as the contract year.
 
 ## Veterinary charge rulebooks (MH-707)
 

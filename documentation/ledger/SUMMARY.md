@@ -12,15 +12,15 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 106 | 65 | 0 | 0 | 0 | 99 | 202 |
-| finite_case | 4 | 28 | 144 | 112 | 0 | 0 | 10 | 3 | 288 |
-| threshold_grid | 4 | 28 | 163 | 80 | 2 | 7 | 16 | 1 | 275 |
-| dead_rule | 5 | 28 | 15 | 224 | 0 | 0 | 0 | 29 | 272 |
-| impossible_duty | 5 | 28 | 15 | 226 | 0 | 0 | 0 | 27 | 274 |
-| definition_defect | 3 | 0 | 37 | 1 | 0 | 0 | 1 | 259 | 41 |
-| gap | 5 | 28 | 13 | 229 | 0 | 0 | 0 | 26 | 275 |
-| temporal_scope | 4 | 28 | 13 | 239 | 0 | 0 | 0 | 17 | 284 |
-| joint_compliance | 4 | 28 | 158 | 86 | 0 | 6 | 19 | 0 | 276 |
+| semantic | 3 | 28 | 105 | 66 | 0 | 0 | 0 | 99 | 202 |
+| finite_case | 4 | 28 | 143 | 112 | 0 | 0 | 11 | 3 | 287 |
+| threshold_grid | 4 | 28 | 162 | 80 | 2 | 8 | 16 | 1 | 274 |
+| dead_rule | 5 | 28 | 14 | 225 | 0 | 0 | 0 | 29 | 272 |
+| impossible_duty | 5 | 28 | 14 | 227 | 0 | 0 | 0 | 27 | 274 |
+| definition_defect | 3 | 0 | 36 | 2 | 0 | 0 | 1 | 259 | 41 |
+| gap | 5 | 28 | 12 | 230 | 0 | 0 | 0 | 26 | 275 |
+| temporal_scope | 4 | 28 | 12 | 240 | 0 | 0 | 0 | 17 | 284 |
+| joint_compliance | 4 | 28 | 157 | 87 | 0 | 6 | 19 | 0 | 276 |
 | amendment_regression | 2 | 0 | 46 | 0 | 0 | 103 | 124 | 26 | 48 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | health | 17 | 8 | 78 | 149 | 0 | 14 | 42 | 92 | 252 |
 | internal-affairs | 0 | 0 | 0 | 21 | 2 | 5 | 7 | 15 | 21 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 68 | 98 | 0 | 11 | 23 | 66 | 200 |
+| other | 10 | 24 | 59 | 105 | 0 | 12 | 24 | 66 | 198 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
@@ -52,7 +52,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-tuzlanski | 0 | 0 | 70 | 0 | 0 | 0 | 0 | 0 | 70 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| fbih | 18 | 96 | 105 | 288 | 0 | 27 | 34 | 112 | 507 |
+| fbih | 18 | 96 | 96 | 295 | 0 | 28 | 35 | 112 | 505 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
 
@@ -109,6 +109,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/odluka-o-izracunavanju-kapitala-banke` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/odluka-o-sistemu-internog-upravljanja-u-banci` | pending | partial | partial | partial | partial | searched | partial | partial | pending | searched |
@@ -139,7 +140,7 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | partial | pending | pending | pending | pending | pending | partial | partial | partial | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | partial | pending | pending | pending | pending | pending | partial | partial | partial | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
-| `fbih/uredba-o-sumama` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `fbih/uredba-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/ustav-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-agenciji-za-bankarstvo-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `fbih/zakon-o-bankama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -373,5 +374,6 @@ Acts: 301 (273 with extracted norms). Techniques: 10. Pairs: 3010.
 - `documentation/screening/mh-707.json (MH-707)`
 - `documentation/screening/mh-709.json (MH-709)`
 - `documentation/screening/mh-710.json (MH-710)`
+- `documentation/screening/mh-711.json (MH-711)`
 
-Findings named by `searched` entries (new or related): 257.
+Findings named by `searched` entries (new or related): 260.

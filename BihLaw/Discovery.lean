@@ -3,6 +3,7 @@ import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
 import BihLaw.Discovery.FbihIgreOdobrenje
+import BihLaw.Discovery.FbihNaputakSume47
 import BihLaw.Discovery.FbihPbu145
 import BihLaw.Discovery.FbihPripadnostDobit
 import BihLaw.Discovery.FbihPripadnostNaknade

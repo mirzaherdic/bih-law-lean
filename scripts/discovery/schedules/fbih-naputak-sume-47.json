@@ -1,0 +1,82 @@
+{
+  "act_dir": "fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma",
+  "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 44/10",
+  "version": "44/10 as published (the Ministry's retyped copy; no amendments)",
+  "id": "fbih-naputak-sume-47",
+  "module": "FbihNaputakSume47",
+  "title": "FBiH Naputak 44/10 points 42 and 47: the payment period of the charge for the generally beneficial functions of forests, by whether the payer is a resident natural person carrying on an independent activity as main occupation",
+  "situation": {
+    "name": "Payer",
+    "doc": "A payer of the charge for the generally beneficial functions of forests (chapter III, section H; point 40), by one yes/no fact: whether it is a natural person resident in the Federation who carries on an independent economic, professional or other activity as main occupation (point 47)."
+  },
+  "features": [
+    {
+      "field": "fizickaOsnovno",
+      "kind": "bool",
+      "name": "the payer is a natural person resident in the Federation carrying on an independent activity as main occupation (point 47)",
+      "evidence": {
+        "article": "čl. 47",
+        "quote": "Fizička osoba - rezident Federacije koja samostalno obavlja gospodarsku, profesionalnu ili drugu djelatnost kao osnovno zanimanje"
+      }
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "PaymentPeriod",
+    "doc": "the period for which the charge is paid during the year (the annual settlement aside)",
+    "values": [
+      {
+        "ctor": "tromjesecno",
+        "label": "tromjesečno"
+      },
+      {
+        "ctor": "mjesecno",
+        "label": "za protekli mjesec"
+      }
+    ]
+  },
+  "no_domain_why": "point 42 gives every payer of section H a payment period, so every assignment has an outcome and a gap search would find none",
+  "rules": [
+    {
+      "cite": "čl. 42",
+      "norm": "fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma#cl-42",
+      "given": [],
+      "when": [],
+      "out": "tromjesecno",
+      "evidence": "Rok za plaćanje naknade je tromjesečno odnosno u roku od 30 dana za proteklo tromjesečje (kvartal)"
+    },
+    {
+      "cite": "čl. 47",
+      "norm": "fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma#cl-47",
+      "given": [
+        [
+          "fizickaOsnovno",
+          true,
+          "Fizička osoba - rezident Federacije koja samostalno obavlja gospodarsku, profesionalnu ili drugu djelatnost kao osnovno zanimanje"
+        ]
+      ],
+      "when": [],
+      "out": "mjesecno",
+      "evidence": "Fizička osoba - rezident Federacije koja samostalno obavlja gospodarsku, profesionalnu ili drugu djelatnost kao osnovno zanimanje obračunava i uplaćuje naknadu iz poglavlja III., odjeljak H, najkasnije do desetog u mjesecu za protekli mjesec."
+    }
+  ],
+  "readings": [
+    "One payment has one period: a quarterly and a monthly period for the same payer clash (Outcomes.exact); paying monthly is not read as also paying quarterly, since each point sets the deadline of the payment for its period.",
+    "Point 42 (section H) speaks of every payer of the charge; point 47 (chapter IV) names the natural persons of point 40's second sentence that carry on the activity as main occupation, and is read as the special rule for them (it adds a condition to point 42's case and states another period).",
+    "The annual settlement of point 42 ('po završnom godišnjem računovodstvenom izvješću') is left out of the outcome: point 47 does not speak of it."
+  ],
+  "outside": [
+    {
+      "article": "čl. 40",
+      "quote": "Ovu naknadu plaćaju i sve osobe koje obavljaju samostalnu gospodarsku, profesionalnu i drugu djelatnost.",
+      "status": "unsupported",
+      "why": "who pays the charge at all, not its period; compared with the Uredba's čl. 48 st. 1 by reading (another act: a schedule is one act)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
