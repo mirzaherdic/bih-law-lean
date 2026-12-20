@@ -241,6 +241,113 @@
       "known": []
     },
     {
+      "id": "bpk-zpug-123",
+      "title": "BPK Zakon o prostornom uređenju i građenju čl. 109 st. 1 tač. b and čl. 123 st. 1: whether a montage object needs a building permit, by whether it is temporary, whether its area is up to 12 m2, and the days it is to be used from its placing",
+      "module": "BihLaw.Discovery.BpkZpug123",
+      "rules": 2,
+      "features": [
+        {
+          "field": "privremeni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 123 st. 1"
+        },
+        {
+          "field": "do12",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 109 st. 1 tač. b"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 123 st. 1",
+          "status": "unsupported",
+          "why": "buildings for fairs and public events are another subject than montage objects (not in the situation type); read by hand against čl. 109 st. 5 tač. e (up to 90 days, no permit), see the MH-191 leads file"
+        },
+        {
+          "article": "čl. 108 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to have a building permit, with čl. 109 as its express exception ('osim u slučajevima iz člana 109. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 123, so it is not a value of this schedule"
+        },
+        {
+          "article": "čl. 109 st. 5 tač. j",
+          "status": "unsupported",
+          "why": "advertising panels are not montage objects; čl. 123 st. 3 leaves the approval of 'postavljanje reklamnih panoa' to the local self-government units' decisions"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 109 st. 1 tač. b",
+                "čl. 123 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "privremeni": true,
+                  "do12": true
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "privremeni": false,
+                  "do12": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "privremeni": true,
+                  "do12": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0750",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zup-34",
       "title": "BPK Zakon o unutrašnjim poslovima čl. 34 st. 3–4: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
       "module": "BihLaw.Discovery.BpkZup34",

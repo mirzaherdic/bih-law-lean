@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-191 · BPK Goražde spatial planning candidate search: 6 candidates (BIH-0750 to BIH-0755), schedule bpk-zpug-123 (kiosk, BIH-0750), record mh-191, leads mh-191-bpk-spatial-planning; certify batches MH-771, MH-772
 - 2026-12-20 · MH-190 · Ingested the BPK Goražde Zakon o prostornom uređenju i građenju (official consolidated text 7/13 with 16/13, 6/15, 7/17, 8/22, 11/24 and 7/26 applied: 198 articles, 12 edits; recipe scripts/corpus/bpk_spatial.py) and extracted 1 270 norms, every paragraph and item linked (23 covered records); linter: no new entry; the FBiH Constitutional Court judgment U-55/23 (1/25) on čl. 149 and 151 changes no text
 - 2026-12-20 · MH-189 · Bosansko-podrinjski kanton Goražde internal affairs candidate search (ZUP 6/15, ZPS 13/19 … 11/21): 8 candidates BIH-0742–0749 (7 conflicts, counterparts of the USK/Posavski/Tuzlanski/ZDK findings and of certified BIH-0390 on the last census, and 1 gap: ZPS čl. 119 st. 1 tač. hh without points after 11/21 relettered the breaches); schedules bpk-zps-112 (overlaps at 5–20 years) and bpk-zup-34 (none); record mh-189; certify batches MH-769, MH-770
 - 2026-12-20 · MH-188 · Ingested the Bosansko-podrinjski kanton Goražde internal affairs laws (Zakon o unutrašnjim poslovima 6/15; Zakon o policijskim službenicima 13/19 with the correction 7/20 and the Cyrillic amending law 11/21 applied, 85 edits) with scripts/corpus/bpk_internal_affairs.py; 1313 norms (413 + 900), every paragraph and item linked; 3 lint entries
