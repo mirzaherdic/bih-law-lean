@@ -1,0 +1,169 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+  "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+  "version": "the corpus text of 4/10 with the ten amending laws to 14/18 applied (čl. 32 st. 3 as renamed by 11/18 čl. 1: 'директора Управе полиције' for 'policijskog komesara')",
+  "id": "tk-zup-32",
+  "module": "TkZup32",
+  "title": "Tuzlanski kanton Zakon o unutarnjim poslovima čl. 32 st. 2–3: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the director of the Police Administration",
+  "situation": {
+    "name": "BoardDecision",
+    "doc": "One decision put to the vote of the Independent Board of Tuzlanski kanton (seven members, čl. 24 st. 1), with the number of members who voted for it and whether it is the decision on the selection, the proposal for dismissal or the annual evaluation of the director of the Police Administration."
+  },
+  "measures": [
+    {
+      "field": "votes",
+      "name": "broj članova koji su glasali za odluku",
+      "unit": "član",
+      "evidence": {
+        "article": "čl. 32 st. 2",
+        "quote": "ako je za njih glasalo najmanje četiri člana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "director",
+      "kind": "bool",
+      "name": "the decision is on the selection, the proposal for dismissal or the annual evaluation of the director of the Police Administration (čl. 32 st. 3)",
+      "evidence": {
+        "article": "čl. 32 st. 3",
+        "quote": "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Adoption",
+    "doc": "whether the decision is adopted",
+    "values": [
+      {
+        "ctor": "donesena",
+        "label": "donesena",
+        "spellings": [
+          "donesena",
+          "donesene"
+        ]
+      },
+      {
+        "ctor": "nijeDonesena",
+        "label": "nije donesena"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the Independent Board put to the vote: st. 2 speaks of the Board's decisions in general ('Odluke Nezavisnog odbora'), st. 3 of three kinds of them",
+    "evidence": {
+      "article": "čl. 32 st. 2",
+      "quote": "Odluke Nezavisnog odbora su donesene, ako je za njih glasalo najmanje četiri člana."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 32 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona#cl-32-2",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "votes",
+          4
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Odluke Nezavisnog odbora su donesene, ako je za njih glasalo najmanje četiri člana.",
+      "unless": [
+        {
+          "field": "director",
+          "is": true,
+          "cite": "čl. 32 st. 3",
+          "words": "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada",
+          "reading": "st. 3 names three kinds of the Board's decisions and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 2 governs the other decisions only"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 32 st. 2 (a contrario)",
+      "norm": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona#cl-32-2",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "votes",
+          4
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Odluke Nezavisnog odbora su donesene, ako je za njih glasalo najmanje četiri člana.",
+      "contrario": {
+        "of": "donesena",
+        "words": "ako je za njih glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision for which fewer than four members voted is not adopted"
+      }
+    },
+    {
+      "cite": "čl. 32 st. 3",
+      "norm": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona#cl-32-3",
+      "given": [
+        [
+          "director",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "votes",
+          5
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada директора Управе полиције je donesena, ako je za nju glasalo najmanje pet članova."
+    },
+    {
+      "cite": "čl. 32 st. 3 (a contrario)",
+      "norm": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona#cl-32-3",
+      "given": [
+        [
+          "director",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "votes",
+          5
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni i godišnjoj ocjeni rada директора Управе полиције je donesena, ako je za nju glasalo najmanje pet članova.",
+      "contrario": {
+        "of": "donesena",
+        "words": "ako je za nju glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision on the director for which fewer than five members voted is not adopted"
+      }
+    }
+  ],
+  "readings": [
+    "The measure is the number of members who voted for the decision ('glasalo najmanje četiri člana', 'najmanje pet članova'), a whole count; 'najmanje' is at least (ge). The Board has seven members (čl. 24 st. 1); counts above seven do not occur, and the grid's answers hold for every count.",
+    "Both paragraphs are read as stating the condition of adoption (a contrario rules): below the majority the decision is not adopted. Two different outcomes clash (Outcomes.exact).",
+    "St. 3 is read as an exception to st. 2 for the three kinds of decision it names (the unless of the st. 2 rule); the noexc variant drops that reading."
+  ],
+  "outside": [
+    {
+      "article": "čl. 32 st. 1",
+      "quote": "Nezavisni odbor ima kvorum, ukoliko sjednici Nezavisnog odbora prisustvuje najmanje pet članova.",
+      "status": "unsupported",
+      "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; it was read: a session with a quorum of five can reach both majorities"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

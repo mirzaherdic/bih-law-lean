@@ -940,7 +940,10 @@ def check_contrario(rule: dict, outcome: dict, label: str) -> list[str]:
     problems = []
     if c.get("of") not in labels or c.get("of") == rule.get("out") or rule.get("out") not in labels:
         problems.append(f"{label}: a contrario needs 'of', the value the words state, and the other value as out")
-    elif labels[c["of"]] not in rule["evidence"]:
+    # MH-171: the value the words state may be printed in one of its `spellings` ('su donesene' / 'je donesena')
+    elif not any(re.search(re.escape(w) + r"(?![A-Za-z])", rule["evidence"])
+                 for w in [labels[c["of"]]] + next((v.get("spellings", []) for v in outcome["values"]
+                                                    if v["ctor"] == c["of"]), [])):
         problems.append(f"{label}: outcome label '{labels[c['of']]}' of the value read a contrario is not in the quote")
     if not c.get("words") or norm_ws(c["words"]) not in norm_ws(rule["evidence"]):
         problems.append(f"{label}: the words that allow the a contrario reading are not in the quote")

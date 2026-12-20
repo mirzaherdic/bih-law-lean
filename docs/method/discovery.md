@@ -61,7 +61,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   rulebook prints 'a) Klasu I;' and its case on the line below); a `given` literal whose fourth element is `"lead-in"` quotes
   the words of the list's lead-in ('Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju
   se u:'), which apply to every item, and an item's outcome label may stand in that lead-in too; an outcome value the act
-  prints in several ways lists them in `spellings`, each matched as a whole word ('Klasu I' is not found in 'Klasu IIa');
+  prints in several ways lists them in `spellings`, each matched as a whole word ('Klasu I' is not found in 'Klasu IIa'), also the value an a contrario rule names ('su donesene' / 'je donesena', MH-171);
   'st. N' of an article whose paragraphs carry no numbers is its N-th paragraph, as `norms.jsonl` counts them. A list numbered
   '1)', '2)', … with no lettered item has its lead-in before the first numbered item ('Porez na dohodak ne plaća se na:', MH-683). An express
   priority rule that orders outcomes, not conditions (the medical devices rulebook čl. 8 st. 7: the strictest rule, the
