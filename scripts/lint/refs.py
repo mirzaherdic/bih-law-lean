@@ -393,8 +393,11 @@ class Parser:
                 anchor = "other"
             elif re.search(r"\(\s*$", lat[max(0, start - 3):start]) and re.match(r"\.?\s*\)", lat[i:]):
                 # "(član 49. stav 2.)": a parenthesis holding nothing but the chain, as penal provisions cite the
-                # article a fine is for. No act is named, so it is read as this act; reported as probable.
-                anchor = "paren"
+                # article a fine is for. No act is named, so it is read as this act; reported as probable. A law named
+                # right after the parenthesis is the chain's act ("(članak 40. stavak (5)); Zakona o policijskim
+                # službenicima Tuzlanskog kantona (… broj: 6/06), a brisano …", TK 7/22 čl. 141, MH-170): not this act.
+                after = re.match(r"\.?\s*\)\s*[;,]?\s*", lat[i:])
+                anchor = "other" if re.match(r"zakon\w*\s+o\b", lat[i + after.end():], re.I) else "paren"
             out.append(Chain(start, end, [x for x in subs if x], anchor, ambiguous))
             pos = max(i, m.end())
         return out

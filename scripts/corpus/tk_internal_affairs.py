@@ -98,6 +98,7 @@ ACTS = {
         "reshape": [
             ("join", "čl. 111", "Zakona o mirovinskom i invalidskom osiguranju"),   # 'u članku 2.' / 'Zakona o …'
             ("para", "čl. 141", "(2));"),   # '(članak 62. stavak' / '(2));', read as a paragraph
+            ("rows", "čl. 81", 1, ["3. da policijski službenik ima preporuku"]),   # item 3, read into item 2's line
             # the tables, header and one row per line, cells joined by spaces as the text layer gives them
             ("rows", "čl. 107", 2, ["od 6 mjeseci do 3 godine", "od 3 do 5 godina",
                                     "od 5 do 7 godina", "od 7 do 10 godina", "od 10 do 12 godina", "od 12 do 15 godina",

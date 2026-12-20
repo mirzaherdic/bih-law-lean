@@ -120,6 +120,11 @@ class ParserTest(unittest.TestCase):
     def test_parenthesis_in_penal_provision(self):
         self.assertEqual(parse("ne izda rješenje (član 210. stav 1.);")[0][:2], ("paren", [{"art": ["210"], "par": ["1"]}]))
 
+    def test_parenthesis_followed_by_a_law_is_that_law(self):
+        # TK Zakon o policijskim službenicima 7/22 čl. 141 (MH-170): the article of the earlier law 6/06
+        self.assertEqual(parse("- pregledu (članak 40. stavak (5)); Zakona o policijskim službenicima (broj: 6/06)")[0][0],
+                         "other")
+
     def test_list_item_after_reference_is_not_a_number(self):
         self.assertEqual(parse("(član 74. stav 3.),\n51. uskrati radniku")[0][1], [{"art": ["74"], "par": ["3"]}])
 
