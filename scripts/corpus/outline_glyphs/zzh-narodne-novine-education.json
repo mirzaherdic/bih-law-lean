@@ -1,9 +1,16 @@
 {
+"file": "Narodne novine Županije Zapadnohercegovačke 20/17 (pages 726–746 and 746–767: the Zakon o odgoju i obrazovanju u osnovnoj školi and u srednjoj školi) and 10/09 (pages 906–931: the Zakon o visokom obrazovanju), as the Ministry of Education posts them (mozkszzh.gov.ba; files named in scripts/corpus/zzh_education.py FILES)",
+"files": [
+"nn-zzh-20-2017-osnovna-skola.pdf",
+"nn-zzh-20-2017-srednja-skola.pdf",
+"nn-zzh-10-2009-visoko-obrazovanje.pdf"
+],
 "sha256": [
 "6bcad0f5635de5224f09ff214e86e60f3ac444fb367b754e806be0289ac4d1fe",
 "8d95f82736e3095b4301defcbb0c2090507854f657ce7da9489f97cdffd1b434",
 "2ebea7daf55e62c30fb20abe28e51dbe6d2bde95c5f4c0a31d1057e7bddb2640"
 ],
+"made": "MH-211, 2026-12-20: 'Microsoft: Print To PDF' copies of scanned gazette pages traced to filled paths, with no text layer and no font; the trace repeats each glyph as one fixed path, so every letter, digit and punctuation mark is an outline. The shapes of the primary school law's file (outline_text.py --clusters, 234 shapes; sheet_id is the shape's id in that list, count its fills there) were labelled from drawings (--sheet); the few shapes the other two files add (italic letters of 'honoris causa' and 'Zakona', the bold heading '(Stupanje na snagu)' of 10/09, '«' and '»', 'fl', 'Ć', bold 'F', 'O', 'Ž', 'L', the title 'ZAKON' and the item numbers) were labelled from crops of the lines that hold them (no sheet_id). All characters keep the table's case (fixed_case); bold shapes carry \"bold\" (titles are told by it); shapes whose 180° turn has the same key carry \"start\": '(' and ')' (also bold and italic), '„' and '“', '«' and '»', the bold '6' and '9', told apart by where the path starts in its box (checked on the contexts: '(' before a word, ')' after one). Shapes left out lie only in the running header and masthead, or in other acts of the issues.",
 "glyphs": [
 {
 "key": "mccccccclcccclccccccccclccccclccchmlcccccch|5|6",

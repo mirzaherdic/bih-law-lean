@@ -330,9 +330,9 @@ NOTES = {
     "zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli": [
         "Printed as published: čl. 4 prints its item 'd) d) djelatnosti odgoja i obrazovanja u srednjoj školi …'; čl. 90 "
         "numbers its paragraphs (1), (2), (2); čl. 51 numbered its paragraphs (1), (2), (3), (2), (3) until 11/24 čl. 9 "
-        "renumbered them (1) to (5). The line-end hyphen in čl. 83 'pedagoško-' / 'psihološko-didaktičko-metodičko' is "
-        "kept (the primary school law prints the word 'pedagoškopsihološko-…' once inside a line, and the secondary law "
-        "'pedagoško-psihološko-…' nowhere inside a line; the issue divides no other word at a line end).",
+        "renumbered them (1) to (5). The line-end hyphen in čl. 84 'pedagoško-' / 'psihološko-didaktičko-metodičko' is "
+        "kept: both laws print 'pedagoško-psihološko-…' inside a line several times, the primary school law once "
+        "'pedagoškopsihološko-…' (čl. 75), and the issue divides no other word at a line end.",
         "11/24 čl. 1 replaces 'nastavni plan i program' by 'nastavni plan i kurikul' and 'Pedagoški standardi i "
         "normativi' by 'Županijskim pedagoški standardom srednjoškolskog sustava odgoja i obrazovanja' throughout the "
         "text 'u odgovarajućim padežima': each case form is an edit of its own (the instrumental as the amending act "
