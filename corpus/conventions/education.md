@@ -194,6 +194,32 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   inserted carry a condition "as amended by 5/25" / "as replaced by 5/25" / "inserted by 12/26" (entry into force: 5/25
   on 2025-04-15, 12/26 on 2026-06-06, 19/26 on 2026-09-12); paragraphs only renumbered carry none. Penal provisions
   follow MH-119; a transitional provision carries its period as a condition.
+- Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Zakon o osnovnom odgoju i obrazovanju 5/16
+  with 9/20, 8/23 and 6/25, Zakon o srednjem obrazovanju i odgoju 10/11 with 5/16, 9/20, 4/24 and 6/25, and Zakon o
+  visokom obrazovanju 3/26; the Serbian edition, in Cyrillic, ijekavian, the articles 6/25 adds (čl. 26a, 41a) in
+  Croatian and Latin script) follow the Tuzlanski kanton forms (MH-166) and the MH-148 and MH-175 addressees, with the
+  canton's bodies named in English and, in parentheses, in Latin letters: `ministry (Ministarstvo za obrazovanje, mlade,
+  nauku, kulturu i sport BPK)` (the acts' 'Министарство'), `minister`, `government (Vlada Kantona)`, `Assembly (Skupština
+  Kantona)`, `canton (Kanton; its budget)`, `pedagogical institute (Pedagoški zavod)`, `educational inspector`; school
+  organs and staff as in MH-175 (`school (director; direktor)`, `school (assistant director; pomoćnik direktora)`, `school
+  (school board; školski odbor)`, `school (temporary school board; privremeni školski odbor)`, `school (teachers' council;
+  nastavničko vijeće)`, `school (subject-teachers' group; stručni aktiv)`, `teacher (nastavnik)`, `professional associate
+  (stručni saradnik)`, `associate (saradnik)`, `trainee teacher (pripravnik)`, `volunteer (volonter)`, `mentor`, `school
+  employee (zaposlenik / radnik škole)`), `business entity (poslovni subjekt)` for practical training (secondary law čl. 66
+  as 4/24 replaced it), and in higher education the MH-148/MH-175 forms with `registrar commission (komisija matičara)`,
+  `expert commission (ekspertska komisija)`, `accreditation agency (Agencija; HEA)`. `quote` is copied by script from
+  `articles.jsonl` in its script. Lists lettered in Cyrillic (the primary and higher education laws and the amending laws
+  in the Latin order а) б) ц) д) …, the secondary law 10/11 mostly in the Cyrillic order а) б) в) г) …, the higher education
+  law's definitions going on аа) … нн)) have no `tač.` form: each item is a further norm on the paragraph, the item named at
+  the start of `action` ('(item б) …'), its quote copied from the item; the secondary law's penal lists numbered '1)' are
+  cited `tač. N` (čl. 171, 172). Paragraphs are cited as printed, also where the Serbian edition misprints a number (primary
+  law čl. 11, whose '(4) … до-' / '(5) маће …' splits one sentence, and čl. 105, whose first paragraph is '(5)', cited `čl. 105
+  st. 5`); a paragraph no `st.` reaches is cited on the article ('(12 )' in secondary law čl. 6; the second '(5)' of čl. 145),
+  with a condition naming it. Provisions an amending law wrote, changed or inserted carry 'as replaced by' / 'as amended by'
+  / 'inserted by' with its gazette number and day of entry into force (5/16: 2016-05-06; 9/20: 2020-08-01; 8/23:
+  2023-07-08, applied from 2023/24; 4/24: 2024-05-08; 6/25: 2025-06-12, applied from 2025/2026); items only relabelled carry
+  none. The secondary law's čl. 70–75 (division VIII, deleted by 5/16 without renumbering) have no norms (`repealed`).
+  Leads noticed while reading: `documentation/leads/mh-184-bpk-education.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script

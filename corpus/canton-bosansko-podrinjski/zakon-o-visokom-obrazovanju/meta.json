@@ -1,0 +1,29 @@
+{
+  "title": "Закон о високом образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+  "source_urls": [
+    "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf"
+  ],
+  "fetched_at": "2026-12-20T15:20:32Z",
+  "consolidated": false,
+  "articles": 161,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in 3/26 (Година XXIX– Брoj 3, 19. фебруар/вељача 2026.), item 167; no amending act was found (see the amendment check).",
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue, 2005–2026). The cantonal Ministry for Education, Youth, Science, Culture and Sport (mo.bpkg.gov.ba, 'Zakoni i propisi') posts Word-made copies in Latin (the secondary law 10/11 'Osnovni tekst', the primary law 5/16, a draft of 4/24), not gazette pages; they were not used.",
+    "Language and script: the gazette prints each act in one or more of the canton's official languages, marked in its table of contents ('(српски језик)', '(босански језик)'). The Serbian edition, in Cyrillic, is read: it is the only edition of 10/11, 9/20, 8/23, 4/24 and 3/26, and 5/16 prints it first. 6/25 prints its laws in Croatian only, in Latin: the articles it adds keep its words. Article ids are Latin ('Члан 26а.' is čl. 26a); list items keep their printed letters.",
+    "The law repeals the earlier Zakon o visokom obrazovanju ('2/10, 12/14 и 10/17', čl. 159 st. (1)); it enters into force on the eighth day after its publication (čl. 161).",
+    "Kept as printed: čl. 2 runs its definitions а)–з) and then аа)–нн) (the doubled labels follow the item before on the same line in the text layer and are put on lines of their own); 'IV ПОГЛАВЉЕ III' as the division title over čl. 35–39; misprints such as 'комиција' (čl. 2 фф)), 'недостаке' (čl. 22), 'драгим' (čl. 51, 72), 'секретер' (čl. 58), 'намање' (čl. 81), 'рецензет' (čl. 95); hyphens printed inside a line ('иденти-фиковане', 'предложе-их', 'еме-ритусу', 'успо-- стављању'); čl. 107 st. (8) 'ставка (6) овог чланка' in Croatian forms.",
+    "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers and the masthead dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list labels (72 letters in the issue; bpk_education.look_alikes).",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (75). Words the gazette breaks at a line end without a hyphen, or whose letters the text layer spaces apart, read as one word: 'ЕЦ ТС', 'сту дената', 'ди ректора', 'нас тавне', 'утврђе ним', 'из међу'.",
+    "Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it joins the two words of a compound (7: Босанско-подрињског, научно-истраживачки, научно-наставна, научно-наставно, научно-наставног, умјетничко-наставна, умјетничко-наставне) and dropped where it divides a word (1858).",
+    "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: none; 3/26 is the new law (it repeals 2/10, 12/14 and 10/17, the earlier law and its two amending laws, also found in the issues), and the bylaws of 2026 cite it as '3/26' (12/26). Not checked: issues after 15/26."
+  ],
+  "published": {
+    "issue": "3/26",
+    "date": "2026-02-19",
+    "source": "the issue's masthead and date line ('Година XXIX– Брoj 3, 19. фебруар/вељача 2026.')"
+  }
+}

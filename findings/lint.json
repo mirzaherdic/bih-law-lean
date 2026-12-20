@@ -1703,5 +1703,50 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOProstornomUredjenjuIGradjenju.lint_00107",
   "found_in": "MH-181"
+ },
+ {
+  "id": "LINT-00108",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "article": "čl. 105",
+  "quote": "(члан 29. став 4.)",
+  "target": "čl. 29 st. 4",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "target_article": "čl. 29",
+  "target_paragraph": 4,
+  "evidence": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 29 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOOsnovnomOdgojuIObrazovanju.lint_00108",
+  "found_in": "MH-184"
+ },
+ {
+  "id": "LINT-00109",
+  "category": "ref_to_deleted",
+  "act": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "article": "čl. 171",
+  "quote": "члана 70. став 2.",
+  "target": "čl. 70",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "target_article": "čl. 70",
+  "target_paragraph": null,
+  "evidence": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju čl. 70 is printed with its heading and no text; the source's footnote on it reads 'Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише.' (repealed by 5/16 čl. 6; meta.json 'repealed', read in https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf). The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOSrednjemObrazovanjuIOdgoju.lint_00109",
+  "found_in": "MH-184"
+ },
+ {
+  "id": "LINT-00110",
+  "category": "broken_internal_ref",
+  "act": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "article": "čl. 58",
+  "quote": "ставом (5) овог члана",
+  "target": "čl. 58 st. 5",
+  "target_act": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "target_article": "čl. 58",
+  "target_paragraph": 5,
+  "evidence": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110",
+  "found_in": "MH-184"
  }
 ]
