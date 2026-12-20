@@ -1,0 +1,338 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-59",
+  "module": "FbihUplata59",
+  "title": "FBiH Pravilnik o načinu uplate tač. 5.9.3-5.9.7 and 5.9.9: the account each kind of environmental charge of tač. 5.9.1 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 5.9.1."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 5.9.1.",
+      "evidence": {
+        "article": "čl. 5.9 st. 1",
+        "quote": "5.9.1. Vrste javnih prihoda od naknada za zaštitu okoliša su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Naknada zagađivača okoliša pravnih i fizičkih lica 722551",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "1. Naknada zagađivača okoliša pravnih i fizičkih lica 722551"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Naknada za plastične kese tregerice stavljene u promet 722552",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "2. Naknada za plastične kese tregerice stavljene u promet 722552"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Naknada za posebne kategorije otpada (gume i akumulatori) 722553",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "3. Naknada za posebne kategorije otpada (gume i akumulatori) 722553"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Naknada za posebne kategorije otpada (ulja i vozila) 722554",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "4. Naknada za posebne kategorije otpada (ulja i vozila) 722554"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Naknade za okoliš koje plaćaju pravna lica pri svakoj registraciji motornih vozila 722555",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "5. Naknade za okoliš koje plaćaju pravna lica pri svakoj registraciji motornih vozila 722555"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Naknade za okoliš koje plaćaju fizička lica pri svakoj registraciji motornih vozila 722556",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "6. Naknade za okoliš koje plaćaju fizička lica pri svakoj registraciji motornih vozila 722556"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Naknada za ambalažu i ambalažni otpad, električne i elektronske proizvode 722557",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "7. Naknada za ambalažu i ambalažni otpad, električne i elektronske proizvode 722557"
+          }
+        },
+        {
+          "ctor": "r8",
+          "label": "8. Opća naknada zagađivača okoliša 722558",
+          "evidence": {
+            "article": "čl. 5.9 st. 1",
+            "quote": "8. Opća naknada zagađivača okoliša 722558"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "fond",
+        "label": "Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 5.9.1.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 5.9 st. 1",
+      "quote": "5.9.1. Vrste javnih prihoda od naknada za zaštitu okoliša su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 5.9 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-3",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. 1."
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.3. Prihodi iz tačke 5.9.1. rbr. 1. ovog pravilnika uplaćuju se u skladu sa Uredbom o vrstama naknada i kriterijima za obračun naknada za zagađivače zraka (\"Službene novine Federacije BiH\", br. 66/11 i 107/14) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za uplatu naknada zagađivača zraka."
+    },
+    {
+      "cite": "čl. 5.9 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-4",
+      "given": [
+        [
+          "kind",
+          "r2",
+          "rbr. 2."
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.4. Prihodi iz tačke 5.9.1. rbr. 2. ovog pravilnika uplaćuju se u skladu sa Uredbom o naknadama za plastične kese tregerice (\"Službene novine Federacije BiH, broj: 9/14) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za uplatu naknade za plastične kese tregerice."
+    },
+    {
+      "cite": "čl. 5.9 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-5",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "rbr. 3. i 4."
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.5. Prihodi iz tačke 5.9.1. rbr. 3. i 4. ovog pravilnika obračunavaju se i plaćaju u skladu sa Uredbom o proizvodima koji poslije upotrebe postaju kategorije otpada i kriterijima za obračun i način plaćanja naknada (\"Službene novine Federacije BiH\", broj: 59/21) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za prikupljanje naknada za posebne kategorije otpada - gume, akumulatori, ulja, maziva i vozila.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r4",
+              "rbr. 3. i 4."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.5. Prihodi iz tačke 5.9.1. rbr. 3. i 4. ovog pravilnika obračunavaju se i plaćaju u skladu sa Uredbom o proizvodima koji poslije upotrebe postaju kategorije otpada i kriterijima za obračun i način plaćanja naknada (\"Službene novine Federacije BiH\", broj: 59/21) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za prikupljanje naknada za posebne kategorije otpada - gume, akumulatori, ulja, maziva i vozila."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.9 st. 6",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-6",
+      "given": [
+        [
+          "kind",
+          "r5",
+          "rbr. 5. i 6."
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.6. Prihodi iz tačke 5.9.1. rbr. 5. i 6. ovog pravilnika, koji se plaćaju pri svakoj registraciji motornih vozila, obračunavaju se i plaćaju u skladu sa Uredbom o posebnim naknadama za okoliš (\"Službene novine Federacije BiH\", br. 14/11 i 26/11) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za uplate naknade za okoliš koja se plaća pri registraciji motornih vozila.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r6",
+              "rbr. 5. i 6."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.6. Prihodi iz tačke 5.9.1. rbr. 5. i 6. ovog pravilnika, koji se plaćaju pri svakoj registraciji motornih vozila, obračunavaju se i plaćaju u skladu sa Uredbom o posebnim naknadama za okoliš (\"Službene novine Federacije BiH\", br. 14/11 i 26/11) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za uplate naknade za okoliš koja se plaća pri registraciji motornih vozila."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.9 st. 7",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-7",
+      "given": [
+        [
+          "kind",
+          "r7",
+          "rbr. 7. i 8."
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.7. Prihodi iz tačke 5.9.1. rbr. 7. i 8. ovog pravilnika obračunavaju se i uplaćuju prema Pravilniku o upravljanju ambalažom i ambalažnim otpadom (\"Službene novine Federacije BiH\", br. 88/11, 28/13, 8/16, 54/16, 103/16, 84/17 i 85/20) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za prikupljanje naknade za upravljanje ambalažom i ambalažnim otpadom i prema Pravilniku o upravljanju otpadom od električnih i elektronskih proizvoda (\"Službene novine Federacije BiH\", broj: 87/12, 107/14, 8/16, 79/16 i 12/18) na račun Fonda za prikupljanje naknade za upravljanje otpadom od električnih i elektronskih proizvoda.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r8",
+              "rbr. 7. i 8."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.7. Prihodi iz tačke 5.9.1. rbr. 7. i 8. ovog pravilnika obračunavaju se i uplaćuju prema Pravilniku o upravljanju ambalažom i ambalažnim otpadom (\"Službene novine Federacije BiH\", br. 88/11, 28/13, 8/16, 54/16, 103/16, 84/17 i 85/20) na račun Fonda za zaštitu okoliša Federacije Bosne i Hercegovine za prikupljanje naknade za upravljanje ambalažom i ambalažnim otpadom i prema Pravilniku o upravljanju otpadom od električnih i elektronskih proizvoda (\"Službene novine Federacije BiH\", broj: 87/12, 107/14, 8/16, 79/16 i 12/18) na račun Fonda za prikupljanje naknade za upravljanje otpadom od električnih i elektronskih proizvoda."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.9 st. 9",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.9-9",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "Prihodi iz tačke 5.9.1. ovog pravilnika"
+        ]
+      ],
+      "when": [],
+      "out": "fond",
+      "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r2",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r3",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r4",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r5",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r6",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r7",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r8",
+              "Prihodi iz tačke 5.9.1. ovog pravilnika"
+            ]
+          ],
+          "when": [],
+          "evidence": "5.9.9. Prihodi iz tačke 5.9.1. ovog pravilnika uplaćuju se na sljedeće račune Fonda za zaštitu okoliša Federacije Bosne i Hercegovine"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "The destination compared is the Fund for environmental protection: each account 5.9.3-5.9.7 names is one of the Fund's accounts listed in tač. 5.9.9, so 5.9.9 and the point naming a kind agree; which of the Fund's accounts a kind goes to is read under semantic (5.9.7 sends rbr. 8, the general polluter charge, under the packaging and electrical waste rulebooks to those two accounts)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 5.9 st. 2",
+      "quote": "uplaćuju se prema sjedištu pravnog lica, odnosno adresi prebivališta fizičkog lica",
+      "status": "unsupported",
+      "why": "says by whose seat or residence a payment is made (the municipality code), not to which account; read under semantic"
+    },
+    {
+      "article": "čl. 5.9 st. 8",
+      "quote": "5.9.8. Prihodi iz tačke 5.9.1. rbr. 1. do 7. ovog pravilnika raspoređuju se srazmjerno prikupljenim prihodima svakog kantona: 30% iznosa Fondu za zaštitu okoliša Federacije Bosne i Hercegovine i 70% iznosa kantonalnim fondovima za zaštitu okoliša.",
+      "status": "unsupported",
+      "why": "a distribution rule, not a payment rule; read under semantic"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

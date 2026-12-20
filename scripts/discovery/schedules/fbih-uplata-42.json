@@ -1,0 +1,154 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-42",
+  "module": "FbihUplata42",
+  "title": "FBiH Pravilnik o načinu uplate tač. 4.2.2-4.2.4: the account each kind of court fee of tač. 4.2.1 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 4.2.1."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 4.2.1.",
+      "evidence": {
+        "article": "čl. 4.2 st. 1",
+        "quote": "4.2.1. Vrste javnih prihoda od sudskih taksi su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Federalne sudske takse za pravna lica 722211",
+          "evidence": {
+            "article": "čl. 4.2 st. 1",
+            "quote": "1. Federalne sudske takse za pravna lica 722211"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Federalne sudske takse za fizička lica 722212",
+          "evidence": {
+            "article": "čl. 4.2 st. 1",
+            "quote": "2. Federalne sudske takse za fizička lica 722212"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Kantonalne sudske takse 722221",
+          "evidence": {
+            "article": "čl. 4.2 st. 1",
+            "quote": "3. Kantonalne sudske takse 722221"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Općinske sudske takse 722231",
+          "evidence": {
+            "article": "čl. 4.2 st. 1",
+            "quote": "4. Općinske sudske takse 722231"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "računa javnih prihoda budžeta Federacije"
+      },
+      {
+        "ctor": "kant",
+        "label": "računa javnih prihoda budžeta kantona"
+      },
+      {
+        "ctor": "jls",
+        "label": "računa jedinica lokalne samouprave"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 4.2.1.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 4.2 st. 1",
+      "quote": "4.2.1. Vrste javnih prihoda od sudskih taksi su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4.2 st. 2",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4.2-2",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. 1. i 2."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "4.2.2. Prihodi iz tačke 4.2.1. rbr. 1. i 2. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije u skladu sa Zakonom o sudskim taksama u postupku pred Vrhovnim sudom Federacije BiH (\"Službene novine Federacije BiH\", broj 48/99).",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r2",
+              "rbr. 1. i 2."
+            ]
+          ],
+          "when": [],
+          "evidence": "4.2.2. Prihodi iz tačke 4.2.1. rbr. 1. i 2. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije u skladu sa Zakonom o sudskim taksama u postupku pred Vrhovnim sudom Federacije BiH (\"Službene novine Federacije BiH\", broj 48/99)."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 4.2 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4.2-3",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "rbr. 3."
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "4.2.3. Prihodi iz tačke 4.2.1.rbr. 3. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta kantona u skladu sa kantonalnim propisima kako slijedi:"
+    },
+    {
+      "cite": "čl. 4.2 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4.2-4",
+      "given": [
+        [
+          "kind",
+          "r4",
+          "rbr. 4."
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "4.2.4. Prihodi iz tačke 4.2.1.rbr. 4. ovog pravilnika uplaćuju se u korist računa jedinica lokalne samouprave u skladu sa propisima jedinica lokalne samouprave."
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "The table of cantonal acts printed after 4.2.3 names the act each canton's fee is set by; it does not change the account."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

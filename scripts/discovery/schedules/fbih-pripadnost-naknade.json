@@ -1,0 +1,163 @@
+{
+  "act_dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+  "version": "22/06 with 22/09, 35/14, 94/15 and 17/22 applied (corpus/; 43/08 not applied, meta.json notes)",
+  "measures": [],
+  "variants": [],
+  "known": [],
+  "id": "fbih-pripadnost-naknade",
+  "module": "FbihPripadnostNaknade",
+  "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. c, čl. 10 tač. c, čl. 13 st. 1 tač. b and c: which level charges and fees belong to",
+  "situation": {
+    "name": "Charge",
+    "doc": "One charge or fee ('naknade i takse') established in the Federation, with the level of government whose regulation establishes it and whether it is a charge for the use and development of land."
+  },
+  "features": [
+    {
+      "field": "nivo",
+      "kind": "enum",
+      "type": "Level",
+      "name": "level of government whose regulation establishes the revenue, or who owns the resource or property",
+      "evidence": {
+        "article": "čl. 3 st. 1",
+        "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+      },
+      "values": [
+        {
+          "ctor": "fed",
+          "label": "Federacije",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        },
+        {
+          "ctor": "kant",
+          "label": "kantona",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        },
+        {
+          "ctor": "jls",
+          "label": "jedinica lokalne samouprave",
+          "evidence": {
+            "article": "čl. 3 st. 1",
+            "quote": "raspodjeljuju se između Federacije, kantona i jedinica lokalne samouprave"
+          }
+        }
+      ]
+    },
+    {
+      "field": "zemljiste",
+      "kind": "bool",
+      "name": "a charge for the use and development of land",
+      "evidence": {
+        "article": "čl. 13 st. 1 tač. b",
+        "quote": "naknada po osnovu korištenja i uređenja zemljišta"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Owner",
+    "doc": "the level the revenue belongs to (the list's lead-in)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "Federaciji"
+      },
+      {
+        "ctor": "kant",
+        "label": "Kantonima"
+      },
+      {
+        "ctor": "jls",
+        "label": "jedinicama lokalne samouprave"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every revenue of these kinds established in the Federation (čl. 1), with one of the three levels among which čl. 3 st. 1 distributes public revenues",
+    "evidence": {
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije Bosne i Hercegovine"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4 tač. c",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "nivo",
+          "fed",
+          "u skladu sa federalnim propisima"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "c) naknade i takse u skladu sa federalnim propisima;"
+    },
+    {
+      "cite": "čl. 10 tač. c",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "nivo",
+          "kant",
+          "u skladu sa kantonalnim propisima"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "c) naknade i takse u skladu sa kantonalnim propisima;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. b",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-tb",
+      "given": [
+        [
+          "zemljiste",
+          true,
+          "naknada po osnovu korištenja i uređenja zemljišta"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "b) 100% od naknada po osnovu korištenja i uređenja zemljišta;"
+    },
+    {
+      "cite": "čl. 13 st. 1 tač. c",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-13-1-tc",
+      "given": [
+        [
+          "nivo",
+          "jls",
+          "u skladu sa propisima jedinica lokalne samouprave"
+        ]
+      ],
+      "when": [],
+      "out": "jls",
+      "evidence": "c) naknade i takse u skladu sa propisima jedinica lokalne samouprave;"
+    }
+  ],
+  "readings": [
+    "The situation type holds only charges and fees: the four rules are those of čl. 4, 10 and 13 on 'naknade i takse' and on the land charges, which čl. 13 st. 1 tač. b names as 'naknada'; each rule's words for that are in its quote.",
+    "The level is the one whose regulation the item names ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave'); čl. 13 st. 1 tač. b names none.",
+    "Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13 st. 4",
+      "quote": "Općinska vijeća donose propise kojima se utvrđuje visina naknada po osnovu korištenja i uređenja zemljišta",
+      "status": "unsupported",
+      "why": "a competence to set the amount of the land charges, not a level a revenue belongs to; it is read with every raw collision of čl. 13 st. 1 tač. b"
+    }
+  ]
+}

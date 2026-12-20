@@ -1,0 +1,388 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-61",
+  "module": "FbihUplata61",
+  "title": "FBiH Pravilnik o načinu uplate tač. 6.1.3-6.1.6 and 6.1.8: the account each kind of compulsory insurance contribution of tač. 6.1.2 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 6.1.2."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 6.1.2.",
+      "evidence": {
+        "article": "čl. 6.1 st. 2",
+        "quote": "6.1.2. Vrste javnih prihoda od doprinosa za obavezno i dodatno osiguranje su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Doprinos za penzijsko i invalidsko osiguranje 712112",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "1. Doprinos za penzijsko i invalidsko osiguranje 712112"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Doprinos za penzijsko i invalidsko osiguranje na primitke od druge samostalne djelatnosti i povremenog samostalnog rada 712126",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "2. Doprinos za penzijsko i invalidsko osiguranje na primitke od druge samostalne djelatnosti i povremenog samostalnog rada 712126"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Dodatni doprinos za penzijsko-invalidsko osiguranje 712114",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "3. Dodatni doprinos za penzijsko-invalidsko osiguranje 712114"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Doprinos za penzijsko i invalidsko osiguranje koje za nezaposlene osobe plaćaju kantonalne službe za zapošljavanje 712131",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "4. Doprinos za penzijsko i invalidsko osiguranje koje za nezaposlene osobe plaćaju kantonalne službe za zapošljavanje 712131"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Doprinos za zdravstveno osiguranje 712111",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "5. Doprinos za zdravstveno osiguranje 712111"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Doprinos za zdravstveno osiguranje iz primitaka od druge samostalne djelatnosti i povremenog samostalnog rada 712116",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "6. Doprinos za zdravstveno osiguranje iz primitaka od druge samostalne djelatnosti i povremenog samostalnog rada 712116"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Doprinos za zdravstveno osiguranje poljoprivrednika 712132",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "7. Doprinos za zdravstveno osiguranje poljoprivrednika 712132"
+          }
+        },
+        {
+          "ctor": "r8",
+          "label": "8. Dodatni doprinos za zdravstveno osiguranje 712115",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "8. Dodatni doprinos za zdravstveno osiguranje 712115"
+          }
+        },
+        {
+          "ctor": "r9",
+          "label": "9. Doprinos za zdravstveno osiguranje koje za nezaposlene osobe plaćaju kantonalne službe za zapošljavanje 712133",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "9. Doprinos za zdravstveno osiguranje koje za nezaposlene osobe plaćaju kantonalne službe za zapošljavanje 712133"
+          }
+        },
+        {
+          "ctor": "r10",
+          "label": "10. Doprinos za zdravstveno osiguranje licima kojima je priznat izbjeglički status 712134",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "10. Doprinos za zdravstveno osiguranje licima kojima je priznat izbjeglički status 712134"
+          }
+        },
+        {
+          "ctor": "r11",
+          "label": "11. Doprinos za zdravstveno osiguranje koji plaćaju nadležni organi za osobe koje se nalaze u statusu socijalne potrebe 712135",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "11. Doprinos za zdravstveno osiguranje koji plaćaju nadležni organi za osobe koje se nalaze u statusu socijalne potrebe 712135"
+          }
+        },
+        {
+          "ctor": "r12",
+          "label": "12. Doprinosi za zdravstveno osiguranje za borce i članove njihovih porodica čiji obračun i uplatu vrše nadležni organi u skladu sa propisima 712136",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "12. Doprinosi za zdravstveno osiguranje za borce i članove njihovih porodica čiji obračun i uplatu vrše nadležni organi u skladu sa propisima 712136"
+          }
+        },
+        {
+          "ctor": "r13",
+          "label": "13. Doprinos za zdravstveno osiguranje radnika na radu u inostranstvu 712191",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "13. Doprinos za zdravstveno osiguranje radnika na radu u inostranstvu 712191"
+          }
+        },
+        {
+          "ctor": "r14",
+          "label": "14. Doprinos za osiguranje od nezaposlenosti 712113",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "14. Doprinos za osiguranje od nezaposlenosti 712113"
+          }
+        },
+        {
+          "ctor": "r15",
+          "label": "15. Doprinos za penzijsko i invalidsko osiguranje lica osiguranih u određenim okolnostima 712127",
+          "evidence": {
+            "article": "čl. 6.1 st. 2",
+            "quote": "15. Doprinos za penzijsko i invalidsko osiguranje lica osiguranih u određenim okolnostima 712127"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "računa javnih prihoda budžeta Federacije"
+      },
+      {
+        "ctor": "zdr",
+        "label": "89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje"
+      },
+      {
+        "ctor": "zzofbih",
+        "label": "računa javnih prihoda Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine"
+      },
+      {
+        "ctor": "zap",
+        "label": "70% iznosa u korist računa javnih prihoda kantonalnih službi/zavoda za zapošljavanje"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 6.1.2.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 6.1 st. 2",
+      "quote": "6.1.2. Vrste javnih prihoda od doprinosa za obavezno i dodatno osiguranje su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 6.1 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.1-3",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr 1. do 4."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "6.1.3. Prihodi iz tačke 6.1.2. rbr 1. do 4. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije jednim nalogom, a u platni nalog se unosi šifra općine prema sjedištu pravnog lica.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r2",
+              "rbr 1. do 4."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.3. Prihodi iz tačke 6.1.2. rbr 1. do 4. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije jednim nalogom, a u platni nalog se unosi šifra općine prema sjedištu pravnog lica."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r3",
+              "rbr 1. do 4."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.3. Prihodi iz tačke 6.1.2. rbr 1. do 4. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije jednim nalogom, a u platni nalog se unosi šifra općine prema sjedištu pravnog lica."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r4",
+              "rbr 1. do 4."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.3. Prihodi iz tačke 6.1.2. rbr 1. do 4. ovog pravilnika uplaćuju se u korist računa javnih prihoda budžeta Federacije jednim nalogom, a u platni nalog se unosi šifra općine prema sjedištu pravnog lica."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 6.1 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.1-4",
+      "given": [
+        [
+          "kind",
+          "r5",
+          "rbr 5. do 12."
+        ]
+      ],
+      "when": [],
+      "out": "zdr",
+      "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r6",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r7",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r8",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r9",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r10",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r11",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r12",
+              "rbr 5. do 12."
+            ]
+          ],
+          "when": [],
+          "evidence": "6.1.4. Prihodi iz tačke 6.1.2. rbr 5. do 12. ovog pravilnika uplaćuju se: 89,8% iznosa u korist računa javnih prihoda budžeta kantonalnih zavoda za zdravstveno osiguranje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 10,2% iznosa jednim nalogom u korist računa Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine – izdvojena sredstva Fonda solidarnosti Federacije Bosne i Hercegovine prema Odluci o izdvajanju sredstava u Fond solidarnosti Federacije Bosne i Hercegovine za 2020. godinu (\"Službene novine Federacije BiH\", broj: 90/19) i primjenjuje se od 01.01.2020. godine."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 6.1 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.1-5",
+      "given": [
+        [
+          "kind",
+          "r13",
+          "rbr 13."
+        ]
+      ],
+      "when": [],
+      "out": "zzofbih",
+      "evidence": "6.1.5. Prihodi iz tačke 6.1.2. rbr 13. ovog pravilnika uplaćuju se u korist računa javnih prihoda Zavoda za zdravstveno osiguranje i reosiguranje Federacije Bosne i Hercegovine."
+    },
+    {
+      "cite": "čl. 6.1 st. 6",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.1-6",
+      "given": [
+        [
+          "kind",
+          "r14",
+          "rbr 14."
+        ]
+      ],
+      "when": [],
+      "out": "zap",
+      "evidence": "6.1.6. Prihodi iz tačke 6.1.2. rbr 14. ovog pravilnika uplaćuju se: 70% iznosa u korist računa javnih prihoda kantonalnih službi/zavoda za zapošljavanje, a u platni nalog se unosi šifra općine prema prebivalištu zaposlenika, i 30% iznosa jednim nalogom u korist računa Federalnog zavoda za zapošljavanje Federacije Bosne i Hercegovine."
+    },
+    {
+      "cite": "čl. 6.1 st. 8",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-6.1-8",
+      "given": [
+        [
+          "kind",
+          "r15",
+          "rbr 15."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "6.1.8. Prihodi iz tačke 6.1.2. rbr 15. koji se plaćaju u skladu sa članom 17. Zakona o penzijskom i invalidskom osiguranju (\"Službene novine Federacije BiH\", br. 13/18, 90/21 i 19/22), uključujući i zaostale prihode koji se plaćaju u skladu sa Odlukom o visini doprinosa za penzijsko i invalidsko osiguranje za lica osigurana u određenim okolnostima (\"Službene novine Federacije BiH\", broj 26/14), uplaćuju se u korist računa javnih prihoda budžeta Federacije jednim nalogom, a u platni nalog se unosi šifra općine prema sjedištu pravnog lica i budžetska organizacija Federalnog zavoda za penzijsko i invalidsko osiguranje 5102001."
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "The outcome of 6.1.4 and 6.1.6 is named by the part paid to the cantonal institutions; the other part (10,2% to the Solidarity Fund, 30% to the Federal employment institute) belongs to the same rule."
+  ],
+  "outside": [
+    {
+      "article": "čl. 6.1 st. 4",
+      "quote": "Izuzetno, za zaposlenike sa prebivalištem u Republici Srpskoj i Brčko Distriktu Bosne i Hercegovine, 89,8% iznosa se uplaćuje u korist računa propisanih u Republici Srpskoj i Brčko Distriktu Bosne i Hercegovine.",
+      "status": "unsupported",
+      "why": "an exception within 6.1.4 for employees resident in the RS or the Brčko District (where their 89,8% part goes), on the same kinds; residence is not a feature of the table and no other rule reaches these kinds; read under semantic"
+    },
+    {
+      "article": "čl. 6.1 st. 6",
+      "quote": "Izuzetno, za zaposlenike sa prebivalištem u Republici Srpskoj i Brčko Distriktu Bosne i Hercegovine, 70% iznosa se uplaćuje u korist računa propisanih u Republici Srpskoj i Brčko Distriktu Bosne i Hercegovine.",
+      "status": "unsupported",
+      "why": "the same exception within 6.1.6; read under semantic"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

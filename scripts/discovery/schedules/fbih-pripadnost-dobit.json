@@ -1,0 +1,225 @@
+{
+  "act_dir": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+  "version": "22/06 with 22/09, 35/14, 94/15 and 17/22 applied (corpus/; 43/08 not applied, meta.json notes)",
+  "measures": [],
+  "variants": [],
+  "known": [],
+  "id": "fbih-pripadnost-dobit",
+  "module": "FbihPripadnostDobit",
+  "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. b and čl. 10 tač. a: which level the profit tax of each kind of taxpayer belongs to",
+  "situation": {
+    "name": "ProfitTax",
+    "doc": "The profit tax paid by one legal person in the Federation."
+  },
+  "features": [
+    {
+      "field": "djelatnost",
+      "kind": "enum",
+      "type": "Activity",
+      "name": "kind of taxpayer as čl. 4 tač. b lists them",
+      "evidence": {
+        "article": "čl. 4 tač. b",
+        "quote": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;"
+      },
+      "values": [
+        {
+          "ctor": "banke",
+          "label": "banaka i drugih finansijskih organizacija",
+          "evidence": {
+            "article": "čl. 4 tač. b",
+            "quote": "banaka i drugih finansijskih organizacija"
+          }
+        },
+        {
+          "ctor": "osiguranje",
+          "label": "društava za osiguranje i reosiguranje imovine i lica",
+          "evidence": {
+            "article": "čl. 4 tač. b",
+            "quote": "društava za osiguranje i reosiguranje imovine i lica"
+          }
+        },
+        {
+          "ctor": "elektro",
+          "label": "iz oblasti elektroprivrede",
+          "evidence": {
+            "article": "čl. 4 tač. b",
+            "quote": "iz oblasti elektroprivrede"
+          }
+        },
+        {
+          "ctor": "posta",
+          "label": "pošte i telekomunikacija",
+          "evidence": {
+            "article": "čl. 4 tač. b",
+            "quote": "pošte i telekomunikacija"
+          }
+        },
+        {
+          "ctor": "igre",
+          "label": "iz oblasti igara na sreću i zabavnih igara",
+          "evidence": {
+            "article": "čl. 4 tač. b",
+            "quote": "iz oblasti igara na sreću i zabavnih igara"
+          }
+        },
+        {
+          "ctor": "ostala",
+          "label": "sva preduzeća koja nisu navedena u članu 4. stav 1. tačka b)",
+          "evidence": {
+            "article": "čl. 10 tač. a",
+            "quote": "sva preduzeća koja nisu navedena u članu 4. stav 1. tačka b)"
+          }
+        }
+      ]
+    },
+    {
+      "field": "jedina",
+      "kind": "bool",
+      "name": "the listed activity is the taxpayer's only activity",
+      "evidence": {
+        "article": "čl. 4 tač. b",
+        "quote": "kojima je to jedina djelatnost"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Level",
+    "doc": "the level the revenue belongs to (the list's lead-in)",
+    "values": [
+      {
+        "ctor": "fed",
+        "label": "Federaciji"
+      },
+      {
+        "ctor": "kant",
+        "label": "Kantonima"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every profit tax paid in the Federation: čl. 1 says the law governs the belonging of the public revenues established by laws in the Federation, and čl. 4 tač. b and čl. 10 tač. a are its provisions on the profit tax",
+    "evidence": {
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije Bosne i Hercegovine"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 4 tač. b",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-4",
+      "given": [
+        [
+          "djelatnost",
+          "banke",
+          "banaka i drugih finansijskih organizacija"
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;",
+      "or": [
+        {
+          "given": [
+            [
+              "djelatnost",
+              "osiguranje",
+              "društava za osiguranje i reosiguranje imovine i lica"
+            ]
+          ],
+          "when": [],
+          "evidence": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;"
+        },
+        {
+          "given": [
+            [
+              "djelatnost",
+              "elektro",
+              "iz oblasti elektroprivrede"
+            ]
+          ],
+          "when": [],
+          "evidence": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;"
+        },
+        {
+          "given": [
+            [
+              "djelatnost",
+              "posta",
+              "pošte i telekomunikacija"
+            ]
+          ],
+          "when": [],
+          "evidence": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;"
+        },
+        {
+          "given": [
+            [
+              "djelatnost",
+              "igre",
+              "iz oblasti igara na sreću i zabavnih igara"
+            ],
+            [
+              "jedina",
+              true,
+              "kojima je to jedina djelatnost"
+            ]
+          ],
+          "when": [],
+          "evidence": "b) 100% od poreza na dobit preduzeća, banaka i drugih finansijskih organizacija, društava za osiguranje i reosiguranje imovine i lica, pravnih lica, iz oblasti elektroprivrede, pošte i telekomunikacija i pravnih lica iz oblasti igara na sreću i zabavnih igara kojima je to jedina djelatnost;"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 10 tač. a",
+      "norm": "fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-10",
+      "given": [
+        [
+          "djelatnost",
+          "ostala",
+          "sva preduzeća koja nisu navedena u članu 4. stav 1. tačka b)"
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "a) 100% od poreza na dobit koji su uplatila sva preduzeća koja nisu navedena u članu 4. stav 1. tačka b) ovog Zakona.;",
+      "or": [
+        {
+          "given": [
+            [
+              "djelatnost",
+              "igre",
+              "koja nisu navedena u članu 4. stav 1. tačka b)"
+            ],
+            [
+              "jedina",
+              false,
+              "koja nisu navedena u članu 4. stav 1. tačka b)"
+            ]
+          ],
+          "when": [],
+          "evidence": "a) 100% od poreza na dobit koji su uplatila sva preduzeća koja nisu navedena u članu 4. stav 1. tačka b) ovog Zakona.;"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "'preduzeća' at the head of čl. 4 tač. b is read as qualified by the list that follows (MH-695): read alone, every company's profit tax would go to the Federation and čl. 10 tač. a would have no case.",
+    "'kojima je to jedina djelatnost' is read as qualifying only the last item (gambling and entertainment games), as MH-695 and BIH-0617 read it; read as qualifying the whole list, a bank with another activity would be a canton's (not searched as a variant).",
+    "A gambling legal person whose only activity that is not is 'not listed in čl. 4 tač. b' and so is in čl. 10 tač. a: written as the second alternative of čl. 10 tač. a.",
+    "The feature jedina matters only for gambling; for the other kinds the rules do not test it, so it is searched both ways for every kind."
+  ],
+  "outside": [
+    {
+      "article": "čl. 13 st. 3",
+      "quote": "Kantoni mogu donijeti propise kojima jedinicama lokalne samouprave ustupaju udio u raspodjeli prihoda po osnovu poreza na dobit iz člana 10. stav 1. tačka a) ovog zakona.",
+      "status": "unsupported",
+      "why": "a canton's power to cede part of its profit tax to local units by its own regulation: a power, not a level the law fixes; read under semantic"
+    }
+  ]
+}

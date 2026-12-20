@@ -1,0 +1,267 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-23",
+  "module": "FbihUplata23",
+  "title": "FBiH Pravilnik o načinu uplate tač. 2.3.3 and 2.3.5: the account each kind of arrears of sales tax of tač. 2.3.2 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 2.3.2."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 2.3.2.",
+      "evidence": {
+        "article": "čl. 2.3 st. 2",
+        "quote": "2.3.2. Zaostali prihodi od poreza na promet su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Porez na promet proizvoda za koje se porez na promet proizvoda plaća po općoj stopi od 20% koja je propisana članom 11. Zakona o porezu na promet proizvoda i usluga, osim proizvoda, koji prema odredbama čl. 9., 11., 12., 13. i 14. Zakona o akcizama u BiH, podliježu obavezi plaćanja akcize i proizvoda na koje se porez na promet proizvoda plaća po drugim stopama 715131",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "1. Porez na promet proizvoda za koje se porez na promet proizvoda plaća po općoj stopi od 20% koja je propisana članom 11. Zakona o porezu na promet proizvoda i usluga, osim proizvoda, koji prema odredbama čl. 9., 11., 12., 13. i 14. Zakona o akcizama u BiH, podliježu obavezi plaćanja akcize i proizvoda na koje se porez na promet proizvoda plaća po drugim stopama 715131"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Porez na promet proizvoda iz člana 12. Zakona o porezu na promet proizvoda i usluga za koje se porez na promet proizvoda plaća po nižoj stopi, osim proizvoda iz člana 12. stav 1. tač. 1., 2., 4., 12., 13. i 16. Zakona o porezu na promet proizvoda i usluga 715132",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "2. Porez na promet proizvoda iz člana 12. Zakona o porezu na promet proizvoda i usluga za koje se porez na promet proizvoda plaća po nižoj stopi, osim proizvoda iz člana 12. stav 1. tač. 1., 2., 4., 12., 13. i 16. Zakona o porezu na promet proizvoda i usluga 715132"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Porez na promet naftnih derivata po nižoj stopi iz člana 12. stav 1. tač. 13. i 16. Zakona o porezu na promet proizvoda i usluga 715912",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "3. Porez na promet naftnih derivata po nižoj stopi iz člana 12. stav 1. tač. 13. i 16. Zakona o porezu na promet proizvoda i usluga 715912"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Porez na promet energenata po nižoj stopi iz člana 12. stav 1. tač. 4. Zakona o porezu na promet proizvoda i usluga. 715913",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "4. Porez na promet energenata po nižoj stopi iz člana 12. stav 1. tač. 4. Zakona o porezu na promet proizvoda i usluga. 715913"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Porez na promet osnovnih proizvoda poljoprivrede, ribarstva i proizvoda koji služe za ljudsku ishranu iz člana 12. stav 1. tač. 1. i 2. Zakona o porezu na promet proizvoda i usluga. 715914",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "5. Porez na promet osnovnih proizvoda poljoprivrede, ribarstva i proizvoda koji služe za ljudsku ishranu iz člana 12. stav 1. tač. 1. i 2. Zakona o porezu na promet proizvoda i usluga. 715914"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Porez na promet proizvoda za koje obveznik ne posjeduje vjerodostojnu dokumentaciju 715136",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "6. Porez na promet proizvoda za koje obveznik ne posjeduje vjerodostojnu dokumentaciju 715136"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Porez na promet osnovnih proizvoda za građevinarstvo iz člana 12. stav 1. tačka 12. Zakona o porezu na promet proizvoda i usluga i porez na promet usluga u građevinarstvu koji se obračunava na osnovicu iz člana 18. tačka 5. Zakona 715915",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "7. Porez na promet osnovnih proizvoda za građevinarstvo iz člana 12. stav 1. tačka 12. Zakona o porezu na promet proizvoda i usluga i porez na promet usluga u građevinarstvu koji se obračunava na osnovicu iz člana 18. tačka 5. Zakona 715915"
+          }
+        },
+        {
+          "ctor": "r8",
+          "label": "8. Kaznena kamata 715137",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "8. Kaznena kamata 715137"
+          }
+        },
+        {
+          "ctor": "r9",
+          "label": "9. Porez na promet usluga, osim usluga u građevinarstvu 715141",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "9. Porez na promet usluga, osim usluga u građevinarstvu 715141"
+          }
+        },
+        {
+          "ctor": "r10",
+          "label": "10. Zaostali javni prihodi koji pripadaju Federaciji 777777",
+          "evidence": {
+            "article": "čl. 2.3 st. 2",
+            "quote": "10. Zaostali javni prihodi koji pripadaju Federaciji 777777"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "kant",
+        "label": "računa javnih prihoda kantonalnog budžeta"
+      },
+      {
+        "ctor": "fed",
+        "label": "računa javnih prihoda budžeta Federacije"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 2.3.2.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 2.3 st. 2",
+      "quote": "2.3.2. Zaostali prihodi od poreza na promet su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 2.3 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-2.3-3",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. od 1. do 9."
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r2",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r3",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r4",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r5",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r6",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r7",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r8",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r9",
+              "rbr. od 1. do 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "2.3.3. Prihodi iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema mjestu u kojem je promet obavljen, odnosno usluga izvršena."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 2.3 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-2.3-5",
+      "given": [
+        [
+          "kind",
+          "r10",
+          "rbr. 10."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "2.3.5. Prihodi iz tačke 2.3.2. rbr. 10. ovog Pravilnika, koji uključuju zaostale prihode po osnovu carine od fizičkih i pravnih lica, carinske dadžbine i posebne poreze - akcize, uplaćuju se u korist računa javnih prihoda budžeta Federacije, u skladu sa Zakonom o pripadnosti javnih prihoda u Federaciji BiH (\"Službene novine Federacije BiH\", broj 26/96, 32/98, 54/01 i 37/03)"
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside."
+  ],
+  "outside": [
+    {
+      "article": "čl. 2.3 st. 4",
+      "quote": "Prihode iz tačke 2.3.2. rbr. od 1. do 9. ovog pravilnika raspoređuje kantonalni trezor u korist kantonalnih i općinskih budžeta",
+      "status": "unsupported",
+      "why": "a distribution rule (the cantonal treasury's split by cantonal regulations), not a payment rule; read under semantic"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

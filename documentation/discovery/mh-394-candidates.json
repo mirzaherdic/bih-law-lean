@@ -54,6 +54,430 @@
       }
     },
     {
+      "schedule": "fbih-pripadnost-naknade",
+      "pair": [
+        "čl. 4 tač. c",
+        "čl. 13 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "nivo": "fed",
+          "zemljiste": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostNaknade",
+        "theorem": "BihLaw.Discovery.FbihPripadnostNaknade.genuine_c4_c_c13_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. c, čl. 10 tač. c, čl. 13 st. 1 tač. b and c: čl. 4 tač. c and čl. 13 st. 1 tač. b both apply at  (nivo = fed, zemljiste = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 4 tač. c",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "c) naknade i takse u skladu sa federalnim propisima;"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. b",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "b) 100% od naknada po osnovu korištenja i uređenja zemljišta;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-naknade: at  (nivo = fed, zemljiste = true) both čl. 4 tač. c and čl. 13 st. 1 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation type holds only charges and fees: the four rules are those of čl. 4, 10 and 13 on 'naknade i takse' and on the land charges, which čl. 13 st. 1 tač. b names as 'naknada'; each rule's words for that are in its quote. The level is the one whose regulation the item names ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave'); čl. 13 st. 1 tač. b names none. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Not modelled: čl. 13 st. 4 (a competence to set the amount of the land charges, not a level a revenue belongs to; it is read with every raw collision of čl. 13 st. 1 tač. b).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-naknade",
+      "pair": [
+        "čl. 10 tač. c",
+        "čl. 13 st. 1 tač. b"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "nivo": "kant",
+          "zemljiste": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostNaknade",
+        "theorem": "BihLaw.Discovery.FbihPripadnostNaknade.genuine_c10_c_c13_1_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4 tač. c, čl. 10 tač. c, čl. 13 st. 1 tač. b and c: čl. 10 tač. c and čl. 13 st. 1 tač. b both apply at  (nivo = kant, zemljiste = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 10 tač. c",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "c) naknade i takse u skladu sa kantonalnim propisima;"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. b",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "b) 100% od naknada po osnovu korištenja i uređenja zemljišta;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-naknade: at  (nivo = kant, zemljiste = true) both čl. 10 tač. c and čl. 13 st. 1 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation type holds only charges and fees: the four rules are those of čl. 4, 10 and 13 on 'naknade i takse' and on the land charges, which čl. 13 st. 1 tač. b names as 'naknada'; each rule's words for that are in its quote. The level is the one whose regulation the item names ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave'); čl. 13 st. 1 tač. b names none. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Not modelled: čl. 13 st. 4 (a competence to set the amount of the land charges, not a level a revenue belongs to; it is read with every raw collision of čl. 13 st. 1 tač. b).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 4 tač. g",
+        "čl. 10 tač. g"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "vrsta": "donacije",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c4_g_c10_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 4 tač. g and čl. 10 tač. g both apply at  (vrsta = donacije, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 4 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije; i"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 10 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije i namjenske dotacije;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = donacije, nivo = fed) both čl. 4 tač. g and čl. 10 tač. g apply and fix different outcomes. Priority: the two rules have the same conditions: review by hand. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 4 tač. g",
+        "čl. 13 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "vrsta": "donacije",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c4_g_c13_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 4 tač. g and čl. 13 st. 1 tač. g both apply at  (vrsta = donacije, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 4 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije; i"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije i namjenske dotacije;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = donacije, nivo = fed) both čl. 4 tač. g and čl. 13 st. 1 tač. g apply and fix different outcomes. Priority: the two rules have the same conditions: review by hand. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 10 tač. g",
+        "čl. 13 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "vrsta": "donacije",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c10_g_c13_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 10 tač. g and čl. 13 st. 1 tač. g both apply at  (vrsta = donacije, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 10 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije i namjenske dotacije;"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. g",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "g) donacije i namjenske dotacije;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = donacije, nivo = fed) both čl. 10 tač. g and čl. 13 st. 1 tač. g apply and fix different outcomes. Priority: the two rules have the same conditions: review by hand. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 4 tač. h",
+        "čl. 10 tač. h"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "vrsta": "drugi",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c4_h_c10_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 4 tač. h and čl. 10 tač. h both apply at  (vrsta = drugi, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 4 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 10 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije i kantona."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = drugi, nivo = fed) both čl. 4 tač. h and čl. 10 tač. h apply and fix different outcomes. Priority: settled by lex specialis (čl. 4 tač. h is strictly narrower): not a candidate. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 4 tač. h",
+        "čl. 13 st. 1 tač. h"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "vrsta": "drugi",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c4_h_c13_1_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 4 tač. h and čl. 13 st. 1 tač. h both apply at  (vrsta = drugi, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 4 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije, kantona i jedinica lokalne samouprave.."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = drugi, nivo = fed) both čl. 4 tač. h and čl. 13 st. 1 tač. h apply and fix different outcomes. Priority: settled by lex specialis (čl. 4 tač. h is strictly narrower): not a candidate. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-pripadnost-ostalo",
+      "pair": [
+        "čl. 10 tač. h",
+        "čl. 13 st. 1 tač. h"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "vrsta": "drugi",
+          "nivo": "fed"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihPripadnostOstalo",
+        "theorem": "BihLaw.Discovery.FbihPripadnostOstalo.settled_c10_h_c13_1_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o pripadnosti javnih prihoda čl. 4, 10 and 13 st. 1 tač. d-h: čl. 10 tač. h and čl. 13 st. 1 tač. h both apply at  (vrsta = drugi, nivo = fed)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 10 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije i kantona."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+            "article": "čl. 13 st. 1 tač. h",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+            "quote": "h) drugi prihodi predviđeni zakonom i drugim propisima Federacije, kantona i jedinica lokalne samouprave.."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-pripadnost-ostalo: at  (vrsta = drugi, nivo = fed) both čl. 10 tač. h and čl. 13 st. 1 tač. h apply and fix different outcomes. Priority: settled by lex specialis (čl. 10 tač. h is strictly narrower): not a candidate. Readings taken as input: The level is the one the item names: whose regulation ('u skladu sa federalnim/kantonalnim propisima/propisima jedinica lokalne samouprave', 'propisima Federacije …'), or whose ownership ('u vlasništvu …', 'federalne/kantonalne imovine'). Items g (donations) name no level and are taken as written, for every level. Revenues established by regulations of Bosnia and Herzegovina (čl. 2 st. 1) are left out of the situation type: čl. 3 st. 1 distributes public revenues among the Federation, the cantons and the local units only, and the state-level share comes through the single account (čl. 4 tač. a, čl. 6), outside this schedule. Contributions are outside the law (čl. 3 st. 3) and so outside the schedule. Charges and fees (tač. c, and čl. 13 st. 1 tač. b) are searched in fbih-pripadnost-naknade. Not modelled: čl. 10 tač. b (a share of one measure (the income tax paid in a canton), with čl. 13 st. 1 tač. a's floor for the local units: shares of one whole, not a level a kind belongs to; read under semantic and gap (BIH-0616)); čl. 13 st. 1 tač. a (a share of one measure (see čl. 10 tač. b); read under semantic (BIH-0616)); čl. 4 tač. a (a share of the single-account revenue, fixed by čl. 6 st. 1 in percentages: a share, not a kind; read under semantic (MH-695)); čl. 13 st. 2 (a canton's power over a share; read under semantic).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-psi-29",
       "pair": [
         "čl. 4 st. 1",
@@ -446,6 +870,110 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-psi-9-06-28: at  (visaSprema = true, polozioOblast = false, drugaOblast = false) both čl. 4 st. 1 and čl. 28 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 28 st. 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the scope of the examination the candidate sits on one application, read as exclusive values (Outcomes.exact): the whole examination of čl. 4 st. 1 and čl. 5 st. 1 (written part; oral part, special and general), or only the special part (čl. 28: 'polaže samo posebni dio', which čl. 27 odjeljak 5 A calls the defence of the written paper, so no general part). 'polaže' in čl. 28 is read as fixing what the candidate sits (the extraction calls both paragraphs permissions; the words are the indicative 'polaže', without 'može'), as in fbih-psi-29. The act numbers no paragraph; the citations 'st. 1' and 'st. 2' name its paragraphs in order, as norms.jsonl and coverage.py count them (run.py reads 'st. N' of an article without numbered paragraphs as its N-th paragraph, MH-647). visaSprema is one fact; the purpose words 'da bi mogao obavljati poslove uslovljene tim stepenom' are read as describing why such a candidate applies, not as a further condition. Not modelled: čl. 4 st. 2 (what the written part consists of (a written paper by the kind and degree of schooling), not a scope of the examination by the candidate's facts).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uplata-91",
+      "pair": [
+        "čl. 9.1 st. 2",
+        "čl. 9.1 st. 3"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "kind": "r7"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUplata91",
+        "theorem": "BihLaw.Discovery.FbihUplata91.settled_c9d1_2_c9d1_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o načinu uplate tač. 9.1.2-9.1.4: čl. 9.1 st. 2 and čl. 9.1 st. 3 both apply at  (kind = r7)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+            "article": "čl. 9.1 st. 2",
+            "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+            "quote": "9.1.2. Prihodi iz tačke 9.1.1. ovog pravilnika uplaćuju se na račun javnih prihoda federalnog, kantonalnog i općinskog, odnosno gradskog, budžeta i vanbudžetskih fondova, kao i ostalih korisnika javnih prihoda, u zavisnosti za koji su nivo vlasti namijenjeni."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+            "article": "čl. 9.1 st. 3",
+            "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+            "quote": "9.1.3. Prihodi iz tačke 9.1.1. rbr 7.i 8. ovog pravilnika uplaćuju se u skladu sa članom 13. Zakona o vraćanju, dodjeli i prodaji stanova (\"Službene novine Federacije BiH\", br. 28/05 i 2/08)."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uplata-91: at  (kind = r7) both čl. 9.1 st. 2 and čl. 9.1 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 9.1 st. 3 is strictly narrower): not a candidate. Readings taken as input: One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact). Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside. Tač. 9.1.2 takes every kind of the table and sends it to the budget or fund of the level it is meant for; 9.1.3 and 9.1.4 name single kinds and defer to the acts they cite. Read as written, the outcomes are different values, so the search reports where both reach a kind; whether they really differ is a reading of the raw collision. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-uplata-91",
+      "pair": [
+        "čl. 9.1 st. 2",
+        "čl. 9.1 st. 4"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "kind": "r10"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihUplata91",
+        "theorem": "BihLaw.Discovery.FbihUplata91.settled_c9d1_2_c9d1_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Pravilnik o načinu uplate tač. 9.1.2-9.1.4: čl. 9.1 st. 2 and čl. 9.1 st. 4 both apply at  (kind = r10)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+            "article": "čl. 9.1 st. 2",
+            "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+            "quote": "9.1.2. Prihodi iz tačke 9.1.1. ovog pravilnika uplaćuju se na račun javnih prihoda federalnog, kantonalnog i općinskog, odnosno gradskog, budžeta i vanbudžetskih fondova, kao i ostalih korisnika javnih prihoda, u zavisnosti za koji su nivo vlasti namijenjeni."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+            "article": "čl. 9.1 st. 4",
+            "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+            "quote": "9.1.4. Prihod iz tačke 9.1.1. rbr 10. ovog pravilnika uplaćuje se u skladu sa odredbama Zakona o investiranju javnih sredstava (\"Službene novine Federacije BiH\", br. 77/04 i 48/08)."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-uplata-91: at  (kind = r10) both čl. 9.1 st. 2 and čl. 9.1 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 9.1 st. 4 is strictly narrower): not a candidate. Readings taken as input: One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact). Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside. Tač. 9.1.2 takes every kind of the table and sends it to the budget or fund of the level it is meant for; 9.1.3 and 9.1.4 name single kinds and defer to the acts they cite. Read as written, the outcomes are different values, so the search reports where both reach a kind; whether they really differ is a reading of the raw collision. Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

@@ -1,0 +1,390 @@
+{
+  "act_dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+  "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 54/20, 55/20 (ispravka), 63/20, 88/20, 28/21, 56/21, 83/21, 1/22, 34/22, 57/22, 76/22, 93/22, 94/22, 10/23, 37/23, 81/23, 23/24, 36/24, 57/24, 80/24, 99/24, 29/25, 46/25, 74/25, 11/26, 48/26, 84/26",
+  "version": "the Tax Administration of FBiH's unofficial consolidation to 84/26 (corpus/)",
+  "id": "fbih-uplata-58",
+  "module": "FbihUplata58",
+  "title": "FBiH Pravilnik o načinu uplate tač. 5.8.3-5.8.8: the account each kind of arrears of forest charges of tač. 5.8.2 is paid to",
+  "situation": {
+    "name": "Payment",
+    "doc": "A payment of one of the kinds of revenue of tač. 5.8.2."
+  },
+  "features": [
+    {
+      "field": "kind",
+      "kind": "enum",
+      "type": "Kind",
+      "name": "vrsta prihoda iz tačke 5.8.2.",
+      "evidence": {
+        "article": "čl. 5.8 st. 2",
+        "quote": "5.8.2. Vrste zaostalih naknada za šume su:"
+      },
+      "values": [
+        {
+          "ctor": "r1",
+          "label": "1. Naknada za opće korisne funkcije šuma 722451",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "1. Naknada za opće korisne funkcije šuma 722451"
+          }
+        },
+        {
+          "ctor": "r2",
+          "label": "2. Naknada za obavljanje stručnih poslova u privatnim šumama 722452",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "2. Naknada za obavljanje stručnih poslova u privatnim šumama 722452"
+          }
+        },
+        {
+          "ctor": "r3",
+          "label": "3. Naknada za izdvajanje iz šumsko-privrednog područja 722453",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "3. Naknada za izdvajanje iz šumsko-privrednog područja 722453"
+          }
+        },
+        {
+          "ctor": "r4",
+          "label": "4. Naknada za korištenje državnih šuma 722454",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "4. Naknada za korištenje državnih šuma 722454"
+          }
+        },
+        {
+          "ctor": "r5",
+          "label": "5. Naknada u postupku promjene namjene šumskog zemljišta (krčenje šuma) 722455",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "5. Naknada u postupku promjene namjene šumskog zemljišta (krčenje šuma) 722455"
+          }
+        },
+        {
+          "ctor": "r6",
+          "label": "6. Naknada po osnovu prava služnosti državnog šumskog zemljišta 722456",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "6. Naknada po osnovu prava služnosti državnog šumskog zemljišta 722456"
+          }
+        },
+        {
+          "ctor": "r7",
+          "label": "7. Naknada po osnovu zakupa državnog šumskog zemljišta 722457",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "7. Naknada po osnovu zakupa državnog šumskog zemljišta 722457"
+          }
+        },
+        {
+          "ctor": "r8",
+          "label": "8. Naknada za eksproprisano državno šumsko zemljište 722458",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "8. Naknada za eksproprisano državno šumsko zemljište 722458"
+          }
+        },
+        {
+          "ctor": "r9",
+          "label": "9. Ostali prihodi za korištenje, zaštitu i unapređenje šuma 722459",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "9. Ostali prihodi za korištenje, zaštitu i unapređenje šuma 722459"
+          }
+        },
+        {
+          "ctor": "r10",
+          "label": "10. Naknada za korištenje opće korisnih funkcija šuma 722541",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "10. Naknada za korištenje opće korisnih funkcija šuma 722541"
+          }
+        },
+        {
+          "ctor": "r11",
+          "label": "11. Sredstva za proširenu biološku reprodukciju šuma 722542",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "11. Sredstva za proširenu biološku reprodukciju šuma 722542"
+          }
+        },
+        {
+          "ctor": "r12",
+          "label": "12. Naknada za krčenje šuma 722543",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "12. Naknada za krčenje šuma 722543"
+          }
+        },
+        {
+          "ctor": "r13",
+          "label": "13. Naknada za ograničenje korištenja šuma 722544",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "13. Naknada za ograničenje korištenja šuma 722544"
+          }
+        },
+        {
+          "ctor": "r14",
+          "label": "14. Sredstva za jednostavnu biološku reprodukciju šuma 722545",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "14. Sredstva za jednostavnu biološku reprodukciju šuma 722545"
+          }
+        },
+        {
+          "ctor": "r15",
+          "label": "15. Sredstva na promet šuma 722546",
+          "evidence": {
+            "article": "čl. 5.8 st. 2",
+            "quote": "15. Sredstva na promet šuma 722546"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Destination",
+    "doc": "where the payment rule sends the revenue (the account, or the act it defers to)",
+    "values": [
+      {
+        "ctor": "s2080",
+        "label": "20% iznosa na račun budžeta Federacije i 80% iznosa na račun budžeta kantona"
+      },
+      {
+        "ctor": "kant",
+        "label": "na račun budžeta kantona prema sjedištu obveznika"
+      },
+      {
+        "ctor": "s4060",
+        "label": "40% iznosa na račun budžeta Federacije i 60% iznosa na račun budžeta kantona"
+      },
+      {
+        "ctor": "s115",
+        "label": "1% iznosa na račun budžeta Federacije, 1% iznosa na račun budžeta kantona prema sjedištu obveznika i 5% iznosa na račun budžeta jedinica lokalne samouprave"
+      },
+      {
+        "ctor": "fed",
+        "label": "na račun budžeta Federacije."
+      },
+      {
+        "ctor": "zos",
+        "label": "prema Zakonu o šumama"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every payment of a kind of revenue of tačka 5.8.2.: the table lists the kinds of the section, and tač. 1.1 says the rulebook prescribes the manner of payment of public revenues",
+    "evidence": {
+      "article": "čl. 5.8 st. 2",
+      "quote": "5.8.2. Vrste zaostalih naknada za šume su:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 5.8 st. 3",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-3",
+      "given": [
+        [
+          "kind",
+          "r1",
+          "rbr. 1."
+        ]
+      ],
+      "when": [],
+      "out": "s2080",
+      "evidence": "5.8.3. Prihod iz tačke 5.8.2. rbr. 1. ovog pravilnika uplaćuje se: 20% iznosa na račun budžeta Federacije i 80% iznosa na račun budžeta kantona prema sjedištu obveznika."
+    },
+    {
+      "cite": "čl. 5.8 st. 4",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-4",
+      "given": [
+        [
+          "kind",
+          "r2",
+          "rbr. 2. i 9."
+        ]
+      ],
+      "when": [],
+      "out": "kant",
+      "evidence": "5.8.4. Prihod iz tačke 5.8.2. rbr. 2. i 9. ovog pravilnika uplaćuje se na račun budžeta kantona prema sjedištu obveznika.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r9",
+              "rbr. 2. i 9."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.4. Prihod iz tačke 5.8.2. rbr. 2. i 9. ovog pravilnika uplaćuje se na račun budžeta kantona prema sjedištu obveznika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.8 st. 5",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-5",
+      "given": [
+        [
+          "kind",
+          "r3",
+          "rbr. 3. i 5."
+        ]
+      ],
+      "when": [],
+      "out": "s4060",
+      "evidence": "5.8.5. Prihodi iz tačke 5.8.2. rbr. 3. i 5. ovog pravilnika uplaćuje se 40% iznosa na račun budžeta Federacije i 60% iznosa na račun budžeta kantona prema sjedištu obveznika.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r5",
+              "rbr. 3. i 5."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.5. Prihodi iz tačke 5.8.2. rbr. 3. i 5. ovog pravilnika uplaćuje se 40% iznosa na račun budžeta Federacije i 60% iznosa na račun budžeta kantona prema sjedištu obveznika."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.8 st. 6",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-6",
+      "given": [
+        [
+          "kind",
+          "r4",
+          "rbr. 4."
+        ]
+      ],
+      "when": [],
+      "out": "s115",
+      "evidence": "5.8.6. Prihod iz tačke 5.8.2. rbr. 4. ovog pravilnika uplaćuje se 1% iznosa na račun budžeta Federacije, 1% iznosa na račun budžeta kantona prema sjedištu obveznika i 5% iznosa na račun budžeta jedinica lokalne samouprave."
+    },
+    {
+      "cite": "čl. 5.8 st. 7",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-7",
+      "given": [
+        [
+          "kind",
+          "r6",
+          "rbr. 6., 7. i 8."
+        ]
+      ],
+      "when": [],
+      "out": "fed",
+      "evidence": "5.8.7. Prihod iz tačke 5.8.2. rbr. 6., 7. i 8. ovog pravilnika uplaćuje se na račun budžeta Federacije.",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r7",
+              "rbr. 6., 7. i 8."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.7. Prihod iz tačke 5.8.2. rbr. 6., 7. i 8. ovog pravilnika uplaćuje se na račun budžeta Federacije."
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r8",
+              "rbr. 6., 7. i 8."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.7. Prihod iz tačke 5.8.2. rbr. 6., 7. i 8. ovog pravilnika uplaćuje se na račun budžeta Federacije."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 5.8 st. 8",
+      "norm": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine#cl-5.8-8",
+      "given": [
+        [
+          "kind",
+          "r10",
+          "rbr. 10. do 15."
+        ]
+      ],
+      "when": [],
+      "out": "zos",
+      "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)",
+      "or": [
+        {
+          "given": [
+            [
+              "kind",
+              "r11",
+              "rbr. 10. do 15."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r12",
+              "rbr. 10. do 15."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r13",
+              "rbr. 10. do 15."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r14",
+              "rbr. 10. do 15."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)"
+        },
+        {
+          "given": [
+            [
+              "kind",
+              "r15",
+              "rbr. 10. do 15."
+            ]
+          ],
+          "when": [],
+          "evidence": "5.8.8. Prihod iz tačke 5.8.2. rbr. 10. do 15. ovog pravilnika uplaćuje se prema Zakonu o šumama (\"Službene novine Federacije BiH\", broj 20/02, 29/03 i 37/04)"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "One payment order names one account (tač. 10.2), so two destinations for one kind clash (Outcomes.exact).",
+    "Only the payment rules ('uplaćuju se') are rules here; the distribution rules of the section are outside.",
+    "The shares of 5.8.6 (1% + 1% + 5% of the amount) are compared with the Zakon o šumama by MH-699 (gap); here only which payment point reaches which kind is searched."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}
