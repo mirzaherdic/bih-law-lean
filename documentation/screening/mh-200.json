@@ -1,0 +1,222 @@
+{
+  "issue": "MH-200",
+  "kind": "sweep",
+  "title": "Find candidates: Srednjobosanski kanton Zakon o prostornom uređenju (11/14, 1/25) and Zakon o građenju (10/14, 1/25) within each act, against each other and against the FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24), Zakon o upravnom postupku, Zakon o inspekcijama and the state Zakon o javnim nabavkama",
+  "date": "2026-12-20",
+  "acts": [
+    {
+      "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+      "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-srednjobosanski/zakon-o-gradjenju",
+      "fingerprint": "03028e96ea4d089f34128ecc9b28a89ddbb0b6b618b981d338416e852fb26148",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "provisions": [
+          "ZPU: the whole act, čl. 1–120 (subject čl. 1, definitions čl. 2 and transitional and final provisions čl. 112–120 read first)",
+          "ZG: the whole act, čl. 1–84 (subject čl. 1, definitions čl. 2 and transitional and final provisions čl. 81–84 read first)",
+          "ZPU čl. 1–57 against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 1–33, 111–118 and the state Zakon o javnim nabavkama čl. 10–10d",
+          "ZPU čl. 58–111 and ZG čl. 1–84 against FBiH čl. 30–118, FBiH Zakon o upravnom postupku čl. 1–13, 67, 216–228 and FBiH Zakon o inspekcijama čl. 1–3, 136–140; ZPU and ZG against each other (consent, location information, permit, solar panels 1/25)"
+        ],
+        "findings": [
+          "BIH-0766",
+          "BIH-0767",
+          "BIH-0768",
+          "BIH-0769",
+          "BIH-0770",
+          "BIH-0771"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "whole_act": true,
+        "note": "Every article of both acts read pairwise for norms whose situations overlap, against each other and against the federal provisions that bind the canton (four ranges by helper sessions of MH-200, every lead reread here against the articles). Six conflicts: own-needs roof solar panels over 23 kW, no consent issued (ZPU čl. 60 st. 4 tač. b, 1/25) vs consent required as the permit (ZG čl. 31 st. 1 tač. n, st. 2, 4, čl. 50 st. 2, čl. 54 st. 3, 1/25), BIH-0766; the three-year building ban (ZPU čl. 35 st. 4) vs FBiH čl. 23 st. 4 (two years), BIH-0767; the shortened amendment procedure (ZPU čl. 43 st. 2–3) vs FBiH čl. 23 st. 5, čl. 29 st. 3, BIH-0768 (twin of BIH-0722); the professional exam (ZG čl. 23 st. 1, ZPU čl. 14) vs FBiH čl. 30 st. 3, BIH-0769 (twin of BIH-0550/0656/0696/0721/0752); connection of unpermitted buildings to the networks (ZG čl. 45 st. 2) vs FBiH čl. 100 st. 2 (criminal offence), BIH-0770; the Prostorni plan BiH 1981–2000 ceasing with the cantonal plan (ZPU čl. 113) vs FBiH čl. 115 st. 1, BIH-0771. The leads weighed and dropped (solar panels up to 23 kW, competence boundaries against FBiH čl. 38/40/44 as in MH-155/164/173/182/191, appeal routes covered by ZUP, the Kantonalni zavod as maker, advertising panels against čl. 42, trial operation, the audit report, compatible deadlines, mechanical references) and the twin table are in the leads file."
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZG čl. 59 st. 4 with st. 2–3: the yes/no feature 'posjeduje odobrenje za građenje' (schedule sbk-zg-59)"
+        ],
+        "evidence": [
+          "scripts/discovery/schedules/sbk-zg-59.json",
+          "BihLaw/Discovery/SbkZg59.lean",
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "command": [
+          "\"$BIH_BURST_ROOT/bin/lake\" build",
+          "python3 scripts/discovery/run.py --search --only sbk-zg-59"
+        ],
+        "note": "Fresh Lean search over both assignments of the permit feature together with the day of building: the two raw collisions (st. 2 vs st. 3, st. 2 vs st. 4) are proved settled by lex specialis (the paragraphs' own 'Izuzetno od odredbi stava (2)'); no other collision. See threshold_grid."
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "ZPU čl. 67 st. 2–4 with ZG čl. 33–34 (which body issues the consent, location information and permit, by territory, significance, environmental permit, monument, detailed plan)",
+          "ZPU čl. 60 st. 4 with ZG čl. 31 st. 1 tač. n, st. 2–4, čl. 50 st. 2, čl. 54 st. 3 (solar regime by power, own needs, roof area; two acts)",
+          "ZPU čl. 70, 82, 103 and ZG čl. 37 st. 6–8, čl. 72 st. 4–7 (remedy by issuing body and inspector level)",
+          "ZG čl. 31 st. 1 tač. a–n with st. 2 and čl. 42, čl. 2 st. 15 (works needing a permit, a temporary permit, a consent or nothing)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "Category-shaped but not taken by a schedule: the competence lists rest on open terms ('u znatnoj mjeri', a Government regulation, 'nadležno Ministarstvo'); the solar regime spans two acts (one act per schedule) and its power measure is in kW, not a unit the grid takes; the remedy rules turn on first or second instance and on ZUP, a reading; čl. 31 sorts works by m2, m3 and m bounds (units not taken) and kinds whose outcomes (a permit, a consent, nothing) are of different kinds. Read instead: BIH-0766, BIH-0772 and the dropped leads (leads file). Not searched by a tool, so nothing is said here about a defect."
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZG čl. 59 st. 2–4: land-register entry of a building without a use permit by the day it was built ('do 23. maja 1974.', 'poslije 23. maja1974 a do 31. decembra 1991.', unit 'dan od 1.1.1900') and the building-permit feature (schedule sbk-zg-59)"
+        ],
+        "evidence": [
+          "scripts/discovery/schedules/sbk-zg-59.json",
+          "BihLaw/Discovery/SbkZg59.lean",
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "command": [
+          "\"$BIH_BURST_ROOT/bin/lake\" build",
+          "python3 scripts/discovery/run.py --search --only sbk-zg-59"
+        ],
+        "note": "Fresh Lean search: raw collisions st. 2 vs st. 3 (day 0, no permit) and st. 2 vs st. 4 (24. 5. 1974, permit), both verdict settled (settled_c59_2_c59_3, settled_c59_2_c59_4 in BihLaw/Discovery/SbkZg59.lean), as the paragraphs say ('Izuzetno od odredbi stava (2)'); st. 3 and st. 4 have one outcome and never clash. No gap domain (st. 2 is the general rule). st. 5–6 are in the schedule's outside."
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "power in kW: ZPU čl. 60 st. 4 tač. a ('do i uključivo 23 kW') against ZG čl. 31 st. 1 tač. n, čl. 50 st. 2, čl. 51, čl. 54 st. 3, čl. 81 st. 2 ('preko 23 kW'); ZPU čl. 59 tač. b–c (30 MW, 110 kV)",
+          "areas, volumes, heights: ZG čl. 2 st. 15 (2 m²), čl. 22 st. 5 (400 m2), čl. 31 st. 1 tač. e–h, k (0,8 m, 12 m2, 10 m3); ZPU čl. 59 tač. c (2.000 ha, 100 ha, 2.000.000 m3), čl. 76 st. 2 (2 m²)",
+          "fine ranges 'od … do … KM' of ZPU čl. 109–110 and ZG čl. 74–80"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "kW, MW, kV, m2, m3, m and ha are not units run.py takes, and units are never converted; the solar thresholds sit in two acts (one act per schedule); a fine 'od X do Y KM' is a range with a floor, while a bound outcome takes only a ceiling. Read by hand: on power alone the two laws meet exactly at 23 kW (complementary), the clash being own needs (BIH-0766); the 2 m² and 12 m2 advertising-panel rules are settled (čl. 31 departs from čl. 30, čl. 42 names the kind of permit); the 400 m2 exemption covers the whole sentence of čl. 22 st. 5; overlapping fines fall on different persons. Not searched by a tool, so nothing is said here about a defect."
+      },
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "the rest of both acts"
+        ],
+        "note": "Apart from the provisions above, no two rules sort cases on one measure against constant thresholds: counts and periods are the single condition of one rule (ZPU čl. 2 tač. i, 30.000 and 10.000 inhabitants; čl. 35 st. 4, three years, against FBiH čl. 23 st. 4 in another act: BIH-0767; čl. 44 st. 3, two years; čl. 114 st. 1–2, end of 2015; ZG čl. 9 st. 2, five years; čl. 56 st. 4, 12 months), experience floors in qualifications (ZPU čl. 99 st. 2–3; ZG čl. 19–22, 28 st. 2, 52 st. 6, 65 st. 4), or deadlines that are outcomes, not conditions (ZPU čl. 38, 41 st. 3, 9, 11, 12, 65, 70, 73, 77, 82, 84, 103, 104, 112, 119; ZG čl. 18 st. 6, 8, 35 st. 5, 37, 42 st. 3, 43 st. 3, 44, 45 st. 3, 46, 52, 54 st. 1, 69, 72, 82). The public debate of ZPU čl. 41 st. 5 (60–90, 30–60, 30 days by kind of document) against FBiH čl. 29 st. 3 (three months) is two acts and ceilings in different units (leads file)."
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "every cross-reference of both acts, those MH-199 recorded as printed (ZPU čl. 26 st. 2, 27 st. 1, 53, 56 st. 1, 65 st. 3, 76 st. 3, 80 st. 1, 92 st. 2, 104 st. 1, 106 st. 4; ZG čl. 24 st. 8, 31 st. 1 tač. m, 39 st. 2, 53, 54 st. 5, 67 st. 3, 68 st. 1 tač. d, 71 st. 7, 72 st. 3, 74 st. 1 tač. m, 76 st. 1 tač. c–e, l, 78 st. 1 tač. e, 79, 80) and the others (ZPU čl. 39 st. 2, 63, 79 st. 2, 102 st. 1, 110; ZG čl. 34)",
+          "every condition joined by 'i' / 'ili' or by a relative clause (ZPU čl. 2 tač. i, čl. 8, 17, 27 st. 1, 51, 59, 60 st. 4, 62, 67, 85, 90; ZG čl. 2 st. 1, 20, čl. 22 st. 5, 31, 32, 54 st. 2–6, 59 st. 3–6, 62, 70 st. 1)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "Read for conditions that can never hold together and references that leave a rule without a case. None: ZG čl. 76 st. 1 tač. l (LINT-00115) keeps its case in its own words ('ako ne sastavi završni izvještaj'); ZG čl. 34 read distributively (and even conjunctively not empty); ZG čl. 59 st. 6's evidence list does not add a permit condition to st. 3; ZPU čl. 102 st. 1 and ZPU čl. 17 tač. e / čl. 27 st. 1 keep cases; ZPU čl. 58 st. 2 tač. c ('Vojske Federacije') is not dead on its formal conditions (a fact outside the text); 1/25 deleted nothing. The other references are mechanical and still name an object."
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "found",
+        "provisions": [
+          "ZG čl. 31 st. 2 (urban planning consent for every work without a building permit) with ZPU čl. 67 st. 4 (no consent in areas with a detailed planning document) and ZPU čl. 84 st. 1"
+        ],
+        "findings": [
+          "BIH-0772"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "In an area with a detailed planning document the consent the investor must obtain is not issued (a location information instead, tied to a building-permit request); recorded once as an impossible duty of ZG čl. 31 st. 2, with the doubt that 'urbanistička saglasnost' may be read loosely. Solar panels over 23 kW left out (later, special 1/25 texts)."
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "time limits and transitional periods: ZPU čl. 112 st. 1, 5, čl. 114 st. 1–2, čl. 116, čl. 119; ZG čl. 9 st. 2, 45 st. 3, 81, 82",
+          "documents to be enclosed or issued: ZG čl. 31 st. 3, čl. 32 st. 4, čl. 35 st. 2, čl. 51 st. 2, čl. 59 st. 3–6, čl. 62 st. 3; ZPU čl. 65, 73, 80 st. 2",
+          "duties of bodies: ZPU čl. 114 st. 2 (the Kanton's urban plan of its seat) with čl. 28; ZPU čl. 80–82; ZG čl. 52, 54 st. 1"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "Read for duties some situation in their scope cannot meet. None besides BIH-0772: the 2014 periods run from 11/14 and 10/14 themselves and 1/25 wrote no period (no BIH-0440/0569 shape); ZG čl. 31 st. 3 (the existing building's use permit) is a condition of the consent route, not a duty; ZG čl. 32 st. 4 rests on open compliance words ('u skladu s'); ZPU čl. 114 st. 2 read as bringing the plan about (FBiH čl. 7 tač. 6; čl. 28 st. 1, 3); the duties to issue location information of both bodies (ZPU čl. 82 st. 1) and the Ministry's use permit (ZG čl. 54 st. 1) can each be met."
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZPU čl. 2 tač. a–v (24 definitions), čl. 9 st. 3, 5, čl. 10 st. 1–2, čl. 29, 59, 60 st. 2–3, 62, 85 st. 3",
+          "ZG čl. 2 st. 1–27 (27 definitions, 18 of them read by hand: the tool reads 9), čl. 18 st. 1, čl. 19 st. 1, čl. 21 st. 3, čl. 22 st. 1"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju corpus/canton-srednjobosanski/zakon-o-gradjenju"
+        ],
+        "whole_act": true,
+        "note": "39 definitions found by the tool (30 ZPU, 9 ZG), 27 aliases, one circle, no same-term pair; the other ZG definitions read by hand. Circle D008 ('naseljeno mjesto' mentions itself descriptively): harmless. Same-scope pairs found by reading: ZG 'investitor' (čl. 2 st. 9 vs čl. 18 st. 1; čl. 75 st. 1 applies it to the builder for an unknown buyer): satisfiable and determined, the rejected BIH-0419 shape; 'projektant' (čl. 2 st. 19 vs čl. 19 st. 1): čl. 19 st. 1 the individual designer's qualification (st. 4 'u smislu stava (1)'), and the register of čl. 2 st. 19 an outside open term; 'revident' (čl. 2 st. 24 vs čl. 22 st. 1): a label and a rule on who audits; ZPU 'uređeno građevinsko zemljište' (čl. 2 tač. lj vs čl. 85 st. 3) and 'naselje', 'naseljeno mjesto' (čl. 2 tač. g–h vs čl. 10 st. 1–2): one meaning satisfies both. ZPU and ZG 'građevina' are definitions of two acts (controls). No defect."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "domain ZPU čl. 1 st. 1 (planning principles and organisation, planning documents, their content, making and adoption, implementation, supervision, penal provisions)",
+          "domain ZG čl. 1 (technical documentation, building, the building and use permit procedures, supervision and maintenance, technical properties, the bodies, penal provisions)",
+          "ZPU čl. 58–84 (consent, location information), čl. 98–106 (inspection), čl. 112–120; ZG čl. 30–42, 50–59, 64–73, 81–84"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "Read for a case of the express domains no norm gives an outcome for. None: every consent goes to the Ministry under ZPU čl. 67 st. 2 or to the municipal service under st. 3, location information to both bodies (čl. 80 st. 1, 82 st. 1; an outcome, if a doubled one), the permit to the Ministry for its cases (ZG čl. 34) and otherwise to the municipal service (čl. 33); every administrative decision without an appeal clause has one under ZUP čl. 11 and 222–224; ZG čl. 72 st. 6 routes inspector appeals and ZUP čl. 223 st. 3 the rest; the validity of plans made under the earlier law (ZPU čl. 117) is not in the express domain. The use permit route missing for čl. 31 works and old buildings leaves their use governed (by the ban of ZG čl. 50 st. 1), so it is not a gap."
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "found",
+        "provisions": [
+          "ZPU čl. 113 (the Prostorni plan BiH 1981–2000 ceases with the cantonal plan) against FBiH čl. 115 st. 1"
+        ],
+        "findings": [
+          "BIH-0771"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "A transitional clause of the canton ending an old plan's application while the federal transitional clause keeps it until the federal plan: BIH-0771 (both govern from the adoption of the cantonal plan to that of the federal plan)."
+      },
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "the amending laws 1/25 (ZPU čl. 60 st. 4, čl. 116; ZG čl. 31 st. 1 tač. n, st. 3–4, čl. 50 st. 2, čl. 51, čl. 54 st. 3, čl. 81 st. 2) against the 2014 texts",
+          "ZPU čl. 112–120 (11/05 ceasing, plans in force, periods), ZG čl. 81–84 (11/05 ceasing), ZG čl. 59 st. 3–4 (1974, 1991)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-200-sbk-spatial-planning.md"
+        ],
+        "note": "Read for norms that may not govern at the same time. The pairs of the findings govern together: BIH-0766 is 1/25 text on both sides, in force the same day (14. 1. 2025); BIH-0772 sets 10/14 against 11/14, both in force since 2014 (the issues' days are not printed, the laws were adopted the same day); BIH-0767, 0768, 0769 and 0770 set 2014 texts no amending law touched against the FBiH law in force. 'ovog Zakona' in ZPU čl. 116 and ZG čl. 81 st. 2 (1/25 texts) read as the amending law, either reading giving an outcome. Neither act carries a validity block in meta.json, so no generated validity module was used."
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "not_applicable",
+        "note": "No several duties on parts of one whole: the technical-inspection commission (ZG čl. 52 st. 5–8: one member per kind of works, qualifications, an incompatibility), the expert-assessment commission (ZPU čl. 112 st. 2–3) and the plan council (ZPU čl. 37 st. 5, fields with no counts) have one composition rule each with no shares or quotas to sum; the start-of-works notices (ZG čl. 18 st. 6, čl. 46 st. 1) and the change-of-investor duties (čl. 18 st. 8, čl. 43 st. 3) are duties of one person met by one conduct, read under semantic."
+      }
+    ]
+  }
+}

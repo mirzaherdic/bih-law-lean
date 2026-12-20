@@ -6312,6 +6312,114 @@
       }
     },
     {
+      "schedule": "sbk-zg-59",
+      "pair": [
+        "čl. 59 st. 2",
+        "čl. 59 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "odobrenje": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkZg59",
+        "theorem": "BihLaw.Discovery.SbkZg59.settled_c59_2_c59_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "SBK Zakon o građenju čl. 59 st. 2–4: čl. 59 st. 2 and čl. 59 st. 3 both apply at dan izgradnje građevine = 0 dan od 1.1.1900 (odobrenje = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+            "article": "čl. 59 st. 2",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+            "quote": "Građevina za koju nije izdana upotrebna dozvola ne može se upisati u zemljišne knjige."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+            "article": "čl. 59 st. 3",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+            "quote": "Izuzetno od odredbi stava (2) ovoga člana, građevine izgrađene do 23. maja 1974. godine mogu se upisati u zemljišnu knjigu na osnovu isprave, izdate od nadležnog organa za prostorno uređenje, kojom se potvrđuje da je građevina izgrađena prije utvrđenog roka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-zg-59: at dan izgradnje građevine = 0 dan od 1.1.1900 (odobrenje = false) both čl. 59 st. 2 and čl. 59 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 59 st. 3 is strictly narrower): not a candidate. Readings taken as input: Every situation is a building for which no use permit was issued, the condition of čl. 59 st. 2 ('Građevina za koju nije izdana upotrebna dozvola'), so that condition holds in every situation and is the situation type, not a feature; st. 3 and st. 4 are written as exceptions to st. 2 and so concern the same buildings. The day of building is counted in whole calendar days from 1. 1. 1900; 'do 23. maja 1974.' includes that day (le 27170), 'poslije 23. maja1974' excludes it (gt 27170) and 'do 31. decembra 1991.' includes the last day (le 33601). The printed '23. maja1974' (no space) is read as the date 23. 5. 1974 (corpus notes, MH-199). The outcomes exclude each other for one building (Outcomes.exact): st. 2 forbids the entry ('ne može se upisati'); st. 3 and st. 4 allow it on the document of the spatial planning authority ('mogu se upisati'), each 'Izuzetno od odredbi stava (2)', an express exception that the grid's priority verdict (lex specialis on conditions) should confirm. st. 3 names no building-permit condition; st. 4 does ('uz uvjet da posjeduje odobrenje za građenje'). The document's evidence list of st. 6 (which names the building permit among the proofs 'kojom se potvrđuje da su ispunjeni uvjeti iz prethodnih stavova') is read as proving the conditions of each paragraph, not as adding a permit condition to st. 3. Not modelled: čl. 59 st. 5 (a procedure for buildings that departed from their permit, not an outcome on the entry; the departure is a fact the schedule does not model); čl. 59 st. 6 (the procedure and proofs for the document of st. 3, not a rule on the entry).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "sbk-zg-59",
+      "pair": [
+        "čl. 59 st. 2",
+        "čl. 59 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "odobrenje": true
+        },
+        "point": [
+          27171
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkZg59",
+        "theorem": "BihLaw.Discovery.SbkZg59.settled_c59_2_c59_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "SBK Zakon o građenju čl. 59 st. 2–4: čl. 59 st. 2 and čl. 59 st. 4 both apply at dan izgradnje građevine = 27171 dan od 1.1.1900 (odobrenje = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+            "article": "čl. 59 st. 2",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+            "quote": "Građevina za koju nije izdana upotrebna dozvola ne može se upisati u zemljišne knjige."
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+            "article": "čl. 59 st. 4",
+            "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+            "quote": "Izuzetno od odredbi spomenutog stava (2) ovoga člana, građevine izgrađene poslije 23. maja1974 a do 31. decembra 1991. godine, uz uvjet da posjeduje odobrenje za građenje mogu se upisati u zemljišnu knjigu na osnovu isprave, izdate od nadležnog organa za prostorno uređenje kojom se potvrđuje da je građevina izgrađena u utvrđenom razdoblju."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-zg-59: at dan izgradnje građevine = 27171 dan od 1.1.1900 (odobrenje = true) both čl. 59 st. 2 and čl. 59 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 59 st. 4 is strictly narrower): not a candidate. Readings taken as input: Every situation is a building for which no use permit was issued, the condition of čl. 59 st. 2 ('Građevina za koju nije izdana upotrebna dozvola'), so that condition holds in every situation and is the situation type, not a feature; st. 3 and st. 4 are written as exceptions to st. 2 and so concern the same buildings. The day of building is counted in whole calendar days from 1. 1. 1900; 'do 23. maja 1974.' includes that day (le 27170), 'poslije 23. maja1974' excludes it (gt 27170) and 'do 31. decembra 1991.' includes the last day (le 33601). The printed '23. maja1974' (no space) is read as the date 23. 5. 1974 (corpus notes, MH-199). The outcomes exclude each other for one building (Outcomes.exact): st. 2 forbids the entry ('ne može se upisati'); st. 3 and st. 4 allow it on the document of the spatial planning authority ('mogu se upisati'), each 'Izuzetno od odredbi stava (2)', an express exception that the grid's priority verdict (lex specialis on conditions) should confirm. st. 3 names no building-permit condition; st. 4 does ('uz uvjet da posjeduje odobrenje za građenje'). The document's evidence list of st. 6 (which names the building permit among the proofs 'kojom se potvrđuje da su ispunjeni uvjeti iz prethodnih stavova') is read as proving the conditions of each paragraph, not as adding a permit condition to st. 3. Not modelled: čl. 59 st. 5 (a procedure for buildings that departed from their permit, not an outcome on the entry; the departure is a fact the schedule does not model); čl. 59 st. 6 (the procedure and proofs for the document of st. 3, not a rule on the entry).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "sbk-zps-101",
       "pair": [
         "čl. 101 st. 2 tač. b 1",
