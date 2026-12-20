@@ -393,6 +393,19 @@ class Mh548(unittest.TestCase):
         self.assertTrue(run.validate(t))
 
 
+class Mh167(unittest.TestCase):
+    """MH-167: the dative 'dužem od'/'kraćem od' (a prison term 'u trajanju dužem od tri mjeseca') as counted
+    endpoints, with a negative control."""
+
+    def test_dative_duration_endpoints(self):
+        self.assertEqual(run.counted_endpoint("kazne zatvora u trajanju dužem od "), "gt")
+        self.assertEqual(run.counted_endpoint("kazne zatvora u trajanju kraćem od "), "lt")
+        self.assertEqual(run.counted_endpoint("u trajanju ne dužem od "), "le")
+        self.assertIsNone(run.counted_endpoint("kazne zatvora u trajanju "))
+        q = "u trajanju dužem od tri mjeseca, odnosno u trajanju kraćem od tri mjeseca"
+        self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")],
+                         [(3, "gt"), (3, "lt")])
+
 class Mh714(unittest.TestCase):
     """MH-714: mass and volume counted in their own units (kg, tona, litra), items numbered '1.' and their lettered
     sub-items ('čl. 10 tač. 1 c'), and the upper end of a range 'od 50 - 100 t'; each with a negative control."""

@@ -426,14 +426,15 @@ POSTFIX_ENDPOINT = re.compile(r"(?:\s+[a-zčćšđž]+){0,3}?\s+i\s+(više|duže
 def counted_endpoint(before: str) -> str | None:
     """The endpoint the words just before a count give (MH-525): 'najmanje', 'ne manje od' (ge); 'najviše', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
-    'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le)."""
+    'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
+    mjeseca', MH-167) like 'duže od'/'kraće od'. 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le)."""
     w = norm_ws(before.lower())
     if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
         return endpoint(before)
     pats = [("ge", r"(^|\s)najmanje$"),
             ("le", r"(^|\s)najviše$"),
-            ("gt", r"(^|\s)(duž[iae]|starij[iaeu]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
-            ("lt", r"(^|\s)(krać[iae]|mlađ[iaeu]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("gt", r"(^|\s)(duž(?:[iae]|em)|starij[iaeu]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ[iaeu]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$"),
