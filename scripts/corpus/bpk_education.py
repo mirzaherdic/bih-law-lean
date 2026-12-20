@@ -257,6 +257,15 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
     body = [part for line in body for part in re.split(r"(?<=[.;,]) (?=([а-шђјљњћџ])\1\) )", line)
             if part is not None and not re.fullmatch(r"[а-шђјљњћџ]", part)]
     body, kept, divided = decide_hyphens(body, hyphens, words, compounds_seen, act)
+    # Words the gazette breaks at a line end with no hyphen ('сту' / 'дената', 'ЕЦ' / 'ТС'), or whose letters the text
+    # layer spaces apart ('образо вања'), read on the page: the space is taken out (whitespace only)
+    respaced = []
+    for words, count in act.get("spaces", ()):
+        found = sum(line.count(words) for line in body)
+        if found != count:
+            raise SystemExit(f"{act['title']}: {words!r} found {found} times, expected {count}")
+        body = [line.replace(words, words.replace(" ", "")) for line in body]
+        respaced.append(words)
     for wrong, right in act.get("fixes", ()):
         if sum(line.count(wrong) for line in body) != 1:
             raise SystemExit(f"{act['title']}: {wrong!r} not found once")
@@ -269,7 +278,7 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
     if problems:
         raise SystemExit(f"{act['title']}: {problems[:5]}")
     return articles, {"dropped": dropped + masthead + drop, "joined": joined, "kept": kept, "divided": divided,
-                      "suffixed": suffixed, "looked": looked, "first_part": first_part,
+                      "suffixed": suffixed, "looked": looked, "first_part": first_part, "respaced": respaced,
                       "split_paragraphs": split_paragraphs}
 
 
@@ -403,7 +412,9 @@ def build(slug: str, offline: bool) -> int:
             "are left out.",
             f"Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list "
             f"labels ({report['looked']} letters in the issue; bpk_education.look_alikes).",
-            f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])}).",
+            f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])})."
+            + (" Words the gazette breaks at a line end without a hyphen, or whose letters the text layer spaces apart, "
+               "read as one word: " + ", ".join(f"'{w}'" for w in report["respaced"]) + "." if report["respaced"] else ""),
             f"Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it "
             f"joins the two words of a compound ({len(report['kept'])}: " + ", ".join(report["kept"])
             + f") and dropped where it divides a word ({len(report['divided'])}).",
@@ -449,23 +460,41 @@ ACTS.update({
         # čl. 104: the sentence on the responsible person printed on its own line after item ј), which ends without a
         # full stop ('(члан 55. и 59.)'), so the layout step joins it to the item
         "split": (("(члан 55. и 59.)", "За прекршаје из претходног"),),
+        "spaces": (("људс ких", 1), ("образо вања", 1)),
         # hyphens at line ends the issue's own words leave open, read on the page
         "compounds": ("Босанско-подрињском", "одгојно-образовног"),
         "divided": ("задржа-ти", "квалитет-но", "одвија-ње", "под-стичу", "прописа-но", "распоред-ити", "сјед-ишта",
                     "ужива-ју", "узев-ши"),
-        "notes": [], "check": "",
+        "notes": [
+            "Applying 9/20 (Serbian edition, Cyrillic; 'Закон о измјенама и допуни Закона о основном одгоју и образовању', item 562; in force on the eighth day after publication on 24. 7. 2020): čl. 1 (čl. 28: new st. (6), '„online“ настава'), čl. 2 (čl. 30 replaced, title kept), čl. 3 (čl. 31 replaced, title kept); čl. 4 (entry into force) not applied. 9/20 sets most of its Cyrillic text with Latin look-alike letters, read as Cyrillic.",
+            "Applying 8/23 (Serbian, Cyrillic; item 587; in force on the eighth day after publication on 30. 6. 2023, applied from the school year 2023/24): čl. 1 (čl. 68 replaced, new title '(Документација и евиденција)'), čl. 2 (new čl. 68a, id čl. 68a; its st. (2) prints the items а) and б) inside the sentence, kept so), čl. 3 (čl. 88 replaced), čl. 4 (čl. 89 item ц) replaced; the new item ends in a full stop inside the list), čl. 5 (čl. 90 replaced, new title '(Именовање директора школе)'), čl. 6 (čl. 92: new item м) after л), printed without punctuation at its end; the former item љ) becomes н)), čl. 7 (čl. 94 st. (1): 'може разријешити' becomes 'дужан је року од 30 дана разријешити', as printed, without 'у'; new item к) after ј), the former к) becomes л)), čl. 8 (čl. 95 st. (1): 'чланом 98.' becomes 'чланом 94.'); čl. 9 (mandates of directors in office), čl. 10 (bylaws 2/17 cease to apply) and čl. 11 not applied.",
+            "Applying 6/25 (Croatian edition, Latin; 'Zakon o dopuni Zakona o osnovnom odgoju i obrazovanju', item 494; in force on the eighth day after publication on 4. 6. 2025, applied from the school year 2025/2026): čl. 1 (new čl. 26a '(Kurikulum)', in Croatian and Latin script as printed); čl. 2 not applied.",
+            "Correction 6/16 (item in 'ISPRAVKE', Assembly's secretary, 6. 6. 2016) concerns only the law 'objavljenom na latiničnom pismu' (the Bosnian edition): its čl. 113 is to read 'a primjenjuje se od početka školske 2016/2017. godine'. The Serbian edition read here already prints 'а примјењује се од почетка школске 2016/2017. године'; nothing to apply. Later acts cite the law as '5/16, 6/16, 9/20 i 8/23' (6/25) and '05/16, 06/16, 09/20, 08/23, 06/25' (2025 and 2026 bylaws).",
+            "Compared with the Bosnian edition in the same issue (pp. 856–894): same 113 articles and the same paragraph structure, except where the Serbian edition misprints a number (below) and lays some unnumbered sentences on lines of their own.",
+            "Kept as printed (Serbian edition): čl. 11 numbers its st. (4) and goes on with '(5) маће и страно …' inside the word 'домаће' (the paragraphs after it run (6)–(15); the Bosnian edition numbers (1)–(14)); čl. 105 numbers its first paragraph '(5)' and then '(2)'; čl. 102 st. (1) letters its last item 'х)' after 'е)'; čl. 98 st. (2) has a Latin 'q)' among the Cyrillic labels; čl. 92 lets 'љ)' follow 'л)' (relabelled н) by 8/23); čl. 67 st. (2) item ф) prints the grades 'vi до iX' in Latin letters; čl. 105 item ц) 'цне донесе'; čl. 6 st. (1) 'лие'; čl. 86 st. (4) 'навише'."],
+        "check": "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: 9/20 (item 562), 8/23 (item 587) and 6/25 (item 494), applied here, and the correction 6/16 (see the notes). The law 5/16 repealed the Zakon o osnovnom odgoju i obrazovanju 5/04, 6/09, 1/15 (čl. 112; the acts on a primary education law in the issues of 2009–2015 concern that earlier law). Later acts cite it as '5/16, 6/16, 9/20 i 8/23' (6/25) and '05/16, 06/16, 09/20, 08/23, 06/25' (2025–2026 bylaws). The Government's work programmes of 2024–2026 plan a new primary law (draft), not adopted in the issues read. Not checked: issues after 15/26.",
     },
     "zakon-o-srednjem-obrazovanju-i-odgoju": {
         "title": "Закон о средњем образовању и одгоју",
         "issue": "10/11", "item": "431", "key": "СРЕДЊЕМ ОБРАЗОВАЊУ", "expected": 183,
         "amendments": [("5/16", "СРЕДЊЕМ ОБРАЗОВАЊУ", 0), ("9/20", "СРЕДЊЕМ ОБРАЗОВАЊУ", 0),
                        ("4/24", "СРЕДЊЕМ ОБРАЗОВАЊУ", 0), ("6/25", "SREDNJEM", 0)],
+        # 5/16 čl. 6 deletes division VIII with its articles, without renumbering: kept with their titles, emptied
+        "repealed": {f"čl. {n}": {"by": "5/16 čl. 6", "footnote": (
+            "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише.")}
+            for n in range(70, 76)},
         # čl. 136 item в): 'члан IX.' / '(1). Устава …' at a line end, which the splitter reads as a paragraph '(1)'
         "rejoin": (("на које се односи члан IX.", "(1). Устава"),),
         "compounds": ("образовно-одгојног", "одгојно-образовног", "одгојно-образовном", "стручно-теоријску"),
         "divided": ("власти-ти", "дома-ће", "донесен-ом", "избор-ом", "опште-образовним", "осуђива-но", "пла-нови",
                     "под-стицања", "положен-им", "представља-ња", "примјерен-ог", "септе-мбру", "усмјерава-ња"),
-        "notes": [], "check": "",
+        "notes": [
+            "Applying 5/16 (Serbian edition, Cyrillic, printed first, the Bosnian edition after it; 'Закон о измјенама и допунама Закона о средњем образовању и одгоју', item 272; in force on the eighth day after publication on 28. 4. 2016): čl. 1 (čl. 4 st. (2): item б) 'општа гимназија' added, 'досадашња тачка б) постаје тачка ц)': the list was lettered in the Cyrillic order а)–д) and now runs а), б), ц), в), г), д)), čl. 2 (čl. 41 st. (1): 'од 25%' becomes 'од 20%'; st. (4) keeps 25%), čl. 3 (čl. 43 st. (2), (3), (5) replaced; the new st. (5) is printed under the number '(4)', the Bosnian edition prints '(5)'), čl. 4 (čl. 44 st. (1), (3)), čl. 5 (čl. 50 st. (3), (4)), čl. 6 (division VIII with čl. 70–75 deleted, without renumbering: the articles are kept with their titles and emptied, meta.json 'repealed'), čl. 7 (čl. 81 st. (1): '(4,00)' deleted), čl. 8 (čl. 85 st. (1)), čl. 9 (čl. 96 st. (2)), čl. 10 (čl. 100 st. (1): two changes), čl. 11 (čl. 110 st. (3) item б)), čl. 12 (čl. 114: st. (2) replaced, new st. (3)), čl. 13 (čl. 118: new st. (5), st. (5), (6) become (6), (7); the new st. (7) still cites 'тачке (5)', which now names the new st. (5)), čl. 14 (čl. 121 st. (3): 'дванаест' becomes 'девет'), čl. 15 (čl. 122 replaced with a new title), čl. 16 (čl. 123: words added in st. (1), st. (3) replaced, new st. (5)), čl. 17 (čl. 124 st. (4): 'професора' deleted with its comma), čl. 18 (čl. 126 st. (2): words added after 'послове'), čl. 19 (čl. 127 st. (1): the words from ', а у циљу провјере' deleted; 5/16 quotes them with 'стандард' where 10/11 prints 'стандарде'), čl. 20 (čl. 128 st. (2) item б): words added after 'примјене'), čl. 21 (čl. 133 st. (4)), čl. 22 (čl. 152: new st. (4)), čl. 23 (čl. 175 st. (1) and (4): words added at the end); čl. 24 not applied.",
+            "Applying 9/20 (Serbian, Cyrillic; item 564; in force on the eighth day after publication on 24. 7. 2020): čl. 1 (čl. 44: st. (3) replaced, new st. (8)), čl. 2 (čl. 48 replaced, title kept; the article had one unnumbered paragraph, now four); čl. 3 not applied.",
+            "Applying 4/24 (Serbian, Cyrillic; item 424; in force on the eighth day after publication on 30. 4. 2024): čl. 1 (čl. 58: st. (3), (4) replaced, new st. (5); 10/11 printed st. (4) as '4) У гимназији …' at the end of st. (3), which goes with st. (3)), čl. 2 (čl. 66 replaced, title kept), čl. 3 (čl. 67 replaced, new title '(Феријална пракса)'), čl. 4 (čl. 97: st. (1) replaced, st. (3) deleted, st. (4)–(6) become (3)–(5)), čl. 5 (čl. 108 replaced, new title '(Документација и евиденција)'), čl. 6 (new čl. 108a; it prints 'уп-отребом' with a hyphen inside a line, read 'употребом'), čl. 7 (new čl. 117a), čl. 8 (new čl. 129a, printed with no title); čl. 9 not applied.",
+            "Applying 6/25 (Croatian edition, Latin; 'Zakon o dopuni Zakona o srednjem obrazovanju i odgoju', item 496; in force on the eighth day after publication on 4. 6. 2025, applied from the school year 2025/2026): čl. 1 (new čl. 41a '(Kurikulum)', in Croatian and Latin script as printed); čl. 2 not applied. 3/26 and the bylaws of 2026 cite the law as '10/11, 05/16, 09/20, 04/24, 06/25'.",
+            "Kept as printed: čl. 26 st. (1) prints its lead-in as an item 'а) Школа престаје са радом:' and its items б)–ж); čl. 57 st. (1) prints 'з) школа посебне намјене (пол-' and goes on 'и) ицијска и друга школа), …' (the label и) inside the word 'полицијска'); čl. 62 numbers its two sentences '1)' and '2 )'; čl. 6 numbers st. '(12 )' with a space (not reached as st. 12); čl. 136 item в) 'члан IX.' / '(1). Устава …' at a line end (rejoined); čl. 145 numbers its last paragraph '(5)' again; čl. 181 numbers (1), (2), (3), (5); čl. 128 st. (2) has a Latin 'j)' among Cyrillic labels; čl. 18 st. (3) and čl. 38 letter in the Latin order (ц)) inside a law otherwise lettered in the Cyrillic order."],
+        "check": "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: 5/16 (item 272), 9/20 (item 564), 4/24 (item 424) and 6/25 (item 496), applied here. Each cites the ones before ('10/11' in 5/16, '10/11 и 5/16' in 9/20, '10/11, 5/16 и 9/20' in 4/24, '10/11, 5/16, 9/20 i 4/24' in 6/25), and 3/26 cites the law as '10/11, 05/16, 09/20, 04/24, 06/25'. The law 10/11 repealed the Zakon o srednjoj školi 5/04 (čl. 182). The Government's work programmes of 2024–2026 plan a new secondary law and amendments (drafts), not adopted in the issues read. Not checked: issues after 15/26.",
     },
     "zakon-o-visokom-obrazovanju": {
         "title": "Закон о високом образовању",
@@ -473,10 +502,15 @@ ACTS.update({
         "amendments": [],
         # čl. 34 st. (5): 'у тачкама а),' / 'б) и е) став (1)' at a line end, which the splitter reads as an item б)
         "rejoin": (("утврђених у тачкама а),", "б) и е) став (1)"),),
+        "spaces": (("ЕЦ ТС", 3), ("сту дената", 1), ("ди ректора", 1), ("нас тавне", 1), ("утврђе ним", 1),
+                   ("из међу", 1)),
         "compounds": ("умјетничко-наставна", "умјетничко-наставне"),
         "divided": ("већ-им", "високо-образовног", "врше-ни", "кре-дити", "надзори-ма", "наставља-ње", "поло-женим",
                     "положе-ним", "прилаго-ђавања", "уписа-ним", "уписа-ног", "успјешно-сти"),
-        "notes": [], "check": "",
+        "notes": [
+            "The law repeals the earlier Zakon o visokom obrazovanju ('2/10, 12/14 и 10/17', čl. 159 st. (1)); it enters into force on the eighth day after its publication (čl. 161).",
+            "Kept as printed: čl. 2 runs its definitions а)–з) and then аа)–нн) (the doubled labels follow the item before on the same line in the text layer and are put on lines of their own); 'IV ПОГЛАВЉЕ III' as the division title over čl. 35–39; misprints such as 'комиција' (čl. 2 фф)), 'недостаке' (čl. 22), 'драгим' (čl. 51, 72), 'секретер' (čl. 58), 'намање' (čl. 81), 'рецензет' (čl. 95); hyphens printed inside a line ('иденти-фиковане', 'предложе-их', 'еме-ритусу', 'успо-- стављању'); čl. 107 st. (8) 'ставка (6) овог чланка' in Croatian forms."],
+        "check": "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: none; 3/26 is the new law (it repeals 2/10, 12/14 and 10/17, the earlier law and its two amending laws, also found in the issues), and the bylaws of 2026 cite it as '3/26' (12/26). Not checked: issues after 15/26.",
     },
 })
 
