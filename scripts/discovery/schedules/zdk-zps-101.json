@@ -1,0 +1,253 @@
+{
+  "act_dir": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+  "act": "Zakon o policijskim službenicima Zeničko-dobojskog kantona",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "canton_name": "Zeničko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 4/14 – prečišćeni tekst, 2/18, 1/25, 16/25",
+  "version": "the corpus text of the consolidated 4/14 with 2/18, 1/25 and 16/25 applied (čl. 101 st. 2 as replaced by 16/25 čl. 1 st. 2)",
+  "id": "zdk-zps-101",
+  "module": "ZdkZps101",
+  "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): the increase of a police officer's annual leave by years of service (radni staž)",
+  "situation": {
+    "name": "LeaveIncrease",
+    "doc": "A police officer's annual leave for a year (čl. 101 st. 1), by the officer's service (ostvareni radni staž) in completed years, for the increase for service of st. 2 tač. a–h."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "ostvareni radni staž (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 101 st. 2 tač. a",
+        "quote": "za ostvareni radni staž od 3 do 5 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Increase",
+    "doc": "the number of working days by which st. 2 tač. a–h increase the base of 20 working days for service",
+    "values": [
+      {
+        "ctor": "d2",
+        "label": "2 radna dana"
+      },
+      {
+        "ctor": "d4",
+        "label": "4 radna dana"
+      },
+      {
+        "ctor": "d5",
+        "label": "5 radnih dana"
+      },
+      {
+        "ctor": "d6",
+        "label": "6 radnih dana"
+      },
+      {
+        "ctor": "d7",
+        "label": "7 radnih dana"
+      },
+      {
+        "ctor": "d9",
+        "label": "9 radnih dana"
+      },
+      {
+        "ctor": "d11",
+        "label": "11 radnih dana"
+      },
+      {
+        "ctor": "d12",
+        "label": "12 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of service: st. 2 increases the base 'prema sljedećim kriterijima', and its bands for service begin at 3 years (tač. a); below 3 years st. 2 gives no increase for service, which is an outcome (the base of 20 days), not a gap",
+    "evidence": {
+      "article": "čl. 101 st. 2",
+      "quote": "Polazni osnov za korištenje godišnjeg odmora od 20 radnih dana uvećava se prema sljedećim kriterijima:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 101 st. 2 tač. a",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d2",
+      "evidence": "za ostvareni radni staž od 3 do 5 godina - 2 radna dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. b",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d4",
+      "evidence": "za ostvareni radni staž od 5 do 7 godina - 4 radna dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. c",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d5",
+      "evidence": "za ostvareni radni staž od 7 do 10 godina - 5 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. d",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d6",
+      "evidence": "za ostvareni radni staž od 10 do 12 godina - 6 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. e",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d7",
+      "evidence": "za ostvareni radni staž od 12 do 15 godina - 7 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. f",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d9",
+      "evidence": "za ostvareni radni staž od 15 do 20 godina - 9 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. g",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d11",
+      "evidence": "za ostvareni radni staž od 20 do 25 godina - 11 radnih dana"
+    },
+    {
+      "cite": "čl. 101 st. 2 tač. h",
+      "norm": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona#cl-101-2.8",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d12",
+      "evidence": "za ostvareni radni staž preko 25 godina - 12 radnih dana"
+    }
+  ],
+  "readings": [
+    "Service (radni staž) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each band shares its upper end with the next band's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next band begins with the same number, removes every collision; the text does not say which it means (16/25 wrote the bands so, as the Posavski 17/25 and Tuzlanski 10/26 laws, BIH-0601, BIH-0685).",
+    "tač. h 'preko 25 godina' is above 25 (gt, MH-508); tač. g ends at 25 inclusive, so 25 years falls in tač. g only.",
+    "The outcome is the increase for service in working days; two different increases for one officer and year clash (Outcomes.exact): the bands for service are alternatives (an officer is in one band), not increases that add up, and each says by how much the base 'uvećava se'."
+  ],
+  "outside": [
+    {
+      "article": "čl. 101 st. 2 tač. i",
+      "quote": "za zaposlene sa VSS - 4 radna dana",
+      "status": "unsupported",
+      "why": "increases for education (tač. i–k), a category, not service; they add to the band for service, so they cannot clash with one; the sum against st. 1 is a computed value"
+    },
+    {
+      "article": "čl. 101 st. 2 tač. m",
+      "quote": "učešće u odbrambeno-oslobodilačkom ratu 12-18 mjeseci - 1 radni dan",
+      "status": "unsupported",
+      "why": "increases for months of participation in the war (tač. m–o), another measure, written as ranges '12-18', '18-30' and 'više od 30' with no endpoint words run.py reads for the first two; read: '12-18' and '18-30' share 18 months on an inclusive reading (1 or 2 days), the same question as the bands for service, recorded in the same finding's explanation, not apart"
+    },
+    {
+      "article": "čl. 101 st. 2 tač. p",
+      "quote": "za majke djece do 7 godina starosti - 3 radna dana",
+      "status": "unsupported",
+      "why": "an increase for mothers of a child up to seven, measured by the child's age, adding to the band"
+    },
+    {
+      "article": "čl. 101 st. 1",
+      "quote": "Policijski službenici imaju pravo na najmanje 20, a najviše 36 radnih dana plaćenog godišnjeg odmora",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the total leave, a computed sum (base plus the increases of st. 2); the grid does not take a computed value. Read: 20 + 12 + 4 + 3 + 3 = 42 exceeds 36 for a mother with VSS, more than 25 years of service and more than 30 months in the war; the ceiling is the more general rule, the increases the narrower ones, as in BIH-0065 (settled by lex specialis) and the Posavski zp-zps-108, so the pair is not recorded"
+    }
+  ],
+  "known": []
+}
