@@ -1,0 +1,396 @@
+{
+ "issue": "MH-167",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: find candidates in education: the seven education laws of the canton (osnovni odgoj i obrazovanje 10/20 … 5/25, srednje obrazovanje i odgoj 10/20 … 18/25, predškolski odgoj i obrazovanje 10/20 … 18/25, obrazovanje odraslih 9/15, 5/22, naučnoistraživački rad 14/17 … 18/25, visoko obrazovanje 21/21 … 14/25, Univerzitet u Tuzli 9/08 … 13/24) within each act, against each other and against the state framework laws on primary and secondary (18/03), secondary VET (63/08), preschool (88/07) and higher education (59/07, 59/09)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+   "fingerprint": "8040015b45721ddd86a3449703804246e4b4122dd7f095839b6430d00ed84dde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+   "fingerprint": "77db9d418665baf4e2674665bad0008930f9f2142b92c9e5df37b8c50ddf8e28",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "549aecc8dc9d2f61387a51e587f145d3c13f0766578da5341fa2cf82fcdb3e43",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+   "fingerprint": "7c2d120d93ef5c3b71347b55186ac353da8b8f6fcfc46e7acb9e8b269585f02a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+   "fingerprint": "ddfe8b88cf57e82afa2ebeaea335e3c9c4d0726225c496dff2004b78a51252bc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+   "fingerprint": "67cdf457bbd39ebdb775e4ce6e4ffb426eb605a13180c5eb23b4caf3c53bf57a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "090828da75b5683e90c0f8020dcde1da5d4682f23ef90c71762b25a80bf58583",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o osnovnom odgoju i obrazovanju čl. 1–156 (all)",
+     "Zakon o srednjem obrazovanju i odgoju čl. 1–185 (all)",
+     "Zakon o predškolskom odgoju i obrazovanju čl. 1–102 (all)",
+     "Zakon o visokom obrazovanju čl. 1–175 (all)",
+     "Zakon o Univerzitetu u Tuzli čl. 1–47 (all)"
+    ],
+    "findings": [
+     "BIH-0658",
+     "BIH-0659",
+     "BIH-0661",
+     "BIH-0662",
+     "BIH-0663",
+     "BIH-0664",
+     "BIH-0665",
+     "BIH-0666",
+     "BIH-0667",
+     "BIH-0668",
+     "BIH-0669",
+     "BIH-0670",
+     "BIH-0671",
+     "BIH-0672",
+     "BIH-0673",
+     "BIH-0674"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-preschool.md",
+     "documentation/leads/mh-167-tk-university.md",
+     "documentation/leads/mh-167-tk-higher.md",
+     "documentation/leads/mh-166-tk-education.md",
+     "documentation/leads/mh-697-tk-preschool.md",
+     "documentation/leads/mh-701-tk-university.md"
+    ],
+    "note": "Every entry of the five acts read in full, one reader per act, definitions, scope and the transitional and final articles first, with the amendment edit lists. Each act compared within itself, with the other TK education laws where they meet, and with the state framework law that binds the canton: 18/03 for the primary and secondary laws, 63/08 for vocational schools, 88/07 for the preschool law, 59/07 with 59/09 for the higher education and University laws (the Zakon o Univerzitetu u Tuzli also against the ZVO, whose čl. 173 st. 2 displaces the University law's contrary provisions: every collision with a 9/08 or 8/10 provision is taken as settled by it, BIH-0670 is kept because the ZVO words were written by 16/22). No FBiH framework law on education exists (cantonal competence). Every lead of the MH-166, MH-697 and MH-701 lead lists dispositioned in the MH-167 leads files. The session reread every proposed pair against the articles and recorded 16 conflicts; dropped on reading: primary čl. 87 st. 2–3 as a gap (the Zakon o radu čl. 96 st. 1 tač. b gives the employer a power over a worker unable to work, an outcome), primary čl. 134 st. 1 tač. б and а against čl. 40 st. 2 and čl. 39 st. 5 (the fines read through the provisions they cite), the rector's pension bar (ZVO čl. 52 st. 4 against framework čl. 18: the framework's eligibility words are not exhaustive), the University senate against the framework law separately (named in BIH-0670), preschool čl. 42 st. 5 against framework čl. 16 (cantonal competence over the programme's duration, an open term). Mechanical slips listed in the leads files, not recorded. The TK acts' own amending laws' transitional articles are not in corpus and were not read."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–62 (all; čl. 38 deleted)",
+     "Zakon o naučnoistraživačkom radu čl. 1–113 (all; čl. 21, 23, 24 deleted)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-697-tk-adult.md",
+     "documentation/leads/mh-697-tk-research.md"
+    ],
+    "note": "Every entry of both acts read, compared within each act, the adult education law with the TK primary and secondary laws where they meet (adult schooling, certificates; čl. 61 ends the school laws' adult-education provisions) and with the state 63/08 (its adult-training articles), the research law with the ZVO where they meet (titles, institutes, researchers). No state or FBiH framework law on adult education is in corpus. The closest pairs (adult čl. 13 st. 6 against čl. 58 st. 3: filing a request is not delivering programmes; secondary čl. 71 st. 4 against adult čl. 53 st. 2: settled by čl. 61 and specialis) are no conflict. Every MH-697 lead dispositioned."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "issue": "MH-730",
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu against the state framework law on scientific research (not in corpus)"
+    ],
+    "note": "The research law could not be compared with the state framework law on scientific research, which is not in corpus/; MH-730 ingests it and does the comparison (the waiting topics are listed in documentation/leads/mh-167-tk-adult-research.md)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "triage finite leads: ZVO čl. 31a st. 1, 3 (accreditation outcomes); secondary čl. 164 st. 1 tač. f; adult čl. 18 st. 1, čl. 29 st. 2 tač. a; research čl. 41 st. 1 tač. b, čl. 67 st. 1–2",
+     "primary čl. 61 st. 2–6 (grade and failing grades), čl. 9 st. 7; preschool čl. 90a, 91a (fines by addressee and date)"
+    ],
+    "note": "Triage leads read. Closed lists enumerated by hand by the readers (election periods, minimum conditions and titles against the framework, accreditation outcomes, progression by grade and failing grades, fine lists by addressee): where two lists differ they are recorded under semantic (BIH-0664, BIH-0665); otherwise each case has one outcome or the lists name rights, powers and contents, not categories two norms map to different values. ZVO čl. 31a: the Brčko BIH-0339 half-criteria case has an outcome here (st. 1 tač. a). No discovery features schedule was written, so this is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i obrazovanju čl. 57a st. 2–3 (length of a prison term: 'dužem od tri mjeseca', 'kraćem od tri mjeseca')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-pou-57a.json",
+     "BihLaw/Discovery/TkPou57a.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only tk-pou-57a"
+    ],
+    "note": "Fresh Lean search over the employees sentenced to a prison term, by its length in whole months: no overlap (text_overlaps_0); a gap at exactly three months (text_gaps_0). Read: not a gap of the act. Neither paragraph orders anything for a three-month term, and the general Zakon o radu (FBiH) does not end the contract either (čl. 94 tač. h: 'dužem od tri mjeseca'), but its čl. 96 st. 1 tač. b gives the employer a power to dismiss a worker who 'nije u mogućnosti da izvršava svoje obaveze iz radnog odnosa', and a power to decide is an outcome (defects.md); the preschool law's čl. 1 does not name the employees' status among the matters it governs. run.py was extended to read the dative 'dužem od'/'kraćem od' (test Mh167)."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "provisions": [
+     "Zakon o osnovnom odgoju i obrazovanju čl. 87 st. 2–3 ('у трајању дужем од три мјесеца' / 'краћем од три мјесеца')",
+     "Zakon o srednjem obrazovanju i odgoju čl. 105 st. 2–3 (the same words), čl. 5 st. 6 and 8 with čl. 69 st. 1 (age at enrolment: 'није старије од 17 година', 'старије од 18 година')"
+    ],
+    "note": "Grid-shaped (two paragraphs sorting the same persons by one measure), but printed in Cyrillic: run.py checks thresholds, endpoint words and unit words in Latin script only, so no schedule can be validated against the text. Read instead: the prison-term pairs have the same hole at exactly three months as the preschool čl. 57a (searched above) and are dropped for the same reason (Zakon o radu čl. 96 st. 1 tač. b; secondary čl. 117 st. 1); the enrolment ages leave pupils between 17 and 18 to čl. 69 st. 1, which gives them an outcome. No candidate."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "Zakon o visokom obrazovanju čl. 26 st. 2 ('ne može biti manji od jedne godine') with čl. 28 st. 2 ('ne može biti duži od šest mjeseci')",
+     "čl. 121 st. 1–3, 5 against the state Okvirni zakon čl. 5 (ECTS)",
+     "čl. 77 st. 4–5 with čl. 74 st. 1, 5–6 (years in the title)"
+    ],
+    "note": "The measure is the conduct the rule fixes (a remedy period the Ministry sets, the ECTS a programme carries), not a condition sorting cases, or the pair spans two legal orders: one schedule holds one act and version, and bounds on a chosen period are no threshold outcome the grid takes. Read by hand: čl. 26/28 disjoint (BIH-0666), čl. 121 st. 3 against framework čl. 5 (BIH-0667), čl. 77 st. 4–5 no collision over years 0–10 (early election possible, regular election at the period's end)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "triage groups: primary čl. 40 (percent), čl. 134 (amount); secondary čl. 46, 165; preschool čl. 57b st. 8, 72a st. 5; adult čl. 11, 26; research čl. 15, 57, 61, 78, 86, 100, 102; ZVO čl. 9, 23, 24, 27, 28, 36, 62, 91, 107, 109, 124, 130, 134; University law čl. 28; primary čl. 58 st. 2, čl. 39 st. 3–4, čl. 9 st. 7; preschool čl. 32 st. 1, čl. 37 st. 2"
+    ],
+    "note": "The other groups hold one rule per measure, fine ranges for different addressees (not thresholds on a situation), compensation amounts (70 % of pay during suspension), periods and counts that are outcomes, or bands that partition the cases (ZVO čl. 107 st. 2 grades, primary čl. 39 st. 3–4) or are an ordered list (primary čl. 58 st. 2, secondary čl. 78 st. 2 averages, read as the highest band reached). University čl. 20 st. 3 against ZVO čl. 63 st. 3–4 (vote majorities) is settled by ZVO čl. 173 st. 2. Nothing for a grid."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the seven acts, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-preschool.md",
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-167-tk-university.md",
+     "documentation/leads/mh-167-tk-higher.md"
+    ],
+    "note": "Read for conditions that can never hold together, conjunctions first (primary čl. 6 st. 3, 15, 21 st. 5, 61, 82–82a, 87, 88; preschool čl. 78 st. 3, 81 st. 2, 93 st. 3; research čl. 48 st. 2, 59 st. 2, 67 st. 2; adult čl. 13 st. 6; ZVO čl. 2 st. 1 tač. dd, 155 st. 6). Each can hold. Primary čl. 82a st. 1, which the 5/25 words empty through its exceptions, is not a dead rule (deadRule_exceptions). No dead rule."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the seven acts, every duty with a time limit or a precondition; the reading-lead list's event deadlines and the periods counted from an entry into force"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-preschool.md",
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-167-tk-university.md",
+     "documentation/leads/mh-167-tk-higher.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-tuzlanski/zakon-o-univerzitetu-u-tuzli corpus/canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "findings": [
+     "BIH-0660"
+    ],
+    "note": "No amending law wrote a period 'od dana stupanja na snagu ovog zakona' into any of the seven acts (the BIH-0556 pattern): every transitional period names the law it counts from (primary 9/15, 6/16, 14/18, 14/19; secondary 17/11 … 14/19; ZVO 7/16, 5/17, 15/19, 9/20, 17/21; preschool 12/09, 10/13; adult 9/15; research 14/17; University 9/08), and the reading-lead list marks them all unamended. Research čl. 110 st. 3 still lists '16. stav (3)', which 16/22 turned into a yearly decision of the Ministry: a stale reference (mechanical), not a duty an amending law wrote. Found: secondary čl. 63 st. 5 (difference subjects by 15 April of the current school year, for a transfer the act allows later), BIH-0660, on the literal reading. Open, not proposed (the amending law's text or date is not in corpus): ZVO čl. 155 st. 4–5 (studies to be finished by the end of 2020/2021, possibly written by 17/21), preschool čl. 66 st. 3 (a three-month competition deadline 5/22 added, for mandates ending soon after it)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "89 definitions (definitions.py): research čl. 2 st. 1 tač. a–z, čl. 3, 10, 26, 66; adult čl. 2 tač. a–t; primary čl. 4–6, 66, 93, 105; preschool čl. 7, 37, 38, 43, 46; secondary čl. 4, 5, 58, 111, 126; ZVO čl. 2, 7, 19, 31, 44, 62, 79, 80, 97"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih corpus/canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju corpus/canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-tuzlanski/zakon-o-univerzitetu-u-tuzli corpus/canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-167-tk-higher.md",
+     "documentation/leads/mh-167-tk-primary.md"
+    ],
+    "note": "definitions.py: 89 definitions, three circles and three same-scope pairs, all in the research and adult laws and the ZVO. C1 (osnovna/razvojna istraživanja) harmless: the mutual mentions are context, each kind has its own features. C2 ('osposobljavanje', adult čl. 2 tač. i) harmless, as MH-158 found for the Posavski twin: 'obrazovanje i osposobljavanje' is the generic pair, and the least meaning is the ordinary one. C3 ('Akademske slobode', ZVO čl. 7) satisfiable and determinate: st. 1 the institutions' freedoms, st. 2 each person's, used together. Same-scope pairs in the research law: 'istraživač' (čl. 2 tač. p, čl. 66 st. 2), 'naučnoistraživačka infrastruktura' (tač. c, čl. 10), 'naučnoistraživački rad' (tač. b, čl. 3 st. 1): the pairs coincide for every case the act decides, or differ only along open terms ('od vitalnog značaja', 'stvaralački') no rule turns on. Found by reading: 'naučnoistraživačka organizacija' defined twice (čl. 2 tač. q; čl. 26 st. 1 adds the Register), not recorded because the act uses the term for unregistered organisations (čl. 59 st. 2, 60), the reasoning of the rejected BIH-0419 and BIH-0420. No definition defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "express domains: primary čl. 1 st. 1, secondary čl. 1 st. 1, preschool čl. 1 st. 1, adult čl. 1, research čl. 1, ZVO čl. 1, University law čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-preschool.md",
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-167-tk-university.md",
+     "documentation/leads/mh-167-tk-higher.md"
+    ],
+    "note": "Each act's express domain read against its provisions, with the subsidiary laws the acts apply (FBiH Zakon o radu for the staff, ZUP, the Zakon o ustanovama where named; the latter is not in corpus, so no gap is claimed where it would apply). A prison term of exactly three months (primary čl. 87, secondary čl. 105, preschool čl. 57a) is left to the Zakon o radu's power to dismiss (čl. 96 st. 1 tač. b): an outcome. Who chairs the ZVO senate since 16/22, rounding of points, failed competitions and acting directors are left to the statute, rulebooks or the general law: delegations or residual rules. No gap claimed."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the amending laws applied to each act (meta.json, scripts/corpus/amendments/canton-tuzlanski-*.json); the transitional and final articles; ZVO čl. 173 st. 2 (the University law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-167-tk-primary.md",
+     "documentation/leads/mh-167-tk-secondary.md",
+     "documentation/leads/mh-167-tk-preschool.md",
+     "documentation/leads/mh-167-tk-adult-research.md",
+     "documentation/leads/mh-167-tk-university.md",
+     "documentation/leads/mh-167-tk-higher.md"
+    ],
+    "note": "Each act is one version in corpus (consolidated base with its amending laws applied), so no two norms of different versions govern the same day. Pairs that depend on when a text was written: BIH-0666 (16/22 rewrote ZVO čl. 28), BIH-0670 (16/22 wrote the senate composition into ZVO čl. 62, after the University law's displacement under čl. 173 st. 2 took effect), BIH-0660 (the 8/21 and 11/21 history of secondary čl. 63). Preschool fines čl. 90a and 91a share no day before 1 September 2025 and their ranges overlap after it; the preschool transitional duties of 2009–2014 and the later reallocations of regulation-making never applied on one day. Primary čl. 153 and secondary čl. 182 apply 6/20 from the school year 2019/2020, which began before 6/20 was published (retroactive application, no finding kind). The amending laws' own transitional articles and dates of entry into force are not in corpus (meta.json gives the issues): not read."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-tuzlanski/zakon-o-obrazovanju-odraslih",
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-tuzlanski/zakon-o-visokom-obrazovanju",
+     "canton-tuzlanski/zakon-o-univerzitetu-u-tuzli"
+    ],
+    "provisions": [
+     "primary čl. 104 st. 1–6; secondary čl. 27 st. 2–3, čl. 124, 135, 138, 153; preschool čl. 64 st. 1–3, 9–10, čl. 18 st. 5, čl. 72; adult čl. 39a st. 3; research čl. 20, 42, 44, 46, 48, 77; ZVO čl. 9 st. 3, 23 st. 7, 27 st. 4, 48, 62 st. 4, 70, 75 st. 3–5, 111; University law čl. 15, 16, 28"
+    ],
+    "note": "Composition rules read. No Collective/Shares module was written for them, so the tool did not search them. Read: the boards and councils meet their groups and floors together (fixed totals that add up, floors with free totals). The preschool board's size (3–5) against parity of three groups is recorded by reading as a pairwise permission conflict (BIH-0672, under semantic); the University senate's seat for other employees against the academic-staff-and-students composition as BIH-0670. National-structure and gender rules ('u principu', 'u pravilu', by the 1991 census) rest on open terms no tool takes."
+   }
+  ]
+ }
+}

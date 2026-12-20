@@ -163916,5 +163916,68 @@
         ]
       }
     }
+  },
+  "tk-pou-57a": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c57a_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c57a_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c57a_2 c57a_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c57a_3 c57a_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              3
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

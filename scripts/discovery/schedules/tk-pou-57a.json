@@ -1,0 +1,86 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+  "act": "Закон о предшколском одгоју и образовању",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+  "version": "the corpus text of 10/20 (consolidated text) with 5/22, 5/25 and 18/25 applied (not an official consolidated text as a whole; čl. 57a as 5/22 wrote it)",
+  "id": "tk-pou-57a",
+  "module": "TkPou57a",
+  "title": "TK Zakon o predškolskom odgoju i obrazovanju čl. 57a st. 2–3: an employee of a preschool institution finally sentenced to serve a prison term, by the length of the term",
+  "situation": {
+    "name": "Sentenced",
+    "doc": "An employee of a preschool institution finally sentenced to serve a prison term (čl. 57a st. 2 and 3 name the same persons), by the length of the term in whole months."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "trajanje kazne zatvora na čije je izdržavanje zaposlenik pravomoćno osuđen",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 57a st. 2",
+        "quote": "pravomoćnom presudom osuđen na izdržavanje kazne zatvora u trajanju dužem od tri mjeseca"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Outcome",
+    "doc": "what the paragraph orders for the sentenced employee",
+    "values": [
+      {
+        "ctor": "otkaz",
+        "label": "otkazat će se ugovor o radu"
+      },
+      {
+        "ctor": "suspenzija",
+        "label": "donijet će odluku o suspenziji"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every employee of a preschool institution finally sentenced to serve a prison term, whatever its length (st. 2 and st. 3 speak of the same employees and sort them by the length of the term)",
+    "evidence": {
+      "article": "čl. 57a st. 2",
+      "quote": "Zaposleniku predškolske ustanove koji je pravomoćnom presudom osuđen na izdržavanje kazne zatvora"
+    }
+  },
+  "readings": [
+    "One measure, the length of the prison term the employee is finally sentenced to serve, counted in whole months; 'dužem od tri mjeseca' (st. 2) is more than three, 'kraćem od tri mjeseca' (st. 3) is fewer than three. A term pronounced in months and days (three months and ten days) is more than three months; the grid on whole months decides every term in whole months, and exactly three months is the boundary both paragraphs name.",
+    "Two different outcomes for one employee would be a clash (Outcomes.exact): termination of the contract without notice (st. 2) and suspension for the term served plus at most 15 days (st. 3) answer the same question for the same employees.",
+    "St. 2 applies to every employee of the institution sentenced to a prison term, not only to the persons unfit under st. 1 (its words: 'Zaposleniku predškolske ustanove koji je …'); st. 1 (unfitness for work with children for listed offences) orders nothing by itself and is in `outside`."
+  ],
+  "rules": [
+    {
+      "cite": "čl. 57a st. 2",
+      "norm": "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju#cl-57a-2",
+      "when": [["gt", "months", 3]],
+      "out": "otkaz",
+      "evidence": "Zaposleniku predškolske ustanove koji je pravomoćnom presudom osuđen na izdržavanje kazne zatvora u trajanju dužem od tri mjeseca, danom pravomoćnosti presude otkazat će se ugovor o radu"
+    },
+    {
+      "cite": "čl. 57a st. 3",
+      "norm": "canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju#cl-57a-3",
+      "when": [["lt", "months", 3]],
+      "out": "suspenzija",
+      "evidence": "Ako je zaposlenik predškolske ustanove pravomoćnom presudom osuđen na izdržavanje kazne zatvora u trajanju kraćem od tri mjeseca, u tom slučaju, za period izdržavanja kazne zatvora i period od najduže 15 dana nakon izdržane kazne zatvora, ravnatelj predškolske ustanove donijet će odluku o suspenziji zaposlenika"
+    }
+  ],
+  "outside": [
+    {
+      "article": "čl. 57a st. 1",
+      "quote": "Za rad sa djecom nepodobna je osoba koja je pravomoćnom presudom osuđena na kaznu zatvora",
+      "status": "unsupported",
+      "why": "a status (unfitness for work with children for listed offences), not an outcome sorted by the length of the term; st. 4 (dismissal where unfitness is found later and was concealed) and st. 5 (the director) build on it"
+    },
+    {
+      "article": "čl. 57a st. 3",
+      "quote": "Nakon izdržane kazne zatvora zaposlenik je dužan u roku od 15 dana od dana izdržane kazne javiti se na posao",
+      "status": "unsupported",
+      "why": "the 15-day period after the term is served: another measure, a time limit counted from an event (read by the impossible_duty technique)"
+    }
+  ],
+  "known": []
+}
