@@ -12,15 +12,15 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 100 | 67 | 0 | 0 | 0 | 113 | 198 |
-| finite_case | 4 | 28 | 137 | 114 | 0 | 0 | 22 | 6 | 283 |
-| threshold_grid | 4 | 28 | 156 | 80 | 8 | 13 | 19 | 3 | 268 |
-| dead_rule | 5 | 28 | 7 | 228 | 0 | 0 | 0 | 43 | 268 |
-| impossible_duty | 5 | 28 | 7 | 230 | 0 | 0 | 0 | 41 | 270 |
-| definition_defect | 3 | 0 | 29 | 4 | 0 | 0 | 1 | 274 | 36 |
-| gap | 5 | 28 | 7 | 231 | 0 | 0 | 0 | 40 | 271 |
-| temporal_scope | 4 | 28 | 7 | 241 | 0 | 0 | 0 | 31 | 280 |
-| joint_compliance | 4 | 28 | 152 | 96 | 0 | 8 | 23 | 0 | 280 |
+| semantic | 3 | 28 | 98 | 67 | 0 | 0 | 0 | 115 | 196 |
+| finite_case | 4 | 28 | 135 | 114 | 0 | 2 | 22 | 6 | 281 |
+| threshold_grid | 4 | 28 | 154 | 80 | 8 | 15 | 19 | 3 | 266 |
+| dead_rule | 5 | 28 | 5 | 228 | 0 | 0 | 0 | 45 | 266 |
+| impossible_duty | 5 | 28 | 5 | 230 | 0 | 0 | 0 | 43 | 268 |
+| definition_defect | 3 | 0 | 27 | 4 | 0 | 0 | 1 | 276 | 34 |
+| gap | 5 | 28 | 5 | 231 | 0 | 0 | 0 | 42 | 269 |
+| temporal_scope | 4 | 28 | 5 | 241 | 0 | 0 | 0 | 33 | 278 |
+| joint_compliance | 4 | 28 | 150 | 98 | 0 | 8 | 23 | 0 | 280 |
 | amendment_regression | 2 | 0 | 53 | 0 | 0 | 103 | 127 | 26 | 55 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,10 +33,10 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 111 | 238 | 1 | 16 | 40 | 144 | 359 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 80 | 142 | 1 | 15 | 46 | 111 | 247 |
+| health | 17 | 8 | 71 | 143 | 1 | 17 | 46 | 117 | 239 |
 | internal-affairs | 0 | 0 | 2 | 33 | 4 | 7 | 9 | 15 | 35 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 69 | 105 | 0 | 12 | 23 | 67 | 208 |
+| other | 10 | 24 | 60 | 106 | 0 | 14 | 23 | 73 | 200 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
@@ -52,7 +52,7 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-tuzlanski | 0 | 0 | 13 | 26 | 3 | 5 | 13 | 50 | 39 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| canton-zenicko-dobojski | 0 | 0 | 30 | 3 | 1 | 1 | 5 | 20 | 33 |
+| canton-zenicko-dobojski | 0 | 0 | 12 | 5 | 1 | 5 | 5 | 32 | 17 |
 | fbih | 18 | 96 | 86 | 287 | 1 | 29 | 37 | 126 | 487 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 292 | 0 | 25 | 37 | 105 | 473 |
@@ -122,8 +122,10 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-srednjoj-skoli` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-zenicko-dobojski/zakon-o-uvjetima-koje-treba-ispunjavati-kantonalna-bolnica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma` | partial | searched | unsupported | partial | partial | partial | partial | partial | partial | not_applicable |
 | `fbih/naredba-o-standardima-i-normativima-zdravstvene-zastite-iz-obaveznog-zdravstvenog-osiguranja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -360,6 +362,7 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 - `documentation/screening/mh-171.json (MH-171)`
 - `documentation/screening/mh-173.json (MH-173)`
 - `documentation/screening/mh-176.json (MH-176)`
+- `documentation/screening/mh-178.json (MH-178)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -399,4 +402,4 @@ Acts: 311 (283 with extracted norms). Techniques: 10. Pairs: 3110.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 335.
+Findings named by `searched` entries (new or related): 336.
