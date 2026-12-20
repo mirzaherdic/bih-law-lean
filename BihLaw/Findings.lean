@@ -803,10 +803,15 @@ import BihLaw.Findings.Bih0628
 import BihLaw.Findings.Bih0632
 import BihLaw.Findings.Bih0633
 import BihLaw.Findings.Bih0634
+import BihLaw.Findings.Bih0634CrossCheck
 import BihLaw.Findings.Bih0635
+import BihLaw.Findings.Bih0635CrossCheck
 import BihLaw.Findings.Bih0636
+import BihLaw.Findings.Bih0636CrossCheck
 import BihLaw.Findings.Bih0637
+import BihLaw.Findings.Bih0637CrossCheck
 import BihLaw.Findings.Bih0638
+import BihLaw.Findings.Bih0638CrossCheck
 import BihLaw.Findings.Bih0640
 import BihLaw.Findings.Bih0641
 import BihLaw.Findings.Bih0642
