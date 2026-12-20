@@ -1797,5 +1797,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOUnutrasnjimPoslovimaBosanskoPo.lint_00113",
   "found_in": "MH-188"
+ },
+ {
+  "id": "LINT-00114",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+  "article": "čl. 132",
+  "quote": "članak 68., stavak (6) ovoga zakona",
+  "target": "čl. 68 st. 6",
+  "target_act": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+  "target_article": "čl. 68",
+  "target_paragraph": 6,
+  "evidence": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna čl. 68 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPolicijskimSluzbenicimaKantonaSre.lint_00114",
+  "found_in": "MH-197"
  }
 ]

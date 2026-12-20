@@ -137,7 +137,7 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Source records of particular acts (index)
 
-The sections per ingest issue (URLs, file names and source quirks of single acts) are in one file per legal order, `corpus/sources/<file>.md` (MH-642); a section that covered several legal orders is split by legal order under the same heading, its blocks on several legal orders at once in `corpus/sources/several.md`. Read your legal order's file (`grep -n '^## '` lists its sections). A section a table above calls "below" is one of these. A new ingest issue adds its section to its legal order's file and a row here.
+The sections per ingest issue (URLs, files, source quirks of single acts) are in one file per legal order, `corpus/sources/<file>.md` (MH-642); a section on several legal orders is split by legal order under the same heading, its blocks on several at once in `corpus/sources/several.md`. Read your legal order's file (`grep -n '^## '` lists sections). A section a table above calls "below" is one of these. A new ingest issue adds its section to that file and a row here.
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
@@ -218,3 +218,4 @@ The sections per ingest issue (URLs, file names and source quirks of single acts
 | BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
+| SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |

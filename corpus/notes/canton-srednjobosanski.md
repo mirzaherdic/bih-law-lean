@@ -1,0 +1,9 @@
+# Notes on single acts: Srednjobosanski kanton / Kanton Središnja Bosna
+
+Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
+for kinds of act in `corpus/conventions/` (the canton's police officials law: `corpus/conventions/internal-affairs.md`,
+MH-197). Each section names its acts' directories under `corpus/`.
+
+## Police officials law (MH-197)
+
+The SBK Zakon o policijskim službenicima Kantona Središnja Bosna (MH-197; Croatian edition, 12/06, 1/08, 12/09 with 9/18 and 7/24, `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna`) is built from the Ministry of Internal Affairs' text (mupsbk-ksb.gov.ba, not gazette pages), which works in 1/08 and 12/09; the issues 12/06, 1/08 and 12/09 are on no free official site, so the base wording is unchecked against the gazette. 9/18 (čl. 104a, 104b, POGLAVLJE Xa) and 7/24 (37 amending articles; in force 15. 6. 2024) are applied from the Croatian edition of their issues by `scripts/corpus/sbk_internal_affairs.py`. Five edits of 7/24 quote words the Ministry's text prints differently (čl. 64 st. (4), 70 st. (2), 72 st. (1), 101 st. (1), 112 st. (6)); each is applied as the change it names (`meta.json` notes). Since 7/24 rewrote čl. 68 with five paragraphs, čl. 132 tač. d) cites a st. (6) that no longer exists (LINT-00114). Since 7/24 deleted čl. 46 tač. g) (the ICTY condition) and wrote it into čl. 135 st. (4), the exemption there from 'točke b) članka 46.' (the age limit) reads as printed, the ICTY condition now a condition of the exemption. The unofficial chapter and section titles ('Odjeljak 1 - …') are kept in `part`. The interior law (Zakon o unutarnjim poslovima, 3/97 … 4/05) is not ingested: the Ministry posts it as scanned gazette pages only (follow-up issue).

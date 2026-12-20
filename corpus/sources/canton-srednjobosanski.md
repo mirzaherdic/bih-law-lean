@@ -106,3 +106,48 @@ Quirks:
 - **Hyphens.** The issue divides no word at a line end; its two line-end hyphens join compounds
   ('materijalno-' / 'tehničkih', 'ISSN-' / 'u'), kept. Sentences the issue prints on a line of their own inside a numbered
   paragraph (čl. 18, 117, 131, 132, 158) stay in that paragraph.
+
+## SBK: internal affairs laws (MH-197)
+
+Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corpus/sbk_internal_affairs.py`; edit list
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna.json`. Searched on
+2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o policijskim službenicima Kantona Središnja Bosna / Srednjobosanskog kantona (Sabor/Skupština, Broj: 01-02-434/06, 16. 10. 2006) | Službene novine 12/06, 1/08 (Broj: 01-02-48/08, 22. 1. 2008), 12/09 (Broj 01-02-479/09, 1. 12. 2009), 9/18 (Zakon o dopunama, XXXI session 3. 7. 2018, item 417), 7/24 (Zakon o izmjenama i dopunama, XII session 4. 6. 2024, item 775) | **Ingested** (Croatian edition): the Ministry's text of 12/06 with 1/08 and 12/09, with 9/18 and 7/24 applied (78 edits); 875 norms |
+| Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Not ingested**: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
+| Zakon o plaćama i naknadama policijskih službenika, Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: pay, weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
+| The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws) |
+
+Files:
+
+- Base: the Ministry of Internal Affairs' 'Zakoni' page (`https://www.mupsbk-ksb.gov.ba/zakoni/?prikaz=zakoni`, linked from the
+  Government's page of the Ministry, `https://www.sbk-ksb.gov.ba/index.php/ministarstva/main-95-ministarstvo-unutra%C5%A1njih-poslova`,
+  whose own link `https://www.mupsbk-ksb.gov.ba/index.php/zakoni/73-propisi` answers 404) links
+  `https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf` (45
+  pages, Arial, text layer; SHA-256 0693eaae…1ff1ce): the Croatian text as adopted, with 1/08 and 12/09 worked in and closing notes
+  naming the three issues ('PRVA IZMJENA … U članku 46. brisana točka h). Mijenjao se članak 135.'; 'DRUGA DOPUNA … Iza članka 130
+  dodaje se 130 a)'). The same page links the interior law as `…/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf` (39 scanned pages,
+  SHA-256 6ac11878…e686, the gazette pages listed above).
+- Amending laws: whole issues from the Government's archive, three editions each (Bosnian, Croatian; 7/24 also Serbian Cyrillic):
+  `https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2018/Slubene%20novine%20SBK%20br.9.pdf` (9/18, 13. 8. 2018; Croatian edition
+  pp. 2550–2551) and `https://www.sbk-ksb.gov.ba/media/documents/SN%207-24.pdf` (7/24, 14. 6. 2024; Croatian pp. 2980–2988;
+  `…/Slubene%20novine%20SBK%20br.%2007-2024.pdf` is only the issue's 'Oglasni dio'). The Assembly posts 7/24 as adopted in its three
+  editions (`https://skupstina.sabor.sbk-ksb.gov.ba/images/zakoni%202024%20BA/5_b_zakon_izmj_dop_zakona_policijsk.pdf`, `…/zakoni-hr/5_h_…`,
+  `…/Zakoni%202024%20S/zakon%20o%20policijskim%20sluzbenicima%20S.pdf`).
+
+How the current version was found: the texts of the issues MH-195 read (2024–13/26) searched for the law's title with its
+gazette numbers: the acts of 2025 and 2026 cite '12/06, 1/08, 12/09, 9/18 i 7/24' (1/25, 3/25, 13/26; 13/25 still '… i 9/18'),
+7/24 cites '12/06, 1/08, 12/09 i 9/18', 9/18 cites '12/06, 1/08 i 12/09'. The registers of 2016, 2023, 2024 and 2025 and the
+Assembly's law lists 2023–2026 show no other law on police officials. The interior law is cited by bylaws of 2024–2026 with its
+amending acts of 1997–2005 only; the Assembly's work programme for 2025 (4/25) plans a 'Nacrt zakona o unutrašnjim poslovima
+Srednjobosanskog kantona' by the end of 2025; the Assembly's lists of 2025 and 2026 show no such law adopted. The Wayback Machine's list of the Government
+site's files (CDX, read for MH-195) holds no other copy of either law; the OHR posts the High Representative's decisions of
+23. 5. 2002 (no text) and 6. 12. 2002 (the amending law, 32 articles) on the interior law.
+
+Quirks of the Ministry's text (all in `meta.json` notes): sentences broken before a number at a line end (8 places, rejoined);
+the titles of čl. 104 and 134 on the line of their text; 'Članak16.'; čl. 130a in the amending law's quotation marks; items č),
+lj), nj), š) of čl. 107 st. (1) joined to the line before by the layout step; the old tables of čl. 101, 102 and 112 (replaced by
+7/24) printed as runs of text. Five edits of 7/24 quote words the Ministry's text prints otherwise (čl. 64 st. (4), 70 st. (2), 72
+st. (1), 101 st. (1), 112 st. (6)): either the Ministry's text or 7/24's quotation differs from 12/06; applied as the change named.
