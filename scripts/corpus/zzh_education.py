@@ -315,7 +315,7 @@ NOTES = {
     "zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli": [
         "Printed as published: the heading of čl. 68 is misprinted 'Članka 68.' (read as čl. 68); čl. 77 st. (4) prints "
         "its last item 'e) e) s osobom iz stavka (5) ovog članka.'; čl. 42 st. (2), čl. 76 st. (2) and čl. 91 st. (1) "
-        "tač. a) end without a full stop; čl. 75 st. (5) prints 'pedagoškopsihološko-didaktičko-metodičko'.",
+        "(its last item, d) end without a full stop; čl. 75 st. (5) prints 'pedagoškopsihološko-didaktičko-metodičko'.",
         "11/24 čl. 1 replaces 'nastavni plan i program' by 'nastavni plan i kurikul' and 'Pedagoški standardi i "
         "normativi' by 'Županijskim pedagoški standardom osnovnoškolskog sustava odgoja i obrazovanja' throughout the "
         "text 'u odgovarajućim padežima': each case form is an edit of its own (the instrumental as the amending act "
