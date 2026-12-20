@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-718 · Cross-checked BIH-0624, BIH-0625, BIH-0626 (Uredba o šumama čl. 6 st. 7, 53 tač. 6, 56 tač. 3: references left behind by 26/10's renumbering, DeadRule) and BIH-0627 (čl. 4 st. 2 as 60/11 replaced it against čl. 55 tač. 1, GenuineConflict): all four certified; the 33/10 correction is still unread
 - 2026-12-20 · MH-717 · Cross-checked and certified BIH-0621 (FBiH Zakon o šumama čl. 44 st. 1 vs st. 3, 'privatne šume' unsatisfiable on the stated reading) and BIH-0622 (čl. 67 st. 4 dead rule) with BihLaw.Findings.Bih0621CrossCheck and Bih0622CrossCheck; differences recorded in explanation, none bearing on the result
 - 2026-12-20 · MH-716 · Proved BIH-0632 (Naputak 44/10 point 22's one-year time limit vs Uredba o šumama čl. 38 st. 6 'prije započinjanja radova') and BIH-0633 (point 14 st. 2's felling key vs čl. 47 st. 1 tač. c), both dated and with the decree's priority over the instruction as outranks (ZOOU čl. 66-67); cross-check MH-721, priority convention MH-722.
 - 2026-12-20 · MH-715 · BIH-0628 rejected with BihLaw.Findings.Bih0628.not_genuine: čl. 5 st. 2 of the FBiH Zakon o igrama na sreću grants no permission (only an a contrario reading, blocked by čl. 132 st. 3-4); both provisions forbid the minor's taking part; no cross-check issue
