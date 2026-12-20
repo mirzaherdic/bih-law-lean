@@ -90,3 +90,59 @@ and nothing amending it; the Ministry lists it as '4/12' alone beside its bylaws
 Not used: a lawyer's site that posts consolidated texts of the canton's laws (advokat-prnjavorac.com) and paragraf.ba,
 neither an official source; the first was read only for the list of gazette numbers it gives (it lists the primary law
 as '5/2000, 4/2004, 5/2004, 1/2014, 7/2016 i 7/2022'), which the Assembly's lists confirm.
+
+## HNK: health care laws (MH-204)
+
+Roadmap phase 5, Hercegovačko-neretvanski kanton, health. **No act ingested: the canton has no law on health care or
+health institutions.** Health care there is governed by the FBiH laws, the cantonal Ministry's rulebooks and the
+decisions of the Assembly, the Government, the Ministry and the insurance institute. The issue was closed as Canceled.
+Searched on 2026-12-20.
+
+How it was searched:
+
+- The **Ministry of Health, Labour and Social Welfare** (Ministarstvo zdravstva, rada i socijalne skrbi HNŽ/K,
+  `https://mzrss.hnzk.ba`, on the Government's Next.js CMS). Its page 'Sektor zdravstva → Zakoni i podzakonski akti' has
+  four tables: 'Zakoni Federacije BiH - Sektor zdravstva' (19 entries, all FBiH, RBiH or state laws, from the Zakon o
+  zdravstvenoj zaštiti 46/10, 75/13 to the Zakon o sprječavanju i suzbijanju zlouporabe opojnih droga 8/06), 'Pravilnici
+  Federacije BiH', 'Odluke' (one: the Odluka o slobodnim lokacijama za osnivanje ljekarni za 2024. godinu) and 'Pravilnici
+  HNZ' (two: the Pravilnik o načinu ostvarivanja prava na slobodan izbor doktora medicine i doktora stomatologije
+  primarne zdravstvene zaštite u HNŽ, Narodne novine HNŽ 10/18, and the Pravilnik o radnom vremenu u zdravstvenim
+  ustanovama koje imaju status ugovorne zdravstvene ustanove, 1/19); 'Ostalo - Sektor zdravstva' holds lists of medicines,
+  programmes, examiners and appointments. There is no table of cantonal health laws, while the social welfare sector has
+  one ('Zakoni HNZ-K - Sektor socijalne skrbi': the Zakon o socijalnoj skrbi / zaštiti 1/25 and the Zakon o materijalnoj
+  potpori obiteljima s djecom 9/22 with 11/23 and 1/25). The pages render the tables client-side; their rows come from
+  the site's JSON endpoint `/api/table/<slug>?domain=https%3A%2F%2Fmzrss.hnzk.ba&searchTerm=&page=N&pageSize=20` (slugs
+  `zakoni-federacije-bih-sektor-zdravstva-20-org_cmnft1jg300fs012sgxapc0pd`, `pravilnici-federacije-bih-sektor-zdravstva-21-…`,
+  `pravilnici-hnz-sektor-zdravstva-22-…`, `odluke-sektor-zdravstva-23-…`, `ostalo-sektor-zdravstva-36-…`,
+  `zakoni-hnz-k-sektor-socijalne-skrbi-39-…`, each ending in the organisation id), and attachments are on
+  `https://static.vijeceministara.gov.ba/public.storage.gov.cms/organizations/org_cmnft1jg300fs012sgxapc0pd/acts-documents/`.
+- The **rulebook 10/18** (Narodne novine HNŽ 10/18 of 28. 12. 2018, from p. 92; a scan of the gazette pages
+  posted by the insurance institute, `https://www.zzo.ba/assets/media/pravilnik-o-izboru-lijecnika.pdf`, read on the
+  rendered page): its preamble rests on čl. 68 of the Zakon o organizaciji organa uprave u HNŽ (9/09), čl. 64 st. 4 of
+  the FBiH Zakon o zdravstvenom osiguranju (30/97 … 36/18), čl. 7 of the FBiH Pravilnik o načinu ostvarivanja prava iz
+  obveznog zdravstvenog osiguranja (31/02) and čl. 16 st. 1 of the FBiH Zakon o pravima, obvezama i odgovornostima
+  pacijenata (40/10); its čl. 2 has insured persons exercise health care 'sukladno odredbama Zakona o zdravstvenom
+  osiguranju, Zakona o zdravstvenoj zaštiti, Zakona o pravima, obvezama i odgovornostima pacijenata'. No cantonal health
+  law is cited.
+- The **Assembly's yearly lists of adopted acts** 1998–2024 (`skupstina-hnz-k.ba`, page 'Popis usvojenih akata'; see
+  MH-202 above): none of the 244 items (the 2022 list is posted twice) whose title begins 'Zakon' is a law on health care, health institutions,
+  hospitals, pharmacies, public health or infectious diseases. Health appears only in the Zaključak na Nacrt Zakona o
+  liječenju neplodnosti biomedicinski potpomognutom oplodnjom (2017, item 593, a federal draft) and two Rješenja on the
+  commission for private practice in health (5/98, items 89 and 90). The lists are not complete (the 2000 list lacks
+  issue 5/00, which holds the primary education law) and none covers 1996–1997.
+- The **Assembly's news** (`/wp-json/wp/v2/posts`, searched for 'zdravstvenoj zaštiti', 'zdravstven', 'bolnic',
+  'ljekarn', and every law named in the posts since 1. 1. 2025, to 18. 12. 2026): no cantonal health law adopted or
+  proposed. The post of 3. 10. 2023 reports the Assembly's positive opinion on the Statute of the Zavod za javno
+  zdravstvo HNŽ/K, which 'usklađuje … sa Zakonom o zdravstvenoj zaštiti' (no cantonal law of that title is on any list).
+- The **insurance institute** (Zavod zdravstvenog osiguranja HNŽ/K, `https://www.zzo.ba/hr/dokumenti/zakoni`): lists
+  only the FBiH Zakon o zdravstvenom osiguranju (with 61/22), Zakon o zdravstvenoj zaštiti, Zakon o pravima, obvezama i
+  odgovornostima pacijenata and Zakon o lijekovima i medicinskim sredstvima. Its Statute
+  (`/assets/media/STATUT_ZAVODA.PDF`, adopted under the FBiH law 30/97, 7/02) names in čl. 3 a 'Zakon o zdravstvenom
+  osiguranju Hercegovačko-neretvanske Županije/kantona' without a gazette number; that would be health insurance, which
+  the canton issues leave out (as MH-168, MH-177 and MH-186 did), and no such law is in the Assembly's lists 1998–2024.
+- The Zavod za javno zdravstvo HNK (`https://zzjzhnk.ba/`) answers HTTP 403 to the runner. A web search found no
+  cantonal health care law of the canton (the hits are the FBiH laws and other cantons' laws on a commercial database,
+  not opened).
+
+Not searchable: the gazette itself (no free archive) and the acts of 1996–1997. A law of those years still in force
+would be on the Ministry's list and among the legal bases of its rulebooks; it is in neither.
