@@ -210,11 +210,11 @@ file and a row here.
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
-| Zeničko-dobojski kanton: education laws (MH-175) | `canton-zenicko-dobojski` |
-| Zeničko-dobojski kanton: health care laws (MH-177) | `canton-zenicko-dobojski` |
-| Zeničko-dobojski kanton: spatial planning and construction (MH-181) | `canton-zenicko-dobojski` |
-| Zeničko-dobojski kanton: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
-| Bosansko-podrinjski kanton Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
-| Bosansko-podrinjski kanton Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
-| Bosansko-podrinjski kanton Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
-| Bosansko-podrinjski kanton Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
+| ZDK: education laws (MH-175) | `canton-zenicko-dobojski` |
+| ZDK: health care laws (MH-177) | `canton-zenicko-dobojski` |
+| ZDK: spatial planning and construction (MH-181) | `canton-zenicko-dobojski` |
+| ZDK: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
+| BPK Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
+| BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
+| BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
+| BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
