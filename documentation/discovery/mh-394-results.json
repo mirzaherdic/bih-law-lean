@@ -9973,6 +9973,233 @@
       "known": []
     },
     {
+      "id": "tk-zpug-106",
+      "title": "TK Zakon o prostornom uređenju i građenju čl. 93 st. 7 and čl. 106 st. 4: whether the main design of a building must be audited, by whether the Ministry issues its building permit, whether it is an auxiliary building, a residential building up to 300 m2 or a simple agricultural building up to 400 m2",
+      "module": "BihLaw.Discovery.TkZpug106",
+      "rules": 2,
+      "features": [
+        {
+          "field": "ministarstvo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 93 st. 7"
+        },
+        {
+          "field": "pomocni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 106 st. 4"
+        },
+        {
+          "field": "stambeni300",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 106 st. 4"
+        },
+        {
+          "field": "poljoprivredni400",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 106 st. 4"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 93 st. 7",
+          "status": "unsupported",
+          "why": "whether an auxiliary building that serves a business or production building (a storage of a factory) is itself a 'poslovni ili privredni objekat' is a reading the text does not settle; only the Ministry branch, which names the permit authority and not the kind of building, is put on the grid"
+        },
+        {
+          "article": "čl. 106 st. 4",
+          "status": "unsupported",
+          "why": "the works of čl. 109 st. 1 need no building permit (čl. 108 st. 1), so no design of theirs is one 'za koje odobrenje za građenje izdaje Ministarstvo'; they are outside the situation type"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 93 st. 7",
+                "čl. 106 st. 4"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "ministarstvo": true,
+                  "pomocni": true,
+                  "stambeni300": false,
+                  "poljoprivredni400": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "ministarstvo": true,
+                  "pomocni": false,
+                  "stambeni300": false,
+                  "poljoprivredni400": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "ministarstvo": false,
+                  "pomocni": false,
+                  "stambeni300": false,
+                  "poljoprivredni400": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0694",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "amendment"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "tk-zpug-122",
+      "title": "TK Zakon o prostornom uređenju i građenju čl. 109 st. 1 and čl. 122 st. 1: whether a montage object or kiosk needs a building permit, by whether it is a temporary building, whether its area is up to 12 m2, and the days it is to be used from its placing",
+      "module": "BihLaw.Discovery.TkZpug122",
+      "rules": 2,
+      "features": [
+        {
+          "field": "privremena",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 122 st. 1"
+        },
+        {
+          "field": "do12",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 109 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 122 st. 1",
+          "status": "unsupported",
+          "why": "buildings for fairs and public events are another subject than montage objects and kiosks (not in the situation type)"
+        },
+        {
+          "article": "čl. 108 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to have a building permit, with čl. 109 as its express exception; its outcome is a building permit, not the permit for temporary buildings of čl. 122, so it is not a value of this schedule"
+        },
+        {
+          "article": "čl. 109 st. 1",
+          "status": "unsupported",
+          "why": "advertising panels are not montage objects or kiosks (another subject); čl. 2 tač. 31 names them among temporary buildings too, so the same pair arises for a panel of up to 12 m2 used over 90 days: read by hand and named in the finding, not put on this grid"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 109 st. 1",
+                "čl. 122 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "privremena": true,
+                  "do12": true
+                },
+                "point": [
+                  91
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "privremena": false,
+                  "do12": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "privremena": true,
+                  "do12": false
+                },
+                "point": [
+                  91
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0693",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "tk-zup-32",
       "title": "Tuzlanski kanton Zakon o unutarnjim poslovima čl. 32 st. 2–3: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the director of the Police Administration",
       "module": "BihLaw.Discovery.TkZup32",
