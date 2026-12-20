@@ -1,0 +1,161 @@
+{
+ "issue": "MH-709",
+ "kind": "sweep",
+ "title": "Find candidates: the FBiH payment rulebook's tač. 5.8.6 alone (1% + 1% + 5% of the amount: a gap for 93%?), after BIH-0619's rejection: candidate BIH-0629 (gap)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "fb2ac7ca76c68efa25450359929964496a0a7732c2ad10b1311dbd4496024ec3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6 (čl. 5.8 st. 6), read with tač. 1.1-1.4, 5.7.1-5.7.3, 5.8.1-5.8.8, 9.1.2, 9.10.1, 10.2 (fields 6, 10, 11), 11.1, 11.10, 12.1.1-12.1.3, 13.1-13.3",
+     "Zakon o pripadnosti javnih prihoda čl. 1-5, 7, 10, 13, 14 (corpus/)",
+     "Naputak 44/10 čl. 4, 9-15, 41-46, 52 (corpus/, MH-705)",
+     "Uredba o šumama čl. 33, 46, 47 st. 1, 60-62 (corpus/)"
+    ],
+    "note": "Definitions, scope and transitional points first (tač. 1.1-1.4, 5.8.1, 13.1-13.3). Tač. 5.8.6 read against each norm that may govern the same payment: the other points of tač. 5.8 take other kinds (5.8.3-5.8.8 each name their rbr.; schedule fbih-uplata-58); the Zakon o pripadnosti gives charges 'u skladu sa' the regulations that set them (čl. 4 tač. c, 10 tač. c, 13 st. 1 tač. c) and so does not collide with the point (read as 'charges established by federal regulations' it would give the whole charge to the Federation; not taken, BIH-0629 doubt (4)); the Uredba o šumama čl. 47 st. 1 is the conflict already recorded and rejected on temporal scope (BIH-0619, MH-704), not added again; the Naputak 44/10 point 14 pays the whole charge as 1,0 + 1,0 + 5,0 points of the base and would collide with tač. 5.8.6 as the Uredba did, but it implements the Uredba (čl. 46 st. 5) and, on the ground MH-704 gave, governs no payment made after the Uredba's end, so no pair governs the same payment (written as BIH-0629 doubt (2); MH-711 screened the Naputak against the Uredba and left open whether it ended). No new conflict."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.2-5.8.8 (the outcome by kind of arrears, rbr. 1-15)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-uplata-58.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-uplata-58"
+    ],
+    "note": "Rerun for MH-709 (after lake build): 'fbih-uplata-58/text (text): overlaps none, gaps none'. Every kind of tač. 5.8.2 has exactly one payment point; rbr. 4 has tač. 5.8.6. The schedule's outcome for rbr. 4 is the point's split (s115) as a whole; whether the split places the whole payment is not a feature of the schedule and is read under gap (BIH-0629)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6 (1%, 1%, 5% of the amount) and the splits compared with it (2.1.3, 2.1.7, 2.2.3, 2.2.4, 3.7.5, 5.2.3, 5.5.4, 5.6.4, 5.6.9, 5.8.3, 5.8.5, 5.9.8, 5.10.2, 5.10.3.1, 5.10.3.2, 5.12.2, 5.12.5, 6.1.4, 6.1.6, 6.3.4, 7.2.3, 7.2.4)"
+    ],
+    "note": "Shares of one payment are a computed outcome, not a condition against a threshold; no tool here takes them. The sums were read: each split adds to 100% of the amount paid except tač. 5.8.6 (7%; BIH-0629 under gap); 2.1.7.1, 2.2.4.1 and 5.5.4.1 have a recipient pass 42% of its share on and keep the rest."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6"
+    ],
+    "note": "Read: the point's one condition (a payment of revenue of tač. 5.8.2 rbr. 4) can hold: arrears of the charge assessed under the Uredba o šumama that are rescheduled, in enforced collection or found in inspection (tač. 5.8.1)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6 with tač. 10.2 (fields 6, 10, 11, 14) and 12.1.1-12.1.3"
+    ],
+    "note": "Read: the payer can pay 1%, 1% and 5% of the amount to the three budgets' accounts of tač. 12.1 (the canton by the payer's seat; for the units the point gives no criterion, BIH-0629 doubt (3), but some unit's account can always be named, so the duty can be met). What the point does not do is place the rest: an absent outcome, recorded as a gap, not a duty no conduct meets."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 1.2 ('javni prihodi'), 5.8.1 (arrears of forest charges); the word 'iznos' in tač. 5.8.3, 5.8.5, 5.8.6"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine corpus/fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma corpus/fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: one definition (D001 'Javnim prihodima', tač. 1.2) and its circle C1 'needs_interpretation', answered as MH-692 did (the mention is the label 'korisnici javnih prihoda'; harmless); no definitions in the Naputak or (as the tool reads it) the law. 'iznos' is not defined; its reading is a question of interpretation (BIH-0629 doubt (1)), not two definitions of one term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "findings": [
+     "BIH-0629"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6 (čl. 5.8 st. 6), read with tač. 1.1-1.4, 5.7.1-5.7.3, 5.8.1-5.8.8, 9.1.2, 9.10.1, 10.2 (fields 6, 10, 11), 11.1, 11.10, 12.1.1-12.1.3, 13.1-13.3",
+     "the rulebook's splits into shares (2.1.3 … 7.2.4, as under threshold_grid)",
+     "Zakon o pripadnosti javnih prihoda čl. 1-5, 7, 10, 13, 14, 22",
+     "Uredba o šumama čl. 33, 46, 47 st. 1, 60-62 (no longer governing, BIH-0619)",
+     "Naputak 44/10 čl. 4, 9-15, 41-46, 52",
+     "the Tax Administration's copy of the original 54/20, tač. 5.8.1-5.8.8"
+    ],
+    "note": "Domain: tač. 1.1 ('način uplate, pripadnosti i raspodjele javnih prihoda'), with kind 722454 listed in tač. 5.8.2 rbr. 4 and the law's čl. 7 ('svi javni prihodi'). Read with the rulebook's own use of 'iznosa' (the amount paid: tač. 5.8.3, 5.8.5 and every other split add to 100% of it), tač. 5.8.6 places 7% of each payment of kind 722454 and no provision of the rulebook, the law, or an act still governing the payment places the other 93% (the Uredba o šumama's 1,0 + 1,0 + 5,0 points of the base ended with the Uredba, BIH-0619's rejection, MH-704; the Naputak 44/10 likewise, doubt (2)). Candidate BIH-0629 (gap, candidate only), with the reading of 'iznosa' as the Uredba's base (no gap) as doubt (1). Tač. 5.8.1-5.8.8 read the same in the original 54/20 (the Tax Administration's copy), so the point has read so since the rulebook began to apply."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-711",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Naputak 44/10: every provision except those this record names (its own candidate search)"
+    ],
+    "note": "The Naputak was read only for an outcome for the 93%; MH-711 screened it against the Uredba (documentation/screening/mh-711.json)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.1, 5.8.6, 13.2, 13.3",
+     "Uredba o šumama čl. 60-62 and judgment U-28/10 (34/11), as read for MH-704",
+     "Naputak 44/10 čl. 52, 54"
+    ],
+    "note": "The rulebook applies from 8. 8. 2020 (13.3) and 5.8.6 reads the same in 54/20 and in the consolidation to 84/26, so one version of the point governs every payment since. The Uredba's payment rule governs no payment after its end in December 2011 (BIH-0619 rejected by not_genuine_of_endsBefore, MH-704); the Naputak, its implementing instruction, is read as ending with it (BIH-0629 doubt (2)). No further pair of norms that may not govern together; no validity modules for these acts."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Pravilnik o načinu uplate tač. 5.8.6"
+    ],
+    "note": "Three shares of one payment in one point (1% + 1% + 5%): they can be met together (they add to 7%); the defect is the missing remainder, recorded under gap. The shares pattern (BihLaw/Patterns/Shares.lean, experimental) decides floors on parts of a whole and was not run."
+   }
+  ]
+ }
+}
