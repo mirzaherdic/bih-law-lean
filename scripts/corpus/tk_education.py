@@ -88,6 +88,14 @@ usk.broken = broken
 
 # Each issue: its file on the Assembly's site, its date and the masthead line that gives date and edition.
 ISSUES = {
+    "9/08": ("2008/kanton9-08.pdf",
+             "GODINA 15 • TUZLA, PETAK, 26. SEPTEMBAR 2008. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 9"),
+    "8/10": ("2010/Sluzbene 8 - 2110_cirilica.pdf",
+             "ГОДИНА 17 • ТУЗЛА, ПЕТАК 18. 06. 2010. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 8"),
+    "7/11": ("2011/Sluzbene_TK_broj_7.pdf",
+             "ГОДИНА 18 • ТУЗЛА, СРИЈЕДА, 8. ЈУНИ 2011. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ - 7"),
+    "13/24": ("2024/SluzbenenovineTKBR.13-2024.pdf",
+              "GODINA 31 • TUZLA, ČETVRTAK, 12. SEPTEMBAR 2024. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 13"),
     "9/15": ("2015/SluzbeneNovineTK BR 9 2015.pdf",
              "ГОДИНА 22 • ТУЗЛА, УТОРАК , 18. АУГУСТ 2015. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 9"),
     "14/17": ("2017/Sluzbene novine TK br. 14 - 2017.pdf",
@@ -129,7 +137,8 @@ ISSUES = {
     "18/25": ("2025/Sluzbene_novine_TK_BR_18-2025.pdf",
               "GODINA 32 • TUZLA, UTORAK, 30. DECEMBAR 2025. GODINE • IZDANJE NA BOSANSKOM JEZIKU • BROJ 18"),
 }
-DATES = {"9/15": "2015-08-18", "14/17": "2017-10-09", "3/24": "2024-02-26", "2/25": "2025-01-29",
+DATES = {"9/08": "2008-09-26", "8/10": "2010-06-18", "7/11": "2011-06-08", "13/24": "2024-09-12",
+         "9/15": "2015-08-18", "14/17": "2017-10-09", "3/24": "2024-02-26", "2/25": "2025-01-29",
          "10/20": "2020-06-25", "11/20": "2020-07-28", "8/21": "2021-05-11", "11/21": "2021-06-29",
          "21/21": "2021-12-03", "22/21": "2021-12-28", "5/22": "2022-03-31", "6/22": "2022-04-12",
          "10/22": "2022-05-20", "11/22": "2022-06-16", "16/22": "2022-09-08", "9/23": "2023-06-12",
@@ -208,6 +217,19 @@ ACTS = {
                        ("3/24", "ISTRAŽIVAČK"), ("2/25", "ISTRAŽIVAČK"), ("18/25", "ISTRAŽIVAČK")],
         "check": "research",
     },
+    # MH-701: the University law, the base text of 9/08 (Latin YU fonts) with 8/10 and 7/11 (Cyrillic YU fonts)
+    "zakon-o-univerzitetu-u-tuzli": {
+        "title": "Zakon o Univerzitetu u Tuzli",
+        "issue": "9/08", "item": "271", "next": "272", "expected": 47,
+        "titles": ("ZAKON",), "consolidated_base": False, "end": "Bosna i Hercegovina Predsjednik",
+        "syllable_breaks": ("Herce-govine;", "Unive-rziteta;", "dodiplo-mskog,", "dvotre-ćinskom", "izvje-štajima",
+                            "poslo-vanju", "tehno-loškim", "transpa-rentnoj", "upra-vnog", "zapo-slenika"),
+        # list items printed with no space after the label ('bb)poslovi', 'dd)djelatnost', čl. 8 st. (1)), which the
+        # layout step joins to the item before: each starts a line of its own, as printed
+        "item_breaks": ("bb)poslovi", "dd)djelatnost"),
+        "amendments": [("8/10", "UNIVERZITET"), ("7/11", "UNIVERZITET"), ("13/24", "UNIVERZITET")],
+        "check": "university",
+    },
 }
 
 TITLE = ("З А К О Н", "Z A K O N")
@@ -284,9 +306,50 @@ def glyph_pages(raw: bytes) -> list:
     return pages
 
 
+# MH-701: the issues 9/08, 8/10 and 7/11 set their text in old YU fonts, which draw letters on ASCII code points
+# (yu_fonts.py). 9/08 (Bosnian) uses Latin YU faces ('SSTimesNewRomanPS', regular, bold and italic): '~' č, '`' and
+# '‘' ž, '{' š, '}' ć, '|' đ, '^' Č, '@' Ž, '[' Š, ']' Ć, '\' Đ, each glyph as wide as the letter it draws (ž 444
+# like z, š 389 like s, Č 667 like C, Š 556 like S, Đ 722 like D); its 'q', 'w', 'x' are the Latin letters (widths
+# 500, 722, 500, those of q, w, x in Times; the digraphs lj, nj, dž would be wider), as the University law's list
+# of activities shows ('p) …; q) …; r) …', 'izrada softwera'). 8/10 and 7/11 (Serbian editions) set the text in
+# Cyrillic YU faces ('YUCTimes', 'YUCTimesBold', 'YUCSwissBold', 'YUCFrizQuadrata': И 722–834 wide where I is
+# 278–333, љ and њ 778 on 'q' and 'w'), read with yu_font.decode_cyrillic; their other faces ('SSTimes-Roman': page
+# numbers, the Latin item labels 'x)', 'y)' of 8/10 čl. 1, the numbers '17)', '18', … of 7/11 čl. 1) are kept as drawn.
+YU_ISSUES = {"9/08": "latin", "8/10": "cyrillic", "7/11": "cyrillic"}
+LATIN_YU = {"~": "č", "`": "ž", "\u2018": "ž", "{": "š", "}": "ć", "|": "đ", "^": "Č", "@": "Ž", "[": "Š", "]": "Ć",
+            "\\": "Đ"}
+LATIN_YU_FONTS = ("SSTimesNewRomanPS", "SSHelveticaNeue")
+CYRILLIC_YU_FONTS = ("YUCTimes", "YUCSwiss", "YUCFriz")
+
+
+def yu_pages(raw: bytes, kind: str) -> list:
+    """pdf_text.page_lines of an issue in YU_ISSUES, each glyph run decoded by its font."""
+    import io
+    import yu_font
+    pdf_text = usk.pdf_text
+    reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
+    interpreter = pdf_text.PageReader(reader, None, True)
+    pages = []
+    for page in reader.pages:
+        pieces = interpreter.page(page)
+        for piece in pieces:
+            if kind == "latin" and any(name in piece.font for name in LATIN_YU_FONTS):
+                piece.text = "".join(LATIN_YU.get(c, c) for c in piece.text)
+            elif kind == "cyrillic" and any(name in piece.font for name in CYRILLIC_YU_FONTS):
+                piece.text = yu_font.decode_cyrillic(piece.text)
+        box = page.mediabox
+        pages.append((float(box.bottom), float(box.top), pdf_text.to_lines(pieces)))
+    return pages
+
+
 def issue_lines(raw: bytes, number: str):
-    """usk_education.joined_lines of the issue, read by glyph id where GLYPH_ISSUES says so."""
-    return usk.joined_lines(glyph_pages(raw) if number in GLYPH_ISSUES else raw)
+    """usk_education.joined_lines of the issue, read by glyph id where GLYPH_ISSUES says so, decoded from its YU
+    fonts where YU_ISSUES says so."""
+    if number in GLYPH_ISSUES:
+        return usk.joined_lines(glyph_pages(raw))
+    if number in YU_ISSUES:
+        return usk.joined_lines(yu_pages(raw, YU_ISSUES[number]))
+    return usk.joined_lines(raw)
 
 
 def raw_name(number: str) -> str:
@@ -356,6 +419,12 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
         if line not in lines:
             raise SystemExit(f"{act['title']}: no line {line[:60]!r} to drop")
         lines.remove(line)
+    for label in act.get("item_breaks", ()):
+        found = [k for k, line in enumerate(lines) if " " + label in line]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: item {label!r} not found once inside a line")
+        before, after = lines[found[0]].split(" " + label, 1)
+        lines[found[0]:found[0] + 1] = [before, label + after]
     for printed, read in act.get("respaced", ()):
         if sum(line.count(printed) for line in lines) != 1:
             raise SystemExit(f"{act['title']}: letter-spaced words {printed!r} not found once")
@@ -501,6 +570,12 @@ AMENDMENT_CHECK = (
     "5/22, 11/22, 16/22, 5/25 i 14/25', 1/26). Not checked: issues after 14/26.")
 
 SOURCE_NOTES = {
+    "zakon-o-univerzitetu-u-tuzli": (
+        "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, "
+        "'Službene novine TK', files under /Dokumenti/sl_novine/<year>/; also linked from vladatk.gov.ba, whose list "
+        "'zakoni-tk' links 8/10 and 7/11). The cantonal Ministry of Education and Science posts the law as a scan with no "
+        "text layer (montk.gov.ba, wp-content/uploads/2020/01/zakon-o-univerzitetu.pdf), not used. 9/08, 8/10 and 7/11 "
+        "set the text in old YU fonts, decoded by the font of each glyph run (see the note on fonts)."),
     "zakon-o-obrazovanju-odraslih": (
         "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, "
         "'Službene novine TK', files under /Dokumenti/sl_novine/<year>/; also linked from vladatk.gov.ba). The cantonal "
@@ -533,6 +608,15 @@ _CHECK = (
     "('{terms}', in Latin and Cyrillic); the text of every issue of 2026 on the site (1/26 to 14/26; 15/26 and later "
     "return 404 on 2026-12-20) was searched for the law's title. {found} Not checked: issues after 14/26.")
 CHECKS = {
+    "university": (
+        "Amendment check (2026-12-20): the Assembly's chronological registers of Službene novine TK for 2008–2025 "
+        "(Hronološki registar, listing every act of each issue; the page now links a register for 2014 too) were searched "
+        "for the law ('Univerzitetu', 'Универзитету', 'Sveučilištu'); they list item 271 (9/08), the amending laws 148 "
+        "(8/10), 180 (7/11) and 812 (13/24), and no other act on the law. The text of every issue of 2026 on the site "
+        "(1/26 to 14/26; 15/26 and later return 404 on 2026-12-20) was searched for the law's title and '9/08': none "
+        "cites or amends it. 13/24 cites the law as '9/08, 8/10 i 7/11'; the Ministry of Education and Science "
+        "(montk.gov.ba, 'Visokoškolsko obrazovanje – propisi', read 2026-12-20) lists the law as '9/08, 8/10 i 7/11', without "
+        "13/24. Not checked: issues after 14/26."),
     "preschool": _CHECK.format(
         what="preschool education", terms="predškol', 'предшкол",
         found="The acts found are the consolidated text 10/20 and the amending laws 5/22, 5/25 and 18/25 applied here "
@@ -552,6 +636,48 @@ CHECKS = {
 }
 
 NOTES = {
+    "zakon-o-univerzitetu-u-tuzli": [
+        "Fonts (scripts/corpus/yu_fonts.py; tk_education YU_ISSUES): 9/08 (Bosnian edition) sets the law in Latin YU faces "
+        "('SSTimesNewRomanPS', regular, bold, italic) that draw č, ć, đ, š, ž, Č, Š, Ž on '~', '}', '|', '{', '`' or '‘', "
+        "'^', '[', '@' (each glyph as wide as its letter); its 'q', 'w', 'x' are the Latin letters (widths 500, 722, 500, "
+        "Times' q, w, x), so čl. 8 st. (1) as published listed a) to p), q), r) to v), w), x), y), z), aa) to dd) and "
+        "printed 'softwera', 'hardwer'. 8/10 and 7/11 (Serbian editions) set the amending laws in Cyrillic YU faces "
+        "('YUCTimes', 'YUCTimesBold', 'YUCSwissBold'; И 722–834 wide where I is 278–333), read in Cyrillic "
+        "(yu_font.decode_cyrillic); 8/10 prints the item labels 'x)' and 'y)' of its čl. 1 in a Latin face.",
+        "Applying 8/10 (Serbian, Cyrillic; 'Закон о измјенама и допунама Закона о Универзитету у Тузли', item 148; in force "
+        "on the eighth day after its publication on 18. 6. 2010): čl. 1 (čl. 8 st. (1): items r), x), y), cc), dd) deleted, "
+        "which it prints 'р), x), y), цц), дд)'; words added at the end of item s), before its semicolon), čl. 2 (čl. 18 "
+        "st. (1): new item б) after a); the items b)–k) become ц)–л), labelled in Cyrillic as 8/10 gives them, their text "
+        "Latin), čl. 3 (čl. 20 replaced, its title kept), čl. 4 (čl. 27: new st. (4), (5)), čl. 5 (čl. 28: new st. (2), "
+        "st. (2), (3) become (3), (4)), čl. 6 (čl. 33: new st. (8)), čl. 7 (čl. 35: new st. (3)), čl. 8 (new čl. 35а and "
+        "35б, ids čl. 35a and 35b); čl. 9 (the statute and general acts aligned within 30 days) and čl. 10 (entry into "
+        "force) not applied.",
+        "Applying 7/11 (Serbian, Cyrillic; item 180; in force on the eighth day after its publication on 8. 6. 2011): "
+        "čl. 1 (čl. 8 replaced: st. (1) items 1) to 27), st. (2); the title kept); čl. 2 (alignment within 30 days), čl. 3 "
+        "(basis for the entry in the court register) and čl. 4 (entry into force) not applied. 8/10 čl. 1 had changed "
+        "čl. 8 before; nothing of it is left.",
+        "Applying 13/24 (Bosnian; 'Zakon o izmjeni i dopuni Zakona o Univerzitetu u Tuzli', item 812; in force on the day "
+        "of its publication, 12. 9. 2024): čl. 1 (čl. 8 st. (1): new item 16) 'arhitektonske djelatnosti;' after item "
+        "15), in Latin; items 16)–27) become 17)–28) (it prints '20,' for '20)'); st. (2): 'od 2) do 27)' becomes 'od 2) "
+        "do 28)': it quotes the words in Latin, the Cyrillic words of 7/11 were replaced by the Latin ones); čl. 2 "
+        "(alignment within 30 days), čl. 3 and čl. 4 not applied.",
+        "Relation to the Zakon o visokom obrazovanju (corpus/canton-tuzlanski/zakon-o-visokom-obrazovanju, 21/21 – "
+        "prečišćeni tekst): its čl. 16 makes the University a higher education institution of special importance for the "
+        "Canton whose matters a special law regulates 'u skladu sa ovim zakonom', and its čl. 173 st. (2) says that from "
+        "the entry into force of the law 7/16 the provisions of the Zakon o Univerzitetu u Tuzli (9/08, 8/10 i 7/11) "
+        "contrary to that law cease to apply. It repeals no article by number; which provisions are so displaced is a "
+        "reading, not settled here, so the text is kept whole.",
+        "Kept as printed: čl. 3 st. (1) without a final full stop; '(1)Višak' (čl. 11); 'Univeziteta' (čl. 16 st. (1)); "
+        "'namanje' and 'u dugim slučajevima' (čl. 25); 'finasijskim' (čl. 38 st. (2)); '(u daljem tekstu Ministarstvo)' "
+        "without a colon (čl. 15 st. (6)); čl. 23 items e) and f) ending in a comma, čl. 34 item f) in a full stop inside "
+        "the list; čl. 46 citing the earlier law without an opening parenthesis; the chapter title 'VI . ORGANI "
+        "UNIVERZITETA' with the space the text layer gives; 'Član 12' without a full stop (split as čl. 12); čl. 42's "
+        "title naming the 'nadzorni odbor'. After the amending laws: čl. 8 in Cyrillic with the Latin item 16) and the "
+        "Latin words 'od 2) do 28)' in st. (2), item 18) without a semicolon and st. (2) without a full stop (7/11); "
+        "čl. 18 st. (1) lettered a) in Latin, then б) … л) in Cyrillic; čl. 20, čl. 27 st. (4), (5), čl. 28 st. (2), "
+        "čl. 33 st. (8), čl. 35 st. (3) and čl. 35a, 35b in Cyrillic (8/10), their titles Latin except those of čl. 35a, "
+        "35b.",
+    ],
     "zakon-o-predskolskom-odgoju-i-obrazovanju": [
         "The consolidated text 10/20 (Serbian) covers 12/09, 8/11, 10/13 and 8/18 (its čl. 101).",
         "Applying 5/22 (Croatian, in force on the eighth day after 31. 3. 2022): čl. 1 (čl. 18: st. (4) replaced, new "

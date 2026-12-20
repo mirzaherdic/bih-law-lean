@@ -202,3 +202,4 @@ file and a row here.
 | FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
 | Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
 | Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
+| Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
