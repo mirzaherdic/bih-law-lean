@@ -1,0 +1,22 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "16/25 čl. 1",
+  "article": "čl. 30",
+  "after": 2,
+  "text": "(3) Odredbe ovog Zakona ne primjenjuju se ni na:\n• postavljanje solarnih panela/elektrana za izgradnju proizvodnog postrojenja za vlastite potrebe, prosumera na krovu građevine, a čija površina ne prelazi površinu postojećeg krova;\n• AC/DC punionice za električna vozila montažno-demontažnog tipa za najviše dva električna vozila.",
+  "renumber": "Dosadašnji stavak (3) postaje stavak (4).",
+  "note": "16/25 čl. 1: 'u članku 30. iza stavka (2) dodaje se novi stavak (3) koji glasi'; printed with an opening ',,' and no closing quotation mark, both left out."
+ },
+ {
+  "op": "replace",
+  "by": "16/25 čl. 1",
+  "article": "čl. 30",
+  "paragraph": 4,
+  "expect": "Za građevine iz stava 1. i 2. ovog člana",
+  "old": "Za građevine iz stava 1. i 2. ovog člana",
+  "new": "(4) Za građevine iz stava 1. i 2. ovog člana",
+  "added": "(4)",
+  "note": "16/25 čl. 1: 'Dosadašnji stavak (3) postaje stavak (4).' The base text numbers none of čl. 30's paragraphs; the number the amending act gives the former third paragraph is written before it."
+ }
+]

@@ -146,3 +146,62 @@ How it was searched:
 
 Not searchable: the gazette itself (no free archive) and the acts of 1996–1997. A law of those years still in force
 would be on the Ministry's list and among the legal bases of its rulebooks; it is in neither.
+
+## HNK: spatial planning and construction (MH-208)
+
+Roadmap phase 5, Hercegovačko-neretvanski kanton, spatial planning and construction. Recipe: `scripts/corpus/hnk_spatial.py`.
+Searched on 2026-12-20. **The canton has two laws** where most cantons have one:
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o gradnji | Narodne novine HNŽ 4/13 of 7. 5. 2013 (item 157, pp. 1–21; Assembly, 13. 3. 2013, Broj: 02-01-XXII-078/13), Zakon o dopuni Zakona o gradnji 16/25 of 5. 11. 2025 (item 730; Assembly, 28. 10. 2025, Broj: 01-02-892/25) | **Ingested**, the Croatian edition, 16/25 applied by `amend.py` (2 edits); 554 norms |
+| Zakon o prostornom uređenju | Narodne novine HNŽ 4/04 of 8. 6. 2004 (item 386, pp. 19–38), Zakon o izmjeni 4/14 of 28. 4. 2014 (item 132, p. 24: 'u članku 45. stavak 3. briše se'), Zakon o dopuni 16/25 (p. 1, after item 730; the text layer gives it no item number: a new čl. 50 st. (3), roof solar panels, charging points, low-voltage and utility connections) | Not ingested: 4/04 is posted only as a scan (see below); filed as MH-786 (transcribe and ingest) and MH-787 (extract) |
+
+**Where the texts are.** The **Ministry of Construction and Spatial Planning** (Ministarstvo graditeljstva i prostornog uređenja
+HNŽ/K; `mgpu.hnzk.ba` redirects to `https://www.mgpu-hnk.gov.ba/hr/`, WordPress) has a page 'Propisi' (`/hr/propisi-hr/`,
+server-rendered HTML, 12 entries on 2026-12-20) that lists the laws and bylaws of its sector with links to the gazette pages
+under `/wp-content/uploads/2026/04/` (and `/2026/02/`, `/2026/03/`): 'ZAKON O PROSTORNOM UREĐENJU (Narodne novine HNŽ/K,
+broj: 4/04, 4/14 i 16/25)', 'ZAKON O GRADNJI (… 4/13 i 16/25)', 'ZAKON O ODOBRAVANJU GRADNJE IZVAN GRANICA NACIONALNIH
+SPOMENIKA ODNOSNO IZVAN PRIVREMENIH GRANICA I PROVOĐENJU MJERA ZAŠTITE (… 5/08)', the Zakon o komunalnoj djelatnosti (4/16),
+the Zakon o upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (1/06), the Uredba o građevinama, odnosno
+zahvatima u prostoru od značaja za Županiju/Kanton (4/05, a scan), the Odluka o … statusa građevina … izgrađenih bez
+pravomoćnog odobrenja za gradnju (9/15), two rulebooks (8/14, 8/15) and FBiH laws (the Zakon o stvarnim pravima 66/13,
+100/13; the Zakon o preuzimanju Zakona o stambenim odnosima 11/98, 38/98, 19/99). All files are the Croatian edition
+(Narodne novine HNŽ); no Bosnian copy (Službene novine HNK) was found. The Assembly's yearly lists of adopted acts
+(`skupstina-hnz-k.ba`, see MH-202 above) give the gazette numbers.
+
+**Zakon o gradnji.** Files (both checked by SHA-256 in the recipe):
+`https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf` (4/13, the issue's pages 1–21,
+280 511 bytes, SHA-256 `075da0ac208717e5712468b5f4e46e6cc15a5811cfb0666d1f5f392dee38d70d`; despite the file name, the pages
+print 'Broj 4 strana 1' … '21') and `…/2026/04/2025-broj-16-Narodne-novine-3.pdf` (16/25 page 1, holding both amending laws
+of 28. 10. 2025, 248 243 bytes, SHA-256 `f937ed03321e6d9273ac3d4d411a0999f988b8de125ab4b4fdd890c7f53972eb`). Word-made, two
+columns, a text layer with ToUnicode (Times New Roman; the running header's 'Hercegovačko-neretvanske županije' in CGTimes;
+16/25 draws its bullets in Calibri). The issue prints each article's title as a plain centred line (no parentheses, no
+other font) under 'Članak N.'; it misprints one heading ('Čanak 71.') and two paragraph numbers ('( 2)', '( 3)'), prints one
+item with no space ('a)mehanička', čl. 4), numbers the only paragraphs of čl. 89 and 90 '(2)' and '(3)', and divides no word
+at a line end (its one line-end hyphen joins 'građevno-instalaterske'). The recipe lists these; the act's `meta.json` notes
+give each. Čl. 30 numbers none of its paragraphs, and 16/25 adds a '(3)' after 'stavka (2)' and makes the former third
+paragraph '(4)'. Amendment check: the Ministry lists the law as '4/13 i 16/25'; the Assembly's lists 1998–2024 show no
+amending act (they lack issue 4/13 itself, going from 5/13 to 3/13 in the 2013 list); 16/25 cites the base law as '4/13'
+alone. Čl. 90 ends the application of the earlier law, which it cites as 'Zakona o gradnji (“Narodne novine HNŽ”, br.
+5/04)' (the Assembly's 2004 list: 'Zakon o građenju', item 417, p. 4 of 5/04).
+
+**Zakon o prostornom uređenju: why it was not ingested.** The Ministry's file of the base text,
+`…/2026/04/2004-broj-4-Narodne-novine-19-38.pdf` (4 858 596 bytes, SHA-256
+`0b4a482717ed7f5d61088471bddee3578742ba67bf7310f0353ffd5bc6dba8ad`), is a scan of the gazette pages 19–38 of 4/04 (masthead
+'utorak, 8. lipnja 2004. … Broj 4 - Strana 19'): 20 pages, each one JPEG 1240 × 1752 pixels (/FlateDecode over /DCTDecode,
+quality 60, about 150 dpi), **scanned upside down**, no text layer. The text (two columns, small type) is legible on the
+rendered pages but would have to be transcribed by hand (`corpus/README.md`: `scripts/corpus/transcribed/`), with no other
+copy to check the transcription against: searched the Ministry's site, the Assembly's site and media library
+(`/wp-json/wp/v2/media?search=prostorn`: only the 2021 Prostorni plan HNK and its parts), the Government's site, the
+Wayback Machine for `mgpu-hnk.gov.ba`, `vlada-hnz-k.ba`, `skupstina-hnz-k.ba` and `mgpu.hnzk.ba`, and a web search. The
+amending laws have a text layer: 4/14 (`…/2026/04/2014-broj-4-Narodne-novine-26.pdf`, SHA-256
+`75f30731548a1bec32414c0fa5a12d5a2f10ae9dfb03ac13fcad22365b342842`; čl. 1 'U Zakonu o prostornom uređenju („Narodne novine
+HNŽ“, broj: 4/04), u članku 45. stavak 3. briše se.') and 16/25 (the file above; čl. 1 adds to čl. 50 after 'stavka (2)'
+a new stavak (3), 'Odredbe ovog Zakona ne primjenjuju se na:' roof solar panels for own needs, dismountable AC/DC charging
+points for at most two vehicles, and cable and overhead connections to the low-voltage and PTT network and connections of an
+existing building to the utilities). The Assembly's lists show no other amending act 1998–2024. Filed as MH-786 and MH-787.
+
+Not ingested either (outside the issue's two laws, or bylaws): the Zakon o odobravanju gradnje izvan granica nacionalnih
+spomenika … (5/08, text layer, `…/2026/04/2008-broj-5-Narodne-novine-4.pdf`), the Government's Uredba 4/05 (a scan) and the
+Odluka 9/15 on the status of buildings built without a permit.
