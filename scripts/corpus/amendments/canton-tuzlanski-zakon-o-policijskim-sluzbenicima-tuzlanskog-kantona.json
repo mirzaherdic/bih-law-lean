@@ -1,0 +1,708 @@
+[
+ {
+  "op": "replace",
+  "by": "17/23 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "expect": "(3) Izgled",
+  "old": "Uredba o jedinstvenoj policijskoj uniformi u Federaciji",
+  "new": "Uredba o jedinstvenoj policijskoj uniformi policijskih snaga u Federaciji („Službene novine Federacije BiH”, broj: 60/23)"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "expect": "(1) Pored dužnosti",
+  "old": "12. obrada osobnih podataka i vođenje evidencija;",
+  "new": "12. obrada ličnih podataka, uključujući i posebnu kategoriju ličnih podataka i vođenje evidencija;"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/23 čl. 3",
+  "article": "čl. 27",
+  "paragraph": 2,
+  "expect": "(2) Ukoliko nije drugačije",
+  "text": "(2) Ukoliko nije drugačije određeno ovim zakonom, sredstva sile kao što su: fizička sila uključujući borilačke vještine, sprej sa nadražujućom materijom, palica, sredstva za vezivanje, uređaj za prisilno zaustavljanje osobe ili vozila, hemijska sredstva, službeni psi, vodeni topovi, specijalna vozila, specijalne vrste oružja, eksplozivne naprave, vatreno oružje i sredstva za nasilno otvaranje i ulazak u prostoriju, mogu se upotrijebiti kada je to potrebno za zaštitu ljudskih života, odbijanje napada, savladavanje otpora, te sprečavanje bijega."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 4",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "expect": "(1) Fizička sila",
+  "old": "ozbiljno",
+  "new": "očigledno",
+  "word": true
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 5",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "expect": "(1) Policijski službenik",
+  "old": "uključujući i osobne podatke",
+  "new": "lične podatke, uključujući i obradu posebne kategorije ličnih podataka",
+  "note": "17/23 (Bosnian edition) quotes the words it replaces as 'uključujući i lične podatke'; the Croatian consolidated text reads 'uključujući i osobne podatke'."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 5",
+  "article": "čl. 33",
+  "paragraph": 2,
+  "expect": "(2) Prilikom obrade",
+  "old": "Prilikom obrade osobnih podataka",
+  "new": "Prilikom obrade osobnih i posebne kategorije ličnih podataka",
+  "note": "17/23 čl. 5: 'u prvom redu iza riječi „ličnih“ dodaju se riječi „i posebne kategorije ličnih“': the Croatian text's word there is 'osobnih'."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 5",
+  "article": "čl. 33",
+  "paragraph": 2,
+  "old": "broj: 49/06)",
+  "new": "broj: 49/06, 76/11 i 89/11)",
+  "added": "76/11 i 89/11",
+  "note": "17/23 čl. 5: 'iza broja „49/06“ dodaju se brojevi „76/11 i 89/11“'; the comma before them is the list's, as 10/26 čl. 9 quotes the result ('49/06, 76/11 и 89/11')."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 6",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "expect": "(1) Obrada osobnih podataka u policijske",
+  "old": "(1) Obrada osobnih podataka u policijske",
+  "new": "(1) Obrada osobnih i posebne kategorije ličnih podataka u policijske",
+  "added": "i posebne kategorije ličnih",
+  "note": "17/23 čl. 6: 'iza riječi „ličnih“ dodaju se riječi „i posebne kategorije ličnih“' without saying which of the two 'osobnih' (the Croatian text's word) of the paragraph's first sentence: read as the first, as in čl. 33 st. (2)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/23 čl. 7",
+  "article": "čl. 44",
+  "after": 4,
+  "text": "(5) Odobrenje za obavljanje dodatne aktivnosti uz naknadu iz stava (1) tačka b) ovog člana vrši se u skladu sa propisom koji donosi ministar, na prijedlog direktora Uprave policije."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 8",
+  "article": "čl. 48",
+  "paragraph": 1,
+  "expect": "(1) Policijski službenik pristupa",
+  "old": "2. u činu mlađeg inspektora - kao druga razina pristupanja za kandidate sa najmanje završenim prvim ciklusom visoke naobrazbe 180 ili 240 ECTS bodova ili VI stupnjem školske spreme.",
+  "new": "2. U činu mlađeg inspektora – kao drugi nivo pristupanja za kandidate sa najmanje VII stepenom stručne spreme ili završenim prvim ciklusom visokog obrazovanja na akreditovanoj visokoškolskoj ustanovi koji se vrednuje sa minimalno 180 ECTS bodova."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 9",
+  "article": "čl. 52",
+  "old": "c) najmanje IV stupanj školske spreme za čin policajca, a najmanje završenim prvim ciklusom visoke naobrazbe 180 ili 240 ECTS bodova ili VI stupanj školske spreme za čin mlađeg inspektora;",
+  "new": "c) minimalno IV stepen školske spreme za čin „policajac“, a za čin „mlađi inspektor“ VII stepen stručne spreme ili završen prvi ciklus visokog obrazovanja na akreditovanoj visokoškolskoj ustanovi koji se vrednuje sa minimalno 180 ECTS bodova;",
+  "note": "17/23 čl. 9 names 'stav (1)' of čl. 52, whose one paragraph is not numbered."
+ },
+ {
+  "op": "replace_article",
+  "by": "17/23 čl. 10",
+  "article": "čl. 57",
+  "expect": "(1) Testiranje se obavlja",
+  "paragraphs": [
+   "(1) Kandidati koji ispunjavaju opće i posebne uslove, te koji su podnijeli svu traženu dokumentaciju, imaju pravo pristupa testiranju.",
+   "(2) Prijave kandidata koji ne ispunjavaju uslove iz stava (1) ovog člana Komisija za izbor će odbaciti i sačiniti posebnu listu tih kandidata koju će oglasiti na oglasnoj ploči i internet stranici Ministarstva.",
+   "(3) Kandidati koji ispunjavaju uslove iz stava (1) ovog člana testiraju se po navedenom redoslijedu:\na) pisani test;\nb) test fizičke sposobnosti;\nc) drugi test u skladu sa propisom iz člana 56. ovog zakona.",
+   "(4) Kandidat koji ne pristupi ili ne zadovolji jedan od testova iz stava (3) ovog člana isključuje se iz daljeg postupka izbora.",
+   "(5) Komisija za izbor:\na) utvrđuje sadržaj testova iz stava (3) ovog člana, u skladu sa propisom iz člana 56. ovog zakona, vodeći računa da test fizičke sposobnosti uvažava tjelesne sposobnosti uzrokovane biološkim razlikama između muškaraca i žena;\nb) sačinjava i objavljuje listu kandidata koji su ostvarili pravo pristupa testiranju;\nc) utvrđuje konačan rezultat za svakog kandidata na osnovu ukupnog zbira rezultata svakog od testova;\nd) predlaže kandidate koji imaju najveći broj bodova, radi upućivanja na osnovnu obuku za kadete u skladu sa oglašenim brojem slobodnih radnih mjesta;\ne) obavlja i druge poslove u skladu sa propisom iz člana 56. ovog zakona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "17/23 čl. 11",
+  "article": "čl. 58",
+  "expect": "(1) Policijski organ objavljuje",
+  "paragraphs": [
+   "(1) Komisija za izbor objavljuje na oglasnoj ploči i internet stranici Ministarstva bodovnu listu sa rezultatima postignutim na svakom testu, kao i konačne rezultate svih kandidata koji su pristupili testovima najkasnije u roku od 30 dana od dana posljednjeg testiranja. Na bodovnoj listi navode se i kandidati koji su uspješno završili testiranje i kandidati koji su predloženi za osnovnu obuku za kadete. Istovremeno sa objavljivanjem bodovne liste objavljuje se i lista kandidata koji nisu pristupili testiranju ili nisu zadovoljili jedan od testova i koji su isključeni iz daljeg postupka izbora, sa naznačenjem razloga isključenja.",
+   "(2) Kandidat koji je pristupio testiranju iz člana 57. stav (3) ovog zakona ima neometan pristup rezultatima svojih testova na način koji je utvrđen propisom iz člana 56. ovog zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 12",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "expect": "(1) U roku od osam",
+  "old": "liste iz",
+  "new": "listi iz člana 57. stav (2) i"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "17/23 čl. 12",
+  "article": "čl. 59",
+  "paragraph": 3,
+  "expect": "(3) Tek kada policijski odbor"
+ },
+ {
+  "op": "insert_article",
+  "by": "17/23 čl. 13",
+  "after": "čl. 59",
+  "article": {
+   "article": "čl. 59a",
+   "heading": "(Provjera dostojnosti)",
+   "paragraphs": [
+    "(1) Nakon što Policijski odbor odluči o svim podnesenim žalbama, Komisija za izbor pokreće postupak provjere dostojnosti, putem Komisije za ocjenu dostojnosti, u skladu sa Pravilnikom o načinu provjere dostojnosti za obavljanje poslova policijskog službenika Uprave policije MUP-a TK.",
+    "(2) Na postupak provjere dostojnosti upućuje se potreban broj kandidata sa bodovne liste iz člana 58. stav (1) ovog zakona.",
+    "(3) Ukoliko se za nekog od kandidata utvrdi da nije dostojan za obavljanje policijskih poslova, isključuje se iz postupka izbora, te se na ocjenu dostojnosti upućuje sljedeći kandidat sa najviše ostvarenih bodova."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "17/23 čl. 13",
+  "after": "čl. 59a",
+  "article": {
+   "article": "čl. 59b",
+   "heading": "(Upućivanje kandidata na ljekarski pregled)",
+   "paragraphs": [
+    "(1) Komisija za izbor kandidata, kandidate za koje je utvrđeno da su dostojni za obavljanje policijskih poslova, a koji su ostvarili najveći broj bodova, upućuje na ljekarski pregled u ovlaštenu zdravstvenu ustanovu određenu propisom iz člana 42. stav (4) ovog zakona.",
+    "(2) Na ljekarski pregled upućuje se onaj broj kandidata koji odgovara broju oglašenih radnih mjesta.",
+    "(3) Ukoliko se za nekog od kandidata utvrdi da nije zdravstveno sposoban za obavljanje poslova policijskog službenika, isti se isključuje iz postupka izbora, te se na ljekarski pregled upućuje sljedeći kandidat sa najviše ostvarenih bodova.",
+    "(4) Ljekarski pregled kandidata se vrši u skladu sa propisom iz člana 42. stav (4) ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "17/23 čl. 13",
+  "after": "čl. 59b",
+  "article": {
+   "article": "čl. 59c",
+   "heading": "(Lista kandidata predloženih za osnovnu obuku za kadete)",
+   "paragraphs": [
+    "Po okončanju žalbenog postupka Komisija za izbor sačinjava listu kandidata predloženih za osnovnu obuku za kadete koju, nakon odobravanja od strane direktora Uprave policije, objavljuje na oglasnoj ploči i internet stranici Ministarstva."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 14",
+  "article": "čl. 60",
+  "old": "59. stavak (3)",
+  "new": "59c",
+  "note": "17/23 čl. 14: 'tekst “59. stav (3)” zamjenjuje se brojem “59c”'; the Croatian text reads '59. stavak (3)'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/23 čl. 15",
+  "article": "čl. 61",
+  "after": 1,
+  "text": "(2) Ukoliko se utvrdi da postoje sigurnosne smetnje kandidat se ne uvrštava u konačnu listu kandidata upućenih za osnovnu obuku za kadete i isključuje se iz dalje procedure, a upražnjena pozicija se ne popunjava sa drugim kandidatom koji je učestvovao u proceduri.",
+  "note": "17/23 čl. 15 adds 'novi stav (2)' to an article of one unnumbered paragraph; the first paragraph stays unnumbered, as printed."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 16",
+  "article": "čl. 74",
+  "paragraph": 4,
+  "expect": "(4) Ukoliko ne postoji",
+  "old": "može",
+  "new": "će",
+  "word": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/23 čl. 17",
+  "article": "čl. 76",
+  "paragraph": 2,
+  "expect": "(2) Policijski službenik sa najmanje",
+  "text": "(2) Policijski službenik sa najmanje završenim prvim ciklusom visokog obrazovanja na akreditovanoj visokoškolskoj ustanovi koji se vrednuje sa minimalno 180 ECTS bodova ili VII stepenom stručne spreme dobija početni čin mlađeg inspektora."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 18",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "expect": "(1) Dodijeljeni čin",
+  "old": "\n3. sukladno članku 77.",
+  "new": "\n3. u slučaju rasporeda na druge poslove zbog promijenjene radne sposobnosti;\n3. sukladno članku 77.",
+  "added": "3. u slučaju rasporeda na druge poslove zbog promijenjene radne sposobnosti;"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 18",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "old": "\n3. sukladno članku 77.",
+  "new": "\n4. sukladno članku 77.",
+  "added": "4.",
+  "renumber": "Dosadašnja tačka 3. postaje tačka 4."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/23 čl. 19",
+  "article": "čl. 79",
+  "after": 2,
+  "text": "(3) Činovi na uniformi policijskih službenika Kantona se, osim kao rameni prišivak, mogu nositi i na grudima (prednjici gornjih dijelova uniforme)."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 20",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "expect": "(1) Najkraće vrijeme",
+  "old": "čin starijeg policajca - tri godine;",
+  "new": "čin starijeg policajca - dvije godine;",
+  "added": "dvije"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 20",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "old": "do čina mlađeg inspektora - četiri godine u svakom činu;",
+  "new": "do čina mlađeg inspektora - dvije godine u svakom činu;",
+  "added": "dvije"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 20",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "old": "do čina glavnog inspektora - tri godine u svakom činu.",
+  "new": "do čina glavnog inspektora - dvije godine u svakom činu.",
+  "added": "dvije"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 21",
+  "article": "čl. 109",
+  "old": "30 dana",
+  "new": "tri mjeseca"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 22",
+  "article": "čl. 116",
+  "paragraph": 1,
+  "expect": "(1) Interni postupak",
+  "old": "Ureda za pritužbe javnosti",
+  "new": "Odbora za žalbe građana"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/23 čl. 22",
+  "article": "čl. 116",
+  "after": 5,
+  "text": "(6) Detaljniji propis o provođenju internog postupka donosi ministar, na prijedlog direktora Uprave policije."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/23 čl. 23",
+  "article": "čl. 118",
+  "paragraph": 2,
+  "expect": "(2) Disciplinsku komisiju",
+  "text": "(2) Disciplinsku komisiju uspostavlja direktor Uprave policije, a čine je predsjedavajući, dva člana i isti broj zamjenika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/23 čl. 23",
+  "article": "čl. 118",
+  "paragraph": 3,
+  "expect": "(3) Predsjedavajući disciplinske",
+  "text": "(3) Predsjedavajući mora imati najmanje čin samostalnog inspektora. Članovi i zamjenici su policijski službenici koji moraju imati najmanje čin „višeg inspektora“ ili najmanje čin „inspektora“ ukoliko je riječ o diplomiranom pravniku ili Bakalaureat/Bacheloru prava, sa ostvarenih 240 ECTS bodova. Najmanje jedan član disciplinske komisije mora biti diplomirani pravnik ili Bakalaureat/Bachelor prava, sa ostvarenih 240 ECTS bodova."
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 23",
+  "article": "čl. 118",
+  "paragraph": 4,
+  "expect": "(4) Disciplinskog tužitelja",
+  "old": "njegovog zamjenika",
+  "new": "njegove zamjenike"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 24",
+  "article": "čl. 120",
+  "paragraph": 10,
+  "expect": "(10) Obvezna",
+  "old": "šest mjeseci ili težu kaznu",
+  "new": "tri mjeseca ili težu kaznu - danom pravosnažnosti"
+ },
+ {
+  "op": "replace",
+  "by": "17/23 čl. 25",
+  "article": "čl. 130",
+  "paragraph": 1,
+  "expect": "(1) Radni odnos",
+  "old": "k) kada je policijskom službeniku izrečena pravomoćna disciplinska sankcija prestanka radnog odnosa zbog povrede službene dužnosti;",
+  "new": "k) kada je policijskom službeniku konačnim rješenjem izrečena disciplinska sankcija prestanka radnog odnosa zbog povrede službene dužnosti;"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 1",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "expect": "(1) Prije nego što",
+  "text": "(1) Прије него што полицијски службеник почне примјењивати полицијска овлашћења, обавезан је да се идентификује показивањем службене полицијске исказнице или полицијске значке, осим у случајевима када послове и задатке из своје надлежности обавља у полицијској униформи.",
+  "note": "10/26 (Serbian edition, Cyrillic): its new and inserted text is in Cyrillic as printed."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 1",
+  "article": "čl. 7",
+  "after": 3,
+  "text": "(4) Приликом примјене полицијских овлашћења, полицијски службеник у униформи је дужан, на захтјев лица према коме се овлашћење примјењује, то лице информисати о свом имену и презимену и броју службене полицијске исказнице."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "expect": "(1) Pored dužnosti",
+  "old": "3. privođenje;",
+  "new": "3. privođenje и задржавање;",
+  "added": "и задржавање"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "i vođenje evidencija;",
+  "new": "i vođenje писмених и електронских evidencija;",
+  "added": "писмених и електронских"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "after": 2,
+  "text": "(3) Министар, на приједлог директора Управе полиције, доноси ближи пропис о начину поступања полицијских службеника приликом обављања полицијских послова и примјени полицијских овлашћења."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "after": 1,
+  "text": "(2) Изузетно од одредбе става (1) овог члана, полицијски службеник може обављати службени разговор и прикупљати обавјештења од грађана на радном мјесту, другом погодном мјесту, а уз пристанак грађанина и у објекту његовог становања."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "expect": "(2) Razgovori",
+  "old": "(2) Razgovori",
+  "new": "(3) Razgovori",
+  "added": "(3)",
+  "renumber": "Досадашњи ставови (2), (3), (4) и (5) постају ставови (3), (4), (5) и (6)."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 4,
+  "expect": "(3) Poziv",
+  "old": "(3) Poziv",
+  "new": "(4) Poziv",
+  "added": "(4)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 5,
+  "expect": "(4) U iznimnim",
+  "old": "(4) U iznimnim",
+  "new": "(5) U iznimnim",
+  "added": "(5)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 6,
+  "expect": "(5) Obavljena",
+  "old": "(5) Obavljena",
+  "new": "(6) Obavljena",
+  "added": "(6)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 5,
+  "expect": "(5) U iznimnim",
+  "old": "do službenih prostorija.",
+  "new": "do službenih prostorija, о чему сачињава службену забиљешку.",
+  "added": ", о чему сачињава службену забиљешку.",
+  "note": "10/26 čl. 3: 'иза ријечи „просторија“ додају се ријечи „ , о чему сачињава службену забиљешку.“': the quoted words end with the sentence's full stop, which takes the place of the one after 'prostorija'."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/26 čl. 4",
+  "article": "čl. 16",
+  "expect": "(1) Bez pismenog naloga",
+  "paragraphs": [
+   "(1) Полицијски службеник врши привођење лица на основу писаног налога надлежног органа.",
+   "(2) Без писаног налога надлежног органа полицијски службеник може у службене просторије полицијског органа привести лице:\nа) чији је идентитет потребно утврдити или провјерити, када нема другог начина;\nб) за којим је службено покренута потрага;\nц) када се не одазове позиву за разговор из члана 15. овог закона;\nд) које нарушава или угрожава јавни ред и мир или угрожава безбједност саобраћаја, ако се успостављање јавног реда и мира или отклањање угрожавања не може постићи на други начин.",
+   "(3) Привођење из става (2) овог члана може трајати онолико дуго колико је неопходно за извршење полицијске радње, а најдуже шест сати од момента привођења, уколико то другим законом није другачије одређено."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 4",
+  "article": "čl. 16",
+  "field": "heading",
+  "old": "(Privođenje bez naloga)",
+  "new": "(Привођење лица)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 5",
+  "article": "čl. 17",
+  "after": 3,
+  "text": "(4) Оглашавање из става (3) овог члана се врши електронским путем уносом података о потрагама за лицима и стварима, а изузетно може се вршити и путем средстава јавног информисања."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/26 čl. 6",
+  "article": "čl. 21",
+  "expect": "(1) Naredbe se izdaju",
+  "paragraphs": [
+   "(1) Полицијски службеници упозорења и наредбе издају ради:\n1. отклањања опасности по живот и личну сигурност грађана;\n2. отклањања опасности по имовину;\n3. спречавања почињења кривичних дјела, откривања кривичних дјела, проналажења и хватања учинитеља кривичних дјела, откриванја и обезбјеђења трагова кривичних дијела и предмета који могу послужити као доказ у кривичном поступку;\n4. одржавања јавног реда и мира или успостављања нарушеног јавног реда и мира;\n5. онемогућавања приступа или задржавања у простору или објекту гдје то није дозвољено;\n6. обављања контроле и регулисања саобраћаја на путевима у складу са законом.",
+   "(2) Упозорења и наредбе издају се усменим или писменим путем, или на други одговарајући начин (оптичким или звучним сигналима, руком итд.)."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 6",
+  "article": "čl. 21",
+  "field": "heading",
+  "old": "(Uvjeti za izdavanje naredbi)",
+  "new": "(Услови за издавање упозорења и наредби)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 7",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "expect": "(1) Policijski službenik privremeno oduzima",
+  "old": "samopovređivanje, napad na drugu osobu ili bijeg.",
+  "new": "samopovređivanje, napad na drugu osobu ili bijeg.\n3. када је одузимање предмета предвиђено ЗКП или другим законом.",
+  "added": "3. када је одузимање предмета предвиђено ЗКП или другим законом.",
+  "note": "10/26 čl. 7: new item 3 after item 2, which still ends with a full stop, as printed."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 8",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "expect": "(1) Policijski službenik koji je",
+  "old": "24 sata",
+  "new": "48 сати",
+  "note": "10/26 čl. 8 quotes the words it replaces in Cyrillic ('24 сата')."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 9",
+  "article": "čl. 33",
+  "paragraph": 2,
+  "old": "49/06, 76/11 i 89/11",
+  "new": "12/25",
+  "note": "10/26 čl. 9: 'ријечи „49/06, 76/11 и 89/11”, замјењују се ријечју „12/25.”': the full stop inside the closing quotation mark ends the sentence; the paragraph's text goes on ') i odredbama ovog zakona.'"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "radi sprečavanja i suzbijanja kriminala i održavanja javnog reda",
+  "new": "у сврху спречавања истраге и откривања кривичних дјела или гоњења починалаца кривичних дјела, извршавања кривичних санкција, укључујући заштиту од пријетњи јавној безбједности и њихово спречавање и одржавања јавног реда и мира",
+  "note": "10/26 čl. 10 quotes the words it replaces in Cyrillic ('ради спречавања и сузбијања криминала и одржавања јавног реда')."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "expect": "(2) Prilikom obrade",
+  "old": "\na) vodi evidenciju o svim zbirkama osobnih podataka i prijavljuje ih Agenciji za zaštitu osobnih podataka sukladno člancima 13., 14. i 15. Zakona o zaštiti osobnih podataka („Službeni glasnik BiH”, br. 49/06, 76/11 i 89/11);",
+  "new": "\nа) води евиденцију о свим збиркама личних података;"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 10",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "old": "\nd) ograničava sakupljanje osobnih podataka koji se odnose na rasno podrijetlo nositelja podataka, njegovo vjersko uvjerenje, seksualno opredjeljenje, političko mišljenje ili pripadnost određenim pokretima ili organizacijama koje nisu zakonom zabranjene. Sakupljanje ovih osobnih podataka može biti provedeno samo ako je to neophodno za potrebe određene istrage;",
+  "new": "\nд) обрађује личне податке који откривају расно или етничко поријекло, политичка мишљења, вјерска или филозофска увјерења или припадност синдикату, као и обрада генетских података, биометријских података у сврху јединствене идентификације лица или података о здрављу или података о полном животу или сексуалној оријентацији лица, искључиво ако је то нужно, придржавајући се одговарајућих заштитних мјера у вези с правима и слободама носиоца података, поштујући одредбе члана 66. Закона о заштити личних података.",
+  "note": "10/26 čl. 10: items а) and д) of st. (2) replaced, labelled in Cyrillic as printed; the new item д) ends with a full stop (the amending article prints no closing quotation mark)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 11",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "expect": "(2) Policijski organ neće",
+  "text": "(2) Полицијски орган може дјелимично или у потпуности ограничити право приступа личном податку носиоцу података, сходно одредбама члана 71. Закона о заштити личних података, уз поштивање основних права и легитимних интереса носиоца података, како би се:\na) спријечило ометање службеног или законом уређеног прикупљања информација, истрага или поступака;\nb) избјегло ометање спречавања, истраге и откривања кривичних дјела или гоњења починиоца кривичних дјела или извршавања кривичних санкција;\nc) заштитила јавна безбједност;\nd) заштитила државна безбједност;\ne) заштитила права и слободе других.",
+  "note": "10/26 čl. 11: the new st. (2) labels its items with the Latin letters a) to e), as printed."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 12",
+  "article": "čl. 41",
+  "paragraph": 5,
+  "expect": "(5) Policijski službenik neće zauzimati"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 12",
+  "article": "čl. 41",
+  "paragraph": 5,
+  "expect": "(6) Policijski",
+  "old": "(6) Policijski",
+  "new": "(5) Policijski",
+  "added": "(5)",
+  "renumber": "Досадашњи ставови (6), (7) и (8) постају ставови (5), (6) и (7)."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 12",
+  "article": "čl. 41",
+  "paragraph": 6,
+  "expect": "(7) Policijski",
+  "old": "(7) Policijski",
+  "new": "(6) Policijski",
+  "added": "(6)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 12",
+  "article": "čl. 41",
+  "paragraph": 7,
+  "expect": "(8) Policijski",
+  "old": "(8) Policijski",
+  "new": "(7) Policijski",
+  "added": "(7)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 12",
+  "article": "čl. 41",
+  "after": 7,
+  "text": "(8) У случају да је полицијски службеник ван службене дужности подузео радње које се односе на заштиту живота и личне безбједности грађана, спречавања извршења кривичних дјела и хватања њихових починилаца, као и послове и задатке одржавања јавног реда и мира, истом припадају сва права и овлашћења полицијског службеника који се налази на службеној дужности."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 13",
+  "article": "čl. 59a",
+  "after": 3,
+  "text": "(4) На одлуку из става (3) овог члана, којом се утврђује и да кандидат није достојан за обављање послова полицијског службеника, провјеравано лице може уложити жалбу Полицијском одбору у року од осам дана од дана пријема одлуке."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 14",
+  "article": "čl. 69",
+  "after": 3,
+  "text": "(4) Оцјена пробног рада има правни учинак оцјене рада, те се може користити у поступку унапређења полицијских службеника."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/26 čl. 15",
+  "article": "čl. 73",
+  "expect": "(1) Ravnatelj Uprave policije može rasporediti",
+  "paragraphs": [
+   "(1) Директор Управе полиције може, када потреба службе захтијева, привремено распоредити полицијског службеника, уз његову сагласност, на радно мјесто за које је прописан непосредно виши или непосредно нижи чин од оног који службеник има.",
+   "(2) Директор Управе полиције може распоредити полицијског службеника на радно мјесто за које је прописан виши чин од оног који полицијски службеник има, без његове сагласности, када је то у интересу полицијског органа и у циљу обезбјеђења непходног континуитета рада у обављану послова из надлежности полицијског органа, те може трајати све до попуне упражњеног радног мјеста путем редовне процедуре.",
+   "(3) Директор Управе полиције може распоредити полицијског службеника на радно мјесто за које је прописан нижи чин од оног који полицијски службеник има, без његове сагласности, у сљедећим случајевима:\nа) када потребе полицијског органа налажу обављање хитних послова и задатака у ограниченом временском периоду или\nб) када је неопходно пружити помоћ полицијском службенику који обавља друге послове и задатке или привремено замијенити одсутног службеника.",
+   "(4) Распоређивање из става (3) овог члана може трајати најдуже шест мјесеци и таква се врста распоређивања може извршити једном у четири године.",
+   "(5) За вријеме распоређивања из ставова (1), (2) и (3) овог члана, полицијски службеник задржава свој чин, плату, повећање и накнаде у складу са законом, те разлике плате за радно мјесто за које је прописан виши чин, а на које је привремено распоређен."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 15",
+  "article": "čl. 73",
+  "field": "heading",
+  "old": "(Raspoređivanje na radno mjesto za koje je propisan niži čin)",
+  "new": "(Привремено распоређивање на радно мјесто за које је прописан непосредно виши или непосредно нижи чин)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 16",
+  "article": "čl. 80",
+  "paragraph": 2,
+  "expect": "(2) Policijski službenici koji se",
+  "old": "u čin narednika, ",
+  "new": "",
+  "note": "10/26 čl. 16: 'ријечи „у чин наредника” бришу се' (the Croatian text: 'u čin narednika', with the comma after it)."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 17",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "expect": "(2) Pri davanju preporuke",
+  "old": "2. da je bio ocijenjen ocjenom “dobar” ili višom ocjenom za svoj rad u posljednje tri godine;",
+  "new": "2. да је оцијењен оцјеном „добар” или вишом оцјеном за свој рад у посљедње три године за унапређење у чинове наредника, старијег наредника, млађег инспектора, вишег инспектора, самосталног инспектора и главног инспектора, а за унапређење у чинове старијег полицајца и инспектора да је оцијењен оцјеном „задовољава” или вишом оцјеном за свој рад у посљедње двије године.",
+  "note": "10/26 čl. 17: the new item 2 ends with a full stop, as printed (items 3 to 5 follow)."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 18",
+  "article": "čl. 107",
+  "paragraph": 1,
+  "expect": "(1) Policijski službenici imaju",
+  "old": "najmanje 20, a najviše 30",
+  "new": "najmanje 22, a najviše 36",
+  "added": "22"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 18",
+  "article": "čl. 107",
+  "paragraph": 2,
+  "expect": "(2) Godišnji odmor",
+  "text": "(2) Годишњи одмор на који полицијски службеници имају право одређује се на сљедећи начин:\nГодине радног искуства Радни дани\nод 6 мјесеци до 2 године 22\nод 2 до 5 година 24\nод 5 до 8 година 26\nод 8 до 11 година 28\nод 11 до 14 година 30\nод 14 до 17 година 32\nод 17 до 20 година 33\nод 20 до 23 година 34\nод 23 до 26 година 35\nпреко 26 година 36",
+  "note": "10/26 čl. 18: the new table, header and one row per line, its cells joined by spaces; the amending article prints no closing quotation mark after the table. The second number replaced in st. (1) is '30' → '36'."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 19",
+  "article": "čl. 116",
+  "paragraph": 4,
+  "expect": "(4) Interni postupak",
+  "old": "u roku od 30 dana",
+  "new": "u roku od 90 dana",
+  "added": "90"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 20",
+  "article": "čl. 124",
+  "paragraph": 1,
+  "expect": "(1) Za lakše",
+  "old": "u roku od 60 dana",
+  "new": "u roku od 120 dana",
+  "added": "120"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 21",
+  "article": "čl. 125",
+  "paragraph": 2,
+  "expect": "(2) Vođenje postupka",
+  "old": "na koruptivno kazneno",
+  "new": "na kazneno",
+  "note": "10/26 čl. 21: 'ријеч „коруптивно“ брише се'."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 21",
+  "article": "čl. 125",
+  "paragraph": 5,
+  "expect": "(5) Disciplinska komisija",
+  "old": "blagovremeno ga okončati.",
+  "new": "blagovremeno ga okončati изузев прекида из члана 124. став (3) овог закона.",
+  "added": "изузев прекида из члана 124. став (3) овог закона"
+ }
+]

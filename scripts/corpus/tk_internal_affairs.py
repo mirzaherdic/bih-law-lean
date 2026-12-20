@@ -231,6 +231,14 @@ def reshape(articles: list[dict], act: dict) -> list[str]:
     return done
 
 
+AMENDING_FIXES = (
+    ("11/18", " Petak, 06.07.2018. god. SLU@BENE NOVINE TUZLANSKOG KANTONA Broj 11 - Strana 925 ", " "),
+    ("14/17", " Ponedjeljak, 09.10.2017. god. SLUŽBENE NOVINE TUZLANSKOG KANTONA Broj 13 - 4trana 1323 ", " "),
+    ("17/23", " Petak, 03.11.2023. god. SLUŽBENE NOVINE TUZLANSKOG KANTONA Broj 17 - Strana 2617" * 2 + " ", " "),
+    ("10/26", " Петак, 10.7.2026. год. СЛУЖБЕНЕ НОВИНЕ ТУЗЛАНСКОГ КАНТОНА Број 10 - Страна 1191" * 2 + " ", " "),
+)
+
+
 def build(slug: str, offline: bool) -> int:
     act = ACTS[slug]
     folder = ROOT / "corpus" / JURISDICTION / slug
@@ -248,6 +256,13 @@ def build(slug: str, offline: bool) -> int:
     texts = {}
     for number, key in act["amendments"]:
         texts[number] = amending_text(fetch(number, folder, offline), key, number)
+    # running headers the layout reads inside an amending text (the Ministry's pages keep them in the text layer
+    # where pdf_text does not take them for headers), removed before the inserted words are checked
+    for number, wrong, right in AMENDING_FIXES:
+        if number in texts:
+            if texts[number].count(wrong) != 1:
+                raise SystemExit(f"{slug}: {wrong!r} not once in the text of {number}")
+            texts[number] = texts[number].replace(wrong, right)
     if "--dump" in sys.argv:
         for number, text in texts.items():
             print(f"=== {number}\n{text}\n")
