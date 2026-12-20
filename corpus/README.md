@@ -319,3 +319,4 @@ file is in exactly one place.
 | The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space,… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452… | `notes/canton-unsko-sanski.md` |
+| The ZDK health care laws (MH-177; the Zakon o uvjetima koje treba ispunjava… | `notes/canton-zenicko-dobojski.md` |
