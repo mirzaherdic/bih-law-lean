@@ -90,7 +90,9 @@ inductive Deontic (S C : Type) where
 * `yields src`: the norm's text gives way to norms from `src` ('ako zakonom nije drugačije
   određeno', 'ako posebnim zakonom nije drugačije propisano'), at any rank.
 * `outranks src`: a higher constitution gives this norm priority over norms from `src`, across
-  legal orders (BiH Constitution čl. II st. 2 for the European Convention and its protocols). -/
+  legal orders (BiH Constitution čl. II st. 2 for the European Convention and its protocols), or the
+  bylaws from `src` were issued to execute this norm's bylaw, which `Rank` cannot tell apart
+  (MH-722, `unsettled_of_outranks`). -/
 structure Norm (S C : Type) where
   source : Source
   enacted : Nat := 0
@@ -187,8 +189,8 @@ inductive Basis where
   one act (amendments included, once consolidated) are never ordered by it. -/
   | posterior
   /-- *Lex superior*: the higher rank in one legal order, or a constitution's priority clause
-  across legal orders (`StateConstitutionOver`, `Norm.outranks`), unless the higher norm itself
-  yields. -/
+  across legal orders (`StateConstitutionOver`, `Norm.outranks`), or a bylaw over a bylaw issued
+  under it (`Norm.outranks`), unless the higher norm itself yields. -/
   | superior
   /-- An article that says which prevails: the losing norm yields, or the winner overrides a norm
   of its own order and rank. -/
@@ -306,6 +308,27 @@ theorem unsettled_of_order_ne {a b : Norm S C}
       | inl h => exact hy h
       | inr h => exact hxy h.2.1
   exact ⟨key hne hyb, key (Ne.symm hne) hya⟩
+
+/-- A bylaw against a bylaw issued under it (MH-722, `docs/method/formalizing.md`, "Priority data"): both are
+`.bylaw` of one legal order, and the priority of the act a bylaw was issued under is `a.outranks` (the lower act).
+When `a` is not later than `b`, not strictly narrower, and no express clause orders them, neither is settled: *lex
+superior* points to `a`, so `b` is not settled over it however late or special `b` is, and nothing reconciling
+points to `a`. The collision is genuine (the lower bylaw is unlawful where it collides), as `unsettled_of_rank_ne`
+makes a bylaw against its law. -/
+theorem unsettled_of_outranks {a b : Norm S C} (hout : a.outranks b.source) (hya : ¬ a.yields b.source)
+    (hdate : a.enacted ≤ b.enacted) (hspec : ¬ MoreSpecific a b)
+    (hyb : ¬ b.yields a.source) (hoa : ¬ a.overrides b.source) :
+    ¬ Settled a b ∧ ¬ Settled b a := by
+  refine ⟨?_, fun h => h.2 .superior ⟨Or.inr (Or.inr hout), hya⟩⟩
+  intro ⟨⟨β, hr, hp⟩, _⟩
+  cases β with
+  | specialis => exact hspec hp.2.2
+  | posterior => exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le hp.2.2.2.2 hdate)
+  | superior => cases hr
+  | express =>
+    cases hp with
+    | inl h => exact hyb h
+    | inr h => exact hoa h.1
 
 /-- *Lex superior* beats *lex posterior*: a later norm of lower rank in the same legal order does
 not prevail over an earlier higher one, whatever their dates; the higher one is applied. -/

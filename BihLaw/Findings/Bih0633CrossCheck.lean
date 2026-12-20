@@ -111,7 +111,10 @@ def fellingRev (rev : Nat) (felled : Bool) : Nat := if felled then rev else 0
 drveta na panju i prihoda ostvarenog od nedrvnih šumskih proizvoda i uplaćuje se …: c) 5,0 % na namjenski račun
 općine na čijoj teritoriji se ostvaruje prihod". Condition: the payer is the user of state forests (čl. 33).
 Complies: each municipality receives 5,0 % of the revenue earned on its territory. `outranks` the Naputak only:
-it is issued "Temeljem članka 46. stavak 5. Uredbe o šumama" for the charges "propisanih Uredbom o šumama". -/
+it is issued "Temeljem članka 46. stavak 5. Uredbe o šumama" for the charges "propisanih Uredbom o šumama". Added after the comparison, for the convention of MH-722 (`formalizing.md`,
+"A bylaw against a bylaw issued under it"): Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
+(Službene novine Federacije BiH 35/05) čl. 66 st. 1 "u cilju omogućavanja izvršavanja zakona i drugih propisa za
+koje su zaduženi", čl. 67 st. 1 "samo onda kada su za to izričito ovlašteni … i u granicama ovlaštenja". -/
 def perTerritory : Norm Situation Conduct :=
   { source := uredbaSrc "čl. 47 st. 1 tač. c"
     enacted := 20091231

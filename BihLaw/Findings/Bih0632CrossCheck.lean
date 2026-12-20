@@ -110,7 +110,10 @@ def chargeOwed (s : Situation) : Prop :=
 the applicant being one st. 3 allows ("samo vlasnik, koncesionar i drugo ovlašteno lice") in the procedure
 whose permit st. 2 and 5 describe. Complies: payment strictly before the day works begin. `outranks` the
 Naputak only: the Naputak is issued "Temeljem članka 46. stavak 5. Uredbe o šumama" (preamble) for the
-charges "propisanih Uredbom o šumama" (point 1). -/
+charges "propisanih Uredbom o šumama" (point 1). Added after the comparison, for the convention of MH-722 (`formalizing.md`,
+"A bylaw against a bylaw issued under it"): Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine
+(Službene novine Federacije BiH 35/05) čl. 66 st. 1 "u cilju omogućavanja izvršavanja zakona i drugih propisa za
+koje su zaduženi", čl. 67 st. 1 "samo onda kada su za to izričito ovlašteni … i u granicama ovlaštenja". -/
 def payBeforeWorks : Norm Situation Conduct :=
   { source := uredbaSrc "čl. 38 st. 6"
     enacted := 20091231
