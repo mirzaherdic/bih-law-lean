@@ -12,15 +12,15 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 99 | 69 | 0 | 0 | 0 | 119 | 199 |
-| finite_case | 4 | 28 | 139 | 115 | 0 | 2 | 24 | 6 | 286 |
-| threshold_grid | 4 | 28 | 158 | 80 | 11 | 15 | 19 | 3 | 270 |
-| dead_rule | 5 | 28 | 6 | 234 | 0 | 0 | 0 | 45 | 273 |
-| impossible_duty | 5 | 28 | 6 | 236 | 0 | 0 | 0 | 43 | 275 |
-| definition_defect | 3 | 0 | 28 | 9 | 0 | 0 | 1 | 277 | 40 |
-| gap | 5 | 28 | 6 | 237 | 0 | 0 | 0 | 42 | 276 |
-| temporal_scope | 4 | 28 | 6 | 247 | 0 | 0 | 0 | 33 | 285 |
-| joint_compliance | 4 | 28 | 151 | 101 | 0 | 10 | 24 | 0 | 284 |
+| semantic | 3 | 28 | 97 | 71 | 0 | 0 | 0 | 119 | 199 |
+| finite_case | 4 | 28 | 137 | 115 | 0 | 2 | 26 | 6 | 284 |
+| threshold_grid | 4 | 28 | 156 | 80 | 13 | 15 | 19 | 3 | 268 |
+| dead_rule | 5 | 28 | 4 | 236 | 0 | 0 | 0 | 45 | 273 |
+| impossible_duty | 5 | 28 | 4 | 238 | 0 | 0 | 0 | 43 | 275 |
+| definition_defect | 3 | 0 | 26 | 11 | 0 | 0 | 1 | 277 | 40 |
+| gap | 5 | 28 | 4 | 239 | 0 | 0 | 0 | 42 | 276 |
+| temporal_scope | 4 | 28 | 4 | 249 | 0 | 0 | 0 | 33 | 285 |
+| joint_compliance | 4 | 28 | 149 | 101 | 0 | 12 | 24 | 0 | 282 |
 | amendment_regression | 2 | 0 | 58 | 0 | 0 | 103 | 129 | 26 | 60 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 | education | 10 | 0 | 119 | 256 | 1 | 16 | 41 | 147 | 385 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 71 | 143 | 1 | 17 | 46 | 117 | 239 |
-| internal-affairs | 0 | 0 | 23 | 45 | 6 | 9 | 12 | 15 | 68 |
+| internal-affairs | 0 | 0 | 5 | 57 | 8 | 11 | 14 | 15 | 62 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 10 | 24 | 60 | 106 | 0 | 14 | 23 | 73 | 200 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -48,7 +48,7 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-bosansko-podrinjski | 0 | 0 | 27 | 18 | 0 | 0 | 2 | 3 | 45 |
+| canton-bosansko-podrinjski | 0 | 0 | 9 | 30 | 2 | 2 | 4 | 3 | 39 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
 | canton-tuzlanski | 0 | 0 | 13 | 26 | 3 | 5 | 13 | 50 | 39 |
@@ -81,7 +81,9 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | not_applicable |
 | `canton-posavski/naputak-o-radnom-vremenu-u-zdravstvenim-ustanovama-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-posavski/odluka-o-utvrdivanju-visine-naknade-upravnih-vijeca-zdravstvenih-ustanova-u-zupaniji-posavskoj` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -373,6 +375,7 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 - `documentation/screening/mh-180.json (MH-180)`
 - `documentation/screening/mh-182.json (MH-182)`
 - `documentation/screening/mh-185.json (MH-185)`
+- `documentation/screening/mh-189.json (MH-189)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -412,4 +415,4 @@ Acts: 318 (290 with extracted norms). Techniques: 10. Pairs: 3180.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 368.
+Findings named by `searched` entries (new or related): 377.
