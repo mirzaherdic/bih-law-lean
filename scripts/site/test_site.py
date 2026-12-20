@@ -110,6 +110,7 @@ class Domains(unittest.TestCase):
             "Ustav Republike Srpske": "Constitutional law and elections",
             "Zakon o upravnom postupku": "Administrative procedure",
             "Uredba o šumama": "Forests",
+            "Zakon o igrama na sreću": "Games of chance",
         }
         for title, domain in cases.items():
             self.assertEqual(domain_of(title), domain, title)
