@@ -2,6 +2,72 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "fbih-naputak-sume-47",
+      "title": "FBiH Naputak 44/10 points 42 and 47: the payment period of the charge for the generally beneficial functions of forests, by whether the payer is a resident natural person carrying on an independent activity as main occupation",
+      "module": "BihLaw.Discovery.FbihNaputakSume47",
+      "rules": 2,
+      "features": [
+        {
+          "field": "fizickaOsnovno",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 47"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 40",
+          "status": "unsupported",
+          "why": "who pays the charge at all, not its period; compared with the Uredba's čl. 48 st. 1 by reading (another act: a schedule is one act)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 42",
+                "čl. 47"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "fizickaOsnovno": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 47",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "fizickaOsnovno": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-pbu-145",
       "title": "FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … čl. 145 tač. a–c: the floor area per bed in a patient room, by the patient's age",
       "module": "BihLaw.Discovery.FbihPbu145",

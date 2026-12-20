@@ -2,6 +2,58 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "fbih-naputak-sume-47",
+      "pair": [
+        "čl. 42",
+        "čl. 47"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "fizickaOsnovno": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihNaputakSume47",
+        "theorem": "BihLaw.Discovery.FbihNaputakSume47.settled_c42_c47"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Naputak 44/10 points 42 and 47: čl. 42 and čl. 47 both apply at  (fizickaOsnovno = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+            "gazette": "Službene novine Federacije BiH 44/10",
+            "article": "čl. 42",
+            "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+            "quote": "Rok za plaćanje naknade je tromjesečno odnosno u roku od 30 dana za proteklo tromjesečje (kvartal)"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "bylaw",
+            "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+            "gazette": "Službene novine Federacije BiH 44/10",
+            "article": "čl. 47",
+            "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+            "quote": "Fizička osoba - rezident Federacije koja samostalno obavlja gospodarsku, profesionalnu ili drugu djelatnost kao osnovno zanimanje obračunava i uplaćuje naknadu iz poglavlja III., odjeljak H, najkasnije do desetog u mjesecu za protekli mjesec."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-naputak-sume-47: at  (fizickaOsnovno = true) both čl. 42 and čl. 47 apply and fix different outcomes. Priority: settled by lex specialis (čl. 47 is strictly narrower): not a candidate. Readings taken as input: One payment has one period: a quarterly and a monthly period for the same payer clash (Outcomes.exact); paying monthly is not read as also paying quarterly, since each point sets the deadline of the payment for its period. Point 42 (section H) speaks of every payer of the charge; point 47 (chapter IV) names the natural persons of point 40's second sentence that carry on the activity as main occupation, and is read as the special rule for them (it adds a condition to point 42's case and states another period). The annual settlement of point 42 ('po završnom godišnjem računovodstvenom izvješću') is left out of the outcome: point 47 does not speak of it. Not modelled: čl. 40 (who pays the charge at all, not its period; compared with the Uredba's čl. 48 st. 1 by reading (another act: a schedule is one act)).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-pbu-145",
       "pair": [
         "čl. 145 tač. a",
