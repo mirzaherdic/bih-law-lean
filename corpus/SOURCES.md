@@ -210,3 +210,4 @@ file and a row here.
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
+| Zeničko-dobojski kanton: education laws (MH-175) | `canton-zenicko-dobojski` |

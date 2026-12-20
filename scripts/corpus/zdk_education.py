@@ -127,9 +127,15 @@ NOTES = {
     "zakon-o-osnovnoj-skoli": [
         "Čl. 120 repeals the earlier Zakon o osnovnoj školi ('broj: 5/04, 20/07, 9/11 i 4/14'); the law enters into "
         "force on the eighth day after its publication (čl. 121).",
+        "Kept as printed: the two-letter items of čl. 3 st. (1) run 'ah)', 'aj)' (no 'ai)'); čl. 42 st. (1) and čl. 52 "
+        "st. (4) end in '(CIPS).' and '(1).' printed on a line of their own (rejoined).",
     ],
     "zakon-o-srednjoj-skoli": [
         "The law enters into force on the eighth day after its publication (čl. 177).",
+        "Kept as printed: 'navede-nog' with a hyphen inside a line (čl. 167 st. (2), page 137 of the issue), and the "
+        "last clause of čl. 141 st. (2) printed again as st. (3). The issue's text layer gives every printed line as a "
+        "line of its own; items 'ab)' … and 'a.' … each on its line, and lines that start with a number continuing a "
+        "citation ('člana' / '140. stav (2)'), are rejoined as printed (zdk_education.broken).",
     ],
     "zakon-o-visokom-obrazovanju": [
         "Paragraph numbers: 12/22 prints the paragraph numbers of the law, '(1)' to '(9)', as small pictures (a "
@@ -207,11 +213,13 @@ ACTS = {
         "divided": ("defekto-lozi", "discipli-nskog", "djelo-kruga", "konku-rencije", "metodi-čku", "nadpro-sječne",
                     "nekompete-ntnosti", "neotklonje-nim", "nepristra-snost", "obilježa-vanje", "programi-ranju",
                     "prosvje-tnog", "sindika-tom", "skupo-vima", "sniža-vanje", "vaninsti-tucionalni"),
+        "fixes": (("40- časovne", "40-časovne"),),   # čl. 112 st. (6) tač. b), '40-' at a line end (page 120)
         "amendments": [], "check": "secondary",
     },
     "zakon-o-visokom-obrazovanju": {
         "title": "Zakon o visokom obrazovanju",
         "issue": "12/22", "item": "316.", "expected": 159, "pictures": True, "unnumbered_lines": True,
+        "rejoin": (("čl. 28", "u tački a),", "b) i e)"),),
         "compounds": ("Zeničko-dobojskog", "ekspertsko-konsultantsku", "naučno-tehnološki", "radno-pravni"),
         # (issue, item number of the act in the issue)
         "amendments": [("15/24", "667."), ("5/25", "202."), ("12/26", "471."), ("19/26", "765.")],
@@ -311,6 +319,26 @@ def issue_text(raw: bytes, act: dict, pictures: dict | None):
     pages = page_lines(raw, pictures, act.get("translate"))
     return usk.joined_lines(pages)
 
+
+# usk_education.broken, which rejoin uses, joins a line that starts in lower case to the line before unless it is a
+# list item "a)" or "aa)"; these acts also print items with two different letters ("ab)", "ac)", primary čl. 3 and 117,
+# secondary čl. 3 and 173) and items "a.", "b." (secondary čl. 150), each on a line of its own. And it leaves apart a
+# line that starts with a number and a full stop ("140. ovog Zakona", "17. godine života") as a list item, where the
+# line before ends inside a citation or a phrase: such a line continues it.
+_usk_broken = usk.broken
+CONTINUED_NUMBER = re.compile(r"(\bčlan(a|om|u|ovima|ova)|\bčl\.|\bstav(a|om|u)?|\btačk[aeiu]|\bod|\bdo|\bi|\bsa|"
+                              r"\bnavršene|,)$")
+
+
+def broken(a: str, b: str) -> bool:
+    if re.match(r"^[a-zčćđšž]{2}\)\s", b) or re.match(r"^[a-h]\.\s", b):
+        return False
+    if re.match(r"^\d+\.\s", b) and CONTINUED_NUMBER.search(a):
+        return True
+    return _usk_broken(a, b)
+
+
+usk.broken = broken
 
 TITLES = ("ZAKON", "ZAKON O SREDNJOJ ŠKOLI", "ZAKON O VISOKOM OBRAZOVANJU")
 SIGNATURE = re.compile(r"^Broj:")
@@ -499,6 +527,13 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     lines = cut(lines, act)
     lines, dropped, joined = usk.rejoin(lines, hyphens)
     lines, decided = resolve_hyphens(lines, hyphens, act)
+    # a compound broken after its hyphen behind a digit ('40-' / 'časovne'), which join() takes for two words:
+    # (as joined, as printed), each found once
+    for wrong, right in act.get("fixes", ()):
+        if sum(line.count(wrong) for line in lines) != 1:
+            raise SystemExit(f"{act['title']}: {wrong!r} not found once")
+        lines = [line.replace(wrong, right) for line in lines]
+        joined.append(f"{wrong!r} read as {right!r}")
     if pictures is not None:
         lines = split_markers(lines)
     articles = usk.unmask(split_articles(usk.mask(lines)))
