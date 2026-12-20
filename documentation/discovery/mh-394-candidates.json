@@ -6951,6 +6951,188 @@
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
+    },
+    {
+      "schedule": "zp-zpug-134",
+      "pair": [
+        "čl. 121 st. 1",
+        "čl. 134 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "privremeni": true,
+          "do12": true
+        },
+        "point": [
+          91
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpZpug134",
+        "theorem": "BihLaw.Discovery.ZpZpug134.genuine_c121_1_c134_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0653",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski Zakon o prostornom uređenju i građenju čl. 121 st. 1 and čl. 134 st. 1: čl. 121 st. 1 and čl. 134 st. 1 both apply at dani korištenja od postavljanja = 91 dan (privremeni = true, do12 = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 121 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Odobrenje za građenje nije potrebno za: – pomoćne građevine namijenjene redovnoj uporabi individualnog stambenog objekta, koje se grade na parceli za koju je izdano odobrenje za građenje, što podrazumijeva: individualne garaže, spremišta, drvarnice bruto površine do 30 m2 i visine sljemena do 5 m, nastrešnice, – bunare za vodu, cisternu za vodu zapremine do 10 m3 i septičke jame zapremine do 10 m3 ; – staklenike za bilje bruto tlocrtne površine do 30 m2 i visine vijenca do 4 m od nivoa okolnog terena; – montažne objekte i kioske gotove konstrukcije i površine do 12 m2"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 134 st. 1",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Građevine za potrebe sajmova i javnih manifestacija, te privremeni montažni objekti koji će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zpug-134: at dani korištenja od postavljanja = 91 dan (privremeni = true, do12 = true) both čl. 121 st. 1 and čl. 134 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object (the subject both rules share: 'montažne objekte i kioske gotove konstrukcije', 'privremeni montažni objekti'), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 121 st. 1 names them together. The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 121 st. 1 names an area, one bound ('površine do 12 m2', read as covering both montage objects and kiosks: 'gotove konstrukcije i površine do 12 m2' follows both nouns). No unit is converted. The situation type is restricted to objects for which the conditions of čl. 121 st. 2 are met ('mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi …'): without them čl. 121 st. 1 allows nothing. The restriction applies to every rule alike. The days are whole calendar days of intended use counted from the placing ('koji će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 134 st. 1 names; čl. 121 st. 1 names no duration, so it reaches objects of any intended use. The outcomes exclude each other for one object (Outcomes.exact): čl. 121 st. 1 says the building permit is not needed (the object may be placed without one); čl. 134 st. 1 says the object may be placed only on the basis of a building permit for temporary buildings ('samo', a prohibition of placing it without one). Neither rule names the other as its exception: čl. 120 st. 1 excepts čl. 121 from the duty to have a building permit for 'građenju nove i rekonstrukciji postojeće građevine', but čl. 134 names no exception, and čl. 121 st. 1 names no exception for temporary objects. Not modelled: čl. 134 st. 1 (buildings for fairs and public events are another subject than montage objects (not in the situation type)); čl. 120 st. 1 (the general duty to have a building permit, with čl. 121 as its express exception ('osim u slučajevima iz članka 121. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 134, so it is not a value of this schedule); čl. 121 st. 1 (advertising panels are not montage objects; čl. 134 st. 3 leaves their placing to the municipalities' decisions).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-zpug-175",
+      "pair": [
+        "čl. 175 st. 4",
+        "čl. 175 st. 5"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "zupanijski": true,
+          "uklanjanje": false
+        },
+        "point": []
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpZpug175",
+        "theorem": "BihLaw.Discovery.ZpZpug175.settled_c175_4_c175_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0654",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski Zakon o prostornom uređenju i građenju čl. 175 st. 4 (second rule) and st. 5 and čl. 157 st. 3: čl. 175 st. 4 and čl. 175 st. 5 both apply at  (zupanijski = true, uklanjanje = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 175 st. 4",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "a ako je rješenje donio županijski inspektor, žalba se podnosi nadležnom Ministarstvu"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 175 st. 5",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Na rješenje koje je donio županijski inspektor, odnosno Ministarstvo, ne može se uložiti žalba"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zpug-175: at  (zupanijski = true, uklanjanje = false) both čl. 175 st. 4 and čl. 175 st. 5 apply and fix different outcomes. Priority: the two rules have the same conditions: review by hand. Readings taken as input: The situation is a first decision of an inspector, the decision čl. 175 st. 2 allows an appeal against ('Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba'); the Ministry's own decisions, which st. 5 also names, are not in the situation type (outside). čl. 175 st. 4 is one sentence with two rules joined by ' a ' without a comma, so it is cited once, for its second rule (the cantonal inspector's decisions go to the Ministry, norm #cl-175-4.2); the first rule (a city/municipal inspector's decisions go to the cantonal inspector) is in `outside` and read by hand. čl. 175 st. 5 is read as written: 'Na rješenje koje je donio županijski inspektor' names every decision of the cantonal inspector, with no 'u drugom stupnju' (the USK twin, USK čl. 162 st. 6, has 'doneseno u drugom stepenu'). The other reading, that st. 5 means the cantonal inspector's decisions on appeal from a city/municipal inspector (st. 4 first clause), is not written into the schedule: it would add words the paragraph lacks. The collision it would remove is recorded as a candidate with both readings. čl. 157 st. 3's 'rješenja iz prethodnog stavka' is read as the removal decision of st. 1 (st. 2 holds no decision, only the procedure; the reference is printed as in the gazette). 'Nadležni urbanističko-građevinski inspektor' (st. 1) is cantonal or city/municipal, so the rule tests only whether the decision is one of removal. The outcomes exclude each other for one decision (Outcomes.exact): an appeal to one body, to another, or none. Priority: the grid compares the rules' conditions. Where čl. 157 st. 3 meets čl. 175 st. 5 (a removal decision of the cantonal inspector) neither condition is inside the other, so the verdict is 'genuine'; the record rereads it with the st. 4 / st. 5 candidate. The first rule of st. 4 (outside) against čl. 157 st. 3 is read by hand: čl. 175 gives the general appeal route for every decision taken 'u postupku inspekcijskog nadzora' (st. 1) and čl. 157 a route of its own for one kind of decision in an urgent procedure ('Ovaj postupak ima karakter hitnosti', st. 2), lex specialis at the level of the decisions they govern. Not modelled: čl. 175 st. 4 (the first of the two rules of st. 4's one sentence (joined by ' a ' without a comma, so it cannot be cited as a clause, and a schedule takes one rule per citation); the second, for the cantonal inspector's decisions, is the rule cited. Read by hand: for a removal decision of a city/municipal inspector it names the cantonal inspector where čl. 157 st. 3 names the Ministry, a pair the record rereads (čl. 157 st. 3 is the special route for removal decisions).); čl. 175 st. 5 (the second subject, decisions of the Ministry (on appeal), is not an inspector's first decision; only the cantonal inspector's part is a rule of this schedule); čl. 175 st. 2 (allows an appeal against every decision of either inspector without naming the body; it is the source of the situation type (the cantonal inspector's part of it is weighed against st. 5 in the candidate), not a value of the outcome).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zp-zpug-175",
+      "pair": [
+        "čl. 175 st. 5",
+        "čl. 157 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "zupanijski": true,
+          "uklanjanje": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpZpug175",
+        "theorem": "BihLaw.Discovery.ZpZpug175.genuine_c175_5_c157_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0654",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Posavski Zakon o prostornom uređenju i građenju čl. 175 st. 4 (second rule) and st. 5 and čl. 157 st. 3: čl. 175 st. 5 and čl. 157 st. 3 both apply at  (zupanijski = true, uklanjanje = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 175 st. 5",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Na rješenje koje je donio županijski inspektor, odnosno Ministarstvo, ne može se uložiti žalba"
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+            "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+            "article": "čl. 157 st. 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Žalba protiv rješenja iz prethodnog stavka ne odlaže izvršenje rješenja. Žalbu Ministarstvu podnosi vlasnik ili drugi zakoniti korisnik građevine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zpug-175: at  (zupanijski = true, uklanjanje = true) both čl. 175 st. 5 and čl. 157 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation is a first decision of an inspector, the decision čl. 175 st. 2 allows an appeal against ('Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba'); the Ministry's own decisions, which st. 5 also names, are not in the situation type (outside). čl. 175 st. 4 is one sentence with two rules joined by ' a ' without a comma, so it is cited once, for its second rule (the cantonal inspector's decisions go to the Ministry, norm #cl-175-4.2); the first rule (a city/municipal inspector's decisions go to the cantonal inspector) is in `outside` and read by hand. čl. 175 st. 5 is read as written: 'Na rješenje koje je donio županijski inspektor' names every decision of the cantonal inspector, with no 'u drugom stupnju' (the USK twin, USK čl. 162 st. 6, has 'doneseno u drugom stepenu'). The other reading, that st. 5 means the cantonal inspector's decisions on appeal from a city/municipal inspector (st. 4 first clause), is not written into the schedule: it would add words the paragraph lacks. The collision it would remove is recorded as a candidate with both readings. čl. 157 st. 3's 'rješenja iz prethodnog stavka' is read as the removal decision of st. 1 (st. 2 holds no decision, only the procedure; the reference is printed as in the gazette). 'Nadležni urbanističko-građevinski inspektor' (st. 1) is cantonal or city/municipal, so the rule tests only whether the decision is one of removal. The outcomes exclude each other for one decision (Outcomes.exact): an appeal to one body, to another, or none. Priority: the grid compares the rules' conditions. Where čl. 157 st. 3 meets čl. 175 st. 5 (a removal decision of the cantonal inspector) neither condition is inside the other, so the verdict is 'genuine'; the record rereads it with the st. 4 / st. 5 candidate. The first rule of st. 4 (outside) against čl. 157 st. 3 is read by hand: čl. 175 gives the general appeal route for every decision taken 'u postupku inspekcijskog nadzora' (st. 1) and čl. 157 a route of its own for one kind of decision in an urgent procedure ('Ovaj postupak ima karakter hitnosti', st. 2), lex specialis at the level of the decisions they govern. Not modelled: čl. 175 st. 4 (the first of the two rules of st. 4's one sentence (joined by ' a ' without a comma, so it cannot be cited as a clause, and a schedule takes one rule per citation); the second, for the cantonal inspector's decisions, is the rule cited. Read by hand: for a removal decision of a city/municipal inspector it names the cantonal inspector where čl. 157 st. 3 names the Ministry, a pair the record rereads (čl. 157 st. 3 is the special route for removal decisions).); čl. 175 st. 5 (the second subject, decisions of the Ministry (on appeal), is not an inspector's first decision; only the cantonal inspector's part is a rule of this schedule); čl. 175 st. 2 (allows an appeal against every decision of either inspector without naming the body; it is the source of the situation type (the cantonal inspector's part of it is weighed against st. 5 in the candidate), not a value of the outcome).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
     }
   ]
 }
