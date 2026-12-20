@@ -31,3 +31,21 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   paragraphs are printed '1.', items '1.1.' and '(A)' have no `tač.` form (one norm per item on the paragraph, the item named in
   `action`), items 'a)' and '(a)' do. Provisions 65/13 changed carry a condition saying how. Further value keys:
   `times_per_year_min`, `reports_per_month_min`, `consecutive_renewals_max`, `period_months_max`, `count_law_graduates_min`.
+
+- Tuzlanski kanton internal affairs laws (MH-170, the Zakon o unutarnjim poslovima Tuzlanskog kantona 4/10 … 14/18 and the Zakon o
+  policijskim službenicima Tuzlanskog kantona 7/22 – prečišćeni tekst, 17/23, 10/26; Croatian base texts with Bosnian and Serbian
+  Cyrillic amendments) use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Tuzlanskog
+  kantona)`, `minister`, `secretary of the Ministry (sekretar Ministarstva)`, `Police Administration (Uprava policije)` and, in the
+  police officials law, `police body (policijski organ)`, `director of the Police Administration (директор Управе полиције)` in the
+  interior law (11/18 čl. 1 renamed the 'policijski komesar' in Cyrillic; the title of čl. 21, which it does not list, still says
+  'policijski komesar') and `director of the Police Administration (ravnatelj Uprave policije)` in the police officials law,
+  `head of the Uniformed Police Sector (načelnik Sektora uniformisane policije)`, `government (Vlada Kantona)`, `Assembly (Skupština
+  Kantona)`, `Independent Board (Nezavisni odbor)`, `Public Complaints Board (Odbor za žalbe građana)`, `Professional Standards Unit
+  (Jedinica za profesionalne standarde, JPS)`, `Police Board (policijski odbor)`, `selection commission (Komisija za izbor)`,
+  `promotion commission (Komisija za unapređenje)`, `commission for the assessment of worthiness (Komisija za ocjenu dostojnosti)`,
+  `disciplinary commission`, `disciplinary prosecutor (disciplinski tužitelj)`, `police officer (policijski službenik)`, `cadet
+  (kadet)`, `candidate`, `civil servant (državni službenik)`, `employee (namještenik)`. Lists lettered in Cyrillic ('а)', 'б)', 'ц)')
+  or mixing Cyrillic and Latin labels (7/22 čl. 34 st. (2) after 10/26) have no `tač.` form: one norm per item on the paragraph, the
+  item named in `action` ('(item б) …'). The tables of 7/22 čl. 107 st. (2) (days of annual leave by years of service) and čl. 120
+  st. (3) (fines by points) are one norm per row (`service_years_min` / `service_years_max`, `leave_days`; the MH-152 keys for
+  fines). Further value keys: `service_months_min`, `term_years`, `years_in_rank_min`.
