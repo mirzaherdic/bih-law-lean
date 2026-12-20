@@ -5,8 +5,9 @@ import BihLaw.Defeasible
 
 The Federal Ministry of Finance's Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji
 Bosne i Hercegovine (Službene novine Federacije BiH 54/20 … 84/26, the Tax Administration's unofficial consolidation
-to 84/26 in `corpus/`, MH-688, MH-691; tač. 3.1 and 10 are word for word 54/20 for what is used here, and no amending
-act names tač. 3.1, `meta.json`). Its entries are its points: `čl. 3.1 st. 5` is tačka 3.1.5. Formalized in MH-694.
+to 84/26 in `corpus/`, MH-688, MH-691; tač. 3.1 and 10 are word for word 54/20 for what is used here: tač. 10 by
+`meta.json`, tač. 3.1 as read on the Tax Administration's copy of 54/20 in MH-694; `meta.json` does not list tač. 3.1
+among the points compared with 54/20 or named by no amending act, MH-696). Its entries are its points: `čl. 3.1 st. 5` is tačka 3.1.5. Formalized in MH-694.
 
 **The kinds of profit-tax revenue.** Tač. 3.1.1: "Porez na dobit obračunava se i plaća u skladu sa Zakonom o porezu
 na dobit". Tač. 3.1.2: "Vrste javnih prihoda od poreza na dobit su: … 1. Porez na dobit banaka 711911 2. Porez na
