@@ -46,15 +46,16 @@ point 1, 20.000 only under point 2), so *specialis* does not; no clause orders t
 * "do x" and "od x" are read inclusive. The paragraph shows it itself: point 3 starts "Preko 50.000", so
   point 2's "do 50.000" includes 50.000, and point 1's "do 10.000", read the same way, includes 10.000; so do
   čl. 5 st. 1 tač. 5 ("do 2000 komada" / "od 2001") and čl. 10 tač. 1 ("do 1.000 kg" / "od 1.001 kg").
-* **Class against graduated reading (open).** The conflict needs the *class* reading: the day's whole intake
-  falls into one class, which fixes the rate for every litre of it. The text also bears a *graduated*
-  reading: the first 10.000 litres of a day at 0,004 KM, the litres between 10.000 and 50.000 at 0,0015 KM,
-  and those above 50.000 at 0,0009 KM. On that reading the points charge disjoint parts of the day's intake,
-  and the part under point 2 of a day of exactly 10.000 litres is empty: nothing collides
-  (`graduated_parts_split`, `graduated_part2_at_10000l`). The class reading makes the charge fall when the
-  intake grows past a boundary (10.000 litres: 40,00 KM; 10.001 litres: 15,00 KM), which the graduated
-  reading avoids; nothing in the act settles which reading it means. This module proves the conflict on the
-  class reading only, and the doubt is a reading the text leaves open.
+* **Class against graduated reading.** On the *class* reading the day's whole intake falls into one class,
+  which fixes the rate for every litre of it; this module proves the conflict on that reading (`conflict`).
+  The text also bears a *graduated* reading: the first 10.000 litres of a day at 0,004 KM, the litres between
+  10.000 and 50.000 at 0,0015 KM, and those above 50.000 at 0,0009 KM. Over a continuous quantity the
+  graduated points charge disjoint parts of the intake and nothing collides (`graduated_parts_split`,
+  `graduated_part2_at_10000l`). Written blind, this module left that reading open. *Added after the
+  comparison (MH-723):* the charge is "po litri", per litre received, so a graduated reading charges the day's
+  litres one by one. With both ends inclusive, the 10.000th litre is "do 10.000 litara" and "od 10.000 do
+  50.000 litara" alike, and it collides there too (`graduated_litre_collide`), as the first module says. Only
+  the exclusive reading of "do" removes the collision, and point 3's "Preko 50.000" excludes it (above).
 * The measure is the litres of raw milk received in the day ("zaprimljenog sirovog mlijeka u toku dana");
   the conduct is the rate charged per litre, in ten-thousandths of a KM (0,004 KM is 40, 0,0015 KM is 15),
   the unit in which both printed rates are whole.
@@ -171,8 +172,9 @@ theorem adjusted_rates_differ (p : Nat) (hp : 0 < p) : 40 * p ≠ 15 * p := by o
 
 /-! ### The graduated reading (control)
 
-Read as graduated bands, point 1 charges the part of the day's intake up to 10.000 litres and point 2 the
-part between 10.000 and 50.000 litres. -/
+Read as graduated bands over a continuous quantity, point 1 charges the part of the day's intake up to
+10.000 litres and point 2 the part between 10.000 and 50.000 litres. The act charges per litre instead
+(below). -/
 
 /-- The part of a day's intake point 1 charges on the graduated reading. -/
 def gradPart1 (l : Nat) : Nat := min l 10000
@@ -188,5 +190,33 @@ theorem graduated_parts_split (l : Nat) : gradPart1 l + gradPart2 l = min l 5000
 
 /-- … and on a day of exactly 10.000 litres point 2 charges nothing: no collision on that reading. -/
 theorem graduated_part2_at_10000l : gradPart2 10000 = 0 := by decide
+
+/-! ### The graduated reading counted in litres (added after the comparison, MH-723) -/
+
+/-- One litre of a day's intake: the `index`-th, counted from 1. -/
+structure Litre where
+  day : Situation
+  index : Nat
+  deriving Repr, DecidableEq
+
+/-- čl. 11 st. 1 tač. 1, graduated: the litres up to the 10.000th are charged 0,004 KM each. -/
+def gradPoint1 : Norm Litre Rate :=
+  { source := src "čl. 11 st. 1 tač. 1", enacted := 20110811,
+    scope := fun l => covered l.day = true ∧ 1 ≤ l.index ∧ l.index ≤ l.day.litres ∧ l.index ≤ 10000,
+    deontic := .duty fun _ c => c = ⟨40⟩ }
+
+/-- čl. 11 st. 1 tač. 2, graduated: the litres from the 10.000th to the 50.000th are charged 0,0015 KM each. -/
+def gradPoint2 : Norm Litre Rate :=
+  { source := src "čl. 11 st. 1 tač. 2", enacted := 20110811,
+    scope := fun l => covered l.day = true ∧ 1 ≤ l.index ∧ l.index ≤ l.day.litres ∧
+      10000 ≤ l.index ∧ l.index ≤ 50000,
+    deontic := .duty fun _ c => c = ⟨15⟩ }
+
+/-- On a day of exactly 10.000 litres, the 10.000th litre is charged 0,004 KM under point 1 and 0,0015 KM
+under point 2: the graduated reading counted in litres collides too. -/
+theorem graduated_litre_collide : Collide gradPoint1 gradPoint2 ⟨day 10000, 10000⟩ :=
+  ⟨⟨⟨rfl, by decide, by decide, by decide⟩, fun e he => by cases he⟩,
+   ⟨⟨rfl, by decide, by decide, by decide, by decide⟩, fun e he => by cases he⟩,
+   fun c h => absurd (h.1.symm.trans h.2) (by decide)⟩
 
 end BihLaw.Findings.Bih0637CrossCheck

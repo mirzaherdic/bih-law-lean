@@ -44,15 +44,17 @@ tonnes the same way (`collide_at_10t`). Point 4 ("iznad 15 tona") is exclusive a
   komada" / "od 2001", čl. 10 tač. 1 "do 1.000 kg" / "od 1.001 kg", čl. 10 tač. 3 "do 3 t" / "preko 3 t",
   čl. 11 st. 1 "do 50.000 litara" / "Preko 50.000", čl. 18 "Od 25 do 50 t" / "Preko 50 t": where the drafter
   meant the next class to start after x, it wrote "od x+1" or "preko x", so "do x" includes x.
-* **Class against graduated reading (open).** The conflict needs the *class* reading: the day's whole product
-  falls into one class, which fixes the rate for every tonne of it. The text also bears a *graduated* reading:
-  the first 3 tonnes of a day at 10,00 KM, the tonnes between 3 and 10 at 8,00 KM, and so on, as point 4 words
-  its own class ("za svaku započetu tonu iznad 15 tona", each started tonne beyond the 15th). On that reading
-  the points charge disjoint parts of the day's product and the part under point 2 of a day of exactly 3
-  tonnes is empty, so nothing collides (`graduated_parts_split`, `graduated_part2_at_3t`). The class reading
-  also makes the charge fall when the product grows past a boundary (3 t: 30,00 KM; 3,001 t: 24,01 KM), which
-  the graduated reading avoids; nothing in the act settles which reading it means. So this module proves the
-  conflict on the class reading only, and the doubt is a reading the text leaves open.
+* **Class against graduated reading.** On the *class* reading the day's whole product falls into one class,
+  which fixes the rate for every tonne of it; this module proves the conflict on that reading (`conflict`).
+  The text also bears a *graduated* reading: the first 3 tonnes of a day at 10,00 KM, the tonnes between 3
+  and 10 at 8,00 KM, and so on, as point 4 words its own class ("za svaku započetu tonu iznad 15 tona"). Over
+  a continuous quantity the graduated points charge disjoint parts of the day's product and nothing collides
+  (`graduated_parts_split`, `graduated_part2_at_3t`). Written blind, this module left that reading open.
+  *Added after the comparison (MH-723):* the act does not charge fractions of a tonne. It counts started
+  tonnes ("za svaku započetu tonu", čl. 7 st. 1, 3 and 4, čl. 8 tač. 4), so a graduated reading charges the
+  day's started tonnes one by one. With both ends inclusive, the third tonne is "do 3 tone" and "od 3 do 10
+  tona" alike, and it collides there too (`graduated_started_tonne_collide`), as the first module says. Only
+  the exclusive reading of "do" removes the collision, and the act's own lists exclude it (above).
 * The measure is the day's product of the establishment in kilograms ("dnevno … po toni proizvoda"); the
   conduct is the rate charged per tonne, in fening (10,00 KM is 1 000).
 * "obrađuje, prerađuje i dorađuje" is encoded as worded (all three); čl. 9 says "ili". The witness does all
@@ -166,8 +168,9 @@ theorem adjusted_rates_differ (p : Nat) (hp : 0 < p) : (km 10).val * p ≠ (km 8
 
 /-! ### The graduated reading (control)
 
-Read as graduated bands, point 1 charges the part of the day's product up to 3 000 kg and point 2 the part
-between 3 000 and 10 000 kg. -/
+Read as graduated bands over a continuous quantity, point 1 charges the part of the day's product up to
+3 000 kg and point 2 the part between 3 000 and 10 000 kg. The act does not charge that way: it counts started
+tonnes (below). -/
 
 /-- The part of a day's product point 1 charges on the graduated reading. -/
 def gradPart1 (kg : Nat) : Nat := min kg 3000
@@ -183,5 +186,35 @@ theorem graduated_parts_split (kg : Nat) : gradPart1 kg + gradPart2 kg = min kg 
 
 /-- … and on a day of exactly 3 tonnes point 2 charges nothing: no collision on that reading. -/
 theorem graduated_part2_at_3t : gradPart2 3000 = 0 := by decide
+
+/-! ### The graduated reading counted in started tonnes (added after the comparison, MH-723) -/
+
+/-- One started tonne of a day's product: the `index`-th, counted from 1, of the day's started tonnes. -/
+structure StartedTonne where
+  day : Situation
+  index : Nat
+  deriving Repr, DecidableEq
+
+/-- The tonne is one of the day's started tonnes: it starts below the day's product. -/
+def StartedTonne.exists (t : StartedTonne) : Prop := 1 ≤ t.index ∧ (t.index - 1) * 1000 < t.day.productKg
+
+/-- čl. 8 tač. 1, graduated: the started tonnes up to the third are charged 10,00 KM each. -/
+def gradPoint1 : Norm StartedTonne (Qty .fening) :=
+  { source := src "čl. 8 tač. 1", enacted := 20110811,
+    scope := fun t => covered t.day = true ∧ t.exists ∧ t.index ≤ 3,
+    deontic := .duty fun _ c => c = km 10 }
+
+/-- čl. 8 tač. 2, graduated: the started tonnes from the third to the tenth are charged 8,00 KM each. -/
+def gradPoint2 : Norm StartedTonne (Qty .fening) :=
+  { source := src "čl. 8 tač. 2", enacted := 20110811,
+    scope := fun t => covered t.day = true ∧ t.exists ∧ 3 ≤ t.index ∧ t.index ≤ 10,
+    deontic := .duty fun _ c => c = km 8 }
+
+/-- On a day of exactly 3 tonnes, the third started tonne is charged 10,00 KM under point 1 and 8,00 KM under
+point 2: the graduated reading counted in started tonnes collides too. -/
+theorem graduated_started_tonne_collide : Collide gradPoint1 gradPoint2 ⟨day 3000, 3⟩ :=
+  ⟨⟨⟨rfl, ⟨by decide, by decide⟩, by decide⟩, fun e he => by cases he⟩,
+   ⟨⟨rfl, ⟨by decide, by decide⟩, by decide, by decide⟩, fun e he => by cases he⟩,
+   fun c h => absurd (h.1.symm.trans h.2) (by decide)⟩
 
 end BihLaw.Findings.Bih0634CrossCheck
