@@ -87,7 +87,8 @@ ACTS = {
         "issue": "4/10", "item": "62", "end": "B o s n a i H e r c e g o v i n a", "expected": 88,
         "consolidated_base": False, "titles": ("ZAKON",),
         # čl. 44: the gazette prints its second paragraph '2) Ministar predlaže …' without the opening parenthesis
-        "reshape": [("split", "čl. 44", "2) Ministar predlaže")],
+        "reshape": [("split", "čl. 44", "2) Ministar predlaže"),
+                    ("join", "čl. 24", "1991. godine")],   # 'prema popisu stanovništva iz' / '1991. godine.'
         "amendments": [("5/11", "UNUTARNJIM"), ("14/11", "UNUTRAŠNJIM"), ("2/12", "UNUTARNJIM"), ("8/13", "UNUTRAŠNJIM"),
                        ("10/14", "UNUTRAŠNJIM"), ("9/15", "UNUTRAŠNJIM"), ("13/16", "UNUTRAŠNJIM"),
                        ("14/17", "UNUTRAŠNJIM"), ("11/18", "UNUTRAŠNJIM"), ("14/18", "UNUTRAŠNJIM")],
@@ -348,9 +349,12 @@ CHECKS = {
         "16/02, 5/03 and 12/03). Not checked: issues after 14/26."),
     "zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona": (
         "Amendment check (2026-12-20, MH-170): the Assembly's chronological registers of Službene novine TK for "
-        "2022–2025 and the text of every issue of 2026 on the site (1/26 to 14/26; 15/26 and later returned 404 on "
-        "2026-12-20) were searched for the law's title: after the consolidated text 7/22 the law was amended by 17/23 "
-        "and 10/26 (item 694, adopted 6. 7. 2026), applied here; 2026 acts cite it as '7/22 i 17/23' before 10/26. "
+        "2018–2025 were searched for the law's title: they list the amending law 14/18 (item 670, which the consolidated "
+        "text covers), but their text layers for 2022 and 2023 hold neither the consolidated text 7/22 nor 17/23, which "
+        "the Ministry of Interior posts and the 2026 acts cite; the registers 2024 and 2025 list no act on the law. The "
+        "text of every issue of 2026 on the site (1/26 to 14/26; 15/26 and later returned 404 on 2026-12-20) was "
+        "searched for the law's title: 2026 acts cite it as '7/22 i 17/23' (1/26, 2/26), and 10/26 (item 694, adopted "
+        "6. 7. 2026) amends it; both amending laws are applied here. "
         "The Government's work programme for 2026 (2/26) planned the amending law published in 10/26. The "
         "consolidated text names the laws it covers (6/06, 11/07, 16/11, 14/16, 14/18, 22/21; čl. 149). Not "
         "checked: issues after 14/26."),
