@@ -267,6 +267,35 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `_final_exam`, `percent_per_point`, `percent_below` (čl. 132), `teaching_weeks_min_semester` / `_trimester`,
   `starts_on` / `ends_on` ('MM-DD'), `in_force_days_after_publication`. The law has no amending act, so no "as amended
   by" conditions. Leads noticed while reading: `documentation/leads/mh-193-sbk-education.md`.
+- Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
+  Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary and secondary school
+  laws have no reliable official text online and were not ingested, MH-778, MH-779) follow the MH-193 forms with the
+  canton's bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `minister`, `government (Vlada
+  Kantona)`, `canton (Kanton; its budget)`, `municipality (općina) or canton (kanton)` (founders, čl. 13),
+  `registrar commission (komisija matičara)`, `expert commission (ekspertna komisija)`, `special expert commission
+  (posebna ekspertna komisija)`, `inspection (nadležna inspekcija)`; the organs `higher education institution (governing
+  board; upravni odbor)`, `(senate; senat)`, `(rector or dean/director of a college; rektor, dekan/direktor visoke škole)`
+  (the law names them together), `organisational unit (teaching and research council or arts-teaching council;
+  naučno-nastavno, odnosno umjetničko-nastavno vijeće)`, `organisational unit (dean; dekan)`, `higher education institution
+  (statute)` and `(study programme; studijski program)`; `students' association (studentsko udruženje)` beside `student
+  organisation` and `students' representative body`; `university (Univerzitet 'Džemal Bijedić' and Sveučilište u Mostaru)`
+  for čl. 130. Every article numbers its paragraphs "(1)", also an article of one paragraph, so norms cite `čl. N st. 1`
+  (never `čl. N` alone), except čl. 34, whose third paragraph is printed '3)' and kept so (coverage `čl. 34 ¶3`; its norm
+  cites `čl. 34` and links the paragraph by its quote), and čl. 62, whose sub-titles 'A) Univerzitet' (¶1, a `no_norm`
+  record) and 'B) Visoka škola' (heading ¶3, the college's paragraph printed '(1)' a second time; its four norms cite `čl.
+  62`, `.2` … with the item named in `action`). čl. 94 prints items '(a)' … '(e)' with '(f)' on the line of '(e)': item f
+  is a further norm on `st. 1`; čl. 54 st. 1 tač. f has two dash sub-items, two norms on `tač. f`; čl. 126 prints its
+  second paragraph '(4)', cited `čl. 126 st. 4` with a condition. The contents of the founding act (čl. 16 st. 2), of the
+  statute (čl. 40 st. 1), of the statute or general act on studies (čl. 110 st. 1) and of the study programme (čl. 106 st. 1) are one norm and a `covered` record;
+  the aims, principles, rights, duties and powers of the organs, conditions of election and documents to submit are one
+  norm per item. Penal provisions (čl. 125–127) follow MH-119 ('Novčanom kaznom do 10.000 … KM': `fine_max_km`, one norm
+  per item; the responsible person's fine a norm on st. 2). Passive provisions name the body that acts, or the institution
+  with a condition that the text names no body. Further value keys: `period_years_max`, `reelections_max`,
+  `election_periods_min`, `count_min_papers`, `count_min_books`, `grade_average_min` / `grade_average_min_alt`,
+  `ects_credits_min` / `_max` / `_total` / `_per_semester`, `study_years_min` / `_max`, `count_founder_representatives`,
+  `count_ministry_representatives`, `count_eminent_scientists`, `count_university_teachers`, `age_years_max`,
+  `child_age_years`, `hours_per_week`, `absence_months_above`, `in_force_days_after_publication`. The law has no amending
+  act. Leads noticed while reading: `documentation/leads/mh-202-hnk-education.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
