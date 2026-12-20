@@ -168,6 +168,50 @@ penal items whose reference the layout broke before an article number are rejoin
 repeated paragraph numbers of čl. 201 and 207, the lists that skip a letter (čl. 158, 161), Latin look-alike letters
 inside Cyrillic words ('лицa', 'oвисности') and the slips listed in `meta.json`.
 
+## Tuzlanski kanton: internal affairs laws (MH-170)
+
+Roadmap phase 5, Tuzlanski kanton, internal affairs. Recipe: `scripts/corpus/tk_internal_affairs.py` (the layout functions of
+`tk_education.py`); edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutarnjim poslovima Tuzlanskog kantona (Assembly, 30. 3. 2010) | Službene novine TK 4/10 (item 62, Croatian edition), 5/11 (106, Croatian), 14/11 (492, Bosnian), 2/12 (65, Croatian), 8/13 (302, Serbian), 10/14 (405, Serbian), 9/15 (487, Serbian), 13/16 (904, Bosnian), 14/17 (551, Bosnian), 11/18 (526, Serbian), 14/18 (671, Bosnian) | **Ingested**, the ten amending laws applied (94 edits); 411 norms |
+| Zakon o policijskim službenicima Tuzlanskog kantona – prečišćeni tekst (Legislative Commission, 28. 3. 2022; of 6/06, 11/07, 16/11, 14/16, 14/18, 22/21) | 7/22 (item 344, Croatian), 17/23 (Bosnian), 10/26 (item 694, Serbian) | **Ingested**, the two amending laws applied (76 edits); 918 norms |
+| Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona | 16/22 (item 854), 7/24, 11/24 (item 446, Autentično tumačenje čl. 6 and 7), 8/26 (item 533) | Not ingested: filed as MH-737 (seen only in the registers and in 2026 citations) |
+| Zakon o unutarnjim poslovima Tuzlanskog kantona of 1997 (6/97, 1/98, 2/98, 5/02, 9/02, 16/02, 5/03, 12/03) | various | Not ingested: repealed by 4/10 čl. 87 |
+| Zakon o oružju i municiji (3/25, 10/26), Zakon o javnom redu i miru (9/01 … 5/21), Zakon o javnom okupljanju (1/12), Zakon o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama (13/16), Zakon o zaštiti od požara i vatrogastvu (1/12, 3/16) | various | Not ingested: weapons, public order, assembly, sports events and fire protection, outside 'internal affairs and police officials' (as for Unsko-sanski, MH-152, and Posavski, MH-161) |
+| The Government's and the minister's bylaws under both laws (Uredba o Odboru za žalbe građana 10/11, 6/12, 9/17; rulebooks of 2026 on weapons; the collective agreement for police officers 3/26 with its annex 13/26) | various | Not ingested (bylaws and agreements) |
+
+Files: the cantonal Ministry of Interior's site, `https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/<N> <YY>
+Zakon o unutrasnjim poslovima TK.pdf` (11/18: '…psolovima…'), linked from `/zakoni-i-propisi-mup`, and
+`…/Zakoni-i-propisi-Uprava-policije/Zakon-policijski-sluzbenici-TK/` ('Zakon o policijskim službenicima TK prečišćeni tekst 7
+22.pdf', '… TK 17 23.pdf', 'Službene novine Tuzlanskog kantona 10 26.pdf'), linked from `/zakoni-i-propisi-up`. Each file is a cut
+of the issue: the pages that print the act, with the acts before and after it on those pages (4/10 eleven pages, 7/22 twenty-three,
+the others one to three; the whole issue 9/15 of the Assembly's site, read in MH-697, has the same text of the amending law). The Assembly's site
+(skupstinatk.gov.ba) served the chronological registers 1994–2025 at the start of the session and then refused every TLS connection
+(possibly a rate limit: another session was reading the same site), so its whole issues were not read or compared.
+
+How the current versions were found: the registers 2002–2025 searched for 'unutarnj', 'unutrašnj', 'policijsk' with 'službenik'
+and their Cyrillic forms (the registers' text layers garble some Cyrillic titles: 8/13 and 11/18 are not found in them, but the
+Ministry posts them and every later amending law cites them); the text of the issues 1/26–14/26 (downloaded in MH-697) searched
+for the laws' titles: 2026 acts cite the interior law as '4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18 i
+14/18' and the police officials law as '7/22 i 17/23' until 10/26 amended it; the Government's work programme for 2026 (2/26)
+plans amending laws to both (the police law's is 10/26; the interior law's was not published by 14/26).
+
+Quirks:
+- 9/15 and 13/16 draw their text in Type0 fonts without a ToUnicode map (read by glyph id, `tk_education.GLYPHS`); 13/16 uses the
+  Latin letters with diacritics and the 'fi' ligature, glyph ids 191, 226–229, 252–255, added by the recipe. 4/10 and 7/22 give
+  the ligature 'ﬁ' followed by a space ('ﬁ nancija'), written 'fi'.
+- 7/22 draws one glyph mapped to U+FFFD after the 'Č' of the title of čl. 75 ('(Činovi policijskih službenika)'), dropped.
+- The layout breaks citations at line ends ('u članku' / '114. ovog zakona', 'iz točke' / 'b) ovog članka'); the recipe joins them
+  (whitespace only, `reshape`). 7/22 čl. 141 has a deleted item of the 6/06 law left in its list with a note
+  ('(članak 40. stavak (5)); Zakona o policijskim službenicima … (6/06), a brisano Zakonom … (14/18)'); the linter's
+  parenthesis rule now leaves such a chain unresolved (MH-170).
+- 4/10 čl. 44 prints its second paragraph '2) Ministar predlaže …' without the opening parenthesis; kept as printed, as a
+  paragraph of its own. 4/10 čl. 84 st. (1) prints item 'b' without ')' inside item a)'s line; kept as printed.
+- The Ministry's pages keep running headers in the text layer where an amending law crosses a page (11/18, 14/17, 17/23,
+  10/26): removed from the amending texts before the inserted words are checked (`AMENDING_FIXES`).
+
 ## Tuzlanski kanton: spatial planning and construction (MH-172)
 
 Roadmap phase 5, Tuzlanski kanton, spatial planning and construction. Recipe: `scripts/corpus/tk_spatial.py` (reads the

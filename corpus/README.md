@@ -295,6 +295,7 @@ file is in exactly one place.
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim po… | `conventions/internal-affairs.md` |
 | Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnji… | `conventions/internal-affairs.md` |
 | FBiH internal affairs and appointments laws (MH-499, the Zakon o unutr… | `conventions/internal-affairs.md` |
+| Tuzlanski kanton internal affairs laws (MH-170, the Zakon o unutarnjim… | `conventions/internal-affairs.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
