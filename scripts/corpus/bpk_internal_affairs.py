@@ -386,8 +386,10 @@ SOURCE_NOTE = (
 _CHECK = (
     "Amendment check (2026-12-20): the text of every issue of Službene novine Bosansko-podrinjskog kantona Goražde in "
     "the Government's archive (2005 to 15/26 of 15. 12. 2026, and the few scanned pages a year the archive holds for "
-    "1997–2004) was searched for law headings ('ZAKON', 'Z A K O N', 'З А К О Н' with the next lines), for corrections "
-    "('ISPRAVKA', 'ИСПРАВКА') and for every citation of the law with its gazette numbers, in Latin and Cyrillic. {found} "
+    "1997–2004; the text extracted for MH-186) was searched for every citation of the law with its gazette numbers and "
+    "for corrections ('ISPRAVK…', 'I S P R A V K…', 'ИСПРАВК…', 'И С П Р А В К…' followed by the law's name), in Latin "
+    "and Cyrillic, and the list of law headings MH-186 drew from it ('ZAKON', 'Z A K O N', 'З А К О Н' with the next "
+    "lines) was read for acts on the law. {found} "
     "Not searchable: the 2005 issues set in fonts without a Unicode map and the scanned pages of 2016 nos. 4 and 7 "
     "(both before or not about this law). Not checked: issues after 15/26.")
 CHECKS = {
@@ -402,7 +404,7 @@ CHECKS = {
         "printed under 'ISPRAVKE' without an item number, and the amending law 11/21 (item 869, promulgated by the "
         "Ukaz of item 868); no later act names it. Bylaws and decisions cite it as '13/19, 7/20, 2/21 i 11/21' from "
         "2022 to 2026 (7/22, 15/23, 3/24, 9/24, 6/25, 2/26, 4/26; 4/23 prints '13/19, 2/20, 7/20 i 11/21', 9/22 "
-        "'13/19, 7/20 i 11/21'). Its čl. 146 repealed the earlier Zakon o policijskim službenicima BPK (12/06, 13/07, "
+        "'13/19, 7/20 i 11/21'; 1/22 '13/19, 7/20 – ispravka, 2/21 – ispravka i 11/21'). Its čl. 146 repealed the earlier Zakon o policijskim službenicima BPK (12/06, 13/07, "
         "8/08, 17/08, 7/09 i 10/18).")),
 }
 
@@ -485,9 +487,10 @@ def build(slug: str, offline: bool) -> int:
     base = (
         f"No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it "
         f"(7th regular session, 31.10.2019) and published it in {act['issue']} ({issue[2]}), item {item}; the "
-        f"corrections 7/20 and 2/21 and the amending law 11/21 (21st regular session, 15.11.2021) were read and "
-        f"applied by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit "
-        "checked against the text of the act it names in its issue (every inserted text found word for word)."
+        f"correction 7/20 and the amending law 11/21 (21st regular session, 15.11.2021) were applied by "
+        f"scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked "
+        "against the text of the act it names in its issue (every inserted text found word for word); the correction "
+        "2/21 was read and is not applied as an edit of its own (11/21 čl. 1 writes the same words; notes below)."
         if act["amendments"] else
         f"The law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in "
         f"{act['issue']} ({issue[2]}), item {item}; no act has amended it (amendment check below).")

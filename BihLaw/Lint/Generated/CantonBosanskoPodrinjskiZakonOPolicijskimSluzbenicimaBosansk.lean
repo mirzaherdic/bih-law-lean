@@ -9,8 +9,8 @@ namespace BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOPolicijskimSluzben
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00108 (repeated_word, probable): čl. 127: 'od od'. 'od od' in čl. 127 st. 3, the same word twice in a row. Not checked against the gazette page. -/
-theorem lint_00108 : RepeatedWord
+/-- LINT-00111 (repeated_word, probable): čl. 127: 'od od'. 'od od' in čl. 127 st. 3, the same word twice in a row. Not checked against the gazette page. -/
+theorem lint_00111 : RepeatedWord
     { act := "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde", article := "čl. 127",
       quote := "od od",
       paragraph := "(3) Pokretanje disciplinskog postupka zbog teže povrede službene dužnosti zastarjeva u roku od jedne godine dana od dana saznanja za izvršenu povredu službene dužnosti i počinioca, a najduže u roku dvije godine od od dana izvršenja povrede službene dužnosti.",
