@@ -1,0 +1,481 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-visokom-obrazovanju",
+  "act": "Zakon o visokom obrazovanju",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+  "version": "4/13 as published (no amending act found by MH-193, meta.json)",
+  "id": "sbk-zvo-131",
+  "module": "SbkZvo131",
+  "title": "SBK Zakon o visokom obrazovanju čl. 131 st. 2 and 3: the national grade an ECTS grade (A to F, FX) is converted to, in the grading system from 1 to 5 and in the one from 5 to 10",
+  "situation": {
+    "name": "Result",
+    "doc": "One result of an examination or other test of knowledge graded on the ECTS scale (čl. 131 st. 1), at a higher education institution whose statute uses the system from 1 to 5 (st. 2) or the one from 5 to 10 (st. 3) (st. 5: the statute picks one), by the two facts the items of st. 2 and 3 name: the system and the ECTS grade."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "sistem",
+      "kind": "enum",
+      "type": "Sistem",
+      "name": "sistem ocjenjivanja koji visokoškolska ustanova koristi (čl. 131 st. 5)",
+      "evidence": {
+        "article": "čl. 131 st. 5",
+        "quote": "Visokoškolska ustanova određuje, svojim statutom, koji se od sistema ocjenjivanja iz stavova (2) ili (3) ovoga člana koristi u ocjenjivanju studenata."
+      },
+      "values": [
+        {
+          "ctor": "s15",
+          "label": "od 1 (nedovoljan) do 5 (izvrstan)",
+          "evidence": {
+            "article": "čl. 131 st. 2",
+            "quote": "vrednuje se i ocjenjuje u sistemu ocjenjivanja od 1 (nedovoljan) do 5 (izvrstan)"
+          }
+        },
+        {
+          "ctor": "s510",
+          "label": "od nedovoljan (5) do izvrstan (10)",
+          "evidence": {
+            "article": "čl. 131 st. 3",
+            "quote": "vrednuje se i ocjenjuje u sistemu ocjenjivanja od nedovoljan (5) do izvrstan (10)"
+          }
+        }
+      ]
+    },
+    {
+      "field": "ects",
+      "kind": "enum",
+      "type": "Ects",
+      "name": "ocjena u skali ECTS-a (čl. 131 st. 1: od A do F; st. 2 tač. e i st. 3 tač. f: FX)",
+      "evidence": {
+        "article": "čl. 131 st. 1",
+        "quote": "te ECTS skalom ocjenjivanja (ocjenom od A do F) u sistemu ECTS-a"
+      },
+      "values": [
+        {
+          "ctor": "a",
+          "label": "A",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. a",
+            "quote": "ocjena izvrstan (5) odgovara ocjeni A u skali ECTS-a"
+          }
+        },
+        {
+          "ctor": "b",
+          "label": "B",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. b",
+            "quote": "ocjena vrlo dobar (4) odgovara ocjeni B u skali ECTS-a"
+          }
+        },
+        {
+          "ctor": "c",
+          "label": "C",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. c",
+            "quote": "ocjena dobar (3) odgovara ocjeni C u skali ECTS-a"
+          }
+        },
+        {
+          "ctor": "d",
+          "label": "D",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. d",
+            "quote": "ocjena dovoljan (2) odgovara ocjeni D u skali ECTS-a"
+          }
+        },
+        {
+          "ctor": "e",
+          "label": "E",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. d",
+            "quote": "a ocjene D i E u skali ECTS-a prevodi se u ocjenu dovoljan (2)"
+          }
+        },
+        {
+          "ctor": "fx",
+          "label": "FX",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. e",
+            "quote": "a ocjene F i FX u skali ECTS-a prevode se u ocjenu nedovoljan (1)"
+          }
+        },
+        {
+          "ctor": "f",
+          "label": "F",
+          "evidence": {
+            "article": "čl. 131 st. 2 tač. e",
+            "quote": "ocjena nedovoljan (1) odgovara ocjeni F u skali ECTS-a"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Ocjena",
+    "doc": "the grade of the institution's system the ECTS grade is converted to ('odgovara', 'prevodi se'): one result carries one grade",
+    "values": [
+      {
+        "ctor": "o5",
+        "label": "izvrstan (5)"
+      },
+      {
+        "ctor": "o4",
+        "label": "vrlo dobar (4)"
+      },
+      {
+        "ctor": "o3",
+        "label": "dobar (3)"
+      },
+      {
+        "ctor": "o2",
+        "label": "dovoljan (2)"
+      },
+      {
+        "ctor": "o1",
+        "label": "nedovoljan (1)"
+      },
+      {
+        "ctor": "o10",
+        "label": "izvrstan (10)"
+      },
+      {
+        "ctor": "o9",
+        "label": "vrlo dobar (9)"
+      },
+      {
+        "ctor": "o8",
+        "label": "dobar (8)"
+      },
+      {
+        "ctor": "o7",
+        "label": "zadovoljava (7)"
+      },
+      {
+        "ctor": "o6",
+        "label": "dovoljan (6)"
+      },
+      {
+        "ctor": "o5n",
+        "label": "nedovoljan (5)"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every result graded on the ECTS scale in either system: čl. 131 st. 1 grades every result in one of the two systems and on the ECTS scale, st. 2 and 3 give the correspondence 'prema sljedećem'; FX is named by st. 2 tač. e and st. 3 tač. f",
+    "evidence": {
+      "article": "čl. 131 st. 1",
+      "quote": "te ECTS skalom ocjenjivanja (ocjenom od A do F) u sistemu ECTS-a"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 131 st. 2 tač. a",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-2-ta",
+      "given": [
+        [
+          "sistem",
+          "s15",
+          "od 1 (nedovoljan) do 5 (izvrstan)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "a",
+          "ocjeni A"
+        ]
+      ],
+      "when": [],
+      "out": "o5",
+      "evidence": "ocjena izvrstan (5) odgovara ocjeni A u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 2 tač. b",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-2-tb",
+      "given": [
+        [
+          "sistem",
+          "s15",
+          "od 1 (nedovoljan) do 5 (izvrstan)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "b",
+          "ocjeni B"
+        ]
+      ],
+      "when": [],
+      "out": "o4",
+      "evidence": "ocjena vrlo dobar (4) odgovara ocjeni B u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 2 tač. c",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-2-tc",
+      "given": [
+        [
+          "sistem",
+          "s15",
+          "od 1 (nedovoljan) do 5 (izvrstan)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "c",
+          "ocjeni C"
+        ]
+      ],
+      "when": [],
+      "out": "o3",
+      "evidence": "ocjena dobar (3) odgovara ocjeni C u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 2 tač. d",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-2-td",
+      "given": [
+        [
+          "sistem",
+          "s15",
+          "od 1 (nedovoljan) do 5 (izvrstan)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "d",
+          "ocjene D i E"
+        ]
+      ],
+      "when": [],
+      "out": "o2",
+      "evidence": "ocjena dovoljan (2) odgovara ocjeni D u skali ECTS-a, a ocjene D i E u skali ECTS-a prevodi se u ocjenu dovoljan (2);",
+      "or": [
+        {
+          "given": [
+            [
+              "sistem",
+              "s15",
+              "od 1 (nedovoljan) do 5 (izvrstan)",
+              "lead-in"
+            ],
+            [
+              "ects",
+              "e",
+              "ocjene D i E"
+            ]
+          ],
+          "when": [],
+          "evidence": "ocjena dovoljan (2) odgovara ocjeni D u skali ECTS-a, a ocjene D i E u skali ECTS-a prevodi se u ocjenu dovoljan (2);"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 131 st. 2 tač. e",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-2-te",
+      "given": [
+        [
+          "sistem",
+          "s15",
+          "od 1 (nedovoljan) do 5 (izvrstan)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "f",
+          "ocjene F i FX"
+        ]
+      ],
+      "when": [],
+      "out": "o1",
+      "evidence": "ocjena nedovoljan (1) odgovara ocjeni F u skali ECTS-a, a ocjene F i FX u skali ECTS-a prevode se u ocjenu nedovoljan (1).",
+      "or": [
+        {
+          "given": [
+            [
+              "sistem",
+              "s15",
+              "od 1 (nedovoljan) do 5 (izvrstan)",
+              "lead-in"
+            ],
+            [
+              "ects",
+              "fx",
+              "ocjene F i FX"
+            ]
+          ],
+          "when": [],
+          "evidence": "ocjena nedovoljan (1) odgovara ocjeni F u skali ECTS-a, a ocjene F i FX u skali ECTS-a prevode se u ocjenu nedovoljan (1)."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. a",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-ta",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "a",
+          "ocjeni A"
+        ]
+      ],
+      "when": [],
+      "out": "o10",
+      "evidence": "ocjena izvrstan (10) odgovara ocjeni A u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. b",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-tb",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "b",
+          "ocjeni B"
+        ]
+      ],
+      "when": [],
+      "out": "o9",
+      "evidence": "ocjena vrlo dobar (9) odgovara ocjeni B u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. c",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-tc",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "c",
+          "ocjeni C"
+        ]
+      ],
+      "when": [],
+      "out": "o8",
+      "evidence": "ocjena dobar (8) odgovara ocjeni C u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. d",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-td",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "d",
+          "ocjeni D"
+        ]
+      ],
+      "when": [],
+      "out": "o7",
+      "evidence": "ocjena zadovoljava (7) odgovara ocjeni D u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. e",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-te",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "e",
+          "ocjeni E"
+        ]
+      ],
+      "when": [],
+      "out": "o6",
+      "evidence": "ocjena dovoljan (6) odgovara ocjeni E u skali ECTS-a, i obrnuto;"
+    },
+    {
+      "cite": "čl. 131 st. 3 tač. f",
+      "norm": "canton-srednjobosanski/zakon-o-visokom-obrazovanju#cl-131-3-tf",
+      "given": [
+        [
+          "sistem",
+          "s510",
+          "od nedovoljan (5) do izvrstan (10)",
+          "lead-in"
+        ],
+        [
+          "ects",
+          "f",
+          "ocjene F i FX"
+        ]
+      ],
+      "when": [],
+      "out": "o5n",
+      "evidence": "ocjena nedovoljan (5) odgovora ocjeni F u skali ECTS-a, a ocjene F i FX u skali ECTS-a prevode se u ocjenu nedovoljan (5).",
+      "or": [
+        {
+          "given": [
+            [
+              "sistem",
+              "s510",
+              "od nedovoljan (5) do izvrstan (10)",
+              "lead-in"
+            ],
+            [
+              "ects",
+              "fx",
+              "ocjene F i FX"
+            ]
+          ],
+          "when": [],
+          "evidence": "ocjena nedovoljan (5) odgovora ocjeni F u skali ECTS-a, a ocjene F i FX u skali ECTS-a prevode se u ocjenu nedovoljan (5)."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "The outcome is the national grade one ECTS grade is converted to, read as exclusive values (Outcomes.exact): a result carries one grade of the system the statute picks (st. 5), and only passing grades go into the index (st. 4).",
+    "Direction: each item is encoded from the ECTS grade to the national grade, the direction 'prevodi se' of tač. d and e (st. 2) and f (st. 3) states; 'i obrnuto' (tač. a–c of st. 2, a–e of st. 3) also maps the national grade back to one letter, which the grid does not search (each national grade of st. 3 names one letter; dovoljan (2) of st. 2 names D in its first clause and takes E by the second, a conversion of E into 2, not a second letter for 2).",
+    "The system is a feature, not a measure: st. 2 and 3 are the two systems st. 1 names ('ili'), and the lead-in of each paragraph gives its items the system ('lead-in' literals).",
+    "st. 3 tač. f prints 'odgovora' for 'odgovara' (a misprint kept in the corpus); it does not change the item's reading."
+  ],
+  "outside": [
+    {
+      "article": "čl. 131 st. 2",
+      "quote": "Prolazne ocjene su: izvrstan (5), vrlo dobar (4), dobar (3) i dovoljan (2).",
+      "status": "unsupported",
+      "why": "a list of the passing grades of the system, not a rule from the two facts to a grade; read: it agrees with tač. a–e (1 is the only failing grade)"
+    },
+    {
+      "article": "čl. 131 st. 3",
+      "quote": "Prolazne ocjene su: izvrstan (10), vrlo dobar (9), dobar (8), zadovoljava (7) i dovoljan (6).",
+      "status": "unsupported",
+      "why": "as for st. 2: agrees with tač. a–f (5 is the only failing grade)"
+    },
+    {
+      "article": "čl. 132 st. 5",
+      "quote": "Najmanje potrebno prihvaćeno znanje, vještine i kompetencije studenta za prolazak na predmetu je 55%, a najveće 100%.",
+      "status": "unsupported",
+      "why": "a percentage of accepted knowledge, which run.py takes as no measure (only as a share bound in KM); the law gives no band from percentage to grade, read by hand in the leads file"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
