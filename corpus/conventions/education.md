@@ -220,6 +220,53 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   2023-07-08, applied from 2023/24; 4/24: 2024-05-08; 6/25: 2025-06-12, applied from 2025/2026); items only relabelled carry
   none. The secondary law's čl. 70–75 (division VIII, deleted by 5/16 without renumbering) have no norms (`repealed`).
   Leads noticed while reading: `documentation/leads/mh-184-bpk-education.md`.
+- Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visokom obrazovanju 4/13, as published, the
+  Bosnian edition, Latin script; the primary and secondary school laws, 11/01 with 17/04 and a 2012 amendment, are only
+  scans and were not ingested, MH-765, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
+  bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)` (the law's 'Ministarstvo'; `ministry
+  (nadležno ministarstvo)` where the text says 'nadležno ministarstvo'), `minister`, `government (Vlada Kantona)`,
+  `Assembly (Skupština Kantona)`, `canton (Kanton; its budget)`, `council (Vijeće za visoko obrazovanje)`, `expert
+  commission (ekspertna komisija)`, `special expert commission (posebna ekspertna komisija)`, `registrar commission
+  (komisija matičara)`, `inspection (inspekcija Ministarstva)` or `inspection (nadležna inspekcija)` as the text says;
+  `higher education institution (visokoškolska ustanova)` with `(public)`, `(accredited)`, `(founded outside the canton)`
+  where the text says so, `university (univerzitet)`, `college (visoka škola)`, `faculty (fakultet)`, `academy
+  (akademija)`, `institute (institut)`, the organs `higher education institution (governing board; upravni odbor)`,
+  `(senate; senat)`, `(rector or director)` where the text names the rector of a university and the director of a college
+  together (`university (rector; rektor)`, `college (director; direktor visoke škole)` where it names one),
+  `organisational unit (organizacijska jedinica)` with `(teaching and research council; naučnonastavno vijeće)` and
+  `(dean; dekan)`, `founder (osnivač)` (`founder (of a university)`, `founder (of a college)`); `academic staff member
+  (<title>)` (`(full professor; redovni profesor)`, `(associate professor; vanredni profesor)`, `(docent)`, `(senior
+  assistant; viši asistent)`, `(assistant; asistent)`, `(lector; lektor)`, `(college lecturer; predavač visoke škole)`,
+  `(college professor; profesor visoke škole)`, `(professor emeritus)`), `teacher (nastavnik) or associate (saradnik)`,
+  `candidate for appointment (<title>)` for the conditions of election, `expert commission for selection (stručna
+  komisija)`, `student`, `student (full-time; redovni student)`, `student (foreign national or stateless person)`,
+  `candidate for enrolment`, `students' representative body (studentsko predstavničko tijelo)`, `student organisation
+  (studentska organizacija)`, `student ombudsman (studentski pravobranilac)`, `responsible person (odgovorno lice) in
+  the higher education institution`, `police and other law enforcement bodies` (čl. 8, the inviolability of the academic
+  premises), `any person`; `higher education institution (statute)` for what the statute of the institution regulates.
+  A passive provision names the body that acts, with a condition that the text names no body (`appointing body of the
+  governing board member`, čl. 54; `electing body (senate; senat)`, čl. 60). `addressee`, `action` and `conditions` are in
+  English, Bosnian terms in parentheses; `quote` is copied from `articles.jsonl`. Lists lettered "a)" … are cited `tač.
+  a`; čl. 152 st. (1) lists two groups, a) and b), each with institutions numbered "1)" …: cited `tač. a` and `tač. b`, the
+  institutions named in `action` (a number alone would name an item under both letters). The definitions of čl. 2, the
+  aims and principles of čl. 4 and 5, the rights of čl. 7, the duties and powers of the organs, the conditions of election
+  and the documents to submit are one norm per item; the contents of the statute (čl. 50) and of the founding act (čl. 23
+  st. 2) are one norm and a `covered` record. A sentence the issue prints on a line of its own inside a numbered paragraph
+  (čl. 18 st. (2) and (4), čl. 117 st. (1), čl. 131 st. (2) and (3), čl. 132 st. (4)) is part of that paragraph and cited
+  on it; čl. 158 (one unnumbered paragraph of two lines) is cited `čl. 158`. Penal provisions follow MH-119 (čl.
+  149–151: the institution's fine 'u iznosu do … KM' is `fine_max_km` with no minimum, one norm per item; the responsible
+  person's fine a further norm on st. 2); a reference printed to the wrong article (čl. 149 st. 1 tač. a to 'član 11.',
+  čl. 150 st. 1 tač. a to 'stavu (3) člana 24.', čl. 48 st. 1 to 'člana 47.') is quoted as printed with a condition
+  naming the provision meant. Transitional provisions (čl. 152–162) carry the period as a condition. Dates in a year are
+  `deadline_date` as 'MM-DD' ('03-31', čl. 16 st. 1) or a full ISO date ('2014-09-30', čl. 152 st. 3). Further value keys:
+  `count_min_study_programmes`, `count_min_scientific_areas`, `count_min_art_areas`, `cycles` (čl. 11),
+  `deadline_years_min`, `period_school_years_max`, `count_per_year_min`, `count_min_academician_reviewers` /
+  `count_min_university_teacher_reviewers` (čl. 83), `period_years_min_teaching` / `semesters_max` (čl. 93),
+  `sick_leave_months_above` (čl. 95), `deadline_months_objective` (čl. 107 st. 3, beside `deadline_months`),
+  `ects_credits_total`, `ects_credits_per_year` / `_per_semester`, `points_min` / `_max` / `_total` / `_teaching` /
+  `_final_exam`, `percent_per_point`, `percent_below` (čl. 132), `teaching_weeks_min_semester` / `_trimester`,
+  `starts_on` / `ends_on` ('MM-DD'), `in_force_days_after_publication`. The law has no amending act, so no "as amended
+  by" conditions. Leads noticed while reading: `documentation/leads/mh-193-sbk-education.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
